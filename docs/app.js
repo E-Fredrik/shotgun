@@ -10,6 +10,7 @@ const settings = store.get("settings", { driver: "right", muted: false });
 const save = () => { store.set("settings", settings); body.dataset.driver = settings.driver; };
 
 // ---------- Pages ----------
+let appPage = 0;
 function go(page) {
   body.dataset.page = page;
   for (const b of document.querySelectorAll("#dock button")) b.toggleAttribute("aria-current", b.dataset.go === page);
@@ -19,7 +20,8 @@ function go(page) {
   // On the dashboard the whole map is one button that opens Maps.
   $("#trip").inert = $("#tools").inert = onDash;
   $("#trip").classList.remove("open");
-  if (page === "apps") renderApps();
+  if (page === "apps") renderApps(); else appPage = 0;
+  renderDots();
   if (onDash || page === "drive") { following = true; aim(); }
 }
 $("#open-map").onclick = $("#turn").onclick = () => go("drive");
@@ -28,6 +30,11 @@ $("#strip").onclick = () => go("drive");
 const time = (date) => date.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
 const showTime = () => ($("#clock").textContent = time(new Date()));
 setInterval(showTime, 5000); showTime();
+// Safari tells no page how full the battery is. Browsers that do get it under the clock.
+navigator.getBattery?.().then((b) => {
+  const show = () => { $("#power").hidden = false; $("#power").textContent = `${Math.round(b.level * 100)}%`; };
+  b.addEventListener("levelchange", show); show();
+}, () => {});
 
 // ---------- Trip state ----------
 // phase: idle | loading | preview | driving | arrived | failed. stops: places to pass on the way to place, in order.
@@ -176,15 +183,19 @@ if ("geolocation" in navigator) {
     const heading = Number.isFinite(p.coords.heading) && speed > 1 ? p.coords.heading : null;
     here = { at, accuracy: p.coords.accuracy, heading, when: Date.now(), standing: p.coords.speed != null && p.coords.speed < 1 };
     if (heading != null) course = heading;
-    here.kmh = p.coords.speed == null ? null : Math.round(speed * 3.6);
+    here.kmh = Math.round(3.6 * (p.coords.speed ?? pace(before, here)));
     if (!before && trip.phase === "idle") { renderTrip(); map.jumpTo({ center: at, zoom: 15, padding: room() }); }
-    follow(); draw(); aim(false);
+    follow(); draw(); aim(false); showSpeed();
   }, (e) => { if (e.code === 1) { denied = true; here = null; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
 } else denied = true;
 
+/** Metres per second from two positions, for when the phone gives no speed. A step smaller than the GPS error is standing still. */
+const pace = (a, b) => { const step = a ? metres(a.at, b.at) : 0; return step > Math.min(b.accuracy, 15) / 2 ? step / Math.max(0.5, (b.when - a.when) / 1000) : 0; };
+function showSpeed() { $("#speed b").textContent = lost() ? "--" : here.kmh; }
+
 /** Old positions must not look like live guidance. Standing still, the last one stays true for a while. */
 const lost = () => denied || !here || Date.now() - here.when > (here.standing ? 60000 : 10000);
-setInterval(() => { if (trip.phase === "driving") renderTurn(); }, 2000);
+setInterval(() => { showSpeed(); if (trip.phase === "driving") renderTurn(); }, 2000);
 
 async function firstFix() {
   for (let i = 0; i < 50 && !here && !denied; i++) await new Promise((r) => setTimeout(r, 200));
@@ -290,9 +301,17 @@ const me = new maplibregl.Marker({ element: el(".me") }), goal = new maplibregl.
 const carMark = new maplibregl.Marker({ element: el(".pin", {}, ico("drive")), rotationAlignment: "map", pitchAlignment: "viewport" });
 const roadSign = new maplibregl.Marker({ element: el(".road"), anchor: "top" });
 let stopMarks = [], markedStops = NONE;
+let ahead = { tracker: null, along: 0, line: NONE };
+/** The chosen route. On the way only what is still to come: the road behind the car disappears. */
+function roadAhead() {
+  const t = trip.tracker;
+  if (trip.phase !== "driving" || !t) return trip.routes[trip.chosen]?.geometry.coordinates ?? NONE;
+  if (ahead.tracker !== t || Math.abs(ahead.along - t.along) > 2) ahead = { tracker: t, along: t.along, line: t.ahead() };
+  return ahead.line;
+}
 function draw() {
   if (map.getSource("route")) {
-    const route = trip.routes[trip.chosen]?.geometry.coordinates ?? NONE, other = trip.phase === "preview" ? trip.routes[trip.chosen ? 0 : 1]?.geometry.coordinates ?? NONE : NONE;
+    const route = roadAhead(), other = trip.phase === "preview" ? trip.routes[trip.chosen ? 0 : 1]?.geometry.coordinates ?? NONE : NONE;
     if (map.getSource("route").shown !== route || map.getSource("other").shown !== other) { map.getSource("other").setData(line(other)); map.getSource("edge").setData(line(route)); map.getSource("route").setData(line(route)); map.getSource("route").shown = route; map.getSource("other").shown = other; }
   }
   if (markedStops !== trip.stops) {
@@ -364,8 +383,6 @@ function renderTurn() {
     const parts = [[arrival(), "arrival"], minutes < 60 ? [minutes, "min"] : [`${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")}`, "h"], [far, unit]];
     parts.forEach(([value, name], i) => facts[i].replaceChildren(el("b", {}, value), " ", el("small", {}, name)));
   }
-  const kmh = $("#trip .kmh");
-  if (kmh) { kmh.hidden = here?.kmh == null; kmh.textContent = `${here?.kmh ?? 0} km/h`; }
 }
 
 const stopList = () => trip.stops.length > 0 && el(".stops", {}, trip.stops.map((s) => el("div", {}, el("i"), el("span.one", {}, s.name), el("button", { ariaLabel: `Remove ${s.name}`, onclick: () => removeStop(s) }, ico("x")))));
@@ -394,8 +411,7 @@ function renderTrip() {
   else panel.replaceChildren(
     el(".more", {}, stopList() || "",
       el(".row", {}, round(settings.muted ? "Turn voice on" : "Turn voice off", settings.muted ? "mute" : "voice", toggleVoice), round("Share arrival time", "share", shareArrival),
-        el("button.soft", { onclick: askStop }, "Add stop"), el("button.big.stop", { ariaLabel: "End trip", onclick: end }, "End")),
-      el("small.kmh", { style: "text-align:center" })),
+        el("button.soft", { onclick: askStop }, "Add stop"), el("button.big.stop", { ariaLabel: "End trip", onclick: end }, "End"))),
     el("button.facts", { ariaLabel: "Trip options", onclick: () => { panel.classList.toggle("open"); aim(); } }, el("span"), el("span"), el("span"), ico("more")));
 
   const spots = ["home", "work"].map((k) => { const p = store.get(k), name = k === "home" ? "Home" : "Work";
@@ -535,20 +551,106 @@ function handsFree() {
     el("p", {}, "3. Optional: Accessibility, Touch, Call Audio Routing, Auto-Answer Calls. Turn it off again after the drive."))]);
 }
 
-// ---------- Home ----------
-function renderApps() {
-  const car = store.get("car");
-  const tile = (name, icon, colors, link) => el(typeof link === "string" ? "a" : "button", typeof link === "string" ? { href: link } : { onclick: link }, el("span", { style: `background:linear-gradient(${colors})` }, ico(icon)), name);
-  $("#apps").replaceChildren(el(".icons", {},
-    tile("Google Maps", "pin", "#5aa1ff,#1a66d8", "https://maps.google.com/"), tile("Waze", "car", "#3cc3e8,#0b84b0", "https://waze.com/ul"),
-    tile("Spotify", "music", "#3ccf6b,#128a3f", "https://open.spotify.com/"), tile("WhatsApp", "chat", "#4cd97b,#149a54", "https://wa.me/"), tile("Messages", "chat", "#6be27a,#1f9e3a", "sms:"),
-    tile("Save parking", "park", "#5aa1ff,#0a5fe0", () => { if (!here) return toast("Your position is not known yet."); store.set("car", { at: here.at, when: Date.now() }); renderApps(); toast("Parking spot saved"); }),
-    car && tile("Find my car", "car", "#ff9f45,#e0620a", `https://www.google.com/maps/dir/?api=1&destination=${car.at[1]},${car.at[0]}&travelmode=walking`),
-    tile("Settings", "gear", "#a5a5aa,#636366", openSettings)));
+// ---------- All apps, sidebar, swiping ----------
+// link: opens another app. run: something Shotgun does itself. Safari cannot tell which apps are installed.
+const parkingLink = () => { const { at } = store.get("car"); return `https://www.google.com/maps/dir/?api=1&destination=${at[1]},${at[0]}&travelmode=walking`; };
+function saveParking() {
+  if (!here) return toast("Your position is not known yet.");
+  store.set("car", { at: here.at, when: Date.now() }); if (body.dataset.page === "apps") renderApps(); renderSidebar(); toast("Parking spot saved");
 }
+const APPS = [
+  { name: "Spotify", icon: "music", colors: "#3ccf6b,#128a3f", link: "https://open.spotify.com/" }, { name: "Apple Music", icon: "music", colors: "#fb5c74,#e01f35", link: "music://" },
+  { name: "Google Maps", icon: "pin", colors: "#5aa1ff,#1a66d8", link: "https://maps.google.com/" }, { name: "Waze", icon: "car", colors: "#3cc3e8,#0b84b0", link: "https://waze.com/ul" },
+  { name: "WhatsApp", icon: "chat", colors: "#4cd97b,#149a54", link: "https://wa.me/" }, { name: "Save parking", icon: "park", colors: "#5aa1ff,#0a5fe0", run: saveParking },
+  { name: "Find my car", icon: "car", colors: "#ff9f45,#e0620a", link: parkingLink, when: () => store.get("car") },
+  { name: "Settings", icon: "gear", colors: "#a5a5aa,#636366", run: () => openSettings() },
+  { name: "YouTube Music", icon: "play", colors: "#ff5a5a,#cc1420", link: "https://music.youtube.com/" }, { name: "Podcasts", icon: "mic", colors: "#c67bf0,#8540c2", link: "podcasts://" },
+  { name: "Messages", icon: "chat", colors: "#6be27a,#1f9e3a", link: "sms:" }, { name: "Telegram", icon: "centre", colors: "#5cc0f0,#1c78b3", link: "tg://" },
+  { name: "Gojek", icon: "shop", colors: "#35c759,#007a1a", link: "gojek://" }, { name: "Grab", icon: "food", colors: "#2fc46e,#00753d", link: "grab://" },
+  { name: "Edit sidebar", icon: "apps", colors: "#8583f0,#5856d6", run: () => editSidebar() }];
+const usable = () => APPS.filter((a) => !a.when || a.when());
+const PER_PAGE = 8;
+const pageCount = () => Math.ceil(usable().length / PER_PAGE);
+const launch = (a, tag, ...inside) => (a.run ? el("button" + tag, { onclick: a.run, ariaLabel: a.name }, ...inside) : el("a" + tag, { href: typeof a.link === "function" ? a.link() : a.link, ariaLabel: a.name, draggable: false }, ...inside));
+
+function renderApps() {
+  appPage = Math.min(appPage, pageCount() - 1);
+  $("#apps").replaceChildren(el(".icons", {}, usable().slice(appPage * PER_PAGE, (appPage + 1) * PER_PAGE).map((a) => launch(a, "", el("span", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon)), a.name))));
+  renderDots();
+}
+function renderDots() {
+  const page = body.dataset.page, now = page === "dash" ? 0 : appPage + 1;
+  $("#dots").hidden = page !== "dash" && page !== "apps";
+  $("#dots").replaceChildren(...Array.from({ length: pageCount() + 1 }, (_, i) => el(i === now ? "i.now" : "i")));
+}
+
+/** The apps the driver added, under Maps, Music and Phone. The list scrolls when it is longer than the screen. */
+function renderSidebar() {
+  document.querySelectorAll("#side [data-extra]").forEach((e) => e.remove());
+  const chosen = settings.sidebar ?? [];
+  $("#side").append(...chosen.map((n) => usable().find((a) => a.name === n)).filter(Boolean).map((a) => { const b = launch(a, "", el("span.app", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon))); b.dataset.extra = ""; return b; }));
+  sideMore();
+}
+function sideMore() { const s = $("#side"); s.classList.toggle("more", s.scrollHeight - s.clientHeight - s.scrollTop > 6 || s.scrollWidth - s.clientWidth - s.scrollLeft > 6); }
+$("#side").addEventListener("scroll", sideMore, { passive: true });
+new ResizeObserver(sideMore).observe($("#side"));
+function editSidebar() {
+  form("Edit sidebar", () => [el("p.dim", { style: "grid-column:1/-1;padding:0 8px" }, "Maps, Music and Phone always stay. Added apps come below them, in the order you tap."),
+    ...APPS.filter((a) => a.name !== "Edit sidebar").map((a) => {
+      const mark = el("span", { style: "margin-left:auto;display:grid" }), on = () => (settings.sidebar ?? []).includes(a.name);
+      const show = () => { tile.setAttribute("aria-pressed", on()); mark.replaceChildren(ico(on() ? "check" : "plus")); };
+      const tile = el("button.tile", { ariaLabel: a.name, onclick: () => { settings.sidebar = on() ? settings.sidebar.filter((n) => n !== a.name) : [...(settings.sidebar ?? []), a.name]; save(); renderSidebar(); show(); } },
+        el("span.badge", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon)), a.name, mark);
+      show();
+      return tile;
+    })]);
+}
+
+// The dashboard and the app pages lie side by side. From the dashboard both directions lead to the apps.
+let pull = null, pulledAt = 0;
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const pulled = () => $(body.dataset.page === "dash" ? "#drive" : "#apps");
+function turnPage(step) {
+  const from = body.dataset.page;
+  if (from === "dash") { appPage = 0; go("apps"); }
+  else if (from !== "apps") return;
+  else if (appPage + step < 0) go("dash");
+  else if (appPage + step >= pageCount()) return;
+  else { appPage += step; renderApps(); }
+  if (!calm.matches) pulled().animate([{ transform: `translateX(${step * 45}%)`, opacity: 0.2 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,.9,.3,1)" });
+}
+const stage = $("#stage");
+stage.addEventListener("pointerdown", (e) => { pull = ["dash", "apps"].includes(body.dataset.page) && e.isPrimary ? { x: e.clientX, y: e.clientY, dx: 0, on: false } : null; });
+stage.addEventListener("pointermove", (e) => {
+  if (!pull) return;
+  pull.dx = e.clientX - pull.x;
+  if (!pull.on) {
+    if (Math.abs(e.clientY - pull.y) > 12 && Math.abs(e.clientY - pull.y) > Math.abs(pull.dx)) return void (pull = null);
+    if (Math.abs(pull.dx) < 12) return;
+    pull.on = true;
+    stage.setPointerCapture(e.pointerId);
+  }
+  if (!calm.matches) pulled().style.transform = `translateX(${pull.dx}px)`;
+});
+function letGo(e) {
+  const p = pull;
+  pull = null;
+  if (!p?.on) return;
+  pulledAt = Date.now();
+  const page = pulled();
+  page.style.transform = "";
+  if (e.type === "pointerup" && Math.abs(p.dx) > 50) turnPage(p.dx < 0 ? 1 : -1);
+  else if (!calm.matches) page.animate([{ transform: `translateX(${p.dx}px)` }, { transform: "none" }], { duration: 260, easing: "cubic-bezier(.2,.9,.3,1)" });
+}
+stage.addEventListener("pointerup", letGo); stage.addEventListener("pointercancel", letGo);
+// The end of a swipe is no tap on the button under the finger.
+stage.addEventListener("click", (e) => { if (Date.now() - pulledAt < 350) { e.preventDefault(); e.stopPropagation(); } }, true);
+document.addEventListener("keydown", (e) => { if (!document.querySelector("dialog[open]") && !e.target.matches("input")) { if (e.key === "ArrowRight") turnPage(1); if (e.key === "ArrowLeft") turnPage(-1); } });
+
 function openSettings() {
   form("Settings", (close) => [
     el("button.tile", { onclick: () => { settings.driver = settings.driver === "right" ? "left" : "right"; save(); close(); aim(); } }, badge("car", "#0a6fe8"), el("div", {}, "Driver sits on the " + settings.driver, el("small", {}, "Tap to change the dock side"))),
+    el("button.tile", { onclick: editSidebar }, badge("apps", "#5856d6"), el("div", {}, "Edit sidebar", el("small", {}, "Put more apps next to Maps, Music and Phone"))),
     ...["home", "work"].filter((k) => store.get(k)).map((k) => el("button.tile", { onclick: () => { store.set(k, null); renderTrip(); close(); } }, badge(k, "#636366"), el("div", {}, `Forget ${k}`, el("small.one", {}, store.get(k).name)))),
     el("button.tile", { onclick: () => { store.set("recents", null); close(); toast("Recent places cleared"); } }, badge("x", "#636366"), "Clear recent places"),
     store.get("tomtom") && el("button.tile", { onclick: () => { store.set("tomtom", null); showTraffic(); close(); } }, badge("lights", "#636366"), "Remove the traffic key"),
@@ -557,5 +659,5 @@ function openSettings() {
   ]);
 }
 
-save(); go("dash"); renderTrip(); renderCalls();
+save(); go("dash"); renderTrip(); renderCalls(); renderSidebar();
 startMusic(() => go("music"));

@@ -47,12 +47,12 @@ async function pick(page, words) {
 }
 /** Nothing may hang off the screen or be too small to hit. */
 async function fits(page, where) {
-  const bad = await page.evaluate(() => [...document.querySelectorAll("button,a,input,h2,b,small")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest("#credit,.lists,#near,.scroll,#results") && !(document.querySelector("dialog[open]") && !e.closest("dialog")))
+  const bad = await page.evaluate(() => [...document.querySelectorAll("button,a,input,h2,b,small")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest("#credit,.lists,#near,.scroll,#results,[data-extra]") && !(document.querySelector("dialog[open]") && !e.closest("dialog")))
     .map((e) => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width && (r.left < -1 || r.top < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || (/^(BUTTON|A)$/.test(e.tagName) && (r.height < 44 || r.width < 44))))
     .map(([e, r]) => `${e.tagName} ${e.ariaLabel || e.textContent.slice(0, 30)} ${[r.left, r.top, r.right, r.bottom].map(Math.round)}`));
   assert.deepEqual(bad, [], where);
   // Every button must really be the thing under the finger, near its edges too.
-  const covered = await page.evaluate(() => [...document.querySelectorAll("button,a")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.disabled && !e.closest("[inert],#credit,.lists,#near,.scroll,#results") && !(document.querySelector("dialog[open]") && !e.closest("dialog"))).filter((e) => {
+  const covered = await page.evaluate(() => [...document.querySelectorAll("button,a")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.disabled && !e.closest("[inert],#credit,.lists,#near,.scroll,#results,[data-extra]") && !(document.querySelector("dialog[open]") && !e.closest("dialog"))).filter((e) => {
     const r = e.getBoundingClientRect(); return [[.5, .5], [.5, .1], [.5, .9], [.15, .5], [.85, .5]].some(([x, y]) => !e.contains(document.elementFromPoint(r.left + r.width * x, r.top + r.height * y)));
   }).map((e) => e.ariaLabel || e.textContent));
   assert.deepEqual(covered, [], where + ": covered buttons");
@@ -67,6 +67,8 @@ async function noteClear(page, where) {
     [toast.hidden, toast.textContent] = was; return hits; });
   assert.deepEqual(hit, [], where + ": a note covers");
 }
+/** A finger that moves sideways over the page. */
+async function swipe(page, dx) { const { width, height } = page.viewportSize(), x = width / 2 - dx / 2, y = height * 0.45; await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(x + dx * i / 8, y + i); await page.mouse.up(); await wait(450); }
 /** Round buttons need air: between each other and to the edge of their card. */
 async function airy(page, where) {
   const tight = await page.evaluate(() => { const card = document.querySelector("#plan").getBoundingClientRect(), c = [...document.querySelectorAll("#quick .chip span")].map((e) => e.getBoundingClientRect());
@@ -103,7 +105,7 @@ const tests = {
     const half = Math.floor(road.length / 2), seen = new Set();
     for (let i = 0; i < half; i += 2) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(120); seen.add(await turn.locator("span").first().textContent()); }
     assert.ok(seen.size >= 2, "instructions should change: " + [...seen]);
-    await wait(1200); await shot("drive-moving"); await carVisible(page, "moving"); assert.ok(await page.locator(".maplibregl-map").count());
+    await wait(1200); await shot("drive-moving"); assert.ok(Number(await page.locator("#speed b").textContent()) > 5, "the speed shows"); await carVisible(page, "moving"); assert.ok(await page.locator(".maplibregl-map").count());
     await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await wait(500); await shot("drive-strip"); await fits(page, "music while driving"); await page.locator("#strip").tap();
     await button(page, "Dashboard").tap(); await wait(1500); await shot("dash-driving"); await fits(page, "dashboard driving"); await noteClear(page, "dashboard"); await carVisible(page, "dashboard"); await button(page, "Open Maps").tap();
     const first = road, off = [road[half][0] - 0.0027, road[half][1] - 0.0027];
@@ -209,6 +211,25 @@ const tests = {
     const { page, shot, done } = await open({ permissions: [] });
     await page.getByText("Location is off").waitFor(); await shot("odd-no-location"); await fits(page, "no location");
     await pick(page, "Pakuwon Mall"); await page.getByText("no starting point").waitFor();
+    await done();
+  },
+  async "sidebar and swiping"() {
+    const { page, shot, done } = await open();
+    await wait(2500); assert.match(await page.locator("#speed b").textContent(), /^(0|--)$/);
+    const on = () => page.evaluate(() => document.body.dataset.page), link = (n) => page.locator("#apps").getByRole("link", { name: n, exact: true });
+    for (const dx of [300, -300]) { await swipe(page, dx); assert.equal(await on(), "apps", "both directions open the apps"); await button(page, "Dashboard").tap(); }
+    await swipe(page, 30); assert.equal(await on(), "dash", "a small move is no swipe");
+    await swipe(page, -300); await link("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
+    await swipe(page, -300); await link("Podcasts").waitFor(); await shot("apps-2"); await fits(page, "apps 2");
+    await swipe(page, -300); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 300); await link("Spotify").waitFor(); await swipe(page, 300); assert.equal(await on(), "dash");
+    await page.keyboard.press("ArrowRight"); await page.keyboard.press("ArrowRight"); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
+    const row = (n) => page.locator("#form").getByRole("button", { name: n, exact: true });
+    for (const n of ["Spotify", "Save parking", "Waze", "WhatsApp"]) await row(n).tap(); await shot("sidebar-edit"); await fits(page, "edit sidebar"); await button(page, "Close").tap();
+    await button(page, "Dashboard").tap(); const extra = page.locator("#side [data-extra]"); assert.equal(await extra.count(), 4);
+    await fits(page, "full sidebar"); await shot("sidebar-full"); await extra.nth(1).tap(); await page.getByText("Parking spot saved").waitFor(); await extra.last().scrollIntoViewIfNeeded(); await wait(300); await shot("sidebar-scrolled");
+    await page.setViewportSize({ width: 390, height: 844 }); await wait(700); await shot("sidebar-portrait"); await fits(page, "sidebar portrait"); await swipe(page, -200); await wait(300); await shot("apps-portrait"); await fits(page, "apps portrait");
+    await page.reload(); assert.equal(await extra.count(), 4, "kept after a restart");
+    await allApps(page); await page.locator("#apps").getByRole("button", { name: "Settings" }).tap(); await page.getByRole("button", { name: /Edit sidebar/ }).tap(); await row("Waze").tap(); await button(page, "Close").tap(); assert.equal(await extra.count(), 3);
     await done();
   },
   async "calls and settings"() {

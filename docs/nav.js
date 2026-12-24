@@ -89,6 +89,12 @@ export class Tracker {
     return bearing(this.pointAt(from), this.pointAt(from + 20));
   }
 
+  /** The part of the route that is still to come, from the car on. */
+  ahead() {
+    const next = this.at.findIndex((x) => x > this.along);
+    return next < 0 ? [] : [this.pointAt(this.along), ...this.points.slice(next)];
+  }
+
   pointAt(d) {
     d = Math.min(Math.max(0, d), this.length);
     const i = Math.max(1, this.at.findIndex((x) => x >= d));

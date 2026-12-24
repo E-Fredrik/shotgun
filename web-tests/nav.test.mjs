@@ -20,6 +20,13 @@ test("next turn, distance and the turn after it follow the car", () => {
   assert.ok(Math.abs(p.heading - 90) < 2);
   assert.equal(t.update(at(300, 699)).step.icon, "flag");
 });
+test("the road behind the car is gone from the line", () => {
+  const t = lShape();
+  assert.equal(t.ahead().length, 4, "nothing driven yet");
+  t.update(at(3, 100)); assert.ok(Math.abs(t.ahead()[0][1] - at(0, 100)[1]) < 1e-6); assert.equal(t.ahead().length, 4);
+  t.update(at(100, 500)); assert.equal(t.ahead().length, 3); assert.deepEqual(t.ahead().slice(1), [at(300, 500), at(300, 700)]);
+  t.update(at(300, 700)); assert.ok(t.ahead().length < 2);
+});
 test("leaving the road shows, and a road used twice does not jump ahead", () => {
   const t = lShape(); t.update(at(0, 300));
   assert.ok(t.update(at(-120, 300)).off > 100);

@@ -58,7 +58,7 @@ body[data-page=calls][data-night]::before { background: #000; } body[data-page=c
 body[data-page=calls][data-night] :is(.tile, #strip) { background: #1c1c1e; }
 body[data-page=music] #music { display: block; }
 body[data-page=calls] #calls, body[data-page=apps] #apps { display: grid; }
-#calls { align-content: start; } #apps { align-content: safe center; }
+#calls { align-content: start; } #apps { align-content: safe center; overflow: visible; }
 
 #plan { padding: 14px; display: flex; flex-direction: column; justify-content: center; gap: 16px; min-width: 0; min-height: 0; }
 #where { display: flex; gap: 10px; align-items: center; min-height: 50px; padding: 0 16px; font-size: 19px; border-radius: 25px; background: var(--lift); }
@@ -99,6 +99,14 @@ body:is([data-page=dash], [data-page=drive]) #strip { display: none; }
 
 #mapcard { container-type: size; position: relative; border-radius: 16px; overflow: hidden; background: #f3f1ec; min-width: 0; min-height: 0; }
 #map { position: absolute; inset: 0; }
+/* How fast the car goes, always on the map. On the dashboard in the corner, in Maps above the round buttons. */
+#speed { position: absolute; left: 10px; top: 10px; width: 56px; height: 56px; border-radius: 16px; background: var(--bar); box-shadow: var(--shadow); display: grid; align-content: center; justify-items: center; line-height: 1; pointer-events: none; }
+#speed b { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+#speed small { font-size: 12px; font-weight: 600; margin-top: 2px; }
+body[data-page=drive] #speed { left: auto; top: auto; right: calc(var(--sr) - 1px); bottom: calc(var(--sb) + 150px); }
+body[data-page=drive]:has(#centre[hidden]) #speed { bottom: calc(var(--sb) + 88px); }
+body[data-page=drive][data-phase=driving] #speed { bottom: calc(var(--sb) + 220px); }
+body[data-page=drive][data-phase=driving]:has(#centre[hidden]) #speed { bottom: calc(var(--sb) + 158px); }
 #open-map { position: absolute; inset: 0; border-radius: inherit; }
 #open-map:active { transform: none; background: rgb(0 0 0 / .12); }
 body:not([data-page=dash]) #open-map, body[data-page=dash] #tools { display: none; }
@@ -167,6 +175,18 @@ body[data-page=dash] .board, body:not([data-page=dash]) .grid { display: none; }
 .music { background: linear-gradient(#fb5c74, #fa233b); } .phone { background: linear-gradient(#5fd86f, #1f9e3a); }
 #dock button[aria-current] .app { box-shadow: 0 0 0 2.500px var(--dock-ring); }
 #dock i { flex: 1; }
+/* Maps, Music, Phone and what the driver added. Scrolls when it gets longer than the strip. */
+#dock { gap: 8px; }
+#side { display: flex; min-width: 0; min-height: 0; overflow: auto; scrollbar-width: none; overscroll-behavior: contain; flex: 1; }
+#side::-webkit-scrollbar { display: none; }
+#side > * { flex: 1 0 66px; display: grid; place-items: center; min-height: 56px; }
+#side.more { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); }
+#power { font-size: 13px; font-weight: 600; color: inherit; }
+#dots { position: fixed; left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 9px); display: flex; justify-content: center; gap: 7px; pointer-events: none; }
+#dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--text); opacity: .28; }
+#dots .now { opacity: .85; }
+/* Sideways belongs to turning the page. */
+body:is([data-page=dash], [data-page=apps]) #stage { touch-action: pan-y; }
 #clock { font-size: 20px; font-weight: 600; text-align: center; font-variant-numeric: tabular-nums; }
 
 /* Portrait: what to do on top, the map, the player, the strip at the bottom. */
@@ -177,7 +197,7 @@ body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 
 #mapcard { flex: 1; }
 #playing { order: 3; flex: none; height: 122px; }
 #dock { left: 0; right: 0; bottom: 0; height: calc(max(var(--b), 10px) + 66px); padding: 5px 14px max(var(--b), 10px); justify-content: space-around; }
-#dock i, #clock { display: none; }
+#dock i, #clock, #dock #power { display: none; }
 
 @media (orientation: landscape) {
   body { --st: calc(var(--t) + 10px); --sr: calc(var(--r) + 82px); --sb: max(var(--b), 10px); --sl: max(var(--l), 10px); --panel: min(330px, 42vw); }
@@ -186,6 +206,8 @@ body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 
   body[data-page=drive] #trip { width: var(--panel); right: auto; bottom: var(--sb); }
   body[data-page=drive] #tools, body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 14px); }
   body[data-page=drive] #credit { text-align: right; bottom: 3px; }
+  body[data-page=drive] #speed, body[data-page=drive][data-phase=driving] #speed { bottom: calc(var(--sb) + 138px); }
+  body[data-page=drive]:has(#centre[hidden]) #speed, body[data-page=drive][data-phase=driving]:has(#centre[hidden]) #speed { bottom: calc(var(--sb) + 76px); }
   body:not([data-page=drive]) #drive { display: grid; gap: 10px; grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 37fr) minmax(0, 57fr); }
   #mapcard { grid-area: 1 / 2 / 3 / 3; }
   #plan { grid-area: 1 / 1; } #playing { grid-area: 2 / 1; height: auto; order: 0; }
@@ -195,9 +217,16 @@ body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 
   #dock { left: auto; right: 0; top: 0; bottom: 0; height: auto; width: calc(var(--r) + 72px); padding: calc(var(--t) + 12px) var(--r) max(var(--b), 8px) 0; flex-direction: column; gap: 6px; justify-content: flex-start; }
   body[data-driver=left] #dock { right: auto; left: 0; width: calc(var(--l) + 72px); padding-left: var(--l); padding-right: 0; }
   #dock i, #clock { display: block; }
-  #clock { margin-bottom: 8px; }
+  #dock i { flex: 1 0 0; }
+  #side { flex: 0 1 auto; flex-direction: column; gap: 6px; padding: 3px 0; width: 100%; }
+  #side > * { flex: none; width: 100%; }
+  #side.more { -webkit-mask-image: linear-gradient(#000 84%, transparent); mask-image: linear-gradient(#000 84%, transparent); }
+  #dots { bottom: calc(var(--sb) - 13px); }
+  #clock { margin-bottom: 4px; }
+  #dock #power:not([hidden]) { display: block; }
   /* At the top beside the turn: there it covers no button and not the car. */
   body #toast { bottom: auto; top: var(--st); left: auto; right: calc(var(--sr) + 6px); transform: none; max-width: min(300px, 36vw); font-size: 16px; }
+  body[data-page=drive] .road { max-width: 200px; }
   body[data-phase=driving]:not([data-page=dash], [data-page=drive]) #toast { top: calc(var(--st) + 64px); }
 }
 
@@ -250,7 +279,7 @@ input::placeholder { color: var(--dim); }
 @media (orientation: landscape) { .dial { grid-template-columns: 1fr 1fr; } }
 .pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .pad button { min-height: 58px; font-size: 27px; border-radius: 29px; background: var(--lift); }
-.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 26px 12px; padding: 6px 0; }
+.icons { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 8px; padding: 6px 0; }
 .icons > * { display: grid; justify-items: center; align-content: start; gap: 6px; font-size: 14px; text-align: center; text-decoration: none; }
 .icons span { width: 66px; height: 66px; border-radius: 16px; display: grid; place-items: center; color: #fff; box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .35), 0 2px 8px rgb(0 0 0 / .18); }
 .icons .ico { width: 36px; height: 36px; }
@@ -267,6 +296,7 @@ dialog[open] { display: flex; flex-direction: column; gap: 10px; }
 #form h2 { flex: 1; font-size: 24px; }
 #toast { pointer-events: none; position: fixed; z-index: 9; left: 50%; bottom: calc(max(var(--b), 10px) + 78px); transform: translateX(-50%); padding: 14px 22px; border-radius: 22px; width: max-content; max-width: 88vw; font-weight: 600; background: rgb(22 22 24 / .92); color: #fff; box-shadow: var(--shadow); }
 
+@media (orientation: landscape) { body[data-page=apps] #toast { top: auto; bottom: calc(var(--sb) + 4px); max-width: 60vw; } }
 /* Portrait: over the map, clear of the buttons below it. */
 @media (orientation: portrait) {
   body[data-page=dash] #toast { bottom: calc(var(--sb) + 146px); }
