@@ -72,18 +72,20 @@ async function findRoutes(points) {
 }
 async function askRoutes(points, extra) {
   const path = points.map((p) => p.map((n) => n.toFixed(6)).join(",")).join(";");
-  let offline = true;
-  // Two free servers with the same answers. The second one is the spare.
-  for (const base of ["https://router.project-osrm.org/route/v1/driving/", "https://routing.openstreetmap.de/routed-car/route/v1/driving/"]) {
-    try {
-      const r = await fetch(`${base}${path}?overview=full&geometries=geojson&steps=true&alternatives=${points.length === 2}${extra}`, { signal: AbortSignal.timeout(10000) });
-      const j = await r.json();
-      // The server moves far-off points to the nearest road. Across a sea that is no real answer.
-      if (j.code === "NoRoute" || (j.code === "Ok" && j.waypoints.some((w) => w.distance > 5000))) { offline = false; break; }
-      if (j.code === "Ok" && j.routes[0].geometry.coordinates.length > 1) return j.routes;
-    } catch {}
-  }
-  throw new Error(offline ? "Could not get a route. Check your internet connection." : "No road route to this place.");
+  const ask = async (base, wait) => {
+    await new Promise((r) => setTimeout(r, wait));
+    const r = await fetch(`${base}${path}?overview=full&geometries=geojson&steps=true&alternatives=${points.length === 2}${extra}`, { signal: AbortSignal.timeout(12000) });
+    const j = await r.json();
+    // The server moves far-off points to the nearest road. Across a sea that is no real answer.
+    if (j.code === "NoRoute" || (j.code === "Ok" && j.waypoints.some((w) => w.distance > 5000))) return null;
+    if (j.code !== "Ok" || j.routes[0].geometry.coordinates.length < 2) throw new Error(j.code);
+    return j.routes;
+  };
+  // Two free servers with the same answers. When the first is slow, the second one is asked too and the quicker one wins.
+  const routes = await Promise.any([ask("https://router.project-osrm.org/route/v1/driving/", 0), ask("https://routing.openstreetmap.de/routed-car/route/v1/driving/", 2500)])
+    .catch(() => { throw new Error("Could not get a route. Check your internet connection."); });
+  if (!routes) throw new Error("No road route to this place.");
+  return routes;
 }
 
 const track = () => new Tracker(trip.routes[trip.chosen], trip.stops.map((s) => s.name));
@@ -154,7 +156,7 @@ function say(text) {
   speechSynthesis.speak(u);
 }
 const stopTalking = () => canTalk && speechSynthesis.cancel();
-$("#mute").onclick = () => { settings.muted = !settings.muted; if (settings.muted) stopTalking(); save(); renderTrip(); };
+function toggleVoice() { settings.muted = !settings.muted; if (settings.muted) stopTalking(); save(); renderTrip(); }
 
 // ---------- Position and screen ----------
 if ("geolocation" in navigator) {
@@ -165,11 +167,10 @@ if ("geolocation" in navigator) {
     const heading = Number.isFinite(p.coords.heading) && speed > 1 ? p.coords.heading : null;
     here = { at, accuracy: p.coords.accuracy, heading, when: Date.now(), standing: p.coords.speed != null && p.coords.speed < 1 };
     if (heading != null) course = heading;
-    $("#speed").hidden = p.coords.speed == null;
-    $("#speed b").textContent = Math.round(speed * 3.6);
+    here.kmh = p.coords.speed == null ? null : Math.round(speed * 3.6);
     if (!before && trip.phase === "idle") { renderTrip(); map.jumpTo({ center: at, zoom: 15, padding: room() }); }
     follow(); draw(); aim(false);
-  }, (e) => { if (e.code === 1) { denied = true; here = null; $("#speed").hidden = true; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
+  }, (e) => { if (e.code === 1) { denied = true; here = null; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
 } else denied = true;
 
 /** Old positions must not look like live guidance. Standing still, the last one stays true for a while. */
@@ -180,13 +181,27 @@ async function firstFix() {
   for (let i = 0; i < 50 && !here && !denied; i++) await new Promise((r) => setTimeout(r, 200));
   return here?.at;
 }
-let lock;
+let lock, refusals = 0, touched = false;
+/** Keeps the screen on. After coming back from another app, iOS can refuse this until the screen is touched once
+    (webkit.org/b/255363). So: ask again and again, and tell the driver when a touch is needed. */
 async function keepAwake() {
-  if (document.hidden || (lock && !lock.released)) return;
-  try { lock = await navigator.wakeLock?.request("screen"); } catch {}
+  if (document.hidden || !navigator.wakeLock || (lock && !lock.released)) return;
+  try {
+    lock = await navigator.wakeLock.request("screen");
+    lock.addEventListener("release", () => setTimeout(keepAwake, 500));
+    if (refusals > 1) $("#toast").hidden = true;
+    refusals = 0;
+  } catch {
+    if (++refusals === 2 && !touched) toast("Tap the screen once so it stays on", 60000);
+    // A touch did not help either: say what does, once.
+    else if (touched && refusals > 2 && refusals < 1000) { refusals = 1000; toast("Your iPhone may turn the screen off. Set Auto-Lock to Never while you drive", 9000); }
+  }
 }
-document.addEventListener("visibilitychange", keepAwake);
-document.addEventListener("click", keepAwake);
+document.addEventListener("pointerdown", () => (touched = true), true);
+document.addEventListener("visibilitychange", () => { touched = false; refusals = 0; });
+for (const e of ["visibilitychange", "pointerdown", "click"]) document.addEventListener(e, keepAwake);
+for (const e of ["pageshow", "focus"]) window.addEventListener(e, keepAwake);
+setInterval(keepAwake, 5000);
 
 // ---------- Map ----------
 // Light by day because it is easier to read in the sun. 6:00 to 18:00 is right near the equator.
@@ -222,15 +237,14 @@ map.on("style.load", () => {
   draw();
 });
 // A finger on the map stops the following until the driver asks for it again.
-for (const e of ["dragstart", "rotatestart", "pitchstart", "zoomstart"]) map.on(e, (x) => { if (x.originalEvent) { following = false; $("#centre").classList.remove("on"); } });
-$("#centre").onclick = () => { following = true; $("#centre").classList.add("on"); aim(); };
+for (const e of ["dragstart", "rotatestart", "pitchstart", "zoomstart"]) map.on(e, (x) => { if (x.originalEvent) { following = false; $("#centre").hidden = false; } });
+$("#centre").onclick = () => { following = true; aim(); };
 
 // ---------- Traffic ----------
 // Live traffic is not free without an account anywhere. TomTom's free plan needs only an email address.
 function showTraffic(before = firstLabel()) {
   const key = store.get("tomtom"), on = !!key && settings.traffic !== false;
-  $("#traffic").classList.toggle("on", on);
-  $("#traffic").setAttribute("aria-pressed", on);
+  for (const b of document.querySelectorAll("[aria-label=Traffic]")) b.setAttribute("aria-pressed", on);
   for (const [id, path] of [["flow", "flow/relative-delay"], ["incidents", "incidents/s3"]]) {
     if (map.getLayer(id)) map.removeLayer(id);
     if (map.getSource(id)) map.removeSource(id);
@@ -244,7 +258,7 @@ setInterval(() => { if (!document.hidden && store.get("tomtom") && settings.traf
 map.on("error", (e) => {
   if (["flow", "incidents"].includes(e.sourceId) && [401, 403].includes(e.error?.status) && store.get("tomtom")) { store.set("tomtom", null); showTraffic(); toast("TomTom did not accept that key"); }
 });
-$("#traffic").onclick = () => {
+function askTraffic() {
   if (store.get("tomtom")) { settings.traffic = settings.traffic === false; save(); showTraffic(); return; }
   const centre = map.getCenter();
   form("Live traffic", (close) => {
@@ -259,11 +273,12 @@ $("#traffic").onclick = () => {
         store.set("tomtom", k); settings.traffic = true; save(); showTraffic(); close();
       } }, "Save")))];
   });
-};
+}
 
 const NONE = [];
 const me = new maplibregl.Marker({ element: el(".me") }), goal = new maplibregl.Marker({ color: "#e5352d" });
 const carMark = new maplibregl.Marker({ element: el(".pin", {}, ico("drive")), rotationAlignment: "map", pitchAlignment: "viewport" });
+const roadSign = new maplibregl.Marker({ element: el(".road"), anchor: "top" });
 let stopMarks = [], markedStops = NONE;
 function draw() {
   if (map.getSource("route")) {
@@ -278,40 +293,30 @@ function draw() {
   trip.place ? goal.setLngLat(trip.place.at).addTo(map) : goal.remove();
   const driving = trip.phase === "driving";
   const spot = driving && trip.now?.off < 40 ? trip.now.point : here?.at;
+  const road = driving && trip.now?.off < 40 ? trip.now.road : "";
+  if (road && spot) { roadSign.getElement().textContent = road; roadSign.setLngLat(spot).addTo(map); } else roadSign.remove();
   if (!spot) { me.remove(); carMark.remove(); return; }
   (driving ? me : carMark).remove();
   (driving ? carMark.setRotation(course) : me).setLngLat(spot).addTo(map);
 }
-/** The part of the map that no panel covers. */
-function room() {
-  const W = innerWidth, H = innerHeight, wide = W > H, dock = $("#dock").getBoundingClientRect();
-  const pad = { top: 20, bottom: 20, left: 20, right: 20 };
-  if (body.dataset.page !== "drive") return pad;
-  if (wide) {
-    const panel = $("#panel").getBoundingClientRect();
-    for (const r of [panel, dock]) r.left < W / 2 ? (pad.left = Math.max(pad.left, r.right + 10)) : (pad.right = Math.max(pad.right, W - r.left + 10));
-    return pad;
-  }
-  const top = [$("#where"), $("#quick"), $("#turn")].map((e) => e.getBoundingClientRect().bottom), low = [$("#playing"), $("#sheet"), $("#trip")].map((e) => e.getBoundingClientRect().top).filter(Boolean);
-  pad.top = Math.max(...top, 0) + 12; pad.bottom = H - Math.min(...low, dock.top) + 12;
-  return pad;
-}
+/** Room for the arrival bar at the bottom of the map. */
+const room = () => ({ top: 10, left: 10, right: 10, bottom: $("#trip").hidden ? 24 : $("#trip").offsetHeight + 28 });
 function aim(moved = true) {
   if (!following) return;
-  $("#centre").classList.add("on");
-  const pad = room(), h = innerHeight;
+  $("#centre").hidden = true;
+  const pad = room(), h = $("#mapcard").clientHeight;
   if (trip.phase === "driving" && here) {
     // The car sits low on the map, so more of the road ahead is visible.
     const free = h - pad.top - pad.bottom;
-    map.easeTo({ center: trip.now?.off < 40 ? trip.now.point : here.at, bearing: course, pitch: 50, zoom: 17.2 - Math.min(2, speed / 15), padding: { ...pad, top: pad.top + free * 0.4 }, duration: 1000, easing: (t) => t });
+    map.easeTo({ center: trip.now?.off < 40 ? trip.now.point : here.at, bearing: course, pitch: 50, zoom: 17.2 - Math.min(2, speed / 15), padding: { ...pad, top: pad.top + free * 0.22 }, duration: 1000, easing: (t) => t });
   } else if (trip.phase === "preview" && moved) {
     const box = new maplibregl.LngLatBounds();
     trip.routes.forEach((r) => r.geometry.coordinates.forEach((c) => box.extend(c)));
     map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });
-    map.fitBounds(box, { padding: Object.fromEntries(Object.entries(pad).map(([k, v]) => [k, v + 24])), bearing: 0, pitch: 0, duration: 700 });
+    map.fitBounds(box, { padding: Object.fromEntries(Object.entries(pad).map(([k, v]) => [k, v + 30])), bearing: 0, pitch: 0, duration: 700 });
   } else if (here && ["idle", "arrived"].includes(trip.phase)) map.easeTo({ center: here.at, bearing: 0, pitch: 0, padding: pad, ...(moved ? { zoom: 15 } : {}), duration: 600 });
 }
-new ResizeObserver(() => { map.resize(); aim(); }).observe($("#stage"));
+new ResizeObserver(() => { map.resize(); aim(); }).observe($("#mapcard"));
 
 // ---------- Trip views ----------
 const googleMaps = (p, stops = []) => "https://www.google.com/maps/dir/?" + new URLSearchParams({ api: 1, destination: `${p.at[1]},${p.at[0]}`, ...(stops.length ? { waypoints: stops.map((s) => `${s.at[1]},${s.at[0]}`).join("|") } : {}), travelmode: "driving", dir_action: "navigate" });
@@ -335,8 +340,10 @@ function renderTurn() {
   const then = $("#turn small");
   then.hidden = !p.then;
   if (p.then) then.replaceChildren("then", ico(p.then.icon), el("span.one", {}, p.then.text));
-  const facts = document.querySelectorAll("#trip .facts b");
-  if (facts.length) { facts[0].textContent = arrival(); facts[1].textContent = duration(p.time); facts[2].textContent = distance(p.left); }
+  const facts = document.querySelectorAll("#trip .facts span");
+  if (facts.length) { facts[0].textContent = `${arrival()} arrival`; facts[1].textContent = duration(p.time); facts[2].textContent = distance(p.left); }
+  const kmh = $("#trip .kmh");
+  if (kmh) { kmh.hidden = here?.kmh == null; kmh.textContent = `${here?.kmh ?? 0} km/h`; }
 }
 
 const stopList = () => trip.stops.length > 0 && el(".stops", {}, trip.stops.map((s) => el("div", {}, el("i"), el("span.one", {}, s.name), el("button", { ariaLabel: `Remove ${s.name}`, onclick: () => removeStop(s) }, ico("x")))));
@@ -344,13 +351,11 @@ const askStop = () => openSearch("Add a stop", addStop);
 
 function renderTrip() {
   const { phase, place } = trip, sheet = $("#sheet"), panel = $("#trip");
-  $("#mute").ariaLabel = settings.muted ? "Turn voice on" : "Turn voice off";
-  setIcon($("#mute .ico"), settings.muted ? "mute" : "voice");
   const close = () => round("Close", "x", end);
   const note = (title, detail, ...actions) => [el(".row", {}, el(".name", {}, el("h2.one", {}, title), el("small.two", {}, detail)), ...actions)];
   let content = [];
   if (phase === "idle" && denied) content = note("Location is off", "Allow location for this site in Settings, then reload.");
-  if (phase === "loading") content = note(place.name, "Finding the way", close());
+  if (phase === "loading") content = [...note(place.name, "Finding the way", close()), stopList()];
   if (phase === "failed") content = [...note(place.name, trip.reason, close()), stopList(), el("button.big", { onclick: () => plan(place, trip.stops) }, "Try again")];
   if (phase === "arrived") content = note(place.name, "You have arrived. Your parking spot is saved.", el("button.big", { onclick: end }, "Done"));
   if (phase === "preview") content = [
@@ -363,14 +368,17 @@ function renderTrip() {
   sheet.hidden = !content.length;
 
   panel.hidden = phase !== "driving";
-  if (phase === "driving") panel.replaceChildren(...[
-    el(".facts", {}, ["arrival", "left", "to go"].map((t) => el("div", {}, el("b"), el("small", {}, t)))),
-    stopList(),
-    el(".row", {}, el("button.soft", { onclick: askStop }, "Add stop"), el("button.soft", { ariaLabel: "Share arrival time", onclick: shareArrival }, ico("share")), el("button.big.stop", { ariaLabel: "End trip", onclick: end }, "End"))].filter(Boolean));
+  if (phase !== "driving") panel.classList.remove("open");
+  else panel.replaceChildren(
+    el(".more", {}, stopList() || "",
+      el(".row", {}, round("Traffic", "lights", askTraffic), round(settings.muted ? "Turn voice on" : "Turn voice off", settings.muted ? "mute" : "voice", toggleVoice), round("Share arrival time", "share", shareArrival),
+        el("button.soft", { onclick: askStop }, "Add stop"), el("button.big.stop", { ariaLabel: "End trip", onclick: end }, "End")),
+      el("small.kmh", { style: "text-align:center" })),
+    el("button.facts", { ariaLabel: "Trip options", onclick: () => { panel.classList.toggle("open"); aim(); } }, el("span"), el("span"), el("span"), ico("more")));
 
   const spots = ["home", "work"].map((k) => { const p = store.get(k), name = k === "home" ? "Home" : "Work";
     return chip(name, k, "#0a6fe8", () => (p ? choose(p) : openSearch(`Set ${name}`, (x) => { store.set(k, x); renderTrip(); })), p ? `Go to ${name}` : `Set ${name}`); });
-  $("#quick").replaceChildren(...spots, ...NEAR.slice(0, 2).map((n) => chip(n.name, n.icon, n.color, () => { openSearch("Search Maps"); lookNear(n); })));
+  $("#quick").replaceChildren(...spots, ...NEAR.slice(0, 2).map((n) => chip(n.name, n.icon, n.color, () => { openSearch("Search Maps"); lookNear(n); })), chip("Traffic", "lights", "#d92f27", askTraffic));
   renderTurn();
 }
 function shareArrival() {
@@ -415,7 +423,7 @@ async function photon(path) {
   return (await r.json()).features.map(({ properties: p, geometry }) => ({ name: p.name || p.street || p.city || "Unnamed place", detail: [...new Set([p.street, p.district, p.city, p.state].filter(Boolean))].filter((x) => x !== p.name).slice(0, 3).join(", "), at: geometry.coordinates }));
 }
 /** The same place from two sources is shown once. */
-const merge = (first, second) => [...first, ...second.filter((p) => !first.some((q) => metres(p.at, q.at) < 200 && (q.name.toLowerCase().includes(p.name.toLowerCase()) || p.name.toLowerCase().includes(q.name.toLowerCase()))))];
+const merge = (first, second) => [...first, ...second.filter((p) => !first.some((q) => metres(p.at, q.at) < 200 && q.name.toLowerCase() === p.name.toLowerCase()))];
 
 /** Asks both sources at once. order puts the best first. Once shown, places keep their spot: nothing may move under a finger. */
 async function ask(own, open, words, order = (p) => p) {
@@ -430,7 +438,7 @@ async function ask(own, open, words, order = (p) => p) {
     if (!waiting) results([], failed === 2 ? "Search did not work. Check your internet connection." : `No place found for "${words}"`);
   };
   // Give the slower one a moment, then show what is there.
-  setTimeout(() => { if (mineFound.length || openFound.length) show(); }, 700);
+  setTimeout(() => { if (mineFound.length || openFound.length) show(); }, 1400);
   await Promise.all([
     own.then((p) => (mineFound = p), () => failed++).then(() => { if (!--waiting) show(); }),
     open.then((p) => (openFound = p), () => failed++).then(() => { if (!--waiting) show(); }),

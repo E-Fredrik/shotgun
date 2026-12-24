@@ -37,8 +37,8 @@ export const store = {
 };
 
 let toastTimer;
-export function toast(text) {
+export function toast(text, stay = 4500) {
   const t = $("#toast");
   t.textContent = text; t.hidden = false;
-  clearTimeout(toastTimer); toastTimer = setTimeout(() => (t.hidden = true), 4500);
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => (t.hidden = true), stay);
 }

@@ -29,10 +29,12 @@ export class Tracker {
     this.start = instruction(route.legs[0].steps[0]);
     this.steps = [];
     this.stops = [];
+    this.roads = [];
     let start = 0;
     for (const [n, leg] of route.legs.entries()) {
       for (const s of leg.steps) {
         const { type, modifier } = s.maneuver, at = start * this.length / total, last = n === route.legs.length - 1;
+        this.roads.push({ start: at, name: s.name || s.ref || "" });
         if (type === "arrive" && !last) {
           this.steps.push({ text: `Arrive at ${names[n]}`, icon: "flag", start: at });
           this.stops.push({ name: names[n], start: at });
@@ -74,6 +76,7 @@ export class Tracker {
     let reached = null;
     while (this.stops.length && this.along > this.stops[0].start - 25) reached = this.stops.shift();
     return {
+      road: this.roads.findLast((r) => r.start <= this.along + 5)?.name ?? "",
       reached, index: i, step, toStep: Math.max(0, step.start - this.along), off: hit.off, point: hit.point, wrongWay: hit.against,
       // Two turns close together: the driver has to pick the lane for the second one now.
       then: then && then.start - step.start < 250 ? then : null,

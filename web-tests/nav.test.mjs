@@ -16,7 +16,7 @@ test("next turn, distance and the turn after it follow the car", () => {
   assert.equal(p.then, null, "300 m apart is not close");
   p = t.update(at(100, 500));
   assert.equal(p.step.text, "Turn left onto Jalan B");
-  assert.equal(p.then.icon, "flag");
+  assert.equal(p.then.icon, "flag"); assert.equal(p.road, "Jalan A");
   assert.ok(Math.abs(p.heading - 90) < 2);
   assert.equal(t.update(at(300, 699)).step.icon, "flag");
 });

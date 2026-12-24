@@ -44,16 +44,25 @@ async function pick(page, words) {
 }
 /** Nothing may hang off the screen or be too small to hit. */
 async function fits(page, where) {
-  const bad = await page.evaluate(() => [...document.querySelectorAll("button,a,input,h2,b,small")].filter((e) => e.checkVisibility() && !e.closest("#credit,.lists,#near,.scroll,#results") && !(document.querySelector("dialog[open]") && !e.closest("dialog")))
+  const bad = await page.evaluate(() => [...document.querySelectorAll("button,a,input,h2,b,small")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest("#credit,.lists,#near,.scroll,#results") && !(document.querySelector("dialog[open]") && !e.closest("dialog")))
     .map((e) => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width && (r.left < -1 || r.top < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || (/^(BUTTON|A)$/.test(e.tagName) && (r.height < 44 || r.width < 44))))
     .map(([e, r]) => `${e.tagName} ${e.ariaLabel || e.textContent.slice(0, 30)} ${[r.left, r.top, r.right, r.bottom].map(Math.round)}`));
   assert.deepEqual(bad, [], where);
   // Every button must really be the thing under the finger, near its edges too.
-  const covered = await page.evaluate(() => [...document.querySelectorAll("button,a")].filter((e) => e.checkVisibility() && !e.disabled && !e.closest("[inert],#credit,.lists,#near,.scroll,#results") && !(document.querySelector("dialog[open]") && !e.closest("dialog"))).filter((e) => {
+  const covered = await page.evaluate(() => [...document.querySelectorAll("button,a")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.disabled && !e.closest("[inert],#credit,.lists,#near,.scroll,#results") && !(document.querySelector("dialog[open]") && !e.closest("dialog"))).filter((e) => {
     const r = e.getBoundingClientRect(); return [[.5, .5], [.5, .1], [.5, .9], [.15, .5], [.85, .5]].some(([x, y]) => !e.contains(document.elementFromPoint(r.left + r.width * x, r.top + r.height * y)));
   }).map((e) => e.ariaLabel || e.textContent));
   assert.deepEqual(covered, [], where + ": covered buttons");
 }
+
+/** The driver must always see the car, all of it, inside the map. */
+async function carVisible(page, where) {
+  const covered = await page.evaluate(() => { const pin = document.querySelector(".pin"), r = pin.getBoundingClientRect(), m = document.querySelector("#mapcard").getBoundingClientRect();
+    const spots = [[.5, .5], [.1, .5], [.9, .5], [.5, .1], [.5, .9]].map(([x, y]) => [r.left + r.width * x, r.top + r.height * y]);
+    return spots.filter(([x, y]) => x < m.left || x > m.right || y < m.top || y > m.bottom || !pin.contains(document.elementFromPoint(x, y))).length; });
+  assert.equal(covered, 0, where + ": the car arrow is covered");
+}
+const options = (page) => button(page, "Trip options").tap();
 
 const tests = {
   async "drive: search, go, follow, reroute, arrive"() {
@@ -67,16 +76,17 @@ const tests = {
     await pick(page, "-7.2752, 112.6420");
     await button(page, "Go").tap();
     const turn = page.locator("#turn");
-    await turn.waitFor(); await wait(2500); await shot("drive-turn"); await fits(page, "driving");
+    await turn.waitFor(); await wait(2500); await shot("drive-turn"); await fits(page, "driving"); await carVisible(page, "start");
+    await options(page); await wait(1300); await shot("drive-options"); await fits(page, "options"); await carVisible(page, "options open"); await options(page);
     const half = Math.floor(road.length / 2), seen = new Set();
     for (let i = 0; i < half; i += 2) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(120); seen.add(await turn.locator("span").first().textContent()); }
     assert.ok(seen.size >= 2, "instructions should change: " + [...seen]);
-    await wait(1200); await shot("drive-moving");
+    await wait(1200); await shot("drive-moving"); await carVisible(page, "moving"); assert.ok(await page.locator(".maplibregl-map").count());
     await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await wait(500); await shot("drive-strip"); await page.locator("#strip").tap();
     const first = road, off = [road[half][0] - 0.0027, road[half][1] - 0.0027];
     for (let k = 0; k < 5; k++) { await ctx.setGeolocation({ longitude: off[0], latitude: off[1] + k * 2e-5, accuracy: 5 }); await wait(250); }
     for (let n = 0; n < 60 && road === first; n++) await wait(250);
-    assert.notEqual(road, first, "a new route after leaving the road"); await wait(1500); await shot("drive-rerouted");
+    assert.notEqual(road, first, "a new route after leaving the road"); await wait(1500); await shot("drive-rerouted"); await carVisible(page, "rerouted");
     for (const p of road) { await ctx.setGeolocation({ longitude: p[0], latitude: p[1], accuracy: 5 }); await wait(60); if (await page.getByText("You have arrived").isVisible()) break; }
     await page.getByText("You have arrived").waitFor(); await wait(800); await shot("drive-arrived"); await fits(page, "arrived");
     await button(page, "Done").tap(); await page.locator("#where").waitFor();
@@ -86,14 +96,15 @@ const tests = {
   async "places: home, refresh, portrait, nearby"() {
     const { page, shot, done } = await open({ landscape: false });
     await wait(3500); await shot("place-portrait-idle"); await fits(page, "portrait idle");
-    await button(page, "Set Home").tap(); await page.locator("#query").fill("Pakuwon Mall"); await page.locator(".place").first().waitFor(); assert.match(await page.locator(".place .one").first().textContent(), /^Pakuwon Mall/i); await shot("place-search"); await fits(page, "search");
+    await button(page, "Set Home").tap(); await page.locator("#query").fill("Pakuwon Mall"); await page.locator(".place").first().waitFor(); assert.match(await page.locator(".place .one").first().textContent(), /^Pakuwon Mall$/i); await shot("place-search"); await fits(page, "search");
     await page.locator(".place").first().tap(); await button(page, "Go to Home").waitFor();
     await page.reload(); await button(page, "Go to Home").tap();
     await button(page, "Go").waitFor(); await wait(2000); await shot("place-portrait-preview"); await fits(page, "portrait preview");
     const link = await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href");
     assert.match(link, /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=-7\.\d+%2C112\.\d+&travelmode=driving&dir_action=navigate$/);
-    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); await shot("place-portrait-driving"); await fits(page, "portrait driving");
-    await page.setViewportSize({ width: 844, height: 390 }); await wait(1500); await shot("place-rotated"); await fits(page, "rotated");
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); await shot("place-portrait-driving"); await fits(page, "portrait driving"); await carVisible(page, "portrait");
+    await page.setViewportSize({ width: 844, height: 390 }); await wait(1500); await shot("place-rotated"); await fits(page, "rotated"); await carVisible(page, "rotated");
+    await page.setViewportSize({ width: 750, height: 331 }); await wait(1500); await shot("place-small"); await fits(page, "inside Safari with its bars"); await carVisible(page, "small"); await options(page);
     await button(page, "Turn voice off").tap(); await button(page, "Turn voice on").waitFor();
     await button(page, "End trip").dblclick(); await page.locator("#where").waitFor();
     if (await page.locator("#search").evaluate((d) => d.open)) await button(page, "Close search").tap();
@@ -108,8 +119,8 @@ const tests = {
     await button(page, "Add stop").tap(); await page.locator("#query").fill("-7.2829, 112.6505"); await page.locator(".place").first().tap();
     await button(page, "Remove -7.2829, 112.6505").waitFor(); await button(page, "Go").waitFor(); await wait(1200); await shot("stops-preview"); await fits(page, "stop preview");
     assert.match(await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href"), /waypoints=-7\.2829%2C112\.6505/);
-    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1200); await shot("stops-driving"); await fits(page, "stop driving");
-    await button(page, "Add stop").tap(); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); const fuel = await page.locator(".place .one").first().textContent(); await page.locator(".place").first().tap();
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1200); await shot("stops-driving"); await fits(page, "stop driving"); await carVisible(page, "with stops");
+    await options(page); await button(page, "Add stop").tap(); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); const fuel = await page.locator(".place .one").first().textContent(); await page.locator(".place").first().tap();
     await button(page, `Remove ${fuel}`).waitFor(); await page.waitForFunction(() => !document.querySelector("#turn b").textContent.includes("New route")); await wait(500); await shot("stops-two"); await fits(page, "two stops");
     await button(page, `Remove ${fuel}`).tap(); await button(page, `Remove ${fuel}`).waitFor({ state: "detached" });
     const before = road; for (let n = 0; n < 40 && road === before; n++) await wait(200); await wait(800);
@@ -127,6 +138,22 @@ const tests = {
     await page.getByLabel("TomTom key").fill("good-key-0123456789"); await button(page, "Save").tap(); await asked;
     assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "true"); await button(page, "Traffic").tap(); assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "false");
     await page.evaluate(() => localStorage.setItem("shotgun.tomtom", '"bad-key-0123456789"')); await button(page, "Traffic").tap(); await page.getByText("did not accept that key").waitFor(); assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), null);
+    await done();
+  },
+  async "screen: stays on, also when iOS refuses at first"() {
+    const { page, shot, done } = await open();
+    await page.evaluate(() => {
+      window.asks = 0; window.refuse = true;
+      const wakeLock = { request: async () => { window.asks++; if (window.refuse) throw new DOMException("no", "NotAllowedError"); const l = new EventTarget(); l.released = false; l.drop = () => { l.released = true; l.dispatchEvent(new Event("release")); }; return (window.held = l); } };
+      Object.defineProperty(navigator, "wakeLock", { value: wakeLock, configurable: true });
+    });
+    await page.evaluate(() => { window.dispatchEvent(new Event("focus")); });
+    await page.getByText("Tap the screen once").waitFor({ timeout: 12000 }); await shot("screen-tap");
+    await page.evaluate(() => (window.refuse = false)); await page.locator("#mapcard").tap();
+    await page.waitForFunction(() => window.held && !window.held.released); await page.getByText("Tap the screen once").waitFor({ state: "hidden" });
+    // iOS drops it by itself: it must come back without a touch.
+    await page.evaluate(() => { window.first = window.held; window.held.drop(); });
+    await page.waitForFunction(() => window.held !== window.first && !window.held.released, null, { timeout: 4000 });
     await done();
   },
   async "lost: no GPS while driving, then back"() {

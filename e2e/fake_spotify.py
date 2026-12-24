@@ -2,6 +2,7 @@
 
 python3 e2e/fake_spotify.py [port]      then start a debug build with SPOTIFY_BASE=http://127.0.0.1:<port>
 POST /test/<mode> switches behaviour: ok, asleep, idle, computer, busy, premium, expired, down
+It also answers like the traffic service of TomTom: any key with "good" in it works.
 GET  /test/log lists the player calls received, so tests can check what the app really sent.
 """
 import base64, hashlib, json, struct, sys, time, zlib
@@ -50,6 +51,11 @@ class H(BaseHTTPRequestHandler):
             return self.out(200, {})
         if u.path.startswith("/art/"): return self.out(200, png(u.path), "image/png")
         if S["mode"] == "down": return self.connection.close()
+        if u.path == "/traffic/services/5/incidentDetails":
+            if "good" not in q["key"]: return self.out(403, {})
+            west, south, east, north = map(float, q["bbox"].split(",")); x, y = (west + east) / 2, (south + north) / 2
+            jam = lambda kind, size, delay, line: {"type": "Feature", "properties": {"iconCategory": kind, "magnitudeOfDelay": size, "delay": delay}, "geometry": {"type": "LineString", "coordinates": line}}
+            return self.out(200, {"incidents": [jam(6, 3, 420, [[x - .004, y + .002], [x + .004, y + .002]]), jam(6, 1, 60, [[x + .001, y - .003], [x + .001, y + .003]]), jam(8, 4, None, [[x - .003, y - .002], [x + .003, y - .002]])]})
         if u.path == "/authorize":
             back = q["redirect_uri"]
             assert q["code_challenge_method"] == "S256" and (back == "shotgun-login://callback" or back.startswith("http://127.0.0.1:")), q

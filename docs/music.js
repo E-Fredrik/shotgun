@@ -167,7 +167,7 @@ const wake = () => el("a.big.wake", { href: "https://open.spotify.com", target: 
 
 function build() {
   $("#playing").replaceChildren(
-    el("button.open", { onclick: () => openMusic(), ariaLabel: "Open music" }, art(), el("div", {}, el("div.title.two"), el("small.sub.two"))), keys(), wake());
+    el("button.open", { onclick: () => openMusic(), ariaLabel: "Open music" }, art(), el("div", {}, el("b.title"), el("small.sub"))), el("i.line"), keys(), wake());
   if (!loggedIn()) return buildSetup();
   $("#music").replaceChildren(
     el(".player", {}, art(), el("div", {},
@@ -213,6 +213,7 @@ function render() {
     set(".sub", (e) => (e.textContent = box.id === "playing" ? line : s.track?.artist ?? "Pick a playlist below"));
     set(".open .art, .player > .art", (e) => { const src = s.track?.art ?? "icon-180.png"; if (e.getAttribute("src") !== src) e.src = src; });
     set(".pp", (e) => { setIcon(e.firstElementChild, s.playing ? "pause" : "play"); e.ariaLabel = s.playing ? "Pause" : "Play"; });
+    set(".line", (e) => (e.hidden = !loggedIn() || s.problem === "asleep"));
     set(".keys", (e) => (e.hidden = !loggedIn() || s.problem === "asleep"));
     set(".wake", (e) => (e.hidden = !loggedIn() || s.problem !== "asleep"));
     set(".shuffle", (e) => { e.classList.toggle("on", s.shuffle); e.setAttribute("aria-pressed", s.shuffle); });
@@ -223,11 +224,13 @@ function render() {
   tick();
 }
 function tick() {
+  const share = `${100 * position() / Math.max(1, s.track?.duration ?? 1)}%`;
+  $("#playing .line")?.style.setProperty("--at", s.track ? share : "0%");
   const bar = $("#music .bar");
   if (!bar || bar.hidden || !s.track) return;
   const at = position();
   bar.children[0].textContent = clock(at); bar.children[2].textContent = clock(s.track.duration);
-  bar.children[1].style.setProperty("--at", `${100 * at / Math.max(1, s.track.duration)}%`);
+  bar.children[1].style.setProperty("--at", share);
 }
 
 export async function startMusic(open) {
