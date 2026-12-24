@@ -10,9 +10,10 @@ struct Launcher: Identifiable {
     var url: URL { URL(string: link)! }
 
     static let all = [
+        Launcher(name: "Spotify", symbol: "waveform", color: .init(red: 0.07, green: 0.50, blue: 0.24), link: "spotify:"),
+        Launcher(name: "Apple Music", symbol: "music.note", color: .init(red: 0.93, green: 0.18, blue: 0.30), link: "music://"),
         Launcher(name: "Google Maps", symbol: "map.fill", color: .init(red: 0.10, green: 0.45, blue: 0.91), link: "comgooglemaps://"),
         Launcher(name: "Waze", symbol: "car.fill", color: .init(red: 0.05, green: 0.52, blue: 0.68), link: "waze://"),
-        Launcher(name: "Spotify", symbol: "waveform", color: .init(red: 0.07, green: 0.50, blue: 0.24), link: "spotify:"),
         Launcher(name: "YouTube Music", symbol: "play.circle.fill", color: .init(red: 0.80, green: 0.08, blue: 0.10), link: "youtubemusic://"),
         Launcher(name: "Podcasts", symbol: "mic.fill", color: .init(red: 0.52, green: 0.25, blue: 0.76), link: "podcasts://"),
         Launcher(name: "WhatsApp", symbol: "message.fill", color: .init(red: 0.06, green: 0.50, blue: 0.36), link: "whatsapp://"),
@@ -21,7 +22,12 @@ struct Launcher: Identifiable {
         Launcher(name: "Gojek", symbol: "bag.fill", color: .init(red: 0.00, green: 0.48, blue: 0.10), link: "gojek://"),
         Launcher(name: "Grab", symbol: "takeoutbag.and.cup.and.straw.fill", color: .init(red: 0.00, green: 0.46, blue: 0.24), link: "grab://"),
     ]
-    static var installed: [Launcher] { all.filter { UIApplication.shared.canOpenURL($0.url) } }
+    static let installed: [Launcher] = {
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("-allapps") { return all }
+        #endif
+        return all.filter { UIApplication.shared.canOpenURL($0.url) }
+    }()
 
     static func googleTraffic(at here: CLLocationCoordinate2D?) -> URL {
         let spot = here.map { String(format: "&center=%.5f,%.5f&zoom=14", $0.latitude, $0.longitude) } ?? ""
@@ -38,41 +44,99 @@ struct Launcher: Identifiable {
     }
 }
 
+/// Everything that can stand on the app pages and in the sidebar: other apps, and what Shotgun does itself.
+struct HomeApp: Identifiable {
+    enum Action { case open(URL), saveParking(Place), settings, sidebar }
+    var name: String, symbol: String, color: Color, action: Action
+    var id: String { name }
+    static let perPage = 8
+
+    static func all(_ settings: Settings, _ nav: NavModel) -> [HomeApp] {
+        var own: [HomeApp] = []
+        if let here = nav.location?.coordinate {
+            own.append(.init(name: "Save parking", symbol: "parkingsign", color: .blue, action: .saveParking(Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude))))
+        }
+        if let car = settings.car { own.append(.init(name: "Find my car", symbol: "figure.walk", color: .orange, action: .open(Launcher.googleMaps(to: car, by: [], mode: "walking")))) }
+        own.append(.init(name: "Settings", symbol: "gearshape.fill", color: .gray, action: .settings))
+        own.append(.init(name: "Edit sidebar", symbol: "sidebar.left", color: .indigo, action: .sidebar))
+        let others = Launcher.installed.map { HomeApp(name: $0.name, symbol: $0.symbol, color: $0.color, action: .open($0.url)) }
+        // Our own apps stay on the first page.
+        let first = perPage - 4
+        return Array(others.prefix(first)) + own + Array(others.dropFirst(first))
+    }
+    static func pages(_ settings: Settings, _ nav: NavModel) -> Int { (all(settings, nav).count + perPage - 1) / perPage }
+}
+
+/// A button that does what the app does, on a page or in the sidebar.
+struct HomeAppButton<Face: View>: View {
+    let app: HomeApp
+    @ViewBuilder let face: Face
+    @Environment(Settings.self) private var settings
+    @State private var settingsOpen = false
+    @State private var sidebarOpen = false
+    @State private var saved = false
+    var body: some View {
+        Button {
+            switch app.action {
+            case .open(let url): UIApplication.shared.open(url)
+            case .saveParking(let place): settings.car = place; saved.toggle()
+            case .settings: settingsOpen = true
+            case .sidebar: sidebarOpen = true
+            }
+        } label: { face }
+        .buttonStyle(Press()).accessibilityLabel(app.name).sensoryFeedback(.success, trigger: saved)
+        .fullScreenCover(isPresented: $settingsOpen) { SettingsPage() }
+        .fullScreenCover(isPresented: $sidebarOpen) { NavigationStack { SidebarPage(standalone: true) } }
+    }
+}
+
 struct AppsPage: View {
+    let page: Int
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
-    @State private var settingsOpen = false
-    @State private var apps: [Launcher] = []
     var body: some View {
-        ScrollView {
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 12)], spacing: 26) {
-                ForEach(apps) { app in tile(app.name, app.symbol, app.color) { UIApplication.shared.open(app.url) } }
-                if let here = nav.location?.coordinate {
-                    tile("Save parking", "parkingsign", .blue) {
-                        settings.car = Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude)
+        let apps = HomeApp.all(settings, nav).dropFirst(page * HomeApp.perPage).prefix(HomeApp.perPage)
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 28) {
+            ForEach(apps) { app in
+                HomeAppButton(app: app) {
+                    VStack(spacing: 6) {
+                        AppIcon(symbol: app.symbol, color: app.color)
+                        Text(app.name).font(.system(size: 14, weight: .medium)).lineLimit(1).minimumScaleFactor(0.75)
                     }
+                    .foregroundStyle(Color.primary).frame(maxWidth: .infinity)
                 }
-                if let car = settings.car {
-                    tile("Find my car", "figure.walk", .orange) { UIApplication.shared.open(Launcher.googleMaps(to: car, by: [], mode: "walking")) }
-                }
-                tile("Settings", "gearshape.fill", .gray) { settingsOpen = true }
             }
-            .padding(.vertical, 12)
         }
-        .defaultScrollAnchor(.center, for: .alignment)
-        .onAppear { apps = Launcher.installed }
-        .fullScreenCover(isPresented: $settingsOpen) { SettingsPage() }
+        // The empty parts can be swiped too.
+        .frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(.rect)
     }
+}
 
-    private func tile(_ name: String, _ symbol: String, _ color: Color, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            VStack(spacing: 6) {
-                AppIcon(symbol: symbol, color: color)
-                Text(name).font(.system(size: 14, weight: .medium)).lineLimit(1).minimumScaleFactor(0.75)
-            }
-            .foregroundStyle(.primary).frame(maxWidth: .infinity)
+/// Which apps stand under Maps, Music and Phone.
+struct SidebarPage: View {
+    var standalone = false
+    @Environment(\.dismiss) private var dismiss
+    @Environment(Settings.self) private var settings
+    @Environment(NavModel.self) private var nav
+    var body: some View {
+        List {
+            Section {
+                ForEach(HomeApp.all(settings, nav).filter { $0.name != "Edit sidebar" }) { app in
+                    let on = settings.sidebar.contains(app.name)
+                    Button { if on { settings.sidebar.removeAll { $0 == app.name } } else { settings.sidebar.append(app.name) } } label: {
+                        HStack(spacing: 14) {
+                            AppIcon(symbol: app.symbol, color: app.color, size: 36)
+                            Text(app.name).foregroundStyle(Color.primary)
+                            Spacer()
+                            Image(systemName: on ? "checkmark.circle.fill" : "plus.circle").font(.system(size: 24)).foregroundStyle(on ? .green : .blue)
+                        }
+                    }
+                    .accessibilityLabel(app.name).accessibilityAddTraits(on ? .isSelected : [])
+                }
+            } footer: { Text("Maps, Music and Phone always stay. Added apps come below them, in the order you tap.") }
         }
-        .buttonStyle(Press())
+        .navigationTitle("Edit sidebar").navigationBarTitleDisplayMode(.inline)
+        .toolbar { if standalone { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } } }
     }
 }
 
@@ -91,6 +155,7 @@ struct SettingsPage: View {
                         Text("Right").tag(true)
                     }
                     Toggle("Avoid toll roads", isOn: $settings.avoidTolls)
+                    NavigationLink("Edit sidebar") { SidebarPage() }
                 }
                 Section("Saved places") {
                     saved("Home", settings.home) { settings.home = nil }

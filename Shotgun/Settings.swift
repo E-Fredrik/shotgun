@@ -20,6 +20,8 @@ struct Caller: Codable, Hashable, Identifiable {
     /// Where the car was left.
     var car: Place? { didSet { save(car, "car") } }
     var recents: [Place] { didSet { save(recents, "recents") } }
+    /// Names of the apps the driver put into the sidebar, in order.
+    var sidebar: [String] { didSet { save(sidebar, "sidebar") } }
     var callers: [Caller] { didSet { save(callers, "callers") } }
 
     @ObservationIgnored private let store = UserDefaults.standard
@@ -44,6 +46,7 @@ struct Caller: Codable, Hashable, Identifiable {
         car = load("car")
         recents = load("recents") ?? []
         callers = load("callers") ?? []
+        sidebar = load("sidebar") ?? []
     }
 
     func remember(_ place: Place) {

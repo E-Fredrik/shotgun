@@ -49,6 +49,7 @@ struct DrivePage: View {
         Dashboard(wide: wide, full: full, planOnly: planOnly, area: area) {
             AppleMap(following: $following, covered: covered)
                 .overlay { if !full { Button { page = .drive } label: { Color.clear.contentShape(.rect) }.accessibilityLabel("Open Maps") } }
+                .overlay(alignment: .topLeading) { if !full { SpeedBadge().padding(10).allowsHitTesting(false) } }
                 .clipShape(.rect(cornerRadius: full ? 0 : 16))
             PlanCard(wide: wide, full: full, search: $search, page: $page).onGeometryChange(for: CGFloat.self, of: \.size.height) { planHeight = $0 }
             NowPlayingCard { page = .music }
@@ -82,7 +83,9 @@ struct Dashboard: Layout {
             put(plan, r.minX, r.minY, w, high(plan, w))
             put(player, r.minX, r.minY, w, 132)
             put(trip, r.minX, r.maxY - tripHigh, w, tripHigh)
-            put(tools, r.maxX - size.width - 2, r.maxY - size.height - (wide ? 4 : tripHigh + 26), size.width, size.height)
+            // Speed in the top corner, buttons in the bottom one: a street name under the car reaches neither.
+            if wide { put(tools, r.maxX - size.width - 2, r.minY, size.width, r.height - 4) }
+            else { put(tools, r.maxX - size.width - 2, r.maxY - size.height - tripHigh - 26, size.width, size.height) }
             return
         }
         let card: CGRect
@@ -104,12 +107,31 @@ struct Dashboard: Layout {
     }
 }
 
+/// How fast the car goes. Two lines instead of a number when the phone does not know.
+struct SpeedBadge: View {
+    @Environment(NavModel.self) private var nav
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: 2)) { now in
+            let speed = nav.trouble(at: now.date) == nil ? nav.speed.map(String.init) ?? "--" : "--"
+            VStack(spacing: 0) {
+                Text(speed).font(.system(size: 24, weight: .bold)).monospacedDigit()
+                Text("km/h").font(.system(size: 12, weight: .semibold))
+            }
+            .frame(width: 56, height: 56)
+            .background { RoundedRectangle(cornerRadius: 16).fill(.thickMaterial).shadow(color: .black.opacity(0.2), radius: 5, y: 1) }
+            .accessibilityElement(children: .ignore).accessibilityLabel("Speed \(speed)").accessibilityIdentifier("speed")
+        }
+    }
+}
+
 /// The round buttons at the edge of the big map.
 struct MapTools: View {
     @Binding var following: Bool
     @Environment(NavModel.self) private var nav
     @State private var askTraffic = false
     var body: some View {
+        SpeedBadge()
+        Spacer(minLength: 0)
         if !following { tool("location.fill", .blue) { following = true }.accessibilityLabel("Centre the map on me") }
         tool("car.2.fill", nav.traffic.isOn ? .red : .primary) { if nav.traffic.needsKey { askTraffic = true } else { nav.toggleTraffic() } }
             .accessibilityLabel(nav.traffic.isOn ? "Hide traffic" : "Show traffic")
@@ -203,7 +225,6 @@ struct TripBar: View {
                     SoftButton("Add stop", action: addStop)
                     BigButton("End", .red) { nav.end() }.accessibilityLabel("End trip")
                 }
-                if let speed = nav.speed { Text("\(speed) km/h").font(.system(size: 15)).foregroundStyle(.primary.opacity(0.68)) }
             }
             Button { if full { withAnimation(.spring(duration: 0.3, bounce: 0)) { open.toggle() } } else { openMaps() } } label: {
                 Group { if full { stacked } else { line } }
@@ -264,9 +285,12 @@ struct AppleMap: View {
             if case .preview = nav.phase {
                 ForEach(nav.journeys.filter { $0.id != nav.journey?.id }) { road($0, .blue.opacity(0.35), 8) }
             }
-            if let journey = nav.journey {
-                road(journey, Color(red: 0.02, green: 0.27, blue: 0.66), 12)
-                road(journey, Color(red: 0.12, green: 0.53, blue: 1), 8.5)
+            if nav.isDriving {
+                stretch(Self.edge, 12)
+                stretch(Self.blue, 8.5)
+            } else if let journey = nav.journey {
+                road(journey, Self.edge, 12)
+                road(journey, Self.blue, 8.5)
             }
             // Over the route, thinner, so both stay visible.
             if nav.traffic.isOn {
@@ -307,6 +331,15 @@ struct AppleMap: View {
         .onChange(of: covered) { aim() }
         .onChange(of: nav.stops) { aim() }
         .onChange(of: following) { if following { aim() } }
+    }
+
+    private static let edge = Color(red: 0.02, green: 0.27, blue: 0.66), blue = Color(red: 0.12, green: 0.53, blue: 1)
+
+    /// The road still to come.
+    private func stretch(_ color: Color, _ width: CGFloat) -> some MapContent {
+        ForEach(nav.ahead) { part in
+            MapPolyline(coordinates: part.points).stroke(color, style: .init(lineWidth: width, lineCap: .round, lineJoin: .round)).mapOverlayLevel(level: .aboveRoads)
+        }
     }
 
     private func road(_ journey: NavModel.Journey, _ color: Color, _ width: CGFloat) -> some MapContent {

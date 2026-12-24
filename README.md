@@ -19,7 +19,7 @@ The name is the front passenger seat: the one who handles the map and the music.
 - **Map and turns.** Search, pick a route, add stops, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
 - **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
 - **Spotify.** Cover, play, pause, skip, shuffle and your playlists. Needs Spotify Premium.
-- **Works like the car screen.** Maps, Music and Phone each fill the screen. The last button of the strip shows the dashboard: next turn, player and map together.
+- **Works like the car screen.** Maps, Music and Phone each fill the screen. The last button of the strip shows the dashboard: next turn, player and map together. Swipe there for pages with your apps, and put the ones you use into the sidebar.
 - **Handy on the road.** Nearby fuel, parking, food and toilets, the next two turns when they are close together, share your arrival time, find your parked car.
 - **Calls and apps.** People you call often and a keypad. iOS does not let apps answer calls, so the Calls page shows the iPhone settings for answering by voice. Plus Google Maps, Waze, WhatsApp, YouTube Music and others when they are installed.
 - **Made for a mount.** Landscape or portrait, the screen stays on, light by day and dark by night. The driver's side is right by default, change it in Settings.

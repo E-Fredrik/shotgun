@@ -4,6 +4,7 @@
 <dict>
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
+		<string>music</string>
 		<string>comgooglemaps</string>
 		<string>waze</string>
 		<string>spotify</string>

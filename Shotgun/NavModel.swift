@@ -41,6 +41,8 @@ import UIKit
     private(set) var location: CLLocation?
     private(set) var snapped: CLLocationCoordinate2D?
     private(set) var course = 0.0
+    /// The road still to come. What lies behind the car is gone.
+    private(set) var ahead: [RouteTracker.Stretch] = []
     private(set) var permission = CLAuthorizationStatus.notDetermined
 
     var isDriving: Bool { if case .driving = phase { true } else { false } }
@@ -63,6 +65,7 @@ import UIKit
     @ObservationIgnored private let manager = CLLocationManager()
     @ObservationIgnored private let voice = AVSpeechSynthesizer()
     @ObservationIgnored private var tracker: RouteTracker?
+    @ObservationIgnored private var drawnAt = 0.0
     @ObservationIgnored private var announcer = Announcer()
     @ObservationIgnored private var offRouteFixes = 0.0
     @ObservationIgnored private var lastReroute = Date.distantPast
@@ -134,7 +137,7 @@ import UIKit
         work?.cancel(); work = nil
         if manager.allowsBackgroundLocationUpdates { manager.allowsBackgroundLocationUpdates = false }
         voice.stopSpeaking(at: .immediate)
-        tracker = nil; guidance = nil; snapped = nil; journeys = []; stops = []; chosen = 0; offRouteFixes = 0; rerouting = false
+        tracker = nil; guidance = nil; snapped = nil; ahead = []; journeys = []; stops = []; chosen = 0; offRouteFixes = 0; rerouting = false
     }
 
     // MARK: Route
@@ -214,6 +217,8 @@ import UIKit
             return
         }
         tracker = made
+        ahead = made.ahead
+        drawnAt = 0
         lastJamCount = .distantPast
         announcer = Announcer()
         offRouteFixes = 0
@@ -235,6 +240,7 @@ import UIKit
         self.tracker = tracker
         let onRoute = p.offRoute < 40
         snapped = onRoute ? p.snapped : nil
+        if onRoute, abs(p.along - drawnAt) > 2 { ahead = tracker.ahead; drawnAt = p.along }
         if onRoute { course = tracker.heading(at: p.along) }
 
         let step = tracker.steps[p.step]
@@ -280,7 +286,7 @@ import UIKit
     private func arrive() {
         guard case .driving(let place) = phase else { return }
         manager.allowsBackgroundLocationUpdates = false
-        tracker = nil; guidance = nil; snapped = nil; journeys = []; stops = []
+        tracker = nil; guidance = nil; snapped = nil; ahead = []; journeys = []; stops = []
         phase = .arrived(place)
     }
 

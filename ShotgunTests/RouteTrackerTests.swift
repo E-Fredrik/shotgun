@@ -167,3 +167,16 @@ private func divided() -> RouteTracker {
     for e in stride(from: 0.0, through: 200, by: 12) { _ = r.update(at(e, 500)) }
     #expect(r.road == "Jalan Raya Darmo")
 }
+
+@Test func `the road behind the car is gone from the line`() {
+    let line = (0...100).map { at(0, Double($0) * 10) }
+    var r = RouteTracker(steps: [("", line)])!
+    #expect(r.ahead.map(\.points.count) == [41, 41, 21], "nothing driven yet")
+    for n in stride(from: 0.0, through: 500, by: 15) { _ = r.update(at(2, n)) }
+    let left = r.ahead
+    #expect(left.map(\.id) == [1, 2], "the first piece is behind the car")
+    #expect(RouteTracker.metres(left[0].points[0], at(0, 495)) < 3)
+    #expect(RouteTracker.metres(left[1].points.last!, at(0, 1000)) < 1)
+    _ = r.update(at(0, 1000))
+    #expect(r.ahead.flatMap(\.points).count <= 2)
+}

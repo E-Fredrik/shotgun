@@ -164,6 +164,18 @@ nonisolated struct RouteTracker {
         return next < steps.count && steps[next].start - steps[step].start < 250 ? next : nil
     }
 
+    /// A piece of the route that is still to come. The number stays the same while the car drives, so the map only draws the first piece again.
+    struct Stretch: Identifiable { var id: Int; var points: [CLLocationCoordinate2D] }
+
+    /// The route from the car on, in pieces of 40 points.
+    var ahead: [Stretch] {
+        guard let next = cumulative.firstIndex(where: { $0 > along }) else { return [] }
+        return ((next - 1) / 40...(points.count - 2) / 40).map { part in
+            let from = part * 40, to = min(points.count - 1, from + 40)
+            return Stretch(id: part, points: next > from ? [point(at: along)] + points[next...to] : Array(points[from...to]))
+        }
+    }
+
     func point(at distance: Double) -> CLLocationCoordinate2D {
         let d = min(max(0, distance), length)
         let i = max(1, cumulative.firstIndex { $0 >= d } ?? 1)

@@ -16,10 +16,10 @@ import XCTest
         }
     }
 
-    func launch(landscape: Bool = true, reset: Bool = true) {
+    func launch(landscape: Bool = true, reset: Bool = true, extra: [String] = []) {
         XCUIDevice.shared.orientation = landscape ? .landscapeRight : .portrait
         XCUIDevice.shared.location = XCUILocation(location: fix(start))
-        app.launchArguments = reset ? ["-reset"] : []
+        app.launchArguments = (reset ? ["-reset"] : []) + extra
         app.launchEnvironment["SPOTIFY_BASE"] = base
         app.launchEnvironment["TOMTOM_BASE"] = base
         app.launch()
@@ -79,6 +79,8 @@ import XCTest
         let c = car.frame, bar = app.buttons[app.buttons["Trip options"].exists ? "Trip options" : "Arrival"].frame, turn = app.descendants(matching: .any)["turn"].firstMatch.frame, screen = app.frame
         XCTAssertTrue(screen.contains(c), "car \(c) off the screen", line: line)
         XCTAssertFalse(c.intersects(bar), "car \(c) under the bar \(bar)", line: line)
+        let speed = app.descendants(matching: .any)["speed"].firstMatch
+        if speed.exists, c.intersects(speed.frame) { shot("car-under-speed"); XCTFail("car \(c) and its street name under the speed \(speed.frame)", line: line) }
         XCTAssertFalse(c.intersects(turn), "car \(c) under the turn \(turn)", line: line)
         for name in ["Previous song", "Next song"] where app.buttons[name].exists { XCTAssertFalse(c.intersects(app.buttons[name].frame), "car under the player", line: line) }
     }
@@ -153,6 +155,7 @@ final class DriveTests: Flow {
             try await Task.sleep(for: .milliseconds(350))
             if i % 4 == 0 { seen.insert(turn.label) }
         }
+        let speed = app.descendants(matching: .any)["speed"].firstMatch; XCTAssertEqual(speed.label, "Speed 43")
         carVisible(); shot("drive-moving")
         XCTAssertGreaterThan(seen.count, 2, "The turn card should change while driving: \(seen)")
         // Wrong road: 300 m to the side.
@@ -303,6 +306,30 @@ final class CarTests: Flow {
         app.buttons["Done"].tap()
         try await until(12, "the dock on the left") { hit("Dashboard").frame.midX < app.frame.midX }
         app.buttons["Maps"].tap(); mapFillsScreen(); XCTAssertGreaterThan(hit("Search Maps").frame.minX, hit("Dashboard").frame.maxX, "panel beside the dock"); try await Task.sleep(for: .seconds(2)); shot("car-dock-left")
+    }
+
+    func swipe(_ dx: CGFloat) {
+        let from = app.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.45)).withOffset(.init(dx: -dx / 2, dy: 0))
+        from.press(forDuration: 0.02, thenDragTo: from.withOffset(.init(dx: dx, dy: 4)))
+    }
+
+    func testSwipeToTheAppsAndFillTheSidebar() async throws {
+        launch(extra: ["-allapps"])
+        see(app.descendants(matching: .any)["speed"].firstMatch)
+        for dx in [260.0, -260.0] { swipe(dx); see(app.buttons["Apple Music"]); app.buttons["Dashboard"].tap(); see(app.buttons["Open Maps"]) }
+        swipe(-260); see(app.buttons["Save parking"]); try await Task.sleep(for: .seconds(1)); shot("car-apps-1")
+        swipe(-260); see(app.buttons["Podcasts"]); try await Task.sleep(for: .seconds(1)); shot("car-apps-2")
+        swipe(260); see(app.buttons["Edit sidebar"]); app.buttons["Edit sidebar"].tap()
+        see(app.buttons["Done"])
+        for name in ["Spotify", "Save parking", "Waze"] { hit(name).tap() }
+        shot("car-sidebar-edit"); app.buttons["Done"].tap()
+        swipe(260); see(app.buttons["Open Maps"]); try await Task.sleep(for: .seconds(1)); shot("car-sidebar")
+        hit("Phone").swipeUp(); hit("Save parking").tap(); shot("car-sidebar-scrolled")
+        app.buttons["All apps"].tap(); see(app.buttons["Find my car"])
+        XCUIDevice.shared.orientation = .portrait; app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(2)); shot("car-sidebar-portrait")
+        app.buttons["All apps"].tap(); try await Task.sleep(for: .seconds(1)); shot("car-apps-portrait")
+        launch(reset: false, extra: ["-allapps"]); see(app.buttons["Spotify"])
+        app.buttons["Open Maps"].tap(); mapFillsScreen()
     }
 
     func testKeypadHandsFreeAndCallStrip() async throws {

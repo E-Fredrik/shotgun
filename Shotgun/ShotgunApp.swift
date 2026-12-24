@@ -42,6 +42,11 @@ struct Dash: View {
     @State private var search: SearchGoal?
     @State private var following = true
     @State private var stripHeight: CGFloat = 0
+    @State private var appPage = 0
+    /// Where a finger has pulled the page, and where a new page slides in from.
+    @GestureState private var pull: CGFloat = 0
+    @State private var slide: CGFloat = 0
+    @Environment(\.accessibilityReduceMotion) private var calm
 
     var body: some View {
         GeometryReader { box in
@@ -56,7 +61,8 @@ struct Dash: View {
                 // The map lives on next to the other pages so guidance never restarts. Off the screen, not just
                 // see-through: an invisible map would still catch the touches meant for the page on top.
                 DrivePage(wide: wide, full: page == .drive, area: area.lowered(by: nav.calls.since == nil ? 0 : stripHeight + 10), page: $page, following: $following, search: $search)
-                    .ignoresSafeArea().offset(x: page.showsMap ? 0 : 5000).accessibilityHidden(!page.showsMap)
+                    .ignoresSafeArea().offset(x: page.showsMap ? shift : 5000).accessibilityHidden(!page.showsMap)
+                    .highPriorityGesture(swipe, including: page == .dash ? .all : .subviews)
                 layout {
                     if wide, !right { Dock(page: $page, wide: true, overMap: page == .drive) }
                     content(wide: wide).padding(.horizontal, wide ? 4 : 10).padding(.vertical, 8).padding(right ? .trailing : .leading, wide ? 6 : 0)
@@ -82,7 +88,7 @@ struct Dash: View {
             .presentationBackground(.regularMaterial)
         }
         .onChange(of: nav.phase) { following = true }
-        .onChange(of: page) { following = true }
+        .onChange(of: page) { following = true; if page == .dash { appPage = 0 } }
         .onChange(of: scene, initial: true) { UIApplication.shared.isIdleTimerDisabled = scene == .active }
         .task(id: scene) { if scene == .active { await watchTraffic() } }
         .task(id: scene) {
@@ -92,6 +98,29 @@ struct Dash: View {
                 try? await Task.sleep(for: .seconds(wait))
             }
         }
+    }
+
+    private var shift: CGFloat { calm ? 0 : pull + slide }
+
+    /// The dashboard and the app pages lie side by side. From the dashboard both directions lead to the apps.
+    private var swipe: some Gesture {
+        DragGesture(minimumDistance: 18)
+            .updating($pull) { move, pull, _ in if abs(move.translation.width) > abs(move.translation.height) { pull = move.translation.width } }
+            .onEnded { move in
+                let x = move.translation.width
+                guard abs(x) > 50, abs(x) > abs(move.translation.height) else { return }
+                turnPage(x < 0 ? 1 : -1)
+            }
+    }
+
+    private func turnPage(_ step: Int) {
+        if page == .dash { appPage = 0; page = .apps }
+        else if appPage + step < 0 { page = .dash }
+        else if appPage + step < HomeApp.pages(settings, nav) { appPage += step }
+        else { return }
+        // Only the shift is animated. Animating the page change too would resize the map frame by frame.
+        slide = CGFloat(step) * 260
+        Task { withAnimation(.spring(duration: 0.35, bounce: 0)) { slide = 0 } }
     }
 
     /// Jams change slowly. Every two minutes stays far under TomTom's free monthly number.
@@ -125,11 +154,20 @@ struct Dash: View {
                 case .dash, .drive: Color.clear.allowsHitTesting(false)
                 case .music: MusicPage(wide: wide)
                 case .calls: CallsPage()
-                case .apps: AppsPage()
+                case .apps: AppsPage(page: appPage).offset(x: shift).highPriorityGesture(swipe)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
+        .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, now: page == .dash ? 0 : appPage + 1).offset(y: 9) } }
+    }
+}
+
+struct PageDots: View {
+    let count: Int, now: Int
+    var body: some View {
+        HStack(spacing: 7) { ForEach(0..<count, id: \.self) { Circle().fill(Color.primary.opacity($0 == now ? 0.85 : 0.28)).frame(width: 6, height: 6) } }
+            .allowsHitTesting(false).accessibilityHidden(true)
     }
 }
 
@@ -164,6 +202,8 @@ struct Dock: View {
     @Binding var page: Page
     let wide: Bool
     let overMap: Bool
+    @Environment(Settings.self) private var settings
+    @Environment(NavModel.self) private var nav
 
     var body: some View {
         let layout = wide ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 0))
@@ -180,19 +220,35 @@ struct Dock: View {
                 }
                 .padding(.top, 12).padding(.bottom, 4)
             }
-            item(.drive) { MapsIcon() }
-            item(.music) { AppIcon(symbol: "music.note", color: .pink, size: 46) }
-            item(.calls) { AppIcon(symbol: "phone.fill", color: .green, size: 46) }
-            if wide { Spacer(minLength: 0) }
+            // Scrolls when the driver added more than fits.
+            if wide { ScrollView(showsIndicators: false) { VStack(spacing: 8) { apps }.padding(.vertical, 3) }.scrollBounceBehavior(.basedOnSize) }
+            else if extras.isEmpty { apps }
+            else { ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 0) { apps } }.scrollBounceBehavior(.basedOnSize, axes: .horizontal) }
             item(page == .dash ? .apps : .dash) {
                 Group { if page == .dash { dots } else { board } }.frame(width: 46, height: 46)
             }
+            // Next to a scrolling list it takes only its own room.
+            .fixedSize(horizontal: !wide && !extras.isEmpty, vertical: false)
         }
         .padding(wide ? .bottom : .horizontal, wide ? 4 : 14).padding(.vertical, wide ? 0 : 6)
         .frame(width: wide ? Self.size : nil, height: wide ? nil : Self.size)
         .frame(maxHeight: wide ? .infinity : nil)
         // Over the map it has to hide the street names behind the clock.
         .background(overMap ? AnyShapeStyle(.regularMaterial) : AnyShapeStyle(Color.card.opacity(0.7)), ignoresSafeAreaEdges: .all)
+    }
+
+    private var extras: [HomeApp] {
+        if settings.sidebar.isEmpty { return [] }
+        let all = HomeApp.all(settings, nav)
+        return settings.sidebar.compactMap { name in all.first { $0.name == name } }
+    }
+    @ViewBuilder private var apps: some View {
+        item(.drive) { MapsIcon() }
+        item(.music) { AppIcon(symbol: "music.note", color: .pink, size: 46) }
+        item(.calls) { AppIcon(symbol: "phone.fill", color: .green, size: 46) }
+        ForEach(extras) { app in
+            HomeAppButton(app: app) { AppIcon(symbol: app.symbol, color: app.color, size: 46).frame(minWidth: wide ? 56 : 72, minHeight: 52).contentShape(.rect) }
+        }
     }
 
     private var dots: some View {
@@ -213,7 +269,7 @@ struct Dock: View {
         Button { page = target } label: {
             icon()
                 .overlay { if page == target { RoundedRectangle(cornerRadius: 13).stroke(.primary.opacity(0.8), lineWidth: 2.5).padding(-2.5) } }
-                .frame(minWidth: 56, maxWidth: wide ? nil : .infinity, minHeight: 52).contentShape(.rect)
+                .frame(minWidth: wide ? 56 : 72, maxWidth: wide ? nil : .infinity, minHeight: 52).contentShape(.rect)
         }
         .buttonStyle(Press()).foregroundStyle(Color.primary).accessibilityLabel(target.rawValue).accessibilityAddTraits(page == target ? .isSelected : [])
     }
