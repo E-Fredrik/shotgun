@@ -144,6 +144,8 @@ body[data-google] .maplibregl-map, body[data-google] .maplibregl-canvas { backgr
 #credit-google { position: absolute; left: 0; right: 0; bottom: 2px; font: 500 9.500px/14px system-ui; color: #333; text-align: center; pointer-events: none; }
 body[data-page=drive] #credit-google { left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 6px); }
 body[data-google] #traffic { display: none; }
+/* Google's route brings its own caption. */
+#choice.ready ~ #credit-google { display: none; }
 #trip .facts .jams, #trip .facts .jams small { color: #ff6961 !important; }
 
 /* The player, laid out like the one on the car screen. */

@@ -316,8 +316,9 @@ function trafficTiles() {
 }
 /** Under the route: that takes the colours of its own traffic. HERE only sends pictures, so with HERE the route stays blue. */
 function showTraffic(before = map.getLayer("other") ? "other" : firstLabel()) {
-  // Google's picture keeps to Google's data.
-  const on = hasTraffic() && settings.traffic !== false, tiles = on && !settings.google ? trafficTiles() : {};
+  const on = hasTraffic() && settings.traffic !== false, tiles = on ? trafficTiles() : {};
+  // On Google's map only the line of the route takes our colours. The roads are loaded for it, but not drawn.
+  if (settings.google) for (const id in tiles) if (tiles[id].type !== "vector") delete tiles[id];
   for (const b of document.querySelectorAll("[aria-label=Traffic]")) b.setAttribute("aria-pressed", on);
   $("#here").hidden = !(on && !settings.google && hereWorks());
   $("#here").textContent = `© ${new Date().getFullYear()} HERE `;
@@ -327,7 +328,7 @@ function showTraffic(before = map.getLayer("other") ? "other" : firstLabel()) {
     if (!tiles[id] || !map.getSource("route")) continue;
     map.addSource(id, { type: "raster", maxzoom: 20, ...tiles[id] });
     if (tiles[id].type === "vector") map.addLayer({ id, type: "line", source: id, "source-layer": "Traffic flow", filter: ["has", "relative_speed"], layout: { "line-join": "round", "line-cap": "round" },
-      paint: { "line-width": ["interpolate", ["linear"], ["zoom"], 10, 1.5, 17, 5], "line-color": ["step", ["get", "relative_speed"], SLOW[3], 0.25, SLOW[2], 0.5, SLOW[1], 0.8, SLOW[0]] } }, before);
+      paint: { "line-width": ["interpolate", ["linear"], ["zoom"], 10, 1.5, 17, 5], "line-opacity": settings.google ? 0 : 1, "line-color": ["step", ["get", "relative_speed"], SLOW[3], 0.25, SLOW[2], 0.5, SLOW[1], 0.8, SLOW[0]] } }, before);
     else map.addLayer({ id, type: "raster", source: id }, before);
   }
   if (tiles.flow?.type !== "vector" && !roads.empty) { roads = new Roads(); draw(); }
@@ -429,10 +430,10 @@ function draw() {
   if (map.getSource("route")) {
     const route = roadAhead(), other = trip.phase === "preview" ? trip.routes[trip.chosen ? 0 : 1]?.geometry.coordinates ?? NONE : NONE;
     const source = map.getSource("route");
-    if (source.shown !== route || source.roads !== roads || source.jams !== jamRoads || source.google !== settings.google || map.getSource("other").shown !== other) {
+    if (source.shown !== route || source.roads !== roads || source.jams !== jamRoads || map.getSource("other").shown !== other) {
       map.getSource("other").setData(line(other)); map.getSource("edge").setData(line(route));
-      source.setData({ type: "FeatureCollection", features: (settings.google ? [{ level: 0, line: route }] : paint(route, roads, jamRoads)).map((p) => ({ ...line(p.line), properties: { level: p.level } })) });
-      source.shown = route; source.roads = roads; source.jams = jamRoads; source.google = settings.google; map.getSource("other").shown = other;
+      source.setData({ type: "FeatureCollection", features: paint(route, roads, jamRoads).map((p) => ({ ...line(p.line), properties: { level: p.level } })) });
+      source.shown = route; source.roads = roads; source.jams = jamRoads; map.getSource("other").shown = other;
     }
   }
   if (markedStops !== trip.stops) {
@@ -482,7 +483,7 @@ new ResizeObserver(() => { if (body.dataset.page === "drive") aim(); }).observe(
 // Before its edge comes near, the next one loads behind it.
 const pictures = $("#google"), choice = $("#choice");
 let picture = null, coming = null, old = null;
-const OURS = ["other", "edge", "route", "shut"];
+const OURS = ["other", "edge", "route", "shut", "flow"];
 function useGoogle(on) {
   if (settings.google === on) return;
   settings.google = on; save(); scale = 0;

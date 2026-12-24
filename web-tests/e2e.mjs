@@ -206,6 +206,7 @@ const tests = {
     await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(3000); await shot("route-colours-dash"); await carVisible(page, "colours");
     await button(page, "Open Maps").tap(); await button(page, "Zoom out").tap(); await button(page, "Zoom out").tap(); await wait(3500); await shot("route-colours-maps"); const driving = await seen(); assert.ok(driving.slow > 40, JSON.stringify(driving));
     assert.match(await page.locator("#trip .facts").innerText(), /\+\d+\s*min jams/, "the jams on the way are counted");
+    await button(page, "Show Google Maps").tap(); await wait(5000); await shot("route-colours-google"); const google = await seen(); assert.ok(google.slow > 40, `on Google's map: ${JSON.stringify(google)}`); await button(page, "Show Shotgun's map").tap(); await wait(2500);
     await button(page, "Traffic").tap(); await wait(1500); const off = await seen(); assert.ok(off.blue > 40 && off.slow < 12, `switched off it is blue again: ${JSON.stringify(off)}`);
     await done();
   },
