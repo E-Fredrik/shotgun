@@ -128,7 +128,12 @@ const tests = {
     for (const p of road) { await ctx.setGeolocation({ longitude: p[0], latitude: p[1], accuracy: 5 }); await wait(60); if (await page.getByText("You have arrived").isVisible()) break; }
     await page.getByText("You have arrived").waitFor(); await wait(800); await shot("drive-arrived"); await fits(page, "arrived");
     await button(page, "Done").tap(); await page.locator("#where").waitFor();
-    await allApps(page); await page.getByRole("link", { name: "Find my car" }).waitFor(); await wait(500); await shot("drive-apps"); await fits(page, "apps");
+    await allApps(page); await button(page, "Find my car").waitFor(); await wait(500); await shot("drive-apps"); await fits(page, "apps");
+    // Standing next to the car, and then from some streets away: on our own map, on foot.
+    await button(page, "Find my car").tap(); await page.getByText("Your car is here").waitFor(); await button(page, "Done").tap();
+    const parked = await page.evaluate(() => localStorage.getItem("shotgun.car")); await ctx.setGeolocation({ longitude: 112.6375, latitude: -7.2775, accuracy: 5 }); await wait(600);
+    const foot = page.waitForRequest(/routed-foot/); await allApps(page); await button(page, "Find my car").tap(); await foot; await button(page, "Go").waitFor(); assert.equal(await onPage(page), "dash"); assert.match(await page.locator("#sheet").innerText(), /My car/); await wait(1500); await shot("drive-find-car"); await fits(page, "find my car");
+    await button(page, "Go").tap(); await turn.waitFor(); await wait(1500); await carVisible(page, "on foot"); const [lng, lat] = JSON.parse(parked).at; await ctx.setGeolocation({ longitude: lng, latitude: lat, accuracy: 5 }); await page.getByText("Your car is here").waitFor(); assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.car")), parked, "the parking spot stays"); assert.ok(!/My car/.test(await page.evaluate(() => localStorage.getItem("shotgun.recents"))), "no search place");
     await done();
   },
   async "places: home, refresh, portrait, nearby"() {

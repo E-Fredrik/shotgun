@@ -50,24 +50,26 @@ navigator.getBattery?.().then((b) => {
 
 // ---------- Trip state ----------
 // phase: idle | loading | preview | driving | arrived | failed. stops: places to pass on the way to place, in order.
-const trip = { phase: "idle", place: null, stops: [], routes: [], chosen: 0, reason: "", tracker: null, now: null, request: 0, off: 0, lastReroute: 0, rerouting: false, delay: 0, told: {} };
+const trip = { phase: "idle", place: null, stops: [], routes: [], chosen: 0, reason: "", tracker: null, now: null, request: 0, off: 0, lastReroute: 0, rerouting: false, walk: false, delay: 0, told: {} };
 let here = null, speed = 0, course = 0, following = true, denied = false, announcer = new Announcer();
 
 function set(phase, more = {}) { Object.assign(trip, { phase }, more); body.dataset.phase = phase; following = true; draw(); renderTrip(); aim(); }
 
 function choose(place) {
   store.set("recents", [place, ...store.get("recents", []).filter((p) => p.name !== place.name || metres(p.at, place.at) > 30)].slice(0, 12));
-  return plan(place, []);
+  return plan(place, [], false);
 }
 
-async function plan(place, stops) {
+async function plan(place, stops, walk = trip.walk) {
   const mine = ++trip.request;
   stopTalking();
   // A trip starts where the driver is: on the dashboard, or in Maps when that is open.
   if (!["dash", "drive"].includes(body.dataset.page)) go("dash");
-  set("loading", { place, stops, routes: [], chosen: 0, tracker: null, now: null });
+  set("loading", { place, stops, walk, routes: [], chosen: 0, tracker: null, now: null });
   const from = await firstFix();
   if (mine !== trip.request) return;
+  // Next to the car there is no way to show.
+  if (from && walk && !stops.length && metres(from, place.at) < 25) return set("arrived");
   if (!from) return set("failed", { reason: denied ? "Location is off, so there is no starting point." : "Your position is not known yet. Try again outside." });
   try {
     const routes = await findRoutes([from, ...stops.map((s) => s.at), place.at]);
@@ -111,7 +113,7 @@ async function askRoutes(points, extra) {
     return j.routes;
   };
   // Two free servers with the same answers. When the first is slow, the second one is asked too and the quicker one wins.
-  const routes = await Promise.any([ask("https://router.project-osrm.org/route/v1/driving/", 0), ask("https://routing.openstreetmap.de/routed-car/route/v1/driving/", 2500)])
+  const routes = await Promise.any(trip.walk ? [ask("https://routing.openstreetmap.de/routed-foot/route/v1/foot/", 0)] : [ask("https://router.project-osrm.org/route/v1/driving/", 0), ask("https://routing.openstreetmap.de/routed-car/route/v1/driving/", 2500)])
     .catch(() => { throw new Error("Could not get a route. Check your internet connection."); });
   if (!routes) throw new Error("No road route to this place.");
   return routes;
@@ -145,9 +147,10 @@ function follow() {
     if (trip.tracker.stops.length > trip.stops.length) trip.tracker.stops.shift();
     renderTrip(); draw();
   }
-  if (p.left < 30 && onRoute) {
+  // A parked car often stands away from the path.
+  if ((p.left < 30 && onRoute) || (trip.walk && !trip.stops.length && metres(here.at, trip.place.at) < 25)) {
     say(`You have arrived at ${trip.place.name}`);
-    store.set("car", { at: here.at, when: Date.now() });
+    if (!trip.walk) store.set("car", { at: here.at, when: Date.now() });
     return set("arrived", { routes: [], stops: [], tracker: null, now: null });
   }
   // Off the road counts fully, driving the route backwards counts half: a U-turn looks like that for a moment.
@@ -360,7 +363,7 @@ async function loadJams() {
 /** What the jams on the rest of the way cost. The first long one and a closed road are told once per trip. */
 function countJams() {
   if (trip.phase !== "driving" || !trip.tracker) return;
-  const on = jamsOn(trip.tracker.ahead(), jams), delay = on.reduce((n, j) => n + j.delay, 0);
+  const on = trip.walk ? [] : jamsOn(trip.tracker.ahead(), jams), delay = on.reduce((n, j) => n + j.delay, 0);
   trip.delay = delay;
   const tell = (key, text) => { if (!trip.told[key]) { trip.told[key] = true; toast(text, 9000); say(text); } };
   if (on.some((j) => j.level === 4)) tell("closed", "A road on your route is closed");
@@ -432,7 +435,7 @@ function draw() {
     const source = map.getSource("route");
     if (source.shown !== route || source.roads !== roads || source.jams !== jamRoads || map.getSource("other").shown !== other) {
       map.getSource("other").setData(line(other)); map.getSource("edge").setData(line(route));
-      source.setData({ type: "FeatureCollection", features: paint(route, roads, jamRoads).map((p) => ({ ...line(p.line), properties: { level: p.level } })) });
+      source.setData({ type: "FeatureCollection", features: (trip.walk ? [{ level: 0, line: route }] : paint(route, roads, jamRoads)).map((p) => ({ ...line(p.line), properties: { level: p.level } })) });
       source.shown = route; source.roads = roads; source.jams = jamRoads; map.getSource("other").shown = other;
     }
   }
@@ -541,7 +544,7 @@ function followGoogle() {
 map.on("render", followGoogle);
 /** While a route is chosen: Google's own route, with the traffic of now on it. */
 function showChoice() {
-  const on = settings.google && trip.phase === "preview" && here, src = on ? `https://maps.google.com/maps?saddr=${[...here.at].reverse().map((n) => n.toFixed(6))}&daddr=${[...trip.stops, trip.place].map((p) => [...p.at].reverse().map((n) => n.toFixed(6))).join("+to:")}&dirflg=d&layer=t&output=embed` : "";
+  const on = settings.google && trip.phase === "preview" && here, src = on ? `https://maps.google.com/maps?saddr=${[...here.at].reverse().map((n) => n.toFixed(6))}&daddr=${[...trip.stops, trip.place].map((p) => [...p.at].reverse().map((n) => n.toFixed(6))).join("+to:")}&dirflg=${trip.walk ? "w" : "d"}&layer=t&output=embed` : "";
   if (choice.dataset.src === src) return;
   choice.dataset.src = src; choice.hidden = !on; choice.classList.remove("ready");
   choice.replaceChildren(...(on ? [el("iframe", { title: "Google's route with traffic", src, onload: () => setTimeout(() => choice.dataset.src === src && choice.classList.add("ready"), 900) })] : []));
@@ -590,7 +593,7 @@ function renderTrip() {
   if (phase === "idle" && denied) content = note("Location is off", "Allow location for this site in Settings, then reload.");
   if (phase === "loading") content = [...note(place.name, "Finding the way", close()), stopList()];
   if (phase === "failed") content = [...note(place.name, trip.reason, close()), stopList(), el("button.big", { onclick: () => plan(place, trip.stops) }, "Try again")];
-  if (phase === "arrived") content = note(place.name, "You have arrived. Your parking spot is saved.", el("button.big", { onclick: end }, "Done"));
+  if (phase === "arrived") content = note(place.name, trip.walk ? "Your car is here." : "You have arrived. Your parking spot is saved.", el("button.big", { onclick: end }, "Done"));
   if (phase === "preview") content = [
     el(".row", {}, el(".name", {}, el("h2.one", {}, place.name), el("small.one", {}, place.detail || "")), round("Save this place", "star", () => savePlace(place)), close()),
     stopList(),
@@ -775,7 +778,7 @@ function handsFree() {
 
 // ---------- All apps, sidebar, swiping ----------
 // link: opens another app. run: something Shotgun does itself. Safari cannot tell which apps are installed.
-const parkingLink = () => { const { at } = store.get("car"); return `https://www.google.com/maps/dir/?api=1&destination=${at[1]},${at[0]}&travelmode=walking`; };
+const findCar = () => plan({ name: "My car", at: store.get("car").at }, [], true);
 function saveParking() {
   if (!here) return toast("Your position is not known yet.");
   store.set("car", { at: here.at, when: Date.now() }); if (body.dataset.page === "apps") renderApps(); renderSidebar(); toast("Parking spot saved");
@@ -790,7 +793,7 @@ const APPS = [
   { name: "Spotify", icon: "music", colors: "#3ccf6b,#128a3f", link: "https://open.spotify.com/" }, { name: "Apple Music", icon: "music", colors: "#fb5c74,#e01f35", link: "music://" },
   { name: "SoundCloud", icon: "music", colors: "#ff8a3c,#ff5500", link: "soundcloud://" }, { name: "Google Maps", icon: "pin", colors: "#5aa1ff,#1a66d8", link: "https://maps.google.com/" }, { name: "Waze", icon: "car", colors: "#3cc3e8,#0b84b0", link: "https://waze.com/ul" },
   { name: "Save parking", icon: "park", colors: "#5aa1ff,#0a5fe0", run: saveParking },
-  { name: "Find my car", icon: "car", colors: "#ff9f45,#e0620a", link: parkingLink, when: () => store.get("car") },
+  { name: "Find my car", icon: "car", colors: "#ff9f45,#e0620a", run: findCar, when: () => store.get("car") },
   { name: "Settings", icon: "gear", colors: "#a5a5aa,#636366", run: () => openSettings() },
   { name: "Road cameras", icon: "cam", colors: "#5fd0d8,#147a86", link: "https://dishub.surabaya.go.id/sits_cctv" },
   { name: "WhatsApp", icon: "chat", colors: "#4cd97b,#149a54", link: "https://wa.me/" }, { name: "YouTube Music", icon: "play", colors: "#ff5a5a,#cc1420", link: "https://music.youtube.com/" }, { name: "Podcasts", icon: "mic", colors: "#c67bf0,#8540c2", link: "podcasts://" },
