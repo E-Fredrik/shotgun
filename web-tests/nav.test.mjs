@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { Announcer, Tracker, clock, dialable, distance, duration, icon, instruction, spoken } from "../docs/nav.js";
+import { Announcer, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, spoken } from "../docs/nav.js";
 
 const at = (e, n) => [112.63 + e / (111195 * Math.cos(-7.28 * Math.PI / 180)), -7.28 + n / 111195];
 const step = (type, modifier, d, name = "", more = {}) => ({ distance: d, name, driving_side: "left", maneuver: { type, modifier, ...more } });
@@ -109,4 +109,10 @@ test("stops on the way are announced, reached once and passed", () => {
   assert.equal(p.step.text, "Arrive at Bakso Jalil"); assert.equal(p.reached, null);
   const reached = []; for (let n = 112; n <= 1000; n += 12) { p = t.update(at(0, n)); if (p.reached) reached.push(p.reached.name); }
   assert.deepEqual(reached, ["Bakso Jalil"]); assert.equal(p.step.text, "Arrive at your destination");
+});
+
+test("a copied Google Maps link gives the exact place, other links none", () => {
+  const p = googlePlace("Look: https://www.google.co.id/maps/place/Caf%C3%A9+%26+Co/@-7.1,112.1,12z/data=!3m1!3d-7.1!4d112.1!8m2!3d-7.25!4d112.75?entry=ttu");
+  assert.deepEqual([p.name, p.at], ["Caf\u00e9 & Co", [112.75, -7.25]]);
+  for (const bad of ["warung", "https://maps.app.goo.gl/x", "https://google.com.evil.example/maps/place/X/data=!3d-7.1!4d112.1", "https://www.google.com/maps/place/X/@-7.1,112.1,12z", "https://www.google.com/maps/place/X/data=!3d-97.1!4d112.1"]) assert.equal(googlePlace(bad), null, bad);
 });

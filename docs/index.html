@@ -6,12 +6,12 @@
 <meta name="description" content="Your phone as the car screen: map with the next turn, music, calls.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data: blob: https://tiles.openfreemap.org https://*.scdn.co https://*.spotifycdn.com; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://router.project-osrm.org https://routing.openstreetmap.de https://api.spotify.com https://accounts.spotify.com https://api.tomtom.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data: blob: https://tiles.openfreemap.org https://*.scdn.co https://*.spotifycdn.com https://*.mzstatic.com; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://router.project-osrm.org https://routing.openstreetmap.de https://api.spotify.com https://accounts.spotify.com https://api.tomtom.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Shotgun">
-<meta name="theme-color" content="#ff7a3c">
+<meta name="theme-color" content="#04101a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-180.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -54,6 +54,10 @@
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></symbol>
   <symbol id="i-mic" viewBox="0 0 24 24"><rect class="solid" x="9" y="2.500" width="6" height="11.500" rx="3"/><path d="M5 11.500a7 7 0 0 0 14 0M12 18.500V22"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.500 12.500l5 5 10-11"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.800 5.900 6.400.8-4.700 4.400 1.200 6.400L12 17.400l-5.700 3.100 1.200-6.400L2.800 9.700l6.400-.8z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></symbol>
   <symbol id="i-lights" viewBox="0 0 24 24"><rect x="7.500" y="2.500" width="9" height="19" rx="4.500"/><circle class="solid" cx="12" cy="7" r="1.700"/><circle class="solid" cx="12" cy="12" r="1.700"/><circle class="solid" cx="12" cy="17" r="1.700"/></symbol>
   <symbol id="i-food" viewBox="0 0 24 24"><path d="M6 3v6a2.500 2.500 0 0 0 5 0V3M8.500 3v18M17 21v-7h-2.500V8c0-3 1-4.500 2.500-5z"/></symbol>
   <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10.500h1.500a2.500 2.500 0 0 1 0 5H17M8 3v2.500M12.500 3v2.500"/></symbol>
@@ -72,6 +76,7 @@
     <div id="plan" class="card">
       <button id="where"><svg class="ico"><use href="#i-search"></use></svg>Search Maps</button>
       <div id="quick"></div>
+      <div id="kept" class="scroll"></div>
       <div id="turn" hidden><svg class="ico"><use></use></svg><div><b></b><span></span><small hidden></small></div></div>
       <div id="sheet" hidden></div>
     </div>
@@ -79,10 +84,9 @@
     <div id="mapcard">
       <div id="map"></div>
       <div id="speed" aria-label="Speed"><b>--</b><small>km/h</small></div>
-      <div id="tools"><button id="traffic" aria-label="Traffic"><svg class="ico"><use href="#i-lights"></use></svg></button><button id="centre" aria-label="Centre the map on me" hidden><svg class="ico"><use href="#i-centre"></use></svg></button></div>
+      <div id="tools"><button id="open-map" aria-label="Open Maps"><svg class="ico"><use href="#i-expand"></use></svg></button><button id="traffic" aria-label="Traffic"><svg class="ico"><use href="#i-lights"></use></svg></button><button id="centre" aria-label="Centre the map on me" hidden><svg class="ico"><use href="#i-centre"></use></svg></button><div id="zoom"><button aria-label="Zoom in"><svg class="ico"><use href="#i-plus"></use></svg></button><button aria-label="Zoom out"><svg class="ico"><use href="#i-minus"></use></svg></button></div></div>
       <div id="trip" hidden></div>
       <p id="credit"><a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
-      <button id="open-map" aria-label="Open Maps"></button>
     </div>
   </section>
   <section id="music" class="page" aria-label="Music"></section>
@@ -95,12 +99,12 @@
   <time id="clock"></time>
   <small id="power" hidden></small>
   <div id="side">
-  <button data-go="drive" aria-label="Maps"><span class="app"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#f4f1e8"/><path d="M0 11A11 11 0 0 1 11 0h9L0 21z" fill="#8edb7c"/><path d="M48 17v20a11 11 0 0 1-3 7.600L30 30z" fill="#7fd0f5"/><path d="M22-1L49 27" stroke="#fff" stroke-width="7"/><path d="M22-1L49 27" stroke="#ffd34d" stroke-width="4.500"/><path d="M20 0v48" stroke="#fff" stroke-width="12"/><path d="M20 0v48" stroke="#2a86ff" stroke-width="8"/><circle cx="20" cy="29" r="11" fill="#fff"/><circle cx="20" cy="29" r="9" fill="#1473f2"/><path d="M20 22.500l5 12-5-2.400-5 2.400z" fill="#fff"/></svg></span></button>
-  <button data-go="music" aria-label="Music"><span class="app music"><svg class="ico"><use href="#i-music"></use></svg></span></button>
-  <button data-go="calls" aria-label="Phone"><span class="app phone"><svg class="ico"><use href="#i-phone"></use></svg></span></button>
+  <button data-go="drive" aria-label="Maps"><span class="app"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#f4f1e8"/><path d="M0 11A11 11 0 0 1 11 0h9L0 21z" fill="#8edb7c"/><path d="M48 17v20a11 11 0 0 1-3 7.600L30 30z" fill="#7fd0f5"/><path d="M22-1L49 27" stroke="#fff" stroke-width="7"/><path d="M22-1L49 27" stroke="#ffd34d" stroke-width="4.500"/><path d="M20 0v48" stroke="#fff" stroke-width="12"/><path d="M20 0v48" stroke="#2a86ff" stroke-width="8"/><circle cx="20" cy="29" r="11" fill="#fff"/><circle cx="20" cy="29" r="9" fill="#1473f2"/><path d="M20 22.500l5 12-5-2.400-5 2.400z" fill="#fff"/></svg><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/45/ac/8745ac7c-5039-702e-d172-62f268009dae/Placeholder.mill/200x200Icon.ApSiOS01-75.png"></span></button>
+  <button data-go="music" aria-label="Music"><span class="app music"><svg class="ico"><use href="#i-music"></use></svg><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/67/9a/fb679a0e-0a7d-46e2-9090-d9d990e49011/Placeholder.mill/200x200Icon.ApSiOS01-75.png"></span></button>
+  <button data-go="calls" aria-label="Phone"><span class="app phone"><svg class="ico"><use href="#i-phone"></use></svg><img alt="" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/b4/7b/18b47bb9-d7a0-bf55-e55e-4779fae6cb48/Placeholder.mill/200x200Icon.ApSiOS01-75.png"></span></button>
   </div>
   <i></i>
-  <button id="switch" data-go="apps" aria-label="All apps"><svg class="dots" viewBox="0 0 44 22"><path class="grid" d="M0 0h9.500v9.500H0zM11.500 0H21v9.500h-9.500zM23 0h9.500v9.500H23zM34.500 0H44v9.500h-9.500zM0 12.500h9.500V22H0zM11.500 12.500H21V22h-9.500zM23 12.500h9.500V22H23zM34.500 12.500H44V22h-9.500z"/><path class="board" d="M7 0h10a3 3 0 0 1 3 3v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V3a3 3 0 0 1 3-3zM6 12h12a2 2 0 0 1 2 2v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-5a2 2 0 0 1 2-2zM24 0h13a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H24a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2z"/></svg></button>
+  <button id="switch" data-go="apps" aria-label="All apps"><svg class="dots" viewBox="0 0 44 22"><path class="grid" d="M13 2h5v5h-5zM19.5 2h5v5h-5zM26 2h5v5h-5zM13 8.5h5v5h-5zM19.5 8.5h5v5h-5zM26 8.5h5v5h-5zM13 15h5v5h-5zM19.5 15h5v5h-5zM26 15h5v5h-5z"/><path class="board" transform="translate(12.500 1.500) scale(.86) translate(-12 0)" d="M7 0h10a3 3 0 0 1 3 3v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V3a3 3 0 0 1 3-3zM6 12h12a2 2 0 0 1 2 2v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-5a2 2 0 0 1 2-2zM24 0h13a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H24a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2z"/></svg></button>
 </nav>
 <dialog id="search">
   <div class="row"><input id="query" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" maxlength="120"><button class="round" data-close aria-label="Close search"><svg class="ico"><use href="#i-x"></use></svg></button></div>

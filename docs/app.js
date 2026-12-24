@@ -1,5 +1,5 @@
 import * as maplibregl from "./vendor/maplibre-gl.mjs";
-import { Announcer, Tracker, dialable, distance, duration, metres } from "./nav.js";
+import { Announcer, Tracker, dialable, distance, duration, googlePlace, metres } from "./nav.js";
 import { mapStyle } from "./mapstyle.js";
 import { logOut, spotifyLoggedIn, startMusic } from "./music.js";
 import { findKind, findPlaces, rankPlaces } from "./places.js";
@@ -17,8 +17,6 @@ function go(page) {
   // Like CarPlay: the last button shows the dashboard, and on the dashboard it shows all apps.
   const last = $("#switch"), onDash = page === "dash";
   last.dataset.go = onDash ? "apps" : "dash"; last.ariaLabel = onDash ? "All apps" : "Dashboard";
-  // On the dashboard the whole map is one button that opens Maps.
-  $("#trip").inert = $("#tools").inert = onDash;
   $("#trip").classList.remove("open");
   if (page === "apps") renderApps(); else appPage = 0;
   renderDots();
@@ -114,7 +112,7 @@ function start() {
   if (here) follow();
   keepAwake();
 }
-function end() { trip.request++; stopTalking(); set("idle", { place: null, stops: [], routes: [], tracker: null, now: null, rerouting: false }); }
+function end() { scale = 0; trip.request++; stopTalking(); set("idle", { place: null, stops: [], routes: [], tracker: null, now: null, rerouting: false }); }
 
 function follow() {
   if (trip.phase !== "driving") return;
@@ -191,7 +189,7 @@ if ("geolocation" in navigator) {
 
 /** Metres per second from two positions, for when the phone gives no speed. A step smaller than the GPS error is standing still. */
 const pace = (a, b) => { const step = a ? metres(a.at, b.at) : 0; return step > Math.min(b.accuracy, 15) / 2 ? step / Math.max(0.5, (b.when - a.when) / 1000) : 0; };
-function showSpeed() { $("#speed b").textContent = lost() ? "--" : here.kmh; }
+function showSpeed() { const off = lost(); $("#speed b").textContent = off ? "--" : here.kmh; $("#speed").classList.toggle("fast", !off && settings.limit > 0 && here.kmh > settings.limit); }
 
 /** Old positions must not look like live guidance. Standing still, the last one stays true for a while. */
 const lost = () => denied || !here || Date.now() - here.when > (here.standing ? 60000 : 10000);
@@ -260,13 +258,25 @@ map.on("style.load", () => {
 for (const e of ["dragstart", "rotatestart", "pitchstart", "zoomstart"]) map.on(e, (x) => { if (x.originalEvent) { following = false; $("#centre").hidden = false; } });
 $("#centre").onclick = () => { following = true; aim(); };
 $("#traffic").onclick = askTraffic;
+// On the dashboard a tap on the map opens Maps. Dragging and pinching move the map there too.
+map.on("click", () => { if (body.dataset.page === "dash") go("drive"); });
+let scale = 0, movedAt = 0;
+for (const [i, b] of document.querySelectorAll("#zoom button").entries()) b.onclick = () => {
+  const step = i ? -0.8 : 0.8;
+  // While following the car the wish is kept, so the next position does not undo it.
+  if (following && trip.phase === "driving") { scale = Math.max(-5, Math.min(2, scale + step)); return aim(); }
+  following = false; $("#centre").hidden = false; map.easeTo({ zoom: map.getZoom() + step, duration: 250 });
+};
+// On the way, a map that was moved goes back to the car by itself.
+map.on("moveend", (e) => { $("#map").dataset.zoom = map.getZoom().toFixed(2); if (e.originalEvent) movedAt = Date.now(); });
+setInterval(() => { if (!following && trip.phase === "driving" && Date.now() - movedAt > 15000) { following = true; aim(); } }, 1000);
 
 // ---------- Traffic ----------
 // Live traffic is not free without an account anywhere. TomTom's free plan needs only an email address.
 function showTraffic(before = firstLabel()) {
   const key = store.get("tomtom"), on = !!key && settings.traffic !== false;
   for (const b of document.querySelectorAll("[aria-label=Traffic]")) b.setAttribute("aria-pressed", on);
-  for (const [id, path] of [["flow", "flow/relative-delay"], ["incidents", "incidents/s3"]]) {
+  for (const [id, path] of [["flow", "flow/relative"], ["incidents", "incidents/s3"]]) {
     if (map.getLayer(id)) map.removeLayer(id);
     if (map.getSource(id)) map.removeSource(id);
     if (!on || !map.getSource("route")) continue;
@@ -343,7 +353,7 @@ function aim(moved = true) {
   if (trip.phase === "driving" && here) {
     // The car sits low on the map, so more of the road ahead is visible.
     const free = h - pad.top - pad.bottom;
-    map.easeTo({ center: trip.now?.off < 40 ? trip.now.point : here.at, bearing: course, pitch: 50, zoom: 17.2 - Math.min(2, speed / 15), padding: { ...pad, top: pad.top + free * 0.22 }, duration: 1000, easing: (t) => t });
+    map.easeTo({ center: trip.now?.off < 40 ? trip.now.point : here.at, bearing: course, pitch: 50, zoom: 17.2 - Math.min(2, speed / 15) + scale, padding: { ...pad, top: pad.top + free * 0.22 }, duration: 1000, easing: (t) => t });
   } else if (trip.phase === "preview" && moved) {
     const box = new maplibregl.LngLatBounds();
     trip.routes.forEach((r) => r.geometry.coordinates.forEach((c) => box.extend(c)));
@@ -412,12 +422,12 @@ function renderTrip() {
     el(".more", {}, stopList() || "",
       el(".row", {}, round(settings.muted ? "Turn voice on" : "Turn voice off", settings.muted ? "mute" : "voice", toggleVoice), round("Share arrival time", "share", shareArrival),
         el("button.soft", { onclick: askStop }, "Add stop"), el("button.big.stop", { ariaLabel: "End trip", onclick: end }, "End"))),
-    el("button.facts", { ariaLabel: "Trip options", onclick: () => { panel.classList.toggle("open"); aim(); } }, el("span"), el("span"), el("span"), ico("more")));
+    el("button.facts", { ariaLabel: "Trip options", onclick: () => { if (body.dataset.page === "dash") return go("drive"); panel.classList.toggle("open"); aim(); } }, el("span"), el("span"), el("span"), ico("more")));
 
   const spots = ["home", "work"].map((k) => { const p = store.get(k), name = k === "home" ? "Home" : "Work";
     return chip(name, k, "#0a6fe8", () => (p ? choose(p) : openSearch(`Set ${name}`, (x) => { store.set(k, x); renderTrip(); })), p ? `Go to ${name}` : `Set ${name}`); });
   $("#quick").replaceChildren(...spots, ...NEAR.slice(0, 2).map((n) => chip(n.name, n.icon, n.color, () => { openSearch("Search Maps"); lookNear(n); })));
-  renderTurn();
+  renderKept(); renderTurn();
 }
 function shareArrival() {
   if (!trip.now) return;
@@ -442,15 +452,17 @@ function openSearch(title, done = choose) {
   picked = done;
   asked++;
   $("#query").value = ""; $("#query").placeholder = title; $("#query").ariaLabel = title;
-  results(store.get("recents", []), "Search for a place, a street or a kind of food");
-  $("#search").showModal(); $("#query").focus();
+  before();
+  $("#search").showModal();
+  // With places of before to show, the keyboard waits for a tap: in landscape it would cover them.
+  if (!$("#results .place")) $("#query").focus(); else $("#query").blur();
 }
 $("#where").onclick = () => openSearch("Search Maps");
 $("#near").replaceChildren(...NEAR.map((n) => chip(n.name, n.icon, n.color, () => lookNear(n))));
 $("#query").addEventListener("input", () => {
   clearTimeout(typing);
   const q = $("#query").value.trim();
-  if (q.length < 2) { asked++; return results(store.get("recents", []), "Search for a place, a street or a kind of food"); }
+  if (q.length < 2) { asked++; return before(); }
   typing = setTimeout(() => find(q), 250);
 });
 $("#query").addEventListener("keydown", (e) => { if (e.key !== "Enter") return; clearTimeout(typing); const q = $("#query").value.trim(); if (q.length > 1) find(q); $("#query").blur(); });
@@ -483,6 +495,9 @@ async function ask(own, open, words, order = (p) => p) {
   ]);
 }
 function find(q) {
+  const google = googlePlace(q);
+  if (google) { asked++; return results([google]); }
+  if (/^https?:/.test(q)) { asked++; return results([], "This link has no place in it. Open it in Safari and copy the long link from the address bar."); }
   const c = q.match(/^\s*(-?\d{1,2}\.\d+)\s*,\s*(-?\d{1,3}\.\d+)\s*$/);
   if (c && Math.abs(c[1]) <= 90 && Math.abs(c[2]) <= 180) { asked++; return results([{ name: `${c[1]}, ${c[2]}`, detail: "Coordinates", at: [Number(c[2]), Number(c[1])] }]); }
   const near = here?.at;
@@ -498,17 +513,38 @@ function lookNear({ name, kind, tag }) {
   const open = photon(`reverse?lat=${here.at[1]}&lon=${here.at[0]}&radius=25&limit=15&osm_tag=${tag}`);
   return ask(kind ? findKind(kind, here.at) : Promise.resolve([]), open, name);
 }
+const same = (a, b) => a.name === b.name && metres(a.at, b.at) < 30;
+const favorites = () => store.get("favorites", []);
+const isKept = (p) => favorites().some((f) => same(f, p));
+function placeRow(p, icon, open, redraw) {
+  const kept = isKept(p);
+  return el(".place-row", {}, el("button.tile.place", { onclick: () => open(p) }, el("span.badge", { style: kept ? "background:#d9a400" : null }, ico(kept ? "star" : icon)),
+    el("div", {}, el("div.one", {}, p.name), p.detail && el("small.one", {}, p.detail)), here && el("small", { style: "flex:none" }, distance(metres(here.at, p.at)))),
+  el("button.star", { "aria-pressed": kept, ariaLabel: `${kept ? "Remove" : "Add"} ${p.name} ${kept ? "from" : "to"} favourites`, onclick: () => { store.set("favorites", kept ? favorites().filter((f) => !same(f, p)) : [p, ...favorites()]); renderKept(); redraw(); } }, ico("star")));
+}
+/** Favourites first, then the last searches. */
+function keptRows(open, redraw) {
+  const mine = favorites(), recent = store.get("recents", []).filter((p) => !isKept(p));
+  return [mine.length > 0 && el("h3", {}, "Favourites"), ...mine.map((p) => placeRow(p, "star", open, redraw)), recent.length > 0 && el("h3", {}, "Recents"), ...recent.map((p) => placeRow(p, "clock", open, redraw))].filter(Boolean);
+}
+function renderKept() { $("#kept").replaceChildren(...keptRows(choose, () => {})); }
+const usePlace = (p) => { asked++; $("#search").close(); picked(p); };
+function before() {
+  const rows = keptRows(usePlace, before);
+  $("#results").replaceChildren(...(rows.length ? rows : [el("p", {}, "Search for a place, a street or a kind of food")])); $("#results").scrollTop = 0;
+}
+/** Google knows places the other sources lack. Its page cannot hand a place over, but a copied link can. */
+const googleRow = (words) => el("a.tile", { href: `https://www.google.com/maps/search/${encodeURIComponent(words)}${here ? `/@${here.at[1].toFixed(4)},${here.at[0].toFixed(4)},14z` : ""}`, target: "_blank", rel: "noopener" }, el("span.badge", {}, ico("pin"), appImage("Google Maps")), el("div", {}, "Search Google Maps", el("small.two", {}, "Then copy the long link from the address bar and paste it here")));
 function results(places, empty = "") {
-  $("#results").replaceChildren(...(places.length ? places.map((p) => el("button.tile.place", { onclick: () => { asked++; $("#search").close(); picked(p); } }, el("span.badge", {}, ico("pin")),
-    el("div", {}, el("div.one", {}, p.name), p.detail && el("small.one", {}, p.detail)), here && el("small", { style: "flex:none" }, distance(metres(here.at, p.at))))) : [el("p", {}, empty)]));
-  $("#results").scrollTop = 0;
+  const words = $("#query").value.trim();
+  $("#results").replaceChildren(...(places.length ? places.map((p) => placeRow(p, "pin", usePlace, () => results(places, empty))) : [el("p", {}, empty)]), ...(words.length > 1 && empty !== "Searching" ? [googleRow(words)] : []));
 }
 for (const d of document.querySelectorAll("dialog")) d.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) d.close(); });
 
 function form(title, content) {
   const d = $("#form"), close = () => d.close();
   d.replaceChildren(el(".row", {}, el("h2", {}, title), round("Close", "x", close)), el(".tiles.scroll", {}, content(close)));
-  d.showModal();
+  if (!d.open) d.showModal();
   // Start on the page itself, not with a ring around the close button.
   d.tabIndex = -1; d.focus();
 }
@@ -560,14 +596,19 @@ function saveParking() {
 }
 const APPS = [
   { name: "Spotify", icon: "music", colors: "#3ccf6b,#128a3f", link: "https://open.spotify.com/" }, { name: "Apple Music", icon: "music", colors: "#fb5c74,#e01f35", link: "music://" },
-  { name: "Google Maps", icon: "pin", colors: "#5aa1ff,#1a66d8", link: "https://maps.google.com/" }, { name: "Waze", icon: "car", colors: "#3cc3e8,#0b84b0", link: "https://waze.com/ul" },
-  { name: "WhatsApp", icon: "chat", colors: "#4cd97b,#149a54", link: "https://wa.me/" }, { name: "Save parking", icon: "park", colors: "#5aa1ff,#0a5fe0", run: saveParking },
+  { name: "SoundCloud", icon: "music", colors: "#ff8a3c,#ff5500", link: "soundcloud://" }, { name: "Google Maps", icon: "pin", colors: "#5aa1ff,#1a66d8", link: "https://maps.google.com/" }, { name: "Waze", icon: "car", colors: "#3cc3e8,#0b84b0", link: "https://waze.com/ul" },
+  { name: "Save parking", icon: "park", colors: "#5aa1ff,#0a5fe0", run: saveParking },
   { name: "Find my car", icon: "car", colors: "#ff9f45,#e0620a", link: parkingLink, when: () => store.get("car") },
   { name: "Settings", icon: "gear", colors: "#a5a5aa,#636366", run: () => openSettings() },
-  { name: "YouTube Music", icon: "play", colors: "#ff5a5a,#cc1420", link: "https://music.youtube.com/" }, { name: "Podcasts", icon: "mic", colors: "#c67bf0,#8540c2", link: "podcasts://" },
+  { name: "WhatsApp", icon: "chat", colors: "#4cd97b,#149a54", link: "https://wa.me/" }, { name: "YouTube Music", icon: "play", colors: "#ff5a5a,#cc1420", link: "https://music.youtube.com/" }, { name: "Podcasts", icon: "mic", colors: "#c67bf0,#8540c2", link: "podcasts://" },
   { name: "Messages", icon: "chat", colors: "#6be27a,#1f9e3a", link: "sms:" }, { name: "Telegram", icon: "centre", colors: "#5cc0f0,#1c78b3", link: "tg://" },
   { name: "Gojek", icon: "shop", colors: "#35c759,#007a1a", link: "gojek://" }, { name: "Grab", icon: "food", colors: "#2fc46e,#00753d", link: "grab://" },
   { name: "Edit sidebar", icon: "apps", colors: "#8583f0,#5856d6", run: () => editSidebar() }];
+const ICONS = {"Google Maps": "PurpleSource211/v4/9e/4a/4a/9e4a4aa0-eeac-3004-b09e-fc6b62775ec5/Placeholder.mill", "Gojek": "PurpleSource211/v4/9d/c7/68/9dc76894-e42a-e885-6f8f-cd92b19930d1/Placeholder.mill", "Waze": "PurpleSource211/v4/83/d6/6d/83d66d8d-4cef-24cc-9c97-3cda3e959ce4/Placeholder.mill", "SoundCloud": "PurpleSource211/v4/12/8d/81/128d818f-1ded-7b01-9e95-b4ec742d0d5d/Placeholder.mill", "WhatsApp": "PurpleSource221/v4/db/99/22/db9922b0-273b-9935-d56a-a0aee8b0f45d/Placeholder.mill", "Telegram": "PurpleSource221/v4/5d/2a/6e/5d2a6e9c-0cfa-f7ca-4d53-1aa5e8704312/Placeholder.mill", "Podcasts": "PurpleSource211/v4/81/91/d9/8191d9fa-6f44-4a03-3c34-21dcd822741a/Placeholder.mill", "YouTube Music": "PurpleSource221/v4/bd/ea/b8/bdeab817-685b-17bc-7780-ad71436716e3/Placeholder.mill", "Grab": "PurpleSource221/v4/1b/be/c4/1bbec4c7-a081-a6f4-0f07-e29bc77ae45f/Placeholder.mill", "Spotify": "PurpleSource211/v4/20/ff/57/20ff57ac-2e49-bd38-d24a-86fd68e262d9/Placeholder.mill", "Messages": "PurpleSource221/v4/9a/67/f2/9a67f2bc-be6d-6000-a189-660f06626d12/Placeholder.mill", "Apple Music": "PurpleSource221/v4/fb/67/9a/fb679a0e-0a7d-46e2-9090-d9d990e49011/Placeholder.mill"};
+/** The real icon, straight from Apple's App Store. It lies over the drawn one, which stays when there is no internet. */
+function appImage(name) {
+  return ICONS[name] && el("img", { alt: "", src: `https://is1-ssl.mzstatic.com/image/thumb/${ICONS[name]}/200x200Icon.ApSiOS01-75.png`, draggable: false, onerror: (e) => e.target.remove() });
+}
 const usable = () => APPS.filter((a) => !a.when || a.when());
 const PER_PAGE = 8;
 const pageCount = () => Math.ceil(usable().length / PER_PAGE);
@@ -575,7 +616,7 @@ const launch = (a, tag, ...inside) => (a.run ? el("button" + tag, { onclick: a.r
 
 function renderApps() {
   appPage = Math.min(appPage, pageCount() - 1);
-  $("#apps").replaceChildren(el(".icons", {}, usable().slice(appPage * PER_PAGE, (appPage + 1) * PER_PAGE).map((a) => launch(a, "", el("span", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon)), a.name))));
+  $("#apps").replaceChildren(el(".icons", {}, usable().slice(appPage * PER_PAGE, (appPage + 1) * PER_PAGE).map((a) => launch(a, "", el("span", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon), appImage(a.name)), a.name))));
   renderDots();
 }
 function renderDots() {
@@ -588,7 +629,7 @@ function renderDots() {
 function renderSidebar() {
   document.querySelectorAll("#side [data-extra]").forEach((e) => e.remove());
   const chosen = settings.sidebar ?? [];
-  $("#side").append(...chosen.map((n) => usable().find((a) => a.name === n)).filter(Boolean).map((a) => { const b = launch(a, "", el("span.app", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon))); b.dataset.extra = ""; return b; }));
+  $("#side").append(...chosen.map((n) => usable().find((a) => a.name === n)).filter(Boolean).map((a) => { const b = launch(a, "", el("span.app", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon), appImage(a.name))); b.dataset.extra = ""; return b; }));
   sideMore();
 }
 function sideMore() { const s = $("#side"); s.classList.toggle("more", s.scrollHeight - s.clientHeight - s.scrollTop > 6 || s.scrollWidth - s.clientWidth - s.scrollLeft > 6); }
@@ -600,13 +641,13 @@ function editSidebar() {
       const mark = el("span", { style: "margin-left:auto;display:grid" }), on = () => (settings.sidebar ?? []).includes(a.name);
       const show = () => { tile.setAttribute("aria-pressed", on()); mark.replaceChildren(ico(on() ? "check" : "plus")); };
       const tile = el("button.tile", { ariaLabel: a.name, onclick: () => { settings.sidebar = on() ? settings.sidebar.filter((n) => n !== a.name) : [...(settings.sidebar ?? []), a.name]; save(); renderSidebar(); show(); } },
-        el("span.badge", { style: `background:linear-gradient(${a.colors})` }, ico(a.icon)), a.name, mark);
+        el("span.badge", { style: `border-radius:10px;background:linear-gradient(${a.colors})` }, ico(a.icon), appImage(a.name)), a.name, mark);
       show();
       return tile;
     })]);
 }
 
-// The dashboard and the app pages lie side by side. From the dashboard both directions lead to the apps.
+// The dashboard and the app pages lie side by side. Swipes count on the cards, the map takes its own. From the dashboard both directions lead to the apps.
 let pull = null, pulledAt = 0;
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const pulled = () => $(body.dataset.page === "dash" ? "#drive" : "#apps");
@@ -620,7 +661,7 @@ function turnPage(step) {
   if (!calm.matches) pulled().animate([{ transform: `translateX(${step * 45}%)`, opacity: 0.2 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,.9,.3,1)" });
 }
 const stage = $("#stage");
-stage.addEventListener("pointerdown", (e) => { pull = ["dash", "apps"].includes(body.dataset.page) && e.isPrimary ? { x: e.clientX, y: e.clientY, dx: 0, on: false } : null; });
+stage.addEventListener("pointerdown", (e) => { pull = (body.dataset.page === "apps" || (body.dataset.page === "dash" && e.target.closest("#plan, #playing"))) && e.isPrimary ? { x: e.clientX, y: e.clientY, dx: 0, on: false } : null; });
 stage.addEventListener("pointermove", (e) => {
   if (!pull) return;
   pull.dx = e.clientX - pull.x;
@@ -650,9 +691,10 @@ document.addEventListener("keydown", (e) => { if (!document.querySelector("dialo
 function openSettings() {
   form("Settings", (close) => [
     el("button.tile", { onclick: () => { settings.driver = settings.driver === "right" ? "left" : "right"; save(); close(); aim(); } }, badge("car", "#0a6fe8"), el("div", {}, "Driver sits on the " + settings.driver, el("small", {}, "Tap to change the dock side"))),
+    el("button.tile", { onclick: () => { const steps = [0, 40, 60, 80, 100]; settings.limit = steps[(steps.indexOf(settings.limit ?? 0) + 1) % steps.length]; save(); showSpeed(); openSettings(); } }, badge("car", "#d92f27"), el("div", {}, settings.limit ? `Warn me above ${settings.limit} km/h` : "No speed warning", el("small", {}, "Tap to change"))),
     el("button.tile", { onclick: editSidebar }, badge("apps", "#5856d6"), el("div", {}, "Edit sidebar", el("small", {}, "Put more apps next to Maps, Music and Phone"))),
     ...["home", "work"].filter((k) => store.get(k)).map((k) => el("button.tile", { onclick: () => { store.set(k, null); renderTrip(); close(); } }, badge(k, "#636366"), el("div", {}, `Forget ${k}`, el("small.one", {}, store.get(k).name)))),
-    el("button.tile", { onclick: () => { store.set("recents", null); close(); toast("Recent places cleared"); } }, badge("x", "#636366"), "Clear recent places"),
+    el("button.tile", { onclick: () => { store.set("recents", null); renderKept(); close(); toast("Recent places cleared"); } }, badge("x", "#636366"), "Clear recent places"),
     store.get("tomtom") && el("button.tile", { onclick: () => { store.set("tomtom", null); showTraffic(); close(); } }, badge("lights", "#636366"), "Remove the traffic key"),
     spotifyLoggedIn() && el("button.tile", { onclick: () => { logOut(); close(); } }, badge("music", "#d92f27"), "Log out of Spotify"),
     el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "Map: OpenFreeMap, OpenMapTiles, OpenStreetMap. Places: Overture Maps Foundation, OpenStreetMap (Photon). Routes: OSRM. Photon and OSRM see the places you look up. Everything else stays on this phone."),

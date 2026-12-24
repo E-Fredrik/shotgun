@@ -18,6 +18,8 @@ The name is the front passenger seat: the one who handles the map and the music.
 
 - **Map and turns.** Search, pick a route, add stops, keep favourites, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
 - **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
+- **Google when Apple does not know the place.** Search Google Maps inside Shotgun, tap a place, and drive there on Shotgun's own map. Google's live traffic is one tap away, and with a free TomTom key the same colours are on Shotgun's map.
+- **Made for the car.** Siri's "Drive home with Shotgun", a guide to open it by itself when the car's Bluetooth connects, the parking spot saved when it disconnects, and a speed badge that turns red above your limit.
 - **Music from any app.** On the iPhone, play, pause and skip reach whatever is playing: Spotify, Apple Music, YouTube Music, podcasts. Song names and covers come from Apple Music or Spotify. Spotify playlists and shuffle need Premium.
 - **Works like the car screen.** Maps, Music and Phone each fill the screen. The last button of the strip shows the dashboard: next turn, player and map together. Swipe there for pages with your apps, and put the ones you use into the sidebar.
 - **Handy on the road.** Nearby fuel, parking, food and toilets, the next two turns when they are close together, share your arrival time, find your parked car.

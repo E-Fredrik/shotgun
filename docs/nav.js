@@ -181,6 +181,17 @@ export function duration(s) {
   const min = Math.max(1, Math.round(s / 60));
   return min < 60 ? `${min} min` : `${Math.floor(min / 60)} h${min % 60 ? ` ${min % 60} min` : ""}`;
 }
+/** A link copied from Google Maps. The numbers after 3d and 4d are the place, the ones after @ only the middle of the map. */
+export function googlePlace(text) {
+  let url;
+  try { url = new URL(text.match(/https:\/\/\S+/)?.[0]); } catch { return null; }
+  if (!/^([a-z0-9-]+\.)*google\.(com|co\.[a-z]{2}|[a-z]{2})$/.test(url.hostname) || !url.pathname.startsWith("/maps/")) return null;
+  const at = [...url.href.matchAll(/!3d(-?\d{1,2}\.\d+)!4d(-?\d{1,3}\.\d+)/g)].at(-1);
+  if (!at || Math.abs(at[1]) > 90 || Math.abs(at[2]) > 180) return null;
+  let name = "";
+  try { name = decodeURIComponent((url.pathname.match(/^\/maps\/place\/([^/]+)/)?.[1] ?? "").replaceAll("+", " ")); } catch {}
+  return { name: name.slice(0, 120) || "Place from Google Maps", detail: "Google Maps", at: [Number(at[2]), Number(at[1])] };
+}
 export const clock = (s) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, "0")}`;
 /** Keeps what a phone can dial. Null when nothing useful is left. */
 export function dialable(text) {

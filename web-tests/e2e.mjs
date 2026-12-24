@@ -68,7 +68,7 @@ async function noteClear(page, where) {
   assert.deepEqual(hit, [], where + ": a note covers");
 }
 /** A finger that moves sideways over the page. */
-async function swipe(page, dx) { const { width, height } = page.viewportSize(), x = width / 2 - dx / 2, y = height * 0.45; await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(x + dx * i / 8, y + i); await page.mouse.up(); await wait(450); }
+async function swipe(page, dx) { const { width, height } = page.viewportSize(), x = dx > 0 ? width * 0.1 : width * (width > height ? 0.33 : 0.9), y = height * (width > height ? 0.3 : 0.13); await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(x + dx * i / 8, y + i); await page.mouse.up(); await wait(450); }
 /** Round buttons need air: between each other and to the edge of their card. */
 async function airy(page, where) {
   const tight = await page.evaluate(() => { const card = document.querySelector("#plan").getBoundingClientRect(), c = [...document.querySelectorAll("#quick .chip span")].map((e) => e.getBoundingClientRect());
@@ -122,8 +122,8 @@ const tests = {
     const { page, shot, done } = await open({ landscape: false });
     await wait(3500); await shot("place-portrait-dash"); await fits(page, "portrait dashboard"); await airy(page, "portrait dashboard");
     await button(page, "Open Maps").tap(); await wait(1200); await shot("place-portrait-idle"); await fits(page, "portrait maps"); await fillsScreen(page, "portrait");
-    await button(page, "Set Home").tap(); await page.locator("#query").fill("Pakuwon Mall"); await page.locator(".place").first().waitFor(); assert.match(await page.locator(".place .one").first().textContent(), /^Pakuwon Mall$/i); await shot("place-search"); await fits(page, "search");
-    await page.locator(".place").first().tap(); await button(page, "Go to Home").waitFor();
+    await button(page, "Set Home").tap(); await page.locator("#query").fill("Pakuwon Mall"); await page.locator("#results .place").first().waitFor(); assert.match(await page.locator("#results .place .one").first().textContent(), /^Pakuwon Mall$/i); await shot("place-search"); await fits(page, "search");
+    await page.locator("#results .place").first().tap(); await button(page, "Go to Home").waitFor();
     await page.reload(); await button(page, "Go to Home").tap();
     await button(page, "Go").waitFor(); await wait(2000); await shot("place-portrait-preview"); await fits(page, "portrait preview");
     const link = await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href");
@@ -136,18 +136,18 @@ const tests = {
     await button(page, "End trip").dblclick(); await page.locator("#where").waitFor();
     if (await page.locator("#search").evaluate((d) => d.open)) await button(page, "Close search").tap();
     if (await page.locator("#form").evaluate((d) => d.open)) await button(page, "Close").tap();
-    await page.locator("#where").tap(); await page.locator("#query").fill("pak"); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); await page.locator(".place").first().waitFor(); await wait(900); await shot("place-fuel"); assert.match(await page.locator("#results").innerText(), /Shell|Pertamina|SPBU/); await fits(page, "fuel");
+    await page.locator("#where").tap(); await page.locator("#query").fill("pak"); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); await page.locator("#results .place").first().waitFor(); await wait(900); await shot("place-fuel"); assert.match(await page.locator("#results").innerText(), /Shell|Pertamina|SPBU/); await fits(page, "fuel");
     await done();
   },
   async "stops: add before and during a trip, reach one, remove one"() {
     const { ctx, page, shot, done } = await open();
     let road; page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });
     await pick(page, "-7.2752, 112.6420"); await button(page, "Go").waitFor();
-    await button(page, "Add stop").tap(); await page.locator("#query").fill("-7.2829, 112.6505"); await page.locator(".place").first().tap();
+    await button(page, "Add stop").tap(); await page.locator("#query").fill("-7.2829, 112.6505"); await page.locator("#results .place").first().tap();
     await button(page, "Remove -7.2829, 112.6505").waitFor(); await button(page, "Go").waitFor(); await wait(1200); await shot("stops-preview"); await fits(page, "stop preview");
     assert.match(await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href"), /waypoints=-7\.2829%2C112\.6505/);
     await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1200); await shot("stops-driving"); await fits(page, "stop driving"); await carVisible(page, "with stops");
-    await options(page); await button(page, "Add stop").tap(); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); const fuel = await page.locator(".place .one").first().textContent(); await page.locator(".place").first().tap();
+    await options(page); await button(page, "Add stop").tap(); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); const fuel = await page.locator("#results .place .one").first().textContent(); await page.locator("#results .place").first().tap();
     await button(page, `Remove ${fuel}`).waitFor(); await page.waitForFunction(() => !document.querySelector("#turn b").textContent.includes("New route")); await wait(500); await shot("stops-two"); await fits(page, "two stops");
     await button(page, `Remove ${fuel}`).tap(); await button(page, `Remove ${fuel}`).waitFor({ state: "detached" });
     const before = road; for (let n = 0; n < 40 && road === before; n++) await wait(200); await wait(800);
@@ -161,7 +161,7 @@ const tests = {
     await wait(2500); await button(page, "Open Maps").tap(); await button(page, "Traffic").tap(); await shot("traffic-setup"); await fits(page, "traffic");
     assert.match(await page.getByRole("link", { name: /Open traffic/ }).getAttribute("href"), /layer=traffic/);
     await button(page, "Save").tap(); await page.getByText("does not look like").waitFor();
-    const asked = page.waitForRequest(/tile\/flow\/relative-delay\/\d+\/\d+\/\d+\.png\?key=good/);
+    const asked = page.waitForRequest(/tile\/flow\/relative\/\d+\/\d+\/\d+\.png\?key=good/);
     await page.getByLabel("TomTom key").fill("good-key-0123456789"); await button(page, "Save").tap(); await asked;
     assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "true"); await button(page, "Traffic").tap(); assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "false");
     await page.evaluate(() => localStorage.setItem("shotgun.tomtom", '"bad-key-0123456789"')); await button(page, "Traffic").tap(); await page.getByText("did not accept that key").waitFor(); assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), null);
@@ -195,10 +195,10 @@ const tests = {
     const { ctx, page, shot, done } = await open();
     await page.locator("#where").tap();
     await page.locator("#query").fill("<img src=x onerror=alert(1)> 🚗🚗"); await page.locator("#results").getByText(/No place found|onerro/).first().waitFor();
-    assert.equal(await page.locator("#results img").count(), 0, "a place name must never become HTML");
+    assert.equal(await page.locator("#results .place img, #results p img").count(), 0, "a place name must never become HTML");
     await page.locator("#query").fill("zzxqkjhgfdwq"); await page.getByText("No place found").waitFor();
     await page.locator("#query").fill("x".repeat(300)); assert.equal((await page.locator("#query").inputValue()).length, 120);
-    await page.locator("#query").fill("Sydney Opera House"); await page.locator(".place").first().tap();
+    await page.locator("#query").fill("Sydney Opera House"); await page.locator("#results .place").first().tap();
     await page.getByText("No road route").waitFor(); await shot("odd-no-road"); await fits(page, "no road");
     await ctx.setOffline(true); await button(page, "Try again").tap(); await page.getByText("Check your internet").waitFor({ timeout: 30000 });
     await ctx.setOffline(false); await button(page, "Close").tap(); await page.locator("#where").waitFor();
@@ -213,15 +213,32 @@ const tests = {
     await pick(page, "Pakuwon Mall"); await page.getByText("no starting point").waitFor();
     await done();
   },
+  async "map and kept places: drag, zoom, favourites, a Google link"() {
+    const { page, shot, done } = await open();
+    await wait(4000); const box = await page.locator("#mapcard").boundingBox(), centre = button(page, "Centre the map on me");
+    assert.ok(!await centre.isVisible());
+    await page.mouse.move(box.x + 250, box.y + 220); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(box.x + 250 - i * 18, box.y + 220 - i * 5); await page.mouse.up(); await wait(700);
+    assert.equal(await page.evaluate(() => document.body.dataset.page), "dash", "dragging the map stays on the dashboard"); await centre.waitFor(); await shot("map-dragged"); await fits(page, "dragged"); await centre.tap(); await wait(800);
+    await page.mouse.click(box.x + 120, box.y + 250); await page.waitForFunction(() => document.body.dataset.page === "drive"); await wait(1200);
+    const metres = () => page.evaluate(() => Number(document.querySelector("#map").dataset.zoom)); const z = await metres();
+    await button(page, "Zoom in").tap(); await wait(500); assert.ok(await metres() > z + 0.5); await button(page, "Zoom out").tap(); await wait(400); await button(page, "Zoom out").tap(); await wait(500); assert.ok(await metres() < z - 0.5); await shot("map-zoom"); await fits(page, "zoomed");
+    await page.locator("#where").tap(); await page.locator("#query").fill("Bakso Jalil"); await page.locator("#results .place").first().waitFor(); assert.match(await page.locator("#results").getByRole("link", { name: /Search Google Maps/ }).getAttribute("href"), /google\.com\/maps\/search\/Bakso%20Jalil\/@-7/);
+    await page.getByRole("button", { name: /^Add Bakso Jalil/ }).first().tap(); await page.getByRole("button", { name: /^Remove Bakso Jalil/ }).first().waitFor(); await shot("map-star");
+    await page.locator("#query").fill("https://maps.app.goo.gl/abc"); await page.getByText("This link has no place").waitFor();
+    await page.locator("#query").fill("https://www.google.com/maps/place/Penyetan+Pak+Nun+kendung/@-7.28,112.63,14z/data=!3m1!8m2!3d-7.2581591!4d112.634605"); await page.locator("#results .place", { hasText: "Penyetan Pak Nun kendung" }).tap();
+    await button(page, "Go").waitFor(); await button(page, "Close").tap(); await page.locator("#kept").getByText("Favourites").waitFor(); await page.locator("#kept").getByText("Recents").waitFor(); await wait(600); await shot("map-kept"); await fits(page, "kept places");
+    await page.reload(); await wait(1000); await page.locator("#where").tap(); await page.locator("#results").getByText("Favourites").waitFor(); await shot("map-kept-search"); await page.locator("#results .place").first().tap(); await button(page, "Go").waitFor();
+    await done();
+  },
   async "sidebar and swiping"() {
     const { page, shot, done } = await open();
     await wait(2500); assert.match(await page.locator("#speed b").textContent(), /^(0|--)$/);
     const on = () => page.evaluate(() => document.body.dataset.page), link = (n) => page.locator("#apps").getByRole("link", { name: n, exact: true });
-    for (const dx of [300, -300]) { await swipe(page, dx); assert.equal(await on(), "apps", "both directions open the apps"); await button(page, "Dashboard").tap(); }
+    for (const dx of [200, -200]) { await swipe(page, dx); assert.equal(await on(), "apps", "both directions open the apps"); await button(page, "Dashboard").tap(); }
     await swipe(page, 30); assert.equal(await on(), "dash", "a small move is no swipe");
-    await swipe(page, -300); await link("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
-    await swipe(page, -300); await link("Podcasts").waitFor(); await shot("apps-2"); await fits(page, "apps 2");
-    await swipe(page, -300); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 300); await link("Spotify").waitFor(); await swipe(page, 300); assert.equal(await on(), "dash");
+    await swipe(page, -200); await link("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
+    await swipe(page, -200); await link("Podcasts").waitFor(); await shot("apps-2"); await fits(page, "apps 2");
+    await swipe(page, -200); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 200); await link("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
     await page.keyboard.press("ArrowRight"); await page.keyboard.press("ArrowRight"); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
     const row = (n) => page.locator("#form").getByRole("button", { name: n, exact: true });
     for (const n of ["Spotify", "Save parking", "Waze", "WhatsApp"]) await row(n).tap(); await shot("sidebar-edit"); await fits(page, "edit sidebar"); await button(page, "Close").tap();

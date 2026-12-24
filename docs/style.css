@@ -1,16 +1,15 @@
 :root {
-  /* Apple's system colours. Day by default, night below. */
-  --text: #000; --dim: rgb(0 0 0 / .66); --glass: rgb(255 255 255 / .82); --sheet: rgb(246 246 248 / .93); --lift: rgb(255 255 255 / .5); --edge: rgb(255 255 255 / .7); --shadow: 0 2px 10px rgb(0 0 0 / .18);
-  --card: rgb(255 255 255 / .5); --bar: rgb(250 250 250 / .93); --dock: rgb(255 255 255 / .34); --dock-ring: rgb(0 0 0 / .75);
-  --blue: #0a6fe8; --green: #1f8f46; --red: #d92f27;
+  /* Like CarPlay in iOS 26: dark glass and white text always. Only the map is light by day. */
+  --text: #fff; --dim: rgb(235 235 245 / .68); --glass: rgb(24 28 40 / .88); --sheet: rgb(22 24 32 / .92); --lift: rgb(255 255 255 / .16); --shadow: 0 4px 16px rgb(0 0 0 / .28);
+  --card: rgb(20 30 46 / .52); --bar: rgb(24 28 40 / .88); --dock: rgb(20 26 44 / .62); --rim: inset 0 0 0 .7px rgb(255 255 255 / .16);
+  --blue: #0a84ff; --green: #28b14c; --red: #ff453a; color-scheme: dark;
   --t: env(safe-area-inset-top); --b: env(safe-area-inset-bottom); --l: env(safe-area-inset-left); --r: env(safe-area-inset-right);
   -webkit-text-size-adjust: 100%;
 }
-body[data-night] { --text: #fff; --dim: rgb(235 235 245 / .7); --glass: rgb(36 36 40 / .82); --sheet: rgb(28 28 30 / .93); --lift: rgb(255 255 255 / .16); --edge: rgb(255 255 255 / .16); --shadow: 0 2px 10px rgb(0 0 0 / .5); --card: rgb(20 18 30 / .5); --bar: rgb(38 38 42 / .93); --dock: rgb(10 8 20 / .4); --dock-ring: #fff; --blue: #2f8fff; color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
 html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
-body { background: #ff8a3d; color: var(--text); font: 500 17px/1.25 -apple-system, system-ui, sans-serif; user-select: none; -webkit-user-select: none; }
+body { background: #03101a; color: var(--text); font: 500 17px/1.25 -apple-system, system-ui, sans-serif; user-select: none; -webkit-user-select: none; }
 button, input { font: inherit; color: inherit; border: 0; background: none; padding: 0; }
 button, a { touch-action: manipulation; cursor: pointer; color: inherit; }
 button, .big, .soft, .tile, .icons > * { transition: transform .28s cubic-bezier(.2, .9, .3, 1), opacity .15s; }
@@ -33,15 +32,12 @@ button:disabled { opacity: .4; }
 small, .dim { font-size: 15px; font-weight: 400; color: var(--dim); }
 h2 { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
 
-/* The dashboard of a car screen: a wallpaper, two cards, the map in its own card, and a strip on the driver's side. */
+/* The dashboard of a car screen: two dark folds of light, cards of glass, the map in its own card, a capsule on the driver's side. */
 body::before { content: ""; position: fixed; inset: 0; z-index: -1; background:
-  radial-gradient(70% 95% at 100% 100%, #74f1ff 0, #86c8ff 28%, transparent 62%),
-  radial-gradient(75% 100% at 36% 108%, #a98bff 0, #f0a0ff 36%, transparent 68%),
-  radial-gradient(60% 85% at 78% -5%, #f3200c 0, #ff5420 42%, transparent 78%),
-  radial-gradient(45% 80% at 0 0, #4a1046 0, #8c2a55 34%, transparent 70%),
-  linear-gradient(130deg, #ff8a3d, #ff9d57 55%, #ff7a3c); }
-body[data-night]::after { content: ""; position: fixed; inset: 0; z-index: -1; background: rgb(8 6 20 / .62); }
-.card { background: var(--card); -webkit-backdrop-filter: blur(36px) saturate(150%); backdrop-filter: blur(36px) saturate(150%); border-radius: 16px; }
+  radial-gradient(circle 62vmax at 94% 108%, #1234a8 0, #1d4fdc 62%, #2f6df6 99%, #8fb8ff 99.300%, transparent 99.600%),
+  radial-gradient(circle 50vmax at 28% 0, #04211f 0, #0b3b38 60%, #1d6a5c 99%, #6fd9bd 99.300%, transparent 99.600%),
+  linear-gradient(135deg, #02070c, #050f33); }
+.card { background: var(--card); -webkit-backdrop-filter: blur(36px) saturate(150%); backdrop-filter: blur(36px) saturate(150%); border-radius: 22px; box-shadow: var(--rim); }
 #stage { position: fixed; inset: 0; display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); gap: 0; }
 #strip { grid-area: 1 / 1; margin-bottom: 10px; }
 #drive, .page { grid-area: 2 / 1; min-height: 0; min-width: 0; }
@@ -51,11 +47,9 @@ body:not([data-page=dash], [data-page=drive]) #drive { visibility: hidden; }
 .page { display: none; padding: 6px 4px; }
 #backdrop { display: none; position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; transform: scale(1.4); filter: blur(44px) saturate(150%) brightness(.5); }
 body[data-page=music] #backdrop { display: block; }
-body[data-page=music] :is(#stage, #dock) { --text: #fff; --dim: rgb(255 255 255 / .76); --lift: rgb(255 255 255 / .18); --card: rgb(255 255 255 / .14); --dock: rgb(0 0 0 / .22); --dock-ring: #fff; color: var(--text); }
-body[data-page=calls]::before { background: #f2f2f7; }
-body[data-page=calls] :is(.tile, #strip) { background: #fff; }
-body[data-page=calls][data-night]::before { background: #000; } body[data-page=calls][data-night]::after { display: none; }
-body[data-page=calls][data-night] :is(.tile, #strip) { background: #1c1c1e; }
+body[data-page=music] :is(#stage, #dock) { --card: rgb(255 255 255 / .14); --dock: rgb(0 0 0 / .3); }
+body[data-page=calls]::before { background: #000; }
+body[data-page=calls] :is(.tile, #strip) { background: #1c1c1e; }
 body[data-page=music] #music { display: block; }
 body[data-page=calls] #calls, body[data-page=apps] #apps { display: grid; }
 #calls { align-content: start; } #apps { align-content: safe center; overflow: visible; }
@@ -97,20 +91,21 @@ body:is([data-page=dash], [data-page=drive]) #strip { display: none; }
 .stops span { flex: 1; min-width: 0; }
 .stops button { width: 44px; height: 44px; display: grid; place-items: center; }
 
-#mapcard { container-type: size; position: relative; border-radius: 16px; overflow: hidden; background: #f3f1ec; min-width: 0; min-height: 0; }
+#mapcard { container-type: size; position: relative; border-radius: 22px; overflow: hidden; background: #f3f1ec; min-width: 0; min-height: 0; }
 #map { position: absolute; inset: 0; }
 /* How fast the car goes, always on the map. On the dashboard in the corner, in Maps above the round buttons. */
-#speed { position: absolute; left: 10px; top: 10px; width: 56px; height: 56px; border-radius: 16px; background: var(--bar); box-shadow: var(--shadow); display: grid; align-content: center; justify-items: center; line-height: 1; pointer-events: none; }
+#speed { position: absolute; left: 10px; top: 10px; width: 58px; height: 58px; border-radius: 50%; background: var(--bar); box-shadow: var(--shadow); display: grid; align-content: center; justify-items: center; line-height: 1; pointer-events: none; }
 #speed b { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 #speed small { font-size: 12px; font-weight: 600; margin-top: 2px; }
-body[data-page=drive] #speed { left: auto; top: auto; right: calc(var(--sr) - 1px); bottom: calc(var(--sb) + 150px); }
-body[data-page=drive]:has(#centre[hidden]) #speed { bottom: calc(var(--sb) + 88px); }
-body[data-page=drive][data-phase=driving] #speed { bottom: calc(var(--sb) + 220px); }
-body[data-page=drive][data-phase=driving]:has(#centre[hidden]) #speed { bottom: calc(var(--sb) + 158px); }
-#open-map { position: absolute; inset: 0; border-radius: inherit; }
-#open-map:active { transform: none; background: rgb(0 0 0 / .12); }
-body:not([data-page=dash]) #open-map, body[data-page=dash] #tools { display: none; }
-#tools { position: absolute; display: grid; gap: 12px; }
+/* In Maps: the top corner in landscape, above the buttons in portrait. */
+body[data-page=drive] #speed { left: auto; top: auto; right: calc(var(--sr) - 2px); bottom: calc(var(--sb) + 316px); }
+#tools { position: absolute; display: grid; gap: 12px; right: 10px; top: 10px; }
+body[data-page=dash] :is(#traffic, #zoom), body[data-page=drive] #open-map { display: none; }
+body[data-page=dash] #tools button { width: 44px; height: 44px; }
+#zoom { display: grid; width: 50px; border-radius: 25px; overflow: hidden; background: var(--bar); box-shadow: var(--shadow); }
+#tools #zoom button { height: 46px; border-radius: 0; background: none; box-shadow: none; }
+#zoom button + button { border-top: 1px solid rgb(255 255 255 / .16); }
+#speed.fast { background: #e01f1f; }
 #tools button { width: 50px; height: 50px; border-radius: 50%; background: var(--bar); color: var(--text); display: grid; place-items: center; box-shadow: var(--shadow); }
 #tools #centre { color: var(--blue); }
 #tools [aria-pressed=true] { background: var(--blue); color: #fff; }
@@ -140,11 +135,8 @@ body[data-night] #credit { color: #ccc; text-shadow: 0 0 3px #000, 0 0 3px #000;
 /* Maps on the whole screen, under the dock too. What to do and the arrival float on it, on the side away from the dock. */
 body[data-page=drive] #playing { display: none; }
 body[data-page=drive] #mapcard { position: fixed; inset: 0; border-radius: 0; }
-/* Solid enough to read over any street name. */
-body[data-page=drive] { --glass: rgb(250 250 252 / .92); --bar: var(--glass); --dock: rgb(246 246 248 / .82); }
-body[data-page=drive][data-night] { --glass: rgb(32 32 36 / .92); --dock: rgb(18 18 22 / .82); }
-body[data-page=drive] :is(#plan, #trip) { --lift: rgb(118 118 128 / .16); }
-body[data-page=drive][data-night] :is(#plan, #trip) { --lift: rgb(118 118 128 / .36); }
+/* Darker over the map: solid enough to read over any street name. */
+body[data-page=drive] { --dock: rgb(24 28 40 / .86); }
 body[data-page=drive] #plan { position: relative; z-index: 1; background: var(--glass); box-shadow: var(--shadow); border-radius: 22px; }
 body[data-page=drive] #trip { border-radius: 22px; left: var(--sl); right: var(--sr); bottom: calc(var(--sb) + 12px); }
 /* On the big map the numbers stand over their units, like on the car screen. */
@@ -152,7 +144,7 @@ body[data-page=drive] #trip .facts { min-height: 60px; padding: 0 44px 0 16px; j
 body[data-page=drive] #trip .facts span { display: grid; justify-items: center; line-height: 1.15; }
 body[data-page=drive] #trip .facts b { font-size: 23px; }
 body[data-page=drive] #trip .facts small { font-size: 14px; font-weight: 500; color: var(--dim); }
-body[data-page=drive] #tools { right: calc(var(--sr) + 2px); bottom: calc(var(--sb) + 26px); }
+body[data-page=drive] #tools { top: auto; right: calc(var(--sr) + 2px); bottom: calc(var(--sb) + 26px); }
 body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 96px); }
 body[data-page=drive] #credit { left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 6px); }
 .keys { display: grid; grid-template-columns: repeat(3, 1fr); }
@@ -173,7 +165,9 @@ body[data-page=drive] #credit { left: var(--sl); right: var(--sr); bottom: calc(
 .dots { width: 44px; height: 22px; fill: var(--text); }
 body[data-page=dash] .board, body:not([data-page=dash]) .grid { display: none; }
 .music { background: linear-gradient(#fb5c74, #fa233b); } .phone { background: linear-gradient(#5fd86f, #1f9e3a); }
-#dock button[aria-current] .app { box-shadow: 0 0 0 2.500px var(--dock-ring); }
+.app { position: relative; }
+.app img { position: absolute; inset: 0; width: 100%; height: 100%; }
+#switch svg { box-sizing: content-box; width: 40px; height: 21px; padding: 11px 3px; border-radius: 50%; background: rgb(255 255 255 / .8); fill: rgb(0 0 0 / .8); }
 #dock i { flex: 1; }
 /* Maps, Music, Phone and what the driver added. Scrolls when it gets longer than the strip. */
 #dock { gap: 8px; }
@@ -182,40 +176,47 @@ body[data-page=dash] .board, body:not([data-page=dash]) .grid { display: none; }
 #side > * { flex: 1 0 66px; display: grid; place-items: center; min-height: 56px; }
 #side.more { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); }
 #power { font-size: 13px; font-weight: 600; color: inherit; }
+/* Favourites and the last searches, in Maps where there is room. */
+#kept { max-height: 164px; margin: -6px 0; }
+#kept h3, #results h3 { font-size: 14px; font-weight: 600; color: var(--dim); padding: 6px 4px 2px; } #results h3 { font-size: 16px; padding: 12px 16px 2px; }
+body[data-page=dash] #kept, body:not([data-phase=idle]) #kept, #plan:has(#sheet:not([hidden])) #kept, #kept:empty { display: none; }
+.place-row { display: flex; align-items: center; min-width: 0; }
+.place-row .tile { flex: 1; } .place-row .star { width: 52px; height: 52px; display: grid; place-items: center; flex: none; color: var(--dim); }
+.place-row .star[aria-pressed=true] { color: #ffd60a; } .place-row .star[aria-pressed=true] path, .place-row [aria-pressed=true] .ico { fill: currentColor; }
+#kept .tile { min-height: 48px; padding: 0 4px; gap: 10px; background: none; font-size: 16px; } #kept .tile small { font-size: 13px; } #kept .badge { width: 30px; height: 30px; } #kept .badge .ico { width: 17px; height: 17px; } #kept .star { width: 44px; height: 48px; }
 #dots { position: fixed; left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 9px); display: flex; justify-content: center; gap: 7px; pointer-events: none; }
 #dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--text); opacity: .28; }
 #dots .now { opacity: .85; }
 /* Sideways belongs to turning the page. */
-body:is([data-page=dash], [data-page=apps]) #stage { touch-action: pan-y; }
+body[data-page=dash] :is(#plan, #playing), body[data-page=apps] #stage { touch-action: pan-y; }
 #clock { font-size: 20px; font-weight: 600; text-align: center; font-variant-numeric: tabular-nums; }
 
 /* Portrait: what to do on top, the map, the player, the strip at the bottom. */
-body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 76px); --sl: 10px; }
+body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: 98px; --sl: 10px; }
 #stage { padding: var(--st) var(--sr) var(--sb) var(--sl); }
 #drive { display: flex; flex-direction: column; gap: 10px; }
 #plan { flex: none; }
 #mapcard { flex: 1; }
 #playing { order: 3; flex: none; height: 122px; }
-#dock { left: 0; right: 0; bottom: 0; height: calc(max(var(--b), 10px) + 66px); padding: 5px 14px max(var(--b), 10px); justify-content: space-around; }
+#dock { left: 10px; right: 10px; bottom: 14px; height: 68px; padding: 0 8px; justify-content: space-around; border-radius: 30px; box-shadow: var(--rim); }
 #dock i, #clock, #dock #power { display: none; }
 
 @media (orientation: landscape) {
-  body { --st: calc(var(--t) + 10px); --sr: calc(var(--r) + 82px); --sb: max(var(--b), 10px); --sl: max(var(--l), 10px); --panel: min(330px, 42vw); }
-  body[data-driver=left] { --sl: calc(var(--l) + 82px); --sr: max(var(--r), 10px); }
+  body { --st: calc(var(--t) + 10px); --sr: calc(max(var(--r), 10px) + 78px); --sb: 16px; --sl: max(var(--l), 10px); --panel: min(330px, 42vw); }
+  body[data-driver=left] { --sl: calc(max(var(--l), 10px) + 78px); --sr: max(var(--r), 10px); }
   body[data-page=drive] #plan { width: var(--panel); }
   body[data-page=drive] #trip { width: var(--panel); right: auto; bottom: var(--sb); }
-  body[data-page=drive] #tools, body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 14px); }
+  body[data-page=drive] #tools, body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 4px); }
   body[data-page=drive] #credit { text-align: right; bottom: 3px; }
-  body[data-page=drive] #speed, body[data-page=drive][data-phase=driving] #speed { bottom: calc(var(--sb) + 138px); }
-  body[data-page=drive]:has(#centre[hidden]) #speed, body[data-page=drive][data-phase=driving]:has(#centre[hidden]) #speed { bottom: calc(var(--sb) + 76px); }
+  body[data-page=drive] #speed { bottom: auto; top: var(--st); }
   body:not([data-page=drive]) #drive { display: grid; gap: 10px; grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 37fr) minmax(0, 57fr); }
   #mapcard { grid-area: 1 / 2 / 3 / 3; }
   #plan { grid-area: 1 / 1; } #playing { grid-area: 2 / 1; height: auto; order: 0; }
   /* Choosing a route needs the whole column. */
   body:is([data-phase=preview], [data-phase=failed]) #plan { grid-row: 1 / 3; }
   body:is([data-phase=preview], [data-phase=failed]) #playing { display: none; }
-  #dock { left: auto; right: 0; top: 0; bottom: 0; height: auto; width: calc(var(--r) + 72px); padding: calc(var(--t) + 12px) var(--r) max(var(--b), 8px) 0; flex-direction: column; gap: 6px; justify-content: flex-start; }
-  body[data-driver=left] #dock { right: auto; left: 0; width: calc(var(--l) + 72px); padding-left: var(--l); padding-right: 0; }
+  #dock { left: auto; right: max(var(--r), 10px); top: 10px; bottom: 16px; height: auto; width: 68px; padding: 14px 0 12px; flex-direction: column; gap: 6px; justify-content: flex-start; }
+  body[data-driver=left] #dock { right: auto; left: max(var(--l), 10px); }
   #dock i, #clock { display: block; }
   #dock i { flex: 1 0 0; }
   #side { flex: 0 1 auto; flex-direction: column; gap: 6px; padding: 3px 0; width: 100%; }
@@ -225,7 +226,7 @@ body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 
   #clock { margin-bottom: 4px; }
   #dock #power:not([hidden]) { display: block; }
   /* At the top beside the turn: there it covers no button and not the car. */
-  body #toast { bottom: auto; top: var(--st); left: auto; right: calc(var(--sr) + 6px); transform: none; max-width: min(300px, 36vw); font-size: 16px; }
+  body #toast { bottom: auto; top: var(--st); left: auto; right: calc(var(--sr) + 66px); transform: none; max-width: min(260px, calc(100vw - var(--sl) - var(--sr) - var(--panel) - 84px)); font-size: 15px; }
   body[data-page=drive] .road { max-width: 200px; }
   body[data-phase=driving]:not([data-page=dash], [data-page=drive]) #toast { top: calc(var(--st) + 64px); }
 }
@@ -257,7 +258,8 @@ body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 
 }
 /* Little height, like in Safari with its bars. */
 @media (orientation: landscape) and (max-height: 350px) {
-  #plan { padding: 10px; gap: 10px; } #where { min-height: 44px; }
+  #plan { padding: 10px; gap: 10px; } #where { min-height: 44px; } #kept { max-height: 120px; }
+  #dock { padding: 8px 0 6px; gap: 2px; } #side { gap: 0; } #dock button { min-height: 50px; }
   #turn .ico { width: 54px; height: 54px; }
   body[data-page=drive] .stops { max-height: 46px; }
 }
@@ -272,7 +274,7 @@ input::placeholder { color: var(--dim); }
 .tile { display: flex; gap: 14px; align-items: center; padding: 8px 16px; min-height: 66px; text-align: left; font-size: 19px; font-weight: 600; min-width: 0; text-decoration: none; background: var(--lift); border-radius: 20px; }
 .tile > div { min-width: 0; flex: 1; }
 .tile small { display: block; }
-.badge { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: #8e8e93; flex: none; }
+.badge { position: relative; overflow: hidden; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: #8e8e93; flex: none; }
 .dial { display: grid; gap: 12px; grid-column: 1 / -1; align-content: start; }
 .dial .keysleft { display: grid; gap: 8px; align-content: space-between; }
 .dial input { font-size: 30px; text-align: center; min-height: 64px; border-radius: 22px; }
@@ -281,10 +283,10 @@ input::placeholder { color: var(--dim); }
 .pad button { min-height: 58px; font-size: 27px; border-radius: 29px; background: var(--lift); }
 .icons { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 8px; padding: 6px 0; }
 .icons > * { display: grid; justify-items: center; align-content: start; gap: 6px; font-size: 14px; text-align: center; text-decoration: none; }
-.icons span { width: 66px; height: 66px; border-radius: 16px; display: grid; place-items: center; color: #fff; box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .35), 0 2px 8px rgb(0 0 0 / .18); }
+.icons span { position: relative; overflow: hidden; width: 66px; height: 66px; border-radius: 16px; display: grid; place-items: center; color: #fff; box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .35), 0 2px 8px rgb(0 0 0 / .18); }
 .icons .ico { width: 36px; height: 36px; }
 
-dialog { --lift: rgb(118 118 128 / .16); color: var(--text); border: 0; background: var(--sheet); -webkit-backdrop-filter: blur(50px) saturate(180%); backdrop-filter: blur(50px) saturate(180%); width: 100dvw; height: 100dvh; max-width: none; max-height: none; padding: calc(var(--t) + 10px) max(var(--r), 12px) max(var(--b), 10px) max(var(--l), 12px); outline: none; }
+dialog { color: var(--text); border: 0; background: var(--sheet); -webkit-backdrop-filter: blur(50px) saturate(180%); backdrop-filter: blur(50px) saturate(180%); width: 100dvw; height: 100dvh; max-width: none; max-height: none; padding: calc(var(--t) + 10px) max(var(--r), 12px) max(var(--b), 10px) max(var(--l), 12px); outline: none; }
 dialog::backdrop { background: none; }
 dialog[open] { display: flex; flex-direction: column; gap: 10px; }
 #near { display: flex; gap: 6px; overflow-x: auto; flex: none; scrollbar-width: none; }
@@ -294,6 +296,7 @@ dialog[open] { display: flex; flex-direction: column; gap: 10px; }
 #results .tile + .tile { box-shadow: 0 -.5px 0 var(--lift); }
 #results p, .note { padding: 24px; text-align: center; color: var(--dim); }
 #form h2 { flex: 1; font-size: 24px; }
+.icons span img, .badge img { position: absolute; inset: 0; width: 100%; height: 100%; }
 #toast { pointer-events: none; position: fixed; z-index: 9; left: 50%; bottom: calc(max(var(--b), 10px) + 78px); transform: translateX(-50%); padding: 14px 22px; border-radius: 22px; width: max-content; max-width: 88vw; font-weight: 600; background: rgb(22 22 24 / .92); color: #fff; box-shadow: var(--shadow); }
 
 @media (orientation: landscape) { body[data-page=apps] #toast { top: auto; bottom: calc(var(--sb) + 4px); max-width: 60vw; } }
@@ -311,10 +314,9 @@ dialog[open] { display: flex; flex-direction: column; gap: 10px; }
 .me { width: 22px; height: 22px; border-radius: 50%; background: #0a7cff; border: 3.500px solid #fff; box-shadow: 0 1px 6px rgb(0 0 0 / .35), 0 0 0 10px rgb(10 124 255 / .18); }
 .stop-mark { width: 26px; height: 26px; border-radius: 50%; background: #fff; border: 7px solid #0a6fe8; box-shadow: 0 1px 6px rgb(0 0 0 / .4); }
 
-body[data-night] dialog { --lift: rgb(118 118 128 / .34); }
 @media (prefers-reduced-motion: no-preference) {
   dialog[open], .page { animation: arrive .3s cubic-bezier(.2, .9, .3, 1); }
   @keyframes arrive { from { opacity: 0; transform: scale(.97); } }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) { :root { --card: #f2f2f7; --sheet: #f2f2f7; --dock: #f2f2f7; } body[data-night] { --card: #1c1c1e; --sheet: #1c1c1e; --dock: #1c1c1e; } }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) { :root { --card: #1c1c1e; --sheet: #1c1c1e; --dock: #1c1c1e; --glass: #1c1c1e; --bar: #1c1c1e; } }
