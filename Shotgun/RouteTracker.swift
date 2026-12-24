@@ -135,6 +135,13 @@ nonisolated struct RouteTracker {
         return hit.offset < 25 && hit.along > along
     }
 
+    /// The same for a slow road that has a direction: the other side of the road does not count.
+    func isAhead(_ road: [CLLocationCoordinate2D]) -> Bool {
+        guard road.count > 1 else { return false }
+        let m = (road.count - 1) / 2, a = nearest(road[m], from: along, to: length), b = nearest(road[m + 1], from: along, to: length)
+        return a.offset < 25 && b.offset < 25 && b.along > a.along
+    }
+
     private struct Hit { var along: Double; var offset: Double; var point: CLLocationCoordinate2D; var against: Bool }
 
     private func nearest(_ here: CLLocationCoordinate2D, from: Double, to: Double) -> Hit {
@@ -164,16 +171,31 @@ nonisolated struct RouteTracker {
         return next < steps.count && steps[next].start - steps[step].start < 250 ? next : nil
     }
 
-    /// A piece of the route that is still to come. The number stays the same while the car drives, so the map only draws the first piece again.
-    struct Stretch: Identifiable { var id: Int; var points: [CLLocationCoordinate2D] }
+    /// A piece of the route that is still to come, and how slow it is there. The number is the end of the piece in millimetres:
+    /// it stays the same while the car drives, so the map only draws the first piece again.
+    struct Stretch: Identifiable { var id: Int; var points: [CLLocationCoordinate2D]; var level: Traffic.Level? = nil }
+    /// The slow parts of this route, in order.
+    var slow: [RouteTraffic.Part] = []
 
-    /// The route from the car on, in pieces of 40 points.
+    /// The route from the car on, in pieces of up to 40 points, cut where the traffic changes. No piece lies over another one,
+    /// because the map does not keep their order when it draws one again.
     var ahead: [Stretch] {
-        guard let next = cumulative.firstIndex(where: { $0 > along }) else { return [] }
-        return ((next - 1) / 40...(points.count - 2) / 40).map { part in
-            let from = part * 40, to = min(points.count - 1, from + 40)
-            return Stretch(id: part, points: next > from ? [point(at: along)] + points[next...to] : Array(points[from...to]))
+        guard var next = cumulative.firstIndex(where: { $0 > along }) else { return [] }
+        var out: [Stretch] = [], here = along, line = [point(at: along)], part = slow.firstIndex { $0.to > along } ?? slow.count
+        while next < points.count {
+            while part < slow.count, slow[part].to <= here { part += 1 }
+            let inside = part < slow.count && slow[part].from <= here
+            let change = part < slow.count ? (inside ? slow[part].to : slow[part].from) : .infinity
+            let corner = cumulative[next], end = min(corner, change)
+            if end == corner { line.append(points[next]) } else { line.append(point(at: end)) }
+            if end == change || (next % 40 == 0 && end == corner) || next == points.count - 1 && end == corner {
+                out.append(Stretch(id: Int((end * 1000).rounded()), points: line, level: inside ? slow[part].level : nil))
+                line = [line[line.count - 1]]
+            }
+            here = end
+            if end == corner { next += 1 }
         }
+        return out
     }
 
     func point(at distance: Double) -> CLLocationCoordinate2D {
@@ -227,6 +249,16 @@ nonisolated struct RouteTracker {
         let r = Double.pi / 180
         let h = pow(sin((b.latitude - a.latitude) * r / 2), 2) + cos(a.latitude * r) * cos(b.latitude * r) * pow(sin((b.longitude - a.longitude) * r / 2), 2)
         return 2 * 6_371_000 * asin(min(1, sqrt(h)))
+    }
+
+    /// The spot this far away in a compass direction. Good for a few kilometres.
+    static func step(_ from: CLLocationCoordinate2D, _ metres: Double, _ direction: Double) -> CLLocationCoordinate2D {
+        let r = Double.pi / 180
+        return .init(latitude: from.latitude + metres * cos(direction * r) / 111_195, longitude: from.longitude + metres * sin(direction * r) / (111_195 * max(0.01, cos(from.latitude * r))))
+    }
+    /// Spots on the road still to come, for loading things before the car gets there.
+    func spots(next metres: Double, every gap: Double) -> [CLLocationCoordinate2D] {
+        stride(from: along, through: min(length, along + metres), by: gap).map { point(at: $0) }
     }
 
     static func bearing(_ a: CLLocationCoordinate2D, _ b: CLLocationCoordinate2D) -> Double {

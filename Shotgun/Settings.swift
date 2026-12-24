@@ -16,17 +16,31 @@ struct Caller: Codable, Hashable, Identifiable {
     var speedLimit: Int { didSet { save(speedLimit, "speedLimit") } }
     /// The name of the car's Bluetooth.
     var carName: String? { didSet { save(carName, "carName") } }
+    /// Google's live map instead of Apple's.
+    var googleMap: Bool { didSet { save(googleMap, "googleMap") } }
     var muted: Bool { didSet { save(muted, "muted") } }
     var spotifyClientID: String { didSet { save(spotifyClientID, "spotifyClientID") } }
-    var trafficKey: String { didSet { Keychain.set(trafficKey, "trafficKey") } }
+    // The count belongs to the key, so another key starts at zero.
+    var trafficKey: String { didSet { Keychain.set(trafficKey, "trafficKey"); if trafficKey != oldValue { tomtomAsks = MonthCount() } } }
+    /// Takes over when TomTom refuses the first one.
+    var trafficKey2: String { didSet { Keychain.set(trafficKey2, "trafficKey2"); if trafficKey2 != oldValue { tomtomAsks2 = MonthCount() } } }
+    var hereKey: String { didSet { Keychain.set(hereKey, "hereKey") } }
+    var googleKey: String { didSet { Keychain.set(googleKey, "googleKey") } }
+    var roadNews: Bool { didSet { save(roadNews, "roadNews") } }
+    /// News already shown once.
+    var seenNews: [String] { didSet { save(seenNews, "seenNews") } }
+    var tomtomAsks: MonthCount { didSet { save(tomtomAsks, "tomtomAsks") } }
+    var tomtomAsks2: MonthCount { didSet { save(tomtomAsks2, "tomtomAsks2") } }
+    var hereAsks: MonthCount { didSet { save(hereAsks, "hereAsks") } }
+    var googleTrips: MonthCount { didSet { save(googleTrips, "googleTrips") } }
     var home: Place? { didSet { save(home, "home") } }
     var work: Place? { didSet { save(work, "work") } }
     /// Where the car was left.
     var car: Place? { didSet { save(car, "car") } }
     var favorites: [Place] { didSet { save(favorites, "favorites") } }
     var recents: [Place] { didSet { save(recents, "recents") } }
-    /// Names of the apps the driver put into the sidebar, in order.
-    var sidebar: [String] { didSet { save(sidebar, "sidebar") } }
+    /// Names of everything in the sidebar, in order. Maps, Music and Phone can go too.
+    var sidebar: [String] { didSet { save(sidebar, "dock") } }
     var callers: [Caller] { didSet { save(callers, "callers") } }
 
     @ObservationIgnored private let store = UserDefaults.standard
@@ -35,7 +49,7 @@ struct Caller: Codable, Hashable, Identifiable {
         #if DEBUG
         if ProcessInfo.processInfo.arguments.contains("-reset") {
             store.removePersistentDomain(forName: Bundle.main.bundleIdentifier!)
-            Keychain.set("", "spotifyRefresh"); Keychain.set("", "trafficKey")
+            Keychain.set("", "spotifyRefresh"); Keychain.set("", "trafficKey"); Keychain.set("", "trafficKey2"); Keychain.set("", "hereKey"); Keychain.set("", "googleKey")
         }
         #endif
         func load<T: Decodable>(_ key: String) -> T? {
@@ -45,16 +59,27 @@ struct Caller: Codable, Hashable, Identifiable {
         avoidTolls = load("avoidTolls") ?? false
         traffic = load("traffic") ?? true
         muted = load("muted") ?? false
+        googleMap = load("googleMap") ?? false
         speedLimit = load("speedLimit") ?? 0
         carName = load("carName")
         spotifyClientID = load("spotifyClientID") ?? ""
         trafficKey = Keychain.get("trafficKey") ?? ""
+        trafficKey2 = Keychain.get("trafficKey2") ?? ""
+        hereKey = Keychain.get("hereKey") ?? ""
+        googleKey = Keychain.get("googleKey") ?? ""
+        roadNews = load("roadNews") ?? true
+        seenNews = load("seenNews") ?? []
+        tomtomAsks = load("tomtomAsks") ?? MonthCount()
+        tomtomAsks2 = load("tomtomAsks2") ?? MonthCount()
+        hereAsks = load("hereAsks") ?? MonthCount()
+        googleTrips = load("googleTrips") ?? MonthCount()
         home = load("home"); work = load("work")
         car = load("car")
         recents = load("recents") ?? []
         favorites = load("favorites") ?? []
         callers = load("callers") ?? []
-        sidebar = load("sidebar") ?? []
+        // Before, only the apps below Maps, Music and Phone were kept.
+        sidebar = load("dock") ?? ["Maps", "Music", "Phone"] + (load("sidebar") ?? [])
     }
 
     func isFavorite(_ place: Place) -> Bool { favorites.contains { $0.id == place.id } }

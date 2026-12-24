@@ -1,6 +1,6 @@
 import CoreLocation
 
-/// Reads TomTom's vector tiles: how freely every road flows. The format is Mapbox Vector Tile, a small part of protobuf.
+/// Reads the vector tiles of both TomTom maps: how freely every road flows. The old map calls it traffic_level, Orbis relative_speed. The format is Mapbox Vector Tile, a small part of protobuf.
 nonisolated enum FlowTile {
     struct Road { var level: Double; var closed: Bool; var line: [CLLocationCoordinate2D] }
 
@@ -52,12 +52,36 @@ nonisolated enum FlowTile {
                 var level: Double?, closed = false
                 for i in stride(from: 0, to: tags.count - 1, by: 2) {
                     guard let k = Int(exactly: tags[i]), let v = Int(exactly: tags[i + 1]), keys.indices.contains(k), values.indices.contains(v) else { continue }
-                    if keys[k] == "traffic_level" { level = values[v] } else if keys[k] == "road_closure" { closed = values[v] != 0 }
+                    if keys[k] == "traffic_level" || keys[k] == "relative_speed" { level = values[v] } else if keys[k] == "road_closure" { closed = values[v] != 0 }
                 }
                 guard level != nil || closed else { continue }
                 for line in lines(shape) where line.count > 1 {
                     out.append(Road(level: level ?? 0, closed: closed, line: line.map { place($0.0 / extent, $0.1 / extent, z, x, y) }))
                 }
+            }
+        }
+        return out
+    }
+
+    /// metres: measured while reading, away from the main thread.
+    struct Line { var flow: Traffic.Flow; var line: [CLLocationCoordinate2D]; var metres = 0.0 }
+
+    static func metres(_ lines: [Line]) -> Double { lines.reduce(0) { $0 + $1.metres } }
+
+    /// Glues pieces of the same colour that follow each other. Fewer, longer lines keep the map quick.
+    static func joined(_ roads: [Road]) -> [Line] {
+        struct Spot: Hashable { var a: Int, b: Int; init(_ c: CLLocationCoordinate2D) { a = Int((c.latitude * 1e6).rounded()); b = Int((c.longitude * 1e6).rounded()) } }
+        var out: [Line] = []
+        for flow in Traffic.Flow.allCases {
+            let all = roads.filter { !$0.closed && Traffic.Flow(level: $0.level) == flow }.map(\.line)
+            var used = Set<Int>(), index: [Spot: [Int]] = [:]
+            for (i, line) in all.enumerated() { index[Spot(line[0]), default: []].append(i) }
+            let ends = Set(all.map { Spot($0[$0.count - 1]) })
+            // Lines that nothing leads into come first, so that no chain is entered in the middle.
+            for i in all.indices.sorted(by: { !ends.contains(Spot(all[$0][0])) && ends.contains(Spot(all[$1][0])) }) where used.insert(i).inserted {
+                var line = all[i]
+                while let next = index[Spot(line[line.count - 1])]?.first(where: { !used.contains($0) }) { used.insert(next); line += all[next].dropFirst() }
+                out.append(Line(flow: flow, line: line, metres: zip(line, line.dropFirst()).reduce(0) { $0 + RouteTracker.metres($1.0, $1.1) }))
             }
         }
         return out

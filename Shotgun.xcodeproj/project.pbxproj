@@ -49,11 +49,16 @@
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
+/* Begin PBXBuildFile section */
+		5607000000000000000000F3 /* GoogleNavigation in Frameworks */ = {isa = PBXBuildFile; productRef = 5607000000000000000000F2 /* GoogleNavigation */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		56070000000000000000000F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5607000000000000000000F3 /* GoogleNavigation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -115,6 +120,9 @@
 				560700000000000000000007 /* Shotgun */,
 			);
 			name = Shotgun;
+			packageProductDependencies = (
+				5607000000000000000000F2 /* GoogleNavigation */,
+			);
 			productName = Shotgun;
 			productReference = 560700000000000000000006 /* Shotgun.app */;
 			productType = "com.apple.product-type.application";
@@ -188,6 +196,9 @@
 			);
 			mainGroup = 56070000000000000000000C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5607000000000000000000F1 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 56070000000000000000000D /* Products */;
 			projectDirPath = "";
@@ -427,6 +438,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5607000000000000000000F1 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-navigation-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5607000000000000000000F2 /* GoogleNavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5607000000000000000000F1 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */;
+			productName = GoogleNavigation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 56070000000000000000001A /* Project object */;
 }

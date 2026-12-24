@@ -30,14 +30,20 @@ import UIKit
     }
 
     private(set) var phase = Phase.idle
-    private(set) var guidance: Guidance?
+    /// What Google says while its navigation runs. It then replaces our own.
+    var google: Guidance?
+    private var own: Guidance?
+    var guidance: Guidance? { google ?? own }
     /// Places to pass on the way, in order.
     private(set) var stops: [Place] = []
     private(set) var journeys: [Journey] = []
     private(set) var chosen = 0
+    /// Back to the parked car, on foot.
+    private(set) var walking = false
     private(set) var rerouting = false
     /// Seconds lost in jams on the road ahead.
     private(set) var jamDelay = 0.0
+    private(set) var closedAhead = false
     private(set) var location: CLLocation?
     private(set) var snapped: CLLocationCoordinate2D?
     private(set) var course = 0.0
@@ -71,11 +77,13 @@ import UIKit
     @ObservationIgnored private var lastReroute = Date.distantPast
     @ObservationIgnored private var lastJamCount = Date.distantPast
     @ObservationIgnored private var work: Task<Void, Never>?
+    @ObservationIgnored private var colouring: Task<Void, Never>?
 
     init(settings: Settings) {
         self.settings = settings
         traffic = Traffic(settings: settings)
         super.init()
+        traffic.changed = { [weak self] in self?.colour(after: 0.3) }
         voice.delegate = self
         manager.delegate = self
         manager.desiredAccuracy = kCLLocationAccuracyBestForNavigation
@@ -87,7 +95,14 @@ import UIKit
 
     func choose(_ place: Place) {
         settings.remember(place)
+        walking = false
         start(to: place, by: [])
+    }
+
+    func findCar() {
+        guard let car = settings.car else { return }
+        walking = true
+        start(to: car, by: [])
     }
 
     func add(stop: Place) {
@@ -116,7 +131,7 @@ import UIKit
         if let location { reroute(from: location, to: place) }
     }
 
-    func pick(_ option: Int) { chosen = option }
+    func pick(_ option: Int) { chosen = option; outline() }
 
     func go() {
         guard case .preview(let place) = phase else { return }
@@ -135,9 +150,10 @@ import UIKit
 
     private func stopGuidance() {
         work?.cancel(); work = nil
+        colouring?.cancel()
         if manager.allowsBackgroundLocationUpdates { manager.allowsBackgroundLocationUpdates = false }
         voice.stopSpeaking(at: .immediate)
-        tracker = nil; guidance = nil; snapped = nil; ahead = []; journeys = []; stops = []; chosen = 0; offRouteFixes = 0; rerouting = false
+        tracker = nil; own = nil; google = nil; snapped = nil; ahead = []; journeys = []; stops = []; chosen = 0; offRouteFixes = 0; rerouting = false
     }
 
     // MARK: Route
@@ -149,11 +165,14 @@ import UIKit
             }
             return
         }
+        // Next to the car there is no way to show.
+        if walking, stops.isEmpty, RouteTracker.metres(here.coordinate, place.coordinate) < 25 { phase = .arrived(place); return }
         do {
             let found = try await journeys(from: here.coordinate, by: stops, to: place)
             try Task.checkCancellation()
             journeys = found
             chosen = 0
+            outline()
             phase = .preview(place)
         } catch {
             guard !Task.isCancelled else { return }
@@ -189,14 +208,31 @@ import UIKit
         let request = MKDirections.Request()
         request.source = MKMapItem(location: CLLocation(latitude: from.latitude, longitude: from.longitude), address: nil)
         request.destination = MKMapItem(location: CLLocation(latitude: to.latitude, longitude: to.longitude), address: nil)
-        request.transportType = .automobile
+        request.transportType = walking ? .walking : .automobile
         request.requestsAlternateRoutes = alternates
         // Apple then counts how busy the roads usually are at this hour.
         request.departureDate = .now
         request.tollPreference = avoidTolls ? .avoid : .any
-        let found = try await MKDirections(request: request).calculate().routes
+        // Now and then Apple never answers. Asking again helps then, waiting does not.
+        var found: [MKRoute] = []
+        for _ in 0..<3 where found.isEmpty {
+            try Task.checkCancellation()
+            let ask = MKDirections(request: request)
+            guard let answer = try await Self.answer(within: 10, to: { done in ask.calculate { reply, error in done(reply.map { .success($0.routes) } ?? .failure(error ?? MKError(.unknown))) } }) else { ask.cancel(); continue }
+            found = answer
+            break
+        }
         guard !found.isEmpty else { throw MKError(.directionsNotFound) }
         return found.sorted { $0.expectedTravelTime < $1.expectedTravelTime }
+    }
+
+    /// The answer to a question, or nil when it takes too long.
+    @MainActor static func answer<T>(within seconds: Double, to ask: (@escaping @MainActor (Result<T, any Error>) -> Void) -> Void) async throws -> T? {
+        try await withCheckedThrowingContinuation { (waiting: CheckedContinuation<T?, any Error>) in
+            var open: CheckedContinuation<T?, any Error>? = waiting
+            ask { result in open?.resume(with: result.map { $0 }); open = nil }
+            Task { try? await Task.sleep(for: .seconds(seconds)); open?.resume(returning: nil); open = nil }
+        }
     }
 
     private static func explain(_ error: Error) -> String {
@@ -211,13 +247,33 @@ import UIKit
         RouteTracker(legs: journey.legs.map { $0.steps.map { .init(instruction: $0.instructions, points: $0.polyline.coordinates) } }, stops: stops.map(\.name))
     }
 
+    /// The line of the chosen route.
+    private func outline() {
+        tracker = journey.flatMap { Self.tracker(for: $0, stops: stops) }
+        ahead = tracker?.ahead ?? []
+        colour(after: 0)
+    }
+
+    /// Finds the slow parts of the route, away from the main thread. The colours come in many small pieces, so it waits a moment for more.
+    private func colour(after pause: Double) {
+        guard tracker != nil else { return }
+        colouring?.cancel()
+        colouring = Task { @MainActor in
+            if pause > 0 { try? await Task.sleep(for: .seconds(pause)) }
+            guard !Task.isCancelled, let route = tracker else { return }
+            let points = route.points, cumulative = route.cumulative, known = walking ? (flow: [], jams: []) : traffic.measured
+            let slow = await Task.detached { RouteTraffic.parts(points: points, cumulative: cumulative, flow: known.flow, jams: known.jams) }.value
+            guard !Task.isCancelled, let now = tracker, slow != now.slow else { return }
+            tracker?.slow = slow
+            ahead = tracker?.ahead ?? []
+        }
+    }
+
     private func startTracking() {
-        guard let journey, let made = Self.tracker(for: journey, stops: stops) else {
+        guard tracker != nil else {
             if let place = phase.place { stopGuidance(); phase = .failed(place, "This route has no turns to follow. Try again.") }
             return
         }
-        tracker = made
-        ahead = made.ahead
         drawnAt = 0
         lastJamCount = .distantPast
         announcer = Announcer()
@@ -249,15 +305,18 @@ import UIKit
         }
         if Date.now.timeIntervalSince(lastJamCount) > 10 {
             lastJamCount = .now
-            jamDelay = traffic.jams.filter { tracker.isAhead($0.road[$0.road.count / 2]) }.reduce(0) { $0 + $1.delay }
+            let onTheWay = walking ? [] : traffic.jams.filter { tracker.isAhead($0.road[$0.road.count / 2]) }
+            jamDelay = onTheWay.reduce(0) { $0 + $1.delay } + traffic.slow.filter { !walking && tracker.isAhead($0.road) }.reduce(0) { $0 + $1.delay }
+            closedAhead = onTheWay.contains { $0.level == .closed }
         }
-        guidance = Guidance(symbol: tracker.symbol(for: p.step, driveOnLeft: settings.driverOnRight), instruction: step.instruction,
+        own = Guidance(symbol: tracker.symbol(for: p.step, driveOnLeft: settings.driverOnRight), instruction: step.instruction,
                             distance: p.toStep, remainingDistance: p.remaining,
                             remainingTime: (journey?.time ?? 0) * p.remaining / max(tracker.length, 1), then: then, road: p.offRoute < 40 ? tracker.road : "")
 
-        if p.remaining < 30, onRoute {
+        // A parked car often stands away from the path.
+        if (p.remaining < 30 && onRoute) || (walking && stops.isEmpty && RouteTracker.metres(here.coordinate, place.coordinate) < 25) {
             say("You have arrived at \(place.name)")
-            settings.car = Place(name: "My car", detail: "", latitude: here.coordinate.latitude, longitude: here.coordinate.longitude)
+            if !walking { settings.car = Place(name: "My car", detail: "", latitude: here.coordinate.latitude, longitude: here.coordinate.longitude) }
             arrive()
             return
         }
@@ -269,7 +328,8 @@ import UIKit
     }
 
     private func reroute(from here: CLLocation, to place: Place) {
-        guard !rerouting, Date.now.timeIntervalSince(lastReroute) > 10 else { return }
+        // Google may take another road. Its own route is what counts then.
+        guard google == nil, !rerouting, Date.now.timeIntervalSince(lastReroute) > 10 else { return }
         rerouting = true
         lastReroute = .now
         work = Task {
@@ -279,6 +339,7 @@ import UIKit
             // No signal: keep the old route on screen. The next fixes try again.
             guard let found else { return }
             journeys = found; chosen = 0
+            outline()
             startTracking()
         }
     }
@@ -286,8 +347,15 @@ import UIKit
     private func arrive() {
         guard case .driving(let place) = phase else { return }
         manager.allowsBackgroundLocationUpdates = false
-        tracker = nil; guidance = nil; snapped = nil; ahead = []; journeys = []; stops = []
+        tracker = nil; own = nil; google = nil; snapped = nil; ahead = []; journeys = []; stops = []
         phase = .arrived(place)
+    }
+
+    /// Google noticed that a stop or the end was reached.
+    func passStop() { if !stops.isEmpty { stops.removeFirst(); tracker?.skipStop() } }
+    func arrivedWithGoogle() {
+        if let here = location?.coordinate { settings.car = Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude) }
+        arrive()
     }
 
     func toggleTraffic() {
@@ -302,13 +370,19 @@ import UIKit
         if settings.muted { voice.stopSpeaking(at: .immediate) }
     }
 
-    private func say(_ text: String) {
-        guard !settings.muted, !calls.isActive else { return }
+    /// "Turn left onto Jalan Raya Lontar" gives "Jalan Raya Lontar".
+    var roadNames: [String] { (journey?.legs ?? []).flatMap(\.steps).compactMap { $0.instructions.components(separatedBy: " onto ").dropFirst().last } }
+
+    func announce(_ text: String, language: String) { say(text, language: language) }
+
+    private func say(_ text: String, language: String = "en-US") {
+        // One voice at a time: Google speaks its own turns.
+        guard !settings.muted, !calls.isActive, google == nil else { return }
         // Music gets quieter while the voice speaks, then comes back.
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .voicePrompt, options: [.duckOthers, .interruptSpokenAudioAndMixWithOthers])
         try? AVAudioSession.sharedInstance().setActive(true)
         let line = AVSpeechUtterance(string: text)
-        line.voice = AVSpeechSynthesisVoice(language: "en-US")
+        line.voice = AVSpeechSynthesisVoice(language: language)
         voice.speak(line)
     }
 
@@ -337,6 +411,7 @@ import UIKit
             location = latest
             if latest.course >= 0, latest.speed > 1 { course = latest.course }
             follow(latest)
+            traffic.move(car: latest.coordinate, road: { self.tracker?.spots(next: self.traffic.routeOnly ? 18000 : 6000, every: self.traffic.routeOnly ? 800 : 400) ?? [] }, goal: isDriving ? phase.place?.coordinate : nil)
         }
     }
 

@@ -8,6 +8,8 @@ import SwiftUI
     @State private var spotify: Spotify
     @State private var player: Player
     @State private var car: CarSound
+    @State private var google: GoogleDrive
+    @State private var news: RoadNews
 
     init() {
         let settings = Settings()
@@ -19,6 +21,8 @@ import SwiftUI
         }
         _nav = State(initialValue: nav)
         _car = State(initialValue: car)
+        _news = State(initialValue: RoadNews(settings: settings, nav: nav))
+        _google = State(initialValue: GoogleDrive(settings: settings, nav: nav))
         let spotify = Spotify(settings: settings)
         _spotify = State(initialValue: spotify)
         _player = State(initialValue: Player(spotify: spotify))
@@ -31,7 +35,7 @@ import SwiftUI
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(car)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(car).environment(google).environment(news)
         }
     }
 }
@@ -48,70 +52,90 @@ struct Dash: View {
     @Environment(Spotify.self) private var spotify
     @Environment(\.scenePhase) private var scene
     @Environment(Player.self) private var player
+    @Environment(RoadNews.self) private var news
     /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
     @State private var notchLeft = true
     @State private var page = Page.dash
     @State private var search: SearchGoal?
     @State private var following = true
     @State private var stripHeight: CGFloat = 0
-    @State private var appPage = 0
+    @State private var pager = Pager()
+    @State private var sheet: Sheet?
     @State private var leaveAtOnce = false
-    /// Where a finger has pulled the page, and where a new page slides in from.
-    @GestureState private var pull: CGFloat = 0
-    @State private var slide: CGFloat = 0
+    @State private var leaving = Leaving()
+    @State private var rest = Rest()
     @Environment(\.accessibilityReduceMotion) private var calm
 
-    var body: some View {
+    private var pages: some View {
         GeometryReader { box in
             let wide = box.size.width > box.size.height
             let right = settings.driverOnRight, safe = box.safeAreaInsets, dock = Dock.size + 10
             let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: 16))
-            let lead = wide ? (notchLeft ? safe.leading : 12) : 10, trail = wide ? (notchLeft ? 12 : safe.trailing) : 10
+            let lead: CGFloat = wide ? (notchLeft ? safe.leading : 12) : 10, trail: CGFloat = wide ? (notchLeft ? 12 : safe.trailing) : 10
             let top = wide ? 10 : safe.top + 6, low: CGFloat = wide ? 16 : 14
             // Room around the cards, measured from the edges of the screen, because the map goes under everything.
             let area = wide
                 ? EdgeInsets(top: top, leading: lead + (right ? 0 : dock), bottom: low, trailing: trail + (right ? dock : 0))
                 : EdgeInsets(top: top, leading: lead, bottom: low + Dock.size + 16, trailing: trail)
-            let keyboard = safe.bottom > 100
+            let keyboard = safe.bottom > 100, across = box.size.width + safe.leading + safe.trailing
             ZStack {
                 // The map lives on next to the other pages so guidance never restarts. Off the screen, not just
                 // see-through: an invisible map would still catch the touches meant for the page on top.
-                DrivePage(wide: wide, full: page == .drive, area: area.lowered(by: nav.calls.since == nil ? 0 : stripHeight + 10), page: $page, following: $following, search: $search, swipe: AnyGesture(swipe.map { _ in }))
-                    .ignoresSafeArea().offset(x: page.showsMap ? shift : 5000).accessibilityHidden(!page.showsMap)
+                DrivePage(wide: wide, full: page == .drive, area: area.lowered(by: nav.calls.since == nil ? 0 : stripHeight + 10), nudge: rest.nudge, page: $page, following: $following, search: $search, pager: pager, across: across, leaving: leaving)
+                    .ignoresSafeArea().modifier(Paged(pager: pager, index: 0, width: across, fixed: page == .drive ? 0 : page == .dash || page == .apps ? nil : 5000)).accessibilityHidden(!page.showsMap)
                 // The clock of iOS is white, the map by day is not.
                 if !wide, page == .drive { LinearGradient(colors: [.black.opacity(0.55), .clear], startPoint: .top, endPoint: .bottom).frame(height: safe.top + 24).frame(maxHeight: .infinity, alignment: .top).ignoresSafeArea().allowsHitTesting(false) }
-                layout {
-                    if wide, !right { Dock(page: $page, wide: true) }
-                    content(wide: wide)
-                    if !wide || right { Dock(page: $page, wide: wide) }
-                }
+                row(layout, wide: wide, right: right, across: across)
                 .padding(.leading, lead - safe.leading).padding(.trailing, trail - safe.trailing)
                 .padding(.top, top - safe.top).padding(.bottom, keyboard ? 6 : low - safe.bottom)
+                .offset(rest.nudge)
             }
         }
-        .background { ground.ignoresSafeArea() }
+        .background { ground.scaleEffect(1.03).offset(x: rest.nudge.width * 2, y: rest.nudge.height * 2).ignoresSafeArea() }
+        .modifier(Resting(rest: rest))
+    }
+
+    var body: some View {
+        pages
+        .environment(\.openPage) { page = $0 }.environment(\.openSheet) { sheet = $0 }
+        .fullScreenCover(item: $sheet) { $0.page }
         .tint(.blue)
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)
         .persistentSystemOverlays(.hidden)
         .fullScreenCover(item: $search) { goal in
             SearchPage(title: goal.title, kind: goal.kind) { place in
                 switch goal.use {
-                case .go: page = .drive; nav.choose(place)
-                case .stop: page = .drive; nav.add(stop: place)
+                case .go: showMap(); nav.choose(place)
+                case .stop: showMap(); nav.add(stop: place)
                 case .home: settings.home = place
                 case .work: settings.work = place
                 }
             }
             .presentationBackground(.regularMaterial)
         }
+        .fullScreenCover(isPresented: Binding { news.listOpen } set: { news.listOpen = $0 }) { NewsPage() }
         .onChange(of: Wish.shared.goal, initial: true) { grant() }
-        .onChange(of: nav.phase) { following = true; if leaveAtOnce, case .preview = nav.phase { leaveAtOnce = false; nav.go() } }
-        .onChange(of: page) { following = true; if page == .dash { appPage = 0 } }
+        .onChange(of: nav.phase) { old, now in
+            // Next to the parked car a trip is over before it was seen loading.
+            if case .loading = now { showMap() } else if old == .idle { showMap() }
+            following = true; if leaveAtOnce, case .preview = nav.phase { leaveAtOnce = false; nav.go() } }
+        .onChange(of: page) {
+            following = true
+            if page != .dash { leaving.drop() }
+            // The dashboard and the app pages stand where the swipe left them. Any other way there starts in place.
+            if page != .apps { pager.jump(to: 0) } else if pager.at == 0 { pager.jump(to: 1) }
+            nav.traffic.asleep = !page.showsMap
+        }
+        .onChange(of: settings.googleMap, initial: true) { nav.traffic.routeOnly = settings.googleMap }
+        .onChange(of: calm, initial: true) { pager.calm = calm }
+        .onAppear { pager.settled = { page = $0 == 0 ? .dash : .apps } }
+        .onAppear { nav.traffic.isMoving = { [pager] in pager.isMoving } }
         .onChange(of: scene, initial: true) { UIApplication.shared.isIdleTimerDisabled = scene == .active }
         .onReceive(NotificationCenter.default.publisher(for: UIDevice.orientationDidChangeNotification)) { _ in findNotch() }
         .onAppear { UIDevice.current.beginGeneratingDeviceOrientationNotifications(); findNotch() }
         .task(id: scene) { if scene == .active { await watchTraffic() } }
         .task(id: scene) { if scene == .active { await player.watch() } }
+        .task(id: scene) { if scene == .active { await news.watch { page.showsMap && search == nil } } }
         .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }
         .task(id: scene) {
             guard scene == .active else { return }
@@ -122,11 +146,27 @@ struct Dash: View {
         }
     }
 
+    private func row(_ layout: AnyLayout, wide: Bool, right: Bool, across: CGFloat) -> some View {
+        layout {
+            if wide, !right { dock(wide: true) }
+            content(wide: wide, across: across).overlay { LeavingStage(leaving: leaving).allowsHitTesting(false) }
+            if !wide || right { dock(wide: wide) }
+        }
+    }
+    private func dock(wide: Bool) -> some View {
+        Dock(page: opening, wide: wide)
+            .overlay { Shade(dark: rest.depth == .none ? 0 : 0.4).clipShape(.rect(cornerRadius: 30)) }
+            .zIndex(1)
+    }
+
+    /// A trip starts where the driver is: on the dashboard, or in Maps when that is open.
+    private func showMap() { if !page.showsMap { page = .dash } }
+
     /// "Drive home": goes there at once, or asks for the address the first time.
     private func grant() {
         guard let goal = Wish.shared.goal else { return }
         Wish.shared.goal = nil
-        page = .drive
+        showMap()
         if let place = goal == .home ? settings.home : settings.work { leaveAtOnce = true; nav.choose(place) } else { search = SearchGoal(use: goal == .home ? .home : .work) }
     }
 
@@ -140,34 +180,37 @@ struct Dash: View {
         }
     }
 
-    private var shift: CGFloat { calm ? 0 : pull + slide }
+    /// The button of the dashboard slides to the apps and back. All others open at once.
+    private var opening: Binding<Page> {
+        Binding { page } set: { new in
+            if page == .dash, new == .apps { pager.go(to: 1) } else if page == .apps, new == .dash { pager.go(to: 0) } else if new == .dash { close() } else { page = new }
+        }
+    }
 
-    /// The dashboard and the app pages lie side by side. From the dashboard both directions lead to the apps.
-    private var swipe: some Gesture {
-        DragGesture(minimumDistance: 18)
-            .updating($pull) { move, pull, _ in if abs(move.translation.width) > abs(move.translation.height) { pull = move.translation.width } }
-            .onEnded { move in
-                let x = move.translation.width
-                guard abs(x) > 50, abs(x) > abs(move.translation.height) else { return }
-                turnPage(x < 0 ? 1 : -1)
+    /// Back to the dashboard: the big page shrinks into its card.
+    private func close() {
+        let old = page
+        leaving.hold()
+        page = .dash
+        Task {
+            // The cards must stand in their new places first. Behind another page they wait far off the screen.
+            for _ in 0..<8 {
+                try? await Task.sleep(for: .milliseconds(40))
+                if leaving.map.minX < 2000 { break }
             }
+            leaving.go(into: calm ? nil : old == .drive ? leaving.map : old == .music ? leaving.player : nil, covered: old == .drive ? leaving.covered : .init())
+        }
     }
 
-    private func turnPage(_ step: Int) {
-        if page == .dash { appPage = 0; page = .apps }
-        else if appPage + step < 0 { page = .dash }
-        else if appPage + step < HomeApp.pages(settings, nav) { appPage += step }
-        else { return }
-        // Only the shift is animated. Animating the page change too would resize the map frame by frame.
-        slide = CGFloat(step) * 260
-        Task { withAnimation(.spring(duration: 0.35, bounce: 0)) { slide = 0 } }
-    }
-
-    /// Jams change slowly. Every two minutes stays far under TomTom's free monthly number.
+    /// Closed roads and jams every two minutes, the colours as they get old.
     private func watchTraffic() async {
         while !Task.isCancelled {
             await nav.traffic.refresh(around: nav.location?.coordinate)
-            try? await Task.sleep(for: .seconds(nav.location == nil ? 3 : 120))
+            for _ in 0..<(nav.location == nil ? 1 : 8) {
+                try? await Task.sleep(for: .seconds(nav.location == nil ? 3 : 15))
+                if Task.isCancelled { return }
+                nav.traffic.stream()
+            }
         }
     }
 
@@ -180,7 +223,7 @@ struct Dash: View {
         }
     }
 
-    private func content(wide: Bool) -> some View {
+    private func content(wide: Bool, across: CGFloat) -> some View {
         VStack(spacing: 10) {
             if let since = nav.calls.since { CallStrip(since: since).onGeometryChange(for: CGFloat.self, of: \.size.height) { stripHeight = $0 } }
             if !page.showsMap, let guidance = nav.guidance {
@@ -191,27 +234,33 @@ struct Dash: View {
             }
             Group {
                 switch page {
-                case .dash, .drive: Color.clear.allowsHitTesting(false)
+                case .drive: Color.clear.allowsHitTesting(false)
                 case .music: MusicPage(wide: wide)
                 case .calls: CallsPage()
-                case .apps: AppsPage(page: appPage).offset(x: shift).highPriorityGesture(swipe)
+                case .dash, .apps: appPages(across: across)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, now: page == .dash ? 0 : appPage + 1).offset(y: 11) } }
+        .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, pager: pager).offset(y: 11) } }
     }
-}
 
-struct PageDots: View {
-    let count: Int, now: Int
-    var body: some View {
-        HStack(spacing: 7) { ForEach(0..<count, id: \.self) { Circle().fill(Color.primary.opacity($0 == now ? 0.85 : 0.28)).frame(width: 6, height: 6) } }
-            .allowsHitTesting(false).accessibilityHidden(true)
+    /// All app pages stand ready next to the dashboard, the first one on both sides of it.
+    private func appPages(across: CGFloat) -> some View {
+        let count = HomeApp.pages(settings, nav)
+        return ZStack {
+            Color.clear.allowsHitTesting(false)
+            LeftPage(pager: pager).modifier(Paged(pager: pager, index: -1, width: across)).accessibilityHidden(true)
+            ForEach(1...count, id: \.self) { i in
+                AppsPage(page: i - 1).modifier(Swipes(pager: pager, width: across)).modifier(Paged(pager: pager, index: i, width: across, onlyInPlace: true))
+            }
+        }
+        .onChange(of: count, initial: true) { pager.last = count }
     }
 }
 
 extension EdgeInsets {
+    func moved(by d: CGSize) -> EdgeInsets { .init(top: top + d.height, leading: leading + d.width, bottom: bottom - d.height, trailing: trailing - d.width) }
     func lowered(by y: CGFloat) -> EdgeInsets { .init(top: top + y, leading: leading, bottom: bottom, trailing: trailing) }
 }
 
@@ -266,14 +315,14 @@ struct Dock: View {
             }
             // Scrolls when the driver added more than fits.
             if wide { ScrollView(showsIndicators: false) { VStack(spacing: 8) { apps }.padding(.vertical, 2) }.scrollBounceBehavior(.basedOnSize) }
-            else if extras.isEmpty { apps }
+            else if fits { apps }
             else { ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 0) { apps } }.scrollBounceBehavior(.basedOnSize, axes: .horizontal) }
             item(page == .dash ? .apps : .dash) {
                 Group { if page == .dash { dots } else { board } }.foregroundStyle(.black.opacity(0.8))
                     .frame(width: 44, height: 44).background(.white.opacity(0.78), in: .circle)
             }
-            // Next to a scrolling list it takes only its own room.
-            .fixedSize(horizontal: !wide && !extras.isEmpty, vertical: false)
+            // Next to a scrolling list it takes only its own room. An empty strip is all button.
+            .fixedSize(horizontal: !wide && !fits, vertical: false)
         }
         .padding(.vertical, wide ? 14 : 0).padding(.horizontal, wide ? 0 : 6)
         .frame(width: wide ? Self.size : nil, height: wide ? nil : Self.size)
@@ -282,17 +331,14 @@ struct Dock: View {
         .glass(30, strong: page == .drive)
     }
 
-    private var extras: [HomeApp] {
-        if settings.sidebar.isEmpty { return [] }
-        let all = HomeApp.all(settings, nav)
-        return settings.sidebar.compactMap { name in all.first { $0.name == name } }
-    }
+    /// Few enough to share the width evenly.
+    private var fits: Bool { settings.sidebar.count <= 3 }
     @ViewBuilder private var apps: some View {
-        item(.drive) { AppIcon(symbol: "location.fill", color: .blue, size: 46, bundle: "com.apple.Maps") }
-        item(.music) { AppIcon(symbol: "music.note", color: .init(red: 0.98, green: 0.24, blue: 0.33), size: 46, bundle: "com.apple.Music") }
-        item(.calls) { AppIcon(symbol: "phone.fill", color: .green, size: 46, bundle: "com.apple.mobilephone") }
-        ForEach(extras) { app in
-            HomeAppButton(app: app) { AppIcon(symbol: app.symbol, color: app.color, size: 46, bundle: app.bundle).frame(minWidth: wide ? Self.size : 72, minHeight: 50).contentShape(.rect) }
+        let all = HomeApp.pages + HomeApp.all(settings, nav)
+        ForEach(settings.sidebar.compactMap { name in all.first { $0.name == name } }) { app in
+            let icon = AppIcon(symbol: app.symbol, color: app.color, size: 46, bundle: app.bundle)
+            if case .page(let target) = app.action { item(target) { icon } }
+            else { HomeAppButton(app: app) { icon.frame(minWidth: wide ? Self.size : 72, maxWidth: !wide && fits ? .infinity : nil, minHeight: 50).contentShape(.rect) } }
         }
     }
 
@@ -312,7 +358,7 @@ struct Dock: View {
     private func item(_ target: Page, @ViewBuilder icon: () -> some View) -> some View {
         Button { page = target } label: {
             icon()
-                .frame(minWidth: wide ? Self.size : 72, maxWidth: wide ? nil : .infinity, minHeight: 50).contentShape(.rect)
+                .frame(minWidth: wide ? Self.size : 72).frame(maxWidth: wide ? nil : .infinity, minHeight: 50, alignment: settings.sidebar.isEmpty ? .trailing : .center).contentShape(.rect)
         }
         .buttonStyle(Press()).accessibilityLabel(target.rawValue).accessibilityAddTraits(page == target ? .isSelected : [])
     }
@@ -356,24 +402,62 @@ extension View {
     func panel(floating: Bool) -> some View { glass(floating ? 26 : 22, strong: floating) }
 }
 
-/// "5G", "4G", "Wi-Fi" or "Offline". iOS does not tell apps how many bars there are.
+/// "5G", "4G", "Wi-Fi" or "Offline", and before a mobile network its bars.
 struct NetworkLabel: View {
-    @State private var name = ""
+    @State private var now = MobileNetwork()
     var body: some View {
-        Text(name).font(.system(size: 14, weight: .semibold)).fixedSize()
-            .task {
-                for await path in NWPathMonitor() { name = Self.name(for: path) }
-            }
-    }
-    private static func name(for path: NWPath) -> String {
-        guard path.status == .satisfied else { return "Offline" }
-        guard path.usesInterfaceType(.cellular) else { return "Wi-Fi" }
-        switch CTTelephonyNetworkInfo().serviceCurrentRadioAccessTechnology?.values.first {
-        case CTRadioAccessTechnologyNR, CTRadioAccessTechnologyNRNSA: return "5G"
-        case CTRadioAccessTechnologyLTE: return "4G"
-        case nil: return "Mobile"
-        default: return "3G"
+        HStack(spacing: 4) {
+            if let bars = now.bars { SignalBars(bars: bars, second: now.second) }
+            Text(now.name).font(.system(size: 14, weight: .semibold)).fixedSize()
         }
+        .accessibilityElement(children: .ignore).accessibilityLabel(now.name + (now.bars.map { ", connection \(["none", "weak", "medium", "medium", "good"][$0])" } ?? "") + (now.second.map { $0 ? ", second SIM ready" : ", second SIM without service" } ?? "")).accessibilityIdentifier("network")
+        .task {
+            for await path in NWPathMonitor() { now = MobileNetwork(path) }
+        }
+    }
+}
+
+struct MobileNetwork: Equatable {
+    var name = "", bars: Int?, second: Bool?
+    init() {}
+    /// iOS keeps the bars of its status bar to itself. What it does tell is how good the connection is now, in three steps, and
+    /// which SIM cards have service. So the bars show the connection, and the dots of the second SIM only on or off.
+    init(_ path: NWPath) {
+        #if DEBUG
+        if let fake = UserDefaults.standard.string(forKey: "fakecell") { (name, bars, second) = ("5G", Int(fake.prefix(1)), fake.hasSuffix("+") ? true : fake.hasSuffix("-") ? false : nil); return }
+        #endif
+        guard path.status == .satisfied else { name = "Offline"; return }
+        guard path.usesInterfaceType(.cellular) else { name = "Wi-Fi"; return }
+        let phone = CTTelephonyNetworkInfo(), sims = phone.serviceCurrentRadioAccessTechnology ?? [:], data = phone.dataServiceIdentifier
+        name = Self.name(data.flatMap { sims[$0] } ?? sims.values.first)
+        bars = switch path.linkQuality { case .good: 4; case .moderate: 2; case .minimal: 1; default: nil }
+        let cards = phone.serviceSubscriberCellularProviders?.count ?? sims.count
+        if cards > 1 { second = sims.contains { $0.key != data } }
+    }
+    static func name(_ technology: String?) -> String {
+        switch technology {
+        case CTRadioAccessTechnologyNR, CTRadioAccessTechnologyNRNSA: "5G"
+        case CTRadioAccessTechnologyLTE: "4G"
+        case nil: "Mobile"
+        default: "3G"
+        }
+    }
+}
+
+/// Drawn like the ones of iOS: four bars, and with two SIM cards four dots under them.
+struct SignalBars: View {
+    let bars: Int
+    let second: Bool?
+    var body: some View {
+        HStack(alignment: .bottom, spacing: 1.6) {
+            ForEach(0..<4, id: \.self) { n in
+                VStack(spacing: 1.6) {
+                    Capsule().fill(.white.opacity(n < bars ? 1 : 0.35)).frame(width: 3, height: second == nil ? [4, 6, 8.5, 11][n] : [4, 5, 6.2, 7.6][n])
+                    if let second { Circle().fill(.white.opacity(second ? 1 : 0.35)).frame(width: 3, height: 3) }
+                }
+            }
+        }
+        .frame(height: 12.5, alignment: .bottom)
     }
 }
 

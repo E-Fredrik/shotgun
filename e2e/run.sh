@@ -12,8 +12,8 @@ one() { # simulator, port, tests
   xcrun xcresulttool export attachments --path "build/results/$port.xcresult" --output-path "build/shots/$port" >/dev/null 2>&1
 }
 for p in 9101 9102; do python3 e2e/fake_spotify.py $p & servers="$servers $!"; done
-one "iPhone 17" 9101 ${A:-ShotgunUITests/DriveTests ShotgunUITests/PlaceTests ShotgunUITests/StopTests ShotgunUITests/MapTests} & a=$!
-one "iPhone Air" 9102 ${B:-ShotgunTests ShotgunUITests/MusicTests ShotgunUITests/CarTests} & b=$!
+one "iPhone 17" 9101 ${A:-ShotgunUITests/DriveTests ShotgunUITests/PlaceTests ShotgunUITests/StopTests ShotgunUITests/MapTests ShotgunUITests/LeavingTests} & a=$!
+one "iPhone Air" 9102 ${B:-ShotgunTests ShotgunUITests/MusicTests ShotgunUITests/CarTests ShotgunUITests/RestTests} & b=$!
 wait $a $b
 python3 - <<'P'
 import json, pathlib, shutil

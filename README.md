@@ -17,24 +17,25 @@ The name is the front passenger seat: the one who handles the map and the music.
 ## What it does
 
 - **Map and turns.** Search, pick a route, add stops, keep favourites, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
-- **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
-- **Google when Apple does not know the place.** Search Google Maps inside Shotgun, tap a place, and drive there on Shotgun's own map. Google's live traffic is one tap away, and with a free TomTom key the same colours are on Shotgun's map.
+- **Google Maps in one tap.** On the iPhone, **Go with Google** starts the trip inside Shotgun on Google's live map. The star menu still opens the Google Maps app with the same place, and so does the web version's Google Maps button. No API key, no Google account setup.
+- **Google when Apple does not know the place.** Search Google Maps inside Shotgun, tap a place, and drive there on Shotgun's own map. One tap puts Google's live map with the traffic on your route under Shotgun's own cards. With a free TomTom or HERE key, colours are on Shotgun's map too. With your own Google key, the Google side becomes Google's real navigation.
+- **Road news.** Fresh headlines from Suara Surabaya and Antara about jams, crashes and floods near you or on your route push the map aside for 15 seconds and are read aloud while you drive (iPhone app).
 - **Made for the car.** Siri's "Drive home with Shotgun", a guide to open it by itself when the car's Bluetooth connects, the parking spot saved when it disconnects, and a speed badge that turns red above your limit.
 - **Music from any app.** On the iPhone, play, pause and skip reach whatever is playing: Spotify, Apple Music, YouTube Music, podcasts. Song names and covers come from Apple Music or Spotify. Spotify playlists and shuffle need Premium.
 - **Works like the car screen.** Maps, Music and Phone each fill the screen. The last button of the strip shows the dashboard: next turn, player and map together. Swipe there for pages with your apps, and put the ones you use into the sidebar.
 - **Handy on the road.** Nearby fuel, parking, food and toilets, the next two turns when they are close together, share your arrival time, find your parked car.
 - **Calls and apps.** People you call often and a keypad. iOS does not let apps answer calls, so the Calls page shows the iPhone settings for answering by voice. Plus Google Maps, Waze, WhatsApp, YouTube Music and others when they are installed.
-- **Made for a mount.** Landscape or portrait, the screen stays on, light by day and dark by night. The driver's side is right by default, change it in Settings.
+- **Made for a mount.** Landscape or portrait, the screen stays on, light by day and dark by night. Everything moves by a few points every minute and what nobody touches gets darker, so nothing burns in. The driver's side is right by default, change it in Settings.
 
 ## Two versions
 
 | | Web | iPhone app |
 | --- | --- | --- |
 | Install | Open the link, then Share, Add to Home Screen | Build with Xcode |
-| Map | OpenStreetMap | Apple Maps |
+| Map | OpenStreetMap or Google Maps, one tap apart | Apple Maps or Google Maps, one tap apart |
 | Search | 309,000 places in East Java, OpenStreetMap elsewhere | Apple Maps |
-| Live traffic | With a free TomTom key, or one tap to Google Maps | The same. Apple has no live traffic for Indonesia, its travel times use typical traffic for the hour |
-| Battery under the clock | No, Safari does not share it | Yes, in landscape |
+| Live traffic | TomTom or HERE with your own key, Google's while you choose a route | Google's live map without a key, Google navigation, TomTom or HERE with your own key. Apple has no live traffic for Indonesia, its travel times use typical traffic for the hour |
+| Battery and mobile network under the clock | No, Safari does not share it | Yes, in landscape. The bars show how good the connection is, iOS does not tell apps the signal strength |
 | Voice while another app is open | No | Yes |
 
 The web version lives in `docs/`. It has no server and no tracking. Places you save, phone numbers and the Spotify login stay in the browser on your phone. The map, search and route services (OpenFreeMap, Photon, OSRM) see the places you look up.
@@ -53,9 +54,22 @@ With a free Apple account the app stops opening after 7 days. Run it from Xcode 
 
 ## Live traffic
 
-Tap the traffic button. It opens Google Maps with live traffic where you are, without any setup.
+Web version: tap the traffic button, it opens Google Maps with live traffic where you are. iPhone app: tap the Google icon on the map. Neither needs any setup.
 
-To see jams and closed roads on Shotgun's own map, make a free account at [developer.tomtom.com](https://developer.tomtom.com/user/register) (no credit card), copy the API key and paste it there. The iPhone app then also shows how many minutes the jams ahead cost.
+For the smoothest traffic in the iPhone app, use your own Google key (Settings, **Google navigation**). Google wants a payment card on the account and gives 1,000 destinations a month for free. The app stops at 950. Limit the key to the app `com.elifele.shotgun`, and set a daily quota in Google Cloud to be sure.
+
+To see traffic colours on Shotgun's own map, in both versions, paste one of these keys (iPhone app: Settings, **Traffic colours on Apple's map**. Web version: the traffic button, or **Traffic keys** in Settings):
+
+- [TomTom](https://developer.tomtom.com/user/register): no credit card, 200,000 map pieces a month for free. Shotgun loads only what is on the screen, around the car and on the road ahead, and takes the fuller one of TomTom's two maps. Both versions have room for a second key, which takes over when TomTom refuses the first, and show how much of each is used. TomTom may close accounts made only to get more free requests.
+- [HERE](https://platform.here.com/sign-up): asks for a credit card. Shotgun stops before the free amount ends, at 4,800 of 5,000 looks (iPhone app) and 28,000 of 30,000 map pictures (web version) a month. The iPhone app colours only roads with live data and shows how many there are around you.
+
+The route itself turns yellow, red or dark red where its road is slow and stays blue where it flows (in the web version only with TomTom). With both keys, HERE is used. The iPhone app also shows how many minutes the jams ahead cost.
+
+**Road cameras** in the apps opens the live cameras of [Dishub Surabaya](https://dishub.surabaya.go.id/sits_cctv) and, in the iPhone app, of the [toll roads](https://bpjt.pu.go.id/cctv/). The iPhone app hides them while the car moves.
+
+## Sharing it
+
+Everybody can use the web version. It starts empty: each person puts in their own keys and their own Spotify Client ID. They stay in that browser, Shotgun has no server. **Erase everything on this phone** in Settings removes them.
 
 ## Connect Spotify
 
@@ -69,7 +83,7 @@ The Spotify login is kept in the iPhone's Keychain. It is never in this repo.
 
 ## Limits
 
-- Turns inside Shotgun use Apple's map data. Google only allows its own turns inside other apps with a paid-account API key, so those open in the Google Maps app.
+- Turns inside Shotgun use Apple's map data. Google's own turns need your own Google key, or open in the Google Maps app.
 - This is not Apple CarPlay and it does not talk to the car. Sound goes through whatever the phone is connected to.
 - iOS does not let one app show another app inside it. Opening Google Maps or WhatsApp leaves Shotgun. The voice keeps guiding, and the back link at the top left returns you.
 - Set your route before you drive. Road signs win over the app.

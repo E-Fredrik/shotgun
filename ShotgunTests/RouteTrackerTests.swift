@@ -174,9 +174,54 @@ private func divided() -> RouteTracker {
     #expect(r.ahead.map(\.points.count) == [41, 41, 21], "nothing driven yet")
     for n in stride(from: 0.0, through: 500, by: 15) { _ = r.update(at(2, n)) }
     let left = r.ahead
-    #expect(left.map(\.id) == [1, 2], "the first piece is behind the car")
+    #expect(left.map { ($0.id + 500) / 1000 } == [800, 1000], "the first piece is behind the car")
     #expect(RouteTracker.metres(left[0].points[0], at(0, 495)) < 3)
     #expect(RouteTracker.metres(left[1].points.last!, at(0, 1000)) < 1)
     _ = r.update(at(0, 1000))
     #expect(r.ahead.flatMap(\.points).count <= 2)
+}
+
+@Test func `the route takes the colour of its own side of the road`() {
+    let line = (0...100).map { at(0, Double($0) * 10) }
+    var r = RouteTracker(steps: [("", line)])!
+    func parts(_ flow: [RouteTraffic.Line], _ jams: [RouteTraffic.Line] = []) -> [RouteTraffic.Part] { RouteTraffic.parts(points: r.points, cumulative: r.cumulative, flow: flow, jams: jams) }
+    #expect(parts([]).isEmpty)
+    // Mine: free, then heavy from 300 to 600 m. The other side stands still, and so does a road that crosses and one 40 m away.
+    let mine: [RouteTraffic.Line] = [.init(level: nil, points: [at(-4, 0), at(-4, 300)]), .init(level: .heavy, points: [at(-4, 300), at(-4, 600)]), .init(level: nil, points: [at(-4, 600), at(-4, 1000)])]
+    let others: [RouteTraffic.Line] = [.init(level: .stopped, points: [at(4, 1000), at(4, 0)]), .init(level: .stopped, points: [at(-300, 100), at(300, 100)]), .init(level: .stopped, points: [at(40, 0), at(40, 1000)])]
+    let found = parts(mine + others)
+    #expect(found.count == 1 && found[0].level == .heavy)
+    #expect(abs(found[0].from - 300) < 16 && abs(found[0].to - 600) < 16)
+    // A reported jam makes it worse, never better.
+    #expect(parts(mine, [.init(level: .stopped, points: [at(0, 400), at(0, 500)]), .init(level: .slow, points: [at(0, 500), at(0, 580)])]).map(\.level) == [.heavy, .stopped, .heavy])
+    #expect(parts(mine, [.init(level: .closed, points: [at(0, 700), at(0, 800)])]).map(\.level) == [.heavy, .closed])
+
+    r.slow = found
+    let blue = r.ahead.filter { $0.level == nil }, red = r.ahead.filter { $0.level == .heavy }
+    #expect(!blue.isEmpty && !red.isEmpty && Set(r.ahead.map(\.id)).count == r.ahead.count)
+    // Together they are the whole route, each piece starts where the one before ended.
+    #expect(zip(r.ahead, r.ahead.dropFirst()).allSatisfy { RouteTracker.metres($0.points.last!, $1.points[0]) < 0.01 })
+    #expect(r.ahead.allSatisfy { $0.points.count > 1 })
+    func long(_ s: [RouteTracker.Stretch]) -> Double { s.reduce(0) { $0 + zip($1.points, $1.points.dropFirst()).reduce(0) { $0 + RouteTracker.metres($1.0, $1.1) } } }
+    #expect(abs(long(r.ahead) - 1000) < 1 && abs(long(red) - (found[0].to - found[0].from)) < 1)
+    // In the middle of the jam the line starts red, behind it nothing red is left.
+    for n in stride(from: 0.0, through: 450, by: 15) { _ = r.update(at(0, n)) }
+    #expect(r.ahead.first?.level == .heavy)
+    for n in stride(from: 450.0, through: 700, by: 15) { _ = r.update(at(0, n)) }
+    #expect(r.ahead.allSatisfy { $0.level == nil })
+}
+
+@Test func `a gap in the data does not cut a jam into pieces, a long one does`() {
+    let r = RouteTracker(steps: [("", [at(0, 0), at(0, 1000)])])!
+    func parts(_ gap: Double) -> [RouteTraffic.Part] { RouteTraffic.parts(points: r.points, cumulative: r.cumulative, flow: [.init(level: .slow, points: [at(0, 0), at(0, 300)]), .init(level: .slow, points: [at(0, 300 + gap), at(0, 1000)])], jams: []) }
+    #expect(parts(50).count == 1); #expect(parts(200).count == 2)
+}
+
+@Test func `colouring a long trip through a full city is quick`() {
+    let r = RouteTracker(steps: [("", (0...2000).map { at(Double($0) * 5, Double($0) * 20) })])!
+    let city = (0..<9000).map { n in let x = Double(n % 90) * 110, y = Double(n / 90) * 400; return RouteTraffic.Line(level: .slow, points: (0...8).map { at(x, y + Double($0) * 40) }) }
+    let start = ContinuousClock.now
+    _ = RouteTraffic.parts(points: r.points, cumulative: r.cumulative, flow: city, jams: [])
+    let took = ContinuousClock.now - start
+    print("COLOURING TOOK", took); #expect(took < .seconds(2))
 }

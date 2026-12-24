@@ -16,12 +16,13 @@ import XCTest
         }
     }
 
-    func launch(landscape: Bool = true, reset: Bool = true, extra: [String] = []) {
+    func launch(landscape: Bool = true, reset: Bool = true, extra: [String] = [], news: Bool = false) {
         XCUIDevice.shared.orientation = landscape ? .landscapeRight : .portrait
         XCUIDevice.shared.location = XCUILocation(location: fix(start))
         app.launchArguments = (reset ? ["-reset"] : []) + extra
         app.launchEnvironment["SPOTIFY_BASE"] = base
         app.launchEnvironment["TOMTOM_BASE"] = base
+        app.launchEnvironment["NEWS_BASE"] = base + (news ? "/news" : app.launchEnvironment["NEWS_LATE"] != nil ? "/late" : "/quiet")
         app.launch()
         let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow While Using App"]
         if allow.waitForExistence(timeout: 3) { allow.tap() }
@@ -58,7 +59,11 @@ import XCTest
     }
 
     /// The last button of the dock shows the dashboard, and there all apps.
-    func allApps() { if app.buttons["Dashboard"].exists { hit("Dashboard").tap() }; hit("All apps").tap() }
+    func allApps() {
+        if app.buttons["Dashboard"].exists { hit("Dashboard").tap(); Thread.sleep(forTimeInterval: 0.6) }
+        // The pages slide for a moment, a tap in it gets lost.
+        hit("All apps").tap(); Thread.sleep(forTimeInterval: 0.6)
+    }
 
     /// In Maps the map reaches every edge of the screen.
     func mapFillsScreen(_ line: UInt = #line) { see(app.maps.firstMatch, line: line); XCTAssertEqual(app.maps.firstMatch.frame, app.frame, "the map fills the screen", line: line) }
@@ -69,8 +74,12 @@ import XCTest
         for (a, b) in zip(x, x.dropFirst()) { XCTAssertGreaterThanOrEqual(b.midX - a.midX - 44, 12, "cramped", line: line) }
     }
 
+    func openMaps() { if app.buttons["Open Maps"].exists { app.buttons["Open Maps"].tap() }; see(app.buttons["Zoom in"]) }
+    /// The player on the dashboard.
+    var player: XCUIElement { app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Open music'")).firstMatch }
+
     /// Opens the arrival bar, where the buttons for the trip are.
-    func options() { if !app.buttons["End trip"].exists { hit("Trip options").tap() }; see(app.buttons["End trip"]) }
+    func options() { openMaps(); if !app.buttons["End trip"].exists { hit("Trip options").tap() }; see(app.buttons["End trip"]) }
 
     /// The driver must always see the car, whole, inside the map and clear of the arrival bar.
     func carVisible(_ line: UInt = #line) {
@@ -121,10 +130,15 @@ final class DriveTests: Flow {
         search("Bakso Jalil")
         let place = app.buttons["place"].firstMatch
         see(place); XCTAssertTrue(place.label.contains("Bakso Jalil"), place.label); shot("drive-search"); place.tap()
-        see(app.buttons["Go"], 25); shot("drive-preview")
-        app.buttons["Go"].tap()
+        // It stays on the dashboard: the choice takes the whole left column, and with Go the player comes back.
+        see(app.buttons["Go"], 25); XCTAssertTrue(app.buttons["Open Maps"].isHittable, "still the dashboard"); try await until(3, "the choice has the player's place") { !(player.exists && player.isHittable) }
+        try await Task.sleep(for: .seconds(2)); shot("drive-preview-dash")
+        app.buttons["Close"].firstMatch.tap(); try await until(4, "the player is back after Close") { player.exists && player.isHittable }
+        search("Bakso Jalil"); see(place); place.tap(); see(app.buttons["Go"], 25); app.buttons["Go"].doubleTap()
         let turn = app.descendants(matching: .any)["turn"].firstMatch
-        see(turn); try await Task.sleep(for: .seconds(2)); carVisible(); mapFillsScreen(); shot("drive-first-turn")
+        see(turn); try await until(4, "the player is back") { player.exists && player.isHittable }; XCTAssertTrue(app.buttons["Open Maps"].isHittable, "still the dashboard")
+        try await Task.sleep(for: .seconds(2)); carVisible(); shot("drive-first-turn-dash")
+        openMaps(); try await Task.sleep(for: .seconds(2)); carVisible(); mapFillsScreen(); shot("drive-first-turn")
         app.buttons["Music"].tap()
         see(app.descendants(matching: .any)["turnStrip"].firstMatch); shot("drive-strip-on-music")
         app.descendants(matching: .any)["turnStrip"].firstMatch.tap()
@@ -179,6 +193,37 @@ final class DriveTests: Flow {
         see(app.buttons["Search Maps"])
     }
 
+    /// The Google button starts the drive in Shotgun: turns, Google's map, the car and the road ahead on it.
+    func testDriveWithGoogleStaysInShotgun() async throws {
+        launch(); XCTAssertTrue(app.buttons["Show Apple Maps"].isSelected)
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
+        see(app.buttons["Go with Google"], 25); shot("stop-with-google-choice"); app.buttons["Go with Google"].doubleTap()
+        let turn = app.descendants(matching: .any)["turn"].firstMatch, car = app.descendants(matching: .any)["googleCar"].firstMatch
+        see(turn); XCTAssertEqual(app.state, .runningForeground); see(car, 25); see(app.descendants(matching: .any)["googleRoute"].firstMatch); see(app.webViews.firstMatch)
+        openMaps(); shot("stop-with-google-first"); try await Task.sleep(for: .seconds(14)); shot("stop-with-google"); XCTAssertTrue(app.buttons["Trip options"].isHittable)
+        hit("Zoom out").tap(); try await Task.sleep(for: .seconds(8)); shot("stop-with-google-far")
+        app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(8)); see(turn); shot("stop-with-google-dash"); app.buttons["Open Maps"].tap()
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(9)); shot("stop-with-google-upright"); XCUIDevice.shared.orientation = .landscapeRight
+        options(); app.buttons["End trip"].tap(); see(app.buttons["Search Maps"]); XCTAssertFalse(turn.exists)
+    }
+
+    /// The whole way with Google's map: the turns change, the car stays in the picture, and it arrives.
+    func testGoogleDriveArrives() async throws {
+        launch(); let goal = CLLocationCoordinate2D(latitude: -7.2752, longitude: 112.6420)
+        search("\(goal.latitude), \(goal.longitude)"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
+        see(app.buttons["Go with Google"], 25); let road = try await route(start, goal); app.buttons["Go with Google"].tap()
+        let turn = app.descendants(matching: .any)["turn"].firstMatch, car = app.descendants(matching: .any)["googleCar"].firstMatch
+        see(turn); see(car, 25); try await Task.sleep(for: .seconds(8)); var seen = Set<String>()
+        for i in road.indices.dropLast() {
+            if !turn.exists { break }
+            XCUIDevice.shared.location = XCUILocation(location: fix(road[i], course: dial(road[i], road[i + 1]), speed: 14)); try await Task.sleep(for: .milliseconds(450))
+            if i % 6 == 0, turn.exists { seen.insert(turn.label) }
+            if i == road.count / 2 { shot("stop-google-halfway"); XCTAssertTrue(app.frame.contains(CGPoint(x: car.frame.midX, y: car.frame.midY)), "\(car.frame)") }
+        }
+        XCUIDevice.shared.location = XCUILocation(location: fix(road.last!, speed: 0)); see(text("You have arrived"), 15); shot("stop-google-arrived")
+        XCTAssertGreaterThan(seen.count, 2); app.buttons["Done"].tap(); see(app.buttons["Search Maps"])
+    }
+
     /// Points every 25 m or so along Apple's route.
     private func route(_ a: CLLocationCoordinate2D, _ b: CLLocationCoordinate2D) async throws -> [CLLocationCoordinate2D] {
         let r = MKDirections.Request()
@@ -218,17 +263,234 @@ final class StopTests: Flow {
         XCTAssertTrue(app.buttons["Trip options"].exists); shot("stop-reached")
     }
 
-    func testTrafficWithAndWithoutAKey() async throws {
-        launch(); app.buttons["Open Maps"].tap()
-        hit("Show traffic").tap(); see(app.webViews.firstMatch, 15); try await Task.sleep(for: .seconds(6)); shot("stop-traffic-google")
-        app.buttons["Traffic on Shotgun's map"].tap(); see(app.buttons["Make a TomTom account"]); shot("stop-traffic-setup")
-        XCTAssertFalse(app.buttons["Save"].isEnabled)
-        let key = app.textFields["TomTom key"]; key.tap(); key.typeText("wrong-key-0123456789\n"); app.buttons["Save"].tap()
-        try await Task.sleep(for: .seconds(2))
-        app.buttons.matching(NSPredicate(format: "label ENDSWITH 'traffic'")).firstMatch.tap(); see(app.buttons["Traffic on Shotgun's map"]); app.buttons["Traffic on Shotgun's map"].tap(); see(text("did not accept"))
-        let again = app.textFields["TomTom key"]; again.tap(); again.typeText("good-key-0123456789\n"); app.buttons["Save"].tap()
-        see(app.buttons["Hide traffic"]); try await Task.sleep(for: .seconds(3)); shot("stop-traffic-on")
-        hit("Hide traffic").tap(); see(app.buttons["Show traffic"]); hit("Show traffic").tap(); see(app.buttons["Hide traffic"])
+    /// Google's live map takes the place of ours, under our own cards.
+    func testLiveTrafficInTheMap() async throws {
+        launch(); hit("Show Google Maps with traffic").tap(); see(app.webViews.firstMatch, 15); try await Task.sleep(for: .seconds(9)); shot("stop-live-dash-area")
+        hit("Show Apple Maps").tap(); try await until(6, "Apple's map on the dashboard") { !self.app.webViews.firstMatch.exists }; hit("Show Google Maps with traffic").tap()
+        app.buttons["Open Maps"].tap()
+        see(app.webViews.firstMatch, 15); XCTAssertTrue(app.buttons["Search Maps"].isHittable); XCTAssertTrue(app.buttons["Dashboard"].isHittable)
+        try await Task.sleep(for: .seconds(9)); shot("stop-live-area")
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25)
+        try await until(25, "Google's route") { self.app.webViews.staticTexts.matching(NSPredicate(format: "label CONTAINS 'min'")).count > 0 || self.app.webViews.links.count > 0 }
+        try await Task.sleep(for: .seconds(6)); shot("stop-live-route"); app.buttons["Go"].tap(); see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(3)); shot("stop-live-driving")
+        app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(2)); shot("stop-live-dash"); app.buttons["Maps"].tap()
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(4)); shot("stop-live-portrait"); XCUIDevice.shared.orientation = .landscapeRight
+        launch(reset: false); see(app.webViews.firstMatch, 15); app.buttons["Open Maps"].tap()
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25); app.buttons["Go"].tap()
+        hit("Show Apple Maps").tap(); try await until(6, "Apple's map") { !self.app.webViews.firstMatch.exists }; try await Task.sleep(for: .seconds(2)); carVisible()
+    }
+
+    func testTomTomColoursWithAKey() async throws {
+        launch()
+        func ownMap() { allApps(); hit("Settings").tap(); let row = app.buttons["Traffic colours on Apple's map"]; see(app.buttons["Done"]); for _ in 0..<4 where !(row.exists && row.isHittable) { app.swipeUp() }; see(row); row.tap(); see(app.buttons["Make a TomTom account"]) }
+        ownMap(); XCTAssertFalse(app.buttons["Save TomTom key"].isEnabled)
+        let key = app.textFields["TomTom key"]; key.tap(); key.typeText("wrong-key-0123456789\n"); app.buttons["Save TomTom key"].tap()
+        try await Task.sleep(for: .seconds(2)); app.buttons["Traffic colours on Apple's map"].tap(); see(text("did not accept"))
+        let again = app.textFields["TomTom key"]; again.tap(); again.typeText("good-key-0123456789\n"); app.buttons["Save TomTom key"].tap(); see(app.buttons["Done"]); app.buttons["Done"].tap()
+        hit("Maps").tap(); try await until(12, "the colours come without moving the map") { self.app.buttons["Show Apple Maps"].value as? String == "Colours on the map" }; shot("stop-traffic-on")
+        ownMap(); let on = app.switches.firstMatch; XCTAssertEqual(on.value as? String, "1"); on.switches.firstMatch.tap(); try await until(4, "off") { on.value as? String == "0" }
+    }
+
+    /// The second TomTom key takes over while the first is refused, and each shows its own use.
+    func testSecondTomTomKeyTakesOver() async throws {
+        _ = try await fake("ok"); launch()
+        func page() { allApps(); hit("Settings").tap(); let row = app.buttons["Traffic colours on Apple's map"]; see(app.buttons["Done"]); for _ in 0..<4 where !(row.exists && row.isHittable) { app.swipeUp() }; see(row); row.tap(); see(app.buttons["Make a TomTom account"]) }
+        func use(_ n: Int) -> XCUIElement { app.descendants(matching: .any)["tomtom\(n)"].firstMatch }
+        func pieces(_ n: Int) -> Int { Int(use(n).label.components(separatedBy: " of ")[0].components(separatedBy: ": ").last!.filter(\.isNumber)) ?? -1 }
+        func enter(_ name: String, _ key: String, saves: Bool = true) { let field = app.textFields[name], save = app.buttons["Save " + name]; for _ in 0..<4 where !field.isHittable { app.swipeUp() }; field.tap(); field.typeText(key + "\n"); XCTAssertEqual(save.isEnabled, saves, key); if saves { save.tap() } }
+        page(); XCTAssertFalse(use(1).exists); XCTAssertFalse(use(2).exists); enter("TomTom key", "good-one-0123456789"); app.buttons["Traffic colours on Apple's map"].tap()
+        enter("Second TomTom key", "good-one-0123456789", saves: false); enter("Second TomTom key", "-two"); see(app.buttons["Done"]); app.buttons["Done"].tap()
+        hit("Maps").tap(); try await until(15, "colours") { self.app.buttons["Show Apple Maps"].value as? String == "Colours on the map" }; try await Task.sleep(for: .seconds(3))
+        page(); see(use(1)); shot("stop-two-keys"); XCTAssertTrue(use(1).label.contains("In use now"), use(1).label); XCTAssertTrue(use(2).label.contains("Waiting"), use(2).label)
+        XCTAssertGreaterThan(pieces(1), 0); XCTAssertEqual(pieces(2), 0)
+        // The first one runs out: the same run of the app goes on with the second.
+        _ = try await fake("firstout"); app.buttons["Close"].firstMatch.tap(); see(app.buttons["Done"]); app.buttons["Done"].tap()
+        hit("Maps").tap(); XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: -7.33, longitude: 112.73))); try await Task.sleep(for: .seconds(8))
+        XCTAssertEqual(app.buttons["Show Apple Maps"].value as? String, "Colours on the map"); shot("stop-second-key-map")
+        page(); see(use(1)); shot("stop-first-key-out"); app.scrollViews.firstMatch.swipeUp(); try await Task.sleep(for: .seconds(1)); XCTAssertTrue(app.textFields["Second TomTom key"].isHittable); shot("stop-second-key-row"); XCTAssertTrue(use(1).label.contains("not answering"), use(1).label); XCTAssertTrue(use(2).label.contains("In use now"), use(2).label); XCTAssertGreaterThan(pieces(2), 0)
+        let before = pieces(2); launch(reset: false); page(); see(use(2)); XCTAssertGreaterThanOrEqual(pieces(2), before, "kept after a restart"); _ = try await fake("ok")
+    }
+
+    /// The map makes room for the news and comes back.
+    func testRoadNewsBoxComesAndGoes() async throws {
+        launch(news: true); let box = app.buttons["news"], player = app.maps.firstMatch
+        see(player); let whole = player.frame
+        see(box, 40); let label = box.label, place = box.frame
+        XCTAssertTrue(label.contains("Pohon Tumbang"), label); XCTAssertTrue(label.contains("min ago"), label)
+        XCTAssertGreaterThan(place.minY, whole.midY, "at the bottom of the map"); shot("stop-news-dash")
+        app.buttons["Open Maps"].tap(); see(app.buttons["Zoom in"], 5); app.buttons["Dashboard"].tap(); try await until(5, "back") { !self.app.buttons["Zoom in"].exists }
+        try await until(20, "the news goes by itself") { !box.exists }; try await Task.sleep(for: .seconds(1)); shot("stop-news-gone")
+        try await Task.sleep(for: .seconds(18)); XCTAssertFalse(box.exists, "every news only once")
+        allApps(); hit("Road news").tap(); try await until(8, "two about roads here and one elsewhere") { self.app.buttons.matching(identifier: "newsRow").count == 3 }; shot("stop-news-page")
+    }
+
+    func testRoadNewsIsClosedAndRemembered() async throws {
+        let box = app.buttons["news"]
+        launch(landscape: false, news: true); see(box, 40); try await Task.sleep(for: .seconds(1)); shot("stop-news-portrait"); box.tap(); see(text("Road news")); try await Task.sleep(for: .seconds(17)); XCTAssertTrue(app.buttons["newsRow"].firstMatch.exists, "the list stays open when the box goes"); hit("Close").tap()
+        launch(news: true); see(box, 40); app.buttons["Close the news"].tap(); try await until(4, "closed") { !box.exists }
+        launch(reset: false, news: true); try await Task.sleep(for: .seconds(25)); XCTAssertFalse(box.exists, "remembered after a restart")
+        launch(news: true); see(box, 40); app.buttons["Open Maps"].tap(); see(box); try await Task.sleep(for: .seconds(1)); shot("stop-news-full")
+    }
+
+    /// News that comes while a route is being chosen waits, and on the road it leaves the car, the turn and the arrival in sight.
+    func testRoadNewsWhileDriving() async throws {
+        app.launchEnvironment["NEWS_LATE"] = "1"; launch(); let box = app.buttons["news"], turn = app.descendants(matching: .any)["turn"].firstMatch
+        app.buttons["Open Maps"].tap(); search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 40)
+        // Opening the list asks for the news again.
+        try await fake("latenews"); allApps(); hit("Road news").tap(); see(app.buttons["newsRow"].firstMatch); hit("Close").tap(); hit("Maps").tap(); see(app.buttons["Go"])
+        try await Task.sleep(for: .seconds(17)); XCTAssertFalse(box.exists, "not over the route choices"); app.buttons["Go"].tap(); see(turn)
+        see(box, 20); let place = box.frame; shot("stop-news-driving-full"); XCTAssertFalse(place.intersects(turn.frame), "the turn stays free"); carVisible()
+        app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(1)); shot("stop-news-driving-dash"); if box.exists { carVisible() }
+        try await until(20, "gone") { !box.exists }; try await Task.sleep(for: .seconds(1)); carVisible()
+    }
+
+    /// Google's map keeps the car in the free middle, also while it drives, until a finger moves the map.
+    func testGoogleMapFollowsTheCar() async throws {
+        launch(); hit("Show Google Maps with traffic").tap(); app.buttons["Open Maps"].tap()
+        let car = app.descendants(matching: .any)["googleCar"].firstMatch, centre = app.buttons["Centre the map on me"], card = app.buttons["Search Maps"]
+        func inTheMiddle(_ what: String) { let f = car.frame, free = CGPoint(x: (330 + 62 + app.frame.maxX - 80) / 2, y: app.frame.midY); XCTAssertLessThan(abs(f.midX - free.x), 70, what); XCTAssertLessThan(abs(f.midY - free.y), 45, what) }
+        see(car, 25); try await Task.sleep(for: .seconds(9)); shot("stop-google-car"); inTheMiddle("at the start"); XCTAssertFalse(centre.exists); XCTAssertTrue(card.isHittable)
+        for n in 1...20 { XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: start.latitude, longitude: start.longitude + Double(n) * 0.00015), course: 90, speed: 14)); try await Task.sleep(for: .milliseconds(900)) }
+        try await Task.sleep(for: .seconds(2)); shot("stop-google-car-moved"); inTheMiddle("after 330 m")
+        let page = app.webViews.firstMatch; page.coordinate(withNormalizedOffset: .init(dx: 0.6, dy: 0.5)).press(forDuration: 0.1, thenDragTo: page.coordinate(withNormalizedOffset: .init(dx: 0.45, dy: 0.45)))
+        see(centre, 8); shot("stop-google-dragged"); centre.tap(); try await until(6, "following again") { !centre.exists }; try await Task.sleep(for: .seconds(10)); shot("stop-google-back"); inTheMiddle("after the button")
+        hit("Zoom in").tap(); try await Task.sleep(for: .seconds(9)); shot("stop-google-closer"); inTheMiddle("closer")
+    }
+
+    /// Google's map, the route and the car stay together under the finger, at once, and the buttons zoom without a new page.
+    func testGoogleMapMovesWithTheFinger() async throws {
+        launch(); hit("Show Google Maps with traffic").tap(); openMaps(); let car = app.descendants(matching: .any)["googleCar"].firstMatch, page = app.webViews.firstMatch; see(car, 25); see(page, 25); try await Task.sleep(for: .seconds(9))
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25); try await Task.sleep(for: .seconds(3)); app.buttons["Go"].tap()
+        see(app.descendants(matching: .any)["turn"].firstMatch); see(app.descendants(matching: .any)["googleRoute"].firstMatch, 3); shot("stop-finger-go"); try await Task.sleep(for: .seconds(2)); shot("stop-finger-start")
+        let from = app.coordinate(withNormalizedOffset: .init(dx: 0.62, dy: 0.6)), before = car.frame
+        // Slowly and with a rest at the end, so nothing glides on.
+        from.press(forDuration: 0.05, thenDragTo: from.withOffset(.init(dx: -90, dy: 40)), withVelocity: .slow, thenHoldForDuration: 0.4)
+        let after = car.frame; shot("stop-finger-dragged"); XCTAssertEqual(after.midX - before.midX, -90, accuracy: 14); XCTAssertEqual(after.midY - before.midY, 40, accuracy: 14)
+        try await Task.sleep(for: .seconds(2)); XCTAssertEqual(car.frame.midX, after.midX, accuracy: 3, "nothing moves afterwards, when Google's page has caught up"); see(app.buttons["Centre the map on me"])
+        for n in 0..<3 { app.buttons["Zoom out"].tap(); try await Task.sleep(for: .milliseconds(500)); shot("stop-finger-out-\(n)") }; try await Task.sleep(for: .seconds(2)); shot("stop-finger-far")
+        app.pinch(withScale: 3, velocity: 4); try await Task.sleep(for: .seconds(2)); shot("stop-finger-pinched")
+        for _ in 0..<4 { app.swipeLeft(velocity: .fast) }; shot("stop-finger-flicked"); try await Task.sleep(for: .seconds(4)); shot("stop-finger-flicked-later")
+        app.buttons["Centre the map on me"].tap(); try await Task.sleep(for: .seconds(4)); shot("stop-finger-back"); let f = car.frame; XCTAssertTrue(app.frame.contains(f) && f.minX > 340, "\(f)")
+    }
+
+    /// The colours must be seen, not only loaded: on the map, over the blue route, and after coming back from Google's map.
+    func testTrafficIsReallyDrawn() async throws {
+        func colours(_ what: String) {
+            let shot = XCUIScreen.main.screenshot().image.cgImage!, w = 200, h = 200
+            var px = [UInt8](repeating: 0, count: w * h * 4)
+            let c = CGContext(data: &px, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w * 4, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+            c.interpolationQuality = .none; c.draw(shot, in: CGRect(x: 0, y: 0, width: w, height: h))
+            var red = 0, green = 0
+            for i in stride(from: 0, to: px.count, by: 4) { let (r, g, b) = (Int(px[i]), Int(px[i + 1]), Int(px[i + 2])); if r > 190, g < 110, b < 100 { red += 1 }; if g > 170, r < 90, b < 160 { green += 1 } }
+            XCTAssertGreaterThan(red, 60, "red roads: \(what)"); XCTAssertGreaterThan(green, 60, "green roads: \(what)")
+        }
+        launch(); allApps(); hit("Settings").tap(); let row = app.buttons["Traffic colours on Apple's map"]; for _ in 0..<5 where !(row.exists && row.isHittable) { app.swipeUp() }; row.tap()
+        let key = app.textFields["TomTom key"]; see(key); key.tap(); key.typeText("good-key-0123456789\n"); app.buttons["Save TomTom key"].tap(); see(app.buttons["Done"]); app.buttons["Done"].tap()
+        hit("Maps").tap(); try await until(15, "loaded") { self.app.buttons["Show Apple Maps"].value as? String == "Colours on the map" }; try await Task.sleep(for: .seconds(4)); shot("stop-drawn-maps"); colours("in Maps")
+        hit("Show Google Maps with traffic").tap(); try await Task.sleep(for: .seconds(4)); hit("Show Apple Maps").tap(); try await Task.sleep(for: .seconds(6)); shot("stop-drawn-again"); colours("back from Google")
+        app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(4)); shot("stop-drawn-dash"); colours("on the dashboard"); app.buttons["Open Maps"].tap()
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 40); app.buttons["Go"].tap(); see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(8)); shot("stop-drawn-driving"); colours("while driving"); carVisible()
+    }
+
+    /// The blue line itself turns yellow, red and dark red where its road is slow. With "bands" in the key the roads of the fake server flow
+    /// differently every 290 m, in both directions, so a route always meets several colours.
+    func testRouteLineTakesTheColourOfTheTraffic() async throws {
+        func onScreen() -> (blue: Int, slow: Int) {
+            let shot = XCUIScreen.main.screenshot().image.cgImage!, w = shot.width / 3, h = shot.height / 3
+            var px = [UInt8](repeating: 0, count: w * h * 4)
+            let c = CGContext(data: &px, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w * 4, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+            c.interpolationQuality = .none; c.draw(shot, in: CGRect(x: 0, y: 0, width: w, height: h))
+            // Only slow colours next to the dark blue edge of the route, not the thin lines of other roads.
+            func at(_ x: Int, _ y: Int) -> (Int, Int, Int) { let i = (y * w + x) * 4; return (Int(px[i]), Int(px[i + 1]), Int(px[i + 2])) }
+            func edge(_ p: (Int, Int, Int)) -> Bool { p.0 < 50 && p.1 < 110 && p.2 > 110 && p.2 < 200 }
+            var blue = 0, slow = 0
+            for y in 10..<h - 10 { for x in 10..<w - 10 {
+                let p = at(x, y), isBlue = p.0 < 80 && p.1 > 110 && p.1 < 165 && p.2 > 230, isSlow = (p.0 > 220 && p.1 > 170 && p.2 < 90) || (p.0 > 210 && p.1 < 100 && p.2 < 90) || (p.0 > 130 && p.0 < 180 && p.1 < 45 && p.2 < 45)
+                guard isBlue || isSlow, [(6, 0), (-6, 0), (0, 6), (0, -6), (4, 4), (-4, -4), (4, -4), (-4, 4)].contains(where: { edge(at(x + $0.0, y + $0.1)) }) else { continue }
+                if isBlue { blue += 1 } else { slow += 1 }
+            } }
+            return (blue, slow)
+        }
+        launch()
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 40); try await Task.sleep(for: .seconds(3)); shot("stop-route-blue")
+        let before = onScreen(); XCTAssertGreaterThan(before.blue, 60, "\(before)"); XCTAssertLessThan(before.slow, before.blue / 20 + 12, "no key, no colours: \(before)"); app.buttons["Close"].firstMatch.tap()
+        allApps(); hit("Settings").tap(); let row = app.buttons["Traffic colours on Apple's map"]; for _ in 0..<5 where !(row.exists && row.isHittable) { app.swipeUp() }; row.tap()
+        let key = app.textFields["TomTom key"]; see(key); key.tap(); key.typeText("good-bands-0123456789\n"); app.buttons["Save TomTom key"].tap(); see(app.buttons["Done"]); app.buttons["Done"].tap(); hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1))
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 40)
+        try await Task.sleep(for: .seconds(8)); shot("stop-route-colours-preview"); let choosing = onScreen(); XCTAssertGreaterThan(choosing.slow, before.slow + 100, "\(choosing)")
+        app.buttons["Go"].tap(); see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(6)); shot("stop-route-colours-dash"); carVisible()
+        openMaps(); try await Task.sleep(for: .seconds(3)); for _ in 0..<3 { app.buttons["Zoom out"].tap(); try await Task.sleep(for: .milliseconds(700)) }; try await Task.sleep(for: .seconds(6)); shot("stop-route-colours-maps"); let driving = onScreen(); XCTAssertGreaterThan(driving.slow, before.slow + 100, "\(driving)")
+        // The same on Google's map: the line itself has the colour, no thin traffic line in its middle.
+        hit("Show Google Maps with traffic").tap(); see(app.descendants(matching: .any)["googleRoute"].firstMatch, 25); try await Task.sleep(for: .seconds(14)); shot("stop-route-colours-google"); let google = onScreen(); XCTAssertGreaterThan(google.slow, before.slow + 100, "\(google)")
+        app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(3)); shot("stop-route-colours-google-dash"); let small = onScreen(); XCTAssertGreaterThan(small.slow, before.slow + 60, "\(small)")
+    }
+
+    /// Upright on the dashboard, where Google's cards used to lie over the car.
+    func testGoogleMapUprightShowsOnlyTheMap() async throws {
+        launch(landscape: false); hit("Show Google Maps with traffic").tap()
+        let car = app.descendants(matching: .any)["googleCar"].firstMatch
+        func clean(_ what: String) { XCTAssertTrue(car.exists, what); for word in ["Heavy", "traffic in this area", "Sign in", "Restaurants", "Switch now", "Ask Maps", "Search Google Maps"] { XCTAssertFalse(app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", word)).firstMatch.exists, "\(word): \(what)") } }
+        /// Looks at the free part of the map again and again: it must never be black, not even for a moment.
+        func neverBlack(_ seconds: Double, _ what: String) async throws {
+            let end = Date.now.addingTimeInterval(seconds)
+            while Date.now < end {
+                let image = XCUIScreen.main.screenshot().image.cgImage!, part = image.cropping(to: CGRect(x: image.width / 4, y: image.height * 38 / 100, width: image.width / 3, height: image.height / 5))!
+                var px = [UInt8](repeating: 0, count: 400); let c = CGContext(data: &px, width: 10, height: 10, bitsPerComponent: 8, bytesPerRow: 40, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+                c.draw(part, in: CGRect(x: 0, y: 0, width: 10, height: 10))
+                let dark = stride(from: 0, to: 400, by: 4).filter { Int(px[$0]) + Int(px[$0 + 1]) + Int(px[$0 + 2]) < 150 }.count
+                if dark > 50 { shot("stop-upright-black"); return XCTFail("black map: \(what)") }
+                try await Task.sleep(for: .milliseconds(250))
+            }
+        }
+        see(car, 25); try await Task.sleep(for: .seconds(10)); shot("stop-upright-dash"); clean("dashboard")
+        app.buttons["Open Maps"].tap(); try await neverBlack(6, "opening Maps"); shot("stop-upright-maps"); clean("Maps")
+        hit("Zoom in").tap(); try await neverBlack(12, "zooming in"); shot("stop-upright-closer"); clean("closer")
+        app.buttons["Dashboard"].tap(); XCUIDevice.shared.orientation = .landscapeRight; try await Task.sleep(for: .seconds(6)); shot("stop-upright-turned"); clean("turned")
+        launch(reset: false, extra: []); see(car, 25); try await Task.sleep(for: .seconds(9)); shot("stop-upright-again"); clean("opened again")
+    }
+
+    func testMapsMusicAndPhoneCanLeaveTheSidebar() async throws {
+        launch(extra: ["-allapps"]); allApps(); hit("Edit sidebar").tap(); see(app.buttons["Done"])
+        for name in ["Maps", "Music", "Phone"] { hit(name).tap() }
+        shot("car-sidebar-choose"); app.buttons["Done"].tap(); see(app.buttons["Phone"]); try await Task.sleep(for: .seconds(1)); shot("car-sidebar-empty")
+        hit("Phone").tap(); see(app.buttons["Keypad"]); app.buttons["Dashboard"].tap(); see(app.buttons["Open Maps"])
+        launch(reset: false, extra: ["-allapps"]); see(app.buttons["Open Maps"]); XCTAssertFalse(app.buttons["Music"].isHittable, "still gone after a restart")
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("car-sidebar-empty-upright"); hit("All apps").tap(); try await Task.sleep(for: .seconds(1)); app.swipeLeft(); hit("Edit sidebar").tap(); see(app.buttons["Done"]); hit("Maps").tap(); app.buttons["Done"].tap(); app.buttons["Dashboard"].tap(); hit("Maps").tap(); mapFillsScreen()
+    }
+
+    func testRoadCamerasHideWhileMoving() async throws {
+        launch(); allApps(); hit("Road cameras").tap(); see(app.webViews.staticTexts["SITS CCTV"].firstMatch, 45); try await Task.sleep(for: .seconds(4)); shot("stop-cameras")
+        for n in 0..<6 { XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: start.latitude + Double(n) * 0.0002, longitude: start.longitude), course: 0, speed: 12)); try await Task.sleep(for: .milliseconds(700)) }
+        see(text("hidden while you drive"), 5); XCTAssertFalse(app.webViews.firstMatch.exists); shot("stop-cameras-moving")
+        for _ in 0..<4 { XCUIDevice.shared.location = XCUILocation(location: fix(start, course: 0, speed: 0)); try await Task.sleep(for: .milliseconds(700)) }
+        see(app.webViews.staticTexts["SITS CCTV"].firstMatch, 45); app.buttons["Toll roads"].tap(); try await Task.sleep(for: .seconds(8)); shot("stop-cameras-tolls"); hit("Close").tap()
+    }
+
+    func testHereColoursWithAKey() async throws {
+        launch(); allApps(); hit("Settings").tap(); see(app.buttons["Done"])
+        let row = app.buttons["Traffic colours on Apple's map"], save = app.buttons["Save HERE key"], key = app.textFields["HERE key"]
+        func reveal(_ e: XCUIElement) { for _ in 0..<5 where !(e.exists && e.isHittable) { app.swipeUp() }; see(e) }
+        reveal(row); row.tap(); reveal(key); key.tap(); key.typeText("wrong-key-0123456789\n"); reveal(save); save.tap(); see(app.buttons["Done"]); app.buttons["Done"].tap()
+        hit("Maps").tap(); try await Task.sleep(for: .seconds(4))
+        allApps(); hit("Settings").tap(); reveal(row); row.tap(); reveal(text("HERE did not accept")); reveal(key)
+        key.tap(); key.typeText("good-key-0123456789\n"); reveal(save); save.tap(); see(app.buttons["Done"]); app.buttons["Done"].tap()
+        hit("Maps").tap(); try await until(12, "HERE's colours") { self.app.buttons["Show Apple Maps"].value as? String == "Colours on the map" }; shot("stop-here-on")
+        XCTAssertTrue(text("HERE").exists, "HERE's name on the map")
+        allApps(); hit("Settings").tap(); reveal(row); row.tap(); see(text("5 of 6 roads have live data")); shot("stop-here-page")
+    }
+
+    /// A key Google refuses must never leave an empty map.
+    func testRefusedGoogleKeyFallsBackToTheWebsite() async throws {
+        launch(); allApps(); hit("Settings").tap(); see(app.buttons["Done"])
+        let row = app.buttons["Google navigation"], key = app.textFields["Google key"], save = app.buttons["Save"]
+        func reveal(_ e: XCUIElement) { for _ in 0..<5 where !(e.exists && e.isHittable) { app.swipeUp() }; see(e) }
+        reveal(row); row.tap(); shot("stop-google-page"); reveal(key); key.tap(); key.typeText("hello\n"); XCTAssertFalse(save.isEnabled)
+        key.tap(); key.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: 5) + "AIza" + String(repeating: "x", count: 35) + "\n"); reveal(save); save.tap()
+        see(app.buttons["Done"]); app.buttons["Done"].tap(); hit("Maps").tap(); try await Task.sleep(for: .seconds(5)); shot("stop-google-refused")
+        try await until(30, "the website takes over") { self.app.webViews.firstMatch.exists }
+        try await Task.sleep(for: .seconds(6)); shot("stop-google-fallback")
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25); app.buttons["Go"].tap()
+        see(app.descendants(matching: .any)["turn"].firstMatch); shot("stop-google-fallback-driving")
     }
 
     func testBatteryUnderTheClockInLandscapeOnly() async throws {
@@ -271,7 +533,7 @@ final class PlaceTests: Flow {
         let google = app.buttons["Search Google Maps"].firstMatch
         try await until(15, "the Google row") { google.exists }; app.swipeUp(); google.tap()
         let use = app.buttons["Use this place"]; see(use)
-        try await until(40, "Google opened the place") { use.isEnabled }; try await Task.sleep(for: .seconds(2)); shot("place-google"); use.tap()
+        do { let end = Date.now.addingTimeInterval(40); while !use.isEnabled, Date.now < end { try await Task.sleep(for: .milliseconds(400)) } }; if !use.isEnabled { shot("place-google-stuck") }; XCTAssertTrue(use.isEnabled, "Google opened the place"); try await Task.sleep(for: .seconds(2)); shot("place-google"); use.tap()
         see(app.buttons["Go"], 25); XCTAssertTrue(app.staticTexts["Bakso Jalil"].exists); try await Task.sleep(for: .seconds(2)); shot("place-google-route")
     }
 
@@ -290,7 +552,7 @@ final class PlaceTests: Flow {
         app.buttons["Go"].tap()
         see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(2)); carVisible(); shot("place-portrait-driving")
         XCUIDevice.shared.orientation = .landscapeLeft
-        try await Task.sleep(for: .seconds(3)); carVisible(); mapFillsScreen(); shot("place-rotated-driving")
+        openMaps(); try await Task.sleep(for: .seconds(3)); carVisible(); mapFillsScreen(); shot("place-rotated-driving")
         XCTAssertTrue(app.descendants(matching: .any)["turn"].firstMatch.exists)
     }
 
@@ -355,9 +617,9 @@ final class CarTests: Flow {
         for dx in [260.0, -260.0] { swipe(dx); see(app.buttons["Apple Music"]); app.buttons["Dashboard"].tap(); see(app.buttons["Open Maps"]) }
         swipe(-260); see(app.buttons["Save parking"]); try await Task.sleep(for: .seconds(1)); shot("car-apps-1")
         swipe(-260); see(app.buttons["Podcasts"]); try await Task.sleep(for: .seconds(1)); shot("car-apps-2")
-        swipe(260); see(app.buttons["Edit sidebar"]); app.buttons["Edit sidebar"].tap()
+        swipe(260); see(app.buttons["Edit sidebar"]); hit("Edit sidebar").tap()
         see(app.buttons["Done"])
-        for name in ["Spotify", "Save parking", "Waze"] { hit(name).tap() }
+        for name in ["Spotify", "Save parking", "Road news"] { let row = app.collectionViews.buttons[name]; for _ in 0..<8 where !(row.exists && row.isHittable) { let list = app.collectionViews.firstMatch.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.7)); list.press(forDuration: 0.05, thenDragTo: list.withOffset(.init(dx: 0, dy: -120)), withVelocity: .slow, thenHoldForDuration: 0.2) }; row.tap() }
         shot("car-sidebar-edit"); app.buttons["Done"].tap()
         swipe(260); see(app.buttons["Open Maps"]); try await Task.sleep(for: .seconds(1)); shot("car-sidebar")
         hit("Phone").swipeUp(); hit("Save parking").tap(); shot("car-sidebar-scrolled")
@@ -404,6 +666,12 @@ final class CarTests: Flow {
         app.buttons["Close search"].tap()
         allApps(); app.buttons["Save parking"].tap()
         see(app.buttons["Find my car"]); shot("car-parked")
+        // Next to it, then from some streets away: on foot, on Shotgun's own map.
+        hit("Find my car").tap(); see(text("Your car is here"), 15); app.buttons["Done"].tap()
+        XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: -7.2790, longitude: 112.6375))); try await Task.sleep(for: .seconds(2))
+        allApps(); hit("Find my car").tap(); see(app.buttons["Go"], 25); XCTAssertEqual(app.state, .runningForeground); XCTAssertTrue(app.staticTexts["My car"].exists); XCTAssertTrue(app.buttons["Open Maps"].isHittable, "on the dashboard"); try await Task.sleep(for: .seconds(2)); shot("car-find")
+        app.buttons["Go"].tap(); see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(2)); shot("car-find-walking"); carVisible()
+        XCUIDevice.shared.location = XCUILocation(location: fix(start, speed: 0)); see(text("Your car is here"), 20)
     }
 
     func testAddAndRemoveACaller() async throws {
@@ -424,7 +692,7 @@ final class CarTests: Flow {
         launch()
         search("Universitas Ciputra")
         see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
-        see(app.buttons["Google Maps"], 25); app.buttons["Google Maps"].tap()
+        see(app.buttons["Save this place"], 25); app.buttons["Save this place"].tap(); see(app.buttons["Open the Google Maps app"]); app.buttons["Open the Google Maps app"].tap()
         // No Google Maps app in the simulator, so Google's website opens instead.
         XCTAssertTrue(XCUIApplication(bundleIdentifier: "com.apple.mobilesafari").wait(for: .runningForeground, timeout: 15))
         try await Task.sleep(for: .seconds(6)); shot("car-google-maps")
@@ -444,6 +712,47 @@ final class CarTests: Flow {
         see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
         see(text("Location is off"), 15); shot("car-no-location-route")
         app.resetAuthorizationStatus(for: .location)
+    }
+}
+
+/// Nothing may burn into the screen. In "-quickrest" a second counts as a minute.
+final class RestTests: Flow {
+    func testTheScreenRestsAndWakes() async throws {
+        launch(extra: ["-quickrest", "-fakecell", "3+"]); let network = app.descendants(matching: .any)["network"].firstMatch
+        see(network); XCTAssertEqual(network.label, "5G, connection medium, second SIM ready")
+        var places = Set<String>(); for _ in 0..<8 { let f = app.buttons["Search Maps"].frame; places.insert("\(f.minX) \(f.minY)"); try await Task.sleep(for: .milliseconds(700)) }
+        XCTAssertGreaterThan(places.count, 2, "the cards move a little: \(places)")
+        /// How bright the brightest spot of the strip's last button is, 0 to 255. It is nearly white.
+        func glow() -> Int {
+            let image = XCUIScreen.main.screenshot().image, all = app.frame
+            let upright = UIGraphicsImageRenderer(size: all.size).image { _ in image.draw(in: CGRect(origin: .zero, size: all.size)) }.cgImage!, k = CGFloat(upright.width) / all.width
+            let f = app.buttons["Dashboard"].frame, part = upright.cropping(to: CGRect(x: f.minX * k, y: f.minY * k, width: f.width * k, height: f.height * k))!
+            var px = [UInt8](repeating: 0, count: 40 * 40 * 4); let c = CGContext(data: &px, width: 40, height: 40, bitsPerComponent: 8, bytesPerRow: 160, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+            c.draw(part, in: CGRect(x: 0, y: 0, width: 40, height: 40))
+            return stride(from: 0, to: px.count, by: 4).map { min(Int(px[$0]), Int(px[$0 + 1]), Int(px[$0 + 2])) }.max()!
+        }
+        app.buttons["Phone"].tap(); see(app.buttons["Keypad"]); try await Task.sleep(for: .milliseconds(500)); let bright = glow(); XCTAssertGreaterThan(bright, 150)
+        try await until(12, "the strip gets darker") { glow() < bright * 3 / 4 }; try await Task.sleep(for: .seconds(10)); let dark = glow(); shot("car-rest-all"); XCTAssertLessThan(dark, bright / 2, "then everything")
+        // One touch wakes it, and it is a normal touch: the button does its work.
+        app.buttons["Keypad"].tap(); see(app.buttons["Call"]); app.buttons["Close"].tap(); try await Task.sleep(for: .milliseconds(700)); shot("car-rest-awake"); XCTAssertGreaterThan(glow(), bright - 25)
+        launch(extra: ["-fakecell", "2"]); see(network); XCTAssertEqual(network.label, "5G, connection medium"); shot("car-bars-one-sim")
+    }
+}
+
+/// The big pages shrink into their cards. Tapping fast through it must leave nothing behind.
+final class LeavingTests: Flow {
+    func testBackToTheDashboard() async throws {
+        launch(); try await Task.sleep(for: .seconds(3))
+        for page in ["Maps", "Music", "Phone"] {
+            app.buttons[page].tap(); try await Task.sleep(for: .seconds(1.5)); app.buttons["Dashboard"].tap()
+            try await until(3, "the dashboard can be used after \(page)") { hit("Search Maps").isHittable && app.buttons["Open Maps"].isHittable }
+            try await Task.sleep(for: .seconds(1.5))
+        }
+        shot("drive-left-all")
+        for _ in 0..<4 { for page in ["Maps", "Dashboard", "Music", "Dashboard"] { app.buttons[page].tap() } }
+        app.buttons["Maps"].tap(); mapFillsScreen(); app.buttons["Dashboard"].tap(); XCUIDevice.shared.orientation = .portrait
+        try await Task.sleep(for: .seconds(2)); shot("drive-left-portrait"); app.buttons["Maps"].tap(); try await Task.sleep(for: .seconds(1)); app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(1.5)); shot("drive-left-portrait-again")
+        XCTAssertTrue(hit("Search Maps").isHittable)
     }
 }
 

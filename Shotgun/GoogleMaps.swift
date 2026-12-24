@@ -24,38 +24,119 @@ nonisolated enum GooglePlace {
         let spot = here.map { String(format: "/@%.4f,%.4f,14z", $0.latitude, $0.longitude) } ?? ""
         return URL(string: "https://www.google.com/maps/search/\(text)\(spot)")!
     }
-    static func traffic(at here: CLLocationCoordinate2D?) -> URL {
-        URL(string: "https://www.google.com/maps/" + (here.map { String(format: "@%.4f,%.4f,14z/", $0.latitude, $0.longitude) } ?? "") + "data=!5m1!1e1")!
+    /// Google's embedded map with the way there, the traffic on it and the time it takes now.
+    static func route(from here: CLLocationCoordinate2D, to places: [Place], walking: Bool = false) -> URL {
+        func spot(_ c: CLLocationCoordinate2D) -> String { String(format: "%.6f,%.6f", c.latitude, c.longitude) }
+        let there = places.map { spot($0.coordinate) }.joined(separator: "+to:")
+        return URL(string: "https://maps.google.com/maps?saddr=\(spot(here))&daddr=\(there)&dirflg=\(walking ? "w" : "d")&layer=t&output=embed")!
+    }
+    static func traffic(at here: CLLocationCoordinate2D?, zoom: Int = 15) -> URL {
+        URL(string: "https://www.google.com/maps/" + (here.map { String(format: "@%.6f,%.6f,%dz/", $0.latitude, $0.longitude, zoom) } ?? "") + "data=!5m1!1e1")!
+    }
+    /// The spot in the middle of Google's page, which its address always names: /@-7.2829,112.6505,15z
+    struct Middle: Equatable {
+        var spot: CLLocationCoordinate2D, zoom: Double
+        static func == (a: Self, b: Self) -> Bool { a.spot.latitude == b.spot.latitude && a.spot.longitude == b.spot.longitude && a.zoom == b.zoom }
+        /// How far right and down a place lies from the middle, in points of the page.
+        func points(to place: CLLocationCoordinate2D) -> CGSize {
+            func world(_ c: CLLocationCoordinate2D) -> CGPoint {
+                let size = 256 * pow(2, zoom), s = min(0.9999, max(-0.9999, sin(c.latitude * .pi / 180)))
+                return .init(x: (c.longitude + 180) / 360 * size, y: (0.5 - log((1 + s) / (1 - s)) / (4 * .pi)) * size)
+            }
+            let a = world(spot), b = world(place)
+            return .init(width: b.x - a.x, height: b.y - a.y)
+        }
+    }
+    static func middle(_ url: URL?) -> Middle? {
+        guard let url, isGoogle(url), let m = url.absoluteString.firstMatch(of: /\/@(-?\d{1,2}(?:\.\d+)?),(-?\d{1,3}(?:\.\d+)?),(\d{1,2}(?:\.\d+)?)z/),
+              let latitude = Double(m.1), let longitude = Double(m.2), let zoom = Double(m.3), abs(latitude) <= 85, abs(longitude) <= 180, zoom <= 22 else { return nil }
+        return .init(spot: .init(latitude: latitude, longitude: longitude), zoom: zoom)
     }
 }
 
 struct WebPage: UIViewRepresentable {
     let start: URL
+    /// Google only shows this kind inside a frame of another page.
+    var embedded = false
+    /// Other sites this page may show, besides Google's.
+    var hosts: [String] = []
+    /// Only the map itself. Google's search box, tips and offers would lie over the car, the caption names Google.
+    var mapOnly = false
+    private static let home = URL(string: "https://e-fredrik.github.io/shotgun/")!
     var moved: (URL?) -> Void = { _ in }
+    var loaded: () -> Void = {}
+    var failed: () -> Void = {}
 
-    func makeCoordinator() -> Guide { Guide() }
-    func makeUIView(context: Context) -> WKWebView {
+    func makeCoordinator() -> Guide { Guide(hosts: hosts) }
+    func makeUIView(context: Context) -> WKWebView { Self.make(start, embedded: embedded, mapOnly: mapOnly, guide: context.coordinator, moved: moved, loaded: loaded, failed: failed) }
+    static func make(_ start: URL, embedded: Bool = false, mapOnly: Bool = false, guide: Guide, moved: @escaping (URL?) -> Void = { _ in }, loaded: @escaping () -> Void, failed: @escaping () -> Void = {}) -> WKWebView {
         let setup = WKWebViewConfiguration()
         // Only the big version puts the exact spot into its address, and it does not keep asking to open the Google app.
         setup.defaultWebpagePreferences.preferredContentMode = .desktop
+        if mapOnly {
+            setup.userContentController.addUserScript(WKUserScript(source: """
+            if (location.hostname === "www.google.com" && location.pathname.startsWith("/maps")) {
+              const s = document.createElement("style");
+              s.textContent = "body * { visibility: hidden !important } canvas { visibility: visible !important }";
+              document.documentElement.append(s);
+            }
+            """, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+            setup.userContentController.addUserScript(WKUserScript(source: GoogleBoard.script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        }
         let web = WKWebView(frame: .zero, configuration: setup)
-        web.navigationDelegate = context.coordinator
+        web.navigationDelegate = guide
         web.allowsBackForwardNavigationGestures = true
         web.scrollView.contentInsetAdjustmentBehavior = .never
-        web.isOpaque = false; web.backgroundColor = .black
-        context.coordinator.watch = web.observe(\.url) { web, _ in MainActor.assumeIsolated { moved(web.url) } }
-        web.load(URLRequest(url: start))
+        web.isOpaque = false; web.backgroundColor = .clear
+        guide.loaded = loaded; guide.failed = failed; guide.waitsForPicture = mapOnly
+        guide.watch = web.observe(\.url) { web, _ in MainActor.assumeIsolated { moved(web.url) } }
+        if embedded {
+            let address = start.absoluteString.replacingOccurrences(of: "&", with: "&amp;").replacingOccurrences(of: "\"", with: "&quot;")
+            web.loadHTMLString("<meta name=viewport content='width=device-width,initial-scale=1'><body style='margin:0;overflow:hidden'><iframe src=\"\(address)\" style='border:0;width:100vw;height:100vh' allow='geolocation'></iframe>", baseURL: home)
+        } else { web.load(URLRequest(url: start)) }
         return web
     }
     func updateUIView(_ web: WKWebView, context: Context) {}
 
     final class Guide: NSObject, WKNavigationDelegate {
+        let hosts: [String]
+        init(hosts: [String]) { self.hosts = hosts }
         var watch: NSKeyValueObservation?
+        var loaded: () -> Void = {}
+        var failed: () -> Void = {}
+        var waitsForPicture = false
+        func webView(_ web: WKWebView, didFinish navigation: WKNavigation!) {
+            guard waitsForPicture else { return loaded() }
+            // Finished is not drawn: Google's map stays black for some seconds after that.
+            Task { [weak self, weak web] in
+                for _ in 0..<60 {
+                    try? await Task.sleep(for: .milliseconds(400))
+                    guard let self, let web else { return }
+                    let setup = WKSnapshotConfiguration()
+                    setup.snapshotWidth = 60
+                    if let picture = try? await web.takeSnapshot(configuration: setup), Self.isDrawn(picture) { return loaded() }
+                }
+            }
+        }
+        /// A map is mostly light or coloured. Black or empty means that it is still coming.
+        nonisolated static func isDrawn(_ picture: UIImage) -> Bool {
+            guard let image = picture.cgImage else { return false }
+            var px = [UInt8](repeating: 0, count: 24 * 24 * 4)
+            guard let c = CGContext(data: &px, width: 24, height: 24, bitsPerComponent: 8, bytesPerRow: 96, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return false }
+            c.draw(image, in: CGRect(x: 0, y: 0, width: 24, height: 24))
+            var light = 0, colours = Set<Int>()
+            for i in stride(from: 0, to: px.count, by: 4) where px[i + 3] > 200 {
+                if Int(px[i]) + Int(px[i + 1]) + Int(px[i + 2]) > 240 { light += 1 }
+                colours.insert(Int(px[i]) / 6 << 16 | Int(px[i + 1]) / 6 << 8 | Int(px[i + 2]) / 6)
+            }
+            return light > 400 && colours.count > 3
+        }
+        func webView(_ web: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: any Error) { failed() }
         /// Stays on Google's pages. Links into the Google Maps app or to other sites do nothing.
         func webView(_ web: WKWebView, decidePolicyFor action: WKNavigationAction) async -> WKNavigationActionPolicy {
             guard let url = action.request.url else { return .cancel }
             if action.targetFrame?.isMainFrame == false { return .allow }
-            return GooglePlace.isGoogle(url) || url.absoluteString == "about:blank" ? .allow : .cancel
+            return GooglePlace.isGoogle(url) || (url.scheme == "https" && hosts.contains(url.host() ?? "")) || url == WebPage.home || url.absoluteString == "about:blank" ? .allow : .cancel
         }
     }
 }
@@ -82,27 +163,81 @@ struct GoogleFinder: View {
     }
 }
 
-/// Google's live traffic around the car, in Google's colours.
-struct GoogleTraffic: View {
-    @Environment(\.dismiss) private var dismiss
+/// Google's own live map in the place of Shotgun's, under the same cards and buttons. Needs no key.
+/// While a route is chosen it is Google's route with the traffic on it, else all roads around the car.
+struct LiveMap: View {
+    let covered: EdgeInsets
+    let small: Bool
+    let zoom: Int
+    @Binding var following: Bool
     @Environment(NavModel.self) private var nav
-    @Environment(Settings.self) private var settings
-    @State private var ownMap = false
+    @State private var shown: Source?
+    /// Loads behind the one on screen, so the map never goes empty while driving.
+    @State private var next: Source?
+    @State private var loadedAt = Date.distantPast
+    /// The last page with only the map. It waits under Google's route, so the map is there at once when the drive starts.
+    @State private var kept: Source?
+    @State private var camera = GoogleCamera()
+    @State private var loads = 0
+
+    private struct Source: Hashable {
+        var from: Place, to: [Place], zoom: Int, walking: Bool
+        /// Two loads of the same spot are two pages.
+        var number = 0
+        var url: URL { to.isEmpty ? GooglePlace.traffic(at: from.coordinate, zoom: zoom) : GooglePlace.route(from: from.coordinate, to: to, walking: walking) }
+    }
+    private var wanted: Source? {
+        guard let here = nav.snapped ?? nav.location?.coordinate else { return nil }
+        // Google's page with a route always shows the whole trip. On the road the car in the middle matters more.
+        let to = nav.isDriving ? [] : nav.stops + [nav.phase.place].compactMap(\.self)
+        // On the road the middle lies a little ahead, so the car can drive on this page for longer.
+        let spot = nav.isDriving && (nav.location?.speed ?? 0) > 3 ? RouteTracker.step(here, 350, nav.course) : here
+        return Source(from: Place(name: "", detail: "", latitude: spot.latitude, longitude: spot.longitude), to: to, zoom: min(18, max(5, Int(camera.zoom.rounded()))), walking: nav.walking)
+    }
+
     var body: some View {
-        VStack(spacing: 8) {
-            HStack(spacing: 10) {
-                RoundButton("Close traffic", "xmark") { dismiss() }
-                HStack(spacing: 12) { ForEach(Array(Traffic.Flow.allCases.enumerated()), id: \.offset) { _, flow in
-                    HStack(spacing: 5) { Capsule().fill(flow.color).frame(width: 18, height: 6); Text(flow.name) }
-                } }
-                .font(.system(size: 14, weight: .medium)).lineLimit(1).minimumScaleFactor(0.6).frame(maxWidth: .infinity)
-                Button { ownMap = true } label: { RoundButton.face("key.fill") }.buttonStyle(Press()).accessibilityLabel("Traffic on Shotgun's map")
+        ZStack {
+            Color(red: 0.95, green: 0.95, blue: 0.94)
+            if shown == nil { ProgressView().tint(.black) }
+            ForEach([next, shown, kept].compactMap(\.self).reduce(into: [Source]()) { if !$0.contains($1) { $0.append($1) } }, id: \.self) { source in
+                // The first page is slow. The road and the car are there at once, the map comes under them.
+                let on = source == shown || (shown == nil && source.to.isEmpty)
+                Group {
+                    if source.to.isEmpty {
+                        GoogleBoardView(start: .init(spot: source.from.coordinate, zoom: Double(source.zoom)), url: source.url, camera: camera, covered: covered, small: small, drawn: source == shown || source == kept, active: on, zoom: zoom, following: $following, loaded: { ready(source) }, lost: { look(lost: true) })
+                    } else { WebPage(start: source.url, embedded: true, loaded: { ready(source) }) }
+                }
+                .opacity(on ? 1 : 0.01).allowsHitTesting(on).accessibilityHidden(!on)
             }
-            .padding(.horizontal, 12).padding(.top, 8)
-            WebPage(start: GooglePlace.traffic(at: nav.location?.coordinate)).ignoresSafeArea(edges: .bottom)
         }
-        .background(.black)
-        .fullScreenCover(isPresented: $ownMap) { TrafficPage() }
-        .onChange(of: settings.trafficKey) { if !settings.trafficKey.isEmpty { dismiss() } }
+        .environment(\.colorScheme, .light).clipped()
+        .overlay(alignment: .bottom) {
+            // The page is larger than the screen, its own line with these words lies outside.
+            if shown?.to.isEmpty == true { Text("Google Maps, map data ©\(String(Calendar.current.component(.year, from: .now))) Google").font(.system(size: 10)).foregroundStyle(.black.opacity(0.6)).padding(.bottom, covered.bottom + 4).padding(.leading, covered.leading).padding(.trailing, small ? 0 : covered.trailing + 62).lineLimit(1).minimumScaleFactor(0.7).allowsHitTesting(false) }
+        }
+        .onAppear { look() }.onChange(of: nav.location) { look() }.onChange(of: nav.phase) { look() }.onChange(of: nav.stops) { look() }
+        .accessibilityElement(children: .contain).accessibilityIdentifier("liveMap")
+    }
+
+    /// Loads again for another trip, when the page is lost, or for fresh colours after three minutes on the way.
+    private func look(lost: Bool = false) {
+        guard let wanted else { return }
+        if let last = next ?? shown, last.to == wanted.to {
+            let moved = RouteTracker.metres(last.from.coordinate, wanted.from.coordinate), age = Date.now.timeIntervalSince(loadedAt)
+            let old = moved > 100 && age > 180 && following, away = !wanted.to.isEmpty && moved > 1500 && age > 30
+            guard old || away || (lost && age > 4) else { return }
+        }
+        if wanted.to.isEmpty, shown?.to.isEmpty == false, let kept { shown = kept; next = nil; return }
+        loads += 1
+        next = wanted; next?.number = loads; loadedAt = .now
+    }
+    private func ready(_ source: Source) {
+        Task {
+            // The page of the route says loaded before it is drawn.
+            if shown != nil, !source.to.isEmpty { try? await Task.sleep(for: .seconds(1.5)) }
+            guard next == source else { return }
+            shown = source; next = nil
+            if source.to.isEmpty { kept = source }
+        }
     }
 }
