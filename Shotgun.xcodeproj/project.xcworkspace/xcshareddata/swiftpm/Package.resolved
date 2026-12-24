@@ -1,0 +1,24 @@
+{
+  "originHash" : "b3fa321e133cc5ea88084501c43f6c748ca91122b3de2f3292fbeac05cf50364",
+  "pins" : [
+    {
+      "identity" : "ios-maps-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googlemaps/ios-maps-sdk",
+      "state" : {
+        "revision" : "02f8f144ef266da44d50a68d1562ca051bac27cc",
+        "version" : "9.4.0"
+      }
+    },
+    {
+      "identity" : "ios-navigation-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googlemaps/ios-navigation-sdk",
+      "state" : {
+        "revision" : "7b1442f9bf6fc419dbb92ade15315b6a6f7c01b1",
+        "version" : "9.4.0"
+      }
+    }
+  ],
+  "version" : 3
+}

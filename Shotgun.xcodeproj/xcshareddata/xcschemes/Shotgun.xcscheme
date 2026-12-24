@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme LastUpgradeVersion="2700" version="1.7">
+   <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES"><BuildActionEntries>
+      <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="560700000000000000000011" BuildableName="Shotgun.app" BlueprintName="Shotgun" ReferencedContainer="container:Shotgun.xcodeproj"/></BuildActionEntry>
+   </BuildActionEntries></BuildAction>
+   <TestAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" shouldUseLaunchSchemeArgsEnv="YES"><Testables>
+      <TestableReference skipped="NO"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="560700000000000000000017" BuildableName="ShotgunTests.xctest" BlueprintName="ShotgunTests" ReferencedContainer="container:Shotgun.xcodeproj"/></TestableReference>
+      <TestableReference skipped="NO"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="56070000000000000000001F" BuildableName="ShotgunUITests.xctest" BlueprintName="ShotgunUITests" ReferencedContainer="container:Shotgun.xcodeproj"/></TestableReference>
+   </Testables></TestAction>
+   <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0" useCustomWorkingDirectory="NO"><BuildableProductRunnable><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="560700000000000000000011" BuildableName="Shotgun.app" BlueprintName="Shotgun" ReferencedContainer="container:Shotgun.xcodeproj"/></BuildableProductRunnable></LaunchAction>
+   <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES"/>
+</Scheme>

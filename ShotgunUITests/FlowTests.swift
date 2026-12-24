@@ -1,0 +1,322 @@
+import CoreLocation
+import MapKit
+import XCTest
+
+/// Real taps through the real app. Maps, search and routes are live; Spotify is e2e/fake_spotify.py.
+@MainActor class Flow: XCTestCase {
+    let app = XCUIApplication()
+    let start = CLLocationCoordinate2D(latitude: -7.2850, longitude: 112.6316)
+    var base: String { "http://127.0.0.1:" + (ProcessInfo.processInfo.environment["SPOTIFY_PORT"] ?? "9099") }
+
+    override func setUp() async throws {
+        continueAfterFailure = false
+        addUIInterruptionMonitor(withDescription: "location") { alert in
+            for name in ["Allow While Using App", "Allow Once"] where alert.buttons[name].exists { alert.buttons[name].tap(); return true }
+            return false
+        }
+    }
+
+    func launch(landscape: Bool = true, reset: Bool = true) {
+        XCUIDevice.shared.orientation = landscape ? .landscapeRight : .portrait
+        XCUIDevice.shared.location = XCUILocation(location: fix(start))
+        app.launchArguments = reset ? ["-reset"] : []
+        app.launchEnvironment["SPOTIFY_BASE"] = base
+        app.launch()
+        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow While Using App"]
+        if allow.waitForExistence(timeout: 3) { allow.tap() }
+    }
+
+    func fix(_ c: CLLocationCoordinate2D, course: Double = -1, speed: Double = -1) -> CLLocation {
+        CLLocation(coordinate: c, altitude: 10, horizontalAccuracy: 5, verticalAccuracy: 5, course: course, speed: speed, timestamp: .now)
+    }
+
+    func shot(_ name: String) {
+        let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        a.name = name; a.lifetime = .keepAlways; add(a)
+    }
+
+    func see(_ e: XCUIElement, _ seconds: Double = 12, file: StaticString = #filePath, line: UInt = #line) {
+        XCTAssertTrue(e.waitForExistence(timeout: seconds), "Not on screen: \(e)", file: file, line: line)
+    }
+
+    func until(_ seconds: Double = 12, _ what: String, file: StaticString = #filePath, line: UInt = #line, _ ok: () async throws -> Bool) async throws {
+        let end = Date.now.addingTimeInterval(seconds)
+        while Date.now < end { if try await ok() { return }; try await Task.sleep(for: .milliseconds(200)) }
+        XCTFail("Never happened: \(what)", file: file, line: line)
+    }
+
+    func text(_ part: String) -> XCUIElement { app.staticTexts.matching(NSPredicate(format: "label CONTAINS[c] %@", part)).firstMatch }
+
+    func search(_ words: String) {
+        app.buttons["Where to?"].tap()
+        let field = app.textFields.firstMatch
+        see(field); field.tap(); field.typeText(words)
+    }
+
+    @discardableResult func fake(_ path: String) async throws -> Data { try await URLSession.shared.data(from: URL(string: base + "/test/" + path)!).0 }
+
+    func logIn() async throws {
+        app.buttons["Music"].tap()
+        let field = app.textFields["Client ID"]
+        see(field); field.tap(); field.typeText("test-client\n")
+        app.buttons["Log in"].tap()
+        let go = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Continue"]
+        see(go); go.tap()
+        see(app.buttons["Pause"].firstMatch, 20)
+    }
+
+    func dial(_ c: CLLocationCoordinate2D, _ d: CLLocationCoordinate2D) -> Double {
+        let r = Double.pi / 180, dl = (d.longitude - c.longitude) * r
+        return (atan2(sin(dl) * cos(d.latitude * r), cos(c.latitude * r) * sin(d.latitude * r) - sin(c.latitude * r) * cos(d.latitude * r) * cos(dl)) / r + 360).truncatingRemainder(dividingBy: 360)
+    }
+}
+
+final class DriveTests: Flow {
+    func testDriveToAPlaceWithEveryTurnOnScreen() async throws {
+        launch()
+        shot("drive-idle")
+        search("Universitas Ciputra")
+        let place = app.buttons["place"].firstMatch
+        see(place); shot("drive-search"); place.tap()
+        see(app.buttons["Go"], 25); shot("drive-preview")
+        app.buttons["Go"].tap()
+        let turn = app.descendants(matching: .any)["turn"].firstMatch
+        see(turn); shot("drive-first-turn")
+        XCTAssertTrue(app.buttons["End trip"].exists)
+        app.buttons["Music"].tap()
+        see(app.descendants(matching: .any)["turnStrip"].firstMatch); shot("drive-strip-on-music")
+        app.descendants(matching: .any)["turnStrip"].firstMatch.tap()
+        see(turn)
+        app.buttons["End trip"].tap()
+        see(app.buttons["Where to?"])
+        XCTAssertFalse(turn.exists)
+    }
+
+    /// Drives the route the app is showing, takes a wrong road, gets a new route and arrives.
+    func testFollowRouteRerouteAndArrive() async throws {
+        launch()
+        let goal = CLLocationCoordinate2D(latitude: -7.2752, longitude: 112.6420)
+        search("\(goal.latitude), \(goal.longitude)")
+        let place = app.buttons["place"].firstMatch
+        see(place); place.tap()
+        see(app.buttons["Go"], 25)
+        app.buttons["Go"].tap()
+        let turn = app.descendants(matching: .any)["turn"].firstMatch
+        see(turn)
+        let road = try await route(start, goal)
+        var seen = Set<String>()
+        let half = road.count / 2
+        for i in 0..<half {
+            XCUIDevice.shared.location = XCUILocation(location: fix(road[i], course: dial(road[i], road[i + 1]), speed: 12))
+            try await Task.sleep(for: .milliseconds(350))
+            if i % 4 == 0 { seen.insert(turn.label) }
+        }
+        shot("drive-moving")
+        XCTAssertGreaterThan(seen.count, 2, "The turn card should change while driving: \(seen)")
+        // Wrong road: 300 m to the side.
+        let off = CLLocationCoordinate2D(latitude: road[half].latitude - 0.0027, longitude: road[half].longitude - 0.0027)
+        let before = turn.label
+        for k in 0..<6 {
+            XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: off.latitude + Double(k) * 0.00002, longitude: off.longitude), course: 0, speed: 8))
+            try await Task.sleep(for: .milliseconds(700))
+        }
+        try await until(20, "a new route after leaving the road") { turn.exists && turn.label != before && !turn.label.contains("New route") }
+        shot("drive-rerouted")
+        let again = try await route(off, goal)
+        for i in again.indices.dropLast() {
+            if !turn.exists { break }
+            XCUIDevice.shared.location = XCUILocation(location: fix(again[i], course: dial(again[i], again[i + 1]), speed: 14))
+            try await Task.sleep(for: .milliseconds(250))
+        }
+        XCUIDevice.shared.location = XCUILocation(location: fix(again.last!, speed: 0))
+        see(text("You have arrived"), 15); shot("drive-arrived")
+        app.buttons["Done"].tap()
+        see(app.buttons["Where to?"])
+    }
+
+    /// Points every 25 m or so along Apple's route.
+    private func route(_ a: CLLocationCoordinate2D, _ b: CLLocationCoordinate2D) async throws -> [CLLocationCoordinate2D] {
+        let r = MKDirections.Request()
+        r.source = MKMapItem(placemark: MKPlacemark(coordinate: a)); r.destination = MKMapItem(placemark: MKPlacemark(coordinate: b)); r.transportType = .automobile
+        let line = try await MKDirections(request: r).calculate().routes[0].polyline
+        var p = [CLLocationCoordinate2D](repeating: .init(), count: line.pointCount)
+        line.getCoordinates(&p, range: NSRange(location: 0, length: p.count))
+        var out = [p[0]]
+        for q in p.dropFirst() {
+            let from = out.last!, d = CLLocation(latitude: from.latitude, longitude: from.longitude).distance(from: CLLocation(latitude: q.latitude, longitude: q.longitude))
+            let n = max(1, Int(d / 25))
+            for k in 1...n { let t = Double(k) / Double(n); out.append(.init(latitude: from.latitude + t * (q.latitude - from.latitude), longitude: from.longitude + t * (q.longitude - from.longitude))) }
+        }
+        return out
+    }
+}
+
+final class PlaceTests: Flow {
+    func testHomeIsSavedOnceAndUsedAfterRestart() async throws {
+        launch(landscape: false)
+        shot("place-portrait-idle")
+        app.buttons["Set Home"].tap()
+        let field = app.textFields.firstMatch
+        see(field); field.tap(); field.typeText("Pakuwon Mall")
+        let place = app.buttons["place"].firstMatch
+        see(place); place.tap()
+        see(app.buttons["Go to Home"])
+        launch(landscape: false, reset: false)
+        app.buttons["Go to Home"].tap()
+        see(app.buttons["Go"], 25); shot("place-portrait-preview")
+        app.buttons["Go"].tap()
+        see(app.descendants(matching: .any)["turn"].firstMatch); shot("place-portrait-driving")
+        XCUIDevice.shared.orientation = .landscapeLeft
+        try await Task.sleep(for: .seconds(2)); shot("place-rotated-driving")
+        XCTAssertTrue(app.descendants(matching: .any)["turn"].firstMatch.exists)
+    }
+
+    func testOddSearches() async throws {
+        launch()
+        search("zzxqkjhgfdwq")
+        try await until(15, "an answer for nonsense") { text("No place found").exists || app.buttons["place"].firstMatch.exists }
+        shot("place-nonsense")
+        let field = app.textFields.firstMatch
+        field.typeText(String(repeating: "🚗 & <b>?#", count: 12))
+        try await until(15, "an answer for symbols") { text("No place found").exists || app.buttons["place"].firstMatch.exists || text("Search did not work").exists }
+        shot("place-symbols")
+        app.buttons["Close search"].tap()
+        see(app.buttons["Where to?"])
+        // Across the sea: no road there.
+        search("Sydney Opera House")
+        see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
+        see(app.buttons["Try again"], 25); shot("place-no-road")
+        app.buttons["Close"].tap()
+        see(app.buttons["Where to?"])
+    }
+
+    func testCancelAndDoubleTaps() async throws {
+        launch()
+        search("Tunjungan Plaza")
+        let place = app.buttons["place"].firstMatch
+        see(place); place.doubleTap()
+        see(app.buttons["Go"], 25); app.buttons["Go"].doubleTap()
+        see(app.buttons["End trip"]); app.buttons["End trip"].doubleTap()
+        try await Task.sleep(for: .seconds(1)); shot("place-after-double-end")
+        if app.buttons["Close search"].exists { app.buttons["Close search"].tap() }
+        for _ in 0..<3 { for p in ["Music", "Calls", "Apps", "Drive"] { app.buttons[p].tap() } }
+        see(app.buttons["Where to?"])
+    }
+}
+
+final class CarTests: Flow {
+    func testDockSideCallsAndApps() async throws {
+        launch()
+        let dock = app.buttons["Apps"]
+        XCTAssertGreaterThan(dock.frame.midX, app.frame.midX, "Right-hand drive puts the dock on the right")
+        app.buttons["Calls"].tap(); see(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Add a person'")).firstMatch); shot("car-calls")
+        dock.tap(); see(app.buttons["Settings"]); shot("car-apps")
+        app.buttons["Settings"].tap()
+        see(app.buttons["Done"]); shot("car-settings")
+        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Driver sits'")).firstMatch.tap()
+        see(app.buttons["Left"].firstMatch); app.buttons["Left"].firstMatch.tap()
+        app.buttons["Done"].tap()
+        try await until(6, "the dock on the left") { dock.isHittable && dock.frame.midX < app.frame.midX }
+        app.buttons["Drive"].tap(); shot("car-dock-left")
+    }
+
+    func testAddAndRemoveACaller() async throws {
+        launch(landscape: false)
+        app.buttons["Calls"].tap()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Add a person'")).firstMatch.tap()
+        let kate = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Kate Bell'")).firstMatch
+        see(kate, 15); kate.tap()
+        let number = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '555'")).firstMatch
+        see(number); number.tap()
+        see(app.buttons["Call Kate Bell"]); shot("car-caller")
+        app.buttons["Remove people"].tap()
+        app.buttons["Remove Kate Bell"].tap()
+        XCTAssertFalse(app.buttons["Call Kate Bell"].waitForExistence(timeout: 2))
+    }
+
+    func testGoogleMapsGetsTheDestination() async throws {
+        launch()
+        search("Universitas Ciputra")
+        see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
+        see(app.buttons["Google Maps"], 25); app.buttons["Google Maps"].tap()
+        // No Google Maps app in the simulator, so Google's website opens instead.
+        XCTAssertTrue(XCUIApplication(bundleIdentifier: "com.apple.mobilesafari").wait(for: .runningForeground, timeout: 15))
+        try await Task.sleep(for: .seconds(6)); shot("car-google-maps")
+        app.activate()
+        see(app.buttons["Go"])
+    }
+
+    func testLocationTurnedOff() async throws {
+        app.resetAuthorizationStatus(for: .location)
+        XCUIDevice.shared.orientation = .landscapeRight
+        app.launchArguments = ["-reset"]; app.launchEnvironment["SPOTIFY_BASE"] = base
+        app.launch()
+        let no = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons.matching(NSPredicate(format: "label BEGINSWITH 'Don'")).firstMatch
+        see(no); no.tap()
+        see(app.buttons["Turn on location"]); shot("car-no-location")
+        search("Pakuwon Mall")
+        see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
+        see(text("Location is off"), 15); shot("car-no-location-route")
+        app.resetAuthorizationStatus(for: .location)
+    }
+}
+
+final class MusicTests: Flow {
+    override func setUp() async throws { try await super.setUp(); try await fake("reset") }
+
+    func calls() async throws -> [String] {
+        let all = try JSONSerialization.jsonObject(with: try await fake("log")) as? [[Any]] ?? []
+        return all.compactMap { $0[1] as? String }
+    }
+
+    func testLogInAndControlTheMusic() async throws {
+        launch()
+        app.buttons["Music"].tap(); shot("music-connect")
+        XCTAssertFalse(app.buttons["Log in"].isEnabled, "No Client ID yet")
+        try await logIn()
+        see(app.buttons["Play Macet"]); try await Task.sleep(for: .seconds(1)); shot("music-playing")
+        app.buttons["Pause"].firstMatch.tap()
+        see(app.buttons["Play"].firstMatch, 3)
+        try await until(12, "pause reached Spotify") { try await calls().contains("/me/player/pause") }
+        app.buttons["Play"].firstMatch.tap(); see(app.buttons["Pause"].firstMatch, 3)
+        app.buttons["Next song"].firstMatch.tap()
+        see(text("A Very Long Song Title")); shot("music-long-title")
+        app.buttons["Shuffle"].tap()
+        try await until(12, "shuffle on") { app.buttons["Shuffle"].value as? String == "On" }
+        app.buttons["Play Macet"].tap()
+        try await until(12, "playlist reached Spotify") { try await calls().filter { $0 == "/me/player/play" }.count >= 2 }
+        app.buttons["Drive"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-card-on-drive")
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("music-card-portrait")
+        app.buttons["Music"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-portrait")
+        launch(reset: false)
+        see(app.buttons["Pause"].firstMatch, 15)
+    }
+
+    func testSpotifyAsleepIdleOrOnAnotherDevice() async throws {
+        launch(); try await logIn()
+        try await fake("asleep")
+        app.buttons["Pause"].firstMatch.tap()
+        see(app.buttons["Open Spotify"].firstMatch, 15); shot("music-asleep")
+        try await Task.sleep(for: .seconds(8))
+        XCTAssertTrue(app.buttons["Open Spotify"].firstMatch.exists, "The hint must stay until Spotify wakes up")
+        try await fake("reset-keep")
+        try await fake("computer")
+        let move = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Move to this phone'")).firstMatch
+        see(move, 15); shot("music-on-computer"); move.tap()
+        try await until(12, "no longer on the computer") { !move.exists }
+        try await fake("idle")
+        see(app.buttons["Play"].firstMatch, 12); app.buttons["Play"].firstMatch.tap()
+        try await until(12, "playing on the phone again") { app.buttons["Pause"].firstMatch.exists }
+    }
+
+    func testBusyPremiumOfflineAndExpired() async throws {
+        launch(); try await logIn()
+        try await fake("premium")
+        app.buttons["Next song"].firstMatch.tap(); see(text("Premium"), 6); shot("music-premium")
+        try await fake("busy"); see(text("slow down"), 15)
+        try await fake("down"); see(text("No connection to Spotify"), 25); shot("music-offline")
+        try await fake("ok"); see(app.staticTexts["Night Drive to Suramadu"].firstMatch, 25)
+        try await fake("expired"); see(app.buttons["Log in"], 25)
+        see(text("Log in to Spotify again"), 3); shot("music-expired")
+    }
+}

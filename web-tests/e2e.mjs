@@ -1,0 +1,175 @@
+// Uses the web version like a person would, in Safari's engine, at iPhone 13 size. Maps, search and routes are live.
+// node e2e.mjs [name part]   Screenshots land in web-tests/shots.
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { mkdirSync } from "node:fs";
+import { readFile } from "node:fs/promises";
+import { createServer } from "node:http";
+import { webkit } from "playwright";
+
+const root = new URL("..", import.meta.url).pathname, only = process.argv[2] ?? "";
+const PORT = 9210, FAKE = 9211, START = { latitude: -7.285, longitude: 112.6316, accuracy: 5 };
+const helpers = [spawn("python3", [root + "e2e/fake_spotify.py", FAKE], { stdio: "ignore" })];
+process.on("exit", () => helpers.forEach((h) => h.kill()));
+mkdirSync(root + "web-tests/shots", { recursive: true });
+const TYPES = { html: "text/html", css: "text/css", js: "text/javascript", mjs: "text/javascript", png: "image/png", webmanifest: "application/manifest+json" };
+createServer(async (q, a) => {
+  const url = new URL(q.url, "http://x"), file = url.pathname === "/" ? "index.html" : url.pathname.slice(1);
+  try {
+    let data = await readFile(root + "docs/" + file);
+    // The page's security policy only allows the real Spotify. The music test may talk to the fake one.
+    if (file === "index.html" && url.searchParams.has("spotify")) data = data.toString().replaceAll("https://api.spotify.com", `https://api.spotify.com http://127.0.0.1:${FAKE}`).replace("img-src", `img-src http://127.0.0.1:${FAKE}`);
+    a.writeHead(200, { "Content-Type": TYPES[file.split(".").pop()] ?? "text/plain" }).end(data);
+  } catch { a.writeHead(404).end(); }
+}).listen(PORT, "127.0.0.1");
+await new Promise((r) => setTimeout(r, 900));
+const browser = await webkit.launch();
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const fake = (p) => fetch(`http://127.0.0.1:${FAKE}/test/${p}`).then((r) => r.json());
+
+async function open({ landscape = true, query = "", permissions = ["geolocation"] } = {}) {
+  const size = landscape ? { width: 844, height: 390 } : { width: 390, height: 844 };
+  const ctx = await browser.newContext({ viewport: size, deviceScaleFactor: 2, isMobile: true, hasTouch: true, geolocation: START, permissions, timezoneId: "Asia/Jakarta" });
+  const page = await ctx.newPage(), errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (m) => m.type() === "error" && !/Failed to load resource|WebGL|status of 4/.test(m.text()) && errors.push(m.text()));
+  page.setDefaultTimeout(20000);
+  await page.goto(`http://127.0.0.1:${PORT}/${query}`);
+  return { ctx, page, errors, shot: (n) => page.screenshot({ path: `${root}web-tests/shots/${n}.png` }), done: async () => { assert.deepEqual(errors, []); await ctx.close(); } };
+}
+const button = (page, name) => page.getByRole("button", { name, exact: true });
+async function pick(page, words) {
+  await page.locator("#where").tap(); await page.locator("#query").fill(words);
+  await page.locator("#results .place").first().tap();
+}
+/** Nothing may hang off the screen or be too small to hit. */
+async function fits(page, where) {
+  const bad = await page.evaluate(() => [...document.querySelectorAll("button,a,input,h2,b,small")].filter((e) => e.checkVisibility() && !e.closest("#credit,.lists,#near,.scroll") && !(document.querySelector("dialog[open]") && !e.closest("dialog")))
+    .map((e) => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width && (r.left < -1 || r.top < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || (/^(BUTTON|A)$/.test(e.tagName) && (r.height < 44 || r.width < 44))))
+    .map(([e, r]) => `${e.tagName} ${e.ariaLabel || e.textContent.slice(0, 30)} ${[r.left, r.top, r.right, r.bottom].map(Math.round)}`));
+  assert.deepEqual(bad, [], where);
+  // Every button must really be the thing under the finger, near its edges too.
+  const covered = await page.evaluate(() => [...document.querySelectorAll("button,a")].filter((e) => e.checkVisibility() && !e.disabled && !e.closest("[inert],#credit,.lists,#near,.scroll") && !(document.querySelector("dialog[open]") && !e.closest("dialog"))).filter((e) => {
+    const r = e.getBoundingClientRect(); return [[.5, .5], [.5, .1], [.5, .9], [.15, .5], [.85, .5]].some(([x, y]) => !e.contains(document.elementFromPoint(r.left + r.width * x, r.top + r.height * y)));
+  }).map((e) => e.ariaLabel || e.textContent));
+  assert.deepEqual(covered, [], where + ": covered buttons");
+}
+
+const tests = {
+  async "drive: search, go, follow, reroute, arrive"() {
+    const { ctx, page, shot, done } = await open();
+    await wait(4000); await shot("drive-idle"); await fits(page, "idle");
+    await pick(page, "Universitas Ciputra");
+    await button(page, "Go").waitFor(); await wait(2500); await shot("drive-preview"); await fits(page, "preview");
+    await button(page, "Close").tap();
+    // Drive exactly the road the app was given.
+    let road; page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });
+    await pick(page, "-7.2752, 112.6420");
+    await button(page, "Go").tap();
+    const turn = page.locator("#turn");
+    await turn.waitFor(); await wait(2500); await shot("drive-turn"); await fits(page, "driving");
+    const half = Math.floor(road.length / 2), seen = new Set();
+    for (let i = 0; i < half; i += 2) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(120); seen.add(await turn.locator("span").first().textContent()); }
+    assert.ok(seen.size >= 2, "instructions should change: " + [...seen]);
+    await wait(1200); await shot("drive-moving");
+    await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await shot("drive-strip"); await page.locator("#strip").tap();
+    const first = road, off = [road[half][0] - 0.0027, road[half][1] - 0.0027];
+    for (let k = 0; k < 5; k++) { await ctx.setGeolocation({ longitude: off[0], latitude: off[1] + k * 2e-5, accuracy: 5 }); await wait(250); }
+    for (let n = 0; n < 60 && road === first; n++) await wait(250);
+    assert.notEqual(road, first, "a new route after leaving the road"); await wait(1500); await shot("drive-rerouted");
+    for (const p of road) { await ctx.setGeolocation({ longitude: p[0], latitude: p[1], accuracy: 5 }); await wait(60); if (await page.getByText("You have arrived").isVisible()) break; }
+    await page.getByText("You have arrived").waitFor(); await wait(800); await shot("drive-arrived"); await fits(page, "arrived");
+    await button(page, "Done").tap(); await page.locator("#where").waitFor();
+    await button(page, "Apps").tap(); await page.getByRole("link", { name: "Find my car" }).waitFor(); await shot("drive-apps"); await fits(page, "apps");
+    await done();
+  },
+  async "places: home, refresh, portrait, nearby"() {
+    const { page, shot, done } = await open({ landscape: false });
+    await wait(3500); await shot("place-portrait-idle"); await fits(page, "portrait idle");
+    await button(page, "Set Home").tap(); await page.locator("#query").fill("Pakuwon Mall"); await page.locator(".place").first().waitFor(); await shot("place-search"); await fits(page, "search");
+    await page.locator(".place").first().tap(); await button(page, "Go to Home").waitFor();
+    await page.reload(); await button(page, "Go to Home").tap();
+    await button(page, "Go").waitFor(); await wait(2000); await shot("place-portrait-preview"); await fits(page, "portrait preview");
+    const link = await page.getByRole("link", { name: "Google Maps", exact: true }).first().getAttribute("href");
+    assert.match(link, /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=-7\.\d+%2C112\.\d+&travelmode=driving&dir_action=navigate$/);
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); await shot("place-portrait-driving"); await fits(page, "portrait driving");
+    await page.setViewportSize({ width: 844, height: 390 }); await wait(1500); await shot("place-rotated"); await fits(page, "rotated");
+    await button(page, "Turn voice off").tap(); await button(page, "Turn voice on").waitFor();
+    await button(page, "End trip").dblclick(); await page.locator("#where").waitFor();
+    if (await page.locator("#search").evaluate((d) => d.open)) await button(page, "Close search").tap();
+    await page.locator("#where").tap(); await button(page, "Fuel").tap(); await page.locator(".place").first().waitFor(); await wait(300); await shot("place-fuel"); await fits(page, "fuel");
+    await done();
+  },
+  async "odd searches, no road, no signal"() {
+    const { ctx, page, shot, done } = await open();
+    await page.locator("#where").tap();
+    await page.locator("#query").fill("<img src=x onerror=alert(1)> 🚗🚗"); await page.locator("#results").getByText(/No place found|onerro/).first().waitFor();
+    assert.equal(await page.locator("#results img").count(), 0, "a place name must never become HTML");
+    await page.locator("#query").fill("zzxqkjhgfdwq"); await page.getByText("No place found").waitFor();
+    await page.locator("#query").fill("x".repeat(300)); assert.equal((await page.locator("#query").inputValue()).length, 120);
+    await page.locator("#query").fill("Sydney Opera House"); await page.locator(".place").first().tap();
+    await page.getByText("No road route").waitFor(); await shot("odd-no-road"); await fits(page, "no road");
+    await ctx.setOffline(true); await button(page, "Try again").tap(); await page.getByText("Check your internet").waitFor({ timeout: 30000 });
+    await ctx.setOffline(false); await button(page, "Close").tap(); await page.locator("#where").waitFor();
+    for (let n = 0; n < 3; n++) for (const p of ["Music", "Calls", "Apps", "Drive"]) await button(page, p).tap();
+    await page.locator("#where").waitFor();
+    await page.evaluate(() => localStorage.setItem("shotgun.recents", "{broken")); await page.reload(); await page.locator("#where").tap(); await button(page, "Close search").waitFor();
+    await done();
+  },
+  async "location refused"() {
+    const { page, shot, done } = await open({ permissions: [] });
+    await page.getByText("Location is off").waitFor(); await shot("odd-no-location"); await fits(page, "no location");
+    await pick(page, "Pakuwon Mall"); await page.getByText("no starting point").waitFor();
+    await done();
+  },
+  async "calls and settings"() {
+    const { page, shot, done } = await open();
+    await button(page, "Calls").tap(); await shot("calls-empty"); await fits(page, "calls");
+    await page.getByRole("button", { name: /Add a person/ }).tap(); await button(page, "Save").tap(); await page.getByText("Fill in a name").waitFor();
+    await page.getByLabel("Name", { exact: true }).fill("Ibu"); await page.getByLabel("Phone number").fill("+62 812-3456 789"); await button(page, "Save").tap();
+    assert.equal(await page.getByRole("link", { name: "Call Ibu" }).getAttribute("href"), "tel:+628123456789"); await shot("calls-person");
+    await button(page, "Keypad").tap(); for (const k of ["1", "1", "2"]) await button(page, k).tap(); assert.equal(await page.getByLabel("Number", { exact: true }).inputValue(), "112"); await shot("calls-keypad"); await button(page, "Close").tap();
+    await page.getByRole("button", { name: /Hands-free/ }).tap(); await shot("calls-handsfree"); await button(page, "Close").tap();
+    await button(page, "Remove a person").tap(); await button(page, "Ibu").tap(); assert.equal(await page.getByRole("link", { name: "Call Ibu" }).count(), 0);
+    await button(page, "Apps").tap(); await button(page, "Settings").tap(); await shot("settings"); await page.getByRole("button", { name: /Driver sits/ }).tap();
+    assert.ok((await button(page, "Drive").boundingBox()).x < 100, "dock on the left"); await button(page, "Drive").tap(); await wait(1500); await shot("settings-dock-left"); await fits(page, "dock left");
+    await done();
+  },
+  async "music: login, controls, trouble"() {
+    await fake("reset");
+    const { page, shot, done } = await open({ query: `?spotify=http://127.0.0.1:${FAKE}` });
+    await button(page, "Music").tap(); await shot("music-connect"); await fits(page, "connect");
+    assert.ok(await button(page, "Log in").isDisabled());
+    await page.getByLabel("Client ID").fill("test-client-1");
+    await button(page, "Log in").tap();
+    await page.locator("#music").getByText("Night Drive to Suramadu").waitFor(); await button(page, "Play Macet").waitFor(); await wait(800); await shot("music-playing"); await fits(page, "music");
+    assert.ok(!page.url().includes("code="), "the login code must not stay in the address");
+    const music = page.locator("#music"), key = (n) => music.getByRole("button", { name: n, exact: true });
+    await key("Pause").tap(); await key("Play").waitFor(); await wait(300); assert.ok((await fake("log")).some((c) => c[1] === "/me/player/pause"));
+    await key("Play").tap(); await key("Pause").waitFor();
+    await key("Next song").tap(); await music.getByText("A Very Long Song Title").waitFor(); await shot("music-long"); await fits(page, "long title");
+    await key("Shuffle").tap(); await page.waitForFunction(() => document.querySelector(".shuffle").getAttribute("aria-pressed") === "true");
+    await key("Play Macet").tap(); await wait(400); assert.ok((await fake("log")).some((c) => c[3].context_uri === "spotify:playlist:1"));
+    await button(page, "Drive").tap(); await wait(800); await shot("music-card"); await fits(page, "card");
+    await page.setViewportSize({ width: 390, height: 844 }); await wait(800); await shot("music-card-portrait"); await fits(page, "card portrait"); await button(page, "Music").tap(); await wait(500); await shot("music-portrait"); await fits(page, "music portrait");
+    await fake("computer"); await page.getByRole("button", { name: /Move to this phone/ }).tap({ timeout: 12000 }); await page.getByRole("button", { name: /Move to this phone/ }).waitFor({ state: "hidden" });
+    await fake("asleep"); await key("Pause").tap(); await music.getByRole("link", { name: "Open Spotify" }).waitFor(); await shot("music-asleep"); await wait(7000); assert.ok(await music.getByRole("link", { name: "Open Spotify" }).isVisible());
+    await fake("premium"); await fake("ok"); await key("Play").waitFor({ timeout: 12000 }); await fake("premium"); await key("Next song").tap(); await music.getByText("with Premium").waitFor();
+    await fake("busy"); await music.getByText("slow down").waitFor({ timeout: 12000 });
+    await fake("ok"); await music.getByText("slow down").waitFor({ state: "hidden", timeout: 12000 });
+    await fake("expired"); await music.getByText("Log in to Spotify again").waitFor({ timeout: 15000 }); await button(page, "Log in").waitFor(); await shot("music-expired");
+    await done();
+  },
+};
+
+function dense(points) {
+  const out = [points[0]];
+  for (const q of points.slice(1)) { const p = out.at(-1), n = Math.max(1, Math.floor(Math.hypot((q[0] - p[0]) * 110300, (q[1] - p[1]) * 111195) / 20)); for (let k = 1; k <= n; k++) out.push([p[0] + (q[0] - p[0]) * k / n, p[1] + (q[1] - p[1]) * k / n]); }
+  return out;
+}
+
+const chosen = Object.entries(tests).filter(([n]) => n.includes(only));
+const results = await Promise.all(chosen.map(async ([name, run]) => { const t = Date.now(); try { await run(); return [true, `ok    ${name} (${Math.round((Date.now() - t) / 1000)}s)`]; } catch (e) { return [false, `FAIL  ${name}\n      ${e.message.split("\n").slice(0, 14).join("\n      ")}\n      ${(e.stack.match(/e2e\.mjs:\d+/g) ?? []).join(" ")}`]; } }));
+results.forEach(([, line]) => console.log(line));
+await browser.close();
+process.exit(results.every(([ok]) => ok) ? 0 : 1);

@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+		560700000000000000000001 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		560700000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		560700000000000000000006 /* Shotgun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shotgun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		560700000000000000000007 /* Shotgun */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Shotgun; sourceTree = "<group>"; };
+		560700000000000000000008 /* ShotgunTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShotgunTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		560700000000000000000009 /* ShotgunTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = ShotgunTests; sourceTree = "<group>"; };
+		56070000000000000000000A /* ShotgunUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShotgunUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		56070000000000000000000B /* ShotgunUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = ShotgunUITests; sourceTree = "<group>"; };
+		56070000000000000000000C = {
+			isa = PBXGroup;
+			children = (
+				560700000000000000000007 /* Shotgun */,
+				560700000000000000000009 /* ShotgunTests */,
+				56070000000000000000000B /* ShotgunUITests */,
+				560700000000000000000005 /* Info.plist */,
+				560700000000000000000001 /* Config.xcconfig */,
+				56070000000000000000000D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		56070000000000000000000D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				560700000000000000000006 /* Shotgun.app */,
+				560700000000000000000008 /* ShotgunTests.xctest */,
+				56070000000000000000000A /* ShotgunUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		56070000000000000000000E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56070000000000000000000F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		560700000000000000000010 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		560700000000000000000011 /* Shotgun */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 560700000000000000000012;
+			buildPhases = (
+				56070000000000000000000E /* Sources */,
+				56070000000000000000000F /* Frameworks */,
+				560700000000000000000010 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				560700000000000000000007 /* Shotgun */,
+			);
+			name = Shotgun;
+			productName = Shotgun;
+			productReference = 560700000000000000000006 /* Shotgun.app */;
+			productType = "com.apple.product-type.application";
+		};
+		560700000000000000000013 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		560700000000000000000014 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		560700000000000000000015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		560700000000000000000017 /* ShotgunTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 560700000000000000000018;
+			buildPhases = (
+				560700000000000000000013 /* Sources */,
+				560700000000000000000014 /* Frameworks */,
+				560700000000000000000015 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				560700000000000000000016 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				560700000000000000000009 /* ShotgunTests */,
+			);
+			name = ShotgunTests;
+			productName = ShotgunTests;
+			productReference = 560700000000000000000008 /* ShotgunTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		560700000000000000000019 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 56070000000000000000001A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 560700000000000000000011;
+			remoteInfo = Shotgun;
+		};
+		560700000000000000000016 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 560700000000000000000011 /* Shotgun */;
+			targetProxy = 560700000000000000000019 /* PBXContainerItemProxy */;
+		};
+		56070000000000000000001B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56070000000000000000001C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56070000000000000000001D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56070000000000000000001F /* ShotgunUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 560700000000000000000020;
+			buildPhases = (
+				56070000000000000000001B /* Sources */,
+				56070000000000000000001C /* Frameworks */,
+				56070000000000000000001D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				56070000000000000000001E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				56070000000000000000000B /* ShotgunUITests */,
+			);
+			name = ShotgunUITests;
+			productName = ShotgunUITests;
+			productReference = 56070000000000000000000A /* ShotgunUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		560700000000000000000021 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 56070000000000000000001A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 560700000000000000000011;
+			remoteInfo = Shotgun;
+		};
+		56070000000000000000001E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 560700000000000000000011 /* Shotgun */;
+			targetProxy = 560700000000000000000021 /* PBXContainerItemProxy */;
+		};
+		56070000000000000000001A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					560700000000000000000017 = {
+						TestTargetID = 560700000000000000000011;
+					};
+					56070000000000000000001F = {
+						TestTargetID = 560700000000000000000011;
+					};
+				};
+			};
+			buildConfigurationList = 560700000000000000000022;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 56070000000000000000000C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 56070000000000000000000D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				560700000000000000000011 /* Shotgun */,
+				560700000000000000000017 /* ShotgunTests */,
+				56070000000000000000001F /* ShotgunUITests */,
+			);
+		};
+		560700000000000000000023 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 560700000000000000000001 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		560700000000000000000024 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 560700000000000000000001 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		560700000000000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Shotgun;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shotgun shows where you are on the map and tells you the next turn.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.$(USER).shotgun";
+			};
+			name = Debug;
+		};
+		560700000000000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Shotgun;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shotgun shows where you are on the map and tells you the next turn.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.$(USER).shotgun";
+			};
+			name = Release;
+		};
+		560700000000000000000027 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.$(USER).shotgun.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Shotgun.app/Shotgun";
+			};
+			name = Debug;
+		};
+		560700000000000000000028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.$(USER).shotgun.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Shotgun.app/Shotgun";
+			};
+			name = Release;
+		};
+		560700000000000000000029 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.$(USER).shotgun.uitests";
+				TEST_TARGET_NAME = Shotgun;
+			};
+			name = Debug;
+		};
+		56070000000000000000002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.$(USER).shotgun.uitests";
+				TEST_TARGET_NAME = Shotgun;
+			};
+			name = Release;
+		};
+		560700000000000000000022 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				560700000000000000000023 /* Debug */,
+				560700000000000000000024 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		560700000000000000000012 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				560700000000000000000025 /* Debug */,
+				560700000000000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		560700000000000000000018 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				560700000000000000000027 /* Debug */,
+				560700000000000000000028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		560700000000000000000020 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				560700000000000000000029 /* Debug */,
+				56070000000000000000002A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 56070000000000000000001A /* Project object */;
+}

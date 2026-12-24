@@ -1,0 +1,98 @@
+"""A stand-in for Spotify's servers, for the end-to-end tests. Nothing here talks to the real Spotify.
+
+python3 e2e/fake_spotify.py [port]      then start a debug build with SPOTIFY_BASE=http://127.0.0.1:<port>
+POST /test/<mode> switches behaviour: ok, asleep, idle, computer, busy, premium, expired, down
+GET  /test/log lists the player calls received, so tests can check what the app really sent.
+"""
+import base64, hashlib, json, struct, sys, time, zlib
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, urlparse
+
+SONGS = [("Night Drive to Suramadu", "The Fixtures", 214), ("A Very Long Song Title That Does Not Fit On One Line Of The Card", "Someone, Someone Else and Friends", 187), ("Hujan", "Test Band", 9)]
+S = {}
+
+def reset(mode="ok"):
+    S.update(mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0)
+reset()
+
+def png(seed):
+    r, g, b = hashlib.md5(seed.encode()).digest()[:3]
+    raw = b"".join(b"\0" + bytes(v for x in range(64) for v in ((r + x * 2) % 256, (g + y) % 256, b)) for y in range(64))
+    chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 64, 64, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b"")
+
+class H(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
+    def log_message(self, *a): pass
+    def out(self, code, body=None, kind="application/json", **head):
+        data = b"" if body is None else body if isinstance(body, bytes) else json.dumps(body).encode()
+        self.send_response(code)
+        for k, v in head.items(): self.send_header(k.replace("_", "-"), v)
+        for k, v in (("Origin", "*"), ("Headers", "authorization, content-type"), ("Methods", "GET, PUT, POST"), ("Expose-Headers", "Retry-After")): self.send_header(f"Access-Control-{'Allow-' if k != 'Expose-Headers' else ''}{k}", v)
+        self.send_header("Content-Type", kind); self.send_header("Content-Length", str(len(data))); self.end_headers(); self.wfile.write(data)
+    def fail(self, code, message, reason=None, **head): self.out(code, {"error": {"status": code, "message": message, "reason": reason}}, **head)
+    def do_OPTIONS(self): self.out(204)
+    def do_GET(self): self.go("GET")
+    def do_PUT(self): self.go("PUT")
+    def do_POST(self): self.go("POST")
+
+    def go(self, method):
+        u = urlparse(self.path); q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        raw = self.rfile.read(int(self.headers.get("Content-Length") or 0)); base = f"http://{self.headers['Host']}"
+        if u.path == "/test/log": return self.out(200, S["log"])
+        if u.path == "/test/reset": reset(); return self.out(200, {})
+        if u.path.startswith("/test/"):
+            S["mode"] = u.path[6:]
+            if S["mode"] in ("asleep", "idle"): S["playing"] = False
+            if S["mode"] == "expired": S["tokens"].clear()
+            return self.out(200, {})
+        if u.path.startswith("/art/"): return self.out(200, png(u.path), "image/png")
+        if S["mode"] == "down": return self.connection.close()
+        if u.path == "/authorize":
+            back = q["redirect_uri"]
+            assert q["code_challenge_method"] == "S256" and (back == "shotgun-login://callback" or back.startswith("http://127.0.0.1:")), q
+            S["n"] += 1; code = f"c{S['n']}"; S["codes"][code] = q["code_challenge"]
+            return self.out(302, Location=f"{back}?code={code}&state={q['state']}" + (f"&spotify={base}" if back.startswith("http") else ""))
+        if u.path == "/api/token":
+            f = {k: v[0] for k, v in parse_qs(raw.decode()).items()}
+            if f["grant_type"] == "authorization_code":
+                made = base64.urlsafe_b64encode(hashlib.sha256(f["code_verifier"].encode()).digest()).rstrip(b"=").decode()
+                if S["codes"].pop(f["code"], None) != made: return self.out(400, {"error": "invalid_grant"})
+            elif S["mode"] == "expired" or f["refresh_token"] != S["refresh"]: return self.out(400, {"error": "invalid_grant"})
+            S["n"] += 1; token = f"t{S['n']}"; S["tokens"].add(token); S["refresh"] = f"r{S['n']}"
+            return self.out(200, {"access_token": token, "refresh_token": S["refresh"], "expires_in": 3600, "token_type": "Bearer"})
+        if (self.headers.get("Authorization") or "")[7:] not in S["tokens"]: return self.fail(401, "The access token expired")
+        if S["mode"] == "busy": return self.fail(429, "Too many requests", "QUOTA_EXCEEDED", Retry_After="5")
+        path = u.path.removeprefix("/v1")
+        if method != "GET": S["log"].append([method, path, q, json.loads(raw or b"{}")])
+        if path == "/me/playlists":
+            names = ["Tol Surabaya Malang", "Macet", "Galau Malam Minggu", "Road Trip With Everyone 2026", "Podcasts", "Gym"]
+            return self.out(200, {"items": [None] + [{"id": str(i), "name": n, "uri": f"spotify:playlist:{i}", "images": None if i == 4 else [{"url": f"{base}/art/p{i}"}]} for i, n in enumerate(names)]})
+        if path == "/me/player/devices":
+            return self.out(200, {"devices": [] if S["mode"] == "asleep" else [{"id": "mac", "name": "MacBook", "type": "Computer"}, {"id": "phone", "name": "iPhone", "type": "Smartphone", "is_restricted": False}]})
+        if S["mode"] == "premium" and method != "GET": return self.fail(403, "Player command failed: Premium required", "PREMIUM_REQUIRED")
+        now = time.time()
+        if S["playing"]:
+            S["at"] += now - S["since"]
+            if S["at"] >= SONGS[S["song"]][2]: S["song"] = (S["song"] + 1) % 3; S["at"] = 0
+        S["since"] = now
+        if path == "/me/player" and method == "GET":
+            if S["mode"] in ("asleep", "idle"): return self.out(204)
+            t, a, d = SONGS[S["song"]]
+            return self.out(200, {"is_playing": S["playing"], "progress_ms": int(S["at"] * 1000), "shuffle_state": S["shuffle"],
+                                  "device": {"id": "mac", "name": "MacBook", "type": "Computer"} if S["mode"] == "computer" else {"id": "phone", "name": "iPhone", "type": "Smartphone"},
+                                  "item": {"name": t, "duration_ms": d * 1000, "artists": [{"name": a}], "album": {"images": [{"url": f"{base}/art/s{S['song']}"}]}}})
+        if S["mode"] == "asleep" or (S["mode"] == "idle" and "device_id" not in q): return self.fail(404, "Player command failed: No active device found", "NO_ACTIVE_DEVICE")
+        S["mode"] = "ok"
+        if path == "/me/player/play": S["playing"] = True; S["at"] = 0 if b"context_uri" in raw else S["at"]
+        elif path == "/me/player/pause": S["playing"] = False
+        elif path == "/me/player/next": S["song"] = (S["song"] + 1) % 3; S["at"] = 0; S["playing"] = True
+        elif path == "/me/player/previous": S["song"] = (S["song"] - 1) % 3; S["at"] = 0; S["playing"] = True
+        elif path == "/me/player/seek": S["at"] = int(q["position_ms"]) / 1000
+        elif path == "/me/player/shuffle": S["shuffle"] = q["state"] == "true"
+        elif path == "/me/player": S["playing"] = True
+        else: return self.fail(404, "Not found")
+        self.out(204)
+
+if __name__ == "__main__":
+    ThreadingHTTPServer(("127.0.0.1", int(sys.argv[1]) if len(sys.argv) > 1 else 9099), H).serve_forever()

@@ -1,0 +1,68 @@
+<img src="Shotgun/Assets.xcassets/AppIcon.appiconset/icon.png" width="96" alt="Two car seats seen from behind, the passenger seat lit up">
+
+# Shotgun
+
+Your iPhone as the car screen, for cars without a CarPlay head unit. Mount the phone, open the app, and you get the map with the next turn, your music, your calls and your apps, all with big buttons.
+
+The name is the front passenger seat: the one who handles the map and the music.
+
+**[Open the web version](https://e-fredrik.github.io/shotgun/)** on your phone. Nothing to install.
+
+![A route on the map with the next turn, music on the side](design/screens/driving.png)
+
+| Route | Music |
+| --- | --- |
+| ![Route preview with Go and Google Maps buttons](design/screens/route.png) | ![Spotify player with playlists](design/screens/music.png) |
+
+## What it does
+
+- **Map and turns.** Search, pick a route, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
+- **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
+- **Spotify.** Cover, play, pause, skip, shuffle and your playlists. Needs Spotify Premium.
+- **Calls and apps.** People you call often, plus Google Maps, Waze, WhatsApp, YouTube Music and others when they are installed.
+- **Made for a mount.** Landscape or portrait, the screen stays on, light map by day and dark by night, and the dock sits on the driver's side (right by default, change it in Settings).
+
+## Two versions
+
+| | Web | iPhone app |
+| --- | --- | --- |
+| Install | Open the link, then Share, Add to Home Screen | Build with Xcode |
+| Map and routes | OpenStreetMap, no live traffic | Apple Maps with traffic |
+| Voice while another app is open | No | Yes |
+
+The web version lives in `docs/`. It has no server and no tracking. Places you save, phone numbers and the Spotify login stay in the browser on your phone. The map, search and route services (OpenFreeMap, Photon, OSRM) see the places you look up.
+
+## Install the iPhone app
+
+You need a Mac with Xcode 26 or newer and an iPhone on iOS 17 or newer.
+
+1. Clone the repo and open `Shotgun.xcodeproj`.
+2. Create `Local.xcconfig` next to it with one line: `DEVELOPMENT_TEAM = YOURTEAMID`
+3. Pick your iPhone and press Run.
+
+With a free Apple account the app stops opening after 7 days. Run it from Xcode again to renew it.
+
+## Connect Spotify
+
+1. Go to <https://developer.spotify.com/dashboard> and create an app. Tick **Web API**.
+2. Add the redirect URI. iPhone app: `shotgun-login://callback`. Web version: `https://e-fredrik.github.io/shotgun/`
+3. Open Music in Shotgun, paste the Client ID and log in.
+
+Spotify asks you to log in again every 6 months. If Spotify has not been used for a while, iOS puts it to sleep: tap **Open Spotify**, press play once and come back.
+
+The Spotify login is kept in the iPhone's Keychain. It is never in this repo.
+
+## Limits
+
+- Turns inside Shotgun use Apple's map data. Google only allows its own turns inside other apps with a paid-account API key, so those open in the Google Maps app.
+- This is not Apple CarPlay and it does not talk to the car. Sound goes through whatever the phone is connected to.
+- iOS does not let one app show another app inside it. Opening Google Maps or WhatsApp leaves Shotgun. The voice keeps guiding, and the back link at the top left returns you.
+- Set your route before you drive.
+
+## Tests
+
+Web: `cd web-tests && npm install && npx playwright install webkit && npm test`
+
+iPhone app: `e2e/run.sh` builds the app and runs the unit tests and the UI tests on two simulators at once. Maps, search and routes are the real ones. Spotify is played by `e2e/fake_spotify.py`.
+
+Not affiliated with Apple, Google or Spotify. CarPlay is a trademark of Apple Inc.

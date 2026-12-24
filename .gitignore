@@ -1,0 +1,10 @@
+.DS_Store
+xcuserdata/
+build/
+Local.xcconfig
+graphify-out/
+CLAUDE.md
+.claude/
+__pycache__/
+node_modules/
+web-tests/shots/

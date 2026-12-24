@@ -1,0 +1,336 @@
+import AuthenticationServices
+import CryptoKit
+import UIKit
+
+nonisolated struct Track: Equatable {
+    var title: String
+    var artist: String
+    var art: URL?
+    var duration: Double
+}
+
+nonisolated struct Playlist: Identifiable, Equatable {
+    var id: String
+    var name: String
+    var uri: String
+    var art: URL?
+}
+
+/// What Spotify's JSON looks like. Only used to read replies.
+nonisolated enum SpotifyJSON {
+    struct Image: Decodable { var url: String }
+    struct Named: Decodable { var name: String }
+    struct Album: Decodable { var images: [Image]? }
+    struct Device: Decodable { var id: String?; var name: String; var type: String; var is_restricted: Bool? }
+    struct Item: Decodable {
+        var name: String
+        var duration_ms: Double
+        var artists: [Named]?
+        var album: Album?
+        var show: Show?
+        var images: [Image]?
+        struct Show: Decodable { var name: String; var images: [Image]? }
+    }
+    struct Player: Decodable { var is_playing: Bool; var progress_ms: Double?; var shuffle_state: Bool?; var item: Item?; var device: Device? }
+    struct Devices: Decodable { var devices: [Device] }
+    struct Lists: Decodable {
+        struct List: Decodable { var id: String; var name: String; var uri: String; var images: [Image]? }
+        var items: [List?]
+    }
+    struct Token: Decodable { var access_token: String; var refresh_token: String?; var expires_in: Double }
+    struct Failure: Decodable {
+        struct Detail: Decodable { var message: String?; var reason: String? }
+        var error: Detail
+    }
+
+    static func track(_ i: Item) -> Track {
+        let art = i.album?.images?.first ?? i.images?.first ?? i.show?.images?.first
+        return Track(title: i.name, artist: i.artists?.map(\.name).joined(separator: ", ") ?? i.show?.name ?? "",
+                     art: art.flatMap { URL(string: $0.url) }, duration: i.duration_ms / 1000)
+    }
+}
+
+nonisolated enum PKCE {
+    static func random() -> String {
+        var bytes = [UInt8](repeating: 0, count: 48)
+        precondition(SecRandomCopyBytes(kSecRandomDefault, bytes.count, &bytes) == errSecSuccess)
+        return encode(Data(bytes))
+    }
+    static func challenge(_ verifier: String) -> String { encode(Data(SHA256.hash(data: Data(verifier.utf8)))) }
+    private static func encode(_ d: Data) -> String {
+        d.base64EncodedString().replacingOccurrences(of: "+", with: "-").replacingOccurrences(of: "/", with: "_").replacingOccurrences(of: "=", with: "")
+    }
+}
+
+@Observable final class Spotify: NSObject, ASWebAuthenticationPresentationContextProviding {
+    enum Problem: Error, Equatable {
+        case asleep, premium, offline, loggedOut, busy(Double), other(String)
+        var text: String {
+            switch self {
+            case .asleep: "Spotify is not running yet"
+            case .premium: "Spotify only allows this with Premium"
+            case .offline: "No connection to Spotify"
+            case .loggedOut: "Log in to Spotify again"
+            case .busy: "Spotify asked us to slow down. Back soon"
+            case .other(let s): s
+            }
+        }
+    }
+
+    static let redirect = "shotgun-login://callback"
+
+    private(set) var isLoggedIn: Bool
+    private(set) var isLoggingIn = false
+    private(set) var track: Track?
+    private(set) var isPlaying = false
+    private(set) var shuffle = false
+    private(set) var playlists: [Playlist] = []
+    private(set) var problem: Problem?
+    /// Name of the speaker or computer that is playing, when it is not a phone.
+    private(set) var elsewhere: String?
+    private var progress = 0.0
+    private var progressAt = Date.now
+
+    @ObservationIgnored private let settings: Settings
+    @ObservationIgnored private var access: (token: String, until: Date)?
+    @ObservationIgnored private var renewing: Task<String, Error>?
+    @ObservationIgnored private var session: ASWebAuthenticationSession?
+    /// Goes up with each command, so a reply that was already on its way cannot undo the button press on screen.
+    @ObservationIgnored private var command = 0
+
+    @ObservationIgnored private let accounts: String
+    @ObservationIgnored private let api: String
+
+    init(settings: Settings) {
+        self.settings = settings
+        var accounts = "https://accounts.spotify.com", api = "https://api.spotify.com/v1"
+        #if DEBUG
+        // The end-to-end tests point this at e2e/fake_spotify.py.
+        if let base = ProcessInfo.processInfo.environment["SPOTIFY_BASE"] { accounts = base; api = base + "/v1" }
+        #endif
+        self.accounts = accounts; self.api = api
+        isLoggedIn = Keychain.get("spotifyRefresh") != nil
+    }
+
+    func position(at now: Date) -> Double {
+        min(track?.duration ?? 0, max(0, progress + (isPlaying ? now.timeIntervalSince(progressAt) : 0)))
+    }
+
+    // MARK: Login
+
+    func logIn() async {
+        let id = settings.spotifyClientID.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !id.isEmpty, !isLoggingIn else { return }
+        isLoggingIn = true
+        defer { isLoggingIn = false }
+        let verifier = PKCE.random(), state = PKCE.random()
+        var url = URLComponents(string: accounts + "/authorize")!
+        url.queryItems = ["client_id": id, "response_type": "code", "redirect_uri": Self.redirect, "state": state,
+                          "code_challenge_method": "S256", "code_challenge": PKCE.challenge(verifier),
+                          "scope": "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative"]
+            .map { URLQueryItem(name: $0.key, value: $0.value) }
+        do {
+            let back = try await browser(url.url!)
+            let reply = Dictionary((URLComponents(url: back, resolvingAgainstBaseURL: false)?.queryItems ?? []).map { ($0.name, $0.value ?? "") }) { $1 }
+            guard reply["state"] == state else { throw Problem.other("The login answer did not match. Try again") }
+            guard let code = reply["code"] else { throw Problem.other("Spotify did not allow the login") }
+            try await token(["grant_type": "authorization_code", "code": code, "redirect_uri": Self.redirect, "client_id": id, "code_verifier": verifier])
+            isLoggedIn = true
+            problem = nil
+            _ = await refresh()
+            await loadPlaylists()
+        } catch let error as ASWebAuthenticationSessionError where error.code == .canceledLogin {
+            return
+        } catch {
+            problem = error as? Problem ?? .offline
+        }
+    }
+
+    func logOut() {
+        Keychain.set("", "spotifyRefresh")
+        access = nil; isLoggedIn = false; track = nil; playlists = []; isPlaying = false; elsewhere = nil; problem = nil
+        command += 1
+    }
+
+    private func browser(_ url: URL) async throws -> URL {
+        try await withCheckedThrowingContinuation { done in
+            let s = ASWebAuthenticationSession(url: url, callbackURLScheme: "shotgun-login") { back, error in
+                if let back { done.resume(returning: back) } else { done.resume(throwing: error ?? Problem.offline) }
+            }
+            s.presentationContextProvider = self
+            session = s
+            s.start()
+        }
+    }
+
+    func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor {
+        UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.keyWindow }.first ?? ASPresentationAnchor()
+    }
+
+    @discardableResult
+    private func token(_ form: [String: String]) async throws -> String {
+        var request = URLRequest(url: URL(string: accounts + "/api/token")!, timeoutInterval: 12)
+        request.httpMethod = "POST"
+        request.setValue("application/x-www-form-urlencoded", forHTTPHeaderField: "Content-Type")
+        let safe = CharacterSet.alphanumerics.union(.init(charactersIn: "-._~"))
+        request.httpBody = Data(form.map { "\($0.key)=\($0.value.addingPercentEncoding(withAllowedCharacters: safe) ?? "")" }.joined(separator: "&").utf8)
+        let (data, response) = try await load(request)
+        if (400..<500).contains(response.statusCode), response.statusCode != 429 { throw Problem.loggedOut }
+        guard response.statusCode == 200, let t = try? JSONDecoder().decode(SpotifyJSON.Token.self, from: data) else { throw Problem.offline }
+        if let refresh = t.refresh_token { Keychain.set(refresh, "spotifyRefresh") }
+        access = (t.access_token, Date.now.addingTimeInterval(t.expires_in - 60))
+        return t.access_token
+    }
+
+    /// Several requests can need a new token at once. They share one renewal.
+    private func validToken() async throws -> String {
+        if let access, access.until > .now { return access.token }
+        if let renewing { return try await renewing.value }
+        guard let refresh = Keychain.get("spotifyRefresh") else { throw Problem.loggedOut }
+        let id = settings.spotifyClientID.trimmingCharacters(in: .whitespacesAndNewlines)
+        let job = Task { try await token(["grant_type": "refresh_token", "refresh_token": refresh, "client_id": id]) }
+        renewing = job
+        defer { renewing = nil }
+        return try await job.value
+    }
+
+    // MARK: Requests
+
+    private func load(_ request: URLRequest) async throws -> (Data, HTTPURLResponse) {
+        guard let (data, response) = try? await URLSession.shared.data(for: request), let http = response as? HTTPURLResponse else { throw Problem.offline }
+        return (data, http)
+    }
+
+    private func send(_ method: String, _ path: String, _ query: [String: String] = [:], body: [String: Any]? = nil) async throws -> Data {
+        for attempt in 0...1 {
+            var url = URLComponents(string: api + path)!
+            if !query.isEmpty { url.queryItems = query.map { URLQueryItem(name: $0.key, value: $0.value) } }
+            var request = URLRequest(url: url.url!, timeoutInterval: 12)
+            request.httpMethod = method
+            request.setValue("Bearer " + (try await validToken()), forHTTPHeaderField: "Authorization")
+            if method != "GET" {
+                request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+                request.httpBody = try JSONSerialization.data(withJSONObject: body ?? [:])
+            }
+            let (data, response) = try await load(request)
+            let why = try? JSONDecoder().decode(SpotifyJSON.Failure.self, from: data).error
+            switch response.statusCode {
+            case 200..<300: return data
+            case 401 where attempt == 0: access = nil
+            case 401: throw Problem.loggedOut
+            case 403 where why?.reason == "PREMIUM_REQUIRED": throw Problem.premium
+            case 404 where method != "GET": throw Problem.asleep
+            case 429: throw Problem.busy(Double(response.value(forHTTPHeaderField: "Retry-After") ?? "") ?? 30)
+            default: throw Problem.other(why?.message ?? "Spotify error \(response.statusCode)")
+            }
+        }
+        throw Problem.loggedOut
+    }
+
+    private func handle(_ error: Error) {
+        guard !Task.isCancelled else { return }
+        let p = error as? Problem ?? .offline
+        if p == .loggedOut { logOut() }
+        problem = p
+    }
+
+    // MARK: State
+
+    /// Seconds to wait before the next look.
+    func refresh() async -> Double {
+        guard isLoggedIn else { return 5 }
+        let mine = command
+        do {
+            let data = try await send("GET", "/me/player")
+            guard mine == command, !Task.isCancelled else { return 1 }
+            guard !data.isEmpty, let p = try? JSONDecoder().decode(SpotifyJSON.Player.self, from: data) else {
+                // 204: nothing is playing anywhere. Keep the last song on screen, the play button wakes it.
+                isPlaying = false; elsewhere = nil
+                problem = track == nil || problem == .asleep ? .asleep : nil
+                return 6
+            }
+            problem = nil
+            track = p.item.map(SpotifyJSON.track)
+            isPlaying = p.is_playing
+            shuffle = p.shuffle_state ?? false
+            elsewhere = p.device.flatMap { $0.type.lowercased() == "smartphone" ? nil : $0.name }
+            progress = (p.progress_ms ?? 0) / 1000
+            progressAt = .now
+            let left = (track?.duration ?? 0) - progress
+            return isPlaying ? max(1, min(5, left + 0.7)) : 6
+        } catch {
+            guard !Task.isCancelled else { return 1 }
+            handle(error)
+            if case .busy(let wait) = error as? Problem { return wait }
+            return 8
+        }
+    }
+
+    func loadPlaylists() async {
+        guard isLoggedIn else { return }
+        do {
+            let lists = try JSONDecoder().decode(SpotifyJSON.Lists.self, from: await send("GET", "/me/playlists", ["limit": "50"]))
+            playlists = lists.items.compactMap { $0 }.map { Playlist(id: $0.id, name: $0.name, uri: $0.uri, art: $0.images?.first.flatMap { URL(string: $0.url) }) }
+        } catch { handle(error) }
+    }
+
+    // MARK: Buttons
+
+    func playPause() async {
+        let start = !isPlaying
+        progress = position(at: .now); progressAt = .now
+        isPlaying = start
+        await run { start ? try await self.play() : try await self.quietly("PUT", "/me/player/pause") }
+    }
+    func next() async { await run { try await self.quietly("POST", "/me/player/next") } }
+    func previous() async {
+        // Like a car stereo: first press goes to the start of the song.
+        if position(at: .now) > 4 {
+            progress = 0; progressAt = .now
+            await run { _ = try await self.send("PUT", "/me/player/seek", ["position_ms": "0"]) }
+        } else { await run { try await self.quietly("POST", "/me/player/previous") } }
+    }
+    func toggleShuffle() async {
+        shuffle.toggle()
+        let on = shuffle
+        await run { _ = try await self.send("PUT", "/me/player/shuffle", ["state": on ? "true" : "false"]) }
+    }
+    func play(_ list: Playlist) async { await run { try await self.play(["context_uri": list.uri]) } }
+    func moveHere() async {
+        await run {
+            guard let phone = try await self.phone() else { throw Problem.asleep }
+            _ = try await self.send("PUT", "/me/player", body: ["device_ids": [phone], "play": true])
+        }
+    }
+
+    private func quietly(_ method: String, _ path: String) async throws { _ = try await send(method, path) }
+
+    private func play(_ body: [String: Any]? = nil) async throws {
+        do { _ = try await send("PUT", "/me/player/play", body: body) }
+        catch Problem.asleep {
+            // Spotify is open but idle: name the phone and it starts.
+            guard let phone = try await phone() else { throw Problem.asleep }
+            _ = try await send("PUT", "/me/player/play", ["device_id": phone], body: body)
+        }
+    }
+
+    private func phone() async throws -> String? {
+        let all = try JSONDecoder().decode(SpotifyJSON.Devices.self, from: await send("GET", "/me/player/devices")).devices
+        return all.first { $0.type.lowercased() == "smartphone" && $0.is_restricted != true }?.id
+    }
+
+    private func run(_ action: () async throws -> Void) async {
+        command += 1
+        let mine = command
+        do {
+            try await action()
+            problem = nil
+            // Spotify needs a moment before it reports the new state.
+            try await Task.sleep(for: .milliseconds(600))
+            if mine == command { _ = await refresh() }
+        } catch {
+            if mine == command, error as? Problem == .asleep { isPlaying = false }
+            handle(error)
+        }
+    }
+}
