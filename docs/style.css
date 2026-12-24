@@ -70,6 +70,8 @@ body:not([data-phase=idle]):not([data-phase=arrived]) #where { display: none; }
 #turn span { font-size: 20px; }
 #turn small { display: flex; gap: 6px; align-items: center; margin-top: 4px; color: #fff; font-size: 16px; font-weight: 600; }
 #turn small .ico { width: 20px; height: 20px; }
+/* Grey: this turn is the last one known, not live. */
+.trip.lost { background: #565b66; }
 #strip { display: flex; gap: 14px; align-items: center; min-height: 56px; padding: 0 18px; border-radius: 16px; font-size: 20px; text-align: left; }
 #strip b { font-size: 24px; white-space: nowrap; }
 #strip span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

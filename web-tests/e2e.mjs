@@ -97,7 +97,15 @@ const tests = {
     await button(page, "Turn voice off").tap(); await button(page, "Turn voice on").waitFor();
     await button(page, "End trip").dblclick(); await page.locator("#where").waitFor();
     if (await page.locator("#search").evaluate((d) => d.open)) await button(page, "Close search").tap();
-    await page.locator("#where").tap(); await button(page, "Fuel").tap(); await page.locator(".place").first().waitFor(); await wait(300); await shot("place-fuel"); await fits(page, "fuel");
+    await page.locator("#where").tap(); await page.locator("#query").fill("pak"); await button(page, "Fuel").tap(); await page.locator(".place").first().waitFor(); await wait(900); await shot("place-fuel"); assert.match(await page.locator("#results").innerText(), /Shell|Pertamina|SPBU/); await fits(page, "fuel");
+    await done();
+  },
+  async "lost: no GPS while driving, then back"() {
+    const { ctx, page, shot, done } = await open();
+    await pick(page, "Pakuwon Mall"); await button(page, "Go").tap(); await page.locator("#turn").waitFor();
+    assert.doesNotMatch(await page.locator("#turn b").textContent(), /GPS/);
+    await page.locator("#turn b", { hasText: "No GPS signal" }).waitFor({ timeout: 16000 }); await shot("lost-gps"); await fits(page, "no GPS");
+    await ctx.setGeolocation({ ...START, latitude: START.latitude + 1e-5 }); await page.locator("#turn b", { hasText: / m$/ }).waitFor();
     await done();
   },
   async "odd searches, no road, no signal"() {
@@ -157,6 +165,13 @@ const tests = {
     await fake("premium"); await fake("ok"); await key("Play").waitFor({ timeout: 12000 }); await fake("premium"); await key("Next song").tap(); await music.getByText("with Premium").waitFor();
     await fake("busy"); await music.getByText("slow down").waitFor({ timeout: 12000 });
     await fake("ok"); await music.getByText("slow down").waitFor({ state: "hidden", timeout: 12000 });
+    // Logging out while a token renewal is on its way must stay logged out.
+    await page.evaluate(() => { const real = window.fetch; window.fetch = async (u, o) => { const a = await real(u, o); if (String(u).includes("/api/token")) await new Promise((r) => setTimeout(r, 2500)); return a; }; });
+    const saved = await page.evaluate(() => ({ ...localStorage })); await fake("drop"); await wait(6500);
+    await button(page, "Apps").tap(); await button(page, "Settings").tap(); await button(page, "Log out of Spotify").tap(); await wait(4000);
+    assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.spotify.refresh")), null, "logged out");
+    await page.evaluate((s) => Object.assign(localStorage, s), saved); await page.evaluate((r) => localStorage.setItem("shotgun.spotify.refresh", JSON.stringify(r)), (await fake("refresh")).refresh);
+    await page.reload(); await button(page, "Music").tap(); await key("Play Macet").waitFor();
     await fake("expired"); await music.getByText("Log in to Spotify again").waitFor({ timeout: 15000 }); await button(page, "Log in").waitFor(); await shot("music-expired");
     await done();
   },

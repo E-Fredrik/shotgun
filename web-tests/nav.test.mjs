@@ -58,3 +58,39 @@ test("numbers", () => {
   assert.equal(dialable("hello"), null);
   assert.equal(dialable("javascript:alert(1)"), null);
 });
+
+/** 1 km up a divided road, U-turn, 900 m back down the other side, 10 m away. */
+const divided = () => new Tracker(route([at(0, 0), at(0, 1000), at(10, 1000), at(10, 100)], [step("depart", "straight", 1000), step("continue", "uturn", 910), step("arrive", "", 0)]));
+test("GPS error never skips a U-turn or ends the trip early", () => {
+  for (let seed = 1; seed <= 200; seed++) {
+    let s = seed * 7919; const error = (max) => ((s = (s * 16807) % 2147483647) / 2147483647 - 0.5) * 2 * max;
+    const t = divided(); let drift = 0;
+    for (let n = 0; n <= 940; n += 12) {
+      drift = Math.max(-12, Math.min(12, drift + error(4)));
+      const p = t.update(at(drift + error(4), n + error(6)));
+      assert.ok(p.step.icon.startsWith("uturn") && p.left > 800, `seed ${seed} at ${n} m: ${p.step.text}, ${Math.round(p.left)} m left`);
+    }
+  }
+});
+test("after the U-turn it follows the way back to the end", () => {
+  const t = divided(); let p;
+  for (let n = 0; n <= 1000; n += 12) p = t.update(at(0, n));
+  p = t.update(at(10, 1000));
+  for (let n = 990; n >= 110; n -= 12) p = t.update(at(10, n));
+  assert.ok(p.step.icon === "flag" && p.left < 30, JSON.stringify(p));
+});
+test("waiting just before a turn does not flip to the next one and back", () => {
+  const t = lShape(), a = new Announcer(), said = [];
+  for (let n = 0; n <= 492; n += 12) { const x = a.phrase(t.update(at(0, n)), 8); if (x) said.push(x); }
+  for (let k = 0; k < 40; k++) { const p = t.update(at(0, k % 2 ? 492 : 498)); assert.equal(p.step.text, "Turn right onto Jalan A"); const x = a.phrase(p, 0); if (x) said.push(x); }
+  assert.ok(said.length <= 3, said.join(" / "));
+});
+test("driving the route backwards is noticed", () => {
+  const t = lShape(); t.update(at(0, 400)); let p;
+  for (let n = 390; n > 250; n -= 12) p = t.update(at(0, n));
+  assert.ok(p.wrongWay);
+});
+test("GPS lost in a tunnel and found again further on", () => {
+  const t = lShape(); t.update(at(0, 100)); const p = t.update(at(200, 500));
+  assert.ok(Math.abs(t.along - 700) < 15, String(t.along)); assert.equal(p.step.text, "Turn left onto Jalan B");
+});

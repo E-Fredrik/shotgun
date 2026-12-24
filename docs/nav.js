@@ -23,7 +23,10 @@ export class Tracker {
     this.length = this.at.at(-1);
     this.duration = route.duration;
     this.along = 0;
+    this.index = 0;
+    this.last = this.mark = this.dir = null;
     const steps = route.legs.flatMap((l) => l.steps);
+    this.start = instruction(steps[0]);
     const total = steps.reduce((n, s) => n + s.distance, 0) || 1;
     let start = 0;
     this.steps = [];
@@ -37,19 +40,31 @@ export class Tracker {
   }
 
   update(here) {
-    // Look near the last position first, so a road used twice does not make it jump ahead.
-    let hit = this.#nearest(here, this.along - 60, this.along + 600);
+    // Direction of travel, from points far enough apart that GPS error does not decide it.
+    if (!this.mark) this.mark = here;
+    else if (metres(this.mark, here) > 20) { this.dir = bearing(this.mark, here); this.mark = here; }
+    // Progress can only grow by about as much as the car moved. Otherwise the far side of a divided road,
+    // a few metres away but after a U-turn, looks just as close as the right side.
+    const reach = this.last ? metres(this.last, here) * 1.5 + 25 : this.length;
+    this.last = here;
+    let hit = this.#nearest(here, this.along - 40, this.along + reach);
     if (hit.off > 40) {
       const anywhere = this.#nearest(here, 0, this.length);
       if (anywhere.off < 25) hit = anywhere;
+    } else if (hit.against) {
+      // Driving back along the road just came from: probably past a U-turn that was missed here.
+      const back = this.#nearest(here, this.along, this.along + 600);
+      if (!back.against && back.off < 25) hit = back;
     }
     if (Number.isFinite(hit.off)) this.along = hit.along;
-    let i = this.steps.findIndex((s) => s.start > this.along + 5);
-    if (i < 0) i = this.steps.length - 1;
+    // A turn stays on screen until it is behind the car. Waiting at the line must not flip between two turns.
+    while (this.index < this.steps.length - 1 && this.along > this.steps[this.index].start + 8) this.index++;
+    while (this.index > 0 && this.along < this.steps[this.index - 1].start - 40) this.index--;
+    const i = this.index;
     const step = this.steps[i], then = this.steps[i + 1];
     const left = Math.max(0, this.length - this.along);
     return {
-      index: i, step, toStep: Math.max(0, step.start - this.along), off: hit.off, point: hit.point,
+      index: i, step, toStep: Math.max(0, step.start - this.along), off: hit.off, point: hit.point, wrongWay: hit.against,
       // Two turns close together: the driver has to pick the lane for the second one now.
       then: then && then.start - step.start < 250 ? then : null,
       left, time: this.duration * left / Math.max(1, this.length), heading: this.heading(),
@@ -70,15 +85,21 @@ export class Tracker {
   }
 
   #nearest(here, from, to) {
-    let best = { off: Infinity, along: this.along, point: here };
+    let best = { off: Infinity, along: this.along, point: here, against: false }, bestCost = Infinity;
     const kx = 111195 * Math.cos(here[1] * R), ky = 111195;
     for (let i = 1; i < this.points.length; i++) {
       if (this.at[i] < from || this.at[i - 1] > to) continue;
       const [a, b] = [this.points[i - 1], this.points[i]];
       const ax = (a[0] - here[0]) * kx, ay = (a[1] - here[1]) * ky, dx = (b[0] - a[0]) * kx, dy = (b[1] - a[1]) * ky;
-      const t = Math.min(1, Math.max(0, -(ax * dx + ay * dy) / Math.max(dx * dx + dy * dy, 1e-9)));
-      const off = Math.hypot(ax + t * dx, ay + t * dy);
-      if (off < best.off) best = { off, along: this.at[i - 1] + t * (this.at[i] - this.at[i - 1]), point: [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])] };
+      const size = this.at[i] - this.at[i - 1];
+      // Stay inside the allowed stretch, also in the middle of a long straight piece.
+      const low = Math.max(0, (from - this.at[i - 1]) / Math.max(1e-9, size)), high = Math.min(1, (to - this.at[i - 1]) / Math.max(1e-9, size));
+      const t = Math.min(high, Math.max(low, -(ax * dx + ay * dy) / Math.max(dx * dx + dy * dy, 1e-9)));
+      const off = Math.hypot(ax + t * dx, ay + t * dy), along = this.at[i - 1] + t * size;
+      const turn = this.dir == null ? 0 : Math.abs((bearing(a, b) - this.dir + 540) % 360 - 180);
+      const against = turn > 120;
+      const cost = off + (against ? 30 : 0) + 0.05 * Math.abs(along - this.along);
+      if (cost < bestCost) { bestCost = cost; best = { off, along, against, point: [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])] }; }
     }
     return best;
   }
@@ -94,6 +115,7 @@ export function instruction(s) {
   const road = s.name || s.ref || "";
   const onto = road ? ` onto ${road}` : "", toward = signs ? ` toward ${signs}` : onto;
   switch (m.type) {
+    case "depart": return `Head ${["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"][Math.round((m.bearing_after ?? 0) / 45) % 8]}${road ? ` on ${road}` : ""}`;
     case "arrive": return "Arrive at your destination";
     case "roundabout": case "rotary": case "roundabout turn":
       return m.exit ? `At the roundabout take the ${nth(m.exit)} exit${toward}` : `Go through the roundabout${toward}`;

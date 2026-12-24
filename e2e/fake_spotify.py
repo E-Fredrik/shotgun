@@ -41,6 +41,8 @@ class H(BaseHTTPRequestHandler):
         raw = self.rfile.read(int(self.headers.get("Content-Length") or 0)); base = f"http://{self.headers['Host']}"
         if u.path == "/test/log": return self.out(200, S["log"])
         if u.path == "/test/reset": reset(); return self.out(200, {})
+        if u.path == "/test/refresh": return self.out(200, {"refresh": S["refresh"]})
+        if u.path == "/test/drop": S["tokens"].clear(); return self.out(200, {})
         if u.path.startswith("/test/"):
             S["mode"] = u.path[6:]
             if S["mode"] in ("asleep", "idle"): S["playing"] = False

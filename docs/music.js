@@ -50,6 +50,8 @@ async function token(form) {
   if (r.status >= 400 && r.status < 500 && r.status !== 429) throw new Problem("loggedOut");
   if (!r.ok) throw new Problem("offline");
   const t = await r.json();
+  // Logged out while this was on its way: do not log in again behind the user's back.
+  if (form.refresh_token && store.get("spotify.refresh") !== form.refresh_token) throw new Problem("loggedOut");
   if (t.refresh_token) store.set("spotify.refresh", t.refresh_token);
   access = { token: t.access_token, until: Date.now() + (t.expires_in - 60) * 1000 };
   return access.token;
@@ -81,7 +83,8 @@ async function send(method, path, query, body) {
 
 function failed(e) {
   const kind = e instanceof Problem ? e.kind : "offline";
-  if (kind === "loggedOut") { store.set("spotify.refresh", null); access = null; Object.assign(s, { track: null, playing: false, lists: [], elsewhere: null }); }
+  if (kind === "loggedOut" && !loggedIn()) return;
+  if (kind === "loggedOut") { store.set("spotify.refresh", null); access = null; Object.assign(s, { track: null, playing: false, lists: [], listsLoaded: false, elsewhere: null }); }
   if (kind === "asleep") s.playing = false;
   s.problem = kind;
   render();
@@ -106,7 +109,7 @@ async function refresh() {
 async function poll() {
   clearTimeout(timer);
   if (document.hidden || !loggedIn()) return;
-  if (!s.lists.length) loadLists();
+  if (!s.listsLoaded) loadLists();
   const wait = await refresh();
   clearTimeout(timer);
   timer = setTimeout(poll, wait * 1000);
@@ -116,6 +119,7 @@ async function loadLists() {
   try {
     const { items } = await send("GET", "/me/playlists", { limit: 50 });
     s.lists = items.filter(Boolean).map((l) => ({ name: l.name, uri: l.uri, art: l.images?.[0]?.url }));
+    s.listsLoaded = true;
     renderLists();
   } catch {}
 }

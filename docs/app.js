@@ -42,12 +42,20 @@ async function choose(place) {
 }
 
 async function findRoutes(from, to, alternatives) {
+  // Start the way the car is already driving. Some places cannot, so then without it.
+  if (speed > 2 && here.heading != null) {
+    const ahead = await askRoutes(from, to, alternatives, `&bearings=${Math.round(here.heading) % 360},60;`).catch(() => null);
+    if (ahead) return ahead;
+  }
+  return askRoutes(from, to, alternatives, "");
+}
+async function askRoutes(from, to, alternatives, extra) {
   const pair = [from, to].map((p) => p.map((n) => n.toFixed(6)).join(",")).join(";");
   let offline = true;
   // Two free servers with the same answers. The second one is the spare.
   for (const base of ["https://router.project-osrm.org/route/v1/driving/", "https://routing.openstreetmap.de/routed-car/route/v1/driving/"]) {
     try {
-      const r = await fetch(`${base}${pair}?overview=full&geometries=geojson&steps=true&alternatives=${alternatives}`, { signal: AbortSignal.timeout(10000) });
+      const r = await fetch(`${base}${pair}?overview=full&geometries=geojson&steps=true&alternatives=${alternatives}${extra}`, { signal: AbortSignal.timeout(10000) });
       const j = await r.json();
       // The server moves far-off points to the nearest road. Across a sea that is no real answer.
       if (j.code === "NoRoute" || (j.code === "Ok" && j.waypoints.some((w) => w.distance > 5000))) { offline = false; break; }
@@ -60,8 +68,9 @@ async function findRoutes(from, to, alternatives) {
 function start() {
   announcer = new Announcer();
   // iOS only lets a page speak after a tap, and this is that tap.
-  say("Starting");
-  set("driving", { tracker: new Tracker(trip.routes[trip.chosen]), off: 0, rerouting: false });
+  const tracker = new Tracker(trip.routes[trip.chosen]);
+  say(tracker.start);
+  set("driving", { tracker, off: 0, rerouting: false });
   if (here) follow();
   keepAwake();
 }
@@ -77,7 +86,9 @@ function follow() {
     store.set("car", { at: here.at, when: Date.now() });
     return set("arrived", { routes: [], tracker: null, now: null });
   }
-  trip.off = p.off > 50 && here.accuracy < 50 ? trip.off + 1 : 0;
+  // Off the road counts fully, driving the route backwards counts half: a U-turn looks like that for a moment.
+  if (here.accuracy > 50 || (p.off <= 50 && !p.wrongWay)) trip.off = 0;
+  else trip.off += p.off > 50 ? 1 : 0.5;
   if (trip.off >= 3) reroute();
   else if (onRoute) { const text = announcer.phrase(p, speed); if (text) say(text); }
   renderTurn();
@@ -113,14 +124,19 @@ if ("geolocation" in navigator) {
     const at = [p.coords.longitude, p.coords.latitude], before = here;
     denied = false;
     speed = Math.max(0, p.coords.speed ?? 0);
-    here = { at, accuracy: p.coords.accuracy };
-    if (Number.isFinite(p.coords.heading) && speed > 1) course = p.coords.heading;
+    const heading = Number.isFinite(p.coords.heading) && speed > 1 ? p.coords.heading : null;
+    here = { at, accuracy: p.coords.accuracy, heading, when: Date.now() };
+    if (heading != null) course = heading;
     $("#speed").hidden = p.coords.speed == null;
     $("#speed b").textContent = Math.round(speed * 3.6);
     if (!before && trip.phase === "idle") map.jumpTo({ center: at, zoom: 15 });
     follow(); draw(); aim(false);
-  }, (e) => { if (e.code === 1) { denied = true; here = null; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
+  }, (e) => { if (e.code === 1) { denied = true; here = null; $("#speed").hidden = true; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
 } else denied = true;
+
+/** Old positions must not look like live guidance. */
+const lost = () => denied || !here || Date.now() - here.when > 10000;
+setInterval(() => { if (trip.phase === "driving") renderTurn(); }, 2000);
 
 async function firstFix() {
   for (let i = 0; i < 50 && !here && !denied; i++) await new Promise((r) => setTimeout(r, 200));
@@ -159,12 +175,12 @@ $("#centre").onclick = () => { following = true; $("#centre").hidden = true; aim
 
 const me = new maplibregl.Marker({ element: el(".me") }), goal = new maplibregl.Marker({ color: "#d4167f" });
 const carMark = new maplibregl.Marker({ element: el(".car", {}, ico("drive")), rotationAlignment: "map", pitchAlignment: "viewport" });
+const NONE = [];
 function draw() {
   if (!map) return;
   if (map.getSource("route")) {
-    const route = trip.routes[trip.chosen]?.geometry.coordinates ?? [], other = trip.phase === "preview" ? trip.routes[trip.chosen ? 0 : 1]?.geometry.coordinates ?? [] : [];
-    const key = trip.request + ":" + trip.chosen + ":" + route.length + other.length;
-    if (map.getSource("route").key !== key) { map.getSource("other").setData(line(other)); map.getSource("edge").setData(line(route)); map.getSource("route").setData(line(route)); map.getSource("route").key = key; }
+    const route = trip.routes[trip.chosen]?.geometry.coordinates ?? NONE, other = trip.phase === "preview" ? trip.routes[trip.chosen ? 0 : 1]?.geometry.coordinates ?? NONE : NONE;
+    if (map.getSource("route").shown !== route || map.getSource("other").shown !== other) { map.getSource("other").setData(line(other)); map.getSource("edge").setData(line(route)); map.getSource("route").setData(line(route)); map.getSource("route").shown = route; map.getSource("other").shown = other; }
   }
   trip.place && trip.phase !== "idle" ? goal.setLngLat(trip.place.at).addTo(map) : goal.remove();
   const driving = trip.phase === "driving";
@@ -191,13 +207,20 @@ new ResizeObserver(() => { map.resize(); aim(); }).observe($("#pane"));
 const googleMaps = (p) => "https://www.google.com/maps/dir/?" + new URLSearchParams({ api: 1, destination: `${p.at[1]},${p.at[0]}`, travelmode: "driving", dir_action: "navigate" });
 const arrival = () => new Date(Date.now() + trip.now.time * 1000).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
 
+function turnTitle(p) {
+  if (denied) return "Location is off";
+  if (lost()) return "No GPS signal";
+  return trip.rerouting ? "New route" : distance(p.toStep);
+}
+
 function renderTurn() {
   const p = trip.now, on = trip.phase === "driving" && !!p;
   $("#turn").hidden = $("#strip").hidden = !on;
   if (!on) return;
   for (const box of [$("#turn"), $("#strip")]) {
     setIcon($(".ico", box), p.step.icon);
-    $("b", box).textContent = trip.rerouting ? "New route" : distance(p.toStep);
+    $("b", box).textContent = turnTitle(p);
+    box.classList.toggle("lost", lost());
     $("span", box).textContent = p.step.text;
   }
   const then = $("#turn small");
@@ -254,7 +277,7 @@ function openSearch(title, done = choose) {
   $("#search").showModal(); $("#query").focus();
 }
 $("#where").onclick = () => openSearch("Where to?");
-$("#near").replaceChildren(...NEAR.map(([name, tag]) => el("button.soft", { onclick: () => { $("#query").blur(); if (here) look(`reverse?lat=${here.at[1]}&lon=${here.at[0]}&radius=25&limit=15&osm_tag=${tag}`, name); else results([], "Your position is not known yet."); } }, name)));
+$("#near").replaceChildren(...NEAR.map(([name, tag]) => el("button.soft", { onclick: () => { clearTimeout(typing); $("#query").value = ""; $("#query").blur(); if (here) look(`reverse?lat=${here.at[1]}&lon=${here.at[0]}&radius=25&limit=15&osm_tag=${tag}`, name); else results([], "Your position is not known yet."); } }, name)));
 $("#query").addEventListener("input", () => { clearTimeout(typing); looking?.abort(); const q = $("#query").value.trim(); if (q.length < 2) return results(store.get("recents", [])); typing = setTimeout(() => find(q), 350); });
 $("#query").addEventListener("keydown", (e) => { if (e.key === "Enter") { clearTimeout(typing); const q = $("#query").value.trim(); if (q.length > 1) find(q); $("#query").blur(); } });
 function find(q) {
@@ -266,13 +289,14 @@ async function look(path, words) {
   looking?.abort();
   const mine = (looking = new AbortController());
   results([], "Searching");
+  const late = setTimeout(() => { mine.late = true; mine.abort(); }, 10000);
   try {
-    const r = await fetch("https://photon.komoot.io/" + path, { signal: AbortSignal.any([mine.signal, AbortSignal.timeout(10000)]) });
+    const r = await fetch("https://photon.komoot.io/" + path, { signal: mine.signal });
     if (!r.ok) throw 0;
     const { features } = await r.json();
     if (mine !== looking) return;
     results(features.map(({ properties: p, geometry }) => ({ name: p.name || p.street || p.city || "Unnamed place", detail: [...new Set([p.street, p.district, p.city, p.state].filter(Boolean))].filter((x) => x !== p.name).slice(0, 3).join(", "), at: geometry.coordinates })), `No place found for "${words}"`);
-  } catch { if (mine === looking && !mine.signal.aborted) results([], "Search did not work. Check your internet connection."); }
+  } catch { if (mine === looking && (mine.late || !mine.signal.aborted)) results([], "Search did not work. Check your internet connection."); } finally { clearTimeout(late); }
 }
 function results(places, empty = "") {
   $("#results").replaceChildren(...(places.length ? places.map((p) => el("button.card.tile.place", { onclick: () => { $("#search").close(); picked(p); } }, ico("pin"),
