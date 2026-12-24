@@ -69,7 +69,9 @@ struct DrivePage: View {
             }
             .buttonStyle(Press())
         case .driving:
-            if let g = nav.guidance { TurnCard(guidance: g, rerouting: nav.rerouting) }
+            if let g = nav.guidance {
+                TimelineView(.periodic(from: .now, by: 2)) { TurnCard(guidance: g, rerouting: nav.rerouting, trouble: nav.trouble(at: $0.date)) }
+            }
         case .loading, .preview, .failed: EmptyView()
         }
     }
@@ -168,36 +170,52 @@ struct AppleMap: View {
 struct TurnCard: View {
     let guidance: Guidance
     let rerouting: Bool
+    let trouble: String?
     var body: some View {
         HStack(spacing: 16) {
             Image(systemName: rerouting ? "arrow.triangle.2.circlepath" : guidance.symbol).font(.system(size: 46, weight: .bold)).frame(width: 60)
             VStack(alignment: .leading, spacing: 0) {
-                Text(rerouting ? "New route" : Format.distance(guidance.distance)).font(.system(size: 34, weight: .bold)).monospacedDigit()
+                Text(title).font(.system(size: 34, weight: .bold)).monospacedDigit()
                 Text(guidance.instruction).font(.system(size: 20, weight: .semibold)).lineLimit(2).minimumScaleFactor(0.8)
+                if let then = guidance.then, !rerouting {
+                    HStack(spacing: 6) {
+                        Text("then")
+                        Image(systemName: then.symbol)
+                        Text(then.instruction).lineLimit(1)
+                    }
+                    .font(.system(size: 16, weight: .semibold)).padding(.top, 3)
+                }
             }
             Spacer(minLength: 0)
         }
         .foregroundStyle(.white)
         .padding(.horizontal, 14).padding(.vertical, 10)
-        .background(Color.trip, in: .rect(cornerRadius: 14))
+        // Grey: this turn is the last one known, not live.
+        .background(trouble == nil ? Color.trip : Color.stale, in: .rect(cornerRadius: 14))
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("turn")
+    }
+
+    private var title: String {
+        if let trouble { return trouble }
+        return rerouting ? "New route" : Format.distance(guidance.distance)
     }
 }
 
 /// The next turn in one line, for every page that is not the map.
 struct TurnStrip: View {
     let guidance: Guidance
+    let trouble: String?
     var body: some View {
         HStack(spacing: 14) {
             Image(systemName: guidance.symbol).font(.system(size: 26, weight: .bold))
-            Text(Format.distance(guidance.distance)).font(.system(size: 24, weight: .bold)).monospacedDigit().fixedSize()
+            Text(trouble ?? Format.distance(guidance.distance)).font(.system(size: 24, weight: .bold)).monospacedDigit().fixedSize()
             Text(guidance.instruction).font(.system(size: 20, weight: .semibold)).lineLimit(1)
             Spacer(minLength: 0)
         }
         .foregroundStyle(.white)
         .padding(.horizontal, 18).frame(height: 56)
-        .background(Color.trip, in: .rect(cornerRadius: 16))
+        .background(trouble == nil ? Color.trip : Color.stale, in: .rect(cornerRadius: 16))
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("turnStrip")
     }
@@ -210,22 +228,34 @@ struct TripCard: View {
         Panel {
             VStack(spacing: 6) {
                 VStack(spacing: 0) {
-                    Text(Date.now.addingTimeInterval(guidance.remainingTime), format: .dateTime.hour(.twoDigits(amPM: .omitted)).minute())
+                    Text(Date.now.addingTimeInterval(guidance.remainingTime), format: .dateTime.hour(.twoDigits(amPM: .omitted)).minute(.twoDigits))
                         .font(.system(size: 32, weight: .bold)).monospacedDigit()
                     Text("\(Format.duration(guidance.remainingTime)) · \(Format.distance(guidance.remainingDistance))")
                         .font(.system(size: 16, weight: .medium)).foregroundStyle(.white.opacity(0.75)).lineLimit(1).minimumScaleFactor(0.7)
                 }
                 .accessibilityElement(children: .combine)
                 .accessibilityLabel("Arrive in \(Format.duration(guidance.remainingTime)), \(Format.distance(guidance.remainingDistance)) left")
-                Button { nav.end() } label: {
-                    Text("End").font(.system(size: 20, weight: .bold)).frame(maxWidth: .infinity, minHeight: 52)
-                        .background(.white.opacity(0.14), in: .rect(cornerRadius: 12))
+                HStack(spacing: 8) {
+                    ShareLink(item: message) {
+                        Image(systemName: "square.and.arrow.up").font(.system(size: 20, weight: .bold)).foregroundStyle(.white)
+                            .frame(maxWidth: .infinity, minHeight: 52).background(.white.opacity(0.14), in: .rect(cornerRadius: 12))
+                    }
+                    .accessibilityLabel("Share arrival time")
+                    Button { nav.end() } label: {
+                        Text("End").font(.system(size: 20, weight: .bold)).frame(maxWidth: .infinity, minHeight: 52)
+                            .background(.white.opacity(0.14), in: .rect(cornerRadius: 12))
+                    }
+                    .accessibilityLabel("End trip")
                 }
                 .buttonStyle(Press())
-                .accessibilityLabel("End trip")
             }
             .padding(10)
         }
+    }
+
+    private var message: String {
+        let time = Date.now.addingTimeInterval(guidance.remainingTime).formatted(.dateTime.hour(.twoDigits(amPM: .omitted)).minute(.twoDigits))
+        return "On my way to \(nav.phase.place?.name ?? "you"). I should arrive around \(time)."
     }
 }
 

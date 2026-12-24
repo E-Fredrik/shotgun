@@ -46,8 +46,12 @@ struct Dash: View {
             layout {
                 if wide, !settings.driverOnRight { Dock(page: $page, wide: true) }
                 VStack(spacing: 8) {
+                    if let since = nav.calls.since { CallStrip(since: since) }
                     if page != .drive, let guidance = nav.guidance {
-                        Button { page = .drive } label: { TurnStrip(guidance: guidance) }.buttonStyle(Press())
+                        Button { page = .drive } label: {
+                            TimelineView(.periodic(from: .now, by: 2)) { TurnStrip(guidance: guidance, trouble: nav.trouble(at: $0.date)) }
+                        }
+                        .buttonStyle(Press())
                     }
                     ZStack {
                         // The map stays alive behind the other pages so guidance never restarts.
@@ -95,7 +99,7 @@ struct Dock: View {
             // In portrait the status bar already shows the time.
             if wide {
                 TimelineView(.everyMinute) { now in
-                    Text(now.date, format: .dateTime.hour(.twoDigits(amPM: .omitted)).minute())
+                    Text(now.date, format: .dateTime.hour(.twoDigits(amPM: .omitted)).minute(.twoDigits))
                         .font(.system(size: 20, weight: .semibold)).monospacedDigit().fixedSize()
                 }
                 .frame(minWidth: 68, minHeight: 36)
@@ -124,6 +128,7 @@ extension Color {
     static let panel = Color(red: 0.13, green: 0.14, blue: 0.165)
     /// Only for where you are going: route, turns, Go. No road or traffic colour looks like it.
     static let trip = Color.accentColor
+    static let stale = Color(red: 0.34, green: 0.36, blue: 0.40)
 }
 
 /// Big touch targets that answer at once.

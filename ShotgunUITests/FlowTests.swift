@@ -45,6 +45,16 @@ import XCTest
         XCTFail("Never happened: \(what)", file: file, line: line)
     }
 
+    /// The button with this name that a finger can reach now. The map page stays alive behind the others with its own player.
+    func hit(_ name: String) -> XCUIElement {
+        let all = app.buttons.matching(NSPredicate(format: "label == %@", name))
+        for _ in 0..<40 {
+            if let found = all.allElementsBoundByIndex.first(where: { $0.isHittable }) { return found }
+            Thread.sleep(forTimeInterval: 0.25)
+        }
+        return all.firstMatch
+    }
+
     func text(_ part: String) -> XCUIElement { app.staticTexts.matching(NSPredicate(format: "label CONTAINS[c] %@", part)).firstMatch }
 
     func search(_ words: String) {
@@ -62,7 +72,7 @@ import XCTest
         app.buttons["Log in"].tap()
         let go = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Continue"]
         see(go); go.tap()
-        see(app.buttons["Pause"].firstMatch, 20)
+        see(hit("Pause"), 20)
     }
 
     func dial(_ c: CLLocationCoordinate2D, _ d: CLLocationCoordinate2D) -> Double {
@@ -220,6 +230,32 @@ final class CarTests: Flow {
         app.buttons["Drive"].tap(); shot("car-dock-left")
     }
 
+    func testKeypadHandsFreeAndCallStrip() async throws {
+        launch()
+        app.buttons["Calls"].tap()
+        app.buttons["Keypad"].tap()
+        XCTAssertFalse(app.buttons["Call"].isEnabled, "Nothing typed yet")
+        for d in ["1", "1", "9"] { app.buttons[d].tap() }
+        app.buttons["Delete"].tap(); app.buttons["2"].tap()
+        see(app.staticTexts["112"]); XCTAssertTrue(app.buttons["Call"].isEnabled); shot("car-keypad")
+        app.buttons["Close"].tap()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Hands-free'")).firstMatch.tap()
+        see(text("Announce Calls")); shot("car-handsfree"); app.buttons["Close"].tap()
+        app.terminate()
+        app.launchArguments = ["-reset", "-oncall"]; app.launch()
+        see(app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'On a call'")).firstMatch); shot("car-on-a-call")
+    }
+
+    func testNearbyFuelAndParkedCar() async throws {
+        launch()
+        app.buttons["Where to?"].tap()
+        app.buttons["Fuel"].tap()
+        see(app.buttons["place"].firstMatch, 20); shot("car-fuel")
+        app.buttons["Close search"].tap()
+        app.buttons["Apps"].tap(); app.buttons["Save parking"].tap()
+        see(app.buttons["Find my car"]); shot("car-parked")
+    }
+
     func testAddAndRemoveACaller() async throws {
         launch(landscape: false)
         app.buttons["Calls"].tap()
@@ -275,11 +311,11 @@ final class MusicTests: Flow {
         XCTAssertFalse(app.buttons["Log in"].isEnabled, "No Client ID yet")
         try await logIn()
         see(app.buttons["Play Macet"]); try await Task.sleep(for: .seconds(1)); shot("music-playing")
-        app.buttons["Pause"].firstMatch.tap()
-        see(app.buttons["Play"].firstMatch, 3)
+        hit("Pause").tap()
+        XCTAssertTrue(hit("Play").isHittable)
         try await until(12, "pause reached Spotify") { try await calls().contains("/me/player/pause") }
-        app.buttons["Play"].firstMatch.tap(); see(app.buttons["Pause"].firstMatch, 3)
-        app.buttons["Next song"].firstMatch.tap()
+        hit("Play").tap(); XCTAssertTrue(hit("Pause").isHittable)
+        hit("Next song").tap()
         see(text("A Very Long Song Title")); shot("music-long-title")
         app.buttons["Shuffle"].tap()
         try await until(12, "shuffle on") { app.buttons["Shuffle"].value as? String == "On" }
@@ -289,30 +325,30 @@ final class MusicTests: Flow {
         XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("music-card-portrait")
         app.buttons["Music"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-portrait")
         launch(reset: false)
-        see(app.buttons["Pause"].firstMatch, 15)
+        see(hit("Pause"), 15)
     }
 
     func testSpotifyAsleepIdleOrOnAnotherDevice() async throws {
         launch(); try await logIn()
         try await fake("asleep")
-        app.buttons["Pause"].firstMatch.tap()
-        see(app.buttons["Open Spotify"].firstMatch, 15); shot("music-asleep")
+        hit("Pause").tap()
+        see(hit("Open Spotify"), 15); shot("music-asleep")
         try await Task.sleep(for: .seconds(8))
-        XCTAssertTrue(app.buttons["Open Spotify"].firstMatch.exists, "The hint must stay until Spotify wakes up")
+        XCTAssertTrue(hit("Open Spotify").isHittable, "The hint must stay until Spotify wakes up")
         try await fake("reset-keep")
         try await fake("computer")
         let move = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Move to this phone'")).firstMatch
         see(move, 15); shot("music-on-computer"); move.tap()
         try await until(12, "no longer on the computer") { !move.exists }
         try await fake("idle")
-        see(app.buttons["Play"].firstMatch, 12); app.buttons["Play"].firstMatch.tap()
-        try await until(12, "playing on the phone again") { app.buttons["Pause"].firstMatch.exists }
+        see(hit("Play"), 12); hit("Play").tap()
+        XCTAssertTrue(hit("Pause").isHittable)
     }
 
     func testBusyPremiumOfflineAndExpired() async throws {
         launch(); try await logIn()
         try await fake("premium")
-        app.buttons["Next song"].firstMatch.tap(); see(text("Premium"), 6); shot("music-premium")
+        hit("Next song").tap(); see(text("Premium"), 6); shot("music-premium")
         try await fake("busy"); see(text("slow down"), 15)
         try await fake("down"); see(text("No connection to Spotify"), 25); shot("music-offline")
         try await fake("ok"); see(app.staticTexts["Night Drive to Suramadu"].firstMatch, 25)

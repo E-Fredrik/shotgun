@@ -42,6 +42,15 @@ private func lShape() -> RouteTracker {
 }
 
 @Test func `arrows match the shape of the road`() {
+    let near = RouteTracker(steps: [("", [at(0, 0), at(0, 15)]), ("Turn right", [at(0, 15), at(300, 15)])])!
+    #expect(near.symbol(for: 0, driveOnLeft: true) == "arrow.turn.up.right", "a turn just after the start is still a turn")
+    #expect(divided().symbol(for: 0, driveOnLeft: true) == "arrow.uturn.right")
+    #expect(divided().symbol(for: 0, driveOnLeft: false) == "arrow.uturn.left")
+    // Words and arrow must agree even where the road shape says nothing.
+    func only(_ text: String) -> String { RouteTracker(steps: [(text, [at(0, 0), at(0, 300)])])!.symbol(for: 0, driveOnLeft: true) }
+    #expect(only("Turn right onto Jalan A") == "arrow.turn.up.right")
+    #expect(only("Keep left") == "arrow.up.left")
+    #expect(only("Proceed to Jalan A") == "arrow.up")
     let r = lShape()
     #expect(r.symbol(for: 0, driveOnLeft: true) == "arrow.turn.up.right")
     #expect(r.symbol(for: 1, driveOnLeft: true) == "arrow.turn.up.left")
@@ -76,4 +85,55 @@ func `turn angle to arrow`(angle: Double, symbol: String) { #expect(RouteTracker
     #expect(Format.duration(3600) == "1 h")
     #expect(Format.duration(5400) == "1 h 30 min")
     #expect(Format.clock(245) == "4:05")
+}
+
+@Test func `a second turn close behind is announced together`() {
+    let r = RouteTracker(steps: [("", [at(0, 0), at(0, 500)]), ("Turn right", [at(0, 500), at(100, 500)]), ("Turn left", [at(100, 500), at(100, 900)])])!
+    #expect(r.closeFollower(of: 0) == 1)
+    #expect(r.closeFollower(of: 1) == nil, "400 m to the finish is not close")
+    var a = Announcer()
+    #expect(a.phrase(step: 0, instruction: "Turn right", distance: 200, speed: 10, then: "Turn left") == "In 200 metres, Turn right, then Turn left")
+}
+
+/// 1 km up a divided road, U-turn, 900 m back down the other side, 10 m away.
+private func divided() -> RouteTracker {
+    RouteTracker(steps: [("", [at(0, 0), at(0, 1000)]), ("Make a U-turn", [at(0, 1000), at(10, 1000), at(10, 100)])])!
+}
+
+@Test func `GPS error never skips a U-turn or ends the trip early`() {
+    for seed in 1...200 {
+        var s = seed * 7919
+        func error(_ most: Double) -> Double { s = (s * 16807) % 2_147_483_647; return (Double(s) / 2_147_483_647 - 0.5) * 2 * most }
+        var r = divided(), drift = 0.0
+        for n in stride(from: 0.0, through: 940, by: 12) {
+            drift = max(-12, min(12, drift + error(4)))
+            let p = r.update(at(drift + error(4), n + error(6)))
+            #expect(p.step == 0 && p.remaining > 800, "seed \(seed) at \(n) m")
+        }
+    }
+}
+
+@Test func `after the U-turn it follows the way back`() {
+    var r = divided()
+    for n in stride(from: 0.0, through: 1000, by: 12) { _ = r.update(at(0, n)) }
+    var p = r.update(at(10, 1000))
+    for n in stride(from: 990.0, through: 110, by: -12) { p = r.update(at(10, n)) }
+    #expect(p.step == 1 && p.remaining < 30)
+}
+
+@Test func `waiting just before a turn keeps showing that turn`() {
+    var r = lShape(), a = Announcer(), said = 0
+    for n in stride(from: 0.0, through: 492, by: 12) { let p = r.update(at(0, n)); if a.phrase(step: p.step, instruction: "x", distance: p.toStep, speed: 8) != nil { said += 1 } }
+    for k in 0..<40 {
+        let p = r.update(at(0, k % 2 == 0 ? 492 : 498))
+        #expect(p.step == 0)
+        if a.phrase(step: p.step, instruction: "x", distance: p.toStep, speed: 0) != nil { said += 1 }
+    }
+    #expect(said <= 3)
+}
+
+@Test func `driving the route backwards is noticed`() {
+    var r = lShape(), p = r.update(at(0, 400))
+    for n in stride(from: 390.0, to: 250, by: -12) { p = r.update(at(0, n)) }
+    #expect(p.wrongWay)
 }

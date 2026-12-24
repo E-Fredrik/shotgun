@@ -19,7 +19,8 @@ The name is the front passenger seat: the one who handles the map and the music.
 - **Map and turns.** Search, pick a route, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
 - **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
 - **Spotify.** Cover, play, pause, skip, shuffle and your playlists. Needs Spotify Premium.
-- **Calls and apps.** People you call often, plus Google Maps, Waze, WhatsApp, YouTube Music and others when they are installed.
+- **Handy on the road.** Nearby fuel, parking, food and toilets, the next two turns when they are close together, share your arrival time, find your parked car.
+- **Calls and apps.** People you call often and a keypad. iOS does not let apps answer calls, so the Calls page shows the iPhone settings for answering by voice. Plus Google Maps, Waze, WhatsApp, YouTube Music and others when they are installed.
 - **Made for a mount.** Landscape or portrait, the screen stays on, light map by day and dark by night, and the dock sits on the driver's side (right by default, change it in Settings).
 
 ## Two versions
@@ -57,7 +58,7 @@ The Spotify login is kept in the iPhone's Keychain. It is never in this repo.
 - Turns inside Shotgun use Apple's map data. Google only allows its own turns inside other apps with a paid-account API key, so those open in the Google Maps app.
 - This is not Apple CarPlay and it does not talk to the car. Sound goes through whatever the phone is connected to.
 - iOS does not let one app show another app inside it. Opening Google Maps or WhatsApp leaves Shotgun. The voice keeps guiding, and the back link at the top left returns you.
-- Set your route before you drive.
+- Set your route before you drive. Road signs win over the app.
 
 ## Tests
 

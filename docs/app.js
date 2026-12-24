@@ -125,7 +125,7 @@ if ("geolocation" in navigator) {
     denied = false;
     speed = Math.max(0, p.coords.speed ?? 0);
     const heading = Number.isFinite(p.coords.heading) && speed > 1 ? p.coords.heading : null;
-    here = { at, accuracy: p.coords.accuracy, heading, when: Date.now() };
+    here = { at, accuracy: p.coords.accuracy, heading, when: Date.now(), standing: p.coords.speed != null && p.coords.speed < 1 };
     if (heading != null) course = heading;
     $("#speed").hidden = p.coords.speed == null;
     $("#speed b").textContent = Math.round(speed * 3.6);
@@ -135,7 +135,8 @@ if ("geolocation" in navigator) {
 } else denied = true;
 
 /** Old positions must not look like live guidance. */
-const lost = () => denied || !here || Date.now() - here.when > 10000;
+// Standing still, the last position stays true for a while. Moving, it is wrong within seconds.
+const lost = () => denied || !here || Date.now() - here.when > (here.standing ? 60000 : 10000);
 setInterval(() => { if (trip.phase === "driving") renderTurn(); }, 2000);
 
 async function firstFix() {

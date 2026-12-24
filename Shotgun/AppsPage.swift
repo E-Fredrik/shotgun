@@ -1,4 +1,3 @@
-import ContactsUI
 import SwiftUI
 
 struct Launcher: Identifiable {
@@ -24,21 +23,31 @@ struct Launcher: Identifiable {
     static var installed: [Launcher] { all.filter { UIApplication.shared.canOpenURL($0.url) } }
 
     /// Starts navigation in the Google Maps app, or on Google's website when the app is missing. Needs no key.
-    static func googleMaps(to place: Place) -> URL {
+    static func googleMaps(to place: Place, mode: String = "driving") -> URL {
         var url = URLComponents(string: "https://www.google.com/maps/dir/")!
-        url.queryItems = ["api": "1", "destination": "\(place.latitude),\(place.longitude)", "travelmode": "driving", "dir_action": "navigate"]
+        url.queryItems = ["api": "1", "destination": "\(place.latitude),\(place.longitude)", "travelmode": mode, "dir_action": "navigate"]
             .map { URLQueryItem(name: $0.key, value: $0.value) }
         return url.url!
     }
 }
 
 struct AppsPage: View {
+    @Environment(Settings.self) private var settings
+    @Environment(NavModel.self) private var nav
     @State private var settingsOpen = false
     @State private var apps: [Launcher] = []
     var body: some View {
         ScrollView {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 12)], spacing: 16) {
                 ForEach(apps) { app in tile(app.name, app.symbol, app.color) { UIApplication.shared.open(app.url) } }
+                if let here = nav.location?.coordinate {
+                    tile("Save parking", "parkingsign", .init(red: 0.42, green: 0.25, blue: 0.76)) {
+                        settings.car = Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude)
+                    }
+                }
+                if let car = settings.car {
+                    tile("Find my car", "figure.walk", .init(red: 0.42, green: 0.25, blue: 0.76)) { UIApplication.shared.open(Launcher.googleMaps(to: car, mode: "walking")) }
+                }
                 tile("Settings", "gearshape.fill", .init(white: 0.36)) { settingsOpen = true }
             }
             .padding(.vertical, 12)
@@ -56,69 +65,6 @@ struct AppsPage: View {
             .foregroundStyle(.white).frame(maxWidth: .infinity)
         }
         .buttonStyle(Press())
-    }
-}
-
-struct CallsPage: View {
-    @Environment(Settings.self) private var settings
-    @State private var editing = false
-    var body: some View {
-        ScrollView {
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 220), spacing: 8)], spacing: 8) {
-                ForEach(settings.callers) { caller in
-                    Button {
-                        if editing { settings.callers.removeAll { $0 == caller } }
-                        else if let url = caller.url { UIApplication.shared.open(url) }
-                    } label: { row(caller.name, editing ? "minus.circle.fill" : "phone.fill", detail: caller.number) }
-                    .buttonStyle(Press())
-                    .accessibilityLabel(editing ? "Remove \(caller.name)" : "Call \(caller.name)")
-                }
-                Button { ContactPicker.shared.pick { new in if !settings.callers.contains(new) { settings.callers.append(new) } } } label: {
-                    row("Add a person", "plus", detail: settings.callers.isEmpty ? "One tap to call them from here" : nil)
-                }
-                .buttonStyle(Press())
-                if !settings.callers.isEmpty {
-                    Button { editing.toggle() } label: { row(editing ? "Done" : "Remove people", editing ? "checkmark" : "pencil", detail: nil) }.buttonStyle(Press())
-                }
-            }
-            .padding(.vertical, 4)
-        }
-    }
-
-    private func row(_ title: String, _ symbol: String, detail: String?) -> some View {
-        HStack(spacing: 14) {
-            Image(systemName: symbol).font(.system(size: 22, weight: .bold)).frame(width: 30)
-            VStack(alignment: .leading, spacing: 1) {
-                Text(title).font(.system(size: 21, weight: .semibold))
-                if let detail { Text(detail).font(.system(size: 15, weight: .medium)).opacity(0.7) }
-            }
-            .lineLimit(1).minimumScaleFactor(0.8)
-            Spacer(minLength: 0)
-        }
-        .foregroundStyle(.white).padding(.horizontal, 16).frame(maxWidth: .infinity, minHeight: 78)
-        .background(Color.panel, in: .rect(cornerRadius: 16))
-    }
-}
-
-/// Apple's own contact picker. It needs no access to the address book: the app only gets the number that is tapped.
-final class ContactPicker: NSObject, CNContactPickerDelegate {
-    static let shared = ContactPicker()
-    private var done: ((Caller) -> Void)?
-
-    func pick(_ done: @escaping (Caller) -> Void) {
-        self.done = done
-        let picker = CNContactPickerViewController()
-        picker.delegate = self
-        picker.displayedPropertyKeys = [CNContactPhoneNumbersKey]
-        picker.predicateForEnablingContact = NSPredicate(format: "phoneNumbers.@count > 0")
-        let window = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.keyWindow }.first
-        window?.rootViewController?.present(picker, animated: true)
-    }
-
-    func contactPicker(_ picker: CNContactPickerViewController, didSelect property: CNContactProperty) {
-        guard let number = (property.value as? CNPhoneNumber)?.stringValue else { return }
-        let name = CNContactFormatter.string(from: property.contact, style: .fullName) ?? number
-        done?(Caller(name: name, number: number))
     }
 }
 

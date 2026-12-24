@@ -5,7 +5,7 @@ struct Caller: Codable, Hashable, Identifiable {
     var name: String
     var number: String
     var id: String { name + number }
-    var url: URL? { URL(string: "tel:" + number.filter { $0.isNumber || $0 == "+" }) }
+    var url: URL? { URL(string: "tel:" + number.filter { ("0"..."9").contains($0) || "+*#".contains($0) }.replacingOccurrences(of: "#", with: "%23")) }
 }
 
 @Observable final class Settings {
@@ -15,6 +15,8 @@ struct Caller: Codable, Hashable, Identifiable {
     var spotifyClientID: String { didSet { save(spotifyClientID, "spotifyClientID") } }
     var home: Place? { didSet { save(home, "home") } }
     var work: Place? { didSet { save(work, "work") } }
+    /// Where the car was left.
+    var car: Place? { didSet { save(car, "car") } }
     var recents: [Place] { didSet { save(recents, "recents") } }
     var callers: [Caller] { didSet { save(callers, "callers") } }
 
@@ -35,6 +37,7 @@ struct Caller: Codable, Hashable, Identifiable {
         muted = load("muted") ?? false
         spotifyClientID = load("spotifyClientID") ?? ""
         home = load("home"); work = load("work")
+        car = load("car")
         recents = load("recents") ?? []
         callers = load("callers") ?? []
     }

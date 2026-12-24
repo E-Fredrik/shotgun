@@ -85,7 +85,8 @@ nonisolated enum PKCE {
     private(set) var isPlaying = false
     private(set) var shuffle = false
     private(set) var playlists: [Playlist] = []
-    private(set) var problem: Problem?
+    private(set) var problem: Problem? { didSet { if problem != nil { problemAt = .now } } }
+    @ObservationIgnored private var problemAt = Date.distantPast
     /// Name of the speaker or computer that is playing, when it is not a phone.
     private(set) var elsewhere: String?
     private var progress = 0.0
@@ -177,6 +178,8 @@ nonisolated enum PKCE {
         let (data, response) = try await load(request)
         if (400..<500).contains(response.statusCode), response.statusCode != 429 { throw Problem.loggedOut }
         guard response.statusCode == 200, let t = try? JSONDecoder().decode(SpotifyJSON.Token.self, from: data) else { throw Problem.offline }
+        // Logged out while this was on its way: do not log in again behind the user's back.
+        if let sent = form["refresh_token"], Keychain.get("spotifyRefresh") != sent { throw Problem.loggedOut }
         if let refresh = t.refresh_token { Keychain.set(refresh, "spotifyRefresh") }
         access = (t.access_token, Date.now.addingTimeInterval(t.expires_in - 60))
         return t.access_token
@@ -230,7 +233,11 @@ nonisolated enum PKCE {
     private func handle(_ error: Error) {
         guard !Task.isCancelled else { return }
         let p = error as? Problem ?? .offline
-        if p == .loggedOut { logOut() }
+        if p == .loggedOut {
+            // Already logged out on purpose: nothing to report.
+            guard isLoggedIn else { return }
+            logOut()
+        }
         problem = p
     }
 
@@ -249,7 +256,8 @@ nonisolated enum PKCE {
                 problem = track == nil || problem == .asleep ? .asleep : nil
                 return 6
             }
-            problem = nil
+            // Leave time to read it. The next look would wipe it at once.
+            if problem != .premium || Date.now.timeIntervalSince(problemAt) > 6 { problem = nil }
             track = p.item.map(SpotifyJSON.track)
             isPlaying = p.is_playing
             shuffle = p.shuffle_state ?? false

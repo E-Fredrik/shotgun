@@ -16,6 +16,9 @@ nonisolated struct Guidance: Equatable {
     var distance: Double
     var remainingDistance: Double
     var remainingTime: Double
+    /// The turn right after this one, when they are close together and the lane matters now.
+    var then: Turn?
+    struct Turn: Equatable { var symbol: String; var instruction: String }
 }
 
 /// Follows a position along a route line and says what comes next. No UI, no network.
@@ -24,6 +27,8 @@ nonisolated struct RouteTracker {
     struct Progress: Equatable {
         var along: Double
         var offRoute: Double
+        /// Driving the route backwards.
+        var wrongWay: Bool
         var step: Int
         var toStep: Double
         var remaining: Double
@@ -35,6 +40,10 @@ nonisolated struct RouteTracker {
     let cumulative: [Double]
     let steps: [Step]
     private var along = 0.0
+    private var step = 0
+    private var last: CLLocationCoordinate2D?
+    private var mark: CLLocationCoordinate2D?
+    private var travel: Double?
     var length: Double { cumulative.last ?? 0 }
 
     init?(steps raw: [(instruction: String, points: [CLLocationCoordinate2D])]) {
@@ -57,34 +66,59 @@ nonisolated struct RouteTracker {
         self.points = points; self.cumulative = cumulative; self.steps = steps
     }
 
-    /// Looks near the last position first, so a road the route uses twice does not make it jump ahead.
     mutating func update(_ here: CLLocationCoordinate2D) -> Progress {
-        var hit = nearest(here, from: along - 60, to: along + 600)
+        // Direction of travel, from points far enough apart that GPS error does not decide it.
+        if let from = mark {
+            if Self.metres(from, here) > 20 { travel = Self.bearing(from, here); mark = here }
+        } else { mark = here }
+        // Progress can only grow by about as much as the car moved. Otherwise the far side of a divided road,
+        // a few metres away but after a U-turn, looks just as close as the right side.
+        let reach = last.map { Self.metres($0, here) * 1.5 + 25 } ?? length
+        last = here
+        var hit = nearest(here, from: along - 40, to: along + reach)
         if hit.offset > 40 {
             let anywhere = nearest(here, from: 0, to: length)
             if anywhere.offset < 25 { hit = anywhere }
+        } else if hit.against {
+            // Driving back along the road just came from: probably past a U-turn that was missed here.
+            let back = nearest(here, from: along, to: along + 600)
+            if !back.against, back.offset < 25 { hit = back }
         }
         along = hit.along
-        let step = steps.firstIndex { $0.start > along + 5 } ?? steps.count - 1
-        return Progress(along: along, offRoute: hit.offset, step: step, toStep: max(0, steps[step].start - along),
+        // A turn stays on screen until it is behind the car. Waiting at the line must not flip between two turns.
+        while step < steps.count - 1, along > steps[step].start + 8 { step += 1 }
+        while step > 0, along < steps[step - 1].start - 40 { step -= 1 }
+        return Progress(along: along, offRoute: hit.offset, wrongWay: hit.against, step: step, toStep: max(0, steps[step].start - along),
                         remaining: max(0, length - along), snapped: hit.point)
     }
 
-    private func nearest(_ here: CLLocationCoordinate2D, from: Double, to: Double) -> (along: Double, offset: Double, point: CLLocationCoordinate2D) {
-        var best = (along: along, offset: Double.infinity, point: here)
+    private struct Hit { var along: Double; var offset: Double; var point: CLLocationCoordinate2D; var against: Bool }
+
+    private func nearest(_ here: CLLocationCoordinate2D, from: Double, to: Double) -> Hit {
+        var best = Hit(along: along, offset: .infinity, point: here, against: false), bestCost = Double.infinity
         let kx = 111_195 * cos(here.latitude * .pi / 180), ky = 111_195.0
         for i in 1..<points.count where cumulative[i] >= from && cumulative[i - 1] <= to {
-            let a = points[i - 1], b = points[i]
+            let a = points[i - 1], b = points[i], size = max(cumulative[i] - cumulative[i - 1], 1e-9)
             let ax = (a.longitude - here.longitude) * kx, ay = (a.latitude - here.latitude) * ky
             let dx = (b.longitude - a.longitude) * kx, dy = (b.latitude - a.latitude) * ky
-            let t = min(1, max(0, -(ax * dx + ay * dy) / max(dx * dx + dy * dy, 1e-9)))
-            let offset = hypot(ax + t * dx, ay + t * dy)
-            if offset < best.offset {
-                best = (cumulative[i - 1] + t * (cumulative[i] - cumulative[i - 1]), offset,
-                        .init(latitude: a.latitude + t * (b.latitude - a.latitude), longitude: a.longitude + t * (b.longitude - a.longitude)))
+            // Stay inside the allowed stretch, also in the middle of a long straight piece.
+            let low = max(0, (from - cumulative[i - 1]) / size), high = min(1, (to - cumulative[i - 1]) / size)
+            let t = min(high, max(low, -(ax * dx + ay * dy) / max(dx * dx + dy * dy, 1e-9)))
+            let offset = hypot(ax + t * dx, ay + t * dy), spot = cumulative[i - 1] + t * size
+            let against = travel.map { abs(Self.turn(from: Self.bearing(a, b), to: $0)) > 120 } ?? false
+            let cost = offset + (against ? 30 : 0) + 0.05 * abs(spot - along)
+            if cost < bestCost {
+                bestCost = cost
+                best = Hit(along: spot, offset: offset, point: .init(latitude: a.latitude + t * (b.latitude - a.latitude), longitude: a.longitude + t * (b.longitude - a.longitude)), against: against)
             }
         }
         return best
+    }
+
+    /// The step after this one, if it comes within 250 m of it.
+    func closeFollower(of step: Int) -> Int? {
+        let next = step + 1
+        return next < steps.count && steps[next].start - steps[step].start < 250 ? next : nil
     }
 
     func point(at distance: Double) -> CLLocationCoordinate2D {
@@ -106,11 +140,22 @@ nonisolated struct RouteTracker {
         let s = steps[step]
         if s.start >= length - 1 { return "flag.checkered" }
         let text = s.instruction.lowercased()
+        // The road shape cannot tell a U-turn from a turn when the two sides are far apart. The text can.
+        if ["u-turn", "u turn", "putar balik"].contains(where: text.contains) { return driveOnLeft ? "arrow.uturn.right" : "arrow.uturn.left" }
         if text.contains("roundabout") || text.contains("bundaran") { return driveOnLeft ? "arrow.clockwise" : "arrow.counterclockwise" }
         let before = Self.bearing(point(at: s.start - 25), point(at: s.start - 2))
         let after = Self.bearing(point(at: s.start + 2), point(at: s.start + 25))
-        return s.start < 25 ? "arrow.up" : Self.symbol(turn: (after - before + 540).truncatingRemainder(dividingBy: 360) - 180)
+        let bend = s.start < 3 ? 0 : Self.turn(from: before, to: after)
+        // The text decides left or right, the road shape how sharp. An arrow must never contradict the words next to it.
+        guard text.contains("left") != text.contains("right") else { return Self.symbol(turn: bend) }
+        let side: Double = text.contains("right") ? 1 : -1
+        if bend * side >= 18 { return Self.symbol(turn: bend) }
+        let gentle = ["keep", "slight", "bear", "exit", "merge", "ramp"].contains(where: text.contains)
+        return Self.symbol(turn: side * (gentle ? 30 : 90))
     }
+
+    /// Degrees from one direction to another: negative is left, positive is right.
+    static func turn(from a: Double, to b: Double) -> Double { (b - a + 540).truncatingRemainder(dividingBy: 360) - 180 }
 
     static func symbol(turn: Double) -> String {
         let right = turn > 0
@@ -141,13 +186,14 @@ nonisolated struct Announcer {
     private var step = -1
     private var stage = 0
 
-    mutating func phrase(step: Int, instruction: String, distance: Double, speed: Double) -> String? {
+    mutating func phrase(step: Int, instruction: String, distance: Double, speed: Double, then: String? = nil) -> String? {
         if step != self.step { self.step = step; stage = 0 }
         let now = max(35, speed * 4), ready = max(250, speed * 18)
         let wanted = distance <= now ? 3 : distance <= ready ? 2 : 1
         guard wanted > stage else { return nil }
         stage = wanted
-        return wanted == 3 ? instruction : "In \(Format.spokenDistance(distance)), \(instruction)"
+        let text = wanted == 3 ? instruction : "In \(Format.spokenDistance(distance)), \(instruction)"
+        return wanted > 1 && then != nil ? "\(text), then \(then!)" : text
     }
 }
 

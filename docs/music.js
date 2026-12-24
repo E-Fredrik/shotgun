@@ -87,6 +87,7 @@ function failed(e) {
   if (kind === "loggedOut") { store.set("spotify.refresh", null); access = null; Object.assign(s, { track: null, playing: false, lists: [], listsLoaded: false, elsewhere: null }); }
   if (kind === "asleep") s.playing = false;
   s.problem = kind;
+  s.problemAt = Date.now();
   render();
 }
 
@@ -98,7 +99,8 @@ async function refresh() {
     if (!p) { s.playing = false; s.elsewhere = null; s.problem = !s.track || s.problem === "asleep" ? "asleep" : null; return 6; }
     const i = p.item, art = i?.album?.images?.[0] ?? i?.images?.[0] ?? i?.show?.images?.[0];
     Object.assign(s, {
-      problem: null, playing: !!p.is_playing, shuffle: !!p.shuffle_state, at: (p.progress_ms ?? 0) / 1000, since: Date.now(),
+      // Leave time to read it. The next look would wipe it at once.
+      problem: s.problem === "premium" && Date.now() - s.problemAt < 6000 ? "premium" : null, playing: !!p.is_playing, shuffle: !!p.shuffle_state, at: (p.progress_ms ?? 0) / 1000, since: Date.now(),
       track: i && { title: i.name, artist: i.artists?.map((a) => a.name).join(", ") ?? i.show?.name ?? "", art: art?.url, duration: i.duration_ms / 1000 },
       elsewhere: p.device && p.device.type?.toLowerCase() !== "smartphone" ? p.device.name : null,
     });

@@ -39,15 +39,25 @@ import UIKit
 
     var isDriving: Bool { if case .driving = phase { true } else { false } }
     var route: MKRoute? { routes.indices.contains(chosen) ? routes[chosen] : nil }
+    /// Why the turn on screen is not live, or nil when it is. Old positions must not look like guidance.
+    func trouble(at now: Date) -> String? {
+        if permission == .denied || permission == .restricted { return "Location is off" }
+        guard let location else { return "No GPS signal" }
+        // Standing still, the last position stays true for a while. Moving, it is wrong within seconds.
+        let good: TimeInterval = (0..<1).contains(location.speed) ? 60 : 10
+        if now.timeIntervalSince(location.timestamp) > good { return "No GPS signal" }
+        return nil
+    }
     /// Kilometres per hour, nil when the phone does not know.
     var speed: Int? { location.flatMap { $0.speed >= 0 ? Int(($0.speed * 3.6).rounded()) : nil } }
 
     @ObservationIgnored let settings: Settings
+    @ObservationIgnored let calls = Calls()
     @ObservationIgnored private let manager = CLLocationManager()
     @ObservationIgnored private let voice = AVSpeechSynthesizer()
     @ObservationIgnored private var tracker: RouteTracker?
     @ObservationIgnored private var announcer = Announcer()
-    @ObservationIgnored private var offRouteFixes = 0
+    @ObservationIgnored private var offRouteFixes = 0.0
     @ObservationIgnored private var lastReroute = Date.distantPast
     @ObservationIgnored private var work: Task<Void, Never>?
 
@@ -142,7 +152,7 @@ import UIKit
         switch (error as? MKError)?.code {
         case .directionsNotFound: "No road route to this place."
         case .loadingThrottled: "Too many route requests. Wait a minute and try again."
-        default: "Could not get a route. Check your internet connection."
+        default: "No route found to this place. If this keeps happening, check your internet connection."
         }
     }
 
@@ -166,18 +176,24 @@ import UIKit
         if onRoute { course = tracker.heading(at: p.along) }
 
         let step = tracker.steps[p.step]
+        let then = tracker.closeFollower(of: p.step).map {
+            Guidance.Turn(symbol: tracker.symbol(for: $0, driveOnLeft: settings.driverOnRight), instruction: tracker.steps[$0].instruction)
+        }
         guidance = Guidance(symbol: tracker.symbol(for: p.step, driveOnLeft: settings.driverOnRight), instruction: step.instruction,
                             distance: p.toStep, remainingDistance: p.remaining,
-                            remainingTime: route.expectedTravelTime * p.remaining / max(tracker.length, 1))
+                            remainingTime: route.expectedTravelTime * p.remaining / max(tracker.length, 1), then: then)
 
         if p.remaining < 30, onRoute {
             say("You have arrived at \(place.name)")
+            settings.car = Place(name: "My car", detail: "", latitude: here.coordinate.latitude, longitude: here.coordinate.longitude)
             arrive()
             return
         }
-        offRouteFixes = p.offRoute > 50 && here.horizontalAccuracy < 50 ? offRouteFixes + 1 : 0
+        // Off the road counts fully, driving the route backwards counts half: a U-turn looks like that for a moment.
+        if here.horizontalAccuracy > 50 || (p.offRoute <= 50 && !p.wrongWay) { offRouteFixes = 0 }
+        else { offRouteFixes += p.offRoute > 50 ? 1 : 0.5 }
         if offRouteFixes >= 3 { reroute(from: here, to: place); return }
-        if onRoute, let text = announcer.phrase(step: p.step, instruction: step.instruction, distance: p.toStep, speed: max(0, here.speed)) { say(text) }
+        if onRoute, let text = announcer.phrase(step: p.step, instruction: step.instruction, distance: p.toStep, speed: max(0, here.speed), then: then?.instruction) { say(text) }
     }
 
     private func reroute(from here: CLLocation, to place: Place) {
@@ -210,7 +226,7 @@ import UIKit
     }
 
     private func say(_ text: String) {
-        guard !settings.muted else { return }
+        guard !settings.muted, !calls.isActive else { return }
         // Music gets quieter while the voice speaks, then comes back.
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .voicePrompt, options: [.duckOthers, .interruptSpokenAudioAndMixWithOthers])
         try? AVAudioSession.sharedInstance().setActive(true)

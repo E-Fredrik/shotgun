@@ -24,4 +24,5 @@ import Testing
 
 @Test func `phone numbers become dialable links`() {
     #expect(Caller(name: "Ibu", number: "+62 812-3456 789").url?.absoluteString == "tel:+628123456789")
+    #expect(Caller(name: "", number: "*888#").url?.absoluteString == "tel:*888%23")
 }
