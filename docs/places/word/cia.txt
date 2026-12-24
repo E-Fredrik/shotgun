@@ -1,0 +1,51 @@
+Ikan Goreng Cianjur	PERUMAHAN. ARGOPURO BOULEVARD No.AB 25-31, Jember	-8.17633	113.67113	9	f
+Ikan Bakar Cianjur	Jalan Raya Surabaya - Malang Km. 48, Pasuruan	-7.66141	112.69751	9	f
+Ikan Bakar Cianjur	Jalan Taman Pinang Indah B1/18, Sidoarjo	-7.44993	112.70370	9	f
+Ikan Bakar Cianjur	Jalan Simpang Balapan 5B, Malang Kota	-7.96528	112.62559	9	f
+Ikan Bakar Cianjur	Jalan Veteran 157, Gresik	-7.18101	112.64999	9	f
+Ikan Bakar Cianjur	Jalan Manyar Kertoarjo V 48, Surabaya	-7.27829	112.76556	9	f
+Ikan Bakar Cianjur	Jalan Raya Jemursari 76, Surabaya	-7.32332	112.74231	9	f
+Ikan Bakar Cianjur	Jalan Puri Widya Kencana 1, Surabaya	-7.29227	112.65475	9	f
+Bubur Ayam Cianjur Mang Kabayan	MS-21, Jl. Mulyosari Prima No.42, Surabaya	-7.25971	112.79926	9	f
+Kedai Ciamso	Taman Apsari St No.25 a, Surabaya	-7.26517	112.74261	9	c
+Ikan Bakar Cianjur - Tegalsari	Jalan Kendangsari 60, Surabaya	-7.26639	112.73613	9	f
+Ciao Mie	Bangkalan	-7.05222	112.72668	9	f
+Seblak and Baso Aci Ciamik	Jl. Ciliwung No.293, RT.03/RW.V, Blitar	-8.07244	112.17406	8	f
+Ciamiek	Jl. Candi Panggung No.53, Malang	-7.93678	112.61943	8	f
+Ciao Kitchen and Coffee	Jl. Yos Sudarso No.10, Lumajang	-8.13389	113.22207	8	c
+Sate Padang Mak Ciak	Jl. Borobudur No.17, Malang	-7.93880	112.63447	8	f
+Ciayoo Food and Beverage	Jl. Kenjeran No.465 Blk. A, RT.004/RW.15, Surabaya	-7.24813	112.77946	8	f
+Cia'studio	Jalan Diponegoro 84, Madiun Kota	-7.62333	111.52802	8	
+Bubur Ayam Khas Kampung Cianjur	Jl. Ronggo Lawe, Mojokerto Kota	-7.45873	112.44279	8	f
+Cian's Warkop	Jl. Dusun Barong, RT.05/RW.03, Nganjuk	-7.63773	111.88316	8	c
+Ikan Bakar Cianjur	Jalan Sulawesi 52, Surabaya	-7.27723	112.74899	8	f
+ho ciakk	Jl. Mangga No.67, Ponorogo	-7.85197	111.46467	8	f
+Mieayam Bakso Ciamik Bekonang	Sukoharjo	-7.61008	110.87311	7	f
+Ikan Goreng Cianjur	Mojokerto	-7.47049	112.44006	7	f
+Ikan Goreng Cianjur	Jl. Bhayangkara No. 22, Mojokerto	-7.47197	112.43466	7	f
+Cia Pizza	Jl. J A Suprapto 11, Kecamatan Klojen	-7.97331	112.63017	7	f
+Kedai Ciamso Rest Area	754 Jalan Raya Pantura, Sidoarjo	-7.42611	112.69427	7	f
+Kedai Ciamso Unesa	Jl. Bukit Indah Lontar XI No.82, Kecamatan Lakarsantri	-7.29865	112.66972	7	c
+Ikan Bakar Cianjur	Jl. Indragiri No. 23, Surabaya	-7.29012	112.73153	7	f
+Kedai Ciamso	Jl. Jemur Wonosari Gg. Sekolahan No. 1B, Surabaya	-7.32735	112.73425	7	c
+Kedai Ciamso	Jl Raya Dharmahusada Indah D - 6, Kecamatan Mulyorejo	-7.27541	112.77313	7	c
+Ikan Bakar Cianjur	Jl. Mayjend. Sungkono No. 206-208, Surabaya	-7.28751	112.70677	7	f
+Ikan Goreng Cianjur Jember	Perumahan. Argopuro Boulevard Ab 25-31, Jember	-8.20120	113.61393	7	f
+Ciamik roti bakar kediri	Kediri Kabupaten	-7.80628	111.99100	7	f
+Cia Cia Resto	Jalan Darmo Permai Utara VI 18a, Surabaya	-7.27649	112.68800	7	f
+CIA Secret Undercover Headquarters	Jalan Nginden Intan Barat I C4-81, Surabaya	-7.30503	112.76495	7	
+Ikan Bakar Cianjur - Jemursari	Jalan Jemursari, Surabaya	-7.31881	112.74996	7	f
+Restaurant ikan Goreng Cianjur dan Raya Cafe	Sidoarjo	-7.41114	112.56689	7	c
+Ciapciap	Jalan KH Wahab Hasbullah 104, Jombang	-7.52571	112.23315	7	f
+Ikan Bakar Cianjur	Jalan Sulawesi, Surabaya	-7.29415	112.76130	6	f
+Ikan Bakar Cianjur	Raya Pandaan, Malang Kota	-7.92304	112.65548	6	f
+Ikan Bakar Cianjur	CitraRaya - CitraLand, Surabaya	-7.30575	112.65737	6	f
+Apotek CIA Medika	Jalan Dusun Sumber Agung No.34, RT.01/RW.02, Blitar	-8.12354	112.42007	6	h
+Kupang Lontong Cianjur	Jl. Raya Kalitengah, Pasuruan	-7.66204	112.69814	6	f
+Ikan Bakar Cianjur (IBC) Pandaan	Jalan Raya Bangil-Pandaan KM/1, Pasuruan Kabupaten	-7.60476	112.77245	6	f
+Kubah Ciamis	Jl.raya Janti - Peterongan, Jombang	-7.54890	112.29350	5	
+Restoran cianjur	Sidoarjo	-7.44901	112.70400	5	f
+Peluang Usaha Rumah Makan Yang Ciamik	Jalan Soekarno Hatta 76, Malang	-7.93818	112.62907	5	f
+Warkop Ciamiq	Kepuh kiriman Barat lapangan No.11 12, RW.13, Sidoarjo	-7.34947	112.75303	5	
+Garasi Cia Gevril	Lamongan	-6.96183	112.35474	5	
+Cianjur Race Pandaan, Kab. Pasuruan	Pasuruan	-7.66251	112.69826	5	

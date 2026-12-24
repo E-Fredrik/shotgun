@@ -1,0 +1,63 @@
+Alfamart	Jl. Raya Gondanglegi No.375, Pasuruan	-7.57538	112.72871	9	s
+Dapur Nyelempit	dusun Gersikan RT 05 RW 01 DESA kedungringin, Pasuruan	-7.57458	112.73206	9	f
+Warung Bugk	Kedai Warbug'k Stand Pasar Turen, Pasuruan	-7.57829	112.72668	9	f
+Apotek Arma Farma	Dsn. Turen RT 02 RW 08 Cangkringmalang, Beji, Pasuruan	-7.57049	112.72317	9	h
+Sekolah Dasar Negeri Cangkringmalang II	Jl. Raya Cangkringmalang No.34, Pasuruan	-7.57627	112.73047	9	
+Bomber Squad Sablon	Jl. R.A.Kartini, RT.02/RW.13, Pasuruan	-7.57535	112.73055	9	
+Warkop Giras 9	Jl. Pantura No.78, Pasuruan	-7.56913	112.72140	9	c
+Kantor Pos Beji	Jl. Randupitu-Gunung Gangsir, Pasuruan	-7.57937	112.72607	9	
+SDN Trompoasri 2	Jalan Desa Biting Kedung Rejo, Trompoasri, Jabon, Sidoarjo	-7.56932	112.73615	8	
+Mitra Abadi Meubel	Jl. Randupitu-Gunung Gangsir No.10, Pasuruan	-7.57727	112.72755	8	
+Febry's Cakery	Jl. Raya Gondanglegi No.14, Pasuruan	-7.57125	112.72395	8	f
+Rumah Makan Rawon Nguling	Jalan Ds. Kepulungan, Pasuruan	-7.57900	112.73195	8	f
+Dhani Soto Ayam Lamongan	Jl. Raya Gondanglegi No.15, Pasuruan	-7.57305	112.72604	8	f
+SMP Islam Yaspai Beji	Jalan Raya Gondang Legi 166, Pasuruan	-7.57354	112.72665	8	
+Bank Rakyat Indonesia	Jl. Raya Gondanglegi No.8, Pasuruan Kabupaten	-7.57610	112.72986	8	a
+Warung Sate Putra Barokah	Jl. Raya Gondanglegi No.8, Pasuruan Kabupaten	-7.57516	112.72851	8	f
+Pasar baru turen	Jl. Randupitu-Gunung Gangsir, Pasuruan	-7.57834	112.72663	8	
+PT Asli Roda Ciptaprima	Jalan Raya Beji Km 38,2, Pasuruan	-7.57242	112.72561	8	
+Polsek Beji	Jalan Raya Gondang Legi, Pasuruan	-7.57762	112.73119	8	
+Bank BRI CRM - Malang Unit Beji	Jl. Raya Gondanglegi No.8, Pasuruan Kabupaten	-7.57608	112.72985	8	a
+Kedai 99	Pasuruan	-7.57877	112.72321	8	f
+Agen Produk Nasa Balung Watu	Jl. Raya Gondanglegi, Pasuruan	-7.57219	112.72512	8	
+Darul Aitam Orphanage	Jl. Wage Cangkring No.8, Pasuruan	-7.57565	112.73032	8	
+PT. Winaros Kawula Bahari	Jl. Raya Cangkringmalang No.Km 39, RW.4, Pasuruan	-7.57861	112.73360	8	f
+Kampung Turiejo Cangkringmalang	Beji - Bangil, Pasuruan Kabupaten	-7.57860	112.72630	7	
+PT Wonokoyo Jaya Corporindo Feedmill	Jl. Raya Gondanglegi, Pasuruan	-7.56830	112.72041	7	
+Pt Matahari Sakti,, Gempol Pasuruan	Gempol Pasuruan, Sidoarjo	-7.56857	112.72185	7	
+SPBU Pertamina 54.671.12	Jl. Raya Gongdanglegi No. 15, Pasuruan	-7.57239	112.72634	7	g
+Warbugk	jalan randupitu-gunung gangsir no.10, Beji	-7.57837	112.72676	7	f
+Bidan Ina Lusi Jabon	CPPG+CF5, Jl. Ayani, Trompo Kulon, Trompoasri, Kec. Jabon, K, Kecamatan Jabon	-7.56395	112.72636	7	h
+Rumah Makan Surabaya	Jl. Raya Beji No.19 A, Pasuruan	-7.56933	112.72150	7	f
+Klinik Satria Namira Husada 18	Jl. A.Yani Desa Trompoasri RT06/RW02 Jabon, Sidoarjo	-7.56429	112.73817	7	h
+PT Cargill Indonesia	Jalan Raya Bolongwatu, Pasuruan	-7.56916	112.72255	7	
+Warung Sate Gule Barokah	Jl. Raya Gondanglegi No.5, RT.01/RW.08, Pasuruan	-7.57638	112.72995	7	f
+Takiron Ind	Ds Cangkring Malang,,Beji, BEJI, Indonesia, Pasuruan	-7.57771	112.72761	7	
+Ramagloria Sakti Textil Industri PT	Raya Cangkringmalang, Pasuruan	-7.57685	112.72715	7	
+Balai Desa Cangkringmalang, Kecamatan Beji, Kabupaten Pasuruan	Pasuruan	-7.57594	112.73063	7	
+Pom Bensin Gondang Legi	Jalan Raya gondang legi,beji, Pasuruan	-7.57274	112.72600	7	c
+Trilliun	Jl Raya Gempol Bangil, Ds. Cangkringmalang, Kec. Beji, Pasuruan	-7.56966	112.72228	6	
+Basecamp TEAMWORKS CREATIVE	Pasuruan	-7.56342	112.72381	6	
+Pemakaman Gunung Gangsir	Jalan Raya Gondang Legi, Pasuruan	-7.57131	112.72421	6	
+Regan Barbershop	Pasuruan	-7.57289	112.72582	6	
+Beji Koi Center	Jalan Desa Cangkring Malang 12, Pasuruan	-7.57049	112.72317	6	
+JNS VAPE	Jl. Raya Randupitu Gunung Gangsir, Pertokoan Pasar Turen, Gu, Pasuruan	-7.57707	112.72793	6	
+Balai Desa Panggreh	Jl. Balaidesa, Pasuruan	-7.56031	112.72385	5	
+SMP Negeri 1 Jabon	Sidoarjo	-7.56079	112.73946	5	
+PT Citra Cakralogam	near Police Station, Jl. Selorawan, Pasuruan	-7.57785	112.73100	5	
+TK Dwp Panggreh	Sidoarjo	-7.56055	112.72376	5	
+Galery Alisha	Desa Gondang legi, RT.4/RW.11, Pasuruan	-7.57092	112.72611	5	
+Masjid At Taubah	Jl. Raya Gondanglegi No.10, Pasuruan	-7.57593	112.72971	5	m
+Masjid Al Huda	Pasuruan	-7.57518	112.73208	4	m
+Klepon Wahyu Rama	Jl. Raya Panderejo, RT.04/RW.10, Pasuruan	-7.56770	112.72018	4	f
+Es Degan Jumbo Turen	Es Degan Jumbo, Stand Pasar Turen, Pasuruan	-7.57824	112.72661	4	f
+Depot Mie Nasi Goreng Rawon Seafood	Jalan Raya Patimura, Candi No.01, Pasuruan	-7.57860	112.72636	4	f
+Matahari Putra Makmur	Jalan Raya Balung Watu, Pasuruan	-7.56914	112.72193	4	
+Toko Dan Pujo Cell	Dusun Gersikan, RT.04/RW.01, Pasuruan	-7.57488	112.73400	4	s
+Kedai WJB	Jl. Randupitu-Gunung Gangsir No.16, Pasuruan	-7.57920	112.72515	4	c
+Bromo Mandiri	Jl. Dusun Balong Watu No.63, Pasuruan	-7.57295	112.72592	4	a
+SDI Yaspai Beji	Pasuruan	-7.57365	112.72641	4	
+Merpatiswa	Jl. Raya Gondanglegi No.25, Pasuruan	-7.57634	112.72793	4	
+Warkop Selir 04	Pasuruan	-7.57294	112.72589	3	c
+Cangkring Malang Selatan FOttball club	CANGKRING MALANG SELATAN, Pasuruan	-7.57758	112.73428	3	
+DANIA CELL	RT.03/RW.07, Pasuruan	-7.57904	112.72429	3	

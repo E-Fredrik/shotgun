@@ -1,0 +1,38 @@
+Optik Prima Jaya Kweden	Jl. Jaya Katwang, Kediri Kabupaten	-7.79510	112.03960	9	s
+Depot Kwan Mie Keriting and Kwetiau Medan	Ruko San Diego MR1 No.3 - Pakuwon City, Jl. Kalisari Permai , Surabaya	-7.26992	112.80532	9	f
+Apeng Kwetiau Medan	Jalan Kedungdoro 267, Surabaya	-7.26783	112.72926	9	f
+Serry Kwetiau Medan	Ruko San Antonio N 1 no 50, Surabaya	-7.26560	112.80515	9	f
+Kwetiau Medan Bambang	Jl. Kalianyar No.26 B, Surabaya	-7.24876	112.74928	9	f
+Asean Kwetiau	Blk. N - O Jl. Raya Tenggilis Mejoyo No.AA-17, Surabaya	-7.31619	112.76472	9	f
+Kwetiaw Medan Akiat	Jalan Mayjen Sungkono 234, Surabaya	-7.28938	112.71109	9	f
+Kwetiau & Nasi Goreng Cak Zein	Jl. Klampis Ngasem III No.9, Surabaya	-7.28868	112.77476	9	f
+Kedai Kwek Kwek duckland	Jalan Raya Sarirogo 9, Sidoarjo	-7.42613	112.68127	9	f
+Pard'y Kwetiau Medan	Jl. Petemon Timur No.32, RT.001/RW.01, Surabaya	-7.26909	112.72782	9	f
+Asan Kwetiaw	Jl. Raya Manyar No.86, Surabaya	-7.29811	112.76186	9	f
+Asli Kwekian Kalimantan	Jl. Kutai No.25A, Surabaya	-7.29329	112.73274	8	f
+Kedai Al Ndaru Special Kwetiaw	Jalan raya ke ubalan, Gapuk pacet, Mojokerto Kabupaten	-7.66791	112.54037	8	f
+Kwetiaw Medan Akiat	Jalan Manyar Kertoarjo 5 33, Surabaya	-7.27826	112.76624	8	f
+Bebek Goreng TRIO KWEK KWEK	Manukan Wasono III nomer 8A, Surabaya	-7.27144	112.66615	8	f
+Balai Desa Kweden Kembar	Jl. Soeroso No.09, Sidoarjo	-7.46622	112.50603	8	
+Warung Kwek Kwek	Jl. Jend Sudirman No.19, Grobogan	-7.08000	110.91636	8	f
+Desa Bungkem,kwedenkembar,mojoanyar	Mojokerto Kabupaten	-7.46397	112.49795	7	
+Nasi goreng dan kwetiau	Karanganyar	-7.52106	110.90396	7	
+Kwetiau Akang	Ruko Bukit Darmo Boulevard, Jl. Mayjend. Jonosewojo No.2J, P, Kecamatan Dukuhpakis	-7.28143	112.68409	7	f
+Depot Kwetiau Medan Shan-Shan	Jl. Rungkut Asri RL 2E No. 22, Surabaya	-7.32554	112.77519	7	f
+Kwetiaw Medan Kupang Indah	Jl. Raya Kupang Indah 45B, Surabaya	-7.27811	112.70788	7	f
+Kwetiaw Sumatra	Jl. Raya Manyar No. 86, Surabaya	-7.29815	112.76201	7	f
+Kwetiau Bakso 99 Singkawang	Jl. Mayjend Sungkono No. 18, Kediri	-7.81323	112.01051	7	f
+Perum Mutiara Regency Kweden	Kediri	-7.79253	112.04188	7	
+Kweden River Park	Ds. Kweden Kec. Ngetos Kab. Nganjuk	-7.60054	111.92049	7	
+Dusun Kweni Desa Anggaswangi Sukodono Sidoarjo	Dusun Kweni Desa Anggaswangi Sukodono, Sidoarjo	-7.37156	112.70921	7	
+Oishii Takoyaki Mjk (Kweden kembar,Mojoanyar)	Pagar warna biru, Jalan kweden kembar, Dsn Kweden Kulon, RT., Mojokerto Kabupaten	-7.46455	112.49922	7	f
+Lapangan Kweden	Kediri Kabupaten	-7.79696	112.03771	7	
+Perumahan Omah Kweni, Anggaswangi, Sukodono	sidoarjo	-7.41954	112.68634	7	
+Mie Keriting & Kwetiau Medan 33	Jalan Raya Darmo Permai 2 1, Surabaya	-7.27826	112.69214	6	f
+Kwetiau Medan Lina	Mall Pakuan Trade Center Lanatai Bawah Tanah F6-34, JL. Paku, Surabaya	-7.29109	112.67339	6	f
+Warkop Kweni	Sidoarjo	-7.41406	112.67939	5	c
+Mie Ayam Kwetiau	Simo Kalangan Gg. II No.297, Surabaya	-7.26647	112.70994	5	f
+MI Al-Hikmah KweDen	Kediri Kabupaten	-7.79253	112.04105	5	
+Omah Kweni Anggaswangi Sukodono Sidoarjo	Anggaswangi, Sukodono, Sidoarjo	-7.41670	112.68436	5	
+Kwetiau medan lina	Ruko Taman Gapura, Jl. Niaga Gapura No.E 9, Surabaya	-7.28732	112.65580	5	f
+Kedai Al Ndaru Special Kwetiaw	Jalan raya ke ubalan, Gapuk pacet, Mojokerto Kabupaten	-7.66504	112.53730	5	f

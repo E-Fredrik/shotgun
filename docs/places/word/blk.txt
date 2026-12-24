@@ -1,0 +1,58 @@
+BLKK At-Tholhawiyah	PP. Sumurnangka, Bangkalan	-7.18043	112.95708	9	
+BLK Kudus	Jalan Stain Ngambelrejo 99, Kudus	-6.80858	110.85603	9	
+BLKK Ponpes Roudlotun Nasyiin	Jalan KH. Arief Hasan, Ds. Beratkulon Kec. Kemlagi, Mojokerto	-7.42795	112.37517	9	
+BLK (Balai Latihan Kerja) Kraksaan	Jalan Imam Bonjol, Probolinggo	-7.76435	113.42209	9	
+BLK Komunitas Darul Hidayah	Jl. ciliwung No.82, Gambirono, Kec. Bangsalsari, Kabupaten J	-8.18944	113.50011	9	
+BLKLN Andini Mitra Sejahtera	JL.Mayjen Sutoyo, Ponorogo	-7.84866	111.47820	9	
+Madin & TPQ Nuurul Huda Blk.Terminal Gendingan	MADIN & TPQ NUURUL HUDAhttps://goo.gl/maps/HP5RAfrZdCpFNbjv6, Ngawi	-7.37649	111.22688	9	
+UPT BLK Mojokerto	Jl. Raya Jabon Ds. Jabon Kec. Mojoanyar, Mojokerto Kabupaten	-7.49593	112.45963	9	
+UPT Balai Latihan Kerja (BLK) Tulungagung	Jl. Raya Pulosari No.KM.8, Tulungagung	-8.08927	111.97652	9	
+Blk Purwodadi	Jalan A. Yani, Grobogan	-7.07504	110.88677	9	
+UPT BLK Sumenep	Jl. Raya Gapura No.74, Sumenep	-7.00009	113.88084	9	
+BLKK Ademos Indonesia	Jln. Raya Purwosari-Ngambon, Bojonegoro	-7.17278	111.66019	9	
+UPT BLK Pasuruan	Jl. Pahlawan Sunaryo No.96S, Pasuruan	-7.64250	112.71251	9	
+BLKK Arbai Qohhar	RT/RW 007/008, Ngawi	-7.44225	111.38243	9	
+Gedung Blk Tenggarang_bondowoso	Bondowoso	-7.90550	113.86073	9	
+BLK Nganjuk	Kelurahan Cangkringan, Nganjuk	-7.60112	111.88955	9	
+BLK-LN Berhasil Langgeng Kencana	Jl. Raya Ponorogo - Madiun, RT.20/RW.2	-7.72413	111.53394	9	
+BLKK Seni Kuliner - Sultan Agung	Jalan Jatipelem 7, Jombang	-7.58246	112.21336	9	
+BLKK YPM Darul Ulum Poncol	Unnamed Road, Magetan	-7.72902	111.25666	9	
+UPT BLK Jombang	Jl. Anggrek No.4, Jombang	-7.53367	112.24656	8	
+BLKLN Camaro Semesta	Jl. D.I Panjaitan no. 100 E, RT.01/RW.02, Ponorogo	-7.87781	111.48251	8	
+UPT BLK Kediri	Jl. Pare Wates, Kediri Kabupaten	-7.79255	112.19077	8	
+UPTD BLK - Dinas Nakertransos Kab. Blora	Blora	-6.96512	111.42131	8	
+BLK Banyuwangi	Dusun Krajan, Kedungrejo, Kec. Muncar, Kabupaten Banyuwangi,	-8.46383	114.31496	7	
+blk_karanganyar	Karanganyar	-7.59176	110.94267	7	
+BLKK Industri kreatif Al fadl	Jalan KH Rofii 15, Banyuwangi	-8.54855	114.30142	7	
+Upt Blk Probolinggo	Probolinggo	-7.75985	113.19265	7	
+BLK Komunitas Agroindustri Widya Mandala Nusantara	Dusun Putuk Desa Banaran Kecamatan Kandangan, Kediri	-7.75387	112.30440	7	
+Blk Pesantren Rakyat	Jl. Kopral Suradi 99, Malang Kabupaten	-8.15894	112.47723	7	
+BLKK Yayasan Pondok Pesantren Darul Aitam Ar-Romli	Pondok Pesantren Ar-Romli, Situbondo	-7.74529	114.18575	7	
+UPT BLK Nganjuk	Jl. Kapten Kasihin HS No. 3, Nganjuk	-7.60030	111.88865	7	
+BLK Komunitas Al-Fatimiyah Al-Aly	Jalan Masjid 19, Bojonegoro	-7.12830	111.78548	7	
+Blkk Kec. Ngrambe	Sidorejo, Ngrambe, Kecamatan Ngrambe	-7.50574	111.20814	7	
+UPT BLK Singosari	JL Raya Singosari, Malang	-7.88025	112.67338	7	
+BLKK PP Al Falah	Jalan KH Syukur 9, Gresik	-6.97352	112.47991	7	
+UPT BLK Surabaya	Jl. Dukuh Menanggal III No. 29, Surabaya, Jawa Timur	-7.34265	112.72313	7	
+Blkk Pondok Pesantren As Shiddiqy	dusun pertelon, Kecamatan Panti	-8.14735	113.59683	7	
+UPT.BLK. Caruban, madiun	Caruban	-7.54715	111.65351	7	
+BLKK Al Isti'anah	Pati	-6.75846	111.02881	7	
+BLK Banyuwangi	Jl. Ahmad Yani, Krajan, Kedungrejo, Muncar, Banyuwangi	-8.43683	114.31699	7	
+Balai Latihan Kerja (BLK) Kec. Rejoso Kab. Pasuruan	Jl. Raya Rejoso Pasuruan-Probolinggo Km 4 Desa Sambirejo Kec	-7.67096	112.93964	7	
+Upt_pk/blk Tulungagung	Tulungagung	-8.08970	111.97657	7	
+BLKI Singosari Malang	Jalan Raya Singosari, Malang Kabupaten	-7.88053	112.67429	7	
+BLKK Nurut Taqwa	Jl. Cermee No.09, Bondowoso	-7.77830	113.99786	6	
+BLK Al Mahmudi	Jatirogo	-6.90575	111.70829	6	
+BLKK Pimpinan Daerah Muhammadiyah Blora	Jl. Nasional Blora - Cepu No.km-4	-6.97072	111.45065	6	
+UPT BLK Ponorogo	Jalan Ngudi Kaweruh, Desa Karanglo Lor, Kecamatan Sukorejo, 	-7.84836	111.42651	6	
+BLK Situbondo	Jalan Basuki Rahmat 357, Situbondo	-7.69998	114.02341	6	
+BLK Komunitas Bahrul Maghfiroh	Komplek PP. Bahrul Maghfiroh, Jl. Joyo Agung No.2, Malang	-7.93730	112.59367	6	
+BLK Kabupaten Pacitan	Lingkungan, Pacitan	-8.21162	111.07650	6	
+Balai Latihan Kerja - BLK Lumajang	Lumajang	-8.11557	113.24940	5	
+BLK Komunitas Raudlatul Muttaqin	Jalan Raudloh 308 Pakong Modung, Bangkalan	-7.18602	112.93459	5	
+blkk_alihsan	Jalan Banyu Biru 1, Ngawi	-7.44341	111.20763	5	
+blkk_alihsan	Jalan Banyu Biru 1, Ngawi	-7.42827	111.19530	5	
+BLK Komunitas Almadinah Wates	Jalan Raya Kradenan 1, Grobogan	-7.15348	111.14281	5	
+blkkpertakina	Desa Dayu Kecamatan Nglegok Kabupaten Blitar Jawa Timur, Blitar Kabupaten	-8.03550	112.21714	5	
+BLK Komunitas Nurul Huda	Jl. Pesantren No.178, Lumajang	-8.19455	113.28318	5	
+BLKK Yayasan Pondok Pesantren Manba'uth Thoyyibah	Unnamed Road, Sragen	-7.28750	110.93973	5	

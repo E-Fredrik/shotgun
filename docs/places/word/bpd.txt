@@ -1,0 +1,16 @@
+bank bpd cabang pati	Jalan Panglima Sudirman 52, Pati	-6.75065	111.02827	9	a
+PT. BPD Jawa Timur	Magersari Gg. VIII No.11, Mojokerto Kota	-7.46385	112.43312	9	a
+Kantor Bpd Gatensi Jawa Timur	Jl. Gayungsari XI No.3, RW.7, Surabaya	-7.33192	112.72083	8	
+BPD Capem Gilimanuk	Gilimanuk, Jembrana	-8.16838	114.43468	8	a
+BPDAS Brantas	Jl. R Moh. Mangundiprojo No.1, Sidoarjo	-7.43234	112.72086	7	
+PT. BPD Jawa Timur	Jl. Panglima Sudirman No.72, Lamongan	-7.11343	112.42152	7	a
+Sekretariat BPD HIPMI Jawa Timur	Jl. Jaksa Agung Suprapto No.23, Surabaya	-7.25840	112.74628	7	a
+Bank BPD Kantor Kas Sumberkima	Sumberkima, Buleleng	-8.14255	114.61703	6	a
+Balai RW Mulyosari BPD	Surabaya	-7.26652	112.79614	6	
+Balai RW Mulyosari BPD	Surabaya	-7.26238	112.79922	6	
+BPD Desa Ngrandu	Jl. Taman siswa no.01 Desa Ngrandu Kecamatan Kauman, Ponorogo	-7.89977	111.41872	5	
+BPD Rejomulyo	Jalan Raya Panekan km.01, Magetan	-7.60993	111.28619	5	
+bank BPD negara	Jalan Gatot Subroto, Jembrana	-8.36118	114.62493	5	a
+Bank BPD Bali	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.27398	114.49787	5	a
+Mulyosari BPD Store	Jl. Mulyosari BPD No.12, Surabaya	-7.26548	112.79766	5	f
+Kantor BPD	Jalan Kawasan Wisata Ijen, Bondowoso	-7.92150	113.95402	5	

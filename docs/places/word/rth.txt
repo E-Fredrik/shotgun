@@ -1,0 +1,16 @@
+RTH Maron	Perum Bumi Maron, RT. 01/RW. 1, Banyuwangi	-8.35533	114.14651	9	
+RTH Bagorejo	Unnamed Road, Banyuwangi	-8.40405	114.30756	9	
+RTH Hutan Kota Sidorejo Pakal Surabaya	Jalan Sidorejo 3, Surabaya	-7.23867	112.62238	8	
+Pande Besi Mu'adi _Jl.Sekolahan/Lapangan Rth Sengguruh	Jalan Sekolahan 21, Malang Kabupaten	-8.17342	112.54950	8	
+RTH Bajulmati	Jalan Raya Situbondo, Banyuwangi	-7.93759	114.38992	8	
+Rth Desa Gladag	JALAN DESA GLADAG, Banyuwangi	-8.33432	114.28809	8	
+RTHKP - Kedopok - Kota Probolinggo	Kecamatan Kedopok, Probolinggo	-7.79210	113.21111	7	
+Rth Alasmala	Alasmalang, Wongsorejo,Banyuwangi	-7.98219	114.39753	7	c
+Rth Ngegong, Kota Madiun	Jl. Keningar, Madiun	-7.60763	111.51611	7	
+RTH Singgahan - Tuban	Podang singgahan tuban	-6.96582	111.76183	7	
+RTH Glenmore	Banyuwangi	-8.29937	114.04800	7	
+RTH Glenmore	Banyuwangi	-8.31002	114.05222	7	
+Rth Pahlawan Benculuk	Balai Desa Benculuk, Banyuwangi	-8.42452	114.23190	7	
+RTH blambangan	Dusun Krajan Blambangan Muncar, Banyuwangi	-8.42998	114.30845	6	
+RTH Karetan	Jl. Raya Grajagan No.62, Banyuwangi	-8.51201	114.22277	6	
+RTH Desa Purwoasri	Jl. Raya Purwoasri Dusun Tegalsari lor, Banyuwangi	-8.54185	114.28780	5	

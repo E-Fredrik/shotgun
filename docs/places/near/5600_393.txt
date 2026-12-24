@@ -1,0 +1,57 @@
+SPBU Rembangkepuh Ngadiluwih	Jl. Kertosono - Tulungagung No.39, Kediri Kabupaten	-7.87149	112.00047	9	g
+Tanduran	42C9+H98, Unnamed Road, Sambirobyong, Blabak, Kec. Kandat, K	-7.87861	112.01836	9	
+Gethuk Pisang Citra Rasa Nusantara	Jl. Kertosono - Tulungagung No.39, Kediri Kabupaten	-7.86970	112.00246	9	f
+Gerai Sehat Kediri	Jalan Raya Kediri-Pare 15, Kediri Kabupaten	-7.86612	112.00130	9	
+Lesehan Palm Kuning	Jl. Raya Kolak No.88, Kediri Kabupaten	-7.86175	112.00255	9	f
+Mebel Rukun Jaya	ds. mangunrejo kec. ngadiluwih, Kediri	-7.86654	112.01607	9	
+Angkringan Apache	Jl. Sersan Suharmaji, Kediri Kabupaten	-7.86138	112.00258	8	c
+Persilangan Sepur Ngadiluwih	Ngadiluwih, Kediri Kabupaten	-7.87499	112.00035	8	
+YPIS Raudlatut Thalabah	Jl. Raya Kolak RT/RW 001/001 No. 003 Wonorejo, Ngadiluwih, Kediri Kabupaten	-7.86256	112.00229	8	
+SMP Negeri 2 Ngadiluwih	Jawa	-7.86642	112.01638	8	
+Stand Bunga Mawar Mbak Yah	Jl. Raya Ngadiluwih, RT.2/RW.3, Kediri Kabupaten	-7.87295	112.00020	8	
+Klik Cell	Jl. Waringin No.Ruko No.14, Kediri Kabupaten	-7.86704	112.01768	8	
+Agro Koi Farm	Perumahan Rembang Harmoni 15, Kediri	-7.87810	112.00520	8	
+Kantor Notaris Wisnu Satrio Hariono	Jln. Raya Trate No.35, Kecamatan Ngadiluwih	-7.86972	112.00085	7	
+Iwan Dwi S Sales Combine dan Traktor Kubota CV. Argo jaya banyuwangi	Jalan Raya Kolak 101, Kediri Kabupaten	-7.87012	112.00104	7	
+Perumahan alam tratai 1 A11,balerejo kabupaten kediri	RT.02/RW.3, Kediri Kabupaten	-7.86407	112.00318	7	
+Perumahan Alam Teratai 1	RT.02, RW.03, Dusun Trate, Desa, Kediri Kabupaten	-7.86327	112.00216	7	
+Munengan,kediri Jatim	Munengan, Kediri	-7.86165	112.01822	7	
+Mekar Wangi Kediri	Jl. Raya Ngadiluwih, Desa Banjarejo, kec. Ngadiluwih, Kediri	-7.87101	112.00098	7	
+Mako Rcp Audio Ngadiluwih	Kediri Kabupaten	-7.86517	112.00010	7	
+Tanamandotcom	Ds. Bedug Kec. Ngadiluwih Kediri	-7.87988	112.01162	7	
+Apotek Irma Mulia	Jl. Raya Ngadiluwih No. 118, Kediri	-7.87262	112.00034	6	h
+Jalan Kromosari	Kolak Wonorejo Ngadiluwih, Kediri Kabupaten	-7.86270	112.00277	6	
+Yamaha Mataram Sakti Ngadiluwih	Jl. Raya Kolak No.77A, Kediri Kabupaten	-7.86145	112.00256	6	
+Uptd Puskesmas Wonorejo	Desa Wonorejo kecamatan Ngadiluwih 64171 kabupaten Kediri	-7.86865	112.00122	6	
+Masjid An Ni'mah Toyoresmi	Jalan Mangun Karso, Kediri	-7.86375	112.01344	6	
+Stand Bunga Buegenvil	Jl. Raya Ngadiluwih, RT.02/RW.01, Kediri Kabupaten	-7.86889	112.00101	6	
+Pilar pitoe residence	ds mangunrejo kecamatan ngadiluwih kediri	-7.86654	112.01607	6	
+UPTD Puskesmas Wonorejo	Kediri Kabupaten	-7.86447	112.00127	5	
+PILAR 99	raya Trate Banjarejo, Kediri	-7.86665	112.01247	5	f
+KUA Ngadiluwih	Jalan Raya Kolak 23, Kediri	-7.86522	112.00179	5	
+Kediri Mall	Jalan Joyoboyo, Indonesia, Kediri Kabupaten	-7.86037	112.00358	5	s
+Sentra Tanaman	Desa Mangunrejo RT 03 RW 02 Ngadiluwih - Kabupaten Kediri	-7.86653	112.01607	5	
+Madin Syekh Abdul Qodir Al-Jilani	Jawa	-7.86699	112.01643	5	
+Balungan Pedas	Kediri Kabupaten	-7.86104	112.00267	5	f
+Kolam Pemancingan dan Lesehan Tirta Mas	Jl. Raya Kolak No.86, Kediri Kabupaten	-7.86233	112.00191	5	f
+Redjo Mulyo Jaya Farm	Redjo mulyo trisulo, Kediri	-7.86804	112.00101	5	
+M jaya martabak terang bulan	Jalan raya kolak, Kediri	-7.86905	112.00095	5	f
+Madu Randu JK Raw Honey	Jl kenongo dusun kolak selatan desa wonorejo kec ngadiluwih, Kediri	-7.86865	112.00122	5	
+Yamahamataram Sakti Ngadiluwih	Jalan Raya Kolak 77a, Kediri	-7.86884	112.00121	5	
+Getuk Pisang Rojo Nongko	Jalan Tinalan IV/8, Kediri Kabupaten	-7.87253	112.00014	5	f
+pemdes_mangunrejo	Dusun Krajan Rt 02 Rw 02 Desa Mangunrejo Kecamatan Ngadiluwi, Kediri	-7.86653	112.01607	5	
+Zanafa Market	Jl. Sersan Suharmaji Trate Banjarejo Ngadiluwih, Kediri	-7.86356	112.00194	5	
+Nena frozen food	Jalan Raya Kolak 1, Kediri	-7.86097	112.00178	5	f
+Dapoer Mammah	Jawa	-7.87465	112.01496	5	f
+PT. Bintang Utama Propertindo	Jl. Raya Ngadiluwih, Kediri Kabupaten	-7.86838	112.00106	5	
+SD Negeri 08 Ngronggo	Jalan Melati Raya 1, Kediri	-7.86146	112.00301	4	
+Mas Hendri Sablon	Kediri Kabupaten	-7.87213	112.00204	4	
+Total Buah Nusantara	Jl. Waringin No.20, Kediri Kabupaten	-7.86715	112.01850	4	
+Dhoho Regency	Jalan H Bakar, Kediri	-7.86280	112.00548	4	
+Perum Mangunrejo Village	Desa mangunrejo kecamatan ngadiluwih kabupaten kediri provin	-7.87310	112.01396	4	
+Mutiara Percetakan	Jl. Ki Ageng Muneng, RT.03/RW.01, Kediri Kabupaten	-7.86188	112.01859	4	
+Cafe WA	Jalan Raya Kolak 9 RT.1/RW.1, Kediri Kabupaten	-7.86172	112.00191	4	c
+BILO CELL ( Servis hp )	Jl. Waringin, Kediri Regency	-7.86736	112.01649	4	
+TK Dharma Wanita Mangunrejo	Jawa	-7.87265	112.01466	4	
+ABC Pulsa Ari Barokah Cell	Jalan Pande RT2/RW4, Kediri Kabupaten	-7.87702	112.00075	3	
+mandiri jaya mobil	Perumahan Rembang Harmoni 1, Kediri	-7.87823	112.00536	3	

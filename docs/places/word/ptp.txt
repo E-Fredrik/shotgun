@@ -1,0 +1,42 @@
+PTPN X	Jalan Rajawali 29, Surabaya	-7.23762	112.73730	9	
+PTPN I Regional 5	Jalan Rajawali 44, Surabaya	-7.23485	112.73367	9	
+ptpn x PG. Pesantren Baru	Jalan Mauni 307, Kediri Kota	-7.83408	112.05552	9	
+Puslit Sukosari PTPN 1 Regional 4	Jalan Raya Wonorejo - Jatiroto KM. 9. Ds. Sukosari, Kecamata	-8.10204	113.35079	9	
+Ptp Xxii Pg Jatiroto	Jalan Ranupakis 1, Lumajang	-8.13340	113.22195	8	
+Kantor Aku PTPN 10 Kebun Kertosari	Jalan Jenderal Ahmad Yani 695, Jember	-8.18413	113.76827	8	f
+Kantor Direksi PTPNX	Jalan Jembatan Merah 3, Surabaya	-7.23791	112.73737	8	
+Klinik Mutiara Sehat PTP	Komp. PTP Perkebunan 23 Jl. Raya Karanglo No.27, Malang Kabupaten	-7.92074	112.65508	8	
+PTPN XI - PG Wringin Anom	Situbondo	-7.70698	113.97372	8	
+Gedung PTPN XXII	Surabaya	-7.23775	112.73496	8	
+PTPN I Regional 5 Kebun Kalirejo	Dusun Kalirejo Desa Tulungrejo, Banyuwangi	-8.32803	114.08698	8	
+Pos pantau psti ptpr pati	Jalan lingkar selatan pati	-6.79251	111.01591	7	
+UPT PTPB Kepanjen	Jalan Trunojoyo 12, Malang Kabupaten	-8.14642	112.56884	7	
+Pg Modjopanggoong (Ptpn X), Tulungagung-East Java	Tulungagung	-8.04922	111.87291	7	f
+Masjid Darussalam PTPN	Jember	-8.20513	113.58307	7	m
+PTPN XI	Jl. Merak No. 1, Surabaya	-7.23805	112.73474	7	
+PTPN 1 REGIONAL 4 Kebun Tembakau Ajong Gayasan	Jalan MH Thamrin 143, Jember	-8.21421	113.67684	7	
+PTPN XII Persero Perkebunan Sumber Jambe	Dusun Sumber Jambe, Desa Kandangan, Kecamatan Pesanggaran, K, Sumbermanggis	-8.51922	113.98172	7	
+Wisma Limas PTPN 11	Jl. Taman Wisata No.17, Pasuruan	-7.70099	112.63409	7	
+Ptpn Xi (Persero) Pg.Pagotan	Madiun	-7.70316	111.53693	7	
+ptpn x PG. Pesantren Baru	Jalan Mauni 307, Kediri Kota	-7.83480	112.05441	7	
+PTPN XII Persero Perkebunan Sumber Jambe	Dusun Sumber Jambe, Desa Kandangan, Kecamatan Pesanggaran, K, Sumbermanggis	-8.51910	113.97732	7	
+PG. Toelangan PTPN X Sidoarjo	Sidoarjo	-7.47702	112.64876	7	
+PTPN XII	Jalan Rajawali 44, Surabaya	-7.23485	112.73360	6	
+PTPN 1 Kebun Kalisanen KottaBlater	jln. Abdul Ghafur, Dusun Kalisanen, Desa Curahtakir, Jember	-8.35901	113.72379	6	
+Rumah Sakit PTPN XII Kaliwates	JL. Ajung Krajan, Ajung, Jember	-8.18169	113.67516	6	h
+Rumah Sakit PTPN XI Wonolangan	Jalan Raya Dringu 115, Probolinggo	-7.76840	113.24755	6	h
+Kantor Direksi PTPN 12	Jl. Rajawali No.44, Surabaya	-7.23494	112.73367	6	
+RS PTPN Kaliwates	Jalan Gajah Mada, Jember	-8.18270	113.66292	6	h
+Pusat Penelitian PTPN XI Sukosari Jatiroto	Jalan Raya Wonorejo - Jatiroto KM. 9, Lumajang	-8.11233	113.30515	6	
+Rumah Sakit PTPN XII Bhakti Husada	Jalan Krikilan, Banyuwangi	-8.30089	114.07269	6	h
+PTPN XII Kebun Silosanen	Jember	-8.32337	113.85645	6	
+PTP Nusantara XII Kebun Kendeng Lembu	Karangharjo/Terblasala 04, Glenmore, Banyuwangi	-8.36470	114.02206	6	
+Mess PTPN XII	Jl. Gajah Mada No.76, Jember	-8.17298	113.69056	5	
+PGTasikmadu. PTPN9	Karanganyar	-7.58940	110.92559	5	
+Proyek Bio Ethanol 100KL/Day, PTPNX, PG Gempol Krep Mojokerto	Jl. Raya Gedeg, Mojokerto	-7.45548	112.38419	5	
+PTPN XII Ngrangkah Pawon	Kediri Kabupaten	-7.90092	112.22595	5	
+Proyek Bio Ethanol 100KL/Day, PTPNX, PG Gempol Krep Mojokerto	Jl. Raya Gedeg, Mojokerto	-7.45534	112.36097	5	
+PTPN XII Wilayah I Kalikempit	Jalan Raya Glenmore, Banyuwangi	-8.32969	114.09573	5	
+PTPN 12 Kantor Wilayah Kali Kempit	kali kempit, Banyuwangi	-8.32376	114.07958	5	
+PTP Hasfarm Sukokulon	Kebun Sukokulon Ds. Pondokdalem, Tanggul, Jember	-8.14214	113.68221	5	
+Rumah Sakit PTPN XI	Jalan Jenderal Sudirman 81, Lumajang	-8.13439	113.32281	5	h

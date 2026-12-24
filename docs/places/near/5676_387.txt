@@ -1,0 +1,21 @@
+UD Sutopo	Jl. Raya, Probolinggo	-7.74320	113.53027	9	
+Toko Rizquna, Sidorejo, Kota-Anyar, Probolinggo	Jl. Kotaanyar, Sidorejo, Kotaanyar, Probolinggo, Jawa Timur	-7.74576	113.53435	9	s
+SMPN 1 Kotaanyar	SUKOREJO KOTAANYAR, Probolinggo	-7.75395	113.53695	9	
+Pasar Kotaanyar	Jl. Kotaanyar, Probolinggo	-7.74479	113.53413	9	
+Cafe Fajar	Jl. Kotaanyar RT. 3 RW. 2 Sukorejo, Probolinggo	-7.75217	113.53644	8	c
+Pesantren Darut Taqwa	Ds.KEDUNGREJOSO Kec.KOTAANYAR, Kota-anyar	-7.75457	113.52066	8	
+Toko Surga Hati	Jalan Triwungan No.23, Probolinggo Kabupaten	-7.74398	113.53020	8	f
+Masjid Al Hidayah	Unnamed Road, Probolinggo Kabupaten	-7.74720	113.53027	8	m
+Pondok Pesantren Istiqlal	Jln. SDN Sumbercenteng No. 35 Kotaanyar, Probolinggo	-7.74331	113.53333	7	
+Buket Kotaanyar	rmh cat kuning, Gang barat pasar, RT.08/RW.02, Probolinggo	-7.74491	113.53318	6	
+Lesehan Panji Laras	Jalan Raya No.352, Probolinggo	-7.74351	113.53054	5	f
+SD Negeri Triwungan	Probolinggo	-7.74030	113.52289	5	
+Masjid Raisul Anwar	Kota-anyar	-7.75706	113.52434	5	m
+Puskesmas Kotaanyar	Jalan Raya Kota Anyar, Probolinggo	-7.75065	113.53603	5	h
+Bengkel Mobil Mandiri Motor	desa, Probolinggo	-7.74112	113.53558	4	
+Masjid Nurul Qodim	Jalan Kota Anyar, PAITON, Indonesia, Probolinggo	-7.75088	113.53577	4	m
+Musholla As-Shobirin	Probolinggo Kabupaten	-7.74880	113.52991	3	m
+MI Al-Hanafiya	Probolinggo Kabupaten	-7.74950	113.53129	3	
+Toko Electrik Satelit	Probolinggo Kabupaten	-7.74705	113.53107	3	
+SDN Kotaanyar 01	Probolinggo	-7.74676	113.53454	3	
+Dave Barbershop	Probolinggo Kabupaten	-7.74882	113.52902	3	

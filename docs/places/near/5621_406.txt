@@ -1,0 +1,43 @@
+MTSN 5 Blitar	Jalan Raya Selorejo, Blitar	-8.13726	112.42120	9	
+Rumah Buah Azzahra	Jl. Kembar, RT.14/RW.02, Blitar	-8.13276	112.43454	9	f
+Dusun Buneng	Buneng - Boro, Blitar Kabupaten	-8.12266	112.43931	9	
+Alfamart	Jl. Kembar No.Ds, RT.01/RW.02, Blitar	-8.13201	112.43632	9	s
+Dusun Buneng	Buneng - Boro, Blitar Kabupaten	-8.12326	112.43984	9	
+UPTD Pendidikan Kecamatan Selorejo	Jl. Raya Wlingi-Karangkates No.24, Blitar	-8.13590	112.42487	8	
+Kulon Kebon	Kulon Kebon, Buneng, Selorejo, Blitar	-8.13983	112.42619	8	
+Kulon Kebon	Kulon Kebon, Buneng, Selorejo, Blitar	-8.12435	112.43720	8	
+Z'vero Butik	Unnamed Road, Blitar	-8.13203	112.43731	8	
+Lesehan Deso	Jl. Kembar, Blitar	-8.13378	112.42807	8	f
+Putra Jaya Meubel	Jl. Kembar, Blitar	-8.13313	112.43424	8	
+Lapangan Bumi Pandawa, Buneng	Jalan Pandawa, Dusun Buneng, Desa Boro, Kecamatan Selorejo, , Blitar	-8.12225	112.43921	8	
+Selorejo-Kab Blitar	Blitar	-8.13854	112.42519	8	
+Selorejo-Kab Blitar	Blitar	-8.13521	112.42285	8	
+Bmt Audio/Berkah Mbah'e Tobacco	Dsn. Sumberjo Ds. Olak-Alen, Kecamatan Selorejo	-8.13783	112.43575	7	
+Gudang	Rt 4 Rw 1 Dan. sumberjo Ds. olak-alen, Kecamatan Selorejo	-8.13782	112.43578	7	
+Polsek Selorejo Blitar	Jln. Raya Simpang Tiga No. 1 Selorejo Blitar, Blitar Jawa Timut	-8.13620	112.42065	7	
+MI Terpadu Sananul Huda	Jalan Raya Sumberagung 45, Blitar	-8.12654	112.42152	7	
+Kantor Desa Selorejo	Blitar	-8.13907	112.42581	7	
+Relawan TIK Kabupaten Blitar	Jl. Raya Selorejo No.RT05, RW.01, Blitar	-8.13511	112.42302	7	
+MI Terpadu Sananul Huda	kepel RT/RW: 02/01 Ds Sumberagung Selorejo, Blitar	-8.13653	112.42072	7	
+Luxscar Auto Detailing	nasional 3, Blitar	-8.13419	112.42254	7	
+Lapangan Desa Olak-Alen	Depan lapangan, RT.01/RW.01, Blitar	-8.13176	112.43240	7	
+SMK YP 17 Selorejo	Jl. Raya Selorejo No.48, Blitar Kabupaten	-8.13564	112.42197	6	
+Alfamart	Jl. Raya Selorejo, RT.2/RW.2, Blitar	-8.13578	112.42112	6	s
+Toko Pertanian Paknam Mlagi-Ngantang	Jl. Bendungan Selorejo, Mlagi, Ngantang (Sebelah Bakso Alami, Blitar	-8.13611	112.42326	6	
+Toko Kicus (Pengecer blue gaz)	Jl. Raya Wlingi-Karangkates No.18, Blitar	-8.13842	112.42577	6	f
+Bombom Summer Spring	Jalan Raya Selorejo 18, Blitar Kabupaten	-8.13654	112.42072	6	
+Bank BRI UNIT Selorejo	National Rte 3, Blitar	-8.13835	112.42600	6	a
+Apotek CIA Medika	Jalan Dusun Sumber Agung No.34, RT.01/RW.02, Blitar	-8.12354	112.42007	6	h
+jj_vapepod	Jl. Kembar selorejo Kec. Selorejo, Blitar	-8.13654	112.42072	6	
+MIN 1 Blitar	Selorejo, Blitar	-8.13653	112.42072	5	
+AW adenium	Dsn. Selorejo RT.05/ RT.02 ds. selorejo kab. blitar	-8.13983	112.42619	5	
+Jembatan Karangkates	Karangkates, Malang	-8.13281	112.43497	5	
+Jembatan Karangkates	Karangkates, Malang	-8.13324	112.43388	5	
+Dapur Ndeso	Jl Raya Selorejo, Blitar	-8.13383	112.42768	5	f
+Pertanian Cerdas dan UMKM Desa	Jalan Raya Selorejo 18, Blitar	-8.13810	112.42030	5	
+Pertanian Cerdas dan UMKM Desa	Jl. Raya Selorejo, Dsn. Darungan RT05 RW01, Desa Selorejo, K, Blitar	-8.13511	112.42305	5	
+Masjid Baitul Adhim	Jl. Raya Sumberagung No.45, Blitar	-8.12670	112.42137	5	m
+SDN Selorejo 01	Blitar	-8.13518	112.42262	4	
+Sanggar Rias Oqy-Fairuz	Blitar	-8.13677	112.42358	3	
+Nibras House Selorejo Kab Blitar	Blitar	-8.13627	112.42607	3	
+Salon Nindi	Jalan Dusun, RT.05/RW.01, Blitar	-8.13409	112.42259	3	

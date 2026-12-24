@@ -1,0 +1,19 @@
+Puskesmas Sumbersari Kabupaten Madiun	Jl. Raya Tulung No.5, Madiun	-7.52357	111.69174	9	
+Bakso Klenger	Jl. Supriyadi, RT.04/RW.01, Madiun	-7.53754	111.68562	8	f
+Bidan Yuniar Suluh Argo	Jalan Supriyadi, Madiun	-7.53805	111.68742	8	h
+Apotek Bumi	Jl. Gajah Mada, Madiun	-7.53968	111.68091	8	h
+Nasi Goreng Bu Agung	Jl. Raya Klumutan, Madiun	-7.52286	111.69228	8	f
+Klinik Pratama Nining Husada	Jl. Supriyadi No.435, RT.11/RW.03, Madiun	-7.53676	111.68137	8	h
+Griya Caruban Asri	Desa Bongsopotro, Kec. Saradan, Kab. Madiun	-7.53962	111.69238	8	
+Galeri Printing Caruban	Jalan Bener 3, Madiun	-7.53227	111.68098	7	
+Pemerintah Desa Ngepeh	Jalan Gajah Mada 19, Madiun	-7.53889	111.68243	7	
+Naima Transwisata	dukuh robahan Ds.robahan kec.saradan kab.madiun, Kecamatan Saradan	-7.53711	111.69537	7	
+Perguruan Ilmu Sejati	Sukorejo Saradan Caruban, Madiun	-7.53765	111.68389	7	
+Kantor Kepala Desa Sukorejo	Ilmu sejati, Jl. Perguruan No.01, Madiun	-7.53896	111.68191	6	
+Masjid Jami' Al-Badar	Madiun	-7.53547	111.68327	6	m
+Bongsopotro kampung kita	bongsopotro saradan-madiun	-7.53962	111.69238	5	
+Madu Onggu Madiun	Jl. Raya Tulung No.Ds, Madiun	-7.52356	111.69197	5	f
+Tol SOKER Ruas Ngawi Kertosono Paket3	Madiun	-7.53455	111.68495	4	
+AS Solutions	Dusun Patran RT.12 / RW.02, Desa Sumbersari, Kec. Saradan, Madiun	-7.52006	111.69543	4	
+Kios Arka	Sumber Sari, Jl. Dusun Sumbersari, RT.01/RW.02, Madiun	-7.52373	111.69328	3	
+Warung Rujak Petis dan Es Kelapa Muda Sumber Rejeki	Jln.Sendang Sumbersari Saradan Madiun	-7.52331	111.69229	3	f

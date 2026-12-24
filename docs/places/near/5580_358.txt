@@ -1,0 +1,41 @@
+MTsN 2 Bojonegoro	Jl. Dr. Soetomo No.58, Bojonegoro	-7.16255	111.61272	9	
+Ponpes Irsyaduth Tholabah II	RT.18/RW.4, Padangan	-7.16665	111.61656	9	
+SMA Negeri 1 Padangan	Jl. Dr. Soetomo No.2, Bojonegoro	-7.16805	111.60983	9	
+Rumah Makan Lombok Abang	Jl. Ngawi Padangan, Bojonegoro	-7.17979	111.60204	9	f
+MAN 5 Bojonegoro	Jl. Dr. Soetomo No.50, Bojonegoro	-7.16349	111.61219	9	
+Alfamart	Jl. Dr. Soetomo, Bojonegoro	-7.16436	111.61144	9	s
+RM Taman Kampoeng	Jl Dr Soetomo,Rt/Rw 18/04, Padangan	-7.16188	111.60823	9	f
+RSUD Padangan,Bojonegoro	Dr. Soetomo, Bojonegoro	-7.16746	111.60951	9	h
+Pt Pln Ulp Padangan	Jl. Bojonegoro - Ngawi	-7.16630	111.61058	9	
+SMA PGRI Padangan	Jl. Dr. Soetomo, Bojonegoro	-7.16463	111.61053	9	
+Optik Nusa Jaya	pertokoan Pengkok Square, Jl. Dr. Soetomo Pengkok, RT.04/RW., Bojonegoro	-7.16407	111.61185	9	h
+Pasar Dono, Padangan	Jalan Raya Ngawi, Bojonegoro	-7.17676	111.60406	9	f
+Ud Bunga Sakti	Jl. Dr. Soetomo No.44, Bojonegoro	-7.16454	111.61153	9	
+Kedai Kopi Mbak Tinuk	Jl. Bojonegoro - Ngawi, RT.08/RW.02	-7.17825	111.60322	9	c
+Rumah Sakit Umum Daerah Padangan	Jl. Dr. Soetomo No.02, Bojonegoro	-7.16784	111.60935	9	h
+Kopi & Teh	Ds. Cendono, Bojonegoro	-7.17541	111.60489	8	c
+FF Choco & Coffee	Jl. Bojonegoro - Ngawi Desa, RT.02/RW.01	-7.17471	111.60566	8	c
+Balai Desa Cendono	Bojonegoro	-7.17515	111.60539	8	
+Pasar Cendono	Desa Cendana, Bojonegoro	-7.17647	111.60391	8	
+Mutamtour Padangan	Jalan Dr Sutomo 8, Bojonegoro	-7.17507	111.60532	8	
+Alhadi Genius	Jalan Dr Sutomo 1, Bojonegoro	-7.16233	111.61256	8	
+Warung KLP	Jl. Dr. Soetomo No.54, Bojonegoro	-7.16270	111.61238	8	c
+Sultan Travel Haji Dan Umrah Cabang Bojonegoro	Jl.soetomo no.58 Desa pengkok Padangan bojonegoro, Kecamatan Padangan	-7.16209	111.61272	7	
+Sablon Plastik Murah	Rowobayan RT 17, RW.04, Bojonegoro	-7.16362	111.61693	7	
+Dk Ac Mobil	Jl. Nasional 20, Cendono, Kec. Padangan, Kabupaten Bojonegor	-7.17707	111.60475	7	
+RM Lesehan Pak Soleh	Jalan Bojonegoro - Ngawi RT. 2/RW. 2 Ngasinan	-7.16985	111.60854	7	f
+Ayam Geprek Sako	Jl. Bojonegoro - Ngawi	-7.16949	111.60836	7	f
+"Warkop "Mak Yah""	Ndono - Padangan, Bojonegoro	-7.17148	111.60768	6	c
+PPTQ Al Bahroin	Bojonegoro	-7.16153	111.61243	6	
+Ponpes Salafiyah Al Bahroin	Jl. Dr. Soetomo, RT.18/RW.05, Bojonegoro	-7.16267	111.61192	6	
+Kampoeng Nonong	Pengkok RT. 018/RW. 04, Padangan	-7.16327	111.60544	5	f
+Ravisda 107.8 FM	Jl.Dr. Sutomo, Padangan, Bojonegoro	-7.17507	111.60532	5	
+Pbi-Ut Padangan	Jalan Dr Sutomo 11, Bojonegoro	-7.17890	111.60268	5	
+FF Collection	Jl. Nasional 20, Bojonegoro	-7.17469	111.60559	5	
+Kantor Pos Padangan	Jl. Dr. Soetomo No.62, Bojonegoro	-7.16176	111.61323	4	
+Bengkel 3 Saudara	Bojonegoro	-7.17837	111.60331	4	
+UD. Borobudur	Jalan Bojonegoro Ngawi RT 02/ RW 01 Cendono	-7.17448	111.60548	4	
+Mie Ayam & Bakso Super Pak Yanto	Jl. Dr. Soetomo Pengkok, RT.18/RW.6, Bojonegoro	-7.16472	111.61118	4	f
+Tk Muslimat pancasila	Jl. DR. Soetomo Gg. 4 No.72, Bojonegoro	-7.16014	111.61538	4	
+Bengkel Santoso Motor	Jl. Bojonegoro - Ngawi	-7.16979	111.60837	4	
+Kud Padangan	Jl. Dr. Soetomo No.1, Padangan	-7.16641	111.61022	4	a

@@ -1,0 +1,65 @@
+RSUD R.A. Basoeni	Jl. Raya Gedek - Ploso No.17, Mojokerto Kabupaten	-7.45627	112.39395	9	h
+Afka ClodiShop	Perum gading permai, Mojokerto Kabupaten	-7.44134	112.39764	9	
+PG Gempolkrep	Gedeg, Mojokerto	-7.45740	112.38292	9	
+Toko Fausta Mitra Abadi	Jl. Raya Gempolkrep No.185, Mojokerto	-7.45760	112.38740	9	f
+Desa Beratwetan	Jalan Haji Abdul Fatah 17, Mojokerto	-7.44116	112.39870	9	
+Toko Pojok Al Ibad	Unnamed Road, Mojokerto Kabupaten	-7.45234	112.39191	9	s
+MI Muhammadiyah Gedeg	Jl H Nur Hasyim No.6, Mojokerto Kabupaten	-7.45494	112.39282	9	
+Warung Babe Gedeg	Jl. Raya Gedek - Ploso No.192, RT.5/RW.23, Mojokerto Kabupaten	-7.45686	112.39059	9	c
+Rasya Cell	Dusun Ngudikidul RT. 19 RW. 04 Gang Kartini Gempolkerep, Mojokerto	-7.45658	112.38793	8	
+Garis Senja Coffee Shop	Jl.Kemerdekaan, Mojokerto	-7.45476	112.39696	8	f
+Angkringan Arjuna New Madyo Laras	Jl. Mojokerto-Lamongan No.31, Mojokerto Kabupaten	-7.45264	112.39357	8	c
+Puskesmas Gedeg	Jalan Raya, Mojokerto Kabupaten	-7.45675	112.39096	8	
+Maju Jaya Meubel	Jalan Raya Gempol Kerep 4, Mojokerto	-7.45603	112.39207	8	
+Warung Mbak Sri	jl. stasiun 2 ,rt 11/ rw 02,no 450, Mojokerto	-7.45594	112.38620	8	f
+Jual Beli Laptop Bekas Mojokerto	jln. raya gempolkerep, kec. gedeg, mojokerto	-7.45763	112.38641	8	
+Ferry Bakery	Jl. Raya Gempolkrep No.2, Mojokerto Kabupaten	-7.45583	112.39239	8	f
+SMA Negeri 1	Jl. Pendidikan No.55, Mojokerto Kabupaten	-7.45421	112.39857	8	
+Warung Kopi Mayang Seto	Jl. Raya Gempolkrep No.25, Mojokerto Kabupaten	-7.45637	112.39165	8	c
+Smp Gedeg Swasta [Mojokerto]	Mojokerto	-7.45630	112.39822	7	
+Klinik Pratama Nusa Medika	Jl. Raya Gempolkrep, Mojokerto	-7.45757	112.38239	7	h
+Village Hall Gempolkerep	Jl. St. No.12, Mojokerto	-7.45694	112.38793	7	
+Chalaroste Cafe	jl raya gedeg, Kecamatan Gedeg	-7.45751	112.38696	7	c
+Mc Sport Konveksi	Jl. Kauman No. IV Desa Gedeg, Kecamatan Gedeg	-7.44988	112.39484	7	
+Smp Pgri Gedeg	Jalan Raya Gedeg 77, Mojokerto	-7.45666	112.39792	7	
+SMA Negeri 1 gedeg	Jl. Pendidikan No. 55, Mojokerto	-7.45587	112.39412	7	
+Puskesmas Gedeg	Jalan Raya Gempolkerep, Mojokerto	-7.45620	112.39557	7	h
+Rumah Bu Riris	H95V+F4V, Bandung Kulon, Bandung, Kec. Gedeg, Kabupaten Mojo, Kecamatan Gedeg	-7.44086	112.39291	7	
+Garasi Palet | Furniture & Interior	Jl. Pendidikan No.1, RT.22/RW.05, Mojokerto Kabupaten	-7.45637	112.39093	7	
+Balai Desa Gempolkerep	Jl. Stasiun RT. 18 RW. 04 Desa Gempolkerep Kecamatan Gedeg, Mojokerto	-7.45692	112.38805	7	
+Klinik Ruqyah Mojokerto	Ds. Batan Krajan RT 02 RW 01, Kecamatan Gedeg, Kabupaten Moj	-7.45641	112.39595	7	
+Energi Agro Nusantara	jalan raya gempolkerep, Mojokerto	-7.45677	112.38960	7	
+Alfamart Raya Gedek	Jl.Raya Gempolkerep (362801, Mojokerto Kabupaten	-7.45626	112.39180	6	s
+Toko Pak Gun	Dsn. Sukosewu Ds.Gempokerep Kec. Gedeg no.202, Mojokerto	-7.45742	112.38682	6	
+CV.Bumi Amanah Sejahtera	Jl. Raya Gedek - Ploso, Mojokerto Kabupaten	-7.45645	112.39175	6	
+Star Residence	Jalan Kesamben 5, Jombang	-7.45931	112.39301	6	
+PT Energi Agro Nusantara	Jl. Raya Gempolkrep, Mojokerto	-7.45517	112.38432	6	
+Pasar Gedeg	Jl. Magersari - Ngareskidul No.192, Mojokerto	-7.45739	112.38821	6	f
+Kanaya Barokah	Jln. Raya Gempolkerep, Dsn. Ngudi Kidul Ds. Gempolkerep Kec., Mojokerto	-7.45761	112.38657	6	
+Donat Huruf Mojokerto	Bandungkulon RT 02 RW 06 Desa Bandung Kec Gedeg, Mojokerto	-7.44387	112.39227	6	f
+Cv. Restu Abadi	Jalan Raya Gedek, Mojokerto	-7.45548	112.39490	6	s
+Sinar Permata Cell	Jalan Raya Gedeg-Ploso RT. 1 RW. 2, Mojokerto Kabupaten	-7.45613	112.39196	5	
+Proyek Bio Ethanol 100KL/Day, PTPNX, PG Gempol Krep Mojokerto	Jl. Raya Gedeg, Mojokerto	-7.45548	112.38419	5	
+SDN Bandung 2	Mojokerto Kabupaten	-7.44141	112.39578	5	
+AYFarm_Yachya	Mojokerto	-7.44908	112.38383	5	
+Polsek Gedeg	Jalan Raya Gempolkerep, Mojokerto Kabupaten	-7.45686	112.39994	5	
+PT. Arminareka Perdana Mojokerto "Travel Umroh & Haji Plus"	Mojokerto	-7.45761	112.38657	5	
+SD Negeri Gedeg	Mojokerto	-7.45416	112.39675	5	
+SD Negeri Gedeg	Mojokerto	-7.45415	112.39497	5	
+Pengobatan Alternatif - Tombo Al-Khoir	Jl. Panti Asuhan Yatim, Ngudi Lor, Bandung, Kec. Gedek, Mojokerto	-7.45194	112.39122	5	
+Warkop Semar 337	Ds. Gedeg, 9 No.2, RT.9/RW.2, Mojokerto Kabupaten	-7.45652	112.39508	5	c
+Apotek Gedeg Farma	Jl. Raya Gempolkrep No.705, Mojokerto	-7.45729	112.38972	4	h
+Grosir Kurma Mojokerto	Jl. Pendidikan No.7, Mojokerto Kabupaten	-7.45592	112.39602	4	
+Republik Wisanggeni Coffee	Mojokerto Kabupaten	-7.45547	112.39124	4	c
+Rajawali Cell	Jl. Mojokerto-Lamongan, RT.2/RW.5, Mojokerto Kabupaten	-7.44044	112.39385	4	
+Bakso Marjex	Jl. Pendidikan, Mojokerto Kabupaten	-7.45554	112.39664	4	f
+Warkop Kompak	Jl. Kauman, Mojokerto Kabupaten	-7.45408	112.39398	4	c
+Masjid Baiturrahman Gedeg	Mojokerto Kabupaten	-7.45463	112.39542	4	m
+Klinik 33	Unnamed Road, Mojokerto Kabupaten	-7.45622	112.39530	4	h
+Balai Desa Gedeg	Mojokerto Kabupaten	-7.45458	112.39648	4	
+Madrasah Ibtidaiyah Miksyaful Ulum	Jalan Berat Wetan 17, Mojokerto Kabupaten	-7.44128	112.39928	4	
+Warung Pojok Bu Sriah	Jl. Magersari No.16, Mojokerto Kabupaten	-7.45534	112.39391	4	c
+Karya Langgeng	JL. Kramat Temenggung, RT. 02/01, Gedek, Mlirip, Mojokerto Kabupaten	-7.44143	112.39938	3	
+SDN Bandung I	Desa Bandung Kecamatan Gedeg, Mojokerto	-7.44159	112.39345	3	
+Koperasi Karya Jaya	JL. Stasiun Lespadangan, No. 20, Gedek, Mlirip, Mojokerto Kabupaten	-7.44138	112.39939	3	a
+Sumber Muncul	Jalan Bandung Wetan, Mojokerto Kabupaten	-7.44125	112.39935	3	

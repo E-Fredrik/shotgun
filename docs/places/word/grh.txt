@@ -1,0 +1,25 @@
+Grha Dipo PMCku	Jl.Diponegoro, Pati	-6.74866	111.03169	9	h
+Grha Mahameru	Jalan Raya Jemursari 77, Surabaya	-7.32214	112.74293	9	f
+Rumah Sakit Grha Husada	Komplek Perum, Jl. PT Petrokimia Gresik Jl. Padi No.3	-7.15396	112.64632	9	h
+Klinik Grha Kumala	Jalan Raya Panglima Sudirman 237, Probolinggo	-7.75670	113.22314	9	h
+Klinik Grha Kumala	Jalan Raya Panglima Sudirman 237, Probolinggo	-7.75384	113.21828	9	h
+Grha Mangga	Jl. Mangga No.5, RW.7, Madiun	-7.63322	111.52154	9	
+Grha Pawitra Trowulan	Jl. Candi Gentong, Mojokerto Kabupaten	-7.54448	112.37944	9	
+Klinik Pratama Keluarga Sehat Pati (Grha Dipo)	Jl. Diponegoro No.30, Pati	-6.74842	111.03192	9	
+Grha Mahar Agung	Jalan Raya, Sidoarjo	-7.47619	112.64915	8	
+Grha DPW PPNI Jawa Timur	Komplek YKP, Kendangsari VII No.1, Surabaya	-7.32307	112.74365	8	h
+Grha Akuntan Jatim IAI	Jl. Krukah Utara No.64, Surabaya	-7.29357	112.75279	8	
+Grha Bumi Pertiwi	jl. Raya Situbondo (selatan PG Pradjekan), Bondowoso	-7.81522	113.96902	8	
+Grha 99	Jl. Cengger Ayam No.30, Malang Kota	-7.94828	112.63196	8	
+Gedung Grha Satu	Bandara Juanda Surabaya	-7.37418	112.78720	7	
+Perumahan Grha Taman Pelangi 2 Bunder Gresik	Kedanyang, kec. Kebomas, kabupaten Gresik, Jawatimur 61124	-7.19115	112.65845	7	
+Grha Futsal	Jl. Rajawali 55, Surabaya	-7.23562	112.73154	7	
+Grha Pergerakan PMII Kediri	Jl. Betet Barat No. 20, Kel. Betet, Kecamatan Pesantren	-7.84980	112.03542	7	
+Grha Pusvetma	Jalan Ahmad Yani 68, Surabaya	-7.31691	112.73273	7	
+PT. Aneka Jasa Grhadika	sh, Jl. Prof. Dr. Moh. Yamin No.122, Gresik	-7.15111	112.63411	7	
+Yayasan Grha Afirmasi Edukasi Sosial	Banyuwangi	-8.28140	114.31600	7	
+‎​Puspa Agro ‎​PT. Jatim Grha Utama	Jalan Sawunggaling 177-183, Sidoarjo	-7.37173	112.68401	6	
+Grha Wonokoyo	Taman Bungkul St No.1-7, Surabaya	-7.29065	112.73917	6	
+Grha Senyum Desa Indonesia	Sampang	-7.07491	113.12924	5	
+Grha Toelangan	Sidoarjo	-7.46989	112.64954	5	
+GrhaRajawali	Jalan Rajawali 57, Surabaya	-7.23549	112.73505	5	

@@ -1,0 +1,55 @@
+Surabaya Polres Tanjung Perak	Surabaya	-7.19982	112.73401	9	
+Masjid Baitul Hakam	JL. Kalimas Baru, No.121, Perak Timur, Pabean Cantikan, Surabaya	-7.19859	112.73390	9	m
+GPIB Bahtera Hayat Surabaya	Jl. Laksda M.Natsir, Tanjung Perak. Surabaya, Jawa Timur	-7.19757	112.73225	9	m
+PT Pelabuhan Indonesia III (Persero)	Jalan Tanjung Perak Barat 610, Surabaya	-7.19830	112.73254	9	a
+Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Tanjung Perak	Jalan Kalimas Baru 194, Surabaya	-7.19971	112.73435	9	
+Dermaga Jamrud Utara Tanjung Perak	Jalan Tanjung Perak, Surabaya	-7.19752	112.73144	8	
+Kantor Adpel Tanjung Perak	Jalan Kalimas Baru, Surabaya	-7.19684	112.73400	8	
+RM Tanase	Jl. Perak Timur No.564 B4, Surabaya	-7.19975	112.73312	8	f
+Kantor Syahbandar Utama Tanjung Perak	Jl. Kalimas Baru No.194, Surabaya	-7.19717	112.73373	8	
+Terminal RORO Jamrud	Jl. Perak Bar. No.437, Surabaya	-7.19904	112.73190	8	
+Pelabuhan Tanjung Perak Surabaya	Surabaya	-7.19693	112.73302	8	
+PT Pelindo Properti Indonesia	Terminal Penumpang Gapura Surya Nusantara, Lantai 2, Surabaya	-7.19681	112.73280	8	
+Pelabuhan zamrud,perak,surabaya	Tanjung perak, Surabaya	-7.19695	112.73251	8	
+Surabaya North Quay	Jl. Jamrud Utara, Surabaya	-7.19697	112.73232	8	
+Kali Mas (vattendrag i Indonesien, Jawa Timur)	Surabaya	-7.19694	112.73499	8	
+Tanjung Perak	Tanjung Perak, Surabaya	-7.19755	112.73190	8	
+Polres Pelabuhan Tanjung Perak	Jl. Kalianget No.1, Surabaya	-7.19980	112.73401	8	
+Dermaga Jamrud Selatan	Jalan Berlian, Surabaya	-7.19905	112.72943	7	
+Dermaga Jamrud Selatan	Jalan Berlian	-7.19897	112.72953	7	
+Terminal Gapura Nusanta Surya	Jln. Tanjung Perak, Surabaya	-7.19698	112.73273	7	
+Gedung Gapura Surya Pelabuhan Tanjung Perak Surabaya	Surabaya	-7.19689	112.73254	7	
+PT Pelindo Daya Sejahtera	Jl. Perak timur 610, Surabaya	-7.19853	112.73178	7	
+Kantor Syahbandar Kelas Utama Tanjung Perak Surabaya	Jl. Kalimas Baru No. 194, Surabaya	-7.19663	112.73415	7	
+Monumen Jalesveva Jayamahe (MONJAYA)	Kawasan Pangkalan TNI AL Armatim, Surabaya	-7.19986	112.73358	7	
+Monumen Jalesveva Jayamahe	Armada Timur Ujung, Surabaya	-7.19545	112.73952	7	
+Pelabuhan Jamrut Selatan	Surabaya	-7.19866	112.73054	7	
+Terminal Roro Jamrud Selatan	Surabaya	-7.19720	112.73159	7	
+Pelabuhan Jamrud Utara	Surabaya	-7.19808	112.72639	7	
+Terminal Jamrud Pelindo III Surabaya	Surabaya	-7.19713	112.73192	7	
+port of Surabaya	Surabaya	-7.19700	112.73170	7	
+KM. Dorolonda Sandar Tanjung Perak Surabaya	Surabaya	-7.19685	112.73415	7	
+Terminal Penumpang Gapura Surya Nusantara	Jalan Tanjung Perak, Surabaya	-7.19710	112.73158	7	
+CV Nur Warda Travel	Jalan Kalimas Baru 194, Surabaya	-7.19763	112.73389	6	
+Port Harbour	Jalan Kalimas, Surabaya	-7.19636	112.73257	6	
+Kapal ASDP WICITRA DHARMA	Surabaya	-7.19955	112.73176	6	
+Kantor Polisi KPPP Tanjung Perak	Tanjung Perak, Surabaya	-7.19945	112.73392	6	
+Surabaya Anchorage Area	At Sea, Surabaya	-7.19684	112.73384	6	
+Pelabuhan Kalimas	Jl. Kalimas Baru No.136, RT.002/RW.10, Surabaya	-7.19970	112.73467	6	
+SPPI III DPC Tanjung Perak	Jalan Tanjung Perak Barat 610, Surabaya	-7.19705	112.73180	6	
+PT Surya Bintang Timur	PT. Surya Bintang Timur, Jl. Perak Timur No.564 A, RW.99, Surabaya	-7.19987	112.73333	6	
+Surabaya/Terminal Jamrud	Jalan Tanjung Perak Barat, Surabaya	-7.19968	112.73273	6	
+Kantor Kesyahbandaran Utama Tanjung Perak	Surabaya	-7.19634	112.73404	6	
+Terminal Tanjung Perak	Surabaya	-7.19967	112.73428	6	
+Pelabuhan Rakyat	Surabaya	-7.19957	112.73490	5	
+Pelindo III Surabaya	Jalan Tanjung Perak Barat 610, Surabaya	-7.19830	112.73254	5	
+Alumnus Osis SMA MUJAHIDIN	Jalan Perak Barat 275, Surabaya	-7.19761	112.73415	5	
+ASDP Indonesia Ferry PT Persero	Jalan Kalimas Baru 194AGed Pelabuhan Penyeberangan Lt 2, Surabaya	-7.19804	112.73434	5	
+Biro Perjalanan Umum	Kantor Syahbandar Utama Tanjung Perak, Jalan Kalimas Baru 19, Surabaya	-7.19732	112.73172	5	
+PT. Pelabuhan Indonesia	Jl. Perak Timur No.620, Surabaya	-7.19829	112.73302	5	
+Terminal Berlian, Tanjung Perak	Tanjung Perak, Surabaya	-7.19728	112.73245	5	
+Harmoni Perkasa Exspress	Jl. Kalimas Baru No.609, Surabaya	-7.19758	112.73433	5	
+KMP Selat Madura I	Jalan Kalimas Baru, Surabaya	-7.19778	112.73468	5	
+Rima Herbal Nasa	Jalan Kalimas Baru 121, Surabaya	-7.19866	112.73391	5	
+Antar Lintas Samudera PT	Perkantoran Citra Kalianget Indah, Block A16, 2nd Floor, Surabaya	-7.19966	112.73399	4	
+Amanda Rumah Makan	Jalan Jamrud Utr 3, Surabaya	-7.19638	112.73389	3	f

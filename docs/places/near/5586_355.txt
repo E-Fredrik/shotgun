@@ -1,0 +1,29 @@
+DESA Wisata Edukasi Gerabah	DS.RENDENG KEC.MALO.KAB.BOJONEGORO	-7.11501	111.72493	9	
+MTs ISLAMIYAH MALO	Bojonegoro	-7.10989	111.72870	9	
+Al-Abror Mosque	Jl. Damai, Bojonegoro	-7.10833	111.73007	9	m
+Cahaya Bintang Cappuccino Cincau	Jalan Tegarong, RT.08/RW.02, Kalitidu	-7.11208	111.73335	9	f
+SMPN 1 Malo	Jl. Trembes No.366, Bojonegoro	-7.10720	111.73772	9	
+Aprowisata	Unnamed Road, Malo	-7.11433	111.72567	9	
+Kantor Pos Malo	Jl. Brawijaya, Bojonegoro	-7.10761	111.73189	8	
+Toko Risma Jaya	Jl. Panji, RT.06/RW.03, Bojonegoro	-7.11315	111.72555	8	
+Pangkas Rambut Lore Jembatan	Jl, RT.11/RW.06, Bojonegoro	-7.10871	111.73383	8	
+Teh Poci Malo	Jl. Dusun Ledok, RT.11/RW.06, Bojonegoro	-7.10880	111.73362	8	c
+Perc Zeiro	Jl. P.U.D No.RT. 02, RT.02/RW.01, Kalitidu	-7.11235	111.72984	8	s
+Cahaya Electronic	One Roghib Way, Bojonegoro	-7.10849	111.73093	7	
+Kantor Kecamatan Malo	Jl. Brawijaya No.277, Bojonegoro	-7.10751	111.73155	7	
+Indomaret Malo	"Jalan Baureno-Bojonegoro, Mongkrong"	-7.10777	111.73387	7	s
+Polsek Malo	Bojonegoro	-7.10686	111.73064	7	
+Pesantren al Husna Malo	Bojonegoro	-7.10996	111.72903	6	
+Gambus Zalzalah	Jl. deket tengahan Trembes Malo, Bojonegoro	-7.11321	111.72549	6	
+Rumah Ruqyah	DS ketileng RT/RW : 02/02, Bojonegoro	-7.10286	111.72070	6	
+Lapangan Ds Malo Kec Malo Kab Bpjonegoro	Bojonegoro	-7.10731	111.73125	6	
+Madrasah Aliyah Islamiyah Malo	Bojonegoro	-7.10509	111.72641	6	
+Kang Nur Sprayer	Kalitidu	-7.11341	111.73900	6	
+Riyozha Hotspot	Malo Bojonegoro	-7.10785	111.73290	5	
+UPTD Puskesmas Malo	Bojonegoro	-7.10858	111.73221	5	h
+Pasar Malo	Bojonegoro	-7.10862	111.73127	5	
+Architizer Studio	Jl. Brawijaya No.383, Bojonegoro	-7.10765	111.73184	4	
+Cimol Mlaten	RT.02/RW.02, Kalitidu	-7.11276	111.72980	4	f
+Warkop Cinta	RT.8/RW.2, Kalitidu	-7.11229	111.73331	3	c
+angop malindo	Jl. Brawijaya No.170, Bojonegoro	-7.10672	111.73033	3	
+Koramil 0813-20	Bojonegoro	-7.10732	111.73170	3	

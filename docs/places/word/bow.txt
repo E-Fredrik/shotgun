@@ -1,0 +1,45 @@
+Bowie Restaurant & Bar	Jl. Mayjen Sungkono No.87-89, Surabaya	-7.29229	112.71952	9	f
+ITOYA Tokyo In A Bowl	Pakuwon Mall, Jalan Lontar Indah 2, Surabaya	-7.28742	112.67574	9	f
+Bakso Prima Cak Bowo	Jl. Kalpataru No.2 Kav. 2, Malang	-7.94802	112.62582	9	f
+Bakso Sate Mercon Cak Bowo	Jl. Raya Brantas No.25, Jombang	-7.44892	112.24931	9	f
+Depot Bu Bowo	Jalan Kutisari Selatan I 12, Surabaya	-7.33701	112.74768	9	f
+La Bownde Restocafe	Jalan Gayung Kebonsari 19, Surabaya	-7.32768	112.72601	9	f
+Hik Bowo M-Top	Kramat RT01—RW04, Karanganyar	-7.52722	110.90308	9	c
+Warung Nasi C-Bowl	Jl. Klampis Jaya No.4, Surabaya	-7.28894	112.77552	8	f
+Comet Cafe Rice Bowl & Steak House	Jalan Klampis Jaya 4, Surabaya	-7.28945	112.77546	8	c
+Bowl-O	Jalan Pucang Anom Timur 35, Surabaya	-7.28447	112.75317	8	f
+Bowling	Manyar Kertoarjo 120, Surabaya, Indonesia	-7.33322	112.73598	8	
+Bowerno	Mongkrong Baureno, Bojonegoro	-7.13107	112.09978	8	
+Cafe Jambu Bowl - Batu	Jalan Oro Oro Ombo 202, Batu	-7.89154	112.53914	8	f
+Healty Rice Bowl	Jalan Piranha Mas II J18, Madiun	-7.63769	111.54118	7	f
+Dapur Rice bowl	Gg.tirta 1, Nganjuk	-7.63674	112.02860	7	f
+Asian Bowl Resto	Raya Dieng Malang, Sukun	-7.97379	112.61163	7	f
+Bowo Motor	Jl. Raya Sine, Kecamatan Gondang	-7.40176	111.11919	7	
+Rice Bowl Monsters	Jl. Darmokali No.20, Keputran, Kec. Tegalsari, Surabaya, Kecamatan Tegalsari	-7.28969	112.74284	7	f
+Q5 Steak And Bowl	sedati, Kecamatan Sedati	-7.38341	112.76179	7	f
+Mager Bowl	RM2X+JMG, Jl. Basuki Rahmad, Tumpengsari, Tegal Besar, Kec. , Kecamatan Kaliwates	-8.19700	113.69984	7	f
+Bowling & Billiard	Jalan Ngaglik Gg Buntu Kapas Krampung 47, Surabaya	-7.24848	112.75800	7	
+Homie Ramen & Rice Bowl	Jalan Pattimura 68, Setono Pande, Kota, Kota Kediri, East Ja	-7.82117	112.01406	7	f
+Spaghetti Bowl	Jalan Bunyu 30, Lateng, Kec. Banyuwangi, Kabupaten Banyuwang	-8.20314	114.37794	7	f
+Kaza Bowling Alley	Kapas Krampung Plaza (KAZA), Lt. 3, Surabaya, East Java	-7.24821	112.75874	7	
+Q5 Steak N Bowl	Jl. Karimata 44A, Kecamatan Sumbersari	-8.17809	113.71700	7	f
+Waduk Bowo	Lamongan	-7.21972	112.14500	7	
+Soto Ayam CAK BOWO	Jl. RE. Martadinata, RT.02/RW.01, Bangkalan	-7.04339	112.72838	7	f
+KQ5 Steak n’ BowL	Jalan Majapahit 233, Mojokerto	-7.45480	112.45147	7	f
+Qianzi Rice Bowl	Jl. KH. Agus Salim Rt. 12 Rw. 04 Gang. Sekarjagad Kel. Sumbe, Trenggalek	-8.05286	111.71176	6	f
+Naomi Rice Bowl Kota Wisata Batu	Batu	-7.87212	112.53020	6	c
+Naomi Rice Bowl Kota Wisata Batu	Batu	-7.88160	112.51643	6	c
+BOWO CELL	Jalan Sumur Tiban 39, Gresik	-6.89481	112.45084	6	
+Rice Bowl	Jalan Jenderal Basuki Rachmad 8-12 Plaza Tunjungan III Lt 5, Surabaya	-7.26352	112.74073	6	f
+Bowling & Billiard Kaza Mall	Jl. Kapas Krampung No.G - 026, Surabaya	-7.24795	112.75919	6	
+Blaem Bowls Cafe	Jembrana	-8.35097	114.59547	6	f
+KQ5 Rice and Bowl	Jl. Biliton, Madiun	-7.62192	111.52566	6	f
+Surabaya Bowling Arena	Jalan Ahmad Yani, Surabaya, Indonesia	-7.31173	112.73421	6	
+Kaza Bowling Alley	Kaza City, Jalan Kapas Krampung 45, Surabaya	-7.31436	112.70093	5	
+Bowie Workshop Spesialis Alat Berat	Jalan Greges Barat 17, Surabaya	-7.22971	112.68520	5	
+Marina Bowling	Jalan Margorejo Indah 97-99 Margorejo Wonocolo Surabaya Jawa	-7.24847	112.75849	5	
+ROCA ROCA Rice Bowl	BumiMondorokoRaya, Malang Kabupaten	-7.88801	112.66985	5	f
+The Bowl Surabaya	Jalan Raya Taman Bunga 60, Sidoarjo	-7.36702	112.76694	5	f
+Bowie Workshop Spesialis Alat Berat	jl.greges barat 17, Surabaya	-7.22807	112.67979	5	
+Paridis Bowl 7916	Jalan Wuni 19, Malang Kota	-7.97717	112.61496	5	f
+Saat Lapar - Hot Bowl	Jalan Solo-Sragen 3	-7.46568	110.93491	5	f

@@ -1,0 +1,25 @@
+Toko Mekar Jatirejo	Jl. Curahjati, Banyuwangi	-8.51333	114.25871	9	s
+SMP Negeri 1 Purwoharjo	Banyuwangi	-8.50871	114.25271	9	
+Bakso Bagong2	Jl. Raya Jatirejo, Banyuwangi	-8.51207	114.25455	9	f
+Pasar Jatirejo	Jalan . Glagah Agung, Glagahagung, Purwoharjo, Banyuwangi	-8.51212	114.25695	9	
+Toko Al Raffa	Jl. Kh. Hasyim Ashari, Banyuwangi	-8.51106	114.25886	8	f
+Kedai JMC mas Rangga	Jl. Dr. Soetomo, Banyuwangi	-8.51089	114.25245	8	f
+SD Muhammadiyah 12 Glagahagung	Jln KH Marzuki No.05, RT.11/RW.02, Banyuwangi	-8.51552	114.25694	8	
+Toko Maryanto	Jl. Raya Kalipait No.46, Banyuwangi	-8.51211	114.25723	8	
+SPBU Banyuwangi Kalipahit TAC	JL. Raya Kalipahit, Ds. Glagahagung, Kec. Purwoharjo, Banyuw	-8.51218	114.25426	8	g
+Masjid An Nur Glagahagung	Jatiluhur, Banyuwangi	-8.51667	114.25681	7	m
+SPBU 54.684.27 Glagahagung	Jl. Raya Glagahagung, Banyuwangi	-8.51213	114.25419	7	g
+Glagahagung. Blakang Balai Desa	Blakang Kantor Desa Glagahagung, Banyuwangi	-8.51204	114.25233	7	
+Salon Jatirejo	Jatirejo, Banyuwangi	-8.51198	114.25536	6	
+ShaKa CarWash	Gg. 1, Banyuwangi	-8.51290	114.25577	6	
+SDN 1 Glagahagung	Banyuwangi	-8.51291	114.25630	6	
+Lapangan Glagahagung	Jl. Raya TEGALDLIMO, Banyuwangi	-8.51178	114.25037	6	
+Mbangil City	Banyuwangi	-8.50531	114.25403	5	
+Pura Dharma Bhakti	Banyuwangi	-8.50994	114.25241	5	m
+Masjid AL Hikmah	Banyuwangi	-8.51947	114.25201	5	m
+Masjid Al Mutaqin	Banyuwangi	-8.51114	114.25675	5	m
+Havid LB Farm	dsn. jatiluhur, RT.01/RW.01, Banyuwangi	-8.51596	114.25604	4	s
+Bimbel Alphabet Education	Banyuwangi	-8.50842	114.25321	4	
+Hasna Hijab	Jl. Curahjati Desa No.42, Banyuwangi	-8.51585	114.25509	4	
+Aderani Multi Akses	JL. KH. Marzuki Gang 6, RT.07/RW.01, Banyuwangi	-8.51939	114.25407	4	
+Hevie Collection	8f8da299272376d, Banyuwangi	-8.51340	114.25676	3	s

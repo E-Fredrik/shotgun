@@ -1,0 +1,62 @@
+GSJA Eben Haezer	Jl. Ambengan No.2, Surabaya	-7.25598	112.74519	9	m
+GSJA Sungai Kehidupan	Jl. Dharmahusada Mas No.BB.25, Surabaya	-7.27055	112.79337	9	m
+GSJA Kasih Karunia Pare	Jl. Pandan No.6, Kediri Kabupaten	-7.77304	112.19363	9	m
+GSJA Maranatha Malang	Jl. Arif Rahman Hakim No.16, Malang Kota	-7.98107	112.62842	9	m
+GSJPDI Eben Haezer	Jl. Kartini No.4, Mojokerto Kota	-7.46540	112.43154	9	m
+GSJA Ekklesia	Perumahan Pakunden, Jl. Maninjau No.1, Blitar	-8.08713	112.14471	9	m
+GSJA El Roi Bali	Jalan Nusa Indah Raya 34, Jembrana	-8.34412	114.61987	9	m
+GSJA Agape	Jl. Kartini No.41/45, Nganjuk	-7.60162	111.90524	9	m
+GSJA Sapikerep Bromo	Dusun Randu Agung Dusun No.1, RT.14/RW.001, Probolinggo	-7.90155	113.03901	9	m
+GSJA Emmanuel	Jl. Panglima Sudirman No.83, Malang Kabupaten	-7.89646	112.59214	9	m
+GSJA Yehovah Jireh Surabaya (Obor Berkat)	Kupang Gn. Jaya IX A No.18, RT.009/RW.07, Surabaya	-7.28248	112.72211	8	m
+GSJA	Jl.Jawa, Pasuruan	-7.67140	112.90021	8	
+Gsja Boro	Sidodadi, Malang	-7.85038	112.69956	8	m
+GSJS Church Pakuwon Mall	Pakuwon Mall The Pearl Exhibition Mall Lt.3, Surabaya	-7.28898	112.67509	8	m
+Gereja Gsja Anugerah	Jalan Hasanuddin, Batu	-7.90674	112.54472	8	m
+Gsja Cws Calvary Pci	Jl. Palem I No.36 Blk Tc No. 37, Sidoarjo	-7.34081	112.76921	8	m
+GSJA Family Ministry	Jl. Brawijaya No.44 B23, RW.24, Kediri Kota	-7.81234	112.01015	8	m
+GSJA Air Hidup Ponorogo	Ruko, Jl. Gajah Mada No.B10, Ponorogo	-7.87276	111.47063	8	m
+GSJA Plampangan	Jalan Plampangan, Plampangan 1	-8.16657	112.37572	8	m
+Gsja Imanuel Babatan	Jl. Babatan Pantai No.27, Surabaya	-7.25394	112.79249	8	m
+Gereja GSJA Immanuel Malang	Jl. Raya Kepuh No.195, Malang Kota	-8.00824	112.61896	7	m
+GSJA Bukit Horeb	Jl. Ahmad Yani No.55, Jember	-8.25970	113.44502	7	m
+GSJPDI Bukit Sion	895, Kudus	-6.80450	110.87045	7	m
+Gbt-Gsjs † Pakuwon Mall	Pakuwon Mall The Pearl Exhibition Lt.3, Kecamatan Wiyung Kelurahan Babatan Surabaya Selatan	-7.28801	112.67574	7	m
+Gsjs Church Tunjungan Plaza	Tunjungan Plaza 4 lantai 6 parkiran, Kecamatan Tegalsari	-7.26154	112.73891	7	m
+GSJA Air Hidup	Jalan Cendrawasih, Madiun	-7.63555	111.51646	7	m
+Gereja Satu Jam Saja (GSJS) Surabaya - Wijayakusuma	Jl. Wijaya Kusuma No.34, RT.003/RW.05, Surabaya	-7.25914	112.74915	7	m
+GSJA Emmanuel Karangploso	Jalan Panglima Sudirman 88, Malang	-7.89444	112.60970	7	m
+Gereja Sidang jemaat Kristus :GSJK	Jalan Sumatera 9, Jember	-8.17757	113.70499	7	
+GSJA Satelit Elim	Jl. Manukan Tama No.B-17, Surabaya	-7.26303	112.66847	7	m
+GSJPDI Kristus Pembela	Jl. Sawahan 6A Pagerluyung gedeg mojokerto, Surabaya	-7.23853	112.75401	7	m
+Gsjpdi Batu Karang	Bondowoso	-7.91109	113.82176	7	m
+Gsja Talitakum Malang	Jl. Simpang Raya Langsep No.28, Malang Kota	-7.97886	112.61132	7	m
+GSJA Kristus Kekal Pucang Sawit	Jl. Ir. Juanda, Surakarta	-7.56996	110.85645	7	m
+GSJA Satelit Imanuel	Ruko Taman Pd. Indah, A-21, Surabaya	-7.31396	112.69869	7	m
+GSJA Sola Gratia Kedawung (Gereja Sidang Jemaat Allah)	Jl. PG. Kedawaung gg 17 No.199, RT.06/RW.02, Pasuruan Kabupaten	-7.70419	112.97472	6	m
+GSJA Haleluya	Jalan Mondokoro, Malang Kabupaten	-7.90857	112.65820	6	m
+GSJP Kristus Firman Kekal	Jl. Mayjen Sungkono No.18, Nganjuk	-7.60731	111.89548	6	m
+GSJA Satelit SION	Gresik	-7.29310	112.55406	6	m
+Gsja Filadelfia	Jalan Angkasa, Sidoarjo	-7.45011	112.70797	6	
+GSJA Getsemani	Jl. Nusantara No.35, RT.04/RW.02, Blora	-6.97430	111.41082	6	m
+GSJA Sidorejo	Gondanglegi, Malang Kabupaten, Indonesia	-8.16988	112.62061	6	m
+GSJPDI Bukit Sion	Mojokerto	-7.47812	112.42472	6	m
+Gsjpdi Jemaat Bersyeba Pacet	Mojokerto Kabupaten	-7.66747	112.53596	6	m
+GSJPdI "Siloam" Pacuh	Pacuh, Blitar Kabupaten	-8.01196	112.21757	6	
+GSJK di Surabaya	Jalan Sulung 57, Surabaya	-7.24547	112.74271	6	
+GSJA Satelit Elohim	Ruko Setra Land No.D 71, Gresik	-7.32786	112.63451	6	m
+Gsja Immanuel Pait	Malang Kabupaten	-7.80420	112.36481	6	
+GSJA Bet Elohim	Jl. Raya Surabaya - Malang. Ruko Taman Dayu F 17, Sukorejo, Pasuruan	-7.66810	112.69906	6	m
+Gsjpdi Adityawarman	Jl. Adityawarman No.44, RT.005/RW.06, Surabaya	-7.29442	112.73203	6	m
+GSJA Binangun	Jl. A. Yani, Binangun	-8.23222	112.33566	6	m
+GSJA Sumberoto	Sumberoto, Malang Kabupaten	-8.28658	112.38943	6	
+GSJA Penuaian	Jl. Letjend S. Parman No.75, Malang Kota	-7.95072	112.63920	5	m
+GSJA Immanuel Jatiguwi	Jl. Ir Soekarno, Malang Kabupaten	-8.15815	112.49555	5	m
+GSJA Bangunrejo	Blitar	-8.06930	112.41741	5	m
+Gsjpdi Baitesda	Jl. Kalijudan Gg. XI No.10, Surabaya	-7.25368	112.78541	5	m
+Gereja GSJA Filadelfia	Jember	-8.15004	113.70547	5	m
+GSJA Charismata	Blitar	-8.11787	112.15378	5	m
+GSJA Sidorejo	Malang Kabupaten	-8.21656	112.64284	5	m
+GSJA Sumberejo	jn.sumberejo No.66191, Blitar	-8.07737	112.41965	5	m
+GSJA Bukit Zaitun	Tuban, Indonesia	-6.90057	112.04859	5	m
+GSJPDI Firman Hayat	Jl. Sidotopo Wetan No.51, Surabaya	-7.23229	112.75732	5	m

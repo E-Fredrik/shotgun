@@ -1,0 +1,5 @@
+TVRI Station East Java	Jl. Mayjen Sungkono No.124, Surabaya	-7.29005	112.71447	9	
+Komplek Perum TVRI Surabaya	Surabaya	-7.29507	112.70969	7	
+TVRI JATIM	Jalan Mayjen Sungkono 128, Surabaya	-7.28980	112.71233	6	
+TVRI JAWA TIMUR_Official	Surabaya	-7.28874	112.70982	6	
+TVRI Surabaya Studio 1	Sidoarjo	-7.36547	112.73800	5	

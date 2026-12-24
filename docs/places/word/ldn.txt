@@ -1,0 +1,6 @@
+LDNU Kab. Malang	Jalan KH Hasyim Ashari 21, Malang Kota	-7.98525	112.62772	9	
+LDNU Gresik	Jalan Dr Wahidin Sudirohusodo 712, Gresik	-7.16856	112.58955	7	
+LDNU Gresik	Jalan Dr Wahidin Sudirohusodo 712, Gresik	-7.16771	112.59877	7	
+LDNU Baron	jl.raya baron lengkong, Nganjuk	-7.52065	112.10120	7	
+LDNU KOTA Mojokerto	Mojokerto Kabupaten	-7.52155	112.45058	6	
+LDNU MWC Mojoagung	Jombang	-7.56291	112.34042	6	

@@ -1,0 +1,915 @@
+Tsearah Frozen Food	Jl. Pelem 2 No.2, Wonogiri	-7.81743	110.92377	9	f
+Ikari Frozen Food	Jl. Yos Sudarso No.47, Trenggalek	-8.05358	111.70615	9	f
+GL8 Frozen Food	Jl. Kawi Atas No.16, Malang Kota	-7.97513	112.61884	9	f
+Lao Fook	Level 2, Galaxy Mall 3, Jl. Dr. Ir. H. Soekarno No.3, Surabaya	-7.27639	112.78088	9	f
+Chingoo Korean Food and Working Space	Jl. Puncak No.5, Malang Kota	-7.96690	112.62524	9	f
+Indofrozen Food	Wonorejo Indah Tim. VII No.68, Surabaya	-7.31094	112.79995	9	f
+Louwee Food and Coffe	Jl. HOS. Cokroaminoto No.46, Jombang	-7.55112	112.23413	9	c
+Gress Frozen Food	Jl. Sumur Agung, RT.3/RW.2, Bojonegoro	-7.17662	111.99784	9	f
+Fanco Frozen Food & Snack	Jl. Klampis Semalang VI No.18B, Surabaya	-7.29095	112.77458	9	
+Indian Street Food	Jl. Manggar No.55, Blitar Kota	-8.10027	112.15423	9	f
+Trifal Frozen Food	Ruko, Jl. Letjend Suprapto No.113A, Jember	-8.18534	113.70303	9	f
+Foodgasm Bistro	Jl. Jawa No.37, Jember	-8.17057	113.72098	9	f
+Hanna Korean Food	Jl. Cakalang No. 303, Polowijen, Kec. Blimbing, Kota Malang	-7.92727	112.63894	9	
+HOKI Frozen Food	Jl. Garuda No.19, Malang Kabupaten	-8.07360	112.59304	9	f
+Mau Kenyang Frozen Food	Griya Benowo Indah Blok N-11, Surabaya	-7.23891	112.63129	9	f
+Anyezz Frozen Food	Ringinmulyo, RT.04/RW.03, Banyuwangi	-8.48563	114.12206	9	f
+Locaāhands - Food & Coffee	Jalan Tunjungan 39, Surabaya	-7.25878	112.73872	9	c
+Pusat frozen Food Surabaya	Jalan Wisma Menanggal I 6, Surabaya	-7.33980	112.72050	9	f
+Puri Pancake Durian Frozen Food	lore tugu garuda No.100m Rt03, RW.08, Blitar	-8.07754	112.16325	9	f
+Wood Eatery - Food , Beverages n Ice Cream	Jalan Buring 7, Malang	-7.97238	112.62727	9	f
+Kajoetangan Food Court	Jl. Jenderal Basuki Rahmat No.48, Malang Kota	-7.97755	112.62946	9	f
+Frozen Food Hijrah	Jalan Granit Nila 12E, Gresik	-7.33330	112.63815	9	
+Salsabila Frozen Food	Jl. Nasional 1, Rembang	-6.73184	111.66299	9	f
+Eka Jaya Frozen Food	Jl. Pramuka No.144a, Ponorogo	-7.86343	111.49076	9	f
+Central Food Court	belakang Bank Jatim, Jl. Raya Surabaya - Malang, Pasuruan	-7.64971	112.68875	9	f
+Stephen's Corner Food Center	Bengkel Mobil GAZ Auto & Carwash, Jl. Danau Kerinci Raya C27, Malang Kota	-7.97567	112.66172	9	f
+Javana Food Store	Kembangan, Jl. Diponegoro Jl. Perumahan Kembangan Indah No.0, Gresik	-7.17759	112.61139	9	f
+Mazaya Frozen Food	Jl. Kemlaten X No.45, Surabaya	-7.32986	112.70632	9	f
+NJ Frozen Food	Jl. Tambak Asri No.217, Surabaya	-7.23844	112.71389	9	f
+New Food Terrace	Food Terrace Taman Dayu-Stand Nasi Goreng Jawa Bu Lastri, Jl, Pasuruan	-7.67094	112.69765	9	p
+Layana Frozen Food	kios A4, Ps. Sukun, Malang Kota	-7.99686	112.61960	9	f
+Food Galaxy	Galaxy Mall , L3 , JL. Dharmahusada Indah Timur 35-37, Surab	-7.27488	112.78188	9	f
+NAM MIEN Chili Food	Jl. Pilang Mulya, Madiun	-7.62072	111.54526	9	f
+Zee Food and Beverage	Jl. Sikatan No.363, Bojonegoro	-7.17497	112.00036	9	f
+Cak No Sea Food	Jl. Ciliwung No.43, Jember	-8.16893	113.70401	9	f
+Hoki Tory Frozen Food	Jn. K.H.Wahid Hasyim Peden Ploso Pacitan	-8.20762	111.09925	9	
+Food Rock	Jl. Dokter Wahidin Sudiro Husodo No.91, Pasuruan	-7.65682	112.90382	9	f
+Artomoro Sea Food	Jl. Mayjen HR. Muhammad No.369, Surabaya	-7.28529	112.69520	9	f
+Yoiki Frozen Food	Jl. Kebonsari Tengah No.71, Surabaya	-7.32824	112.71203	9	f
+Food Terrace	Jl. Mastrip, Jember	-8.15998	113.71972	9	f
+CV TKT Bana Food	Dusun Paras Jl. Dorowati Selatan No.18, Malang Kabupaten	-7.83388	112.70863	9	f
+Griya Kaloka Frozen Food	Jl. Kenari No.48, RT.01/RW.04, Blitar	-8.11465	112.16373	9	c
+M2M Indonesian Fast Food	JL KH Jl. KH. Moh. Kholil, Bangkalan	-7.03382	112.74418	9	f
+Ajinoya Japanese Street Food	Jl. Raya Dukuh Kupang No.125, Surabaya	-7.28596	112.71518	9	f
+Aiola Food Caravan	Jl. Mayjend. Jonosewojo, Surabaya	-7.29625	112.67577	9	f
+Mubarak Frozen Food	Jalan Serayu Timur 10, Madiun Kota	-7.64945	111.53191	9	s
+Lacosta Cafe Food & Gellato	Jalan Kapten Pierre Tendean 89, Banyuwangi	-8.21725	114.37524	9	c
+New Pelabuhan Seafood and Chinese Food Restaurant	Jl. Raya Kendangsari No.67, Surabaya	-7.32253	112.74518	9	f
+ABC Frozen Food	Jl. Raya Bendosewu No.16, Blitar	-8.12053	112.27093	9	f
+Lucky Frozen Food n Snack	Wonorejo 3 no 25 Pasarkembang Tegalsari Surabaya	-7.27119	112.73399	9	
+Foodcourt Plaza Central	Tunjungan Plaza 3, Surabaya	-7.26323	112.73918	9	f
+Fahreza Frozen Food	Jl. Kalikepiting No.49-B, Surabaya	-7.26278	112.76663	9	f
+CF28 Frozen Food	Jalan Florencia Regency CF/28, Sidoarjo	-7.46738	112.72976	9	f
+Cipto Roso Chinese Food	Jl. Taman Praja No.18A, Madiun	-7.64200	111.53623	9	f
+Seafood and Chinese Food Lestari Jaya	Ruko Gerbang PPS, Jl. Kyai H. Syafiꞌi No.5, Gresik	-7.15377	112.59695	9	f
+Food and Drink Suket Bunder	Jalan Kalongan, Surabaya	-7.23919	112.73283	9	f
+Yulia Frozen Food	Jl. Candi Mendut No.30-32, Malang	-7.94301	112.63221	9	f
+Food Court PTC	BCA KCP Pakuwon Trade Center, Jalan Pakuwon Indah 2, Surabaya	-7.29061	112.67481	9	f
+PT Venezia Footwear	Jalan Dokter Soetomo, Jombang	-7.66098	112.30616	9	
+Al-Kautsar Frozen Food	Jl. Mawar IV No.23 - 25, Malang Kota	-7.95762	112.63312	9	f
+Lina Frozen Food and Snack	Jl. Pesona Candi 4 blok AA-06, Pasuruan	-7.67118	112.90930	9	f
+Lautan Berkat Food	Jl Industri Bajomulyo Ujung, Pati	-6.70072	111.15059	9	
+Sembilan Frozen Food	Jl. Pahlawan Sunaryo No.352, Pasuruan Kabupaten	-7.65391	112.69666	9	f
+Singosari Food Hall	Jl. Rogonoto no 371 rt2, RW.4, Malang Kabupaten	-7.89140	112.66877	9	f
+Harmony Food and Coffee	Jl. Gatot Subroto, Nganjuk	-7.62913	112.01974	9	c
+Finna Food	Jalan Raya Raci 23, Surabaya	-7.28896	112.73470	9	f
+Andrawina Food Terrace	Jl. Raya Kudus - Pati No.Km.5	-6.80478	110.87986	9	f
+Khavego Food and Drink	Jl. Ir. Soekarno No.58, Blitar	-8.09071	112.17346	9	c
+Umma Frozen Food	Jl. Klp. Manis No.22 A, Madiun	-7.64224	111.54052	9	f
+Sami Jaya Foods	Agen Sosis dan Bumbu, Jl. Kalianyar, Pasar Sidoharjo Lamonga	-7.12847	112.41415	9	
+Taza Frozen Food	Asyari, Jl. K.H. Hasyim Ashari No.5B, Malang Kota	-7.98191	112.62724	9	f
+Komodo Food Industry	Jalan Jenggolo 45, Sidoarjo	-7.44058	112.71982	9	f
+Yeyen Frozen Food Store	Jl. Kendangsari Gg. Lebar No.102, Surabaya	-7.32449	112.75130	9	f
+Mr. Jee Food N Baverage	Pasar Wage, Jl. Mastrip ruko No.46, Blitar	-8.10116	112.16416	9	f
+Zahra Frozen Food & Henna Art	Jl. Teuku Umar No.70, Kediri Kabupaten	-7.77607	112.19209	9	f
+Lao Fook Hotpot & Dimsum - Raya Kupang Indah 15	Jl. Raya Kupang Indah No.15 Lt 2, Surabaya	-7.28174	112.70721	9	f
+Marem Frozen Foods	Jl. Salak No.21, Madiun	-7.55009	111.65457	9	f
+RH Frozen Food	Jl. Rakai Pikatan, Blitar	-8.03668	112.21781	9	f
+XixihahA Food Market	Jalan Bukit Telaga Golf TC3 no.6, Surabaya	-7.29481	112.64938	9	f
+Food Court MATOS	Jalan Veteran 2, Malang Kota	-7.95740	112.61884	9	f
+Food Veranda	No.H1-H31, Jl. Raya Surabaya - Malang, Pasuruan	-7.66910	112.69820	9	f
+Food Court Plaza Surabaya	Plaza Surabaya, Lt. 3	-7.26466	112.74832	9	f
+Food Court PGS	Jl. Babat, Surabaya	-7.24653	112.73327	9	f
+Foodcourt Plasa Marina Lantai 1	Jalan Margorejo 98, Surabaya	-7.31627	112.74889	9	f
+Food Wave	Ciputra World, Jl. Mayjen Sungkono No.89, Surabaya	-7.29310	112.71920	9	f
+Studio Foodcourt	Royal Plaza, Jl. Ahmad Yani, Surabaya	-7.30924	112.73486	9	f
+Depot Wijaya | The Best Chinese Food & Indonesia Food (PORSI JUMBO 💯 H	Jl. Ahmad Yani No.125, Batu	-7.87309	112.52293	9	f
+Oling River Food	Jl. Raya Purwoharjo, Banyuwangi	-8.50860	114.27657	9	f
+Incipono Frozen Food	Pondok Candra, Jl. Mangga II No E287, Sidoarjo	-7.34571	112.77817	9	f
+GSC FoodCourt	Jalan Proklamasi 66, Gresik	-7.16711	112.64315	9	f
+MealHub Food Court	Jl. Embong Kenongo No.10, Surabaya	-7.26620	112.74619	9	f
+Lusia Frozen Food	Jl. Mastrip 4 No.63, Jember	-8.16050	113.72578	9	f
+Mie Tokyo Chinese Food	Ruko Kenjeran Kenjeran Palace Jalan Putro Agung Timur, Jl. B, Surabaya	-7.24674	112.76914	9	f
+Stomach Garage Food & Fun	Jalan Bulak Jaya 1, Surabaya	-7.21562	112.75539	9	f
+Aldo Frozen Food	Jalan Karate 25, Batu	-7.87467	112.51644	9	
+Asia Kitchen Chinese Food	Jl. Rungkut Harapan Blk. C No.B17, Surabaya	-7.32274	112.78057	9	f
+CV. Wahana Sejahtera Foods	Jl. Sumojoyo Prawiro No 132, Dsn Bulak, Ds Mojokrapak, Kec T, Jombang	-7.50994	112.22742	9	
+Foodcourt City Of Tomorrow	City Of Tomorow Mall ( CITO, Jl. Ahmad Yani No.288, Surabaya	-7.34520	112.72779	9	f
+Zhu Wan Chinese Food Resto & Cafe	Jl. Musi No.1B, Madiun	-7.63976	111.51931	9	f
+BabeQ Asian Fusion Food	Rawon Stasiun, Jalan Wijaya Kusuma 50, Jember	-8.16469	113.70409	9	f
+Ratu Frozen Food Malang	Buring Indah Regency 1, Jl. KH. Malik No.dalam Blok B2, RT.0, Malang Kota	-7.99538	112.65271	9	f
+Bu Jeng Frozen Food	Perum grsnd surya.Jl bougenville blok B 09 Srembi, Gresik	-7.17696	112.61456	9	f
+Lafarew Frozen Food Grosir dan Eceran	Raya Taman Suko Asri AA No 9 RT. 28 / RW. 7, Sidoarjo	-7.37529	112.69376	9	f
+FeBia Frozen Food	Jl. Berlian No.1 Blok 0, Tuban	-6.90256	112.03873	9	f
+Yesbeka Frozen Food	Jl. Slamet Riyadi No.53, Madiun Kota	-7.63031	111.54038	9	f
+Tamarind Chinese Food	Jalan Mayjen Sutoyo No.37, RT.03/RW.01, Ponorogo	-7.84756	111.48561	9	f
+Rumah Makan Lapotta Spesial Batak Food	Ngringo, Jaten, Karanganyar	-7.54728	110.87583	9	f
+New Food Terrace - The Taman Dayu	Pandaan Kel., Pandaan, Pasuruan Kabupaten, Indonesia	-7.64907	112.69611	9	f
+Food Court Wiyung Sejahtera	Jl. Karangan PDAM, Kelurahan Babatan, Kecamatan Wiyung, Surabaya	-7.30788	112.68410	9	c
+Taslimiyah Food and Bakery	Jl. Raya Krebet Senggrong Jl. Demang Jaya 1 No.55, Malang Kabupaten	-8.08721	112.63702	9	f
+AMY KITCHEN Food And Beverage	Tamanarum, Parang, Magetan	-7.74541	111.33276	9	f
+Akbar 99 Frozen Food	Jl. Gubernur Suryo No.8, Gresik	-7.15164	112.64904	9	
+HAHA Asian Food	Jl. Anjuk Ladang No.38C, Nganjuk	-7.62013	111.89766	9	f
+Agfa Frozen Food	Jalan Ratu Ayu 10, Sidoarjo	-7.36900	112.71336	9	c
+Speedo Foodspace	Jl. Dukuh Kupang Bar. XVI No.22, Surabaya	-7.28122	112.70940	9	f
+Faza Frozen Food	Komplek Kartanegara, blok C26, RT.9/RW.6, Malang Kabupaten	-7.89568	112.69112	9	f
+Food City	ITC Mega Grosir Surabaya, Jalan Gembong 30	-7.24094	112.74609	9	f
+Koi Teppanyaki - FoodCourt PTC	PTC, Jl. Mayjend. Jonosewojo Jl. Pakuwon Indah No.41 Lt.1, Surabaya	-7.29041	112.67382	9	f
+Revalita Food And Drink	Jl. Raya Dasuk Desa, Sumenep	-6.89883	113.80862	9	f
+PT. Wijaya Panca Sentosa Food	Jl. Raya Kletek No.96A, Sidoarjo	-7.35859	112.68661	9	
+Food Court Wiyung Sejahtera	Jl. Karangan PDAM, Kelurahan Babatan, Kecamatan Wiyung, Surabaya	-7.31103	112.68817	9	c
+Barbar Chinese Food Super	Jalan Veteran 137, Blitar Kota	-8.10558	112.16769	9	f
+Food Society	Jl. Raya Lontar No.5, Surabaya	-7.28831	112.67623	9	f
+PT Mega Global Food Industry	Jalan Raya Tenaru, Industri Jl. Raya Driyorejo No.18, RT.02/, Gresik	-7.36068	112.62786	9	
+Cakra Frozen Food	Jl. Cokro Sukoanyar RT: 05, RW : 01, Malang Kabupaten	-7.98219	112.75412	9	f
+Betutu herbal izzati food kranggan garum blitar	Jl. Nasional III, Gubug Betutu Herbal, Blitar	-8.07905	112.19845	9	f
+Surabaya Food Truck	Jalan Embong Sawo 1, Surabaya	-7.26719	112.74212	9	f
+Baseball Foodcourt	Kampus Unesa Ketintang, Surabaya	-7.31435	112.72661	9	f
+Prima Food & Bakery Supplier	Jl. Kyai Tamin No.60, Malang Kota	-7.98821	112.63214	9	f
+Ciffani Frozen Food	Dekat Service Radiator, Jl. Raya Gempol, Pasuruan	-7.65404	112.68903	9	f
+K-Dele Frozen Food	Jalan Soekarno Hatta 402, Malang Kota	-7.93860	112.62947	9	f
+Surabaya Diabetic Foot Clinic	Jl. Kenjeran No.506, Surabaya	-7.25107	112.78497	9	
+Depot mie Chinesse Food dan Sea Food	Jalan Raya Bebekan Sepanjang, Sidoarjo	-7.34560	112.69980	9	f
+Laras Food Indonesia	Jalan Raya Tenaru 7, Gresik	-7.35038	112.62818	9	f
+Fast Chicken Food	Jalan Kenanga, Jember	-8.16914	113.69391	9	f
+takitaki frozen food	Jl. Parangtritis No.11A, Malang Kota	-7.96049	112.63065	9	f
+India street food	jalan raya kediri No.266/34 Sanan Kulon, Pakunden Sanankulon	-8.10031	112.14148	9	f
+Kiblat Food	Jl. Raya Tulangan No.2, Sidoarjo	-7.47946	112.64810	9	f
+Pitulas Frozen Food	Jalan A Satsui Tubun 17, Malang Kota	-8.02092	112.62132	9	f
+Rumah Ayam Potong & Frozen Food	jl Ir Soekarno, Kediri Kabupaten	-7.96810	112.13269	9	f
+Krajan Frozen Food	Jalan Manukan Krajan, Surabaya	-7.25966	112.66967	9	
+Depot Anugerah Chinese Food	Jl. Diponegoro No.112, Batu	-7.87534	112.53079	9	f
+Brantas Chinese Food	Jl. Brantas No.22, Batu	-7.86845	112.52474	9	f
+Gausa Food	Jl. Kawung No.5c, Ponorogo	-7.85860	111.48854	9	f
+Agen Sosis Sakinah Frozen Food	pintu masuk perumahan sakinah residence, Jl. Raya Paiton, Probolinggo	-7.71577	113.51847	9	f
+Johan Frozen Food	PASAT TEMU, KEC. PRAMBON KAB. SIDOARJO	-7.43345	112.57368	9	f
+Foodcourt Urip Sumoharjo	Jl. Urip Sumoharjo No.46-48, RT.001/RW.14, Surabaya	-7.27474	112.74165	9	f
+Deeyan Frozen Food	Jl. Medokan Keputih No.84, Surabaya	-7.29799	112.80034	9	f
+Food Court Dieng Plaza	Dieng Plaza, Malang Kota	-7.97382	112.61253	9	f
+Easy Frozen Food	Jl. Sultan Agung No.32, Malang Kabupaten	-8.13186	112.57018	9	f
+Lesehan Sea Food MADURASA	Jalan Raya Ujung Piring, Bangkalan	-7.04185	112.70979	9	f
+Warung Barokah 3 Chinese Food and Bakso	Jl. Raya Sembungan Kidul, RT.03/RW.06, Gresik	-7.00312	112.50800	9	f
+Foodcourt Mutiara	Komplek Ruko Mutiara Plaza, Jl. Diponegoro No.24, Jember	-8.17403	113.69770	9	f
+Dian Abadi Frozen Food	Jl. Kebonsari Tengah No.4, Surabaya	-7.32483	112.71304	9	f
+Warak Frozen Foods	Jl. Raya Sumbersuko No.5, Malang Kabupaten	-8.04137	112.66508	9	s
+Billy Frozen food	jalan sarirejo gang 10, Lumajang	-8.13670	113.18218	9	
+Bin Salim Frozen Foods	Jalan layur, kelurahan gempeng, di depan perumahan permata a, Pasuruan	-7.59812	112.79131	9	f
+Nurayu Frozen Food	JL. dr. Sutomo, Perumahan BSD No. B3, Sidoharjo, Tj.anom, Nganjuk	-7.62823	112.01350	9	f
+Janenak Food	Dsn. Sukowidodo RT 2 RW 1, Tulungagung	-8.01529	111.89533	9	
+CV Surya Kencana Food	Jl. Brigjen Kretarto No.189, Jombang	-7.53195	112.24875	9	
+Griyo Anggon Cafe & Food Court	Jl. Raya Ponokawan RT07 & RW 03, Sidoarjo	-7.39373	112.59941	9	c
+Prapatan Food Court	Sidoarjo	-7.53979	112.68314	9	f
+Aura Frozen food Madiun	Jalan Dr Cipto 22, Madiun	-7.62978	111.52139	9	
+Sea Food Cak Agus	Jl. Gemolong Purwodadi No.102, Grobogan	-7.13697	110.90602	9	f
+MS Frozen Food	Jl. Pandawa, RT.3 RW3, Sidoarjo	-7.48229	112.71940	9	f
+Resto Tokyo Indonesian Food	Jalan Raya Nginden 74, Surabaya	-7.30389	112.76199	9	f
+Metro Frozen Food	Jl. Raya Kandangan Gn. No.45, Surabaya	-7.25480	112.65135	9	s
+Jamrud Footwear	Jl. Kelud No.14, Magetan	-7.65929	111.32446	9	
+Masakan Tio CIU Chinese Food and Seafood	Jl. Tidar No.7, Surabaya	-7.25816	112.73219	9	f
+Omah Daster & Frozen Food Mr Azka	Jl.Indrokilo Gg.masjid Annur RT.02 RW.04 Dusun BuluKrajan, D, Pasuruan	-7.69213	112.69079	9	
+Hypermart Food Junction Surabaya	Jl Grand Banjar Boulevard, Grand Pakuwon, Banjar Sugihan, Ta	-7.25612	112.69028	9	
+BARBAR Chinese Food Super	Jalan RE Martadinata 44, Jombang	-7.54068	112.23280	9	f
+Asia Food Court	Jl. A.Yani Timur III/45 Tulungagung	-8.06589	111.90124	9	f
+Cempaka Food Club	Jl. Cempaka 2 No.48, Jember	-8.15909	113.68332	9	f
+Azolla Frozen Food Bojonegoro	Jl. Raya Kanor No. 428 Sumuragung - Sumberrejo, Bojonegoro	-7.17798	111.99765	9	f
+M2M Indonesian Fast Food	Jalan Pahlwan 06, Sidoarjo	-7.44958	112.70751	9	f
+Basocup Foods PT	Jalan Joyoboyo 42, Surabaya	-7.29864	112.73204	9	f
+Bryan House of Food	Jl. Kutisari Selatan XI No.14, Surabaya	-7.33703	112.74552	9	f
+Faeyza Frozen foods	Jl. Srigoto No.29, Pati	-6.73881	111.01580	9	f
+Warung Mbok Sul (WSL) - Food & Beverages Lumajang	Jl. Brigjend Slamet Riyadi No.99, Lumajang	-8.12413	113.21645	9	f
+Kurnia Foodies Frozen Food	Jalan Trunojoyo &, Jl. Ponorogo - Wonogiri	-7.86517	111.44891	9	f
+Bamboo Traditional Foodcourt	Level UG, Pakuwon Trade Centre, Jl. Mayjend. Jonosewojo No.2, Surabaya	-7.29106	112.67384	9	f
+Aneka Pet Food Malang	Jalan Gajayana 14D, Malang Kota	-7.94778	112.60873	9	
+New Terminal Chinese Food and Depot NC	Pd. Tjandra Indah, Jl. Raya Taman Asri No.D 32, Sidoarjo	-7.34462	112.77686	9	f
+Foodpedia Bangsal	Jl. Raya Sawahan, Mojokerto Kabupaten	-7.49941	112.50181	9	f
+Blengerr Chinese Food	Kel, Jl. Karimata No.44, RT.2, Jember	-8.17827	113.71680	9	f
+SHI Garden Food Court	Jl. Soekarno Hatta Indah No.20, Malang Kota	-7.94075	112.62965	9	f
+Romantis Online Food	Hotel Rosali, Gang Timur Jl. Pb. Sudirman No.RT03, RW.04, Situbondo	-7.70985	113.99306	9	f
+Lucky Foot & Body Reflexology	Jalan Klampis Jaya 31, Surabaya	-7.28442	112.77632	9	
+Foodcourt Pasar Sore Lama	Jl. Pangeran Antasari No.12, Tulungagung	-8.06223	111.90420	9	f
+Bontot Food	Jl. Comal VI No.8, Malang Kota	-7.96822	112.64900	9	c
+Juang Food	Jalan Demangan Regency 3, Lamongan	-7.13280	112.41302	9	f
+Family Frozen Food	Jl. Punten No.58, Malang Kabupaten	-8.12779	112.56831	9	f
+Alin Frozen Food Pandaan	Jl. PDAM masuk kavlingan rt. 04 Plintahan, Pasuruan	-7.66285	112.68106	9	f
+Frozen Food 99	Jalan Supriyadi, Pati	-6.70583	111.06033	9	f
+Assyifa Frozen Food	Jl. Pahlawan No.143, RT.4/RW.2, Probolinggo	-7.75670	113.21986	9	f
+Taichiro Street Food	Jl. RA.Kartini No.03, Blitar	-8.09532	112.16934	9	c
+Neny Frozen Food	Gg. Tomat, Surabaya	-7.33427	112.69839	9	f
+Ammi Frozen Food and Herbal	Jl. Gajah Mada No.55, Blitar	-8.08103	112.32991	9	f
++62 Food and Beverage	Jl. Kig Raya Selatan IV No.6, Gresik	-7.16026	112.63166	9	f
+ESA Food Batu	Jl. Arjuno No.6, Batu	-7.87265	112.52919	9	f
+Mahkota Food	Royal Plaza, Lantai 3 Blok O2. 36, Jl. Ahmad Yani No.16, Surabaya	-7.30885	112.73415	9	f
+Awesome Footwear	Jl. Tapak Liman No.11, Malang	-7.94882	112.62458	9	
+Studio Food Court Tunjungan Plaza 1	Tunjungan Plaza, Jl. Jenderal Basuki Rachmat No.107, Surabaya	-7.26362	112.74044	8	f
+Njamur Food	Jl. Raya Asrikaton No.41, Malang Kabupaten	-7.95268	112.69170	8	f
+Foo Kin Mee	Jalan Bukit Dieng Permai 7, Malang Kota	-7.97398	112.60152	8	f
+Yoffa Frozen Food	Sinoman Gg. V No.3, Mojokerto	-7.47849	112.42905	8	s
+Mokja Korean Food Madiun	Jl. Candi Sewu No.9, Madiun	-7.61718	111.52270	8	f
+Wijaya Panca Sentosa Food	Jalan Raya Kletek 96, Sidoarjo	-7.35996	112.67776	8	
+Baiti Arabian Frozen Food	Jalan Kalimas Madya I 46, Surabaya	-7.23112	112.73943	8	f
+Arabian Holdan FOOD	Jalan Flamboyan 3 6, Sidoarjo	-7.35774	112.73791	8	
+Rosa Food Corner	Jl. Mayor Sujadi No.45, Tulungagung	-8.07862	111.92616	8	f
+Banaran Frozen Food	Jl. Panjaitan No.11, Kediri	-7.82983	112.03132	8	f
+MBK lemu frozen food	Medokan Semampir timur dam II no 170, Surabaya	-7.30873	112.80592	8	
+IFFA Frozen Food Karanganyar	Jalan Ronggowarsito 2, Karanganyar	-7.60171	110.97836	8	f
+Anugrah Jaya Frozen Food	Jl. Pulau Galang No.3, Malang	-7.99723	112.62496	8	s
+Nasi Goreng Top Food Court	Mall Olympic Garden Lantai 1 FF 17, Jl. Kawi No.24 19, Malang Kota	-7.97685	112.62363	8	f
+Vitara Frozen Food	Sumber Waras Indah II C12, Jl. Sumber Waras, Malang Kabupaten	-7.84589	112.70396	8	f
+Hoki Tory Frozen Food	Jn. K.H.Wahid Hasyim Peden Ploso Pacitan	-8.21104	111.09753	8	
+Hypermart Food Junction Surabaya	Jl. Grand Banjar Boulevard, Banjar Sugihan, Tandes, Surabaya	-7.25153	112.66245	8	
+Warung Foodman	Foodman, Jalan Pahlawan 97, Tulungagung	-8.04913	111.90888	8	c
+Fast Chicken Food	Jl. Nangka No.23, Jember	-8.16688	113.45583	8	f
+Kenchic frozen food	Kertajaya IV Raya No.2, Surabaya	-7.27806	112.75219	8	
+Deya frozen food	Jl. Loceret-Nganjuk	-7.65254	111.90723	8	
+Ecoboy Food and Catering	Perumahan Blk. C No.4, Malang Kabupaten	-7.99823	112.59276	8	f
+Natura Food Park	Jl. Stadion, Sidoarjo	-7.43762	112.72421	8	f
+Diniati Frozen Foods	Jl. Mawar No.91 004, RT./Rw/RW.003, Jember	-8.27461	113.54144	8	
+New Pelabuhan Sukomanunggal Seafood and Chinese Food Restoran	Ruko Platinum Plaza Jalan Raya Sukomanunggal Jaya II D1-D2, Surabaya	-7.26933	112.69447	8	f
+Juice Mix and Foods	Jl. Letjend Suprapto No.96, Tulungagung	-8.06397	111.91433	8	f
+Diva Frozen Food	Jl. Anusopati III RT 4, RT.4/RW.7, Malang Kabupaten	-7.88517	112.66288	8	f
+Resto Barbar Chinese Food Super	Jl. Letjend Suprapto No.35, Jember	-8.18048	113.70370	8	f
+WAW Moslem Chinese Food	Jl. Kesehatan No.9, RT.03/RW.06, Pamekasan	-7.15798	113.48645	8	f
+Fiera Frozen Food and Snack	Jl. Manukan Indah II No.7 blok 19 C, Surabaya	-7.26644	112.66566	8	f
+Pitono Store,food and beverage	Jalan HOS Cokroaminoto 87, Kediri	-7.82283	112.02162	8	s
+DeH4u Frozen Food Malang	Jalan Kendal Sari 2, Malang	-7.94543	112.62607	8	
+Toko Adlis Jaya Frozen Food	Jalan R. A. Kartini, Kediri Kabupaten	-7.71458	112.13124	8	s
+Dhevia Frozen Foods	Jl. Hasanudin desa No.31a, Batu	-7.90946	112.55827	8	f
+Foodcourt Kediri Mall	Jalan Hayam Wuruk, Kediri Kota	-7.81582	112.01893	8	
+Cyber Mall Foodcourt	Jl. Raya Langsep No.2, Malang Kota	-7.97440	112.61224	8	f
+Mirza Foods & Drinks	Unnamed Road, Sukoharjo	-7.59772	110.89290	8	c
+Hafiz Food Cafe	Jl. Raya Pandaan - Bangil, RT.01/RW.04, Pasuruan	-7.60773	112.76722	8	c
+Kargo Frozen Food	Jl. Sidosermo VI No.31, Surabaya	-7.30975	112.75275	8	f
+Thai Street Food	Tunjungan Plaza, Jalan Basuki Rahmat 12, Surabaya	-7.26232	112.73834	8	f
+OK minion fast food	Jl. KH. Sulaiman No.234, Sidoarjo	-7.39854	112.74931	8	f
+Lucky Frozen Food n Snack	Jalan Pasar Kembang 25, Surabaya	-7.27009	112.72879	8	f
+Mbak Yiyin Foods	Jalan Sunan Ampel Gang 2 No.34 Tamanan, Kec, Pasuruan	-7.65643	112.90958	8	c
+Kuane Foodcourt	Jl. Letjen Suprapto No.56, Nganjuk	-7.61702	111.89497	8	f
+Sun Kee Chinese Food	Jl. Jaksa Agung Suprapto No.65, Ngawi	-7.39882	111.44671	8	f
+Martabak Populair Foods	Jl. Mastrip, Blitar	-8.10067	112.16463	8	f
+Afco Fresh and Frozen Food	Jl. Kyai Haji Wahab Hasbullah No.174, Jombang	-7.51387	112.23296	8	f
+Indera Frozen Food and Snack	Griya Bayangkara Masangan Kulon Blok G3 No. 11, Sidoarjo	-7.37850	112.68725	8	
+Markipats Food and Beverage	Jl. Letkol Slamet Wardoyo No.13, Lumajang	-8.13742	113.20969	8	c
+Yume Mise Japanese Food	Jl. Halmahera, Madiun	-7.62638	111.52667	8	f
+Alha Frozen Food	Jl. Mergan Musholla No.615G, Malang Kota	-7.98583	112.61545	8	f
+MH Frozen Food	Jl. Beringin 1 No.37, Sidoarjo	-7.36930	112.71918	8	f
+Martini Food	Jl. Raya Panjunan No.KM7, Sidoarjo	-7.38037	112.67817	8	
+Syabil Frozen Food and Baso Aci	JALAN BUNGTOMO No.47, RT.3/RW.4, Mojokerto Kabupaten	-7.51688	112.56015	8	f
+Freza Frozen Food Store	Istana residence grogol tulangan, Sidoarjo	-7.45478	112.65257	8	
+Putra Frozen Food	Ponco, Jl. Raya Ponco - Jatirogo, RT.04/RW.01, Tuban	-7.10385	111.85980	8	f
+Food court suncity mall	Jalan pahlawan sidoarjo	-7.45008	112.70988	8	f
+AGEN frozen FOOD	JL.Kedamean, Surabaya	-7.30468	112.72704	8	f
+Diza Juice & Foods	Jl. Paku Joyo No.16, Pasuruan Kabupaten	-7.60678	112.80238	8	f
+Shake Shake in a Tub - Pakuwon Mall lt 2 (Food Society)	Jalan Puncak Jl. Lontar Indah No.2, Surabaya	-7.28931	112.67375	8	f
+Family foodcourt ptc	Supermall Lt. 1 Surabaya	-7.26533	112.74301	8	c
+Reog Foody	Jl. Ukel No.39C, Ponorogo	-7.86368	111.48231	8	f
+Jaya abadi frozen food	Jl. Ken Arok I, Malang Kabupaten	-7.89553	112.66658	8	f
+Adjie Onosogrem Chinese Food	Jl. Kolonel Sugiono No.137, Malang Kota	-7.99911	112.63212	8	f
+Nikita Frozen Food	Jl. Manukan Lor II G No.4, Surabaya	-7.25816	112.66525	8	
+Bebek super by ahlan Food	Jl. Raya Ketengan No.KM.21, Bangkalan	-7.04338	112.77845	8	f
+Fresh Foodies Jamur Enoki Surabaya	Jl. Bratang Satu IH No.19, Surabaya	-7.30034	112.74837	8	
+Samnugnga Frozen Food	Jl. Pandowo No.212, Malang Kabupaten	-7.83126	112.70123	8	
+SAN GO Chinese Food	Jalan Raya Darmo Permai I 52, Surabaya	-7.28238	112.69539	8	f
+Callista Frozen Food & Snack	Jalan Bhayangkara 7 G/3, Sidoarjo	-7.37602	112.68684	8	
+Fos Lobster Seafood Live Chinese Food	Jl. Taman Siswa No.41, Mojokerto	-7.46525	112.43790	8	f
+Selina Food	Jl. Pahlawan, Banyuwangi	-8.54688	114.24335	8	f
+Candra Frosen Food	Apotik Hidup, Jalan, Gang Serai, Madiun	-7.60584	111.52231	8	
+Arabian Holdan FOOD	Jalan Flamboyan 3 6, Sidoarjo	-7.35114	112.74798	8	
+Ciayoo Food and Beverage	Jl. Kenjeran No.465 Blk. A, RT.004/RW.15, Surabaya	-7.24813	112.77946	8	f
+Food Corner Food City	at Terminal 2, Sidoarjo	-7.38355	112.77528	8	f
+Baso Aci Maz Food Amalia	ds karangpuri rt 04 rw 02 kec wonoayu sidoarjo jatim	-7.40480	112.63145	8	
+Warung Abang None (Foodcourt Indogrosir Solo)	Jl. Solo-Karang Anyar/Jalan Solo-Tawang Mangu No.7, Karanganyar	-7.57345	110.88409	8	c
+Nasmiecipok Food Malang	Jalan bromo 16, Malang Kota	-7.97662	112.62679	8	f
+Queen Salad and Fresh Food	Jl. Kapten Saputra No.33 B, Madiun	-7.63563	111.52911	8	c
+Snack & Frozen Food corner	Jalan Sulfat 3F, Malang	-7.96273	112.65453	8	f
+Foodcourt Grandcity	Jalan Walikota Mustajab, Surabaya	-7.26137	112.74985	8	f
+Food Galeria	Jl. Plaza Boulevard No.27-31 Lt. 5 ruang 5025, Surabaya	-7.26299	112.74794	8	f
+New Exten Footwear	DEPAN RSU UMUM, WAHIDIN SUDIRAO HUSODO, Jl. Surodinawan No.1, Mojokerto Kota	-7.49049	112.42115	8	
+Tribuana Frozen Food	Jl. Tribuana Tungga Dewi No.08, Mojokerto Kota	-7.47911	112.42820	8	f
+D'Food City	Jl. Gubeng Airlangga II No.12, RT.002/RW.02, Surabaya	-7.27201	112.75593	8	f
+MC Pocha Halal Korean Food	perumahan widengan permai blok D4, Tuban	-6.91786	112.07892	8	f
+Blenger Chinese Food Super	Jalan Joyoboyo 33, Kediri	-7.81811	112.02260	8	f
+Mister Sozis Frozen Food	Blora	-6.96434	111.41308	8	
+Zein Footwear	Ds. Bohar Timur, Rt/Rw 10/06 (Depan toko Charisma Abadi bela, Sidoarjo	-7.37895	112.70732	8	
+Mbak Fina Foods and Drinks	Jl. Tlogoayu - Gabus, Pati	-6.83127	111.03603	8	f
+Orien Chinese Food & Wedding Catering Malang	Perum Orange, Jl. Cakalang No.02, Malang Kota	-7.92805	112.64045	8	f
+Yasvi Frozen Food	Jalan Sentono, Cangkring, RT.09/RW.02, Sidoarjo	-7.41909	112.64852	8	f
+Voendha food and snack	Jl. Bandara Timika XVIII No.02 Blok CO, Malang Kota	-7.99934	112.68150	8	f
+Ekuator Footwear	Jl. Manyar Rejo X No.01, Surabaya	-7.29717	112.76476	8	
+Koplak Food	dusun Gumuksegawe, Jember	-8.21894	113.65357	8	c
+Kayanna Food	Blok O No, Jl. Taman Rivera Regency No.23, Surabaya	-7.32988	112.80259	8	f
+Oi Frozen Food	Perumahan Wismasari, Jl. Nusantara IV No.52, Sidoarjo	-7.38237	112.74683	8	f
+Finna Food	Jalan Raya Darmo 23, Surabaya	-7.27970	112.74139	8	f
+Ida Frozen Food	ds.wates negoro.dsn.wates kec.ngoro, Mojokerto	-7.56482	112.65791	8	f
+Food Destination	Gg. 4 No.11, Malang Kabupaten	-7.90915	112.65960	8	c
+Foodcourt ngumpakdalem	Jl raya tempuran perempatan ngumpak dalem ke barat -+50m dar, Bojonegoro	-7.20600	111.86395	8	
+Dyandra Food Court	Jl. Pandan No.4, Surabaya	-7.25897	112.75039	8	f
+Gelam Frozen Food and Snack	Perum, Jl. Graha Candi Mas Jl. Prambanan VI No.i46, Sidoarjo	-7.48680	112.71509	8	
+Lalapan Lamongan street food	Jl. Raya Sengkaling No.261 B, Malang Kabupaten	-7.91236	112.58349	8	f
+LYA Frozen Food	Jl. Semeru No.17B, Malang Kota	-7.97652	112.62876	8	f
+GK FOOD Corner Karanganyar	GK FOOD CORNER KARANGANYAR Jl. Letjen Suprapto, Ngijo Tengah	-7.57765	110.93391	8	f
+Bakul Frozen Food	Pondok Sidokare Indah Blok AF/8, Jl. Sekolahan, Sidoarjo	-7.46155	112.70793	8	f
+Azelin frozen food	Jl. Donowati No.4 a / 2 d, Surabaya	-7.26763	112.70062	8	f
+Mom's Drink and Food	Jalan Soekarno Hatta, Trenggalek	-8.04564	111.65781	8	f
+Glory Food Station	Jl. Diponegoro D. 120 Perum Josroyo Indah RT07/RW16, Kelurah, Karanganyar	-7.57429	110.89709	8	f
+Wiena Frozen Food	Jl. Perum Pesona Ikan Tombro Blk. E No.2, Malang Kota	-7.92200	112.63336	8	f
+de food hills	Jl. Taman Dayu, Pasuruan	-7.70541	112.67249	8	f
+Sea food tenda rahayu depan SD XII	Jalan gajah mada, Grobogan	-7.10114	110.91240	8	f
+Sasa Frozen Food	Jl. Klayatan II No.54, Malang Kota	-8.00222	112.61522	8	f
+Dzaky Food	Jl. Simo Tambaan Sekolahan No.81, Surabaya	-7.27038	112.70505	8	f
+Studio Food Court	PTC, Jl. Mayjend. Jonosewojo Jl. Pakuwon Indah No.41 Lt.1, Surabaya	-7.29037	112.67494	8	f
+Masiga Korean Food - Merr	Apartment Gunawangsa Merr, Food Terrace, Jl. Raya Kedung Bar, Surabaya	-7.31097	112.78163	8	f
+MyDapur Foodies Bolen	Jl. Cucak Rawun V No.8E-33, Malang Kabupaten	-7.96565	112.66947	8	f
+Walapa Foodies	Jl. Mahakam FN 21, Rt/Rw 65/08, WISTROP, Sidoarjo	-7.35680	112.75607	8	f
+Reihan Frozen Food	Jl. Raya Jarot, Mojokerto Kabupaten	-7.33050	112.41489	8	
+MaMi Salad Buah & Frozen Food	Jl. Pacar Keling Gg. V No.3, Surabaya	-7.26002	112.75877	8	f
+Food Station	Jl. Dr. Setia Budi, Pati	-6.75410	111.04056	8	f
+Tokkichu Korean Food Surabaya	Jl. Simo Sidomulyo 10 No.17, RT.006/RW.15, Surabaya	-7.25709	112.71458	8	
+Foodcourt Barengkrajan	kavling madubronto, Sidoarjo	-7.37653	112.60723	8	f
+Frozen Food Flamboyan	Jl, RT.05/RW.01, Mojokerto Kabupaten	-7.47840	112.48428	8	f
+Food Court High Point Apartement	Jalan Siwalankerto 161, Surabaya	-7.33454	112.73773	8	f
+Kau Pilih Authentic Milk Bar and Food	Jl. Pemuda No.3, RT.02/RW.05, Rembang	-6.72784	111.35072	8	f
+Renaki food	Jl. Taman Kendangsari No.8, Surabaya	-7.32805	112.74596	8	
+Assa Frozen Food Talok	Unnamed Road, Talok	-7.58956	112.46687	8	f
+Boom foods	NO 42, Ds. Banjarsari RT02 RW01, Gresik	-7.17575	112.58527	8	c
+GK FOOD Corner Karanganyar	GK FOOD CORNER KARANGANYAR Jl. Letjen Suprapto, Ngijo Tengah	-7.58386	110.93803	8	f
+Desy foodies	Jl. Kemlaten Baru Utara No.11, Surabaya	-7.33220	112.70358	8	
+Latare Food and Coffee	Jl. Ndaru lor No.1, RT.02/RW.05, Tulungagung	-7.98967	111.94180	8	f
+Niti Food	Jl. Raya Tegalgondo No.15, Batu	-7.90289	112.58118	8	f
+Radja Street Food	Jalan Batangan - Kuniran, Pati	-6.73187	111.22948	8	f
+DENUVYSS Frozen Food	Jl. Raya Nongkojajar, RT.03/RW.06, Pasuruan	-7.81433	112.75168	8	f
+Depot Mbak SIH. Chinese Food	Jalan Sidomukti 43, Sidoarjo	-7.40683	112.57713	8	f
+Addina Food	Penataran RT 1/2, Blitar	-8.02260	112.21382	8	f
+Food Court BG Junction	BG Junction Mall, Jl. Bubutan, Surabaya	-7.25497	112.73323	8	f
+Ur Bites Frozen & Healthy Food	RT 01 RW 06 Desa Karaban, Kec. Gabus, Pati	-6.83968	111.00601	8	f
+Toko Frozen Food Bu Ida	Perum. Wisma Sarinadi, Jl. Sepak Bola No.12, Sidoarjo	-7.44533	112.70728	8	f
+Food Exchange	Jl. Raya Kedungbaruk No. 26-28, Surabaya	-7.31045	112.77586	8	f
+Marinka Frozen Food Surabaya	Jl. Barata Jaya IV No.2, Surabaya	-7.29932	112.75719	8	f
+YKN Food & Beverage	Jalan Delta Mandala II No.78, Semawalang, Semambung, Kecamat, Kabupaten Sidoarjo	-7.37450	112.74480	8	
+Plastik Corner - Grosir Plastik & Food Packaging Surabaya	Donorejo 48, Kapasan, Kecamatan Simokerto, Surabaya	-7.24264	112.75491	8	
+Industri Kripik Gizi Food	Jl. Raya Sidomulyo No.55, Batu	-7.84555	112.52792	8	f
+Lili Food. UD	Jl. Babatan Pantai Utara IX No.26, Surabaya	-7.25509	112.79089	8	f
+Green Coffee Rest and Food	Jl. Jaksa Agung Suprapto No.21, Nganjuk	-7.63822	112.01825	8	c
+WinnoZ Mart and Frozen Food	Jl. Gajah Mada No.70-64, Blitar Kabupaten	-8.08097	112.32979	8	s
+Naira Frozen Food	Jl. Raya Lilium Barat No.69, Sidoarjo	-7.40587	112.57356	8	f
+Abizar Frozen Food and Fruit	Bringin bendo rt 07 rw 02 no 03, Sidoarjo	-7.37535	112.65623	8	f
+RnB Food and Doughnuts	Unnamed Road, Malang Kabupaten	-7.90822	112.66598	8	f
+Putri Frozen Food	Jl. Bungurasih Timur No.27, RT.01/RW.01, Surabaya	-7.34961	112.72675	8	f
+GWS Food n Drink	Perum Istana Tegal Besar Cluster singosari Blok U no 15, Jember	-8.19532	113.68324	8	f
+Food Bazaar Madiun	Jl. Pahlawan No.38-40, Madiun	-7.62545	111.51944	8	f
+PT. So Good Food	Jl. Popoh, Sidoarjo	-7.44111	112.61435	8	
+Paw Paw Frozen Food	De Adisucipto Residence, Blk. G No.8, Malang Kota	-7.94902	112.66331	8	f
+Food Court Pasar Atom	Pasar Atom, Jl. Bunguran No.45, Surabaya	-7.24069	112.74425	8	f
+Jawara Rasa Food	Jalan Bulak Rukem 2a, Surabaya	-7.21630	112.75883	8	f
+Elvaro Frozen Food	Dusun Krembangan, RT.5/RW.1, Sidoarjo	-7.35617	112.65755	8	
+Raff Ice Cream & Food	Jl. Ki Suryojati Utara, Sidoarjo	-7.36203	112.69790	8	f
+Family Food UD	Jalan Raya Tenaru, Gresik	-7.36126	112.62759	8	f
+Aruna Chinese Food dan Ayam Goreng	Jl. Raya Langsep No.9, Malang Kota	-7.97582	112.61279	8	f
+Tasneem Food Society	Kh hasyim asy’ari Ndiwek, Jombang	-7.57857	112.23692	8	c
+Jajan Jjang Korean Food	Jl. Barata Jaya IV No.73A, Surabaya	-7.30358	112.75693	8	f
+Top Food - Distributor dan Supplier Frozen Food	Jl. Penjawi No.48, Pati	-6.74306	111.03895	8	f
+Uswoosh Thrift and Second Footwear	Jl. Bhayangkara No.6, Kediri Kabupaten	-7.76668	112.19268	8	
+OtW FoodStreet Malang	Jalan Bondowoso 20, Malang Kota	-7.96743	112.61569	8	f
+Food Court Sisi Lain	Jl. Kenari No.38, Blitar Kota	-8.11339	112.16423	8	c
+Delight Foody	Jalan Tirtojoyo 12, Malang	-7.93890	112.57259	8	f
+Noula Frozen Food and Snack	Jl. Tembok Sayuran I No.22, RW.05, Surabaya	-7.25574	112.72020	8	
+Footage Warehouse	Niwen, Jl. Gatot Kaca No.06, Malang Kabupaten	-8.00087	112.59728	8	
+Fitri Food	Ds wadung rt 14 rw 04 , kec. pakisaji kab. malang	-8.04798	112.59271	8	f
+Kak Gunz Food and Drink	Jl. Tembok, Jember	-8.28646	113.44532	8	c
+Bica Frozen Food Tuban	Bica Frozen Food Tuban	-6.88508	112.03954	8	f
+Food Junction Grand Pakuwon	Jalan Grand Banjar Mutiara Asri No.1, Surabaya	-7.25113	112.66204	8	f
+Mikie Frozen Food (Pempek Kings)	Jl. Borobudur Agung Bar. III No.3, Malang Kota	-7.93503	112.63168	8	f
+Pakuwon Food Festival	Kejawan Putih, Surabaya	-7.27591	112.80310	8	f
+Food Coma	Jalan Ngagel Jaya Utara 46, Surabaya	-7.28929	112.75635	8	c
+Bumona Ngawi Street Food	Alun Alun, Ngawi	-7.40244	111.44357	8	f
+Milestone Military Footwear	Perum Rewwin Jalan Cendrawasih II No.18 Wedoro, Sidoarjo	-7.34967	112.75558	8	
+Hyuga frozen food	Unnamed Road, Wonogiri	-7.82163	110.93658	8	f
+ADAM Frozen Food Surabaya	Jl. Tambak Medokan Ayu No.8C Rungkut, Surabaya	-7.32738	112.80135	8	f
+HA Food Indonesia	Jl. Diponegoro No.79, Ponorogo	-7.86577	111.46088	8	f
+Mbo Ndewor Frozen Food	Jl. Dukuh Kupang Timur XIX No.53, RT.007/RW.09, Surabaya	-7.28695	112.71674	8	f
+Oleh-Oleh Malang Nabila Food	Perum IKIP Tegalgondo Asri IIIB/18, Tegalgondo, Karangploso, Malang Kabupaten	-7.91535	112.59719	8	f
+Edelweis Food Corner	Jl. Mejoyo II No.1A, RW.4, Surabaya	-7.32138	112.76907	8	f
+Tamma Food	Jl. Apel No.18, Sidoarjo	-7.46679	112.72394	8	f
+TN Food	Jl. Jagiran I No.19, Surabaya	-7.25221	112.75792	8	f
+Fthree Food	Jl. Bumi Suko Indah No.33 No.A1, Sidoarjo	-7.44237	112.67579	8	f
+XOW Mojosari Food Society And Culture	Mojosari, Mojokerto, Indonesia	-7.52022	112.52670	8	c
+StreetBox Foodstop Darmo Permai	Darmo Permai Tim. Vl No.11A, Surabaya	-7.28251	112.69701	8	f
+JAVAGASCAR BEKICOT Food & Minibar	Jl. Mojopahit No.31, Madiun	-7.61290	111.51679	8	
+PT Green Mountains Natural Foods	Malang	-7.85406	112.69256	8	
+Foodcourt Rusun Penjaringan	Surabaya	-7.32183	112.78380	8	f
+Rasa di Kalbu Food	Jalan HOS Cokroaminoto 150, Madiun Kota	-7.63904	111.51955	8	f
+Koun Frozen food	Jl Sawentar II No.F-110, Malang Kota	-7.94131	112.62594	8	f
+Dynasti Fresh N Food	Unnamed Road, Banyuwangi	-8.20158	114.35665	8	f
+Family Food UD	Jalan Raya Tenaru, Gresik	-7.35033	112.62888	8	f
+Lizata Food	Perum Griya Kalibagor Indah Blok C2 No.21, Situbondo	-7.76529	113.99916	8	
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.44645	112.69856	8	
+Mama Frozen Food	Sidoarjo	-7.36094	112.73347	8	f
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.45168	112.68681	8	
+Eaternity Food Fest	Perum Taman Dhika Sidoarjo	-7.43162	112.70660	8	f
+Koor's Street Food	Jl. Penghela No.50, Surabaya	-7.24832	112.73386	8	f
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.45168	112.66473	8	
+Oemmoe Frozen Food Co	Jalan Sumber Sari 203, Malang	-7.95188	112.60910	8	f
+Depot 333 Chinese Food - Halal	Jember	-8.18011	113.68076	8	f
+Retro Coffee n Food	jl Lingkar Utara\n, Kudus	-6.82738	110.87983	8	c
+The Sawah Food Court	Jl. Ir. Juanda, Sidoarjo	-7.41344	112.75912	8	c
+Frozen Food Malang	jalan raya Dusun Terongdowo, Tirtomoyo Pakis Malang\n	-7.93730	112.67532	8	f
+Big Foot	Jl. Raya Sumbersari No.290, Kelurahan Sumbersari, Kecamatan , Malang Kota	-7.95549	112.61180	8	
+Refill Food Pet Shop	Ruko Delta Fortuna Jalan Delta Sari No.9, Sidoarjo	-7.36295	112.74380	8	
+Food Court Rest Area Gresik	Jl. Tol Surabaya-Gresik	-7.18299	112.61346	8	f
+Baylee Frozen Food	Jl. Kramat 1 gang A no. 4 Kasenih, Sampang	-7.19419	113.23640	7	f
+Slumbung Food Festival	Jl. Ahmad Yani No.1, Nganjuk	-7.60807	111.90002	7	f
+Bakso Sapi Enak Griya Fresh Food	Jalan Medayu Selatan XXI 10, Surabaya	-7.33100	112.79659	7	s
+Cita Rasa Chinese Food	Jalan Kalpataru 38, Malang Kota	-7.94985	112.62756	7	f
+PT Green Mountains Natural Foods	Malang	-7.86458	112.68648	7	
+Homemadeari Delicious Food	Jl. WR Supratman Lingk. Satria No.12, Jembrana	-8.35924	114.62926	7	f
+Attin Food	Jl.Karangturi-Garuan Km.1 Dk.Gadungan, RT.9/RW.1, Pati	-6.73933	111.14513	7	f
+sejiwa_foods	Jl. Lingkar Barat. Dk. setro Ds. Tamanrejo. Kec. Tunjungan B	-6.96922	111.38587	7	
+PT Intim Harmonis Foods Industri	Jl. Raya Jombor Bawah No.KM 53, Pasuruan	-7.70673	112.71325	7	
+Amco Football Collection	Jl. Ketintang, Surabaya	-7.30932	112.72810	7	
+sejiwa_foods	Jl. Lingkar Barat. Dk. setro Ds. Tamanrejo. Kec. Tunjungan B	-6.97557	111.37978	7	
+Berkah Ngalam Foods	Jl. Dahlia 3 No.20, Malang Kabupaten	-7.96373	112.69550	7	
+Onys Food Catering	Jalan Indrokilo 15, Pasuruan	-7.67902	112.69820	7	
+Nagoya Japanese Food	Jl. Stasiun No.39, Kediri Kota	-7.81702	112.01376	7	f
+Food Republic Plaza Madiun	Jalan Pahlawan, Madiun	-7.62559	111.51962	7	f
+Foodpedia Kediri	Jalan Letjen Sutoyo 25, Kediri	-7.82443	112.02795	7	f
+Food Court Jetis Mojokerto	Jetis, Mojokerto, Jawa Timur, Mojokerto Kabupaten	-7.40465	112.47364	7	f
+De Cang Kru'an Food Corner	Jalan Pahlawan, Tuban	-6.90648	112.07269	7	c
+Foodland Pandaan	pandaan, Pasuruan	-7.64907	112.69611	7	f
+Food Court Ringin Contong	Ringin contong, Jombang	-7.53934	112.23824	7	f
+Salsa Frozen's Food	Jl. Mirah No.29, Gresik	-7.14833	112.59856	7	f
+MIMI frozen FOOD	Jalan Selopuro 3, Blitar	-8.13391	112.28300	7	f
+Kaibon Food Center Madiun	Jl. Lapangan Utara, Setrowiryan, Kaibon, Geger, Madiun, Kecamatan Geger	-7.67013	111.52544	7	f
+Sumber Selera Chinese Food Halal	Jl. Wonoasri ( masuk gang ), Kecamatan Kartoharjo	-7.62521	111.54052	7	f
+Kusuma Bangsa Foodcourt	Jl. Kusuma Bangsa, Jombang	-7.54673	112.22980	7	f
+Absraf Shop_faeyzarajak Food	Jl.Sembodro Rt.16 Rw.03 Dukuh Ngeluk,Panjunan, Kecamatan Pati	-6.76518	111.04224	7	f
+Noora Cafe Arabic & Java’s Foods	Jl Raya Pantura Kesambi Sarang Rembang	-6.73301	111.66373	7	f
+Ali Food	Jalan Sidomakmur 88, Malang	-7.92128	112.58146	7	f
+Foom Store Malang	No 2B, Jl. Soekarno Hatta,Kec. Lowokwaru, Kota Malang	-7.94802	112.61694	7	
+Foom Store MOG Malang	Jl. Kawi No 24, Malang Olympic Garden,Lantai 2, Kauman	-7.97657	112.62392	7	
+MOG Food Court	Mal Olympic Garden, Lt. 3, Malang	-7.97713	112.62386	7	f
+Foom Store Jokopi Malang	Jalan Jakarta 26, Malang	-7.96298	112.62270	7	f
+DNS Cafe Food and Drink	Jalan Panglima Sudirman 113, Batu	-7.86714	112.51292	7	f
+Ganesha Food Center Batu	Jln Gajah Mada, Batu	-7.87124	112.52625	7	f
+JBI Mini Soccer & Foodcourt	Jalan Sawahan 39, Batu	-7.89097	112.55063	7	f
+Maak Ratu Es Teler n Food	Java Residence Krian, Kecamatan Krian	-7.40365	112.59853	7	f
+AT Food Court	Jalan Bondowoso Dalam 18, Malang	-7.96921	112.61683	7	f
+Muria Frozen Food	Jl. Tengah, Area Sawah, Gondang Manis Kec. Bae Kab. Kudus	-6.76925	110.86491	7	f
+Jungle Fast Food Resto	Pohon Inn Hotel, Batu	-7.88869	112.52934	7	f
+Titiek Koempoel Foodcourt	Jalan Watu Miring No 63 Kapas, Kecamatan Kapas	-7.19617	111.92899	7	f
+Cu2k Food	Villa Bukit Tidar B1 - 405 Merjosari Lowokwaru Kota Malang, Kecamatan Lowokwaru	-7.94367	112.58331	7	f
+HAMDALLAH Food Centre	Jl. Raya Karanglo Singosari, Malang	-7.91545	112.65287	7	f
+Yossy Henna, Galery & Foody	RT.04/RW.03, Kedunggudel, Kec.Widodaren, Kabupaten Ngawi, Ja, Kecamatan Widodaren	-7.43585	111.21638	7	
+Yasmine Chinese Food	Jl. Raya Tidar H 1, Malang	-7.96695	112.61300	7	f
+Amazing Japanese Food	Jl. Majapahit No. 55 , Karang, Kecamatan Semanding	-6.90876	112.05589	7	f
+Khao Thai Street Food	Jl. Raya Tidar 16, Kecamatan Sukun	-7.96660	112.61156	7	f
+HoYa Food & Beverage	Jl. Surodinawan No. 145, Selatan Kantor DPRD Kota Mojokerto, Kecamatan Prajurit Kulon	-7.48849	112.42165	7	f
+Kedai SHA'FOODS	Jalan Majapahit, Ngawi	-7.52082	111.25295	7	f
+CV Panda Food Industry	Jalan Raya Suko gang Biting 1, Sidoarjo	-7.45240	112.67967	7	
+Bj Frozen Food Masangankulon	MasanganKulon RT.02 RW.01, Kecamatan Sukodono	-7.38753	112.68464	7	f
+Foom Store SunCity Sidoarjo	Jl. Pahlawan, Suncity Sidoarjo Lantai LG,Rw 6, Kabupaten Sidoarjo	-7.44917	112.71175	7	
+Wokwok Chinese Food	Jalan Raya Pondok Jati, Sidoarjo	-7.44028	112.70349	7	f
+Foster Food Stall Centre	jl. Taman gerbang utama, Kecamatan Gedangan	-7.39539	112.72918	7	f
+CitraLand Market Food Court	Taman Puspa Raya (TPR) Blok D, Surabaya	-7.27595	112.64545	7	f
+Poro Tuna - Tuna Bakar & Sea Food	Jl. Raya Darmo Permai III, Pradahkalikendal, Kec. Dukuhpakis, Kecamatan Dukuhpakis	-7.27868	112.69501	7	f
+Food Traffic	Jl. Raya Bukit Darmo, Kecamatan Sukomanunggal	-7.28894	112.69952	7	f
+Pasar Rame Foodventure Pakuwon Mall	Jalan Mayjen Yono Suwoyo, Wiyung	-7.28860	112.67671	7	f
+Bakwan Foong	Pakuwon Trade Center, Surabaya	-7.29115	112.67347	7	f
+Foom Store PTC Surabaya	Jl. Raya Lontar No 2, LTG BLOK C8 002,Dekat Lobby Timur, Lon, Surabaya	-7.29012	112.67428	7	
+Waipojia 外婆家 chinese food	Jalan Yono Soewoyo, Surabaya	-7.29333	112.67650	7	f
+G-Walk Food Arcade	G-Walk, Citraland, Kecamatan Lakarsantri	-7.29134	112.65478	7	f
+Wakeh Chinese Food	Jalan Niaga Gapura 11, Surabaya	-7.28732	112.65577	7	f
+Kamikamu Eatery and Comfort Food	Telaga Utama Road D1/22, Surabaya	-7.28947	112.64782	7	f
+Daebak Korean Street Food	Jalan Putat Jaya Lebar C 11, Putat Jaya, Sawahan, Surabaya, 	-7.28040	112.71905	7	f
+Depot Dindon Chinese Food	Jl. Kanwa 9, Kecamatan Wonokromo	-7.28468	112.73103	7	f
+Super Gizi Sea Food	Jl. Adityawarman No. 57, Surabaya	-7.29385	112.73062	7	f
+Djoyoboyo Food Terminal	Jl. Joyoboyo no. 46, Wonokromo	-7.29881	112.73182	7	f
+Manse Korean Food	Jalan Bubutan 1-7, Bubutan, Surabaya, East Java	-7.25477	112.73309	7	f
+Fook	Jl.Kartini, Surabaya	-7.27936	112.73964	7	f
+Adam Chinese Food Restaurant	Manyar Kertoarjo, Surabaya	-7.27895	112.76511	7	f
+Iga Bakar Kombikar Foodtruck	tenggilis mejoyo b 27	-7.32020	112.76205	7	f
+Foom Store Jemursari	Jl. Raya Prapen No 4,Kec. Tenggilis Mejoyo, Surabaya	-7.31247	112.75624	7	
+Kita + Kita FOOD STUDIO	Raya Jemursari 220, Surabaya	-7.31664	112.75301	7	f
+KAPULUS FOOD & BEVERAGES	Jalan Dr. Ir. H. Soekarno No. 222, Surabaya	-7.32371	112.78066	7	c
+Food Terrace	Gunawangsa Merr, Rungkut	-7.31110	112.78183	7	f
+Food Court Bakery And Coffee Rs Premier	Nginden, Kecamatan Sukolilo	-7.30411	112.76576	7	f
+Foom Store Tunjungan Plaza Surabaya	Jl. Jend Basuki Rachmat No 8/12, Tunjungan Plaza 3,Surabaya 	-7.26308	112.73988	7	
+Alba Frozen Food	Jalan Wonokusumo 8, Surabaya	-7.22305	112.75026	7	f
+Lstari Food & Common House	Jl. Seruni No. 34, Kecamatan Genteng	-7.25438	112.74889	7	c
+Food Loft	Grand City, 4th Floor, Surabaya	-7.26169	112.75080	7	f
+Knacker Food Festival	Food Festival Pakuwon City, Surabaya	-7.27602	112.80312	7	f
+Moshi Moshi Foodspot 21	Tunjungan Plaza 2 Lt 1, Kecamatan Tegalsari	-7.26295	112.74027	7	f
+Yeyen Frozen Food	Jalan Kendangsari Gg Lebar 100, Surabaya	-7.32525	112.74723	7	f
+PT. Massa Makmoor Food Beverage	Jl.Menanggal V/4, Surabaya	-7.34343	112.72673	7	f
+Pradipta Jaya Food	Jalan Mawar Putih 15, Probolinggo	-7.75147	113.20367	7	
+Eastcoast Center & Food Festival Management Office	Jl. Kejawen Putih Mutiara No. 17, Surabaya	-7.27603	112.80540	7	
+Foom Store Embong Malang	Jl. Embong Malang No 73D,Kec. Tegalsari, Surabaya	-7.25956	112.73573	7	
+BlengeRR Chinese Food Super	Jl. Usman Sadar No.69, Gresik	-7.15664	112.64922	7	f
+Shijima : Japanese Comfort Food	Jl. Manyar Kertoarjo V/8, Surabaya	-7.27731	112.76570	7	f
+Toko Kelontong Dan Makanan Citra Food	Dukuh pakis IVB/30, Kecamatan Dukuhpakis	-7.29043	112.71059	7	f
+Hilda Frozen Food	Jalan Tirta Raya 12, Sidoarjo	-7.35142	112.73850	7	f
+The Athlete's Foot Tunjungan Plaza	Jalan Basuki Rahmat 8, Surabaya	-7.26298	112.73952	7	
+Kopegtel Food Centre	Jl. Panglima Sudirman, Pasuruan	-7.65760	112.89681	7	f
+The Water Foot Reflexology	Jl. Klampis Jaya, Surabaya	-7.28604	112.77086	7	
+Sinar fajar Food	Jalan kyai ilyas 58 Jalan kyai muksin 1, Lumajang	-8.13243	113.21980	7	f
+Hanata Japanese Food	Jalan Imam Sujai, Lumajang	-8.12840	113.22269	7	c
+Foodera.id	Jl Hasyim Ashari No. 60, Kecamatan Trenggalek	-8.04962	111.71175	7	f
+DS Project Food & Drink	Jalan HOS Cokroaminoto 26, Trenggalek	-8.05061	111.71120	7	f
+Trenggalek Food Store	Jalan R. A. KARTINI 4, Trenggalek	-8.05471	111.70973	7	f
+De Koloniale - The Vintage Cafe & Food	Jl. Tanjung 54, Blitar	-8.10154	112.15218	7	f
+Oishi street food	Jl Kelud, Blitar	-8.09564	112.16975	7	f
+Dapoer Dinar ( Cafe & Food)	Depan SMK Syarifuddin, Kecamatan Kedungjajang	-8.07692	113.24416	7	c
+Syifa Fruits N Foodies	Jalan Raya Muncar 131, Banyuwangi	-8.43532	114.33521	7	f
+Mevi Frozen Food	klatakan Singojuruh, Kecamatan Singojuruh	-8.30859	114.24004	7	f
+CekerDazz FoodCourt Halilintar	Jl. Halilintar, Jebres	-7.55827	110.85065	7	f
+Sisi Sungai Food, Nature And Families	Jl. Erlangga No.169, Paron II, Sukorejo, Kec. Ngasem, Kabupa, Kecamatan Ngasem	-7.81177	112.05134	7	c
+Foodcourt Indomaret Gulon	Jalan Kartika, Surakarta	-7.55187	110.86370	7	
+Depot Imanuel Chinese Food	Jalan Karang Empat I 19, Ploso, Kec. Tambaksari, Surabaya	-7.24995	112.76890	7	f
+Yushie Frozen Food & Snack	Tomang Mateh - Blumbungan, Kecamatan Larangan	-7.12375	113.49928	7	f
+MEGA FROZEN FOOD	Jl. Raya Tanah Merah, Jengkok Laok, Tanah Merah Dajah, Kec. 	-7.08865	112.88519	7	
+Thai Taste Street Food	Jalan Letjend Sutoyo 4, Burengan, Pesantren, Kediri Regency,	-7.82323	112.03113	7	c
+Dapur Meimei-Korea Food Kediri	Jalan Durian 7000, Tempurejo, Kec. Pesantren, Kabupaten Kedi	-7.84200	112.06447	7	f
+Afai Chinese Food	jl putro agung kulon no 3, surabaya	-7.24851	112.76984	7	f
+Mitra Frozen Food	Perumahan Wisma Asri Blk. F 10, Pesantren, Kediri Regency, E	-7.83341	112.04590	7	f
+Po Kang Chinese Food	Kecamatan Sumbersari	-8.18046	113.70371	7	f
+National Foodpackers	Jln.Bawean 7, Banyuwangi	-8.19313	114.38081	7	f
+Mahkota Frozen Food	Jalan Bhayangkara 51, Magetan	-7.68367	111.41730	7	
+Springtimes Indian- Chinese Food	Jalan Kenjeran 218A, Rangkah, Kec. Tambaksari, Surabaya	-7.24466	112.76570	7	f
+PERUSAHAAN PETIS Hj. DIYA FOOD	Jalan Mutiara 101, Sampang	-7.20443	113.25339	7	f
+Foodcourt Open Air, Kota Kediri	Kediri, Kecamatan Kota	-7.82846	112.01392	7	f
+Mitra Setia Food	Jalan Panglima Sudirman 7 97, Tulungagung	-8.06086	111.91495	7	f
+Darma Food Festival	Jalan Dharmahusada I 25b, Mojo, Gubeng, Surabaya, East Java	-7.26392	112.76078	7	f
+Food Courd Warungdowo	Warungdowo, Pasuruan	-7.68050	112.88470	7	f
+Ayam Bakar Madu "fatimah" - By : Zend'Food	Jalan Veteran 1, Gresik	-7.18003	112.65482	7	f
+Muncul Chinese Food	Kafetaria Mitra Jalan Agus Salim No 10-16, Sukoharjo, Klojen	-7.98380	112.63162	7	f
+Nirwana Gardenia Food's	The Gardenia Kahuripan Nirwana, Sidoarjo	-7.43902	112.69379	7	
+Graha Lotus Mandala - Lotus Mandala Bird Foods & Vitamins	Perum Griya Samudera Asri 7, Sidoarjo	-7.38080	112.63544	7	
+Azzam Frozen Food	Griya Tanjung Sari Permai Blok A 19 sukorejo Blitar	-8.08694	112.14196	7	f
+Kayyis Frozen Food	Gang 2, Jl. Glory No.60, sumberan, Ambulu, Jember	-8.34597	113.60747	7	
+Foodcourt Tahap 2 Lantai 2 Pasar Atom (PA)	Jalan Bunguran 45, Surabaya	-7.24092	112.74434	7	f
+Locatoz footwear	Jalan Sumedang 89, Malang	-8.13185	112.56915	7	s
+Auffa Frozen Food	Dsn, Jl. Tanjungsari, jenek kulon, RT.10/RW.2, Gresik	-7.35243	112.66224	7	f
+Foodpedia Malang	Jalan Soekarno Hatta 90, Malang	-7.93832	112.62884	7	f
+Minyak Goreng Amaly Food	Jl. Sunan Prapen No.II/76, Gresik	-7.16979	112.62685	7	f
+GERIN Dinasty CAFE" Food Veranda - The Taman Dayu	Taman Dayu Pandaan. Kab.Pasuruan, Malang Kabupaten	-8.17250	112.68401	7	f
+Lapak Juara Frozen Food	Jl. Dr. Wahidin Sudirohusodo, Sengon - Jombang	-7.55113	112.22441	7	f
+Bogati Food & Bakery	Jalan Pacitan Lorog Km 16, Ketro Kebonagung	-8.17567	111.21552	7	f
+Aneka Food Bang Djamaal	Selatan stadion lokajaya, Tuban	-6.88016	112.03902	7	f
+Vaviva Frozen Food Sidoarjo	Emerald, Jl. Surya Residence No.1e 18 cluster, Sidoarjo	-7.41860	112.75618	7	
+Griya Frozen Food Blpg	Jl. Kedungpring, RT.01/RW.01, Gresik	-7.27464	112.44684	7	f
+ZAE Foodcourt	Jalan Sumatera 41, Gresik	-7.15554	112.61508	7	f
+Kaki Kanan Footwear Care	samping pos satpam, Gerbang Perumahan, Jl. Raya Arjowinangun, Malang Kota	-8.03761	112.63805	7	
+Garuda Food Resto and Coffee	Pati	-6.74831	111.06086	7	f
+PT Bali Maya Permai Food Canning Industry	Jl. Raya Pengambengan No.Desa, Jembrana	-8.38272	114.57591	7	f
+Garuda Food Pati	Jalan Kembang Joyo 100, Pati	-6.74800	111.04610	7	f
+Pujasera Foodcourt and Play Garden Jiwan	Madiun	-7.62476	111.49289	7	f
+Elano Café - Coffee & Food Society	Jl. Veteran No.155, Gresik	-7.17996	112.65036	7	c
+Garasi Food And Beverage	Demangan, RT.1/RW.8, Sukoharjo	-7.68753	110.85977	7	f
+PT Tiga Pilar Sejahtera Food	Jl. Grompol - Jambangan No.km. 5,5, Sragen	-7.50178	110.95412	7	
+Puri Pangan Sejati Food Supply & Distribution	Jalan Raya Putri 28, Mojokerto Kabupaten	-7.52290	112.44041	7	f
+Sari Laut Jaya Food Products	Banyuwangi	-8.43920	114.34670	7	f
+Sidodadi Food Court	Jalan Basuki Rahmad, Tuban	-6.89890	112.05889	7	f
+Food Court Mitra I	Jl. Agus Salim No.16, Malang Kota	-7.98386	112.63177	7	f
+Alnando Frozen Food	Jl. Mayjen H. Soemadi No.78, Kutorejo	-7.56950	112.51402	7	
+Adam Frozen Food Cepu	Jl. Kertapraja, Blora	-7.12898	111.59879	7	f
+Pt. Blambangan Foodpackers Indonesia	Jalan Sampangan 1, Banyuwangi	-8.43526	114.34028	7	f
+Sari Laut Jaya Food Products	Banyuwangi	-8.44111	114.34158	7	f
+Omah Arjuno Food Service	Jl. Arjuno No.101, Surabaya	-7.26445	112.72696	7	
+SAKUR FOOD	Masjid Ldii Baitul Muttaqin, Jalan Setya Budi 9, Bojonegoro	-7.15525	111.87505	7	f
+Transmart Foodcourt	Transmart, Lt. 3, Surabaya	-7.32065	112.77032	7	f
+Golden Footwear Indotama	Ds Ketajen 8, Gedangan, Sidoarjo	-7.38599	112.73568	7	
+Jesika Frozen food	Jl. Jagiran Gg. II No.7, Surabaya	-7.25294	112.75856	7	f
+Arka Fruit and Frozen Food	Sidoarjo	-7.41133	112.59573	7	f
+Supermama Frozen Foods	Malang	-7.96827	112.64847	7	
+Frozen FOOD PATI Beef Seafood Chicken Pati	Jalan KH Wahid Hasyim 36, Pati	-6.75604	111.03928	7	
+Supermama Frozen Foods	Malang	-7.96556	112.64449	7	
+Foodpedia Kudus	Jalan Kampus Umk 353, Kudus	-6.80085	110.86800	7	f
+Warung Makan Yenny Chinese Food	Jalan Gatot Subroto 13, Jembrana	-8.36028	114.62247	7	f
+Mie Bandung and Chinese Food	Jl. Raya Sedati Gede No.87, Sidoarjo	-7.37950	112.76252	7	f
+Liem Cafe & Chinese Food	Jalan Dr Cipto 70, Malang	-7.96948	112.63663	7	f
+A&W American Food @Bandara International Juanda	Sidoarjo	-7.37457	112.79469	7	f
+De'maira Food's & Catering Raja Tumpeng Malang	Jalan Wapoga IV 12, Malang	-7.96871	112.64959	7	f
+SAKUR FOOD	Masjid Ldii Baitul Muttaqin, Jalan Setya Budi 9, Bojonegoro	-7.15000	111.86700	7	f
+Crefow Footwear	Jalan Raya Mojo 2, Kediri	-7.95302	111.91781	7	
+Sinarmas Agribusiness & Food	Jalan Raya Industri 19, Surabaya	-7.32775	112.76348	7	
+Distributor Frozen Food Kraukk Pina Jombang	Jalan Raya Beantas 26, Jombang	-7.44887	112.24957	7	
+Porotato - Royal Plaza lt 3 (Foodcourt)	Jl. A Yani Frontage Barat No.16-18, Surabaya	-7.30881	112.73463	7	f
+MealHub Food Court	Jalan Embong Kenongo 10, Surabaya	-7.26470	112.74300	7	f
+Catering Gresik - Bang Aping Food	Perum Griya Suci Permai Blok E4 No 5, Gresik	-7.15370	112.59393	7	
+KCM Food Court	Jalan Raya Nyalaran 186, Pamekasan	-7.13823	113.49908	7	f
+Aira Food	Jl. Bader Kalirejo, Pasuruan Kabupaten	-7.58481	112.79182	7	c
+Indra Frozen Food	Jalan Pahlawan 11, Sidoarjo	-7.38444	112.73070	7	f
+BossWi Kios Ayam & Frozen Food	Serayu, Madiun	-7.64729	111.52506	7	f
+Omah frozen food	Jl. Karanganyar, Kec. Sedan, Kab. Rembang	-6.70411	111.34394	7	f
+Rayyan Frozen Foods Probolinggo	Jalan Mastrip Kelapa Muda 1, Probolinggo	-7.77801	113.21471	7	f
+Hariadi food bakso jumbo	hariadi food bakso jumbo, Kediri	-7.77929	112.19485	6	f
+Rebahan Foodrink	Perumahan Griya Telaga Permai 3, Malang Kota	-8.02598	112.64912	6	c
+Hararu Japanese Food Jember	Jl. Wijaya Kusuma, Jember	-8.16638	113.70225	6	f
+Furano Food & coffee	Furano Food & Coffee, Jember	-8.17771	113.71574	6	f
+Indra Frozen Food	Jalan Pahlawan 11, Sidoarjo	-7.38427	112.72916	6	f
+Africa Van Java Food	Ketah, Situbondo	-7.70139	114.00401	6	
+LH Food and Beverage	Jalan Jongbiru 39, Kediri Kabupaten	-7.78695	112.01049	6	
+Food Court Marina	Plaza Surabaya Lantai 1Bok C2 No. 33-37, Jalan Pemuda	-7.26228	112.74108	6	f
+ARA Frozen Food Malang	Jalan Kapi Sraba Raya 2, Malang	-7.96230	112.66451	6	f
+Football Barbershop	Jl. Mayjen Sungkono No.180, Surabaya	-7.28854	112.70872	6	
+Hana frozen food	Jalan Ciliwung Gang 2 49A, Malang	-7.95441	112.64420	6	f
+Mr. Hasim Food Stall	Jl. Barata Jaya XVII No.130, Surabaya	-7.30526	112.76074	6	f
+RUMAH AKMAL food and drink.siliragung,banyuwangi,jawatimur	selatan pas telkom,kesilir,siliragung, Banyuwangi	-8.53697	114.12379	6	f
+Depot chinnesse food KUMALA	Jl. Raya Bebekan No.28, Sidoarjo	-7.34560	112.69981	6	f
+Frozen Food Rumah Anin	Pesona Sari Residence Cluster Flower D-06, Sidoarjo	-7.48867	112.71971	6	f
+Asogy Korean Food	Jl. Padang Padi No.9, Kediri Kota	-7.83682	112.02174	6	f
+Depot Jimmy 88 Chinese Food Moslem	Raya Pasar Jl. Ahmad Yani No.14, Surabaya	-7.33503	112.72953	6	f
+Sea Food Mawar Sari	Jalan Jenderal Sudirman 59, Grobogan	-7.07680	110.91621	6	f
+Mak Klenger Foodys	Jln. KH. Hasyim Asari - Rogojampi - Banyuwangi	-8.30840	114.29781	6	f
+Sibstar footwear Store	SIBSTAR FOOTWEAR Store,Jln Muharto Gg07,Rt09/RW07, Kotalama,	-7.99029	112.64014	6	
+Bakoel Food	Purwojati	-7.54517	112.59816	6	f
+Ko Ming Chinese Food	Ruko Taman Gapura, Blk. F No.3, Surabaya	-7.28733	112.65585	6	f
+Singmapan Mie and Chinese Food	Jl. Ikan Mungsing V No.8, Surabaya	-7.22543	112.72597	6	f
+Shijima Japanese Comfort Food	Asuransi Astra Garda Center Pakuwon Trade Center, Jalan Punc, Surabaya	-7.28974	112.67580	6	f
+Khusnul Frozen Food	Jl. Indrokilo Klataan Dayurejo, Pasuruan	-7.70755	112.67567	6	f
+Boss Al Food	Jalan Raya Purwodadi 82, Surabaya	-7.23799	112.72215	6	f
+Rumah Ibu Japanese Street Food	Muradi 42, Blitar	-8.09652	112.17725	6	f
+Kampoeng Bamboe Food N Coffee	JL MERTOJOYO SELATAN ( dekat pasar dinoyo baru ), Malang	-7.98336	112.63051	6	c
+New Muda Mudi Chinese Food	Jl. Genteng Besar No.43 A, Surabaya	-7.25890	112.74087	6	f
+Depot Chinese Food Sukodono	Sidoarjo	-7.41580	112.67416	6	f
+Cherro Footwear	Karangmulyo RT1 RW6, Lamongan	-7.12973	112.39498	6	
+Fadela Frozen Food	Gandu Kel., Mlarak, Ponorogo, Indonesia	-7.91954	111.49680	6	
+Furusato Enaki Japanese Food	Jalan Mayjen Sungkono Pert Darmo Park I Bl I-A/6, Surabaya	-7.29146	112.71794	6	f
+CV. Panda Food Industry	Jl. Raya Suko gang Biting 1 No.34, RT.11 RW03, Sidoarjo	-7.44721	112.68047	6	f
+Lumer Food And Drink	Rembang	-6.70688	111.31031	6	f
+Ra Food Situbondo	ada Ikan Hias, Jl gunung arjuna, Mimbaan tengah Ke Utara SDN, Situbondo	-7.70301	114.02056	6	f
+Food Court Royal Plaza	Jl. Ahmad Yani No.19, Surabaya	-7.30970	112.73483	6	f
+Frozen FOOD	Jalan Sidomukti 11, Banyuwangi	-8.36682	114.14592	6	f
+Food Court Jatim Park	Jl. Bukit Panderman Hill No.B7 Temas Kec. Batu Malang	-7.88982	112.52603	6	f
+Ngopi Liar Food and Beverage	Tuban	-7.05794	112.01164	6	c
+Chinesse Food Berkat	Jl. Raya Sragen - Solo No.Km 1 Food Court, Karanganyar	-7.56768	110.87383	6	f
+Asia Food Court	Jli Ahmad Yani Timur Gang 3 No.45A, Tulungagung	-8.06814	111.90437	6	c
+Frozen Food AA	Jl. Kalikepiting Jaya II No.9, Surabaya	-7.26239	112.77025	6	s
+BonAmi steak and indonesian food	Kombes Pol M Duryat, Sidoarjo	-7.36413	112.73270	6	f
+Valene food	Jl. Mawar No.1a, Malang Kabupaten	-7.92153	112.56662	6	f
+Aw foodrink	Jalan Sumedang 9, Malang Kabupaten	-8.13371	112.56837	6	f
+Nirwana Frozen food	Jl. Raya Wonorejo Permai Ruko No.20, Surabaya	-7.31482	112.78986	6	f
+Devvanarasa Food Products	Jalan Gunung Sari 53, Surabaya	-7.30045	112.73032	6	c
+foodcourt_dewaruci	Jalan Imam Bonjol 2, Madiun	-7.62541	111.54311	6	
+Nasi Soto Daging Diva Food Cukir	Jombang	-7.61223	112.24407	6	f
+Street food purwodadi	Jalan R Suprapto 2, Grobogan	-7.09180	110.91399	6	f
+Warung Chinnese Food Pak Wanto	Jalan Jenderal Sudirman 87, Ponorogo	-7.87188	111.46738	6	f
+Ojju Korean Food	Pakuwon Mall, Jalan Lontar Indah 2, Surabaya	-7.28831	112.67561	6	f
+Nisrina Frozen Food	Jl Tilamupih 24 Josenan, Madiun	-7.64893	111.51920	6	f
+Keraton Foodz Sumenep	jl. imam bonjol pamolokan kota sumenep	-7.00041	113.86494	6	f
+W.W.W Foods n drinks	jl rambutan rt 01/07 gang nusa indah 5 no 15 jabon jogosari, Pasuruan	-7.65365	112.70171	6	f
+EkaPutra Frozen FOOD	Jember	-8.34499	113.60966	6	
+Footsal Prana	Jalan Tengger Raya 4, Surabaya	-7.25955	112.65421	6	
+Mahyra Coffee and Food	Jl. Kepodang II No.2, Grobogan	-7.10032	110.90655	6	c
+Febri Frozen Food	Jl. Bukit Pakal III No.28 Blok E, Surabaya	-7.23943	112.61556	6	f
+Foodland Pandaan	pandaan, Pasuruan	-7.66087	112.69819	6	f
+Foodcourt City Of Tomorrow	Royal Plaza, Lantai 3 Blok NK1-09 , Jl. Ahmad Yani.16-18, Wo	-7.30939	112.73461	6	f
+GESIT Footwear	Jalan Kalimantan 46, Magetan	-7.64944	111.32391	6	
+Mr.Twister Food court tuban	jalan Basuki Rachmad, Tuban	-6.89829	112.05699	6	f
+Mr.Twister Food court tuban	jalan Basuki Rachmad, Tuban	-6.89570	112.05061	6	f
+never.eat.alone.food	Jalan Villa Bukit Tidar 1, Malang	-7.98785	112.61185	6	f
+Hikmah Food Catering And Wedding Services	Jalan Gayung Kebonsari Tengah 13, Surabaya	-7.33040	112.72292	6	
+Hikmah Food Catering And Wedding Services	Jalan Gayung Kebonsari Tengah 13, Surabaya	-7.32582	112.71261	6	
+Frozen Food Bongkaran Tuban	gg. Arjuna,jarkali,Gedongombo, Kecamatan Semanding Kab. Tuba	-6.90822	112.06259	6	f
+Mr.Tsabalala Food	Jl. Jenderal Sutoyo Gg. II, Lumajang	-8.13272	113.22617	6	c
+Fabulous Foot Spa	Jalan Kawi Atas 43, Malang Kota	-7.97476	112.61971	6	
+Vicha Street Food	Jl. Pesona Candi 3, Pasuruan	-7.67156	112.90853	6	f
+Tiara Foodcourt	Jalan raya taman tiara regency sisi utara transmart, Sidoarjo	-7.43818	112.71502	6	c
+Tata Snack and Frozen Food	Gg. 1 Kel No.03, Surabaya	-7.32915	112.74978	6	
+never.eat.alone.food	Jalan Villa Bukit Tidar 1, Malang	-7.95408	112.59331	6	f
+Baruna Frozen Food	65142, Malang, Indonesia	-7.93319	112.63313	6	f
+UNAIR Food Centre	Jl. Airlangga I No.19, Surabaya	-7.27206	112.76028	6	f
+Diniati Frozen FOOD	Jalan Mawar 85, Jember	-8.27460	113.54144	6	f
+Mama Indonesian Food	Ciputra World, Jl. Mayjen Sungkono No.89, Surabaya	-7.29261	112.71930	6	f
+X.O.W Foodsociety and Culture Original	Jl.jayanegara, Mojokerto	-7.48280	112.43970	6	f
+Putera Buana Foods	Jl. Raya Cangkir No.360, Gresik	-7.36244	112.63824	6	f
+Vino Foods Pizza	Jl. Pabrik Es Kasri, Pasuruan	-7.63779	112.68034	6	
+Harmoni Bumi Frozen Food	Jalan Blok E3 14, Sidoarjo	-7.45503	112.72784	6	f
+Revan frozen food	jl. Raya randegan rt01(blkng selep padi) Tanggulangin, Sidoarjo	-7.50334	112.70039	6	
+Neomu Korean Food	Jalan Pahlawan.99, Perum Sapen Raya No.Rt.01/X, Sukoharjo	-7.58218	110.90065	6	f
+Omahan Food and Catering	Jl. Bantaran Indah Blk. D No.6, Malang Kota	-7.94726	112.63384	6	
+Terminal Frozen Food Jatiboga	Jl. pahlawan, Terminal Negara, Jembrana	-8.35920	114.62543	6	f
+So Delish Frozen Food	Jalan Ketintang Selatan 87, Surabaya	-7.31610	112.72107	6	f
+Dapur Al Fazzah Frozen Food	Jalan Bintan 22, Gresik	-7.15725	112.61414	6	f
+nagihan.foodpurwodadi_	GBI Purwodadi, Jalan Pangeran Diponegoro 59, Grobogan	-7.11139	110.91103	6	f
+Garay Frozen Food	Mlagi, Jl. Bend. Selorejo, RT.030/RW.003, Kabupaten Malang	-7.88441	112.37543	6	f
+D'Osin Food	Perum Mekar Asri, Jalan Karanganyar, RT.02/RW.01 Ngarjosari	-7.60330	110.97619	6	f
+Gg.Jagung Food	Gg. Jagung No.188, Malang Kabupaten	-7.82923	112.69353	6	f
+Elpico Food Park	Blk. AC No.ac-4, Malang Kabupaten	-7.96357	112.59321	6	f
+Angry Foods Mie D'Mitz Bu Ainil	Food Veranda H-2, Taman Dayu, Jl. Surabaya-Malang, Pandaan, Pasuruan Kabupaten	-7.66900	112.69803	6	f
+Republic Food Court	Jalan KH Abd Wahab Siamin 2-8, Surabaya	-7.29166	112.70610	6	f
+SME FOOD	Jalan Pangeran Diponegoro 69, Tulungagung	-8.07023	111.90128	6	f
+De Nala Food Court	Jalan Gubernur Suryo, Jombatan, Kec. Jombang	-7.55591	112.23048	6	c
+Blengerr Chinese Food Super	Jl. Ahmad Yani No.25, Probolinggo Kota	-7.74543	113.21872	6	f
+Food Court Indra Pura	Jl. Bubutan No.149, Surabaya	-7.24380	112.73667	6	f
+Food Court Tunjungan Plaza Lt 5	Jalan Basuki Rahmat, Sidoarjo	-7.44790	112.72287	6	
+Trubus frozen food	Jl puskesmas desa ngemplak kec baureno, Bojonegoro	-7.12534	112.10442	6	
+Surabaya Food Street	Jl. Nginden Semolo, Surabaya	-7.29913	112.76624	6	f
+Almira Food	Buduran, Sidoarjo	-7.42986	112.70725	6	f
+Lawgris Chinese Food	Jl Dr Soetomo, Kediri	-7.76065	112.17361	6	f
+TAMMA FOOD Tlp/WA : 0813 7777 5351 Daging Kebab Turki	Jln. Randu No. 51 Sidotopo Wetan, Surabaya	-7.22653	112.76313	6	
+Kamsahaeyo Korean Food	Jalan Rajawali 9b, Sidoarjo	-7.48306	112.64767	6	f
+GFC Gandrung Food Centre	Jalan Sudirman 20, Jembrana	-8.35802	114.63226	6	f
+Seldan Food	Jl. Gerbong Xix-e No.7, Surabaya	-7.26417	112.75319	6	s
+Barbar Chinese Food	Jl. Ngagel Rejo No.41, Surabaya	-7.29601	112.74579	6	f
+DN Food & Drink	Jl. Kapten Tendean Lrg. I No.3, Bojonegoro	-7.15532	111.88197	6	f
+Pande frozen foods	Malang Kabupaten	-7.95315	112.69544	6	f
+Pejuang Food Malang	jl. joyo sari - telp : 08976408346\n\n, Malang	-7.94202	112.60036	6	
+Jdf Koi Food and Koi	Jalan Baruk Utara I 21, Surabaya	-7.31344	112.78287	6	f
+Raja Chinese Food	Jalan Raya Taman Pinang 18, Sidoarjo	-7.45785	112.70358	6	f
+Kedai Belut & Ayam Bakar Foodcourt Lahor	Rest Area, Jl. Raya Bendungan Lahor Karangkates, Malang	-8.15041	112.45188	6	f
+De'Green Foodcourt	Jl. Ir. Soekarno Hatta No.88, Tulungagung	-8.06885	111.88106	6	f
+IQiKane Food	Jl laks Martadinata 6b no.13 Rt : 16 Rw : 02, Malang Kota	-7.99001	112.63612	6	f
+Sasimaku Food & Beverages	Jalan Kapten Ramli 45, Bojonegoro	-7.14484	111.87733	6	
+Depot Blenger - Chinese Food Super	Jl. Jaksa Agung Suprapto, Mangkujayan, Ponorogo	-7.86503	111.45778	6	f
+Gudang PT. Trikayarasa Jaya Food	dukuh No.rt01 rw 01, Sidoarjo	-7.47716	112.59760	6	f
+SaMara FoodMart	Perumahan Lestari Indah Cluster Pinoa Blok I Nomor 09 Boteng, Gresik	-7.27054	112.56805	6	f
+Food Court ITC Mega Grosir	Jalan Gembong 20-30, Surabaya	-7.24091	112.74638	6	f
+Dapoer Dinar ( Food & Fish Therapy )	dk. kembang, RT.3/RW.5, Gembong	-6.70651	110.93963	6	c
+Fook Hing	Jalan Manyar Kertoarjo 61, Surabaya	-7.27844	112.76453	6	f
+Sea Food Pak Joyo	Komplek Gelora Delta, Jl. Pahlawan, Sidoarjo	-7.44912	112.70672	6	f
+Kanaka_food_street	68313, Situbondo, Indonesia	-7.74730	114.00507	6	f
+Mex Food Court	MEX, Lantai 3,5, Jl. Pregolan No.1, Surabaya	-7.26662	112.74020	6	f
+Jual Aneka Frozen Food Malang	Jalan Danau Maninjau Barat 1, Malang	-7.97243	112.65691	6	
+Omah Frozen Food	Sidoarjo	-7.45754	112.68044	6	f
+Ibuk Frozen Food	Jl. Sambikerep, Sidoarjo	-7.36723	112.68708	6	f
+Ratu Frozen Food	Jl. Raya Pelemwatu RT 01/ RW 01 ( Pas Perempatan Gudang Asri, Gresik	-7.27019	112.58562	6	
+Orion Food and Bakery Jombang	Jalan Raya Gudo 38, Jombang	-7.69821	112.26321	6	f
+Hararu Japanese Food Jember	Jl. Wijaya Kusuma, Jember	-8.16541	113.70322	6	f
+Tempat Terkenal Food Corner	Jl. Akordion Utara No.Kav.21, Malang Kota	-7.92587	112.61645	6	f
+Nawak Food Station	Jalan Desa Ardimulyo 3, Malang Kabupaten	-7.88293	112.66763	5	f
+Indomarket Frozen Food	Pasar Tiudan Dusun Siwalan Desa Tiudan Kec. Gondang, Tulungagung	-8.05322	111.84081	5	
+Itc foodcourt	Surabaya	-7.22562	112.74466	5	f
+Uno Sports Football Store	Jalan Mastrip 52, Jember	-8.15895	113.71603	5	
+seven chicken food	Jalan Diponegoro 78, Madiun	-7.62338	111.52834	5	f
+FOOM Store WTC Mall Surabaya	Jl. Plaza Boulevard No.27-31, Surabaya	-7.26247	112.74792	5	
+Lounge & Food Container	Jalan D I Panjaitan 1, Lumajang	-8.13513	113.21906	5	
+Gress Food Kuliner	Jalan Raya Kanor 93, Bojonegoro	-7.17379	111.99847	5	f
+Chinese Food Om Indra & Ayam Geprek Gaspol Mak Gendox	jalan SIDOLEMU RT 13 RW 04 HULAAN MENGANTI, GRESIK,,,,,(WARU	-7.29429	112.58531	5	f
+Frozen Food Mojokerto 25	Jalan Raya Brangkal 471, Mojokerto Kabupaten	-7.52442	112.41425	5	f
+Foodcourt Galaxy Mall Extention 4th Floor	Surabaya	-7.28567	112.78181	5	f
+Cito'S Foodcourt	Surabaya	-7.32249	112.76325	5	s
+Soehat Street Food	Jl. Soekarno Hatta, Malang Kota	-7.94185	112.62238	5	f
+Cak Kaji Food	Desa Bangsal No.11 RT.11/02, Mojokerto Kabupaten	-7.49717	112.48586	5	
+Arieta Foods	Gg. 5 No.26, RT.: 05/RW.01, Blora	-6.96205	111.42629	5	f
+Azzahra Street Food Muncar City	Muncar, Banyuwangi, Indonesia	-8.46383	114.31496	5	f
+M4Y4 Frozen Food	Easy Frozen Food, Jalan Sultan Agung 23, Malang	-8.13069	112.57291	5	
+Cv.Maz Foo Amalia	Sidoarjo	-7.40897	112.63158	5	
+Fast Food Restaurant	Surabaya	-7.29809	112.75120	5	f
+Depot Chinese Food Tanjung Anom	Blauran 3 No.4, Surabaya	-7.25692	112.73516	5	f
+D-59 Chinese Food	Jalan Gatot Subroto, Malang Kota	-7.98054	112.63821	5	f
+Za Food	Gg. Tpq 2 No.78, Pasuruan	-7.59330	112.79802	5	f
+Faeyza frozen food	Sidoarjo	-7.37290	112.73055	5	
+Yaba's Food	Perum griya mangli indah DA7, Jember	-8.20041	113.64219	5	f
+Omahkoe Frozen Food Dan Camilan	perumahan Graha bumi pertiwi JL. Raya prajekan, Bondowoso	-7.78062	113.99155	5	
+Gluten Free Food	Jalan Ketintang Madya 93, Surabaya	-7.32064	112.72195	5	f
+Warung Ijho Chinese Food	Jl. Airlangga, utara Kantor BRI, Mojokerto Kabupaten	-7.66362	112.60043	5	f
+Arsheil Frozen Food	Jl. Sigura-Gura Barat No.30, Malang Kota	-7.95564	112.60641	5	f
+Frozen food Binarjaya	RT.19/RW.06, Sidoarjo	-7.41961	112.67623	5	f
+Tangguh Frozen Food	Jalan Merak RT.27/RW.02 Krajan I, Madiun	-7.64271	111.55168	5	f
+N-Jord Food and Ice Blend	Jalan Kedinding Tengah I, Swadaya B Kelurahan No.8A, Surabaya	-7.22734	112.77400	5	f
+Kios Frozen Food Pasar Jumapolo	Pasar, Karanganyar	-7.70340	111.00620	5	
+Nirwana Food Court	jl.K.H Ahmad Dahlan no.82, utara kampus UNP kediri jawa timu	-7.79902	112.00021	5	f
+Safira Food Pacitan	Pacitan	-8.19044	111.04073	5	
+M2M Fast Food	Lamongan City, Jalan Veteran	-7.11766	112.42247	5	f
+JOE FOOD and Drink's	JL.BELA NEGARA\nKelurahan Sukosari, Madiun	-7.61683	111.52357	5	
+Food court Legian, Bali	Bali PT, Jalan Margomulyo Indah 3, Surabaya	-7.26844	112.65668	5	f
+Barokah Frozen Food	Jalan Wonorejo Selatan VI 10, Surabaya	-7.31260	112.79906	5	f
+Dejanu Food	Jalan Blok F 25, Malang Kota	-7.93372	112.61765	5	f
+NOW food & bakery	Perumahan Grand Kencana Mojokerto 25	-7.51318	112.41158	5	c
+BONAMI Bakery, Steak house, Indonesian Food	Jalan Kombes Pol. M. Duryat, Surabaya	-7.27570	112.72745	5	f
+BONAMI Bakery, Steak house, Indonesian Food	Jalan Kombes Pol. M. Duryat, Surabaya	-7.26813	112.73830	5	f
+Gelam Frozen Food New Prambanan 6	Sidoarjo	-7.48684	112.71513	5	s
+Sakana Food Pati	Perum Griya Permata Jl. Mutiara No.138B, Pati	-6.73663	111.02916	5	f
+Elmeira Frozen Food	Sidoarjo	-7.41281	112.54276	5	f
+Food Court	Jalan Dharmahusada Indah Timur 37-39, Surabaya	-7.27513	112.78407	5	f
+Union Foods PT	Jalan Kalianak 55R, Surabaya	-7.22850	112.70499	5	
+Renza Food	Jalan Griya Samudra Asri 1, Sidoarjo	-7.38221	112.63441	5	f
+Grand City Food Court	Mog Church, Jalan Dharma Husada Indah Tengah III 8, Surabaya	-7.24027	112.75629	5	f
+Rumah Frozen Food Bulusari	Dusun blimbing desa Bulusari kecamatan Gempol, Surabaya	-7.26063	112.70821	5	
+Depot Sri Rejeki-Chinesse Food	Kedung Doro, Surabaya	-7.27587	112.73331	5	f
+Raja Rasa Chinese Food	Jalan Panglima Polim, Kediri	-7.81612	112.01615	5	f
+Nazla Frozen Food	Sidoarjo	-7.38921	112.75451	5	f
+Aira Frozen Food	PASAR, Tulungagung	-8.05483	111.86578	5	f
+Edy Frozen Food	Pusat Handphone Grosir Komputer, Jl. Ketintang No.67A, Surabaya	-7.30853	112.72668	5	f
+De'farmers Food	Jl. Padmosusastro 21, Surabaya Pusat, Jawa Timur	-7.27257	112.71365	5	f
+Sentra Batu Akik Foodcourt Urip Sumoharjo	Foodcourt Urip Sumoharjo, Surabaya	-7.27496	112.74159	5	
+D&D Food-Drink	Ds. Glonggong 04/02, Jakenan-Pati	-6.75621	111.12376	5	
+GLORIA Foodcourt	Jl. Rungkut Mejoyo Utara No.61, Surabaya	-7.32029	112.76636	5	f
+Milan Frozen Food	ketintang, Puri indah No.6 blok f, Surabaya	-7.30891	112.72405	5	f
+Planet frozen food malang	Jalan Terusan Danau Kerinci 4, Malang	-7.97496	112.66166	5	
+Oma's Frozen Food Surabaya	Jalan Gubeng Kertajaya VIII B 6, Surabaya	-7.28020	112.75680	5	f
+Kombitiam food truck	Yamahaland, Jl. Panglima Sudirman No.29 - 31, Surabaya	-7.26652	112.74519	5	c
+RM Chinese Food Hj Aniek Rendeng	Jl. Jend. Sudirman No.171f, Kudus	-6.80421	110.85252	5	f
+Food_Legacy	Jalan Kenjeran 463, Surabaya	-7.24789	112.77956	5	f
+Go-Food Surabaya	Jalan Tidar Raya 25, Surabaya	-7.25730	112.72844	5	f
+NIKKU Foods	jl. Haji Nur, Sugih Waras, Candi, Sidoarjo. (depan balai des	-7.47809	112.70519	5	f
+Pasar Turi Food Court	Surabaya	-7.29709	112.69814	5	f
+Alfarizi Frozen Food - Nuryana	Jl. Abiyoso, 72 Panjunan, Pati	-6.75933	111.04243	5	c
+Itc foodcourt	Surabaya	-7.24117	112.74631	5	f
+Tristar Chemical & Food Ingredient	Jalan Raya Rungkut Mapan FA/3, Surabaya	-7.33224	112.77560	5	
+Garbina Food Bakery	Jl. Raya No.22, RT.01/RW.01, Bojonegoro	-7.27972	111.72369	5	f
+Nabila Frozen Foods	8f8db1b56281203, Situbondo	-7.70986	114.01310	5	s
+Foodcourt Solo Grand Mall	Grand mall, Sukoharjo	-7.62230	110.88712	5	f
+Kedai Arsya Rra Food	Link.widengan, RT.05/RW.11, Tuban	-6.91181	112.08668	5	
+Riverside T Food Garden	Jalan Ahmad Yani Utara, Malang Kota	-7.92544	112.64749	5	f
+Gema Frozen Food	Jl. Adityawarman No.5B, Jombang	-7.54563	112.23962	5	s
+FoodCourt IIK Bhakti Wiyata Kediri	Bandar lor, Kediri Kota	-7.81802	112.00651	5	f
+Nila frozen food wuluhan jember	jalan Patimura rt 1 rw 5 karang sono tanjung rejo wuluhan, Jember	-8.34208	113.56754	5	
+Miraco frozen food/miraco sidoarjo	Perumahan Griya Alamanda 12, Sidoarjo	-7.41766	112.75302	5	f
+Samaha Fresh Food Tuban	Jalan Panglima Sudirman, Tuban	-6.89053	112.05853	5	f
+Depot 88 chinese food	Esberg W1-7, Malang	-7.96036	112.59917	5	
+Foot Care ID	Sumber-Rembang km 02	-6.78062	111.25674	5	
+D' Frost Frozen Food	Jalan Raya Semampir 49e, Surabaya	-7.30667	112.77856	5	f
+Tambak Asri Frozen Food	Jalan Tambak Asri 317, Surabaya	-7.24193	112.71604	5	f
+Star_Food	Lamongan	-7.10826	112.39818	5	f
+Foodcourt Grandcity Mall	Jalan Gubeng Pojok, Surabaya	-7.32443	112.73450	5	f
+Gudeg Kendil Food Street	Jl. Benteng Pancasila No.Blok No.11, Mojokerto	-7.47139	112.44373	5	f
+Pujasera Bahran Food Court	Jl. Masjid Luhur, Jombang	-7.57552	112.16264	5	f
+Bu Syifa Frozen Food and Cake	Jl. Kyai Mojo No.4, Tulungagung	-8.06698	111.89839	5	f
+DD Frozen Food Jember	Jl. Nusantara, Jember	-8.18532	113.68288	5	f
+Orange Foodcourt Purwantoro	Jalan Raya Pemuda (Depan Pasar Purwantoro), Wonogiri	-7.81667	110.91701	5	f
+Food court pacar keling	Pacar keling, Surabaya	-7.25870	112.75485	5	f
+Mamam Frozen Food	Pondok Wiguna Regency, Jl. Taman Gn. Anyar Timur IV No.10, Surabaya	-7.34206	112.79710	5	f
+Sweet And Tasty Street Food	Jember	-8.16488	113.69563	5	c
+DjabonCulinary Foodcourt	Jalan Rambutan 4, Pasuruan Kabupaten	-7.65351	112.70087	5	
+Hokky Chinese Food	Jl. Raya Manukan Kulon No.Dalam, Surabaya	-7.26277	112.66788	5	f
+BranBran Drink & Food	Jalan Tanjung 253, Blitar	-8.09787	112.14333	5	
+Aneka Food Tatarasa Industri	Jalan Raya Soekarno - Hatta 38, Probolinggo	-7.75362	113.18549	5	f
+Toko Berkah dan Hanin Frozen Food	Malang Kabupaten	-8.18373	112.43063	5	f
+Al Falah Food Street	Jl. Masjid Al Falah, Tuban	-6.89745	112.03854	5	f
+La Frozen Food Corner	Jalan Soewoko 7, Lamongan	-7.12393	112.41827	5	f
+Grand City Food Court	Mog Church, Jalan Dharma Husada Indah Tengah III 8, Surabaya	-7.23778	112.76557	5	f
+Food Court Suroboyo Bu Tri	Jl. Dinoyo No.92, Surabaya	-7.28489	112.74561	5	f
+Baper Food Kediri	Kediri	-7.84937	112.03004	5	f
+tian_frozen_food	Jln.raya kendalrejo, Trenggalek	-8.11734	111.78493	5	
+Food Court Tunjungan Plasa	Basuki Rachmad, Jalan Nginden VI H 17, Surabaya	-7.32890	112.72538	5	f
+Maddox Footwear Surabaya	Juanda Regency B/1, Sidoarjo	-7.43757	112.72807	5	
+Aninghe Dongmin Korean Food Catering Halal	Jl. Nusa Indah No.6, Jember	-8.16117	113.70744	5	f
+CR Food Court	Jalan Wahid Hasyim, Jombang	-7.54196	112.22979	5	f
+Teh Kita Original Food & Drink	Pasuruan	-7.76098	112.73508	5	c
+Frozen Food Surabaya	petemon sidomulyo, Surabaya	-7.25880	112.71862	5	
+Top Frozen Food Malang	Jalan Cengger Ayam Dalam 1, Malang	-7.95976	112.62366	5	
+Soyya Food	Jl. Bendungan Sutami No.36, Malang Kota	-7.96275	112.61354	5	f
+BumBoni Ricebowl, Taichan, Homemade Frozen Food & Kremesan Ayam	Griya Shanta H No.234, Malang	-7.93688	112.62252	5	f
+Supplier frozen food di surabaya	Jalan Kedinding Lor Gang Lamtana 39, Surabaya	-7.22016	112.77209	5	f
+Ridho Frozen Food	Dsn Pelem RT:006 / RW:001, Jombang	-7.57980	112.19084	5	f
+Fay Frozen Food Malang	jalan zentana no 13, Karangploso, malang	-7.88708	112.61108	5	
+bintu yusuf_halalan mubarokan food & catering	pasar kebonagung kraksaan, Probolinggo Kabupaten	-7.84572	113.42793	5	f
+bintu yusuf_halalan mubarokan food & catering	pasar kebonagung kraksaan, Probolinggo Kabupaten	-7.75818	113.43449	5	f
+Gita Frozen Food	Jl. Letnan Tori Subiantoro Celep No.Ds, Karanganyar	-7.56842	110.89724	5	c
+Sandiva Gallery Food and Beverages	Jalan Kertanegara Barat 4, Malang	-7.88737	112.66296	5	c
+Street Food by Upik	jl. pahlawan, Jember	-8.32401	113.54973	5	f
+Coy food Cilok,pentol,tahu	Jombang	-7.55954	112.23425	5	f
+bintu yusuf_halalan mubarokan food & catering	pasar kebonagung kraksaan, Probolinggo Kabupaten	-7.76345	113.42708	5	f
+Rogojampi Food Court	Jalan Raya Rogojampi 37, Banyuwangi	-8.30250	114.29752	5	f
+Arta Frozen Food	Ngadilegi Kidul RT 01 / RW 09, Pasuruan	-7.66618	112.67143	5	f
+Halwa foods	kesamben, Blitar	-8.14530	112.35510	5	
+Jombang Street Food	Jalan Hayam Wuruk 6, Jombang	-7.53692	112.24567	5	f
+Juanda Foodcourt	Sidoarjo	-7.35269	112.72504	5	f
+GUBUK Sinobi Japanese Food & Steak	Sragen	-7.49517	111.11604	5	f
+Elzo Food	Jalan Penompo 71, Mojokerto	-7.43069	112.45177	5	f
+New Idola food	Ds Sidomulyo. Kec Wonoasri, Mejayan	-7.58045	111.62450	5	f
+KENZU Food And Beverage	Jl. Pramuka No.29, Malang Kabupaten	-7.84054	112.69919	5	c
+Frozen Food Corner - SUN Group	Jalan Medokan Asri Tengah 23, Surabaya	-7.32593	112.78989	5	c
+Barokah Food Pandowo Lawang	Jl. Pandowo No.166, RT./RW/RW.01/03, Malang Kabupaten	-7.83103	112.70048	5	f
+MIE TOKYO chinese food	Jalan Raya Bratang, Surabaya	-7.32208	112.78455	5	f
+Frozen food ngunut	Ds. Gilang Kec. ngunut Kab. Tulungagung	-8.10401	112.00863	5	f
+P21 footwear	Perumahan Mutiara Citra Apsari P/21, Sidoarjo	-7.49693	112.70499	5	
+Fay Frozen Food Malang	Jalan Sentana 4, Malang	-7.90155	112.59698	5	
+Siti Food&snack	jl dubei lestari \ndesa pangkat rejo kec lamongan kab lamong	-6.98095	112.29336	5	f
+Food Court Mak Lin	Jalan Sarwajala 2, Surabaya	-7.22264	112.73988	5	f
+Pare Street Food	Ruko De Villa Selatan SPBU Pelem Pare, Kediri	-7.75952	112.17481	5	f
+Surya Food and Catering	Jl. Raya Sidomulyo, RT.01/RW.02, Kediri Kabupaten	-7.84402	111.99139	5	f
+Warung Yakumi "Japanese Food"	Surakarta	-7.59997	110.87784	5	f
+Shumai _ Asian Food To Go	Jl Bulujaya II/302, Surabaya	-7.28138	112.67603	5	f
+Kaperago Korean Food	Jl. Irian, jajar, kanigoro, blitar	-8.13237	112.21143	5	f
+Kunuku Baby Food Malang	Jl. Jaksa Agung Soeprapto I/57A, Malang	-7.96488	112.63017	5	f
+Suketteki Coffee & Food Barat Makam Sunan Drajat	Drajat Paciran Lamongam, Lamongan	-6.88482	112.38846	5	
+Food Court Deltasari	Sebelah Kantor Pemasaran, Sidoarjo	-7.36342	112.74249	5	f
+Alma Frozen Food	Perum Griya Sepanjang Blok A49, Sidoarjo	-7.36270	112.69843	5	
+ML Food Court	Jl. Gedongombo No.10 Blk W, Tuban	-6.90611	112.07579	5	f
+Hamy food Batu	Jalan Hasanuddin 279, Batu	-7.90770	112.54624	5	
+TPN Food and Coffee	Pati	-6.76243	111.03964	5	f
+Afai Chinese Food	Jl. Putro Agung Kulon No.3, Surabaya	-7.25059	112.76775	5	f
+BRODO Footwear	Jalan Jemursari II 2, Surabaya	-7.32000	112.74310	5	
+Nena frozen food	Jalan Raya Kolak 1, Kediri	-7.86097	112.00178	5	f
+Frozen Food Kampung Melayu	Jl. Malik Ibrahim Gg. III No.4, Gresik	-7.15843	112.65716	5	f
+centra chinese food	Jl. Raya Mulyosari No.274, Surabaya	-7.26659	112.79595	5	f
+Moumy Food Burger	Pati	-6.94055	110.91495	5	c
+Foodcourt Plaza Sri Ratu	Jalan Hayam Wuruk, Kediri Kota	-7.81710	112.01891	5	f
+Anglo Wei Chinese Food	Jalan Bukit Darmo Raya 36, Surabaya	-7.29389	112.69724	5	f
+Mentari Frozen Food Kediri	"depan Kos Nusantara, Jl. Pangrango Jalan PJKA No.12", Kediri Kabupaten	-7.76830	112.19057	5	f
+Juara Frozen Food's	Bantaran II B No.94, Malang Kota	-7.94980	112.63882	5	f
+Sego Boranan Street Food	Jl. Basuki Rahmat No.151, Lamongan	-7.11995	112.40746	5	f
+Foodmart	Jalan Hayam Wuruk, Adityawarman, Surabaya - East Java Suraba	-7.29426	112.73031	5	f
+Food Court Rasa -Rasa	Jl. Sudimoro - Perak, RT.01/RW.05, Jombang	-7.55540	112.16619	5	f
+Foodteco PT	Jalan Raya Margorejo Indah Bl D-205/A-3, Surabaya	-7.31836	112.74330	5	
+UD Giezelyn Food Sukses Makmur	Jember	-8.19761	113.40022	5	f
+Mitra Food Center	Jalan KH Agus Salim 10, Malang	-7.98374	112.63149	5	f
+Nathania Frozen Food	Mojokerto	-7.47428	112.44106	5	f
+INHaza Frozen Food	Unnamed Road, Probolinggo	-7.72604	113.49300	5	f
+Food Court Bandara International Soekarno Hatta	Kediri	-7.80600	112.00262	5	f
+Bakwan Mulia Chinese Food	Puncak Yamin 10, Malang	-7.96349	112.60242	5	f
+Foodcourt Kediri Mall	Jalan Hayam Wuruk, Kediri Kota	-7.81621	112.03254	5	
+Oshin food	RT.2/RW.1, Sidoarjo	-7.49418	112.72552	5	f
+Mitro Chinese Food	Jl. Stadion Barat No.12, Malang Kabupaten	-8.17019	112.69013	5	f

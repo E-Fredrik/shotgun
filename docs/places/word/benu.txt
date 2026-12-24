@@ -1,0 +1,17 @@
+Restaurant Bintang Benua Rasa	Situbondo	-7.72494	113.61851	9	f
+Benua Koi	Benua koi, Blitar	-8.00599	112.18222	9	
+Makmur Lintas benua	Jl. Raya Bukit Pakal, Surabaya	-7.23819	112.61556	9	
+Summa Benur PT	Jalan Raya Kalianget, Situbondo	-7.73786	113.66586	8	
+Benua Biru Nusa PT	Jalan Perak Timur 512 Bl E/9, Surabaya	-7.21812	112.73312	8	
+Benua Cell	World Trade Center Lantai 5 No. 567, Jl. Pemuda No. 27-31, Surabaya	-7.26340	112.74801	8	
+Mustafa Lintas Benua PT	Jalan Pepelangi Indah 16, Sidoarjo	-7.36704	112.72514	7	
+Parkir 5 Benua Madiun BY: ST	madiun, Kecamatan Kartoharjo	-7.62506	111.52132	7	p
+Warkop Benu	Dsn Grogol 002/001, Tulungagung	-8.02519	111.88362	7	f
+Expert Tour and Travel "PT. Wisata Jelajah Benua"	Jalan Ngagel Jaya Indah 11, Surabaya	-7.28913	112.76215	7	
+Benua Motor	Jl. Kedung Doro No.80A, Surabaya	-7.26403	112.73109	6	
+Cak Benu Resto & Cafe	Jalan Batoro Katong Gg. V 2, Ponorogo	-7.85626	111.49141	5	f
+Benur jumbo	panyuran, Tuban	-6.89667	112.08714	5	
+Gaja mada benur vaname	Dekat, Jl. Raya Pasir Putih, Kembangsambi, Pasir Putih, Kec.	-7.72842	113.79459	5	
+Gaja mada benur vaname	Dekat, Jl. Raya Pasir Putih, Kembangsambi, Pasir Putih, Kec.	-7.69319	113.82880	5	
+Benua Elektronik	Surabaya	-7.25858	112.74021	5	
+Summa Benur PT	Jalan Raya Kalianget, Situbondo	-7.73228	113.70087	5	

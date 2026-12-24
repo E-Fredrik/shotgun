@@ -1,0 +1,65 @@
+SMP AT-Tibyan	arcopodo kepulungan gempol, Pasuruan	-7.62042	112.68520	9	
+ARC STORE	Jl. Raya Surabaya - Malang No.42, Pasuruan	-7.62253	112.68645	9	
+Pondok Pesantren At-Tibyan	Pasuruan	-7.62018	112.68504	9	
+Fahmi Elektronik Pandaan	Jalan Pandaan 5, Pasuruan	-7.63507	112.68409	9	f
+Champ Catering Service	Jalan Raya Surabaya-Malang 5, Pasuruan	-7.62432	112.68745	9	
+PT Sinar Sosro KPB Pandaan	Jl. Raya Bareng Proyek No.7, Pasuruan	-7.62637	112.68262	9	
+Taman Sabar Nursery	Jl. Pabrik Es Kasri No.33 Dusun Mejasem RT 01 RW 05 Desa Taw, Pasuruan	-7.63829	112.68684	9	
+Alfamart Kepulungan	Jl. Raya Surabaya - Malang R No.Rt.001, Pasuruan	-7.62462	112.68728	9	s
+Halte PT Gudang Garam Gempol	Jl. Raya Surabaya - Malang No.25, Pasuruan	-7.63003	112.68791	8	
+Bengkel Barokah	Jl. Raya Sumberingin No.22, Pasuruan	-7.62841	112.68365	8	
+Hanggar Photo Studio	Dusun Pandelegan, Sumberejo, RT.01/RW.7, Pasuruan	-7.63625	112.69277	8	
+Dsn Arcopodo RT05/ RW 03 Kepulungan-Gempol Pasuruan 67155	Pasuruan	-7.62004	112.68739	8	
+Distributor Resmi Nasa Besongol Pandaan	Pasuruan	-7.63536	112.68302	8	
+Grand Sumbersuko Regency	Ngipik Sumbersuko - Gempol, Pasuruan Kabupaten	-7.62836	112.68375	7	
+Puncak Pawitra	Pasuruan	-7.63207	112.68591	7	
+Pandaan City	Pasuruan	-7.63198	112.68594	7	
+Pt. Coca Cola Amatil East Java	Jln Raya Surabaya-Malang Km 43 Kepulungan, Pasuruan	-7.62675	112.68832	7	f
+Ervina Baju Grosir	Jl. Raya Bareng Kampung, RT.4/RW.2, Pasuruan	-7.63176	112.68596	7	
+Permak Jeans RAPI SERASI	Villa Bukit Govardan, Dusun Waru Blok B13, RT.03/RW.11, Mojo	-7.62399	112.69697	7	
+Hkw Hydrofarm	Tugusari, RT.03/RW.14, Pasuruan	-7.62021	112.69431	7	
+Azandhi Academy	Jalan Raya Surabaya-Malang 5, Pasuruan	-7.62449	112.68758	7	
+my office	Jl. Gunung Gangsir 1A, Pandaan	-7.63611	112.68919	7	
+AA MART - STATIONERY, ACESSORIES & TOYS	Jl. Pabrik Es Kasri No 23, Pasuruan	-7.63819	112.68707	7	
+P.T. Paberik Tekstil Kasrie	Jl. A. Yani	-7.63536	112.68877	7	
+CV Sekar Surya Pandaan	Jl. Raya Sumberingin No.22, Pasuruan	-7.62833	112.68366	7	
+Yayasan Yatim Piatu Abu Bakar	Pasuruan	-7.63221	112.68573	7	
+Kalibaru,banyuwangi	Pasuruan Kabupaten	-7.63207	112.68588	7	
+Kabunan City	Pasuruan	-7.62250	112.69826	7	
+SPMAA Pasuruan	dusun tamanan, RT.2/RW.15, Pasuruan	-7.62486	112.68800	7	
+Ervina Baju Rajut Korea	Dusun Bareng Kampung Rt : 04 Rw : 02 Ds. Sumber Rejo Kec. Pa	-7.63210	112.68587	7	
+Toko AA - Asa Alami	Jalan Raya Kasri 30, Pasuruan	-7.63828	112.68684	7	
+PT Bumi Pandaan Plastik	Jl. Raya Sumberejo, Pasuruan	-7.63517	112.69830	6	
+Pasar Kepulungan	Jl. Raya Surabaya - Malang No.70, Pasuruan	-7.62191	112.68703	6	f
+PT Satelit Sriti	Jl. Raya Surabaya Pandaan KM 43, Pasuruan	-7.62374	112.68499	6	
+Varia Usaha Beton PT	Ds Sumber Suko, Gempol, Pasuruan	-7.62742	112.68622	6	
+Vino Foods Pizza	Jl. Pabrik Es Kasri, Pasuruan	-7.63779	112.68034	6	
+PT. Berlina Tbk	Jalan Raya Pandaan - Bangil No.KM.43, Pasuruan	-7.63382	112.68851	6	
+SD Maarif Sumberejo	Mojo Rt. 002. Rw. 008 Sumberejo Kec. Pandaan Kab, Pasuruan	-7.63498	112.69231	6	
+KH FOAM	PUTAT NGERONG GEMPOL, Pasuruan	-7.62261	112.68160	5	
+balai desa sumberejo pandaan	Pandaan, Pasuruan	-7.63051	112.68922	5	
+Kos Tiga Bersaudara	Jl. Raya Pandaan - Bangil, Pasuruan	-7.63367	112.68980	5	
+Kasri Pandaan Pabrik	Pasuruan	-7.63553	112.68895	5	
+Gudang Garam PT	Jalan Kom L Yos Sudarso Km 78, Pasuruan	-7.62282	112.68677	5	
+Kelurahan Purworejo	Pasuruan Kabupaten	-7.63207	112.68591	5	
+Tretes Night Run	Jalan Raya Jetak 5, Pasuruan Kabupaten	-7.62404	112.68797	5	
+PT. Yamindo	Sumberejo, Pasuruan	-7.63880	112.68995	4	
+Rumah Cacing	Kabunan RT.04 RW.13 Kepulungan, Pasuruan	-7.63166	112.68900	4	
+Jl. Raya Surabaya-Malang km 45	Gempol, Pasuruan	-7.62030	112.68871	4	
+Bengkel Effendi	Pasuruan	-7.63823	112.68211	4	
+Grosir Murah Pandaan	Pasuruan	-7.63838	112.68580	4	
+SDN Sumberejo I Pandaan	Dusun Wunut, Desa Sumberejo, Pandaan, Pasuruan	-7.63468	112.68984	4	
+Perumahan Graha Tugu mas Residence	Perumahan Graha Tugumas Residence, Blk. Melati No.E15, RT.05, Pasuruan	-7.62019	112.69083	4	
+Sate Ayam dan Kambing Gondang Kepulungan	Jl. Raya Surabaya - Malang, Pasuruan	-7.62540	112.68730	4	f
+Dino Dwi Mahendra	Jl. Raya Surabaya - Malang, Pasuruan	-7.62824	112.68821	4	
+Waroeng Bamboo	Jl. Raya Tamanan No.5, Pasuruan	-7.62441	112.68742	4	f
+Jawa Timur	supratman, Pasuruan	-7.63414	112.68901	4	
+Naja sandal	Jl. Dusun Bareng No.RT.4, Pasuruan	-7.63213	112.68493	4	
+Panjunan	Pasuruan	-7.62043	112.69487	3	
+PT. Indo Aneka Atsiri	Jl. Raya Surabaya - Malang No.Km 43, Pasuruan	-7.63221	112.68881	3	
+Mantri Hewan Sugeng Harianto	besongol no, RW.4, Pasuruan Kabupaten	-7.63766	112.68404	3	
+Mira Salon	Baran, Gunung Gangsir, Pasuruan	-7.62137	112.68656	3	
+Warung May Dea	Pasar, Pasuruan	-7.62232	112.68686	3	f
+Keluarga Bahagia	JA suprapto 403, Pasuruan	-7.63696	112.68298	3	c
+Tirta Flora Makmur. PT	Jalan Raya Agung 88, Pasuruan	-7.63024	112.69437	3	
+GBT Kristus Ajaib	Pasuruan	-7.63557	112.69164	3	m

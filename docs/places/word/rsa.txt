@@ -1,0 +1,28 @@
+RSAB Soerya	Jalan Kalijaten I 15, Sidoarjo	-7.33851	112.70370	9	h
+Hyperbaric Oxygen Therapy, at RSAL Dr. Ramelan	Jalan Gadung 1, Surabaya	-7.30841	112.73891	9	h
+RSAU Soemitro LANUD Muljono	Jalan Serayu 17, Surabaya	-7.29165	112.74107	9	
+RSAD Brawijaya	Jalan Kesatrian 17, Surabaya	-7.29697	112.72295	9	h
+RSAU dr. Efram Harsana Lanud Iswahjudi	Jalan Marsma TNI Anumerta R. Iswahjudi Maospati Magetan	-7.59116	111.43756	9	h
+RSAB Yasem Sidoarjo	Jalan Samanhudi 85, Sidoarjo	-7.45947	112.72038	9	h
+RSAU dr.Munir Lanud ABD Saleh	Jl. dr. M. Munir No. 18 Lanud Abdulrachman Saleh, Malang	-7.92849	112.70345	9	
+RSAU Dr. Efram Harsana Lanud Iswahjudi	Komplek Lanud Iswahjudi, Jl. Raya Solo, Bakung, Maospati, Ke	-7.61484	111.46288	9	h
+RSAU dr. Efram Harsana	Jl. Marsma TNI Anumerta R. Iswahjudi Komplek Lanud Iswahjudi, Magetan	-7.60367	111.44289	8	h
+GEA GETRA RSA Jatim area	Gang Tanjung 10, Sidoarjo	-7.37488	112.63776	8	
+Kebab Turki Baba Rafi - RSAL Surabaya	Jl. Gadung No.1, Surabaya	-7.30817	112.73676	8	f
+Masjid Ash - Shihah RSAL	Jl. Gadung, Surabaya	-7.31081	112.73843	8	m
+Gedung Baru RSAD Brawijaya	Jalan Ksatrian 7, Surabaya	-7.29781	112.72300	7	h
+Unit Rawat Jalan Rsal	gadung, Wonokromo	-7.30803	112.73750	7	
+Apotek Unit Rawat Jalan RSAL Dr. Ramelan	Jl. Gadung No. 1, Surabaya	-7.30856	112.73793	7	h
+Kantin Primkopal RSAL Surabaya	Jalan Gadung 1, Surabaya	-7.30791	112.73704	7	f
+IGD RSAL Surabaya	Jalan Gadung 1, Surabaya	-7.30805	112.73646	7	h
+Rumah Sehat Andy Terapi - RSAT Syaraf dan Tulang	Jalan Jatisrono 28, Wonogiri	-7.84665	111.10645	6	
+Rumah Sehat Andy Terapi - RSAT Syaraf dan Tulang	Jalan Jatisrono 28, Wonogiri	-7.84875	111.10972	6	
+RSA Bojonegoro	Jalan Hasyim Asyari 17, Bojonegoro	-7.15120	111.87827	6	h
+RSAL Dr. Oepomo	Jalan Laksamana Madya M Nasir, Surabaya	-7.21225	112.72501	6	h
+RSAU Abdulrahman Saleh	Jalan Dr. Muhamad Munir 18, Malang Kabupaten	-7.93949	112.69104	6	h
+RSAB Kasih bunda	Jalan Jaya Wijaya Pare, Kediri Kabupaten	-7.75306	112.18577	5	h
+Kampus UHT RSAL	Jalan Gadung, Surabaya	-7.30843	112.74051	5	
+RSAL Surabaya	Jalan Gadung 1, Jombang	-7.60231	112.26360	5	h
+Kafetaria RSAL	Surabaya	-7.30598	112.73650	5	f
+RSAB Kasih Bunda Pare	Kediri	-7.81053	112.04795	5	h
+Koolkost near RSAL Surabaya	Jalan Margorejo Tangsi IV 12, Surabaya	-7.31472	112.74028	5	

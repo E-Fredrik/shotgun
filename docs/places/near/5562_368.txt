@@ -1,0 +1,6 @@
+RM HENY	Jl. Raya Solo-Ngawi Banjarejo, RT.3/RW.3	-7.37979	111.24576	9	f
+SD Negeri 04 Gendingan	Jalan Gendingan Kidul, Rt. 010/05, Karang Banyu	-7.37790	111.24818	8	
+Kali Nglele	Ngawi	-7.36889	111.25000	7	
+Angkringane Mas Ham	Ngawi	-7.37946	111.24537	4	f
+Sandang Pangan Toko	JL. Raya Walikukun, Widodaren Walikukun, 63256, Ngawi	-7.37601	111.24059	4	
+TK PGRI Widodaren	Jalan Walikukun Kulon, Rt. 001/02, Ngawi	-7.37682	111.24229	4	

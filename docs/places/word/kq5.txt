@@ -1,0 +1,6 @@
+Kedai KQ5	Dekat, Jl. Raya Mojowarno No.149, Jombang	-7.61537	112.25188	9	c
+Ayam KQ5	Jl.Raya Surodinawan, Mojokerto	-7.47004	112.43440	7	f
+Kedai Ayam KQ5	Jalan Hayam Wuruk 12A, Jember	-8.17453	113.68642	7	f
+Kedai Ayam KQ5	Jalan Hayam Wuruk 12A, Jember	-8.17212	113.69341	7	f
+KQ5 Steak n’ BowL	Jalan Majapahit 233, Mojokerto	-7.45480	112.45147	7	f
+KQ5 Rice and Bowl	Jl. Biliton, Madiun	-7.62192	111.52566	6	f

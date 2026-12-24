@@ -1,0 +1,33 @@
+Satlantas Polresta Banyuwangi	Sumberrejo, Banyuwangi Sub-District, Banyuwangi Regency, Eas	-8.23970	114.34547	9	
+Satlantas Polres Nganjuk	Jl. Barito, Mangunan, Begadung, Kec. Nganjuk, Kabupaten Ngan	-7.57982	111.90433	9	
+Satlantas Polres Blora	Jl. Pemuda No.22, Blora	-6.97025	111.41673	9	
+Gudang Arsip BPKB Satlantas Polres Probolinggo Kota	Jl. Dr. Moch Saleh No.35, Probolinggo	-7.74619	113.21397	9	
+SATLANTAS Rembang	Rembang	-6.70481	111.34063	9	
+Satlantas Pamekasan	Pamekasan	-7.13935	113.49655	9	
+Satlantas Jombang	Candimulyo, Jombang	-7.53109	112.24686	9	
+SATLANTAS Kota Probolinggo	Jalan Suroyo, Probolinggo	-7.74723	113.21503	8	
+Satlantas Polres Lamongan	JL. KBP. Duryat No.60, Lamongan	-7.12160	112.42040	8	
+Satlantas Polres Sampang	Sampang	-7.20251	113.25147	8	
+Satlantas Polresta Sidoarjo	Jl. Kartini No.88, Sidoarjo	-7.45074	112.72151	8	
+Satlantas Polres Ponorogo	Jalan Bayangkara Ponorogo	-7.86866	111.46720	8	
+Es Degan Satlantas	Jl. Brigjen Kretarto No.101, Jombang	-7.53144	112.24718	7	f
+Kantor Satlantas Polres Wonogiri	Jl. Jend. Sudirman No.214, Giritirto, Kec. Wonogiri, Kabupat	-7.82415	110.92170	7	
+SatLantas Polres Lumajang	Jl. Gatot Subroto, Lumajang	-8.11866	113.21879	7	
+Satlantas Polres Bondowoso	Jl. Ahmad Yani No.37, Bondowoso	-7.91726	113.81980	7	
+Satlantas Surabaya	Jalan Ikan Kerapu 4, Surabaya	-7.22892	112.72892	7	
+Satlantas Polres Pati	Jalan Panglima Sudirman 73, Pati	-6.75123	111.03243	7	
+Satlantas Jember	Jalan Letjen Panjaitan 46, Jember	-8.17913	113.70723	7	
+Satlantas POLRES Pasuruan	Jalan Dr. Soetomo, Pasuruan	-7.60357	112.79283	7	
+Satlinlamil Surabaya	Surabaya	-7.21598	112.73337	7	
+Satlinlamil Surabaya	Surabaya	-7.21896	112.74284	7	
+Satlantas Polres Grobogan	Jalan Gajah Mada 9, Grobogan	-7.08575	110.89600	7	
+Satlantas Polres Malang Kota	Jalan Dr Wahidin 55, Malang Kota	-7.96750	112.63593	6	
+Satlantas Polres Malang Kota	Jalan Dr Wahidin 55, Malang Kota	-7.93338	112.63524	6	
+Satlantas Surabaya	Jl. Manyar Kertoarjo No.1, Surabaya	-7.27933	112.76342	6	
+Satlantas Sim Gresik	Jl. Randuagung, Gresik	-7.16210	112.62348	6	
+Kantor Pelayanan SIM SATLANTAS	Jalan Cipto, Malang Kota	-7.96799	112.63593	6	
+Unit Laka Satlantas Polres Wonogiri	Jl. Jend. Sudirman No.157, RW.RT.03, Wonogiri	-7.82425	110.92178	5	
+Balai Pengobatan Satlinlamil	Jalan Perak Barat, Surabaya	-7.21471	112.73309	5	h
+Satlantas Semarang	Kawasan Kota Lama, Surakarta	-7.56230	110.85477	5	
+Satlantas Polres Malang	Singosari, Surabaya	-7.32682	112.71666	5	
+Satlantas Polres Pati	Jalan P. Sudirman, Pati	-6.75295	111.05045	5	

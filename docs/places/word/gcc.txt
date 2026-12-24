@@ -1,0 +1,5 @@
+Toko GCC	Jl. Diponegoro No.82, Bojonegoro	-7.15521	111.61365	8	
+LBB GCC	Jl. Pemuda No.57, Rembang	-6.71763	111.34517	8	
+GCCC Kebon Rejo	Kediri	-7.77142	112.19570	8	
+Gcc Rungkut	Jl. Zamhuri 21, Surabaya	-7.33130	112.77011	7	c
+GCC Network	Jl. Panglima Sudirman No.101 - 103, Surabaya	-7.26976	112.74345	5	

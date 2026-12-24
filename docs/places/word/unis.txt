@@ -1,0 +1,41 @@
+Universitas Islam Balitar - UNISBA BLITAR	JL. Imam Bonjol No. 16 Sananwetan Kecamatan Sananwetan, JL. , Kota Blitar	-8.09851	112.18280	9	
+Rumah Sakit Islam Unisma	Rumah Sakit Islam UnismaMT. Haryono Malang	-7.94016	112.60902	9	h
+Pascasarjana Unisma	Jalan Mt Haryono 182, Malang	-7.94266	112.60957	9	
+Pesantren Kampus 'Ainul Yaqin' Unisma	Jl. Tata Surya No.3, Malang	-7.93595	112.60624	9	
+Universitas Islam Malang (UNISMA)	Jalan Mt Haryono 182, Malang	-7.94266	112.60957	9	
+Unisla Paciran	Jalan Raya Kandangsemangkon 356, Lamongan	-6.86999	112.31794	9	
+Teknik Elektro Uniska	Jalan Sersan Suharmaji 38, Kediri	-7.85064	112.00288	9	
+Teknik Elektro Uniska	Jalan Sersan Suharmaji 38, Kediri	-7.84500	112.00620	9	
+Unisba Balitar	Blitar	-8.09879	112.18382	8	
+Lab. Pusat Halal Center Unisma	Jalan M T Haryono 193, Malang	-7.93568	112.60697	8	
+Pascasarjana UNISKA	Jl. Sersan Suharmaji, Kediri Kota	-7.84565	112.00665	8	
+Pendidikan Matematika Unisla	Jalan Veteran 53a, Lamongan	-7.12252	112.42213	8	
+Kantin Mbak Unis	Jl. Wates-Plosoklaten No.216, Kediri Kabupaten	-7.88278	112.14560	8	f
+Fakultas Pertanian Unisma	Jalan M T Haryono 193, Malang	-7.93654	112.60737	8	
+Masjid Ainulyaqin Unisma	Jalan Tata Surya, Kota Malang	-7.93594	112.60632	8	m
+Hotel O near UNISLA formerly Homestay Bougenville	Tambakrigadung, Lamongan, Jawa Timur, Indonesia, Lamongan	-7.12816	112.41933	8	
+Ponpes Mahasiswa Unisla	Jl. Veteran, Lamongan	-7.11993	112.42546	7	
+Unisda Lamongan	Jalan Airlangga, Lamongan	-7.09554	112.33116	7	
+Asrama Ponpesma Unisla Putri	Lamongan	-7.12329	112.42458	7	
+Rusunawa FK Unisma	Jl. Tata Surya No.3 E, Malang Kota	-7.93613	112.60762	7	
+Perpustakaan Pusat Unisma	Jalan Mayjen Haryono No.193, Malang Kota	-7.93600	112.60675	7	
+Bemfmipa Unisda	Gedung Rektorat Lantai 3 No. 318 Kampus UNISDA Jl. Airlangga, Lamongan	-7.09716	112.34435	7	
+Bagian Pemasaran Uniska Kediri	Jalan S Suharmaji 38, Kediri	-7.84545	112.00639	6	
+Pondok Pesantren "arrazi" FK Unisma	Jalan Mt Haryono 182, Malang	-7.94266	112.60957	6	
+Uniska Kediri Language Center (Uklc)	Jl. Sersan Suharmaji No.31, Kediri Kota	-7.84570	112.00700	6	
+Gedung Ekonomi UNISKA Ruang E17	Manisrenggo, Kediri	-7.85265	112.00520	6	
+Lab Skill FK Unisma	MT Haryono, Malang	-7.93694	112.61340	6	
+Prodi PAI - Unisla	Jalan Veteran 53a, Lamongan	-7.12225	112.42234	6	
+Farmasi FK Unisma	Jalan M T Haryono 193, Malang	-7.93738	112.60737	6	
+Agriseta Unisma	Universitas Islam Malang, Jalan M T Haryono 193	-7.93782	112.60236	6	f
+PT.unison	Jl. Margomulyo No.3C, Surabaya	-7.25491	112.67915	6	
+Gedung Ekonomi UNISKA Ruang E17	Manisrenggo, Kediri	-7.84543	112.00615	6	
+Kewirausahaan Santri Unisma	Jl. Tata Surya No 3 (Pesantren Kampus Ainul Yaqin UNISMA), M	-7.93612	112.60624	6	
+Pt. Unison Indonesia Industrial	Jalan Margomulyo Indah, Surabaya	-7.24414	112.68259	5	
+Al Khidmah Unisma Malang	Jalan Mt Haryono 182, Malang	-7.93827	112.60741	5	
+Al Khidmah Unisma Malang	Jalan Mt Haryono 182, Malang	-7.94266	112.60957	5	
+baupk.unisma	Jalan Mt Haryono 182, Malang Kota	-7.94266	112.60957	5	
+Unisma-Fakultas Keguruan Dan Ilmu Pendidikan	Jalan Tata Surya, Malang	-7.93612	112.60635	5	
+Library Unisla	Jalan Veteran, Lamongan	-7.11530	112.42300	5	
+PT Unison Industrial Indonesia	Jl. Margomulyo Indah I No.D3, Surabaya	-7.24229	112.67590	5	
+Kantin Fakultas Kedokteran UNISMA	Jalan MT Haryono 193, Malang Kota	-7.94390	112.61134	5	f

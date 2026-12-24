@@ -1,0 +1,280 @@
+RSUD Dr. R Soetijono Blora	Jl. Dr. Sutomo No.42, Blora	-6.96726	111.42026	9	h
+Warung Tongkrongan Rejeki	Jl. KNPI Gg. Cendrawasih No.21, Blora	-6.96874	111.43542	9	c
+Usaha Jaya Car Maintenance	Jl. Gunandar No.12, Blora	-6.97291	111.42107	9	
+KPP Pratama Blora	Jl. Gunandar No.2, Blora	-6.97120	111.42175	9	
+Kejaksaan Negeri Blora	Jalan A Yani 28, Blora	-6.96765	111.42258	9	
+Bank BCA	Jl. Pemuda, Blora	-6.97055	111.42070	9	a
+Hotel Wijaya	Jl. Ahmad Yani No.11, Blora	-6.96946	111.42233	9	
+Gereja Katolik Paroki Santo Pius X, Blora	Jl. Pemuda No.42, Blora	-6.97069	111.42022	9	m
+Penyetan Sahabat Rasa	Jl. Pemuda 27barat stasiun, Blora	-6.97134	111.42347	9	c
+Jnita Cell	Jl. Jendral Sudirman No.155, Blora	-6.97100	111.43085	9	
+Optik Optindo	Jl. Ahmad Yani No.14, Blora	-6.96874	111.42233	9	
+Sachio Coffee House	Jl. Camar IV Perumnas No.1, Blora	-6.96280	111.43060	9	c
+Bappeda Kabupaten Blora	Jalan Gor 10, Blora	-6.96436	111.42243	9	
+Apotek Asna	Blora	-6.97113	111.42884	9	h
+Dinas Perpustakaan dan Kearsipan Kabupaten Blora	Jl. Ahmad Yani, Blora	-6.96662	111.42394	9	
+Depo Arsip Daerah Kabupaten Blora	Jl. Gor, Blora	-6.96504	111.42150	9	
+Dinas Pendidikan Pemuda dan Olahraga	Jalan A Yani 42, Blora	-6.96036	111.42447	9	
+Hotel Kencana Blora	Jl. Pemuda No.59, Blora	-6.97050	111.42097	9	
+Masjid At-Taqwa	Jl. Rajawali, Blora	-6.96955	111.42464	9	m
+TK Islam Al Karomah Blora	Jalan Cendana 26, Blora	-6.97938	111.42065	9	
+Blora Vape Store	Jl. Pemuda No.40, Blora	-6.97099	111.42235	9	
+Hotel Santoso	Jl. Pemuda No.79, Blora	-6.97099	111.42364	9	
+Underground Cell Blora	Jl. Bhayangkara Utara No.26, Blora	-6.96597	111.43092	9	
+SMP Negeri 2 Blora	SMP 2, Blora	-6.97523	111.42047	9	
+Hotel Sumber Rejeki	Jl. Ahmad Yani No.2, Blora	-6.97017	111.42185	9	
+BPS Kabupaten Blora	Jalan Rajawali 8, Blora	-6.96899	111.42488	9	
+Kantor DPRD Kabupaten Blora	Jalan Ahmad Yani 38, Blora	-6.96603	111.42268	9	
+Kantor Kementerian Agama Kabupaten Blora	JlL. Dr. Sutomo, No. 48, Blora	-6.96769	111.42225	9	
+Dinas Pemberdayaan Masyarakat dan Desa	Jl. Gor No.8, Blora	-6.96414	111.42084	9	
+POLRES Blora	Blora	-6.97096	111.42203	9	
+Kodim 0721	Jl. Pemuda, Blora	-6.97116	111.42048	9	
+Kedai Cangkruk 24	Jl. Jendral Sudirman No.186, Blora	-6.97136	111.42798	9	c
+Corner 7	Jl. Bhayangkara No.9, Blora	-6.96619	111.43024	9	f
+SMK Kristen Blora	Jl. Bhayangkara No.1, Blora	-6.96547	111.42395	9	
+Adas Cafe & Eatery	Jalan Bhayangkara 18, Blora	-6.96361	111.43394	9	f
+Abadi Motor	Jl. Pemuda No.48, Blora	-6.97082	111.42099	9	
+Erafone Pemuda Blora	Jl. Pemuda Blk. T No.85, Blora	-6.97097	111.42407	9	
+Dealer Kawasaki Blora	Jl. Jendral Sudirman No.149, Blora	-6.97098	111.43013	9	
+Toko Karangan Bunga di Blora 081215758846	Jl. Jend A yani No. 106, Karang Jati, Blora	-6.96166	111.42524	9	
+Kantor KORPRI Blora	Jl. Gor, Blora	-6.96435	111.42113	9	
+Arwana	Jl. Bayangkara Utara No.21, Blora	-6.96625	111.42929	9	
+Bengkel Mobil	Jl. Gunandar No.18, Blora	-6.97326	111.42101	9	
+Optik Rudi	Jl. A. Yani III No.7, Blora	-6.96846	111.42154	9	
+Gemilang Cell Karangjati	Jalan Ahmad Yani 1, Blora	-6.96513	111.42355	9	
+Jembar Cafe	Jembar, Blora	-6.97585	111.42020	9	c
+Kurma Resto & Coffee Shop	Jl. Ahmad Yani, Blora	-6.96957	111.42200	9	f
+Gobress Seafood	Lorong 5, Blora	-6.96250	111.43284	9	f
+Dinas Kominfo Blora	Jalan Pemuda 46, Blora	-6.97098	111.42104	9	
+Kampus 4	Blora	-6.96441	111.42186	9	
+Balai Penyuluhan KB Kecamatan Blora	Jl. Jendral Sudirman No.119, Blora	-6.97094	111.42769	9	
+Wr.Kopi ACEH Puntodewo	Bangkle Blora	-6.97166	111.42751	9	c
+KB Pembina	Blora	-6.96429	111.42062	9	
+Kopi Pinggir Kota	Jl. Gunandar No.16, Blora	-6.97297	111.42107	9	c
+Tjap Nyonyah Frozenfood	Jalan Bhayangkara 10, Blora	-6.96406	111.43343	9	f
+Eiger Store Blora	Jalan Ahmad Yani 15A, Blora	-6.97166	111.42146	9	
+Resto D'Joglo	Jl. Jendral Sudirman No.6, Blora	-6.97137	111.42799	9	f
+Toko Astuti	Jl. Jendral Sudirman No.2-3, Blora	-6.97133	111.42490	8	
+Kantor Depag Blora	Jalan Dr Sutomo 48, Blora	-6.96747	111.42223	8	
+Apotek Estu	Jl. Mliwis No.12, Blora	-6.96507	111.43095	8	h
+Toko Cemerlang	Jl. Veteran No.13, Blora	-6.97233	111.43672	8	f
+Toko Timur Motor (CV. Timur Atmadja Wijaya)	Jl. Pemuda No.73, Blora	-6.97085	111.42258	8	
+Masjid Nurul Falah	Jl. Perkutut, Blora	-6.96332	111.43076	8	m
+Imam Syafi'i Blora	Jl. Veteran Kel. Bangkle Gang Masjid Imam Syafi'i, Blora	-6.97234	111.43748	8	
+Jenar Motor	Jl. Gunandar, Blora	-6.97312	111.42103	8	
+Tk Pertiwi Setda	Jl. Gunandar No.6, Blora	-6.97190	111.42144	8	
+Surya Marga Gypsum	Jl. Jendral Sudirman No.128, Blora	-6.97118	111.43475	8	
+Gereja Kristen Jawa Tengah Utara	Jalan Dr Sutomo 44, Blora	-6.96801	111.42149	8	m
+Nasi Goreng Tentara	ruko samping tambal ban N2, Jl. Nasional Blora - Cepu No.km 	-6.97129	111.43836	8	f
+Pustaka Rajawali	Jl. Rajawali V No.1, Blora	-6.96945	111.42480	8	
+Sentra Kuliner Godhong Jati	Jl. Dr. Sutomo No.58, Blora	-6.96792	111.42242	8	f
+SD Negeri 1 Karangjati	Perumnas Karangjati, Blora	-6.96415	111.42307	8	
+Mall Luwes Blora	Blora	-6.97092	111.42287	8	s
+Les Baca Ahe Kedung Jenar	Jl. Kapuas No.31, Blora	-6.97365	111.42349	8	
+Toko CamaR Pusat Oleh Oleh Khas Blora	Jalan Camar 2 5, Blora	-6.96305	111.43182	8	f
+Legend Barbershop	Jl. Bhayangkara No.9 A, Blora	-6.96622	111.42984	8	
+Yamaha harpindo jaya blora	Jalan Jenderal Sudirman 106, Blora	-6.97121	111.42970	8	
+Orbit TV	ORBIT EMPIRE Jalan Rajawali Nomer X No 20, Kelurahan Tempela	-6.96824	111.42513	8	
+SURYA BARU Furniture	Jalan Bhayangkara 22, Blora	-6.96413	111.43256	8	
+Warung Bunda	Jenar, Blk. T, Blora	-6.97074	111.42426	8	f
+Mustika Jati UD	Jl. Jendral Sudirman No.146, Blora	-6.97122	111.43655	8	
+Bina Ilmu Islamic Primary School (BIIPS)	Jl. Veteran Gang Masjid Imam Syafii, RT.05/RW.04, Blora	-6.97239	111.43750	8	
+Pasar Rajawali Blora	Jalan Rajawali, Blora, Tempelan, Kec. Blora Kota	-6.97075	111.42406	8	f
+Choco Lade Blora	Jl. G. Lawu I No.57, RT.5/RW.3, Blora	-6.96882	111.42104	8	f
+Rm Ecoy 55	Jl. Pemuda No.55, Blora	-6.97035	111.42014	8	f
+Special Pecel Pincuk Mbok Pi	Depan indomart bangkle, Jl. Jendral Sudirman No.136, Blora	-6.97118	111.43547	8	f
+Universitas Terbuka Blora SALUT Mustika	Jl. Blora-Rembang KM 1, Karangjati, Blora	-6.96597	111.42252	8	
+Gallery Zahidah	Jalan Jenderal Sudirman 100, Blora	-6.97095	111.42937	8	
+Erskin Skincare Blora	Jenar Kedungjenar Blora	-6.97096	111.42349	8	
+SDN 3 Bangkle	Blora	-6.97208	111.43214	8	
+Mastovape	Jl. Rajawali, Blora	-6.97047	111.42466	8	
+Bakso So'oen & Mie Ayam Zada	Jalan Dr Sutomo 53, Blora	-6.96761	111.42056	8	f
+GOR Mustika	Blora	-6.96422	111.42184	8	
+Kong Zada	Lorong 6, Blora	-6.96121	111.42152	8	f
+Ipro Store Blora	Jl. Pemuda No.71-73, Blora	-6.97080	111.42234	8	
+Gereja Bethany Blora	Jl. Ahmad Yani No.2, Blora	-6.96996	111.42183	8	m
+Angkringan Kapuyuak	Kridosono, Blora	-6.96692	111.42461	8	c
+Penerbit Erlangga. PT	Jl. Somodarsono No.33, Blora	-6.97040	111.42010	8	
+SD Karangjati 06	Jalan Bekisar 17, Blora	-6.97010	111.42152	8	
+Smk Bhakti Husada Pgri Blora	Blora	-6.97908	111.42104	8	
+Tugu Pancasila Blora	Mlangsen Blora	-6.97080	111.42165	8	
+UPTD BLK - Dinas Nakertransos Kab. Blora	Blora	-6.96512	111.42131	8	
+Kota Blora	Jalan Pemuda 46, Blora	-6.97098	111.42104	8	
+Teko.late	Jl. Dr. Soetomo, Tempelan, Kec. Blora	-6.96781	111.42188	8	c
+Raja vapor blora	Jl. Ahmad Yani ruko perhutani block 3, Blora	-6.96713	111.42310	8	
+karanganbungablora_rembang	Jl.Gn. Lawu No.23, Blora, Tempelan, Kec. Blora	-6.96756	111.42046	8	
+Capital O 90811 Myhome	Jl Gunandar no.15, Kedungjenar, Blora, Jawa Tengah, Indonesi	-6.97394	111.42058	8	
+Rajawali Tour Travel	Jalan Rajawali 6, Blora	-6.96925	111.42486	7	
+Samsat Blora	Jl. Jendral Sudirman No.108, Blora	-6.97155	111.43340	7	
+RBQ Baitunnur Blora	Great Mosque Baitunnur Blora, Jalan Alun Alun Selatan 1	-6.96715	111.42606	7	
+Masjid Sunan Ampel Bangkle	Gg. Sadewa, RT.04/RW.03, Blora	-6.97281	111.43042	7	m
+Taman Bangkle	Jl. Jendral Sudirman No.196, Blora	-6.97112	111.43783	7	
+Hokky Galery Furniture Blora,mebel Kayu Jati TPK Blora Pilihan	Blora	-6.97897	111.43423	7	
+War karunia putra painting	nglawiyan, Blora	-6.96294	111.43398	7	
+SMK N 2 Blora	Jalan Rajawali 11, Blora	-6.96797	111.42476	7	
+Dindiknas Blora	Blora	-6.96446	111.42275	7	
+Stasiun Lama Blora	Blora	-6.97101	111.42426	7	
+DINPORABUDPAR Kabupaten Blora	Jl. Gor No.2, Blora	-6.96436	111.42248	7	
+Apotek K-24	Jalan Gunandar 13, Blora	-6.97282	111.42105	7	h
+Dinkominfo Kab Blora	Blora	-6.96531	111.42208	7	
+Warkop Tengklek	Jalan Kamolan, Blora	-6.97570	111.43668	7	f
+Dinas Pendidikan dan Olahraga Kab. Blora	Jalan A. Yani No. 42, Blora	-6.96469	111.42282	7	
+Optik Optindo Blora	Jl. A. Yani, Blora	-6.97037	111.42099	7	h
+Bank Central Asia	Jalan Pemuda 54, Blora	-6.97055	111.42070	7	a
+Kopi Jadah Mbok Gembrot	Kawasan Persawahan, Kecamatan Blora	-6.97373	111.42998	7	c
+Card Cell	Jalan Jenderal Sudirman 114, Blora	-6.97092	111.42957	7	
+Pusat Gadai Indonesia - Blora	Jl. Jendral Sudirman,Kel Bangkle, Blora	-6.97122	111.43660	7	
+Mobil Car Care - Maju Jaya Variasi	Jl. Jendral Sudirman No 132 Bangkle, Blora	-6.97133	111.43513	7	
+Kantor BPS Kab Blora	Jalan Rajawali 12 Blora	-6.96902	111.42625	7	
+Surya Baru Property & Shop	Jalan Bhayangkara 22, Blora	-6.96413	111.43256	7	
+Inspektorat Kab. Blora	jl. Gor, Kecamatan Blora	-6.96440	111.42098	7	
+BRILink Gerai Orion Cell	Pertokoan Barat Stasiun Jl. Pemuda No.31, Blora	-6.97119	111.42359	7	
+Plus Pure Water	Jalan Ahmad Yani 15, ruko No.2, Blora	-6.96785	111.42286	7	
+Bri Bangkle Blora	Bangkle, Blora	-6.96827	111.42447	7	a
+Bank Jateng Cabang Blora	Jalan Pemuda 57, Blora	-6.97028	111.42019	7	
+Alun-alun Blora Jawa Tengah	Blora	-6.96880	111.42371	7	
+Arif Alumunium & Kaca	Blora	-6.96978	111.42226	7	
+Nadya Mandiri Art and Furniture	Dukuh Ngampon Kelurahan Beran, Blora	-6.97914	111.42892	7	
+Kantor Balqis Yg Baru ?mlangsen,blora?	Jln Manggis No 1A Mlangsen Blora	-6.96688	111.42686	7	
+SMP Katholik Adi Sucipto	Jalan Jenderal Ahmad Yani 19-A, Blora	-6.96359	111.42339	7	
+Griya Wangi Parfume Blora	Jalan Jenderal Sudirman 142, Blora	-6.97119	111.42728	7	
+Cdk Wil 1 Blora	Jalan Gor 8, Blora	-6.96400	111.42113	7	
+Masjid Jami' Al-Huda	Jl. Bayangkara Utara, Blora	-6.96325	111.43402	7	m
+Angkringan Ciktut	Jalan Bhayangkara 10, Blora	-6.96630	111.42992	7	f
+UPPD/Samsat Blora	Jalan Sudirman 108, Blora	-6.97093	111.42950	7	
+Dinas Kependudukan dan Pencatatan Sipil Kabupaten Blora	Jalan Sudirman 3, Blora	-6.97112	111.42496	7	
+gor pringgodani,.blora	Blora	-6.96856	111.42601	7	
+Griya Wangi Blora	Jalan Veteran 8, Blora	-6.96728	111.42680	7	
+Azana Garden Hill Resort Blora	Jl. G. Slamet No.02, Kunden, Kec. Blora, Kabupaten Blora, Ja	-6.97093	111.42290	7	
+Stadiun Kridosono Blora	Kridosono, Blora	-6.96647	111.42460	7	
+Kantor Pajak	Blora	-6.97152	111.42194	7	
+Londho Coffee Shop	Ketangar, Kec. Blora Kota, Kabupaten Blora, Jawa Tengah(Loro	-6.96466	111.42400	7	c
+Graha Bethany Blora	Jalan A Yani 28, Blora	-6.96971	111.42221	7	
+Luwes Blora	Jalan Pemuda 83, Blora	-6.97551	111.42236	7	
+Wisata KPH Blora	Jalan Dr Sutomo 56, Blora	-6.96796	111.42191	6	
+Perumnas Karangjati	Blora	-6.96529	111.43076	6	
+Bendho Coffee	Jl. Pemuda Kompleks Stasiun Lama No.12, Blora	-6.97128	111.42432	6	c
+GKJTU Blora	Jl. Dr. Sutomo No.44, Blora	-6.96750	111.42097	6	m
+Perpustakaan Umum Daerah Kabupaten Blora	Jl. A Yani Taman M Sarbini Blora	-6.96668	111.42435	6	
+Javvana Resto & Antique Gallery	Jalan Raya Rembang 15, Blora	-6.96971	111.42197	6	f
+Soto Ayam Kampung Mbak Sendu	Jalan Sudirman 7, Blora	-6.97116	111.42545	6	f
+Blora Tennis Club	Lapangan Tennis Gor Mustika Blora	-6.96415	111.42240	6	
+Kedai Papi	Bangkle Blora	-6.97110	111.42966	6	c
+Lesehan Pringgondani	Jl.KNPI Gg Cendrawasih RT 5 RW V Bangkle, Blora	-6.96434	111.42039	6	c
+Water Splash	Blora Tempelan Blora	-6.96604	111.42370	6	
+Parks Blora Superblock	Jalan Gor Tegalgunung Karangjati Kec. Blora	-6.96442	111.42011	6	
+BNI Blora	Jl. Ahmad Yani No.15, Blora	-6.96902	111.42248	6	a
+Lyly Bakery	Jl. Pemuda blok stasiun No.39-40, Blora	-6.97099	111.42269	6	f
+Aji Jaya Motor	Jl. Ahmad Yani No.51, Blora	-6.96354	111.42386	6	
+SMP Kristen 1 Blora	Jl. Dr. Sutomo No.44 D, Blora	-6.96765	111.42188	6	
+Dinas P4 Kab. Blora	Jalan Raya Rembang 2A, Blora	-6.96259	111.42371	6	
+Bhayangkara rabbit farm	Jl. Bayangkara Utara, Blora	-6.96476	111.43230	6	
+Taman Sarbini Blora	Jalan A Yani, Blora	-6.96594	111.42342	6	
+Bless Bakery Blora	Jl. Pemuda No.55, Blora	-6.97036	111.42013	6	f
+Rumah Sehat Babe	Jl. Dr. Sutomo No.48, Blora	-6.96743	111.42009	6	h
+Angkringan Mbahbet	Jalan Ahmad Yani 19, Blora	-6.96644	111.42274	6	c
+SMKS Katolik Santo Pius Blora	Jalan Ahmad Yani 15A, Blora	-6.96850	111.42281	6	
+SNAP Batik & Boutique	Jl. Pemuda No.81, Blora	-6.97105	111.42383	6	
+GUNs JP	Jalan Raya Rembang 3, Blora	-6.96476	111.42361	6	
+Larasati Decoration Blora	Jl. Perkutut no 3 perum Karangjati, Blora	-6.96290	111.43085	6	
+Zahidah Hijab	Jl. Jendral Sudirman No.100, Blora	-6.97111	111.43089	6	s
+rojikku.blora	Jalan Camar IV 46, Blora	-6.96626	111.42989	5	c
+rojikku.blora	Jalan Camar IV 46, Blora	-6.96226	111.43090	5	c
+Lesehan 7000an	Jl. Gunandar No.18, Blora	-6.97183	111.42123	5	f
+Lesehan Kidul Tugu Pancasila	Jl. Gunandar, Blora	-6.97113	111.42150	5	f
+Taman Sarbini Blora	Jalan A Yani, Blora	-6.96412	111.42342	5	
+Jakarta Ponsel Blora	Jalan A Yani 28, Blora	-6.96463	111.42007	5	
+Arieta Foods	Gg. 5 No.26, RT.: 05/RW.01, Blora	-6.96205	111.42629	5	f
+Banyu Sendang Goldfish	Gg. Sadewa No.: 9, Blora	-6.97199	111.43134	5	
+KB Nurus Saadah	Blora	-6.97944	111.43192	5	
+Eiger Store Blora	Jalan Ahmad Yani 15A, Blora	-6.96880	111.42252	5	
+Bakso Kumis	Jalan Ciputat Raya, Blora	-6.96925	111.42219	5	f
+Masjid An-Nur	Jl. Cendana No.38, RT.1/RW.2, Blora	-6.97946	111.42108	5	m
+Kridosono	Blora	-6.96686	111.42498	5	
+ATM BRI Blok T	Blora	-6.97100	111.42444	5	a
+UKM Blora	Jalan Doktor Sutomo 14, Blora	-6.96935	111.42168	5	
+Aji Jaya Motor	Jalan Jenderal A Yani 107, Blora	-6.97106	111.42424	5	
+Drg WILYS YUNIARTI	Jalan Rajawali 3, Blora	-6.96937	111.42455	5	h
+Kuliner Blora	Jalan Serayu 19B, Blora	-6.97445	111.42195	5	f
+BPJS Ketenagakerjaan KCP Blora Ahmad Yani	Jalan Jenderal A Yani 2, Blora	-6.97032	111.42142	5	
+Alumni'91 SMA Katolik Wijaya Kusuma Blora	Jalan Ahmad Yani 19, Blora	-6.96941	111.42442	5	
+SMP Negeri 6 Blora	Jalan Jenderal Ahmah Yani 36, Blora	-6.96550	111.42323	5	
+PERMATA hospital Blora	Jalan Reksodiputro, Blora	-6.96815	111.42236	5	h
+King Seblak	Jalan Bhayangkara 10, Blora	-6.96179	111.43072	5	f
+Een Production	jl. Gunandar Relban I/22 Kedung jenar, Blora	-6.97305	111.42085	5	
+Warkop Rajawali Jack Kopi Kothok	Jalan Rajawali I Blora Tempelan Kec. Blora	-6.97028	111.42471	5	c
+Samudera Kos Executive 1	Jl. Ki Soreng Lrg. I D, Blora	-6.96140	111.42793	5	
+Panda Digital Printing Blora	Jl. Ahmad Yani No.58, Blora	-6.96285	111.42389	5	
+Praktek Dokter Lucia	Jl. Pemuda No.63, Blora	-6.97054	111.42148	5	h
+Tk Islam At-Taqwa	Jl. Rajawali No.5, Blora	-6.96917	111.42468	5	
+Haryato. SH	Jalan Jenderal Ahmad Yani 68, Blora	-6.96109	111.42409	5	
+Perumahan Dinas Karyawan Perhutani KPH Blora	Jl. Ahmad Yani, Blora	-6.96708	111.42362	5	
+Gereja Bethel Indonesia Bhetany	Jalan Jenderal A Yani 2, Blora	-6.96088	111.42459	5	m
+PT Karya Ternak Indonesia	31A Kapuas Road, Blora	-6.97351	111.42364	5	
+Mie Pak Gendut	Jalan Ahmad Yani, Blora	-6.96874	111.42262	5	
+Sate Creative	Jl. KNPI gang Merpati, Bangkle, Blora	-6.96765	111.43647	5	
+Warung Kopi Mbak Atik Jepangrejo Selatan	Dusun:Jepangrejo 3. Desa:Jepangrejo Rt.003 Rw.011, Blora	-6.97071	111.42287	5	
+Omah Belut"Jos Mantap"	Lorong 10 jln masjid jariyatul jumah karangjati, Blora	-6.96851	111.42661	5	
+TOKO BUNGA julia /karangan bunga 24 jam 081902875953	Jalan Jenderal A Yani Jenar Kedungjenar Kec. Blora	-6.96781	111.42216	5	
+Kevin Fitness	Gg. Masjid II No.19, Blora	-6.96758	111.42546	5	
+Gloria Indonesia Baru PT Radio	Jalan A Yani 28, Blora	-6.96973	111.42192	5	
+«Outlet Ratri»	jl perkutut, blora	-6.96296	111.43106	5	
+Poltekkes Semarang	Jalan Gor, Blora	-6.96421	111.42255	5	
+Bintang Aki	Blora	-6.97118	111.42841	5	
+Distributor Kino	Jl. Jendral Sudirman No.151, Blora	-6.97084	111.43024	5	
+Jembatan Ketangar II	Jl. Ahmad Yani No.20, Blora	-6.96195	111.42419	5	
+Bank BRI KK RSUD Blora	Jl. Dr. Sutomo No.54, Blora	-6.96776	111.42152	5	a
+Viesta Shop	Jl. Pemuda No.10 Blok T, Blora	-6.97071	111.42118	4	
+exia artchitect	Jalan Ahmad Yani 1, Blora	-6.96206	111.42422	4	
+Herbal Kunir Putih	Blora	-6.96286	111.43193	4	h
+Bank Jateng KC. Blora	Jl. Pemuda No.57, Blora	-6.97034	111.42039	4	a
+Arah Pulang Pemuda	Jl. Pemuda No.56, Blora	-6.97042	111.42002	4	c
+AYAM LAOS Jendsud 159	Jl. Jendral Sudirman No.159, Blora	-6.97094	111.43230	4	f
+Lek Rin Coffe Shop	Lorong 4 Gg Denox's 1 No.45, RT.11/RW.01, Blora	-6.96343	111.42414	4	
+Warkop PDW	Jl. Bhayangkara, Blora	-6.96511	111.43194	4	c
+apotek bima sehat	Jl. Ahmad Yani No.7a, Blora	-6.96989	111.42211	4	h
+Ruang Angan	Jalan Bhayangkara 6, Blora	-6.96398	111.43307	4	
+Pondok Pesantren Al-Ikhlas	Blora	-6.97840	111.42097	4	
+Soto Daging Sapi Pak Marno	Jl. Ahmad Yani No.56, Blora	-6.96183	111.42414	4	f
+warung Pecel Mbah Siah	Blora	-6.97422	111.42080	4	f
+Salon Tiara	Jalan Jenderal A Yani 1, Blora	-6.97050	111.42164	4	
+Rey Sport Apparel	Jl. Bhayangkara No.2 a, Blora	-6.96547	111.42420	4	
+SMK Katolik Santo Pius	Jl. Ahmad Yani No.19-A, Blora	-6.96836	111.42265	4	
+Angkringan Mas Mbak Yu	Jl. Jendral Sudirman No.101, Blora	-6.97120	111.43629	4	c
+Sate Madura	Jl. Pemuda No.5, Blora	-6.97072	111.42097	4	f
+Blora Advertising Cipta Grafika	kios komplek stasiun blora, Jl. Pemuda	-6.97131	111.42477	4	
+Griya Wangi Ketangar	Jl. Ahmad Yani, Blora	-6.96700	111.42310	4	
+Buket Namira	Jalan Bima 69, Blora	-6.97120	111.43002	4	
+Athiya Rumah Hijab	Jl. Rajawali gang 12 No.5, Blora	-6.96834	111.42560	4	
+SDN 4 Karangjati	Blora	-6.96410	111.43708	4	
+Perempatan Bangkle	Jl. KNPI, Blora	-6.97121	111.43677	4	
+Mandiri Trans	Jl. Camar 5 No.33, Blora	-6.96299	111.43206	4	
+BPR Sungkunandhana. PT	Jalan Gunandar 28B, Blora	-6.97139	111.42162	3	a
+Pintar Stationer	Jl. Bhayangkara No.7, Blora	-6.96589	111.42706	3	
+Salon Monica	5829-01-009956, Jl. Bhayangkara Utara No.53-0, Blora	-6.96343	111.42678	3	
+Warung Nasi Goreng Putra Bengawan	Jl. Pemuda No.46, Blora	-6.97099	111.42252	3	f
+Lapangan Perumnas Karangjati	Jl. Bekisar Jl. Perkutut No.7, Blora	-6.96326	111.43102	3	
+PT Orbit Pedia Digital	Jl. Rajawali XII No.10, Blora	-6.96798	111.42535	3	
+Tahu Crispy Blora	no 58215 Jl. Pemuda No, Blora	-6.97070	111.42138	3	c
+Kebaya Samin Blora	Jalan Camar 1 5, Blora	-6.96336	111.43188	3	
+Cocakrowo	Jl. Cucak Rowo Perumnas No.33, Blora	-6.96371	111.43008	3	
+Kantor Catatan Sipil	Jalan Gunandar, Blora	-6.97203	111.42114	3	
+Aula SMPN 2 BLORA IGADA 01.03 - 01.04	Jalan Gunandar 72, Blora	-6.97554	111.42027	3	
+Ojek Online Blora Bangkle 24 Jam	Jalan Jenderal Sudirman 148, Blora	-6.97119	111.42728	3	
+Perum Perhutani KPH Blora	Jl. Dr. Sutomo No.56, Blora	-6.96786	111.42193	3	
+Kedai Joe	Jl. Barito No.11, Blora	-6.97544	111.42207	3	c
+Kantor Penyuluhan dan Pengamatan Potensi Perpajakan	Jalan Gunandar 2, Blora	-6.97216	111.42142	3	
+Wedangan Rempah	Jl. Belakang, Jl. Gor Gg. 4 A No.4, Blora	-6.96278	111.42167	3	c
+Doturnal	Jalan Sudirman 80, Blora	-6.97126	111.43073	3	
+Snap Customwear	Jalan Pemuda 83, Blora	-6.97551	111.42236	3	
+KPAD Blora	Jalan A. Yani, Blora	-6.96725	111.42382	3	
+Ootd	Jalan Rajawali 11, Blora	-6.96775	111.42462	3	
+Martabak Segara Rasa Blora	Jl. Ahmad Yani No.20, Blora	-6.96800	111.42260	3	f
+Bloker	Jalan Bhayangkara 18, Blora	-6.96361	111.43394	3	
+Omah Sinau Sahabat	Jl. Tawes , Lr, Blora	-6.97658	111.43925	3	
+Doldegan	Bappeda Blora, Jalan Gor 10	-6.96416	111.42007	3	c
+Dadi Mulya Service	Jalan Gunandar 18, Blora	-6.97304	111.42047	3	
+Percetakan Sablon	Blora	-6.97096	111.43240	3	
+Warung sambel Wader	Jl. Dr. Sutomo No.48, Blora	-6.96753	111.42262	3	f
+Helpme snacks&drinks	Jalan Dr Sutomo 44, Blora	-6.96734	111.42152	3	
+SD Negeri 01 Tempelan	Jalan Gunung Sindoro 13 RT 6 RW 3, Blora	-6.96955	111.42176	3	

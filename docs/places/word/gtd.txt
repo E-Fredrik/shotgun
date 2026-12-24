@@ -1,0 +1,5 @@
+GTDI Salomo	Jalan Sultan Agung iv/130, Kediri	-7.82419	112.01147	9	
+GTDI Tetes Embun Paron	Jl. Karanglo, RT.02/RW.01, Kediri Kabupaten	-7.81213	112.05825	9	m
+GTDI Bukit Sion	Jl. Kelud No.249, Kediri Kabupaten	-7.92166	112.12830	6	m
+GTDI Salomo Kediri	Jl. Sultan Agung IV No.130, Kediri Kota	-7.82481	112.01427	6	m
+Yayasan Gereja GTDI	Jalan Putro Agung III 26/C-1, Surabaya	-7.24885	112.76821	5	m

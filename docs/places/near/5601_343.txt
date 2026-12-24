@@ -1,0 +1,53 @@
+Kampoeng Tani	Jl. Soekarno Hatta No.88, Tuban	-6.86653	112.02430	9	s
+Kebun Sugih Kolam Pancing	Jl. Soekarno Hatta No.Km.100, RT.2 RW4, Tuban	-6.86426	112.02488	9	
+RM Sendang Wungu	Jalan Raya Tuban-Semarang KM 5	-6.86716	112.03266	9	f
+Hotel Fortuna Asri	Jl. Raya Semarang - Tuban No.KM 4, RW.5	-6.87156	112.03635	9	
+Klinik Tv Tuban	Jl. Mondokan Raya Jl. Soekarno Hatta No.44, Tuban	-6.87873	112.02036	9	
+MK-Studio Music Record	Jl. Dusun Jembel Gang Rukun, RT.02/RW.05, Tuban	-6.86694	112.02827	8	
+Glamour Karaoke & Cafe	Jl. Raya Semarang - Tuban No.KM. 4	-6.87320	112.03831	8	
+AaS Cafe & Karaoke	Jalan Tuban Semarang Km. 4	-6.87289	112.03825	8	c
+Rumah Makan Surya Gemilang Tuban	jl. raya tuban- bancar km 40	-6.86719	112.03270	8	f
+Bengkel Maju Jaya Motor	Jl. Delima No.234, Tuban	-6.87652	112.03416	8	
+Mangrove Center Kabupaten Tuban	Jalan Semarang 9, Tuban	-6.86785	112.03390	8	
+Hotel Mahkota Tuban	Jalan Bogorejo, Raya Mondokan,Sugihwaras, Tuban	-6.86710	112.02702	7	
+NOTARIS & PPAT DANIEK YHUNITA	Jalan Delima, Kabupaten Tuban	-6.87933	112.03769	7	
+Musholla Al Ihsan Perbon	Jl. Delima Perbon Tuban, Kabupaten Tuban	-6.87956	112.03815	7	m
+Podomoro Cellular	Jalan Delima 45, Tuban	-6.87973	112.03809	7	
+Kang Bacco Toko Tembakau Tuban	Jl. Delima Perbon Tuban, Kecamatan Tuban	-6.87971	112.03822	7	
+Percetakan Gamuttbn	Jl. Sumur Noyo, Perumahan Mutiara Jaya A11, Kecamatan Jenu	-6.87395	112.03120	7	
+Warung Sate Pak Di	stadion lokajaya, Jl. Delima selatan No.47, Tuban	-6.87958	112.03783	7	f
+Taman Sari Rumah Makan	Jalan Raya Tuban - Semarang Km. 5	-6.86723	112.03271	7	f
+Si OSDY	Jalan Delima 142, Tuban	-6.87940	112.03764	7	h
+Arga Jaya Elektronik	Tuban	-6.86136	112.02425	7	
+Informasi Perumahan Kota Tuban	Jl. Soekarno Hatta No.99, RT.01/RW.3, Mulung, Bogorejo, Kec.	-6.87638	112.02020	7	
+Pentol L.A Pusat	Jl. Atambua, Tuban	-6.87529	112.03541	7	f
+Lapangan Lokajaya	Tuban	-6.87899	112.03979	7	
+Perum Permata Bonang	Tuban	-6.87691	112.03474	7	
+Warung Lesehan 57-58	Jl. Raya Semarang - Tuban, RT.01/RW.01	-6.86971	112.03542	6	f
+Masjid Al Muhibbin	Tuban	-6.86300	112.02209	6	m
+SMAN 4 Tuban	Jl. Mondokan No.1, Tuban	-6.87683	112.02419	6	
+Perumahan Syariah Tuban	Jl. Letda Sucipto, Perbon, Tuban	-6.87648	112.03260	6	
+Perumahan Mondokan Santoso	Jalan Soekarno Hatta Jalan Mondokan Perumahan Mondokan Santo, Tuban	-6.87965	112.02431	6	
+Gudang Garam PT Tbk	Jl Raya Semarang, Tuban	-6.86828	112.03332	6	f
+Lokajaya Stadium	Tuban	-6.87887	112.03930	6	
+OKE Pub and Karaoke	Jl. Raya Semarang No.Km 4, Tuban	-6.87445	112.03962	6	
+Stadion Lokajaya	Tuban	-6.87924	112.03529	6	
+perum mondokan santoso	Jl. Bawean, Tuban	-6.87816	112.02186	5	
+Stadion Lokajaya	Tuban	-6.87889	112.03963	5	
+Travel Tuban Jogja Malang	Perum mondokan santoso No.8 Blok E, Tuban	-6.87920	112.02258	5	
+Terminal Tuban	Jalan Semarang, Tuban	-6.86085	112.02819	5	
+Pantai Mangrove	Sebelah Barat Terminal Kambang Putih, Tuban	-6.87378	112.02509	5	
+Perumahan Permata Bonang	Permata Bonang, Tuban	-6.87717	112.03629	5	
+Dinda Baby Spa Tuban	Perum Mondokan Santoso Blok E No.3, Tuban	-6.87893	112.02213	5	
+Perumahan Megatama Regency	Jl. Semangka, Tuban	-6.87956	112.02951	5	
+Perumahan Mondokan Asri	Perumahan Mondokan Asri, Tuban	-6.87664	112.02911	4	
+Gubok Hape Store and Service	Jl. Nangka, Tuban	-6.87914	112.03673	4	
+Biosyafa	Jl. Stadion Lokajaya, Dusun Jembel, RT.03/RW.07, Tuban	-6.87856	112.03999	4	
+Benur bpk samsul	Tuban	-6.87266	112.03813	4	
+Wisata Tanggul Pengaman Pantai Tuban	Tuban	-6.86001	112.02717	4	
+Ruang Marine PT Pertamina TBBM Tuban	Jalan Tanjung Awar Awar, Tuban	-6.87681	112.03244	4	
+Toko Material Pillar	jalan nangka, Tuban	-6.87997	112.03621	4	
+Taman Pendidikan Al-Qur'an Al-Muhibbin	Dusun Krapyak, Sugihwaras, Jenu, Jabung, Sugihwaras, Kec. Tu	-6.86044	112.02621	3	
+Rumah Makan PANGESTUNE Jl. Tuban - Semarang	Jalan Raya Semarang 1, Tuban	-6.86737	112.03338	3	f
+Warung Garang Asem Kepala Manyung	Jalan Bogorejo - Sugihwaras, Sugihwaras, Jenu, Tuban	-6.86372	112.02647	3	f
+Bukan_sambal.id	Jalan Perum Permata Bonang 20, Tuban	-6.87487	112.03580	3	

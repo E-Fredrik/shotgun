@@ -1,0 +1,7 @@
+Spx Express Banyuwangi	Jalan Raya Jember 14, Banyuwangi	-8.29257	114.31136	8	
+Spx Express Surabaya Dc	S. P. X. Express Surabaya Hub, Jalan Raya Rungkut 118	-7.26470	112.74300	7	s
+Spx	Galunggung, Kecamatan Klojen	-7.96822	112.61369	7	
+SPX Express Tenggilis Mejoyo	16 Jalan Raya Tenggilis Mejoyo, Kecamatan Rungkut	-7.31516	112.76488	7	
+Drop-off Points SPX Express Malang	Jalan Tirto Taruno 6, Malang Kabupaten	-7.95050	112.64667	5	f
+Drop-off Points SPX Express Malang	Jalan Tirto Taruno 6, Malang Kabupaten	-7.93211	112.58898	5	f
+SPX Express Kedungwaru Hub	Dsn. Kedungsingkal, Rt.002 Rw.003 Desa. Ketanon, Kec. Kedung	-8.04084	111.91251	5	

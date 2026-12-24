@@ -1,0 +1,24 @@
+BRI Unit Margoagung Bojonegoro	Jalan Raya Sroyo Bojonegoro	-7.16060	112.04966	9	a
+Puskesmas Mejuwet	Jalan Dr. Soetomo No.206, Bojonegoro	-7.16337	112.04279	9	
+Al-Hayati Konveksi	Dusun Jatitengah, Desa Pejok, Kecamatan Kepohbaru, Bojonegoro	-7.17804	112.05302	9	
+Halte Sroyo	Bojonegoro	-7.16391	112.04383	8	
+Pasar Sroyo	Jalan Raya Baureno, Bojonegoro	-7.16163	112.04734	8	f
+JMP Pohwates	Jln. Topawira Gang Suro 436 Pohwates, Bojonegoro	-7.16024	112.05150	7	
+Bakso Brongkalan Afika	Clingur, Pohwates, Kec.Kepohbaru, Bojonegoro, Kecamatan Kepoh Baru	-7.17540	112.05336	7	f
+Mejuwet Sumberjo	mejuwet sumberjo bojonegoro	-7.16100	112.04954	7	
+Jalan Bojonegoro	Kapas, Balen, Baureno, Bojonegoro	-7.16372	112.04332	7	
+WarKop Alief NetWork	Jl.Untung Suropati No. 23 Kedungtemu DS MOJOSARI, KEC.KEPOHB	-7.17804	112.05302	6	c
+SDN Mejuwet 1 Bojonegoro	Jalan Panglima Sudirman 156, Bojonegoro	-7.16374	112.04288	6	
+New Hello Kitty Salon & Studio	desa mejuwet selatan rel kereta api, Bojonegoro	-7.16286	112.04556	6	
+Balai Desa Sumberoto	Bojonegoro	-7.17808	112.05921	6	
+Depot Makan Bu Su'ud	Jl. P. Sudirman Mejuwet', Bojonegoro	-7.16299	112.04498	6	f
+Smpn 1 Kepohbaru	jl.kali anyar kepohbaru, Bojonegoro	-7.17804	112.05302	5	
+Bojonegoro, tulung karangan	Bojonegoro, tulung karangan, Kepohbaru	-7.17804	112.05302	5	
+SD Negeri Sumberoto Kepohbaru	Kepohbaru	-7.17750	112.05788	5	
+Prapatan Pohwates	Jl. Pohwates-Kedungadem, Bojonegoro	-7.16014	112.05064	5	
+Apotek Sroyo	Jl. P. Sudirman Mejuwet' No.213, Bojonegoro	-7.16241	112.04633	5	h
+Koperasi Simpan Pinjam Pembiayaan Syariah Baitul Maal wat Tamwil Surya	Jl. Pohwates-Kedungadem DS, RT.11/RW.4, Bojonegoro	-7.16150	112.05124	4	a
+Kafe Brengos	Jl. Imam Bonjol, Bojonegoro	-7.17897	112.05289	4	c
+Dusun Jombang Desa Bumirejo Kec. Kepohbaru	Jln Dusun Jombang Bumirejo Kepoh baru, Bojonegoro	-7.17804	112.05302	4	
+SDN Butoh	Bojonegoro	-7.17217	112.04932	3	
+BNX Organizer Audio & Transportation	Jl. Gajah Mada Gg. 3, Bojonegoro	-7.17002	112.04882	3	

@@ -1,0 +1,96 @@
+RSUD Karangkembang Babat	Jalan Raya Jombang 5, Lamongan	-7.34420	112.59499	9	
+Perumahan De Naila Village Driyorejo	Mojosarirejo Kel., Driyorejo, Gresik, Indonesia	-7.34418	112.58730	9	
+Balai Desa Mojosarirejo	Jl. Raya Mojosarirejo No. 169, RT 08 / RW 03, Desa Mojosarir, Gresik	-7.34962	112.59628	9	
+Graha Persada Indah	Mojosarirejo, Driyorejo, Gresik	-7.34972	112.58590	9	
+Niki NASA	Unnamed Road, Gresik	-7.35422	112.58540	9	
+Mie Ayam dan Bakso Pak Darto	Dusun Mojo Tanjung, RT.09/RW.02, Gresik	-7.35364	112.59346	9	f
+Anggun Jaya Parfume	Sumput Kel., Driyorejo, Gresik, Indonesia	-7.34433	112.59492	9	
+TK Islam Terpadu Insan Cendikia	Jl. Perum Griya Kencana No.50, Gresik	-7.34421	112.59039	9	
+Kapel St. Petrus and Paulus	1BB No, Jl. Perum Griya Kencana No.61, Gresik	-7.34150	112.58597	9	m
+Madrasah RA Tarbiyatul Islamiyah	Gresik	-7.34448	112.59463	9	
+SDN Mojosarirejo	Dusun mojosarirejot, desa, Gresik	-7.34863	112.59589	9	
+Sego pecel godong jati cak Nurhadi nganjuk	Jl. Nangka 2 perumahan griya kencana No.4 Blok 3D, Gresik	-7.34572	112.58964	8	f
+Anisa Furniture Indonesia	Dusun Mojotanjung, Banjaran, Kec. Driyorejo, Kabupaten Gresi	-7.35608	112.58015	8	
+Mie Ayam dan Bakso Bu Lastri	Ds. Mojosarirejo, RT.11/RW.03, Gresik	-7.35141	112.59880	8	f
+De Naila Village	jl.mojosarirejo, driyorejo, Gresik	-7.34507	112.59875	8	
+warung rujak neng sulah	desa Jl. Banjaran, RT.02/RW.05, Gresik	-7.35745	112.58545	8	f
+Warkop Bu Musripa	Jalan Rukun Tetangga 03 RW.05, Gresik	-7.35573	112.58268	8	c
+The Fazza Driyorejo	Jl. Raya Mojosarirejo, Sumput, Kec. Driyorejo, Kab. Gresik -	-7.34475	112.59519	8	
+Masjid Al Mubarok Mojosarirejo	Mojosarirejo, Gresik	-7.35187	112.59598	8	m
+Perum Griya Kencana	Jl. Perum Griya Kencana, RT.06/RW.06, Gresik	-7.34722	112.58718	8	
+GKJW Jemaat Mojosarirejo	Jl. Perum Griya Kencana, Gresik	-7.34121	112.58752	8	m
+Act Cellular	Dusun mojosarirejo rt07 rw02, Gresik	-7.34971	112.59598	8	
+Warkop Pos Etan	Dusun Tanjungan, RT.12/RW.03, Gresik	-7.35436	112.59168	8	c
+Masuka	Jalan Raya Cangkir 97, Gresik	-7.34556	112.59589	8	
+Maharraya Driyorejo Gresik	Jalan Kesamben Wetan 18, Gresik	-7.35114	112.58623	8	
+Hidayatullah.ngembes	Ngembes, Driyorejo, Tenaru, Gresik, Kabupaten Gresik, Jawa T	-7.34750	112.59579	7	
+Pasar Sumput	Driyorejo, Gresik, East Java	-7.35273	112.59895	7	
+Perumahan Griya Alma Driyorejo	Jalan Karangasem, Kecamatan Driyorejo	-7.35057	112.58562	7	
+Ay Petcare_praktek Drh. Dini	Denaila Village Blok D.34, Kecamatan Driyorejo	-7.34647	112.59779	7	
+Yoen Yoen Steak	De Naila Village DD10, Kecamatan Driyorejo	-7.34501	112.59702	7	f
+Tugu Psht Mojosarirejo	Perum Griya Kencana, Kecamatan Driyorejo	-7.34407	112.59187	7	
+Alfamart	Jl. Raya Mojosarirejo, RT.07/RW.02, Gresik	-7.34891	112.59585	7	s
+Masjid Al-Muhajirin	Jl. Perum Griya Kencana, Gresik	-7.34395	112.58840	7	m
+Panti Asuhan Sasukamdi	Gresik	-7.34433	112.59492	7	
+Masjid Mojosarirejo Driyorejo Gresik	Gresik	-7.35013	112.59741	7	m
+Kantor Desa Mojosarirejo	Jalan Mojosarirejo, Gresik	-7.34974	112.59617	7	
+Warkop 93	Jl. Tanjungan No.1, Gresik	-7.35270	112.59352	7	c
+Mts Darul Ulum	Ds, Gresik	-7.34750	112.59569	7	
+De Naila Garden	Mojosarirejo, Driyorejo, Gresik	-7.35091	112.58933	7	
+Kavling Sidojangkung Pasar Menganti	Jl. Raya Krian Sidoarjo, Gresik	-7.35151	112.59859	7	
+Jogerfood Sambel & Penyetan	Jl. Tanjungan RT.01 RW.01 Driyorejo Gresik	-7.35151	112.59859	7	
+Refractory & Insulation	Perumahan Graha Mutiara Indah No.07 block C5, Gresik	-7.34754	112.58988	6	
+Dapur Anugrah	Perumahan Griya Kencana 32, Gresik	-7.34212	112.58945	6	f
+Percetakan Undangan arif letter	Jalan Tanjungan 1, Gresik	-7.35211	112.59901	6	
+GRAHA Persada INDAH Regency	Jalan Raya Mojosari Rejo - Driyorejo, Gresik	-7.35155	112.59812	6	
+DenailaVillage.Official	Jl. Raya Mojosarirejo, Dusun Sumput, Mojosarirejo, Kec. Driy, Gresik	-7.35155	112.59812	6	
+PT Pelita Mekar Semesta	Raya Desa Sumput, Gresik	-7.34433	112.59492	6	
+Neijaz Jersey Regarsport	Perumahan Gading Intan Blok F3 no 11, Gresik	-7.34723	112.59107	6	
+Toko NIA	Gresik	-7.35792	112.58048	6	f
+Salon Kenzo	Perumahan Graha Tanjunngan Asri Jl. Tanjungan No.11, Gresik	-7.35672	112.59146	6	
+Perum Gmi B3-3	Perumahan Graha Mutiara Indah Perum gmi B3 No.3, Gresik	-7.34815	112.59174	6	
+Perum Graha Mutiara Indah	No.5 Blok AA7, Perum Perumahan Graha Mutiara Indah No.5, Gresik	-7.34822	112.59490	6	
+Kinara Sanggar Senam	Gresik	-7.35088	112.59071	6	
+UPT SDN 167 Gresik	jln tanjungan asri, Gresik	-7.35641	112.59100	6	
+Perumahan Griya Kencana Driyorejo Kabupaten Gresik	Kec, Jl. Perum Griya Kencana, Gresik	-7.34277	112.58738	6	
+Galaxy Design Printing Driyorejo	PERUM GRAHA MUTIARA INDAH AA7/06 DESA MOJOSARIREJO DRIYOREJO, Gresik	-7.34418	112.58730	6	
+Perumahan Denaila	Jl. Raya Mojosarirejo, Dusun Sumput, Mojosarirejo, Kec. Driy, Gresik	-7.34971	112.59608	6	
+Perumahan Gading Intan	Jl. Gading Intan, b5 no. 27Perum, Gresik	-7.34684	112.59538	6	
+Perumahan Denaila vilage	Gresik	-7.34475	112.59519	5	
+Perumahan	De naila village, The fazza, Blok Dv6 No.11, Gresik	-7.34541	112.59551	5	
+De Naila Village	Jl. Raya Mojosarirejo, Gresik	-7.34530	112.59559	5	
+Gading Intan Driyorejo Gresik	mojosarirejo Driyorejo Gresik	-7.35091	112.58933	5	
+Pondok Pesantren Utrujjah Sidoarjo	Desa Mergosari Kecamatan Tarik Kabupaten Sidoarjo, Gresik	-7.34418	112.58730	5	
+Morse RPC	Jl. Cemp. No.C4 No.18, Gresik	-7.35450	112.59067	5	
+Yayasan Mi Darul Ulum	Ds Mojosari Rejo, Gresik	-7.35005	112.59629	5	
+rooftop hidroponik tanjungan	Gresik	-7.35310	112.59673	5	
+Rooftop hidroponik tanjungan	tanjungan driyorejo gresik	-7.35641	112.59100	5	
+Perumahan Graha Mutiara Indah	Perumahan Graha Mutiara Indah, Gresik	-7.34848	112.59222	5	
+Panggon'E Panganan	griya kencana 2L-78, Mojosarirejo - Driyorejo, Gresik	-7.34332	112.59013	5	
+Panggon'E Panganan	Jalan Mojosarirejo V 78, Gresik	-7.35070	112.59988	5	
+Blessing Fish	Perumahan Graha Mutiara Indah No.B - 8/11, Gresik	-7.34659	112.59211	5	c
+Toko Ahizam	Jl. Tanjungan, RT.02/RW.01, Gresik	-7.35436	112.59933	5	c
+Dongek Warkop	Desa Mojosarirejo RT 07 RW02, Driyorejo, Gresik	-7.34972	112.59327	5	c
+Galih Snack	Jl. Perum Griya Kencana Blok III J/Nmr : 01, RT.07/RW.08, Gresik	-7.34453	112.58813	5	
+Strike Angler	Jalan Mojosarirejo, Gresik	-7.35151	112.59859	5	
+Perum Griya Kencana Sektor 2/M.10	Jl. Perum Jl. Griya Kencana Sektor 2 No.M 10, Gresik	-7.34207	112.59119	5	
+Bengkel jok mobil motor	Tanjungan rt1 rw1, Gresik	-7.35572	112.58322	5	
+FATIMAH BATIK Colections	Jalan Mojosarirejo 4, Gresik	-7.35032	112.59522	4	
+Graha Tanjungan Asri	perumahan graha tanjungan asri, Gresik	-7.35622	112.59116	4	
+Warkop Yek	Jl. Raya Mojosarirejo, Gresik	-7.35144	112.59956	4	c
+Kedai Mi'ucu	Ds. Tanjungan Rt. 08 Rw. 01, Gresik	-7.35160	112.59747	4	c
+Warkop Bonek 1927	Jalan Tanjungan No.1, RT009/RW002, Driyorejo, Gresik	-7.35383	112.59402	4	c
+Unis Pizza and Burger	Perumahan Graha Tanjungan Asri 1, Gresik	-7.35538	112.59056	4	f
+Fiqojaya	graha mutiara indah mojosarirejo-Driyorejo, Gresik	-7.34754	112.58989	4	
+Toko Arifin	No. 52, Perum Griya Kencana Blok 3 S, Gresik	-7.34421	112.58887	4	
+Warkop podo Moro	driyorejo, Gresik	-7.35190	112.59600	4	c
+Indah Store	RT.08/RW.01, Gresik	-7.35169	112.59756	3	
+Salon Moedy	1K No, Jl. Perum Griya Kencana No.1, Gresik	-7.34387	112.58815	3	
+Joglo Coffee	Jalan Mojosarirejo IV 6, Gresik	-7.35054	112.59548	3	s
+gubukfarm	Perumahan Graha Mutiara Indah 11, Gresik	-7.34889	112.59406	3	f
+Rindu Store	Jl. Perum Griya Kencana Kel No.31-32 II J, Gresik	-7.34292	112.59094	3	
+Rafael Wedding Galery	Gresik	-7.35035	112.59359	3	
+Azahra Collection	Perumahan Graha Tanjungan Asri 31, Gresik	-7.35596	112.58966	3	
+NIKIMURA Online Store	Perum. Graha Tanjungan Asri Blok B1 no. 19, Gresik	-7.35621	112.58987	3	
+Pranajiwa Spiritual Healing	Jl. Raya Mojosarirejo, RT.08/RW.03, Gresik	-7.34916	112.59595	3	
+Kemiily Education	Perumahan Gading Intan Blok D1 No 3, Jalan Mojosarirejo, Gresik	-7.35177	112.59644	3	

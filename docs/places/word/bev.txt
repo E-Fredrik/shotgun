@@ -1,0 +1,38 @@
+Wood Eatery - Food , Beverages n Ice Cream	Jalan Buring 7, Malang	-7.97238	112.62727	9	f
+Zee Food and Beverage	Jl. Sikatan No.363, Bojonegoro	-7.17497	112.00036	9	f
+Mungil Ice And Beverages	Jl. Dr. Sutomo No.16-17, Malang Kabupaten	-7.82828	112.69821	9	f
+D'moro Coffee and Beverages	Jalan Karang Pandan-Ngargoyoso, Karanganyar	-7.61541	111.08248	9	c
+AMY KITCHEN Food And Beverage	Tamanarum, Parang, Magetan	-7.74541	111.33276	9	f
+Sakala Coffee and Beverages	Jl. Untung Suropati No.87, Grobogan	-7.08968	110.90884	9	c
+Blues Barbershop and Beverage	Jl. Sumatra No.176, Blitar	-8.10909	112.17202	9	
+Warung Mbok Sul (WSL) - Food & Beverages Lumajang	Jl. Brigjend Slamet Riyadi No.99, Lumajang	-8.12413	113.21645	9	f
++62 Food and Beverage	Jl. Kig Raya Selatan IV No.6, Gresik	-7.16026	112.63166	9	f
+Kopi Konnichiwa Beverly	Apartement Taman Beverly Ruko, Jl. Mayjen HR. Muhammad No.49, Surabaya	-7.28611	112.69671	8	c
+Pitono Store,food and beverage	Jalan HOS Cokroaminoto 87, Kediri	-7.82283	112.02162	8	s
+Markipats Food and Beverage	Jl. Letkol Slamet Wardoyo No.13, Lumajang	-8.13742	113.20969	8	c
+Ciayoo Food and Beverage	Jl. Kenjeran No.465 Blk. A, RT.004/RW.15, Surabaya	-7.24813	112.77946	8	f
+Fariz Snack and Beverages	Jl. Rajawali No.967, Magetan	-7.59818	111.43896	8	f
+YKN Food & Beverage	Jalan Delta Mandala II No.78, Semawalang, Semambung, Kecamat, Kabupaten Sidoarjo	-7.37450	112.74480	8	
+14g Coffee - Beverly, Pakuwon City	Pakuwon City, Ruko Beverly RL5 No.15, Surabaya	-7.26043	112.80962	7	c
+NOMU 9 Bites & Beverages	Jalan Pandan No.6, Malang	-7.97390	112.61806	7	c
+HoYa Food & Beverage	Jl. Surodinawan No. 145, Selatan Kantor DPRD Kota Mojokerto, Kecamatan Prajurit Kulon	-7.48849	112.42165	7	f
+KAPULUS FOOD & BEVERAGES	Jalan Dr. Ir. H. Soekarno No. 222, Surabaya	-7.32371	112.78066	7	c
+PT. Massa Makmoor Food Beverage	Jl.Menanggal V/4, Surabaya	-7.34343	112.72673	7	f
+Beverly Hills Studio	Jl. Kalimantan 3, Malang	-8.00921	112.62250	7	
+Beverly Shopping Arcade	East Coast Park, Surabaya	-7.26060	112.80964	7	s
+Apartment Taman Beverly	Jl. Mayjen HR. Muhammad No.49-55, Surabaya	-7.28597	112.69685	7	
+PT Suntory Garuda Beverages	Jl. Kembang Joyo No.53, Pati	-6.74758	111.04597	7	
+Garasi Food And Beverage	Demangan, RT.1/RW.8, Sukoharjo	-7.68753	110.85977	7	f
+LH Food and Beverage	Jalan Jongbiru 39, Kediri Kabupaten	-7.78695	112.01049	6	
+KONG_Bread_n_Beverages	Jalan Borobudur 71, Malang	-7.94051	112.63873	6	c
+KONG_Bread_n_Beverages	Jalan Borobudur 71, Malang	-7.93678	112.63796	6	c
+Ngopi Liar Food and Beverage	Tuban	-7.05794	112.01164	6	c
+Handlebar coffee and beverage	Jalan Rembuksari 50, Malang	-7.93848	112.62724	6	c
+Sasimaku Food & Beverages	Jalan Kapten Ramli 45, Bojonegoro	-7.14484	111.87733	6	
+Sinder Coffee and Beverage	Karanganyar	-7.58972	111.09551	6	c
+Beverly Hills Studio	Jalan Kalimantan 3, Malang Kota	-7.99140	112.62458	5	
+PT Synergis Beverage Indonesia	Jalan Raya Pacet 3, Mojokerto Kabupaten	-7.65865	112.53773	5	
+Sandiva Gallery Food and Beverages	Jalan Kertanegara Barat 4, Malang	-7.88737	112.66296	5	c
+KENZU Food And Beverage	Jl. Pramuka No.29, Malang Kabupaten	-7.84054	112.69919	5	c
+Rotasi Space and Beverage	Jl. Kayen - Tambakromo, Pati	-6.88311	111.03077	5	c
+Rakki Beverage	Jalan Gubernur Sunandar 24, Sidoarjo	-7.40323	112.57795	5	

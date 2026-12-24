@@ -1,0 +1,11 @@
+Rumah Makan Banyumili	Jl. Tirto Mudo, Magetan	-7.63078	111.28003	9	f
+Warung Kampoeng Bu Joko	Jalan Ring Road No.Barat, Magetan	-7.63093	111.29691	8	f
+Koinesti Koi Magetan	Jl. Tirto Mudo, Magetan	-7.63055	111.28171	8	
+TB Manfaat	Jl. Ring Road Dsn. Ngesri, RT.01/RW.01, Magetan	-7.63183	111.29295	8	
+Kali Ngancar	Magetan	-7.62333	111.28751	7	
+Warung Kampung Panekan (Patung Kelinci)	Magetan	-7.63093	111.29687	7	f
+Dholpin Cell	Terung	-7.63119	111.29407	5	
+Tanjung Photograph	Jalan Ring Road Tanjungsari RT.3/RW.1, Magetan	-7.63121	111.29796	5	
+Masjid Baitus Suyuthi	Magetan	-7.63088	111.29582	5	m
+Laundry Berkah Rapi	Jalan Dusun, RT.03/RW.01, Magetan	-7.63109	111.29882	3	
+Putra Jaya Cafe	Magetan	-7.63080	111.28020	3	c

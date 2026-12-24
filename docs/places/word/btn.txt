@@ -1,0 +1,137 @@
+Bank BTN	Jl. Pemuda No.50, Surabaya	-7.26485	112.74613	9	a
+Bank BTN Kantor Kas Benowo	Jl. Raya Benowo No.12, Surabaya	-7.23489	112.61177	9	a
+BTN KCP Negara	Jalan Gusti Jl. Ngurah Rai, Jembrana	-8.36078	114.63195	9	a
+BTN KC Banyuwangi	Jl. Brawijaya. B1-B2 Sobo, Banyuwangi	-8.23462	114.35667	9	a
+Bank BTN KCP Mulyosari	Jl. Raya Mulyosari No.82 82A, Surabaya	-7.26282	112.79543	9	a
+Bank BTN KCP Ponorogo	Jalan Soekarno Hatta, Banyudono, Kec. Ponorogo	-7.85819	111.46886	9	a
+Bank Btn	Jalan Panglima Sudirman, Indonesia, Banyuwangi	-8.21559	114.37019	9	a
+BTN KCP Wonogiri	Jl. Jend. Sudirman No.148, Wonogiri	-7.82323	110.92155	9	a
+BTN KCP Pamekasan	Jl. Stadion No.53, Pamekasan	-7.15879	113.48708	9	a
+Bank BTN Malang	Jl. Ade Irma Suryani No.2, RW.4, Malang Kota	-7.98494	112.63010	9	a
+BTN Kankas Situbondo	Jalan Diponegoro 125, Situbondo	-7.70926	114.00961	9	a
+BTN Bank Branch Office Bangkalan	Jl. Raya Teuku Umar No.16, Bangkalan	-7.04029	112.73962	9	a
+BTN KCP Tulungagung	Panglima Sudirman Trade Center, Komplek Pertokoan Jl. Hasanu, Tulungagung	-8.05599	111.90655	9	a
+Bank BTN Trenggalek	Jl. Panglima Sudirman, Trenggalek	-8.05033	111.70896	9	a
+Bank BTN	KCP Palur, Karanganyar	-7.57056	110.87615	9	a
+Bank BTN	Jalan Ngiden Semolo, Indonesia, Surabaya	-7.29654	112.77094	9	a
+BTN KC Mojokerto	Jl. Mojopahit No.130-134, Mojokerto Kota	-7.46718	112.43188	9	a
+Bank BTN Jombang	Jombang	-7.53076	112.22974	9	
+Bank BTN Syariah Kantor Layanan Syariah Sawojajar	Jalan Danau Toba 16, Malang	-7.97980	112.65786	9	a
+Bank BTN Cabang Sidoarjo	Jl. Ahmad Yani No.15, Sidoarjo	-7.44579	112.71939	8	a
+BTN KC Jember	Jl. Ahmad Yani, Jember	-8.16969	113.70305	8	a
+BTN KCP Jombang	Jl. KH. Wahid Hasyim No.79, Jombang	-7.54850	112.23652	8	a
+Bank BTN Cabang Malang	Jalan Ade Irma Suryani, Malang Kabupaten	-7.92629	112.59038	8	a
+BTN KCP Kamal	Jl. Jend. A. Yani, Bangkalan	-7.12530	112.71935	8	a
+Bank BTN Kantor Kas Waru	Rukopi Coffee Tea Co Working Space, Jalan Raya Waru 11, Sidoarjo	-7.37349	112.73093	8	a
+BTN KC Gresik	Pertokoan Multi Sarana Plaza, Komplek Jl. Gubernur Suryo No., Gresik	-7.15128	112.64754	8	a
+Bank BTN KC Madiun	Jl. Dr. Sutomo No.38, Madiun	-7.62404	111.52397	8	a
+Bank BTN KCP Syariah Probolinggo	Ruko Grand Soetta, Jl. Soekarno - Hatta No.Kav 1, RW.2, Probolinggo	-7.75337	113.20966	8	a
+Bank BTN Branch Surabaya Bukit Darmo	Jl. Mayjen HR. Muhammad No.399, Surabaya	-7.28607	112.70029	8	
+Bank BTN Kantor Layanan Ebatarapos	Jl. Jawa No.42, Surabaya	-7.27386	112.75059	7	a
+BTN KC Kediri	Jl. Diponegoro No.22 - 24, Kediri Kota	-7.81136	112.01321	7	a
+BTN KCP Ngawi	Jl. Yos Sudarso No.59, Ngawi	-7.40859	111.44353	7	a
+Bank Btn	Jalan Pemuda, Indonesia, Surabaya	-7.28877	112.64752	7	
+Bank BTN	Jl. A.Yani Timur No.7C, Kediri Kabupaten	-7.76814	112.19668	7	a
+Bank BTN Madiun Cs_083187065050	Jl. Dr. Sutomo No.38, Madiun	-7.63215	111.53094	7	a
+Bank BTN Cabang Madiun Cs_083187065050	Jl. Dr. Sutomo No.38, Madiun	-7.62555	111.56304	7	a
+Bank BTN Nganjuk Cs_083187065050	Jl. Ahmad Yani No.340, Nganjuk	-7.61062	111.90031	7	a
+Bank BTN Kantor Cabang Unibraw Cs_083187065050	Jl veteran, Ketawanggede Lowokwaru, Malang	-7.95431	112.61544	7	a
+Bank BTN Cs_083187065050 Kantor Kas Kawi	Jl. Kawi Atas No. 36A, Malang	-7.97574	112.62021	7	
+BTN KCP - Jombang | O83187065050	Jl. KH. Wahid Hasyim No.79, Jombang	-7.54351	112.24242	7	a
+BTN Cs_083187065050	Jl. KH. Wahid Hasyim, jombang	-7.54034	112.23806	7	
+BTN Branch Mojokerto	Jalan Mojopahit 146, Mojokerto	-7.46718	112.43188	7	a
+BTN Mojokerto Cs_083187065050	Jl. Mojopahit No.130-134, Sentanan, Mojokerto	-7.46723	112.43216	7	a
+BANK BTN KCP PATI Cs_083187065050	Jalan P. Sudirman No. 88, Pati	-6.75212	111.03436	7	
+Bank BTN Bojonegoro Cs_083187065050	Jl. Panglima Sudirman No.33, Klangon, bojonegoro	-7.16282	111.88501	7	a
+Bank BTN Syariah	jalan Ade irma suryani no.2-4, Malang	-7.98463	112.63018	7	
+Bank BTN Cs_083187065050	KCU Malang	-7.98458	112.63015	7	a
+BTN Syariah Ade Irma Suryani Cs_083166524601	Jl. Ade Irma Suryani 2-4, Malang	-7.98455	112.63027	7	a
+Bank BTN KCP Pati Cs_083187065050	jl. Panglima Sudirman No. 88, Pati	-6.74640	111.03642	7	a
+Bank BTN Mojokerto Cs_083187065050	Jl. Mojopahit No.130-134, Mojokerto	-7.46771	112.43974	7	a
+Bank BTN Kantor Kas Sawojajar Cs_083830504479	Jl. Danau Toba No.1, Malang	-7.98009	112.66167	7	a
+BTN KCP Pasuruan - Cs_083187065050	Jl. Panglima Sudirman No.14, Pasuruan	-7.64972	112.90100	7	a
+Bank BTN Ruko Citra City Cs_083187065050 Resident Sarirogo	Jln . Sarirogo . Sidoarjo	-7.42152	112.68920	7	a
+Bank BTN Cs_083187065050 cabang Sidoarjo	Jalan Gubernur Suryo, Sidoarjo	-7.44580	112.71918	7	
+Bank BTN Cab. Sidoarjo Cs_083187065050	Jl. A. Yani No. 15, Sidoarjo	-7.45351	112.71125	7	a
+Bank BTN Surabaya | Cs_083187065050	Jl. Pemuda No.50, Surabaya	-7.43901	112.69600	7	a
+Bank BTN sidoarjo Cs_083187065050	Jl. Ahmad Yani No.15, Sidoarjo	-7.49165	112.72655	7	a
+Bank BTN Cs_083187065050	CS☎️08568336463 KCP Tandes, Surabaya	-7.26033	112.66675	7	a
+Bank BTN Cs_083187065050	Bukit Darmo Boulevard No. 10B, Surabaya	-7.28396	112.68251	7	a
+BTN KCP Surabaya Bukit Darmo Cs_083187065050	Jl. Mayjen HR. Muhammad No.399, Surabaya	-7.29187	112.71693	7	a
+Bank BTN Lamongan Cs_083187065050	Jl. Veteran Banjarmendalan Lamongan	-7.11359	112.42429	7	a
+Bank BTN Cabang Gresik Cs_083187065050	Jl. Gubernur Suryo No.1, Gresik	-7.15534	112.64510	7	
+bank btn manukan Cs_083187065050	Jl.manukan Lor, Surabaya	-7.25874	112.66904	7	a
+Bank BTN Gresik Cs_083187065050	Jl. Gubernur Suryo, Gresik	-7.15126	112.64752	7	a
+BTN Cabang Gresik Cs_083187065050	Jl. Gubernur Suryo, Gresik	-7.25762	112.52168	7	a
+BTN Jemursari Cs_083187065050	Jl. Jemursari, Surabaya	-7.32282	112.74252	7	a
+Bank BTN mulyosari Cs_083187065050	Jl. Raya Mulyosari No.82 82A, Kalisari, Surabaya	-7.32147	112.79115	7	a
+Bank BTN Waru Cs_083187065050	Jl. Ahmad Yani, Sidoarjo	-7.36462	112.72601	7	a
+BTN Gresik - 083187065050	Jl. Gubernur Suryo No.1, Gresik	-7.26390	112.74166	7	a
+BTN (Bank Tabungan Negara) - Cs-O83187065050	KCP PROBOLINGGO	-7.75262	113.20310	7	
+BTN Syariah KCPS Surabaya Bukit Darmo Cs_083166524601	Jl. Bukit Darmo Boulevard No.10B, Surabaya	-7.26328	112.72208	7	
+BTN Cab Probolinggo Cs_O83830504479	Jl.Soekarno Hatta, Probolinggo	-7.75382	113.19495	7	a
+BTN Cabang Surabaya - 083187065050	Jl.Pemuda 50 Surabaya	-7.26501	112.74581	7	
+Bank BTN Kamal Cs_083187065050	Jl. Jend. A. Yani, Perumahan Telang Inda, Bangkalan	-7.12498	112.71937	7	a
+Bank BTN Bondowoso	Jalan Ahmad Yani, Bondowoso	-7.91453	113.82055	7	a
+Bank BTN Tulungagung Cs_083187065050	☎️083187065050 Panglima Sudirman Trade Centre, Jl. S. Hasanu, Tulungagung	-8.05695	111.90501	7	
+Bank BTN Cs_083187065050 (Cab. Sukun)	Jl. S. Supriadi (depan Samsat), Malang	-8.02156	112.62333	7	a
+Bank BTN KCP Jember - 083187065050	Jl. Ahmad Yani, Kp. Using, Kepatihan, Jember	-8.05589	113.83521	7	a
+Bank BTN Cs_083187065050	KCP Ponorogo	-7.86634	111.46373	7	a
+Bank BTN Kantor Kas Mrican Cs_083187065050	Jl. Gatot Subroto No. 245, Kediri	-7.78901	112.00146	7	
+BTN Kantor Cabang Kediri	Jalan Diponegoro 22, Kediri	-7.81136	112.01321	7	a
+Bank BTN KC Kediri - 083187065050	Jl. Diponegoro No.22 - 24, Kediri	-7.81304	112.01077	7	a
+Bank BTN Kediri Cs_083187065050	☎️083187065050 Jalan Diponegoro, Kediri	-7.81134	112.03918	7	a
+Bank BTN Tasikmadu Cs_083187065050 Karanganyar	Jl. Lawu, Pandes, Papahan, karanganyar	-7.58729	110.94862	7	
+Layanan BTN Magetan Cs_083187065050	CS☎️083187065050	-7.65435	111.33254	7	a
+Bank BTN Madiun Cs_083187065050	Jl. Dr. Sutomo No.38, Kartoharjo, Madiun	-7.63361	111.51699	7	a
+Bank BTN	KCP Universitas Airlangga Kampus B, Surabaya	-7.27103	112.75996	7	a
+Bank BTN KC Banyuwangi Cs_083187065050	Jl. Brawijaya, Banyuwangi	-8.20750	114.36482	7	a
+Bank BTN Kantor Kas Sampangan Cs_083187065050	Jl. Kelud Raya Gajahmungkur, Semarang	-7.55820	110.85600	7	a
+Bank BTN KCP Banyuwangi - 083187065050	Jl. Brawijaya. B1-B2 Sobo, Banyuwangi	-8.20393	114.37597	7	
+Bank BTN KC Banyuwangi Cs_083187065050	Jl. Brawijaya, Banyuwangi	-8.29486	114.30925	7	a
+Bank BTN Jember Cs_083187065050	Jalan Jenderal Ahmad Yani No. 5, Jember	-8.16997	113.70303	7	a
+Bank BTN Suramadu Cs_083187065050	Jl. Kedung Cowek 161A, Surabaya	-7.23852	112.77029	7	a
+BTN Branch Jember	Jalan Ahmad Yani, Jember	-8.16969	113.70305	7	a
+Perum BTN Tlogo Kec. Kanigoro Kab. Blitar	BTN TLOGO PERMAI BLOK I NO 6 TLOGO, Blitar Kabupaten	-8.12531	112.19444	7	
+Bank BTN Cabang Negara	Jalan Gusti Jl. Ngurah Rai, Jembrana	-8.36081	114.63200	7	a
+BTN Berbak Sembilang	Jambi	-6.92643	113.77441	7	
+BTN KCP Mayjen Sungkono	Ruko Darmo Park 1, Jl. Mayjen Sungkono No.5 Blk 4A, Surabaya	-7.29134	112.71803	7	a
+Bank BTN Kantor Kas Lamongan	Jalan Veteran 64, Lamongan	-7.12184	112.42196	7	a
+BTN KCP Genteng	Ruko Diponegoro, Jl. Diponegoro Blok A3, Banyuwangi	-8.36479	114.14716	6	a
+BTN KCP Bojonegoro	Jalan Gajah Mada, Bojonegoro	-7.16283	111.88511	6	a
+Bank BTN Waru	Jalan Jenderal Ahmad Yani 15, Sidoarjo	-7.36848	112.72873	6	a
+Bank BTN Kantor Cabang Pembantu UNESA	Unesa, Surabaya	-7.31299	112.72839	6	a
+Bank BTN KCP Karanganyar	Jl. Lawu, Karanganyar	-7.59194	110.93550	6	a
+Masjid Al Ikhlas BTN Asabri Gedog	Jl. Sriti, Blitar	-8.09299	112.18564	6	
+BTN KCP Pasuruan	Jl. Panglima Sudirman No.14 A, Pasuruan	-7.64895	112.90183	6	a
+BTN Syariah Cabang Malang	Jalan Bandung 40, Malang Kota	-7.95701	112.62270	6	a
+Bank BTN Branch	Jalan Raya Kalirungkut 155, Surabaya	-7.31897	112.76988	6	a
+Perumahan BTN	Ngumpak Dalem, Bojonegoro	-7.19517	111.86653	6	
+Bank BTN Syariah	Jalan Panglima Sudirman, Pasuruan	-7.65498	112.89838	6	a
+BTN KCP Sumenep	Jl. Trunojoyo No.140, Sumenep	-7.01496	113.85857	6	a
+BTN KCP Mojosari	Mojokerto Kabupaten	-7.51453	112.55579	6	a
+BTN Syariah	Jl. Panglima Sudirman No.57, Gresik	-7.16461	112.65510	6	a
+BTN KCP Nganjuk	Jl. Ahmad Yani No.340, Nganjuk	-7.61290	111.89864	6	a
+BTN Wisma Indah	Jl. Ir. Soekarno, Blitar	-8.09262	112.17278	5	
+Btn Kk Mastrip	Madiun	-7.63215	111.53094	5	a
+Bank BTN KCP Bubutan	Jl. Bubutan No.20 C Kav. J. 16-22, Surabaya	-7.25497	112.73429	5	a
+BTN Syariah ngagel	Ruko Rmi 27, Surabaya	-7.29390	112.76046	5	
+Pos Pemantauan BTN Bromo Tengger Semeru Tumpang	tumpang, Malang	-8.01807	112.76219	5	
+BTN Asabri Blok T No. 12 Gedog	BTN Asabri, Gedog, Blitar	-8.11534	112.17512	5	
+Pos Pemantauan BTN Bromo Tengger Semeru Tumpang	tumpang, Malang	-8.01967	112.76516	5	
+Perum. BTN Rejomulyo	Jl. Kapten Tendean, Kediri Kota	-7.85130	112.02754	5	
+BTN Rejomulyo I	Jl. Rejomulyo 1 No.21, Kediri Kota	-7.85215	112.02933	5	
+Bank BTN Kantor Kas Singosari	Jalan Panglima Sudirman 148, Malang Kabupaten	-7.89856	112.66421	5	a
+BTN KCP Probolinggo	Jl. Soekarno - Hatta Ruko No.249 Blk D-E, Probolinggo	-7.75410	113.19519	5	a
+Perumahan BTN Jl. Anggur	Jl. Anggur Blok B No. 13B, Malang Kota	-7.98092	112.61330	5	
+BTN KCP Babatan Wiyung	Jl. Raya Menganti No.11 Kav. 4, Surabaya	-7.31025	112.67865	5	a
+Bank BTN	JL diponegoro, Kediri Kabupaten	-7.77785	112.08305	5	a
+BTN_Scooter	semo rt002/001. kel. sembukan. kec. sidoharjo. kab. wonogiri	-7.89234	111.04716	5	
+Bank BTN bkln	Tengku umar, Surabaya	-7.04427	112.73627	5	a
+Bank BTN	Jalan Tanjung Raya 51, Madiun Kota	-7.63972	111.54734	5	a
+BTN KCP Jemursari	Jl. Raya Jemursari No.76 Blk B, Surabaya	-7.32295	112.74272	5	a
+BTN KCP Pati	Jl. Jenderal Sudirman No.88, Pati	-6.75206	111.03499	5	a
+Bank BTN	Jalan Pahlawan, Kenayan, Kec. Tulungagung	-8.04367	111.91046	5	a
+BTN KCP Sukun	Jl. Kebonsari No.10A, Malang Kabupaten	-8.01889	112.61977	5	a
+Bank BTN Kantor Kas Suramadu	Jalan Kedung Cowek 161, Surabaya	-7.22675	112.77452	5	a
+BTN KCP Bondowoso	Jl. Ahmad Yani, Bondowoso	-7.91453	113.82055	5	a

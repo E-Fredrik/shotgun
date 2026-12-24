@@ -1,0 +1,14 @@
+M2M Mantup	Jl. Raya Mantup No.KM.20 No.102, Lamongan	-7.27422	112.35606	9	f
+M2M Indonesian Fast Food	JL KH Jl. KH. Moh. Kholil, Bangkalan	-7.03382	112.74418	9	f
+M2M Bangil	Jalan Ahmad Yani 21, Pasuruan Kabupaten	-7.59783	112.78130	9	f
+M2M Mart	Jalan Merak Slawu, Jember	-8.15540	113.69146	9	f
+M2M Indonesian Fast Food	Jalan Pahlwan 06, Sidoarjo	-7.44958	112.70751	9	f
+Warkop M2M	Jl. Gempol - Mojokerto RT 2 RW 1, Watukosek,, Gempol, Pasuruan	-7.56905	112.67249	8	c
+Toko M2M Collection	Jl. Raya Wates, Gresik	-7.26785	112.44683	8	
+M2M Mlaten	Jalan Raya Sambiroto, RT.4/RW.4, Mojokerto	-7.52898	112.46295	7	f
+M2m Sepanjang Taman	jl raya ngelom sepanjang, Sidoarjo	-7.35009	112.69147	7	f
+M2M Indonesian Fastfood	Jl. Raya Pamekasan - Sumenep	-7.02707	113.85424	6	f
+M2M Wonoayu	Jl. Raya Lebo No.11, RT.03/RW.01, Sidoarjo	-7.44830	112.66399	6	f
+M2M Mojosari	Jl. Masjid, Mojokerto Kabupaten	-7.51992	112.55885	6	f
+M2M Fast Food	Lamongan City, Jalan Veteran	-7.11766	112.42247	5	f
+M2M	my, Jl. Bhayangkari No.999, Sidoarjo	-7.53947	112.68228	5	f

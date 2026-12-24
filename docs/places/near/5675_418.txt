@@ -1,0 +1,11 @@
+Oshin Salon	Unnamed Road, Jember	-8.36251	113.50125	9	
+Warung Damai Cak Jumari	Jl. Puger - Wuluhan, Jember	-8.36165	113.51711	8	c
+Puskesmas Lojejer	Jl. Teuku Umar No.2, Jember	-8.36375	113.50191	8	
+Masjid Al-Hasyimi dan PP Al-Ittihad	Dusun Kepel Desa Ampel Kec. Wuluhan	-8.36173	113.51518	6	m
+SDN Tamansari 01	Jalan Lojejer No 04, Jember	-8.36953	113.50324	5	
+Warkop Mbah Tro	Jember	-8.36385	113.51202	5	c
+SDN Ampel 01	Jember	-8.36498	113.51532	5	
+PandeCell	Jember	-8.36152	113.51568	4	
+SDN Lojejer 02	Jember	-8.36091	113.50056	4	
+Warcop Novi Kepel	Jember	-8.36238	113.51288	4	c
+Wiwik Sate	Jl. Raya Lojejer No.2000, Jember	-8.36278	113.51117	3	f

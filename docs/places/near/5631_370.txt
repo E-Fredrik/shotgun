@@ -1,0 +1,53 @@
+Durans Gym	Jalan duran rt1 rw2 desa, Sidoarjo	-7.41009	112.63210	9	
+Nayamul Ayam Panggang Hj Lim	Jl. Raya Becirongengor, RT.2/RW.2, Sidoarjo	-7.41371	112.63627	9	f
+Tama Coffee	Jl. Raya Pendem, Sidoarjo	-7.41057	112.62727	9	c
+Warkop Centini	Jl. Raya Becirongengor, RT.02/RW.02, Sidoarjo	-7.41364	112.63620	8	c
+Masjid Ciro	Becirongengor, Wonoayu, Sidoarjo	-7.41286	112.63566	8	m
+Warkop 88	Jl. Raya Pendem, Sidoarjo	-7.41070	112.62804	8	c
+Warkop Kanggo Riko	Jl. Raya Pendem, RT.1/RW.2, Sidoarjo	-7.41143	112.62896	8	c
+Sabilul Ulum Al-Hidayah	Jl. Manggis, RT.004/RW.002, Sidoarjo	-7.40886	112.63132	8	
+Baso Aci Maz Food Amalia	ds karangpuri rt 04 rw 02 kec wonoayu sidoarjo jatim	-7.40480	112.63145	8	
+Tkq/tpq "nuruddin" Kemalangan, Plaosan	Jalan Desa Tropodo 2, Sidoarjo	-7.41777	112.62405	8	
+Candi Dermo	RT.04/RW.03, Sidoarjo	-7.40760	112.62007	8	m
+Ayam Panggang Beciro	Ciro, Sidoarjo	-7.41354	112.63606	8	f
+Toko Jilbab Putri Muslimah	Jl. Raden wijaya ngengor 1/3 becirongengor wonoayu sidoarjo	-7.41363	112.63673	8	
+Zhap Laundry Express	raya pendem, sidoarjo	-7.41097	112.62833	7	
+Mitra Shopee Hafella " Syafiq	Duran karangpuri RT 04 RW 01 Samping agen sosis " Cholis Jay, Kecamatan Wonoayu	-7.41193	112.63281	7	
+RA Blangkon	Sampuri RT5 RW3 Karangpuri Wonoayu Sidoarjo, Kecamatan Wonoayu	-7.40736	112.63219	7	
+Bakso Solo Duran	Bakso Solo Duran, Sidoarjo	-7.41037	112.63191	7	f
+Warung Nayamul	Becirongengor Wonoayy, Sidoarjo	-7.41369	112.63634	7	f
+Sapi Surabaya Sidoarjo ELZAM	Becirongengor sebelah masjid baiturrahim dsn ngengor, Sidoarjo	-7.41363	112.63673	7	
+Cuci Mobil Hidrolis Hafella	Duran Karangpuri (Depan Alfamart Duran), Sidoarjo	-7.41311	112.63312	7	
+SMP Islam Insan Kamil Annahdliyah	Duran Rt04/ Rw02, Sidoarjo	-7.40892	112.63138	7	
+Perum Bumi Indah Sentosa	Jl. Bumi Indah Sentosa, RT.18/RW.04, Sidoarjo	-7.40086	112.63651	7	
+Merpati Plastik	dusun Beciro Rt 03 Rw 02 Beciro Ngengor, Sidoarjo	-7.41429	112.63892	6	
+Waroeng Bimo	Wonoayu, Sidoarjo, Indonesia	-7.41139	112.62751	6	f
+Alfamart	Jalan Satria Raya, Babakan, Sidoarjo	-7.41318	112.63306	6	s
+Rumah Sehat Yudhistira	RT.02/RW.02, Sidoarjo	-7.41573	112.63581	6	
+Angkringan Mangpin	RT.01/RW.01, Sidoarjo	-7.41363	112.63361	6	c
+KB/RA Nurul Falah	Sidoarjo	-7.40794	112.63222	6	
+SDN Karangpuri 2	Sidoarjo	-7.41331	112.63200	6	
+Crowded Store Distro	Becirongengor desa ngengor Rt3/Rw3 wonoayu-Sidoarjo	-7.41363	112.63673	6	
+Sogol Diesel	Plaosan Wonoayu, Sidoarjo	-7.41348	112.62695	5	
+Cv.Maz Foo Amalia	Sidoarjo	-7.40897	112.63158	5	
+Bidan Mega	Unnamed Road, Sidoarjo	-7.40989	112.63334	5	h
+Gok Kopi	Jl. Beciro No.2, Sidoarjo	-7.41358	112.63537	5	c
+Ikan Bakar Cak Gundul	Jalan Duran Jl. Raya Karang Puri, RT.03/RW.02, Sidoarjo	-7.41047	112.63220	5	f
+Thalitaservice	Jalan Raya, Sidoarjo	-7.41016	112.62713	5	
+Sdn Karang Puri 1	Sidoarjo	-7.40434	112.63248	5	
+Nirwana Musik	Jl. Raya Karang Puri, Sidoarjo	-7.40781	112.63290	5	
+Pempek Kiyya	Rt03/Rw03. Dsn. Candi. Ds. Candinegoro Candi, Sidoarjo	-7.40674	112.62090	4	f
+Ponpes MANBAUD DALALAH	Karangpuri, Sidoarjo	-7.40747	112.62935	4	m
+Masjid Jami' Mojosari	Jalan Masjid, Sidoarjo	-7.40241	112.63577	4	m
+Kitat Mas Bird Farm	Jl. Raya Karang Puri, Sidoarjo	-7.40770	112.63229	4	
+Sate Kambing Cak Karno	Jl. Raya Karang Puri, Sidoarjo	-7.41260	112.63189	4	f
+Tahu Campur dan Soto Daging Wong Suroboyo	Jl. Raya Becirongengor No.6, Sidoarjo	-7.41377	112.63829	4	f
+Kantor Pos Beciro	Sidoarjo	-7.41430	112.63558	4	
+Bengkel Las Abi Jaya Teknik	RT.03/RW.01, Sidoarjo	-7.41116	112.63811	4	
+Drajat Farm	Karangpuri, Rt2 Rw4, Jl. Karangnongko, Sidoarjo	-7.40249	112.63467	3	
+Camilan cua karangpuri wonoayu	Sidoarjo	-7.40501	112.63087	3	f
+Cuci Motor Anugrah	No, Jl. Raya Karang Puri No.7000, Sidoarjo	-7.40862	112.62160	3	
+Sayudi Galaxy Property	Beciro RT.04, RW.01, Sidoarjo	-7.41329	112.63873	3	
+Rujak cingur BU KOYIM	Karang Nongko, Sidoarjo	-7.40507	112.63555	3	f
+Anna property	Wonoayu, Sidoarjo, Indonesia	-7.41139	112.62751	3	
+myminols.idd	Jalan Soponyono 1, Sidoarjo	-7.41917	112.62492	3	

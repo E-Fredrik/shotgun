@@ -1,0 +1,39 @@
+Koenig BMW Surabaya	Jl. Raya Satelit Sel. No.IN 37, Surabaya	-7.26866	112.69231	9	
+Bengkel BMW N Motor	Jl. Bungurasih Bar. No.23, Sidoarjo	-7.35179	112.71856	9	
+Bengkel BMW	Bungurasih Barat 52, Sidoarjo	-7.35142	112.71741	9	
+Depot BMW Makasar	Jalan Raya Mulyosari 42, Surabaya	-7.26042	112.79533	9	f
+Perumahan BMW Tulungagung	Jl. Iswahyudi No. 112, Desa Tunggulsari, Kec. Kedungwaru, Tu	-8.06335	111.91808	9	
+Warung Kopi BMW	Jl. KH Shiddiq, Jember	-8.17906	113.69274	9	c
+BMW GAJT	Jl. Gunung Anyar Jaya Tengah No.28, Surabaya	-7.33683	112.79749	9	
+Perumahan BMW Emerald Blitar	Desa Jeblog, Kecamatan Talun, Kabupaten Blitar	-8.12781	112.25942	8	
+BMW Slamet	Jl. Tidar No.162, Surabaya	-7.25694	112.72421	8	
+Giras Bmw Junior	Jl. Kyai Haji Wahab Hasbullah, Jombang	-7.52077	112.23344	8	c
+PT Plaza Auto Bavaria Plaza BMW Arjuna	JL. Kedungdoro No. 122-128, Surabaya	-7.26756	112.72918	8	
+Perum BMW Platinum	Jl. Sentot Prawiro Dirjo, Tulungagung	-8.06886	111.88470	7	
+BMW Astra Used Car - Fanny Burhanudin	Jalan Jend S Parman 56A, Malang	-7.95136	112.63907	7	
+Perumahan BMW	Jalan Iswahyudi 2 130, Tulungagung	-8.05834	111.94769	7	
+bmwastra.surabaya	Surabaya	-7.28627	112.70189	7	
+Perumahan BMW Safir Blitar	Srengat, Blitar	-8.06208	112.06435	7	
+Sate Gule BMW	Stand Pasar Wedus Ngambon	-7.32472	111.72578	7	
+BMW MINI Plaza Surabaya	Jalan Arjuno 155, Surabaya	-7.26795	112.72874	7	
+Perumahan BMW Mutiara Blitar	Jl. Flores, Jatinom, Blitar	-8.13075	112.17532	7	
+Lokasi Perumahan BMW Platinum	Jl. Sentot Prawiro Dirjo, Tulungagung	-8.06879	111.88463	7	
+warung_bmw1	Malang Kota	-7.90787	112.56789	7	
+BMW Indonesia	Jalan H R Muhammad 6, Surabaya	-7.28588	112.69755	7	
+Perumahan BMW Nganjuk	Jln. Raya Pace KM 99, Nganjuk	-7.68931	111.92657	7	
+Perum Bmw Gatotkaca	Tulungagung	-8.12903	112.01879	7	
+warung_bmw1	Malang Kota	-7.96643	112.62959	7	
+BMW Malang	Jl. Letjend S. Parman No.56a, Malang Kota	-7.95082	112.63948	6	
+Pt.Astra Bmw Internasional	Jalan HR.muhamad, Surabaya	-7.28534	112.69690	6	
+Perumahan BMW Edelweis	Tulungagung	-8.02019	111.93496	6	
+Perumahan BMW Bougenville	Tulungagung	-8.01228	111.92200	6	
+Perumahan Bmw Edelweis 2	Jl. Hasanudin, RT.02/RW.03, Tulungagung	-8.01840	111.93622	6	
+Kedai Kopi Kulo BMW	Jalan Mastrip 46c, Surabaya	-7.31254	112.70957	6	c
+Perumahan BMW Dan Jasa Bangun	Jalan I Gusti Ngurah Rai 3, Tulungagung	-8.07082	111.90775	6	
+Perumahan BMW Tulungagung	Jalan I Gusti Ngurah Rai 8, Tulungagung	-8.06865	111.90750	6	
+Pangsit Mie Ayam BMW	Jl. Kalasan No.24, Surabaya	-7.25854	112.75745	5	f
+Villa BMW Alen-Alen	Ngantru, Trenggalek	-8.05378	111.70424	5	
+BMW Cafe	Jl. Pepaya, Biting, Lumajang	-8.07973	113.23205	5	c
+Bakso BMW Lumajang	Jl. Raya Tukum, RT.25/RW.08, Lumajang	-8.15041	113.24352	5	f
+Angkringan BMW	Jalan Lingkar Utara, Magetan	-7.62799	111.30695	5	c
+Perum BMW Srikandi	Jalan Pucung Kidul, Tulungagung	-8.11791	111.90189	5	

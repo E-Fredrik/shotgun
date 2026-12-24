@@ -1,0 +1,6 @@
+PLB Bina Wiyata Putra Situbondo	Jalan Muhammad Seruji 1A, Situbondo	-7.70957	114.00246	9	
+UNESA PLB gedangan sidoarjo	Jalan Raya Pasir Barat, Sidoarjo	-7.38973	112.73823	9	
+PLB UNESA	Kampus Unesa Lidah Wetan, jln. Lidah Wetan, Surabaya	-7.30221	112.67087	6	
+PLB UNESA	Kampus Unesa Lidah Wetan, jln. Lidah Wetan, Surabaya	-7.29204	112.67647	6	
+PLB Universitas Negeri Surabaya	Jalan Lidah Wetan 6, Surabaya	-7.30589	112.66374	5	
+PLB Universitas Negeri Surabaya	Jalan Lidah Wetan 6, Surabaya	-7.29204	112.67647	5	

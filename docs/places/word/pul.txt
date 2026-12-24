@@ -1,0 +1,407 @@
+SMAN 1 Pulung Ponorogo	Jalan Djajengrono no. 36, Segropyak, Pulung Merdiko, Pulung, Madiun	-7.62381	111.52717	9	
+SMPN 2 Pulung	Jl. Kaliasin No.12, Ponorogo	-7.84544	111.61291	9	
+SMPN 3 Pulung Ponorogo	Jalan Raya Pulung km.7, Ponorogo	-7.87114	111.46136	9	
+Pullman Executive Barbershop	Jl. Jaksa Agung Suprapto No.1, Malang Kota	-7.97377	112.62972	9	
+Konter Pulsa Hade Jaya Cell Alun Alun Batu	No Jl. Gajah Mada No.41, Batu	-7.87048	112.52540	9	
+Wisma Pulau Merah	Jalan Pantai Pulau Merah, Banyuwangi	-8.59663	114.02971	9	
+Mi Assalafiyah Pule Kandat Kediri	Jl. Merak No.09, Kediri Kabupaten	-7.89782	112.04034	9	
+Daun Pule Resto & Cafe	Kampung Songo ~ Kedungsalam, Malang Kabupaten	-8.30441	112.46275	9	c
+SMAN 1 Pule Offcial	Jalan Desa Jombok 3, Trenggalek	-8.10290	111.57111	9	
+Ranch Market Pulosari	Jl. Kawi Atas No.58, Malang Kota	-7.97455	112.61760	9	f
+Bakmi Pulo Jawi	Jl. Arjuno No.140, Surabaya	-7.26671	112.72778	9	f
+SMA Negeri 1 Pulung	Jl. Djayengrono No. 36 Pulung, Ponorogo	-7.89060	111.39338	9	
+SMA Negeri 1 Pulokulon Grobogan	Jl. Ki Ageng Selo No.- Sembungharjo, Pulokulon Grobogan 5818	-7.11060	110.99986	9	
+Penginapan Pulau Putri Gresik	Jl. Harun Thohir Gg. III No.18, Gresik	-7.15531	112.65926	9	
+An-Dha Cell (Kios Pulsa)	Puri Brawijaya Permai, SA 4, Gg Anggrek, Kebalenan, Banyuwangi	-8.22660	114.35540	9	
+Omah Pule Bojonegoro2	Jl. Monginsidi, Pacul Bojonegoro	-7.18272	111.87704	9	f
+Pull&Bear	Jl. Lontar Indah No.2 2, Surabaya	-7.28874	112.67577	9	
+MD Pulsa	Ruko Permata Griya Shanta, Jl. Soekarno Hatta Blok NR No.24 , Malang Kota	-7.94182	112.62294	9	
+Duta Pulsa	Jl. Diponegoro No.91 B, Sidoarjo	-7.45583	112.71451	9	
+Media Pulsa Handphone	Jl. Raya Gatot Subroto No.93, Malang Kabupaten	-8.17758	112.68652	9	
+Pulau Sentosa Seafood Market	Jalan M H Thamrin 77, Surabaya	-7.28459	112.73846	9	f
+Warkop Pulo	Jl. Watudakon, RT.1/RW.1, Mojokerto Kabupaten	-7.45816	112.41846	9	c
+MI Fajrul Islam 01 Pulo	Jalan Ahmad Yani 30, Lumajang	-8.18121	113.15278	9	
+Kantor Pos Pulokulon	Purwadadi Kuwu, Grobogan	-7.12082	111.00179	9	
+SDN Banraas 01 Pulau Oksigen	Jalan Raya Pelabuhan No. 17 Desa Banraas, Sumenep	-6.97374	114.17461	9	
+Wisma Pulau Merah	Jalan Pantai Pulau Merah, Banyuwangi	-8.58407	114.05193	9	
+UPPKH Kecamatan Pule	Jalan Raya Pule Tugu, Trenggalek	-8.12276	111.56183	9	
+Raden Pulsa - Balongjeruk	Kunjang, Kediri Kabupaten, Indonesia	-7.66715	112.18385	9	
+Pulau Indah Dirgantara	Jl. Karet No.4, Surabaya	-7.24203	112.73936	9	
+Kandang Malang Pullet	Jl. Terusan Setaman No.39A-43, Malang Kota	-7.95164	112.62946	9	
+MI Pulosari Jambon	Jl. Balaidesa Desa Pulosari Jambon, Ponorogo	-7.88297	111.38409	9	
+Pondok Pulo Pesantren Mambaussurur	Dukuh Pulo Desa Mojowetan Kecamatan Banjarejo, Blora	-6.95000	111.41701	9	
+Campus 2 SMK Al-Ishlah Pulokulon	Grobogan	-7.12153	111.03573	9	
+Parkiran Penyebrangan Labuan Lalang Pulau Menjangan	Labuan Lalang Teluk Terima, Buleleng	-8.14361	114.53979	9	
+Masjid Al-Ikhlas Pulosari	Jl. Penanggungan, Kediri Kabupaten	-7.76978	112.20126	9	m
+Bakso Pulung Bu Sunarmi	Jl. Gn. Jati, RT.1/RW.1, Malang Kabupaten	-7.97634	112.58776	9	f
+SMP N 1 Pulokulon	Jalan Raya Panunggalan 416, Grobogan	-7.13018	111.07910	9	
+BMS PULSA	Jalan Raya Batu Mulia 12D, Gresik	-7.33462	112.64205	9	
+SMAN 1 Pulokulon	Jl. Ki Ageng Selo, Grobogan	-7.11753	110.99869	9	
+Pasar Pulungdowo	Jalan Raya, Malang Kabupaten	-8.01728	112.73489	9	
+Azhar Cell (Bakoel Pulsa)	Gilis, Katelan, Tangen, Sragen	-7.33491	111.06129	9	
+Vip Pulsa	Jl. Kembang Kuning Kulon Besar B/42A, Surabaya	-7.28376	112.72873	9	
+Pulau gili ketapang	wisata gili ketapang jawa timur( sm), Probolinggo	-7.76850	113.15344	9	
+Kecamatan Pulokulon Kabupaten Grobogan Propinsi Jawa Tengah, Indonesia	Jalan Raya Panunggalan 100, Grobogan	-7.12559	111.07288	9	
+Pulau Biru Cell	Jalan Apolo No.24, Pasuruan	-7.58512	112.68635	9	
+NCnet Pulsa	Jl. Halmahera II No. 99 B Tambahrejo, Blora	-6.97184	111.40948	9	
+Indomaret Pulungan	Jl. Raya Pulungan, Sidoarjo	-7.39525	112.77229	9	s
+Paris Pulsa	Jl. Letjend Sutoyo No.107, Kediri Kota	-7.82637	112.03128	9	
+Rahmat pullet farm	Ngemplak, RT.03/RW.08, Karanganyar	-7.65816	111.01714	9	
+Toko DAR AGEN BRILINK desa kembangan kec pule	Trenggalek	-8.14563	111.53361	9	s
+Anggrung Pule	Jl. Raya Plosokandang, Tulungagung	-8.07630	111.92610	9	c
+Pantai Peh Pulo	Ds. Sumbersih, Panggungrejo, Blitar	-8.34386	112.23495	9	
+Bakul Pulsa	Jl. Beringin Klakah Rejo No.3a, Surabaya	-7.25914	112.64615	9	
+UPTD Pendidikan Kecamatan Pulokulon	Jalan Raya, Grobogan	-7.12822	111.06253	9	
+Tpa, Kb & Tk Aisyiyah Pulosari 01	Klolokan, RT.05/RW.10, Karanganyar	-7.52490	110.92153	9	
+Rumdis Tni Al Pulungan	Jalan Sibarau 10, Sidoarjo	-7.39293	112.77489	9	
+Ayam Kampung Goreng kremes Mbah Wiji Pule	Jl. Jend. Sudirman No.145, Wonogiri	-7.82285	110.92194	9	f
+AZAM Tronik, Distributor Pulsa, Server Pulsa Mampir Grosir	Jalan Cucut 167, Pasuruan Kabupaten	-7.59094	112.78416	9	
+SD Negeri 02 Bakalan Pule	Tikung, No. 116, Tikung, Lamongan	-7.18038	112.39326	9	
+Resto Pule	Jl. PB Sudirman No.130, Banyuwangi	-8.43904	114.19218	8	f
+Ahli Kunci Pulo Jombang	Jl.Kusuma Bangsa No. 46 Perempatan Lampu merah Pulo ( Sebela, Jombang	-7.54482	112.23164	8	a
+Kantor Desa Panunggalan Pulokulon	Jl. Raya Danyang - Kuwu No. 263, Desa Panunggalan, Kecamatan, Grobogan	-7.12846	111.07166	8	
+Kantor Kecamatan Pulokulon	Jalan Raya, Grobogan	-7.12795	111.06079	8	
+Pule Resto Sukorambi	Jl. Mujahir No.1, Jember	-8.16167	113.66376	8	f
+SMPN Satu Atap 1 Pule Trenggalek	Jl. Raya Sukokidul Pule No.18, Trenggalek	-8.05906	111.57949	8	
+MTs Syafi'iyah Pulorejo	Banjarpoh, Pulorejo, Ngoro, Jombang	-7.67852	112.23390	8	
+Puskesmas Pulorejo	Jl. Klotok No.35, Jombang	-7.67748	112.23369	8	
+Pulsa 21 All Cabang Sby	Jalan Pacuan Kuda 67, Surabaya	-7.25997	112.71709	8	
+Pulosari Living	Jl. Rajekwesi No.1, RT.07/RW.06, Malang Kota	-7.97394	112.61694	8	
+SDN Pulo 04	Jl. Untung Suropati No.09, Lumajang	-8.18039	113.15562	8	
+Pullman Suvadiva Diving Center	Surabaya	-7.28237	112.78055	8	
+PulsaCell selatan SMK 1 PAKEM	Desa Pakem Kecamatan Pakem, Bondowoso	-7.86535	113.74339	8	
+Kantor Desa Pule	Unnamed Rd, Selogiri, Wonogiri	-7.78068	110.86823	8	
+Pondok Pulsa	Jl. Blora No.190, Tuban	-6.88559	111.65728	8	
+Permata pulsa	Desa Karangtalun Rt.02 Rw.01 Kec. Banjarejo, Blora	-7.01905	111.34644	8	
+Balai Desa Sidomulyo Kec. Pule	Desa Sidomulyo, Kec. Pule, Trenggalek	-8.13502	111.48145	8	
+8podomoro cell -server pulsa, aksesoris, perdana, jual beli hp bangkal	Jl. raya paeng pertigaan no88 Modung - Bangkalan - Jawa Timu	-7.17310	113.05352	8	
+Alfamidi Pulungan	Jalan Raya, Sidoarjo	-7.39406	112.76679	8	s
+Pantai Pulodoro	Kabupaten Malang	-8.39728	112.44611	8	
+Genk Pulsa Pohjejer Gondang Mojokerto	Jln. Sub.Terminal Pohjejer Kecamatan Gondang Kabupaten Mojok	-7.60936	112.46867	8	
+Asia Cellular Pulsa Paket Data	Jl. Wonoasri No.40, Madiun	-7.62564	111.54433	8	
+SMP Negeri 2 Pule	Desa Kembangan, Kec. Pule, Trenggalek	-8.12440	111.55914	8	
+Pulau Merah Banyuwangi	Sutri Garden Regency Block C 7-8, Sobo, Banyuwangi, Jawa Tim	-8.23962	114.36417	8	
+SD Negeri 1 Pulosari	Jln Raya Pulosari, Desa Pulosari, Kecamatan Ngunut, Jawa TIm	-8.09394	111.98813	8	
+SDN 2 Pulung	Jl. Krajan, Ponorogo	-7.87864	111.62147	8	
+Masjid Baiturrohman Pulau Merah	Jalan Dusun Pancer 57, Banyuwangi	-8.58636	114.00455	8	
+Pullito Laundry	Jl. Ranugrati Gg. I No.27, Malang Kota	-7.98110	112.65153	8	
+Masjid Miftahul Huda jombok pule Trenggalek	Jalan Desa Jombok 3, Trenggalek	-8.10293	111.57105	8	
+Taman Pule Ora Sepele	Pule Kel., Sawahan, Madiun, Indonesia	-7.54379	111.51099	8	
+Bank BRI UNIT Pulung	Jl. Dr. Soetomo No.05, Ponorogo	-7.87598	111.61716	8	a
+Puskesmas Pulung	Jl. Dr. Soetomo No.33, Ponorogo	-7.87545	111.61749	8	
+Central Pulsa	Jalan Mayjend Sungkono 48, Madiun	-7.63342	111.51219	8	
+Arkana Pulsa	Jl. Desa Karangtalun No.RT 08, Blora	-7.01885	111.34653	8	
+PULE RestoCafe	jl. cut nya dien undaan-turen malang, Malang Kota	-8.04012	112.63335	8	f
+MFM Pulosari Kasembon	Jl. Pulosari, Malang Kabupaten	-7.78192	112.29481	8	
+Pullet Farm Pacet	Jl Raya Jubel Tanjung sari Tanjung Kenongo Pacet, Mojokerto Kabupaten	-7.61693	112.53828	8	
+Pule-3 Traditional Health Centre	Jalan Monginsidi 76, Sidoarjo	-7.44730	112.72438	8	
+Sempoa Kreatif cabang pulung	Jl raya pulung ponorogo barat pasar pulung, depan kantor per	-7.88273	111.61900	8	
+SDN 6 PULE	RT 53 RW 26 Desa Pule Kecamatan Pule, Trenggalek	-8.12440	111.55914	8	
+KSP Pulau Intan Sejahtera	Hub:Via Wa cs (0858)_54634867, Jl. Bali No.50, Blitar	-8.11089	112.16959	8	a
+Pulung Motor	Jl. Raya Manyar No.79, Surabaya	-7.29772	112.76224	8	
+Sumber Rejeki Foto Copy & Grosir Pulsa	Jl. Raya Karangtalun, Tulungagung	-8.17940	111.97004	8	
+SD Negeri 01 Pulorejo	Jalan Pendidikan 37, Mojokerto Kota	-7.46104	112.42461	8	
+Lentera Pulsa	Jalan. H. Mawardi, Sidoarjo	-7.41626	112.58672	8	
+SD Negeri Pulorejo	Dsn. Kendilwesi, Jombang	-7.46911	112.26208	8	
+UD Inayah Pulung Ponorogo	Jalan Raya Pulung 2, Ponorogo	-7.88273	111.61900	8	
+SPBU Pulorejo jl. Jend Sudirman Purwodadi	Jalan A Yani 20, Grobogan	-7.07455	110.88536	8	
+Paviliun 8 Pulau Bintan RSPAL dr. Ramelan Surabaya	Aesthetic Clinic Plastic Surgery Dermatology Rspal Dr. Ramel, Surabaya	-7.30912	112.73696	8	h
+Swalayan Surya Pulung	Jl. Gajahmada No.40, Ponorogo	-7.87640	111.61702	8	f
+Central Pulsar	Jl. Sumber No.211a, Probolinggo	-7.84570	113.23200	8	
+Berkah Rattan Pulo Mas	Jalan Pulau Mas 1, Malang	-7.90426	112.62522	8	
+MTs Irsyadut Thulab Pulorejo	Kedaton rt02/04, Grobogan	-7.06781	110.85979	8	
+Pantai Pulau Merah	Jalan Pancer 17, Banyuwangi	-8.59824	114.02950	8	
+Berkah Rattan Pulo Mas	Jalan Pulau Mas 1, Malang	-7.97634	112.62899	8	
+Pulau Jati CV	Jalan Raya Rungkut 18, Surabaya	-7.31407	112.76849	8	
+Kantor Desa Pule	Jalan Raya, Trenggalek	-8.12374	111.56049	8	
+Indomaret Pulo	Jl. Ir Sukarno No. Pulo, Pulo, Tempeh, Lumajang	-8.17954	113.15269	8	s
+Pulau Merah Banyuwangi	Jalan Klampis Anom 5, Surabaya	-7.29201	112.77525	8	
+Lapangan Pulorejo ꦭꦥꦔꦤ꧀ꦥꦸꦭꦺꦴꦉꦗ	Mojokerto Kabupaten	-7.46028	112.42387	8	
+Wisata pulau giliketapang	Pulau gili ketapang, Probolinggo	-7.75608	113.17673	8	
+Pulsaku Reload	PPOB, PULSA, KARTU PERDANA, Jl. Amir Machmud Jl. Gn. Anyar T, Sidoarjo	-7.34094	112.78170	8	s
+Soto Yu Parmi Sor Ringin Pule	Kadipaten, Sor Ringin, Wonogiri	-7.78263	110.86907	8	f
+SD Negeri 4 Pulosari	Jl. Raya Pulosari No.16, Tulungagung	-8.09203	111.98475	8	
+Rumah Sehat Pulih Waras	Jl. Adityawarman Perum Puri Bunga Nirwana No.18, Jember	-8.17147	113.73418	8	
+Pulau Merah Banyuwangi	Jalan Klampis Jaya 5, Surabaya	-7.28750	112.77586	8	
+Angkringan PULE	depan Kampus 2 poltek, Jl. Pengging, Madiun	-7.61176	111.51022	8	f
+Desa Pule Jatisrono Wonogiri	Desa pule, Jatisrono	-7.85254	111.17122	8	
+UPT SDN Pulokerto Kraton	Pasuruan	-7.61089	112.86452	8	
+Puskesmas Sawah Pulo	Jl. Sawah Pulo Lapangan No.2, Surabaya	-7.22301	112.74461	8	
+Pulau Poteran	Sumenep	-7.08861	114.00028	8	
+Notogan, Pule, Selogiri, Wonogiri	Wonogiri	-7.77876	110.86918	8	p
+Gunung Pulosari	Probolinggo	-7.96333	113.13362	8	
+Gunung Pulosari	Pacitan	-8.26361	111.17306	8	
+SDN Pulosari , Kec. Jambon, Ponorogo	Ds. Pulosari , Kec. Jambon, Ponorogo	-7.86667	111.45000	8	
+Jagung Bakar Pulosari Pojok	Jalan Pulosari, Malang	-7.97314	112.61721	8	f
+Gunung Pule	Pasuruan	-7.75916	112.82473	8	
+Pantai pulau merah ( RED ISLAND )	Sumber Agung, Banyuwangi	-8.56349	114.09253	8	
+Topsell Pulsa	Jl. Gus Dur No.111A, Jombang	-7.53861	112.24166	8	
+Hotel O Coconut Island Homestay & ResortNearPantai Pulau Merah	Dusun Pancer, Banyuwangi, Jawa Timur, Indonesia, Banyuwangi	-8.60493	114.02612	8	
+Hotel O Homestay Srikandi Pulau Merah BeachNearPantai Pancer	Desa Pancer, Dusun Pancer, Banyuwangi, Jawa Timur, Indonesia	-8.59122	114.02221	8	
+Cumpleng Pulorejo Tembelang	Rt 01 / Rw 07 Cumpleng Pulorejo, Jombang	-7.46979	112.25677	7	
+Pondok Pulo Mambaussurur	Dukuh Pulo Desa Mojowetan Kec Banjarejo Kab Blora	-7.02357	111.36970	7	
+Kali Pule	Tulungagung	-7.98687	111.79626	7	
+Kali Pule	Tulungagung	-8.26280	111.89398	7	
+Gunung Pulosari	Kabupaten Malang	-7.96473	112.85306	7	
+Warunk Pulu	Jl. Genteng Bandar II, Surabaya	-7.25995	112.74219	7	c
+Kios Pulsa Indonesia	Desa Nguntoronadi RT25 RW04 Kecamatan Nguntoronadi, Magetan	-7.70783	111.44662	7	
+Raja Pulsa	JL. Duku RT. 019 RW. 004, Desa Gulun, Kecamatan Maospati, Magetan	-7.67922	111.47911	7	
+Pantai Pulau Merah	Jalan Pancer 17, Banyuwangi	-8.59147	114.03258	7	
+Star Pulsa	Desa Nguntoronadi RT25 RW04, Magetan	-7.69374	111.46976	7	
+Alfamidi Pulungan	Jalan Raya Pulungan, Sidoarjo	-7.40504	112.77316	7	s
+Pulau Gili Genting Madura	gili genting, Sumenep	-7.17432	113.92207	7	
+Pp Al Fattah Pule Tanjunganom	Jln KH Wakid Hasim Pule Tanjunganom, Nganjuk	-7.63807	112.01622	7	
+Miliader Pulsa	Jalan Rungkut Mapan Tengah II CA/1, Surabaya	-7.33194	112.77605	7	
+Puskesmas Pulokulon I	Jl. Raya Panunggalan No.2011, Grobogan	-7.12773	111.06302	7	h
+Stockist NASA K3207 Pulokulon	Grobogan	-7.13233	111.09933	7	
+Forte Pulito	Jl. nyi cempo barat, kedungturi, taman, Sidoarjo	-7.35835	112.70495	7	
+Lapangan Desa Pulo Lor	Pulo Wetan Gg. VI No.3, Jombang	-7.54486	112.22807	7	
+Perpustakaan SMA Negeri 1 Pule	Jl, Trenggalek	-8.10298	111.57088	7	
+Indomaret Pulorejo	Jl. Raya Pulorejo No.78, Mojokerto Kota	-7.46406	112.42606	7	s
+Raja Pulsa Indonesia	JL. Duku RT 019 RW 004, Desa Gulun, Kecamatan Maospati, Magetan	-7.59854	111.42797	7	
+Masjid Al Ittihad Pulosari	Jl. Melati I, Sidoarjo	-7.35401	112.73800	7	m
+Metro Pulsa	RT./RW/RW.01, Magetan	-7.70910	111.45953	7	
+Waduk Pule	Pule, Lamongan	-7.23578	112.15697	7	
+SD Negeri 04 Pulo Lor	Jalan Kapten Pierre Tendean 11, Jombang	-7.55220	112.22079	7	
+BUM Desa Dadi Mukti Pulosari	Jalan Pulosari, Madyantoro, Pulosari, Kebakkramat, Karanganyar	-7.51481	110.91762	7	
+TPS 3R DADI MUKTI PULOSARI	Pemakaman Padas Putih, Desa Pulosari, Kecamatan Kebakkramat, Karanganyar	-7.52065	110.92367	7	
+Puskesmas Pulo Lor	Brigjen Katamso 6, Jombang	-7.54113	112.23096	7	h
+Permata Pulsa	Karang Talun, Blora	-6.97035	111.41254	7	
+KUA Kecamatan Pulokulon	Jalan Raya Panunggalan 53, Grobogan	-7.12726	111.05798	7	
+Pulsa 21	Jalan Balongsari Tama Tengah 15, Surabaya	-7.26375	112.67677	7	
+Lion Parcel - Pulo Wonokro	Jl. Pulo Wonokromo No.241,Rt.007/Rw.008, Wonokromo, Kota Surabaya	-7.30170	112.72942	7	
+Dsn. Pulo Ds. Jotosanur	dusun. pulo desa. jotosanur, Kecamatan Tikung	-7.16052	112.41692	7	
+Therapy Pulih Waras Semampir Aws	Jl Medokan Semampir AWS III No. 36, Kecamatan Sukolilo	-7.30765	112.77541	7	
+Pull & Bear	Galaxy Mall, Lt. Dasar #023-024, Surabaya	-7.27583	112.78211	7	
+Smp Negeri 3 Pule, Trenggalek	Rt.08 Rw. 04, Trenggalek	-8.12953	111.49384	7	
+SMP Negeri 2 Pule	RT 02 RW 01 Dusun Turi Desa Kembangan, Kecamatan Pule	-8.14871	111.53223	7	
+BRI Unit Pulo Cs_0811342428	Pulo, Pulo, Lumajang	-8.20119	113.14838	7	a
+SDN 4 Pulosari	Jalan Raya Pulosari 16, Tulungagung	-8.09242	111.98446	7	
+Pemandian Umbul Pule Glemnore	Gunung sari,Sumbergondo, Banyuwangi	-8.27866	114.09143	7	
+Pulsa Coffee	Jl. Mulyorejo no.32 Surabaya	-7.26453	112.77791	7	c
+Riyadhul Musthofa Pule	Musholla ar-riyadh, Pule Selatan, Kediri	-7.90412	112.03603	7	m
+Es Ndelik Pulung	RT. 01 RW. 04 DKH. Krajan Dadapan, Ds. Pulung, Kab. Ponorogo, Kecamatan Pulung	-7.89920	111.60583	7	f
+Pulsa Group & Group Network	Perumahan Bangsalsari Land Mawar No1, Kecamatan Bangsalsari	-8.21231	113.53430	7	
+Kali Pulosari (vattendrag i Indonesien, Jawa Timur)	Kediri Kabupaten	-7.72722	112.14777	7	
+Pulau Merah Beach	Kecamatan Pesanggaran, Banyuwangi	-8.60512	114.02711	7	
+Toko Pulo Ijo	Situbondo	-7.73507	113.68873	7	
+S-Pulsa Blora	Karangtalun RT 02/RW 01 Banjarejo, Blora	-7.01886	111.34661	7	
+Rumah Pulsa OFFICE Nganjuk	Jalan Perumnas Candirejo 9, Nganjuk	-7.62833	111.89368	7	
+Pulau Madura	ketapang, Sampang	-7.20000	113.23299	7	
+Pulo Tegal Sari 2/19 Wonokromo Surabaya	Jalan Wonokromo Tangkis 2, Surabaya	-7.30052	112.73473	7	
+Market Pulsa	DK. Pagaran RT024 RW004 Nguntoronadi, Magetan	-7.65791	111.32875	7	
+Pulaumerahtripindo	Desa Sumber Agung, Kecamatan Pesanggaran, Banyuwangi	-8.20002	114.34994	7	
+Kampoeng Pulosari	Pulosari, Surabaya	-7.29912	112.72031	7	
+Air Terjun PULO AGUNG Bondowoso	Polo Agung Bondowoso Jawa Timur Indonesia	-7.91667	113.81699	7	
+Pulau Sempu	Malang, Jawa Timur	-8.43294	112.68148	7	
+Wisata pulau cisiu	Jl. Suaka Burung, Gresik	-6.90303	112.55449	7	
+Masjid Pasar Njajar Pule Trenggalek	Trenggalek	-8.13231	111.48155	7	m
+Pulosari,suroboyo	Surabaya	-7.30215	112.72015	7	
+Pulau Madura	Sampang	-6.90000	113.48299	7	
+Pasar Wage Pule	Trenggalek	-8.12105	111.56280	7	f
+Sawah Pulo	Jalan Sawah Pulo 27, Surabaya	-7.22266	112.74532	7	
+Gubuk Asmoro Pulerejo	Pulerejo Ngantru, Tulungagung	-8.00388	111.94344	7	
+Istana Pulegede	Bungkal	-8.04695	111.45120	7	
+Pulosari Sportcenter	Kediri Kabupaten	-7.76920	112.20157	7	
+Pradana Pulsa	Jln. Surotani Gg. Sadewa, RT.03/RW.07, Tuban	-6.87678	111.99805	7	
+Alfatrans Pulsa	Jalan Kecubung Barat 2, Malang	-7.93472	112.60117	7	
+Masjid Al-Qohhar, Pulosari III Surabaya	Jalan Gunung Sari 4, Surabaya	-7.30333	112.72059	7	m
+Merdeka Pulsa	Jl. Ra. Kartini No.36, Rembang	-6.70744	111.34159	7	
+Pasar Hewan Pulung Kidul	Ponorogo	-7.88462	111.61525	7	
+Pasar Hewan Pulung Kidul	Ponorogo	-7.88231	111.61593	7	
+SMPN 3 Pulung	Ponorogo	-7.87298	111.66097	7	
+Digital Pulsa	Desa Driyorejo RT007 RW02 Kec. Nguntoronadi, Magetan	-7.70215	111.43534	7	
+Pulosari,suroboyo	Surabaya	-7.30797	112.72280	7	
+Mayang, Pulongrambe	Purwodadi	-7.09031	110.96266	7	
+pulosari Kopi	Jl. Pulosari No.15, Malang Kota	-7.97407	112.61739	7	c
+Puskesmas Pulo Lor	Jl. Brigjen Katamso No.6, Jombang	-7.54557	112.23003	7	
+Mayang, Pulongrambe	Purwodadi	-7.08783	110.94233	7	
+Dam Pule (dammbyggnad i Indonesien, Jawa Timur)	Padas	-7.39814	111.52248	7	
+Pulau Sempu Malang-selatan	Sidoarjo	-7.43961	112.71822	7	
+Pura Dang Kahyangan Gili Kencana Pulau Menjangan - Bali	Buleleng	-8.13752	114.57002	7	
+Perumahan Taman Pule	Pendem Jembrana	-8.34573	114.63081	7	
+Pulung Rejo Citty	Malang Kabupaten	-8.37904	112.67690	7	
+Toko Gerabah & Plastik Pulung	Jl. Raya Pulung-Pudak, Bedagan, Pulung, Ponorogo	-7.87418	111.65813	7	
+Pucang Sidorejo Pulokulon Grobogan	Grobogan	-7.17346	111.07386	7	
+Nakama Pulsa	Jalan Sriwijaya 1, Jember	-8.19319	113.71312	7	
+Waduk Tambong Pule Trenggalek	Trenggalek	-8.08323	111.54626	7	
+Desa Puyung Kecamatan Pule Kabupaten Trenggalek	Desa Puyung Kecamatan Pule Kabupaten Trenggalek	-8.12580	111.49668	7	
+Balai Desa Pulowetan	Nganjuk	-7.47531	112.15566	7	
+Pulo City	Lumajang	-8.17771	113.15298	7	
+Panti Asuhan Anak Seribu Pulau	Jalan Bagong Puntukrejo, RT.03/RW.10, Karanganyar	-7.55409	110.87563	7	
+Family Pulsa	Dukuh Pagaran RT 24 / RW 004, Desa Nguntoronadi, Kec. Ngunto, Madiun	-7.67859	111.47108	7	
+Pesarean Pulo Sampurno	Jl. Kusuma Bangsa, Jombang	-7.54407	112.23169	7	
+Pulo lombok	Jalan Gedung Nasional Indonesia, Surabaya 60174, Indonesia	-7.25075	112.73554	7	c
+Puskesmas Pulokulon II	Jl. Danyang - Kuwu No.1357, Grobogan	-7.12056	110.99759	7	h
+Kantor Kepala Desa Pulosari	Tulungagung	-8.09247	111.98460	7	
+Dam Pule (dammbyggnad i Indonesien, Jawa Tengah)	Jatipurno	-7.80472	111.10889	7	
+Balai Desa Pulungan Sedati Sidoarjo	Sidoarjo	-7.39389	112.76694	7	
+AACell Server Pulsa Elektrik	Jalan Jombang 28A, Malang	-7.96611	112.61572	7	
+AACell Server Pulsa Elektrik	Jalan Jombang 28A, Malang	-7.96293	112.61295	7	
+Mblibak,pulorejo,kecamatan winong,kabupaten pati	Pati	-6.79348	111.10458	7	
+Pantai Pulau Santen	Pantai Pulau Santen Yang Indah, Banyuwangi	-8.21784	114.37727	7	
+BRI KCP Pule	Jl. Raya Pule, Trenggalek	-8.12119	111.56281	7	a
+Bale Pasingitan Pulung Wahyu Keprabon	gunung Budheg Desa tanggung, Sumbergempol	-8.13832	111.89840	7	
+Leon Pulsa CV. Leon Payment Solusindo	Desa Nguntoronadi RT08 RW01 Kecamatan Nguntoronadi, Magetan	-7.65349	111.30267	7	
+Family Pulsa	Dukuh Pagaran RT:24 / RW:004, Desa Nguntoronadi, Magetan	-7.66608	111.32035	6	
+Alfa Trans Pulsa Murah - CV. Alfatrans Multi Payment	Jl. Tirtojoyo, Ruko No.15D Rt.05 Rw.06 Kelurahan Landungsari	-7.98077	112.63958	6	
+Pulo Wonokromo 256 A	Jl. Pulo Wonokromo No.256 A, Surabaya	-7.30189	112.72928	6	
+Pulaga Tekhnik - Spesialis AC Mobil	Jalan Raya Tuban-Semarang 3/1	-6.78987	111.92709	6	
+Pulaga Tekhnik - Spesialis AC Mobil	Jalan Raya Tuban-Semarang 3/1	-6.80270	111.93644	6	
+Arjuna Pulsa	Jalan Tirtojoyo Ruko Alfamart No.15D Rt 05 Rw 06 Kelurahan L, Malang	-7.97868	112.62474	6	
+Kali Pulo	Blora	-7.02178	111.36240	6	
+Lapangan. Ds Puluhan Tengah	Pati	-6.76169	111.14977	6	
+GBT Kristus Gembala, Pule	Gresik	-7.27970	112.55902	6	m
+Taman Alun-Alun Kampung Ceria Pule	Jl. Lawu, Madiun	-7.54446	111.51159	6	
+Jembatan Pulorejo	Jl. Jemb. Pulorejo, Mojokerto Kota	-7.46228	112.42824	6	
+Soto Pulung Dowo Tumpang	Malang Kabupaten	-8.01752	112.73392	6	f
+Snorkling Pulau Gili Ketapang Probolinggo Jawa Timur	67211, Probolinggo, Indonesia	-7.75675	113.20683	6	
+MTs AlMasrur Pulo	Pulo Mojowetan Banjarejo, Blora	-7.03020	111.36646	6	
+Jembatan gantung mangboyo mangunrejo -Pulokulon	Jembatan Gantung Wirosari (GEBY 089667769151), Grobogan	-7.09268	111.06022	6	
+Pully salon	Genengan,pakisaji Malang, Jawa Timur,pully salon	-8.07503	112.59348	6	
+MEDIA ANSOR Pulung	Jl. R .T. Djajengrono, Krajan, Pulung Merdiko, Pulung, Kabup	-7.88273	111.61900	6	
+TK Dharma Wanita 1 Karanganyar Kec. Pule	RT 16 RW 03 Dsn Ponggok Desa Karanganyar Kecamatan Pule, Trenggalek	-8.07193	111.56979	6	
+Bakso Mie Ayam Soto Daging Pulung Mas	Jl. Raya Paron, RT.01/RW.01, Ngawi	-7.44138	111.38583	6	f
+Sekolah Alam INSAN Mandiri PULE	Jl Branjangan, Kediri	-7.81255	112.04617	6	
+Gresik Pojok Pulsa	Jalan Gubernur Suryo 14, Gresik	-7.15157	112.64831	6	
+Pemandian UMBUL PULE (kolam renang)	Wadung - Glenmore, Banyuwangi	-8.38748	114.14137	6	
+TriPay Distributor Pulsa, Paket Data, Voucher Game & MultiPayment	dsn.ngompak 2, ds.cepoko, kec.ngrambe, Ngawi	-7.50957	111.20573	6	
+Bakso Pulung Bu Sunarmi	Jl. Gn. Jati, RT.1/RW.1, Malang Kabupaten	-7.97793	112.58439	6	f
+Pulau menjangan		-8.09624	114.52678	6	
+PPK Kecamatan Pulokulon	Panunggalan, Grobogan	-7.12848	111.06548	6	
+Kantor Kecamatan Pule	Jl Raya Pule - Trenggalek	-8.12299	111.56165	6	
+Udpk Kecamatan Pule	Trenggalek	-8.11906	111.66450	6	
+Komplek Hutan Kayu Putih Pulung Po	Ponorogo	-7.87366	111.61687	6	
+Pamenang Pulsa	Jl Sampurna, Sidoarjo	-7.50355	112.69421	6	
+Kali Pulekidul	Lamongrejo	-7.32857	112.21983	6	
+Pulau Biroe	Jl. Ampera Campurejo Brumbung Kec. Kepung Kab. Kediri Jawa T, Kediri Kabupaten	-7.80912	112.29827	6	
+Pulau Menjangan (Pura Agung Pingit Klenting Sari)	Pulau Menjangan, Perbatasan Jln.Raya Gilimanuk-Seririt, Buleleng	-8.14242	114.63235	6	m
+Star Pulsa Indonesia	Desa Nguntoronadi RT: 26 RW: 04 Nguntoronadi, Magetan	-7.71778	111.47701	6	
+Kantor Kelurahan Pulorejo	Jl. Raya Pulorejo No.136, RW.02, Mojokerto Kota	-7.46421	112.42245	6	
+TOKO HANA SELL Pulsa , Accessories Hp & Pembalut kain cuci ulang Hana	Jalan Raya Solo-Wonogiri 4, Sukoharjo	-7.73660	110.87266	6	
+Lapangan Pulosari	Jl. Karang Tengah, Tulungagung	-8.09592	111.99564	6	
+Stmj Genesis Pulosari	Jalan Pulosari, Malang	-7.97305	112.61751	6	c
+Kantor Kepala Desa Pulungan	Jl. Raya Pulungan No.85, Sidoarjo	-7.39407	112.76715	6	
+Aqil Kumariyah - Sedia Pulsa All Operator	Jalan Pondok 22, Lamongan	-6.87314	112.33968	6	
+Java Pulsa PT Aslamindo Eltama Raya	Jalan Sriwijaya 1, Jember	-8.16778	113.72531	6	
+Kantor Kepala Desa Pulorejo	Grobogan	-7.05856	110.86428	6	
+Polsek Pule	Trenggalek	-8.11442	111.56345	6	
+Server Pulsa Nasional - Kumpulan Server Pulsa Murah, Aman & Terpercaya	Jalan Raya Kwanyar Barat 10, Bangkalan	-7.14678	112.87695	6	
+Puskesmas Puledagel	Lukbang Puledagel Jepon, Blora	-6.93950	111.46010	6	
+Surabaya Agung Industri Pulp and Kertas	Jalan Raya Driyorejo, Gresik	-7.36826	112.60497	6	
+Indomaret Pulo Wonokromo	Jl. Pulo Wonokromo No.166, Surabaya	-7.30126	112.73172	6	s
+Pulosari 1	Jl. Kencana Sari Timur XI No.93a, Surabaya	-7.29873	112.71973	6	
+Gudang Bulog Pulosari	Jl. Raya Pulosari, Tulungagung	-8.08858	111.97596	6	
+Terminal Pulsa	Jalan Panglima Sudirman 3, Caruban	-7.55041	111.63419	6	
+SD Negeri Puloniti	Jalan Gajah Mada 26, Mojokerto Kabupaten	-7.51230	112.55231	6	
+JPZIS NU Sidorejo Pulokulon	Jl. Tuko - Simo Gg. Arjuna 07 Pon. Pes. Sirojuddin Sidorejo, Grobogan	-7.16367	111.07899	6	
+Polsek Pulung	Perempatan Pulung, Ponorogo	-7.87641	111.61597	6	
+Kantor Desa Pulongrambe	Ngrambe Pulongrambe Tawangharjo, Grobogan	-7.09623	110.95986	6	
+Sd Negeri 1 Tanggaran Pule	Rt 09 rw 01 Desa Tanggaran Kec. Pule, Trenggalek	-8.05000	111.71700	6	
+Lapangan Desa Pulorejo AB Perkasa FC	Banjarpoh Pulorejo Ngoro, Jombang	-7.68020	112.23315	6	
+Pura Pulau Menjangan		-8.09275	114.52670	6	m
+Sd N 1 Pule	Pule, Jatisrono, Wonogiri	-7.82635	111.11995	5	
+PG TKIT Al Hikmah Pulung	Pulung, Ponorogo	-7.87649	111.61325	5	
+Perumahan Permata Pulosari	Jalan Sumpil II 20, Malang	-7.93411	112.64760	5	
+SDN Pulorejo 2	Jl. Pendidikan No.28, Mojokerto Kota	-7.46136	112.42428	5	
+Pulau Saparua	Kepulauan Lease - Maluku, Sidoarjo	-7.36038	112.72260	5	
+Cagar Alam Pulau Sempu	Gugusan Kepulauan Jawa, Malang Kabupaten	-8.43166	112.68438	5	
+Onmart Pulsa Probolinggo	Jl. Raya Klenang Desa Klenang Kidul Kecamatan Banyuanyar Kab	-7.85643	113.32647	5	
+Natural Home Stay Pulau Merah	Jalan Pelabuhan Pancer, Banyuwangi	-8.59437	114.02945	5	
+Pulsa Qita	Jalan Jambu 5 77, Sidoarjo	-7.34720	112.77385	5	
+Balai Desa Pule	Wonogiri	-7.78053	110.86825	5	
+Rumah Gunawan Pulunggono	Jl. Sunan Giri I No 24, Telengsari, Jember	-8.18221	113.68975	5	
+Distributor Data Pulsa PT. Transdata Corpora	Jalan Kunti Utara 65, Pekalongan	-6.84381	110.90688	5	
+Trip Pulau Menjangan	desa bangsring dusun parasputi kecamatan wongsorjo jalan sit, Banyuwangi	-8.07159	114.42066	5	
+Lapangan Futsal Pule	Trenggalek	-8.11659	111.56326	5	
+Masjid al-Ikhlas Desa Pule	Jatisrono	-7.85756	111.17744	5	m
+Perumahan Pulau Mas	Jl. Kyai Sepuh, Pasuruan	-7.63871	112.89584	5	
+Riyadhul Musthofa Pule	Musholla ar-riyadh , Pule Selatan, Kediri	-7.91149	112.05581	5	
+SD Negeri 3 Pulosari	Tulungagung	-8.08614	111.97865	5	
+Leon Pulsa	Desa Ngutoronadi RT 25 RW 04 Kec Ngutoronadi, Magetan	-7.65000	111.33299	5	
+Smk Taruna Pulokulon	Jl. Tuko - Danyang Dusun Kedungwungu Ds. Panunggalan Kec. Pu, Grobogan	-7.13278	111.05509	5	
+SD Negeri 1 Pule	Wonogiri	-7.77955	110.86916	5	
+Makam Pule Honggosoco	Kudus	-6.77786	110.89860	5	
+SMP Muhammadiyah 6 Pule	Trenggalek	-8.11480	111.56395	5	
+Pulo Java Coffee	Unnamed Road, Lamongan	-6.88650	112.38350	5	c
+Pulau Kangean	Arjasa Pulau Kangean, Sumenep	-6.99843	113.87170	5	
+Spesialis Pulsa	Jalan Raya Kemiri 49, Sidoarjo	-7.44072	112.73209	5	
+Gili Iyang Pulau Oksigen	Dungkek, Sumenep	-6.99400	114.16385	5	
+Fotocopy Pulsa Hp	No Jl. Gebang Lor No.105, Surabaya	-7.28005	112.78969	5	
+Warung empal bu parini pulung	Dkh bedagan No.3/2, Ponorogo	-7.87551	111.61707	5	f
+Gtc Cell Hp Pulsa Data Internet Acc	Jalan Raden Wijaya 18, Mojokerto	-7.54043	112.44672	5	
+Balai dusun pulerejo	Karanganyar	-7.63144	111.04612	5	
+Lapangan kec.pule	Jl. Raya Pule, Trenggalek	-8.11701	111.56241	5	
+PDI Perjuangan PULE Jatisrono	jl.koripan semen km 3 pule jatisrono	-7.85924	111.17146	5	
+Masjid Baitul Muttaqiin Pule	Jombang	-7.45602	112.12669	5	m
+SDN Pulungan	Jl. Perintis 2 No.34B, Sidoarjo	-7.39566	112.76757	5	
+Agen pulsa seluruh indonesia	Jalan Menanggal 5 54, Surabaya	-7.34297	112.72635	5	
+Pulau gili labak	Kombang, Sumenep	-7.03463	113.89333	5	
+Balai Desa Pulo	Blora	-7.19127	111.50038	5	
+Mareta Pulsa	Krajan Ploso Nglerep	-8.01224	111.31537	5	s
+Masjid Madinatuttaqwa Pule	Tanjung Gunung, Kecamatan Peterongan, Jombang	-7.51730	112.26780	5	m
+Thalita Pulsa Ppob	Desa Karangtalun Rt.02 Rw.01 Kec.Banjarejo Kab.Blora Jawa te	-6.95000	111.41701	5	
+Family Pulsa	Desa Nguntoronadi RT24 RW04 Kec. Nguntoronadi, Magetan	-7.71354	111.47174	5	
+Toko & Agen Pulsa AGS Anugerah Sukses Abadi	Banyuwangi	-8.31120	114.05153	5	
+Pasar Pulung	Komplek pasar pulung Pasar No.15B, Ponorogo	-7.87640	111.61757	5	
+Imaji Pulsa & Fotokopi	Jl Anggur Blok R17 Perumahan Cerme Indah, Gresik	-7.23004	112.55643	5	
+SPBU pulungan	Pulungan Sedati, Sidoarjo	-7.39908	112.76891	5	g
+Pulung Farm	Jl. Demang Jaya 1, RT.8/RW.2, Malang Kabupaten	-8.08692	112.63796	5	
+Explore pulau jawa	Jalan Raya Kupang Indah 1, Surabaya	-7.28320	112.70660	5	
+Lapangan Pule	jl krisak _bulu, Wonogiri	-7.77907	110.86905	5	
+Alhidayah Pulowetan	Mojokerto	-7.46133	112.42648	5	m
+IPPM Al Barokah Pak wungu Jombok Pule Trenggalek	Jalan candra purnama, kec.pule jombok bakalan pak wungu, Trenggalek	-8.12439	111.55914	5	
+KIOS PULSA	Turen, Malang, Indonesia	-8.17365	112.68102	5	
+Pulau rindu	jl.krembangan pasar, Surabaya	-7.23574	112.73301	5	
+Yayan Pulsa	Jl. Winong-Pucakwangi, Pati	-6.84370	111.11810	5	
+Pendopo Kecamatan Pulung	jalan raya pulung ponorogo. barat pasar pulung	-7.87552	111.61727	5	
+Master Dealer Agen Pulsa	pringkuku, Pacitan	-8.21311	111.05969	5	
+Terminal Pulung	Ponorogo	-7.87664	111.61771	5	
+Wahyu MPhone Distributor Pulsa All Operator agen Reload	Jalan Raya Karangan 6, Trenggalek	-8.05000	111.71700	5	
+Agen pulsa seluruh indonesia	Jalan Menanggal 5 54, Surabaya	-7.34054	112.71797	5	
+Kecamatan Pulung	Ponorogo	-7.84480	111.61579	5	
+Cuap rizky saka parfume gatak pulokulon	jalan gatak-ki ageng selo, Grobogan	-7.11060	110.99986	5	
+Wisata PULAU Madura	jl raya blega, Bangkalan	-7.12681	113.06629	5	
+GRIYA PULSA Celluler	Jl.Raya Prapatan Hula'an - MENGANTI, Gresik	-7.28502	112.58488	5	
+Pulpenmas Store	Ds Lemujut Kec Krembung Sidoarjo	-7.50817	112.62180	5	
+Planet Pulsa Indonesia	Jalan Perumahan Gunung Batu A/1, Jember	-8.17855	113.70944	5	
+Pulau Bunaken	Mojokerto	-7.49906	112.39407	5	
+Madrasah Diniyyah Manba'ul Hikmah Pulo Tempeh Lumajang	Jl a Yani 132 Umbulsari Pulo tempeh, Jember	-8.23231	113.43587	5	
+Wisata Pulau Gili Labak Madura	Jalan Raya Tandes 135, Surabaya	-7.26078	112.69131	5	
+SD Negeri 01 Pulosari	Klolokan Rt 01/09, Karanganyar	-7.52200	110.91980	5	
+NU Pulung	JL. Pulung-Sooko, Ponorogo	-7.88273	111.61900	5	
+Aneka Warna cell, grosir kartu perdana & pulsa	Jl. Kalimantan No.55b, Jember	-8.16640	113.71187	5	
+Rumah Cantik Devi Pulo Tempeh	Jl. Diponegoro Pulo Tempeh, Lumajang	-8.13336	113.22803	5	
+Askia Pulsa	Perumahan Permata Sukodono Raya (PSR) POS kedya belok kiri R, Sidoarjo	-7.39462	112.67394	5	
+Perpustakaan SMAN 1 Pulung	Jl. Jayengrono No. 36 Pulung, Ponorogo	-7.86961	111.56990	5	
+Server pulsa All operator jieboyz_46	Jalan Tambak Rejo 1, Gresik	-6.90992	112.56652	5	
+Jual Pulsa Elextrik All Operator	Jalan Raya Sumbermanjing Wetan 3, Malang Kabupaten	-7.97216	112.61395	5	
+Jual Pulsa Elextrik All Operator	Jalan Raya Sumbermanjing Wetan 3, Malang Kabupaten	-7.97940	112.61277	5	
+Wisata Bromo Snorkling Pulau Gili Probolinggo	Jalan Sukapura 9, Probolinggo	-7.87184	113.05206	5	
+Sangkar burung pulokulon	Jalan Raya Pulo Kulon 8, Grobogan	-7.08333	110.89999	5	
+Pulsa All Operator Chayo Tronik	JL.HASANUDIN RT 3/RW 13 WONOREJO KENCONG, Jember	-8.27569	113.37155	5	
+Kuburan Pulosari	Jalan Kasembon, Malang Kabupaten	-7.77579	112.30029	5	
+Masjid An-Nur Pule	Pacitan	-8.16375	110.97736	5	m
+Kantor Desa Puluhan Tengah	Jalan Raya Winong-Juwana, Pati	-6.76111	111.15199	5	
+Pulovile Salon	Jalan KH Mukmin 17, Sidoarjo	-7.46020	112.71526	5	
+AGEN KUOTA dan PULSA	Jalan Imam Bonjol 8, Pacitan	-8.19355	111.10271	5	
+Morena Pulsa CV. Jasa Payment Solution	Ds nguntoronadi rt25 rw 04 nguntoronadi magetan jawa timur	-7.70783	111.44662	5	
+Umbul Pule	Jalan Umbul Jl. Gunungsari, Banyuwangi	-8.27925	114.09219	5	
+Pulung Mas Karoseri	Jalan Gatot Subroto 111, Nganjuk	-7.59475	111.89555	5	
+Warkop "UrangAwak" Pulo wonokromo Surabaya baya	Jalan Pulo Wonokromo 267, Surabaya	-7.30514	112.72675	5	c
+SDN Pule 2	Kediri Kabupaten	-7.89839	112.04001	5	
+Jokin Pulsa Kudus	Loram Wetan, Kudus	-6.82310	110.85127	5	
+Pulukan computer&cell	Jembrana	-8.36667	114.64999	5	
+Balai Desa Pulo	Jl. A. Yani No.16, Lumajang	-8.18098	113.15213	5	
+Griya Pulong Maoni Glass	Pati	-6.83651	111.05482	5	
+Sumenep Pulau Madura	Jalan Taman Siswa 10, Sumenep	-7.01157	113.85638	5	
+Sumenep Pulau Madura	Jalan Taman Siswa 10, Sumenep	-7.01436	113.86306	5	
+Ultra Pulsa	Jalan Raya Madiun - Ponorogo 275	-7.70643	111.53651	5	
+Makam Islam RW 7 Pulo Wonokromo	Jl. Pulo Wonokromo, Surabaya	-7.30156	112.73353	5	
+Pulau Sempu Malang	Jalan Sendang Biru, Malang	-7.95287	112.60864	5	
+Pulau Sempu Malang	Jalan Sendang Biru, Malang	-7.96204	112.60243	5	
+Alun alun pulokarto	Jalan Mojogedang, Sragen	-7.43028	111.00918	5	
+Mandala Pulsa	Gg. Buyut Khori II No.15, RT.1/RW.1, Sidoarjo	-7.43118	112.72098	5	
+Warkop Cak Slank Dam Pulosari	Sidoarjo	-7.47090	112.54099	5	c
+Kantor Balai Desa Pule	Lamongan	-7.23551	112.16061	5	
+Toko Pulung Sari	Jl. Raya Montong No.Desa, Tuban	-6.94984	111.88366	5	

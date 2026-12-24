@@ -1,0 +1,25 @@
+Habit Dental Care	Jl. Baturetno No 35 Singosari Malang	-7.91031	112.68484	9	h
+Zusan Salon	Jl. Lowokjati, RT.07/RW.02, Malang Kabupaten	-7.90129	112.69837	9	
+Kanelop Coffee	Jl. Raya Baturetno No.235A, Malang Kabupaten	-7.90268	112.69827	9	c
+Warung Asik	Jl. Raya Dengkol No.3, Malang Kabupaten	-7.90318	112.69931	8	f
+Perum Jatayu pangkalan TNI AU MLG	Jalan Komodor udara ABD SALEH, Malang Kabupaten	-7.90580	112.69181	8	
+SDN Baturetno 01	Jl. Rogonoto No.40, Malang Kabupaten	-7.90203	112.69728	8	
+Warung Luwes	Jl. Rogonoto, RT.5/RW.4, Malang Kabupaten	-7.90031	112.69199	8	f
+Warkop OBS	Jl. Lowokjati No.227, Malang Kabupaten	-7.90203	112.69893	8	c
+Otomatis Cell	Jl. Lowokjati, RT.2/RW.2, Malang Kabupaten	-7.90259	112.69849	8	f
+SDN Baturetno 01 Singosari Malang	Jl. Raya Nampes Desa Baturetno Kecamatan Singosari Kabupaten	-7.91008	112.68150	8	
+Gunung Macan	Malang Kabupaten	-7.90666	112.68056	7	
+Gantangan Balaraja BC	Nampes Singosari, Malang Kabupaten	-7.90182	112.69568	7	
+Rest Area KM 84B Malang Strudel Playland	Jl. Tol Pandaan - Malang, Dusun Nampes, Baturetno, Kec. Sing, Malang Kabupaten	-7.90210	112.69621	7	
+Griya Anggrek Nagari	Perum Griya Nagari blok Q12, Malang Kabupaten	-7.91246	112.68286	7	
+Masjid Ar Ridho	Perum Jl. Griya Nagari, Malang Kabupaten	-7.91116	112.68165	7	m
+Kantor Desa Dengkol	Jl. Masjid No.274, Malang Kabupaten	-7.90383	112.69957	7	
+Bakso Pak Jenggot	Jl. Rogonoto, Malang Kabupaten	-7.90197	112.69659	6	f
+KB Angkasa Jatayu ABD	jl hendricus Susanto komplek Jatayu 2 gang 1 no 1 Dengkol Si, Malang	-7.91195	112.68169	6	
+Griya Nagari K4	Malang Kabupaten	-7.91063	112.68176	6	
+Ayam Kampung Malang	gg terusan Nangka,Taman Harjo, Singosari, Malang	-7.90020	112.68863	5	
+Pasar Dengkol	Gg. 7, Malang Kabupaten	-7.90342	112.69961	5	
+Puskesmas Pembantu Desa Dengkol	Gg. 4, Malang Kabupaten	-7.90598	112.69884	5	h
+Kafe galuh	Gg. III, Malang Kabupaten	-7.90616	112.69987	5	c
+Reza Kecap Production	Komp. Jatayu 2, Gg. III No.1, Malang Kabupaten	-7.90569	112.69947	3	c
+apotek anisa farma	Jalan Rogonoto 98, Malang	-7.90202	112.69617	3	

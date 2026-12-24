@@ -1,0 +1,59 @@
+Mirah Hotel	Jl. Yos Sudarso, Banyuwangi	-8.17273	114.38550	9	
+Ketapang Indah Hotel	Jl. Gatot Subroto No.6, Banyuwangi	-8.16106	114.39382	9	
+PT. Lundin Industry Invest	Jl. Lundin No.1 Sukowidi, Klatak, Kalipuro, Banyuwangi	-8.17547	114.38879	9	
+Marlin Restaurant and Beach Club	Jl. Gatot Subroto No.km 6, Banyuwangi	-8.16100	114.39380	9	f
+Hotel Permata Indah Permai	Jl. Yos Sudarso No.22, Banyuwangi	-8.17323	114.38512	9	
+Masjid Al-Ma'ruf	Jl. Yos Sudarso No.145, Banyuwangi	-8.17691	114.38312	9	m
+Pondok Pesantren Sunniyyah Salafiyah Baldat ush Shiddiq	Gg. Lestari, Banyuwangi	-8.16047	114.39316	9	
+Warung Ayam Betutu Spesial Mbak Timah	Perum GGM Blok EF 12 Klatak, Banyuwangi	-8.17779	114.38058	9	f
+Berlian Abadi Hotel Banyuwangi	Jalan Yos Sudarso 165, Banyuwangi	-8.17377	114.38391	8	
+Villa Solong	Jalan Solong, Banyuwangi	-8.16288	114.38931	8	
+3D Phone Repair	DEPAN PABRIK UDANG SSP BULUSAN, Banyuwangi	-8.16747	114.38745	8	
+triskele KAHYANGAN COFFEE	Dsn.Kacangan Asri Kel.Gombengsari Kec.Kalipuro, Banyuwangi	-8.16338	114.38914	8	c
+Cabdin kehutanan banyuwangi	Banyuwangi	-8.17318	114.38293	8	
+Warung Biru Indah	Jl. Situbondo - Banyuwangi No.51	-8.16160	114.39001	8	f
+Warung WB	Jl. Yos Sudarso No.22, Banyuwangi	-8.17312	114.38514	8	f
+Warung Bakso	Jl. Gatot Subroto, Banyuwangi	-8.17043	114.38661	8	f
+Puskesmas Klatak_banyuwangi	Banyuwangi	-8.17380	114.38220	8	
+Tya Production Juara Trophy Banyuwangi	Jalan Perumahan Brawijaya Regency 9, Banyuwangi	-8.16288	114.38931	8	
+SD Negeri 01 Bulusan	Jalan Jenderal Gatot Subroto 66, Banyuwangi	-8.16190	114.38918	8	
+RM Seafood Tanjung Lestari Banyuwangi	Jalan Yos Sudarso 107, Banyuwangi	-8.17405	114.38447	8	f
+Ocean Wedding Bali	Jalan Batu Bolong, Br. Dinas Karang Boma, Desa Pecatu, Banyuwangi	-8.16088	114.39445	8	
+Haribo Tours	Jl. Yos Sudarso No.175, Banyuwangi	-8.17382	114.38458	8	
+SPBU Banyuwangi Yos Sudarso TAC	Jl. Yos Sudarso, Ds.Klatak Kec. Kalipuro, Kab. Banyuwangi, J	-8.17083	114.38668	8	g
+PT. Tuna Indonesia Mandiri	Jl. Yos Sudarso No.147, Banyuwangi	-8.17569	114.38429	7	f
+Jnt Cargo Bwi019a	Jl. YOS SUDARSO. LINGKUNGAN Tj KLATAK, Kec. Kalipuro, Kabupa, Kecamatan Kalipuro	-8.17579	114.38358	7	
+Kedai Sekar Ayu	Jalan Yos Sudarso 175, Banyuwangi	-8.17343	114.38496	7	f
+Samarwulu	Jl. Gatot Subroto, Kecamatan Kalipuro	-8.17494	114.38309	7	
+Mahkota Plengkung	218 Yos Sudarso Street, Banyuwangi, Indonesia	-8.17378	114.38524	7	
+Kolokke Cakmoklatak	Jalan Griya Giri Mulia Blok BC 6, Banyuwangi	-8.17832	114.38092	7	f
+Windu Blambangan Sejati	Jl. Gatot Subroto No.KM. 5, RW.No.18, Banyuwangi	-8.16374	114.38898	7	
+Masjid Al-Muttaqin	Perumahan GGM, RT.05/RW.04, Banyuwangi	-8.17828	114.38108	7	m
+Semen Bosowa Banyuwangi PT	Jalan Gatot Subroto, Banyuwangi	-8.16827	114.38915	7	
+Kampoeng Batara	Banyuwangi	-8.16329	114.38920	6	
+Rizki Mobil Banyuwangi	Jalan Situbondo - Banyuwangi 136	-8.16366	114.38963	6	
+Posbankum Kelurahan Klatak	Klatak Kalipuro, Banyuwangi	-8.17741	114.38284	6	
+Perum Graha Indah Klatak	Perum Jl. Graha Indah Klatak Blok D10, Banyuwangi	-8.17289	114.38297	6	
+Kendra	Jl. BaWean gg. Kenanga Sukowidi klatak kalipuro, Banyuwangi	-8.16288	114.38931	6	
+Perum Griya Klatak Asri	Perum kavling klatak asri No.blok c08, Banyuwangi	-8.17711	114.38122	6	
+Oto.Com Banyuwangi	Link.sukowidi RT 01 RW 03 kelurahan klatak kecamatan kalipur, Banyuwangi	-8.16288	114.38931	6	f
+Terminal LPG Banyuwangi	Jalan Situbondo - Banyuwangi Lingkungan Tj. Klatak Kec. Kali	-8.16896	114.38762	6	g
+Azolla Garden	banyuwangi	-8.16288	114.38931	6	
+PPI Selat Bali-Selat Lombok	Jln. Gatot Subroto, Perum Wiradata Beach B 10, RT. 006 / RW., Banyuwangi	-8.16362	114.39014	5	
+Penginapan Pelengkung Hotel dan Resto	Jalan Yos Sudarso, Kecamatan Banyuwangi	-8.16882	114.38811	5	
+TK Setyawati	Banyuwangi	-8.17665	114.38350	5	
+Hotel Manyar	Jalan Jenderal Gatot Subroto 110, Banyuwangi	-8.17566	114.38356	5	
+Hotel Lingkar & Restaurant	Ketapang, Banyuwangi	-8.17278	114.38613	5	
+Nayla yamaha	Jalan Gatot Subroto 11, Banyuwangi	-8.16108	114.39381	5	
+Wisata Kawah Ijen	Banyuwangi	-8.17368	114.38431	5	
+Ma'had Sunniyah Salafiyyah Lil Banat Roudlotul Batul Az Zahro Banyuwan	Ponpes Raudatul Batul Az Zahra Jalan Pesantren 28 Kampung Ba	-8.16753	114.38546	5	
+Edi Susanto, S.H., & Partners	Kelurahan Bulusan, Jl. Wiradata Beach, Banyuwangi	-8.16365	114.39008	5	
+Banyuwangi Asyik	Jl. Yos Sudarso No..175, Banyuwangi	-8.17347	114.38472	4	
+Kantor Kelurahan Bulusan	Banyuwangi	-8.16262	114.38745	4	
+Wisma lingkar	Banyuwangi	-8.16594	114.38824	4	
+bluefire.indonesia	Graha Indah Klatak II block C3, Banyuwangi	-8.16288	114.38931	4	
+New Arena Hotel	Jalan Poppies I Gg Sorga, Banyuwangi	-8.17484	114.38382	3	
+Toko Tugu Mas	Jalan Yos Sudarso 80, Banyuwangi	-8.17340	114.38278	3	
+Dealer Hyundai Rajawali Perkasa Motor	Jalan Yos Sudarso Klatak, Banyuwangi	-8.17115	114.38654	3	
+Alfamart	Jalan Jenderal Gatot Subroto, Banyuwangi	-8.16101	114.38845	3	s
+Jawa Pos Radar Banyuwangi	Jalan Yos Sudarso 89, Banyuwangi	-8.17428	114.38432	3	

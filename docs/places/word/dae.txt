@@ -1,0 +1,205 @@
+Perumda BPR Bank Daerah Kabupaten Madiun	Jl. Marsma TNI Anumerta R. Iswahjudi No.30, Madiun	-7.62484	111.49526	9	a
+Perpustakaan Daerah Gresik	Jalan Jaksa Agung Suprapto 20, Gresik	-7.16177	112.65356	9	
+Rumah Sakit Jiwa Daerah Surakarta	Jalan Ki Hajar Dewantara 80, Surakarta	-7.55733	110.86388	9	h
+Coto Daeng Surabaya	Jalan Ketabang Kali 39, Surabaya	-7.25728	112.74343	9	f
+Coto Makassar Daeng Kulle	Jl. Achmad Jais No.4, Surabaya	-7.25554	112.74238	9	f
+Badan Pendapatan Daerah Kota Malang	Perkantoran Terpadu Gedung B, Jl. Mayjen Sungkono First Floo, Malang Kota	-8.03217	112.64131	9	
+Coto Makassar Daeng Rewa	Jalan Manyar Kertoadi 81e, Surabaya	-7.28169	112.78401	9	f
+Coto Makassar Daeng Muchtar	Jl. Raya Kupang Indah No.55, Surabaya	-7.27679	112.70797	9	f
+Dinas Kearsipan Daerah Kabupaten Lamongan	Jl. Basuki Rahmat No.178, Lamongan	-7.11934	112.40446	9	
+Toko SARI Kertosono Pusat Oleh-Oleh Khas Daerah	Jalan Supriadi 71, Nganjuk	-7.59078	112.10825	9	f
+Perusahaan Umum Daerah Air Minum Mojopahit	Jl. Pahlawan No.4, Mojokerto Kabupaten	-7.52511	112.55760	9	
+Laboratorium Kesehatan Daerah	Jl. Bendul Merisi No. 126, Surabaya	-7.30604	112.74557	9	
+Pasar Daerah Karang Rejo	Jl. Ikan Wader Pari, Banyuwangi	-8.22232	114.37592	9	s
+COTO HAJI DAENG SYAFIK	Bratang Binangun 5A no 33, Surabaya	-7.29780	112.75901	9	f
+Dinas Pengelolaan Keuangan Daerah Kabupaten Pasuruan	Jl. Panglima Sudirman No.24, Pasuruan	-7.64951	112.90141	9	
+Depo Arsip Daerah Kabupaten Blora	Jl. Gor, Blora	-6.96504	111.42150	9	
+Rumah Sakit Daerah Balung	Jl. Rambipuji, Jember	-8.27093	113.53983	9	h
+Badan Penanggulangan Bencana Daerah Kabupaten Tulungagung	Jalan Mastrip 24, Tulungagung	-8.08390	111.90712	9	h
+Museum Daerah Tulungagung	Jl. Raya Boyolangu No.km 4, Tulungagung	-8.10236	111.89671	9	
+Sekretariat Daerah Kabupaten Mojokerto Asisten Administrasi Umum	Jl. Ahmad Yani No.16, Mojokerto Kota	-7.46316	112.43327	9	
+Laboratorium Pengelolaan Keuangan Daerah	Jalan Sikatan 10, Surabaya	-7.23876	112.73483	9	
+Perpustakaan Daerah Tuban	Jl. Sunan Kalijogo No.10, Tuban	-6.89401	112.04726	9	
+Perpustakaan Daerah	Jalan Letjend Panjaitan 49, Jember	-8.17872	113.70766	9	
+Daeng Dalle	Jl. Raya Jemursari No.252 A, Surabaya	-7.31384	112.75597	9	f
+Gedung Bedah Pusat Terpadu Rumah Sakit Umum Daerah Dr. Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26946	112.75713	9	h
+Coto Makasar Daeng Rudi	Jalan Galunggung 65, Malang Kota	-7.96729	112.61346	9	f
+Sekretariat Daerah Kabupaten Trenggalek	Jalan Ahmad Yani 1, Trenggalek	-8.04708	111.70919	9	
+Badan Pendapatan Daerah Kabupaten Jombang	Jl. KH. Wahid Hasyim No.137, Jombang	-7.55303	112.23587	9	
+Bank Daerah Kota Madiun	BPR Daerah Madiun, Jalan Imam Bonjol 70	-7.62436	111.53640	9	
+Pasar Daerah Mendenrejo	Jl. Randublatung - Menden No.Km 1, Blora	-7.24589	111.45499	9	f
+Yayasan Hang Tuah Daerah Surabaya	Jalan Laksamana M Nasir 46, Surabaya	-7.21542	112.72567	9	
+Pasar Daerah Ploso	Jl. Raya Ploso No.100, Jombang	-7.45176	112.22605	9	f
+Info Kereta Api Daerah Operasi 8 Surabaya	Jalan Gubeng Masjid 1, Surabaya	-7.26564	112.75269	9	
+Rumah Sakit Umum Daerah Bhakti Dharma Husada	Jl. Kendung No.115-117, Surabaya	-7.25549	112.63550	9	h
+Kepolisian Daerah Jawa Timur	Jl. A. Yani, Surabaya	-7.33204	112.73058	9	
+Hotel Daerah Batu	Jalan Panglima Sudirman 85, Batu	-7.86961	112.52219	9	
+Kantor Dinas Perpustakaan dan Arsip Daerah	Caruban Sidoharjo Pacitan Sub-District	-8.19564	111.09840	9	
+SMK Daerah Situbondo	Jalan Basuki Rahmat 261, Situbondo	-7.69953	114.02475	9	
+Badan Penanggulangan Bencana Daerah Provinsi Jawa Timur	Jalan S Parman 54B, Sidoarjo	-7.36042	112.72806	9	
+Badan Penanggulangan Bencana Daerah Provinsi Jawa Timur	Jalan S Parman 54B, Sidoarjo	-7.36070	112.72295	9	
+Rumah Sakit Umum Daerah Padangan	Jl. Dr. Soetomo No.02, Bojonegoro	-7.16784	111.60935	9	h
+Daewoo Phone	Jalan Jambangan - Grompol, Mojogedang Munggur, Sragen	-7.52127	110.98946	9	
+RS Umum Daerah Ngimbang	Jalan Raya Jombang, Lamongan	-7.32448	112.36188	9	h
+Sekretariat Daerah Kabupaten Situbondo	Jl. Pb. Sudirman No.1, Situbondo	-7.70727	114.00179	9	
+Badan Pelayanan Pajak Daerah Kabupaten Sidoarjo	Jl. Pahlawan No.56, Sidoarjo	-7.44950	112.70546	9	
+Rumah Sakit Umum Daerah dr. Haryoto	Jl. Basuki Rahmat No.5, Lumajang	-8.12201	113.22767	9	h
+RS Umum Daerah Asembagus-ER	Jalan Raya Banyuwangi, Krajan, Wringinanom, Situbondo	-7.75097	114.23421	9	h
+Bank Pembangunan Daerah Jawa Timur	Jalan Alun Alun Barat 4, Lumajang	-8.13502	113.22356	9	a
+Daerah Basis Angkatan Laut (DBAL)	Hang Tuah, Surabaya	-7.20870	112.73795	9	
+BPR Daerah Kabupaten Kediri	Jl. Panglima Sudirman No.141, Kediri Kota	-7.82295	112.01118	9	a
+Badan Penanggulangan Bencana Daerah (Bpbd) - Kabupaten Gresik	Jalan Dr. Wahidin S. H, Gresik	-7.16690	112.60464	9	
+Rumah Sakit Umum Daerah Kalisat	Jalan M H Thamrin 23, Jember	-8.21270	113.69151	9	h
+Daesung Bakery Prigi	Dsn Prigi Rt 30 Rw 06 Ds Prigi Kec Watulimo Kab Trenggalek	-8.26750	111.71877	8	f
+Inspektorat Daerah Kabupaten Bondowoso	Jl. Ahmad Yani No.19, Bondowoso	-7.91589	113.82034	8	
+Kantor UPTD Pelayanan Pajak Daerah Surabaya 8	Jalan Rungkut Asri Timur XVIII/2 RK 5LNo.9, Surabaya	-7.32950	112.78786	8	
+Badan Kepegawaian Daerah Kabupaten Tuban	Jalan Raya Patimura 23-25, Tuban	-6.89828	112.07223	8	
+Badan Kepegawaian Daerah Kab. Trenggalek	Jalan Sutran 11, Trenggalek	-8.05843	111.71712	8	
+Inspektorat Daerah	Komplek Perkantoran Kudus, Jl. Kyai Mojo No.35	-6.81474	110.86025	8	
+Badan Pendapatan Pengelolaan Keuangan dan Aset Daerah	Jl. S. Parman No.23, Grobogan	-7.08302	110.91806	8	
+Laboratorium Kesehatan Daerah Kabupaten Lumajang	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.125, Lumajang	-8.10359	113.22450	8	
+Dinas Penanggulangan Bencana Daerah Ponorogo	Jalan Sekar Putih Tim. 32, Ponorogo	-7.87209	111.49162	8	
+Perpustakaan Daerah Rembang	Jalan Raya Pantura 83, Rembang	-6.70396	111.34078	8	
+Rumah Sakit Umum Daerah Padangan	Jalan Raya Ngawi, Bojonegoro	-7.15825	111.87937	8	h
+PD BPR Bank Daerah Kabupaten Kediri	Kawasan Simpang Lima Gumul Kec. Ngasem, Kediri	-7.81606	112.06084	8	
+PD BPR Bank Daerah Kabupaten Kediri	Kawasan Simpang Lima Gumul Kec. Ngasem, Kediri	-7.82132	112.05790	8	
+Gudang Farmasi Laboratorium Kesehatan Daerah Magetan	Jl. Tripandita No.19, Magetan	-7.64066	111.33459	8	
+Dinas Ketahanan Pangan Daerah Kabupaten Grobogan	Jl. Dr. Sutomo No.3, Grobogan	-7.09793	110.91487	8	
+Perusahaan Daerah Air Minum Kota Kediri	Jl. A. Yani No.2, Kediri Kota	-7.81756	112.02962	8	
+Rumah Sakit Umum Daerah Kalisat	Jalan MH Thamrin 31, Jember	-8.21419	113.67722	8	h
+Rumah Sakit Umum Daerah Bangil	Jalan Dr Soetomo 101, Pasuruan	-7.60547	112.81882	8	h
+PT. BPR. Bank Daerah Lamongan Perseroda	Jalan Panglima Sudirman 56, Lamongan	-7.11397	112.42456	8	a
+Perusahaan Daerah Air Minum	Jalan Pahlawan 40, Mojokerto	-7.47794	112.43941	8	
+Bubur ayam Agassi dan Coto Makassar daeng tojeng	Jl. Manyar Kertoarjo XIII No.15, Surabaya	-7.27784	112.76476	8	f
+Kantor Lazismu Daerah Trenggalek	Jl. Kh Agus Salim No.11, Trenggalek	-8.05246	111.70988	8	
+Badan Pendapatan Daerah Kabupaten Lamongan	Lamongan	-7.12691	112.41447	8	
+Inspektorat Daerah Kota Malang	Jl. Simpang Jl. Mojopahit No.1, Malang Kota	-7.97877	112.63340	8	
+Pasar Daerah Mojoagung Jombang	Jl. Raya Mojoagung, Gambiran Utara, Gambiran, Kec. Mojoagung	-7.56803	112.33408	8	
+Badan Pendapatan Pengelolaan Keuangan dan Aset Daerah BPPKAD	Jl. RA. Kartini No.2, Tuban	-6.89742	112.06453	8	
+Inspektorat Daerah Kabupaten Malang	Jalan Raya Mondoroko 17B, Malang Kabupaten	-7.90745	112.65933	8	
+Rumah Sakit Umum Daerah Genteng	Jalan Sultan Hasanuddin 98, Banyuwangi	-8.36530	114.16331	8	h
+Dewan Perwakilan Rakyat Daerah Kabupaten Mojokerto	Jl. Ahmad Yani No.16, Mojokerto Kota	-7.46330	112.43276	8	
+Daekyo EyeLevel Kilisuci	Jalan Kili Suci 11, Kediri	-7.82322	112.01823	8	
+Badan Kepegawaian Daerah	Jl. Soekarno Hatta No.2 A, Bangkalan	-7.04381	112.73726	8	
+Perpustakaan Umum Daerah Sumenep	Jl. Trunojoyo No.2A, Sumenep	-7.00971	113.85820	8	
+Rumah Sakit Umum Daerah Padangan Bojonegoro	Jalan Veteran Bojonegoro	-7.15964	111.89964	8	h
+Badan Pengelola Keuangan & Aset Daerah	Jalan Mayor Sugianyar, Jembrana	-8.35426	114.63486	8	
+Perpustakaan Daerah Banyuwangi	Jalan Jaksa Agung Suprapto, Banyuwangi	-8.21643	114.36614	8	
+Rumah Sakit Umum Daerah Dr. Sayidiman	Jalan Letjen S Parman 2, Magetan	-7.65333	111.33533	7	h
+Rumah Sakit Umum Daerah Sidoarjo	Jalan Mojopahit 667, Sidoarjo	-7.46382	112.71689	7	h
+Badan Kepegawaian Daerah Kabupaten Lumajang	Jalan Alun Alun (belakang kantor pemda), Lumajang	-8.11484	113.22907	7	
+Badan Perencanaan Pembangunan Penelitian dan Pengembangan Daerah	Jl. Dr. Wahidin Sudirohusodo No.245, Gresik	-7.17088	112.60003	7	
+Pasar Daerah Mulyorejo	Jl. Randu Blatung, Blora	-7.16031	111.56369	7	f
+Sekretariat Daerah Kabupaten Sidoarjo	Jl. Gubernur Suryo No.1, Sidoarjo	-7.44756	112.71809	7	
+Coto Makassar Daeng Rudy	Jalan Trunojoyo 20, Malang Kota	-7.97425	112.63683	7	f
+Perpustakaan Daerah Kabupaten Nganjuk	Jalan Diponegoro Mangundikaran Mangun Dikaran Kec. Nganjuk	-7.60272	111.90475	7	
+Dinas Kearsipan dan Perpustakaan Daerah Kabupaten Grobogan	Jl. Jend Sudirman No.39, Grobogan	-7.07864	110.91640	7	
+Dinas Kebudayaan dan Pariwisata Daerah Kabupaten Nganjuk	Jalan Mastrip 7, Nganjuk	-7.59929	111.90913	7	
+Dinas Pendapatan, Pengelolaan Keuangan dan Aset Daerah Kab Jombang	Jl. KH. Wachid Hasyim No. 49, Jombang	-7.53847	112.23945	7	
+Perusahaan Daerah Air Minum	Jalan Ronggowarsito 18, Sragen	-7.42387	111.03566	7	
+Coto Makassar Daeng Mochtar	Raya Kupang, Surabaya	-7.28042	112.70001	7	f
+Daebak Korean Street Food	Jalan Putat Jaya Lebar C 11, Putat Jaya, Sawahan, Surabaya, 	-7.28040	112.71905	7	f
+Badan Pendapatan Daerah Provinsi Jawa Timur	Jl. Manyar Kertoarjo No. 1, Surabaya	-7.27899	112.76406	7	
+Pimpinan Daerah Muhammadiyah Sidoarjo	Jl. Mojopahit 666, Sidoarjo	-7.46664	112.71647	7	
+Coto Makassar Daeng Muchtar	Jl. Raya Kupang Indah, Surabaya	-7.27938	112.70782	7	f
+Rumah Sakit Umum Daerah Waluyojati	Jalan Dr Sutomo 1, Probolinggo	-7.74986	113.21761	7	h
+Coto Makassar Daeng Makmur	Jl Kedungdoro 20, Kecamatan Sawahan	-7.25982	112.73244	7	f
+Badan Kepegawaian Daerah	Jl. Soekarno-Hatta, Bangkalan	-7.03920	112.74090	7	
+RS Daerah Besuki	Jalan Melati, Besuki, Situbondo	-7.73627	113.69535	7	h
+HNI HPAI Daerah Pakamban Daya Sumenep	JL. Kyai. Syamhari, Prang Alas, Pakamban Daya, Pragaan, Sume	-7.08293	113.64385	7	h
+Badan riset dan inovasi daerah	Jalan Jimerto 25, Surabaya	-7.25790	112.74754	7	
+Dinas Perpustakaan Daerah Kabupaten Lamongan	Jl. Jaksa Agung Suprapto No.65, Lamongan	-7.11104	112.40916	7	
+Kos Kebalen daerah Perak Surabaya	Gang Kebalen Wetan X 31, Surabaya	-7.22549	112.73515	7	
+Badan Pengelola Keuangan dan Aset Daerah Provinsi Jawa Timur	Jl. Johar No.19-21, Surabaya	-7.24568	112.74097	7	
+Museum Daerah Kabupaten Lumajang	Krajan Wonorejo Kedungjajang, Lumajang	-8.07541	113.23634	7	
+Badan Kepegawaian Daerah Kabupaten Wonogiri	Jl. Kab. No.6, Wonogiri	-7.81541	110.92595	7	
+Muhammadiyah Daerah Sukoharjo	Jalan Dr Muwardi 4D, Sukoharjo	-7.68555	110.85393	7	
+Coto Makassar Sop Konro Daeng Rudi	Jl. Galunggung No.65, Malang Kota	-7.96729	112.61346	7	f
+Rumah Sakit Umum Daerah Jombang	Jalan KH Wachid Hasyim 52, Jombang	-7.54984	112.23676	7	h
+Rumah Sakit Umum daerah pare	Kediri	-7.75983	112.17588	7	h
+Badan Pajak dan Retribusi Daerah Kabupaten Lumajang	Jalan Cokrosujono 6, Lumajang	-8.13455	113.22638	7	
+Rumah Sakit Umum daerah pare	Kediri	-7.75597	112.18296	7	h
+Perpustakaan Umum Daerah Kota Batu	Jl. Kartini No.14, Batu	-7.87109	112.52521	7	
+Badan Kepegawaian Daerah Kabupaten Banyuwangi	Jl. K.H. Agus Salim No.20A, Banyuwangi	-8.22776	114.36060	7	
+Badan Keuangan Daerah Kab. Karanganyar	Jalan KH Wahid Hasyim 2, Karanganyar	-7.59712	110.94698	7	
+Gedung Keuangan Daerah Kabupaten Blora	Blora	-6.96935	111.40031	7	
+Daeler UMC SUZUKI Jl.waru Sidoarjo	Sidoarjo	-7.35009	112.72990	7	
+Kantor Sekretariat Daerah Pemerintah Kabupaten Kediri	Jalan Sukarno Hatta No.01, Kediri Kabupaten	-7.80921	112.04195	7	
+Badan Perencanaan Pembangunan Daerah	Jalan Sultan Agung 32, Pasuruan	-7.66241	112.90441	7	
+Kantor Pimpinan Daerah Muhammadiyah Tuban	Jl. Pramuka I No.10, Tuban	-6.89814	112.04817	7	
+Laboratorium Kesehatan Daerah Dinas Kesehatan Kabupaten Rembang	Jalan Raden Saleh 3, Rembang	-6.70612	111.33987	7	
+UPT Laboratorium Kesehatan Daerah	Jl. Dr. Wahidin Sudirohusodo No.702, Gresik	-7.16655	112.60721	6	
+DAENK Sinjai	Jl anyelir pare, kediri	-7.75598	112.18328	6	
+Pondok BPR Bank Daerah Pati	Jl. Supriyadi No.71, Pati	-6.75470	111.03505	6	a
+Badan Kepegawaian Daerah Blora	Jl. Reksodiputro No.24, Blora	-6.97409	111.41589	6	
+Badan Pendapatan Daerah (BAPENDA) Kabupaten Bangkalan	Jl. Soekarno Hatta No.35, Bangkalan	-7.04832	112.73736	6	
+Badan Kepegawaian Daerah Tulungagung	Jalan KH Ahmad Dahlan 31, Tulungagung	-8.05096	111.89793	6	
+Rumah Sakit Umum Daerah Karanganyar	Jalan Kom L Yos Sudarso,Karanganyar,Karang Anyar, Karanganya	-7.59149	110.94997	6	h
+Daerah Wisata Tawangmangu	Tawangmangu, Karanganyar	-7.66287	111.13219	6	
+Sekretariat Daerah Pemerintah Kabupaten Malang	Jl. Merdeka Timur No.03, Malang Kota	-7.98260	112.63174	6	
+Perpustakaan Umum Daerah Kabupaten Blora	Jl. A Yani Taman M Sarbini Blora	-6.96668	111.42435	6	
+Polisi Militer Daerah Militer V/Brawijaya	Surabaya	-7.29686	112.72497	6	
+DPU. Pengairan Daerah	Jl. Kyai H. Agus Salim No.21, Nganjuk	-7.60354	111.90403	6	
+Label Baju Daerah Gresik	WA 0858-5009-3543 Wadak Kidul, Duduk Sampeyan, Gresik	-7.12343	112.52473	6	
+BLKK Pimpinan Daerah Muhammadiyah Blora	Jl. Nasional Blora - Cepu No.km-4	-6.97072	111.45065	6	
+UPT Pengelolaan Pendapatan Daerah JATIM	Jl. Ahmad Yani No.86, RW.06, Bondowoso	-7.92546	113.81599	6	
+Badan Keuangan dan Aset Daerah Kota Batu	Jl. Panglima Sudirman No. 507, Batu	-7.86737	112.51485	6	
+Persewaan Villa/kamar Daerah Pacet	Desa Padusan,Kecamatan Pacet, Mojokerto Kabupaten	-7.68307	112.54226	6	
+Rumah Sakit Umum Daerah Dr Iskak	Jalan Dr Wahidin Sudirohusodo, Kediri Kabupaten	-7.81014	112.08279	6	h
+SMK Daerah Situbondo	Jl. Basuki Rahmad No. 261 Situbondo	-7.70669	114.00533	6	
+Pimpinan Daerah Muhammadiyah Kota Malang	Jalan Gajayana 28, Malang Kota	-7.94973	112.60863	6	
+Dinas Pendapatan Pengelolaan Keuangan dan Aset Daerah Pemerintah Kabup	JL. Dr. Wahidin Sudiro Husodo, No. 245, Gresik	-7.16798	112.59885	6	
+Badan Keuangan Daerah Kabupaten Probolinggo	Jl. Raya Panglima Sudirman No.214, Probolinggo	-7.76210	113.41648	6	
+Kantor Badan Pendapatan Daerah	Jalan Veteran, Pacitan	-8.19147	111.10334	6	
+Rumah Terapi Pijat Bekam Daeng Almadaniah Kaswari	Jl. Kaswari Gg. 03 No.36, RT.040/RW.013, Madiun	-7.64079	111.51342	6	
+Rumah Sakit Umum Daerah Cepu	Jalan RSU 50, Blora	-7.15136	111.58585	6	h
+Polri Daerah Jawa Timur Resort Sidoarjo	Jalan Pahlawan 76, Sidoarjo	-7.45135	112.72160	6	
+Polri Daerah Jawa Timur Resort Sidoarjo	Jalan Pahlawan 76, Sidoarjo	-7.44883	112.70528	6	
+Wisma daerah prajamukti	Jalan Gayung Kebonsari 4, Surabaya	-7.33144	112.72267	6	
+Badan Perencanaan Pembangunan Daerah Kota Madiun	Jalan DI Panjaitan 11A, Madiun	-7.65093	111.53165	6	
+UPT Badan Pendapatan Daerah Surabaya Selatan	Jl. Kertomenanggal II No.309, Surabaya	-7.34149	112.72990	6	
+Badan Kepegawaian Daerah Kota Kediri	Jalan Himalaya 11, Kediri	-7.81282	111.99414	6	
+Pimpinan Daerah Nasyiatul 'Aisyiyah	Jl. DR. Cipto No.2 No. 39, Wonogiri	-7.81594	110.92448	6	
+Bagian Hukum Sekretariat Daerah Kabupaten Ponorogo	Jl. Aloon-Aloon Utara No.9, Ponorogo	-7.87002	111.46297	6	
+RS Umum Daerah Ibnu Sina Kab. Gresik	Gresik	-7.16174	112.65111	6	h
+Rumah Sakit Jiwa Daerah Surakarta	Jalan Ki Hajar Dewantara 74, Surakarta	-7.55552	110.85468	6	h
+Terapi Zona Daeng Abi Faiz	Jalan Kaswari 3, Madiun	-7.63972	111.51266	6	h
+UPT Badan Pendapatan Daerah	Jl. Letjen S Parman No.144, Banyuwangi	-8.24552	114.35039	5	
+Kedai Daeng Sila	Jalan Petemon Sidomulyo III 5, Surabaya	-7.26034	112.72002	5	f
+Perumahan 'Podo Rukun Exsekutif' Daerah Batu	Jl. Mojorejo,kec.junrejo, Batu	-7.90221	112.56590	5	
+Rumah Sakit Umum Daerah Dr. Soetomo	Jalan Prof Dr Moestopo 47, Surabaya	-7.26500	112.75799	5	h
+Perusahaan Daerah Air Minum Kota Madiun	Jalan Sulawesi 18, Madiun Kota	-7.62774	111.52093	5	
+Rumah Sakit Jiwa Daerah Surakarta	Jalan Ki Hajar Dewantoro 80, Surakarta	-7.56062	110.85074	5	h
+Perusahaan Daerah Pasar Surya	Jl. Kedungsari, Surabaya	-7.26792	112.73631	5	f
+Rumah Sakit Umum Daerah Kepanjen	Jalan Panggung 1, Malang	-7.96515	112.62582	5	h
+Perusahaan Daerah Air Minum Kota Madiun	Jalan Sulawesi 18, Madiun	-7.62776	111.52234	5	
+kost daerah Tambak Madu 2, Surabaya	Jalan Tambak Madu II 8, Surabaya	-7.24544	112.75603	5	
+Pusat makanan ringan dan kue kering daerah jombang dan sekitarnya	Jalan Prof Dr Nurcholis Majid 19, Jombang	-7.54216	112.21886	5	f
+PPM Daerah Kudus	Jalan Terban 1, Kudus	-6.79345	110.95039	5	
+Sekretariat Daerah Kabupaten Situbondo	Jalan Pb. Sudirman 1, Situbondo	-7.70996	113.99245	5	
+Perpustakaan Daerah Tulungagung	Tulungagung	-8.07227	111.88525	5	
+Badan Perencanaan Pembangunan Daerah Kabupaten Lumajang	Jl. Alun-Alun Utara No.7, Lumajang	-8.13383	113.22459	5	
+Rumah Sakit Umum Daerah	Jalan Yetro Sinseng 65,Lanjas,Teweh Tengah, Muarateweh, Situbondo	-7.69709	113.99500	5	h
+Kwartir Daerah Gerakan Pramuka Jawa Timur	Jl. Raya Kertajaya Indah No.77A, Surabaya	-7.28017	112.77911	5	
+Pasar Beras Daerah Cepu	Blora	-7.14344	111.59750	5	f
+Monumen Macan Putih Komando Daerah Muria	Kudus	-6.71126	110.93031	5	
+Perpustakaan daerah surabaya	Menur pumpungan, Surabaya	-7.30466	112.70483	5	
+Rumah Sakit Daerah Panti Waluyo Caruban	Jalan Jenderal A Yani Km 2, Caruban	-7.53856	111.65411	5	h
+Badan Keuangan dan Aset Daerah Kabupaten Malang	Jl. Agus Salim No.7, Malang Kota	-7.98324	112.63308	5	
+Perpustakaan Daerah Menur	Jalan Menur Pumpungan, Surabaya	-7.28581	112.77200	5	
+Perpustakaan Daerah Magetan	Magetan	-7.65363	111.33427	5	
+Daeler Resmi Dunia Motor 2 Gending,Probolinggo,Jawa timur	jl.pabrik sasa gending, Probolinggo	-7.79170	113.32388	5	
+Rumah Sakit Umum Daerah	Jembrana	-8.35906	114.59621	5	h
+Rumah Sakit Daerah Mardi Waluyo	Jalan Dr Soetomo 29, Blitar	-8.09625	112.17901	5	h
+Bank Daerah Bojonegoro Cabang Kalitidu	JL. Raya Bojonegoro - Cepu Ds.Panjunan - Kalitidu	-7.13035	111.77211	5	
+Pemerintah Daerah Kabupaten Jembrana	Jembrana	-8.35777	114.63699	5	
+PD BPR Bank Daerah Bojonegoro	Jl. Mastrip No.35, Bojonegoro	-7.14850	111.87705	5	a
+RS Umum Daerah Karanganyar	Karanganyar	-7.59657	110.95119	5	h
+Sekretaris Daerah Propinsi	Surabaya	-7.24834	112.73814	5	
+Sekretariat Daerah Provinsi Jawa Timur - Asisten Ekonomi Dan Pembangun	Surabaya	-7.24787	112.73821	5	
+Daerah Operasi 8 Surabaya	Jl.Gubeng Masjid, Surabaya	-7.26513	112.74300	5	
+daengdalle01	Jalan Raya Jemursari 252, Surabaya	-7.32178	112.74368	5	f
+Pasar Daerah Jiken	Jl. Nasional Blora - Cepu	-7.00608	111.51253	5	f
+Pimpinan Daerah Muhammadiyah Surabaya	Jl. Wuni No.9, Surabaya	-7.26129	112.74463	5	
+Rumah Sakit Umum Daerah dr. Soeroto	Jalan Dokter Wahidin No.27, Ngawi	-7.39246	111.44558	5	h
+Bank Pembangunan Daerah Jawa Timur	Jalan I Gusti Ngurah Rai 1, Tulungagung	-8.06573	111.90749	5	a

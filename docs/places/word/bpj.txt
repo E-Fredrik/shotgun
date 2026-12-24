@@ -1,0 +1,79 @@
+BPJS Ketenagakerjaan Jombang	Jl. Sukarno Hatta No.B 22, RW.23, Jombang	-7.53664	112.25189	9	
+BPJS Kesehatan	Jalan Tumenggung Suryo 44, Malang Kota	-7.96270	112.64127	9	
+BPJS Ketenagakerjaan Cabang Malang	Jalan Dr Sutomo 1, Malang Kota	-7.96977	112.63387	9	
+Kantor BPJS Kesehatan Kabupaten Situbondo	Situbondo	-7.69438	113.99516	9	
+Kantor BPJS Trenggalek	Jalan Soekarno Hatta No. 26 Kelutan, Trenggalek	-8.06070	111.70763	9	
+BPJS Jl Jawa Jember	Jln .Riau, Jember	-8.16873	113.72292	9	
+Kantor Bpjs Tulungagung	Tulungagung	-8.07500	111.90246	9	
+BPJS Ketenagakerjaan	Jl. WR Supratman No.62, Tuban	-6.90030	112.06830	9	
+BPJS Kesehatan Wilayah Sidoarjo	Jalan Pahlawan 98, Sidoarjo	-7.44943	112.71004	9	
+Klinik BPJS Insan Prima	Wonokoyo timur, RT.1/RW.1, Pasuruan	-7.59176	112.72062	9	h
+Kantor BPJS Kabupaten Karanganyar	Jl. Lawu, Karanganyar	-7.60179	110.96684	9	
+BPJS Kesehatan Cabang Mojokerto	Jalan Empunala 46, Mojokerto	-7.46672	112.44190	9	
+BPJS Ketenagakerjaan	Banyuwangi	-8.21651	114.36531	8	
+Apotek Kedungwaras BPJS Kesehatan	Jalan WR. Supratman 33, Bojonegoro	-7.15205	111.88982	8	h
+BPJS Ketenagakerjaan Kantor Cabang Surabaya Karimunjawa	Jalan Karimun Jawa 6, Surabaya	-7.27367	112.74589	8	
+Kantor Bpjs Negara	Negara, Jembrana	-8.35550	114.62128	8	
+Kantor Bpjs Kesehatan Tuban	Jl. Basuki Rahmat, Tuban	-6.89855	112.05790	8	
+BPJS Kesehatan KC. Sidoarjo	Jalan Pahlawan 80, Sidoarjo	-7.45004	112.71133	8	
+Kantor Bpjs Blitar	Jl. Kalimantan, Blitar	-8.11111	112.17864	8	
+Kantor BPJS Kesehatan Wonogiri	Jl. Raya Pracimantoro-Wonogiri	-7.83107	110.91701	8	
+BPJS Ketenagakerjaan Madiun	Jl. Mayor Jend. Di Panjaitan No.10, Madiun	-7.65669	111.52778	8	
+BPJS Ketenagakerjaan Kantor Cabang Gresik	Gedung Utama Semen Indonesia (GUSI, Jl. Veteran No.93 Lt 1, Gresik	-7.16320	112.63113	8	
+BPJS Kesehatan Cabang Surabaya	Jl. Raya Dharma Husada Indah No.2, Surabaya	-7.26896	112.77385	8	
+Kantor Bpjs Kesehatan Klok Pasuruan	Jalan Raya Kartini, Pasuruan	-7.60547	112.80167	7	
+BPJS Kesehatan	Balowerti, Kediri	-7.81257	112.02032	7	a
+Kantor BPJS Kesehatan Rembang	Jalan P. Sudirman, Rembang	-6.70542	111.35207	7	
+Bpjs Ketenagakerjaan Jl. Jemursarino. 26 Surabaya	Jalan Jemursari 26, Surabaya	-7.32579	112.73777	7	
+Kantor BPJS Lamongan	Jl. Lamongrejo, Lamongan	-7.11403	112.41759	7	
+Bpjs Kesehatan Kantor Layanan Operasional Kabupaten Grobogan	Grobogan	-7.07883	110.89379	7	
+Kanwil Vi Bpjs Tk	Sidoarjo	-7.38151	112.75140	7	
+Kantor BPJS Kesehatan Ngawi	Jl. PB. Sudirman, Ngawi	-7.41142	111.44482	7	
+Kcp Bpjs Ketenagakerjaan Pati	Pati	-6.74503	111.04176	7	
+BPJS Ketenagakerjaan Mojokerto	Jl. Gajahmada 135, Mojokerto	-7.46828	112.43984	7	
+Kantor Bpjs Ketenagakerjaan Surabaya	Jalan Raya Diponegoro 42, Surabaya	-7.29397	112.73836	7	
+Balai Pengobatan Pangsud Bpjs Center Klinik	Jl. Panglima Sudirman No. 123 Ruko Dinari Blok B, Kecamatan Gresik	-7.16870	112.65492	7	
+BPJS Kesehatan Kabupaten Malang	Jalan Panji 154, Malang	-8.14116	112.57047	7	
+Bpjs Kesehatan Cabang Pamekasan	Jalan Raya Tlanakan 1, Pamekasan	-7.18895	113.47632	7	
+Bpjs Ketenagakerjaan Kab. Lamongan	Lamongan	-7.11479	112.40794	7	
+BPJS Ketenagakerjaan Kudus	Jl. Pramuka No.368, Kudus	-6.81201	110.85303	7	
+Bpjs Blora	jl gng sumbing blora	-6.96709	111.41685	7	
+BPJS Surya Giri Jaya 1	Jalan Wadung Asri Permai A/18, Sidoarjo	-7.34507	112.76740	7	h
+Bpjs Ketenagakerjaan Pandaan	Pasuruan	-7.66912	112.69886	7	
+Bpjs Nganjuk	Jln. Megantoro, Nganjuk	-7.60497	111.90511	7	
+BPJS Ketenagakerjaan Jl Perak Timur 82 Soerabaja	Surabaya	-7.22780	112.73086	7	
+BPJS Ketenagakerjaan Pasuruan	Jalan Ir H Juanda 56, Pasuruan	-7.64907	112.91948	7	
+BPJS Kesehatan	Jalan Jenderal Basuki Rahmad, Bojonegoro	-7.15969	111.89135	7	
+Kantor Bpjs Kabupaten Sumenep	Sumenep	-7.01595	113.86812	7	
+Dokter Gigi BPJS, drg Ny. Deny BPJS - FDDC Besuk (Operasi Impaksi Bung	Jl. Ahmad Yani No.12, Kediri Kabupaten	-7.83423	112.09834	7	h
+BPJR Pelabuhan Probolinggo	Probolinggo	-7.73447	113.22243	7	
+Kantor Cabang Bpjs Kediri	Kediri	-7.80085	112.00914	7	
+Kantor Bpjs Kesehatan Kota Batu	Jalan Brantas 24, Batu	-7.86870	112.52470	7	
+Kantor Bpjs Kesehatan Blitar	Dander Talun, Blitar	-8.09067	112.28114	7	
+BPJS Kesehatan	Jalan Tridarma, Komplek Ruko KIG Kav. A-25, Gresik	-7.15999	112.63490	7	
+Kantor BPJS Kab. Bojonegoro	Bojonegoro	-7.15606	111.87345	7	
+Kantor Bpjs Ketenaga Kerjaan Lumajang	Jalan A Yani 174, Lumajang	-8.10788	113.23142	7	
+Kantor Cabang Bpjs Ketenagakerjaan Jember, Jl Letjen Sutoyo	Jl Letjend Sutoyo, Jember	-8.19072	113.70358	7	
+BPJS	Jalan Ir Sukarno 71, Blitar Kota	-8.08765	112.17409	7	
+BPJS Kesehatan Kabupaten Kediri	Jl. Pb. Sudirman No.102, Kediri Kabupaten	-7.76558	112.18863	6	
+BPJS Ketenagakerjaan	Jl. Letjen Sutoyo No.15, Jember	-8.19068	113.70364	6	
+BPJS Family Physician Health dr. Eni Suprapti	Gg. 10, Malang Kota	-8.00240	112.62959	6	h
+BPJS Kesehatan Kantor Cabang Tulungagung	Jalan Ki Mangunsarkoro 35, Tulungagung	-8.07495	111.90248	6	
+BPJS ponorogo	Jalan Soekarno Hatta, Ponorogo	-7.87100	111.47002	6	
+BPJS Kesehatan Kantor Layanan Operasional Kabupaten Bondowoso	Jalan Letjen M T Haryono 57A, Bondowoso	-7.91679	113.81602	6	
+Bpjs Ketenagakerjaan Pacitan	Pacitan	-8.19530	111.10719	6	
+Klinik BPJS Citra 22	Dsn, Jl. Raya Bulu Agung, RT.02/RW.08, Pasuruan	-7.74312	112.72952	6	
+BPJS Ketenagakerjaan Cabang Probolinggo	Jalan Imam Bonjol 19, Probolinggo	-7.74780	113.21302	6	
+BPJS	Jl. Taman Pinang Indah No.1-4 Blok A2, Sidoarjo	-7.44979	112.70473	6	
+Lapangan Ds Malo Kec Malo Kab Bpjonegoro	Bojonegoro	-7.10731	111.73125	6	
+BPJS Ketenagakerjaan Kacab Darmo	Jalan Diponegoro, Surabaya	-7.29401	112.73825	6	
+Kantor pusat BPJS	Jl. Pahlawan No.90B, Sidoarjo	-7.44983	112.71051	5	
+BPJS Kesehatan Cab. Pamekasan	Jl. Raya Panglegur No.46, Pamekasan	-7.18888	113.47644	5	
+BPJS Ketenagakerjaan Ngawi	Jalan Pb Sudirman Ruko Plaza 3, Ngawi	-7.41019	111.44244	5	
+BPJS Ketenagakerjaan KCP Blora Ahmad Yani	Jalan Jenderal A Yani 2, Blora	-6.97032	111.42142	5	
+BPJS Ketenagakerjaan	Jl. Raya Solo-Tawangmangu No.Km.7, Sukoharjo	-7.57479	110.88625	5	
+Klinik BPJS	Jalan Tropodo 1 2, Sidoarjo	-7.36179	112.76398	5	
+BPJS Kesehatan	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62807	111.51679	5	
+Bpjs Ketenagakerjaan Kcp Kepanjen	Malang	-8.13769	112.57215	5	
+Toserba BPJS Malang 0817383378	Jalan Raya Slorok 3, Malang Kabupaten	-8.13035	112.54718	5	s
+Toserba BPJS Malang 0817383378	Jalan Raya Slorok 3, Malang Kabupaten	-8.12728	112.55280	5	s

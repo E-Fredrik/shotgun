@@ -1,0 +1,30 @@
+SDN 2 Gundih	Jalan Raya Purwodadi-Solo KM.16 Gundih, Geyer, Grobogan, Jaw	-7.21801	110.90270	9	
+Kantor Camat Geyer	Lengkong Ledokdawan Geyer, Grobogan	-7.21123	110.90330	9	
+Penangkaran rusa geyer	Jl kalisogo, Grobogan	-7.21915	110.90410	9	f
+SPBU Geyer	Geyer Ledokdawan Geyer, Grobogan	-7.20953	110.90221	9	g
+Kantor Pos Gundih	JL. Garuda, No. 12, Gundi, Geyer, Grobogan	-7.21788	110.90108	9	
+SMA Negeri 1 Geyer	Jl. Raya Geyer Purwodadi No.16, RT.4/RW.10, Grobogan	-7.21028	110.90417	9	
+Warung Makan Penyet SAMBEL LOMBOK GEDE	Jl. Raya Geyer Purwodadi No.16, Grobogan	-7.20982	110.90244	9	f
+Alfamart	Jl Raya No.Km 16, Grobogan	-7.21668	110.90199	8	s
+GKJ Gundih	Jl. Garuda No. 28A, Gundih, Purwodadi, Grobogan	-7.21758	110.90070	8	m
+Puskesmas Geyer 1	Lengkong Ledokdawan Geyer, Grobogan	-7.21057	110.90296	8	h
+RM Pojok	Ngundi, Jl. Raya Blora - Purwodadi, Grobogan	-7.21708	110.90180	8	f
+Stasiun Gundih	stasiun gundih. kec geyer, Grobogan	-7.21915	110.90411	8	
+Masjid Besar Baitus Sholikin	Jalan Raya Purwodadi - Solo KM 7, Grobogan	-7.21528	110.90359	8	m
+ATM Bank Jateng	Jalan Raya Solo, Grobogan	-7.20955	110.90205	7	a
+Bank BRI UNIT Gundih	Jl. Solo - Purwodadi, Grobogan	-7.21551	110.90344	7	a
+Rest Area Gundih	Jalan Purwodadi - Solo, Grobogan	-7.21719	110.90186	7	
+BETHU GAME	Jl. Solo - Purwodadi No.KM.14, Grobogan	-7.20683	110.90071	7	
+Pasar gundi kec.geyer kab.Grobogan	Grobogan	-7.21576	110.90294	7	
+Jam'iyah Tholabah Qomarul Hidayah	Jalan Baru km.08, Grobogan	-7.21255	110.90202	7	
+Polsek GEYER	Grobogan	-7.21654	110.90213	6	
+Pasar Gundi Geyer	Jl. Solo - Purwodadi No.km 16, RT.02/RW.03, Grobogan	-7.21604	110.90318	5	s
+Gedung Papak	gedung papak, Grobogan	-7.21891	110.90186	5	
+SMP N 1 Geyer	Geyer	-7.21820	110.90220	5	
+Bank BPR BKK Purwodadi Cabang Geyer	Jl. Solo - Purwodadi KM.11, Grobogan	-7.21106	110.90300	5	a
+Hell's Kitchen	jl Jl. Raya Geyer Purwodadi, Grobogan	-7.21248	110.90324	4	f
+ROSE CELL	Grobogan	-7.21065	110.90306	4	
+Londo Cafe	Grobogan	-7.21202	110.90418	4	
+KUA Kecamatan Geyer	Jalan Purwodadi Solo Km No.15, Grobogan	-7.21081	110.90305	3	
+Warkop Leksus	Jl. Raya Geyer Purwodadi, Grobogan	-7.21531	110.90388	3	c
+SDN 3 Ledokdawan	Grobogan	-7.20548	110.90042	3	

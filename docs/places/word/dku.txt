@@ -1,0 +1,12 @@
+DKU Donuts Cafe Jombang	Jalan Kapten Pierre Tendean 15, Jombang	-7.55457	112.21844	9	f
+DKU BreadSoft	Jl. Panglima Sudirman, Perum, Rumah Produksi Donat DKU, Bara, Jombang	-7.53643	112.22540	9	f
+DKUP Kota Probolinggo	Jalan Mastrip 155, Probolinggo	-7.77218	113.21352	9	
+DKU Donuts and Coffee	Jl. Kalimantan No.64A, Jember	-8.16607	113.71194	9	f
+Kedai Donat Kopi DKU Jombang	Kota Jombang, Indonesia	-7.55940	112.23325	9	f
+DKU Donuts Cafe Kampung Inggris Kediri	Jalan Yos Sudarso 12, Kediri	-7.76025	112.19308	8	f
+DKU Donuts Madiun	Jalan Panglima Sudirman 1, Mojorejo, Kec. Taman, Kota Madiun	-7.63210	111.52820	7	f
+DKU Donuts Cukir Tebuireng	Jombang	-7.61062	112.23956	7	f
+DKU Donat Sentul Tembelang Jombang	Sentul, Tembelang, Jombang	-7.47580	112.23207	6	f
+DKU Donat Ploso Jombang	Losari Ploso Kabuh, Jombang	-7.45044	112.22659	6	f
+DKU Donuts Mojokerto Kota	Jalan Letkol Sumarjo 67, Mojokerto	-7.46616	112.43520	5	f
+DKU Donuts Madiun	Madiun	-7.64056	111.53485	5	f

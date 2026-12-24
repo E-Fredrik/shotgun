@@ -1,0 +1,33 @@
+Barokah Cell	Jl. Raya Tuban, RT.02 RW01	-6.90045	112.16927	9	
+Sdn Karangagung	Jalan Raya Gresik 65, Tuban	-6.90015	112.16641	9	
+Bank BRI Karangagung	Jl. Raya Tuban No.2	-6.90043	112.16907	9	a
+Kedai Cak Ali	Jl. Goa Suci, Karang Lor	-6.91146	112.16894	9	f
+Warkop Pasar Lawas	Jalan Tuban-Gresik RT.06/RW.03	-6.90023	112.16726	9	c
+MI Swasta Muhammadiyah 1 Karangagung	Jalan Raya Tuban-Gresik	-6.90013	112.16171	9	
+TK ABA Karangagung	Jalan Raya Karangagung Kecamatan Palang Kabupaten Tuban	-6.90050	112.16358	9	
+Balai Desa Cepokorejo	Jl. Krajan, Randu Geneng	-6.91985	112.16939	8	
+Ayam Serbu	Jl. Raya Tuban No.02	-6.90037	112.17010	8	f
+Coffe Nusantara	Jl. Raya Tuban, RT.06/RW.02	-6.90007	112.16644	8	c
+Cafe Sepoy	RT 5 RW 1, Ds. Karangagung Kec. Palang Ka b.Tuban	-6.90006	112.16697	8	c
+Coffee Giras 71	Jalan Goa Suci RT03 RW05, Tuban	-6.90054	112.16975	8	c
+SMK Terpadu Ponpes Asy Syafi'iyyah Lohgung	Lamongan	-6.90058	112.17300	8	
+Masjid Tawakkal	Ds.karang Agung Palang, Tuban	-6.90010	112.16154	8	m
+PT Bela Krosea Nusantara	Lamongan	-6.90353	112.17836	8	
+Smas Muhammadiyah 2 Palang	JL. GRESIK KARANGAGUNG PALANG, Tuban	-6.90020	112.16190	7	
+Setyo Gamelan	Jalan Kedaton, Tuban	-6.91958	112.17046	7	
+Pantai Karangagung Palang Tuban Jatim	Karangagung Palang Tuban Jatim	-6.90010	112.16695	7	
+Pasar Ngaglik	Pasar Ngaglik, Tuban	-6.90028	112.16694	7	
+CMC Cuci Motor Cell	Jl. Goa Suci, Pliwetan	-6.90605	112.17043	7	
+Pasar Karangagung	Jl. Raya Pantura, Tuban	-6.90115	112.16638	6	
+Masjid Amalul Muminin	Ganting, Lohyung, Brondong, Sukomulyo, Kec. Lamongan	-6.90075	112.17926	6	m
+Bengkel Las Sinar Karya	Lamongan	-6.90120	112.17858	6	
+Kantor Kepala Desa Karangagung	Jl. Gresik No.92, Tuban	-6.90074	112.16650	6	
+cafe ZOL	Lamongan	-6.90297	112.17043	6	c
+Coffee Merdeka	RT.01 RW02, Tuban	-6.90003	112.16495	5	c
+Waroeng Soto Mba Ruana	Karang Lor	-6.91113	112.16901	5	f
+SDN pliwetan KELAS 5	desa pliwetan, Lamongan	-6.90412	112.17052	5	
+Depot Bakso Setia Rasa	Jl. Raya Daendles, Lamongan	-6.90046	112.17049	5	f
+Masjid Muhajirin Pliwetan	Desa, Tuban	-6.90320	112.17000	5	m
+Masjid Jami At-Taqwa	Lamongan	-6.90117	112.17214	4	m
+Panca Kalsiumindo Perkasa	Jalan Raya Tuban - Babat, Km. 12	-6.90001	112.16727	3	
+ArviNo CAFÉ ICE CREAM	Jl. Goa Suci, Karang Lor	-6.91283	112.16891	3	c

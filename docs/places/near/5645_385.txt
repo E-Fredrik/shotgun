@@ -1,0 +1,62 @@
+Murni Bakery	Pasar Gondang Wetan Jl. Raya Bromo No. 12 Karang Sentul Gond, Pasuruan	-7.70087	112.90185	9	f
+Smpn 1 Gondangwetan	Jl. Raya Bromo No.15, Pasuruan	-7.70314	112.90195	9	
+Gunung Bromo, Jatim	tengger, Pasuruan	-7.70079	112.90062	9	
+Masjid Baitul Mukminin Terate	Jl. Raya Bromo, Pasuruan	-7.70969	112.90031	9	m
+Ceria Fitnes Center	Jl. Raya Ranggeh, Pasuruan	-7.70325	112.90377	9	
+Kantor Pemerintah Desa Karangsentul	Jl. Raya Bromo No.34, Pasuruan Kabupaten	-7.70599	112.90067	9	
+TK Negeri Pembina	No Jl. Raya Bromo No.35, Pasuruan Kabupaten	-7.70575	112.90089	9	
+Polsek Keboncandi	Jl. Raya Gayam No.3, Pasuruan Kabupaten	-7.70564	112.90560	9	
+Percetakan O2	Gang Ali, RW Jl. Dusun Terate No.RT 03, Pasuruan	-7.70877	112.90203	9	
+SMPN 2 Gondangwetan	Jl. Raya Wonosari, Pasuruan	-7.71437	112.91790	9	
+PT. Putra Wisanggeni Satu	jalan kamboja Rt/Rw 02/01 Desa Wonosari Kecamatan Gondangwet, Pasuruan	-7.71074	112.91480	8	
+Galeri Tas Cantiq	Jl. Raya Bromo No.Desa, RT.01 / RW05, Pasuruan	-7.70360	112.90070	8	
+SD Negeri 01 Purutrejo	Jalan Wahidin Sudirohusodo 29B, Pasuruan Kota	-7.70650	112.90346	8	
+Nasi Pecel BLITAR	Jl. Raya Bromo, Pasuruan	-7.70519	112.90103	8	f
+UD Putra Sejati	Jl. Raya Bromo, RT.03/RW.06, Pasuruan	-7.70545	112.90069	8	
+CV Sinar Surya Utama	Jl. Raya Wonosari No.2, Pasuruan	-7.70972	112.91067	8	
+Warkop Sapeko Wifi	Jl. Raya Wonosari No.8, Pasuruan	-7.71210	112.91447	8	c
+Gondangwetan	Pasuruan	-7.70204	112.90324	8	
+Tambal Ban D2 Putra	Jl. Raya Wonosari No.8, Pasuruan	-7.71542	112.91923	8	
+Pasar Ranggeh jl.Raya Bromo	Pasuruan	-7.70171	112.90161	8	f
+Layangan Fajar Jaya	jl dsn bendo rt02 RW 03 sekarputih kec Gondang wetan kab Pas	-7.71500	112.91863	8	
+Puskesmas Gondang Wetan	Jalan Gondangwetan No.18, Pasuruan	-7.70012	112.90217	7	
+Toko Mas Yasir	wonosari rt.01 rw.01, Kecamatan Gondang Wetan	-7.71171	112.91457	7	
+Basecamp Pelajar Nu Kalirejo	Tampung, Kecamatan Gondang Wetan	-7.70940	112.91933	7	
+Warung Mak Saroh	Jalan Raya Gayam 8, Pasuruan Kabupaten	-7.70807	112.90836	7	f
+Sdn Cukurguling I Lumbang	Jln. Raya Lumbang, Desa Cukurguling Kecamatan Lumbang, Pasuruan	-7.70414	112.90372	7	
+Jiddan's Bakery	Gg. Ali, Pasuruan	-7.70857	112.90247	7	f
+Rental Mobil Pasuruan	Perumahan Kebon Candi No.RT.34 Blok BB No, Pasuruan	-7.70450	112.90418	7	
+Mie Ayam H. Heri	Pasuruan	-7.70108	112.90257	6	f
+SMA Negeri 1 Gondang Wetan	Jl. Raya Bromo, Pasuruan	-7.71116	112.90020	6	
+Lesehan Ayam Bakar Bu Anis	Jalan Raya Bajangan 1, Pasuruan Kabupaten	-7.70708	112.90250	6	f
+Mie Ayam Wonosari	Jl. Raya Wonosari No.8, Pasuruan	-7.71205	112.91423	6	f
+WONOSARI	Jl Raya Wonosari Gondangwetan, Pasuruan	-7.71018	112.91504	6	
+Warung Bu Kesi	Jl. Raya Bromo No.33, Pasuruan	-7.70412	112.90128	6	f
+Wonosari	Pasuruan	-7.71269	112.90656	6	
+Sam cell	Pasuruan	-7.70700	112.90092	6	
+SD Negeri Gondangwetan 1 Gondangwetan	Pasuruan	-7.70040	112.90321	6	
+Kampung Salak Wonosari	Jl Raya Wonosari Gondangwetan, Pasuruan	-7.71221	112.91454	6	
+SD Negeri Karangsentul 1 Gondangwetan	Jalan Raya Bromo, Pasuruan	-7.70674	112.90093	6	
+SDN Wonosari 1 Gondangwetan	Jalan Raya Gayam, Pasuruan	-7.71145	112.91368	5	
+Bank Bri	Jl. Raya Ranggeh No.36, Pasuruan	-7.70314	112.90372	5	a
+Bakoel Gurame Pasuruan	Dusun Nuso Desa Wonosari Kec. Gondangwetan Kab. Pasuruan	-7.71240	112.90643	5	
+Yayasan Al Hasani Lajuk	Desa Lajuk kec Gondangwetan Pasuruan	-7.71500	112.91863	5	
+J&T Cargo Pasuruan Gondangwetan	Pasuruan	-7.71500	112.91863	5	
+Rotita bakery	Pasuruan	-7.71515	112.91211	5	
+BJA PHONE CelL	Terate II, Jl. Raya Bromo No.01, Karang Anyar Selatan, Karan	-7.70974	112.90041	5	
+Warkop Bozz	Jl. Raya Gayam, RT.02/RW.02, Pasuruan	-7.70293	112.90361	5	c
+Balai Desa Gayam	Pasuruan	-7.70696	112.90614	5	
+KUA Gondangwetan	Jalan Raya Gayam, Pasuruan	-7.70280	112.90365	5	
+MTs miftahul ulum bajangan	Pasuruan	-7.71103	112.91290	5	
+Lesehan Wong Nganjuk	Pasuruan	-7.70442	112.90126	4	f
+Sdn Kersikan	Pasuruan	-7.71770	112.90318	4	
+Alena Coffe	Perum Kebonjati Permai, Pasuruan	-7.70264	112.90343	4	c
+Warnet Sonic	Jl. Raya Bromo No.44, Pasuruan	-7.70949	112.90050	4	c
+Niki Store Official	Jalan Raya Bromo 1, Pasuruan	-7.70375	112.90134	4	
+Qolbi Food Indonesia	Terate II Teratai, Teratai, RT.04/RW.09, Pasuruan	-7.71103	112.90238	4	f
+BAKSO EMAK	Pasuruan	-7.71230	112.90033	4	f
+pws comp service laptop dan komputer pasuruan	Jl. Raya Wonosari, Pasuruan	-7.71256	112.91519	3	
+Pondok Pesantren Nurul Falakh	Ds Podokaton Bayeman, Pasuruan	-7.70995	112.90424	3	
+BnR Karunia Asri	BnR KARUNIA ASRI, Pasuruan	-7.70212	112.90336	3	c
+Pondok Pesantren Roudlotul Islam	Dsn Wonosari 9, Pasuruan	-7.71272	112.91743	3	
+KUD Jaya Makmur	Jalan Raya Gayam 139, Pasuruan Kabupaten	-7.70153	112.90333	3	

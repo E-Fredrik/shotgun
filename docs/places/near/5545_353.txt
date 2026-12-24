@@ -1,0 +1,137 @@
+Hotel 21 Purwodadi	Jl. MT. Haryono No.137, Grobogan	-7.07695	110.91518	9	
+Astra Motor Center Purwodadi	Jalan Jenderal Sudirman 31, Grobogan	-7.07923	110.91649	9	
+Kantor Kemenag Grobogan	Jl.Jendral Sudirman, Grobogan	-7.07760	110.91626	9	
+Padi Hotel Purwodadi	Jl. Kol. Sugiono No.40, RT.02/RW.03, Grobogan	-7.07967	110.91438	9	
+Pondok Pesantren RMA	Menduran, Blok P, Menduran, Kec. Brati, Kabupaten Grobogan, 	-7.07866	110.91068	9	
+Mataram Sakti Purwodadi	Jalan M T Haryono 53, Grobogan	-7.07741	110.91562	9	
+Hotel Ampera	Jl. Ampera No.09, Grobogan	-7.07795	110.91479	9	
+Toko Cat Warna Abadi Purwodadi	Jl. MT. Haryono Blok B No. 28, Purwodadi, Grobogan	-7.07930	110.91533	9	
+Toko BMF	Jl. Raya Purwodadi - Pati No.71, Grobogan	-7.06889	110.91771	9	
+Rumah Sakit Ortopedi Siaga Utama	Jl. Pemuda, Grobogan	-7.07087	110.90926	9	
+Masjid Baitul Atiq	Jl. Jend. Sudirman Gg. Purwodadi III No.28, Grobogan	-7.07899	110.91892	9	m
+Dalmadi Center	Jl. Jend Sudirman No.08, Grobogan	-7.07579	110.91650	9	
+Prodi Auto	Jl. Raya Purwodadi - Blora, Grobogan	-7.07115	110.91993	9	
+Sabar Subur Ban Velg Mobil	Jl. Jend Sudirman,Selatan, Jembatan Sungai Lusi No.48, Grobogan	-7.07580	110.91668	9	
+Rumah Makan Daya Mulia	Jl. MT. Haryono No.53, Grobogan	-7.07949	110.91509	9	f
+Dealer Yamaha	Jl. Raya Kudus - Pati KM. 4, Krasak, Ngembal Kulon, Kec. Jat, Grobogan	-7.07716	110.91554	9	
+Sanggar Kwarcab Grobogan	Jl. Bhayangkara No.5, Grobogan	-7.08000	110.91782	9	
+Nanak Astra Motor Purwodadi	JL. JENDRAL SOEDIRMAN NO. 29 PURWODADI, Grobogan	-7.07729	110.91663	9	
+Kedai Es Krim Flamingo	Jl. Purwodadi-Grobogan No.KM. 02	-7.06649	110.91782	9	f
+Mas Darut Taqwa Purwodadi	Jl. Kol. Sugiono No.19, Grobogan	-7.07691	110.91370	9	
+Biznet Branch Grobogan	Jl. MT. Haryono No.64A, Grobogan	-7.07643	110.91560	9	
+Polsek Purwodadi	Jl. Bhayangkara No.9, Grobogan	-7.07999	110.91893	9	
+DPRD Kabupaten Grobogan	Jl. Bhayangkara No.3, Grobogan	-7.07997	110.91745	9	
+Warung Makan Ami Roso	Jalan Purwodadi-Pati KM.1,5 Sanggrahan Getasrejo, Grobogan	-7.06884	110.91782	9	f
+Gereja Katolik Hati Yesus Maha Kudus	Jalan Jenderal Sudirman 8, Grobogan	-7.07661	110.91685	9	m
+Becek & Sate kerbau warung sedep yanto ganjar	getasrejo purwodadi grobogan	-7.07128	110.91957	9	f
+Mahkota Cafe & Karaoke	Jl Pemuda No.1100, Grobogan	-7.07099	110.90996	9	c
+TK Kartika III-42	Jl. Suhada No.22, Grobogan	-7.07999	110.91432	8	
+Toko Plastik Purnama	Jl. MT. Haryono No.50, Grobogan	-7.07771	110.91541	8	
+Toko Marsudi	Jl. MT. Haryono, Grobogan	-7.07614	110.91627	8	s
+Okewebstore	Kemasan, RT.05/RW.02, Grobogan	-7.07825	110.91817	8	
+BPN Purwodadi	Jalan Jend. Sudirman, Grobogan	-7.07783	110.91647	8	
+MTsS Darut Taqwa	Jl. Kol. Sugiono, Gg. Srikaya III Jl. Jagalan Sel, Grobogan	-7.07721	110.91383	8	
+Masjid Baitus Syukur	Jl. Kemasan, Grobogan	-7.07746	110.91727	8	m
+Optik B Riski Purwodadi Point	Jl. MT. Haryono No.28, Grobogan	-7.07948	110.91534	8	
+Kota Kuripan, Purwodadi	Kota Kuripan, Purwodadi, Grobogan	-7.07865	110.90408	8	
+Jaya Collection	Jl. Getas Pendowo, RT.01/RW.06, Grobogan	-7.07970	110.90781	8	
+Kantor Pusat PD BPR Purwa Artha	Jl. Raya Purwodadi - Blora No.1, Grobogan	-7.07114	110.91811	8	a
+Tunggak Semi Farm	Jl. Panglima Besar Sudirman,, Krajan, Tegalrejo, Kec. Grobog	-7.07367	110.91685	8	
+Klinik Bhayangkara Polres Grobogan	Jl. Bhayangkara No.9, Grobogan	-7.07994	110.91864	8	
+Mustika motor	Jalan M T Haryono 24, Grobogan	-7.07957	110.91515	8	
+Yamaha Mataram Sakti	Jl. MT. Haryono No.52, Grobogan	-7.07738	110.91547	8	
+SMP Yasiha	Jalan Bhayangkara 11, Grobogan	-7.07998	110.91752	8	
+WarungSedep YantoGanjar	Jalan Raya Purwodadi-Blora 16, Grobogan	-7.07134	110.91954	8	f
+Roti Bakar Kidul Lusi	Jl. Jend Sudirman No.N0. 09, Grobogan	-7.07590	110.91657	8	c
+SPBU Getasrejo-Purwodadi	Jalan Blora, Grobogan	-7.07066	110.91747	8	g
+Harvest Hotel Purwodadi	Jl. MT. Haryono No.61, Grobogan	-7.07869	110.91518	8	
+Tugu Getas	Grobogan	-7.07061	110.91802	8	
+Pondok Pesantren Putri Al Ittihad	Jl. KH. Misbah Poncol RT 04 RW 02 Popongan Kecamatan Bringin, Grobogan	-7.07360	110.91344	8	
+MTs Manbaul A'la Purwodadi	Jl. Kolonel Sugiyono Jl. Jagalan Sel. No.Utara, Grobogan	-7.07592	110.91306	8	
+Bengkel Truck Kerja Sama	Jalan Kartini, Grobogan	-7.07200	110.91732	7	
+Unit Laka Lantas Polres Grobogan	Jl. Jend. Sudirman Gg. Purwodadi III No.24, Grobogan	-7.07909	110.91882	7	
+Ayam Penyet Surabaya Halalan Thayyiban	Grobogan	-7.07882	110.91643	7	f
+Lazergraph Digital Printing	Jl. Jend Sudirman No.139, Grobogan	-7.07538	110.91657	7	
+Dinas Kearsipan dan Perpustakaan Daerah Kabupaten Grobogan	Jl. Jend Sudirman No.39, Grobogan	-7.07864	110.91640	7	
+Makam Ki Ageng Kafiluddin Dan KH. Munawwar Kholil	Menduran, Kecamatan Brati	-7.07799	110.90974	7	m
+Suparman Jr	Jalan kolonel sugiono gang srikaya iv no 27, Kecamatan Purwodadi	-7.07729	110.91312	7	
+Diana Cell & Laundry	Jalan kolonel sugiono gg srikaya iv rt08 rw03 jagalan utara , Kecamatan Purwodadi	-7.07733	110.91309	7	
+Uncle Bedoor - Fried Chicken 24 Jam	Jl Jend. Sudirman Gg. Purwodadi III, Kecamatan Purwodadi	-7.07864	110.91772	7	f
+Arcom	Dusun Pedak RT. 01/RW.04 Desa Menduran, Kecamatan Brati	-7.06810	110.90025	7	
+Mobil Car Care - CV Prodi Auto	Jl. Raya Purwodadi Blorakm 1, Grobogan	-7.07172	110.91994	7	
+Anita Catering	PURWODADI, Grobogan	-7.07537	110.90118	7	f
+Gereja Gki Pwdd	Grobogan	-7.07789	110.91679	7	m
+Alfaprint Rejosari	Jalan Raya Purwodadi-Blora km.04, Grobogan	-7.07132	110.91853	7	
+One Eleven Caffeine Dealer	Grobogan	-7.07637	110.91425	7	c
+Gereja Katolik Hati Yesus Maha Kudus	Jl. Jend Sudirman No.25, Grobogan	-7.07904	110.91668	7	m
+JNE Express, Jl. MT Haryono Grobogan Jateng	Grobogan	-7.07641	110.91562	7	
+Taman Bundaran Tugu Getasrejo Grobogan	Jl Purwodadi Blora Getasrejo Dalan Grobogan	-7.07110	110.91853	7	
+Bps Kab. Grobogan	Grobogan	-7.07859	110.91661	7	
+Mabes Hadroh Getas Pendowo	Getas Pendowo Kuripan, Grobogan	-7.07504	110.90110	7	
+PonPes Al Maram Menduran	Grobogan	-7.07809	110.91007	7	m
+Bundaran Simpang Lima Purwodadi	Simpang Lima, Grobogan	-7.07020	110.90903	7	
+Smp Negeri6purwodadi	Grobogan	-7.07648	110.91164	7	
+whatsapp celluler	getasrejo, Grobogan, Jawa Tengah	-7.06781	110.91541	7	
+Pom Bensin Getasrejo 4458106	Grobogan	-7.07110	110.91770	7	
+kun4y rabbittz farm	Dusun Pulo,Desa Putat, Kec.Purwodadi, Grobogan	-7.07537	110.90118	7	
+SDN 4 Purwodadi	Jl. Jend Sudirman No.10, Grobogan	-7.07863	110.91686	7	
+Whatshap celuler	Getas rejo, Grobogan	-7.06720	110.91772	6	
+Sea Food Mawar Sari	Jalan Jenderal Sudirman 59, Grobogan	-7.07680	110.91621	6	f
+Lakpesdam Grobogan	Jalan Slamet Riyadi 11, Grobogan	-7.07628	110.91573	6	
+Restu Ac Mobil Purwodadi	Grobogan	-7.07167	110.91720	6	
+New Prodi Ban	Jl. Getasrejo No.24, Grobogan	-7.07237	110.91740	6	
+Ban Prodi Motor	Jalan Getas Rejo 26, Grobogan	-7.07234	110.91772	6	
+Lokita Grobogan	Jalan Raya Purwodadi-Blora 1, Grobogan	-7.07152	110.91821	6	f
+Martabak Dedy Jaya	Grobogan	-7.07141	110.91796	6	s
+Era Elektronik Purwodadi	Jalan Jenderal Sudirman 36, Grobogan	-7.07886	110.91672	6	
+SPBU wirosari 4458105	Jalan blora purwodadi, Grobogan	-7.07117	110.91766	6	g
+Rias Pengantin Yu Painem	Jl. Getasrejo, Grobogan	-7.07023	110.91782	6	
+PT. Jitu Putra Perkasa	Sanggrahan Jl. Getasrejo, Grobogan	-7.07045	110.91739	6	f
+Kopi Kidul Palang	Jl. Jend Sudirman Gg. II No.4, Grobogan	-7.07840	110.91715	6	c
+Sate Kambing Sukolilo	Jl. Raya Purwodadi - Pati, Grobogan	-7.06719	110.91783	6	f
+Alun-Alun Purwodadi Grobogan	Jl. Jend Sudirman, Brambangan, Grobogan	-7.07859	110.91661	5	
+Budi Mixed Farming	Jalan Purwodadi Pati 42, Grobogan	-7.07047	110.91789	5	
+Simpanglima semarang	Grobogan	-7.07485	110.90970	5	
+RM Raharjo Garang Asem	Jl. Jend Sudirman, Grobogan	-7.07552	110.91656	5	f
+Lapangan Desa Menduran	Grobogan	-7.07730	110.90720	5	
+TK Keluarga Kudus	Jalan Jend. Sudirman, Grobogan	-7.07949	110.91664	5	
+Susu Murni Pasteurisasi Lactasari	Jalan Purwodadi-Pati, Grobogan	-7.06909	110.91716	5	
+Warung Sate Bu Diran	Jl. Raya Purwodadi - Blora Sebelah Timur Tugu, Grobogan	-7.07134	110.91862	5	f
+Warunge Genggek	Grobogan	-7.07734	110.91440	5	s
+Kawai Rent Car Purwodadi	Jln.Bhayangkara Purwodadi / Utara Alun-alun Purwodadi (Ruko , Grobogan	-7.07992	110.91738	5	
+Paragon Semarang	Grobogan	-7.07997	110.90962	5	
+Ma'had Mitra Manarul Qur'an Grobogan	Jalan Raya Purwodadi-Blora km.02, Grobogan	-7.07149	110.91830	5	
+Nufeed Internasional Indonesia	Grobogan	-7.07061	110.91761	5	
+Kantor Lurah Jangkung Harjo	Jalan Purwodadi Pati, Grobogan	-7.06422	110.91772	5	
+Sendang Rasa	Dusun. Sendangsari, Ds Tambirejo, Grobogan	-7.07359	110.91859	5	f
+Bejo Mulyo Motor	Jl. Ampera No.B2, Grobogan	-7.07796	110.91593	4	
+Dol Gambot	Unnamed Road, Grobogan	-7.07732	110.91334	4	
+Warung kopi (dulur dewe)	Jl. KS.Tubun, Grobogan	-7.07980	110.91804	4	f
+SD Negeri Jangkungharjo	Jalan Margo Utomo Jangkungharjo, Grobogan	-7.06201	110.91203	4	
+Nasi Pecel Ponorogo	Jl. Jend Sudirman No.25, Grobogan	-7.07972	110.91653	4	f
+Fotocopy SAE	Jl. MT. Haryono, Grobogan	-7.07625	110.91700	4	
+Zirang Isuzu Purwodadi	Jl. Suhada No.13, Grobogan	-7.07999	110.91454	4	
+Soto Ayam Joss	Grobogan	-7.07734	110.91660	4	f
+SDN 1 Purwodadi	Jl. Bhayangkara No.7, Grobogan	-7.07983	110.91832	4	
+Toko Jadi Jaya	Jl. Jend Sudirman No.38, Grobogan	-7.07617	110.91665	4	
+Daihatsu Purwodadi	Jl. Suhada No.17, Grobogan	-7.07998	110.91457	4	
+Rifan Cell	Grobogan	-7.07392	110.90656	4	
+Badan Kepegawaian Daerah	Jalan Jenderal Sudirman 83, Grobogan	-7.07904	110.91585	4	
+Jl. Kyai Busro IV Kuripan, Purwodadi	Markas Slankers, Grobogan	-7.07938	110.90148	4	
+Angkringan Pak Rusmanto	Jl. Getasrejo No.24, Grobogan	-7.07275	110.91698	4	f
+SD Negeri 10 Purwodadi	Jl. Jend Sudirman No.33, Grobogan	-7.07927	110.91628	4	
+Kwartir Cabang Gerakan Pramuka	Jalan Bhayangkara 9, Grobogan	-7.07973	110.91743	4	
+Kantor Notaris & PPAT Made Linggarasih	Jalan Raya Blora - Purwodadi No.7,Getasrejo, Kecamatan Grobo	-7.07092	110.91938	4	
+Sumber Mulyo. PT	JL. Raya, Grobogan	-7.07153	110.91755	4	
+Warung Makan Mak Lan	Jl. Kol. Sugiono No.34, Grobogan	-7.07987	110.91428	4	f
+Lontong Tahu Campur Pak Kandeg	Jl. MT. Haryono No.48-34, Grobogan	-7.07994	110.91525	3	f
+Nasi Gandul Pak Wawi	Jl. Bhayangkara, Grobogan	-7.08000	110.91821	3	f
+Pastori Gereja Kristen Indonesia	Jl. Jend Sudirman No.14 RT 001/02, Grobogan	-7.07740	110.91643	3	
+Yasmine Skincare	Jalan Purwodadi Kudus 1, Grobogan	-7.07089	110.91763	3	
+Pegadaian Purwodadi	Jl. Pegadaian No.1, Grobogan	-7.07966	110.91797	3	
+Satuan Pelayanan Administrasi SIM Kabupaten Grobogan	Grobogan	-7.07978	110.91891	3	
+ARFAN rumah aquarium	Grobogan	-7.06306	110.91785	3	
+Deden Garage	Jl. Kol. Sugiono, Grobogan	-7.07942	110.91423	3	
+Laris Agency Pradana PT	Jalan Jenderal Sudirman 19, Grobogan	-7.07720	110.91673	3	
+Warung Makan Sido Mulyo	Jalan purwodadi grobogan	-7.07058	110.91747	3	f
+Toko Sepeda Urip Subur Purwodadi	Jalan Getasrejo 11, Grobogan	-7.06635	110.91730	3	

@@ -1,0 +1,5 @@
+GPARK Gresik	Suci, Gresik	-7.16023	112.64713	7	f
+Masjid Al Qosim GPA	Perumahan Griya Permata Ade Irma, Blok Utama, Kelurahan Klan	-7.15662	111.87426	7	m
+Masjid Al-Ikhlas GPA Medokan Ayu	Jl. Medayu Pesona VII, Surabaya	-7.32931	112.79754	6	m
+GPA Regency 3 Blok F NO 3 Ngijo Karangploso Malang	GPA Regency 3 Blok F No 3, Malang Kabupaten	-7.89506	112.61001	6	
+Perum Griya Permata Alam (GPA)	Jl. Griya Permata Alam No.33 Blk KB, Malang Kabupaten	-7.89529	112.61032	5	

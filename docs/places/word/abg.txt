@@ -1,0 +1,15 @@
+Pizza Crust ABG	Jalan Jambu 7, Sidoarjo	-7.34645	112.77274	9	f
+ABGbumes	Jalan Jambangan Grompol 7, Sragen	-7.52236	110.99349	9	f
+Langgar ABG Angudi Barokahe Gusti Alloh	Parang Garudo, Godo, Pati	-6.87255	111.08733	8	m
+ABG Automotif	Jalan P Diponegoro 151, Surabaya	-7.27691	112.72849	8	
+ABG Ban Surabaya	Jalan Manyar Kertoarjo 114, Surabaya	-7.28063	112.77119	8	
+ABG Bumes Jambangan	Jl. Grompol - Jambangan etan kretek putih No.km.7, Sragen	-7.52253	110.99332	8	f
+Abg Rumah Sosis	Jalan Raya Wonorejo 8, Surabaya	-7.26238	112.66296	7	f
+ABG	Jl. Manyar Kertoarjo No. 114, Surabaya	-7.28607	112.77113	7	
+Ud. Abg Berkah Jaya Cellular Dan Stationery	Tamansari kec.Licin, Kecamatan Licin	-8.16810	114.25584	7	
+ABG Bumes Sragen	Jl. Sumeni, Sragen	-7.44734	111.02317	7	f
+abgrom	Gg. Munasir, Nganjuk	-7.72113	112.03399	7	
+Abg Bumes Karanganyar	jalan lawu, Karanganyar	-7.59250	110.93577	7	f
+Abg Elektronik	Surabaya	-7.26578	112.65604	5	
+Resto & Cafe ABG	Jalan Bratang Gede I 50, Surabaya	-7.29820	112.75146	5	c
+Resto & Cafe ABG	Jalan Bratang Gede I 50, Surabaya	-7.29806	112.75350	5	c

@@ -1,0 +1,1199 @@
+bp	78 Jalan Soekarno Hatta, Kota Malang	-7.93824	112.62848	9	g
+Shell	Jalan Sukarno Hatta Dlm, Kota Malang	-7.93757	112.62707	9	g
+Kaizen Music School	Ruko Borobudur Commercial Centre, Jl. Borobudur No.86 Kav. 3, Malang	-7.93862	112.63366	9	
+Sekar Gegani	Jl. Trs.Candi Mendut No.17A, Malang	-7.93992	112.62611	9	
+D'Fresh Guesthouse and Resto	Jl. C.Trowulan No.12, Malang Kota	-7.93963	112.63355	9	
+Beauty Medika Klinik	Grand Ruko, Jl. Soekarno Hatta No.9, Malang	-7.93876	112.63037	9	
+Besek Malang	Jl. Taman Borobudur Tengah No.30, Malang Kota	-7.93627	112.63467	9	
+PJ Global School	Perumahan, Jl. Raya Permata Jingga blok anggrek VII, Malang	-7.92793	112.62096	9	
+Levels Brewhouse	Jl. Borobudur No.26, Malang	-7.93915	112.63625	9	
+MI Hidayatul Mubtadi'in Tasikmadu	Jl. KH. Yusuf No.174, Malang	-7.92090	112.62680	9	
+Bakso Damas	Jl. Soekarno Hatta No.70, Malang	-7.93852	112.62525	9	f
+Apotek Suhat 24	Jl. Soekarno Hatta No.66b, Malang	-7.93801	112.62553	9	h
+Logica	Ruko Taman Borobudur Indah, Jl. Puncak Borobudur Kav. 17, Malang	-7.93629	112.62605	9	c
+Dealer Toyota Malang	Jalan Puncak Borobudur 1, Malang Kota	-7.93676	112.62636	9	
+Bengkel Mobil Soehat	Jl. Terusan Sudimoro II No.2, Malang Kota	-7.93417	112.62456	9	
+Pia Cap Mangkok	Ruko Grand, Jl. Soekarno Hatta No.Kav. 16-17, Malang	-7.93891	112.63064	9	f
+Jawara Express Advertising & Digital Printing	Jl. Soekarno Hatta No.1 Kavling 4, Malang	-7.93948	112.63236	9	
+Alfamart	Jl. Simpang Borobudur(404988, Kel, Malang	-7.93813	112.63739	9	s
+Hotel Montana Dua	Jl. Candi Panggung No.2, Malang	-7.93872	112.62399	9	
+Hanna Korean Food	Jl. Cakalang No. 303, Polowijen, Kec. Blimbing, Kota Malang	-7.92727	112.63894	9	
+Triodent Clinic	Ruko Megah Sukarno Hatta Blok F-G, Jl. Sukarno Hatta No. 2, , Malang	-7.93956	112.62529	9	h
+The Gentleman Barbershop Borobudur	Jl. Borobudur No.86, Malang	-7.93877	112.63364	9	
+Sambal Bawang Mbok Jayus	Jl. Candi Sewu No.,6, Malang Kota	-7.93943	112.63520	9	f
+Next Ktv	Ruko Borobudur Business Centre, Jl. Borobudur No.6-8, Malang	-7.93854	112.63354	9	
+GKT Blimbing	Jalan Taman Borobudur 88, Malang	-7.93651	112.63442	9	m
+SD Muhammadiyah 4 Kampus 1	Jl. Terusan Sudimoro No.19, Malang Kota	-7.93505	112.62578	9	
+Simpang Homestay & Kozz	Jl. Simpang Borobudur No.41, Malang Kota	-7.93717	112.63760	9	
+Pusat Klem Kalender	Jalan Ikan Tombro Barat 11, Malang	-7.92213	112.63152	9	
+AW Repair Service HP	Ruko Jl. Candi Panggung No.71, Malang	-7.93765	112.62092	9	
+Meow Cat Cafe Malang	Jl. Sudimoro, Jl. Manunggal Utara No.8, RT.04/RW.17, Malang	-7.93019	112.62736	9	c
+Kios Komputer	Ruko Widyagama, Jl. Candi Sewu No.Kav. 2, Malang	-7.93933	112.63525	9	
+Al Amin Mosque	Jl. Ikan Arwana, Malang Kota	-7.92315	112.63197	9	m
+Bottle Ink Malang	Ruko Grand, Jl. Soekarno Hatta No.Kav 24, Malang	-7.93902	112.63097	9	f
+SMAK Kolese Santo Yusup	Jl. Simpang Borobudur No.1, Malang Kota	-7.93903	112.63854	9	
+Dekoruma	Jl. Borobudur No.21, Malang	-7.93988	112.63701	9	
+Marsalia Daster Khas Malang	Jalan Puncak Borobudur 405, Malang	-7.93560	112.62418	9	
+Tenthirty Coffee and Eatery	Jl. Puncak Borobudur, Malang	-7.93608	112.62473	9	c
+Toyota Kartikasari Malang	Jalan Puncak Borobudur 1, Malang	-7.93410	112.62096	9	
+KB-RA Impianku	Jl. Ikan Tombro Sel. II Gg. 2 No.100, Malang Kota	-7.92789	112.63503	9	
+Bilquran Dutasukses	Jl. Ikan Arwana No.19 Blok J18, Malang Kota	-7.92480	112.63314	9	
+MI Baipas Malang	Jl. Manunggal Jl. Sudimoro Utara No.7a, Malang	-7.92974	112.62758	9	
+11:12	Jalan Soekarno Hatta 11, Malang Kota	-7.93722	112.62512	9	c
+Best Gym Malang | Fitness & Personal Trainer Soekarno Hatta	ruko pojok/dekat tugu pesawat, Ruko Center Point, Jl. Soekar, Malang	-7.93709	112.62611	9	
+Aranthera Guest House	Perumahan Green Orchid Resiendce ,Cluster Aranthera F 17, Malang	-7.92941	112.62228	9	
+Kartika Sari Motor	Toyota Malang	-7.93638	112.62643	9	
+SMA Negeri 9 Malang	Jalan Puncak Borobudur 1, Malang Kota	-7.93634	112.62516	9	
+7 Seven Chicken	Komplek Ruko Grand Soekarno Hatta Jl. Soekarno Hatta No.33, Malang	-7.93914	112.63110	9	f
+Burger Shot	Jl. Borobudur No.65 Kav 6, Malang	-7.93897	112.63361	9	f
+Dian Abadi Cellular	Jl. Borobudur No.12A, Malang Kota	-7.93969	112.63742	9	
+mr.dereck.id	Jl Ikan Tombro, Malang	-7.93469	112.62886	9	
+Kampus 2 Universitas Widyagama Malang	Jalan Borobudur 12, Malang	-7.93963	112.63602	9	
+Yayasan Pembina Pendidikan Indonesia Widyagama Malang	Jl. Taman Borobudur Indah No.3, Malang Kota	-7.93690	112.63153	9	
+Piranha Smart Center Workshop	Ruko, Jl. Piranha Residence Blk. B No.6, Malang Kota	-7.93044	112.63600	9	
+Super OYO 2771 D'Soetta	Ruko Puncak Borobudur Megah, 3, Jl. Soekarno Hatta No.3, Malang	-7.93922	112.62523	9	
+PT Sinarindo Global Sarana	Jl. Taman Borobudur Indah B No.15 C, Malang	-7.93796	112.63212	9	
+dapurdee.mlg	Jalan Candi Mendut Barat VI B/9, Malang	-7.93973	112.62711	9	f
+Ernita Dental Care	Ruko Barat Starbuck, Jl. Borobudur No.63 Kav.F, Malang	-7.93918	112.63412	9	h
+Pecel Berkah	Ruko Center Point, Jl. Soekarno Hatta No.6, Malang	-7.93657	112.62558	9	f
+Lion Parcel Arjuna Stalles	Jl. Ikan Mujair Raya No.3, Malang Kota	-7.92881	112.63763	9	
+911 Kostel	Perumahan Griyashanta, Jl. Soekarno Hatta Blk. H No.309, Malang	-7.93612	112.62260	9	
+Kopi Sawah Malang	Kopi Sawah, Jl. Ikan Tombro, Mojolangu, Kec. Lowokwaru, Kota, Malang Kota	-7.93404	112.62960	9	c
+Bakwan Subur	Jl. Taman Borobudur Utara No.26, Malang Kota	-7.93643	112.63590	9	f
+Madani Hidroponik Farm	Jalan Ikan Tombro Barat 5a, Malang	-7.92398	112.63520	9	
+Playhouse Malang	Jalan Soekarno Hatta 40, Malang	-7.93721	112.62675	9	
+Global Art Sukarno Hatta Malang	Malang Ruko, Jl. Soekarno Hatta Jl. Soekarno Hatta Ptp I No.	-7.93807	112.62548	9	
+Pelita Kasih	Jalan Borobudur 17d, Malang	-7.93684	112.63973	9	
+Malbourne Coffee Co	Jalan Candi Panggung 3, Malang	-7.93906	112.62379	9	c
+Masjid Agung Rasulullah	Jalan Ikan Piranha 14, Malang	-7.93017	112.63667	9	
+Labore Coffee Eatery	Jl. Soekarno Hatta No.25, Malang Kota	-7.93918	112.63065	9	c
+SMP Islam Sabilillah	Jalan Terusan Piranha Atas 123, Malang	-7.92846	112.63090	9	
+Scuto Malang Suhat	Megah, Ruko, Jl. Puncak Borobudur Jl. Soekarno Hatta No.19, Malang	-7.93700	112.62683	9	
+Point On View	Jl. Terusan Sudimoro No.7, Malang	-7.93010	112.62741	9	c
+Platinum Gadget Malang	Jalan Soekarno Hatta Indah 2 A/9, Malang	-7.93951	112.63192	9	
+Kong Coffee N Eatery	Jalan Taman Borobudur Selatan 14, Malang	-7.93715	112.63499	9	c
+Asrama Putri STIKES Widyagama Husada	Jl. Taman Borobudur Indah, Malang	-7.93821	112.63265	9	
+Kakkoii Malang	Jalan Soekarno Hatta 8, Malang Kota	-7.93961	112.63190	9	f
+Planet Gadget Soekarno Hatta Malang	Jl. Soekarno Hatta No.38-39, Malang	-7.93850	112.62930	9	
+SMA Widyagama	Jl. Borobudur No.12, Malang Kota	-7.93977	112.63763	9	
+Melmans Gelato	Jalan Soekarno Hatta 400, Malang Kota	-7.93987	112.62476	9	f
+Mumtaz Mart Malang	Jl. Puncak Borobudur depan SMAN 9 No.5B, Malang	-7.93667	112.62553	9	
+Cipta Perkasa Computer	Jalan Soekarno Hatta 79, Malang Kota	-7.93970	112.62453	9	
+Rumah Cerdas Malang	JL. Ikan Tombro ( Zona Futsal SM ), Kecamatan Lowokwaru, Malang	-7.93248	112.63027	9	
+PAUD Terpadu Anak Saleh	Jalan Candi Panggung Indah 1, Malang	-7.93811	112.62316	9	
+Hidayatullah Mosque	Jl. Terusan Sudimoro, Malang	-7.93165	112.62707	9	m
+Ocean Garden Resto	Jl. Soekarno Hatta No.83B, Malang	-7.93804	112.62781	9	f
+Es Kopi Boss	Jl. Ikan Tombro Jl. Terusan Sudimoro, Malang	-7.93303	112.62997	9	c
+Mascova	Jl. Cucut, Malang Kota	-7.93112	112.63401	9	
+KFC	Jalan Soekarno Hatta Kav.6, Mojolanggu, Kec. Lowokwaru, Kota	-7.93837	112.62900	9	f
+Nurina Frozen Mart	Jl. Ikan Cumi-Cumi No.15, Malang Kota	-7.93100	112.63366	9	f
+Laptopbekas.co.id	Jl. Simpang Borobudur No.17C, Malang Kota	-7.93909	112.63674	9	
+Bamboo Mewek Park	Tunjungsekar, Malang	-7.92893	112.63280	9	
+Oz Pool Billiard and Cafe	Jl. Ikan Tombro No.1, Malang Kota	-7.93491	112.62869	9	
+Ayam Goreng & Sop Daging Mat Alim	Jl. Ikan Tombro No.18, Malang Kota	-7.93350	112.62961	9	f
+Public Elementary School of Mojolangu 4	Jl. Taman Borobudur No.7, Malang Kota	-7.93784	112.63458	9	
+SPBU Pertamina	Jl. Soekarno Hatta No.2, Malang	-7.93772	112.62747	9	g
+Komol kopi malang	Jalan Terusan Ikan Piranha Atas 111, Malang	-7.92917	112.63297	9	c
+CV AAA Studio Arsitek	Jl. Simpang KH Yusuf Kav Waing No.40, Malang	-7.92258	112.63185	9	
+Yan Pangsit Mie dan Bubur	Ruko Soekarno Hatta Indah Blok A-2, Malang Kota	-7.93961	112.63173	9	f
+SM Futsal	Jl. Sudimoro Utara Jl. Ikan Tombro No.25, Malang	-7.93221	112.63004	9	
+Warkop Dki Malang	Dwiga Regency 10, Malang	-7.93105	112.62716	9	f
+Bimbim Thai Tea and Coffee	Jl. Ikan Piranha Atas No.175 A, Malang Kota	-7.93211	112.63855	9	c
+AnamiD Cafe	Jl. Sudimoro No.10, Malang Kota	-7.93638	112.62714	9	c
+GOR Bulutangkis Tombro	Jl. Ikan Tombro, Malang Kota	-7.92743	112.63226	9	
+Madakaripura Coffee	Jl. Ikan Tombro, Mojolangu, Kec. Lowokwaru, Kota Malang	-7.93450	112.62886	9	c
+Evalina Frozen Market	Jalan Borobudur Agung 1, Malang	-7.93553	112.63226	9	f
+Griya Shanta Guest House	Perumahan Griya Shanta, Jl. Soekarno Hatta Bl. C No.236, Malang	-7.93963	112.62329	9	
+Ayam Goreng Bu Ayu	Jl. Ikan Tombro, Malang Kota	-7.93325	112.62997	9	f
+Billio Interior and 3D Works	Jl. Cakalang No.282, Malang Kota	-7.92605	112.63892	9	
+Nasi Bhug Suhat	Jalan Soekarno Hatta 4, Malang	-7.93737	112.62714	9	f
+Nasi Pecel Bu Tinuk	Jalan Soekarno Hatta D500, Malang	-7.93974	112.62438	9	f
+apotik widya husada	Jl. Sudimoro No.16, Malang	-7.93828	112.63161	9	h
+Islamic Senior High Boarding School of Sabilillah Malang	Jl. Terusan Piranha Atas No.1 B, Malang	-7.92862	112.63046	9	
+Uppercut Malang	Jl. Soekarno Hatta No.35A, Malang	-7.93844	112.62973	9	
+Pujasera Anugerah	Jl. Simpang Borobudur No.29, Malang	-7.93825	112.63718	9	f
+Dokter Gigi Sora Dental - Suhat	Ruko Grand Soekarno Hatta, Jl. Soekarno Hatta Kav. 21, Malang	-7.93888	112.63081	9	
+Puskesmas Tebon	Jalan Taman Slamet 5, Malang	-7.93861	112.62254	9	h
+Lapangan Basket Universitas Widyagama	Jl. Taman Borobudur Indah, Malang Kota	-7.93716	112.63392	9	
+Toast Story	Jalan Soekarno Hatta 98, Malang	-7.93828	112.62953	9	f
+Ayam & Bebek Goreng Piranha	Jl. Terusan Piranha Atas No.78, Malang Kota	-7.92955	112.63390	9	f
+Duren Durian	Jalan Ikan Tombro 1, Malang	-7.93576	112.62766	9	f
+Nagras Cafe	Jl. Ikan Tombro, Malang	-7.93406	112.62936	9	c
+Poliklinik Panti Rahayu	Jalan Simpang Borobudur 1, Malang Kota	-7.93814	112.63706	9	h
+Mayor Minor music course	Jalan Ikan Tombro No.31A, Tunjungsekar, Kecamatan Lowokwaru, Kota Malang	-7.92579	112.63348	9	
+SISMA Mendidik Indonesia	Jl. Terusan Piranha Atas No.135, Malang Kota	-7.92858	112.63076	9	
+My Amy Dessert and Eatery	Jl. Simpang Borobudur No.60, Malang	-7.93736	112.63770	9	c
+Benediccio Malang	Jl. Puncak Borobudur Perumahan Griya Shanta No.H-403, Malang	-7.93912	112.62436	9	
+miedolaku	Jl. Borobudur Agung Bar. I No.27, Malang Kota	-7.93529	112.63178	9	f
+PT. BPR Putera Dana	Jl. Soekarno Hatta No.66E, Malang	-7.93797	112.62555	9	a
+Lesehan RAHWANA	Jl. Soekarno Hatta No.1, Malang Kota	-7.93821	112.62582	9	c
+Natasha Skin Care	Ruko PTP 4 & 5, Jalan Soekarno Hatta, Malang	-7.93763	112.62535	9	
+RS. Permata Bunda Soehat Malang	Jalan Sukarno Hatta 78, Malang	-7.93911	112.62463	9	h
+Sego Sambel Malangan	Jl. C.Mendut Barat VI No.5 Blok E, Malang	-7.93975	112.62867	9	f
+Doremi VIP Malang	Ruko Candi Trowulan Kav. 4-13, Jl. Candi Trowulan, Malang	-7.93980	112.63307	9	
+Otopia Coating Malang	Jalan Borobudur ia/31, Malang Kota	-7.93829	112.63708	9	
+AICE Malang Terusan Ikan Paus	Jalan Terusan Ikan Paus 1, Lowokwaru, Malang	-7.93508	112.63923	9	f
+Alfiyah Group	Ruko Borobudur Megah, Malang	-7.93706	112.62695	9	
+K-Dele Frozen Food	Jalan Soekarno Hatta 402, Malang Kota	-7.93860	112.62947	9	f
+Nasi Goreng Dapuranmu Mantap	Jl. Sudimoro No.8, Malang Kota	-7.93710	112.62929	9	f
+SONJA Coffee Shop	Jalan Ikan Tombro RT.1/RW.1, Malang	-7.93372	112.62944	9	c
+Paradista Coffee	Dwiga Regency 12, Malang	-7.93094	112.62710	9	c
+Fame Barber Training Center	Jl. Borobudur Agung No.27, Malang Kota	-7.93506	112.63232	9	
+Warkop nuskustom	Jl. Ikan Nus No.8, Malang Kota	-7.93408	112.63704	9	c
+Fla Hotplate Cengger Ayam	Jl. Manunggal Jl. Terusan Sudimoro No.4, Malang Kota	-7.92997	112.62765	9	f
+Hotel O D'soetta	Jl. Soekarno - Hatta, Malang	-7.93920	112.62547	9	
+Eighty Two Barbershop	Jalan Soekarno Hatta Indah II 32, Malang	-7.93889	112.62827	9	
+SD Negeri 01 Mojolangu	Jalan Terusan Borobudur 15, Malang	-7.93837	112.63138	9	
+Unit Pelaksana Teknis Bina Marga	Jl. Borobudur No.8, Malang	-7.93987	112.63805	9	
+Salad Yok	Jalan Simpang Piranha Atas No.41 RT.012/RW002, Jl. Simp.Pira, Malang Kota	-7.93248	112.63428	9	f
+Apartemen Everyday Malang	Jalan Soekarno Hatta 2, Malang	-7.93995	112.62060	9	
+Studio one	Jalan borobudur, Malang Kota	-7.93890	112.63325	9	
+Sekolah Dasar Negeri Tunjungsekar	Jl. Ikan Mas I No.18, Malang Kota	-7.92700	112.63784	9	
+Bank BRI	Jalan Soekarno Hatta 5A, Malang	-7.93964	112.62496	9	a
+Maharani Embroidery Handicraft	Dwiga Regency A5/5, Malang	-7.93094	112.62823	9	
+Bubur 88	Ruko Soe, Jl. Soekarno Hatta No.82 B, Malang	-7.93774	112.62821	9	f
+Warung Dira	Jl. Borobudur gang 1A No.24, RT.01/RW.04, Malang	-7.93930	112.63662	9	f
+Teman Laparmu	Perum. Griyashanta Blok B No. 124, (Samping Masjid Ramadhan), Malang	-7.93923	112.62250	9	s
+SMP Insan Amanah	Griyashanta blok M (jl. Soekarno-Hatta) Malang	-7.93860	112.62947	9	
+Ox Coffee	The City Inside, Jl. Kiyai Yusuf No.7 Blk A, Malang	-7.92314	112.62615	9	c
+Salon Kecantikan Malang	GRIYA SHANTA G 202, Malang	-7.93541	112.62442	9	
+Kopi Trade	Jl. Ikan Kakap, Malang	-7.92834	112.63029	9	c
+Tukang Mebel (Kitchen Set, Interior & Furniture)	Jl. Ikan Gurami, Malang	-7.92680	112.62552	9	
+MTs Maarif NU Kota Malang	Jl. H. Abd Ghofur No.9, Malang	-7.93726	112.63046	9	
+BCA Borobudur	Jl. Borobudur No.I, RT.03/RW.07, Malang	-7.93884	112.63605	9	a
+Tara Phone Malang	Jalan Soekarno Hatta 82a, Malang Kota	-7.93793	112.62807	9	
+Alfamart Piranha Atas Malang	JL. PIRANHA ATAS(402941) LOWOKWARU KOTA MALANG	-7.93123	112.63689	9	
+Fitrah Pharmacies Medika	Jl. Borobudur No.47C, Malang Kota	-7.93877	112.63409	9	h
+Sekolah Penerbangan Pramugari dan Groundstaf Angkasa Jaya Wisesa Malan	Blk. K No.253, Malang	-7.93808	112.62042	9	
+Seven Cell	Jl. Ikan Kakap No.54, Malang Kota	-7.92856	112.62866	9	
+Putra Tenda Malang	Jalan Manunggal 4, Malang	-7.93236	112.62560	9	
+Istana Borobudur Agung	Jalan Borobudur Agung, Malang Kota	-7.93344	112.63346	9	
+Airy Syariah Lowokwaru Soekarno Hatta	Jalan Soekarno Hatta PTP 1 No. 10, Malang Kota	-7.93762	112.62486	9	
+IndieKopi	Jalan Sudimoro 4, Malang Kota	-7.93581	112.62749	9	c
+Perumahan Puskopad Tasikmadu	Jalan Simpang KH Yusuf, Malang	-7.92083	112.62399	9	
+Perumahan Puskopad Tasikmadu	Jalan Simpang KH Yusuf, Malang	-7.92158	112.63242	9	
+Rita Computer	Jl. Ikan Mas Buntu No.4, Malang	-7.92806	112.63940	9	
+Purple Pet Shop and Pet Clinic	Jl. Soekarno Hatta No.34, Malang	-7.93875	112.62984	9	
+Rumah Makan Sintoga Indah	Jl. Candi Panggung No.1, Malang	-7.93920	112.62463	9	f
+Travel Nusantara Mandiri	Jalan Ikan Lodan 37, Malang	-7.93439	112.63891	9	
+Masjid Ramadhan Griyashanta	Blk. B No.123, Malang	-7.93878	112.62260	9	
+Han Paint & Body Repair System Oven	Jl. Simp.Borobudur II No.30, Malang Kota	-7.93583	112.63636	9	
+Pochinki kopi	Jl. Ikan Kakap Gg. 1A No.1, Malang Kota	-7.92979	112.62947	9	c
+Al Muflihun	Jalan Terusan Sudimoro II 2, Malang	-7.93364	112.62349	9	
+Airy Lowokwaru Candi Trowulan 12 Malang	Jalan Candi Trowulan 12, Malang	-7.93964	112.63358	9	
+Coffee Break Cafe	Jalan Soekarno Hatta, Malang	-7.93974	112.62439	9	c
+Bangun Indah Graha Suhat	Jl. Soekarno Hatta No.70, Malang Kota	-7.93874	112.62555	9	
+MTs Hidayatul Mubtadiin	Jl. KH. Yusuf No.01 05, RT./w:01, Malang	-7.92056	112.62437	9	
+Warung Takenuda	Stand, Jl. Ikan Tombro, Malang	-7.93429	112.62917	9	c
+Sebelas Duabelas Kopi	Jl. soekarno Hatta PTP II No.12, Malang	-7.93735	112.62512	9	c
+Java Cell	Jl. Ikan Gurami No.21, Malang Kota	-7.92496	112.62016	9	
+Sekolah Yang Membahagiakan	Zona SM Futsal, Mojolangu, Lowokwaru, Malang	-7.93250	112.63029	9	
+La Lovva Cafe	Jl. Terusan Soekarno Hatta Barat, Malang	-7.93453	112.62887	9	c
+Rumah Bidan Rina	Jalan Taman Borobudur 1, Malang	-7.93904	112.63421	9	
+Adyna Residence	Tasikmadu, Malang	-7.92168	112.63065	9	
+TentangOutdoor	Jl. Candi Panggung Permai No.11A, Malang	-7.93772	112.62288	9	
+Tahu Telor Pak No	Jl. Taman Borobudur Utara No.3-7, Malang	-7.93750	112.63738	9	f
+Monumen Pesawat Malang	Jalan Soekarno Hatta, Malang	-7.93696	112.62635	9	
+ke-daily	Jalan Soekarno Hatta Indah II 2, Malang	-7.93749	112.62575	8	c
+Waroeng Smartphone	Piranha Residence, Jl. Ikan Piranha Atas No.20 Blok B, Malang Kota	-7.92992	112.63655	8	
+Galeri Kunci Adiperkasa	Malang	-7.93971	112.62437	8	
+Permana Toyota	Jl. Puncak Borobudur No.1, Malang Kota	-7.93669	112.62650	8	
+Perum Permata Jingga	Jl. Permata Jingga, Malang	-7.92964	112.62102	8	
+Kantor Pos Blimbing	Jl. Borobudur, Malang	-7.93921	112.63633	8	
+Ayam Keprabon Exp Malang	Jalan Soekarno Hatta A/4, Malang	-7.93941	112.63129	8	f
+Puskesmas Mojolangu	Jalan Sudimoro 17, Malang Kota	-7.93537	112.62696	8	h
+Sixteen Corner	Jl. Simpang Borobudur No.16, Malang Kota	-7.93880	112.63722	8	f
+VapeCorner	Jalan Taman Borobudur Indah 9, Malang Kota	-7.93884	112.63256	8	
+Hokky Digital Printing	Jl. Candi Sewu No.2, Malang	-7.93968	112.63495	8	
+UPVC Malang	Jalan Ikan Gurami Dalam 9, Malang	-7.92543	112.62265	8	
+Klinik Hewan Okami	Jl. Sudimoro, Malang	-7.93619	112.62693	8	
+ALFAZ Screen Printing & ALAT SABLON	Jl. Ikan Bandeng No.7, Malang Kota	-7.92988	112.63303	8	
+Masjid Al-Arafah	Jl. Ikan Piranha Atas No.194 D, Malang Kota	-7.93112	112.63914	8	m
+Baboon Ice	Pujasera seberang Indomaret, Jl. Ikan Kakap No.15, Malang Kota	-7.92821	112.63043	8	f
+Rumah Makan Waroeng Pasar Ikan	Jl. Soekarno Hatta, Malang	-7.93697	112.62677	8	f
+MA Subulas Salam	Jalan KH Yusuf 1, Malang	-7.92109	112.62437	8	
+Plataran Coffee Garden	Jalan Sudimoro, Jl. Manunggal Perum Griya Dimara No.kav 9, Malang	-7.93279	112.62570	8	c
+TK Satya Negara	Jl. Ikan Nila No.20, Malang Kota	-7.93028	112.63903	8	
+Galeria Setting	Jl. Soekarno Hatta Gg. Ringin Watu No.9B, RT.01/RW.05, Malang	-7.93914	112.63199	8	
+Percetakan, Sablon DAN Bordir	Jl. LA Sucipto Gg Taruna III No.22 blimbing malang	-7.93721	112.63200	8	
+Kembar Kopi	Jl. Candi Mendut Bar. No.C-19, Malang	-7.93901	112.62698	8	c
+Wong Solo	Jl. Soekarno Hatta Blk. C-D no.501 D, Malang	-7.93983	112.62421	8	f
+Indomaret Candi Sewu	Jl. Candi Sewu No.01, Malang Kota	-7.93926	112.63509	8	s
+Sanmie	Jl. Soekarno Hatta Indah Kav II No.24, Malang Kota	-7.93894	112.62859	8	f
+Muraco Headquarter	Jl. Terusan Soekarno Hatta Barat 5th Floor, Malang	-7.93240	112.62936	8	c
+Toko Layur 7	Jl. Ikan Layur No.7, Malang Kota	-7.93455	112.63707	8	
+Kumon Indonesia	Ruko Soekarno Hatta Indah, Malang	-7.93985	112.63232	8	
+Cjdw Coffe & Tea	Jl. Terusan Soekarno Hatta Barat Jl. Sudimoro, Malang	-7.93315	112.63004	8	c
+Anda Cakes & Sweets	Graha Swarna Residence Blok D No 53, Malang Kota	-7.92751	112.63055	8	f
+Markas Mahasiswa Wahidiyah	Jl. Simp.Piranha Atas No.49, Malang Kota	-7.93243	112.63625	8	
+Xcyber Tech	Jl. Sudimoro Utara No.34, Malang Kota	-7.92884	112.62575	8	
+Sekolah Dasar Negeri Tunjungsekar 2	Jl. Ikan Tombro No.1, Malang Kota	-7.92712	112.63264	8	
+Travel Pandu Malang	Jl. Ikan Tombro No.31, Malang Kota	-7.92521	112.63396	8	
+De Sapphire Hasanah Guest House	Perumahan D'Sapphire, Jl. Ikan Gurami Dalam No.Kelurahan, Malang	-7.92622	112.62518	8	
+RON Apparel	Ruko Taman Borobudur Indah, Jl. Puncak Borobudur No.Kav. 8, Malang	-7.93645	112.62608	8	
+Tombro Mart	Jl. Ikan Tombro Barat No.41A, Malang Kota	-7.92303	112.63414	8	f
+Depot Shanghai	Pujasera Anugerah, Jl. Simpang Borobudur No.29, Malang Kota	-7.93826	112.63719	8	f
+Laros Laptop	Jl. Candi Panggung No.33, Malang Kota	-7.93753	112.62057	8	
+Asuransi Takaful Keluarga	Jalan Soekarno Hatta 82, Malang Kota	-7.93757	112.62811	8	
+Makku Frozen	Jalan Soekarno Hatta I 7, Malang	-7.93950	112.63119	8	s
+Grosir rak besi malang	Jl. Simp.Piranha Atas No.21B, RT.04/RW.02, Malang Kota	-7.93181	112.63621	8	
+Jeks77 Musik	Griyashanta Blok H No.303, Malang	-7.93551	112.62287	8	
+Sarang Maduku (Pusat Madu Asli Murni Malang)	Jl. Terusan Soekarno Hatta Barat No.1 Blk B1, Malang	-7.93112	112.62723	8	f
+Peter Bimbingan Belajar	Jl. Simpang Borobudur No.64, Malang	-7.93730	112.63790	8	
+Lapakpindang	Jalan Taman Borobudur Indah 11, Malang	-7.93726	112.63238	8	f
+Mr. Kriuk Fried Chicken Cabang Malang Candi Panggung	Jl. Candi Panggung No.11, Malang Kota	-7.93839	112.62241	8	f
+Kharisma Stationery	Jalan Simpang Borobudur 1, Malang Kota	-7.93891	112.63686	8	
+Pempek Sinlamba	Jl. Ikan Kakap Jl. Piranha Garden No.perumahan, Malang	-7.92822	112.62944	8	f
+Istana Merdeka, Jakarta	Jalan merdeka utara, kelurahan gambir, Malang Kota	-7.92756	112.63320	8	
+Awesam Piranha	Jalan Ikan Piranha Jl. Piranha Residence No.Perum Ruko R3, Malang Kota	-7.93050	112.63597	8	
+Toko Aldi	Perum City Inside, Jl. KH. Yusuf No.1 Blok A, Malang	-7.92255	112.62637	8	s
+Joglo kopi	Jl. Ikan Tombro No.7, Malang Kota	-7.92983	112.63145	8	c
+Oseng Sambel Sedep	Jl. Candi Panggung No.04, Malang	-7.93849	112.62331	8	f
+Sate Padang Mak Ciak	Jl. Borobudur No.17, Malang	-7.93880	112.63447	8	f
+Wapo Resto Malang	Jalan Borobudur 86, Malang Kota	-7.93857	112.63365	8	f
+Vapeboss Malang	Ruko Borobudur Megah, Jl. Soekarno Hatta Kav.14, Malang Kota	-7.93715	112.62701	8	
+Warteg Nakamora	Jl. Borobudur No.22, Malang	-7.93909	112.63575	8	f
+Perum Kalila Residen	Jalan Ikan Tombro Barat 20, Malang	-7.92212	112.63436	8	
+Caffe Stanley & Caffe Buritan	Jl. Cakalang/Polowijen I No.299, Malang Kota	-7.92694	112.63954	8	c
+Taysir Tour and Travel	Grand Ruko, Jl. Soekarno Hatta No.9 Kav. 10, Malang	-7.93874	112.63042	8	
+Jayandaru Mebel	Jl. Simp.Piranha Atas No.33d, Malang Kota	-7.93183	112.63647	8	
+Citra Laras Cakalang	Perumahan citra laras cakalang No.B6, Malang Kota	-7.92549	112.63796	8	
+Dawet Sekar Sari	Jl. Ikan Piranha Atas, Malang Kota	-7.93286	112.63790	8	f
+Box Appetite Soehat	Jalan Soekarno Hatta, Ruko Borobudur Megah Kav. 12, Malang	-7.93714	112.62727	8	f
+Gangsta Store	Jl. Sudimoro No.7, RT.8/RW.6, Malang	-7.93609	112.62787	8	
+Princess Fazion	Jl. Soekarno Hatta No.98 D, Malang	-7.93834	112.62959	8	
+Studio Ataputih	Jl. Ikan Kakap No.88, Malang Kota	-7.92845	112.62900	8	
+Apotik Mitra Askarya	Jalan Soekarno Hatta, Indonesia, Malang	-7.93950	112.63123	8	h
+Depot Asri Vegan	Jalan Ikan Paus II 2, Malang Kota	-7.93653	112.63779	8	f
+Konkopia Hand Brewed Coffee	Jalan Simpang Piranha Atas 7A, Malang	-7.93144	112.63652	8	c
+Elementary School Tunjungsekar 4	Jl. Ikan Gurami No.4, Malang Kota	-7.92573	112.62420	8	
+Citra Susu Suhat	Jl. Soekarno Hatta No.91, Malang	-7.93797	112.62878	8	f
+Dia2 Guest House	Jl. Soekarno Hatta Ptp I No.10, Malang	-7.93785	112.62472	8	
+PT Duta Dwisarana Prima	Jalan Taman Borobudur Selatan 1, Malang	-7.93735	112.63502	8	h
+Toko Buah Segar Etalase Reyna	Jl. Ikan Mas Buntu No.09, Malang	-7.92827	112.63921	8	f
+Wrg. Berkuah Kita Bersinar	Jl. ikan gurami 1, Malang	-7.92558	112.62238	8	f
+SMAN 9 Malang	Jl. Puncak Borobudur No.1, Malang Kota	-7.93592	112.62523	8	
+Omah Daster Eva	Jl. Borobudur Agung Bar. III No.1, Malang Kota	-7.93509	112.63178	8	
+Picapica	Jl puncak borobudur komplek ruko TBI, kav.10, Malang Kota	-7.93638	112.62612	8	
+Ruang Tengah Asrama Putra SMAK Kolese Santo Yusup	Jalan Simpang Borobudur 1, Malang Kota	-7.93832	112.63889	8	
+ABS Elektronik	Jl. KH. Yusuf Tasikmadu, Malang	-7.92083	112.62399	8	
+Parmuse	Jalan Borobudur 26, Malang Kota	-7.93912	112.63631	8	c
+Sarpinto Elektronika	Jl Ikan Tombro Barat Puri Kartika Asri Blok M-13, kel Tunjun, Malang Kota	-7.92108	112.63273	8	
+Floretta Kost Putri	Jl Simpang Borobudur Utara VII No.1, Mojolangu, Kec. Lowokwa, Malang	-7.93642	112.63948	8	
+Nasi Goreng Lare Ose	Jl. Ikan Nus No.10, Malang Kota	-7.93423	112.63713	8	f
+Ruz's Auto	Jl. Ikan Tombro No.7, Malang Kota	-7.92989	112.63146	8	
+Piranha Parabola	Jl. Ikan Piranha Atas No.2-B, Malang Kota	-7.93082	112.63530	8	
+Istana Buah	Jalan Terusan Borobudur 63, Malang Kota	-7.93914	112.63441	8	f
+Oki-i okonomiyaki	Stmj Jagung Bakar Sudimoro, Jalan Ikan Tombro 18, Malang	-7.93271	112.63011	8	f
+PT. Citra Media Solusindo	Perkantoran Soekarno-Hatta Indah Kav E8, Malang	-7.93998	112.63229	8	
+Kedai Maz Bazz	Jl. Candi Panggung Bar. No.77, Malang	-7.93767	112.62111	8	f
+Villa Bagus	Jalan Mawar IV 17, Malang	-7.92977	112.62131	8	
+Masjid Al-Hijrah	Jl. Borobudur Agung Bar. V, Malang	-7.93443	112.63157	8	m
+Pangkas Rambut Nio	Jl. Taman Borobudur Indah No.9-1, Malang	-7.93878	112.63260	8	
+Letsstory Creative Studio	Jl. Ikan Tombro Tengah Sawah, Malang Kota	-7.92587	112.63441	8	
+Indomaret Suhat 234	Jl. Candi Panggung No.71, Malang	-7.93875	112.62519	8	s
+GPT Kristus Kasih	Jl. Simpang Borobudur No.27, Malang	-7.93840	112.63715	8	m
+Ibc 76 Seafood	Jl. Soekarno Hatta No.86C, Malang Kota	-7.93781	112.62861	8	f
+Lalapan Felina	Jalan Ikan Piranha 278, Malang	-7.93103	112.63657	8	f
+Antzcreator	Jl. Sudimoro No.38, Malang	-7.93558	112.62805	8	
+danitashop clodi	Jl. Ikan Tombro Sel. 2 A, Malang Kota	-7.92752	112.63335	8	
+Rothschickz	Jl. Sudimoro No.mor 29, RT.06/RW.06, Malang	-7.93650	112.62825	8	f
+Rejo Coffee	Jl. Terusan Piranha Atas, Malang	-7.92835	112.63031	8	c
+Intidesign Digital Printing	Jl. Borobudur No.59, Malang	-7.93916	112.63469	8	
+Agen Varash Herbal	Jalan Ikan Nus ii/10, Malang	-7.93407	112.63654	8	
+Dapoer Pandan	Jl. Terusan Sudimoro, RT.04/RW.17, Malang	-7.93005	112.62756	8	f
+Kopi Konnichiwa Borobudur Malang	Ruko Soekarno Hatta No.A2, Malang	-7.93948	112.63127	8	c
+Soaring Palace	PKA blok.i Jl. Ikan Tombro Barat No.9, Malang Kota	-7.92240	112.63250	8	c
+Grand Masyhur Residence	Jalan Ikan Kakap, Malang	-7.92781	112.62870	8	
+Galeri Malang Bernyanyi	Jalan Puncak Borobudur 405, Malang Kota	-7.93521	112.62407	8	
+Famili	Jl. Sudimoro No.2, Malang	-7.93871	112.63211	8	f
+Binar Collection	Jl. Ikan Piranha Atas No.107, Malang Kota	-7.93222	112.63866	8	
+PD. BPR Artha Tugu Malang	Jl. Borobudur No.18, Malang	-7.93949	112.63706	8	a
+Wiena Frozen Food	Jl. Perum Pesona Ikan Tombro Blk. E No.2, Malang Kota	-7.92200	112.63336	8	f
+SPCK - Sablon Plastik Cup Kertas	Jalan Ikan Tombro Barat 51, Malang	-7.92290	112.63362	8	
+CV. Aliby Furniture	Jl. Borobudur No.22-12, Malang	-7.93970	112.63734	8	
+Gudang Meja Lipat Malang	Jl. Sudimoro No.22, RT.4/RW.6, Malang	-7.93669	112.62883	8	
+Istana Boneka Malang Blimbing	Jl. Simpang Borobudur No.2A, Malang Kota	-7.93974	112.63852	8	
+Ploppy Eatery	Bl. C No.235 Griyashanta, Malang	-7.93970	112.62325	8	c
+Beehave Wedding	Dwiga Regency, Perum Jl. Terusan Soekarno Hatta Barat No.25 , Malang	-7.93083	112.62771	8	
+Ellzo Kids	Jl. Ikan Tombro Barat No.47, Malang Kota	-7.92296	112.63387	8	
+Slw Bird Shop	Jl. Soekarno Hatta No.35A, Malang	-7.93871	112.62962	8	
+Institut Pertanian Malang	Kampus : Jl. Soekarno - Hatta, Mojolangu, Kec. Lowokwaru, Ko	-7.93787	112.62835	8	
+Jualan Rumah8	Grand Mansyur E12, Malang	-7.92697	112.62825	8	f
+Impianku Quranic Day Care	Jalan Atletik 80, Malang	-7.93094	112.62170	8	
+Nakoa Cafe Suhat	Jl. Puncak Borobudur Blok G No.502, Malang	-7.93620	112.62491	8	c
+Pasang AC Malang CV. Perkasa mandiri gemilang 081333114037	Jalan Candi Panggung 41, Malang	-7.93722	112.62014	8	
+Amola Jeans	Jl. Simpang Borobudur, Malang	-7.93937	112.63679	8	
+Sewa Apartemen Malang D'bara	Jalan Soekarno Hatta 2, Malang	-7.93932	112.62521	8	
+Bengkel Mobil Sudimoro Diesel	Jl. Sudimoro Dalam, Malang	-7.93363	112.62622	8	
+Broadway Barbershop	Jl. Soekarno Hatta No.66, Malang	-7.93799	112.62548	8	
+Wak Breng	Jl. Terusan Sudimoro No.18, Malang Kota	-7.93517	112.62666	8	f
+Mebel Yudi Purnomo	Jl. Ikan Tombro Gg. Trabasan No.19, Malang	-7.92508	112.63338	8	
+Ramen Master	Jalan Borobudur No.67, Mojolangu, Kecamatan Lowokwaru, Kota Malang	-7.93908	112.63326	8	f
+Ducting dan Sistem Pipa Gas - DELTA MEGA MANDIRI	59 Jl. Simp.Piranha Atas, MALANG	-7.93259	112.63390	8	
+Grosir Edamame Malang 2	Perumahan Kalila Residence Blok E8 Jalan Ikan Tombro Barat, 	-7.92236	112.63444	8	f
+Cantuka Kreatif	JL Ikan Tombro, No. 56 RT. 04 . RW. 04, Tunjung Sekar, Lowok, Malang Kota	-7.92452	112.63506	8	
+Mazaya aqiqah	Jl. Ikan Lumba-Lumba No.17, Malang Kota	-7.93000	112.63238	8	f
+Pastel Vastel	Jalan Soekarno Hatta, Malang	-7.93741	112.62499	8	c
+Institut ASIA	Jalan Soekarno Hatta 1A, Malang	-7.93786	112.62595	8	
+Salon Santi	Ruko Soekarno Hatta Indah, Jl. Soekarno Hatta No. C4, Malang	-7.93956	112.63192	8	
+Monkey Garage Malang	Jalan Sukarno Hatta 45A, Malang	-7.93730	112.62775	8	
+Aquila House Of Cake and Resto	Jalan Puncak Borobudur, Blok J-520, Malang Kota	-7.93438	112.62035	8	f
+ZigmaRie Homeset & Fashion	Jl. Ikan Cumi-Cumi No.7-A, Malang Kota	-7.93025	112.63389	8	
+Sambal Sultan	Jl. Soekarno Hatta Ruko puncak Borobudur indah No.21, Malang	-7.93686	112.62680	8	f
+Deebox Malang	Jalan Candi Mendut Barat VI B/9, Malang	-7.93985	112.62757	8	f
+UD. Nugraha Jaya Motor	Jl. KH. Yusuf No.1D, Malang Kota	-7.92201	112.62657	8	
+Wooden Souvenir C15	Graha Swarna Residence No.C15, Malang Kota	-7.92690	112.63054	8	
+Nowo Optical	Jl. Candi Panggung No.23 A, Malang	-7.93792	112.62125	8	
+Interior	Ruko Taman Niaga Blok A-9, Jalan Soekarno Hatta, Malang Kota	-7.93877	112.62840	8	
+Mie Mapan	Jalan Soekarno Hatta B10, Malang	-7.93919	112.63187	8	f
+Indomaret	Jalan Ancol I 9-10, Malang	-7.93158	112.63719	8	s
+SMK N 5 Malang	Jalan Ikan Piranha Atas, Malang	-7.93031	112.63514	8	
+Rabel Salon Japan	Jl. C. Sari Utara No.16, Malang Kota	-7.93979	112.63290	8	
+Putrababyshop	Citra ikan nila Jl. Ikan Nila II No.21, Malang Kota	-7.92863	112.63946	8	
+SMK Widyagama Malang	Jl. Borobudur No.12, Malang Kota	-7.93977	112.63762	8	
+Satelit Perdana	Jl. Borobudur No.22D, Malang Kota	-7.93933	112.63653	8	
+Mandor Kita	Jl. Ikan Tombro Sel. II, Malang Kota	-7.92531	112.63318	8	
+Tanduk Cafe & Eatery	Jl. Terusan Soekarno Hatta Barat, Mojolangu, Kec. Lowokwaru,	-7.93860	112.62947	8	c
+STIKES Widyagama Husada Malang	Jl. Taman Borobudur Indah No.3a, Malang Kota	-7.93735	112.63312	8	
+Dapur Nalira	Jl. Soekarno Hatta (Suhat), Perum Griya Shanta, Blk. K No.24, Malang	-7.93872	112.62023	8	f
+Sekolah Bahasa Jepang Sakura	Jalan Simpang Borobudur No. 2 Tunjungsekar, Malang	-7.93951	112.63864	8	
+Loris Beauty Clinic	Jalan Soekarno Hatta D 500 Kav B, Malang	-7.93978	112.62444	8	
+Ayam Bebek Gandhol	Terusan Borobudur Street. 22A, Malang Kota	-7.93937	112.63708	8	f
+Tempat Magang PKL PSG Prakerin di Malang	Depan Masjid Al Hikmah, Jl. Ikan Tombro Barat No.51 A, Malang Kota	-7.92291	112.63363	8	
+Sobat Gigihku Suhart	Jl. Soekarno Hatta Indah No.C1, Malang	-7.93961	112.63216	8	h
+Atharrazka Agency	Jalan Simpang Borobudur 41, Malang Kota	-7.93708	112.63765	8	
+Hasanah Residence Syariah	Jalan Ikan Gurame 3, Malang	-7.92556	112.62315	8	
+the Prime Photography	Jl. Ikan Tombro Timur No.3, Malang Kota	-7.92482	112.63710	8	
+Kemspeedshop	Jalan Borobudur Agung 6, Malang	-7.93688	112.63095	8	
+Luckys Coklat	Perum Citra Cengger Ayam 2a, Malang	-7.92267	112.62629	8	s
+Shafwah Herbal	Jalan Sudimoro Utara 22, Malang	-7.92895	112.62653	8	f
+Salut Store Malang	Jl. Terusan Sudimoro No.2, RT.01/RW.07, Malang	-7.93606	112.62747	8	
+Merlin Shop Malang	Jl. Simpang Kyai H. Yusuf, Malang	-7.92198	112.63139	8	
+Mikie Frozen Food (Pempek Kings)	Jl. Borobudur Agung Bar. III No.3, Malang Kota	-7.93503	112.63168	8	f
+Rajaikan, Seafood, Ikanbakar Malang	Jalan Ikan Tombro 77, Malang	-7.93215	112.63026	8	f
+Toko Ramah Jaya Malang	Jalan Borobudur 5h, Malang	-7.93839	112.63712	8	s
+Kost Citihome	Jl. Ikan Kakap No.3B, Malang Kota	-7.92841	112.62869	8	
+Cakalang Imperial	JL. Ikan Tombro Timur cakalang Imperial, Malang	-7.92762	112.63252	8	
+Konveksi kaos murah	Jalan Candi Panggung 17A, Malang	-7.93828	112.62199	8	
+WakGar Coffee	Jl. Ikan Tombro, Malang Kota	-7.92831	112.63229	8	c
+Dapur NaLira Spesial Nasi Kuning dan Nasi Uduk Enak Terdekat Kota Mala	Jalan Griya Shanta 226, Malang	-7.93872	112.62023	8	f
+alanisafoods	Jl. Cakalang No.282, Malang Kota	-7.92605	112.63890	8	
+Tombro Homestay Syariah	Jalan Ikan Tombro 48, Malang	-7.92529	112.63377	8	
+Purwosari-Kab.Pasuruan	Malang Kota	-7.93199	112.63203	8	
+Masjid Baitul Ghuron	Ikan Piranha Atas, Malang Kota	-7.92895	112.63514	8	m
+Best Honey - 3in1 Detox Diet BB Turun	Dwiga Regency 1, Malang	-7.93140	112.62917	8	
+Homirast Hidden Cafe	Jalan Borobudur Agung Barat III 15a, Malang	-7.93460	112.63066	8	c
+Institut Pertanian Malang	Jl. Soekarno Hatta, Malang	-7.93997	112.62067	8	
+Chacha Makeup Official	Jl. Rembuksari Jl. Candi Panggung No.50, Malang	-7.93872	112.62789	8	
+Foundation Wof	Jl. KH. Yusuf No.144, Malang	-7.92140	112.62658	8	
+PT Duta Sukses Training	Jl. Ikan Arwana No.19 Blok J18, Malang Kota	-7.92489	112.63329	8	
+joseph cycle malang	Jl. Ikan Tombro Tengah Sawah No.99c, Malang Kota	-7.92649	112.63482	8	
+Dokter Gigi drg. Anindya Widyawati	Jl. Candi Mendut Bar. No.C-21, Malang	-7.93884	112.62664	8	h
+Daster Bordir Khas Malang	Jalan Borobudur Agung Barat III 1, Malang	-7.93486	112.63171	8	
+chiffoncakekinian	Jl. Candi Panggung, Malang	-7.93818	112.62184	8	f
+Lilo hair n beauty salon	d Wiga Regency Kav R/1 Mojolangu, Lowokwaru, Malang	-7.93087	112.62740	8	
+TKK Santo Yusuf III	Jl. Simpang Borobudur No.1, Malang Kota	-7.93882	112.63999	8	
+Angkringan Malioboro Suhat	Jl. Soekarno Hatta No.83, Malang	-7.93775	112.62770	8	f
+Wawan Motor	Jl. KH. Yusuf No.67RT 5, RW.4, Malang	-7.92085	112.62407	8	
+Loe Kite Cart	Jl. Ikan Tombro, Malang	-7.93319	112.62983	8	c
+Gamma Interior	Jalan Soekarno Hatta 19, Malang	-7.93868	112.63066	8	
+Loris Malang Fanpage	Jalan Soekarno Hatta 509, Malang	-7.93978	112.62444	8	
+Dermabeauteeskincare	Jalan Garaha Shanta Blok. J 419, Malang	-7.93592	112.62030	8	
+Mesin Kopi Malang	Jalan Manunggal 2, Malang Kota	-7.93018	112.62753	8	
+Madinah Pisang Keju	Jalan Sudimoro Utara 22, Malang	-7.92894	112.62643	8	
+Citoroll Guitars	Jl. lumba lumba residence No.kav. 11, RT.6/RW.3, Malang Kota	-7.93104	112.63189	8	
+Peaberry Coffee Tea	Jalan Soekarno Hatta 58, Malang	-7.93432	112.62921	8	c
+Istana Cakalang Kav. 17	Jl. Ikan Tombro Barat Perumahan Istana Cakalang No.Kavling 1, Malang	-7.92409	112.63791	8	
+Kantor Kelurahan Mojolangu	Jalan Sudimoro 17, Malang Kota	-7.93478	112.62699	8	
+dwarunkmojok	Malang	-7.92805	112.63971	8	f
+Pondok Pesantren Agung Al Mubarok Malang Indonesia	Piranha Residence 7, Malang	-7.93050	112.63643	8	
+Conpanna Kaffe	Jalan Ikan Kakap Gang I 17, Malang	-7.92942	112.62936	8	c
+Taman Borobudur Selatan	Jalan Borobudur 4, Malang	-7.93685	112.63473	8	
+Service Laptop Malang - Sparepart	Jl. Simpang Borobudur No.17B, Malang Kota	-7.93891	112.63665	8	
+Unlock Studio	Jalan Griya Shanta 334, Malang Kota	-7.93671	112.62354	8	
+DentistRoom Malang	Jalan Ikan Kakap 1, Malang	-7.92847	112.62794	8	h
+OYO Life 2760 Kost Simpang Borobudur 47	Jl. Simpang Borobudur, Malang	-7.93639	112.63798	8	
+Beauty Eyelash	Jl. Sudimoro No.10, Malang Kota	-7.93706	112.62915	7	
+Hasanah Guesthouse Suhat	Jl. Soekarno Hatta dalam No.02, Malang	-7.93817	112.62737	7	
+Lapan Cuan	Jl. Terusan Sudimoro No.3, Malang	-7.92998	112.62750	7	c
+Triangle	Jalan Soekarno Hatta 71, Malang Kota	-7.93847	112.62520	7	
+Griya Raggea Home Stay	Jalan Taman Borobudur 6-8, Malang Kota	-7.93809	112.63487	7	
+Perum Taman Borobudur Indah in Malang City	Jl. Taman Borobudur, Malang	-7.93380	112.63374	7	
+Kedai Susu Lactose	Jl. Ikan Tombro, Mojolangu, Kec. Lowokwaru, Kota Malang, Jaw	-7.93432	112.62920	7	c
+ATM Bank Syariah Mandiri	Jalan Soekarno Hatta 5A, Malang	-7.93953	112.63177	7	
+Malang Jaket Distro	Jl. Sudimoro Kelurahan No.03, RT.04/RW.05, Malang	-7.93560	112.62732	7	
+Cak Pii	Ruko Soekarno Hatta, Jl. Soekarno Hatta No.2, Malang	-7.93934	112.63215	7	f
+Sweet Mories Studio | Self Photo Studio dengan Holoflip Pertama di Mal	Jl. Manunggal No.6, Malang	-7.92968	112.62779	7	
+Dominan Cafe	Jl. Ikan Tombro No.27, Malang Kota	-7.93450	112.62912	7	c
+Borobudur Agung	Malang	-7.93695	112.63124	7	
+Kuliner Nonhalal	Malang	-7.92978	112.63396	7	f
+EFATA Homestay Malang	Jl. Taman Borobudur Kencana No.7, Malang	-7.93821	112.63387	7	
+Wista Stationary	Jl. Simpang Borobudur No.8F, Malang Kota	-7.93993	112.63844	7	
+ATM Bank Syariah Mandiri	Jalan Raya Sukarno Hatta, Kav. 5D/400, Malang Kota	-7.93994	112.62481	7	
+CHICKEN TALK - Grandma's Recipe	Jl. Borobudur No.80, RT.1/RW.4, Malang	-7.93863	112.63387	7	
+Taman borobudur,malang	Jalan Taman Borobudur Tengah 32, Malang	-7.93912	112.63513	7	
+Persadaaqiqah	Jalan Sudimoro 6, Malang	-7.93692	112.62905	7	
+Permata Bunda Hospital	Jalan Soekarno Hatta 75, Malang Kota	-7.93932	112.62500	7	h
+Sarastya Agility	Jalan Terusan Candi Mendut 9, Malang	-7.93981	112.62594	7	
+KeeWee Shop	Jalan Simpang Borobudur 41E, Malang	-7.93815	112.63706	7	
+KB and TK Permata Iman 2	Jl. Ikan Kakap No.90, Malang Kota	-7.92851	112.62896	7	
+Kursus Public Speaking Malang Carabicara	Jalan Simpang Borobudur 41, Malang	-7.93658	112.63654	7	
+takocantakoyaki_krsm	Jalan Candi Panggung 2, Malang	-7.93858	112.62309	7	f
+Literasi 1	Jalan Ikan Duyung 17, Malang	-7.93083	112.63332	7	
+MalangLawas	The City Inside, Blk. A Jl. KH. Yusuf No.10, Malang	-7.92328	112.62615	7	f
+In Craft Paper Flower Kota Malang	Jalan Terusan Piranha Atas 8, Malang	-7.92915	112.63404	7	
+Warung EMAK NGAWI kota wisata Batu	Jalan Sudimoro 16, Malang	-7.93558	112.62711	7	f
+Electrical Engineering University Widyagama Malang	Jl. Taman Borobudur Indah No.03, Malang Kota	-7.93694	112.63368	7	
+Perum Tunjung Sekar Damai	Jalan Arwana, Malang Kota	-7.92354	112.63277	7	
+Tenda Malang	Malang	-7.93739	112.62562	7	f
+La Regina	Jl. Buring 50, Kecamatan Lowokwaru	-7.93979	112.62206	7	f
+MangunKarsa Kopi	Jalan Candi Panggung 61, Malang	-7.93797	112.62109	7	f
+Masjid Al Huda Griyashanta	Griyashanta blok J, Malang	-7.93486	112.62068	7	m
+Masjid Ramadhan Perum Griya Shanta	Graha Shanta 123, Malang	-7.93880	112.62257	7	m
+Benediccio Malang	Jalan Puncak Borobudur 405, Malang	-7.93546	112.62355	7	
+Jaya Cookies	434 Jalan Puncak Borobudur, Kecamatan Lowokwaru	-7.93512	112.62354	7	f
+Kopi Jaya Soehat	puncak borobudur, Kecamatan Lowokwaru	-7.93538	112.62389	7	c
+Selling Well	Jl. Soekarno Hatta PTP I No.18, Kecamatan Lowokwaru	-7.93754	112.62441	7	f
+Salon didiet's	Ruko SBC. Jl. Soekarno Hatta A 9 kav. 17, Malang	-7.93893	112.62404	7	
+Warung Wk	Jalan Candi Panggung, Malang	-7.93925	112.62416	7	f
+KPP PT. MNC SKYVISION MALANG	Ruko Soekarno Hatta Blok A-4 Kav A, MALANG	-7.93947	112.62459	7	
+Bakso Kikil Seruni	Jl. Soekarno Hatta No. 76B, Malang	-7.93927	112.62493	7	f
+IMJP GROUP Office	Jl. Trs.Candi Mendut Ruko No.H - 17, Mojolangu, Kec. Lowokwa	-7.93996	112.62641	7	
+Ocean Garden	Jl. Soekarno Hatta, Malang	-7.93832	112.62778	7	f
+Dikichi Spicy Fried Chicken & Dimsum	Jl. Borobudur, Kecamatan Lowokwaru	-7.93815	112.62827	7	f
+Triodent Clinic	Terusan Candi Mendut, Malang	-7.93849	112.62865	7	h
+Masjid Miftahul Jannah	Jalan Soekarno Hatta, Malang	-7.93852	112.62907	7	m
+Premier Futsal	Jl. Soekarno Hatta No. 34A-34C, Malang	-7.93852	112.62917	7	
+Dominan Coffee Stop	Jalan Ikan Tombro 27, Malang	-7.93449	112.62917	7	f
+Angkringan Widodari Sudimoro	Jl. Ikan Tombro No. 1 Kav. 2 Mojolangu Kec. Lowokwaru, kota Malang	-7.93524	112.62870	7	f
+SMP Muhammdiyah 1 Jl. Brigjen Slamet Riadi 134	Jl. Brigjen Slamet Riadi 134, Malang	-7.93507	112.62673	7	
+Warung Pak Breng	Jalan Sudimoro, Malang	-7.93506	112.62640	7	f
+Mobil Car Care	JL Sudimoro No 10A, Malang	-7.93613	112.62695	7	
+Goodfellaz Lifesstyle Corner Store	Jalan Sudimoro 14, Malang	-7.93563	112.62717	7	
+Loading Resto And Lounge	Jl. Sukarno Hatta 28 Malang, Kecamatan Lowokwaru	-7.93745	112.62685	7	
+Holy Burger X Hotdog Apa	Jl. Candi Panggung No.36, Mojolangu, Malang	-7.93760	112.62701	7	f
+STMIK Asia Malang	Jl. Rembuksari No. 1A, Malang	-7.93796	112.62661	7	
+Kane Cafe	Soekarno Hatta 40, Kecamatan Lowokwaru	-7.93734	112.62669	7	c
+Kakkoi All You Can Eat Japanese Bbq	Jl. Soekarno Hatta, Malang, Kecamatan Lowokwaru	-7.93716	112.62598	7	f
+Warung Cowek Pawon Solo	Jl. Soekarno Hatta blok ABC, Malang	-7.93942	112.62523	7	f
+The Harvest Pattisier & Chocolatier	Jl. Sukarno Hatta, Kecamatan Lowokwaru	-7.93938	112.62524	7	f
+Taka Kopitiam	Jl. Sukarno Hatta ptp 1, no. 1, Kecamatan Lowokwaru	-7.93794	112.62534	7	f
+Seven Mart and Blues Cafe	Jalan Terusan Sudimoro 3a, Mojolangu, Kec. Lowokwaru, Kota M	-7.93243	112.62615	7	c
+ITC Cempaka Mas Office Tower 7th floor	JL. Letjend Suprapto - Cempaka Putih, Central Jakarta	-7.92200	112.62463	7	
+Kolam Pancing BULUREJO	Jalan Ikan Tombro Barat 20, Malang	-7.92315	112.63502	7	
+SMPN 18 Malang	Jl. Soekarno Hatta A-394 Malang	-7.93113	112.63818	7	
+Apotek Nomor Satu A.1	Jl. Ikan Piranha Atas No.298, Tunjungsekar, Kec. Lowokwaru, Malang	-7.93082	112.63618	7	h
+Puskesmas Mojolangu	Jl. Sudimoro No 17, Kecamatan Lowokwaru	-7.93838	112.63209	7	
+Terminaltiket	Ruko Soekarno Hatta Permai Kav. 2-3, Malang	-7.93931	112.63200	7	
+Teman Setia	Jl. Sukarno Hatta 37, Kecamatan Lowokwaru	-7.93848	112.62959	7	f
+Panties Pizza Malang	Jalan Soekarno Hatta, Malang	-7.93866	112.63040	7	f
+Distortion Merch	Jl. Soekarno Hatta 9, Malang	-7.93861	112.63058	7	
+Lawang Agung	Jl. Soekarno Hatta No. 45, Malang	-7.93932	112.63073	7	f
+Kantor Kelurahan Mojolangu	Jl. Sudimoro No. 17, Malang	-7.93812	112.63079	7	
+STIE Asia	Kampus 2, Malang	-7.93999	112.63503	7	
+Borobudur Hub	Jl. Borobudur, Malang	-7.93915	112.63404	7	c
+Alfamart	Jl. Terusan Borobudur No. 65A, Malang	-7.93896	112.63393	7	s
+Robucca Coffee Shop	Jl. Borobudur, Kecamatan Lowokwaru, Kota Malang	-7.93869	112.63403	7	c
+Dsyani Premium Kos Borobudur	Jl. Taman Borobudur 5C, Malang	-7.93823	112.63446	7	
+Starbucks Terusan Borobudur	Jalan terusan borobudur, Malang	-7.93914	112.63441	7	c
+Pos Ketan Legenda 1967 Suhat	Jalan Soekarno - Hatta, Malang	-7.93911	112.63123	7	f
+Aksata Premium Kost	Jl. Taman Borobudur 5a, Malang	-7.93826	112.63451	7	
+Letsstory Photo & Video	Jalan Ikan Tombro Tengah Sawah, Kel.Tunjung Sekar, Kec.Lowok, Malang	-7.92496	112.63477	7	
+BPR Tugu Artha	Jalan Candi Borobudur 21, Malang	-7.93899	112.63568	7	a
+Warung Tombro 55	Jalan Ikan Tombro 51, Malang	-7.92455	112.63497	7	f
+Bank Central Asia	Jalan Borobudur 15, Malang	-7.93884	112.63605	7	a
+Rak Besi Kota Malang	Jalan Ikan Kakap 2, Malang	-7.92828	112.63025	7	
+Athena Flame Entertainment Studio	Jl.Ikan Paus VIII, Kecamatan Lowokwaru	-7.93500	112.63666	7	
+Laoban	Jl. Ikan Tombro Tengah Sawah kav. 9B, Kecamatan Lowokwaru	-7.92656	112.63403	7	f
+Kantor Sirkulasi Kompas Gramedia	Jl. Sultan Agung 4, Malang	-7.93964	112.63002	7	
+Mocin Ice Cream & Drink	Grand Masyhur, Jl. Ikan Kakap Residence R2, Tunjungsekar, Ke, Kota Malang	-7.92835	112.62836	7	f
+Rumah Gigi Keluarga (Dokter Gigi & Rumah Sunat Modern)	The City Inside, Jl. KH. Yusuf A-12, Tasikmadu, Lowokwaru, Malang	-7.92344	112.62618	7	h
+RND Pool Billiard N Cafe	Ruko Trowulan Square, Mojolangu, Kec. Lowokwaru, Kota Malang	-7.93939	112.63310	7	
+Bakso Kota Cak Man	Jalan Soekarno Hatta No. 22, Malang	-7.93894	112.63091	7	f
+Semangkok	Simpang Borobudur, Kecamatan Lowokwaru	-7.93845	112.63734	7	f
+KemSpeedshop Malang	Jl. Borobudur Agung Timur V no.6, Malang	-7.93594	112.63288	7	
+Are Cafe & Ricebox	Jl. Borobudur No. 8A, Malang	-7.93996	112.63838	7	c
+SMPN 11 MALANG	JL IKAN PIRANHA ATAS 185, MALANG	-7.93167	112.63399	7	
+Daissy	Jalan KH Yusuf, Malang	-7.92385	112.62592	7	
+House Of Dwijaya Makmur	Simpang Borobudur Utara VII No. 5-6, Malang	-7.93635	112.63984	7	
+SIGMA Rumah Belajar	Jl. Simpang borobudur 41D, Malang	-7.93690	112.63763	7	
+Toko Eva Luvgreen	Jalan Ikan Paus V 18, Malang	-7.93584	112.63699	7	
+Asrama Putra Kosayu	Jl. Simpang borobudur 1, Malang	-7.93834	112.63874	7	
+Electromagnetix Indonesia	The City Inside, Malang	-7.92424	112.62459	7	
+SDK St. Yusup 3	Simpang Borobudur 1, Malang	-7.93941	112.63950	7	
+Bank Muamalat Cab Malang	Jl. Kawi Atas No. 36a, Malang	-7.92324	112.62516	7	a
+KeeWee Shop	Jl. Simpang Borobudur No. 41, Malang	-7.93696	112.63760	7	
+B'corner Mie & Bubble Drink	Jl. Candi Sewu Kav.1, Malang	-7.93944	112.63503	7	c
+Warung Kopi Apache	Jalan Ikan Kakap 19, Malang	-7.92824	112.63053	7	f
+Guri Ramen	Jl. Soekarno Hatta No.28, Kecamatan Lowokwaru	-7.93987	112.62060	7	f
+Soto tangkar	Jl. Simpang Borobudur No.29, Mojolangu, Kec. Lowokwaru, Kota, Kecamatan Lowokwaru	-7.93819	112.63695	7	f
+Pangsit Mie Soeh	D'Wiga Regency, Kota Malang	-7.93116	112.62756	7	f
+Zama Housewear	griya shanta J439, Kecamatan Lowokwaru	-7.93590	112.62025	7	
+Warung Bali Putu Gede	Jl Borobudur 8H, Kecamatan Lowokwaru	-7.93982	112.63847	7	f
+Ayam Geprek The Master	Jalan Borobudur 22, Malang	-7.93941	112.63668	7	f
+Seventree House	Malang	-7.92956	112.62788	7	
+Bakso Gilang	Malang	-7.92105	112.62267	7	f
+Program Studi Teknik Listrik - Polinema	Jalan Soekarno Hatta 9, Malang	-7.93961	112.63176	7	
+Idep Yongdam	Jalan Perumahan Wirasana Indah C/9, Purbalingga	-7.92996	112.63255	7	
+Masjid H. Agus Salim	Terusan piranha atas, Malang	-7.93193	112.63874	7	m
+VW Campervan Malang	Jalan Piranha Atas 220, Malang	-7.93098	112.63760	7	
+Dotstruction Studio	Damai, Perum, Jl. Ikan Arwana blok E10, Malang Kota	-7.92351	112.63336	7	
+Program Studi Teknik Listrik - Polinema	Jalan Soekarno Hatta 9, Malang	-7.93942	112.63103	7	
+Numee Noodles	Ruko Soekarno Hatta Indah C-6, Malang	-7.93978	112.63200	7	f
+Stream Cuci Motor & Mobil	Jalan Raya Paus 22, Malang	-7.93565	112.63654	7	
+Omega Gaming Malang	Jalan Candi Panggung 26A, Malang	-7.93797	112.62109	7	c
+DK TRANS Indonesia	Jalan Ikan Piranha Atas 4, Malang	-7.93073	112.63757	7	
+Kantor Kelurahan Tunjungsekar	Jl. Ikan Piranha Atas No.206, Malang Kota	-7.93178	112.63813	7	
+alexa_cafe_dessert	Jalan Simpang Borobudur 60, Malang	-7.93737	112.63768	7	c
+Foodpedia Malang	Jalan Soekarno Hatta 90, Malang	-7.93832	112.62884	7	f
+Piknik Hub Malang	Jl. Simpang Borobudur No.41a, Malang Kota	-7.93706	112.63771	7	c
+Talenta Kids	Jalan Soekarno Hatta 20, Malang	-7.93860	112.62947	7	
+Angkringan Pendopo	Jalan Borobudur 19, Malang	-7.93986	112.63717	7	c
+88 Miles Cafe Malang	Jalan Ikan Kakap 38, Malang	-7.92829	112.62775	7	c
+dapur boski	Jl. Terusan Sudimoro V No.21, Malang	-7.93425	112.62337	7	
+Assalam Mosque	Jl. Piranha Atas Sel, Malang Kota	-7.93313	112.63908	7	m
+Ikan Bakar Jimbaran	Jl. Soekarno Hatta No.76, Malang	-7.93780	112.62838	7	f
+Ayam Goreng Nelongso - Borobudur Blimbing	Jl. Soekarno Hatta No.23, Malang	-7.93950	112.63166	7	f
+Masjid H. Agus Salim	Terusan piranha atas, Malang	-7.92957	112.63284	7	m
+Rumah Kost Natalia	Jalan Simpang Borobudur 2, Malang	-7.93764	112.63756	7	
+AMAM Islamic Boarding School	Piranha Residence C7, Malang	-7.93022	112.63663	7	
+LP3I Malang	Jalan Soekarno Hatta, Malang	-7.93762	112.62665	7	
+Griya santa blok j masjid al-huda	Malang	-7.93493	112.62091	7	
+Klinik Widya Husada	Jl. Sudimoro No.16, Malang	-7.93822	112.63232	7	h
+Depot Santo Yusup	Jl. Simpang Borobudur No.1A, Malang Kota	-7.93998	112.63853	7	f
+Eat Two Burger Bar	Jalan Soekarno Hatta Indah 2, Malang	-7.93917	112.63013	7	f
+BaksoKepak	Jalan Ikan Nus 10, Malang	-7.93341	112.63708	7	f
+Lathaya Wedding Studio	Jalan Merjosari 8, Malang	-7.93963	112.63210	7	
+Cafe SudiMoro	Malang	-7.93329	112.62918	7	c
+Sablon Kaos Koe	Jl. Simpang Kyai H. Yusuf No.a6, Malang	-7.92198	112.63136	7	
+Designaye2	Jalan Griya Shanta 12, Malang	-7.93877	112.62131	7	f
+Depot Mahkota	Jalan A Yani 140, Malang Kota	-7.92440	112.63739	7	
+Perum Pondok Gurami Indah 2	Jl. Ikan Gurami No.4, Malang Kota	-7.92493	112.62563	7	
+Calories	Jalan Soekarno Hatta 400, Malang	-7.93848	112.62965	7	
+Lupa Lelah Cafe	Jl. Ikan Tombro No.27, Malang Kota	-7.93445	112.62910	7	c
+Mutual Plus	Pelita Trowulan Square, Jl. C.Trowulan No.1 Kav. 2-3, Malang	-7.93950	112.63330	7	
+Borobudur Bengkel	Jalan Terusan Borobudur 65, Malang Kota	-7.93867	112.63655	7	
+Masjid Al-Muflihun	Jl. Terusan Sudimoro V, Malang	-7.93365	112.62350	7	m
+atim music	Jl. Renang No.1, Malang	-7.92014	112.62085	7	
+Kue Lumpur "Muda Mudi Jaya" Cabang Sidoarjo	Jalan Candi Mendut V 7, Malang	-7.93957	112.62521	7	f
+Simpang Borobudur 2	RT 6 / RW 8 Kelurahan Tunjungsekar - Kecamatan lowokwaru, Malang	-7.93697	112.63808	7	
+Chobby Outfit Malang	Jln ikan nus 2 no 6 Blimbing, Malang Kota	-7.93361	112.63681	7	
+Kapel Kolese Santo Yusup Malang	Jl. Simpang Borobudur No.1, Malang Kota	-7.93813	112.63847	7	m
+Kelurahan Mojolangu Kecamatan Lowokwaru Kota Malang	Malang	-7.93970	112.62832	7	
+HUA IND Basketball Academy	Jalan Simpang Borobudur 1, Malang	-7.93792	112.63754	7	
+Kopi Mungil Soehat Samsul Embyenk	Malang	-7.93653	112.62598	7	c
+PKBM Homeschooling Primagama Malang	Jl. Candi Mendut Bar. No.C-17, Malang	-7.93892	112.62682	7	
+Rumah Batu Akik Mbah Kacong	Jalan KH Yusuf 83, Malang	-7.92097	112.62569	7	
+katakita_coffee	Coffee Corner, Jalan Soekarno Hatta 4, Malang	-7.93417	112.62909	7	c
+katakita_coffee	Coffee Corner, Jalan Soekarno Hatta 4, Malang	-7.93749	112.62575	7	c
+Kost Putra Malang	Jalan Candi Panggung 1, Malang	-7.93719	112.62029	7	
+Dapur 93	Boulevard Permata Jingga, Malang	-7.93577	112.62475	7	c
+Niki Mirah	Jalan Soekarno Hatta 1, Malang	-7.93762	112.62434	7	
+Eskopibos	Malang	-7.93293	112.62980	7	f
+RUMAH Malang	Malang Kota	-7.93808	112.62165	7	
+Gunpla Town	Jalan Simpang Borobudur 41E, Malang Kota	-7.93771	112.63737	7	
+Snapshot Photo Studio	Perum Tunjungsekar Damai, Jl. Ikan Arwana Perum No.3 Blok P, Malang Kota	-7.92381	112.63193	7	
+Griya Santa, Soekarno, Malang	Malang	-7.93896	112.62050	7	
+Mesin Pengemasan Air Minum Dalam Gelas	Jalan Soekarno Hatta A/10, Malang	-7.93538	112.63283	7	
+Asia Wisata Malang	Jalan Soekarno Hatta 77, Malang	-7.93760	112.62612	7	
+Setopan Kopi	Ruko centre point A/6, Malang	-7.93698	112.62611	7	c
+Kios Hijau Piranha Atas	jl.Phiranha Atas 69 Blimbing.MALANG	-7.93067	112.63840	7	
+Perum Taman Borobudur Indah in Malang City	Jl. Taman Borobudur, Malang	-7.93833	112.63094	7	
+MTM GROUP	Jalan Ikan Piranha Atas 194, Malang	-7.93182	112.63786	7	
+Travel Malang	Jalan Kepiting 2c, Malang	-7.93086	112.63435	7	
+Raja Ikan Kopi Gaco 2	Malang	-7.93236	112.63044	7	c
+Indirisma regency 2	baran wonokoyo kec kedungkang kota malang, Malang Kota	-7.93582	112.63686	7	
+Apotek Trio Husada	Jl. Ikan Tombro Barat No.47, Malang Kota	-7.92302	112.63392	7	h
+Permisi Paket	Jalan Ikan Mujair I 10, Malang	-7.92940	112.63766	7	
+Klinik Artha Medika	Jl. Ikan Tombro Barat No.50A, Malang Kota	-7.92387	112.63532	7	h
+Prambos Meubel	Jl. Ikan Piranha Atas No.154A, Malang Kota	-7.93267	112.63979	7	
+Klinik Pengobatan Trio Husada	Jalan Ikan Tombro Barat 47, Malang Kota	-7.92289	112.63423	7	
+Ayam Goreng J&J	Malang	-7.93577	112.62495	7	f
+Perumahan Abm Permai	Perumahan ABM PERMAI, Jl. Manunggal KAV A 74, Malang	-7.93157	112.62669	7	
+Cosmo Park Malang	Jalan Tombro, Malang	-7.93393	112.62911	7	
+KSR-PMI Unit Universitas Widyagama Malang	Malang	-7.93978	112.63577	7	
+Warung Berkuah Kita Bersinar (Sayap & Ceker Pedas Malang)	Jl. Ikan Gurami No.1, Malang	-7.92704	112.62694	7	f
+Bata Kopi	Jalan Condet Raya 2c, Jakarta Timur	-7.93182	112.62621	7	c
+Mas Yon	Jalan Ikan Mas I 11, Malang Kota	-7.92397	112.63403	7	
+Atim Music Store	Malang	-7.92019	112.62077	7	
+CV. Jaya Yudha Nusantara	Piranha Residence 6, Malang	-7.93024	112.63667	7	
+Museum Musik Dunia Jatim Park 3	Malang	-7.93829	112.63461	7	
+Oxygen Cctv	Jalan Sukarno Hatta 82B, Malang	-7.93800	112.62769	7	
+Bank Mandiri	Jalan Soekarno Hatta 5A, Malang	-7.93921	112.63456	6	a
+Barakesna Coffee	Jalan Sudimoro 4, Malang	-7.93549	112.62775	6	c
+Pascal Theory Photography	Jalan Soekarno Hatta 15, Malang	-7.93971	112.63232	6	
+Olivia Baby Shop	Jl. Griyashanta No.D300, Malang	-7.93968	112.62428	6	
+Le Goub Beauty	Jalan Soekarno Hatta 52, Malang	-7.93827	112.62917	6	
+Sudimoro Club	Jalan Sudimoro 14, Malang	-7.93563	112.62717	6	
+Chips Computer & IT Mart	Ruko Soekarno Hatta Indah, Blok A 15, Jl. Soekarno Hatta, Malang	-7.93988	112.63184	6	
+Sepinggan International Airport Balikpapan	Sepinggan Balikpapan, Malang	-7.92524	112.62696	6	
+PMB Fakultas Teknik Univ. Widyagama	Jalan Taman Borobudur 3, Malang	-7.93958	112.63580	6	
+Gereja Pantekosta Kemirahan	Jalan Candi Penggo 8, Malang Kota	-7.93992	112.63358	6	m
+PT Anbira Permata Teknologi	Jl. Borobudur Agung Barat IX, Royal Borobudur Residence Blok, Malang Kota	-7.93250	112.63228	6	
+KPPM GKJW Tunjungsekar	Jalan Ikan Piranha 99, Malang	-7.93205	112.63744	6	m
+Mas Yon	Jalan Ikan Mas I 11, Malang Kota	-7.93486	112.63789	6	
+Alissa Property Miliki Hunian Dengan Mudah	Jl. Puncak Borobudur No.B7, Malang	-7.93654	112.62543	6	
+borobudur utara 9a	Jl. Simpang Borobudur Utara No.9a, Malang	-7.93703	112.63866	6	
+Borobudur Agung Barat 2A/3	Jl. Borobudur Agung Bar. IIA, Malang	-7.93515	112.63116	6	
+Ikan Bakar Ceria 76	Jalan Soekarno Hatta 76, Malang	-7.93793	112.62849	6	f
+Madu Asli Murni Sanad Alam ArrojaaBee	Perum Griya Shanta Blk. J No.248, RT.01/RW.19, Malang	-7.93578	112.62121	6	
+KONG_Bread_n_Beverages	Jalan Borobudur 71, Malang	-7.93678	112.63796	6	c
+Soekarno Hatta Indah	Jalan Soekarno Hatta Indah, Malang Kota	-7.93927	112.63353	6	
+Monique's Pizza Malang	Jalan Raya Paus 25, Malang	-7.93553	112.63628	6	f
+Techno Computer Malang	Sukarno Hatta Indah II/33 Malang	-7.93931	112.62949	6	
+Villa Samawa	Perumahan permata jingga East Area No. 42, Malang	-7.93106	112.62255	6	
+Dr Kim Clinic	Jalan Ikan Paus II 18, Malang	-7.93579	112.63849	6	h
+Graha Mulia Residence	Perumahan Graha Mulia, Jl. Kiyai Yusuf, Jl. Kiyai Yusuf, Malang Kota	-7.92284	112.62509	6	
+Ikan & Ayam Bakar NIA	Jalan Borobudur, Malang	-7.93885	112.63045	6	f
+Toko Beras 8 Jaya	Ruko Soekarno Hatta Indah, Jl. Soekarno Hatta Blk A No.8, Malang	-7.93953	112.63177	6	s
+IPAL Puskesmas WA +62899-717-3518 Jual Ipal Rumah Sakit,Ipal Klinik,Ip	Malang	-7.93860	112.62947	6	h
+Universitas Widya Gama	Universitas Widya Gama, Kampus II Jl. Borobudur No.35, Malang	-7.93953	112.63609	6	
+Amorty Billiards Indonesia	Jalan Taman Borobudur Barat 2, Malang Kota	-7.93729	112.63540	6	
+Excellent Service Agency (Esa) Hospitality Training Center & Developme	Malang	-7.92557	112.62673	6	
+Warung Acil Galuh	Jl. Manunggal Perumahan ABM Permai Kav A-14, Malang	-7.93164	112.62701	6	f
+STIE Asia Malang	Jalan Borobudur 16, Malang Kota	-7.93979	112.63699	6	
+Cleaners VIP Laundry	Jl. Sudimoro Kecamatan No.17-18, RT.3/RW.5, Malang	-7.93644	112.62596	6	
+Techie Corner	Bor.Agung Tim. VIII No.9, Malang Kota	-7.93499	112.63348	6	
+Warung Bahagia	Jl. Ikan Kakap No.34, Malang Kota	-7.92876	112.62926	6	f
+Mandiri Islamic Village, Malang	Malang	-7.93024	112.63660	6	
+Saputra Auto Car	Han Paint, Jl. Simp.Borobudur II No.18, Malang Kota	-7.93565	112.63609	6	
+Vesscoot Malang	Jl. Ikan Tombro No.6, Malang Kota	-7.93441	112.62893	6	
+Feeqee Advertising	Jalan Ikan Kakap 32, Malang	-7.92866	112.62781	6	
+Smart Apartment Malang	Jalan Soekarno Hatta 2, Malang	-7.93932	112.62521	6	
+Productive Housing	Jl. Ikan Piranha Atas, Kel. Tunjungsekar, Kec. Lowokwaru, Ko	-7.92850	112.62772	6	
+Sobo cafe	Malang	-7.92963	112.62773	6	f
+Satlantas Polres Malang Kota	Jalan Dr Wahidin 55, Malang Kota	-7.93338	112.63524	6	
+HargaGudang_OTOMOTIF	Jalan Ikan Tombro Barat 51, Malang	-7.92296	112.63370	6	
+blueskygarden.id	Jl. Ikan Gurami, Tunjungsekar, Kec. Lowokwaru, Kota Malang, 	-7.92893	112.63280	6	
+Produsen Benih Jagung Hibrida	Jalan Blok Anggrek 1 8, Malang	-7.92843	112.62029	6	
+Toyota Malang	Jl. Puncak Borobudur No.1, Malang Kota	-7.93663	112.62639	6	
+Electromagnetix DJ Studio	Jalan KH Yusuf 46, Malang	-7.92429	112.62456	6	
+Perti Asia	Jl. Rembuksari No.1A, Malang Kota	-7.93761	112.62685	6	
+Lokgempol	Jl. Ikan Tombro, Malang Kota	-7.92343	112.63510	6	
+Masjid Al Hidayah	Jl. Ikan Belida No.Blok I, Malang Kota	-7.93063	112.63885	6	m
+Apartemen Nayumi Sam Tower	Jl. Soekarno - Hatta, Mojolangu, Malang	-7.93860	112.62947	6	
+TK Aisyiyah 33 Cita Insani	Perum Griyashanta, Jl. Candi Panggung No.23, Malang	-7.93802	112.62148	6	
+Perumahan	Perum Griya Shanta, G No.318, Malang	-7.93654	112.62383	6	
+kaptennaratel.com	Jl. Puncak Borobudur, Malang	-7.93640	112.62593	6	
+Livero Design Studio	Jl. Taman Borobudur Indah No.B3, Malang	-7.93763	112.63159	6	
+Perum Griya Tasikmadu	Jl. Simpang Kyai H. Yusuf, Malang	-7.92130	112.62976	6	
+Sablon kaos, bordir dan Souvenir	Jl. Loncat Indah, Perumahan Permata Tasikmadu D-01 Kel. Tasi, Malang	-7.93997	112.63723	6	
+Soendari Batik and Art Gallery	Jalan PTP II PERMATA Jl. Soekarno Hatta No.A2, Malang	-7.93676	112.62401	6	
+My Trip Bromo	Jalan Borobudur 75, Malang	-7.93808	112.63606	6	
+Handlebar coffee and beverage	Jalan Rembuksari 50, Malang	-7.93848	112.62724	6	c
+Sego malangan	Jl. Rembuksari No.50, Malang	-7.93881	112.62794	6	f
+Laukpaukkita	Jalan Manunggal 4, Malang	-7.92996	112.62766	6	
+Mhfasttravel	Dwiga Regency A7/7, Malang	-7.93055	112.62868	6	
+Linn's House	Jl. Taman Borobudur Agung No.126, Malang Kota	-7.93517	112.63526	6	
+ABC Calistung	Jl. Candi Kalasan III, Blimbing, Malang, Jawa Timur	-7.92529	112.63731	6	
+Yumindo Gorden Jawa Timur	Jalan Soekarno Hatta 1A, Malang Kota	-7.93815	112.62576	6	
+Biro Psikologi dan Pusat Terapi - Andalusia Psychological Service & Th	Jl. Candi Mendut Bar. No.C-12, Malang	-7.93908	112.62675	6	h
+Orange Kitchen	Jalan Simpang Borobudur 27, Malang	-7.93831	112.63725	6	f
+V3 Salon	Jl. Simp.Piranha Atas No.9, RT.02/RW.02, Malang Kota	-7.93164	112.63648	6	
+Laguna Beach Segara Anakan Sempu Island	Malang Kota	-7.92509	112.63899	6	
+TPQ El Salim	Jalan Piranha Atas 39, Malang	-7.92979	112.63702	6	
+Cleaners Laundry	Jalan Puncak Borobudur 7, Malang	-7.93428	112.62086	6	
+Fitur Kopi	Jalan Ikan Tombro 1, Malang	-7.93692	112.62905	6	c
+UD. Sekar Mulya	Jl. Simp.Piranha Atas No.5, RT.05/RW.02, Malang Kota	-7.93276	112.63529	6	
+Rest area tol surabaya	Tol surabaya, Malang	-7.93982	112.62300	6	f
+Kopi Bajank	Jalan Soekarno Hatta 09, Malang	-7.93950	112.63095	6	f
+Toko Jaket Polos Malang - 085161940885	Little Kyoto D/9, Malang	-7.92563	112.62656	6	
+CK Bandana	Z@FA ACC, Jl Soekarno Hatta Mojolangu Lowokwaru (Samping Tim, Malang	-7.93757	112.62723	6	
+Baruna Frozen Food	65142, Malang, Indonesia	-7.93319	112.63313	6	f
+Sumber Makmur	Jalan Terusan Piranha Atas 30, Malang	-7.92923	112.63351	6	
+Bank Jatim Syariah	Grand Ruko, Jl. Soekarno Hatta No.14 Kav. 13, Malang	-7.93887	112.63054	6	a
+GKJW Jemaat Tunjungsekar	Jalan Piranha Atas 137, Malang	-7.92970	112.63670	6	
+Pinky Pet Care and Grooming	Taman Indah Soekarno Hatta 2, Malang Kota	-7.93911	112.63125	6	
+Pecel Bu Siti	Permata Jingga, Malang	-7.92170	112.62130	6	f
+Stmj Pesawat Soehat	Jl. Soekarno Hatta, Malang	-7.93697	112.62615	6	c
+Graha Swarna Residence Blok B-3	Jln.Ikan Kakap, Malang	-7.92746	112.63003	6	
+Garloc Motoparts	Perumahan Taman Anggrek D/2, Malang Kabupaten	-7.93336	112.63921	6	
+Universitas	Jl. Taman Borobudur Indah No.3, Malang	-7.93690	112.63153	6	
+Perumahan Pesona Ikan Nila	Perum Pesona Jl. Ikan Nila No.31, Malang Kota	-7.92941	112.63894	6	
+perumahan griya sejahtera	Malang Kota	-7.92624	112.62049	6	
+Junior High School 11 Malang	Jl. Ikan Piranha Atas No.185, Malang Kota	-7.93273	112.63773	6	
+Warung Lalapan Sudimoro	Jl. Sudimoro No.12, Malang	-7.93894	112.63249	6	f
+Playwood Galeri	Jalan Simpang KH Yusuf A/17, Malang	-7.92188	112.63158	6	
+Toyota-jatim.com	Jalan Puncak Borobudur, Malang Kota	-7.93662	112.62629	6	
+OPPO Megastore Malang	Jalan Soekarno Hatta 2, Malang Kota	-7.93932	112.62521	6	
+CyberMall Malang	Jl Raya Langsep No 2 Dieng Plaza, Malang	-7.93628	112.63786	6	
+Cakalang Permai	Cakacang Permai, Malang	-7.92507	112.63979	6	
+Malang Transporter	Jalan Sukarno Hatta 45A, Malang	-7.93730	112.62775	6	
+PT. Najah Islamic Tour	Jl. Griyashanta Eksekutif No.424, Malang	-7.93634	112.62006	6	
+smakkosayu.id	Jl. Simpang Borobudur No. 1 Malang	-7.93993	112.63853	6	
+Pusat Jajan Malang	Jl. Ikan Nus No.12, Malang Kota	-7.93412	112.63718	6	f
+Kolam Pancing Ulam Jaya	Jl. Ikan Tombro Gg. Kali Jl. Ikan Tombro, Malang Kota	-7.92553	112.63291	6	
+Nagoya Barbershop	Jl. Candi Panggung No.73, Malang	-7.93769	112.62106	6	
+Assalam Fried Chicken Malang	Jl. Soekarno Hatta No.76b, Malang Kota	-7.93919	112.62482	6	f
+Jago Foto Studios	Malang	-7.93913	112.62064	6	
+Jali Merah Coffee	Sentra kopi Jalan Ikan Tombro, Malang Kota	-7.93387	112.62934	6	c
+Pecel Pincuk SMA 9 Malang	Jalan Puncak Borobudur, Malang	-7.93588	112.62430	6	f
+Muraco	SM Guest House Lt.5, Malang	-7.93250	112.63031	6	c
+Royal Piranha	Malang Kota	-7.93319	112.63487	6	
+Perumahan Royal Kesuma Piranha	Malang Kota	-7.93319	112.63487	6	
+Sinergi Business Solution	Jalan Soekarno Hatta 116A, Malang Kota	-7.93938	112.63210	6	
+Cv. Malang Genset	TECTONA, BLOK A10 PERUM TAMAN, Jl. Ikan Gurami, Malang	-7.92468	112.62251	6	
+arif81prasetyo	Jalan Puncak Borobudur 1, Malang	-7.93595	112.62492	6	
+Dwijaya Makmur Malang	Jalan Simpang Borobudur Utara VII 5, Malang Kota	-7.93643	112.63934	6	
+ille Steak	Jl. Simpang Borobudur Utara No.66, Malang	-7.93704	112.63822	6	f
+Khalda Group Syariah	Jalan Soekarno Hatta 83a, Malang Kota	-7.93775	112.62764	6	
+Apit SnowWash	Jalan Ikan Gurame 2, Malang	-7.92621	112.62524	6	
+Sewa Avanza elf hiace innova di Malang	Jalan Ikan Tombro 031, Malang	-7.93090	112.63113	6	
+Varash Agen Resmi Malang	https://minyakvarashmalang.blogspot.com/	-7.93902	112.62182	6	
+Depot Kurnia	Jalan Candi Sewu 4, Malang Kota	-7.93894	112.63395	6	f
+Doremi Family Karaoke	Jalan Candi Trowulan 9, Malang Kota	-7.93935	112.63342	6	
+Froya Indonesia	Jl. Terusan Soekarno Hatta Barat, Mojolangu, Kec. Lowokwaru,	-7.93173	112.62868	6	f
+Piranha Mas GROUP	Jalan Piranha Atas V/1, Malang	-7.92979	112.63702	6	
+Western Union	PT. Pos Indonesia, JL. Terusan Borobudur, Malang	-7.93919	112.63633	6	
+Taraphone	Jl. Soekarno Hatta No.82a, Malang	-7.93768	112.62809	6	
+Sinar Utama Aquarium	Jl. Borobudur No.22B, Malang	-7.93929	112.63648	5	
+Sm store Malang	Jalan Ikan Mas III 18, Malang	-7.92744	112.63857	5	
+Bengkel Mobil Panggilan 24 Jam Malang Raya	Jl. Simp.Piranha Atas No.1, Malang Kota	-7.93197	112.63623	5	
+Perdana Equipment - Wedding/Event Organizer	Jl. Danau Sentani Raya 102 Sawojajar, Malang	-7.92127	112.62038	5	
+Aditrans	Jalan Piranha Atas 172, Malang	-7.92979	112.63702	5	
+Balai Pengobatan Tradisional Refleksi	Jl. Sudimoro No.36, RT.7/RW.7, Malang	-7.93451	112.62540	5	
+Bjo Sneakersmind	Jl. Puncak Borobudur No.403 Blk H, Malang Kota	-7.93545	112.62357	5	
+Toko Kosmetik Cantik	Jalan Borobudur, Malang	-7.93914	112.63573	5	
+Riens Colour	Jl. Ikan Nus II No.24B, Malang Kota	-7.93323	112.63612	5	
+Komol Kopi Reborn	Jalan Ikan Piranha 111B, Malang	-7.93219	112.63881	5	c
+arif81prasetyo	Jalan Puncak Borobudur 1, Malang	-7.93716	112.62647	5	
+Bank Mega	Jalan Borobudur 11, Malang	-7.93875	112.63323	5	a
+Burger hitam street burgos	Jalan Garaha Shanta Blok. J 320, Malang	-7.93906	112.62379	5	f
+BNI Matos	Malang	-7.93922	112.63631	5	a
+Sego Besek Babi	Jalan Ikan Nila 30, Malang	-7.93443	112.63704	5	f
+Andika Computer	Jalan Kyai Yusuf 3, Malang	-7.92121	112.62470	5	
+Mie Genzo Malang	jl.ikan tombro , tunjungsekar kec Lowokwaru, Malang	-7.92762	112.63252	5	f
+Attara Residence	Merjosari, Lowokwaru, Malang City, East Java 65144, Indonesi	-7.93918	112.63103	5	
+Lidya Softlens	Jalan KH Yusuf 7, Malang	-7.92101	112.62440	5	
+Statistical Training Centre Malang	Jalan Soekarno Hatta 1f, Malang	-7.93815	112.62576	5	
+Emy's Guesthouse	Jl. Simpang Borobudur No.29 A, Malang	-7.93785	112.63707	5	
+Super Glow	Jalan Soekarno Hatta A/5, Malang	-7.93951	112.63171	5	
+Bengkel Las Malang	Jalan Sudimoro 13, Malang	-7.93630	112.62687	5	
+J&T Express	Jalan Soekarno Hatta, Malang	-7.93713	112.62675	5	
+Optik Internasional	Jalan Borobudur Agung 1, Malang	-7.93530	112.63885	5	h
+"Pempek asli Palembang "JaSuMa""	Ruko soekarno hatta indah, Malang Kota	-7.93989	112.63196	5	f
+Panties Pizza	Jalan Soekarno Hatta Kav.A5, Malang Kota	-7.93963	112.63184	5	f
+Kampung Qur'an Indonesia	Jalan Sudimoro 3, Malang	-7.93570	112.62759	5	
+Radio Kencana FM	Jl. Candi Panggung No.2, Malang	-7.93864	112.62366	5	
+Sewa Mobil - Hiace - Elf Long	Jalan Ikan Piranha Atas 192, Malang	-7.93189	112.63799	5	
+vsbarbershop.mlg_	Dwiga Regency 24, Malang	-7.93090	112.62701	5	
+Pasar Atom Mall	Malang	-7.93872	112.63847	5	s
+Pecel Blitar Simpang Borobudur	Jalan Simpang Borobudur, Malang Kota	-7.93867	112.63720	5	f
+Peluang Usaha Rumah Makan Yang Ciamik	Jalan Soekarno Hatta 76, Malang	-7.93818	112.62907	5	f
+warung padang	Jalan Terusan Piranha Atas 118, Malang	-7.92904	112.63374	5	
+Taxi Laundry	Jalan Puncak Borobudur 7, Malang	-7.93428	112.62086	5	
+Markaslaptop	Jl. Candi Panggung Barat 1, Malang	-7.93895	112.62426	5	
+Arna Tour Malang	Jalan Soekarno Hatta 2, Malang	-7.93932	112.62521	5	
+AksaraJiwa.Coffee	Jalan Simpang Borobudur 14, Malang	-7.93764	112.63756	5	c
+Bakso Horeg	Jalan Soekarno Hatta 400, Malang	-7.93987	112.62476	5	f
+Warung Kopi Hwa Ind	Jl. Borobudur No.1b, Malang	-7.93952	112.63881	5	c
+Kogu Coffee x Cornet Gaming	Jalan Candi Sewu 3, Malang Kota	-7.93977	112.63511	5	c
+hidden garage	jl. ikan tombro, Malang	-7.93536	112.62856	5	f
+PT. Kahiyang Nusa Global	Malang	-7.93775	112.63309	5	
+Mozard Cellular	Jalan Simpang Borobudur 29, Malang Kota	-7.93735	112.63445	5	
+Chandra Cake & Bakery	Jalan Ruko Soekarno Hatta Indah, Malang	-7.93951	112.63062	5	f
+Dekor Balon Toko Eva Luvgreen Malang	RUKO TENGAH, Jl. Ikan Paus No.18 B, Malang Kota	-7.93584	112.63699	5	
+Rimbun Toys Rent	jalan tombro barat, Malang	-7.92098	112.63196	5	
+Monopoli Soehat	Jalan Soekarno-Hatta 28, Malang	-7.93753	112.62681	5	c
+Kuteguk	Jalan Soekarno Hatta 34a, Malang	-7.93881	112.62978	5	c
+Mauwisata Tour N Travel	Jalan Ikan Gurame 2, Malang Kota	-7.92471	112.62521	5	
+Indeks Kepuasan Masyarakat	Jalan Soekarno Hatta 25, Malang	-7.93319	112.63313	5	
+Rental Mobil Malangan	Jl. Ikan Tombro No.34, Malang Kota	-7.92600	112.63367	5	
+Taman Kebun Bibit Mojolangu	Malang	-7.93217	112.62897	5	
+Orsee.id	Jalan Blok G 4, Malang	-7.92168	112.63065	5	
+Pusat Produk Chemical Perawatan Kendaraan RC100	Jalan Ikan Arwana 6, Malang	-7.92397	112.63403	5	
+Muara Intan Jaya. PT	Malang	-7.93986	112.63184	5	
+SPO 1833 Liliana Malang	Jalan Soekarno Hatta Indah III 4, Malang	-7.93954	112.62927	5	
+Laundry Baju Malang	Jalan Ikan Kakap Gang I 14, Malang Kota	-7.92829	112.62775	5	
+Borobudur Cathering	Jl. Borobudur Agung Tim. I Gg. IX No.4, Malang Kota	-7.93433	112.63314	5	f
+Surya Abadi Group Tour & Travel	Malang	-7.93815	112.62576	5	
+Lintang Jingga Photography	Jalan Soekarno Hatta 17, Malang Kota	-7.93971	112.63232	5	
+Grosir Kaos Kaki	Jalan Kepiting 6, Malang	-7.93916	112.63472	5	
+TSD Orchid	Perumahan Tunjung Sekar Damai, Blok O, Nomor 5, RT. 010, RW., Malang	-7.92452	112.63461	5	
+Gashanta Music Studio	griyashanta blok H, Malang	-7.93501	112.62430	5	
+Citra Ikan Nila Residen	Jalan Ikan Belida, Malang Kota	-7.93027	112.63922	5	
+Pangsit Mie 77	Jl. Soekarno Hatta gang Mojo No.77, Malang	-7.93846	112.63017	5	f
+JoPas The Rombengs	Indonesia, Jawa Timur, Malang	-7.93095	112.63370	5	f
+Liem Toyota Jawa Timur	Malang	-7.93720	112.62639	5	
+Kelompok Bermain Borobudur Indah	Jalan Borobudur 47, Malang Kota	-7.93993	112.63718	5	
+Pop Up Malang	Jalan Riam 11, Malang	-7.93159	112.62700	5	
+Malang Adventure	Jalan Candi Panggung 65, Malang	-7.93797	112.62109	5	
+Jaket Jumbo, Big Size	Jalan Ikan Tombro 48, Malang Kota	-7.92506	112.63428	5	
+Warung Kini	Jalan Soekarno Hatta 34, Malang	-7.93881	112.62978	5	f
+HOUDVAN Coffee Co	Jl. Ikan Arwana No.J 14, Malang Kota	-7.92476	112.63293	5	c
+Red Lava Coffee Roastery	Griya Shanta Blk. J No.265, Malang	-7.93629	112.62009	5	c
+Dniskincentremalang	Malang	-7.93318	112.63313	5	
+Waroeng.IT	Jl. Candi Panggung Barat no 1, Lowokwaru, Malang	-7.93891	112.62410	5	c
+Mebel Tombro	Jalan Ikan Tombro 7c, Malang	-7.92608	112.63396	5	
+Kerodong Malang	Patra Land Place 6, Malang	-7.92127	112.62038	5	
+Yayasan Sunan Kalijogo	Jalan KH Yusuf 57, Malang	-7.92381	112.62558	5	
+Grosir Sandal Hotel	Graha Shanta 125, Malang Kota	-7.93917	112.62241	5	
+Permen Lolipop LollyGood	Jl. Sudimoro No.14, RT.07/RW.05, Malang	-7.93719	112.62949	5	
+Rumah Sakit Pertamina	Jalan Jenderal Sudirman, Malang	-7.93460	112.62540	5	h
+batuadventureofficial	Jalan Ikan Piranha Atas 148, Malang	-7.93274	112.63963	5	
+Kursus Bahasa Inggris Kota Malang	Jalan Ikan Nus II 29, Malang	-7.93312	112.63557	5	
+Dokter Susanto Nugroho	Jl. Borobudur No.47g, Malang Kota	-7.93873	112.63405	5	h
+pusat_karir_widyagama	Jalan Borobudur 35, Malang	-7.93770	112.63734	5	
+Harmony Springbed	Jalan Terusan Borobudur No.88 Blok GH, Lowokwaru, Malang	-7.93873	112.63338	5	
+Kopi Asri	Jl. Ikan Tombro, Malang	-7.93414	112.62926	5	c
+TK Sekar Indah	Jalan Ikan Piranha, Malang Kota	-7.93176	112.63795	5	
+Segokulitsadok	Malang	-7.93980	112.63461	5	f
+smk_widyagamahebat	Jalan Borobudur 12, Malang	-7.93932	112.63560	5	
+Masakan Padang	Jalan raya sengkaling 239, Malang	-7.93879	112.63328	5	f
+Dwiga Regency	Perumahan Dwiga, Jl. Terusan Sudimoro No.26 A6, Malang	-7.93055	112.62873	5	
+Trip Bromo Semeru Malang Jawa Timur	Jalan Anggrek 4, Malang Kabupaten	-7.92884	112.62112	5	
+Usaha Jati Interior	Jalan Piranha Atas 160B, Malang	-7.93206	112.63988	5	
+Bina Bangsa Christian School	Jalan Borobudur 26, Malang Kota	-7.93946	112.63734	5	
+Coffee King	Jalan Soekarno Hatta 16, Malang	-7.93886	112.63065	5	c
+Lapangan Belakang SMAK Kosayu	Jalan Simpang Borobudur 1, Malang Kota	-7.93800	112.63945	5	
+Magister Widyagama	Universitas Widyagama, Jalan Borobudur 35, Malang Kota	-7.93951	112.63622	5	
+idevice_malang	Jalan Candi Panggung 2, Malang	-7.93814	112.62379	5	
+Alat Thermal	Jalan Soekarno Hatta 25, Malang	-7.93914	112.63068	5	
+Balai Desa Bedali Lawang	Balai Desa Bedali, Jalan Dr Cipto 65, Malang	-7.93647	112.63477	5	
+Dealer honda sukun	Malang	-7.93523	112.62287	5	
+Esalvatoregroup	Jalan Soekarno Hatta 29c, Malang	-7.93895	112.63017	5	
+Sepatu_adhus	Jalan Candi Panggung 3, Malang Kota	-7.93919	112.62418	5	
+Kopi Bubuk Dewandaru	Jalan Ikan Kakap 10, Malang Kota	-7.92829	112.62775	5	c
+Sobo Cafe	Jl. Ikan Tombro No.25, Malang	-7.93273	112.63012	5	c
+Polinema	Jalan Soekarno Hatta 9, Malang	-7.93896	112.63023	5	
+Kopi Lokal	Malang	-7.93383	112.62949	5	c
+Superstar Tristar	Jalan Soekarno Hatta 27, Malang	-7.93948	112.63126	5	
+Domus Costantini	Jl. Simpang Borobudur No.1, Malang Kota	-7.93740	112.63872	5	
+perpustakaan STIKES Widyagama Husada	Jalan Taman Borobudur, Malang Kota	-7.93659	112.63360	5	
+Toko OS	Jalan Ikan Gurame 23, Malang	-7.92711	112.62679	5	
+Bintang jaya abadi	Jalan Blok Anggrek 1, Malang	-7.92860	112.62029	5	
+STIKES Widyagama Husada	Jalan Sudimoro 16, Malang	-7.93558	112.62711	5	
+Jayapro Workshop	Jalan Piranha Atas 5, Malang	-7.93067	112.63840	5	
+SDN Mojolangu 5	Jl. Terusan Sudimoro No.11, Malang	-7.93376	112.62421	5	
+Sekolah Kepribadian Tata Krama	Jalan Polowijen 2 Gang Arsumi No 410 C Blimbing Kota Malang	-7.93014	112.63918	5	h
+Pmii_uwg	jl candi badut.50 blimbing, Malang	-7.93956	112.63560	5	
+Expansion Joint	Jl. Candi Panggung, Malang	-7.93814	112.62167	5	
+Piranha Residence B8	Jl. Piranha Residence No.B8, Malang Kota	-7.93026	112.63651	5	
+motor antik and mobil antik	jl.sudimoro, Malang	-7.93683	112.62894	5	
+Perumahan De Prima Malang	Jl. Candi Panggung, Malang	-7.93701	112.62067	5	
+Jual IPAL Bioprima Sudah ISO, Langsung WA/Call 0899 717 3518	Malang	-7.92197	112.63345	5	
+Perpustakaan	Malang	-7.93964	112.63641	5	
+sewa mobil malang batu bromo	kalila residen d25, Jl. Ikan Tombro, Malang	-7.92972	112.63155	5	
+Sahabat Kelapa	Jalan Manunggal 18, Malang	-7.93683	112.62894	5	
+Smart Plus	Jalan Puncak Borobudur 21, Malang	-7.93426	112.62080	5	
+Kantor IKAWIGA (Ikatan Alumni Widyagama)	Universitas Widyagama, Malang	-7.93961	112.63611	5	
+House of AKARA	Jalan Ikan Tombro 115, Malang	-7.92790	112.63235	5	c
+Juarez Ice Cream Company	Jalan Sudimoro 10, Malang	-7.93928	112.63530	5	f
+BumBoni Ricebowl, Taichan, Homemade Frozen Food & Kremesan Ayam	Griya Shanta H No.234, Malang	-7.93688	112.62252	5	f
+Cleaning Service OCM Malang	D'wiga Regency Blok A6 No 12, Malang	-7.93086	112.62878	5	
+Masjid al Mustaqim	Malang	-7.92104	112.63114	5	m
+Mulya Jaya Mandiri	Grosir Kasur Busa Royal Foam Lowokwaru Malang	-7.93913	112.63106	5	
+Thana Beauty	Jalan Soekarno Hatta Indah II 24, Malang Kota	-7.93911	112.62875	5	
+Studio Musik MD	Jalan Soekarno Hatta, Malang Kota	-7.93478	112.62424	5	
+Waroeng MieSoeH (Mie Soekarno Hatta)	D'WIGA REGENCY, Malang	-7.93112	112.62751	5	c
+Perum Vila Ikan Paus	Jl. Vila Ikan Paus No.16, Malang Kota	-7.93610	112.63972	5	
+Pangsit Mie Soeh	D'Wiga Regency, Malang	-7.93331	112.62964	5	f
+Bidan Siti Zuliati	Jalan Taman Borobudur Utara 1, Malang Kota	-7.93748	112.63731	5	h
+Taman baca anak	Jalan Sudimoro 7, Malang	-7.93560	112.62749	5	
+Radiator Suhat	sukarno hatta sebelah utara pesawat, Malang	-7.93426	112.62721	5	
+sushiboksmlg	perum, Jl. Gurami Indah II Jl. Ikan Gurami No.1 no 5d, Malang	-7.92595	112.62486	5	f
+Simpul Misteri	Jalan Simpang Borobudur, Malang	-7.93878	112.63708	5	f
+Balai Pengobatan Tradisional Refleksi	Jalan Sudimoro 36, Malang Kota	-7.93632	112.62685	5	h
+TB MoroJoyo	pisang kipas, Malang	-7.93121	112.63709	5	
+ACT Digital Agency Malang	Graha Shanta 253, Malang	-7.93783	112.62807	5	
+Sewa Kostum Malang	Jalan Soekarno Hatta Indah V 1, Malang Kota	-7.93994	112.63055	5	
+Ipok Ayas	Jalan Anggrek VIII 34, Malang	-7.93808	112.62165	5	c
+The 8 Residence Malang	Suhat-Tasikmadu, Malang	-7.92168	112.63065	5	
+Kopi Kajoe Cafe	Jl. Ikan Piranha Atas No.195, Malang Kota	-7.93150	112.63725	5	c
+Promo Toyota Malang	Jalan Letjend Sutoyo, Malang	-7.93921	112.63507	5	
+dr. Merry Christiani	Klinik Panti Rahayu, Jl. Simpang Borobudur, Malang Kota	-7.93990	112.63857	5	h
+STMJ 999	Jl. Ikan Tombro, Malang	-7.93364	112.62969	5	c
+RIOTI BAKAR. Baraka	jl Merjosari depan toko basmalah, Malang	-7.93250	112.63031	5	
+Calivo Studio Konstruksi	Jalan Akordion Timur 1, Malang	-7.93918	112.62170	5	
+snow_laundry	Jalan Taman Borobudur Utara 7, Malang	-7.93714	112.63689	5	
+Archapadha Residence	Jl. Cakalang, Malang Kota	-7.92555	112.63827	5	
+Marvell Securindo Technology	Jalan Candi Panggung 43, Malang	-7.93758	112.62067	5	
+Kedai Kichi	Jl. Borobudur No.59, Malang	-7.93914	112.63455	5	c
+singkongkeju.sultan	3J79+G8 Mojolangu, Kota Malang, Jawa Timur	-7.93638	112.63200	5	f
+Sewa Mobil Malang dan Wisata bromo: Citycar/Elf/Hiace/Bus Dll	Jl. Lembang, Malang kota	-7.93815	112.62576	5	
+For Rent Apartemen, Villa di Malang - Surabaya by Resya/ Scoci 151	Jalan Sukarno Hatta 1A/28, Malang	-7.93922	112.63255	5	
+Rachma naya salon	Jalan Candi Sewu 4, Malang	-7.93939	112.63522	5	
+Kontraktor Pameran, Partisi r8, booth r8-PM Exhibition	Puri Kartika Asri 32, Malang	-7.92114	112.63206	5	
+The Plane.cafe	Jalan Soekarno Hatta A/5, Malang Kota	-7.93951	112.63171	5	c
+Info Grosir	Jalan Kepiting 2c, Malang	-7.93086	112.63435	5	
+Gedung F5A Universitas Widyagama Malang	Jl. Borobudur, Malang	-7.93603	112.63396	5	
+ArchiPro	Jalan Candi Panggung 3, Malang Kota	-7.93919	112.62418	5	
+Kedai Nona	Jl. Sudimoro No.3, Malang	-7.93767	112.63031	5	f
+Kopiekopie	Jl. C.Trowulan barat No.1, Malang	-7.93931	112.63316	5	c
+ADA rent Car Matic	Lumba-Lumba Residence No.Kav.10, Malang Kota	-7.93107	112.63211	5	
+OYO 1562 Green House	Jl. Simpang Borobudur Utara 4 No.12, Malang Kota	-7.93682	112.63922	5	
+Bridgestone Purnama Ban	Jl. Soekarno Hatta No.96, Malang	-7.93827	112.62934	5	
+Pondok Pesantren Al-Munawwariyyah	Jalan Sudimoro 9, Malang Kota	-7.93512	112.62710	5	
+Box Givi Malang	Perumahan Jl. d Wiga Regency No.A2/03, Malang	-7.93113	112.62762	5	
+Warung Mbak Elis	Malang	-7.93925	112.63195	5	f
+Pujasera Kuliner	Jl. Ikan Kakap No.2A, Malang Kota	-7.92837	112.63023	5	c
+Kedai 3 Serangkai	Jl. C. Sari Utara No.16, Malang Kota	-7.93980	112.63293	5	c
+Martabak Borobudur	Jl. Borobudur No.42, Malang	-7.93925	112.63551	5	f
+AdiHutama Tour Malang	Jalan Piranha Atas 220, Malang	-7.93071	112.63770	5	
+Seblak Ka'bayan	Sentra Kopi, Jl. Ters, Jl. Candi Panggung Jl. Sudimoro, Malang	-7.93266	112.63014	5	f
+Masjid Al Banaan SMAN 9 Malang	Jl. Puncak Borobudur No.5, Malang	-7.93644	112.62582	5	m
+Pasar Senen	Jalan Soekarno Hatta Indah II 4, Malang	-7.93919	112.63015	5	
+Hijab grosir qumie	Jalan Taman Borobudur 9, Malang	-7.93774	112.63490	5	
+Warung Hijau	Jl. Simp.Piranha Atas No.45, Malang Kota	-7.93220	112.63299	5	f
+Pondok Pesantren Nailul Falach	Jalan Ikan Tombro, Malang	-7.93009	112.63130	5	
+LPI Sabilillah Malang	Jl. Ikan Kakap No.124, Malang Kota	-7.92860	112.63073	5	
+PT RetGoo Sentris Informa	Terra, Jl. Trs.Candi Mendut No.9B Bldg Lantai 2-3, Malang	-7.93967	112.62564	5	
+Sumo Motor	Jl. Terusan Sudimoro, Malang	-7.93487	112.62683	5	
+Nina Salon	Jalan Cakalang, Kota Malang, Malang Kota	-7.92676	112.63963	5	
+Info ASIA App - STMIK STIE ASIA Malang	Jalan Rembuksari 1a, Malang	-7.93796	112.62655	5	f
+Sindy Flower Crown	Jl. Sudimoro No.8, Malang	-7.93897	112.63297	5	
+Sekolah Dasar Negeri Tunjung Sekar 1	Jalan Ikan Piranha Atas 185, Malang Kota	-7.93238	112.63918	5	
+Simpan Pinjam Koperasi Sejahtera Bersama	Jl. Ikan Piranha Atas No.148, Malang Kota	-7.93285	112.63998	5	a
+Japanese Bento and Coffee	Jalan Soekarno Hatta A1, Malang	-7.93938	112.63127	5	f
+Partner in Legal	Jl. Borobudur Agung Tim. II No.2, Malang Kota	-7.93673	112.63206	5	
+Rumah Anak Hebat and Baby Kids Spa	Jl. Ikan Tombro No.48C, RT.6/RW.4, Malang Kota	-7.92494	112.63445	5	
+Pengobatan Akupuntur dan TCM Sinshe Alvin	Jl. Borobudur No.56, Malang	-7.93905	112.63499	4	
+Dolphin Girl fit Club	Jl. Ikan Lumba-Lumba No.9, Malang Kota	-7.92962	112.63259	4	
+Darmo Trade Center	Jalan Wonokromo, Malang	-7.93248	112.62442	4	s
+Perpustakaan ASIA Malang	Jalan Soekarno Hatta 1, Malang	-7.93796	112.62571	4	
+Harapan Jaya Ampera	Jl. Candi Panggung No.33, Malang	-7.93750	112.62056	4	f
+Ahli Kunci Arema	Jl. Soekarno Hatta No.1, Malang	-7.93822	112.62583	4	
+3Dans Interior	Jl. Ikan Duyung No.4, Malang Kota	-7.93023	112.63339	4	
+PT Malang Multimedia Mandiri	Jl. Soekarno Hatta No.Kav A2, Malang	-7.93944	112.63131	4	
+Az-Zahra Salon Khusus Wanita	Jl. Taman Borobudur Indah No.Kav. 00X, Malang	-7.93817	112.63300	4	
+Bakso Kerikil	Jalan Simpang Borobudur, Malang Kota	-7.93740	112.63879	4	f
+Perumahan Taman Kusuma I	Jl. Simpang Kyai H. Yusuf Perumahan Taman Kusuma I, Malang	-7.92232	112.63122	4	
+Golden House	Jl. Simpang Borobudur Utara 4 No.8, Malang	-7.93744	112.63966	4	
+GarisLurus Travel	Jl. Soekarno Hatta Indah No.16 Kavling 2, Malang	-7.93903	112.62927	4	
+Kopi Kampung 11	Jalan Taman Borobudur Indah 11, Malang	-7.93726	112.63238	4	c
+Joyride Bikes	Jalan Ikan Paus III 3, Malang	-7.93594	112.63776	4	
+Rizza Collection	Jalan Piranha Atas 64, Malang	-7.93181	112.63804	4	
+HAWA rancangbangun konsultan arsitektur	Jalan Soekarno Hatta 8, Malang	-7.93949	112.63400	4	
+Memoria coffee and beverage	Jl. C.Trowulan No.16, Malang Kota	-7.93982	112.63406	4	c
+Bubur Ayam PJ	Jl. Puncak Borobudur No.6221, Malang	-7.93649	112.62520	4	f
+Hisana Fried Chicken Simpang Borobudur (Kosayu Hua Ind)	Malang Kota	-7.93953	112.63878	4	f
+AHASS 2725 - MPM Motor Sukun Honda Center	Malang	-7.93194	112.62038	4	
+Cakalang Business District	Jalan Cakalang 324, Malang	-7.92573	112.63802	4	f
+Bubur Ayam Cici	Jl. Simpang Borobudur No.39c, Malang	-7.93732	112.63761	4	f
+Perumahan City Inside C.34	Jl. The City Inside, Malang	-7.92377	112.62645	4	
+Griya Nelongso	Jalan Soekarno Hatta 4, Malang	-7.93919	112.63015	4	f
+Punel Dorayaki	Jl. Soekarno-Hatta, Komplek Ruko Borobudur Megah Kav 22, Malang	-7.93701	112.62685	4	f
+Bakso Solo Soekarno Hatta	Jalan Soekarno Hatta, Malang	-7.93811	112.62901	4	f
+TK Puspita	Jl. Sudimoro No.5, Malang	-7.93807	112.63055	4	
+RM. Padang Harapan Jaya	Jalan Candi Panggung 33, Malang Kota	-7.93773	112.62087	4	f
+Fame Lounge & Resto	Business Centre Ruko Borobudur, Jl. Borobudur No.6, RW.8, Malang	-7.93840	112.63350	4	
+Warung emak kembar	Jl. Candi Panggung No.02, Malang Kota	-7.93906	112.62453	4	f
+BMJ Diecast Custom	Jl. Cakalang Permai No.22, Malang Kota	-7.92529	112.63979	4	
+Studio One Family Karaoke	Jalan Terusan Simpang Borobudur 88A dan 88, Malang Kota	-7.93857	112.63638	4	
+Cikar Cafe	Sukarno Hatta 41, Malang Kota	-7.93945	112.63118	4	c
+Papyrus Homestay Syariah	Malang Kota	-7.92273	112.63349	4	
+Hamurana Catering	Perum Tunjung Sekar Damai jl ikan arwana blok R3, RT.10/RW.4, Malang Kota	-7.92351	112.63261	4	s
+Pangkas Rambut Suramadu Bangkalan	Jalan Candi Panggung Nomor 2, Tunggululung, Lowokwaru, Malang	-7.93917	112.62449	4	
+Warung Kediri	Jl. Candi Sewu No.1A, Malang Kota	-7.93952	112.63519	4	f
+British Propolis Malang	Jl. Ikan Arwana Perumahan Blok H-8, Malang Kota	-7.92423	112.63280	4	f
+No Road No Problem	Latifa Boulevard 2, Malang	-7.92998	112.63514	4	
+Kodachi Malang	Jl. Taman Borobudur Indah No.12, Malang	-7.93839	112.63286	4	
+Mumtaz Hijab Malang	Jl. Puncak Borobudur depan SMAN 9 No.5B, Malang	-7.93667	112.62553	4	
+Cuci Motor Hidrolik	Jalan Soekarno Hatta, Jatimulyo, Kec. Lowokwaru, Malang	-7.93773	112.62975	4	
+Asosiasi Pengawas Sekolah Indonesia	Jl. Borobudur No.6, Malang	-7.93922	112.63818	4	
+Carteran Pick Up Malang Raya	Jl. Ikan Gurami No.9, RT./RW:006/RW.006 Desa, Malang Kota	-7.92509	112.62066	4	
+Vd Salon	Jl. Ikan Gurami No.34, Malang Kota	-7.92680	112.62639	4	
+Patraland Griya Madani	Jalan Candi Panggung 61, Malang Kota	-7.93803	112.62164	4	
+Jual beli hp bekas second malang	Jl. Ikan Gurita No.A1, Malang Kota	-7.93098	112.63286	4	
+HP Service Center	Jl. Soekarno Hatta No.29E, RT.006/RW.014, Malang	-7.93892	112.63007	4	
+De Vastin Interior	Jl. Ikan Tombro No.6, Malang Kota	-7.92678	112.63303	4	
+Pegadaian	Jl. Candi Panggung No.27Ab, Malang	-7.93744	112.62043	4	
+Brew Lab Cafe	Jl. Ikan Nus No.4A, Malang Kota	-7.93419	112.63734	4	c
+MSDM.coffee	Malang	-7.93517	112.62860	4	
+Adhiland Property Indonesia	Jalan Soekarno Hatta 4, Malang Kota	-7.93736	112.62727	4	
+Warung Rahayu Bakti	Jl. Soekarno Hatta Indah No.3, Malang	-7.93923	112.63026	4	f
+FitandFun.Studio	Jalan Terusan Sudimoro 1, Malang	-7.93420	112.62486	4	
+makam muslim sudimoro	Jl. Ikan Tombro, Malang	-7.93193	112.63094	4	
+Kost Putra dan Kost Putri Rembuksari 58 (Beda Rumah/Tidak Campur/Bukan	Jl. Rembuksari No.58, Malang	-7.93865	112.62759	4	
+Unggul Brothers Ngipok Tahes	LP3I BUSINESS COLOGE, Malang Kota	-7.93741	112.62675	4	c
+OraoriOraoros	Jalan Ikan Cumi Cumi 12, Malang	-7.93084	112.63341	4	
+rakbesimalang	Jalan Ikan Hiu 1A, Malang Kota	-7.93481	112.63760	4	
+Perumahan Tunjung Sekar Damai	damai, Jl. Ikan Arwana perumahan blok H-4, Malang Kota	-7.92449	112.63470	4	
+Lambung Sehat	Jalan Candi Sewu 25, Malang	-7.93997	112.63496	4	h
+Cafetaria Plasa Telkom	Jalan Simpang Borobudur 1, Malang	-7.93889	112.63989	4	f
+SKY LAND Decoration	Malang	-7.93763	112.63249	4	
+Lembaga Penyiaran Publik Radio Republik Indonesia	Jalan Candi Panggung 58, Malang Kota	-7.93785	112.62153	4	
+Dino Studio	Jalan Sudimoro, Malang	-7.93570	112.62769	4	
+VENS Family Coffee Roaster	Jalan Candi Mendut VI, Ruko Soekarno Hatta Indah D9, Malang	-7.93948	112.63311	4	f
+Mebel Napoleon's	Ruko Soe, Jl. Soekarno Hatta No.41-43, Malang	-7.93923	112.63088	4	
+Insan Amanah	Jalan Soekarno Hatta 1, Malang	-7.93815	112.62576	4	
+Permata Organizer	Jl. Permata Jingga VI No.11, Malang	-7.93235	112.62004	4	
+burgergaul	Jalan Atletik 33, Malang	-7.92007	112.62083	4	f
+Kost Putri Kolese Santo Yusup / hua ind - kekeluargaan	Jalan Raya Paus 3, Malang	-7.93571	112.63801	4	
+Beras - Rahayu Prima	Jl. Soekarno Hatta Malang	-7.93914	112.63056	4	f
+Fresh and Happy Bakery	Jl. Ikan Teri No.2, Malang Kota	-7.92988	112.63271	4	f
+Monkey Art Clothing and Advertising	Jalan Borobudur Ruko Barat Istana Buah Kav G, Malang Kota	-7.93880	112.63519	4	
+87 Adventure	Graha Swarna Malang	-7.92681	112.63049	4	
+Pegadaian Blimbing	Jl. Borobudur No. 10, Blimbing, Malang Kota	-7.93973	112.63788	4	
+Matrix Luxury rent car	perum green orchid cluster esmeralda D-39, Malang	-7.93176	112.62522	4	
+Lalapan Katanya Enak	Jl. Soekarno Hatta No.83 A, Malang	-7.93784	112.62771	4	f
+Perum Arwana Regency	Malang Kota	-7.92379	112.63436	4	
+Nasi Goreng Kebuli	Jl. Terusan Piranha Atas No.114, Malang Kota	-7.92861	112.63263	4	f
+SD Negeri 02 Mojolangu	Jalan Candi Panggung 52, Malang Kota	-7.93774	112.62080	4	
+Kost Putri Simpang Borobudur	Jalan Simpang Borobudur 36, Malang Kota	-7.93846	112.63723	4	
+Bufalos store malang	Malang	-7.92850	112.62772	4	
+Cikar Cafe	Sukarno Hatta 41, Malang	-7.93955	112.63123	4	c
+Angkringan Jogja Bawah Pesawat	Jalan Soekarno Hatta Malang	-7.93724	112.62574	4	
+SHE ELLA Boutique	Jl. Ikan Arwana No.3 blok J, Malang Kota	-7.92426	112.63334	4	
+Bekvam Cafe	Jl. Manunggal Jl. Sudimoro Utara No.6, Malang	-7.93062	112.62710	4	c
+POS PAUD Melati Bangsa	Puri Kartika Asri, Malang	-7.92090	112.63104	4	
+Medcon	Jl. Taman Borobudur Indah No.15 C Blok B, Malang	-7.93790	112.63216	4	
+Omahpigura.rizqita	Jalan KH Yusuf 2, Malang	-7.92005	112.62154	4	
+Kost Putri Az Zahra	Perum Ladiva Park, Jl. Soekarno Hatta Ptp I No.kav 4, Malang	-7.93770	112.62377	4	
+Diesel Watch	Jalan Soekarno Hatta 137, Malang	-7.93774	112.62810	4	
+Vape Market	Jl. Ikan Tombro, Malang	-7.93470	112.62897	4	f
+Cafe Cipok Malang	Malang	-7.93865	112.62515	4	c
+Karang Taruna Mbabatan	Jalan Ikan Gurame 6, Malang	-7.92630	112.62510	4	
+Kost Putra TBU 8	Jl. Taman Borobudur Utara No.8, Malang Kota	-7.93702	112.63689	4	
+Cipta Aneka Solusi. PT	Jl. Cakalang No.324, Malang Kota	-7.92578	112.63795	4	
+DasterBordir.Com	Jl. Ikan Paus VII No.6, Malang Kota	-7.93539	112.63674	4	
+Marsalia Embroidery	Jalan Ters Sudimoro, Blok 5 No.19, Malang Kota	-7.93722	112.62982	4	
+Thinkin'	Jalan Simpang Borobudur 4, Malang	-7.93790	112.63754	4	f
+The Sanyas Suite Bali	Jalan Cendrawasih Petitenget Seminyak, Malang	-7.93910	112.62041	4	
+Zuncgoldfish	Taman borobudur indah Malang	-7.93735	112.63226	4	
+Teman Risetku	Griyashanta, Blk. H No.117, Malang	-7.93608	112.62305	4	
+Perum Taman Kusuma Agro	Jl. KH. Yusuf, Malang	-7.92087	112.62399	4	
+You n' Mie Malang	Jalan Soekarno Hatta A/5, Malang Kota	-7.93984	112.63467	4	f
+Otway	Ruko Soekarno Hatta Indah A17, Malang	-7.93993	112.63179	4	
+Mendoan Mas Yon Malang	Damai, Jl. Ikan Arwana Perum No.G-11, Malang Kota	-7.92413	112.63331	4	f
+Rajagung	Jalan Taman Borobudur Indah 18, Malang	-7.93860	112.63415	4	
+Ikan Sepat I	Jl. Ikan Sepat I No.I, Malang	-7.93047	112.63823	4	
+Pisau Plong Malang	Jl. Ikan Piranha Atas No.231, Malang Kota	-7.93093	112.63638	4	
+Annora Asia	Jl. Gurita Perum Piranha Village No.06, Malang Kota	-7.93206	112.63500	4	
+Moxa House	Jl. Soekarno Hatta Indah IV No.1, Malang	-7.93961	112.62891	4	c
+Gabriel Florist and Decoration	Jl. Ikan Paus VI No.154, Malang Kota	-7.93470	112.63753	4	
+sDK St Yusup 3 a.k.a Hwa Ind Blimbing	Jalan Borobudur 1, Malang	-7.93959	112.63969	4	
+sDK St Yusup 3 a.k.a Hwa Ind Blimbing	Jalan Borobudur 1, Malang	-7.93898	112.63970	4	
+Avic Custom & Design	Jl. Sudimoro Gg. 17 No.22, Malang	-7.93669	112.62790	4	
+Warung suhat	Jl. Ikan Tombro No.6, Malang Kota	-7.93338	112.62940	4	f
+LKG Kitchen	Jl. Ikan Mujair II No.6, Malang Kota	-7.92937	112.63731	3	f
+Warung Mak War	Jl. Candi Panggung, Malang	-7.93821	112.62187	3	f
+Salon ChaCha	Jalan Borobudur 11, Malang Kota	-7.93826	112.63718	3	
+LoRent Tour and Travel	Jl. Candi Panggung Indah No.2, Malang Kota	-7.93811	112.62293	3	
+Skuy Garden	Jl. Terusan Sudimoro No.mor 25, Malang	-7.93325	112.63061	3	c
+Mamadee	Jl. Simpang Piranha Atas III No.27, RT.04/RW.02, Malang Kota	-7.93212	112.63636	3	
+Kedai Sakera Malang	Jl. Soekarno Hatta Indah, Malang	-7.93947	112.63208	3	f
+Gerakan Ayo Berwakaf	Jl. Ikan Tombro Selatan II No.101, Malang Kota	-7.92798	112.63490	3	
+MadaniIndoFarm	Jl. Ikan Tombro No.44, Malang Kota	-7.92516	112.63411	3	
+PT. Trash-Ure Indonesia	Dwiga Regency, Perumahan D'Wiga Regency No.03 Blk A7, Malang	-7.93113	112.62725	3	
+gratia_youth	Jalan Taman Borobudur Selatan 108, Malang	-7.93646	112.63470	3	
+Mas Kopi Kosayu	Jl. Simpang Borobudur No.02, Malang	-7.93947	112.63861	3	c
+Warung Kopi Ceret	Jl. KH. Yusuf, Malang	-7.92072	112.62357	3	c
+Rice Me Up	Perum De, Jl. Ikan Gurita Cluster Lumba-Lumba No.C10, Malang Kota	-7.93110	112.63261	3	f
+Warung Pak Di	Jl. Simpang Borobudur, Malang	-7.93936	112.63835	3	f
+Croville Malang	Jalan Ikan Tombro 18, Malang Kota	-7.93344	112.62946	3	c
+Hobbies motor	Jl. Soekarno Hatta Indah No.1a, Malang	-7.93920	112.63045	3	
+Metom interior desain	Jl. Ikan Tombro Sel. II, Malang Kota	-7.92733	112.63347	3	
+Taman Borobudur Utara	Jl. Taman Borobudur Utara No.10, Malang Kota	-7.93679	112.63678	3	
+Moon Donut & Coffee	Jalan Ikan Tombro 2, Malang	-7.92750	112.63274	3	c
+Piranha Residence	Jl. Ikan Piranha Atas No.255 Blk C10, Malang Kota	-7.93072	112.63588	3	
+Warung Korak	Jl. Borobudur, Malang	-7.93941	112.63676	3	f
+Shakira farm	Jalan Candi Panggung 48, Malang Kota	-7.93797	112.62109	3	
+Seafood pojok	Jl. Ikan Paus, Malang Kota	-7.93592	112.63718	3	f
+Bakso Bakar Pak Man	Jl. Soekarno Hatta No.2, Malang	-7.93935	112.63211	3	f
+Pink Box Lounge	Jalan Terusan Soekarno Hatta 9, Malang	-7.93641	112.62728	3	
+Faculty of Economics and Business Universitas Widyagama Malang	Malang	-7.93973	112.63592	3	
+PT. Bintang 99	Ruko Borobudur No.Kav. 7D, Malang Kota	-7.93918	112.63414	3	
+Muda-Mudi Mojolangu	Jalan Soekarno Hatta 2a, Malang	-7.93957	112.62521	3	
+Muda-Mudi Mojolangu	Jalan Soekarno Hatta 2a, Malang	-7.93577	112.62671	3	
+Muda-Mudi Mojolangu	Jalan Soekarno Hatta 2a, Malang	-7.93932	112.62521	3	
+Sari Toyota	Jalan Puncak Borobudur 1, Malang	-7.93430	112.62086	3	
+Malang Studio Olahraga Wanita	Jalan Ikan Lumba Lumba 9, Malang	-7.93092	112.63192	3	
+Berita Malang Raya Terkini	Jalan Ikan Layur 2, Malang	-7.93333	112.63625	3	
+Kopa Kopi	Ruko Permata Jingga / Perumahan Griya Santa sebelah SMA 9, Malang	-7.93627	112.62577	3	c
+Pikabo Boba Borobudur	Jl. Borobudur No.16, Malang Kota	-7.93974	112.63769	3	c
+Doremi Pizza&Chicken	Jalan Simpang Borobudur 8g, Malang	-7.93786	112.63757	3	f
+Tukang Profesional	Jl. Ters. Ikan Nus I No.12, RT.10/RW.02, Malang Kota	-7.93320	112.63803	3	
+Lapangan Sepakbola	Malang Kota	-7.93134	112.63853	3	
+Dandelion Mua	Jalan Candi Panggung 9, Malang	-7.93808	112.62165	3	
+Murti Galery	Jl. Sudimoro, RT.01/RW.07, Malang	-7.93540	112.62693	3	
+Le Javanais Cafe	Jl. Ikan Tombro No.25, Malang Kota	-7.93321	112.63055	3	f
+Warung Pojok Biru	Jl. Ikan Paus No.24-A, Malang Kota	-7.93462	112.63789	3	f
+Dinking Donuts	Istana Borobudur Agung 10, Malang	-7.93348	112.63306	3	f
+KCM Group	Jalan Candi Panggung 1, Malang	-7.93719	112.62029	3	
+Reparasi Sol Sepatu Sandal Tas	Jl. Ikan Gurami No.23B, Malang Kota	-7.92503	112.62009	3	
+Bidan Siti Nurcahyaningsih, Amd, keb	Jl. Ikan Nus Jl. Terusan Borobudur No.22, Malang Kota	-7.93314	112.63783	3	h
+House of Naira	Malang	-7.93121	112.62884	3	
+Konoae	Jl. Ikan Kakap Gg. 1A No.24, Malang Kota	-7.93002	112.62924	3	c
+Makaru Jaya	Grand Mahsyur Residence Jl. Ikan Kakap No.21 Blok E, Malang Kota	-7.92672	112.62827	3	f
+PT Mandiri Sukses Cipta	Jl. Manunggal No.106 Kav. A, Malang Kota	-7.93178	112.62713	3	
+CuddleMe Indonesia	Jalan Borobudur 86, Malang	-7.93855	112.63371	3	
+Daster Kencana Ungu Malang	Archapadha Residence 31, Malang	-7.92479	112.63857	3	
+Bengkel Service Dongkrak , Hand Pallet , Hand Stacker , Hand Lift Dan 	Jl. Terusan Sudimoro III No.3, Malang	-7.93426	112.62423	3	
+Perspektif House	Jalan Ikan Nus 2 15, Malang	-7.92564	112.63406	3	f
+DONAT KV28 #2 | Donat Kentang On The Road	seberang depan Indomaret, Jl. Puncak Borobudur, Malang	-7.93484	112.62160	3	f
+Desa Sumberagung	Kec. Gandusari, Kab. Blitar, Malang	-7.93840	112.62786	3	
+Toko Keramik Pecah Belah	grand ruko Grand Ruko, Jl. Soekarno Hatta No.15, Malang	-7.93887	112.63062	3	
+Centro	Jalan Candi Borobudur Terusan 88, Malang Kota	-7.93846	112.63615	3	
+Apartemen Malang	Malang	-7.93922	112.63255	3	
+Kriyukk Tahu Crispy	Malang	-7.93952	112.63859	3	f
+asetmalang	Jl plaosan barat, Malang	-7.93899	112.62444	3	
+Kopi Dinanti Rakyat	Jl. Ikan Tombro No.Kav.20, Malang	-7.93317	112.63046	3	c
+Urban Camp Malang	Jl. Terusan Sudimoro Gg. 1 No.6A, RT.8/RW.7, Malang	-7.93505	112.62739	3	
+My Spa & Hair Work	Jalan Garaha Shanta Blok. J H/416, Malang	-7.93620	112.62344	3	
+Jaya Indah Toko Cat	Jalan Terusan Borobudur 65 Kav 9, Malang Kota	-7.93842	112.63615	3	
+23PX	East Area Permata Jingga 15, Malang	-7.93136	112.62251	3	
+XL SATU Malang Official	Jalan Soekarno Hatta 27, Malang	-7.93913	112.63106	3	
+Es Teler dan Es Manado Stand no. 223	Jl. Ikan Piranha Atas No.223, Malang Kota	-7.93109	112.63667	3	f
+Chicken ConChon Street Food	Jl. Borobudur No.33, Malang	-7.93959	112.63780	3	f
+KRD AutoModified	Jalan KH Yusuf 56, Malang Kota	-7.92027	112.62341	3	
+Dwi Jaya Furniture	Jalan Ikan Piranha 278, Malang	-7.92979	112.63702	3	
+Nasi bebek madura	Jalan Simpang Borobudur 2 22, Malang	-7.93863	112.63718	3	
+apotek premasi husada	Jl. C. Sari Utara Kavling 4, Malang	-7.93947	112.63301	3	h
+Go-she Gym	Jalan Soekarno Hatta, Ruko Griya Shanta Executive Blok MP 51, Malang Kota	-7.93996	112.62421	3	
+Farm	Jl. Borobudur Agung Bar. Jl. Terusan Brobudur Gg. 11, Malang Kota	-7.93281	112.63221	3	
+RRI Malang Pro-1	Jalan Candi Panggung Bar., Mojolangu, Kec. Lowokwaru, Malang	-7.93826	112.62251	3	
+The Gade Coffee	Jl. Borobudur Agung No.10, Malang	-7.93986	112.63787	3	c
+Kos Candi Panggung Pak Hery	IA/13, Jl. Candi Panggung, Malang Kota	-7.93819	112.62184	3	
+Goswimku	Jalan Borobudur 86, Malang	-7.93869	112.63340	3	
+Malang Camp	JL Ikan Lumba Lumba Residence Kav 9, SAMPAI NOTOK, Malang Kota	-7.93104	112.63201	3	
+Warung Mama Cey	Jl. Soekarno Hatta Gg. Ringin Watu, RW.5, Malang	-7.93931	112.63179	3	f
+Waroeng Mas Doel	Jalan Puncak borobudur Griyashanta H435, Malang	-7.93530	112.62318	3	c
+Agniya foundation	Perum puri kartikasari, Jl. Ikan Tombro Barat No.10 Blk i, Malang Kota	-7.92322	112.63463	3	
+Lumba-lumba Kav 2	Jl. Ikan Lumba-Lumba No.kavling 2, Malang Kota	-7.93080	112.63219	3	
+Yayasan Kolese Santo Yusup	Jl. Simpang Borobudur No.1, Malang Kota	-7.93924	112.63882	3	
+Naratel "PT. Naraya Telematika"	Jalan Puncak Borobudur 1, Malang Kota	-7.93514	112.62222	3	
+Warung Gorengan dan Kopi Bu Isnaini	Jl. Ikan Nus II, Malang Kota	-7.93321	112.63586	3	f
+Persekutuan Doa Hope	Jalan Ikan Layur I 29, Malang	-7.93497	112.63811	3	m
+C. Trowulan 15	Jl. C.Trowulan No.15, Malang	-7.93950	112.63394	3	
+I.S Motorent	Perumahan Jl. Piranha Garden No.A8, Malang Kota	-7.92794	112.62959	3	
+Bimbingan Belajar Pison Malang	Jl. Taman Borobudur No.17, Malang Kota	-7.93753	112.63506	3	
+The Aphrodite Nails	Perum Griya Shanta, Blk. H No.250, Malang	-7.93521	112.62396	3	
+Kinan Olshop	Jalan Puncak Borobudur Blok J No.525, Tunggulwulung, Lowokwa, Malang	-7.93419	112.62015	3	
+Yayasan Kasih Bapa	Jl. Ikan Gurami No.27, Malang Kota	-7.92686	112.62663	3	
+Ink & Iris Beauty Bar	Ruko Grand, Jl. Soekarno Hatta No.Kav 20, Malang	-7.93891	112.63072	3	
+Bretten	Jl. Ikan Tombro No.4, Malang Kota	-7.92696	112.63300	3	c
+Booking liburan	Perum Griya Shanta, blok H116, Malang Kota	-7.93615	112.62258	3	
+Salon Bening Ayu	Jalan Soekarno Hatta D/401, Malang	-7.93983	112.62434	3	
+Griya Shanta Blok J	Griya Shanta Blk. J No.430, Malang	-7.93558	112.62053	3	
+city inside	Jl. KH. Yusuf, Malang	-7.92351	112.62617	3	
+Rizki Original Workshop	Jl. Terusan Ikan Piranha Atas No.8, Malang Kota	-7.93278	112.63821	3	
+Toko Kosmetik Panda Lovely Malang	Jl. Soekarno Hatta No. 501 D ruko a-b, Jl. Soekarno Hatta Bl, Malang	-7.93986	112.62412	3	
+Jasatugas mahasiswa	Jl. Candi Panggung N, Mojolangu, Kec. Lowokwaru, Malang	-7.93814	112.62167	3	
+konten kreator produk shopee	Jalan Soekarno Hatta Indah IV 1, Malang	-7.93960	112.62885	3	
+Ak Agrindo Green House	Jalan Ikan Tombro 38, Malang	-7.93052	112.63136	3	
+Titikjahitlisa	Jalan Polowijen 1, Malang	-7.92731	112.63982	3	
+Sinarindo Digital	Jalan Taman Borobudur Indah 15, Malang	-7.93791	112.63309	3	
+Bromokipa East Java Tour And Travel	Jl. Sudimoro No.36, RT.7/RW.7, Malang	-7.93510	112.62496	3	
+Kost Putri Malang	Jl. Candi Panggung Permai No.41, Malang	-7.93726	112.62263	3	
+RMH	No.25b, Malang Kota	-7.93301	112.63303	3	
+Shalshakhrns	Jalan Ikan Tombro Tengah Sawah 99C, Malang Kota	-7.92832	112.63194	3	
+Ndveils Hijab	Jl. Ikan Tombro, Malang	-7.92520	112.63422	3	
+Rumah Kos Arwana Malang	Jl. Ikan Arwana Blok C1, Malang Kota	-7.92413	112.63365	3	
+Nik's Salad	Jl. Simpang Borobudur, Malang Kota	-7.93662	112.63775	3	f
+blossom clothes	Jalan Puncak Borobudur 9, Malang Kota	-7.93581	112.62388	3	
+Snack Pop	Jalan Piranha Atas 216A, Malang	-7.93147	112.63731	3	
+Amul Conten Creator	Jalan Ikan Nila 100, Malang	-7.92978	112.63895	3	
+Sanifa Keripik Singkong	Jalan Sudimoro 7, Malang	-7.93560	112.62749	3	f
+Gerhana Catering	Jalan Cakalang 268, Malang	-7.92641	112.63950	3	f
+rfzstyle.co	Perumahan Tunjungsekar Damai 3, Malang Kota	-7.92403	112.63335	3	
+Cakranomi-Les Privat Malang	Jalan Ikan Piranha Atas 53, Malang	-7.93229	112.63863	3	
+Bengkel Cak Tono	Jl. Terusan Sudimoro, RT.4/RW.7, Malang Kota	-7.93507	112.62645	3	
+Akademi Manajemen Koperasi	Jalan Soekarno Hatta 1, Malang	-7.93815	112.62576	3	
+Dapur ERIN	Jalan Ikan Kakap 8, Malang	-7.92839	112.62794	3	f
+Laundry Zone new	Jl. Candi Panggung No.44, Malang	-7.93720	112.62038	3	
+I'm Hair and Beauty Studio	jl.ikan paus 5/17, Malang Kota	-7.93532	112.63724	3	
+BFC Sudimoro	Jl. Sudimoro No.4, Malang	-7.93646	112.62840	3	c
+Garage Technology CCTV	Jl. Terusan Piranha Atas No.125 a, Malang Kota	-7.92824	112.63161	3	
+Kisahku	Jl. Terusan Soekarno Hatta Barat, Malang	-7.93116	112.62759	3	c

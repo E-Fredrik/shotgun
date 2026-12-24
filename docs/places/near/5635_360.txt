@@ -1,0 +1,9 @@
+PERTAMINA Depot LPG Tg.Perak	Jalan Nilam Barat 37, Surabaya	-7.20384	112.71986	9	f
+PT Terminal Nilam Utara	Jl. Nilam Barat Utara No.1, Perak Utara	-7.20036	112.71814	9	
+Pt. Dock Najatim Surabaya	Surabaya	-7.20151	112.71864	7	
+Bank BRI jl. Raya cimahi Cs_O811342428	Kcp cimahi	-7.21819	112.71243	7	
+PT. Indofood SM Tbk. Bogasari Flour Mills Surabaya Factory	Nilam Timur 16, Tanjung Perak, Surabaya	-7.20150	112.71984	7	
+STTAL	Jl. Bumi Moro, Surabaya	-7.21992	112.71851	7	
+PT Tanjung Emas Daya Sejahtera	Surabaya	-7.21662	112.71949	7	
+Pusdikkes TNI AL	Unnamed Rd, Surabaya	-7.21969	112.71346	7	
+Lapangan Pantai Arafuru	Surabaya	-7.21722	112.71165	5	

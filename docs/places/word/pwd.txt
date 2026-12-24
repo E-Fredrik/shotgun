@@ -1,0 +1,8 @@
+Smp n 4 pwdd	kandangan, Grobogan	-7.11515	110.94675	7	
+Amelia Allshop Pwd	Ke Desa Sedayu, Grobogan	-6.97871	110.95135	7	
+Gereja Gki Pwdd	Grobogan	-7.07789	110.91679	7	m
+Prima Cell Pwd	Grobogan	-7.08044	110.92043	7	
+Kalongan,Danyang PWD	Grobogan	-7.11284	110.91796	7	
+Corndog & Sotang Pwdd	Jalan Banyuono 4, Grobogan	-7.08797	110.91328	6	f
+cemal_cemil.pwdd	Jalan Kapten Pierre a Tendean 6, Grobogan	-7.08484	110.91914	5	f
+cemal_cemil.pwdd	Jalan P Tendean 24, Grobogan	-7.08224	110.91595	5	f

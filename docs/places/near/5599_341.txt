@@ -1,0 +1,36 @@
+Puskesmas Jenu	Jl. Raya Jenu, Tuban	-6.83073	111.99973	9	
+SDN Beji 01	Jl. Raya Tuban	-6.83004	111.99677	9	
+Pandan Arum Residence Tuban	Desa Beji Kecamatan Jenu, Tuban	-6.82643	111.98788	9	
+Kopdar Coffee	Perumahan Griya Jenggolo Permai I Jl. Raya Tuban A-02	-6.83145	111.99815	8	c
+Warung Ngalah	Jl. Raya Semarang - Tuban, RT.3/RW.1	-6.82955	111.99503	8	f
+Warung Mbak Rahayu	Jl. Raya Jenu No.58, Beji	-6.82766	111.99096	8	f
+Rumah Belajar Alfatih	Jl. Raden Panji, RT.11/RW.01, Tuban	-6.83248	111.99612	8	
+Griya Siti Rumah Gamis Tuban	Perumahan Griya Jenggolo Permai 1, Tuban	-6.83302	111.99895	8	
+SPBU Pertamina	Tuban	-6.82973	111.99608	8	g
+POLSEK Jenu - Tuban	Jl. Raya Jenu No.76, Tuban	-6.82997	111.99619	7	
+masjid syuhada	Tuban	-6.83325	111.99721	7	m
+TK Negeri Pembina	Jl. Raya Beji No.76, Tuban	-6.82932	111.99689	7	
+Pasar Samudra	Jl. Raya Tuban No.125	-6.83102	111.99941	7	f
+SDN Mentoso	Jl. raya desa mentoso, Tuban	-6.83089	111.99870	7	
+Beji,jenu,tuban,jatim	Tuban	-6.83132	111.99950	7	
+Beji,jenu,tuban,jatim	Tuban	-6.83333	111.98299	7	
+D'shava kids gallery-daniatul azizah	jln. raya beji, Tuban	-6.82253	111.99139	6	
+Blok J1 Perumahan Griya Jenggolo Permai	Jl. Flamboyan No.120, Tuban	-6.83292	111.99858	6	
+BAKSO Warung Pojok	Dsn Medurankidul Desa Beji Kecamatan Jenu, Tuban	-6.82643	111.98788	6	
+Kantor Kecamatan Jenu	Jl. Raya Jenu No.074, Tuban	-6.82993	111.99547	6	
+Varia Usaha Beton PT	Kompl TPPI, Jenu, N/a, Tuban	-6.82893	111.99408	5	
+Warkop Darat	Perumahan Jenggolo Permai A2,Jenu, Tuban	-6.83188	111.99796	5	
+Pabrik Semen Holcim	Tuban	-6.83218	111.98742	5	
+Warung Ayam Goreng Wilis	Beji	-6.82749	111.98954	5	f
+Ikan Segar, Bakar, goreng dll	Jln Sukarno Hata 300m selatan terminal bus, Jenu	-6.83333	111.98299	5	f
+Warkop21	Jalan Raya Jenu,Beji,Jenu, Tuban	-6.83069	111.99863	5	
+Warung Makan Lisa	Jl. Raya Jenu No.75, Tuban	-6.83013	111.99654	4	f
+Waroeng Bu Haji	Jl. Raya Semarang, Tuban	-6.82942	111.99466	4	f
+PT. Sumberkencana Ekspresindo Tuban	Jalan Raya Jenu, Jenu, Tuban	-6.82918	111.99445	4	
+Bengkel Per MN 9	Jalan Raya Tuban Gresik	-6.82918	111.99387	4	
+CV Sandang Pangan	Jl. Nasional 1 No.1, Tuban	-6.82441	111.98040	4	
+Bakso MEKAR SARI	Tuban	-6.83052	111.99761	4	f
+Kandang Koplofarm Indonesia	Kaliuntu	-6.82629	111.99417	3	
+Masjid Ash Shomadiyah	Tuban	-6.83966	111.99808	3	m
+Krucilz Baby n Kid Shop	Griya Jenggolo Permai Blok X No.1, Tuban	-6.83347	111.99657	3	
+Toko Umi Aji	Perumahan Jenggolo Permai C3 RT02 RW01, Jl. Raya Tuban	-6.83172	111.99816	3	

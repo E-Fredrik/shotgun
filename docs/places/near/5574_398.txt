@@ -1,0 +1,15 @@
+PG Genteng Briaku	Jalan Dusun Krajan, RT.01/RW.01, Ponorogo	-7.97780	111.49059	8	
+SDN 1 Bancangan	Jalan Prahasto 37, Ponorogo	-7.96068	111.49338	8	
+Ud.Ragiel Cetakan Fiber&silikon rubber	ds.bancangan sambit ponorogo	-7.96447	111.49361	8	
+Masjid Darul Iman	Jl. Anila, Ponorogo	-7.97840	111.48169	8	m
+SDN 2 Bancangan	Jl. Dasamuka No. 25, Ponorogo	-7.96547	111.49979	8	
+Pemerintah Desa Bedingin Sambit Ponorogo	Ponorogo	-7.97339	111.49131	8	
+Sanggar Bodronoyo	Ponorogo	-7.97822	111.49680	7	
+Desa Bancangan Sambit Ponorogo	Ponorogo	-7.96276	111.49494	7	f
+Desa Bancangan Sambit Ponorogo	Ponorogo	-7.96461	111.49369	7	f
+Emprit Ganthil	Bukit Gemplah, Bedingin, Ponorogo	-7.96795	111.49504	6	c
+Campursari	Ponorogo	-7.96975	111.49951	5	
+Masjid Shubulul Huda	Ponorogo	-7.97749	111.48523	5	m
+Pabrik Genteng Dwijaya	Ponorogo	-7.97767	111.49086	5	
+Bancangan,sambit/pasar bibis keselatan 200m.Timur Jembatan,Bancangan	bancangan, Ponorogo	-7.96449	111.49364	4	
+Bakso Dan Mie Ayam Sejoli	Jl. Prahasto No.06, Ponorogo	-7.96188	111.49323	4	f

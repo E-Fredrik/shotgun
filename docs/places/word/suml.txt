@@ -1,0 +1,5 @@
+Stasiun Sumlaran	Lamongan	-7.09373	112.32184	8	
+Pasar Sumlaran	Lamongan	-7.09280	112.32285	8	f
+Telon Sumlaran	Telon Sumlaran Lamongan	-7.09451	112.33187	7	c
+Indomaret Telon Sumlaran	Jl. Raya Gresik - Babat No.13, Lamongan	-7.09439	112.33168	6	s
+Pertigaan Sukodadi ( Telon Sumlaran )	Jl. Nasional 1 No.47, Lamongan	-7.09446	112.33086	5	

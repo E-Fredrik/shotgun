@@ -1,0 +1,89 @@
+lkpmerdikamadiun	Jalan Kapten Tendean 43, Madiun	-7.65996	111.52956	9	
+LKP Webster	Jalan Anggrek No.24 f, Mangunrejo, Tulungrejo, Kecamatan Par, Kabupaten Kediri	-7.75989	112.18695	9	
+LKP Kinayung Dharma	Jl. Durian no 15 Kel. Bajang, Blitar	-8.09572	112.29214	9	
+LKP Desy Education	Jl. Jaksa Agung Suprapto No.39, Banyuwangi	-8.21637	114.36706	9	
+LKP Andini	Jalan Sisingamangaraja I40, Jombang	-7.53845	112.23087	9	
+LKP IYI Kota Pasuruan	Jl. Untung Suropati No.23, Pasuruan	-7.66340	112.89584	9	
+LKP Motor Lumajang	Sukosari - Kunir, Lumajang	-8.21878	113.23163	9	
+LKP Dita Computer	PRABON 02, Malang	-7.87700	112.34335	9	
+LKP PTCC	Banyuwangi	-8.21400	114.35527	9	
+Lembaga Kursus dan Pelatihan (LKP) Enesce Surabaya	Jalan Basuki Rahmat 85, Surabaya	-7.26846	112.74152	9	
+Lkpkinaryamandiri	Jalan Jawa 4, Jember	-8.17020	113.71301	9	
+LKP Mitra Ilmu	Jl. Ki Mangun Sarkoro No.35, Tulungagung	-8.08112	111.90282	9	
+lkpmilenium	Jalan Dr Sutomo 174, Probolinggo	-7.74454	113.21819	9	
+Lkp Indra Komputer	Ds. Bendilwungu, RT.001/RW.001, Tulungagung	-8.11812	111.95285	9	
+LKP Cheerful	Jl. Palurejo-Sumbersewu, Banyuwangi	-8.41016	114.32807	9	
+LKP Lussy	Jalan Wiyung Praja 408, Surabaya	-7.31464	112.69036	9	
+LKP Viva Beauty Center	Jalan WR Supratman 37, Surabaya	-7.28010	112.73672	9	
+LKP Amanah Husada	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.58, Lumajang	-8.10362	113.23107	9	
+LKP Farma Husada Lumajang	Jalan Sunandar Priyo Sudarmo 49, Lumajang	-8.10340	113.22691	9	
+LKP Modes Muria	Jl. Jenderal S. Parman No.22, Sidoarjo	-7.36169	112.72913	9	
+LKP Budhiarti	Jl.Ronggolawe Balun Sawahan no 124 Lr.7 Belakang Hotel Mega , Blora	-7.15311	111.58405	9	
+lkpifanjaya.spg	Jalan Selong Permai 9, Sampang	-7.18727	113.23550	8	
+Lkp Emc Pati	E M C Informatika\nJl. Pratomo No.Rt. 08, Ngagul, Winong, Pa	-6.75195	111.02538	8	
+LKP Smanti	Jalan Raya Maospati - Magetan 999	-7.59487	111.42683	8	
+LKP Giyama	Gg. 1 No.9, Blora	-6.96779	111.40936	8	
+LKP Saraswati	Jl. Adi Setia No.18, Malang Kabupaten	-8.12458	112.57117	8	
+LKP TUNAS Bangsa	Jalan Ngemplak II 394, Tuban	-6.92416	112.06622	8	
+LKP Istikom Jombang	Jl. Jakgung. Suprapto No.01, Jombang	-7.55457	112.23505	8	
+Lkp Yudistira	Jalan Beringin Timur No.32, Blitar	-8.06257	112.07450	8	
+LKP Citra Komputer	Jl. Guntur No.33, Malang Kota	-7.96829	112.62808	8	
+LKP Trust Training partners	Jalan Manyar Jaya VI 24, Surabaya	-7.29741	112.77148	8	
+LKP Nusa Indah Jombang	Jl. Raya Gambiran No.119, Jombang	-7.56983	112.33948	8	
+LKP Lpikom Sragen	Jalan Tidar 2, Sragen	-7.42500	111.03181	8	
+LKP. WEBSTER ENGLISH COURSE	Jalan Brawijaya No.103, Mangunrejo, Tulungrejo, Kecamatan Pa, Kabupaten Kediri	-7.75630	112.18072	8	
+LKP Mugunghwa Ponorogo	Jalan Ontorejo 17, Ponorogo	-7.87448	111.46893	8	
+LKP Gama Indonesia	Jl. Wiyatayasa, RT.07/RW.02, Magetan	-7.59776	111.44418	8	
+LKP Asri	JL. KH Agus Salim No.25, RT.17/RW.05, Bondowoso	-7.91062	113.82687	8	
+LKP Alfaz	Jl. Raya Kudus - Colo No.285, RT.05/RW.05	-6.74925	110.86243	8	
+LKP Puspita Indah	Jalan Dr. Wahidin Sudirohusodo 34, Desa Randuagung Kec. Kebo, Gresik	-7.16266	112.62675	8	
+LKP Al Kautsar Genukwatu	Jombang	-7.70232	112.24541	8	
+LKP Dharma Bangsa	Jalan Anggrek 9, Jombang	-7.53215	112.24652	8	
+LKP Busana Ayu	Jalan Marabahan V 36, Gresik	-7.16173	112.64670	8	
+LKP Pusat Bahasa Tionghoa PA CHHS	Jl. Undaan Kulon No.1, Surabaya	-7.25523	112.74273	8	
+LKP Lintas Tama	Jl. Brigjen Katamso no.5 Klampisan, RT.01/RW.10, Wonogiri	-7.79342	110.90836	7	
+LKP NHI	jegolan Rt 4, Rw 12, Tempuran Paron, Ngawi	-7.43954	111.35941	7	
+LKP Seni Pradapa Loka Bhakti	Jl. Punung-Gondosari No.Km 6,5, Pacitan	-8.12274	111.06355	7	
+LKP Harapan Mandiri	Jember	-8.36051	113.63459	7	
+LKP NHI	jegolan Rt 4, Rw 12, Tempuran Paron, Ngawi	-7.47209	111.39601	7	
+LKP Putra Harapan	Jalan Pemuda 314, Pati	-6.75482	111.04662	7	
+LKP Data Media	Ketanen Kemasantani, Mojokerto	-7.62118	112.49712	7	
+LKP Cenditama	Jalan Veteran 44, Blitar	-8.10227	112.16827	7	
+LKP Mandiri Entrepreneur Center - LKP MEC	Jl. Raya Jambangan 70, Surabaya	-7.31987	112.71165	7	
+LKP EMC Informatika Rembang	Jl. Pemuda Utara Stadion Krida No.75, Rembang	-6.71660	111.34479	7	
+Lkp Karunia Kandangan	Kandangan Srengat Blitar	-8.08259	112.09471	7	
+LKP Al Munaf	Pakisrejo rt 01 rw 02 Kec. Srengat, Blitar	-8.07813	112.27733	7	
+LKP Buana Computindo Madiun	Jl.Sengkolo No.3 Kel.Josenan Kec.Taman Kota Madiun	-7.65389	111.51649	7	
+LKP Mayor Minor	Jl. Raya Utara Lodoyo Jl. Arjuna, RT.04/RW.01, Jl. Arjuna, R, Blitar	-8.16832	112.21695	7	
+LKP Terra Computer System Kediri	Jalan Balowerti 2 30, Kediri	-7.80925	112.01463	7	
+LKP Smart Computer Situbondo	Jalan Gunung Arju 3, Situbondo	-7.70435	114.01978	7	
+LKP Philadelphia Course Bangkalan	Jalan Teuku Umar 25, Bangkalan	-7.03953	112.74033	7	
+LKP Anugerah Lumajang	Lumajang	-8.21886	113.23160	6	
+LKP Win Institute	Jalan Mutiara 7 4 16, Gresik	-7.34067	112.63487	6	
+LKP LAA Tansa	Jalan A. Yani 01, Ngawi	-7.41505	111.44250	6	
+LKP Efel	Jl. Danau Toba No.83, Jember	-8.15542	113.72043	6	
+Lkp Sylvia	Jember	-8.17774	113.71667	6	
+LKP Saraswangi	Jalan Kalimantan 9, Ponorogo	-7.85880	111.46165	6	
+LKP Nusa Media	Dusun Silirbaru	-8.57340	114.05888	6	
+LKP Nissan Fortuna Kudus	Jalan HOS Cokroaminoto No 81, Kudus	-6.80938	110.85490	6	
+LKP MEC Banyuwangi	Jl. Raya Srono - Pekulo No.9, Krajan, Kebaman, Kec. srono, K	-8.39868	114.26673	6	
+LKP PRINT	Jalan KH Hasyim Asyari 38, Banyuwangi	-8.30827	114.29822	6	
+LKP Kampung Mandarin Muncar Banyuwangi	Nusa Indah, Banyuwangi	-8.47812	114.34658	6	
+Lkp Mega Gemilang	Blitar	-8.10051	112.15610	6	
+lkpfaskho.id	Jl. darmawangsa IV/06 RT/RW 01/02 Kaliwining, Krajan Rambipu, Jember	-8.22236	113.71949	5	
+LKP Kampung Mandarin Muncar Banyuwangi	Nusa Indah, Banyuwangi	-8.48427	114.31405	5	
+LKP Ayu Busono	Jl. Pahlawan No.92, Tulungagung	-8.05147	111.90836	5	
+LKP Mahavidya	Jl. Pulau Serangan No.6, Jembrana	-8.36303	114.63539	5	
+LKP Kampung Inggris Banyuwangi	Dsn Tamanrejo Ds. Wringinrejo kec. Gambiran, Banyuwangi	-8.38951	114.14220	5	
+LKP Pelita Comp	Jalan Manggar 09 RT. 34/05, Malang Kota	-7.95325	112.62880	5	
+Lkp Betarin Caruban	Jalan Panglima Sudirman 109, Madiun	-7.63062	111.52062	5	
+LKP Pandhu dan LPK Modes Pandhu	Blitar	-8.06885	112.18986	5	
+LKP Shinta	Jalan Basuki Rahmat 50, Ngawi	-7.41016	111.44859	5	
+Kursus Stir Mobil dan Komputer LKP GTC	Jl. Lkr. Sragen	-7.41061	111.02444	5	
+LKP Budhiarti CEPU	Jalan Ronggolawe 123, Blora	-7.15042	111.58868	5	
+Lkp Milenium Informatika	Probolinggo	-7.75066	113.22244	5	
+Lkp Shafa	Sukoharjo	-7.61107	110.87319	5	
+LKP Tenses Rambipuji	Jember	-8.20931	113.60625	5	
+LKP Dita Computer	Jalan Delima 12 RT. 12/02, Malang Kabupaten	-7.84934	112.37110	5	
+Lkp Inka Group	Pasuruan	-7.63527	112.89703	5	
+LKP Dibia Nihon Gakun	JL. Ngurah Rai, No. 121, Dauhwaru, Jembrana, 82217	-8.36081	114.63331	5	

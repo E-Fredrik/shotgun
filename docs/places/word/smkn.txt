@@ -1,0 +1,283 @@
+SMKN 4 Probolinggo	Jalan Semeru 1 143, Probolinggo Kota	-7.77495	113.18161	9	
+UPJ DKV SMKN Kasiman	Jln. Wonosari sambeng, Kasiman, Bojonegoro ,Jawa Timur, Indo	-7.13636	111.63188	9	
+SMKN 1 Pagerwojo	Jalan Raya Pagerwojo Ds. Mulyosari Pagerwojo, Tulungagung	-7.99760	111.81770	9	
+SMKN Jateng DI PATI	Jalan Raya Pati-Tlogowungu 5	-6.73073	111.02114	9	
+SMKN 1 Sukapura Kab. Probolinggo	JL.Raya Bromo Kec. Sukapura, Probolinggo	-7.87385	113.06068	9	
+SMKN1 Driyorejo Community	JL. MIRAH DELIMA KOTA BARU DRIYOREJO (KBD) GRESIK	-7.32937	112.63930	9	
+SMKN 3 Jember	Jl. DR. Soebandi No.31, Jember	-8.15189	113.70263	9	
+SMKN 1 Bandung Tulungagung	Jalan Desa Bantengan, Ds. Bantengan, Kec. Bandung, Tulungagung	-8.16990	111.75880	9	
+Smkn 8 Surabaya	Jalan Kamboja 18, Surabaya	-7.25317	112.74580	9	
+SMKN 1 Kismantoro	Jalan Purwantoro-Pakisbaru Km.7, Wonogiri	-7.88987	111.25362	9	
+XI TKJ 1 (SMKN 1 Turen)	Jalan Panglima Sudirman 41, Malang	-8.16875	112.69021	9	
+Smkn 1 Gunem	JL. Gunem-Tegaldowo, Rembang	-6.85318	111.50459	9	
+Smkn 3 Batu	Jl. Terusan Metro Sumberejo, Batu, Indonesia	-7.85222	112.51906	9	
+Smkn 1 Cepu	Jalan SMEA 14A, Srikaton, Balun, Cepu, Kabupaten Blora	-7.16092	111.58772	9	
+SMKN 4 Jember	Jalan Kartini 4, Jember	-8.17030	113.70119	9	
+Smkn Prigen	JL. PECALUKAN, Pasuruan	-7.69460	112.64539	9	
+SMKN 1 Dlanggu Mojokerto	Jalan Jenderal Ahmad Yani 7A, Mojokerto	-7.56166	112.48135	9	
+Smkn 1 Mlarak	JALAN RAYA MLARAK PULUNG, Ponorogo	-7.91115	111.52984	9	
+SMKN 1 Lengkong Nganjuk	Jl Raya Lengkong - Gondang KM 2, Nganjuk	-7.54734	112.07673	9	
+SMKN 1 Jombang	Jalan Dokter Sutomo No.15, Jombang	-7.55220	112.22832	9	
+smknegeri1pasean	Jalan Raya Pasean Dusun Dungendak Desa Tlonto Raja, Pamekasan	-6.89535	113.55933	9	
+SMKN Kalibaru	Banyuwangi	-8.29495	113.98846	9	
+SMKN 1 Gemarang	Jl. Tgp, Madiun	-7.59465	111.74516	9	
+SMKN 1 Kademangan Kab Blitar	Jalan Sadewo 74, Blitar Kabupaten	-8.20531	111.13960	9	
+Aula SMKN 1 Newriver	Jalan Jember 124, Banyuwangi	-8.29549	113.98811	9	
+SMKN 1 Kraksaan	Jalan Tenis 10, Probolinggo Kabupaten	-7.75941	113.41432	9	
+SMKN 1 Slahung_Ponorogo	Jl. Macan Tutul Dukuh Maron Desa Galak Kecamatan Slahung Kab	-8.02345	111.41776	9	
+Smkn Poncol	JL. RAYA GENILANGIT PONCOL, Magetan	-7.71093	111.24660	9	
+Smkn 2 Pamekasan	Jalan Raya Proppo 161, Pamekasan	-7.15084	113.46396	9	
+SMKN 1 Tamanan	Jl. Maesan No.No, Bondowoso	-8.02174	113.81583	9	
+Pramuka Ambalan Rama Sinta SMKN 1 Rejotangan	jl. raya buntaran kecamatan rejotangan, Tulungagung	-8.11784	112.06367	9	
+SMKN 1 Bendo Magetan	Jl. Raya Bendo, Magetan	-7.64571	111.42666	9	
+Smkn Wonosalam	pucang rejo,wonosalam, jombang, jatim	-7.61615	112.19358	9	
+SMKN 1 Pungging	Jl. Raya Trawas, Mojokerto Kabupaten	-7.53443	112.56007	9	
+Smkn 1 Tapen	Jl. HOS Cokroaminoto, Bondowoso	-7.87970	113.91053	9	
+SMKN 1 Panggungrejo	Jl. Protokol, Blitar	-8.25134	112.28022	9	
+SMKN 1 Wringin	JL. RAYA WRINGIN - BONDOWOSO	-7.82629	113.76046	9	
+SMKN 2 Pacitan	Jalan Walanda Maramis 2, Pacitan	-8.20074	111.08711	9	
+SMKN 2 Negara	Jl. Raya Pantai Cupel, Jembrana	-8.36061	114.57156	9	
+SMKN 1 Karanganyar	JL. RAYA GENDINGAN-KARANGANYAR, Widodaren	-7.34204	111.22851	9	
+Smkn 1 Cermee	Jalan Raya Cermee 35, Bondowoso	-7.78120	114.03709	9	
+SMKN 1 Slahung - Ponorogo	\tJalan Macan Tutul, Ponorogo	-8.00159	111.39809	9	
+Smkn 1 Gondang	JL. RAYA GONDANG LENGKONG, Nganjuk	-7.53760	111.98711	9	
+SMKN 1 Kwanyar	Unnamed Road, Bangkalan	-7.12920	112.88103	9	
+Akuntansi Smkn Rengel	Jl. Kalisat No.5, Tuban	-7.05394	112.03367	9	
+SMKN Palang	Jalan Raya Gresik RT.3/RW.3 Tambakrejo, Tuban	-6.89927	112.14769	9	
+Sekretariat PPDB SMKN Kartojarjo	Jl. Karasan, Magetan	-7.53475	111.48016	9	
+Ruang OSIS SMKN 1 Bondowoso	Jalan HOS Cokroaminoto 110, Bondowoso	-7.91834	113.83827	9	
+Smkn 1 Kanor Bojonegoro	Jl. Raya Ds. Sumberwangi kec.Kanor, Bojonegoro	-7.10878	112.03078	9	
+SMKN 1 Plosoklaten Kabupaten Kediri	Jalan Pare 9, Kediri	-7.83588	112.17623	9	
+Ruang SKI SMKN 6 Surabaya	Jl. Margorejo No.76, Surabaya	-7.31517	112.73997	9	
+SMKN 1 Tlogosari	JL. RAYA PAKISAN TLOGOSARI BONDOWOSO	-7.99086	113.92177	9	
+Smkn 1 Kebonsari	JL. RAYA KEDONDONG, Madiun	-7.71580	111.49121	9	
+SMKN 1 Sepulu	Jl. Raya Sepulu No.89 A, Bangkalan	-6.89696	112.96062	9	
+SMKN 1 Suboh	Jalan Raya Besuki 5, Situbondo	-7.73526	113.72625	9	
+Smkn Widang	JL. RAYA DESA MRUTUK WIDANG, Tuban	-7.01251	112.14428	9	
+SMKN 1 Pacitan	Jalan Letjen Suprapto 53, Pacitan	-8.20350	111.09295	9	
+SMKN 2 Boyolangu Tulungagung	Jalan Ki Mangun Sarkoro VI/1, Tulungagung	-8.07500	111.90189	9	
+SMKN 1 Duduksampeyan	Jl. Ds. Jetek-Sumari, Duduksampeyan, Gresik	-7.16987	112.53494	9	
+Smkn 1 Purwoasri	DS. MRANGGEN, PURWOASRI (EX. TERMINAL PURWOASRI), Kediri Kabupaten	-7.82000	112.17970	9	
+SMKN 2 Tegalsari	Jl. Achmad Musayyidi No.2 Karangdoro Tegalsari	-8.42264	114.10197	9	
+SMKN 1 Slahung	Jln.Macan Tutul Dusun Maron Ds.Galak Kec.Slahung Kab.Ponorog	-7.86807	111.38697	9	
+SMKN 3 Buduran (Perkapalan) Sidoarjo	Jalan Jenggolo 1B, Sidoarjo	-7.43445	112.72315	9	
+Tkj Smkn 1 Sine	JALAN RAYA TULAKAN-SINE KM 05, Ngawi	-7.48304	111.17306	9	
+SMKN Klakah	Jl. Raya Randuagung No.17, Lumajang	-8.02164	113.25938	9	
+SMKN 9 Malang	Jl. Sampurna No.1, Malang Kota	-7.98176	112.68733	9	
+Smkn 1 Wonogiri	JL. ARJUNA VI, WONOKARTO, WONOGIRI	-7.80019	110.91657	9	
+Smkn 2 Sukoharjo	JLN. SOLO-WONOGIRI, Sukoharjo	-7.70499	110.85172	9	
+OSIS SMKN 1 Nganjuk	Jalan Dr Soetomo 66, Nganjuk	-7.60512	111.89362	9	
+Smkn Sugihwaras	JL. RAYA SUGIHWARAS - PANEMON	-7.29840	111.94749	9	
+SMKN 1 Trowulan	Jl. Mawar No.1, Mojokerto	-7.55191	112.39059	9	
+Smkn 1 Gending	SUMBERKERANG GENDING, Probolinggo	-7.80560	113.30209	9	
+SMKN 5 Jember	Jl. Brawijaya No.55, Jember	-8.19609	113.63700	9	
+Smkn 1 Tanjunganom	Jalan Kartini 1, Nganjuk	-7.62520	112.01984	9	
+SMKN 1 Pakem	JL. RAYA PAKEM, Bondowoso	-7.85973	113.74809	9	
+SMKN7	Jalan Pawiyatan 2, Surabaya	-7.25127	112.73129	9	
+IKA SMKN 1 Robatal	Jalan Raya Robatal 77, Sampang	-6.99970	113.29449	9	
+SMKN 2 Kediri	Jl. Veteran No.5, Kediri Kota	-7.81132	112.00067	9	
+SMKN 1 Trenggalek	Jalan Brigjen Sutran No.3, Trenggalek	-8.05571	111.71836	9	
+Alumni SMKN Tegalsari	Jalan KH Abdul Majid 9, Banyuwangi	-8.42248	114.15668	9	
+BKK SMKN 2 Sukorejo	Jalan Sukorejo Bangil KM/2, Pasuruan Kabupaten	-7.42278	112.71600	8	
+Smkn 2 Ngawi	Ngawi	-7.43236	111.46513	8	
+Smkn 2 Turen	Jalan Gatot Subroto 69, Malang Kabupaten	-8.17817	112.68839	8	
+SMKN 1 Tlogosari		-8.01777	113.95259	8	
+SMKN 1 Pagerwojo	Tulungagung	-8.00281	111.81828	8	
+Smkn 1 Tanggul Jember (Smea)	Jalan P B Sudirman 133, Jember	-8.16446	113.70614	8	
+SMKN 1 Purwosari	Pasuruan	-7.76770	112.74831	8	
+SMKN 1 Pitu	Ngawi	-7.37413	111.37043	8	
+Smkn 1 Pasean	DSN. DUNGENDAK - TLONTORAJA, Pamekasan	-6.90316	113.56924	8	
+SMKN 4 Negara	jl nusasari beach, Jembrana	-8.28634	114.50603	8	
+SMKN 8 Jember	Jalan Pelita 17, Jember	-8.21080	113.45071	8	
+Smkn 2 Situbondo	Jalan Sucipto 163, Situbondo	-7.69051	114.01040	8	
+Perpustakaan Medaliku SMKN Kudu	Jalan Raya, Jombang	-7.42887	112.28813	8	
+Smkn 2 Kraksaan	JL. DIPONEGORO NO.5, Probolinggo	-7.76460	113.42120	8	
+Smkn 1 Tlanakan	JL. RAYA TLANAKAN	-7.20740	113.43710	8	
+SMKN 1 Kalianget Official	Jl. By Pass Kertasada, Sumenep	-7.03401	113.90775	8	
+Smkn1ce Kingdom	JL. ALAS JURIT KEC. CERME, Gresik	-7.23386	112.56100	8	
+Guru di SMKN 2 Donorojo, Pacitan	Jl. Raya Punung-Pantai Klayar, Kilometer 15 Kalak, Pacitan	-8.19150	110.93172	8	
+SMKN Kare Kampus	JL. RAYA DESA MORANG, Kare	-7.67407	111.70311	8	
+Smkn 1 Omben	Jl. Raya Sogian, Jesabeh, Sogiyan, Omben, Kabupaten Sampang,	-7.14504	113.30960	8	
+Smkn 1 Proppo	RAYA BILLAAN PROPPO	-7.13930	113.42059	8	
+SMKN 1 Lengkong		-7.53689	112.05892	8	
+SMKN 1 Wirosari	Jl. Gajah Mada No.144, Grobogan	-7.08137	111.10250	8	
+SMKN 1 Kepanjen	Jl, Malang Kabupaten	-8.14267	112.58578	8	
+Bisnis Center SMKN 1 Wonoasri	Jalan Panglima Sudirman 1, Madiun	-7.54857	111.65094	8	
+Smkn 1 Negara	Jembrana	-8.34140	114.62155	8	
+Smkn 1 Grujugan	Jalan Raya Grujugan 12, Bondowoso	-7.97590	113.82700	8	
+SMKN 1 Purwoasri	Jalan Raya Mranggen, Nganjuk	-7.65306	112.09543	8	
+SMKN 1 Purwoasri	Jalan Raya Mranggen, Nganjuk	-7.64741	112.09928	8	
+Smkn 1 Banyuputih	JL. KH. AHMAD ZAINI DAHLAN BINDUNG SUMBERANYAR BANYUPUTIH, Situbondo	-7.79950	114.32269	8	
+Smkn 1 Sooko Kabupaten Mojokerto	Jalan R A Basuni 9, Mojokerto	-7.50261	112.42275	8	
+Smkn 5 surabaya	Jalan Mayjen Professor Dr Moestopo 81, Surabaya	-7.26690	112.76295	8	
+EDOTEL SMKN 1 Buduran Sidoarjo	Jalan Jenggolo 1, Sidoarjo	-7.43426	112.72185	8	
+SMKN 2 Sampang	Jalan Syamsul Arifin, Sampang	-7.20251	113.24543	8	
+SMKN 2 Singosari	Jl. Raya Perusahaan No.20, Malang Kabupaten	-7.91391	112.64087	8	
+SMKN Darul Ulum Muncar Banyuwangi	Jl. KH. Askandar KM 2 Wringinputih – Muncar, Banyuwangi	-8.48066	114.33463	8	
+Smkn Jumantono	JURUG, Karanganyar	-7.65316	110.99922	8	
+Smkn 1 Kediri	Jalan Veteran 9, Kediri	-7.81160	111.99760	8	
+SMKN Darul Ulum Muncar	BERASAN, MUNCAR, Banyuwangi	-8.48174	114.33350	8	
+Ruang 2 SMKN 10 SBY	Jalan Keputih, Surabaya	-7.29273	112.80164	8	
+LumeMango Sago - SMKN 10 Surabaya	Jl. Keputih Tegal No.54, Surabaya	-7.29273	112.80164	8	
+Smkn Ihya' Ulumudin Singojuruh	Jl. KH. Abdullah Hasbullah No.8, Banyuwangi	-8.29323	114.24594	8	
+SMKN 1 Lamongan	Jalan Panglima Sudirman 70, Lamongan	-7.11340	112.42015	8	
+SMKN 2 Bondowoso	Jl. Ahmad Yani No.48, Bondowoso	-7.92012	113.81828	8	
+SMKN 1 Cerme Gresik	Jl. JURIT Kec. Cerme, Gresik	-7.23410	112.56139	8	
+Smkn 1 Bangkalan	Jalan Kenanga 4, Bangkalan	-7.03379	112.74400	8	
+SMKN 4 Bojonegoro	Jalan Raya Surabaya, Bojonegoro	-7.18078	111.90800	8	
+Smkn2 turen Kelautan	turen, Malang	-8.16474	112.69328	8	
+Smkn 1 Jatiroto	JL. RAYA JATIROTO JANGAN JATIROTO, Wonogiri	-7.88235	111.10361	8	
+SMKN 1 Sambeng	Jalan Raya Pasarlegi 1, Lamongan	-7.28700	112.22076	8	
+Smkn 1 Gempol	Pasuruan	-7.61850	112.68810	7	
+Smkn 13 Malang	Jalan Perumahan Bukit Cemara Tidar A/25, Malang	-7.94248	112.57925	7	
+SMKN 1 Jiwan Kota Madiun	Jiwan, Madiun	-7.62350	111.52110	7	
+Smkn 1 Sooko Mojokerto	RA Basuni, Mojokerto	-7.48653	112.42719	7	
+SMKN 1 Sumenep	Jl. Trunojoyo No.298, Sumenep	-7.04497	113.84526	7	
+SMKN 1 Badegan	Jl. Suyudono No.1, Ponorogo	-7.87666	111.34222	7	
+Smkn 1 Labang	jL.raya Labang	-7.13076	112.77395	7	
+Smkn 10 Malang	Jl.Raya Tlogowaru Kec.kedungkandang Malang	-8.03683	112.65439	7	
+SMKN 1 Surabaya	Jalan SMEA 4, Surabaya	-7.30564	112.73392	7	
+SMKN 2 Jember	Jalan Tawangmangu 59, Jember	-8.15537	113.72859	7	
+SMKN 3 KIMIA MADIUN	Jl. Mayjend Panjaitan, No. 20A, Madiun	-7.65199	111.52879	7	
+Edotel Sigma Smkn 1 Bojonegoro	Jalan Panglima Polim 50, Bojonegoro	-7.15979	111.87875	7	
+Smkn Ngasem	Jalan Raya Ngasem 183, Bojonegoro	-7.18110	111.86250	7	
+Smkn 1 Trowulan	Trowulan, Mojokerto	-7.55219	112.37775	7	
+Satuan OSIS SMKN 6 Malang	Jalan Ki Ageng Gribig 26, Malang	-7.98171	112.66212	7	
+Smkn 1 Gempol	Jalan Dau darmorejo Kepulungan Gempol/Pasuruan	-7.58856	112.70512	7	
+Rizky SMKN 1 PANJI	Bletok, KECAMATAN BUNGATANG, Situbondo	-7.70139	114.00401	7	
+SMKN 11 Surabaya	Jl.Siwalankerto, Surabaya	-7.34076	112.74110	7	
+Gudep Smkn 3 Pacitan	Jalan Letjen Suprapto 53, Pacitan	-8.20350	111.09295	7	
+Smkn Tempursari	Jalan Raya Tempursari, Lumajang	-8.29528	112.95410	7	
+Smkn 1 Rejotangan	Jl. Buntaran, Kecamatan Rejotangan	-8.10980	112.03959	7	
+SMKN 2 Blitar	Jl Tanjung 111 Blitar	-8.10021	112.14735	7	
+Perpustakaan SMKN 1 Glagah Banyuwangi	Jl Kuntulan No 1, Banyuwangi, East Java	-8.21598	114.34425	7	
+PMR Wira SMKN 2 Kediri	Jalan Veteran 5, Kediri	-7.81149	112.00085	7	
+SMKN 2 Wonogiri	Jalan Raya Wonogiri - Ponorogo KM.3	-7.93463	110.98423	7	
+Smkn 1 Sooko	Jl. Raya Pulung Sooko, Kecamatan Sooko	-7.90941	111.65859	7	
+Ruang Guru Smkn 1 Sooko	Jl Raya Pulung Sooko, Kecamatan Sooko	-7.90963	111.65910	7	
+Tsm Smkn 1 Slahung - Ponorogo	Jl. Macan Tutul, Galak, Kec. Slahung, Kabupaten Ponorogo, Ja, Kecamatan Slahung	-8.01065	111.42194	7	
+Smkn 2 Bangkalan	JL. HALIM PERDANA KUSUMA, Bangkalan	-7.04790	112.75510	7	
+SMKN 1 Doko	Jl. Pahlawan, Desa Resapombo, Kec. Doko, Blitar	-8.04934	112.41835	7	
+Lsp P1 SMKN 1 Baureno	Jalan Raya Jurusan Kepohbaru 258, Bojonegoro	-7.13130	112.10529	7	
+Smkn 1 Jatirejo	JL. RAYA SUMENGKO JATIREJO, Mojokerto	-7.58267	112.42283	7	
+Smkn 2 Lamongan	JL. Veteran, Lamongan	-7.11553	112.42332	7	
+Alumnus Smkn 1 Boyolangu Tulungagung 2004	Jalan Ki Mangunsarkoro VI/3, Tulungagung	-8.07938	111.90282	7	
+infokesiswaan_smkn1semen	Jalan Agrowilis No. 78, Kecamatan Semen, Kediri	-7.82864	111.97993	7	
+infokesiswaan_smkn1semen	Jalan Argowilis 78, Kediri	-7.82950	111.97243	7	
+Smkn 1 Gempol	Jln Dau darmorejo Kepulungan Gempol/Pasuruan	-7.55527	112.70579	7	
+SMKN 4	Jl. Kranggan No.81-101, Surabaya	-7.25632	112.73025	7	
+SMKN 2 Probolinggo	Jl. Mastrip No.153, Probolinggo	-7.77160	113.21391	7	
+Smkn 1 Kwanyar	Jl. Jokotole, Somor koneng, Kwanyar, Bangkalan, Madura	-7.15956	112.85468	7	
+Ruang OSIS SMKN 2 Wonogiri	Jalan Raya Wonogiri 22	-7.81583	110.95151	7	
+Smkn 1 Sumberasih	JL. BRAWIJAYA 78 SUMBERASIH, Probolinggo	-7.75094	113.15662	7	
+Smkn Poncol	JL. RAYA GENILANGIT PONCOL, Magetan	-7.71100	111.24619	7	
+Program Studi Tata Boga / Culinary SMKN 2 Boyolangu	Jalan Ki Mangunsarkoro VI/3, Tulungagung	-8.07500	111.90189	7	
+Program Studi Tata Boga / Culinary SMKN 2 Boyolangu	Jalan Ki Mangunsarkoro VI/3, Tulungagung	-8.08187	111.90163	7	
+SMKN 1 Bulukerto	Bulukerto, Wonogiri	-7.77977	111.23485	7	
+SMKN 1 Sambirejo	Jl. Raya Sragen - Balong No.KM	-7.48945	111.08430	7	
+Smkn 1 Tapen	Jl. HOS Cokroaminoto, Bondowoso	-7.87450	113.90639	7	
+Smkn 2 Batu	Jalan Raya Pandanrejo 39A, Batu	-7.86460	112.54021	7	
+Smkn 1 Sumber, logede	Sumber	-6.83263	111.29465	7	
+SMKN Tambakboyo	Jl. Raya Sawir-Merkawang No.9, Tuban	-6.80574	111.86883	7	
+SMKN 1 Arosbaya	Jl. Raya Arosbaya No.1, Bangkalan	-6.94401	112.83136	7	
+SMKN 3 Bondowoso	Jl. Santawi No.96A, Bondowoso	-7.92945	113.81769	7	
+Smkn 7 Jember	Jalan Panglima Besar Sudirman 16, Jember	-8.11242	113.37226	7	
+Bd Smkn 1 Udanawu	Slemanan Udanawu, Blitar Kabupaten	-8.00494	112.06992	7	
+Smkn 1 Mojoanyar	JL.DUSUN WONOAYU DESA KEPUH ANYAR KECAMATAN MOJOANYAR, Mojokerto	-7.47181	112.47574	7	
+SMKN 1 Purwosari_Official	Jalan Raya Purwosari 1, Pasuruan	-7.77397	112.74442	7	
+Smkn 1 Wonogiri	JL. ARJUNA VI, WONOKARTO, WONOGIRI	-7.81220	110.91769	7	
+Orange Smart Business SMKN 4 Madiun	Jl. Mastrip No.27, Madiun Kota	-7.63223	111.52966	7	
+Smkn 1 Sumberasih	Jalan Brawijaya 23, Probolinggo	-7.75183	113.15688	7	
+SMKN 1 Ngambon	Bojonegoro	-7.29681	111.72385	7	
+SMKN 1 Sidoarjo	Jl. Monginsidi, Sidoarjo	-7.45211	112.72349	7	
+Smkn 1 Pungging Mojokerto	Mojokerto Kabupaten	-7.51674	112.55003	7	
+SMKN 1 Tanjung Anom - Nganjuk	Nganjuk	-7.61640	112.02088	7	
+Smkn 1 Kademangan	jl sadewo no 1 Kademangan Blitar	-8.14300	112.13921	7	
+Tkro Smkn1 Sine	Jl. Tulakan - Sine Km. 05, Kec. Sine, Kab. Ngawi	-7.47332	111.16847	7	
+Smkn Winongan	Jl. Raya Mendalan Winongan, Bandaran, Winongan, Pasuruan, Ja	-7.72330	112.93997	7	
+Pasmaningan SMKN 7 Malang	Jl. Satsui Tubun Gg IV, Malang	-8.02195	112.62374	7	
+kelas XII jb 2 Smkn 4 Madiun	Jalan Mastrip 27, Madiun	-7.63273	111.52970	7	
+SMKN 3 Malang	Jl. Surabaya No.1, Malang Kota	-7.96710	112.61913	7	
+Alumni SMKN 1 Nglegok	Jalan Penataran 1, Blitar	-8.04106	112.21672	7	
+Smkn 1 Ampelgading	JL. KLAMPIS IRENG RT.2 RW.1, Malang Kabupaten	-8.22980	112.88680	7	
+Smkn 1 Pungging Mojokerto	Mojokerto Kabupaten	-7.51236	112.56049	7	
+Smkn Bandar	RAYA BANDAR - PACITAN	-7.99720	111.26360	7	
+BKK SMKN 10 Malang	Jalan Tlogowaru, Malang Kota	-8.03402	112.64660	7	
+Sekolah Tercinta SMKN 1 KAMAL	Jalan Raya Telang 3, Bangkalan	-7.12560	112.71442	7	
+SMKN 1 Pelayaran Kalipuro	Jl. Denpasar No.17X, Banyuwangi	-8.17175	114.36501	7	
+Smkn Gudo Jombang	Gudo	-7.61620	112.17561	7	
+Smkn 1 Kebonsari	JL. RAYA KEDONDONG, Madiun	-7.71470	111.48460	7	
+Smkn Gudo Jombang	Jombang	-7.62832	112.18845	7	
+SMKN 1 Donorojo	Perumahan Pepabri 13, Bogor Kabupaten	-8.10289	111.00023	7	
+Smkn 1 Jabon	Jalan Bhayangkari 1 Juwet Kenongo Porong, Sidoarjo	-7.55500	112.72797	7	
+SMKN 2 Tuban	Kebonsari Gg. I No.661, Tuban	-6.90458	112.06635	7	
+Smkn 1 Jetis	Jalan Raya Notulebaic, Mojokerto Kabupaten	-7.40255	112.45330	7	
+SMKN 1 Kota Madiun	Jalan MH.thamrin, Madiun	-7.62862	111.53313	6	
+Smkn 1 Blora	Jl.Gatot Subroto, Blora	-6.96200	111.39829	6	
+Smkn 1 Wonorejo	JL. PP. TERPADU AL-YASINI KLUWUT WONOREJO, Pasuruan	-7.68560	112.82301	6	
+Smkn 1 Wonorejo	JL. PP. TERPADU AL-YASINI KLUWUT WONOREJO, Pasuruan	-7.69576	112.82309	6	
+Smkn 1 Jabon	Jalan Bhayangkari 1, Sidoarjo	-7.54128	112.69808	6	
+Smkn 1 Situbondo	Situbondo	-7.73153	114.01158	6	
+Smkn Sekar	RAYA MIYONO, Bojonegoro	-7.39711	111.73138	6	
+SMKN 2 Karanganyar	Jl. Yos Sudarso, Karanganyar	-7.59054	110.95047	6	
+SMKN 1 Kalipuro - Angkatan 3	Jalan Denpasar 17, Banyuwangi	-8.17134	114.36494	6	
+SMKN 2 Blitar - Eskada	Jalan Tanjung 111, Blitar	-8.09871	112.14496	6	
+STM Pembangunan - Stemba / SMKN 5 Surabaya	Jalan Prof Dr Mustopo 167, Surabaya	-7.26645	112.76869	6	
+Smkn 1 Mejayan	Madiun	-7.64499	111.53065	6	
+SMKN 1 Nawangan	Jl. Jend. Sudirman No.3, Pacitan	-7.94753	111.18842	6	
+SMKN 1 Maesan	sumbersari, Bondowoso	-8.03749	113.78907	6	
+Ruang Administrasi SMKN 1 Madiun	Jalan Thamrin 1, Madiun	-7.62471	111.53308	6	
+Bengkel Otomotif SMKN Pasirian	Jl. Raya Condro - Pasirian - Lumajang	-8.22531	113.13209	6	
+Smkn 1 Plupuh	JL. RAYA SAMBIREJO, Plupuh	-7.43130	110.88271	6	
+Smkn 1 Blora	Jl.Gatot Subroto, Blora	-6.96589	111.37602	6	
+SMKN 1 Kras	Blitar Kabupaten	-7.98915	111.95733	6	
+Smkn 11 Malang	Jalan Teluk Pelabuhan Ratu 1, Malang	-7.92684	112.65112	6	
+Smkn Pringkuku	DESA NGADIREJAN, KEC. PRINGKUKU, KAB. PACITAN	-8.16660	111.05489	6	
+Smkn Puspo Pasuruan	Jalan Raya Puspo 5, Pasuruan Kabupaten	-7.82565	112.86604	6	
+Smkn 11 Malang	Jalan Teluk Pelabuhan Ratu 1, Malang	-8.00644	112.61037	6	
+SMKN 1 Dlanggu	Jalan Jendral Ahmad Yani No.17 Kedunglengkong, Mojokerto Kabupaten	-7.55164	112.48010	6	
+SMKN 6 Jember	tanggul, Jember	-8.16667	113.43301	6	
+Theater SMKN 1 Purwodadi	Jalan Diponegoro 18, Grobogan	-7.09902	110.91305	6	
+Sanggar Pramuka SMKN 2 Jember	Jl. Tawang Mangu No.59, Jember	-8.15446	113.72639	6	
+Smkn 1 Lamongan	Jalan Jenderal Sudirman 96, Lamongan	-6.89766	112.23759	6	
+Smkn 1 Sidayu Gresik	JL. RAYA WADENG SIDAYU GRESIK	-6.96240	112.51099	6	
+Smkn 1 Kedawung	BENDUNGAN KEDAWUNG, Sragen	-7.49340	111.02129	6	
+SMKN 2 Lamongan	Veteran, Lamongan	-7.12096	112.42220	6	
+Smkn 1 Sumberwringin	JL. BATA INDAH, Bondowoso	-7.95682	114.00096	6	
+Smkn 1 Wonomerto	JL. SUKAPURA WONOMERTO, Probolinggo	-7.82320	113.15079	6	
+SMKN 4 Negara	Desa Nusasari, Kec. Melaya, Kab. Jembrana - Bali	-8.27336	114.50070	6	
+Perisai Diri SMKN 2 Jember	Jalan Tawangmangu 59, Jember	-8.15278	113.72658	6	
+Smkn Ngraho	JL. RAYA 613 NGRAHO, Bojonegoro	-7.23884	111.54288	6	
+BKK SMKN 1 Purwodadi	Jl. Pangeran Diponegoro No.24, Grobogan	-7.10342	110.91309	6	
+SMKN 3 Jombang	Jalan Pattimura, Jombang, East Java	-7.55486	112.22636	6	
+SMKN 1 Sumenep	Jalan Trunojoyo 298, Sumenep	-7.02476	113.85442	6	
+SMKN 1 Tulungagung	Jl.Raya Boyolangu km 5, Tulungagung	-8.10437	111.91994	5	
+Smkn 2 Surabaya	Surabaya	-7.30912	112.71622	5	
+SMKN 1 Jenangan	Jl. Niken Gandini No.98, Ponorogo	-7.85131	111.50157	5	
+Smkn 1 Gondang	JL. TUNJUNGAN - GONDANG KM 3, Sragen	-7.41950	111.10471	5	
+Smkn 1 Gending	SUMBERKERANG GENDING, Probolinggo	-7.80525	113.30194	5	
+Smkn 1 Kismantoro	JALAN RAYA PURWANTORO - PAKISBARU KM-7, Wonogiri	-7.89240	111.25079	5	
+SMKN 6 Jember	tanggul, Jember	-8.16502	113.44569	5	
+Smkn 1 Bringin	SIDOKERTO-BRINGIN, Ngawi	-7.42358	111.57900	5	
+Info Smkndu	JL. KH. ASKANDAR KM.2 WRINGINPUTIH, Banyuwangi	-8.48123	114.33229	5	
+Smkn 1 Sukapura Kampus 2	Probolinggo	-7.91887	112.97981	5	
+Alumni SMKN Tegalsari	Jalan KH Abdul Majid 9, Banyuwangi	-8.42730	114.15540	5	
+Lapangan SMKN 1 Plosoklaten	Kediri Kabupaten	-7.83596	112.17563	5	
+Lab multimedia smkn11 surabaya	Siwalan kerto , surabaya	-7.33890	112.74593	5	
+Smkn 1 Kota Mojokerto	Mojokerto	-7.46904	112.45721	5	
+Arsitek Muda SMKN 1 Kemlagi	Jl. Pakutomo, Mojokerto Kabupaten	-7.40385	112.36257	5	
+Smkn 1 Kota Mojokerto	Mojokerto	-7.45482	112.45131	5	
+SMKN 2 Trenggalek	Jl. Ronggo Warsito Gg. Sidomukti No.1, Trenggalek	-8.05605	111.71355	5	
+Teknik Listrik Smkn 5 Surabaya	Jalan Prof Dr Mustopo 169, Surabaya	-7.26659	112.76910	5	
+Smkn 1 Tambelangan	JL.DESA PAO BAWANG, Sampang	-7.04380	113.17709	5	
+Smkn 11 Surabaya Eco School	Jalan Siwalankerto Permai 1A, Surabaya	-7.34012	112.73876	5	
+Masjid SMKN 2 Bagor	desa selorejo, Nganjuk	-7.57836	111.86970	5	m
+SMKN 5 Pasti Jawara	Jalan Mayjen Prof Dr Moestopo 184, Surabaya	-7.26402	112.75578	5	
+SMKN 1 Gondang	JL. Tunjungan - Gondang Km 3, Gondang, 57254 Gondang, Sragen	-7.40809	111.10403	5	
+warunge mb' nia depan SMKN 2 Kraksaan	jln diponegoro depan SMKN 2 Kraksaan, Probolinggo	-7.76476	113.41550	5	f
+SMKN 3 Boyolangu	jl. Mayor Sujadi timur, Tulungagung	-8.07893	111.92741	5	
+Smkn 3 Sampang	Sampang	-7.31047	113.21100	5	
+Smkn Jenawi	JL RAYA BALONG- SRAGEN KM 3,5 JENAWI, Ngargoyoso	-7.61330	111.18410	5	
+Smkn 1 Gerih	RAYA GENENG - KENDAL, Ngawi	-7.52035	111.37267	5	
+Masjid Baitul Ilmi SMKN 6 Surabaya	Jl. Margorejo No.76, Surabaya	-7.31656	112.74104	5	m
+Aula SMKN 1 plosoklaten	jl.pare-wates sumberagung, Kediri	-7.83608	112.17488	5	

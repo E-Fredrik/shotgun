@@ -1,0 +1,44 @@
+Kolektive Coffee and Eatery	Jl. Sultan Agung No.99, Jember	-8.31342	113.41985	9	c
+Pondok Pesantren Ngashor	Jl. Mayangan Jl. Jatiagung No.3, Jember	-8.31786	113.40099	9	
+Kecamatan Gumukmas	Jalan Ahmad Yani 206, Jember	-8.30604	113.40205	9	
+GGM Hotel	Jl. R.A. Kartini No.159, Jember	-8.31093	113.40475	9	
+Bakso Hadirin Krebet	Jl. R.A. Kartini, Jember	-8.30263	113.40038	9	f
+Masjid Imamuddin	Jl. R.A. Kartini, Jember	-8.30700	113.40215	9	m
+Bakso Geol	Jl. Stand Ps. Gumukmas, Jember	-8.31803	113.41705	9	f
+Warung Ndeso Make	Jl. Lumajang - Jember	-8.31367	113.40851	9	f
+TK Sunan Ampel Gumukmas	Jl. R.A. Kartini No.220, Jember	-8.30936	113.40389	9	
+TK Ria	Jl. Raya Puger No.01, RT.02/RW.03, Jember	-8.31735	113.41679	9	
+SD Negeri Gumukmas 01	Jalan Ahmad Yani 220, Jember	-8.31131	113.40479	9	
+Sekawan Motor Gumukas	Jl. R.A. Kartini No.92, Jember	-8.31467	113.41188	8	
+Terang Bulan Pitulas	Jl. Garuda, Jember	-8.31682	113.41766	8	f
+UPTD Puskesmas Gumukmas	Jl. Raya Puger No.23, Jember	-8.31804	113.41676	8	
+AFC Agus Fried chicken	Jl. Raya Puger, Jember	-8.31678	113.41704	8	f
+Murni Jaya Motor	Jalan Puger, Jember	-8.31596	113.41714	8	
+Alfamart Gumukmas	Jl. Lumajang - Jember	-8.31523	113.41406	7	s
+Omah Djamu Gumukmas	Jember	-8.31145	113.40672	7	h
+Pondok Pesantren Ngashor	jatiagung, Gumuk MAS	-8.31332	113.40092	7	m
+Pondok Pesantren Salafiyah As Sholihin	Jl. R.A. Kartini No.220, Kebonan, Kecamatan Gumukmas	-8.31175	113.40685	7	
+Masjid Besar AL-ASy'ARI, Gumuk Mas, Jember	Gumuk Mas, Jember	-8.31333	113.41618	7	m
+Smk Minqu Gumukmas	Jalan Mayangan 3, Jember	-8.31800	113.40044	7	
+Pertelon Gumukmas	Jember	-8.31584	113.41713	7	c
+Martabak KPK Gumukmas	Jember	-8.31472	113.41847	6	f
+Indomaret Gumukmas	8f8da22461836cb, Jember	-8.31571	113.41726	6	s
+Kantor Kecamatan Gumukmas	Jl. R.A. Kartini No.206, Jember	-8.30942	113.40375	6	
+Warung Es Setrup Mbak Watini	jln raya puger, Jember	-8.31630	113.41736	6	c
+Masjid An Nur	Jl. Garuda, Jember	-8.31714	113.41821	6	m
+Pasar Menampu Gumukmas	Jember	-8.31662	113.41778	6	f
+SMP Negeri 1 Gumukmas	Jl. Mayangan No.2, Jember	-8.31740	113.40289	6	
+Warung Ayam Bakar Bu Panto	Jl. Garuda, RT.1/RW.1, Jember	-8.31741	113.41933	5	f
+PASIR Lumajang	Gumukmas Jember	-8.31576	113.41544	5	c
+Boss Bangkel Jaya Tunggal	Jember	-8.31564	113.41740	4	
+Musholla Al-Hidayah	Jember	-8.31138	113.40768	4	m
+SMP Minqu Gumukmas	Jl. Jatiagung, Jember	-8.31813	113.40095	4	
+SDN Menampu 3	Jember	-8.31860	113.41657	4	
+Can Are Rock Coffee Lovers	Jl. R.A. Kartini, Jember	-8.31491	113.41232	3	c
+SMP dan SMK Plus Bustanul Maarif	Unnamed Road, Jember	-8.31280	113.41019	3	
+Chandra Motor	Jl. Garuda, Jember	-8.31734	113.41682	3	
+Axel Fi Garage	Jl.Selatan Pasar No.75, Jember	-8.31695	113.41830	3	
+Ikhlas Beramal	Jalan Mayangan 2, Jember	-8.31781	113.40111	3	
+Jual Kembang Api	Jl. R.A. Kartini, Jember	-8.30220	113.40049	3	
+MI Al-Huda	Jln.Badarruddin, RW.001, Jember	-8.31435	113.41841	3	
+Sepeda listrik uwinfly gumukmas	Lampu merah, Jember	-8.31578	113.41703	3	

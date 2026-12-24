@@ -1,0 +1,5 @@
+Pt.bgs Gempol Pasuruan,jawa Timur	Pasuruan	-7.56550	112.71808	8	
+" Bgs Jaya Gypsum "	Dusun Nagasari, Desa Palengaan Laok, Kecamatan Palengaan	-7.05334	113.39825	7	
+Bgskinpusat.malang	Jalan Tanjung Putpayudha III 4, Malang	-7.98814	112.61529	5	
+Warkop BGS	Jl. Mastrip No.RT.4, RW.1, Tulungagung	-8.09432	111.90837	5	c
+BGS Musik	Perumahan dua permata 2 blok A1-07, Sidoarjo	-7.38806	112.57983	5	

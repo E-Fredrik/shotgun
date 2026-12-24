@@ -1,0 +1,26 @@
+SMAN 1 Purwoasri	Jln. Pahlawan Desa Ketawang Kecamatan Purwoasri, Kediri	-7.66509	112.11900	9	
+Institut Agama Islam Badrus Sholeh	Jl. Purwoasri No. 86 Purwoasri Kediri	-7.66254	112.11687	9	
+PT. Surya Inti Beton	Jalan Raya 124, Kediri Kabupaten	-7.66751	112.11906	9	
+Ayam Panggang Kediri	Jalan Raya 23, Kediri	-7.66204	112.10812	9	f
+Pasar Legi Ketawang	Jl. Pahlawan No.121, Kediri	-7.66282	112.11768	8	
+Yasin Meubel	Jl. Raya Mojokerep, RT.1/RW.1, Kediri Kabupaten	-7.66801	112.11875	8	
+NR Wash	Kediri	-7.66207	112.11817	8	
+Tawang Jaya Mbak Yani	Wonotengah, Kediri Kabupaten	-7.66063	112.11407	7	s
+BONAFIDMART Ketawang	Jl. Pahlawan 121 Ketawang, Kabupaten Kediri	-7.66248	112.11674	7	
+Omah Santri Ngisor Pring Kudu Jantok Purwoasri Kediri 64154	Omah Ngisor Pring Kudu, Kecamatan Purwoasri	-7.66661	112.11050	7	
+Aisfa Mart	Jalan Manggis RT.06 RW.01, Kecamatan Papar	-7.67222	112.11826	7	
+Omah Gubuk Sinau	Puhjajar, Kecamatan Papar	-7.67118	112.11311	7	
+Bank BRI UNIT Ketawang	Desa Ketawang, Kediri	-7.66227	112.11620	7	a
+PP Tahfidhul Qur'an Al hikmah Purwoasri Kediri	Purwoasri Kediri Jatim	-7.66254	112.11687	6	
+Emte Accu	Jalan Kawi 43, Kediri	-7.66416	112.11691	6	
+Bakso SR2	Jalan Raya, Kediri Kabupaten	-7.66870	112.11971	6	c
+Kedai Froz Indonesia	Jalan Raya 23, Kediri	-7.66204	112.10812	6	f
+Delta Media Computer	Jl. Pahlawan No, Jl. Pahlawan No.23 23, RT.01/RW.06, Kediri Kabupaten	-7.66110	112.11454	6	
+Dahananta	Jalan Raya 23, Kediri	-7.66204	112.10812	5	
+Lapangan desa ketawang	Kediri	-7.66530	112.11817	5	
+Warung Wifi ANSOR	Jl. Pahlawan, Kediri	-7.66313	112.11663	5	c
+SDN Ketawang 1	Jalan Pahlawan, Kediri	-7.66425	112.11774	5	
+Wonotengah	Jl. Pahlawan No.82, Kediri Kabupaten	-7.66084	112.11407	4	
+Griya Medika Kunjang	Ds Kunjang, Kediri Kabupaten	-7.67870	112.11568	3	h
+MWC NU Purwoasri	Jl. Pahlawan, Kediri	-7.66313	112.11663	3	
+Majelis Dzikir Panorama 12	Jantok	-7.66889	112.10742	3	m

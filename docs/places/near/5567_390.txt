@@ -1,0 +1,5 @@
+LJS	rt 04 rw 01 Nggelang, Jenangan, Sampung, Kabupaten Ponorogo,	-7.80842	111.34068	8	
+Gunung Beser	Ponorogo	-7.80166	111.35917	7	
+Gunung Lena	Ponorogo	-7.81805	111.34751	7	
+Gunung Angel	Ponorogo	-7.81251	111.35944	7	
+Bumi Jaya	Dsn Kroyo Gelang Kulon, Nglurup	-7.81203	111.34462	3	

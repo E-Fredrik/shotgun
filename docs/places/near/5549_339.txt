@@ -1,0 +1,42 @@
+Waroeng Pati	Jalan Raya Pati Kudus KM 63	-6.78165	110.98881	9	f
+Kantor Imigrasi	Jalan Raya Pati-Kudus	-6.78279	110.98586	9	
+Kecamatan Margorejo Kab. Pati	Jalan Raya Pati-Kudus 2	-6.78327	110.98636	9	
+PT. Dua Kelinci	Jl. Raya Kudus - Pati No.Km 6, RW.3	-6.78232	110.98866	9	
+Imigrasi Pati	Jalan Raya Pati-Kudus 1	-6.78327	110.98636	9	
+DANS Salon	jln pati -kudus	-6.78449	110.98463	9	
+Pesantren Islam Ittihadul Muwahidin Pati	Jalan Raya Pati-Kudus 6	-6.78143	110.98901	9	
+Griya Salon Ambar	Jalan Margorejo 1, Pati	-6.78146	110.98895	9	
+Griya Salon Ambar	Jalan Margorejo 1, Pati	-6.79269	110.98928	8	
+Kios Dua Kelinci	Jl. Raya Kudus - Pati	-6.78146	110.98888	8	
+Kb Pertiwi Bumirejo	Dk. Tambakan Ds. Bumirejo Kec. Margorejo Kab. Pati	-6.79657	110.98013	8	
+RM Sumber Urip	Pati	-6.78184	110.98787	8	f
+Bunda Rose 03 Kos Pati	Desa Bumirejo kecamatan Margorejo, Pati	-6.78452	110.98666	8	
+Mabes Assalafy	Ds Jimbaran Margorejo Pati, Kecamatan Margorejo	-6.79469	110.99239	7	
+Kali Kedungjomblang	Pati	-6.79263	110.98777	7	
+Gereja Kristen Baithani Sejahtera	Suko Kulon, Sukokulon, Pati	-6.78806	110.99208	7	m
+Kali Langkir	Pati	-6.79778	110.99361	7	
+Sdn Bumirejo 1	Jalan Raya Pati-Kudus 2	-6.78121	110.98880	7	
+Kali Pati	Pati	-6.79408	110.98994	7	
+Tuban Jatim	Pati	-6.78109	110.99437	7	
+Dukuh Blado Desa Bumirejo Kec.margorejo	Pati	-6.79466	110.98554	7	
+Bengkel Anugrah Motor	Jalan Raya Pati-Kudus	-6.78304	110.98682	6	
+Pabrik Kacang Dua Kelinci	Pati	-6.78159	110.98844	6	
+ZakkiyJaya	Ds. Jimbaran Margorejo, Pati	-6.79440	110.99342	6	
+Masjid Al Hidayah	Desa Jimbaran, Kecamatan Margorejo, Pati	-6.79398	110.99216	6	m
+Tambal dan jual beli ban fuso/tronton pati	jl pantura pati depan R.M dua putri	-6.78244	110.98754	6	
+Balai Desa Bumirejo	Desa, Pati	-6.79420	110.98006	6	
+Rumah Makan Menara	Jl. Raya Kudus - Pati No.km 7.5	-6.78402	110.98544	5	f
+RK AUDIO sound system	Unnamed Road, Pati	-6.78893	110.99306	5	
+Radjin farm	Unnamed Road, Pati	-6.79775	110.98103	5	
+Dispermades	Pati	-6.78327	110.98636	5	
+Warung Makan Pak Pri	Pati	-6.78206	110.98810	5	f
+Griya asri annaba	Jl. Dukuh Lumpur, Pati	-6.78543	110.98701	5	
+Sma It Ittihadul Muwahidin	Jalan Raya Pati-Kudus Km 6	-6.78010	110.98360	5	
+SDN Jimbaran	desa jimbaran kec.margorejo, Pati	-6.79244	110.99268	5	
+Mushola Al-Ikhlas Rt 01/Rw01	Sukokulon rt 01/01, Pati	-6.78911	110.99310	5	m
+SD Negeri Bumirejo 02	Lumpur, Bumirejo Margorejo, Pati	-6.79001	110.98783	4	
+SD Negeri Wangunrejo 01/02	Jl. Pantura, Pati	-6.78631	110.98165	4	
+Waroeng Banyu Mili	Pati	-6.79695	110.98054	4	c
+Toyota nasmoco	Jalan Raya Pati-Kudus, Pati 59163, Indonesia	-6.78449	110.98463	4	
+Karni Catering Pati	Pati	-6.78438	110.98693	3	f
+Jasa spritual	Jl.Srigoto no.1 Mukiharjo Margorejo Pati Jawa Tengah	-6.79011	110.98794	3	

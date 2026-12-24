@@ -1,0 +1,44 @@
+Sego Pecel Pawon Mbah Minah	Jl. Ronggolawe Gg. Kutilang, RT.3/RW.2, Blora	-7.19510	111.39358	9	f
+Alfamart	Jalan Ronggolawe, Bulansawahan, Balun, Blora	-7.19731	111.39295	9	s
+Stasiun Randublatung	Blora	-7.19230	111.39799	9	
+Toko Keisha Shoes	Jl. Blora	-7.19129	111.39571	9	
+cafe Bang Alam	Jl. Ronggolawe, Blora	-7.19314	111.39522	8	c
+Warung Jokek	Jalan Branjangan No. 33, RT 01 / RW 04, Kedung Jaran, Wulung, Blora	-7.19011	111.39201	8	c
+Kustama Foto	Jl. Ronggolawe, Blora	-7.19438	111.39458	8	
+Indomaret Wulung	Jl. Desa Wulung Rt05/Rw01 Randu Blatung, Blora	-7.19118	111.39567	8	s
+Adi surya cell	Jl. Ronggolawe, Blora	-7.19464	111.39432	8	
+Masjid Fatimah Az-Zahra	Blora	-7.19209	111.39535	7	m
+Grand Shapire	pilang, randublatung, Blora	-7.19237	111.39423	7	f
+The Jivoz Electronic	Jalan Diponegoro 3, Blora	-7.19962	111.39272	7	
+Balai Kelurahan Wulung Randublatung	Wulung Randublatung, Blora	-7.18791	111.39687	7	
+Kali Jampi	Blora	-7.19621	111.38708	7	
+SMAN 1 Randublatung	Jl. Blora No.37	-7.18640	111.39709	6	
+Taman Wisata Randublatung	Blora	-7.19124	111.39737	6	
+Kantor Urusan Agama Randublatung	Jl. Blora No. 38, Wulung, Randublatung	-7.18630	111.39813	6	
+GALEH	Blora	-7.19578	111.39423	6	
+Agen tiket CV.ASYIFA	Jl. Blora	-7.18831	111.39695	6	
+KB Tunas Silva	Blora	-7.19247	111.39798	6	
+Kantor Desa Pilang	Blora	-7.19866	111.39293	5	
+Bank BRI Unit Randublatung	Jl. Raya Randublatung, Blora	-7.19392	111.39482	5	a
+mayamebel_randublatung	Jalan Ronggolawe 31, Blora	-7.19428	111.39465	5	
+Hans Gym Wulung Randublatung	Blora	-7.18678	111.39783	5	
+Gereja Katolik Pius X Blora	Blora	-7.19614	111.39368	5	m
+SDN 4 Wulung	Blora	-7.18208	111.39342	5	
+Perum Perhutani	Blora	-7.19085	111.39596	5	
+Toko Sepeda Pak Jo	Jl. Blora No.87, RT.04/RW.03	-7.18977	111.39616	5	
+dr. antomi	Jalan Ronggolawe 31, Blora	-7.19419	111.39477	5	f
+Kebun Ranyono	kedungtalang,Kelurahan Kadengan, Kecamatan Randublatung, Kab	-7.18058	111.38454	5	
+Kantor Perum Perhutani KPH Randublatung	Jl. Cepu Blok. III No.28, Blora	-7.19113	111.39622	5	
+Masjid Al Huda Wulung	Jalan Diponegoro, Wulung, Randublatung, Blora	-7.19590	111.39369	5	m
+TPK Randublatung I	Blora	-7.19176	111.39986	5	
+Dewata Music	Gg. Perkutut, Blora	-7.19597	111.39359	4	
+Sate Kambing & Gulai Mbah Sukar	Jl. Blora	-7.19127	111.39571	4	f
+Warung Bu Carik	Jalan Blora	-7.18829	111.39680	4	f
+Angkringan Lek Har	Jl. Blora No.38	-7.18795	111.39716	4	f
+SD IT Pelita Hati	Blora	-7.19894	111.38905	4	
+Bengkel Putra Harapan	Blora	-7.18772	111.39720	4	
+Jamu Ayam Ampuh	Jl. Blora No.36	-7.18652	111.39793	4	
+Bakso Miroso Solo	Blora	-7.18745	111.39586	4	f
+GKJ Randublatung	Jl. Branjangan No.11, Blora	-7.19091	111.39433	4	m
+Maya Toserba	Depan Masjid Al-Muttaqin, Jl. St. No.2, Blora	-7.19229	111.39648	3	
+Rimba Jaya	Jalan Randublatung, Km. 3, Blora	-7.19260	111.39864	3	

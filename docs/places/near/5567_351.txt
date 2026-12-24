@@ -1,0 +1,15 @@
+Polsek Banjarejo	Jalan Raya, Blora	-7.03260	111.34776	9	
+Smks Pgri Blora	Jalan R A Kartini 38, Blora	-7.03260	111.35229	9	
+Aris Celluler Banjarejo	Jl. Raya Banjarejo, Blora	-7.03616	111.34617	8	
+Sppg Banjarejo Yayasan As Sanusiyyah	Ds. Banjarejo, Kecamatan Banjarejo	-7.03552	111.34592	7	f
+Masjid Baitun Nur	Jalan Banjarejo, Blora	-7.03509	111.34547	7	m
+BRI Unit Banjarejo	Jl. Raya Banjarejo, Blora	-7.03253	111.34817	7	a
+Puskesmas Banjarejo	Jl. Gunda Wijaya, RT. 05 / RW. 03, Banjarejo, Blora	-7.03666	111.34705	6	
+KPRI Kopendik	Jalan Raya, Blora	-7.03381	111.34605	6	a
+SMA Negeri 1 Blora Jawa Tengah	Jalan Tentara Pelajar 21, Blora	-7.03631	111.34951	6	
+Kantor Pos Banjarejo	Jalan Raya Banjarejo, Banjarejo, Blora	-7.03432	111.34636	5	
+Smp N 1 Banjarejo	Jl.Raya Banjarejo_Blora	-7.03127	111.35141	5	
+Balai Desa Banjarejo	Jalan Raya Banjarejo, Blora	-7.03469	111.34443	4	
+Markas Parang	Blora	-7.03843	111.35860	3	m
+Bakso Albar Banjarejo	Pasar Banjarejo, Blora	-7.03602	111.34547	3	f
+Warung Kopi Nyaminah	JL Banjarejo-Ngawen, Km. 2, Karang Talun, Banjarejo, Blora	-7.02956	111.35748	3	c

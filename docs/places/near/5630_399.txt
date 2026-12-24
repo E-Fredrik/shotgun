@@ -1,0 +1,744 @@
+Honda Sukun Malang	Jl. S. Supriadi No.19-22, Malang Kota	-7.99786	112.61919	9	
+City Furnistore	Jl. S. Supriadi No.74, Malang Kota	-7.99815	112.61874	9	
+Ijen Suites Resort & Convention	Jl. Ijen Nirwana Raya Blok A No. 16, Malang Kota	-7.98082	112.61553	9	
+Kedai Aqiqah Malang K-Qiqu	Jl. Dali Utara No.1, RT.3/RW.8, Malang Kota	-7.98942	112.61551	9	f
+Papan Ucapan Malang	Gg. 14 A No.221, Malang Kota	-7.98407	112.60339	9	
+ORIDISTRO Media	Jl. Tebo Selatan 222, Malang	-7.99028	112.60376	9	
+Kursus Salon Malang	Jalan Raya Gg. 9 No.625 B, Malang Kota	-7.98533	112.60535	9	
+Bubur Bakar Claypot	Jl. Siwalan No.11A, Malang Kota	-7.98227	112.61298	9	f
+Buanakreasindo	Jalan Bandulan K2 4, Malang	-7.98039	112.60769	9	
+Bangun Indah Graha Malang	Jalan Ir Rais 92, Malang	-7.98384	112.61703	9	
+Pizza Hut Delivery	Jl. S. Supriadi No.31, Malang Kota	-7.99927	112.61869	9	f
+Akina Konveksi	Gg. 14 No.445, Malang Kota	-7.98561	112.61627	9	
+Sembrani Production	Tebo Selatan 222, Mulyorejo - Sukun, Malang	-7.99035	112.60371	9	
+Malang Wisata	Jalan Tebo Utara 30, Malang	-7.98422	112.60243	9	
+Eagle Kids daycare and School	Jalan Kenari 11, Malang	-7.99171	112.61938	9	
+Kopi Kusi	Jl. Bandulan Gg. 1F No.12, RT.05/RW.004, Malang Kota	-7.98600	112.60847	9	c
+Punden Mataraman Bandulan Malang	Jalan Bandulan 8, Malang	-7.98553	112.60828	9	
+Alibaba Store Bandulan	Jl. Tebo Utara No.11, Malang Kota	-7.98523	112.60197	9	
+Rujak Manis Ananas	Jalan Ananas, Malang	-7.98272	112.61377	9	f
+Nidu Garasi	Perumahan sukun pondok indah, Blk. I No.1, Malang Kota	-7.99917	112.60806	9	
+Bakpia Pathok Sugeng Rahayu	Jl. I.R. Rais Jl. Ikhwan Ridwan Rais Gg. 10, Malang Kota	-7.98385	112.61786	9	f
+Eskimoo	Jl. Raya Tebo Sel. No.222, Malang Kota	-7.99028	112.60368	9	c
+Layana Frozen Food	kios A4, Ps. Sukun, Malang Kota	-7.99686	112.61960	9	f
+Bebek Suramadu	Jl. Mergan Lori No.41, Malang Kota	-7.98672	112.61588	9	f
+AGM Grosir Malang	Jl. Bandulan No.212B, Malang Kota	-7.98378	112.60242	9	
+Aq Cell	Gg. 9 No.mor 588, Malang Kota	-7.98399	112.60516	9	s
+KPKNL Malang	Jalan S Supriadi 157, Malang	-7.99763	112.61926	9	
+Gereja Katolik St. Vincentius A Paulo	Jalan Ananas 41, Malang	-7.98232	112.61416	9	m
+Dapur mama J&J, Pusat	Jalan Siwalan 11A, Malang	-7.98228	112.61301	9	c
+Toeng Malang	Jalan Langsep 4, Malang Kota	-7.98274	112.61359	9	s
+Sekolah Sukma Official	Jalan Supriyadi 159, Malang Kota	-7.99765	112.61926	9	
+Obral Baju Termurah Tebo Malang	Jl. Tebo Utara No.14, Malang Kota	-7.98480	112.60187	9	
+Star Elektronik Service	Jalan Bandulan 23b, Malang	-7.98065	112.60506	9	
+Star Elektronik	Jl. Bandulan Gg. 1F No.23B, Malang Kota	-7.98681	112.60937	9	
+Rubelan Tanjung	Jalan IR Rais 106, Malang	-7.98360	112.61732	9	f
+KEZIA Facial SPOT Malang	Jalan Bandulan 6/689, Malang	-7.98019	112.60796	9	
+Panda Cell	Jl. Bandulan Gg. 8 No.110, Malang Kota	-7.98272	112.60580	9	
+Tedja Sky Lounge	Jl. Ijen No.16, Malang Kota	-7.98075	112.61555	9	
+Rak Toko Rekondisi	Sukun Pondok Indah 23, Malang Kota	-7.99752	112.60986	9	f
+Pasar Mergan	Jl. Raya Langsep, Malang Kota	-7.98284	112.61456	9	f
+Bhakti Marga SDK	Jalan Gempol Marga Bhakti 1, Jl. Sukun Gempol No.2, Malang Kota	-7.99503	112.61356	9	
+Pentol Pedas K2	Bandulan Gg. V Jl. Bandulan No.708, Malang Kota	-7.98494	112.60722	9	f
+Toko Faisya	Jl. Mergan Kelurahan Blk. E No.A1, Malang Kota	-7.98803	112.61408	9	
+Pemakaman Kristiani Sukun	Jalan S Supriadi 38, Malang Kota	-7.99435	112.61846	9	
+beanbag.malang	Pondok Cempaka Indah, Jl. Raya Tebo Sel. D-8, Malang Kota	-7.99154	112.60420	9	
+Kolam Renang Rekesan Wagir	Rekesan Sidorahayu Wagir, Malang	-7.99964	112.60092	9	
+Jasa Angkutan Barang Malang	Jalan Raya Langsep 76, Malang	-7.98314	112.61421	9	
+Sukun 2 Elementary School	SDN SUKUN 2, Jl. Kepodang No.17, Malang Kota	-7.99154	112.61685	9	
+Warung Susana	Jl. Kakak Tua Ut No.36, Malang Kota	-7.99336	112.61556	9	f
+Ayam Goreng Karawaci Malang	Jalan Ananas 23, Malang	-7.98063	112.61378	9	f
+Warna Swimming Pool	Jl. Ikhwan Ridwan Rais Gg. IX No.309, Malang Kota	-7.98692	112.61823	9	
+Lestari art florist malang	Jl. Bandulan, Malang Kota	-7.98370	112.60355	9	
+Gkin Hosana	Jalan Bandulan Barat 332, Malang	-7.98321	112.60439	9	m
+Ma'arif Islamic Junior High School 02	Jl. Janti Bar. No.36, Malang Kota	-7.99949	112.61974	9	
+Masjid Shirothol Mustaqim	Jl. Bandulan Gg. 1F, Malang Kota	-7.98583	112.60826	9	m
+Landbouw Restaurant	Ijen suites resort and convention malang, Nirwana Raya, Jl. 	-7.98093	112.61567	9	f
+Masjid Baitul Muttaqiin	Jl. Raya Tebo Sel. No.02, Malang Kota	-7.98927	112.60488	9	m
+Toko Bangunan Hasil Baru	Jl. Bandulan Bar. No.307, Malang Kota	-7.98176	112.60230	9	
+Rumah Katun	Jalan Raya Bandulan 166, Malang	-7.98339	112.60850	9	
+Warung Sukaku - Malang	Jalan Ananas 11A, Malang	-7.98004	112.61333	9	f
+Pasar Sukun	Jl. S. Supriadi No.60-56, Malang Kota	-7.99690	112.61948	9	f
+Radelfina Salon	Jl. Bandulan 6 No.836, Malang Kota	-7.98287	112.60966	9	
+Nasi Goreng Pak Darso	Mergan kelurahan St, Malang Kota	-7.98594	112.61575	9	f
+Cukur Lanang	Jl. Mergan Lori No.614, RT.11/RW.6, Malang Kota	-7.98567	112.61575	9	s
+Nawwis Malang	Jalan Ir Rais 119G, Malang Kota	-7.98639	112.61668	9	
+Ndasmu Barbershop	Jl. Bandulan No.18, Malang Kota	-7.98361	112.61019	9	
+D'keik Resto, Cake, & Bakery	Jalan Raya Langsep 62, Malang Kota	-7.98138	112.61438	9	f
+Watu Biru	Jl. Raya Tebo Sel. No.238, Malang Kota	-7.98906	112.60366	9	
+Ananda Barbershop	Jln.tebo selatan, Malang	-7.99036	112.60346	9	
+Tasya Trans Rentcar & Tour	Jl. Puter Utara No.20, Malang Kota	-7.99189	112.61514	9	
+Classique Cafe Malang	Jl. Raya Walet No.E-11, Malang Kota	-7.98928	112.61703	9	c
+Cincau Roketo	Malang	-7.98939	112.61547	9	f
+Toko Moro Seneng	Jl. I.R. Rais No.68, Malang Kota	-7.98352	112.61957	9	
+Meena's Mart	Jl. Tebo Utara, Malang Kota	-7.98512	112.60192	9	f
+SMP Kartini Yasri	Jl. Mergan Veteran No.1, Malang Kota	-7.98623	112.61476	9	
+Asus Official Store Malang	ASUS & ROG OFFICIAL STORE MALANG( Distributor Resmi Asus Lap	-7.98134	112.61446	9	
+TK Brawijaya 01	Jl. I.R. Rais Gg. V No.34, Malang Kota	-7.98467	112.61909	9	
+Pesona Wangi	Jalan Raya Tebo Sel. 56, Mulyorejo, Kec. Sukun, Kota Malang, Malang Kota	-7.98654	112.60096	9	s
+Pegadaian UPC Sukun	Jl. S. Supriadi No.6A, Malang Kota	-7.99724	112.61915	9	
+Yoke Tan	Jl. Genitu No.11, Malang Kota	-7.98165	112.61347	9	
+Graharupa Interior	Gg. Dr. Soetomo, Malang Kota	-7.99853	112.60640	9	
+coffee shop OBOE COFFEE	Jl. I.R. Rais No.220, Malang Kota	-7.98355	112.61922	9	c
+Bakul Nasgor 88 Mergan	Jalan Raya Langsep, Malang Kota	-7.98357	112.61442	9	f
+Salon Varval	Jl. Mergan Musholla No.720 A, Malang Kota	-7.98578	112.61342	9	
+Nova Optik	Jl. Kemantren 1, Malang Kota	-7.99833	112.61267	9	s
+KB-TK Al-Falah	Jl. Klayatan Gg. I No.18, RT.6/RW.1, Malang Kota	-7.99992	112.61604	9	
+Alarm Sepeda Motor Malang	Jalan Perkutut Utara 1, Malang	-7.98943	112.61581	9	
+Eagle Kids daycare and School	Jalan Kenari 11, Malang	-7.98801	112.61826	9	
+Perum Bandulan Permai	Jalan Bandulan Gg.9, Malang Kota	-7.98481	112.60308	9	
+Masjid Jami' Nur Nasrulloh	Jl. Pelabuhan Tj. Perak, Malang Kota	-7.99956	112.60063	9	m
+Warung Nasi Lumayan	Jalan Raya Bandulan 142, Malang Kota	-7.98223	112.60397	9	f
+DTA Aquatic	Jl. Pelabuhan Tj. Perak No.8, Malang Kota	-7.99994	112.60173	9	
+Baterai Laptopku	Jl. Bandulan Baru No.144, Malang Kota	-7.98730	112.60667	9	
+Griya Bebii Luv	Jl. Raya Jl. Tj. Putra Yudha I No.4, Malang Kota	-7.98827	112.61494	9	
+SD Negeri Mulyorejo 3	Jl. Raya Mulyorejo No.25, Malang Kota	-7.98647	112.60040	9	
+Odoll Leather Collection ( Dompet, Tas, Sabuk Kulit Asli )	Jl. Tj. Putra Yudha 4 Jl. Mergan Raya No.59, Malang Kota	-7.99025	112.61344	9	
+Ken Chicken	Jl. Bandulan No.34, Malang Kota	-7.98302	112.60916	9	f
+Gapura Kocek Kidul	Jl. Bandulan Baru No.204, Malang Kota	-7.98954	112.60600	9	
+Masjid Darus Salam	Jalan Raya Tawangargo, Ngudi, Tawangargo, Malang	-7.98253	112.60262	9	m
+Toko Ogan Bandulan	Jalan Raya Bandulan, Malang	-7.98280	112.60542	9	
+Olobipok	Jalan Tanjung Putrayudha, Malang	-7.98925	112.61462	8	
+Bengkel Rejeki	Jl. Pelabuhan Tj. Emas, Malang Kota	-7.99737	112.60032	8	
+Intercontinental Optik	Jl. Sukarjo Wiryopranoto, Malang	-7.98665	112.60767	8	
+Cabe Ndower	Jl. S. Supriadi No.106, Malang Kota	-7.99562	112.61987	8	f
+As-sa'adah	Jalan Raya Bandulan, Malang	-7.98435	112.60923	8	
+Pusat Cuci Karpet Sofa Springbed Malang Raya	Jl. Mergan Lori No.54, Malang Kota	-7.98749	112.61587	8	
+Kelompok Bermain dan TK Kasih Ibu	Jl. Raya Tebo Sel. No.1A, Malang Kota	-7.99272	112.60204	8	
+Seblak Yu Cilik	Jl. I. R. Rais III No.58A, RT.05/RW.02, Malang Kota	-7.98518	112.61996	8	
+Sego Bacem Bu Linda & Bakpao Liming Pao	Jl. Kenari No.24, Malang Kota	-7.99097	112.61916	8	f
+Warkop Telon Bandulan	Jl. Bandulan Bar. No.180 A, Malang Kota	-7.98210	112.60296	8	c
+Toko Emas Berkah Malang	Jl. Bandulan No.175 A-B, Malang Kota	-7.98240	112.60299	8	
+Proti Cake And Bakery	Jl. S. Supriadi No.110, Malang Kota	-7.99575	112.61987	8	f
+JP Komputer	Parkir luas dan nyaman, Jl. Bandulan Gg. 8B Belakang No.42 T, Malang Kota	-7.98114	112.60737	8	
+Nukus Leather	Jalan Mergan Baru 69, Malang	-7.98823	112.61694	8	
+Sewa Karpet Malang	Jalan Mergan 54, Malang	-7.98749	112.61587	8	
+Warkop DEDI	Jl. Mergan, Malang Kota	-7.99324	112.61914	8	c
+Masjid Mujahidin	Jl. Mergan Musholla No.21, Malang Kota	-7.98582	112.61382	8	m
+Madrasah Tsanawiyah Ibadurrahman	Jl. S. Supriadi No.80 B, Malang Kota	-7.99905	112.61845	8	
+Ketan Tilem Lumintu	Jl. Jupri No.628 A, Malang Kota	-7.98357	112.61368	8	c
+Apotek 71	Perum Mulyorejo Residence No.Kav. B3-5, Malang Kota	-7.99200	112.60180	8	h
+Akbar Wisata Tour	Gg. 14, Malang Kota	-7.98481	112.61640	8	
+Mobil Aki Malang	Jl. Kawista No.2, Malang Kota	-7.98047	112.61315	8	
+Kantor RW 06	Jl. Mergan Raya Gg. III, Malang Kota	-7.98448	112.61434	8	
+Navigo Tracking System	Jl. S. Supriadi No.40, Malang Kota	-7.99990	112.61832	8	
+Indomaret	Jalan Ihwan Ridwan Rais 1504, Malang Kota	-7.98400	112.61890	8	s
+Masjid Hidayatullah	Gang Brawijaya Jl. Kemantren 1, Malang Kota	-7.99747	112.61361	8	m
+Bank BRI Unit Tanjung Rejo	Jl. I.R. Rais No.119 E, Malang Kota	-7.98346	112.61584	8	a
+VA3 Shop and Cell	Jl. Sukun Gempol, RT.4/RW.9, Malang Kota	-7.99507	112.61513	8	
+Bakso Cak Sukri	Jl. Raya Tebo Sel. No.244, Malang Kota	-7.99378	112.60188	8	f
+Wito Mebel	Jl. Mergan Lori, Malang Kota	-7.98699	112.61597	8	
+Tahu Telor Pak Tomo	Jl. Klayatan Gg. I Jl. S. Supriadi No.75, Malang Kota	-7.99926	112.61575	8	f
+Cuimie legend	Jl. Rajawali No.7, Malang Kota	-7.99101	112.61983	8	f
+Alha Frozen Food	Jl. Mergan Musholla No.615G, Malang Kota	-7.98583	112.61545	8	f
+Kursus Renang Andika	Jl. Jupri No.42, Malang Kota	-7.98397	112.61323	8	
+Percetakan Murah Malang	Ardi Jaya Digital Printing, Jalan Bandulan 1F, Malang	-7.98642	112.61023	8	
+Gazkaolalo	Rumah, Jl.Bandulan Gg 8 Sumberalur RT 9, RT.9/RW.6, Malang Kota	-7.98041	112.60706	8	
+Q-PHO motor Ltd	Jalan tebo utara, Malang Kota	-7.98552	112.60167	8	
+Merdeka Cell	Jl. Bandulan 1D, Malang Kota	-7.98554	112.60922	8	s
+Lis Gordyn	Jl. Mergan Musholla No.42, Malang Kota	-7.98625	112.61356	8	
+Griya Bioglass Sukun ( Bioglass/ Pendant MCI/ Glucola series)	Jl. Tj. Putra Yudha B No.15, Malang Kota	-7.98730	112.61498	8	
+Ayam bakar metro	Jl. Mergan Raya No.6b, Malang Kota	-7.98448	112.61311	8	f
+Ourang.id	Jalan Ananas 23, Malang Kota	-7.98073	112.61382	8	c
+SDN Tanjungrejo 5 Malang	Jl. Mergan Lori Gg. III No.1 A, Malang Kota	-7.98457	112.61430	8	
+Madrasah Ibtidaiyah Sunan Kalijogo Mergan	Jl. Mergan Raya No.56, Malang Kota	-7.98412	112.61300	8	
+Sentosa Listrik	Jalan IR. Rais Ruko Centra Niaga Ijen H3/1 Tanjungrejo Sukun, Malang Kota	-7.98334	112.61619	8	
+Alfamart	Jalan Bandulan 24, Malang	-7.98125	112.61111	8	s
+Owl Photography Videography	Jl. Bandulan No.165, Malang Kota	-7.98235	112.60358	8	
+Coban Begawan	Dusun Begawan, Desa Pandansari Lor, Kecamatan Jabung, Kabupa	-7.98210	112.61512	8	
+UD. Anang	Jl. Tj. Putra Yudha I No.4, Malang Kota	-7.98837	112.61489	8	f
+SD Negeri 03 Bandulan	Jalan Bandulan 9, 593, Malang Kota	-7.98334	112.60619	8	
+Hafiz jaya Tour	Jl. Klayatan II No.132, Malang Kota	-7.99997	112.61568	8	
+TK Al Amien	Jl. Pelabuhan Tj. Emas No.192, Malang Kota	-7.99979	112.60180	8	
+Yopy Toyota Malang	jl puncak Borobudur \n, Malang	-7.99839	112.61942	8	
+Kantor Kelurahan Bandulan	Jl. Bandulan No.103, Malang Kota	-7.98305	112.60624	8	
+Sixth Senses HOME STORE	Gg. IV No.57, Malang Kota	-7.98340	112.61927	8	
+Gereja St.theresia Gempol Sukun Malang	Gempol sukun, Malang	-7.99562	112.61539	8	m
+Gudeg Jogja, Ayam Goreng dan Masakan Pedas Pawon Bu Noor	Jl. Tj. Putra Yudha II No.2, Malang Kota	-7.98817	112.61455	8	f
+Mulya Bersama Transport	Jl. S. Supriadi Gg. 6 No.2409, Malang Kota	-7.99680	112.61882	8	
+POSBANKUM Kelurahan Bandulan	Jl. Bandulan No.103, Malang Kota	-7.98315	112.60622	8	
+Meubel Jakarta	Jl. Tebo Utara, Malang Kota	-7.98255	112.60506	8	
+Itha Puding	Jl. S. Supriadi Gg. 6 No.4, Malang Kota	-7.99608	112.61433	8	f
+PT. Dwi Tunggal Jaya Migas	Jl. Bandulan No.93, Malang Kota	-7.98310	112.60675	8	
+Office Blok E Ijen Nirwana Residence	Jalan Tapak Doro 2, Malang	-7.98139	112.61956	8	
+Barbel Malang Sport	Jl. Bandulan 8 K2 No.4, RT.02/RW.06, Malang Kota	-7.98042	112.60770	8	
+Aries Bakery	Jl. Bandulan No.149, Malang Kota	-7.98255	112.60407	8	f
+Dailyofprincess	Perumahan Sukun Pondok Indah, Blk. I No.mor 9, Malang Kota	-7.99860	112.60831	8	
+Seblak prasmanan & rujak bakso	No.35CTanjungrejoKec, Gg. 14, Malang Kota	-7.98485	112.61742	8	f
+Pos Paud Tanjung Putra Pratama	Jl. Cendrawasih, Malang Kota	-7.99097	112.61504	8	
+Morfeen Thirteen	Jalan Suwari Selatan 7, Malang Kota	-7.99166	112.61787	8	
+Pos PAUD Anak Cerdas Ceria	Jl. Mergan Lori No.6 No.605 C, Malang Kota	-7.98491	112.61510	8	
+SD Negeri 03 Tanjung Rejo	Jalan Terusan Mergan Lori 1, Malang	-7.98677	112.61190	8	
+clearestaindonesia	Jalan Bandulan 17, Malang	-7.98075	112.60486	8	
+Star Onyx	Jl. Srigunting No.28A, Malang Kota	-7.99029	112.61597	8	
+Waroeng Cahaya Desa Tebo	Jl. Raya Tebo Sel. No.78, Malang Kota	-7.99041	112.60282	8	f
+tahuteluranis	Jalan Anggur 12, Malang	-7.98116	112.61256	8	f
+Toko Bahan Bangunan Mulyorejo Joyo	Jl. Raya Mulyorejo No.1A, Malang Kota	-7.98618	112.60113	8	
+Pabrik Tahu ABC	Jl. Raya Mulyorejo No.95, Malang Kota	-7.99149	112.60095	8	
+Sugar Glider Mergan School	Jl. Mergan Sekolahan No.55, Malang Kota	-7.98548	112.61461	8	
+Madrasah Ibtidaiyah Raden Fatah	Jalan Ngaglik IV B/627, Malang	-7.98657	112.60675	8	
+Parakaffe	Jl. Betet No.7, Malang Kota	-7.99248	112.61952	8	c
+Bengkel & Sparepart Jawara Motors	Jalan Raya Bandulan 1, Malang	-7.98259	112.61435	8	
+Luq Salon	Jalan Raya Bandulan 117, Malang Kota	-7.98286	112.60577	8	
+Salon Rini	Jl. Prenjak Timur No.41, Malang Kota	-7.99283	112.61736	8	
+Mini Game	Jl. S. Supriadi No.130, Malang Kota	-7.99638	112.61958	8	
+Puskesmas Mulyorejo Malang	Jalan Raya Mulyorejo 11A, Malang Kota	-7.98603	112.60008	8	
+Toko Plastik Sumber Rejeki	Jl. Raya Tebo Sel. No.23, Malang Kota	-7.98950	112.60421	8	
+Majelis Thoriqul Muttaqien	Jalan Pelatuk 24a, Malang	-7.99097	112.61871	8	
+SD Negeri 01 Sukun	Jalan Sudanco Supriadi 2 16, Malang	-7.99645	112.61921	8	
+Penamas Nusa Prima PT	Jalan Bandulan 92, Malang	-7.98340	112.60855	8	
+Pempek Palembang	Jl. Mergan Kelurahan Blk. A Blok E No.11, Malang Kota	-7.98726	112.61412	8	
+Diocraft	Jl. Terusan Mergan Raya No.48, RT.4/RW.11, Malang Kota	-7.98768	112.61219	8	
+Apotek Sumber Waras	Jalan Raya Bandulan 91, Malang	-7.98325	112.60709	8	h
+Ken'z Salon	Jl. S. Supriadi, Malang Kota	-7.99884	112.61810	8	
+Ini Dia Chicken	Jl. Merpati Selatan No.6, Malang Kota	-7.99156	112.61806	8	f
+Nanda Jaya	Jl. Raya Tebo Sel. No.229, Malang Kota	-7.99134	112.60287	8	
+Go Tech Ragam Kunci	Jalan Bandulan Baru 2, Malang	-7.98334	112.61584	8	
+Travel Rahayu	Jl. Mergan Kelurahan Blk. C No.18, Malang Kota	-7.98713	112.61340	8	
+Warung Mbak Erna	Jl. S. Supriadi No.108, Malang Kota	-7.99565	112.61988	8	c
+Cabang Im Salon	Jl. Bandulan No.97, Malang Kota	-7.98306	112.60648	8	
+Bubuk Kedelai Malang Pawon YY	Jl. Prenjak Barat No.71, RT.09/RW.08, Malang Kota	-7.99341	112.61649	8	f
+Sego Liwet Bakar Kemangi	Jalan Ichwan Ridwan Rais XII/10, Malang	-7.98349	112.61990	8	f
+Fa Salon	Jl. Bandulan No.106B, Malang Kota	-7.98285	112.60614	8	
+Potong Rambut Tjoekoeran	Jl. Mergan, Malang Kota	-7.99484	112.61995	8	
+UD. Sahabat Sejati	Jl. Rengganis No.12, Malang Kota	-7.98853	112.61852	8	
+Cafe AJA	Jl. Raya Mulyorejo, Sukun, Malang	-7.99186	112.60137	8	c
+Rajawali Flora	Jl. Merpati Utara No.21, Malang Kota	-7.99012	112.61714	8	
+Setuju	Jl. Bandulan No.77, Malang Kota	-7.98270	112.60519	8	s
+Sdn Sukun 3 Malang	Jalan Rajawali 1, Malang	-7.99343	112.61642	8	
+HnH Skincare Malang	Jalan Ikhwan Ridwan Rais 2 Depan Ruko 64, Malang Kota	-7.98291	112.61990	8	
+Mulia Jaya Muffler Industry	Jl. Simpang Janti Bar, Malang Kota	-7.99945	112.61926	8	
+NovAquatic and Hobbies	Gg. 1 No.18, Malang Kota	-7.98530	112.60941	8	
+BARZA	Jalan Malwis Barat 50, Malang	-7.99227	112.61639	8	
+Bimbel Tes Kerja	Pendok Cempaka Indah J Jl. Raya Tebo Sel. No.9, Malang Kota	-7.99284	112.60513	8	
+Toko Aji	Perum Mutiara Residence, Jl. Raya Tebo Sel. No.1 Blok A 1, Malang Kota	-7.99584	112.60366	8	
+Super Motor	Sukarno Hatta Malang	-7.99472	112.61983	8	
+Kue Nikmat Rasa	Jalan Merpati Utara 30, Malang	-7.98923	112.61655	8	f
+Aneka Kreasi Spunbond	Jl. Terusan tanjung Putra Yudha 5, RW Blk. D No.17a, RT.02/R, Malang Kota	-7.99234	112.61288	8	
+MRX Bengkel Motor Injeksi	Jl. Raya Tebo Sel. No.77, Malang Kota	-7.99096	112.60327	8	
+Nora Indonesia	Jalan Ijen Nirwana Residence 1, Malang	-7.98216	112.61632	8	
+Lion Parcel - Jupri Tiga Sembilan	Ruko Mergan Megah Jl. Jupri No.39A, Malang Kota	-7.98382	112.61246	8	
+Degan Ucil Zi	Jl. Bandulan No.212B, Malang Kota	-7.98382	112.60255	8	f
+Sukun Gempol	Jl. Sukun Gempol, Malang Kota	-7.99296	112.61308	8	
+Mayora United Home ( Center Sukun )	Jl. Sukun Pd. Indah Raya No.2, RT.01/RW.07, Malang Kota	-7.99880	112.60966	8	
+Parcel Buah Mama Kyla	Jl. Puter Sel. No.31, Malang Kota	-7.99445	112.61483	8	f
+Snap n Grab Photobooth	Jl. Raya Langsep No.74, Malang Kota	-7.98277	112.61428	8	
+Indomaret	Jalan Larwo Sukun Kec. Sukun, Malang	-7.99037	112.61802	8	s
+VR fashionshop	Jl. Tj. Putra Yudha 5 No.78, RT.14/RW.11, Malang Kota	-7.99086	112.61324	8	
+Stockist Nasa N.2993 Sukun-Malang	Jalan Rangkok Utara 19, Malang	-7.99276	112.61528	8	
+Han-Audio-Pakis	malang	-7.98488	112.61859	8	
+Greenclasscenter	Jalan Tebo Selatan 5, Malang Kota	-7.98861	112.60332	8	
+Masjid Al-Hidayah	Jl. Bandulan Jl. Bandulan Gg. 1F No.54, RT.04/RW.04, Malang Kota	-7.98639	112.60883	8	m
+OmahMergan	Jl. Terusan Mergan Raya No.47, Malang Kota	-7.98779	112.61205	8	
+Made In MLG	Jl. Terusan Mergan Raya Jl. Mergan Raya Gg. 19 No.123, RT.11, Malang Kota	-7.98747	112.61119	8	
+Kelapa Sawit Bird Malang	Malang Kota	-7.98289	112.61210	8	
+Kelurahan Sukun Malang	Malang	-7.99077	112.61853	8	
+Klinik Syifa Husada Unggul	Jl. Raya Mulyorejo No.118, Malang Kota	-7.99194	112.60152	8	h
+Kantor KUA Sukun,malang	Malang	-7.99133	112.61687	8	
+Lavira Dessert	Jl. Srigunting No.1, RT.06/RW.08, Malang Kota	-7.99098	112.61582	8	f
+Let's Buy Makeup	Jl. Sukun Pd. Indah Raya Blok I No.17, Malang Kota	-7.99813	112.60868	8	
+Rio.bydmalang	Jalan Karanglo 69, Malang	-7.99819	112.61931	8	
+Henny salon & body spa	Jalan Sunandar Priyo Sudarmo 7A, Malang	-7.98210	112.60319	8	
+Ikilaptop Service	Jl. Raya Tebo Sel, Malang Kota	-7.98740	112.60272	8	
+TPQ Al Hidayah Bandulan	Jl. Bandulan Gg. 1F, Malang Kota	-7.98650	112.60880	8	m
+Rotimoka Woodcraft	Jl. Parkit Utara No.44, Malang Kota	-7.98870	112.61632	8	
+SPBU COCO Malang Langsep	Jl Raya Langsep Malang	-7.98292	112.61453	8	g
+Classygirl shop	perum pondok cempaka indah blok.E no.30 RT.07 RW.05, Malang Kota	-7.99171	112.60540	7	
+Amstirdam Coffee Mergan	Ruko Centra Niaga Ijen Ruko Ijen Nirwana H2 No. 12 Masuk dar, Malang Kota	-7.98296	112.61602	7	c
+Tahu Sukun 73	Jalan S Supriadi 73, Malang	-7.99835	112.61868	7	c
+Galery sandcind	Jl. Raya Tebo Sel. No.66, Malang Kota	-7.99301	112.60207	7	
+Salam Store	Jl. Sukun Pd. Indah Raya No.113, Malang Kota	-7.99819	112.60854	7	
+p_woenkobong	Jalan Klayatan 1, Malang	-7.99894	112.61812	7	f
+Masjid Darussalam Pnp	Jalan Derkuku Selatan, Malang	-7.99084	112.61498	7	m
+Wisata Batu Malang	Malang Kota	-7.98366	112.60246	7	
+Bubur Ayam Kayungyun Sukun	Jl. S. Supriadi, Malang Kota	-7.99532	112.61996	7	f
+Bank Central Asia	KCP Sukun, Malang Kota	-7.99442	112.61993	7	a
+Cubicle Cafe	Jalan Ir Rais 119, Malang	-7.98353	112.61598	7	c
+Bakso Bakar Garuda	Jalan Raya Bandulan 187, Malang	-7.98310	112.60281	7	f
+Malioboro Jogjakarta	Malang	-7.98337	112.61481	7	
+Apotek Syifa Husada Unggul	Jl. Raya Mulyorejo No.118, Malang Kota	-7.99192	112.60139	7	h
+Tanjung Rejo	Malang	-7.98588	112.61897	7	a
+Idjen King Koi	Jl. Idjen Nirwana Cluster Green Leaf No.D3-3, Malang	-7.98138	112.61797	7	f
+Blooms	Jl. Raya Langsep No. 60, Malang	-7.98115	112.61435	7	f
+Megs Kitchen Olshop	Jalan Bandulan 8, Malang	-7.98038	112.60868	7	f
+Bakwan Babi Genjix	Ananas, Kecamatan Sukun	-7.98014	112.61343	7	f
+Debunk Corporation	Jalan Perumahan Villa Bukit Tidar C1-033, Malang	-7.98049	112.60487	7	
+Kantor Kelurahan Bandulan	Jalan Raya Bandulan 103, Malang	-7.98665	112.60760	7	
+Potong Rambut Rapi Pakde Imam	Jalan Bandulan 700, Malang	-7.98483	112.60696	7	
+Toko Gumara	Jalan Bandulan 9 629, Malang	-7.98471	112.60592	7	f
+Planet Ban Jalan Raya Bandulan	Jl. Bandulan No 172 Rt.001 Rw.001,Kec. Sukun, Kota Malang	-7.98210	112.60328	7	
+Neila Grosir	Jalan Raya Bandulan 318, Malang	-7.98181	112.60255	7	
+Fams Burger	Jl. Raya Bandulan No. 62, Kecamatan Sukun	-7.98346	112.60780	7	f
+Uno Shop	Perum Regency One Blok G-4, Bandulan, Malang	-7.98410	112.61140	7	
+Dapur Mama J & J	Siwalan no.11, Kecamatan Sukun	-7.98203	112.61301	7	f
+Ssi Malang	jl. Raya Sukun No 66, Kecamatan Klojen	-7.98161	112.61440	7	
+Pasaroti Bakery	Jl. Raya Langsep 70, Malang	-7.98201	112.61432	7	f
+Ministry Exlusive KTV	Jalan Raya Langsep 22, Malang	-7.98277	112.61304	7	f
+Baihu Tattoo and Barbershop	Jalan Raya Langsep 57, Malang	-7.98234	112.61467	7	
+Nasi Bakar Madam	Jl. Perkutut Utara No.1A, Kecamatan Sukun	-7.98341	112.61958	7	f
+Bank BRI - KC Tanjung Rejo Cs_0811342428	Jl. Ikhwan Ridwan Rais No.119 E, Malang	-7.98345	112.61584	7	a
+Warunk Chintul	Jalan Ir Rais 14, Malang	-7.98354	112.61768	7	f
+Yamaha Sari Motor	jl IR Rais no.301, Malang	-7.98481	112.61869	7	
+Caroline Cake decorating	Ananas 33	-7.98524	112.60928	7	f
+Anugerah Sport	Jalan Ade Irma Suryani 3, Malang	-7.98513	112.61217	7	
+MDGlowingSkin Malang	Gg Keramat 45, Malang	-7.98604	112.61234	7	
+Prodi Rekam Medis & Infokes Itsk Rs Dr Soepraoen Malang	Jalan Sudanco Supriadi 25, Malang	-7.98671	112.61961	7	
+The Village - Malang	Tebo Selatan, Kecamatan Mulyorejo	-7.98816	112.60053	7	
+Karpet Masjid Malang	Jalan Raya Sukun Pondok Indah, Malang	-7.99610	112.60352	7	
+Jasa Media Interaktif	Jl. Pelabuhan Tanjung Perak, Kota Malang	-7.99953	112.60084	7	
+Toko Pelangi Malang	Jalan Klayatan II 50, Malang	-7.99901	112.61691	7	
+Pempek SPI	Sukun Pondok Indah, Malang	-7.99934	112.60949	7	f
+Tiwul Jatayu	Kemantren 1 no 29 RT 8 RW 3 bandungrejosari, Kecamatan Sukun	-7.99943	112.61266	7	f
+Mie Gacoan	Jalan S. Supriyadi, Kecamatan Sukun	-7.99858	112.61858	7	f
+Disini Coffee	Jl. Soedanco Supriadi 8 no.23 Malang, Jawa Timur	-7.99779	112.61835	7	c
+Makmur Jaya Motor	Jl. Pattimura No. 12 Malang	-7.99802	112.61102	7	
+Legi Karpet	Perumahan Sukun Pondok Indah Blok L No. 5, Bandungrejosari s, Kecamatan Sukun	-7.99795	112.60922	7	
+Cluster Sukun Pondok Indah No.88	Perumahan Sukun Pondok Indah, Kecamatan Sukun	-7.99747	112.60683	7	
+Ngemil D' Pawon	Jln. Kemantren 1 Gg. Brawijaya no. c5 Rt.12 Rw. 3 Bandungrej, Kecamatan Sukun	-7.99693	112.61443	7	f
+Kios Pakan Burung Pojok Pak Sukir	JL. RAYA WALET, Kecamatan Sukun	-7.99574	112.61906	7	
+BRI Sukun Cs_0811342428	Jl. S. Supriadi, Malang	-7.99614	112.61953	7	a
+TOPENG MALANGAN dan vas dekorasi berbahan fiberglassr	Jalan Kolonel Slamet Riyadi 48, Sukun, Malang City, East Jav	-7.99631	112.61946	7	
+De Jenangs Malang	Jalan Kakaktua Utara 38, Malang	-7.99343	112.61545	7	f
+Kantor Metropark Adigraha	Jl. Bandulan Baru, Bandulan, Kec. Sukun, Malang	-7.99177	112.60783	7	
+Mesjid Darusalam	Jl derkuku, Malang	-7.98974	112.61550	7	m
+Griya Bebii Luv Office Sukun	Jl. Raya Tanjung Putrayudha 1 No. 4, Mergan, Kecamatan Sukun	-7.98840	112.61494	7	
+Cv. Devmatech Indonesia	Jl. Terusan Mergan Raya No. 56 Rt 8 Rw 11, Kecamatan Sukun	-7.98729	112.61251	7	
+SMA Katolik Santa Maria	Jalan Raya Langsep 41, Malang	-7.98057	112.61502	7	m
+Taman Kanak-Kanak Islam Terpadu An-Nafi'	perum bandulan permai blok e, Malang Kota	-7.98445	112.60452	7	
+Ekklesia Full Gospel Church	Jalan S Supriyadi 39 AB, Malang	-7.99569	112.61996	7	m
+ITSK RS dr. Soepraoen	Jalan Sudanco Supriadi 2 22, Malang	-7.99281	112.61932	7	
+PStore	Jl. S Supriadi Gg. Ruko No.23, Malang Kota	-7.99828	112.61922	7	
+stpp malang	Malang Kota	-7.98221	112.61704	7	
+Nawakayas Travel	Jl. Roro Mendut No.5, RT.31/RW.06, Malang Kota	-7.99527	112.60020	7	
+TK PKK Bandulan	Jl. Bandulan Gg. 8B No.1 Blk B1, Malang Kota	-7.98106	112.60701	7	
+Alfamart	Jalan Tebo Utara 11, Malang	-7.98382	112.60207	7	s
+SPI malang	Perum Sukun Pondok Indah, Malang	-7.99752	112.60808	7	
+Ayam Tulang Lunak Bu Nanik	Perum Griya Sejahtera Lpk3, Jl. Roro Mendut No.5, Malang Kota	-7.99527	112.60020	7	f
+Kampung Terapi Sukun	Jalan S Supriadi 13A, Malang	-7.99380	112.61946	7	
+Rumah Undangan Malang	Unnamed Road, Malang Kota	-7.99730	112.61735	7	
+Zeezee Toys Rental	Perumahan desalvia residence No.B4, Malang Kota	-7.98911	112.61152	7	
+Raka car variasi	Perum mulyorejo residence blok b29, Malang Kota	-7.99129	112.60143	7	
+D'Gunung AngKringan	Perum Lpk 1 33, Malang	-7.99375	112.60381	7	f
+Gereja Katolik Kapel Gempol Malang	Gempol, Malang	-7.99581	112.61379	7	m
+IKI Cell Malang	Jl. I.R. Rais No.128B, Malang Kota	-7.98362	112.61904	7	
+Artamie Kitchen	Jalan S Supriadi 2e, Malang	-7.99400	112.61987	7	f
+Tahu Telor Jeng Anis	Jalan Anggur, Malang Kota	-7.98097	112.61367	7	f
+Pribumi Barber Tattoo	Jl. Raya Tebo Sel., RT.05/RW.02, Malang Kota	-7.99413	112.60188	7	
+NAGREM City	Malang	-7.98631	112.61337	7	
+PoJoK SuKuN PoNDoK InDah	Malang	-7.99817	112.60812	7	f
+Threes Salon	Jl. Siwalan No.8, Malang Kota	-7.98206	112.61317	7	
+Metro Park Adigraha	Bandulan baru, Malang	-7.98776	112.60690	7	
+Vandev Garment	jalan simpang raya langsep IV/11B, pisang candi, sukun, Malang	-7.98301	112.61349	7	
+Makam Tebo Selatan	Jalan Tebo Selatan, Malang	-7.98844	112.60357	7	
+Perumahan the Village	Jl Tebo Selatan, Malang	-7.98656	112.60182	7	
+Obelix Trans	Jalan S Supriadi 2357, Malang	-7.99651	112.61750	7	
+Warung Barokah	Jalan Ir Rais gang 9 No.167 Tanjungrejon Sukun, Malang Kota	-7.98327	112.61894	7	s
+Masjid Al-Abror	Jl. Mergan Raya, Malang Kota	-7.98417	112.61294	7	m
+TasawwufTrans	Perum Mutiara Residence 5, Malang	-7.99553	112.60377	7	
+Aneka Ikan Giling Malang - Toko Sabrina	gang Nikmat Jaya, Jl. Tebo Tengah, Malang Kota	-7.98612	112.60162	7	f
+Casa Lavenia	Jl. Raya Tebo Sel. No.245b, Mulyorejo, Kec. Sukun, Kota Mala	-7.98427	112.60221	7	
+Produsen Tenda Promosi malang	Jalan Tanjung Putpayudha IV 55, Malang	-7.98925	112.61462	7	
+Biara Novisiat	Jalan Bandulan, Malang	-7.98268	112.60245	7	
+Stan Malang	Jalan Bandulan Barat 332, Malang	-7.98036	112.60076	7	
+Fuhrer Industri	Jalan Bandulan Gang V 8b, Malang	-7.98119	112.60783	7	
+Es Degan NINIT dan Juice	Jalan Tanjung Putpayudha V 56, Malang	-7.98354	112.61005	7	f
+Es Degan NINIT dan Juice	Jalan Tanjung Putpayudha V 56, Malang	-7.99126	112.61320	7	f
+Emba Jeans	Malang Kota	-7.98638	112.61706	7	
+Seminari Tinggi CM	Jl. Raya Langsep No.45, Malang Kota	-7.98079	112.61476	7	
+Bird.828	Jalan Simpang Putpayudha II 15, Malang	-7.98938	112.61417	7	
+Princess cemploon advertising	Jalan Wagir 18, Malang Kabupaten	-7.98434	112.60343	7	
+Sedot WC UPT PALD Kota Malang	Jl. Rawisari, Kelurahan Mulyorejo, Kecamatan Sukun, Malang	-7.98155	112.61270	7	
+Terminal Mulyorejo	Jl. Raya Mulyorejo, Malang	-7.99450	112.60081	7	
+Kapten Fried Chicken	Malang Kota	-7.98711	112.61596	6	f
+Masjid Al-Hidayah	Jl. Parkit Utara No.38, Malang Kota	-7.98943	112.61629	6	m
+Prodi Rekam Medis Soepraoen	Jalan Supriyadi 10, Malang	-7.99659	112.61967	6	
+Phd Sukun	Jalan Supriyadi 31, Malang Kota	-7.99924	112.61864	6	f
+Arwana Tour	Jalan Simpang Raya Langsep 21, Malang	-7.98051	112.61444	6	
+SAM Fitness Store	Jl. Kurmo No.18, Malang Kota	-7.98041	112.61208	6	f
+Mier Dessert & Patisserie	Ruko Centra Niaga Ijen Ruko Ijen Nirwana H2 No. 14-16 Masuk , Malang Kota	-7.98296	112.61599	6	f
+The Wagging Tail Kennel Malang	Jalan Siwalan 8, Malang	-7.98222	112.61336	6	
+Zeuz and friends	Jl. IR RAIS IX, Malang	-7.98634	112.61724	6	
+Dea Bakery	Gg. 1 No.34 kav. 3, Malang Kota	-7.98357	112.60913	6	f
+Bengkel Motor AKA	Jl. Raya Walet, Malang Kota	-7.99230	112.61877	6	
+nasyatour.id	Jl. KRI Badik Kav.7-8, Malang	-7.99966	112.61864	6	
+Abdullah Mosque	Gg. Masjid Jl. S. Supriadi, Malang Kota	-7.99644	112.61938	6	m
+Mars Adv	Jalan Bandulan 1B 29, Malang	-7.98411	112.60886	6	
+RentalmobilMalang_DistyTrans	PERUM GRAHA MUSTIKA B2 Sukun - Malang	-7.99420	112.61980	6	
+DPC GMNI Malang	Jalan Megan Sekolahan 25, Malang Kota	-7.98478	112.61449	6	
+Pecel Kelud Asli Kediri	Gang 8B 433, Malang	-7.98131	112.60542	6	
+Masjid Firdus	Jalan Kemantren Gg Abd Jalil,Bakalan Krajan,Sukun, Malang	-7.99873	112.61423	6	m
+Masjid Al-Hikmah	Jalan I.R. Rais, Tanjungrejo, Malang	-7.98406	112.61778	6	m
+Jasa Pasang dan Service Water Heater Malang	Jl. Bandulan Baru No.227, Malang Kota	-7.99007	112.60687	6	
+Bu'fie Wedding Decor Merchandise	Jl. Bandulan Jl. Bandulan Gg. 8 No.487, Malang Kota	-7.98249	112.60611	6	
+Go Foto Malang	Jalan Mergan Lor 614, Malang	-7.98510	112.61571	6	
+Aladin tikar	Jl. Tj. Putra Yudha II No.22, Malang Kota	-7.98982	112.61425	6	
+Persada Adv-Seminar Kit	Graha Sukun permai B16, Gg. 3 No.03, RT.06, Malang Kota	-7.99557	112.60451	6	
+Camilan Sehat Bawang Hitam Black Garlic Dejanu	Jalan Istana Dieng Raya II 18, Malang	-7.98665	112.60069	6	f
+Camilan Sehat Bawang Hitam Black Garlic Dejanu	Jalan Istana Dieng Raya II 18, Malang	-7.99079	112.60088	6	f
+Elladerma Skin Care	Jalan Siwalan 4, Malang	-7.98181	112.61340	6	
+Warung Teras Sukun	Jl. S. Supriadi Gg. 6 No.2305, Malang Kota	-7.99618	112.61752	6	f
+Supralita Mandiri. PT	Jalan Bandulan 8, B / 14, Malang	-7.98258	112.60551	6	f
+Visual Optik	Ruko Centra Niaga, Bareng, Jl. I.R. Rais ijen H2-6, Malang Kota	-7.98327	112.61605	6	
+Indomaret	Jalan Raya Bandulan 30, Malang	-7.98397	112.61045	6	s
+Kia Souvenir	Malang	-7.99850	112.61198	6	
+never.eat.alone.food	Jalan Villa Bukit Tidar 1, Malang	-7.98785	112.61185	6	f
+Perumahan Taman Mulyorejo	Jl. Raya Tebo Sel. Gg Ikilaptop, Malang Kota	-7.98780	112.60274	6	
+RoboEdu	Kota Malang	-7.99136	112.60130	6	
+Cumolo Kids	Jalan Tebo Selatan 4, Malang Kota	-7.98863	112.60374	6	
+Suka Aman	Jl. S. Supriadi No.27, Malang Kota	-7.99863	112.61884	6	
+BMI Motor Malang	Malang	-7.98623	112.60019	6	
+Kapel St. Theresia Lisieux	Jl. Gempol Marga Bhakti. Sukun, Malang	-7.99582	112.61395	6	m
+Raudhatul Athfal RA Muslimat Nu 15	Malang	-7.99703	112.61696	6	
+Nikijoyo PT	Jalan Bandulan 147, Malang	-7.98289	112.60268	6	
+Toko Sumber Baru	Jl. I.R. Rais No.88E, Malang Kota	-7.98335	112.61522	6	
+Wgtrans Tour	Gg. VI E No.877, Malang Kota	-7.98228	112.60970	6	
+Warung Pojok Spesial Belut	Jl. Mergan Jl. Klp. Sawit No.1, Malang Kota	-7.98380	112.61265	6	s
+Geo Coffee	Sukun Pondok Indah 9, Malang	-7.99777	112.60929	6	c
+Kios pakan burung pojok	Malang	-7.99243	112.61874	6	
+Bandulan Gang 8B	Jalan Bandulan 8, Malang	-7.98553	112.60828	6	
+Sipit Box Malang	Jl. Klayatan Gg. I No.1, Malang Kota	-7.99999	112.61545	6	
+Tupperware	Jl. Raya Langsep No.53, Malang Kota	-7.98216	112.61498	6	
+Perumahan LPK 1	Perum LPK I No.73, Malang Kota	-7.99317	112.60256	6	
+Masjid Nurul Falah	baru di dekat, Jl. Bandulan, Malang Kota	-7.99062	112.60767	6	m
+Naka pet hotel	Jalan Bandulan Gang V 541, Malang	-7.98167	112.60730	6	
+Yanti Rosita Rumah Jahit dan Boutique	Jl. Parkit Utara No.10, Malang Kota	-7.99010	112.61618	6	
+GBT Kristus Pelepas	Jl. S. Supriadi Jl. S. Supriadi Gg. 6 No.36, Malang Kota	-7.99624	112.61774	6	m
+Masjid Sirotul Jannah	Jalan Mergan Kelapa Sawit, Malang	-7.98113	112.61131	6	m
+Mafia Roster Beton	Malang	-7.98083	112.61868	6	
+perkutut utara no 4	Jl. Perkutut Utara No.4, Malang Kota	-7.98927	112.61569	6	
+Bengkel Berkah Understeel - Bengkel Spesialis Kaki Kaki Mobil	Jalan Kemantren 1 2, Malang	-7.99916	112.61555	6	h
+Ruang Bougenville RST. Dr. SOEPRAOEN	Jl. S. Supriadi, Malang Kota	-7.99013	112.61962	6	h
+Moschino Kosmetik	Jalan Tanjung Putpayudha III 4, Malang	-7.98716	112.61346	6	
+Pecel Rawon Lodeh Buk Karmiyati Anggur	Jl. Anggur, Malang Kota	-7.98092	112.61330	6	f
+SDN Tanjungrejo 1	Jalan Megan Sekolahan 4, Malang	-7.98626	112.61555	6	
+Bandulan 1F No.20A	Jl. Bandulan Gg. 1F No.20A, RT.04/RW.004, Malang Kota	-7.98638	112.60947	6	c
+SDN Bandulan 2	Jalan Raya Bandulan 198, Malang Kota	-7.98302	112.60280	6	
+Pawon Oeti	Jl. Sukun Pd. Indah Raya T No.11, Malang Kota	-7.99764	112.60793	6	f
+Toko Safa Toys	Jl. Raya Tebo Sel, Malang Kota	-7.98640	112.60125	6	
+TK Katolik Santa Maria III	Jl. Ananas No.45, Malang Kota	-7.98269	112.61396	6	
+Kurmo Clinic	Jalan Kurmo 6, Malang	-7.98013	112.61266	6	h
+KUA Sukun Malang Official	Sukun Pondok Indah 2, Malang Kota	-7.99938	112.60928	6	
+Joko santoso Montir	Jl. Danuri No.10, Malang Kota	-7.99850	112.61135	6	
+Ijen Suites Grand Ballroom	Ijen Suites Resort & Convention, Lt. 1, Malang Kota	-7.98092	112.61591	6	
+Max Production	Rich Garden Regency, blok D-1, Lesanpuro, Malang	-7.99135	112.61508	6	
+Tangan Kreatif Advertising	Jl. I.R. Rais No.305A, Malang Kota	-7.98351	112.61770	6	
+Yayasan Persatuan Perawan Maria	Jalan Simpang Langsep 15, Malang	-7.98274	112.61332	6	
+Agung Optik	Jalan Raya Bandulan, Malang	-7.98313	112.60257	6	
+ARAtech speed motor jatim	Mulyorejo Residence D/10, Malang	-7.99047	112.60139	6	
+Red propolis	Jalan Raya Walet 1, Malang	-7.99131	112.61840	5	
+Alfamart	Kel, Jl. S. Supriadi No.30-31, Malang Kota	-7.99918	112.61871	5	s
+Nempitu Kelir	Jalan Gempol 2, Malang	-7.99093	112.61147	5	
+King Konveksi Kaos, Sablon & Bordir	Jalan Gelatik Dalam 11, Malang	-7.99316	112.61626	5	
+Wisata Kampus	Jalan Kepodang 21, Malang	-7.99143	112.61692	5	
+KnR Optik	Malang Kota	-7.99248	112.61267	5	
+Ahass Bandulan Motor	Jalan Bandulan no 15, e No.15 f, Malang Kota	-7.98375	112.61051	5	
+Mutiara Residence	Jl. Raya Tebo Sel, Malang	-7.99589	112.60360	5	
+SPOT ON 92799 Tanjung Indah Homestay Syariah	Jalan Seroja, Malang Kota	-7.98190	112.61530	5	
+hidden garage	jl. ikan tombro, Malang	-7.98079	112.60334	5	f
+Masjid Baiturrohmah	Jl. Klp. Sawit No.27, Malang Kota	-7.98203	112.61185	5	m
+Bakso Simpang Sukun Sudi Mampir	Malang	-7.99493	112.61337	5	f
+INDODEV Cyber Kreasi	Jl. Rajawali No.14, Malang Kota	-7.99076	112.61929	5	
+Laundry Perimas Malang	Jalan Kolibri 15, Malang	-7.98848	112.61792	5	
+Warung Pak Darso	Jl. Mergan Lori, Malang Kota	-7.98762	112.61603	5	f
+Hirha.Collection	Jalan Dali Utara 24, Malang	-7.98895	112.61572	5	
+Pasar Minggu Mulyorejo	Malang	-7.99082	112.60223	5	f
+Agen Distributor Resmi PT Natural nusantara	Jalan S Supriadi 94, Malang	-7.99547	112.61997	5	
+Bandulan GG 6	Jl. Bandulan Gg. 8, Malang Kota	-7.98044	112.60723	5	
+B Fried Chicken Exprezz	Jalan Ir Rais 119, Malang	-7.98472	112.61691	5	f
+rahman yamaha malang	Jalan I R Rais 306, Malang	-7.98500	112.61806	5	
+Seblak Pawon Mbakyu	Jl. Bandulan Gg. 8B No.440, Malang Kota	-7.98122	112.60480	5	f
+Kantor Pelayanan Kekayaan Negara dan Lelang Malang	Jalan S Supriadi 157, Malang	-7.99763	112.61926	5	
+G-Burger	Jalan Raya Gg. VI - D No.3 Kav. 8, Malang Kota	-7.98150	112.61003	5	f
+Kupang Lontong & Sate Kerang	Jl. S. Supriadi No.130, Malang Kota	-7.99638	112.61960	5	f
+Kiki Mars Cargo	Jalan Rangkok Selatan 15, Malang	-7.99416	112.61530	5	
+Ayu Yamaha Malang	Jalan I R Rais 306, Malang	-7.98366	112.61919	5	
+PT. Utama Mama	Jl. Bandulan Bar, Malang Kota	-7.98169	112.60213	5	
+Kantor Kelurahan Tanjungrejo	Jl. Terusan Mergan Raya, Malang Kota	-7.98809	112.61254	5	
+Agen Kerupuk Amplang	Jalan Merpati Utara 83, Malang	-7.98865	112.61626	5	
+Makam mergan	Jl. Mergan Keramat, Malang Kota	-7.98552	112.61255	5	
+Buana Herbalindo	Jalan Bandulan 8, Malang	-7.98553	112.60828	5	
+Bandulan VI/548	Jl. Bandulan 6 No.548, Malang Kota	-7.98159	112.61021	5	
+Masjid Al Fatah	Jalan Gempol Sukun 21,Mulyorejo,Sukun, Malang Kota	-7.99489	112.61483	5	m
+nasi goreng pak jo	Jl. Mergan Musholla Bunder No.615, Malang Kota	-7.98594	112.61575	5	f
+TK Marga Bhakti	Jalan, Malang Kota	-7.99295	112.61311	5	
+Boska Indonesia	Jl. Sukun Gempol No.26, RT.09/RW.09, Malang Kota	-7.99236	112.61257	5	s
+Tebo Tengah	Jl. Tebo Tengah No.39, Malang Kota	-7.98632	112.60294	5	
+Hasz Suit & Uniform	Jalan Bandulan 9 607, Malang	-7.98436	112.60513	5	
+Cafe Surobadog	Malang	-7.99205	112.61303	5	c
+Nakamie	Jalan Bandulan Baru 36, Malang	-7.98919	112.60477	5	c
+furniture kayu Custom	Jalan Klayatan 41, Malang	-7.99849	112.61600	5	
+SDN Bandulan 5	Malang Kota	-7.99097	112.60764	5	
+Ahass 09038 SS Bandulan Motor	Jalan Raya Bandulan 15D, Malang	-7.98206	112.60711	5	
+Ivana Salon beauty	Jl. Bandulan No.173, Malang Kota	-7.98209	112.60319	5	
+abadijaya cell	Jl. Raya Sidorahayu, Malang Kota	-7.99718	112.60013	5	
+Kupang Pak Ali	Jl. Raya Langsep, Malang Kota	-7.98150	112.61453	5	f
+Bakso Pak Bari	Jl. Klayatan 1 No.16, RT.05/RW.12, Malang Kota	-7.99985	112.61599	5	f
+Megs Kitchen Olshop	Jalan Bandulan 8, Malang	-7.98256	112.60449	5	f
+Ulew Coffe	Jl. S. Supriadi Gg. 6 No.2406, Malang Kota	-7.99665	112.61852	5	c
+Perumahan Sukun Pondok Indah	Blk. W No.no, Malang Kota	-7.99920	112.60936	5	
+Tebo Selatan	Jl. Raya Tebo Sel. No.169, RT.003/RW.002, Malang Kota	-7.98993	112.60515	5	
+Mushollah Nurul Iman	Jalan Terusan Putra Yuda No.5, Malang Kota	-7.98934	112.61343	5	m
+Perumahan BTN Jl. Anggur	Jl. Anggur Blok B No. 13B, Malang Kota	-7.98092	112.61330	5	
+Hair Custom BARBERSHOP	Jl. Mergan Lori, Malang Kota	-7.98694	112.61601	5	
+Perum Rafflesia Regency	Jl. Rafflesia Regency No.A-4, Malang Kota	-7.99835	112.60671	5	
+Coffee Mami Malang	Jalan Danuri, Malang	-7.99907	112.61114	5	c
+Bakso Malang Frozen Basoka	Jalan Mergan Kelurahan C 29, Malang	-7.98677	112.61362	5	f
+Bank BRI Unit Sukun Malang	Jl. S. Supriadi No.44, Malang Kota	-7.99607	112.61955	5	a
+TOKO Gorden Malang	Jalan Raya Bandulan 176, Malang	-7.98208	112.60332	5	
+Kurnia Kitri Ayu Farm Malang	Jalan Rajawali 10, Malang	-7.99087	112.61993	5	
+Warung Lalapan Cak Wito Cabang RST	depan toko.Hujan Berkat, Jl. S. Supriadi, Malang Kota	-7.99881	112.61891	5	f
+Bgskinpusat.malang	Jalan Tanjung Putpayudha III 4, Malang	-7.98814	112.61529	5	
+Family Fit Community	Jalan Ir Rais 257A, Malang	-7.98357	112.61818	5	
+Sarung jok mobil	Jalan Mergan 54, Malang	-7.98882	112.61613	5	
+Cekeratulmaut	Jalan Klayatan 1, Malang	-7.99849	112.61600	5	f
+Artsipro	Jalan Kepodang 21, Malang	-7.99143	112.61692	5	
+Lapangan Sepakbola Cindi	Jl. Raya Mulyorejo, Malang	-7.99052	112.60071	5	
+Makam Kutobedah	Bandulan, Malang	-7.98129	112.60795	5	
+Rumah Bersalin Panti Gowindo	Jalan Manyar 42, Malang	-7.99373	112.61674	5	h
+KOST Kirana	JL. BANDULAN IX / 586 B, Malang	-7.98360	112.60545	5	
+Clearesta Indonesia	Jalan Raya Bandulan 17, Malang	-7.98036	112.60893	5	
+Sma N 3 tatuleu	Jalan Raya Bandulan 332, Malang	-7.98357	112.60213	5	
+Pangsit Mie Bakso Atlantik	Jl. Mergan Lori No.2, Malang Kota	-7.98374	112.61428	5	f
+Nep Kid Production	Jalan I R Rais 306, Malang	-7.98366	112.61919	5	
+GPDI Hosana Janti	Jl. Simpang Janti Bar. No.28, Malang Kota	-7.99983	112.61893	5	m
+TK Agape Malang	Gg. VI E No.2, Malang Kota	-7.98219	112.60979	5	
+Klinik Kesehatan Ar Razy	Malang	-7.98899	112.61289	5	h
+Sunflower Regency	Jl. Salahutu No.11, Malang Kota	-7.98231	112.60219	5	
+Lensa Kacamata Blueray	Jalan Ir Rais 14, Malang	-7.98424	112.61504	5	
+Bank BNI SuHat Malang	Jl. Soekarno Hatta, Malang	-7.98301	112.61440	5	a
+Perumahan Sukun Pondok Indah Blok N 10	Jl. Sukun Pd. Indah Raya, Malang Kota	-7.99756	112.60960	5	
+Agen Minyak Kutus Kutus Malang	Jalan Klayatan 2 25, Malang	-7.99849	112.61600	5	h
+Yamaha Anugerah Motor Malang	Jl. I.R. Rais No.301, Tanjungrejo, Kec. Sukun, Malang	-7.98366	112.61919	5	
+Macca Karya, CV. kontraktor rumah ruko kos Malang Blitar Pasuruan	Pondok Cempaka Indah E/14, Malang	-7.99107	112.60509	5	
+Dell Diamond	Jl.Bandulan gg5 RT08/RW 02, Malang	-7.98256	112.60449	5	
+Grosir Telur	jl bandulan IX 629, Malang	-7.98475	112.60587	5	
+PT Irianto Jaya Teknik pabrik pisau rotary traktor cap GAJAH	Jl. Bandulan No.93, Malang Kota	-7.98314	112.60681	5	
+Fabulous Holiday Tours & Travel	Jl. Soekarno Hatta Perum Griyashanta B216, Malang	-7.98527	112.61767	5	
+Pengobatan Bekam Sunnah	Jalan Ikhwan Ridwan Rais 2 Depan Ruko 64, Malang	-7.98291	112.61990	5	h
+Agen Nasa Sukun	Jl tanjung putra yudha 1 rt 7, rw11 No.59, Malang Kota	-7.98945	112.61474	5	
+Pempek 89 Palembang	Jl. Perkutut Utara No.29, Malang Kota	-7.98835	112.61594	5	f
+Prawira Komputer	Jl Bandulan VIII No. 311, Malang	-7.98357	112.60213	5	
+Bengkel Cellular	Malang Kota	-7.98784	112.60799	5	
+Stmj Mergan Lori	Jl. Mergan No.274, Malang Kota	-7.98860	112.61620	5	c
+Dali Utara	Jl. Dali Utara No.25, Malang Kota	-7.98852	112.61551	5	
+4-4-2	Sukun, Malang	-7.99359	112.61942	5	f
+Omah Inoz	no, Jl. Klayatan 1 No.54, 65148, Malang Kota	-7.99869	112.61655	5	
+Masjid al Ikhsan	Malang	-7.99792	112.61388	5	m
+Mie Hotsa	Jalan Ir Rais 92, Malang	-7.98324	112.61794	5	f
+Terbul Tuyul	Jalan Jupri 621, Malang	-7.98391	112.61351	5	f
+Pujasera Rizky	Jalan Agus Salim, Malang Kota	-7.98257	112.60886	5	f
+Nasi Bakar MaDam Malang	Jalan Perkutut Utara 1, Malang	-7.98947	112.61575	5	f
+Sosis bakar dan aneka seafood bakar (Warung Joe)	Jl. Sikatan No.10, Malang Kota	-7.98913	112.61502	5	c
+Sari Nikmat frozen	Jalan Terusan Mergan Raya 8, Malang	-7.98862	112.61230	5	f
+Sari Nikmat frozen	Jalan Terusan Mergan Raya 8, Malang	-7.99461	112.62000	5	f
+Dapur Ayam Pasar Mergan	Jln Raya Langsep, Malang	-7.98348	112.61494	5	
+Tahu Campur Pasar Mergan	Jl. I.R. Rais No.559, Malang Kota	-7.98348	112.61494	5	f
+Warung Sate Bu Nurul	Jl. Raya Tebo Sel., RT.9/RW.2, Malang Kota	-7.98921	112.60442	5	f
+Perum Pondok Cempaka Indah	Jl. Raya Tebo Sel, Malang Kota	-7.99050	112.60371	5	
+Bengkel Pak Sanu	Jalan Bandulan Baru 144, Malang	-7.98756	112.60481	5	
+Kolam mburry	Jl. Kh. Moch toha Rt.29 Rw.04 (selatan masjid darussalam)\nJ	-7.99098	112.61526	5	
+Ajieb Study Club	Jalan Bandulan 12, Malang	-7.98224	112.60413	5	
+Masjid Tanjungrejo	Malang	-7.98358	112.61742	5	m
+Lensa Kacamata Blueray	Jalan Ir Rais 14, Malang	-7.98631	112.61687	5	
+Lalapan arema	Jalan Tanjung Putrayudha II 9b, Malang	-7.98872	112.61427	5	f
+Kedai STMJ & Pangsit Mie Tuman Malang	Malang	-7.98380	112.61311	5	
+Sukun Pondok Indah	Malang Kota	-7.99818	112.61034	5	
+Irianto Jaya Teknik	Malang	-7.98314	112.60681	5	
+Pos Mataram Bandulan	Jl. Bandulan Gg. 8 No.9-15, Malang Kota	-7.98038	112.60725	5	
+Aerro Salon	Jalan Bandulan 1B 49, Malang	-7.98089	112.60854	5	
+Harmony Printing	Jl. I.R. Rais No.119H, Malang Kota	-7.98348	112.61576	5	
+Merpati 24A	Jl. Merpati Utara No.24A, Malang Kota	-7.98971	112.61701	5	
+Nakmuay Malang	Jalan S Supriadi 159, Malang	-7.99768	112.61926	5	
+86 crew	Jalan Bandulan Baru 25, Malang	-7.98664	112.60519	5	
+Kantor Samsat Kota Malang	Jalan Supriyadi 80, Malang	-7.99905	112.61839	5	
+Ocha Kitchen	Jl. Jalak No.3, Malang Kota	-7.99161	112.61720	5	f
+Rabata Muslimat Nu	Jl. Puter Tengah No.36, Malang Kota	-7.99230	112.61507	5	
+Ud Elang Jaya	Jl. Cendrawasih, Malang Kota	-7.99117	112.61587	5	
+LBS Mergan	Jl. Jupri No.63, Malang Kota	-7.98389	112.61288	5	f
+Langgar Al-Falah	Jl. Mergan Raya Jalan Simpang Darmo Permai Selatan XV, Malang Kota	-7.98410	112.61624	5	m
+Perum New Mulyorejo Asri B-8	Perum Jl. New Mulyorejo Asri No.B8, Malang Kota	-7.99640	112.60319	5	
+Ahass Bandulan Motor	Jalan Raya Bandulan 15, Malang	-7.98285	112.60680	5	
+Sarang Kopi	Jalan Raya Mulyorejo kelurahan mulyorejo nomor A7, Sukun, Malang Kota	-7.99174	112.60178	5	c
+Soto Ayam Lamongan Tanjung	Jl. I.R. Rais No.559, Malang Kota	-7.98343	112.61538	5	f
+IR. Rais IX/150B	Gg. 9 No.257a, Malang Kota	-7.98375	112.61832	5	
+Casa Lavenia	Jl. Raya Tebo Sel. No.245b, Malang Kota	-7.99409	112.60170	5	
+VIDOJ	Malang Kota	-7.99852	112.60667	5	
+Fechris Shop and Snack	Jl. Kakak Tua Sel. No.12, Malang Kota	-7.99383	112.61543	5	
+Dea Bakery Sukun	Jalan S Supriadi 56, Malang Kota	-7.99126	112.61988	4	
+Perum Dieng Inside A 95	Perum Dieng Inside No.A-95, Malang Kota	-7.99118	112.60712	4	
+dieng inside	Jl. Raya Tebo Sel, Malang Kota	-7.99104	112.60719	4	
+Kevin Kosplay	Jl. Kawista No.11a, Malang Kota	-7.98079	112.61261	4	
+Budi Ayuga Art Performance Studio	Jl. Tj. Putra Yudha 4 No.44, Malang Kota	-7.98809	112.61516	4	
+Kim Cellular	Sukun Gempol No.14, Malang Kota	-7.99487	112.61398	4	
+Kopi Suwaree Roastery	Jl. Suwari Sel. No.21, Malang Kota	-7.99095	112.61739	4	c
+TK Aisyiyah 8	Jalan Manyar 29, Malang Kota	-7.99352	112.61654	4	
+Frans Meat Shop	Jl. Siwalan No.4, Malang Kota	-7.98196	112.61361	4	f
+Masjid Nurul Jannah	Jl. Tanjung Putra Yudha 6b No.17, Malang Kota	-7.98941	112.61275	4	m
+SANVI	Jalan Raya Mulyorejo 12, Malang	-7.98669	112.60080	4	
+Ayowes	Jalan Kepodang 21, Malang Kota	-7.99156	112.61639	4	
+SDN Ngijo 02	Jalan Merpati 62, Malang	-7.99009	112.61721	4	
+De Capuccino Cincau	Gg. 9 No.609, Malang Kota	-7.98453	112.60535	4	f
+Mi Sunan Gunung Jati	Malang	-7.99820	112.61780	4	
+Masjid Al-Istiqomah	Jl. Kepodang No.16, Malang Kota	-7.99131	112.61693	4	m
+Cucu Coklat Cincau	Jalan Tebo Selatan 103, Malang	-7.99278	112.60201	4	c
+Perum LPK 1, No. 69	Perum LPK I No.69, Malang Kota	-7.99304	112.60229	4	
+Pecel Punten 22	Jl. Tj. Putra Yudha II No.2, Malang Kota	-7.98820	112.61453	4	f
+Es Buah Mbak Imas	Jl. Bandulan No.110, Malang Kota	-7.98274	112.60576	4	
+Asia Tailor	Pasar Sukun, Jl. S. Supriadi No.Bedak 2, Malang Kota	-7.99712	112.61934	4	
+ICT Kampus 3 Universitas Muhammadiyah Malang	Hotspot ICT UMM, Malang Kota	-7.98250	112.60851	4	
+pak cip pijat refleksi	Jalan Tebo Utara 20, Malang Kota	-7.98557	112.60085	4	
+SD Negeri Bandulan 4	Jl. Bandulan Gg. 8B 2 No.31, Malang Kota	-7.98087	112.60772	4	
+Bright Les Privat	Jalan Mergan Kelurahan C 16, Malang	-7.98796	112.61340	4	
+Nyewain Mobil	Jl. Tebo Utara No.30, Malang Kota	-7.98426	112.60214	4	
+Sopo Ngiro Toko	Jalan IR Rais 119, Malang Kota	-7.98348	112.61958	4	f
+Nikmat Rasa	Jalan Merpati Utara 30, Malang	-7.98966	112.61686	4	f
+MalangEvent.com	Jl. Mergan Lori No.612, Malang Kota	-7.98534	112.61563	4	
+Rekomendasi Produk Viral Unik Bermanfaat	Jalan Perkutut Utara 1, Malang	-7.98943	112.61581	4	
+PT. Pencurian Sempak Perawan	Jalan Bandulan no. 505, Malang	-7.98348	112.60838	4	c
+cjphonestoremalang		-7.98406	112.61684	4	
+Sishos Taman Anggur	Jl. Taman Anggur, Malang Kota	-7.98157	112.61303	4	
+Agen Tenda Promosi Malang	Jl. Tj. Putra Yudha Gg. VI No.55, Malang Kota	-7.99024	112.61299	4	
+Kelas Kak Nunu	Jalan Menco 7, Malang	-7.99184	112.61758	4	
+Bramatimoer Sepatu Kulit	Bandulan Gg. V No.718, Malang Kota	-7.98466	112.60757	4	
+RST Supraun	Jalan S.Supriyadi, Malang Kota	-7.99918	112.61875	4	h
+Aki Sentral Sukun	Jalan Arif Margono, Malang City, East Java	-7.98778	112.61615	4	
+Masjid Jami' Miftahul Huda	Jl. Bandulan, Malang Kota	-7.98268	112.60564	4	m
+Mushola Sabilillah	Jl. Mergan Veteran No.21, Malang Kota	-7.98714	112.61449	4	m
+Balai RW IX Kelurahan Tanjungrejo	Jl. Sukun Gempol No.2, RT.03/RW.09, Malang Kota	-7.99492	112.61561	4	
+Rumi Store	Jl. Bandulan No.34 Kav 4-5, Malang Kota	-7.98335	112.60918	4	
+Tribun Pojok Sukun	Jl. Nuri, Malang Kota	-7.99342	112.61565	4	f
+Ruko Centra Niaga Ijen	Jl. I.R. Rais No.119G, Malang Kota	-7.98328	112.61592	4	
+Gapoktan Mulyo Santoso	Jl. Rajawali No.6, Malang Kota	-7.99082	112.61953	4	
+Paqud Al Falah	Perumahan Bandulan Baru No.24 25, Malang Kota	-7.98697	112.60387	4	
+Kantor Bus Gunung Harta	Jalan Pattimura, Malang Kota	-7.99906	112.61892	4	
+SKY BAR Mobile Legends	Perumahan Graha Sukun Permai A8, Malang Kota	-7.99577	112.60491	4	
+Bank Sampah Malang	Jl. S. Supriadi No.38 A, Malang Kota	-7.99546	112.61951	4	a
+Makam RW 09 Gempol	Jl. Sukun Gempol No.10, Malang Kota	-7.99302	112.61359	4	
+Sahabat Sejati | Malang	JL.Rengganis No.14, Malang Kota	-7.98838	112.61821	4	s
+Klinik Terapi Fisik dan Psikologis Tapping Seft	Jl. Bandulan Perum Bandulan Permai Bl No.E/85, Malang Kota	-7.98281	112.60640	4	h
+TPQ Mutiara Sunnah	Jl. Tj. Putra Yudha I No.50, Malang Kota	-7.98939	112.61456	4	
+Mamita Fashion	Jalan klayatan gang 1 nomer 54, RT.04/RW.12, Malang Kota	-7.99874	112.61653	4	
+Mergan kelurahan d/25	Jl. Mergan Kelurahan Blk. B blok d/25, Malang Kota	-7.98624	112.61384	4	
+Pawon Nenek Malang	Jl. Terusan Larwo No.250F, Malang Kota	-7.98778	112.61691	4	f
+PO Pelita Mas	Jl. Kolonel Slamet Riyadi No.25, Malang Kota	-7.99843	112.61893	4	
+Warung Abadi	Jl. S. Supriadi No.56b, Malang Kota	-7.99682	112.61922	4	f
+Azaliamart	jln masjid ,banaran kec bumiaji, Malang Kota	-7.98242	112.61217	4	
+Uwoama Indonesia	Jalan Tebo Selatan 25, Malang	-7.98905	112.60406	4	f
+Terserah Malang	Jl. Anggur No.6, Malang Kota	-7.98098	112.61308	4	c
+Wikwik Collection	Gg. 9 No.599, Malang Kota	-7.98433	112.60514	4	
+Headbanger Projects	Jalan Tebo Selatan 222, Malang	-7.99030	112.60370	4	
+Mergan Sekolahan	Jl. Mergan Sekolahan, Malang Kota	-7.98506	112.61466	4	
+Mitra Rejeki Lestari PT	Jalan Raya Bandulan 7, Malang	-7.98385	112.61102	4	
+Andy Salon & Bridal	Jalan Pekalongan 10, Malang Kota	-7.98726	112.61794	4	
+Tambal Ban Mergan	Malang Kota	-7.98326	112.61418	4	
+kanopi membran malang	Jl. Tj. Putra Yudha Gg. VI No.55, Malang Kota	-7.98996	112.61303	4	
+Miss Bardot Kitchen	Jl. Raya Langsep No.60, Malang Kota	-7.98108	112.61441	4	f
+Street Nine	Jl. Bandulan IX No.619, Malang Kota	-7.98467	112.60574	4	
+Bakwan Nita Pangsit Mie Ayam & Cwie Mie	Jl. Bandulan No.50, Malang Kota	-7.98351	112.60914	4	f
+TK Muslimat NU 26	Jalan Mergan XIX/14,Mulyorejo,Sukun, Malang	-7.98737	112.61243	4	
+Kentra CV	Jalan S Supriadi 93,Bakalan Krajan,Sukun, Malang	-7.99581	112.61951	4	
+Sate Tusuk Rais	Jl. Ikhwan Ridwan Rais Gg. 9 (dalam) Kav. B-8, Malang Kota	-7.98737	112.61825	4	f
+Pelangi Cell	Jl. Bandulan No.204, Malang Kota	-7.98366	112.60239	3	
+Kipuwlashes	Jl. Perkutut Utara No.07, Malang Kota	-7.98921	112.61566	3	
+FN CHICKEN	Jl. Jupri No.1 d, Malang Kota	-7.98369	112.61404	3	f
+Perum Safe Garden	Jl. Raya Tebo Sel, Malang Kota	-7.99238	112.60248	3	
+BSP Frozen Food	Jl. Mergan Lori No.44, Malang Kota	-7.98495	112.61546	3	f
+Apotek K-24 Pasar Mergan Malang	Jl. I.R. Rais No.558, RT.001/RW.006, Malang Kota	-7.98347	112.61538	3	h
+TPU Mergan	Jl. Mergan Raya No.14, Malang Kota	-7.98480	112.61193	3	
+Toko Favoritku	Jalan Malwis Barat 36, Malang	-7.99216	112.61568	3	
+Toko Tani Maju	Jalan Tebo Selatan 5, Malang	-7.98860	112.60365	3	
+Zikatt Bozzz	Jl bandulan, Malang	-7.98785	112.61584	3	
+Terapi Bekam Di Malang	Jl. Sukun Sidomulyo No.39, Malang Kota	-7.99159	112.61449	3	h
+Kalampoki House	Jalan Gandaria 29, Malang	-7.98073	112.61191	3	c
+Papa Biru	Malang	-7.98683	112.61227	3	
+MJ Kitchen Malang	Jl. Ijen Nirwana Residence Green Leaf No.D3 1, Malang Kota	-7.98096	112.61772	3	f
+Ampera Serunai Minang	Malang Kota	-7.99591	112.61980	3	f
+Hoo Set Restaurant	Jalan Simpang Raya Langsep 61, Malang	-7.98275	112.61514	3	f
+Goedang Property	Jalan Raya Bandulan 170, Malang	-7.98220	112.60385	3	
+Bobo's Leather Craft	Jalan Rangkok Selatan Nomor 34 Sukun, Sukun, Malang, Malang Kota	-7.99430	112.61515	3	
+Risa Online Shop	Gg. 1 Nomer No.94, RT.13/RW.04, Malang Kota	-7.98732	112.61022	3	
+SPS Pos PAUD Sang Surya	JL. Abdul Jalli 1 No.56, Malang Kota	-7.99975	112.61005	3	
+Surya promo	Sukun pondok indah blk AA no 5, Malang Kota	-7.99633	112.60719	3	
+Warung Moro Seneng	Jl. Kemantren 1 No.34, Malang Kota	-7.99892	112.61411	3	f
+De Muna	Gg. 9, Malang Kota	-7.98486	112.61812	3	c
+Danilla Visual	Jalan Putra Yudha III No.1B, Malang Kota	-7.98853	112.61404	3	
+padepokan wasis carito	jl buntu Sukun Gempol, Malang Kota	-7.99500	112.61293	3	
+Gallery Lukisan Online-hade tan	Jalan Ikhwan Ridwan Rais 9, Malang	-7.98414	112.61800	3	
+Mie Ayam Putra Solo Pak Trimo	Jl. S. Supriadi, Malang Kota	-7.99607	112.61962	3	f
+Black Parfume	Jl. Raya Tebo Sel. No.42, Malang Kota	-7.98869	112.60344	3	
+Hamur Adepes	Jl. Mergan Kelurahan Blk. C No.17 Blok C, Malang Kota	-7.98718	112.61340	3	
+Noodle House and Kitchen	Jalan Raya Langsep 28, Malang	-7.98289	112.61283	3	f
+Pakan Burung Lolohan	Perum. Mulyorejo Residence, Blk. G No.18, Malang Kota	-7.99080	112.60084	3	
+Bandulan Gang 2	Malang Kota	-7.98349	112.60970	3	
+SD Negeri Bandulan 1	Jl. Bandulan IC No.7, Malang Kota	-7.98526	112.61021	3	
+Rujak Pak Bejo	Jalan Ananas, Malang Kota	-7.98278	112.61382	3	f
+Warung Miroso	Malang Kota	-7.99550	112.61996	3	f
+Gema jaya	perum lpk 1, Jl. Raya Tebo Sel. No.5, Malang Kota	-7.99281	112.60247	3	
+Otsuy Workshop	Malang Kota	-7.98528	112.61926	3	
+Monkey Bone	Jalan Gelatik Luar 1, Malang	-7.99294	112.61592	3	
+Warung Lalapan Emak	Jl. Tebo Utara, Malang Kota	-7.98417	112.60217	3	f
+Kelurahan Pisangcandi Kec. Sukun	Jalan Taman Anggur 1, Malang Kota	-7.98096	112.61279	3	
+Kasih Karunia Sejati	Jalan Bandulan Barat 17, Malang	-7.98061	112.60110	3	
+Jl. Bandulan 8A No. 495 Malang	Jl. Bandulan Gg. 8A No.495, Malang Kota	-7.98233	112.60953	3	
+SD Negeri 04 Bandulan	Jalan Bandulan VIII, B 2-31, Malang	-7.98139	112.60573	3	
+RA Muslimat Nu	Jl. Tebo Tengah, Malang Kota	-7.98623	112.60355	3	
+Soto Ayam Bedjo	Jl. S. Supriadi No.74A, Malang Kota	-7.99836	112.61877	3	f
+Panorama Indonesia Tour	Ichwan Ridwan Rais Street no. 369, Malang, West Java, Malang Kota	-7.98722	112.61839	3	
+Kwetiauw 79	Jl. S. Supriyadi Gg. 2E No.06, Malang Kota	-7.99398	112.61995	3	f
+Griya Sejahtera	Jalan Sidorahayu, Bakalan Krajan, Malang Kota	-7.99712	112.60045	3	
+Dapur sz	jl.ir rais gang 2 no 25b, Rt/Rw : 001/007, kel, RW.kec :, Malang Kota	-7.98164	112.61993	3	
+Morfeen Store	Jl. Kutilang Tim. No.12, Malang Kota	-7.99205	112.61777	3	
+Bankit Lestari	JL. Sudanco Supriadi, No. 181, Gedog Sananwetan, Malang Kota	-7.99681	112.61947	3	
+Tanjung Mas Rent Car	Jalan IR Rais 119, Malang Kota	-7.98384	112.61907	3	
+Masjid Al Riyadh	Jalan Mergan Kelapa Sawit, Malang	-7.98221	112.61169	3	m
+Kosoke Cafe	Jalan Pelabuhan Tanjung Perak 37, Malang	-7.99964	112.60091	3	c
+Soto Ayam Eyang Hisana Fried Chicken	Jl. Lilis Munataningsih No.111, Malang Kota	-7.99687	112.61958	3	f
+Doyan Spaghetti	Jl. Mergan Raya 4, Malang Kota	-7.98434	112.61301	3	f
+Jasa Servis Mesin Cuci, Kulkas, AC Area Malang Raya	Jalan S Supriadi 130, Malang	-7.99650	112.61962	3	
+Lubna Studio	Griyo Muslim Mulyorejo No.B24, Malang Kota	-7.99447	112.60249	3	
+Toko Terus Jaya	Jalan S.Supriadi 23, Malang Kota	-7.99866	112.61884	3	
+Gado-Gado Langsep Pak Wanto	Jl. Raya Langsep No.52, Malang Kota	-7.98034	112.61405	3	f
+Onkworks	Gg. 10 No.397a, Malang Kota	-7.98172	112.60486	3	
+Brawijaya II Toko	Jalan Mergan Veteran 1, Malang Kota	-7.98745	112.61432	3	
+Toko Jos	Jl. Bandulan Gg. 8 No.510, Malang Kota	-7.98212	112.60605	3	f
+Toko Bu Tiwi	Jalan Raya Sitirejo, Lemah Duwur, Sitirejo, Malang	-7.98480	112.60184	3	
+Pom Pom Grooming	Jl. Camar Perum No.16, Malang Kota	-7.98962	112.61819	3	
+D6 Katering	Jalan Simpang Raya Langsep 1, Malang	-7.98233	112.61505	3	
+Penerbit Erlangga. PT	Jalan Elang Mas Bl A-III/12, Malang	-7.99092	112.61623	3	
+Rumah Makan Djupri	Jalan Raya Langsep, Malang Kota	-7.98164	112.61488	3	f
+Gereja GPI Agape	Jalan Bandulan VIII 27, Malang	-7.98281	112.60241	3	m
+Sedot wc Malang	Jalan S Supriadi 6, Malang Kota	-7.99359	112.61942	3	
+Shanghai Fashion	Jalan Sudanco Supriyadi 26, Malang	-7.99652	112.61914	3	
+Potong Rambut Malang	Jl. Bandulan No.22, Malang Kota	-7.98360	112.61002	3	
+Rujak Cingur Bu Sus	Jl. Tj. Putra Yudha 4 No.49, Malang Kota	-7.98798	112.61529	3	f
+Dandesain	Malang	-7.98888	112.61771	3	
+Demisa Creation	Jl. Srigunting No.28A, Malang Kota	-7.99035	112.61596	3	
+Kopi celup	Jl bandulan gg 1 f no 4, RT.05/RW.04, Malang Kota	-7.98612	112.60880	3	c
+Keluarga Dapur Malang	Jl. Bandulan Baru No.04, Malang Kota	-7.98710	112.60634	3	f
+Rezaris makeup studio	Jl. I. R. Rais 7 No.. 1a, Malang Kota	-7.98427	112.61860	3	
+Gerbang IX	Jalan Tebo Selatan 222, Malang Kota	-7.99051	112.60342	3	
+Denda ac mobil	Jl. Bandulan Gg. 8 No.458, Malang Kota	-7.98051	112.60408	3	
+Novindaa151	Jalan Bandulan Gede 1m, Malang	-7.98423	112.60802	3	
+Indosat Hifi	Jalan Mergan 9, Malang	-7.98735	112.61382	3	
+Pracangan IVAN	Jl. Bandulan Gg. 1F No.11, RT.06/RW.004, Malang Kota	-7.98747	112.60928	3	
+Hidup Sehat Awet Muda	Jalan Tanjung Putrayudha II 15, Malang	-7.98925	112.61462	3	
+Terang Bulan Zantake	Jl. I.R. Rais No.88, Malang Kota	-7.98336	112.61514	3	f
+PAUD Terpadu Pelita Hati	Perum Sukun Pondok Indah Jalan Kemantran, Blk. V No.6, Malang Kota	-7.99696	112.60828	3	
+SUMGO	Jalan Bandulan 14, Malang	-7.98063	112.60477	3	
+Nahna Song Cover	Jalan Bandulan 8, Malang	-7.98553	112.60828	3	
+Wahyu Beauty Makeup	Jalan Bandulan 8, Malang	-7.98553	112.60828	3	
+Makokriuk	Jalan Jupri 1, Malang	-7.98373	112.61404	3	
+Lalapan Ayam Bakar Mbak Eli	Jalan Raya Bandulan 97, Malang	-7.98318	112.60683	3	
+Quds Textile Malang	Jalan Ir Rais 81, Malang	-7.98316	112.61970	3	
+Cuci Sepatu,Sneakers Premium Malang	Sukun Pondok Indah F1, Malang	-7.99835	112.60918	3	
+Pelangi Syrup	Jalan Camar 7, Malang	-7.98906	112.61900	3	c
+Fitria Chupit	Jalan Sukun Sidomulyo 15, Malang	-7.98992	112.61488	3	
+Coffee Time	Malang Kota	-7.99004	112.61327	3	c
+Nukus Official Store	Jl. Mergan Baru Gang 21 No.50, Malang Kota	-7.98441	112.61211	3	
+Ayam Kampung Goreng Mangkunegaran	Jalan Tebo Utara 4, Malang	-7.98454	112.60252	3	f
+Lashciel	Jl. Kemantren 1 No.12, RT.11/RW.03, Malang Kota	-7.99872	112.61384	3	
+Menyajikan jual beli Perumahan Subsidi dan komersil di Jawa Timur	Jalan Raya Mulyorejo 27, Malang Kota	-7.98651	112.60039	3	
+Leo Cell	Jl. Bandulan No.56, Malang Kota	-7.98338	112.60809	3	
+Werkudoro Cattery	perum mutiara residence, Jl. Raya Tebo Sel. Blk. A No.9, Malang Kota	-7.99536	112.60387	3	
+Excellent Property Agent	Malang Kota	-7.98679	112.61683	3	
+kelas 3 SDN bandulan 2 angkatan 2023 -2026	Jalan Raya Bandulan 198, Malang Kota	-7.98250	112.60423	3	

@@ -1,0 +1,15 @@
+Pasar Rakyat Desa Dawung	Jl. Karanganyar - Matesih	-7.64376	111.02538	9	f
+Kali Blimbing	Karanganyar	-7.65321	111.02011	7	
+Masjid Al Barokah	Pulerejo, Matesih, Karanganyar	-7.64376	111.03983	6	m
+Kantor Kepala Desa Dawung	Karanganyar	-7.64463	111.02776	6	
+Masjid Abdul Azis	Talun, Matesih, Karanganyar	-7.64354	111.03985	5	m
+Masjid Al Fatah	Sawahan, Matesih, Karanganyar	-7.64353	111.03984	5	m
+Masjid Al Ikhlas	Ngledok, Ngargoyoso, Karanganyar	-7.64761	111.03083	5	m
+Lapangan Umum Desa Dawung	Karanganyar	-7.64467	111.02697	5	
+Masjid Baitul Iman	Ceporan Ngadiluwih, Matesih, Karanganyar	-7.64354	111.03985	4	m
+Hick Mbah Dukun	Manjar, Karanganyar	-7.64371	111.02577	3	f
+Toko AL Hidayah	Karanganyar	-7.64559	111.03101	3	s
+Masjid Attaqwa	Kutukan, Matesih, Karanganyar	-7.64353	111.03984	3	m
+Masjid Al Mubarok	Siberan, Matesih, Karanganyar	-7.64426	111.03979	3	m
+Masjid Nur Hidayah	Mranggen, Matesih, Karanganyar	-7.64354	111.03986	3	m
+Masjid Nurrohim	Panderejo, Matesih, Karanganyar	-7.64354	111.03986	3	m

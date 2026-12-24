@@ -1,0 +1,67 @@
+Lao Fook	Level 2, Galaxy Mall 3, Jl. Dr. Ir. H. Soekarno No.3, Surabaya	-7.27639	112.78088	9	f
+Ayam Laos Toga	Jalan Gajah Mada 89, Lumajang	-8.11480	113.22791	9	f
+SDN Potoan Laok 1 Palengaan	Jln Raya Palengaan, Pamekasan	-7.09561	113.46670	9	
+Laoban Malang	Jl. Soekarno Hatta Indah No.17, Malang	-7.94079	112.62991	9	c
+Warung Ayam Laos	Jl. Kalijudan No.68, Surabaya	-7.25889	112.77553	9	f
+Aan Ping Lao	Jl. Raya Darmo Baru Barat No.85A, Surabaya	-7.27910	112.69630	9	f
+Lao Pan	Foodcourt Supermal Pakuwon Indah Stand FC 39 CN 01 Jl. Punca, Surabaya	-7.29048	112.67506	9	f
+Lao Fook Hotpot & Dimsum - Raya Kupang Indah 15	Jl. Raya Kupang Indah No.15 Lt 2, Surabaya	-7.28174	112.70721	9	f
+Ayam Laos Bu Tien	Perumahan, Jl. Delta Sari Indah Bok S - 219, Sidoarjo	-7.36595	112.73868	9	f
+Lao Pan	Galaxy Mall 1, Jl. Dr. Ir. H. Soekarno No.37, Surabaya	-7.27656	112.78204	9	f
+Warung Ayam Laos Bu Endang	Jl. Pelabuhan Muncar, Banyuwangi	-8.43533	114.33532	9	f
+Warung Bedo Roso Ayam dan Bebek Kremes Laos	Jl. Ronggolawe No.9, Surabaya	-7.28425	112.73892	9	f
+Markaz Tahfidz Al-qur'an Al-Misbah Taretah Laok Ponjanan Barat	Panjanan barat batu marmar, Pamekasan	-6.93594	113.51981	8	
+SD Negeri Palengaan Laok III	Jalan Simpang Palengaan, Pamekasan	-7.05330	113.39853	8	
+Warung Mpok Su Pakaan Laok	pakaan laok, Bangkalan	-7.11769	112.92618	8	
+Ayam Goreng Laos Ny O	Jl. Margo Basuki No.28, Malang Kabupaten	-7.92013	112.58999	8	f
+Kopi Laok	Dukuh kali gading rt28 rw06, Desa, Sumberkerto, Kec. Pagak, 	-8.27678	112.54430	8	c
+Laok gunung tengah	Waru timur, Pamekasan	-6.94706	113.54671	8	
+Ayam Laos dan Geprek Malang	Jl. Raya Candi 3 Metro No.4 No.490, Malang Kota	-7.96259	112.60499	8	f
+SD Negeri Palengaan Laok 1	Jl. Dusun Glugur I, Pamekasan	-7.06261	113.43407	8	
+Laoban.tuluangagung	Jalan Dr Wahidin Sudirohusodo 19, Tulungagung	-8.05923	111.91137	8	f
+Laopao eatery	Jalan Kemuning 23, Madiun	-7.61990	111.52859	8	f
+Ayam Goreng Laos	Jl. H. Agus Salim No.158, Madiun	-7.63803	111.51725	8	f
+Perpustakaan SDN Kertagena Laok 1 Kec. Kadur Kab. Pamekasan	Jl. Raya Desa Kertagena Laok, Pamekasan	-7.10491	113.61189	8	
+Tamberu Laok	DSn.Lebilleh, Sokobana	-6.94029	113.44266	8	
+Laoban.mojokerto	Jalan Bhayangkara 20, Mojokerto	-7.47210	112.43398	7	f
+Pemerintah Desa Soket Laok	Soket Laok, Tragah Kab.Bangkalan	-7.10247	112.83046	7	
+Baharii Lao' Masjid Istikmal Banyuates	Sampang	-6.89740	113.15568	7	
+Laoban	Jl. Ikan Tombro Tengah Sawah kav. 9B, Kecamatan Lowokwaru	-7.92656	112.63403	7	f
+Laoban Kopitiam	Jl. Soekarno Hatta Indah no. 17 Mojolangu, Malang	-7.94077	112.62991	7	f
+Laoban Distrik Tuban	tuban, Kecamatan Tuban	-6.90173	112.05924	7	c
+Laoban Kopitiam Sidoarjo	Jl. Kartini 70 G-H, Kecamatan Sidoarjo	-7.45118	112.72109	7	f
+Kampoeng Laoek	Jl. Rungkut Asri RL III F No. 9, Surabaya	-7.28917	112.73441	7	f
+Kopitiam Lao Ban	Jl. Slamet Riyadi, Kecamatan Kota	-7.82145	112.02734	7	f
+Pemerintah Desa Soket Laok	Soket Laok, Tragah Kab.Bangkalan	-7.10957	112.81467	7	
+Waduk Laor	Waduk Laor, Kabupaten Malang	-8.14389	112.47416	7	
+Masjid Nurul Islam Ghina Laok	Gu'nang, Bangkalan	-7.01809	112.81471	7	m
+Desa Rang Perang Laok kec.Proppo Pamekasan Madura	desa rang perang laok, Pamekasan	-7.12558	113.41399	7	
+Ponpes Mardhotillah Sana Laok Waru Pamekasan		-6.96390	113.60039	7	f
+Ponpes Mardhotillah Sana Laok Waru Pamekasan		-6.97648	113.53918	7	f
+Desa Ketawang Laok	Jl. Raya Guluk-Guluk, Sumenep	-7.09370	113.67139	7	
+Kantor Desa Lapa Laok	Sumenep	-6.97572	114.09702	6	
+Desa Paopale Laok	Paopale laok, Sampang	-6.93349	113.24928	6	
+RaMs gallery jl. banyualet tanahmerah laok BKL	tanahmerah, Bangkalan	-7.11249	112.88145	6	
+Masjid Mandeman Laok	Sampang	-6.90848	113.15545	6	m
+Warung Rujak Bu Uum Sentol Laok	dusun lembenah desa sentol laok kec. pragaan, Sumenep	-7.10016	113.67108	6	f
+Masjid Attaqwa Al Jawini Pakaan Laok	Bangkalan	-7.11847	112.92432	6	m
+Laoban.jember	Gerdu, Sempusari, Kec. Kaliwates, Jember	-8.18657	113.66103	6	f
+Kantor Desa Lapa Laok	Sumenep	-6.97540	114.09681	6	
+Desa Rangperang Laok	jl: raya proppo, Pamekasan	-7.15030	113.46376	6	
+PP. MU Laok Sumber	Pamekasan	-7.06499	113.43707	6	
+Laok Kebun ds. Gunosari	Trotosari, Bondowoso	-8.00820	113.95808	6	
+Distributor Nasa Batuputih Laok,Ke Utara Koramil Batuputih	Jl. Ke utara koramil Batuputih Dusun Jarango Rt 002 Rw 007 D	-6.92211	113.93404	6	
+Masjid Ketapang Laok	Sampang	-6.91176	113.27713	6	m
+Pragaan Laok City	Sumenep	-7.00662	113.85960	6	
+Masjid Lao' Oro	Banangkah, Burneh, Banangkah, Bangkalan	-7.03965	112.81059	5	m
+SD Negeri Pragaan Laok 1	Nasional21, Sumenep	-7.11016	113.66765	5	
+Ayam Laos Radara	Malang	-7.95617	112.71197	5	
+Kantor Desa Ketawang Laok	Sumenep	-7.05269	113.68580	5	
+Bakmi Laoban	Ruko taman internasional A-16 citraland, Surabaya	-7.28546	112.65150	5	f
+Masjid Laok Leke	Jl. Raya Blega Kedungdung, Modung	-7.17762	113.05289	5	m
+Bakmi Laoban	Ruko taman internasional A-16 citraland, Surabaya	-7.27841	112.70617	5	f
+Laos Bakar	Jl. Darmo Sugondo No.75, Jombang	-7.46091	112.22182	5	f
+MTs Swasta Saba Laok	Saba Laok Pengantenan Rw. 03 Barurambat Kota Kec. Pamekasan	-7.16100	113.48421	5	
+SDN Marengan Laok 1	Jalan Yos Sudarso 213, Sumenep	-7.03826	113.89595	5	
+Ayam Laos Ai	Gg. 17 No.60, Malang	-7.93836	112.61074	5	f
+Rumah Makan Ayam Laos	Grobogan	-7.08951	110.91396	5	f

@@ -1,0 +1,79 @@
+KFC	Jl. Kawi Atas No.38, Malang Kota	-7.97517	112.61954	9	f
+KFC Pondok Chandra	Jl. Raya Rungkut Menanggal No.65, Surabaya	-7.34083	112.76827	9	f
+KFC	Jl. Raya Darmo No.101, Surabaya	-7.28972	112.73933	9	f
+KFC Mojokerto	Jl. Letkol Sumarjo No.67, Mojokerto Kota	-7.46395	112.43542	9	f
+KFC	Jl. Panglima Sudirman, Lamongan	-7.11312	112.42004	9	f
+KFC Probolinggo	Jl. Suroyo No.1, Probolinggo	-7.75336	113.21536	9	f
+KFC Sidoarjo	Surabaya - Gempol Toll Rd No.KM. 26, Sidoarjo	-7.42572	112.69336	9	f
+KFC	Jl. Ngurah Rai, Jembrana	-8.36061	114.62909	9	f
+KFC	Jl. Trunojoyo, Bangkalan	-7.02718	112.75480	9	f
+KFC	Jl. Diponegoro No.217 006, RT.006/RW.10, Surabaya	-7.27930	112.72984	9	f
+KFC	Jl. Adityawarman No.G34-G45 G34-G45, Surabaya	-7.29480	112.73174	9	f
+KFC	Jl. Gajah Mada No.74, Jember	-8.17266	113.69081	9	f
+KFC	Jl. Manyar Kertoarjo No.92-94, Surabaya	-7.28051	112.76985	9	f
+KFC	Jl. Pahlawan No.47, Kartoharjo, Kec. Kartoharjo Kota Madiun,, Madiun Kota	-7.62670	111.52021	9	f
+KFC	Jl. Pangeran Diponegoro No.96, Tulungagung	-8.06867	111.90150	9	f
+KFC	Jl. Jenderal Basuki Rahmat No.2, Malang Kota	-7.98118	112.63068	9	f
+KFC	Jl. S. Supriadi No.61-63, Blitar	-8.09233	112.18091	9	f
+KFC	Jl. Raya Mulyosari No.121 Blok AA, Surabaya	-7.26620	112.79624	9	f
+KFC Taman Dayu	Jl. Taman Dayu No.48, Pasuruan	-7.66707	112.69993	9	f
+KFC	Banyuwangi	-8.36412	114.14774	9	f
+KFC Sidoarjo	Jl. Gajah Mada No.82, Sidoarjo	-7.45539	112.71732	9	f
+KFC	Jl. Ahmad Yani No.76 - 86, Surabaya	-7.31936	112.73259	9	f
+KFC	Jl. Pemuda No.31-71, Surabaya	-7.26455	112.74834	9	f
+KFC	Jl. Veteran No. 2, Malang Kota	-7.95721	112.61806	9	f
+KFC	Jember	-8.18486	113.66296	9	f
+KFC Sun City Plaza	Sun City Mall, Sidoarjo	-7.44925	112.71255	9	f
+KFC	Jl. Brigjen Katamso No.1 A, Kediri Kota	-7.82767	112.01081	9	f
+KFC Linggajati Plaza	Jl. KH. Wahid Hasyim No.216 B, Jombang	-7.53916	112.23852	9	f
+KFC	JL. BASUKI RAHMAD NO. 08 - 12 Surabaya Jawa Timur	-7.26335	112.74060	9	f
+KFC	Jl. Diponegoro No.1, Batu	-7.87845	112.53421	9	f
+KFC	Jl. Jend. Sudirman a No.101, Banyuwangi	-8.21808	114.36985	9	f
+KFC	JL. BUBUTAN NO. 1 - 7 Surabaya Jawa Timur	-7.25572	112.73383	9	f
+KFC Palur Plaza	Jl. Raya Sragen - Solo No.KM. 1, Karanganyar	-7.56696	110.87405	9	f
+KFC	Jl. Ahmad Yani No.16-18, Surabaya	-7.30912	112.73497	9	f
+KFC	Jalan Soekarno Hatta Kav.6, Mojolanggu, Kec. Lowokwaru, Kota	-7.93837	112.62900	9	f
+KFC	Jl. Raya Geluran, Kel. Geluran, Kec. Taman, Kab. Sidoarjo, J	-7.35648	112.69268	9	f
+KFC	Jl. Ir. H. Soekarno Hatta No.222, Kel. Semolowaru, Kec. Suko	-7.29753	112.78172	9	f
+KFC	Jl. Dr. Wahidin Sudirohusodo No.138, Kel. Kebomas, Kec. Kebo	-7.16266	112.63148	9	f
+KFC	Taman Pondok Indah No.223-224, Kelurahan Wiyung, Kecamatan W	-7.31399	112.69655	9	f
+KFC	Jl. Jend. Sudirman, Ringin Anom, Kec. Kota Kediri, Kota Kedi	-7.82260	112.01105	9	f
+KFC	JL. PUNCAK INDAH LONTAR NO. 2 Surabaya Jawa Timur	-7.29029	112.67518	9	f
+KFC	Terminal 2, Sidoarjo	-7.38310	112.77476	9	f
+KFC Manyar Kertoarjo	Jalan Manyar Kertoarjo, Surabaya	-7.27102	112.76485	9	f
+KFC Karangwaru Futsal Center	Jl. Dr. Sutomo Gg. VIII No.82-86, Tulungagung	-8.07061	111.89729	8	
+Halaz KFC	Jl. Kol. Sunandar No.13, Pati	-6.74746	111.02793	8	f
+KFC Tuban	Jl. Basuki Rachmad No.260, Tuban	-6.89563	112.05051	8	f
+KFC	Darmo Trade Center, Surabaya	-7.30016	112.73756	8	f
+KFC Alibaba	Perumahan Landungsari Asri Blok E No.3 G2, Malang Kabupaten	-7.92413	112.59542	8	f
+KFC	Jl. Basuki Rakhmat 260. Kutorejo, Kab. Tuban, Jawa Timur Kab	-6.89978	112.06255	8	f
+KFC	Jl. S. Parman, Oro-oro Ombo, Kec. Kartoharjo, Kota Madiun, J	-7.62241	111.53629	8	f
+KFC	Jl. Prapat Kurung Selatan, Tj. Perak (Surabaya) - Benoa No.1	-7.20938	112.73567	8	f
+KFC	JL. BUNGURAN NO. 35 B ( GROUND FLOOR ) Surabaya Jawa Timur	-7.24086	112.74599	8	f
+KFC	Jl. Basuki rahmad no.31 Surabaya Jawa Timur	-7.26461	112.74129	8	f
+KFC	CIPUTRA WORLD FOOD COURT LANTAI 3 unit 38-39, Jl. M Sungkono	-7.29217	112.72040	8	f
+KFC Sutos	Jl. Adityawarman No. 371, Surabaya	-7.29437	112.72207	7	f
+KFC	Marvell City, Lt. G, Surabaya	-7.28937	112.74599	7	f
+KFC	Jembatan Merah Plaza, Surabaya	-7.23334	112.73817	7	f
+KFC	JL. Rungkut Menanggal No. 65, Surabaya	-7.25579	112.74928	7	f
+KFC	Foodcourt City of Tomorrow (CITO), Lt. 3, Surabaya	-7.34545	112.72787	7	f
+KFC	Golden City Mall, GF, Surabaya	-7.29189	112.70646	7	f
+KFC Dhoho Plaza Kediri	Jl Brigjen Katamso 1a, Kediri	-7.82257	112.02072	7	f
+KFC Sanur	KFC Sanur, Bali	-8.16192	114.43728	7	f
+KFC margomulyo antri muat	Surabaya	-7.24313	112.69693	7	f
+KFC	Sri Ratu Plaza	-7.40803	111.51577	6	f
+KFC	ITC Surabaya Mega Grosir Ground Floor, Jl. Gembong No.20-30	-7.24205	112.74664	6	f
+KFC	Jalan Panglima Sudirman, Lamongan	-7.11456	112.43839	6	f
+KFC	Jalan Ahmad Yani 16-18, Surabaya	-7.28819	112.80145	6	f
+KFC	Terminal 2, Sidoarjo	-7.38365	112.77438	6	f
+KFC	Jalan Wahidin Sudirohusodo, Gresik	-7.16009	112.63489	6	f
+KFC	Jalan Wahidin Sudirohusodo, Gresik	-7.16268	112.63152	6	f
+KFC	Jalan Pemuda 23, Surabaya	-7.29641	112.76548	6	f
+Istana Cahaya KFC	Jl. Gandusari-Trenggalek	-8.08874	111.69295	6	f
+KFC	Jalan Surabaya - Malang, Malang Kabupaten	-7.88115	112.69956	6	f
+KFC Kawi - Malang	Jl. Kawi, Pasuruan	-7.67526	112.91189	5	f
+Manto KFC & Geprek Ruko No.7	Jalan Panunggulan, Indonesia, Pati	-6.75829	111.04547	5	f
+KFC	Gajah Mada, Situbondo	-7.70267	114.01608	5	f
+Angkringan KFC	Jl. Dr. Sutomo Gg. VIII No.82-86, Tulungagung	-8.07060	111.89710	5	f
+KFC	Manyar Kertajaya, Surabaya	-7.32761	112.71337	5	f
+KFC	Jalan Kusuma Bangsa 119, Surabaya	-7.25226	112.75020	5	f

@@ -1,0 +1,6 @@
+Gedung KNPI Sragen	Jalan Raya Sukowati 10, Sragen	-7.42566	111.02797	9	
+KNP Shop	Jl. Dr. Sutomo No.12, Tulungagung	-8.07268	111.89394	8	
+DPD KNPI Kabupaten Sidoarjo	Jl. Pahlawan No.7, Sidoarjo	-7.45112	112.71312	6	
+Gedung KNPI	Jalan Kawi, Malang Kota	-7.97849	112.62476	6	
+KNPI Kota Kediri	Jalan Kawi 5b, Kediri	-7.80673	112.00253	6	
+KNPI Arosbaya	Jl. Raya Arosbaya Kabupaten Bangkalan	-6.94777	112.82874	5	

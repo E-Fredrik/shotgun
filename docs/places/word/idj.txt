@@ -1,0 +1,12 @@
+Lombok Idjo Madiun	Jl. Kalimantan No.36, Madiun	-7.62654	111.52090	9	f
+Lombok Idjo	Jalan Raya Menur 42, Surabaya	-7.27866	112.76197	9	f
+Warung Bakmi Djawa Pak Idjan Kontjer	Jl. Pramuka, Sukoharjo	-7.59764	110.85505	9	f
+Lombok Idjo Pati	Jalan Pemuda 237, Pati	-6.75339	111.04234	8	f
+Lombok Idjo Kediri	Jalan Patiunus 16 RT.1/RW.2, Kediri	-7.81864	112.01807	8	f
+Idjen King Koi	Jl. Idjen Nirwana Cluster Green Leaf No.D3-3, Malang	-7.98138	112.61797	7	f
+Resto Idjo (Mak Yah)	Jalan Semut Kali, Surabaya	-7.24417	112.74251	7	f
+Lombok Idjo Surabaya	Jalan Bogen II 40, RT.004\u002FRW.04, Ploso, Tambaksari, Sur	-7.25057	112.76067	7	f
+Waroeng Idjo Karanganyar	Jl. Lawu No.216, Karanganyar	-7.59908	110.95985	7	f
+RM Omah Idjo	Ds ngepeh kecamatan saradan kabupaten madiun rt 12 rw 06 Uta	-7.54010	111.67389	6	f
+Warung Idjo Pak Laks	Jalan Sultan Agung, Pasuruan	-7.66283	112.90633	6	c
+Idjen Boulevard	Ijen St, Malang Kota	-7.97238	112.62182	5	

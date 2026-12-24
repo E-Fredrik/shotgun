@@ -1,0 +1,31 @@
+Angkringan Joss Raos	Jl. Raya Lebo No.17 Ruko Center Point, Sidoarjo	-7.44636	112.67520	9	c
+Roti Bakar Bandung Raos	Jalan Raya Sambi-Kediri 4	-7.23929	112.77271	9	f
+Bale Raos Keraton	Jalan Lurah Surodarmo 9, Nganjuk	-7.60367	111.89259	9	f
+Raos Cetho	Suropati Raya, Malang Kabupaten	-8.09678	112.73643	8	f
+Kedai Seblak Raos 2	Jln Hasanuddin No87B, Mojokerto Kabupaten	-7.53149	112.55482	8	f
+Depot Raos Sego Lawar Ayam Betutu	JL Letjen S Parman, No 96, Sumber Sari, Jember	-8.18368	113.72064	8	f
+Raos Kopi	Jl. Pangeran Diponegoro Gg. V No.37, Tulungagung	-8.07053	111.90262	8	c
+Bakso Condong Raos Pak Lan	Jl. Raya Kedungsoko, RT 02/RW04, Tuban	-7.08469	112.13329	8	f
+Sumber Raos	Jalan Raya Kampak Munjungan, RT.6/RW.2, Trenggalek	-8.17734	111.66537	8	f
+Warung Raos Asih	Jl. Sumberwudi No.418, RT.02/RW.1, Lamongan	-6.99700	112.36913	8	f
+Pondok Dahar Tidar Raos	Jl. Kartini No.61, Wonogiri	-7.82069	110.92358	8	f
+Raoen Studio Rental	Jl. Klampis Semolo Barat, Surabaya	-7.29722	112.77534	8	
+Raos Kue & Cookies	Jl. Gandusari-Durenan No.1945, Trenggalek	-8.11722	111.75179	8	
+Galeri Raos	Jalan Panglima Sudirman 47, Batu	-7.86991	112.52381	8	
+Soto Ayam Kampung Condong Raos	Jalan Raya Dusun Gatak No.42, RT./RW/RW.01/01, Tulungagung	-8.06958	111.84883	7	f
+Sendang Raos	Jalan Mojosari-Trawas Km 15	-7.62911	112.57797	7	f
+Puja Sera Raos Baru	desa carat dusun raos baru, Kecamatan Gempol	-7.55753	112.68620	7	f
+Pondok Dahar Tidar Raos	Jalan Kartini no. 61, Wonogiri, Solo	-7.81359	110.92798	7	f
+Angkringan "Ngudi Raos"	Mulyosai 148, Surabaya	-7.26474	112.79557	7	f
+Bakso Krikilan - Condong Raos	Krikilan, Banyuwangi	-8.30072	114.02890	7	f
+Raos marem	Jl. Mayjen Sungkono No.82, Malang Kota	-8.02862	112.64307	6	f
+Raos Eco Putri	Jalan Cimanuk II 5, Surakarta	-7.56468	110.85378	6	f
+Pangsit Mie Raos Cak Misdi	Jalan Tumapel 8, Malang Kota	-7.97779	112.63194	6	f
+Kripik Tempe Raos	Jl. Sanan No.49, Malang Kota	-7.96153	112.64378	6	
+Sendang Raos	Jl. Trawas - Mojosari No.KM.15, Mojokerto Kabupaten	-7.62541	112.57327	6	f
+RM. Sendang raos trawas	jalan raya trawas km 15, Mojokerto Kabupaten	-7.67171	112.61251	6	f
+Raos Jawi Ngawi	Jalan Diponegoro 28, Ngawi	-7.39605	111.44878	6	f
+Rumah Makan Raos Sedhep	Jalan Mr Iskandar 84, Blora	-6.98043	111.41154	6	f
+RM. Joss Raos, Bojonegoro	Jl.Gajah Mada, Bojonegoro	-7.16119	111.88303	5	f
+Roti Raos Eco	Karanganyar	-7.61286	110.91403	5	
+Siomay Batagor Raos asli Bandung	Malang	-7.96446	112.61494	5	f

@@ -1,0 +1,234 @@
+Sentral Cargo Pasuruan Kantor	Jalan Veteran No.15, Bugul Lor, Kecamatan Bugulkidul, Kota Pasuruan	-7.64566	112.91467	9	
+J&T Cargo Surabaya Pusat	Jalan Peneleh 122, Surabaya	-7.25273	112.74236	9	
+Dakota Cargo Candi Sidoarjo	Jalan Lingkar Timur, Sidoarjo	-7.48115	112.71739	9	
+JNT Cargo Caruban	Jl. Ahmad Yani, Madiun	-7.54002	111.65802	9	
+JNT Cargo Lamongan Kota	Jalan Sunan Drajad 28, Lamongan	-7.11505	112.40778	9	
+Ekspedisi SAPX Express Cabang Surabaya (Cargo & Express)	Jl. Rungkut Industri III No.18, Surabaya	-7.33313	112.75103	9	
+Cahaya Cargo Express	Jalan Kalimas Baru 60, Surabaya	-7.21574	112.73624	9	
+Makharya Cargo	Putro Agung Wetan, Ruko Kenjeran Palace No.15, Surabaya	-7.24618	112.76935	9	
+Indah Cargo Kutisari Tenggilis	Jl. Kutisari Utara No.17a, Surabaya	-7.33064	112.74863	9	
+Sentral Cargo Surabaya Klampis Jaya	Jl. Klampis Jaya No.38, Surabaya	-7.28529	112.77622	9	
+Papandayan Cargo	Pergudangan 88 No. A-11, Pabean, Sedati, Sidoarjo	-7.37316	112.76524	9	
+Sentral Cargo Sidoarjo	Jl. Raya Gading Fajar 2 Blok B6 No.2, Perum King Safira, Sep, Surabaya	-7.46492	112.70309	9	
+Sentral Cargo Bangkalan Kantor	Jl. Halim Perdana Kusuma No.12, Manggisan, Langkap, Kec. Bur, Bangkalan	-7.04324	112.76085	9	
+Indah Cargo Blitar	Jl.Raya Gaprang Kanigoro Blitar, Timur MAN Tlogo	-8.11368	112.14364	9	
+J&T Cargo Kayen	Jl. Suropati Raya, Rw. 6, Kayen, Kabupaten Pati, Jawa Tengah	-6.91007	111.03606	9	
+Sentral Cargo Tulungagung	Jl. Letjend Suprapto No.71b, Tulungagung	-8.06429	111.91202	9	
+Dakota Cargo Karanganyar Cabang	Jalan Raya Solo-Tawangmangu 9, Sukoharjo	-7.58136	110.90295	9	
+Paket Express Indah Logistik Cargo Modong	Jl. Raya Modong Utara, RT.4 RW3, Sidoarjo	-7.45385	112.64925	9	
+SMI Cargo Surabaya	Jl. Teluk Kumai Timur No.21-23, Surabaya	-7.21667	112.73334	9	
+Power Express Indonesia Cargo	terminal 1 cargo Bandara Juanda Surabaya	-7.34512	112.73967	9	
+J&T Cargo Kwadungan (KDR018B)	Jl. Gajah Mada No.21, Kediri Kabupaten	-7.79150	112.02797	9	
+J&T cargo tubankota	Jalan Letda Sucipto 116, Tuban	-6.88645	112.02740	9	
+Cargo Juanda Airport	Sidoarjo	-7.37423	112.78351	9	
+J&T Cargo Karangploso	Jl. Raya Ngijo Karangploso No.292, Malang Kabupaten	-7.90519	112.61046	9	
+J&T Cargo Malang	Jalan Raya Ngijo 280, Malang	-7.90543	112.61089	9	
+Abang Express Jnt Cargo Sragen	Jaka Tingkir, Sragen	-7.41229	111.05203	9	
+DMK Cargo Kediri	Jalan Soekarno Hatta 63, Kediri	-7.76480	112.15410	9	
+DMK Cargo Perak Surabaya	Jalan Perak Timur 164, Surabaya	-7.22375	112.73231	9	
+Indah Cargo Surabaya	Jl. Rangkah Besar No.11, Surabaya	-7.24833	112.76237	9	
+Dakota Cargo Agen Blora , Jl.gatotsubroto No.63 Kauman	Jalan Gatot Subroto 63, Blora	-6.96982	111.40672	9	
+PT Prima International Cargo Surabaya	Jl. Raya Panjang Jiwo Permai No.1B-22, Perkantoran Delta Per, Kota Surabaya	-7.30961	112.76807	9	
+Ckc Cargo	Jl. Sidotopo Lor No.127, Surabaya	-7.22974	112.75186	9	
+JNT Cargo Maospati	Kios Pasar, Maospati, Blok B No.22, Magetan	-7.60002	111.43937	9	
+J&T Cargo Padangan	Jl. Diponegoro No.153, Bojonegoro	-7.15311	111.61002	9	
+Sam One Cargo	Jl. Sawojajar Gg. 21 No.38, Malang Kota	-7.96693	112.65897	9	
+Panca Mandiri Cargo	Ruko kav.14 No, Jl. Kalimas Baru No.56, Surabaya	-7.21789	112.73679	9	
+Indah Cargo Malang	Jalan Mayjend Pamjaitan 30, Malang Kota	-7.96199	112.62599	9	
+Indah Logistik Cargo	Jl. Trunojoyo No.80, Malang Kota	-7.97626	112.63680	9	
+J&T Cargo Kesamben	Jl. Raya Kesamben, Blitar	-8.14620	112.36478	9	
+J&T Cargo Cepu	Jl Raya Cepu-Randublatung Km 1 No.5, Blora	-7.15442	111.58057	9	
+Terminal Cargo Sidotopo	Jalan Sidotopo Lor I 1b, Surabaya	-7.23222	112.75361	9	
+WINA CARGO	Jalan Desa Bulusidokare 10/4, Sidoarjo	-7.46519	112.72833	9	
+JnT Cargo Surabaya Barat Darmo Harapan - Sukomanunggal	Jl. Raya Darmo Harapan No.11 Blk EM, Surabaya	-7.26997	112.68700	9	
+Dakota Cargo Klampis Counter	Jl. Klampis Jaya No.7F, Surabaya	-7.28787	112.77586	8	
+JNT CARGO Kertek	Jalan Raya Kretek KM/3, Wonosobo	-8.37257	114.26504	8	
+Indah Logistik & Cargo	Selatan Tugu Adipura, Jl. Gajah Mada, Grobogan	-7.07605	110.88660	8	
+Ekspedisi Surabaya Kupang | Dharutama Cargo	Blk. A, Ruko Stasiun Semut No.04 - 05, Surabaya	-7.24350	112.74303	8	
+Terminal Cargo	Jl. PPI, Probolinggo	-7.73795	113.22057	8	
+Indah Logistik Cargo Jember	Jalan MH Thamrin 143, Jember	-8.21232	113.66866	8	
+Indah Cargo	Jl. Daleman, RT.7/RW.3, Mojokerto Kabupaten	-7.49753	112.41928	8	
+Samman Cargo	Jl. Kalisari Damen No.N0. 57B, Surabaya	-7.27390	112.80241	8	
+Berlian Muda Cargo	Jalan Raya Asrikaton 18, Malang	-7.95262	112.68776	8	
+Indah Cargo Logistic Negara	Jl. Yos Sudarso, Jembrana	-8.35755	114.62276	8	
+MHP Cargo	Pergudangan Cargo Domestik, Jl. Terminal 1 Juanda, Sidoarjo	-7.37405	112.78314	8	
+Pt Anugerah Selamat Sejahtera Cargo	KALIANGET, Jl. Kalianget No.10-12 Kav A9, Surabaya	-7.20471	112.73495	8	
+Inwan Cargo Sby	Jalan Tanjung Sadari 2, Surabaya	-7.22934	112.73354	8	
+Smb Cargo Trans	Jalan Abdul Wahab Siamin rm/1, Surabaya	-7.30034	112.75290	8	
+Mahkota Cargo | Ekspedisi Surabaya Balikpapan Samarinda Tenggarong Bon	Jl. Sidotopo Lor No.60, Surabaya	-7.23071	112.75268	8	
+Indah Logistik Cargo Lawang	Jl. Thamrin No.8, Malang Kabupaten	-7.83880	112.69801	8	
+Efnatali Cargo	Jl. Tuban Raya No.39, RT.008/RW.03, Surabaya	-7.23969	112.72350	8	
+Inwan Cargo Sby	Jalan Tanjung Sadari 2, Surabaya	-7.22581	112.72472	8	
+Ambulance Cargo Bandara Juanda Surabaya	Jl. Bandara Juanda, Sidoarjo	-7.37416	112.78417	8	
+Auto Cargo Hub Surabaya	Jl. Bali No.15, Surabaya	-7.27440	112.74784	8	
+SN CARGO (Bandara Juanda Surabaya)	Sidoarjo	-7.37430	112.78387	8	
+ALMA GUNA CARGO Surabaya	Jalan Putro Agung Wetan 10, Surabaya	-7.24619	112.76938	8	
+Sarana Utama Cargo CV	Jalan Tanjung Sadari 79, Surabaya	-7.22575	112.72492	8	
+Orange Cargo	Jl. Pagesangan Timur No.26, Surabaya	-7.33220	112.71051	8	
+Papandayan Cargo Malang	Jl. Raden Panji Suroso No.96, Purwodadi, Kec. Blimbing, Kota Malang	-7.93340	112.64877	8	
+Sentral Cargo Gresik	Jl. Raya Roomo 384, RT. 01 RW. 01, Maduran, Roomo, Kec. Many, Gresik	-7.14085	112.62397	8	
+Ekspedisi Surabaya Murah | Papandayan Cargo	Jalan Perak Timur No 294, Perak Utara, Pabean Cantian, Surabaya	-7.21426	112.73383	8	
+PT Terminal Cargo Indonesia	Terminal Cargo T2 Bandara Juanda, Sudimoro, Betro, Kecamatan, Kabupaten Sidoarjo	-7.38169	112.77030	8	a
+Sentral Cargo Surabaya	Komplek Pergudangan 88, C8, Jalan Pasar Wisata, Kecamatan Se, Kabupaten Sidoarjo	-7.37236	112.76919	8	
+Sentral Cargo Kediri	Pakunden, Kecamatan Pesantren, Kediri	-7.84752	112.03448	8	
+Jnt Cargo Thr	Jl. Kusuma Bangsa, Surabaya	-7.25275	112.74953	8	
+J&T Cargo Plosoklaten	Jl. Pare-Wates, RT.03/RW02, Kediri Kabupaten	-7.83245	112.17725	8	
+Intrasco Kilat Cargo	Jl. H. Agus Salim No.87, Madiun	-7.63567	111.51740	8	
+INDAH CARGO malang pakisaji	Jl raya kauman pakisaji samping roti bolu singosari kab mala	-8.06429	112.59595	8	f
+J&T CARGO Malang Lowokwaru	Jalan Borobudur 88, Malang	-7.94051	112.63873	8	
+Jnt Cargo Donomulyo	Jl. Raya Donomulyo, RT.4/RW.2, Malang Kabupaten	-8.27819	112.42993	8	
+J&T Cargo	Jl. Anak Kranggan II, Karanganyar	-7.57470	110.92865	8	
+J&T Cargo Wergu Wetan	Jl. Pattimura No.5 kios Pakis, Kudus	-6.81629	110.85292	8	
+Rizal Cargo & Express	Jalan Raya Bypass Juanda 18, Sidoarjo	-7.37160	112.76062	8	
+Ginta Cargo Surabaya	Jalan Raya Bypass Juanda 6, Sidoarjo	-7.37374	112.76067	8	
+Pt. Indah Logistik Cargo Surabaya	Jl. Alas Malang No.31, Surabaya	-7.26356	112.64146	8	
+J&T Cargo Kalipare	Jalan Raya Kalipare No.19 Dusun Krajan, RT.01/RW.04, Malang Kabupaten	-8.20778	112.46511	8	
+Cargo PT. SG Tuban	Tuban	-6.84500	111.91158	8	
+Agung jasa cargo	Surabaya	-7.22095	112.72670	8	
+Terminal Cargo Domestik T1	Prisma Cargo Terminal Cargo Domestik T1, Sidoarjo	-7.37398	112.78333	8	
+Terminal Barang Cargo Madiun	Madiun	-7.60293	111.53421	8	
+ASX Cargo	Jl. Sidotopo Lor No.38, Surabaya	-7.23165	112.75324	8	
+Cargo Service & Paket Kilat	Jl. R.A. Kartini No.17, Jember	-8.16977	113.70117	8	
+Lintas Layan Cargo. PT	Graha YKPP, Jl. Veteran No.6-8 Ged 1 Unit 3, Surabaya	-7.24164	112.73769	8	
+Cv.Guna Sukses Cargo (R&D)	Jalan Tambak Sawah 29, Sidoarjo	-7.36011	112.77838	8	
+Warung Babi Guling Bu Komang Delod Cargo	Jl. Jenderal Sudirman No.23, Jembrana	-8.35748	114.62930	8	f
+PT Wina Mulia Cargo	Juanda International Airport, Terminal 1, Area Pergudangan K, Sidoarjo	-7.37414	112.78331	8	
+Indah Logistic Cargo Tuban	Jalan Semarang 703, Tuban	-6.87831	112.04305	8	
+Cargo logistic malang	Jl. Sumbersari 1 No.39, RT.29/RW.06, Malang Kabupaten	-8.06132	112.73533	7	
+Star Cargo Merr Kalijudan	SPBU, Belakang, Jl. Dr. Ir. H. Soekarno Jl. Merr Kalijudan, Surabaya	-7.25751	112.78284	7	
+J&T Cargo Bumi Indah Surabaya	Jl. Bumi Indah No.19, Surabaya	-7.26368	112.67583	7	
+Indah Logistic Cargo Pandaan	Jalan Raya Jetak 8, Pasuruan Kabupaten	-7.67293	112.70618	7	
+Atha Express Logistics Cargo	Taman Pd. Indah No.16 A Blok KK, Surabaya	-7.31668	112.69939	7	
+International Cargo Terminal Cargo	Sidoarjo	-7.37444	112.78451	7	
+Star Cargo	Jalan Utama No.49, Wates, RT.05/RW.02, Sidoarjo	-7.50076	112.69001	7	
+Indah Logistic & Cargo Agen Mojosari	Jalan Ahmad Yani 24, Mojokerto Kabupaten	-7.52985	112.54050	7	
+DMK Cargo - Bandara Juanda	Sidoarjo	-7.37405	112.78320	7	
+J&T CARGO PASURUAN PSR023A	Jl. Dokter Wahidin Sudiro Husodo No.16B, Petamanan, Kec. Pan, Kecamatan Panggungrejo	-7.65647	112.90388	7	
+J&T CARGO PASURUAN PSR023A	Jl. Dokter Wahidin Sudiro Husodo No.16B, Petamanan, Kec. Pan, Pasuruan	-7.64441	112.90515	7	
+Lion Parcel - PT Mega Titian Nusantara Mega Cargo	Jl. Kranggan No 80, Surabaya	-7.25614	112.73090	7	
+Panca Mandiri Cargo (PAMA Cargo)	Jalan Kalimas Baru 56, Surabaya	-7.21547	112.73508	7	
+SNG Cargo Surabaya	Pergudangan Sentral Romokalisari Blok A No.7, Jl. Raya Romok, Surabaya	-7.25078	112.71062	7	
+JNT CARGO SURABAYA BEST SERVICE (SUB015A)	JL. RAYA MENGANTI BABATAN 692, SURABAYA	-7.30841	112.67634	7	
+Lion Parcel - Arrasya Cargo	Jl. Diponegoro, No 06, Rt01/07,Turen, Kabupaten Malang	-8.17187	112.67935	7	
+J&T Cargo Kismantoro	Jalan raya purwantoro-pakis baru km 5, Wonogiri	-7.84595	111.26028	7	
+Jnt Cargo Bwi019a	Jl. YOS SUDARSO. LINGKUNGAN Tj KLATAK, Kec. Kalipuro, Kabupa, Kecamatan Kalipuro	-8.17579	114.38358	7	
+BP_Cargo	Jalan Pattimura 7, Kediri	-7.74135	112.19991	7	
+Bumi Mas Cargo Express	Osowilangun Permai B/5, Surabaya	-7.22748	112.66125	7	
+PT Cargill Indonesia	Jalan Raya Bolongwatu, Pasuruan	-7.56916	112.72255	7	
+PH Cargo	Jl. Brigjend Slamet Riadi No.34, Malang Kota	-7.97189	112.62865	7	
+J&T Cargo	Malang	-7.96475	112.61623	7	
+Terminal Cargo II Bandara Juanda	Sidoarjo	-7.38231	112.76830	7	
+Terminal Barang Dishub CARGO Ponorogo	Ponorogo	-7.84687	111.47549	7	
+Marketing Consultant - Papandayan Cargo	Jalan Pasar Wisata 1, Sidoarjo	-7.37252	112.76551	7	
+Papandayan Cargo	Surabaya	-7.35121	112.76883	7	
+BS CARGO	Jalan Perum Griya Krian Residence 3, Sidoarjo	-7.41962	112.59241	7	
+Cargo Bandara Internasional Surabaya	Sidoarjo	-7.37430	112.78360	7	
+Jnt Cargo Sragen	Jl. Lkr. Tegrat, Sawah, Tangkil, Kec. Sragen, Kabupaten Srag	-7.40823	111.03060	7	
+Indah Cargo	Jalan Demak 351, Surabaya	-7.23735	112.72018	7	
+Cargo Indonesia Timur	Semut Indah 20, Surabaya	-7.24312	112.74161	7	
+PT. Sorini - Cargill, Raya Pandaan, Pasuruan	Pasuruan	-7.60470	112.68878	7	
+Terminal Cargo, Juanda Airport Surabaya	Surabaya	-7.23706	112.73904	7	
+J&T Cargo Pasuruan	Jalan Bader 15, Pasuruan	-7.58320	112.79285	7	
+Indah Logistik cargo kanjuruhan Sukun	Jalan S Supriadi 40, Malang	-8.01316	112.62032	7	
+Ekspedisi Wulandari Cargo	Surabaya	-7.23342	112.75439	7	
+INDAH Logistik CARGO Dinoyo	Jalan Mt Haryono 30, Malang	-7.94337	112.61089	7	
+INDAH Logistik CARGO Dinoyo	Jalan Mt Haryono 30, Malang	-7.93833	112.61066	7	
+PT. Kadiri Logistik Cargo - KLC	jl raya totok kerot, Kediri	-7.81062	112.06573	7	
+INDAH CARGO umbul madiun	Jalan Raya Ponorogo 98, Madiun	-7.68679	111.53682	7	
+DMK Cargo Sidomulyo Batu	Jl. Bukit Berbunga No.209, Batu	-7.84533	112.52818	7	
+INDAH CARGO Sumoroto	Ponorogo	-7.87263	111.40830	7	
+Riona Cargo PT	Jalan Krembangan Makam 1, Surabaya	-7.23690	112.73368	7	
+Cargo Pt.Varia Usaha Ponorogo	Ponorogo	-7.84666	111.47614	7	
+PT Cargill Indonesia - Cargill Cocoa & Chocolate Gresik	Kawasan Industri Maspion (KIM), Plot 2 Beta, Jl. Raya Manyar, Gresik	-7.12083	112.60541	7	f
+Indah cargo sragen	Dsn. Margomulyo. kel. Puro kec. Karangmalang kab. Sragen jaw	-7.43743	111.00764	7	
+CV Geneva Cargo Logistics	Jalan Lasem 12, Surabaya	-7.23682	112.71938	7	
+Garuda Verdana Cargo Surabaya	Jalan Muncul 1E, Sidoarjo	-7.36392	112.70383	7	
+INDAH CARGO Sumoroto	Ponorogo	-7.86443	111.47513	7	
+Wahana Courier & Air Cargo Specialist	JL. Ki Ageng Gribig, Ruko E - 8 No.39, Lesanputo, Malang Kota	-7.98170	112.66194	7	
+Mega Cargo Indonesia Cabang Surabaya	Jalan Kahuripan 61, Sidoarjo	-7.43160	112.69080	7	
+Sentral Cargo Jember Kantor	Ruko Gardenia Bussines Park, Jl. Kaca Piring No.129 Blk GH, Jember	-8.16513	113.68290	6	
+J&T Cargo Madiun	Jalan Raya Paron 14, Ngawi	-7.44132	111.38605	6	
+J&T Cargo Tunjungan Blora	Jalan Gatot Subroto Sukorame Tutup Kecamatan Tunjungan Kabup	-6.96922	111.38587	6	
+J&T Cargo Tunjungan Blora	Jalan Gatot Subroto Sukorame Tutup Kecamatan Tunjungan Kabup	-6.92243	111.37016	6	
+Kamilah Travel and Cargo	jl. Raya Manyar, Ruko Ngagel Jaya Indah Blok A no. 62 B, Surabaya	-7.27357	112.75040	6	
+Dakota Cargo PT	Jalan Raya Taman 27, Sidoarjo	-7.35512	112.69543	6	
+Dakota Cargo	Jalan Raya, Pasuruan	-7.63059	112.88049	6	
+Trans Nusantara Cargo	Jl. Raya Karangpandan No.8, RT.05/RW.01, Malang Kabupaten	-8.07889	112.59190	6	
+INDAH CARGO Logistik KAPAS	Ds.kabunan , depan warung makan Cak moel itali , timur nya j, Bojonegoro	-7.18255	111.90997	6	
+J&T Cargo Gajah Mada Jember	Jl. Gajah Mada No.88, Jember	-8.17331	113.68955	6	
+J&T Cargo Kertosono	jalan panglima sudirman (Ruko Depan SMAKER), Nganjuk	-7.59571	111.89548	6	
+J&T cargo Tuban	Jalan Manunggal 58, Tuban	-6.90270	112.07964	6	
+Cargo	Jl. Patimura, Pasuruan	-7.59298	112.75786	6	
+J&T Cargo	Jl. Jenderal Ahmad Yani, Wonogiri	-7.80520	110.92048	6	
+Sambito Furniture & Finishing, TACO HPL Interior, Logistic Cargo Expre	Jalan Krajan 82, Magetan	-7.71369	111.36259	6	
+J&T CARGO	Mojoagung, Jombang	-7.56947	112.35548	6	
+Star Cargo	RUKO GATEWAY Blok B-8, Jalan Raya Waru / Letjen S. Parman, Sidoarjo	-7.36824	112.72880	6	
+Indah Cargo Madiun	Jl. RA.Kartini No.1, Madiun	-7.62287	111.52326	6	
+Java Cargo Malang	Jalan KH Hasyim Ashari 8a, Malang	-7.98814	112.67217	6	
+Dakota Cargo Pasuruan	JL Raya Kraton No 2 Kraton, Pasuruan	-7.62579	112.86661	6	
+PH Cargo	Jl. Raya Sidomulyo, Batu	-7.84644	112.52834	6	f
+Indah Logistik & Cargo	Jl. Kenari No.112, Blitar	-8.12193	112.15977	6	
+J&T Cargo Baturetno	Jalan Raya Baturetno 5, Wonogiri	-7.98761	110.93478	6	
+Don Express Cargo Aramex DHL FedEx	Jl. Sunandar Priyo Sudarmo No.10, Sidoarjo	-7.46035	112.71303	6	
+JNT Cargo Sidodadi Garum	Jl. Raya Sidodadi, Blitar	-8.04321	112.23193	6	
+J&T Cargo Beran Ngawi	Jl. A. Yani Beran, Ngawi	-7.42230	111.42388	6	
+J&T Cargo Beran Ngawi	Jl. A. Yani Beran, Ngawi	-7.42341	111.44144	6	
+Dakota Cargo	Surabaya	-7.31399	112.69342	6	
+J&T Cargo Baturetno	Jalan Raya Baturetno 5, Wonogiri	-7.99122	110.93467	6	
+Java Indo Cargo	Jalan Gading Pantai I 18, Surabaya	-7.25075	112.79105	6	
+Indah Cargo gantrung madiun	jalan raya dolopo gantrung dsn penjalinan sidorejo kebonsari, Madiun	-7.71544	111.50745	6	
+J&T Cargo Garum	Ruko Griya Garum Regency AA 03, Blitar	-8.07324	112.21951	6	
+Jasa Putri Wulandari Cargo	Jl Raya Sidotopo Lor Surabaya	-7.22909	112.75140	6	
+Mex Cargo Malang	Jalan La Sucipto 347d, Malang	-7.94810	112.65784	6	
+indah_cargo_logistic_ponorogo	Jalan Jenderal Ahmad Yani 53, Ponorogo	-7.87739	111.46593	6	
+Dakota cargo	Malang	-7.94373	112.63135	6	
+Garuda Cargo Service Center TPI	Taman Pinang Indah 4, Sidoarjo	-7.45384	112.70351	5	
+CSC KSO Rungkut - Garuda Indonesia Cargo	Surabaya	-7.33250	112.79176	5	
+J&T Cargo Pakis Malang	Ruko Asrikaton Megah, Jl. Raya Asrikaton No.7, Malang Kabupaten	-7.95308	112.69357	5	
+Dakota cargo jatirogo	jl. raya jatirogo-wotsogo (depan kph Jatirogo ), Tuban	-6.88173	111.65334	5	
+Dakota cargo jatirogo	jl. raya jatirogo-wotsogo (depan kph Jatirogo ), Tuban	-6.88477	111.65713	5	
+Asm Cargo	Tanjung Perak, Surabaya	-7.20297	112.73334	5	
+J&T Cargo Gresik : GKB	Jalan Sumatera 25, Gresik	-7.16786	112.65948	5	
+CV. DINAR Nusatara CARGO	Jalan Raya Mastrip 124, Surabaya	-7.33588	112.70341	5	
+PT. Chaya Interfreight Cargo	Metropolis Apartment, Jl. Raya Tenggilis No.127, Surabaya	-7.32004	112.75854	5	
+BINA KASIH Ambulance cargo bandara surabaya	Komplek Terminal Bandara Juanda Cargo / Segoro Tambak, Kec. , Sidoarjo	-7.37216	112.78703	5	
+Indah Logistik Cargo - Pacitan	Ruko Bangunsari - Jl. Yos Sudarso, Bangunsari, Pacitan	-8.19583	111.08632	5	
+Kiki Mars Cargo	Jalan Rangkok Selatan 15, Malang	-7.99416	112.61530	5	
+Cargill Indonesia PT	Jalan Raya Balung Watu, Pasuruan	-7.65220	112.90897	5	
+Mex Cargo Malang	JL. LA SUCIPTO NO.347D, Malang	-7.94991	112.66367	5	
+J&T Cargo Magetan - Mgt002A	Jalan Sumatera 49, Magetan	-7.65234	111.32568	5	
+Ekspedisi Aura Abadi Cargo	Jalan Tanjung Sari 49, Surabaya	-7.25459	112.70310	5	
+J&T cargo banyuwangi	Banyuwangi	-8.48433	114.31290	5	
+Berkah Anda Trans Cargo	Jalan Demak 228, Surabaya	-7.24310	112.72096	5	
+Jnt Cargo Probolinggo	Jalan Ikan Paus 4, Probolinggo	-7.73899	113.21622	5	
+Indah logistik cargo Pasuruan	jl pelabuhan tabanio, Pasuruan	-7.69995	112.85377	5	
+Indah Logistik Cargo	Jl. Jaksa Agung Suprapto No.5, Trenggalek	-8.04642	111.71010	5	
+Ritra Cargo Indonesia. PT (Ritra Logistics)	Surabaya	-7.22028	112.73219	5	
+Yulis Cargo	Jalan Teluk Weda 5, Surabaya	-7.21869	112.73112	5	
+Cahaya Cargo Express - CCE	Jl Pasar Rowokangkung, Lumajang	-8.16202	113.33318	5	
+Wicaksana Domestic Courier & Cargo / Jasa Pengiriman Paket	Jalan Abdul Rahman 145, Sidoarjo	-7.36816	112.76044	5	
+JNT Cargo Tuban	Jl. Gedongombo No.18, Tuban	-6.90414	112.07843	5	
+J&T Cargo Pasuruan Gondangwetan	Pasuruan	-7.71500	112.91863	5	
+Indah Cargo Caruban	Jalan Raya Madiun-Surabaya 18	-7.55073	111.62881	5	
+BNC Cargo	Jl. Tunjungan No.11, Surabaya	-7.25691	112.73799	5	
+Pt.indah CARGO	Jalan Karang Rejo 10 9A, Surabaya	-7.30536	112.72707	5	
+Indah Logistik & Cargo	Jombang	-7.53716	112.26687	5	
+Dakota Cargo	Jalan Benteng 28, Mojokerto	-7.47599	112.43906	5	
+Permata Travel & Cargo	Jl. Rembang Sel. No.109, Surabaya	-7.24172	112.71879	5	
+Indah Logistik Cargo Agen Ngoro Mojokerto	Mojokerto	-7.55391	112.62256	5	
+J&T CARGO Sumenep	XQCM+G7Q Ellak Laok, Kabupaten Sumenep, Jawa Timur	-7.00098	113.87457	5	
+Sultan Cargo Surabaya	Jalan Tambak Mayor 23/24, Surabaya	-7.25125	112.70599	5	
+PT Continental Cargo Carrier Indotrans	Jl. Perak Bar. No.159, Surabaya	-7.22403	112.73182	5	
+Jnt cargo magetan	jalan raya sarangan plaosan, Magetan	-7.67588	111.22136	5	
+Jnt cargo magetan	jalan raya sarangan plaosan, Magetan	-7.67109	111.22069	5	
+Arta Prima Cargo (APC)	Surabaya	-7.20085	112.73540	5	
+J&T Cargo Gending Probolinggo	Jalan Raya Gending 107, Probolinggo	-7.79159	113.32088	5	
+Cargo Burung Wilayah Malang	JL Raya Yos Sudarso kepanjen malang	-8.13658	112.56644	5	
+JNT CARGO	Karanganyar	-7.59311	110.95705	5	
+INDAH CARGO Surabaya	Jalan Jeruk 154, Surabaya	-7.30318	112.64307	5	
+Parkir Cargo Bangil	Jl beji, Pasuruan	-7.59326	112.75597	5	
+Barindo Cargo	Jalan Raya Kendangsari 19, Surabaya	-7.32008	112.75536	5	
+B-EXP Cargo Malang	Jalan Raya Segaran 4A, Malang	-8.03759	112.62685	5	
+PT. Cargill	Pasuruan	-7.63123	112.81969	5	
+Sirwal Outdoor Melleonlain Adventure Tactical Cargo Pria Drill Premium	DPR Kabupaten Situbondo, Jalan Kenanga 1	-7.70206	113.99628	5	
+PT Cargill Indonesia SST Pandaan	Jl. Raya Surabaya - Malang No.KM. 43, Pasuruan	-7.60486	112.68890	5	

@@ -1,0 +1,14 @@
+syamwarung capinggunung	Jalan Raya monumen kresek, Madiun	-7.70017	111.62411	9	f
+syamwarung capinggunung	jalan monumen kresek, Madiun	-7.70057	111.63148	8	f
+Lesehan Pondok Catur	Jln.Raya Wisata Minumen Kresek, Madiun	-7.70337	111.62946	8	
+Kali Gede	Madiun	-7.70590	111.62998	7	
+Monumen Korban Keganasan PKI 48	Madiun	-7.70511	111.63137	7	
+Lesung Kresek	Jalan Raya Monumen Kresek, Kecamatan Wungu	-7.70100	111.62518	7	f
+Lembah Wilis Park	Jl. Raya Kresek, Madiun	-7.70088	111.62835	7	
+Kali Plupuh	Madiun	-7.70029	111.62629	7	
+UD Klakon Djoyo	Rt 037/004 Dusun Katregan Desa Kresek Wungu, Madiun	-7.70241	111.62795	7	
+Monumen Kresek	Desa Kresek, Madiun	-7.70241	111.62795	6	
+Desa Wisata Kresek Madiun	Desa Kresek, Kecamatan Wungu, Madiun	-7.70240	111.62795	6	
+Pemerintah Desa_Bolo	Jln. Raya Monumen Kresek, Madiun	-7.71659	111.63914	5	
+Pondok Grape	Kawasan Wana Wisata Grape	-7.70086	111.63499	4	f
+Waroeng Lesung	Jl. Raya Kresek, Madiun	-7.70098	111.62521	4	f

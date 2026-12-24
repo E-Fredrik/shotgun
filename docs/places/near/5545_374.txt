@@ -1,0 +1,31 @@
+Hik Balap-23 Cebol	Jl. Nglarangan-Delepan. Kedungringin(pojok puskesmas waru), Karanganyar	-7.49612	110.90224	9	f
+Rsud Dr Soehadi Prijonegoro Sragen	Sragen	-7.48678	110.91832	8	h
+Tomy Computer Service	Gunden, Karanganyar	-7.49777	110.90293	8	
+Bakso Urat dan Mie Ayam Jempol	Jl. Gronong, Sragen	-7.49386	110.91804	8	f
+Semarang- Provinsi Jawa Tengah	Sragen	-7.48030	110.91836	8	
+Sosis Cinta	Jalan Gronong, Jembangan, Masaran, Sragen	-7.48738	110.90958	8	f
+Puskesmas Masaran	Jl. Gronong, Sragen	-7.48936	110.91196	8	
+Angkringan TUGAD	Jl raya gronong kembangan km 1, Sragen	-7.49089	110.91431	8	f
+Rest Area 519 Ngawi Indonesia	Jalan Ustadz Abdul Somad, Sragen	-7.48006	110.91843	8	f
+Monica Collection	Jl. Gronong, Sragen	-7.49174	110.91519	8	
+Masjid Nurul Jannah	rest Area KM519A Solo - Ngawi, Kecamatan Masaran	-7.48059	110.91930	7	m
+Pringsewu Express Resto	Rest Area 519A, Kecamatan Masaran	-7.48035	110.91962	7	f
+Gudeg Yu Djum	Rest Area KM 519, Kecamatan Masaran	-7.48037	110.91953	7	f
+Soto Pojok Maksri	Karanganyar	-7.49624	110.90244	7	f
+Klinik 24 Jam Widodo Husodo	Jalan Solo-Sragen 5	-7.49532	110.91860	7	h
+Batas Kota Sragen-karanganyar	Masaran	-7.49471	110.91859	7	f
+Pasar Delepan	Delepan, Sidodadi, Karanganyar	-7.49404	110.90077	7	f
+MASJID Baitul Atieq (LDII)	Sragen	-7.49344	110.91867	7	m
+Angkringan Tugu Gading	Jl. Gronong - Sidodadi barat Terowongan Tol Soker,Driyan Rt., Sragen	-7.49094	110.91418	7	c
+Masjid IBNU TAIMMIYYAH	Sragen	-7.48264	110.90227	6	m
+CV Putra Besi Luhur	cv putra besi luhur DRIYAN, RT.07/RW.02, Sragen	-7.49050	110.91551	6	
+Rest Area KM 519A Masaran	Sragen	-7.48016	110.91931	5	
+Gudang LPG Kebakkramat	Karanganyar	-7.49864	110.91987	5	
+tugu Gading Gajah perbatasan Karanganyar-Sragen	masaran, Sragen	-7.49332	110.91929	5	
+Klinik Wahyu Mulia	Jl. Gronong No.RT 02, Sragen	-7.49379	110.91807	5	h
+Mie Ayam Bakso Soto Pak Arjo	Jl. Raya Masaran Jirapan, Karanganyar	-7.49492	110.91882	4	f
+Nugroho TECHNIK	Gunden, Jl. Waru Raya, Karanganyar	-7.49779	110.90341	4	
+Rumah Sakit Umum PKU Muhammadiyah Sragen	Jalan Raya Sragen Solo Km 8	-7.49761	110.91751	4	h
+Lapangan Plumbungan		-7.49862	110.91769	4	
+Potong Rambut Dhimas Irawan	Kedusan III, Sragen	-7.48665	110.91029	3	
+SD Negeri Karang Malang 2	Sragen	-7.48334	110.91771	3	

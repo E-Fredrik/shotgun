@@ -1,0 +1,13 @@
+Miu Carwash and Cafe	Madiun	-7.66326	111.50253	8	c
+MIU Carwash and Cafe	Jl. Raya Madigondo, RT.7/RW.3, Magetan	-7.66116	111.50523	8	
+Yayasan MI Madigondo	Madigondo, XII/04, Takeran, Madiun	-7.66326	111.50253	7	
+Makam Kradinan Syekh Izzudin Misri	Jl. Setinggil, Kecamatan Taman	-7.66022	111.51473	7	m
+Toko Pertanian UD Ar Rahmat Kaibon	8G96+V5H, Jl Istirahat, RT.17/RW.04, Sedoro, Kaibon, Kec. Ge, Kecamatan Geger	-7.67965	111.51015	7	
+Rumah Sehat Todipan	RT.12/RW.5, Madiun	-7.66292	111.51507	6	
+Masjid Babul Firdaus	Likasan, Madigondo, Madiun	-7.66376	111.50210	6	m
+Depot Makan	jalan raya Madiun gorang Gareng (depan puskesmas pembantu (P	-7.66326	111.50253	6	f
+Masjid Baitul Hakim	Ngresep Banjarsari, Degangan, Madiun	-7.66291	111.51021	5	m
+Pawon Srikandy	dukuh, Madiun	-7.66581	111.50340	5	f
+Soto Ayam Kampung Pak Leo "Niki Echo"	Jl. raya madigondo, Madiun	-7.66206	111.50381	5	f
+Warung Kopi Lelet Mbah Marikem Likasan	Likasan, Rt. 08, RW.03, Madiun	-7.66536	111.50492	5	c
+Warung Kopi Jum	Madiun	-7.66309	111.50280	4	c

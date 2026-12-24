@@ -1,0 +1,6 @@
+LPD Desa Nusasari	NUSASARI, Jembrana	-8.27162	114.50424	9	a
+LPDPS Madaniyah Senduro	Jl. Serma Dhohir Gang Supadmo (pasar pisang lama) Senduro Lu	-8.08336	113.06756	8	
+LPD Desa Sumberkima	Jl. Singaraja-Gilimanuk, Buleleng	-8.14170	114.61250	8	a
+Kantor Lpd Sumber Sari	Sumber Sari, Melaya, Jembrana	-8.24972	114.47765	7	
+LPD Desa Pejarakan	Jl. Singaraja-Gilimanuk, Buleleng	-8.14392	114.59083	5	
+LPD	Jl. Pulau Batam, Jembrana	-8.36441	114.63799	5	a

@@ -1,0 +1,113 @@
+JNE Sub Agen	Jl. Bhakti No.68, Kudus	-6.80238	110.85300	9	
+JNE Surabaya - Counter Kranggan	Jalan Kranggan 57, Surabaya	-7.25586	112.73273	9	
+JNE Cabang Utama Malang	Jl Hamid Rusdi no 125, Malang Kabupaten	-7.97205	112.64442	9	
+JNE Blitar	Jalan Ir Soekarno 61, Blitar Kota	-8.08851	112.17387	9	
+JNE Express Across Nations	Jalan Sumatera 67, Jember	-8.17400	113.70750	9	
+JNE Mojokerto Pick Up Order	Jalan Pahlawan 25, Mojokerto	-7.47950	112.44032	9	
+JNE Boyolangu	Jalan Raya I 33, Tulungagung	-8.07248	111.89023	9	
+Jne Kedurus	Jalan Bogangin III 35, Surabaya	-7.31281	112.70808	9	
+JNE Suramadu	Jalan Kedung Cowek, Surabaya	-7.24246	112.75749	9	
+JNE jombang	Jalan Dr Wahidin Sudirohusodo 58, Jombang	-7.55082	112.22311	9	
+Jne Bangil	Jalan Bader, Bangil	-7.58945	112.78936	9	
+JNE Surabaya	Semambung, Jl. Raya Bandara Juanda, Sidoarjo	-7.37896	112.73833	9	
+JNE Pacuan Kuda	Jalan Pacuan Kuda 49, Surabaya	-7.25927	112.71722	9	
+JNE Nganjuk	Jalan AR Saleh II 56, Nganjuk	-7.59670	111.89549	9	
+Jne Desa Bagi	Jl. Raya Poros, Madiun	-7.55913	111.54272	8	
+JNE Tidar Pare	Jl. Tidar No.6, Kediri Kabupaten	-7.77366	112.19678	8	
+JNE Banyuwangi	Jl. Kepiting, Banyuwangi	-8.23452	114.36324	8	
+JNE Express Across Nation	Jalan Diponegoro 116, Surabaya	-7.28420	112.73351	8	
+JNE Express Across Nations	Jalan A. Yani 11, Jember	-8.34762	113.60648	8	
+Agen JNE Hayam Wuruk	SEBELAH PARAMITA BAN, Jl. Hayam Wuruk No.53, Jember	-8.18397	113.66801	8	
+JNE Cab. Pati	Jalan Supriyadi 134, Pati	-6.75474	111.03201	8	
+JNE Jatipurno - Wonogiri	JL Raya Jatipurno - Jatisrono, Wonogiri	-7.79826	111.13470	8	
+JNE Lamongan	Jl. K.H Ahmad Dahlan, Lamongan	-7.12991	112.41764	8	
+JNE Batu	Jalan Diponegoro 99, Batu	-7.87848	112.53332	8	
+JNE Penanggungan Kediri	Jalan Penanggungan Gang II 54, Kediri	-7.82480	111.99722	8	
+DN Autokirim JNE J&T IDexpress Pos Sicepat	Jalan Raya Putat Gede No.21a, Putat Gede, Kecamatan Sukomanu, Surabaya	-7.28700	112.69783	8	
+Jne La Sucipto	Jalan LA Sucipto 58, Malang Kota	-7.94896	112.66039	8	
+Agen Counter JNE Kedewan	Ds. Kedewan Rt.02 rw.01, Bojonegoro	-7.03931	111.63785	8	
+JNE Baturetno	Jl raya baturetno pacitan batukidul, Jl. Raya Giritontro - B, Wonogiri	-7.98713	110.93450	8	
+JNE Pusat Tulungagung	Jl. Dr. Wahidin Sudiro Husodo No.24, Tulungagung	-8.05548	111.91936	8	
+JNE Pucanglaban	Jl. Raya Desa Sumberdadap, 50m Utara Pasar Puser, Tulungagung	-8.20186	112.02158	8	
+JNE Karangtalun	Jalan Karangtalun 20m Selatan, Polsek, Tulungagung	-8.17666	111.96922	8	
+JNE TUBAN	Jalan Basuki Rahmat 216, Tuban	-6.89726	112.05093	8	
+JNE Naucha Kayen	Pati	-6.87759	110.99438	7	
+JNE Naucha Kayen	Pati	-6.88528	111.00214	7	
+Jne Gateway Surabaya	Sidoarjo	-7.37381	112.76019	7	
+JNE S Parman Ngawi	Jl. S. Parman No.20, Ngawi	-7.41489	111.43983	7	
+Jne BaronCs_083133355955	Jl. Raya Baron No. 79, Kec. Baron, Kab. Nganjuk	-7.60519	112.04705	7	
+JNE Sulfat	Jl. Terusan Sulfat no. 45, Malang	-7.95429	112.65633	7	
+UD Ansori Wijaya JNE	Jalan Noto Prayitno 10, Gresik	-7.16447	112.64035	7	
+JNE jemursari	Raya jemursari 207, Surabaya	-7.31599	112.75299	7	
+JNE Express Across Nations	Jln. Raya Pandugo No. A-26, Surabaya	-7.30416	112.78643	7	
+JNE	Jl. Raya Medokan Sawah No. 9B, Surabaya	-7.33260	112.79984	7	
+JNE	Jl. Mayjend Sungkono 182, Surabaya	-7.28839	112.70869	7	
+JNE	Ruko Mulyosari Tengah No. 5 Blok 95J, Surabaya	-7.26441	112.79595	7	
+JNE Bandung Tulungagung	Kalianyar, Ngunggahan, Kec. Bandung, Jawa Timur 66274, Tulungagung	-8.17106	111.78314	7	
+JNE Bandung Tulungagung	Kalianyar, Ngunggahan, Kec. Bandung, Jawa Timur 66274, Tulungagung	-8.17479	111.77388	7	
+JNE Kejayan Pasuruan	Jl. Raya Sladi, Jl. Raya Kejayan No.105, RT.01/RW.03, Pasuruan	-7.69706	112.87780	7	
+JNE Alas Malang	Jl. Jrs Alas Malang 1 RT 001 RW 002 Ds. Singojuruh Kec. Sing, Banyuwangi	-8.30882	114.23972	7	
+JNE Alas Malang	Jl. Jrs Alas Malang 1 RT 001 RW 002 Ds. Singojuruh Kec. Sing, Banyuwangi	-8.30426	114.29666	7	
+Jne Raya Klampok Benjeng	Jln Raya Klampok, Gresik	-7.24425	112.49964	7	
+Jne Sidoarjo	Jalan Diponegoro A/6, Sidoarjo	-7.45265	112.71423	7	
+JNE Medokan Sawah	Jalan Medokan Sawah 9, Surabaya	-7.33292	112.79259	7	
+Jne Raya Klampok Benjeng	Jln Raya Klampok, Gresik	-7.24960	112.50014	7	
+JNE Express	Jalan Raya Bugis, Malang	-7.95233	112.68462	7	
+JNE Express, Jl. MT Haryono Grobogan Jateng	Grobogan	-7.07641	110.91562	7	
+JNE Kembangbahu	JL. Raya Kembangbahu, Lamongan	-7.17977	112.35548	7	
+JNE Despacth Pergudangan Betro	Pergudangan astrio B-11, Sidoarjo	-7.39251	112.75890	7	
+JNE Wuluhan	Jl. Pahlawan No.234, Jember	-8.32181	113.54652	7	
+JNE.JatirejoMandiri - Dinoyo	Mojokerto Kabupaten	-7.54521	112.46627	7	
+jne_batorokatong	Ponorogo	-7.85786	111.48104	7	
+Jne Kedurus	Jalan Bogangin III 35, Surabaya	-7.32688	112.70754	7	
+JNE Pasuruan	Jalan Dokter Wahidin Sudiro Husodo 7, Pasuruan	-7.65158	112.90697	6	
+JNE	Jl. Galunggung No.67F, Malang Kota	-7.96664	112.61352	6	
+JNE Tulungagung	Depan stasiun, Tulungagung	-8.06302	111.90401	6	
+Jne Kradenan (Kuwu)	depan koramil, jl. honggokusuman kuwu, Grobogan	-7.12514	111.13177	6	
+JNE Nganjuk	Jalan Barito 101, Nganjuk	-7.59242	111.90456	6	
+JNE Counter Ngagel Tama	Jalan Ngagel Tama 9, Surabaya	-7.28781	112.75792	6	
+JNE Sidoarjo	Jalan Majapahit 11, Sidoarjo	-7.46866	112.71655	6	
+Jne	Jalan Imam Bonjol 127, Nganjuk	-7.61506	111.90586	6	
+JNE Turen	Jalan Raya 17, Malang Kabupaten	-8.15478	112.69440	6	
+Jne	Jalan Deles 135, Surabaya	-7.29525	112.77950	6	
+JNE Kandat	Jalan Raya 205, Kediri	-7.91444	112.06255	6	
+JNE Suramadu	Jalan Kedung Cowek, Surabaya	-7.22747	112.77462	6	
+JNE Caruban	Jalan Ahmad Yani No.28A, Krajan, Mejayan, Bangunsari, Mejaya, Madiun	-7.54673	111.65738	6	
+JNE Balowerti	Gang 1 16, Kediri	-7.81012	112.01003	6	
+JNE Kantor Perwakilan Sulawesi	Jl. Sulawesi No.34, Surabaya	-7.27697	112.74792	6	
+JNE Express Tangen	Jl. Tangen-Jenar No.Km. 1, Sragen	-7.33251	111.06261	6	
+JNE Trunojoyo	Jl. Trunojoyo No.108, Madiun Kota	-7.64428	111.51776	6	
+Jne Penjaringan	Jalan Pandugo Sari X 18, Surabaya	-7.32121	112.78745	6	
+Agen JNE Buduran	Jalan Hr Mangundiprojo No.37, Sidoarjo	-7.42710	112.72255	6	
+Jne Express Gerai Girilaya	Jalan Girilaya, Surabaya	-7.27867	112.72375	6	
+JNE Bululawang	Jl. Suropati Raya No.149, Malang Kabupaten	-8.07897	112.64696	6	
+JNE Pajajaran	Jalan Pajajaran 17b, Malang	-7.97554	112.63596	6	
+Jne Gemblongan	Jl Gemblongan, Surabaya	-7.25435	112.73692	6	
+Jne Selat Bali	Malang	-7.98059	112.66362	6	
+JNE Sekapuk	Jalan Raya Pasir Putih 1, Gresik	-6.90070	112.48177	5	
+JNE Pajajaran	Jalan Pajajaran No.17B - 17C, Malang	-7.97535	112.63589	5	
+Jne	Jalan Kali Kepiting 155, Surabaya	-7.26366	112.77383	5	
+JNE Probolinggo	Jl. Anggrek No.4, Probolinggo Kota	-7.75297	113.19338	5	
+JNE Agen Maospati	JNE Al Rizqy, Jl. Raya Maospati - Magetan No.123	-7.59784	111.43125	5	
+JNE Dukuh Menanggal	Jalan Dukuh Menanggal 3 19, Surabaya	-7.34295	112.72562	5	
+Jne Sarirogo	Sidoarjo	-7.43281	112.68140	5	
+JNE Demak Baru	Jl. Demak Timur No.8, Surabaya	-7.25302	112.72068	5	
+Maharani Shop Jne Sebo	Trenggalek	-8.24393	111.70383	5	s
+JNE Lumajang	Jalan Raya Tempeh, Lumajang	-8.19779	113.17702	5	
+JNE Re. Martadinata Jombang	Jalan RE Martadinata 98, Jombang	-7.54020	112.23199	5	
+JNE Kerjo Batu Jamus	Plosorejo, Karanganyar	-7.54400	111.05348	5	
+JNE Kantor Bypass Pandaan	Jl. Raya Bypass Pandaan No.7, Pasuruan Kabupaten	-7.65871	112.69064	5	
+Agen Jne Raya Kenjeran	Jalan Kenjeran, Surabaya	-7.24825	112.77865	5	
+JNE Jatirejo	jalan raya gading, Mojokerto	-7.58143	112.41177	5	
+JNE Ekpress Conter Badegan	Jl, Ponorogo-Solo, Depan Koramil	-7.87344	111.33282	5	
+GUDANG jNE	Jalan Raya Pakis 60, Surabaya	-7.39287	112.75862	5	
+GUDANG jNE	Jalan Raya Pakis 60, Surabaya	-7.38977	112.75504	5	
+JNE A Yani II	Jalan Jenderal Ahmad Yani 267, Surabaya	-7.33851	112.72948	5	
+Jne Kantor Pusat Pare	Jl Matahari Pare, Kediri	-7.76992	112.19553	5	
+Jne Trenggalek	Jalan Soekarno Hatta, Trenggalek	-8.06076	111.70768	5	
+JNE Slogohimo	Jl. Slogohimo - Jatisrono, koripan km 1 (barat klinik amal s, Wonogiri	-7.82689	111.17960	5	
+JNE Toga	Pertokoan Toga No. 10, Jl. Brigjen Katamso, Lumajang	-8.12011	113.22611	5	
+JNE Caruban	Jalan Ahmad Yani 28, Madiun	-7.53928	111.65688	5	
+JNE Jemursari Surabaya	Jl. Raya Prapen No.67A, Surabaya	-7.31397	112.75523	5	
+JNE Sulfat	Jalan Terusan Sulfat 45, Malang	-7.96615	112.65794	5	
+JNE Raya Jenggala	Jalan Raya Jenggala A1/3D, Sidoarjo	-7.38816	112.73138	5	

@@ -1,0 +1,11 @@
+percetakan wahana	Jl. Punto Dewo, Nganjuk	-7.62187	112.06100	9	
+Kebun anggur	Jabon drenges kertosono nganjuk	-7.63733	112.07813	9	
+Pasar Kedungringin	8f8d857564d636a, Nganjuk	-7.63653	112.07323	8	f
+Warkop Lukong	Jalan Dusun Pulosari, RT.13/RW.7, Nganjuk	-7.63532	112.06165	8	f
+Toko Pak Solichin & Bu Maskanah	Jalan Mawar RT 12 RW 06 Dusun Pulosari, Pulosari, Kalianyar,, Nganjuk	-7.63428	112.06152	8	
+ShirOky Trans	Nganjuk	-7.63827	112.07196	8	
+Mbok Mbreeg	Kedungringin, Drenges, Kertosono, Nganjuk	-7.63733	112.07813	7	f
+Madumongso Bu ASRI	Ds.Drenges 002/009 Kec.Kertosono, Nganjuk	-7.63733	112.07813	5	f
+Sma Islam Al-Qodir	DUSUN JABON, DESA DRENGES, KERTOSONO	-7.62563	112.07693	5	
+Masjid Baitul Rahman	Sambiroto, Baron, Sugihwaras, Sambiroto, Nganjuk	-7.62414	112.06257	5	m
+Warung Bakso Barokah	Unnamed Road, Nganjuk	-7.63750	112.07953	4	f

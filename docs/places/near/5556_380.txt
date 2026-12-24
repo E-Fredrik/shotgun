@@ -1,0 +1,26 @@
+Medjora Cafe Kemuning	Jl. Raya Kemuning, Karanganyar	-7.60433	111.12528	9	f
+Kantor Kepala Desa Kemuning	Jl. Raya Kemuning, Karanganyar	-7.60255	111.12002	9	
+Warung Kopilanteh	Ngledok RT02/05, Karanganyar	-7.60746	111.12571	8	f
+bukit_paralayang_karanganyar	Sedonorejo,Rt/Rw 01/08 Segorogunung,Kecamatan Ngargoyoso, Karanganyar	-7.60859	111.13596	8	
+Kebun Teh Kemuning	Kemuning Karanganyar	-7.60010	111.12366	7	
+Rica Rica Menthok Lek Man	jl.kemuning-paralayang .Ds.Kemuning, Ngargoyoso	-7.60271	111.12658	7	f
+Masjid LDII Baitul Mustaqim	Munggur, Girimulyo, Kecamatan Ngargoyoso	-7.61950	111.13129	7	m
+Agrowisata Omah Jambu	Segondang, Girimulyo, Ngargoyoso, Karanganyar, Kecamatan Ngargoyoso	-7.61686	111.12109	7	f
+Rumaket Family Homestay Kemuning	Kedungringin, RT.04/RW.02, Karanganyar	-7.60259	111.12330	7	
+Floren Florist	Jl. Karangpandan-Ngargoyoso, Karanganyar	-7.60453	111.12309	7	f
+Pring Kuning, River Tubing, Sayoran Kemuning	Karanganyar	-7.60644	111.12222	7	
+Warung Makan Entok Lek Man	Karanganyar	-7.60443	111.12569	6	f
+Segoro Ijo	Karanganyar	-7.60053	111.12657	6	f
+Taman paralayang	Karanganyar	-7.60863	111.13547	6	
+Villa Kemuning Bu Kondang	kemuning, ngargoyoso karanganyar	-7.60411	111.12445	6	
+Villa Kirana Kemuning	kemuning, ngargoyoso karanganyar	-7.60374	111.12423	6	
+HIK Pak Bin	Unnamed Road, Karanganyar	-7.60564	111.12076	6	f
+Java Resto	Kemuning, Karanganyar	-7.60281	111.12149	5	f
+Kecamatan Ngargoyoso	Ngargoyoso, Karanganyar	-7.60693	111.12540	5	
+Villa Dalem Surjo Kemuning	Surjo, kedungringin, RT.04/RW.02, Karanganyar	-7.60285	111.12175	5	
+Bumi Perkemahan Segorogunung	Karanganyar	-7.61230	111.13071	5	
+Omah kidul etnik villa	Jl.Paralayang Rt03, RW.02, Karanganyar	-7.60442	111.12305	4	
+Homestay SAROJA	Kedungringin, RT.04/RW.02, Karanganyar	-7.60311	111.12157	4	
+Sri Mondol's house	Garjo Dsn Jl. Munggur Raya, RT.01/RW.01, Karanganyar	-7.61903	111.13134	3	
+Pura Jonggol Shanti Loka	Jlono, Kemuning Ngargoyoso, Karanganyar	-7.60305	111.12035	3	m
+kemuninghill	Jl. Kepuh, Karanganyar	-7.61203	111.13004	3	

@@ -1,0 +1,9 @@
+WBS "Warung Belut Sehat"	Jalan Raya Kanor 1, Bojonegoro	-7.09170	112.02097	9	h
+Dusun Kemiri Desa Prigi	Dusun Kemiri Desa Prigi,Kanor, Bojonegoro	-7.09709	112.03716	7	
+Dusun Kemiri Desa Prigi	Dusun Kemiri Desa Prigi,Kanor, Bojonegoro	-7.09415	112.03178	7	
+WBS "Warung Belut Sehat"	Jalan Kano 12, Bojonegoro	-7.09681	112.02975	6	h
+Yayasan Baiturrohman	Bojonegoro	-7.09700	112.03729	6	
+Kreasijiwae	Jl. Banjar, Bojonegoro	-7.08106	112.03791	6	
+Jagal Ayam Potong - Kang Afif & AFTA JAYA	Bojonegoro	-7.09613	112.03455	5	f
+Bordir Komputer Fendy Al-Ramadhan Konveksi Bojonegoro	Bojonegoro	-7.09666	112.03556	5	
+Balai Desa Prigi	Bojonegoro	-7.09445	112.03156	4	

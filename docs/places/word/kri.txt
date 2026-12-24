@@ -1,0 +1,928 @@
+Gereja Kristen Kalam Kudus	Jalan Arief Margono 18, Malang Kota	-7.98500	112.62458	9	m
+Gereja Kristen Indonesia Manyar	Jl. Manyar Tirtoasri VII No.2, Surabaya	-7.28513	112.76993	9	m
+Ayam Kriwul	Jl. Basuki Rahmat No.170, Lamongan	-7.11955	112.40566	9	f
+Gereja Kristen Indonesia Pregolan Bunder	Jl. Pregolan Bunder No.36, Surabaya	-7.26700	112.73784	9	m
+SMK Kristen Harapan Sejati	Jl. Puncak Sambisari III No.6-9, Surabaya	-7.27900	112.67590	9	
+SMA Kristen Petra 1	Perumahan, Jl. Raya Graha Famili Utara Jl. Lingkar Dalam, Surabaya	-7.29160	112.67685	9	
+SMP Darussalamah Krian	Jl. Kyai Mojo No.10, Sidoarjo	-7.41452	112.58339	9	
+Warung Bu Kris Tenggilis	Jl. Tenggilis Utara No.1, Surabaya	-7.31794	112.75222	9	f
+Universitas Kristen Petra	Jalan Siwalankerto 121, Surabaya	-7.33950	112.73622	9	
+Sekolah Kristen Elkana	Jalan Panglima Sudirman 35, Pasuruan	-7.64880	112.90227	9	
+Pasar Desa Krikilan	Jalan Raya Sumber, Rembang	-6.82462	111.27575	9	f
+Puskesmas Krian	Jl. Setiabudi No.7, RW.9, Sidoarjo	-7.41044	112.58313	9	h
+BCA KCP Krian	Jl. Kauman No.25, Sidoarjo	-7.41121	112.57599	9	a
+Sekolah Kristen Gloria	Jalan Kupang Indah I 3, Surabaya	-7.27869	112.70668	9	
+RAMAYANA Krian Sidoarjo	Jl. Raya Krian, Sidoarjo	-7.41036	112.58109	9	
+SMA Kristen Petra 2	Jl. Raya Manyar Tirtoasri No.1, RW.3, Surabaya	-7.28501	112.76849	9	
+Warung Bu Kris Pandaan	Jl. Raya Kasri No.KM. 66, Pasuruan	-7.64840	112.68896	9	f
+Warung Bu Kris	Jl. Ciliwung No.31, Malang Kota	-7.95303	112.64225	9	f
+SD Kristen Aletheia Jember	Jalan Kertanegara I 9, Jember	-8.17594	113.68851	9	
+Kripik Putri Alin Jaya	Jl. Semeru, Batu	-7.83434	112.52298	9	
+SMP Kristen YPPK Petra Jombang	Jl. Buya Hamka No.12, Jombang	-7.53937	112.23651	9	
+Gereja Kristen Jawa Tuban	Jl. Basuki Rachmad No.217, Tuban	-6.89682	112.05194	9	m
+GBT Kristus Hidup	Jl. Sambi Arum Lor No.49 - 53, Surabaya	-7.26479	112.66031	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Ngagel	Ngagel Jaya Selatan St No.168, Surabaya	-7.29385	112.75972	9	m
+Gereja Kristen Injili Nusantara Agape	Jl. Raya Blitar No.10, Tulungagung	-8.10483	112.01913	9	m
+Samsat Krian	Jalan Kemasan 19, Sidoarjo	-7.40181	112.58958	9	
+SMA Kristen Wonogiri	Jalan Murti Pranoto 13, Wonogiri	-7.81523	110.92889	9	
+Toko Plastik dan Es Krim Sidoarjo	Sidoarjo	-7.42936	112.71299	9	
+SMA Kristen Petra 4	Jl. Monginsidi No.100, Sidoarjo	-7.45051	112.72318	9	
+Spalizka ( smp al-islam krian )	jln.kyai mojo jeruk gamping krian, Sidoarjo	-7.45136	112.56863	9	
+Paroki Kristus Raja Surabaya	Jalan Residen Sudirman 3, Surabaya	-7.25623	112.75452	9	m
+Gereja Kristen Injili Nusantara Kalfar	Jl. Werkudoro No.33, Malang Kota	-7.98509	112.64475	9	m
+Smk Krian 1 Sidoarjo	Jalan Raya Wonoayu 38, Sidoarjo	-7.42731	112.58904	9	
+PKBM Krisna	Jl. Raya Todanan No.26, Blora	-6.94123	111.18721	9	
+Sami Jaya Electronics & Furniture Imam Bonjol Krian	Jalan Imam Bonjol 56, Sidoarjo	-7.41097	112.57800	9	
+Sekolah Dasar Kristen Anak Panah	Jl. Kenjeran No.440, Surabaya	-7.24879	112.77966	9	
+RS Kristen Mojowarno	Jl. Merdeka No.59, Jombang	-7.63576	112.30158	9	h
+Gereja Kristen Abdiel Gloria	Jalan Sidoyoso I 1, Surabaya	-7.23848	112.75868	9	m
+Nasi Cumi Hitam Madura Pak Kris	Jl. Galunggung No.67 M, Malang Kota	-7.96654	112.61351	9	f
+Gereja Kristen Indonesia Kediri	Jl. Yos Sudarso No.31, Kediri Kota	-7.81474	112.00874	9	m
+SD Teologi Kristen Pelangi Kristus	Jalan Jemur Andayani XXII 4, Surabaya	-7.33116	112.73533	9	
+Apotek Kimia Farma Krian	Jl. Raya Kemeraan No.71, Sidoarjo	-7.40433	112.58609	9	h
+Bek Gun's Krikilan	Kecamatan Driyorejo, Jalan Raya Tenaru 2, Gresik	-7.37023	112.59553	9	f
+Indomaret Krikilan	Jl. Raya Krikilan No.196, Gresik	-7.36978	112.59020	9	s
+Mie Kriting Manalagi	Jl. Kapas Krampung No.121B, Surabaya	-7.25060	112.76659	9	f
+Klinik Krisna 1 Kecantikan dan Pengobatan	Jalan Raya, Gresik	-7.20144	112.57451	9	h
+Warung Bu Kris	Kayoon St No.46B, Surabaya	-7.26980	112.74665	9	f
+Masjid Darussalam Griya Krian	Perum Griya Krian Residence, Sidoarjo	-7.42884	112.58093	9	
+SMK KRIAN 2 Sidoarjo	Jl. Sidoarjo-Krian	-7.38952	112.60531	9	
+KB TK Kristen Petra Jombang	Jl. Buya Hamka No.4, Jombang	-7.53891	112.23735	9	
+SMP Kristen Petra 1	Jl. Mayjen HR. Muhammad No.Kav. 808, Surabaya	-7.28202	112.68498	9	
+Pt. Kiat Ananda Krian Sidoarjo	By Pass Krian, Sidoarjo	-7.38648	112.60094	9	
+Kawan Lama Solution / Krisbow Banyuwangi	Ruko Dhofin, Jl. Dr. Sutomo No.28, RT.03/RW.03, Banyuwangi	-8.21495	114.37152	9	
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Kebonagung	Jl. Magersari Utara No.27, Malang Kabupaten	-8.02320	112.61551	9	m
+Stasiun Krian	Sidoarjo	-7.41000	112.58601	9	
+Phoenix Cell Krian	Jl. Raya Krian No.520, Sidoarjo	-7.40937	112.58200	9	
+SMK Pelayaran Kristen Tuban	Jalan Letda Sucipto 1, Tuban	-6.88692	112.02940	9	
+Pasar Kriyek Centini	Unnamed Road, Lamongan	-7.03071	112.22280	9	f
+Sekolah Kristen Kalam Kudus Malang	Jl. Malenggang No.12 - 14, Malang Kota	-7.96431	112.60477	9	
+Tirto Agung Motor Krian	Jalan Penambangan 1, Sidoarjo	-7.41083	112.57860	9	
+SMP Kristen 3 Cepu	Jl. Britama No.3, Blora	-7.15043	111.59056	9	
+UMKM Kingkres Jamur Tiram Krispy	Gg. IVa Jl. Penanggungan Gg. IV No.2, Kediri Kota	-7.82463	111.99771	9	f
+Kristin Printing	Jalan Klampis Indah I 6, Surabaya	-7.29512	112.77631	9	
+SMK Al Ihsan Krian	Jrebeng, Sidomulyo, Krian, Sidoarjo Regency, East Java 61262	-7.38923	112.57745	9	
+SMA Kristen Petra 3	Jl. Kalianyar No.43, Surabaya	-7.24904	112.74767	9	
+Gereja Kristen Injili Nusantara Adonai Madiun	Jl. Melati No.18, Madiun	-7.62112	111.53407	9	m
+Teh Poci Krisna Tugurante	Jl. Raya Bendo No.222, Blitar	-8.08357	112.12003	9	c
+SMP Kristen YBPK-1 Surabaya	Jalan Luntas 33, Surabaya	-7.26450	112.75574	9	
+BRI Kantor Cabang Krian	Jl. Imam Bonjol No.15, Sidoarjo	-7.41113	112.57551	9	a
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Jambangan	Jl. Jambangan III No.24, RT.003/RW.01, Surabaya	-7.31753	112.71292	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Manukan	Jl. Manukan Indah XI No.29-31, Surabaya	-7.26745	112.66422	9	m
+Gereja Kristen Abdiel Trinitas	Jalan Kayun 22, Surabaya	-7.27303	112.74384	9	m
+Lion Parcel Krian	Jl Gubernur Sunandar, Pertokoan Sidomulyo Block A4 Krian, Sidoarjo	-7.39669	112.57768	9	
+Vespa Krian Sidoarjo	Ruko Center Point, Jl. Mayjen Bambang Yuwono Blok F-8, Sidod	-7.41117	112.56808	9	
+Smp Kristen Petra 5 Surabaya	Jalan Jemur Andayani XVII 2, Surabaya	-7.32975	112.73792	9	
+Kriwil Salon Surabaya	Jalan Raya Darmo Harapan 10, Surabaya	-7.26716	112.68719	9	
+Krisbow Surabaya	Jalan Raden Saleh 19, Surabaya	-7.25124	112.73386	9	
+Warung Bu Kris	Jalan Taman Tiara Regency 2, Sidoarjo	-7.44177	112.71525	9	f
+Klinik Krisna 2 Pps Gresik	Jl. Safir Pondok Permata Suci (PPS, Gresik	-7.14655	112.59734	9	h
+Gereja Kristen Indonesia Manyar Araya	Galaxy Bumi Permai F7 / 3AF, Surabaya	-7.29889	112.78370	9	m
+Warung Bu Kris	Ruko Surya Inti Permata A-2, Sidoarjo	-7.38155	112.75599	9	f
+Taman Krian Regency Blok 8 no 1	Jl. Taman Krian Regency No.1 Blok VIll, Sidoarjo	-7.39881	112.60076	9	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Darmo	Jalan Diponegoro 24, Surabaya	-7.29283	112.73776	9	m
+Warung Bu Kris	Jl. Manyar Kertoarjo IV No.23, Surabaya	-7.27770	112.76534	9	f
+Pemakaman Kristiani Sukun	Jalan S Supriadi 38, Malang Kota	-7.99435	112.61846	9	
+SMP Kristen Gloria I	Jl. Kupang Indah I No.3, Surabaya	-7.27870	112.70660	9	
+Alphasiera Technology Krian	Jalan Sunandar Priyo Sudarmo 5, Sidoarjo	-7.39950	112.57790	9	s
+GPT Kristus Gembala Menanggal	Jl. Menanggal V No.15, Surabaya	-7.33946	112.72646	9	m
+SMA Kristen Petra 5	Jalan Jemur Andayani XVII 2, Surabaya	-7.32945	112.73936	9	
+Gereja Katolik Kristus Raja	Jl. Hasanudin No.73, Banyuwangi	-8.36468	114.16084	9	m
+PT Kridha Multiniaga Prima	Jl. W.R. Supratman No.1, Pati	-6.71799	111.14387	9	
+Alfamart Ponokawan Krian Sdj	Jalan Raya Ponokawan 15, Sidoarjo	-7.39281	112.59779	9	
+GPT Kristus Ajaib	Jalan Dokter Sutomo No.62, RW No.RT.1, Banyuwangi	-8.21316	114.37534	9	m
+Gereja Kristen Abdiel Elyon Satelit	Jl. Raya Satelit Indah Blok At-1 No.Raya, Surabaya	-7.26431	112.69442	9	m
+GBIS Kristus Gembala	Jl. Kalimantan No.2, Pasuruan	-7.63512	112.90624	9	m
+SMP Kristen Kalam Kudus	Jalan Malenggang 12, Malang	-7.96437	112.60484	9	
+Depot Mie Krisna	Jalan Ronggowarsito 68, Kediri Kota	-7.81249	112.01170	9	f
+SMK PEMUDA Krian	Jl. Raya Kemasan Krian Sidoarjo	-7.39962	112.59149	9	
+Rumah Sakit Krikilan	Krikilan - Glenmore, Banyuwangi	-8.32803	114.08698	9	h
+Gereja Kristus Tuhan Filadelfia	Jalan Taman Siswa 19, Mojokerto	-7.46524	112.43650	9	m
+SMP Kristen Pelangi Kasih	Jl. Kelud No.21, Lumajang	-8.20778	113.11211	9	
+Sd Kristen Gloria 2	Jl. Kupang Indah I No.3, Surabaya	-7.27876	112.70649	9	
+Terminal Krisak	Krisak Singodutan, Wonogiri	-7.79203	110.89804	9	
+Durian Tok Krian	Perum. Prime Park Residence Blok C1 No.14, Sidoarjo	-7.44223	112.59725	9	f
+Gereja Kristen Indonesia Ngagel	Jl. Ngagel Jaya Utara No.81, RT.001/RW.03, Surabaya	-7.28890	112.75736	9	m
+SMP Kristen Petra 3	Jalan Manyar Tirtosari VI 1, Surabaya	-7.28625	112.76759	9	
+Es Krim Sakinah	Jalan Banaran 12, Tulungagung	-8.03282	111.86761	9	f
+Sekolah Kristen Aletheia	Jl. KH. Wahid Hasyim No.87, Banyuwangi	-8.35793	114.14548	9	
+Ayam Geprek Kribo	Jalan Semarang No.5, Jalan Sambirono Wetan, Sidodadi, Taman, Sidoarjo	-7.37447	112.65008	9	f
+Sd Kristen Budi Mulia	Gresik	-7.24121	112.58833	9	
+Gereja Kristen Jawi Wetan	Jalan Panglima Sudirman 127, Gresik	-7.16835	112.65426	9	m
+Gereja Kristen Indonesia Wiyung	Royal Babatan Selatan XVIII Kav. F, Surabaya	-7.32385	112.67126	9	m
+SD Kristen Petra 5	Jl. Galaxi Klampis Bar. No.1-3, Surabaya	-7.29065	112.78488	9	
+Gereja Kristen Indonesia Sulung	Jl. Sulung Sekolahan No.2-A, Surabaya	-7.24685	112.74102	9	m
+Kawasaki Krian	Jl. Raya Krian No.68, Sidoarjo	-7.40480	112.58573	9	
+SMK Kristen YBPK Grogol	Jl. Raya Wonoasri No.88, Kediri Kabupaten	-7.74848	111.97046	9	
+SMA Kristen Purwodadi	Jl. Piere Tendean No.15, Grobogan	-7.08459	110.91852	9	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Kediri	Jl. Diponegoro No.15, Kediri Kota	-7.81171	112.01389	9	m
+HANUM agro Omah Jambu Kristal		-7.57543	111.07745	9	
+Pak Muh Es Krim Pojok	Jl. Raya Kawedusan, RT.1/RW.1, Blitar	-8.05177	112.10664	9	f
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Pare	Jl. Gajahmada No.10, Kediri Kabupaten	-7.76173	112.19935	9	m
+Bank sinarmas KK Krian	Jalan Imam Bonjol 2, Sidoarjo	-7.41140	112.57492	9	
+Kantor Kepala Desa Krisik	Jl. Raya Krisik No.114, Blitar	-7.96307	112.36517	9	
+Arya motor krian	Unnamed Road, Sidoarjo	-7.40176	112.58459	9	
+Gereja Jemaat Kristus Indonesia Bukit Zion	Jalan Manyar Kartika Timur 2-6, Surabaya	-7.29325	112.76644	9	m
+Mie Kriting Siantar	Jalan Raya Mulyosari 124, Surabaya	-7.26869	112.79656	9	f
+SMK Kristen Blora	Jl. Bhayangkara No.1, Blora	-6.96547	111.42395	9	
+SMA Kristen Baithani Tutur	Jl. Raya Putuk - Nongkojajar, Pasuruan	-7.90134	112.82857	9	
+Warung Nasi Kuning Bu Kristin	Jl. Raya Kendalsari No.85 Blok RK No, Surabaya	-7.31277	112.78876	9	f
+Gereja Pantekosta Tabernakel Kristus Tuhan Sarongan	Unnamed Rd, Banyuwangi	-8.53428	113.96792	9	m
+Wubangunan krian	JL.KH Dewantara 169 krian, Sidoarjo	-7.39266	112.62460	9	f
+SMK Kristen Petra	Jalan Jemur Andayani XVI 16-18, Surabaya	-7.32957	112.73622	9	
+Peyek Kriyuk Kopi Q	Jl. Jaksa Agung Suprapto No.16, Bojonegoro	-7.14328	111.89748	9	f
+Ceria Es Krim	Jl. Murtanan, Blitar	-8.14038	112.22992	9	f
+TK Kristen Ngoresan 2	Jalan Panggung Rejo 2, Surakarta	-7.55217	110.85678	9	
+Kriwul Coffee and Pool	Jl. Sunan Kalijaga No.2, Malang	-7.95398	112.60690	9	c
+Agen Brilink Toko Bu Kris	Unnamed Road Jl. Jogodayoh Gg. I, RT.010/RW.003, Mojokerto	-7.49215	112.45239	9	f
+TK Kristen Cahaya Jember	Jalan Letjen Suprapto 21, Jember	-8.17945	113.70415	9	
+SMP Negeri 1 Krian	Jalan Raya No.2, Sidoarjo	-7.41110	112.57386	9	
+Laboratorium Krisna Medika	Jalan Ngurah Rai, Jembrana	-8.36089	114.63151	9	h
+Kripik Tempe Suka Rasa	Ds Ngadisuko. RT28/RW08. kec Durenan. kab Trenggalek	-8.10166	111.75796	9	f
+Bunga krisan kota batu	Jalan Cemara Kipas 85, Batu	-7.85064	112.52502	9	
+Rajane Es Krim	Jl. Pattimura No.25, Kudus	-6.81364	110.85345	9	f
+Kedai Es Krim Flamingo	Jl. Purwodadi-Grobogan No.KM. 02	-7.06649	110.91782	9	f
+Gereja Kristus Tuhan	Jalan Raya Gajah Mada 31, Banyuwangi	-8.36662	114.14625	9	m
+Warung Makan Ayam Betutu Krisna	Jalan Yos Sudarso Banjar Tengah Kec. Negara, Jembrana	-8.35735	114.62292	9	f
+BPR Krian Nusantara	Jl. Imam Bonjol No.4A, Sidoarjo	-7.41141	112.57478	9	a
+Sinar Variasi Krian	Jl. Raya Moh. Yamin No.158, Sidoarjo	-7.41238	112.57907	9	
+Kraton Superblock Krian	Jalan Bypass Krian 32, Sidoarjo	-7.39566	112.58472	9	
+Taman Tirta Krisna	Jl. Merak, Jembrana	-8.35411	114.63631	9	
+Rujak Jambu Kristal - Doa Bersama - Taruna Wage	Jl. Taruna No.75, Sidoarjo	-7.36853	112.70965	9	f
+Pegadaian Krian	Jl. Gubernur Sunandar P No.43, Krian, Sidoarjo	-7.40902	112.57841	9	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Sukolilo	Jl. Semolo Waru, Surabaya	-7.30402	112.78783	9	m
+SD Kristen Pelita Persada	Jl. G. Lawu No.34, Blora	-6.96577	111.41804	9	
+Yayasan Pendidikan Kristen Bethel	Jalan Tambak Anakan 9-11, Surabaya	-7.24477	112.75852	9	
+B'Kriuk - Samcam Guling Dharmahusada	Jl. Dharmahusada Indah I No.C-46, RT.001/RW.09, Surabaya	-7.27231	112.77666	9	f
+SMA Al-Islam Krian	Jl. Kyai Mojo No.14, Sidoarjo	-7.41621	112.58327	9	
+Rumah Sakit Bhakti Husada Krikilan	Jl. rs Bhakti Husada No.11, Banyuwangi	-8.29488	114.02898	9	h
+Pawon Krisna	Jl. Letjend Soetoyo IV No.37, Malang Kota	-7.95924	112.63596	9	f
+BPUI Minhajut Thullab Krikilan	Jl. RSU Bhakti Husada Krikilan Glenmore, Banyuwangi	-8.30080	114.02895	9	
+Klayatan Bonsai (Cak Kris)	Jl. Klayatan II No.25, RT.11/RW.12, Malang Kota	-8.00180	112.61608	9	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Simomulyo	Jl. Simo Mulyo No.9, Surabaya	-7.26428	112.71222	9	m
+Gereja Pantekosta Tabernakel Kristus Gembala	Jalan Lemah Putro I 18, Sidoarjo	-7.45332	112.71065	9	m
+Bakso Klenger & Mie Kriting Menteng Mas Kamto	Jl. Raya Tawangmangu - Matesih - Karanganyar, Km. 5, Barakan	-7.66414	111.13021	9	f
+SD Kristen Petra 11 Surabaya	Dukuh Kupang Timur XII/2, Surabaya	-7.28148	112.71593	9	
+SD Kristen Petra	Jl. WR. Supratman No.46, Surabaya	-7.28003	112.73683	9	
+Toko Madu & Herbal Krian Sidoarjo	Jalan Raya Klagen 28, Sidoarjo	-7.39892	112.59348	9	f
+SMP Kristen Alfa Omega	Jalan Raya Darmo Permai 2 38, Surabaya	-7.27776	112.68530	9	
+Kolam Renang Krida Tirta Kajen Wonogiri	Jl. Pisang No.10, Wonogiri	-7.81705	110.92735	9	
+Gedung Samantha Krida UB	Jalan Samantha Krida, Malang Kota	-7.95388	112.61595	9	
+Spalizka ( smp al-islam krian )	jln.kyai mojo jeruk gamping krian, Sidoarjo	-7.41568	112.58923	9	
+SMK Kristen YBPK Pare	Jl. Gajahmada No.38, Kediri Kabupaten	-7.76251	112.20083	9	
+Krisna Brass Pusat	Jl. P. Diponegoro No.85, Pati	-6.71463	111.15022	9	
+Gereja Bethel Tabernakel Kristus Raja Damai	Jl. Karang Asem V A No.9, Surabaya	-7.24972	112.77053	9	m
+Gereja Kristen Indonesia Madiun	Jl. Barito No.91, Madiun	-7.63903	111.51842	9	m
+PT Santos Premium Krimer	Jl. Raya Panjunan No.Km. 3, Sidoarjo	-7.38186	112.67852	9	
+Warkop Kris	Jl. Dacota Jl. Raya Simo Gunung No.14, Surabaya	-7.27392	112.71143	9	c
+PT. Megah Utama Kriya Nugraha	Jl. Cakalang No.5A, Malang Kota	-7.93033	112.64694	9	
+KRI Ramdani Husada	Jl. Raya Jatikerto No.78, Malang Kabupaten	-8.13071	112.54612	9	h
+Sekolah Dasar Kristen Baptis	Jl. Simo Kwagean No.47, Surabaya	-7.26639	112.71734	9	
+Tahu Campur Terminal Krian Bang Jay	Jl. Setiabudi C No.13, Sidoarjo	-7.41094	112.58302	9	f
+Suzuki Krian	Jl. Raya Kemasan, Sidoarjo	-7.41143	112.57609	9	
+Agrowisata buah naga swarna krikilan glenmore	jl. rs bhakti husada krikilan, Banyuwangi	-8.30098	114.05128	9	
+Samantha krida, Universitas brawijaya	Jalan Veteran, Malang Kota	-7.95297	112.61597	9	
+Bengkel Honda AHASS New KRIDA JAYA	Jl. Raya Solo-Tawangmangu, Karanganyar	-7.59053	110.92943	9	
+SD Kristen Dunia Terang	Jalan Ahmad Yani 99, Malang Kabupaten	-8.16511	112.69299	9	
+SMP Kristen Putra Wacana Toroh	Jln . Proklamasi No.01, Grobogan	-7.16505	110.90200	9	
+Tempe Kripik Si Putri	Jl. Yos Sudarso No.52, Trenggalek	-8.05362	111.70490	9	
+Sekolah Dasar Kristen Petra 9 Jemur Andayani	Jl. Jemur Andayani XVII No.2, Surabaya	-7.32982	112.73868	9	
+Omah Es Krim Mundu	Jalan Mundu 4, Madiun	-7.63595	111.52704	9	c
+Zona Tas Murah & Kripik Usus Cherryl	Jl. Panglima Sudirman No.47A, Madiun	-7.55043	111.63506	9	
+SDN Krian 04	Jl. Gubernur Sunandar Prijosoedarmo No.130, Sidoarjo	-7.40884	112.57816	9	
+Dorabon Abon Kriuk	Ds. Ngadirejo 25/11 Wonoasri, Madiun	-7.61667	111.51701	9	f
+SMP Negeri 2 Krian	Jalan Gubernur Soenandar Prijosoedarmo, Sidoarjo	-7.40373	112.57790	9	
+Gereja Kristen Jawa Wonogiri	Jalan Multi Pranoto 92, Wonogiri	-7.81572	110.92830	9	m
+SMP Al-Islam Krian	Jl. Kyai Mojo No.18, Sidoarjo	-7.41738	112.58444	9	
+Krispi-Krispi(Snack Sehat)	Jl. Ranugrati, Malang Kota	-7.98082	112.65325	9	c
+Gereja Kristen Protestan Simalungun	Jl. Prima Kebraon X, Surabaya	-7.32443	112.69477	8	m
+GPT.Kristus Gembala	Surabaya	-7.26908	112.74252	8	m
+GKPB MDC Krian	Citra harmoni, Surabaya	-7.26511	112.75645	8	m
+PT.Krisna Maju Makmur	Jalan Raya Ahmad Yani 43B, Sidoarjo	-7.38679	112.72771	8	
+SMA Kristen Petra Kediri	Jl. Medang Kamulan No.48, Kediri Kota	-7.80768	112.01601	8	
+Gereja Kristen Kalam Kudus	Jl. Kemayoran Baru No.21, Surabaya	-7.24283	112.73193	8	m
+Gereja Huria Kristen Batak Protestan Tj Perak	Jalan Tanjung Sadari 84, Surabaya	-7.22538	112.72404	8	m
+GBT Kristus Pancaran Kasih	Jl. Rangkah Besar No.19, Surabaya	-7.24802	112.76237	8	m
+SMP Al Makin Krian	Sidoarjo	-7.41083	112.57860	8	
+Kriwil Potato	Jl. Sumatra No.64, Magetan	-7.65223	111.32481	8	f
+Distributor Resmi NASA Tempel - krian, sidoarjo	Jalan Raya Bakalan 3, Sidoarjo	-7.37141	112.58870	8	
+Masjid Al-Huda Krikilan	Kebyanan 3, Krikilan, Sragen	-7.42940	111.02149	8	m
+Perumahan Krian Sejahtera Regensi	Gamping, Krian, Sidoarjo	-7.40907	112.59583	8	
+Smks Krian 2 Sidoarjo	Jl. Sidoarjo Krian	-7.42396	112.58707	8	
+Siomay Batagor Kriwil	Jl. Abdul Salam Depan Kantor Camat No.10, Blitar	-8.08490	112.36987	8	f
+Pendopo Kridhomanunggal	Jalan Panglima Sudirman, Tuban	-6.89568	112.06694	8	
+Gereja Kristen Jawi Wetan	Jl. Raya Penarukan No.12, Malang Kabupaten	-8.13333	112.57301	8	m
+Gereja Kristus Tuhan Hosana	Jalan Galuhan 1, Surabaya	-7.28175	112.75964	8	m
+krisna jaya accu	jl.argopuro kembang sore ruko bolorejo blok A/16, Tulungagung	-8.05770	111.85419	8	
+Mie Ayam Kriuk Sunan Giri	Jl. Sunan Giri No.61, Lamongan	-7.11444	112.40819	8	f
+Warung Bu Kris	G-Walk, Ruko Taman Gapura, Jl. Niaga Gapura No.24 Blok H, Surabaya	-7.28558	112.65570	8	f
+Mbok Kribo Ayam Kremes	Jl. Kartini No.21, Nganjuk	-7.60099	111.90302	8	f
+Taman Kridoanggo Sragen	Jl. Sukowati No.488, Sragen	-7.42602	111.02814	8	
+SMK Krian 1	Jl. Kyai Mojo Katrungan-Krian, Sidoarjo	-7.42041	112.58479	8	
+Krisna Honda Surabaya	Jalan Basuki Rahmat 33, Surabaya	-7.27120	112.74165	8	
+GBT Kristus Penolong	Jl. Anjasmoro, Pasuruan	-7.64054	112.91450	8	m
+Kripik Tempe Dian	Jl. Sanan No.3 C No.21 A, Malang Kota	-7.96036	112.64323	8	f
+Meubel Krisna	National Rte 3, Lumajang	-8.20617	113.17491	8	
+GKI Krian	Jl. Gub Jl. Gubernur Sunandar Prijosoedarmo, RT.22/RW.01, Sidoarjo	-7.40404	112.57823	8	m
+Bu Arif Es Krim Pusat	Jl. Halim Perdana Kusuma No.10, Malang Kota	-7.98381	112.68191	8	f
+SMK Kristen Sragen	Jl. RA. Kartini No.22, Sragen	-7.43201	111.02615	8	
+SD Kristen Santo Bavo	Jalan Bumi Jaya 60, Madiun Kota	-7.61664	111.54060	8	
+Gereja Kristen Jawi Wetan	Jalan Karimata 27, Jember	-8.17618	113.71749	8	m
+Aneka Usaha-Krian	Depan Pasar Raya Krian, Sidoarjo	-7.40324	112.57848	8	f
+Krisna Flowers	Jl. Raya Bulusari, RT.01/RW.04, Tulungagung	-8.04906	111.94775	8	
+Gereja Kristen Jawa Tengah Utara	Jalan Dr Sutomo 44, Blora	-6.96801	111.42149	8	m
+Warung Bu Kris	❒ Ruko Griya Babatan Mukti, Jl. Menganti Babatan Raya Jl. Ra, Surabaya	-7.31291	112.69029	8	f
+Bejo Coffee Krian	Jalan Gubenur Soenandar Priyo Sudarmo No. 64. Dsn. Sidowaras, Sidoarjo	-7.40742	112.57829	8	c
+Tk Kristen Immanuel Nganjuk	Jl. Moh. Yamin III No.2, Nganjuk	-7.59858	111.89356	8	
+Bank Jatim Capem Krian	Jalan imam bonjol krian, krian sidoarjo, jatim,indonesia, In	-7.41770	112.57784	8	a
+Bengkel Ahass Tirto Krian	Jl. Imam Bonjol No.20-52, Sidoarjo	-7.41131	112.57698	8	
+POM Bensin kec.Krian	krian, Sidoarjo	-7.40105	112.57750	8	g
+SD Kristen Karanganyar	Jl. Sepat I No.2, Karanganyar	-7.59493	110.95428	8	
+Lalapan Belut Kriuk Cak TIK	Jl. Raya Gempol - Malang No.101, Malang Kota	-7.94828	112.63976	8	f
+Gereja Kristus Tuhan-Rogojampi	Jalan Raya Srono 106, Banyuwangi	-8.34383	114.28143	8	m
+Gereja Kristen Indonesia GKI Bromo	Jl. Bromo No.2, Malang Kota	-7.97895	112.62553	8	m
+GBT Kristus Pelepas	Jl. Sartono S.H No.2, Malang Kota	-7.99210	112.63101	8	m
+Mr. Kriuk Fried Chicken Cabang Malang Candi Panggung	Jl. Candi Panggung No.11, Malang Kota	-7.93839	112.62241	8	f
+warkop Ambon kriuk	Jl. Raya Kupang Baru, Surabaya	-7.27741	112.70456	8	c
+nisfu.krian	Jalan Basuki Rahmat 564, Sidoarjo	-7.41067	112.57919	8	
+Barbarshop Krian	depan kopi, Sidodadi, RT.020/RW.008, Sidoarjo	-7.41152	112.57175	8	
+Ayam Penyet Bu Kris	Perumahan Villa Bukit Mas RO-01, Surabaya	-7.29382	112.70722	8	f
+Jurusan Teknik Elektro - Universitas Kristen Petra	Jalan Siwalankerto 121, Surabaya	-7.33949	112.73824	8	
+Krisma Vapestore	Jl. Juana-Todanan, Blora	-6.93872	111.18006	8	
+Satuan Reserse dan Kriminal	Polrestabes Surabaya, Jalan Jembatan Merah 1	-7.23879	112.73535	8	
+Bebek Merapi Bu Kristin	Jl. Griya Benowo Indah I No.19, Surabaya	-7.24103	112.63019	8	f
+Toko Asesoris Rambut Krian	Toko Asesoris, Sidoarjo	-7.40341	112.58111	8	
+Cakra Krisna Manggala	Yayasan Cakra Krisna Manggala, Jalan KH Wahid Hasyim 108, Banyuwangi	-8.35067	114.12421	8	
+Soto Ayam Pegadaian Krian	Jalan Raya Gubernur Soenandar, Sidoarjo	-7.41314	112.57433	8	f
+Rumah Cantik Alamanda Krian	Mandiri Residence 1, Sidoarjo	-7.42017	112.58511	8	
+PT. Charoen Pokphand Indonesia Krian Plant	Jl. Raya Surabaya - Mojokerto KM.26, Sidoarjo	-7.39084	112.60484	8	
+Gereja Kristen Nazarene	Jalan Melati IV 51 RT.001, Wonogiri	-7.81713	110.91988	8	m
+SD Kristen Gloria 3 Pakuwon City	Jalan Kalisari Selatan 1, Surabaya	-7.27018	112.81186	8	
+Mebel Krisna Indah	Jl. Raya Dandong No.7c, Blitar	-8.06403	112.07278	8	
+SMA Kristen Adi Wiyata	Jalan Letjen Suprapto XVIII 21, Jember	-8.18524	113.70281	8	
+Krisna Swalayan	Jl. Langkat No.08, Kediri Kabupaten	-7.75181	112.17819	8	f
+SMA Kristen Baithani Tosari	Dsn Tlogo Sari, N/a, Tlogosari	-7.89008	112.79087	8	
+GPT Kristus Raja	Jl. Jend. Sudirman No.83, Rembang	-6.70446	111.34263	8	m
+Panti Asuhan Kristen Tri Bakti	Jl. Arjuna No.8, Kediri Kabupaten	-7.77069	112.19539	8	
+Toko Pakan KRISNA	Jl. Sunimbar No.01, RT.01/RW.01, Malang Kabupaten	-7.91771	112.59624	8	
+Rumah Sosis Krian	Jl. Raya Krian No.20-114, Sidoarjo	-7.41116	112.57641	8	f
+Gedung Krisna, Technopark Sragen	Sragen	-7.42736	111.00694	8	
+Rujak Es Krim Tung Tung P.Dji	Jl. Tegal Arum, RT.18/RW.2, Madiun	-7.74320	111.51878	8	c
+GPT Kristus Kasih	Jl. Simpang Borobudur No.27, Malang	-7.93840	112.63715	8	m
+Gereja Kristen Grasia	Jalan Gatot 17, Surabaya	-7.23975	112.73429	8	m
+Toko dewa krisna toys	Jl. Semen, RT.03/RW.09, Ngawi	-7.47539	111.36790	8	
+Mie Ayam Kriwul	Jl. Seneporejo No.550, Banyuwangi	-8.51481	114.17227	8	f
+Kecamatan Krian	Jalan Gubernur Soenandar Prijosoedarmo, Sidoarjo	-7.40955	112.57836	8	s
+Krishna Bakery	Jl. Gadungan-Kepung, Kediri Kabupaten	-7.80804	112.26183	8	f
+Mie Ayam & Bakso Solo Cak Kribo	Jalan Borobudur, Mojolangu, Malang Kota	-7.94123	112.64046	8	f
+Sekolah Dasar Kristen Eleos	Jl. Kutisari Indah Utara II No.59, Surabaya	-7.33726	112.75090	8	
+Gereja Kristen Injili Nusantara Bethesda Surabaya	Jl. Lb. Indah Utara III No.11A, Surabaya	-7.23960	112.78259	8	m
+TK Kristen Eleos	Jl. Jamuran, Malang Kabupaten	-8.00487	112.57480	8	
+Chicken Kriyuk	Jl. Dieng No.3, Lumajang	-8.10218	113.22170	8	c
+Tahu kriuk KRAAKS	Jl. Melati No.10, Mojokerto Kabupaten	-7.48995	112.42843	8	f
+Bakso Solo Cabang Bibis Krian	Jl. Raya Kemantren, RT.1/RW.2, Sidoarjo	-7.47521	112.64894	8	f
+Taman Krida Budaya	Malang	-7.94226	112.62228	8	
+Gereja Sidang Jemaat Kristus - Hall Darmo Permai	Jl. Raya Darmo Permai Selatan, Surabaya	-7.27890	112.68266	8	m
+Toko Emas Kencana Krian	Ps. Krian, Sidoarjo	-7.41070	112.58076	8	
+Warung Sederhana Bu Kris	Jalan Raya, Blitar	-8.08319	112.11937	8	f
+SMP-SMA Kristen Dian Sakti	Jl. Raya Pagerwojo No.14, Blitar	-8.13310	112.37851	8	
+Gereja Katolik Kristus Raja Ngrambe	Ngrambe, Ngawi	-7.51229	111.20605	8	m
+Polsek Krian	Krian, Sidoarjo	-7.40939	112.57840	8	
+Gereja Generasi Kristus (GGK) Surabaya	Jl. Panglima Sudirman No.101-103, Surabaya	-7.27329	112.74281	8	m
+Sekolah Kristen Taruna Rajawali	Jalan Diponegoro 16, Sidoarjo	-7.35548	112.71918	8	
+Gereja Kristen Injil Nusantara ( G.K.I.N )	Surabaya	-7.24015	112.78250	8	m
+Agen Es Kristal and Teh Sinten	Jl. Jendral Gatot Subroto No.4, Brotonegaran, Ponorogo	-7.87246	111.46132	8	c
+Warkop Biru Krian	Jl. Setiabudi, Sidoarjo	-7.41414	112.57891	8	c
+Bank Perkreditan Rakyat Krida Dhana Citra Nusa	Jalan Semeru Selatan 316, Malang	-8.21094	112.74861	8	a
+Padepokan Krido Pamungkas Jati	Dsn.Kerjen Ds.Kerjen Kec.Srengat Kab.Blitar	-8.08147	112.05544	8	
+D'Kriya Hands Store	Semut Gg. VI No.35, Surabaya	-7.24580	112.74413	8	
+Taman Abhirupa Krian	Jl. St. Krian No.17, Sidoarjo	-7.40874	112.58430	8	
+Bali Juice Krian	Jalan Bareng IndahGang Kutilang, Sidoarjo	-7.41083	112.58099	8	f
+OYO 3219 Kristian Residence	Manukan Dalam No.12, Manukan Kulon, Tandes, Surabaya	-7.26290	112.66947	8	
+Industri Kripik Gizi Food	Jl. Raya Sidomulyo No.55, Batu	-7.84555	112.52792	8	f
+Perpustakaan Universitas Kristen Petra	Jalan Siwalankerto 121-131,Siwalan Kerto,Winocolo, Surabaya	-7.33747	112.73978	8	
+GBI Kristus Penolong	GBI Klakah, Lumajang	-7.99196	113.25000	8	m
+Geprek Kribo	Jl. Olahraga, Gresik	-6.88570	112.45369	8	f
+Alun-Alun Giri Krida Bakti	Jl. Pemuda I, Wonogiri	-7.81419	110.92595	8	
+Warkop Kriwil	Jl. Honggokusuman, Grobogan	-7.14795	111.14169	8	c
+Mr Kriuk Fried Chicken Landungsari Malang	Jl. Tirto Utomo No.7-9, Malang Kabupaten	-7.92408	112.59705	8	f
+Satay Lok Lok Si Kriwul	Jl. Sikatan No.357, Bojonegoro	-7.17525	112.00039	8	f
+Nasi Kulit Ppk - Pedas Pedas Kriuk	Jl. Raya Lontar No.93, Surabaya	-7.28458	112.67070	8	f
+Toko Plastik Anugrah Krian	Jagalan 22, Sidoarjo	-7.40924	112.58194	8	
+Alamanda Clinic Krian | Klinik Kecantikan Sidoarjo	Jl. Ruko Mandiri Residence Jl. Kyai Mojo No.1, Sidoarjo	-7.42000	112.58507	8	
+Gereja Kristen Indonesia Diponegoro	Jalan Diponegoro 144, Surabaya	-7.28180	112.73237	8	m
+SMP Kristen 1 YPK School for Life	Jl. Kelud No.14, Malang Kota	-7.98020	112.62444	8	
+Baud Krisnadi	Pasar Ngadirojo Los A 32, Kenteng, RT 02 RW 03, Ngadirojo, Wonogiri	-7.81409	110.99509	8	
+Apotek Krisna Farma	Jl. Ngurah Rai No.70B, Jembrana	-8.36098	114.63145	8	h
+Toko farhan krian	Tambak Kemerakan, Krian, Kabupaten Sidoarjo, Jawa Timur 6126	-7.40864	112.58366	8	s
+SMP Kristen Petra Kediri	Jl. Moh. Husni Thamrin No.1, Kediri Kota	-7.81883	112.01627	8	
+Stadion Krida Rembang	Jalan Pemuda, Rembang	-6.71901	111.34618	8	
+Gereja Kristen Kemah Daud GKKD Pahlawan Allah Malang	Jalan Ciliwung 5H, Malang Kota	-7.95219	112.64008	8	m
+Aqiqah Krian Nurul Hayat	Jl. Empu Gandring no 3, Katerungan Krian, Sidoarjo	-7.44470	112.46552	8	f
+Krizna Honda Motor	Jalan Grajagan 10, Banyuwangi	-8.47288	114.22590	8	
+Gereja Kristus Tuhan	Jalan Trunojoyo VIII/73, Jember	-8.17511	113.69603	8	m
+Pasar krian lama	Ps. Krian, Jl. Basuki Rahmat Jl. Raya Krian No.7, Sidoarjo	-7.41063	112.58047	8	
+My Kedai Es Krim	Pasar Wonokerto, Jalan Raya Wonokerto - Bantur RT 2 RW 1, Ba, Malang Kabupaten	-8.22630	112.59750	8	f
+Gereja Kristen Indonesia	Jalan Dr. Wahidin Sudirohusodo 712, Gresik	-7.16779	112.64044	8	m
+Gereja Kristen Abdiel Anugerah	Jl. Pangeran Diponegoro No.30, Tulungagung	-8.07166	111.90174	8	m
+SMP Kristen Gloria 2 Pakuwon City	Jln. Kalisari Selatan I Kav. K1 / 5, Florida - Pakuwon City, Surabaya	-7.27287	112.80961	8	
+Indomaret jeruk gamping - Krian	Jalan Dusun Gamping Tengah 150, Sidoarjo	-7.39991	112.59167	8	f
+Gereja Bethany Indonesia - Krian	Jl. Ki Hajar Dewantara No.1, Sidoarjo	-7.41800	112.57680	8	m
+Lembaga Pelayanan Kristen Indonesia	Jalan Bromo 2,Kauman,Klojen, Malang Kota	-7.97711	112.62613	8	
+Quality Harmony Krian	Ds mijen, sedenganmijen, Krian, Sidoarjo	-7.42794	112.58640	8	
+Palapa Toserba Krian	Jalan Imam Bonjol 6, Sidoarjo	-7.36229	112.69537	8	
+Kraton Superblock Bypass Krian	Jalan Bypass Krian, Sidoarjo	-7.39985	112.57655	8	
+Toko Sakura krian	JL.kh.dewantara122krian, Sidoarjo	-7.41161	112.57838	8	
+CINTA HATI Elementary School ( Krian )	PG - TK - SD JL: Gub. Soenandar PS. No : 8, Sidoarjo	-7.46489	112.71365	8	
+Gereja Kristen Abdiel Imanuel Lawang	Jalan Wolter Monginsidi 4, Malang	-7.83162	112.69273	8	m
+Gereja Kristen Gkjw Bendo	Kediri Kabupaten	-7.76586	112.15676	8	m
+Miss Kribro Keripik Brownies	Jl. Simo Hilir Barat - V No.17, Surabaya	-7.27085	112.70153	8	f
+Samsung Store Krian	Jl. Raya Krian No.90 G-H, Sidoarjo	-7.40977	112.58176	8	
+PT. Sinar Unigrain Indonesia (SUI) Krian	Jl Raya Ponokawan KM 27, Krian Sidoarjo	-7.39157	112.60251	8	
+TK Kristen Pecinta Damai	Jalan Randu 3, Surabaya	-7.23137	112.76431	8	
+Perkakas Krisbow Toko	Jalan Raden Saleh 19-19, Surabaya	-7.25115	112.73393	8	
+Gunung Krikil	Wonogiri	-7.88612	111.17111	8	
+Mts. Al-Amin Krian	Jalan Balai Desa, Sidoarjo	-7.39312	112.61214	8	
+PG Watutulis; Krian - SIDOARJO	Krian, Sidoarjo	-7.43614	112.57409	8	c
+Sekolah Dasar Katolik Kristus Raja	Jl. Wisma Permai Tengah No.1, Surabaya	-7.27504	112.78948	8	
+Sekolah Dasar Kristen YBPK	Jalan Luntas 33, Surabaya	-7.26460	112.75594	8	
+KB-RA Mambaul Ulum Terik-Krian	Jalan K H Abdul Ghofar 49, Sidoarjo	-7.41319	112.60294	8	
+Smks Kristen Nusantara Kudus	Jalan Mejobo Mlati Norowito, Kudus	-6.81416	110.86083	8	
+Bukit Krikilan	Banyuwangi	-8.30444	114.00028	8	
+SDN Krian III	Krian, Sidoarjo	-7.45389	112.71999	8	
+SDN Krian III	Krian, Sidoarjo	-7.45303	112.71735	8	
+Rumah Kripik 57	jl mliwis No.9, Trenggalek	-8.18540	111.65672	8	f
+Krisna Lovebird	Jl.S.Supriadi Kepuh 8 No.07 Bandungrejosari Sukun, Malang Kota	-8.01402	112.62032	8	
+toko hasil loak krian alm.hj latief	Jl. Setiabudi, RT.18/RW.04, Sidoarjo	-7.41227	112.58303	8	
+Tart es krim malang	Jalan Raya Singosari 3, Malang Kabupaten	-7.89500	112.67680	8	f
+GBI Kristus Pencipta	Jl. Mojoarum V No.2-4, Surabaya	-7.26553	112.77636	8	m
+Hirneola Jamur Krispy Pati	Desa Sinoman Kecamatan Pati, Patikraja	-6.70391	111.10863	8	c
+Gunung Krincing	Jember	-7.96833	113.67113	8	
+Jambu Kristal Bumi Aji Sejahtera	JL. Dewi Mutmainah 4, Batu	-7.85809	112.53764	8	
+Mesin Es Kristal	Jalan Dr Cipto 4, Malang	-7.82639	112.70200	8	
+RSU Bhakti Husada Krikilan	Jalan Bhakti Husada 5, Banyuwangi	-8.29900	114.02995	8	
+TK Krisnamurti	Jl. Jagiran No.28, Surabaya	-7.25530	112.75930	8	g
+Kripik Gadung Margomulyo	Kediri Kota	-7.79921	111.99458	8	
+GBI Kristus Air Hidup - Pepelegi	Sidoarjo	-7.36359	112.72274	8	m
+Graha Krida Praja	Gedung Graha Krida Praja, Jl. Aloon-Aloon Utara No.9, Ponorogo	-7.86971	111.46278	8	
+Kripik Tempe Idola	Jl. Panjangjiwo Gg. SDI No.43, Surabaya	-7.30886	112.76331	8	f
+Hotel O Kristin Homestay	Jl. Dokter Susanto, Pati	-6.74664	111.04142	8	
+SPBU COCO Surabaya Krian Sidoarjo	Jl. Raya By Pass Krian km.04 Sidoarjo Kec. Krian Kab. Sidoar	-7.39885	112.57626	8	g
+Ayam Kriuk Kriuk	Jalan Raya Gubeng 66, Surabaya	-7.27361	112.74699	7	f
+Panin Bank KCP Krian	Jl. Imam Bonjol, Sidoarjo	-7.41116	112.57648	7	a
+Quality Riverside Krian	Ds Jeruk Gamping, Krian, Sidoarjo	-7.41085	112.57849	7	
+Tart Es Krim 99	Jl. Kedurus II No.84, Surabaya	-7.31527	112.70667	7	f
+MA Al-Ihsan Krian	Desa Sidomulyo Kecamatan Krian, Sidoarjo	-7.39624	112.57182	7	
+PT. Tirto Agung Krian	Jl. Raya Krian No.Km 112/100, Sidoarjo	-7.41086	112.57748	7	
+Bank Bni Krian	Jl. Imam Bonjol, Sidoarjo	-7.41141	112.57394	7	a
+Sekolah Kristen Aletheia Gentang	Banyuwangi	-8.27805	114.18082	7	
+SMP Kristen Petra Malang	Jalan Prof Moh Yamin 53, Malang	-7.98886	112.63264	7	
+Gotech q krian	Jl. Basuki Rahmat No.256, Sidoarjo	-7.40987	112.58118	7	
+Kali Krikil (vattendrag)	Bojonegoro	-7.16278	111.84667	7	
+Krian - Sidoarjo City	Sidoarjo	-7.41118	112.53001	7	
+Gereja Bethel Tabernakel Kristus Penebus	Jalan Majapahit No.43-45, Surabaya	-7.28322	112.73938	7	m
+KRI. Bilqis Clinic Center	Malang Kabupaten	-8.18958	112.69530	7	h
+Krida Stadium	Jl. Pemuda No.88, Rembang	-6.71853	111.34646	7	
+Kedai Kopi Simpang 5 Krian	simpang lima krian, Sidoarjo	-7.41097	112.57828	7	c
+Balong bendo krian-Sda	Jl. Desa Sidomulyo Kec Krian, Gresik	-7.32512	112.55529	7	
+Pendidikan Profesi Insinyur Universitas Kristen Petra	Surabaya	-7.34132	112.73621	7	
+Gereja Kristen Indonesia Emaus	Jalan Kupang Indah V 8, Surabaya	-7.28448	112.70081	7	m
+Gereja Pantekosta Tabernakel Kristus Ajaib	Jl. Johor No.47, Surabaya	-7.22417	112.73315	7	m
+SMP Kristen 1 Purwodadi	Jl. Kapten Tendean No.2, Grobogan	-7.08477	110.91957	7	
+Gereja Kristus Injili	Jl. Harun Thohir No.40, Gresik	-7.15726	112.65903	7	m
+Gereja Sidang Jemaat Kristus	Jalan P Diponegoro 27, Malang	-7.96950	112.63399	7	m
+Kali Krikil	Tambakrejo	-7.26569	111.66487	7	
+Apotek Krisna Abadi	Pondok Permata Suci, Jl. Safir PPS No.1, Gresik	-7.14656	112.59724	7	h
+Perum Graha Permata - Krian - Sidoarjo - Jawa Timur	Perum Graha Permata Sidorejo Indah, Sidoarjo	-7.37603	112.60762	7	
+Krida Wisata Park Kudus	Jl. Gor Wergu Wetan, Kudus	-6.81479	110.85044	7	
+Smk Yapalis Krian	Jalan Kyai Mojo No.18 Krian, Sidoarjo	-7.41729	112.58496	7	
+Polsek Krian	Sidoarjo	-7.41518	112.58289	7	
+Gereja Kristen Indonesia	Jalan Dr. Wahidin Sudirohusodo 712, Gresik	-7.16654	112.60519	7	m
+Rajane Es Krim	Jl. Sosrokartono, Kudus	-6.78554	110.85040	7	f
+CV. Tjakra Karya Kristade	Jalan Tinalan 1 54, Kediri	-7.82728	112.02789	7	
+Gereja Kristen Jawi Wetan	Jl. Kolonel Sugiono No.2, Pacitan	-8.18880	111.09908	7	m
+Warkop Tifosi Krian	Desa Krajan Timur, RT.20/RW.04, Sidoarjo	-7.41329	112.58302	7	c
+Bakso Krikil	desa mojorayung, madiun	-7.63490	111.56772	7	f
+Kripik Usus Ayam Luna	Jalan Kertamulya 10, Madiun	-7.62368	111.53921	7	f
+Pentol Kriwil Bakar Sambel Kacang	Jl. Imam Bonjol Njoyo Madiun, Kecamatan Kartoharjo	-7.62554	111.54289	7	f
+Smas Kristen Sragen	Jalan R A Kartini 22, Sragen	-7.45590	111.00649	7	
+LPK Cipta Kriya Wiyasa	Jalan Simpang Neptunus 4, Malang	-7.93318	112.60651	7	
+GPT Kristus Raja Damai	Taman Riau 1, Malang	-7.97714	112.62350	7	m
+SMP Kristen 1 YPK	Jl. Semeru 42, Malang	-7.97385	112.62550	7	
+Sma Kristen Ypbk Mojowarno	Jalan Merdeka 73, Jombang	-7.63480	112.30180	7	
+SD Kristen Petra Jombang	JL.Prof Buya Hamka No.4, Jombang	-7.53590	112.24779	7	
+Gereja Kristen Perjanjian Baru MDC Jombang	Jl. Merdeka 133E Jombang, Jombang Kota	-7.53845	112.23879	7	m
+Indomart krian	Krian, Sidoarjo	-7.41395	112.56850	7	
+Java Residence Krian	java residence krian, Kecamatan Krian	-7.40354	112.59817	7	
+Pengobatan Herbal Wasir Krian	jalan raya ponokawan, Kecamatan Krian	-7.39773	112.59435	7	
+Bakso Sarjana Cak Mat Cabang Krian	Ruko Megah Raya Asti, Sidoarjo	-7.39901	112.59292	7	f
+MA Al-Ihsan Krian	Jalan Gub. Soenandar, Sidoarjo	-7.39140	112.57744	7	
+Swarna Kriya Indonesia	Jl. Gajah Mada No. 75 E, Bojonegoro	-7.16336	111.88581	7	
+Kripik Kentang Cap Macan	Jalan Brantas, Batu	-7.86905	112.52452	7	f
+MiniVape krian	Keboharan Kel., Krian, Sidoarjo, Indonesia	-7.38913	112.61143	7	
+Taman Krido Anggo	Jalan Sukowati, Sragen	-7.42570	111.02783	7	
+Stadion krida bakti	Jl.Thamrin, Purwodadi Grobogan	-7.10064	110.91109	7	
+Toko Utama Electric Krian	Raya Kemera'an 6, Krian	-7.40642	112.58483	7	
+Kris Bike Pati	Gg. Nangka, Pati	-6.75847	111.02508	7	
+Planet Ban Legundi Krikilan Driyorejo	Jl. Raya Legundi No 758, Dusun Legundi,Krikilan, Kec. Driyor, Kabupaten Gresik	-7.38456	112.57626	7	
+Cctv Krian	Jl. Gubernur Sunandar No.354, Sidotemo, Sidomulyo, Kec. Kria, Kecamatan Krian	-7.39544	112.57768	7	
+Bank BRI Krian Cs_0811342428	Jl. Imam Bonjol No.15, Sidoarjo, Jawa Timur	-7.41355	112.57923	7	a
+SD Muhammadiyah 1 Krian	Jl Ki Hajar Dewantara, Sidoarjo	-7.41340	112.58231	7	
+Gereja kristen abdiel imanuel lawang	Jalan monginsidi 4, Malang	-7.83626	112.69192	7	m
+Agen Es Batu Kristal Masangankulon	Masangankulon RT.02 RW.01, Kecamatan Sukodono	-7.38754	112.68453	7	f
+BRI Unit Kemasan Krian Cs_O811342428	Jalan Raya Kemasan Krian, Sidoarjo	-7.37046	112.73415	7	
+Gereja Kristen Indonesia (GKI) Darmo Permai	Jalan Raya Pradah Indah No. 9, Surabaya	-7.28083	112.67805	7	m
+Sma Kristen Iph 2	Jalan Darmo Permai 3 8, Surabaya	-7.27766	112.70193	7	
+Kedai Take Away Pisang Geprek Krispy	Jalan Kebraon 2 1, Surabaya	-7.33772	112.69903	7	f
+Agen Es Batu Kristal Halima	banyu Urip kidul gang 2 no 15 - 1A, Kecamatan Sawahan	-7.27288	112.72382	7	f
+Ayam Penyet Bu Kris	Jalan Kranggan Lantai 1, Sawahan, Kec. Sawahan, Surabaya	-7.25630	112.73323	7	f
+Rahayoe Es Krim	Jl. Wisma Permai Tengah VIII No. JJ-11, Kecamatan Mulyorejo	-7.27528	112.78774	7	
+TKK Kristus Raja II	Jalan Wisma Permai Tengah 1, Surabaya	-7.27484	112.78955	7	
+Gereja Kristen Abdiel Trinitas	Kayun 22, Surabaya	-7.26788	112.74859	7	m
+Warung Bu Kris	Jalan Wiyung Raya Menganti No. 411E, Surabaya	-7.31202	112.67918	7	f
+GBT Kristus Pengasih	Jln Kertomenanggal, Surabaya	-7.34251	112.72913	7	m
+Gereja Kristen Indonesia (GKI) Jemursari	Jalan Jemursari Selatan VII No. 6-10, Surabaya	-7.32689	112.74106	7	m
+Krida Tirta Gunungsari Kolatmar Kodikmar	Jalan Golf 1 Surabaya, Gn. Sari, Kec. Dukuhpakis	-7.30269	112.70815	7	
+Warung Bu Kris	Ruko Villa Bukit Mas RO. 01, Surabaya	-7.29398	112.70708	7	f
+Perpustakaan Universitas Kristen Petra	Jalan Siwalankerto No. 121-131, Surabaya	-7.33904	112.73713	7	
+Kripik Pesek	Dsn sumberyudo, Pasuruan	-7.75413	113.22971	7	f
+B'Kriuk Samcam Guling	Jl Babatan Unesa 90, Wiyung, Kecamatan Lakarsantri	-7.30683	112.67417	7	f
+Lempuk Krispi Nnfoods Kota Pasuruan	Jelak Rejo RT 1 RW 5 Gg1 Kelurahan Blandongan, Kecamatan Bugul Kidul	-7.65960	112.93070	7	f
+Ruang Rapat Teknik Sipil Universitas Kristen Petra	Jl Siwalankerto no 121-131, Surabaya	-7.25715	112.73678	7	
+Kripik Bawang	Dsn. Pandean, Lumajang	-8.23141	113.21799	7	f
+Warung Ikan Bakar Mbak Kris	JF8F+X4W, Manderan II, Puger Kulon, Kec. Puger, Kabupaten Je, Kecamatan Puger	-8.38259	113.47266	7	f
+Tempe Kripik Ka Fa	RT. 20, RW. 09, Dan. Bendil Ds. Wonocoyo, Kecamatan Pogalan	-8.10131	111.73126	7	f
+SMP Kristen YBPK	Jalan Mayor Bismo, Kediri	-7.79841	112.00940	7	
+Gereja Beth'el Tabernakel KRISTUS TUHAN	Kanginan 31, Surabaya	-7.24888	112.77306	7	m
+Krisna Advertising	kaweron, talun, kabupaten blitar	-8.08064	112.30526	7	
+GBT Kristus Anugerah	Gubeng Kertajaya 5C/23-27, Surabaya	-7.26963	112.75661	7	m
+Kedai Es Krim Brenggolo	Jalan Raya Brenggolo 19, Kediri	-7.84630	112.17575	7	f
+Gereja Kristus Tuhan Rogojampi	Jl. Raya 106, Banyuwangi	-8.30744	114.29303	7	m
+SMP Kristen YBPK-1	Luntas 33, Surabaya	-7.26939	112.75488	7	
+Pt. Krisna Baruna Jaya Sentosa	Jl. Raya Situbondo Dsn Selogiri No.898, Kecamatan Kalipuro	-8.11796	114.39970	7	
+Kawan Lama Solution (Krisbow)	Jl. H. Agus Salim No.170, Kota Madiun	-7.63849	111.51727	7	
+AK-24 Distributor Es Kristal	JL.KARTINI NO 24, Wonogiri	-7.81842	110.92371	7	
+Gereja Katolik Kristus Raja	Jalan Residen Sudirman No. 3, Surabaya	-7.25848	112.75406	7	m
+Optik B Riski Krian	Jl. Raya Kemangsen No. 1, Sidodadi, Kemangsen, Kec. Balongbe, Sidoarjo	-7.37056	112.65009	7	
+Taman Krian Regency	Desa Terungkulon, Krian, Sidoarjo	-7.46038	112.71751	7	
+SMA Kridha Doplang	Dukuhan, Blora	-7.18658	111.28628	7	
+@pabrik Pakan Ternak_pompan Krian,surabya	P.T CPI KRIAN, Sidoarjo	-7.39063	112.60548	7	
+SD Kristen Petra	Jalan Buya Hamka 4, Jombang	-7.53942	112.23715	7	
+Sekolah Kristen TK SD SMP Pamerdi	Jl. Raya Kebonagung No.5, Malang Kabupaten	-8.02374	112.61740	7	
+Bakso Boms Kriaq Kriuq		-7.28180	111.95403	7	f
+Kantor Pusat BPRS Baktimakmur Indah Krian Sidoarjo	Sidoarjo	-7.40768	112.58473	7	a
+SMA Kristen Gloria	Jalan Raya Sukomanunggal Jaya 33, Surabaya	-7.27076	112.69517	7	
+Gereja Sidang jemaat Kristus :GSJK	Jalan Sumatera 9, Jember	-8.17757	113.70499	7	
+Gereja Kristen Baithani Sejahtera	Suko Kulon, Sukokulon, Pati	-6.78806	110.99208	7	m
+Gitet Krian	Obvitnas, Gresik	-7.34642	112.60360	7	
+Mudika Paroki Kristus Raja	Jalan Residen Sudirman 3, Surabaya	-7.25647	112.75459	7	
+Sekolah Kristen Aletheia	Jl. Kertanegara I No.9, Jember	-8.17546	113.68912	7	
+Gereja Bethel Tabernakel Kristus Pengasih	Jl. Sam Ratulangi No.53, Kediri Kota	-7.82578	112.01656	7	m
+Gereja Kristen Jawa Sumberagung Ngaringan	Unnamed Road, Grobogan	-6.99386	111.15621	7	
+Kripik Pisang Matahari Jember	Jalan Wilis Gg Satu Dusun Bedengan, Rt 02 Rw 01 Desa Tegalsa, Jember	-8.36376	113.59988	7	f
+Gereja Kristen Indonesia Sragen	Jl. Sukowati No.350, Sragen	-7.42663	111.02676	7	m
+Pasar Krian Sidoarjo-Jawa Timur	Sidoarjo	-7.41099	112.58110	7	
+Kebun Kristal Malang	Jatisari Tajinan Malang, Malang Kabupaten	-8.06978	112.66914	7	
+SDN Sidorejo - Krian	Dusun Madubronto Kel/Desa Sidorejo Kec. Krian, Sidoarjo	-7.37632	112.60835	7	
+Stasiun Krikilan	Krikilan, Tegalharjo, Banyuwangi	-8.29611	114.02962	7	
+Sekolah Dasar Kristen Baptis Pengharapan	Jl. Pandegiling No.213, Surabaya	-7.27463	112.72866	7	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Gempol	Jl. Raya Bandulan No.84, Pasuruan Kabupaten	-7.56035	112.69359	7	m
+SMP Muhammadiyah 6 Krian	Jl. Raya Kemasan Mojosantren No.26, Sidoarjo	-7.39961	112.59203	7	
+Sarimi Pak Kris	Malang Kabupaten	-7.89288	112.66676	7	f
+Kali Krincing (periodiskt vattendrag i Indonesien, Jawa Timur)		-7.70306	111.80167	7	
+Galeri Krisna Yudha		-7.70902	111.97046	7	
+SMA Negeri 1 Krian	Krian, Sidoarjo	-7.40994	112.58261	7	
+GSJPDI Kristus Pembela	Jl. Sawahan 6A Pagerluyung gedeg mojokerto, Surabaya	-7.23853	112.75401	7	m
+Bakso Krikil Pandaan Giras Kasri	Jl. Raya Kasri, Pasuruan	-7.65315	112.68607	7	f
+Gereja Bethel Tabernakel Kristus Pengasih	Jl. Raya Kutisari Indah No.121-123, Surabaya	-7.33860	112.75330	7	m
+Ayam Kriuk Kriuk	Jalan Raya Manyar 66, Surabaya	-7.29286	112.76218	7	f
+Kebun Kristal Malang	Jatisari Tajinan Malang, Malang Kabupaten	-8.06216	112.66394	7	
+SD Kristen YBPK Ngaglik	Malang	-7.96731	112.65130	7	
+𝘼𝙬𝙖𝙣𝙜 𝙆𝙧𝙞𝙨𝙩𝙞𝙖𝙣	Jalan A Yani 140, Malang	-7.93178	112.64690	7	
+Resto Bu Kris	Jl. Bendungan Lahor, Karangkates, Malang	-8.14960	112.45211	7	f
+Sdn Krikilan 1	Gresik	-7.36988	112.59642	7	
+SD Katolik Krida Dharma	Jalan Kol. Sunandar 57, RT 2 RW 2, Blora	-6.97381	111.41470	7	
+Dusun Krikilan, Desa Ngembe, Kecamatan Beji, Kabupaten Pasuruan	Dusun Krikilan, Desa Ngembe, Kecamatan Beji, Kabupaten Pasur	-7.63160	112.74326	7	
+Dusun Krikilan, Desa Ngembe, Kecamatan Beji, Kabupaten Pasuruan	Dusun Krikilan, Desa Ngembe, Kecamatan Beji, Kabupaten Pasur	-7.62902	112.73941	7	
+Warung ibu Kriss special penyet , Sidoarjo	Taman Tiara, Sidoarjo	-7.44165	112.71515	7	f
+Laboratorium Klinik Krian Kota	Jalan Dr Setiabudi 19, Sidoarjo	-7.40888	112.58437	7	h
+PT. Green Energy Natural Gas, Jl. Raya Besuk BALONGBENDO KRIAN - SIDOA	JL. WATESARI NO 1A, Sidoarjo	-7.41444	112.55592	7	f
+Gereja Kristen Abdiel Elyon	Jl. Pregolan Bunder No.46-48, Surabaya	-7.26765	112.73760	7	m
+Kantor Kelurahan Krian	Jl. Raya Moh. Yamin No.405, Sidoarjo	-7.41241	112.58182	7	
+Mie Ayam Kriuk Kudus	Kudus	-6.80639	110.85191	7	f
+SD Kristen Pelangi Kasih	Pasirian, Lumajang	-8.20833	113.11258	7	
+Pentol Kriwil Mbok Ginuk	Jalan Bratang Gede 24, Surabaya	-7.29809	112.75243	7	
+Notaris Kristi Mastuti	Jl. Raya Cerme Kidul No.128, Gresik	-7.23116	112.56610	7	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Banyuwangi	Jl. Letkol Istiqlah No.52-54, Banyuwangi	-8.20792	114.36593	7	m
+Bakso Krikilan - Condong Raos	Krikilan, Banyuwangi	-8.30072	114.02890	7	f
+Gereja Kristen Baithani Nongkojajar	Jln.Raya Putuk Nongkojajar, Nongkedjadjar	-7.90126	112.82868	7	m
+Gedung Sasana Krida	Universitas Negeri Malang	-7.95792	112.61830	7	
+Omah iwak krian	Sidoarjo	-7.41156	112.57868	7	
+SD Kristen Brawijaya	Jalan Brawijaya 1, Malang Kota	-7.97744	112.63119	7	
+Gereja Kristen Jawi Wetan	Jalan Shodancho Supriadi 18, Malang Kota	-7.98492	112.62284	7	m
+PTC (PaSar Tingkat Trade Center) KriAn	Sidoarjo	-7.41701	112.52174	7	s
+SD Kristen Petra Malang	Jalan Prof Moch Yamin 99, Malang	-7.99148	112.63158	7	
+Gedung Olahraga Sasana Krida	Kutisari, Surabaya	-7.33130	112.74668	7	
+Bendungan Krisak	Wonogiri	-7.76802	110.89599	7	
+Depot Teratai Dan Kripik Singkong Teratai	Banyuwangi	-8.43816	114.18157	7	
+Direktorat Reserse Kriminal Umum	Jl. Ahmad Yani No.84-A, Surabaya	-7.32169	112.73226	7	
+BP Klinik Krian Medika (Jst)	Sidoarjo	-7.42795	112.58556	7	h
+Kantor Gangguan UPJ PLN Krian-sidoarjo-jawa Timur	Sidoarjo	-7.41289	112.57749	7	
+SMA Kristen Kalam Kudus	Jalan Prof. M. Yamin 47, Malang Kota	-7.98969	112.63200	7	
+Pusat Literatur Kristen Momentum	Reformed Millenium Center Indonesia (depan Aula John Calvin), Jakarta	-7.25145	112.61639	7	
+Keripik Tempe - Kripik Buah Malang	Jalan Bendungan Sutami 1, Malang	-7.95822	112.61291	7	f
+Krikilan Glemore Banyuwangi	Glenmore, Banyuwangi	-8.30103	114.02855	7	
+Baypas Krian	Sidoarjo	-7.39209	112.60189	7	f
+Desa Terungkulon, Krian, Sidoarjo, Jawa Timur	Terungkulon, Krian, Sidoarjo	-7.39709	112.60892	7	
+Perum Quality Garden,Gamping Krian	The Quality Garden Gamping, Sidoarjo	-7.41218	112.59659	7	
+Perumdam V Brawijaya Barengkrajan Krian	Barengkrajan, Sidoarjo	-7.37810	112.60047	7	
+Kantor Pos Krian	Jl. Magersari No.1, Sidoarjo	-7.41001	112.57799	7	
+Hutan Watu Krikil	Bojonegoro	-7.12910	111.75105	7	
+Es Krim Wilis	Jl. Tanggamus No.11, Malang Kota	-7.97001	112.62018	7	f
+Gereja Kristen Protestan Bali Jemaat Agape	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.17553	114.43694	7	m
+MWC-NU Krian	Jl. Imam Bonjol No.52, Sidoarjo	-7.41100	112.57741	7	
+KeKe Busana Krian	RT.11/RW.04, Sidoarjo	-7.41099	112.60374	7	
+GPdI Betlehem Krian	Residence, Jl. Lilium Bar. V No.10, Sidoarjo	-7.40449	112.57399	7	m
+Agen properti Sidoarjo, Perumahan kraton superblock Krian - Sidoarjo	Dsn. Kasak Ds. terung kulonKec. Krian, Kabupaten Sidoarjo, J	-7.40736	112.58105	7	
+Kota Krian Sidoarjo Jatim	Sidoarjo	-7.40532	112.58541	7	
+Gereja Kristus Tuhan	Jalan Panglima Sudirman 96, Batu	-7.86778	112.51498	7	m
+BP Klinik Krian Medika (Jst)	Sidoarjo	-7.42710	112.58898	7	h
+Kristus Raja Catholic Church	Jln. Residen Sudirman, Surabaya	-7.24946	112.74258	7	m
+Fitness Center By Pass Krian	Sidoarjo	-7.40015	112.57791	7	
+Gereja Kristen Jawi Wetan Mawar	Jalan Mawar 46, Jember	-8.16241	113.70377	7	m
+NU KRIAN	Jln. Imam Bonjol ( Kauman ) No.52 Kecamatan Krian, Sidoarjo	-7.36297	112.69550	7	
+Krisanthium Offset Printing PT	Jalan Rungkut Industri III 19, Surabaya	-7.33223	112.75160	7	
+Linfox Krian	Sidoarjo	-7.39651	112.58498	7	
+Mie Setan Dapur Lia Krian	Jl. Magersari No.130, Sidoarjo	-7.40906	112.57558	7	f
+Bengkel mobil injeksi krian	Jalan Raya Karang Nongko 94, Sidoarjo	-7.42148	112.67442	7	
+PTC (PaSar Tingkat Trade Center) KriAn	Sidoarjo	-7.41101	112.58028	7	s
+Kios mbako Krian	Jl. DR. Wahidin Sudirohusodo, Katerungan, Katrungan (DEPAN F, Sidoarjo	-7.41354	112.57610	7	f
+Depot Teratai Dan Kripik Singkong Teratai	Banyuwangi	-8.38584	114.14548	7	
+Dr. Krido Spesialis Mata	Jl. Dr. Cipto, Bojonegoro	-7.15686	111.88589	7	h
+Panti Asuhan Kristen Ada Hari Esok	Jalan Lebak Arum VI 75, Surabaya	-7.25117	112.77963	7	m
+Baypas Krian	Sidoarjo	-7.38855	112.60715	7	f
+Lapangan Molek Krida Mondokan	Sragen	-7.31787	110.93388	7	
+GSJA Kristus Kekal Pucang Sawit	Jl. Ir. Juanda, Surakarta	-7.56996	110.85645	7	m
+Sinar Jaya Krian	Perum Jl. Taman Sidorejo No.B25, RT.44/RW.09, Sidoarjo	-7.37669	112.61682	7	f
+SMP Kristen Baithani Tosari	Pasuruan	-7.88243	112.90158	7	
+Sekolah Kristen Kalam Kudus	Surabaya	-7.28451	112.68881	7	
+Pasar Baru Krian Sidoarjo	Sidoarjo	-7.41043	112.58412	7	
+Apotik Krishna	Perum Delta Surya, Sidoarjo	-7.44675	112.70230	7	h
+BONK Cafe @ Krian	krian, Sidoarjo	-7.41440	112.58003	7	c
+Stadiun Kridosono Blora	Kridosono, Blora	-6.96647	111.42460	7	
+Gereja Kristen Bersinar Wonogiri 1	Gunung Cilik, Mlopoharjo, Wonogiri	-7.90088	110.85328	7	m
+Kantor Notaris & PPAT Kristi Mastuti, SH,MKn	Jalan Cerme Kidul 69, Gresik	-7.23451	112.56474	7	
+SD Negeri 1 Krisak	Ngaliyan RT.04 RW.08 Singodutan, Selogiri, Wonogiri	-7.79807	110.89375	7	
+Kripik Tempe FAEDAH	Jl. Sanan I A No.37, Malang Kota	-7.95934	112.64244	7	
+Fakultas Bahasa dan Sastra - Universitas Kristen Petra	Surabaya	-7.33977	112.73501	7	
+Gereja Kristen Jawi Wetan, Mojowarno	Jalan Merdeka, Jombang	-7.54401	112.23484	7	m
+Gereja Kristen Jawi Wetan, Mojowarno	Jalan Merdeka, Jombang	-7.46888	112.27709	7	m
+Ds Sidomukti Krian Sidoarjo, Jatim - Indonesia	Ds Sidomukti, Krian - Sidoarjo	-7.40725	112.57469	7	f
+Ds Sidomukti Krian Sidoarjo, Jatim - Indonesia	Ds Sidomukti, Krian - Sidoarjo	-7.40883	112.57756	7	f
+GOR Giri Krida	Jalan Ais T. Nasution, Gresik	-7.16638	112.64845	7	
+Perumahan Kriya Maha Residence	Jl. Cakraninggrat, Ponorogo	-7.86638	111.45223	6	
+Taman Krisna	Pati	-6.71448	111.15043	6	
+Gereja Kristen Jemaat Purwodadi	Jalan RA Kartini No.11, Grobogan	-7.08426	110.91721	6	m
+Continuing Education Centre - Universitas Kristen Petra	Entrance Hall Petra Christian University, Gedung EH, Jl. Siw, Surabaya	-7.33892	112.73656	6	
+Badan Pendidikan Kristen	Jalan Raya Menganti 42-44, Surabaya	-7.31331	112.70148	6	
+Radio Rohani Kristen	WERU Golo Puhpelem\n, Wonogiri	-7.75014	111.24793	6	
+Krida Bhakti Stadium	Jl. MH. Thamrin, Grobogan	-7.10082	110.91116	6	
+MTS Desa Krikilan	Rembang	-6.82674	111.27424	6	
+Kriuk-Kriuk	Malang Town Square, Jl. Veteran LS06-02	-7.95710	112.61845	6	f
+Villa Krisna Batu Malang	Jl. Raya Oro-Oro Ombo, Batu	-7.88782	112.53097	6	
+Pasar Krisna	Sidoarjo	-7.37743	112.61456	6	s
+SMP Kristen Petra 4	Jalan Monginsidi 100, Sidoarjo	-7.44687	112.72041	6	
+Agen Es Krim Diamond Sidoarjo Surabaya	Jalan Sono Indah 37, Sidoarjo	-7.42931	112.71303	6	f
+Java Residence Krian	Jalan, Sidoarjo	-7.39949	112.60713	6	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Sidoarjo	Jl. Kombes Pol. Moh. Duryat No.66, Sidoarjo	-7.45227	112.72206	6	m
+Rangga krisna Property	Jl. Sugriwo III Jl. Raya Wendit Tim. No.62, RT.02/RW.06, Malang Kabupaten	-7.95385	112.67670	6	
+Krisan Homestay	Jl. Mojorejo-Junurejo-Batu-Malang-Jawa Timur	-7.97778	112.62801	6	
+Swimming Pool Tirta Krida	Jl. Malang No.5, Sidoarjo	-7.38736	112.76952	6	
+GBT Kristus Gembala, Pule	Gresik	-7.27970	112.55902	6	m
+Krisan Homestay	Jl. Mojorejo-Junurejo-Batu-Malang-Jawa Timur	-7.97609	112.62671	6	
+GSJP Kristus Firman Kekal	Jl. Mayjen Sungkono No.18, Nganjuk	-7.60731	111.89548	6	m
+Kali Krisik	Blora	-7.03755	111.54615	6	
+SD Kristen Petra 13	SD Kristen Petra 13, Jl. Taman Asri Utara No.59, Sidoarjo	-7.34059	112.77631	6	
+Bengkel Kriya Daun 9996	Jalan Ngagel Mulyo xv/23, Surabaya	-7.29710	112.74956	6	
+Pemancingan harian Kris koi	mulyoharjo sukun Pati\n	-6.72888	111.05093	6	
+Tahu Sumedang Kriuk Ajib	Jalan Rungkut Mapan Utara 24, Surabaya	-7.33158	112.77673	6	f
+Warung Krisna	Jl. Jendral Sudirman, Jembrana	-8.35971	114.63971	6	f
+Smpn 2 Krian	Sidoarjo	-7.40429	112.57813	6	
+Arya motor krian	Jalan Garuda Barat 6, Sidoarjo	-7.39567	112.61626	6	
+PT Sinar Sosro KP Krian	Jl. Gubernur Sunandar Prijosoedarmo No.Kav. 1, Sidoarjo	-7.39675	112.57859	6	
+KrispiKu fried chicken	Sumenep	-7.00866	113.86440	6	f
+Gereja Kristen Jawi Wetan	Jalan I. G. Ngurah Rai 67-69, Tulungagung	-8.07220	111.90732	6	m
+GKJW Gereja Kristen Jawi Wetan Jemaat Probolinggo	Jl. Dr Cipto Mangunkusumo 1 Sukabumi Mayangan Kota Proboling, Probolinggo Kota	-7.74446	113.21201	6	m
+Gereja Kristen Indonesia Pasuruan	Jl. Panglima Sudirman No.23, Pasuruan	-7.64892	112.90240	6	m
+Gereja Kristen Jawa Karanganyar	Jl. Lawu No.244, Karanganyar	-7.59819	110.95589	6	m
+KrissCo Premium Brownies & Cake	nomer 7C, Jl. Lebaksari III, Malang Kota	-7.96271	112.63363	6	f
+Taman krian regency	raya terungkulon krian, Sidoarjo	-7.39967	112.60580	6	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Suwaru	Jalan Gereja GKJW No.119, RT.6/RW.2, Malang Kabupaten	-8.21384	112.60862	6	m
+Krisan HomeDecor	Jalan Emerald IV 5, Gresik	-7.15020	112.59499	6	
+Pasar Krisak	Wonogiri	-7.79868	110.88708	6	
+#MKJ makmur krisna jaya (CakalangSpeed) departemen perikanan	Jl.kyai kijing no.183 Ngembal kulon, Kudus	-6.81185	110.88104	6	f
+ANEKA Kripik "RH"	SENDANG MULYO Rt.26 BENDUNGAN,KEDAWUNG, Sragen	-7.48623	111.07372	6	f
+Villa Krisna songgoriti batu	Jalan Arumdalu 10, Batu	-7.86459	112.49448	6	
+KSM Lestari Pengolahan Dan Pemasaran Ikan Kripik Tungkul	Jalan KA.sirno krajan No.004, RT.001, Pacitan	-8.21009	111.11691	6	
+SMP Kristen Cahaya	Jalan Demang Mulia, Kebonsari, Jember	-8.18776	113.69869	6	
+Pecel Kriuk Dan Rawon Bu Lili	Pinggir Kali, Jl. Raya Darmo Harapan, Surabaya	-7.26498	112.68764	6	f
+Yamaha Pangestu Motor Krian	Jalan Basuki Rahmat 538, Sidoarjo	-7.41083	112.57860	6	
+Nasi Kotak Krian Gasspoll	Sidoarjo	-7.40785	112.58324	6	f
+Kriya Wangi	Desa Kaliploso / Kecamatan Cluring, Banyuwangi	-8.45259	114.25887	6	
+Tambak kemerakan RT 12 RW 1 krian	Sidoarjo	-7.40337	112.58608	6	
+Kripik Tempe Raos	Jl. Sanan No.49, Malang Kota	-7.96153	112.64378	6	
+Sasana Krida UM	Universitas Negeri Malang, Jl. Veteran	-7.95808	112.61812	6	
+GBT Kristus Ajaib	Jalan Pahlawan, Tulungagung	-8.05067	111.90878	6	m
+Perumahan Superblok Krian - Sidoarjo	Kraton Kel., Krian, Sidoarjo, Indonesia	-7.40520	112.57030	6	
+Gereja Kristus Penolong	Jl. Bromo No.30, 65338, Batu	-7.86757	112.52669	6	m
+SPBU Krikilan Driyorejo	Gresik	-7.37268	112.58719	6	g
+Lautan Natural Krimerindo	Mojokerto Kabupaten	-7.55403	112.53909	6	f
+SMP Kristen Petra 2	Jl. Embong Wungu No.2, Surabaya	-7.26582	112.74442	6	
+Kripik Morang Moreng Surabaya	Jl. Pulosari II c, Surabaya	-7.29958	112.72092	6	f
+krisna_celluler	Ponorogo	-7.87073	111.36522	6	
+Gereja Kristen Indonesia Nederland	Jalan Siwalankerto I 2, Surabaya	-7.34157	112.73836	6	m
+PT Krisanthium Offset Printing	Jl. Rungkut Industri III No.19, Surabaya	-7.33527	112.75331	6	
+GPT Kristus Ajaib Surabaya	Surabaya	-7.26905	112.74258	6	m
+SMP Kristen YPK 1	Jl. Semeru 42, 65119, Malang Kota	-7.97620	112.62849	6	
+Axioo Class Program - SMK Krian 1 Sidoarjo	Jalan Desa Sidorejo 34, Sidoarjo	-7.38821	112.62173	6	
+Ciera Residence Krian Prambon Sidoarjo	pertukangan Watutulis Prambon, Sidoarjo	-7.43574	112.57217	6	
+GBI. Kristus Penebus	Jl. Dukuh Kupang Tim. VI No.50, Surabaya	-7.28189	112.72088	6	m
+SFC ayam kriuk	Mojokerto Kabupaten	-7.49169	112.52140	6	f
+Gor Krisna Jvara	Jembrana	-8.34595	114.64172	6	
+Gereja Kristen Abdiel Gracia Pos Pengembangan Pasuruan	Jalan Irian Jaya, Pasuruan	-7.63472	112.90031	6	
+Jambu kristal bumiaji batu	Kantor Kecamatan Bumiaji, Jalan Raya Punten 17, Batu	-7.86373	112.53558	6	
+Warung Bakso Dan Mie Ayam Cak Kribo	Jl. Dr. Sutomo No.4, Pasuruan	-7.65344	112.68600	6	f
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Tropodo	Jl. Tropodo Jaya, Sidoarjo	-7.35821	112.76324	6	m
+SMP Kristen 1 Blora	Jl. Dr. Sutomo No.44 D, Blora	-6.96765	111.42188	6	
+Jala Krida Tirta	Komplek Kobangdikal, Jl. Moro Krembangan, Surabaya	-7.22731	112.71952	6	
+Mr Kriuk Bunulrejo	Jalan Terusan Kesatrian 38, Malang	-7.97370	112.64616	6	f
+Sego Endog Kriwul	Jalan Sersan Kol Usman 42, Kediri	-7.81049	112.02113	6	f
+SMP Nusantara Krian	Jln Jl. Raya Krian, Sidoarjo	-7.42117	112.58448	6	
+Griya Samawa Terungkulon Krian	Kavling Kasak Terungkulon, Sidoarjo	-7.39781	112.60448	6	
+Bank Syariah Indonesia KCP Krian Sidoarjo	Jl. Imam Bonjol No.108, Sidoarjo	-7.41080	112.57791	6	a
+Rujak Es Krim Dan Bakso Bakar H2MA	Probolinggo	-7.75807	113.18984	6	c
+SMA Kristen Dharma Mulya	Jl. Raya Dukuh Kupang Barat No.32, Surabaya	-7.27985	112.70866	6	
+SMP / SMA.KriSten Setia Budi	Jalan Pisang Kipas 58, Malang	-7.94361	112.61724	6	
+Sasana Krida	Jalan Panglima Sudirman, Probolinggo	-7.76162	113.41716	6	
+Kedai Es Krim Brenggolo	Jl.Raya Brenggolo No.19 Kec.Plosoklaten Kab.Kediri, Kediri Kabupaten	-7.84504	112.11594	6	f
+Es Kristal Rembang	Ngotet Kidul, Ngotet, Rembang, Rembang, Jawa Tengah 59219	-6.73310	111.35503	6	
+Gereja GBIS Kristus Gembala Tawangmangu	Karanganyar	-7.66314	111.13634	6	m
+Toko Kedhaton (Agen Es Batu Kristal Madiun)	Madiun	-7.63048	111.51296	6	f
+TK dan SD Kristen Petra Tulungagung	Jl. Panglima Sudirman No.29, Tulungagung	-8.05812	111.90741	6	
+Gereja Bethel Tabernakel Kristus Hidup	Jalan Sambi Arum Lor 49-53, Surabaya	-7.28915	112.73389	6	m
+Bakso Krikil Mojorayung	Jl. Raya Mojorayung, RT.25/RW.7, Madiun	-7.63095	111.56210	6	f
+Gereja Kristen Setia Indonesia (GKSI) Kediri	Jl. Tinalan Gg. III No.27b, Kediri Kota	-7.82889	112.02948	6	m
+Krupuk Ardana Kriuk	Lamongan	-7.05294	112.48141	6	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Gadang	Gg. 7A No.01, Malang Kota	-8.00998	112.62967	6	m
+SD Muhammadiyah 1 Krian	Jalan Ki Hajar Dewantara, Krian, Sidoarjo	-7.41477	112.57774	6	
+Kripik Gadung Dagangdung	Desa Mojosari RT 02 RW 02 Kec. Kras Kab. Kediri, Jawa	-7.98070	111.97097	6	
+Krinjing desawisata	krinjing dukun magelang, Magetan	-7.65000	111.33299	6	
+Bakso Krikil & Mie Ayam Cak Alimin	Jl. Tumapel Bar, Malang Kabupaten	-7.89087	112.65736	6	f
+Gereja Kristen Indonesia	Jalan Tumapel 24, Malang	-7.97745	112.63223	6	m
+Plasa Telkom Krian	Jalan Doktor Setiabudi 3, Sidoarjo	-7.41231	112.58288	6	
+Gereja Kristen Jawi Wetan B 12	Jalan Sidotopo Wetan Indah II 26, Surabaya	-7.22993	112.75957	6	m
+Gereja Kristen Jawi Wetan	Gereja Kristen Jawi Wetan (Pujiharjo), Jl. Gereja No.469, Malang Kabupaten	-8.36640	112.88156	6	m
+Krishna Chrome	jalan waduk notopuro, Madiun	-7.61667	111.51701	6	
+Soto Kemiri Pak Kribo	Jl. Kiai Saleh, Pati	-6.74914	111.03790	6	f
+GBT Kristus Pelepas	Jl. S. Supriadi Jl. S. Supriadi Gg. 6 No.36, Malang Kota	-7.99624	112.61774	6	m
+GBT Kristus Tuhan	Jl. Kanginan No.31, Surabaya	-7.25763	112.75132	6	m
+Quality Krian 2 DM	Gamping Wetan, Gamping, Kec Krian, Kabupaten Sidoarjo	-7.41565	112.59679	6	
+BPR Krian Wijaya	Jalan Kemeraan 84, Sidoarjo	-7.41083	112.57860	6	a
+Amzi store grosir krian	Jalan Jagalan 13, Sidoarjo	-7.40930	112.58064	6	s
+Gereja Kristen Injili Nusantara Air Hidup	Jalan Dukuh Pakis Baru II 106, Surabaya	-7.29315	112.70631	6	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Mojokerto ꦒꦼꦫꦺꦗꦏꦿꦶꦱ꧀ꦠꦼꦤ꧀ꦗꦮꦶꦮꦺꦠ	Jl. Piere Tendean No.35, Mojokerto	-7.47060	112.43302	6	m
+GBT Kristus Pengasih	Jalan Raya Kutisari Indah 121, Surabaya	-7.34134	112.74961	6	m
+Gereja Bethel Tabernakel Kristus Tuhan	Jl. Kanginan No.31, RT.005/RW.01, Surabaya	-7.25756	112.75139	6	m
+Markas Kribow	Jalan KHR Abdul Fattah 2, Tulungagung	-8.05495	111.89512	6	f
+Radio Krisna Madiun	Jl. Raya Madiun - Surabaya, Sumberagung, Garon, Kec. Balerej	-7.55133	111.61958	6	
+JATI Atman Kriya	Jalan Raya Kemantren 30, Malang	-7.91041	112.72726	6	
+GBT Kristus Anugerah	Jl. Gubeng Kertajaya V C No.23-27, Surabaya	-7.27596	112.75370	6	m
+Gereja Kristen Jawi Wetan Jemaat Bojonegoro	Jalan KS Tubun 15, Bojonegoro	-7.15421	111.88802	6	m
+Pasar Krisak	Krisak,Singodutan, Wonogiri	-7.79389	110.92912	6	
+Ud Kristade	Jl. Pramuka No.183, Kediri Kabupaten	-7.89422	111.99947	6	
+Rumah es krim	Bangkalan	-6.89486	113.11531	6	c
+Pipit Herbal Nasa Krian	RT.01/rw01, Sidoarjo	-7.42323	112.58553	6	s
+Gereja Kristen Jawi Wetan	Jalan Kelud 10, Malang Kota	-7.98066	112.62521	6	m
+Percetakan Krista Multimedia	Dsn. Kunden, RT.06/RW.02, Jombang	-7.43008	112.21790	6	
+Sekolah Kristen Petra	Jl. Prof. Moch Yamin No.53, Malang Kota	-7.99046	112.63227	6	
+Percetakan Fotocopy Krian	Perumahan Graha Surya Mas B/2, Sidoarjo	-7.37334	112.60011	6	
+Radio Krisna FM Ngraho Bojonegoro	Dsn sendangrejo, Bojonegoro	-7.22306	111.56168	6	
+Kripik eka putra mragel	ds talok ds mragel kab lamongan, Gresik	-7.15778	112.64799	6	
+Krizy & CO	Jalan Mt Haryono 131A, Malang	-7.94576	112.61198	6	c
+Kripik Usus Ayam Bang Somad	Jl. Raya Puger, Jember	-8.32701	113.41246	6	f
+Gereja Lokal di Kediri (Gereja Sidang Jemaat Kristus)	Kediri	-7.82410	112.02907	6	m
+Camping Ground Sasana Krida Jatijejer	Jati jejer, Mojokerto Kabupaten	-7.62800	112.57508	6	
+SMK Kristen Wirosari	Jalan Gajah Mada 136, Grobogan	-7.08078	111.10230	6	
+Pasar Krisak	Unnamed Road Jl. Karang Tengah, Wonogiri	-7.79412	110.89948	6	
+Indomaret Krian	Jl. Imam Bonjol No.35, Sidoarjo	-7.41097	112.57720	6	s
+Klenteng Teng Swie Bio - Krian	Surabaya	-7.31418	112.76295	6	
+Gereja Kristen Jawi Wetan Pasamuwan Dawarblandong	Mojokerto	-7.33068	112.42611	6	m
+Gereja Kristen Indonesia	Jalan Raya Lawu 2, Kediri Kabupaten	-7.77181	112.19398	6	m
+kelurahan_krian	Jalan Mohammad Yamin 406, Sidoarjo	-7.41158	112.57886	6	
+SDN Krian 3	Jl. Gubernur Sunandar Prijosoedarmo No.18, Sidoarjo	-7.40896	112.57819	6	
+Gereja Kristen Jawi Wetan Jemaat Wiyung	Jalan Raya Menganti Wiyung 42-44, Surabaya	-7.30735	112.66902	6	m
+Gereja Kristen Jawi Wetan Jemaat Wiyung	Jalan Raya Menganti Wiyung 42-44, Surabaya	-7.31303	112.68733	6	m
+Makam Kristen Kunden	Jl. RA. Kartini, Blora	-6.96148	111.41344	6	
+Gereja Kristen Jawi Wetan	Jalan Jenderal Gatot Subroto 59, Lumajang	-8.11082	113.21958	6	m
+KRI Cahaya Medika	Gondanglegi, Malang, Indonesia	-8.16988	112.62061	6	h
+BPR Krian Wijaya	Jl. Raya Kemeraan, Sidoarjo	-7.40434	112.58605	5	a
+Jemaat Filadelfia Krisak	Jalan Raya Solo-Wonogiri 1	-7.76002	110.88107	5	m
+Gereja Kristen Indonesia Rembang	Jl. Dr. Wahidin No.32, Rembang	-6.70583	111.33794	5	m
+Kruk kriuk	Jalan Rambutan 115, Kediri	-7.77447	112.21819	5	f
+CV. Kridajaya Sentosa	Surabaya	-7.27134	112.72833	5	
+Bebek Goreng Krispy	Jalan Pahlawan Kusuma Bangsa, Kediri	-7.81686	112.02467	5	f
+SMA Kristen	Jalan Kelud 14, Malang Kota	-7.98038	112.62436	5	
+Wira Krida Satria Tama Psht Rayon Benges	Jalan Imam Bonjol 1, Lamongan	-6.91211	112.23579	5	
+Warung Ikan Bu Kristin Ry Pecaron	Jalan Raya Wringin Anom, Kendit	-7.68770	113.88156	5	f
+Pg - TK Kristen Citra Kudus	Surabaya	-7.30036	112.63927	5	
+Krian Sejahtera Indah Regency	Perum krian sejahtera indah ergency, cluster cantik c.19 No., Sidoarjo	-7.41152	112.59527	5	
+SMK Kristen Purwodadi	Jl. Mayjen Jl. D. I. Panjaitan No.2-4, Grobogan	-7.08047	110.91935	5	
+Mister Bro Bakery & Krispi	RT.11/RW.03, Kabupaten Malang	-8.00779	112.54748	5	f
+Java Residence Krian	Junwangi, Sidoarjo	-7.41502	112.51163	5	
+SDN Kraton KRIAN	Kraton Kopi Mandiri, Mandiri Residence 16, Sidoarjo	-7.40519	112.57030	5	
+Kedai Es Krim Brenggolo	Jl.Raya Brenggolo No.19 Kec.Plosoklaten Kab.Kediri, Kediri Kabupaten	-7.85104	112.13026	5	f
+Gereja Pantekosta Tabernakel Kristus Anak Domba Ajaib	Jalan Manyar 78, Surabaya	-7.29038	112.76259	5	m
+Lapangan Kridohanggo	Karanganyar	-7.58232	110.98083	5	
+Greja Kristen Jawi Wetan (GKJW) Jemaat Sukun	Jl. Janti Bar, Malang Kota	-8.00067	112.62138	5	m
+Pondok Es Krim	Jalan Pahlawan 21, Probolinggo	-7.75493	113.21115	5	f
+Lapangan kridonggo Sendang Agung	Rembang	-6.74578	111.42626	5	
+Gereja Kristus Injil	Jalan Tambak Adi 96, Surabaya	-7.24547	112.75565	5	m
+Warkop by pass krian	Jalan Raya By Pass Krian, Sidoarjo	-7.38886	112.60643	5	c
+KRIYA CNC	Jl Raya Purwodadi Blora, Grobogan	-7.04953	111.19728	5	
+Taman Krida Malang	Jalan Soekarno Hatta, Ponorogo	-7.98307	111.45699	5	c
+Kridosono	Blora	-6.96686	111.42498	5	
+Sempoa Kreatif Krian dan Ahe Kraton	Super Blok, Jl. Lilium Sel. II No.11, Sidoarjo	-7.40660	112.57390	5	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Tanjung Perak	Jl. Tanjung Sadari No.80, RT.001/RW.07, Surabaya	-7.22378	112.72651	5	m
+Makam Islam Krian	Jalan Imam Bonjol, Sidoarjo	-7.41110	112.57738	5	
+Pendopo Delta Krida Budaya	Jalan Sultan Agung, Sidoarjo	-7.44307	112.71761	5	
+Gereja Kristus di Indonesia Malang	Jalan Mt Haryono 169, Malang	-7.94935	112.61420	5	m
+Warung Nasi Pecel dan Rawon Khas Madiun Terminal Krian	Krian, Sidoarjo	-7.41159	112.58312	5	f
+KRIST Wuling JATIM	Surabaya	-7.26621	112.74316	5	
+Gereja Sidang Jemaat Kristus - Hall Arjuno	Jl. Arjuno No.56, Surabaya	-7.26169	112.72638	5	m
+Homestay Bu Kris Cepu	Jl. Pramuka No.8, Blora	-7.15240	111.58047	5	
+Gereja Kristen Jawi Wetan	Jalan Banyuputih Ranurejo, Situbondo	-7.78188	114.29793	5	m
+GBT Kristus Gembala	Griya Intan Permai, Kediri Kota	-7.77261	111.99916	5	m
+Gereja Kristus Injili Kisah Rasul	Jalan H R Muhammad 86, Surabaya	-7.28616	112.70107	5	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Purwoasri	Jl. Purwoasri - Kertosono No.48, Kediri Kabupaten	-7.64726	112.09885	5	m
+Gereja Kristen Jawi Wetan	Jalan Banyuputih Ranurejo, Situbondo	-7.76046	114.29447	5	m
+SD Kristen Plus Pelita Kasih	Jl. monginsidi No.4, Malang Kabupaten	-7.83167	112.69269	5	
+Gereja Kristen Jawi Wetan	Jalan KH Hasyim Ashari VI 5, Malang	-7.98154	112.62751	5	m
+Kedai Es Krim Brenggolo	Jl.Raya Brenggolo No.19 Kec.Plosoklaten Kab.Kediri, Kediri Kabupaten	-7.82717	112.13361	5	f
+SMP Kristen Imanuel Situbondo	JL.Anggrek, Situbondo	-7.67915	113.99686	5	
+Jura Kris	SIDOARJO	-7.47576	112.56441	5	
+SD Al Islam Krian	Jl Kyai Mojo, Sidoarjo	-7.41785	112.58512	5	
+SMP Kristen YBPK	Jalan Mayor Bismo 52, Kediri Kota	-7.80243	112.00856	5	
+Krismilk Krisik	Desa Krisik Kecamatan Gandusari Kabupaten Blitar	-7.96442	112.36568	5	f
+Warung Bu Kris	Jalan Manyar Kertoarjo 4 No.23, Surabaya	-7.27433	112.79325	5	f
+Ayam Kriwul Express Lamongrejo	Jl. Lamongrejo, Lamongan	-7.11951	112.41668	5	f
+krisna suzuki Blitar	Jalan Cempaka 89, Blitar	-8.10208	112.15662	5	
+SDN Krian 1	JL. Ki Hajar Dewantoro, No. 38, Krian, Sidoarjo	-7.41313	112.57813	5	
+Gpib Pancaran Kasih (Gereja Kristen)	Sumenep	-7.05169	113.93909	5	m
+Ayam Rempah Sambal Nusantara Krian Sidoarjo	Jalan Raya Kemasan 42, Sidoarjo	-7.39887	112.59328	5	f
+Rumah Duka Yayasan Krida Bhakti	Jl. Letnan Sunarto Bangkalan	-7.02412	112.74764	5	
+BRI Cabang Krian	Jalan Raya Bibis 1, Sidoarjo	-7.40530	112.58701	5	a
+Krida Tama Persada	Perum sigura hill Blk. D No.4, Malang Kota	-7.95212	112.60320	5	
+Gereja Kristen Protestan	Jalan Rajawali 13, Jembrana	-8.35559	114.62563	5	m
+IMCP Krian Site	Ds Sidomojo, Sidoarjo	-7.39482	112.59154	5	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Peniwen	Malang Kabupaten	-8.10943	112.47283	5	m
+Gereja Kristen Jawi Wetan	7°39'14.0S 111°20'02.3E, Jalan Purubaya I Gang III, Tawangan	-7.65394	111.33405	5	m
+Angkringan Jambu Kristal Simo	Desa sukoharjo, RT.08/RW.01, Tuban	-6.81617	111.77367	5	c
+Gereja Kristen Jawi Wetan	Jalan Kertanegara 11, Malang	-7.89378	112.59602	5	m
+GBT Kristus Hayat	Jl. Pucang Anom No.96, Surabaya	-7.28443	112.75787	5	m
+TK Kristen Sragen	Jl. Imam Bonjol No.3, Sragen	-7.42857	111.01633	5	
+Panti Asuhan Kristen	Jalan Margorejo Indah IX/B-514, Surabaya	-7.31509	112.74377	5	
+GPT Kristus Raja Damai	Jalan Taman Riau 1, Malang Kota	-7.99140	112.62804	5	m
+Krisna Laundry	Jalan Rama, Jembrana	-8.35731	114.61608	5	
+Gereja Kristen Indonesia Pondok Tjandra Indah	Jalan Tmn Asri Utr 1, Surabaya	-7.35094	112.78658	5	m
+Indomaret Krian 3	Jl. Jagalan I No.145-19, Sidoarjo	-7.40924	112.58208	5	s
+Intan shop krian	Jalan Bypass Krian 2, Sidoarjo	-7.38827	112.59766	5	
+Sekolah Kristen Aletheia	Jl. KH. Wahid Hasyim No.73, Lumajang	-8.13037	113.21886	5	
+Gereja Kristen Abdiel Elyon	Jalan Klampis Jaya 15, Surabaya	-7.28693	112.77578	5	m
+Krisak Wonogiri	Wonogiri	-7.80854	110.89973	5	
+Gereja Kristen Jawi Wetan	Jalan Letjen Haryono MT X/1066, Malang Kota	-7.94153	112.60875	5	m
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Trenggalek	Jalan Wolter Monginsidi 1, Trenggalek	-8.04826	111.71017	5	m
+Super ADW UD Kristade	Jalan Pramuka 190, Kediri	-7.89590	111.99844	5	
+Karang Taruna Garuda Merah Putih Krikilan	Jalan Krikilan, Gresik	-7.36994	112.59049	5	
+CV. Krisna Bintang Berjaya	Perumahan Jepun Permai 2, Blk. C No.7, Tulungagung	-8.07774	111.91121	5	
+Gereja Kristen Jawi Wetan	Jatikulon Lengkong Mojoanyar, Mojokerto Kabupaten	-7.44984	112.46578	5	m
+Alfamart Sidorejo Krian Sdj	JL. RAYA SIDOREJO KRIAN Kecamatan KRIAN Kelurahan SIDOREJO K	-7.38133	112.62006	5	
+Masjid Krisik	Blitar	-7.96429	112.36697	5	
+GBT Kristus Pengasih	Jl. Gumuk Kantong, Banyuwangi	-8.42991	114.33614	5	m
+Gereja Kristen Jawa Purwantoro	Jalan Tegalrejo, Wonogiri	-7.79787	110.93873	5	m
+Gereja Kristen Indonesia	Jalan Sentot Prawirodirjo 101, Jember	-8.18243	113.68844	5	m
+Gereja Kristus Tuhan (GKT) Syalom	Jl. YOS Sudarso No.3, Banyuwangi	-8.43494	114.17862	5	m
+krisna_celluler	Ponorogo	-7.87214	111.31606	5	
+Sambel Klotok Krian	Dsn. Ngaglik rt 4 rw 2 Sedengan Mijen - krian, Sidoarjo	-7.42794	112.58640	5	
+Mega Mandiri Krian	Sidoarjo	-7.41077	112.57858	5	
+SD Muhammadiyah 2 Krian	Perum DAM TA No.319/320, Sidoarjo	-7.37697	112.60119	5	
+Makam Kristen Arimatea	Jl. Sunan Kalijaga, Pati	-6.74083	111.03617	5	
+Lapis kukus Pahlawan_KRIAN	Jl. Basuki Rahmat No.420, Sidoarjo	-7.40941	112.58217	5	f
+Sekolah Dasar Kristen Bethel Sulung 3	Jl. Kutisari Utara VII No.1, Surabaya	-7.33216	112.74349	5	
+Lalapan Seafood 68 Kribo	sebelum Bank BCA Lama / Bioskop, Pasuruan	-7.63988	112.91159	5	f
+Kripik Mangprang	Jalan Letnan Sucipto 15, Bojonegoro	-7.13411	111.89745	5	
+Bypas Krian	Jl krian, Surabaya	-7.23889	112.76245	5	
+Gereja Pelayanan Kristen	Jalan Mayjen DI Panjaitan 21, Ngawi	-7.41142	111.43134	5	m
+SMK Kristen Karangmalang	Jalan RA. Kartini 22, Sragen	-7.43138	111.02500	5	
+Tempe kripik	Baturetno, Wonogiri	-7.81667	110.91701	5	
+Gereja Persekutuan Kristen Surabaya	Jalan Lebak Indah 31, Surabaya	-7.24819	112.77982	5	m
+Gereja Kristus Injili	Jalan Raya Darmo 177, Surabaya	-7.29890	112.73788	5	m
+Sekolah kristen gloria pakuwon city	Surabaya	-7.28180	112.72218	5	
+Samantha krida, Universitas brawijaya	Jl. Veteran, Sidoarjo	-7.46618	112.71687	5	
+Gereja Kristen Jawi Wetan	Jalan Wonomlati, Sidoarjo	-7.46035	112.71748	5	m
+Gereja Kristen Indonesia	Jalan Gajah Mada 116, Mojokerto Kota	-7.46887	112.43892	5	m
+Produsen Keripik Talas Mbote Kriuk	Tulungagung	-8.06365	111.91490	5	f
+Akper Krida Husada	JL Lambu, No. 1, Singocandi, Kudus	-6.82230	110.87586	5	
+Rumah Kost Pondok Tingkat Krian	Ngingas Barat Rt35 Rw 08 No 120, Jl. Ngingas Barat No.120, R, Sidoarjo	-7.41176	112.57686	5	
+Mie KRIBO Pocanan	Jalan WR Supratman 17, Kediri	-7.81291	112.01231	5	
+Kripiyik Kedungdoro	Jl. Kedung Doro No.121, Surabaya	-7.26242	112.73174	5	f
+Jala Krida Mandala	Kompleks Kobangdikal, Jl. Moro Krembangan Jl. Selat Yapen, Surabaya	-7.22657	112.71737	5	
+kriz Nissan madiun	Jalan Urip Sumoharjo 35, Madiun	-7.62880	111.51019	5	
+Lapangan Mandala Krida	Sragen	-7.43306	110.89431	5	
+TK Kristen Petra 10	Jalan Raya Darmo Harapan PF/2,Tandes Kidul,Sukomanunggal, Surabaya	-7.27415	112.69003	5	
+Agen es Kristal	Jalan Stadion 3 9, Sidoarjo	-7.43865	112.72794	5	
+Gereja Kristen Jawi Wetan	Jl. Diponegoro No.40, Ngawi	-7.39411	111.45039	5	m
+Gereja Kristen Indonesia Masaran	Sragen	-7.46934	110.93159	5	m
+Pergudangan Satria Ecopark Bypass Krian km33 Balongbendo	Komp.industri Satria Ecopark, Jl. Bypass krian km33, Balongb, Sidoarjo	-7.40875	112.54813	5	
+Yayasan Panti Asuhan Kristen	Jl. Kampar No.6, Malang Kota	-7.96253	112.63824	5	
+Toko Yamaha Maryo Kriwil	Jalan Mastrip 10, Madiun Kota	-7.63255	111.53274	5	
+Masjid Kriyan	Pasuruan	-7.63404	112.78456	5	m
+Anomz Multimedia krisak	Jl. Wonogiri - Sukoharjo No.20	-7.79472	110.90180	5	
+Gereja Kristen Orthodox Paroki Malaikat Rafael	Jalan Mojopahit 49, Mojokerto	-7.63455	112.31937	5	
+WOM Finance Krian	Mandiri Residence 15, Sidoarjo	-7.42038	112.58617	5	
+GPT Kristus Bintang Fajar	Jalan Petemon 3 2, Surabaya	-7.26310	112.72071	5	
+Sasana Kridha Surya Kencana	Jl. Sersan KKO Usman, Kediri Kota	-7.80459	112.02168	5	
+Simpang Lima Krian	Jl. Raya Krian No.18, Sidoarjo	-7.41079	112.57852	5	
+Gereja Kristen Jawa	Wonogiri	-7.94615	111.05872	5	m
+Gereja Kristen Jawi Wetan	Jalan Panglima Sudirman 13, Madiun Kota	-7.63110	111.52425	5	m
+DKAC CBP KPP Kecamatan Krian	Jalan Imam Bonjol 34, Sidoarjo	-7.41143	112.57458	5	
+Graha Krida Praja	Jl. Di. Panjaitan, Madiun	-7.65092	111.53036	5	
+Pabrik Mesin Ice Tube Kristal, Ice Block Dan Cold Storage	jln. singorejo, kec. lawang, Malang	-7.83143	112.69724	5	
+Gereja Kristen Jawi Wetan	Ds Sindurejo Kunjang, Kediri Kabupaten	-7.66715	112.18385	5	m
+Pemakaman Kristen Jember	Jember	-8.17450	113.67670	5	
+Krisnajaya mebel	ganggang malang tanggulangin, Sidoarjo	-7.48642	112.81226	5	
+Gereja Kristen Jawa Cepu	Blora	-7.14364	111.59352	5	m
+Gereja Kristen Jawa Kerjo	Jalan Raya Sumberejo, Karanganyar	-7.53628	111.05923	5	m
+Klinik Krisna	Jl. Karangpilang No.49, Surabaya	-7.34320	112.68391	5	h
+Mie Ayam Kriting and Bakso Baru Jempol	Jl. Surya Utama, Surakarta	-7.55405	110.85546	5	f
+Rujak es krim tung tung p.dji	desa banaran rt.18 rw.02 kec.geger, Madiun	-7.73685	111.51569	5	f
+Percetakan new24 Krian	Sidoarjo	-7.39757	112.58070	5	
+Gereja Bethel Tabernakel Kristus Tabib Carat	Jl. Melikan Kejapanan, Pasuruan	-7.56277	112.68411	5	m
+Bakso Krikilan	Krikilan Rt 14 Rw 06 Driyorejo, Gresik	-7.37146	112.59504	5	
+Gereja Kristen Al Kitab Indonesia	Jalan Pakis Gunung II 9-A,Pakis,Sawahan, Jombang	-7.54823	112.23650	5	m
+Gereja Kristen Jawi Wetan	Jalan Panglima Sudirman 13, Madiun Kota	-7.60551	111.53017	5	m
+Balai Sidang Jemaat Kristus DI Kediri	Jalan Letjen Suprapto 3 2, Kediri	-7.82296	112.02819	5	m
+Sablon Kaos Krian	Sidoarjo	-7.39967	112.60580	5	
+Gereja Kristen Jawa Ngumbul Jeblog Karanganom	Dk Ngumbul, Todanan	-6.91280	111.25407	5	m
+Sambel Klotok Krian	Dsn. Ngaglik rt 4 rw 2 Sedengan Mijen - krian, Sidoarjo	-7.42721	112.58765	5	
+Es krim Clemot	Jl. Terusan Sulfat No.15A, Malang Kota	-7.96336	112.65562	5	f
+Cafe kripik	Jalan Randu Agung III 7, Surabaya	-7.22600	112.76316	5	c
+Balai Desa Krisik	Blitar	-7.96620	112.36585	5	
+Gereja Kristen Jawi Wetan Pastori	Jalan Kb Agung 1, Malang Kabupaten	-7.89745	112.67067	5	m
+GBT Kristus Sang Pamarta	Desa Kresek, Madiun	-7.61667	111.51701	5	m
+Gereja Kristus Tuhan	Jalan Raya 17, Banyuwangi	-8.44125	114.31956	5	m
+kantin Trias Sentosa Krian Plant	Sidoarjo	-7.38861	112.60880	5	f
+javina.kripik_belut	Jalan Dr Saharjo 3e, Kediri	-7.82602	111.99001	5	
+Agen Wahana Logistik Krian	Jalan Kyai Mojo 40, Sidoarjo	-7.41083	112.57860	5	
+Krido Taruno Winongo	Jl. Maudara Kel. Winongo, Madiun	-7.61850	111.51305	5	
+Aneka Kripik Jombang	Jl. Pemuda no : 204, Dusun plumpung, RT.02/RW.03, Jombang	-7.57864	112.15637	5	f
+Gereja Kristen Jawa Wonogiri Utara	Ds Gemantar, Wonogiri	-7.81573	110.92229	5	m
+Gereja Kristen Jambeyan Pepanthan Basan	Sragen	-7.49504	111.12354	5	m
+JKI Kristus Gembala	Jl. Arjuna, Blitar	-8.16820	112.21698	5	m
+SD Kristen 1	Jl. Piere Tendean No.24, RT.02/RW.07, Grobogan	-7.08517	110.91637	5	
+Makam Kristen	Jl. Jaksa Agung Suprapto, Gresik	-7.16202	112.64864	5	
+Unit Kegiatan Kerohanian Kristen Trunojoyo Madura	Telang, Madura, Indonesia	-7.11278	112.72501	5	
+Siomay Kribo	Pujasera sebrang Polinema, Jl. Soekarno Hatta No.8A, Malang	-7.94711	112.61795	5	f
+Sasana Krida Praja Pemkab Ponorogo	Jalan Aloon-aloon Utara, Ponorogo	-7.86620	111.49071	5	
+Es Krim Canda	Jl. PosKamling No. 01 Cumpleng, Brengkok, Brondong, Lamongan	-6.89801	112.23669	5	f
+KRI Sahabat Sehat	Jalan Raya Lesti 34, Malang Kabupaten	-8.11408	112.73824	5	
+Gereja Kristen Jawa Randublatung	Jalan Branjangan, Blora	-6.96110	111.40318	5	m
+Gereja BBI Kristus Penebus	Jalan Dukuh Kupang Timur VI 50-51, Pakis,Sawahan, Surabaya	-7.28282	112.71655	5	m
+Es krim tung tung	Surabaya	-7.30161	112.77419	5	f
+Bank BNI Cabang Krian	Krian, Sidoarjo	-7.43915	112.61855	5	
+Agen Milagros Krian	Jl.Kyai Mojo 55 (Apotek Jeruk Farma) Krian, Sidoarjo	-7.41742	112.58328	5	h
+Kri 591 Surabaya	Surabaya	-7.19539	112.74160	5	
+CV Titi Steel Toko Besi Krian, Sidoarjo	Jl. Gubernur Sunandar Prijosoedarmo No.18, Sidoarjo	-7.40320	112.57785	5	
+GBT Kristus Gembala Agung	Jl. Bratang Gede No.135, Surabaya	-7.29834	112.75470	5	m
+Es Kristal DPK Kamulan	Trenggalek	-8.09819	111.81995	5	f
+Bandeng crispy kriuk	Jalan Raya Buncitan 141, Sidoarjo	-7.39746	112.79256	5	
+SMP Kristen YBPk Peniwen	Malang Kabupaten	-8.10883	112.47308	5	
+Taman Krida Sukarno Hatta	Jalan sukarno hatta, Jombang	-7.56861	112.33511	5	
+Warkop Krispatih	Jl Prumpon Rt6 Rw2, Sidoarjo	-7.40693	112.68061	5	c
+Gereja Kristen Jawi Wetan	Jalan Gereja 34, Kediri	-7.82661	112.02174	5	m
+Gereja Kristen Injili Nusantara	Jalan Taman Dieng I 1, Malang	-7.97084	112.60310	5	m
+Gereja Kristen Kalam Allah Indonesia	Jalan Petemon II/54,Petemon,Sawahan, Surabaya	-7.26324	112.72237	5	m
+Gereja Kristen Injili Nusantara	Jalan Taman Dieng I 1, Malang	-7.97197	112.60761	5	m
+TK Kristen Petra 5	Jalan Galaxi Klampis Asri Utara I 1A, Surabaya	-7.29137	112.78922	5	
+D kriuk fried chicken ngronggo	Jl. Kapten Tendean No.12, Kediri Kota	-7.84784	112.03003	5	f
+Notaris Ita Kristina	Kawi St No.23, Malang Kota	-7.97820	112.62363	5	
+Kribo Ponsel	Jl. Kenari Sel, Surabaya	-7.26517	112.66695	5	
+Gereja Kristus Tuhan	Jl. Pahlawan Trip No.4, Malang Kota	-7.96793	112.62238	5	m
+GBT Kristus Penolong	Unnamed Road, Banyuwangi	-8.41545	114.19379	5	m
+Gereja Kristus Tuhan Jemaat II	Jalan Kalimantan 48, Malang Kota	-7.99119	112.62499	5	m
+Kopi Selir Krian	Jalan Gubernur Sunandar Krian, Sidoarjo	-7.40080	112.57777	5	c
+KRISNA Collection	Dusun.cengkirejo, RT.01/RW.01, Kediri Kabupaten	-7.69806	112.08971	5	
+SD Kristen Petra	Jalan Medang Kamulan 37, Kediri Kota	-7.80746	112.01611	5	
+PT. Kridho Yakti Bangun	Jl. Kertanegara No.77, Malang Kabupaten	-8.00373	112.76384	5	
+Gereja Kristen Injil Nusantara Nafirizion	Jalan Kebonsari Gang Manunggal Tirto 8, Surabaya	-7.32797	112.71576	5	m
+Ayam Kentucky Krispi	Jl. Gn. Anyar Tengah No.41, Surabaya	-7.34043	112.78047	5	f
+Lapangan Kridha Muda Sawo 1	Karanganyar	-7.55612	110.87199	5	

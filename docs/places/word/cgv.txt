@@ -1,0 +1,13 @@
+CGV Cinemas Blitar Square	Jl. Merdeka No.6-7, Blitar	-8.09895	112.16672	9	
+CGV Cinemas Icon Gresik Mall	Jalan Dr Wahidin S H 714, Gresik	-7.16619	112.60148	9	
+CGV Cinemas BG Junction	BG Junction, Jl. Bubutan No.1-7 9th Floor, Surabaya	-7.25495	112.73359	9	
+CGV Cinemas Kediri Mall	Kediri Mall, Jl. Hayam Wuruk No.46	-7.81573	112.01930	9	
+CGV Wijaya Kusuma	Jl. Basuki Rahmad No.24, Probolinggo Kota	-7.74712	113.22689	9	
+CGV Cinemas Lawu Plaza	Plaza Lawu Jl. Pahlawan No.47 Lt 3, Madiun	-7.62683	111.52030	9	
+CGV Cinemas Maspion	Maspion Square, Jl. Ahmad Yani No.73 1st Floor, Surabaya	-7.31589	112.73642	9	
+CGV Cinemas	Marvell City, Lt. 3, Surabaya	-7.28922	112.74587	9	
+CGV Cinemas	Sunrise Mall, Jl. Benteng Pancasila No.9 Lt. 2, Mojokerto Kota	-7.47046	112.44341	9	
+CGV Cinemas	Jl. Terusan Dieng No.32, Malang Kota	-7.97355	112.61179	9	
+CGV Marvell City	Marvell City Mall, Jl. Ngagel No.123 2nd floor, Surabaya	-7.28984	112.74624	8	
+CGV Cinemas Jember	Jl. Hayam Wuruk 50 - 58, Jember	-8.18314	113.66306	7	
+Bioskop CGV Probolinggo	Jalan Basuki Rahmat 24, Probolinggo	-7.74704	113.22690	7	

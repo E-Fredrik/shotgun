@@ -1,0 +1,56 @@
+Galeri UPT Pelatihan Koperasi dan UKM Provinsi Jawa Timur	Jl. Ki Ageng Gribig, Malang Kota	-7.98183	112.67347	9	
+Sentra UKM MERR Surabaya	Jalan DR. Ir. H. Soekarno, Surabaya	-7.30618	112.78061	9	f
+UKM TUBAN	Jalan Dr Wahidin Sudirohusodo 117, Tuban	-6.89385	112.03980	9	f
+Gedung UKM-ORMAWA Fakultas Ilmu Budaya Universitas Jember	Jl. Jawa 7 No.28Tegal, Jember	-8.16837	113.71755	9	
+Dinas Koperasi dan UKM Jatim	Jalan Raya Bandara Juanda 22, Sidoarjo	-7.38127	112.74187	9	
+Anugerah Mina lestari ukm bandeng asap	Malang, Jalan Gilimanuk 60	-7.95901	112.62698	9	
+Ukm Pasti Psdku Polinema Kediri	Jl. Lingkar Maskumambang No.1, Kediri Kota	-7.80139	111.98047	9	
+UKM Penalaran Universitas Airlangga	Student Center Kampus C Universitas Airlangga R.302 Jalan Mu, Surabaya	-7.26448	112.78387	9	
+UKM Elok Mekar Sari	Jalan Semolowaru Elok 25, Surabaya	-7.30640	112.77508	9	
+Sentra UKM MERR Surabaya	Jalan DR. Ir. H. Soekarno, Surabaya	-7.28177	112.78059	9	f
+UKM PC Amik Taruna Probolinggo	Jalan Raya Leces A/3, Probolinggo	-7.84681	113.22938	8	
+Depo Mesin UKM	Jl. KH. Moh. Rowi, Malang Kota	-7.99308	112.65478	8	
+Lembaga Pengembangan Kemasan UKM Indonesia	GEDUNG RUMAH BESAR KEMASAN, Amandipa Garden No.B1 - B3, Mojokerto Kabupaten	-7.53369	112.46375	8	
+Pondok Mie UKM	Jalan P B Sudirman 12, Jember	-8.25596	113.43523	8	f
+ukmrohisti	Jalan Jenderal Ahmad Yani 80, Banyuwangi	-8.21959	114.36909	8	
+UKM Punggul	Desa Punggul - Gedangan - Sidoarjo	-7.39907	112.73186	8	
+Dinas Koperasi, UKM dan Tenaga Kerja Kota Blitar	Jalan Imam Bonjol 85, Blitar	-8.09323	112.18330	8	
+UKM Punggul	Desa Punggul - Gedangan - Sidoarjo	-7.40398	112.74463	8	
+Zona UKM	Jalan Raya Pesona 4, Sidoarjo	-7.33285	112.78183	8	
+UKM Selam UHT DC	Jalan Arief Rahman Hakim 150, Surabaya	-7.29029	112.78431	7	
+Dinkopnaker Ukm	Jalan Bhayangkara 42, Mojokerto	-7.47208	112.43975	7	
+Galeri UKM Jawa Timur	juanda, Sidoarjo	-7.38109	112.74152	7	
+Dinas Koperasi UKM Kabupaten Grobogan	Jalan Dr. Sutomo 8, Grobogan	-7.09877	110.91460	7	
+UKM Universitas Brawijaya	Gedung Rusunawa UKM UB, Malang	-7.95213	112.61626	7	
+Konsultan Ukm	Perumahan Brawijaya Cefila Indah W-22, Kecamatan Banyuwangi	-8.23702	114.35018	7	
+Kantor Dinas Koperasi dan UKM Kota Surabaya	Surabaya	-7.25658	112.73753	7	
+Ukm Psrm Simo Budi Utomo Unmuh Ponorogo	jl. budi utomo, Ponorogo	-7.86418	111.49577	7	f
+UKM Teater Mbureng	Jl. Irian Jaya No.55, Jombang	-7.61019	112.23677	6	
+UKM ASC UM	Kompleks Masjid Al-Hikmah, Universitas Negeri Malang, Jl. Se	-7.96184	112.61702	6	
+Dinas Koperasi UKM dan Tenaga Kerja Kota Blitar	Jl. Jawa No.64, Blitar	-8.10843	112.17052	6	
+Oven Gas Ukm Jombang	Sumberagung, Jombang	-7.66310	112.23586	6	
+Aula UKM UM	Jalan Surabaya, Malang Kota	-7.96547	112.62034	6	
+De Ka Fei "Cafe UKM Jombang"	Jalan Tanjung 15, Jombang	-7.55404	112.21870	6	c
+Kemasan UKM	Jalan I R Rais 102, Malang	-7.98369	112.62005	6	
+UKM Bola Voli UNAIR	GOR Kampus C UNAIR, Surabaya	-7.26448	112.78387	6	
+UKM Bola Voli UNAIR	GOR Kampus C UNAIR, Surabaya	-7.27005	112.78300	6	
+Ukm Fip Pena	Jl. Raya Telang, Kecamatan Kamal, Kabupaten Bangkalan, Madur	-7.12528	112.71587	6	
+kawasan wisata & UKM Tanggulangin	tanggulangin, Sidoarjo	-7.49976	112.69203	6	
+De Ka Fei "Cafe UKM Jombang"	Jalan Tanjung 15, Jombang	-7.52813	112.23676	6	c
+UKM Kesenian Universitas Jember	Jl Kalimantan 1 No 1 Kampus Tegal Boto UNEJ, Jember	-8.16216	113.71466	6	
+Ukm Band (Stie Perbanas Surabaya)	Jalan Nginden Semolo 34, Surabaya	-7.29942	112.76459	6	
+Bisnis Ukm Sidoarjo-Surabaya	Jalan Perum Heaven Land Park 16, Sidoarjo	-7.45597	112.72334	5	
+UKM Ihfadz UTM	Jalan Raya Pedeng 2, Bangkalan	-7.12430	112.71320	5	
+UKMK St.Paulus Unitomo	Jalan Semolowaru 84, Surabaya	-7.30046	112.77567	5	m
+UKM Blora	Jalan Doktor Sutomo 14, Blora	-6.96935	111.42168	5	
+UKM Arjuna18	Jalan Arjuna 14, Batu	-7.90255	112.58251	5	
+Kemasan UKM Murah	Griya Permata Gedangan F3 No.10-12, Sidoarjo	-7.45389	112.71999	5	
+UKM Bangkit	Jl. Dr. Wahidin Sudirohusodo, Tuban	-6.88216	112.04699	5	p
+UKM Penalaran Universitas Airlangga	Student Center Kampus C Universitas Airlangga R.302 Jalan Mu, Surabaya	-7.26428	112.77725	5	
+Ukm Musik Ubhara Surabaya	Jalan Ahmad Yani 116, Surabaya	-7.32508	112.73113	5	
+UKM Musik "Gudang Production" UMJ	Jalan Karimata 49, Jember	-8.17599	113.71765	5	
+UKM Rumpun Seni STIA Malang	Jalan Baiduri Bulan 40, Malang	-7.93260	112.60437	5	
+UKM Pasuruan	Jalan R A Kartini 293, Pasuruan	-7.64088	112.90981	5	
+Kedai UKM	Jalan Jeruk 1A, Probolinggo Kota	-7.80260	113.20683	5	f
+Mesin UKM Garuda	Jl. H. Abdul Majid no. 107B Pakisjajar, Pakis, Malang	-7.95619	112.72652	5	
+Nasi Lengko Ketoprak Jakarta Belakang UKM UB	Jalan Panjaitan Gg 19, Malang Kota	-7.95292	112.61658	5	f

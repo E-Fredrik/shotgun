@@ -1,0 +1,17 @@
+HKBP Manyar Ressort	Jl. Manyar Kertoarjo IV No.2, RT.007/RW.11, Surabaya	-7.27730	112.76524	9	m
+HKBP Sidoarjo Lutheran Church	Jalan Pahlawan VII, Sidoarjo	-7.45068	112.70947	9	m
+HKBP Banyuwangi Lutheran Church	Jl. Letkol I Gusti Ngurah Rai No.18, Banyuwangi	-8.21934	114.37055	9	m
+Gereja HKBP Tandes	Jalan Gadel Sari Praja, Surabaya	-7.26941	112.67282	9	m
+Gereja HKBP Surakarta	Jalan Ir. Sutami 88, Surakarta	-7.56352	110.85425	9	m
+HKBP Surabaya	Jalan Kedondong 10, Surabaya	-7.27219	112.73792	9	m
+Sekolah Minggu HKBP Malang	Jalan Bromo 38, Malang Kota	-7.97441	112.62718	9	m
+Gereja HKBP-Jember	Jalan Karimata, Jember	-8.17745	113.71586	9	m
+Gereja HKBP WARU	Bumi Perkemahan, Sidoarjo	-7.39158	112.77001	9	m
+HKBP Tanjung Perak Lutheran Church	Jl. Tanjung Sadari No.84b, Surabaya	-7.22545	112.72475	9	m
+HKBP Dukuh Kupang Lutheran Church	Jl. Dukuh Kupang Barat I No.231, Surabaya	-7.28633	112.70965	9	m
+HKBP Ujung Lutheran Church	Jl. Wonosari Besar No.1C, Surabaya	-7.21275	112.75333	7	m
+HKBP Distrik XVII Indonesia Bagian Timur	Jalan Kedondong 10, Surabaya	-7.27194	112.73785	6	
+HKBP Majapahit Mojokerto Lutheran Church	Mojokerto Kabupaten	-7.44489	112.45110	6	m
+HKBP Pogot Lutheran Church	Jl. Sidotopo Wetan Indah II No.62, Surabaya	-7.22977	112.75988	5	m
+Gereja HKBP Belitang	Jalan Raya Bedilan Bedilan Belitang, Gresik	-7.14073	112.62531	5	m
+Gereja HKBP Jember	Jalan Karimata, Jember	-8.17272	113.71991	5	m

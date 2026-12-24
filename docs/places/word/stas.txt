@@ -1,0 +1,348 @@
+Apotek Stasiun	Jl. Mojopahit No.51C, RT.01/RW.04, Rembang	-6.70926	111.34158	9	h
+Stasiun Kereta Api Bojonegoro	Jl. Gajahmada Sukorejo, Bojonegoro	-7.16431	111.88679	9	
+Stasiun Rogojampi	Banyuwangi	-8.30480	114.29254	9	
+Stasiun Cepu	Blora	-7.15447	111.59068	9	
+Wizzmie Stasiun Kota Surabaya	Jl. St. Kota No.4, Surabaya	-7.24255	112.74502	9	f
+Stasiun Malang	Jl. Trunojoyo No.10, RW.3, Malang Kota	-7.97755	112.63712	9	
+BAKSO SOLO stasiun	Jl. Bhayangkara No.6, Mojokerto	-7.47191	112.43252	9	f
+Stasiun Arjasa	Jl. Supriyadi, Jember	-8.12948	113.74277	9	
+Stasiun Malang Kotalama	Ciptomulyo, Malang, Indonesia	-7.99480	112.63239	9	
+Stasiun Gedangan (disambiguasi)	Sidoarjo	-7.38889	112.72900	9	
+Bakso Stasiun	Jalan KH Mas Mansyur No.48, Probolinggo	-7.74326	113.21632	9	f
+Stasiun Wonokromo	Surabaya	-7.30188	112.73911	9	
+Stasiun Kalisetail	Jl. Raya Kalisetail No.11, Banyuwangi	-8.30293	114.13977	9	
+Stasiun Blimbing (Jawa Timur)	Blimbing, Malang	-7.93990	112.64478	9	
+Stasiun Kradenan	Grobogan	-7.15003	111.14500	9	
+Stasiun Tobo	Bojonegoro	-7.17240	111.65516	9	
+Stasiun Tulangan	Sidoarjo	-7.46574	112.65099	9	
+Stasiun Ngrombo	Grobogan	-7.14522	110.90083	9	
+Stasiun Randublatung	Blora	-7.19230	111.39799	9	
+Stasiun Krian	Sidoarjo	-7.41000	112.58601	9	
+Stasiun Pasuruan	Pasuruan	-7.63792	112.91000	9	
+Stasiun Probolinggo	Probolinggo	-7.74295	113.21600	9	
+Stasiun Sidoarjo	Sidoarjo	-7.45689	112.71266	9	
+Stasiun Tanggul	Jember	-8.16273	113.44829	9	
+Stasiun Karangasem	Banyuwangi	-8.22291	114.34100	9	
+Stasiun Kepanjen	Malang	-8.13199	112.57319	9	
+Stasiun Palur	Karanganyar	-7.56806	110.87500	9	
+Stasiun Sepanjang	Sidoarjo	-7.34728	112.69772	9	
+Stasiun Keteta Api Pasar Turi Surabaya	Cfc Stasiun Pasar Turi, Jalan Babadan 2A, Surabaya	-7.24845	112.73115	9	
+Stasiun Madiun	Jalan Kompol Sunaryo 6A, Madiun	-7.61889	111.52483	9	
+Stasiun Tanggulangin	Sidoarjo	-7.50683	112.70811	9	
+Stasiun Blitar	Jl Mastrip, Blitar	-8.10127	112.16277	9	
+Stasiun Waru	Sidoarjo	-7.35264	112.72932	9	
+Stasiun Banyuwangi Baru	stasiun temu guruh, Banyuwangi	-8.14122	114.39731	9	
+Stasiun Wilangan	Nganjuk	-7.56115	111.80375	9	
+Stasiun Mangli	Jember	-8.19111	113.64799	9	
+Stasiun Nganjuk	Nganjuk	-7.60027	111.90263	9	
+Stasiun 72 Cafe	Jl. Cempaka, Probolinggo	-7.75152	113.20420	9	c
+Stasiun Kereta Api Babat - Jawa Timur Indonesia	Lamongan	-7.10624	112.16833	9	
+Stasiun Gundih	Grobogan	-7.21876	110.89993	9	
+Stasiun Sumberpucung	Sumberpucung, Malang Kabupaten	-8.15830	112.47842	9	
+Faris Sambelan Stasiun	Jl. Ir. Anwari, RT.13/RW.05, Sidoarjo	-7.34675	112.69770	9	f
+Angkringan Stasion Pagotan	Jl. Desa Pagotan, RT.01/RW.01, Madiun	-7.70477	111.53902	9	c
+Stasiun Coffe88	Jalan Raya Ngantru No.4 Ngantru, Tulungagung	-8.01068	111.92758	9	c
+Gereja Katolik St. Theresia Stasi Sukoreno	Jl. Argopuro No.107, Jember	-8.25090	113.38891	9	m
+Stasiun Kereta Api Jombang	Jl. Basuki Rahmad No.1, Jombang	-7.55792	112.23348	9	
+pasar stasiun ponorogo	Jl. Soekarno Hatta No.261-273, Ponorogo	-7.86168	111.46923	9	s
+Stasiun Kediri	Kediri	-7.81696	112.01561	9	
+BMKG Stasiun Meteorologi Tuban	Tuban	-6.82315	111.97471	9	
+Eks Stasiun Madiun Pasar	Jl. Panglima Sudirman No.166, Madiun Kota	-7.63073	111.52126	9	
+Gereja Katolik Stasi Maria Immaculata, Telang	Jl. Raya Kamal, Bangkalan	-7.12912	112.71332	9	m
+Stasiun Kereta Kalibaru	Banyuwangi	-8.28896	113.98427	9	
+Stasiun Saradan	Madiun	-7.54751	111.73204	9	
+Stasiun Ketapang Dua	Banyuwangi	-8.13981	114.39710	9	
+Gereja Katolik Stasi Santa Maria Assumpta, Caruban	Jl. Raya Madiun - Surabaya No.70	-7.54904	111.66657	9	m
+Stasiun Ban Tegowanu Wetan	Jl semarang purwodadi tegowanu wetan, Jombang	-7.55282	112.33945	9	
+BRP Cellular Stasiun	Jl. Pangeran Antasari No.22, Tulungagung	-8.06412	111.90436	9	
+Nasi Pecel Stasiun Mbak Tini Selo	Jl. Dr. Sutomo No.7, Madiun	-7.62019	111.52451	9	f
+Stasiun Kopi	Jl. Raya Batuwarno - Karangtengah, Wonogiri	-8.01131	111.06860	9	c
+Mie Gacoan Stasiun Kota Malang	Jl. Ronggo Warsito No.27, Malang Kota	-7.97590	112.63622	9	f
+Peron 1 Stasiun Besar Malang	Jl. Trunojoyo, Malang	-7.97785	112.63724	8	
+Stasiun Leces	Jl. Raya Leces, Probolinggo	-7.84644	113.22915	8	
+Stasiun Kereta Api Kalisat	Jl. Cokroaminoto, Jember	-8.12691	113.81225	8	
+Warkop Stasiun	Jl. Stasiun, Kediri Kabupaten	-7.89905	111.98940	8	c
+Stasiun Randuagung Lumajang	Randuagung Lumajang	-8.06989	113.30516	8	
+Stasiun kereta api Mbarat	Magetan	-7.56271	111.45140	8	
+Stasiun kopi kamal	Jl. Trunojoyo No.19, Bangkalan	-7.15789	112.71808	8	c
+Warung Sate Stasiun	Jalan Raya, Banyuwangi	-8.28889	113.98401	8	f
+Roti'O - Stasiun Malang	Jl. Trunojoyo No.10, Malang Kota	-7.97798	112.63712	8	f
+Pecel Garuda 2 Stasiun Kertosono	Jalan Gatot Subroto, Nganjuk	-7.59124	112.10256	8	f
+Bakso Derogab stasiun wonogiri	Jl. Manyar II, Wonogiri	-7.81596	110.92206	8	f
+Roti O Stasiun Jombang	Jl. Basuki Rahmad No.1, Jombang	-7.55791	112.23330	8	f
+Mbok Giyah Rujak Cingur Selatan Stasiun Ngebruk	Jl. St. Ngebruk, Malang Kabupaten	-8.15385	112.51562	8	f
+Warung Gaul Antiex Stasiun	Jl. Kompol Sunaryo No.12, Madiun Kota	-7.61930	111.52437	8	f
+Stasiun Tulungagung	Jalan P Antasari 15, Tulungagung	-8.06312	111.90461	8	
+Stasiun Solo Jebres	Jebres, Surakarta	-7.56101	110.85162	8	
+Stasiun Gundih	stasiun gundih. kec geyer, Grobogan	-7.21915	110.90411	8	
+Wingstop Stasiun Malang	Stasiun Malang, Jl. Trunojoyo No.10, Kiduldalem, Kec. Klojen, Kota Malang	-7.97792	112.63715	8	
+Stasiun Wlingi	Blitar	-8.08807	112.32018	8	
+Stasiun Mojokerto	Jl. Bhayangkara, Mojokerto	-7.47225	112.43409	8	
+Stasiun Bebek 2	Jl. Raya Dandong Srengat, Blitar	-8.06500	112.07713	8	f
+Stasiun Tandes	Surabaya	-7.25886	112.68700	8	
+Stasiun Boharan	Sidoarjo	-7.38793	112.61964	8	
+Stasiun Kedinding	Sidoarjo	-7.43702	112.55299	8	
+Stasiun Geneng	Ngawi	-7.49801	111.41857	8	
+Stasiun Peterongan	Jombang	-7.54194	112.27901	8	
+Stasiun Papar	Kediri	-7.69750	112.07899	8	
+Stasiun Kebonromo	Sragen	-7.41913	111.06396	8	
+Stasiun Jambon	Grobogan	-7.15032	111.00999	8	
+Stasiun Bagor	Nganjuk	-7.57167	111.85300	8	
+Stasiun Singosari	Malang	-7.89694	112.66499	8	
+Stasiun Cerme	Gresik	-7.22435	112.57076	8	
+Stasiun Pucuk	Lamongan	-7.09752	112.26985	8	
+Stasiun Kalimas	Surabaya	-7.21975	112.73508	8	
+Stasiun Sidotopo	Surabaya	-7.23639	112.75600	8	
+Stasiun Minggiran	Kediri	-7.72811	112.05701	8	
+Stasiun Jatiroto	Lumajang	-8.12330	113.36411	8	
+Stasiun Minggiran	Kediri	-7.72189	112.06319	8	
+Stasiun Babadan	Madiun	-7.58694	111.58900	8	
+Stasiun Kesamben	Blitar Kabupaten	-8.14917	112.36401	8	
+Stasiun Kemiri	Kebakkramat, Karanganyar	-7.53437	110.90152	8	
+Stasiun Curahmalang	Jombang	-7.48477	112.36828	8	
+Stasiun Mujur	Lumajang	-8.21975	113.15781	8	
+Stasiun Sembung	Jombang	-7.58267	112.16710	8	
+Stasiun Sragen	Sragen	-7.42917	111.01784	8	
+Stasiun Paron	Ngawi	-7.44192	111.38575	8	
+Stasiun Sumberrejo	Bojonegoro	-7.17772	112.00201	8	
+Stasiun Babat	Lamongan	-7.10635	112.16882	8	
+Stasiun Sukomoro	Jl. Surabaya Sukomoro, Nganjuk	-7.60250	111.94260	8	
+Stasiun Walikukun	Ngawi	-7.39827	111.21700	8	
+Stasiun Benowo	Surabaya	-7.23401	112.61501	8	
+Stasiun Pohgajih	Pohgajih	-8.15702	112.42015	8	
+Stasiun Tempeh	Lumajang	-8.19905	113.17503	8	
+Stasiun Ngujang	Tulungagung	-8.01053	111.92708	8	
+Stasiun Sumbergempol	Tulungagung	-8.08239	111.94501	8	
+Stasiun Rejotangan	Tulungagung	-8.12101	112.08117	8	
+Stasiun Ngadiluwih	Kediri Kabupaten	-7.89842	111.98803	8	
+Soto Lamongan Stasiun Rambipuji	Jl. Dharmawangsa No.12a, Jember	-8.20363	113.61393	8	f
+Stasiun Sulur	Grobogan	-7.17404	111.22271	8	
+Stasiun Kereta Api Glenmore	Banyuwangi	-8.29964	114.04946	8	
+Stasiun Pasar Turi Surabaya	Jl.Pasar Turi, Surabaya	-7.24009	112.62693	8	
+Stasiun Sukorejo	Pasuruan	-7.71944	112.72355	8	
+Stasiun Rambipuji	Jalan Dharmawangsa 184, Jember	-8.19922	113.62746	8	
+Stasiun Kedungbanteng	Sragen	-7.35522	111.11684	8	
+Stasiun Kedungbanteng	Sragen	-7.40514	111.11710	8	
+Stasiun Gununggangsir	Pasuruan	-7.58472	112.72501	8	
+Stasiun Purwoasri	Kediri Kabupaten	-7.64741	112.10001	8	
+Perum Damri Stasiun Ponorogo	Jalan Jend. Sudirman, Ponorogo	-7.87274	111.46407	8	c
+Stasiun Panunggalan	Grobogan	-7.15275	111.06062	8	
+Stasiun Kalitidu	Bojonegoro	-7.13165	111.76804	8	
+Stasiun Indro	Gresik	-7.17667	112.66399	8	
+Stasiun Gembong	Lamongan	-7.10222	112.22283	8	
+Stasiun Lawang	Malang	-7.83678	112.69778	8	
+Stasiun Pasirian	Lumajang	-8.21386	113.11575	8	
+Stasiun Masaran	Sragen	-7.46803	110.94789	8	
+Stasiun Banyuwangi	Banyuwangi	-8.21718	114.37572	8	
+Stasiun Kedunggalar	Ngawi	-7.41828	111.30660	8	
+Stasiun Wonokerto	Pasuruan	-7.66200	112.75510	8	
+Stasiun Barat	Magetan	-7.56214	111.45097	8	
+Stasiun Grompol	Sragen	-7.49424	110.92767	8	
+Stasiun Pakisaji	Malang	-8.06928	112.59851	8	
+Stasiun Ledokombo	Jember	-8.14059	113.87563	8	
+Stasiun Ledokombo	Ledokombo	-8.14100	113.87508	8	
+Stasiun Singojuruh	Banyuwangi	-8.30652	114.24069	8	
+Stasiun Kapuan	Blora	-7.18881	111.55499	8	
+Stasiun Benteng	Surabaya	-7.22113	112.74385	8	
+Stasiun Garahan	Jember	-8.22513	113.89600	8	
+Stasiun Cepu	Nganjuk	-7.59218	112.10053	8	
+Stasiun Surabayan	Lamongan	-7.09989	112.35543	8	
+D'stasiun Soto Lamongan-stasiun Tulungagung	Surakarta Hotel, Jalan Pangeran Antasari 50, Tulungagung	-8.05805	111.90430	8	
+Stasiun Sumobito	Jombang	-7.51952	112.33939	8	
+Stasiun Gresik	Gresik	-7.15278	112.65800	8	
+Stasiun Ranuyoso	Lumajang	-7.95437	113.23692	8	
+Stasiun Lempuyangan,Yogyakarta	Surabaya	-7.28222	112.77959	8	
+Stasiun Wadu	Blora	-7.19640	111.50000	8	
+Stasiun Sumberwadung	Banyuwangi	-8.30177	114.10538	8	
+Stasiun Sumlaran	Lamongan	-7.09373	112.32184	8	
+POP Hotel Stasiun Kota	Jl. Waspada No.58 - 60, Surabaya	-7.24122	112.74244	8	
+Stasiun Lumajang	Lumajang	-8.22917	113.30601	8	
+Stasiun Pagerwojo	Sidoarjo	-7.44192	112.71530	8	
+Stasiun Kanigoro	Kediri	-7.81696	112.01561	8	
+Stasiun Garut	Jember	-8.19097	113.64799	8	
+Stasiun Arjasa	Jember	-8.19097	113.64831	8	
+Stasiun Kanigoro	Jalan Stasiun, Madiun	-7.66131	111.53712	8	
+Stasiun Grobogan	Lumajang	-8.05108	113.23784	8	
+Bakso Dieng Stasiun	Jalan Mastrip, Blitar	-8.10037	112.16158	8	f
+Stasiun Yosowilangun	Lumajang	-8.23167	113.30901	8	
+Stasiun Kandangan	Surabaya	-7.25122	112.65820	8	
+Stasiun Malasan	Malasan-wetan	-7.88573	113.26022	8	
+Stasiun Sumberpucung	Malang	-7.99490	112.63300	8	
+SEWA MOTOR Stasiun Blimbing | Trans Wisata	Jl. St. Blimbing, Malang Kota	-7.94004	112.64496	8	
+Bakso Gong Stasiun Blitar	Jl. Mastrip No.89, Blitar	-8.10040	112.16246	8	f
+Stasiun KA Kota Mojokerto	Mojokerto	-7.47364	112.44519	8	
+Stasiun Kraksaan	Bondowoso	-7.91691	113.82941	8	
+Stasiun Gondanglegi	Malang	-8.13199	112.57319	8	
+Stasiun Purwodadi	Grobogan	-7.08354	110.91148	8	
+Stasiun Situbondo	Situbondo	-7.71400	113.99517	8	
+Stasiun Sukowono	Jember	-8.05891	113.83723	8	
+Stasiun Tuban	Lamongan	-7.10635	112.16882	8	
+Stasiun Grujugan	Bondowoso	-7.96935	113.82286	8	
+Stasiun Kotok	Jember	-8.12627	113.77900	8	
+Stasiun Mrawan		-8.27243	113.92680	8	
+Stasiun Ngebruk	Malang Kabupaten	-8.15184	112.51681	8	
+Stasiun Argopuro	Banyuwangi	-8.18352	114.36938	8	
+Stasiun Prajekan	Bondowoso	-7.80700	113.97680	8	
+Stasiun Temuguruh	Jl. Aruji Kartawinata, Banyuwangi	-8.30947	114.20181	8	
+Stasiun Slahung	Kediri	-7.81696	112.01561	8	
+Stasiun Grati	Pasuruan	-7.71744	113.01199	8	
+Stasiun Kereta Api Semut	Jalan Stasiun Kota 9, Surabaya	-7.24235	112.74332	8	
+Alfamart Stasiun Jombang	Jalan Basuki Rahmat 1, Jombang	-7.56080	112.22514	8	
+Stasiun Ngimbang	Banyuwangi	-8.21718	114.37572	8	
+Stasiun Ploso	Banyuwangi	-8.21718	114.37572	8	
+Stasiun kepanjen malang jawa timur indonesia	Plaza Araya, Malang	-7.97651	112.63064	8	
+Hotel O Central Madiun Near Stasiun Kota Madiun	Jl. Dr.Sutomo no. 27 A, Kel. Madiun Lor, Kec. Manguharjo, Ko	-7.62245	111.52424	8	
+Stasiun Kambangan	Banyuwangi	-8.21718	114.37572	7	
+Stasiun Kereta Api Babat - Jawa Timur Indonesia	Lamongan	-7.10104	112.17268	7	
+Stasiun Duduk	Gresik	-7.15464	112.52113	7	
+Stasiun Susuhan	Kediri Kabupaten	-7.77112	112.02599	7	
+Stasiun Lamongan	Jl. Lamongrejo, Lamongan	-7.11262	112.42021	7	
+Stasiun Kras	Kediri	-7.94881	111.96046	7	
+Stasiun Pagotan	Kediri	-7.81696	112.01561	7	
+Stasiun Malang Kota	Malang	-7.88526	112.60456	7	
+Soto Ayam Stasiun	Depan Stasiun Tulungagung	-8.06310	111.90430	7	f
+Depot Bening Stasiun Probolinggo	Jl. KH. Mas Mansyur No.48, Probolinggo	-7.74282	113.21820	7	f
+Cafe Stasiun Kopi	Krajan Patrang, Jember	-8.15152	113.71725	7	c
+Stasiun Lama Blora	Blora	-6.97101	111.42426	7	
+@stasiun gambir jakarta	Surabaya	-7.24317	112.74235	7	
+Stasiun Lama Blora	Blora	-6.97010	111.41753	7	
+Stasiun Bayeman	Probolinggo	-7.73460	113.11884	7	
+Stasiun Jetis (Ponorogo)	Kediri	-7.81696	112.01561	7	
+Stasiun Kereta Api Bangil	Jalan Stasiun Bangil 1, Pasuruan Kabupaten	-7.59928	112.77824	7	
+Stasiun Kebungson	Gresik	-7.16121	112.61907	7	
+Stasiun Radio Amatir (JZ 13 OFR) & (JZ 13 OFQ)	Terusan wijaya kusuma No.35, Malang	-7.94947	112.62976	7	
+Nasi Goreng Stasiun Blimbing	Jalan LA Sucipto 35, Malang	-7.94032	112.64502	7	f
+Stasiun Kopi 3.1 Sidoarjo	Jl. Stasiun No. 10 Sidoarjo	-7.45710	112.71394	7	c
+Stasiun Tandes	Jalan Raya Tandes, Surabaya	-7.26392	112.68974	7	
+Stasiun Lontong 10K	Jl. Raya Tenaru No.10, Dusun Gading, Tenaru, Kec. Driyorejo,, Kecamatan Driyorejo	-7.34990	112.62917	7	f
+Ruang Tunggu Stasiun	Stasiun Pasar Turi, Bubutan	-7.24813	112.73110	7	
+Surabaya Station • Stasiun Surabaya ~ #Oquarium	Jln. Stasiun Kota - Jln. Semut Madya Indah • Surabaya, Pabean Cantian	-7.24307	112.74072	7	
+Stasiun Rambipuji	Jl. Dharmawangsa No. 184, Jember	-8.20328	113.61443	7	
+Lapis Kukus Pahlawan Stasiun Gubeng	Tambaksari	-7.26599	112.75256	7	f
+Stasiun Surabaya Gubeng	Jl. Stasiun Gubeng, Surabaya	-7.26492	112.75246	7	
+Gado-gado Barokah cabang Stasiun	Jl. Sentot Prawirodirdjo, Kecamatan Kaliwates	-8.18119	113.68204	7	f
+Pecel Stasiun Babat	Stasiun Babat, Lamongan	-7.10672	112.16589	7	f
+Gereja Katolik Stasi Bintang Timur, Rogojampi	Jl. Ki Hajar Dewantara, Banyuwangi	-8.30436	114.29456	7	m
+Stasiun Caruban	Jl. St. No.5, Madiun	-7.55098	111.65591	7	
+Stasiun Saradan	Saradan, Madiun Kabupaten	-7.54659	111.75783	7	
+Stasiun Pasar Turi Surabaya	Surabaya	-7.25311	112.72266	7	
+Alfamart Stasiun Banyuwangi Kota	Banyuwangi City Train Station	-8.22280	114.34086	7	s
+Bebek Stasiun	Kios KAI, Jl. Dr. Sutomo No.5, Madiun	-7.61966	111.52444	7	f
+Wartel Stasiun KA Jember	Jl.. Wijaya Kusuma, Jember	-8.16472	113.70373	7	
+Gereja Katolik Stasi Maria Fatima Garum	Blitar	-8.07455	112.22614	7	m
+Stasiun Niaga	Jl. Gubeng Masjid Timur SGO No.4G, Surabaya	-7.26609	112.75594	7	
+Stasiun Klimatologi Karangploso	Jalan Zentana, Batu	-7.90097	112.59785	7	
+Kopi & Jadah Bakar Stasiun	Kompol Sunaryo, Madiun	-7.61920	111.52461	7	c
+Gereja Katolik Stasi Emmanuel, Muncar	Jl. Raya Sumberayu, Banyuwangi	-8.43573	114.31913	7	m
+Stasiun Tugu Yogyakarta	yogyakarta, Surabaya	-7.29547	112.70687	7	
+Stasiun Krikilan	Krikilan, Tegalharjo, Banyuwangi	-8.29611	114.02962	7	
+Stasiun Gizi Spesial	Jalan Soekarno Hatta, Malang Kota	-7.94326	112.62080	7	c
+Stasiun Kopi Balen	Bojonegoro	-7.19289	111.95924	7	c
+Stasiun Sumbergempol	Jalan Raya Tulungagung - Blitar	-8.19343	111.78716	7	
+Stasiun Malang Kotalama	Jalan Kolonel Sugiono 18, Malang	-8.00122	112.63351	7	
+Stasiun Ponorogo	Ponorogo	-7.86117	111.46918	7	
+Stasiun Hidroponik Sragen	Jalan Raya Sukodono 10, Sragen	-7.33125	110.96049	7	
+Stasiun Malang Kotalama	Jalan Kolonel Sugiono 18, Malang	-8.02308	112.62865	7	
+Stasiun Tugu Yogyakarta	yogyakarta, Surabaya	-7.29406	112.67606	7	
+Penyetan Stasiun Cepu Kota	Jalan Ngareng, Blora	-7.14154	111.59732	7	c
+Stasiunkopi	Jalan Jawa, Jember	-8.16944	113.71513	7	c
+Stasiun Baron	Jl. Raya Baron, Nganjuk	-7.60272	112.03906	7	
+Stasiun Plumpang	Tuban	-7.02289	112.10073	7	
+Stasiun Kereta Api Lawang	Malang	-7.82923	112.69846	7	
+Bengkel Radiator Karya Agung Jln Stasiun Ngadiluwih	Kediri	-7.89924	111.98988	7	
+Stasiun Baron	Nganjuk	-7.60545	112.01528	7	
+Stasiun Sumbergempol	Jalan Raya Tulungagung - Blitar	-8.17490	111.78537	7	
+Stasiun Kereta Api Lawang	Malang	-7.83675	112.69760	7	
+Stasiun Talun	Talun, Blitar	-8.09154	112.28860	7	
+Stasiun Jombang	Surabaya	-7.26653	112.74181	7	
+Stasiun Kereta Api Porong	Sidoarjo	-7.53829	112.70148	7	
+Kidul Stasiun Wlingi	Lingkungan Kampung Baru Beru Wlingi, Blitar	-8.08862	112.31954	7	
+Stasiun Klakah	Jalan Stasiun, Lumajang	-7.99419	113.24940	7	
+Stasiun Pasar Nguter	Nguter Stasiun Pasar Nguter, Sukoharjo	-7.74690	110.88716	7	
+Stasiun Pasar Senen Jakarta	Surabaya	-7.23022	112.74194	7	
+Stasiun Balong	Kediri	-7.81696	112.01561	7	
+Stasiun Doplang	Blora	-7.18294	111.28798	7	
+Stasiun Bagor Nganjuk	Ponorogo	-7.86655	111.46417	7	
+Warung Kopi Stasiun	Jalan Trunojoyo 10, Malang Kota	-7.97379	112.66075	7	c
+Stasiun Discotik Tunjungan Plaza	Surabaya	-7.26333	112.74059	7	
+Gereja Stasi Pakisaji	Malang Kabupaten	-8.06346	112.60072	7	m
+@stasiun City Bangilan	Tuban	-6.96572	111.71297	7	
+Stasiun Bangsalsari	Jember	-8.20294	113.53300	7	
+Stasiun Mojokerto	Sidoarjo	-7.45903	112.71169	7	
+Warung Nasi Pecel Tiara Stasiun	Jalan Stasiun No.8 Gilang, Lamongan	-7.10625	112.16815	7	f
+Stasiun Walikukun	Ngawi	-7.46287	111.40343	7	
+Stasiun Bangsal	Bondowoso	-7.91691	113.82941	7	
+Stasiun Sengon	Pasuruan	-7.75472	112.72401	7	
+StasiunTaktik	Jalan Gubeng Masjid 4g, Surabaya	-7.26549	112.75352	6	
+Executive Waiting Room Stasiun Pasar Turi	Surabaya	-7.24837	112.73085	6	
+Stasiun Ngunut	Tulungagung	-8.10248	112.01199	6	
+Gereja Katolik Stasi Rejosari	Gg. Gereja, Kudus	-6.75168	110.90963	6	m
+Gereja Katolik Stasi Santo Markus, Kalidahu	Kalidahu, Blitar	-8.23147	112.22198	6	m
+Reddoorz Syariah Near Stasiun Gubeng 2	Jalan Bronggalan II H 18, Surabaya	-7.25876	112.77235	6	
+Stasiun Banyuwangi Lama	Banyuwangi	-8.21717	114.37570	6	
+Stasiun lawas coffee	Jl. Suromenggolo Jl. Menur, Ponorogo	-7.86579	111.47824	6	c
+Tahu Campur Stasiun	Jl. St, Tulungagung	-8.10395	112.01209	6	f
+Stasiun Balung	Jember	-8.27646	113.53378	6	
+Stasiun Balung	Jember	-8.27759	113.53265	6	
+Bu Cipto Stasiun Lumajang	Jl. DR. Sutomo No.15, Lumajang	-8.12920	113.22289	6	f
+Stasiun Gebang	Jalan A.Yani,Sananwetan, Blitar	-8.10013	112.17831	6	c
+Bukan Stasiun Kopi	Situbondo	-7.71399	113.99637	6	c
+Stasiun Meteorologi Banyuwangi	Jalan Jaksa Agung Suprapto 152, Banyuwangi	-8.21499	114.35522	6	
+Gereja Katolik Stasi Santo Yohanes Randublatung	Jl. Diponegoro No.32, Blora	-7.20124	111.39257	6	m
+Stasiun Balong	Karangan, Balong, Ponorogo	-7.95779	111.43915	6	
+Stasiun Lamongan	Kesambi, Pucuk, Lamongan	-7.09974	112.24525	6	
+Stasiun Transmisi MNC Group Surabaya	Jl. Sambisari IIIA No.9, Surabaya	-7.27853	112.67850	6	
+Depot Gado Gado Barokah Stasiun	Jl. Wijaya Kusuma, Jember	-8.16625	113.70238	6	f
+Cafetaria Stasiun Sidoarjo	Sidoarjo	-7.45699	112.71301	6	c
+Depot Sumber Rejeki dpn stasiun Bojonegoro	Bojonegoro	-7.16409	111.88667	6	f
+Stasiun Kuliner Canditunggal	Jl. Wijaya Kusuma, Lamongan	-7.00621	112.41908	6	c
+Stasiun Kopi R	Jalan Mawar 89, Banyuwangi	-8.20561	114.35123	6	c
+Stasiun Kedung Banteng	Kedung Banteng, Magetan	-7.57238	111.46071	6	
+Info KA Stasiun Besar Malang by RF +444	Jl Trunojoyo, Malang	-7.97833	112.63789	6	
+Warung Pojok Stasiun Gubeng, Surabaya, Jawatimur	Surabaya	-7.24674	112.74734	6	f
+Stasiun KA Goprak	Stasiun Goprak, Unnamed Rd, Grobogan	-7.27293	110.89727	6	
+Gereja Katolik Stasi Ngadipuro	Blitar	-8.28740	112.23375	6	m
+Warung Stasiun Bebek	Jl.raya palengaan laok, Pamekasan	-7.04844	113.39574	6	
+Stasiun KA Panarukan	Situbondo	-7.69799	113.93526	6	
+Stasiun Kopi Sidoarjo	Jalan Stasiun 10, Sidoarjo	-7.41098	112.58469	5	c
+Pusat Oleh-Oleh Tulungagung - Intan Jaya Rambak Stasiun	Jl. Pangeran Antasari No.31, Tulungagung	-8.06425	111.90444	5	
+Stasiun Pekalongan	Pekalongan Jawa Tengah, Blora	-7.00084	111.31645	5	
+Apotek Stasiun Sehat	Jl. Raya Ngrayung No.58, Tuban	-7.02295	112.10011	5	h
+Solaria Stasiun Pasar Turi	Solaria Stasiun Kereta Api, Pasar Turi, Jl. Semarang Lt Dasa, Surabaya	-7.24870	112.73090	5	f
+Halte Stasiun Sidoarjo	Sidoarjo	-7.45757	112.71403	5	
+Stasiun Karanganyar	Jalan Stasiun 1, Surakarta	-7.59599	110.95049	5	
+Stasiun Kopi	Jl. Kalisari Timur No.20, Surabaya	-7.25826	112.79552	5	c
+Stasiun Tekaran	Wonogiri	-7.77673	110.89401	5	
+Stasiun Mesigit	Surabaya	-7.24223	112.72820	5	
+Stasiun Kereta Bondowoso	Jalan Veteran, Bondowoso	-7.91567	113.82837	5	
+Stasiun Ledokombo	Ledokombo, Jember	-8.13929	113.86264	5	
+Sego Pecel Stasiun	Lamongan	-7.10597	112.16862	5	f
+Stasiun Kereta Api Wonogiri	Wonogiri	-7.81288	110.92390	5	
+Musholla Stasiun Pasar Turi	St. Ps. Turi, Jl. Semarang No.1, Surabaya	-7.24863	112.73073	5	m
+Stasi Santa Maria diangkat ke surga	Jalan Raya, Ngawi	-7.41708	111.31124	5	m
+Sate Kambing Bu Anik Stasiun Puri	Jl. P. Sudirman No.52, Pati	-6.74971	111.02785	5	f
+Stasiun Blitar	Jl Mastrip, Blitar	-8.10000	112.14999	5	
+Stasiun Tarik	Jl. Desa Mergosari, Sidoarjo	-7.45922	112.51878	5	
+Stasiun Belimbing	Kecamatan Belimbing, Malang, Surabaya	-7.26670	112.75181	5	
+Percabangan Rel Stasiun Sidoarjo	PJL Rumah Sinyal B, Sidoarjo	-7.46618	112.71107	5	
+Stasi Santo Agustinus	Jalan Arif Rahman Hakim, Surabaya	-7.30069	112.78483	5	m
+Stasiun Ac	Malang	-7.89704	112.66640	5	
+Stasiun Herbal Blitar	Jl. Bungur Utara No.40, Blitar	-8.10068	112.15881	5	h
+Stasiun Kereta Api Sukomoro	Nganjuk	-7.60451	111.97119	5	
+Stasiun Laundry	Jalan Jaksa Agung Suprapto 159, Banyuwangi	-8.21532	114.35526	5	
+Stasiun Radio Amatir Indonesia	Awar-awar RT. 01/RW. 02, Mancon, Wilangan, Nganjuk	-7.56114	111.82482	5	s
+Stasiun Kereta Api Lawang	Jalan Trikora, Malang Kabupaten	-7.84025	112.67502	5	
+Stasiun Kereta Api Sumberpucung	Malang Kabupaten	-8.16188	112.46433	5	
+Stasiun.florist	Lumajang	-8.12839	113.22324	5	
+Warkop Stasiun Gedangan	Jalan Raya KH Mukmin, Sidoarjo	-7.38989	112.72727	5	c
+Stasiun 629 Cafe - Bistro - Galery Craft	jl.P. Antasari, Tulungagung	-8.06402	111.90446	5	c
+Stasiun Meteorologi Maritim Perak II Surabaya	Jl. Kalimas Baru No.97B, Surabaya	-7.20525	112.73543	5	
+Stasiun Kereta Api Kertosono	Nganjuk	-7.59195	112.10086	5	
+Stasiun Snack Nganjuk	Jalan Perumahan Gunung Asri Blok A F/6, Nganjuk	-7.60000	111.91701	5	f
+Warung Pecel Stasiun Babat	Babat, Lamongan	-7.10075	112.40411	5	f
+Pusat Reservasi Tiket Stasiun Surabaya Gubeng	Stasiun Surabaya Gubeng	-7.26539	112.75274	5	
+Stasiun Kapas Bojonegoro	Jalan Raya Kapas, Bojonegoro	-7.19781	111.93055	5	
+Stasiun Ngrombo Daop IV	Jalan Depok, Grobogan	-7.09163	110.91506	5	
+Stasiun Transmisi Transtv Magetan	Jl. Raya Sarangan, Magetan	-7.67108	111.23974	5	
+Stasiun Kereta Api Cepu	Jalan Diponegoro 87, Bojonegoro	-7.15606	111.61481	5	
+Parkiran Motor Stasiun Madiun	Jalan Kompol Sunaryo 6, Madiun Kota	-7.61914	111.52454	5	p

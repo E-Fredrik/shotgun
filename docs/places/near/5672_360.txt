@@ -1,0 +1,27 @@
+Pasar Branta	Jalan Raya Branta, Pamekasan	-7.21768	113.44858	9	f
+Shafira Tour & Travel	Jl. Pelabuhan No.1, Pamekasan	-7.21709	113.45045	8	
+Kantor Pos Tlanakan	Jl. Raya Ambat, Pamekasan	-7.21864	113.44663	8	
+SMP Tlanakan	JL. Tlanakan, Pamekasan	-7.21397	113.45795	8	
+Puskesmas Tlanakan	Jl. Raya Tlanakan, Pamekasan	-7.21934	113.44608	7	h
+Musholla Nurul Ghomam	Dusun Gilin, Kecamatan Tlanakan	-7.21999	113.44990	7	
+Madin Takmiliyah Awwaliyah Al-Amin	Dusun Gilin Branta Pesisir, Kecamatan Tlanakan	-7.21974	113.44859	7	
+Mts Al-Amin Branta Pesisir	Dusun Gilin Branta Pesisir, Kecamatan Tlanakan	-7.21982	113.44868	7	
+Kua Tlanakan	Pamekasan	-7.21659	113.45052	7	
+Masjid Sabilillah Tlanakan	Pamekasan	-7.21688	113.45039	7	m
+Dermaga Branta Pesisir	Jalan Pelabuhan Desa Branta Pesisir, Pamekasan	-7.21998	113.44890	6	
+Kedai pesisir	Jl. Nasional 21, Pamekasan	-7.21690	113.45213	6	c
+Paramadina Cctv Id	Jl. Pelabuhan, Pamekasan	-7.21944	113.45034	6	
+Kantor Kecamatan Tlanakan	Jl. Raya Tlanakan, Pamekasan	-7.21467	113.45714	6	
+Dapur ladziedza	Ambat Tlanakan, Pamekasan, Indonesia	-7.21676	113.45090	5	
+Bandaran	Bandaran, Pamekasan	-7.21992	113.44810	5	
+maduracctv_paramadinasecurindo	JL.Raya Branta Pesisir Utara Masjid Al-furqan Muhammadiyah T	-7.21491	113.45735	5	
+Dermaga Branta	Pamekasan	-7.21204	113.45892	5	
+Pelabuhan Camplong	Jl.Raya Sampang Pamekasan	-7.21736	113.44218	5	
+Tlanakan	Tlanakan, Pamekasan	-7.21676	113.45090	4	
+PT Kalisari 47	Pamekasan	-7.20642	113.44624	4	
+PTS Coffee	Mor Songai, DS. Brata Tinggi, Pamekasan	-7.21892	113.45502	4	c
+SDN Branta Pasisir	Pamekasan	-7.21975	113.45016	3	
+RM. GIA	Pamekasan	-7.21789	113.45003	3	f
+Mas Al-Falah Tlanakan	Pamekasan	-7.21550	113.45760	3	
+Pegadaian	Jl. Raya Tlanakan, Pamekasan	-7.21787	113.44830	3	
+AMET 2	Jalan Desa Branta Tinggi 5, Pamekasan	-7.21546	113.45766	3	

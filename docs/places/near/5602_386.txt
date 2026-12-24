@@ -1,0 +1,56 @@
+Swalayan Surya	Jalan Raya Kediri Papar Bangsongan, RT.04/RW.01, Kediri Kabupaten	-7.73420	112.04971	9	f
+Depot Titin Ayam Lodho	Kayen Kidul	-7.73525	112.04861	9	f
+Distributor SR12 Mimin Ratnawati	Bangsongan RT 2 RW 2, Kec. Kayen Kidul, Kabupaten Kediri, Ja, Kediri Kabupaten	-7.73422	112.06000	9	
+PT Kediri Matahari Corn Mills	Jalan Raya Kediri-Kertosono	-7.73850	112.04269	9	
+Primadona Salon	Kediri Kabupaten	-7.72750	112.05038	8	
+Neha Nehi Griya Jahit	Wonosari, RT.02/RW.02, Kediri Kabupaten	-7.72615	112.04218	8	
+Optik Primajaya Minggiran	Jl. Raya Minggiran No.40, Kediri Kabupaten	-7.72994	112.05425	8	h
+Masjid Al Hikmah	Kediri Kabupaten	-7.73406	112.05951	8	m
+Angkringan Palem Botol	Jalan Raya, RT.1/RW.5, Kediri Kabupaten	-7.73644	112.05723	8	c
+PP. Mamba'ul Hidayah Kediri	Jln. Masjid Baiturrahman No.01 Njejer Rt.01/Rw.04 Dsn. Ngler, Kediri	-7.73250	112.04828	8	
+Pasar Bangsongan	Jl. Kertosono - Tulungagung No.3, Kediri Kabupaten	-7.73024	112.05401	8	f
+Depot Pondok Bambu	Jalan Minggiran, Kediri Kabupaten	-7.73280	112.05128	8	f
+Siomay 86	Jl. Raya Bangsongan No.1945, Kediri Kabupaten	-7.73225	112.05849	8	f
+Stasiun Minggiran	Kediri	-7.72811	112.05701	8	
+Ponpes Al Islam Kediri	Kediri	-7.73147	112.05081	8	
+Toko AmRu	RT.01/RW.02, Kediri Kabupaten	-7.73133	112.05068	8	
+Dutra Bordir Komputer	Bangsongan minggiran, Kediri	-7.72767	112.05679	7	
+Pusat Bibit Tanaman Buah	RT.02/RW.07, Nganjuk	-7.72073	112.04636	7	
+Kali Sukorejo		-7.73639	112.04749	7	
+UPTD Puskesmas Bangsongan	Jl. Raya Bangsongan No.02, Kediri Kabupaten	-7.73218	112.05780	7	
+Cendana Caffe	Morangan Minggiran, Kediri Kabupaten	-7.72750	112.05721	7	c
+Pertigaan Pasar Minggiran Papar Kediri	Kediri	-7.73056	112.05376	7	f
+pembibitan buah dan kayu	juwet, Nganjuk	-7.72124	112.05019	7	
+@Smpn 2 Papar	Kediri Kabupaten	-7.72637	112.05756	7	
+Masjid Al Islah Banjarsari Gerdu	Kediri Kabupaten	-7.72908	112.05274	7	m
+Toko SR12	Wonosari No.16, Kediri Kabupaten	-7.72598	112.04200	6	
+Ace Nursery Garden	Jalan Juwet 28, Nganjuk	-7.72131	112.04797	6	
+Indojaya Makmur Estusae PT	Jalan Minggiran 74, Kediri Kabupaten	-7.72745	112.05756	6	
+Masjid Ar Ruchin	Kediri Kabupaten	-7.72715	112.05685	6	m
+SD Negeri Bangsongan 1	Kediri	-7.73108	112.05528	6	
+LPI Assaadah Juwet	Desa Juwet, Ngronggot, Nganjuk	-7.72167	112.04755	6	
+Pasar Minggiran	Jl. Raya Minggiran No.55, Kediri Kabupaten	-7.73050	112.05405	6	
+Tunas bibit mandiri	desa juwet ngronggot, Kediri Kabupaten	-7.72349	112.05025	5	
+Pisang Cavendish Kediri	Kediri Kabupaten	-7.73218	112.05174	5	
+Bibit hortikultura siap tanam - bogangin kidul	Bogangin kidul, padangan, kayen kidul, Kediri	-7.73523	112.04648	5	
+Sumber_Bibit	Kediri Kabupaten	-7.72323	112.04993	5	
+Duta Bibit Tanaman	Juwet Ngronggot Nganjuk	-7.72124	112.05019	5	
+Rumah Makan Mutiara Minang	Kediri Kabupaten	-7.73157	112.05235	5	f
+Pusat Grosir Bibit Permata Hijau	Jalan Juwet 28, Nganjuk	-7.72131	112.04797	5	
+Lesehan Alam Indah	Jl. Raya Minggiran No.63, Kediri Kabupaten	-7.72862	112.05571	5	f
+Payung Pusaka Jaya. PT	Jalan Minggiran 74, Kediri	-7.72800	112.05733	5	
+Ibnu Jaya Brankas	Jl. Kediri - Kertosono Dsn, Brubus Ds, Papar	-7.73468	112.04523	5	
+Payung Pusaka Jaya. PT	Jalan Minggiran 74, Kediri	-7.73035	112.05408	5	
+Madrasah Ibtidaiyah Ainul Huda	Jalan Suruh, Nganjuk	-7.72175	112.05087	5	
+Legipait & Sarang Nyoklat	Unnamed Road, Kediri Kabupaten	-7.73158	112.05660	4	c
+Mengaji Islam	Kediri Kabupaten	-7.73145	112.05070	4	
+Buah Durian	Jalan Juwet 28, Nganjuk	-7.72124	112.05019	4	
+Master Offset	Wonosari No.16, Kediri Kabupaten	-7.72600	112.04196	4	
+Riztan Shop	Jalan Raya Bangsongan, Dsn. Gerdu, Ds. Bangsongan, Kediri	-7.73155	112.05630	4	s
+Lapangan Sepak Bola Ds. Minggiran	Kediri Kabupaten	-7.72543	112.05642	4	
+Foto Studio DEWI	Jalan Raya, RT.2/RW.2, Kediri Kabupaten	-7.73187	112.05730	3	
+Bibit alpukat bu sukarmi	Nganjuk	-7.72135	112.05095	3	
+Sambel Pecel Yolan's	Jl. Raya Bangsongan, RT.003/RW.02, Kediri Kabupaten	-7.73260	112.05894	3	
+One Estate Arsitek	Dsn. Koripan Ds. Bangsongan Kec. Kayen kidul kab. Kediri	-7.73220	112.05170	3	
+Pratama Cellular	Jalan Raya Bangsongan 54, Kediri Kabupaten	-7.73232	112.05177	3	
+Lenggono Shop	Kediri Kabupaten	-7.73060	112.05397	3	

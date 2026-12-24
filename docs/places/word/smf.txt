@@ -1,0 +1,7 @@
+SMF BTKV FK Unair/RSUD Dr.Soetomo Surabaya	Surabaya	-7.26923	112.75749	7	
+SMF Bedah RSSA	Jl. Jagung suprapto no. 2 malang	-7.97351	112.63226	7	h
+Dep/SMF ILmu Kesehatan Anak FKUA/RSUD Dr. Sutomo Surabaya	Jalan Prof Dr Mustopo 8, Surabaya	-7.26770	112.75938	6	h
+SMF Kapasari	Kapasari, Surabaya	-7.24858	112.74825	6	
+SMF Rehab Medik	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26622	112.75748	6	h
+X-C SMF SEKESAL Surabaya	Jalan Gadung, RSAL, Surabaya	-7.30922	112.73662	5	
+Ruang Sidang SMF Mata RSUD Dr.Soetomo	Jalan Prof. Dr. Moestopo, Surabaya	-7.27044	112.75954	5	

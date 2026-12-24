@@ -1,0 +1,15 @@
+RM Bebek WekWek	Unnamed Road, Sukoharjo	-7.69076	110.86076	9	f
+Garru Alas Tukbuntung Kaji Wek	Jalan Tuk Buntung Cepu, Blora	-7.15177	111.58972	9	f
+Nasi Ayam Bu Agung Weka	Jalan Pondok Wage Indah 2, Sidoarjo	-7.36456	112.70577	9	f
+Kedai SM_wekab	Blora	-6.95867	111.40826	9	c
+Kedai Geprek Weka	Jl. Raya Ps. Campurejo, Gresik	-6.88899	112.45358	9	f
+Weko Kargo	Jl. Riau No.28, Blitar	-8.10398	112.17937	8	
+Wekkers Lunch	Jalan Madura Utara, Blitar	-8.10512	112.18439	8	f
+Angkringan WeKaWeKa	Jl. Raya Paron, Ngawi	-7.43970	111.39015	8	c
+Cafe Weka	Jalan Raya Kalipang, Rembang	-6.71339	111.63979	8	c
+Weka Coffee Campurejo	Jalan Raya Pasar, Gresik	-6.88925	112.45336	8	c
+Weka Tour and Travel	Taman Puspa Anggaswangi No.M2/7C, Sidoarjo	-7.41823	112.68981	7	
+Weka Coffee Tuban	Tuban	-6.88301	112.01025	7	c
+Kali Wekas		-7.39028	111.62694	7	
+Weka Sport Mojosari	Jl. Raya Trawas Dusun Lebak Desa Lebaksono, Mojokerto Kabupaten	-7.53529	112.56082	6	
+Hotel Weka	Jalan Genteng Kali 7, Surabaya	-7.25694	112.74132	5	

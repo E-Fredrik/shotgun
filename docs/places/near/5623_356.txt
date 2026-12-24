@@ -1,0 +1,14 @@
+ra_aqiilah	Jalan Raya Rejosari, Desa Rejosari Dusun Gajah, Lamongan	-7.12160	112.46440	8	
+Alfamart	Jl. Raya Nginjen, Lamongan	-7.12403	112.47094	8	s
+Tuju Kuda Hitam Sakti, PT	Raya Pantura, Kecamatan Deket	-7.12232	112.46767	7	
+SPBU Pandan Arum Lamongan	Lamongan	-7.12284	112.47012	7	
+Masjid Jami Sabilul Muhtadin	Jl. Raya Gresik - Babat No.1, Lamongan	-7.12690	112.47466	6	m
+Masjid As-Safa	Lamongan	-7.12841	112.47562	6	m
+KB Tunas Harapan Ngayung	Jalan Raya Deket 154, Lamongan	-7.12356	112.47018	5	
+Kota Lamongan	Lamongan	-7.12192	112.46429	5	
+Warung Soto Ayam Lamongan	Jalan Raya Kedung Asem, Lamongan	-7.12366	112.47044	5	f
+PT Indomobil Ekspres Truk	Gresik	-7.12970	112.47934	4	
+SMP Negeri 2 Deket	Lamongan	-7.12031	112.47152	4	
+Eka Jaya Transportasi	Lamongan	-7.12425	112.47110	4	
+MTsS Al Islah	Plosobuden, Deket, Lamongan	-7.12402	112.47256	3	
+Promo Daihatsu Terbaik	Jl. Raya Deket Lamongan	-7.12706	112.47468	3	

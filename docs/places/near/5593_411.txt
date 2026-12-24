@@ -1,0 +1,5 @@
+MIN 6 Tulungagung	Bolu Bolu, Tulungagung	-8.22027	111.87244	9	
+warkop WKB	Jalan Raya, Tulungagung	-8.22088	111.87962	8	c
+Yayasan Al-Munawwar Indonesia 1	Desa/ Kecamatan Tanggunggunung Kabupaten Tulungagung	-8.22030	111.87251	8	
+Grasindo Al Munawwar Trafel	Tulungagung	-8.22914	111.87848	6	
+Panwaslu Kecamatan Tanggunggunung	Jl. Raya Tanggunggunung, Ds/Kec. Tanggunggunung, Tulungagung	-8.22054	111.87988	6	

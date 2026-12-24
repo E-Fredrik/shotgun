@@ -1,0 +1,54 @@
+SMP Negeri 2 Kerjo	Kerjo, Karanganyar	-7.53502	111.05756	9	
+Terminal Bus Batujamus	Mojodoyong, Kwadungan, Karanganyar	-7.53720	111.04960	9	
+SMAN Kerjo	JL. SUMBEREJO, Karanganyar	-7.53159	111.05967	9	
+Pring Jowo	Jl. Kerjo Jenawi, Karanganyar	-7.53575	111.05993	9	f
+Dokter Gigi Kerjo	Karanganyar	-7.53671	111.05087	9	h
+Warung Bung Jonthit	Pasar, Utara, Karanganyar	-7.53741	111.05109	9	f
+Apotek Jamus	Jalan Batujamus, Sragen	-7.53705	111.04663	9	h
+Abu Sultan	Jalan Raya Sumberejo, Karanganyar	-7.53688	111.05209	8	
+SD Negeri Pengkok 3	Jalan Pandu Pengkok RT 02 Desa Pengkok Kedawung, Sragen	-7.53724	111.04936	8	
+Toko Kadimo Putro	Jl. Raya Sragen - Batu Jamus, Karanganyar	-7.53728	111.04647	8	
+Toko Family Jaya Baru	Semplak karangpelem Kedawung sragen	-7.53725	111.04938	8	
+ALASKA (Alas Karet) Batu Jamus	Karanganyar	-7.53700	111.05189	8	c
+ALASKA (Alas Karet) Batu Jamus	Karanganyar	-7.53118	111.05347	8	c
+RM Sari Rasa Lombok Ijo	Jalan Batu Jamus, Kwadungan, Kerjo, Sragen	-7.53584	111.04903	8	f
+SMK Negeri 1 Kedawung Sragen	jl. Kedawung - Sragen km 1 Bendungan, Kedawung, Sragen	-7.53724	111.04936	7	
+Ako Laundry	Jalan Batu Jamus - Kerjo Mojodoyong Kedawung, Karanganyar	-7.53721	111.04874	7	
+Praktek Dokter Gigi Sragen - Karanganyar "Seraya Dental"	Jl. Batujamus-Kerjo, Kuto, Mojodoyong, Kec. Kerjo, Kabupaten	-7.53674	111.04731	7	h
+Pusat Gadai Indonesia	Jl. Jalan Batujamus,Desa Mojodoyong, Sragen	-7.53702	111.04657	7	
+Graha Hotel	Jl. WR Supratman No. 145, Sragen	-7.53121	111.05344	7	
+Klinik Utama Naura Medika Batujamus	Sragen	-7.53692	111.04772	7	
+Puskesmas Kerjo	Karanganyar	-7.53585	111.05814	7	
+Banyudono Mojodoyong	Banyudono Mojodoyong Kedawung Sragen	-7.53488	111.04311	7	
+Banyudono Mojodoyong	Banyudono Mojodoyong Kedawung Sragen	-7.53724	111.04936	7	
+Garasi Coffee & Resto	Karanganyar	-7.53748	111.05222	7	c
+El abimanyu mb jamus	Jalan Jawar 1, Wonosobo	-7.53770	111.04839	7	
+Gereja Katolik Santo Yohanes Rasul Kedawung	balu, bendungan, kedawung, Sragen	-7.53725	111.04938	7	m
+Kadimo Ayu Resto	Jl.Batu Jamus - Jambangan (200m Ke Barat Dari Terminal Batu , Sragen	-7.53716	111.04678	6	f
+Waduk Botok	Sragen	-7.52749	111.04384	6	
+Hulya Bird Farm	Pengkok Kedawung, Sragen	-7.53725	111.04938	6	
+Batujamus motor	Jl. Raya Sragen - Batu Jamus No.grompol, Karanganyar	-7.53731	111.04887	6	
+Rindu Baitullah	Karanglo, Pengkok, Kedawung, Sragen	-7.53725	111.04938	6	
+Berkh Tirta 02	sidowayah jenggrik kedawung, Sragen	-7.53725	111.04938	6	
+Ndoro Putri Resto	Jl. Raya Sragen - Batu Jamus	-7.52858	111.04635	6	f
+Nabila Clinic	Jalan Jambangan-Jamus, Karanganyar	-7.53716	111.04591	5	h
+Some Goreng Morse	Depan Toko bangunan TM jl batu jamus - jambangan km 0.8, Sragen	-7.52676	111.04546	5	f
+Pasar Batujamus	Jalan Batujamus, Kuto, Kerjo, Karanganyar	-7.53858	111.05072	5	
+Zukhruf Collection	Pengkok RT 17, Utara Masjid Darussalam, Sragen	-7.53725	111.04938	5	
+Gereja Kristen Jawa Kerjo	Jalan Raya Sumberejo, Karanganyar	-7.53628	111.05923	5	m
+Mlokolegi, Celep Kedawung Sragen	mlokolegi celep kedawung sragen	-7.53725	111.04938	5	
+Harmet Trans	Jl. Batujamus - Kemuning No.Km 3, Majan, Kwadungan, Kec. Ker	-7.52915	111.05984	5	
+GKJ Kerjo	RT.01/RW.03, Karanganyar	-7.53591	111.05847	4	m
+Three 3M Caffe	Jl. Jambangan - Grompol, Sragen	-7.53703	111.04369	4	c
+terminal jamus	Sragen	-7.53727	111.04925	4	
+Remin Beton	Sumeini, Sragen	-7.53724	111.04936	4	
+Nasi Goreng Pak Bontot	Karanganyar	-7.53750	111.04952	4	f
+Rumah Makan Tirta Mas	Jl. Batu Jamus Manisrenggo, RT.06, Sragen	-7.52088	111.04119	4	f
+Donat Bakar Mugi Rahayu	Jl. Batu Jamus, Karanganyar	-7.53680	111.04942	4	f
+Cendol Dawet Bang Mandor	Jl. Batujamus-Kerjo Jl. Jambangan - Grompol No.Km 1, Karanganyar	-7.53677	111.04186	4	
+Basudewa Kopi	Karanganyar	-7.53785	111.05101	4	c
+SD Negeri Mojodoyong 3	Sragen	-7.53704	111.04527	4	
+BHDR Sablonase	Mojodoyong, Jl. Jambangan - Grompol, Sragen	-7.53646	111.04310	3	
+Toko Roti Mutiara	Karanganyar	-7.53731	111.04520	3	f
+Pink Laundry	Jl. Batujamus-Kerjo, Karanganyar	-7.53968	111.05016	3	
+Agen Bus Malam Laju Prima	Jalan Batu Jamus - Jambangan, Banyudono, Sragen	-7.53741	111.04965	3	

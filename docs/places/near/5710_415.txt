@@ -1,0 +1,22 @@
+Ponpes al-achyar malar	Jl. Kh. Khoiruddin, Banyuwangi	-8.30621	114.20415	9	
+Polsek Sempu Banyuwangi	Jl. Aruji Karta Winata, Banyuwangi	-8.30729	114.20331	9	
+Alun-Alun Gendoh	Gendoh Sempu, Banyuwangi	-8.30782	114.20290	9	
+Sinar Gym	Jalan Raya Gendoh, Banyuwangi	-8.30500	114.20838	9	
+Griya Kuliner Banyuwangi	Ds Gendoh, Sempu, Banyuangi, Banyuwangi	-8.30446	114.20585	9	f
+UPTD pasar gendoh	Jalan Aruji Karta Srinata, Banyuwangi	-8.30623	114.20417	9	f
+Salon Triagung	Jl. Aruji Karta Winata, Banyuwangi	-8.30394	114.20612	8	
+Stasiun Temuguruh	Jl. Aruji Kartawinata, Banyuwangi	-8.30947	114.20181	8	
+Hava Dental Care	jl. aruji karta winata no 44 dusun genitri desa gendoh, Kecamatan Sempu	-8.30645	114.21566	7	h
+AHIRA Mini Swalayan	Jl.Sultan Agung 28, Temuguruh Sempu Banyuwangi	-8.30442	114.20570	7	f
+Taman Gendoh	Jalan Aruji Kartawinata Dusun Klontang Gendoh Banyuwangi	-8.30807	114.20314	7	
+Omah Santai Cafe	Jl.Abdurrahman Fuhry, Banyuwangi	-8.30368	114.20896	6	c
+Sego Pecel Mak Rus	Jalan Raya Gendoh, Banyuwangi	-8.30561	114.20936	6	f
+Duta Cell Banyuwangi	Banyuwangi	-8.30773	114.20292	6	
+Bri Gendoh	Banyuwangi	-8.30665	114.20380	5	a
+Puskesmas Gendoh	Banyuwangi	-8.30455	114.20741	5	h
+Rujak Cingur Madurani	Gendoh, Singojuruh	-8.30839	114.20244	5	f
+Masjid Jami Nurul Huda	Jl.Abdurrahman Fuhry No.5, Gendoh Krajan, Banyuwangi	-8.30418	114.20822	4	m
+Taman Suruh	Banyuwangi	-8.30880	114.21370	4	
+genitriLor	RT.02 rw02/RW.dusun genitri, Banyuwangi	-8.31073	114.21355	3	
+Griya Kuliner Pak Agus	Jl. Aruji Karta Winata No.:77, Banyuwangi	-8.30446	114.20594	3	f
+Bakso Gaul Gendoh Banyuwangi	Banyuwangi	-8.30346	114.20297	3	f

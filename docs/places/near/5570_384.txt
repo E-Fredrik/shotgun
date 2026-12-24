@@ -1,0 +1,60 @@
+Rameso	Jalan Soekarno Hatta 14, Madiun	-7.68255	111.41708	9	
+Anggun'est Goranggareng	Jl. Bhayangkara No.139, Magetan	-7.68795	111.41738	9	f
+Toko Anda Pusat Oleh Oleh Magetan dan Depot Jamu	Jl. Bhayangkara No.5, Magetan	-7.68581	111.41721	9	f
+Wijaya Elektronik	Jl. Bhayangkara Bedak pasar lama No.89, Magetan	-7.68648	111.41728	9	
+Masjid Gede Al Ikhlas	Unnamed Road, Magetan	-7.68131	111.41536	9	m
+Wifi Corner Telkom Gorang Gareng	Jl. Madiun-Goranggareng, Genengan, Kawedanan, Kabupaten Mage	-7.68252	111.41785	9	s
+MTsN 4 Magetan	Goranggareng - Magetan	-7.68264	111.41856	9	
+Pegadaian	Jl. A Jl. Kasianto No.230, Magetan	-7.69175	111.41888	9	
+Toko Sembako Sinar Nusantara	Jl. Bhayangkara, RT.01/RW.01, Magetan	-7.68385	111.41729	9	s
+AHASS Kuat Motor	Jl. Bhayangkara no. 130 Goranggareng, RT.04/RW.01, Magetan	-7.69049	111.41719	9	
+Mitra Usaha Atk	🕹 Jalan Bhayangkara No 18 Bulu Genengan Kawedanan Magetan	-7.68388	111.41711	9	
+GPT Maranatha Sampung	Jl. P Diponegoro, Magetan	-7.69541	111.41055	9	m
+Putra Mandiri Motor	Jl. Anjas Moro, RT.1/RW.1, Magetan	-7.68477	111.41744	9	
+Pabrik Gula Redjosarie	Jalan Bhayangkara 3, Magetan	-7.68997	111.41655	9	
+Pasar bujangan	Desa Jambangan Kawedanan Magetan	-7.68071	111.40020	9	
+Terminal Gorang Gareng	Depan terminal gorang gareng, Magetan	-7.68237	111.41846	8	
+Achakanaku Catering and Caffe	Jl. Kasianto No.321, Magetan	-7.69187	111.41991	8	
+Bank Mandiri Kawedanan	Jl. Bhayangkara No.35, Magetan	-7.68428	111.41724	8	a
+Warung Sabar Menanti	B7, Pasar Goranggareng Ruko No, Jl. Madiun - Goranggareng, Magetan	-7.68234	111.41872	8	c
+Toko Muda 81	Jl. Bhayangkara No.55, Magetan	-7.68546	111.41723	8	
+Kolam Renang Sendang Bening	Jalan Desa, RT.09/RW.02, Magetan	-7.69388	111.41991	8	
+Mo' Shi' Wonton	Jl. Bhayangkara No.129, Magetan	-7.68780	111.41734	8	f
+KUA Kawedanan	Jalan Raya Magetan-Goranggareng	-7.68123	111.41566	8	
+Toko Pancing Garuda Mas	Jl. Samudra No.16, Magetan	-7.68295	111.41713	8	
+GPT Maranatha Rejosari	Magetan	-7.68671	111.41593	8	m
+Istana Mainan	pertokoan pasar lama, Jl. Bhayangkara gorang Gareng, Magetan	-7.68599	111.41745	8	
+Mahkota Frozen Food	Jalan Bhayangkara 51, Magetan	-7.68367	111.41730	7	
+Cafe Etan Prapatan Gorang Gareng	Jalan Raya Madigondo, Magetan	-7.68239	111.41747	7	f
+Minimarket Gelis Mulyo	Jalan Bhayangkara 107, Magetan	-7.68682	111.41704	7	f
+Bakso Super Kikil	Magetan	-7.68620	111.41722	7	f
+Mitra Neo Gorga	Jl. Raya Gorang-Gareng Genengan, Magetan	-7.68200	111.41659	7	
+Pasar Nggorang Nggareng	Nggorang Nggareng, Magetan	-7.68610	111.41853	7	
+Dapur Mada	Dukuh kajon rt.11 rw.02\nDs.Nguntoronadi\nKec.Nguntoronadi\n	-7.68632	111.41778	7	
+SAMSAT Kawedanan	Jl. Madiun - Goranggareng, Magetan	-7.68215	111.41857	6	
+Puskesmas Tladan	Kawedanan	-7.69617	111.41012	6	h
+Mahkota Jaya Manggala	Jalan Raya Gorang Gareng Genengan Kawedanan Magetan, Kawedan	-7.68062	111.41807	6	
+Pasar Gorang Gareng II	Jl. Bhayangkara No.15, Magetan	-7.68660	111.41743	6	f
+Pawon Gandek	Magetan	-7.68660	111.41743	6	f
+Bank BRI UNIT Kawedanan	Jl. Kasianto No.42A, Magetan	-7.68886	111.41711	6	a
+Indomaret Gorang Gareng	Magetan	-7.68519	111.41709	5	s
+SMK PSM 2 Kawedanan	Jl. Garuda No.63382, Magetan	-7.68744	111.41673	5	
+Aneka Juice Mr Cemuds	Jalan Kasianto, Magetan	-7.69117	111.41824	5	f
+Mie Ayam Pak Kirno, Gorang-gareng	Rejosari, Magetan	-7.69045	111.41650	5	f
+Very Son	Desa kawedanan,Kec.Kawedanan,Kab.Magetan	-7.69148	111.41863	5	f
+BRI Unit Rejosari	Jalan Madiun-Goranggareng, Magetan	-7.68798	111.41702	5	a
+SDN Genengan 2	Jl. Madiun - Goranggareng No.34, Magetan	-7.68250	111.41964	5	
+SMK Pancasila 2	Jalan Raya Karya Bakti 19, Magetan	-7.68853	111.41725	5	
+Masjid Baitul Muslimin	Banjar Rejo, Kawedanan, Magetan	-7.69596	111.41040	5	m
+Kantor UPTD Pendidikan Kawedanan	Magetan	-7.68006	111.41395	4	
+Masjid Attawwa Pabrik Gula Redjosarie	Magetan	-7.68997	111.41566	4	m
+Sanggar Senam ADHINDA	Jl. Madiun - Goranggareng, Magetan	-7.68285	111.41900	4	
+Tk/Kb Psm 1	Magetan	-7.68719	111.41650	4	
+Warung Sor Ringgin	Jl. Kasianto No.181-183, Magetan	-7.69098	111.41705	4	c
+Toko Emas Nogo	Jl. Bhayangkara No.91, Magetan	-7.68660	111.41721	4	
+Sdn kawedanan 2	Jl. Kasianto, Magetan	-7.69141	111.41820	3	
+Zafira Bakery	Jl. Bhayangkara No.235, Magetan	-7.69063	111.41717	3	f
+Mitra Usaha Stationary	Jl. Bhayangkara No.18, Magetan	-7.68388	111.41727	3	
+Farid Jaya Mini ATM	Magetan	-7.69185	111.40057	3	a
+Hartono	JL Gorang Gareng, No. 14, Genengan, Kawedanan, Magetan	-7.68198	111.41919	3	
+Batam Cell 3	Jl. Bhayangkara No.94, Magetan	-7.68633	111.41710	3	

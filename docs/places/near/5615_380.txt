@@ -1,0 +1,42 @@
+Olivia Game	Jl. Yos Sudarso, Jombang	-7.60168	112.31299	9	
+Alfamart	Jl. Yos Sudarso, RT.01/RW.01, Jombang	-7.60248	112.31188	9	s
+Warung Sri Kandi	dusun kembangsore, Jombang	-7.61578	112.30857	9	f
+Kantor Kepala Desa Selorejo	Jl. Raya Menganto, Jombang	-7.60466	112.30535	9	
+Apotek Cahaya Barokah Selorejo	Jalan Raya Selorejo 12, Jombang	-7.60240	112.31167	9	h
+sumber berkah solorejo	dusun mojodadi desa solorejo kec.mojowarno, Jombang	-7.60535	112.30775	9	
+Sekar Jaya. UD	Jl. Yos Sudarso No.2, Jombang	-7.60353	112.31127	9	
+WTS Warkop Tengah Sawah	Jl. Raya Mojoagung-Mojowarno, RT.02/RW.02, Jombang	-7.60978	112.30985	8	c
+Indomaret Selorejo Baru	Jl. Yos Sudarso, Jombang	-7.60289	112.31133	8	s
+Loeker Coffee	Jl. Yos Sudarso No.32, Jombang	-7.60241	112.31194	8	c
+Arif Jaya. UD	JL Raya Selorejo, RT. 01 RW. 01, Jombang	-7.60491	112.30617	8	
+SPBU Pertamina	Jl. Yos Sudarso, Jombang	-7.60285	112.31174	7	g
+Cafe Sawah Sri Kandi Mojojejer	Mojojejer Jl.Raya Mojagung-mojowarno, Jombang	-7.61576	112.30862	7	c
+Gudang Nabati	Jalan Merdeka Mojowarno, Kecamatan Mojowarno Kabupaten Jomba	-7.60237	112.31208	7	
+Tekat Tani	Jalan Raya Selorejo gayam selatan mojowarno jombang	-7.60535	112.30775	7	
+Warung Barokah Hj. Ida	Jl. Mojowarno - Jombang	-7.60248	112.31196	7	c
+Gayam Vape Store	Jl. Raya Mojoagung-Mojowarno No.39, Jombang	-7.60566	112.31051	7	
+Lapangan Desa Selorejo	Jombang	-7.60257	112.31121	7	
+Puskesmas Mojowarno	Jl. Yos Sudarso No.12, Jombang	-7.60208	112.31203	7	
+Kantor MWC-NU Mojowarno	Jombang	-7.60204	112.31211	7	
+Seribu Dewa Soccer School	Jombang	-7.60317	112.31126	7	
+SDN Selorejo	Jl. Raya Mojoagung-Mojowarno, Jombang	-7.60620	112.31021	7	
+M Phone Cell	Jl. Yos Sudarso, RT.01/RW.01, Jombang	-7.60468	112.31083	6	s
+Masjid Jami As-Syuhada	Jl. Yos Sudarso, Mojodadi, Jombang	-7.60579	112.30639	6	m
+Mushola Nabatul Hidayah	jalan Joas Mojojejer - Mojowarno, Jombang	-7.61657	112.30670	6	m
+Pac Ipnu Ippnu Mojowarno	Mojowarno, Jombang	-7.60500	112.30809	6	
+Sanggar Genius FAP Menganto Jombang	Mojowarno, Jombang	-7.60256	112.31178	5	
+Pac Ipnu Ippnu Mojowarno	Mojowarno, Jombang	-7.60199	112.31251	5	
+Berkah jaya_. _penebangan & pemotongan kayu	Jl.Gedangan\n\nmojojejer,mojowarno,jombang	-7.61794	112.30032	5	
+Rajamitra Swalayan	Raya Selorejo Kecamatan Mojowarno, Jombang	-7.60428	112.30313	5	s
+67_Trans	98J2+Q3X, Pulorejo, Mojojejer, Kec. Mojowarno, Kabupaten Jom	-7.61853	112.30013	5	
+Pertigaan Selorejo	Jombang	-7.60510	112.31049	5	
+Indah MPM Mojowarno Jombang	Jl Merdeka Mojowangi Mojowarno, Jombang	-7.60256	112.31178	5	
+Lapangan Menganto	Jl. Raya Menganto, Jombang	-7.60360	112.30256	5	
+Simpang Lima Gumul	Jombang	-7.60239	112.31178	4	
+Icon Coffe	Jl. Yos Sudarso, RT.02/RW.01, Jombang	-7.60295	112.31152	4	c
+Diajeng Wedding dan Salon	Jl. Raya Menganto, RT.05/RW.01, Jombang	-7.60514	112.30664	4	
+Toko Lancar Abadi	Jl. Yos Sudarso, RT.01/RW.01, Jombang	-7.60359	112.31109	3	
+Dayyat Design Production	Jombang	-7.61893	112.30142	3	
+Panorama	Jl. Raya Menganto RT.04/RW.01, Jombang	-7.60531	112.30793	3	
+Evan Jaya Imoet Celalu	Unnamed Road, Jombang	-7.61865	112.30164	3	
+Cerita Ibu Bertumbuh	Dsn Menganto RT 007/RW 002, Desa Menganto, Jombang	-7.60478	112.30618	3	

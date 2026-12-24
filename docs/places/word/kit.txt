@@ -1,0 +1,558 @@
+HOPS Kitchen and Bar	Jl. Sriwijaya No.25, Surabaya	-7.28002	112.74212	9	
+Senja Coffee & Kitchen	Jl. Merak No.789, Jember	-8.15467	113.68788	9	c
+Kauri kitchen	Jl. Himalaya VE 4-5 No.12, Malang Kabupaten	-7.95940	112.59927	9	c
+AB Kitchen	Jl. Ungaran No.22, Malang Kota	-7.96963	112.62621	9	f
+Arjes Kitchen	Jl. Antariksa II, Surakarta	-7.55616	110.86210	9	f
+Arbanat Kitchen	Jl. Terusan Dieng No.4-6, Malang Kota	-7.97228	112.60712	9	f
+Carnaby Kitchen	Ciputra World, Extension Jl. Mayjen Sungkono No.89 3rd Floor, Surabaya	-7.29265	112.71975	9	f
+Hedon Estate Kitchen and Lounge	Jl. Ngagel Tim. No.23, Surabaya	-7.28873	112.75033	9	f
+Mebel Kita	Jalan Raya Pulorejo 114 (atas, Mojokerto Kota	-7.46488	112.42475	9	
+Kuning Kitchen and Cafe	Jl. S. Supriadi No.16, Blitar	-8.09570	112.17281	9	f
+Domicile Kitchen Lounge	Jalan Sumatera 35, Surabaya	-7.26921	112.75008	9	f
+Hungry Kitten	Jalan Merbabu 29, Malang	-7.96714	112.62559	9	f
+Ahjumma's Kitchen	Fairway Nine Mall GF12, Jl. Mayjend. Jonosewojo, Surabaya	-7.28652	112.68025	9	f
+White Modjo Kitchen and Coffee	Jl. Jayanegara No.175 A, RW.12, Mojokerto Kabupaten	-7.48672	112.43991	9	c
+Kitto Swalayan	Jl. Raya Mulyosari No.87-89, Surabaya	-7.26366	112.79576	9	s
+Dynos Coffe And Kitchen	Jalan Pahlawan 86, Tulungagung	-8.07308	111.90317	9	c
+Carpentier Kitchen	Jl. Untung Suropati No.83, Surabaya	-7.28499	112.73626	9	c
+Nine House Kitchen	Jl. Tangkuban Perahu No.9, Malang Kota	-7.97624	112.62564	9	f
+warung kita balong	Jl. Dr. Sutomo No.RT 03/02, Ponorogo	-7.95875	111.42467	9	f
+Uncle W Kitchen Greenery	Jl. Dharmahusada Indah I Blok C-46 No.36, RT.001/RW.09, Surabaya	-7.27240	112.77670	9	f
+The Kecilung Kitchen and Resto	Jl. Kecilung No.8, Surabaya	-7.25685	112.74548	9	f
+ONNI Kitchen	Jalan Opak 56, Surabaya	-7.28592	112.73306	9	f
+Sanggar Shalawat Kitanu	Jalan Griya Kebraon Timur VII, Surabaya	-7.32849	112.69920	9	s
+G Lounge Kitchen & Bar	Jalan Raya Gubeng 43, Surabaya	-7.27352	112.74747	9	
+Kitchenette	Jalan Puncak Indah Lontar 2, Surabaya	-7.29007	112.67538	9	f
+Noodle House and Kitchen	Supermal Pakuwon Indah, Surabaya	-7.29050	112.67473	9	f
+Homestay Rumah Kita	Jl. Yos Sudarso No.12, Lumajang	-8.13398	113.22211	9	
+Second Hand Kitchen and Bar	Jl. Mojopahit No.54, Surabaya	-7.28233	112.74113	9	
+Imperial Kitchen & Dimsum	Transmart Rungkut, Jl. Raya Kalirungkut No.46 Lt. GF.16, Surabaya	-7.32101	112.77042	9	f
+Pits Kitchen Bojonegoro	Jl. Basuki Rahmat No.42a, Bojonegoro	-7.15974	111.89151	9	c
+Toko Kita Jaya	Jl. Trunojoyo No.117, Jember	-8.17559	113.69736	9	
+Kitani	Jalan Kalianyar 26, Surabaya	-7.24871	112.74940	9	
+AT Body Kit Mobil	Jalan Mojolaban 7, Sukoharjo	-7.59488	110.90871	9	f
+Rumah Kita	Jl Putri Gunung Desa No.100, Banyuwangi	-8.30181	114.00711	9	
+Salon KITA	Jalan Sumatra 122, Jember	-8.16995	113.71069	9	
+Klinik KITA Bangkalan	Manggisan Burneh, Bangkalan	-7.03988	112.76174	9	h
+SUMUR BOR JEMber kita	SUMUR BOR Jember Mas Alwi Jatimulyo Jenggawah	-8.32945	113.66998	9	
+Uncle W Kitchen	Ruko Sentra Niaga Pondok Jati AJ 28B, Sidoarjo	-7.44210	112.70311	9	f
+Clairy's Kitchen and Patisserie	Jalan Jenderal Ahmad Yani 43, Jember	-8.17296	113.70390	9	f
+Jack and John Kitchen Roast Pork	Pakuwon City Mall, Jl. Raya Laguna KJW Putih Tambak No.2 Lev, Surabaya	-7.27649	112.80611	9	f
+Mak Ti Kitchen, Campurejo Kota Kediri	Jalan Semeru 235, Kediri	-7.82817	111.98853	9	f
+Kedai 58 Kitchen and Coffee	Jl. DR. Wahidin Sudirohusodo No.58, Tuban	-6.89789	112.04227	9	c
+Rumah Kita Teknologi	Jl. Menanggal III No.19, Surabaya	-7.34039	112.72571	9	
+Asia Kitchen Chinese Food	Jl. Rungkut Harapan Blk. C No.B17, Surabaya	-7.32274	112.78057	9	f
+Holly Kitchen	Jl. Jaya Srani VIII No.D 19, Malang Kabupaten	-7.96700	112.67153	9	f
+Rumah Makan Koki Kita	Jl. Letjend Sutoyo No.145, Sidoarjo	-7.35266	112.71677	9	f
+Lia Amai Kitchen	Jalan Manukan Asri V 3, Surabaya	-7.25944	112.67187	9	
+Kedai Kita Gondang	Dusun Kedungpen RT. 2, RW.1, Mojokerto Kabupaten	-7.61825	112.49187	9	c
+H. Sadir's Kitchen / Sate Kambing Mbah Sadir	pertanian, pendem, mojogedang, Karanganyar	-7.55225	111.04203	9	f
+Aghni Auliya Kitchen ( Aulynd - Zilicious Cream Puff ) - Takeaway Stor	Jl. Warinoi Tim. V Perum Griya Warinoi Kav. 9, Malang Kota	-7.96900	112.65107	9	f
+Makkah Madinah KITA	Jalan Hang Tuah 40, Pasuruan	-7.63225	112.91122	9	
+Apotek Kita Negara	Jl. Wijaya Kusuma, Jembrana	-8.35514	114.62205	9	h
+Grand Kitchen Surabaya	Jl. Bintoro No.26, Surabaya	-7.28618	112.73832	9	f
+SUMUR BOR JEMber kita	SUMUR BOR Jember Mas Alwi Jatimulyo Jenggawah	-8.28750	113.66566	9	
+Kitchen Set Jawa Timur	Jalan Dewi Sekar Dadu 55, Gresik	-7.18280	112.63717	9	
+Livya Kitchen	Pondok Tjandra Indah, Jl. Semangka VI No.32, Sidoarjo	-7.35568	112.79098	9	f
+H. Sadir's Kitchen / Sate Kambing Mbah Sadir	pertanian, pendem, mojogedang, Karanganyar	-7.55546	111.03985	9	f
+AMY KITCHEN Food And Beverage	Tamanarum, Parang, Magetan	-7.74541	111.33276	9	f
+Toko Kitab & Buku Ubaidillah	Nganjuk, Indonesia	-7.60054	111.92049	9	
+Lareia Central Kitchen	Jl. Dukuh Kupang Tim. X No.48, Surabaya	-7.28239	112.71734	9	f
+Klinik Keluarga Kita	Jl. Bojonegoro No.16, Nganjuk	-7.52490	111.90629	9	h
+Hotspot Kita	RT.04/RW.05, Plosoklaten	-7.85105	112.15406	9	
+Wage Rudolf Kitchen and Cafe	Depan kantor KUA, No.69 (d, Jl. WR. Supratman h 28A, Probolinggo	-7.75235	113.22012	9	f
+Rumah Kita Studio	Kwangsan, Sedati, Sidoarjo	-7.40245	112.76185	9	
+Apotik Mata Kita	Jl. Perumahan Mojoroto Indah No.9 Blk E, Kediri Kota	-7.81003	112.00134	9	h
+Life Kitchen & Bar	Jl. Mandilaras No.53, Pamekasan	-7.15528	113.48097	9	c
+Mumtaz Kitchen	Griya Sedati Indah jalan nakula blok F no, Sidoarjo	-7.36580	112.76226	9	f
+Luv! Kitchen & Lounge	Jalan Mayor Bismo 61, Kediri	-7.79970	112.00900	9	
+KEEVA Kitchen	perumahan green village blok c8 rt 01/02, Blitar	-8.11503	112.19886	9	f
+Kita Cell Triwung Kidul	Probolinggo	-7.77700	113.16932	9	s
+Dokter Hewan Kita	Jalan Pagesangan 4 35, Surabaya	-7.33592	112.70953	9	
+E-Moms Kitchen	Perum Candra Kirana, Blk. N No.10, Kediri Kota	-7.81701	112.00332	9	f
+Rumah Kita Resto Ndeso	Dekat, Magetan	-7.70272	111.25468	9	f
+Jaya Agung Mesin Kitchen Equipment and Refrigerator	Jalan Ngagel Jaya Tengah 59, Surabaya	-7.29153	112.75706	9	
+Caramel Home Library and Kitchen	Jl. Pondok Jati Blok AK No. 15, Sidoarjo	-7.44488	112.70245	9	c
+Haryono Kitchen	Jalan Sulawesi 27, Surabaya	-7.27629	112.74644	9	f
+KB & TK Kita	Jl. Ploso Timur II No.45-47, Surabaya	-7.25575	112.77215	9	
+ChefMate Chocolate Kitchen	Jl. Kenjeran, Surabaya	-7.25136	112.78903	9	f
+Warung Lodho Edi Kithuk	Jalan Dusun Bendo, RT.7/RW.3, Trenggalek	-8.09604	111.75014	9	f
+Rumah Makan Kito	Jalan Raya Ponorogo-Trenggalek	-7.96347	111.52636	9	f
+Momy Maliq Kitchen	Jl. Manukan Madya II No.29 blok 34B, Surabaya	-7.26160	112.67175	9	f
+Oppa Kitchen	Jl. Raya Mulyosari No.324, Surabaya	-7.26956	112.79646	9	f
+Tukang Mebel (Kitchen Set, Interior & Furniture)	Jl. Ikan Gurami, Malang	-7.92680	112.62552	9	
+Bellis Kitchen and Bar	Aston Inn Batu Hotel, Jl. Abdul Gani Atas No.42 Lantai 8	-7.88251	112.51970	9	f
+Toko Kitab Al-Hidayah	jl. KH Hasyim Asy'ari 52 depan pasar Kauman, Tulungagung	-8.05524	111.86601	9	
+PT Indomak Kitacipta Karya	Jl.stasiun kota No.24A, Surabaya	-7.24245	112.74249	9	
+Glory Kitchen	Jl. Langkat, Kediri Kabupaten	-7.74944	112.17298	9	
+Sophie Kitchen	Jl. Baruk Utara XIII No.14, Surabaya	-7.31327	112.78262	9	
+Kitamanis Fresh Coffee	Jl. Air Panas No.16, Mojokerto Kabupaten	-7.60547	112.53196	9	c
+Kopi Donat Teman Kita	Jl. Petemon IV No.68 B, RT.004/RW.11, Surabaya	-7.26548	112.72071	9	c
+Hotel Kita Surabaya	Jl. Karang Menjangan No.17, Surabaya	-7.26706	112.76103	9	
+Joika Cheesecake & Kitchen	Jalan Dr Ir Haji Soekarno 26, Surabaya	-7.29647	112.77470	9	c
+Janji Kita Milk Drink	Jalan Brawijaya 97, Mojokerto	-7.46879	112.42986	9	
+Kito'z Coffee	Panggungsari, Durenan, Trenggalek	-8.12570	111.81747	9	c
+Apotek Bunda Kita	Jl. Trunojoyo, Bangkalan	-7.02979	112.75378	9	h
+Bengkel mobil kita	Jl. Penjaringan Tim. No.14A, Surabaya	-7.32103	112.78365	9	
+SerPis Kebun Kita Surabaya	Jl. Jemursari V, Jemurwonosari, Kec. Wonocolo, Surabaya	-7.32106	112.74213	9	
+Depot Soto Banjar "Selera Kita"	Jalan Manyar Kertoarjo 35, Surabaya	-7.27919	112.76878	9	f
+Diet Sehat Rumah Kita	Jl. Bunga Sri Tj, Pacitan	-8.19622	111.10760	9	h
+Angkringan Kita	Jl. Suropati Raya	-6.89737	110.98689	9	c
+Kawan Kita Solusindo	Gg. Kri Badik No.Kav.7-8, Malang	-8.01048	112.61063	9	
+Dino Kitchen Surabaya	Perumahan Gurung Sari Indah 5, Surabaya	-7.31334	112.70535	9	f
+Yamaha Kita Jaya Motor	Jl. Malang No.12, Kediri Kabupaten	-7.75695	112.28286	9	
+Amira Kitchen	Jl. Untung Suropati No.38, Kediri Kota	-7.81581	112.01273	9	f
+CiX Kitchen	Gg. SMAK, Jember	-8.17501	113.70232	9	f
+Toko Kitab Az-Zahrah	Jl. Raya Waru, Pamekasan	-6.94179	113.55213	9	
+Rumah Kita Furniture	Jl. Rokan Kanan No.13, Pacitan	-8.19966	111.11509	8	
+Tepi Sungai Coffee and Kitchen	Jl. Purboyo II, Sidoarjo	-7.43594	112.56061	8	c
+Milagro Kitchen Surabaya	Jalan Wisma Permai Tengah IX 9, Surabaya	-7.27570	112.78770	8	f
+Onkel.Jee Slow Bar Coffee & Kitchen	Jl. Mahakam No.14a, Malang Kota	-7.96434	112.63686	8	c
+Toko KITA SEMBAKO	Jl. Gajah Mada No.302, Banyuwangi	-8.36531	114.14359	8	
+Frozen fish ikan kita	Jl. Cokroatmojo No.101, Pamekasan	-7.15921	113.47887	8	f
+Smks Bhakti Kita Driyorejo Gresik	JL. KRIRILAN DRIYOREJO, Gresik	-7.38830	112.57401	8	
+Toko Kitab	Jl. Sultan Agung No.39A, Malang Kabupaten	-8.13230	112.57101	8	
+Waroenk Kita	Jl. Raya Panglima Sudirman, RT.05/RW.01, Probolinggo	-7.75798	113.22611	8	c
+Toko Kitab Al Faqih	Dusun Sidomulyo Sumberberas Muncar, Banyuwangi	-8.48233	114.31448	8	
+Toko Kitab Darul Minhaj	Jalan Kyai Haji Zubair 93, Gresik	-7.15995	112.65792	8	
+Uncle W Kitchen Darmo	Darmo Permai Timur VI No.17, Surabaya	-7.28186	112.69646	8	f
+Toko Buku and Kitab Al-Faqih	Jl. KH Wachid Hasyim No.109, Kediri Kota	-7.82071	112.00585	8	
+Sahabat Kita Project	Jl. Syuhada No.6, RT.2/RW.Rawa 1, Ponorogo	-7.83032	111.46794	8	
+Kareem Kitchen Embong Cerme	Jl. Embong Cerme No.3, RW.04, Surabaya	-7.26981	112.74480	8	f
+Erfe Kitchen	Citraland Fresh Market, Jl. Taman Puspa Raya, Surabaya	-7.27554	112.64555	8	f
+Senjani Kitchen Malang	De Cluster Nirwana, Blok E-4, Malang Kota	-7.95156	112.66124	8	
+Tentang Kita	Jl. Raya Tajinan No.66, Malang Kabupaten	-8.05160	112.68563	8	c
+LiDoy Kitchen	Jl. Langsep III Lingk No.08, Jember	-8.14392	113.72147	8	f
+Toko Kitab Al Ghuroba	Jl. Raya Babat, Lamongan	-7.09542	112.17419	8	
+Warung makan kita	Jl. Gajah Mada No.118, Jember	-8.17561	113.68484	8	f
+Cinnamon Kitchen and Coffee	Jl. Kahuripan No.9, RW.3, Malang Kota	-7.97693	112.63250	8	f
+Warung Lesehan Kita	Jl. Sukorejo Danyang, Ponorogo	-7.82665	111.43201	8	f
+Sostang Kitchen Yummy Doko	Jl. Dandang Gendis No.315, Kediri Kabupaten	-7.81718	112.04100	8	c
+Warung Kita	Jl. KH Abdul Wahab Siamin Surabaya No.02-08	-7.29234	112.70683	8	f
+Anak Kita Daycare	Jalan Merbabu IV NO 16 KELURAHAN KEDUNDUNG KECAMATAN MAGERSA, Mojokerto Kota	-7.46012	112.45408	8	
+Uncle W Kitchen Tenggilis	KH-16, Jl. Tenggilis Mejoyo, Surabaya	-7.31501	112.76488	8	f
+Kita Print Surabaya	Jl. Nginden Jaya II No.32, Surabaya	-7.30330	112.76862	8	s
+Nue Kitchen	Jl. Jambi No.55, Surabaya	-7.29056	112.73212	8	f
+Kita Sehat Apotik	Jl. A.Yani No.181, Jombang	-7.53771	112.23190	8	h
+Ciao Kitchen and Coffee	Jl. Yos Sudarso No.10, Lumajang	-8.13389	113.22207	8	c
+Natasja Cafe and Kitchen	Taman Wisata Regency, Gresik	-7.31502	112.64825	8	f
+Warkop Mak Kitrok	Jl. Makam Auliya, Kediri Kabupaten	-7.95781	111.92537	8	c
+Tulip Kitchen	Jl. Sidokare Asri blok XX No.9, Sidoarjo	-7.46041	112.70408	8	f
+Eima's Kitchen	pasar patok, Blitar Kabupaten	-7.98316	112.13161	8	f
+ERA Kita	Jl. Raya Lontar No.299, Surabaya	-7.28300	112.66141	8	
+Kursus Bahasa Arab dan Kitab Kuning An-Nahdloh Pare	Jalan Flamboyan 9, Kediri	-7.75903	112.19466	8	
+Javane Kitchen	Jl. Dorowati Timur, Malang Kabupaten	-7.83169	112.70972	8	f
+KITASEDJIWA.decor	Gunung Anyar Tengah Jl. Kupang Krajan VIII No.45, Surabaya	-7.33814	112.78304	8	
+Toko Bangunan Kawan Kita	WA Antar Pesanan:O&3I77SSSS49, Jl. Bhayangkara No.83, Mojokerto	-7.47167	112.43663	8	
+Wenoo Kitchen	Jalan Dharma Husada Utara 12, Surabaya	-7.26634	112.77184	8	f
+Incipono Gedangan & Roti Kitto	Perumahan, Jl. Raya Permata Alam Permai No.02 blok E2, Sidoarjo	-7.40002	112.74600	8	f
+Wrg. Berkuah Kita Bersinar	Jl. ikan gurami 1, Malang	-7.92558	112.62238	8	f
+Toko Buku & Kitab Terang	Jl. Pramuka No., 141A, Ponorogo	-7.86342	111.49032	8	
+Kawan Kita	Jl. Nasional Blora - Cepu	-6.97672	111.49391	8	
+BPR Intan Kita	Jalan Panglima Sudirman 76, Gresik	-7.16695	112.65461	8	a
+Cambium Kitchen & Share	Jalan Raya Manyar 4, Surabaya	-7.28977	112.76270	8	c
+Kitakami	Jalan Pucang Anom Timur 70, Surabaya	-7.28618	112.75567	8	f
+Imperial Kitchen & Dimsum	Pakuwon Mall Lt.2M, Unit 08, Jl. Puncak ndah Lontar No.2, Surabaya	-7.28896	112.67518	8	f
+Omma Kitchen	Jalan Jemur Wonosari Gang I 27, Surabaya	-7.32558	112.74365	8	f
+Moris Kitchen	Jl. Mayjend Panjaitan No.221, Malang Kota	-7.95227	112.61790	8	f
+Kitty Baby Shop	Jl. Dr. Wahidin No.9, Rembang	-6.70529	111.33594	8	
+Asri Mebel Kitchen Set	Jl. Raya Sawahan, Karanganyar	-7.57288	110.90541	8	
+Warkop Kita	Jl. K. Hasan Bajuri, Sidoarjo	-7.35701	112.77453	8	c
+Toko Plastik Kawan Kita	Jl. Sutan Syahrir No.61, Malang Kota	-7.98729	112.63058	8	
+Kedai Kopi Kita Merdeka	Jl. Raya Banyubang, RT.08/RW.03, Lamongan	-6.92513	112.41618	8	c
+Sentra Kuliner KITA	Jl. Karang Menjangan, Surabaya	-7.26714	112.76091	8	f
+Kitagowo Mesin Penetas Telur	jl Siti Fatimah Binti Maimun 1A No 9, Gresik	-7.15161	112.65681	8	s
+Kitab Makna Petuk	Toko Kitab Pondok Pesantren HIDAYATUT THULLAB, Kediri	-7.84906	111.95876	8	
+Bakwan Kita	Jl. Ngaglik 4B rt 14 rw 01 no 640, Malang Kota	-7.97429	112.62002	8	f
+Jatayu Kitchen	New Puri cempaka blok F-16, Jember	-8.15891	113.68181	8	f
+Apotek Kita	Jalan Gunung Anyar Tengah 17, Surabaya	-7.34027	112.78040	8	h
+Princess Kitchen	tembok gede, Surabaya	-7.25479	112.72993	8	f
+Toko Kitab Sahabat	Jl. KH Mas Mansyur No.63, Surabaya	-7.23317	112.74098	8	
+Blonyoh Kitchen	Jl. HOS Cokroaminoto No.122, Tulungagung	-8.07944	111.89132	8	f
+Waroeng Latar Kita	Jl. Sumatra No.41, Jember	-8.17541	113.70682	8	f
+Toko Buku Dan Kitab Usaha Mandiri Jaya	Nyamplungan 6 No.12, RT.002/RW.08, Surabaya	-7.22909	112.74529	8	
+Al Qolam Toko Kitab	Jl. Raya Karang Anyar, RT.03/RW.02, Blitar	-8.00071	112.10519	8	
+Ayoka Cafe and Kitchen	Jl. Seludang, Sumenep	-7.01323	113.86339	8	c
+Tazza Kitab	Lateng Banyuwangi Sub-District	-8.20098	114.37474	8	
+House Kitchen Pandaan	Belakang Sneakers Pandaan, Jl. RA. Kartini, Pasuruan	-7.65736	112.69626	8	f
+Toko Kitab Ghina Larisa	Jl. KH. Abdullah, Singgahan	-6.98079	111.75949	8	
+Ray's Kitchen	Perum Plaosan Permai Blk. D No.102, Malang Kota	-7.94305	112.65501	8	f
+Packaging Kotak "Kitajaya Falahnaa"	Jalan La Sucipto 22, Malang	-7.94869	112.65594	8	
+Nayza Kitchen	Jl. Lembang No.2D no 1498, Malang	-7.96226	112.62980	8	f
+Nasi Pecel Bu Kitun	Jepun, Tulungagung	-8.07663	111.91121	8	f
+Warung Bebek Selera Kita , Cak Tholib	Jl. Tanjung Raya, Madiun	-7.63728	111.54820	8	f
+Capua Kitchen & Bar	Jalan Terusan Candi Mendut 20, Malang	-7.94067	112.62782	8	
+Fitrah Kitchen	Perumahan Puskopad, Blok A17, Malang Kabupaten	-7.87063	112.66805	8	f
+Red Kitchen Catering Surabaya	Jl. Manukan Madya No.18 blok 17c, Surabaya	-7.26174	112.67145	8	f
+Kome's Kitchen	Samesta Sentraland A3-53, Gresik	-7.32830	112.64159	8	f
+Dinami Kitchen	Jl. Raya Dukuh Kupang Barat Gg XXI No.18, Surabaya	-7.28314	112.70914	8	
+Luv Kitchen & Lounge	Jalan Mayor Bismo, Kediri	-7.79243	112.01009	8	
+Toko Kemasan Kita	Jl. Raya Menganti No.31, Surabaya	-7.31348	112.70115	8	
+Toko Kita Minimarket	Blok A4 No.419, Jalan Perum Bukit Tidar, Malang Kota	-7.94367	112.58168	8	s
+Victory Kitchen	omah kost 25, Jl. Raya Lontar Gg Pln No.10, RT.1. RW1, Surabaya	-7.28620	112.67397	8	c
+Griya Kita House of Yoga Art	Jl. Medayu Selatan IV No.31, Surabaya	-7.33199	112.79755	8	
+Kita Beauty and Salon Supplier	Jl. Pengampon No.41, Surabaya	-7.24736	112.74706	8	
+Fu House Kitchen	Jl. Jend. Suprapto, RT.01/RW.04, Lumajang	-8.12889	113.22605	8	f
+Warung Kopi Kita	Jl. Hatni, Lamongan	-6.88516	112.44296	8	c
+Warung Blitar/Lunaf's kitchen	Jalan Raya Wisma Tropodo 15, Sidoarjo	-7.36059	112.76334	8	f
+Toko Buku & Kitab ATS-TSUROYYA	Jl. Raya Mojo No.115, Kediri Kabupaten	-7.92837	111.95599	8	
+Sheba Rani Kitchen Resto	Jl. Surodinawan, Mojokerto Kota	-7.49000	112.42120	8	f
+Toko Kita Jaya Ponorogo	Jalan Gajah Mada 63, Ponorogo	-7.87105	111.47334	8	f
+Toko Buku & Kitab Mulia	Jalan Pondok Ringin Agung, RT.19/RW.04, Kediri Kabupaten	-7.77250	112.25023	8	
+Kit Worker	Jl. Raya Talang Agung No.74, Malang Kabupaten	-8.12876	112.55704	8	
+Awien Kitchen	Perum Pondok Candi Indah, Blok K 5, Jombang	-7.53445	112.24384	8	f
+Mandor Kita	Jl. Ikan Tombro Sel. II, Malang Kota	-7.92531	112.63318	8	
+PRIDE Coffee And Kitchen	Jalan Soekarno Hatta 17, Kediri	-7.80806	112.03967	8	c
+PRIDE Coffee And Kitchen	Jalan Soekarno Hatta 17, Kediri	-7.81206	112.03178	8	c
+UD.Kawan Kita	Jl. Gatot Subroto, Blora	-6.96667	111.36153	8	
+Depot Kita Petra	Jalan Siwalankerto 150, Surabaya	-7.33842	112.73766	8	f
+Joy's Fave Kitchen	Simokerto 6 No.12, Surabaya	-7.24054	112.75336	8	f
+Nomnom's Kitchen	Jl. Suropati No.65, Batu	-7.87455	112.51936	8	f
+Kampoeng Kita Hotel Waterpark	jl. Argopuro Raya Condong Bremi Kabupaten Probolinggo-Jawa T	-7.81623	113.38136	8	
+DeE Kitchen	Jl. Griya Kb. Jaya No.Kav.40a, Pasuruan	-7.65920	112.89783	8	c
+MG kitchen	Jl. Teluk Aru Tengah No.24, Surabaya	-7.21638	112.73222	8	f
+Warung Blitar/Lunaf's kitchen	Jalan Raya Wisma Tropodo 15, Sidoarjo	-7.35607	112.76020	8	f
+VINS Kitchen Eatery n Gelato	Jalan Palem Tengah 3, Sidoarjo	-7.34093	112.77235	8	c
+Kawan Kita Kediri	Jalan HOS Cokroaminoto 12, Kediri Kota	-7.82280	112.01914	8	
+Beranda Kita	Jl. Pagesangan Baru No.19, Surabaya	-7.33317	112.71635	8	c
+Top Noodle House & Kitchen	Jalan Raya Langsep 28, Malang	-7.97828	112.61260	8	f
+Teman Kita	Jl. Gadang Gg. VIII No.10, Malang Kota	-8.01187	112.62834	8	c
+Cip's Kitchen	Perumahan Joyogrand Blok L /109, Malang Kota	-7.94415	112.59490	8	f
+Imperial Kitchen Dan Dimsum Tunjungan Plaza	Tunjungan Plaza, Jalan Basuki Rahmat 12, Surabaya	-7.26227	112.73904	8	f
+Dunia Kemasan Kita	Jl. Rangsang No.20, Malang Kota	-7.99723	112.62576	8	
+Pakistan Kitchen	Jl. Amir Mahmud IX No.71a, Sidoarjo	-7.34099	112.78167	8	f
+Nonya Kitchen	Jl. Bukit Dieng, Malang Kabupaten	-7.97515	112.59737	8	f
+Ayo Kita Bugar	Ruko Griya Pagerwojo Indah A4 (Selatan Apotik K24), Lamongan	-7.11759	112.39715	8	
+Hao's kitchen	international village 2 blok A no.1 Citraland, Surabaya	-7.28548	112.65229	8	c
+Kafana Toko Online Buku dan Kitab	Jl. Taman Sari No.125, Kediri Kabupaten	-7.83699	111.97654	8	
+Rumah Kita Home Stay	Jalan Srikoyo 21, Jember	-8.14848	113.71610	8	
+Loe Kite Cart	Jl. Ikan Tombro, Malang	-7.93319	112.62983	8	c
+Mom's Ira Kitchen	Perum Griya Wirolegi Asri, Blok E12A, Jember	-8.18993	113.75506	8	f
+Ps Coffee & Kitchen	Jl. Ahmad Yani Timur, Kampungdalem, Kec. Tulungagung, Kabupa	-8.06613	111.90211	8	c
+Gunung Kitiran	Kabupaten Malang	-8.23778	112.82973	8	
+Nuinna Kitchen	Jl. Mastrip No.80, Bojonegoro	-7.14814	111.87553	8	f
+Sorrento Kitchen	Pakuwon City, Jalan Kejawan Putih Barat 17, Surabaya	-7.27579	112.80273	8	f
+Sorrento Kitchen	Pakuwon City, Jalan Kejawan Putih Barat 17, Surabaya	-7.27279	112.80738	8	f
+Rumah Kita	Jember	-8.14907	113.71611	8	
+R.A Kitchen	Jl. Kapten Tendean No.4 no 48, Nganjuk	-7.60721	111.89644	8	f
+Teras Kita	Unnamed Road, Pasuruan	-7.71651	113.01924	8	c
+Finalisa Kitchen	Jl. Melati, RT.16/RW.05, Malang Kabupaten	-7.97214	112.68307	8	f
+misami kitchen	Jl. Sukolilo Makmur III No.14, Surabaya	-7.28866	112.81339	8	f
+Lee Lauw kitchen	Jalan Imam Bonjol 58, Ponorogo	-7.87213	111.45888	8	f
+VINS Kitchen Eatery n Gelato	Jalan Palem Tengah 3, Sidoarjo	-7.35520	112.78419	8	c
+Wakaf Kita	Jalan Dokter Wahidin Sudirohusodo No.74, Jombang	-7.55081	112.22256	8	
+Gunung Kitiran	Batu	-7.85340	112.49918	8	
+Distributor Buku, Kitab, Al-Qur'an Imron	Jombang	-7.56262	112.19991	8	
+Kopi Kita Punya Cerita-Slow Bar	Jl. Permata Siwalan Indah No.E1-27, Sidoarjo	-7.43289	112.73995	7	c
+Top Noodle House & Kitchen	Jalan Dharmahusada Indah Timur 37, Surabaya	-7.27449	112.78203	7	f
+Griya Kitan Prasetyo Husodo	Ponorogo	-7.95286	111.53587	7	h
+Kitab Makna Petuk	Toko Kitab Pondok Pesantren HIDAYATUT THULLAB, Kediri	-7.83509	112.03120	7	
+Warung Kita	Jl. Raya Tambakromo No.Km. 01, Pati	-6.86997	111.04642	7	f
+Jack and John Kitchen	Pakuwon Mall, Level 2, Level 2 Near Chipmunk, Jalan Mayjen Y, Surabaya	-7.28921	112.67596	7	f
+Kios Waddakwah - Jual Kitab Kitab Salaf	Jalan Niaga 15, Malang	-7.99478	112.63042	7	
+Toko Beras Kita	Toko Beraskita. Jln Raya Saimbang.Kebonagung. Sukodono, Sidoarjo	-7.39455	112.67369	7	
+Han's Kitchen	Jl. TP. Joko Songo, Karanganyar	-7.64607	111.04774	7	f
+ponsel kita	Jl. Raya Kebon Agung No.96, Sidoarjo	-7.41583	112.67420	7	
+HYPE Kitchen & Bar Surabaya	Jalan Manyar Kertoarjo 66, Surabaya	-7.28027	112.76766	7	f
+Roti Maryam D'Kitchen	Jl. Wijaya Bar. No.38, Malang Kabupaten	-7.89142	112.66563	7	f
+Kali Kitiran (periodiskt vattendrag)		-7.34694	111.83640	7	
+Kitchen Set Malang Daneswara	Jalan Sawojajar 2 13, Malang	-7.96693	112.66460	7	
+Kitchen Set Surabaya Custom	Jalan Petemon Barat 23, Surabaya	-7.26790	112.72105	7	
+Kedai Teras Kita	Jl.Ra.Kartini No.85 Sukorejo, RT.03/RW.09, Wonogiri	-7.82503	110.92242	7	f
+Ayo Kita Bugar	Ruko Griya Pagerwojo Indah A4 (Selatan Apotik K24), Lamongan	-7.11140	112.41199	7	
+Warung Kita 99 Karangri	Jombang	-7.46035	112.39045	7	f
+Gintangan Desa Kita	Gintangan, Banyuwangi	-8.34000	114.31182	7	
+Parfum Cahaya Kita	Jl. Wiyung Bina Marga No.8A, Surabaya	-7.31399	112.69178	7	
+SUI Kitchen	PI-22, Jl. Sutorejo Prima Sel. V No.33, Surabaya	-7.26414	112.79169	7	f
+Anak Kita Day Care Bunda Vismi	Jl. Amir Mahmud IX No.46, Sidoarjo	-7.34099	112.78122	7	
+Menepi Kitchen	PERUM ARGOPURO BOULEVARD, AB 19 24., Kaliwates, Kec. Kaliwat, Jember	-8.17679	113.67115	7	c
+Yulia's Kitchen	Jl. Bukit Dieng Blok D No. 3, Malang	-7.97485	112.60101	7	f
+Megs Kitchen Olshop	Jalan Bandulan 8, Malang	-7.98038	112.60868	7	f
+Pyn's Kitchenette	istana dieng tengah III no.21, Kecamatan Sukun	-7.97725	112.60294	7	f
+Lakon Rakyat Kitchen And Coffee	Jl. Guntur 23, Malang	-7.96806	112.62703	7	c
+2 Seasons Kitchen	Jl. Kalpataru Kav. 3, Malang	-7.94814	112.62534	7	f
+Belis Bar & Kitchen	Jl. Abdul Gani Atas No. 42, Batu	-7.88281	112.51984	7	f
+Omah Kitir Café Factory	Jl. Ridwan, Kota Batu	-7.87054	112.51915	7	c
+Teh.kita Tropistimewa	tambakromo cepu, Kecamatan Cepu	-7.15540	111.57819	7	c
+Kedai Kita (K2) Bojonegoro	Jalan Raya Dander No.75, Bojonegoro	-7.23681	111.85603	7	f
+Zoey mom’s kitchen	Jalan Villa Batu Permata, Songgokerto, Batu, Batu City, East	-7.87342	112.49824	7	c
+Kite Slow Bar	Pasar Klojen Malang, Kota Malang	-7.97281	112.63686	7	c
+Nike's Kitchen	Jalan Danau Bratan V 2, Malang	-7.97541	112.65953	7	f
+Sarah Kim Kitchen	Jl. Villa Golf III No.9, Boro Teronggo, Tirtomoyo, Kec. Paki, Kecamatan Pakis	-7.93764	112.66820	7	f
+Karmul Kite Center	JL. URIP SUMOHARJO RT 02 RW 06 PLUMBON PANDAAN PASURUAN JAWA, Kecamatan Pandaan	-7.64879	112.69762	7	
+Kue tart & puding keko kitchen	Puri Indah CQ 07, Jambe, Sidodadi, Kec. Candi, Kabupaten Sid	-7.45387	112.68896	7	f
+FAY Cafe & Kitchen	Istana Mentari B2 no 11, Cemeng Kalang, Sidoarjo	-7.43976	112.68866	7	c
+Aura kitchin	Jalan Manukan Mukti 10, Manukan Kulon, Kec. Tandes, Surabaya	-7.26132	112.65940	7	c
+Kaya Kitchen	Jalan Raya Satelit Sel. No.IN 37, Surabaya	-7.26869	112.69238	7	f
+Hae Kitchen	Ruko Tierra Soho C12, Jl Raya Darmo Harapan, Kecamatan Sukomanunggal	-7.27306	112.69164	7	f
+Tio Kitchen	Waterplace Residence Ruko B-25, Kecamatan Wiyung	-7.29248	112.67271	7	f
+Ahjuma's Kitchen	Jl. International Village I Jl. Citraland Surabaya No.B1-16,	-7.29036	112.65021	7	f
+Tahu & Ronde Kitty	G Walk Citraland, Surabaya	-7.28871	112.65556	7	f
+Sahabat Kita Coffeshop & Barbershop	Dukuh Kupang Timur X no.31, Kecamatan Sawahan	-7.28297	112.71897	7	
+Armey Kitchen	Jl Opak 14, Surabaya	-7.28951	112.73469	7	f
+Foto Kita	Jl Kutai 44A, Surabaya	-7.29899	112.73216	7	
+Bakso Kita Lamongan	Jalan Sunan Drajat, Lamongan	-7.13396	112.41373	7	f
+Al El Kitchen	Jl. Soewoko No.89 Tlogoanyar Lamongan, Kecamatan Lamongan	-7.12531	112.41830	7	f
+Warkop Kopi Kita	Jalan Gubernur Suryo 266, Gresik	-7.14912	112.64024	7	f
+Evolutea Kitchen & Coffee	Jalan Kalimantan 39, Gresik	-7.13814	112.61684	7	f
+Pempek Wong Kito 19	Jl.Kalimantan Gresik Kota Baru	-7.14341	112.61528	7	f
+D'Chilli Kitchen	Jl. Dr. Wahidin SH no.120, Gresik	-7.16341	112.63380	7	f
+Tentang Kita Kebomas	Jl. Sunan Giri 22, Gresik	-7.16649	112.63864	7	c
+Rasa Kita	Jalan Moroseneng 21, Surabaya	-7.25066	112.64577	7	f
+Bakmi Mie-Kita	Jl Raya Tandes Lor 17B, Surabaya	-7.25877	112.68417	7	f
+Super Kitty	BG JUNCTION, Kecamatan Bubutan	-7.25516	112.73363	7	s
+Velan Kitchen	Jalan Raya Tenggilis 133A, Tenggilis Mejoyo, Surabaya, East 	-7.32017	112.75945	7	f
+Kita + Kita FOOD STUDIO	Raya Jemursari 220, Surabaya	-7.31664	112.75301	7	f
+Noodle House & Kitchen Galaxy Mall	Galaxy Mall Extension Lt 4, Surabaya	-7.27470	112.78217	7	f
+Carnaby Kitchen	Galaxy Mall 2, Surabaya	-7.27462	112.78199	7	f
+Kitty Depot	Jalan Bunguran 45, Surabaya	-7.24151	112.74413	7	f
+Ayam Bakar Ana Kitchen	jl muria, Kecamatan Bangkalan	-7.04432	112.72736	7	f
+Carnaby Kitchen	Tunjungan Plaza 6 lantai 3, Tegalsari	-7.26206	112.73827	7	f
+Toko Kopi Kita	Pasar Tunjungan Lt 1, Kecamatan Genteng	-7.26034	112.73923	7	c
+Pro Design Kitchen and Wardrobe	Jl. Mayjend Sungkono No. 9, Surabaya	-7.28990	112.71277	7	
+Ahjumma Kitchen	Jl. Manyar Kertoarjo 38, Kecamatan Mulyorejo	-7.28009	112.76546	7	f
+Mamamia Kitchenz	Jl.melon belakang gor mastrip gg. IV Rt.02/Rw.01, Kecamatan Kedopok	-7.78536	113.21435	7	f
+Vin's Kitchen	Jl. Melon Tengah No. 3, Kecamatan Waru	-7.35154	112.79047	7	f
+Kitty Baby Shop	Jl. Kertajaya No. 48, Surabaya	-7.27772	112.75222	7	
+Apotek Langgeng Kita	RT 13 RW 04 Dusun Nglebeng Desa Nglebeng, Kecamatan Panggul	-8.25423	111.45692	7	
+Narasa Kitchen	Jalan Raya Jabon, RT.02/RW.03, Tulungagung	-8.16555	111.96624	7	f
+Toko Kitab Makna Blitar - 98	Link. Krajan RT 2 / 5 Kel. Kademangan, Kecamatan Kademangan	-8.14485	112.14030	7	
+KITA Terang bulan & Crepes	Sananrejo, Turen	-8.14860	112.71289	7	f
+Toko Kitab Pusaka Citarum	Jalan Citarum 8 Suko Jogoyudan, Kecamatan Lumajang	-8.12935	113.23705	7	
+Feven Kitchen	RM58+R2W, Krajan, Sempusari, Kec. Kaliwates, Kabupaten Jembe, Kecamatan Kaliwates	-8.19041	113.66498	7	f
+M-Delight Kitchen	Jalan Janti Bar Blok C 12, Malang	-8.00359	112.61904	7	f
+Hungry Kitten Cafe & Resto	Jl. Belitung No.12, malang	-7.99344	112.62426	7	f
+Queenest Mahira Kitchens	Pesantren wetan, Kecamatan Glenmore	-8.32175	114.05576	7	c
+Langgeng Kitchen	Plengsengan Kampung Mandar Banyuwangi	-8.22564	114.35520	7	
+Tien Kitchen And Cafe	Paltuding, Banyuwangi	-8.07570	114.22215	7	f
+Mamura's Kitchen	Jalan Mojoroto Gg. V 25 A, Mojoroto, Kec. Mojoroto, Kota Ked	-7.80042	112.00101	7	f
+Kitchen Pecut	Jalan Lawu 47, Karanganyar	-7.59704	110.95224	7	f
+Paulin Bakehouse & Kitchen	Jl.Dharmahusada Permai, Kecamatan Mulyorejo	-7.27067	112.78355	7	f
+Byeols Kitchen	Ruko San Antonio N1, Mulyorejo	-7.26496	112.80663	7	f
+Kita Toko	Jalan Jaksa Agung Suprapto 11, Banyuwangi	-8.21632	114.36531	7	f
+Alam Kitchen	Jl. Teuku Umar No. 10, Kediri	-7.73240	111.95158	7	f
+Warkop Selera Kita	Jalan Dharmahusada Utara 40, Surabaya	-7.26400	112.77251	7	f
+Melita Kitchen Resto	Jl. DR. Cipto, Gudang, Kolor, Kecamatan Kota Sumenep	-7.01539	113.86671	7	f
+Toneeto’s Kitchen And Coffee	Jl Sultan Agung, Kota Kediri	-7.82433	112.01234	7	c
+Kito Supermarket Mulyosari	Jl. Raya Mulyosari, Surabaya	-7.26370	112.79581	7	
+FUKKURA RESTAURANT & CAFE by Menul Kitchen	Jalan Kaliwaron 312B, Mojo, Gubeng, Surabaya, East Java	-7.26435	112.77621	7	f
+NauNay Kitchen	Jalan Kapten Tendean 198, Kediri	-7.85107	112.02966	7	f
+Ima Kitchen	Jalan Kali Kepiting Jaya 2, Surabaya	-7.26294	112.77048	7	f
+Depot KiTA	JL.Kalimantan No.13, Blitar	-8.10086	112.17437	7	f
+Nina's Kitchen	Gumuk Kerang, Sumbersari, Kec. Sumbersari, Kabupaten Jember	-8.17706	113.71822	7	f
+Jo Cafe Authentic Coffee Bar & Kitchen	Jl Bondoyudo, Kecamatan Patrang	-8.16670	113.70621	7	f
+WH Kitrans PPR Pusat Pergudangan Romokalisari	Jalan Romokalisari 80, Surabaya	-7.19827	112.65255	7	
+Twins Kitchen	Jl. Semeru CC-01, Sidoarjo	-7.35385	112.75765	7	f
+Umi Pitut kitchen	Kedung Peluk, Sidoarjo	-7.34091	112.79733	7	
+BAKSO KITA	Jl. veteran kidule unisla lamongan depan puskesmas	-7.12336	112.41541	7	f
+Kedai Kita	puri erlangga Jl. Erlangga No.11 Blk N1, Sidoarjo	-7.46215	112.71484	7	f
+Plat Ag Kit Custom	Jl.manukwari, Blitar	-8.12902	112.21487	7	
+Kitchen Set Eka Jaya Style	Ds Masangan kulon Rt09Rw03, Gg. Macan, Sidoarjo	-7.38686	112.68749	7	
+Waroeng Kita	Jalan Moh Yamin 27, Pacitan	-8.18328	111.10088	7	
+Gunung Kitiran	Bubulan	-7.35389	111.83363	7	
+Lon malang kitchen	jl. raya batulengir desa bira tengah kec sokobanah, Sampang	-6.88944	113.39475	7	f
+Warujinggo, Kiteran, Kabupaten Probolinggo	Kiteran, Probolinggo	-7.80351	113.22802	7	
+Bakso Kita Bolone Dewe	Jl. Adil Lingkungan No.5, RT.01/RW.02, Tulungagung	-8.10242	112.01093	7	f
+Aeeko Kitchen	Jl. Giyanti, Blora	-7.12759	111.60403	7	f
+Imperial Kitchen and Dimsum	Jl. Jenderal Basuki Rachmat No.8-12 5th Floor Unit 026-029, Surabaya	-7.26340	112.74001	7	f
+Artamie Kitchen	Jalan S Supriadi 2e, Malang	-7.98783	112.62229	7	f
+Artamie Kitchen	Jalan S Supriadi 2e, Malang	-7.99400	112.61987	7	f
+Kitabiindonesia	Jl. Sultan Agung Suwaru Damarwulan Kepung Kediri, Kediri Kabupaten	-7.81088	112.26750	7	
+Paradise Kitchenware	Jalan Kenjeran 463, Surabaya	-7.24789	112.77956	7	
+Kitchen Barbershop	Jl. Gubernur Suryo No.34, Jombang	-7.55531	112.22710	7	
+Michelin Kitchen	Sutorejo Prima Selatan V blok PI-22, Surabaya	-7.26533	112.74184	7	f
+Hungry Kitten	Simpang Raya Langsep, Malang	-7.97687	112.61211	7	f
+Noodle House N Kitchen East Cost	East Coast Centre, Surabaya	-7.27685	112.80600	7	f
+Soto Sarinah Kita	Kios Papahan, Jl. Jend. A. Yani No.1, RW.27, Karanganyar	-7.58856	110.92726	7	f
+Dj’S Kitchen Banyuwangi	Jl. Kepiting, Banyuwangi	-8.23519	114.36302	7	c
+Toko Kitab Jubeer Sarang Al Anwar	Jl. Pasar Sarang, Rembang	-6.73926	111.66939	7	
+D'licious Kitchen & Beer	Jalan Niaga Gapura 10, Surabaya	-7.29104	112.65482	7	
+Karang Kitri Kandangan	Kediri Kabupaten	-7.75678	112.28390	7	
+Karang Kitri Kandangan	Kediri Kabupaten	-7.75823	112.28579	7	
+Warung Berkuah Kita Bersinar (Sayap & Ceker Pedas Malang)	Jl. Ikan Gurami No.1, Malang	-7.92704	112.62694	7	f
+Gedung kita KARTINI lawang	Malang	-7.84331	112.69900	7	
+Ponsel Kita	ponsel kita\nJl. Raya Kebon Agung No.96, Sambang, Kebonagung	-7.39913	112.67385	7	
+Kampung Kemendung Momy Kitchen	Jl. Lurah Abu Bakar No.01, RT.01/RW.01, Jombang	-7.60658	112.12193	7	
+Hello Kitty Salon & Spa	Jalan Sigura Gura 30, Malang	-7.95777	112.60895	7	
+Yuki Kitchen Lumajang	Lumajang	-8.10766	113.23206	6	f
+Nabila Kitchen	Jalan La Sucipto 43, Malang	-7.94895	112.66038	6	f
+Joika Cheesecake and Kitchen	Ruko Promenade, Jl. Dr. Ir. H. Soekarno No.26-27, Surabaya	-7.31567	112.78091	6	f
+Sultan Kitchen	Kudus	-6.80873	110.85204	6	f
+Terjemah Kitab Lirboyo.id	Alamat: Lirboyo, Mojoroto, Kota Kediri, East Java 64116, Ind	-7.83148	111.98775	6	
+Terjemah Kitab Lirboyo.id	Alamat: Lirboyo, Mojoroto, Kota Kediri, East Java 64116, Ind	-7.82184	111.99245	6	
+Foto Kita	Jl. Kutai No.44 A, Surabaya	-7.29366	112.73221	6	
+Kitchen Set Billio	Jalan Cakalang 282, Malang	-7.92927	112.64207	6	
+Soto Depot Kita Hj. Supini	Jl. Laras Liris No.98, Lamongan	-7.11320	112.41613	6	f
+Mitra Teknik Kitchen Stenless	Jalan Raya Sumber Rejo 142, Surabaya	-7.22397	112.60342	6	
+Kitchen Set Malang Dewape	Dewape Design Interior, Malang	-7.94421	112.64616	6	
+Kitchenset Blitar	karang anyar nglegok, Blitar	-8.01034	112.23235	6	
+Sengkelat Kitchen	Gg. IV No.59, Gresik	-7.16707	112.63591	6	f
+kitchenspace.id	Jalan Embong Gayam 11, Surabaya	-7.26810	112.74284	6	f
+Kitab Kitab Makna Pesantren Petuk	Koperasi pondok pesantren hidayatut thullab Jl bagrug gang m	-7.84366	111.99857	6	
+WOW Kitchen Equipment	Komplek Pertokoan Wow 28, Malang	-7.98010	112.65414	6	c
+Noodle House & Kitchen PTC	Pakuwon Trade Center Lt. 3 Unit 1 No. 31-32, Surabaya	-7.29246	112.73705	6	f
+Nom Nom Kitchen Malang	Jalan Selorejo B 17, Malang	-7.95611	112.63354	6	f
+Karangayar Body Kit & Body Repair	Karanganyar	-7.58259	110.96008	6	
+Ropheka's Kitchen	ITC Surabaya, Jl. Gembong No.20 -30 Lt. 3 / FC 49	-7.24085	112.74600	6	f
+Meicha Kitchen Tart and Brownies	Lamongan	-7.20316	112.30126	6	f
+Persada Adv-Seminar Kit	Graha Sukun permai B16, Gg. 3 No.03, RT.06, Malang Kota	-7.99557	112.60451	6	
+Kitagawa Pesona Bali	Jl. Mbelik Gede, Wonogiri	-7.83885	111.06270	6	f
+Maxim Kitchenware	Jalan Ahmad Yani 1A, Sidoarjo	-7.38051	112.72662	6	
+Kito Supermarket	Jalan Raya Mulyosari, Surabaya	-7.25959	112.79559	6	
+Belanja kita	Surabaya	-7.33576	112.77975	6	
+Panda Kitchen	San Diego Cluster 31, Surabaya	-7.26955	112.80627	6	f
+klinik_kita_jombang	Jalan Jenderal Ahmad Yani 76, Jember	-8.25368	113.34305	6	h
+Kedai Kopi Kita	Jl. Gajah Mada No.138, Sidoarjo	-7.45829	112.71747	6	c
+Bumi Kitiran	Kantor Kecamatan Bumi Ji, Jalan Raya Punten 17, Batu	-7.86373	112.53558	6	
+Kitabersih.com	Jalan Suropati 128, Batu	-7.87428	112.51307	6	
+Kopi Antara Kita	Jalan Keputih Tegal 21, Surabaya	-7.29836	112.80125	6	c
+HAINU Kitchen & Bakery	Jl. Kelurahan No.222a, Pasuruan	-7.77098	112.74328	6	f
+Orange Kitchen	Jalan Simpang Borobudur 27, Malang	-7.93831	112.63725	6	f
+Hello Kitty Salon & Spa	Jalan Sigura Gura 30, Malang	-7.95767	112.61097	6	
+0813.3143.7644 Jasa Pembuatan Kitchen Set Aluminium Ngawi	Jasa pembuatan kitchen set aluminium Ngawi, jual kitchen set	-7.40818	111.45001	6	
+New Hello Kitty Salon & Studio	desa mejuwet selatan rel kereta api, Bojonegoro	-7.16286	112.04556	6	
+Maxim Kitchenware	Jalan Ahmad Yani 1A, Sidoarjo	-7.38450	112.72834	6	
+Warung Kita	Jl. Hasanudin, Banyuwangi	-8.36429	114.15623	6	f
+Balkoni Coffee and Kitchen	Jalan Pagerwojo 37, Sidoarjo	-7.44027	112.71078	6	c
+Giras Kita	Jl. Mojo Tegal, Surabaya	-7.27142	112.76460	6	c
+Dunia Kita	Jalan Merak 5, Madiun	-7.64833	111.51722	6	
+Tukang Kitchen set Wonogiri Sukoharjo	Jatisrono, Wonogiri, Indonesia	-7.82967	111.14874	6	
+Interior Design Kitchen Set Bello	Mulyorejo barat 30, Jl. Mulyorejo Barat No.30, Surabaya	-7.26768	112.77530	6	
+Kopi Antara Kita	Jalan Keputih Tegal Timur 17, Keputih, Kec. Sukolilo, Kota S, Surabaya	-7.29105	112.80141	6	c
+Gudang Kitab Makna Pesantren Petuk,Kitab Terbitan Petuk	Toko Kitab Makna Pon. Pes Hidayatut Thullab Petuk\nJln. Bagr, Kediri Kabupaten	-7.84866	111.97392	6	
+Kitchen Set Minimalis Kota Malang	Jalan Joyo Agung 10, Malang	-7.93931	112.59270	6	
+The Kitanara Regency	The Kitanara Regency, Gang Seruni, Pulo Lor, Jombang	-7.56372	112.22171	6	
+The Kitanara Regency	The Kitanara Regency, Gang Seruni, Pulo Lor, Jombang	-7.54244	112.22560	6	
+Cold Kitchen	Jl. Brawijaya No.137 A, Kediri Kabupaten	-7.75564	112.17932	6	f
+Kitchen Ratih	jl.kemasan no 34 gumeno manyar gresik rt08 rw03	-7.07044	112.55486	6	f
+Dino Kitchen Surabaya	Perumahan Gurung Sari Indah 5, Surabaya	-7.31664	112.70165	6	f
+Lapak Kita	Jalan Irian Jaya 19, Mojokerto	-7.48502	112.43658	6	f
+Brownies KITA Sragen	Jl. Sukowati No.149, Sragen	-7.42863	111.01442	6	f
+Oriane Kitchen	Jl. Cengger Ayam I kav H2, Malang Kota	-7.94548	112.63071	6	c
+Luna Kitchen Suki n Steak	Ptc supermall surabaya	-7.28932	112.67421	6	f
+Gudang Kitab Makna Pesantren Petuk,Kitab Terbitan Petuk	Toko Kitab Makna Pon. Pes Hidayatut Thullab Petuk\nJln. Bagr, Kediri Kabupaten	-7.81665	112.01720	6	
+Alat Teknik Kita	Ruko RMI, Jl. Ngagel Jaya Selatan No.24 Blk F, Surabaya	-7.29487	112.76112	6	
+La Joya Kitchen	Jalan Gajah Mada 152, Sidoarjo	-7.45906	112.71767	6	f
+Idealist Coffee & Kitchen	Jalan Imam Bonjol, Tulungagung	-8.11330	112.02745	6	c
+Taipei Kitchen	Pasar Atom Foodcourt Lantai 4, Jl Bunguran 45, Surabaya	-7.24799	112.74680	6	f
+AURUM Kitchen	sebelum Stasiun Gambringan, Dusun Pengkol, Grobogan	-7.14435	110.91242	6	c
+Gank Kitchen and Lounge	Jl. Pattimura, Kudus	-6.81881	110.85255	6	
+Kusuma Kitchen	Jl. Raya Bromo No.67254, Probolinggo	-7.92147	112.96439	6	f
+mommade_kitchen	Jl. Joyo Suko No.10a, Malang Kota	-7.94947	112.60387	6	f
+Kome's Kitchen	Surabaya	-7.29974	112.65444	6	s
+Fancy Hello Kitty	RUKO MERR BOULEVARD RAYA PANDUGO B19 SURABAYA	-7.31336	112.78241	6	
+jota.kitchen	Jalan Manyar Rejo V 8, Surabaya	-7.29487	112.76591	6	f
+Ayam Geprek Njerit Cafe & Kitchen	Jalan Raya Cinde 12, Mojokerto	-7.48316	112.42368	6	f
+Nof's Kitchen	Jalan Agus Salim depan SMAN 1 No.95, Batu	-7.87934	112.52803	6	c
+Klinik Sunat Kita Alif Lam Mim	surya agung, Sidoarjo	-7.36245	112.70365	6	h
+Travel Blora Kita	jln banjarejo dukuh, Blora	-7.00243	111.38874	6	
+Lemon Lime Kitchen Catering	Jl. kendal Sari Selatan No.8, Surabaya	-7.31602	112.78406	6	
+Kita Travel Jember	JL. M.H. Thamrin No. 28 Tegal Besar, Kaliwates, Jember	-8.18439	113.66968	5	
+Red Bricks Kitchen	Jalan Mayjend Sungkono 2, Madiun	-7.63919	111.51691	5	f
+Bongsopotro kampung kita	bongsopotro saradan-madiun	-7.55394	111.74928	5	
+J&R Kitchen	🏠 Jl. Bengawan Solo 4, No. 16, Ringinanom, Nganjuk	-7.60919	111.90957	5	f
+B'kenz Mallers My Kitchen	Jalan Dr Wahidin 9, Gresik	-7.16719	112.60015	5	f
+B'kenz Mallers My Kitchen	Jalan Dr Wahidin 9, Gresik	-7.16332	112.61365	5	f
+Kitchen Magic	Studio Foodcourt FC-21, 1th Floor, Surabaya	-7.27216	112.77370	5	
+Rental Alat Berat Malang Karya Kita	Jalan Wijaya Kusuma 33, Malang	-7.95369	112.67596	5	
+Kisah Kita Ngopi Universe	Jalan Kavling DPR III 4, Sidoarjo	-7.44050	112.71310	5	c
+Hazna Kitchen	Perumahan Puri Kenari Asri No.15 Blok J, Blitar	-8.11440	112.16692	5	
+Kedai Kita BWI	Banyuwangi	-8.42442	114.23487	5	f
+Resto-Mart Kitchen Super Store	Jalan Raya Kertajaya 41-43, Surabaya	-7.27726	112.75227	5	
+Depot Kita	No.15, Jalan Raya Wisma Tropodo blok-Y, Sidoarjo	-7.35649	112.76385	5	f
+Toki-Toki Cafe & Kitchen	Jalan Ki Hajar Dewantara 43, Surakarta	-7.55413	110.85686	5	c
+D'Kitchen	Perumahan Graha Banjaragung B-7, Mojokerto Kabupaten	-7.49582	112.43688	5	f
+Toko Buku Kitab Al Inayah	Jl. Alun-Alun Timur No.32, Ponorogo	-7.87108	111.46114	5	
+Villa Kitty	depan jatik park, RW.2, Batu	-7.88742	112.53156	5	
+Java 21 Kitchen - Jember	Jember Roxy Square	-8.18695	113.66687	5	f
+Kita Jaya	Jl. Raya kediri blitar	-7.71007	111.93401	5	
+Papapo Kitchen	150M Barat KUA Jl. Raya Asembagus, Situbondo	-7.75021	114.21082	5	f
+KOS KITA	Jl. Kutai Gg. I No.14-A, RT.007/RW.06, Surabaya	-7.29366	112.73291	5	
+Tarbiyah Grosir Kitab	Jalan Diponegoro 7, Tuban	-7.07358	111.97330	5	
+R Kitchen Resto and Catering	Gagakan No.03, Blora	-7.12513	111.60452	5	
+Tambak Kita	Jalan Raya Larangan Tokol, Tlanakan, Pamekasan	-7.19960	113.47062	5	
+Le’is Kitchen	Jalan Ahmad Yani 60, Tuban	-7.06267	112.00321	5	f
+Melior Kitchen System	Jl. Kutisari Besar No.Kav.32 Kav 60263, Surabaya	-7.33237	112.74112	5	
+Kampoeng Kita	Bremi, Jl. Argopuro Raya, Probolinggo	-7.87569	113.38464	5	
+Magnolia Urban Kitchen	Tenggilis, Surabaya	-7.32075	112.76341	5	c
+Tiga Tuan Kitchen & Bar	Jalan Adityawarman 55, Surabaya	-7.29436	112.73036	5	f
+Tahu & Ronde Kitty	Jalan Bunguran, Surabaya	-7.24119	112.74538	5	f
+Custom Interior Kitchen Set Partisi Ruangan	Jl Veteran Sukorame, Kediri	-7.67500	111.93297	5	
+Kitabah Academy - Belajar Nulis Arab Rapi	Jalan Imam Bonjol 81, Jombang	-7.53380	112.21899	5	
+Cheff depot kitty	Jalan Jelidro 50, Surabaya	-7.26690	112.66219	5	f
+Noodle House & Kitchen	Galaxy Mall Ext. 4th floor, Sidoarjo	-7.34597	112.77842	5	f
+Kedai Kita	Jember	-8.18158	113.65353	5	f
+Tentang Kita Coklat & Toast Tawangmangu Lowokwaru Kota Malang	Area PERTASHOP, Jl. Tawangmangu No.11, Malang Kota	-7.96079	112.63168	5	f
+Hungry Tummy Kit	Jl. Raya Bypass Pandaan, Kali Tengah, Karang Jati, Kec. Pand	-7.66519	112.69818	5	f
+Les Baca Ahe Cita Kita	Jalan Desa Depok 11, Grobogan	-7.11588	110.91145	5	
+Kitty Shop Bojonegoro	Jalan Kartini 10, Bojonegoro	-7.15026	111.88445	5	
+Java 21 Kitchen - Jember	Jember Roxy Square	-8.17662	113.69006	5	f
+LD Kitchen Malang	Jalan Semeru 48, Malang	-7.97430	112.62543	5	
+𝐊𝐈𝐓 𝐅𝐄𝐒𝐓𝐀𝐒	Jl bagrug. Dsn. Petuk ds. Puhrubuh kec. semen, Kediri	-7.82880	111.97845	5	
+Toko Kitab Albarokah	Karangmangu Sarang, Rembang	-6.74072	111.67273	5	
+Megs Kitchen Olshop	Jalan Bandulan 8, Malang	-7.98256	112.60449	5	f
+Langgeng Kitchen	Plengsengan Kampung Mandar Banyuwangi	-8.23334	114.35108	5	f
+Bongsopotro kampung kita	bongsopotro saradan-madiun	-7.53962	111.69238	5	
+Kitchenset Murah Sidoarjo	Puri Maharani 4, Sidoarjo	-7.35780	112.70773	5	
+Puri Kitchen	Jalan Rama 7, Jembrana	-8.35730	114.61607	5	f
+KB dan TK Permata Kita	Kudus	-6.82969	110.90591	5	
+Kurnia Kitri Ayu Farm Malang	Jalan Rajawali 10, Malang	-7.99087	112.61993	5	
+Meubel dan Furniture Tukang Kita	Timur Pasar Blokagung, Karangdoro, Tegalsari, Banyuwangi	-8.42919	114.14165	5	
+Marionyx Kitchenware and Gift	Jalan Lebak Rejo Utara III 2, Surabaya	-7.24807	112.77898	5	
+Naya's kitchen	Jl. Wisma Kedung Asem Indah No.20 Blk O, Surabaya	-7.31788	112.77950	5	f
+Katering Sasa Diet Kitchen	no.149 A, Jl. Letjen Suprapto No.149 A, Nganjuk	-7.61642	111.88933	5	f
+Kitchen Magic Indonesia	Lenmarc Mall, Surabaya	-7.26087	112.75830	5	c
+Linda Kitchen	Perumnas Jl. Jambu No.5, Pati	-6.74071	111.02789	5	
+Toko Buku & Kitab Online	PPHT Petuk, Kediri	-7.83402	111.95164	5	
+Toko Buku & Kitab Online	PPHT Petuk, Kediri	-7.83315	111.94766	5	
+Toko Buku & Kitab Online	PPHT Petuk, Kediri	-7.84856	111.97417	5	
+Liana Roemah Tjoklat Kitchen and Bakery	Jalan Diponegoro 117, Sidoarjo	-7.45825	112.71389	5	f
+Nasi Kulit Kita	Woodland WL 15 no 31 Citraland, Surabaya	-7.27371	112.64147	5	f
+HAPSI Ngaji kitab pesantren	kerpangan leces probolinggo jawa timur	-7.83106	113.22665	5	
+Marionyx Kitchenware and Gift	Jalan Lebak Rejo Utara III 2, Surabaya	-7.24074	112.78101	5	
+Ma'Dewi Kitchen	Jalan Joyo Agung 3, Malang	-7.93476	112.57594	5	f
+Ma'Dewi Kitchen	Jalan Joyo Agung 3, Malang	-7.96490	112.57209	5	f
+Ma'Dewi Kitchen	Jalan Joyo Agung 184, Malang	-7.93840	112.58649	5	f
+Jasa Laundry Kita	Jalan Raya Pantai Prigi 19, Trenggalek	-8.28046	111.72708	5	
+Bee Kitchen Tulungagung	Jl. Raya Bandung Prigi, RT./ RW/RW.007 / 002, Tulungagung	-8.19040	111.73424	5	
+Warung Selera Kita Bebek Goreng Cak Fiq	ngraho bojonegoro	-7.25011	111.53249	5	f
+Kita Sauna	Jalan Dukuh Kupang XVI 81-85 Surabaya, jawa timur	-7.28432	112.71555	5	h
+Percetakan Murah Malang "Kitajaya Falahnaa"	Malang	-8.15059	112.71532	5	
+Hims Kitchen	Jalan Dharmawangsa ix/4, Surabaya	-7.27121	112.75607	5	f
+Go Meal Kitchen	Jalan Magersari 3 4, Sidoarjo	-7.44852	112.71378	5	f
+Secret Kitchen	Dusun krajan desa urek-urek Rt/RW: 28/04, Malang Kabupaten	-8.15596	112.66655	5	f
+Interior Kitchen Set Malang Batu	jalan Wiyung Surabaya	-7.27390	112.72433	5	
+Deluna Kitchen Official	Jalan Jambangan Kebon Agung Asri, Surabaya 60232, Indonesia	-7.32419	112.71426	5	f
+Teh Kita Original Food & Drink	Pasuruan	-7.76098	112.73508	5	c
+Noodle House & Kitchen East Coast	Kejawan Putih, Surabaya	-7.26718	112.77322	5	f
+Gereja Kristen Al Kitab Indonesia	Jalan Pakis Gunung II 9-A,Pakis,Sawahan, Jombang	-7.54823	112.23650	5	m
+Dears Kitchen	Perum mager sari indah Jl. Udang No.02, Pasuruan	-7.59046	112.78464	5	f
+Warunk mbah kita	Jl. Batoro Katong, Ponorogo	-7.86114	111.47613	5	c
+Kita Cuciind	Surabaya	-7.33015	112.79721	5	
+Rumah Pangan Kita - RPK Bundahay	Sumenep	-7.00662	113.85960	5	
+Koperasi Grosir Kitab Almiftah	Sampang	-6.92561	113.27351	5	
+Warung Dhahana Kitchen	Jl. Asparaga No.17, RT.2/RW.15, Kediri Kabupaten	-7.75296	112.18599	5	f
+Herman Ponsel Kita Sukodono	Jalan Kebon Agung 60, Sidoarjo	-7.41443	112.67400	5	
+Perabotan kita	jl. bulakrukem gg7a No. 09, Wonokusumo kec. Semampir, Surabaya	-7.21804	112.75071	5	
+Hana Kitchen Cake Dan Bakery	Malang Kabupaten	-8.03402	112.76737	5	f
+Toko Saudara Kita Merakurak	Ds.Tuwiri Wetan 5/3 no.10, Merakurak, Tuban	-6.89889	111.95842	5	s
+Kharim Toko Kitab Alystoree / Ayuberkah	Jl. Santri, Kediri Kabupaten	-7.90517	111.95699	5	
+Sewa Mobil Kita	Widya Kencana K2/1, Surabaya	-7.26530	112.74300	5	
+HYC Hidroponik and Kitchen	Pondok Blimbing indah tengah xiii J6 No.27, Malang Kota	-7.93846	112.65280	5	f
+Kita Yamaha	Jalan Trunojoyo 116, Jember	-8.17536	113.69780	5	
+TOKO Pramuka KITA Asembagus	DUKUH RAASAN TRIGONCO RT.01 RW.01 ( PERUMAHAN DINAS SD NEGER, Situbondo	-7.70139	114.00401	5	
+kepo kitch	VII/31, Jl. Nyai Ageng Arem Arem, Gresik	-7.15238	112.65532	5	
+Almeera Kitchen	Sungwi, Jl. Gajahmada No.RT. 12, RW.03, Magetan	-7.60778	111.41881	5	f
+Kitunda Bar	Aston-Bojonegoro City Hotel, Jalan M H Thamrin 100	-7.14725	111.87563	5	
+Nadiva Kitchen	Perumahan TNI AL, Jl. Kedaton II No.21, Sidoarjo	-7.47936	112.70190	5	f
+Ant Production - Percetakan & Seminar Kit	Jalan Antariksa 1, Surakarta	-7.55513	110.86094	5	
+Tas Souvenir Kitajaya Falahnaa	Jalan La Sucipto 22, Malang	-7.94865	112.65591	5	
+Ocha Kitchen	Jl. Jalak No.3, Malang Kota	-7.99161	112.61720	5	f
+Cellcutter Alat Kitan Elektrik	Jl. DR. Sutomo GG 4 No.17 RT 04 RW 22, Jember	-8.20566	113.61063	5	
+Kebun Kita	Jalan Residen Sudirman 66, Surabaya	-7.26034	112.75356	5	
+Warung Kita	Jalan Pulau Merah, Banyuwangi	-8.59674	114.03003	5	f
+kitchenset_sda_sby	jln ki suryo jati utara, Sidoarjo	-7.35858	112.70319	5	
+Undangan Nikah Murah || Media Kita Bersama	Purworejo, Jl. Perumahan Nuansa Bringin Asri No.5 Blok G, Kediri Kabupaten	-7.74294	112.18652	5	
+Toko Kita	Jl. Ps. Tepas, RT.2/RW.2, Ngawi	-7.49515	111.41643	5	
+Penta Roti Oishi Kitchen & Pastry	Jalan Indragiri 48, Surabaya	-7.29168	112.73083	5	f
+Toko Buku Kitab Ausath	Jl. Panji No.134, RT.02rw/RW.1, Kediri Kabupaten	-7.84279	111.98943	5	

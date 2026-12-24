@@ -1,0 +1,10 @@
+STI Vihāra Dhamma Kerti	Dsn. Rejoagung RT/RW 04/02, Ds. Sumberagung, Kec. Pesanggara	-8.55669	114.05255	9	m
+SDN 1 Sumberagung	Jl. Sukomade, Dusun Rejoagung	-8.55420	114.04790	9	
+RTQ An Nuur	BTN Griya Husada Blok A No 18, Krajan Utara, Sumber Porong, 	-8.54274	114.05868	8	
+Kemurahan Toko	Jalan Silir Agung, Banyuwangi	-8.55500	114.05231	8	
+Warung Makan Mbok Wo	Banyuwangi	-8.55666	114.05137	7	f
+Doni Alumunium	Jl. Sukomade, Banyuwangi	-8.55895	114.05444	7	
+Pasar Templek	Banyuwangi	-8.55641	114.05028	6	
+Masjid Nurul Huda	Jl. Sukomade, Dusun Rejoagung	-8.54968	114.04100	6	m
+Pesantren Pondok Gebang Ar Ridlo Bumi Istighfar	Unnamed Road, Banyuwangi	-8.55481	114.05487	5	
+Warung Tongseng Suprat	Jalan Sukomade	-8.55465	114.04812	4	f

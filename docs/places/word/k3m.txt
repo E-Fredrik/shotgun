@@ -1,0 +1,4 @@
+K3MART Tunjungan	Jl. Tunjungan No.53, Surabaya	-7.25968	112.73922	9	s
+K3MART Tunjungan Plaza 1	Tunjungan Plaza 1, Lantai 4, Jl. Jenderal Basuki Rachmat No., Surabaya	-7.26364	112.74071	9	f
+K3MART Graha Pena	Jl. Ahmad Yani No.88, Surabaya	-7.32039	112.73256	8	s
+K3mart	Jl. Basuki Rahmad, Kecamatan Klojen	-7.97869	112.62949	7	s

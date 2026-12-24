@@ -1,0 +1,34 @@
+KEDAI D-5	Jalan Lumajang - Jember, Jombang, Kecamatan Jombang, Kabupaten Jember	-8.25850	113.34306	9	f
+Mie Jedir Lestari	Jl. KH. Dewantara No.32, Jember	-8.25969	113.34518	9	f
+MTs Mabdaul Maarif	Jl. KH. A. Zaini Syafaw, Jember	-8.25336	113.34143	9	
+Pp. Durrotut Tholibin Jombang	Jalan abuya Hamka 52, Jember	-8.25266	113.34630	9	
+Musholla Sunan Ampel Krajan Ii Jombang Jember Jatim	Jalan Ir. Juanda 31 Krajan II Jombang Jember	-8.24904	113.34190	9	m
+MAN 3 Jember	Jl. A.Yani No.76, Jember	-8.25370	113.34291	9	
+Toko Basmalah Sidogiri Jombang	Jl. Krakatau, Jember	-8.25810	113.34182	8	s
+MI Al Maarif 02 Jombang	Jl. KH. A. Zaini Syafaw, Jember	-8.25190	113.34097	8	
+Warung Sate Bu Yani 2	Jl. Kencong Lumajang No.16, Jember	-8.25799	113.34156	8	f
+Sinar Hokky Listrik	Jl. Kencong Lumajang Jl. KH. Dewantara No.145, Jember	-8.25779	113.34152	8	
+Masjid Ulul Azmi	Jalan KH Wahid Hasyim 35, Jombang	-8.25305	113.34164	8	m
+CAKRA Depot & Cafe	jombang, Jember	-8.25761	113.34145	8	c
+MAN 3 Jember	Jember	-8.24442	113.34673	7	
+Mya Copy Centre Jombang - Jember	Selatan Masjid Besar Al-Huda Jombang Jember, Kecamatan Jombang	-8.25849	113.34064	7	
+Mya Copy Centre (Percetakan)	Jl. Selatan Masjid Al Huda Jombang Jember, Kecamatan Jombang	-8.25853	113.34061	7	
+Kantor Kecamatan Jombang	Kencong	-8.24418	113.34724	7	
+SMK YP 17	jombang, Jember	-8.25940	113.34731	7	
+Masjid Walisongo Jombang	Jalan Krajan 2, Jember	-8.25769	113.34076	7	m
+Bakso Pak Kamali	Jombang-kec.jombang-kab.jember	-8.25773	113.34138	6	f
+Masjid besar Al-Huda Jombang Jember	Kec Jombang, Jember	-8.25771	113.34098	6	m
+klinik_kita_jombang	Jalan Jenderal Ahmad Yani 76, Jember	-8.25368	113.34305	6	h
+Orphanage Foundation Darush Shibyan	Jember	-8.25382	113.34718	6	
+SMP Islam Al Hadi Jombang	Jl. Buya Hamka No 52. Jombang Jember kode pos	-8.25308	113.34656	6	
+Ahass 16409 Bintang Motor	Jl. KH. Dewantara No.38, Jember	-8.25943	113.34461	5	
+Bintang Motor	Jalan Ki Hajar Dewantoro 41, Jember	-8.25943	113.34461	5	
+Bank BRI UNIT Jombang	Jl. KH. Dewantara No.26, Jember	-8.25782	113.34171	5	a
+Lapangan Sawunggaling	Jl. A.Yani No.78, Jember	-8.25007	113.34458	5	
+Indomaret	Jalan Ki Hajar Dewantara 157, Jember	-8.25783	113.34013	5	s
+Apotek Binar Farma	Jl. KH. Dewantara No.46, Jember	-8.25909	113.34399	5	h
+Bakso Solo Lestari	Jl. KH. Dewantara, Jember	-8.25970	113.34525	4	f
+Java Travel	Jl. Lumajang - Jember	-8.25889	113.34367	4	
+TK Muslimat 3	Jalan Jenderal Gatot Subroto 2,Candimulyo,Jombang, Jember	-8.25535	113.34319	3	
+Ho-Kago Cafe and Studio	Jl. KH. Dewantara No.90, Jember	-8.25990	113.34507	3	f
+Berkah Unggas	Unnamed Road, Jember	-8.24805	113.34333	3	

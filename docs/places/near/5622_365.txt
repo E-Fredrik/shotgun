@@ -1,0 +1,5 @@
+Salon Amel	Unnamed Road, Banyulegi	-7.30990	112.45039	9	
+MRKC	Jalan Kauman 100, Malang	-7.30128	112.44238	8	
+Sanggar Seni Mustika Giri	RT./RW/RW.001/001, Gresik	-7.30114	112.44853	8	
+gbt pancaran kasih	Banyulegi	-7.31127	112.45093	4	m
+Warung balong	Unnamed Road, Banyulegi	-7.30955	112.45115	3	c

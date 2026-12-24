@@ -1,0 +1,24 @@
+Warung Kembang	Jl. Semeru No.89, Jember	-8.22600	113.65563	9	f
+MTs Ma'arif Ambulu	Langon Ambulu, Jember	-8.22988	113.65527	9	
+Puskesmas Ajung	Jl. Curah Kates No.100, Jember	-8.23302	113.65604	9	
+SD Negeri 03 Pancakarya	Jalan Semeru, Ajung, Jember, East Java	-8.22885	113.65553	8	
+MTs Al FALAH Ajung Jember	Jln. Argopuro no. 64 - Dsn. Durenan, Ds. Klompangan, Kec. Aj	-8.23862	113.65485	8	
+MTs Swasta Miftahul Ulum	Jalan Rumah Sakit Prawiro 01, Jember	-8.23583	113.65607	8	
+SPPBE PT Mega Hulu Energi	Jl. Semeru No.99, Jember	-8.22892	113.65552	8	
+Masjid Baitul Ijabah	Jl Semeru, Ajung, Jember	-8.23633	113.65421	8	m
+CV Bumi Mas Perkasa	Jl. Semeru No.888, Jember	-8.22546	113.65552	7	
+Posbakum Desa Klompangan	Jl. Curah Kates No.40, Jember	-8.23301	113.65543	7	
+Kantor Desa Sukamakmur	Jalan Ptpn XII 3, Jember	-8.23798	113.64725	7	
+Masjid Al Mubarok	Gumuk Segawe, Jember	-8.23587	113.65574	7	m
+Haziq Kurma Jember - Kurma & Oleh-Oleh Umroh & Haji	Jalan Argopuro 99, Jember	-8.23995	113.65462	7	
+Manarul Huda	Jember	-8.23837	113.65848	5	
+Lapangan Desa Pancakarya	Jember	-8.22279	113.65519	5	
+Masjid Baitul Ghufron	Krasak Pancakarya, Ajung, Gumuk Segawe, Klompangan, Jember	-8.23587	113.65575	5	m
+Smks Tunas Bangsa	MANGARAN, Jember	-8.23290	113.65961	5	
+Aliya Cell	Jl.argopuro, Jember	-8.23946	113.65459	5	
+Bakso Puas Khas Jember Cak To Klompangan	Jl. Raya Ambulu, Jember	-8.23434	113.65444	4	f
+Madrasah Diniyah As Sathoriyah	Jember	-8.23534	113.64026	4	
+Posbankum Desa Sukamakmur	Jember	-8.23798	113.64750	3	
+AY Manuk	Jl. Jenderal Gatot Subroto IV, Tembaan, Kepatihan, Kec. Kali	-8.23693	113.65543	3	
+Lautan indah	ambulu, Jember	-8.22263	113.65581	3	
+Garasi Mirza Trans	Jember	-8.23736	113.65024	3	

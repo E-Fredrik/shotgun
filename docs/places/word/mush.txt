@@ -1,0 +1,664 @@
+Masjid Mushab bin Umair	Jl. Ahmad Yani Jl. Perintis, Bondowoso	-7.92228	113.81497	9	m
+Mushola Attadloru Ceria	Jalan Jawa, Kediri Kabupaten	-7.79497	112.17966	9	m
+Pondok Pesantren Darul Mushtofa	Jl. Gedangan, Karanganyar	-7.62278	111.08296	9	
+Musholla Al Fattah	Jl. Laksda Adi Sucipto, Jombang	-7.52874	112.22929	9	m
+Ponpes. Al-Hady Wal-Mushfiyah	Bayeman Pojok Tongas, Probolinggo	-7.75264	113.13255	9	
+Musholla Al Djamal	Suratan Gg. 7 No.23, Mojokerto	-7.47665	112.43417	9	m
+Musholla Baiturrohman Bendorejo	Jalan Raya Bendorejo-Pogalan 8, Trenggalek	-8.09665	111.75384	9	m
+Musholla Al Ikhlas Pati	Jl. Sentono, Rt. 08/ Rw. 2 Dk. Jambean Ds. Sidokerto, Pati	-6.74001	111.03407	9	m
+Musholla Qolbun Salim	Jalan AMD 3 58, Sidoarjo	-7.44725	112.62920	9	m
+Musholla At Thohiriyah Karangsari	Jl. Panglima Sudirman Gg.ikan ganas, Tuban	-6.88810	112.05511	9	m
+Mushola Ar-Rahman	Perum Lokatama Regency, Malang Kabupaten	-8.06460	112.63295	9	m
+Musholla Al Ikhlas Kemenag Kabupaten Bangkalan	Jl. Soekarno Hatta No.09 A, Bangkalan	-7.04471	112.73824	9	m
+Musholla Nurul Hikmah	Jl. Kalibokor II No.4, RT.001/RW.08, Surabaya	-7.28379	112.74938	9	m
+Mushollah Gladak Manyar	Gladak Manyar, Gresik	-7.11256	112.59382	9	m
+Musholla Al Kautsar	Lakarsantri B, Surabaya	-7.30385	112.63458	9	m
+Musholla Darul Hikmah	Jl. Candi Badut, Malang	-7.94231	112.63486	9	m
+Mushola Al Hidayah	Sidomukti Kenduruan Tuban Jawa Timur	-6.91807	111.62746	9	m
+Musholah Al Istiqomah	Jl. Kemlaten XII G No.3, RT.02/RW.07, Surabaya	-7.32813	112.70548	9	m
+Musholla Sunan Ampel Krajan Ii Jombang Jember Jatim	Jalan Ir. Juanda 31 Krajan II Jombang Jember	-8.24904	113.34190	9	m
+Mushola Al Washilah	Jl. Wonorejo Indah Tim. III No.82a, Surabaya	-7.31112	112.79844	9	m
+Executive Musholla Al Hidayah - Grand City Mall	Grand City Level 2, Jl. Walikota Mustajab No.1AKetabang, Surabaya	-7.26191	112.75105	9	m
+Mushollah Nuansa Ubalan	Kawasan Wisata Ubalan, Pacet Mojokerto	-7.67045	112.54324	9	m
+mushola darul hikmah	Jl. Pasir Luhur, Ponorogo	-7.84495	111.60596	9	m
+Mushola Nurul Huda	Ngadipuro, Blitar	-8.07157	112.15623	9	m
+Mushola Al Hidayah	Gg. Klampok, Madiun	-7.63171	111.51199	9	m
+Mushola Al Mubarokah	Jalan Kedung Anyar II 28, Surabaya	-7.26397	112.72927	9	m
+Musholla Raudlotul Mustarsyidin	Jl. Kh. Zahri, Pasuruan	-7.75605	112.74603	9	
+Musholla Al Huda	Jalan Raya PU Gg.XIA, Gresik	-6.93643	112.51144	9	m
+Musholla Al-Amin	Jl. Pattimura, Banyuwangi	-8.38797	114.28757	9	m
+Masjid Baitul Musholliin	Perum, Jl. Raya Graha Puncak Anomsari Jalan Gunung Galunggun, Gresik	-7.33034	112.59586	9	m
+Mushola Al Abror	Jl. Lestari Kebonsari, Banyuwangi	-8.42682	114.23160	9	m
+Pondok Pesantren Roudlotul Mushthofa	Jl. KH. Mushthofa No.01, Pasuruan Kabupaten	-7.65971	112.98676	9	
+Mushola Al-Karomah	Tamansari Krajan, Jember	-8.30611	113.54848	9	m
+Mushola Nurul Jannah	Unnamed Road, Banyuwangi	-8.21970	114.34303	9	m
+Musholla Baitus Shobirin	Ds. Jedongcangkring RT.14 RW.04 Prambon Sidoarjo	-7.45440	112.59068	9	m
+Mushola Babul Hidayah	jepang pakis krajan kidul Rt 03/05, Kudus	-6.83180	110.86077	9	m
+Musholla Al-Karim	Jalan Raya Kediri-Blitar, Kediri Kabupaten	-7.96825	112.02669	9	m
+Musholla Albarokah	Jl. Wonorejo IV No.57, RT.007/RW.06, Surabaya	-7.27189	112.73250	9	m
+Mushola Nurul Islam	Rth Sukorejo, Jalan Tawang Alun 77, Banyuwangi	-8.30753	114.26318	9	m
+TPQ dan Musholla Salafiyah	Lumajang	-8.21296	113.18857	9	
+Mushola An Nur	Jl. Raya Wonorejo, Tulungagung	-8.06042	111.88721	9	m
+Musholla Miftakhul Qulub	Jl. Klampis Semalang I Gg. III No.1, Surabaya	-7.28991	112.77402	9	m
+Mushola Nurul Huda	RT.14/RW.04, Karungan	-7.41711	110.92027	9	m
+Musholla Hidayatul Ummah	Jl. Raya Mastrip, Surabaya	-7.35023	112.67508	9	m
+Mushola Miftahul Jannah	Jl. Merpati, Kediri Kabupaten	-7.83092	112.28377	9	m
+Musholah As Salam	Bumi Mondoroko Raya Blok D, Malang Kabupaten	-7.90796	112.66517	9	m
+Musholah Miftakhul Ulum	Jl. Mayjend Sungkono Gg. XIV No.27, Gresik	-7.18652	112.63213	9	m
+Musholla Aisyiyah	Jalan Karangkajen, Indonesia, Mojokerto Kota	-7.47064	112.43106	9	m
+Musholla Al Ikhlas	Karah Tama Asri I, Surabaya	-7.31318	112.71915	9	m
+Musholla Al Ikhlas	Jl. Jemur Wonosari Gg. Lebar No.84, Surabaya	-7.32356	112.73618	9	m
+TPQ dan Mushola Al Muttaqien	Malang Kota	-7.94900	112.61488	9	
+Musholla Baitul Huda	Gg. Dalam No.3, Surabaya	-7.31111	112.79479	8	m
+Musholla Al Ikhlas	Jl. Himalaya VII No.13, Probolinggo	-7.76922	113.16939	8	m
+Musholla Faidlurrohman (Langgar Kaji Katsur)	Cendono, RT.05/RW.03, Kudus	-6.73989	110.86177	8	m
+mushola baitul casanah	Jl. Dewandaru Dalam No.20a, Malang	-7.95110	112.62139	8	m
+Musholla al-Fath	Jl. Sisingamangaraja No.29, Jombang	-7.53950	112.23071	8	m
+Musholla Al-Hasani	Bajingjowo, Rembang	-6.73937	111.67213	8	m
+Mushola Nuur Yaasiin	Nur Yasin, Jl. Pemuda Timur Jl. Basuki Rahmat Gg. Masjid, Bojonegoro	-7.15372	111.89330	8	m
+mushola AL AS' ARI	no 63491, Jl. H. Irsyad No.32, Ponorogo	-7.79804	111.45744	8	m
+Musholla Mujahiddin	Jl. Kopral Kasdi No. 56 RW 01 Banaran Bumiaji, Batu	-7.84164	112.54720	8	m
+Mushola Al Firdaus	Gg. Puspo Yono, RT.01/RW.03, Kediri Kabupaten	-7.92100	111.97907	8	m
+Musholla - Langgar Tombo Ati	Jalan Werkudoro 49, Nganjuk	-7.60530	112.10033	8	
+Musholla Baiturrahman	Jalan Demak Jaya III / 21, Surabaya	-7.24902	112.71962	8	m
+Mushollah Al Hasbi	Jl. Tenggilis Mulya No.71, Surabaya	-7.32305	112.75730	8	m
+Musholla An Nur Kauman	Jl. KH. Ahmad Dahlan Gg. Langgar, Bojonegoro	-7.14898	111.87726	8	m
+Mushola Al Amin Singonegaran	Jl. Singonegaran Gg. III No.9, Kediri Kota	-7.82667	112.02019	8	m
+Musholla At - Taufiq	Jl. Raya Rungkut Menanggal, Surabaya	-7.33650	112.76843	8	
+Musholla Baitur Rohman	Jl. Raganata, Sidoarjo	-7.36748	112.73859	8	m
+Musholla Miftahul Ulum	Musholla Miftahul Ulum Dusun Cangkring RT 11 RW.06 Desa Baju, Caruban	-7.53645	111.66911	8	m
+Musholla Al-Muttaqin	Jalan Balai Desa Randu Agung Gondang, Malang Kabupaten	-7.86362	112.68124	8	m
+Mushola Al Ikhlas	Jl. Raya Nginden No.72, RT.001/RW.03, Surabaya	-7.30337	112.76221	8	m
+Musholla Al Ghoffaar MAG	Jl. Raya Singosari No.86 RT03, RW.05, Malang Kabupaten	-7.88647	112.67102	8	m
+Musholla Sabilul Muttaqin	Jl. Bumira A3 No.28, RT.13/RW.05, Gresik	-7.26869	112.56925	8	m
+Ponpes Roudlotul Mushthofa LEKOK	Jl. KH. Mushthofa No.01, Pasirian, Tambak Lekok, Kec. Lekok,	-7.65878	112.97935	8	
+Mushola and Madrasah Sabilul Huda	Jl. Raya Penarukan, Malang Kabupaten	-8.13071	112.58347	8	m
+Mushalla Bustanus Sholihin	Jl. Kramat Langon No.26, Gresik	-7.16409	112.65802	8	m
+Musholla Miftahul Jannah	jl.mejobo temulus mejobo kidul Rt05, RW.4, Kudus	-6.83626	110.89478	8	m
+Executive Musholla Al Ijabah TP6	Tunjungan Plaza, 6 Level 6, Surabaya	-7.26263	112.73899	8	m
+Musholla Sabilul Khairat	Jl. Cut Nyak Din, Kudus	-6.81550	110.85600	8	m
+Mushola Al Abror	Jalan Desa Wonorejo 3, Kediri Kabupaten	-7.86541	111.99944	8	m
+Musholla Al-Jihad	Jl. Kenanga No.31, Sidoarjo	-7.39149	112.71611	8	m
+Musholla NU Al-Istad	Jalan Seloaji, Jambean, Cekok, Babadan, Ponorogo	-7.83599	111.48985	8	m
+Musholla At-Taqwa	Jl. Patimura IV, Jombang	-7.55901	112.22711	8	m
+Musholla As Saadah	Jalan Bluru Kidul, Indonesia, Sidoarjo	-7.44967	112.73467	8	m
+Musholla Ar -Rahman	Jl. Bendungan Sutami No.5a, Malang Kota	-7.95894	112.61373	8	m
+Musholla mcc lt5	MCC TOPiMU Office, Malang Kota	-7.94089	112.64236	8	m
+Mushollah Al Muhajirin	Jl. Medokan Sawah Timur VIIC No.91, Surabaya	-7.32890	112.80730	8	m
+Musholla Darussalam	Jalan Bratang I F 1, Surabaya	-7.27105	111.95794	8	m
+Mushola SPBU	Jl. Kapi Woro, Malang Kota	-7.96619	112.66084	8	m
+Mushalla Al Falah	Jl. Datuk Malik Ibrahim, Banyuwangi	-8.21355	114.37201	8	
+Musholla Baabut taubat	Jl. Tengger VIII No.8, Mojokerto Kota	-7.45493	112.45197	8	m
+Musholla Al Ikhlas	Jl. Raya Bakalan No.16 01, Malang Kabupaten	-8.11187	112.66208	8	m
+Musholla	Malang Kabupaten	-7.92568	112.59549	8	m
+Ponpes. Al-Hady Wal-Mushfiyah	Bayeman Pojok Tongas, Probolinggo	-7.75000	113.21700	8	
+Musholla Al-Sakinah	Jl. Kolonel Sugiono, Malang Kota	-8.01928	112.62946	8	m
+Mushola Assalman	Bandaralim, Nganjuk	-7.57604	112.01899	8	m
+Mushola Al-Ghazali	Jl. Thamrin No.1945, Kediri Kabupaten	-7.90238	112.01147	8	m
+Mushola Baik	Jember	-8.34781	113.61333	8	m
+Musholla Asy-Syukur	Jl. Kemiri Raya, Kediri Kota	-7.85053	112.00256	8	m
+Tpa Mushola Al Munawarah	RT 03 RW 01 Kelurahan Ketami Kecamatan Pesantren Kota KEDIRI	-7.83276	112.07147	8	m
+Mushollah Babussalam	RT01, RW.03, Pasuruan	-7.57902	112.70964	8	m
+Musholla Al-Awwabiin	Jl. Sumber Sari, Malang Kabupaten	-8.14627	112.55973	8	m
+Mushola Universitas Tulungagung	Jalan Kimangunsarkoro, Beji, Dusun Krajan, Sobontoro, Tulungagung	-8.10593	111.89465	8	
+musholla_al_hidaya	Surabaya	-7.32785	112.76883	8	
+Mushola Ar-Rohman	Jalan Podorejo 1, Tulungagung	-8.11167	111.95716	8	m
+Musholla Salafiyah	Blk. N - O No.68 B, Surabaya	-7.32197	112.73616	8	m
+Mushola Polsek Gubeng	Jalan Bratang Binangun I 6, Surabaya	-7.29677	112.75970	8	m
+Musholla Al-Muhajirin	Perum Green Bangil, Jl Babatab, Pasuruan	-7.59433	112.79960	8	m
+Aldenio mushroom	Jl. Anoman No.29, Ponorogo	-7.87621	111.46389	8	f
+Musholla Darul Muttaqin	Pati	-6.70650	111.14169	8	m
+Musholla Al-Fattah	Jl. DR. Wahidin Sudirohusodo Gg. Nakula 8 No.10, Tuban	-6.90461	112.04633	8	m
+Mushola Al-Hidayah	Jalan Wiroto 17, Malang	-8.00076	112.73690	8	m
+Musholla Al Azhar Lepek	Dusun Lepek, Pamekasan	-7.16822	113.49100	8	
+Mushola Al-Ikhlash	Jl. Lahor No.48A, Malang Kota	-7.96683	112.64221	8	m
+Silaturrohim Musholla Bungkul	Jl. Serayu, Darmo, Wonokromo, Surabaya	-7.29153	112.74034	8	
+Keluarga Besar Mushola Al-Mubaarok	Punden Sari, Jl. Kandung Gg. I No.4, Tulungagung	-8.12342	112.07536	8	m
+Musholla Baitul Ma'mur	Jalan Krukah Selatan, Ngagelrejo, Surabaya	-7.29463	112.75059	8	m
+Musholla Mujahidin	Jl. KH. Mimbar No.45, Jombang	-7.53447	112.23481	8	m
+Musholla Darul Ulum	Kombading, Pengambengan Negara Jembrana, Denpasar, Indonesia	-8.39585	114.59849	8	m
+Musholla Ihsanuddin	Pandansari, Purwoasri, Kediri	-7.64122	112.10037	8	
+Mushola Baitul amin	Unnamed Road, Nganjuk	-7.71525	112.02598	8	m
+Musholla Al-Jihad	Jl. Raya Daendles, Lamongan	-6.87653	112.27412	8	m
+Mushalla Tarbiyatul Banat	Jl. KH. Hosni 04 Galis, Sumenep	-7.10909	113.67360	8	
+Mushola Al Hadi	Jl. Jolo Rante No.2d, Madiun	-7.65404	111.52092	8	m
+Musholla Nurul Ihsan Al-Muhsiny Leggung	Jl. KH. Muhsin Dsn Arongan, Bangkalan	-7.03859	112.74306	8	
+Mushalla Minjahul Mutaallimin	Karangharjo, RT. 05 RW. 01, Kragan, Sawah, Karangharjo, Karanganyar	-6.70396	111.61876	8	m
+Mushola Wasilatul Mutaqin Kluwih Sendangrejo	Gg. Ploso Kerep, Kluwih, Sendangrejo, Kec. Dander, Kabupaten	-7.25058	111.84145	8	
+Musholla AL HIKMAH	Jl. Tempel Sukorejo IV No.36, Surabaya	-7.27403	112.73007	8	m
+Mushola sabilillah	Jalan Keras, Kediri Kabupaten	-7.96235	112.01679	8	m
+Musholla Al-Mubarokah	Surabaya	-7.30721	112.72337	8	
+Musholla Al Amin	Jalan Imam Bonjol, Sumenep	-7.00050	113.86972	8	m
+Musholla An Nashr Karah	Gang IV a 29, Surabaya	-7.31720	112.71896	8	
+Musholla An Nashr Karah	Gang IV a 29, Surabaya	-7.30992	112.71471	8	
+Mushola Baitul Iman	Puri Indah Lestari No.FN 12, Sidoarjo	-7.45460	112.68138	8	m
+Musholla Waqof Al-Hadist Gembong	Gembong Sawah Tengah, Surabaya	-7.24202	112.75048	8	m
+Musholla Limo Enem Ikhlas	Q29, Perum Jl. Perumahan Taman Landungsari Indah, Malang Kabupaten	-7.93276	112.59740	8	m
+musholla Al-Furqon	Unnamed Road, Kediri Kabupaten	-7.90575	111.95869	8	m
+Musholla Miftahul Jannah - Bandulan Baru	Malang	-7.95983	112.62360	8	
+Musholla Nurul Mujaddidin Janti Waru Sidoarjo	Jl Brigjend Katamso V Janti , Waru, Sidoarjo	-7.34892	112.73946	8	m
+Mushola Al-Munawwarah	Jl. Bratang Gede III G No.19-21, Surabaya	-7.30052	112.75460	8	m
+Musholla Al-Fajar	Jl. Anggrek, Sukoharjo	-7.57100	110.86430	8	m
+Masjid Baitul Mushollin	Dusun Tirtosinawang RT 002 RW 001, Tulungagung	-8.20463	112.00275	8	m
+Mushola Al Fattah	RT.12 rw/RW.03 ds, Trenggalek	-8.12430	111.82163	8	m
+Musholla Al Bad'R	Jl. Adimulyo No.100, Malang Kabupaten	-8.12677	112.57393	8	m
+Musholla AL ISLACH	RT.01/RW.03, Tuban	-6.89957	112.00976	7	m
+Musholla Darul Falah	Jl. Samoedra No.22 Dusun Gumuk Agung Rt.02 Rw.03, Banyuwangi	-8.34956	114.33476	7	m
+Musholla Nurul Islam	Sukorejo, Lemahbangkulon, Singojuruh, Banyuwangi	-8.21903	114.30914	7	
+Bekam Gg Musholla	Jl. Raya Sidodadi, Tuban	-6.95717	111.71094	7	m
+Mushola Darunnajah Mondo	Jl. Raya Mondo No.278, Kediri Kabupaten	-7.86599	111.98117	7	m
+Mushola Alfatah	Jl Delima Wage, Sidoarjo	-7.37061	112.70818	7	m
+mushola baitul hasanah	Jl. Brawijaya, RT.08/RW.02, Madiun	-7.61722	111.47196	7	m
+Musholla Plampitan XI	Gang Plampitan XI, Surabaya	-7.25444	112.73883	7	m
+Musholla Bin Muhdlor	Wisma Barokah Laweyan Sumberasih Probolinggo	-7.79089	113.17418	7	m
+Musholla Peneleh Gang I	Jl. Peneleh I No.3, RT.001/RW.03, Surabaya	-7.25329	112.73961	7	m
+Musholla Trans Icon Mall (F2 Floor)	Jl. Gayungan I No.1, Surabaya	-7.33815	112.72867	7	m
+Musholla Al Ikhlas	Jl. Sono Indah, Sidoarjo	-7.43181	112.71649	7	m
+Musholla baiturrahim jemundo kec.taman kab.sidoarjo	Sidoarjo	-7.36846	112.67702	7	
+Musholla baiturrahim jemundo kec.taman kab.sidoarjo	Sidoarjo	-7.36503	112.67480	7	
+Mushola Al Mabrur	Gg. Balong, Bojonegoro	-7.15162	111.89433	7	m
+Musholla Riyadlus Sholikhin	Jalan Manyar 7, Ngawi	-7.42181	111.43104	7	m
+Musholah Arya Blitar	Desa Supiturang, Kec. Pronojiwo	-8.18529	113.01331	7	m
+Mushola Hidayatut Ta'ibin	Krajan PANGGUNG DUWET KADEMANGAN BLITAR	-8.19672	112.03593	7	m
+Musholla Baitul Muslimin	Warujayeng, Kecamatan Tanjunganom	-7.62065	112.01991	7	m
+Mushola SMPN 2 Geyer	Jl. Solo - Purwodadi, Grobogan	-7.24445	110.90266	7	m
+Musholla Baitur Ridwan	Jalan Pandean - Pantura, Kudus	-6.81330	110.91588	7	m
+Berkah Jaya Mushroom	Rt.01 Rw.7 Bringin,Tawangrejo, Kecamatan Kunduran	-7.06646	111.26743	7	
+Musholla Bait Al-Ridwan Sedan	Kedungdowo, Kecamatan Sedan	-6.76582	111.57510	7	m
+Musholla Al Ihsan Perbon	Jl. Delima Perbon Tuban, Kabupaten Tuban	-6.87956	112.03815	7	m
+Musholla Al Hidayah Laut	Jl Blora Jatirrogo, Laut Wotsogo, Kecamatan Jatirogo	-6.89702	111.64825	7	m
+Mushola Sabilillah	Jalan Sari Kerto, Batu	-7.90334	112.59709	7	m
+Musholla Darut Taqwa	gang lor prapatan, Kecamatan Gondang	-7.59287	112.45959	7	
+Mushalla Miftahul Jannah 2	Jalan Wilis Gg 04, Batu	-7.87826	112.52750	7	m
+Musholla As-Salam	Tegalrejo Jatigembol, Kecamatan Kedunggalar	-7.43655	111.28468	7	m
+Musholla Muawanah	Waduk Sidorejo Grobogan, Kecamatan Pulokulon	-7.15780	111.07359	7	m
+Mushola Nahdlatul Tholibin	Desa Lau, Dukuh Pejaten 02/03, Kecamatan Dawe	-6.72304	110.87814	7	
+Mushola Sunan Kudus	Jalan Raya Wendit Timur 16 Krajan Mangliawan Kec Pakis Kabup, Kecamatan Pakis	-7.95281	112.67796	7	m
+Mushalla Al-Muhajirin	Pasar Porong, Sidoarjo	-7.53975	112.69640	7	m
+Musholla Nurul Huda Glanggang	Glanggang, Kecamatan Beji	-7.58797	112.78285	7	m
+Mushola At-Taqwa Boarding T1	JQGV+4FQ, Segoro Tambak, Segorotambak, Kec. Sedati, Kabupate, Kecamatan Sedati	-7.37467	112.79373	7	m
+Musholla Al-Huda	Jalan Kuwukan IV, Surabaya	-7.27303	112.66338	7	m
+Mushola Al Hidayah Kebonsari Baru Selatan	Jalan Kebonsari Baru Selatan, Kecamatan Jambangan	-7.33072	112.71612	7	m
+Musholla Habib Ja'far bin Abdullah Al Haddad	Jl. Sunan Drajat No. 141, lamongan	-7.12801	112.41449	7	m
+Musholla Zainal Abidin	Jl Taman Dupak Bandarejo No 16, Kel. Dupak, Kecamatan Krembangan	-7.24353	112.71973	7	m
+musholla Ar Rahman	10A Jalan Kayoon, Surabaya	-7.27306	112.74382	7	m
+Musholla Sunan Kalijogo	Jl Medokan Semampir AWS 3 No. 6, Kecamatan Sukolilo	-7.30872	112.77515	7	m
+Mushalla Bayt Al-Haq	Pakuwon City Mall, Kecamatan Mulyorejo	-7.27634	112.80589	7	m
+Musholla Al Munawwar	kebalen wetan gang 8, Kecamatan Pabean Cantian	-7.22578	112.73512	7	m
+mushola tropodo asri	Tropodo Asri, Sidoarjo	-7.36062	112.75791	7	m
+Musholla Al Ikhlas	dusun jamang, Kecamatan Maduran	-7.02013	112.23245	7	m
+Mushalla PT. HM Sampoerna	Rungkut Industri Raya 18, Surabaya	-7.33220	112.76218	7	m
+Mushola Kh Imam Sayuti	rt 12 RW 02 Kopen Gonggang Poncol magetan, Kecamatan Poncol	-7.72574	111.23045	7	m
+Musholla Nurul Amal Pao Rampak	Jl Kowel Jaya, Kecamatan Pamekasan	-7.13457	113.48511	7	m
+MUSHOLLA IBNU MURQI	Dsn. Totenggih, Kel/Desa Lantek Barat, Kecamatan Galis	-7.09329	112.93900	7	
+Musholla Alghozaliyah Banat	Tlembak Paka'an Dajah, Kecamatan Galis	-7.10218	112.93378	7	m
+Musholla Lastowah	Bungguplong, Kecamatan Pasean	-6.95145	113.61822	7	
+Musholla Nurul Ghomam	Dusun Gilin, Kecamatan Tlanakan	-7.21999	113.44990	7	
+MI Swasta Noor Musholla	Jalan Rangkah I, Surabaya	-7.24460	112.76144	7	
+Mushola Baiturrohmah (Mbr)	Jokarto krajan timur,Tempeh,Lumajang	-8.16699	113.14815	7	
+Mushola Al - Hasan	2GF9+3C6, Jl. Raya Maguwan, RT.02/RW.01, Krajan, Maguwan, Ke, Kecamatan Sambit	-7.97734	111.51849	7	m
+Musholla Bukit Ketawa (Maulal Arsyi)	Dsn. SUMBER NANAS GUNUNG KEMPUL RT.49/RW.09, Sumbermanjing Wetan	-8.26721	112.67626	7	m
+mushola Al Hidayah Gg Buntu	Rt 01/01 Ngadiluwih, Kediri	-7.90158	111.98885	7	m
+Mushola Nurul Huda	Perum Griya Adhi 3, Kecamatan Mojolaban	-7.57233	110.86867	7	m
+Mushola Al Iman (Langgar Abang)	ds buku rt 10 rw 03, Kecamatan Jiwan	-7.66073	111.48418	7	m
+Musholla Al-Kautsar	Jln Pelabuhan Branta Pesisir, Kecamatan Tlanakan	-7.22178	113.44949	7	m
+Mushola Al Hidayah	RW Jl. Griya Candramas No.19, Sidoarjo	-7.39880	112.77150	7	m
+Mushola AT - Tawwab	Jln. Mboton RW. 006 Dsn Sumbertuk Desa Sumberjo Kec. Kademan, Suruhwadang	-8.18803	112.10670	7	m
+Musholla Nurul Iman	Margorejo RT 1/RW 10, Sukoharjo	-7.59774	110.88288	7	m
+Musholla Hidayatulloh Ngotok Jintap Jetis	Jl. K. Jayaniman Jintap Jetis Ponorogo	-7.93315	111.47813	7	m
+Mushola Baitunnaim	Jl Raya Brenggolo - Plosoklaten - Kediri - Jawa Timur, Kediri Kabupaten	-7.85333	112.13612	7	m
+Musholla Al - Ikhlas	Jl. Anggrek V No.91, RT.03/RW.05, Sidoarjo	-7.36081	112.73276	7	m
+Mushola Darusalasalam	Jalan Penanggungan 7, Kediri Kota	-7.76944	112.20195	7	m
+Musholla Pojok Gang 3 Tlogomas	Jalan Raya Gg. 3, Malang	-7.93085	112.60143	7	m
+Musholla Ar-Rahmah	Perumahan, Tambakyudan Makmur, Kec. Purworejo, Pasuruan	-7.65268	112.89326	7	m
+Musholla Kyai Mas Imam	Pasuruan	-7.64180	112.90268	7	m
+Mushola Sangkal Putong Mbah Mahmud	Jalan Raya Bulutengger, Lamongan	-7.01073	112.28189	7	m
+Musholla Nurul huda sambisari	Jalan Sawunggaling 2, Sidoarjo	-7.36566	112.67928	7	m
+Musholla Husnul Arba'in	001/001 Ds. Wonokerto, Gresik	-6.97080	112.39560	7	m
+Mushola Al'hidayah Sempusari Jember	Jember	-8.18511	113.66802	7	
+Musholla Nurul Hudda	Pandansari Jawa Timur, Lumajang	-8.08453	113.09253	7	m
+Musholla AL MADINAH	Jl. Tambak Dalam Baru VII No.19c, RT.010/RW.05, Surabaya	-7.24507	112.70847	7	m
+Musholla Baitul Hikmah	Nglaban, Jombang	-7.61685	112.24544	7	m
+Musholla Balai Desa Mlokorejo	Jl. Balung Gumukmas, Jember	-8.30907	113.45991	7	m
+Musholla Uswatun Hasanah	Jl. Raya Sawojajar No.7, Malang Kota	-7.97546	112.65271	7	m
+Musholla Darul Falah	Dsn Corogo Jogoroto Jombang	-7.56151	112.29253	7	m
+Musholla Al-Muhajirin	Sidoarjo	-7.44321	112.70944	7	m
+Musholla Jamiyatul Muslimin	Curahkalak, Jangkar, Situbondo	-7.74357	114.18619	7	m
+Mushola Nurul Ahya Pagesangan	Pagesangan, Surabaya	-7.33290	112.71346	7	
+Etira Mushrooms	Jalan Raya Nongkojajar Km 1.4 Kec.Purwodadi Kab., East Java, Malang Kota	-7.96148	112.63324	7	f
+Mushola Nurul Aini	Jalan Sultan Agung, Tulungagung	-8.02393	111.90916	7	m
+Musholla Al-Qodiri	Gg. Wayang No.205, Pasuruan	-7.72044	113.01034	7	m
+Mushola An-Nur Tawangmangu	Jalan Solo- Tawangmangu, Karanganyar	-7.66229	111.14582	7	m
+Musholla Karanganyar	Kediri Kabupaten	-7.88006	112.09727	7	m
+Musholla Babus Salam	Jl. Suropati Gg. 9 Jl. Suropati, Batu	-7.87472	112.51245	7	m
+Mushollah Al Mubarok	Jl. Mbah salim RT.03/RW.02, Jombang	-7.45158	112.23293	7	m
+Madrasah Ibtidaiyah / Sekolah Dasar Noor Musholla	Jl. Bogen II No.49-51, Surabaya	-7.25027	112.76038	7	
+Musholah Nurul Hidayah	Jalan Krembangan Masigit 19, Surabaya	-7.27567	112.75372	7	m
+Tahu Walek Mushroom Mz Kuro	Jalan Raya Sumberayu, Banyuwangi	-8.44741	114.31544	7	f
+Musholla Tarbiyatul Islam Wiyung	Surabaya	-7.31119	112.69623	7	m
+Mushola Ainul Yaqin	RT.07/RW.01, Gresik	-7.35559	112.60854	7	m
+Musholla Al Amanah Gunungsari Indah Blok UU-17, Kota Surabaya	Surabaya	-7.33140	112.70456	7	m
+Musholla Al Amanah Gunungsari Indah Blok UU-17, Kota Surabaya	Surabaya	-7.32053	112.70277	7	m
+Musholla SPBU Pilangsari	Sragen	-7.40747	111.05296	7	m
+Mushola As Salam	Jl. Raya Ngrame No.45, Mojokerto Kabupaten	-7.48993	112.56435	7	m
+Mushollah nurul jadid	Jalan Sampoerna 2, Surabaya	-7.23028	112.73206	7	
+Musholla Baiturrahman	Mutiara Bekasi Jaya 14	-7.12305	112.42046	7	m
+Mushollah Darul Huda	Mushollah Darul Huda Dusun Mantren, Banyuwangi	-8.27040	114.32143	7	m
+Musholla BAITURRAKHIM	Jl. Karang Menjangan No.39a, RT.001/RW.07, Surabaya	-7.26829	112.76101	7	m
+Musholla AL HASAN	Jl. Mawar IV No.24, Malang Kota	-7.95789	112.63319	7	m
+Mushollah Baiturrachman	Ampel Blumbang, Surabaya	-7.23028	112.74337	7	
+Musholla Almasduliyah	Jl. Losari, Banyuwangi	-8.20829	114.37225	7	
+Musholla Al-Ikhlas	Pati	-6.74563	111.03682	7	m
+Mushola Nurul Qur'an & Rasul	Tembokrejo, Banyuwangi	-8.43030	114.33978	7	m
+Musholla Al Baitun Nur	Ngori, Tanggungan, Bojonegoro	-7.23711	111.54419	7	m
+Musholla Abdur Rosyid	Jl. Imam Bonjol No.75, Kediri Kota	-7.81343	112.02804	7	m
+mushola Fatchul Mu'in Pagesangan	Jalan Pagesangan IV 20b, Surabaya	-7.33718	112.70921	7	
+Musholla Nurul Huda	Jl. Putat Jaya Lebar C No.47, RW.13, Surabaya	-7.28150	112.71883	7	m
+musholla nglasem	Tanjung Kalang Ngronggot, Nganjuk	-7.71196	112.03825	7	m
+Mushalla At Taubah Bumi Sumekar Kolor Sumenep	Sumenep	-7.02166	113.86552	7	m
+Musholla Al-Amin	Jl. Perintis Kemerdekaan No.132 A, Kediri Kota	-7.84149	112.01614	7	m
+Musholla As Syaftar	Jl. Harinjing No.RT 02, RT.02/RW.01, Kediri Kabupaten	-7.80771	112.24129	7	m
+Mushola Al - Bhasyir dsn Sambisari ds beloh kec Trowulan kab Mojokerto	Dsn. Sambisari Ds. Beloh Kec. Trowulan Kab. Mojokerto, Mojokerto Kabupaten	-7.55863	112.39615	7	m
+Musholla At-Taubah	Jl. Semeru, Blitar	-8.09651	112.16116	7	m
+Musholla AL-AMANAH Puri Lidah Kulon Indah	Jalan Binangun Jl. Puri Lidah Kulon Indah No.7, Surabaya	-7.30084	112.65382	7	m
+Musholla Al Ikhlas	Jalan Babat Jerawat, Indonesia, Surabaya	-7.28189	112.65754	7	
+Mushola Al Hikmah Kebonagung	Ds. Kebonagung, Kec. Wonodadi, Kab. Blitar	-8.02647	112.01816	7	m
+Mushola At-TAQWA	Datengan Tambakmas Kebonsari Madiun, Ponorogo	-7.77872	111.45287	7	m
+Mushola Baitun Niti	Mushola Baitun Niti, Pacitan	-6.87280	112.31102	7	m
+Musholla Al - Amin Jagir Sidoresmo VII / 121 Surabaya	Surabaya	-7.27607	112.74215	7	
+Mushola Al-Ikhlas	Gampeng, Nganjuk	-7.51402	111.95867	7	m
+Musholla BAITUL HIDAYAH	Jl. Kapuas Penanggalan Dukuhdimoro, Jombang	-7.56141	112.36593	7	m
+Mushola Al Hadi	Jalan Pendidikan 3, Lamongan	-6.88115	112.42999	6	
+Musholla Annuriyyah Johar Kembar	Jalan Pahlawan, Gresik	-6.99450	112.56387	6	m
+Mushola Al Istiqomah	Jl. Gatot Subroto No.05, RT.: 03/RW.:, Pasuruan	-7.65331	112.88602	6	m
+Mushola Dusun Susukan Kidul	Banyuwangi	-8.33377	114.29897	6	m
+Pondok Pesantren Darul Mushthofa Assunniyyah	Lumajang	-8.24230	113.31458	6	
+Musholla Al Istiqomah	Pati	-6.91263	110.99422	6	m
+Musholla An Nur	Grobogan	-7.14338	110.96474	6	m
+Musholla Qolbun Salim Sidoarjo	Sidoarjo	-7.44450	112.62844	6	
+Musholla Sunan Kalijogo Tojo Lor	Jalan Tojo, Singojuruh	-8.26897	114.17502	6	m
+Mushola An Nur	Desa Rejosari, RT/RW.034/007 Kebonsari Madiun, Magetan	-7.71751	111.47552	6	m
+Mushola Al-Birr	Jl. Locari, Malang Kabupaten	-7.92026	112.56485	6	m
+Musholla Nurul Hidayah	Jl. Raya Roomo No.380, Gresik	-7.13993	112.62260	6	m
+Musholla	Perumahan Griya Candramas 32, Sidoarjo	-7.40057	112.76942	6	m
+Musholla AL-IKHLAS	Nongko Candi Sari Kec Sambeng	-7.31681	112.30033	6	m
+Musholah Darul Karomah	Gg. Buntu No.19, RT.04/RW.02, Pasuruan	-7.64620	112.88274	6	m
+Musholla Baiturrohman	JL. Sedatiagung, No. 36 Rt. 003 Rw. 001, Sedatiagung, Sedati, Sidoarjo	-7.38340	112.76163	6	m
+Musholla Grabik	Jalan Dr. Moestopo, Surabaya	-7.26122	112.75919	6	m
+Musholla Nurul Muttaqien	Ampel, Wuluhan, Jember	-8.35460	113.53987	6	m
+Mushola Baitussalam Benowo Ngringo	Benowo etan Rt 4&5, RW.8, Karanganyar	-7.55829	110.87058	6	m
+Musholla Nurul Hikmah	Surabaya	-7.28430	112.76765	6	m
+Musholla Hikmatul Lathif	Gg. 4, RT.04/RW.007, Malang Kabupaten	-7.88524	112.66210	6	m
+Mushollah Al istiqomah	Sidoarjo	-7.39084	112.66318	6	m
+Musholla Hadrah Maghfiroh	Jalan Kupang Krajan 100A, Surabaya	-7.27264	112.72659	6	
+Mushollah Nurussalam	Jl. Rembang Sel. No.9A, RT.004/RW.05, Surabaya	-7.24117	112.72450	6	m
+Musholla Al Istiqomah	Jl. Cokroaminoto No.12, Lamongan	-7.10232	112.17109	6	m
+Musholla Roudhotusy Syakirin	RT.2/RW.03, Lamongan	-7.15259	112.41541	6	m
+Musholla Al Ikhlas	Jl. Flamboyan, Lumajang	-8.13705	113.21076	6	m
+Mushola Al-Hadi	Gg. Modin No.06/01, Bojonegoro	-7.15927	111.92841	6	m
+Musholla Taufiqurrohman	Kediri	-7.82394	112.00224	6	m
+Musholla Nurul Huda	Gresik	-6.92209	112.56353	6	m
+Musholla Dusun Nglembu Bendorejo	Jl. Raya Bendorejo No.26, Trenggalek	-8.08402	111.74808	6	m
+Mushollah Wakaf Himmatun Ayat	No Jl. Kedung Rukem IV No.41, Surabaya	-7.26281	112.73333	6	
+Musholla Al Hidayah Blimbing	Lamongan	-6.87390	112.29757	6	m
+Mushola AN-NUR	Dusun MEDALEM desa PRAYUNGAN kecamatan SUMBEREJO, Bojonegoro	-7.16654	112.03325	6	m
+Musholla Baitul Wahid	RT.20/RW.3, Trenggalek	-8.27905	111.73355	6	m
+Musholla Thoriqul Jannah	Desa, Blora	-6.96572	111.55952	6	m
+Musholla Maskanussalam	Jl. Kokrosono No.59, Ponorogo	-7.87420	111.45806	6	m
+Mushola HM Sampoerna Rungkut	Jalan Rungkut Raya Industri 18, Surabaya	-7.32996	112.75729	6	m
+Mushola Pak Rob Sembung Cengkok	Nganjuk	-7.69210	112.04021	6	m
+Musholla Al-Amin	Pati	-6.72692	110.94846	6	m
+Mush Elektronik	Pakem, Ponorogo	-7.82134	111.56703	6	
+Musholla Darul Muttaqin	Jl. Dr. Wahidin Sudirohusodo Jl. DR. Wahidin Sudirohusodo Gg, Gresik	-7.15939	112.62119	6	m
+Musholla Tanbihul Ghofilin	Jl. Siwalankerto No.90, Surabaya	-7.33913	112.73344	6	m
+Mushola Ziyadatul Ihsan Mlancar	Jl. Mlancar, Mlancar, Ponorogo	-7.80557	111.40781	6	m
+TPA Musholah Baiturrohim	Jalan Tambak Asri 25, Surabaya	-7.23588	112.71374	6	
+Musholla HIDAYATUL HIDAYAH	Jl. Ki Suryojati Utara, Sidoarjo	-7.36587	112.69971	6	m
+Musholla Bustanul Arifin	Trenggalek	-8.04431	111.65155	6	m
+Mushola Al hidayah	Rt 06 Rt 03 Nglengkong Ngulanwetan, Trenggalek	-8.05991	111.74844	6	m
+Musholla Al Yahya kedung waru kunduran blora	Blora	-7.00970	111.21238	6	
+Mushola Korgan Kunfayakun	RW.Dsn. Korgan, Bojonegoro	-7.16903	111.66192	6	m
+Musholla Roudlotussalam	Perum TAS 4, Sidoarjo	-7.46266	112.68056	6	m
+Mushola Dian Fahala	Banyuwangi	-8.47265	114.22839	6	m
+Musholla Baitul Ilmi	Jalan Gadel Timur II, Surabaya	-7.26907	112.67747	6	m
+Musholla Asyakur	Sambong Santren, Jombang	-7.52996	112.23187	6	m
+Musholla Lt 4 Gedung Bumi Mandiri	Jalan Jenderal Basuki Rahmat 129, Surabaya	-7.27212	112.74188	6	m
+Musholla BSM	Jalan KH M Kholil 52, Bangkalan	-7.03162	112.74078	6	m
+Musholla Sirojul Hasan	Jalan Raya Klenang Kidul, Probolinggo	-7.85016	113.32903	6	
+Mushola Al Anwar	Blitar	-8.13176	112.30043	6	m
+Mushola Baiturrohim	Dusun TlatahWetan Desa BarurejoKecamatan sambeng Kabupaten L	-7.29856	112.32020	6	m
+Mushola Waqaf Al-Fathin	Jalur, Mojokerto Kabupaten	-7.56609	112.64883	6	m
+Musholla Gunung Anyar Kidul	Jalan Gunung Anyar Kidul, Surabaya	-7.33241	112.78073	6	m
+Musholla Asy Syukro	Unnamed Road, Nganjuk	-7.51958	112.09019	6	m
+Musholla Baitul Maqdis Thug Gedangan	Jl. Raya Thug Gedangan, Ponorogo	-7.82966	111.59023	6	m
+Musholla Al Bunyamin - Kubah Hijau	Jl. Mancilan Raya, Pasuruan	-7.66518	112.89363	6	m
+Mushola AL QORROBALLOH	Jombang Regency	-7.46054	112.30434	6	m
+Mushola Balai Desa Gladag	Jalan Desa Gladag, Banyuwangi	-8.33407	114.28484	6	m
+Mushola Ar-Rosyid	Jl. Soekarno Hatta, Kediri Kabupaten	-7.76563	112.15775	6	m
+Musholla Al - Mahmud	Jl. Mejoyo II No.31, Surabaya	-7.32342	112.76662	6	m
+Mushalla Ar-Rahman	RT.04/RW.06, Blitar	-8.13639	112.19261	6	m
+Musholla Al-Mujahidin	Blitar	-8.05968	112.07973	6	m
+Musholla Al Hidayah	Turi I, ds, Ponorogo	-7.92369	111.46810	6	m
+Mushola Al-Huda	Kedung Kenongo, RT.4/RW.5, Blora	-7.03993	111.39133	6	m
+Musholla Nurul Maunah	Malang Kabupaten	-8.14340	112.66250	6	m
+Mushola Nabatul Hidayah	jalan Joas Mojojejer - Mojowarno, Jombang	-7.61657	112.30670	6	m
+Mushola Nurul Huda	Sidoarjo	-7.44717	112.47904	6	m
+Musholla AL - KAMILAH	Jl. Raung, RT.3/RW.3, Tulungagung	-8.05749	111.86871	6	m
+Musholla Al-Falah - Ampel	Jember	-8.34014	113.54047	6	
+Musholla Baitud Dakwah PRM Pucangan	Jl. Pucangan III No.115, Surabaya	-7.28258	112.75435	6	m
+Musholla Sunan Giri	Sukopuro Wetan Rt 1/2 Sukonatar, Banyuwangi	-8.40333	114.27993	6	m
+Mushola Baitul Makmur	Jl. Raya Daendles No.168, Gresik	-7.01015	112.56686	6	m
+Musholla An-Nuur	Gg. Abimanyu No.12, Blora	-7.15274	111.57861	6	m
+Mushola Waqaf Rumina Agung	Jalan, Mojokerto Kabupaten	-7.56744	112.64841	6	m
+Musholla Al Huda - Kebalen	Jl. Zaenal Zakse Gg. 1A No.33, Malang Kota	-7.98777	112.63696	6	m
+Musholla Al Ikhlas Mbah Semendi	Kec.winongan, Pasuruan	-7.72792	112.96656	6	m
+Mushalla Al Futuhiyah	RT.1/RW.2, Tuban	-6.90871	112.01464	6	m
+Mushola Ar Rozaq	Malang Kabupaten	-8.09319	112.71068	6	m
+Musholla PP. Al-Mabrur	Jl. Sunan Kudus No.09, Probolinggo	-7.75469	113.42451	6	m
+mushola nur iman	Blitar	-8.16735	112.22425	6	m
+Mushola Al Hikmah	Unnamed Road, Malang Kabupaten	-7.82205	112.71541	6	
+Mushola Tarwiyah	Jl. Mulyorejo, Lumajang	-8.14832	113.20114	6	m
+Musholla Baiturrahman	Jl. Karang Menjangan III No.57, RW.03, Surabaya	-7.27069	112.76397	6	m
+Mushola Baitul Mustofa Mbabadan Sumber Kecek	mbabadan sumber kecek dsn. Sumber Kecek, ds, Blitar	-8.00368	112.21376	6	m
+Musholla Al-Hikmah, Ngadisimo Utara	Jl. Selowarih, Kediri	-7.80771	112.02445	6	
+Mushola Al Mubarok	Jl. Raya Genengan, RT.04 RW01/RW.Ngriwuk, Blitar	-8.09087	112.35969	6	m
+Musholla Hamdan	Chamdan, Kediri	-7.82500	112.02462	6	m
+Musholla Al Ikhlas	Jalan Durian 6, Sidoarjo	-7.34238	112.77668	6	m
+Musholla Miftakhul Jannah	Jl. Pahlawan, Malang Kota	-7.92522	112.65390	6	m
+Mushola Mardlotillah	Bagorejo,puger,jember	-8.30525	113.44493	6	m
+Musholla At-Thur Bukit Tlekung	Jl. Raya Tlekung, Batu	-7.91207	112.53793	6	m
+Mushola Makanul Muttaqin	Jalan Rungkut Industri Kidul 59, Surabaya	-7.32973	112.76613	6	m
+Mushollah Jabal Rohmah	Situbondo	-7.76502	114.27586	6	m
+Mushola Baiturridho	Gandukepuh, Sukorejo, Ponorogo	-7.86773	111.44535	6	m
+Mushola Al Irsyad	Dsn. Semen Ds. Semen Rt. 003 Rw. 007 Kec. Paron Kab. Ngawi	-7.47752	111.35987	6	m
+Musholla Roudlotul Falah	TPQ Roudlotul Falah, Gadel, Pacuh, BalongPanggang, Gresik	-7.25296	112.42869	6	m
+Mushola Thoriqul Jannah	Simo Kalangan Gg. II No.150, Surabaya	-7.26707	112.71035	6	m
+Musholla Ridwanullah	Sidoarjo	-7.54621	112.70850	6	m
+Musholla Baitusshodiqin	Sidoarjo	-7.42161	112.72805	6	m
+Mushola Al Hidayah	Jl. Angling Dharma, Kediri Kabupaten	-7.73353	111.96088	6	m
+Mushola Al-Furqon	Jalan Surowongso 415A, Sidoarjo	-7.40748	112.71250	6	m
+Musholla Wakaf al-Barokah	Jalan Made Selatan, Surabaya	-7.27999	112.63525	6	m
+Musholla Baitus Shobirin	Jalan Desa Jedong Cangkring 10, Sidoarjo	-7.45621	112.60596	6	m
+Musholla Nurul Hidayah	RT.03/RW02/RW.Dsn. Tamanasri, Ponorogo	-7.94152	111.48801	6	m
+Musholla Miftahul Jannah	Montong	-6.95633	111.85387	6	
+Mushola Al - Iman Manden	Jawa	-7.56979	111.27327	6	m
+Mushola Bahrul Uluum	Blitar	-8.13407	112.21363	6	m
+Mushola Al-Badri	Grobogan	-7.10645	111.01491	6	m
+Mushala Gang 1 Kaborongan	No Jl. Diponegoro No.123, Pati	-6.74822	111.04016	6	m
+Musholla Baiturrohman Cermean	Jl. Sultan Agung, Banyuwangi	-8.31183	114.19896	6	m
+Musholla Waqof Abu Hasyim	Jl. Kebraon, Surabaya	-7.33483	112.70322	6	m
+Musholla Sabilun Najah Widengan	Jl. Tuban - Babat No.KM 5, Tegalbang	-6.92525	112.09608	6	m
+Musholla Baiturrohman	Malang Kabupaten	-8.06182	112.65901	6	m
+Mushola Mbah Asraf	Krajan, RT.08/RW.04, Grobogan	-7.04574	111.09471	6	m
+Musholla At-Taqwa	Jalan Pemuda Dusun Plumpung, Desa, Jombang	-7.57869	112.15627	6	m
+Mushalla Amanah	Jalan Raya ITS, Kampus FTI Kota ITS Surabaya	-7.27432	112.79774	6	m
+Musholla al-Mu'awwanah	Jl. Sunan Kudus, Lamongan	-6.89787	112.34721	6	m
+Mushola Al Ikhlas	Gg. Anggur, Malang Kabupaten	-7.90168	112.66846	6	m
+Mushola Mbah JamiL	Gg. Krajan, RT.08/RW.04, Grobogan	-7.04451	111.09541	6	m
+Musholla Al-Mishron	Rembang	-6.86382	111.60805	6	m
+Musholla Nurul Hidayah Pokaan	Pokaan-Kapongan, Situbondo	-7.70139	114.00401	6	
+Musholla al-Amin	Jalan Mojo IV, Surabaya	-7.26908	112.76651	5	m
+Musholla Waqof Nurul Jannah	Mojokerto Kabupaten	-7.58492	112.47404	5	m
+Mushola Sabilissolihin	Jl. Mastrip No.36B, Madiun	-7.63233	111.53152	5	m
+Mushola Gampeng	Gampeng rt 27, Bojonegoro	-7.18299	111.98380	5	m
+Mushola An-Nur Kampoeng Ledok	Pakel, Jl. Nasional 1, RW.6, Blitar	-8.10342	112.21023	5	m
+Musholla Al-Ikhsan Sidodadi	Sapon Jombatan Kesamben	-7.45883	112.30044	5	m
+Musholla Murottilil Qur'an	Jl. Hos Cokroaminoto Gg. VIII No.12, Probolinggo	-7.76245	113.21404	5	m
+Musholla Uzlifatul Jannah	Jalan Pilang Utama, Pilangbango, Madiun	-7.62152	111.54382	5	m
+Musholla Nurul Iman	Banyuwangi	-8.44002	114.33870	5	m
+Musholla PP Ihyaul Ulum	Mi Ihyaul Ulum Dukun Gresik	-7.00938	112.50909	5	m
+Musholla At Taqwa	Jalan Pahlawan, Kecamatan Sidoarjo, Indonesia	-7.44901	112.70764	5	m
+Musholla Subulul Muttaqin	Ponorogo	-7.81804	111.53251	5	m
+Mushola Baitur-Rohman	Dsn. Ngesrep ( RT.02/RW.02), Ds. Paras, Kec. Pangkur, Kab. N	-7.48830	111.53387	5	m
+Musholla Rahmatullah	Jl. Lb. Indah Utara V No.49, Surabaya	-7.23596	112.78239	5	m
+Musholla Baital Mau'ah	Jalan Sampangan, Banyuwangi	-8.43968	114.34178	5	m
+Mushola SPBU Sine	JL. Raya Sragen , Sine , Sragen , Sragen , Jawa Tengah	-7.43117	111.00488	5	m
+Mushola	Jl Raya Selorejo, Blitar	-8.13478	112.41660	5	m
+Musholla Roudhotul Jannah	B, Jl. Pagesangan II No.58, Surabaya	-7.33642	112.71246	5	m
+Mushola Smp N 2 Slogohimo	Wonogiri	-7.78428	111.19201	5	m
+Mushola Al-Istiqomah	Jl. Jokromo Mbodo, RT.36/RW.06, Malang Kabupaten	-8.15257	112.50768	5	m
+Musholla Al Muttaqien	Jl. Rogo Jati 1, Magetan	-7.68244	111.46701	5	m
+Musholla Bahrul Ulum	Jawa	-7.50593	111.49155	5	m
+Musholla Al Hidayah	Gg. Buntu, Kediri Kabupaten	-7.90131	111.98798	5	m
+Mushollah Sinoman Nusantara	Jl. Mbah Sholeh No.213, Sidoarjo	-7.42944	112.74683	5	m
+Musholla KUA Kecamatan Gondang Legi	Malang Kabupaten	-8.17213	112.62496	5	m
+Musholla Al adnani	Jl. Dukuh Kupang VI No.60-56, Surabaya	-7.28618	112.71011	5	m
+Musholla Darul Arqom Karang Pandan	Jl. Raya Pakisaji, Malang Kabupaten	-8.07239	112.59490	5	m
+Mushola Nurul Iman Mbuthak	Grobogan	-7.17964	110.87624	5	m
+Mushola Syifaul Qulub	Malang Kabupaten	-8.21819	112.58173	5	m
+Mushola Al-Ikhlas	Jl. Lemah Putro No.78A, Sidoarjo	-7.45400	112.71214	5	m
+Musholla Nurul Huda	Dsn Tarogan, Desa Banyumas, Sampang	-7.13679	113.24660	5	m
+Mushollah Baitussalim	Pasuruan	-7.71934	113.07607	5	m
+Musholla Nurusy Syifa'	Jalan Raya Menganti 479, Surabaya	-7.31090	112.67922	5	m
+Musholla NURUL FATTAH	Jl. Bumi Sari Praja Selatan Gg. III, RT.07/RW.05, Surabaya	-7.26708	112.67477	5	m
+Musholla Thoriqul Huda	Jl. Wotan-Jongso, Sukolilo	-6.87234	110.88414	5	m
+Musholla An-Nawawi	Bucor kulon, Probolinggo	-7.81797	113.49422	5	m
+Donasi Pembangunan Mushola Kota Malang	Jalan Muhammad Rasyid 12, Malang	-7.98489	112.59654	5	m
+Musholla Al Muttaqiin	Paras tembok, Jambewangi, Sempu, Banyuwangi	-8.30190	114.14231	5	m
+Musholla CPI	Komplek CPI Sepanjang, Surabaya	-7.36706	112.66098	5	m
+Musholah Al Amin	Pasuruan	-7.89652	112.81841	5	m
+Mushola polres Surabaya	Jl. Sikatan No.4, Surabaya	-7.23920	112.73721	5	m
+Musholla Nurul Islam	Kediri Kota	-7.82821	112.00800	5	m
+Musholla Dakwatussholichin	Gg. III No.1, Surabaya	-7.23152	112.76180	5	m
+Mushola Perum Dimoro Asri	Kapuas, Blitar	-8.08864	112.16001	5	
+Mushola DARUSSALAM bersinar	Malang Kabupaten	-8.15883	112.67753	5	m
+Musholla Al-Qudsiy Bae Krajan	RT.03/RW.01, Kudus	-6.76373	110.85368	5	m
+Musholla Baitul Makmur	Banyuwangi	-8.21986	114.38133	5	m
+Mushola Baitul Muttaqin	Ponorogo	-7.83731	111.47038	5	m
+Mushollah At-Taubah	17 B, Gg. Buntu Jl. Jemur Wonosari No, Surabaya	-7.32393	112.73683	5	m
+Musholla Al-Ikhsan	Pati	-6.74643	111.11583	5	m
+Mi Noor Musholla	Jalan Bogen 1, Surabaya	-7.25096	112.75562	5	
+Musholla Nurussalam	Unnamed Road, Kediri Kabupaten	-7.89632	112.13689	5	m
+musholla Al Latif	Jl. Ketindan No.26, Malang Kabupaten	-7.83000	112.68742	5	m
+Musholla Bidayatutta'lim	Jl. Danau Ranau, Jembrana	-8.36252	114.61726	5	m
+Musholla Assyifa	Surabaya	-7.27914	112.63776	5	m
+Musholla Nurul Huda	Bukkolan, Paowan, Situbondo	-7.70864	113.96460	5	m
+Musholla Baitur Rohman	Lamongan	-7.07380	112.39320	5	
+Musholla AlFalah	Cangaan Genteng Banyuwangi	-8.36395	114.15347	5	m
+Musholla AlFalah	Cangaan Genteng Banyuwangi	-8.34978	114.14680	5	m
+Musholla Wakaf Ar-Rahman	Jl. Letjend. Mt. Haryono No.41, Kediri Kota	-7.82923	112.02019	5	m
+Mushola phagoda	DUSUN PURWOREJO	-8.55685	114.33929	5	m
+Mushola Darussholihin	Pundungroto Gontor-Ponorogo Jln. Jakarta 05. Rt:1 Rw:2	-7.92838	111.49693	5	m
+Mushola Sunan Ngudung	Bureng, Ponorogo	-7.89654	111.38097	5	m
+mushola assajad	Grobogan	-7.09906	110.99923	5	m
+Mushola Noor	Jalan Bogen 26, Surabaya	-7.25143	112.75818	5	m
+Mushola Al-Chusna	Jl. Ngampel Raya No.24, Kediri Kota	-7.78961	111.99844	5	m
+Musholla Ar-Rayyan	Showroom Ramayana Parkiran Belakang, Jl. Diponegoro No.2, Sidoarjo	-7.45176	112.71454	5	m
+Mushola baitul alwi	Jl Sari Rejo RT.001 RW.02, Sidoarjo	-7.56804	112.76648	5	m
+Mushola Al Huda	Pati	-6.74730	111.04314	5	m
+Musholla Assanamiyah RU II	Jl. Sumber Ilmu No.107, Malang	-8.14171	112.61173	5	m
+Musholla Nurul Fatah	Loloan Barat, Negara Jembrana, Denpasar, Indonesia	-8.36588	114.62104	5	m
+Musholla Al Falah Kayangan Diwek	Jombang	-7.62147	112.23708	5	m
+Musholla Stasiun Pasar Turi	St. Ps. Turi, Jl. Semarang No.1, Surabaya	-7.24863	112.73073	5	m
+Mushola Thoriqul Husna	JL AGUNG KARANGMOJO BALONG PONOROGO	-7.94711	111.44055	5	m
+Musholla Nurul Hidayah	Malang Kabupaten	-8.24150	112.63605	5	m
+Mushola AL Ishlah	Jl.Sersan Usman Banaran,Kertosono, Nganjuk	-7.58992	112.10145	5	m
+Mushola Kuburan Dimoro	Jalan Musi, Blitar	-8.09180	112.15664	5	
+Mushola Darul Falah	Banyuwangi	-8.42676	114.24733	5	m
+Musholla Babussalam	Jalan Ciwulan, Malang	-7.95773	112.64301	5	m
+Mushola Al Hikmah	Sidomulyo, Semen, Kediri Kota	-7.83843	111.98428	5	m
+Musholla Sabilillah	Jl. Ketintang Baru, Surabaya	-7.31812	112.72874	5	m
+Gerakan Cinta Masjid Musholla	Jalan Rungkut Tengah 1, Surabaya	-7.33154	112.76888	5	
+Mushola Salafiyah	Jl. Kh. Zainuddin, Banyuwangi	-8.31089	114.29385	5	m
+Musholla Ash Shiraat	Ponorogo	-7.91835	111.47271	5	m
+Musholla Darussalam	Wonosari Lor Baru VII No.18, Surabaya	-7.21804	112.75360	5	m
+Mushola Donggong	Unnamed Road, Madiun	-7.58807	111.62637	5	m
+Musholla Thoriq Hidayatullah	Jambean, Kudus	-6.77907	110.85529	5	m
+Musholla Miftahul Jannah	Jl. Raya Menganti Karangan No.19, Surabaya	-7.31100	112.68604	5	m
+Mushola Nurul Huda	Blitar	-8.09179	112.13503	5	m
+Mushola Al-Hidayah	Ponorogo	-8.00893	111.44744	5	m
+Mushola al Hidayah	Sidoarjo	-7.44862	112.73425	5	m
+Mushola At-Kautsar	Jalan Halmahera, Blora	-6.97747	111.41058	5	m
+Mushola nurul huda	Jl. Bungurasih Utara No.41, Sidoarjo	-7.34767	112.72337	5	m
+Musholla Nasrullah	Nganjuk	-7.73806	112.02596	5	m
+Musholla Koramil Kauman	Ponorogo	-7.86714	111.39651	5	m
+Musholla Istiqlal	Jalan Jaksa Agung Suprapto 2, Gresik	-7.16141	112.65407	5	m
+mushola Al Mustahdin	Jalan, Nganjuk	-7.57803	112.05018	5	m
+Musholla Sabilil Muttaqin	Kediri	-7.83238	112.06959	5	m
+Mushola Baiturohmah splindid	pasar bunga splindid Jl. Brawijaya No.9, Malang Kota	-7.97730	112.63081	5	m
+Mushola Miftahul Huda	Jl. Buyut Galimah Dusun Lengkong, RT.01/RW.01, Sidoarjo	-7.42482	112.65553	5	m
+Musholla Al Ikhlas	Jalan Raya, Nganjuk	-7.56975	111.85281	5	m
+Mushola Bokongisor	Sidoarjo	-7.46233	112.54505	5	m
+Musholla Al-Hikmah	Jalan Raya Lontar Surabaya, Indonesia	-7.26074	112.66779	5	m
+Musholla Darul Falaah	Jalan Bandar Kidul 2, RT29/RW06 Bandar Templek Bandar Lor, Kediri Kota	-7.82507	112.00165	5	m
+Mushola Al-Hadiyah PARK ROYAL	Park Royal Regency, Sidoarjo	-7.42992	112.70840	5	m
+Mushollah KH Ahmad Dahlan	Jl. K.H. Hasyim Asy'ari kp No.38, Banyuwangi	-8.30744	114.29980	5	m
+Musholla Bakorwil	Ijen St No.81, RW.3, Malang Kota	-7.96424	112.62466	5	m
+Musholla Al-Ikhlas	Kediri Kabupaten	-7.65120	112.11224	5	m
+Mushola Kanigoro	Nganjuk	-7.67238	111.85853	5	m
+Musholla Alamin	Pati	-6.74720	111.05120	5	m
+Mushola Darul Falah	Pati	-6.88121	111.04378	5	m
+Mushollah Nurul Iman	Jalan Terusan Putra Yuda No.5, Malang Kota	-7.98934	112.61343	5	m
+Musholla Al-Muksin	jalan veteran, Batu	-7.76785	112.53118	5	
+Mushola Al-Iklas Centong Sawentar	Centong, Blitar	-8.11184	112.22697	5	m
+Musholla Al-Misbar	Unnamed Road, Mojokerto Kabupaten	-7.49328	112.39011	5	m
+Mushola Al-Irsyad	Tulungagung	-7.99498	111.95217	5	m
+Mushola Sentono Mulyo	Jalan Supriyadi, Ngawi	-7.40779	111.45412	5	m
+Masjid Mushodoqin	Jawa	-7.48357	111.49250	5	m
+Mushola Nurul Iman	Ngawi	-7.42180	111.36369	5	m
+Musholla Babul jannah	Jl. Maspati IV No.44, RT.005/RW.005, Surabaya	-7.24796	112.73469	5	m
+Musholla Muhammad	Margomulyo	-7.33100	111.48317	5	m
+Musholla Baitul Ma'ruf	Jl. Seruni, Batu	-7.87240	112.50713	5	m
+Musholla At-taufiq	Gending Sari, Gendingan, Tulungagung	-8.03337	111.92251	5	m
+Mushollah Al-Burhan	Jl. Poros Banjarsari, Gresik	-7.14159	112.59930	5	m
+Musholla Baitul Ikhsan	Gresik	-7.18449	112.61045	5	m
+Musholla Daruutauhid	Delima, Sumenep	-6.98734	113.63244	5	m
+Mushola Bandara Juanda	Sidoarjo	-7.37265	112.79075	5	f
+Musholla Waqaf Jihadun Nafsi	Jalan Siwalankerto Tengah, Indonesia, Surabaya	-7.33743	112.73457	5	
+Mushola Al Quba	Mojokerto Kabupaten	-7.45347	112.41389	5	m
+Musholla Nurul Iman	Jl. Flamboyan No.34, Kediri Kabupaten	-7.75924	112.19465	5	m
+Musholla Misbahus Sudur	Sumenep	-6.98249	114.01912	5	m
+Mushola Ichwanul Muslimin	Jl. Kedung Asem No.14, Surabaya	-7.32106	112.77624	5	m
+Mushola Al Ihsan	Trenggalek	-8.12165	111.80070	5	m
+Musholla Tunjungan Plasa	Surabaya	-7.28426	112.75314	5	m
+Musholla Al-Muchlishin	Jl. Pahlawan No.138, Madiun	-7.70162	111.55782	5	m
+Mushollah Al Hasani	Probolinggo	-7.74415	113.20686	5	m
+Musholla Al Hidayah	Gg. Al-Hidayah, Probolinggo	-7.77284	113.21619	5	m
+musholla Al Mujahidin talunrejo	Banyuwangi	-8.44764	114.19997	5	m
+Musholla Tejo Utara	Jombang	-7.56028	112.32140	5	m
+Musholla Darussalam Ampel Sawahan Surabaya	jalan Ampel Sawahan, Surabaya	-7.26898	112.72125	5	
+Mushola Baitus Sholah	Jl. Jaran Dawuk IH No.26, Trenggalek	-8.10166	111.68003	5	m
+Mushola Daarul Muttaqin	Simo Gn. Kramat Tim. III No.70, Surabaya	-7.27456	112.71748	5	m
+Musholla al-Karomah	Jembrana	-8.36487	114.62576	5	m
+Musholla Al Mubtahilin	Jl. Kyai H. Syafiꞌi, Gresik	-7.14684	112.60232	5	m
+Musholla Wakaf Al Hikmah	Jl. Nginden II No.139A, Surabaya	-7.30120	112.76937	5	m
+Musholla Baitur Rohman	Jl. Simo Rejo Sari B, Surabaya	-7.25405	112.70731	5	m
+Musholla Rachmat	Jl. Dukuh Gemol Kali, Surabaya	-7.31028	112.70449	5	m
+Mushola Wildaanul Jannah	Dukuh Kranggan Rejowinangun No.RT 19, Sragen	-7.46527	110.93597	5	m
+Musholla Winner Almadani	Jalan Nanas, Mojokerto Kabupaten	-7.59164	112.48524	5	m
+Musholla marga ayu BUSTANUL ARIFIN	Jl. Temuguruh, Banyuwangi	-8.34233	114.16862	5	m
+Musholla Imam Mukibat	Manca'an, Madiun	-7.62900	111.49393	5	m
+Maqbaroh KH Mushlich Bin Abdul Karim	Jl. KH. Abdullah, Singgahan	-6.98044	111.75931	5	
+Musholla Darul Ihksan	Unnamed Road, Jember	-8.22614	113.35579	5	m
+Mushola Darul Huda	Trenggalek	-8.13654	111.68346	5	m
+Barnadip 18 Musholla Baitul Amin	Jl. Barnadip No.18, RT.08/RW.IV, Ngawi	-7.40073	111.43971	5	
+Mushollah Baitur Ridwan (Mbah Ridlwan)	Sebelahan denganTPQ Baitur Ridwan, Kudus	-6.81155	110.91688	5	m
+Mushola Thoriqul Huda	Blitar	-8.18828	112.35652	5	m
+Musholla Baitul Anwar	Perum Cepu Asri,Jln. Kenanga ,Desa. Pojokwatu, Kecamatan. Sa	-7.12170	111.57814	5	m
+Mushola Hidayatut Tholibin	Unnamed Road, Trenggalek	-8.13097	111.80107	5	m
+Musholla Rapi Bae Krajan	Gg. Merah Putih Jl. Raya Kudus - Colo No.Km. 05	-6.76669	110.85371	5	m
+Mushola Al-ikhsan	Jl. Raya Tegaron rt.07 rw.01, prambon, Nganjuk	-7.67414	112.01543	5	
+Musholla Miftahul Huda	Ringinsari 02/03, Pasanggaran	-8.58379	114.11068	5	m
+Musholla Druju Pangkahkulon Ujungpangkah	Gresik	-6.91441	112.53801	5	m
+Musholla Assalam	Grobogan	-7.21145	111.00042	5	m
+Mushollah H Imron	Tpq TPA al Amin, Jalan Bhayangkara 8, Mojokerto	-7.56827	112.64751	5	m
+Mushollah At-Taqwa	Jalan T. Perkapalan ITS, Sidoarjo	-7.40087	112.73740	5	m
+Musholla Al Baidlowi	Jl. Rungkut Kidul III No.15, Surabaya	-7.32997	112.76793	5	m
+Musholla Al-Ikhlas	Jl. Keputran Kejambon II No.105, Surabaya	-7.27497	112.73897	5	m
+Musholla Nurul Thollib Cermean	Unnamed Road, Banyuwangi	-8.29742	114.25592	5	m
+Musholla Nurul Jannah	Tuban	-6.93225	112.13460	5	m
+Mushola Al Hidayah Dusun Gebang	Bojonegoro	-7.25999	111.59853	5	m
+Musholla Al Muslim	Magetan	-7.59828	111.43428	5	m
+Musholla TPA At-Taqwa	Jl. Tj. Raya, Tuban	-6.91566	112.08786	5	m
+Musholla Wakaf Baitul Muttaqin	jambangan RT 07 RW 05, Jombang	-7.66651	112.28959	5	m
+Musholla Nur Huda (Jekulo Kidul)	Kudus	-6.81352	110.91911	5	m
+Musholla Maslakul Huda	Unnamed Road, Kudus	-6.84356	110.89960	5	m
+Musholla Darul Asyiqin	Jalan Pattimura 01, Kudus	-6.82345	110.85188	5	m
+Musholla Fathul Huda	Jl. Tenggilis Lama IV B, Surabaya	-7.31662	112.76147	5	m
+Mushola Al Fattah	Jl Anggrek,rt3rw1, Jember	-8.21686	113.44283	5	m
+Musholla Baiturrohman	Kediri Kabupaten	-7.78198	112.22230	5	
+Musholla Al Muhsin	Tuban	-6.89966	112.16073	5	m
+musholla ASH SHOLAH	Kediri Kabupaten	-7.89304	112.01416	5	m
+Mushola Fathur Rohman	Gg. Brumbung, Grobogan	-7.08724	110.90820	5	m
+Mushola Al Ikhlas	Broewok Ds. Klumutan, Kec. Saradan - Madiun	-7.52972	111.72100	5	m
+Musholla Al-Hidayah	Kediri Kabupaten	-7.94176	112.10126	5	m
+Musholla Al Kautsar Jade Ville	Jl. Raya Jade Ville Blok D, Sidoarjo	-7.42809	112.69916	5	m
+Musholla Baitul Amin	Nganjuk	-7.59866	111.91522	5	m
+Musholla KB-TK LQC	Mojodadi, Purworejo	-7.58014	112.56866	5	m
+Musholla Baitul Muhtar	Tulungagung	-8.14469	111.98969	5	m
+Musholla Al Ikhlas	Jl. Jendral Sudirman No.37, Sumenep	-7.00679	113.86215	5	m
+Masjid Al-Mushthofa	Jl. Merakurak, Temandang	-6.86432	111.93914	5	m
+Musholla Al Mubarak	Wisma Gilang Permai , taman-sidoarjo	-7.36272	112.67012	5	m
+Musholla Assalman	Kediri	-7.81288	112.01286	5	m
+Mushola Al Istiqomah	Jl. Tenggilis Lama II No.73, Surabaya	-7.31836	112.75744	5	m
+Mushola Bustanul Hidayah	Ponorogo	-7.96061	111.45890	5	m
+Mushola Graha Pena Lt, 2	Gd. Graha Pena, Surabaya	-7.32020	112.73151	5	m
+Mushola Al-Hasan	Jl. Jawa No.19, Kediri Kabupaten	-7.76955	112.18646	5	m
+Mushola Baiturohim	Kediri Kabupaten	-7.68648	112.13825	5	m
+Musholla An Nur Gambyok	Jl. Keramat Raya, Kediri Kabupaten	-7.73390	111.99060	5	m
+Mushola Al Hidayah	Jl. Raya Kedung Asem Gg. IX No.4, Surabaya	-7.31694	112.77545	5	m
+Musholla Al-mabrur	Bangkalan	-7.08530	112.69375	5	m
+Mushola Al-Amin	Pati	-6.75508	111.06667	5	m
+Musholla Miftahul Jannah	Jl. Diponegoro, Grobogan	-7.04297	111.09650	5	m
+Mushola Nuril Islam	Jalan Raya Soko-Rengel, Tuban	-7.12675	111.93340	5	m
+Musholla Nurul Muttaqin	Parengan	-6.99752	111.88275	5	m
+Mushola Tanduran	Blora	-7.19361	111.51885	5	m
+Mushola AR RAIHAN	Perumahan Pondok Mutiara Asri, Blk. H, Malang Kabupaten	-7.97263	112.57949	5	m
+Musholla Sunan Kalijogo	Jombang	-7.50740	112.24981	5	m
+Mushalla Al-Inayah Ketupat Raas	Jl. K. H. Moh. Khazin No.09, Sumenep	-7.14985	114.49741	5	m
+Mushola as shobirin	Jalan I gusti ngurah rai, Tulungagung	-8.06850	111.90397	5	m
+Musholla At Toyyibin	Jl. Semeru, Malang Kabupaten	-8.22008	112.88809	5	m
+Mushola Al-Ihsan	Ponorogo	-8.00282	111.42014	5	m
+Musholah Al Muklisin	Sidoarjo	-7.41815	112.59337	5	m
+Musholla An-Nur	Jl. Sari Kerto No.32, Batu	-7.90312	112.59652	5	m
+Musholla Jambean	Gresik	-6.97846	112.41903	5	m
+Musholla SPBU Sidowayah	Ngawi	-7.39609	111.33866	5	m
+Musholla Baitussalam	Jl. Cemara No.123, Tuban	-6.91316	112.09087	5	m
+Mushola Dk. Sumberwungu	Sragen	-7.49098	111.00549	5	m
+Musholla Darussalam	Gg. V No.24, Surabaya	-7.27349	112.71474	5	m
+Musholla Darul Fallah Randusari Pasuruan	Kelurahan Randusari Kec.Gadingrejo, Pasuruan	-7.63800	112.87845	5	m
+Musholla Istiqomah	Gg. 7, Malang	-7.92878	112.60337	5	m
+Mushola Banyurib	Nganjuk	-7.66281	112.00358	5	m
+Musholla Nurul Falah	Lumajang	-8.06889	113.19122	5	m
+Musholla Nurul Jadid	Jl. Sumbersari Gg. 4 No.269, Malang Kota	-7.95553	112.61069	5	m
+Mushola Nurudholam Ngentrong	Tulungagung	-8.21011	111.83041	5	m
+Musholla Kampung Contong	Jl. Wilis Gg. I, Batu	-7.87232	112.52793	5	m
+Musholla Pudji Hardjo Prambon Tugu Trenggalek	Trenggalek	-8.02636	111.66780	5	m
+Mushola Al Mukhlisin Fikrul Akbar	Madiun	-7.68566	111.53619	5	m
+Mushola Sabilil Muttaqin	Ponorogo	-7.81913	111.51067	5	m
+Musholla Baitut Ta'aruf	Jl. Tri Tunggal No.12, Bojonegoro	-7.14857	111.88886	5	m
+Mushola Roudlotul Jannah	Desa, Sidoarjo	-7.37617	112.68257	5	m
+Musholla Al Ittikhad	Rembang	-6.83131	111.36749	5	m
+Musholla Al-Ikhlas - Pak Arwani	Gabus	-6.83920	110.99208	5	m
+Mushola Darussalam	RT. 03 RW.02, Blitar	-8.12416	112.18559	5	m
+Musholla YPIA Sumatera	Jalan Sumatera 120, Surabaya	-7.27559	112.74506	5	m
+Mushola Al-Ikhlas Rt 01/Rw01	Sukokulon rt 01/01, Pati	-6.78911	110.99310	5	m
+Mushola Baitul Istiqomah	Jl. Pohsari, Ponorogo	-7.94705	111.49244	5	m
+Musholla Al Jauhar	Jl. Munif No.1, RT.3 Kelurahan, Batu	-7.87183	112.52711	5	m
+Mushola Miftahul Huda	Jl. Curahjati, Banyuwangi	-8.54694	114.24602	5	
+Musholla Waqaf Al Qadir	Jl. Jemur Ngawinan No.06, Surabaya	-7.32777	112.73232	5	m
+Musholla Baiturrahman Dsn. paldaplang Ds.Jogomerto	Jl. Paldaplang, Nganjuk	-7.60774	112.04624	5	m
+mushola nglempung	Unnamed Road, Blora	-7.02021	111.33836	5	m
+Musholla Perumahan Bunga Residence	Jl. Raya Darkun No.9, Gresik	-7.28986	112.58562	5	
+Musholla Miftahul Huda	Dusun Tapansari, Sraten, Banyuwangi	-8.21821	114.36869	5	m
+Mushalla Al Mizan Kejari Bangkalan	Bangkalan	-7.04774	112.73494	5	m
+Mushollah at taqwa dusun Gambang kec. Gudo kab. Jombang by ustadz yoko	dusun gambang desa plumbon gambang kecamatan gudo kabupaten 	-7.61223	112.17930	5	m
+Mushola Sabilul Khoir	jl.baru No.Rt 35 /36, Ngasem	-7.16539	111.77942	5	m
+Musholla At Taufiq	Banyuwangi	-8.24005	114.35408	5	m
+Musholla Darussalam	Trucuk	-7.11085	111.79962	5	m
+Musholla Nurul Hidayah	Jalan Jembatan Baru, Gladak Anyar, Kec. Pamekasan	-7.14037	113.46832	5	m
+Musholla Al Ikhlas	Sukolilo	-6.98241	110.85404	5	m
+Mushola SMAN 10	I, Jl. Raya Jemursari No.39, Surabaya	-7.31993	112.74014	5	m
+Mushola Wakaf Al Hidayah Al Idrisiyah	Jl. Blimbing Indah Selatan No.19, Malang Kota	-7.94088	112.65192	5	m
+Musholla Nurul Hikmah	Krajan, Mangli, Jember	-8.08781	113.75651	5	m
+Mushola Baitul Amal	Tulungagung	-7.98440	111.93959	5	m
+Mushollah Ringinsari	Sumberjo	-8.06669	112.14758	5	
+Mushollah hidayatush shibyan	Jl. Kedurus Dukuh I No.35, Surabaya	-7.32257	112.70805	5	m
+Musholla Al Furqon	Jl. Raya Roomo No.242, Gresik	-7.14343	112.62866	5	m
+Musholla NURUL HIDAYAH	Tuban	-7.02437	111.98553	5	m
+Musholla Al Ibrahim	Probolinggo	-7.80675	113.18975	5	m
+Musholla Waqaf Ar-Rohman	Gg. Seruni No.7, Jombang	-7.53903	112.22515	5	m
+Mushollah Darul Muttaqin	Jl. Sindujoyo Gg. 2 No.75, RT.7/RW.02, Gresik	-7.14884	112.65554	5	m
+Mushola Sabiluljannah	Jl. Sido Dadi, Ponorogo	-7.96614	111.42989	5	m
+Musholla Al Marhaban	Jl. Teuku Umar No.IV, Jombang	-7.54242	112.23045	5	m
+Musholla Al Hidayah Gemawang	Banyuwangi	-8.39892	114.29547	5	m

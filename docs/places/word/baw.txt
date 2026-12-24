@@ -1,0 +1,179 @@
+Bawaslu Kabupaten Pati	Jalan Kolonel Sugiyono 1, Pati	-6.74252	111.02841	9	
+Bawaslu Karanganyar	Jl. Kertapati No.1, Karanganyar	-7.59338	110.94196	9	
+Bawaslu Kabupaten Banyuwangi	Jalan Dr Sutomo 42, Banyuwangi	-8.21448	114.37280	9	
+Sambal Bawang Mbok Jayus	Jl. Candi Sewu No.,6, Malang Kota	-7.93943	112.63520	9	f
+Ikan Bakar Bawean	Jl. KH. Malik Dalam Buring, Malang	-8.01016	112.64591	9	f
+Ikan Bakar Bawean	Jl. KH. Malik Dalam Buring, Malang	-8.00726	112.63744	9	f
+Bawaslu Jawa Timur	Jalan Puncak Permai II 21, Surabaya	-7.27505	112.68186	9	
+Pupuk Bawang	Jl. Panglima Sudirman No.116, Batu	-7.86656	112.51158	9	c
+SD Negeri Bawangan	Jl. Raya Bawangan, No. 05, Desa Bawangan, Kecamatan Ploso, Jombang	-7.44446	112.22247	9	
+Bawaslu Mojokerto	Jl. Raya Bangsal No.63, Mojokerto Kabupaten	-7.49819	112.48466	9	
+Mie Sambal Bawang Putro Agung	Jalan Putro Agung Wetan 10, Surabaya	-7.24824	112.76912	9	f
+Tjoekoer Bawah Pohon Barbershop	Jl. Raya Menganti Karangan No.6A, Surabaya	-7.31129	112.68730	9	p
+Bawaslu Kabupaten Gresik	Jalan Panglima Sudirman 106, Gresik	-7.16859	112.65419	9	
+Bawaslu Kabupaten Kudus	Jalan GOR, Mlati Kidul, Kudus	-6.81530	110.85240	9	
+Bawangan Bromo	Jalan Raya Bromo, Probolinggo Kabupaten	-7.92305	113.00140	9	f
+Bawaslu Kabupaten Ponorogo	Jalan Halim Perdanakusuma 12, Ponorogo	-7.87078	111.49585	9	
+Sambel Bawang Cobek Mbok Djilah	Jl. Wr. Supratman No.73, Blitar Kota	-8.09035	112.17825	9	f
+Bawaslu Kabupaten Jombang	Jalan Raden Wijaya 55, Jombang	-7.55182	112.24307	9	
+Bawaslu Trenggalek	Jalan Kanjeng Jimat 191, Trenggalek	-8.04784	111.73055	9	
+Bawaslu Kabupaten Sragen	Jalan Teuku Umar 2, Sragen	-7.43458	111.02564	9	
+Bawang Goreng Surabaya	Bawang Goreng Surabaya, Bongso Kulon Rt 1Rw, Jl. Raya Bongso, Gresik	-7.27560	112.61366	9	f
+KCP BRI Bawangan Ploso	Jl. Raya Ploso - Babat, Jombang	-7.44574	112.22480	9	a
+Bawaslu Kabupaten Blitar	Jalan Ahmad Yani 42, Blitar	-8.09984	112.17531	9	
+Bawaslu Sumenep	Jalan KH Mansyur 65A, Sumenep	-7.00835	113.86777	9	
+Bawaslu Tuban	Bawaslu Kabupaten Tuban, Jalan Pramuka 5	-6.89799	112.04560	9	
+Tjoekoer Bawah Pohon Barbershop Jemursari	Jl. Raya Jemursari No.15C, Surabaya	-7.32609	112.73618	9	
+Sate Pak Karno Bawangan	Jl. Desa Tj. Wadung, RT.1/RW.1, Jombang	-7.44506	112.22446	9	f
+Bawaslu Kota Batu	Jalan Bukit Berbunga 13a, Batu	-7.86150	112.52670	9	
+Bawean Penginapan	JL. Nyai Ageng Pinatih No. 14, Kebungson, Gresik	-7.15397	112.65725	9	
+Bawaslu Kota Mojokerto	Jalan Mayjen Sungkono 126, Mojokerto Kota	-7.45067	112.44946	9	
+Bawaslu Kabupaten Rembang	Jl. Gatot Subroto No.8, Rembang	-6.70610	111.34988	9	
+Bawaslu Kabupaten Malang	Jl. Trunojoyo No.10, Malang Kabupaten	-8.14595	112.56853	9	
+Ayam Kampung Bawang Goreng	Godean, Probolinggo Kabupaten	-7.92299	113.00146	9	f
+Bawang Hitam Bang Iwan	Panorama Ken Arok, Rt2 Rw2, Jl. Kalisari, Malang Kota	-8.01989	112.64818	9	f
+Bawaslu Kabupaten Blora	Jalan R A Kartini 12, Blora	-6.96402	111.41301	9	
+Ayam Bakar Bawangan	Jl. Raya Bromo No.RT.4, RT.4/RW.2, Probolinggo	-7.92314	113.00119	9	f
+Ayam Bawang Cak Per	Jalan Soekarno Hatta 7, Malang	-7.94604	112.61789	9	f
+PT. Bawalaksana Central Industrial	Grand Vivo Residence, Jl. Lempung Perdana I No.C3, Surabaya	-7.26367	112.66988	9	
+Bawaslu Kab Malang	Jalan Trunojoyo 10, Malang Kabupaten	-8.14595	112.56853	9	
+Boldy bawah	Jl. Mangun sarkoro No.5, Malang Kota	-7.98533	112.63698	9	
+Bawaslu Kabupaten Lamongan	Lamongan	-7.12213	112.41586	9	
+Bawaslu jatim	Jalan Tanggulangin, Malang Kabupaten	-7.92756	112.59556	9	
+Warung Pintar Bawean	Jl. Bawean No.1, Banyuwangi	-8.19207	114.37780	9	c
+Bawaslu Kabupaten Lamongan	Lamongan	-7.11948	112.41780	9	
+Degan Ijo Dan Es Degan Bawah Tol	Jl. Simo Kalangan, Surabaya	-7.26826	112.71046	8	f
+Bawang Hitam Black Garlic Dejanu Malang	Perumahan Jl. Taman Indah Soekarno Hatta No.Kav. 40, Malang	-7.93361	112.61767	8	f
+Bawaslu Nganjuk	jl. Raya Kedondong No 2, Kec Bagor, Kab Nganjuk 64461	-7.58722	111.88338	8	
+Apotik Bawean	Jl. Bawean No.8, RW.04, Surabaya	-7.27747	112.74618	8	h
+Ayam Geprak Sambal Bawang	Jalan Gajayana 534, Malang Kota	-7.94706	112.60883	8	f
+Pasar Tradisional Centong Bawang	Jl. Raya Bawang, Kediri	-7.86346	112.05959	8	
+Ayam Bawang Gebrak	Jl. Raya Wonosari Nongkojajar No.30, Pasuruan	-7.89570	112.82131	8	f
+Bawaslu Kota Madiun	Jl. Udowo No.1, Madiun Kota	-7.62882	111.53053	8	
+Bawaslu Kabupaten Bangkalan	Jl. Pemuda Kaffa No.1, Bangkalan	-7.02858	112.75805	8	
+Pantai Bawur - PLTU Pacitan	Desa Sukorejo, Kecamatan Sudimoro, Pacitan	-8.25265	111.38065	8	
+Bawaslu Kota Kediri	Jalan Himalaya 2, Kediri Kota	-7.81312	111.99377	8	
+JOGLO BAWONO Cafe And Galery Area	Jl. Soekarno Hatta, Banyuwangi	-8.47185	114.15242	8	c
+Cafe AI Mentok Rica-rica Sambal Bawang	Jl. Ngagel Rejo Kidul No.9A, Surabaya	-7.29631	112.74487	8	f
+Sate Babi Bawah Pohon Bli Kawe	Jalan Manyar Kertoarjo, Surabaya	-7.27244	112.78165	8	f
+Sekretariat Bawaslu Kecamatan Gandusari	Jl. Raya Kawi No.56, Blitar	-8.04535	112.30549	8	
+Tjoekoer Bawah Pohon Barbershop Embong Cerme (Yoikona Cafe 2.0)	Jl. Embong Cerme No.3, Surabaya	-7.26978	112.74435	8	
+Bawaslu Kabupaten Kediri	Jl. Pamenang, Nambaan, Kec. Ngasem, Kediri	-7.79961	112.04655	8	
+Pantai Bawur - PLTU Pacitan	Desa Sukorejo, Kecamatan Sudimoro, Pacitan	-8.25181	111.36813	8	
+Juragan Bawang Madiun	Jl. Delima No.11a, Madiun	-7.63294	111.52082	8	f
+Nasi Goreng Cak Sam bawah Fly Over Palur	Desa, Jl. Palur Kulon Jl. Solo-Karang Anyar No.RT. 02 / 02, Sukoharjo	-7.56955	110.87403	8	f
+Bawang Berlian UD	Jalan Raya Temu 10, Sidoarjo	-7.46699	112.58420	8	f
+Bawangin Ayam	Jalan Pajajaran 39, Jember	-8.18002	113.70889	8	
+Bawaslu Kabupaten Tulungagung	Jl. I Gusti Ngurah Rai No.65, Tulungagung	-8.07179	111.90738	8	
+RM Ayam Bakar Bawangan	Jalan Raya Dringgu, Probolinggo	-7.77274	113.25675	8	f
+Brambang Bawang	Jl.Sumeni (Batu-Jamus),Puro,karangmalang,sragen	-7.45385	111.02549	8	f
+Mekanik Bawang Galieh	Dusun Tutul, RT.002/RW.021, Jember	-8.34309	113.60137	8	
+Sambel Bawang Dalbo	Jalan Trunojoyo 25, Malang	-7.97589	112.63637	8	f
+Bawaslu Situbondo	Jalan Madura 17, Situbondo	-7.70533	114.01255	8	
+Toko Bawang Vania	Jl. Surya Residence No.6 Blk 3, Sidoarjo	-7.42221	112.75779	8	
+Waduk Bawang	Sragen	-7.31033	111.03369	8	
+Risky Bawang Cab. Ponorogo	Jl. Kh. Ahmad Dahlan No.30, Ponorogo	-7.86492	111.47079	8	
+Stik Bawang	Jl. Lesti No.148, RT.08/RW.03, Batu	-7.86466	112.52184	8	f
+LBM PCNU Bawean	Jl. Raya Kebunagung Lebak, Gresik	-6.93912	112.53423	8	
+Bawaslu Kota Surabaya	Jalan Raya Tenggilis Mejoyo 1, Surabaya	-7.32198	112.76193	8	
+Bawang MijiMiji	Jalan Bongso Wetan 3, Gresik	-7.27541	112.61298	8	f
+Ayam geprek bawel	Pasuruan	-7.72667	112.95495	8	f
+Rumah Cukur Bawah Pohon	Jl. Raya Ps. Sedati, RT.02/RW.04, Mojokerto Kabupaten	-7.54544	112.61409	7	
+Gunung Bawuk	Trenggalek	-7.93778	111.68362	7	
+BAWASLU Kabupaten Ponorogo	Jl. Trunojoyo No.147, Ponorogo	-7.86524	111.45295	7	
+Tjoekoer Bawah Pohon Barbershop Pasuruan	Jl. Panglima Sudirman No.84, Pasuruan	-7.65565	112.89744	7	
+Bu Budi Spesial Sambal Bawang	Unnamed Road, Pati	-6.74848	111.04981	7	f
+Puskesmas Bawangan	Jl. Raya Ploso - Babat No.236, Jombang	-7.44115	112.22463	7	
+Lingk.bawang RW 01	Jalan Raya Bawang 5, Kediri	-7.85304	112.05745	7	
+Bawaslu Bojonegoro	Jalan Pahlawan 7, Bojonegoro	-7.15073	111.88026	7	
+Belut bawang Bu dien	Jl. Wilis (depan SMP Negeri 2), Nganjuk	-7.61123	111.91566	7	f
+Ud.hasil Bawang	Gondang Panjen,Jono,Tanon,Sragen, Kecamatan Tanon	-7.40401	110.92845	7	
+Sop iga, Mie Djontor+Dimsum, Bawang Goreng	Jl.Raya Pare-Kandangan No.98 008/002 Desa Keling Kecamatan K	-7.76984	112.25877	7	f
+Bawaslu Kota Mojokerto	Jalan Joko Tole, Wates, Kecamatan Magersari, Kota Mojokerto	-7.45969	112.44353	7	
+Dapur Bawang Purnama Hotel	Jl. Raya Selecta 1-15, Batu	-7.84201	112.52744	7	f
+Soto Ayam Bawang	Jl. Candi Mendut No.40, Kecamatan Lowokwaru	-7.94274	112.63190	7	f
+Rumah Makan Bawang Ijo	Jl. Dr. Wahidin SH No 120, Gresik	-7.16302	112.63364	7	f
+Revolusi Ngopi Bawean	jl bawean 42, surabaya	-7.27806	112.74828	7	c
+Mie Ayam Bangka Tjap Bawang	Ngagel Rejo Utara no. 37, Kecamatan Wonokromo	-7.29435	112.74641	7	f
+Songa Adventure - Base Camp Bawah	Desa Condong, Probolinggo	-7.87266	113.37588	7	
+Bawaslu Kota Probolinggo	Jalan Dr Muhammad Saleh 59, Probolinggo	-7.74425	113.21403	7	
+Bawangan Bromo Resto	Jalan Raya Bromo 119, Probolinggo	-7.75378	113.17786	7	f
+Kripik Bawang	Dsn. Pandean, Lumajang	-8.23141	113.21799	7	f
+Abi Bawang Banjarsari	Jalan Banjarsari, Dusun Watu Ulo, Rejosari, Kec. Glagah, Kab, Kecamatan Glagah	-8.21348	114.33949	7	f
+Bawaslu Kabupaten Kediri	Jalan Pamenang, Nambaan, Kecamatan Ngasem	-7.79375	112.05238	7	
+Krupuk Bawang By.du	Jl. Pait Maja, Kecamatan Plaosan	-7.68120	111.26614	7	f
+Pangsit Mie Ayam Sambal Bawang	Jl. Putro Agung, Surabaya	-7.24895	112.76509	7	f
+Tjoekoer Bawah Pohon Barbershop Pakuwon City	Jalan Kalisari Dharma 1, Surabaya	-7.26109	112.80431	7	
+Bawaslu Bondowoso	Jalan Mayjend Panjaitan 234, Bondowoso	-7.93025	113.81843	7	
+Cafe Pojok Bawah Tol	XE no, Jl. Dewi Sartika Utara V No.14A, Sidoarjo	-7.34516	112.73777	7	c
+Perum Bawean Regency	Banyuwangi	-8.19196	114.38030	7	
+Pasar Bawang Dringu Probolinggo	Probolinggo	-7.77300	113.25124	7	f
+Distributor Bawang Goreng, CALL 0812-5250-2880, Bawang KHAS Probolingg	Jalan Krajan 26, Probolinggo	-7.81352	113.31702	7	f
+Bawaslu Kota Pasuruan	Pasuruan	-7.66418	112.89973	7	
+GBT (Giras Bawah Tol) KREMIL	Surabaya	-7.23919	112.71394	7	c
+Kali Bawean	Sidoarjo	-7.54667	112.79445	7	
+Pasar Bawang Dringu Probolinggo	Probolinggo	-7.77224	113.25644	7	f
+Bawaslu Kabupaten Magetan	Jalan Dr Sutomo 7, Magetan	-7.65170	111.32146	7	
+Pabrik bawang goreng	Bongso Kulon gang Musholla Darussalam, Rt 1 Rw 1, Gresik	-7.27530	112.61295	7	
+Pasar Bawang Dringu	Jalan Raya Dringu, Probolinggo	-7.77193	113.25529	7	f
+Batik penaber bawean	jln. paginda sukaoneng, Gresik	-7.16520	112.65501	7	
+Desa Kurung Bawang	Pasuruan	-7.70058	112.84747	7	
+Jual Bawang Goreng	Jalan Bongso Wetan 3, Gresik	-7.27744	112.62711	7	f
+Bawaslu Kota Malang	Malang	-8.01199	112.64430	7	
+Bawaslu Jembrana	Komplek civic centre Jembrana	-8.35408	114.63467	7	
+Bakso P. Bawon	Jalan Merak, Jember	-8.18342	113.63461	6	f
+Jual Bawang Goreng	Jalan Bongso Wetan 3, Gresik	-7.27493	112.62354	6	f
+Bawang Lanang Brotoseno Malang	Jalan Kolonel Sugiono 3A, Malang	-7.99939	112.63329	6	
+Bawaslu Kabupaten Bangkalan	Bangkalan	-7.01231	112.77094	6	
+Tlogo Bawong	Wonogiri	-8.14638	110.90195	6	
+Ud.bibit Bawang Merah Lokal Nganjuk	Nganjuk	-7.55142	111.85983	6	
+Bawaslu Kota Probolinggo	Jalan Jeruk 1A, Probolinggo	-7.80218	113.21042	6	
+Minyak Goreng Bawang Berlian	Jalan Jepara 12, Surabaya	-7.24112	112.72484	6	
+Onde-onde Pisang Goreng Mbak Bawon	Jalan Bluru Permai 1, Sidoarjo	-7.44677	112.72691	6	
+Bawaslu Kota Probolinggo	Jalan Dr Saleh 1, Probolinggo	-7.74562	113.22060	6	
+JAA Group - Produksi Mie Sohun, Bawang Goreng, Tepung Sagu dan Maizena	Dsn. Dlangkup, Desa Pojok, Kec. Ngantru, Tulungagung	-8.00922	111.92941	6	
+Distributor Bawang Goreng, CALL 0812-5250-2880, Bawang KHAS Probolingg	Jalan Krajan 26, Probolinggo	-7.79389	113.29021	6	f
+pelabuhan bawean	Surabaya	-7.32868	112.74300	6	
+Camilan Sehat Bawang Hitam Black Garlic Dejanu	Jalan Istana Dieng Raya II 18, Malang	-7.98665	112.60069	6	f
+Camilan Sehat Bawang Hitam Black Garlic Dejanu	Jalan Istana Dieng Raya II 18, Malang	-7.99079	112.60088	6	f
+DEAN Cafe" (TPS) Bawah Tanah \m/	Jalan Tanjung Mutiara 1, Surabaya	-7.21132	112.72161	6	c
+Kolam Pemancingan Ikan Bawal Manggar Jaya	Jl. Manggar - Sengkaling - Mulyoagung - Kota Malang	-7.95418	112.62889	6	
+Bawaslu Kota Blitar	Jl. Tanjung No.109, Blitar Kota	-8.10086	112.14943	6	
+Bawang Goreng marzuki	Jalan Gading Fajar 68, Sidoarjo	-7.37889	112.70512	6	
+Bawaslu Kab. Pacitan	Jalan Letjend Mt Haryono 60, Pacitan	-8.20217	111.10001	6	
+Grosir Kue Bawang Lumajang	Yosowilangun, Lumajang, Indonesia	-8.23289	113.27551	6	f
+Bumi Perkemahan Air Terjun Dlundung Bawah	Wanawisata Dlundung Blok F,G, Mojokerto Kabupaten	-7.67937	112.59684	6	
+Tehnik Budidaya Bawang Merah Organik	DS.Ngeluk,Rt.05,Rw.01,Kec.Penawangan,Kab.purwodadi grobogan	-7.01667	110.91701	6	
+"Warung Bu Tjipto 2 "Spesial Ayam Pedas & Soto Ayam Bawang""	Jalan Dr. Sutomo 15, Probolinggo	-7.86934	113.24493	6	f
+Pusat bawang merah nganjuk	Desa tanjung kalang kecamatan Ngronggot kabupaten NGANJUK	-7.67597	112.05576	6	
+Pusat bawang merah nganjuk	Desa tanjung kalang kecamatan Ngronggot kabupaten NGANJUK	-7.70417	112.04581	6	
+Pangsit Mie Sambal Bawang Putro Agung	Jl. Gembong No.20-30, Surabaya	-7.24135	112.74708	5	f
+POM MINI bawah JEPANG (Jembatan Panjang)	Sragen	-7.38799	111.13435	5	g
+Pusat Bawang Merah Nganjuk	Sukomoro, Nganjuk	-7.60177	111.94444	5	
+Prodi Manajemen Pendidikan Islam IAI Hasan Jufri Bawean	Jl. Raya Kebunagung Lebak Sangkapura, Gresik	-6.93912	112.53423	5	
+Bawaslu Kabupaten Lumajang	Jalan Kalimas 1, Lumajang	-8.12737	113.23677	5	
+Bawang Pasuruan	https://maps.app.goo.gl/dFGc12fCY2EykL1c8, Pasuruan	-7.67152	112.88464	5	
+Pengiris Bawang Serbaguna Asli Jati	jeporo rt 2 rw 2 jatipurno wonogiri	-7.79461	111.10748	5	
+Bibit Bawang Merah Nganjuk	KECAMATAN BAGOR- DS.PARON, Nganjuk	-7.57058	111.85230	5	
+WA 0822-3453-0005 Jual Bawang Hitam Kating Medan	Perum Jaya Regency Sedati, Sidoarjo	-7.40448	112.77377	5	h
+Pusat bawang merah nganjuk	Desa tanjung kalang kecamatan Ngronggot kabupaten NGANJUK	-7.67748	112.06164	5	
+Warkop Korem Bawah Tol Waru	Jalan bawah Jembatan Tol Waru Juanda, Surabaya	-7.33159	112.68919	5	c
+Warkop Korem Bawah Tol Waru	Jalan bawah Jembatan Tol Waru Juanda, Surabaya	-7.32612	112.69023	5	c
+Bawaslujember	Jalan Dewi Sartika 46, Jember	-8.16575	113.79446	5	
+Bawang Goreng Nabati	Jalan Perumnas Candirejo 9, Nganjuk	-7.62810	111.89520	5	f
+Klinik Gigi Bawazir Maimunah	Jl. Bandeng No.464, Pasuruan	-7.59688	112.77945	5	h
+Produsen Bawang Hitam Malang	Gg. 1 No.33, RT.02/RW.03, Malang Kabupaten	-7.90571	112.65182	5	f
+Punden Begawan Resi Bawono	Malang	-7.92687	112.60273	5	
+Krupuk Bawang Anugerah	RT.5/RW.4, Magetan	-7.67393	111.34880	5	f
+Bawang Goreng Surabaya	Menganti Kel., Menganti, Gresik, Indonesia	-7.29429	112.58531	5	f
+Jual Bibit Bawang Merah	Centra Bawang Merah Nganjuk	-7.57433	111.88988	5	
+Agen bawang goreng	Barat Citraland - Surabaya. Desa Bongso Kulon, RT 1 RW 001, 	-7.27530	112.61317	5	f
+Madu Bawang Lanang	Jalan Brotonegoro Barat 108, Gresik	-7.14759	112.61096	5	c
+Toko Bawang Jaya Makmur	Malang	-7.96041	112.64249	5	s
+Pusat Distributor & Grosir Bawang Merah Murah Berkualitas	Jalan Raya Gending 14, Probolinggo Kabupaten	-7.79321	113.28827	5	
+Bibit Bawang Merah Oedin Nganjuk	Nganjuk	-7.55772	111.86964	5	
+Genta Bawana Sakti PT Radio	Jalan Puncak Lijen 88, Banyuwangi	-8.21601	114.33146	5	
+Bibit durian unggul jenis bawor	Jalan Kartini Dolopo 21, Madiun Kabupaten	-7.76214	111.52693	5	
+Pasar Tradisional Centong Bawang	Jl. Raya Bawang, Kediri	-7.86202	112.06005	5	f
+Bawang Dayak	Jl. Ronggowarsito No.60, Kediri Kota	-7.81221	112.01028	5	
+Camp Bawah	Desa Condong, Probolinggo	-7.87076	113.37695	5	

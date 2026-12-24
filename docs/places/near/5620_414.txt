@@ -1,0 +1,13 @@
+Klinik Panti Palimirma	Jl. Trisula, Malang Kabupaten	-8.28912	112.41015	9	h
+Srijaya MM	Donomulyo Kel., Donomulyo, Malang, Indonesia	-8.28912	112.41258	9	f
+Gereja Katolik Maria Ratu Damai	Jl. Trisula, Malang Kabupaten	-8.28917	112.41060	8	m
+Gua Maria Sendang Purwaningsih	Donomulyo, Malang	-8.28015	112.41120	7	m
+Kedai nasgor	jl. raya Donomulyo, Malang	-8.28989	112.41673	7	f
+Bhumi Kabuyutan Pucang Kembar	Jl. Soponyono, Malang Kabupaten	-8.29307	112.41046	7	m
+DittaTrans	Krajan Wetan 24, Malang Kabupaten	-8.28876	112.40752	6	
+Warung Konek	Krajan Wetan Purworejo Donomulyo Etane Prapatan Mbah Gobong , Malang Kabupaten	-8.28841	112.40614	6	c
+SDK Xaverius	Jalan Trisula 14, Malang	-8.28907	112.40776	5	
+Pujangga Teknik	Malang Kabupaten	-8.28823	112.40059	5	
+Bakso Cinta	jln trisula kalipakem Donomulyo	-8.29045	112.41762	4	f
+TK KB Bintang Hidayah	Unnamed Road, Kabupaten Malang	-8.28819	112.41530	4	
+Bengkel Henis 55	Malang Kabupaten	-8.28847	112.40692	4	

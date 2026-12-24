@@ -1,0 +1,24 @@
+SMPN 1 Singojuruh	Jln. Padang no 52 Singojuruh, Banyuwangi	-8.30549	114.24358	9	
+Pasar Desa Singojuruh	Jalan Singonjuruh, Banyuwangi	-8.30892	114.24152	9	f
+Warung Seblang	jl Krajan Timur Desa, Banyuwangi	-8.30107	114.24530	9	f
+SDN 2 Alasmalang	Alas Malang, Singojuruh, Banyuwangi	-8.31430	114.25288	9	
+PanggonMu	Alasmalang, Singojuruh, Banyuwangi	-8.31894	114.25333	9	
+Kantor Kepala Desa Alasmalang	Jl. Ahmad Yani, Banyuwangi	-8.31877	114.25329	9	
+Toko Kudung Alasmalang	Jl. Banyuwangi	-8.31906	114.25245	8	
+Dsn Krajan kidul - lemahbangkulon	Jalan Jember 179, Banyuwangi	-8.30377	114.25954	8	
+Rosalia grosir	Jl. Jember Kalibaru-Banyuwangi	-8.31961	114.25222	8	
+Stasiun Singojuruh	Banyuwangi	-8.30652	114.24069	8	
+Amoy Beauty Studio Banyuwangi	Banyuwangi	-8.30992	114.24175	7	
+Amoy Beauty Studio Banyuwangi	Banyuwangi	-8.31590	114.24683	7	
+SD Negeri 2 Singojuruh	Banyuwangi	-8.30998	114.24238	7	
+Masjid Besar Baiturrohman Singojuruh	Jalan Aruji Karta Winata, Banyuwangi	-8.30764	114.24072	7	m
+Mevi Frozen Food	klatakan Singojuruh, Kecamatan Singojuruh	-8.30859	114.24004	7	f
+Kali Tuban (vattendrag i Indonesien, Jawa Timur, lat -8,31, long 114,2		-8.30528	114.25111	7	
+Dusun Karangasem Alasmalang	Banyuwangi	-8.31913	114.25241	6	s
+TPQ Anahdliyah Alasmalang	Jl. Ahmad Yani, Banyuwangi	-8.31890	114.25336	6	
+Togamas Banyuwangi 2020	Jalan Ahmad Yani 37, Banyuwangi	-8.31864	114.25240	5	
+Masjid Baitur Rohman	Banyuwangi	-8.31967	114.25536	5	m
+Masjid Nurul Mu'min	Banyuwangi	-8.31857	114.24174	5	
+Gambor	Banyuwangi	-8.31813	114.24202	4	
+SLB PGRI Singojuruh	Jalan Hasanuddin, Banyuwangi	-8.31806	114.25319	3	
+Pasar Wit-Witan Alasmalang	Banyuwangi	-8.31723	114.24880	3	

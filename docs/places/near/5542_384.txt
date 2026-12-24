@@ -1,0 +1,50 @@
+Wika Autocare	Jl. Kapten Abdul Latief, Sukoharjo	-7.68100	110.85194	9	
+RSUD IR Soekarno	Jl. Dr. Muwardi No.71, Sukoharjo	-7.68337	110.85004	9	h
+Madina Center ID	Jl Pakujoyo Gayam Sukoharjo	-7.69038	110.85468	9	
+Tjokro Gayam Living	Jl. Semangka, Sukoharjo	-7.68702	110.85117	9	
+SmP nEgeri 3 SukoHarjo ["SPEGASH"]	Jalan Dr Sutomo 1, Sukoharjo	-7.69275	110.85011	9	
+Soto Pak Harto	Jl. Slamet Riyadi, Sukoharjo	-7.69889	110.85129	9	f
+Dian CK Keramik & Granit	Sukoharjo	-7.68385	110.85107	9	
+Lembaga Pelatihan Kerja Bhaskoro Training Education Centre	Gembung Rt 002 Rw 004, Begajah, Sukoharjo Jawa Tengah	-7.69092	110.85033	9	
+Lowongan Magang Kerja ke Jepang LPK Bhaskoro	Jalan Jawa 4, Sukoharjo	-7.69092	110.85033	9	
+SMA Veteran 1 Sukoharjo	Jalan Dr Muwardi 84, Sukoharjo	-7.68589	110.85284	9	
+Madina Center ID	Jl Pakujoyo Gayam Sukoharjo	-7.68501	110.85162	9	
+Batu Alam Raya	Jl. DR. Sutomo, Sukoharjo	-7.69219	110.85005	8	
+Khatulistiwa Laundry Syar'i	Sukoharjo	-7.69692	110.85207	8	
+Griya Tursina Asri	Unnamed Road, Sukoharjo	-7.68000	110.85037	8	
+Toko Sepatu Kulit Lisania	Jln. Dr. Muwardi 86/Bangunsari Rt03/07, Sukoharjo	-7.68583	110.85468	8	
+Medina Hijab Store	Bangunsari, Jl. Dr. Muwardi No.70, RT.03/RW.07, Sukoharjo	-7.68481	110.85057	8	
+Masjid Nur Kamdi	Jl. Kapten Abdul Latief, Sukoharjo	-7.68349	110.85092	8	m
+Wedangan Sak Jos'e Dhe Jenggot	Jawa T, Sengon, Sukoharjo	-7.69823	110.85117	8	f
+Soto Korpri	Jl. DR. Sutomo, Sukoharjo	-7.69349	110.85011	8	f
+Kawan Lamo Lor DKR	Jalan Kapten Abdul Latief, Sukoharjo	-7.68009	110.85223	7	f
+Amik Salon	Jl, Slamet Riyadi, Sukoharjo	-7.68958	110.85060	7	
+Kirana Salon (Yuliharti)	Jalan Slamet Riyadi 156, Sukoharjo	-7.69609	110.85014	7	
+Gamping Pilihan Sukoharjo	Jl. Dr. Muwardi (TIMUR RSUD SUKOHARJO)	-7.68463	110.85070	7	
+IGD RSUD Sukoharjo	Jalan Dr.Muwardi, Sukoharjo	-7.68340	110.85041	7	
+Garasi Food And Beverage	Demangan, RT.1/RW.8, Sukoharjo	-7.68753	110.85977	7	f
+Muhammadiyah Daerah Sukoharjo	Jalan Dr Muwardi 4D, Sukoharjo	-7.68555	110.85393	7	
+ozkucoffee	Jalan Dr Moewardi 2 10b, Sukoharjo	-7.68959	110.85744	6	c
+Star Steak Begajah	Begajah, Sukoharjo	-7.69754	110.85070	6	f
+SPBU Gayamsari	Sawah Toriyo Bendosari, Sukoharjo	-7.68247	110.85143	6	g
+Bakso Sengon	Sengon RT 1 RW 1, Sukoharjo	-7.69783	110.85069	6	f
+Warung Soto Gayam	Perum Kopri Gayam, Sukoharjo	-7.69347	110.85019	6	f
+Mumtaz Baby Beib Bubur Bayi	Sukoharjo	-7.68817	110.85663	5	f
+Mbak Mul	Jl. Wonogiri - Sukoharjo No.Km.1	-7.69999	110.85227	5	f
+Jembatan Kalianyar	Jalan Mulur Bancaan 18, Sukoharjo	-7.68492	110.85072	5	
+SPBU Besar Gayam	Sukoharjo	-7.68254	110.85162	5	g
+Yulies Cahya Nugraha	Plumpung RT 01/08 Begajah Sukoharjo	-7.69671	110.85020	5	
+RM Wahyu Ngupoyo Upo Toriyo	Sukoharjo	-7.68150	110.85155	5	f
+TPU Mbah Santri	Sukoharjo	-7.69016	110.85274	4	
+SMPN 3 Sukoharjo	Jl. DR. Sutomo No.1, Sukoharjo	-7.68231	110.85104	4	
+Kusuma Tuppy N Batik	Jl. Cawas, Sukoharjo	-7.69222	110.85902	4	
+Kawan Lamo Toriyo Sukoharjo	Jl. Kapten Abdul Latief, Sukoharjo	-7.68007	110.85223	4	f
+Klopo Steak Resto	Gayamsari blok B, Sukoharjo	-7.68749	110.85255	4	f
+Spbu Sukohajo	Sukoharjo	-7.68452	110.85039	4	
+Pemancingan Srikandi Menjing	Sukoharjo	-7.69477	110.85581	4	
+Masjid Sholeh 'Umar Syahlan	Sukoharjo	-7.68675	110.85764	4	
+Soto Ayam Kampung Mbah Banjar	Batas Kota Selatan, Sukoharjo	-7.69804	110.85364	3	f
+Ritual Ngopi	Bangunsari Gayam Kec. Sukoharjo	-7.68506	110.85161	3	c
+Mitsubishi Solo Deni	Jalan Raya Solo - Kartasura, KM 5, Pabelan, Gumpang Lor, Kar, Sukoharjo	-7.69617	110.85004	3	
+Masjid At-Taubah	Sukoharjo	-7.68789	110.85006	3	
+Sahabat Hijrahmu Store	Sukoharjo	-7.68077	110.85941	3	

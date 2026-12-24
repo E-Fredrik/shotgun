@@ -1,0 +1,16 @@
+Teknik Lingkungan Unipar	Jalan Jawa 10, Jember	-8.16931	113.71269	9	
+UNIPA Kampus Blitar	Jl. Kalimantan No.111, Blitar	-8.10788	112.18037	9	
+Unipa Surabaya	Jalan Ngagel Dadi III B 37, Surabaya	-7.29350	112.74868	9	
+Pend. Matematika UNIPA Blitar	Jl. Kalimantan no. 111, Karangtengah, Sananwetan, Blitar	-8.11151	112.17854	9	
+Pascasarjana UNIPA	Jalan Dukuh Menanggal, Surabaya	-7.34397	112.72186	8	
+Fakultas Keguruan dan Ilmu Pendidikan Unipdu Jombang	Kompleks PP. Darul 'Ulum Peterongan, Jombang	-7.53940	112.27854	8	
+Rumah Sakit Unipdu Jogoroto	Jl. Jogoroto - Peterongan No.KM 0.5, Jombang	-7.54871	112.28286	7	h
+Fakultas Kesehatan Unipa	Surabaya	-7.34281	112.72523	7	
+UNIPA ADIBUANA Menanggal sby	Sidoarjo	-7.34380	112.72377	7	
+Gedung Kebidanan Unipa Surabaya	Sidoarjo	-7.34427	112.72101	6	
+Biro Kerjasama & Pengembangan Unipdu	KH.Romly Tamim, Rejoso Peterongan, Jombang	-7.54524	112.27862	5	
+Pascasarjana UNIPMA	Jl. Auri, Madiun	-7.63321	111.54125	5	
+Farmasi Unipma	Madiun	-7.63077	111.54678	5	
+PT.Uniplastindo Interbuana - Pandaan	Jl.Raya Pandaan-Malang, Pasuruan	-7.67671	112.70548	5	
+mathedu_unipma	Jalan Setia Budi 85, Madiun	-7.63501	111.54517	5	
+PT.Uniplastindo Interbuana - Pandaan	Jl.Raya Pandaan-Malang, Pasuruan	-7.67998	112.70663	5	

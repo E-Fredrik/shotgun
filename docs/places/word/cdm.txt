@@ -1,0 +1,8 @@
+CDMA Cell	Jl. Masjid Barat No.129, Malang Kabupaten	-7.88667	112.65945	9	s
+CDM 9165 Bank BCA Diponegoro	Jl. Diponegoro No.118, Surabaya	-7.28458	112.73256	9	a
+Bii Atm Cdm	Jl. Gembong No. 20-30, ITC Mangga Dua Lt Ground No.5-6 Blok , Surabaya	-7.24146	112.74615	8	a
+ATM BNI CDM KCU Blitar	Jl. Kenanga, Blitar	-8.10019	112.16490	8	a
+ATM BCA CDM Basmalah Plumbon	Jl. Urip Sumoharjo No.101, Pasuruan	-7.64794	112.69789	8	a
+CDM Bank BCA Genteng	Jalan Raya, Banyuwangi	-8.36345	114.15015	7	a
+CDM Bank BCA Sutomo Gresik	Jl. DR. Sutomo Gg. II A No.48, Gresik	-7.16190	112.64473	7	a
+CDM Bank BCA 9104 Probolinggo	Jl. Suroyo, Probolinggo	-7.75049	113.21539	6	a

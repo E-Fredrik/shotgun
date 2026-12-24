@@ -1,0 +1,519 @@
+KFC	Jl. Trunojoyo, Bangkalan	-7.02718	112.75480	9	f
+Rose Hotel Bangkalan	Jl. HOS. Cokroaminoto No.21-25, Bangkalan	-7.02966	112.74506	9	
+Fortuna Lab Bangkalan	Jl. KH Moh. Kholil No. 93, Bangkalan	-7.03738	112.74162	9	
+Bumi Madura	Jl. KH. Moh. Kholil No.88, Bangkalan	-7.03623	112.74247	9	
+Anugerah Indah Mebel	Jl. Jokotole No.23, Bangkalan	-7.03000	112.75385	9	
+Vapor King Panca	Jl. Trunojoyo No.6, Bangkalan	-7.02595	112.75220	9	
+SMK PGRI 1 Bangkalan	Jl. Kapten Syafiri No.17, Bangkalan	-7.02696	112.75898	9	
+Sma Ulul Albab	Bates Blega, Bangkalan	-7.03250	112.74400	9	
+Pondok Pesantren Syaichona Moh. Cholil	Jalan KH Moh Kholil 6, Bangkalan	-7.03056	112.74519	9	
+Lukas Hospital	Jalan Kyai Haji Jl. KH. Moh. Kholil No.36, Bangkalan	-7.03346	112.74413	9	h
+NCmart Pusat	Jl. KH Moh Kholil Gg III Demangan Barat Bangalan, Bangkalan	-7.03085	112.74431	9	s
+Arifin Variasi Motor	Jl. Letnan Mestu No.8, RW.01, Bangkalan	-7.02776	112.75102	9	s
+Bebek Trotoar	Jl. KH. Moh. Kholil Gg. IX No.A3, Bangkalan	-7.03368	112.74049	9	f
+Rumah Makan Nya Lete'	Jl. Jaksa Agung Suprapto No.8, Bangkalan	-7.02529	112.75027	9	f
+Masjid Agung Bangkalan	Jalan Raden Jl. Sultan Abd. Kadirun No.5, Bangkalan	-7.02928	112.74652	9	m
+M2M Indonesian Fast Food	JL KH Jl. KH. Moh. Kholil, Bangkalan	-7.03382	112.74418	9	f
+STAI Syaichona Moh.Cholil Bangkalan	Jalan KH Moh Kholil 1, Bangkalan	-7.03081	112.74596	9	
+Pondok Pesantren Nurul Cholil	Jl. KH. Moh. Kholil Gg. III No.10, Bangkalan	-7.02958	112.74213	9	
+Millennials Cafe	Jl. KH. Moh. Kholil No.99, Bangkalan	-7.03586	112.74289	9	c
+Dealer Honda Anugrah Jaya Bangkalan	Jalan Pemuda Kaffa 10, Bangkalan	-7.03036	112.75846	9	
+Fnr Mom Baby Kids	Jl. KH. Moh. Kholil No.46, Bangkalan	-7.03403	112.74385	9	
+SMPN 03 bangkalan (sPEnTRIba)	Jalan Letnan Sunarto 13, Bangkalan	-7.02475	112.74783	9	
+The Sky	Jl. HOS. Cokroaminoto No.66, Bangkalan	-7.02867	112.74310	9	c
+Optik B Riski Bangkalan	Jl. Jokotole, Bangkalan	-7.03003	112.75391	9	
+Toko emas jaya abadi Bangkalan	Jl. Panglima Sudirman No.20, Bangkalan	-7.02808	112.74787	9	
+Sakera Barbershop and Salon	Jl. KH. Moh. Kholil No.71, Bangkalan	-7.03446	112.74376	9	
+SD Negeri Blega 2	Jln Masjid Al-Falah No.9 Baban Blega Bangkalan	-7.03276	112.74395	9	
+Elqisth Car Wash	Jl. Raya Blega, Bangkalan	-7.03287	112.74374	9	
+Apotek Tri W	Jalan Hos. Cokroaminoto, Bangkalan	-7.03178	112.74060	9	h
+Lembaga Bantuan Hukum Tjakraningrat	Jl. HOS. Cokroaminoto No.29 A, Bangkalan	-7.02939	112.74455	9	
+Q-Cellular	Bangkalan	-7.03495	112.74347	9	
+Busana Indah	Jalan Trunojoyo 18, Bangkalan	-7.02643	112.75361	9	
+Dealer Mitsubishi Bangkalan	Jl. Trunojoyo No.26, Bangkalan	-7.02704	112.75402	9	
+Royal Computer	Jl. Mayjen Sungkono Gg. I, Bangkalan	-7.03076	112.75217	9	
+RSIA Aisyiyah	Jl. Letnan Ramli No.21, Bangkalan	-7.02875	112.75289	9	h
+Indah Swalayan	Jl. KH. Moh. Kholil No.44, Bangkalan	-7.03333	112.74422	9	f
+Toko H Nang	Jl. Kapten Syafiri No.13, Bangkalan	-7.02731	112.75879	9	h
+Priboemi Kopitiam	Jl. KH. Moh. Kholil Gg. V, Bangkalan	-7.03421	112.74614	9	c
+Sekawan Makmur UD	Jalan Pemuda Kaffa 34, Bangkalan	-7.02878	112.75854	9	
+Warkop Fafa	Jl. Trunojoyo No.16, Bangkalan	-7.02671	112.75348	9	c
+Lar Gurda Store	Pp Putri Alfalah Assalafi Alkholili, Jl. KH Moh. Yasin VII N, Bangkalan	-7.03685	112.74825	9	
+Keenan Motor servis	Gg. VII No.16, Bangkalan	-7.03151	112.74196	9	
+Sanggar Senam Sekar Ayu	Jl. HOS. Cokroaminoto No.12, Bangkalan	-7.02967	112.74577	9	
+Warung Gang Amboina	Jl. KH. Moh. Kholil Gg. IX No.97A, Bangkalan	-7.03551	112.74332	9	f
+Erafone Ruko Bangkalan	Kholil, Madura, Jl. KH. Moh. Toha No.78, Bangkalan	-7.03599	112.74289	9	
+Jaya Keramik & Bangunan - Bangkalan	Jl. Panglima Sudirman No.52, Bangkalan	-7.02709	112.74846	9	
+Tom & Jerry Cafe	Jl. Trunojoyo No.41, Bangkalan	-7.02714	112.75493	9	c
+BTPN KCP Bangkalan	Jl. Trunojoyo No.1, Bangkalan	-7.02527	112.75140	9	a
+Yeha Sport Store	Jl. Mayjen Sungkono No.31, Bangkalan	-7.03042	112.75179	9	
+EDC TV Madura	jl. Bhayangkara M. Hosen no. 29 Pejagan Bangkalan	-7.02152	112.75212	9	h
+Radja Cell	Jl. KH. Moh. Kholil No.123A, Bangkalan	-7.03847	112.74129	9	
+Elzatta Bangkalan	Jl. Trunojoyo No.15, Bangkalan	-7.02613	112.75272	9	
+Dharma Jaya Elektronik	Jl. Panglima Sudirman No.7, Bangkalan	-7.02831	112.74744	9	
+Yayasan Al Jufri Assyafi'iyah	Dsn. Jaddih Barat Jaddih Socah Bangkalan	-7.02903	112.74709	9	
+Kantor Pos Bangkalan	Jl. Trunojoyo No.2, Bangkalan	-7.02546	112.75119	9	
+MTs Nurul Cholil	Jalan KH Moh Kholil III/10, Bangkalan	-7.03182	112.74364	9	
+Donat Gemoyy Bangkalan	Jalan Trunojoyo 3, Bangkalan	-7.02521	112.75114	9	f
+Rutan Kelas IIB Bangkalan	Jl. Pertempuran No.21, Bangkalan	-7.02402	112.74830	9	
+Preng Koneng Spa	Gg. VII No.23, Bangkalan	-7.03123	112.74147	9	
+Toko Sepatu Annajah	Jl. Kamal - Kalianget, Bangkalan	-7.03503	112.74339	9	
+Kumon Suprapto	Jl. Jaksa Agung Suprapto, Bangkalan	-7.02519	112.74972	9	
+Cultbrew Coffee	Jl. KH. Moh. Kholil No.88, RT.01, Bangkalan	-7.03613	112.74241	9	c
+Hp Mart Store Bkl	Jalan KH Moh Kholil 92, Bangkalan	-7.03637	112.74239	9	
+Mie Endess Bangkalan	Jl. HOS. Cokroaminoto No.72, Bangkalan	-7.02858	112.74296	9	f
+Nusa Indah Store	Jl. KH, Jl. KH. Moh. Kholil No.105, Bangkalan	-7.03644	112.74253	9	
+Meubel Lisa Jaya	Timur Jalan SMPN 2 Bangkalan, JL. K.H.Hasyim Asyari No.13	-7.02825	112.74649	9	
+Kopi 36	Jl. KH. Moh. Kholil Gg. IX No.36, Bangkalan	-7.03425	112.74256	9	c
+Apotek Aldifa Bangkalan	Jalan Letnan Ramli, Bangkalan	-7.02885	112.75330	9	h
+Yayasan Al Kholiliyah An Nuroniyah	Jalan KH M Holil IV 37, Bangkalan	-7.03176	112.74527	9	
+Banking Hall Mandiri Syariah	Jalan KH Moch Kholil 52, Bangkalan	-7.03190	112.74484	9	a
+TK Bhayangkari	Bangkalan	-7.02656	112.75795	9	
+Elbouket	Jl. Raya Teuku Umar, Bangkalan	-7.03916	112.74094	9	
+Aldrin stocklot	Jl. Jokotole Gg. III No.31 RT02, RW.04, Bangkalan	-7.02980	112.75568	9	
+Apotek Bunda Kita	Jl. Trunojoyo, Bangkalan	-7.02979	112.75378	9	h
+Masjid At Taqwa	Jl. KH. Moh. Kholil No.31, Bangkalan	-7.03131	112.74582	9	m
+Cendani Shop	Jl. Pemuda Ahmad No.17, Bangkalan	-7.02760	112.74475	9	
+Masjid Nurul Amal	Jl. Trunojoyo Gg. VII, Bangkalan	-7.02496	112.75787	9	m
+Apotek Cerelia	Jl. Khm. Kholil, Bangkalan	-7.03188	112.74545	9	h
+Kantor Kelurahan Kraton	Jalan Letnan Singosastro, Bangkalan	-7.03413	112.74825	9	
+Pp. Syaikhona kholil 2	Jl. KH. Moh. Kholil, Bangkalan	-7.03304	112.74443	9	
+BRI Cabang Bangkalan	Jalan K. Lemah Duwur, Barattambak, Pejagan, Kec. Bangkalan	-7.03169	112.74867	9	a
+Yamaha Trisakti Motor	Jalan Trunojoyo 70, Bangkalan	-7.02795	112.75602	9	
+Classic Cell	Jl Kh Nomer Jl. KH. Moh. Kholil No.94b, Bangkalan	-7.03652	112.74234	8	
+SD Negeri Kraton 03	Jalan Jokotole 25, Bangkalan	-7.03022	112.75312	8	
+Merlin Foto	Jl. KH. Moh. Kholil No.66, Bangkalan	-7.03533	112.74306	8	
+dr. Mono Setyo Budi Sp. S	Jalan Jokotole 5, Bangkalan	-7.02852	112.75436	8	h
+Toko Emas Sumber Rejeki	Jl. Panglima Sudirman No.22, Bangkalan	-7.02805	112.74786	8	
+Rosy Decoration	Jalan raya ring road Bangkalan (depan bangkalan plaza)	-7.03379	112.74400	8	
+Ponok	Jl. Letnan Sunarto Bangkalan	-7.02317	112.74689	8	f
+SMP Katolik Santo Yosep, Bangkalan	Jl. KH Abdul Karim No.30, Bangkalan	-7.02706	112.74458	8	
+Oscar Butik bangkalan	Jalan Letnan Mestu 4, Bangkalan	-7.02872	112.75291	8	
+Ponpes Al Fakhriyah Jagalan	Jalan KH Abd Muin Jagalan Bangkalan	-7.02250	112.74962	8	
+Fafa Trendshop	Jl. Trunojoyo No.16, Bangkalan	-7.02671	112.75348	8	
+BNS Cafe and Resto	Jl. KH. Moch Yasin No.1, Bangkalan	-7.03931	112.74265	8	c
+Pegadaian Bangkalan	Jl. Ki Lemah Duwur No.8, Bangkalan	-7.02319	112.75092	8	
+Spectra Gadget Bangkalan	depan hotel ningrat sebelah fortuna lab, Jl. KH. Moh. Kholil, Bangkalan	-7.03756	112.74161	8	
+M Cafe	Kemayoran Bangkalan	-7.03792	112.74122	8	c
+Bawaslu Kabupaten Bangkalan	Jl. Pemuda Kaffa No.1, Bangkalan	-7.02858	112.75805	8	
+Yayasan Bani Qosim	Buluh Dakiring Bangkalan Madura	-7.03379	112.74400	8	m
+Toko Emas Wijaya Baru	Jl. Panglima Sudirman No.61, Bangkalan	-7.02649	112.74866	8	
+Surya Indah Tobakue	Trunojoyo, Bangkalan	-7.02639	112.75348	8	f
+New purnama bangkalan	Jalan RA kartini, Bangkalan	-7.03518	112.75502	8	
+Bakso Tennis	Jl. Pesalakan No.8, Bangkalan	-7.03463	112.74164	8	f
+Toko Kanjeng Pecah Belah	Jl. Trunojoyo Gg. VII, Bangkalan	-7.02595	112.75735	8	
+SMA Negeri 1 Bangkalan	Jl. Pemuda Kaffa No.10, Bangkalan	-7.02996	112.75864	8	
+Lancar Motor	Jalan P Trunojoyo 83, Bangkalan	-7.02694	112.75357	8	
+Nur Rizki Laundry	Jl. Pelabuhan No.15, Bangkalan	-7.02312	112.74636	8	
+RSIA dr. Syafiie Bangkalan	Jalan Letnan Singosastro 45, Bangkalan	-7.03469	112.74744	8	h
+BMT UGT Sidogiri	Jl. Sultan Abd. Kadirun No.9, Bangkalan	-7.02904	112.74705	8	a
+Kimia Farma 163	Jl. Jokotole No.5, Bangkalan	-7.02853	112.75432	8	h
+Madrasah Aliyah Raudlatul Ulum	Jalan Karang Anyar, Lebak, Pejagan, Kec. Bangkalan	-7.02566	112.74972	8	
+Akor Motor	Jl. Jend. A. Yani, Bangkalan	-7.02961	112.74928	8	
+Billiard Pangeranan	Jl. K.H. Ach. Marzuki No.25, Bangkalan	-7.02548	112.74425	8	
+Markas Kabupaten PMI Bangkalan	Jalan Pemuda Kaffa 5, Bangkalan	-7.02893	112.75859	8	h
+Fokus	Jl. KH Moh. Yasin VII, Bangkalan	-7.03657	112.74496	8	
+Rsud Syamrabu Bkl	Jalan Pemuda Kaffa Junok Tunjung Kec. Burneh, Bangkalan	-7.02930	112.75899	8	h
+Gedung Merdeka	Jalan Letnan Sunarto 15, Bangkalan	-7.02459	112.74746	8	
+Sinar Batu Perkasa. PT	JL. Raya Tangkel, Bangkalan	-7.02475	112.74965	8	
+SD Negeri Kraton 2 Bangkalan	Jalan Letnan Singosastro 14, Bangkalan	-7.03189	112.74795	8	
+Gereja Pantekosta di Indonesia, Jl. Trunojoyo 19 Bangkalan	Jalan Trunojoyo 19, Bangkalan	-7.02625	112.75311	8	m
+Rumput Design of Life	Jl. Mayjen Sungkono No.2, Bangkalan	-7.03055	112.75206	8	
+Imira Bakso	Jl. Nasional 21, Bangkalan	-7.03076	112.75276	8	f
+Risqia Bakery	Jl. Ki Lemah Duwur No.56, Bangkalan	-7.02013	112.75326	8	f
+PP. Al Hikam Kemayoran	Batik Maduratna Bangkalan Madura, Jalan Teuku Umar 23	-7.03946	112.74033	8	
+Dealer Honda Anugrah Jaya Bangkalan	Jalan Pemuda Kaffa 10, Bangkalan	-7.02977	112.75880	8	
+Cokro Motor	Jl. HOS. Cokroaminoto No.53C, Bangkalan	-7.03016	112.74219	8	
+Minori Bento	Jl. K.H.Hasyim Asyari No.11, Bangkalan	-7.02835	112.74657	8	f
+Humaira's Butiq	Jl. KH. Moh. Kholil No.70, Bangkalan	-7.03417	112.74400	8	
+DAFA Futsal	Jalan KH Zainal Alim, Bangkalan	-7.03064	112.74174	8	
+Sae Coffee Shop	Jalan Trunojoyo 65, Bangkalan	-7.02778	112.75577	8	c
+Boom cafe	Jl. Letnan Singosastro II No.3, Bangkalan	-7.03194	112.74792	8	c
+Hospital Syarifah Ambami Rato Ebu	Jalan Pemuda Kaffa 9, Bangkalan	-7.02941	112.75932	8	h
+Muslim Store	Jl. KH. Moh. Kholil No.100, Bangkalan	-7.03641	112.74250	8	
+Unix Cafe	Bangkalan	-7.03115	112.74899	8	c
+PDAM	Jl. Jaksa Agung Suprapto No.26, Bangkalan	-7.02505	112.75075	8	
+Toko Mas Utama Jaya	Bangkalan	-7.02763	112.74813	8	
+Tretan Swalayan	7°01'47.2S 112°45'34., jalan raya pemuda kaffa 11a Bangkalan	-7.02978	112.75968	8	f
+Western Union	Jl Trunojoyo No 2, Bangkalan	-7.02561	112.75164	8	a
+Western Union	Jl K H Moh Kholil 52 Madura, Bangkalan	-7.03442	112.74344	8	
+Planet Ban Moch Kholil Kemayoran	Jl KH Moch Kholil 103 RT 01 RW 01 Kelurahan Kemayoran, Bangkalan	-7.03614	112.74273	8	
+SMANTAB	Bangkalan	-7.03250	112.74400	8	
+Pintu MAS	Jl. KH Abdul Karim, Bangkalan	-7.02556	112.74928	8	
+Planet Ban Pemuda Kaffa Tonjung	Jl. Pemuda Kaffa No.18 Blk I, Bangkalan	-7.02996	112.75952	8	
+Tujuh Tiga Jaya Toko	Jl. Jend. A. Yani, Bangkalan	-7.02962	112.74940	8	
+Hartono Jaya	Jl. Jokotole Gg. III No.45, Bangkalan	-7.02950	112.75432	8	
+Tresna Art	JL. Kyai Haji Mohammad Kholil, XII 29, Demangan, Bangkalan, 	-7.03660	112.74030	8	
+Madrasah Ibtidaiyah Thoriqul Mubtadin	Jalan Raya Kramat, Bangkalan	-7.03062	112.74492	8	
+Ac Ruang	Jalan Pemuda Kaffa, Bangkalan	-7.02873	112.75465	8	
+Scuto	Jalan KH Moh Kholil 84, Bangkalan	-7.03638	112.74261	8	
+Meubel Enny	JL. Kyai Haji Mochammad Holil, No. 2 RT. 001/02, Bangkalan	-7.03432	112.74364	8	
+Bakso penjara	Jalan pertempuran, Bangkalan	-7.02423	112.74819	8	f
+Musholla Nurul Ihsan Al-Muhsiny Leggung	Jl. KH. Muhsin Dsn Arongan, Bangkalan	-7.03859	112.74306	8	
+Bhun Lébâr Mrecah	Kebun Lebar Mrecah, Tanah Merah, Bangkalan	-7.03250	112.74400	8	
+Madura Kabupaten Bangkalan	madura kabupaten bangkalan	-7.03379	112.74400	8	
+SD Negeri 04 Pejagan	Jl. KH Abd. Muin No.7, Bangkalan	-7.02170	112.74898	8	
+Cokro Hot Plate	Jl. HOS. Cokroaminoto No.57, Bangkalan	-7.02873	112.74303	8	f
+Yayasan Darul Mustofa Umar Faroeq Alkomy	JL. kiyai Haji Mohamad kholil No.1, Bangkalan	-7.03075	112.74583	8	
+New Elite Juice	Jl. KH. Moh. Kholil No.81, Bangkalan	-7.03496	112.74346	8	f
+Clorismen Bangkalan	Pos 3, jl.moh cholil Jl. KH. Moh. Kholil Gg. VI, Bangkalan	-7.03246	112.74365	8	
+AD Store	Jl. KH. Moh. Kholil, Bangkalan	-7.03126	112.74583	8	
+SD Muhammadiyah 1 Bangkalan	Jalan KH Moh Kholil 31, Bangkalan	-7.03112	112.74599	8	
+Subur Toko	Jl. Jenderal Sudirman No.26, Bangkalan	-7.02498	112.74496	8	
+Toko Sembako Zifan Alif	Jl. Letnan Singosastro II No.81RT 01, RW.06, Bangkalan	-7.03316	112.74835	8	
+AMB PLAT	Jl. KH. Moh. Kholil No.104, Bangkalan	-7.03683	112.74223	8	
+Pendopo Bupati Bangkalan	Jl. Letnan Abdullah 1 No.1, Bangkalan	-7.03079	112.75028	8	
+SD Negeri 03 Pejagan	Jalan Ki Lemah Duwur IV 1, Bangkalan	-7.02158	112.75175	8	
+Kandjeng Potreh	Gg. VII No.07, Bangkalan	-7.03193	112.74079	8	f
+Emiku Mie Basah and Kulit Pangsit	Jl. Trunojoyo No.21, Bangkalan	-7.02677	112.75386	8	
+Shoes Box Madura BKL	Jl. Letnan Mestu No.40, RW.01, Bangkalan	-7.02794	112.75121	8	
+Pondok Pesantren An-Nafi'iyah	Jalan KH M. Yasin, Kemayoran, Kec. Bangkalan	-7.03960	112.74091	8	
+Anwar Honda Bangkalan	Kantor Pos Bangkalan, Jalan Trunojoyo 2	-7.03379	112.74400	8	
+Smkn 1 Bangkalan	Jalan Kenanga 4, Bangkalan	-7.03379	112.74400	8	
+SS Akor	Jalan KH Moh Kholil 107, Bangkalan	-7.03678	112.74229	8	
+MURNI BERLIAN MOTORS, PT	JL. TRUNOJOYO NO. 26, BANGKALAN	-7.02703	112.75397	8	
+Rotistorykata	Keraton, Jl. Jokotole No.10, Bangkalan	-7.02931	112.75395	7	f
+SMP Negeri 2 Bangkalan	Jl. K.H.Hasyim Asyari No.20, Bangkalan	-7.02755	112.74567	7	
+Bank BCA Bangkalan	Bangkalan, Surabaya	-7.02619	112.75293	7	a
+XL Axiata PT Tbk	Jalan Jenderal Ahmad Yani 12, Bangkalan	-7.02929	112.74960	7	
+Dr. H. Prima Nugroho	Jl. KH. Mohamad Kholil No.5, RT.01/RW.06, Demangan Barat, Bangkalan	-7.03187	112.74545	7	h
+Universitas Trunojoyo	Bangkalan	-7.02562	112.75147	7	
+Pasar Pecinan Bangkalan	Jalan Panglima Sudirman, Bangkalan	-7.02735	112.74821	7	f
+Pasar Pecinan Bangkalan	Jalan Panglima Sudirman, Bangkalan	-7.02910	112.75389	7	f
+PCNU Bangkalan	Jl. K.H.Hasyim Asyari No.30, Bangkalan	-7.02744	112.74184	7	
+PLN ULP Bangkalan	Jl. Letnan Mestu No.4, Bangkalan	-7.02630	112.75047	7	
+Pasar Senenan	Jalan KH Zainal Alim 31, Bangkalan	-7.03915	112.74090	7	
+Holland Bakery	Jalan KH Moh Kholil 103, Bangkalan	-7.03619	112.74270	7	f
+Syaichona Distro	Pondok Pesantren Syaichona Moh.cholil Bangkalan	-7.03552	112.74349	7	
+Syaichona Distro	Pondok Pesantren Syaichona Moh.cholil Bangkalan	-7.03463	112.74369	7	
+Chicken Master	Jl. Jend. A. Yani, Bangkalan	-7.02942	112.74892	7	f
+Kimia Farma	Jalan Nasional 21, Bangkalan	-7.03710	112.74191	7	h
+Warung Amboina	Jl Sultan Kadirun, Bangkalan	-7.02891	112.74702	7	f
+Bank Rakyat Indonesia	Jalan Letnan Singosastro 1, Bangkalan	-7.03426	112.74750	7	a
+Chicken Master	Jln. Ahmad Yani, Bangkalan	-7.02558	112.74892	7	f
+Toko Dulux GOSHEN	Jalan Jaksa Agung Suprapto 23, Bangkalan	-7.02518	112.75063	7	
+RM. Budi Luhur (Nyalete)	Jaksa Agung Suprapto, Bangkalan	-7.02534	112.75065	7	f
+Lion Parcel - Cahaya Gading Perkasa, PT Bangkalan	Jl. Mayjen Sungkono No 22,Kel. Kraton, Bangkalan	-7.03038	112.75134	7	
+Bengkel Motor Pandawa 5	Jl. Bhayangkara M. Hosen, Kecamatan Bangkalan	-7.02460	112.75121	7	
+Bank Tabungan Pensiunan Nasional PT Tbk	Jalan P Trunojoyo 1, Bangkalan	-7.02516	112.75188	7	a
+Arini Apotik	Jalan Trunojoyo 48, Bangkalan	-7.02516	112.75188	7	h
+Bank Central Asia	Jalan Trunojoyo 15, Bangkalan	-7.02619	112.75293	7	a
+BPR Syariah SPM	Jalan Trunojoyo 56, Bangkalan	-7.02773	112.75558	7	a
+Tom & Jerry Swalayan	Jalan Trunojoyo, Bangkalan	-7.02725	112.75505	7	
+Horizon Cafe Bangkalan	bangkalan	-7.02700	112.75481	7	c
+Lion Parcel - Marzuki 23	Jl. K.H. Ach. Marzuki No.23,Demangan Barat, Demangan, Kabupaten Bangkalan	-7.02648	112.74288	7	
+Hona Cafe	Jl. Veteran, Bangkalan	-7.03044	112.74680	7	c
+MTs Nasyrul Ulum	Lantek Timur Galis, Bangkalan	-7.03250	112.74400	7	
+Indomaret Moh Kholil	Jl KH Moh Kholil, Bangkalan	-7.03505	112.74316	7	
+Hotel Ningrat	Jl. KH. Moh. Kholil, Bangkalan	-7.03733	112.74226	7	
+Gempur Studio	Jalan Letnan Sunarto, Bangkalan	-7.02712	112.74683	7	
+Nusa Indah Pusat Oleh Oleh Khas Madura	Jl. KH Moh Kholil 105, Bangkalan	-7.03643	112.74255	7	
+Dunkin' Donuts Bangkalan	Jl. KH. Moh. Kholil, Bangkalan	-7.03601	112.74285	7	f
+Badan Kepegawaian Daerah	Jl. Soekarno-Hatta, Bangkalan	-7.03920	112.74090	7	
+Pondok Pesantren Annuroniyah	Jalan Kyai Haji M Kholil IV, Pasarkapok Timur, Demangan, Kec	-7.03398	112.74400	7	
+SMAN 1 Bangkalan	JL.Pemuda Kaffa 10 Bangkalan	-7.03019	112.75819	7	
+PT. Murni Berlian Motor	Jl. Trunojoyo 26, Bangkalan	-7.02945	112.75739	7	
+Kelas Xii F5	Jalan Pemuda Kaffa 10, Bangkalan	-7.03068	112.75858	7	
+Dealer Honda Bangkalan	Jalan KH Moh Kholil 111, Bangkalan	-7.03678	112.74229	7	
+Dr.R,Hikmah Sawi, SpOG	Bangkalan	-7.02876	112.74065	7	h
+Depot Ayam Goreng Bu Rita	Jl. Panglima Sudirman No.107, Bangkalan	-7.02511	112.74959	7	f
+SMPN 2 Bangkalan	Jalan KH Hasyim Asyari 20, Bangkalan	-7.02655	112.74355	7	
+Dinas PU Cipta Karya & Tata Ruang	Jalan Pemuda Kaffa, Bangkalan	-7.03097	112.75825	7	
+Asrama Kodim Bangkalan	Bangkalan	-7.03207	112.75029	7	
+Masjid Mubaroq Pangeranan	Jl. K.H. Ach. Marzuki No.1, RT.05/RW.04, Bangkalan	-7.02740	112.74163	7	m
+M Ramen Bangkalan	Jalan Teuku Umar 16, Bangkalan	-7.03967	112.74075	7	f
+Robusta Cafe Bangkalan	Jalan HOS. Cokroaminoto 38, Bangkalan	-7.02948	112.74520	7	c
+Pelabuhan Mancing Karang Jamuang	Jl. Raya Bancaran - Jembata Bancaran, Bangkalan	-7.02805	112.75282	7	
+Masjid Mubaroq Pangeranan	Jl. K.H. Ach. Marzuki No.1, RT.05/RW.04, Bangkalan	-7.02629	112.74314	7	m
+SD Negeri Martajasah	Jalan Pasarean Kiyai Haji Mohamad Kholil, Bangkalan	-7.03271	112.74464	7	
+Hotel Prima Sejahtera	Jl. Pertempuran No.21, Bangkalan	-7.02530	112.74908	7	
+Rumah Cantik Chayara	Jl. KH. Moh. Kholil Madura No.120, Bangkalan	-7.03768	112.74161	7	
+Tang Kebab	Bangkalan	-7.03150	112.74549	7	f
+Maghoes Sport	Bangkalan	-7.03034	112.75160	7	
+Pusat Jual Beli Grosir Murah Bangkalan Surabaya Jawa Timur	Bangkalan	-7.03379	112.74400	7	f
+Es kepal valentino	Jl. KH. Mohamad Kholil, Bangkalan	-7.03449	112.74377	7	f
+RS bangkalan	Bangkalan	-7.02869	112.75984	7	h
+Asrama Polisi Bangkalan	Jalan Trunojoyo, Bangkalan	-7.02625	112.75785	7	
+BPBD Kab. Bangkalan	Jalan Trunojoyo Bangkalan	-7.02739	112.75458	7	
+Patapan, Kajuanak, Galis, Bangkalan	patapan, kajuanak, galis, bangkalan	-7.02961	112.75991	7	
+Kokoh City	Tebung, Tebul, Kec. Kwanyar, Kabupaten Bangkalan, Jawa Timur	-7.02491	112.74818	7	
+Putra Mahkota	Jl. Raya Bumianyar juk korong Kec. Tanjungbumi Kab. Bangkala	-7.03211	112.74950	7	
+Agen M Biopro Madura, Pusat M-Biopro di Madura	Jl. Trunojoyo, Kraton, Kec. Bangkalan, Kabupaten Bangkalan, 	-7.02574	112.75147	7	
+Sak Sak Timur	Bangkalan	-7.02844	112.75243	7	
+Raudlatul Quran Al Djamhuriyah	Karang Duwak Arosbaya, Bangkalan	-7.03319	112.74429	7	
+Gorden Bangkalan madura33	jln pemuda kaffa Junok Bangkalan	-7.02747	112.75758	7	
+Alun-Alun Bangkalan	Jl. KH Abdul Karim, Bangkalan	-7.03020	112.74870	7	
+Klinik Kodim Bangkalan	Alun Alun Bangkalan Klinik Kodim, Surabaya	-7.03093	112.74720	7	
+Pondok Bambu Bangkalan	Jalan KH Moh Kholil 124, Bangkalan	-7.03856	112.74126	7	f
+LKP Philadelphia Course Bangkalan	Jalan Teuku Umar 25, Bangkalan	-7.03953	112.74033	7	
+Ran Cell Bangkalan	JL K Jl. KH Abdul Karim No.3, Bangkalan	-7.02488	112.74757	7	
+Bank BRI Bangkalan	Jl. Letnan Singosastro No.1, RT.RW.007/RW.007, Bangkalan	-7.03153	112.74854	7	
+Mebel UD Maju Jaya	Jl. Raya Pertigaan Nyorondung, Ds Basanah - Tanah merah - Ba	-7.03250	112.74400	7	
+Bank Jatim Bangkalan	Jalan KH Moch Choli, Bangkalan	-7.03243	112.74463	7	a
+Makam mnva holil bangkalan	Jl. HOS. Cokroaminoto, Bangkalan	-7.02901	112.74428	7	m
+Gedung Merdeka Bangkalan	Bangkalan	-7.03250	112.74400	7	
+MTs Mambaul Ulum Kelbung Galis	JL. Semangkaan Desa Kelbung Galis, Bangkalan	-7.03250	112.74400	7	
+Cokroaminoto Bangkalan	Jalan HOS Cokroaminoto 44, Pasuruan	-7.02852	112.74435	7	
+Kali Kebang	Bangkalan	-7.02667	112.75028	7	
+Main Office Karunia Jaya Group	Bangkalan	-7.02683	112.74605	7	
+Nasi Serpang PKPN	Jl. Panglima Sudirman No.112, Bangkalan	-7.02467	112.74998	7	f
+Klenteng Eng An Bio	Jl. Panglima Sudirman No.116, Bangkalan	-7.02451	112.74991	7	m
+Dr. Surata	Jl. Letnan Ramli No.34, Bangkalan	-7.02889	112.75366	7	h
+Tasya Laundry	Jalan Nusa Indah 2, Bangkalan	-7.03081	112.74596	7	
+Klinik dr.Mulyadi,SpOG	Bangkalan	-7.02850	112.75829	7	h
+Mie Perang Level Pedas Super	Jalan K.H.Hasyim Asyari 37, Bangkalan	-7.02753	112.74488	7	f
+Gereja Katolik Paroki Santa Maria Fatima, Bangkalan	Jl. Letnan Mestu No.13, Bangkalan	-7.02707	112.75095	7	m
+Kantor DPC PPP Kab. Bangkalan	Jalan HOS Cokroaminoto 68a, Bangkalan	-7.02853	112.74292	7	
+Kurnia Anugrah All In One Shop	Jalan Letnan Mestu 18, Bangkalan	-7.02653	112.75069	7	
+Kantor Telkom Bangkalan	Jalan Trunojoyo, Bangkalan	-7.02951	112.75013	7	
+Jembatan Bancaran	Jembatan Bancaran, Bangkalan	-7.02817	112.75276	7	
+Junok Bangkalan	Bangkalan	-7.03003	112.75898	7	f
+SUARA BANGKALAN LPPL 92,1 fm radio SWARA Bangkalan 92,1 fm	Jalan Jokotole 1, Bangkalan	-7.02760	112.75443	7	
+Ponpes Nurul Choli Bangkalan	Di Ponpes Nurul Cholil, Bangkalan	-7.03120	112.74135	7	
+Anugrah las	Jl kh moh kholil, Bangkalan	-7.03304	112.74445	7	
+RM Sri Rejeki	Jl. KH Moh. Yasin VII No.43, Bangkalan	-7.03743	112.74381	7	f
+Mie Iteng	Jalan KH Moh Kholil 105, Bangkalan	-7.03652	112.74262	7	f
+Tujuh Tiga Jaya. UD	Jl. Kapten Syafiri No.81, Bangkalan	-7.02733	112.75891	6	
+Grapari Telkomsel Bangkalan	Bangkalan	-7.02710	112.75456	6	
+Nasi Serpang	Jl. Trunojoyo No.21 B, Bangkalan	-7.02679	112.75384	6	f
+bola2ponsel_xxi	Jalan Jokotole 25, Bangkalan	-7.02875	112.75407	6	
+Bank Mega	Jl. Kh Lemah Duwur Gg. V No.53, Bangkalan	-7.02381	112.75025	6	a
+Optik Cokro	Jl. Pemuda Ahmad, Bangkalan	-7.02882	112.74349	6	
+Pesantren Karangbutoh	Jl. Jokotole Gg. II, Bangkalan	-7.02894	112.75500	6	
+D&D minicafe	Jalan Teuku Umar 5, Bangkalan	-7.03925	112.74048	6	c
+Perumahan Pesona Pesalakan	Unnamed Road, Bangkalan	-7.03380	112.74069	6	
+Apotek Indah	Jalan KH M. Kholil Gg. V Pasarkapok Timur Demangan Kec. Bang	-7.03287	112.74503	6	h
+Doktor Haji A. Hamid Nawawi	Jalan Kh. Mohammad Yasin Kemayoran, Bangkalan	-7.03869	112.74052	6	h
+ABDI ITService	Pusat Pertokoan Niaga Blok B02 Perumnas Kamal Bangkalan	-7.03379	112.74400	6	
+Dealer Honda SDS Bangkalan	Jl.KH.Mohamad Kholil No.110, Bangkalan	-7.03711	112.74181	6	
+Klinik Pratama Najwa	Jl. KH. Moh. Kholil Gg. IX No.97A, Bangkalan	-7.03619	112.74366	6	
+Halloween Cafe	Jalan Teuku Umar 4, Bangkalan	-7.03966	112.74071	6	c
+UPTD SMP Negeri 4 Bangkalan	Jl. Kapten Syafiri No.68, Bangkalan	-7.02669	112.75842	6	
+Warung Tumbuh	Jl. KH. Moch Yasin, Bangkalan	-7.03548	112.74669	6	c
+Intan Jaya Motor	Jalan Teuku Umar 4, Bangkalan	-7.03946	112.74033	6	
+PCNU Bangkalan	Jalan KH Ahmad Marzuki 14, Bangkalan	-7.02436	112.74535	6	
+Telkom Bangkalan	Jl. Trunojoyo No.13, Bangkalan	-7.02598	112.75253	6	
+Perum Graha Citra Sakinah	Gg. VII No.25, Bangkalan	-7.03299	112.74189	6	
+BRI Syariah KCP Bangkalan	NASIONAL21, Bangkalan	-7.02709	112.75466	6	a
+Padepokan sholawat tekko dewe dewe	Jl. K.H. Ach. Marzuki No.22, Bangkalan	-7.02592	112.74365	6	
+Aden 1785	Madura, Jl. Trunojoyo No.54, Bangkalan	-7.02769	112.75548	6	
+STAI Syaichona Moh. Cholil	Jalan KH Moh Kholil 6, Bangkalan	-7.03072	112.74479	6	
+Kedai Abu Hasan	Jalan Letnan Abdullah Demangan Barat Rawa 07, Bangkalan	-7.03006	112.74930	6	c
+Gedung Serbaguna Rato Ebu	Jalan Jenderal A. Yani Demangan Barat Demangan Kec. Bangkala	-7.02883	112.74857	6	
+Yayasan Sabilul Ihsan Al-Muniri	Durin Timur Konang Bangkalan Madura	-7.02542	112.74326	6	
+Saralee TokonSalon	Pasar Senggol Bangkalan, Jalan Mayjen Sungkono 30	-7.03045	112.75188	6	
+GBI Bangkalan	Jalan Panglima Sudirman 43, Bangkalan	-7.02713	112.74771	6	m
+Nasi Setan	Jalan KH Abdul Muin No. 1, Jagalan, Bangkalan	-7.02225	112.75008	6	f
+SMP Negeri 1 Bangkalan	Jl. Letnan Ramli No.1B, Bangkalan	-7.02713	112.75192	6	
+Smpn 4 Bangkalan	bangkalan, Surabaya	-7.02611	112.75301	6	
+PC IPPNU Bangkalan	Jalan KH M Yasin 45, Bangkalan	-7.03692	112.74451	6	
+Kapolres Bangkalan	Bangkalan	-7.02817	112.75773	6	
+Pondok pesantren Assalafy Al-karomah	madura, Pasar kapoh barat, Bangkalan	-7.03440	112.74323	6	
+Musholla BSM	Jalan KH M Kholil 52, Bangkalan	-7.03162	112.74078	6	m
+Awta beauty shop	Jalan Mayjen Sungkono 31, Bangkalan	-7.03040	112.75175	6	
+Bakso Darwin	Bangkalan	-7.02449	112.74794	6	f
+House of egois	Jl. Sultan Abd. Kadirun No.12, Bangkalan	-7.02889	112.74709	6	
+Bangkalan Madura, Jawa Timur, Indonesia	Bangkalan, Indonesia	-7.03379	112.74400	6	
+Jimhur Saros	Jalan HOS Cokroaminoto, Bangkalan	-7.02939	112.74452	6	
+TK Perwanida	Jalan Sultan Kadirun 5, Bangkalan	-7.02964	112.74696	6	
+Masjid Fatih Syafi'i	Bangkalan	-7.03926	112.74051	6	m
+Bimanzaincafe	Kantor Pos Bangkalan, Jalan Trunojoyo 2	-7.03379	112.74400	6	c
+Aulia Batik Madura	Jalan Trunojoyo 73, Bangkalan	-7.02777	112.75626	6	
+Hisana Fried Chicken	Kholil, Jl. KH. Moh. Toha No.97, Bangkalan	-7.03542	112.74313	6	f
+Pondok Pesantren Syaikhona Muhammad Kholil 2	Jalan Kyai Haji Mohamad Kholil 34, Bangkalan	-7.03381	112.74390	6	
+Nurul Muta'allimin	Desa Batokaban, Kecamatan Konang, Kabupaten Bangkalan, Jawa 	-7.03379	112.74400	6	
+Warung Syariatul hikmah	Jl Kh nomer 77 Demangan Kabupaten bangkalan Jawa Timur 69115	-7.03486	112.74349	6	f
+Kawasan Timepazr 666	Jl. Jend. A. Yani Gg. II, Bangkalan	-7.02941	112.74886	6	
+Smpn 4 Bangkalan	bangkalan, Surabaya	-7.02669	112.75845	6	
+Taman Paseban	Jalan Ahmad Yani, Bangkalan	-7.02893	112.74780	6	
+Kantor Kecamatan Bangkalan	Kasorjan Demangan Bangkalan	-7.02929	112.75007	6	
+Pesona Pesalakan	Jl. Pesalakan No.33, Bangkalan	-7.03498	112.74110	6	
+Laskar Tjakraningrat	Jl. KH Moh. Kholil 124 Kebbhunan, Bangkalan	-7.03809	112.74121	6	
+ASKES Kantor Operasional PT	Jalan Pemuda Kaffa, Bangkalan	-7.02875	112.75847	6	
+Titik Jumpa Cafe Bangkalan	Jalan Trunojoyo 77, Bangkalan	-7.02817	112.75723	6	c
+praktek dr Rahmadewi Wimbo SpKK	Jl. Jokotole No.5, Bangkalan	-7.02856	112.75437	6	h
+Deidara cake rini	Jalan KH Moh Kholil IV/37, Bangkalan	-7.03084	112.74606	5	c
+Bakso tenis dan mie ayam si doel	Jalan KH Kholil IX, Bangkalan	-7.03481	112.74215	5	f
+Mie Santet	Jalan Trunojoyo 7, Surabaya	-7.02713	112.75616	5	c
+Apotek Kimia Farma Trunojoyo	Jalan Trunojoyo 75, Bangkalan	-7.02954	112.75338	5	h
+Pusaka Toko	JL. Jenderal Sudirman No.46, RT.001/RW.06, Bangkalan	-7.02656	112.74890	5	
+LAZ Sidogiri Bangkalan	Jalan KH Hasyim Asyari 1, Bangkalan	-7.02787	112.74664	5	
+Susan Bakery	Jl.K.H.Moh.Kholil No.52A, Bangkalan	-7.03257	112.74495	5	f
+Poli Penyakit Dalam RSUD Syarifah Ambami Rato Ebu	Jalan Pemuda Kaffa 9, Bangkalan	-7.02913	112.75903	5	h
+Bakol Madura	JL.MAYJEN SUNGKONO GG1 KERATON, Bangkalan	-7.03078	112.75266	5	
+Tigasatu Decoration	Jl. Trunojoyo No.V/12, Bangkalan	-7.02651	112.75468	5	
+[Madgeprex]	Gg. V, Bangkalan	-7.03387	112.74898	5	f
+Kantor Kelurahan Pangeranan Bangkalan	Jl. K.H. Ach. Marzuki, Bangkalan	-7.02394	112.74559	5	
+New Elite Jus Buah Segar	Jalan KH M. Kholil, Bangkalan	-7.03290	112.74590	5	c
+Pelabuhan Timur Ujung Kamal	Kamal, Bangkalan	-7.02475	112.74297	5	
+Pasifik Toko	Jalan Pangeran Trunojoyo 1, Bangkalan	-7.02622	112.75374	5	
+BAF Finance Madura 1	Jalan Trunojoyo 63, Bangkalan	-7.02657	112.75314	5	
+Rumah Duka Yayasan Krida Bhakti	Jl. Letnan Sunarto Bangkalan	-7.02412	112.74764	5	
+HP Mart	Bangkalan	-7.02771	112.75592	5	
+Bank BRI	Jl. Kh Lemah Duwur Gg. V No.98, Bangkalan	-7.02053	112.75311	5	a
+Toko listrik terang	Jl. K.H. Ach. Marzuki No.1, Bangkalan	-7.02744	112.74168	5	
+Wisma Pangeranan Asri	Jl. K.H. Ach. Marzuki, Bangkalan	-7.02499	112.74247	5	
+Sogy Laundry N Dry Clean	Bangkalan	-7.02582	112.74703	5	
+Toko Isadul Ahbab	Jl. KH. Moh. Kholil Gg. III No.23, Bangkalan	-7.03139	112.74518	5	
+Janji jiwa madura bangkalan	Jalan KH Moh Kholil 123, Bangkalan	-7.03762	112.74162	5	f
+TPG STORE Bangkalan	Jl. KH Moch Kholil Bangkalan Madura	-7.03313	112.74178	5	
+YEFTA Komputer	Jalan Tambak Rejo 34, Bangkalan	-7.02459	112.75703	5	
+Agha Es Cream Bangkalan	Jl Pertahanan Sekep Bangkalan Depan Stadion Kerapan Sapi RP 	-7.02683	112.75940	5	f
+LTNNU Bangkalan	Jalan KH Ahmad Marzuki 14, Bangkalan	-7.02500	112.74480	5	
+ANIS 1 CELL Bangkalan	Jalan K. H. Ach. Marzuki, Bangkalan	-7.02176	112.74332	5	
+PAUD Aisyiyah Bangkalan	Jalan Trunojoyo 63, Bangkalan	-7.02763	112.75582	5	
+Sdit Mutiara Ilmu	Bangkalan	-7.02280	112.74946	5	
+Pesantren Putri Nurul Kholil	Bangkalan	-7.03210	112.74512	5	
+DC2 Cafe and Resto	RT4 RW4, Jl. Jokotole Gg. I, Bangkalan	-7.02843	112.75648	5	c
+Masjid Jami' An-Nur Pangeranan Pesisir	Wisma, Jl. Raya Cendrawasih Asri No.AA.21, RT.05/RW.09, Bangkalan	-7.02121	112.74162	5	m
+terakbulan tiket	Cangkreng Barat Kwanyar, Bangkalan	-7.03382	112.74409	5	
+Lorong Tengah	Jl. KH Abdul Karim No.23, RW.01, Bangkalan	-7.02680	112.74655	5	
+SD Negeri Kraton 03	Jalan Jokotole 25, Bangkalan	-7.02995	112.75386	5	
+Empot-Empot madura asli madura	K-24 Bangkalan, Jalan Trunojoyo 14	-7.02713	112.75423	5	h
+Masjid Kyai Lemah Duwur	Gg. IV, Bangkalan	-7.02159	112.75323	5	m
+Roti Kraton	Jl. Mayjen Sungkono No.9, Bangkalan	-7.03106	112.75281	5	f
+Toko Listrik Terang	Bangkalan	-7.03379	112.74400	5	
+Honda SDS Motor	Jalan KH Moh Kholil 107, Bangkalan	-7.03353	112.74419	5	
+Perpustakaan Bangkalan	Bangkalan	-7.03470	112.75056	5	
+Pantai merpati pangeranan	Pangeranan, Bangkalan	-7.02953	112.75001	5	
+Mie Perang Level Pedas Super	Jl. Kapten Syafiri Gg. VI No.41b, Bangkalan	-7.02617	112.75789	5	f
+KDL kedai mie	Jl. Raya Teuku Umar No.3, Bangkalan	-7.03951	112.74065	5	f
+Perseba Super Bangkalan	Jalan KH M Yasin 46, Bangkalan	-7.03058	112.74612	5	
+PP. Az-Zainiyyah II	Lentarah Moarah Klampis Bangkalan	-7.03250	112.74400	5	m
+Mdi Az Zainal Alimi	Bangkalan	-7.02893	112.75313	5	
+Dokter Hj Raudatul Hikmah Spog	Jalan KH M Yasin, Bangkalan	-7.03505	112.74696	5	h
+Agen Wedang Uwuh Bangkalan	Jl. Sultan Abdullah Khadirun, Kec. Bangkalan, Kabupaten Bang	-7.03102	112.74747	5	f
+Madrasah Attaufiqiah II	jln. KH.jumat Sumber Sempor dupok Bangkalan	-7.03424	112.74374	5	
+Salon Dewi Bangkalan	Jalan Letnan Mestu 74, Bangkalan	-7.02872	112.75291	5	
+Manager di Koffee Jin	Jalan KH Moh Kholil, Bangkalan	-7.03273	112.74469	5	c
+Rato Ebhu	Jalan Jenderal Ahmad Yani 6, Bangkalan	-7.02871	112.74754	5	
+Purnamart Bangkalan	Jl. Ra. Kartini No.12, Bangkalan	-7.02913	112.75085	5	
+Apotek Indah Farma	Bangkalan	-7.02668	112.74874	5	h
+Pemda Selatan Bangkalan	Jl. Sukarno - Hatta, Bangkalan	-7.03070	112.75807	5	
+Bmt Nu Jawa Timur	Bangkalan	-7.02486	112.74764	5	a
+Koperasi Pondok Pesantren Nurul Cholil Bangkalan	Jalan KH Moh Kholil 3, Bangkalan	-7.03040	112.74635	5	
+Citra Nova Wisata Tour Travel	Jalan KH Moh Kholil, Bangkalan	-7.03560	112.74305	5	
+koffin Coffee	Jl. Letnan Sunarto Bangkalan	-7.02309	112.74659	5	c
+Dewi make up	Jl. Jokotole Gg. I No.25, Bangkalan	-7.02831	112.75580	5	
+Desa Bandung Konang-Bangkalan	Jalan KH Moh Kholil 9, Bangkalan	-7.03145	112.74564	5	
+Air Kepank	Bangkalan	-7.02542	112.74326	5	
+Pasar Senggol Bangkalan	Bangkalan	-7.03032	112.75161	5	f
+Pondok Pesantren Sabilul Muhtadin	Bangkalan	-7.03081	112.74396	5	
+SMAS Ma'arif Bangkalan	Bangkalan	-7.03082	112.74461	5	
+TaSMa Travel Bangkalan	Jl. Panglima Sudirman No.112, Bangkalan	-7.02465	112.74998	5	
+Mie ngokos	Demangan, Bangkalan	-7.02829	112.74934	5	f
+Dispora Bangkalan	Jl. Trunojoyo Gg. VII No.79, Bangkalan	-7.02654	112.75301	5	
+Kodim Bangkalan	Bangkalan	-7.03143	112.74973	5	
+Gedung Serba Guna Rato Ebhu	Bangkalan	-7.02379	112.75127	5	
+Rujak Cingur Bu Hatimi	Pejagan Bangkalan	-7.02390	112.75217	5	f
+Kantor Pelayanan Perijinan Terpadu Kabupaten Bangkalan	JL RA. Kartini No.4A, Bangkalan	-7.02868	112.75108	5	
+Bangkalan madura	belakang SDN kraton 3, Jl. Jokotole Gg. V, Bangkalan	-7.03026	112.75379	5	
+LMI Bangkalan	Jalan Teuku Umar 16, Bangkalan	-7.03967	112.74075	5	
+Kedai Rieska	Jl. K.H. Ach. Marzuki No.40, Bangkalan	-7.02520	112.74458	4	
+Masjid Ar-Roudloh	Bangkalan	-7.03483	112.74335	4	m
+Pimpinan Daerah Pemuda Muhammadiyah Kabupaten Bangkalan	Jl. KH. Moh. Kholil No.31, Bangkalan	-7.03130	112.74586	4	
+Dinad Rumah Susu | STMJ dan Roti Bakar	Jl. Letnan Singosastro No.81, Bangkalan	-7.03433	112.74803	4	f
+SB FM Radio	Jalan Jokotole 1, Bangkalan	-7.02874	112.75465	4	
+Sanggan Cell	JL. Bhayangkara KS Tubun, No. 1 Rt. 001/04, Bancaran, Bangkalan	-7.02427	112.75055	4	
+Soto Ayam Lamongan Pak Ugik	Bangkalan	-7.02477	112.75085	4	f
+Glenon Stmj Abu Hasan	Jl. Mayjen Sungkono No.40, Bangkalan	-7.03046	112.75197	4	f
+Warung Nasi Campur Pocong	Bangkalan	-7.02108	112.75089	4	f
+Madura Cafe	Bangkalan	-7.03802	112.74136	4	c
+Kelurahan Demangan	Jl. KH. Moh. Kholil Gg. IX No.17A, Bangkalan	-7.03453	112.74210	4	
+drg. Ajeng Sminingrat	Jl.Kh Jl. KH. Moch Yasin No.41, Bangkalan	-7.03655	112.74495	4	h
+Toko H NAWAWI	Jl. Pemuda Kaffa, Bangkalan	-7.02983	112.75932	4	s
+TK ABA 4	Jl. KH. Moh. Kholil No.31, Bangkalan	-7.03096	112.74640	4	
+Masjid An-Nur Kodim Bangkalan	Bangkalan	-7.03164	112.75126	4	m
+Komisi Informasi Kabupaten Bangkalan	Jl. HOS. Cokroaminoto No.17A, Bangkalan	-7.02968	112.74539	4	
+Madrasah Diniyah Al Kholiliyah An Nuroniyah	Jalan KH M. Kholil 1V / 37, Bangkalan	-7.03423	112.74338	4	
+GPPS Bangkalan	Jl. Kapten Syafiri No.9a, Bangkalan	-7.02717	112.75861	4	m
+Makam Sultan Abdul Kadirun	Bangkalan	-7.02926	112.74645	4	
+Rumah Makan Masakan Padang	Jl. Raya Teuku Umar 69151 No.1, RT.01, Bangkalan	-7.03993	112.74036	4	f
+Yayasan Maarif	Jalan KH M Marsuki 30, Bangkalan	-7.02712	112.74478	4	
+Siring Kemuning Beach	Jl Raya Tanjung Bumi, Bangkalan	-7.02133	112.74957	4	
+Geprekinaja Kh Kholil Bangkalan	Jl. KH. Mohamad Kholil, Bangkalan	-7.03853	112.74049	4	f
+Puskesmas Burneh	Jalan KH Munif 28, Bangkalan	-7.03070	112.74463	4	h
+Aura Tour & Travel	Jalan KH Moh Toha 92, Bangkalan	-7.03715	112.74137	4	
+Sanggan Service	Jl. Ki Lembah Dawur No.1, Bangkalan	-7.02130	112.75216	4	
+Pendopo Agung Bangkalan	Bangkalan	-7.03098	112.75036	4	
+"Rujak Cingur "Bu Ponok""	Jalan Letnan Soeprapto, Bangkalan	-7.02261	112.75146	4	f
+SMP Negeri 1 Tragah	JL. Raya Tragah, Tragah, 69165, Bangkalan	-7.02597	112.74543	4	
+Toko H.ustman	Jl. KH. Moh. Kholil Gg. III, Bangkalan	-7.03124	112.74504	4	f
+Donald Resto & Cafe	Bangkalan	-7.03335	112.74451	4	f
+Hoe Division	Jalal, Jl. KH. Moh. Kholil No.107, Bangkalan	-7.03274	112.74485	4	
+Hoe Division	Jalal, Jl. KH. Moh. Kholil No.107, Bangkalan	-7.03677	112.74241	4	
+Maknyak Catering	Unnamed Road, Bangkalan	-7.02331	112.74479	4	f
+Hj Novie Budi Purnamawati	Jalan Pemuda Khaffa 39, Bangkalan	-7.02965	112.75964	4	
+Ririn Moslem Make up	Jl. KH. Zainal Alim No.4, RT.01, Bangkalan	-7.03871	112.74060	4	
+Puskesmas Somor Koneng	JL Morkoneng, Bangkalan	-7.03043	112.74521	4	h
+Demangan	Bangkalan	-7.03002	112.74575	4	
+Kebun Rojo Bangkalan	Bangkalan	-7.02661	112.74809	4	
+SDN Pangeranan 3	Bangkalan	-7.02442	112.74556	4	
+PT Mutiara Laut Jaya	Jl. Pertempuran, Bangkalan	-7.02185	112.74597	4	
+Aula ppsmch	Bangkalan	-7.03063	112.74506	4	
+Serba serbi Bangkalan	Jl. Pesalakan No.8, Bangkalan	-7.03494	112.74125	4	
+Mts Darul Hadits	Kampung Terem Desa Klapayan, Sepulu, Bangkalan	-7.03083	112.74511	4	
+Nasi Goreng Depan Purnama	Bangkalan	-7.02894	112.75092	4	f
+Respiro Ridingware Store	Jalan Trunojoyo 47, Bangkalan	-7.02707	112.75510	4	
+Sate Kapitan	Jalan Jaksa Agung Suprapto, Bangkalan	-7.02532	112.75017	4	f
+Bank Bni Trunojoyo Bangkalan	Jl. Trunojoyo No.63, Bangkalan	-7.02677	112.75317	4	a
+Toko 73 Jaya	Jalan Kapten Syafiri 6, Bangkalan	-7.02728	112.75893	4	
+Surya Purnama Motel	Jalan Kartini 19, Bangkalan	-7.03030	112.74548	4	
+Nalina Kangen Water	Jl.Khm Yasin V No.20, RT.3/RW.2, Bangkalan	-7.03778	112.74493	4	
+Salon-Ku	Gg. VIII No.5, Bangkalan	-7.03452	112.74429	4	
+Car Wash Sinyo Rita	Gg. II, Bangkalan	-7.02368	112.75198	4	
+Pentol Suramadu	Jalan Panglima Sudirman 3, Bangkalan	-7.02834	112.74748	4	f
+Merdeka Elektronik	Jl. KH. Moh. Kholil No.38 B, Bangkalan	-7.03382	112.74402	4	
+dr. Titong Sugihartono, Sp PD	Jl. Jokotole No.5, Bangkalan	-7.02857	112.75438	4	
+"Salon Sha""	Jalan Letnan Ramli, Bangkalan	-7.02880	112.75367	4	
+Warung Prasmanan Pecel Madiun Purnama	Jl. Kartini No.03, Bangkalan	-7.02942	112.75072	4	f
+APOTEK Delia Farma	Jl. Pemuda Ahmad No.15, Bangkalan	-7.02787	112.74428	4	h
+LBB Cinta Indonesia	Jl. HOS. Cokroaminoto No.11, Bangkalan	-7.02973	112.74542	4	
+Rina Salon	Bangkalan	-7.03509	112.74448	4	
+Besel Bengkel	Jl. Letnan Singosastro II No.5a, Bangkalan	-7.03193	112.74773	3	
+TK Wifa	Jl. K.H.Hasyim Asyari, Bangkalan	-7.02684	112.74375	3	
+Khanza Prima Media	Jl. KH. Moh. Kholil Gg. IX No.9a, Bangkalan	-7.03426	112.74236	3	
+PT. An Namiroh Travelindo Cabang Bangkalan Madura	Jalan Teuku Umar 3, Bangkalan	-7.03943	112.74065	3	
+Annur Percetakan	Gg. III No.19, Bangkalan	-7.02702	112.75896	3	
+Ja Salon and Spa	Jl. Gedongan, Bangkalan	-7.02469	112.74891	3	
+Derek cokro	Jl. HOS. Cokroaminoto No.2. No 52, Bangkalan	-7.03022	112.74219	3	
+Avicenna Digital Printing	Jl. KH. Moch Yasin, Bangkalan	-7.03935	112.74253	3	
+Home Resto	Jl. K.H.Hasyim Asyari No.IV / 10, Bangkalan	-7.02855	112.74471	3	f
+Kodim 0829/BKL	Jl. Letnam Abdullah, Bangkalan	-7.03101	112.74932	3	
+Sate Mak Cenneng	Jl. Letnan Sunarto Bangkalan No.27	-7.02528	112.74847	3	f
+Bengkel Sinar Jaya	Jalan Raya Tunjung Burneh, Bangkalan	-7.02843	112.74553	3	
+Key Shop Hijab	Bangkalan	-7.03093	112.74602	3	
+Paroki St. Perawan Maria dari Fatima	Jalan Letnan Mestu 13, Bangkalan	-7.02593	112.74973	3	
+Toya Mart	Jalan HOS Cokroaminoto, Bangkalan	-7.02922	112.74393	3	
+Rifta Salon	JL. Bhayangkara Mohamad Hosen, Bangkalan	-7.02423	112.75160	3	
+Nasi Pecel Blitar Cab Pamekasan	Jalan Teuku Umar, Bangkalan	-7.03992	112.74001	3	f
+Apotek K24	Jalan Trunojoyo, Bangkalan	-7.02655	112.75320	3	h
+Gemintang Course	Jalan KH Moh Kholil 43A, Bangkalan	-7.03418	112.74396	3	
+Salon Potre Koneng	Jl. HOS. Cokroaminoto No.63, Bangkalan	-7.02853	112.74245	3	
+MuslimDecorasi	Jalan Dl K Lemah Duwur 6, Bangkalan	-7.02336	112.75076	3	
+Enu The Real Konveksi	Gg. III, Bangkalan	-7.02723	112.74897	3	
+SDN Kraton 5	Jalan jokotole III/38 Bangkalan Madura	-7.02994	112.75590	3	
+Istana Roti Karomah	Jalan Jokotole, Bangkalan	-7.03081	112.75243	3	f
+One Cup Cafe	Jalan Kartini 12 Rw. 03, Bangkalan	-7.02906	112.75096	3	c
+Warung kopi buk tumi	Jl. Bayangkara M. Hosen, Bangkalan	-7.02484	112.75114	3	c
+Aini Salon	Jalan Kyai Haji Muhammad Marsuki IV 16, Bangkalan	-7.02485	112.74937	3	
+Jaddih selatan	Bangkalan	-7.03024	112.74637	3	
+Merlin Store	Jl. KH Jl. KH. Moh. Kholil No.81, Bangkalan	-7.03501	112.74347	3	
+Gading Sakti Motor	Jalan KH M. Kholil, Demangan Barat, Demangan, Kec. Bangkalan	-7.03184	112.74519	3	
+Karunia IV	Near, Jl. K.H.Hasyim Asyari No.8, Bangkalan	-7.02818	112.74682	3	
+Matahari Toko	Jalan KH Moh Kholil 65, Bangkalan	-7.03349	112.74438	3	
+Abadi Photo studio	Jl. KH. Moch Yasin Jl. KH. Moh. Kholil No.6a, Bangkalan	-7.03063	112.74606	3	
+Alsa Travel	Jalan KH Mohamad Kholil 5, Bangkalan	-7.03226	112.74545	3	
+Terang Bulan Bogasari	Jalan Ki Lemah Duwur, Barattambak, Pejagan, Kec. Bangkalan	-7.02455	112.75035	3	f
+Tepi Barat Toko	Jalan KH Moh Kholil 26, Bangkalan	-7.03172	112.74524	3	
+114 Motor	Jl. Panglima Sudirman No.114, Bangkalan	-7.02470	112.74974	3	
+Warung Makan	Bangkalan	-7.03760	112.74180	3	f
+Salon yanto	Jalan teuku umar, Bangkalan	-7.03960	112.74027	3	
+Pentol Gileh Bangkalan	Gedung Rato Ebu, Jl. Jend. A. Yani No.3, Bangkalan	-7.02890	112.74785	3	f
+GnC Reload	Jalan KH Moh Kholil 5, Bangkalan	-7.03399	112.74605	3	
+Alfatih Motor	Jl. Letnan Ramli No.I No. 27, Bangkalan	-7.02820	112.75263	3	
+Azizah	Jalan KH Ahmad Marzuki 14, Bangkalan	-7.02436	112.74535	3	
+Bank Tabungan Pensiunan Nasional	Jalan P Trunojoyo 1, Bangkalan	-7.03127	112.74511	3	a
+Madrasah Ibtidaiyah Swasta Raudlatul Ulum	Gibuben Banyuning Laok, Geger, Demangan Barat, Demangan, Kec	-7.02941	112.74531	3	a
+CV. Duma Travelindo	Jl. Jokotole Gg. III No.8A, Bangkalan	-7.03007	112.75417	3	
+Bank Pasar PD	Jl. Jend. A. Yani No.Blok A/5, Bangkalan	-7.02848	112.75123	3	a

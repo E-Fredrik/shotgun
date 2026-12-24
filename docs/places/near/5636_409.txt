@@ -1,0 +1,33 @@
+Honda Motor	Jl. Raya Pamotan, RT.01/RW.01, Malang Kabupaten	-8.19731	112.72888	9	
+Yayasan Pondok Pesantren Uniq Nusantara	RT.01/RW.01, Malang Kabupaten	-8.19682	112.72805	9	
+Rumah Makan Wiwik,dampit Pamotan	Malang	-8.19568	112.73022	9	f
+Perumahan Morse Regency Dampit	Jalan Raya Majang Tengah 1, Malang	-8.19513	112.72781	8	
+Perumahan Morse Regency Dampit	Jalan Raya Majang Tengah 1, Malang	-8.19790	112.72169	8	
+Spbu 54.651.71	Malang Kabupaten	-8.19764	112.72816	8	g
+Warung Padang SBB	Jl. Raya Majang Tengah, RT.1/RW.1, Malang Kabupaten	-8.19746	112.72575	8	f
+Yayasan Fikrul Mustanir Islamiyyah	Dampit, Malang	-8.19737	112.72897	8	
+Gunung Leker	Malang Kabupaten	-8.19666	112.72195	8	
+Garuda Land	Jalan Raya Pamotan Dampit, Malang Kabupaten, Indonesia	-8.19737	112.72897	8	
+Kebul Vape Store Dampit	Jl. Raya Gondanglegi-Dampit No.47, Malang Kabupaten	-8.19813	112.73111	8	
+Balai Desa Majangtengah	Jl Raya Majangtengah, Kecamatan Dampit	-8.19791	112.72057	7	
+Masjid Al Hidayah Majangtengah	Dsn. Larangan, Kecamatan Dampit	-8.19767	112.72353	7	m
+SMK Bina Bangsa Dampit	Jl.raya majang tengah, Malang	-8.19790	112.72165	7	
+Masjid Al Mutaqqin	Malang Kabupaten	-8.18484	112.72771	7	m
+Yayasan Tangan Kasih Bensu	Jalan Darmo 3, Malang Kabupaten	-8.19865	112.73997	6	
+Dealqe Dampit	Jl. Raya Majang Tengah, Malang Kabupaten	-8.19670	112.72658	6	f
+Klinik Global Sarana Medika	Malang Kabupaten	-8.19737	112.72897	6	
+PO Maulana Citra Pariwisata	Jl. Raya Pamotan No.40, RW.01, Malang Kabupaten	-8.19778	112.73096	5	
+Begood Gadget	jl.jenggolo no.666 - Kec.Dampit - Kab.Malang	-8.19737	112.72897	5	
+Pantai Jonggring Saloko	Donomulyo, Malang Kabupaten	-8.19823	112.72362	5	
+Gunung Pecelpitik	Malang Kabupaten	-8.19666	112.73723	5	
+Klinik Rawat Inap Mitra Bunda	Jl. A. Yani No.51, Malang Kabupaten	-8.19792	112.73102	5	
+Maulana Pariwisata	Jl. Raya Pamotan No. 40, Malang Kabupaten	-8.19778	112.73096	5	
+Satu 6 Studio	Malang Kabupaten	-8.18045	112.72855	5	
+Pangsit Mie Dulamin	National Rte 3 No.35, Malang Kabupaten	-8.19706	112.72746	4	f
+Warung Wiwik	Jl. Raya Pamotan No.47, Malang Kabupaten	-8.19780	112.73060	4	f
+Geniz Salon	Jl. Raya Majang Tengah, RT.04/RW.01, Malang Kabupaten	-8.19758	112.72042	4	
+Warung Nasi RU 2	Jl. Raya Majang Tengah, RT.1/RW.2, Malang Kabupaten	-8.19793	112.72497	4	f
+Warung Wakul	Malang Kabupaten	-8.19748	112.72520	4	f
+Dhoho Cafe	Jalan Raya Majangtengah RT 1 RW 1, Majangtengah, Dampit, Malang Kabupaten	-8.19703	112.72732	4	c
+OTO Wash	Jl. Raya Pamotan No.73, Malang Kabupaten	-8.19836	112.73248	4	
+Wijaya Kusuma Motor	Jl. Raya Majang Tengah, RT.1/RW.1, Malang Kabupaten	-8.19717	112.72717	3	

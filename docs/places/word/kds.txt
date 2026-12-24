@@ -1,0 +1,21 @@
+KDS Department Store & Supermarket	Jalan Dr. Sutomo 55, Probolinggo	-7.74953	113.21748	9	
+KDS Dept. Store Situbondo	Jalan Ahmad Yani 183, Situbondo	-7.70497	114.00892	9	
+KDS Genteng	Jl. Diponegoro, Banyuwangi	-8.36539	114.14688	9	
+KDS Laptop Jombang	Dusun Karang Pakis Desa Tanggungan, Jombang	-7.58236	112.18260	9	
+KDS Cantonese Restaurant	Kota Araya, Jl. Araya Megah No.01, Malang Kota	-7.94026	112.66214	9	f
+KDS Swalayan	Jalan Veteran 90, Bojonegoro	-7.16299	111.89705	9	
+KDS Department Store & Supermarket	Jalan Dr. Sutomo 55, Probolinggo	-7.75693	113.21149	9	
+Mabes KDS Jr and Dafa Marching Band Collection	Puri Kartika Asri Arjowinangun, Malang	-8.04060	112.63664	9	
+Kebab Aladina Wisata Jajanan KDS	Bojonegoro	-7.16626	111.89572	8	
+Kebab Aladina Wisata Jajanan KDS	Bojonegoro	-7.16325	111.89700	8	
+KDS Cantonese Restaurant (KDS Ballroom) @Araya	Jalan Araya Megah No.01 Pandanwangi-Blimbing, Kota Araya, Malang	-7.93988	112.65745	8	f
+KDS Swalayan	Jl. Kramat Langon, Gresik	-7.16566	112.65836	8	f
+cukor_bro_barbershop_kds	CUKOR BRO BARBERSHOP & BARBERSCHOOL mlati kidul gg nyai dasi, Kudus	-6.81307	110.85019	7	
+Radio KDS 8 FM	E1C, Jl. Danau Kerinci Raya No.22C, Malang Kota	-7.97641	112.66130	7	
+KDS Resto Araya	Jalan Araya Megah 1, Malang	-7.94040	112.66264	7	f
+Kedai Coffee Kds	Jalan Veteran RT3 RW2, Bojonegoro	-7.16299	111.89724	7	c
+KDS Trans	Jalan Kendal Sari 8 11, Malang Kota	-7.94522	112.62724	6	
+KDS Service Jombang	Jalan Raya Gudo-Jombang 5	-7.39315	112.21506	5	
+Vkool Kds Surabaya	Jalan Kedungsari 105, Surabaya	-7.26595	112.73180	5	
+Cafe KDS	Jalan Dr Soetomo 60, Probolinggo	-7.74295	113.21841	5	c
+Cafe KDS	Jalan Dr. Sutomo 55, Probolinggo	-7.75693	113.21149	5	c

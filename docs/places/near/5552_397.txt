@@ -1,0 +1,35 @@
+UPTD Puskesmas Tirtomoyo I	Jl. Pemuda, Wonogiri	-7.94799	111.05672	9	
+Syakila Inoac Foam	Jl. Mangga II No.RT 05/09, Wonogiri	-7.94924	111.05918	9	
+Apotek Anda	Wonogiri	-7.94864	111.05818	9	h
+Larasati Steak & Resto	Jl. Raya Tirtomoyo, Wonogiri	-7.94606	111.05651	9	f
+BRI Unit Tirtomoyo	Jl. Egong Raya No.3, Wonogiri	-7.94853	111.05773	8	a
+Apotek Adia Farma	Jl. Km.2, Wonogiri	-7.94828	111.05269	8	h
+Masjid Besar An Nur Tirtomoyo	Naiban Rt 01/10 Kelurahan, Wonogiri	-7.94826	111.05745	8	m
+SDN 1 Trtomoyo	Jl. Route Gerilya Jendral Sudirman, Sukoharjo, Tirtomoyo, Wonogiri	-7.94881	111.05965	8	
+Rm. Sempulur	Nglaran, Banyakprodo, Kec. Tirtomoyo, Kabupaten Wonogiri, Ja, Kecamatan Tirtomoyo	-7.95101	111.05260	7	f
+Smp It At-Tahdzib	Wonogiri	-7.94568	111.05554	7	
+Pasar Tirtomoyo	Jl. Raya Tirtomoyo, Wonogiri	-7.94834	111.05846	7	
+Kali Tiran	Wonogiri	-7.95361	111.05862	7	
+Src Heri putra	Wonogiri	-7.94778	111.05462	7	
+Terminal Tirtomoyo	Tirtomoyo, Wonogiri	-7.94848	111.05845	7	
+SMK Sultan Agung Tirtomoyo	Jl. Raya Tirtomoyo No.51, Wonogiri	-7.94775	111.05641	6	
+Pesantren Nurul Quran	RT.04/RW.09, Wonogiri	-7.94832	111.05932	6	
+Lapangan Serba Guna Pertinggen	pertinggen-tirtomoyo, Wonogiri	-7.94279	111.05719	6	
+Masjid Al Hidayah	Jalan Manyaran, Purno Kidul, Pulutan Wetan, Tirtomoyo	-7.95416	111.04417	6	m
+Tirtomoyo Sejahtera	Jalan Tirtomoyo, Wonogiri	-7.94821	111.05709	6	
+Kalismala Husada	Sembung, Wonogiri	-7.94617	111.05689	6	h
+Desa Wiroko	Jalan Raya Tirtomoyo 3, Wonogiri	-7.94849	111.05843	5	
+Gereja Kristen Jawa	Wonogiri	-7.94615	111.05872	5	m
+Toko Heri Putra	8f8daa70bbb0daa, Wonogiri	-7.94831	111.05727	5	f
+Citra Sejahtera Swalayan	Wonogiri	-7.94836	111.05702	5	f
+Mie Ayam Bakso Mas Ilun	Wonogiri	-7.95865	111.05165	5	f
+Artifact Coffee & Museum Pusaka Meteorit Peradaban Kuno	Artifact coffee, Wonogiri	-7.94775	111.05536	4	c
+SMA Kanisius Harapan Tirtomoyo	Unnamed Rd, Wonogiri	-7.94419	111.05599	4	
+Sate kambing Sido Mampir Tirtomoyo	Wonogiri	-7.94838	111.05763	4	f
+Kandang Ndeso	Padangan, RT.03/RW.02, Wonogiri	-7.95904	111.04961	4	
+KHAYANGAN	KHAYANGAN, Wonogiri	-7.95155	111.05302	4	
+Soto Bu Wati	Wonogiri	-7.94704	111.05704	4	f
+Bmt Sam Wonogiri	Jl. Raya Tirtomoyo, Wonogiri	-7.94872	111.05994	4	a
+Rifki Batik Wonogiren	Jalan Raya Tirtomoyo 1, Wonogiri	-7.94623	111.05778	3	
+Solebo Motor	Wonogiri	-7.95547	111.05215	3	
+Edyemponempon	Jalan Raya Tirtomoyo 1, Wonogiri	-7.94849	111.05843	3	

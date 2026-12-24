@@ -1,0 +1,23 @@
+Petis Udang Cap Truck	Jl. KH. Wahab Hasbullah No.3, Gresik	-7.02448	112.56715	9	f
+Duta Merpati Gresik	Duta Merpati Gresik Jl. Raya Kaweden, Bungah	-7.03527	112.57671	9	
+Rumah Sunat Gresik	Jl. Trubus Indah No.10, Karangpoh, Bungah, Kec. Bungah, Kabu	-7.03335	112.57578	9	h
+Masjid Baitul Abror	Jl. Airlangga, RT.05/RW.03, Gresik	-7.03412	112.56770	9	m
+Zio ACC	Jalan Raya Bungah Sidayu KM 37, RW.5, Gresik	-7.03768	112.57189	8	
+Fiddin Jaya minimarket	jl. Raya Abar Abir Bungah Gresik	-7.03016	112.56960	8	s
+WarungPogot	Jl. Raya Bungah, Sidayu, Gresik	-7.03921	112.57252	8	c
+MI Al Ma'arif Abar Abir	Jl. Airlangga No.27, Gresik	-7.03491	112.56970	8	
+Warung Lesehan Abar Abir	Jl. Raya Bungah, Gresik	-7.03039	112.56954	8	f
+Twin Lake Kemangi, Bungah, Gresik	Jl. KH. WAHAB CHASBULLAH, Kecamatan Bungah	-7.02540	112.56538	7	
+Spbu 54.611.32	Jl. Raya Bungah No.KM 35, Gresik	-7.03948	112.57278	7	g
+PP Robithotul Ashfiya'	Gresik	-7.03257	112.56107	5	m
+SMA Negeri 1 Sidayu	bungah gresik	-7.03335	112.57578	5	
+Arifputra Contruction	jl raya. ds abar abir. kec bungah, Gresik	-7.02844	112.56920	5	
+Warung Biru	Gresik	-7.03106	112.56966	4	f
+PERTAMINA	Gresik	-7.03951	112.57267	4	g
+koeklat	Bungah, Gresik	-7.03334	112.57578	3	f
+UPT SDN 253 Gresik ex SDN Sukorejo	Jalan Airlangga 15, Gresik	-7.03505	112.57008	3	
+Mewah	Gresik	-7.03472	112.57614	3	f
+Nadin Cell	Jl. KH. Hasyim Asy'ari, Gresik	-7.02410	112.56651	3	
+Jati Rejo UD	Jalan Raya Bungah 28, Gresik	-7.03647	112.57159	3	
+Langgar Al Hikayah	Ds Kemangi, Gresik	-7.03300	112.57646	3	m
+Fz Resources/MAHAJAYA Const	Jl Raya Desa Kusik 01, Gresik	-7.03334	112.57592	3	

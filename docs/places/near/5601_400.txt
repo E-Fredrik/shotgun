@@ -1,0 +1,48 @@
+Alfamart	Jl. Raya, Blitar	-8.00111	112.03657	9	s
+Kantor Camat Udanawu	Jl. Raya Kediri - Blitar No.802	-8.00717	112.03754	9	
+Santri Mantenan	Udanawu, Blitar Kabupaten, Indonesia	-8.01277	112.03886	9	
+Warkop SW Mantenan Udanawu	Dsn. Mantenan, Blitar	-8.00161	112.03687	9	c
+MA Ma'arif Udanawu	Tapan, JL. Raya, RT.3/RW.2, Blitar	-8.00540	112.03242	9	
+Buanamart	Jl. Raya Kediri - Blitar, RT.2/RW.2	-8.00544	112.03705	9	s
+Vino Jaya Olie	Jl. Raya Kediri - Blitar	-8.00638	112.03719	8	
+Republik Angkringan KPK	Jl. Raya Kediri - Blitar	-8.00265	112.03671	8	c
+Lancar Jaya Ayam Potong	Jl. Raya Kediri - Blitar, RT.03/RW.01	-8.01030	112.03840	8	f
+Rambu Card	Jalan Raya Mantenan, RT.04/RW.06, Blitar	-8.00428	112.03777	8	
+Toko Gaza	Jl. Raya Tapan No.19, Blitar	-8.00171	112.03664	8	
+Dinar Photography & Kaligrafi	Jl. Raya Kediri - Blitar, RT.02/RW.02	-8.00288	112.03674	8	
+BPR Wlingi Pahalapakto	Dsn Udanawu, Blitar	-8.01280	112.03008	8	a
+PP Huffadh Mamba'ul Qur'an Mantenan	DSN SUKOREJO MANTENAN UDANAWU BLITAR, Kecamatan Udanawu	-8.00405	112.03674	7	
+Pondok Pesantren Barokatil Quran Masjid Kuning	Masjid Kuning, Blitar Kabupaten	-8.00185	112.02090	7	m
+Aurora Hardware Udanawu	Mantenan (Depan BRI, Jl. Raya Kediri - Blitar	-8.00333	112.03693	7	
+Polsek Udanawu	Blitar	-8.00031	112.03672	7	
+Polsek Udanawu	Blitar	-8.01716	112.03968	7	
+Warung Pojok Pak Tris	Jalan Raya Sambi-Kediri, Blitar	-8.00442	112.03703	7	f
+Ar-Rohmah Collection	Jl. Raya Tapan No.RT.001/002, Blitar	-8.00207	112.03667	6	
+Toko Tembakau Blitar Terdekat - Udanawu - Doremi	Dsn tapan desa bakung udanawu blitar rt /RW 001/002 Selatan 	-8.00141	112.03662	6	f
+Dyajeng Muna distributor NASA	dsn plosokursi rt 02 rw 02 xs mangunan udanawu, Blitar	-8.01320	112.03060	6	
+Masjid Darussalam	Blitar	-8.01548	112.02857	6	m
+Ahmad Muslih Pring Sewu	Ds. bakung RT.04 RW.03 kec.Udanawu, Blitar	-8.00614	112.02142	6	
+SMPN 1 Udanawu	Blitar	-8.01290	112.03889	5	
+kecamatan udanawu	udanawu, Blitar	-8.01277	112.03886	5	
+Pondok Pesantren Darun Naja	Kediri Kabupaten	-8.00453	112.02098	5	
+KB and RA Alhidayah Sukorejo	Blitar	-8.00649	112.03854	5	
+Kursuseyelashblitar	Zulianda Salon\n0857-0715-6758\nhttps://maps.app.goo.gl/xPct, Blitar	-8.01277	112.03886	5	
+Cahaya CELL	Dusun Besokdowo, Desa Ringinanom, Kec. Udanawu, Blitar	-8.01277	112.03886	5	
+Masjid Darul Huda	Blitar	-8.00188	112.03268	5	m
+SD Negeri Mangunan 01	Blitar	-8.01740	112.03973	5	
+Tuổi Thọ Năng Động	Jalan Raya Kediri-Blitar 29	-8.01319	112.03130	5	
+Cimol Bandung Kabayan	Blitar	-8.01277	112.03886	5	f
+Griya Sunat/Khitan Udanawu Blitar	Jalan Raya Kediri-Blitar 10	-8.01866	112.03970	5	
+Madina skin care	Mangunan Udanawu Blitar	-8.01618	112.03977	5	
+Pondok Pesantren Jami'atul Quro'wal Hufadz	Bakung, Udan Awu	-8.00839	112.02504	5	
+EJ Travel blitar surabaya	Kediri blitar	-8.01277	112.03886	5	
+Toko Assafiinah	Kediri Kabupaten	-8.00461	112.02116	5	
+Bumdesma Karya Manunggal	Blitar	-8.00293	112.03694	4	
+MNS Mobil Jual Beli	Unnamed Road, Blitar	-8.00647	112.03889	4	
+Lesehan Pojok H.machrus	dsn.mantenan, RT.4/RW.4, Blitar	-8.00427	112.03687	4	f
+MA Ma'arif Bakung-Udanawu-Blitar	Blitar	-8.00077	112.03376	4	
+Bank BRI UNIT Udanawu	Blitar	-8.00340	112.03674	4	a
+Bengkel Jhon Las	Blitar	-8.00481	112.03423	3	
+Toko Sumber Rejeki	Jalan KH. Zaed No.RT.02/RW.RT. 01, Blitar	-8.00044	112.03516	3	
+Antar Lintas Sumatera PT	Jalan Kapt P Tendean 99, Blitar	-8.00394	112.03587	3	
+Taman Pisau	Jalan Raya Kediri-Blitar 35	-8.01448	112.03938	3	

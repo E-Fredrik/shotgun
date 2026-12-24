@@ -1,0 +1,64 @@
+Indomaret Karang Andong	Jl. Karangandong, Gresik	-7.35599	112.57076	9	s
+Rajasa Khitan Modern	Jalan Banjaran 1, Gresik	-7.35781	112.57600	9	h
+SDN Banjaran	Jalan Banjaran 23, Gresik	-7.35779	112.57526	9	
+Warung Mbak Titin	Jalan Raya Karangasem Dusun, RT.01/RW.03, Gresik	-7.34944	112.56900	9	f
+MTs Darut Tauhid	Jl. Banjaran, Gresik	-7.35541	112.57738	9	
+MA Darul Ma'arif	Jalan Raya Miru, Banyuurip, Kedamean, Gresik	-7.35663	112.56184	9	
+Warkop mandiri	Jl. Raya Kedamean No.57 RT. 01 RW. 03, Gresik	-7.35031	112.56918	9	c
+Puskesmas Karangandong	Jl. Karangandong No.6, Gresik	-7.35765	112.57132	9	
+MTS Ihya'ul Ulum	Jl. Raya Miru, RT.17/RW.06, Gresik	-7.35575	112.56193	9	
+Rumah Grand kedamean regency	perumahan bukit bambe (Angkatan laut marinir ), Gresik	-7.34046	112.56745	9	
+Garasi auto wash & detailing	Jalan Raya Miru 25, Gresik	-7.35616	112.56895	9	
+Samaleak	Jl. Raya Kedamean No.1015, Gresik	-7.34213	112.56787	8	f
+Orden Indonesia	Legundi Business Park B-3, Gresik	-7.34849	112.57159	8	
+Bakso Cak BUDI	Jl. Karangandong No.73, Gresik	-7.35148	112.56963	8	f
+Perum TATA Residence	Desa Banjaran Kec Driyorejo, Gresik	-7.35440	112.57902	8	
+MTs Ihyaul Ulum Miru	Jalan Raya Miru 6, Gresik	-7.35611	112.56210	8	
+Depot Cemara	Jalan Raya Karang Andong, Gresik	-7.34582	112.56805	8	f
+Pangsit Mie Ayam Mbak Nenik	Jl. Raya Legundi, Gresik	-7.35131	112.56951	8	f
+Warkop Sambelan Mbak Win	Jl. Raya Kedamean No.114, Gresik	-7.34185	112.56767	8	c
+Arjuna Degan Kopi	Unnamed Road, Gresik	-7.35140	112.56043	8	c
+masjid babusallam banjaran	Banjaran, Gresik	-7.35551	112.57676	8	m
+Warung pink	jln raya Menunggal RT 18 RW 04 - Kedamean, Gresik	-7.35671	112.56221	8	c
+Prime Hills Estate	Raya, Dusun Karangasem, Karangandong, Kec Kedamean, Gresik	-7.34320	112.56770	8	
+Safira Cuci Motor dan Cuci Karpet	Jl.sumber suci kacak rt002 rw 015 pangkah wetan, Gresik	-7.35551	112.56261	7	
+Sentra Adenium Desa Karangandong	Gresik	-7.35618	112.56789	7	
+SD NU As Sa'adah Driyorejo	Jalan Raya Miru 22, Gresik	-7.35625	112.56928	7	
+Jma Ekspres Logistik	Jl. Karangandong No 31B, Dusun Banjarsari, Banjaran, Kec. Dr, Kecamatan Driyorejo	-7.35372	112.57076	7	p
+D'java Tattoo Studio	jl Prapatan karangandong no18 Rt03 Rw01, Kecamatan Driyorejo	-7.35699	112.57292	7	
+Prime Hill Estate	Raya, Dusun Karangasem, Karangandong, Kec. Kedamean, Kabupat, Kecamatan Driyorejo	-7.35047	112.57050	7	
+Legundi Bisinis	Gresik	-7.35921	112.57495	7	
+Nadhif Flower	Jl Raya Miru Banyuurip Kec Kedamean Kab Gresik	-7.35612	112.56466	7	
+Karangandong Kedamaian Gresik	Jalan Raya Karangandong, Gresik	-7.35438	112.57021	7	
+Hidayatullah.ngembes	Ngembes, Driyorejo, Tenaru, Gresik, Kabupaten Gresik, Jawa T	-7.35555	112.57635	7	
+Pt Pesona Arnos Beton	Jalan Raya Kedamean, Gresik	-7.34030	112.56764	7	
+asoka holiday	Gresik	-7.35195	112.57028	7	
+Karangandong Kedamaian Gresik	Jalan Raya Karangandong, Gresik	-7.35488	112.56104	7	
+Masjid Al-Ilyas	Jl. Raya Pendem No.18, Gresik	-7.35675	112.56923	7	m
+Puja Rasa	Jl. Dusun Kalangan, RT.01/RW.02, Gresik	-7.35639	112.56967	6	f
+Pasar Karangandong	Jl. Raya Driyorejo, Gresik	-7.35762	112.57112	6	c
+Kaldera Merah	Jl. Karangandong No.57, Gresik	-7.35992	112.57143	6	c
+Lapak Kembang	Sentra Adenium, Desa Karangandong, RT. 02 / RW. 02, Driyorej, Gresik	-7.35115	112.56541	6	
+Toserba Karangandong	Jl. Raya Pendem No.18, Gresik	-7.35675	112.57072	6	
+IT-CELL	Perum Tata Residence B10 Jl. Banjaran No.05, Gresik	-7.35490	112.57923	6	
+Kompresor Screw & Water Chiller	Jalan Kalangan 2 km.28, Gresik	-7.35484	112.56944	6	
+Toko Kusuma Copy ATK	Desa, RT.04/RW.02, Gresik	-7.35577	112.57667	6	
+Kompleks Stand Bunga TKD dusun Miru	Gresik	-7.35751	112.56556	6	
+Lesehan Rejo Agung	Jalan Raya Karang Asem No.KM. 21, Gresik	-7.34868	112.56900	5	f
+Taman Bunga Bougenville	Kota Damai, Gresik	-7.34185	112.56046	5	
+Wahana Prestasi Logistik Agen Banjaran Driyorejo Gresik	Gresik	-7.35702	112.57577	5	
+Pondok Pesantren Roudlotu Talimil Quran	jl keramat No.1, Gresik	-7.35441	112.56288	5	
+PT. Surya intan mandiri	Raya Jl. Karangandong No.km 3 5, Gresik	-7.35828	112.57133	5	
+Kalangan	Jl. Kalangan, Gresik	-7.35535	112.56875	5	m
+Ypi Ihyaul Ulum MA Darul MA'arif	Gresik	-7.35140	112.56188	5	
+Kantor Kepala Dusun Karanggandong	Jalan Banjaran, Gresik	-7.35700	112.57172	5	
+Koramil Kedamean	Gresik	-7.35498	112.57016	5	
+Cafe 1001 Bunga	Jl. Raya Miru, Gresik	-7.35639	112.56606	5	f
+BPM Yuli Warfaida Muslimat	RT.2/RW.2, Gresik	-7.35604	112.57606	4	h
+Apotek Karangandong Farma	Jl. Karangandong No.7 – 8, Gresik	-7.35742	112.57114	4	h
+Vanza Furniture	Perum Tata Residence B10 No.13, Gresik	-7.35357	112.57898	4	
+Stand Bunga Mustika Alam Pak Tohir	Jalan Raya Miru No.18, Banjaran, Driyorejo, Kabupaten Gresik	-7.35622	112.56477	4	
+Ticka Ms wedding	Perumahan tata residence No.4 blok B7, Gresik	-7.35357	112.57985	3	
+Praktek dr. Soni A.P., M.Kes	Gresik	-7.35186	112.56984	3	h
+Zahro kalangan	Jl. Raya Miru, Gresik	-7.35580	112.56919	3	
+Warkop bu um	Jl. Karang Asem, Gresik	-7.35285	112.57425	3	c

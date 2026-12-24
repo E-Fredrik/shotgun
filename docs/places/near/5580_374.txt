@@ -1,0 +1,25 @@
+Power Mart	kios pasar Muneng no 18-19, Madiun	-7.49280	111.60447	9	
+Iscom Cell	ISCOMCELL, Madiun Kabupaten	-7.48147	111.61808	8	s
+Pusat ban motor	Jl. Raya Ngawi - Caruban No.16, Madiun Kabupaten	-7.49220	111.60339	8	
+SD Negeri Simo	Jalan Simo, Muneng	-7.49588	111.61577	8	
+Alfamart	Jl. Raya Ngawi - Caruban No.Km 10, RT.12/RW.04, Madiun	-7.48979	111.60036	8	s
+Toko 99	Jl. Raya Ngawi - Caruban, RT.02/RW.01, Madiun	-7.49060	111.60114	8	
+Lontong Balap Bengkel & Towing 24 Jam Madiun	Jl. Raya Caruban Ngawi, Madiun	-7.49034	111.60088	8	
+Mie Dowerr	Jl. Raya Ngawi - Caruban	-7.48026	111.60082	7	f
+Mie Ayam Lilis Sagita	Jalan Simo, Madiun	-7.49324	111.60225	7	f
+Sate Ayam Ponorogo Pak Herman	Jalan Raya Ngawi - Caruban, Madiun	-7.49358	111.60730	7	f
+Alfamart Muneng	Madiun	-7.49007	111.60098	7	s
+Ngawi-Caruban-Madiun	Madiun	-7.48979	111.60048	7	
+Bank BRI UNIT Muneng	Jl. Ahmad Yani, Madiun	-7.49116	111.60199	6	a
+Assyfa MOTOR Servis	Desa muneng kec pilangkenceng kab madiun	-7.49126	111.60214	6	
+Pasar Muneng	Jl. Raya Ngawi - Caruban No.16, Madiun Kabupaten	-7.49228	111.60358	5	
+Vandawa Multimedia Advertising - VMA	Jalan Raya Caruban-Ngawi 16, Madiun	-7.48906	111.60287	5	
+Mahastu Wedding Gallery	Jalan Raya Muneng - Pilangkenceng Desa Muneng RT/RW : 05/02, Madiun	-7.48603	111.60561	5	
+Air Minum Dalam Kemasan "BMD Fresh"	Jl Nasional no 27 Desa Kalibedah Kec. Balerejo Kab. Madiun	-7.49089	111.60139	5	
+Pasar Wage Muneng	Jalan Raya Ciruban-Ngawi, Madiun	-7.49280	111.60449	5	f
+Kedai Kopi Capung	Ruko Depan Pasar Jl. Raya Ngawi - Caruban No.14, Madiun	-7.49211	111.60329	5	c
+Sumber Lancar Bengkel	Jalan Banjar Agung 30, Madiun	-7.49081	111.60123	4	
+SDN Muneng	Madiun	-7.49031	111.60138	4	
+Joglo Mlati Restoran	Jalan Kb Agung 170, Madiun	-7.49081	111.60123	4	f
+Coffee Bean Ciputra World	Mayjen Sungkono, Madiun	-7.49354	111.60793	3	c
+Rumah Bersalin Alifi	Jalan Karang Pakis, Madiun	-7.49065	111.60118	3	h

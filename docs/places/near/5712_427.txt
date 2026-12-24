@@ -1,0 +1,30 @@
+Insat Muhammadiyah	Jalan Raya, DESA SUMBERASRI	-8.54965	114.25977	9	
+Masjid Al-Fatah	vurahjati Jl. Curahjati, Banyuwangi	-8.54192	114.24377	9	m
+Toko Saribon Mandiri	Unnamed Road, DESA SUMBERASRI	-8.54304	114.25974	9	f
+SMP Prajamukti Kosgoro	Jl. Raya Sumberasri, Banyuwangi	-8.54861	114.24776	9	
+Puskesmas Grajagan	Jalan, Banyuwangi	-8.54681	114.24530	8	
+Selina Food	Jl. Pahlawan, Banyuwangi	-8.54688	114.24335	8	f
+Nobel Photo	Jl. Raya Sumberasri, Banyuwangi	-8.54873	114.24705	8	s
+Nisa Shop Collection	Jl. Grajagan, Banyuwangi	-8.54832	114.24622	8	
+Balai Desa Grajagan	Jalan Lapangan Curahjati, Banyuwangi	-8.54617	114.24088	7	
+Pasar Curahjati	Banyuwangi	-8.54525	114.24476	7	s
+SD Muhammadiyah 15 Sumberasri	Banyuwangi	-8.54899	114.24855	7	
+Pondok Pesantren Sirojul Huda	Unnamed Road, DESA SUMBERASRI	-8.55044	114.25986	7	
+Warung Miepunk Sumberasri	Jalan Raya, Banyuwangi	-8.54930	114.25390	6	f
+Ericha Beauty Salon	Jalan, Banyuwangi	-8.54937	114.24387	6	
+GPdI MORIA Curahjati	Banyuwangi	-8.54793	114.24627	6	m
+Lapangan Curahjati	Banyuwangi	-8.54622	114.24165	6	
+MY Boutique Banyuwangi	Jl Raya Grajagan Kec Purwoharjo, Banyuwangi	-8.54839	114.24632	5	
+SMP Negeri 1 Purwoharjo	Jl. Dr. Soetomo jatirejo purwoharjo, Banyuwangi	-8.54839	114.24632	5	
+Lapangan Desa Grajagan	dsn curahjati, ds grajagan, kec purwoharjo, Banyuwangi	-8.54661	114.24152	5	
+Toko Hanania	8f8da299546e0e0, Banyuwangi	-8.55298	114.24622	5	s
+Es Tebu Curahjati Putengz	Jalan, Banyuwangi	-8.54721	114.24523	5	c
+Mushola Miftahul Huda	Jl. Curahjati, Banyuwangi	-8.54694	114.24602	5	
+Mieayampurwo	Dusun Krajan RT 02 RW 01 Desa Purwoharjo, Banyuwangi	-8.54857	114.24633	5	s
+Toko Sinar Teknik	Jalan, Banyuwangi	-8.54691	114.24249	4	
+Kedai Kopi Mas Kucur	Banyuwangi	-8.54561	114.24419	4	c
+Warung Sunja Rasa	Banyuwangi	-8.54857	114.24652	4	f
+Lily Salon	Banyuwangi	-8.54705	114.24445	3	
+Mi Nu Grajagan	Jalan, Banyuwangi	-8.54863	114.24425	3	
+Aslidewe Wooden Concept	Jl. Grajagan, RT.01/RW.01, Banyuwangi	-8.54918	114.24825	3	
+Marno Ban	Purwoharjo, Banyuwangi	-8.54877	114.24226	3	

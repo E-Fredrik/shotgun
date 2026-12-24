@@ -1,0 +1,33 @@
+Rumah Sakit Intan Medika	Jl. Raya Utara Pasar, Lamongan	-7.04684	112.45670	9	h
+Masjid Muhajirin	Deket-Karangbinangun, Blawi, Soko, Lamongan	-7.05088	112.45561	9	m
+Pasar Desa Blawi	Desa Blawi, Lamongan	-7.05066	112.45535	9	f
+Mi. Bahrul Ulum Blawi	JL. Raya Timur Pasar Blawi, No. 1, Karangbinangun, Lamongan	-7.05044	112.45914	9	
+Warung Dewi Kunti	Jl. Deket - Karangbinangun, Lamongan	-7.05790	112.45505	9	f
+Warung Bader Pak Ri	Jl. Deket Karangbinangun Dusun Soko, RT.03/RW.01, Lamongan	-7.05744	112.45526	8	f
+Warung Suka Mulya	Jl. Deket - Karangbinangun No.1965, Lamongan	-7.05345	112.45594	8	f
+SMK NU 2 Soko Glagah	SMK Nu 2 Glagah, Lamongan	-7.05480	112.45592	8	
+Bondet shoppe	Jl. Deket - Karangbinangun No.1965, Lamongan	-7.05478	112.45614	8	c
+Mandiri Cell	Jl. Sambopinggir, RT.01/RW.02, Lamongan	-7.04929	112.45561	8	
+Kali Gladakkapal	Lamongan	-7.05138	112.45195	7	
+Kantor Desa Blawi	Lamongan	-7.05056	112.45824	7	
+Albary Store	Pasar Blawi, jl. Raya Pasar blawi Kecamatan Karangbinangun L	-7.05262	112.45570	7	
+Desa Soko Glagah Lamongan	Soko	-7.05788	112.45711	7	
+Albary Store	Pasar Blawi, jl. Raya Pasar blawi Kecamatan Karangbinangun L	-7.04703	112.45708	7	
+Desa Soko Glagah Lamongan	Lamongan	-7.05660	112.45547	7	
+WARTA Muhajirin	Jl. Raya Deket Karangbinangun, Lamongan	-7.05065	112.45552	6	
+Perumahan Griya Intan Permata	Jalan Raya Soko Glagah perum griya intan permata blok A3 Des	-7.05670	112.45699	6	
+Mie 9	Jl. Karang Binangun, RT.04/RW.04, Lamongan	-7.05163	112.45554	6	f
+Manfaat Cell	Jln Sambo Pinggir,Karangbinagun, Depan Gapura Sambo Pinggir, Lamongan	-7.04653	112.45720	6	
+Widya wedding	Dsn. Pencaran, Ds. Blawi, Karangbinangun, Lamongan	-7.04147	112.45789	6	
+griyaprintsambopinggir	Sarmat 02/03 Sambopinggir, Karangbinangun, Lamongan	-7.04653	112.45720	6	
+Gg Kyai Hamzah	Mojoagung. Kecamatan:soko. Kabupaten:Tuban, Lamongan	-7.05000	112.45000	5	
+Balai Desa Soko	Lamongan	-7.05730	112.45809	5	
+MI Islamiyah Soko	Jl. Raya Soko-Glagah No.09, Lamongan	-7.05479	112.45568	5	
+DUTA multi service electronic	Jalan Raya Karangbinangun 1, Lamongan	-7.05274	112.45599	5	
+Giras 57	Lamongan	-7.05536	112.45604	4	c
+Warkop Hitam Putih	Jl. Raya Soko-Glagah, Lamongan	-7.05744	112.45810	4	c
+Perumahan Thirazhaf Residence	Jln Raya Deket - Karangbinangun, Ds. Soko Glagah, Lamongan	-7.05974	112.45440	4	
+Warkop Giras	Jl. Deket Karangbinangun Dusun Soko, RT.03/RW.02, Sukomulyo, Lamongan	-7.05625	112.45548	4	c
+Warung Kopi Lawang Ijo	Jalan Deket-Karangbinangun Desa Blawi RT. 02 RW. 05 Blawi, Lamongan	-7.04757	112.45609	4	c
+Warung Kondang Rasa	Lamongan	-7.05229	112.45573	3	f
+Bumi Sarana Usaha CV	Jalan Raya Sukomulyo 8, Lamongan	-7.05503	112.45586	3	

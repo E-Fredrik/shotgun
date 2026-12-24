@@ -1,0 +1,14 @@
+SMP Negeri 4 Tegalombo Satu Atap	Jalan Pacitan - Ponorogo	-8.06347	111.29810	9	
+Polsek Tegalombo	Jl. Ponorogo - Pacitan	-8.06282	111.29489	9	
+SMP Negeri 4 Tegalombo Satu Atap	Jalan Pacitan - Ponorogo	-8.06286	111.29625	8	
+Pasar Grindulu Desa Tegalombo Kab.Pacitan	Pacitan	-8.06285	111.29341	7	s
+SDN 3 Ploso Tegalombo	Dsn. Weru Ds. Ploso Kec. Tegalombo, Pacitan	-8.06384	111.28274	7	
+MTs Muh 01 Tegalombo	Jalan Tegalombo Tulakan Pacitan	-8.06356	111.29781	7	
+TB Barokah Makmur. Brakmilon	Jl.Tegalombo-Tulakan. Ds. Kasihan Kec Tegaalombo, Pacitan	-8.06384	111.28274	7	
+Puskesmas Tegalombo	Pacitan	-8.06193	111.29182	6	h
+Warung Makan Pojok	Tikungan Setelah Mesjid Besar, Pacitan	-8.06506	111.29721	6	f
+MA Muhammadiyah Tegalombo	Pacitan	-8.06403	111.29597	6	
+SMP Negeri 1 Tegalombo	Pacitan	-8.06621	111.28020	5	
+SMP Muhammadiyah 3 Pacitan	Pacitan	-8.06630	111.29618	5	
+Feb Tam Squad	Jl. Raya Tegalombo - Tulakan, Pacitan	-8.06710	111.29517	4	
+Kedai Mie Tegalombo	Pacitan	-8.06378	111.29749	3	f

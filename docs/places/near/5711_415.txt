@@ -1,0 +1,22 @@
+SMAN Darussholah	Jl. Aruji Karta Winata Krajan No.39, Banyuwangi	-8.31533	114.23187	9	
+Kantor Desa Singojuruh	Jl. Letjen S. Parman No.23, Banyuwangi	-8.31347	114.23682	9	
+Puskesmas Singojuruh	Jalan Gendoh No.91, Banyuwangi	-8.31072	114.23827	9	h
+TK Pertiwi 22 Singojuruh	Jl. Aruji Karta Winata, Banyuwangi	-8.31124	114.23797	9	
+Kantor Kecamatan Singojuruh	Jalan No.85, Banyuwangi	-8.30990	114.23913	9	
+Dsn Krajan kidul - lemahbangkulon	Jl. Jember Kalibaru-Banyuwangi No.169	-8.31453	114.23655	8	
+Kumbo City	Banyuwangi	-8.31519	114.22251	7	f
+Kumbo City	Banyuwangi	-8.31335	114.22670	7	f
+Pondok Pesantren Darusshollah	Jalan Krajan Gumirih, Singojuruh, Banyuwangi	-8.31560	114.23164	7	
+Bidan Yeni Kumala Dewi, S.keb	Dsn. Gayam Kidul Rt. 02 Rw. 01, Ds. Gumirih, Kecamatan Singojuruh	-8.31329	114.22771	7	
+JNE Alas Malang	Jl. Jrs Alas Malang 1 RT 001 RW 002 Ds. Singojuruh Kec. Sing, Banyuwangi	-8.30882	114.23972	7	
+Fitnes SINAR GYM	Banyuwangi	-8.31436	114.23650	7	
+Masjid Jami' baiturrahman Gumirih	Banyuwangi	-8.31309	114.22921	7	m
+Masjid Al-Hidayah	Banyuwangi	-8.31436	114.23650	6	m
+Polsek Singojuruh	Jl. Aruji Karta Winata No.85, Banyuwangi	-8.31277	114.23708	6	
+Ponpes al mu'ayad gayam kidul	Gayam Kidul , Gumirih, Banyuwangi	-8.31322	114.22701	5	
+Ud fajar tani	Krajan barat rt 002 rw 002 desa singojuruh. Kecamatan singoj, Banyuwangi	-8.31436	114.23650	5	
+Lopromedia	8f8da2c09b0050a, Banyuwangi	-8.31506	114.23183	5	s
+Lapangan Gumiri	Banyuwangi	-8.31335	114.22098	5	
+Clinic Djadoel Classic Garage	singojuruh dusun klatakan, Banyuwangi	-8.30897	114.23991	3	h
+GP Banyuwangi	Banyuwangi	-8.30608	114.23977	3	
+Sekretariat Jiwa Etnik Blambangan	Banyuwangi	-8.31503	114.23734	3	

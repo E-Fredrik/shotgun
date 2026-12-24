@@ -1,0 +1,74 @@
+GPIB Jemaat Eben Haezer	Jl. Taman Bintoro No.6, Surabaya	-7.28591	112.73676	9	m
+Gpib Bethesda Sidoarjo	Jalan Untung Suropati 29, Sidoarjo	-7.44724	112.71996	9	m
+GPIB Shalom	Perumahan Griyo Mapan Sentosa Blok BH NO.12, Tropodo, Sidoar	-7.36442	112.76917	9	m
+GPIB Getsemani Malang	Pondok Blimbing Indah N 1/1-2, Malang Kota	-7.93977	112.65386	9	m
+GPIB Jemaat Maranatha	Jl. Yos Sudarso No.2-4, Surabaya	-7.26102	112.74621	9	m
+GPIB Bukit Kasih	JL. Garuda Kuwukan No. 02 Manukan Kulon, Surabaya	-7.27185	112.66471	9	m
+GPIB Cahaya Kasih Surabaya	Jalan Randu 7, Surabaya	-7.22313	112.76228	9	m
+GPI Imanuel Kediri	Kompleks KPPN, Jl. Mayor Bismo Jl. Semampir Gg. 6 No.97, Kediri Kota	-7.79615	112.01173	9	m
+GPIB Bukit Zaitun	Perumahan Wisma Mukti, Jalan Klampis Anom 129, Surabaya	-7.29287	112.77897	9	m
+GPIB Immanuel Probolinggo	Jl. Suroyo No.32, Probolinggo	-7.74890	113.21505	9	m
+GPIB Jemaat Bethesda	Jl. Untung Surapati No.29, Sidoarjo	-7.44742	112.72080	9	m
+GPIB Immanuel Malang	Jalan AR Halim 1, Malang	-7.98130	112.63017	9	m
+GPIB Immanuel Kediri	Jalan Slamet Riadi 43, Kediri	-7.81975	112.02142	9	
+GPIm Shekinah Glory	Jl. Kebraon Indah Permai, Surabaya	-7.32716	112.69521	9	m
+GPIB Jemaat Sejahtera	Jl. Kutisari Dalam No.2, Surabaya	-7.32970	112.74789	9	m
+GPIB Gamaliel	Jl. Jawa No.10, Madiun	-7.62338	111.52269	9	m
+GPIB Cahaya Anugerah	Jl. Raya Wisma Lidah Kulon, Gresik	-7.31899	112.64871	9	m
+GPIB Immanuel	Jl. Ahmad Yani No.1, RT.01/RW.01, Mojokerto	-7.46417	112.43510	9	m
+GPIB Immanuel Zaitun Surabaya	Jl. Banyu Urip Kidul VI A No.26, Surabaya	-7.27266	112.71970	9	m
+GPIB Tiberias sidoarjo	Jl. Pepelegi Indah Blk. K, Sidoarjo	-7.36819	112.72188	9	m
+GPIA Galilee Blessing Church	Goci Mall, Lt 2, Surabaya	-7.29148	112.70667	9	m
+GPIB Jembrana	Jalan Candra Kirana II | No.3, Jembrana	-8.36839	114.59174	9	m
+GPIB Jemaat Sinai Surabaya	Jl. Albatros, Komp. TNI-AU Jl. Raya Simo Gunung No.5a, Surabaya	-7.27445	112.71105	9	m
+GPIB Jemaat Pelangi Kasih	Jl. Argopuro, Malang Kabupaten	-7.83760	112.69732	9	m
+GPIA Keluarga Allah	Unnamed Road, Kabupaten Malang	-8.36573	112.77216	9	m
+GPIB Torsina Surabaya	Jalan Gubeng Kertajaya XIII 19, Surabaya	-7.27775	112.76102	9	m
+GPIB Bahtera Hayat Surabaya	Jl. Laksda M.Natsir, Tanjung Perak. Surabaya, Jawa Timur	-7.19757	112.73225	9	m
+GPIB Genta Kasih	Jl. Rungkut Asri Utara IX No.25, Surabaya	-7.32406	112.77487	8	m
+GPIB Margo Mulyo	Jalan Trunojoyo 2, Batu	-7.86591	112.51002	8	m
+Mupel GPIB Jatim	Jl. Yos Sudarso No.4, Surabaya	-7.26112	112.74612	8	
+GPIB Air Kehidupan	Gg. Arjuna No.2, Blitar	-8.05962	112.43007	8	m
+GPIB Jemaat Efrata	Jl. Ngagel Mulyo I No.4 6, RW.6, Surabaya	-7.29663	112.74724	8	m
+GPIB Nazareth Surabaya	Kompleks-TNI-AL Kenjeran, Jl. Wiratno No.40, Surabaya	-7.24542	112.79304	8	m
+GPIB Bahtera Hayat	Jl. Laksda M. Natsir, Surabaya	-7.21799	112.72848	8	m
+GPIB Eben Haezer Blitar	Jl. JEND. Sudirman No.20, Blitar	-8.09918	112.17192	8	m
+GPIB Getsemani Jember	Jalan P B Sudirman 1, Jember	-8.16089	113.70906	8	
+Gereja GPIB Sejahtera	Jl. Nakula No.3, Malang Kota	-7.98847	112.64507	8	m
+GPIB Bukit Kasih Surabaya	Surabaya	-7.25549	112.66264	8	m
+GPIB Jemaat BENOWO SURABAYA	Griya Benowo Indah No.3 Blok R, RW.7, Surabaya	-7.24072	112.63041	8	m
+GPIBB Bukit Harapan	Jalan Sutedi Sena Putra 38, Surabaya	-7.34019	112.69968	8	m
+GPIB Immanuel Banyuwangi	Jl. Dr. Sutomo No.56-58, Banyuwangi	-8.21343	114.37466	8	m
+GPIB Pniel	Jl. Cemara, Pasuruan	-7.64090	112.91444	8	m
+GPIB Pniel Surabaya	Jl. Rajawali No.80, Surabaya	-7.23431	112.73120	8	m
+GPIA Kasih Surgawi	Jl. Cempaka 2 No.48, Jember	-8.15910	113.68338	8	m
+GPIB Jemaat Bukit Harapan	Jl. Senoputro No.34, RT.001/RW.01, Surabaya	-7.33867	112.69691	8	m
+GPIB Hosea	Jalan Dewi Sartika Timur IV M-6, Surabaya	-7.34099	112.72511	8	m
+GPIB Jemaat Surya Kasih Situbondo	Jalan Pb. Sudirman Plaosan Patokan Kec. Situbondo	-7.70828	113.99857	8	m
+GPIB Jemaat Bhaskara	Asri Jl. Bhaskara Sari No.47 010, RT.010/RW.02, Surabaya	-7.26698	112.79926	7	m
+GPIB Maranatha	Jl. Hayamwuruk No.37b, Bojonegoro	-7.14563	111.89263	7	m
+GPI ELUZAI	Jl. Dukuh Kupang XVII No.35, Surabaya	-7.28032	112.71443	7	m
+GPIB Bahtera Kasih	Jl. R.A.Kartini Gg. VIII, Gresik	-7.17070	112.64710	7	m
+GPI Jalan Suci	Jalan Panglima Sudirman 9, Batu	-7.87017	112.52225	7	m
+GPIAI Efata	Putat gede baru no 7, Surabaya	-7.28450	112.70625	7	m
+GPIB Immanuel	Jl. Bubutan 69, Surabaya	-7.25243	112.73457	7	m
+GPIB Jemaat Immanuel Bondowoso	Jl. Letnan Sudiono No.18-22, Bondowoso	-7.91631	113.82238	7	m
+GPIB "Mahkota Hayat" Pamekasan, Madura	Jl Jokotole, Pamekasan	-7.16097	113.48854	7	m
+Perumahan GPI Blok Manyar	Jl. Griya Pengatigan Indah, Banyuwangi	-8.30668	114.28132	7	
+Gpia Anggur Baru	Jalan Pecindilan 26, Surabaya	-7.24583	112.76411	7	m
+Perumahan GPI rogojampi	Banyuwangi	-8.30577	114.28243	7	
+GPIB EBED Malang	Jl. Patimura No.10, Malang Kota	-7.97305	112.63380	6	m
+GPIN Mahanaim	Jl. Tel Bone Sel No.12, RT.007/RW.05, Surabaya	-7.21955	112.73073	6	m
+GPI Bukit Hermon Blitar	Borobudur 23, Blitar	-8.08497	112.17873	6	
+Gereja Gpib	Jalan Ahmad Yani, Mojokerto	-7.46407	112.43519	6	m
+GPIm Tegalasri - Gereja Pantekosta Immanuel Tegalasri	Jalan, Blitar	-8.04047	112.34557	6	m
+GPIB Immanuel Bangil	Jl. Jaksa Agung Suprapto, Pasuruan	-7.60125	112.78954	6	m
+Gereja GPI Jalan Suci Ngadirenggo	Blitar	-8.05535	112.33747	6	m
+GPI Anugerah Allah	Jl. G. Lawu No.91, Blora	-6.96152	111.41853	6	m
+Gpib Air Hidup Kamal, Bangkalan	Jl. Jambu Raya, Bangkalan	-7.15996	112.72152	5	m
+Gpia Perjanjian Baru	Pati	-6.75471	111.03452	5	m
+Gpib Pancaran Kasih (Gereja Kristen)	Sumenep	-7.05169	113.93909	5	m
+"Gereja GPIB "BAHTERA RAKYAT""	Jalan Teluk Tomini, Tanjung Perak, Surabaya	-7.22302	112.73157	5	m
+"Gereja GPIB "BAHTERA RAKYAT""	Jalan Teluk Tomini, Tanjung Perak, Surabaya	-7.21806	112.72877	5	m
+GPIB Bukit Kasih	Jalan Garuda 4, Surabaya	-7.23383	112.73730	5	
+GPIB Bukit Zaitun-Surabaya	Jalan Pucang Anom Timur III 27, Surabaya	-7.32480	112.80458	5	m

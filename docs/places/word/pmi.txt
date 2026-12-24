@@ -1,0 +1,108 @@
+PMI Kabupaten Sragen	Jalan Raya Sukowati 524D, Sragen	-7.42852	111.01650	9	
+LPK PMI	Jalan Raya Antartika 89, Sidoarjo	-7.43374	112.73351	9	
+UDD PMI Kabupaten Jember	Jl. Srikoyo No.115, Jember	-8.14050	113.72018	9	
+Markas PMI Kabupaten Lamongan	Jalan Kusuma Bangsa 9, Lamongan	-7.11444	112.40964	9	
+PMI Kabupaten Blitar	Jalan Ahmad Yani 9, Blitar	-8.09902	112.16972	9	
+PMI Kota Blitar	Jl. Jenderal Sudirman No.28, Blitar Kota	-8.09881	112.17138	9	
+PMI Sragen	Komplek RSUD Sragen	-7.41763	111.03941	9	h
+UDD PMI Kota Madiun	Jl. Bali No.41, Madiun	-7.62614	111.52549	9	
+Utd Pmi Kabupaten Jember	Jalan DR. Soebandi 235, Jember	-8.15128	113.71695	9	
+Unit Donor Darah PMI Kota Surabaya	Jalan Embong Ploso 15, Surabaya	-7.26811	112.74591	9	
+PMI Kota Malang	Jl. Buring No.10, Malang Kota	-7.97230	112.62752	9	h
+Pmi Pare Kediri	Pelem Pare Kediri	-7.75717	112.17667	9	h
+PMI Gresik	Jalan Dr Wahidin Sudirohusodo 94, Gresik	-7.18937	112.55453	9	
+PMI Kota Surabaya	Jalan Sumatera 71, Surabaya	-7.27152	112.74740	9	
+UDD PMI Banyuwangi	Jl. Mawar No.34, Kelurahan Penataban, Kecamatan Giri, Banyuwangi	-8.20561	114.35300	9	
+PMII Komisariat IKHAC	Bendunganjati Kel., Pacet, Mojokerto, Indonesia, Mojokerto Kabupaten	-7.63511	112.55286	9	
+PMI Rembang	Jalan Pangeran Diponegoro 99, Rembang	-6.70503	111.34583	9	
+UTD PMI Kab. Jombang	Jalan KH Wahid Hasyim 133, Jombang	-7.54734	112.23651	9	
+PC PMII Kota Malang	Jl. Mayjend Panjaitan No.164, Malang Kota	-7.95337	112.61957	9	
+PMI Kab. Magetan	Jl. MT Haryono No.14, Magetan	-7.64813	111.32818	9	
+Pmi Kabupaten Ponorogo	Jalan Dr Soetomo 7, Ponorogo	-7.86926	111.47256	9	
+PMI Wonogiri	Jend. Gatot Subroto No.22, Wonogiri	-7.80150	110.91510	9	
+Bidang Pelayanan Darah PMI Jatim	Jl. Karang Menjangan No.22, Surabaya	-7.26649	112.76174	9	
+Unit Transfusi Darah PMI	Jalan Dr. Soebandi 293, Jember	-8.16193	113.71324	9	h
+Markas PMI Kabupaten Sampang	Jl. Mutiara No.85, Sampang	-7.20741	113.25479	9	
+Griya PMI Peduli	Jl. Sumbing Raya No.6, Surakarta	-7.54700	110.85093	8	
+Klinik Pratama PMI	Sukorame Tutup Tunjungan, Blora	-6.96884	111.39633	8	h
+PMII Universitas PGRI Argopuro Jember	Ikip PGRI Jember, Jalan Jawa 23 10	-8.16929	113.71304	8	
+Markas PMI Kab. Malang	Jl. Raya Kebonagung No.123, Malang Kabupaten	-8.03317	112.61388	8	
+PMI Ngawi	Jl. Dr. Wahidin Sudiro Husodo No. 16, Karang Tengah, Sidomak	-7.39302	111.44575	8	
+Pmi Kabupaten Tulungagung	Jalan Dr Wahidin Sudirohusodo 37, Tulungagung	-8.05585	111.90986	8	
+PMI Kota Kediri	Jalan Mayor Bismo 15, Kediri	-7.80332	112.00822	8	
+Markas Kabupaten PMI Bangkalan	Jalan Pemuda Kaffa 5, Bangkalan	-7.02893	112.75859	8	h
+UTD PMI Kota Probolinggo	Jl. Soekarno - Hatta No.271, Probolinggo	-7.75399	113.20084	8	
+PMI Provinsi Jawa Timur (Palang Merah Indonesia)	Jalan Karang Menjangan 22, Surabaya	-7.26953	112.76044	8	
+UTD PMI Sidoarjo	Jl. Raya Jati No.1, Sidoarjo	-7.44597	112.69650	8	
+Komisariat Pmii Uinsa	Jl. Jemur Wonosari Gg. Lebar, Surabaya	-7.32294	112.73637	8	
+Poliklinik PMI Kota Probolinggo	Jl. Soekarno - Hatta No.271, Probolinggo	-7.75398	113.20068	8	
+PMI Kabupaten Mojokerto	Jalan Raya Tegalsari 40, Mojokerto	-7.49813	112.45914	8	
+UTD PMI Bojonegoro	Jalan Sawunggaling 7, Bojonegoro	-7.15130	111.89147	8	
+PMI Kabupaten Grobogan	Purwodadi, Grobogan	-7.08446	110.91932	8	
+Unit Transfusi Darah Cabang PMI	JL. Jend. Sudirman, No. 3, Blitar	-8.08529	112.31512	8	
+PMII Surabaya Selatan	Jalan Pabrik Kulit 3 29, Surabaya	-7.32017	112.73582	8	
+Pmi Kab.Gresik	Jalan Dr. Wahidin Sudirohusodo, Gresik	-7.16426	112.63438	7	h
+Rumah Pergerakan PMII Rayon Wengker	Jl. Kamboja, Ponorogo	-7.83319	111.50168	7	
+PMI Trenggalek	Trenggalek	-8.05890	111.70287	7	
+Sekretariat Bersama Pmii Rembang	78WX+3FW, Pandean, Kec. Rembang, Kabupaten Rembang, Jawa Ten, Kecamatan Rembang	-6.70473	111.34878	7	
+PMII Rayon 'Penakluk' Al-Adawiyah	Jl. Sumbersari Gang 1/A no. 86, Malang	-7.95184	112.60744	7	
+Palang Merah Indonesia (PMI) Jombang	Jalan Wahid Hasyim 133, Jombang	-7.55079	112.23631	7	
+Sekretariat PK PMII IAIMU	Bapao, Kacok, Kecamatan Palengaan	-7.07389	113.44879	7	
+Grha Pergerakan PMII Kediri	Jl. Betet Barat No. 20, Kel. Betet, Kecamatan Pesantren	-7.84980	112.03542	7	
+PMI Jember	Jl. Dr. Soebandi 293, Jember	-8.15438	113.71347	7	
+Pmi Kota Pasuruan	Jalan Untung Suropati, Pasuruan	-7.66427	112.89819	7	h
+Alamat Kantor Cabang PMI GRESIK	Jalan Dr Wahidin Sudirohusodo 94, Gresik	-7.16321	112.63068	7	
+Alamat Kantor Cabang PMI GRESIK	Jalan Dr. Wahidin Sudiro Husodo 93, Gresik	-7.16500	112.63670	7	
+Pmi Kab Pati	Pati	-6.73944	111.04229	7	
+PMII Rayon "Perjuangan" Ibnu Aqil	Jalan Joyo Utomo 14, Malang	-7.94448	112.60135	7	
+PMI Purwodadi Grobogan	Jl. Piere Tendean No.5 A, Grobogan	-7.08465	110.91912	7	
+PMI Kota Mojokerto	Jalan Hayam Wuruk 2, Mojokerto	-7.46141	112.43209	7	h
+Unit Transfusi Darah PMI Kab. Malang	Jl. Panji Kepanjen, Malang Kabupaten	-8.13751	112.57233	7	
+Unit Transfusi Darah PMI Kabupaten Jombang	Jalan Wachid Hasyim 133, Jombang	-7.54735	112.23660	7	
+Klinik Pratama PMI Kota Malang	Jl. Buring No.19, Malang Kota	-7.97168	112.62645	7	
+USAR PMI Kota Malang	Sukun, Jl. Buring No.19, Malang Kota	-7.97182	112.62655	7	
+PMI Jember	Jalan Dr Soebandi 257, Jember	-8.15078	113.70304	7	h
+Klinik PMI Curungrejo kepanjen	Kepanjen, Malang, Indonesia	-8.13263	112.57172	7	h
+PMII Raden Segoro	Sampang	-6.89560	113.27764	7	
+KSR-PMI Unit Universitas Widyagama Malang	Malang	-7.93978	112.63577	7	
+PMI Blora	Jalan Dr. Sutomo, Blora	-6.96699	111.41965	7	
+Markas PMI Kota Batu	Jl. Kartini No.8, Batu	-7.87140	112.52397	7	
+PMI Kabupaten Bojonegoro	Jalan Trunojoyo 5, Bojonegoro	-7.15112	111.88175	6	h
+Kantor PMI Pacitan	No. 8 B, 63512, Jl. H. Samanhudi, Pacitan	-8.19440	111.10049	6	
+UDD PMI Sumenep	Jalan Dr Cipto 21, Sumenep	-7.01378	113.85880	6	
+PMII TUBAN	Wire, Gedongombo, Kec. Semanding, Tuban	-6.90466	112.07652	6	
+Kantor PMI Tulungagung	Jalan Dr. Wahidin Sudirohusodo No. 39, Ringinpitu, Kedungwar, Tulungagung	-8.05587	111.91976	6	
+PMI Nganjuk	Jl. Mayjen Sungkono No.10, Nganjuk	-7.60569	111.89609	6	
+PMII Komisariat Tribakti Kediri	Jalan KH Wahid Hasyim 62, Kediri	-7.81866	112.00564	6	
+PMII Komisariat Darul Ulum Jombang	Sekertarial : klagen - kepuhkembeng - 04/01- peterongan, Jombang	-7.53814	112.24933	6	
+Unit Transfusi Darah PMI Kabupaten Mojokerto	Jl. Raya Gayaman No.89, Mojokerto Kabupaten	-7.49616	112.46429	6	
+Ksr Pmi Uac	Jl. Raya Tirtowening Pacet, Bendorejo, Bendunganjati, Kec. P, Mojokerto Kabupaten	-7.63440	112.55238	6	
+Pmii Komisariat Airlangga	Jalan Mojo Klanggru Gang II 12a, Surabaya	-7.26759	112.76739	6	
+Markas PMI Banyuwangi	Kepatihan Banyuwangi Sub-District	-8.21135	114.37762	6	h
+PMI Kab. Mojokerto	Jl. Raya Gayaman No.89, Mojokerto Kabupaten	-7.49616	112.46429	6	
+Kantor Pmi Kab Pasuruan	Pasuruan	-7.60592	112.81956	6	
+PMI Bondowoso	Jalan A. Yani, Bondowoso	-7.91992	113.81599	6	
+PMII Komisariat IAIN Jember	Jalan Mataram 1, Jember	-8.19573	113.65481	5	
+PMII Ibnu Rusyd Universitas Kanjuruhan Malang	Jalan Simpang Kepuh 16, Malang	-8.00981	112.62225	5	
+PMII Ibnu Rusyd Universitas Kanjuruhan Malang	Jl. Simpang Kepuh No 16 Blok B, Kecamatan Sukun, Malang	-8.00616	112.62276	5	
+Makam Pak Kamilun Mukhtadin PMII Kota Malang	Malang Kota	-7.98830	112.62405	5	m
+Kantor PC. PMII Sidoarjo	Lemahputro, Sidoarjo	-7.45099	112.70667	5	
+PMII Komisariat IAIN Jember	Jalan Mataram 1, Jember	-8.19475	113.65632	5	
+PMI Surabaya	Jalan Embong Ploso, Surabaya	-7.33116	112.77560	5	h
+Pmi Jawa Timur	Jalan Karang Menjangan 22, Surabaya	-7.26915	112.76064	5	
+Pw Ika Pmii Jatim	Jl. Brigjend Katamso II C, Bandilan, Kedungrejo, Kec. Waru, 	-7.34576	112.73565	5	
+PW Ika-Pmii JAWA TIMUR	Jalan Dewi Sartika Barat I 17, Sidoarjo	-7.34862	112.73715	5	
+Unit Transfusi Darah PMI Cabang Lamongan	Jalan Kusuma Bangsa 39, Lamongan	-7.11468	112.41004	5	h
+PC PMII Bojonegoro	Jl. Pd. Pinang, Bojonegoro	-7.16553	111.89384	5	
+PMI Kota Batu	Jl. Kartini No.8, Batu	-7.87111	112.52419	5	
+Pw Ika Pmii Jatim	Jl. Brigjend Katamso II C, Bandilan, Kedungrejo, Kec. Waru, 	-7.34839	112.73278	5	
+PMII Komisariat UIN Kiai Ageng Muhammad Besari Ponorogo - Kampus 1	Jalan Pramuka 133, Ponorogo	-7.86299	111.48894	5	
+PK PMII UIJ Probolinggo	Jl. Raya Tegalsiwalan Kec. Tegalsiwalan, Probolinggo	-7.87380	113.25249	5	
+PMI Cab. Sidoarjo	Jalan Raya Jati, Sidoarjo	-7.46082	112.70088	5	h
+Pmii_uwg	jl candi badut.50 blimbing, Malang	-7.93956	112.63560	5	
+PMII Komisariat Ad-dakhil	Ngawi	-7.44538	111.38441	5	
+PMII Rayon "Penakluk" Al-adawiyah	Jalan Sumbersari 92, Malang	-7.95954	112.61414	5	
+IKA PMII Banyuwangi	Jalan Ahmad Yani 58, Banyuwangi	-8.44044	114.17929	5	
+PK PMII Unigoro	Jalan Lettu Suyitno 1, Bojonegoro	-7.13992	111.91189	5	
+Unit Donor Darah PMI Kabupaten Lumajang	UDD PMI, Jl. Imam Suja'i No.3, Lumajang	-8.13659	113.22508	5	
+Markas Cabang PMI Ponorogo	Jl. Dr. Sutomo, Ponorogo	-7.86822	111.47163	5	h

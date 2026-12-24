@@ -1,0 +1,30 @@
+Kantor BPN Kota Pasuruan	Jalan Diponegoro 64, Pasuruan	-7.64528	112.90699	9	
+Atr/Bpn Kab.Wonogiri	Jalan Dr Wahidin 1, Wonogiri	-7.81351	110.92635	9	
+BPN Kabupaten Bondowoso	Jalan Imam Bonjol 5, Bondowoso	-7.91610	113.82955	9	
+Kantor Agraria dan Pertanahan (ATR/BPN) Kabupaten Sragen	Jl. Veteran No.10, Sragen	-7.42990	111.02393	9	
+BPN Kabupaten Gresik	Jl. Dr. Wahidin Sudirohusodo No.234, Gresik	-7.16900	112.60281	9	
+BPN Kota Surabaya II	Jalan Krembangan Barat 57, Surabaya	-7.23800	112.73407	9	
+BPN Purwodadi	Jalan Jend. Sudirman, Grobogan	-7.07783	110.91647	8	
+BPN Sumenep	Sumenep	-7.01459	113.87490	8	
+BPN Banyuwangi	Jalan Ijen 50A, Banyuwangi	-8.19472	114.37164	8	
+Kementrian Agraria Dan Tata Ruang/bpn Kota Mojokerto	Jalan Bhayangkara 44, Mojokerto	-7.47207	112.43826	8	
+Bpn Jembrana	Mayor Sugianyar No.9, Jembrana	-8.35639	114.63600	8	a
+Bpn Kota Probolinggo	Probolinggo	-7.75614	113.22651	7	
+Kantor BPN Kota Lumajang	Lumajang	-8.13512	113.21548	7	
+BPN KABUPATEN MALANG	terusan kawi	-7.97344	112.61617	7	
+ATR BPN Situbondo	Jalan Pb. Sudirman 22, Situbondo	-7.70819	113.99863	7	
+BPN Regional Office of East Java Province	Jalan Gayung Kebonsari 60, Surabaya	-7.32991	112.72841	7	
+Bpn Karanganyar	Karanganyar	-7.59827	110.95351	7	
+Bpn Pati	Jalan Raya Sukolilo KM3, Pati	-6.76090	111.01321	7	c
+Kantor Atr/ Bpn Gayung Kebonsari	Jalan Gayung Kebonsari 60, Surabaya	-7.33012	112.72845	7	
+BPN Blora	Jalan Nusantara 9, Blora	-6.97150	111.41060	7	
+BPN Ri	Jalan Teuku Umar, Bojonegoro	-7.15217	111.88404	7	
+BPN Magetan	Jalan Imam Bonjol 8, Magetan	-7.65779	111.32589	7	
+Kantor BPN	Ponorogo	-7.86435	111.47966	7	
+Kementerian ATR/BPN Kantor Pertanahan Kabupaten Rembang	Jl. Pemuda No.57, Rembang	-6.71969	111.34654	6	
+Pos Jaga Bpn Kota Surakarta	Jebres, Surakarta	-7.55556	110.85483	6	
+Kantor BPN Sidoarjo	Jalan Jaksa Agung Suprapto 7, Sidoarjo	-7.44758	112.71834	6	
+Kantor BPN Kota Malang	Jalan Danau Jonge I 1, Malang Kota	-7.97336	112.67088	5	
+SMK BPN	jl. Mayjend Subgkono, Magetan	-7.63770	111.32919	5	
+Kantor Wilayah BPN Jawa Timur	Surabaya	-7.26633	112.74013	5	
+BPN Situbondo	Jalan Pb Sudirman, Situbondo	-7.70848	113.99730	5	

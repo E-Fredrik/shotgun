@@ -1,0 +1,89 @@
+Kantor Kecamatan Prajurit Kulon	Jl. Prajurit Kulon No.70, Mojokerto Kota	-7.48024	112.42427	9	
+Panti Asuhan Putra Prajurit	Jalan R A Basuni 9, Mojokerto Kabupaten	-7.50247	112.42207	9	
+SMK Prajnaparamita	Jalan Serayu 2, Malang	-7.96459	112.63943	9	
+SD Negeri Prajekan Kidul 1	Jalan Raya Prajekan 259, Bondowoso	-7.77839	113.99367	9	
+Pendopo Hamukti Praja (Kantor Kecamatan Sambeng)	Jalan Raya Sambeng, Lamongan	-7.29747	112.27077	9	
+Toko Sari Praja	Jl. Puncak, RT.03/RW.01, Kediri Kabupaten	-7.83918	112.26294	9	s
+Gedung Sasana Praja	Jl. Diponegoro No.26, Ponorogo	-7.86829	111.46176	9	
+SMAN 1 Prajekan	Jl. Raya Situbondo, Bondowoso	-7.79911	113.97808	9	
+PG Prajekan	Jl. Raya Situbondo, Bondowoso	-7.80865	113.97337	9	
+Polsek Prajekan	Jl. Raya Prajekan No.24, Bondowoso	-7.80023	113.97758	9	
+Puskesmas Prajekan	Jln. KHR As'ad Syamsul Arifin, Prajekan Kidul, Bondowoso	-7.80394	113.97578	9	
+Gedung Balai Prajurit Kodam Brawijaya	Jalan Raden Wijaya 4, Surabaya	-7.30185	112.72302	9	
+Apotik Praja Lamongan	Jl. Sunan Drajat No.34, Lamongan	-7.12369	112.41501	9	h
+Hery Gaiyafashionshop Prajegan	jln pandawa no 16-dusun karang-rt 02/01-desa prajegan-kecama, Ponorogo	-7.80218	111.43925	9	
+SMP Negeri 1 Prajekan - Esprasa	Jl. Raya Situbondo Prajekan Bondowoso	-7.81147	113.96980	9	
+Waroeng Praja 99	Jl. Raya Bunut, Widang	-7.07311	112.15858	9	f
+SMP Prajamukti Kosgoro	Jl. Raya Sumberasri, Banyuwangi	-8.54861	114.24776	9	
+SDN Sempol 4 Prajekan	Sempol Kecamatan Prajekan, Bondowoso	-7.78740	113.98463	8	
+Kantor Satuan Polisi Pamong Praja (SATPOL PP) Kota Mojokerto	Jl. Bhayangkara No.46, Mergelo, Jagalan, Mojokerto	-7.47207	112.43916	8	
+Kantor Kelurahan Prajuritkulon	Jalan Prajurit Kulon Gg IV / 136, Mojokerto	-7.47309	112.42701	8	
+SMK Negeri 1 Prajekan	JL. R, Prajekan, Bondowoso	-7.80268	113.97620	8	
+Pegadaian Prajekan	Jalan Raya Bondowoso	-7.78300	113.98882	8	
+Telkom UP. Prajekan	Jl. Raya Situbondo, Bondowoso	-7.80026	113.97773	8	
+Balongsari Praja 2	Jalan Balongsari Praja 3 2, Surabaya	-7.26623	112.67710	8	
+Es Tebu Semampir Praja	Jalan Medokan Semampir, Surabaya	-7.30851	112.78572	8	f
+Masjid Al Furqon Prajekan Lor	Jl. Raya Widuri, Bondowoso	-7.77928	113.99274	8	m
+prajurit cell	Jl. Sidodadi No.04, Malang Kabupaten	-8.14431	112.56186	8	
+Sekolah Dasar Negeri Prajekan Lor	Jalan Raya Prajekan, Bondowoso	-7.82878	113.94894	8	
+Penerimaan Peserta Didik Baru SMK Sari Praja Surabaya	Jalan Lempung Perdana 2, Surabaya	-7.26411	112.66950	8	
+Prajegan Sumringah	desa prajegan kecamatan sukorejo kabupaten ponorogo	-7.81572	111.37561	8	
+Shaba Bina Praja	Bondowoso	-7.91489	113.82290	8	
+Indomaret | Prajekan Kidul	Jl. Raya Prajekan No.853, Prajekan Kidul, Prajekan, Jl. Raya, Bondowoso	-7.80336	113.97589	8	s
+Praja Comp	Jl. Pumpungan IV No.85, Surabaya	-7.29932	112.76357	8	
+R. Mandala Bhakti Praja Pemkab Gresik	Gresik	-7.17095	112.59956	8	
+Gedung Balai Prajurit RM Moedjono Poerbonegoro Puspenerbal Juanda	Jl. Raya Bandara Juanda No.11, Sidoarjo	-7.38169	112.76881	8	
+Stasiun Prajekan	Bondowoso	-7.80700	113.97680	8	
+Graha Krida Praja	Gedung Graha Krida Praja, Jl. Aloon-Aloon Utara No.9, Ponorogo	-7.86971	111.46278	8	
+Gedung Balai Prajurit Marinir	Jalan Opak 9, Surabaya	-7.28963	112.73419	7	
+Polsek Prajurit Kulon	Jl. Surodinawan No.71, Mojokerto	-7.48099	112.42425	7	
+Kali Prajangan		-7.16111	111.38945	7	
+Pandugo Praja	Jl. Pandugo Praja I No.51, Surabaya	-7.32423	112.78620	7	
+PT Hasta Prajatama	Jalan Lingkar Timur No.1, Sidoarjo	-7.43751	112.73521	7	
+Perumahan Kantor Gubernur, Jl. Gadel Sari Praja	Surabaya	-7.26744	112.67549	7	
+Satuan Polisi Pamong Praja Kabupaten Pati	Jl. Tombronegoro No.1, Pati	-6.75267	111.03943	7	
+Kantor Kecamatan Prajurit Kulon	Jalan Prajurit Kulon, Mojokerto, Mojokerto, Jatim	-7.45890	112.42270	7	
+BRI Unit Prajurit Kulon	Jl.Mojopahit, Mojokerto	-7.48382	112.43494	7	a
+Lion Parcel - PIstana Praja Indah Sub	Jl. Dian Istana Praja Indah No 16, Jawa Timur	-7.30774	112.69824	7	
+BANK ARTHA PRAJA Kota Blitar	Jalan Mastrip 75, Blitar	-8.05965	112.05550	7	
+Gedung Dprd Kota Madiun.jalan Taman Praja	Madiun	-7.64840	111.53382	7	
+Gedung Gradhika Bhakti Praja	Pasuruan	-7.66989	112.90547	7	
+Pendopo Manggala Praja Nugraha	Jalan Pemuda 1, Trenggalek	-8.04934	111.71052	7	
+Kos Abu Tingkat Bumi Sari Praja 10 C	Jl. Bumi Sari Praja No.10, Surabaya	-7.26415	112.67464	7	
+prajamotor	Jl. Raya Jombang-Pare no 45 Ceweng Diwek Jombang	-7.59134	112.24976	7	
+Graha Praja Pati	Jalan Pratomo 7, Pati	-6.74047	111.02509	7	
+Ponpes Nazhatut Tullab Prajjan Sampang Madura	Prajjan Sampang Madura	-7.19623	113.31985	7	
+Kantor Desa Prajekan Kidul	Jl. KHR. As'ad Syamsul Arifin, Bondowoso	-7.79506	113.98039	7	
+Cafe Prajurit	Jl. Adityawarman No.48-56 Kav.12, Surabaya	-7.29511	112.73301	7	c
+Sumberkanco - Prajekan	Bondowoso	-7.80728	113.97234	7	f
+Sumberkanco - Prajekan	Bondowoso	-7.79657	113.97144	7	f
+Lapangan Prajurit Kulon Mojokerto	Mojokerto	-7.47828	112.42407	7	
+Lapangan Prajurit Kulon Mojokerto	Mojokerto	-7.47555	112.42622	7	
+Bumi Sari Praja Selatan	Jalan Bumi Sari Praja 1, Surabaya	-7.26695	112.67348	7	
+Gadel Sari Praja, Balongsari, Tandes	Jalan Bumi Sari Praja 3, Surabaya	-7.26987	112.67500	7	
+SDN Prajuritkulon I	Jl. Prajurit Kulon No.47, Mojokerto Kota	-7.47954	112.42497	6	
+Akademi Kebidanan Dharma Praja	Jalan Mt. Haryono No. 30 A, Bondowoso	-7.91441	113.81644	6	
+Kantor Kecamatan Prajuritkulon	Jalan Brawijaya 42, Mojokerto	-7.46516	112.42915	6	
+Prof. dr. Prajitno Prabowo SPOG	Jalan Kertajaya Indah Timur 7 15, Surabaya	-7.28149	112.78571	6	
+Asrama Graha Eka Praja A	Jalan Balongsari Tama - Tandes, Surabaya	-7.26803	112.67739	6	
+Pandugo Praja II No. 72	Jl. Pandugo Praja II, Surabaya	-7.32126	112.78838	6	
+Praja Indogama Sew	Jl. Taman Manyar Indah No.AB-10, Surabaya	-7.29337	112.77190	6	
+Wisma daerah prajamukti	Jalan Gayung Kebonsari 4, Surabaya	-7.33144	112.72267	6	
+praja_cafe	Jl. Raya Telang, Telang Timur, Telang, Kamal, Kabupaten Bang	-7.12528	112.71587	6	c
+Satuan Polisi Pamong Praja dan Kebakaran Kabupaten Trenggalek	Jalan Ahmad Yani 7, Trenggalek	-8.04698	111.70930	6	
+Bandara juanda VIP GRAHA AMUKTI PRAJA 1	Jln Bandar Udara Djuanda, Sidoarjo	-7.37182	112.78130	6	
+Prajnawisesa Consultant	Jalan R Panji Suroso 15, Malang	-7.97778	112.62801	6	
+Prajurit kulon	Jl. Prajuritkulon 02 No.76, Mojokerto Kota	-7.47507	112.42551	5	
+Satuan Polisi Pamong Praja Kabupaten Grobogan	Jl. Gatot Subroto No.6, Grobogan	-7.08212	110.91827	5	
+PRAJA Wringinrejo	Dusun Krajan Wringinrejo, Banyuwangi	-8.38444	114.18069	5	
+Kantor Satuan Polisi Pamong Praja Kota Malang	Jalan Majapahit 1, Malang Kota	-7.97815	112.63350	5	
+BUMDesa Sumringah Desa Prajegan	Prajegan Kel., Sukorejo, Ponorogo, Indonesia, Ponogoro	-7.79588	111.41949	5	
+Pandugo Praja I No 57	Jl. Pandugo Praja I No.57, Surabaya	-7.32453	112.78619	5	
+SMP Negeri 2 Prajekan	Bondowoso	-7.80375	113.97824	5	
+SMP Negeri 2 Prajekan	Bondowoso	-7.77873	114.02637	5	
+Pura Prajapati Junggo	Batu	-7.80085	112.52924	5	m
+Graha Krida Praja	Jl. Di. Panjaitan, Madiun	-7.65092	111.53036	5	
+Wisma Prajamukti	Jl. Gayung Kebonsari No.53-55, Surabaya	-7.32879	112.72237	5	
+Kantor Satuan Polisi Pamong Praja	Lumajang	-8.13173	113.23024	5	
+Sasana Krida Praja Pemkab Ponorogo	Jalan Aloon-aloon Utara, Ponorogo	-7.86620	111.49071	5	
+Sdn Prajekan Kidul 1	Jalan Raya Bondowoso	-7.80279	113.97627	5	

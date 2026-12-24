@@ -1,0 +1,34 @@
+AHASS Parto Motor	Malang Kabupaten	-8.26244	112.68964	9	
+Kantor Desa Sumbermanjing Wetan	Jl. Raya Sumbermanjing Wetan No.117, Malang Kabupaten	-8.26286	112.69051	9	
+AJR Optik	Jl. Raya Sumbermanjing Wetan No.185, Malang Kabupaten	-8.26796	112.69341	9	
+SMK PGRI Sumbermanjing Wetan	Jl. Raya Sumber Manjing Wetan, Argotirto, Sumber Manjing, Malang Kabupaten	-8.26826	112.69291	9	
+Warung Amanah	Jjll. rayaNo.184 timur pasar Krajan, Malang Kabupaten	-8.26356	112.69252	8	f
+Studio Senam Nonimoni FIT 2	Malang Kabupaten	-8.26369	112.69206	8	
+Pegadaian	Jl. Raya Sumbermanjing Wetan No.147a, Malang Kabupaten	-8.26352	112.69190	8	
+PkmSumawe	Jl. Raya Sumbermanjing Wetan, Sumbermanjing Wetan, Argotirto, Malang Kabupaten	-8.26762	112.69341	8	h
+PkmSumawe	Jl. Raya Sumbermanjing Wetan, Sumbermanjing Wetan, Argotirto, Malang Kabupaten	-8.27883	112.69019	8	h
+Kantor PPK Kecamatan Sumbermanjing Wetan	Malang Kabupaten	-8.27970	112.68987	7	
+Puncak Sumawe	Malang Kabupaten	-8.26659	112.69353	7	
+Puncak Sumawe	Malang Kabupaten	-8.27397	112.68037	7	
+Teh Celup Herbal FK Jatim	jln Magenda rt 15 rw 06 ds Harjokuncaran kec Sumbermanjing W	-8.26525	112.69761	6	c
+SPBU Sumbermanjing	jl. sumbermanjing wetan, Malang Kabupaten	-8.26644	112.69642	6	g
+Sumawe Cell	jl sumbermanjing wertan ruko d1, Malang Kabupaten	-8.26405	112.69368	6	
+Jasa Wisata Pantai Sendang Biru	Sendang Biru, Malang Kabupaten	-8.26667	112.68301	6	
+Masjid Nurul Huda	Jl. Kauman No.182, Malang Kabupaten	-8.26477	112.69159	5	m
+Samudra Digital Printing	Jl. Raya Sumbermanjing Wetan No.130, Malang Kabupaten	-8.26402	112.69377	5	
+Bank Mandiri KCP Sumbermanjing	Jl. Raya Sumbermanjing Wetan No.3a, Malang Kabupaten	-8.26367	112.69155	5	a
+Waqaf Pesantren Qur'an	Gedangan, Malang Kabupaten	-8.27129	112.68127	5	
+Bank Rakyat Indonesia	Jalan Raya Sumbermanjing Wetan, Malang Kabupaten	-8.26882	112.69429	5	a
+Pasar Sumber Manjing Wetan	Jl. Raya Sumbermanjing Wetan No.1a, Malang Kabupaten	-8.26327	112.69093	5	f
+Aulia Hijab	Malang Kabupaten	-8.26808	112.69335	5	
+Pkbm Tirta Pelangi	Jl. Raya Sumbermanjing Wetan, Malang Kabupaten	-8.27074	112.69442	5	
+Tintus Chandika Farm	Jl. Kauman No.70, RT.006/RW.002, Malang Kabupaten	-8.26550	112.69231	5	
+YNS Barbershop & Cafe	Malang Kabupaten	-8.26243	112.69916	5	c
+Cafe 99 Sumawe	Tugu Payung Wetan Pasar Sumawe, Malang Kabupaten	-8.26408	112.69405	4	f
+Makam Umum Desa Sumbermanjing Wetan	Jl. Raya Sumbermanjing Wetan No.3A, Malang Kabupaten	-8.26434	112.69434	4	
+Desa Argotirto	Malang Kabupaten	-8.26765	112.69341	4	s
+Jaten Cellular	Jalan Raya Ndruju, Malang Kabupaten	-8.26873	112.69358	4	
+Bank BRI UNIT Sumbermanjing	Jl. Raya Sumbermanjing Wetan No.3A, Malang Kabupaten	-8.26364	112.69200	3	a
+Bakso Urat Sumawe	Jl. Raya Sumbermanjing Wetan, RT.07/RW.02, Malang Kabupaten	-8.26735	112.69318	3	f
+Gereja Jawi Wetan	Jalan Raya Sumbermanjing Wetan, Malang Kabupaten	-8.26872	112.69355	3	m
+BAJES TV	Jalan Raya Argotirto 8, Malang Kabupaten	-8.26801	112.69376	3	

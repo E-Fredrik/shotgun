@@ -1,0 +1,42 @@
+LAIVA cell	Jalan Kyai Usmari No.125, RT.3/RW.1, Jombang	-7.43410	112.29194	9	
+Ponkesdes Jati Duwur	Balaidesa Jatiduwur Kesamben Jombang	-7.43807	112.29019	9	
+SMA Darul Ulum Tapen	Jl kyai Jl. Raya Sumber Tugue No.30, Jombang	-7.43342	112.29109	9	
+UD. Mesin Tani Jombang	DSN. JATIPANDAK, RT.22/RW.05, Jombang	-7.43676	112.28576	9	
+SMK Negeri Kudu Jombang	Jalan Raya, Jombang	-7.42741	112.28819	8	
+Perpustakaan Medaliku SMKN Kudu	Jalan Raya, Jombang	-7.42887	112.28813	8	
+CV Manunggal Ilmu Grup	Jl. Tapen - Kabuh, Jombang	-7.42567	112.28278	8	
+Kaluna Bakery	Jl. Tapen - Kabuh, RT.01/RW.02, Jombang	-7.42471	112.28233	8	f
+Artakas Photo Copy	Jl. Nasional 1 No.1, Jombang	-7.43422	112.29198	8	f
+Desa Tapen, Kec. Kudu, Kab. Jombang	Jalan Raya Brantas, Jombang	-7.43252	112.28793	8	
+Warung Sate Kambing	Jl. Ampera, Jombang	-7.43155	112.28716	8	f
+FTI Travel Indonesia	Jl. Raya Panemon, Sidokarto, Sidokaton, Kec. Kudu, Jombang	-7.43667	112.29534	8	
+Ami Salon	Jl. Raya Gedek - Ploso, RT.3/RW.1, Jombang	-7.43262	112.28852	8	
+Zikara Photography	Jl. Sutorejo, Jombang	-7.42649	112.28554	8	
+Warung Sate Kambing Cak Suwandi	Jl. Tapen - Kabuh, RT.01/RW.01, Jombang	-7.43017	112.28606	7	f
+Riani Maheswari	Riani Dekorasi, Bendungan, Jombang	-7.42312	112.28452	7	
+Panemon Kudu Jombang	Jombang	-7.42466	112.28378	7	f
+Kali Keden	Jombang	-7.42746	112.28342	7	
+Pasar Tapen Jombang	Jombang	-7.43230	112.28754	6	f
+Kantor Balai Desa Tapen	Jombang	-7.43354	112.29206	6	
+CendaNa Makmur	Bebekan, Bakalanrayung, Kec. Kudu, Kabupaten Jombang, Jawa T	-7.42645	112.28571	6	
+Masjid Al-Islah Tapen	Jombang	-7.43334	112.29117	6	m
+PO Wijaya Tour Jombang	Jombang	-7.43114	112.28688	5	
+Apotek Bintang Farma	jln. raya pasar tapen no 15 kudu jombang	-7.42782	112.28416	5	h
+Puskesmas Tapen	Jalan Raya Beantas, Jombang	-7.43892	112.29745	5	h
+ATM BRI Tapen	Jombang	-7.43377	112.28529	5	a
+Puskesmas Tapen	Jalan Raya Beantas, Jombang	-7.43246	112.28931	5	h
+Warung Hoha-Hoha	Sblh barat BRI TAPEN Dsn. Pagendingan, Ds. Tapen, Kec. Kudu,	-7.42645	112.28571	5	
+Warkop Pandawa 99	Warung Kopi Pandawa 99, Jombang	-7.42757	112.28383	5	c
+apotek karsonah	Jombang	-7.43281	112.28745	4	h
+SDN Bakalanrayung	Jombang	-7.42554	112.28285	4	
+BJ1KV	Tapen Kudu, Jombang	-7.43300	112.29006	4	c
+Masjid Al Munawaroh	Raya Subur, Rt. 01, Rw. 01, Roworayung Bakalanrayung Kudu, Jombang	-7.42469	112.28880	4	m
+Zaa Boba Milk	Depan SMK TRISAKTI, Jombang	-7.43746	112.29704	4	
+Dawet + Lupis Pasar Tapen - Pak Usman Bu Santuni	Jombang	-7.42791	112.28415	4	f
+Masjid Baitussalam	Jombang	-7.43824	112.29673	4	m
+Abrisam fashion	bakalan rayung kudu, Jombang	-7.42750	112.28381	4	
+Indah Catering and Cakes	Jombang	-7.43323	112.28529	3	f
+Bintang Utama Toko	Jalan Raya Psr Tapen, Jombang	-7.42968	112.28906	3	
+Rahmah Bakery	rahmah bakery, Jombang	-7.43269	112.28634	3	f
+Indomaret Panemon	Jombang	-7.42527	112.28251	3	s
+Warung Janda Sebelah	Jombang	-7.43236	112.29060	3	

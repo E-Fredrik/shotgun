@@ -1,0 +1,40 @@
+SDN Mentoro	JL. Grindulu No.35, Pacitan	-8.19403	111.12625	9	
+Junior High School State 4 of Pacitan	Jalan Desa Mentoro 21, Pacitan	-8.19269	111.13100	8	
+SD Negeri Widoro	Jalan Widoro, Sumbang, Bojonegoro, Kedawung, Mentoro, Kec. P	-8.19174	111.12396	8	
+SMK Negeri 1 Pacitan	Jalan Letjen Soeprapto 53, Pacitan	-8.19121	111.12148	8	
+SLTP Negeri 1 Kebon Agung	Jalan Raya Kebon Agung Krajan Kidul Nanggungan Kec. Pacitan	-8.18813	111.12572	8	
+MI Muhammadiyah Padi 2	JL. Tulakan Sidomulyo No.Km. 2, RT.04/RW.06, Pacitan	-8.19211	111.12379	8	
+SMA Negeri 2	Jalan Buwono Keling,Wilayah Kec Pacitan Lainnya	-8.18363	111.12501	8	
+Cahaya Laundry	Nduduhan, Jl. Manggribi, Pacitan	-8.19318	111.12759	8	
+Zunas Garage	Dusun. Menadi RT02 RW03, Desa, Pacitan	-8.19266	111.12030	7	
+Gerakan Pramuka SMP Negeri 4 Pacitan	Jalan Desa Mentoro 21, Pacitan	-8.19266	111.13113	7	
+Gerakan Pramuka SMP Negeri 4 Pacitan	Jalan Desa Mentoro 21, Pacitan	-8.19151	111.13717	7	
+Pantai pacitan	Pacitan	-8.19828	111.12795	7	
+Trendy Gemilang Transport	Jl. Sultan Agung, Kecamatan Pacitan	-8.19698	111.12846	7	
+Cv. Putra Tunggal	Jl. Maghribi Mentoro Pacitan, Kecamatan Pacitan	-8.19365	111.12501	7	
+Bank Rakyat Indonesia	Jalan Ngadirojo, Pacitan	-8.19040	111.12371	7	a
+Jenang Dodol Sari Rasa	Jl.Marsda Adi Sucipto 1 Arjowinangun, Pacitan	-8.19874	111.12409	7	
+Toko Sembako MAJU MAPAN	8f8daa0080c5b45, Pacitan	-8.19999	111.12536	7	f
+Medical Mandiri Mentoro	Pacitan	-8.19200	111.13264	7	h
+Warung Led Pacitan	Jl. Prof. Dr. Moestopo (Selatan Jembatan Purworejo), Pacitan	-8.18362	111.12888	6	f
+SMA Negeri 1 Tulakan	Jalan Pacitan Lorok, Karang, Widoro, Kec. Pacitan	-8.18363	111.12501	6	
+Pondok Pesantren Al-Islam	Jalan Sulawesi 4, Pacitan	-8.19089	111.12151	5	
+Kantor Desa Mentoro	Jalan K A Maghrib 33, Pacitan	-8.19377	111.12575	5	
+ASC Futsal Pacitan	Pacitan	-8.19875	111.12224	5	
+Puskesmas Pacitan	Jalan Grindulu No.33, Pacitan	-8.19358	111.12670	5	
+Balaidesa Menadi	Pacitan	-8.19438	111.12070	5	
+TK Putra Harapan	Jalan K a Maghrib, Pacitan	-8.19439	111.12095	4	
+SLB YKK Pacitan	Jalan Doktor Sam Ratulangi, Sumberharjo, Kedawung, Mentoro, 	-8.19155	111.12312	4	
+Mili Cycle	Jl. Grindulu No.43, Pacitan	-8.19296	111.12831	4	
+Pabrik Batu Bata Mixmoko	Jl. Manggribi, Pacitan	-8.19232	111.13326	4	
+Panti Asuhan Sumber Harapan Ibu	JL. Doktor Sam Ratulangi, Mojokampung, Pacitan	-8.19216	111.12382	4	
+Warung Soto Giyem Disco	Jl Magribi Menadi, Pacitan	-8.19583	111.12518	4	f
+PAUD Asa Bunda	Pacitan	-8.19436	111.12088	4	
+KPN KDPDK	Jalan Wiyoro, Pacitan	-8.19031	111.12402	4	
+Maarif Mlati	Jalan Puk Arjosari Km.04, Pacitan	-8.19129	111.12342	3	
+Yoga Utama. CV	Jalan Raya Nawangan, Joso, Mentoro, Pacitan	-8.19183	111.12382	3	
+Air Minum Falida	Jalan Bengawan Solo no. 128, Dusun Duduhan RT05 RW02, Desa M, Pacitan	-8.19485	111.12968	3	s
+Kawan Baru Motor	JL. KA Posong, Tanjungsari, Pacitan	-8.19156	111.12389	3	
+Wings Surya PT	Jalan Menadi 1, Pacitan	-8.19174	111.12396	3	
+DPC Piteda Pemusatan Pacitan	Jalan Raya Lorok-Pacitan Jati Purworejo Kec. Pacitan	-8.19119	111.13903	3	
+Majelis Tafsir Alquran	Desa Pengkok, Kecamatan Pacitan	-8.19226	111.12399	3	

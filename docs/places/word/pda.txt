@@ -1,0 +1,57 @@
+PDAM Surya Sembada	Jl. Prof. DR. Moestopo No.2, Surabaya	-7.26536	112.75414	9	
+"PDAM " DELTA TIRTA" Sidoarjo"	Jalan Pahlawan 1, Sidoarjo	-7.45028	112.71326	9	
+Pdam Kota Malang	Jalan Terusan Danau Sentani 99, Malang	-7.97086	112.66830	9	
+PDAM KUDUS	Jalan Mejoyo II 34, Surabaya	-6.81437	110.86125	9	
+PDAM GIRI TIRTA Cabang Gresik Kota	Jalan Jaksa Agung Suprapto 41, Gresik	-7.16180	112.65041	9	s
+PDAM Kab Madiun	Caruban	-7.54857	111.67235	9	
+PDAM Kabupaten Bojonegoro	Jalan Rajekwesi 11, Bojonegoro	-7.15667	111.87185	9	
+PDAM Bojo	Bojonegoro	-7.15706	111.87170	9	
+Tandon Badut PDAM Kota Malang	Malang	-7.95942	112.59961	8	
+Kantor PDAM Jember	Jl. Trunojoyo No.73, Jember	-8.17556	113.70005	8	
+Pdam Kab.grobogan	Jl.Gajahmada No.3 Simpanglima Purwodadi Grobogan	-7.09691	110.91180	8	
+Pdam Kab.grobogan	Jl.Gajahmada No.3 Simpanglima Purwodadi Grobogan	-7.09771	110.91544	8	
+PDAM Tirta Lawu	Jl. KH. Samanhudi, Karanganyar	-7.59539	110.94057	8	
+PDAM Delta Tirta	Jl. Ngelom Megare No.356A, Sidoarjo	-7.34770	112.68405	8	a
+PDAM Kabupaten Tulungagung	Jalan P Sudirman 45, Tulungagung	-8.06596	111.90658	8	
+PDAM Kabupaten Kediri	Jl. Panglima Polim No.7, Kediri Kabupaten	-7.77710	112.20689	8	
+Pdam Kabupaten Blitar	Jalan Gajah Mada 87, Blitar Kabupaten	-8.08386	112.32910	8	
+PDAM	Jl. Jaksa Agung Suprapto No.26, Bangkalan	-7.02505	112.75075	8	
+Pdab	kendangsari I/2, Surabaya	-7.32980	112.74535	8	
+Kantor PDAM Kab Blora	Jalan Raya Rembang KM/4, Blora	-6.94914	111.42983	8	
+PDAM Kabupaten Tulungagung	Jalan P Sudirman 45, Tulungagung	-8.06179	111.90727	8	
+Lapangan Tenis PDAM	Surabaya	-7.29935	112.74585	8	
+Menara PDAM Probolinggo	Panglima Sudirman Probolinggo	-7.75862	113.22815	8	
+Kantor PDAM Tulungagung	Jalan Panglima Sudirman 12, Tulungagung	-8.05819	111.90834	7	
+PDAM Tirta Baluran Kab. Situbondo	Jalan P B Sudirman 2, Situbondo	-7.70718	113.98009	7	
+PDAM Jombang	Jalan Kh. Wahid Hasyim, Jombang	-7.54845	112.23608	7	
+PDAM Ngawi	Jl. Letnan Jenderal S. Parman No.1, Ngawi	-7.41587	111.44183	7	
+PDAM Rembang	Jl. Pemuda No.KM. 3, Rembang	-6.73266	111.35396	7	
+PDAM Tirta Dharma	Jalan Erlangga 4, Pasuruan	-7.65093	112.89973	7	a
+PDAM Jembrana	Jln Udayana 29x, Jembrana	-8.35432	114.61230	7	
+PDAM Kota Blitar	Jl. Kalimantan, Blitar	-8.10700	112.17989	7	
+PDAM Kab. Lamongan	Jl. Lamongrejo No.96, Lamongan	-7.11637	112.41718	7	
+PDAM Gresik	Jl.Raya Randuagung, Gresik	-7.17159	112.60320	7	
+PDAM Sragen	Jl. Ronggowarsito No.18, Sragen	-7.42409	111.03584	7	
+Kantor Pusat PDAM Kabupaten Lumajang	Jalan Ahmad Yani 21, Lumajang	-8.12087	113.22870	7	
+PDAM Purwodadi Grobogan	Jl. Gajah Mada No.3, Grobogan	-7.09699	110.91176	7	
+PDAM Cabang Mojosari	Jl. Pahlawan No.20, Mojokerto Kabupaten	-7.52519	112.55774	7	s
+PDAM_bondowoso	jl. mastrip, Bondowoso	-7.93479	113.81357	7	
+Pdam Cabang Jiken	Blora	-7.01357	111.51883	7	
+Jatim Kas PDAM	Surabaya	-7.26498	112.75412	6	a
+PDAM Ponorogo	Jl. Pramuka No.21, Ponorogo	-7.86362	111.47997	6	
+Aula Tirta Graha @PDAM Surabaya	Jalan Prof Dr Mustopo 2, Surabaya	-7.26515	112.75395	6	
+Kantor PDAM Pacitan	Jl. Suryo Pranoto No.2, Pacitan	-8.20448	111.08859	6	
+PDAM Kota Probolinggo	Jl. Hayam Wuruk No.5, Probolinggo	-7.74753	113.22816	6	
+PDAM Tirta Lawu Karanganyar	Karanganyar	-7.59435	110.95062	6	s
+PDAM Kertosono ꦏꦼꦂꦠꦺꦴꦱꦺꦴꦤꦺꦴ	Jl. Panglima Sudirman No.1A, Nganjuk	-7.60081	112.10275	5	
+PDAM Cabang Driyorejo	Jalan Raya Petiken, Gresik	-7.34411	112.62925	5	
+PDAM Kabupaten Blora	Blora	-7.15377	111.58173	5	
+PDAM Kota Mojokerto	Mojokerto	-7.47857	112.43923	5	
+PDAM CERME	No Jl. Jurit No.39, Gresik	-7.23380	112.56234	5	
+PDAM Tirta Sari Taman Madiun	Jl. Sulawesi No.18, Madiun Kota	-7.62800	111.52234	5	
+Rumah Kavling Beji PDAM	Surabaya	-7.24574	112.60990	5	
+PDAM Delta Tirta IPA Kedunguling	Sidoarjo	-7.47426	112.68822	5	
+Halte PDAM	Surabaya	-7.26533	112.75552	5	
+PDAM IPAM ngagel 2	Jalan ngagel tirto, Surabaya	-7.30012	112.74139	5	
+Mie goreng khas Kediri dpn kntr PDAM	Jl.Prof DR Moestopo, Surabaya	-7.26454	112.75447	5	f
+PDAM Kabupaten Pasuruan	Jalan Dokter Soetomo No.102, Pasuruan	-7.60347	112.79411	5	

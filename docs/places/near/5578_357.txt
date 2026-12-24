@@ -1,0 +1,65 @@
+Kyriad Hotel Arra Cepu	Jalan Randublatung 4, Blora	-7.15807	111.56828	9	
+Bravo Supermarket Cepu	Cepu-Randublatung, Tambakromo, Cepu, Blora	-7.15463	111.57972	9	f
+Grand Mega Resort & Spa	Jalan Raya Tambakromo 27, Blora	-7.15483	111.57358	9	
+Assalam Town House	Lorong 4, Blora	-7.15766	111.57668	9	
+Fadlilah Hijab Store	Megal, Jl. Pramuka By pass, Blora	-7.14427	111.57640	9	
+Lontong Opor Bypass	Jl. Pramuka By pass, RT.04/RW.14, Blora	-7.15039	111.57848	9	f
+Kantor Pos Cepu	Jalan Rsu 37, Blora	-7.15610	111.56262	9	
+SMP Negeri 1 Cepu	Jl. SMP N 1 Cepu No.15, RT.02/RW.01, Blora	-7.15707	111.57822	9	
+Madrasah Ibtidaiyah Assalam	JL. Diponegoro, Lr. 2.17B, Cepu, Blora	-7.15983	111.56488	8	
+Buah Hati Baby Spa Cepu	Jalan Raya Tambakromo 27, Blora	-7.15743	111.56866	8	
+Samara Graphia	Jl. Pramuka, Bypass Jl. Megalrejo No.20A, Blora	-7.15062	111.57960	8	
+Mj Salon Cepu	Jl. Randu Blatung, RT.01/RW.01, Blora	-7.15907	111.56447	8	
+Salon Tya	Jl. Randu Blatung No.Km.3, Blora	-7.15581	111.57304	8	
+Harum Parfum	Jl. Raya Cepu - Randublatung, RT.01/RW.06, Blora	-7.15744	111.56865	8	
+Vievie House and Galery	Jl. Randu Blatung No.01, Blora	-7.15459	111.57980	8	
+Noms Kopi Cepu	Jl. Randu Blatung No.RT 01/03, Blora	-7.15532	111.57462	8	c
+Tirta Abimanyu	Perumahan Graha Permai Gg. Abimanyu No.13, Blora	-7.15285	111.57843	8	
+Indo Kidswear Cepu	Jalan Raya Cepu Randublatung KM 1 Ruko Loak Aji No 5, Kecamatan Cepu	-7.15479	111.57996	7	
+Teh.kita Tropistimewa	tambakromo cepu, Kecamatan Cepu	-7.15540	111.57819	7	c
+Warung Makan Yamifa	Jalan Randu Blatung, RT.02/RW.01, Blora	-7.15532	111.57836	7	f
+BRI Unit Mulyorejo	JL Lapangan Terbang Kapuan No 4, Cepu	-7.15594	111.57444	7	
+Megal Rejo Pasar Unggas	Blora	-7.14847	111.57873	7	f
+Perum.Balun Graha Permai Cepu	Jalan Amarta 16, Blora	-7.15201	111.57888	7	
+Javanilla Resto Cepu	Blora	-7.15445	111.57927	7	f
+Dc Hni Hpai Cepu	Blora	-7.15240	111.57964	7	
+Perumahan Graha Sentosa Tambakromo Cepu	Tambakromo, Blora	-7.15089	111.57315	7	
+HD Cell Cepu	PAS pintu masuk bravo, Jl. Randu Blatung, RT.04/RW.04(sebela, Blora	-7.15509	111.57916	6	
+Perum Grand Nglajo Regency Cluster	Blora	-7.14528	111.57992	6	
+Bravo Swalayan	Blora	-7.15444	111.57912	6	f
+Herona Express	Jl. Pramuka, Blora	-7.15026	111.57966	6	
+Game Fantasia Bravo Cepu	Jl. Raya Cepu-Randublatung, Blora	-7.15464	111.57982	6	c
+Musholla An-Nuur	Gg. Abimanyu No.12, Blora	-7.15274	111.57861	6	m
+Toko Buku Pustaka 2000	Bravo Supermarket, Jalan Randublatung 8, Blora	-7.15918	111.57780	6	
+Indomaret Tambakromo	8f8d81189302174, Blora	-7.15571	111.57327	6	s
+Tirta Abimanyu Official	Jl. Abimanyu No. 13 Balun Graha Permai, Blora	-7.14976	111.57851	6	c
+Masjid Bina Patra, Nglajo-Cepu	Nglajo, Blora	-7.14375	111.57987	6	m
+Toko Cat Mega Warna	Jl. Randu Blatung No.9, Blora	-7.15518	111.57838	5	
+Vievie Online Store	timur bravo swalayan cepu ±50 meter, Blora	-7.15478	111.57938	5	
+Situs Sekar petak Tambakromo cepu	Jl.cepu-randubaltung,Tambakromo, Blora	-7.15425	111.57883	5	
+WS Bumi Indah	Jl. Pramuka No.11 RT 003/016, Blora	-7.15124	111.57985	5	f
+Situs Sekar petak Tambakromo cepu	Jl.cepu-randubaltung,Tambakromo, Blora	-7.15527	111.57458	5	
+Apotek Ges	Jl. Randu Blatung, RW.4, Blora	-7.15575	111.57333	5	h
+Rumah Belajar Anak Pintar	Jalan Randublatung 10, Blora	-7.15510	111.57526	5	
+Lapangan Sepak Bola Tambakromo	Blora	-7.15618	111.57861	5	
+Grand Citra Zam Zam	Tambakromo, Blora	-7.15425	111.57883	5	
+Rajendra garden	Jalan Randublatung 3, Blora	-7.15478	111.57594	5	
+Sedot wc cepu jawa tengah 082132333233	Madrasah Aliyah MA'arif Pandan, Jalan Diponegoro 20, Blora	-7.15947	111.56097	5	
+Kayu Manis Cafe	Grand Mega Hotel, Blora	-7.15469	111.57352	5	c
+TK Nurul Iman	TK NURUL IMAN TAMBAKROMO, Blora	-7.15521	111.57686	5	
+Taman Edu Al Fajr	Jl. Dumai V No.17, Blora	-7.14191	111.57924	5	
+Rajendra garden	Jalan Randublatung 3, Blora	-7.15515	111.57817	5	
+Tempe & Kedelai Rizki Cepu	Blora	-7.15663	111.57467	5	f
+SMPN 4 Cepu	Jl. Randu Blatung, Blora	-7.15771	111.56638	5	
+Yapista	Jl. Raya Cepu - Randublatung No.2B, Blora	-7.15729	111.56890	5	
+Ksp. Bhina Raharja Cabang Cepu	Blora	-7.15079	111.57968	4	a
+Khayangan Residence	Jalan Randublatung 2B, Blora	-7.15728	111.56898	4	
+Koperasi Serba Usaha Migas	Jalan Vyatra Asrama Vyatra, Cepu, Jawa Timur, Blora	-7.15956	111.56367	4	
+Maharani Cake Cepu	Jl. Pramuka By pass, Blora	-7.14738	111.57496	4	f
+KPRI Primkoparin	Jalan RA Kartini 33, Blora	-7.15985	111.56564	3	a
+Nasi Goreng Spesial	Blora	-7.15903	111.56451	3	f
+Bakso and Mie Ayam Mama	Jl. Randu Blatung, Blora	-7.15998	111.56231	3	f
+Griya Almira Residence	Blora	-7.14780	111.57011	3	
+Wiwid Salon	Perumahan Graha Sentosa, Jl. Seruni No.6 Blok C2, Blora	-7.15075	111.57233	3	
+Cepu Garage Salon Mobil	Blora	-7.15923	111.57597	3	
+Salon Noni	Perumah Puri Permata, Jl. Dumai V No.RT. 6 15, Blora	-7.14218	111.57880	3	

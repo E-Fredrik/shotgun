@@ -1,0 +1,5 @@
+GKMI Winong Pati	Jl. Kol. Sunandar No.20, Pati	-6.74245	111.02515	8	m
+GKMI PATI	Jalan M H Thamrin 1, Pati	-6.75513	111.04391	8	m
+GKMI Efata Malang	Jl. Asahan No.1, Malang Kota	-7.96090	112.63761	7	m
+GKMI Sidoarjo	Sidoarjo	-7.45510	112.70381	6	
+GKMI Surabaya	Jl. Dukuh Kupang Barat XXV No.17-19, Surabaya	-7.28407	112.70912	5	m

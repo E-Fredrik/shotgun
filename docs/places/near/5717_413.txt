@@ -1,0 +1,13 @@
+Masjid Kedawung	Jalan Pondok Nongko, Banyuwangi	-8.26008	114.35294	9	m
+Mts Nurul Iman Sukojati	Desa Sukojati, Banyuwangi	-8.27443	114.35489	8	
+SD Negeri Pondoknongko	depan balai desa pondoknongko kabat banyuwangi	-8.26738	114.35564	8	
+Kali Anggojoyo		-8.27361	114.34305	7	
+Kali Mailang	Banyuwangi	-8.27111	114.34584	7	
+Benih Lele	Benih Lele, Jl. Raya Sukojati, RT.03/RW.02, Banyuwangi	-8.27333	114.35443	7	
+Son Offset - Percetakan Offset Banyuwangi	Banyuwangi	-8.26501	114.35565	7	
+Ayam Geprek Pasar Minggu	Jalan Raya, Banyuwangi	-8.27891	114.35374	6	f
+Pondok Pesantren Miftahul Huda	Pondok Nongko, Banyuwangi	-8.26531	114.35493	5	m
+Pondoknongko Kabat	Banyuwangi	-8.26631	114.35938	5	c
+Waroeng deling	Banyuwangi	-8.26648	114.35638	4	c
+MI Miftahul Huda Pondoknongko	Banyuwangi	-8.26725	114.35474	3	
+TK Khodijah 129 Pondoknongko	Banyuwangi	-8.26686	114.35470	3	

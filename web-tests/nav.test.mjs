@@ -94,3 +94,12 @@ test("GPS lost in a tunnel and found again further on", () => {
   const t = lShape(); t.update(at(0, 100)); const p = t.update(at(200, 500));
   assert.ok(Math.abs(t.along - 700) < 15, String(t.along)); assert.equal(p.step.text, "Turn left onto Jalan B");
 });
+
+test("stops on the way are announced, reached once and passed", () => {
+  const t = new Tracker({ duration: 100, geometry: { coordinates: [at(0, 0), at(0, 500), at(0, 1000)] }, legs: [
+    { steps: [step("depart", "straight", 500), step("arrive", "", 0)] }, { steps: [step("depart", "straight", 500), step("arrive", "", 0)] }] }, ["Bakso Jalil"]);
+  let p = t.update(at(0, 100));
+  assert.equal(p.step.text, "Arrive at Bakso Jalil"); assert.equal(p.reached, null);
+  const reached = []; for (let n = 112; n <= 1000; n += 12) { p = t.update(at(0, n)); if (p.reached) reached.push(p.reached.name); }
+  assert.deepEqual(reached, ["Bakso Jalil"]); assert.equal(p.step.text, "Arrive at your destination");
+});

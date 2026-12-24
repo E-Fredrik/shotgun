@@ -1,0 +1,6 @@
+Pasar Kanor	Jalan Raya Kanor, Bojonegoro	-7.10624	112.01861	9	f
+Criwunk Coffee	Jl. Tambahrejo No.04/RW.03, Bojonegoro	-7.11857	112.01411	8	c
+Ds. Tambakrejo Rengel - Tuban	Tuban	-7.11503	112.00182	7	
+Maganda Rias	Ds.Tambahrejo Kec.Kanor Kab.Bojonegoro	-7.10694	112.01749	5	
+Bank Rakyat Indonesia	Jalan Tambahrejo 83, Kanor	-7.11503	112.01481	4	a
+UPTD Pendidikan Kanor	Jalan, Bojonegoro	-7.10897	112.01666	4	

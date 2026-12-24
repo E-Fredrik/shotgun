@@ -1,0 +1,35 @@
+Nemu Murah Cell	Jl. Raya Perning No.58, Mojokerto Kabupaten	-7.40455	112.47373	9	
+BNI KK Jetis	Jl. Raya Jetis, Mojokerto Kabupaten	-7.40610	112.47335	9	a
+SMP Mojopahit 1 Jetis	Jalan Raya Pasar Jetis, Mojokerto	-7.40467	112.47495	8	
+Puskesmas Jetis	Jl. Raya Jetis No.28, Mojokerto Kabupaten	-7.40465	112.47465	8	h
+Nail2000	Jalan Raya Parengan 8, Mojokerto	-7.40397	112.46143	8	
+Kopi Apung Jetis	Jl. Raya Perempatan Jetis, Mojokerto Kabupaten	-7.40462	112.47335	8	c
+Mitrastudio Pictures	dsn.ketapang, RT.03/RW.09, Mojolebak	-7.41635	112.46494	8	
+Rumah Atribut	Jalan Raya Pasar Jetis 1, Mojokerto	-7.41290	112.47984	8	
+Endymion Screen Printing	Mojokerto Kabupaten	-7.41517	112.47782	8	
+Balai Desa Jetis	Jalan Raya Jetis, Mojokerto Kabupaten	-7.41868	112.46935	8	
+Balai Desa Jetis	Jalan Raya Jetis, Mojokerto Kabupaten	-7.41575	112.47084	8	
+Pac Ansor Jetis	Jetis mojokerto, Mojokerto Kabupaten	-7.40762	112.47346	8	
+Oma Green Park Canggu	Mojokerto Kabupaten	-7.41954	112.46997	7	
+Food Court Jetis Mojokerto	Jetis, Mojokerto, Jawa Timur, Mojokerto Kabupaten	-7.40465	112.47364	7	f
+Ds.Pernıng Dsn.Sıdogede KAGOK Kec.Jetıs Kab.Mojokerto	Mojokerto	-7.41329	112.47955	7	f
+Masjid Jami' Al-Hikmah Jetis	Jl. Raya Jetis No.11, Mojokerto Kabupaten	-7.40656	112.47329	7	m
+PT. Rajawali Citramass	Dusun Sidolegi, Mojokerto Kabupaten	-7.40434	112.47083	7	
+Parkiran Jetis	Jalan Raya Jetis No.Km.43 RT.01/RW.RT.01, Mojokerto Kabupaten	-7.40513	112.47595	7	p
+Klinik EMMA Jetis	Mojokerto Kabupaten	-7.41814	112.47062	7	h
+Lap. Futsal BJPM Jetis	Mojokerto	-7.40423	112.46700	7	
+Bento Balaknem.81 Cake 'n Bakery	Dsn.Gedang Rt.04 Rw.09 Ds.Mlirip Kec.Jetis Kab.Mojokerto, Mojokerto Kabupaten	-7.40762	112.47346	7	f
+klinikemma.jetis	Jalan Raya Jetis 2, Mojokerto	-7.40762	112.47346	6	h
+PT Alam Inrotama	Jl. Raya Jetis KM.43, Mojokerto Kabupaten	-7.40478	112.47626	6	
+PT. Hidup Karya Abadi	jetis, Mojokerto	-7.40483	112.46490	6	
+Taman Kanak-Kanak PKK Jetis	Raya Pecarikan, Jetis, Jetis, Mojokerto Kabupaten	-7.41569	112.47123	6	
+Pondok Pesantren Baitur Rahman	Ds Parengan, Jetis, N/a, Mojokerto Kabupaten	-7.40762	112.47346	5	
+Toko Indah Jaya 1	dsn.sidoduwur ds.parengan kec.jetis, Mojokerto Kabupaten	-7.40762	112.47346	5	
+Warung makan Pak Gufron cab. Dlanggu	Mojokerto	-7.40421	112.47215	5	f
+Mirsa Dekorasi	Jl. Raya Jetis - Wringinanom, Mojokerto, Jawa Timur, Mojokerto Kabupaten	-7.40455	112.46902	5	
+Warung Sa'dulur Bebek Goreng & Rica2	Mojokerto Kabupaten	-7.40510	112.47615	5	f
+Bank Bni Jetis	Jl. Raya Jetis, Mojokerto Kabupaten	-7.40608	112.47324	4	a
+Caffe Hancazz	Ketapang mojolebak, Perning	-7.41631	112.46484	4	c
+Kopi Giras 58	Mojokerto Kabupaten	-7.40453	112.47220	4	c
+Labibah Travel	Mojokerto	-7.40447	112.46726	3	
+Surya Mahakam Agung Chemical	Jalan Mayjen Sungkono 121, Mojokerto Kabupaten	-7.40409	112.46439	3	

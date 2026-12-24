@@ -1,0 +1,10 @@
+KP2KP Purwodadi	Jl. R.Suprapto No.127, Grobogan	-7.09488	110.91338	9	
+KP2KP Rembang	Jl. Pemuda No.45 KM. 2, Rembang	-6.72213	111.34789	9	
+KP2KP Sumenep	Jl. Trunojoyo No.135, Sumenep	-7.01426	113.85828	9	
+KP2KP Trenggalek	Jl. Abdul Rahman Saleh No.8, RW.Tromertan, Trenggalek	-8.04665	111.71424	9	
+KP2KP Negara	Mayor Sugianyar No.11, Jembrana	-8.35607	114.63605	8	
+KP2KP Mojosari	Jl. Gajah Mada No.72, Mojokerto Kabupaten	-7.51401	112.55501	8	
+KP2KP Sragen	Kantor Pelayanan Penyuluhan & Konsultasi Perpajaka, Sragen	-7.43049	111.00723	8	
+KP2KP Lumajang	Jl. Soekarno Hatta (Selatan SPBU Sukodono), Lumajang	-8.11965	113.22815	8	
+KP2KP Bondowoso	Jalan Santawi, Bondowoso	-7.93076	113.82436	8	
+KP2KP Wonogiri	Jalan Mayjen Sutoyo 12, Wonogiri	-7.80267	110.91792	6	

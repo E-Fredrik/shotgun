@@ -1,0 +1,144 @@
+Hotel Yusro Jombang	Jalan Soekarno Hatta 25, Jombang	-7.53699	112.26553	9	
+Terminal Kepuh sari jombang	Kepuhsari Jombang Jatim	-7.53387	112.26126	9	
+SDN Peterongan 2	Jalan Pajaran Timur No. 100, Jombang	-7.53972	112.27302	9	
+Toko Bonde Sumber Makmur	Jl.Jogoroto - Peterongan, Jombang	-7.53940	112.27854	9	f
+Yamaha Sampurna Motor	Jl. Brawijaya No.78, Jombang	-7.53825	112.26923	9	
+Bengkel R4 KAP	Jl. Raya Madiun - Surabaya No.82-111, Jombang	-7.53818	112.26960	9	
+GTZ Servis Handphone dan Laptop	Jl. KH. Romli Tamim Jl. Rejoso No.1c, Jombang	-7.53990	112.27860	9	
+Pasar Peterongan	Jl. Brawijaya, Jombang	-7.53848	112.27687	9	f
+KUA Kecamatan Peterongan	Jalan Brawijaya 88, Jombang	-7.53904	112.27682	9	
+Apotek Q24 Peterongan	Jl. Kol. H. Ismail, Jombang	-7.53815	112.27637	9	h
+Kantor Isuzu	Jl. Brawijaya No.141, Jombang	-7.53833	112.27170	9	
+Ajib Laundry Peterongan	Perum Griya Mancar Permai, Blok F, No.4, Jombang	-7.53257	112.27467	9	
+Masjid At-Ta'miriyah Peterongan	Jl. Brawijaya No.86, Jombang	-7.53951	112.27715	9	m
+Dwi jaya isuzu jombang	Jalan Brawijaya 141, Jombang	-7.53809	112.27216	9	
+Dinas Perhubungan Kabupaten Jombang	Jl. Mastrip No.2, Jombang	-7.53341	112.26099	9	
+Green Water Aquascape Shop	Jalan Raya Mojoagung 21, Jombang	-7.53894	112.27663	9	f
+Bank BRI Unit Peterongan	Jl. Brawijaya, Jombang	-7.53899	112.27670	9	a
+Ayucitra Hijab	Jalan Tembakan Gg 2 Balai Desa Mancar ke Timur 200 meter. De, Jombang	-7.53824	112.27084	9	
+Masjid Roudlotul Muttaqin	Jl. Kol. H. Ismail, Jombang	-7.53541	112.27731	9	m
+Sport Coffee	Jl. Kol. H. Ismail No.4, Jombang	-7.53841	112.27629	9	c
+Puskesmas Peterongan	Jl. Brawijaya No.153, Jombang	-7.53837	112.27261	8	
+Konter Indonet	Jl. Kol. H. Ismail, RT.4/RW.1, Jombang	-7.53548	112.27728	8	
+Gardenville Residence	Jombang	-7.52880	112.26498	8	
+Fakultas Keguruan dan Ilmu Pendidikan Unipdu Jombang	Kompleks PP. Darul 'Ulum Peterongan, Jombang	-7.53940	112.27854	8	
+Warkop Reza	Unnamed Road, Jombang	-7.53683	112.27570	8	c
+Super Galaxy Ponsel	Jl. Kol. H. Ismail Jl. Kaplingan No.24, Jombang	-7.53625	112.27702	8	
+Warung Ijo	Jl. Brawijaya No.223, Jombang	-7.53939	112.27789	8	f
+Jaya Pilar Abadi	61481, Jombang, Indonesia	-7.52057	112.27560	8	
+Mandiri Cell	Jl. Kol. H. Ismail No.76, Jombang	-7.53546	112.27741	8	
+Ponpes Jannaturroichan	dusun gemoldampet, desa ngrandulor, kecamatan peterongan, Jombang	-7.53364	112.27148	8	
+ARIES PUTRA Mandiri	Jalan Brawijaya 110, Jombang	-7.53824	112.27084	8	
+SD Negeri Mancar 01	Mancar, Peterongan, Jombang	-7.53802	112.27089	8	
+Lembaga Psikologi Darul Ulum	Yayasan Pondok Pesantren Darul Ulum Rejoso Peterongan Jomban	-7.53940	112.27854	8	h
+Suzuki Motor R2	JL.Raya Keplaksari No. 60, Jombang	-7.53840	112.26779	8	
+Kepuh Kembeng	Jl. Patriot RT8 RW4, Jombang	-7.52057	112.27560	8	f
+Laundry cak harun	dsn.sunggingan ds.morosunggingan peterongan jombang	-7.52144	112.26765	8	
+Selaras Guest Kost	Kavling pajaran RT 23/03 Mancar - Peterongan, Jombang	-7.53608	112.27290	8	
+Madrasah Tsanawiyah Al Hidayah	Dusun Pagotan, Jombang	-7.53989	112.27792	8	
+Sinar Alam. UD	Jalan Raya Peterongan 74, Jombang	-7.53852	112.27631	8	
+Alun Alun Jombang	Jombang	-7.53796	112.27522	8	
+Vintage Garage Cycles	dsn.mancar barat 02/03 ds.mancar kec.peterongan, Jombang	-7.53679	112.26988	7	
+N' Rose Fashion	Jl. Tembak 1 No.10, RT.10/RW.1, Jombang	-7.53842	112.27813	7	
+Desa budug tugusumberjo Peterongan Jombang	Budug tugusumberjo Peterongan Jombang	-7.53837	112.27113	7	
+Kantor Advokat dan Konsultan Hukum Benny Dwi Ferrianto SH & Partner	Jl. Soekarno - Hatta No.19 A, Jombang	-7.53698	112.26421	7	
+Masjid Al-Muslimin	Jalan Sukarno Hatta, Jombang	-7.53798	112.26437	7	m
+Masjid Peterongan	Jln Raya Brawijaya (Depan Pasar Peterongan), Jombang	-7.53990	112.27852	7	m
+𝐒𝐓𝐀𝐑 𝐌𝐀𝐑𝐊𝐄𝐓	Peterongan Kel., Tugusumberjo, Jombang, Indonesia	-7.53940	112.27854	7	
+STIKes Husada Jombang	Mancar, Jombang	-7.53177	112.27427	7	
+Aries Putra Motor	jl.Raya Brawijaya 110 -112, Peterongan - Jombang	-7.53973	112.27848	7	
+Aries Putra Mandiri PT	Jalan Brawijaya 110, Jombang	-7.53965	112.27852	7	
+Damai Apotik	Jalan Mojoagung 196, Jombang	-7.53836	112.27477	7	h
+Kampung tin peterongan	jl kampung tin ,dsn ngrawe ds morosunggingan kec peterongan 	-7.53940	112.27854	7	
+Horizon Music Studio	Peterongan, Jombang	-7.53872	112.27883	7	
+Bimbel Anak Mandiri Peterongan	Kecamatan Peterongan, Jalan Raya Mojoagung 207, Jombang	-7.53946	112.27393	7	
+Atswa Indonesia	Natura Residence J.03, Jombang	-7.52869	112.26747	7	
+Family Laundry	Dsn:pajaran rt/24 rw003, Jombang	-7.53825	112.27026	7	
+Servis ac jombang jaya teknik	Jl. Kol. H. Ismail No.Gg.04, RT.03/RW.01, Mancar Timur, Manc	-7.53940	112.27854	7	
+BAF Finance Jombang 1	Jalan Soekarno Hatta A/1, Jombang	-7.53796	112.26154	7	
+Natura Residence Kebontemu	Unnamed Road, Jombang	-7.52779	112.26543	7	
+Momoyo Peterongan	Jalan Brawijaya 72, Jombang	-7.53805	112.27364	7	f
+Kalimosodo Metting Room	Jalan Soekarno Hatta 25, Jombang	-7.53699	112.26553	7	
+Gereja Gkjw Kertorejo Ngoro Jombang	Kertorejo Ngoro Jombang	-7.53189	112.27458	7	m
+Dsn Sini,tanjung Gunung,peterongan	Dsn Sini,tanjung Gunung,peterongan, Jombang	-7.53846	112.26960	7	
+Masjid Roudlotul Jannah	Jl. Brawijaya No.139, Jombang	-7.53783	112.27241	7	m
+Rumah Cantik Aura Kayangan	Dusun Mancar Barat, Peterongan, Jombang	-7.53647	112.27120	7	
+Balai Desa Kebontemu	Jombang	-7.52220	112.26019	7	
+Pengobatan Shin She Jombang	Jln Mastrip 27 Jombang	-7.53320	112.26110	7	
+Perumahan Nirwana Greenland Jombang	jl. mastrip, kebontemu, peterongan, jombang	-7.53339	112.26141	7	
+SMP Unggulan Ar Rahmah	Nglawan senden Peterongan, Jombang	-7.53824	112.27084	7	
+Taman Tugu Pesawat Jombang	Jombang	-7.53824	112.27213	6	
+Taman Kebon Ratu	Keplaksari, Peterongan, Jombang	-7.53747	112.26285	6	
+UD. Karya Jati	Jl. Tirta Buana No.12, Jombang	-7.53799	112.26340	6	
+TB. Sumber Urip	Jalan raya Peterongan no 104 Peterongan jombang	-7.53936	112.27776	6	
+perumahan grand sakura	mancar, Peterongan, jombang	-7.53796	112.27641	6	
+isuzujombang.id	Jalan Brawijaya 141, Jombang	-7.53809	112.27216	6	
+Espeve Parfum Mancar Peterongan	Jalan Veteran 10, Jombang	-7.53805	112.27098	6	
+Toko INDAH Peterongan	Jalan Brawijaya No.82 Peterongan Peterongan, Jombang	-7.53914	112.27721	6	
+Tirta Wisata Peterongan	Jalan Soekarno - Hatta Nglungge Keplaksari Kec. Peterongan, Jombang	-7.53829	112.26306	6	
+Masjid Rahmat	barat, Jombang	-7.53629	112.27028	6	m
+Malang Town Square (Malang, East Java)	Jombang	-7.53679	112.26599	6	s
+JPA Rumah roster jombang	jalan raya keplak sari. rt/rw: 03/03 dusun pagotan desa kepl, Jombang	-7.53777	112.26247	6	
+Surya Cafe	Jl. Tembaan, Jombang	-7.53854	112.27832	6	c
+PUTRA ARIES Peterongan Jombang	JL. RAYA PETERONGAN, Jombang	-7.53991	112.27853	6	
+Ayucitra Hijab	Jalan Tembakan Gg 2 Balai Desa Mancar ke Timur 200 meter. De, Jombang	-7.53645	112.27104	6	
+ExcellentCom - Toko Komputer	Jl. Kolonel H. Ismail (Sebelah Barat Pasar Peterongan), Jombang	-7.53821	112.27625	6	
+Bank Mandiri KCP Jombang Peterongan	Jl. Brawijaya No.80, Jombang	-7.53912	112.27702	6	a
+Aura Beauty Care	Jalan Veteran, Mancar Barat, Kec. Peterongan, Kab. Jombang	-7.53226	112.27523	6	
+Jarisakti Group Jawa Timur	JL RAYA KEPLAKSARI NO.60 PETERONGAN, Jombang	-7.53817	112.26785	6	
+Jarisakti Group Jawa Timur	JL RAYA KEPLAKSARI NO.60 PETERONGAN, Jombang	-7.53777	112.26247	6	
+Makam Habib Alwi al Haddad	Jombang	-7.53994	112.27566	6	
+Lanjar Kuning Servis	Jombang	-7.53940	112.27854	6	
+Bimbel Cabaca Desa Bongkot	Jombang	-7.53824	112.27084	6	
+Rx king rx series jombang jawatimur	Jombang peterongan	-7.53824	112.27084	6	
+Yamaha Sampurna Jombang	Jalan Raya Mojoagung 77, Jombang	-7.53802	112.27345	6	
+II PIlar Utama	Jalan Veteran 10, Jombang	-7.53200	112.27466	6	
+Abadi Megah Regency	Peterongan, Jombang, Indonesia	-7.53824	112.27084	5	
+Grand Sakura1	manacar barat, kec. peterongan, Jombang	-7.53375	112.27180	5	
+Bibit Gurameh Peterongan - Irwan Syuhada	Jombang	-7.53940	112.27854	5	
+FazaCom Clinik Laptop Jombang	desa Keplaksari 001/002 Kec. Peterongan, Jombang	-7.53777	112.26247	5	
+Jl. Veteran Mancar No. 7 Peterongan, Jombang	Jl. Veteran Mancar, Peterongan Jombang	-7.53825	112.27422	5	
+Mixed's Drink	Jl. Kol. H. Ismail, Mancar Timur, Mancar, Kec. Peterongan, K	-7.53823	112.27998	5	
+Depot Nikmat	Jombang	-7.53800	112.26388	5	f
+Indah Logistik & Cargo	Jombang	-7.53716	112.26687	5	
+Akademi Kebidanan Husada Jombang	Jombang	-7.53275	112.27548	5	
+Pondok Pesantren Fathul Ulum	Ds Jajar 21, Jombang	-7.53783	112.27887	5	
+Raja Material Bangunan	peterongan jombang	-7.53837	112.27113	5	
+Tugu Pesawat Tirta Wisata	Jalan Soekarno - Hatta, Jombang	-7.53758	112.26329	5	
+Warung Kopi Jombang	Jombang	-7.53840	112.27348	5	c
+DPC PCTA Indonesia Kabupaten Jombang	Jalan Mastrip 37, Jombang	-7.53271	112.26002	5	
+Bisma tes iklan	jl. Mastrip, Kebontemu, Jombang	-7.53339	112.26141	5	
+natura_group	Unnamed Road, Temulawak, Kebontemu, Kec. Peterongan, Jombang	-7.53824	112.27084	5	
+Stroberi Fullday School	Jl. Tembaan Gg. 1 No.44, Jombang	-7.53766	112.27885	5	
+Asrama Hidayatul Qur 'an (Hq)	Jombang	-7.53791	112.27872	5	
+Zhyled Bodykit	Jl. Tirta Buana No.13, Jombang	-7.53946	112.26375	5	
+Yayasan Pendidikan Annur Peterongan	Jl. Mancar Selatan RT 12 RW 01 Dsn. Mancar Timur, Ds, Jombang	-7.53971	112.27406	5	
+Permata Jingga Jombang	Jalan Haji Ismail 45, Jombang	-7.53824	112.27084	4	
+Family Fried Chicken	Jombang	-7.53838	112.27402	4	f
+Av Juice	8f8d857b4ba416c, Jombang	-7.53640	112.27695	4	f
+Salon Erna	Jln.desa No.RT.20, RW.04, Jombang	-7.53363	112.26278	4	
+Monumen Dirgantara	Jl. Mastrip No.1, Jombang	-7.53792	112.26308	4	
+Kios Bu Kartina	8f8d857b405441d, Jombang	-7.52917	112.27620	4	f
+Masjid Baitur Rohim	Jombang	-7.53944	112.27133	4	m
+Bengkel MAJU Bersama	RT.06/RW.03, Jombang	-7.53525	112.26899	4	
+Servis ac jombang	Jombang	-7.52057	112.27560	4	a
+Mie Ayam Krenyeng	Jombang	-7.53147	112.26364	4	f
+Soto Daging Lamongan Pak Cukup	Pasar Peterongan Ruko, Jl. Brawijaya No.03, Jombang	-7.53890	112.27729	4	f
+Warung kopi Pikacu	Jombang	-7.53383	112.27175	4	c
+SMP Patriot Full Day School	Jl. Kol. H. Ismail No.17 A, Jombang	-7.53680	112.27682	4	
+Daleme Pak Koes	Unnamed Road, Jombang	-7.53545	112.27385	4	
+Lesehane Damar	Jl. Mastrip No.63, Jombang	-7.53463	112.26057	4	f
+Berkah jaya teknik Jombang	Jombang	-7.53824	112.27084	4	
+Warung Doa Ibu Yu Legi	Jl. Gerilya No.73, Jombang	-7.53706	112.27309	4	f
+SDN Kebontemu	Kabunan, Kebontemu, Jombang	-7.52298	112.26145	4	
+Kopi Ijo	Jl. H. Ismail, RT.01/RW.01, Jombang	-7.53146	112.27875	4	c
+Hotel Pazia Bojonegoro	Jalan Veteran 74, Jombang	-7.53499	112.27202	4	
+Burger Barbar Jombang	Jalan Haji Ismail 9, Jombang	-7.53788	112.27654	3	f
+Filosofi Kopi	Jombang	-7.53702	112.27136	3	c
+M Raya Optik	Jl. Brawijaya Ruko No. 7, Jombang	-7.53921	112.27809	3	
+Honda Aries Putra Motor	Jalan Raya Peterongan, Jombang	-7.53823	112.27532	3	
+Hikmah Bordir Collection	JL Pasar Wisata No.6 Blok D3, Jombang	-7.53732	112.26410	3	
+rull audio jombang	Jl. Brawijaya, Jombang	-7.53830	112.27381	3	p
+Andy and Nita Salon	Jl. Gerilya No.21, Jombang	-7.53739	112.27473	3	
+Warunge Mbak Zul	Jln.desa No.RT.20, RT.20/RW.04, Jombang	-7.53426	112.26270	3	c
+Jadimulyo. PO	JL. Brigadir Jenderal Kertarto, Peterongan, Terminal Loket B, Jombang	-7.53341	112.26101	3	

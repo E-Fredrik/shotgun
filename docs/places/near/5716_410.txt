@@ -1,0 +1,58 @@
+Jukung Resto	Jl. Kemiren, Banyuwangi	-8.21063	114.33232	9	f
+Demen Savage Barber and Cafe	Jl. Anggrek No.104, Banyuwangi	-8.20223	114.33640	9	
+Klinik Firdaus	Jl. Raya Licin No.36, Banyuwangi	-8.21586	114.33642	9	
+Dakon Resto Banyuwangi	Jl. Raya Lijen, Banyuwangi	-8.21651	114.32514	9	f
+Rupan Homestay, Resto & Cafe	Lingk. Pancoran, Kel. Banjarsari, Banyuwangi	-8.21818	114.32781	9	
+Kampoeng Osing Guesthouse and Resto	Jl Kemiren no 9, Kel.Banjarsari - Kec. Glagah, Banyuwangi, (	-8.21303	114.33864	9	f
+Rumah Sirih SPA Banyuwangi	Jalan Raya Lijen 129, Banyuwangi	-8.21607	114.33009	9	
+KOLAMkita ponds and resto	Banjarsari - Glagah, Banyuwangi	-8.21392	114.33936	9	f
+Warung Kemiren	Jalan Kemiren 170, Banyuwangi	-8.20608	114.32573	9	c
+Sahid Osing Kemiren Banyuwangi	Jalan Jambesari Desa Kemiren, Banyuwangi	-8.20266	114.32029	9	
+Seaman Coffee	Jl. Desa Concrong No.100X, Banyuwangi	-8.20563	114.33218	9	c
+Nidom Coffee Station	Jalan Kemiren Glagah, Banyuwangi	-8.21066	114.33268	9	c
+SMK N 1 Glagah	Jalan Kuntulan 1, Banyuwangi	-8.21328	114.33965	9	
+Kemiren Banyuwangi	Jl. Perkebunan Kalibendo no. 238 Kec. Glagah, Banyuwangi	-8.20903	114.33241	9	
+Warung Sapu Jagad	Unnamed Road, Banyuwangi	-8.20556	114.32501	9	f
+Albi Cell	Lingkungan gunungsari rt02 rw01, kelurahan, Banyuwangi	-8.21635	114.33342	9	
+SD Negeri Olehsari	Jl. Raya Lijen, Banyuwangi	-8.21591	114.32291	9	
+Fortuna Tembakon	8f8da2cac661ca4, Banyuwangi	-8.21597	114.33058	9	f
+Pascamp Park	Cawan Paspan Glagah Banyuwangi	-8.21197	114.33591	9	
+Desa Adat Osing Kemiren	Jalan Kemiren Dusun Kedaleman Kemiren Glagah, Banyuwangi	-8.20547	114.32249	9	
+SD Negeri 01 Boyolangu	Jalan Mawar, Boyolangu - Giri, Banyuwangi	-8.20511	114.33629	9	
+Plataran Omah	Jl. Raya Lijen, Banyuwangi	-8.21596	114.32018	8	c
+Desa Kemiren	Kemiren, Glagah, Banyuwangi	-8.20523	114.32092	8	
+Suku Osing	Desa Wisata Adat Osing Kemiren Kecamatan Glagah, Banyuwangi	-8.21665	114.32004	8	
+Desa Wisata Osing	Dusun Krajan Desa Kemiren Kecamatan Glagah Kabupaten Banyuwa	-8.20419	114.32040	7	
+Gulali Cafe & Resto	Jalan Raya Lijen 242, Banyuwangi	-8.21642	114.32365	7	c
+Abi Bawang Banjarsari	Jalan Banjarsari, Dusun Watu Ulo, Rejosari, Kec. Glagah, Kab, Kecamatan Glagah	-8.21348	114.33949	7	f
+Oku Guest House & Resto	kemiren, Kecamatan Glagah	-8.21199	114.33540	7	
+Wisata Osing (Kali Kotak)	Jl. Jambesari, Banyuwangi	-8.20445	114.33118	7	
+Krakatau Coffee & Bakery	Dusun Kedaleman, Kecamatan Glagah	-8.20621	114.32600	7	c
+AFC Arraihan Fried Chicken Banyuwangi	Jalan Widuri 47, Banyuwangi	-8.21309	114.33968	7	f
+Kali Guliang	Banyuwangi	-8.20722	114.33362	7	
+Leady Elektronik Service	Banyuwangi	-8.20493	114.33619	7	
+Balai Kelurahan Banjarsari	Jl. Banjarsari, Banyuwangi	-8.21333	114.33918	7	
+Teduh Resto	Jl. Banjarsari No.9, Banyuwangi	-8.21378	114.33925	7	f
+Hoppy Garden	Banjarsari, Glagah, Banyuwangi	-8.21602	114.33027	6	
+Kali Bendo Waterfall	Banyuwangi	-8.20808	114.33417	6	
+Masjid Al Hikmah	Banjarsari, Glagah, Banyuwangi	-8.21593	114.33749	6	m
+Mie Bakso Cak Agus Purwoharjo	Jalan Jaksa Agung Suprapto, Banyuwangi	-8.21574	114.33704	6	f
+Villa Bambu Family	Unnamed Road, Banyuwangi	-8.21903	114.32268	6	
+WinS Studio Senam	Jalan Raya Lijen 28, Banyuwangi	-8.21533	114.33723	6	
+Safinda Banjarsari	Jl. Kemiren, Banyuwangi	-8.21254	114.33765	6	
+Kuliner Olehsari	Unnamed Road, Banyuwangi	-8.21512	114.32320	5	f
+SPBU Olehsari	Dusun Joyosari Olehsari Glagah, Banyuwangi	-8.21655	114.32436	5	g
+Apotek Kirana	jl Rejosari dusun krajan Rt02/Rw01 Glagah Banyuwangi	-8.21194	114.33597	5	
+Junior High School 2 Genteng	Jalan Anggrek, Banyuwangi	-8.20246	114.33685	5	
+Kopdaran SSFC BWI	Jalan Ahmad Yani 96, Banyuwangi	-8.20094	114.33279	5	
+Genta Bawana Sakti PT Radio	Jalan Puncak Lijen 88, Banyuwangi	-8.21601	114.33146	5	
+Warung Semanggi	Jalan Raya Lijen, Banyuwangi	-8.21606	114.33646	5	f
+Kopi Jaran Goyang, Kemiren	Kemiren, Kec. Glagah, Kab.Banyuwangi	-8.20877	114.32988	5	c
+Tugu Patung barong	Jl. Banjarsari No.25, Banyuwangi	-8.21306	114.33951	4	
+Ijen Coffee Break	Jalan Raya Lijen 92, Banyuwangi	-8.21597	114.33089	3	
+Ijen Landscape | Ijen & Bromo Tour Operator	Raya Jl. Raya Lijen No.30, Banyuwangi	-8.21584	114.33705	3	
+Fay Biro Jasa	Banyuwangi	-8.21552	114.32642	3	
+Makam eyang buyut cili	Banyuwangi	-8.20856	114.32245	3	m
+Griya Homestay Kemiren	Jl. Jambesari, RT.2/RW.2, Banyuwangi	-8.20237	114.32110	3	
+Radio GBS	Jl. Raya Lijen No.88, Banyuwangi	-8.21610	114.33120	3	
+Ijen Jeep Adventure	Jalan Raya Lijen 22, Banyuwangi	-8.21567	114.33759	3	

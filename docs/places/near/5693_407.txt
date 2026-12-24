@@ -1,0 +1,6 @@
+Stasiun Ledokombo	Jember	-8.14059	113.87563	8	
+Stasiun Ledokombo	Ledokombo	-8.14100	113.87508	8	
+Village Hall Sumberlesung	Jalan Stasiun, Jember	-8.14134	113.87070	6	
+Pasar Lumpur	Jember	-8.14690	113.86743	5	c
+Alfia DRW Skincare	Unnamed Road, Jember	-8.14586	113.87965	5	
+Kerajinan Manik-Manik Kaca Antik	dusun:onjur .desa:sumber lesung .kec:Ledokombo .kab:Jember. 	-8.15109	113.86300	4	

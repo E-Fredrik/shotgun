@@ -1,0 +1,6 @@
+Assa Frozen Food Talok	Unnamed Road, Talok	-7.58956	112.46687	8	f
+Gondang	jln raya gondang, Mojokerto	-7.58701	112.47363	8	
+Warkop Ndeso Talok	Unnamed Road, Talok	-7.58952	112.46649	6	c
+Musholla Waqof Nurul Jannah	Mojokerto Kabupaten	-7.58492	112.47404	5	m
+Kedai Lumintu Dlanggu	Dsn Jani, RT.04/RW.03, Mojokerto Kabupaten	-7.58454	112.47557	3	c
+Warkop Mas Anggara	Sukoasri, Sukosari, Mojokerto Kabupaten	-7.59653	112.47808	3	c

@@ -1,0 +1,68 @@
+SMK Negeri 2 Bangkalan	Area Sawah, Jl. Halim Perdana Kusuma Bangkalan RT 01 %2F RW 	-7.04746	112.75430	9	
+SMKS Ibnu Cholil	Jl. Halim Perdana Kusuma No.9, Bangkalan	-7.04961	112.74521	9	
+Bangkalan Plaza	Jl. Halim Perdana Kusuma, Bangkalan	-7.05042	112.74366	9	s
+Sentra Undangan	Jl. Raya Teuku Umar, Bangkalan	-7.04007	112.74023	9	
+Madju Makmur	Jalan Teuku Umar 23, Bangkalan	-7.04232	112.74026	9	
+Hypermart Bangkalan	Jl. Halim Perdana Kusuma, Bangkalan	-7.05035	112.74352	9	f
+Alatab Tour & Travel	Jl. Halim Perdana Kusuma No.8, Bangkalan	-7.04982	112.74335	9	
+Jasa Cuci Sepatu | Bangkalan	Jalan Teuku Umar 23, Bangkalan	-7.04232	112.74026	9	
+Travel Umroh CS Asia	Jalan Halim Perdanakusuma 15, Bangkalan	-7.05000	112.74726	9	
+Matahari Department Store Bangkalan Plaza	Bangkalan Plaza, Jl. Halim Perdana Kusuma Lt. 2	-7.05087	112.74356	9	
+Raja Wedding	Blok D No. 32, Bangkalan	-7.04339	112.75740	9	
+Dapur Navia	Perum Permata Indah Blok I/19 Mlajah No. Telp, Bangkalan	-7.04618	112.74047	9	f
+PT. Utama Sejahtera Nusantara	Perumahan Griya Utama 14, Bangkalan	-7.04418	112.75628	9	h
+Sablon Kaos	Perum Pondok Halim 2 Blok E3 No 14, Bangkalan	-7.04171	112.75682	8	
+Shafa Indah Autowash	Jl. Halim Perdana Kusuma No.15, Bangkalan	-7.05000	112.74715	8	
+Masjid Keong Emas Bangkalan	Jalan Nilam 15, Bangkalan	-7.04793	112.74863	8	m
+Toko Bangunan UD Madju Makmur	Jl. Raya Teuku Umar No.23, Bangkalan	-7.04035	112.74005	8	
+Badan Pusat Statistik Kabupaten Bangkalan	Jl. Halim Perdana Kusuma No.5, Bangkalan	-7.04973	112.74060	8	
+Omah Santigi Bangkalan	Perum IMC Blok AB no 19, Bangkalan	-7.04750	112.74046	8	
+Masjid Keong Emas Bangkalan	Perumahan Cendana 4, Bangkalan	-7.04925	112.74097	8	m
+As Salam School Bangkalan	Jl Halim Perdanakusuma, Perumahan Nilam Bangkalan Indah, Mla	-7.04635	112.74353	8	
+As Salam School Bangkalan	Jl Halim Perdanakusuma, Perumahan Nilam Bangkalan Indah, Mla	-7.05044	112.74364	8	
+Dinas Peternakan Bangkalan	dinas peternakan, Bangkalan	-7.04963	112.74197	8	
+Toko mebel ekonomi	Jalan Raya Teuku Umar 18e, Bangkalan	-7.04023	112.74052	8	
+KLINIKITA KHAYANGAN	Ruko Khayangan Residence Blok RB-02, Area Sawah, Burneh, Kec, Kabupaten Bangkalan	-7.04979	112.74476	8	
+Pasar Bangkalan	Jalan RE Martadinata, Bangkalan	-7.05092	112.74207	8	
+Batik Maduratna	Graha Maduratna, Jl. Halim Perdana Kusuma, Bangkalan	-7.04995	112.74638	8	
+MTs Hidayatun Nasyiin Kampao Blega	Jl. KH. Mukhlis Nawawi No. 30 Desa Kampao, Kec. Blega, Kab. 	-7.04738	112.74045	8	
+Aszeel Komputer	Bangkalan	-7.04961	112.74380	8	
+distro_bangkalann_1	distro bangkalan 1	-7.04984	112.74232	7	
+PT NIAGATAMA RAHARJA	Jalan Halim Perdana Kusuma No 17, Socah	-7.04994	112.75061	7	
+Sablon & Konveksi	Unnamed Road, Bangkalan	-7.04953	112.74626	7	
+Smkn 2 Bangkalan	JL. HALIM PERDANA KUSUMA, Bangkalan	-7.04790	112.75510	7	
+Batu Layar Resto & Art gallery	Jl. Kini Balu, Tajasah, Mertajasah, Kec. Bangkalan, Kabupate	-7.04713	112.74646	7	f
+Perum IMC bangkalan	Blok MC/MA 23, Bangkalan	-7.04843	112.74175	7	
+Nagata Motor	Bangkalan	-7.04994	112.74522	7	
+CV Anugerah Citra Persada	Jl. Halim Perdana Kusuma, Bangkalan	-7.04764	112.75568	7	
+Bengkel Las Ud Madu Jaya	Jl. Halim perdana kusuma kmp bungsang, Bangkalan	-7.04994	112.74522	7	
+Aqso Residence	Jl Halim Perdanakusuma, Bangkalan	-7.04855	112.74455	6	
+Perumahan Nilam Bangkalan Indah	Jl. Halim Perdana Kusuma, Bangkalan	-7.04990	112.74396	6	
+SD As Salam Bangkalan	Perum Nilam, Jl. Halim Perdana Kusuma, Bangkalan	-7.04593	112.74346	6	
+Pemasaran Perumahan Pondok Halim 2 " PT.Aneka Karya Grup"	Jln.Halim Perdana Kusuma Mlajah Bangkalan	-7.04995	112.74638	6	
+TK Negeri Pembina	Bangkalan	-7.04853	112.74425	6	
+Wuling Surabaya	Bangkalan Plaza Lantai 1 Jl. Halim Perdana Kusuma	-7.05044	112.74364	6	
+Pondok Pesantren Ibnu Cholil	Jl. Halim Perdana Kusuma No.9, Bangkalan	-7.04956	112.74522	5	
+Sejati Barber Shop	Jl. Halim Perdana Kusuma No.5, Bangkalan	-7.04981	112.74067	5	
+First Cafe and Resto	Jl. Halim Perdana Kusuma No.15, Bangkalan	-7.04986	112.74713	5	f
+Ari Jaya Elektronik	Pasar baru Ki Lemah Duwur Los 1A No. 3A, Jl Halim Perdana Ku, Bangkalan	-7.04988	112.74352	5	
+Hikmah Laundry	perum permata indah, blok R6, RT.03 rw05/RW.Wr 08, Bangkalan	-7.04697	112.74138	5	
+Toko Batik Merdeka Marlena	Jl. Halim perdana kusuma, Bangkalan	-7.04995	112.74638	5	
+Mocco Donuts	BanPlaz, Bangkalan	-7.04988	112.74351	5	f
+Dm_house cafe	Jl.Halim Perdana Kusuma, Burneh, Khayangan Residence, Kec. B	-7.04995	112.74638	5	c
+Dpasar ngopi n santai	Jl halim perdana kusuma, Bangkalan	-7.04994	112.74522	5	c
+Polo Great Tour and Travel	Perum Nilam Blok AA1, RW.No: 10, Bangkalan	-7.04727	112.74370	5	
+Khayangan Residence	jl halim perdana kusuma, Bangkalan	-7.04855	112.74455	5	
+MAS Property Agent	Jl. Halim Perdana Kusuma Bangkalan Madura	-7.04994	112.74522	5	
+Pondok Halim 1	Bangkalan	-7.04598	112.75813	5	
+Bengkel Nglatech Retro Racing	Jl. Raya Teuku Umar No.22, Bangkalan	-7.04007	112.74009	5	
+Wound Center Madura	Jl. Perumahan Griya Utama No.4 Blok J, Bangkalan	-7.04432	112.75630	4	
+Pasar Tradisional Bangkalan	Jl. Halim Perdana Kusuma, Bangkalan	-7.05026	112.74220	4	f
+PAUD Pelita Hati	Perum Pondok Halim 2, Bangkalan	-7.04089	112.75681	4	
+TRK	Jalan Soekarno Hatta, Bangkalan	-7.04404	112.74056	4	
+Zahra Autopro	Jl. Halim Perdana Kusuma, Bangkalan	-7.04733	112.75567	4	
+Graha Permata Bangkalan	Jalan Halim Perdanakusuma 7, Bangkalan	-7.04983	112.74165	4	
+Terbul Arudam	Pondok Halim 2 No.10 blok C, Bangkalan	-7.04278	112.75957	4	f
+SPO Oriflame 1666 Bangkalan	Pondok Halim 2 No.F3/11, Bangkalan	-7.04200	112.75675	3	
+Raisha Y. W	Perumahan Griya Utama 7, Bangkalan	-7.04217	112.75471	3	
+Muhammad Syahreza Abayomi Whardana-yomi	Perumahan Griya Utama 7, Bangkalan	-7.04217	112.75471	3	

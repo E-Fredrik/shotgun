@@ -1,0 +1,1605 @@
+Shell	Jalan Kalijudan, Surabaya	-7.26192	112.77433	9	g
+Bonnet Hotel Surabaya	Jl. Manyar Kertoarjo V No.62, Surabaya	-7.27903	112.76535	9	
+Starbucks	Jalan Manyar Kertoarjo No. 33 A 33 B, Surabaya	-7.27981	112.76736	9	c
+Evolve Fitness Idn	Jalan Menur 2 63, Surabaya	-7.27495	112.76077	9	
+Warung Ikan Cak Yu	Jl. Dharmahusada No.173, Surabaya	-7.26675	112.76989	9	f
+Cahaya Diagnostic Centre	Jl. Dharmahusada Utara Blok G-J No.36-38, Surabaya	-7.26463	112.77232	9	
+Uniqlo	Galaxy Mall, Jl. Dharmahusada Indah Timur No.35-37 Lt 1F, Surabaya	-7.27646	112.77984	9	
+MaxOne Hotel Dharmahusada	Jalan Dharma Husada 189, Surabaya	-7.26740	112.77110	9	
+Zoom Hotel Dharmahusada	Jl. Dharmahusada No.188 A-3, Surabaya	-7.26867	112.77333	9	
+Apotek Mitra Medicare	Jl. Dharmahusada Utara Blok G-J No.36-38, Surabaya	-7.26461	112.77234	9	h
+New Royal Restaurant	Jl. Manyar Kertoarjo No.39-41, Surabaya	-7.27979	112.76781	9	f
+Evora Hotel	Jl. Raya Menur No.18-20, Surabaya	-7.27609	112.76226	9	
+Domino's Pizza	Jalan Manyar Kertoarjo 10, Surabaya	-7.27961	112.76268	9	f
+Madame Chang Manyar	Jl. Manyar Kertoarjo No.43 7, Surabaya	-7.27987	112.76810	9	f
+McDonald's	Raya Manyar Kertoarjo no 15, Surabaya	-7.27948	112.76532	9	f
+Mobile Phone Shop Menur	Jl. Raya Menur No.2A, Surabaya	-7.27471	112.76228	9	
+Bebini Gelati	Jalan Dharmahusada 183-185, Surabaya	-7.26707	112.77060	9	f
+HKBP Manyar Ressort	Jl. Manyar Kertoarjo IV No.2, RT.007/RW.11, Surabaya	-7.27730	112.76524	9	m
+BFIT Fitness Center	no 43-43a, Jl. Raya Dharma Husada Indah No.43, Surabaya	-7.27237	112.77361	9	
+Percent BLACK	Jalan Dharma Husada 189, Surabaya	-7.26722	112.77068	9	c
+PenitipanAnak Masha Surabaya	Jalan Mojo Kidul 126, Surabaya	-7.26894	112.77087	9	
+Warung Leko	Jl. Manyar Kertoarjo V No.9, Surabaya	-7.27752	112.76598	9	f
+Bonnet Supermarket	Jl. Manyar Kertoarjo V No.62, Surabaya	-7.27894	112.76538	9	f
+Depot Bu Indra	Jl. Dharmahusada No.154, Surabaya	-7.26777	112.77083	9	f
+Karmenseve Coffee Shop	Jl. Karang Menjangan V No.8, Surabaya	-7.27044	112.76094	9	c
+Super Indo	Jl. Dharma Husada No. 191 Surabaya	-7.26755	112.77151	9	f
+Surabaya Skin Centre	Jl. Prof. DR. Moestopo No.175, Surabaya	-7.26683	112.77006	9	
+FRIAmart	Jl. Raya Menur No.19, Surabaya	-7.27587	112.76249	9	
+GRII Kertajaya Surabaya | Surabaya	Jl. Kertajaya Indah II/ 3 F-628, Surabaya	-7.27813	112.77354	9	
+Denthaus Dental Care	Jalan Raya Menur 11, Surabaya	-7.27760	112.76234	9	h
+Fotocopy Pandawa Kalijudan	Jl. Kalijudan No.36, Surabaya	-7.26042	112.77469	9	
+Tahu Telor Pak Jayen	Jalan Raya Dharma Husada Indah 2, Surabaya	-7.27213	112.77378	9	f
+Apple Service Surabaya	Jalan Raya Menur 2c, Surabaya	-7.27503	112.76231	9	
+Wapo Resto	Jl. Airlangga No.43, Surabaya	-7.27057	112.76031	9	f
+Pesantren Griya Madani Indonesia	Jl. Karang menjangan 110 Airlangga Gubeng, Surabaya	-7.27411	112.76203	9	
+Klinik Utama Dharmahusada Premier	Jl. Raya Dharma Husada Indah No.26, Surabaya	-7.27110	112.77343	9	h
+Jasmin Japanese Language Course	Jalan Kalidami 14, Surabaya	-7.27482	112.76369	9	
+Rukun Makmur	Jl. Kertajaya No.185a, Surabaya	-7.27906	112.76169	9	
+Alfafa Salon and Spa Muslimah	Jl. Raya Menur No.29D, Surabaya	-7.27760	112.76247	9	
+Balai Besar POM di Surabaya	Jalan Karang Menjangan 20, Surabaya	-7.26876	112.76040	9	
+Liu Fu Porridge and Chinese Resto	Jalan Manyar Kertoarjo 5, Surabaya	-7.27923	112.76571	9	f
+CV Mitra Duta Elektrindo	Jl. Kedung Tarukan Baru I A No.9, Surabaya	-7.26615	112.76229	9	
+Pizza Hut Restoran	Jalan Raya Jl. Manyar Kertoarjo No.21, Surabaya	-7.27968	112.76638	9	f
+SD Katolik Santa Theresia 2 Surabaya	Jl. Kalijudan No.25-33, Kalijudan, Kec. Mulyorejo, Surabaya,, Kota Surabaya	-7.26140	112.77438	9	
+Havanna Reflexology	Jl. Manyar Kertoarjo V No.30 002, Surabaya	-7.27794	112.76564	9	
+Nugraha Homestay	Jalan Kedung Pengkol VI 5, Surabaya	-7.26347	112.76466	9	
+SMK 45 Surabaya	Jalan Jojoran I 46, Surabaya	-7.27261	112.76426	9	
+Uncle W Kitchen Greenery	Jl. Dharmahusada Indah I Blok C-46 No.36, RT.001/RW.09, Surabaya	-7.27240	112.77670	9	f
+Bamsae Surabaya	Jalan Manyar Kertoarjo 3 55, Surabaya	-7.27988	112.76894	9	f
+Bon Ami	Jl. Manyar Kertoarjo V No.17, Surabaya	-7.27764	112.76592	9	f
+Miami Elektronik	Jl. Kertajaya No.230, Surabaya	-7.27929	112.76077	9	
+Atlas Sports Club	Jl. Dharmahusada Indah Barat III No.64-66, Surabaya	-7.27414	112.77106	9	
+Ranch Cafe	Galaxy Mall, Surabaya	-7.27674	112.77940	9	f
+OMDC Dental Clinic Surabaya	Jalan Dharmahusada Indah Barat Blok Aa 212, Surabaya	-7.27685	112.77048	9	h
+Lombok Idjo	Jalan Raya Menur 42, Surabaya	-7.27866	112.76197	9	f
+Siam Family Reflexology	Jl. Dharmahusada, Surabaya	-7.26629	112.76595	9	
+Toko Valian	Jl. Manyar Tegal No.54 A, Surabaya	-7.27786	112.77953	9	f
+JM Bridal & Salon	Jl. Manyar Kertoarjo V No.7, Surabaya	-7.27737	112.76597	9	
+Eterna Medica	Jl. Raya Dharma Husada Indah Jl. Dharmahusada No.192 A-5, Surabaya	-7.26860	112.77369	9	h
+Kopi Kenangan	Jl. Manyar Kertoarjo No.33, Surabaya	-7.27985	112.76746	9	c
+Warkop Ramonez	Jl. Raya Menur No.22-24, Surabaya	-7.27726	112.76224	9	c
+Puskesmas Mojo Surabaya	Mojo Klanggru Wetan II No.11, Surabaya	-7.27073	112.77086	9	
+Dong Fang Resto	Jalan Manyar Kertoarjo 4 15, Surabaya	-7.27857	112.76501	9	f
+Oxxo	Jl. Kertajaya No.159, Surabaya	-7.27875	112.76006	9	
+Mie Gacoan	Jalan Dharma Husada Indah Barat III 64, Surabaya	-7.27034	112.77246	9	f
+Boncafe Manyar Kertoarjo	Jl. Manyar Kertoarjo V No.1, RW.5, Surabaya	-7.27731	112.76594	9	c
+PT. Putera Adhi Perkasa	Villa, Jl. Kalijudan Indah No.40 Blok. J, Surabaya	-7.26084	112.77775	9	
+Fahreza Frozen Food	Jl. Kalikepiting No.49-B, Surabaya	-7.26278	112.76663	9	f
+Masjid Pemuda Konsholat	Kalikepiting 2, Surabaya	-7.26113	112.76743	9	m
+Thirty3Brew Dharmahusada	Jl. Dharmahusada Indah II No.175 Blk C, Surabaya	-7.27447	112.77549	9	c
+Pizza Hut Delivery	Ruko Twenty One, Jl. Dharmahusada E No.115, Surabaya	-7.26573	112.76491	9	f
+Soto Tapak Siring	Jl. Dharmahusada No.14C, Surabaya	-7.26577	112.76387	9	f
+UD. Maju Graha Hardware	Kali kepiting 85-85a-87-89-101, Surabaya	-7.26297	112.76832	9	
+Graha Ara Homestay Syariah	Kedung Pengkol Gg. III No.6, Surabaya	-7.26551	112.76410	9	
+Rumabray.sub	Jl. Kalijudan Indah VIII No.2 Blok G, RT.002/RW.02, Surabaya	-7.26349	112.77951	9	c
+Ikan Bakar Cianjur	Jalan Manyar Kertoarjo V 48, Surabaya	-7.27829	112.76556	9	f
+IT Shop Online Surabaya	Jl. Dharmahusada no. 223, Surabaya City	-7.26814	112.77391	9	
+Swalayan Remaja	Jl. Dharmahusada No.66, RT.011/RW.005, Surabaya	-7.26606	112.76512	9	f
+HSBC	Jalan Raya Rangkut, Indonesia, Surabaya	-7.27978	112.76760	9	a
+Ayam Goreng President	blog no49, Jl. Manyar Kertoarjo V, Surabaya	-7.27862	112.76581	9	f
+Flores Classical Ballet School	Jalan Mojo Klangru Kidul 5, Surabaya	-7.26942	112.77033	9	
+Zangrandi Grande	Jalan Dharma Husada 38, Surabaya	-7.26572	112.76338	9	f
+Waron Hospital	Jl. Menur No. 68, Kota Surabaya	-7.26381	112.77131	9	
+Rokoko Manyar	Jl. Manyar Kertoarjo No.6, RT.001/RW.01, Surabaya	-7.27959	112.76242	9	c
+Skycave Bar and Lounge	Jl. Dharmahusada No.189, Surabaya	-7.26747	112.77110	9	
+Bothok Telur Asin & OBG	Jl. Jojoran V Timur Blk. B No.mer 03, Surabaya	-7.27405	112.76571	9	f
+Lunar Garment	Jl. Karang Menur I No.2, RT.006/RW.07, Surabaya	-7.27462	112.76010	9	
+Wisma Airlangga	Jl. Mulyorejo Tengah No.65, Surabaya	-7.26767	112.77847	9	
+Bali Prima Travel	Jl. Karang Menjangan No.92, Surabaya	-7.27291	112.76151	9	
+OCBC Premium Guest House	Jl. Manyar Kertoarjo No.61, Surabaya	-7.27999	112.76938	9	a
+Sekeping Laundry - Self Service & Drop Off - Kalidami	Jl. Kalidami No.44A, Surabaya	-7.27516	112.76462	9	
+Pentol Pak Sam Frozen	Jl. Kalidami Gg. VB No.35, Surabaya	-7.27672	112.76460	9	
+Lily Mango	Jl. Manyar Kertoarjo VI No.59, Surabaya	-7.27937	112.77062	9	f
+Sate Gule Cak Wit	Jl. Karang Menjangan No.61, Surabaya	-7.26901	112.76089	9	f
+Nation Star Academy	Jl. Dharma Husada Indah Barat VI No.1, Surabaya	-7.27620	112.77128	9	
+apollo billiard and cafe	Jl. Raya Menur No.34F, Surabaya	-7.27699	112.76192	9	c
+Graha melinda	Jalan Dharma Husada Indah Utara I 7, Surabaya	-7.27020	112.77724	9	
+Movva Pilates Studio	Jl. Dharmahusada Indah I No.16C, Surabaya	-7.27217	112.77515	9	
+Masjid NurHidayah	Jl. Manyar Tegal, Surabaya	-7.27795	112.77895	9	m
+Daytopia Beauty - Toko Kecantikan dan Kosmetik: Skincare, Hair Care & 	Jl. Dharmahusada Utara No.40, Surabaya	-7.26412	112.77248	9	
+Center Jaya Railing	Jalan Mojo Klangru Kidul, Surabaya	-7.26940	112.76839	9	
+Central Media	Jl. Karang Menjangan No.14, Surabaya	-7.26778	112.76068	9	
+Panji Perkasa Perdana Motor II	Jalan Manyar Kertoarjo 48, Surabaya	-7.27948	112.76643	9	
+Dunkin' Donuts	Jl. Prof. DR. Moestopo No.121, Surabaya	-7.26693	112.76819	9	f
+Pangsit suroboyo	Jl. Jojoran I No.88, Surabaya	-7.27293	112.76711	9	f
+SUN Education Group - IELTS & Konsultan Pendidikan Luar Negeri di Sura	Jl. Dharmahusada No. 141 Surabaya, Jawa Timur 60285, Mojo, G, Kota Surabaya	-7.26606	112.76673	9	
+Suzanna Baby Shop	Jl. Kertajaya No.163-165, Surabaya	-7.27885	112.76028	9	
+Cake Shop Ny Yasin Zein	Jl. Dharmahusada Indah Utara I No.25 Blok B 44, Surabaya	-7.27006	112.77592	9	f
+Foye Bistro	Jalan Dharma Husada 122, Surabaya	-7.26708	112.76899	9	f
+Inti Perdana Airconditioner	Jl. Manyar Kertoarjo No.8, Surabaya	-7.27965	112.76259	9	
+Bon Ami Bakery	Jl. Dharmahusada Indah I Blok B-154 No.1/19, RT.002/RW.08, Surabaya	-7.27173	112.77544	9	f
+Masjid Maulani Dahlan	Jl. Mojo III No.9, Surabaya	-7.27053	112.76492	9	m
+Surabaya Patata	Jl. Dharmahusada No.187, Surabaya	-7.26735	112.77087	9	f
+Haewoo	Jl. Dharmahusada Indah I No.45, RT.001/RW.09, Surabaya	-7.27253	112.77367	9	f
+Depot Gudeg Bu Harnik	Jl. Dharmahusada No.112, Surabaya	-7.26668	112.76806	9	f
+SMP Muhammadiyah 9 Surabaya	Jalan Jojoran I 50, Surabaya	-7.27261	112.76465	9	
+Joan Jeannet Bridal and Beauty	Jl. Dharma Indah Regency No.Blok A5, Surabaya	-7.27350	112.76957	9	
+El Diablo skinart	Jl. Manyar Kertoarjo XIII No.23, Surabaya	-7.27806	112.76466	9	
+Penginapan Darma	Jalan Dharmahusada 1 25, Surabaya	-7.26438	112.76098	9	
+Warung Bu Kris	Jl. Manyar Kertoarjo IV No.23, Surabaya	-7.27770	112.76534	9	f
+Halalmart Bc Hni Surabaya 2	Jl. Jojoran I No.146, Surabaya	-7.27352	112.76973	9	
+Sushi Goro	Jl. Manyar Kertoarjo IV No.25, Surabaya	-7.27776	112.76535	9	f
+Mechanix Bike Kustomizer	Jalan Kali Kepiting 157, Surabaya	-7.26354	112.77447	9	
+Toko Obat Kendjeran II	Jl. Dharmahusada No.58, Surabaya	-7.26601	112.76437	9	h
+Miftachus Sunnah	Jalan Kedung Tarukan 100, Surabaya	-7.26190	112.76164	9	
+Gramedia Asri Media PT	Jalan Manyar Kertoarjo 16, Surabaya	-7.27998	112.76913	9	
+Ayam Kremes dan Bakso ISI	Jl. Karang Menjangan No.78, RT.001/RW.08, Surabaya	-7.27204	112.76109	9	f
+Tasty Resto and Cafe Tahu	Jalan Karang Menjangan 34, Surabaya	-7.27014	112.76062	9	f
+Channel Wedding	Jl. Jojoran I No.126, Surabaya	-7.27336	112.76887	9	
+Depot Cak Win	Jl. Gubeng Kertajaya XIII E No.33, RT.06/RW.06, Surabaya	-7.27715	112.76137	9	f
+Depot Kamera	Jalan Dharmahusada Indah Barat Blok Aa 104, Surabaya	-7.27680	112.77238	9	
+Gajah Mada Pangsit Mie Ayam	Jl. Dharmahusada No.134, Surabaya	-7.26697	112.76936	9	f
+Rendra.Led Surabaya	Gg. ABM No.3 2A no, Surabaya	-7.27470	112.76210	9	
+Pecel Suzanna Kertajaya	Jl. Gubeng Kertajaya XIII, Surabaya	-7.27881	112.76022	9	f
+VITA School	Jl. Dharmahusada Indah Timur No.II No. 4-10, Surabaya	-7.27102	112.77853	9	
+By Simply Brew	Jalan Dharma Husada 189, Surabaya	-7.26742	112.77110	9	c
+Tahu Telor Pak Jayen Cabang Dharmahusada	Jl. Dharmahusada No.112, Surabaya	-7.26671	112.76807	9	f
+SMA YPPI 1	Jalan Dharmahusada Indah Barat VI 1, Surabaya	-7.27704	112.77156	9	
+Nasi Pecel Nganjuk	Apotek Dharmahusada, Jalan Dharma Husada 176, Surabaya	-7.26841	112.77216	9	f
+Her Everyday	indonesia, Surabaya	-7.26337	112.77099	9	
+BFit Surabaya	Jalan Raya Dharma Husada Indah 43, Surabaya	-7.27265	112.77361	9	
+Bakso Salome Jaya	Jl. Kalikepiting No.141, Surabaya	-7.26351	112.77307	9	f
+Pasar Karang Menjangan	Jl. Karang Menjangan No.51, RW.07, Surabaya	-7.26862	112.76093	9	f
+Indomaret	Jalan Jenderal A Yani 531, Surabaya	-7.26393	112.77227	9	s
+Vape On Dharmahusada	Jl. Dharmahusada No.60A, Surabaya	-7.26612	112.76448	9	
+JDF Modes & Kursus Jahit	Jl. Kalikepiting Jaya X No.14, Surabaya	-7.26029	112.76896	9	
+Baso Aci Akang	Jalan Dharma Husada 115, Surabaya	-7.26580	112.76470	9	c
+Moogs Coffee	Jalan Karang Menur V 17, Surabaya	-7.27583	112.76141	9	c
+Pilihan Ibu Hebat	indonesia, Surabaya	-7.26337	112.77099	9	
+Nasi Pecel Mbak Naning	Samsat Manyar, Jalan Manyar Kertoarjo 1, Surabaya	-7.27968	112.76301	9	f
+Bedjo	Jalan Dharma Husada 36, Surabaya	-7.26657	112.76726	9	c
+Laritta Bakery - Dharmahusada	Jl. Dharmahusada No.173, Surabaya	-7.26677	112.76991	9	f
+Roti Kupi Surabaya	Jl. Dharmahusada III No.17, Surabaya	-7.26508	112.76208	9	f
+GKY Surabaya	Jalan Dharma Husada Indah Barat 3, Surabaya	-7.27410	112.77332	9	m
+Strike Pool and Cafe	Jl. Raya Dharma Husada Indah AA20 No.106, Surabaya	-7.27724	112.77234	9	
+Depot Tip Top	Jalan Manyar Kertoarjo V 38, Surabaya	-7.27826	112.76562	9	f
+Surabaya Skin Centre	Jalan Mayjen Prof Dr Moestopo 167, Surabaya	-7.26579	112.76276	9	h
+Surabaya Skin Centre	Jalan Mayjen Prof Dr Moestopo 167, Surabaya	-7.26506	112.76818	9	h
+Sekolah Menengah Atas Katolik St. Stanislaus	Jalan Kalijudan 25, Surabaya	-7.26140	112.77399	9	
+BPAFK Surabaya	Jl. Karang Menjangan No.22, Surabaya	-7.26927	112.76044	9	
+Lontong Balap Pak Tjip	Karang Menur, Surabaya	-7.27802	112.76157	9	f
+Gereja Orthodox Surabaya (St. Iona Manchuria)	Kertajaya Indah Timur XV, Surabaya	-7.27657	112.77595	9	m
+Kumon Dharmahusada Utara	Jl. Kaliwaron No.134C, Surabaya	-7.26409	112.77349	9	
+Tk Riverside	Kalijudan V No.27A, Surabaya	-7.26007	112.77634	9	
+Universitas Airlangga	Jalan Mayjen Professor Dr Moestopo 47, Surabaya	-7.26551	112.76064	9	
+Happy Suzy	Jl. Manyar Kertoarjo V No.31, Surabaya	-7.27805	112.76586	9	f
+Seniman Coffee Manyar Kertoarjo	Jl. Manyar Kertoarjo V No.19, Surabaya	-7.27780	112.76601	9	c
+SMK Negeri 5 Surabaya	Jalan Mayjen Prof Dr Moestopo 167, Surabaya	-7.26626	112.76880	9	
+Indomaret	Jl. Raya Menur, Surabaya	-7.27441	112.76228	9	s
+PD Pasar Surya	Jl. Manyar Kertoarjo V No.2, Surabaya	-7.27896	112.76460	9	
+Foresthree Coffee	Jl. Dharmahusada Indah I No.37, Surabaya	-7.27183	112.77375	9	c
+Moi Garden Hakka Chinese Restaurant	Jl. Manyar Kertoarjo V No.54, RT.003/RW.11, Surabaya	-7.27849	112.76557	9	f
+Pasar Karangmenjangan	Jalan Karang Menjangan 117, Surabaya	-7.27071	112.76958	9	
+Kopi Bujend	Jl. Dharmahusada Utara No.11, RT.007/RW.02, Surabaya	-7.26642	112.77146	9	c
+MI Muhammadiyah 5	Jl. Jojoran I No.77, Surabaya	-7.27236	112.76602	9	
+Marks & Spencer	Galaxy Mall, Lt GF, 310/316, Jl. Dharmahusada Indah XVI No.3, Surabaya	-7.27640	112.77891	9	
+Klinik IATCM Suryawan	Jalan Manyar Kertoarjo 1, Surabaya	-7.27924	112.76401	9	h
+Bakso Indo	Jl. Dharmahusada No.190, Surabaya	-7.26865	112.77364	9	f
+Hotel Sempoerno	Jl. Kaliwaron No.80, Surabaya	-7.26371	112.77017	9	
+ASETT Digital Printing & Design	Jalan Prof Dr Mustopo 79x, Surabaya	-7.26633	112.76804	9	
+SPBU Dharmahusada	Jalan Darma Husada, Surabaya	-7.26678	112.76811	9	g
+NSA Preschool	Jalan Dharma Husada Indah Barat 1, Surabaya	-7.26992	112.77280	9	
+Holly cake&Bakery	Jalan Jojoran III 141, Surabaya	-7.27476	112.76744	9	f
+MIE GNI Jember	Jl. Manyar Kertoarjo V No.73, Surabaya	-7.27930	112.76575	9	f
+Pusat Oleh-oleh Bu Rudy	Jl. Dharmahusada No.144, Surabaya	-7.26731	112.77005	9	f
+Angkringan Mbah'e DW	Jl. Jojoran I, Surabaya	-7.27284	112.76656	9	c
+AHen and Associates	Jl. Karang Menjangan VI No.1, Surabaya	-7.26975	112.76200	9	
+Lapo Atteng Nauli	Jl. Manyar Kertoarjo V No.11, Surabaya	-7.27711	112.76556	9	f
+ZAP Clinic	Chubo-Chubo Galaxy Mall, Jalan Dharmahusada Indah Timur 35-3, Surabaya	-7.27524	112.77706	9	
+Asrama Mahasiswa Bali Saraswati	No+WA Jl. Karang Menjangan VI No.30, RT.006/RW.07, Surabaya	-7.27188	112.76144	9	
+Consina Dharmahusada	Jalan Dharmahusada 2 69, Surabaya	-7.26581	112.76165	9	s
+Zodiak Massage Surabaya	Jl. Manyar Kertoarjo IV No.5, Surabaya	-7.27733	112.76536	9	
+B'Kriuk - Samcam Guling Dharmahusada	Jl. Dharmahusada Indah I No.C-46, RT.001/RW.09, Surabaya	-7.27231	112.77666	9	f
+Graha Amerta STOC - RSUD Dr Soetomo Surabaya	Jalan Airlangga I 9, Surabaya	-7.27154	112.76025	9	h
+Pentol Es Gudir Dharmahusada Utara	Jl. Dharmahusada Utara No.21G, RT.007/RW.02, Surabaya	-7.26419	112.77220	9	f
+Nasi Kebuli La Tahzan	Jl. Karang Menjangan No.45, Surabaya	-7.26831	112.76092	9	f
+Sego Babat Mbok Moro	Jl. Karang Menjangan No.97C, Surabaya	-7.27120	112.76059	9	f
+Samsat Manyar	Jl. Manyar Kertoarjo No.1, Surabaya	-7.27917	112.76385	9	
+Drg. Kunto Adibrata	Jalan Dharmahusada 65, Surabaya	-7.26557	112.76118	9	h
+Pos Paud Terpadu Mawar	Jl. Mulyorejo Selatan No.1, Surabaya	-7.26834	112.77711	9	
+Gereja Reformed Injili Indonesia Kertajaya	Jalan Kertajaya Indah II 9, Surabaya	-7.27808	112.77354	9	m
+Wong Hang Distinguished Tailor	Jalan Manyar Kertoarjo V 27, Surabaya	-7.27817	112.76533	9	
+Felicia Sasongko Academy	Jalan Kalijudan 2F, Surabaya	-7.26293	112.77374	9	
+OURA Reflexology Manyar	Jl. Manyar Kertoarjo V No.22, Surabaya	-7.27774	112.76560	9	h
+Oriza Hotel Surabaya	Blk. N - O Jl. Karang Menjangan No.72, Surabaya	-7.27167	112.76079	9	
+Bekyu Asian Streetfood	Jl. Manyar Kertoarjo No.36, Surabaya	-7.27997	112.76536	9	f
+Ayam Panggang Manyar	Jalan Manyar Tegal 12, Surabaya	-7.27817	112.77793	9	f
+Warung Tang Lèbun	Jalan Karang Menjangan 6 27, Surabaya	-7.26774	112.76094	9	f
+Cool Cuts Barbershop and Salon	Jl. Kaliwaron No.36, Surabaya	-7.26320	112.76638	9	
+E-Partner Rental Proyektor & Kamera Surabaya	Jalan Karang Wismo VII 108, Surabaya	-7.27431	112.76229	9	
+Point Coffee	Jl. Dharmahusada No.62, Surabaya	-7.26605	112.76460	9	c
+BBLK Surabaya	Jalan Karang Menjangan 18, Surabaya	-7.26841	112.76054	9	
+Kedai Kopi Djoeragan 83	Jl. Kalikepiting No.83, Surabaya	-7.26312	112.76809	9	c
+Bidang Pelayanan Darah PMI Jatim	Jl. Karang Menjangan No.22, Surabaya	-7.26649	112.76174	9	
+Layar Seafood	Jl. Manyar Kertoarjo No.23 - 25, Surabaya	-7.27960	112.76660	9	f
+Sanger Warung Kopi Dan Mie Aceh	Jalan Karang Menjangan 34, Surabaya	-7.26997	112.76064	9	c
+Keysha Pizza - Mojoklanggru Lor	Jl. Mojoklanggru Lor No.18a, Surabaya	-7.26562	112.76757	9	f
+Aneka Kartika Tours and Travel Services	Jalan Manyar Kertoarjo V/50, Surabaya	-7.27837	112.76561	9	
+Apotek Salma Farma	Jl. Jojoran I No.67, Surabaya	-7.27270	112.76614	9	h
+Delish Bakery and Eatery	Jl. Dharmahusada Utara VII No.21 C-D, Surabaya	-7.26425	112.77221	9	f
+Green Wash Laundry and Wet Cleaning	Jl. Manyar Kertoarjo No.33, Surabaya	-7.27985	112.76745	9	
+Julie Mobil	Jalan Kertajaya 226, Surabaya	-7.27924	112.76051	9	
+The Galaxy Residences	Jl. Dharmahusada Indah II, Surabaya	-7.27582	112.77926	9	
+Hyundai	Galaxy Mall 3 Lt. Ground G342, Jl. Dr. Ir. H. Soekarno No.17	-7.27695	112.78000	9	
+Monteku	Jalan Manyar Kertoarjo 9 54, Surabaya	-7.27762	112.76936	9	
+Kantor Pos Kertajaya	Jl. Karang Menjangan No.155 A, Surabaya	-7.27384	112.76240	9	
+Salon Jonathan	Jl. Raya Dharma Husada Indah No.101 Blk D-20, Surabaya	-7.27708	112.77290	9	
+Era Galaxy Dharmahusada	Jl. Raya Dharma Husada Indah No.45, Surabaya	-7.27253	112.77386	9	
+Aris Decoration	Jl. Jojoran I No.89, Surabaya	-7.27277	112.76708	9	
+KUKS Siarah	Jl. Karang Menjangan VI No.49, Surabaya	-7.27159	112.76162	9	
+Depot Bu Rudy Dharmahusada	Jalan Dharma Husada 144, Surabaya	-7.26751	112.77016	9	
+Clayxible Indonesia	Jalan Kaliwaron 76, Surabaya	-7.26367	112.76875	9	
+Tata Futsal	Jalan Kaliwaron 54, Surabaya	-7.26337	112.76736	9	
+Mutiara Restaurant	Jalan Manyar Kertoarjo VIII 10, Surabaya	-7.27851	112.76472	9	f
+Kassanda	Jalan Dharma Husada 122, Surabaya	-7.26759	112.76889	9	
+GPIB Torsina Surabaya	Jalan Gubeng Kertajaya XIII 19, Surabaya	-7.27775	112.76102	9	m
+Hotel Kita Surabaya	Jl. Karang Menjangan No.17, Surabaya	-7.26706	112.76103	9	
+Warkop Bedjong	Jl. Karang Menjangan I A No.51-A, RT.001/RW.07, Surabaya	-7.26886	112.76238	9	c
+Platinum Digital Printing Surabaya	Jl. Kaliwaron No.312, RT.004/RW.01, Surabaya	-7.26430	112.77623	9	
+TBMO Dharmahusada	Jl. Raya Dharma Husada Indah No.22 / 105 Blok D, Surabaya	-7.27731	112.77282	9	
+Auto Revolution Body Work	Jl. Raya Dharma Husada Indah No.18, Surabaya	-7.27694	112.77240	9	
+Masjid Roudlotul Falah	Jl. Prof. DR. Moestopo No.14a, Surabaya	-7.26596	112.76180	9	m
+Bellvania Grosir	Pacar Kembang VC No.15 A, Surabaya	-7.26007	112.76743	9	
+Artomoro Outdoor	Jl. Kedung Tarukan Baru I A No.11, RT.02/RW.06, Surabaya	-7.26632	112.76219	9	
+Nichie Tokio Tools	Jalan Kali Kepiting 133, Surabaya	-7.26238	112.77361	9	
+BumbleDog Petshop	Ruko Twenty One, Jl. Dharmahusada, Surabaya	-7.26547	112.76479	9	
+Seblak Judes	Jl. Karang Menjangan V No.1, RT.005/RW.07, Surabaya	-7.27029	112.76086	9	f
+Dr. Novian Budi Santoso	Jalan Dharma Husada Indah Utara 14/U408, Mulyorejo, Surabaya	-7.26787	112.77968	9	h
+Masjid Miftahul Jannah	Jl. Jojoran III, Surabaya	-7.27482	112.76704	9	m
+Dekoruma Experience Center	Jl. Manyar Kertoarjo No.35, RT.007/RW.11, Surabaya	-7.27982	112.76752	9	
+KFC Manyar Kertoarjo	Jalan Manyar Kertoarjo, Surabaya	-7.27102	112.76485	9	f
+Depot Soto Banjar "Selera Kita"	Jalan Manyar Kertoarjo 35, Surabaya	-7.27919	112.76878	9	f
+Kalos Express Auto Detailing	Jl. Manyar Kertoarjo IV No.12, Surabaya	-7.27803	112.76505	9	
+Rumah Kumbang	Jl. Raya Mulyosari, Mulyorejo, Surabaya	-7.26554	112.77857	9	
+Lavender Laundry	Jalan Dharmahusada 3 7, Surabaya	-7.26509	112.76166	9	
+TK Dharmahusada	No Jl. Dharmahusada II No.4-6, Surabaya	-7.26545	112.76226	9	
+Hotel Oriza	Jalan Karang Menjangan Gang VIII 27, Surabaya	-7.27328	112.76193	9	
+Hoomee Surabaya	Jalan Karang Menur I 9, Surabaya	-7.27472	112.76143	9	c
+Mui Jatim	Jalan Dharma Husada Selatan 5, Surabaya	-7.26776	112.76942	8	
+Teta Aesthetic Clinic	Jalan Raya Dharmahusada Indah D-6/79, Surabaya	-7.27134	112.77396	8	
+PropNex Dharmahusada	Dharmahusada, Jl. Dharmahusada Indah II No.D-50, Surabaya	-7.27467	112.77528	8	
+Dempo 19 Bakwan Depot	Jalan Manyar Kertoarjo 45, Surabaya	-7.27759	112.76566	8	f
+DMM Motorsport	Jl. Kertajaya 185 B-C, Surabaya	-7.27907	112.76191	8	
+Grandeur Beauty Studio	Jl. Raya Dharma Husada Indah No.D3, Surabaya	-7.27477	112.77314	8	
+TK Seroja	Jl. Karang Menjangan III No.23 C, Surabaya	-7.27135	112.76273	8	
+Kawan Seduh Coffee	Jl. Dharmahusada No.134, Surabaya	-7.26697	112.76944	8	c
+Ikan Bakar Kebon Pring	Jalan Dharmahusada 78, Surabaya	-7.26645	112.76591	8	f
+Granostic Diagnostic Center	Jl. Dharmahusada No.146, Surabaya	-7.26739	112.77024	8	
+PT Lawangmas Primapack Indonesia	Jl. Manyar Kertoarjo Gg. 4 No.35, Surabaya	-7.27791	112.76533	8	
+Bebek Goreng H. Slamet	Jl. Raya Dharma Husada Indah No.22 Blk A, RT.007/RW.04, Surabaya	-7.27133	112.77339	8	f
+Lanina Money Changer	Jalan Prof Dr Mustopo 201, Surabaya	-7.26798	112.77230	8	a
+Toko Surya	Jl. Kalikepiting No.91A, Surabaya	-7.26319	112.76894	8	
+Jalo-lukumadesku	Jalan Jojoran III 1, Surabaya	-7.27397	112.76260	8	f
+Nasi Campur Kertajaya Indah	Jl. Dharmahusada Indah I, Surabaya	-7.27240	112.77671	8	f
+Agoes Motor	Jl. Raya Menur No.9, Surabaya	-7.27554	112.76247	8	
+Rumah Gabus	Surabaya	-7.26445	112.77749	8	
+Bapenda Jatim	Jl. Manyar Kertoarjo No.1, Surabaya	-7.27885	112.76404	8	
+Panin Bank	Jl. Dharmahusada, Surabaya	-7.26599	112.76583	8	a
+Fajar Chinese Restaurant	Jl. Manyar Kertoarjo V No.45 - 47, Surabaya	-7.27852	112.76588	8	f
+SYGI Advertising Surabaya	Jalan Jojoran I 26, Surabaya	-7.27159	112.76771	8	
+Jeffri Arwana Arowana	Jalan No.79, Surabaya	-7.26148	112.76115	8	
+Diskominfo Kota Surabaya	Jl. Jimerto, Surabaya	-7.27206	112.77400	8	
+Sekolah Menengah Kejuruan Gama Cendekia	Jl. Kalijudan No.34B, Surabaya	-7.26056	112.77463	8	
+IDI Surabaya	Jalan Mayjen Professor Dr Moestopo 81, Surabaya	-7.26556	112.76292	8	h
+Masjid Ash-Sidiq	Parkir SMK 7 Surabaya, Jalan Pawiyatan 2	-7.26317	112.76632	8	m
+Ria Beach Kenjeran	Jalan Sukolilo 100, Surabaya	-7.26160	112.76857	8	
+Rotiku enak mojo	Jl. Kalidami VI No.12, RT.2/RW.10, Surabaya	-7.27548	112.76576	8	f
+Warkop Guyon	Jalan Gubeng Kertajaya Gang XV Raya No.27, Surabaya	-7.27732	112.76144	8	c
+Warkop abimanyu	Jl. Mojo Kidul No.54, Surabaya	-7.26819	112.76643	8	c
+My Way One Family	Jl. Manyar Kertoarjo No.18, Surabaya	-7.27965	112.76295	8	s
+PT Hume Sakti Indonesia Surabaya	Jalan Manyar Kertoarjo V 42, Surabaya	-7.27832	112.76546	8	
+Wisma Musik Irwan	Jalan Dharma Husada Indah Blok B 216, Surabaya	-7.27596	112.77041	8	
+Es Puter Pak Min	Jalan Manyar Kertoarjo V 35, Surabaya	-7.27807	112.76563	8	f
+SYGI Advertising Surabaya	Jalan Jojoran I 26, Surabaya	-7.27267	112.77047	8	
+Eat Boss	Jalan Prof Dr Mustopo 166, Surabaya	-7.26793	112.77106	8	c
+SMA Gita Kirtti 2 Surabaya	Jalan Raya Gubeng 45, Surabaya	-7.26604	112.76434	8	
+Galaxy Exhibition Hall	Jalan Dharma Husada Indah I 37, Surabaya	-7.27206	112.77679	8	
+Dicky Motor	Jl. Kertajaya No.250, Surabaya	-7.27942	112.76144	8	
+Tahu Campur Kak Ros	Jl. Mojoklanggru Lor No.85, RT.009/RW.04, Surabaya	-7.26810	112.76910	8	f
+Kwetiaw Medan Akiat	Jalan Manyar Kertoarjo 5 33, Surabaya	-7.27826	112.76624	8	f
+Dealersuzukipusat_agungtri	Surabaya	-7.27982	112.76398	8	
+Warteg Sri Sadana	Jl. Karang Menjangan No.13, Surabaya	-7.26691	112.76105	8	f
+Onkei Japanese Dining and Teppanyaki	Jalan Kertajaya Indah III 538, Surabaya	-7.27854	112.77364	8	
+Rudi Hadisuwarno Salon	Jalan Manyar Kertoarjo V/62, Surabaya	-7.27865	112.76593	8	
+Depot Karmen 29	Jl. Karang Menjangan No.29, Surabaya	-7.26772	112.76097	8	f
+Warkop Laras 25	Jl. Mojo IV No.47, Surabaya	-7.26881	112.76627	8	c
+RA Insan Madani	Jl Jl. Pacar Kembang III No.82, Surabaya	-7.26017	112.76424	8	
+Depot Ayam Kremes Rieski	Jl. Kedung Tarukan No.88, Surabaya	-7.26187	112.76134	8	f
+Christ Miracle Church	Maxone Hotel Dharmahusada, Jalan Dharma Husada 189, Surabaya	-7.26479	112.76104	8	
+Warkop Cak Ron	Jl. Mojo Klanggru No.223, Surabaya	-7.26802	112.77474	8	c
+Trendy Barbershop	Jalan raya Jl. Karang Menjangan No.109, Surabaya	-7.27194	112.76118	8	
+The Corner Hub Dharmahusada	Jalan Dharma Husada Indah I 46, Surabaya	-7.27274	112.77676	8	f
+Harmesindo	Jalan Kalidami 26, Surabaya	-7.27518	112.76408	8	
+Sheeby Shop	Jl. Mojoklanggru Lor No.85, Surabaya	-7.26815	112.76907	8	
+Warkop Ombit	Jl. Mojoklanggru Kidul, Surabaya	-7.26867	112.77091	8	c
+Waroeng Cahaya	Jl. Jojoran Baru I No.16, Surabaya	-7.27474	112.76581	8	c
+Hikaru Salon System	Jalan Raya Jl. Dharmahusada Indah I No.49 Blok M-58, Surabaya	-7.27181	112.77788	8	
+Puri Ratu Minang	Jl. Raya Menur No.29g, Surabaya	-7.27738	112.76253	8	f
+kulturhaus.id	Jalan Raya Dharma Husada Indah 79, Surabaya	-7.27425	112.77312	8	c
+Talk & Brew Coffee	Jalan Raya Dharma Husada Indah C/10, Surabaya	-7.27309	112.77348	8	c
+TK Melati	Jl. KaliKepiting Jaya 8 No.1 013, RT.013/RW.05, Surabaya	-7.26022	112.76971	8	
+Dealer Resmi Wuling Surabaya	Jalan Manyar Kertoarjo 20, Surabaya	-7.27930	112.76765	8	
+Nurayya Salon	Jalan Dharma Husada Utara VII 1a, Surabaya	-7.26462	112.77338	8	
+Kopi Kenangan	Jalan Manyar Kertoarjo 26, Surabaya	-7.27998	112.76431	8	c
+OPTIK CAHA	Surabaya	-7.26591	112.76490	8	
+DVX Medical	Jalan Dharma Husada 181, Surabaya	-7.26976	112.77274	8	
+Warung Fadillah	Jalan Kedung Tarukan, Surabaya	-7.26190	112.76241	8	f
+Revio Space	Jl. Kaliwaron No.58, Surabaya	-7.26337	112.76743	8	
+Sate Taichan Kebakaran Surabaya	Jalan Raya Menur 29, Surabaya	-7.27748	112.76250	8	f
+Premium Indonesia	Jl. Kalidami No.22, Surabaya	-7.27519	112.76385	8	
+Tambal Ban Pak Muchid	Jl. Dharmahusada No.50, Surabaya	-7.26645	112.76674	8	
+Alfamart	Jl. Raya Kaliwaron, Barat Kel No.20, Surabaya	-7.26568	112.76448	8	s
+Suzuki PUSAT Indomobil Surabaya	Jalan Manyar Kertoarjo 20, Surabaya	-7.27986	112.76398	8	
+Supernova Warnet	Jalan Dharma Husada III, Surabaya	-7.26521	112.76128	8	c
+Sejarah Kemarin	Jl. Kalijudan No.24 Lt 2, Surabaya	-7.26093	112.77454	8	c
+Nasi Pecel Asli Madiun Pak Andri	No.36 D, Jl. Dharmahusada, Surabaya	-7.26645	112.76716	8	f
+LBB Sains	Jl. Kalidami No.40, Surabaya	-7.27509	112.76443	8	
+Dolarasia Money Changer Gubeng - Hati Hati Penipuan yang mengatasnamak	di seberang Rumah makan Bu Rudy, sebelah urban wagyu, Jl. Dh, Surabaya	-7.26712	112.77039	8	
+PT. Mitra Kargo Lestari	Jl. Karang Menjangan No.100, Surabaya	-7.27329	112.76170	8	
+MA Darul Hijroh	Jalan Kedung Tarukan 100, Surabaya	-7.26275	112.76360	8	
+Warung Mas Ayok	Jl. Jojoran III No.126, Surabaya	-7.27494	112.76778	8	f
+Warung ketabar 04	Jl. Kedung Tarukan Baru IV D No.4, RT.011/RW.006, Surabaya	-7.26747	112.76289	8	f
+Wenoo Kitchen	Jalan Dharma Husada Utara 12, Surabaya	-7.26634	112.77184	8	f
+Vista Education	Jl. Manyar Kertoarjo V No.63, Surabaya	-7.27910	112.76580	8	
+Kumon Kaliwaron	Jalan Kaliwaron 160, Surabaya	-7.26386	112.77348	8	
+Ketan Durian	Jalan Walikota, Surabaya	-7.26217	112.76688	8	f
+Pentol Galak Wayae.Wayae	belakang Indomaret, Jl. Kalikepiting No.113, Surabaya	-7.26336	112.77068	8	f
+A.W Barbershop	Jl. Pacar Kembang No.49, Surabaya	-7.26105	112.76033	8	
+Batagor Pak Rangga	Jl. Jojoran I, Surabaya	-7.27220	112.76175	8	f
+Apotek K24 Dharma Husada	Jl. Prof. DR. Moestopo Jl. Dharmahusada No.121, Surabaya	-7.26588	112.76579	8	h
+Nav Bima Pratama PT	Jalan Manyar Kertoarjo V 59-60, Surabaya	-7.27779	112.76592	8	
+Nasi gudeg bu nurul (mbah saminem)	Jl. Prof. DR. Moestopo, Surabaya	-7.26574	112.76253	8	f
+Optik Jm Top	Jalan Jojoran I 4, Surabaya	-7.27183	112.76635	8	
+Cafe Delman	Jalan Jojoran 1 3, Surabaya	-7.27208	112.76131	8	c
+TK Aisyiyah Bustanul Athfal 32 Surabaya	Jl. Mojo Kidul No.3, RW.5, Surabaya	-7.26569	112.76639	8	
+Ayam Iris Crispy	Jl. Mojo III No.16, Surabaya	-7.26951	112.76528	8	f
+Tukang Sepatu Surabaya	Jl. Mulyorejo No.36, Surabaya	-7.26445	112.77819	8	
+SBT Manyar	Jalan Manyar Kertoarjo 10, Surabaya	-7.27974	112.76264	8	
+STM Pembangunan Surabaya	Jalan Dharmahusada, Surabaya	-7.27342	112.76766	8	
+Casual Work Space	Jalan Kaliwaron 58, Surabaya	-7.26337	112.76743	8	
+Global 9	Jalan Kaliwaron 76, Surabaya	-7.26354	112.76865	8	
+Resto Tokyo	Jalan Raya Manyar Kertoarjo 33, Surabaya	-7.27909	112.76572	8	f
+CV Indocat Nusatama Perkasa (Every Paint)	Jl. Kalikepiting No.169, Surabaya	-7.26380	112.77599	8	
+Planet Vape Dharmahusada	sebelah Patata & Max One Hotel, Jl. Dharmahusada No.187, Surabaya	-7.26732	112.77088	8	
+Soto Ayam Cak Nan	Jl. Dharmahusada No.39, Surabaya	-7.26626	112.76776	8	f
+Pinjaman Dana Cepat Surabaya	Jalan Jojoran III 89, Surabaya	-7.27455	112.76575	8	
+Bubur ayam Agassi dan Coto Makassar daeng tojeng	Jl. Manyar Kertoarjo XIII No.15, Surabaya	-7.27784	112.76476	8	f
+Eveille Hairmake & Make up	Jalan Raya Dharma Husada Indah 69, Surabaya	-7.27452	112.77323	8	
+Kumon Manyar Kertoarjo	Jalan Manyar Kertoarjo 5, 57, Surabaya	-7.27730	112.76576	8	g
+Balai Besar Pengawas Obat dan Makanan	Jl. Karang Menjangan No.20, Surabaya	-7.26881	112.76056	8	
+Muara Digital Print	Jalan Manyar V 3, Surabaya	-7.27989	112.76858	8	
+IV Beauty Studio	Perumahan mulia residence No.b8, Surabaya	-7.26361	112.77760	8	
+Velocorp	Dharmahusada Indah 69, Surabaya	-7.27441	112.77321	8	
+SD Negeri 01 Mulyorejo	Jalan Mulyorejo, Mulyorejo 184, Surabaya	-7.26452	112.77759	8	
+Second Cup Coffee	Jalan Dharma Husada Indah I 20, Surabaya	-7.27224	112.77547	8	c
+Grosir Sarung Surabaya	Jl. Kedung Tarukan No.54c, Surabaya	-7.26160	112.76019	8	
+Gramedia - Manyar Kertoarjo	Gramedia Book Store, Jl. Manyar Kertoarjo No.16, Surabaya	-7.27975	112.76354	8	
+Pakaian Dalam Murah Grosir Putra Gemini	Villa, Jl. Kalijudan Indah No.A9, Surabaya	-7.26122	112.77658	8	
+Mak Sambel Surabaya	Jalan Raya Menur 29, Surabaya	-7.27767	112.76246	8	f
+Sentra Kuliner KITA	Jl. Karang Menjangan, Surabaya	-7.26714	112.76091	8	f
+kebab surabaya	Jl. Mulyorejo Barat No.19, Surabaya	-7.26805	112.77616	8	f
+Sejahtera Mobil	Jl. Kertajaya No.177, Surabaya	-7.27890	112.76118	8	
+Warkop Moedah	Jl. Kaliwaron No.30A, Surabaya	-7.26310	112.76611	8	c
+Travelmart Surabaya Office	Jl. Manyar Kertoarjo No.33-E, Surabaya	-7.27958	112.76739	8	
+SMK Dr. Soetomo	Jl. Jojoran IV No.2D, Surabaya	-7.27333	112.76321	8	
+PMI Provinsi Jawa Timur (Palang Merah Indonesia)	Jalan Karang Menjangan 22, Surabaya	-7.26953	112.76044	8	
+Zamo Coffee	Jl. Jojoran I No.14, Surabaya	-7.27223	112.76208	8	c
+DISCOUNT NOTEBOOK KARMEN (Karang Menjangan)	Jl. Karang Menjangan No.105D, Surabaya	-7.27177	112.76116	8	
+KueMama.Aja	Jl. Jojoran Baru III No.11b, Surabaya	-7.27594	112.76758	8	f
+Kantor MBS	Jl. Mojo Klanggru No.227, Surabaya	-7.26787	112.77496	8	
+Soponyono motor	Jl. Pacar Kembang No.143, Surabaya	-7.26248	112.76375	8	
+Heroes Parfum	Jl. Mulyorejo Selatan Baru Baru No.7, Surabaya	-7.27807	112.77433	8	
+Cetak Tali ID Card	Jl. Karang Menjangan No.19 A, Surabaya	-7.26726	112.76105	8	
+Marl Coffee and Roastery	Jl. Kalikepiting No.6, Surabaya	-7.26304	112.77147	8	c
+WinsFarm	Jalan Manyar Kertoarjo 22, Surabaya	-7.27931	112.76778	8	
+Warmob allfatih	Jl. Dharmahusada No.121 Ruko, Surabaya	-7.26619	112.76737	8	c
+Pujasera Durafa	Jl. Jojoran I No.85, Surabaya	-7.27282	112.76676	8	c
+Fafan Bakoel	Jl. Kedung Sroko No.67 G, RT.010/RW.03, Surabaya	-7.26200	112.76000	8	f
+D'Coffee Surabaya	Jalan Dharma Husada Indah Barat IV 98, Surabaya	-7.27697	112.77235	8	c
+Graha Speedy Turtle Indonesia	Jalan Dharma Husada Indah 3 249, Surabaya	-7.27901	112.77278	8	
+Mandi Wajib Motor Wash	Jalan Raya Menur 4, Surabaya	-7.27607	112.76218	8	
+Sd Yppi 1	Dharmahusada Indah Barat VI / 1, Surabaya	-7.27859	112.76909	8	
+Marzyadiva	Jl. Dharmahusada Indah I No.37 C1, Surabaya	-7.27185	112.77390	8	
+Pemkot PJU Surabaya	Jalan Menur 31, Surabaya	-7.27816	112.76255	8	
+Warkop 19	Jl. Jojoran III No.13, Surabaya	-7.27395	112.76307	8	c
+Sopo Ngiro	Jalan Pacar, Surabaya	-7.26949	112.77352	8	f
+Kantor Kelurahan Mojo	Jl. Kalidami No.41, Surabaya	-7.27496	112.76460	8	
+Sablon manual dan kaos polos	Jalan Kali Kepiting 167, Surabaya	-7.26385	112.77576	8	
+Fakultas Keguruan dan Ilmu Pendidikan UKWMS	Surabaya	-7.26013	112.77343	8	
+Distributor Grosir Al Quran Surabaya	Jl. Pacar Kembang gang 3, no 70, Surabaya	-7.26012	112.76385	8	
+Cai-Cai Company | Desain Karikatur | Surabaya City	Villa Kalijudan Indah, Kecamatan Mulyorejo, Kelurahan Kaliju, Kota Surabaya	-7.26209	112.77599	8	
+SEWA GENSET SURABAYA	Jalan Karang Menjangan, Surabaya	-7.27032	112.76077	8	
+PT Sugih Global Komunika	Jl. Dharmahusada Utara No.36A, Surabaya	-7.26478	112.77227	8	
+Rujak Cingur	Jalan Jojoran 1 No.50, Surabaya	-7.27182	112.76461	8	f
+Easyplastic	Jl. Kalijudan No.7, Surabaya	-7.26250	112.77382	8	
+Warung Mama Endang	Dharmahusada selatan, Jl. Dharmahusada No.160B, Surabaya	-7.26811	112.77122	8	f
+Smkn 5 surabaya	Jalan Mayjen Professor Dr Moestopo 81, Surabaya	-7.26690	112.76295	8	
+Warung Marimar	Jl. Dharmahusada Indah I No.37, Surabaya	-7.27190	112.77380	8	f
+PT. Digital Trans Indonesia	Jl. Kertajaya Indah V No.11 (F-402, Surabaya	-7.27955	112.77344	8	
+Tjap Pengkol	Kedung Pengkol Gg. III No.9, Surabaya	-7.26572	112.76413	8	f
+Aqiqah Al-Kautsar	Jl. Jojoran Stal No.5, Surabaya	-7.27369	112.76152	8	
+salad buah sihasz	Jl. Karang Menjangan No.33, Surabaya	-7.26795	112.76096	8	f
+Kimochi Thematic Spa	Jalan Manyar Kertoarjo IV 7, Surabaya	-7.27746	112.76543	8	
+Erasindo Inter Nusa PT	Jalan Manyar Kertoarjo VIII 31, Surabaya	-7.27820	112.76469	8	
+PT Media Bersama Sukses	Jl. Dharmahusada Utara No.22 Lt 2, Surabaya	-7.26572	112.77198	8	
+Aslina Seblak	Jl. Kedung Pengkol I No.37, Surabaya	-7.26515	112.76475	8	f
+Oppai Yakitori	Jalan Manyar Kertoarjo, Surabaya	-7.27994	112.76873	8	f
+Ikan Bakar Mataram	Jalan Manyar Kertoarjo V 23, Surabaya	-7.27784	112.76566	8	f
+Higabox	Jl. Kaliwaron No.124, Surabaya	-7.26405	112.77281	8	
+STIKES Yayasan RS. Dr. Soetomo Surabaya	Jalan Karang Menjangan Gang VIII 12, Surabaya	-7.27271	112.76051	8	
+Sembako Anak Mudaa	Jl. Srikana Tim. No.54, Surabaya	-7.27413	112.76002	8	
+Rumah Makan Idaman	Jalan Manyar Kertoarjo V 65, Surabaya	-7.27800	112.76550	8	f
+Sentra Wisata Kuliner Dharmahusada	Pojok Timur, Jl. Dharmahusada, Surabaya	-7.26837	112.77418	8	f
+Kosaku Coffee Lab	Jl. Manyar Kertoarjo IV No.8, Surabaya	-7.27841	112.76495	8	c
+Yoi Ki Sushi	Jl. Dharmahusada 1 no 25b, Surabaya	-7.26395	112.76077	8	f
+Watu Uleg	Jalan Manyar Kertoarjo V 12, Surabaya	-7.27748	112.76575	8	
+Cabe Jawa	Jl. Dharmahusada Utara No.20, Surabaya	-7.26588	112.77209	8	f
+Lumer Cafe Surabaya	Jalan Dharma Husada Utara I 34, Surabaya	-7.26501	112.77240	8	f
+Quick 'n Clean Laundry	Jalan Jojoran 1, 42, Surabaya	-7.27249	112.76383	8	
+Pecel Lele Cak Di Nganjuk	Jl. Dharmahusada, Surabaya	-7.26577	112.76369	8	f
+Airlangga University	Dharmawangsa Dalam, Surabaya	-7.26814	112.77110	8	
+GPdI Mur Serumbai Surabaya	Jalan Dharma Husada Utara X 8, Surabaya	-7.26646	112.77042	8	m
+Unit Pelayanan Terpadu Satu Atap Surabaya	Jalan Menur 31, Surabaya	-7.27866	112.76278	8	
+Bebek Pak Joss	Jalan Dharmahusada 134, Surabaya	-7.26705	112.76884	8	f
+Ganesha Souvenir	Jalan Jojoran I/89, Surabaya	-7.27193	112.76722	8	
+Jojoran Regency	Jalan Jojoran 1 3, Surabaya	-7.27183	112.76624	8	
+Rumah Makan Mutiara	Jl. Manyar Kertoarjo V No.62, Surabaya	-7.27907	112.76540	8	f
+MARUMME Coffee HOUSE	Jl. Manyar Kertoarjo IV, Surabaya	-7.27764	112.76538	8	f
+Railing Custom	KAMI Tetap di, Jl. Mojo Kidul No.111, Surabaya	-7.26887	112.76873	8	
+sengajisuzuki	Jalan Manyar Kertoarjo 20, Surabaya	-7.27930	112.76765	8	
+Perum. Karang Menur	Jl.Karang Menur, Surabaya	-7.27557	112.76051	8	
+Apple Tree Preschool	Jl. Raya Dharma Husada Indah No.128, Surabaya	-7.27946	112.77205	8	
+Calosa.Surabaya	Jalan Dharma Husada 143, Surabaya	-7.26609	112.76698	8	
+CV Inti Mitra	Jalan Mojoklanggru Wetan 4 No.29, Surabaya	-7.27119	112.77164	8	
+Oasis Elderly Care	Jl. Mojo Arum I No.20A, Surabaya	-7.26546	112.77448	8	
+Mentari Mobil	Jl. Kertajaya No.246-248, Surabaya	-7.27938	112.76127	8	
+Inged Beauty and Spa	Jl. Dharma Indah Regency Blk. A No.2, Surabaya	-7.27353	112.76965	8	
+DHDC Holistic Dental Care	Jalan Raya Dharma Husada Indah 21, Surabaya	-7.27213	112.77319	8	
+Sukodami	Jalan Sukodami I 29, Surabaya	-7.27713	112.76456	8	
+OneBro Barbershop	Jl. Mulyorejo No.30, Surabaya	-7.26449	112.77791	8	
+Cordova Islamic School	Jalan Raya Dharma Husada Indah 15, Surabaya	-7.27134	112.77419	8	
+Kopi Susu Surabaya	Jalan Dharma Husada 108, Surabaya	-7.26667	112.76778	8	c
+Bakul Ndog Asin	Jojoran 5 timur blok B 3, Surabaya	-7.27405	112.76571	8	
+LBC (London Beauty Center) Manyar Kertoarjo Surabaya	Jalan Manyar Kertoarjo 34, Surabaya	-7.27995	112.76426	8	
+Harizo	Jl. Kalidami No.26, Surabaya	-7.27511	112.76409	8	
+Perhimpunan Rumah Sakit Seluruh Indonesia	Jalan Karangmenjangan 12, Surabaya	-7.26823	112.76026	8	
+Sugar Mart	Jl. Mojo Klanggru No.194, Surabaya	-7.26797	112.77450	8	f
+Famiglia Base Camp	Jl. Kalidami No.5, RT.002/RW.09, Surabaya	-7.27489	112.76305	8	c
+DB Real Estate Indonesia	Jalan Dharma Husada Indah Selatan 7 15, Surabaya	-7.27662	112.77638	8	
+Kepiting Buncit dan Tahu Walik Elfatih	Jl Jojoran 1 no 33 a RT RW 008/008, Surabaya	-7.27225	112.76349	8	f
+Toko Araprint	Jalan Kalidami 26, Surabaya	-7.27518	112.76408	8	
+SDN Mojo III	Jalan Kalidami 3 1, Surabaya	-7.27565	112.76378	8	
+PT. Diana Abadi Santosa	Jl. Mulyorejo Tengah No. 29 Surabaya	-7.26792	112.77651	8	
+Granostic	Jalan Dharmahusada 2 69, Surabaya	-7.26516	112.76228	8	
+Darma Husada Indah III/J-28	Surabaya	-7.27526	112.77382	8	h
+LBB Platinum	No Jl. Mojo Arum I No.63, Surabaya	-7.26688	112.77447	8	
+De Boliva Ice Cream Pick-Up Store & Catering	Jl. Dharma Husada Utara I No.6, Surabaya	-7.26460	112.77420	8	f
+Pojok Gigi	Jl. Raya Menur No.4, Surabaya	-7.27533	112.76223	8	h
+Mm Duta Jaya	Jalan Pacar Keling, Surabaya	-7.26099	112.76386	8	s
+Atlas Sports Club	Jalan Dharma Husada Indah Barat III 64, Surabaya	-7.27035	112.77238	8	
+GBI Kristus Pencipta	Jl. Mojoarum V No.2-4, Surabaya	-7.26553	112.77636	8	m
+Masjidillah	Jl. Karang Menjangan No.108, Surabaya	-7.27394	112.76224	8	m
+Poltekkes Kemenkes Surabaya Keperawatan Soetomo	Jalan Prof Dr Moestopo, Surabaya	-7.26860	112.76030	8	
+GPPS Anugerah Mulyorejo	Jl. Mulyorejo Selatan No.66, Surabaya	-7.27806	112.77731	8	m
+Bu Tutik Catering	Jl. Kalikepiting No.29, Surabaya	-7.26223	112.76585	8	
+HC Resto	Jalan Manyar Kertoarjo 89, Surabaya	-7.27947	112.76489	8	f
+Samsung	Jalan Dharma Husada Indah Utara I 35, Surabaya	-7.27018	112.77699	8	
+Distributor 4Life Transfer Factor	Jl. Mojo Kidul Blk. H No.43, Surabaya	-7.27138	112.76702	8	f
+DRU Property - Spesialis Rumah & Ruko Surabaya Selatan, Timur & Sidoar	Jl. Dharmahusada No.172, Surabaya	-7.26854	112.77224	8	
+Mitra Cwash Laundry Surabaya	Gub. Kertajaya XI C No.16, Surabaya	-7.27786	112.76012	8	
+Hidayah Toko	Jalan Karangmenjangan III 24, Surabaya	-7.27205	112.76475	8	
+Best Auto Mart	Jl. Kertajaya No.212, Surabaya	-7.27916	112.76005	8	
+Mulia Residence Kalikepiting	Kalikepiting, Surabaya	-7.26346	112.77719	8	
+BPJS Kesehatan Cabang Surabaya	Jl. Raya Dharma Husada Indah No.2, Surabaya	-7.26896	112.77385	8	
+Sambal Maluku No.1 di Dunia	Jalan Karang Menjangan 15, Surabaya	-7.26872	112.76035	8	f
+Ayok Hair & Make Up	Jl. Manyar Kertoarjo VI No.63, Surabaya	-7.27944	112.77088	8	
+Ae Cover Plat Nomer	Jl. Manyar Kertoarjo No.14, Surabaya	-7.27963	112.76274	8	
+Widya Mandala Catholic University	Jl. Kalijudan No.37, Surabaya	-7.26050	112.77434	8	
+GOR CLS Knights	Jalan Kertajaya Indah Timur I 1, Surabaya	-7.27585	112.77470	8	
+Super Indo	Jl. Menur no. 34, Kel. Airlangga, Kec. Gubeng, Surabaya, Jaw	-7.27704	112.76185	8	f
+Hotel O Jamil Homestay Syariah	Jalan Dhramahusada Indah Utara XIV, RW 03, Mulyorejo, Suraba	-7.26760	112.77989	8	
+Perumahan Puncak Tidar Malang	Surabaya	-7.26050	112.76967	7	
+Jl. Mulyorejo Barat Surabaya	Surabaya	-7.26765	112.77654	7	
+One East by MNC Land Office	Jalan Kertajaya Indah III 25, Surabaya	-7.27840	112.77480	7	
+Surabaya Jawa Timur	Surabaya	-7.26773	112.76180	7	
+HEPIBOX	Jl. Kaliwaron No.124, Surabaya	-7.26404	112.77280	7	
+Kolam Renang KONI Jawa Timur	Kertajaya Indah Timur I No.4, Surabaya	-7.27951	112.77889	7	
+Apotek Mulyorejo	Jl. Mulyorejo No.72, RT.004/RW.02, Surabaya	-7.26473	112.77975	7	h
+Flocks ,warung kebun	Jl. Dharmahusada No.187, Surabaya	-7.26738	112.77089	7	f
+Mojo Kidul	Jalan Mojo Klanggru Kidul Blok D 1, Surabaya	-7.26935	112.76817	7	f
+Holy Dental Cafe - Dentist / Dental Office	Urban Athletes Gunawangsa Merr, Jalan Raya Kedung Baruk 96, Surabaya	-7.26273	112.76356	7	h
+Special Belut Bu Yuli	Jl. Dharmahusada No.112, Surabaya	-7.26666	112.76806	7	f
+Babybel Kids	Jl. Kaliwaron No.296, Surabaya	-7.26417	112.77436	7	
+Rec Hub - Kopi Rectangle - GM3	Galaxy Mall, Surabaya	-7.27542	112.77992	7	c
+Hortensia Villa resort	taman ndayu, Surabaya	-7.26055	112.76614	7	
+Photose.id	Jalan Dharma Husada Utara 2, Surabaya	-7.26466	112.77222	7	
+Kost putra	Jl. Bhakti Husada, Surabaya	-7.26739	112.76616	7	
+CK Bandana	Jalan Kali Kepiting 163, Surabaya	-7.26298	112.77581	7	
+Belut Bu Yuli, Raya Gubeng Kertajaya	Raya Gubeng Kertajaya, Surabaya	-7.27893	112.76093	7	f
+Masjid Amanah	Jalan Kalijudan Barat I 22, Surabaya	-7.26112	112.77468	7	m
+TK Hapsari	Jl. Raya Menur No.18-I, Surabaya	-7.27663	112.76157	7	
+Katresnan Beauty Studio	The Dharma Indah Regency A/2, Surabaya	-7.27341	112.76785	7	
+Baby Bright	Dharmahusada Indah Timur II/8 M-67, Jl. Dharmahusada Indah T, Surabaya	-7.27093	112.77861	7	
+MyStation Print	Jalan Mojo Arum V 6, Surabaya	-7.26571	112.77705	7	
+Anton Wijaya Salon	Jalan Raya Menur 60, Surabaya	-7.27970	112.76209	7	
+dr. Poedjo Hartono	Jl. Raya Dharma Husada Indah No.28 Blok A, Surabaya	-7.27214	112.77320	7	h
+Dharma Husada Indah, Surabaya	Surabaya	-7.27651	112.77014	7	m
+Dentopia Dental Care	Jalan Dharma Husada Indah Selatan 7 ix/25, Surabaya	-7.27414	112.77866	7	h
+Kalidami 2 No 29	Jalan Kalidami 7, Surabaya	-7.27503	112.76408	7	
+Angsle & Ronde Pak Imam	Jl. Manyar Kertoarjo V No.53, Surabaya	-7.27870	112.76587	7	f
+BBLabkesmas Surabaya	Jalan Karang Menjangan 18, Surabaya	-7.26813	112.76012	7	
+AFN Dream Hijab	Jl. Mulyorejo Tengah No.7 No. 10, Surabaya	-7.26531	112.77943	7	
+Gmahk Dhi	Jalan Dharma Husada Indah Utara 319, Surabaya	-7.26820	112.77927	7	m
+Itikminton - Gor Badminton	Jl. Manyar Kertoarjo IV No.16-20, RT.000/RW.11, Surabaya	-7.27787	112.76507	7	
+Praktek Dokter Kandungan DHI	Jl. Raya Dharma Husada Indah No.28 Blok A, Surabaya	-7.27209	112.77318	7	h
+Jemmy Professional Salon and Wedding	Jl. Dharmahusada No.117a No.117 A, Surabaya	-7.26579	112.76546	7	
+Cari Travel Indonesia	Jl. Dharmahusada Indah I No.16E RT01, RW.09, Surabaya	-7.27224	112.77518	7	
+CIMB Preferred Lounge	Jalan Dharmahusada, Surabaya	-7.26856	112.76823	7	a
+Arie & Harry	Galaxy Mall Lt. 3 #323, Surabaya	-7.27196	112.77865	7	
+Cafe Glass Dharma Husada 186 Surabaya	Jalan Prof Dr Mustopo 186, Surabaya	-7.26874	112.77318	7	c
+Central Kalijudan	Kalijudan, Surabaya	-7.26184	112.77756	7	
+RM BuKris Manyar (Spesial Penyet'an)	Jalan Manyar Kertoarjo VI 19, Surabaya	-7.27770	112.76535	7	f
+Dr. Priyanto	Blok C No.2, V Jl. Mojoklanggru Kidul, Surabaya	-7.26967	112.76993	7	h
+Copy Paste	Jl. Jojoran 1 No.3, Surabaya	-7.27200	112.76146	7	c
+Surabaya Berontak Office	Jl. Karang Menur Timur No.9, Surabaya	-7.27490	112.76134	7	
+Ayen Dynasti Dining	Jl. Kertajaya No. 173A, Kecamatan Gubeng	-7.27886	112.76102	7	f
+Gudeg Bu Yul	Jl Kertajaya 171 A, Surabaya	-7.27884	112.76053	7	f
+Auto Glym	Jalan Raya Menur, Surabaya	-7.27958	112.76204	7	
+Kharisma Sentosa, PT	Jl. Pucang anom timur 21, Surabaya	-7.27986	112.76239	7	
+WGN Amsterdam Doner	Jalan Manyar Kertoarjo 12, Surabaya	-7.27973	112.76319	7	
+Pasadena Steak	Jl. Manyar Kertoarjo No. 10, Surabaya	-7.27972	112.76302	7	f
+Goffee	Jl. Manyar Kertoarjo No. 18, Kecamatan Mulyorejo	-7.27970	112.76289	7	c
+Dinas Kebersihan dan Pertamanan Kota Surabaya	Jl. Menur No. 31, Surabaya	-7.27841	112.76325	7	
+Salon & Spa Muslimah Alfafa	Jl. Raya Menur No .29D, Surabaya	-7.27762	112.76263	7	
+Oppie Motor	Jl. Raya Menur No. 29E, Surabaya	-7.27764	112.76257	7	
+Planet Ban Menur Manyar Sabrangan	Jl. Raya Menur No 29 B Rt 02 Rw 07,Kel Manyar Sabrang, Kec S, Kota Surabaya	-7.27746	112.76250	7	
+Kenkev art	Kalidami 5 no 30, Surabaya	-7.27573	112.76224	7	
+Bakwan Sarimurni	Jl. Raya Menur, Surabaya	-7.27497	112.76251	7	f
+freshy jus	jl. raya menur no.02, surabaya	-7.27465	112.76221	7	f
+Macaroni Cuck Gubeng	Jl. Karang Menjangan No. 115 C, Mojo, Kec. Gubeng, Surabaya, Kecamatan Gubeng	-7.27239	112.76163	7	f
+Lapis Kukus Pahlawan Oleh-Oleh khas Surabaya	Jalan Karang Menjangan 159, Mojo, Kec. Gubeng, Surabaya	-7.27397	112.76243	7	f
+Cakra Bhaskara *car wash specialist	menur 5, Surabaya	-7.27536	112.76259	7	
+Alexo Barber Shop	Jl. Karang Menjangan, Surabaya	-7.27549	112.76286	7	
+Indomaret	Jl. Jojoran I, surabaya	-7.27225	112.76391	7	s
+Ampera Cemerlang	Jl. Karang Menjangan No.80, Surabaya	-7.27229	112.76435	7	f
+Junior High School of Muhammadiyah 9	Jalan Jojoran I 50, Surabaya	-7.27261	112.76465	7	
+Puspita Flowers & Gift	Jalan Dharmahusada Indah Barat II Bl A/105, Surabaya	-7.27509	112.76507	7	
+Adam Chinese Food Restaurant	Manyar Kertoarjo, Surabaya	-7.27895	112.76511	7	f
+Amelia Cake & Bakery	Jl Manyar Kertoarjo V/73, Surabaya	-7.27910	112.76495	7	f
+Segobedjo Resto	Jalan Manyar Kertoarjo V / 2 Surabaya, Gubeng	-7.27875	112.76472	7	f
+EL DIABLO skin needle & art	Jln. Manyar Kertoarjo 13 no 23, Surabaya	-7.27796	112.76476	7	
+Perdana Stationary	Jl. Manyar Kertoarjo XIII No. 33, Surabaya	-7.27796	112.76476	7	
+Indolion Property	Jalan Manyar Kertoarjo 11, Surabaya	-7.27784	112.76478	7	
+Drive Thru Samsat Manyar	Jl. Manyar Kertoarjo No. 1, Surabaya	-7.27937	112.76405	7	
+Badan Pendapatan Daerah Provinsi Jawa Timur	Jl. Manyar Kertoarjo No. 1, Surabaya	-7.27899	112.76406	7	
+Warung Bu Sum	Jl. Manyar Kertoarjo XIII, Surabaya	-7.27840	112.76440	7	f
+NET CELLINDO SURABAYA	Jl. Manyar Kertoarjo No.20, Manyar Sabrangan, Kec. Mulyorejo, Surabaya	-7.27988	112.76376	7	
+Marcy et Amie	Galaxy Mall, Surabaya	-7.27691	112.77293	7	
+HC Resto	Jl. Manyar Kertoarjo No. 89, Surabaya	-7.27691	112.77293	7	f
+Icy Blue	Galaxi Mall Ground Floor, Surabaya	-7.27691	112.77293	7	f
+20FIT Surabaya Timur	Jl. Raya Dharmahusada Indah C-5 Blok H No.45, RT 01/09, Muly	-7.27663	112.77297	7	
+Kedai Kaladulu	Jl Dharmahusada Indah D 16, Kecamatan Mulyorejo	-7.27660	112.77306	7	f
+Teta Beauty & Slimming Clinic	Dharmahusada, Surabaya	-7.27567	112.77327	7	
+Kedai Ciamso	Jl Raya Dharmahusada Indah D - 6, Kecamatan Mulyorejo	-7.27541	112.77313	7	c
+Korean Chicken	Jalan Mulyorejo Selatan 1 No.39, Mulyorejo, Kec. Mulyorejo, Surabaya	-7.27568	112.77569	7	f
+GMAHK Anjasmoro	Jalan Anjasmoro No. 12, Surabaya	-7.27540	112.77750	7	m
+Midnight Baker	Jl Dharmahusada Indah II Blok D50, Surabaya	-7.27470	112.77531	7	f
+Kopi Kembang Gula Signature	Jl. Raya Dharma Husada Indah No.75B, Mulyorejo, Kec. Mulyore, Kecamatan Mulyorejo	-7.27494	112.77328	7	c
+Moop Garage House Of Vespa	jl.Jojoran 3E no.3 Surabaya, Kecamatan Gubeng	-7.27560	112.76830	7	
+Lilia Florist	Jalan Kalidami 62, Mojo, Gubeng, Surabaya, East Java	-7.27541	112.76566	7	
+RedDoorz Syariah near Airlangga University Campus B	Jalan Kalidami 67, RT.001\u002FRW.10, Mojo, Gubeng, Surabaya	-7.27507	112.76584	7	
+Kinara Salon Hair&Beauty Treatment	Jl. Jojoran III No.116c, Kecamatan Gubeng	-7.27501	112.76743	7	
+Heaven Pool & Bar	Atlas Sport Club 3rd Floor, Surabaya	-7.27381	112.77088	7	
+Hotel Evora	Raya Menur 18-20, Surabaya	-7.27293	112.76859	7	
+Kidangequipment	Jalan Jojoran I 26, Surabaya	-7.27256	112.76611	7	
+Dokter Spesialis Anak Prof.H.Bambang Permono, Dr.Sp.A.(K)	Dharmahusada Indah Tengah 3/24, Surabaya	-7.27312	112.77492	7	h
+20FIT Surabaya Timur	Jl. Dharmahusada Indah C-5 Blok H No. 45 RT 01/09 Mulyorejo,	-7.27233	112.77374	7	
+Graha HSBC	Jalan Basuki Rahmat No. 58-60, Surabaya	-7.27245	112.77480	7	
+Nasi Babi Ama Original Recipe	Jalan Dharma Husada Indah I 46, Surabaya	-7.27243	112.77673	7	f
+Garage Corner Cafe	Jl Dharmahusada Indah I Blok C No 46 RT.001/RW.09, Mulyorejo	-7.27231	112.77679	7	c
+The Corner	Jl. Dharmahusada Indah I No. C-46, Kecamatan Mulyorejo	-7.27225	112.77673	7	f
+Laundro Shoes Dharmahusada	Jalan Raya Dharma Husada Indah 55, Surabaya	-7.27328	112.77344	7	
+Thirty Three Brew	Jl. Dharmahusada Indah II no 175 Block C, Kecamatan Mulyorejo	-7.27358	112.77592	7	c
+Max	Galaxy Mall 3 Lt G, Kecamatan Mulyorejo, Surabaya	-7.27694	112.77963	7	
+Sego Sambel Kertajaya	Kertajaya Indah Timur I No. 18, Kecamatan Mulyorejo	-7.27982	112.77879	7	f
+Gentong Mas	Jl. Manyar Kertoarjo 57, Kecamatan Gubeng	-7.27990	112.76905	7	f
+mandiri	KCP Kertajaya, Surabaya	-7.27982	112.77187	7	a
+Kredit cepatmobil Suzuki	Jalan Manyar Kertoarjo 20, Surabaya	-7.27930	112.76765	7	
+Suzuki Executive Jatim	Jalan Manyar Kertoarjo 20, Surabaya	-7.27930	112.76765	7	
+Paparisa Restaurant	Mercure Surabaya Manyar	-7.27927	112.76582	7	f
+Leko Langgeng Surabaya	Manyar Kertoarjo deket Kimochi, Gubeng	-7.27799	112.76597	7	f
+Farmer's Boy	Jl. Manyar Kertoarjo V/49, Surabaya	-7.27871	112.76590	7	f
+G&G Beauty Center & Clinic	Jl. Kertajaya Indah Tengah i-316, Surabaya	-7.27864	112.77699	7	
+MarBabi	Jl. Manyar Kertoarjo No.V/39, Mojo, Kec. Gubeng, Surabaya, Kecamatan Gubeng	-7.27828	112.76592	7	f
+Bima Chinese Cuisine	Jalan Manyar Kertoarjo Raya V, Surabaya	-7.27784	112.76580	7	f
+CUP and CRUMBS Downtown Cafe	Jl. Manyar Kertoarjo V / 19, Surabaya, East Java	-7.27782	112.76586	7	c
+Depot 3.6.9 Shanghai Dumpling & Noodle	Jl. Manyar Kertoarjo V No. 16, Surabaya	-7.27767	112.76579	7	f
+Terminal Live Seafood	Jl. Manyar Kertoarjo No. 40, Surabaya	-7.27982	112.76566	7	f
+Papercup Coffee	75 Jalan Manyar Kertoarjo, Surabaya	-7.27988	112.77020	7	c
+Manse Korean Grill	Jalan Manyar Kertoarjo V No.12, Surabaya	-7.27749	112.76563	7	f
+Crab 'n Chef	Jl. Manyar Kertoarjo V/8, Surabaya	-7.27754	112.76601	7	f
+Slice of Cali (by The Pangestu Brothers)	Jl. Manyar Kertoarjo V No.19, Surabaya	-7.27797	112.76603	7	f
+Sugabites Patisserie	Jl. Manyar Kertoarjo VII No. 2, Surabaya, East Java	-7.27852	112.76603	7	f
+PT PURYTEK TUNGGAL PRIMA	Jl. Manyar Kertoarjo 4/15, Surabaya	-7.27744	112.76543	7	
+Four Seeds Coffee	Jl. Manyar Kertoarjo V/6-8, Surabaya	-7.27754	112.76601	7	c
+Ie Hua - Manyar Kertajaya	kertajaya, Kecamatan Gubeng	-7.27694	112.76798	7	f
+Shijima : Japanese Comfort Food	Jl. Manyar Kertoarjo V/8, Surabaya	-7.27731	112.76570	7	f
+Mie Toree	Jalan Raya Dharmahusada Indah No. 118, Surabaya	-7.27865	112.77222	7	f
+Es Teler dan Bakso Daging Sapi Asli	Jl. Manyar Kertoarjo V No. 39, Surabaya	-7.27842	112.76587	7	f
+Pochajjang	Manyar Kertoarjo V/28, Surabaya	-7.27795	112.76555	7	f
+Kenangan Signature	Galaxy Mall 3, Kecamatan Mulyorejo	-7.27719	112.77991	7	c
+Flash Coffee	Jalan Manyar Kertoarjo V 28, Mojo, Gubeng, Surabaya, East Ja	-7.27788	112.76563	7	c
+Bakso Solo Samrat	Jl Manyar Kertoarjo V no 33, Kecamatan Gubeng	-7.27809	112.76599	7	f
+Mama Noor	Jl. Prof. DR. Moestopo No.171, Mojo, Kec. Gubeng, Surabaya, Kecamatan Gubeng	-7.26663	112.76981	7	f
+Ikatan Dokter Indonesia	Jalan Prof. Dr. Moestopo 117, Surabaya	-7.26662	112.76937	7	h
+YOUNG salon	Jl. Dharmahusada Utara 21, Surabaya	-7.26627	112.77019	7	
+Teknik Alat Berat	Jalan Prof Dr Mustopo 167, Surabaya	-7.26525	112.76913	7	
+Lion Parcel - Mojoarum	Jl. Mojoarum II No 26, Mojo, Surabaya	-7.26567	112.77505	7	
+Aria Penangsang PT	Jalan Mojoarum II 59, Surabaya	-7.26606	112.77477	7	
+Omaha Coffe & Eatery	JL. Dharmahusada (Belakang Superindo), Kecamatan Gubeng	-7.26690	112.77177	7	c
+Penta Roti	Jalan Dharmahusada 181, Mojo, Gubeng, Surabaya, East Java	-7.26691	112.77051	7	f
+Dolara$İa	Jln. Dharmahusada 181, Kecamatan Gubeng	-7.26695	112.77048	7	
+Urban Wagyu	Dharmahusada 181, Kecamatan Gubeng	-7.26695	112.77048	7	f
+Excecutive College	Dharmahusada 181, Surabaya	-7.26691	112.77023	7	
+Apotik Inti Farma	Jl. Raya Darmahusada No. 124, Surabaya	-7.26705	112.76923	7	h
+Depot Madiun Masakan Khas "Bu Rudy"	Jl. Dharma Husada No. 140, Surabaya	-7.26717	112.76986	7	f
+Buah Hati School	Jalan Dharmahusada No. 183-185, Gubeng	-7.26712	112.77063	7	
+Nasi Tempe Penyet C-ho	jl Darma Husada, Surabaya	-7.26728	112.77080	7	f
+CIMB Niaga	KCP Dharmahusada, Surabaya	-7.26727	112.76992	7	a
+Terangbulan HARS	Jl. Dharmahusada, Surabaya	-7.26724	112.76949	7	f
+GOLDEN LEAF	Jl. Dharmahusada No. 144, Surabaya	-7.26746	112.77003	7	f
+Oppa Corndog	Jl. Dharmahusada, Kecamatan Gubeng	-7.26759	112.77032	7	f
+Nasi Bebek Sinjay	Jl. Dharmahusada No.160-B, Mojo, Gubeng, Surabaya	-7.26746	112.77113	7	f
+Martabak Abd. Syukur	Jl. Prof. Dr. Moestopo, Surabaya	-7.26759	112.77142	7	f
+Maxonehotels at Dharmahusada Surabaya	Jalan Dharmahusada 189, Surabaya	-7.26755	112.77103	7	
+Bank Central Asia	Jalan Dharmahusada 203, Mojo, Gubeng, Surabaya, East Java	-7.26800	112.77255	7	a
+BCA	KCP Dharmahusada, Surabaya	-7.26799	112.77249	7	a
+Cal Do	Jl. Dharmahusada No.158, Mojo, Kec. Gubeng, Surabaya, Kecamatan Gubeng	-7.26789	112.77096	7	c
+Cakue Peneleh Signature	Jalan Profesor Doktor Moestopo No. 158, Surabaya	-7.26789	112.77103	7	f
+K Sushi Japanese Fusion Cuisine	Jalan Dharmahusada No.160E, Gubeng	-7.26806	112.77110	7	f
+WEBY Heritage	Dharmahusada No. 170, Surabaya	-7.26842	112.77211	7	f
+Sego Meduro Umik	Jl. Dharmahusada 178, Kecamatan Gubeng	-7.26846	112.77258	7	f
+Family Mart	Jl Dharmahusada, Kecamatan Gubeng	-7.26813	112.77271	7	s
+Cak Rusdi	Jl. Dharmahusada, Gubeng	-7.26837	112.77415	7	f
+Pulsa Coffee	Jl. Mulyorejo no.32 Surabaya	-7.26453	112.77791	7	c
+Bu Tin Dharmahusada	Jl. Dharmahusada Utara No. 34, Kecamatan Gubeng	-7.26494	112.77229	7	f
+Boba Koe Mojo	Jalan Mojo Kidul Blok B 102, Surabaya	-7.26954	112.77100	7	f
+Yayan Cell Surabaya	Jalan Mojoklanggru Lor 194, Surabaya	-7.26855	112.77277	7	
+Masakan Roemahan mama Lya	Mojoarum, Surabaya	-7.26889	112.77380	7	f
+UD Lancar	Darmahusada 111, Surabaya	-7.26599	112.76674	7	
+Nasi Bebek Cak Yudi & Empal Thutuk	Jl Dharmahusada 24A, Kecamatan Gubeng	-7.26609	112.76395	7	f
+Toserba Dharmahusada	Jl. Dharmahusada No. 165, Surabaya	-7.26638	112.76818	7	s
+Triple K (Kedai Kopi Kothok)	Jl. Karangmenjangan No. 81, Surabaya	-7.27041	112.76060	7	c
+Nasi Goreng JAGAD	Jl Dharmahusada Indah No. 27-29, Surabaya	-7.27103	112.77372	7	f
+Boedi Utomo	Jalan Bronggalan Sawah VI 105, Surabaya	-7.26241	112.76418	7	
+Warkop Selera Kita	Jalan Dharmahusada Utara 40, Surabaya	-7.26400	112.77251	7	f
+UPTD Ponsos Kalijudan	Villa Kalijudan Indah, Surabaya	-7.26187	112.77702	7	
+GBI Jemaat Kasih	Villa Kalijudan Indah B-4, Surabaya	-7.26399	112.77518	7	m
+PHD (Pizza Hut Delivery)	Jl. Dharma Husada No. 115, Surabaya	-7.26602	112.76514	7	f
+Warunk Upnormal	Jl. Dharmahusada No. 64, Surabaya	-7.26625	112.76458	7	c
+Print & Prosper Digital Photo	Jl. Dharmahusada 77, Surabaya	-7.26570	112.76240	7	
+Cokro's House	Jl Dharmahusada 190, Kecamatan Gubeng	-7.26877	112.77357	7	f
+Rui Noodle Bar	Jl. Dharmahusada No. 56, Kecamatan Gubeng	-7.26617	112.76412	7	f
+Padang Legenda	Jl Dharmahusada 64, Kecamatan Gubeng	-7.26619	112.76475	7	f
+Roti Bakar Bandung	Dharmahusada, Gubeng	-7.26583	112.76273	7	f
+Dermaster	Jl.Dharmahusada Indah Barat I No 3C & 3D Mojo, Surabaya	-7.26955	112.77298	7	
+Signature Event Organizer Office	Jalan Dharmahusada 115, RT.005\u002FRW.005, Mojo, Gubeng, Su	-7.26550	112.76480	7	
+UIN Sunan Ampel Surabaya	Jalan A Yani 117, Surabaya	-7.26557	112.76376	7	
+Optik Cahaya 21	Raya Dharmahusada 115H, Surabaya	-7.26568	112.76504	7	
+Lontong Mie Ny. Marlia	Dharmahusada, Surabaya	-7.26615	112.76387	7	f
+Pempek Farina	Jl. Dharmahusada No. 44, Kecamatan Gubeng	-7.26607	112.76363	7	f
+Haveltea PT Havelindo Vita Lestari	Jalan Kaliwaron 58, Mojo, Gubeng, Surabaya, East Java	-7.26353	112.76740	7	f
+RM Warung Ratu	Jl. Dharmahusada 80, Surabaya, East Java	-7.26631	112.76621	7	f
+Cafe Lek Boedy	Jl. Mojo 1/17b Surabaya, Kecamatan Gubeng	-7.26986	112.76321	7	c
+Apotek ZUHRI	Raya Dharmahusada Indah No. 26, Surabaya	-7.27096	112.77325	7	h
+Cafe Delawcorner	Jl.dharmahusada No.36-D,Mojo,Kota SBY,Jawa, Kecamatan Gubeng	-7.26662	112.76717	7	c
+Ray White Dharmahusada	Jl. Dharmahusada 58A, Surabaya	-7.26444	112.76446	7	
+"TsT" Rent a Car	Jl. Mojoklanggru, Surabaya	-7.26880	112.77120	7	
+Warung Bu Tin	Jl Dharmahusada Utara 34, Kecamatan Gubeng	-7.26447	112.77258	7	f
+Yayasan As Sa’adah	Jalan Pacar Kembang VIII 26, Surabaya	-7.26142	112.76443	7	
+STIKES Yayasan RS. Dr. Soetomo Surabaya	Jl. Karangmenjangan No. 12, Surabaya	-7.26763	112.76044	7	
+Rodex Holiday	Jl. Dharmahusada Blok E No.36, Surabaya	-7.26605	112.76486	7	
+Sop Rempah Mas Yu	Jl Dharmahusada 36, Gubeng	-7.26645	112.76707	7	f
+FUKKURA RESTAURANT & CAFE by Menul Kitchen	Jalan Kaliwaron 312B, Mojo, Gubeng, Surabaya, East Java	-7.26435	112.77621	7	f
+Lawu Jaya Rent a Car	Jl Dharmahusad V/1, Surabaya	-7.26598	112.76109	7	
+Toko Kue Ny. Yasin Zein	Jl. Dharmahusada Indah Utara I No. 25, Surabaya	-7.27024	112.77586	7	f
+Ramah Valuta Jaya	Dharmahusada 78B, Surabaya	-7.26658	112.76601	7	
+RAM Fotocopy dan Print	Jalan Karang Menjangan 34, Surabaya	-7.27101	112.76044	7	
+Toko Roti Chenisya Bakery	Mojo 3 Anggrek no.21, Kota Surabaya	-7.26955	112.76627	7	f
+Mahatma Guesthouse	Jl. Kalikepiting 117B / 5A, Surabaya	-7.26290	112.77133	7	
+Warkop Linglung	Jalan Karang Menjangan 105, Surabaya	-7.27164	112.76113	7	f
+Hotway's Chicken Surabaya Dharmahusada	Jalan Dharmahusada 145, Mojo, Kec. Gubeng, Surabaya	-7.26613	112.76709	7	f
+MIXUE Dharmahusada	Jalan Dharmahusada 121-C, Mojo, Kec. Gubeng, Surabaya	-7.26579	112.76586	7	f
+Lenara Cake & Craft	mojo kidul 129, Kecamatan Gubeng	-7.26889	112.76980	7	f
+Indomaret	Jl. Dharmahusada No. 112, Surabaya	-7.26608	112.76656	7	s
+Bakmi Bintang Palu	Jl. Dharma Husada Indah Bar. 1 No. 3, Kecamatan Gubeng	-7.26951	112.77301	7	f
+Bri Pahlawan Surabaya Cs_0811342428	Jl. Pahlawan Surabaya	-7.26178	112.76299	7	
+Mitra Care Apple Authorized Service Provider	Jl Mayjen Prof. Dr. Mustopo No. 69-B, Surabaya	-7.26584	112.76170	7	
+Barbecue 78	Dharmahusada 172, Mojo	-7.26851	112.77216	7	f
+Hogwart's	Mojo 3 / 16, Surabaya	-7.26931	112.76495	7	
+PT Otak Kanan	Jl. Mojoklanggru Wetan 4/28, Surabaya	-7.27105	112.77130	7	
+Kantor Emn Surabaya	Jl Mulyorejo 68 A, Kecamatan Mulyorejo	-7.26495	112.77946	7	
+BRI KCP Unit Dharmahusada l 0811342428	Jl. Dharmahusada, Surabaya	-7.26552	112.76356	7	a
+Ima Kitchen	Jalan Kali Kepiting Jaya 2, Surabaya	-7.26294	112.77048	7	f
+Market Factory Outlet	Jalan Manyar Kertoarjo 23-25, Surabaya	-7.27176	112.76429	7	
+Tutup Permanen	Jalan Dharmahusada 38, Mojo, Kec. Gubeng, Surabaya	-7.26605	112.76324	7	f
+Lion Parcel - Mojo 3	Mojo 3/49, Surabaya	-7.27128	112.76476	7	
+Borre cafe & resto	raya dharmahusada indah A-8, Surabaya	-7.26951	112.77356	7	f
+Toko Joyoroto	Mojo IV, Surabaya	-7.26998	112.76387	7	
+Remaja Dharmahusada	Jl. Dharmahusada, Mojo	-7.26613	112.76517	7	f
+Pentagon Digital Print	Jl. Karangmenjangan No. 34A, Surabaya	-7.27002	112.76062	7	
+Coopers Chicken	Jl. Raya Dharmahusada Indah no B8, Surabaya	-7.27021	112.77420	7	f
+Darma Food Festival	Jalan Dharmahusada I 25b, Mojo, Gubeng, Surabaya, East Java	-7.26392	112.76078	7	f
+Jalan Kalikepiting No 161 F3	Jalan Kalikepiting no. 161 F3, Pacar Kembang, Kecamatan Tambaksari	-7.26298	112.77534	7	
+Yung Ho	Jl Dharmahusada 24, Kecamatan Gubeng	-7.26640	112.76672	7	f
+Lapangan Futsal Jojoran	Jalan Jojoran, Surabaya	-7.27260	112.76496	7	
+Mensa Binasukses PT	Jalan Pelita VI Kompl Pelita 1, Surabaya	-7.26903	112.77134	7	
+Klinik Dr. Brahmana Askandar	Jl. Prof. DR. Moestopo No.162, Surabaya	-7.26820	112.77142	7	h
+Yulia Suzuki Ngagel	Jalan Manyar Kertoarjo 20, Surabaya	-7.27982	112.76398	7	
+Mie Ayam Puas Surabaya	Jalan Kalidami 29, Surabaya	-7.27487	112.76381	7	f
+Hsbc premier Lounge	Jalan Manyar Kertoarjo, Surabaya	-7.27990	112.76720	7	
+BBQ78 Dharmahusada	Jalan Prof Dr Mustopo 172, Surabaya	-7.26839	112.77221	7	f
+Headlamp Coating	Jl. Dharmahusada Indah Timur VIII No.32, Surabaya	-7.27406	112.78000	7	
+Lekko Manyar Kertoarjo	Jalan Manyar Kertoarjo V 31, Surabaya	-7.27758	112.76595	7	f
+Yung Ho	Jalan Manyar Kertoarjo 34, Surabaya	-7.27986	112.76752	7	f
+Winih Kuntjoro Teman Bisnis Investasi & Menabung anda	Life Taman Melati Merr, Jalan Mulyorejo Utara 201, Surabaya	-7.27698	112.77235	7	
+Berto's Surabaya	Jl. Gubeng Kertajaya XV No.21, Surabaya	-7.27765	112.76141	7	c
+SD Muhammadiyah 18 Surabaya	Jl. Mulyorejo Tengah No.5, Surabaya	-7.26535	112.77937	7	
+C Yo	Jalan Dharmahusada 1 25, Surabaya	-7.26439	112.76100	7	c
+London Beauty Center	Jl. Manyar Kertoarjo No.22, Surabaya	-7.27991	112.76427	7	
+Faaz Dental Laboratory	kav 11, Perumahan Regency One mojo, Jl. Mojo Kidul No.111, Surabaya	-7.26886	112.76874	7	h
+Pt Mensa Bina Sukses	JL Mojoklangru 227 Surabaya	-7.26782	112.77487	7	
+Panoraya Production	Jalan Jojoran I 20, Surabaya	-7.27234	112.76211	7	
+Darmahusada Pomp.Bensin	Surabaya	-7.26675	112.76825	7	
+Fast Print	Jalan Mojo Kidul 149, Surabaya	-7.26882	112.77023	7	
+PB. Suryanaga	Jalan Dharmahusada Indah Barat Blok Aa 212, Surabaya	-7.27685	112.77048	7	
+Stomp Drum Course	Jl. Dharmahusada Indah Bar. No.I 3F, Surabaya	-7.26954	112.77286	7	
+Boncafe Steak and Ice Cream	Jalan Manyar Kertoarjo V 1-5, Surabaya	-7.27744	112.76598	7	f
+GOR CLS Dharmahusada	Jl. Dharma Husada Utara II No.18-B, Surabaya	-7.26572	112.77348	7	
+Masjid Jannatul Ma'wa	Jl. Jojoran 1 Asri No.10, Surabaya	-7.27174	112.76477	7	m
+Dinas Kebersihan dan Ruang Terbuka Hijau	Jl. Raya Menur No.31A, Surabaya	-7.27834	112.76240	7	
+tokobukumurahonline.com	Jl. Raya Dharma Husada Indah No.105, Surabaya	-7.27731	112.77277	7	
+Jaya Mandiri - Match	Jalan Kalijudan Indah X 17, Surabaya	-7.26101	112.77858	7	
+Bintang Arwana	Jl. Jojoran I No.109, Surabaya	-7.27324	112.76888	7	f
+Mano Kamera	Kalikepiting 39, Surabaya	-7.26293	112.76649	7	
+SyamBay Lumpia dan tahu isi	Jl. Kedung Tarukan, RT.02/RW.003, Surabaya	-7.26239	112.76043	7	f
+Proyek One Galaxy Mall Surabaya	Proyek One Galaxy Mall Surabaya	-7.27587	112.77953	7	s
+Masjid Tanwirul Qulub	Jl. Jojoran III No.51, Surabaya	-7.27417	112.76453	7	m
+RDA 87 SoundLighting	Jalan Jojoran I 87, Surabaya	-7.27294	112.76701	7	
+Kantor Cabang CIMB Niaga Surabaya - Dharmahusada	Jl. Dharmahusada No.142, Surabaya	-7.26731	112.76991	7	a
+Vinfast.Surabaya	Jalan Kertajaya 183, Surabaya	-7.27900	112.76122	7	
+Balongrejo,balonggebang,gondang	Balongrejo,Balonggebang, Gondang, Surabaya	-7.27096	112.76031	7	
+Hariyadi Function Hall	Jalan Kaliwaron 58, Surabaya	-7.26331	112.76743	7	
+Kurnia Dental Laboratory	Jalan Mojo Kidul 1 111, Surabaya	-7.26550	112.76606	7	
+Commonwealth Bank	Jalan Manyar Kertoarjo 15, Surabaya	-7.27984	112.76836	7	a
+Kurnia Dental Laboratory	kav 11, Perumahan Regency One mojo, Jl. Mojo Kidul No.111, Surabaya	-7.26886	112.76878	7	h
+Mie Hokkian Rejeki	Jalan Dharma Husada 6, Surabaya	-7.26732	112.77003	7	f
+Elpidos Surabaya	Surabaya	-7.26518	112.77618	7	
+Pasca_unair	Jl. Airlangga, Airlangga, Kec. Gubeng, Kota SBY, Jawa Timur, Surabaya	-7.27267	112.76038	7	
+Bengkel Sinar Agung	Jl. Kaliwaron No.36, Surabaya	-7.26320	112.76640	7	
+BSMI JATIM	Jalan Mojo 3 33, Surabaya	-7.27014	112.76532	7	
+Salon Shibuya	Jalan Manyar Kertoarjo vi/63, Surabaya	-7.27938	112.77084	7	
+Belut Suroboyo Arie Menur	Jalan Karang Menjangan 111, Surabaya	-7.27264	112.76138	7	f
+Hotelku Surabaya	Jalan Karang Menjangan 17, Surabaya	-7.26736	112.76120	7	
+SDN PAKEM4	sempol harjobinangun pakem sleman yogyakarta KM17	-7.26329	112.76348	7	
+Bunda Binatu (jl. Gubeng Kertajaya 9 raya no. 9 surabaya)	Surabaya	-7.27835	112.76077	7	
+Starbuck Manyar Kertoarjo	Jl. Manyar Kertoarjo, Mojo, Gubeng, Surabaya	-7.27981	112.76701	7	c
+Warkop Pelangi	Jl. Manyar Tegal No.71, Surabaya	-7.27802	112.77694	7	c
+TOKO RIA Surabaya	Jalan Raya Menur 19, Surabaya	-7.27597	112.76250	7	
+Ayam Bakar Surabaya	Surabaya	-7.27227	112.76186	7	f
+Ayam Bakar Surabaya	Surabaya	-7.27262	112.76912	7	f
+Kcs Btpn Syariah Surabaya	Jalan Dharma Husada Selatan, Surabaya	-7.26763	112.76939	7	a
+Kopi Neira #8 Kalijudan	Surabaya	-7.26262	112.77391	7	c
+Hyatt Hotel, Surabaya	Surabaya	-7.26728	112.76015	7	
+Hotel Novotel Surabaya Hotel & SuitesJalan Ngagel 173-175(0)31 501 917	Surabaya	-7.26003	112.76957	7	
+TK Harapan Bangsa	Jl. Manyar Tegal No.51, Surabaya	-7.27782	112.77937	7	
+TK. Tunas Harapan	Jl. Kalikepiting No.29 I, RT.002/RW.05, Surabaya	-7.26264	112.76585	7	
+MaxOne Hotel Dharmahusada	Eat Boss, Jalan Prof Dr Mustopo 166, Surabaya	-7.26840	112.77177	7	
+Musholla BAITURRAKHIM	Jl. Karang Menjangan No.39a, RT.001/RW.07, Surabaya	-7.26829	112.76101	7	m
+Nasgor Jawa Ca Napik	Jalan Dharmahusada, Surabaya	-7.26598	112.76617	7	f
+MT"manyar Tegal"	Surabaya	-7.27798	112.77895	7	c
+TK Nabawi	Jl. Jojoran I Blk. AB No.12, Surabaya	-7.27254	112.76555	7	
+Idaman Chinese and Indonesian	Jl. Manyar Kertoarjo V No.65, RT.007/RW.11, Surabaya	-7.27910	112.76578	7	f
+Marl Coffee Roastery - Surabaya	Kalikepiting 6, Surabaya	-7.26124	112.76740	7	c
+Machtwatch	Jalan Dharma Husada Indah Utara 30, Surabaya	-7.27045	112.77460	7	
+SD Negeri 03 Randuagung	Jalan Raya Randuagung 1, Surabaya	-7.27033	112.77797	7	
+Indomie Nyemek Juara	Jl. Kalikepiting Jaya VI No.8, Surabaya	-7.26237	112.76903	7	f
+Jiggy Kastem	Jl. Karang Menjangan III No.RT.003, RW.07, Surabaya	-7.27188	112.76354	7	
+Gereja SMTB Ngangel Surabaya	Surabaya	-7.27715	112.76453	7	m
+Varash Area Surabaya	Perum Galaxy Royal Palace A-15, Jl. Mojoklanggru Kidul blok , Surabaya	-7.27199	112.76842	7	h
+Usaha Makmur Indonesia_Official	Jalan Kalijudan 40, Surabaya	-7.26022	112.77467	7	
+Warung Mama Titik	Jalan jojoran I, Surabaya	-7.27239	112.76292	7	f
+Mie Babat Jembatan Asli	Jalan Dharmahusada, Surabaya	-7.26740	112.77006	7	f
+Infomedia-Menur	Jalan Raya Menur 34F, Surabaya	-7.27719	112.76202	7	c
+Masjid Suhada	Jalan Pacar Kembang 17, Surabaya	-7.26133	112.76122	7	m
+Homestay Kalijudan	Villa Kalijudan Indah J-21, Surabaya	-7.26010	112.77990	7	
+Darmahusada Indah Kampus C	Surabaya	-7.27367	112.77534	7	
+My Buah Hati	Surabaya	-7.27182	112.76420	7	
+Indomaret Fresh Dharmahusada	Jl. Dharmahusada No.56, Surabaya	-7.26608	112.76459	7	s
+Daiichi Teknik	Surabaya	-7.26097	112.76340	7	
+Warkop Dulur Dewe	Jl. Manyar Tegal No.56, Surabaya	-7.27787	112.77953	7	c
+KBTK Al Insan	Jl. Mojo Klanggru Kidul Blk. D No.33, Surabaya	-7.27167	112.76917	7	
+Universitas Airlangga	Jalan Mayjen Professor Dr Moestopo 47, Surabaya	-7.26289	112.76405	7	
+Surabaya Prosthetic & Orthopeadic (SPO)	Jalan Karang Menur 2, Surabaya	-7.27502	112.76037	7	h
+Masjid Kha Dahlan	Jalan Kedung Tarukan Baru IV-F 6, Surabaya	-7.26755	112.76289	7	m
+CIMB Niaga Bank	Jl. Manyar Kertoarjo V No.75-77, Surabaya	-7.27937	112.76573	7	a
+Bakpao Surabaya	Jl. Dharmahusada Indah Utara I No.66 Blok B, Surabaya	-7.27019	112.77602	7	f
+Kalikepiting Jaya	Jalan Kali Kepiting Jaya VII 24, Surabaya	-7.26147	112.77009	7	f
+Majid Al anshor	Jl. Kalidami IV No.25, Surabaya	-7.27620	112.76397	7	m
+Dewi JAWA TIMUR	Surabaya	-7.27986	112.76398	7	
+Bakso Manyar depan Bonet	Jalan Manyar Kertoarjo V 39, Surabaya	-7.27841	112.76589	7	f
+Villa Kalijudan Indah	Jl. Kalijudan Indah Blok, RT.000/RW.00, Surabaya	-7.26213	112.77663	7	
+SMUK St.Stanislaus Lulusan 1999/2000	Jalan Kalijudan 25, Surabaya	-7.26113	112.77411	7	
+Belleview Surabaya	Jalan Dharma Husada Indah I 209, Surabaya	-7.27651	112.77692	7	
+Autoglym Indonesia	Jalan Raya Menur, Surabaya	-7.27876	112.76210	7	
+Restoran Mutiara Manyar Kertoarjo	Surabaya	-7.27840	112.76507	7	f
+Henry suzuki jatim	Jalan Manyar Kertoarjo 20, Surabaya	-7.27982	112.76398	7	
+Gkii	Jalan Dharma Husada Indah Barat III 153, Surabaya	-7.27270	112.77194	7	m
+Kios Software	Jl. Villa Jl. Kalijudan Indah No.H 18B, Surabaya	-7.26165	112.77997	6	
+Karang Menjangan II/17A	Jl. Karang Menjangan II 17 A, Surabaya	-7.26924	112.76231	6	
+PT Bumi Putera Perkasa	Jl. Villa Kalijudan Indah Blok J-40 Mulyorejo , Lt.03 B05, Surabaya	-7.26092	112.77857	6	
+Faculty Of Humanities	jalan airlangga, Surabaya	-7.27280	112.76664	6	
+Violet Accesories Laundry	Jalan Mulyorejo Selatan Baru 33, Surabaya	-7.27825	112.77536	6	
+Jiggy Kastem Surabaya	Jalan Karang Menjangan III 44, Surabaya	-7.26865	112.76091	6	
+Lapangan Olah Raga KONI	Jalan Raya Kertajaya Indah, Surabaya	-7.27858	112.77971	6	
+Masjid Al-Mukarrom	Jl. Mulyorejo No.76, Surabaya	-7.26502	112.77995	6	m
+S1 Pendidikan Bidan Unair	Jalan Mayjen Prof Dr Moestopo 41, Surabaya	-7.26575	112.76010	6	
+AC Mandala Samira Prana	Jalan Kali Kepiting 87a, Surabaya	-7.26311	112.76859	6	
+Bon Ami Restaurant - Dharmahusada	Jl. Raya Dharma Husada Indah No.104 Blok AA19, Surabaya	-7.27707	112.77232	6	f
+Dokter Gigi Hansen Sp Perio	Jl. Dharmahusada Utara No.32, Surabaya	-7.26507	112.77221	6	h
+Point Coffee	Jl. Dharmahusada Utara No.39, Surabaya	-7.26411	112.77225	6	c
+Nasi Goreng Pandawa Karangmenjangan	Jl. Kedung Tarukan Baru II No.A / 2, Surabaya	-7.26698	112.76160	6	f
+Mom's Steak	Jalan Manyar VIII 50, Surabaya	-7.27774	112.76682	6	f
+Auto Motor 2 Spesialis Nissan Datsun	Jl. Pacar Kembang No.109, RW.06, Surabaya	-7.26178	112.76263	6	
+BRI KCP Menur	Jl. Raya Menur No.2 C, Surabaya	-7.27506	112.76229	6	a
+Griya vuri	Jalan Jojoran Baru III 38, Surabaya	-7.27372	112.76575	6	
+Besa Sekar Guna. PT	Surabaya	-7.26818	112.77110	6	
+Praktek Dokter Bersama	Jl. Raya Menur No.28 E, Surabaya	-7.27747	112.76215	6	
+Toko Bangunan Ud Bumi Asri	Jalan Raya Menur 3, Surabaya	-7.27526	112.76255	6	
+Jual Manekin & Hanger Dll	Jalan Manyar Kertoarjo 56, Surabaya	-7.27955	112.76627	6	
+Casa De Cafe Surabaya	Jalan Kertajaya Indah III 521, Surabaya	-7.27870	112.77547	6	c
+Mahatma Guest House	Jl. Kalikepiting Jaya X No.27 005, RT.005/RW.13, Surabaya	-7.26126	112.76832	6	
+Distributor NASA Surabaya Timur	Kalikepiting 6, Surabaya	-7.26037	112.76971	6	
+Sekolah Akhlaq	Jalan Jojoran I 50, Surabaya	-7.27256	112.76460	6	
+Bakso Cak Mus Airlangga	Jl. Karang Menjangan No.81, RT.005/RW.07, Surabaya	-7.27050	112.76015	6	f
+Warkop Pojok 2348	Jl. Dharmahusada No.48, RT.001/RW.05, Surabaya	-7.26629	112.76633	6	c
+Masjid Machfud	Jalan Mulyorejo Tengah, Mulyorejo, Indonesia, Surabaya	-7.26542	112.77973	6	
+Bakso Daging Sapi P. Sabar	Jl. Karang Menjangan No.56, Surabaya	-7.27126	112.76048	6	f
+Dr. J. Ariawan Adimoelja	Jl. Dharmahusada No.192, Surabaya	-7.26861	112.77372	6	
+Nasi Goreng SEMPAL	Jl. Karang Menjangan No.77, Surabaya	-7.27060	112.76092	6	f
+Kantor Notaris Tan Felicia Imantaka	Jalan Dharmahusada 141 B, Mojo,Gubeng, Surabaya	-7.27151	112.77318	6	
+Kopi Kenangan	Galaxy Mall, Surabaya	-7.27699	112.77985	6	c
+Masjid Al Hikmah	Jl. Mojo Kidul, Surabaya	-7.26945	112.77003	6	m
+Kantor Pusat PT Podo Joyo Mashyur	Jalan Raya Kertajaya Indah 47, Surabaya	-7.27998	112.77572	6	
+Bonet	Surabaya	-7.27877	112.76546	6	
+Bank Ina Perdana. PT	Jalan Kertajaya 224, Surabaya	-7.27951	112.76047	6	a
+Gorent - Rental Motor Surabaya	STASIUN GUBENG, Surabaya	-7.27601	112.76878	6	
+Ikan Bakar Sunda	Jalan Dharma Husada 155, Surabaya	-7.26653	112.76703	6	f
+Rumah Batik Adira	Jalan Kertajaya Indah III 51/F-625, Surabaya	-7.27835	112.77539	6	
+Sdn Mojo Vi 225	Jalan Mojo Klanggru 145, Surabaya	-7.26924	112.77037	6	
+Boba Koe	Jalan Mojo Kidul 149, Surabaya	-7.26903	112.76724	6	c
+Indomaret - Kalikepiting 113	Jl. Kalikepiting No.111, Surabaya	-7.26334	112.77072	6	s
+Berdikari Vocational High School	Jl. Prof. DR. Moestopo No.79A, Surabaya	-7.26526	112.76286	6	
+Shinju Japan Career Surabaya	Jalan Dharma Husada Indah Blok B 2, Surabaya	-7.27583	112.77042	6	
+Dinas Pendapatan dan Pengelolaan Keuangan	Jl. Sukodami No.1, Surabaya	-7.27872	112.76447	6	
+STM Pembangunan - Stemba / SMKN 5 Surabaya	Jalan Prof Dr Mustopo 167, Surabaya	-7.26645	112.76869	6	
+TK Bina Prestasi	JL. Mojo No.15-A, Surabaya	-7.27066	112.76505	6	
+GOR Kertajaya	Jalan Kertajaya Indah Timur I 1, Surabaya	-7.27865	112.77918	6	
+Frozen Food AA	Jl. Kalikepiting Jaya II No.9, Surabaya	-7.26239	112.77025	6	s
+Nasi Bebek Pak Sayeki	Jl. Dharmahusada No.125, Surabaya	-7.26595	112.76593	6	f
+Brighton Home	Jl. Dharmahusada No.172, Surabaya	-7.26846	112.77226	6	
+Opo jare	Jalan Kali Kepiting 163, Surabaya	-7.26480	112.77658	6	c
+Gereja Tiberias - Mega Galaxy, Surabaya	Surabaya	-7.27962	112.76292	6	m
+Adam Sioke Siobak	Jl. Manyar Kertoarjo V No.58, Surabaya	-7.27856	112.76560	6	f
+GOR Basket Kertajaya	Jalan Kertajaya Indah, Surabaya	-7.27992	112.77621	6	
+Pangsit Mie Ayam & Bakso	Jalan Karang Menjangan 35, Surabaya	-7.26838	112.76118	6	f
+Ikatan Dokter Indonesia	Jl. Prof. DR. Moestopo No.117, Surabaya	-7.26575	112.76523	6	h
+Mie Setan Surabaya	Jalan Mulyorejo 162, Surabaya	-7.26457	112.77757	6	f
+99 Reflexology	Jl. Manyar Kertoarjo V No.2, Surabaya	-7.27727	112.76574	6	
+Gudang Peluru Surabaya	Jalan Kedung Tarukan Baru 1a, Surabaya	-7.26614	112.76156	6	
+Suzuki GSO Jatim	Jalan Manyar Kertoarjo 10, Surabaya	-7.27966	112.76268	6	
+Satlantas Surabaya	Jl. Manyar Kertoarjo No.1, Surabaya	-7.27933	112.76342	6	
+Ayam Bakar Mama Tatik	Jl. Jojoran I Blk. L No.8, Surabaya	-7.27262	112.76912	6	f
+TK Mojo Indah	Jalan Mojo Kidul 60, Surabaya	-7.26888	112.76809	6	
+Makam Islam Jojoran	Makam Islam Jojoran, Jl. Jojoran III, Surabaya	-7.27491	112.76842	6	
+TK Nitasari	Jalan Dharma Husada Indah Barat IV, Surabaya	-7.27510	112.76981	6	
+Balai RW. V Mojo	Jalan Mojo V, Surabaya	-7.26870	112.76488	6	
+Sewa Genset Surabaya | Barokah Jaya Power	Jl. Kedung Tarukan Baru I No.31, Surabaya	-7.26669	112.76237	6	
+Dr. Santoso Kusumowidagdo	Jl. Raya Dharma Husada Indah No.C15, Surabaya	-7.27379	112.77330	6	h
+Wifali Berkah - WB Trans	Wifali Berkah Trans, Sidoarjo	-7.27768	112.76530	6	
+Depot Mie GNI	Jalan Manyar Kertoarjo 48, Surabaya	-7.27927	112.76564	6	f
+PT. Eleska Hakit » Jasa Sertifikasi Tenaga Teknik Pembangkit Listrik	Surabaya	-7.26213	112.77649	6	
+Pondok Pak Guru	Surabaya	-7.27184	112.76752	6	
+Cardamom Bistro	Jalan Dharma Husada 189, Surabaya	-7.26722	112.77068	6	f
+Private dental office dharmahusada utara 2 no 40	Jalan Dharma Husada Utara II 40, Surabaya	-7.26715	112.77312	6	h
+Bank Permata	Jl. Manyar Kertoarjo V No.52, Surabaya	-7.27838	112.76559	6	a
+Habe Tec | Distributor Resmi Schneider, Legrand, GAE	Jl. Kertajaya No.185F, Surabaya	-7.27907	112.76192	6	
+Perlengkapan Badminton	Jalan Jojoran I 20, Surabaya	-7.27204	112.76947	6	
+TK Kusuma	Surabaya	-7.27144	112.76098	6	
+Zona Tamasya	kaliwaron 58, Surabaya	-7.26405	112.77415	6	
+Zona Tamasya	Jalan Kaliwaron 58, Surabaya	-7.26331	112.76743	6	
+Danar reparasi Tas & Koper	Jalan Jojoran Baru II 7a, Surabaya	-7.27666	112.76756	6	
+Kost Mojoarum	Jl. Mojoarum VII No.28, Surabaya	-7.26652	112.77660	6	
+SMK Berdikari 1 SBY	Jalan Mayjen Professor Dr Moestopo 79, Surabaya	-7.26530	112.76289	6	
+House of Jhony	Jl. Raya Dharmahusada Indah No. D-9, Jl. Raya Dharma Husada , Surabaya	-7.27522	112.77314	6	
+dapurcakiim	Jalan Jojoran I 3d, Surabaya	-7.27183	112.76624	6	f
+Nasi Pecel Ngawi Mbak Sum	Jl. Dharmahusada No.16, Surabaya	-7.26573	112.76173	6	f
+UNIT Kertajaya	Jl. Raya Menur No.2C, Surabaya	-7.27504	112.76220	6	a
+Surabaya International School	Jalan Citra Raya 20B, Surabaya	-7.27914	112.77585	6	
+Widjaja Asthma Centre	Jalan Dharma Husada Indah Utara I 7, Surabaya	-7.27020	112.77724	6	
+SMU IPIEMS	Jalan Menur 1 114, Surabaya	-7.27527	112.76184	6	
+UNAIR Food Centre	Jl. Airlangga I No.19, Surabaya	-7.27206	112.76028	6	f
+Honda AHASS Utama Sari	Jalan Menur, Surabaya	-7.27652	112.76250	6	
+Ppdb smp wachid hasjim 5	Jalan Raya Menur 40, Surabaya	-7.27981	112.76202	6	
+Masjid Al Muslimun	Jalan Gubeng Kertajaya IX 10, Surabaya	-7.27964	112.76073	6	m
+Giras Kita	Jl. Mojo Tegal, Surabaya	-7.27142	112.76460	6	c
+Bidan Bu Yun	Jl. Mojo Kidul, Surabaya	-7.26931	112.76807	6	h
+Jojoran lllA blok.1 NO.11	Jl. Jojoran III No.11 Blok.1, Surabaya	-7.27540	112.77013	6	
+Toko Penjual Mesin Printer Digital juga Cutting Sticker Murah	Jalan Kalidami 26, Surabaya	-7.27515	112.76409	6	
+AutoShower	Jalan Raya Dharmahusada Indah, Surabaya	-7.27261	112.77213	6	
+Al Firdaus Ikan Bakar Dan Sari Laut	Jalan Dharmahusada, Surabaya	-7.26644	112.76706	6	f
+Dokter Jerawat	Jl. Dharmahusada No.192, Surabaya	-7.26881	112.77378	6	h
+Coolcuts Barbershop Iklan	Jalan Kaliwaron 36, Surabaya	-7.26344	112.76779	6	
+Kampung Kopi	Jl. Mulyorejo Tengah No.60, RT.01/RW.03, Surabaya	-7.26750	112.77865	6	c
+Pmii Komisariat Airlangga	Jalan Mojo Klanggru Gang II 12a, Surabaya	-7.26759	112.76739	6	
+Interior Design Kitchen Set Bello	Mulyorejo barat 30, Jl. Mulyorejo Barat No.30, Surabaya	-7.26768	112.77530	6	
+Musholla Baiturrahman	Jl. Karang Menjangan III No.57, RW.03, Surabaya	-7.27069	112.76397	6	m
+The RockBar	Ayana Resorts, Surabaya	-7.27249	112.77061	6	
+Cuci Mobil	Jalan Kaliwaron, Surabaya	-7.26320	112.76647	6	
+Singapore National Academy	Jalan Raya Pepelegi Pd Maspion IV Bl GH/1-6, Surabaya	-7.27882	112.76009	6	
+Ayam Goreng Bu Cokro	Jl. Dharmahusada No.190, Surabaya	-7.26859	112.77352	6	f
+Chubo-Chubo Galaxy Mall	Jalan Dharmahusada, Surabaya	-7.27529	112.76222	6	f
+STIKES Yayasan RS Dr. Soetomo	Jl. Kalidami No.14-16, Surabaya	-7.27508	112.76356	6	
+Tempe Penyet C-Ho	Jl. Dharmahusada No.125, Surabaya	-7.26601	112.76643	6	f
+Area Panjat Tebing Koni	Surabaya	-7.27818	112.77827	6	
+Bumi farm	Jalan Kaliwaron 36, Surabaya	-7.26320	112.76630	6	
+Pentol Taman Mulyorejo	Jl. Mojoklanggru Lor, Surabaya	-7.26836	112.76972	6	f
+Rumah Kopi Kalamula	Jalan Mojo III E 16, Surabaya	-7.26954	112.76543	6	c
+Sinar Jaya Abadi	Jalan Kedung Tarukan Baru IV 7, Surabaya	-7.26609	112.76157	6	
+Warung Kopi Giling	Jalan Raya Menur 2, Surabaya	-7.27513	112.76230	6	c
+Pantai gilimanuk	Gilimanuk, Surabaya	-7.26630	112.76056	6	
+Distributor Mesin Laser Cutting Grafir Akrilik	ADMIN: O&2I5OOO3I7, Jl. Kalidami, Dekatnya Jl. Jojoran I No., Surabaya	-7.27506	112.76484	6	
+Ud. Jaya Motor	60285, Surabaya, Indonesia	-7.27192	112.76945	6	
+My Hanji Cheesecake	Galaxy Mall 1, Jalan Dharmahusada Indah Timur 37, Surabaya	-7.27524	112.77706	6	f
+Distributor Besi Baja CNP Surabaya 0853.2525.9575	Jalan Kalijudan Asri Indah 20, Surabaya	-7.26023	112.77486	6	
+Balai RW 7 Kelurahan Airlangga	Jalan Karang Menur IV 3, Surabaya	-7.27560	112.76075	6	
+Sioke siobak adam galaxi mall	Nautica, Jalan Dharmahusada Indah Timur 35, Surabaya	-7.27643	112.77964	6	f
+Happy Hours Shoes Laundry	Surabaya	-7.27750	112.76038	6	
+Panama Computer Surabaya	Jalan Jojoran 1 63, Surabaya	-7.27270	112.76709	6	
+Stand Herbal Antartikafm	Jln. Makam Auliya Ds. Ngadi - Mojo - Kediri, Surabaya	-7.27417	112.76299	6	h
+Bank Danamon Darmahusada	Jl. Dharmahusada No.168, RT.004/RW.06, Surabaya	-7.26836	112.77194	6	a
+Masjid Grabik FK UNAIR	Jalan profesor doktor mustopo, Surabaya	-7.26575	112.76189	6	
+Pengobatan Mata Glaukoma, Katarak, Retina ,Dll	Jalan Kalijudan Indah 9 7, Surabaya	-7.26116	112.77970	6	h
+Masjid Baitul Muttaqien	Jl. Kalidami, Surabaya	-7.27694	112.76772	6	m
+Emily's Pastry and Bakery	Jl. Mojo Arum I No.2a, Surabaya	-7.26440	112.77480	6	f
+Attic Interior	Jl. Dharmahusada Indah II No.51 Blk L-55, Surabaya	-7.27467	112.77752	6	
+Jalan Mojoklanggru Lor No. 82	Jl. Mojoklanggru Lor No.82, RT.009/RW.04, Surabaya	-7.26829	112.76889	6	
+Frendyk Chandra	Jalan Dharma Husada Indah I 37, Surabaya	-7.27260	112.77589	6	
+Gut Ponsel	Surabaya	-7.26734	112.77079	6	
+Myong Ga Restaurant	Surabaya	-7.26963	112.77344	6	f
+Firstmedia_sby_gresik_sidoarjo	Jalan Raya Menur 19, Surabaya	-7.27585	112.76254	6	
+Optik Seis	Jalan Dharma Husada Indah Utara 30, Surabaya	-7.27045	112.77460	6	
+Fook Hing	Jalan Manyar Kertoarjo 61, Surabaya	-7.27844	112.76453	6	f
+Top Noodle Express	Jalan Jenderal Basuki Rahmat 8-12, Surabaya	-7.27825	112.76562	6	f
+PeMakaman Sentong baru	Warung Kopi Ct, Jalan Nginden Semolo 56, Surabaya	-7.26571	112.77525	6	
+Kampus FKG Unair	Jalan Dharma Husada 147, Surabaya	-7.26608	112.76711	6	
+Bajol Speed Tuner	Jl. Jojoran III No.9, Surabaya	-7.27405	112.76285	6	
+Borre Cafe	Jl. Raya Dharma Husada Indah No.4 (A-8, Surabaya	-7.26938	112.77381	6	c
+Duta Photocopy	Jl. Kedung Sroko No.99A 009, RT.009/RW.03, Surabaya	-7.26575	112.76248	6	
+Warkop D~One	Jl. Dharmahusada No.101, Surabaya	-7.26573	112.76423	6	c
+Drive Through Samsat Timur	Jalan Manyar Kertoarjo 1, Surabaya	-7.27923	112.76299	6	
+Asrama Kebidanan Sutomo	Jl. Karang Menjangan No.16h, Surabaya	-7.26759	112.76009	6	
+The Next Pathway Indonesia - Overseas Education Consultancy	Jl. Manyar Kertoarjo V No.24-26, Surabaya	-7.27772	112.76566	6	
+Luwes	Dharma Husada, Surabaya	-7.26712	112.76926	6	
+Doctor Shoes Indonesia	Jl. Jojoran gg3, No141, Gubeng, Surabaya	-7.27489	112.76800	6	
+Delovely Clinic	Jl. Dharmahusada Utara No.40B, Surabaya	-7.26402	112.77244	6	
+Surya Baskoro Sekti	Jl. Jojoran Timur No.47 Blok C, Surabaya	-7.27386	112.76600	6	
+Masjid Al-Hidayah	Jl. Kertajaya XII A No.14-16, Surabaya	-7.27960	112.76073	6	m
+Nutrisi Otak	Jalan Jojoran I 38, Surabaya	-7.27185	112.76765	6	
+Common rail systen	Jalan Pacar Kembang 113, Surabaya	-7.26196	112.76309	6	
+Ertiga Baru Surabaya	Jalan Manyar Kertoarjo 10, Surabaya	-7.27962	112.76282	6	
+Suzuki Surabaya Sidoarjo	Jl. Manyar Kertoarjo No.20, Surabaya	-7.27978	112.76375	5	
+ms_bekleed_surabaya	Jalan Jojoran 3 174, Surabaya	-7.27554	112.77006	5	
+Musholla al-Amin	Jalan Mojo IV, Surabaya	-7.26908	112.76651	5	m
+Core Hotel Bonet Mbl	Jalan Mojo Klanggru Kidul Blok D, Surabaya	-7.27150	112.76891	5	
+Sate Klopo kedung pengkol IV	Jl. Kedung Pengkol IV, Surabaya	-7.26483	112.76453	5	f
+Corners Cafe Sby	Jalan Mojo 3 34, Surabaya	-7.27223	112.76426	5	c
+Gereja Bethel Indonesia Jemaat Karang Menjangan	Jalan Karang Menjangan 3 124B, Surabaya	-7.27427	112.76231	5	m
+PKBPI	Jalan Gubeng Kertajaya XIII C 30, Surabaya	-7.27786	112.76138	5	
+Wang Fung's Lounge	Villa Kalijudan Indah, Surabaya	-7.26093	112.77832	5	
+Masjid Subulussalam	Jl. Mojo II No.8, Surabaya	-7.26961	112.76402	5	m
+ATM BCA Dharmahusada	Jl. Dharmahusada No.I, Surabaya	-7.26799	112.77245	5	a
+Kitchen Magic	Studio Foodcourt FC-21, 1th Floor, Surabaya	-7.27216	112.77370	5	
+CLS Knights	GOR Kertajaya, Kertajaya Indah Timur I No.1, Surabaya	-7.27825	112.77909	5	
+Ruang Kuliah Kedokteran Forensik & Medikolegal	Jalan Karang Menjangan, Surabaya	-7.27024	112.76058	5	
+Nugraha D,Kos	Jl. Kedung Pengkol VI No.5, Surabaya	-7.26656	112.76379	5	
+Ruang Jiwa Sejahtera (RSUD dr. Soetomo)	Jalan Profesor Doktor Mustopo, Surabaya	-7.26917	112.76064	5	h
+Mega Disc	Jalan Prof Dr Mustopo 121, Surabaya	-7.26579	112.76566	5	
+Mechanix Auto Works	Jalan Kali Kepiting 157A, Surabaya	-7.26396	112.77863	5	
+Jual Beli Mobil Jawa Timur	Jalan Manyar Kertoarjo 20, Surabaya	-7.27982	112.76398	5	
+Masjid At Taqwa	Jl. Mulyorejo Selatan, Surabaya	-7.26816	112.77698	5	m
+Wisata Rasa Dharmahusada	Jl. Dharmahusada No.160a, Surabaya	-7.26796	112.77122	5	
+Yayasan Pendidikan 45	Jl. Jojoran I No.46, Surabaya	-7.27244	112.76428	5	
+Bangwat, PD Pasar Surya	manyar kertoarjo V, Surabaya	-7.27920	112.76474	5	
+RW 12 Kelurahan Mojo	Jalan Jojoran 3 142, Surabaya	-7.27513	112.76852	5	
+Gereja Katholik Santa Maria	Jalan Karang Jatisarono Godean, Surabaya	-7.27975	112.76204	5	m
+Dwipoer Transport Surabaya	Jalan Pacar Kembang 50, Surabaya	-7.26102	112.76038	5	
+Duta Fotocopy	Jln Kedung Seroko, Surabaya	-7.26431	112.76035	5	
+Pernah Dekat Kopitiam	Jalan Karang Menur IV 5, Surabaya	-7.27562	112.76031	5	c
+Futsal	Jalan Jojoran I, Surabaya	-7.27069	112.76610	5	
+Jne	Jalan Kali Kepiting 155, Surabaya	-7.26366	112.77383	5	
+UPTD BPS Kecamatan Mulyorejo	Jalan Mulyorejo 184, Surabaya	-7.26455	112.77824	5	
+Masjid Kusuma Nur	Jalan Menur, Surabaya	-7.27485	112.76152	5	m
+Spbu Pecindilan	Surabaya	-7.26452	112.77857	5	g
+Taman Rektorat Unair Kampus C	Jalan Mulyorejo, Surabaya	-7.27266	112.76551	5	
+Dinindra Rizky Shop	Jalan Menur 4D, Surabaya	-7.27533	112.76175	5	
+Distributor Rangka Atap Baja Ringan Surabaya 0853.2525.9575	Jalan Kalijudan Indah VIII 25, Surabaya	-7.26262	112.77992	5	
+Afgn Baby And Kids	Jl. Jojoran III No.85, RT.015/RW.12, Surabaya	-7.27466	112.76575	5	
+Toko Komputer Surabaya	Jl. Mojo Tegal, Surabaya	-7.26953	112.76068	5	
+Daniel's Holistic Dentistry Center	A21 No, Jl. Raya Dharma Husada Indah No.28, Surabaya	-7.27119	112.77345	5	h
+Delta Viva	Jalan Mojo III F 4, Surabaya	-7.26863	112.76405	5	
+UPTD BPS Kecamatan Mulyorejo	Jalan Mulyorejo 184, Surabaya	-7.26355	112.77757	5	
+MieToree	Jalan Raya Dharma Husada Indah 18, Surabaya	-7.27395	112.77280	5	
+Pasarhanduk	Jl. Prof. DR. Moestopo No.186, Surabaya	-7.26858	112.77323	5	
+Bakso Cak Salam	No Jl. Kalijudan No.40, Surabaya	-7.26024	112.77473	5	f
+Mitra Flower & Decoration	Jalan Gubeng Kertajaya VII G 23, Surabaya	-7.27486	112.76081	5	
+SPBU Kenjeran	Kenjeran, Surabaya	-7.27035	112.77831	5	g
+Intro	Jalan Dharma Husada Indah Tengah V 19, Surabaya	-7.27367	112.77666	5	
+Apotek Bagiana	No.186 Blok C, Jl. Dharmahusada Indah I No.No, Surabaya	-7.27226	112.77699	5	h
+kidangequipment	Jalan Jojoran I 26, Surabaya	-7.27271	112.77036	5	
+Eternity Es Puter	Kaliwaron IV/ 80E, Surabaya	-7.26371	112.76994	5	f
+Nasi Uduk Bu Indah - Kertajaya	Jl. Juwingan Jojoran I Blk. C No.7 I Blok BLK, RT.009/RW.11, Surabaya	-7.27233	112.76668	5	f
+PT Pelindo III Kantor Pusat	Surabaya	-7.26108	112.76793	5	
+SD Negeri Mojo 8	Surabaya	-7.26998	112.76170	5	
+Praktek Prof. Dr. Teddy Ontoseno	Jl. Dharmahusada Indah I No.RT.004, RW.09, Surabaya	-7.27244	112.77845	5	
+Kolam Pancing Arwana	Babatan Pantai, Surabaya	-7.26623	112.76243	5	
+Asclepio	Jalan Raya Dharmahusada Indah C-5 Blok H No. 45, RT.01/RW.09, Surabaya	-7.27252	112.77367	5	
+Penyetan Bu Tatik	Kalidami Sby, Surabaya	-7.27498	112.76427	5	f
+TK Al Hikmah Mojo Kidul	Jl. Mojo Kidul No.93, Surabaya	-7.26928	112.76797	5	
+Warung Pecel Mbak Lin	Jl. Karang Menur Timur No.27, Surabaya	-7.27645	112.76140	5	f
+Polsek Gubeng	Surabaya	-7.27284	112.77051	5	
+Bintang Furniture	Jalan Kaliwaron 304, Surabaya	-7.26407	112.77362	5	
+Penginapan Adinda Galery	Jalan Kedung Pengkol VI 5, Surabaya	-7.26891	112.76131	5	
+Kost manyar tegal no 31	Jl. Manyar Tegal No.31, Surabaya	-7.27791	112.77862	5	
+Ciken Indonesia	Jalan Dharma Husada Indah Blok AA 401, Surabaya	-7.27559	112.77066	5	f
+Masjid Istiqomah	Jalan Jojoran 3 146, Surabaya	-7.27485	112.76980	5	m
+Pmi Jawa Timur	Jalan Karang Menjangan 22, Surabaya	-7.26915	112.76064	5	
+Masjid Nurul Huda	Jalan Jojoran Perintis 1 2, Surabaya	-7.27221	112.76442	5	m
+Djoeragan Pakan Ternak	Jalan Kedung Tarukan 68, Surabaya	-7.26181	112.76051	5	
+Nasi Pecel Madiun Mbak Susi	Jl. Dharmahusada No.110, Surabaya	-7.26674	112.76800	5	f
+Medicom Karmen	Surabaya	-7.26795	112.76091	5	
+Msglow Beauty	Jl. Kalikepiting Z No.161, Surabaya	-7.26255	112.77563	5	
+Pangsit Mie Ayam Jakarta 57	Jl. Dharmahusada Indah II Blk D, Surabaya	-7.27471	112.77583	5	f
+Metode Aku Cepat Membaca Kecamatan Gubeng Kota Surabaya	Jalan Jojoran I 9, Surabaya	-7.27192	112.76945	5	
+Depot Slamet	Jalan Dharma Husada 6B, Surabaya	-7.26991	112.77853	5	f
+Bank Permata	Surabaya	-7.27325	112.76609	5	a
+Importanza	Jl. Dharmahusada III No.2A, Surabaya	-7.26531	112.76132	5	
+Bank OCBC	KCP. Surabaya, Jl. Manyar Kertoarjo No.47	-7.27994	112.76834	5	a
+Swike Surabaya Bejo	samping bakso bonnet, Jl. Manyar Kertoarjo V No.39, Surabaya	-7.27826	112.76591	5	f
+Spareparts lcd / led / Plasma TV	Jalan Mulyorejo Barat 2, Surabaya	-7.26873	112.77602	5	
+Warung Bu Sri. S	Jl. Jojoran I No.37, RT.008/RW.08, Surabaya	-7.27232	112.76434	5	f
+Surabaya Fever	Surabaya	-7.27883	112.77854	5	
+Beras Basmati di Surabaya	0815-2876-4232 (B. Annisa) Beras Basmati Surabaya	-7.26846	112.76210	5	
+Nutrisi Otak	Jalan Jojoran I 38, Surabaya	-7.27233	112.76334	5	
+Batu Suki malang	Surabaya	-7.26247	112.76325	5	f
+Rujak Cingur Manis Gobet Cabang Batu	Jalan Kalijudan 1C, Surabaya	-7.26296	112.77362	5	f
+Xin Rong Chinese Language Center of Surabaya	Jalan Manyar Kertoarjo 26, Surabaya	-7.27974	112.76497	5	f
+Airlangga convention center	Kampus c unair, Surabaya	-7.27903	112.77178	5	
+Mawar Sharon Church	Surabaya	-7.27214	112.77364	5	m
+GWK Denpasar bali	Surabaya	-7.27824	112.77637	5	
+Surabaya Arch Ministry	Jalan Kalijudan iv/8, Surabaya	-7.26214	112.77419	5	
+Container Kebab Turki Baba Rafi	Jl. Dharmahusada No.16, Surabaya	-7.26604	112.76188	5	f
+Burger Up Indonesia	Jalan Dharma Husada Indah I 20, Surabaya	-7.27224	112.77547	5	f
+Dreamland bali	Surabaya	-7.26366	112.76294	5	
+UKM Penalaran Universitas Airlangga	Student Center Kampus C Universitas Airlangga R.302 Jalan Mu, Surabaya	-7.26428	112.77725	5	
+Yayasan Kanker Indonesia Jawa Timur	Jalan Mulyorejo, Surabaya	-7.27560	112.77479	5	
+Masjid Unair Kampus B	Jln Dharmawangsa Dalam, Surabaya	-7.27598	112.76765	5	m
+Si AIR AJAIB milagros Pusat Surabaya 082139546591	Jalan Mojo III I 17, Surabaya	-7.26933	112.76337	5	
+Evb Indonesia	GALAXY MALL- EXT, LT. 1 NO. 177 – 178 JL. DHARMAHUSADA INDAH	-7.27685	112.77726	5	
+SPBU Rest Area Sby - Mlg	Wtc Surabaya, Jalan Pemuda 27	-7.26307	112.76053	5	p
+Vivace Beauty and Hair Make	Jalan Dharma Husada Indah I 188, Surabaya	-7.27242	112.77892	5	
+Vivace Beauty and Hair Make	Jalan Dharma Husada Indah I 188, Surabaya	-7.27112	112.77326	5	
+Menur Ko KMS	Jl. Raya Menur Ko KMS, Surabaya	-7.27644	112.76271	5	
+Si AIR AJAIB milagros Pusat Surabaya 082139546591	Jalan Mojo III I 17, Surabaya	-7.26998	112.76302	5	
+Teknik Listrik Smkn 5 Surabaya	Jalan Prof Dr Mustopo 169, Surabaya	-7.26659	112.76910	5	
+YPM At-Tauhid Pusat	Jalan Mojo Kidul 55, Surabaya	-7.26521	112.76598	5	
+Resto tokyo	Jalan Manyar Kertoarjo 33c, Surabaya	-7.27963	112.76720	5	f
+Franchise Mas JaC	Jl. Mojo Kidul 165, Surabaya	-7.26939	112.76853	5	
+Sahabat Yatim Dhuafa Surabaya	Jl. Kaliwaron No.58, Surabaya	-7.26347	112.76734	5	
+Askandar Tjokroprawiro	Jl. Dharmahusada No.164, Surabaya	-7.26822	112.77161	5	h
+SD Negeri Airlangga 3	Surabaya	-7.27566	112.76112	5	
+Kantor Dispenduk Capil Surabaya	Jalan Sukodami II 1, Surabaya	-7.27828	112.76397	5	
+Warung Mak Eco	Jalan Manyar Tegal, Surabaya	-7.27800	112.77722	5	f
+Daiichi Resto and Karaoke	Jalan Manyar Kertoarjo XIII No.41-43, RT.02/RW.17, Surabaya	-7.27850	112.76471	5	f
+Warung Penyetan Kalidami	Kalidami Sby, Surabaya	-7.27506	112.76347	5	f
+Depot Bejo	Jalan Dharma Husada 36, Surabaya	-7.26661	112.76694	5	f
+TK Handayani	Jl. Pacar Kembang No.77, Surabaya	-7.26137	112.76111	5	
+PANDORAproduction	Urban Mansion, Jalan Jojoran 1 117, Surabaya	-7.27264	112.76911	5	
+Hartono Elektronika	Kertajaya indah timur, Surabaya	-7.27052	112.77993	5	
+Gereja Bethel Tabernakel	Surabaya	-7.26019	112.76933	5	m
+Masjid Nurul Huda	Jalan Jojoran Perintis 1 2, Surabaya	-7.27580	112.76744	5	m
+Dr Iswanto Pratanu	Jl. Dharmahusada Indah Tim. IX Blok L128 No.5, RT.005/RW.09, Surabaya	-7.27419	112.77854	5	h
+Giras Warjo	Jl. Kalidami No.1A, Surabaya	-7.27486	112.76255	5	c
+Depot Pecel Bu Yati	Jalan Dharmahusada 48, Surabaya	-7.26635	112.76665	5	f
+UD Dorang Sehat	Jalan Kali Kepiting 125, Surabaya	-7.26805	112.76934	5	f
+Dentist Diah Gracia	Jl. Dharma Husada Selatan No.37, Surabaya	-7.26805	112.77096	5	h
+Basement 1 Galaxy Mall	Galaxy Mall Extention, Surabaya	-7.27503	112.76327	5	p
+Bakso Pak No	Jl. Dharmahusada No.74, Surabaya	-7.26623	112.76562	5	f
+Giras Ijo	Kalidami I No.16, Surabaya	-7.27599	112.76318	5	c
+Setia Sentosa Teknik	Jalan Mojo Kidul, Surabaya	-7.26416	112.76428	5	
+Aula Fajar FEB Unair	Surabaya	-7.26755	112.76068	5	
+Laboratorium Hematologi	Jalan Karang Menjangan 18A, Surabaya	-7.26948	112.76060	5	
+Gie'O Frame	Jalan Mulyo Rejo Baru 4 11A, Surabaya	-7.26439	112.77803	5	
+Bon Cafe Boutique	Jalan Manyar Kertoarjo V 1-5, Surabaya	-7.27766	112.76594	5	f
+Susah Senang Kopi	Kalikepiting 6, Surabaya	-7.26201	112.76704	5	c
+Gondrong Coffe	Mulyo Rejo, Surabaya	-7.26802	112.77741	5	c
+Masjid Al Qurba	Jl. Kedung Pengkol Gg. 2 No.23a, Surabaya	-7.26453	112.76435	5	m
+Nasi Goreng Jawa Cak Sogun	Jl. Kertajaya No.244, Surabaya	-7.27930	112.76118	5	f
+Erindo Auto Servis Spesialis	perum permata wiyung, Surabaya	-7.27723	112.76080	5	
+Sony Authorized Service Center	Jalan Menur 8, Surabaya	-7.27730	112.76206	5	
+Pasar klewer	Sate Solo Pak Dono, Jalan Kalasan 28, Surabaya	-7.26716	112.76983	5	
+Bakso Viral Surabaya	Jalan Dharma Husada Indah I 8, Surabaya	-7.27193	112.77403	5	f
+Yayan Cell	Jalan Mojoklanggru Kidul J 164, Surabaya	-7.26792	112.77448	5	
+Nugraha homestay surabaya	Jalan Kedung Pengkol Wetan 5, Surabaya	-7.26347	112.76466	5	
+Tarantula Barak Coffee	Jl. Kedung Sroko No.135, RW.03, Surabaya	-7.26573	112.76046	5	c
+Yayan Cell	Jalan Mojoklanggru Kidul J 164, Surabaya	-7.27042	112.76707	5	
+SMA Kr. Petra 1	Jalan Lingkar Dalam Barat Perum Graha Family, Surabaya	-7.27897	112.76999	5	
+MBS CCTV	Jalan Dharmahusada Indah Barat Blok Bb 22, Surabaya	-7.27690	112.77023	5	
+Griya Cantik	Kaza City Mall, Jalan Tambak Segaran 45, Surabaya	-7.27626	112.76501	5	
+RS Hewan Fkh Unair Kampus C Unair	Jalan Mulyorejo, Surabaya	-7.26429	112.77682	5	h
+Masjid Choirul Amin	Surabaya	-7.27127	112.76153	5	m
+Bebek Cak Roeslan	Jl. Kertajaya No.252, Surabaya	-7.27802	112.76241	5	f
+Apartemen	Jalan Mulyorejo Selatan Baru 201, Surabaya	-7.27832	112.77396	5	
+Syaifud Al islami suzuki	Jalan Manyar Kertoarjo 20, Surabaya	-7.27982	112.76395	5	
+Pupuk Klof	Jalan Manyar Kertoarjo 63D, Surabaya	-7.27959	112.76655	5	
+Aurora Bakery	Jalan Manyar Kertoarjo 28, Surabaya	-7.28000	112.76479	5	f
+Ayam Goreng Oleng	Jl. Jojoran I No.23, RT.006/RW.07, Surabaya	-7.27210	112.76266	5	f
+Indonesian Law Today	Jalan Manyar Kertoarjo 10, Surabaya	-7.27927	112.76306	5	
+Bebek cak sandy	Jalan Dharma Husada Indah II 38B, Surabaya	-7.27486	112.77921	5	f
+Grosir Tas Ransel Sekolah Murah	Jalan Gubeng Kertajaya XI 15, Surabaya	-7.26824	112.77531	5	
+PT. HGM Surabaya	Jl. Raya Gubeng No. 19-21, Surabaya	-7.27585	112.76254	5	
+Bu hj marlan catering	Jalan Kali Kepiting Jaya 8, Surabaya	-7.26098	112.76901	5	
+Sambel bu rudi surabaya	Jalan Darmahusada, Surabaya	-7.26673	112.76201	5	c
+Pondok Kedung	Surabaya	-7.26271	112.76356	5	
+Bank BTPN KCP Manyar Kertoarjo	Jl. Manyar Kertoarjo No.19, RT.007/RW.11, Surabaya	-7.27964	112.76626	5	a
+ROU Asian Meatery	Jalan Dharma Husada Indah Selatan 7 19, Surabaya	-7.27684	112.77637	5	f
+ROU Asian Meatery	Jalan Dharma Husada Indah Tengah V 19, Surabaya	-7.27076	112.77581	5	f
+Elok motor X ifspeed	Jl. Gubeng Kertajaya XV No.1, Surabaya	-7.27898	112.76144	5	
+Kontraktor Surabaya	Pacar Kembang 8-30A, Surabaya	-7.26176	112.76431	5	
+Atap Sejuk Surabaya	Jalan Bhakti Husada III 27, Surabaya	-7.26655	112.76527	5	
+Milagros Surabaya	Jalan Kali Kepiting 89, Surabaya	-7.26312	112.76923	5	h
+Randhy Brighton Manyar	jl raya dharmahusada indah AA8/86, Surabaya	-7.27654	112.77068	5	
+Noodle House & Kitchen East Coast	Kejawan Putih, Surabaya	-7.26718	112.77322	5	f
+Pisang Keju Jojoran	Jl. Jojoran I No.40, Surabaya	-7.27237	112.76381	5	f
+SDN Mojo IV Sby	Jalan Kalidami III, Surabaya	-7.27583	112.76392	5	
+Grosir Sepatu Flat Surabaya 085648601744	Jalan Jojoran V Tim 21, Surabaya	-7.27503	112.76906	5	
+Bright N Smart	Jalan Dharma Husada 181, Surabaya	-7.26688	112.77055	5	
+Rafanda Auto Garage Jual Beli Mobil second	Jalan Mojo Kidul Blok G 23, Surabaya	-7.27107	112.76993	5	
+Sarang Preman !	Surabaya	-7.26012	112.76283	5	
+Mlaku Mlaku Travel	Jalan Kedung Pengkol VI 29, Surabaya	-7.26358	112.76451	5	
+Es Teler Bonet	Jalan Manyar Kertoarjo V 39, Surabaya	-7.27838	112.76594	5	f
+Poli Umum dan Gigi Unair	Kampus B Universitas Airlangga, Surabaya	-7.26306	112.76364	5	h
+Rumah makan Soto bogor & masakan khas manado	Jl. Bhakti Husada I No.12, Surabaya	-7.26620	112.76418	5	f
+SMK Pariwisata Satya Widya	Jl. Karang Menjangan, Surabaya	-7.27470	112.76225	5	
+Primagama	Jalan Kalijudan 34B, Surabaya	-7.26064	112.77451	5	
+Mitra Medicare	Jalan Dharma Husada 36, Surabaya	-7.26661	112.76694	5	h
+Pusat Elektronik Surabaya	Jl.Ganjaya.no 230.kertajaya.gubeng.kota SBY.jawa timur, Surabaya	-7.27933	112.76057	5	
+Toko Pertanian Sae Tani	Jalan Gubeng Pajok 3, Surabaya	-7.27348	112.76785	5	f
+Wendy's Galaxy Mall	Jalan Dharma Husada Indah Timur IV, Surabaya	-7.27183	112.77978	5	f
+Dimz Speed Motor	Jl. Kedung Tarukan No.120, Surabaya	-7.26202	112.76244	5	
+SMP Dhaniswara Surabaya	Jl. Kalidami No.14-16, Surabaya	-7.27503	112.76356	5	
+Kspm Feb Unair	Jalan Airlangga 4, Surabaya	-7.27581	112.76031	5	
+Lapota Nauli Simatupang	Surabaya	-7.27714	112.76560	5	f
+Kantor Pemasaran Guna Wangsa Apartment Manyar	Jalan Raya Dharma Husada Indah 104, Surabaya	-7.27651	112.77242	5	
+Joyoroto Groceries	Jl. Mojo IV No.32 A, Surabaya	-7.26888	112.76594	5	f
+EXCEDIO Event Organizer	Blok D - 232, Jl. Dharma Husada Indah Selatan VII No.15, Surabaya	-7.27579	112.77642	5	
+Katsu Rakyat	Jl. Karang Menjangan No.2, Surabaya	-7.27445	112.76231	5	f
+Galeri Bordir Komputer	Jl. KaliKepiting Jaya 8 No.14, RT.013/RW.05, Surabaya	-7.26052	112.76941	5	
+Poliklinik Stiesia	Manyar Kartika, Surabaya	-7.26904	112.76617	5	h
+Takophika - Bonnet Swalayan	Jalan Manyar Kertoarjo 5 62, Surabaya	-7.27956	112.76698	5	f
+�HuruHaraAdventure�	Jalan Jojoran 3 19, Surabaya	-7.27527	112.77116	5	
+Yayasan Satsuki Peduli Indonesia	Jalan Villa Kalijudan Indah 1, Surabaya	-7.26236	112.77589	5	
+Perguruan Pencak Silat Bintang Surya	Surabaya	-7.26370	112.76267	5	
+Apotek Farmasiana	Jalan Dharma Husada Indah Utara IV 37, Surabaya	-7.27076	112.77581	5	h
+Herbal Halal Mart	Jalan Jojoran 1 156, Surabaya	-7.27216	112.76212	5	
+Tita Andrean Salon and Wedding Package	Jalan Mulyorejo 9, Surabaya	-7.26431	112.77690	5	
+Sunrise Plastic	Jalan Kalikepiting 175, Surabaya	-7.26373	112.77493	5	
+KMK St. Algonz	Universitas Airlangga, Surabaya	-7.26595	112.76614	5	
+�HuruHaraAdventure�	Jalan Jojoran 3 19, Surabaya	-7.27409	112.76375	5	
+M.kenzie devansyah	Jalan Kalidami 23, Surabaya	-7.27493	112.76392	5	f
+Masjid As Salam	SMA Negeri 2 Surabaya, Jalan Bkr Pelajar 48	-7.26317	112.76632	5	m
+Perdana Electronics Surabaya	Jalan Raya Menur 40, Surabaya	-7.27981	112.76202	5	
+Sewa Aneka mobil atau Truk jenis Pickup dan box di Wilayah Surabaya	Jalan Jojoran III 156, Surabaya	-7.27506	112.76926	5	
+Wisata Jaya	DIR, Surabaya	-7.27182	112.76420	5	
+Bakso Bakar Pahlawan Trip Malang	Surabaya	-7.27844	112.77020	5	f
+Masjid Roudhotul Jannah Perumahan ITS	Jl. Kalikepiting No.21A, Surabaya	-7.26113	112.76789	5	m
+Bidan Ny. Wolita M. Sawong	Jl. Mojo Kidul, Surabaya	-7.26971	112.77046	5	h
+Alvinogravilla Sports	Jalan Kali Kepiting Jaya 8, Surabaya	-7.26270	112.77059	5	
+Lapangan Basket WM	Jalan Kalijudan 37, Surabaya	-7.26033	112.77359	5	
+Pearl Reflexiology	Jalan Manyar Kertoarjo, Surabaya	-7.27850	112.76524	5	
+Cofano	Jl. Manyar Kertoarjo V No.62, Surabaya	-7.27903	112.76515	5	f
+BEST Church	Jalan Manyar IV 8, Surabaya	-7.27919	112.76525	5	m
+Wong Solo Ayam Bakar	Jalan Manyar Kertoarjo 44, Surabaya	-7.27992	112.76365	5	f
+Pecel bu lilik	Jl. Manyar Kertoarjo Jl. Mleto Gg. 1, Surabaya	-7.27990	112.76725	5	f
+U Property Dharmahusada	Jalan Dharma Husada 39, Surabaya	-7.27321	112.77296	5	
+Dermaga Seafood Restaurant	Jalan Manyar Kertoardjo 35, Surabaya	-7.27945	112.76325	5	f
+Gor Unair	Universitas Airlangga Kampus C, Surabaya	-7.26771	112.77540	5	
+Warkop COC	no Jl. Kedung Tarukan No.100, Surabaya	-7.26171	112.76237	5	c
+Poltekes Surabaya Jurusan Analis Kesehatan	Jalan Karang Menjangan, Surabaya	-7.27033	112.76227	5	
+Pakuwon City	Villa Royal, Surabaya	-7.27074	112.76335	5	
+Minimarket Jaya	Jalan Kedung Sroko 87, Surabaya	-7.26329	112.76015	5	
+pps.satu hati.surabaya	Jalan Pacar Kembang V E 20c, Surabaya	-7.26019	112.76788	5	
+sendok kayu	Jalan Mojo Klanggru Lor 56, Surabaya	-7.26789	112.76797	5	f
+MVPPrint.id	Jalan Manyar Kertoarjo VII 23, Surabaya	-7.27840	112.76781	5	
+pita sablon surabaya	Jl. Kalikepiting Jaya IV No.9, Surabaya	-7.26232	112.76967	5	
+Penyetan cak jenggot	Jl. Karang Menjangan II 11-b, Surabaya	-7.26910	112.76203	5	f
+Dekor balon uwwu	Jalan Jojoran 1 32, Surabaya	-7.27267	112.76344	5	
+Harmoni Cafe and Resto	Jalan Bromo 44, Surabaya	-7.27291	112.76730	5	f
+Makam Mulyorejo	Jl. Mulyorejo Selatan, Surabaya	-7.26922	112.77657	5	
+Dermaster Surabaya Timur	Jalan Dharma Husada Indah I 1/37, Surabaya	-7.27435	112.77380	5	
+Bni	KLN Dharmahusada, Surabaya	-7.26609	112.76688	5	a
+Vens Cafe	Jl. Sukodami I No.22, Surabaya	-7.27711	112.76389	5	c
+Toko Gamalama	JL. Dharmahusada No.107, Mulyorejo, Surabaya	-7.26605	112.76658	5	
+Ayam Goreng Putra Pemuda	Jalan Manyar Kertoarjo V 67, Surabaya	-7.27937	112.76569	5	f
+RM. Bromo Asri	Jalan Raya Probolinggo - Pasuruan, Surabaya	-7.26896	112.77375	5	f
+Bakso Cukul -- Surabaya	Kombes M Duriyat, Surabaya	-7.26673	112.76825	5	f
+Klub Sehat Happy Ceria	Jl. Kalijudan No.14, Surabaya	-7.26156	112.77436	5	
+Putu Merc-Benz Motor	Jl. Kalikepiting No.35, Surabaya	-7.26291	112.76610	5	
+SDN Airlangga IV/201 Surabaya	Jalan Karang Menur IV 19, Surabaya	-7.27663	112.76173	5	
+GPdI Sejahtera Kedung Tarukan Baru	Jl. Kedung Tarukan Baru IV No.18, Surabaya	-7.26659	112.76275	5	m
+Spectrum-Indo-Transport	Jl. Jojoran III No.144, Surabaya	-7.27537	112.77055	5	
+Lab bakteriologi Analis kesehatan	Jalan Karang Menjangan 18A, Surabaya	-7.26934	112.76291	5	
+Bank BRI	Jalan Dharma Husada Mojo Gubeng, Surabaya	-7.26577	112.76230	5	a
+Ibu Indra Rumah Makan	Jalan Dharmahusada 154, Surabaya	-7.26771	112.77066	5	f
+Excedio Wedding Planner	Jl. Dharma Husada Indah Selatan VII No.6, Surabaya	-7.27623	112.77627	5	
+Gerbang Tol Gunungsari	Jalan Gunungsari, Surabaya	-7.27614	112.76514	5	
+Jade Imperial ID	Jalan Dharma Husada Indah I 37, Surabaya	-7.27206	112.77679	5	s
+Persebaya Store	Surabaya	-7.26396	112.77222	5	
+Kapuk Beach	Surabaya	-7.27221	112.77364	5	
+Witox Excel Salon	Jalan Karang Menjangan 131, Surabaya	-7.27307	112.76205	5	
+Yayasan Peduli Kanker Anak Indonesia -YPKAI	Jl. Dharmahusada Indah Tim. IX No.14 Blok L141, RT.005/RW.09, Surabaya	-7.27437	112.77941	5	
+Wawan Dental Lab	Jalan Jojoran I I/54, Surabaya	-7.27269	112.76678	5	h
+Kepiting Kenari	Jalan Manyar Kertoarjo 94, Surabaya	-7.27939	112.76713	5	f
+STMJ Kalidami	Jalan Kalidami, Surabaya	-7.27247	112.77467	5	c
+Dr. Rachmat Hoediono	Jl. Raya Dharma Husada Indah No.74 Blok A44A, Surabaya	-7.27463	112.77269	5	h
+Hot Pot Town	Jalan Manyar Kertoarjo V 104, Surabaya	-7.27955	112.76575	5	f
+angkringan mojok baee	Jl. Dharmahusada Utara No.40B, Surabaya	-7.26392	112.77257	5	c
+Laptop Q	Jl. Karang Menjangan No.62, Surabaya	-7.27146	112.76068	4	
+Tan Xiang ciakpo	Jalan Dharma Husada Indah Utara I 7, Surabaya	-7.27020	112.77724	4	
+Dapur Olla	Jalan Pacar Kembang V 2, Surabaya	-7.26149	112.76120	4	c
+Mabes Gojek 1927	Jl. Mojo Kidul No.23, Surabaya	-7.26629	112.76642	4	c
+Warungn Mejoyo	Jalan Raya Kalirungkut 55, Surabaya	-7.27585	112.76528	4	f
+Gunawan Beauty and Bridal Salon	Jalan Manyar Kertoarjo I 63, Surabaya	-7.27970	112.76735	4	
+Rodex Holiday Tours and Travel	Jalan Dharma Husada 36, Surabaya	-7.26661	112.76694	4	
+Kopi Konnichiwa	Jl. Dharmahusada Indah Bar. No.I 3G, Surabaya	-7.26951	112.77296	4	c
+ROTI IN Bakery	No, Jl. Dharmahusada Indah III No.24 C-208, Surabaya	-7.27273	112.77751	4	f
+Klinklin Surabaya	Jl. Mojo Kidul No.23, Surabaya	-7.26654	112.76635	4	
+Hadi Pranoto & Rekan	Jl. Karang Menjangan III No.23C, Surabaya	-7.27143	112.76265	4	
+Property Twentyone Indev	Jalan Dharmahusada 115, Surabaya	-7.27833	112.77198	4	
+SPS PPT Tunas Mekar Sari	Jl. Kedung Tarukan Wetan No.1, Surabaya	-7.26371	112.76369	4	
+Warung Tombo Luwe	Jl. Raya Menur No.32, Surabaya	-7.27798	112.76215	4	f
+Marcel Salon	No, Jl. Dharmahusada No.119-C, RT.005/RW.01, Surabaya	-7.26587	112.76572	4	
+Saltworld Republic Fishing Tackle	Jl. Mojo Kidul Blk. I No.32, Surabaya	-7.27165	112.76723	4	
+Stats Me	Jalan Kaliwaron 58, Surabaya	-7.26331	112.76743	4	
+Nasi Goreng Nikita	Jl. Karang Menjangan No.61, Surabaya	-7.26892	112.76090	4	f
+Bengkel GBT Laras Imbang Dharmahusada	Jalan Dharmahusada 36, Surabaya	-7.26661	112.76700	4	
+Ninda Boutique	no 19 Jalan Kalidami No.2, Surabaya	-7.27539	112.76414	4	
+Warkop Giras	Jalan Komplek KMS No.3, Surabaya	-7.27687	112.76256	4	c
+Surya Utama Agung Teknik	Jalan Kertajaya Indah 8, Blok G 512, Surabaya	-7.27998	112.77794	4	
+RK IKM lantai 2 fk unair	Jalan Mayjen Professor Dr Moestopo 47, Surabaya	-7.26553	112.76002	4	
+Inferno 178	Jl. Prof. DR. Moestopo No.178, Surabaya	-7.26845	112.77259	4	
+Warung Purnama	Jalan Dharmahusada, Surabaya	-7.26565	112.76494	4	f
+Warung Bebek Goreng H. Slamet	Jalan Ngagel Jaya Utara 6, Surabaya	-7.26256	112.76662	4	f
+MasTri Daihatsu Purwokerto	Jalan Gerilya 28, Purwokerto	-7.27890	112.76115	4	
+Wahana Ilmu CV	Jalan Kali Kepiting 97, Surabaya	-7.26315	112.76978	4	
+Klinik Hewan Mitreka Satwa	Jalan Kalikepiting 147, Surabaya	-7.26390	112.77821	4	
+Exclusive Photo & Video Production	Ruko Raya Kalikepiting 125/BA-5, Surabaya	-7.26115	112.76756	4	
+Rental Motor Surabaya	Jalan Kedung Tarukan Wetan 1, Surabaya	-7.26425	112.76326	4	
+Soto Ayam Pak Yanto	Jl. Prof. DR. Moestopo No.192, Surabaya	-7.26836	112.77424	4	f
+I Plus Salon and Bridal	Mojo Klanggru Wetan IV No.1, Surabaya	-7.26980	112.77187	4	
+TK Dwi Warna Jaya	Jalan Mulyorejo Selatan 1, Surabaya	-7.26829	112.77714	4	
+Ballop	Kertajaya Indah III F527 No 26, Surabaya	-7.27864	112.77490	4	
+Bakso Solo Pak Min	Jl. Kalijudan III No.15, Surabaya	-7.26122	112.77532	4	f
+Toko Wardji	Jl. Gubeng Kertajaya XIII D, Surabaya	-7.27789	112.76144	4	f
+Istana Boneka	Jalan Manyar Kertoarjo V 23, Surabaya	-7.27856	112.76551	4	
+Dimsum Mbledos Produsen	Jalan Kalijudan 25, Surabaya	-7.26080	112.77431	4	f
+Bebek Goreng H. Purbo	Jl. Karang Menjangan III No.24, Surabaya	-7.26968	112.76265	4	f
+Cafe 55	Jalan Sukadami 3, Surabaya	-7.27813	112.76460	4	c
+Apotek Viva Generik	Jalan Kalidami 37 RT. 02 RW. 09, Surabaya	-7.27502	112.76390	4	h
+ICCU GBPT RSUD Dr. Soetomo	Jalan Mayjend Prof Dr.moestopo 6-8, Surabaya	-7.27110	112.76302	4	h
+Ie Hua Hakka Chinese Food	Jl. Manyar Kertoarjo V No.4, Surabaya	-7.27735	112.76570	4	f
+Logam mulia Rgold	Jalan Mojo Kidul 7F, Surabaya	-7.26821	112.76650	4	
+Asep Motor	Jl. Jojoran III No.107, Surabaya	-7.27478	112.76652	4	
+Warkop Iwan Sinyo	Surabaya	-7.27307	112.76759	4	c
+Sari Ronche	Jl. Karang Menjangan Gg. VIII No.4, RT.002/RW.08, Surabaya	-7.27225	112.76089	4	
+Indo Grosir Store	Jalan Prapen, Surabaya	-7.27502	112.76013	4	
+KAMPUNG KSnyell	Kalidami VIII No.1, RT.004/RW.10, Surabaya	-7.27633	112.76505	4	
+Apong Seafood	Jalan Manyar Kertoarjo 45, Surabaya	-7.27991	112.76811	4	f
+Republik Ludruk Indonesia	Jalan Karang Menjangan 21, Surabaya	-7.26694	112.76122	4	
+Galaxy Royal Palace	Jl. Mojo Klanggru Kidul III, Surabaya	-7.27194	112.76845	4	
+Ceker Mercon Karang Menjangan	Jl. Jojoran I No.1, Surabaya	-7.27205	112.76132	4	f
+The Dharma	No Jl. Dharmahusada I No.25, Surabaya	-7.26419	112.76094	4	
+Waluyo Sport	Jl. Mojo I No.5, Surabaya	-7.26919	112.76375	4	
+cakrawarta.com	Jalan Jojoran III 42, Surabaya	-7.27426	112.76443	4	
+Bank Mega	Jl. Dharmahusada No.141, Surabaya	-7.26611	112.76672	4	a
+Darma Production	Jl. Dharmahusada, Surabaya	-7.26445	112.76097	4	
+Konsulat Jenderal Filipina	Jl. Kaliwaron No.128 003, RT.003/RW.02, Surabaya	-7.26400	112.77314	4	
+Pujasera Lini 9	Jl. Kedung Tarukan No.122, Surabaya	-7.26203	112.76249	4	f
+Pecel Aroma	Jl. Dharmahusada No.108C, Surabaya	-7.26666	112.76781	4	f
+kost putri AN 2	Jl. Jojoran IV, Surabaya	-7.27322	112.76366	4	
+Sate Ayam & Sate Daging Klopo	Jl. Karang Menjangan No.67, Surabaya	-7.26927	112.76088	4	f
+Lab Kimia Fisik FST Unair	Mulyorejo, Surabaya	-7.26617	112.76639	4	
+Ingat Property Ingat Edmund Tjiadi	Jalan Dharma Husada Indah I 195, Surabaya	-7.27236	112.77715	4	
+Warung 36	Jalan Dharma Husada Indah I 36, Surabaya	-7.27222	112.77673	4	f
+Asrama Pangeran Antasari	Jl. Karang Menjangan No.23, Surabaya	-7.26738	112.76105	4	
+YPIA English Course	Jalan Dharmahusada Indah Barat I 3, Surabaya	-7.27212	112.77943	4	
+Bee: Software Akuntansi dan Kasir Indonesia	Jalan Kalijudan 18, Surabaya	-7.26139	112.77911	4	
+Kalikepiting No. 163-J	Jl. Kalikepiting No.163-J, RT.008/RW.05, Surabaya	-7.26258	112.77575	4	
+Village Garden Kav 26	Jl. KaliKepiting Jaya V No.17, RT.010/RW.05, Surabaya	-7.26236	112.76937	4	
+Jojoran 3A Blok 7 No 16A	Jl. Jojoran IIIA No.16A Blok 7, Surabaya	-7.27648	112.76993	4	
+Ballroom Laguna	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2, Surabaya	-7.27901	112.76197	4	
+Cahaya Mercusuar Indonesia	Jalan Dharma Husada Indah I 16E, Surabaya	-7.27220	112.77505	4	
+Legacy Photography	Raya No., Jl. Dharmahusada No.126, RT.001/RW.04, Surabaya	-7.26714	112.76927	4	
+Avian Brands	Surabaya	-7.27006	112.77374	4	
+Vins Club Gym	Jl. Raya Menur No.2A, Surabaya	-7.27491	112.76232	4	
+Jojoran 1/23	Jl. Jojoran I No.23, Surabaya	-7.27211	112.76266	4	
+Warung Pojok jojoran V	Jl. Jojoran Timur No.5, RT.005/RW.08, Surabaya	-7.27362	112.76424	4	c
+Favor Language Center	Jl. Kalijudan, Surabaya	-7.26264	112.77402	4	
+AA GYM	Jalan Dharma Husada Indah I 1, Surabaya	-7.27590	112.77519	4	
+Warkop Semar	Jalan Jojoran 1 42, Surabaya	-7.27237	112.76389	4	c
+Waroeng Darryl Baru	Jl. Jojoran I No.42-D, RT.004/RW.08, Surabaya	-7.27296	112.76402	4	f
+Majelis Ulama Indonesia	Intiland Tower Surabaya, Jalan Panglima Sudirman 101	-7.26506	112.76585	4	
+Depot favor-it	Jl. Dharmahusada No.36-A, RT.001/RW.04, Surabaya	-7.26662	112.76743	4	f
+Hendro Gunawan Dr SpPD | Surabaya	Jalan Raya Dharmahusada Indah Bl F-201/123-125, Surabaya - E	-7.27247	112.77293	4	h
+Lembaga Perlindungan Anak	Jalan Dharmahusada Indah Utr IV B/127, Surabaya	-7.27109	112.77590	4	
+Mood Booster Surabaya	Jl. Jojoran I No.20 blok A, Surabaya	-7.27203	112.76630	4	c
+Adiyasa Wicaksana	Ruko Wisma Property 21, JL. Dharma Husada No. 115 Blok A1, S	-7.26598	112.76505	4	
+Panti Asuhan Elpidos	Jl. Mojoarum VI No.15B, Surabaya	-7.26545	112.77725	4	
+Makam Islam Karang Menjangan	Jl. Jojoran I, Surabaya	-7.27194	112.76397	4	
+Laundry Kiloan	Jl. Pacar Kembang V E No.37, RW.11, Surabaya	-7.26082	112.76754	4	
+PT. Tata Perkasa Abadi Indonesia	Jl. Dharmahusada Utara No.37, Surabaya	-7.26459	112.77216	4	
+Resto Kenari	Jalan Manyar Kertoarjo, Surabaya	-7.27894	112.76627	4	f
+Toko Bunga Kayoon	Jalan Pacar Kembang II 115, Surabaya	-7.26059	112.76205	4	
+IECC - Overseas Study Partner	Jl raden wijaya giri banyuwangi jawa timur	-7.27394	112.76872	4	
+Rumah Makan Podo Tresno	Jl. Raya Menur No.1, Surabaya	-7.27507	112.76263	4	f
+GBIS Taman Getsemani	Jl. Dharma Husada Indah Barat V Blok AA-33, Surabaya	-7.27588	112.77197	4	m
+Celebes Sea Food RMI Kebun Bibit	PKL Kebun Bibit, Surabaya	-7.26066	112.76115	4	f
+Warung DH Pujasera Vegetarian	Jalan Kaliwaron 124, Surabaya	-7.26403	112.77280	4	f
+CV. Lawu jaya	No Jl. Dharmahusada V No.1, Surabaya	-7.26353	112.76146	4	
+Samsung SmartTV Digital City	Jalan Dharmahusada Indah Tinur 37-39, Surabaya	-7.27206	112.77679	4	
+Gudeg Yogya Bu Surti	Jl. Kedung Tarukan Baru IV, Surabaya	-7.26605	112.76275	4	f
+Praktek spesialis mata Dr.H.Priyanto	Jalan Mojo III E 2, Surabaya	-7.26951	112.77026	4	h
+Masjid Rodhotul Falah	Jalan Dharma Husada 14, Surabaya	-7.26941	112.77959	4	m
+Masjid Rodhotul Falah	Jalan Dharma Husada 14, Surabaya	-7.26570	112.76470	4	m
+Felicia Imantaka Notary Office	Jl. Dharmahusada Indah II No.12 Blk D44, Surabaya	-7.27459	112.77431	4	
+Green Wash Laundry and Wet Cleaning	Jalan Kertajaya Indah Tengah 24, Surabaya	-7.27996	112.77673	4	
+Asrama Mahasiswa Antasari Karang Menjangan 23 Surabaya	Jalan Karang Menjangan 23, Surabaya	-7.26749	112.76093	4	
+Coffee Toffee Indonesia Office PT	Jalan Dharma Husada 181, Surabaya	-7.26727	112.77074	4	c
+Refresh Laundry	Jl. Karang Menjangan No.3, Surabaya	-7.26637	112.76102	4	
+Praktek Dokter Gigi Soebiyanto	Jl. Manyar Kertoarjo XIII No.27, Surabaya	-7.27818	112.76476	4	h
+Pecel Tumpang Karmen	Jalan Karangmenjangan, Surabaya	-7.27052	112.76186	4	f
+Ruang Flamboyan	Jalan Profesor Doktor Moestopo, Surabaya	-7.27109	112.76060	4	
+AIESEC Surabaya	Jalan Kaliwaron 58, Surabaya	-7.26332	112.76775	4	
+Gepruk Geprek Menur/Gubeng	Jl. Karang Menjangan No.112, Surabaya	-7.27421	112.76223	4	f
+Penyetan Cobek HR7 & Haaae Drink	Jl. Karang Menur I No.14, RT.006/RW.07, Surabaya	-7.27466	112.76073	4	f
+Willfitness Gubeng	Jl. Raya Menur No.42, Surabaya	-7.27878	112.76206	4	
+Yayasan Pondok Sosial Kalijudan	Villa Kalijudan Indah Bl U/2-4,Kaliyudan,Mulyorejo, Surabaya	-7.26124	112.77842	4	
+Warung Bu Ca'	Jl. Karang Menjangan No.76, Surabaya	-7.27196	112.76096	4	f
+Rhapsody Music School	Jalan Manyar Kertoarjo 5 41, Surabaya	-7.27859	112.76582	4	
+Lakuyaa Hijab	Jalan Jojoran 1 29, Surabaya	-7.27567	112.76771	4	
+Lapangan Perumahan ITS	Jalan Kalikepiting Perumahan ITS, Surabaya	-7.26340	112.76722	4	
+Sate Kelopo Karmen	Jalan karangmenjangan, Surabaya	-7.27031	112.76128	4	f
+STMJ Kertajaya	Jalan Manyar Kertoadi, Surabaya	-7.27995	112.76429	4	f
+Santa Agnes	Jalan Mendut, Surabaya	-7.27911	112.76411	4	
+Pisa Kafe	Jalan Manyar Kertoarjo 47, Surabaya	-7.27995	112.76830	4	f
+Homeals 21	Jl. Jojoran III No.63, RT.007 RW008, Surabaya	-7.27461	112.76464	4	
+Warung Nasi Ar Ridho	Mal Galaxy 132-133, Pacarkembang, Jl. Dharmahusada Indah Tim, Surabaya	-7.26393	112.77561	4	f
+Rasul Rasul Keluarga	Jalan Pacar Kembang 79, Surabaya	-7.26033	112.76456	4	
+99 Laundry	Jl. Mojo Kidul No.99, Surabaya	-7.26928	112.76832	4	
+Batagor & Siomay Mbah Umi	Jl. Dharmahusada Jojoran I No.121 Blok C, RT.005/RW.01, Surabaya	-7.26581	112.76585	4	f
+Kerso	Jl. Kalidami No.20, Surabaya	-7.27512	112.76369	4	
+Masjid Al-Azhar	Jl. Mojo Gg. IV No.21, Surabaya	-7.26837	112.76498	4	m
+Manar Mandiri	Jl. Sukodami II No.9A, Surabaya	-7.27724	112.76327	4	
+Nona Muda	The Dharma Indah Regency 2, Surabaya	-7.27317	112.76768	4	
+Rumah Sakit Lisa Anggraini Subrata	Jl. Mojo Kidul No.1, Surabaya	-7.26545	112.76633	4	h
+CV. Pesona Nusantara	Jl. Mulyorejo Utara No.59, RT.005/RW.01, Surabaya	-7.26433	112.77922	4	
+Drg. Christian Kho	Jl. Dharmahusada Utara No.24, RT.007/RW.02, Surabaya	-7.26560	112.77219	4	h
+Penyetan Artomoro Surabaya	Teras Dharmahusada, Jl. Dharmahusada No.162 A-B, Surabaya	-7.26830	112.77117	4	f
+Itechno Computer	Jl. Jojoran V Timur Blk. B Jl. Jojoran I No.5, Surabaya	-7.27245	112.76634	4	
+Bakpau Hongkong	Ruko Center Point, Surabaya	-7.27560	112.76736	4	f
+SMPK Santo Stanislaus 2 Surabaya	Jl. Kalijudan No.25 - 33, Surabaya	-7.26097	112.77417	4	
+Dokter Post	Jalan Dharma Husada Indah Barat V 221, Surabaya	-7.27587	112.77052	4	h
+Irawan Suraya Candra	Jl. Dharmahusada Indah Utara IV No.21, Surabaya	-7.27113	112.77585	4	h
+Kedai yessnack	Jl. Jojoran I No.63A, Surabaya	-7.27221	112.76935	4	c
+Raveloux.Official	Jalan Dharma Husada 9, Surabaya	-7.27392	112.77230	4	
+Lontong Mie & Lontong Lodeh Pak Ndut	Depan Bank CIMB NIAGA, Jl. Manyar Kertoarjo No.15, Surabaya	-7.27951	112.76540	4	f
+Komisi Penanggulangan AIDS Provinsi Jawa Timur	Jl. Dharma Husada Utara VII No.7, RT.004/RW.02, Surabaya	-7.26450	112.77341	4	
+Gembul Glider	Jl. Jojoran III No.37a, Surabaya	-7.27423	112.76398	4	
+Mitra Buana Sekurindo	Jl. Prof. DR. Moestopo No.115 Kav F, Surabaya	-7.26576	112.76501	4	
+Kost Pengkol Three	Jalan Kedung Pengkol 3 6, Surabaya	-7.26554	112.76389	4	
+Tahu Campur Pak Ali	Jl. Prof. DR. Moestopo No.16, Surabaya	-7.26592	112.76198	4	f
+Dokter Kandungan Dr. Ernawati Widodo	Jl. Dharmahusada Utara No.29, RT.007/RW.02, Surabaya	-7.26515	112.77200	4	
+Bursa kacamata	Jalan Jojoran I 46, Surabaya	-7.27252	112.76421	4	
+Musicalo Studio	Jalan Mojoklanggru Kidul Blok H 10, Surabaya	-7.27049	112.76856	4	
+TK Aisyiyah Mojo	Jalan Mojo Kidul 3, Surabaya	-7.26923	112.76863	4	
+Omah que	Jl. Bronggalan 2G No.58B, Surabaya	-7.26011	112.77055	4	
+TK Pelangi Kasih	Jalan Kalikepiting 123,Pacarkembang,Tambaksari, Surabaya	-7.26320	112.76959	4	
+Warkop Cak Dikin	Jl. Manyar Kertoarjo IV No.59, Surabaya	-7.27846	112.76524	4	c
+Donat Gembuloni	Jalan Kalidami 2, Surabaya	-7.27494	112.76292	4	f
+Perdana teknik ac	Jl. Mojo III No.48, Surabaya	-7.27108	112.76454	4	
+Bofit Petshop	Jalan Mojo Kidul 48, Surabaya	-7.26572	112.76640	4	
+Resto One Restaurant	Jalan Prof. Dr. Moestopo, Surabaya	-7.26716	112.76957	4	
+TK & Kelompok Bermain Islam Al-Hikmah	Jalan Mojo Klangru Kidul 93, Surabaya	-7.27188	112.76977	3	
+Lensa Hidup	Jalan Kertajaya Indah III 17, Surabaya	-7.27844	112.77415	3	
+sb mulya perkasa	Jl. Jojoran IV No.12-C, Surabaya	-7.27331	112.76287	3	
+Balai RW VI pacarkembang	Jl. Pacar Kembang gang VIII, Surabaya	-7.26096	112.76467	3	
+Liangkey Guitar Course	Jl. Manyar Kertoarjo VIII No.19, Surabaya	-7.27778	112.76718	3	
+HARI TUA	Jalan Jojoran I 4, Surabaya	-7.27183	112.76635	3	
+Warung Bu Nana	Jl. Mulyorejo Tengah No.74, RW.03, Surabaya	-7.26778	112.77800	3	f
+Adiyasa Surabaya	Jalan Dharma Husada 21, Surabaya	-7.26926	112.77853	3	
+Kos Griya Bima	Jl. Mojo III No.20 a, Surabaya	-7.26989	112.76508	3	
+Juice Rudi	Depan Jalan Karang Menjangan No. 39 007 01, Surabaya	-7.27010	112.76077	3	f
+MPI	Kalikepiting 2, Surabaya	-7.26113	112.76743	3	m
+Bakso Boneth	Jalan Manyar Kertoarjo, Surabaya	-7.27997	112.76732	3	f
+Kertajaya Indah Timur Blok F	Jl. Kertajaya Indah V No.7, Surabaya	-7.27959	112.77296	3	
+Warkop Cak Kasnun	Jl. Dharmahusada IV, Surabaya	-7.26601	112.76241	3	c
+Klinik Mata dr. Martin Sentosa	Jl. Dharmahusada Indah III No.21, Surabaya	-7.27166	112.77788	3	h
+Bidan F. Sri Retnaningtyas	Jl. Kalikepiting Jaya Gg. III No.22, Surabaya	-7.26089	112.77087	3	h
+Bits Miliartha. PT	Jalan Kertajaya Indah tengah, Surabaya	-7.27999	112.77645	3	
+Kos Surabaya	Jalan Jojoran I 13, Surabaya	-7.27208	112.76614	3	
+Warung 30	Jl. Kalidami No.30A, Surabaya	-7.27519	112.76407	3	f
+La Zazbia Parfum	Surabaya	-7.26598	112.76216	3	
+Nasi Krawu Bu Surabaya	Jl. Manyar Kertoarjo XIII, Surabaya	-7.27848	112.76458	3	f
+Dr Chen Skin Care	Jalan Manyar Kertoarjo V/69, Surabaya	-7.27781	112.76566	3	h
+Yamcha waroeng fusion	Jalan Ir. H. Soekarno, Surabaya	-7.27555	112.77760	3	f
+Ghifa Optik	Jl. Karang Menjangan No.110, RT.005/RW.08, Surabaya	-7.27417	112.76237	3	
+Bakwan Tennis Cak Cekrek	Jl. Raya Menur No.7, Surabaya	-7.27538	112.76251	3	f
+Warung Mas Santeng	Jl. Karang Menjangan No.25, Surabaya	-7.26768	112.76096	3	f
+Sego Cumi Duo Jago	Jl. Dharmahusada Indah II No.38 Blk D, Surabaya	-7.27478	112.77584	3	f
+Good Hardware	Jalan Kalijudan 26E, Surabaya	-7.26021	112.77390	3	
+Ruang Praktikum B FKG Unair	Universitas Airlangga, Jalan Mayjen Prof Dr Moestopo 47, Surabaya	-7.26446	112.76005	3	
+Waroeng Spesial Sambal Mulyorejo	Sutorejo Prima Utara II / POD-124, Surabaya	-7.26350	112.76897	3	f
+Mie Aceh Bang Zakir	Jalan Menur, Surabaya	-7.27447	112.76227	3	f
+Parkiran Faal Fakultas Kedokteran Universitas Airlangga	Jl. Kedung Sroko No.117, Surabaya	-7.26479	112.76004	3	p
+Apotek Dharmahusada	Jl. Dharmahusada No.176, Surabaya	-7.26852	112.77254	3	h
+SMK Kesehatan Bina Husada Surabaya	Jalan Kalidami 14, Surabaya	-7.27510	112.76361	3	
+Sarang penyamun	Jalan Jojoran 1 71, Surabaya	-7.27257	112.76573	3	
+Warung Nasi Bu Sarmi	Jl. Mulyorejo No.28, Surabaya	-7.26445	112.77782	3	f
+Kedai 9	Jl. Jojoran IIIC No.59, Surabaya	-7.27692	112.76883	3	f
+Pasar Jojoran	Jalan Jojoran 1, Surabaya	-7.27280	112.76671	3	c
+Bengkel Djoe Speed Surabaya	Jl. Kalijudan HKSN Gg. I No.25, RT.01/RW.01, Surabaya	-7.26270	112.77515	3	
+Starkids Dental	Jalan Dharma Husada Indah I 15, Surabaya	-7.27265	112.77940	3	h
+Asett Printing and Packaging	Jl. Dharmahusada No.79X, Surabaya	-7.26578	112.76244	3	
+Wijaya Baru. CV	Jalan Menur 42, Surabaya	-7.27596	112.76201	3	
+Soto Madura Parres	Jl. Dharmahusada No.91-99, Surabaya	-7.26567	112.76397	3	f
+Endorsement	Jalan Pacar Kembang V D 51, Surabaya	-7.26007	112.76781	3	
+Endorsement	Jalan Pacar Kembang V D 51, Surabaya	-7.26109	112.76044	3	
+Rainbow Car Parking	Jl. Dharmawangsa dalam, Surabaya	-7.27218	112.76018	3	p
+Empat Putra Jaya	Jalan Dharmahusada 112, Surabaya	-7.26968	112.77979	3	
+Agen Kopi Merah Red Koffie	Jl. Kedung Tarukan Gg. I No.10, Surabaya	-7.26223	112.76134	3	c
+Bandeng Moza	Jl. Kalikepiting No 111 Kav 3, Surabaya	-7.26324	112.77077	3	f
+WARTEX penyetan YONO / Menerima Pesanan	Jl. Kalikepiting No.163, Surabaya	-7.26257	112.77575	3	f
+Kue ijo surabaya by Ama Recipe	Jalan Dharma Husada Indah II L163, Surabaya	-7.27491	112.77966	3	f
+Giras Ijo	Jl. Mojo III No.41, Surabaya	-7.27068	112.76485	3	c
+UD. Aan Sinar Mandiri	Jalan Dharma Husada Indah Utara gang 14 blok u depan no.403, Surabaya	-7.26799	112.77911	3	
+U&I English Course	Jalan Dharma Husada Permai II 60, Surabaya	-7.27212	112.77943	3	
+La Divine - Artisan Gelato	Jalan Dharma Husada 148, Surabaya	-7.26723	112.76989	3	f
+JJ Abadi CUCI Motor	Jalan Jojoran 1, Surabaya	-7.27216	112.76212	3	
+Bangkit Para Penuai	Jalan Pacar Kembang 79, Surabaya	-7.26035	112.76460	3	
+Gor Basket Kertajaya	Jalan Kertajaya Indah, Surabaya	-7.27627	112.77789	3	
+P and P Studio	Jl. Dharmahusada No.77, Surabaya	-7.26580	112.76231	3	
+OCBC NISP Cab. Darmahusada	Jalan Dharma Husada 60, Surabaya	-7.26575	112.76424	3	a
+Giras 51	Gg. VI, Surabaya	-7.26735	112.77898	3	c
+agenfotocopymurah.blogspot.com	Jalan Karang Gayam Wetan Gang 1 7A, Surabaya	-7.26392	112.76740	3	
+Treble Store	Jalan Mulyorejo Utara 109, Surabaya	-7.26771	112.77958	3	
+Warung Bu Yono	Jl. Raya Menur No.1, Surabaya	-7.27509	112.76256	3	f
+Marlin Cafe and Resto	Jl. Karang Menjangan No.105b, Surabaya	-7.27160	112.76105	3	c
+Kost pak ketut	Jl. Mojo 3 Mawar No.24, Surabaya	-7.26957	112.76659	3	
+kosan para pejantan tampan	Jalan Mojo III 26, Surabaya	-7.26989	112.76508	3	
+Wisma Property 21	Jalan Dharma Husada 115, Surabaya	-7.26621	112.76446	3	
+Charlotte Promotion	Jl. Dharmahusada Indah Tengah I No.C-49, Surabaya	-7.27279	112.77641	3	
+Titis Sampurna. PT	Blok D, Jl. Dharmahusada Indah Sel. II 26 A, Surabaya	-7.27549	112.77382	3	
+Sekretariat DMI JATIM	Jl. Kalidami IV No.3, RT.009/RW.09, Surabaya	-7.27631	112.76353	3	
+Crispy Spicy Chicken Unair	Jl. Kedung Tarukan Wetan No.5, Surabaya	-7.26410	112.76322	3	f
+Samporna Toko	Jalan Dharmahusada 125, Surabaya	-7.27267	112.77518	3	
+Anggrek	Jl. Kalidami No.10, Surabaya	-7.27503	112.76337	3	f
+Bengkel Nogo Baru Motor	Jalan Raya Menur 10, Surabaya	-7.27726	112.76203	3	
+CV Mirza Teknik Indonesia Servis AC	Jl. Jojoran IIIA No.24 Blk 4, Surabaya	-7.27591	112.76936	3	
+Farmers boy kopitaim	Jalan Manyar Kertoarjo V 49, Surabaya	-7.27743	112.76574	3	c
+Xarir	Jalan Jojoran 1, 63, Surabaya	-7.27259	112.76701	3	
+Asosiasi Kontraktor Konstruksi Indonesia	JL. Mojoklangkru Wetan IV No.20-21 A, Surabaya	-7.27069	112.77162	3	
+Mojo Kidul Blok G/2	Jl. Mojo Kidul Blk. G No.2, Surabaya	-7.27017	112.76867	3	
+PT Bintang Timur Tekhnika	Jl. Jojoran I No.109, Surabaya	-7.27320	112.76888	3	
+Rumah Surabaya	Jalan Dharma Husada Indah II 50, Surabaya	-7.27479	112.77580	3	
+Amanah Aqiqoh dan Catering	Jl. Jojoran I Blk. AB No.24, Surabaya	-7.27176	112.76590	3	
+Martabak Terang Bulan Classic	Jl. Kalijudan, Surabaya	-7.26017	112.77484	3	f
+Jojoran V No 6	Jl. Jojoran Gg. V No.6, Surabaya	-7.27391	112.76434	3	
+Warung sego sambel	Jl. Kedung Sroko No.120, Surabaya	-7.26495	112.76026	3	f
+Attic	Jalan Raya Dharmahusada 152, Surabaya	-7.26773	112.77060	3	
+Anisa telur asin	Jl Jl. Kedung Tarukan Wetan II No.14, Surabaya	-7.26492	112.76295	3	f
+Mabes Ninja 66 Nascar Community Surabaya	Jl. Pacar Kembang 2 No.75, Surabaya	-7.26037	112.76251	3	
+Quicklin	Jalan Mojo Kidul 50, Surabaya	-7.26804	112.76654	3	
+Vega Motor	Jl. Jojoran I No.29 B, Surabaya	-7.27224	112.76308	3	
+Kos	Jl. Kedung Tarukan, Surabaya	-7.26253	112.76334	3	
+Flusso Kita	Jalan Kalijudan Indah III 40, Surabaya	-7.26099	112.77837	3	
+Warung Tempe Penyet Airlangga	Jl. Karang Menjangan No.3, Surabaya	-7.26644	112.76106	3	f
+Sempol Daging Mumang	Indomaret, Jalan Kalidami 15, Surabaya	-7.27438	112.76231	3	c
+Warung mak aris	Jl. Mojo Kidul No.145, RT.002/RW.05, Surabaya	-7.26903	112.77026	3	f
+Holy Scriptures Religion	Jalan Pacar Kembang 79, Surabaya	-7.26032	112.76454	3	
+Qonitats-Jasaweddingmuslimorganizermurahberkualitassejawatimur	Jl. Mojoklanggru Lor No.65B RT04, RW.04, Surabaya	-7.26802	112.76842	3	
+Pray For The Peace	Jalan Pacar Kembang 79, Surabaya	-7.26058	112.76450	3	
+Musholla At Taqwa	Jalan Mojo 2 3, Surabaya	-7.26968	112.76613	3	m
+Surabaya Rental Laptop	Jl. Mojoklanggru Lor No.12B, Surabaya	-7.26430	112.76790	3	
+Kalikepiting	Jl. Kalikepiting Jaya VI No.6a, Surabaya	-7.26244	112.76905	3	
+Kalikepiting 131	Jl. Kalikepiting No.131 RT07, RW.05, Surabaya	-7.26353	112.77241	3	
+Kalidami Farma Apotik	Jl. Kalidami No.25, Surabaya	-7.27496	112.76373	3	h
+Roti O - Galaxy Mall 3	Galaxy Mall 3, Lt Dasar No G-343B, Surabaya	-7.27700	112.77979	3	f
+Dharmahusada 115/A3	Jl. Kedung Pengkol IV No.2 Blk B, RT.005/RW.05, Surabaya	-7.26540	112.76481	3	
+Alami Dental Laboratory	Jl. Kedung Tarukan Baru IV C No.17, Surabaya	-7.26719	112.76335	3	h
+Warung soto daging	Jl. Kedung Tarukan No.110/114, Surabaya	-7.26177	112.76210	3	f
+Warung Pojok Umik	Jl. Kaliwaron No.306, Surabaya	-7.26421	112.77561	3	f
+THEWANDERER RED v2.0: Offline Store, Workshop, Studio by DSRD Group Pr	Jl. Jojoran 1 Perintis 1 No.1D, Surabaya	-7.27311	112.76663	3	
+Kelompok Bermain Aisyiyah 12	Jl. Mojo Kidul No.3, RW.5, Surabaya	-7.26577	112.76628	3	
+Kresna Jaya Abadi	JL. Jojoran Block B No.3, Surabaya	-7.27306	112.76729	3	
+La bele	Jalan Dharma Husada 121, Surabaya	-7.26579	112.76566	3	
+Asia Holiday	Jalan Mayjen Prof Dr Moestopo 115, Surabaya	-7.26926	112.77991	3	
+Dream Home Pedia	Jalan Prof Dr Mustopo 172, Surabaya	-7.26839	112.77221	3	
+Prima Citra Service Bengkel	Jalan Menur 38, Surabaya	-7.27696	112.76212	3	
+Anastasya	Jl. Jojoran III No.104, Surabaya	-7.27489	112.76684	3	
+Salad buah Ganesha	Jl. Jojoran I No.89, Surabaya	-7.27201	112.76727	3	f
+Jasa Pasang Furniture	Gang Kalijudan I 8, Surabaya	-7.26270	112.77423	3	
+Dengar Panggilan Tuhan	Jalan Pacar Kembang 79, Surabaya	-7.26064	112.76459	3	
+Macaroni Gandum Aqisa	Kalikepiting 11a, Surabaya	-7.26135	112.76749	3	
+Benteng Hidupku	Jalan Pacar Kembang 79, Surabaya	-7.26036	112.76460	3	
+Jhoni Salon Make Up Bridal	Jalan Raya Dharma Husada Indah D/20, Surabaya	-7.27583	112.77319	3	
+Galva Technologies Corporation. PT	Jalan Raya Dharma Husada Indah 44, Surabaya	-7.27615	112.77312	3	
+Gedhangjozz	Jl. Jojoran III No.139, Surabaya	-7.27488	112.76798	3	f
+Ayam & Bebek Presto Sambel Ijo Bu Suci	Jalan Gubeng Kertajaya, Surabaya	-7.27721	112.76166	3	f
+Karang gayam wetan 1/1	Jl. Mojoklanggru Lor No.4, Surabaya	-7.26372	112.76814	3	
+Holland Martabak Terang Bulan	Casa Supermarket, Surabaya	-7.27991	112.76661	3	f
+JNE Keputih	Jalan Keputih Tegal 1, Surabaya	-7.27363	112.76224	3	
+Kalidami Food	Jl. Kalidami IV No.4, RT.09/RW.09, Surabaya	-7.27636	112.76364	3	f
+bike.to BASIC	Jalan Kertajaya 226, Surabaya	-7.27929	112.76041	3	
+Bebek Goreng Gondrong	Jl. Jojoran III No.96, RT.002/RW.12, Surabaya	-7.27529	112.76664	3	f
+Perjanjian Hukum Allah	Jalan Pacar Kembang 79, Surabaya	-7.26057	112.76527	3	
+Kebab Frozen musabab	Jl. Kalikepiting No.111 kavling 28, Surabaya	-7.26325	112.77072	3	f
+Wallpaper Dinding Kiki Wallpaper Surabaya	Jl. Kaliwaron No.30, Surabaya	-7.26326	112.76592	3	
+Smks Kesehatan Terpadu	Surabaya	-7.26550	112.76791	3	
+Bangun Sejajar Prima CV	Jalan Kalikepiting 125 Bl B/4, Surabaya	-7.26310	112.76878	3	
+Rajungan Darmahusada	Jt Express Raya Dharmahusada, Jalan Prof Dr Mustopo 159, Surabaya	-7.27335	112.77220	3	f
+Mata Kucing	Jalan Karang Menur 34, Surabaya	-7.27515	112.76019	3	h
+Catatan Sipil Surabaya	Jalan Manyar Kertoarjo 6, Surabaya	-7.27844	112.76389	3	
+Urban Mansion	Jl. Jojoran I No.117, Surabaya	-7.27252	112.77013	3	
+Letteria Eatery	Jalan Rungkut Madya, Komplek Ruko Grand City No. B-08, Surabaya	-7.27808	112.77424	3	c
+Galaxifood	Jalan Jojoran I 126, Surabaya	-7.27304	112.76855	3	
+Jojoran	Jojoran III B No.38, RT.013/RW.12, Surabaya	-7.27638	112.76915	3	
+Surabaya Office of Modern Cancer Hospital Guangzhou	Jalan Dharmahusada Utara no.6 Mojo, Gubeng RT/RW 007/002, Surabaya	-7.26681	112.77175	3	h
+Limerens Official	Jl. Mojo Klanggru Kidul V No.6 lantai 2, Surabaya	-7.26976	112.76991	3	
+BestDentist Manyar	Jalan Manyar Kertoarjo V 79, Surabaya	-7.27932	112.76578	3	
+Lintas Nusa	Jl. Kalidami No.60, Surabaya	-7.27504	112.76530	3	
+de'Arfa Kitchen	Jl. Kedung Tarukan Baru II No.2, Surabaya	-7.26689	112.76144	3	f
+Arisan Keluarga	Jalan Kedung Pengkol II 18, Surabaya	-7.26442	112.76412	3	
+Warung Vika	Raya Menur, Surabaya	-7.27736	112.76250	3	f
+Sate P.Mad	Jalan Karang Menjangan 142, Surabaya	-7.27531	112.76251	3	f
+Warung Barokah Rujak Cingur	Jl. Karang Menjangan Gg. VIII No.81A, Surabaya	-7.27085	112.76086	3	f
+Udin Motor	Jalan Manyar Kertoarjo IX 6, Surabaya	-7.27927	112.76936	3	
+Video Youtube	Jalan Kedung Tarukan Baru ia/29, Surabaya	-7.26657	112.76235	3	
+Pita Label	Jl. Karang Menjangan Gg. VIII No.8-A, RT.002/RW.08, Surabaya	-7.27240	112.76067	3	
+RM. Pak Jan	Jalan Jenderal Sudirman, Surabaya	-7.26322	112.76859	3	f
+Gado-gado mawar	Jalan Dharma Husada 36, Surabaya	-7.26661	112.76694	3	c
+Ayam Goreng Cianjur	Jalan Dharmahusada 141, Surabaya	-7.26990	112.77959	3	f
+Permata dangdut pub & resto	Gubeng raya, Surabaya	-7.26919	112.76800	3	c
+Modern Cancer Hospital Guangzhou	Jalan Dharma Husada 6, Surabaya	-7.26732	112.77003	3	h
+Marl. Coffee Roastery	Jalan Kali Kepiting 4B, Surabaya	-7.26234	112.77438	3	c
+Sablon surabaya production	Jalan Kali Kepiting 163, Surabaya	-7.26370	112.77525	3	
+O&G Berkah Store	Jalan Mojo Klanggru Lor 54, Surabaya	-7.26802	112.76768	3	
+AIsh Skincare	Jalan Prof Dr Mustopo 175, Surabaya	-7.26677	112.76971	3	
+Clarissa Official Store	Jalan Karang Menjangan 5, Surabaya	-7.26659	112.76122	3	
+QIA CATERING Homemade Food Specialist	Jl. Kalikepiting Jaya IX No.47, Surabaya	-7.26166	112.76852	3	f
+Bakwan Istimewa Dharma Jaya	Jalan Dharmahusada 101, Surabaya	-7.26627	112.76453	3	f
+Ayu Nur Aini Shop	Jalan Bronggalan 12, Surabaya	-7.26061	112.76665	3	
+Klinik Pratama Rumatkita Dharmahusada	Jl. Dharmahusada Utara No.36b, RT.007/RW.002, Surabaya	-7.26479	112.77228	3	h
+IRSYAD Property	Jalan Prof Dr Mustopo 172, Surabaya	-7.26839	112.77221	3	
+Warung & Laundry	Jalan mojo kidul, Surabaya	-7.26691	112.76629	3	f
+Paper Cup Coffee Dharmahusada	Jl. Raya Dharma Husada Indah No.F 223, Surabaya	-7.27896	112.77267	3	c

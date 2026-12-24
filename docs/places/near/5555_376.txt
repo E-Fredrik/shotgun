@@ -1,0 +1,26 @@
+SMK Negeri Jenawi	menjing, RT 01/RW 02, Menjing, Jenawi, Karanganyar	-7.53695	111.11811	9	
+Bakso Bangkok	BAKSO BANGKOK, Jl. Raya Sragen - Balong, Karanganyar	-7.52770	111.10098	9	f
+RM Salma Ria	Pasar Pelang, Jl. Raya Sragen - Balong No.Km. 20, Karanganyar	-7.52895	111.10098	9	f
+Nano Cell	Jalan Sragen - Balong Musuk Sambirejo, Karanganyar	-7.53001	111.10191	9	
+Seblak Alaska Pelang	Jl. Raya Sragen - Balong, Karanganyar	-7.53018	111.10181	9	f
+GKJ Jenawi	Jln. Balong-Sragen KM 2, Menjing RT.002/RW.002 Desa Menjing,, Kabupaten Karanganyar	-7.53927	111.11895	8	
+SDN 01 Seloromo	Prapatan Rt 02 Rw 02 Seloromo, Jenawi, Karanganyar	-7.53638	111.10470	8	
+SDN 01 Seloromo	Seloromo, Karanganyar	-7.53032	111.10197	8	
+Minimarket Sempulur Putra Mart	8f8d81a5c2d3404, Karanganyar	-7.53008	111.10251	8	s
+Bukit Sejeblok	Karanganyar	-7.53916	111.10638	7	
+Pasar Pelang Sambirejo	Karanganyar	-7.53023	111.10148	7	
+Balong Jenawi Karanganyar	Karanganyar	-7.53778	111.10188	7	
+SMP N 2 Jenawi	Karanganyar	-7.53233	111.10200	6	
+Kantor Pertanian Jenawi	Karanganyar	-7.53858	111.11884	5	
+Ars Mebel	Jl. Raya Sragen - Balong, RT.01rw/RW.02, Karanganyar	-7.53760	111.11740	5	
+Seloromo	Jl. Raya Sragen - Balong, Karanganyar	-7.53064	111.10581	5	
+Sahabat busana	Jl. Raya Sragen - Balong, Karanganyar	-7.53015	111.10184	4	
+Fauzan Net	Jalan Sragen - Balong Jenawi Sambirejo, Karanganyar	-7.53035	111.10585	4	c
+Masjid Al Mujahiddin	Karanganyar	-7.53965	111.11927	4	m
+Abannis Fashion Mart	Unnamed Road, Karanganyar	-7.53064	111.10147	4	
+Sarwana Coffee	JL.SRAGEN BALONG KM.17.5 SECANG, RT.23, Karanganyar	-7.52793	111.10917	4	c
+Yammy Noodles Hotplate	Karanganyar	-7.52931	111.10075	4	f
+Ramen Barokah	Karanganyar	-7.53044	111.10469	3	f
+Aldibubut 25	Karanganyar	-7.53030	111.10276	3	
+Tukang Gigi Al-Farizi	Jl. Raya Sragen - Balong No.desa, Karanganyar	-7.53379	111.10184	3	h
+Lapangan Desa Jetis	Sragen	-7.52544	111.10227	3	

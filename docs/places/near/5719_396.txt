@@ -1,0 +1,46 @@
+Polsek Wongsorejo	Jl. Raya Galekan, Banyuwangi	-7.93939	114.39088	9	
+Baloeran Ecolodge	Situbondo	-7.92257	114.39997	9	
+Masjid Nurul Hikmah	Jl. Pandean, Situbondo	-7.92221	114.38976	9	m
+Warung Samudera	Jl. Situbondo - Banyuwangi	-7.92900	114.38609	9	f
+Taman Nasional Baluran (Baluran National Park)	Jalan Raya Situbondo-Banyuwangi KM 35	-7.92078	114.38793	9	
+Warung CAK PUT	Jl. Raya Situbondo No.KM. 201, Banyuwangi	-7.92939	114.38626	8	f
+Masjid Jami' Nurul Huda Bajulmati	Jl. Situbondo - Banyuwangi No.132	-7.92736	114.38570	8	m
+El Zahrany BabyShop	Jl. Situbondo - Banyuwangi No.132	-7.93411	114.38820	8	
+Gereja Pantekosta di Indonesia Yesus Juru Selamat	Jl. Pandean, Situbondo	-7.92225	114.39037	8	m
+Puskesmas Bajulmati	Jl. Raya Situbondo No.94, Banyuwangi	-7.93852	114.39040	8	
+Rumah Makan Baluran Indah	Jalan Raya Bajul Mati, Situbondo	-7.92377	114.38702	8	f
+RTH Bajulmati	Jalan Raya Situbondo, Banyuwangi	-7.93759	114.38992	8	
+Puskesmas Wonorejo	Situbondo	-7.92180	114.38806	8	h
+SMA Negeri 1 Banyuputih	Jl. Baluran Indah, Situbondo	-7.92080	114.39445	8	
+Warung Ndeso Rajwa	Jl. Situbondo - Banyuwangi	-7.93330	114.38772	7	f
+Klinik Pratama Syifa Husada	Jl. Situbondo - Banyuwangi No.110	-7.93353	114.38816	7	
+Ugd Peskesmas Bajulmati	Bajulmati, Banyuwangi	-7.93847	114.39047	7	
+Kali Mailang (vattendrag)	Situbondo	-7.92611	114.38417	7	
+Rm Sariasih - Wonorejo Situbondo	Situbondo	-7.92504	114.38642	7	f
+Banyuwangi Beach Hotel	Jl. Gatot Subroto KM. 7, Banyuwangi	-7.92362	114.38719	7	
+Madrasah Aliyah Swasta Al-Imarah	Jalan Situbondo - Banyuwangi	-7.93154	114.38599	7	
+Toko Basmalah Bajulmati	Bajulmati, Kecamatan Wongsorejo	-7.93553	114.38847	7	s
+Warung Asri	Situbondo	-7.92397	114.38699	7	f
+Klinik Syifa Husada bajulmati banyuwangi	bajulmati wongsorejo banyuwangu, Banyuwangi	-7.93374	114.38844	7	h
+Indomaret Baluran	Jalan Raya Situbondo	-7.92368	114.38713	7	s
+Forest Ranger Homestay	Jl. Pandean, Desa Wonorejo, Kec. Banyuputih, Situbondo	-7.92242	114.39104	7	
+Pasar Hewan Bajul	Banyuwangi	-7.93137	114.38734	7	
+Kantor Desa Bajulmati	Kantor Bajulmati, Banyuwangi	-7.93961	114.39136	6	
+Pantai Bama	Taman Nasional Baluran, Situbondo	-7.92080	114.38757	6	
+S.A.S RC Transport Banyuwangi	Jalan Cempaka 72, Banyuwangi	-7.93252	114.38789	6	
+Warles Nasgor HOT	Jl Raya Situbondo, Bajulmati, depan toko bangunan cahaya ter, Banyuwangi	-7.93906	114.39068	6	f
+Masjid Al Ikhwan	Situbondo	-7.92377	114.39852	5	m
+Buana Homestay	Jalan Pandean, Situbondo	-7.92233	114.39226	5	
+SD Negeri 5 Bajulmati	Banyuwangi	-7.93265	114.38761	5	
+Makam Kebangsaan Wonorejo	Makam Wonorejo, Situbondo	-7.92085	114.39674	5	
+Perum Perhutani KPH Banyuwangi Utara TPK Bajulmati	Jl. Raya Situbondo No.61, Banyuwangi	-7.93970	114.39082	5	
+Jaka Pangkas Rambut	Randuagung, RT./rw/RW.001/001, Situbondo	-7.92363	114.38655	4	
+Pondok Pesantren Al Imarah	Jalan Krajan Bajulmati, Banyuwangi	-7.93394	114.38808	4	
+Warung Bumbu Ndeso	Banyuwangi	-7.93733	114.38973	4	f
+Toko Duta Surya	Banyuwangi	-7.93628	114.38954	4	
+Warung Kepoo	jln raya bwi situbondo, Banyuwangi	-7.92929	114.38610	4	f
+MTs Al Imarah Bajulmati	JL RAYA SITUBONDO KM 35 BAJULMATI WONGSOREJO BANYUWANGI	-7.93137	114.38610	3	
+D'JAVA Cafe	Banyuwangi	-7.93590	114.38910	3	c
+Solo Warung	Banyuwangi	-7.93150	114.38716	3	f
+Sidojoyo Tambak PT	Jalan Bimo Bajulmati, Wongsorejo, Krajan, Bajulmati, Banyuwangi	-7.93277	114.38760	3	
+Mie Jebew Dan Dimsum Mbaadinnn	DEPAN RTH BAJULMATI, Banyuwangi	-7.93813	114.39024	3	

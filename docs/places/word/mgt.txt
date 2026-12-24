@@ -1,0 +1,6 @@
+Bakso Mgt	Jl. KH Surgi No.73, Mojokerto Kabupaten	-7.49486	112.42892	8	f
+Tegalarum Mgtn Jatim	Magetan	-7.65667	111.47234	7	f
+Kopi Gopi.mgt	Jalan Imam Bonjol no.26, Kecamatan Magetan	-7.65787	111.32478	7	c
+Grosir Jiar O.S MGT	Jl.Karas-Karang Rejo Karas Kab.Magetan Jawa Timur Kode Pos 6	-7.57320	111.38662	7	
+Grosir Jiar O.S MGT	Jl.Karas-Karang Rejo Karas Kab.Magetan Jawa Timur Kode Pos 6	-7.55039	111.42719	7	
+J&T Cargo Magetan - Mgt002A	Jalan Sumatera 49, Magetan	-7.65234	111.32568	5	

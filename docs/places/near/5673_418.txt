@@ -1,0 +1,81 @@
+Cangkruk Cafe	Jl. Lettu Mulyadi No. 99 Puger Kulon - Puger, Jember	-8.36854	113.47760	9	c
+Sinar Hokky Elektronik Mebel dan Teknik	Jl. A. Yani, Jember	-8.36811	113.47256	9	
+Kutai Coffee	Jember	-8.36102	113.47095	9	c
+SMP Achmad Jani	Jl. Polda Sabari No.27, Jember	-8.37080	113.47223	9	
+POLSEK Puger	Jl. Raya Puger No.52, Jember	-8.36665	113.47227	9	
+Warung Sego Pedes Campur-campur	Jalan Adi Darmo, Jember	-8.37072	113.47559	9	f
+Kantor Kecamatan Puger	Jl. Pantai Tim. No.93, Jember	-8.37149	113.47826	9	
+SMP Negeri 1 Puger	Jl. A. Yani No.36, Jember	-8.36070	113.47159	9	
+Apotek Median Farma	Jalan Peltu Jl. Raya Puger, Jember	-8.37057	113.47556	8	h
+Apotek Arya Farma	Jl. A. Yani, Jember	-8.36896	113.47266	8	h
+Enggal Baru Mart	8f8da23585604f0, Jember	-8.37041	113.47530	8	s
+Kantor Desa Puger Kulon	Jl. Mayor Adi Darmo No.102, Jember	-8.37266	113.47780	8	
+Kantor Pos Puger - 68164	Jalan Achmad Yani, Jember	-8.36785	113.47226	8	
+Warung Sate Bu Susi	dusun gedangan Jl. A. Yani No.27, Jember	-8.36397	113.47184	8	f
+Sosis Bakar Bledek	Jl. Ngatmorejo, Jember	-8.37321	113.47984	8	f
+Tk Al Khairiyah	Jl. A. Yani No.82, Jember	-8.36668	113.47190	8	
+Abdi Cell	Unnamed Road, Jember	-8.36355	113.46077	8	
+Teedja Coffee Puger	Jl. A. Yani No.55-21, Jember	-8.36248	113.47084	8	c
+Dara Elektronik	Jl. Sumodiharjo, Jember	-8.37120	113.47279	8	
+Alun-Alun Puger	Jember	-8.37196	113.47787	8	
+Kios Ayam Potong Mas Hafid	Depan perhutani, Jl. A. Yani, Jember	-8.36310	113.47163	8	f
+Angkringan Madjoe Djaja	JL. RAYA 11, Jember	-8.36977	113.47364	8	c
+Legio Care Puger	Jl. Ketut Adi Sanyoto Jl. Raya Puger No.73, Jember	-8.36860	113.47093	8	
+Besini Puger	Puger	-8.36702	113.46551	8	
+Masjid Mujahidin Puger Kulon	Jember	-8.36795	113.46957	8	
+Dermaga Puger.jember	Jember	-8.36995	113.47388	8	
+Garasi Musyafir Trans	Jl. Gedangan, RT.4/RW.19, Jember	-8.36321	113.47451	8	
+Pasar Puger Jember	Jalan Puger, Jember	-8.37339	113.47964	7	s
+Dorang Cafe & Bakery	Jl Lettu Mulyadi, Kecamatan Puger	-8.36788	113.47401	7	f
+Bank Mandiri	Jalan Mawar 61, Jember	-8.37095	113.47747	7	a
+Darus Sholihin Pondok Pesantren	Jalan Makam Roudhotul Jannah, Jember	-8.37270	113.47310	7	
+Masjid Al-Hikmah	Jalan Adi Darmo, Jember	-8.37170	113.47707	7	m
+Tata Salon	koramil, Jalan Adi Darma no 03 muka, Jember	-8.36930	113.47277	7	
+Posbankum Desa Pugerkulon	Jl. Mayor Adi Darmo No.102, Jember	-8.37268	113.47782	7	
+Bank Jatim KCP Puger	Jl. Mayor Adi Dharma, Jember	-8.37015	113.47416	7	a
+Kua Puger	Jalan Adi Sunyoto Dusun Krajan II RT 002 RW 003 Puger, Jember	-8.36710	113.46752	7	
+Pelabuhan Pelelangan Ikan Puger	Jember	-8.37828	113.47681	7	f
+Rumah Kue Aslan	Jember	-8.36817	113.47496	7	f
+tentangkitacokelat_jember	jl.ngatmorejo no.19 ds. puger wetan, kec puger , kab. Jember	-8.37291	113.47926	7	c
+Pantai Cemara Jember	Jember	-8.37532	113.47266	7	
+Pantai Pancer Puger	Jember	-8.37954	113.47358	7	
+SDN PugerKulon 01	Jalan Sumodiharjo 86, Jember	-8.37158	113.47421	7	
+Indomaret A. Yani Puger	Jl. Raya Puger, Jember	-8.36916	113.47286	6	s
+UPTD Pendidikan Kecamatan Puger	Jl. Mayor Adi Dharma No.61, Jember	-8.37111	113.47767	6	
+Balai Desa Puger Kulon	Jember	-8.37335	113.47736	6	
+Warung Kopi Bahagia	Jalan Achmad Yani, Jember	-8.36227	113.47168	6	c
+Apotek Koesbani Farma	Jl. Mayor Adi Dharma No.46, Jember	-8.37066	113.47547	6	
+PP. Syuhada' Daarul Muhibbiin	Jl. Syuhada No.58, Jember	-8.36934	113.47494	6	
+Titin Kerudung	Titin Kerudung jln a yani 83 puger kulon puger, Jember	-8.36778	113.47230	6	
+Masjid At-Taqwa Mojosari	Jember	-8.36084	113.46040	6	m
+Ulink Barber	jl.kaliba'an mandaran, Jember	-8.37234	113.47572	6	
+Galery Cipto Langgeng	Jember Gedangan Puger Kulon	-8.36297	113.47330	5	
+Bank BRI UNIT Puger	Jl. Raya Puger No.3, Jember	-8.37225	113.47723	5	a
+Mandiri Mitra Usaha	Jember	-8.37098	113.47752	5	a
+Lapangan Puger	Jalan Adi Darmo, Jember	-8.37198	113.47729	5	
+Kedai Jimmo	Jember	-8.37790	113.46977	5	c
+Masjid Nurul Hidayah	Jember	-8.37500	113.47199	5	
+ApoteK Arya Farma Puger	Jember	-8.36660	113.47199	5	
+Taman Makam Pahlawan Puger	Jl. Ketut Adi Sanyoto, Jember	-8.36940	113.47245	5	
+Atlantis Cellular	Puger Kulon, Jember	-8.36435	113.47196	5	
+Abon Ikan Tuna &Abon Ayam Dapur Pansela	Jalan Pantai 10, Jember	-8.37142	113.47401	5	f
+Pantai kolam kucur	Jember	-8.37420	113.47721	5	
+Mambaul Huda Ponpes	Jember	-8.37102	113.47911	5	
+WOM photography	mlokorejo, Jember	-8.36524	113.47164	5	
+Bank Mandiri Puger	Jl. Mawar No.61, Jember	-8.37095	113.47747	5	a
+SDN Puger Kulon 04	Jember	-8.37146	113.47862	5	
+Toko Rizqon Putra	Jl. Gedangan, Jember	-8.36280	113.47276	4	
+Bahdad Cafe	jl.lettu mulyadi 99, Jember	-8.36861	113.47783	4	c
+Warteg Bu Hotim	Jl. Lettu Mulyadi, RT.001/RW.015, Jember	-8.36792	113.47504	4	f
+Warung Bakso Pentol Beranak	Jember	-8.37010	113.47901	4	f
+SDN Puger Kulon 01	Jember	-8.37253	113.47726	4	
+UPTD SATDIK SDN Puger Kulon 03	Jl. Ketut Adi Sanyoto No.38, Jember	-8.36803	113.46857	4	
+Salon Hidayah	Jember	-8.37119	113.47611	4	
+PDAM - Perusahaan Daerah Air Minum Puger	Unnamed Road Jl. Ketut Adi Sanyoto No.66, Jember	-8.36845	113.47002	4	
+Berl Kosmetik Jember	JL Peltu Jl. Raya Puger No.43, Jember	-8.36747	113.46927	4	
+Pantai Puger	Kali Baan Puger kulon, Jember	-8.36837	113.47572	3	
+Bakso dan Mie Ayam Pak Min	Jember	-8.37120	113.47711	3	f
+Alfamart Puger Kulon Jember	Jl.Peltu Adi Jl. Ketut Adi Sanyoto, RT.01/RW.8, Jember	-8.36942	113.47221	3	s
+Mas Plus Daarul Muhiibbiin	Jl. Syuhada No.58, Jember	-8.36949	113.47508	3	
+Toko Buku Podo Subur	JL. RAYA 11, Jember	-8.37002	113.47385	3	
+Lalapan Mbak Elok	Jl. Syuhada, Jember	-8.36905	113.47468	3	f

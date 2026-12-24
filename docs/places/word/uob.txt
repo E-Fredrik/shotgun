@@ -1,0 +1,24 @@
+ATM PT Bank UOB Indonesia	Jl. Panglima Sudirman No.53, Surabaya	-7.26988	112.74396	9	a
+Bank UOB KCP Coklat	Jl. Coklat No. 12 - 14, Surabaya	-7.23989	112.74016	9	a
+Uob	Jalan Manyar Kertoarjo 50, Surabaya	-7.28017	112.76663	9	a
+Bank UOB KCU Banyuwangi	Jalan Jendral Sudirman No.16, Kel. Penganjuran, Kecamatan Ba, Kabupaten Banyuwangi	-8.21450	114.37106	9	a
+Bank UOB KCU Malang	Jl. Basuki Rahmat No. 63, Malang	-7.97766	112.62881	9	a
+Bank UOB KCU Jombang	Jl. Merdeka No. 133, Jombang	-7.53870	112.23965	9	
+ATM UOB - UOB KCP Perak Timur	Ruko Tanjung Perak, Jl. Perak Timur No. 42, Kel. Perak Timur, Surabaya	-7.23012	112.72971	9	a
+Bank UOB KCP Raden Saleh	Jl. Raden Saleh No. 8-A, Kel. Bubutan, Kec. Bubutan, Surabaya	-7.25104	112.73454	9	a
+ATM UOB - UOB KCP Kapas Krampung	Jl. Kapas Krampung 55 B, Surabaya	-7.24919	112.76113	9	h
+Bank UOB KCP Mojokerto	Jl. Mojopahit 55-57, Mojokerto	-7.46648	112.43200	9	a
+UOBF Puskesmas Singgahan	Jl. Panglima Sudirman, Tuban	-6.97226	111.78522	9	
+UOBF PUSKESMAS TAMBAKBOYO Tbn	Jl. Raya Tambakboyo No.258, Tuban	-6.80312	111.84371	9	
+ATM UOB	Jl. Bukit Darmo Golf No.28 - 30, Kel Blok R, Surabaya	-7.29395	112.69729	9	a
+ATM UOB - UOB KCP Sidoarjo	Jl. Jend. Achmad Yani 40 J, Sidoarjo	-7.45100	112.71766	8	
+ATM UOB - UOB KCP Mayjen. Sungkono	Komp. Darmo Park I Blok III-A No. 7-8, Jl. Mayjend. Sungkono	-7.29087	112.71761	8	
+Bank UOB KCP Rungkut	Jl. Rungkut Kidul Industri No. 62, Surabaya	-7.33079	112.76575	8	a
+Bank UOB KCP Kedungdoro	Jl. Kedungdoro 155 D, Surabaya	-7.26436	112.73092	8	
+Bank UOB KCP Gresik	Jl. Usman Sadar No. 84, Gresik	-7.15623	112.64922	8	
+ATM UOB - UOB KCP Sutan Syahrir	Jl. Sutan Syahrir No. 51, Kel. Sukoharjo, Kec. Klojen, Malang	-7.98688	112.63068	8	a
+ATM UOB - UOB KCP Palur	Jl. Raya Palur No. 59, Palur, Karanganyar, Solo, Surakarta	-7.56625	110.86390	8	a
+ATM UOB - UOB KCU Jember	Jl. Gajah Mada No. 68, Jember	-8.17242	113.69194	8	a
+UOBF Puskesmas Purwodadi	Jl. Lkr. AMD, Pasuruan	-7.80770	112.73107	8	
+UOB Indonesia	Jalan Jenderal Basuki Rahmat 63, Malang Kota	-7.97717	112.62952	6	a
+UOBF Puskesmas Ponco	Jalan Raya Bojonegoro - Jatirogo, Tuban	-7.06667	111.83299	6	h

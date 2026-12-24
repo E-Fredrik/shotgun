@@ -1,0 +1,9 @@
+Embung Bangle	Jl. Waduk, Magetan	-7.64037	111.37315	9	
+Masjid Baitul Farroh	Jl. Kyai, Magetan	-7.65424	111.37637	9	m
+Waroeng Join Kopi	Jl. Kyai, Magetan	-7.65424	111.37800	8	c
+Kampung Mulyoasri	Kampung Mulyoasri, RT 04 RW 03, Desa Bibis, Kecamatan Sukomo, Magetan	-7.64195	111.36940	7	
+Kecamatan Sukomoro Magetan	sukomoro, magetan, jawa timur	-7.64994	111.36929	7	
+SDN Tambakmas 1	Magetan	-7.64852	111.37877	7	
+Lapangan Bibis	Kidulan Bibis Sukomoro, Magetan	-7.64482	111.37858	5	
+Kantor Desa Bibis	Magetan	-7.64417	111.37021	5	
+Kingmas Farm	Magetan	-7.64809	111.37823	5	

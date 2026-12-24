@@ -1,0 +1,799 @@
+Aston Madiun Hotel & Conference Center	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63911	111.51395	9	
+favehotel Madiun	Jl. Mayjen Sungkono No.43, Madiun	-7.63912	111.51373	9	
+Mercure Madiun	Jl. H. Agus Salim No.50, Madiun	-7.63188	111.51693	9	
+Warunk WOW KWB Madiun	Jl. Cokroaminoto No.116, Madiun Kota	-7.63765	111.51961	9	c
+Kartika Abadi Hotel	Jl. Pahlawan No.54, Madiun Kota	-7.62824	111.51949	9	
+Laboratorium Pramita Madiun	Jalan Pahlawan 60, Madiun	-7.62989	111.51942	9	
+Fuso DIPO Madiun	Jalan Urip Sumoharjo 68, Madiun	-7.62792	111.50767	9	
+Waroeng Latte	Jl. Cokroaminoto No.88, Madiun	-7.63589	111.51949	9	c
+MadameHo SkyLounge	Aston Madiun, Jalan Mayjen Sungkono 41	-7.63909	111.51396	9	f
+Sentral Yamaha Timbul Jaya Madiun	Jalan Urip Sumoharjo, Madiun	-7.62621	111.50024	9	
+Hotel Merdeka	Jl. Pahlawan No.42, Madiun Kota	-7.62662	111.51980	9	
+Hypermart Plaza Madiun	Jl. Pahlawan No.38 - 40, Madiun	-7.62587	111.51973	9	f
+Wuling Madiun	Jl. Urip Sumoharjo No.66A, Madiun Kota	-7.62798	111.50779	9	
+X.O Signature	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63955	111.51375	9	f
+Daihatsu Madiun	Jl. Cokroaminoto No.96, Madiun	-7.63634	111.51954	9	
+Auto2000 Madiun	Jalan HOS Cokroaminoto 47, Madiun	-7.63216	111.51953	9	
+Matahari	Jalan Perintis Kemerdekaan 32, Madiun	-7.62559	111.51942	9	
+Apotek Ghatotkacha	Jl. Cokroaminoto No.73, Madiun	-7.63415	111.51958	9	h
+samudramadiun	Jalan Pahlawan 46, Madiun	-7.62740	111.51951	9	f
+Presiden Plaza Madiun	JL. Aloon - Aloon Timur No. 7-11, Pangongangan, Mangu Harjo, Madiun	-7.62981	111.51790	9	s
+Pondok Pesantren Nurul Muttaqin	Jl. Kolonel Marhadi Gg. Kenari, Madiun	-7.63020	111.51440	9	
+Sambel Pecel Madiun Mak Lies	Belakang Toko Graha Diesel, Jl. Cokroaminoto Jl. Ringin No.3, Madiun	-7.63590	111.51987	9	f
+Indomaret Hos Cokroaminoto	Jl. Cokroaminoto No.119, Madiun Kota	-7.63628	111.51967	9	s
+Fitness Plus Madiun	Parking Area Hotel Aston Madiun, Jl. Mayjen Sungkono No.41 L	-7.63931	111.51395	9	
+Nawasena Garden Resto and Ballroom	Jl. H. Agus Salim No.90, Madiun	-7.63367	111.51697	9	f
+Rumah Sakit Islam Siti Aisyah	Jl. Mayjen Sungkono No.38, RW.40, Madiun	-7.63236	111.51252	9	h
+Penginapan Pelangi	Jalan Raya Solo 13, Madiun	-7.62641	111.50007	9	
+Starbucks	Jalan H O S Cokroaminoto 38, Madiun Kota	-7.63242	111.51938	9	c
+Dealer & AHASS Marco Motor Madiun	AHASS MARCO MOTOR, Jl. Pahlawan No.38-40, Madiun	-7.62612	111.51992	9	
+VAPE on Madiun COKRO	Jl. Cokroaminoto No.93, Madiun Kota	-7.63540	111.51965	9	
+Ridwan Cun Motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	9	
+Timbul Jaya Plaza	Jl. Pahlawan No.Kav. 46-48, Madiun	-7.62739	111.51956	9	s
+Mitsubishi Dipo Madiun	Jalan Urip Sumoharjo 68, Madiun	-7.62796	111.50842	9	
+Dawet Suronatan	Jalan Merbabu 10, Madiun Kota	-7.62823	111.51555	9	f
+Maju Ban Madiun	JL. Urip Sumoharjo Madiun	-7.62886	111.51041	9	
+Pizza Hut Indonesia (Official)	Jalan Perintis Kemerdekaan 32, Madiun	-7.62465	111.51996	9	f
+Central Ban Madiun	Jl. Cokroaminoto No.11, Madiun	-7.63095	111.51947	9	
+Nissan Madiun	Jalan Urip Sumoharjo 35, Madiun	-7.62893	111.51015	9	
+SLB Nur Husnina Kota Madiun	Jl. Sido Rukun, Madiun	-7.62162	111.50063	9	
+SDN 01 Winongo	Madiun	-7.62043	111.51353	9	
+Ayam Goreng Pemuda	Jl. H. Agus Salim No.154, Madiun	-7.63760	111.51732	9	f
+Bank BRI Madiun	Jalan Pahlawan 50, Madiun Kota	-7.62770	111.51945	9	a
+Kumon Sawo Barat Madiun	Jl. Sawo Bar. No.41A, Madiun	-7.63472	111.52000	9	
+Gereja Sidang Jemaat Allah Air Hidup	Jl. Cendrawasih No.21, Madiun	-7.63570	111.51567	9	m
+ND Cafe	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63914	111.51393	9	c
+Creative Generation	Jl. H. Agus Salim No.131, Madiun	-7.63714	111.51749	9	
+Toko Jaya Raya Elektronik	Jl. Urip Sumoharjo No.34, Madiun	-7.62848	111.50971	9	
+Vespa Madiun	Jl. Mayjen Sungkono No.4, Madiun	-7.63919	111.51652	9	
+Ikan Bakar Ghowin 16 Madiun	Jalan Cendrawasih 16, Madiun	-7.63572	111.51534	9	f
+SM Souvenir	Jl. Mayjen Sungkono No.70C, Madiun	-7.63488	111.51221	9	
+Pendopo Graha Muda	DINAS PENANAMAN MODAL DAN PELAYANAN TERPADU SATU PINTU, Jala, Madiun	-7.62684	111.51636	9	
+Nasi Pecel Pojok Madiun	Jl. Cokroaminoto No.121, Madiun	-7.63664	111.51969	9	f
+Plaza Madiun	Jl. Pahlawan No.38-40, Madiun Kota	-7.62569	111.51995	9	s
+Kopi Kakak	Jl. Kolonel Marhadi No.21, RW.23, Madiun	-7.62996	111.51587	9	c
+Toyota Madiun	Jalan HOS Cokroaminoto 47, Madiun	-7.63216	111.51958	9	
+Ueno Coffee	Jl. Pahlawan No.42, RT.1, Madiun	-7.62668	111.51987	9	c
+Soto "kondang"	Jalan Cokroaminoto 1, Madiun	-7.63347	111.51939	9	f
+Honda Bintang Madiun	Jl. Basuki Rahmat, Tawangrejo, Kec. Kartoharjo, Kota Madiun,	-7.63231	111.51645	9	
+Bake Shop Bakery and Cafe	Jl. H. Agus Salim No.128, Madiun	-7.63627	111.51722	9	f
+Puskesmas Manguharjo	Jl. Gajah Mada No.124, Madiun Kota	-7.62800	111.51097	9	
+Cititex Madiun	Jalan Kolonel Marhadi 39, Madiun	-7.62986	111.51509	9	
+Bengkel Kuntomo	Jl. Cendrawasih No.25, Madiun Kota	-7.63594	111.51552	9	
+Optik Melawai	Plaza Madiun Lt. I. 5-6, Jl. Pahlawan No.38-40	-7.62564	111.51997	9	
+Sahabat Tani Madiun	Jalan Urip Sumoharjo 52, Madiun	-7.62825	111.50887	9	
+Sakura Karaoke, Resto & Bar	Jl. Progo No.1, Madiun Kota	-7.63683	111.51928	9	
+CUN MOTOR	Jalan Urip Sumoharjo 63, Madiun	-7.62854	111.50900	9	
+UD Putra Agung	Jl. H. Agus Salim No.74, Madiun	-7.63311	111.51694	9	
+Super Indo	Jl. HOS Cokroaminoto, Kel. Pandean, Kec. Taman, Madiun, Jawa	-7.63424	111.51919	9	f
+Kantor Kelurahan Manguharjo	Jl. Hayam Wuruk No.62, Madiun Kota	-7.63436	111.50911	9	
+Kios Tjoetji Sepatoe	Kopi Kakak, Jl. Kolonel Marhadi No.21, Madiun Kota	-7.63001	111.51603	9	
+Toko Mas Dewi Madiun	Jl. H. Agus Salim No.32, Madiun	-7.63123	111.51685	9	
+Dancell Madiun	Jl. Kolonel Marhadi No.60, Madiun	-7.62953	111.51413	9	
+Daihatsu Madiun	Jl. Cokroaminoto No.96, Madiun Kota	-7.63274	111.51875	9	
+SMP Negeri 2 Madiun	Jl. H. Agus Salim No.31, Madiun	-7.63146	111.51720	9	
+Masjid Agung Baitul Hakim Kota Madiun	Jl. Aloon-Aloon Barat, Madiun	-7.62917	111.51567	9	m
+UD. Maju Putra (Bridgestone Authorized Outlet)	Jalan Urip Sumoharjo 18, Madiun	-7.62872	111.51051	9	
+Hotel Setya Syariah	Jl. Nori No.27, Madiun Kota	-7.63104	111.51580	9	
+Omah Sticker Madiun	Jl. Pandan No.36, Madiun	-7.62774	111.51762	9	
+CV. TRISTAR MADIUN • APLIKATOR INTERIOR & EXTERIOR • ALUMINIUM • STAIN	Jalan Gajah Mada No.46, Winongo, Mangu Harjo, Kota Madiun	-7.62235	111.51292	9	
+Bluder Cokro Asli Madiun 2	Jalan Hayam Wuruk 51, Madiun	-7.63206	111.50900	9	f
+HRD Bless Bakery	Jalan Haji Agus Salim 130, Madiun	-7.63641	111.51723	9	
+Kopi Duo Brewok	Jl. Urip Sumoharjo No.16, Madiun Kota	-7.62874	111.51083	9	c
+Dokter Gigi Bedah Mulut RSI Siti Aisyah Madiun	Jl. Mayjen Sungkono No.38, Madiun	-7.63239	111.51229	9	h
+Puthu Pojok Sleko	Jl. Musi No.8, Madiun Kota	-7.63965	111.51864	9	f
+Sari Rasa	Jl. Kutai No.43, Madiun Kota	-7.63135	111.51813	9	
+Yayasan Pendidikan Islam Baiturrohmah	Jl. Gajah Mada Gg. Masjid No.82, RT.1/RW.1, Madiun	-7.62615	111.51164	9	
+Griya Khitan Alvira	Jl. Tirta Raya I No.4, Madiun	-7.63041	111.50258	9	
+Adi Wijaya	Jalan KH Agus Salim 52, Madiun	-7.63211	111.51681	9	
+Dinas Perpustakaan dan Kearsipan Kota Madiun	Jl. H. Agus Salim No.39, Madiun	-7.63247	111.51736	9	
+Dynamics AC Madiun	Jalan Urip Sumoharjo 16, Madiun	-7.62883	111.51102	9	
+Erro Part Shop Madiun	Jalan HOS Cokroaminoto 76B, Madiun	-7.63513	111.51949	9	
+Hartono & Sons	Jl. Pandan No.26, Madiun Kota	-7.62682	111.51757	9	
+Taman Lalu Lintas	Jl. A. Yani, Madiun	-7.62387	111.51434	9	
+Kevin Kaca Film Madiun	Jl. H. Agus Salim No.45, Madiun	-7.63278	111.51720	9	
+Utama Handphone Madiun	Jalan Mayjen Sungkono 4, Madiun	-7.63924	111.51640	9	
+Mandiri Tunas Finance Madiun	Jl. Mayjen Sungkono No.31, Madiun Kota	-7.63916	111.51509	9	
+SDN 01 Manguharjo	Jl. Hayam Wuruk No.06, Madiun	-7.62895	111.50945	9	
+Depot Nasi Pecel	Jalan HOS Cokroaminoto 99, Madiun Kota	-7.63515	111.51967	9	f
+Toko Ban Dunlop Madiun	Jl. Urip Sumoharjo No.10, Madiun	-7.62885	111.51119	9	
+Prabasonta Berlian Motor	Jalan Urip Sumoharjo 68, Madiun	-7.62789	111.50838	9	
+Soto Ayam Kampung Semeru	Jl. Semeru, Madiun	-7.62848	111.51893	9	f
+Tempat Ibadah Tri Dharma Hwie Ing Kiong Kota Madiun	Jl. Cokroaminoto No.69, Madiun	-7.63371	111.51987	9	m
+Putra Utama Motor	Jl. Mayjen Sungkono No.121, Madiun Kota	-7.63883	111.51363	9	
+Nasi Pecel 99	Jalan Boulevar Bukit Gading Raya/Pinggir Kali, Madiun	-7.63523	111.51963	9	f
+TIKI Cabang Madiun	Jalan Gajah Mada No. 133, Winongo, Mangu Harjo, Madiun	-7.62833	111.51109	9	
+Zhu Wan Chinese Food Resto & Cafe	Jl. Musi No.1B, Madiun	-7.63976	111.51931	9	f
+Police Station Tugu	Jl. Cokroaminoto No.16, Madiun Kota	-7.63058	111.51936	9	
+H&E Restaurant	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63918	111.51395	9	f
+Puro Palereman Ayam Alas	Madiun	-7.63408	111.51604	9	f
+Bank Bni Pahlawan	Jl. Pahlawan No.44, Madiun	-7.62711	111.51978	9	a
+Sosro Restaurant	Jalan HOS Cokroaminoto 81, Madiun Kota	-7.63486	111.51963	9	f
+MI Islamiyah Kota Madiun	Jalan Hayam Wuruk 14, Madiun Kota	-7.62969	111.50878	9	
+CIMB Niaga	Jl. Pahlawan No.56, Madiun	-7.62913	111.51940	9	a
+Santo Bernardus Madiun	Jalan Ahmad Yani 7, Madiun	-7.62382	111.51975	9	
+Maju Hardware Computer and Gadget	Plaza Madiun, Jl. Pahlawan No.38-40	-7.62562	111.51973	9	
+Toko Sumber Baru	Jl. Cokroaminoto No.54, Madiun	-7.63304	111.51944	9	
+Kedai korea	Jalan Cokroaminoto, Madiun	-7.63925	111.51965	9	f
+Raya Digital Printing	Jl. Kolonel Marhadi No.59, Madiun	-7.62976	111.51442	9	
+Bintang Mulya Indah	Jl. Gajah Mada No.105, Madiun	-7.62679	111.51215	9	
+Homeland Grosir	Jalan Jenderal Urip Sumoharjo, Madiun	-7.62794	111.50761	9	
+Toko Cat Warna Abadi Madiun	Jalan Cokroaminoto No.165 B, Kejuron, Kecamatan Taman, Kota Madiun	-7.63936	111.51984	9	
+Inusa madiun	Jalan Mayjen Sungkono 27A, Madiun	-7.63913	111.51476	9	
+Waroeng Spesial Sambal SS Madiun	Jl. H. Agus Salim No.180, Madiun	-7.63878	111.51744	9	f
+Bank Jatim Syariah Kc Madiun	Jl. Cokroaminoto No.128, Madiun	-7.63801	111.51955	9	a
+Pemadam Kebakaran Dan Penyelamatan Kota Madiun	Jl. Mayjen Sungkono, Madiun	-7.63780	111.51247	9	
+MBS PROF. HAMKA Kota Madiun	Jalan Merbabu 26, Madiun	-7.62818	111.51437	9	
+Eka Tani Toko	Jl. Urip Sumoharjo No.38, Madiun	-7.62843	111.50950	9	f
+KIDZ Baby Shop Madiun	Jalan KH Agus Salim 92, Madiun	-7.63399	111.51699	9	
+Kedai Mbak Mila, Lontong Kikil and Tahu Campur Lamongan	Jl. H. Agus Salim No.74, Madiun	-7.63388	111.51704	9	f
+Jolo Sejahtera Daihatsu Madiun	Jl. Cokroaminoto No.96, Madiun	-7.63629	111.51951	9	
+Masjid Jami Abdurahman Madiun	Jalan Mayjen Sungkono 22, Madiun	-7.63147	111.51304	9	
+ananta houseware	Jl. Kutai No.58, Madiun Kota	-7.63116	111.51778	9	
+SMK YP 17-1 Madiun	Jl. Gajah Mada No.25-41, Madiun	-7.62024	111.51390	9	
+Kedai Ben Ayem	Jl. Mayjen Sungkono No.2, Madiun	-7.63926	111.51692	9	c
+Delonix Klinik Hewan	Jl. Pandan No.14, Madiun Kota	-7.62598	111.51745	9	
+Mushola Al Hidayah	Gg. Klampok, Madiun	-7.63171	111.51199	9	m
+CFC	Jl. Pahlawan No.3, Pangongangan, Kec. Manguharjo, Kota Madiu	-7.62538	111.51942	9	f
+Cv Putra Ebbes	Jl. Hayam Wuruk, RT.20/RW.5, Madiun	-7.63213	111.50882	9	
+Eiger Adventure Store Madiun	Jalan Kolonel Marhadi 15, Madiun Kota	-7.62956	111.51466	9	s
+Promo Toyota Madiun	Jl. Cokroaminoto, Madiun	-7.63205	111.51955	9	
+Maesa Group Holding Company	Jalan Urip Sumoharjo 63, Madiun Kota	-7.62814	111.50845	9	
+Apotek Sami Sehat	Jl. Gajah Mada No.116C, Madiun Kota	-7.62792	111.51139	9	h
+Dealer Mitsubishi Madiun	Jl. Urip Sumoharjo No.68, Madiun	-7.62772	111.50742	9	
+Dinas Perhubungan Kota Madiun	Jl. Hayam Wuruk No.62, Madiun Kota	-7.63474	111.50914	9	
+Nirwana Cell	Jl. Gajah Mada No.110, Madiun	-7.62769	111.51180	9	
+Dukcapil Madiun Kota	Madiun	-7.62797	111.51687	9	
+Gramedia Plaza Madiun	Plaza Madiun, Jl. Pahlawan No.38 - 40, Madiun Kota	-7.62568	111.51994	9	
+Mall Madiun	Matahari Mall, Madiun	-7.62543	111.51968	9	s
+Pecel Sri Tanjung Kota Madiun	Jl. Cokroaminoto No.143, Madiun	-7.63818	111.51968	9	f
+Sambel Pecel Sembilan Bintang/Serba singkong	Jl. Nori No.40, Madiun	-7.63085	111.51550	9	f
+Taman Bantaran Kota Madiun	Jl. Ahmad Yani, Madiun	-7.62435	111.51397	9	
+Bali Hotel: Madiun City	Madiun	-7.63282	111.51919	9	
+UPT P3LLAJ Madiun	Jl. Urip Sumoharjo, Madiun	-7.62704	111.50275	9	
+Kantor Pemasaran Samitra Ecovillage	Jl. Urip Sumoharjo No.26, Madiun Kota	-7.62850	111.51024	9	
+Madiun TITIK NOL Resto & Cafe	Jalan Pahlawan 50, Madiun	-7.62774	111.51958	9	c
+Gereja Kristen Indonesia Madiun	Jl. Barito No.91, Madiun	-7.63903	111.51842	9	m
+Ria Reflexy	Jalan Citandui 7, Madiun	-7.63440	111.51841	9	
+Rsdm (Rs Dkt Madiun)	Jl. Pahlawan No.79, Madiun	-7.62941	111.51967	9	h
+Jeks Barbershop Madiun	Jl. H. Agus Salim No.160, Madiun	-7.63810	111.51738	9	
+Ratu Sari Padang Restaurant	Jl. Mayjen Sungkono No.105, Madiun Kota	-7.63878	111.51301	9	f
+Pondok Indah Hotel	Jalan Merapi 10, Madiun	-7.62666	111.51917	9	
+Apotek Derma Husada	Jl. Kolonel Marhadi No.12, Madiun Kota	-7.62980	111.51554	9	h
+Rumah Sehat Agape	Jl. Cendrawasih No.7, Madiun Kota	-7.63503	111.51550	9	h
+Burger Bangor Madiun	Jl. Cokroaminoto No.50, RT.1, Madiun	-7.63279	111.51936	9	f
+Bengkel 24 Madiun	Jl. Mayjen Sungkono No.135, Madiun	-7.63848	111.51285	9	
+Maju Home Material	Jalan HOS Cokroaminoto 36, Madiun	-7.63230	111.51936	9	
+Callista Beauty Care	Jalan Mayjen Sungkono 127, Madiun Kota	-7.63910	111.51666	9	
+Pecel Pojok	Jalan HOS Cokroaminoto 119, Madiun	-7.63665	111.51967	9	f
+Kamajaya Fashion and Sport	Jl. H. Agus Salim No.3, Madiun	-7.63027	111.51705	9	
+Kamsia boba	Jl. H. Agus Salim No.109, Madiun	-7.63646	111.51747	9	c
+My Optic	Jl. Kolonel Marhadi No.43, Madiun	-7.62982	111.51505	8	
+Soto Kutilang	Jl. Kutilang Gg. Jalak No.No, Madiun	-7.63037	111.51501	8	f
+SDN 02 Pangongangan	Jl. ALUN-ALUN Timur No.5, Madiun	-7.62938	111.51775	8	
+Toko Nyoto	Jl. Raden Wijaya, Madiun	-7.62958	111.50591	8	
+Gudeg Bu Mangun	Jl. Manyar No.40, Madiun Kota	-7.63566	111.51307	8	f
+Hyundai Madiun	Jalan Mayjen Sungkono 140, Madiun	-7.63765	111.51225	8	
+Toko Emas Putra Dinar	Jl. Panglima Sudirman, Madiun	-7.63039	111.51838	8	
+L Trio Kuliner	Jl. Bromo No.16, Madiun	-7.62674	111.51698	8	
+Jagad Durian Madiun	ATM RSI pas, Jl. Mayjen Sungkono No.43/45, Madiun	-7.63249	111.51274	8	f
+Nasi Pecel Pedes Hayamwuruk	Jl. Hayam Wuruk, Madiun	-7.63131	111.50880	8	f
+SLB Bhakti Luhur	Jl. A. Yani No.17, Madiun	-7.62411	111.51631	8	
+Puskesmas Pembantu Pangongangan	Jalan Raya Anjasmoro 18, Madiun Kota	-7.62576	111.51628	8	h
+Depot Niki Echo	Jalan Musi 8, Madiun Kota	-7.63955	111.51871	8	f
+GBI Rock Madiun	Jl. H. Agus Salim No.176b, Madiun	-7.63855	111.51731	8	m
+Suzuki Motor Madiun	Jalan Mayjen Sungkono 52, Madiun	-7.63391	111.51225	8	
+Royal Reflexology	Jalan Merpati 38, Madiun	-7.63448	111.51447	8	
+Kia-Kia Resto	Jl. Panglima Sudirman No.189A, Madiun Kota	-7.63034	111.51837	8	f
+Agesa Jersey Madiun	jl. kencur no.18, ngegong, manguharjo, Madiun	-7.62283	111.50771	8	
+Ahmad Honda CUN Motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	8	
+Hotel Lestari Permai	Jl. Ring Road Barat No.7, Madiun Kota	-7.62036	111.50270	8	
+Oppo Andes	Jl. Pahlawan, Madiun	-7.62571	111.51998	8	
+UD Niagara	Jl. Sri Gunting No.08, Madiun	-7.63782	111.51694	8	
+Puspa Wijaya Pharmacy	Jl. Panglima Sudirman No.259, Madiun	-7.63041	111.51830	8	h
+Gandiwa	Jl. Hayam Wuruk No.53, Madiun	-7.63157	111.50888	8	c
+ASTRO Computer	Jl. Cokroaminoto No.53, Madiun	-7.63288	111.51960	8	
+Martabak Jakarta	Jl. H. Agus Salim No.158, Madiun	-7.63794	111.51736	8	f
+Kabupaten Madiun	Jalan Alun Alun Utara 4, Madiun	-7.62821	111.51739	8	
+J&T Urip Sumoharjo Madiun	Pasar Manguharjo 8a, Jl. Urip Sumoharjo No.307, Madiun	-7.62863	111.50925	8	
+Fireclub - Klabbara	Jalan HOS Cokroaminoto 146, Madiun	-7.63894	111.51956	8	
+voila cun motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	8	
+Sinar Baru Led / Running Text Madiun / Sinar Baru Running Text	Madiun	-7.63947	111.51720	8	
+MAN 4 Madiun	Jl. H.A. Salim Caruban No.6B, Madiun	-7.63011	111.51669	8	
+Club Kutai Ceria Madiun	Jl. Kutai No.59, Madiun	-7.63116	111.51750	8	
+Dapur Momdes catering	Jl. Bromo No.3, Madiun Kota	-7.62705	111.51730	8	
+CV. Pradana Salam Djaya	Jl. Sultan Agung No.27, RT.15/RW05, Madiun	-7.62068	111.51826	8	
+Taman Kanak-Kanak Sidomulyo	Jl. Sido Mukti No.8, Madiun	-7.62978	111.51366	8	
+Graha Diesel	Jl. Cokroaminoto No.103-105, Madiun	-7.63577	111.51965	8	
+Monggo Mas Toko	Jalan Kutai 15, Madiun Kota	-7.63098	111.51794	8	
+Bimba AIUEO	Jl. Wiro Bumi No.17, RT.04/RW.01, Madiun	-7.62166	111.51644	8	
+MyRepublic Madiun	Jl. Panglima Sudirman No.208, Madiun Kota	-7.63033	111.51965	8	
+Toko Sepeda Panca Jaya	Jl. Delima No.33, Madiun Kota	-7.63279	111.51990	8	
+SD Negeri 02 Nglames	Jalan Bau Dayang 14, Madiun	-7.62987	111.51357	8	
+AHASS Cahaya Unggul Nusantara I	Jalan A. Yani 57, Madiun	-7.62416	111.51786	8	
+BIGS Fish and Reptile Madiun	Jl. Wiro Bumi No.32b, Madiun	-7.62105	111.51559	8	f
+Chubby & Mom	Ruko Plaza Timbul Jaya, Jl. Pahlawan No.46-48, Madiun	-7.62733	111.51917	8	
+Toko Ikan Tugu	Jl. Panglima Sudirman No.228, Madiun	-7.63033	111.51888	8	f
+Apotek Sehat Waras	Jl. Urip Sumoharjo No.54, Madiun	-7.62831	111.50888	8	h
+Jagad Mainan Ali Murah Toys	Jl. Muria No.2, Madiun	-7.62902	111.51579	8	
+Sahabat Tani Madiun	Jalan Urip Sumoharjo 52, Madiun	-7.62748	111.50489	8	
+Indomobil Plaza Madiun	Jl. Urip Sumoharjo No.35, Madiun	-7.62893	111.51019	8	
+Citra Travel	Jalan Citandui 5, Madiun Kota	-7.63465	111.51883	8	
+Central Pulsa	Jalan Mayjend Sungkono 48, Madiun	-7.63342	111.51219	8	
+SD Negeri 01 Sukolilo	Jalan Muris 2, Madiun	-7.62881	111.51514	8	
+Masjid Siti Maryam	Jl. Cendrawasih No.46, Madiun Kota	-7.63795	111.51527	8	m
+Miftahul Huda Bajulan	JL. Masjid Ash-Shomadiyah, Saradan, Madiun	-7.62996	111.51389	8	
+Jembatan Bantaran Madiun	Jl. Urip Sumoharjo No.11, Madiun	-7.62915	111.51224	8	
+AG Shop Madiun	Gg. III No.11, Madiun	-7.63011	111.50716	8	
+Lapak Sonokeling Madiun	Jl. Mayjen Sungkono No.364, Madiun Kota	-7.63034	111.51257	8	
+Rawon SENENG	Jl. Mayjen Sungkono No.82, Madiun Kota	-7.63548	111.51212	8	f
+Bakso Istiroso	Jl. H. Agus Salim No.64, Madiun	-7.63270	111.51707	8	f
+Toko Mirasa	Jl. Panglima Sudirman No.210, Madiun	-7.63028	111.51930	8	f
+Toko Pigura	Jl. Urip Sumoharjo, Madiun	-7.62945	111.51305	8	
+Waroeng Special Sambal	Ruko Gading Serpong Blok AF 1 No. 19, Jalan Kelapa Puan Raya, Madiun	-7.63890	111.51735	8	f
+Galery tour and travel	Jl. H. Agus Salim No.55, Madiun	-7.63323	111.51723	8	
+Warunge Pak Kicuk	Jl. Kaswari No.12, Madiun	-7.63964	111.51273	8	c
+Yen Collection	Jl. Delima Ruko Pengadaain No.01, Madiun	-7.63262	111.51965	8	
+Paud Bahtera Kasih	Jalan Ahmad Yani 15, Madiun Kota	-7.62360	111.51900	8	
+Warung Makan Mbak Har	JL. Mastrip, Madiun	-7.63238	111.51321	8	f
+Indomobil madiun	Jalan Mayjen Sungkono 57, Madiun	-7.63336	111.51254	8	
+PAUD Bahtera Kasih	Jl. A. Yani No.15, Madiun Kota	-7.62424	111.51675	8	
+Satria Bengkel	Jalan Batanghari 9, Pandean, Taman, Madiun	-7.63271	111.51839	8	
+Madrasah Diniyah Al Amin	JL. Sriti, No. 15b Rt. 26 Rw. 7, Mangunharjo, Madiun	-7.63700	111.51402	8	
+Manies Toko	Jalan HOS Cokroaminoto 1, Madiun Kota	-7.63363	111.51988	8	
+Mbak cun motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	8	f
+Bethany Church	Jalan Ahmad Yani 15, Madiun Kota	-7.62450	111.51666	8	m
+Warteg Crista Laka-Laka	Jl. Nori No.28, Madiun	-7.63100	111.51617	8	f
+Rumah Makan Surya MAS	Jl. Mayjen Sungkono No.163, Madiun	-7.63931	111.51615	8	f
+Toko Suyanto	Jl. Panglima Sudirman No.196, Madiun Kota	-7.63041	111.51984	8	
+Boston Farmasi Madiun Plaza	Jl. Pahlawan No.38, Madiun	-7.62567	111.51984	8	h
+Kohan Cafe and Eatery	Jl. Sulawesi No.41, Madiun	-7.62800	111.51993	8	c
+SD Negeri Gunungsari	Jalan Pelem Payung, Madiun	-7.62976	111.51353	8	
+Koperasi Pegawai Negeri Beringin	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62747	111.51688	8	a
+Western Union	Jl Cokroaminoto No 45, Kejuron Taman, Madiun	-7.63239	111.51944	8	a
+Rizal Electronic	JL. KH Agus Salim, No. 7, 63133, MADIUN, 63133, Indonesia	-7.63398	111.51706	8	
+Setia Losmen	Jl. Nori No.27, Madiun Kota	-7.63104	111.51582	8	
+Swimming Pool Hotel Merdeka	Jalan Pahalawan Madiun, Indonesia	-7.62584	111.51915	8	
+Timbul Jaya Billiard Madiun	Jalan Pahlawan 46, Madiun	-7.62754	111.51945	8	
+Angkringan Peno	Jl. Urip Sumoharjo No.60, Madiun Kota	-7.62893	111.51061	8	c
+SD Negeri Kaligunting 02	Jalan Kaligunting, Madiun	-7.62880	111.51369	8	
+Intrasco Kilat Cargo	Jl. H. Agus Salim No.87, Madiun	-7.63567	111.51740	8	
+Food Bazaar Madiun	Jl. Pahlawan No.38-40, Madiun	-7.62545	111.51944	8	f
+Maoza Store	Jl. Hayam Wuruk No.64, Madiun	-7.63469	111.50950	8	
+Mitra Creative Fotocopy	Jl. Hayam Wuruk, Madiun	-7.62873	111.50957	8	
+Warkop Sary	Jl. Hayam Wuruk, Madiun	-7.63683	111.51077	8	c
+Lodayan	Madiun	-7.62543	111.51849	8	
+Omah Kulo Masakan Indonesia	Jl. Semeru No.12, Madiun Kota	-7.62830	111.51829	8	f
+Pecel Bu Wir Kabul	Jl. Cokroaminoto, Madiun	-7.63787	111.51974	8	f
+Prabu motor ponorogo	JL. Raya Ponorogo, Madiun	-7.62946	111.51768	8	
+Nasi Pecel Rahayu	Jl. H. Agus Salim, Madiun	-7.63272	111.51704	8	f
+JLo	Jl. Cokroaminoto No.135, Madiun	-7.63773	111.51969	8	
+SD Negeri 02 Sangen	Jalan Untung Suropati 1, Madiun Kota	-7.62955	111.51428	8	
+Ayam Goreng Laos	Jl. H. Agus Salim No.158, Madiun	-7.63803	111.51725	8	f
+Pigura Pak Sabar Kutai	Jl. Kutai, Madiun	-7.63110	111.51785	8	
+SD Negeri 05 Manguharjo	Jalan Hayam Wuruk 6, Madiun	-7.63483	111.50986	8	
+Tujuh Tiga Oli Ban Variasi Bengkel	Jl. Cokroaminoto No.86, Madiun	-7.63572	111.51950	8	
+Kecamatan Manguharjo KOTA Madiun	Jalan Gajah Mada 22, Madiun	-7.62010	111.51386	8	
+Bfit Indonesia - Plaza Madiun	Plaza Madiun, Jl. Pahlawan No.38-40 Lt. UG-03A	-7.62530	111.51972	8	
+Bandara Aneka Es	Jl. Mayjen Sungkono No.72, RT.1, Madiun	-7.63497	111.51213	8	f
+Angkasa putra	Jl. H. Agus Salim, Madiun	-7.63647	111.51746	8	
+Es Teh Mawan	Jl. Kutilang No.18, Madiun	-7.63095	111.51505	8	f
+SD Negeri 03 Dimong Guru	Jalan Dimong, Madiun	-7.62976	111.51392	8	
+Dealer Vespa Madiun	Jalan Mayjen Sungkono 4, Madiun	-7.62987	111.51337	8	
+GUP Harvest	Jl. Cokroaminoto No.85, Madiun	-7.63500	111.51965	8	m
+Gajahmada Toko	Jalan Kol Marhadi 6, Madiun	-7.63022	111.51980	8	
+Tujuh Tiga Motor & Variasi	Jalan HOS Cokroaminoto 86, Madiun Kota	-7.63517	111.51983	8	
+Omega Health & Beauty	Jalan Kol Marhadi 31, Madiun	-7.63003	111.51527	8	
+Perumahan Syariah Ahsana Grand Baitul Izzah	Jl. Sidodadi VII No.5, Madiun	-7.62780	111.50095	8	
+Han Computer	Matahari Plaza, Jl. Pahlawan No.38-40 lantai 1, Madiun Kota	-7.62528	111.51967	8	
+Tahu Bakso Baginda Raja	JL. Wirabumi No.26, Madiun	-7.62144	111.51594	8	f
+Perusahaan Susu Nglames	Jalan H Agus Salim 118, Madiun	-7.63285	111.51751	8	f
+Dinas Kependudukan dan Pencatatan Sipil	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62794	111.51683	8	
+Ken and Keen Shop	Jl. Kolonel Marhadi No.45, Madiun	-7.62991	111.51489	8	
+Grand Ameera Perumahan Syariah Madiun	Jalan Sidodadi III 5, Madiun	-7.62696	111.50121	8	
+Rahayu Perus	JL. Pandan Arum, RT 021/04, Madiun	-7.62485	111.51740	8	
+SD Negeri 01 Bangunsari	Jalan Kyai Haji Agus Salim 2, Madiun	-7.62983	111.51726	8	
+Batik Semar	JL. Jend. Sudirman No. 260-262, Presiden Plaza, Kartoharjo, Madiun Kota	-7.63027	111.51840	8	
+Karunia Foto	Jl. Kolonel Marhadi No.69, Madiun	-7.62966	111.51409	8	
+Enefka Madiun	Jalan Gajah Mada 123, Madiun	-7.62773	111.51192	8	
+Harvest Church Madiun	Jalan HOS Cokroaminoto 85, Madiun	-7.63500	111.51965	8	m
+clar & louis	Di dalam Cafe Nineties, Jl. Cokroaminoto No.135, Madiun	-7.63767	111.51986	8	f
+Dealer Mobil Honda Ponorogo	Jl. HOS. Cokroaminoto, Madiun	-7.63378	111.51941	8	
+Rasa di Kalbu Food	Jalan HOS Cokroaminoto 150, Madiun Kota	-7.63904	111.51955	8	f
+Bumi Winongo indah 48	Perum Jl. Bumi Winongo Indah No.48, Madiun	-7.62381	111.51027	8	
+Tristar Hotel	Jl. Urip Sumoharjo, Madiun	-7.62709	111.50294	8	
+Nugraha Electric	Jl. Citandui No.9, Madiun	-7.63456	111.51840	8	
+Kawasaki_madiun	Jalan HOS Cokroaminoto 150, Madiun	-7.63910	111.51962	8	
+SD Negeri 03 Sangen	Jalan Pahlawan, RT0 10/02, Madiun	-7.62750	111.51929	8	
+Sis Komputer	Matahari Plaza, 1st Floor, JL. Pahlawan, No. 38-40, Kartohar, Madiun	-7.62540	111.51973	8	
+Dewa Agung	Jl. Alon-Alon Tim. No.36, Madiun	-7.62768	111.51763	8	
+Toko Plastik Kentingan	Jl. Panglima Sudirman No.215, Madiun	-7.63073	111.51997	8	
+Yamaha Solo Motor	Jl. H. Agus Salim No.35, Madiun	-7.63226	111.51714	8	
+TK Islamiyah Rahmatan Lil Alamin	Jl. Hayam Wuruk No.14A, Madiun	-7.62971	111.50916	8	
+Samitra Ecovillage	Jl. Urip Sumoharjo, Madiun	-7.62782	111.50652	8	
+Moana MBS | Madiun	Jl. A. Yani No.85, Madiun	-7.62743	111.51443	8	h
+Sari Laut H. Amir	Jl. Raya Geger - Madiun No.136-112	-7.63542	111.51721	8	f
+Galaxy UD	Jl. Musi No.10, Madiun Kota	-7.63953	111.51858	8	
+Salome Salon	Jl. Kolonel Marhadi No.3, Madiun Kota	-7.62977	111.51550	8	
+Esther House Of Beauty	Jalan KH Agus Salim 159, Madiun	-7.63544	111.51746	8	
+GKI Madiun	Jalan Barito 91, Madiun Kota	-7.63890	111.51840	8	m
+Bata	JL.PAHLAWAN 105 MADIUN JL.PAHLAWAN 105	-7.63027	111.51965	8	
+DIPO INTERNASIONAL PAHALA OTOMOTIF, PT	JL. JEND. URIP SUMOHARJO NO. 68, MADIUN	-7.62784	111.50732	8	
+Loring Alun-Alun Mediun	Jalan Pandan 49, Madiun	-7.62821	111.51773	7	
+Running teks LANCAR JAYA madiun	Timbul jaya plasa stan LANCAR JAYA, Jl. Pahlawan No.46-48 Lt, Madiun	-7.62733	111.51947	7	
+SDK Santa Maria	Jl. Cokroaminoto No.127, Madiun	-7.63700	111.51980	7	
+2 Fat Guys Crispy Chicken	Jl. Pahlawan No.42, Madiun Kota	-7.62675	111.51978	7	f
+Sleko, Pusat Kuliner Madiun	Sleko Oli Ban, Jalan Trunojoyo 12, Madiun Kota	-7.63973	111.51787	7	f
+MI Muhammadiyah Kota Madiun	Jl. Semeru No.4, Madiun Kota	-7.62837	111.51884	7	
+SMK Sore	Jalan Cendana Manis 4, Madiun	-7.62995	111.51365	7	
+Mahesa 17 Store	Jl. Gajah Mada No.27, Madiun	-7.62114	111.51332	7	
+GBT Immanuel Madiun	Jl. Batanghari No.6-10, Madiun Kota	-7.63250	111.51854	7	m
+Santo Bernardus Madiun	Madiun	-7.62713	111.51627	7	
+Printex Madiun	Jl. Sikatan No.68, Madiun	-7.63430	111.51541	7	
+Komplek Pemakaman Precet	Jln. Gajah Mada - Winongo, Madiun	-7.62820	111.51772	7	m
+Bustan Tsamrotul Qolbissalim Manguharjo	Jalan Gajah Mada 505, Madiun	-7.62896	111.51150	7	
+Sentra Terpal	Jalan puntuk no.8B ( Depan masjid At Taqwa ) Kejuron, Taman, Madiun	-7.63171	111.51978	7	
+Yusna Fashion & Hijab	Jl. Urip Sumoharjo, Madiun	-7.62800	111.50705	7	
+SMP Negeri 5 Kota Madiun	Jl. Semeru 63121 No.11, Madiun	-7.62852	111.51798	7	
+Food Republic Plaza Madiun	Jalan Pahlawan, Madiun	-7.62559	111.51962	7	f
+Mal Pelayanan Publik Kabupaten Madiun	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62816	111.51677	7	
+Bhumi Ngurawan	Ds.Ngurawan, Kec.Dolopo, Kab.Madiun	-7.62824	111.51769	7	
+Soto Daging Pasar Kawak Mbak Iis	Madiun	-7.63112	111.51715	7	f
+Dua Putra Accu	Jalan Pandan 1, Madiun	-7.62459	111.51759	7	
+Sports Station Plaza Madiun	Jln. Pahlawan no. 38-40, Madiun	-7.62561	111.51995	7	
+SMK Bonaventura 1 Madiun	Jl. Panglima Sudirman 83, Madiun	-7.62875	111.51999	7	
+Planet Ban Urip Sumoharjo Mangunharjo	Jl Jendral Urip Sumoharjo No 6, Madiun	-7.62883	111.51137	7	
+Masuka Tires Madiun	Jl. Urip Sumoharjo No.33, RT. 1, Manguharjo, Kec. Manguharjo	-7.62879	111.51028	7	
+Apriliya Cun Motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	7	
+Promo Mitsubishi Madiun	Jalan Urip Sumoharjo 68, Madiun	-7.62761	111.50751	7	
+Hotel DinAr	Jl. Urip Sumoharjo, Madiun	-7.62730	111.50391	7	
+President Plaza	Jl. Aloon-Aloon Timur, Madiun	-7.63026	111.51744	7	f
+Taman Wisata Kereta Api Bogowonto Madiun	jl bogowonto kota madiun, Kecamatan Taman	-7.63077	111.51740	7	
+Bank BTN Madiun Cs_083187065050	Jl. Dr. Sutomo No.38, Kartoharjo, Madiun	-7.63361	111.51699	7	a
+Angkasa Putra Madiun	Haji agus salim 88, Madiun	-7.63340	111.51733	7	
+Toko MAJU	Jln. Cokroaminoto No.28, Madiun	-7.63351	111.51879	7	
+Evmart.id	Jl. Kol. Marhadi 21-23, Madiun	-7.63002	111.51585	7	
+Kantor Pemadam Kebakaran Kota Madiun	Jalan Mayjen Sungkono 150-138, Madiun	-7.63805	111.51242	7	
+Toko Sentral Madiun	Jalan H.A. Salim 9-11, Madiun	-7.63525	111.51751	7	
+Kopi Soe	Madiun	-7.63220	111.51694	7	c
+Basecamp Olean Wifi (Marketing)	Jalan Sikatan Gang Gemak No.5B RT.039 RW.010, Kecamatan Manguharjo	-7.63349	111.51482	7	
+Rest Eat Play & Relax	cokroaminoto, Kecamatan Taman	-7.63540	111.51916	7	c
+Bluder Cokro Factory & Outlet	Jl. Hayam Wuruk 51-53, Madiun	-7.63157	111.50906	7	f
+Kantor Kelurahan Nambangan Lor	Jln. Merpati, Madiun	-7.63143	111.51344	7	
+Ayam Bakar Bg	Jl. Mayjen Sungkono no. 163, Kecamatan Manguharjo	-7.63915	111.51611	7	f
+GSJA Air Hidup	Jalan Cendrawasih, Madiun	-7.63555	111.51646	7	m
+Domino's Pizza Madiun	Jl. Panglima Sudirman 260 262 RT 026, RW 06 Pangongangan, Pa, Kecamatan Taman	-7.63011	111.51817	7	f
+Pt. Olean Permata Telematika	Jalan Cendrawasih No.73, Kecamatan Manguharjo	-7.63865	111.51537	7	
+Calf	Jl. Panglima Sudirman No.45, Kejuron, Kec. Taman, Kota Madiu, Kecamatan Taman	-7.62902	111.51085	7	c
+The Next Door Cafe	H.A. Salim, Kecamatan Manguharjo	-7.63180	111.51679	7	c
+Palang Merah Indonesia	Jl Mayjen Sungkono 42 Madiun	-7.63778	111.50868	7	
+rapi teknik	jl cokroaminoto 21, madiun	-7.63633	111.51756	7	
+Next Door Cafe	Mayjend Sungkono, Madiun	-7.63924	111.51372	7	c
+Be a shop	Jl.H.Agus Salim 119, Madiun	-7.63693	111.51752	7	
+Gudeg Pasar Kawak	kutai, Kecamatan Taman	-7.63123	111.51717	7	f
+Login hotel	Jalan Kapuas 95, Madiun	-7.63969	111.51865	7	
+Toko Mainan "Jaya Abadi"	Jl. Trunojoyo 82A, Madiun	-7.63707	111.51837	7	
+BCA Kcp Agus Salim l Telpon 083177746888	Jalan Kyai H. Agus Salim, Madiun	-7.63517	111.51743	7	a
+Hagia Scarves Store	JL HOS COKROAMINOTO NO 140, KEL.PANDEAN, MADIUN	-7.63844	111.51945	7	
+Kawan Lama Solution (Krisbow)	Jl. H. Agus Salim No.170, Kota Madiun	-7.63849	111.51727	7	
+Dunia cell	Jl.cokroaminoto, Madiun	-7.63518	111.51942	7	
+Ayam Goreng Pemuda Madiun	Jl. H. A. Salim No. 154 Madiun	-7.63638	111.51849	7	f
+QF Billiards	alon alon timur, Kecamatan Manguharjo	-7.62970	111.51801	7	
+Dapurmanismadiun	Green Garden Asri - Kenten, Madiun	-7.63326	111.51927	7	
+Warna Agung Toko	Jalan Musi 12, Madiun	-7.63924	111.51913	7	
+Mie Ayam Mangga Dua	Barito, Kecamatan Taman	-7.63267	111.51830	7	f
+Rasa Sampai Di Kalbu (Radikal)	Jalan Cokroaminoto No.150, Taman	-7.63893	111.51945	7	f
+SMP Negeri 6 Madiun	Jalan HOS Cokroaminoto no 60, Madiun	-7.63680	111.51946	7	
+Telaga sarangan,magetan jawa timur	Madiun	-7.62704	111.51653	7	
+ERHA Ultimate Madiun	Jl. H. Agus Salim No.59, Madiun Kota	-7.63342	111.51723	7	
+Dealer Isuzu Madiun	Jl. Urip Sumoharjo No.15, Madiun	-7.62909	111.51126	7	
+Label Baju Madiun	0878-3886-5009 (Bu Puji) - Jln. Agus Salim, Madiun	-7.63843	111.51779	7	
+Bank BCA ATM	Jl. Cokroaminoto No.119, Madiun Kota	-7.63630	111.51965	7	a
+SMPN 6 Kota Madiun	Jl. Cokroaminoto No.60, Madiun	-7.63357	111.51942	7	
+Warung Bu No	Jl. Anjasmoro No.5 A, Madiun Kota	-7.62600	111.51600	7	f
+Lontong Tahu Telur Bu Sum	Jl. Urip Sumoharjo, Madiun	-7.62810	111.50805	7	f
+Alfamart	Jl. Urip Sumoharjo Kel No.9, RT.45/RW.15, Madiun	-7.62664	111.50137	7	s
+Nambangan Lor	Madiun	-7.63091	111.51311	7	
+Sleko Oli and Ban	Jl. Trunojoyo, Madiun	-7.63992	111.51747	7	
+Sambal Lalap Madiun	Jl. H. Agus Salim, Madiun	-7.63076	111.51704	7	f
+Alun-Alun Madiun Telco Cell Plasa Presiden	Jalan Alun Alun Utara 8, Madiun	-7.62981	111.51749	7	
+Bimbel Total System	Jl. Pandan No.18, Madiun	-7.62631	111.51752	7	
+Cun Motor Madiun Hendrick	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	7	
+Game Fantasia HQ	Jalan Ahmad Yani 13, Madiun	-7.62419	111.51671	7	
+Panti Asuhan Putra Madiun	Jl. A. Yani No.6, Madiun Kota	-7.62359	111.51917	7	
+Bumi Winongo Indah C44	Jl. Bumi Winongo Indah No.C44, Madiun	-7.62365	111.51171	7	
+Bruder CSA (Kongregasi Santo Aloisius) Madiun	Jl. A. Yani No.6, Madiun Kota	-7.62327	111.51920	7	m
+Palang Merah Indonesia	Jalan Mayjend Sungkono 42, Madiun	-7.63510	111.51244	7	
+Sendang Tundhung Mediun	Kuncen Madiun	-7.62824	111.51769	7	
+Scruncie Aksesoris - Madiun	Jl. Pahlawan, Madiun	-7.62575	111.51988	7	
+Gedung Bima 3 Aston Madiun	Madiun	-7.63997	111.51376	7	
+Djapan'53	Jl. Pandan No.53, Madiun	-7.62820	111.51775	7	
+Toyota AUTO 2000 Madiun	Madiun	-7.62926	111.51109	7	
+Asrama Putri St. Ursula-Madiun	Madiun	-7.62404	111.51834	7	
+Klinik Herbal Im-Yang	Jalan Musi 15, Madiun	-7.63972	111.51849	7	h
+cvmurnidiesel	Madiun	-7.63148	111.51855	7	
+Depo Remaja	Jl. Musi No.10, Madiun Kota	-7.63951	111.51849	7	
+Nansy Salon	Jalan Mayjen Sungkono 33, Madiun	-7.63909	111.51463	7	
+Perumahan Greem Garden Asri B 42	Madiun	-7.62913	111.50494	7	
+Bakso Solo	Jalan KH Agus Salim 12, Madiun	-7.63259	111.51708	7	
+Sate Kambing Tongseng Pak Sumo	Jl. Panglima Sudirman No.196, Madiun	-7.63045	111.51974	7	f
+SPBU Nambangan	Jalan Mayjend Sungkono, Madiun	-7.63862	111.51251	7	g
+Pegadaian Area Madiun	Madiun	-7.63242	111.51958	7	
+Perum Gajah Mada Regency	Madiun	-7.62054	111.51319	7	
+Optik Terang	Jalan Panglima Sudirman 238, Madiun Kota	-7.63044	111.51906	7	
+Lion Parcel Madiun	Jalan Mayjen Sungkono 340, Madiun	-7.63025	111.51324	7	
+Yamaha Mandiri	Jalan Mayjen Sungkono 140, Madiun	-7.63894	111.51447	7	
+Toko Kain Bima Makmur	Jl. H. Agus Salim No.93, Madiun	-7.63531	111.51739	7	
+Dhanyangan Klampis Ireng	Ds. Gandu Kepuh, Kec. Sukorejo, Madiun	-7.62820	111.51772	7	
+Dealer Honda Cun Motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	7	
+Bank Mandiri KCP Madiun Mayjen Sungkono	Jl. Mayjen Sungkono No.147, Madiun	-7.63905	111.51505	7	a
+Perpustakaan Retno Dumilah Kelurahan Manguharjo	Jalan Hayam Wuruk 62, Madiun	-7.63507	111.50966	7	
+Warung Leko	Jalan Haji Agus Salim, Madiun	-7.63768	111.51756	7	f
+PMM Madiun	Jl. Cokroaminoto, Madiun	-7.63329	111.51939	7	
+Permata Bank	Jalan Pahlawan 51, Madiun	-7.62424	111.51999	7	a
+Perumahan Madiun	jl Cokrobasonto Josenan, Madiun	-7.63574	111.51060	7	
+Yadea Madiun Resmi	Jalan Urip Sumoharjo 35, Madiun	-7.62880	111.51019	7	
+Klinik Panti Bagija	Jl. Cokroaminoto No.131, Madiun	-7.63740	111.51969	7	h
+Indra Jaya Motor	Jl. H. Agus Salim No.124, Madiun	-7.63597	111.51722	7	
+Mejayan Nagari	Madiun	-7.62819	111.51771	7	
+Batalion Infanteri 501 Madiun	Jalan Urip Sumoharjo, Madiun	-7.62615	111.50512	7	
+Bebek Goreng H. Slamet	Jl. Kolonel Marhadi, Madiun	-7.62951	111.51388	7	f
+Sentono Kembang Kuning	Ds. Jatirogo, Kec. Kare, Madiun	-7.62818	111.51770	7	
+AyoStart	Jalan HOS Cokroaminoto 88, Madiun	-7.63568	111.51949	6	
+Catering Nasi Kotak Madiun	CALL/WA: 0813-3568-0602, Jl. Sutoyo RT11 / RW02 Kaibon Kec. 	-7.62530	111.51951	6	
+Hotel Tulip	Jl. Merapi No.11, Madiun Kota	-7.62685	111.51903	6	
+Bank Danamon Madiun	Jl. Cokroaminoto No.116, Madiun	-7.63791	111.51952	6	a
+Gereja Bethany Indonesia Kemah Pemulihan	Jl. A. Yani No.15, Madiun	-7.62421	111.51670	6	m
+Sate Ponorogo Pak Jumari	Jl. Cokroaminoto No.99, Madiun	-7.63555	111.51962	6	f
+BSN KCP Madiun	Jl. Cokroaminoto No.93, Madiun	-7.63514	111.51968	6	a
+The Lounge	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63914	111.51396	6	
+Suzuki SMG Madiun	Jalan HOS Cokroaminoto 88, Madiun Kota	-7.63596	111.51933	6	
+Kantor Kelurahan Nambangan Lor	Jl. Merpati No.75, RT.1, Madiun	-7.63484	111.51261	6	
+Herbal 58 HNI HPAI Madiun	Jalan Panglima Sudirman 15, Madiun	-7.62812	111.50838	6	
+Foto Miraco	Jalan Pahlawan, Madiun	-7.63031	111.51965	6	
+PRC Kota Madiun	Pahlawan Religi Center, Madiun	-7.62701	111.51984	6	
+CK Bandana	Jalan HOS Cokroaminoto 131, Madiun	-7.63890	111.51982	6	
+Madiun Square	Pangongangan, Jl. Kolonel Marhadi No.12, Madiun	-7.62919	111.51688	6	
+Sop Kaki Sapi Pak Hadi Madiun	Jl. H. Agus Salim, Madiun	-7.63887	111.51742	6	f
+Kantor Pemasaran Perumahan Puri Hayam Wuruk Regency	Jl. Hayam Wuruk, Madiun	-7.63106	111.50903	6	
+Nasi Pecel Bu Edy	Jl. Musi No.3B, Madiun	-7.63973	111.51949	6	f
+Ruang ICU RSI Madiun	Jalan Mayjend Sungkono, Madiun	-7.63252	111.51231	6	h
+Mitsubishi Jatim Wawan	Madiun	-7.62826	111.50803	6	
+Jembatan Merpati Kota Madiun	Jl. Merpati, Madiun	-7.63454	111.51634	6	
+Masjid An Nur	JL. Wirabumi, Mangunharjo, Madiun	-7.62163	111.51653	6	m
+BRI Cab. Madiun	Jalan Pahlawan, Madiun	-7.62774	111.51953	6	
+Es Bajigur Depot	Jl. Cokroaminoto No.77, Madiun	-7.63423	111.51958	6	f
+Perumahan Graha Perkasa	Jl. Sawahan Gg. I, Madiun	-7.63201	111.50703	6	
+Bank Danamon Madiun	Jalan Hos Cokroaminoto 124-126, Madiun	-7.63534	111.51962	6	a
+Korem 081 Dhirotsaha Jaya	Jl. Pahlawan No.50, Madiun	-7.62291	111.51992	6	
+Galaxy Gym	Jalan Haji Agus Salim 103, Madiun Kota	-7.63302	111.51694	6	
+Bookstore Siswa 2	Jl. H. Agus Salim No.49, Madiun	-7.63301	111.51720	6	
+Lapangan Tennis PELTI	Madiun, Jalan Pahlawan 38	-7.62548	111.51945	6	
+Ikspi Kera Sakti 1980	Jalan Merpati 45, Madiun	-7.63469	111.51453	6	
+Alun-Alun Kota Madiun	Jalan Kolonel Marhadi 35, Madiun	-7.62946	111.51608	6	
+Safari coffee	Jl. Cendrawasih No.16, Madiun	-7.63567	111.51540	6	c
+Wisno Griyakom	Jalan Panglima Sudirman 39, Madiun	-7.62976	111.51560	6	
+kaili restaurant	Jl. Pahlawan No.54, Madiun	-7.62827	111.51951	6	f
+Depot Tahu Telor	Jl. Aloon-Aloon Utara No.2, Madiun	-7.62828	111.51583	6	f
+Bengkel Latu Murni	Jl. Kutai No.29, Madiun	-7.63135	111.51841	6	
+SDK St. Bernardus	Jalan Ahmad Yani, Madiun	-7.62428	111.51925	6	
+Toyota Auto2000	Jl. Cokroaminoto No.47, Madiun Kota	-7.63214	111.51958	6	
+Soto Ayam Madura Cak Edi	SD Negeri 01 Winongo, Jalan Gajah Mada 26, Madiun	-7.62722	111.51215	6	f
+Jati Indah Interior Design	Jalan Urip Sumoharjo 300A, Madiun	-7.62716	111.50281	6	
+Apotek Kimia Farma Pahlawan	Jalan Pahlawan 60, Madiun	-7.62981	111.51942	6	h
+Toko Obral	Jalan Kutai 22, Madiun	-7.63105	111.51831	6	s
+Kantor Kecamatan Mangunharjo	Jalan Gajah Mada 22, Madiun	-7.62242	111.51261	6	
+Rawon & Soto Bu Wolo	Unnamed Road, pasar besar, Madiun	-7.63454	111.51920	6	f
+ATM Bank Danamon Adira Semeru Madiun	Jl. Semeru No.3, Madiun	-7.62846	111.51900	6	a
+devie.wijaya	Jalan Urip Sumoharjo 66, Madiun Kota	-7.62761	111.50751	6	
+Tobaku Hiroku madiun	Jl. H. Agus Salim No.73, Madiun	-7.63419	111.51730	6	f
+Qiu Qiu frozenmart Madiun	Jalan Merpati 5, Madiun	-7.63458	111.51681	6	
+Toko Kedhaton (Agen Es Batu Kristal Madiun)	Madiun	-7.63048	111.51296	6	f
+Depot Citra Rasa Putra	Jalan Kutai 1B, Madiun	-7.63112	111.51932	6	f
+Latu Murni Bengkel	Jalan Kutai 29, Madiun Kota	-7.63115	111.51777	6	
+CV Arthajaya	Jln H.A Salim no 124 kecamatan manguharjo kelurahan nambanga, Madiun	-7.63612	111.51720	6	
+Toko Jam Tunas Jaya	Jl. Panglima Sudirman No.260, Madiun	-7.63022	111.51830	6	
+Jasa Aqiqah Murah Madiun	CALL/WA: 0813.3568.0602, Jl. Sutoyo RT11 / RW02 Kaibon Kec. 	-7.62887	111.51778	6	f
+Ayam Penyet Bu Nani	Jalan Agus Salim, Madiun	-7.63428	111.51730	6	
+Dealer Mitsubishi Madiun	Jalan Urip Sumoharjo 35, Madiun	-7.62846	111.50984	6	
+Pasar Kawak Kota Madiun	Jl. Kutai, Madiun	-7.63125	111.51742	6	
+Toko Barokah	Jl. H. Agus Salim No.138, Madiun	-7.63737	111.51736	6	
+Amri Mitsubishi DIPO Madiun	Jalan Setyo Budi 41, Madiun Kota	-7.62859	111.50803	6	
+Janu Wuling	Jalan Urip Sumoharjo 66A, Madiun	-7.62612	111.51575	6	
+Maemie Bogowonto Culinary Center	Jl. Bogowonto No.40-5, Madiun	-7.63086	111.51725	6	f
+Lestari Alam	Jalan Sultan Agung 98, Madiun	-7.62065	111.51810	6	
+Toko Mas TUGU Madiun	JL. Jend. Sudirman 173, Madiun	-7.63058	111.51960	6	
+Datsun Madiun Jatim	Jl. Jendral Urip Sumoharjo No.35, Madiun	-7.62849	111.50964	6	
+Ahass CUN Motor Wungu	Jalan Ahmad Yani 51, Madiun	-7.62534	111.51437	6	
+Masjid Sun City	Madiun, Jalan Pahlawan 38	-7.62548	111.51945	6	m
+Jolo Indah Motor PT	Jalan Haji Agus Salim 144, Madiun	-7.63741	111.51730	6	
+Wisnu Autopart	Jl. Cokroaminoto No.131, Madiun	-7.63744	111.51969	6	
+Airland Springbed	Jl. Mayjen Sungkono No.45, Madiun	-7.63901	111.51364	6	
+Jolo Motor	Jl. Urip Sumoharjo No.13, Madiun Kota	-7.62905	111.51115	6	
+Apotek Bima	Jl. Panglima Sudirman No.251, Madiun	-7.63046	111.51850	6	h
+Mumtaza Study Club	Jl. Muria No.16A, Madiun	-7.62866	111.51532	6	
+Plasa123tokoserbaada	Jalan Mayjen Sungkono 45, Madiun	-7.63900	111.51379	6	s
+hirokumadiun	Jalan Haji Agus Salim 71, Madiun	-7.63418	111.51739	6	
+Kantin Mirasa Madiun	Jl. Pahlawan No.78, Madiun	-7.63031	111.51925	6	f
+Terapi Zona Daeng Abi Faiz	Jalan Kaswari 3, Madiun	-7.63972	111.51266	6	h
+T-Rush Cafe	Urip Sumoharjo, Madiun	-7.62792	111.50765	6	c
+Tiara Cun motor madiun	Jalan Urip Sumoharjo 63, Madiun Kota	-7.62853	111.50890	6	
+Pemakaman Manguharjo Precet	Jl. Gajah Mada, Madiun	-7.62419	111.51234	6	
+indomaret gajahmada	Jl. Gajah Mada No.121-127, Madiun	-7.62786	111.51183	6	s
+Aloon Aloon Madiun	Jl. Aloon Aloon, Madiun	-7.62898	111.51622	6	f
+Red Bricks Kitchen	Jalan Mayjend Sungkono 2, Madiun	-7.63919	111.51691	5	f
+Western Union	Jl. Pahlawan No.50, Madiun	-7.62789	111.51960	5	
+Soto Babat Iso Purel	Jl. Kolonel Marhadi No.12, Madiun	-7.62980	111.51556	5	f
+RM Ratu Sari Masakan Padang	Jalan Kolonel Marhadi 24, Madiun Kota	-7.62988	111.51516	5	f
+Bodypack Madiun	Matahari, Jalan Pahlawan 38, Madiun	-7.62576	111.51994	5	
+Bank BRI Unit Aloon-Aloon	Jl. Aloon-Aloon Barat Timur No.1, Madiun	-7.62898	111.51779	5	a
+Jajanan Alun2x Madiun	Jalan Kolonel Marhadi, Madiun	-7.62951	111.51759	5	f
+Fajar Ap honda store	Dealer Wuling Madiun, Jalan Urip Sumoharjo 66	-7.62767	111.50771	5	
+Depot Mekar Sore	Jalan Semeru, Madiun	-7.62861	111.51825	5	f
+Masjid Mambaul Ulum	Desa Bacem, Kebonsari, Madiun	-7.62854	111.51090	5	m
+Surya Abadi Motor UD	Jalan Musi 15, Madiun Kota	-7.63936	111.51869	5	
+Soto Areng, Sweger Asli Boyolali	Jalan Pahlawan 50, Madiun	-7.62912	111.51949	5	f
+Janu Wuling	Jalan Urip Sumoharjo 66A, Madiun	-7.62849	111.50755	5	
+Satin Woven Label Maker	0878-3886-5004 (Bu Okvi) - Jalan Panglima Sudirman, Madiun	-7.63063	111.51969	5	
+ASTON Printer Center Madiun	Madiun	-7.63960	111.51380	5	
+Kelurahan Pangongangan Madiun	Jalan Pandan 2, Madiun Kota	-7.62706	111.51758	5	
+Total Teknik	Jl. H. Agus Salim No.67, Madiun	-7.63387	111.51730	5	
+Donat Madu	Jl. Mayjen Sungkono No.53, Madiun	-7.63317	111.51258	5	f
+Nineties Salad and Healthy Cafe	Jl. Cokroaminoto No.135, Madiun	-7.63771	111.51972	5	c
+Rega Autogarage	Jalan HOS Cokroaminoto 47, Madiun Kota	-7.63211	111.51952	5	
+ASTON Printer Center Madiun	Madiun	-7.62835	111.50928	5	
+Masjid Baitus Sholikin	Jalan Dieng, Madiun	-7.62674	111.51495	5	m
+Cv. Ulung Jaya Mandiri	Jl. Cendrawasih No.57, Madiun	-7.63759	111.51549	5	
+promo kredit and cash Honda motor madiun	jalan urip sumoharjo \n, Madiun	-7.62883	111.50793	5	
+Soto Pak Yono Sleko	pujasera pasar sleko, Jl. Musi, Madiun	-7.63971	111.51805	5	f
+ROTI-Tawar/bakar Madiun	jln Sultan Trenggono , Manguharjo, Madiun	-7.62758	111.50665	5	f
+Dian CUN Motor	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	5	
+Soto jl.semeru	Jalan semeru, Madiun	-7.62856	111.51832	5	f
+Santoso Cun motor madiun	Jalan Haji Agus Salim 131, Madiun	-7.63721	111.51749	5	
+Masjid Al Jayadi	Ketandan, RT. 12/2, Degangan, Pangongangan, Madiun	-7.62767	111.51437	5	m
+Pecel Pincuk Poleng	Madiun	-7.62755	111.50314	5	f
+Xpander Pajero X-Force L300 Triton Fuso Fighter	Jl. Urip Sumoharjo No.68, Madiun Kota	-7.62775	111.50750	5	
+Teta Record	Jln.Ring Road Barat Km 1, Madiun	-7.62798	111.50732	5	
+Nasi Pecel Bu Mandung	Jl. Cokroaminoto No.110, Madiun	-7.63696	111.51967	5	f
+Jual Beli Rumah Tanah Madiun, 081357357616	Jalan Semeru 7b, Madiun	-7.62856	111.51855	5	
+Indigo Art Space	Jalan Mayjen Sungkono 137, Madiun Kota	-7.63887	111.51445	5	
+Bank OCBC NISP	Jalan Haji Agus Salim 104, Madiun	-7.63550	111.51761	5	a
+Salon_Kinta_arum	Jalan Haji Agus Salim 100, Madiun	-7.63490	111.51710	5	
+0813.3143.7644 Jual Pintu Aluminium & Kaca Madiun	Melayani pintu aluminium kamar mandi madiun, pintu aluminium	-7.62979	111.51758	5	
+Grahapari Telkomsel	Jalan Pahlawan, Madiun	-7.62749	111.51990	5	
+Rum setia.dihati	Madiun, Jawa timur	-7.62164	111.51522	5	
+Tursina Kebab	Jalan Mayjen Sungkono 23, Madiun	-7.63137	111.51315	5	
+Indigo Art Space	Jalan Mayjen Sungkono 137, Madiun Kota	-7.63409	111.51234	5	
+Tazkiyah	Jalan Kolonel Marhadi 48, Madiun	-7.62981	111.51437	5	
+Promo KIA Madiun	Jalan Urip Sumoharjo 35, Madiun	-7.62880	111.51019	5	
+Pondok Kopi Coffee Savier Sarangan View Resto	Jalan Raya Sarangan, Madiun	-7.63656	111.51729	5	c
+Panti Asuhan Bhakti Luhur	Jalan Jenderal A Yani 35, Madiun	-7.62375	111.51570	5	
+SMP Negeri 3	Jalan Riau 8, Madiun	-7.62994	111.51347	5	
+Mobil Baru	Jalan Urip Sumoharjo 35, Madiun	-7.62880	111.51019	5	
+Selin Cun Motor Madiun	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	5	
+Mukti Honda CSM	Jalan Urip Sumoharjo 63, Madiun Kota	-7.62853	111.50890	5	
+Fahmi Hyundai Madiun	Mayjend sungkono, Madiun	-7.63410	111.51234	5	
+kriz Nissan madiun	Jalan Urip Sumoharjo 35, Madiun	-7.62880	111.51019	5	
+Jalan Merpati Madiun	Jalan Merpati, Madiun	-7.63450	111.51419	5	
+Raja Rempah	Jl. Alon-Alon Tim, Madiun	-7.62958	111.51762	5	f
+TK Masyitoh Madiun	Jl. Alun Alun Bar. No.6, Madiun	-7.62877	111.51595	5	
+Toko Elmira	Jl. Pahlawan No.72, Madiun	-7.63008	111.51934	5	f
+Fendik HONDA Madiun	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	5	
+Swadesi Toko	Jalan KH Agus Salim 140, Madiun	-7.63396	111.51710	5	
+Pison Kies Donat	Pison Kies Donuts\nMaron, Purwosari, Kec. Wonoasri, Madiun, 	-7.63573	111.51060	5	f
+Gereja Keluarga Allah	Timbul Jaya Plaza, Madiun Kota	-7.62733	111.51946	5	
+Dnd Resto & Cafe	Jalan Sikatan 7, Madiun Kota	-7.63225	111.51331	5	c
+Alfamart Mayjend Sungkono Mdn	Jalan Mayjen Sungkono 52, Madiun Kota	-7.63331	111.51257	5	
+Exsport Matahari Madiun	Jalan Pahlawan 52, Madiun Kota	-7.62531	111.51984	5	s
+IKS.PI PUSAT Madiun	Jalan Merpati 45, Madiun	-7.63469	111.51453	5	
+Indomaret	Jalan Kolonel Mahardi, Madiun	-7.62954	111.51523	5	s
+ALI Citroen Madiun	Jalan Urip Sumoharjo 35, Madiun	-7.62880	111.51019	5	
+Gang ayam alas	Jl. Merpati No.12, Madiun	-7.63448	111.51588	5	c
+Padepokan Occ Pangastuti	Jl. Ring Road Barat, RW.nomer 335, Madiun	-7.62609	111.50029	5	
+Masjid Baitul Mutaqqien	Jalan Nanas, Madiun	-7.62848	111.51367	5	m
+Amalia tour madiun	jl mayjend sungkono 125, Madiun	-7.63890	111.51389	5	
+Toko Diesel Rejo	Madiun	-7.63440	111.51701	5	
+Apotik Taurus	Jl. Pahlawan No.89, Madiun	-7.62994	111.51959	5	h
+Depot Afeda	Jalan Muria 8, Madiun	-7.62901	111.51555	5	f
+Classic_Barokahh	Jalan Rajawali 23, Madiun	-7.63574	111.51060	5	
+Neutron urip	Jalan urip sumoharjo, Madiun	-7.62830	111.50813	5	
+Kantor Dinas Kertransos	Jl. Urip Sumoharjo, Madiun	-7.62798	111.50532	5	
+BPJS Kesehatan	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62807	111.51679	5	
+CenCen Honda Madiun	Jl. Marsma TNI Anumerta R. Iswahjudi No.141, Jiwan Selatan, 	-7.62853	111.50890	5	
+Masjid Wali Songo	Jalan Desa Madiun 13	-7.62251	111.51359	5	m
+Hyundaimadiun_official	Jalan Mayjen Sungkono 17a, Madiun	-7.63937	111.51608	5	
+inovasi teknik	rt 09 rw 02 desa betekkec/kab.madiun	-7.62775	111.51759	5	
+Moon Saloon And Barber	Madiun	-7.63573	111.51060	5	
+Sablon madiun kontras	Selatan RSI (Rumah Sakit Islam, Jl. Mayjen Sungkono No.58, Madiun	-7.63409	111.51226	5	
+Les Baca Madiun	Jl. Raya Solo No. 6 RT 37 RW 10 Dusun Mancaan Kelurahan Jiwa, Madiun	-7.62639	111.50024	5	
+Toko Besi Maju	Jl. Cokroaminoto No.28, Madiun	-7.63196	111.51936	5	
+Karunia Jaya Digital Imaging Studio	Jalan HOS Cokroaminoto 52, Madiun	-7.63482	111.51955	5	
+Promo Kredit Motor Honda Karisidenan Madiun	Jalan Basuki Rahmat 40, Ngawi	-7.62853	111.50890	5	
+Sate Ayam Ponorogo Tatag 2	Jl. Merpati No.14, Madiun	-7.63438	111.51585	5	f
+Ads Creator	Jalan Raya Solo No.5, RT.37/RW.10, Madiun	-7.62634	111.50023	5	
+NSC Madiun	Jalan Pahlawan 46, Madiun Kota	-7.62738	111.51904	5	
+Gereja Utusan Pantekosta	Jalan HOS Cokroaminoto 85, Pandean,Taman, Madiun Kota	-7.63380	111.51949	5	m
+Citra Motor	Jl. H. Agus Salim No.82, Madiun	-7.63347	111.51707	5	
+Oong Honda Madiun	Jalan Urip Sumoharjo 63, Madiun	-7.62853	111.50890	5	
+deni_mitsubishi_madiun	Jalan Urip Sumoharjo 66, Madiun	-7.62761	111.50751	5	
+MJS Catering	63129, Jl. Mayjen Sungkono No.75, Madiun	-7.63431	111.51241	5	
+Siaran Moderato PT Radio	Jalan Mayjen Sungkono 137, Madiun	-7.63897	111.51488	5	
+BeGe Jangkrik	Unnamed Road, Madiun	-7.62778	111.51497	5	s
+Toko Ban Gajah Tunggal	Jl. Urip Sumoharjo No.21, Madiun Kota	-7.62898	111.51085	5	
+Masjid Darul Muttaqin	Jalan Sidoluhur, Kertoharjo, Madiun	-7.62957	111.51382	5	m
+Panggang ayam & bebek bu mimin harsono	Jalan Perumahan Bumi Winongo Indah 13, Madiun Kota	-7.62326	111.50774	5	f
+Toko Sentral Madiun	Jl. H. Agus Salim No.9 - 11, Madiun	-7.63044	111.51708	5	
+Ayam Penyet KUTILANG Sambal Mentah Pedas	Jl. H. Agus Salim, Madiun	-7.63106	111.51681	5	f
+PT. Unirama Duta Niaga Madiun	Jl. Urip Sumoharjo No.302 D, Madiun Kota	-7.62778	111.50600	5	
+Armada Finance	Jl. Mayjen Sungkono No.117, Madiun	-7.63882	111.51353	5	
+Toko Galaxy	Jl. H. Agus Salim No.24, Madiun	-7.63084	111.51690	5	
+Nasi Pecel PODANG	Jl. H. Agus Salim No.126, Madiun	-7.63500	111.51717	5	f
+Pondok Pesantren Gading	Jalan Urip Sumoharjo 115, Madiun Kota	-7.62757	111.50822	5	
+Garuda Hotel	Jalan KH Agus Salim 136, Madiun Kota	-7.63354	111.51707	4	
+SMA Negeri 1 Karas	Jalan Karas, Madiun	-7.62898	111.51345	4	
+Aqius Cuci Helm	Perum Bumi Winongo Indah 2 Blok B no 12a, Manguharjo Kota Ma	-7.62286	111.50742	4	f
+Madiun Susu	Jl. Cokroaminoto No.86, Madiun	-7.63565	111.51949	4	
+Puskesmas Tawangrejo	Jalan Kelun, Madiun	-7.62977	111.51393	4	h
+Musholla Jannatul Firdaus	Jl. Alon-Alon Tim. No.7-D, Madiun	-7.62753	111.51781	4	m
+Kimura	Jalan HOS. Cokroaminoto, Indonesia, Madiun	-7.63697	111.51948	4	
+Masjid Darul Mawa	Jl. Tirta Raya IV No.3, Madiun	-7.63123	111.50249	4	m
+DiVin Tani	Jl. Raden Wijaya Jl. Sawahan Gg. I No.10, Madiun	-7.63043	111.50801	4	f
+SDN 01 Pandean	Jl. Cokroaminoto No.152, Madiun	-7.63942	111.51958	4	
+Stmj + Ginseng	Madiun	-7.63698	111.51729	4	c
+Tembakau Tasik	Madiun	-7.62957	111.51440	4	f
+Warung Nini	Jl. Mayjen Sungkono No.58, Madiun	-7.63420	111.51226	4	f
+Commonwealth Bank	Jalan Pahlawan 85, Madiun Kota	-7.62979	111.51930	4	a
+Nasi Goreng Semarang Pak To (babat)	Jl. H. Agus Salim No.134, Madiun	-7.63654	111.51709	4	f
+PT. Semar Kencana Sejati (Gudang)	Jalan Setia Budi 73, Madiun	-7.63248	111.50110	4	
+Eiger Shop	Matahari, Jalan S Parman 62, Madiun Kota	-7.62038	111.51364	4	
+Forum RSBI SMPN 2 Madiun	Jalan Haji Agus Salim 31, Madiun	-7.63176	111.51717	4	
+Toko Fajar	Jl. H. Agus Salim No.150, Madiun	-7.63733	111.51733	4	
+TP PKK Kabupaten Madiun	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62754	111.51679	4	
+Pemkab Office Madiun	Alun Alun Utara, Madiun	-7.62463	111.51029	4	
+Nightclub Santo Bernardus	Jl. A. Yani No.7, Madiun	-7.62391	111.51837	4	
+Masjid Ya Ghobiyah	JL. HOS Cokroaminoto, Taman, Madiun	-7.63539	111.51942	4	m
+Makam Winongo	Madiun	-7.62245	111.51718	4	
+Armadajayamotor	Jl. Cokroaminoto No.143, Madiun	-7.63822	111.51971	4	
+Masjid Al Barokah	Jalan Sido Makmur, Mangunharjo, Winongo, Madiun	-7.63010	111.51411	4	m
+Nasi Goreng 69	Plasa Madiun, Jl. Pahlawan No.7,8,9 Lt 3	-7.62604	111.51981	4	f
+Soto dan Nasi Babat Bunai (Sleko)	Jl. Kutai, Madiun	-7.63113	111.51772	4	f
+Ima Cun Motor	Jalan Urip Sumoharjo 63, Madiun	-7.62861	111.50893	4	
+Soto Niki Echo	Jl. Barito No.53, Madiun	-7.63667	111.51833	4	f
+Musholla Al-Huda	Perum, Jl. Bumi Winongo Indah Precet II No.II Blok C, Madiun	-7.62269	111.50708	4	m
+Kusuma Motor UD	Jalan KH Agus Salim 115, Madiun	-7.63465	111.51698	4	
+Salon Nadhifa Beauty Care	Jalan Perumahan Bumi Winongo Indah 13, Madiun	-7.62309	111.50941	4	
+Warung Gaul	Taman Banataran Kali, Jl. A. Yani No.02 Kios, Madiun Kota	-7.62967	111.51241	4	c
+Pecel Barito Mbak Eny	Jalan Barito, Madiun	-7.63707	111.51815	4	f
+Musholla Baitus Sami	Jalan Raden Wijaya 23, Madiun	-7.62926	111.50578	4	m
+Asrama Polhutmob KPH Madiun	Jalan Ahmad Yani 69, Madiun	-7.62608	111.51455	4	
+Melati Kios	Jalan Psr Sleko 7 A,Pandean,Taman, Madiun	-7.63002	111.51379	4	
+Pempek Annisa	Jl. Pandan No.18, Madiun	-7.62644	111.51753	4	f
+Yayasan Yohanes Gabriel	Jalan Jenderal A Yani 3, Madiun	-7.62764	111.51466	4	
+Sahabat Mandiri Motor	Jalan KH Agus Salim 145,Pandean,Taman, Madiun	-7.63793	111.51765	4	
+Rosalia Indah. PO Agen Mangunharjo	Jalan Urip Sumoharjo 20, Madiun	-7.62932	111.51353	4	
+Toko Bangunan Banjar - Mayjend Sungkono	Jl. Mayjen Sungkono No.2A, Madiun	-7.63925	111.51694	4	
+Kedai Masgun	Jl. Nori No.40, Madiun	-7.63088	111.51550	4	f
+Rapi Teknik Madiun	Jl. Cokroaminoto No.21, Madiun	-7.63119	111.51951	4	
+Lesehan Gaul Bu agus	Jl. H. Agus Salim, Madiun	-7.63419	111.51711	4	f
+Skincare Mommy	Jalan Kol Marhadi 4, Madiun	-7.63024	111.51742	4	
+Danamon Madiun Cokroaminoto	Jl. Cokroaminoto No.124-126, Madiun	-7.63787	111.51947	4	a
+Elsaday Depot Jamu Seduh	Kecamatan Jl. Urip Sumoharjo No.A17 Kios Pasar, Madiun	-7.62853	111.50919	4	s
+Eksis Indonesia	Jl. Gajah Mada No.123, RT.08/RW.II, Madiun	-7.62771	111.51193	4	
+Warung Ayam Penyet Mangunharjo	Jalan Urip Sumoharjo, Madiun	-7.62984	111.51610	4	f
+Nasi Pecel Murni Madiun	Jl. H. Agus Salim No.138, Madiun	-7.63739	111.51734	4	f
+Deeshake	Jl. Cokroaminoto No.88, Madiun	-7.63584	111.51951	4	f
+SMK Victoria Madiun	Jalan Mayjen Sungkono 33, Madiun	-7.63917	111.51495	4	
+MI Al Irsyad	Jl. Merapi No.6, Madiun Kota	-7.62637	111.51851	4	
+Raja Ronde	Jalan Agus Salim, Madiun	-7.63104	111.51712	4	c
+Jamu Seduh	Jl. Urip Sumoharjo No.64, Madiun	-7.62811	111.50842	4	s
+Rosalia Indah. PO Agen Mangunharjo	Jalan Urip Sumoharjo 20, Madiun	-7.62840	111.50938	4	
+BWI Laundry	Perumahan Bumi Winongo Indah 1 Blok D.45, Madiun	-7.62332	111.50835	4	
+Nasi Pecel Mbak Eny	Jl. Batanghari, Madiun	-7.63435	111.51823	4	f
+Bebies baby kids shop	Jl. Pandan No.40, Madiun	-7.62810	111.51763	4	
+Wings Surya PT	Jalan Raya Solo 147,Pangongangan,Mangunharjo, Madiun Kota	-7.63118	111.50159	4	
+Bengkel Sinar Agung	Jl. Pahlawan, Madiun	-7.62970	111.51967	4	
+Branjangan	Jalan May Jenderal Sungkono 87, Madiun	-7.63538	111.51241	4	
+Irama Nusantara Toko	Jalan Pasar Sleko baru 12-14, Madiun	-7.63069	111.51897	4	
+Toko Baju Arvi	Jl. Cokroaminoto No.111, Madiun Kota	-7.63609	111.51971	4	
+UD Banjar	Wa: O&2I5OOO2&I, Jl. Mayjen Sungkono No.2, Madiun	-7.63925	111.51694	4	
+Bengkel daihatsu	Jl. Cokroaminoto, Madiun	-7.63486	111.51949	4	
+Rujak Es Krim Jogja Mas Yudi	Gg. Mushola Al Ikhlas No.07, Madiun	-7.63065	111.50964	4	f
+Iks-PI Kera Sakti	Jalan Merpati 45, Madiun	-7.63469	111.51453	4	
+Sablon Kilat	Jalan Mayjen. Sungkono Gg Piringan, Mangun Harjo, Madiun	-7.63808	111.51511	4	
+Dita Furniture	Jl. Sri Gunting No.25, Madiun	-7.63783	111.51569	4	
+110 Coffee Madiun	Jalan Haji Agus Salim 192, Madiun	-7.63923	111.51736	4	c
+Via Pulsa	Jalan Semeru 4, Madiun	-7.62830	111.51891	4	
+Karunia Plafon	Jalan Gajah Mada 131, Madiun Kota	-7.62811	111.51121	4	
+Ronde Kang Manteb pojok Alun-Alun Madiun	Jalan Alun-Alun Timur, Madiun	-7.62964	111.51962	4	c
+MitsubishimadiunOfficial	Jalan Urip Sumoharjo 69, Madiun	-7.62823	111.50774	4	
+Rawon and Pecel JAPUTO	Jl. Cokroaminoto No.73, Madiun Kota	-7.63423	111.51957	4	f
+Se'Indonesia - Madiun (Delivery & Takeaway)	Jl. Cokroaminoto No.3, RT.003/RW.001, Madiun	-7.63076	111.51952	4	f
+Sobattanimodern	Jl. Urip Sumoharjo No.64, Madiun	-7.62800	111.50845	4	
+Ramayana Apotik	Jalan KH Agus Salim 18-20, Madiun	-7.63238	111.51669	4	h
+Lontong Kikil and Tahu Campur	Jl. Aloon-Aloon Utara, Madiun	-7.62839	111.51650	4	f
+Toko Rejeki	Jl. Cokroaminoto No.99, Madiun	-7.63556	111.51962	4	
+Daster Bubund	Jl. Gajah Mada Regency No.B.23, Madiun	-7.62090	111.51290	4	
+Koperasi Gamasoru	Jl. Opak No.9, Madiun	-7.63982	111.51956	4	a
+Dunia Cellular	Jl. Cokroaminoto No.76D, Madiun	-7.63516	111.51942	4	
+Asm production	Perumahan Jl. Gajah Mada Regency blok C3, Madiun	-7.62079	111.51296	4	
+KlikQuick Madiun	Gg.Seneng, Jl. Alun Alun Timur, Madiun Kota	-7.62909	111.51863	3	
+3Second	Jl. H. Agus Salim No.4, Madiun	-7.63015	111.51677	3	
+Bursa Handphone	Madiun	-7.62874	111.51777	3	
+Toko Mas Kencana Mulia	Jl. Panglima Sudirman No.241, Madiun	-7.63066	111.51879	3	
+Timbul Jaya	Jalan Urip Sumoharjo, Indonesia, Madiun	-7.62847	111.50977	3	
+Prima	Jalan KH Agus Salim 99, Madiun	-7.63767	111.51762	3	
+Toko Bu Pur	Jl. Sido Makmur No.44, Madiun	-7.62029	111.50513	3	
+youthbethanymdn	Jalan Ahmad Yani 19, Madiun	-7.62410	111.51611	3	
+Yoga Mitsubishi Madiun	Jl. Urip Sumoharjo, Madiun	-7.62843	111.50932	3	
+Bakso P.Simo	East Java, Madiun	-7.63717	111.51752	3	f
+Say Bread Indomaret Mangunharjo	Jl. Gajah Mada No.121-127, Madiun Kota	-7.62785	111.51184	3	f
+Rumah Makan Kinanthi	Jalan Semeru 1, Madiun Kota	-7.62766	111.51999	3	f
+Indoroland	Jl. Raya Ponorogo - Madiun	-7.63551	111.51713	3	f
+Cak Koyo	Jalan Agus Salim, Madiun	-7.63686	111.51730	3	f
+Arena Road Race	Pangongangan Manguharjo, Madiun	-7.62376	111.51432	3	
+TK Gajah Mada	Jalan Gajah Mada, Madiun	-7.62238	111.51274	3	
+Taman Kanak-Kanak PGRI 01 Kare	JL. Raya Kandangan, Madiun	-7.62910	111.51100	3	
+Corda	Jl. Cokroaminoto No.25, Madiun	-7.63142	111.51947	3	
+Toko Homeland Houseware	Jl. Urip Sumoharjo No.66, Madiun	-7.62812	111.50818	3	
+yummy kitchen	Jl. Pahlawan No.46-48, Madiun Kota	-7.62740	111.51931	3	f
+Warung Bu Samini	Jl. Mayjen Sungkono No.17, Madiun	-7.63939	111.51643	3	f
+Leni bakery	Jl. Pahlawan No.38-40, Madiun Kota	-7.62647	111.52000	3	f
+Perum Griya Darusalam	Jalan Blabak, Klomplek Taman Arum D, Madiun	-7.62979	111.51364	3	
+Yus Modeling Salon	Jalan Merpati 77, Madiun Kota	-7.63450	111.51335	3	
+Manchester United Fans Club (Madiun)	Jalan Sikatan 45, Madiun	-7.63293	111.51559	3	
+Jatisono Multi Konstruksi	Jl. Cokroaminoto No.26-A, Madiun	-7.63185	111.51939	3	
+Jete Official Madiun	Maju Hardware Plaza Madiun, Jl. Pahlawan No.38-40	-7.62546	111.51946	3	
+ABC Baru Travel. PT	Jl. Cokroaminoto No.135, Madiun	-7.63528	111.51942	3	
+Shop&Drive Astra Madiun Jawa Timur	JL.Hoscokroaminoto no.22 Madiun Jawa Timur	-7.63167	111.51929	3	
+Madiun Mengaji	Jalan Mayjen Sungkono 12, Madiun	-7.63087	111.51302	3	
+Warung Makan Om tio	Jl. Alon-Alon Tim, Madiun	-7.62881	111.51758	3	f
+Toko Rajin	Jl. H. Agus Salim No.14, Madiun	-7.63061	111.51688	3	
+Arpa Syura Tambuno	Jalan A.Yani 136, Madiun	-7.62393	111.51637	3	
+Toko Bandung Baru Baru	Jl. H. Agus Salim No.4, Madiun	-7.63014	111.51680	3	
+Es Teler 77 Plaza Madiun	Jalan Pahlawan, Madiun	-7.62684	111.52000	3	f
+Sinar Ria Laundry and Dry Cleaning	Jalan Citandui 7, Madiun Kota	-7.63439	111.51879	3	
+SMA Negeri 6 Madiun	Jalan Haji Agus Salim 39, Madiun Kota	-7.63387	111.51701	3	
+Roti Gembong Gamon PSC Madiun	Madiun	-7.62775	111.51999	3	f
+Tomson AC	Jl. Mayjen Sungkono No.63, Madiun	-7.63360	111.51248	3	
+Kartika IX-31 501 Kindergarten School	Madiun	-7.62652	111.50420	3	
+Toko Naga	Jl. Pahlawan No.74, Madiun	-7.63029	111.51937	3	
+Isengiseng.second store	Jl. Musi No.3, Madiun	-7.63975	111.51921	3	
+Jual Cireng Madiun Cireng Rindu	Jl. Bromo No.12A, Madiun	-7.62710	111.51733	3	f
+Toko Kain Sanjaya	Jl. Cokroaminoto No.59, Madiun	-7.63304	111.51953	3	
+Ivonne Erawati SH	Jl. H. Agus Salim No.142, Madiun	-7.63701	111.51730	3	
+Parapapa Homeclean	Jl. Wirabumi No.14, Madiun	-7.62172	111.51665	3	
+WARUNG IJO art studio	Jl. Merpati No.68, Madiun	-7.63471	111.51260	3	
+Jati Luhur UD	Jalan Mayjen Sungkono 45, Madiun Kota	-7.63866	111.51313	3	
+Pak de jan sor talok	Jalan Urip Sumoharjo, Madiun	-7.62784	111.50404	3	c
+Masjid Al Main	Godang Kebon Agung, Majeyan, Klecorejo, Madiun	-7.62957	111.51382	3	m
+Soto Mbah Tambir	Jl. Gajah Mada, Madiun	-7.62859	111.51092	3	f
+Masjid Al Hidayah	Banjarsari Wetan / Krajan, Degangan, Madiun	-7.63011	111.51386	3	m
+SMP Persatuan Maospati	Jalan Kolonel Marhadi 9, Madiun	-7.62988	111.51840	3	
+Warles Bu Yani	Madiun	-7.62856	111.51777	3	f
+Ber217an Cheese Tea	depan indomaret, Jl. Gajah Mada, Madiun	-7.62778	111.51180	3	f
+Jati Arum	Jalan Pandan Arum, Madiun	-7.62745	111.51778	3	
+Karmel	Jl. Cokroaminoto No.85, Madiun Kota	-7.63504	111.51968	3	
+Megah Baby Shop	Jl. Kutai No.28, Madiun	-7.63130	111.51879	3	
+Sambel Pecel Kue Kering Mbah Harno	Perum Jl. Bumi Winongo Indah No.48 Blok. B, Madiun	-7.62372	111.51015	3	
+Masjid Al Istiqomah	Kali Gunting, Madiun	-7.63022	111.51255	3	m
+Mitsubishi Madiun	Madiun, Jalan Pahlawan 38	-7.62713	111.51627	3	
+Nasi Goreng Arang YY Kuliner	Jalan HOS Cokroaminoto 147, Madiun	-7.63836	111.51971	3	
+Ahass Nusantara Surya Sakti	Jalan Urip Sumoharjo 315, Madiun	-7.62444	111.50288	3	
+Dunia Mainan	Jalan Alun Alun Barat No.2, RW.4, Madiun Kota	-7.62840	111.51593	3	
+Timbul Jaya Motors UD	Jalan Haji Agus Salim 91-95, Madiun	-7.63393	111.51682	3	
+Masjid Al Huda	Tambak Mas 4, Kebonsari, Madiun	-7.62639	111.51273	3	m
+Risty Bunga and Souvenir	Jl. Pandan No.51, Madiun	-7.62812	111.51775	3	
+Honda Plat Ae	Madiun, Jalan Pahlawan 38	-7.62583	111.51949	3	
+Bakpao Baru 69	Jl. Barito No.83, Madiun	-7.63864	111.51856	3	f
+Noodleman Plasa Madiun	Jalan Pahlawan Madiun	-7.62554	111.51617	3	f
+Servis elektronik	Madiun	-7.63804	111.50874	3	
+Madiun Hitz	Jalan Kolonel Marhadi 39, Madiun Kota	-7.62992	111.51508	3	
+penjual motor Honda cun motor madiun	cun motor madiun	-7.62812	111.50838	3	
+Hendrick Mobil Online Madiun	Jalan Urip Sumoharjo 26, Madiun	-7.62859	111.51022	3	
+PMI Kab. Madiun	Jalan Mayor Jenderal Sungkono No.42, Nambangan Lor, Jl. Mayj, Madiun	-7.63360	111.51245	3	
+Koperasi Serba Usaha Gading Arthamas	Jalan HOS Cokroaminoto 140, Madiun	-7.63566	111.51983	3	
+EKSIS Production	Jalan Gajah Mada 123, Madiun	-7.62773	111.51192	3	
+NAFF family karaoke	Jalan kol.mahardi, Madiun	-7.62949	111.51414	3	
+DeBee Online Service Laundry Madiun	Jl. Sriti No.30, Madiun	-7.63665	111.51380	3	
+Indofood Sukses Makmur	Jalan Jenderal Urip Sumoharjo, Madiun	-7.62803	111.50909	3	f
+Hexa Drinks	Madiun	-7.62706	111.50414	3	f

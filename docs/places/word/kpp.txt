@@ -1,0 +1,86 @@
+KPP Pratama Karanganyar	Komplek Perkantoran, Jl. KH. Samanhudi No.7, Karanganyar	-7.59591	110.94171	9	
+KPP Pratama Gresik	Jl. Dr. Wahidin Sudirohusodo No.710, Gresik	-7.16659	112.60548	9	
+KPP Pratama Singosari	Jl. Raya Randuagung No.12, Malang Kabupaten	-7.86212	112.68464	9	
+KPP Pratama Surabaya Wonocolo	Jl. Jagir Wonokromo No.104, Surabaya	-7.30267	112.74582	9	
+KPP Pratama Surabaya Sukomanunggal	Jalan Bukit Darmo Golf 1, Surabaya	-7.29065	112.69706	9	
+KPP Pratama Tuban	Jalan Pahlawan 8, Tuban	-6.91196	112.08041	9	
+KPP Pratama Surabaya Rungkut	Jl. Jagir Wonokromo Kel No.104, Surabaya	-7.30264	112.74616	9	
+KPP Pratama Surabaya Genteng	Kayoon St No.28, Surabaya	-7.26847	112.74799	9	
+KPP Pratama Surabaya Mulyorejo	Jl. Jagir Wonokromo No.100, Surabaya	-7.30250	112.74566	9	
+KPP Pratama Blora	Jl. Gunandar No.2, Blora	-6.97120	111.42175	9	
+KPP Pratama Sidoarjo Selatan	Jalan Raya Sepande 6, Sidoarjo	-7.45846	112.70129	9	
+KPP Pratama Sidoarjo Selatan	Jalan Raya 6, Sidoarjo	-7.43352	112.72565	9	
+KPP Pratama Pasuruan	Jl. Panglima Sudirman No.29, Pasuruan	-7.64954	112.90195	9	
+KPPN Banyuwangi	Jalan Ahmad Yani 106, Banyuwangi	-8.44028	114.31673	9	
+KPPN Surabaya 2	Jl. Dinoyo. 111 Ged Keuangan Negara Surabaya II, Lantai. 7	-7.28597	112.74585	9	
+KPP Pratama Ponorogo	Jl. Gajah Mada No.46, Ponorogo	-7.87165	111.47424	9	
+KPPBC Tipe Madya Pabean B Gresik	Jalan Jaksa Agung Suprapto 61, Gresik	-7.16126	112.64841	9	
+KPP Pratama Tulungagung	Jalan Ki Mangunsarkoro 17, Tulungagung	-8.07590	111.90269	9	
+KPP Pratama Kediri	Jalan Brawijaya 6, Kediri	-7.81454	112.01312	9	
+KPP Pratama Banyuwangi	Jl. Adi Sucipto 27, Tukangkayu, Kec. Banyuwangi	-8.22915	114.36492	9	
+KPP Pratama Pati	Jl. P. Sudirman No.64, Pati	-6.75130	111.03139	9	
+KPP Pratama Tuban	Jalan Pahlawan 8, Tuban	-6.90212	112.06831	9	
+KPP Pratama Lamongan	Jl. Sunan Giri No.72, Lamongan	-7.11131	112.40898	9	
+KPP Pratama Surabaya Sawahan	Gedung Keuangan Negara II, Jl. Dinoyo No.111 Lt 1-3, Surabaya	-7.28578	112.74573	9	
+KPP Pratama Pare	Jalan Hasanuddin 16, Kediri	-7.81234	112.01907	9	
+KPPN TUBAN	Jalan HOS Cokroaminoto 9, Tuban	-6.92259	112.05566	9	
+KPP Pratama Sidoarjo Utara	Jalan Pahlawan 55, Sidoarjo	-7.45002	112.70840	9	
+KPP Pratama Surabaya Krembangan	Surabaya	-7.24263	112.73343	9	
+KPP Pratama Probolinggo	Jalan Mastrip 169, Probolinggo	-7.78322	113.21204	9	
+KPPBC Tipe Madya Cukai Kediri	Jalan Diponegoro 23, Kediri Kota	-7.81162	112.01301	9	
+KPP Pratama Ngawi	Jalan Ahmad Yani 2, Ngawi	-7.41576	111.44235	9	
+KPPN Bondowoso	Jl. Ahmad Yani No.86, Bondowoso	-7.92594	113.81577	9	
+KPP Pratama Banyuwangi	Jalan Adi Sucipto 26, Banyuwangi	-8.22974	114.36433	9	
+KPPN Kediri	Jalan Basuki Rahmat No.10, Balowerti, Kec. Kota Kediri, Kota, Kediri Kota	-7.81262	112.01504	9	
+KPP Pratama Kediri	Jalan Brawijaya 6, Kediri	-7.81381	112.01344	9	
+KPP Pratama Jember	Jalan Karimata 54, Jember	-8.17631	113.71758	8	
+KPP Madya Dua Surabaya	Jl. Dinoyo No.111, Surabaya	-7.28559	112.74578	8	
+KPPN Madiun	Jl. Salak, Madiun	-7.64201	111.52746	8	
+KPPN Blitar	Jalan Raya Garum km.4, Blitar Kabupaten	-8.07378	112.22417	8	
+KPP Pratama Banyuwangi	Jalan Adi Sucipto 27, Banyuwangi	-8.21111	114.35168	8	
+KPPN Blitar	Jl. Raya Garum KM 4 Ds. Pojok Kec. Garum, Blitar	-8.08762	112.19088	8	
+KPPN Blitar	Jl. Raya Garum KM 4 Ds. Pojok Kec. Garum, Blitar	-8.08534	112.18810	8	
+KPPN Bojonegoro	Jl. Untung Suropati No.63, Bojonegoro	-7.15845	111.87800	8	
+Kppn Blitar	Jalan Malang-Blitar	-8.08372	112.19442	8	
+Masjid Sholahuddin KPP DJP Jatim I	Jl. Jagir Wonokromo No.104, Surabaya	-7.30269	112.74590	7	m
+KPPM Bongsorejo	bongsorejo,Grogol,diwek, Jombang	-7.61308	112.26391	7	
+KPP PT. MNC SKYVISION MALANG	Ruko Soekarno Hatta Blok A-4 Kav A, MALANG	-7.93947	112.62459	7	
+KPP Pratama Pasuruan	Jl. Panglima Sudirman No. 29, Pasuruan	-7.65655	112.89726	7	
+KPP Pratama Sidoarjo Utara	Jalan Pahlawan 55, Sidoarjo	-7.44908	112.70354	7	
+KPP Pratama Sidoarjo Barat	Jl. Lingkar Barat Gelora Delta, Sidoarjo	-7.44386	112.70561	7	
+KPP Madya Sidoarjo	Jl. Raya Juanda, Sidoarjo	-7.37729	112.73415	7	
+KPP Pratama Situbondo	Jalan Argopuro No. 41, Situbondo	-7.70921	114.01553	7	
+Kantor Pelayanan Perbendaharaan Negara ( KPPN ) Bondowoso	Jl. Ahmad Yani No.86, Bodowoso	-7.92155	113.81819	7	
+KPP Pratama Tulungagung	Jl. Ki Mangun Sarkoro No. 17, Tulungagung	-8.08882	111.90031	7	
+KPPBC Tipe Madya Pabean C Blitar	Jalan S. Supriadi 60, Blitar	-8.09248	112.18067	7	
+KPP Pratama Ponorogo	Jl. Gajah Mada No. 46, Ponorogo	-7.87199	111.47180	7	
+KPP Pratama Surabaya	Jalan Sumatera No. 22 - 24, Surabaya	-7.26781	112.75102	7	
+KPPN Mojokerto	Jalan Gajah Mada 147, Mojokerto	-7.47041	112.43993	7	
+KPP Madya Surabaya	Jalan Jagir Sidoresmo VI 104, Surabaya	-7.30504	112.75436	7	
+KPPN Malang	Jl. Merdeka Selatan Jl. Kauman No.5, Malang Kota	-7.98365	112.63072	7	
+KPPN Sidoarjo	Jalan Monginsidi, Sidoarjo	-7.45356	112.72221	7	
+KPP Madya Malang	Komplek Araya Business Center, Jl. Raden Panji Suroso Kav. 1, Malang Kota	-7.93432	112.64994	7	
+KPPN Sidoarjo	Sidoarjo	-7.45026	112.72327	6	
+KPPN Tuban	Jl. HOS Cokroaminoto No.22, Tuban	-6.90719	112.06913	6	
+KPPM GKJW Tunjungsekar	Jalan Ikan Piranha 99, Malang	-7.93205	112.63744	6	m
+KPPBC Tipe Madya Pabean B Sidoarjo	Jl. Raya Bandara Juanda No.39, Sidoarjo	-7.37878	112.74031	6	
+Aula KPPN Pamekasan	Jl. Raya Pamekasan - Sumenep No.104	-7.16233	113.49464	6	
+Kantor Polisi KPPP Tanjung Perak	Tanjung Perak, Surabaya	-7.19945	112.73392	6	
+Kantor KPPN Purwodadi	Jalan M H Thamrin 16, Grobogan	-7.10096	110.90976	6	
+Kppm Sidotopo	Jalan Sidotopo Wetan Indah II 26, Surabaya	-7.23149	112.75896	6	
+Kppbc Tipe B Banyuwangi-Banyuwangi	Jalan Raya Situbondo 32, Banyuwangi	-7.94061	114.39207	6	
+Aspol KP3 / Asrama Polisi KPPP	Jl. Rejosari Baru, Surabaya	-7.24133	112.61146	6	
+Kppbc Tipe B Banyuwangi-Banyuwangi	Jalan Raya Situbondo 32, Banyuwangi	-7.97217	114.39537	6	
+KPP Pratama Situbondo-Situbondo	Jalan Basuki Rahmat 235, Situbondo	-7.70204	114.01640	6	
+KPP Pratama Bangkalan	Pamekasan	-7.16023	113.48438	6	
+KPP Pati	Jalan Diponegoro 10, Pati	-6.74867	111.03964	5	
+KPP Pratama Surabaya Tegalsari	Surabaya	-7.26735	112.80643	5	
+Kppbc Tipe B Banyuwangi-Banyuwangi	Jalan Raya Situbondo 25	-7.98198	114.39705	5	
+KPP Pratama Probolinggo	Probolinggo	-7.76672	113.21747	5	
+Kantor KPPN Pati	Pati	-6.74442	111.03052	5	
+DKAC CBP KPP Kecamatan Krian	Jalan Imam Bonjol 34, Sidoarjo	-7.41143	112.57458	5	
+KPP PT MNC Skyvision Malang	Jalan Soekarno Hatta, Ruko Soekarno Hatta Kav A4 Blok 4, Malang	-7.94490	112.61903	5	
+Temuputih Curcuma Zedoaria KPPT Mekarsari Jakarta	Perum Bumi Tegal Besar, Jember	-8.20189	113.68787	5	h
+KPP Pratama Wonocolo	Jagir wonokromo, Surabaya	-7.26239	112.74464	5	
+Temu Putih / Curcuma Zedoaria - CuZe produk KPPT Mekarsari Jakarta	Wlingi	-8.11344	112.32843	5	
+Pos Polisi KPPP	Jl. komodor Yos Sudarso No.35, Pasuruan	-7.63314	112.91665	5	

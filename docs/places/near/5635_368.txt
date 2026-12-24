@@ -1,0 +1,588 @@
+W.Coffeeshop Sda	Jl. Aryo Bebangah No.201, Sidoarjo	-7.37021	112.71633	9	c
+JMBurger	Jalan Mangga 66, Sidoarjo	-7.37045	112.70940	9	c
+Pasar Rakyat Desa Wage	Jl. Taruna No.100, Sidoarjo	-7.36973	112.71310	9	f
+Warung Jatirasa	Jl. Ketapang - Suko No.20, Sidoarjo	-7.37812	112.70146	9	f
+Bengkel Sobat Karya	Jl. Jatisari No.67, Sidoarjo	-7.36315	112.71510	9	
+Taruna Motor	Jl. Taruna No.220, Sidoarjo	-7.36825	112.70887	9	
+Kantor Desa Suko	No Jl. Raya Suko No.1, Sidoarjo	-7.37861	112.70247	9	
+Masjid Al Fattah Grand Royal Regency	Perumahan Grand Royal Regency, Jl Gadung, Dsn. Margomulyo, D, Sidoarjo	-7.37633	112.70720	9	m
+Toko Jaya Mulya	Jl. Mangga No.66, Sidoarjo	-7.37059	112.70918	9	
+Griya Laundry	Jl. Jatisari Besar No.1, Sidoarjo	-7.36288	112.71703	9	
+Masjid At-Taqwa	Taman Pondok Legi III Pepelegi Waru, Sidoarjo	-7.36351	112.71207	9	
+Pintu Harmonika TUNAS JAYA STEEL	Jalan Taman Pondok Legi III 16, Sidoarjo	-7.36374	112.71288	9	
+Erlangga 1 Petshop	Jalan Raya Suko 20, Sidoarjo	-7.37821	112.70135	9	
+Pesantren Tahfidz Qur'an Al-Qodr	Jalan Jati Sari Besar Gang Masjid, Sidoarjo	-7.36346	112.71692	9	
+Lion Parcel	Jl. Taruna Inpres No.Kav.216, Sidoarjo	-7.36824	112.70814	9	
+Mitsubishi DIPO JATIM	Jalan Raya Taruna 48, Sidoarjo	-7.36929	112.71210	9	
+Penangkal Petir Surabaya - Niaga Petir	Jl. Singojoyo V No.18, Dusun Bangah Barat, Bangah, Kecamatan, Kabupaten Sidoarjo	-7.36904	112.71842	9	
+Markaz Project	Samping Liga Optik dan Cafe Max, Jl. Ketapang - Suko No.3, Sidoarjo	-7.36713	112.70435	9	
+Konveksi Simpati	Jl. Jeruk III No.20, Sidoarjo	-7.37299	112.71368	9	
+Viva Apotek Taruna Wage	Jln. Raya Taruna Jl. Margomulyo III No.217, Sidoarjo	-7.36822	112.70831	9	h
+Nuansalaras Adv	Blok C Nomer 12, Jl. Pd. Wage Indah II, Sidoarjo	-7.36568	112.70750	9	
+TK Al Azizi	Jl. Belimbing No.3, Sidoarjo	-7.37360	112.70831	9	
+Soto Ayam Cak Roni Pujasera Bumdes Wage	Pujasera Lapangan Dewata, Sidoarjo	-7.36810	112.70620	9	f
+SMA Jati Agung Al-Qodiry	Jalan Jeruk 27, Sidoarjo	-7.37298	112.71040	9	
+Toko Laptop Bekas	Perumahan Grand Royal Regency Blok F4-12, Sidoarjo	-7.37618	112.70452	9	
+Dewi Murni Cafe	Jl. Mangga No.52, Sidoarjo	-7.37171	112.70903	9	c
+PKBM Imam Muslim Islamic School	Jl. Delima No.61, Sidoarjo	-7.37031	112.70621	9	
+CV. Jendral Pedas	Jl. Griyo Wage Asri II Blk. AD No.31, Sidoarjo	-7.36576	112.71150	9	
+Surau Baitul Fatih	Jalan Perumahan Jaya Maspion Permata 10, Sidoarjo	-7.37883	112.71816	9	
+Mr.LUX Barbershop Sukolegok	Jl. Raya Sukolegok, RT.10/RW.04, Sidoarjo	-7.37847	112.70043	9	
+SRC Halimah	Jl. Jeruk No.06, Sidoarjo	-7.37272	112.70917	9	s
+Master Racing Ind	Jalan Gadung 8, Sidoarjo	-7.37440	112.70870	9	
+ANEKA MOTOR Sidoarjo	Jalan Raya Taruna 190, Sidoarjo	-7.36769	112.70796	9	
+Masjid jami' darussalam Pepelegi	Jl. Jatisari Besar No.1, Sidoarjo	-7.36331	112.71675	9	m
+Nibras House Wage Sidoarjo	Jl. Ratu Ayu No.12-18, Sidoarjo	-7.36875	112.71367	9	
+Masjid Al Ikhlas	Jl. Gadung No.26, Sidoarjo	-7.37558	112.70759	9	m
+Bank BRI CRM - BRI Unit Bangah	Jl. Aryo Bebangah No.240B, Sidoarjo	-7.37003	112.71590	9	a
+Kebab Al Firdaus	Jl. Bali No.13 Blok.O, Sidoarjo	-7.36499	112.70128	9	f
+Agfa Frozen Food	Jalan Ratu Ayu 10, Sidoarjo	-7.36900	112.71336	9	c
+WIB - Warkop Indonesia Bersatu	Jalan Jatisari Besar 45, Sidoarjo	-7.36040	112.71732	9	c
+Nasi Ayam Bu Agung Weka	Jalan Pondok Wage Indah 2, Sidoarjo	-7.36456	112.70577	9	f
+JagoCetak.id - Percetakan Online & Digital Printing	Jalan Gadung 5, Sidoarjo	-7.37417	112.70831	9	
+Ar-Rahma Collection	Jl. Ratu Ayu No.16, Sidoarjo	-7.36875	112.71366	9	
+Rumah Sakit Usada	Jl. Jeruk No.117, Sidoarjo	-7.37055	112.71312	9	h
+Gazebo Kopi - GoFood Grabfood	Jalan Ubi I 12B, Sidoarjo	-7.37437	112.70924	9	c
+Sanggar Senam MANTILI	Perum Graha Indah B-2, Jl. Raya Suko, Sidoarjo	-7.37882	112.70235	9	
+Kinaya Tech	Jl. Bangah Jaya Indah XI No.2, Sidoarjo	-7.37532	112.71568	9	
+Oublex Barbershop	Jl. Jeruk No.82, Sidoarjo	-7.37196	112.71259	9	
+Mentari School	Pondok wage indah 2 Blok CC 01-02 taman, Sidoarjo	-7.36264	112.70869	9	
+Tk. Sumber Kasih Pasar Wage pwt	blok G no.19, 20 Pasar Wage Purwokerto, Sidoarjo	-7.36176	112.70454	9	f
+ZOKAR	Jln. Jatisari Pepelegi, Sidoarjo	-7.36314	112.71584	9	f
+Kopi Tangkis	Jl. Bohar Tim. No.100a, Sidoarjo	-7.37984	112.70862	9	c
+Warkop Berlian	Jl. Jatisari No.5, Sidoarjo	-7.36422	112.71902	9	c
+Rujak Jambu Kristal - Doa Bersama - Taruna Wage	Jl. Taruna No.75, Sidoarjo	-7.36853	112.70965	9	f
+Baitul Aqiqah "Nurul Azhar"	Jalan Taruna VIII C 251, Sidoarjo	-7.36922	112.70753	9	
+SD Khazanah Ilmu	Jl. UBI 2, Sidoarjo	-7.37578	112.70869	9	
+Pesona Tirta Aquarium	Jl. Ratu Ayu No.1b, Sidoarjo	-7.36956	112.71337	9	
+SDN WAGE 1	Jalan Mangga 15, Sidoarjo	-7.37028	112.70863	9	
+PT Adhitama Mitra Nusantara	Jalan Bangah Jaya Indah II 504, Sidoarjo	-7.37427	112.71390	9	
+PG Permata Hati	Jl. Jatisari No.10, Sidoarjo	-7.36516	112.71442	9	
+Niaga Petir	Jalan Singojoyo 5 14, Sidoarjo	-7.36901	112.71841	9	
+Kantor Pusat Sempoa Kreatif	Jl. Taruna Inpres, Sidoarjo	-7.36908	112.70677	9	
+Candela Tours Indonesia	Jalan Jatisari 8, Sidoarjo	-7.36011	112.71762	9	
+Cahaya Teknik Nusantara Surabaya	Jalan Raya Sukolegok 10, Sidoarjo	-7.37845	112.70033	9	
+Amanah Laundry Wage	Jl. Jeruk No.90, Sidoarjo	-7.37174	112.71262	9	
+Madrasah Ibtidaiyah Salafiyah	Jalan Ketapang, Sidoarjo	-7.37328	112.70224	9	
+Vegas Jaya Motor	Jl. Jatisari No.36, Sidoarjo	-7.36361	112.71729	9	
+Masjid Al-Qadir	Jl. Taruna, Sidoarjo	-7.36959	112.71224	9	m
+Central Phone Cell	Jl. Taruna No.93, Sidoarjo	-7.37004	112.71410	9	
+Rizqi Laundry	Jl. Singojoyo 1A No.13, RT.17/RW.03, Sidoarjo	-7.36958	112.71864	9	
+Tk Susu Gamas	Jl. Taruna No.59, Sidoarjo	-7.36834	112.70979	9	f
+Alun-Alun Desa Wage	Jl. Taruna, Sidoarjo	-7.36810	112.70656	9	
+Kinaya Interior	Jl. Bangah Jaya Indah XI No.2, Sidoarjo	-7.37533	112.71568	9	
+Agen Snack 36	Jl. Aryo Bebangah No.170, Sidoarjo	-7.37022	112.71873	9	
+Sentra Bangunan	Jl. Taruna IX No.Kav 198A, Sidoarjo	-7.36768	112.70891	9	
+Boy's Cell	Jl. Taruna No.98, Sidoarjo	-7.36998	112.71431	8	
+Masjid Subulus Salam	Perumahan Griyo Wage Asri 1, Sidoarjo	-7.36420	112.71220	8	m
+Kantor Pemasaran Grand Royal Regency	Grand Royal Regency, Sidoarjo	-7.37693	112.70694	8	
+Arya Plastik and Packaging	Aspol Wage 2 Blk. D No.12A, RT.2/RW.5, Sidoarjo	-7.36471	112.70388	8	
+Pepiland Regency	Jl. Jatisari Besar, Pepelegi, Waru, Sidoarjo	-7.36498	112.71513	8	
+Shafeea Boutique N Salon Hijab	Jalan Ratu Ayu 74, Sidoarjo	-7.36725	112.71406	8	
+JMP Circuit and Cafe	Alexandrite blok A1, Sidoarjo	-7.37907	112.71885	8	f
+Toddler, PG and TK Islami Wiludjeng	Taman Aloha H6 No.5 Suko, sukodono, Sidoarjo	-7.36732	112.70420	8	
+Enstudio Sidoarjo	Jalan Bangah Jaya Indah 5 2A, Sidoarjo	-7.37268	112.71532	8	
+jajanhayuk.id	Jalan Jambu 50, Sidoarjo	-7.36985	112.70699	8	f
+Pangsit Mie Ayam Jakarta Top One,wage	Jl. Taruna No.77-60, Sidoarjo	-7.36825	112.70926	8	f
+Pecel Pincuk AE Khas Madiun	Jl. Taruna No.91, Sidoarjo	-7.37002	112.71391	8	f
+Coffee Genic	Jl. Pd. Wage Indah II blok AA2, Sidoarjo	-7.36584	112.70820	8	c
+UBK JATIM Sidoarjo	Jalan Ketapang 1 45, Sidoarjo	-7.37211	112.70245	8	
+CV. Patra Global Pintu	Sidoarjo	-7.37915	112.70810	8	
+Bakso dan Mie Ayam Gajah Mungkur	Jl. Mangga No.97, Sidoarjo	-7.36877	112.70927	8	f
+Pt. Cahaya Nuansa Mandiri	Jl. Taruna XB, Sidoarjo	-7.36676	112.70796	8	
+MI Rodlotul Ihsan	Jl. Ketapang, Sidoarjo	-7.37016	112.70501	8	
+EZ Coffee Shop	Jl. Taruna No.79, Sidoarjo	-7.36842	112.70903	8	c
+Dwijaya Online Store	Jl. Delima No. 75, Kel. Wage Kec. Taman, Sidoarjo	-7.37105	112.70599	8	
+Warkop CM	Jl. Jeruk No.70, Sidoarjo	-7.37256	112.71240	8	c
+JMP rc circuit and cafe	Perum Jaya Maspion Permata Bangah Gedangan sidoarjo	-7.37138	112.71897	8	c
+UD Sidoarjo Makmur	JL. Taman Aloha, Blok C2 / No. 8, Waru, Sidoarjo	-7.37077	112.70427	8	
+Teras Pancing Sidoarjo	Jl. Anggrek No.49, Sidoarjo	-7.36811	112.71279	8	
+Indomart Wage	Jalan Taruna, No. I Blok EE 01, Sidoarjo	-7.36834	112.70592	8	s
+MH Frozen Food	Jl. Beringin 1 No.37, Sidoarjo	-7.36930	112.71918	8	f
+Dunia Pelajar	Jl. Aryo Bebangah No.215, RT.2/RW.4, Sidoarjo	-7.37014	112.71587	8	
+Soto Ayam Cak Tomo	Jalan Raya, Sidoarjo	-7.37856	112.70141	8	f
+Lapangan Desa Pepelegi	Jl. Jatisari Gg. Palem, Sidoarjo	-7.36539	112.71689	8	
+Arkana Camilan Sumenep	Taman Wage Regency No.17, Sidoarjo	-7.36618	112.71024	8	f
+Rumah Al Husna	Jl. Mangga No.62, Sidoarjo	-7.37073	112.70919	8	
+Laptop Yes Bangah	Jl. Aryo Bebangah No.233, Sidoarjo	-7.37008	112.71517	8	
+Ahass Jatisari Motor	Jalan Jatisari 47, Sidoarjo	-7.36346	112.71692	8	
+BD Mart	Gg. Gempol Jl. Jatisari No.108, Sidoarjo	-7.36291	112.71391	8	f
+Warkop Barokah 59	Jl. Jatisari Besar No.59, Sidoarjo	-7.36074	112.71715	8	c
+Src Barokah	Taman Aloha Beryl Blk. B5 No.29, Sidoarjo	-7.37051	112.70244	8	
+MI Al Qodir	Jl. Taruna No.20, Sidoarjo	-7.36989	112.71209	8	
+Potong Rambut Idola	Jl. Mangga No.18, Sidoarjo	-7.37289	112.70874	8	
+Toko Bahan Roti Gangsar	Taman Surya Agung Blk. B No.15, Sidoarjo	-7.36194	112.70372	8	
+Zein Footwear	Ds. Bohar Timur, Rt/Rw 10/06 (Depan toko Charisma Abadi bela, Sidoarjo	-7.37895	112.70732	8	
+SMP Jati Agung	Jl. Jeruk No.27, Sidoarjo	-7.37305	112.71030	8	
+Aqiqah Al-Kautsar	Perumahan Jl. Grand Aloha Regency No.01 Blok C4, RT.03/RW.15, Sidoarjo	-7.36235	112.70988	8	
+Delima Orchid	Jl. Delima III No.17, Sidoarjo	-7.37047	112.70532	8	
+Semuasarung ID - Toko Sarung BHS Terlengkap	Jalan Jeruk 70, Sidoarjo	-7.37181	112.71249	8	
+RTech Platting dan Krom Industries	Taman Surya Agung Blok K 11, Sidoarjo	-7.36121	112.70497	8	
+Pos Games PS 3 and Cafe Cangkrukan	Jl. Taruna, Sidoarjo	-7.36789	112.71053	8	c
+Anam Aluminium & Kaca	Jl. Aryo Bebangah No.234, Sidoarjo	-7.37006	112.71612	8	
+Planet Ban Jatisari Besar Pepelegi	Jalan Joyoboyo 66, Sidoarjo	-7.36062	112.71721	8	
+Ahli kunci pasar wage	dpn jago 2, Jl. Taruna No.80, Sidoarjo	-7.36995	112.71342	8	
+Penyetan Rodjo Sambel	Jl. Taruna No.209, Sidoarjo	-7.36828	112.70718	8	f
+joe rama siagian	Jalan Perumahan Jaya Maspion Permata 25, Sidoarjo	-7.37883	112.71857	8	
+Kantor Notaris dan PPAT Devia Eryska	Jl. Taruna No.204 E, Sidoarjo	-7.36807	112.70786	8	
+OYO Life 93300 Homestay Puri Anggrek Syariah - Wage	WageJl. Anggrek terusan, Sidoarjo Regency	-7.36798	112.71209	8	
+Warnet Aruma	Jalan Mangga 55, Sidoarjo	-7.37091	112.70933	8	c
+Toko Daging Sapi dan Giling Bakso	Jl. Taruna No.54, Sidoarjo	-7.36944	112.71242	8	
+Pt. Hakkindo Kreasi Karyatama	Jalan Ki Suryo Jati Selatan RT24, RW08 Kav No.15, Sidoarjo	-7.36441	112.70097	8	
+Rodjo Sambel	Jalan Gajah Mada 43, Sidoarjo	-7.36060	112.70393	8	f
+Atrium Royal Plaza Surabaya	Jl. A Yani Surabaya, Sidoarjo	-7.36108	112.71495	8	s
+Laboratorium Klinik Usada	Jalan Jeruk 117, Sidoarjo	-7.37053	112.71321	8	h
+Tahu Campur Cak Kentung 99	Jl. Jatisari No.15, RT.2/RW.6, Sidoarjo	-7.36407	112.71461	8	f
+Warung ciliwung	Jalan ciliwung, Sidoarjo	-7.37537	112.70982	8	f
+Rekayasa Mas CV	Jalan Gadung 9, Sidoarjo	-7.37504	112.70784	8	
+BehaMiring	kios sentra niaga c3, Jl. Taruna No.Tol, Sidoarjo	-7.36702	112.70471	8	
+Cendolicius	Jl. Taruna No.77, Sidoarjo	-7.36816	112.70916	8	f
+Delta Sari Agung Motor Sidoarjo	Jl.Ahmad Yani No.5, Pucang, kec Sidoarjo, Jawa Timur	-7.36143	112.71484	8	
+Javadwipa Roastery	Alexandrite 07 No.25, Sidoarjo	-7.37872	112.71877	8	c
+Warkop Tengah Sawah	Jl. Jeruk III D, Sidoarjo	-7.37306	112.71348	8	c
+Gado-gado Bu Mardi	Jl. Jatisari Besar No.4, Sidoarjo	-7.36262	112.71710	8	f
+Warung Ngarep	Jl. Taruna No.94, Sidoarjo	-7.36992	112.71417	8	f
+Alfamidi Jatisari	Jl. Jatisari, Sidoarjo	-7.36313	112.71640	8	s
+Alquran Surabaya Muslim Youth Generation (Menjual AlQuran Grosir dan E	Jl. Ratu Ayu II No.8, Sidoarjo	-7.36883	112.71429	8	
+Abon Premium Daging Sapi	Jl. Bangah Jaya Indah VII Kav polda No.26.B, Sidoarjo	-7.37371	112.71484	8	
+Putry Florist	Jl. Jatisari No.26, Sidoarjo	-7.36371	112.71775	8	
+Bakpia Pathok Riyuss	Jalan Singojoyo 5 1A, Sidoarjo	-7.37087	112.71785	8	c
+Piramida Berjaya	Blk. H5-H7 No.6, Sidoarjo	-7.36811	112.70463	8	
+Banyumili Coffee & Bites	Jalan Gadung 8, Sidoarjo	-7.37361	112.70869	8	c
+J'Artpro Advertising	Jl. Jatisari No.02 3 D no, Sidoarjo	-7.36492	112.71553	8	
+SMX Garage	Jl. Ahmad VII No.27, Sidoarjo	-7.36038	112.71473	8	
+Dana Glass and Gypsum	Jl. Griya Wage Asri No.Blok I/21, Sidoarjo	-7.36411	112.70774	8	
+Sumber Joyo	Jl. Ketapang - Suko No.20, Sidoarjo	-7.37171	112.70235	8	
+NKN Adstore	Jl. Bangah Jaya Indah XI No.2, Sidoarjo	-7.37532	112.71562	8	
+Sempoa Kreatif Wage	Jl. Pd. Wage Indah 1 No.A 11, Sidoarjo	-7.36678	112.70518	8	
+Masjid Raudlatul Jannah	Jl. Jatisari Permai X Perum Wisma Permai No.2, Sidoarjo	-7.36280	112.71900	8	m
+Kolam Renang Golden Aquatic	Jl. Suko Selatan No.23, Sidoarjo	-7.37987	112.70117	8	
+Camilan Nusantara	Pondok Wage Indah 1 L-30, Sidoarjo	-7.36458	112.70559	8	f
+Klinik Kharisma Medika	Jl. Ratu Ayu No.37, Sidoarjo	-7.36798	112.71407	8	h
+Agustinus Wiryono Drh	JL Griyo Wage Asri Blokm No.A/8, Sidoarjo	-7.36408	112.70690	8	
+Coffee 26	Jl. Mangga No.87, Sidoarjo	-7.36947	112.70935	8	c
+Distributor Alat Laboratorium dan Reagen	Jalan Jatisari 15, Sidoarjo	-7.36092	112.71730	8	h
+SUPRIDAILY	Jl. Jatisari Gg. Anggrek No.23, RT./RW/RW.02/04, Sidoarjo	-7.36388	112.71796	8	
+Grand Royal Regency K2-21	Grand Royal Regency, Cluster Lavender No.21 Blk K2, Sidoarjo	-7.37480	112.70670	8	
+Indonesia Emerging Literacy Education	Jl. Pd. Wahe Indah 1, Sritanjung, Wage, Kec. Taman, Sidoarjo, Jawa Timur	-7.36425	112.70583	8	
+mebelmegah.sda	Jalan Jati Raya No. 26, Sidoarjo	-7.37737	112.70802	7	
+Homeschooling Raudlatul Jannah	Blok D No. 13, Jl. Jatisari Permai I, Sidoarjo	-7.36243	112.71877	7	
+Mushola Alfatah	Jl Delima Wage, Sidoarjo	-7.37061	112.70818	7	m
+Dapur SAE Indonesia	Grand Aloha Regency blok A5 no 16, Sidoarjo	-7.36376	112.70992	7	f
+Rendang mom d'vara	Jl. KH. Yusuf \nPerumahan Graha Mulia, Tasik madu Lowokwaru, Malang	-7.36271	112.70878	7	f
+Rendang mom d'vara	Jl. KH. Yusuf \nPerumahan Graha Mulia, Tasik madu Lowokwaru, Malang	-7.36591	112.70545	7	f
+Wage Sport Physio	Grand Royal Regency No.G4-1, Sidoarjo	-7.37560	112.70568	7	
+Kantor Balai Desa Pepelegi	Jl. Jatisari No.1, Sidoarjo	-7.36390	112.71854	7	
+Sekolah Tinggi Teologi Injili Efrata Sidoarjo	Jalan Jeruk, Sidoarjo	-7.37279	112.71275	7	
+Hafizh Garage	Jalan Kayoon 44, Surabaya	-7.36385	112.71305	7	
+Toko Sayur Segar	Jalan Krian 2, Sidoarjo	-7.36364	112.71461	7	f
+Grand City Park	Grand City Park, Jl. Grand City Park Perum Taman Legok Asri , Sidoarjo	-7.37623	112.70045	7	
+Omah Hidroponik	Jalan Kenongosari 23, Sidoarjo	-7.36314	112.71584	7	
+Desa Bangah,Sidoarjo	Jalan Tetadan 46B, Sidoarjo	-7.37019	112.71912	7	
+Master Production Surabaya	Jalan Bangah Jaya Indah 5 2A, Sidoarjo	-7.37540	112.71547	7	
+Griya Madani	Jalan Jatisari Besar 83, Sidoarjo	-7.36346	112.71692	7	
+pisangkejusrikaya	Jalan Raya Bohar 1, Sidoarjo	-7.36838	112.70951	7	f
+Perumahan Taman Pondok Jati	Jl. Raya Geluranwaru 1 Kletek-Taman, Sidoarjo	-7.36890	112.70199	7	
+Griya Millioner (Distributor Air Bioglass)	Jalan Kalimantan D9 Perum. Kedungturi Permai Tahap I - Desa , Kecamatan Taman	-7.36446	112.70255	7	
+ID Raja Pangsit Mie dan Bakso	Jl. Taruna Wage, Sidoarjo	-7.36823	112.70683	7	f
+Roti MOX	Taruna 84c, Sidoarjo	-7.36787	112.70602	7	f
+Alfamidi	Pondok Wage, Sidoarjo	-7.36832	112.70764	7	s
+Klinik Kecantikan Charra Medica	Jl Taruna 3 Kav 205, Sidoarjo	-7.36836	112.70768	7	
+Soto ayam mas warto	Suko legok, Sidoarjo	-7.37870	112.70407	7	f
+New surya hotel	Jl yos sudarso 2, Jajag-banyuwangi	-7.37227	112.70251	7	
+Pindo Cafe&Resto	JI.Ketapang Suko, Kecamatan Sidoarjo	-7.37141	112.70251	7	f
+Workshop Global Kidz	jl. raya suko 23, dusun suko, suko, kec.sukodono, Kecamatan Sukodono	-7.37866	112.70204	7	
+Warkop 99 Suko	Jl. Raya Suko, Sidoarjo	-7.37888	112.70235	7	c
+Rental Mobil Surabaya Mandiri Trans Travel	Jl. Ketapang Gang IV, Suko, Kecamatan Sukodono	-7.37573	112.70233	7	
+Master Cup Surabaya	Jalan Bangah Jaya Indah 5 2, Sidoarjo	-7.37534	112.71573	7	
+Madrasah Aliyah Swasta Jabal Noer	Jalan Mangga 78, Sidoarjo	-7.37000	112.70918	7	
+Win'S Dimsum	Jalan Taruna, Sidoarjo	-7.36851	112.70945	7	f
+Moro Coffee	Jl. Taruna No.55, Sritanjung, Wage, Kec. Taman, Kabupaten Si, Kecamatan Taman	-7.36855	112.70924	7	c
+Carvo Auto	Taruna Ixb 190 Wage -Taman, Sidoarjo	-7.36870	112.71072	7	
+Masjid Al-Qodir Wage	Gang Mesjid - Taruna, Sidoarjo	-7.36962	112.71223	7	m
+Jasa Mebel & Furniture Pintu Rohmat Surabaya	Jalan Raya Taruna 44, Sidoarjo	-7.36941	112.71230	7	
+Service Ac	jl Sidodadi no 9 Wage taman Sidoarjo, Kecamatan Taman	-7.36409	112.71187	7	
+IGNAN Audio Sound System Rental	Gg. Gempol, RT.04/RW.06, Legi, Pepelegi, Sidoarjo	-7.36308	112.71400	7	
+Gazebo Kopi	Jalan Ubi 1 No. 12, Sidoarjo	-7.36542	112.71438	7	f
+Klopo Parut Cak Wito	Pasar Rakyat WAGE, Kecamatan Taman	-7.36948	112.71313	7	
+Bank Mandiri Syariah KCP. Wonocolo WhatsApp:083161811440	Jl. Margorejo Indah, Surabaya	-7.36410	112.71989	7	
+Sego Keme-Cer	Jalan Aryo Bebangah, Sidoarjo	-7.37027	112.71953	7	f
+Sultan's Kebab and Pizza	Jalan Jatisari Permai 2 4, Sidoarjo	-7.36130	112.71989	7	f
+SMA Raudlatul Jannah	Jalan Jatisari 15, Sidoarjo	-7.36421	112.71848	7	
+Kavling Polda Bangah Jaya Indah	Sidoarjo	-7.37348	112.71482	7	
+MAJ CAFE	Taman Aloha, Sidoarjo	-7.36743	112.70451	7	c
+Dptrans	Jalan Ketapang I 9, Sidoarjo	-7.37367	112.70133	7	
+Kedai Kembang Merah	Jalan Bangah Jaya Indah gang XII no.8-9, Kavling Polda, Sidoarjo	-7.37532	112.71468	7	f
+Balai Desa Wage	Jl. Mangga No.24, Sidoarjo	-7.37267	112.70859	7	
+Ngger Merchandise	Jalan Jatisari 25, Sidoarjo	-7.36361	112.71463	7	
+Yayasan Khusnul Yaqin	Jalan Taruna I 207, Sidoarjo	-7.36828	112.70720	7	
+Britomart	Jalan Mangga 25, Sidoarjo	-7.37229	112.70895	7	
+Indomaret	Jalan Taruna 40, Sidoarjo	-7.36824	112.70734	7	s
+Grand Aloha Regency	Sidoarjo	-7.36899	112.70678	7	
+Kursus Mobil sidoarjo plus sim A 085706012354	Grand Royal Regency 32, Sidoarjo	-7.37594	112.70451	7	
+SN Reklame 5758	Sidoarjo	-7.37480	112.71003	7	
+Pujasera Wage	Jl. Taruna No.77-60, Sidoarjo	-7.36852	112.70946	7	f
+Lembah Harapan	Lembah Harapan Townhouse, Sidoarjo	-7.36323	112.71242	7	
+Alfamart	Jalan Taruna 1-2, Sidoarjo	-7.36915	112.71183	7	s
+Ganesta	Jl. Ketapang - Suko No.25, Sidoarjo	-7.37653	112.70166	7	c
+Sultan Frozen Store	jl.jatisari permai II, pepelegi, Sidoarjo	-7.36039	112.71954	7	f
+Grand Royal Regency I2-2	Grand Royal Regency, cluster Jl. Edelweiss No.mor 2 Blok i2, Sidoarjo	-7.37574	112.70602	7	
+Taman Pondok Legi III Blok V.15	Jl. Taman Pondok Legi III No.V/15, Sidoarjo	-7.36228	112.71163	7	
+TPQ Safinatul Arkab	Jalan Jatisari 33P, Sidoarjo	-7.36178	112.71696	7	
+TPQ At-Taqwa	Jalan Jatisari 45C, Sidoarjo	-7.36028	112.71883	7	
+Denbagus	Jalan Taman Aloha V 18, Sidoarjo	-7.37025	112.70300	7	
+SDN WAGE II Taman - Sidoarjo	Jalan Taruna 4 2, Sidoarjo	-7.36955	112.70658	7	
+Kursus Mengemudi Sidoarjo 085706012354	Grand Royal Regency 32, Sidoarjo	-7.37706	112.70697	7	
+RA Al Qodir	Jl. Taruna Inpres No.20, Sidoarjo	-7.36989	112.71221	7	
+Masjid Ikrom Taruna Wage	Sidoarjo	-7.36854	112.70811	7	
+Wise Computer	Puri Aloha Blok DD No. 7, Sidoarjo	-7.37267	112.70059	7	
+Dusun Kweni Desa Anggaswangi Sukodono Sidoarjo	Dusun Kweni Desa Anggaswangi Sukodono, Sidoarjo	-7.37156	112.70921	7	
+Max Coffee & Tea	Sidoarjo	-7.36724	112.70447	7	c
+Asrama Putra Graha Tahfidz Andamarizal	Jl. Enggano No.D/15, Sidoarjo	-7.36431	112.70264	7	
+Kirim Paket Domestik dan International	Jalan Raya Taruna 9, Sidoarjo	-7.36896	112.71069	7	
+Istana Baby Shop	Jl. Taruna No.5 Kav 217, Sidoarjo	-7.36897	112.71102	7	
+Dapur Mendoan	Jalan Perumahan Jaya Maspion Permata 15, Sidoarjo	-7.37878	112.71828	7	f
+Perumahan Istana Aloha Regency	Istana Aloha Regency, Sidoarjo	-7.37292	112.71001	7	
+Asrama Polri Wage 2	Sidoarjo	-7.36480	112.70370	7	
+Taman Surya Agung	Sidoarjo	-7.36169	112.70433	7	
+Taman Pondok Legi III Blok U No:10, Waru, Sidoarjo	Sidoarjo	-7.36120	112.71306	7	
+Toll Km 19	Sidoarjo	-7.36490	112.70428	7	
+Kantor Pajak Sby	Surabaya	-7.37096	112.70130	7	
+KSBB	Jalan Jatisari Besar 83, Sidoarjo	-7.36346	112.71692	7	
+Distributor Kopi Giras Sidoarjo	Jalan Perum Taman Pondok Legi 5, Sidoarjo	-7.36243	112.71341	7	c
+Ratu Ayu Wage Sidoarjo	Sidoarjo	-7.36840	112.71310	7	
+Desa Boar, Sidoarjo	jl. mangunsari desa bohar, Sidoarjo	-7.37814	112.70685	7	
+Mie Ayam Pak Kumis	Jalan Taruna Wage 11, Sidoarjo	-7.36907	112.71075	7	f
+Bubur Ayam Khas Jakarta	Jl. Mangga No.23, Sidoarjo	-7.37240	112.70904	7	f
+Spring of tomorrow SP 18	SP-18, D'Spring of Tomorrow, Sidoarjo	-7.36085	112.70740	7	
+Dimurti Sanggar Senam	Sidoarjo	-7.36869	112.70975	7	
+Masjid Babussalam	Perumahan Jaya Maspion Permata, Sidoarjo	-7.37635	112.71786	7	m
+Perumahan bumi koperasi Blok B no 56	Perumahan bumi koperasi No.56 Blk B, Sidoarjo	-7.37673	112.70296	7	
+Wisma Permai Regency	regency, Jl. Wisma Permai Blk. F No.55, Sidoarjo	-7.36056	112.71996	7	
+Masjid Nurussunnah Sidoarjo	jalan bangah jaya indah, Sidoarjo	-7.37431	112.71389	7	
+CTI Indonesia	Griya Wage Asri 12A, Sidoarjo	-7.36932	112.71349	7	
+Garuda Verdana Cargo Surabaya	Jalan Muncul 1E, Sidoarjo	-7.36392	112.70383	7	
+Snowflake - Paket Bahan Deterjen Cair	Pondok Wage Indah 2 Blok D 6, Sidoarjo	-7.36563	112.70558	7	
+Perum Pondok Wage Indah 2	Sidoarjo	-7.36259	112.70766	7	
+Pastel bakar and snack	Jalan Pondok Wage Indah 2, Sidoarjo	-7.36611	112.70615	7	f
+Blok FF 2 Cluster Puri Aloha	Puri Aloha, Sidoarjo	-7.37231	112.70081	7	
+Desa Ketapang Suko, Sidoarjo	Jalan Ketapang 3 1, Sidoarjo	-7.37459	112.70227	7	
+Masjid Nurul Yaqin	Taman Aloha, Sidoarjo	-7.36801	112.70335	7	m
+Taman Surya Agung J-25	Jl. Taman Surya Agung Blok J-25, Sidoarjo	-7.36182	112.70454	6	
+Tukuklik	Jalan Bangah Jaya Indah 5 2A, Sidoarjo	-7.37268	112.71532	6	
+Perumahan Kedungturi Permai I	Perumahan Jl. Kedung Turi Permai 2 No.I, Sidoarjo	-7.36300	112.70220	6	
+Tukuklik	Jalan Bangah Jaya Indah 5 2A, Sidoarjo	-7.37526	112.71576	6	
+Karya Agung Speed	Jalan Jatisari Besar 45, Sidoarjo	-7.36094	112.71739	6	
+Perumahan Jaya Maspion	Perumahan Jaya Maspion Permata Beryl blok B2 No.22, Sidoarjo	-7.37738	112.71774	6	
+GPDI Agape	Jl. Taruna IX No.63, Sidoarjo	-7.36794	112.70906	6	m
+ANNUR Jatisari	Jalan Jatisari 19, Sidoarjo	-7.36314	112.71584	6	f
+Masjid Al Ma'ruf - Bangah	Jl. Bangah Jaya Indah No.2, Sidoarjo	-7.37193	112.71645	6	m
+Perum Taman Aloha	Taman Aloha, Sidoarjo	-7.36992	112.70441	6	
+Harian Kang Ojol	Sidoarjo	-7.37478	112.70876	6	
+Fantastik Trans Sewa Mobil Lepas Kunci	Gg. Dpu No.109, Sidoarjo	-7.36719	112.71218	6	
+Delta Farm	Jl. Jeruk II No.11, Sidoarjo	-7.37227	112.71322	6	
+Rumah & Kavling Syariah Surabaya Sidoarjo	Jalan Jatisari Besar 83, Sidoarjo	-7.36346	112.71692	6	
+Fiking BirdFarm	Jl. Griyo Wage Asri II Blok AF No.21, Sidoarjo	-7.36475	112.71197	6	
+PT Mandiri Madani Konstruksi	Jalan Jatisari Besar 83, Sidoarjo	-7.36100	112.71709	6	
+Anugrah Putra Kharisma	Jalan Taruna VII B 239, Sidoarjo	-7.36873	112.70702	6	
+CV.Airlangga Jaya Teknik	Jalan Ratu Ayu 71, Sidoarjo	-7.36630	112.71426	6	
+Perum Taman Aloha E1/32	Taman Aloha, Sidoarjo	-7.36892	112.70343	6	
+Apartement Wage-Sidoarjo Indonesia	Jalan Belimbing, Sidoarjo	-7.37311	112.70586	6	
+Jl jambu	Gg. V No.95, Sidoarjo	-7.36964	112.70744	6	
+SD Muhammadiyah 3	Jl. Taruna VIII C No.Kav 282-288, Sidoarjo	-7.36927	112.70805	6	
+Toko Bangunan Bumi Jaya Sentosa	Mangga 18A, Sidoarjo	-7.37470	112.70811	6	
+Thomas Ibnoe Santoso & Partners	Taman Aloha C3 no. 11, Sidoarjo	-7.36866	112.70419	6	
+Advokat Pejuang Keadilan	Jl. Taman Aloha No.C3 no 11, Sidoarjo	-7.36910	112.70248	6	
+Roti Mox Wage	Jl. Taruna No.84 C, Sidoarjo	-7.36991	112.71386	6	f
+Supermarket Jago 2	Jalan Taruna VII 19, Sidoarjo	-7.36706	112.70638	6	
+Balai RT 022/RW 02 Desa Suko	Jl. Ketapang Asri No.C110, Sidoarjo	-7.37706	112.70338	6	
+Rumah Laundry N Dry Clean	Taman Pinang Indah 4, Sidoarjo	-7.36270	112.70419	6	
+Nasi Bento Surabaya	jl. raya bohar, Sidoarjo	-7.37880	112.70527	6	f
+Jok variasi sticker	Jl. Raya Sukodono, Sidoarjo	-7.37371	112.70222	6	
+PT. Laundry Koin Indonesia	Jalan Mangga 93, Sidoarjo	-7.36896	112.70943	6	
+TaHUtech Komputer	Jl. Gadung No.11, Sidoarjo	-7.37445	112.70821	6	
+Hotel Royal Senyiur	Jalan Raya Taruna 208, Sidoarjo	-7.37025	112.71725	6	
+roti.bakarkukus.kenken	Sidoarjo	-7.36372	112.71938	6	f
+Pintu Rohmat	Jl. Taruna No.44, Sidoarjo	-7.36933	112.71208	6	
+KOTA GOLD	Sidoarjo	-7.36567	112.70104	6	
+Zainderz Pet Shop	Jalan Ratu Ayu 28, Sidoarjo	-7.36842	112.71400	6	
+Rm Cahaya Baru 5 Masakan Padang	Jl. Gadung, Sidoarjo	-7.37768	112.70664	6	f
+Depo Material	Griya Wage Asri 12A, Sidoarjo	-7.36511	112.71246	6	
+Raudlatul Jannah Islamic Junior High Pepelegi Sidoarjo	Jalan Jatisari Besar 3 15, Sidoarjo	-7.36425	112.71852	6	
+Trikarya Tenda	Jl. Jeruk III B No.217, Sidoarjo	-7.37389	112.71205	6	
+Toko Emas Gadjah Bangah	Jl. Aryo Bebangah No.228, Sidoarjo	-7.37015	112.71630	6	
+Allavahcollaction	Jl. Punden No.81, Sidoarjo	-7.36624	112.71591	6	
+Bawang Goreng marzuki	Jalan Gading Fajar 68, Sidoarjo	-7.37889	112.70512	6	
+Sarana Pest	Pondok Wage Indah 2 Blok D 9, Sidoarjo	-7.36583	112.70541	6	
+Ninggal Roso Fried Chicken	Jl. Taruna, Sidoarjo	-7.36813	112.70817	6	f
+Taman Aloha	Sidoarjo	-7.37029	112.70326	6	
+CV Sukses Dinamika Engineering	Graha Asri Sukodono E-2, Sidoarjo	-7.37113	112.71682	6	
+Jaya Maspion Permata	Sidoarjo	-7.37717	112.71941	6	
+cahaya_teknik_nusantara	Jalan Taman Aloha 4 3, Sidoarjo	-7.36983	112.70332	6	
+Two brother Dekorasi	Jl. UBI 2 No.60, Sidoarjo	-7.37564	112.70990	6	
+Grand Royal Regency	Grand Royal RegencyMargomulyo, Sidoarjo	-7.37557	112.70568	6	
+Firstya roti dan kue	Taman Pondok Legi III Blok Z no 21, Sidoarjo	-7.36176	112.70454	6	f
+Firstya roti dan kue	Jalan Taman Pondok Legi III 22B, Sidoarjo	-7.36140	112.71175	6	f
+Riyuss Family	Jalan Singojoyo 5 1A, Sidoarjo	-7.36937	112.71780	6	
+Bengkel Rizqi Motor	Jalan Singojoyo 1 4, Sidoarjo	-7.37065	112.71889	6	
+Kirim Barang ke Australia Murah dan Cepat	Jalan Raya Taruna 9, Sidoarjo	-7.36896	112.71069	6	
+Rumah Sunat Alif Lam Mim	Jl. Taman Surya Agung No.14 Blok H, RT.03/RW.06, Sidoarjo	-7.36274	112.70430	6	h
+Jaguar Gym	Jl. Kyai djonet No 2 Bohar selatan. Taman, Sidoarjo	-7.36306	112.71571	6	
+Masjid Al-Ikrom	Jl. Taruna Kav. VIII, Blk. C, Sidoarjo	-7.36911	112.70802	6	m
+Travelindo Adventure	Jl. Taman Pondok Legi V Blok J No. 14, Sidoarjo	-7.36207	112.71394	6	
+Alana Cafe	Jl Taruna Perum Tirawage Residence No, Sidoarjo	-7.36656	112.70448	6	c
+CV Makmur Mega Sentosa	Perum Wage Indah Jl. Jeruk III C No.68C, Sidoarjo	-7.37760	112.71127	6	
+Chizkek Lumer Surabaya Sidoarjo	Griya Wage Asri 10E, Sidoarjo	-7.36585	112.71345	6	f
+Masjid Al Manshur	Jl. Raya Bohar, Sidoarjo	-7.37874	112.70539	6	m
+Perumahan Green Florencia M2-17	Perumahan, Jl. Green Florencia Blk. M2 No.17, Sidoarjo	-7.37718	112.71793	6	
+OTA 211 Planet Accu	No, Sidoarjo, Jl. Aryo Bebangah No.165	-7.37041	112.71778	6	
+Ben's Coffee Mix	teras Toko Susu Gamas, Jl. Taruna No.59, Sidoarjo	-7.36830	112.70946	6	c
+Pom bensin rest area tol Waru	Tol Surabaya-Waru, Sidoarjo	-7.36267	112.70636	6	g
+Grand Aloha Regency B3/8	Jl. Grand Aloha Regency, Sidoarjo	-7.36297	112.71088	6	
+Grand Aloha Regency	Unnamed Road, Sidoarjo	-7.36244	112.71127	6	
+Lontong Balap Pak Kumis	Jl. Taruna, Maripadi, Sidoarjo	-7.36579	112.70232	6	f
+Perumahan Grand Royal Regency	Grand Royal Regency, Sidoarjo	-7.37360	112.70613	6	
+Lovely Store Group	Jalan Taman Pondok Legi III 16, Sidoarjo	-7.36373	112.71286	6	
+Lovely Store Group	Jalan Taman Pondok Legi III 16, Sidoarjo	-7.36125	112.71138	6	
+Produsen Mie Basah & Depot Mie Ayam RATU Cabang Wage	Grand Royal Regency No.A1-06, Sidoarjo	-7.37735	112.70685	6	f
+Klinik Sunat Kita Alif Lam Mim	surya agung, Sidoarjo	-7.36245	112.70365	6	h
+Istana Ketapang 2	Perum grand royal blok a 1 Dusun singopadu, Sidoarjo	-7.37737	112.70683	5	
+Animo Cuci Sofa Surabaya	Jalan Pondok Wage Indah 1, Sidoarjo	-7.36133	112.70847	5	
+Seafood Suka Rasa	Jl. Taruna No.213, Sidoarjo	-7.36828	112.70752	5	f
+TK Aisyiyah 5 Pepelegi	Gg. Gempol No.47, Sidoarjo	-7.36238	112.71494	5	
+Zie Digital Printing	Jalan Ki Suryo Jati Selatan RT24, RW08 Kav No.15, Sidoarjo	-7.36565	112.70106	5	s
+Makam Raden Aryo Bebangah	Jl. Singojoyo IV No.23, Sidoarjo	-7.36901	112.71564	5	
+Supplier ATK Jawa Timur	Grand Royal Regency 1, Sidoarjo	-7.37419	112.70551	5	
+Kedai " KEPO "	Jl. Taruna - Wage (Sebelah Laziza), Sidoarjo	-7.36833	112.70718	5	f
+Jl.Jeruk III	Sidoarjo	-7.37697	112.71000	5	
+Jl.Jeruk III	Sidoarjo	-7.37292	112.71096	5	
+Distributor Baja Ringan Surabaya	Jl. Taruna IX B kav 198A , Wage, Sidoarjo	-7.36406	112.70481	5	
+Pondok Wage Indah 2	Jl. Pd. Wage Indah 2 Blok AA-ZZ, Sidoarjo	-7.36395	112.70872	5	
+Ahana Residence	Jl. Ketapang No.01, Sidoarjo	-7.37591	112.70079	5	
+Ayam Bakar Pak D	Jalan Bumi Taruna, Sidoarjo	-7.36818	112.70689	5	f
+Rocky's	Jl. Bohar Tim. No.32, RT.1/RW.1, Sidoarjo	-7.37753	112.70694	5	
+Grand Royal Regency Wage-Aloha	Gedangan, Sidoarjo	-7.37647	112.70677	5	
+Toko Wage Snack	Jalan Taruna 98, Sidoarjo	-7.36940	112.71170	5	f
+CARVO AUTO+ | Bengkel Mobil Sidoarjo	Jl. Taruna IX B No.190, Sidoarjo	-7.36770	112.70796	5	
+Perumahan Taman Aloha C3/19	Sidoarjo	-7.36890	112.70251	5	
+Rawon Suwir & Pecel Blitar	Jalan Raya Taruna, Sidoarjo	-7.36859	112.70965	5	f
+Makam Bangah Barat	Sidoarjo	-7.36870	112.71558	5	
+Makam Desa Pepelegi	Jl. Kenongosari &, Jl. Jatisari, Sidoarjo	-7.36463	112.71982	5	
+Pratama Transindo	Jalan Jeruk 3, Sidoarjo	-7.37282	112.71342	5	
+Agen Keripik Usus Ayam Jawa timur	Jalan Ketapang 3 12, Sidoarjo	-7.37328	112.70283	5	f
+Taman Anggun Sejahtera 4	Jl. Sidodadi, Wage, Sidoarjo	-7.36485	112.71072	5	
+Majlis Ta'lim Al-Mustofa	Jalan Gadung 33, Sidoarjo	-7.37894	112.70777	5	
+Depot Kuncung	Jl. Gajah Mada No.44 rt16, RW.06, Sidoarjo	-7.36072	112.70377	5	f
+Jerindo Sari Utama PT	Jalan Beringin 35G, Sidoarjo	-7.37480	112.71037	5	
+Ayam Bakar Pak D Sukolegok	Jln. Raya Sukolegok kav E1 Suko, Sidoarjo	-7.37285	112.70238	5	
+Indira Beauty & Skin Care	Jalan Jatisari Besar 14, Sidoarjo	-7.36149	112.71706	5	
+Lontong Kupang Pak Azhar	Jl. Gadung No.57, Sidoarjo	-7.37617	112.70743	5	f
+TK Dharma Wanita Persatuan Suko	Jl. balai rt 01 rw 01 desa Sukodono, Kec, Sidoarjo	-7.37836	112.70259	5	
+Buana Jaya Teknik	Jalan Delima 4, Sidoarjo	-7.36785	112.70573	5	
+Puri Aloha	Unnamed Road, Sidoarjo	-7.37219	112.70039	5	
+Salon	Jl. Ketapang - Suko, Sidoarjo	-7.37519	112.70175	5	
+Balqis Travel Sidoarjo	Graha Mutiara 25, Sidoarjo	-7.37854	112.70407	5	
+Boneless Steak Sidoarjo	Jalan Taruna VII 21, Sidoarjo	-7.36684	112.70638	5	f
+Semua Sarung ID	Kavling Polda, Jl. Jeruk III C No.72D, Sidoarjo	-7.37702	112.71168	5	
+Frenz Bebangah	Jalan Aryo Bebangah 203, Sidoarjo	-7.37028	112.71626	5	
+Berandaku	jl.Heliconia 4 D22, bohar \n\n\n\n \n\n\n\n\n\n\n\n\n\n\n\n\, Sidoarjo	-7.37585	112.70205	5	f
+Toko Perdana	Jl. Gadung No.31, Sidoarjo	-7.37529	112.70781	5	
+lapangan bangah	Jl. Puskesmas, Sidoarjo	-7.37135	112.71800	5	
+Foxstars Plastic	Jalan Raya Taruna 48, Sidoarjo	-7.36929	112.71210	5	
+Mundul Cell	Ketapang RT 02 RT 01 Sukodono, Jl. Suko III, Sidoarjo	-7.37733	112.70171	5	
+GPDI Agape	Sidoarjo	-7.36607	112.70480	5	m
+Canarroxx	Jalan Ahmad I 45, Sidoarjo	-7.36136	112.71642	5	
+warkop fajar	Jl. Jeruk - Wage, Sidoarjo	-7.37578	112.70901	5	c
+Gelanggang Olahraga Sidoarjo	Jalan Pahlawan, Sidoarjo	-7.37062	112.71345	5	
+Hisana Fried Chicken	Jalan Tenggulunan, Sidoarjo	-7.36629	112.70443	5	f
+Triadhipa Logistics	Sidoarjo	-7.37890	112.71818	5	
+Omah Kostum Ivana	Perum Pondok Wage Indah 2 Blok PP No 1, Blok PP No.1, Sidoarjo	-7.36435	112.70796	5	
+Naraya Fashion	perum, Jl. Wage Inside Jl. Punden No.A6, Sidoarjo	-7.36631	112.71499	5	
+Bakso IDR wage	Sidoarjo	-7.36307	112.70743	5	
+rejeki catering	Gg. Palem No.mor 17 1, Sidoarjo	-7.36444	112.71726	5	f
+Lumbung Jamur Sidoarjo	Sidoarjo	-7.36512	112.71886	5	f
+Noera Indonesia	Jalan Jeruk 70, Sidoarjo	-7.37701	112.71156	5	
+Bosen bokek	Jalan Ratu Ayu 80, Sidoarjo	-7.36907	112.71373	5	
+Ayam Goreng Tenong ,hj.Endang/Een	Sritanjung, Jl. Ratu Ayu No.63, Sidoarjo	-7.36685	112.71413	5	f
+Ladang Rahmat	Jl. UBI I Belakang (Peternakan Kambing No.33, RT.01/RW.10, Sidoarjo	-7.37428	112.71027	5	
+PT. Andi Jaya Samudera Line	Jalan Raya Taruna 206, Sidoarjo	-7.36808	112.70740	5	
+Essence SN Premium	Jalan Ubi I 35, Sidoarjo	-7.37470	112.71001	5	
+Wage, Taman, Sidoarjo	Sidoarjo	-7.37025	112.71172	5	
+Griya Ruqyah IKADI Sidoarjo	perum pondok jati blok dg no 8, Sidoarjo	-7.36172	112.71349	5	h
+Warkop Keres Cak Pendik	Jl. Taruna Inpres No.Kav.211, Sidoarjo	-7.36813	112.70701	5	c
+Suka Sedekah	Jalan Jatisari Besar 83, Sidoarjo	-7.36254	112.71719	5	
+Wage Indah	Jl. Jeruk Kavling Polda, Sidoarjo	-7.37294	112.71214	5	
+Bakso Boom	Sidoarjo	-7.37715	112.70715	5	f
+Bhuana Gym	Jl Seruni, Sidoarjo	-7.36991	112.70422	5	
+Ahass Honda Pondok Jati	Pondok Jati, Sidoarjo	-7.36971	112.70020	5	
+UBK Jatim	Ketapang, Sidoarjo	-7.37280	112.70419	5	
+Panel Lantai Grand Elephant	Jalan Jatisari 23, Sidoarjo	-7.36424	112.71832	5	
+Anugerah Atlantik	Jalan Perumahan Taman Aloha A2/2, Sidoarjo	-7.37079	112.70184	5	
+Cemilan Hayolo Sidoarjo	Jalan Taman Pondok Legi III 16, Sidoarjo	-7.36151	112.71210	5	
+PT ANC Farm Gemilang	jl Hayamwuruk no 50 d Sawotratap Gedangan, Sidoarjo	-7.37673	112.71855	5	
+Rumah Kost Arasya Pratama	Jalan Ketapang I C 19G/7, Sidoarjo	-7.37211	112.70245	5	
+SPBU Taman,Sepanjang	Sidoarjo	-7.36802	112.70132	5	
+Dr Rita Kusuma Clinic	Jalan Ratu Ayu 7, Sidoarjo	-7.36874	112.71339	5	h
+Pelangi Bakery	Jl. Jeruk, Sidoarjo	-7.36990	112.71324	5	f
+KB TK Aisyiyah 25 Wage	Jl. Taruna IX B No.261, Sidoarjo	-7.36767	112.70734	5	
+NaVya Print	Jl. Singojoyo V, RT.19/RW.03, Sidoarjo	-7.36876	112.71893	5	
+Rumah Edukasi Qurani	Jalan Nias 11, Sidoarjo	-7.36439	112.70181	5	
+Holland Bakery	Jalan Bebekan 3, Sidoarjo	-7.36793	112.70158	5	f
+Bakso Solo dan Mie Ayam Wage	Jl. Jeruk No.51, Sidoarjo	-7.37296	112.71155	5	f
+Alphasiera Technology Aloha	Jl. Aryo Bebangah Aloha, Sidoarjo	-7.36157	112.71153	5	
+Toko SEVA SPORT	Jalan Aryo Bebangah 240E, Sidoarjo	-7.37081	112.71646	5	
+Sangkuriang Konsep	Jalan Anggrek 2, Sidoarjo	-7.36842	112.71172	5	
+Erfolg Coffee	Jalan Taruna VII 17, Sidoarjo	-7.36816	112.70789	5	c
+Nikki Suki & Grill	Jalan Ratu Ayu 15, Sidoarjo	-7.36720	112.71469	5	f
+Toko Kosmetik Sinar Bahagia	Nomer Jl. Jeruk No.64, Sidoarjo	-7.37288	112.71219	5	
+Auliya Daycare	Taman Pd. Legi II, Sidoarjo	-7.36360	112.71317	5	
+Al Hijrah Book	Jalan Taman Pondok Legi III 3, Sidoarjo	-7.36385	112.71305	5	
+Rumah Anugrah	Jl. Taruna VIIIB No.238, Wage, Kec. Taman, Kabupaten Sidoarj	-7.36820	112.70679	5	
+Artomoro PAK KUMIS	Jalan Raya Taruna 209, Sidoarjo	-7.36809	112.70792	5	f
+Andyrahman Architect	Grand Royal Regency Blok G3/11, Wage Taman, Sidoarjo	-7.37477	112.70554	5	
+RADH Futsal	Jalan Ratu Ayu 3, Sidoarjo	-7.36861	112.71489	5	
+Rangga Hartoyo Sport	Jalan Taruna Wage 1, Sidoarjo	-7.36862	112.71068	5	
+Seva Gym Fitness	Jl. Aryo Bebangah No.240 e, Sidoarjo	-7.36998	112.71599	5	
+Starbuck's Coffee	Jalan Pondok Wage Indah 2, Sidoarjo	-7.36456	112.70577	5	c
+Tahu Campur Cak Kan	Sawotratap Aloha, Sidoarjo	-7.36363	112.70741	5	f
+Kantor Desa Bohar	Jl. Mangun Sari Jl. Bohar Tim. No.36, RT.10/RW.06, Sidoarjo	-7.37899	112.70796	5	
+Dapur AiNa	Jl. Delima III No.17, Sidoarjo	-7.37046	112.70536	5	f
+AngkringanTeras	Jl. Aryo Bebangah No.181, Sidoarjo	-7.37042	112.71693	5	f
+Toko ARA	Jl. Ketapang - Suko, Sidoarjo	-7.37806	112.70142	5	
+Wage Indah	Jl. Jeruk Kavling Polda, Sidoarjo	-7.37683	112.70947	5	
+Empire Palace Building	Jalan Blauran 57-75, Sidoarjo	-7.37320	112.71656	5	
+Nisfu Wage	Jl. Taruna No.215, Sidoarjo	-7.36725	112.70493	5	
+Lesehan Pelangi	Jl. Taruna No.211A, Sidoarjo	-7.36828	112.70746	5	f
+Bengkel Jersey	Jl. Anggrek No.52 (17, Sidoarjo	-7.36750	112.71274	5	
+Artomoro Seafood Aloha Cak Edi	Jl. Taruna No.209-183, Sidoarjo	-7.36805	112.70704	5	f
+Pecel Pincuk Wage	Jalan Raya Taruna 91, Sidoarjo	-7.36738	112.70792	4	f
+Photo Copy 3 Jaya	Jl. Jatisari No.43, Sidoarjo	-7.36351	112.71670	4	
+Mahisa Property	Jl. Jatisari Permai III No.F-32, Sidoarjo	-7.36265	112.71953	4	
+Sablon Gelas Plastik	Perumahan Kedungturi Permai I Jl. Enggano D. 26, Jl. Natuna , Sidoarjo	-7.36394	112.70184	4	
+MI Roudlotul Ihsan	Mi. ROUDLOTUL IHSAN, Jl. Ketapang - Suko No.14, Sidoarjo	-7.37210	112.70235	4	
+SD Islam Raudlatul Jannah	Jl. Jatisari Permai X No.2, Sidoarjo	-7.36344	112.71893	4	
+Perumahan Bumi Madina Asri 1 E9, Bangah, Gedangan, Sidoarjo	Bumi Madinah Asri 1, Blk. E No.9, Sidoarjo	-7.37324	112.71793	4	
+Brother Barber Shop and Hair Salon	Jl. Jatisari No.11, Sidoarjo	-7.36538	112.71449	4	
+Kitta Inc	Jl. Griyo Wage Asri II No.J/9, Sidoarjo	-7.36608	112.71104	4	
+Pondok Pesantren Al Hidayah	Sukomandiri II, Sidoarjo	-7.37935	112.70007	4	
+Warkop Boboho	Jl. Taruna No.kav 212, Sidoarjo	-7.36817	112.70751	4	c
+Rumah Olimpiade	Cluster Orchid, Grand Royal Regency No.10 Blok J1, Sidoarjo	-7.37476	112.70502	4	
+Sambilngaso	Jl. Jeruk V No.19, Sidoarjo	-7.37162	112.71000	4	f
+Warkop Mampir 2 Mangga	Jl. Mangga No.97, Sidoarjo	-7.36887	112.70931	4	c
+Lily Catering Service	Jl. Taruna No.Kav 216, Sidoarjo	-7.36825	112.70814	4	
+El Baby and Kids Spa	Pondok Wage Indah 2 Blok O no 5, Sidoarjo	-7.36238	112.70714	4	
+Tangki CB	Jalan Jeruk III 37, Sidoarjo	-7.37279	112.70885	4	
+GTech Service HP & Laptop	Perumahan Jl. Taman Aloha No.H1 No 21, Sidoarjo	-7.36866	112.70306	4	
+Aspol Wage 1 B-24	Jl. Aspol Wage I, Sidoarjo	-7.36658	112.71054	4	
+Kanopi Surabaya Sidoarjo	jakan raya taman-sepanjang sidoarjo	-7.37073	112.71603	4	
+Warkop Coffe House	Jl. Ketapang - Suko No.11, Sidoarjo	-7.37112	112.70223	4	c
+PT Mabrur Tour & Travel	Jl. Jatisari No.42a, Sidoarjo	-7.36322	112.71654	4	
+Warung Kertosono	Jl. Ketapang - Suko No.3, Sidoarjo	-7.36729	112.70480	4	f
+Jatisari Gg Anggrek	Jl. Jatisari Gg. Anggrek, RT.02/RW.04, Sidoarjo	-7.36384	112.71793	4	
+Pentol Kabul	Jl. Jeruk No.4, Sidoarjo	-7.37272	112.70911	4	c
+Aloha Restaurant	Jalan Raya Sawo Tratap, Sidoarjo	-7.36920	112.70009	4	f
+Skincare DÉ Perfect Sidoarjo	Jl. Taman Pondok Legi III Blk. R No.33, Sidoarjo	-7.36078	112.71139	4	
+CV. Mitra Sejati	Jalan Taman Aloha 3 H1/25, Sidoarjo	-7.36819	112.70390	4	
+Rido property	Jalan Perumahan Kedungturi Permai 31, Sidoarjo	-7.36334	112.70143	4	
+Homedecor Penawarna Art Gallery	Jl. Jeruk V No.24, Sidoarjo	-7.37146	112.71010	4	
+TOKO FAJAR	Sidoarjo	-7.36912	112.70935	4	f
+Masjid Nurus Sunnah	Sidoarjo	-7.37581	112.71368	4	m
+Gumi Garage	Jl. Gadung, Sidoarjo	-7.37726	112.70715	4	
+Asalaundry	Jl. Bangah Jaya Indah Kavling Polda No.1A, Sidoarjo	-7.37155	112.71661	4	
+Kota bunga	Blok R2, Sidoarjo	-7.36184	112.71470	4	
+Kost Belimbing 43A	Jl. Belimbing No.43A, Sidoarjo	-7.37325	112.70606	4	
+Warkop Ketan Sambal	Jl. Taruna No.18 Sritanjung, Sidoarjo	-7.36896	112.71105	4	c
+Euphoria Parfum	Jl. Jatisari No.38, Sidoarjo	-7.36350	112.71693	4	
+Taman Wage Regency	Taman Wage Regency, Sidoarjo	-7.36743	112.71047	4	
+Angkringan Romojati	Jl. Mangga No.54, Sidoarjo	-7.37154	112.70908	4	c
+Harava Daily Fashion (HDF)	Polda, Jl. Jeruk III C No.71 I Kavling, Sidoarjo	-7.37712	112.71166	4	
+Nbtrans tour travel	Jl. Jatisari No.22 c, RT.03/RW.04, Sidoarjo	-7.36380	112.71806	4	
+Putiskin Beauty House	Jl. Perumahan Taman Pd. Legi 5 No.M 41, Sidoarjo	-7.36041	112.71411	4	
+Elix Entertainment	Masangan Wetan - Sukodono, Sidoarjo	-7.36085	112.71557	4	
+Avicenna English House	Jl. Jeruk II No.48, Sidoarjo	-7.37273	112.71395	4	
+Warkop Bu Muliati	Jl. Jatisari, Sidoarjo	-7.36430	112.71446	4	c
+Aztec Interior Design	Jl. Jeruk No.88, Sidoarjo	-7.37176	112.71254	4	
+SD Muhammadiyah 3	Taruna. Kav 283, Sidoarjo	-7.36938	112.71120	4	
+Prisby Perdana CV	Jalan Raya Taruna Kav. 264, Sidoarjo	-7.36771	112.70657	4	
+Warkop Pak ALI	Jl. Jatisari Besar No.59, Sidoarjo	-7.36073	112.71715	4	c
+Warkop 96	Jl. Jeruk No.96, Sidoarjo	-7.37149	112.71266	4	c
+Amanah Jaya Mebel	Jl. Mangga No.77, Sidoarjo	-7.36999	112.70937	4	
+Mitrageni Fire Safety and Industrial Supplies	7.371804, 112.71582199999999, Sidoarjo	-7.37180	112.71583	4	
+Yayasan Pondok Putri Al Fatah	JL. Menoro Mangunsari, Kedungwaru, Sidoarjo	-7.37884	112.70732	4	
+Mulya Elektronik	Jalan Kedungturi Permai E/2, Sidoarjo	-7.36461	112.70530	4	
+Rachel Toys	Jl. Taruna No.97B, Sidoarjo	-7.37008	112.71441	4	
+Depot Ira Jaya	Jl. Jatisari, Sidoarjo	-7.36955	112.71285	4	f
+WYDII	Jalan Taman Pondok Jati 1, Sidoarjo	-7.36826	112.70106	4	
+Prime Cars Otomotif	Jalan Taman Aloha 4 3, Sidoarjo	-7.36742	112.70215	4	
+Royale Travel Indonesia	Grand Royal Regency 10, Sidoarjo	-7.37367	112.70547	4	
+Magical Auto Detailing	Jalan Jambu 4, Sidoarjo	-7.36980	112.70853	4	
+Bright 'n Smart English	Jalan Taruna Raya, Kav. 264, Sidoarjo	-7.36772	112.70547	4	
+Ngagel Motor II	Jl. Aryo Bebangah No.240 C, Sidoarjo	-7.36998	112.71589	4	
+Kuliner Scopus	Jl. Mangga No.98, Sidoarjo	-7.36931	112.70927	4	c
+Aspol Wage I B-9	Sidoarjo	-7.36601	112.71061	4	
+Safira Rent Car	Jl. Jatisari Besar Kel. Pepe Legi No.45, Sidoarjo	-7.36188	112.71683	4	
+LM Wedding Planner & Event Organizer	Jl. Taman Pondok Legi III No.4, Sidoarjo	-7.36273	112.71194	3	
+TK. Tunas Islam	Jalan Arya Bebangah 87, Sidoarjo	-7.37042	112.71995	3	
+Warung Pecel Unce	Jl. Jatisari No.52, Sidoarjo	-7.36238	112.71500	3	f
+Aspol Wage 2	Sidoarjo	-7.36473	112.70304	3	
+Penjahit Bu Mila	Jl. Mangga No.34 B, Sidoarjo	-7.37232	112.70875	3	
+Giri Santika	Rungkut Madya, Sidoarjo	-7.37475	112.70837	3	
+Masjid At Taubah	Sidoarjo	-7.36493	112.70333	3	m
+Anmay collection	Jl. Griyo Wage Asri II Blk. AD No.35, Sidoarjo	-7.36631	112.71106	3	
+Ez Vape	Jl. Taruna No.79, Sidoarjo	-7.36839	112.70905	3	
+Taruna Las	Jl. Taruna No.08, Sidoarjo	-7.36881	112.71059	3	
+Slaras Reflexology	Jl. Raya Suko No.23, Sidoarjo	-7.37864	112.70197	3	
+Sarana Lintas Anugrah	Jalan Taruna, Perum Wage Permai C 05, Sidoarjo	-7.36480	112.70635	3	
+semua kalangan siap memiliki RUMAH	rezan'na regency ruko no.1, Sidoarjo	-7.37389	112.70557	3	
+SJM Aquamarine	Gang Buntu I Jalan anggrek 49, kavling No.5, Sidoarjo	-7.36817	112.71275	3	
+Dea Bakery Wage	Jl. Taruna No.25, Sidoarjo	-7.36915	112.71120	3	f
+EDVI Aquatic	Jl. Achmad No.6 no 3, Sidoarjo	-7.36141	112.71519	3	
+Lazismu Unit Layanan Wage	Margomulyo, Sidoarjo	-7.36846	112.70686	3	
+Grosir Kerupuk Harga Pabrik - 081331030679 l WA 087852952906	Jalan Pondok Wage Indah L/30, Sidoarjo	-7.36436	112.70605	3	
+Putra Jaya. UD	Jalan Merica Raya 92, Sidoarjo	-7.37991	112.70384	3	
+Partnership Implora	Jalan Gadung 53, Sidoarjo	-7.37857	112.70602	3	
+Noona's Kitchen	Jl. Klp, Sidoarjo	-7.37219	112.70834	3	f
+Anti p3-pengecut,pecundang,penghianat	Jalan Ketapang 23, Sidoarjo	-7.37300	112.70232	3	
+Anti p3-pengecut,pecundang,penghianat	jl.ketapang suko 23, Sidoarjo	-7.37398	112.70218	3	
+Disney Land	Sidoarjo	-7.36800	112.71413	3	
+Rollies Cafe	Sidoarjo	-7.37379	112.71082	3	c
+Parkir Malam Mbah Syaiid Hasan Madinah	Jl. Bagus Santri, Sidoarjo	-7.37999	112.70509	3	p
+TK Dharma Wanita Bangah	Jl. Singojoyo I No.59, Sidoarjo	-7.37119	112.71911	3	
+Dimsum Aing Frozen	Kavling Polda, Jl. Bangah Jaya Indah XII No.8 9, Sidoarjo	-7.37570	112.71455	3	f
+Gorengan	Jalan Mangga 72, Sidoarjo	-7.36995	112.70944	3	
+Sabila	Taman Pondok Legi IV No.4 Blok i, Sidoarjo	-7.36261	112.71336	3	
+Bangah	Jl. Berlian Cluster, Sidoarjo	-7.37225	112.71756	3	
+Instakita Photograph	Jl. Pd. Wage Indah II Blok HH10, RT.09/RW.12, Sidoarjo	-7.36440	112.70876	3	
+Distributor Greenly	Pondok Wage Indah No.5 1, Blok J, No, Sidoarjo	-7.36476	112.70535	3	
+Sipil bangunan	Perumahan Green Land Villa B1/12, Sidoarjo	-7.36496	112.70061	3	
+SheShe_Florist	Pondok Wage Indah 2 Blok D 6, Sidoarjo	-7.36558	112.70557	3	
+Anti p3-pengecut,pecundang,penghianat	Jalan Ketapang 23, Sidoarjo	-7.37008	112.70483	3	
+Simbe Karpet	Jl. Ratu Ayu No.29b, Sidoarjo	-7.36846	112.71391	3	
+Elindo Berkah Jaya	Jalan Ubi 2 1, Sidoarjo	-7.37540	112.71007	3	
+Pancamanah Utama PT	Jl. Pd. Wage Indah II No.62, Sidoarjo	-7.36494	112.70877	3	
+Lely Cake	Griyo Wage Asri 1, Blk. F No.19, RT.04/RW.02, Sidoarjo	-7.36506	112.71332	3	f
+Warkop Cak Untung	Kedung Turi, Sidoarjo	-7.36788	112.70106	3	c
+Rumah Anggrek	Jl. Anggrek II No.2, Sidoarjo	-7.36845	112.71230	3	
+Perumahan Spring Of Tomorrow Cluster Boulevard	Jl. Boulevard No.16, Sidoarjo	-7.36004	112.70844	3	
+Hard & Software	Jalan Jatisari, pepelegi, gg mushola 27, Sidoarjo	-7.36262	112.71686	3	
+Karya Teguh Mandiri	Jalan Pd Wage Indah I Bl G/5, Sidoarjo	-7.36367	112.70594	3	
+Jl.ketapang suko gang 3 sukodono sidoarjo	Jalan Ketapang I 3, Sidoarjo	-7.37211	112.70245	3	
+Twin Teknik Sejahtera	Jl. Jatisari II, Sidoarjo	-7.36405	112.71590	3	
+Edvi skincare Viral	Jalan Ahmad 6 3, Sidoarjo	-7.36141	112.71513	3	
+Kembang Bawang Katering	Pondok Wage Indah 2 Blok D 21, Sidoarjo	-7.36615	112.70563	3	
+Talenta Mulia Psikologi	Jl. Gadung No.05, RT.003/RW.010, Sidoarjo	-7.37407	112.70832	3	h
+D'goda coffee	taman, Jl. Taruna I, Sidoarjo	-7.36836	112.70580	3	c
+Distributor Buku Media Ummat	Jl. Jatisari No.26 B, Sidoarjo	-7.36374	112.71783	3	
+Homyklik Store	Perumahan Jaya Maspion Permata Cluster, Beryl Blk. B5 No.7, Sidoarjo	-7.37601	112.71970	3	
+Kene angkringan	Jalan Ratu Ayu 43, Sidoarjo	-7.36900	112.71129	3	c
+OCHI wallsticker	Jalan Mangga 25, Sidoarjo	-7.37231	112.70898	3	
+PT. Pratama Solusi Teknik	Taman Pd. Legi II C No.1, Sidoarjo	-7.36347	112.71318	3	
+Pelatihan bekam sidoarjo 0857.0601.2354	Grand Royal Regency 32, Sidoarjo	-7.37492	112.70531	3	h
+Thalibul Ilmi Publishing and Education	Jl. Bangah Jaya Indah IIII Kavling Polda, RT.024/RW.004, Sidoarjo	-7.37277	112.71467	3	
+Hidayah Bakery	Jalan Jatisari 56, Sidoarjo	-7.36376	112.71791	3	f
+Uweco	Jl. Taruna No.35, Sidoarjo	-7.36930	112.71147	3	c
+Analogy Digital Creative	Grand Royal Regency 3, Sidoarjo	-7.37607	112.70406	3	
+Diajeng Perawatan SPA&Massage	Jalan Jeruk 17, Sidoarjo	-7.37278	112.70969	3	
+Praktik Dokter Hewan C Vet	Taman Pondok Jati Blok C-19, Sidoarjo	-7.36746	112.70145	3	
+Kursus estetika Madina Skin	Jalan Achmad 3 15, Sidoarjo	-7.36069	112.71616	3	
+Matahari Biru	Sidoarjo	-7.37234	112.70052	3	

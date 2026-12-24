@@ -1,0 +1,40 @@
+Gedung Cakra UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12925	112.72494	9	
+University of Trunojoyo Madura	Kampus UTM, Jl. Raya Telang, Bangkalan	-7.12917	112.72227	9	
+Fakultas Ekonomi dan Bisnis UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12830	112.72455	9	
+Gedung Auditorium UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12597	112.72265	9	
+Ebece Komputer	Simpang 3, Jl. Raya Telang, Bangkalan	-7.12538	112.72037	8	
+Fakultas Teknik UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12840	112.72320	8	
+UPT Perpustakaan Universitas Trunojoyo Madura	Jl. Raya Telang, Bangkalan	-7.12928	112.72452	8	
+Athena coffee	Jl. Kembar, Bangkalan	-7.12551	112.72518	8	c
+UDevArt	Kecamatan Larangan, Pamekasan	-7.12556	112.72025	8	
+WDK (Warung Depan Kampus)	Jalan Raya Telang Kampus Unijoyo, Bangkalan	-7.12559	112.72248	7	
+Coffeshop Kedai 79	Jalan Raya Telang, Kecamatan Kamal	-7.12567	112.72028	7	c
+UTM (Universitas Trunojoyo MaduraY	Bangkalan	-7.13043	112.72491	7	
+UTM (Universitas Trunojoyo Madura)	Kampus Unijoyo, Telang, PO. BOX 2 Kamal - Bangkalan	-7.12556	112.72025	7	
+Kampus Universitas Trunojoyo	Bangkalan	-7.12516	112.72014	7	f
+Kindi Studio	Kindi Studio Jln. Raya Tellang indah Gang 1 Timur kampus UTM	-7.12665	112.72646	7	
+Kantin UTM	Jl. Asrama, Bangkalan	-7.12980	112.72599	6	f
+Pondok Lavina UTM	Jalan Raya Telang, Bangkalan	-7.12527	112.72959	6	
+Klinik Kesehatan UTM	Kampus Universitas Trunojoyo Madura, Jl. Raya Telang, Kamal,	-7.12586	112.72176	6	h
+Lab Konversi Energi Teknik Mesin UTM	Jalan Raya Telang, Perumahan Telang Inda, Kecamatan Kamal, B	-7.12656	112.72194	6	
+Bem Fisib Utm	Sekber FISIB Ged. RKB-E Lt.03 UTM, Jl. Raya Tellang, Kamal, Bangkalan	-7.12556	112.72488	5	
+TUK KP UTM	Gedung Fakultas Pertanian Lt. 3 Universitas Trunojoyo Madura, Bangkalan	-7.12864	112.72380	5	
+Gedung Pertemuan-Utm	Bangkalan	-7.12605	112.72488	5	
+Dakwah Kampus UTM	Jl. Raya Telang, Kamal-Bangkalan	-7.12717	112.72367	5	
+Gedung RKB F UTM	Universitas Trunojoyo Madura, Bangkalan	-7.13042	112.72393	5	
+Fakultas Ilmu Pendidikan	PO BOX, Jl. Raya Telang No.02, Bangkalan	-7.13000	112.72401	5	
+Plang Nama Fakultas Ilmu Pendidikan	Bangkalan	-7.13000	112.72421	5	
+Lab Komputer Universitas Trunojoyo	Kamal, Bangkalan	-7.12673	112.72303	5	
+Fakultas Keislaman	Universitas Trunojoyo Madura, Bangkalan	-7.12861	112.72330	5	
+Sekretariat UKMF Kesenian ABSTra	Faculty of Social Sciences and Humanities - UTM, Universitas, Bangkalan	-7.12991	112.72247	4	
+Lab. Rekayasa Proses & Bioindustri	Universitas Trunojoyo Madura, Bangkalan	-7.12950	112.72534	4	
+BEM KM-UTM	telang kamal, Bangkalan	-7.12612	112.72381	4	
+Perpus Lama UTM	Perumahan Telang Inda Tellang Kamal, Bangkalan	-7.12747	112.72276	4	
+Guest House UTM	Bangkalan	-7.12741	112.72467	4	
+Lapangan Futsal Porgafta	Bangkalan	-7.12734	112.72210	3	
+Sekber Ukm-Fp Utm	Jl. Taman Kampus Utara, Bangkalan	-7.12843	112.72198	3	
+LabTI, Manajemen Informatika, UTM	Jalan Raya Telang, Bangkalan	-7.12662	112.72293	3	
+Rumah Makan La Tansa	Bangkalan	-7.12534	112.72079	3	f
+Ruang Rapat Rektor Universitas Trunojoyo Madura	Jalan Raya Telang Kamal Bangkalan	-7.12729	112.72452	3	
+Sekretariat UKM MENWA UTM	Bangkalan	-7.12612	112.72380	3	
+Laboratorium Sosial dan Humaniora	Bangkalan	-7.12992	112.72533	3	

@@ -1,0 +1,80 @@
+DPRD Kabupaten Gresik	Jalan KH Wachid Hasyim 5, Gresik	-7.15660	112.65579	9	
+DPRD Kabupaten Sidoarjo	Jalan Sultan Agung 39, Sidoarjo	-7.44530	112.71673	9	
+Gedung DPRD Kota Blitar	Jalan Ahmad Yani Kepanjen Lor Kec. Kepanjenkidul, Blitar	-8.09974	112.17031	9	
+Dprd Kab Magetan Jawa Timur	Jalan Pahlawan 1, Magetan	-7.65274	111.33754	9	
+Sekretariat DPRD Kota Batu	Jl Hasanudin Junrejo Kota Batu Jawa Timur	-7.90461	112.55476	9	
+DPR Print	Dpr print, Jl. Dr. Wahidin Sudirohusodo No.204, Gresik	-7.16312	112.62915	9	
+DPRD Kota Pasuruan	Jalan Balai Kota 11, Pasuruan	-7.64150	112.91219	9	
+Kantor DPRD Kabupaten Nganjuk	Jl. Gatot Subroto No.1, Nganjuk	-7.59299	111.89345	9	
+Kantor DPRD Kabupaten Wonogiri	Jl. Pemuda II No.4, Wonogiri	-7.81427	110.92643	9	
+Kantor DPRD Ponorogo	Jl. Alun-Alun Timur No.29, Ponorogo	-7.87138	111.46333	9	
+DPRD Situbondo	Jl. Kenanga No.1, Situbondo	-7.70228	113.99621	9	
+DPRD Provinsi Jawa Timur	Jl. Indrapura No.1, Surabaya	-7.24366	112.73480	9	
+Kantor DPRD Kabupaten Rembang	Jalan Jenderal Sudirman 83, Rembang	-6.70336	111.34204	9	
+Kantor DPRD Kabupaten Blora	Jalan Ahmad Yani 38, Blora	-6.96603	111.42268	9	
+DPRD Kota Madiun	Madiun	-7.64848	111.53409	9	
+Kantor DPRD Kabupaten Pasuruan	Jl. Raya Raci - Bangil, Pasuruan	-7.60407	112.81973	9	
+Kantor DPRD Kabupaten Tulungagung	Jalan R A Kartini 11, Tulungagung	-8.06457	111.90136	9	
+DPRD Kabupaten Grobogan	Jl. Bhayangkara No.3, Grobogan	-7.07997	110.91745	9	
+DPRD Kabupaten Malang	Jalan Panji 119C, Malang	-8.13822	112.57269	9	
+Kantor DPRD Kab Probolinggo	Jl.raya pajarakan, Probolinggo	-7.76380	113.39108	9	
+DPRD Kabupaten Kediri	Jalan Soekarno Hatta 6, Kediri	-7.81384	112.03065	9	
+SMUZI Smoothies Bar - Kavling DPR 2	Jl. Kav. DPR II, Sidoarjo	-7.44058	112.71475	9	
+Kantor DPRD Kabupaten Pati	Jl. DR. Wahidin No.2A, Pati	-6.75251	111.04079	8	
+Bundaran DPRD Kab. Jember	Mixue Sumatra, Jalan Sumatra 48, Jember	-8.16801	113.71121	8	
+Kantor Dprd Jombang	Jln Wachid Hasyim, Jombang	-7.54549	112.23622	8	
+DPRD Kota Surabaya	Jalan Yos Sudarso 18, Surabaya	-7.26308	112.74556	8	
+Dprd jember	Jalan Bengawan Solo 2, Jember	-8.16803	113.71082	8	
+DPRD Provinsi Jawa Timur	Jalan Indrapura 1, Surabaya	-7.23563	112.73116	8	
+Kantor DPRD Kabupaten Sragen	Jl. Sukowati Barat 15 2, Sragen	-7.42986	111.00687	8	
+DPRD Kota Mojokerto	Jalan Gajah Mada 145, Mojokerto	-7.46920	112.43970	8	
+DPRD Kota Kediri	Jl. Mayor Bismo No.21, Kediri Kota	-7.80252	112.00823	8	
+DPRD Karanganyar	Karanganyar	-7.59862	110.95889	8	
+Kantor DPRD Kabupaten Lamongan	Jalan KH Ahmad Dahlan 1, Lamongan	-7.12095	112.41227	8	
+DPRD Tuban	Jl. Teuku Umar No.1-A, Tuban	-6.89174	112.04021	8	
+Lapangan DPRD Karanganyar	karang anyar, Karanganyar	-7.59680	110.95887	8	
+Sekretariat DPRD Kabupaten Banyuwangi	Jalan Adi, Banyuwangi	-8.22730	114.36613	8	
+Sekretariat DPRD Lamongan	Jalan Basuki Rahmat 43, Surabaya	-7.12083	112.41431	7	
+Klinik DNY Skincare Cabang Kavling DPR	Jl. Kav. DPR III No.7, Sidoarjo	-7.44036	112.71259	7	
+Kantor DPRD Pamekasan	Pamekasan	-7.15718	113.47146	7	
+Fraksi PKB DPRD Kota Malang	Jl. Tugu No.1A, RW.3, Malang Kota	-7.97754	112.63480	7	
+DPRD Kab. Jombang	Jl. KH. Wachid Hasyim No. 110, Jombang	-7.54598	112.23349	7	
+F Golkar DPRD Kota Malang	Jalan Tugu 1, Malang	-7.97776	112.63359	7	
+Bakso & Mie Ayam DPR	Jalan Hendrosari I 2, Gresik	-7.23865	112.58179	7	
+Gedung Dprd Kota Madiun.jalan Taman Praja	Madiun	-7.64840	111.53382	7	
+Kantor DPRD Jembrana	Dauhwaru Jembrana	-8.35735	114.63758	7	
+Fraksi PKS DPRD Surabaya	DPRD Kota Surabaya, Jalan Yos Sudarso 18-22	-7.26307	112.74564	7	
+Kantor DPRD Kabupaten Lumajang	Jalan Raya, Lumajang	-8.07594	113.23656	7	
+DPRD Kota	Kiduldalem Klojen, Malang	-7.97758	112.63451	7	
+Gedung DPRD, Kra	Jl Lawu Timur, Karanganyar	-7.59863	110.95895	7	
+Gedung DPRD kab. Sragen, jawa tengah	Sragen	-7.43027	111.00658	7	
+Rumah Aspirasi Dprd Seragen	Jalan Raya Sukowati, Sragen	-7.42956	111.00666	7	
+Gedung Dprd Kabupaten Pasuruan	Pasuruan	-7.64986	112.90777	7	
+DPRD Kabupaten Trenggalek	Trenggalek	-8.04775	111.70958	7	
+Gedung Paripurna DPRD Rembang	Jl Diponegoro Rembang	-6.70351	111.34207	7	
+Gedung DPRD Kabupaten Sumenep	Jl. Trunojoyo No.124, Sumenep	-7.00919	113.85907	7	
+Wisma DPRD Bondowoso	Tenggarang, Bondowoso	-7.91112	113.84938	7	
+DPRD Kabupaten Ngawi	Ngawi	-7.40234	111.44628	6	
+DPRD Sampang	Jl. Wijaya Kusuma, Sampang	-7.18776	113.23978	6	
+DPRD Kota Madiun	Jalan Perintis Kemerdekaan 32, Madiun Kota	-7.62472	111.52151	6	
+Gedung DPRD Tuban	Jalan Teuku Umar, Tuban	-6.88939	112.03757	6	
+DPRD Grobogan	Grobogan	-7.08398	110.91499	6	
+Kantor DPRD Kab.Ngawi	Ngawi	-7.40476	111.45438	6	
+Cilok Edy cab DPRD	Jl. Bengawan Solo No.179, Jember	-8.16825	113.71085	6	f
+DPRD Pacitan	Jl. Jend. A. Yani No.22, Pacitan	-8.19505	111.10561	6	
+Samsul Arifin G DPR RI	kalijaten taman sepanjang sidoarjo	-7.35306	112.69156	6	
+Gedung DPRD Kab. Kediri	Jl. Sukarno Hatta No. 1, Kediri	-7.80813	112.03819	5	
+Gedung DPRD Kab. Kediri	Jalan Sukarno Hatta 1, Kediri	-7.80861	112.03249	5	
+Soto Ayam Kampung DPR	Jl. Raya Bunut Wetan No.749, Malang Kabupaten	-7.95431	112.70428	5	f
+Martabak DPR	Jalan Brigjen Katamso 04, Banyuwangi	-8.22700	114.36800	5	
+Fraksi PPP DPRD Kab. Pamekasan	Jalan Kabupaten 100, Pamekasan	-7.15759	113.47427	5	
+Komisi IV DPRD Pamekasan	Jl. Kabupaten No. 107 Pamekasan	-7.15790	113.47411	5	
+DPRD Kabupaten Madiun	Jl. Panglima Sudirman No.Timur, Madiun	-7.55025	111.63242	5	
+Ruang Rapat Paripurna DPRD Prov Jatim	Jl. Indrapura No.1, Surabaya	-7.24367	112.73495	5	
+DPR suROCKboyo	Jl. Jagalan Gg. VIII No.15, Surabaya	-7.24931	112.74403	5	
+Dunia Potong Rambut (DPR)	Jalan R Pasar Sawahan 58, Mojokerto	-7.49882	112.49355	5	
+DPRD kota Mojokerto	Mojokerto	-7.50609	112.42066	5	
+Gedung DPRD	Bondowoso	-7.91171	113.84693	5	
+DPRD Kabupaten Blora	Blora	-6.95000	111.41701	5	
+Bakso Gulung Bakso DPR	Kecamatan Tanggul, Jember	-8.15678	113.44079	5	f
+Gedung DPR MPR	Surabaya	-7.27150	112.78858	5	

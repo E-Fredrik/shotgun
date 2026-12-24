@@ -1,0 +1,37 @@
+STIT Islamiyah Karya Pembangunan	Desa, Ngawi	-7.43341	111.39943	9	
+SMA Karya Pembangunan Paron	Jl. Raya Paron No.30, Ngawi	-7.43297	111.39970	9	
+Tedy Vapestore	Jl. Raya Paron, RT.06/RW.01, Ngawi	-7.43842	111.39201	9	
+Avan Motor Paron	Jl. Raya Paron, RT.6/RW.1, Ngawi	-7.43760	111.39340	9	
+Rumah Cuci Naura	Jl. Raya Paron, RT.04/RW.01, Ngawi	-7.43779	111.39336	9	
+Madrasah Tsanawiyah Negeri 1 Paron	Jln.Raya Pron No. 01 Kec. Paron,Kab. Ngawi	-7.43336	111.39948	9	
+Pasar Paron	Jl. Raya Paron No.41, Ngawi	-7.43981	111.39011	8	f
+Angkringan WeKaWeKa	Jl. Raya Paron, Ngawi	-7.43970	111.39015	8	c
+Bengkel Las Estu Anugrah	Rt.002/001 No.75 (Belakang Indomaret 250meter) Gelung, Paron	-7.43336	111.39948	8	
+Balai Desa Gelung	Ngawi	-7.43890	111.38590	8	
+Pasar Paron	Jl. Raya Paron No.41, Ngawi	-7.43887	111.39078	8	f
+Pelayanan Satu Pintu STITI KP Paron Ngawi	Jalan Raya Paron 30, Ngawi	-7.43327	111.39936	8	
+Angkringan Sumber Rejeki	Jl. Pahlawan, Ngawi	-7.43947	111.38669	8	c
+Cukur Creator	Depan avan motor, Jl. Raya Paron, Ngawi	-7.43778	111.39341	8	
+Koperasi BPR Arta Kencana Kantor Cabang Ngawi	Jalan Raya, Ngawi	-7.43480	111.39754	7	a
+RN_rentcar&travel	jln.Tirtomoyo, Ngawi	-7.43997	111.39388	7	
+SMK Karya Pembangunan 1	JL. Raya Paron, No. 3, Paron Ngawi, Paron	-7.43287	111.39976	7	
+Kantor Hukum Suprianto, Sh & Partners, Advokat & Konsultan Hukum	JL. Raya Paron KM 5, Paron RT 06 RW 01, PARON, Ngawi	-7.43741	111.39359	7	
+Masjid Al Huda	Ngawi	-7.43719	111.39482	7	m
+Kantor Notaris dan PPAT Mohamad Toha Dhukas	Ngawi	-7.43781	111.39298	6	
+Meubel UD. Teguh Jati	Jawa	-7.42207	111.38080	6	
+Rilanailshere	Gelung paron ngawi	-7.43871	111.38622	5	
+Ahass Avan Motor Paron	Jl. Raya Paron No.14, Ngawi	-7.43877	111.39109	5	
+Mie ayam CEKER paron	Jl. Raya Paron No.23, RW.RT.01, Ngawi	-7.43735	111.39388	5	f
+Ms Glow Ngawi	Ngawi	-7.43966	111.38988	5	
+BS_Mobile	jl.raya paron - ngawi	-7.43336	111.39948	5	
+Bejo Barokah Percetakan Dan Asesoris	jl.raya paron - ngawi	-7.43748	111.39400	5	
+Sembada Farm	Jalan Raya Paron 3, Ngawi	-7.43986	111.38895	4	
+Ahass Wijaya Motor	Jl. Raya Paron No.50, Ngawi	-7.43906	111.39085	4	
+Homestore Alvincraft	Jl. Raya Paron No.50, Ngawi	-7.43908	111.39085	4	
+Lesehan Waroeng Ndeso	Jl. Tirtomoyo No.39, Ngawi	-7.43857	111.39274	4	f
+Indomart Paron	Jalan Raya Paron - Jogorogo, Ngawi	-7.43732	111.39384	4	
+Waroeng Dhelig	Jl. Tirto Dimulyo, Ngawi	-7.43963	111.39156	4	f
+Smkkp1paron	Jalan Raya Paron 30, Ngawi	-7.43290	111.39980	4	
+Warung Kopi Bronjang	Jawa	-7.42050	111.38154	3	c
+C46 Cell	Jl. Pahlawan No.9, Ngawi	-7.43554	111.38238	3	
+Andira Shop	Jl. Raya Paron, RT.06/RW.01, Ngawi	-7.43748	111.39210	3	

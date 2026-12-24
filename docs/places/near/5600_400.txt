@@ -1,0 +1,12 @@
+Kantor Kepala Desa Besuki	Jalan Desa, Blitar	-8.00271	112.00350	9	
+Kantor Desa Tunjung	Blitar	-8.01183	112.00890	7	
+SDN Besuki 01	Besuki, Blitar	-8.00388	112.00327	6	
+Masjid Al-Hadi	Krajan, Blitar	-8.00899	112.00814	6	m
+Posyandu Cendrawasih	Blitar	-8.01258	112.00587	5	h
+Rpmj Official Team	Desa tunjung kec. Udanawu Kab. Blitar	-8.01742	112.00497	5	
+TK Al-Hidaya	Blitar	-8.00237	112.01096	5	
+Masjid al-Jamil Tunjung	Udanawu	-8.01442	112.00497	5	m
+Warung Ijo	Jl. Raya Tunjung No.Desa, RT.01/RW.03, Blitar	-8.01271	112.00483	4	c
+Kedai Lionie	Blitar	-8.00276	112.00320	4	f
+Rocky Cafe Dan Las	Blitar	-8.01080	112.00905	3	c
+Warkop Mama Ani	Kediri Kabupaten	-8.00114	112.01794	3	c

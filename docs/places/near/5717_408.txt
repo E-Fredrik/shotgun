@@ -1,0 +1,42 @@
+MI Darussalam 1	Jl. Menado No.1, Banyuwangi	-8.17246	114.35823	9	
+UD. Karya Etawa Farm	Jln. Istana Susu,Secang Selatan, Banyuwangi	-8.16303	114.35801	9	
+DTS Kalipuro	Jl. Joyoboyo, Banyuwangi	-8.17638	114.35748	9	
+Studio Bimans	Banyuwangi	-8.16507	114.35989	9	
+PT. Banyuwangi Trans Wisata	Jl. Joyoboyo No.09, Banyuwangi	-8.17968	114.35690	9	
+PPK Kalipuro	Jl. Joyoboyo No.32c, Banyuwangi	-8.17885	114.35725	9	
+Dapur Fresha	jl kelengkeng blok a7 no 8 kalipuro asri, Banyuwangi	-8.17555	114.35322	8	f
+TK Dharma Wanita	Jl. Surabaya No.85, Banyuwangi	-8.16726	114.35864	8	
+Wisata Kopi Banyuwangi	jl.wisata irjen lerek gombengsari kalipuro banyuwangi	-8.17330	114.35726	8	
+SD Negeri 1 Kalipuro	Jalan Surabaya 42, Banyuwangi	-8.17920	114.35326	8	
+MAESONdrink	Jl. Johar, Banyuwangi	-8.17756	114.35383	8	f
+Nile Furniture	Jl. Samarinda, Banyuwangi	-8.16659	114.35471	8	
+Masjid Raudlatus Salam	Jl. Dili, Banyuwangi	-8.17111	114.35836	7	m
+Praktek Dokter - Dr. Khusnul Abidin, Sh	Kalipuro asr, Banyuwangi	-8.17667	114.35701	7	h
+Pondok Pesantren Salafiyah Syafi'iyah	Jalan Raya Besuki 10, Situbondo	-8.17882	114.35748	7	
+Daffa Motor	Jl Surabaya no 52 , lingk krajan 001/002, Banyuwangi	-8.16923	114.35845	7	
+Unirama Duta Niaga. PT	Jalan Joyoboyo 99, Banyuwangi	-8.17831	114.35708	7	f
+Perumahan Kalipuro Asri	Jalan Raya Durian B2/2, Banyuwangi	-8.17652	114.35483	7	
+Lapangan Sepak Bola Kalipuro	Banyuwangi	-8.16820	114.35834	7	
+Pangsit Mie Bakso Surabaya	Jl. Surabaya No.74, Banyuwangi	-8.16766	114.35905	6	f
+Masjid Jami' Mifathul Huda	Jl. Surabaya No.1, RT.04/RW.01, Banyuwangi	-8.16582	114.35944	6	m
+Spa kampoeng banyuwangi	Perum brawijaya residence teratai 14, Banyuwangi	-8.17901	114.35555	6	
+Perumnas Samesta Kalipuro Asri Banyuwangi	Jalan raya durian, Banyuwangi	-8.17620	114.35506	6	
+Bakso Urat & Mie Ayam Mas Gendon	Banyuwangi	-8.17580	114.35413	6	f
+Kopi lerek gombengsari kopi lego	Gombengsari Kalipuro Banyuwangi	-8.17334	114.35737	6	
+SDN 2 Kelir	Banyuwangi	-8.17763	114.34617	6	
+Toko Jaya Bersama	Jalan Joyoboyo, Banyuwangi	-8.17832	114.35739	5	f
+Perumahan permata puri 1	Jl. Johar, Banyuwangi	-8.17775	114.35323	5	
+Warting	Jl. Joyoboyo, Banyuwangi	-8.17196	114.35803	5	c
+Mandiri Agen Kelontong Eni	Jalan Kalipuro P/7, Banyuwangi	-8.17954	114.35373	5	f
+RBS Talenta	Perumahan Kalipuro Asri 2, Banyuwangi	-8.17573	114.35574	5	
+TK Merah Putih	Perumahan Asri PERUMNAS Jl. Belimbing, Banyuwangi	-8.17584	114.35388	5	
+Majelis Barokatul ittiba'	Kalipuro, Lkr. Kp. Baru, Bulusan, Banyuwangi, Kabupaten Bany	-8.17334	114.35737	5	
+SMP Negeri 2 Kalipuro Banyuwangi	Jalan Johar 30, Banyuwangi	-8.17924	114.35560	5	
+Samurai Paint Banyuwangi	Jalan Joyoboyo 28, Banyuwangi	-8.17931	114.35712	5	
+Seblang Coffee	Perumahan Asri PERUMNAS, Jl. Cherry Blok A6 No.2, Seblang Co, Banyuwangi	-8.17598	114.35397	5	c
+Waroeng Kelingan	Jl. Joyoboyo, Banyuwangi	-8.17963	114.35695	5	c
+PT Sekar Nusa Baruna	Jalan Joyoboyo, Banyuwangi	-8.17822	114.35680	4	
+MNTZ Lawyer	Jalan Surabaya, Gang Damai, RT. 01 RW. 02, Lingkungan Krajan, Banyuwangi	-8.16955	114.35775	4	
+Musollah At Taqwa	Perum Permata Puri 1, Banyuwangi	-8.17937	114.35342	4	m
+TPK Kalipuro	Jl. Joyoboyo, Banyuwangi	-8.17297	114.35818	4	
+OmahKu Properti Office	Jalan Joyoboyo 32, Banyuwangi	-8.17892	114.35738	3	

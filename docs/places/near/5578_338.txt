@@ -1,0 +1,53 @@
+vapesedan	Jalan Raya Sedan 1, Rembang	-6.76816	111.57724	9	f
+Apotek amalia sehat	ds.sidorejo RT01/02 kec.sedan,kab.rembang	-6.76677	111.56869	9	h
+Kantor Kecamatan Sedan	Jl. Karas K No.M. 02, Rembang	-6.77368	111.56349	9	
+Pondok Pesantren Tahfidzul Quran	Dukuh Tanggung RT.01/RW.06 Jl. Sedan gesikan, Rembang	-6.77086	111.57324	9	
+MA. Riyadlotut Thalabah Sedan	Jln. Raya Sedan KM. 01 Sedan, Rembang	-6.76835	111.57491	9	
+MA. Riyadlotut Thalabah Sedan	Jalan Raya Lodan-Sarang 1, Rembang	-6.77022	111.57922	9	
+Yayasan Riyadlotut Thalabah	Jl. Raya Sedan No.KM.01, Rembang	-6.76795	111.57161	9	
+Kantor Pos Sedan	Jalan Kragan, Rembang	-6.76737	111.57462	9	
+Pertelon Pasar C2N	Sedan, Rembang	-6.76853	111.57687	9	f
+MTsS Riyadlotut Tholabah	JL. Raya Sedan, Km. 01, Sedan, Rembang	-6.76719	111.57163	9	
+Toko Tazkia Baby Shop	utara masjid jami Jl. Pandangan - Sedan, Rembang	-6.76708	111.56922	9	
+Bintang Cell	Jl. Sedan - Sale, Rembang	-6.76856	111.56918	9	s
+Ud. najwa Sakti	Ds. Sedan, Rembang	-6.77120	111.57980	8	
+Pom Mini Mas Bro	Jl. Kragan-Sedan, Rembang	-6.76824	111.57701	8	g
+GIGA STORE	Jl. Karas, Rembang	-6.76857	111.56894	8	
+Pondok Pesantren Riyadhatut Thalabah	Jl. Raya Sedan No.Km, RW.01, Rembang	-6.76810	111.57349	8	
+Ponpes Bustanul Ulum	jl. pesantren sedan, Rembang	-6.77990	111.56609	8	
+Mm Seluler	Jl. Raya Gandri Sedan, Rembang	-6.76749	111.56969	8	
+Attarazka Studio	dukuh, jegrek, Rembang	-6.77702	111.56536	8	
+Panwascam Sedan	Jalan Sedan 65, Rembang	-6.77316	111.56487	8	
+SPBU Pertamina Waru	Jalan Raya Pamotan, Rembang	-6.77076	111.56634	8	g
+Ngulahan PARK	Ngulahan park\n, Rembang	-6.77120	111.57980	7	
+Sedan - Rembang	Sedan, Kecamatan Sedan	-6.76801	111.57481	7	
+Yura Media Grafika	Jalan Raya Sedan 1, Rembang	-6.76827	111.57399	7	
+Smp N 1 Sedan	Jalan Karas Sedan, Kecamatan Sedan	-6.77317	111.56406	7	
+Musholla Bait Al-Ridwan Sedan	Kedungdowo, Kecamatan Sedan	-6.76582	111.57510	7	m
+Pp. Baiturridwan Sedan	Kedungdowo, Kecamatan Sedan	-6.76571	111.57497	7	
+TOKO ALAT JAHIT Rembang	Rembang	-6.76630	111.56821	7	
+Masjid Syatho Sedan	SEDAN RT 01 RW 04(BELAKANG MASJID SYATHO, Rembang	-6.76779	111.57672	7	m
+Mojosari Mangseng Sedan	Mojosari Sedan, Rembang	-6.77693	111.56609	7	f
+Puskesmas Sedan	Jl. Kedungdowo No.20, Rembang	-6.76663	111.57474	7	
+Padepokan PANCAROBA	Desa Sedan RT.03 / RW.02, Kecamatan Sedan, Rembang	-6.76988	111.57720	7	
+ATM BRI Sedan	Jl. Raya Sedan, Rembang	-6.76841	111.57546	6	a
+Amelia WO	Amelia WO , mangseng desa mojosari kecamatan sedan, Rembang	-6.77697	111.56534	6	
+Griyo Madu Aslyi	Jalan Pamotan 21, Rembang	-6.77621	111.56013	6	f
+SMP Negeri 1 Sedan	Jl. Karas, Rembang	-6.77282	111.56413	5	
+Pondok Pesantren Zainul Anwar	Rembang	-6.76772	111.57050	5	
+Tahu Pletok "Cak_Mukhlis"	Jalan Raya Sedan 1, Rembang	-6.76827	111.57399	5	f
+Gp Ansor Sedan	Jalan Raya Pandangan 6, Rembang	-6.77120	111.57980	5	
+Balai Desa Sidorejo	Jl. Karas, Rembang	-6.77366	111.56271	5	
+Bakso Urat Wong Solo	Rembang	-6.76862	111.57671	5	f
+La Tansa Computer Sedan	Sedan, Jawa Tengah, Indonesia, Rembang	-6.76667	111.56699	5	
+Puskesmas Sedan	Rembang	-6.77122	111.56590	5	h
+UD Kios Abang	Rembang	-6.76835	111.57491	5	
+Pondok Pesantren Tahfidzul Quran Assunniyyah	Rembang	-6.76853	111.56715	5	
+PonPes Bicharul Muta'alimin	Jalan Raya Pamotan, Rembang	-6.76898	111.56779	5	
+TPQ Bustanul Mujawwidin	Rembang	-6.76667	111.57811	4	
+Biankladi Store	RT.03/RW.02, Rembang	-6.76967	111.57726	4	
+Makam Syech Utsman Zahid Bin Thubo	Rembang	-6.76670	111.56509	4	
+Pondok Pesantren Roudlotul Muta'alimin An-Nawawi	Rembang	-6.76787	111.57266	3	m
+Jauhar Parfum	Rembang	-6.76781	111.57169	3	
+Lalapan Sedan	Jl. Raya Sedan, Rembang	-6.76802	111.57185	3	f
+Iwan Cell	Rembang	-6.76780	111.56960	3	

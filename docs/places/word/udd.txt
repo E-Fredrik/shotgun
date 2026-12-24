@@ -1,0 +1,10 @@
+UDD PMI Kabupaten Jember	Jl. Srikoyo No.115, Jember	-8.14050	113.72018	9	
+UDD PMI Kota Madiun	Jl. Bali No.41, Madiun	-7.62614	111.52549	9	
+UDD PMI Banyuwangi	Jl. Mawar No.34, Kelurahan Penataban, Kecamatan Giri, Banyuwangi	-8.20561	114.35300	9	
+Rumah Syafi'uddin	Jl. Seruni, RT 17 RW 05, Pitrang, Kalipare, Kalipare, Malang, Kecamatan Kalipare	-8.21323	112.46963	7	
+uddpmikotamadiun	Jalan Bali 41, Madiun Kota	-7.62615	111.52557	7	
+UDD PMI Sumenep	Jalan Dr Cipto 21, Sumenep	-7.01378	113.85880	6	
+Uddin Cell	Pati	-6.88505	111.05760	6	
+Udd Bondowoso	Jalan Kapten Pierre Tendean 23b, Bondowoso	-7.92099	113.81673	5	
+Uddin Furniture	Jl. Jambu Desa Talun Kec. Sumberrejo, Bojonegoro	-7.17599	112.00517	5	
+Udd Bondowoso	Jalan Kapten Pierre Tendean 23b, Bondowoso	-7.92969	113.79827	5	

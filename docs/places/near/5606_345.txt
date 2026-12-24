@@ -1,0 +1,51 @@
+Rumah Makan Wali Songo	Jl. Raya Gresik, RT.03/RW.05, Tuban	-6.90250	112.13132	9	f
+RR Cafe Rasa Rasa	Jl. Pakah Rembes, Tuban	-6.91157	112.13494	9	c
+Puskesmas Palang	Jalan Raya Gresik 101, Tuban	-6.90286	112.12215	9	
+IRAK CAFE	Jl. Raya Daendles, Tuban	-6.90203	112.13952	9	c
+Panti Asuhan Yamsi	Jalan Pakah Rembes, Dusun Gemulung RT.02 RW.01, Desa Gesikha	-6.90993	112.13413	9	
+KSPPS BMT Surya Raharja	Jl. Raya Gresik No.299, Tuban	-6.90239	112.13438	9	a
+Yayasan Al Mustofawiyah	Jalan Raya Palang, Tuban	-6.90210	112.13915	9	
+Depot Air Minum Aqualif	Jl. Rembes Pakah RT02 RW01, Tuban	-6.91076	112.13467	9	
+Toko Plastik Lengkap Tuban	jalan raya Pakah Rembes Gesikharjo, Tuban	-6.90755	112.13441	9	
+Yayasan Mandiri Sosial Indonesia	Jalan Rembes Pakah No. 123, Dusun Gemulung RT.02 RW.01, Desa, Tuban	-6.91066	112.13417	9	
+Ahass Vicha Jaya Motor	Jalan Raya Gesikharjo, RT.03/RW.01, Tuban	-6.90208	112.13857	9	
+Edan Coffee	Jln. Rembes Pakah Dsn. Gemulung Ds. Gesikharjo Palang Tuban	-6.90755	112.13435	9	c
+SIR Coffee	Jl. Raya Gresik No.RT03, RW.05, Tuban	-6.90250	112.13069	9	c
+Makam Maulana Ibrahim Asmoro Qondi ayah Sunan Ampel Surabaya	Gesikharjo-palang,Tuban	-6.90423	112.12747	9	
+NM Barbershop	Jl. Pakah Rembes, RT.02/RW.01, Tuban	-6.91100	112.13483	8	
+Pangkalan Ngopi	Jl. Pakah Rembes, Tuban	-6.91359	112.13490	8	c
+Makam Maulana Ibrahim Asmoro Qondi ayah Sunan Ampel Surabaya	Gesikharjo-palang,Tuban	-6.90462	112.12679	8	
+Masjid Syech Maulana Ibrohim Asmorokondi	Tuban	-6.90555	112.12766	8	m
+Kedai Kopi "Goens Coffee	Jl. Raya Gresik Ds Gresikharjo Palang Km 7 Rembes Tuban	-6.90229	112.13523	8	c
+Pondok Pesantren Sunan Drajat 7	Jl. Rembes-Pakah Gg. Ds. Gemulung Ds. Gesikharjo Kec. Palang	-6.90574	112.13226	8	
+Warkop Brian	Jl. Raya Daendles No.81, Tuban	-6.90202	112.13941	7	c
+"Oemah Bata" Kamar Mandi, Penginapan & Cafe	Gang Asmoroqondi Rt01/Rw02, Kecamatan Palang	-6.90381	112.12762	7	c
+Pantai Utara Kradenan Wetan	Tuban	-6.90169	112.12042	7	
+Toko Keramik Granit di Tuban, 0813-3365-0630	Jl. Raya Gresik, Ds. Gesikharjo, Kec. Palang, Tuban	-6.90255	112.12652	7	
+Masteng Coffe	Tuban	-6.90455	112.12029	7	c
+TK PKK	Kecamatan Palang, Jalan Raya Tuban-Gresik 10	-6.90264	112.13136	7	
+Pasar Ngaglik	Pasar Ngaglik, Tuban	-6.91165	112.13496	7	
+Rumah Batik Zahwa -08563636667	Utara masjid Asmoroqondi Rt/Rw 02/02 dusun gesik desa gesikh	-6.90705	112.13432	6	
+Pesona sunset	Jl. Raya Gresik No.20, Tuban	-6.90254	112.13029	6	f
+Chicken Steak By Konco Wareg	Jl. Raya Daendles, Tuban	-6.90269	112.13197	6	f
+Nurhadi Al ishlah	Dusun Gemulung Desa Gesikharjo, Tuban	-6.91101	112.13300	6	
+ZAF Coffee	Jl. Pakah Rembes, RT.01/RW.02, Pucangan	-6.91815	112.13518	6	c
+Pondok Pesantren Alquran Kradenan	Jl. Raya Wonorejo, Tuban	-6.90339	112.12090	6	
+Warkop Zen	Jalan Raya Tuban-Gresik	-6.90201	112.13992	6	c
+Aroma Rembes	Jl. deandles Tuban - Paciran	-6.90271	112.13592	5	f
+Garuda Arena	Jalan Raya Tuban-Gresik 433m	-6.90221	112.12090	5	
+hevanseafood	Tuban	-6.90242	112.13350	5	f
+UPTD Pendidikan Kecamatan Palang	Tuban	-6.90344	112.12779	5	
+Pantai Kradenan	Jalan Kradenan, Tuban	-6.90208	112.13860	5	
+Depot Bakso Setia Rasa 2	Jalan Raya Tuban-GresikRT No.03, RT.03/RW.02	-6.90232	112.13476	5	f
+Bakso and Mie Ayam Kinyis Kinyis	Jl. Tuban-Gresik RT.5/RW.3	-6.90231	112.13598	4	f
+Penginapan Dua Putra	Tuban	-6.90374	112.12729	4	
+Ice Corner	dirajani house, Tuban	-6.90207	112.13818	4	f
+Penginapan Bp Suradi	Tuban	-6.90424	112.12680	4	
+Ayu Indah Tour and Travel	JL. Raya, Tuban	-6.90771	112.13440	4	
+Surau Mishbahul Amin 1 Tuban	Tuban	-6.91106	112.13405	3	
+Iftitahulkamal Birdfarm	Tuban	-6.90890	112.13478	3	
+YLKR Caffe	Jl. Raya Gresik No.20, Tuban	-6.90273	112.13091	3	c
+Arsyana Auristela	Desa Kradenan, Tuban	-6.90164	112.12014	3	
+Lalapan Putra tunggal bakar&goreng	Tuban	-6.90237	112.13535	3	f
+Rumah Penginapan Amelia	Jl.Dusun Gesik RT.02 RW.02, Tuban	-6.90372	112.12662	3	

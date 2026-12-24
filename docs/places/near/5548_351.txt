@@ -1,0 +1,13 @@
+SRC City	Jln.Raya Grobogan - Lebengjumuk Dusun Ngrumpeng RT02 RW03	-7.03247	110.96017	9	s
+Ngrumpeng Sell	Jl. Raya Grobogan - Lebengjumuk	-7.03131	110.96114	8	
+CityMart	Jln.Grobogan-Lebengjumuk, Kabupaten Grobogan	-7.03239	110.96013	7	s
+Rumah Sakit Umum Pku Muhammadiyah	Jalan Letjen Suprapto 12, Grobogan	-7.02172	110.96258	7	h
+Kali Carat		-7.02861	110.97333	7	
+Adyatsa grafika	karangjati rt 08 rw 6 desa Karangjati, Grobogan	-7.02969	110.96854	6	
+Ponpes Hidayatul Mubtadiin	Grobogan	-7.02908	110.96439	5	
+Warung Soto Mbak Dar	Grobogan	-7.03133	110.96124	5	f
+Rijalul Ansor Ranting Putatsari	Grobogan	-7.03737	110.96572	5	
+Smk Hidayatut Thullab Grobogan	Dsn. Ngrumpeng Ds. Putatsari, Grobogan	-7.03715	110.96864	5	
+Warkop Ukir Sor Asem	Unnamed Rd, Kec. 58152, Grobogan	-7.02113	110.96722	4	c
+Rm Lombok Ijo	Ngrumpeng RT03 RW03, Grobogan	-7.02807	110.96111	4	f
+Risna Barokah Hebel 2	Grobogan	-7.02670	110.96493	4	

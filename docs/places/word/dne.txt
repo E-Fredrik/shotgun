@@ -1,0 +1,3 @@
+DNET Provider	Jalan Mayjen Sungkono 89, Surabaya	-7.29287	112.71892	9	
+Dne EventProperties	Jalan Raya Medayu Utara 24, Surabaya	-7.31896	112.79794	7	
+Pondok Pesantren DNE	Kediri Kabupaten	-7.92637	111.95466	6	

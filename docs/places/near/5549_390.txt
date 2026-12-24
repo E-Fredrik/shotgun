@@ -1,0 +1,80 @@
+Rumah Makan Sultan	Jl. Sanggrahan No.rt 03/08, Wonogiri	-7.81701	110.99638	9	f
+Klinik Asy-syifa Ngadirojo	Manggis, Ngadirojo, Wonogiri	-7.81740	110.99607	9	h
+SPBU Ngadirojo	Wonogiri	-7.81560	110.98238	9	g
+Sidobatik	Jalan Desa Ngadirojo 2, Wonogiri	-7.81709	110.99522	9	
+RM. Ayam Goreng Kremes Lis Hartanti	Jl. Ngadirojo, RT. 3 / RW. 3, Kenteng, Ngadirojo, Wonogiri	-7.81443	110.99782	9	f
+Mas Beck Barbershop	jl kantor kepala desa Kerjo Lor, Ngadirojo, Kabupaten Wonogi	-7.81740	110.99609	9	
+Terminal Bus Ngadirojo	Ngadirojo, Wonogiri	-7.81475	110.99495	9	
+Indomaret Ngadirojo	Jl. Raya Wonogiri-Ponorogo	-7.81441	110.99400	9	s
+putra.utama.motor.ngadirojo	putra utama motor ngadirojo, Wonogiri	-7.81481	110.98566	9	
+Wj sport	Jl. Kasocikal, 2, Randusari, Ngadirojo Kidul, Kec. Ngadirojo, Wonogiri	-7.81218	110.99651	9	
+Toko Hanjaya	Jl. Raya Ngadirojo No.9, Wonogiri	-7.81429	110.99621	9	f
+Sate Kambing Pak Sajan	Jl. Raya Wonogiri-Ponorogo	-7.81515	110.98410	9	f
+Abi Rak Minimarket Wonogiri	Jalan Niru Wetan, Ngadirojo Kidul, Kec. Ngadirojo, Kabupaten	-7.81575	110.99604	9	
+Warung Rica Zolebho Labi - Labi	Kenteng Ngadirojo Kidul,Ngadirojo Wonogiri Jawa Tengah	-7.81361	110.99353	8	c
+Ayam Goreng & Bakar SAMI RAHAYU	Jl. Kenteng, Wonogiri	-7.81414	110.99464	8	f
+Sparta Variasi & Cuci Mobil	Jalan Wonogiri-Ngadirojo, Ngadirojokidul, Ngadirojo	-7.81485	110.98653	8	
+SBR Cell	Jalan Ngadirojo Wonogiri-Ponorogo Nagadirojo	-7.81437	110.99969	8	
+Handayani Motor	Jalan Raya, Wonogiri	-7.81427	110.99574	8	
+Toko Pertanian Permata Tani	Terminal Jl. Raya Ngadirojo, Wonogiri	-7.81495	110.99508	8	f
+Toko MAS Semar	Jl. Wonogiri-Ngadirojo Pasar Ngadirojo	-7.81419	110.99490	8	
+INDIRA BAN	Jl. Raya Wonogiri-Ponorogo	-7.81428	110.98812	8	
+Baud Krisnadi	Pasar Ngadirojo Los A 32, Kenteng, RT 02 RW 03, Ngadirojo, Wonogiri	-7.81409	110.99509	8	
+Untung Wibowo	Pasar Ngadirojo, Los K. 1, JL. Kenteng, RT. 02 RW. 03, Ngadi, Wonogiri	-7.81409	110.99509	8	f
+Warung Bakmi Pak Jo	Jl. Raya Ngadirojo - Jatipuro, Wonogiri	-7.81339	110.99629	8	f
+Masjid Al Ittihad	Jl. Raya Wonogiri-Ponorogo	-7.81578	110.98264	8	m
+Rama Shinta rental sound system	Kenteng Ngadirojo, Wonogiri	-7.81290	110.99393	7	
+Kantor Desa Ngadirojo Kidul	Sanggrahan,Ngadirojo Kidul, Wonogiri	-7.81682	110.99412	7	
+Agen Brilink Artomoro Cell	kenteng ngadirojo kidol , ngadirojo, Kecamatan Ngadirojo	-7.81351	110.99567	7	a
+Pasar Ngadirojo	Ngadirojo, Wonogiri	-7.81426	110.99508	7	
+Pusat Gadai Indonesia - Ngadirojo	Jl. Raya Wonogiri Ngadirojo, Desa Ngadirojo Kidul	-7.81419	110.99408	7	
+Alfamart	Jl. Wonogiri-Ponorogo	-7.81399	110.99504	7	s
+Turin Aki Ngadirojo	kenteng,Ngadirojo Kidul,Ngadirojo, Kecamatan Ngadirojo	-7.81409	110.99116	7	
+Angkringan PAK MIN	Jalan Ngadirojo - Batu, Wonogiri	-7.81800	110.99619	7	f
+Al ghifari aqiqah	Jalan Raya Ngadirojo 9, Wonogiri	-7.81709	110.99522	7	
+Ahass Ngadirojo	ngadirojo, Wonogiri	-7.81302	110.99648	7	
+AGA Bakso	Jalan Raya Ngadirojo 2, Wonogiri	-7.81925	110.99632	7	
+Ateng Optik	jln Raya Wonogiri - Ponorogo no 468	-7.81618	110.99837	7	
+GKI Wonogiri Bajem Ngadirojo	Jl. Raya Ngadirojo, Wonogiri	-7.81602	110.99614	7	m
+Halaman Katni	Jln. SAMBIREJO RT 001 RW 009 NGADIROJO KIDUL NGADIROJO, Wonogiri	-7.81665	110.99406	7	
+Pundung Ngadirojo	Wonogiri	-7.81446	110.99483	7	
+Pundung Ngadirojo	Wonogiri	-7.81414	110.99227	7	
+Stokis NASA Ad-2101 Ngadirojo	Sambirejo Rt.01 Rw.09 Ngadirojo Kidul, Wonogiri	-7.81662	110.99420	7	
+Kebun Adenium mBah Wiro	Jl. Raya Ngadirojo - Jatipuro Km. 1 Pundung RT 01/10, Wonogiri	-7.80876	110.99892	7	
+PT.BPR Gajah Mungkur	Jalan Wonogiri-Pacitan, Wonogiri Regency, Indonesia	-7.81448	110.99585	6	a
+Ayam Panggang Mbah Dinem Wonogiri	Jalan Raya Wonogiri 22	-7.81709	110.99522	6	f
+Narwastu Laundry	Jl. Kenteng, Wonogiri	-7.81450	110.99412	6	
+Agen Bis Po.Haryanto Ngadirojo	Jln Raya Ngadirojo (Barat Terminal Ngadirojo), Wonogiri	-7.81461	110.99513	6	
+apotik ken waras	Jl. Raya Wonogiri-Ponorogo No.Km.8, RT.01/RW.02	-7.81430	110.98859	6	h
+Hans Elektronik Service Ngadirojo	Wonogiri	-7.81859	110.99635	6	
+Masjid Al Jami'	Jalan Desa Ngadirojo 2, Wonogiri	-7.80057	110.99340	6	m
+Bank BRI UNIT Ngadirojo	Jl. Raya Wonogiri-Ponorogo	-7.81393	110.99281	6	a
+KUA Ngadirojo Wonogiri	Jalan Kepodang I 2, Wonogiri	-7.81218	110.99651	5	
+Lapangan Ngadirojo	Wonogiri	-7.81739	110.99454	5	
+Kantor Kecamatan Ngadirojo	Jl. Kepodang No.2, RT.003/RW.2, Wonogiri	-7.81725	110.99535	5	
+Toserba Prima Media	Jl. Raya Wonogiri - Ngadirojo Km 6, Bulusulur	-7.81740	110.99607	5	
+KUA Kecamatan Ngadirojo	Wonogiri	-7.81608	110.99593	5	
+Optik ateng wonogiri	Jalan Raya Wonogiri- Ponorogo	-7.81618	110.99837	5	
+Ridha Sport	Unnamed Road, Ngadirojo Lor, Kec. Ngadirojo, kab. Wonogiri, 	-7.80449	110.98708	5	
+Primbon	Wonogiri	-7.80990	110.99530	5	
+Sate Ayam Madura Cak SARIF	Pasar Ngadirojo. Kec. Ngadirojo, Wonogiri	-7.81436	110.99505	5	f
+ATM Bank Mandiri Ngadirojo	Wonogiri	-7.81459	110.99836	4	a
+Hayyu Tembakau Bintang 11	Pasar, Wonogiri	-7.81338	110.99535	4	f
+Lapangan Tenis Ngadirojo	Wonogiri	-7.81783	110.99501	4	
+Bakso Boom	Wonogiri	-7.81414	110.99472	4	f
+MTA Ngadirojo	Wonogiri	-7.81285	110.98737	4	
+Tunggal Dara	Jalan Raya Ngadirojo 2-4, Wonogiri	-7.81465	110.99618	4	
+BKAD Ngadirojo	Jalan Wonogiri- Pacitan	-7.81685	110.99529	4	a
+Agen bis Mulyo indah Ngadirojo	Jl. Raya Wonogiri-Ngadirojo No.km 8	-7.81439	110.99386	4	
+Es Anyep	RT.03/RW.03, Wonogiri	-7.81408	110.99467	3	f
+warung makan pak santo	Jl. Raya Wonogiri-Ponorogo	-7.81427	110.99525	3	f
+Arbi Apparel Regarsport	Jalan Desa Ngadirojo 2, Wonogiri	-7.81709	110.99522	3	
+Koperasi Permata	Jalan Raya, Wonogiri	-7.81544	110.99595	3	
+Regarsport Jersey Idamanmu	Ds Brubuh RT 02/RW 01, Kel. Ngadirojo Lor, Kec. Ngadirojo, K	-7.81594	110.98123	3	
+Warung Makan Bb	Jl. Raya Ngadirojo - Jatipuro, Wonogiri	-7.81274	110.99618	3	f
+Hafaza Hijab	Jalan Wonogiri-Ngadirojo, Kabupaten Wonogiri, Kios Terminal 	-7.81459	110.99503	3	
+Ahass Ngadirojo	Jalan Wonogiri-Pacitan Kenteng	-7.81442	110.98712	3	
+Rocket Chicken Ngadirojo	Jl. Raya Wonogiri-Ponorogo	-7.81409	110.99396	3	f
+Bengkel Hikmah Motor	Jl. Raya Wonogiri-Ponorogo	-7.81406	110.99097	3	
+RidhodanKayis	Jalan Raya Ngadirojo 2, Wonogiri	-7.81925	110.99632	3	
+Mikopi Coffee & Eatery	Jl. Raya Ngadirojo - Jatipuro, Wonogiri	-7.81480	110.98548	3	c

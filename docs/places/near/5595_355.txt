@@ -1,0 +1,4 @@
+PS Mentoro	Jl. Pringgodani Ds. Mentoro, Kec. Soko, Tuban	-7.10641	111.91927	6	
+SDN Pandanagung	Soko	-7.10642	111.91700	4	
+Tembakau Sadiman	Pandanagung, Soko	-7.11051	111.91313	3	
+SRC Tika Store	Soko	-7.10843	111.91015	3	f

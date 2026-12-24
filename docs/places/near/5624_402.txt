@@ -1,0 +1,10 @@
+SMP PGRI 02 Wonosari	Smp Negeri 02 Wonosari, Tempursari Wetan, Malang	-8.05094	112.48802	8	
+Balai Desa Sumbertempur	Sumbertempur, Malang	-8.05125	112.48771	8	
+Pusat Studi Jawa Timur	Jalan M T Haryono 193, Malang Kota	-8.04321	112.48686	8	
+Puri Rama	Cendrawasih 481, Malang	-8.04203	112.48450	7	
+Warung Family Tanaka	Jalan Bromo 3, Malang	-8.05461	112.48147	7	f
+Family Catering Tanaka	Jalan Bromo 3, Malang Kabupaten	-8.05461	112.48147	7	f
+Toko Buku Restu Agung	Kabupaten Malang	-8.04125	112.48590	6	
+SDN 01 Sumber Tempur	Malang	-8.05124	112.48373	4	
+Purirama Perhotelan	Cendrawasih 481, Sumber Tempur	-8.04203	112.48450	3	
+PAUD KB Budi Utomo	Malang Kabupaten	-8.05189	112.49307	3	

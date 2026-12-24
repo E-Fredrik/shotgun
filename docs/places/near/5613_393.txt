@@ -1,0 +1,14 @@
+SDN Puncu 2	Jl. Puncak No.40, Kediri Kabupaten	-7.86380	112.26752	8	
+Kantor Desa Puncu	Jl. Puncak No.44, Kediri Kabupaten	-7.86423	112.26739	8	
+SMP Negeri 1 Puncu Kediri	Jalan Salak 254, Kediri Kabupaten	-7.86671	112.26709	8	
+Puskesmas Puncu	Jl. Puncak No.7, Kediri Kabupaten	-7.86353	112.26747	8	
+Bendungan Srinjing	Kediri Kabupaten	-7.86480	112.26231	7	
+Gloria Shop	Jalan Samboja, Kediri	-7.86404	112.26355	7	f
+Polsek Puncu	Kediri Kabupaten	-7.86293	112.26730	7	
+Kantor Kecamatan Puncu	Kediri Kabupaten	-7.86267	112.26752	6	
+Masjid Nurussalam Margomulyo	Kediri Kabupaten	-7.86160	112.26385	5	m
+Masjid Arrohmah	Kediri Kabupaten	-7.87974	112.27921	5	m
+Artha Buana Cell	Kediri Kabupaten	-7.86229	112.26625	4	f
+Reen's Snack and Catering	Jl. Puncak-Puncu, Kediri Kabupaten	-7.86458	112.26723	4	
+Wancong Auto	Kediri Kabupaten	-7.86434	112.26925	4	c
+Lapak Arzan	Kediri Kabupaten	-7.86203	112.26331	3	f

@@ -1,0 +1,41 @@
+McDonald's	Jl. S. Parman No. 4 Waru Sidoarjo	-7.36515	112.72883	9	f
+McDonald's	Jl Sumatra No 4 Perum Gresik Kota Baru (GKB)	-7.15878	112.61824	9	f
+McDonald's	Sri Ratu Mall, Jl. Hayam Wuruk No.46, Kediri Kota	-7.81554	112.01893	9	f
+McDonald's	Jl. Pahlawan No 1, Depan GOR, Sidoarjo	-7.44925	112.70397	9	f
+McDonald's	Jl. Raya Geluran Sidoarjo	-7.35640	112.69286	9	f
+McDonald's	Raya Manyar Kertoarjo no 15, Surabaya	-7.27948	112.76532	9	f
+McDonald's	Jl. Raya Margorejo Indah No. 97-99, Surabaya	-7.31626	112.74821	9	f
+McDonald's	Jl. Taman Gerbang Utama Kav 1 Puri Surya Jaya Sidoarjo	-7.39573	112.72792	9	f
+McDonald's	Sarinah Malang, Jl. Jenderal Basuki Rahmat No.2A Ground Floo	-7.98084	112.63071	9	f
+McDonald's	Jl. Raya Rungkut Madya No. 57-59 Surabaya	-7.33114	112.77576	9	f
+McDonald's	Jl Hayam Wuruk Jember no.40 Sempusari Kaliwates Jember	-8.18442	113.66592	9	f
+McDonald's	Jl. Raya Darmo No. 43, Surabaya	-7.28239	112.74068	9	f
+McDonald's	Jl Raya Pabean No. 6 Sedati Juanda Sidoardjo, Sidoarjo	-7.36900	112.76378	9	f
+McDonald's	Jl.Mayjend Sungkono 153,Sblh Taman Makam Pahlawan, Surabaya	-7.28872	112.70657	9	f
+McDonald's	Jl. Raya Mulyosari, Komplek Ruko Central Park, Surabaya	-7.26677	112.79635	9	f
+McDonald's	Middle Ring Road Pintu Barat Graha Family Surabaya	-7.28826	112.67883	9	f
+McDonald's	Kayu Tangan Malang, Jl. Brigjend Slamet Riadi No.1-3	-7.97472	112.62959	9	f
+McDonald's	Jl. Basuki Rachmat No. 21-23, Surabaya	-7.26418	112.74126	9	f
+McDonald's	Jl Raya Babatan No 640, Surabaya	-7.30982	112.67946	9	f
+McD Sudirman Madiun	Jalan Panglima Sudirman 79, Madiun	-7.63133	111.52346	9	f
+McDonald's	Jl. Sunandar Priyo Sudarmo No 11 Malang	-7.95637	112.64412	9	f
+McD Kayutangan	kayutangan pojok, Malang	-7.97462	112.62958	9	f
+McDonald's	Jl. Pemuda No.27-31 Surabaya	-7.26555	112.74911	9	f
+McDonald's	Jalan Pahlawan, Surabaya	-7.23581	112.73787	9	f
+McDonald's	Jl. Veteran No.1, Gresik	-7.17156	112.65366	9	f
+Mcdonald's Madiun	Jalan Panglima Sudirman No. 79-81, Kecamatan Taman	-7.63148	111.52335	7	f
+McDonald's	Jl. M.T. Haryono No. 115, Malang	-7.94685	112.61282	7	f
+McDonald's	Rest Area Km 726B, Gresik	-7.37580	112.55299	7	f
+Mcdonald's Arjosari	Jl. Raya Malang - Gempol, Blimbing	-7.92191	112.65253	7	f
+McDonald's	Jl. Rajawali, Kecamatan Krembangan	-7.23574	112.73466	7	f
+McDonald's	Jl Ir Dr H Soekarno, Kecamatan Sukolilo	-7.29517	112.78101	7	f
+McDonald's	Jl. Panglima Sudirman No 40 Kenayan, Kecamatan Tulungagung	-8.05691	111.90691	7	f
+Mcdonald's Brawijaya	Brawijaya, Kecamatan Kota	-7.81438	112.01270	7	f
+Mcdonald's Jebres Solo	Jl. Ir. Sutami No.93, Kecamatan Jebres	-7.56465	110.85667	7	f
+McDonald's	Jalan MT. Haryono, Lamongan	-7.11064	112.40536	7	f
+Mcdamcell	Tengginah, Bangkalan	-6.89384	112.91406	7	
+McDonald's	Jl Pahlawan, Surabaya	-7.24810	112.73789	6	f
+McDonald's	Jalan Kyai Haji Agus Salim 10-16, Malang	-7.98399	112.63215	6	f
+McDonald's	Jalan Basuki Rahmat Surabaya	-7.26422	112.67343	5	f
+McDonald's	Jalan Pahlawan	-7.45060	112.75377	5	f
+McD Margorejo	Jl. Margorejo, Surabaya	-7.27834	112.75600	5	f

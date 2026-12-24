@@ -1,0 +1,63 @@
+SMP Negeri 2 Tenggarang	Jl. Raya Situbondo No.96A, Bondowoso	-7.91092	113.84872	9	
+Salon Gadis 4	Jl. Raya Situbondo No.RT 11, Bondowoso	-7.90894	113.85205	9	
+De Prima Bondowoso	Perum De Prima Bondowoso,Sabillah 1	-7.90462	113.85251	9	
+Queen HP	Jl. Raya Situbondo No.223, Bondowoso	-7.90947	113.85115	9	
+Kopi Rakyat	Jl. Raya Situbondo No.42, Bondowoso	-7.91316	113.84418	9	c
+Bengkel Arifin	Jl. Raya Situbondo Gg depan SMA 1Tenggarang, Bondowoso	-7.91125	113.84718	9	
+SMAN 1 Tenggarang	Jl. Raya Situbondo, Bondowoso	-7.91160	113.84806	9	
+Masjid Al Fatah	Jl. Raya Situbondo, Bondowoso	-7.91116	113.84849	9	m
+Hunian Islami de Prima Bondowoso	Jl. Pejaten, Bondowoso	-7.90537	113.84322	8	
+Kursus Komputer Bondowoso	Jalan Raya Bondowoso 30	-7.91362	113.84328	8	
+Bkpsdm Bondowoso | Bondowoso	Jl. KH. Ashari 123 Bondowoso	-7.91435	113.84048	8	
+Warung Anak Santri	Jl. Raya Situbondo No.43, Bondowoso	-7.91306	113.84459	8	f
+Adi Jaya Cell	Jalan Raya Bondowoso	-7.91394	113.84148	8	
+HKS Dua Jagoan Mobil	Jl. Pejaten, Bondowoso	-7.90282	113.85121	8	
+Puskesmas Tenggarang	Jl. Raya Situbondo No.158, Bondowoso	-7.90909	113.85225	8	
+Yayasan Yatim Piatu Al-Fitroh	Kademangan Kulon, Bondowoso	-7.91436	113.84068	8	
+Hunian Islami De Prima Bondowoso	Bondowoso	-7.90435	113.85258	8	
+SEVEN GYM Bondowoso	jl. Raya situbondo, Bondowoso	-7.90820	113.85220	7	
+Masjid An Nur	Bondowoso	-7.91069	113.84271	7	m
+neTurmeric Software House	Taman Mutiara Blok G, Perumahan No.13, Bondowoso	-7.91043	113.84224	7	
+Meubel Raka Putra	Jl. Kopral Moerin Pejaten Sumber Ayu, Kecamatan Bondowoso	-7.90684	113.84258	7	
+Kantor Pos Tenggarang	Jalan Raya Situbondo 42, Bondowoso	-7.90931	113.85212	7	
+Warung Lalapan Lamongan	Raya Situbondo, Kecamatan Tenggarang	-7.90795	113.85455	7	f
+Bakso & Mie Ayam Pak Man	Raya Situbondo, Kecamatan Tenggarang	-7.90639	113.85703	7	f
+Masjid Al Mochtar, Tenggarang, Bondowoso	Jl. Raya Tenggarang, Bondowoso	-7.90956	113.85255	7	m
+Wisma DPRD Bondowoso	Tenggarang, Bondowoso	-7.91112	113.84938	7	
+Kantor Kecamatan Tenggarang	Tenggarang, Bondowoso	-7.90931	113.85186	7	
+Holistic Care Bondowoso	Jl. Kopral Moerin No.16, Bondowoso	-7.90853	113.84162	6	h
+Pesantren Nurul Khalil	Bondowoso	-7.91758	113.84089	6	
+Kantor Pos Tenggarang	Jalan Raya Situbondo 42, Bondowoso	-7.91191	113.84822	6	
+PAUD Kasih Bunda	Jl. Perikanan, Bondowoso	-7.91470	113.85266	6	
+Cahaya baru 2 wonosari bws	Jalan Raya Situbondo 2, Bondowoso	-7.90835	113.85239	6	
+Mie Galak 2 Cabang PBI Nangkaan	Jalan Raya Situbondo 215, Bondowoso	-7.90998	113.85018	6	f
+Kedai Mik Susu	Bondowoso	-7.91330	113.84392	5	f
+Fotocopy	Jl. Kironggo No. 2 - Tegalampel, Bondowoso	-7.90062	113.85268	5	
+Costum Di2n Accesories	" Lapak Omahan ", Bondowoso	-7.91760	113.84173	5	
+Murni pancing	jl.situbondo kec tenggarang, Bondowoso	-7.90681	113.85706	5	
+Belle Box Souvenir	Jalan Kopral Moerin, Pejaten, Kec. Bondowoso	-7.90433	113.84814	5	s
+SMP Islam Darul Ihsan	Pejaten, Bondowoso	-7.90861	113.84140	5	
+Lea Cafe	jln raya situbondo, tenggarang, Bondowoso	-7.90643	113.85722	5	f
+Lea Cafe	jln raya situbondo, tenggarang, Bondowoso	-7.90820	113.85220	5	f
+Makaroni Mang Ade Jember - Bondowoso	Tenggarang Pasar, Bondowoso	-7.90882	113.85241	5	f
+Perumahan Bondowoso	Bondowoso	-7.90454	113.85232	5	
+Polsek Tenggarang	Jl. Raya Situbondo, Bondowoso	-7.90924	113.85195	5	
+Madu + Kopi Petung Bondowoso	Bondowoso	-7.91063	113.84201	5	c
+Warung Anak Santri	jl.situbondo, Bondowoso	-7.90820	113.85220	5	
+Gedung DPRD	Bondowoso	-7.91171	113.84693	5	
+SMK Negeri 1 Bondowoso	Jalan KH Wachid Hasyim 41, Bondowoso	-7.90547	113.84495	5	
+Bondowoso Mountain	jl. pejaten, Bondowoso	-7.90528	113.84325	5	
+lumbung sayur bondowoso	Jl. Situbondo .Tenggarang, Bondowoso	-7.90820	113.85220	5	f
+TPQ Az Zahro' Kampung Haji	Bondowoso	-7.90692	113.85619	5	
+Nachila official	Jalan Raya Bondowoso, Bondowoso 68217, Indonesia	-7.91426	113.84011	5	f
+Badan Pusat Statistik Kab. Bondowoso	Jalan KH Asyari 17, Bondowoso	-7.91334	113.84102	5	
+Kantor Kementrian Agama	Jl. KH. Asyari No.125, Bondowoso	-7.91392	113.84069	4	
+Indomaret Tenggarang	Jl. Raya Situbondo, Bondowoso	-7.91000	113.85044	4	s
+RTQ El-Fataa	Jalan Pejaten, Bondowoso	-7.90595	113.84313	4	
+Bengkel AHAS Motor	Bondowoso	-7.91373	113.84299	4	
+Eny Cattering	Jl. Raya Situbondo No.209, Bondowoso	-7.91008	113.84998	3	
+Arme Garden	Bunduh RT 08, RW.03, Bondowoso	-7.91532	113.84245	3	
+Richa Pet Shop	Jl. Raya Situbondo No.9, RT.12/RW.4, Bondowoso	-7.90821	113.85292	3	
+Koperasi Simpan Pinjam Asri	Jalan Raya Situbondo 88, Bondowoso	-7.91215	113.84565	3	
+Tanian Lanjheng, Pejaten,Bondowoso	Bondowoso	-7.90513	113.84686	3	c
+Start Pro Store.id	PERUM TAMAN MUTIARA BLOK Y8, Bondowoso	-7.91101	113.84180	3	

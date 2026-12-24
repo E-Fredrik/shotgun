@@ -1,0 +1,55 @@
+Resto Pak SAM	Utara Telkom Uteran, Ruko PDS, Jl. Raya Ponorogo - Madiun	-7.72440	111.53396	9	f
+D'widjie Residence	Jl. Hasanudin, Madiun	-7.73617	111.52724	9	
+Alfamart	Jl. Raya Ponorogo - Madiun No.508, RT.20/RW.2	-7.72507	111.53371	9	s
+Rumah Makan Aisah	Jl. Raya Sareng, Madiun	-7.73513	111.53142	9	f
+SMAN 1 Geger	Jl. Raya Uteran No. 634, Sumberejo, Geger, Madiun	-7.72781	111.53259	9	
+Angkringan Shantika	Jl. N.H. Agus Salim No.78, RT.02/RW.02, Madiun	-7.73707	111.53066	9	c
+BLK-LN Berhasil Langgeng Kencana	Jl. Raya Ponorogo - Madiun, RT.20/RW.2	-7.72413	111.53394	9	
+Telkom Uteran	Jl. Sriti No.574, Madiun	-7.72466	111.53402	9	
+Toko Pertanian Kembar Jaya	Jl. Raya Ponorogo - Madiun No.581B, RT.19/RW.9	-7.72355	111.53386	8	
+DS Shop	Jl. Raya Ponorogo - Madiun No.Km.12, RT.08/RW.1	-7.73102	111.53232	8	
+Kantor Pos Uteran	Jalan Raya Ponorogo 341, Madiun Kabupaten	-7.72232	111.53442	8	
+SMA Muhammadiyah 2 Geger	JL. LAPANGAN UTARA, Madiun	-7.72287	111.53903	8	
+Cuci Mobil Motor Larasati	Jl. Raya Ponorogo, Madiun	-7.72854	111.53261	8	
+BENGKEL LAS ABADI Godongan Kidul	Jl. Raya Sareng, Madiun	-7.73540	111.53949	8	
+Mustika Dwi Rachma	Jl. Raya Kebonsari RT. 21 RW. 2 Karanganyar, Madiun	-7.72689	111.53280	8	
+SUSAN BAKERY & COOKIES	Jalan Kartini No. 399 RT. 007 RW. 002 Desa Slambur Kecamatan, Kabupaten Madiun	-7.73967	111.52975	8	f
+Indomaret Raya Purworejo	8f8daa4b05898da, Madiun	-7.72312	111.53422	8	s
+Perumahan Syariah Madiun Murah	Jl Sunan Ampel Ds Sumberejo Kec. Geger, Madiun	-7.72257	111.53297	8	
+Orchid Palace Madiun	Jalan Ponorogo-Madiun T/39	-7.73564	111.53097	7	
+LARIS JAYA Cellular Madiun	Ruko PDS, Jalan Raya Madiun - Ponorogo Ds. Purworejo Kec. Ge	-7.72445	111.53391	7	
+SPBU 54.631.03	Jl Soekarno-Hatta, Madiun	-7.72952	111.53193	7	
+Mie Ayam & Bakso Juwara Gajahmungkur	jln slambur -pasar sareng rt 01 rw 01 ds, Madiun	-7.73618	111.53368	7	f
+SAE Daging Sapi Segar	pasar pagotan, Madiun	-7.72952	111.53255	7	f
+SMPN 1 Geger	Jl. Raya Geger - Madiun	-7.72225	111.53431	7	
+Fiko_id	Jalan Raya Madiun-Ponorogo	-7.72375	111.53791	7	
+Rumah Makan Pojok Caesar 99	Jalan Raya Ponorogo - Madiun KM 14 Slambur	-7.73513	111.53142	7	f
+Pt.gsa Cab Madiun	Slambur-Geger-Madiun	-7.73160	111.53208	7	
+Pt Angkasa Wijaya Group	Jl Raya Madiun Ponorogo 99 Sumberejo Geger Madiun	-7.72952	111.53255	7	
+New Angkringan Kandang Balap	Jl. Raya Ponorogo No.Km.12, RT.08/RW.01, Madiun	-7.73077	111.53226	6	c
+Indomaret Slambur	Jl. Raya Ponorogo - Madiun	-7.73761	111.53049	5	s
+Larasati Wedding	Jalan Raya Ponorogo 569, Madiun Kabupaten	-7.72591	111.53332	5	
+Caesar 99	JL Raya Slambur, Km. 12, Madiun	-7.73235	111.53208	5	
+Ipank kendang Madiun	Jalan Manyar 28B, Madiun	-7.72943	111.53598	5	
+Herbal Madiun - Ponorogo	Jalan Raya Ponorogo 13, Madiun	-7.72165	111.53461	5	h
+Aneka Mesin UMKM	Jl.Raya Madiun-Ponorogo Utara SPBU Desa Sangen Kec. Geger ka	-7.72971	111.53287	5	
+Warunge Lia	Jl. Raya Ponorogo, RT.18/RW.09, Madiun	-7.72148	111.53439	5	f
+Angkringan Larasati	Jalan Raya Ponorogo No. 569 RT. 21 RW. 2 Karanganyar Karanga, Madiun	-7.72836	111.53270	5	c
+Larasati The Waroeng of Java	Madiun	-7.72852	111.53275	5	c
+Prima Duta Sejati PT	Jalan Raya Madiun - Ponorogo	-7.72739	111.53311	4	
+Seven 7 Gym	Madiun	-7.72380	111.53403	4	
+Bengkel inspirasi rudi	Madiun	-7.72069	111.53513	4	
+Ud. Almira Jaya Makmur	Madiun	-7.72407	111.52156	4	
+Qalestore Daster Kekinian	Pancanaka Orchid Residence, Madiun	-7.73506	111.53877	4	
+Angkringan Pak Dhe	Jl. Soekarno - Hatta No. 594 RT. 19 RW. 9 Karanganyar, Madiun	-7.72458	111.53362	4	c
+Dekorasi & Rias Pengantin LARASATI	Karanganyar, Madiun	-7.72132	111.53445	4	
+Pospol Sekelip	Jl. Raya Ponorogo, Madiun	-7.72671	111.53330	4	
+Toko Rengganis	Jl. Raya Ponorogo - Madiun, RT.06/RW.01	-7.73946	111.53028	4	s
+Qalestore Daster Kekinian	Pancanaka Orchid Residence, Madiun	-7.73626	111.52729	3	
+Kedai Runcit Nabila	Madiun	-7.72402	111.52077	3	
+MTS and MA Swasta Sabilith Thohirin	Madiun	-7.72540	111.52424	3	
+Yoga Sabe Property	Jl. N.H. Agus Salim No.112, Madiun	-7.73631	111.52726	3	
+SDN Purworejo 01	Madiun	-7.72085	111.53548	3	
+Lapangan Bumi Gajah Sakti FC	RT.07/RW.02, Madiun	-7.73136	111.52146	3	
+Ayam Bakar Mbak Indri	Jalan Raya Ponorogo, Madiun	-7.73423	111.53162	3	f
+Yayasan Al Karimah	Jalan KH Agus Salim, Madiun	-7.73569	111.52810	3	

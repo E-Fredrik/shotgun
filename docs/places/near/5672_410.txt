@@ -1,0 +1,55 @@
+SLB ABC TPA Sidomekar	JL. Pelita No.20, Jember	-8.21129	113.45096	9	
+Pg. Semboro	jl.Raya Semboro-Rejoagung SEMBORO, Jember	-8.20757	113.44364	9	
+Ceblong Motor	Jl. Melati No.9, Jember	-8.21436	113.44408	9	
+Tk Puspita Pgri Besuki Sidomekar	Besuki - Sidomekar, Jember	-8.21490	113.44306	9	
+Toko Elektronik Hikmah	Jl. Raya Semboro, Jember	-8.21021	113.44765	9	
+Siti Salon Spa	Jl Semboro, dsn Semboro Salakan Semboro lor Jember, utara je	-8.21166	113.44708	9	
+Mahkota Cell Semboro	Jalan Raya Semboro Umbulsari, Jember	-8.21505	113.44514	9	
+AJ's Pet Shop	Jl. Gajah Mada Desa No.8, Jember	-8.20994	113.44708	8	
+SMKN 8 Jember	Jalan Pelita 17, Jember	-8.21080	113.45071	8	
+Warung Garden Semboro	Jl. Raya Semboro No.86, RT.02/RW.14, Jember	-8.21279	113.44706	8	f
+Puskesmas Semboro	Jalan Pelita 17, Jember	-8.21080	113.45071	8	h
+Warung Mbak Jum	Jl. Anggrek Semboro Kidel, Jember	-8.21661	113.44092	8	f
+IGLO COMPUTER	Raden Patah St. No.1 Semboro, Jember	-8.21473	113.45667	8	
+Awanda Cell	Jl. Raya Semboro No.88, Jember	-8.20955	113.44743	8	
+Pelangi Cell	Jl. Raya Semboro No.70, Jember	-8.21098	113.44716	8	
+Tanti Hijab store	Jl. Bendo, Jember	-8.20781	113.45052	8	
+Apotik Azzahra	Jalan Raya Semboro 70, Jember	-8.21100	113.44723	7	h
+Irigasi Bondoyudo	Jember	-8.20889	113.44777	7	
+Toko Topi	Depan BRI Semboro, Jember	-8.21090	113.44766	7	
+Toko Bunda Collection	Jln Gajah Mada\nPertokoan Pasar Semboro\nBlok A10 Semboro, Jember	-8.21301	113.44563	7	
+Tk Puspita Pgri Besuki Sidomekar	Besuki - Sidomekar, Jember	-8.21138	113.44711	7	
+Pasar Semboro	Jember	-8.21062	113.44717	7	
+SMP Negeri 1 Semboro	Jl. Raya Semboro No.2, Jember	-8.20988	113.44768	7	
+Yayasan Al Hikmah Rifa'iyyah	Kerajan Wetan, Paleran, Umbulsari, Jember	-8.20515	113.44820	7	
+Pasar Krempyeng Semboro	Semboro, Jember	-8.21506	113.44505	7	f
+PAUD Ceria Semboro	Jl. Melati No.01, Jember	-8.21400	113.44385	7	
+Pasar Desa Semboro	Jember	-8.21062	113.44717	7	
+Balai Desa Semboro	Jember	-8.21448	113.44398	6	
+Lapangan Desa Semboro	Jember	-8.21400	113.44470	6	
+Asri Gorden Jember	Jl. Kamardikan, Beteng, Sidomekar, Semboro, Jember	-8.21025	113.44740	6	
+Masjid At Taqwa	Jl. Mawar No.15, Jember	-8.21896	113.44008	6	m
+Kopi Lodjie	Jember	-8.20851	113.44110	6	c
+Depot Gurame Sks	jl. raya semboro no. 122, Jember	-8.21386	113.44620	6	f
+Indomaret Semboro	Jl. Raya Semboro, Jember	-8.21230	113.44692	6	s
+Masjid Riyadhul Muttaqiin	Jalan Melati 39, Jember	-8.21745	113.44524	5	
+Plosok santri	Jalan Beringin 12, Jember	-8.20704	113.45132	5	
+Dokumenter FUDC V Pondok Djoyo	Pondok Djoyo - Semboro - Jember - Jawa Timur	-8.21138	113.44711	5	
+Upzis Lazisnu Umbulrejo	Umbulrejo, Umbulsari, Jember	-8.20515	113.44820	5	
+Kings Handsome Barbershop	Jalan Gajah Mada 22, Jember	-8.20105	113.44907	5	
+Pondok pesantren Miftahul ulum tampingan complong gelang	JL PTPN Xll GUNUNG GAMBIR, Jember	-8.21582	113.44730	5	
+Semboro	Jember	-8.21846	113.44726	5	
+Mushola Al Fattah	Jl Anggrek,rt3rw1, Jember	-8.21686	113.44283	5	m
+Bakso Kombet Semboro	Jl. Gajah Mada, Jember	-8.20662	113.44778	5	f
+Nayla Collection	Jl. Gajah Mada, Jember	-8.20546	113.44816	4	
+GPdI El-Shaddai Semboro	Jl.Pelita No.69, RT.2/RW.08, Jember	-8.21077	113.45223	4	m
+Abraham Abdiel Studios	Unnamed Road, Jember	-8.21073	113.45228	4	
+lia salon	Jl. Sunan Ampel, Jember	-8.21073	113.44593	4	
+Warung Pecel Semboro	Jember	-8.21246	113.44561	4	f
+Griya Cantik Naukila	Jl. Raya Semboro, Jember	-8.21748	113.44331	4	
+Nadiya crafts	Jl. Melati, Jember	-8.21370	113.44154	3	
+Depot Susu Segar P. Ahmad	Jalan PB. Sudirman 90, Jember	-8.21242	113.44717	3	c
+Namiyah Mom and Baby Care	Jalan gunung Wilis No.53, RT.03/RW.13, Jember	-8.21102	113.44916	3	h
+Warung Rujak Bu RABUN	Jember	-8.21245	113.44572	3	f
+Bakso Fakta	Jember	-8.20916	113.44761	3	f
+Apotek Arrohmah	Jl. Raya Semboro No.88, Jember	-8.20995	113.44711	3	h

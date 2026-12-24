@@ -1,0 +1,17 @@
+Sholeh Cell	Jl. Raya Sidodadi No.501, Bojonegoro	-7.21721	111.92835	8	
+Anggrek Cell	Jalan Raya Sidodadi, Bojonegoro	-7.21103	111.92502	7	s
+Yasalam	Ngadiluhur, Bojonegoro	-7.21588	111.93576	7	
+Mie Ayam Ghofur Kedaton	Kedaton, Bojonegoro	-7.20486	111.93168	7	f
+Lapangan Ngadiluhur	Bojonegoro	-7.21235	111.93520	6	
+Lapangan Folly Desa Ngadiluhur	Jl. Cemp. No.16, Bojonegoro	-7.21261	111.93594	6	
+Rudi Dental Laboratory ( Rdl ) Bojonegoro	Bojonegoro	-7.21586	111.93587	6	
+Falahiyah Islamic Elementary School	Jl. Raya Sidodadi No.501, Bojonegoro	-7.21679	111.92926	6	
+SDN Kedaton 2	Jalan Raya, Bojonegoro	-7.20105	111.92626	6	
+MTS Ar-Raudloh	Jalan Raya Kedaton, Bojonegoro	-7.21061	111.92493	5	
+Kendal sidodadi	Jl. Raya Sidodadi, Bojonegoro	-7.21166	111.92567	5	f
+balai desa kabunan	Jl. Manggis No. 366, Balen, Bojonegoro	-7.20051	111.93791	4	
+Kantor Desa Ngadiluhur	Jl. Cemp. No.168, RT.05/RW.3, Bojonegoro	-7.21386	111.93585	4	
+Madrasah Diniyah Sabilul Rohman	Ngadiluhur, Balen, Bojonegoro	-7.21417	111.93465	4	
+TK Dharma Wanita Kedaton	Jl. Raya Kedaton No.91, RT.12, Bojonegoro	-7.20065	111.92673	3	
+SDN Ngadiluhur 1	Bojonegoro	-7.21477	111.93453	3	
+Konsultan Rumah Sakit dan Klinik	Jl. Martosentono, RT.06/RW.01, Bojonegoro	-7.20141	111.93053	3	

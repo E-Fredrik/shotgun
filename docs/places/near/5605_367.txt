@@ -1,0 +1,20 @@
+Kantor Kecamatan Sukorame	Jalan Raya Sukorame, Lamongan	-7.34501	112.11182	9	
+Pasar Raya Sukorame	Jl. Raya Sukorame - Kedungadem No.15, Lamongan	-7.34410	112.11002	9	s
+Bri Unit Sukorame	Jl. Bluluk-Sukorame, Lamongan	-7.34421	112.11220	9	a
+Oke Cell	Jl. Raya Sukorame - Kedungadem, RT.03/RW.01, Lamongan	-7.34589	112.11379	9	
+Warkop Khotok Sukorame	Jl. Bluluk-Sukorame, Lamongan	-7.34300	112.11320	8	c
+Waniroso Bakso and Mie Ayam	Terminal sukorame jln raya, Lamongan	-7.34527	112.11128	8	f
+JF Coffee	Jl. Bluluk-Sukorame No.RT03, RW.01, Lamongan	-7.34330	112.11294	8	c
+SMP Ahmad Yani Sukorame	Desa Sukorame Kecamatan Lamongan	-7.34712	112.11572	8	
+Warong Barokah	Stand Pasar Jl. Raya Sukorame - Kedungadem No.10, Lamongan	-7.34460	112.11181	8	f
+MA Maarif 14	Jalan Bluluk, Lamongan	-7.34234	112.11445	8	
+Masjid Baitulrohman Dsn Paluombo Ds Kedungkumpul Kec Sukorame Kab Lamo		-7.35372	112.10233	7	m
+Pasar Pahing Sukorame Lamongan	Pasar Pahing Sukorame, Lamongan	-7.34446	112.11098	7	
+Kios Sor Ringin Terminal Sukorame	Sukorame, Lamongan	-7.34460	112.11174	7	f
+Mie Ayam Gondrong Sukorame	Lamongan	-7.34912	112.11865	7	f
+Sukorame Bangkit	Sukorame, Lamongan	-7.34506	112.11182	5	
+Terminal Sukorame	Lamongan	-7.34508	112.11220	5	
+Warung Lesehan Slamet	Lamongan	-7.34655	112.11488	4	f
+Masjid Nurul Iman	Jl. Raya Sukorame - Kedungadem No.19, Lamongan	-7.34531	112.11115	4	m
+SDN Kedungkumpul 1	Kedungkumpul	-7.35547	112.10374	4	
+Masjid At-Taqwa	Lamongan	-7.34401	112.10976	3	m

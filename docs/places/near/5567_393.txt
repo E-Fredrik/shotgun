@@ -1,0 +1,7 @@
+Aida Bakery	Jl raya ngrandu dukuh krajan kec. kauman kab. Ponorogo	-7.87213	111.35283	8	f
+mml_furniture	Ponorogo	-7.87267	111.34436	8	
+SMKN 1 Badegan	Jl. Suyudono No.1, Ponorogo	-7.87666	111.34222	7	
+SPBU Karangwaluh Badegan Ponorogo	Ponorogo	-7.87000	111.34683	7	
+Toko Sembako Mbak Wiwin	Unnamed Road, Nogo, Karang Waluh, Kec. Sampung, Kabupaten Po	-7.87229	111.34940	6	f
+Asiva Kedai Ayam Bkar	Bringin, Ponorogo	-7.86055	111.34554	5	f
+RA Darul Falah	Jl. Wilis, Ponorogo	-7.86408	111.35905	4	

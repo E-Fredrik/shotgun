@@ -1,0 +1,21 @@
+Lesehan MQ	Dsn. Krajan, Desa, RT.01/RW.04, Banyuwangi	-8.29937	114.02955	9	f
+SMP Negeri 3 Glenmore	Jln. RS Bhakti Husada Krikilan, Banyuwangi	-8.29631	114.03171	9	
+Akademi Kesehatan Rustida	Jl. RSU Bakti Husada Glenmore, Banyuwangi	-8.29729	114.03018	9	
+Balai Desa Tegalharjo	Jl RSU Bhakti Husada Glenmore, Banyuwangi	-8.30000	114.02917	9	
+Stikes Rustida Banyuwangi	Jl. RSU. Bhakti Husada Krikilan - Glenmore, Banyuwangi	-8.29729	114.03018	9	
+Rumah Sakit Bhakti Husada Krikilan	Jl. rs Bhakti Husada No.11, Banyuwangi	-8.29488	114.02898	9	h
+SD Negeri 3 Tegalharjo	Dusun Sidodadi, RT.3/RW.2, Banyuwangi	-8.28962	114.03523	8	
+Naga Svarna Cafe	Jl. Merapi, Banyuwangi	-8.29799	114.03079	8	c
+Pondok Pesantren BPUI Minhajut Thullab	Jl. RSU Bhakti Husada Krikilan, Banyuwangi	-8.29538	114.03062	8	
+Sman Glenmore	JL. RS BHAKTI HUSADA, Banyuwangi	-8.29490	114.03059	8	
+RSU Bhakti Husada Krikilan	Jalan Bhakti Husada 5, Banyuwangi	-8.29900	114.02995	8	
+EO WARAS Sumber rejeki	Banyuwangi	-8.29452	114.02744	7	
+SEBLAK PRASMANAN Neng Shakila	dsn krajan rt 3 rw 5 tegalhrjo glenmore banyuwangi, Kecamatan Glenmore	-8.29608	114.02953	7	f
+Kali Baru (vattendrag i Indonesien, lat -8,30, long 114,03)	Banyuwangi	-8.30000	114.03334	7	
+Stasiun Krikilan	Krikilan, Tegalharjo, Banyuwangi	-8.29611	114.02962	7	
+Zain Cell	Jl. rs Bhakti Husada, Banyuwangi	-8.29657	114.03003	7	
+Senior High School 1 Glenmore	Jalan RS. Bhakti Husada Krikilan - Glenmore, Banyuwangi	-8.29894	114.02998	5	
+sky farm glenmore	Unnamed Road, Banyuwangi	-8.29507	114.02711	4	
+SD Negeri 6 Tegalharjo	Banyuwangi	-8.28346	114.02032	4	
+samod adventure	jln.rsu bahkti husada, Banyuwangi	-8.29469	114.02892	3	
+Krikilan	Jl. Jember No.34, Banyuwangi	-8.29899	114.02425	3	

@@ -1,0 +1,6 @@
+BMT NU Jawa Timur	Jalan Raya, Sumenep	-6.99757	113.96179	9	a
+Az-Zahra Cafe	Jl. Raya Gapura, Sumenep	-6.99792	113.96109	9	c
+Yayasan Mambaul Ulum	Gapura Barat Madura, Sumenep	-6.99952	113.96018	8	
+Pantai Keris	Pantai Keris, Sumenep	-6.98507	113.96668	7	
+SPB Mitrades	Jalan Raya Gapura 23, Sumenep	-6.99763	113.96037	6	g
+Balai Desa Gapura Tengah	Jl. Raya Gapura No.66, Sumenep	-6.99815	113.96209	4	

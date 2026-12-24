@@ -1,0 +1,20 @@
+MIN 2 Jember	Jember	-8.29213	113.51407	9	
+SMP Negeri 1 Balung	Jl. Puger, Jember	-8.28796	113.51964	9	
+CakPije	Jl.Anggrek No.94 Jambearum - Puger - Jember	-8.29874	113.50124	9	s
+Rumah Makan Podomoro	Jl. Puger No.45, Jember	-8.28891	113.51987	8	f
+Kayukayuku Indonesia	Dusun Krajan, Jember	-8.28693	113.51759	8	
+Warung Kopi Bu Sulis	Jl. Puger, Jember	-8.29002	113.51819	8	f
+Jember Java Bead	Jl. Raden Patah No.01/13, Jember	-8.29063	113.51501	8	
+Fikri Handycrafts Shop	Jl. Kenanga, RT.001/RW.015, Jember	-8.29054	113.51388	8	
+Kursus Komputer Puger	Jalan Puger 18, Jember	-8.29945	113.50478	8	
+MTs Negeri 10 Jember	Jember	-8.29199	113.51352	6	
+Faza Store	Kamaran, Jember	-8.29494	113.51907	6	
+Samira Ali Wisata Jember	Jember	-8.28117	113.50900	6	
+kayu_sepuh_nusantara	Jember	-8.28108	113.50925	5	
+Masjid Al Kautsar	Jember	-8.28499	113.51838	5	m
+Fitri V3 Salon	Jl, Puger. Jambearum, Puger - Jember. Jawatimur	-8.29874	113.50124	5	
+Bakso brengos milik pak tuki bakso	Tutul Kel., Balung, Jember, Indonesia	-8.28108	113.50925	5	f
+Balai Desa Tutul	Jember	-8.28533	113.51902	5	
+Uptd Satdik Sdn Ampel 02	Jl. Puger No.247, Jember	-8.29813	113.50642	5	
+Masjid Baiturrohim	Jl. Kenanga, Jember	-8.29036	113.51383	4	m
+Arfani Baby Spa	Unnamed Road, Jember	-8.28784	113.51837	4	h

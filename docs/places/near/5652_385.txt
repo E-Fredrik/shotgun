@@ -1,0 +1,17 @@
+Ayam Bakar Wong Solo	Jalan Raya Sedarum, Kramat, Sedarum, Kec. Nguling, Pasuruan	-7.71573	113.05107	9	f
+Sobirin Comp	Sedarum sambing, Pasuruan	-7.71583	113.05659	9	s
+Alaey Cell	Jl. Raya Ki Ageng Gribig, Pasuruan	-7.71598	113.05865	9	
+Warung Fadilah	Jalan Raya, Pasuruan	-7.71579	113.05569	9	f
+PT Cisangkan	Jl. Raya Sedarum No.8A, RW.km.19, Pasuruan	-7.71576	113.05341	8	
+SPBU Probolinggo	Pasuruan	-7.71528	113.04418	8	g
+Kabupaten probolinggo	Jl raya probolinggo-pasuruan	-7.71601	113.05860	7	
+SPBU Sedarum-Nguling	sedarum, Pasuruan	-7.71567	113.04497	7	g
+Masjid Baiturrohim	Pasuruan	-7.71966	113.04147	7	m
+MI Roudlotul Ulum Dangdis	Pasuruan	-7.71972	113.04114	7	
+Gudang Mangga RK fruit Pasuruan-Jawa Timur	Sudimulyo,Nguling,Pasuruan	-7.70633	113.04987	7	c
+Jembatan Timbang Sedarum	jembatan timbang sedarum, Pasuruan Kabupaten	-7.71561	113.05885	7	
+Pom Bensin Sedarum	Jl. Iswahyudi Raya, Pasuruan	-7.71564	113.05657	6	g
+Rawon Nguling, Pasuruan	Jl. Raya Nguling, Pasuruan - Jawa Timur	-7.71562	113.04733	5	f
+RM Sedarum Asri	Jalan Raya Nguling 12, Pasuruan Kabupaten	-7.71512	113.04148	5	f
+Warung Makan Santai	Pasuruan	-7.71638	113.05146	4	f
+Cafe Suki SPBU Grati Pasuruan	Grati Pasuruan	-7.71616	113.04739	3	c

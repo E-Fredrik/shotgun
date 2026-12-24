@@ -1,0 +1,11 @@
+Bank BJB KCP Sidoarjo	Jalan Pahlawan 15, Sidoarjo	-7.38416	112.72868	9	a
+bank bjb	Jl. Pahlawan No.1, Sidoarjo	-7.44980	112.70881	9	a
+Bank BJB Kantor Wilayah V	Jalan HR Muhammad 22, Surabaya	-7.28594	112.70013	7	a
+Bank BJB Cabang Kucing Surabaya	Jl. Raya Darmo No.112, Surabaya	-7.29140	112.73863	7	a
+Bank BJB Kantor Cabang Surabaya	Jl. Raya Darmo No.112, Surabaya	-7.29140	112.73873	7	a
+Es Buah Berkah Jaya (Bjb) Perempatan Sulang	Rembang	-6.80949	111.38035	6	f
+Bank BJB KCP Gateway	Ruko Gateway, Jl. Raya Waru Blk. B No.9, Sidoarjo	-7.36827	112.72872	6	a
+The Caterpillar BJBR	Bee Jay Bakau Resort, Probolinggo	-7.73682	113.22429	6	c
+Ekowisata Bakau BJBR	Probolinggo	-7.75999	113.21387	5	
+Ekowisata Bakau BJBR	Probolinggo	-7.73395	113.22253	5	
+ATM bank bjb	Jl. Perak Timur No.52B, Surabaya	-7.22953	112.72992	5	a

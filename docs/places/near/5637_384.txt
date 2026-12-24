@@ -1,0 +1,9 @@
+masjid baiturrahman lawatan	Jl. MI plus MDT. Annidhomiyah rt5 rw9, Pasuruan	-7.68977	112.74007	9	m
+masjid darussalam kalirejo	Unnamed Road, Pasuruan	-7.69845	112.74436	9	m
+Warung Soto Ibu Hamilah	Jalan Raya Sukorejo RT01 RW01, Pasuruan	-7.68695	112.74253	9	f
+TemalTemil	Desa Candibinangun, Bangil	-7.68598	112.75629	6	f
+Tape Singkong Madulegi	jasem, Pasuruan	-7.68720	112.74476	5	f
+masjid Darul Mustaqim	Pasuruan	-7.68676	112.74838	5	m
+Masjid Baitussalam	Karang Poh Kalirejo, Pasuruan	-7.69514	112.74026	5	m
+Masjid Al Fuqoro	Karang Panas, Kalirejo	-7.69358	112.74648	4	m
+Farm Pratama	Pasuruan	-7.68334	112.75114	3	

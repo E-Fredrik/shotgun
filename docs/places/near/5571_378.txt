@@ -1,0 +1,45 @@
+Pabrik Gula Poerwodadie	Pabrik Gula Poerwodadie, Magetan	-7.56993	111.42202	9	
+Ayam Panggang Bu Setu	Jl. Karyausaha, Dusun Krajan Ds.Gandu, RT.07/RW.01, Magetan	-7.56269	111.42915	9	f
+Kampus SDIT Al Ikhlas Mantren	Mantren Tengah, Magetan	-7.57837	111.42474	9	
+Momoy Variasi Motor	Jl. Maospati - Solo, RT.03/RW.02, Magetan	-7.57074	111.42376	9	
+Ayam Panggang Miroso	Jl. Karya Usaha, RT. 08 RW. 01, Dusun Gandu Desa, Magetan	-7.56211	111.42957	9	f
+Polsek Karangrejo	Jl. Raya Maospati - Ngawi No.47, Magetan	-7.56870	111.42413	9	
+Pasar Manisrejo	Jl. Raya Glodog, Magetan	-7.56717	111.42422	9	f
+Katering Bu Eddi	Jalan Rajawali Desa Sambirembe, Karangrejo, Kabupaten Mageta	-7.57000	111.42828	8	
+Morodadi Computer	Jl. Grabahan - Barat, RT.05/RW.01, Magetan	-7.56071	111.43887	8	
+Bengkel Las dan Konstruksi Susilo	Jl. Karya Bhakti, RT.02/RW.02, Magetan	-7.56923	111.42435	8	
+Warkop Melati 09	Deket sekolahan sd, RT./RW/RW.05/01, Magetan	-7.56005	111.43825	8	c
+Toko Alat Tulis Mentari	Jl. Raya Maospati - Ngawi Desa No.41, Magetan	-7.56388	111.42500	8	s
+Kali Temenggungan	Magetan	-7.57230	111.42261	7	
+Depot Mie Ayam Wonogiri	Jalan Diponegoro, Magetan	-7.56950	111.42036	7	f
+Bank BRI Cs_0811342428 unit karangrejo	Jl raya maospati, Magetan	-7.56409	111.42662	7	a
+Gereja Katolik St. Yosef Karangrejo - Magetan	Jln Raya Patihan, Karangrejo , Magetan	-7.56090	111.43816	7	m
+Plafon PVC Magetan	Ds. Pelem Kec. Karangrejo, Magetan, Indonesia	-7.56480	111.42464	7	
+Nur Rachman Playgroup, TK & Daycare	RT.09/RW.03, Magetan	-7.57689	111.42493	7	
+Ayam Panggang bu Suryani	Gandu, Karangrejo - Magetan	-7.56217	111.42948	7	
+Siter Agrowisata dan Edukasi PG Purwodadi	Glodok, Karangrejo, Magetan	-7.57031	111.42358	7	
+Kantor Desa Gondang	RT.04/RW.01, Magetan	-7.57802	111.43370	6	
+Ayam Panggang BU BARI	kg tok pulau mk padang hang, Magetan	-7.56197	111.42898	6	f
+Praktek Drg. Martono	Maospati, Magetan	-7.57937	111.42454	5	h
+Alfatih Garden	Patihan, RT. 006, RW. 002, Karangrejo Magetan	-7.56990	111.42373	5	
+Puskesmas Lama Karangrejo	Magetan	-7.56903	111.42406	5	
+Puskesmas Karangrejo Magetan	Jalan Raya Maospati-Ngawi 13, Magetan	-7.56250	111.42490	5	h
+Alfatih Garden	Patihan, RT. 006, RW. 002, Karangrejo Magetan	-7.56249	111.42914	5	
+Sulthan Grosir Magetan Madiun	Jalan Raya Maospati-Ngawi, Magetan	-7.56709	111.42410	5	
+Lapangan Manisrejo	Manisrejo, Karangrejo, Magetan	-7.56836	111.42053	5	
+Pemakaman Umum Desa Pelem	Magetan	-7.57266	111.42014	5	
+Perusahaan Umum Bulog	Jalan Raya Ngawi 1, Magetan	-7.57138	111.42406	5	f
+Masjid Baitur Rohman	Patihan, Karangrejo, Magetan	-7.56149	111.43239	5	m
+Manisrejo Kel	Jalan Raya Glodok-Kendal, Magetan	-7.56940	111.42008	5	
+Masjid Al Fatah	Manisrejo, Magetan	-7.56389	111.42484	5	m
+Lapangan Desa Sempol	Magetan	-7.57893	111.43985	4	
+Masjid Nurul Huda	Unnamed Road, Magetan	-7.56109	111.43414	4	m
+SMA Negeri 1 Sukomoro	Jalan Raya Bulu-Jatiroco 1, Tuban	-7.56342	111.42461	4	
+DZAKY Speedo Magetan	Desa gondang Rt. 002 Rw. 001 no 78, Magetan	-7.57611	111.43446	4	
+Kursus Mengemudi Private	Jl. A.Yani, Magetan	-7.56736	111.42284	4	
+BJ Yula Cage	8f8d81b1649b218, Magetan	-7.56274	111.43022	4	s
+Warung Kopi Wifi Yu Sukini	Magetan	-7.56418	111.42602	3	c
+Ayam Panggang Gandu Mbak Lastri	Jalan Karyausaha, RT.07/RW.01, Magetan	-7.56230	111.42919	3	f
+Rizky Jaya AC Mobil	Jl. Raya Maospati - Ngawi No.25, Magetan	-7.56015	111.42550	3	
+Masjid Baiturrohman PG.Purwodadi	Jl. Diponegoro, Magetan	-7.56950	111.42203	3	m
+MscFurindo	Magetan	-7.56276	111.42476	3	

@@ -1,0 +1,91 @@
+SMAN 1 Cluring	Benculuk, Banyuwangi	-8.43680	114.22334	9	
+Sego Tempong Mbak Har	Jl Banyuwangi, Purwosari, Benculuk, Cluring, Kabupaten Banyu	-8.43589	114.22684	9	f
+Warung Nasi Tempong Mbak Har	Jl. Banyuwangi	-8.43256	114.22877	9	f
+Bintang Mur Baut	Jl Banyuwangi, Krajan Depan SDN 1 No.71	-8.42909	114.23050	9	
+Bengkel Wahyu Mandiri	Jl. Raya Sraten Benculuk, Banyuwangi	-8.42736	114.23131	9	
+Klinik Al hana Benculuk	benculuk, Banyuwangi	-8.43201	114.23042	9	h
+seserahan banyuwangi	Jl. Grajagan No.13, Banyuwangi	-8.43524	114.22651	9	
+Nasi Goreng Bang Ali Benculuk	Banyuwangi	-8.43263	114.22906	9	f
+Maju Jaya Building Material Store	Jalan Raya No.58, Banyuwangi	-8.43339	114.22749	9	
+Mushola Al Abror	Jl. Lestari Kebonsari, Banyuwangi	-8.42682	114.23160	9	m
+Sdn 2 Benculuk	Jalan Raya Sraten, Banyuwangi	-8.42453	114.23439	9	
+Sego Sambel Al-Mughni	Jalan Raya Sraten 3, Banyuwangi	-8.43870	114.22975	9	f
+Moica Cafe	Jl. Banyuwangi	-8.43402	114.22311	8	c
+Klinik Amour	Jl. Banyuwangi No.77	-8.43397	114.22295	8	
+Pertamini Benculuk	Jl. Grajagan No.38, Banyuwangi	-8.43611	114.22688	8	g
+Gada Cell	Jl. Jendral Basuki Rahmad, Banyuwangi	-8.43453	114.22622	8	
+Vemci Store	Jl. Banyuwangi No.23	-8.43459	114.22511	8	
+De Djawatan	Purwosari, Benculuk, Kec. Cluring, Kabupaten Banyuwangi	-8.43719	114.22360	8	
+G & Jo Salon	Jalan Raya Benculuk 25, Banyuwangi	-8.43085	114.22947	8	
+Asmara Motor	Jalan Grajagan 98, Banyuwangi	-8.42485	114.23492	8	
+Madrasah Ibtidaiyah Muhammadiyah 1 Gambiran	JL. Gembolo, RT. 006/03, Gambiran, Banyuwangi	-8.42447	114.23495	8	
+De Djawatan Forest	Desa Benculuk, Kecamatan Cluring, Banyuwangi	-8.42442	114.23487	8	
+SD Islam Puspa Bangsa	Jalan Sempu, RT. 003/04, Banyuwangi	-8.42472	114.23519	8	
+Puskesmas Benculuk	Jalan Raya Sraten 71, Banyuwangi	-8.42487	114.23489	8	
+SD Negeri 02 Wringin Agung	Jalan Raya Genteng, Gambiran, Benculuk, Banyuwangi	-8.42472	114.23438	8	
+Counter Pojokan	Jl. Banyuwangi No.88	-8.43394	114.22672	8	
+Puskesmas Benculuk	Jl. Banyuwangi No.71	-8.42911	114.23050	8	h
+Rujak Soto Mbok Mbret	Depan Gedung Silva, Banyuwangi	-8.43344	114.22105	8	f
+Polsek Cluring	Jl. Banyuwangi No.60	-8.42564	114.23183	8	
+Indomaret Benculuk	Jl. Banyuwangi No.55	-8.43308	114.22835	7	s
+photo bayi banyuwangi	Jl. Suseno 2 Krajan RT 02 RW 02 Tampo Cluring, Banyuwangi	-8.43837	114.23149	7	
+Kantor Pos Benculuk	Jl. Banyuwangi	-8.43240	114.22916	7	
+Kantor Desa Benculuk	Jalan Raya Benculuk 56, Banyuwangi	-8.42524	114.23196	7	
+Masjid Al-Falah Tapansari	Jalan Raya Sraten, Banyuwangi	-8.42361	114.23652	7	m
+Eza Birdfarm	Desa Benculuk TK. Tunas Rimba Perhutani, Banyuwangi	-8.43718	114.22883	7	
+Salwa Furnicraft	RT.01/RW.03, Banyuwangi	-8.43306	114.22295	7	
+Banyuwangi Motor II Benculuk	Jl. Banyuwangi No.146, RT.02/RW.03	-8.43420	114.22420	7	
+Durian Merah Banyuwangi	No.82 Cluring, Jalan Banyuwangi - Jember, Benculuk, Cluring	-8.43332	114.22270	7	
+Primagama	Jl. Banyuwangi	-8.43238	114.22115	7	
+Pengacara Banyuwangi HAD & Partner Advokat Kantor Hukum	Jl. Banyuwangi No.102	-8.43045	114.23029	7	
+Jawatan Perhutani	Purwosari, Banyuwangi	-8.43310	114.22662	7	
+Kali Mangkon	Banyuwangi	-8.43639	114.23112	7	
+Masjid At-Taqwa	Jl. Banyuwangi	-8.43315	114.22057	7	m
+Benculuk City	Banyuwangi	-8.43161	114.22601	7	f
+Banyuwangi Mulia	Jl. Banyuwangi-Jember No.82, Benculuk - Cluring	-8.43362	114.22186	7	
+Rth Pahlawan Benculuk	Balai Desa Benculuk, Banyuwangi	-8.42452	114.23190	7	
+Warung Bakso Bang Roni Benculuk	Benculuk, Banyuwangi	-8.43513	114.22620	7	f
+Masjid Jami Al-Falah	Banyuwangi	-8.43427	114.22610	6	m
+Rahayu Elektronik Toko	Jalan Raya Sraten 63, Banyuwangi	-8.42438	114.23444	6	
+Banyuwangi Motor UD	Jalan Raya Benculuk 146, Banyuwangi	-8.43391	114.23982	6	
+Sma Negeri 1 Cluring, Banyuwangi	Jl. H. Huzaini - Benculuk, Banyuwangi	-8.43346	114.23717	6	
+Aurora Audio	jl. Raya Banyuwangi Jember No.23 Kebonsari Benculuk	-8.42442	114.23487	6	
+SAMSAT Benculuk	Jalan Jendral Basuki Rahmad, Banyuwangi	-8.43614	114.22712	6	
+Bintang Wangi Tour & Travel	Jalan Pancursari, Banyuwangi	-8.43284	114.23583	6	
+Yashasii travel	Jalan Raya Benculuk 2, Banyuwangi	-8.42442	114.23487	6	
+GP ANSOR Ranting Benculuk	Benculuk Kel., Cluring, Banyuwangi, Indonesia	-8.42442	114.23487	6	
+Stylle Advertising	SD Negeri 1 Benculuk, Jalan Basuki Rahmat 75, Banyuwangi	-8.42485	114.23374	6	
+Jawatan, Secret Park	Banyuwangi	-8.42736	114.23136	5	
+Kedai Kita BWI	Banyuwangi	-8.42442	114.23487	5	f
+ATM Bank BCA Indomaret Benculuk	Jl. Banyuwangi No.55	-8.43310	114.22839	5	a
+Rahmat Mesin	Jl Raya Srono~Benculuk,desa Sraten, Banyuwangi	-8.43346	114.23717	5	
+Dejawatan	Jl. Banyuwangi No.55, Purwosari, Benculuk, Cluring, Kabupate	-8.43418	114.22421	5	
+Warung Pojok de Djawatan	Banyuwangi	-8.43196	114.22478	5	c
+Oriflame SPO 1871 Pratiwi C	Jl. Banyuwangi	-8.43275	114.23238	5	
+BPR Nusamba Genteng PT	Jalan Raya Rogojampi 32, Banyuwangi	-8.43394	114.22717	5	a
+Apotek Cluring Raya, Cluring	Jalan Raya Sraten 38, Banyuwangi	-8.42443	114.23463	5	h
+Tk Tunas Rimba	Jl. Grajagan No.42, Banyuwangi	-8.43613	114.22689	5	
+Masjid Al Hikmah Kebonsari	Banyuwangi	-8.42753	114.23264	4	m
+Bank BRI UNIT Benculuk	Jl. Banyuwangi No.14	-8.43435	114.22531	4	a
+Warung Kopi Mbok Marianah	Pertigaan Lampu merah benculuk, Banyuwangi	-8.43547	114.22659	4	c
+Indah Motor Benculuk	Jl. Banyuwangi No.49	-8.43313	114.22819	4	
+Banyuwangi Fried Chicken	Banyuwangi	-8.43441	114.22456	4	f
+G & Jo Salon & Spa	Jl. Banyuwangi No.25	-8.43258	114.22906	4	
+De Kost Kita	Banyuwangi	-8.43149	114.22874	4	
+Sawirigading benculuk	Banyuwangi	-8.43455	114.22558	4	
+Warung Sedap	Jl. Banyuwangi No.57	-8.43412	114.22349	4	f
+Nusantara Gakkou	Desa Benculuk, Kec.Cluring, Banyuwangi	-8.43032	114.23035	4	
+Percetakan ant printing	Banyuwangi	-8.42744	114.23887	4	
+Rusli Effendi	Jl. Raya Benculuk-Banyuwangi No.15	-8.43218	114.22948	4	
+Onsky photography	Rt 003 rw 003, Banyuwangi	-8.42148	114.22758	4	
+Sawerigading. PT	Jalan Raya Benculuk 21, Banyuwangi	-8.42392	114.23448	4	
+Pendopo Semar Nusantara	Banyuwangi	-8.43914	114.23190	4	
+Lampu merah Benculuk	Banyuwangi	-8.43443	114.22603	4	
+MI Nurul Ath-Har	Jalan Madrasah, Banyuwangi	-8.42574	114.23737	4	
+Kredit dan Cash Motor Honda di Banyuwangi	Banyuwangi	-8.43474	114.22552	3	
+Masjid Lembaga Dakwah Islam Indonesia	Jalan Plosorejo Tampo, Bangorejo, Benculuk, Banyuwangi	-8.42592	114.23195	3	m
+Langen Sedyo Utomo	Dsn Kepatihan, Banyuwangi	-8.42409	114.23409	3	
+SD Negeri 03 Kradenan	Jalan Tegalrejo, RT. 003/05, Banyuwangi	-8.42410	114.23409	3	
+Nemsongo Studioart	Jl. Lestari Kebonsari No.002/003, Banyuwangi	-8.42652	114.23804	3	
+99 Jaya 2	Jl. Jember, Banyuwangi	-8.43457	114.22581	3	
+PT Aurora Group Indonesia	Jl. Banyuwangi No.23	-8.42463	114.23428	3	

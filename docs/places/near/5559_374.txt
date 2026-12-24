@@ -1,0 +1,7 @@
+Warung Mz Joko	Baan, Manisharjo, Ngrambe, Ngawi	-7.48937	111.19036	8	c
+Warung Kopi	kopenan sarimulyo, Ngawi	-7.48866	111.18003	8	c
+Warung Mbak Anik	Unnamed Road, Jawa	-7.48023	111.18394	7	f
+Abadi Jaya perkasa	srikaton, Rt:002, Rw: 004 , kelurahan: manisharjo, Kecamatan, Ngawi	-7.49300	111.18948	6	
+Kantor Desa Sumbersari	Sumbersari, Sine, Jawa	-7.49418	111.18342	5	
+SDN Sumbersari 1	Ngawi	-7.49121	111.18175	5	
+Agen Nasa Ngawi	Sedran Rt.01,Rw.01,Des.Manisharjo,Kec.Ngrambe,Kab.Ngawi	-7.48268	111.19562	5	

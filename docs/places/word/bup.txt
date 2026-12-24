@@ -1,0 +1,65 @@
+Kantor Bupati Mojokerto	Jl. Ahmad Yani No.16, Mojokerto	-7.46362	112.43367	9	
+Kantor Bupati Tulungagung	Jl. Ahmad Yani Timur, Tulungagung	-8.06617	111.90289	9	
+Kantor Bupati Gresik	Jalan Dr Wahidin Sudirohusodo 245, Gresik	-7.17083	112.59973	9	
+Kantor Bupati Nganjuk	Jl. Basuki Rahmat No.1, Nganjuk	-7.60236	111.90180	9	
+Kantor Bupati Rembang	Jalan Pangeran Diponegoro 90, Rembang	-6.70340	111.34255	9	
+Diantara Alun-alun & Kantor Bupati Jember	Jalan Sudarman 69, Jember	-8.16983	113.70213	9	
+Rumah Dinas Wakil Bupati Rembang	Jl. Dr. Sutomo 16 Rembang	-6.70692	111.34449	9	
+Kantor Bupati Probolinggo Kraksaan	Probolinggo	-7.76198	113.41608	9	
+Rumah Dinas Wakil Bupati Blora	Jl. Pemuda No.15a, Blora	-6.96940	111.41561	9	
+Kantor Bupati Malang	Jalan Merdeka Timur 3-5, Malang	-7.98409	112.63367	9	
+Kantor Bupati Sampang	Jl. Jamaluddin, Sampang	-7.18801	113.23776	9	
+Rumah Dinas Bupati Bojonegoro	Jalan Mas Tumapel, Bojonegoro	-7.14873	111.88207	9	
+Kantor Bupati Bojonegoro	Jl. Mas Tumapel, Bojonegoro	-7.15020	111.88142	9	
+Kantor Bupati Jombang	JL. K.H. Wahid Hasyim No.137, Jombang	-7.55163	112.23617	9	
+Kantor Bupati Trenggalek	Jl. Pemuda No.1, Trenggalek	-8.04890	111.71065	9	
+Kantor Bupati Banyuwangi	Jalan Jenderal Ahmad Yani 100, Banyuwangi	-8.22119	114.36816	9	
+Kantor Bupati Tuban	Jalan Kartini 2, Tuban	-6.89705	112.06496	8	
+Bupatie Wash	Jl. K.H. Mansyur, Sumenep	-7.01203	113.87278	8	
+Kantor Bupati Sragen	Jl. Sukowati No.255, Sragen	-7.42637	111.02340	8	
+Pringgitan Rumah Dinas Bupati Ponorogo	Jl. Aloon-Aloon Utara, Ponorogo	-7.86757	111.46236	8	
+Buper Pleseran Tawangmangu	Nglurah, Karanganyar	-7.66410	111.13945	8	
+Kantor Bupati Jembrana	Jalan Suropati 1, Jembrana	-8.35755	114.63705	8	
+Kantor Bupati Sidoarjo	Jl. Ahmad Yani No.1, Sidoarjo	-7.44741	112.71813	8	
+Kantor Bupati Madiun	Jl. Alun Alun Barat, Madiun	-7.54011	111.65233	8	
+Rumah Dinas Bupati Lamongan	Jl. Lamongrejo No.36, Lamongan	-7.11956	112.41626	8	
+Pendopo Bupati Bangkalan	Jl. Letnan Abdullah 1 No.1, Bangkalan	-7.03079	112.75028	8	
+Kantor Bupati Wonogiri	Alun-alun wonogiri	-7.81537	110.92579	8	
+Buper_pleseran	Tawangmangu, Karanganyar	-7.62510	111.08649	8	
+Kantor Bupati Karanganyar	Jl. Lawu No.385, Karanganyar	-7.59578	110.93987	8	
+Rumah Dinas Bupati Rembang	Jl. Gatot Subroto No.08, Rembang	-6.70753	111.35016	8	
+Rumah Dinas Wakil Bupati Lamongan	Jl. Achmad Yani No.65, Lamongan	-7.11959	112.41525	8	
+Kantor Bupati Lumajang	Jalan Alun‐Alun Utara 7, Lumajang	-8.13425	113.22507	8	
+Rumah Dinas Wakil Bupati Sragen	Jl. Sukowati No.160, Sragen	-7.42906	111.01418	7	
+Kantor Bupati Sragen	Jalan Raya Sukowati No. 255, Sragen	-7.42992	111.00854	7	
+Planet Ban Bupati Ismail Kauman	Jl. Bupati Ismail No 42, Pandean, Kauman,Kec. Ngoro, Kabupaten Jombang	-7.69215	112.27097	7	
+D'buper Glagah Arum	Desa Kandangtepus, Kecamatan Senduro	-8.04795	113.06132	7	
+Kantor Bupati Pamekasan	Jl. Kabupaten No. 107, Pamekasan	-7.15701	113.47201	7	
+Kantor Bupati Malang	Jl. Panji, Malang Kabupaten	-8.14160	112.57101	7	
+Rumah Dinas Bupati Sampang	Madura, Jalan Diponegoro 9d, Sampang	-7.18983	113.24004	7	
+Kantor Bupati Blitar	Jl. Kusuma Bangsa No.60, Blitar	-8.12944	112.21344	7	
+Kantor Bupati Kediri	Jl. Soekarno Hatta No.1, Kediri Kabupaten	-7.80998	112.04118	7	
+Pendopo Rumah Dinas Bupati Karanganyar	Jalan Lawu, Karanganyar	-7.59644	110.95061	7	
+Rumah Dinas Bupati Sumenep	Jl. Jendral Sudirman, Sumenep	-7.00731	113.86302	7	
+Curah Bupekol		-7.80611	114.30445	7	
+Dinas Wakil Bupati	Sampang, Kecamatan Sampang	-7.19665	113.25037	7	
+Rumah Dinas Bupati Sragen	Jl. Sumonegoro No.1, Sragen	-7.42380	111.02881	7	
+Lapor Bupati Pati	Jalan R A Kartini 1A, Pati	-6.75128	111.03826	7	
+Kantor Bupati Ponorogo	Jl. Aloon-Aloon Utara No.9, Ponorogo	-7.86997	111.46277	7	
+Rumah Dinas Wakil Bupati Bojonegoro	Jl. Panglima Sudirman No.53-71, Bojonegoro	-7.15202	111.87821	6	
+Bupega Fanpage	Jalan Dungkek Desa Bunpenang Kecamatan Dungkek, Sumenep	-6.97261	114.07368	6	
+Pendopo Bupati Blitar	Blitar	-8.10000	112.14999	6	
+Pendopo Bupati Blitar	Blitar	-8.09568	112.16620	6	
+Rumah Dinas Bupati Ngawi	Jl. Yos Sidarso No.8, Ngawi	-7.39988	111.44552	6	
+Buper Pramuka Raden Ranu Kusumo	Jalan, Sragen	-7.36791	110.90831	6	
+Kantor Bupati Kediri	Jalan Sukarno Hatta 1, Kediri	-7.80861	112.03249	5	
+Pendopo Rumdin Bupati	Karanganyar, Surakarta	-7.59017	110.93649	5	
+Rumah Dinas Bupati Mojokerto	Magersari Gg. VIII No.15, Mojokerto	-7.46259	112.43410	5	
+Makam Bupati Juwana	Makam Bupati Juana, Jl. Mangkudipuro	-6.71529	111.13977	5	
+Rumah Dinas Wakil Bupati Jombang	Jalan Kh. Wahid Hasyim, Jombang	-7.54598	112.23672	5	
+Rumah Dinas Bupati Situbondo	Jl. Kartini No.19, Situbondo	-7.70878	114.00532	5	
+Kantor Bupati Probolinggo	Jalan Raya Dringu 901, Probolinggo	-7.76534	113.24286	5	
+Gedung Sanggar Budaya (Rumdin Bupati)	Kutoharjo, Rembang	-6.70585	111.34263	5	
+Rumah Dinas Bupati Probolinggo	Jl. Ahmad Yani No.23, Probolinggo Kota	-7.74541	113.21606	5	
+Kantor Bupati Bojonegoro	Jalan Tumapel 1, Surabaya	-7.28231	112.74178	5	
+Kantor Bupati Pemerintah Kabupaten Banyuwangi	Jalan A Yani 15, Banyuwangi	-8.43782	114.18089	5	

@@ -1,0 +1,9 @@
+MA Muhammadiyah Bandar	DS. BANDAR KEC. BANDAR, Pacitan	-7.99419	111.26326	9	
+Bank BRI Unit Bandar Pacitan	Jl. Raya Bandar, Pacitan	-7.99548	111.26409	9	a
+Gunung Gede	Pacitan	-7.98112	111.27362	8	
+Gunung Jambon	Pacitan	-7.98306	111.26305	7	
+Smkn Bandar	RAYA BANDAR - PACITAN	-7.99720	111.26360	7	
+Lapangan Bandar Kecamatan Bandar	Pacitan	-7.99675	111.26440	7	
+Kantor Kecamatan Bandar	Pacitan	-7.99466	111.26405	6	
+Laverpool Cafe	Jalan Raya Bandar 18, Pacitan	-7.99510	111.26360	5	f
+SMP Negeri 1	Jalan Bandar 1, Pacitan	-7.99888	111.26492	4	

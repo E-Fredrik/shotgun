@@ -1,0 +1,4 @@
+SDN Petapan 2	Jalan Raya Suramadu, Bangkalan	-7.10774	112.80187	8	
+Pemerintah Desa Soket Laok	Soket Laok, Tragah Kab.Bangkalan	-7.10957	112.81467	7	
+Alang Alang	Tragah	-7.11314	112.80760	5	f
+Masjid Jamik Darus Salam	Bangkalan	-7.10971	112.80726	5	m

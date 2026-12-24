@@ -1,0 +1,71 @@
+LBB Primagama Candi	Perum taman candi loka blok BB, No.04, Sidoarjo	-7.49450	112.71914	9	
+LBB Ilmiah	Jalan Perum Griya Krian Residence 11, Sidoarjo	-7.42958	112.58289	9	
+LBB Teknos Genius	Jl. Imam Bonjol No.36, Nganjuk	-7.61324	111.90595	9	
+LBB SSC Pusat Surabaya	Jl. Kaca Piring No.8, Surabaya	-7.25988	112.75062	9	
+LBB al-Quran Cahaya Qurani Surabaya	Ruko Puri Regency, Puri Jambangan Baru III, Surabaya	-7.31994	112.71684	9	
+LBB Bina Siswa -Sidoarjo	Jalan Perum Istana Mentari E1/36, Sidoarjo	-7.43944	112.68623	9	
+LBB BSC Malang	Kendalsari Gg. 1 No.20a, Malang Kota	-7.94572	112.62491	9	
+LBB SSC Trenggalek	Jl. Rng. Ronggowarsito No.8, Trenggalek	-8.05474	111.71553	9	
+LBB Airlangga	Perum griya persada asri blok PD 05, Sidoarjo	-7.45911	112.67756	9	
+LBB Extra	Jl. Griyo Mapan Sentosa AE No.12, Sidoarjo	-7.36330	112.76685	9	
+PT.LBBS Distributor Semen Gresik	Jalan Ahmad Yani 2, Surabaya	-7.11947	112.41337	9	
+LBB Taman Pintar Tuban	Jl. Latsari I No.25, Tuban	-6.89230	112.04488	9	
+LBB KSM Waru	Ruko Delta Fortuna No.19, Sidoarjo	-7.36316	112.74417	9	
+LBB Eduvisi Pusat	Keputih, Galaxi Bumi Permai No.5 Blok B5, Surabaya	-7.29320	112.78433	9	
+LBB Avogadro	Jl. Simolawang I No.32, Surabaya	-7.23596	112.75362	8	
+LBB Gama Cendikia	JALAN NONGKO KEREP RT 11 RW 4 GRESIK	-7.05416	112.57439	8	
+LBB Smart Junior Ngancar	Unnamed Rd, Ngancar	-7.95399	112.16991	8	
+LBB Rumah Cerdas	Jl. Gebang Kidul No.64, Surabaya	-7.28279	112.78821	8	
+LBB Sains	Jl. Kalidami No.40, Surabaya	-7.27509	112.76443	8	
+Pusat Privat Ngaji Surabaya (LBB PPNAS)	Jl. Lumumba Dalam I No.III no.40, Surabaya	-7.29897	112.74152	8	
+LBB High Surabaya College	Perum Pd Sedati Asri Bl A/7, Sidoarjo	-7.38550	112.76044	8	
+LBB L.I.F	Lembaga Bimbingan Belajar Delta, Jalan Jenggolo III 36, Sidoarjo	-7.44882	112.72986	8	
+Lbb Andi Utomo	Jalan Mojoagung 4, Jombang	-7.56464	112.34087	8	
+LBB GCC	Jl. Pemuda No.57, Rembang	-6.71763	111.34517	8	
+Lbb Ransi Operation	Jl, RT.01/RW.03, Trenggalek	-8.30425	111.58309	8	
+Lbb Nurina	Jl. Kebonsari Tengah No.19, Surabaya	-7.33002	112.71168	8	
+LBB Universal Quotient	Jl. Yos Sudarso No.49, Nganjuk	-7.60776	111.90527	8	
+LBB Bimantara Ponorogo	Jalan Mayjen. Soetoyo 47, Ponorogo	-7.84569	111.48706	8	
+LBB Platinum	No Jl. Mojo Arum I No.63, Surabaya	-7.26688	112.77447	8	
+LBB Beta	Jalan Awikoen Madya Selatan 1, Gresik	-7.17933	112.64578	8	
+lbbssc	Jalan Semeru 26, Jember	-8.17534	113.72054	7	
+Lbb Afc Kalak Kalikejambon Tembelang	Desa Kalikejambon Kec.Tembelang Kab. Jombang	-7.50760	112.25075	7	
+PT. LBBS Probolinggo	Jl. Raya Dringu 88, Probolinggo, East Java	-7.77301	113.25822	7	
+LBBS Distributor Semen Gresik	Raya Dringu 88, Probolinggo	-7.77301	113.25822	7	
+LBB Pelita Bangsa	Jalan Gentengan Barat 4, Tulungagung	-8.10855	112.01173	7	
+LBB BEST Kediri	Jalan Kawi 44, Kediri	-7.80379	112.00280	7	
+Lbb Smart Kanigoro	Kanigoro, Kecamatan Kras	-7.95848	111.98820	7	
+LBB PMA Sumenep	jl. jaksa agung suprapto no.14 pajagalan, Kecamatan Kota Sumenep	-7.01029	113.86297	7	
+LBB Basic English Study	Jl. Raya Jongbiru No.284, Kediri Kabupaten	-7.78753	112.01101	7	
+Lbb Ba Smart	Dsn. Jabon Des. Tanjungkalang Kec. Ngronggot, Nganjuk	-7.67748	112.06164	7	
+LBB Pointer	Jalan Kyai Muksin 4, Lumajang	-8.13309	113.21976	7	
+LBB Himalaya Jombang	Jalan Adityawarman 27, Jombang	-7.55039	112.23853	7	
+lbb Cordova SMART ATK-PRINT Tumpang	Jl. Raya Bokor, Malang Kabupaten	-8.00287	112.76160	7	
+Supercamp Lbb-Eic & Music	Jalan Tambak Beras 3, Jombang	-7.52577	112.23400	7	
+LBB De Champion Bimbel Les Privat	Jalan Dr Wahidin 120B, Sidoarjo	-7.46140	112.72263	7	
+Lbb Sigma Center	Jalan Wonorejo Selatan I iv/123, Surabaya	-7.31592	112.79890	7	
+Lbb Epsilon Menganti	Jl. Raya Boteng No.1, Gresik	-7.27069	112.56705	7	
+Lbb Smart World	Ruko Sentra Niaga, Jl. Citra Garden RE-11, Sidoarjo	-7.43765	112.70056	7	
+LBB MIPA Optima Sidoarjo	Jalan Gading Fajar 7, Sidoarjo	-7.46292	112.70228	6	
+LBB Immanuel	Jl. Puncak Malino No.24, Malang Kota	-7.96478	112.60149	6	
+LBB Titian Mandiri	Jalan Danau Toba F/34, Malang	-7.98024	112.65736	6	
+LBB Master Education	Gg. Masjid, RT.3/RW.1, Kediri Kabupaten	-7.81788	112.05119	6	
+LBB EPSILON Cabang Lidah Kulon Surabaya	Jalan Lidah Kulon III 20, Surabaya	-7.30509	112.65892	6	
+LBB Smart Eksakta	Jalan Terusan Candi Mendut 17F, Malang Kota	-7.94051	112.62759	6	
+Lbb Frans	perumahan istana mentari b 4 no 22, Sidoarjo	-7.43973	112.68755	6	
+LBB RUANG WARNA Kediri	Jl. Bimo no 358 Bedrek Utara Ds. Grogol, Kediri	-7.74494	111.97231	6	
+LBB Expert Plus	Jalan Wisma Permai X 16, Surabaya	-7.28930	112.79719	6	
+LBB Bright	Klayatan I/25A, Malang	-8.00530	112.61613	6	
+LBB Melati Indonesia	Jalan Blok E3 1, Sidoarjo	-7.45389	112.71999	5	
+LBB BEST Pusat	Jalan Kawi 47, Kediri	-7.80522	112.00236	5	
+LBB Bes	Jalan Rungkut Lor RL I C/22, Sidoarjo	-7.44417	112.72086	5	
+LBB Innes Kediri	Jln. Banjaran I Gg. Baru No. 4 Kediri 64124	-7.81961	112.02821	5	
+LBB Hybrid Berbasis Multiintelegensi Insan Adzkia	Jl. Semanggi Bar. No.8, Malang	-7.94571	112.61664	5	
+LBB Master Private & Group	Jalan Puncak Permata Sengkaling 12, Malang	-7.92349	112.57549	5	
+LBB Piramida	Jln. Panglima Sudirman 40, Tulungagung	-8.06784	111.90742	5	
+Lbb alifah prima	jln asmoro,dsn mbodo pulurejo ngoro jombang	-7.62396	112.23794	5	
+LBB Privat Govinda	Jalan Wisma Lidah Kulon 25, Surabaya	-7.30724	112.65363	5	
+lbb_edu	Kavling Silir Silir B-17, Dukuhtengah, Kec. Buduran, Sidoarjo	-7.43312	112.69415	5	
+lbb_edu	Kavling Silir Silir B-17, Dukuhtengah, Kec. Buduran, Sidoarjo	-7.42475	112.72215	5	
+Les Privat Surabaya | LBB Mediagama	Jl. Ahmad Yani No.88, Surabaya	-7.31996	112.73158	5	
+LBB Smart Prima Qualita	Jl. Jend. S.Parman V No.20, Sidoarjo	-7.36214	112.72771	5	

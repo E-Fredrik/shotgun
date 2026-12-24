@@ -1,0 +1,18 @@
+Warung_KurmaAsih	Jalan Kurma Asih, Perancak, Negara	-8.40411	114.60960	9	f
+Lesehan Taman Pesisir Perancak	Desa Pernacak, Jembrana	-8.40245	114.60679	9	f
+Lesehan Taman Ujung Perancak	Desa Perancak, Jembrana	-8.40227	114.60539	9	f
+Lesehan Muara Indah	Jln ujung, Perancak	-8.40240	114.60568	9	f
+Warung Mama Andien	Jalan Krisna, Perancak, Negara	-8.40091	114.61176	9	f
+Warung Be Pasih Perancak	Banjar mekarsari, Perancak	-8.40235	114.60741	9	f
+Desa Perancak	Negara	-8.40208	114.60969	7	
+Desa Perancak	Negara	-8.40297	114.61790	7	
+Muara Prancak	Negara	-8.40236	114.60693	7	
+Pantai Perancak	Jalan Perancak, Negara	-8.40188	114.60480	7	
+Pantai Perancak, Negara - Bali	Perancak, Jembrana	-8.40586	114.61500	7	
+Tunjung Sari	Jalan Mekarsari, Perancak	-8.40295	114.60545	6	
+Pura Perancak	Perancak Jembrana	-8.40123	114.61108	6	m
+Kantor Perbekel Desa Perancak	Jalan Perancak, Jembrana	-8.40211	114.61639	5	
+Lesehan Ikan Bakar Ujung Perancak	Perancak	-8.40238	114.60825	5	f
+SD Negeri 1 Perancak	Perancak	-8.40343	114.61987	4	
+Warung Dansu	Jl. Sawang, Perancak	-8.40317	114.61955	4	f
+Tulus Mart	Sirkuit Perancak, Jl	-8.40314	114.61942	3	s

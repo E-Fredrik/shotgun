@@ -1,0 +1,7 @@
+Waroeng Sumringah 2	7.6508, 112.6878, Perum Jalan Batumas Chandra Asri No.1A, Pasuruan	-7.65082	112.68761	9	f
+Semar Sumringah	Jalan Kolursari 71, Pasuruan Kabupaten	-7.60685	112.78162	9	c
+Semar Sumringah	Jalan Kolursari 71, Pasuruan Kabupaten	-7.60772	112.78061	9	c
+Warung Sumringah Lalapan Sambel Gendeng	Jl. Raya Sumberberas No.182, Banyuwangi	-8.47510	114.31477	9	f
+Prajegan Sumringah	desa prajegan kecamatan sukorejo kabupaten ponorogo	-7.81572	111.37561	8	
+Waroeng Sumringah	Durensewu, Pasuruan	-7.67799	112.69028	5	f
+BUMDesa Sumringah Desa Prajegan	Prajegan Kel., Sukorejo, Ponorogo, Indonesia, Ponogoro	-7.79588	111.41949	5	

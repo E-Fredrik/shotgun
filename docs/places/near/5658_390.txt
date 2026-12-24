@@ -1,0 +1,4 @@
+bp	Jalan Tol Rembang-Pasuruan, Kabupaten Probolinggo	-7.80913	113.17114	9	g
+YPTQ Fatchussalam Probolinggo	Jalan Desa Muneng Kidul 9, Probolinggo	-7.80193	113.17937	9	
+SPBU BP-AKR Rest Area KM 833B	Rest Area Km 833b Tol Pasuruan-Probolinggo Aum Kerep, Pohsan, Kabupaten Probolinggo	-7.80945	113.17175	8	g
+Kopi Gud	Jalan Raya Sukapura 300, Probolinggo	-7.80070	113.16016	7	f

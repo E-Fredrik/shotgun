@@ -1,0 +1,15 @@
+SRC Toko Bu Isti	Unnamed Road, Kediri Kabupaten	-7.93226	111.98593	9	s
+Wisata Kampung Lele	Jalan Puspowarno, RT.01/RW.04, Kediri Kabupaten	-7.92057	111.98265	9	f
+Mita Salon	Krajan, Jl. Dusun, RT.02/RW.01, Kediri Kabupaten	-7.92773	111.98010	9	
+Bengkel P. SIS	Jl. Balai Desa Tales, RT.01/RW.05, Kediri Kabupaten	-7.92639	111.98249	8	
+Semi CompCell	Jl. Gudang Pabrik No.35, Kediri Kabupaten	-7.92822	111.98182	7	
+PT. ASTERIX INOVASI TEKNOLOGI	jalan gudang PG ngadirejo ke timur RT01 RW02 dusun Karanglo , Kecamatan Ngadiluwih	-7.92852	111.98231	7	
+Pondok Pesantren Dzul Bayan	Desa Tales Dusun Cakruk RT 01 RW 04, Kecamatan Ngadiluwih	-7.92068	111.98223	7	
+Kampung Lele	Tales Cakruk, Kediri	-7.92031	111.98266	7	f
+Warung Pak Senet	Desa Tales, Jawa	-7.92983	111.98005	6	f
+Lesbilcop Cafe	Karanglo Jl. Gudang Pabrik, RT.01/RW.04, Kediri Kabupaten	-7.93052	111.98733	6	c
+SR12 Herbal and Skincare	Karanglo, RT.01/RW.03, Jawa	-7.92761	111.98542	6	
+Masjid Al-Ikhlas Tales Setono Ngadiluwih	Kediri Kabupaten	-7.93464	111.98733	5	m
+SDN Slumbung Kediri	Jl. Tugu, Kediri	-7.92532	111.99953	5	
+Liya Laundry	Jl. Masjid Annur No.220, Kediri Kabupaten	-7.92642	111.98057	4	
+Warung Buah Ton	Kediri Kabupaten	-7.92541	111.98277	4	c

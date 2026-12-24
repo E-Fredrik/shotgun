@@ -1,0 +1,885 @@
+Hotel Pelangi	Jl. Merdeka Selatan No.3, Malang Kota	-7.98356	112.62981	9	
+Pelita Hati School	Jalan Karimata 66, Jember	-8.17532	113.71851	9	
+Kantor Pelayanan Pajak Pratama Malang Utara	Jl. Jaksa Agung Suprapto No.29-31, Malang	-7.97063	112.63153	9	
+Politeknik Pelayaran Surabaya	Jl. Gunung Anyar Lor No.1, Surabaya	-7.34303	112.79484	9	
+Pusat Pendidikan dan Pelatihan Darul Quran Mojokerto	Gg. Kemuning No.16, Mojokerto Kota	-7.45333	112.44861	9	
+SMK Pelayaran Hang Tuah Kediri	Jl. Tembus Timur GOR Joyoboyo, Kel. Banjarmlati, Kec. Mojoro, Kediri	-7.83285	111.99677	9	
+Pelangi Ceria Day Care	Jl. Kawi No.42, Blitar	-8.06982	112.06862	9	
+Pelindo Place Office Tower	Jalan Perak Barat 494B, Surabaya	-7.20597	112.73450	9	
+Kantor Pelayanan Pajak Pratama Malang Selatan	Jl. Merdeka Utara No.3, Malang Kota	-7.98161	112.63121	9	
+Galeri UPT Pelatihan Koperasi dan UKM Provinsi Jawa Timur	Jl. Ki Ageng Gribig, Malang Kota	-7.98183	112.67347	9	
+Bhadra Pelangi	Unnamed Road, Kediri	-7.83273	112.04082	9	
+Penginapan Pelangi	Jalan Raya Solo 13, Madiun	-7.62641	111.50007	9	
+Pelangi Bunda Bakery	Jl. Pinang Desa, RT.02/RW.19, Lumajang	-8.13538	113.21294	9	f
+PT Pelindo Terminal Petikemas	Jl. Perak Timur No.478, Surabaya	-7.20632	112.73438	9	
+Yayasan Pelita Umat	Jalan Sultan Syahrir 14, Probolinggo	-7.75450	113.20951	9	
+Pelangi Preschool and Kindergarten	Jl. Cinde Baru. Tgh No.11, Mojokerto Kota	-7.47816	112.42212	9	
+Ahass 1305 Pelita Motor Kediri	Jl. Ahmad Dahlan No.154a, Kediri Kota	-7.79328	112.00097	9	
+Kantor Pelayanan Pajak Probolinggo	Jalan Mastrip, Probolinggo	-7.77419	113.21355	9	
+Kerang and Seafood Pelabuhan	Jl. komodor Yos Sudarso No.57, Pasuruan	-7.63458	112.91589	9	f
+GKIN Pelita Kasih	Jl. Simpang Grindulu No.3, Malang Kota	-7.96802	112.64574	9	m
+Kantor Pelayanan Pajak Pratama	Jl. Kenari No.118, Blitar	-8.12553	112.15760	9	
+Toko Pelangi	Jl. Merdeka No.75, Blitar Kota	-8.09932	112.16615	9	
+SMK Pelayaran Muhammadiyah Tuban	Jl. HOS Cokroaminoto Gg. Dondong No.23, Tuban	-6.90702	112.06887	9	
+Satuan Pelayanan Administrasi SIM 1440 Polres Blora	Jl. Agil Kusumadya, Blora	-6.96676	111.40993	9	
+Kantor Pelayanan Pajak Pratama Jombang	Jl. Prof. Dr. Nurcholish Madjid No. 1, Cangkringrandu, Perak	-7.54379	112.21775	9	
+Pelita Kasih Christian School	Jalan Wolter Monginsidi 4, Malang	-7.83180	112.69322	9	
+UPT Pelabuhan Perikanan Pantai Bulu	Jl. Raya Semarang - Tuban No.Km 45	-6.77101	111.72532	9	
+Mal Pelayanan Publik (MPP) Kabupaten Jembrana	Jl. Udayana No.16, Jembrana	-8.35663	114.61887	9	
+Pasar Pelayanan Publik	Dusun Krajan, Genteng Kulon, Kabupaten Banyuwangi,Jawa Timur	-8.36402	114.15463	9	
+Pelindo Marine	Pelindo Place Office Tower, Jalan Perak Timur 478, Surabaya	-7.20925	112.72620	9	
+Pelangi Mart	Krajan, RT.018/RW.005, Malang Kabupaten	-8.30001	112.48753	9	f
+Kantor Pelayanan Pajak Pratama Jombang	Jl. Prof. Dr. Nurcholish Madjid No. 1, Cangkringrandu, Perak	-7.55850	112.20294	9	
+Paud Pelita Kasih Bangsa Papua & SD Terang Kasih Bangsa Papua	Kampung Koya Koso, Sagu Dua, Jayapura Kota	-7.30391	112.80789	9	
+Pelumas Oli Pertamina - PT Indrayasa Lube Perkasa	Jalan Simo Tambaan II 68, Surabaya	-7.26373	112.70461	9	
+New Pelabuhan Seafood and Chinese Food Restaurant	Jl. Raya Kendangsari No.67, Surabaya	-7.32253	112.74518	9	f
+Mall Pelayanan Publik	Magetan, Jawa Timur, Indonesia	-7.65371	111.32883	9	
+Hotel Pelangi Dua	Jalan Simpang Gajayana 575, Malang	-7.94652	112.60828	9	
+Pelangi Rak Display	Jl. Kertajaya No.75, Surabaya	-7.27794	112.75478	9	
+SD Teologi Kristen Pelangi Kristus	Jalan Jemur Andayani XXII 4, Surabaya	-7.33116	112.73533	9	
+Sekolah Pelita Permai	Jalan Dukuh Kuwukan No.11, Surabaya	-7.27206	112.66420	9	
+Pelita Cetak Offset Sablon	Jl. Kampar No.38 B, Madiun	-7.64311	111.52152	9	
+Kantor Pelayanan Pajak Pratama Bangkalan	Jalan Soekarno Hatta 1, Bangkalan	-7.04190	112.73861	9	
+Kantor Pengawasan dan Pelayanan Bea dan Cukai Tipe Madya Pabean A Pasu	Jl. Rembang Industri Raya No.1, Pasuruan	-7.60672	112.82452	9	
+PG-TK Pelangi Ceria	Jl. Delta Pelangi 3 No.2, Sidoarjo	-7.35967	112.74219	9	
+Pasar Pelita Jember	Jalan Jayanegara, Jember	-8.17705	113.68558	9	
+PT Pelangi Artha Anugrah	Central Business Kahuripan Nirwana Monroe No. 26, Jl. Kahuri, Sidoarjo	-7.43299	112.69296	9	
+Pelayanan Perizinan Terpadu	Jl. Pahlawan No.116, Surabaya	-7.24436	112.73862	9	
+Pelihara Ikan	Jl. Letjen Sutoyo No.102, Malang Kota	-7.95863	112.63772	9	
+Pelangi Berkah Sumberayu	Jalan Raya Sumberayu 169, Banyuwangi	-8.47129	114.31509	9	
+Balai Standardisasi dan Pelayanan Jasa Industri Surabaya	Jalan Jagir Wonokromo 360, Surabaya	-7.30652	112.75967	9	
+Pelita Kasih	Jalan Borobudur 17d, Malang	-7.93684	112.63973	9	
+SMK Pelayaran Kristen Tuban	Jalan Letda Sucipto 1, Tuban	-6.88692	112.02940	9	
+RS Pelengkap Medical Center	Jl. IR. H. Juanda No.3, Jombang	-7.54881	112.23547	9	h
+Fakultas Vokasi Pelayaran	Jalan Arief Rahman Hakim 150, Surabaya	-7.29297	112.79501	9	
+SDN 02 Pelem Kertosono	Gotong Royong No. 5, Mojokerto	-7.47546	112.43533	9	
+Pelayanan Paspor Kantor Imigrasi Tanjung Perak	Lenmarc Mall Lt LG, Surabaya	-7.28565	112.68098	9	
+Kolam Renang Hanif Tirta Pelangi	Jl. Notoyudo No.254, Magetan	-7.59954	111.44474	9	
+Kantor Pelayanan Pajak Pratama Jombang	Jl. Prof. Dr. Nurcholish Madjid No. 1, Cangkringrandu, Perak	-7.53805	112.24709	9	
+Optik Pelangi Pati	Jl. Kiai Saleh No.38, Pati	-6.74961	111.03773	9	
+Kantor Pelayanan Pajak Pratama Sidoarjo Barat	Gelora Delta, Jalan Lingkar Barat, Sidoarjo	-7.44382	112.70542	9	
+Pelita Kasih Mulia	Jl. Sidoyoso I No.5, Surabaya	-7.23874	112.75864	9	
+Kantor Pengawasan dan Pelayanan Bea Cukai TMP C	Jl. Kalimantan, Jember	-8.16544	113.71237	9	
+Balai Besar Pelatihan Pertanian Ketindan	Jl. Ketindan No. 1, Malang	-7.83025	112.69028	9	
+Kantor Pelayanan Imigrasi Pamekasan	Jl. Raya Panglegur No.14, Pamekasan	-7.19692	113.47182	9	
+Kantor Pelayanan Pajak Pratama Sidoarjo Utara	Jalan Pahlawan 55, Sidoarjo	-7.45002	112.70840	9	
+Saung Kafe Warna Warni Pelangi	Jl. Lempung Mulyo No.9, Surabaya	-7.26397	112.67419	9	f
+Balai Pelatihan Vokasi dan Produktivitas Sidoarjo	Jalan Kebraon Indah Permai 1/2, Sidoarjo	-7.50641	112.65733	9	
+Warkop Mas Candra Pelangwot	Lamongan	-6.98541	112.28101	9	c
+Laundry Pelangi UPN	Jl. Raya No.18, Surabaya	-7.33249	112.79037	9	
+Kantor Unit Penyelenggara Pelabuhan Ketapang Syahbandar Ketapang	Jl. Jend Jl. Gatot Subroto No.2, Banyuwangi	-8.14574	114.40070	9	
+Villa Pelangi	Jl. Jeruk No.32, Batu	-7.86300	112.49470	9	
+Kantor Pelayanan Perizinan Terpadu	Jl. Surapati No.1, Jembrana	-8.35672	114.63768	9	
+Villa Pelangi	Jalan Abdul Gani Atas, Villa Kusuma Estate Tahap 1 No.21, Ba	-7.88181	112.52184	9	
+Mal Pelayanan Publik Kabupaten Probolinggo	Jl. Raya Dringu, Probolinggo	-7.76550	113.24308	9	
+Mal Pelayanan Publik Kabupaten Grobogan	Grobogan	-7.09910	110.91501	9	
+Cwie Mie Pelita Kuliner	Ruko Kantor Pos Sebelah Mr Mac, Jl. Kawi No.25, Malang Kabupaten	-8.13124	112.56753	9	f
+SMP Kristen Pelangi Kasih	Jl. Kelud No.21, Lumajang	-8.20778	113.11211	9	
+Balai Pelatihan Vokasi dan Produktivitas Sidoarjo	Jalan Kebraon Indah Permai 1/2, Sidoarjo	-7.47876	112.62830	9	
+Perpustakaan Rumah Pelangi	Jl. Kyai H. Syafiꞌi No.80, Gresik	-7.14596	112.60220	9	
+GriyoCell Peleman	Jl. Dukuh Cluntang, Sragen	-7.39637	110.86397	9	
+Universitas Pelita Harapan Surabaya	Jalan Kedung Baruk 26, Surabaya	-7.31337	112.77570	9	
+Erlangga Pelatihan Kerja	Jalan Kolonel Sugiono 2, Blitar	-8.08743	112.19056	9	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Bojon	Mal Pelayanan Publik, Jl. Veteran No.227, Bojonegoro	-7.15815	111.89953	9	
+Kantor Pelayanan Pajak Pratama Nganjuk	Jalan Dermojoyo 16, Nganjuk	-7.61112	111.90089	9	
+Lembaga Kursus dan Pelatihan (LKP) Enesce Surabaya	Jalan Basuki Rahmat 85, Surabaya	-7.26846	112.74152	9	
+Lapangan Tenis Pelti Ponorogo	Jl. Pahlawan, Ponorogo	-7.86658	111.47189	9	
+Badan Pendidikan dan Pelatihan Provinsi Jawa Timur	Jalan Kawi 41, Malang Kota	-7.97660	112.62139	9	
+Optik Pelangi Juwana	Jl. Sambas No.RT 1, RT.02/RW.2, Pati	-6.71406	111.14411	9	
+Pelita Optik	No Jl. Achmad Jais No.18, Surabaya	-7.25543	112.74165	9	
+Kedai Pelangi Sutojayan	Jl. Urip Sumoharjo Gg. IV, Pasuruan	-7.65919	112.89015	9	f
+Pelabuhan,pasuruan	Pasuruan	-7.63159	112.91742	9	
+Seafood Pelangi	Jl. Veteran No.71, Bojonegoro	-7.16033	111.89832	9	f
+Pelita Harapan University (UPH)	City of Tomorrow, Jalan Ahmad Yani 288, Surabaya	-7.34503	112.72747	9	
+SDN Pelem 2 Pare	Jl. Dr. Sutomo No.18, Kediri Kabupaten	-7.76074	112.17312	9	
+SMP Taman Pelajar	Jl. Tangkis Turi, Surabaya	-7.26437	112.71120	9	
+Galeri Manggar Pelangi	Lorong 4 No.28, Blora	-6.97637	111.40854	9	
+Indah Pelangi Nusantara	Jalan Alas Malang 99, Surabaya	-7.26216	112.64301	9	
+CV Pelangi UV	Kompleks Pergudangan Bizpark C17-C19, Sidoarjo	-7.36340	112.78027	9	
+Pelangi spa	Jl. Mangga Gang Pembangunan, RT.1/RW.1, Bojonegoro	-7.14355	111.90598	9	
+Sdn Pelem 2 Ngawi	Jalan Diponegoro 67, Ngawi	-7.39365	111.45118	9	
+warung apung pelangi	Ngawi	-7.40961	111.56641	9	f
+Maxtracker Indonesia | GPS Tracker | Pelacak Mobil Motor	Jalan Galunggung No.38j 2nd Floor, Gading Kasri, Kecamatan K, Kota Malang	-7.96977	112.61353	9	
+Tugu Peluru	Jl. Gabus-Winong, Pati	-6.83281	111.05785	9	
+PT Pelindo Energi Logistik	Jalan Prapat Kurung Utara 58, Surabaya	-7.21022	112.72536	9	
+Pelabuhan Probolinggo	embong anyar, Probolinggo	-7.76461	113.20197	9	
+Pelabuhan Probolinggo	embong anyar, Probolinggo	-7.75764	113.21696	9	
+Kantor Pelayanan Pajak Pratama Situbondo	Jl. Argopuro No.41, Situbondo	-7.70901	114.01510	9	
+kedai daffa pelita	Jl. Pelita No.27, RT.16 rw06, Bondowoso	-7.92604	113.82284	9	c
+Lembaga Pelatihan Kerja Bhaskoro Training Education Centre	Gembung Rt 002 Rw 004, Begajah, Sukoharjo Jawa Tengah	-7.69092	110.85033	9	
+SD Negeri Peleman 2	JL. Sukowati, Km. 2 RT. 04 RW. 01, Cluntang Peleman Gemolong, Sragen	-7.39539	110.85963	9	
+Lembaga Pelatihan Keterampilan Harajuku	Jl. Mungkung No.4/10, Sragen	-7.43647	110.99358	9	
+Mie Setan Pelangi	Jalan Raya Tlogo, Tlogo, Kanigoro, Blitar	-8.12766	112.21153	9	f
+Seblak Alaska Pelang	Jl. Raya Sragen - Balong, Karanganyar	-7.53018	111.10181	9	f
+Klinik Utama Rawat Jalan Pelangi Husada	Jl. Jend. A. Yani No.110, Pacitan	-8.19569	111.09519	9	h
+Coban Pelangi	Desa Gubuk Klakah, Kecamatan Poncokusumo Kabupaten Malang, P, Malang Kabupaten	-8.01614	112.85886	9	
+Panti Pelayanan Sosial Lanjut Usia Turusgede	Jl. Rembang - Blora No.Km.5	-6.74985	111.36509	9	
+Kantor Pelayanan Pajak Pratama Bojonegoro	Jalan Teuku Umar 17, Bojonegoro	-7.15303	111.89104	9	
+Pelangi Supermarket	Ruko Taman Gapura, Jl. Sentra Taman Gapura No.20 Blok F No.1, Surabaya	-7.28895	112.65519	9	f
+TK KB TPA TPQ Pelangi	Jalan selatan Jl. Perum Griya Permata, Jombang	-7.55033	112.25248	9	
+Kantor Kesehatan Pelabuhan Kelas I Wilker Kalianget	Jl. Brawijaya No.23, Sumenep	-7.04894	113.93377	9	
+Unit Pelaksana Teknis Bina Marga	Jl. Borobudur No.8, Malang	-7.93987	112.63805	9	
+Pelangi Sari Group	Street Toast, Jalan Panglima Besar Sudirman 33, Banyuwangi	-8.21948	114.37177	9	
+Masjid Al Furqon Pelem	Jl. Serang No.25, Kediri Kabupaten	-7.75956	112.17133	9	m
+PT. Pelnia	Jalan Pahlawan 112, Surabaya	-7.24465	112.73914	9	
+Toko pelangi mode	Karangtejo Kandangan Ngawi Sub-District	-7.43196	111.46824	9	
+SD Kristen Pelita Persada	Jl. G. Lawu No.34, Blora	-6.96577	111.41804	9	
+Coban Pelangi	Desa Gubuk Klakah, Kecamatan Poncokusumo Kabupaten Malang, P, Malang Kabupaten	-8.01108	112.86062	9	
+Masjid Istiqomah Pelet	Pelet rt 03 rw 06 kalurahan gedong karanganyar kabupaten Kar	-7.60692	110.97615	9	
+Kantor Pelayanan Pajak Bumi dan Bangunan-Ngawi	Jalan Ahmad Yani 4, Ngawi	-7.41681	111.44257	9	
+Bank BRI ATM - Unit Pelita	Jl. Gatot Subroto No.1, Lumajang	-8.11819	113.21794	9	a
+Sanggar Lukis Pelangi	Jl. Sultan Hasanuddin, RT.07/RW.02, Kediri Kabupaten	-7.77477	112.23333	9	
+Kantor Pelayanan SIM	Jl. RA. Kartini No.57, Sragen	-7.43190	111.02696	9	
+Bidang Pelayanan Darah PMI Jatim	Jl. Karang Menjangan No.22, Surabaya	-7.26649	112.76174	9	
+GPIB Jemaat Pelangi Kasih	Jl. Argopuro, Malang Kabupaten	-7.83760	112.69732	9	m
+Mal Pelayanan Publik Kota Probolinggo	Jl. Basuki Rahmad No.23, Probolinggo	-7.74777	113.22958	9	
+Balai Latihan Kerja Luar Negeri Cahaya Pelita Kasih	Jl. Raya Gadang No.40 - 42, Malang Kota	-8.01885	112.62823	9	
+Warung Tempe Penyet Pelangi	Jl. Brigjend Katamso III No.26, Sidoarjo	-7.35436	112.73409	9	f
+Puter pelung & derkuku kelantan ring PUTRA	Jalan Keningar 22, Madiun	-7.60770	111.51584	9	
+Pelabuhan Kalianget	Sumenep	-7.05691	113.94263	9	
+Pelabuhan Baru Probolinggo	Probolinggo	-7.72732	113.21786	9	
+Koperasi Pegawai PT Pelindo Marine Service Tiga Laut	Sebelah Gate, Jl. Prapat Kurung Utara Terminal Nilam Timur N, Surabaya	-7.21002	112.72629	9	
+Pt Wisata Pelangi Anugerah Tour &Travel	Perumahan Mentari Bumi Sejahtera 16, Sidoarjo	-7.47616	112.74850	9	
+Badan Pelayanan Pajak Daerah Kabupaten Sidoarjo	Jl. Pahlawan No.56, Sidoarjo	-7.44950	112.70546	9	
+Pondok Pelangi	Jl. Raya Bangilan No.14, Senori	-6.99832	111.71899	9	c
+Pelni	Jalan Pahlawan 112, Surabaya	-7.24827	112.73778	9	
+Apotik Pelita	Jalan Hayam Wuruk 40, Grobogan	-7.09534	110.91727	9	h
+Toyota Gresik Pelayanan Sales	Alamat, Jl. Veteran No.Km, RW.1, Gresik	-7.18606	112.64758	9	
+Rumah Sakit Pelengkap	Jombang	-7.55408	112.23537	9	h
+PT Pelabuhan Indonesia III (Persero)	Jalan Tanjung Perak Barat 610, Surabaya	-7.19830	112.73254	9	a
+Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Tanjung Perak	Jalan Kalimas Baru 194, Surabaya	-7.19971	112.73435	9	
+Politeknik Pelayaran Surabaya	Jl. Raya Hangtuah No.5, Surabaya	-7.22387	112.74059	9	
+Pelangi Centre Developmental Neurorehabilitation	Jalan Anggrek 100, Ponorogo	-7.86891	111.47858	9	
+Outbound Wisata Pelang Kebun Sagu Pelang Tuban 085645264827	Dusun Pelang Desa Tahulu Merakurak, Tuban	-6.86630	111.94655	9	
+Pelabuhan Kapal Juwana	Pati	-6.70938	111.15365	9	
+Kantor Kesehatan Pelabuhan Kelas 1 Surabaya	Juanda, Sidoarjo	-7.38130	112.76497	9	
+Warkop Pelangi	Jl. Raya Babat No.12, Lamongan	-7.20239	112.17290	9	c
+Dinas Penanaman Modal dan Pelayanan Terpadu	Dauhwaru Jembrana	-8.35683	114.63770	9	
+Bengkel Pres Pelek Racing dan Segitiga Skok	Jl raya sekanor Payaman Desa Sendang Agung, Paciran	-6.91577	112.34488	9	
+Dinas Sosial Unit Pelaksana Teknis Rehabilitasi Sosial Bina Karya Wani	Jl. Semeru No.292, Kediri Kota	-7.82822	111.98602	9	a
+Lapangan PBV Pelangi	Unnamed Road, Pamekasan	-6.89931	113.53593	9	
+SMP IT Pelita	Jl. Ponpes Pelita No.1, Grobogan	-7.11341	110.90475	9	
+PAUD Laskar Pelangi	Jalan Lebak Timur Gang XI, Surabaya	-7.24943	112.78622	9	
+Toko Pelangi Swains	Jl. Raya KH. Syafa'at, Banyuwangi	-8.42907	114.13999	8	s
+Pelangi Cellular	Jl. Raya Situbondo No.16, Banyuwangi	-7.99204	114.40175	8	
+Pelabuhan Tanjung Perak Surabaya	Jalan Perak Timur 620, Surabaya	-7.21183	112.73338	8	
+Jenggot Setel Peleg	Jalan Raya Sidodadi, Sidoarjo	-7.46448	112.69810	8	
+Rental Pelangi	Jalan Kenanga Indah 29, Malang	-7.93420	112.61095	8	
+Pelangi Resto and Cafe	Jl. MT. Haryono, Grobogan	-7.08168	110.91485	8	f
+PAUD Terpadu Al Firdaus Peleman	Jalan Gemolong Plupuh 21, Sragen	-7.41559	110.85436	8	
+Pelabuhan Tanjung Perak Surabaya	Jalan Perak Timur 620, Surabaya	-7.21963	112.73306	8	
+Lembaga Pelatihan Dan Kursus Ayu Busono	Jalan Pahlawan 92, Kedungwaru, Ketanon, Tulungagung	-8.04240	111.91164	8	
+Rumah Sakit Pelengkap	Jombang	-7.54893	112.23541	8	h
+Mall Pelayanan Publik, Pelayanan Pajak PDL	Mall Sritanjung / Taman Sritanjung, Banyuwangi	-8.21036	114.37440	8	
+Rama Cell Peleyan Kapongan	Dusun peleyan utara, desa, RT.03/RW.06, Situbondo	-7.71256	114.07604	8	s
+Warung Kopi Yoko Ndoweh Ngisor Pelem	Jl. Slamet Riyadi No.72, Rembang	-6.71610	111.34200	8	c
+UPT Pelabuhan Perikanan Pantai Tamperan	Pelabuhan Tamperan Pacitan	-8.22425	111.07410	8	
+Mal Pelayanan Publik Sumenep	Jl. Dr. Soetomo, Sumenep	-7.00823	113.86113	8	
+Kantor UPTD Pelayanan Pajak Daerah Surabaya 8	Jalan Rungkut Asri Timur XVIII/2 RK 5LNo.9, Surabaya	-7.32950	112.78786	8	
+Angkringan Podomoro - Pujasera Pelatara Pasar Pon	Jl. Raya Tulungagung - Trenggalek No.70	-8.05518	111.70845	8	c
+Wisma Pelangi Buana	Gg. Guruh VIII, Surakarta	-7.56007	110.85171	8	
+Pelangi Satu	Jl. RA.Kartini No.10, Blitar	-8.09560	112.17005	8	
+Ariqcell Pelem	Pelem rt02 rw03 gabus grobogan	-7.19737	111.24400	8	f
+Pusat Pelayanan Yatim Dhuafa Al-Ikhlas Putra	Gg. I, Malang Kabupaten	-7.87773	112.65150	8	
+PT Mata Pelangi Chemindo	Jl. Margomulyo Indah No.B2 No. 41, Surabaya	-7.24758	112.67116	8	
+Salon Pelangi jogorogo	Jl. Majapahit, RT.01/RW.01, Ngawi	-7.52323	111.25013	8	
+Bimba Pelangi	Surabaya	-7.26765	112.66698	8	
+Perum Pelem Beauty	Jalan Bengawan Solo 99, Kediri	-7.76428	112.17480	8	
+Pelindo Marine	Pelindo Place Office Tower, Jalan Perak Timur 478, Surabaya	-7.21022	112.72536	8	
+Masjid Istiqomah Pelet	Pelet rt 03 rw 06 kalurahan gedong karanganyar kabupaten Kar	-7.59513	110.96453	8	
+Nasi Campur Pelipur Laper	Jl. Raya Kemiri No.100, Sidoarjo	-7.44224	112.73083	8	f
+Pasar Pelayanan Publik	Dusun Krajan, Genteng Kulon, Kabupaten Banyuwangi,Jawa Timur	-8.36666	114.14999	8	
+Dian Pelangi Boutique	Jalan Gayungsari VII 31, Surabaya	-7.33228	112.72301	8	
+Pelangi Cell	Jl. Wilis No.65, Blitar	-8.07522	112.32728	8	
+New Pelabuhan Sukomanunggal Seafood and Chinese Food Restoran	Ruko Platinum Plaza Jalan Raya Sukomanunggal Jaya II D1-D2, Surabaya	-7.26933	112.69447	8	f
+UPT Pelayanan Pengelolaan Hasil Hutan	Jl. Karimata, Surabaya	-7.27995	112.74923	8	
+Kedai Mama Pizza jl. KH.Hasan Genggong GG Pelita 129 Probolinggo	Jl. KH. Hasan Genggong Gg. Pelita No.129, Probolinggo	-7.76757	113.22704	8	f
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu	Pemda Kab. Sragen, Jl. Sukowati No.255	-7.42683	111.02296	8	
+Pelabuhan Kramat Paseseh Tanjungbumi	Bangkalan	-6.88965	113.08730	8	
+Mall Pelayanan Publik Kabupaten Sidoarjo	Jalan Lingkar Timur No.888, Sidoarjo	-7.45380	112.73838	8	
+Kantor Pelayanan Perbendaharaan Negara Banyuwangi	Jalan Jend. A. Yani No.120, Banyuwangi	-8.22629	114.36594	8	
+Kantor Pelayanan Pajak Pratama Tuban	Jl. Pahlawan No.8, Tuban	-6.91203	112.08038	8	
+Ayam Bakar Pelipurlara	Jl. Lawu, Karanganyar	-7.60114	110.96490	8	f
+Pelabuhan Tanjung	Tanjung Saronggi, Sumenep	-7.09595	113.86261	8	
+Bimbel Teman Pelajar Surabaya	Jl. Pd. Benowo Indah No.03 Blk DR, Surabaya	-7.23572	112.63062	8	
+GBT Kristus Pelepas	Jl. Sartono S.H No.2, Malang Kota	-7.99210	112.63101	8	m
+Pelemgadung	Jl.pelemgadung dukuh ngloram desa pilangpayung, Grobogan	-7.14618	110.87827	8	
+PT. Pelayaran Hub Maritim Indonesia	Jalan Ikan Mungsing 8, Surabaya	-7.22919	112.72429	8	
+Giras Pelangi	Platuk Donomulyo V No.26, Surabaya	-7.23006	112.76665	8	c
+Pantai Pelang Panggul Trenggalek	Panggul, Trenggalek	-8.25744	111.42405	8	
+Pantai Pelang Panggul Trenggalek	Panggul, Trenggalek	-8.27460	111.45293	8	
+TK Surya Pelangi	Jl. Sokolimo, Tulungagung	-8.16673	111.85795	8	
+Kantor Pelayanan RSUD Balung	Jalan Rambipuji 19, Jember	-8.27143	113.53965	8	h
+Pelangi Ban	Jl. Niken Gandini No.151, RW.01.RT.02, Ponorogo	-7.84388	111.50333	8	
+Pelangi Coffee	Jl. Sumberwudi No.112, Lamongan	-7.02537	112.35503	8	c
+Peletakan batu pertama Masjid MUHAMMAD CHENG HOO belakang carefour jem	Jalan Gajah Mada 74, Jember	-8.18572	113.66618	8	m
+Tirta Pelangi Penataran Swimming Pool	Jl. Raya Penataran No.11, RW.06, Blitar	-8.01334	112.20846	8	
+pelnisurya	Jalan Nilam Barat 39, Surabaya	-7.20828	112.72189	8	
+Nyoklat Pelangi	Jalan Watu Ulo, Jember	-8.37749	113.60051	8	c
+Dunia Pelajar	Jl. Aryo Bebangah No.215, RT.2/RW.4, Sidoarjo	-7.37014	112.71587	8	
+Depot Pelangi	Jl. Ahmad Yani No.288 FF-06, Surabaya	-7.34512	112.72708	8	f
+Pelangi Busana	Jl. P.b. Sudirman No.130, Bondowoso	-7.91310	113.82755	8	
+Kantor Pelayanan Pajak Madya Sidoarjo	Jl. Raya Bandara Juanda No.37, Sidoarjo	-7.37904	112.73969	8	
+Lembaga Kursus dan Pelatihan "ketty"	Jalan Joyoboyo 10, Kediri	-7.77911	112.08184	8	
+LPK BUSAN NGAWI Lembaga Pelatihan Bahasa Korea dan Jepang	No.km 6 no, Jl. Raya Solo - Ngawi No.30	-7.40102	111.39888	8	
+Mall Pelayan Publik Gresik	Blakang Kantor Dinkes, Surabaya	-7.17049	112.60152	8	
+KB TK Pelangi Bangsa	Gg. 1, Kediri Kota	-7.81925	112.02356	8	
+Lembaga Kursus dan Pelatihan "ketty"	Jalan Totok Kerot 4, Kediri	-7.81580	112.01991	8	
+Pelayanan Satu Pintu STITI KP Paron Ngawi	Jalan Raya Paron 30, Ngawi	-7.43327	111.39936	8	
+Pusat Pelatihan Mandiri Kelautan Dan Perikanan - P2MKP Dapur 'Ndezo	Dusun Gebyaran Desa Puhjarak Kecamatan Plemahan Kabupaten Ke, Kediri Kabupaten	-7.72680	112.16183	8	
+Kantor Pelayanan Perbendaharaan Negara Bondowoso	Jl. Ahmad Yani No.86, Bondowoso	-7.92595	113.81561	8	
+Pos UPT Pelayanan Pengelolaan Hasil Hutan	Jl. Raya Babat - Bojonegoro No.221, Lamongan	-7.10097	112.17204	8	
+Graha Pelumas Kediri	Jl. Ahmad Yani No.139-141, Kediri Kota	-7.81142	112.03170	8	
+pelangi cell	Jl. Pati - Gembong	-6.70664	110.95951	8	
+Pelabuhan Branta Pesisir	Pamekasan	-7.22023	113.44025	8	
+Pelabuhan Branta Pesisir	Pamekasan	-7.22155	113.44975	8	
+Pelangi Busana	Jl. Dr.Sutomo No.4 A, Probolinggo	-7.75349	113.21698	8	
+Pelita UMKM Lamongan	Jl. Dokter Wahidin Sudiro Husodo No.107, Lamongan	-7.11888	112.41915	8	f
+Mall Pelayanan Publik Lamongan	Jl. Lamongrejo No.120, Lamongan	-7.11374	112.41748	8	
+Kantor Pelayanan Pajak	Jalan Mayor Sugianyar, Jembrana	-8.35607	114.63602	8	
+GBIS Pelita Kasih Pesanggaran	Pesanggaran 06/02 no 190, Banyuwangi	-8.56469	114.10130	8	m
+Salon Pelangi Baruharjo	Jl. Raya Baruharjo, Durenan, Trenggalek, Trenggalek	-8.09666	111.82382	8	
+Toko Pelita	Jl. Ahmad Yani Desa No.56, Ponorogo	-7.87179	111.40838	8	f
+SD Negeri Pelem Watu	Jalan Raya Palem Watu, Gresik	-7.27752	112.58394	8	
+Pelangi Motor	Jl. Kawi No.17, Malang Kabupaten	-8.12951	112.56445	8	
+PT Pelayaran Bahtera Adhiguna	Jl. Panglima Sudirman No.72, Gresik	-7.16648	112.65445	8	
+Balai Besar Pelaksanaan Jalan Nasional	Jl. Raya Waru No.20, Sidoarjo	-7.35252	112.72765	8	
+Pelabuhan Dungkek	Jl. Penyeberangan Dungkek, Sumenep	-6.97922	114.09864	8	
+UPT Pendidikan dan Pelatihan Kehutanan	Jl. Derpoyudo, Karanganyar	-7.58204	110.99343	8	
+Pelayaran Nasional Indonesia	Jalan Tj Tembaga Brt,Mayangan,Mayangan, Probolinggo	-7.75639	113.20996	8	
+Mebel Pelita Malang	Jl. Raya Jetis No.85, Malang Kabupaten	-7.91825	112.58981	8	
+Pelipur Lara Coffee Untung Suropati	Jalan Untung Suropati 101, Surabaya	-7.28562	112.73665	8	c
+Pelita Indonesia Djaya Corp	Jalan Perak, Surabaya	-7.22030	112.73213	8	
+Rumah Pelangi	City Side Residence 23, Malang Kabupaten	-8.03078	112.62310	8	
+Graha Pelita Asrikaton	Malang Kabupaten	-7.96404	112.68250	8	
+Pelabuhan Prigi	Trenggalek	-8.28691	111.72832	8	
+Kesyahbandaran dan Otoritas Pelabuhan Gresik	Jl. Pelabuhan Gresik Jl. Yos Sudarso No.36	-7.15531	112.66038	8	
+Pelapah JAYA Bengkel	Dsn,ngaren_Ds,plosogenuk_perak, Jombang	-7.54950	112.17458	8	
+Pelabuhan Berlian (BJTI)	Jalan Perak Barat 379, Surabaya	-7.20855	112.73383	8	
+Kantor Pelayanan Perbendaharaan Negara	Jl. Jokotole No.141, Pamekasan	-7.16201	113.49411	8	
+Pelangi Nusantara Kindergarten	Jl. Raya Mojo Gg. Merapi No.80, Kediri Kabupaten	-7.89242	111.96584	8	
+Toko Pelangi	Tanjungsari, RT.005/RW.002, Grobogan	-7.17363	111.20844	8	
+Pelita Jaya Tehnik	Jalan Darmo Indah Timur IV O No. 31, Tandes, Kecamatan Tande, Kota Surabaya	-7.26254	112.68674	8	
+ID GPS Tracker - GPSKU ID Tracking Pelacak Mobil Motor	Perumahan Menganti Permai Blk. B1 No. 20, Gresik	-7.29144	112.59177	8	
+CV. Pelita Kencana - Sikat Industri - Industrial Brushes	Jl. A. Yani 590 - Krajan Selatan, RT: 3 - RW : 10, Sumber Po, Malang	-7.82667	112.71737	8	
+Pusat Pendidikan,pelatihan Minyak & Gas Bumi	Jl.Sorongo Kec.cepu, Blora	-7.13417	111.60388	8	
+Organisasi Pelajar Islam Indonesia	Jalan Kupang Panjaan V 14, Surabaya	-7.27264	112.73409	8	
+Tempat Pelelangan Ikan TPI Muncar	Jl. Ka Baidhowi, Banyuwangi	-8.44379	114.34499	8	f
+Ayu Pelangi Craft	Bae Rt.05 Rw.05, Kudus	-6.76312	110.85865	8	
+Yayasan Pelita Hidayah	Jalan Laksda Adi Sucipto XXII 338, Malang Kota	-7.94738	112.65566	8	
+SD Pelita Bangsa	Jl. Agus Salim No.22-26, Lumajang	-8.13299	113.21754	8	
+Kantor Kesehatan Pelabuhan Kelas II Probolinggo	Jalan Ikan Tenggiri 41, Probolinggo Kota	-7.73945	113.21494	8	h
+Pelabuhan Gilimanuk Jembrana Bali	gilimanuk, Jembrana	-8.16167	114.43639	8	
+Pelabuhan Perikanan Nusantara Brondong	Lamongan	-6.86888	112.29150	8	
+Pelangi Komputer	Jalan Kusuma Bangsa 116-118 Hi-Tech Mall Lt Dasar Bl A/52, Surabaya	-7.25451	112.74976	8	
+warung pelangi rumbut	Jl. Banmati, Tuban	-6.81475	111.77403	8	f
+Desa Pelemwatu Menganti	Jl. Palem Pertiwi Pelemwatu Menganti, Gresik	-7.26491	112.58609	8	
+Kantor Kesehatan Pelabuhan Kelas 1 Surabaya	Juanda, Sidoarjo	-7.38191	112.75613	8	
+Pelangi Center	Jl. Anggrek No.71, Ponorogo	-7.86783	111.48781	8	h
+Pelangi Cell	Jl. Raya Semboro No.70, Jember	-8.21098	113.44716	8	
+Pelabuhan Kalibuntu Kraksaan	Jl. Pelabuhan Kalibuntu, Kraksaan	-7.74055	113.40321	8	
+Taruna Kusan Exploisive PT Pelayaran	Jalan Jakarta 51, Surabaya	-7.21255	112.73100	8	
+Pelabuhan Timur	Kamal, Surabaya	-7.15569	112.71899	8	
+Pelabuhan sement Gresik TUBAN	Tuban	-6.78252	111.89649	8	
+Pelabuhan Tanjung Perak Surabaya	Surabaya	-7.19693	112.73302	8	
+PT Pelindo Properti Indonesia	Terminal Penumpang Gapura Surya Nusantara, Lantai 2, Surabaya	-7.19681	112.73280	8	
+Unit Pelayanan Terpadu Satu Atap Surabaya	Jalan Menur 31, Surabaya	-7.27866	112.76278	8	
+PT Pelindo Daya Sejahtera	Jalan Perak Timur 480, Surabaya	-7.20432	112.73422	8	
+Pusat Pelayanan Kesehatan Al Aziz	Jalan Raya Tembelang 40, Jombang	-7.54618	112.22617	8	h
+Mall Pelayanan Publik Lamongan	Jalan Dr Wahidin Sudirohusodo 57, Lamongan	-7.11923	112.41763	8	
+UPT Pelatihan Kerja Nganjuk	Jl. Lurah Surodarmo No.79, Nganjuk	-7.60030	111.88882	8	
+Lembaga Pelayanan Kristen Indonesia	Jalan Bromo 2,Kauman,Klojen, Malang Kota	-7.97711	112.62613	8	
+Pelabuhan zamrud,perak,surabaya	Tanjung perak, Surabaya	-7.20229	112.73360	8	
+Pelabuhan zamrud,perak,surabaya	Tanjung perak, Surabaya	-7.19695	112.73251	8	
+Pelatihan Agen Hayati Organik	Dsn. Besole RT/RW : 002/004, Desa Darungan, Kec.Kademangan, 	-8.15518	112.18156	8	
+UPT Pelatihan Kerja Tuban	Jl. Dr. Wahidin Sudirohusodo, Tuban	-6.89280	112.03885	8	
+Toserba Sahabat Pelajar	Jalan Raya Kepohbaru Dsn. Kepoh, RT.07/RW.03, Bojonegoro	-7.22519	112.09036	8	
+Pelabuhan, Rembang	Rembang	-6.70238	111.33849	8	
+Taruna Kusan PT Pelayaran	JL. Perak Timur, 512 Blok E/11, Surabaya	-7.21482	112.73324	8	
+Optik Pelangi	Jl. Merdeka No.150 A, RT.01/RW.01, Jombang	-7.63959	112.30023	8	
+Desa Pelem	Desa Pelem, Blora	-6.99882	111.43053	8	
+SD Negeri 01 Pelem	Jalan Doktor Wahidin Sudirohusodo 1, Kediri Kabupaten	-7.75642	112.17638	8	
+Juz Pelangi Mas Joko Garuda	Jl. Raya Bungah No.30, Gresik	-7.05228	112.57215	8	c
+Pelita Hasta Kencana PT	Jalan Darmo Permai I/6, Surabaya	-7.28045	112.68668	8	f
+Depot Pelangi	JMP Plaza 2 Lantai 3 Food Corner, Surabaya	-7.23471	112.73833	8	f
+Kedai Kopi Pelopor	Jl. Tunjungan No.100, Surabaya	-7.26089	112.73954	8	c
+Museum Balai Pelestarian Purbakal Mojokerto	Jombang	-7.52178	112.34029	8	
+Pom bensin pelem	Kediri	-7.76176	112.17245	8	g
+Pelayanan Pemuridan Shamgar	Jalan Bendul Merisi Selatan III 85, Surabaya	-7.31100	112.74560	8	
+Polres Pelabuhan Tanjung Perak	Jl. Kalianget No.1, Surabaya	-7.19980	112.73401	8	
+Kantor Pelayanan Pajak Pratama	Jl. R.A Basuni No.KM, RW.5, Mojokerto Kabupaten	-7.50603	112.42081	8	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Lamon	Jl. Dokter Wahidin Sudiro Husodo No.57, Lamongan	-7.11859	112.41722	8	
+Pelabuhan Tanjung Perak	Jalan Kalianget 1, Surabaya	-7.20352	112.73473	8	
+Hotel O near Pelabuhan Ketapang formerly Cubic One Capsule Hotel	Jalan Jenderal Gatot Subroto, 02, Krajan, Bulusan, Bulusan W	-8.15879	114.39169	8	
+Puskesmas Pelas	Jawa	-7.99561	111.98167	7	
+Pelangi Shop	Jl. Raya Gapura BLK dikit No.timur, Sumenep	-7.00058	113.88249	7	
+Pelancar ASI	Jl. Wonorejo III No.140, Surabaya	-7.26891	112.72968	7	f
+Kali Pelang (vattendrag i Indonesien, Jawa Tengah, lat -7,52, long 111	Karanganyar	-7.51583	111.08112	7	
+Kantor Pengawasan dan Pelayanan Bea Cukai Pratama Madiun	Jalan Larasati 1, Kutoharjo, Madiun, East Java	-7.62970	111.52833	7	
+Kantor Kesehatan Pelabuhan Kelas I Surabaya	Jalan Perak Timur 514, Surabaya	-7.20464	112.73402	7	h
+Kali Pelayaran (vattendrag i Indonesien, Jawa Timur)	Sidoarjo	-7.35111	112.68306	7	
+Badan Pelayanan Keuskupan Pembaruan Karismatik Katolik Surabaya	Jalan Ngagel Jaya Selatan 50, Surabaya	-7.29559	112.76067	7	
+Pelangi Banyuwangi Tour & Travel	Jalan Hasanudin 775 Dsn pandan Rt/Rw 03/01. Dsa kembiritan g, Banyuwangi	-8.36894	114.17258	7	
+Pelangi Banyuwangi Tour & Travel	Jalan Hasanudin 775 Dsn pandan Rt/Rw 03/01. Dsa kembiritan g, Banyuwangi	-8.36622	114.19003	7	
+Kantor Desa Pelem	Jalan Dr. Soetomo, Kediri	-7.76198	112.17188	7	
+Pujasera Pelataran Pasar Pon	Jl. Panglima Sudirman, Trenggalek	-8.05492	111.70860	7	f
+Pelabuhan Jangkar	Situbondo	-7.71640	114.21175	7	
+Kantor Pelayanan Perbendaharaan Negara	Jalan Pangeran Diponegoro 102, Pati	-6.74909	111.04070	7	
+Kantor Pelayanan Pajak Pratama Tulungagung	Jl. Ki Mangun Sarkoro No.17, Tulungagung	-8.08885	111.90050	7	
+PELTI Kediri	Jl. Sudanco Supriadi No.3, Kediri Kota	-7.81221	112.00551	7	
+Pelangi	LABAN KULON GANG MAKAM RT 05 RW O4 MENGANTI GRESIK\n	-7.30485	112.61694	7	
+Kantor Pelayanan Kekayaan Negara dan Lelang Jember	Jalan Muhammad Seruji 344, Jember	-8.14705	113.72355	7	
+DEPO PELNI Logistics	Jalan Sarwajala 10, Surabaya	-7.22301	112.73858	7	
+Yos Sudarso Pelabuhan Pasuruan	Pasuruan	-7.63464	112.91570	7	
+Yos Sudarso Pelabuhan Pasuruan	Pasuruan	-7.63583	112.91525	7	
+Indo Pelangi Steel	Perumahan Villa Tegal Besar E17, Jln imam bonjol, tegal besa	-8.19882	113.69089	7	
+Kantor Pelayanan Pajak Pratama Madiun	Jl. Mayor Jend. Di Panjaitan No.4, Madiun	-7.64452	111.53271	7	
+PT Pelita Mekar Semesta	Gresik	-7.36081	112.60347	7	
+Agape pelayanan kedukaan	Jalan Margomulyo 51A, Surabaya	-7.31131	112.79093	7	
+Air Terjun Kabut Pelangi	Malang Kota	-7.95953	112.60599	7	
+Waduk Pelang	Lamongan	-7.23118	112.37388	7	a
+Toko Sinar Pelangi	Jl. Patua, Surabaya	-7.25696	112.72565	7	
+Jembatan Pelor	Jl. Tapaksiring, Malang Kota	-7.96260	112.62750	7	
+Pelabuhan Probolinggo	Jl. Tanjung Tembaga Barat, Probolinggo	-7.73576	113.21456	7	
+Pelabuhan Bakahauni Sukun	Malang	-8.00494	112.60862	7	
+Kantor Desa Pelem	Jalan Dr. Soetomo, Kediri	-7.76405	112.16961	7	
+Kantor Pelayanan Pajak Pratama Surabaya Genteng	Jalan Kayoon 28, Surabaya	-7.27086	112.74547	7	
+Sekolah Pelayaran Bhakti Samudera	Surabaya	-7.27395	112.70424	7	
+Pelabuhan Tanjung Wangi	Banyuwangi	-8.12907	114.39940	7	
+Puncak Pelangi Gunung Ulo	Dusun Blimbing Desa dokoro Kec wirosari Kab Grobogan	-7.07936	111.09578	7	
+Mal Pelayanan Publik Kabupaten Madiun	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62816	111.51677	7	
+Galangan PT PELNI SURYA	Surabaya	-7.20517	112.72005	7	
+Griya Laskar Pelangi	Desa Jl. Ketegan Barat Gg. III, RT.5/RW.1, Sidoarjo	-7.34755	112.70022	7	
+Perumahan Grha Taman Pelangi 2 Bunder Gresik	Kedanyang, kec. Kebomas, kabupaten Gresik, Jawatimur 61124	-7.19115	112.65845	7	
+Pasar Pelang Sambirejo	Karanganyar	-7.53023	111.10148	7	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Blita	Jl. Veteran No.10, Blitar	-8.10004	112.16840	7	
+Pelabuhan Kalbut Situbondo	Situbondo	-7.62450	114.01297	7	
+Pelabuhan penyeberangan Gilimanuk	Jl.serayu, Jembrana	-8.16210	114.43639	7	
+Gedung Gapura Surya Pelabuhan Tanjung Perak Surabaya	Surabaya	-7.19689	112.73254	7	
+Pantai Pelabuhan Sepuluh	pancak, Bangkalan	-6.89033	112.98913	7	
+Pantai Pelabuhan Sepuluh	pancak, Bangkalan	-6.88976	112.96049	7	
+Kantor Pelayanan Pajak Pratama Bojonegoro	Jalan Teuku Umar 17, Bojonegoro	-7.15327	111.88931	7	
+Foto Studio PELANGI	Jalan M.T. Haryono 130, Malang	-7.95403	112.61185	7	
+Apotek Pelita Sari	Jl. Letjen Sutoyo No. 31A, Malang	-7.96168	112.63620	7	h
+Pelangi Group Mojokerto	Jalan Raya Meri 462, Mojokerto	-7.47822	112.44674	7	
+Balai Pelestarian Cagar Budaya Mojokerto	Jalan Raya Majapahit No. 141-143, Mojokerto	-7.55504	112.37562	7	
+Bintang Pelajar	Jalan Simpang Wilis Indah 7, Malang	-7.96945	112.61742	7	
+Balai Pelestarian Kebudayaan Wilayah XI	Jl. Majapahit No. 141-143, Kecamatan Trowulan	-7.55681	112.37286	7	
+Basecamp Pelajar Nu Kalirejo	Tampung, Kecamatan Gondang Wetan	-7.70940	112.91933	7	
+Pelangi Stationery	Gajah Mada, Sidoarjo	-7.45380	112.71760	7	
+Nasi Campur Pelangi	Ruko Taman Puspa Raya B9, CitraLand, Kecamatan Sambikerep, Surabaya	-7.27672	112.64452	7	f
+PAUD Pelangi	Jalan Simo Tambaan Sekolahan, Surabaya	-7.26801	112.70441	7	
+SDTK Pelita Permai	Jalan Puncak Sambisari III 6, Surabaya	-7.27878	112.67596	7	
+Pelangi Mini Market	Ruko Taman Gapura F No. 19 - 20, Citraland, Surabaya	-7.28890	112.65512	7	s
+Otoritas Pelabuhan Tanjung Perak	Jl. Tanjung Perak Timur No.396, Surabaya	-7.21611	112.72760	7	
+Pelindo Creative Hub	Jl. Teluk Aru Utara No. 44, Kecamatan Pabean Cantikan	-7.21546	112.73241	7	
+Nusa Tenggara PT Pelayaran	Jalan Perak Timur 18, Surabaya	-7.21898	112.73311	7	
+Taman Pelangi (playground)	Dharmahusada indah selatan I, Surabaya	-7.27583	112.78650	7	
+PT. Pelabuhan Indonesia III Cabang Gresik	Jl. Yos Sudarso No. 1, Gresik	-7.15558	112.65999	7	
+Pelabuhan Perikanan Nusantara Brondong	Brondong, Lamongan	-6.87370	112.29538	7	
+Mall Pelayanan Publik Surabaya	mall pelayanan publik surabaya, Genteng	-7.25660	112.73792	7	
+Kantor Pelayanan Perbendaharaan Negara ( KPPN ) Bondowoso	Jl. Ahmad Yani No.86, Bodowoso	-7.92155	113.81819	7	
+Mosaco PT Pelayaran Rakyat	Jalan Kalimas Baru 60, Surabaya	-7.20361	112.73569	7	
+Kantor Pelayanan Pajak Pratama Gresik Selatan	Jalan Dr Wahidin Sudirohusodo 710, Gresik	-7.16840	112.59300	7	
+PT Pelindo Daya Sejahtera	Jl. Perak timur 610, Surabaya	-7.19853	112.73178	7	
+Balai Pelaksana Penyediaan Perumahan Jawa IV	Jalan Gayung Kebonsari 50, Surabaya	-7.32986	112.72511	7	
+Pelatihan Teknisi HP Jawara	Perumahan Griya Candramas 18, Sidoarjo	-7.40049	112.77328	7	
+Pelangi Surabaya Advertising CV	Jalan Bendul Merisi Gg Besar Selatan 13, Surabaya	-7.30914	112.74150	7	
+Sinar Pelangi	ngadisuko durenan trenggalek jawa timur, Kecamatan Durenan	-8.12550	111.79517	7	
+Pelita Offset	Jalan Letjen Sutoyo 6, Jember	-8.19016	113.70602	7	
+Es pelopor	WWC7+5HQ, Jl. Ir. Juanda, Kates, Jepun, Kec. Tulungagung, Ka, Kecamatan Tulungagung	-8.07952	111.91393	7	f
+LBB Pelita Bangsa	Jalan Gentengan Barat 4, Tulungagung	-8.10855	112.01173	7	
+Toko Pelangi Malang	Jalan Klayatan II 50, Malang	-7.99901	112.61691	7	
+Kantor Pengawasan dan Pelayanan Bea dan Cukai Banyuwangi	Jl. Raya Situbondo No. 37, Banyuwangi	-8.14315	114.39981	7	
+Perum Pelem Indah Persada	Jl. Serang, Plemahan	-7.76096	112.17181	7	
+Masjid Annur Pelita	Perum Pelita Jl. Letnan Satu Muljiono, Ngarjosari, Popongan, Karanganyar	-7.60683	110.97541	7	m
+SD Negeri 01 Pelem	Jalan Pelem, Magetan	-7.59879	111.43475	7	
+Pelayanan Kesehatan 44 Care Jember	Depan Balai desa Gunung Malang, Kecamatan Sumberjambe	-8.09837	113.90424	7	h
+Jembatan Pelangi Biting	Jalan Ponorogo - Wonogiri	-7.86916	111.30470	7	
+Badan Pelayanan Perizinan Terpadu Sumenep	Jalan Dr Cipto 35, Sumenep	-7.01486	113.86436	7	
+Kantor Desa Pelang Lor	Unnamed Road, Jawa	-7.39054	111.27947	7	
+Sekolah Pelita Bangsa Lumajang	Lumajang	-8.13309	113.21732	7	
+Tk Pelita Wonoasri	Kediri Kabupaten	-7.74446	111.97034	7	
+Darul Ulum Annawawi Sumber Pelle		-6.90550	113.07961	7	
+Kampus 2 POLTEK Pelayaran Surabaya	Surabaya	-7.34287	112.79502	7	
+Klinik Pelangsingan Mercia 08123539827/25a9941d	Jalan Raya Nginden 3, Surabaya	-7.30010	112.76228	7	h
+Pelabuhan Container International Berlian Surabaya	Berlian Surabaya	-7.20648	112.72662	7	
+Indo Pelangi Steel	Perumahan Villa Tegal Besar E17, Jln imam bonjol, tegal besa	-8.19177	113.68864	7	
+Balai Besar Pelatihan Pertanian Ketindan	Jalan Ketindan 01, Malang Kabupaten	-7.83891	112.65556	7	
+Kali Pelaganga		-8.13611	112.47084	7	
+Pelabuha PT.Holcim indonesia Tbk TUBAN	Jalan raya tambak boyo, Tuban	-6.80117	111.86250	7	
+Pelabuhan LCM	Pelabuhan LCM Ketapang Banyuwangi, Jl. Situbondo - Banyuwang	-8.14589	114.40133	7	
+Pelabuhan Gresik	Gresik	-7.16676	112.64340	7	
+Kantor Karantina Pertanian Pelabuhan Ketapang	Jalan Gatot Subroto 1/4 47, Denpasar	-8.14576	114.40025	7	
+Pelabuhan Penyebrangan Ketapang	Banyuwangi	-8.11468	114.40108	7	
+Pelangi Motor	Kp Talaga, Magetan	-7.65379	111.32703	7	
+Kantor Pelayanan Pajak Pratama Pamekasan	Jl. Raden Abdul Azis No.111, Pamekasan	-7.16691	113.47818	7	
+Perum Graha Taman Pelangi Bunder , Gresik kota	Kedanyang, kec. Kebomas, kabupaten Gresik, Jawatimur 61124	-7.19115	112.65845	7	
+Karantina Pertanian Pelabuhan Telagabiru	Tanjungbumi, Bangkalan	-6.88813	113.08587	7	
+Kali Pelemsengir		-7.95083	111.28139	7	
+Joglo Delta Pelangi II	Jl. Delta pelangi 2 No.61256, Sidoarjo	-7.35896	112.74303	7	
+Program Pelatihan Pembelajaran Al Qur'an Nurani	Jalan Raya Medokan Sawah 70, Surabaya	-7.33255	112.79556	7	
+UPT Pelayanan Sosial Tresna Werdha Blitar di Tulungagung	Kel.Kenayan, Kec./Kab.Tulungagung	-8.05706	111.91084	7	
+Air Terjun Kabut Pelangi	Desa Pronojiwo Kecamatan Pronojiwo Kabupaten Lumajang Jawa T	-8.22049	112.94015	7	
+UPT Pelayanan Sosial Lanjut Usia	Bondowoso	-7.90681	113.82558	7	
+Cilotan Sor Pelem	Tulungagung	-8.12886	112.01306	7	f
+Unit Pelayanan III Karantina Pertanian BBKP Surabaya	Jl. Juanda, Sidoarjo	-7.37430	112.78443	7	
+Pelabuhan Pt. Dabn Probolinggo	Jl Tembaga Baru, Probolinggo	-7.72784	113.21547	7	
+Pelabuhan Pt. Dabn Probolinggo	Jl Tembaga Baru, Probolinggo	-7.72727	113.21865	7	
+Balai Desa Pelem	Tulungagung	-8.15906	111.88215	7	
+Bakso Pelangi	Jalan Nasional III, RT.058/RW.08, Lumajang	-8.15433	113.19831	7	f
+Kali Pelang	Blora	-7.18916	111.34890	7	
+Karanggayam Pelabuhan	Sidoarjo	-7.45370	112.72220	7	
+Pelabuhan Mancing Karang Jamuang	Jl. Raya Bancaran - Jembata Bancaran, Bangkalan	-7.02805	112.75282	7	
+Pelabuhan Ketapang - Banyuwangi	Situbondo	-7.72420	113.62028	7	
+Kantor Pelayanan Kekayaan Negara dan Lelang Sidoarjo	Jl. Erlangga No.161, Sidoarjo	-7.46238	112.71604	7	
+Kantor Pelayanan Pajak Pratama Rembang	Rembang	-6.72217	111.34793	7	
+Kentucky Sor Pelem 1	Karanganyar	-7.60505	110.97584	7	f
+Kali Pelensengan		-7.03333	112.50000	7	
+Masjid Pelem	Jl. Su Tan Syahrir Gg. VII No.09, Tulungagung	-8.05939	111.89661	7	m
+Kantor Otoritas Pelabuhan Tanjung Perak Surabaya	Jalan Perak Timur 396, Surabaya	-7.20863	112.73463	7	
+Stockist HCS, Pos Informasi dan Pelatihan Usaha Pertanian dan Peternak	Pos informasi tani ternak HCS jl. P. Puger RT01/01 Kel. Grob	-7.02329	110.92148	7	
+Griya Laskar Pelangi	Jalan Ketegan Barat 5, Sidoarjo	-7.34532	112.70274	7	
+Pelangi Mobil	Ruko Kartika Niaga, Jalan Griya Kebraon Selatan 5 2, Surabaya	-7.33187	112.69852	7	
+Badan Kepegawaian, Pendidikan dan Pelatihan	Jl. Teuku Umar No.12, Ngawi	-7.40137	111.44470	7	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu	Jl. Presiden KH. Abdurrahman Wahid No.151, Jombang	-7.53834	112.24603	7	
+SPBU 4457211 Bantar Pelemgadung	Jl. Kartini, Sragen	-7.43096	111.05241	7	g
+Pelindo Regional 3	Jalan Tanjung Perak Barat 610, Surabaya	-7.21628	112.73347	7	
+WMO Pertamina Pelabuhan Gresik	Kantor Kesehatan Pelabuhan Kelas 1 Surabaya Wilker Gresik, J	-7.15624	112.66009	7	
+Pelita Jaya School	Jalan Kertajaya Indah Timur 111, Surabaya	-7.27769	112.78114	7	
+Pelabuhan Umum Pelindo Gresik	Gresik	-7.15565	112.66244	7	
+Istana Pelangi	Jl. Kalimantan No.91, Gresik	-7.14067	112.61626	7	
+Kantor Pelabuhan Brondong - Lamongan, Jawa Timur	Lamongan	-6.87851	112.26910	7	
+Asrama Polisi Pelabuhan Tanjung Perak	Jl. Rejosari Baru, Surabaya	-7.24089	112.61124	7	
+Mako Kompi 2 Pelopor Brimob Klakahrejo Surabaya	Benowo, Surabaya	-7.25601	112.64852	7	
+Pusat Pelayanan Jantung Terpadu	Jl. Dharmawangsa No.24, Surabaya	-7.26910	112.75681	7	h
+Kali Pelem	Wonogiri	-7.88188	111.22238	7	
+Warkop Pelaut	Jl. Niaga 3 No.86 Blimbing, Lamongan	-6.87673	112.29633	7	c
+Produksi Pelangi Musik	Rowogempol Lekok Pasuruan	-7.69589	112.98912	7	
+Kota Pelajar Malang	Malang	-7.94019	112.64072	7	
+Perum Pelem Indah Persada	Perumahan Griya Pelem Indah Persada blok A 1 No.01, RT.03/RW, Kediri	-7.76076	112.16884	7	
+Kantor Pelayanan Pajak Pratama	Jl. Indrapura No.5, Surabaya	-7.24214	112.73322	7	
+Pelabuhan Ikan Nasional	Pasongsongan, Sumenep	-6.88624	113.65469	7	
+Pelangi Mobil	Ruko Kartika Niaga, Jalan Griya Kebraon Selatan 5 2, Surabaya	-7.29829	112.64928	7	
+Pelabuhan Perikanan Pengambengan Jembrana - Bali	Jembrana	-8.38723	114.57938	7	
+Pelabuhan Jamrut Selatan	Surabaya	-7.19866	112.73054	7	
+Master Cuan Saham II Pusat Pelatihan Trading Saham	Jl. Klp. Gading Perumahan Persada Amany No.A2, Malang Kota	-8.02722	112.63336	7	
+Pelabuhan Umum Gersik	Gresik	-7.15548	112.66090	7	
+Villa Pelangi 3	Batu	-7.88115	112.51787	7	
+Komp. Pelabuhan gresik	Gresik	-7.19151	112.64600	7	h
+Pelabuhan Kalimas Pos 4	pelabuhan kalimas pos4 km idola kita, Surabaya	-7.20698	112.73615	7	
+Upt Pp Pelabuhan Perikanan Mayangan	Probolinggo	-7.72917	113.22433	7	
+Pelabuhan Transport	Jl. Simpang Sulfat Sel. III No.23, Malang Kota	-7.96646	112.65430	7	
+Graha Pelita Regency	graha pelita regency, blok AA10, Bondowoso	-7.92600	113.82015	7	
+Kantor Kelurahan Pelem	Jl. Monginsidi No.29, Ngawi	-7.39694	111.45135	7	
+Kantor Kesehatan Pelabuhan Banyuwangi	Jalan Raya Situbondo No. 51, Kalipuro, Banyuwangi	-8.12946	114.39812	7	
+Kantor Pelayanan Pajak Pratama	Jl. Karimata No.54 A, Jember	-8.17650	113.71769	7	
+PKBM Pelita Aushaf Indonesia	Griya Permata Gedangan Blok G2/29, Gedangan, Sidoarjo	-7.38408	112.71825	7	
+Pelabuhan Pelelangan Ikan Puger	Jember	-8.37828	113.47681	7	f
+Dermaga 1 Pelabuhan Gilimanuk Bali	Gilimanuk, Jembrana	-8.16140	114.43752	7	
+Pelabuhan Probolinggo	Probolinggo	-7.74674	113.21609	7	
+Pelabuhan Ketapang (banyuwangi)	Surabaya	-7.25778	112.66386	7	
+Asrama brimob den A pelopor	Surabaya	-7.25699	112.64907	7	
+Warkop Pelangi	Jl. Manyar Tegal No.71, Surabaya	-7.27802	112.77694	7	c
+Pt.pln Area Pelaksana Pemeliharaan Surabaya	Jalan Ketintang Baru X 9, Surabaya	-7.31894	112.72799	7	
+Pelabuhan Sedayu Lawas	Lamongan	-6.87962	112.26945	7	
+SD Kristen Pelangi Kasih	Pasirian, Lumajang	-8.20833	113.11258	7	
+Pelabuhan Perikanan Pengambengan Jembrana - Bali	Negara	-8.38502	114.57576	7	
+Pelabuhan Tanjung Wangi	Jalan Gatot Subroto, Meneng, Banyuwangi	-8.14346	114.40004	7	
+Pelabuhan Kota Pasuruan	Pasuruan	-7.64131	112.91576	7	
+Bumdes Pelangi Nusantara Lobuk	Jl. Raya Lobuk - Tanjung Bluto Sumenep	-7.12581	113.81895	7	
+Pelabuhan Ketapang	Jembrana	-8.34476	114.57153	7	
+BPJR Pelabuhan Probolinggo	Probolinggo	-7.73447	113.22243	7	
+Pelabuhan Dermaga Sarang Rembang	Sarangmeduro Sarang Rembang	-6.73687	111.67076	7	
+Terminal Mirah Pelabuhan Tanjung Perak	Perak Port, Surabaya	-7.21361	112.73270	7	
+Pelabuhan Penyebrangan Gilimanuk - Ketapang	Jembrana	-8.16242	114.43607	7	
+Mal Pelayanan Publik Kabupaten Kediri	Jl. Soekarno Hatta No.14, Kediri Kabupaten	-7.80802	112.04098	7	
+Paguyuban Pelanggan Listrik PT PLN	Jl. Di. Panjaitan, Probolinggo	-7.75086	113.20977	7	
+Sekolah Pelita Permai	Jalan Puncak Sambisari III 6, Surabaya	-7.27878	112.67596	7	
+Pelem Ngaringn	Grobogan	-7.07400	111.15870	7	
+Warkop Pelaut	Jl. Niaga 3 No.86 Blimbing, Lamongan	-6.87874	112.29790	7	c
+Terminal Mirah Pelabuhan Tanjung Perak	Perak Port, Surabaya	-7.23105	112.71481	7	
+Lesehan Pelangi	Jalan Raya Buduan, Situbondo	-7.73477	113.72689	7	c
+Kantor Upp Gilimanuk. Jl Manoper Pelabuhan Gilimanuk	Jln.manover, Jembrana	-8.16348	114.43617	7	
+Pelabuhan Asdp Kamal	Bangkalan	-7.17530	112.72264	7	
+Pelabuhan Jiipe	Gresik	-7.12131	112.60330	7	
+UPT Pelabuhan Perikanan Pantai Muncar	Jl. Pelabuhan No.1, Banyuwangi	-8.44151	114.34351	7	
+PT PLN Unit Layanan Pelanggan Rogojampi	Jl. Raya Lugonto, Banyuwangi	-8.31275	114.29003	7	
+Gedung SCC Pelayanan Publik Sidoarjo	Lingkar Timur Buduran, Sidoarjo	-7.43379	112.73594	7	
+Syahbandar Pelabuhan I Juwana Pati	Pati	-6.70436	111.15375	7	
+Pelabuhan Tanglok	No Jl. Diponegoro No.9d, Sampang	-7.20810	113.25226	7	
+Upt Pelatihan Pertanian	Nganjuk	-7.53718	111.97908	7	
+Home Industri Mop Pel	Karangrejo-purwosari, Pasuruan	-7.74202	112.70362	7	
+Pelabuhan L.C.M Ketapang	Jl. Jenderal Gatot Subroto, Banyuwangi	-8.14337	114.40084	7	
+Selat Bali,Dermaga Pelabuhan Ketapang Banyuwangi	Banyuwangi	-8.14307	114.40060	7	
+Ayam Goreng Sor Pelem	Ronowijayan Siman, Ponorogo	-7.85739	111.49015	7	f
+PELTIM (Pelabuhan Timur) kamal-madura	Bangkalan	-7.17167	112.72546	7	
+Pelabuhan Perikanan Mayangan Probolinggo	Probolinggo	-7.73192	113.22314	7	
+Martabak Pelangi Madyopuro	Martabak Pelangi, Malang	-7.97585	112.67142	7	f
+Pelabuhan Jamrud Utara	Surabaya	-7.19808	112.72639	7	
+Terminal Jamrud Pelindo III Surabaya	Surabaya	-7.19713	112.73192	7	
+Pelabuhan Mirah(Perak),Surabaya	Surabaya	-7.20797	112.73453	7	
+Gedung SCC Pelayanan Publik Sidoarjo	Lingkar Timur Buduran, Sidoarjo	-7.45351	112.73877	7	
+Kantor Kesehatan Pelabuhan Kelas II Probolinggo	Jalan Tanjung Tembaga Baru, Probolinggo	-7.73357	113.21721	7	
+Pemancingan Lembah Manah Pelemgede	Desa Pelemgede Pucakwangi, Pati	-6.82723	111.17268	7	
+Jl. Pelabuhan Kalbut Semiring Situbondo	Situbondo	-7.62895	114.02103	7	
+Jl. Pelabuhan Kalbut Semiring Situbondo	Situbondo	-7.70139	114.00401	7	
+SMKN 1 Pelayaran Kalipuro	Jl. Denpasar No.17X, Banyuwangi	-8.17175	114.36501	7	
+Wisata Pelang	PELANG_TAHULU, Tuban	-6.88536	111.98499	7	
+Pelabuhan Perahugetek Lumpur	Lumpur Gresik	-7.15053	112.65463	7	
+Pelabuhan Canggu, Mojokerto	Mojokerto	-7.42590	112.46293	7	
+Pelabuhan perak	Surabaya	-7.21606	112.73257	7	
+BUMdes Pelemwatu Mandiri	Jalan Raya Batang Gajah 100, Gresik	-7.27387	112.58482	7	
+Satuan Pelayanan Pelabuhan Penyeberangan Gilimanuk	Jembrana	-8.16286	114.43670	7	
+Gor Pelangi Blitar	Jalan Jati, Blitar	-8.10278	112.15287	7	
+SDN Pelemgadung 1	Srimulyo RT 25, Sragen	-7.39318	111.05296	7	
+SDN Pelemgadung 1	Srimulyo RT 25, Sragen	-7.42959	111.02016	7	
+PT Pelindo Energi Logistik Pel	Jalan Prapat Kurung Utara, Surabaya	-7.20948	112.72951	7	
+Perumahan Pelita	Jl. Adi Brata 2 No.37, Malang Kabupaten	-8.12589	112.57874	7	
+Pelabuhan Banyuwangi Jawa Timur	Banyuwangi	-8.10217	114.41001	7	
+UPT Pelayanan Sosial Lanjut Usia	Jalan Raya Panekan 01, Magetan	-7.64492	111.31535	6	
+Pelabuhan Penyeberangan Jangkar	Jalan Pelabuhan 1, Situbondo	-7.73729	114.21017	6	
+Pelabuhan Kalbut Situbondo	Situbondo	-7.62322	114.01920	6	
+Dukun Pelek Pelang	Kudus	-6.75384	110.89104	6	
+PT Pelayaran Nasional Ekalya Purnamasari	Jl. WR. Supratman No.23, Surabaya	-7.28067	112.73825	6	
+Kantor Pengawasan dan Pelayanan Bea dan Cukai	Jl. Raya Situbondo No.37, Banyuwangi	-8.13618	114.39899	6	
+UPT Pelayanan Sosial Lanjut Usia	Jl. Dr. Sutomo, Pasuruan	-7.65542	112.67947	6	
+Lembaga pelatihan khusus "Dian" Sragen	Jalan Raya Sukowati 142, Sragen	-7.42749	111.02306	6	
+Pelabuhan Perikanan Pantai Bajomulyo	Jalan Hang Tuah 79, Pati	-6.71090	111.14999	6	
+Ayam Geprek Pelipur Lara	Jl. Lesanpuro No.1, Malang Kota	-7.98197	112.65984	6	f
+Toko Sinar Jaya Pelas	Desa Pelas Dusun Jenggolo RT 01, RW.03, Jawa	-7.99433	111.97231	6	
+Terminal Mirah Pelabuhan Tanjung Perak	Perak Port, Surabaya	-7.20825	112.73195	6	
+Toko Pelangi	Jalan Bukit Palma 11, Surabaya	-7.25340	112.63329	6	
+Mal Pelayanan Publik Kabupaten Pasuruan	Pasuruan	-7.60808	112.82999	6	
+Best Wood Pellet	Jl. Raya Menganti Wiyung No.353, Surabaya	-7.31399	112.69267	6	
+Asrama Pelajar Lukmanul Hakim	Jalan Raya Plaosan 71, Lamongan	-7.10010	112.19112	6	
+Tugu Pelar bara	Jl. KH. Zainal Arifin No.12, Sumenep	-7.00566	113.85429	6	
+Kantor Kesehatan Pelabuhan Pasuruan	Jl. Jend. S Parman No.80, Pasuruan	-7.63313	112.91924	6	
+Dunia Pelangi Store	Dsn. Kebon RT 008 RW 002 Kelurahan Karangrejo, Bancar	-6.81705	111.76298	6	
+Sulthan Care Sambijajar Pusat Khitan Dan Perawatan Luka Desa Pelem	Jl. Honggokusuman, Grobogan	-7.19713	111.24358	6	h
+Dapur Pelangi Zahra	Surabaya	-7.27054	112.70338	6	f
+Pelabuhan Pasuruan	Jalan Yos Sudarso, Pasuruan	-7.63504	112.91486	6	
+Catering Aqiqah Bunayya Madiun Pelopor Aqiqah ENAK Siap Saji Sesuai Sy	Jalan Pilang Muda 4, Madiun	-7.60959	111.55508	6	f
+Peluang Usaha Laundry	Jalan Titan Asri IX F/9, Malang	-7.95637	112.65446	6	
+Peluang Usaha Laundry	Jalan Danau Sentani Timur 45, Malang	-7.97993	112.66550	6	
+Cafe Pelangi	Talun, Montong	-6.94403	111.91924	6	c
+Kantor Brimob Detasemen B Pelopor	Malang Kabupaten	-7.96715	112.68539	6	
+Pelabuhan Pasuruan	Jalan Yos Sudarso, Pasuruan	-7.63389	112.91705	6	
+Apotek Pelengkap	Jl. IR. H. Juanda, Jombang	-7.54868	112.23552	6	h
+Kantor Pelindo Multi Terminal Tanjung Wangi	Jalan Situbondo - Banyuwangi, Klatak, Kecamatan Banyuwangi	-8.12627	114.39759	6	
+Masjid Darussalam Pelem Pare kabupaten kediri	Kediri	-7.76038	112.17365	6	m
+Mal Pelayanan Publik Kabupaten Banyuwangi	Jl. Sritanjung No.1, Banyuwangi	-8.21040	114.37427	6	
+Pelabuhan Muncar	Jl. Pelabuhan Muncar, Banyuwangi	-8.44280	114.34497	6	
+Pelabuhan Tasik Agung Rembang	Pelabuhan Tasik Agung Rembang	-6.70328	111.33395	6	
+Kantor Pengawasan Dan Pelayanan Bea Dan Cukai	Jalan Jenderal Jl. Ahmad Yani Timur No.74, Tulungagung	-8.06570	111.90273	6	
+Lembaga Pelatihan Kerja Grand Family	JL. RAYA LUMAJANG DEPAN TERMINAL ANGKUTAN JORONGAN LECES, Probolinggo	-7.89865	113.25192	6	
+GBT Pelangi Kasih	Jl. Wonokromo VI No.12, RT.003/RW.06, Surabaya	-7.30178	112.73588	6	m
+Pelabuhan Nusantara Sedayulawas	Jl Raya deandles sedayulawas, Lamongan	-6.87842	112.27100	6	
+KB-TK Pelangi	Blk. A, Perumahan Jl. Larangan Mega Asri No.135 nomor 134, Sidoarjo	-7.46666	112.71045	6	
+Terminal Penumpang Pelabuhan Gresik	Jl. Martadinata, Gresik	-7.15535	112.66213	6	
+Pelangi Garden	Jl. Panjang Rejo No.RT03, RW.20, Sukoharjo	-7.57254	110.86526	6	
+Toko Pelangi	Sidomulyo, Tuban	-6.90057	112.04859	6	
+Koperasi Pegawai Pelabuhan Indonesia	Jalan Perak Barat 308, Surabaya	-7.21406	112.73386	6	
+Info Pelatihan dan Job Fair Gratis Disnaker Surabaya	Jalan Gunung Anyar Jaya Tengah 17, Surabaya	-7.33664	112.79642	6	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu	Jl. Aloon-Aloon Utara No.6, Ponorogo	-7.86984	111.46212	6	
+Galeri Pelayanan Dinas Kependudukan Dan Pencatatan Sipil Kabupaten Jem	Jalan Hayam Wuruk, Jember	-8.18415	113.66357	6	
+PT Pelita Mekar Semesta	Raya Desa Sumput, Gresik	-7.34433	112.59492	6	
+Gudang Peluru Surabaya	Jalan Kedung Tarukan Baru 1a, Surabaya	-7.26614	112.76156	6	
+Mall Pelayanan Publik Blora	Blora	-6.97220	111.46102	6	
+Lapangan Tennis PELTI	Madiun, Jalan Pahlawan 38	-7.62548	111.51945	6	
+Lembaga Pengkajian, Pelestarian & Pengembangan Budaya Jawa Raket Prasa	Jalan Kecipir 36, Malang	-8.01023	112.63566	6	
+Pelindung kaca rumah hotel apartemen ruko	Jalan Taman Aloha V D3/11A, Sidoarjo	-7.42647	112.68719	6	
+pelabuhan bawean	Surabaya	-7.32868	112.74300	6	
+Pelabuhan Tasik Agung Rembang	Pelabuhan Tasik Agung Rembang	-6.70023	111.33400	6	
+Lembaga Pendidikan Pelita Kasih	Jl. Masegit No.5, Pamekasan	-7.16268	113.48354	6	
+SMK Pelita	Lorong 4, Blora	-6.93953	111.28664	6	
+Pelabuhan Tradisional Kalimas	Jalan Kalimas Baru, Surabaya	-7.21039	112.73709	6	
+Kantor Pelayanan SIM SATLANTAS	Jalan Cipto, Malang Kota	-7.96799	112.63593	6	
+Ramen and Dim Sum Pelataran Kopi	Jl. Sunan Kudus No.13A, Tuban	-6.89480	112.04417	6	f
+Gudang peluncur cabe	maps; Gudang peluncur cabe, Blitar	-8.06666	112.13190	6	
+Wisata Telaga Pelemwatu	jalan raya Pelemwatu Menganti gresik	-7.30236	112.62550	6	
+Balai Desa Pelang	Jalan mantup - mojokerto	-7.22912	112.37103	6	
+Pelabuhan Perikanan Nusantara Brondong, Lamongan	Lamongan	-6.90665	112.22229	6	
+Pelet Nirwana	Wonorejo permai utara IX/102, Surabaya	-7.31542	112.79408	6	
+Pendidikan dan Pelatihan Hemodialisis Rumah Sakit Universitas Airlanga	Jl. Dharmahusada Permai, Surabaya	-7.27001	112.78558	6	h
+Kantor Desa Pelang Kidul	Jl. Pelang Kidul No.1, RT.05/RW.02, Ngawi	-7.44628	111.32372	6	
+Griya Buku Pelangi Sastra	Malang	-7.95896	112.62431	6	
+Bunga Pelita Cafe Nursery	Bondowoso	-7.92586	113.82294	6	c
+Markas kopi pelopor	RT.02/RW.01 Krajan, Pacitan	-7.99987	111.19098	6	c
+Pelatihan satpam birawidha	Central Park Regency 31, Surabaya	-7.32155	112.72791	6	
+Agency Dinas Penanaman Modal Dan Pelayanan Terpadu	Sidoarjo	-7.44821	112.70374	6	
+TKIT Nurul Islam Pelem	Jl. Lesti II No.58, Kediri Kabupaten	-7.75453	112.16908	6	
+Pasar Ikan Pelabuhan Kota Pasuruan	Pasuruan	-7.63465	112.91141	6	f
+Lapangan Peleman	Jl. Raya Sukowati, Sragen	-7.39532	110.85920	6	
+UPT Pelayanan Sosial Tresna Werdha	Jember	-8.31901	113.48065	6	
+PG TK TPA Pelangi Nusa	Jl. Trunojoyo No.10, Sidoarjo	-7.44811	112.72306	6	
+Kantor Pelangi Indonusa	Unnamed Rd No.65152, Malang Kabupaten	-7.90652	112.63062	6	m
+Air Terjun Pantai Pelang	Hutan, Trenggalek	-8.25744	111.42191	6	
+Toko Pelangi	Jalan Raya Krian 124, Sidoarjo	-7.40880	112.58258	6	
+Warung Pelangi	Jl. Salak II, Nganjuk	-7.57733	112.07756	6	c
+Pabrik Bio Septic Tank Pelabuhan Brondong Lamongan, WA 0812-9627-2689	Supplier Bio Septic Tank Pelabuhan Brondong Lamongan> Jl. La	-6.89592	112.24043	6	
+Pelangi Seafood	Jl. Soponyono No.5B, RT.004, Pati	-6.74922	111.04491	6	f
+Dinas Penanaman Modal Pelayanan Terpadu Satu Pintu Kabupaten Situbondo	Jl. Pb. Sudirman Timur GOR Baluran No.20, RT.000/RW.000, Situbondo	-7.70874	113.99589	6	
+Warkop Pelangi	Jl. Lengkong-Kertosono No.02B, Nganjuk	-7.53501	112.07513	6	c
+Toko Pelangi Semen Kediri	Jalan Tidar, Kediri	-7.82827	111.98434	6	s
+Perpustakaan Pelangi	Jl diponegoro no 75 desa Sambungmacan kec Sambungmacan, Sragen	-7.36691	111.11436	6	
+Kantor Kesehatan Pelabuhan Kelas II Probolinggo	Situbondo	-7.70107	113.95272	6	
+Graha Pelumas Kediri	Jl. A. Yani (depan Yonif 521), Kediri	-7.81952	112.01690	6	
+Pelabuhan kalianget	Jalan Pelabuhan - kalianget, Surabaya	-7.23381	112.76179	6	
+Pelabuhan Rembang	Jalan Gajah Mada, Rembang	-6.70391	111.33122	6	
+Bengkel Setel Pelk Ndemo	Jalan Raya Jombang, Lamongan	-7.11164	112.16532	6	
+Toko Pelangi	Jalan Raya Krian 124, Sidoarjo	-7.40996	112.58169	6	
+Pelampung Renang Busa	Jalan Langsep 3, Batu	-7.89204	112.51482	6	
+PT. Pelangi Artha Anugrah	Jalan Kahuripan 26, Sidoarjo	-7.41916	112.72768	6	
+Catering Aqiqah Bunayya Madiun Pelopor Aqiqah ENAK Siap Saji Sesuai Sy	Jalan Pilang Muda 4, Madiun	-7.62635	111.54823	6	f
+Hotel School and Tourism Pelita Nusantara	Jl. Balowerti II No.26-30, Kediri Kota	-7.81018	112.01559	6	
+Unit Pelayanan BPKP Kabupaten Kediri	Pasar Pamenang Blok IV A. 21, Jl. Argopuro No.1, Kediri Kabupaten	-7.76682	112.19254	6	
+Pelipurlara Led Variasi	Jl.suparjan M.W bujel gg1 ,RT03/RW1 Kec.mojoroto Kota KEDIRI	-7.80296	111.98598	6	
+Sanggar Seni Pelangi Ngesthi Budaya	Jalan Tegal Asri, RT.04/RW.07, Karanganyar	-7.59553	110.95744	6	
+SDN PELEM 1 Kertosono	Nganjuk	-7.60150	112.09473	6	
+KB Pelangi	grobogan gg:2, Jombang	-7.39381	112.21601	6	
+Unit Pelayanan Psikologi Sang Surya	Jl. Sumatera No.101, Gresik	-7.16111	112.61580	6	h
+Gita Pelangi Jember | Jember	Perum. Demang Mulya Blok J No.7, Jember	-8.18681	113.69789	6	
+GBT Kristus Pelepas	Jl. S. Supriadi Jl. S. Supriadi Gg. 6 No.36, Malang Kota	-7.99624	112.61774	6	m
+Hijab Corner Id Butik Pelangi Etnik - Pop Batik	Jalan Mt Haryono 132, Malang	-7.93963	112.60770	6	
+SMK Pelayaran Yahari	Jalan KH Hasyim Asyari 162, Sidoarjo	-7.39296	112.67246	6	
+Pelabuhan Kalimas	Jl. Kalimas Baru No.136, RT.002/RW.10, Surabaya	-7.19970	112.73467	6	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Jomba	Jalan KH Wahid Hasyim 155, Jombang	-7.55464	112.23566	6	
+Pelajar NU Pangkur	Dsn. Nguluh, Ds. Babadan, Kec. Pangkur, Kab. Ngawi	-7.51232	111.57905	6	
+Kantor Kesehatan Pelabuhan Kelas 1 Surabaya Wilker Gresik	Jalan Harun Thohir Gang 9 11, Gresik	-7.15666	112.65930	6	h
+Waroeng Pelosok	Jugong, Jl. Raya Pitu, RT.02/RW.03, Ngawi	-7.38181	111.43585	6	f
+Pelita Apotik	Jalan KH Wahid Hasyim 97, Kediri Kota	-7.82262	112.00580	6	h
+Pelabuhan Rasa Restaurant and Cafe	Blora	-7.13441	111.60413	6	c
+Es Pelangi Awan	Jl. Raya Batu Mulia, Gresik	-7.33571	112.63912	6	c
+Pelangi Daycare and Treatment Centre	No. 76 Blok C-39, Jl. Raya Jemursari, Surabaya	-7.32358	112.74276	6	
+Pelabuhan Penyeberangan Jangkar	Jalan Pelabuhan 45, Situbondo	-7.74967	114.21109	6	
+Pasar Ikan Pelabuhan Kota Pasuruan	Pasuruan	-7.63796	112.91322	6	f
+SD Negeri 1 Pelang	Lamongan	-7.22758	112.37073	6	
+Kolam Renang Pelem	Jl. Mas, Kediri Kabupaten	-7.76322	112.17338	6	
+Plasa Telkom Unit Pelayanan Gilimanuk	Jembrana	-8.16467	114.43688	6	
+Es Serut Pelangi & Pentol Kuah	Jl. Diponegoro, Blitar	-7.99638	112.11973	6	c
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Malan	Jl. Trunojoyo No.4, Malang Kabupaten	-8.14857	112.57554	6	
+Pelabuhan Perikanan Pantai Muncar Banyuwangi	Pantai Muncar, Banyuwangi	-8.43858	114.34700	6	
+Pelangi Advertising & Promotion Bag	Jl. Ngagel Mulyo XV No.1, Surabaya	-7.29659	112.75234	6	
+Alken Lines PT Pelayaran	Jalan Kemayoran Baru 30, Surabaya	-7.24243	112.73090	6	
+Angkringan Barisan Pelopor	RT.02/RW.01 Krajan, Pacitan	-7.99981	111.19099	6	c
+Pelabuhan Cangkarman	Sea, Jawa	-7.12495	113.79650	6	
+Pelabuhan Juwana	Pati	-6.70507	111.15463	6	
+Pelabuhan Ketapang	Jalan Jenderal Gatot Subroto, Banyuwangi	-8.14283	114.39983	6	
+Smks Pelita Bangsa Sumberlawang	PROYEK KEDUNGOMBO KM. 1, Sragen	-7.32752	110.85997	6	
+Unit Pelaksana Teknis Llaj Malang	Jalan Mondoroko, Malang	-7.91500	112.65567	6	
+Optik pelangi sidoarjo	Jl. Bluru Kidul No.28, Sidoarjo	-7.44659	112.72649	6	
+Warung Kopi Pelayaran Gaden	Blimbing,paciran, Lamongan	-6.87389	112.29964	6	c
+Pelayanan SKCK Polres Probolinggo	Jl. Raya Panglima Sudirman No.2, Probolinggo	-7.76430	113.38966	6	
+Pelabuhan Khusus PT Semen Indonesia	Tuban	-6.78977	111.89890	6	
+PELANGI CAT kembangan	Grobogan	-7.12605	111.12830	6	
+Kantin Politeknik Pelayaran Surabaya	Surabaya	-7.34358	112.79472	6	f
+PT. Pelayaran Cahaya Makmur Sejahtera	Gang Kebalen Wetan I 84A, Surabaya	-7.22722	112.73586	6	
+Masjid Walisongo Pelemdodol	Gresik	-7.26566	112.57844	6	m
+Wisata Pelang Official	Dusun Pelang Desa Tahulu Kecamatan Merakurak Kabupaten Tuban	-6.90640	112.00443	6	
+Vaporta Pelem campurdarat	Jl Pelem campurdarat	-8.16090	111.87727	6	
+Terminal Bus Pelabuhan Gilimanuk	Jembrana	-8.16371	114.43717	6	
+Peluang Bisnis Nasa	Dusun Mojogede rt 2 rw 5\nDesa Gintungan\nkecamatan Kembangb, Lamongan	-7.24951	112.38651	6	
+Bengkel Mobil Pelangi Motor	RT.01/RW.08, Tulungagung	-8.14605	112.05521	5	
+Pelabuhan Telaga Biru	Unnamed Rd, Bangkalan	-6.88794	113.08551	5	
+Pelatihan.Kudus	Jl. Conge Ngembalrejo No.99, Ngembal Rejo, Ngembalrejo, Kudus	-6.80332	110.87926	5	
+PERAYA (Lembaga Pendidikan dan Pelatihan Penerbangan)	Travel Juanda Jombang, Juanda Regency DD/14, Sidoarjo	-7.36746	112.76579	5	
+Bidang Pelayanan Medik RSUD Dr. Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26641	112.75861	5	h
+Warles Pelangi Gubugklakah	Jalan Raya Gubugklakan 4, Malang Kabupaten	-7.90772	112.65861	5	f
+Pelajar Muhammadiyah Gondanglegi	Malang	-7.94501	112.61176	5	
+PLN Unit Pelayanan Jaringan Jember	Jl. PB Sudirman No.114, Jember	-8.15768	113.71104	5	
+Pusat oleh2 khas Probolinggo, Pelangi sari	Jalan Raya Tongas, Probolinggo, Jatim	-7.75204	113.17750	5	
+Wisata Batu Pelangi	Jl. Kluwung, Jombang	-7.74511	112.35814	5	
+Outbound Kebun Sagu Pelang Tuban 0812-4954-8615	Dusun Krajan, Ds. Kapu, Kec. Merakurak, Kab. Tuban, Jawa Tim	-6.88994	111.98586	5	
+Pelo Juice	Sumberwadung, RT/RW : 34/12, Kaligondo, Genteng, Banyuwangi	-8.30362	114.11523	5	f
+Pelabuhan Rakyat	Surabaya	-7.19957	112.73490	5	
+Pelangi sticker pati ecer dan grosir	Ruko desa semampir no.7&8 jln.pati gabus km.01/selatan termi	-6.76434	111.05177	5	
+Sppbe Pt. Nawa Pelita Raya	Sidoarjo	-7.35914	112.68315	5	s
+Kantor Kepala Desa Pelem	Magetan	-7.57025	111.41544	5	
+Peluang Bisnis NASA-Sumenep	Jalan Raya Lenteng 10, Sumenep	-7.03976	113.74655	5	
+Pelatihan.Kudus	Jl. Conge Ngembalrejo No.99, Ngembal Rejo, Ngembalrejo, Kudus	-6.84106	110.89922	5	
+Lembaga Pelatihan Penerbangan	Juanda Regency 14, Sidoarjo	-7.45338	112.71999	5	
+PT Media Pelopor Indonesia	Jl. Semampir Tengah No.43, Surabaya	-7.30713	112.78168	5	
+pelabuhan ujung - kamal	jln perak surabaya	-7.23069	112.72899	5	
+Kantor Pelayanan Pajak Pratama	Jl. Dinoyo No.111, Surabaya	-7.28584	112.74567	5	
+Badan Pelayanan Perijinan Terpadu Kab. Banyuwangi	Jalan Jenderal A. Yani, Banyuwangi	-8.22229	114.36820	5	
+Pelabuhan Terminal Peti Kemas (Tps)	Jalan Tanjung Mutiara, Surabaya	-7.21714	112.72282	5	
+Kantor Pelayanan Terpadu Kabupaten Lumajang	Lumajang	-8.13557	113.21484	5	
+Kantor Pelayanan Pajak Bumi dan Bangunan	Jalan Jenderal Sudirman 3, Pamekasan	-7.16176	113.48347	5	
+Pelabuhan Gresik	Jalan Yos Sudarso 1, Gresik	-7.15528	112.66009	5	f
+Tempe ngabar (pasar pelabuhan canggu)	Pasar, Mojokerto Kabupaten	-7.42299	112.46619	5	f
+Pelangi Bunda	Jalan Slamet Wardoyo, Lumajang	-8.13520	113.21294	5	
+Warkop Sor Pelem	Dsn. Tumpangsari, RT. 02 RW. 02, Ds, Tulungagung	-8.05030	111.97192	5	c
+Kantor Pelayanan Perizinan Terpadu	Jalan Mayjend Panjaitan 12, Madiun Kota	-7.65286	111.53036	5	
+Kantor Pelayanan Kekayaan Negara dan Lelang Malang	Jalan S Supriadi 157, Malang	-7.99763	112.61926	5	
+Foto Pelangi Warna	Jl. Sigura - Gura Ruko 3 No.34, Malang Kota	-7.95773	112.60783	5	
+Pelung Suroboyo	Gang Mawar 22B, Surabaya	-7.26073	112.69156	5	
+Pelangi Baby Shop	Jl. R.Suprapto, Grobogan	-7.09626	110.91326	5	
+UPT Pelayanan Penempatan & Perlindungan TKI Surabaya	Jalan Jagir Sido Mukti II 358, Surabaya	-7.30353	112.74690	5	
+Peluang Usaha Rumah Makan Yang Ciamik	Jalan Soekarno Hatta 76, Malang	-7.93818	112.62907	5	f
+Pintu masuk Pelabuhan ASDP Pacuran	Jl. Deandles Dusun Ngebrak, Kel Jl. Genting Barat, RT.02/RW., Lamongan	-6.87006	112.36665	5	
+Pelabuhan Timur Ujung Kamal	Kamal, Bangkalan	-7.02475	112.74297	5	
+Pelangi Nusantara	Jalan Wijaya Barat 84, Malang	-7.96886	112.60665	5	
+Yayasan Pelangi Nusantara Singhasari	Jalan Wijaya Barat 84, Malang Kabupaten	-7.88976	112.66312	5	
+Pelindo III Surabaya	Jalan Tanjung Perak Barat 610, Surabaya	-7.19830	112.73254	5	
+Balai Pelayanan Kesehatan Kecil, Khusus, dan Berkelanjutan	Jl. Raya Nguter No.01, Sukoharjo	-7.73213	110.87081	5	
+Penginapan Pelengkung Hotel dan Resto	Jalan Yos Sudarso, Kecamatan Banyuwangi	-8.16882	114.38811	5	
+Pelabuhan Lalang	Singaraja, Banyuasri, Buleleng	-8.14367	114.53998	5	
+SD Kristen Plus Pelita Kasih	Jl. monginsidi No.4, Malang Kabupaten	-7.83167	112.69269	5	
+PT Pelindo III Kantor Pusat	Surabaya	-7.26108	112.76793	5	
+Pelas Palang	Jl. Raya Daendles, Tuban	-6.90158	112.14592	5	f
+Balai Pelayanan Perkebunan Kecamatan Ngrambe	sanggrahan,ngrambe, Ngawi	-7.50850	111.20586	5	
+Balai Pelayanan Sosial PMKS Jalanan	Jl. Pahlawan No.5, Sidoarjo	-7.45025	112.71097	5	
+Jembatan Pelangi Menjing	menjing, kelurahan, RT.03/RW.05, Sukoharjo	-7.61766	110.92593	5	
+Pelabuhan Ikan Bintaro	pelabuhan bintaro, Sumenep	-7.00859	113.99558	5	f
+Mal Pelayanan Publik Kabupaten Pati	Pati	-6.76437	111.01112	5	
+POLSEK Pelabuhan Gresik	Jalan Panglima Sudirman, Gresik	-7.16865	112.65442	5	
+Taman Pelangi	Dharmahusada indah selatan I, Surabaya	-7.23693	112.79095	5	
+Pelabuhan Perikanan Pantai	Jl. Diponegoro No.50, Rembang	-6.70173	111.33768	5	
+BAKSO MIE Pelangi	harmoni kota tulangan, Sidoarjo	-7.48129	112.60207	5	f
+PAUD Laskar Pelangi Petung	Jember	-8.21564	113.57868	5	
+Pelabuhan Pelelangan Pantai Mayangan	Mayangan, Probolinggo	-7.74505	113.20397	5	
+UPT Pelayanan Sosial Tresna Werdha	Jl. Jend A. Yani No.46, Kediri Kabupaten	-7.76449	112.19698	5	
+Dinas Penanaman Modal Dan Pelayanan Terpadu Satu Pintu Kabupaten Karan	Karanganyar	-7.59854	110.95167	5	
+Mie Ayam & Bakso Pelangi	Ds. Jambangan, Ngawi	-7.44221	111.33813	5	f
+Perumahan Graha Pelita Asrikaton Blok E No 32	Graha Pelita Asrikaton No.E32, Malang	-7.96442	112.68175	5	
+Pelabuhan Sapi Kalibuntu Kraksaan	Jalan Pelabuhan 381, Probolinggo Kabupaten	-7.73755	113.41702	5	
+Pelabuhan Besuki	Situbondo	-7.72689	113.68722	5	
+Gudang Sambox Pelangi Audio Sound System	Nganjuk	-7.61998	112.02023	5	
+Lembaga Pendidikan Pelita Ilmu Kota Kediri	Jl.Sapto Argo no 114 Kelurahan Mrican Kec Mojoroto Kota Kedi	-7.78625	112.00027	5	
+Coffee Pelangi	Cendoro Njar Kidol, Tuban	-6.93249	112.13537	5	c
+Laskar Pelangi Community	Jl. KH Ahmad Dahlan, RT.002/RW.10, Jember	-8.21557	113.58001	5	
+Pelatihan Pramugari "NG"	Jalan Ijen 20, Malang	-7.96434	112.62209	5	
+Pelabuhan Rakyat Gresik	Jl. Yos Sudarso No.Blok 1, Gresik	-7.15565	112.66055	5	
+Pelosok Cell	Sragen	-7.32255	110.92615	5	
+Coban Pelangi	Bangkalan	-7.05918	112.79453	5	
+Pelangi Homestay	Jalan Panderman 270, Batu	-7.89408	112.53217	5	
+pelatihan terapis totok jari Nusantara	Harmoni Kota A/4, Sidoarjo	-7.46226	112.66441	5	
+Yayasan Pelita Hati	Sumenep	-7.02693	113.76938	5	
+Pelatihan Ahli K3 dan Training HSE Umum	Jalan Muhammad Rasyid 9, Malang	-7.98494	112.59667	5	
+LKP Pelita Comp	Jalan Manggar 09 RT. 34/05, Malang Kota	-7.95325	112.62880	5	
+Lembaga Kursus dan Pelatihan Modes Mimin Malang	Jalan Rogonoto 44, Malang	-7.89448	112.67645	5	
+Pelita Jaya School	Jalan Sutorejo Utara 8, Surabaya	-7.26659	112.79366	5	
+Kantor Pelayanan Pajak Pratama Surabaya Genteng	Jalan Kayon, Surabaya	-7.23404	112.74791	5	
+SMK Pelayaran Bhakti Samudera	Jl. Simo Hilir Raya No.12, Surabaya	-7.27401	112.70392	5	
+Teluk Lamong Pelindo III	Tambak Osowilangun, Surabaya	-7.21467	112.65509	5	
+Pelabuhan Perikanan Tamperan Pacitan	Pacitan	-8.22590	111.07149	5	
+UD Wahyu Djojo Pelangi Sakti Nusantara	Jalan Pattimura, Gang 2, Gedangsewu, Boyolangu, Tulungagung	-8.07550	111.88816	5	
+Toko Pelangi Needle Craft	Ruko Graha Niaga Citra 7, Jl. Rungkut Madya, Surabaya	-7.33198	112.78235	5	
+Toko Rainbow pelangi batu alam	Toko Rainbow Pelangi Batu Alam, Surabaya	-7.28177	112.78059	5	
+Pelabuhan Tambangan	Selokajang, Blitar	-8.10894	112.05660	5	
+Pelangi Wlingi	Blitar	-8.07910	112.32594	5	
+Gtrcwonogiri pelayanan sewa mobil tour & trevel	Jalan Wonogiri-Purwantoro 1	-7.82733	111.18063	5	
+Kantor Jasa Pelayanan Perpajakan	Jalan Ir Sutami 29, Kediri	-7.81372	112.03275	5	
+Daftar Reseller Agen Tiket Kapal Laut PELNI	Jalan Diponegoro 91/91, Sidoarjo	-7.45627	112.71439	5	
+Es Pisang Ijo Pelangi Tenggilis	Jl.Raya Tenggilis (Sebelah Apotek SABA), Surabaya	-7.32028	112.75791	5	f
+BP2IP Balai Pendidikan dan Pelatihan Ilmu Pelayaran Surabaya Gunung An	Surabaya	-7.31121	112.68797	5	
+Pasar Pelabuhan Desa Canggu	Mojokerto	-7.42299	112.46619	5	f
+Pelangi TOYS Tegalwero	Selatan Jembatan Tegalwero, Pati	-6.74981	111.01708	5	
+Gereja Pelayanan Kristen	Jalan Mayjen DI Panjaitan 21, Ngawi	-7.41142	111.43134	5	m
+Pemakaman Umum Desa Pelem	Magetan	-7.57266	111.42014	5	
+Unit Pelaksana Teknis Dinas	Jalan Penawangan-Sedadi 12, Grobogan	-7.01667	110.91701	5	
+Warung Godeh Pelu Soko	Jl. Raya Sundulan, Tuban	-7.11817	111.96504	5	f
+Vocational School Pelita Harapan	Jalan Diponegoro 94, Bojonegoro	-7.14697	111.60406	5	
+Kantor Pusat UPT Pelatihan Kerja Surabaya	Jalan Dukuh Menanggal, Surabaya	-7.33881	112.72154	5	
+Pelabuhan kalianget	Sumenep	-7.04178	113.91222	5	
+Warung Peleng	Jl. Kyai Sahlan No.19, Gresik	-7.11707	112.60269	5	c
+Mulya Jaya Optikial Tempat Pelayanan Kaca Mata	Jalan A Yani 6, Trenggalek	-8.04011	111.70995	5	
+PAUD Pelangi Harapan Bunda	RT.02/RW.02, Pati	-6.80664	111.10042	5	
+Pelem watu	Gresik	-7.26660	112.58578	5	f
+Pelabuhan Raja	Rembang	-6.72623	111.65599	5	
+Pusat Pembinaan Pelatihan K3	Jalan Raya Kendalsari 53, Surabaya	-7.31321	112.78606	5	
+Pelabuhan Paciran	Jalan Raya Paciran, Lamongan	-6.87701	112.38942	5	
+Pelabuhan Paciran	Jalan Raya Paciran, Lamongan	-6.87604	112.38328	5	
+Warkop Sor Pelem	Kedung Kumpul, Lamongan	-7.36179	112.09837	5	c
+Pelem agung	rt 02 rw 02 dk tlogo ds dalangan kec todanan kabupaten blora	-6.94037	111.18509	5	
+KB Pelangi Kasih	gudang, asembagus, Situbondo	-7.71713	114.21149	5	
+Pelabuhan Dermaga Timur PT. TPPI	Tuban	-6.89627	112.04007	5	
+Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kota Kediri	Jl. Jend Jl. Basuki Rahmat No.15, Kediri Kota	-7.81244	112.01401	5	
+KIOS JAMU sikabayan-kampung Pelangi	Jalan raya pagerwojo ,Desa mulyosari, Tulungagung	-8.00281	111.81828	5	f
+Pelangi Mojosari	Jl. Brawijaya No.51-53, Mojokerto Kabupaten	-7.52103	112.56693	5	
+PT. Pelabuhan Indonesia	Jl. Perak Timur No.620, Surabaya	-7.19829	112.73302	5	
+Pelindo III Surabaya	Tanjung perak, Surabaya	-7.27874	112.79227	5	
+Pelabuhan Pokadalala	Sidoarjo	-7.37603	112.79097	5	
+Spirit Pelangi Nganjuk	Jl. Wilis II C no 09 Nganjuk, Jawa Timur - Indonesia	-7.61109	111.91407	5	
+ngesor pelem	Sumberpoh, Probolinggo	-7.85667	113.33297	5	
+Lesehan Pelangi	Jl. Sumber Boto, RT.04/RW.03, Jombang	-7.63089	112.32337	5	f
+Cv.media Pelangi	Jalan Raya Bypass Juanda 5, Sidoarjo	-7.38707	112.60045	5	
+Pelajar	Jalan Diponegoro 76, Sragen	-7.42746	111.03043	5	
+Pelabuhan jangkar situbondo	Situbondo	-7.69278	114.07515	5	
+Pelabuhan Taddan Camplong	Pulau Madura, Jawa	-7.22095	113.29778	5	
+Ayam geprek djogjakarto pelopor ayam geprek di kota SOLO	jl. utaranya pondok assalam kampus UMS pabelan solo, Surakarta	-7.55522	110.85865	5	f
+KB Pelangi Kasih	gudang, asembagus, Situbondo	-7.74990	114.22632	5	
+POLSEK Kawasan Pelabuhan Gresik	Jalan Yos Sudarso, Gresik	-7.15524	112.66135	5	
+Tempat Pelelangan Ikan Prigi	Pantai prigi	-8.26377	111.71554	5	
+Pellangi collection	City of Tomorrow Mall, Jalan Ahmad Yani 288, Surabaya	-7.34519	112.72723	5	
+Kantor Pelayanan Pajak Pratama	Karanganyar, Surakarta	-7.58323	110.90898	5	
+Pelatihan Kerja Internet Marketing Muhajirin, Telp/WA : 0882-2611-0625	Jalan Raya Sungon 59, Sidoarjo	-7.44672	112.68172	5	
+Pelayaran Sakti Inti Makmur	Jalan Pahlawan 36, Gresik	-7.15986	112.65524	5	
+Toko Pelangi	Jl. Klayatan II No.54 A, Malang Kota	-8.00215	112.61507	5	
+Pelangi Foto Studio	Jl. MT. Haryono No.130, Malang Kota	-7.94137	112.60901	5	
+Pelabuhan Wilmar	Jalan Kapten Darmo Sugondo, Gresik	-7.17128	112.60365	5	
+Pelabuhan kalianget	Jalan Pelabuhan - kalianget, Surabaya	-7.23048	112.76857	5	
+Pkbm Tirta Pelangi	Jl. Raya Sumbermanjing Wetan, Malang Kabupaten	-8.27074	112.69442	5	
+Pelangi Sticker	Jl. Raung No.178, Kediri Kota	-7.83805	111.99326	5	
+CV. Pelayanan Prima	Jalan Raya Blimbing 17, Lamongan	-6.87177	112.28120	5	
+Kampoeng Pelabuhan Gresik	JL. Yos sudarso utara, Gresik	-7.15528	112.66171	5	
+Pelangi Bakery	Jl. Jeruk, Sidoarjo	-7.36990	112.71324	5	f
+Dermaga II pelabuhan penyebrangan ujung	Tanjung perak, Surabaya	-7.20608	112.73241	5	
+Tempat Pelelangan Ikan Muncar	Banyuwangi	-8.43375	114.34036	5	
+Kantor Pelayanan Pajak Pratama – Pasuruan-Pasuruan	Jalan Panglima Sudirman 29, Pasuruan	-7.64977	112.90219	5	
+Pelangi Jenggolo	Jl. Jenggolo No.48, Sidoarjo	-7.44058	112.71996	5	
+Warung Tahu Lontong & Lalapan Pelita	Jalan Pelita, Bondowoso	-7.92938	113.81788	5	f
+Bengkel sederhana motor press & stell pelk sidayu	RT09 RW05 karangrejo ujungpangkah, Gresik	-6.98807	112.55772	5	
+Pelabuhan Camplong	Jl.Raya Sampang Pamekasan	-7.21736	113.44218	5	
+warkop pelangi	Mojokerto	-7.54763	112.61545	5	c
+Lakon Pelayanan Jasa Bermutu	JL.Sipil - Arsitektur Brawijaya Ketawanggede, Lamongan	-7.12425	112.42069	5	
+Kantor Pelayanan Perizinan Terpadu Kabupaten Pamekasan	Pamekasan	-7.16075	113.48545	5	
+UPT Pelayanan Penempatan & Perlindungan TKI Surabaya	Jalan Jagir Wonokromo 358, Surabaya	-7.30649	112.75925	5	
+Pelangi Topko	Jalan Raya Rungkut Madya 7, Surabaya	-7.33130	112.77644	5	
+Pelni. PT Persero – Banyuwangi-Banyuwangi	Wongsorejo	-7.88128	114.32468	5	
+Pelkat PKB Maranatha Surabaya	Jl. Yos Sudarso No.2-4, RT.004/RW.06, Surabaya	-7.26088	112.74615	5	
+Pt.Pelabuhan Tanjuk Priuk Surabaya	Sidoarjo	-7.34203	112.71254	5	
+Mesin Pelet Ikan Apung	Jalan Danau Jonge H4 E42, Malang	-7.97489	112.67010	5	
+Pelumas Petroasia Banyuwangi	Jalan Wijaya Kusuma 7, Banyuwangi	-8.20857	114.35114	5	
+Kursus Komputer - Pelatihan & Privat	Jalan Letjen S Parman 4, Malang	-7.95499	112.63860	5	
+Bengkel Pelangi Motor	Jl. Raya Wonogiri- Ponorogo No.5	-7.82693	111.12635	5	
+Sego Lalapan De yuk (pelopor kulit & jeroan)	Jl. Serayu Timur No.148, Madiun	-7.64876	111.52886	5	f
+Pusat pelelangan motor & mobil kendaraan bermotor	Jl. Letjend Suparman Jl. Panjaitan, Tinalan, Kec.\n\nPesantr	-7.82995	112.02816	5	
+Pelangi Baby Shop	Jl. Kiai Saleh, Pati	-6.75061	111.03765	5	
+Lapangan Desa Pelem Gabus Grobogan	Jalan Raya Sulur Cepu, Grobogan	-7.19311	111.23459	5	
+Aqiqah-Qurban Budget untuk Pelosok Desa	Dusun Prancak, RT 3 RW 1, Desa Cokrokembang, Kec. Ngadirojo, Pacitan	-8.20000	111.11700	5	
+Pelatihan dan Kursus Banyuwangi	Dusun Krajan Desa Sukojati Kec.Blimbingsari, Banyuwangi	-8.29448	114.35329	5	
+Kios_Pelangi	Jalan Mastrip 24, Surabaya	-7.32145	112.70969	5	
+Pelangi Baby Shop Mojokerto	Jalan Raya Surodinawan 2, Mojokerto Kota	-7.48848	112.41492	5	
+Pelangi Baby Shop Mojokerto	Jalan Raya Surodinawan 2, Mojokerto Kota	-7.49126	112.42065	5	
+Syahbandar Pelabuhan Brondong	Brondong, Lamongan	-6.87852	112.26701	5	
+Bengkel Pres Segitiga Skok, Pelek Racing & Service Skok Yctc Lamongan	Jl raya jambon jl raya payaman, Lamongan	-6.95051	112.40115	5	
+Pelatihan Digital Marketing Jember Telp/WA. 0853 3452 5536	Dsn Krajan Kidul Desa Gumelar Kec Balung, Jember	-8.25895	113.54781	5	
+Subden 2 Den A Pelopor	JL. Klakah Rejo Benowo, Surabaya	-7.25023	112.64677	5	
+Subden 2 Den A Pelopor	JL. Klakah Rejo Benowo, Surabaya	-7.25699	112.64914	5	
+Kantor Pelayanan Dispenduk Magetan	Magetan	-7.63617	111.36436	5	
+Pelabuhan Lawas Ujung Hijau	Probolinggo	-7.72791	113.21667	5	
+Kopi Pelipur Lara HR Muhammad Surabaya	Jalan H R Muhammad 68a, Surabaya	-7.28458	112.69387	5	c
+Perumahan Graha Pelita Asri No. A-16	Perumahan, Jl. Graha Pelita Asri Jl. Simpang L.A. Sucipto No, Malang Kota	-7.95062	112.65808	5	
+Wood Pellet Malang	Jl. Bunga Kumis Kucing Dalam No.25, RT.04/RW.02, Malang Kota	-7.95190	112.62040	5	
+Asrama Pelajar & Mahasiswa Kaltim	Jalan Mawar 19, Surabaya	-7.27009	112.73779	5	
+Masjid Pelabuhan Perikanan Pantai	Probolinggo	-7.73221	113.22265	5	m
+Pelangi Disya Mua	Bojonegoro	-7.16047	111.89465	5	
+Katering rayung pelangi	Jl. Letjen Sutoyo 2 No.11A, Malang Kota	-7.96350	112.63408	5	
+Pelangi Hijab	Jl. D.I. Panjaitan Magetan, RT.01/RW.02	-7.64270	111.35230	5	
+Pelayanan Pijat Terapi Bapak Erik	Gg. Kantil No.08, Karanganyar	-7.59698	110.94788	5	
+Mall Pelayanan Publik	Jl. Dr. Wahidin Sudiro Husodo No. 55. Kel. Latsari Kec. Tuba	-6.89500	112.03917	5	
+Ess Pelangi	Jl. Masjid Bagandan, Pamekasan	-7.16132	113.46881	5	c
+Unit Pelayanan Rayon Pacitan	Jl. Jend. A. Yani, Pacitan	-8.19578	111.10072	5	
+Kantor Pelayanan Pajak Kota Madiun	Jalan Ciliwung 119, Madiun	-7.65077	111.52102	5	
+Kebun Jambu Air Pelangi	Gangsri, Blitar	-8.09405	112.22220	5	f
+Lesehan Pelangi	Jl. Taruna No.211A, Sidoarjo	-7.36828	112.70746	5	f
+Kantor Pelayanan Perijinan Terpadu Kabupaten Bangkalan	JL RA. Kartini No.4A, Bangkalan	-7.02868	112.75108	5	
+Pelabuhan Rembang	Tasik Agung, Rembang	-6.70344	111.33368	5	
+Tlogo Pelem	Pacitan	-8.22694	110.98084	5	
+Pelangi Jaya Baru	Jalan Stasiun 55, Banyuwangi	-8.31146	114.28630	5	
+PAUD Pelangi Nusantara	Jl. Klengkeng Rt 6 Rw 3 Dsn Klagen Ds, Malang Kabupaten	-8.05490	112.68728	5	
+Pelabuhan Giligenting	Ds. Aenganyar	-7.19508	113.88376	5	
+Sinarmas Pelangi PT	Ruko Sentra Tropodo C-15, Sidoarjo	-7.35931	112.76512	5	
+Dinas Penanaman Modal Pelayanan Terpadu Satu Pintu dan Tenaga Kerja	Balaikota Among Tani, Gedung B, Jl. Panglima Sudirman No.507, Batu	-7.86625	112.51298	5	

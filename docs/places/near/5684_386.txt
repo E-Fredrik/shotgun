@@ -1,0 +1,181 @@
+Sumber Elektro Utama	Jl. Jawa No.400, Situbondo	-7.72942	113.68973	9	
+Indomaret	Jalan Raya Besuki, Situbondo	-7.73528	113.68925	9	s
+Alfamart	Jl. Raya Besuki - Situbondo No.134	-7.73481	113.69193	9	s
+Warung Kopi BAGIO	Jl. Mawar No.7, Situbondo	-7.73541	113.69373	9	c
+Taman Besuki Santri	Jalan Raya Besuki, Situbondo	-7.73464	113.69178	9	
+Bakso Larasati Besuki	Jl. Mawar No.03, Situbondo	-7.73515	113.69376	9	f
+SMK Burhanul Abrar	JL. Gunung Krakatau, No. 11, Rawan Barat, 68356, Situbondo	-7.73643	113.68481	9	
+Masjid Ar Raudhah	Griya Besuki Mulya, Situbondo	-7.73547	113.69689	9	m
+Sdn 2 Besuki	Jalan Tanjung 3, Situbondo	-7.73490	113.69445	9	
+SMA Negeri 1 Besuki	Jln. Gunung Ijen No. 09, Besuki, Situbondo	-7.73552	113.69017	9	
+Sholeh Helm	Jalan Raya Besuki, Situbondo	-7.73255	113.69555	9	s
+Bank Mandiri Situbondo Besuki	Jl. Niaga No.65, Situbondo	-7.73403	113.69199	9	a
+RSUD Besuki	Jl. Olahraga No.55, Situbondo	-7.73647	113.69518	9	h
+Jembatan Merah Besuki	8f8d84d2a7428e3, Situbondo	-7.73241	113.69279	9	s
+RM Leo Jokotole	Jalan Raya Simpang Tiga, Situbondo	-7.73267	113.69528	9	f
+Irma Collection	Jl. Niaga No.27, Situbondo	-7.73255	113.69296	9	
+Klinik Mitra Sehat Besuki	Jalan Sepudi No.2, Situbondo	-7.73131	113.68891	9	h
+Rocket Chicken Besuki	Jl. Raya No.980, Situbondo	-7.73530	113.68810	9	f
+Pasar Buah Terminal Besuki	"Jl. Niaga, Besuki", Situbondo	-7.73417	113.69250	9	f
+Gedung Serba Guna Kecamatan Besuki Kabupaten Situbondo	Situbondo	-7.73223	113.69697	9	
+Raaja Susu Cafe and Eatery	Jalan Raya, Situbondo	-7.73526	113.68871	9	c
+Angkringan Nila	Taman Bunga, Situbondo	-7.73455	113.69093	9	c
+SMP Negeri 1 Banyuglugur	Jl. Raya Surabaya-Situbondo	-7.73589	113.68020	9	
+Prima Cell Besuki	Jl. Rajawali Pesisir Besuki, Situbondo	-7.73271	113.69884	9	
+TPQ. Sirojul Munir	Jl. Sepudi, Situbondo	-7.72880	113.68729	9	
+Dazzh Cafe and Resto	Jl. Argopuro No.3, Situbondo	-7.73522	113.68780	9	c
+Alerphok Kopi	Jalan Imam Bonjol, Situbondo	-7.73419	113.68964	8	c
+Audy Cell	Jl. Raya Besuki - Situbondo No.48	-7.73253	113.69480	8	
+Kantor Polisi Sektor Besuki	Jalan Raya Besuki, Situbondo	-7.73514	113.69099	8	
+Bank Jatim	Cabang Pembantu Besuki, Situbondo	-7.73516	113.68800	8	a
+Cikal Cell	Jl. Gelora, RT.02/RW.02, Situbondo	-7.73371	113.69086	8	
+Sate Ayam Khas Madura	Jl. Letnan Sunardi, Situbondo	-7.73434	113.69109	8	f
+Caffe Gocay Toserba	Besuki-situbondo	-7.73302	113.69096	8	c
+Terminal Besuki	Situbondo	-7.73416	113.69215	8	
+Madrasah Diniyah Ula Al Hikmatul Islamiyah	JL. Adi Podai No.36, Situbondo	-7.73666	113.68898	8	
+Kedai Almeera	Jl. Garuda No.27, Situbondo	-7.73868	113.68937	8	c
+RSIA Karinda Husada	Jl.Raya Kota Timur No.26 B, Situbondo	-7.73258	113.69652	8	
+SDN 1 Kalianget	Jl. Nasional 1 No.1, Situbondo	-7.73537	113.68047	8	
+Andalan motor	Jl. Raya Pasir Putih No.47, Situbondo	-7.73256	113.69385	8	
+Cing-Cing Cell	Asian Highway No.2, Situbondo	-7.73510	113.68791	8	
+RS Jatimed	Jl. Raya Panglima Sudirman No.5, Situbondo	-7.73508	113.68706	8	h
+Pasar Baru Besuki	Jl.Kangean Besuki, Situbondo	-7.72873	113.69332	8	s
+Auto Maqbul	Jl. Mawar, Situbondo	-7.73862	113.69466	8	
+Suhaeriya	Pasar Besuki, Blok P, No. 218, JL Raya Niaga, No. 1, Besuki, Situbondo	-7.73323	113.69215	8	
+SD Negeri 6 Pesisir	JL. Adi Podai No.68356, Situbondo	-7.73087	113.68101	8	
+Toko Mawar Indah Fashion	Jl. Gelora, Situbondo	-7.73254	113.69081	8	
+Omah Kafe Kudus UpQis	Jalan Raya Besuki, Situbondo	-7.73384	113.69390	8	c
+Nasgor TELKOM (gono)	Jl. Ijen, Situbondo	-7.73585	113.69078	8	f
+Alun-Alun Kota Besuki	Jl. Imam Bonjol, Situbondo	-7.73457	113.68964	8	
+Gpdi Karmel	Besuki Kec. Besuki, Situbondo	-7.73075	113.68843	8	m
+TOKO NEKA	Jl. Letnan Sunardi, Situbondo	-7.73429	113.69172	8	f
+Fefe accessories	Jl. Teratai No.518, Situbondo	-7.73207	113.68930	8	
+Kantor Kecamatan Besuki	Jl. Raya Besuki - Situbondo No.59	-7.73236	113.69701	8	
+Getah Makmur PT	JL Suboh, RT 001/06, Besuki, Situbondo	-7.73651	113.68890	8	
+Pasar Besuki	Jl. Wiro Broto, Situbondo	-7.73325	113.69201	8	s
+Butid Ja	Pasar Besuki Blok P No. 455, JL Raya Niaga, No. 1, Besuki, Situbondo	-7.73322	113.69211	8	
+Smabes	Besuki, Situbondo	-7.73641	113.69023	8	
+Masjid Raya Baitur Rahman	Jalan Imam Bonjol, Situbondo	-7.73456	113.68958	8	m
+Tenuca Salon	Jl. Moh. Seruji No.305, Situbondo	-7.73248	113.69157	7	
+Butik La Mode	Situbondo	-7.73100	113.68270	7	
+welovehonda JAYA TERANG 3ESUKI	Jalan Raya Kalianget 975, Situbondo	-7.73532	113.68901	7	
+BCA KCP Besuki	Jl. Raya Besuki No. 13, Kec. Besuki, Kab. Situbondo 68356, B	-7.73537	113.68738	7	a
+Alun-Alun Besuki	Jalan Raya situbondo	-7.73488	113.69025	7	
+Pecel Ponorogo	Jalan Gn. Ringgit, Situbondo	-7.73635	113.68941	7	f
+Gima	Jalan Raya Besuki 1, Situbondo	-7.73323	113.69214	7	
+Sofiatun	Jalan Raya Besuki 1, Situbondo	-7.73322	113.69212	7	
+Planet Ban Pasir Putih Sawangan	Jl. Raya Pasir Putih 99 Rt 3 Rw 4, Kabupaten Situbondo	-7.73340	113.69370	7	
+Toko Kopi Losmen & Roastery	Jl. Gelora No. 38, Besuki, Kecamatan Besuki	-7.73383	113.69096	7	c
+Kantor Pos Besuki	Jalan Ijen No. 1, Besuki, Situbondo	-7.73549	113.69109	7	
+Bitbox PlayStation	Rental PS, Situbondo	-7.73925	113.69094	7	
+Toko Emas Madina	Jl. Niaga Blok B1 No. 21-24 Pasar Umum Besuki, Situbondo	-7.73429	113.69205	7	
+Toko Pulo Ijo	Situbondo	-7.73507	113.68873	7	
+RS Daerah Besuki	Jalan Melati, Besuki, Situbondo	-7.73627	113.69535	7	h
+VJHAN CELL Besuki	jl raya besuki situbondo	-7.73451	113.69351	7	
+Bakso Rengganis Besuki	Situbondo	-7.72869	113.68742	7	f
+SD Negeri 1 Besuki	Jl. Tj. No.01, Situbondo	-7.73477	113.69462	7	
+MDS Jaddab	Jalan Krakatau 11, Situbondo	-7.73668	113.68525	7	
+Yayasan Al Amanah	Jalan Kotim Kangean 5, Situbondo	-7.73052	113.69399	7	
+Warung Pak Ali	Situbondo	-7.73519	113.69003	7	c
+KUA Kecamatan Besuki	Jalan Ringgit, Situbondo	-7.73705	113.68936	7	h
+SMA Islam Al Ishlah	Situbondo	-7.73077	113.68987	7	
+Puncak Gunung Rengganis	Situbondo	-7.73445	113.69138	7	
+Griya Besuki Mulya	Situbondo	-7.73600	113.69679	7	
+Bloro barat Besuki situbondo	Rawan barat, Situbondo	-7.73775	113.68790	7	
+Snack Tiga Putri	Jalan Jawa 396, Situbondo	-7.72912	113.68992	6	f
+OXIX Accu VI	Jl. Pantura, Situbondo	-7.73537	113.68273	6	
+SD Terpadu Muhammadiyah 1 Besuki	Jalan Mawar 28, Situbondo	-7.73852	113.69463	6	
+Besuki Pesisir	Besuki Pesisir Situbondo	-7.72839	113.68743	6	
+Besuki Pesisir	Besuki Pesisir Situbondo	-7.73347	113.69374	6	
+Pesantren Nurul Hikmah	Situbondo	-7.73055	113.68291	6	
+Lapangan Kalianget	Situbondo	-7.73534	113.68177	6	
+Depot Sari Asri	Terminal, Situbondo	-7.73417	113.69250	6	f
+Polsek Besuki	Jl. Raya Paiton, Situbondo	-7.73515	113.69096	6	
+TK Aisyiyah Bustanul Athfal	Jl. Suwari Rawaii Besuki, Situbondo	-7.73998	113.69318	6	
+Shanum Laundry	Jl. Gunung Kawi No.14, Situbondo	-7.73993	113.69089	6	
+Rumah Sakit Besuki	Jalan Melati, Situbondo	-7.73641	113.69533	6	h
+Taman Bunga Besuki 2005	Jl. Letnan Sunardi, Situbondo	-7.73453	113.69122	6	c
+Mala Sembko	Jl. Olahraga, Situbondo	-7.73749	113.69512	6	
+Besuki Tempo Doeloe Cafe and Resto	Jl. Jokotole No.36, Situbondo	-7.73221	113.68778	6	c
+Yayasan Nurul Qos	Jl. Kangean RT 04 Rw 05 Kotim Besuki, Situbondo	-7.72609	113.68921	6	
+Bakso Super	Jalan Raya Besuki, Situbondo	-7.73531	113.68946	6	f
+Dapoer Boengkoh	Situbondo	-7.73483	113.69296	6	f
+Besuki Indah Motor	Jl. Raya No.61, Situbondo	-7.73362	113.69373	6	
+Gedung NU Besuki	Jln.Raya Kota timur Besuki, Situbondo	-7.73634	113.69406	6	
+Sate Kambing Piramid Besuki	Jl. Raya Besuki, Situbondo	-7.73523	113.68837	6	f
+Nasya Kalea	Jalan Kenanga 1, Situbondo	-7.73850	113.69511	6	
+Dr. Rizal Ismuryanda	Jl. Kangean, RT.02/RW.05, Situbondo	-7.73026	113.69353	6	h
+Distributor Hijablabel dan Agen Miulan Besuki	Jl. Trunojoyo, Gang Asta Patealos, Besuki, Situbondo	-7.73342	113.68697	6	
+miesomad_	Situbondo	-7.73644	113.68764	6	f
+J computer	jl.gunung Kawi .kec,besuki.kab,situbondo	-7.73892	113.69077	6	
+Stadion Wiradipuro	Jl. Olahraga, Situbondo	-7.73468	113.69535	6	
+Toko Nyonya Snack Besuki	jl. Raya Besuki-Situbondo	-7.73277	113.69540	6	f
+Sunan Drajat Futsal	Jalan Raya Besuki-Banyuglugur, Situbondo	-7.73516	113.68054	6	
+Sagita Kreasi Mahar Pernikahan	Jl. Mawar No.11, Situbondo	-7.73673	113.69367	5	
+Mebel Makmur	Jl. Jawa No.398, Situbondo	-7.72912	113.68986	5	
+Jahra	Pasar Besuki Blok P No. 67, JL Raya Niaga, No. 1, Situbondo	-7.73334	113.69211	5	f
+Warkop Shinta	Jl.Gelora Besuki, Situbondo	-7.73383	113.69001	5	c
+Apotek Antara	Jalan Argopuro 64, Situbondo	-7.73640	113.68761	5	h
+Masjid Jami	Jl. Patimura, Situbondo	-7.73437	113.68932	5	
+Perumahan abadi putra blok T 42	Perum Abadi Putra, Jl. Kangean No.42 Blok T, Situbondo	-7.72804	113.69406	5	
+Taman Wisata Nasional Baluran	Situbondo	-7.73501	113.69023	5	
+Oxix Accu Vi	Jalan Raya Kalianget 30, Situbondo	-7.73516	113.69115	5	
+Pelabuhan Besuki	Situbondo	-7.72689	113.68722	5	
+Toko Rengganis	Situbondo	-7.72904	113.68980	5	s
+Stadion Besuki	Jalan Olahraga, Situbondo	-7.73498	113.69543	5	
+Warung Kawi Anugerah	Jl. Gunung Kawi, Situbondo	-7.73905	113.69124	5	f
+Mie P.Wit	Jl. Teratai No.516, Situbondo	-7.73202	113.68934	5	f
+BNI Besuki	Jl. Raya Pasir Putih, Situbondo	-7.73527	113.68813	5	a
+PLTU Paiton	Jl. Demung, Situbondo	-7.73344	113.69621	5	
+Kecamatan Besuki	Jalan Raya Situbondo 24	-7.73515	113.69559	5	
+BTPN KCP Besuki	Jalan Patimura Besuki 578, Situbondo	-7.73408	113.68936	5	a
+Jati sari situbondo	Jati sari, Situbondo	-7.73335	113.69215	5	
+Show Room Mokas Dwi Motor	Jl. Argopuro, Situbondo	-7.73680	113.68752	5	
+Ma. Miftahul Ulum Besuki	Jl. Gn. Bromo No.03, Situbondo	-7.73816	113.69010	5	
+Kasan Cell	Jl. Wirobroto No.02, Situbondo	-7.73375	113.69078	5	
+Masjid Ar Ridwan	Abadi Putra Residence, Situbondo	-7.72909	113.69453	5	m
+Amar Cell	Jl. Patimura, Situbondo	-7.73323	113.68963	5	
+Kota Timur	Situbondo	-7.73368	113.69360	5	
+masjid muhammadiah	Situbondo	-7.73844	113.69455	5	m
+Kedai Hijau	Jl. Pantura, Situbondo	-7.73533	113.68256	5	f
+Toko emas madinah pasar besuki	Pasar, Situbondo	-7.73286	113.69225	5	
+Mimiitu Kitchen & Shop	Situbondo	-7.72904	113.68980	4	
+Warkop P MISTO	Jl. Raya Pasir Putih, Situbondo	-7.73496	113.69296	4	c
+Toko GandaLei	Jalan Madura - Besuki, Situbondo	-7.72988	113.69031	4	
+Pertokoan amartan	Jl. Gelora, Situbondo	-7.73336	113.69155	4	s
+Timur Raya Motor	Jl. Raya Besuki (Depan Kecamatan Lama, Sebelah Barat BNI). B	-7.73521	113.68752	4	
+Donna Salon	Jl. Jawa No.458, ( Utara, Situbondo	-7.72987	113.68938	4	
+Rumah Makan Any	Jl. Raya Besuki - Situbondo	-7.73498	113.69316	4	f
+Kedai Reformasi	Jl. Letnan Sunardi, Situbondo	-7.73462	113.69125	4	c
+Diniya Collection	Jl. Teratai No.516, Situbondo	-7.73194	113.68929	4	
+prima cell	Unnamed Road, Situbondo	-7.72798	113.68742	4	
+Gedank Cell Besuki	Jl. Patimura, Situbondo	-7.73372	113.69055	4	
+Pizza'ka Besuki	Situbondo	-7.73429	113.69563	4	f
+SD Islam al Amanah Besu	Jalan Raya Besuki, Situbondo	-7.73051	113.69282	4	
+Sdn 1 Besuki Kecamatan Besuki Kabupaten Situbondo	Jalan Tanjung 1, Situbondo	-7.73469	113.69374	4	
+Yunik Lindawati	Pasar Besuki Blok P No. 278, JL Raya Niaga, No. 1, Besuki, Situbondo	-7.73321	113.69211	4	f
+Polindes Mawar Mandaran	Situbondo	-7.72615	113.68919	4	
+SMA Islam Al-Ishlah Besuki	Jalan Jawa 54, Situbondo	-7.73295	113.69952	4	
+Mesjid alun alun besuki	Jl. Imam Bonjol, Situbondo	-7.73459	113.68943	4	m
+Majelis Taklim Siti Masyito	Jalan Suwari, Situbondo	-7.73680	113.68925	4	
+Pondok Pesantren Annidhomiyah	Jalan Sumur Dlm, Besuk, Situbondo	-7.73669	113.68890	4	
+STMJ Ance Besuki	Jl. Raya Banyuglugur, Situbondo	-7.73518	113.68709	4	c
+Apotek Bing Jaya Farma	Jl. Letnan Sunardi No.9, Situbondo	-7.73428	113.69149	4	h
+Bank BRI Besuki	Jl. Gn. Ringgit, Situbondo	-7.73597	113.68944	4	a
+Telkom Besuki	Jl. Gunung Ijen, Situbondo	-7.73598	113.69069	4	
+Gereja Kristen Jawi Wetan	Jalan Raya Situbondo 24	-7.73513	113.69565	4	m
+Pawon Zafs Besuki	Situbondo	-7.73664	113.69379	4	f
+Dokter Gigi Layli Dwi Agustina	Jl. Mawar, Situbondo	-7.73614	113.69377	3	h
+Blackmarketdiztro	Jl. Patimura, Situbondo	-7.73342	113.68969	3	
+Fifeaz Art Photography	Jalan Sepudi 10, Situbondo	-7.72858	113.68736	3	
+Rumah Batik Wirodipuro	Jln. Sepudi no 67 Dusun Krajan, RT.01/RW.02, Situbondo	-7.72857	113.68736	3	
+Smabes ONE	Jalan Gunung Ijen 9, Situbondo	-7.73570	113.69061	3	
+Bintang Jaya Motor	JL. Raya Besuki No.980 B, RT./Rw/RW.59/19, Situbondo	-7.73522	113.68819	3	
+Taufikur	Pasar Besuki Blok K.E 10 No. 7, JL Raya Niaga, No. 1, Besuki, Situbondo	-7.73322	113.69212	3	
+TK Mawadah	Jalan Jokotole 62, Situbondo	-7.73265	113.68562	3	
+Gofal Elektro	Situbondo	-7.73233	113.68969	3	
+Nasi Pecel Koramil Besuki	Jl. Ijen, Situbondo	-7.73601	113.69077	3	f
+Prasetya Pratama Jaya Farma. PT	Jalan Raya Kotim Besuki, Situbondo	-7.73316	113.69830	3	h
+Lesehan mahrufi	Situbondo	-7.73425	113.69080	3	f
+Konveksi Pakaian Jadi Toko	Jalan Niaga I, Stand Pasar Umum Besuki, Situbondo	-7.73311	113.69224	3	
+Yamaha Besuki	Situbondo	-7.73254	113.69403	3	

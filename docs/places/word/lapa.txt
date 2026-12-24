@@ -1,0 +1,1382 @@
+lapas 1 malang	Jl. Asahan, Malang Kota	-7.95964	112.63789	9	
+Lapas Banyuwangi	Jl. Letkol Istiqlah No.59, Banyuwangi	-8.20759	114.36389	9	
+Lapas Kelas IIB Tuban	Jl. Veteran No.1, Tuban	-6.89669	112.06578	9	
+Lapas Kelas IIB Lamongan	Jl. Sumargo No.19, Lamongan	-7.12895	112.41670	9	
+Kost Lapak Tantri	Jl. Bratang Gede VI E No.21, Surabaya	-7.30168	112.75227	9	
+Lapas Probolinggo	Kota Probolinggo	-7.74464	113.21664	9	
+Lapas Pamekasan	Jl Pembina No. 1 Pamekasan	-7.16361	113.47672	9	
+Rumah Lapang	Jl. Raya Mesagi Jl. Raya Wonosari Nongkojajar, Pasuruan	-7.88777	112.81421	9	c
+Lapas Kelas IIB Ngawi	Jl. M.H. Thamrin No.35, Ngawi	-7.40443	111.44402	9	
+Lapangan Lo Duwur	Jl. Arwana No.19, Madiun	-7.64731	111.51456	9	
+Humas Lapas Kediri	Jalan Jaksa Agung Suprapto 21, Kediri Kota	-7.80847	112.00481	9	
+Warkop Penyetan Lapangan	Jl Kalibokor Pucang Sewu, Surabaya	-7.28411	112.75051	9	c
+Lapangan NGESENG ( PANGESTU )	Ngeseng Karangrowo RT 03 RW 04 Undaan Kudus	-6.88573	110.87273	9	
+Lapangan Futsal Bius 66	Jl. KH. Hasan Sinhaji No.19, Pamekasan	-7.16584	113.47596	9	
+Lapas Kelas IIB Tulungagung	Jl. Pahlawan No.139, Tulungagung	-8.04589	111.90993	9	
+Warung Kopi Lapangan Wotanngare	Jalan Raya Ngasem No. 118 Dusun Kedungmas Desa Wotanngare Rt, Bojonegoro	-7.15411	111.75943	9	c
+Lapangan Serbaguna	Jl. Krukah Lama Ps. No No.5, Surabaya	-7.29461	112.75433	9	
+Lapangan Tenis	Jl. Surabaya, Malang Kota	-7.96630	112.61834	9	
+Lapangan Futsal Pratama 3 Surabaya	Gadukan Utara, Surabaya	-7.23059	112.71356	9	
+Lapangan Tenis Pelti Ponorogo	Jl. Pahlawan, Ponorogo	-7.86658	111.47189	9	
+Lapangan Futsal Poltekom	Tlogowaru Street, Malang	-8.03373	112.64958	9	
+Lapak Kreatif Pasar Jambewangi	Jln. PP. Darul Athfal Dusun Krajan - Jambewangi, Banyuwangi	-8.27868	114.12113	9	f
+Lapangan Rondokuning Gurah	Gurah, Kediri	-7.80950	112.08780	9	
+EKO PS Timur Lapangan Alastuo	Unnamed Rd, Karanganyar	-7.53487	110.93248	9	s
+Lapak Pasar Blimbing Malang	Trotoar Pasar Blimbing, Malang	-7.94086	112.64005	9	f
+Lapangan Basket Araya	Jalan Galaxy Klampis Asri Selatan XXI, Surabaya	-7.30688	112.78539	9	
+Lapangan Basket Universitas Widyagama	Jl. Taman Borobudur Indah, Malang Kota	-7.93716	112.63392	9	
+Lapangan Bola Mahmil	Bundaran Tol Bungurasih, Sidoarjo	-7.34737	112.71688	9	
+Lapak Murah	Jl. MH.Tamrin No.138, RW.RT.1, Banyuwangi	-8.20264	114.36401	9	
+Lapangan Bola Karangpilang	Jalan Mastrip, Sidoarjo	-7.34036	112.69720	9	
+Lapangan Kecamatan Senori	Jl. Letnan Sucipto, Tuban	-7.01455	111.72549	9	
+Lapangan Gondang	Sragen	-7.40566	111.10857	9	
+Lapangan Surodinawan	Jalan Surodinawan 74, Mojokerto Kota	-7.48807	112.42202	9	
+Lapangan Kaligesing	Jl. Kaligesing, Banyuwangi	-8.45677	114.10537	9	
+Lapangan Tenis Semen Gresik	Kuthi Sumurgung Tuban Sub-District	-6.88604	112.01654	9	
+lapangan Jogoroto jombang	jln jogoroto, Jombang	-7.59241	112.27055	9	
+Lapangan Atletik Dispora Jatim	Jl. Raya Kertajaya Indah Timur, Surabaya	-7.27955	112.78002	9	
+Lapangan Desa German	German Sugio	-7.18055	112.30834	9	
+Lapangan Karang Wismo	Jalan karang wismo, Surabaya	-7.27591	112.75993	9	
+Lapak Reyhan spark	Jl. Keramat, Jombang	-7.56857	112.34262	9	
+Teman Laparmu	Perum. Griyashanta Blok B No. 124, (Samping Masjid Ramadhan), Malang	-7.93923	112.62250	9	s
+Mie Lapaz	Jl. Raya Prambon - Kediri, RT.34/RW.11, Nganjuk	-7.72541	112.02497	9	f
+Pembuat Lapangan	Jl. Raya Tulungagung - Trenggalek Jl. Dusun Krajan, RT.03/RW	-8.05886	111.85279	9	
+Lapangan Donorojo	Druju,Donorojo, Pacitan	-8.09320	110.98708	9	
+Lapangan Bola Bogowonto	Jl. Bogowonto No.30, Surabaya	-7.28913	112.73233	9	
+Warkop Degan Lapangan	Jl. Alas Malang No.70, Surabaya	-7.26181	112.64343	9	c
+Rumah Sakit Lapangan Joglo	Jl. Raya Kandangan, Madiun	-7.68769	111.61803	9	h
+Lapak Babebo	Jl. Panorama Wilis No.A-45, Madiun	-7.64753	111.53271	9	
+Lapangan Duta Futsal Waru	Jalan Kolonel Sugiono, Surabaya	-7.35135	112.76608	9	
+Lapangan Futsal Mlajah	Jl. Nusa Indah, Bangkalan	-7.04455	112.73141	9	
+Lapangan PBV Pelangi	Unnamed Road, Pamekasan	-6.89931	113.53593	9	
+Utama Lapangan Futsal dan Tenis	Putsu Tanggumong Sampang	-7.17305	113.23765	9	
+Lapangan Badminton SIER	Jalan Rungkut Industri Raya 10, Surabaya	-7.33207	112.75871	9	
+Lapas Kelas IIB	Jl. Jaksa Agung Suprapto No.05, Bondowoso	-7.91348	113.82358	8	
+Lapangan Pilangbango	Lapangan Pilang Bango, Madiun	-7.62041	111.54813	8	
+Lapak Wonosari	Jl. Raya Situbondo, Bondowoso	-7.88472	113.89620	8	
+Lapangan Sepak Bola Weton	Jalan Kawis, Rembang	-6.73172	111.36826	8	
+Lapangan Mangli	Jl. Otto Iskandardinata, Jember	-8.19571	113.65217	8	
+Lapangan Takeran	jalan raya takeran - goranggareng, Magetan	-7.68336	111.46912	8	
+Timur lapangan wonosari	wonosari, Kediri Kabupaten	-7.80169	112.08511	8	
+Lapak Albis	lapak albis, Gresik	-7.36528	112.62099	8	f
+Lapak Berkah Tiga Bersaudara	Jl. Raya Bandungrejo, Tuban	-7.04041	112.10367	8	c
+Lapangan Mlokorejo Puger	Jalan Sultan Agung, Jember	-8.30738	113.45217	8	
+Lapangan Tembak Paiton	Jln. Lapangan tembak sumberanyar pesisir, Paiton	-7.70648	113.52333	8	
+Lapak Kelurahan Banjarejo	Jl. Sedoro No.17b, Madiun Kota	-7.65078	111.53761	8	f
+Lapak Aisyah	Jl. Sunan Giri Gg. Beringin Mulya No.4A, Lamongan	-7.11642	112.40836	8	
+Lapangan Gondang Ngawen	Lapangan Gondag ,ngawen, Blora	-7.00973	111.31582	8	
+Lapangan basket vicky	Jalan Teluk Bayur 54, Surabaya	-7.21666	112.73078	8	
+Lapangan Tenis ASBAMA Mangli Puncu	Jl. Puncak-Puncu	-7.86775	112.25819	8	
+Lapas Klas II A Pamekasan	Jalan Pembina 1, Pamekasan	-7.16178	113.48467	8	
+Lapangan Futsal SS	Jl. Sidomulyo III, Malang Kabupaten	-8.07910	112.63865	8	
+Lapangan Bola Voli Semen Gresik	Perdin. Semen Gresik, Tuban	-6.88624	112.01641	8	
+Lapak Daihatsu Malang	Jalan Sunandar Priyo Sudarmo 22, Malang	-7.95250	112.64671	8	
+D'lapan Penjoeroe	Gambiran Kel., Gambiran, Banyuwangi, Indonesia	-8.46591	114.19340	8	f
+Lapak Berkat Mancing Kopral	Kabupaten Malang	-8.18025	112.46010	8	
+Lapangan Basket Sahabat	Jl. Taman Simolawang Baru Utara No.27, Surabaya	-7.23854	112.75242	8	
+Lapangan Singonoyo	Jl. Monginsidi No.156, Bojonegoro	-7.16908	111.88145	8	
+Lapak Unik Fafeta	Jalan Desa, RT.14/RW.5, Probolinggo	-7.78832	113.36773	8	
+Lapak Cetak Malang	Batu	-7.90478	112.57369	8	
+Lapakpindang	Jalan Taman Borobudur Indah 11, Malang	-7.93726	112.63238	8	f
+Lapangan Basket SMANIKA	Jalan Gubernur Soenandar P.S, Sidoarjo	-7.44455	112.64262	8	
+Lapak Jeng Lily	Jl. Yos Sudarso No.rt 0006, RT.0006/RW.0005, Tulungagung	-8.07254	111.89459	8	f
+Lapangan Tembak Polda Jatim Katjoeng Permadi	Jl. Ahmad Yani No.116, Surabaya	-7.32172	112.72918	8	
+Lapangan Desa Wates	Jl. Raya Kediri No.232	-7.91324	112.12273	8	
+Lapangan Koramil Wates	Lapangan Koramil Wates, Kediri Kabupaten	-7.91368	112.12344	8	f
+Lapangan Merdeka SMK IP	Jl. Merdeka, Blitar	-8.09901	112.16372	8	
+Lapangan SSB Putra Porss	Griya Surabaya Asri, Sumberrejo, Kec. Pakal, Kota SBY	-7.22456	112.60426	8	
+Lapangan Hoki Dharmawangsa	Jl. Lap. Dharmawangsa No.56 003, RT.003/RW.01, Surabaya	-7.26771	112.75615	8	
+Lapangan Seduri	Jl. Kartini No.1A, Mojokerto Kabupaten	-7.51257	112.56038	8	
+Lapak arvind	Unnamed Road, Madiun	-7.67441	111.69057	8	
+Lapangan Bangsalsari	Bangsalsari, Jember	-8.16644	113.54462	8	
+Lapak Kalima Reksogati	Jl. Puspo Warno, Madiun	-7.60325	111.52336	8	f
+Lapangan wirun, Mojolaban Sukoharjo	lapangan wirun, mojolaban, sukoharjo	-7.60346	110.86713	8	
+Lapangan Desa Pepelegi	Jl. Jatisari Gg. Palem, Sidoarjo	-7.36539	112.71689	8	
+Lapangan Tenis Klengkeng	Jl. Kelengkeng, Malang Kota	-7.97542	112.61404	8	
+Lapangan Gelora Asmara Legundi	Legundi, Gresik	-7.38485	112.57645	8	
+Lapas Probolinggo	Kota Probolinggo	-7.74406	113.20788	8	
+Lapangan Basket	Deket Sungai, Tulungagung	-8.11198	112.01249	8	
+Lapak Reno	Jl. Ciliwung I No.17, Malang Kota	-7.95119	112.64198	8	f
+Lapangan Siliragung	Lapangan, Banyuwangi	-8.55437	114.11060	8	
+Lapangan Tenis Gakesa	Jl. Gayung Kebon Sari XI No.9, Surabaya	-7.32542	112.72187	8	
+Lapak Sonokeling Madiun	Jl. Mayjen Sungkono No.364, Madiun Kota	-7.63034	111.51257	8	
+Lapangan Futsal Kaliwungu	Krajan Kaliwungu Ngunut, Tulungagung	-8.09905	112.01617	8	
+Lapangan Alun-Alun Kota Negara	Central Banjar Negara, Jembrana	-8.35712	114.61937	8	
+Lapangan Bangsalsari	Bangsalsari, Jember	-8.20133	113.53601	8	
+Bratang Lapangan Sby	Jalan Bratang Lapangan, Surabaya	-7.30197	112.74789	8	
+Lapak Kembang Pojokan	Jl. Ir. Soekarno, Kediri Kabupaten	-7.96312	112.13196	8	
+Giras Pojok Lapangan	Jl. Raya Pandaan - Bangil, RT.3/RW.1, Pasuruan	-7.61787	112.74838	8	c
+Lapangan Perumh Pondok Buana SDA	Pondok Buana, Sidoarjo	-7.44593	112.73238	8	
+RM Obat Lapar	Jl. KHR. Syamsul Arifin, Situbondo	-7.75485	114.27077	8	f
+Lapangan Bumi Pandawa, Buneng	Jalan Pandawa, Dusun Buneng, Desa Boro, Kecamatan Selorejo, , Blitar	-8.12225	112.43921	8	
+Lapangan Bumi Pandawa, Buneng	Jalan Pandawa, Dusun Buneng, Desa Boro, Kecamatan Selorejo, , Blitar	-8.12005	112.44181	8	
+Lapangan Singotrunan	Jalan Andalas Singotrunan, Banyuwangi	-8.20408	114.37086	8	
+Lapangan Flores	Surabaya	-7.27912	112.74893	8	
+Lapangan Randubango	Mojokerto Kabupaten	-7.50600	112.55993	8	
+Lapangan Bulakrejo	Nganjuk	-7.61511	112.02108	8	
+Lapangan Jungke	Desa Mandungan,Kalurahan, Karanganyar	-7.60143	110.94557	8	
+Lapangan Kemiri	Jl. Kedungliwung, Banyuwangi	-8.29998	114.21476	8	
+Lapangan Sukosari Babadan Ponorogo	jalan raya Ponorogo -magetan	-7.79994	111.45699	8	
+Lapangan Kodam Brawijaya, Surabaya	Jalan Kesatrian, Surabaya	-7.29904	112.72484	8	
+Lapangan Basket Citra Tropodo	Jalan Citra Flamboyan, Sidoarjo	-7.36067	112.75478	8	
+Lapangan Persip Pesanggaran	Banyuwangi	-8.56210	114.09972	8	
+Lapangan wirun, Mojolaban Sukoharjo	lapangan wirun, mojolaban, sukoharjo	-7.61326	110.87124	8	
+Lapangan Lugjag	Pengatigan Rogojampi Banyuwangi	-8.30283	114.27761	8	
+Pande Besi Mu'adi _Jl.Sekolahan/Lapangan Rth Sengguruh	Jalan Sekolahan 21, Malang Kabupaten	-8.17342	112.54950	8	
+Lapangan Masaran	Jl. Raya Sragen - Solo No.16	-7.46735	110.93702	8	
+Lapangan Gunung Geni Banyuanyar Kab Probolinggo	Banyuanyar, Probolinggo	-7.85956	113.30161	8	
+Lapangan Gunung Geni Banyuanyar Kab Probolinggo	Banyuanyar, Probolinggo	-7.85908	113.30231	8	
+Lapak Drums	Jl. Teratai No.33, Mojokerto Kabupaten	-7.48894	112.43012	8	
+Lapangan DPRD Karanganyar	karang anyar, Karanganyar	-7.59680	110.95887	8	
+Lapangan Ngronggo	Jalan Supersemar, Kediri Kota	-7.84523	112.02509	8	
+Lapangan Softball Dharmawangsa	Jl. Dharmawangsa, Surabaya	-7.26854	112.75553	8	
+Lapan Lapan KTV	Jl. Ngagel No.127, Surabaya	-7.29599	112.74258	8	
+Lapangan Campurdarat	Campurdarat, Tulungagung	-8.16492	111.85155	8	
+Lapangan Campurdarat	Campurdarat, Tulungagung	-8.17265	111.84724	8	
+Stres Lapak	Jl. Tropodo Gg. Baru, Mojokerto	-7.47370	112.44590	8	
+Lapangan Pucakwangi	Pati	-6.83464	111.17239	8	
+Lapangan Pasar Nogosari	Nogosari, Lumajang	-8.18905	113.29263	8	
+Lapangan Papar	Jalan Papar-Pare, Kediri	-7.69637	112.08204	8	
+Lapangan Wonodadi	Jl. Gatot Subroto No.5, Blitar	-8.04142	111.99206	8	
+Lapangan Pulorejo ꦭꦥꦔꦤ꧀ꦥꦸꦭꦺꦴꦉꦗ	Mojokerto Kabupaten	-7.46028	112.42387	8	
+Lapak maju jaya Berkah	Petung panceng Gresik	-6.97330	112.47694	8	
+Lapangan Sukosewu	Blitar	-8.04634	112.29901	8	
+Soto Pak Sawal Lapangan Sroyo	Jl. Kasak, Karanganyar	-7.54117	110.89383	8	f
+Lapangan Plinggisan Pasuruan	Pasuruan	-7.67505	112.85765	8	
+Lapangan Kecamatan Jenar	Krakal, Sragen	-7.33702	111.11810	8	
+Lapangan Menanggal, Surabaya	Jalan Bambe Dukuh Menanggal, Sidoarjo	-7.34282	112.72019	8	
+Lapangan Muneng	Jalan Muneng, Probolinggo	-7.79559	113.16157	8	
+Lapangan Sorga Dukuhmencek	Dukuhmencek, Jember	-8.16811	113.64804	8	
+Lapangan JepangPakis City	jepang pakis, Kudus	-6.82933	110.86071	8	
+Kedai Lapan Nam	Jl. Mastrip No.86, Bondowoso	-7.94914	113.80856	8	f
+Lapak Korek	Lapak Korek, Shoji Land GI-01, Sidoarjo	-7.41913	112.72758	8	
+Lapangan Pagesangan	Surabaya	-7.33740	112.71037	8	
+Lapangan gulun	Madiun	-7.63449	111.52646	8	
+Lapak Unik Online Shop	Jl. Raya Sukoanyar, RT.03/RW.04, Malang Kabupaten	-7.97807	112.74732	8	
+Lapangan Rejomulyo	Jl. Sasana Sari No.12, Madiun Kota	-7.61794	111.53801	8	
+Lapangan Sukodadi	Desa Sukodadi, Probolinggo	-7.71966	113.50877	8	
+Lapangan Desa Tepas	Jl. Kendal No.16, Ngawi	-7.49705	111.41427	8	
+Lapangan Bugis Saptorenggo	Jl. Raya Bamban, Malang Kabupaten	-7.95399	112.68616	8	
+Lapangan Bendungan, Gondang	Desa Bendungan, Gondang, Tulungagung	-8.07138	111.84486	8	
+Lapangan Bendungan, Gondang	Desa Bendungan, Gondang, Tulungagung	-8.06667	111.89999	8	
+Lapangan JepangPakis City	jepang pakis, Kudus	-6.82160	110.86192	8	
+Lapangan Futsal Pondok Maritim	Jl. Karang Klumprik Timur IX No.59, Surabaya	-7.32472	112.68981	8	
+Lapangan Kantor Kecamatan Punung	Pacitan	-8.13677	111.01459	8	
+Lapangan Sempolan	Jl. Jend. Ahmad Yani, Jember	-8.18444	113.86918	8	
+Lapangan Rampal	Jl. Panglima Sudirman No.64, Malang Kota	-7.97375	112.64041	8	
+Ruko Lapangan Payaman	Lamongan, Indonesia	-6.92226	112.35048	8	
+Mie Lapaz	jl. raya prambon -kediri, Nganjuk	-7.65225	111.90675	8	c
+Lapangan Karya Bhakti Sumberpucung	Malang	-8.15734	112.48496	8	
+Lapangan Talang	Lapangan Desa Talang Kec. Rejoso, Nganjuk	-7.52758	111.90969	8	
+Ruko Lapangan Payaman	Lamongan, Indonesia	-6.91347	112.35050	8	
+Lapangan Desa Plumpang	Lapangan, Tuban	-7.03013	112.09480	8	
+Etan Lapangan Gandusari	Trenggalek	-8.12056	111.71388	8	
+Lapangan Rowotamtu	Jl. Airlangga No.1, Jember	-8.22962	113.58170	8	
+Pak No Lapak	Kode Pos 66116, Jl. Cisadane No.50 RT 002/007, Blitar	-8.08763	112.16345	8	
+Pateguhan Lapangan	Pasuruan	-7.64118	112.68015	8	
+Lapangan Pajarakan	Jalan Panglima Sudirman, Probolinggo	-7.76582	113.38124	8	
+Lapangan Tenis Korps Marinir	Jl. Golf 1 Surabaya No.12	-7.30569	112.71043	8	
+Lapangan Randuagung	Jalan Raya Randuagung, Lumajang	-8.07261	113.30686	8	
+Lapangan Pentuk	Pentuk, Sumberejo, Kerjo, Karanganyar	-7.52138	111.06059	8	
+Etan Lapangan Gandusari	Trenggalek	-8.12350	111.70803	8	
+Lapas Kelas 1 Madiun	Jalan Yos Sudarso 100, Madiun	-7.61438	111.52528	8	
+Lapangan Tenis PDAM	Surabaya	-7.29935	112.74585	8	
+Lapangan Wirabumi	Lapangan wirabumi, Banyuwangi	-8.40060	114.26769	8	
+Lapangan Sonorejo Grogol Kdr	Kediri	-7.75043	111.97243	8	
+Lapangan voli jatigede	Bojonegoro	-7.18896	112.02216	8	
+Lapangan Panggungrejo	Jl. Protokol, Blitar	-8.25386	112.27757	7	
+Lapangan Desa Kramat Jegu	Jegu, Kramat Jegu, Taman, Sidoarjo	-7.38373	112.63584	7	
+Lapangan bola Agro	Jalan Abdul Gani Atas 36, Batu	-7.88275	112.51630	7	
+Lapangan Sale	Rembang	-6.86353	111.60384	7	
+Lapangan Bantarangin.Pokoh.Wonogiri	Jalan Diponegoro, Wonogiri	-7.81142	110.94270	7	
+Warung Sate Kambing Lapangan Hokky	No., Jl. Dharmawangsa III No.9, RT.004/RW.01, Surabaya	-7.26941	112.75605	7	f
+Lapangan Janti	Sidoarjo	-7.43347	112.52317	7	
+Lapangan Mojogedang Arena	Kantor Pos Mojogedang, Jalan Sugiyo Pranoto 1, Karanganyar	-7.57365	111.02444	7	
+Lapangan Perkebunan Tugusari	Jember	-8.16707	113.53386	7	
+Lapangan Sitiarjo	Sitiarjo rw 02, Malang Kabupaten	-8.38015	112.68185	7	
+Lapangan Kolombia Kembang Jeruk	Sampang	-6.91069	113.14802	7	
+Lapangan Basket Stadion Brantas Kota Batu	Jalan Sultan Agung, Batu	-7.87804	112.52640	7	
+Lapangan Pakusari	Jl. PB. Sudirman No.16, Jember	-8.17213	113.78916	7	
+Lapangan Merdeka Kendal	Jalan Randusongo	-7.56686	111.29195	7	
+Lapan Cuan	Jl. Terusan Sudimoro No.3, Malang	-7.92998	112.62750	7	c
+Lapangan Basket Jenggawah	Arena J-SQUADS Basketball Alun-alun Jenggawah, Jember	-8.26736	113.64833	7	
+Akbar Trans Barat Lapangan Tegalsari	Desa Tegalsari Rt12 Rw2 Barat Lapangan Tegalsari Kec Tegalsa, Banyuwangi	-8.41769	114.13578	7	
+Lapangan Sepakbola Bongkar	Jl. Keputran Panjunan III No.94, RT.012/RW.13, Surabaya	-7.27600	112.73815	7	
+Lapangan Desa Karangrejo Kediri	Desa Karangrejo, Kandat	-7.94541	112.05528	7	
+Lapangan Desa Karangrejo Kediri	Desa Karangrejo, Kandat	-7.94852	112.05228	7	
+Lapak Sekar	Jalan Surodinawan Grand Site 16, Mojokerto	-7.48926	112.41611	7	
+Lapangan Bola Puntir	Pasuruan	-7.76810	112.76793	7	
+Lapangan Futsall Center mojokerto dan mojosari	Mojokerto	-7.47048	112.44805	7	
+Lapangan Randuagung	Jalan Raya Randuagung, Lumajang	-8.07835	113.30634	7	
+Lapangan Gotong-royong	Sumenep	-7.00747	113.86221	7	
+Lapangan Kampung Baru Sukowilangun Kalipare	Malang Kabupaten	-8.18086	112.44572	7	
+Lapangan Kebonagung Sukodono Sidoatjo	Kebonagung Sukodono Sidoarjo	-7.41873	112.67497	7	
+Lapangan Tennis Jwalita	Jl.RW Monginsidi Trenggalek	-8.04869	111.71130	7	
+Lapangan Olahraga Sumberdanti	Gumuk Jajar Sumberdanti Sukowono, Jember	-8.05356	113.86511	7	
+Lapangan Sumber Beras	Sumberberas Sumberayu, Banyuwangi	-8.47584	114.31539	7	
+lapangan kuliner AURI jln wiratno	Surabaya	-7.25044	112.79298	7	f
+Lapangan Sukosari	Jalan Kawasan Wisata Ijen, Bondowoso	-7.94664	113.96674	7	
+Lapangan Candipuro	Lumajang	-8.19084	113.07563	7	
+Lapangan Tawangsari Kec. Garum	Blitar	-8.06926	112.22056	7	
+Lapangan Penataban	Banyuwangi	-8.20663	114.35892	7	
+Lapangan Desa Pulo Lor	Pulo Wetan Gg. VI No.3, Jombang	-7.54486	112.22807	7	
+Lapas Klas 1 Surabaya	Jalan Pemasyarakatan 1, Sidoarjo	-7.54942	112.67127	7	
+Lapangan Futsal Rw 09 Krukah Lama Sby	Jl Krukah Lama, Surabaya	-7.29461	112.75433	7	
+Lapangan Gembus	Lap. Gembus, No., Jl. Raya Bungah No.51, Gresik	-7.05246	112.57561	7	
+Lapangan Bina Pemuda Dua Purwosari	Jl. Bougenville No.17, Bojonegoro	-7.17883	111.66299	7	
+Jagir Lapangan	Surabaya	-7.30035	112.73789	7	
+Lapangan Sukorejo ꦭꦥꦔꦤ꧀ꦱꦸꦏꦉꦗ	sukorejo, Wonogiri	-7.82435	110.92065	7	
+Lapangan PG Panji	Mimbaan, Jalan Semeru 8a, Situbondo	-7.69606	114.03741	7	
+Lapangan Mangir Kasembon	Jl. Raya Kasembon No.16, Malang Kabupaten	-7.77031	112.29330	7	
+Lapangan Selorejo	Selorejo, Bagor, Nganjuk	-7.57452	111.86329	7	
+Lapangan Cumpat Srono	Surabaya	-7.23014	112.77976	7	
+Lapangan WINONGO	Madiun, Jalan Pahlawan 38	-7.64625	111.52225	7	
+Lapangan Margobawero	Lapangan Mojorejo - Jalan Margobawero, Kec.Taman, Kota Madiu, Madiun Kota	-7.63756	111.53465	7	
+Lapangan Tembak Universitas Merdeka Madiun	Jl Serayu No. 79 Kec Taman Kota Madiun, Kecamatan Taman	-7.65015	111.52509	7	
+Lapangan Basket Simpang Lima Purwodadi	Simpang Lima, Purwodadi	-7.09935	110.91406	7	
+Lapangan Singonoyo	Jl Arif Rahman Hakim, Bojonegoro	-7.15894	111.87887	7	
+Lapangan Desa Karobelah	Dusun Karobelah 2, Kecamatan Mojoagung	-7.53794	112.35088	7	
+Lapangan Sasono Brojodento	Desa Jambanan, Kecamatan Sidoharjo	-7.41089	110.98579	7	
+Lapangan Tenis	Pondok Blimbbing Indah, Blok N, Malang	-7.94154	112.65579	7	
+Lapangan Bayemtaman	Jln Bayemtaman karangmojo, Kecamatan Kartoharjo	-7.53314	111.43327	7	
+Block Lapangan Dk. Rumasan Ds. Mangunrekso	Mangunrekso, Kecamatan Tambakromo	-6.88046	111.02647	7	
+Lapangan Sepak Bola Ngepungrojo	Ngepungrojo, Pati	-6.71652	111.05613	7	
+Lapangan Desa Mangunrekso	Desa mangunrekso, Kecamatan Tambakromo	-6.88037	111.02653	7	
+Lapangan Voli Plastik Double C	6V7H+JW, Dusun Krajan, Ngantungan, Kec. Pasrepan, Pasuruan, Kecamatan Pasrepan	-7.78592	112.87919	7	
+Supplier Lapangan Padel	Ruko Pasar Wisata No.15 Blok C, Tanggulangin, Kedensari, Sid	-7.44659	112.72027	7	
+Lapangan Basket Ubaya	Kampus Ubaya Tenggilis, Surabaya	-7.31821	112.76820	7	
+Lapangan bola UPN	Kampus UPN "Veteran" Jatim, Surabaya	-7.33408	112.78925	7	
+Manna Flooring (Kontraktor Pemasang Lapangan Futsal Di Indonesia)	Jl. Ngagel Jaya Selatan 12, surabaya	-7.29242	112.74980	7	
+Ireng Poteh - Lapak 2	Jln. Belitung 1 No. 3, Kecamatan Kebomas	-7.16077	112.61540	7	
+Lapangan Futsal Akasa Poltekbang	Jl. Jemur Andayani I No.73, Kecamatan Wonocolo	-7.33383	112.73599	7	
+Lapangan Bumi Tegal Besar	Tegal Besar, Kecamatan Kaliwates	-8.20159	113.68909	7	
+Lapangan Tenis Jember Indah	Jalan Imam Bonjol 63, Jember	-8.19003	113.67788	7	
+CAP LAPAN KUDA	Jl Lawu 48, Kota Blitar	-8.09613	112.16305	7	f
+lapangan voli bintang muda dungrejo	jl.dungrejo rt.2 rw.11 kel,wonokerto, Kecamatan Wonogiri	-7.73755	110.95452	7	
+Jasa Lapangan Futsal Surabaya	Jalan Dukuh Bulak Banteng II 14, Surabaya	-7.22082	112.76907	7	
+Lapas klas II A Jember	PB Sudirman no.13, Jember	-8.16793	113.70287	7	
+Lapangan Bola Volly pasgad	lapangan bola volly Pasgad Sekar gadung, Kecamatan Panggungrejo	-8.28892	112.29475	7	
+Lapangan Voli Brc Cangkring	Jl. Tempurejo, Cangkring Baru, Cangkring, Kec. Jenggawah, Ka, Kecamatan Jenggawah	-8.28979	113.66715	7	
+Lapangan Sepak Bola Sekar Gadung	lapangan sekar Gadung, Kecamatan Panggungrejo	-8.28944	112.29926	7	
+Lapangan Jiwan Madiun	Madiun	-7.62511	111.49278	7	
+Lapangan Futsal Jojoran	Jalan Jojoran, Surabaya	-7.27260	112.76496	7	
+Lapangan Purwoharjo	Banyuwangi	-8.47385	114.22433	7	
+Lapangan Gajah Mada	Jl. Mauni Kios Wisma Asri No.25, Kediri	-7.83383	112.04710	7	
+Lapangan Kertonegoro	Jember	-8.29375	113.62801	7	
+Lapangan Jati	Jati Balai Desa, Sidoarjo	-7.44402	112.69458	7	
+Buka Lapak Tuban	JL. Desa dawung palang tuban	-6.90740	112.07030	7	
+Lapangan Olahraga Polda Jatim	Jalan Achmad Yani, Surabaya	-7.32745	112.69817	7	
+Lapangan Kelurahan Ngelom	Gg. 7 No.136, Sidoarjo	-7.34823	112.68943	7	
+Lapangan Rendeng	Jalan Mayor Kusmanto, Kudus	-6.79913	110.85471	7	
+Lapangan Bantaran	Jalan Wonosari, Probolinggo	-7.86797	113.17692	7	
+Lapangan Mbayanan	Grobogan	-7.04429	111.09599	7	
+Lapangan Benowo	Gg. Lap. No.55, Surabaya	-7.23719	112.61183	7	
+Kali Lapanah	Bangkalan	-7.03840	113.01937	7	
+Lapangan Kecamatan Jenggawah	Jalan Kawi, Jember	-8.26648	113.64870	7	
+Lapangan Tembak Badak Hitam	Jalan Maluku 14, Blitar	-8.11645	112.17410	7	
+Lapangan Sembak Grogol	Lapangan Sembak, Kediri	-7.74728	111.96128	7	
+Akbar Trans Barat Lapangan Tegalsari	Desa Tegalsari Rt12 Rw2 Barat Lapangan Tegalsari Kec Tegalsa, Banyuwangi	-8.41775	114.13702	7	
+Lapangan Krajan	Madiun	-7.54701	111.65500	7	
+Lapangan Prambon	Prambon, Sidoarjo	-7.47280	112.56135	7	
+Lapangan Tenis Agung Blitar	Jl. Insinyur Soekarno, Blitar	-8.09123	112.17293	7	
+Lapangan Sumbermulyo	Sarang	-6.72388	111.63580	7	
+Lapangan Kelurahan Tanjungsari	Jl. Kampar, Blitar	-8.08364	112.15440	7	
+lapangan Upacara SMAS MISBAHUL ULUM	Situbondo	-7.71096	114.00229	7	
+Lapangan Banjar arum Singosari	Malang	-7.91092	112.66518	7	
+Lapangan Tembak Badak Hitam	Jalan Maluku 14, Blitar	-8.11184	112.17522	7	
+Lapangan Bulutangkis Rajabasa	Jalan Rajabasa, Malang	-7.96825	112.60806	7	
+Lapas Kelas IIB Jombang	Jl. KH. Wahid Hasyim No.155, Jombang	-7.55624	112.23543	7	
+Lapangan Miri	Jl. Pakis Baru KM 8 Kismantoro, Wonogiri	-7.90630	111.25124	7	
+Lapangan Lengkong	Jalan Merdeka Selatan, Nganjuk	-7.53677	112.07525	7	
+Lapangan Wagir malang	Jalan Tulusayu, Malang Kabupaten	-8.00881	112.59548	7	
+Lapangan Cangkol	Sukoharjo	-7.61326	110.87124	7	
+Lapangan Tenis Pemerintah Kabupaten Tuban	Jl. DR. Wahidin Sudirohusodo No.871, Tuban	-6.89980	112.04638	7	
+Lapangan Dadapan	Jalan Dadapan, Malang Kabupaten	-8.13327	112.73720	7	
+lapangan teguhan	Dusun kerten, RT.12/RW.4, Ngawi	-7.47441	111.34399	7	
+Lapangan Rektorat UNS	UNS Universitas Sebelas Maret, Surakarta	-7.56114	110.85661	7	
+Lapangan Rungkut Mejoyo Utara	Rungkut Mejoyo Utara, Surabaya	-7.31587	112.76570	7	
+Lapangan Desa Puyoh	Kudus	-6.71878	110.86180	7	
+Lapangan Sumbergedong	Jalan Ki Mangunsarkoro, Trenggalek	-8.05560	111.71658	7	
+Lapangan Cangkol	Sukoharjo	-7.60996	110.87894	7	
+Lapangan Plumbungan	Jalan Kartini 13, Sragen	-7.43322	111.03442	7	
+Lapangan Desa Selorejo	Jombang	-7.60257	112.31121	7	
+Lapangan Pranggang	Kediri Kabupaten	-7.85279	112.17128	7	
+Lapangan Karangduren Pakisaji	Malang Kabupaten	-8.06241	112.62637	7	
+Lapangan Montong	jl.Raya montong - jojogan, Tuban	-6.94888	111.88115	7	
+Lapangan Jiwan Madiun	Madiun	-7.62253	111.49709	7	
+Lapak Juara Frozen Food	Jl. Dr. Wahidin Sudirohusodo, Sengon - Jombang	-7.55113	112.22441	7	f
+Anata My ID - Lapak Taman Pinang Indah	Jl. Raya Taman Pinang Indah No.9, Sidoarjo	-7.45003	112.70448	7	
+Lapangan Olahraga Rejosalan	Desa Rejosalam Pasrepan	-7.75423	112.88094	7	
+Lapangan Volley Dusun Pilang	Jl. Dusun Pilang, Sidoarjo	-7.44840	112.47651	7	
+Lapangan Basket Flexy	Campus ITS, Jl. ITS Raya, Surabaya	-7.28514	112.79329	7	
+Lapangan Tembak Kodam V/Brawijaya	Jl. Gajah Mada, Sawunggaling, Surabaya	-7.30362	112.72514	7	
+Lapangan Ngombakan	Sukoharjo	-7.62762	110.86613	7	
+Lapangan Dadapan Pace	Nganjuk	-7.68441	111.92525	7	
+Lapangan Ngombakan - Bahari F.C	Sukoharjo	-7.62857	110.86683	7	
+Lapangan Bola Voli Bima Sakti Desa Sambirejo	Jl. Raya Sambirejo, RT.13 Rw006, Sragen	-7.42681	110.88821	7	
+Lapangan Futsal Bendul Merisi	Bendul Merisi Utara VIII, Surabaya	-7.30303	112.74844	7	
+Lapangan AURI Pacitan	Jalan Banyu Urip No.3, Kecamatan Sawahan, Pacitan	-8.21137	111.08453	7	
+Lapangan GOR Wira Bhakti Lumajang	Jalan KH Wahidin Sudirohusodo, Lumajang	-8.12821	113.21802	7	
+Siaga Lapak	Jalan Candi Penataran 38C, Malang	-7.94087	112.63779	7	f
+Lapangan Tuk Buntung Cepu	Blora	-7.15000	111.58299	7	
+Lapangan Kedungmoro	Lumajang	-8.19904	113.21684	7	
+Lapangan Berdebu Simaling	Kudus	-6.71878	110.86205	7	
+Lapangan Sepak Bola Sekawan Anggun	Sidoarjo	-7.46169	112.72901	7	
+Lapangan Tunggulrejo	Grobogan	-7.14690	111.18902	7	
+Lapangan Kandang Sapi	Kandang Sapi Jenar Sragen	-7.34213	111.13579	7	
+Lapangan Danyang Purwodadi	Grobogan	-7.11199	110.90509	7	
+Lapangan Sultan Agung Blimbing Paciran Lamongan	Lamongan	-6.87608	112.30385	7	
+Lapangan Wadung	Jl. Jember No.30, Banyuwangi	-8.33733	114.11498	7	
+Lapangan Dempelan	Jl.Ciliwung Madiun	-7.61136	111.54890	7	
+Lapangan Jatikalen	Nganjuk	-7.50901	112.12398	7	
+Lapangan Perum Sukomulyo	Lamongan	-7.12938	112.39214	7	
+Lapangan Tiwongso	Jalan Pucakwangi-Juana, Pati	-6.81626	111.17143	7	
+Lapangan Suwaluh	Sidoarjo	-7.41544	112.54090	7	
+Lapangan Sepak Bola SIER	Jl. Rungkut Industri Raya No.10, Surabaya	-7.33121	112.75870	7	
+Lapangan Wonokerto	Wonokerto - Bantur, Malang	-8.22559	112.59673	7	
+Lapangan Voli Caesar Kalisari	Bojonegoro	-7.12996	111.88688	7	
+Lapangan Kedunggalar	Kedunggalar, Ngawi, Jawa Timur	-7.41744	111.31109	7	
+Lapangan Selorejo,temurejo, Bangorejo, Banyuwangi	Selorejo, Banyuwangi	-8.17716	114.25014	7	m
+Lapangan Paron. Ngasem	Paron Kec Ngasem Kab Kediri	-7.80770	112.05218	7	
+Lapangan kendali sodo Bendar juwana	Bendar, Pati	-6.71168	111.15582	7	
+Lapangan Futsal PESAT 66	Jalan KH Hasan Sinhaji 19, Pamekasan	-7.16609	113.47626	7	
+Lapangan Tuk Buntung Cepu	Blora	-7.15058	111.58923	7	
+Lapangan Bhaskara Mulyosari	Jl. Taman Bhaskara No.1, RT.006/RW.02, Surabaya	-7.26843	112.79935	7	
+Lapangan Bungkal	Kalisat, Bungkal, Ponorogo	-8.00932	111.45544	7	
+Kopi Lapang Hati	Jalan Mahakam 124, Blitar	-8.08740	112.15025	7	c
+Lapangan Tenis Melati	Kepanjen Kidul Kepanjenkidul, Blitar	-8.10359	112.16373	7	
+Lapangan Desa Kiping Gondang	Tulungagung	-8.07834	111.85071	7	
+Lapangan Desa Bendungan	Jalan Raya Gondang, Tulungagung	-8.07137	111.84450	7	
+Lapangan Desa Andongsari	Jalan Kotta Blater, Jember	-8.36564	113.64455	7	
+Lapangan Desa Plampang	Sukoharjo	-7.63334	110.85769	7	
+Lapangan Bacin	lapangan bacin, Kudus	-6.79154	110.85213	7	
+Lapangan Gasibu Banyuwangi	Jalan Diponegoro, Banyuwangi	-8.21248	114.37637	7	
+Lapangan Jatikalen	Nganjuk	-7.50983	112.12197	7	
+Lapangan Futsal Bendul Merisi	Bendul Merisi Utara VIII, Surabaya	-7.30808	112.74703	7	
+Lapangan Desa Cluring	Banyuwangi	-8.43005	114.21689	7	
+Lapangan Cendana	Jember	-8.27030	113.64451	7	
+Lapangan Desa Meteseh	Rembang	-6.74881	111.24014	7	
+Lapangan Also Ledok Kulon,Bojonegoro	Bojonegoro	-7.13702	111.87026	7	
+Lapangan Tennis & Basket Pondok Mutiara	Pondok Mutiara, Sidoarjo	-7.44884	112.69809	7	
+Lapangan Badminton SIER	Rungkut Industri Raya 10, Surabaya	-7.33888	112.75446	7	
+Lapangan Tembak Internasional Lettu Mar FX Soeparmono	Jalan Mastrip 70, Surabaya	-7.34386	112.69256	7	
+Lapangan Segitiga Lawang	Jl. Slamet Riadi No.28-46, Malang Kabupaten	-7.83072	112.69146	7	
+lapangan bandungan	Jember	-8.34048	113.46819	7	
+Lapangan Margorejo	Margorejo, Kudus	-6.75018	110.88040	7	
+Lapangan Dimong	Nglames madiun	-7.59040	111.58945	7	
+Lapangan SMUN I Kota Blitar	Jalan Kalimantan, Blitar	-8.10240	112.18091	7	
+ϑȋ̝̊̅̄ȋ̝̊̅̄ lapangan rambipuji.....���	Jember	-8.21566	113.60760	7	
+Lapangan Pasiran TNI AL	Surabaya	-7.21108	112.74033	7	
+LAPANGAN TANJUNGSARI (Karangploso Wetan)	Seville, Malang	-7.90887	112.62749	7	
+Lapangan Desa Bulung Cangkring	Kudus	-6.82500	110.92553	7	
+Lapangan Sumuran	Jember	-8.23484	113.67888	7	
+Lapangan Halim Medaeng	Jl. Yos Sudarso No.126-186, Sidoarjo	-7.35760	112.71603	7	
+Lapangan Arhanud Pendem Batu	Malang	-7.93106	112.61170	7	
+Lapangan Brimop Kediri	Jl. Margotani Kel. Sukorame, Kediri	-7.81180	112.00317	7	
+Lapak Batu Cincin Pinggir Kali "t2art" Kayon Surabaya	Jalan Kayon 5, Surabaya	-7.27012	112.74669	7	
+Lapangan Rejomulyo Kediri	Rejomulyo, Kediri	-7.84878	112.02077	7	
+Lapangan Dukuh Mencek	Kel.Dukuh Mencek, Jember	-8.16766	113.64796	7	
+Lapangan Megaluh Jombang	Megaluh, Jombang	-7.49356	112.17088	7	
+Lapangan Palapa Pamotan	Rembang	-6.76751	111.49632	7	
+lapangan kompi	Jl. Suwandi No.26, Banyuwangi	-8.29028	113.98108	7	
+Lapangan Desa Waru Gunung	Jl. Sulang-Sumber, Rembang	-6.83624	111.35314	7	
+Lapangan Tembak, Pagerwojo	Jalan Raya Pagerwojo, Sidoarjo	-7.44133	112.71353	7	
+Lapangan Sidomulyo	Jalan Pb. Sudirman, Jember	-8.16534	113.63199	7	
+Lapangan Sumberagung	Rembang	-6.73559	111.47805	7	
+Lapangan Leran Kulon, Palang, Toeban	Ds.leran kulon, Tuban	-6.92229	112.14931	7	
+Lapangan Prajurit Kulon Mojokerto	Mojokerto	-7.47828	112.42407	7	
+Lapangan Bangorejo - Sere	Lapangan Sere, Bogor	-8.46107	114.16702	7	
+Lapangan Desa Guwoterus	Unnamed Road, Tuban	-6.95104	111.83510	7	
+Lapangan Sugihwaras	No Jl. H. Nur No.56, Sidoarjo	-7.47864	112.70464	7	
+Lapangan Mojorejo	Area Sawah Mojorejo Karangmalang, Sragen	-7.46968	111.06454	7	
+Lapangan Sawonggaling	Lamongan	-7.10707	112.17122	7	
+Lapangan Sawunggaling, Babat lamongan	Lamongan	-7.10702	112.17163	7	
+Lapangan Tenis Semen Gresik	Jalan Veteran, Gresik	-7.17682	112.65025	7	
+Lapangan Ronggolawe, Cepu	Blora	-7.15043	111.59052	7	f
+Lapangan Bcf	Sidoarjo	-7.46192	112.72926	7	
+Lapangan Umum Desa Ekasari	Jembrana	-8.26293	114.52940	7	
+Lapangan sememi	Jl. Sememi Kidul No.1, Surabaya	-7.24240	112.63595	7	
+Lapangan Panahan Hidayat	Tulungagung	-8.04878	111.93967	7	
+Lapangan Prajurit Kulon Mojokerto	Mojokerto	-7.47555	112.42622	7	
+Lapangan Sepak Bola Kalipuro	Banyuwangi	-8.16820	114.35834	7	
+Lapangan Kesilir	Jl. Manggar, Jember	-8.34400	113.59233	7	
+Lapangan Tambahrejo	Lumajang	-8.14759	113.06612	7	
+Lapangan Voli Kopek Community	dk.Kopek, Jalan-Rw. 02, Pati	-6.84155	111.11646	7	
+Lapangan Ponggok (Ds. Ponggok)	Blitar	-8.03989	112.10238	7	
+Lapas Anak Blitar	Jalan Bali 76, Blitar	-8.11157	112.17142	7	
+Lapangan baru sumber mulyo	sumber mulyo, Jombang	-7.56269	112.23504	7	
+Lapangan baru sumber mulyo	sumber mulyo, Jombang	-7.55000	112.23299	7	
+Lapangan Sepak Bola Tanaka	Malang Kabupaten	-8.08575	112.49535	7	
+Lapangan Futsal RAHAT Hang Tuah	Jalan Raya Hangtuah, Surabaya	-7.22286	112.74362	7	
+Lapangan Sepak Bola Mulyoagung	Sengkaling, Malang	-7.91136	112.58221	7	
+Lapangan Desa Tiripan	Nganjuk	-7.63537	111.86932	7	
+Lapangan Durenan	Trenggalek	-8.11965	111.80389	7	
+Lapangan Jatimalang	Blitar	-8.07533	112.18747	7	
+Lapangan Bola Kutoharjo	karangdowo kutoharjo pati	-6.73797	111.04221	7	
+Lapangan Sidorejo	Jl. Sedudo No.KM0, Nganjuk	-7.72320	111.77442	7	
+Lapangan Bangsal	Jl. Mahoni Jl. Industri No.7, Kediri	-7.82842	112.03893	7	
+Lapangan Sawunggaling	Pasongsongan, Sumenep	-6.89016	113.65110	7	
+Lapas Kelas IIA Wanita Malang	Jalan Raya Kebon Sari, Malang Kota	-8.02413	112.62662	7	
+Lapangan Kunir Kidul	Jl. Kopral Sohin No.01, Lumajang	-8.21820	113.21275	7	
+Lapangan Wisma Sier Rungkut,surabaya	Surabaya	-7.32715	112.76116	7	
+Lapangan Persebaya	Surabaya	-7.27247	112.74171	7	
+Lapangan montor mabor Juanda. Suroboyo	Sidoarjo	-7.37572	112.79395	7	
+Lapangan desa semanding	Ponorogo	-7.81104	111.56838	7	
+Lapangan"ringin Kembar" Desa Simorejo - Kec. Kanor - Bjn	Jl. Raya medalem - Simorejo RT. 04 RW. 02 Dusun Malebo Desa , Bojonegoro	-7.11734	112.04446	7	
+Lapangan"ringin Kembar" Desa Simorejo - Kec. Kanor - Bjn	Jalan Simorejo 12, Bojonegoro	-7.12592	112.04239	7	
+Lapangan Kebonduren	Blitar	-8.03029	112.08750	7	
+Lapangan Taruna	Jl. Letjen Sutoyo Pare, Kediri	-7.77855	112.20182	7	
+Lapangan Sumberbaru Jember	Jember	-8.11844	113.39011	7	
+Lapangan Desa Gogorante	Kediri Kabupaten	-7.82107	112.05206	7	
+Lapangan Futsal Punung	Jl. Pacitan-Solo Ruko B2 No.3	-8.13787	111.01767	7	
+Lapangan Keting	Jember	-8.24569	113.31871	7	
+Lapangan Sepak Bola Banyuurip Asri	Rembang	-6.81269	111.41714	7	
+Lapangan Volly Sbr Mojoagung	Subontoro Barat 2, Mojotrisno, Jombang	-7.57224	112.35297	7	
+Lapangan Lekok	Jl. Raya Lekok, Pasuruan	-7.66408	112.98724	7	
+Lapangan Voli Goledok	Grobogan	-7.17324	110.87812	7	
+Taman Kidul Warung Totokan Lapangan Tanjung Kalang	Nganjuk	-7.71148	112.03857	7	
+Lapangan Lokajaya	Tuban	-6.87899	112.03979	7	
+Lapangan Desa Ringinrejo	Ds Ringin Rejo, Kandat	-7.98519	112.04166	7	
+Lapangan Sambirejo,geger,madiun	Ds.Sambirejo Kec.Geger Kab.Madiun, Takeran	-7.70096	111.50046	7	
+Lapangan Sambirejo	Ds.Sambirejo Kec.Geger Kab.Madiun, Takeran	-7.69796	111.50332	7	
+Lapangan Kayen	Kayen, Pati	-6.85029	111.01179	7	
+Lapangan Perumahan RC Palur	Jl. Srirejeki, Surakarta	-7.55514	110.87777	7	
+Lapak Sarung Atlas dan BHS	Dalam No.67B, RT.3/RW.3, Surabaya	-7.33997	112.76511	7	
+Lapangan Tennis Medastra	Medokan Asri Utara, Surabaya	-7.32070	112.79319	7	
+Lapangan Basket Jenggawah	Arena J-SQUADS Basketball Alun-alun Jenggawah, Jember	-8.25795	113.67413	7	
+Lapangan Tembak Armatim Tni Al	ARMATIM, Surabaya	-7.20563	112.74294	7	
+Lapangan Desa Pacing Kec. Sedan Kab. Rembang	Jln Kh Abdul Rahman Umar No 11, Desa Pacing Kec Sedan Kab Re	-6.76739	111.53301	7	
+Lapangan Molek Krida Mondokan	Sragen	-7.31787	110.93388	7	
+Lapangan Masjid Al-Maghfiroh	Jl. Rungkut Asri Barat I No.44, Surabaya	-7.32763	112.77412	7	
+Lapangan Tamtama Ngadiluwih	Kediri	-7.89923	111.99444	7	
+Lapangan Kremil	Jl. Tambak Asri XV, Surabaya	-7.23495	112.71258	7	
+Pandawa Cell Wetan Lapangan Pengkok	Sragen	-7.49503	110.98920	7	
+Lapangan Tamban Pakel	Tulungagung	-8.17856	111.83972	7	
+Lapangan Kismantoro	Wonogiri	-7.89070	111.25359	7	
+Lapangan baru sumber mulyo	sumber mulyo, Jombang	-7.56062	112.25659	7	
+Lapangan Olahraga Rw5 Gms	Griyo Mapan Sentosa, Sidoarjo	-7.36300	112.77282	7	
+Lapangan Gelanggang Pancasila	Kudus	-6.82786	110.88327	7	
+Lapangan Perintis Bondowoso	Jl. A. Yani, Bondowoso	-7.91891	113.81879	7	
+Lapangan Desa Balongjeruk	Desa Balongjeruk, Kediri Kabupaten	-7.67670	112.19390	7	
+Lapangan Desa Tawing	Tawing, Trenggalek	-8.30588	111.59407	7	
+Barat Lapangan Campurdarat	Kauman Campurdarat, Tulungagung	-8.16442	111.85146	7	
+Lapangan basket dharmahusada permai	Dharmahusada Permai IX No.N-215, RT.004/RW.07, Surabaya	-7.27595	112.78503	7	
+Lapangan Olahraga Polda Jatim	Jalan Achmad Yani, Surabaya	-7.33217	112.69920	7	
+Lapangan Swadung	Jalan Prupuh, Gresik	-6.91645	112.46065	7	
+Lapangan Desa Olak-Alen	Depan lapangan, RT.01/RW.01, Blitar	-8.13176	112.43240	7	
+Lapangan Berdebu Simaling	Kudus	-6.71236	110.86072	7	
+Lapangan Basket Perumahan Pucang Indah	Jl. Bend. Selorejo II, Sidoarjo	-7.43846	112.71883	7	
+Lapangan Sendangmulyo	Jalan Raya Lodan-Sarang, Rembang	-6.74414	111.66624	7	
+Lapangan Kweden	Kediri Kabupaten	-7.79696	112.03771	7	
+Lapangan Bandar Kecamatan Bandar	Pacitan	-7.99675	111.26440	7	
+Lapangan Desa Karangrejo Blitar	Desa Karangrejo Blitar	-8.01619	112.24613	7	
+Lapangan Tenis outdor Puri Palma Araya	Jalan Puri Palma, Malang Kota	-7.94408	112.65865	7	
+Lapangan Hockey Dharmawangsa	Jalan Dharmawangsa, Surabaya	-7.26795	112.75667	7	
+Lapangan Desa Kedok - Turen	Malang Kabupaten	-8.15442	112.69425	7	
+Lapangan Tenis PT Garam	Jl. Raden Panji Bustami, Sumenep	-7.05320	113.93555	7	
+Lapangan Petir	Desa, Kudus	-6.72596	110.86938	7	
+Lapangan Tenis	Jl. Universitas Jember	-8.16282	113.71412	7	
+Lapangan Balowerti	Jl. Medang Kamulan, Kediri Kota	-7.80690	112.01640	7	
+Lapangan Tenis Indoor Kalimantan	Jalan kalimantan, Madiun	-7.62665	111.52219	7	
+Lapangan Putro Agung	RW.03, Surabaya	-7.24865	112.76534	7	
+Lapangan Sari Jaya Sekapuk	Gresik	-6.95139	112.50632	7	
+Lapangan Bola Voli Bosbow	Jalan Diponegoro 39, Madiun	-7.62361	111.52867	7	
+Lapangan Japan	Ponorogo	-7.84444	111.49931	7	
+Lapangan Gilimanuk	Jembrana	-8.17091	114.43771	6	
+Lapangan Watu Gajah	Jalan Hayam Wuruk, Tuban	-6.92133	112.06285	6	
+Lapangan Trawas ꦭꦥꦔꦤ꧀ꦢꦺꦱꦠꦿꦮꦱ꧀	Jl. Pahlawan No.122, Mojokerto Kabupaten	-7.66489	112.59529	6	
+Lapangan Sepakbola Ronggo Baturejo	Jalan Utama Baturejo Wotan Bacem Baturejo Sukolilo, Pati	-6.91854	110.91069	6	
+Kantor Desa Lapa Laok	Sumenep	-6.97572	114.09702	6	
+Lapangan Nguwer	lapangan nguwer, Sragen	-7.45130	110.96539	6	
+Lapangan Kali Surak	Jalan Sumber Waras, Malang	-7.84260	112.69998	6	
+Lapangan Golf Mustika	Jalan Agil Kusumadya, Blora	-6.95830	111.41222	6	
+Lapangan Futsal Jaya Makmur	Jember	-8.34301	113.58945	6	
+Lapangan Bumiayu	Jl. Bayam Dalam No.24, Malang Kota	-8.00781	112.63306	6	
+Lapangan Dusun Tlobo Sempon	Karanganyar	-7.70962	111.07571	6	
+Lapangan Sigit	Sragen	-7.27955	111.03256	6	
+Lapangan Mrican	Jalan Mrican - Dermo, Kediri Kota	-7.78017	112.00066	6	
+Lapangan Desa Temayang	Jalan Raya Alasgung-Sugihwaras, Bojonegoro	-7.33404	111.91710	6	
+Lapangan Margourip	Depan Lapangan, Ngancar	-7.96554	112.16329	6	
+Lapangan Hargantoro	Wonogiri	-7.94936	111.06530	6	
+Lapangan Olah Raga KONI	Jalan Raya Kertajaya Indah, Surabaya	-7.27858	112.77971	6	
+Lapangan Futsal Sidorejo	Jalan Raya, RT.8/RW.4, Bojonegoro	-7.27601	112.04758	6	
+Lapangan Voli Ikan Mungsing VI	Ikan Mungsing, Surabaya	-7.22584	112.72615	6	
+lapangan futsal wisma SIER	Jalan Raya Rungkut Industri, Surabaya	-7.29866	112.77596	6	
+Lapangan Mrican Honggosoco	Kudus	-6.78569	110.89438	6	
+Lapangan Ngadiluhur	Bojonegoro	-7.21235	111.93520	6	
+Lapangan Folly Desa Ngadiluhur	Jl. Cemp. No.16, Bojonegoro	-7.21261	111.93594	6	
+Lapangan Desa Pohjejer	Mojokerto Kabupaten	-7.61285	112.47176	6	
+Lapangan Ketok ꦭꦥꦔꦤ꧀ꦏꦼꦛꦺꦴꦏ꧀	Jl. Ketok Gg. II, Mojokerto Kabupaten	-7.52106	112.56821	6	
+Lapangan yamaha	Jalan panglima sudirman, Surabaya	-7.26650	112.74518	6	
+Lapangan Tenis ITS	Jalan Raya ITS Campus ITS Sukolilo Surabaya Jawa Timur 60111	-7.28391	112.79272	6	
+Lapangan Badminton Tandes Lor	Tandes Lor, Surabaya	-7.24061	112.71925	6	
+Lapangan Karanganom	Jalan Semeru, Lumajang	-8.13167	113.14162	6	
+Lapangan Jati Jaten	Lapangan Sepak Bola Jati, Pati	-7.59957	110.92393	6	
+Lapangan Desa Tlasih	Jl. Raya Tlasih No.38, Sidoarjo	-7.47386	112.61670	6	
+lapangan banyurip	Sragen	-7.28149	111.12650	6	
+Lapangan Dauhwaru	Jembrana	-8.36130	114.63960	6	
+Lapangan Garahan	Jalan Banyuwangi, Jember	-8.22787	113.90222	6	
+Lapangan sekulak	Sekulak, Majenang, Sragen	-7.32369	110.97171	6	
+lapangan payaman	Banyuwangi	-8.35807	114.24825	6	
+Lapangan Desa Kebonagung	Kebonagung, Pacitan	-8.22034	111.15798	6	
+Lapangan Gambiran	Gambiran, Banyuwangi	-8.38878	114.14474	6	
+Lapangan Nglongsor	Jalan Lapangan, Trenggalek	-8.04838	111.65885	6	
+Lapangan Bola Balongjeruk	Desa Balongjeruk, Kunjang	-7.67650	112.19424	6	
+Lapangan PSG Begajah Sukoharjo	Sukoharjo	-7.70505	110.85410	6	
+Lapangan. Ds Puluhan Tengah	Pati	-6.76169	111.14977	6	
+Lapangan Adidatro Trobayan	Trobayan, Sragen	-7.38071	111.12320	6	
+Lapangan Basket Kenjeran	Jalan Kenjeran 546, Surabaya	-7.25189	112.78889	6	
+Lapangan Garuda	Jl. Raya Karanggeneng No.4, Lamongan	-6.98719	112.37386	6	
+Lapangan Desa Paleran	Jalan, Jember	-8.23112	113.49125	6	
+Lapangan Kecamatan Mojogedang	Karanganyar	-7.57363	111.02467	6	
+Lapangan Bulusari	Wonogiri	-7.83004	111.17736	6	
+Lapangan Desa Panjeng	Ponorogo	-7.81510	111.53185	6	
+Lapangan Bayeman	Probolinggo	-7.73655	113.12196	6	
+Lapak Kembang	Sentra Adenium, Desa Karangandong, RT. 02 / RW. 02, Driyorej, Gresik	-7.35115	112.56541	6	
+Lapangan Basket Banaran	Jl. Ronggo Warsito No.14-8, Nganjuk	-7.58888	112.10162	6	
+Lapangan Kowong	Lapangan kuwong, Jl. Kuwung, Jember	-8.28007	113.54478	6	
+Lapangan Desa Krandegan	Madiun	-7.74579	111.50931	6	
+Lapangan Boro	Jl. Trunojoyo No.58, Tulungagung	-8.00743	111.91542	6	
+Lapangan mbuyut	Desa, Lamongan	-7.16873	112.20092	6	
+Lapas Medaeng	Jalan Medaeng, Sidoarjo	-7.35306	112.71214	6	
+lapak mas miji	bongso kulon rt 01 rw 01 no 113, Gresik	-7.27550	112.61333	6	
+Lapangan Bola Banjarsari	Sengon Tuko Pulokulon, Grobogan	-7.13883	111.11871	6	
+Lapangan Kalianget	Situbondo	-7.73534	113.68177	6	
+Lapangan Karang Juwet	Malang Kabupaten	-7.88477	112.58729	6	
+Lapangan Karang Templek	Jalan Kotta Blater, Jember	-8.36540	113.64536	6	
+Lapangan Desa Ngantru	Malang Kabupaten	-7.89553	112.36437	6	
+Lapangan Curahsuko	Jember	-8.22699	113.60539	6	
+Lapangan Desa Petung	Jember	-8.20857	113.58239	6	
+Enam Lapan Ngadisimo	Jl. Adi Sucipto No.115, Kediri	-7.81517	112.02278	6	f
+Lapangan Forsekam	Tosari Munggung Pulung, Ponorogo	-7.86522	111.62877	6	
+Lapangan Tenis Pemda Pacitan	Jl. Jaksa Agung Suprapto No.8, Pacitan	-8.19238	111.10284	6	
+Lapangan Desa Semboro	Jember	-8.21400	113.44470	6	
+Lapangan Banyakprodo	Wonogiri	-7.96072	111.05214	6	
+Lapangan Gebyog	Unnamed Rd No.57752, Karanganyar	-7.54176	110.98837	6	
+Lapangan Desa Joho	Sukoharjo	-7.59558	110.89088	6	
+Lapangan Wirolegi	Jl. MT Haryono Gg. Masjid, Jember	-8.18740	113.73922	6	
+Lapangan Gandong	dusun mbendo desa gandong Bendo Gandong Bandung, Trenggalek	-8.13994	111.79249	6	
+Lapangan Sepak Bola Desa Kedanyang	Kedanyangg, Gresik	-7.18515	112.60880	6	
+Lapangan Kawangrejo Mumbulsari	Jember	-8.27479	113.70271	6	
+Lapangan Bedander	Bedander Sumbergondang Kabuh, Jombang	-7.39941	112.24891	6	
+Lapangan Voli Ikan Mungsing VI	Ikan Mungsing, Surabaya	-7.22652	112.72587	6	
+Lapangan Tenis Dinas PU & Binamarga	Blok A- 152-A,, Jl. Gayung Kebonsari Blok A No.6, Surabaya	-7.32853	112.72786	6	
+lapangan pengkok	Jl. Raya Karanglo, Sragen	-7.49442	110.98909	6	
+Lapangan Desa Dero	Jawa	-7.42334	111.56208	6	
+Lapangan Futsal Pertamina	Kampus ITS, Surabaya	-7.28383	112.79211	6	
+Lapangan Olahraga SMK PGRI 1 Tulungagung Kampus Timur	Jl. Panglima Jend. Sudirman No.VII/1, Tulungagung	-8.05782	111.90831	6	
+Lapangan Sepak Bola Gayam	Kec Gayam, Bojonegoro	-7.18585	111.71613	6	
+Lapangan Mojorejo	Jl. Margobawero No.28, Madiun Kota	-7.63768	111.53467	6	
+Lapangan Desa Gayam	Jl. Raya Kediri - Pare No.225, Kediri Kabupaten	-7.78558	112.11723	6	
+Lapangan Karaeng Galesong	Malang Kabupaten	-7.84917	112.37301	6	
+lapangan futsal wisma SIER	Jalan Raya Rungkut Industri, Surabaya	-7.33191	112.75808	6	
+Lapangan Cangi	cangi Jl. Pucakwangi Todanan, RT.02/RW.03, Pati	-6.84036	111.17612	6	
+Lapangan Kec Kebonsari	Jl. Kebonsari-Kaibon, Madiun	-7.71964	111.50694	6	
+Lapangan Jenu	Jalan Raya Jenu, Tuban	-6.83244	112.00473	6	
+Lapangan Mini Sebanen	Jalan Krajan II 7, Jember	-8.23706	113.34902	6	
+Lapangan Bola Kodim Pacitan	Jalan Letjend. Soeprapto, Pacitan	-8.20335	111.09231	6	
+Lapangan Badminton Talia	Jl. Tenggilis Permai No.B 12, Surabaya	-7.31958	112.76012	6	
+Lapangan Desa Suruh	Trenggalek	-8.09713	111.63197	6	
+Lapangan Wates Wonomulyo	Jl. Raya Subandi No.53, Malang Kabupaten	-8.04190	112.77105	6	
+Lapangan Desa Purwosari	Jl. Ahmad Yani, Ponorogo	-7.79981	111.49641	6	
+Lapangan Pasiran	Jalan Kampung Seratus, Surabaya	-7.21010	112.74059	6	
+Lapangan Desa Tegalagung	Jl. Klagen, Tuban	-6.91726	112.04936	6	
+Lapangan SMA Hang Tuah 2 Sidoarjo	Jalan Kri Ratulangi 1, Sidoarjo	-7.36860	112.72984	6	
+Lapangan Dringu	Depan Balai, Probolinggo	-7.76720	113.24286	6	
+Lapangan Madya Mandala Baturetno	Jl. Baturetno - Glesung, Wonogiri	-7.98007	110.93073	6	
+Lapangan Gadang	Jl. Kolonel Sugiono, Malang	-8.01233	112.63010	6	
+Lapangan Brambang	Sragen	-7.48334	111.02956	6	
+Lapangan Desa Jatisari	Malang Kabupaten	-8.05987	112.59057	6	
+Lapangan Seblabur Setono	Jl. Niken Gandini No.151, Ponorogo	-7.84899	111.50224	6	
+Lapangan Boyolangu	Tulungagung	-8.11603	111.89350	6	
+Lapangan Desa kepuhrejo	Jl. Raya Ngantru No.73, Tulungagung	-7.98759	111.94095	6	
+Lapangan Suruh	Karanganyar	-7.57426	110.93753	6	
+LAPAS KELAS IIB Pasuruan	Jalan Panglima Sudirman 4, Pasuruan Kota	-7.65475	112.89877	6	
+Lapangan Futsal MTs Islamiyah	Jalan Kyai Ghojali, Malang Kabupaten	-7.96786	112.71002	6	
+Lapangan Besuki	Tulungagung	-8.21379	111.78214	6	
+Lapangan Darmoyudho	Jl. Darmoyudo Utama No.42, Pasuruan	-7.65104	112.90427	6	
+Lapangan Sumbersewu	sumber sewu muncar, Banyuwangi	-8.39500	114.32915	6	
+Lapangan Badminton Manyar	Surabaya	-7.29877	112.76950	6	
+Lapangan Stadion Nglegok	Jalan Raya Penataran Nglegok, Blitar	-8.03561	112.21803	6	
+Lapangan Tandes Kidul	Surabaya	-7.26083	112.68522	6	
+Lapangan Purworejo	Lumajang	-8.12888	113.14506	6	
+Lapangan Thor	Jl. Patmosusastro, Surabaya	-7.28712	112.73046	6	
+Lapangan Candirejo	Magetan	-7.65525	111.31277	6	
+Lapangan Kecamatan Bulukerto	RT.00/RW.003, Wonogiri	-7.79077	111.24331	6	
+Lapangan Margo Mulyo Wonokitri	Kabupaten Malang	-8.18625	112.80354	6	
+Lapangan Tennis PELTI	Madiun, Jalan Pahlawan 38	-7.62548	111.51945	6	
+Lapangan Ringin Bagus	Dusun Ringin Bagus, Kediri Kabupaten	-7.84894	112.22404	6	
+Lapangan Atletik FIK UNESA	Citra Land, Surabaya	-7.29905	112.66762	6	
+Sidolemu depan lapangan	Gresik	-7.27883	112.57788	6	f
+Masjid Depan Lapangan Sidayu	Jalan Raya Sidayu, Gresik	-6.99108	112.56387	6	m
+Lapangan Bangsri Karangpandan	Bangsri Karangpandan, Karanganyar	-7.61991	111.03005	6	
+Lapangan Pendowo Kalipecabean	Jl. Kedungpeluk No.16, Sidoarjo	-7.48484	112.73977	6	
+Lapangan Kelurahan Kartoharjo	Jl. Sersan Harun No.26, Nganjuk	-7.60813	111.89381	6	
+Lapangan Bangunsari	Pacitan	-8.19150	111.09064	6	
+Lapangan Barakan	Jalan Matesih-tawangmangu, Karanganyar	-7.66334	111.08359	6	
+Lapangan Ngawen Raya	Kelurahan ngawen,kecamatan ngawen, Blora	-7.00091	111.31676	6	
+Lapangan Dusun Kutorejo	Dusun kutorejo, Desa kalipait, kec. Tegaldlimo, indonesia, Banyuwangi	-8.56579	114.35938	6	
+Lapangan Hivok	No., Jl. Kh. Kholil No.39, Gresik	-7.15191	112.65798	6	
+Lapangan Dolokgede	Bojonegoro	-7.25710	111.70823	6	
+Lapangan Desa Tlogo	Jl. Raya Tlogo, Blitar	-8.12248	112.20271	6	
+Lapangan Desa Ledoktempuro	Jl. Kyai Pandan Dusun No.45, Lumajang	-8.05807	113.29631	6	
+Lapangan TAAP	Ponorogo	-7.87496	111.40822	6	
+Lapangan Kapi Sraba V	Jalan Kapi Sraba, Malang Kabupaten	-7.96441	112.66527	6	
+Lapangan Trimurti Sambirejo	Jalan Sragen-Balong	-7.49011	111.08405	6	
+Lapangan Sumput	Sidoarjo	-7.43459	112.68668	6	
+Lapangan Voli Desa Kuangsan	Kalidemangan Kuangsan Kaliori, Rembang	-6.74350	111.29681	6	
+Lapangan Basket UNESA	Citra Land, Surabaya	-7.29994	112.66832	6	
+Lapangan Pema	Tulungagung Lingkungan 10	-8.10118	112.00884	6	
+Lapangan Sepakbola Sebeng	Blitar	-8.08784	112.35876	6	
+Lapangan Munjungan	Trenggalek	-8.30352	111.57575	6	
+Enam Lapan Cafe	Jalan Adi Sucipto 120, Kediri	-7.81660	112.02283	6	c
+Lapangan Basket Pandugo	Jl. Penjaringan Timur XVI, Surabaya	-7.31687	112.78552	6	
+Lapangan Bendo	Jl. Mojogedang - Jambangan, Karanganyar	-7.56333	111.01194	6	
+Lapangan Tambak Barong	Lamongan	-7.07828	112.21330	6	
+Lapangan upacara kodam	Surabaya,Jawa Timur	-7.30304	112.72080	6	p
+Lapangan PJKA ( Mendut)	Jl. Mendut No.11-17, Surabaya	-7.25778	112.75548	6	
+Lapangan sepak bola tanggul rejo	Tanggul Rejo Babat, Lamongan	-7.09950	112.16936	6	
+Lapangan Desa Tunggulwulung	Pasuruan	-7.65223	112.71856	6	
+Lapangan UNESA	Jalan Lidah Kulon II 3, Surabaya	-7.30570	112.65907	6	
+Lapangan Sitirejo	Malang Kabupaten	-8.02321	112.60242	6	
+Lapangan Desa Pekalongan	Pati	-6.81950	111.10714	6	
+Lapangan Kongsi Loram Wetan	Jl. Cipto kusumo No.17, Kudus	-6.82902	110.85076	6	
+Lapangan Kepatihan	Unnamed Road, Malang Kabupaten	-8.19656	112.76679	6	
+Lapangan Futsal Monza Kwanyar	Dekat, Bangkalan	-7.16225	112.86175	6	
+Lapangan kosong	Jl. Kedaton II No.22, Sidoarjo	-7.47875	112.70145	6	
+Lapangan Kademangan	Jl. Arjuno No.21, Blitar Kabupaten	-8.14176	112.14407	6	
+Lapangan Sadang Jatirogo	Tuban	-6.88324	111.66034	6	
+Lapangan Pantirejo	Lapangan Pantirejo Sukodono Kab Sragen	-7.34484	110.96391	6	
+Lapangan Tembak KODAM V BRAWIJAYA	Bedali, Malang Kabupaten	-7.86917	112.69846	6	
+Lapangan Milano	Pasuruan	-7.89717	112.82184	6	
+Lapangan Futsal	gebangsari, Mojokerto Kabupaten	-7.59330	112.41682	6	
+Lapangan Bendosewu	Blitar	-8.12162	112.27167	6	
+Lapangan Basket SMA Trimurti Surabaya	Jalan Gubernur Suryo 3, Surabaya	-7.26285	112.74226	6	
+Lapangan Sepak Bola	Jalan Raya Nguter, Wonogiri	-7.77821	110.86913	6	
+Lapangan GAZON FC	Tulusbesar Kel., Tumpang, Malang Kabupaten, Indonesia	-8.02066	112.76628	6	
+Lapangan Desa Sidobandung	Bojonegoro	-7.23183	111.94339	6	
+Lapangan Jatimarto	Jalan Raya Ngadirojo, Wonogiri	-7.78160	111.02972	6	
+Lapangan Tamanan Mojoroto - Sport Arena	Jl Jeng Esti, Kediri	-7.83590	111.98638	6	
+Lapangan Tembokrejo	Banjarejo Tembokrejo, Gumukmas	-8.27798	113.42296	6	
+Lapangan Desa Wirowongso	Jl. Mr Wahid, Jember	-8.23058	113.70116	6	
+Lapas Kelas IIB Probolinggo	Jl. Trunojoyo No.1, Probolinggo	-7.74464	113.21664	6	
+Lapangan tempeh kidul	Jl. Tempeh Kidul No.16, Lumajang	-8.22574	113.17828	6	
+Lapangan Desa Petok, Mojo	Jl. Raya Petok No.123, Kediri Kabupaten	-7.85645	111.98804	6	
+Lapangan Mondoteko	Rembang	-6.73357	111.34489	6	
+Lapangan tennis brawijaya	Jalan hayam wuruk, Surabaya	-7.29987	112.72660	6	
+Lapangan Futsal Ubaya	Jalan Tenggilis Mejoyo, Surabaya	-7.31951	112.76609	6	
+Lapangan Serba Guna Pertinggen	pertinggen-tirtomoyo, Wonogiri	-7.94279	111.05719	6	
+Lapangan Beta	Beji Boyolangu, Tulungagung	-8.08973	111.90501	6	
+Lapangan Volly Kissawa	Jl. Dukuh Kupang Barat I No.19, Surabaya	-7.27932	112.71157	6	
+Lapangan SAMS singosari	Lamongan	-7.09443	112.31641	6	
+Lapangan Peleman	Jl. Raya Sukowati, Sragen	-7.39532	110.85920	6	
+Lapangan PG CUKIR	Jalan Bumi Rejo 20, Jombang	-7.60721	112.24392	6	
+Lapangan Wayut	Desa Wayut, Madiun	-7.60499	111.51201	6	
+Lapangan Sepak Bola Wayut	Desa Wayut, Madiun	-7.60410	111.51174	6	
+Lapangan Sepakbola Kranjingan	Jalan Ajisaka, Jember	-8.19891	113.72195	6	
+Lapangan Labang Baru	Bangkalan	-7.14284	112.78282	6	
+Lapangan tennis pendopo tulungagung	tulungagung	-8.06344	111.90063	6	
+Lapangan Pecoro	Jember	-8.20790	113.58990	6	
+Lapas Kelas 2 Sragen	Jl. Sukowati, Sragen	-7.41813	111.03813	6	
+Lapangan Tenis Arek Lancor	Jl. Kamal - Kalianget No.25, Pamekasan	-7.15995	113.48291	6	
+Lapangan Bulutangkis RW 1 Manukan Yoso	Surabaya	-7.26192	112.66348	6	
+Lapak Online Sanjaya	utara, Malang Kabupaten	-7.90195	112.64919	6	f
+Lapangan PORMA Malang	Jl. Simpang Terusan Danau Sentani No.12, Malang Kabupaten	-7.97303	112.67185	6	
+Lapangan Gayam Gurah	Jl. Raya Kediri - Pare No.225, Kediri Kabupaten	-7.78547	112.11716	6	
+Lapangan Semanding Eks	Ponorogo	-7.81127	111.56836	6	
+Lapangan Bola Gayam	Jombang	-7.59865	112.31632	6	
+Lapangan Gondang	Jl. Raya Tulungagung - Trenggalek	-8.07527	111.84507	6	
+Lapangan hasanudin bondowoso	Bondowoso	-7.91451	113.82320	6	
+Lapangan Garuda Palengaan	Jalan Simpang Palengaan, Pamekasan	-7.05784	113.41313	6	
+Lapangan Desa Tanjungsari	Unnamed Road, Wonogiri	-7.81992	111.13618	6	
+Lapangan Volly Boro Petung	Montong	-6.96754	111.95240	6	
+Lapangan Karangturi	Jl. Munjungan-Kampak, Trenggalek	-8.28081	111.58104	6	
+Lapangan Jatiharjo	Karanganyar	-7.73234	111.02869	6	
+Lapangan Sepak Bola Kelurahan Pucang	Jl. Jenggolo III No.158, Sidoarjo	-7.44129	112.72163	6	
+Lapangan Tembak	Sidoarjo	-7.44528	112.67371	6	
+Lapangan Tembak	Sidoarjo	-7.44624	112.71604	6	
+Lapangan Bola Batang	Sumenep	-6.94735	113.99793	6	
+Lapak Nganjuk	Jalan HOS Cokroaminoto 17, Nganjuk	-7.60423	111.89771	6	
+Lapangan Pakisbaru	Jalan Raya Arjosari Mawangan, Pacitan	-7.95284	111.18651	6	
+Lapangan Maospati	Magetan	-7.59464	111.43303	6	
+Lapangan Pulosari	Jl. Karang Tengah, Tulungagung	-8.09592	111.99564	6	
+Graha Santoso Lapangan Badminton	Surabaya	-7.30949	112.78894	6	
+Kantor Desa Lapa Laok	Sumenep	-6.97540	114.09681	6	
+Lapangan Ngletih Kandat	Kediri Kabupaten	-7.91451	112.07021	6	
+Lapangan Panjen	Jl. Sultan Agung No.5, Banyuwangi	-8.29971	114.12779	6	
+Lapangan Curah Malang	Krajan, Jember	-8.24481	113.56459	6	
+Lapangan Makodam Brawijaya	Surabaya	-7.31619	112.71627	6	
+Lapangan Joko Tingkir	Pati	-6.70615	110.94688	6	
+Lapangan Sepak Bola Colombo	Jl. Ikan Dorang Baru No.46, Surabaya	-7.22791	112.72768	6	
+Lapangan Montong Sekar	Desa Montongsekar, Kecamatan Montong, Tuban	-6.94958	111.87978	6	
+Lapangan Pojok	Karanganyar	-7.57419	111.00452	6	
+Lapangan Gamping Jambeyan	Gamping, Sragen	-7.49020	111.13274	6	
+Lapangan Bulay	Pamekasan	-7.14375	113.55165	6	
+Lapangan Desa Tanjungpuro	Pacitan	-8.22951	111.31311	6	
+Lapangan Manggala Sakti	Jl. Raden Saleh No.40-30, Pacitan	-8.20293	111.10683	6	
+Lapangan Desa Semen Pinggir	Pinggir Semenpinggir Kapas, Bojonegoro	-7.18814	111.93518	6	
+Lapangan Katang	Jl. Soekarno Hatta, Sukorejo, Ngasem, Kediri Kabupaten	-7.80814	112.04311	6	
+Lapangan Desa Krenceng	Kepung	-7.79072	112.22472	6	
+Lapangan Sumberjo	Dadapan	-7.66076	112.07070	6	
+Lapangan Sumberjati	Jl. Sumberjati, Lumajang	-8.21385	113.19476	6	
+Lauk Lapar	Jl. Satsui Tubun I Griya Muslim I No.11, Malang Kota	-8.01950	112.62225	6	f
+Lapangan Bola Desa Wilayut	Jl. Raya Wilayut No.6, Sidoarjo	-7.41954	112.66334	6	
+Lapangan Planet Futsal jl.Pakuwon Surabaya	Jalan Pakuwon Surabaya	-7.25993	112.71420	6	
+Lapangan Karapan Sapi Bluto	Sumenep	-7.10396	113.81352	6	
+Lapangan Desa Wonojoyo	Desa wonojoyo, Kediri Kabupaten	-7.81971	112.07993	6	
+Lapangan Jatirogo	Jatirogo, Madiun Kabupaten	-7.69706	111.62255	6	
+Lapangan Basket Rajabasa	Malang Kota	-7.96809	112.60690	6	
+Lapangan Tembak Pancanaka	Lanud Abdul Rachman Saleh, Pakis, Malang	-7.93582	112.69814	6	
+Lapas Pati	Jalan Akbp Agil Kusumadya, Pati	-6.74431	111.03449	6	
+Lapangan Karangsuko	Trenggalek	-8.08943	111.71709	6	
+Lapangan Sikatan Muda, Cemandi	Jl. Raya Buncitan, Sidoarjo	-7.39507	112.78800	6	
+Lapangan Desa Sidodadi	Sidoarjo	-7.38282	112.64602	6	
+Lapangan Sokosari	LAPANGAN, Tuban	-7.11374	111.94725	6	
+Lapangan Angguran	Probolinggo	-7.76007	113.22158	6	
+Lapangan Sepak Bola Monggot	Jalan Raya Solo, Grobogan	-7.24323	110.90354	6	
+Lapangan Gabugan	Jl.Gabugan-Gemolong KM No.1, Sragen	-7.38489	110.91025	6	
+Lapangan Kerek	Kerek, Tuban	-6.89179	111.88420	6	
+Lapangan Ds Malo Kec Malo Kab Bpjonegoro	Bojonegoro	-7.10731	111.73125	6	
+Lapangan Kademangan	Kademangan, Probolinggo	-7.78249	113.18580	6	
+Lapak Enam Kampir	Jl. Sri Langka, Madiun	-7.63021	111.54869	6	f
+Lapangan Desa Brujul	Jaten, Karanganyar	-7.54837	110.90931	6	
+Lapangan Bola Klabang	Jl. Pelabuhan Ketapang No.711-1, Malang Kota	-8.00772	112.61109	6	
+Lapangan Mangkleng	Ngawi	-7.51062	111.21126	6	
+Lapangan Sepakbola Panggreman	Jl. Pahlawan Jl. Panggreman Lap, Mojokerto	-7.47702	112.43810	6	
+Ahli Lapangan Tennis	Jl raya jarakan desa jarakan rt 02 rw 01kec.gondang, Tulungagung	-8.06118	111.85215	6	h
+Lapangan Merakurak	Tuban	-6.88007	111.98450	6	
+Lapangan Pucuk	Lamongan	-7.10180	112.26598	6	
+Lapangan Sepak Bola Desa Talok	Bojonegoro	-7.12501	111.74586	6	
+Lapangan Wonocolo	Jalan Wonocolo, Sidoarjo	-7.34912	112.69541	6	
+Lapangan Karanggayam	Karanganyar	-7.53879	111.00030	6	
+Lapangan Desa Tapan	Blitar	-7.99531	112.03481	6	
+Lapak Kita	Jalan Irian Jaya 19, Mojokerto	-7.48502	112.43658	6	f
+Lapangan Tabel	lapangan tunggul, Lamongan	-6.87447	112.37563	6	
+Lapangan Curahjati	Banyuwangi	-8.54622	114.24165	6	
+Lapangan Gerunggung	Jl. Cokrokusumo, Tuban	-7.07858	111.84883	6	
+Warung Kopi Lapangan pilang new	desa pilang tejoasri, Laren	-6.98492	112.34437	6	c
+Lapangan Rembang	Jl. Trembesi No.13, Blitar Kota	-8.12603	112.15053	6	
+Lapangan Kramat	Nganjuk	-7.61266	111.91359	6	
+Lapangan Mojorejo Lestari	Ponorogo	-7.93403	111.49767	6	
+Lapangan Jenggolo Gedangan	Jalan Raya Ketajen, Sidoarjo	-7.38821	112.73122	6	
+Lapangan Sepak Bola Sambiroto	Jl. Sambibulu No.24, Sidoarjo	-7.36818	112.66743	6	
+Lapangan tembak	Jalan Mastrip 862, Surabaya	-7.34930	112.67036	6	
+Lapangan Futsal SMP N 1 Ponorogo	Jalan Soekarno Hatta, Ponorogo	-7.86710	111.46989	6	
+Lapangan Gondang Manis	Kudus	-6.77248	110.87172	6	
+Lapangan Tenis	Situbondo	-7.70339	113.99622	6	
+Lapangan Rektorat	Universitas Brawijaya, Malang Kota	-7.95351	112.61391	6	
+Lapangan Gandusari	Jl. Dusun Karangrejo, Trenggalek	-8.12377	111.70530	6	
+Lapangan Wijaya Margo Utomo	Jl. Margo Utomo, Pasuruan	-7.65753	112.89856	6	
+Lapangan Brantas	Brantas Al Falah, Kediri Kabupaten	-7.92897	111.95644	6	
+Lapangan Komunitas Panahan Majapahit	Mojokerto Kota	-7.46916	112.44599	6	
+Lapangan Sepak Bola Weringin Pitu	Jl. Raya Kalipait, Banyuwangi	-8.49503	114.28717	6	
+Lapangan Plosorejo	Sragen	-7.41686	111.09935	6	
+Lapangan Areba Bangsring	Bangsring Wongsorejo, Banyuwangi	-8.05926	114.41716	6	
+Lapangan Randualas	Madiun	-7.70228	111.68168	6	
+Lapangan Tenis Proklamasi	Jl. Proklamasi No.111, Gresik	-7.16309	112.64539	6	
+Lapangan Kecamatan Bangilan	Jalan Bangilan Senori, Tuban	-6.97190	111.71440	6	
+Lapangan Desa Dasin	Tuban	-6.81043	111.84469	6	
+Lapangan Dukuh Ngasinan	Karanganyar	-7.65816	110.96729	6	
+Lapangan Olah Raga Desa Rejoso	Jalan Pud, Nganjuk	-7.52618	111.89682	6	
+Lapangan Sepak Bola Mrancang Kencana FC	Unnamed Road, Rembang	-6.80415	111.48811	6	
+Lapangan Panahan Perpani	Tuban	-6.90295	112.04849	6	
+Lapangan Tojo lor	Banyuwangi	-8.27845	114.17570	6	
+Lapangan Sumberejo	Unnamed Road, Bojonegoro	-7.35620	111.50428	6	
+Lapangan Sawunggaling	Banyuwangi	-8.30924	113.96813	6	
+Lapangan Candra Kartika Brangsi	Jalan Candra Kartika Desa Brangsi, Laren	-6.97548	112.36636	6	
+Lapangan Margomulyo	Banyuwangi	-8.27437	114.06187	6	
+Lapangan Tempursari	Lumajang	-8.29200	112.97281	6	
+Lapangan Segitiga	Jalan Tenggilis Utara 7, Surabaya	-7.31921	112.75695	6	
+Lapangan Kecamatan Kanor	Tambahrejo Kanor, Bojonegoro	-7.10662	112.02244	6	
+Lapangan Tenis Barat	jalan Suyoso, Probolinggo	-7.75274	113.21116	6	
+Lapangan Jalagatra Batuporon TNI AL	Jalagatra Batuporon	-7.16812	112.74324	6	
+Lapangan Burengan	Kediri Kota	-7.82402	112.03107	6	
+Ahli pembuat lapangan	Ds.Jarakan, Kec.Gondang, Kab.Tulungagung - Jawa Timur	-8.06532	111.84985	6	
+Lapangan Wonoasih	Banyuwangi	-8.27017	114.08965	6	
+Lapangan Tenis GOR BIMA	Jalan Citra Raya, Surabaya	-7.30241	112.66666	6	
+Lapangan Tenis Indrakila	Jl. Indrakila No.6-B, Surabaya	-7.26120	112.75483	6	
+Lapangan Olahraga Blumbang	Karanganyar	-7.66016	111.15895	6	
+Lapangan Sepak Bola Bantolo Wirosari	Lapangan Bantolo, Grobogan	-7.08133	111.08646	6	
+Lapangan Bola Voly Bintang	Blitar	-8.09430	112.09484	6	
+Lapangan Bakorwil Pamekasan	Bakorwil Pamekasan	-7.15746	113.48251	6	
+Lapangan Desa Jenalas	Sragen	-7.38122	110.85154	6	
+Lapangan Kraton Putra	Jl. Parengan No.55-81, Sidoarjo	-7.40749	112.56439	6	
+Lapangan Karang Kedawang	Jl. Raya KarangKedawang, Mojokerto	-7.48731	112.40411	6	
+Lapangan Desa Godog	Dukuhrejo, RT.02/RW02, Sukoharjo	-7.64610	110.88772	6	
+lapangan olahraga KONI jatim	Jalan Raya kertajaya indah, Surabaya	-7.26852	112.75687	6	
+Lapangan Kaliuling Krajan	Lumajang	-8.27079	112.95114	6	
+Lapangan Glagahagung	Jl. Raya TEGALDLIMO, Banyuwangi	-8.51178	114.25037	6	
+Lapangan Arebo Keboharan	Sidoarjo	-7.39020	112.62052	6	
+Lapangan Sepak Bola Putra Rio	Bakaran Kulon Juwana, Pati	-6.70174	111.12945	6	
+lapangan plosombo	plosombo, Sragen	-7.26592	111.13071	6	
+Lapangan Sepakbola Desa Sumput	Gresik	-7.35072	112.60583	6	
+Lapangan Desa Jatimalang	Krajan Kulon Jatimalang Arjosari, Pacitan	-8.10645	111.14983	6	
+Lapangan Sepak Bola Pojokrejo	Jombang	-7.46434	112.34541	6	
+Lapangan kejapanan	Mlaten, Kejapanan, Pasuruan	-7.56629	112.69149	6	
+Lapangan Desa Glonggong	Lapangan Desa Glonggong, Pati	-6.75548	111.12614	6	
+Lapangan Dk Nemon	Dk, Dander	-7.23364	111.84923	6	
+Lapangan Sonoageng	Sono Ageng, Kecamatan Prambon, Nganjuk	-7.67043	112.00947	6	
+Lapangan Tenis P2AT	Jl. Gayung Kebonsari No.26-28, Surabaya	-7.32994	112.72197	6	
+Lapangan Pakelsari, Paranggupito	Pakelsari, Paranggupito, Wonogiri	-8.16278	110.85120	6	
+Lapangan Beran Bangunsari Dolopo Madiun	Jl. Tegal Arum, Madiun	-7.74763	111.52303	6	
+Lapangan Kunci	Jalan Raya Temayang, Bojonegoro	-7.26053	111.87801	6	
+Lapangan Sidorejo	Sidorejo	-7.81301	112.15485	6	
+Lapangan Desa Medali	Unnamed Road, Mojokerto Kabupaten	-7.52624	112.44101	6	
+Lapangan Desa Kemloko	Blitar	-8.03079	112.19447	6	
+lapangan selorejo	Pati	-6.70196	110.95552	6	
+lapangan bola Wringinrejo	Jl. Tamanrejo, Banyuwangi	-8.39484	114.19440	6	
+Lapangan Pondok Lirboyo	Jl. Wilis Indah I No.44, Kediri Kota	-7.81797	111.98931	6	
+Lapangan Manding	Jalan Raya Manding, Sumenep	-6.95446	113.87129	6	
+Lapangan Desa Ngimbang	Tuban	-6.95929	112.14385	6	
+Lapangan Voli Kisawah	Jl. Dukuh Kupang Barat I No.19, Surabaya	-7.27933	112.71166	6	
+Lapangan Sri Waringin Kedanyang	Gresik	-7.18525	112.60878	6	
+Lapangan Voli Desa Kosekan	Gabus	-6.80369	111.02395	6	
+Lapangan Desa Jatiharjo	Jatiharjo Pulokulon, Grobogan	-7.15340	111.06284	6	
+Lapangan Bola Ajung	Jalan M. H. Thamrin, Jember	-8.20577	113.65768	6	
+Pasar Dinoyo Lapak Ikan	Dinoyo, Malang	-7.94379	112.59560	6	f
+Lapangan Desa Pasiraman	Blitar	-8.24215	112.12873	6	
+Lapangan Olahraga Poncol	Magetan	-7.73073	111.25549	6	
+Lapangan Desa Pulorejo AB Perkasa FC	Banjarpoh Pulorejo Ngoro, Jombang	-7.68020	112.23315	6	
+Lapangan Tawangrejo	Jl. Dukuh Tawangrejo, Karanganyar	-7.50868	111.07153	6	
+Lapangan Karangpandan	Apotek, RT.3/RW.14, Karanganyar	-7.61559	111.07767	6	
+Lapangan Bener	Karanganyar	-7.66864	111.12491	6	
+Lapangan Desa Buduan	Jl. Raya Wringin, Situbondo	-7.74817	113.72823	6	
+Lapangan Rejotangan	Jl. Ki Ageng Sengguruh No.10, Tulungagung	-8.12060	112.08044	6	
+Lapangan Suroboyo munggur	Karanganyar	-7.52188	110.98640	6	
+Lapangan Puratama Punung	Jl. Pacitan-Solo No.66	-8.13675	111.01541	6	
+Lapangan Sragi	Banyuwangi	-8.23498	114.16747	6	
+Lapangan Gandrirojo	Jalan Sedan	-6.73084	111.56507	6	
+Lapak Mela Kue	Perumahan, Jl. Taman Sidorejo Blk. D No.24, Sidoarjo	-7.37691	112.61503	6	f
+Lapangan Basket Bina Patra	Jl. Olah Raga No.1, Blora	-7.13827	111.60122	6	
+Lapangan dsn.Kalongan kidul	Winong	-6.88160	111.11321	6	
+Lapangan Desa Wonoayu	Sidoarjo	-7.42831	112.61098	5	
+Lapak Camera Sipo Trunojoyo	Pasar Rakyat Bareng, Jl. Terusan Ijen No.51, Malang Kota	-7.97711	112.62035	5	
+Lapangan Stadion Kawi	Jl. Raya Karangkates-Kepanjen No.23, Malang Kabupaten	-8.15729	112.48515	5	
+Lapangan Purworejo	Kabupaten Malang	-8.28113	112.39963	5	
+Lapangan kerapan sapi pangarengan	Jl. Raden Praseno, Sampang	-7.20169	113.17652	5	
+Lapangan Sugio	Lamongan	-7.15834	112.29161	5	
+Lapangan Golf Hotel Singgasana	Jalan Raya Gunungsari Jalan Pulosari, Surabaya	-7.29816	112.72042	5	
+Lapangan Desa Nguter	Jl. Raya Nguter No.320, Sukoharjo	-7.73873	110.87447	5	
+Lapangan ßeŋdºo city	bendo, Sragen	-7.36949	110.97118	5	
+Lapangan Wonojati	Jember	-8.27625	113.65382	5	
+Lapangan Kodok Bende	Jl. Mojopahit No.40, Tuban	-6.91852	112.05390	5	
+Lapangan Ds. Bendosari	Tulungagung	-8.01880	111.93311	5	
+Lapangan Tanjungrejo	Jl. Balung Mulukan, Jember	-8.34231	113.56728	5	
+Lapangan Aremba	Kabupaten Malang	-8.28754	112.61388	5	
+Lapangan Voli Sendangagung	Jl. Suban Raya, Mejero Sendangagung Paciran, Lamongan	-6.90170	112.34554	5	
+Lapangan Sidomulyo	Sidomulyo Batu	-7.85302	112.52731	5	h
+Lapak Fosil Kecer	Unnamed Road, Wonogiri	-7.85305	111.26905	5	s
+Lapangan Sepak Bola Desa Leran	Senori	-7.02796	111.71053	5	
+Lapangan Branggahan	Jl. Kertosono - Tulungagung No.48, Kediri	-7.90912	111.98316	5	
+Lapangan Desa Klampisan	Unnamed Road, Kediri Kabupaten	-7.76037	112.24785	5	
+KIKY || Lapak Rebel	Lapak Rebel Punkshop, Lumajang	-8.00984	113.24313	5	
+Lapangan Desa Latukan	Lamongan	-7.01998	112.32629	5	
+Lapangan Mojowarno	Jombang	-7.63396	112.30228	5	
+Lapangan RamaSakti	Pati	-6.71827	111.18369	5	
+Lapangan Sepak Bola Desa Kayen	Pacitan	-8.21081	111.13810	5	
+Lapangan Ambunten	Jl. Kh. Hasyim Asyari, Sumenep	-6.88606	113.74380	5	
+Lapangan Tenis Kebon Rojo	Jl. Kb. Rojo, Blitar	-8.09702	112.17386	5	
+Lapangan Bola Voly Babadan	Pati	-6.73954	111.23569	5	
+Lapangan Desa Sidomulyo	Madiun	-7.59177	111.52753	5	
+Lapangan Arseka	Jalan Raya Keboharan, Sidoarjo	-7.39438	112.60793	5	
+Lapas Kelas IIA Sidoarjo	Jl. Sultan Agung No.32, Sidoarjo	-7.44653	112.71663	5	
+Lapangan Masjid Al-Muhajirin Rewwin	Perum Rewwin, Sidoarjo	-7.34830	112.75367	5	
+Lapangan Sepak Bola Bakalan Krajan	Jl. Pelabuhan Ketapang, Malang Kota	-8.00796	112.61105	5	
+Lapak Oendangan	Jalan Raya Bunder 22, Pamekasan	-7.18937	113.52267	5	
+Lapangan Bola LINDUK	Grobogan	-7.00605	110.98955	5	
+Lapangan Mbabrik	Jalan Raya Banyubang, Lamongan	-6.88314	112.39110	5	
+Lapangan Karangkates	Malang Kabupaten	-8.15552	112.44374	5	
+Lapangan Grogol	dsn.grogol, Kediri Kota	-7.83933	112.02548	5	
+Lapangan Gor Giri Mandala	Wonogiri	-7.82697	110.91802	5	
+Lapangan Dadaprejo	Dadaptulis Junrejo, Batu	-7.91210	112.57857	5	
+Lapak Bunga	Jalan Antasari 32, Batu	-7.86508	112.52507	5	
+Lapangan Bulu Waleng	Wonogiri	-7.79332	111.04294	5	
+Lapangan Kridohanggo	Karanganyar	-7.58232	110.98083	5	
+Lapangan Pajurangan	Probolinggo	-7.79357	113.30528	5	
+Lapangan Desa Sidomukti	Jalan Raya, Bojonegoro	-7.21793	112.09480	5	
+Lapangan Kecamatan Sine	Jalan Raya Sine	-7.50852	111.16678	5	
+Lapangan kridonggo Sendang Agung	Rembang	-6.74578	111.42626	5	
+Lapangan Kapas	Jalan Desa, Bojonegoro	-7.19592	111.93299	5	
+Lapangan Dander	Bojonegoro	-7.25112	111.84798	5	
+Lapangan Bontaran	Ponorogo	-7.87331	111.59740	5	
+Lapangan Pacuan Kuda	Jl. Anggrek No.10, Bangkalan	-7.03460	112.73423	5	
+Lapangan Desa Tirtobinangun	Jombang	-7.53902	112.13290	5	
+Lapangan Karapan Sapi	Jl. KH. Agus Salim, Sumenep	-7.00190	113.86969	5	
+Lapangan Persega	Malang Kota	-8.01191	112.62955	5	
+Lapangan Kalikobok	Geneng Sari, Kalikobok, Tanon, Sragen	-7.36875	110.91986	5	
+Lapangan Kelurahan Gebang Jember	Gebang Timur Gebang Patrang, Jember	-8.16796	113.68202	5	
+Lapangan Desa Kincang	Madiun	-7.61933	111.47437	5	
+Lapangan Sepak Bola Tunggul Wulung	Blora	-7.10295	111.24368	5	
+Lapangan Tenis PLN UPT Surabaya	Jl. Ketintang Baru No.9, Surabaya	-7.31852	112.72753	5	
+Lapangan Udara Juanda, Surabaya	Jalan Ir H Juanda 1, Sidoarjo	-7.37842	112.73560	5	
+Lapangan Basket Alun-Alun Pacitan	pacitan	-8.19416	111.10254	5	
+Lapangan Ngaglik	Ngalik Ngaglik Srengat, Blitar Kabupaten	-8.10523	112.10903	5	
+Lapangan Balerejo	Tulungagung	-8.06311	111.86929	5	
+Lapangan Pantai Arafuru	Surabaya	-7.21722	112.71165	5	
+Lapas Narkotika Pamekasan	Surabaya	-7.26643	112.69119	5	
+Lapangan Kalidawir	Kalidawir, Tulungagung	-8.18081	111.98286	5	
+Lapangan Wuluhan	Jl. Wr Supratman, Jember	-8.33472	113.55187	5	
+Lapangan Tenis Manyar Rejo	Jl. Manyar Jaya I No.33 Blok A, RT.000/RW.00, Surabaya	-7.29722	112.76960	5	
+Lapangan Josari	Ponorogo	-7.92779	111.47105	5	
+Lapangan Tenis Permata Jingga	Jl. Raya Permata Jingga I No.1, Malang Kota	-7.93198	112.61874	5	
+Lapangan Desa Grajagan	dsn curahjati, ds grajagan, kec purwoharjo, Banyuwangi	-8.54661	114.24152	5	
+Lapangan Futsal Kelurahan Gunungsari	Jl. Kencana Sari Timur XI Kelurahan No.102, Surabaya	-7.29973	112.71956	5	
+Lapangan Peta	Pacitan	-8.20360	111.09167	5	
+Lapangan Olah Raga Desa Tugurejo	Kediri	-7.82807	112.05831	5	
+Lapangan Syech Siti Jenar	RT.017/RW.002, Bojonegoro	-7.19398	111.97469	5	
+Lapangan Desa Tambakmas	Madiun	-7.77491	111.45861	5	
+Lapangan Futsal Pule	Trenggalek	-8.11659	111.56326	5	
+Lapangan Bola Volley Perum Lawang Asri	Perum, Jl. Pelan Jl. Bisma, Mojokerto Kabupaten	-7.51401	112.45706	5	
+Lapangan Desa Ngunut	Karanganyar	-7.65514	110.98831	5	
+Lapangan Baseball Gunungsari	Surabaya	-7.30557	112.71237	5	
+Lapangan Brubuh	Blitar	-8.16211	112.21793	5	
+Lapangan Lot - Cellot	JL. MASJID BAGANDAN BELPAS, Pamekasan	-7.15932	113.47111	5	
+Lapangan Winongo	Madiun	-7.61786	111.51697	5	
+Lapangan Olahraga Matesih	Jl. Matesih - Tegalgede, Karanganyar	-7.64984	111.04408	5	
+Lapangan Garuda Doplang Jati	Blora	-7.18187	111.28996	5	
+Lapangan Desa Pujiharjo	SPELOT	-8.37000	112.88564	5	
+Lapangan Semambung	Sidoarjo	-7.43653	112.61105	5	
+Lapangan Sepakbola Keradenan	Jalan Raya Tuban-Gresik	-6.89902	112.11214	5	
+Lapangan Sepak Bola Prayungan	Jalan Raya Ponorogo-Trenggalek	-7.97053	111.56390	5	
+Lapangan Glagah	Jl. Raya Lijen, Banyuwangi	-8.21635	114.31752	5	
+Lapangan Sepak Bola Mojodelik	Jl. Bonorejo, Area Persawahan, Mojodelik, Gayam	-7.20428	111.69997	5	
+Lapangan Campurejo Kediri	Kediri Kota	-7.81947	111.98692	5	
+Lapangan Tenis Kodim 0803 Madiun	Jl. Setia Budi, Madiun	-7.63388	111.53796	5	
+Lapangan Kebun Teh Jamus	Jawa	-7.55617	111.18149	5	
+Lapangan Desa Ngancar	Kediri Kabupaten	-7.93164	112.17988	5	
+Lapangan DAKOTA Juanda	Sidoarjo	-7.39346	112.77151	5	
+Lapangan Masangan Kulon	Griya Bhayangkara, Sidoarjo	-7.37742	112.68468	5	
+Lapangan Puger	Jalan Adi Darmo, Jember	-8.37198	113.47729	5	
+Lapangan Gumelar	Jl. Rambipuji No.6, Jember	-8.24841	113.55824	5	
+Lapangan Sepak Bola Rungkut FC	Jalan Kedung Baruk Barat, Surabaya	-7.32093	112.77782	5	
+Lapangan Tenis Kodim Kudus	Jl. Jenderal Soedirman, Kudus	-6.80413	110.85220	5	
+Lapangan Desa Kalijirak	Bendorogo Kalijirak Tasikmadu, Karanganyar	-7.56620	110.96070	5	
+Lapangan Desa Sumberarum	Jalan Singoyudo Sumberarum, Dander	-7.26526	111.86751	5	
+Lapas Porong Klas 1 Surabaya	Sidoarjo	-7.45142	112.71998	5	
+Lapangan Udara Juanda, Surabaya	Jalan Ir H Juanda 1, Sidoarjo	-7.38176	112.76347	5	
+Lapangan Merakurak	Depan Kecamatan Merakurak, Tuban	-6.88339	112.01883	5	
+Lapangan Josenan	Madiun	-7.65301	111.51624	5	
+Lapangan Sepak Bola Tangen	Sragen	-7.33296	111.05856	5	
+Lapangan Desa Waru	Jalan Demang Waru, Rembang	-6.72136	111.32662	5	
+Lapangan Tarik	Jalan Raya Tarik, Sidoarjo	-7.46108	112.51585	5	
+Lapangan Jatimulyo	Darussalam, Jl. Karang Templek, Jember	-8.33227	113.66866	5	
+Lapangan Basket Joyokusumo	Jl. Kol. Sunandar, Pati	-6.73881	111.02502	5	
+Lapangan Karangasem	Sragen	-7.40164	110.89055	5	
+Lapangan Desa Bulurejo	Jombang	-7.62721	112.25303	5	
+Lapangan Desa Randuagung	Jl. Raya Randuagung, Lumajang	-8.07240	113.30585	5	
+Lapangan Ganjaran Putro Setro	Desa Setro Menganti, Gresik	-7.29298	112.61300	5	
+Lapangan Badminton Stesia	Surabaya	-7.29289	112.77096	5	
+Lapangan Tembak B331 Ponggok	Pangkalan TNI AU Detasemen Ponggok	-7.95986	112.08524	5	
+Lapangan Futsal Desa Doko	Kediri Kabupaten	-7.81699	112.04326	5	
+Lapangan Tembokrejo Muncar	Jalan Raya, Banyuwangi	-8.43000	114.32014	5	
+Lapangan Bola Voli OTASA	Jl. Kenanga I Perumnas Palur, Karanganyar	-7.55879	110.87814	5	
+Lapangan Sepak Bola Tambakromo	Blora	-7.15618	111.57861	5	
+Lapangan Sempalwadak Bululawang	Sempalwadak, Malang	-8.05843	112.63985	5	
+Lapangan Bola Leran Wetan	Tuban	-6.92472	112.15691	5	
+Lapangan Sepak Bola Dagen	Palur Jl. Raya Sragen - Solo Km 6, Karanganyar	-7.56714	110.87590	5	
+Lapangan Srimulyo	Sragen	-7.48545	111.05943	5	
+Lapangan Potat	Jl. Raya Banyuates-Sampang	-6.89844	113.16193	5	
+Lapangan Desa Taji	Magetan	-7.59201	111.36483	5	
+Lapangan Desa Curahlele	Jember	-8.24818	113.54473	5	
+Lapangan Pohsarang	Kediri Kabupaten	-7.83470	111.95383	5	
+Lapangan Tenis Indoor GOR	Jalan Pahlawan, Sidoarjo	-7.44863	112.70768	5	
+Lapangan Gelora Bumi	Pati	-6.75280	111.01409	5	
+Lapangan Sepak Bola Dukun Anyar	Jl. Kh. Ma'sum Sufyan No.10, Gresik	-7.01076	112.50824	5	
+Lapangan Bola PHC Prapat Kurung	Jalan Perak Timur, Surabaya	-7.20920	112.73478	5	
+Lapangan Syeh Subakir	Kediri	-7.83741	112.06893	5	
+Lapangan Volly Galunggung	Jember	-8.26131	113.34122	5	
+Lapangan sepak bola binapatra	Jl. Olah Raga No.92, Blora	-7.13866	111.59998	5	
+Lapangan Kahuripan Genengan	Blitar	-8.09741	112.12875	5	
+Lapangan Bloran	Kediri Kabupaten	-7.75023	112.22318	5	
+Lapangan Suko Mulyo	Jl. Raya Mulyo No.135, Malang Kabupaten	-8.08097	112.68812	5	
+Lapangan Kecil	Jalan Ikan Mungsing, Surabaya	-7.22881	112.72225	5	
+Lapangan Trenggulunan	Ngasem	-7.28365	111.76856	5	
+Lapangan Pandean Kota Madiun	Madiun	-7.64843	111.52492	5	
+Lapangan Kanigoro	Jalan Lap. Kanigoro Wungu, Madiun	-7.62973	111.54793	5	
+Lapangan badminton serbaguna	Malang	-7.96324	112.60323	5	
+Lapangan Bulutangkis Gor Nusantara	Jalan Raya Labang Kamal, Bangkalan	-7.16593	112.73793	5	
+Lapangan Widang	Jalan Raya Widang, Tuban	-7.08368	112.17142	5	
+Lapangan Desa Kwagean	Nganjuk	-7.63801	111.90242	5	
+Lapangan	Jl. Bata Putih, Dander	-7.26517	111.86801	5	
+Lapar Sehat	Jalan Kaliurang 8, Jember	-8.19781	113.71902	5	f
+Lapangan Basket SMPN 8 Pamekasan	Jalan Raya Jalmak, Pamekasan	-7.18013	113.47295	5	
+Lapangan ganjoer	Jalan, Pacitan	-8.18804	111.38676	5	
+Lapangan Manisrejo	Manisrejo, Karangrejo, Magetan	-7.56836	111.42053	5	
+Lapangan Pasar Lama Dampit	Jl. Jenggolo No.74B, Malang Kabupaten	-8.21399	112.75035	5	
+Lapangan Jambangan Wijaya	Jalan Panglima Sudirman, Pasuruan	-7.65692	112.89668	5	
+Lapangan Basket Vita School	Jalan Arif Rahman Hakim, Surabaya	-7.28992	112.78784	5	
+Lapangan Desa Kelir	Banyuwangi	-8.16542	114.33273	5	
+Lapangan Desa Kaliboto Mojoged	Karanganyar	-7.54960	110.96905	5	
+Lapangan Merdeka Mantingan	Ngawi	-7.36488	111.15009	5	
+Lapangan Desa Sajen	Mojokerto Kabupaten	-7.66610	112.53145	5	
+Lapangan Tenis FKIP UNS	Jalan Ir Juanda Kartasanjaya, Surakarta	-7.55601	110.85647	5	
+Lapangan Desa Seren	Rembang	-6.75559	111.32970	5	
+Warkop Lapangan Keloran	jln sadikun sugihwaras, Bojonegoro	-7.30556	111.97334	5	c
+Lapangan Desa Menduran	Grobogan	-7.07730	110.90720	5	
+Lapangan Soco	Jalan Raya Slogo Himo, Wonogiri	-7.82482	111.20023	5	
+Lapangan kec.pule	Jl. Raya Pule, Trenggalek	-8.11701	111.56241	5	
+Lapangan Ndawung	Malang Kabupaten	-8.30635	112.45264	5	
+Lapangan SMA Negeri 2 Jombang	Jalan Wahidinsudiro Husodo, Jombang	-7.55250	112.22649	5	
+Lapas Kalisosok	Surabaya	-7.22763	112.74556	5	
+Lapangan Desa Karangwaluh	Ponorogo	-7.85764	111.35439	5	
+Lapangan Desa Bancar	Ponorogo	-7.98330	111.45855	5	
+Lapangan Ngepeh	RT.001/RW.003, Nganjuk	-7.66569	111.88871	5	
+Lapangan Karangsari	Jl. Raya Parijatah No.44, Banyuwangi	-8.32305	114.19640	5	
+Lapangan Desa Doko	Jl. Perintis No.234, Kediri Kabupaten	-7.81728	112.04229	5	
+Lapangan Resatama	Sampang	-7.04178	113.35464	5	
+Lapangan Klotok	Jl. Lawu No.33, Kediri Kabupaten	-7.82001	111.97940	5	
+Lapangan Ngadirojo	Wonogiri	-7.81739	110.99454	5	
+Lapangan Brojodhento Jambanan	Sragen	-7.41058	110.98551	5	
+Lapangan Sepak Bola Desa Laren	Lamongan	-6.97576	112.29842	5	
+Planetarium & Climatology Station LAPAN	Jalan Raya Carat, Pasuruan	-7.56916	112.66549	5	
+Lapangan Simpang Lima Pati	Pati	-6.75308	111.03996	5	
+Lapangan gondosari	Pacitan	-8.11322	111.08066	5	
+Lapangan Desa Sawo	Tulungagung	-8.20189	111.83504	5	
+Lapangan Sapen	Sukoharjo	-7.59216	110.90623	5	
+Kampus Lapangan Fakultas Kehutanan UGM	Jalan Ahmad Yani	-7.31863	111.38427	5	
+Cee Lapan enN	Jalan Akim Kayat 21, Gresik	-7.15634	112.65021	5	f
+Rumah Lapak Nganjuk	Jalan Barito 4, Nganjuk	-7.59908	111.90472	5	
+Lapangan Desa Purworejo	Magetan	-7.70281	111.45184	5	
+Lapangan desa ketawang	Kediri	-7.66530	112.11817	5	
+Lapangan Karang Dinoyo	Jl. Gadungan-Kepung, Kediri Kabupaten	-7.80951	112.25335	5	
+Lapangan Desa Binangun	Blitar	-8.23141	112.33343	5	
+Lapangan Sarirejo	Karanganyar	-7.53331	111.01250	5	
+Lapangan SMKN 1 Plosoklaten	Kediri Kabupaten	-7.83596	112.17563	5	
+Lapangan Nadi	Wonogiri	-7.80059	111.22297	5	
+Lapak Mitsubishi Malang	Jalan S Parman I 40B, Malang	-7.94742	112.64196	5	
+Lapangan Badminton Dukuh Kupang Timur XIV	Jl. Dukuh Kupang Timur XIV No.43, Surabaya	-7.28461	112.71780	5	
+Lapangan Templek Sukomoro	Nganjuk	-7.59820	111.94462	5	
+Lapangan Basket FIK	Surabaya	-7.30744	112.67408	5	
+Lapangan Pakel Sari	Wonogiri	-8.15929	110.85159	5	
+lapangan bangah	Jl. Puskesmas, Sidoarjo	-7.37135	112.71800	5	
+Lapangan Sepak Bola Desa Pojok	Jl. Raya Pojok-Wonorejo No.128, Wates	-7.91659	112.09441	5	
+Lapangan Futsal Shinta	Karanganyar	-7.58599	110.94742	5	h
+Lapangan PG Kedawung	Kedawung, Pasuruan	-7.71410	112.97525	5	
+Lapangan Karanggeng	Lapang garuda karanggeng, Lamongan	-6.98860	112.37409	5	
+Lapangan Jambearum	Jl. Semeru, Pasrujambe, Lumajang	-8.11743	113.07320	5	
+Lapangan volly	dsn jetak Jetak Klitik Kec. Geneng, Ngawi	-7.42792	111.44617	5	
+Lapangan Desa Pohijo	Unnamed Road, Ponorogo	-7.80174	111.30925	5	
+Lapangan Desa Pancakarya	Jember	-8.22279	113.65519	5	
+Lapangan Bibis	Kidulan Bibis Sukomoro, Magetan	-7.64482	111.37858	5	
+Lapangan Kendit	Area Sawah Kendit, Situbondo	-7.73538	113.92817	5	
+Lapangan Sepak Bola UMM	Jl. Raya Tlogomas No.55, Malang Kota	-7.92290	112.60056	5	
+Lapangan Desa Wonorejo	Situbondo	-7.93002	114.41107	5	
+Lapangan Sumberwringin	Jl. Gn. Raung, Bondowoso	-7.98161	113.98931	5	
+Lapangan Desa GIRILAYU	Karanganyar	-7.65051	111.07751	5	
+Lapangan Kaligoro Jambu	Malang Kabupaten	-8.08077	112.68826	5	
+Lapangan Desa Jambangan	Grobogan	-7.21312	110.94397	5	
+Lapangan Sepak Bola Tambaharjo	Jalan Raya Pati-Tayu	-6.71812	111.05389	5	
+Lapangan Desa Banjarejo Panekan	Magetan	-7.59101	111.31944	5	
+Lapangan Majelis Dzikrussa'adah	Nganjuk	-7.72697	111.99819	5	
+Lapangan Desa Sumberingin	Blitar	-8.05026	112.15855	5	
+Lapangan Selogiri	Wonogiri	-7.78019	110.88972	5	
+Lapangan Kedawung	Lumajang	-8.07927	113.16527	5	
+Lapas Kelas I Malang	Jl. Asahan, Malang Kota	-7.95893	112.63838	5	
+Lapangan Pringgodani	Sukoharjo	-7.69594	110.87999	5	
+Lapangan ITN	Jalan Bendungan Sigura-Gura, Malang Kota	-7.95813	112.61129	5	
+Lapangan Sepakbola Ki Ageng Sirno	Dusun Krajan, Desa Sirnoboyo, Kecamatan Pacitan, Kabupaten P	-8.21446	111.12028	5	
+Lapangan Semambu	Ponorogo	-7.83950	111.58749	5	
+Lapangan Desa Nglegok	Lapangan Desa Nglegok, Ngargoyoso	-7.59577	111.07062	5	
+Lapangan Bendogerit	Jl. Patimura Gg. 8, Blitar	-8.08573	112.18238	5	
+Lapangan Glory Ambulu	Jember	-8.33882	113.60970	5	
+Lapangan Kedunglangkap	Jember	-8.31266	113.35654	5	
+lapangan volly sugihan	Jl. Raya Nganjuk - Bojonegoro	-7.40132	111.87413	5	
+Lapangan SMP Negeri 6 Surabaya	Jalan Jawa 24, Surabaya	-7.27358	112.74856	5	
+Lapangan Kecamatan Babadan	JL. Purwomartani, 55282 Kelasan, 63491, Ponorogo	-7.81318	111.50330	5	
+Lapangan Puputan, Renon Denpasar	Banyuwangi	-8.21149	114.37695	5	
+Lapangan Desa Sobontoro	Bojonegoro	-7.19312	111.94448	5	
+Lapangan Sambirejo	Sragen	-7.42785	110.88792	5	
+Lapangan Tapan	Tulungagung	-8.03161	111.92417	5	
+Lapangan Wonosalam	Jombang	-7.70854	112.36700	5	
+Lapangan Desa Baderan	Ngawi	-7.51439	111.45866	5	
+Lapangan Nusasari	Jembrana	-8.27120	114.50388	5	
+Lapangan Desa Grobogan	Madiun	-7.60893	111.49036	5	
+Lapangan Purba	Pasuruan	-7.74558	112.76221	5	
+Lapangan Tenis GOR Sempusari	Sempusari, Jember	-8.18554	113.66628	5	
+Lapangan Wonoayu EX PG Popoh	Jl. H. Matali I No.15, Sidoarjo	-7.43916	112.62393	5	
+Lapangan Sepak Bola Dempelan	Madiun	-7.61617	111.57739	5	
+Lapangan Menganti	Jl. Taman Gading, Gresik	-7.29411	112.58316	5	
+Lapangan Desa Sidorejo	Blora	-7.19658	111.50089	5	
+Lapangan Maron	Probolinggo	-7.84707	113.35775	5	
+Lapangan Galuhan	Galuhan, Kediri Kabupaten	-7.93667	112.03028	5	
+Lapangan Desa Jampet	Jl. Raya Ngasem - Kalitidu No.99, Bojonegoro	-7.17009	111.76082	5	
+Lapangan Baureno	Bojonegoro	-7.12609	112.10081	5	
+Lapangan Baureno	Bojonegoro	-7.13052	112.10242	5	
+Lapangan Bola Tergambang	Tuban	-6.78099	111.72471	5	
+Lapangan Jambangan	Jambangan Padaran Kec. Rembang	-6.71534	111.39363	5	
+Lapangan Alastuwo	Karanganyar	-7.53515	110.93209	5	
+Lapangan Karang Anyar Desa Pagerwojo	Tulungagung	-7.95970	111.78435	5	s
+Lapangan Cok Brosot	Jl. Raya PUK, Bojonegoro	-7.20565	112.00149	5	
+Lapangan Basket SMPN 1 Ponorogo	Jl. HOS Cokroaminoto, Ponorogo	-7.86719	111.47012	5	
+Lapangan Sepak Bola Nglanduk	Jalan Raya Dimong, Madiun	-7.62246	111.57269	5	
+Lapangan Desa Rendeng	Unnamed Road, Rembang	-6.81145	111.51400	5	
+Lapangan Girimandala	Giriharjo.puhpelem.wonogiri	-7.78958	111.26819	5	
+Lapangan Sepak Bola Selodono	Kediri Kabupaten	-7.97399	112.04256	5	
+Lapangan Kerapan Sapi Sanggra Agung	Kecamatan Socah, Bangkalan	-7.12258	112.79298	5	
+Lapangan Modo	Sidolegi Mojorejo Modo, Lamongan	-7.23939	112.14613	5	
+Lapangan Desa Demung	Jalan Raya Besuki, Situbondo	-7.73341	113.71147	5	
+Lapangan Lodan Kulon	Rembang	-6.78453	111.60599	5	
+Lapangan Volly Sidobandung	Balen	-7.21816	111.94681	5	
+Lapangan Belakang SMAK Kosayu	Jalan Simpang Borobudur 1, Malang Kota	-7.93800	112.63945	5	
+Lapangan	Suruhwadang, Blitar	-8.17771	112.11024	5	
+Lapangan Sepak Bola Merkawang	Tuban	-6.80474	111.88961	5	
+lapangan wates	Mojokerto Kabupaten	-7.44890	112.45399	5	
+Lapangan Desa Gantiwarno	Karanganyar	-7.62670	111.00381	5	
+Lapangan Aru	Morokrembangan, Surabaya	-7.22199	112.73875	5	
+Lapangan Kendung	Jl. Kendung No.85, Surabaya	-7.25950	112.63501	5	
+Lapangan Blambangan	Jalan R. A. Kartini, Banyuwangi	-8.21270	114.37772	5	
+Lapangan Selorejo	Banyuwangi	-8.52745	114.19299	5	
+Lapangan Desa Kedungmaling	Mojokerto	-7.52398	112.41235	5	
+Lapangan Sepak Bola Giritontro	Wonogiri	-8.06327	110.87202	5	
+Lapangan Pule	jl krisak _bulu, Wonogiri	-7.77907	110.86905	5	
+Lapangan Turi	Blitar	-8.10371	112.15474	5	
+Lapangan Tumbras	Jl. Raya Tumbrasanom- Kedungadem No.16, Bojonegoro	-7.31377	112.04618	5	
+Lapangan Sepakbola Cindi	Jl. Raya Mulyorejo, Malang	-7.99052	112.60071	5	
+Lapangan Pakunden	Bengawan Solo, Blitar	-8.09129	112.14808	5	
+Lapangan Basket Manyar Jaya	Manyar Jaya VIII, Surabaya	-7.29838	112.77176	5	
+Lapangan Desa Sentul	Pasuruan	-7.81469	112.70812	5	
+Lapangan Desa Jaten	Karanganyar	-7.57903	110.90082	5	
+Lapangan Desa Mojorayung	Madiun	-7.63101	111.56203	5	
+Lapak Hoki Camp	Jalan R Panji Suroso 99, Malang	-7.93797	112.64983	5	
+Lapak Hoki Camp	Jalan R Panji Suroso 99, Malang	-7.94062	112.64929	5	
+Lapangan Desa Pongangan (Guo Lowo)	Jl. Kyai H. Syafiꞌi No.25, Gresik	-7.14255	112.60605	5	
+Lapangan Benjeng	Gresik	-7.26315	112.49776	5	
+Lapangan Talun	Bojonegoro	-7.17223	112.01788	5	
+Lapangan Tenis Manyar Jaya	Jl. Manyar Jaya III No.4 No.C-3-A, RT.005/RW.08, Surabaya	-7.29647	112.76965	5	
+Lapangan Parkir Stadion Rejoagung	Tulungagung	-8.04360	111.91090	5	
+Lapangan Sepanjang Kulon Glenm	Banyuwangi	-8.30150	114.04874	5	
+Lapangan Desa Tanjang	Pati	-6.79762	111.03679	5	
+Lapangan Mandala Krida	Sragen	-7.43306	110.89431	5	
+Lapangan Sepak Bola Jatiguwi	Jl. Merdeka No.25, RT.04/RW.I, Malang Kabupaten	-8.15557	112.49193	5	
+Lapangan Desa Munggu	Ponorogo	-8.03023	111.46072	5	
+Lapangan Panji Laras	Lamongan	-6.91975	112.31388	5	
+Lapangan Slorok	Blitar	-8.04176	112.24862	5	
+Lapangan Bulutangkis	Mojokerto	-7.47466	112.44501	5	
+Lapangan Jagul	Desa Jagul Kec.ngancar Kediri	-7.92377	112.15267	5	
+Lapangan Pronojiwo	Lumajang	-8.21744	112.93718	5	
+Lapangan Sepak Bola Desa Lowayu	Jalan Raya Lowayu Dukun, Gresik	-6.96655	112.42006	5	
+Lapangan Jendi	Wonogiri	-7.78903	110.87164	5	
+Lapangan Tembak Kedung Cowek	Surabaya	-7.21584	112.78347	5	
+Lapangan Basket Desa Doko	Jl. Dandang Gendis No.230, Kediri Kabupaten	-7.81725	112.04296	5	
+Lapangan Wonoayu	Wajak	-8.15268	112.78419	5	
+Lapangan Desa Sambirejo	Jalan Sragen-Balong	-7.49005	111.08432	5	
+Lapak Mesthi Payu	Jl. Raya Ngawi - Solo KM33, Sambirejo, Mantingan	-7.37043	111.17793	5	
+Lapangan Kelurahan Blitar	Jl. Rayung Wulan No.172-126, Blitar	-8.10343	112.14202	5	
+Lapangan Selogudik	wetan, Probolinggo	-7.80955	113.37953	5	
+Lapangan Bola Voli Simo Mulyo Baru	Balai RW III Simo Mulyo Baru, Indonesia, Surabaya	-7.27352	112.70522	5	
+Lapangan Dusun Pijiombo	Jl. Dusun Prayan, Malang Kabupaten	-8.02650	112.47827	5	
+Kuwukan lapangan	Kuwukan Lap, Surabaya	-7.27158	112.66319	5	
+Lapangan Merjosari	Malang Kota	-7.94473	112.60226	5	
+Lapangan Gapura	Sumenep	-6.99812	113.95650	5	
+Lapas Perempuan Kelas Iia Malang	Jl. Kebonsari, Malang Kabupaten	-8.01740	112.61977	5	
+Lapangan Rangkah Kidul	Jalan Lingkar Timur, Sidoarjo	-7.46284	112.73192	5	
+Lapangan Desa Gadungan Puncu	Kediri Kabupaten	-7.79323	112.21049	5	
+Lapangan futsal	Surabaya	-7.29841	112.76586	5	
+Lapangan Utama Kelurahan Bolong	Bolong Kulon, Karanganyar	-7.62519	110.97121	5	
+Lapangan Tosaren	Jalan Tirtoudan Raya 1, Kediri	-7.83343	112.02323	5	
+Lapangan Parijatah Kulon	Jl. Lapangan Desa Parijatah Kulon Kec. Srono, Singojuruh	-8.34828	114.22889	5	
+Lapangan Desa Berjo	Karanganyar	-7.62772	111.11749	5	
+Lapangan Desa Pandean	Nganjuk	-7.52924	111.95930	5	
+Lapangan Sumbersari	Jl. Jember Kalibaru-Banyuwangi	-8.36580	114.22449	5	
+Lapangan Ngasin	Ngasin, Gresik	-7.21938	112.47274	5	
+Lapangan Voli Ngelobener	jepon, Blora	-6.97055	111.46218	5	
+Lapangan Futsal Honggosoco	Kudus	-6.78516	110.89463	5	
+Lapangan Tenis Gajayana	Jl. Tenes No.30, Malang Kota	-7.97518	112.62417	5	
+Lapangan Wonoayu	Madiun	-7.51864	111.65425	5	
+lapangan jantiharjo	Karanganyar	-7.62060	110.97483	5	
+Lapangan Tinap	Jalan Gubernur Suryo, Magetan	-7.61173	111.40105	5	
+Lapangan Umum Kedungwaru	Blora	-7.01639	111.20924	5	
+Lapangan Panahan Perpani Pacitan	Jl. WR. Supratman, Pacitan	-8.21167	111.07939	5	
+Bubur ayam jamur lapangan gulun	Jl. Kapten Saputra No.61, Madiun	-7.63521	111.52668	5	f
+Lapang Bola Sumber Canting	Unnamed Road, Jember	-8.13223	113.56377	5	
+Lapangan Futsal Weta	Jl. Raya Menganti No.62, Surabaya	-7.31291	112.70404	5	
+D'lapan Coffee House	Jalan Selowogo, Situbondo	-7.73026	113.79659	5	c
+lapangan jati	Kediri Kabupaten	-7.69311	111.97014	5	
+Lapangan Serba Guna Jatirejo	Wonogiri	-8.10553	110.88383	5	
+Lapangan Toroh	Toroh, Grobogan	-7.16179	110.90090	5	
+Lapangan Ds Bareng	Jombang	-7.68519	112.29940	5	
+Lapangan Banaran	Nganjuk	-7.58484	111.99241	5	
+Lapangan Olahraga PP. Al Musthofawiyah	Tuban	-6.90320	112.14102	5	
+Lapangan Sumberagung	Sumberagung, Banyuwangi	-8.44325	114.11960	5	
+Lapangan Kembangarum	Blitar	-8.15840	112.21371	5	
+Lapangan Rowomarto	Ngrengket RT005 RW002, Nganjuk	-7.53874	112.11189	5	
+Lapangan Sepak Bola PR. Jambu Bol	Jalan Raya Kudus-Pati 5	-6.80584	110.88139	5	
+Lapangan Sepakbola Lodan Wetan	Rembang	-6.78095	111.60868	5	
+Lapangan Desa Pucanglaban	Tulungagung	-8.27174	112.01903	5	
+Lapangan Pojok Kidul	Pojok kidul, Sukoharjo	-7.75138	110.85142	5	
+Lapangan Desa Kalangan	Sragen	-7.37847	110.85716	5	
+Lapangan Desa Gambor	Jalan Hasanuddin, Singojuruh	-8.33748	114.24580	5	
+Lapangan SMT	Bojonegoro	-7.17692	111.90630	5	
+Lapangan Slogo	Sragen	-7.38973	110.89944	5	
+Lapangan karangrejo	Malang Kabupaten	-8.26720	112.40738	5	
+Lapangan Desa Sidokare	Nganjuk	-7.55708	111.87180	5	
+Lapangan Kabunan	Bojonegoro	-7.19889	111.93947	5	
+Lapangan Merdeka	Jalan Desa Klaling, Kudus	-6.80162	110.92335	5	
+Lapangan Kancil Mas	Blitar	-7.99401	112.13441	5	
+Lapangan Bola Voli Menjangan Kalung	Menjangan Kalung, Gandusari	-8.02570	112.27437	5	
+Lapak Bunda Sidoarjo	Puri Indah Lestari No.2 Blok FK, Sidoarjo	-7.45319	112.68147	5	
+Lapangan Desa Gebang	Sragen	-7.30134	110.98676	5	
+Lapangan Watualang	Jl. Raya Watualang. Dsn. Gemarang Timur, RT, 002, RT.RT/RW.0, Ngawi	-7.40170	111.41006	5	
+Lapangan Kendit	Jalan Raya Kendit Bugeman Kec. Kendit, Situbondo	-7.73556	113.93156	5	
+Lapangan Kraton	Kraton, Magetan	-7.59676	111.44416	5	
+Lapangan Wonolopo	Unnamed Road Wonolopo, Karanganyar	-7.56164	110.94370	5	
+Lapangan Bola Bulusari	Wonogiri	-7.81515	110.94749	5	
+lapangan desa demakan	Desa Demakan Kecamatan Mojolaban, Sukoharjo	-7.59678	110.87538	5	
+Lapangan Desa Duyung	Takeran	-7.69707	111.48760	5	
+Warung D'NAV Pojok Lapangan Dusun Jombang	Dusun Jombang Desa Bumirejo Kecamatan Kepohbaru, Bojonegoro	-7.15749	112.05668	5	
+Lapangan Bendokerep Kopen temuasri	dusun awu awu, Banyuwangi	-8.27950	114.16522	5	
+Lapangan Tenis Panunggalan	Grobogan	-7.12863	111.07194	5	
+Lapangan Tennis Puncak Dieng	Malang	-7.97090	112.59489	5	
+Lapangan Dusun Kincang Kulon	Unnamed Road, Madiun	-7.62273	111.45496	5	
+lapangan waru doyong	Jl. Kyai Sholeh, Banyuwangi	-8.34340	114.31130	5	
+Lapangan Desa Johunut	Wonogiri	-8.12944	110.85955	5	
+Lapangan Kepuh Kemiri	Lapangan Kepuh Kemiri, Sidoarjo	-7.45535	112.63367	5	
+Lapangan Ngasin	Ngasin, Gresik	-7.26500	112.50401	5	
+Lapangan Sepak Bola Giovanni	Jl. TRS. Sigura-Gura No.1B, Malang Kota	-7.95764	112.60576	5	
+Lapangan Tambakboyo	Tambakboyo Sumber Sanankulon Blitar	-8.07535	112.13514	5	
+Lapak e_shoggi58	Malang	-7.99341	112.56757	5	
+Lapangan Pandantoyo	Nganjuk	-7.58502	112.09690	5	
+Se' Lapar Bangkalan	Jalan Sidingkap, Bangkalan	-7.03783	112.73582	5	f
+Lapangan Sepak Bola Ketanggi	Rembang	-6.72962	111.34026	5	
+Lapangan Kerik	Magetan	-7.66648	111.46562	5	
+Lapangan Voly Dirgantara	Malang	-7.98669	112.65298	5	
+Lalapan Lapar Mata	Jl. Dewandaru No.11A, Malang	-7.94871	112.62404	5	f
+Lapangan TPI	Taman Pondok Indah, Surabaya	-7.31384	112.69302	5	
+Lapangan Gazibu,Bandung Jawa Barat	Jalan Diponegoro, Surabaya	-7.28616	112.77363	5	
+Lapangan Pontang	Jember	-8.35988	113.62693	5	
+Lapangan Kecamatan Giri	Jalan Asahan, Banyuwangi	-8.20666	114.35867	5	
+Lapangan Sukorejo	Wonogiri	-7.87261	111.00901	5	
+Bakso Lapangan Tembak	Juanda International Airport, Sidoarjo	-7.37491	112.79463	5	f
+Lapangan Sepak Bola Sanansari	Jl. Lekso No.6, Malang Kota	-7.96441	112.64162	5	
+Lapangan Tenis Kebon Rodjo	Kompleks Kebon Rodjo, Blitar	-8.10471	112.15658	5	
+Lapangan Tenis Kebon Rodjo	Kompleks Kebon Rodjo, Blitar	-8.10337	112.15971	5	
+Lapangan Rejoagung	Tulungagung	-8.04321	111.90826	5	
+Lapangan Setro	Malang	-8.19183	112.42442	5	
+Lapangan Tenis Rutan Rembang	P. 59211, Jl. Diponegoro No.100, Rembang	-6.70490	111.34583	5	
+Lapangan Bola Wringinpitu	Jombang	-7.59477	112.33048	5	
+Lapangan SMAN 13 surabaya	Surabaya	-7.30654	112.66817	5	
+Lapangan Badminton Cheng Ho	Jalan Gading, Surabaya	-7.27337	112.74817	5	
+Lapangan Desa Menganti	Jl. Taman Gading, Gresik	-7.29407	112.58317	5	
+Lapangan Desa Kunjang	Jalan Raya Plemahan-Kunjang, Kediri Kabupaten	-7.65761	112.15526	5	
+Lapangan Plososari	Plososari	-7.55443	112.43172	5	
+Lapangan Mini Soccer Polinema	Jl. MT. Haryono No.72, Malang Kota	-7.94752	112.61606	5	
+Lapangan Pandean	Jl. Tamansiswa, Jombang	-7.56890	112.35441	5	
+Lapangan Sepak Bola Bakaran Wetan	Jalan Sunan Ngerang, Pati	-6.70551	111.13471	5	
+Lapangan Basket Mayasi	Jalan Raya Kenjeran, Surabaya	-7.26302	112.78316	5	
+Kuliah Praktek Kerja Lapangan Farmasi	Jln. Barito No.5 Lowokwaru, Malang	-7.97820	112.62864	5	h
+Lapangan Desa Tulung	Jalan Raya Tulung, Madiun	-7.50611	111.70073	5	
+Lapangan Maron	Banyuwangi	-8.35512	114.14722	5	
+Lapangan Kauman	Blitar	-8.07801	112.07832	5	
+Lapangan Tembak Universitas Brawijaya	Jl. Dieng Atas, Malang Kabupaten	-7.96855	112.59318	5	
+Lapak Barokah	Jalan Tamanan 1, Bondowoso	-8.02020	113.82001	5	
+Lapangan Ombul Beksara	Bangkalan	-6.97906	112.83936	5	
+Lapangan Baru Socorejo	Tuban	-6.79296	111.89898	5	
+Lapangan Turi	Blitar	-8.10892	112.15238	5	
+Lapangan Sepakbola Lebo	Sidoarjo	-7.45095	112.66921	5	
+Lapangan Canda Bhirawa	pare, Kediri Kabupaten	-7.79634	112.12895	5	
+Lapangan PJB Paiton	Probolinggo	-7.72767	113.50805	5	
+Lapangan Kras	Jl. Raya Kras, Blitar Kabupaten	-7.95221	111.96091	5	
+Lapangan Volly Tegal Bandungsari	Grobogan	-7.04249	111.16490	5	
+Lapangan Kalibendo	kalibendo selatan SAMDZIRO BARBERSHOP, Lumajang	-8.22859	113.10332	5	
+Lapangan TAP Ngujang	Ngujang, Tulungagung	-8.02538	111.91704	5	
+Lapangan Lep Palep	Bangkalan	-6.89359	113.07617	5	
+Lapangan Sepak Bola dan Volly	Lamongan	-7.10540	112.22581	5	
+Lapangan Sawunggaling	Jl. A.Yani No.78, Jember	-8.25007	113.34458	5	
+Lapangan Pojok	Desa Pojok.campurdarat, Tulungagung	-8.14049	111.88940	5	
+Lapangan Ngasem	Bojonegoro	-7.25139	111.76922	5	
+Lapangan Voli Ajendam V	Jalan Rumah Sakit, Malang	-7.97541	112.63307	5	
+Lapangan Don Bosco	Jalan Tidar 117, Surabaya	-7.25655	112.72048	5	
+Lapangan Balegondo	Magetan	-7.67100	111.32510	5	
+Lapangan Sepak Bola Ngasinan	Jalan Raya Mento, Wonogiri	-7.76246	110.95471	5	
+Lapangan Wotsogo	Jl. Jombok, Tuban	-6.88744	111.65202	5	
+Lapangan Basket WM	Jalan Kalijudan 37, Surabaya	-7.26033	112.77359	5	
+Lapangan Sumber Kejayan	Jember	-8.17653	113.83322	5	
+Lapangan Sepakbola Tanjung Loceret	Jalan Dieng, Nganjuk	-7.61945	111.90965	5	
+Lapangan P5 Genggong	Jl. Raya Condong, Probolinggo	-7.78842	113.37535	5	
+Lapangan Margoagung	Margoagung, Bojonegoro	-7.17934	112.03629	5	
+Lapangan Bulurejo Bangkit	RT.08/RW.02, Tuban	-7.09203	111.97962	5	
+Lapangan Desa Pelem Gabus Grobogan	Jalan Raya Sulur Cepu, Grobogan	-7.19311	111.23459	5	
+Lapangan Tembak Kodikmar	Jalan Golf 1, Surabaya	-7.30559	112.71497	5	
+Lapangan Perintis	Bondowoso	-7.92334	113.81539	5	
+Lapangan Tenis Kebon Rodjo	Kompleks Kebon Rodjo, Blitar	-8.10210	112.17236	5	
+Lapangan pemkot Sby	Surabaya	-7.26434	112.75278	5	
+Lapangan Bola PS. AKA Desa Keboan Anom	Jl. Raya Masangan Wetan - Sukodono Jl. Desa Keboan Anom No.4, Sidoarjo	-7.39380	112.71439	5	
+Lapangan Desa Ploso	Jl. Raya Simo-Glodok-Tular, Ngawi	-7.58287	111.29424	5	
+Lapangan Desa Kaliwuluh	ngasinan, Karanganyar	-7.50418	110.93313	5	
+Lapangan Desa Pasarejo	Jln. KH. Muhammad Thoha, Bondowoso	-7.90664	113.89745	5	
+Lapangan Rembang	Kediri Kabupaten	-7.88165	111.99463	5	
+Lapangan Sepak Bola Randegan	Mojokerto	-7.32628	112.47559	5	
+Lapangan Tembak DenBravo 331 Ponggok	Pangkalan TNI AU Detasemen Ponggok	-8.02615	112.11230	5	
+Lapangan terbuka dadapan	Jl. Raya Jember No.96, Banyuwangi	-8.25632	114.34122	5	
+Pertigaan Raya lapangan Segaran	jl raya segaran, Kediri Kabupaten	-7.92775	112.11004	5	
+Lapangan Dorti Balewarti	Malang Kabupaten	-8.26077	112.58804	5	
+Lapangan Menganto	Jl. Raya Menganto, Jombang	-7.60360	112.30256	5	
+Lapangan Pejaten	Los, Bondowoso	-7.89568	113.84802	5	
+Lapangan Ngambon	Jln Raya Ngambon Jawa Timur Indonesia, Bojonegoro	-7.28651	111.72495	5	
+Lapangan Bulusari	Pasuruan	-7.58209	112.68630	5	
+Lapangan Bola Kalimas	Kompl PG Demaas, Situbondo	-7.73967	113.70166	5	
+Lapangan Argond	Pasuruan	-7.69687	112.90852	5	
+Lapangan Sepakbola Kesamben	Blitar	-8.14556	112.35844	5	
+Lapangan RSJ Dr. Radjiman Wediodiningrat	Malang Kabupaten	-7.82302	112.72041	5	
+Lapangan Sepak Bola Karaban	Pati	-6.83709	111.01088	5	
+Lapak Berontak	RW 3 RT 3 dusun kemlagi, kecamatan, Lamongan	-7.02607	112.35298	5	
+Lapangan Basket UIN Malang	Malang Kota	-7.95246	112.60728	5	
+Lapangan Gumiri	Banyuwangi	-8.31335	114.22098	5	
+Lapangan Penataran Djengkol	Plosoklaten	-7.87073	112.15368	5	
+Lapangan Tenis Bengrah	Jl. Hayam Wuruk No.18, Surabaya	-7.30537	112.72205	5	
+Lapangan Bela Negara Malang	Malang Kota	-7.97437	112.64037	5	
+lapangan Selorejo	Banu, Malang Kabupaten	-7.87932	112.36380	5	
+Lapangan Kapetan Langkap	kmp.Du'ur, Bangkalan	-7.05847	112.77859	5	
+Lapangan Bola Desa Jasem	Jl. Raya Jasem, Mojokerto Kabupaten	-7.52968	112.60444	5	
+Lapangan Galing Banjar Sugihan	Jl. Banjar Sugihan Baru No.17, Surabaya	-7.25471	112.66096	5	
+Lapangan nglebak	Karanganyar	-7.66276	111.11299	5	
+Lapangan Desa Kecubung	Jalan Peltu Mujiono Kecubung, Nganjuk	-7.65026	111.93224	5	
+Saat Lapar - Hot Bowl	Jalan Solo-Sragen 3	-7.46568	110.93491	5	f
+Lapangan Bola mangu	N. Mangu Ds Kapi Kunjang Guyangan Kapi, Kediri Kabupaten	-7.66063	112.17025	5	
+Lapangan Tenis Telkom	Jalan Ketintang Wiyata 156, Surabaya	-7.31663	112.72369	5	
+Lapangan desa klurak	Jl. Soemolawan, Sidoarjo	-7.47955	112.72720	5	
+Lapangan Jogoberg	Jl. Pemuda, Banyuwangi	-8.46211	114.22665	5	
+Lapangan Tenis AL semolobahari	Jl. Semolowaru Bahari, Surabaya	-7.30262	112.78809	5	
+Lapangan Voli Ndukoh	Sawah Wiroto Kaliori, Meteseh	-6.75703	111.23977	5	
+Lapangan Kejagan	Sawah Kejagan Kec. Trowulan, Mojokerto Kabupaten	-7.53047	112.37308	5	
+Lapangan Desa Brengkok	Brengkok, Lamongan	-6.90033	112.21832	5	
+Lapangan Kalipang	Lamongan	-7.17378	112.30073	5	
+Lapangan Karya Bakti	Jl. Raya Pakisaji, Malang Kabupaten	-8.06484	112.59972	5	
+Lapangan Sepakbola Desa Rejosari	Grobogan	-7.19407	111.12216	5	
+Lapangan Sepakbola H. Saleh	Jl. Ngronggot-Kertosono, Nganjuk	-7.62565	112.09553	5	
+Lapangan Singonoyo Bojonegoro	Jalan Arif Rahma Hakim Bojonegoro	-7.17107	111.87701	5	
+Lapangan Bela Negara Malang	Malang Kota	-7.97062	112.64080	5	
+Lapangan Bola Volley Arem's	Lamongan	-7.00449	112.42438	5	
+Lapangan Bola Delegan	Jalan Dalegan, Gresik	-6.89333	112.46695	5	
+Lapangan Desa Sepanjang	Jl. Pagerjurang, Karanganyar	-7.67100	111.10123	5	
+Lapangan Sawahan	Mojokerto Kabupaten	-7.52397	112.56456	5	
+Lapangan Desa Semen	Pagu	-7.76465	112.06857	5	
+Lapangan Tembak Kodikmar	Jalan Golf 1, Surabaya	-7.30642	112.71104	5	
+Lapangan Sepak Bola Kaladi Pancor	Sumenep	-7.16433	114.34340	5	
+Lapangan Arhanudse Gedangan	Sidoarjo	-7.37899	112.74474	5	
+Lapangan Basket A2 UM	Jl. Surabaya No.5, Malang Kota	-7.96513	112.61716	5	
+Lapangan Desa Kemangsen SSB MIDU FC	Sidoarjo	-7.41026	112.56926	5	
+Lapangan Klinter	Nganjuk	-7.60400	112.07985	5	
+Lapangan Kecamatan Botolinggo	Bille Botolinggo	-7.83060	113.97808	5	
+Lapangan Desa Ngemplak	Jalan Lawu, Karanganyar	-7.61574	111.05354	5	
+Lapangan Impres	Unnamed Road, Jawa	-7.52823	111.28196	5	
+Lapangan Kalilegi	Blitar	-8.13246	112.39952	5	
+Lapangan Jetaksari	Grobogan	-7.12587	111.04628	5	
+Lapangan Sepak Bola	Kali Tengah Pesagi Kayen	-6.87588	110.98251	5	
+Lapangan Rampal Malang	Jalan Panglima Sudirman, Malang	-7.97778	112.62801	5	
+Lapangan Desa Mirigambar	Tulungagung	-8.13374	111.97554	5	
+Lapangan Bujel Mojoroto	Kediri Kota	-7.81084	111.99594	5	
+Lapangan Volly FPIK	Universitas Brawijaya, Jalan Veteran 10, Malang Kota	-7.95340	112.61053	5	
+Lapangan kalipucung	Jl. Supriyadi, Blitar	-8.09152	112.12315	5	
+Lapangan Medalem	Prayungan, Sumberejo, Bojonegoro	-7.16490	112.03367	5	
+Lapangan Puma	Maibit Wetan, RT.08/RW.01, Tuban	-7.06617	111.98995	5	
+Lapangan Bola Voli Volteg	Dusun Kaliboyo, Banyuwangi	-8.46670	114.24691	5	
+Lapangan Umum Desa Dawung	Karanganyar	-7.64467	111.02697	5	
+Lapangan Brati	Pati	-6.91408	111.02821	5	
+Lapangan Platarejo	Jl. Giritontro - Giriwoyo, Wonogiri	-8.03606	110.89011	5	
+Lapangan Pengajaran	Jombang	-7.76117	112.36958	5	
+Lapangan Arrahman Prenduan	Jl. Raya Pamekasan - Sumenep No.16	-7.11086	113.66342	5	
+Lapangan Kridha Muda Sawo 1	Karanganyar	-7.55612	110.87199	5	
+Lapangan Plumbon Gondang	Unnamed Road, Sragen	-7.40349	111.12568	5	
+Lapangan Tenis Dharmawangsa	Jl. Dharmawangsa No.4, Surabaya	-7.26662	112.75626	5	
+Lapangan Desa Teguhan	Madiun	-7.59803	111.48087	5	

@@ -1,0 +1,125 @@
+Putera Mandiri Motor	Jl. Raya Trisula No.12, Blitar	-8.14261	112.14474	9	
+NUSAC Computer	Jl. Puntodewo No.3, Blitar	-8.14012	112.14304	9	
+Omah Jenang Kelapa Sari	Jl. Masjid Utara No.46, Blitar	-8.14707	112.15757	9	f
+Puskesmas Kademangan	Jalan Raya, Blitar	-8.14161	112.14508	9	
+Surya Pradana Computer	Jl. Raya Trisula No.mor 58, Blitar	-8.14720	112.14395	9	
+PG-TK Lukmanul Hakim	Jalan Nakula No.3, Blitar	-8.14599	112.14378	9	
+Ethica Store Blitar	Jl. Raya Trisula No.01/04, Blitar	-8.14534	112.14417	9	
+Blitar Rasa	Jalan Masjid Utara No.15 Yosowinangun, Blitar	-8.14881	112.15746	9	f
+Istana Garden House Cafe and Resto	Jl. Nakulo, RT.002/RW.005, Blitar	-8.14573	112.14075	9	f
+SD Negeri Kademangan 01	Jl.Kresno No. 01, Kademangan, Blitar	-8.14760	112.14616	9	
+bampiablitar_kademangan	Jalan Raya Trisula 14, Blitar Kabupaten	-8.14227	112.14482	9	
+Masjid Jami Al Akbar	Jalan Trisula, Blitar	-8.14319	112.14474	9	m
+GPdI Hermon Kademangan	Jl. Sadewo No.9, Blitar	-8.14309	112.14390	9	m
+Trisula CELL	Jl. Raya Trisula, Blitar	-8.14361	112.14458	9	
+Ayam Geprek sahabat	Jl. Raya Trisula, Blitar	-8.14286	112.14464	9	f
+MTS Darussalam Kademangan	Jl. Banteng Blorok No.5, Blitar	-8.14660	112.14555	9	
+Warkope Garangan	Jalan Kresna No No.5, RT.04/RW.04, Blitar	-8.14873	112.14466	9	c
+Toko bangunan Mulia	Jl. Raya Trisula, RT.03/RW.03, Blitar Kabupaten	-8.14380	112.14456	9	
+SMAN 1 Kademangan	Jl. Kresna No.29, Blitar	-8.14811	112.14594	9	
+Kantor Lurah Kademangan	Jl. Raya Trisula No.32, Blitar Kabupaten	-8.14633	112.14420	9	
+SMA Mandiri Kademangan	Jl. Bima No.44, Blitar	-8.14672	112.14548	9	
+Mebel sumber cahaya mebel	Jalan Raya Trisula, Blitar	-8.14319	112.14474	8	
+Bank Jatim PT	Jalan Trisula 14, Blitar Kabupaten	-8.15460	112.14290	8	a
+Ap Digital Printing	Jl. Arjuno RT.03 RW.02 Kel. Kademangan, Barat, Blitar	-8.14176	112.14346	8	
+Rawon Bu Tutut	Jl. Setiaki, Blitar	-8.14435	112.14489	8	f
+Laguna Thematic Park	Jl. Banteng Blorok No.157, Blitar	-8.15190	112.15776	8	
+WISMA ENHA Tour (PT NABIL HIBATULLOH)	Blitar	-8.14123	112.15153	8	
+Ocarwash	Jl. Banteng Blorok, RT.5/RW.8, Plosorejo, Kec. Kademangan, K	-8.14778	112.14863	8	
+Lintang Alumunium	Jl. Banteng Blorok, RT.3/RW.1, Blitar	-8.14892	112.15088	8	
+Bank Jatim KCP Kademangan	Jl. Raya Trisula No.14, Blitar Kabupaten	-8.14479	112.14445	8	a
+Toko Lela	Jl. Banteng Blorok No.03, Blitar	-8.14762	112.14867	8	
+TK Dharma Wanita Kademangan	Jl. Bima No.49, Blitar Kabupaten	-8.14628	112.14462	8	
+Toko Budi	Jl. Raya Trisula No.10, Blitar	-8.14800	112.14371	8	
+Pusat Oleh Oleh Geti Kuda Terbang	Jl. Desa, RT.4/RW.4, Blitar	-8.14886	112.15487	8	f
+Bakso IDOLA Kademangan	Jl. Abimanyu, RT.05/RW.05, Blitar	-8.14808	112.14042	8	f
+Depot Es Ijo	Jl. Banteng Blorok No.127, Blitar	-8.15054	112.15467	8	f
+Xinonaboba kademangan	Jl. Arjuno No.21, Blitar Kabupaten	-8.14146	112.14226	8	c
+Bank BRI Kademangan	Blitar	-8.14090	112.14453	8	a
+RISMA Fashion	Jl. Arjuno No.27, Blitar	-8.14201	112.14407	8	
+Apotek Rumah Sehat	Jl. Raya Trisula, Blitar	-8.14636	112.14401	8	h
+Radjatech Spesialis Smartphone Unit	Jl. Raya Trisula No.16, Blitar Kabupaten	-8.14192	112.14497	8	
+JJ_Cell	Blitar	-8.14741	112.14383	8	
+Kali Gadu (vattendrag i Indonesien, Jawa Timur, lat -8,15, long 112,15	Blitar	-8.15333	112.15167	7	
+Mbah Sumo Group Blitar	rejowinangun , kademangan, blitar	-8.15045	112.15379	7	
+YM Motor	Jalan Gatotkaca, RT.1/RW.3, Blitar	-8.14228	112.14589	7	
+Warung Pojok Mbak Pat	Jl. Trisula 49, Kademangan, Blitar	-8.14109	112.14516	7	f
+Habibah Fashion & Hijab	Jalan Sadewo 41, Blitar	-8.14347	112.14056	7	
+Toko Kitab Makna Blitar - 98	Link. Krajan RT 2 / 5 Kel. Kademangan, Kecamatan Kademangan	-8.14485	112.14030	7	
+Trident Vapestore Kademangan	Jalan Trisula No 29 Kademangan Blitar, Kecamatan Kademangan	-8.14519	112.14445	7	
+Toko Buku Sahabat	Jalan Kresno 1, Blitar	-8.14934	112.14609	7	
+Martabak Bang Bry	Jl Banteng Blorok no 20 desa Rejowinangun, Kecamatan Kademangan	-8.14840	112.14965	7	f
+VM VapeMatt Vape Store	Jl. Sadewa No.54, Blitar	-8.14363	112.14041	7	
+Berkah ilahi furniture modern	Jalan Trisula 44, Blitar Kabupaten	-8.14290	112.14491	7	
+Kantor Ekspidisi Laskar Singo Ludro Bc Trans	Terminal KADEMANGAN, Blitar	-8.14180	112.14674	7	
+Kantor Ekspidisi Laskar Singo Ludro Bc Trans	Terminal KADEMANGAN, Blitar	-8.14018	112.14123	7	
+BATIH	Blitar	-8.15364	112.14252	7	
+Jaya Farma	Jl. Raya Trisula No.25, RT.04/RW.01, Blitar	-8.14512	112.14426	7	h
+Wisata Bonsai Hill	Sumberjati, Blitar	-8.15620	112.14265	7	
+Jembatan Trisula Kademangan	Jembatan Kembar Lobar, Jl. Biluk No.33, Blitar	-8.14030	112.14586	7	
+KSA Duck & Chicken	Jalan Mojo Sawur 2, Blitar	-8.14133	112.15144	7	
+Bordi Esa	Maju Komputer, Jalan Veteran 199a, Blitar	-8.14861	112.15030	7	
+Ayam Bakar Arjuno	Blitar	-8.14188	112.14352	7	f
+AHE Darungan & AHE Kademangan	Kampung Coklat keselatan 500mtr [Darungan], Utara Lapangan S, Blitar	-8.14500	112.14690	6	
+Toko retroo mini	Jalan Raya Trisula 25, Blitar	-8.14718	112.14281	6	
+Pasar Pagi Kademangan	Jl. Raya Trisula No.9, Blitar	-8.14430	112.14548	6	f
+Angel's Motor	Jalan Banteng Blorok 113, Blitar	-8.14764	112.14867	6	
+Kantor Pos Kademangan	Jl. Gatotkaca No.45, Blitar	-8.14399	112.14695	6	
+Lapangan Kademangan	Jl. Arjuno No.21, Blitar Kabupaten	-8.14176	112.14407	6	
+PT Jingkrak Integrated Farms Blitar	Jalan Raya Trisula 14, Blitar	-8.14307	112.14455	6	
+Kampung Coklat Blitar	Plosorejo - Kademangan - Blitar - Jawa Timur	-8.15077	112.15192	6	
+Cipta Rasa Oleh-Oleh Khas Blitar	Blitar	-8.14729	112.15734	6	f
+NC Komputer Blitar	Jalan Puntodewo 3, Blitar	-8.14537	112.14584	6	
+Choir Express Sanankulon Blitar	Tuliskriyo Sanankulon Blitar (200m Barat Indomaret Tuliskriy	-8.14208	112.15714	5	
+Kademangan	Jl. Raya Lodoyo, Blitar	-8.15100	112.15793	5	
+Rumah Anneta	Jl. Gatotkaca No, 05, RT.01/RW.03, Blitar	-8.14228	112.14539	5	
+Brantas Studio	Kedemangan, Blitar	-8.14141	112.14493	5	
+Teknisi kacafilem	Blitar	-8.14210	112.15739	5	
+Lestari MEBEL	desa maron kec.kademangan, Blitar	-8.14718	112.14281	5	
+Martabak Bang Bry	Jalan Banteng Blorok 114, Blitar Kabupaten	-8.15006	112.15323	5	f
+puskesmas Kademangan	Jalan Trisula 44, Blitar	-8.14768	112.14413	5	h
+Sahabat	Jl. Kresna No.1A, Blitar	-8.14876	112.14404	5	
+Perumahan Puri Ploso Asri & D'Puri Land Kademangan	Jl. Raya Para'an, Plosorejo, Kademangan, Kabupaten Blitar, Blitar Kabupaten	-8.14824	112.14564	5	
+Pemakaman Kademangan	Blitar	-8.14238	112.14693	5	
+Angin Selatan	plosorejo kademangan, Blitar	-8.15575	112.15868	5	
+HK Garage	Jl. Gatotkaca No.17, Blitar	-8.14490	112.14672	5	
+Mebel Barokah	DESA MARON KEC.KADEMANGAN kab.BLITAR	-8.14718	112.14281	5	
+Bengkel KETOK MAGIC P. Sis	jl. raya Blitar-T.agung, Plosoarang Blitar	-8.14203	112.15800	5	
+J-Lo Music Studio	Jl. Desa Rejowinangun, RT.3/RW.3, Blitar	-8.15022	112.15699	5	
+GETI Sumber Rejeki	Jalan Diponegoro, RT.02/RW.02, Blitar	-8.14925	112.15496	5	f
+Dheeva Wisata Blitar	Jalan Puntodewo 18, Blitar	-8.14574	112.14549	5	
+PT. Bintang Asia Grup	Jl. Bima No.16 Kademangan, Blitar	-8.14643	112.14523	5	
+Masjid Jami At-Taqwa	Jl. Raya Trisula No.16, Blitar	-8.14700	112.14277	5	m
+creative tehnik	Blitar	-8.15892	112.14215	5	
+Sanggar Seni Rungu Sona Kawentar	Blitar	-8.14796	112.15361	5	
+Prapatan Korea	Jl. Srikandi, RT.03/RW.01, Blitar	-8.14104	112.14069	5	f
+Gus Samsudin Jadad	Jalan Raya Trisula 14, Blitar	-8.14307	112.14455	5	
+Lesehan Tiwul Selera Pedas Bu Palal	Jl. Nakulo, RT.02/RW.05, Blitar	-8.14551	112.14092	4	f
+POS HONDA MPM Motor	Jl. Raya Trisula, Blitar	-8.14590	112.14409	4	
+R Monalisa Salon	National Rte 3 No.39, Blitar	-8.14067	112.14438	4	
+Bakso Gong Kademangan	Blitar	-8.14414	112.14399	4	f
+CV CAHYO PUTRO ( Kontraktor Listrik )	Jl. Kresna No.39, Blitar	-8.14955	112.14652	4	
+Geti Mutiara Jaya	Jl. Kh Jl. H. Agus Salim, RT.02/RW.02, Blitar	-8.14872	112.15607	4	f
+Sheul Kado	Jln Banteng Blorok, Blitar	-8.14778	112.14863	4	
+SMK Negeri 1 Kademangan	Jalan Sadewo 1, Blitar	-8.15002	112.14488	4	
+Warung Saerah	Jl. Banteng Blorok No.16, RT.2/RW.2, Blitar	-8.14722	112.14709	4	f
+AVE Production	Jl. Gatotkaca No.6, RT.01/RW.03, Blitar	-8.14214	112.14521	4	
+Galeri Kacamata PIXEL	Jl. Raya Trisula, RT.02/RW.05, Blitar	-8.15624	112.14252	4	
+Salon Tiara Ayu	Jl. Gatotkaca, Blitar	-8.14208	112.14500	4	
+Cuci Mobil Jaten	Jl. Arjuno No.25, Blitar	-8.14134	112.14047	4	
+Pasar Kuliner Kademangan	Jl. Raya Trisula No.26, RT.1/RW.04, Blitar	-8.14512	112.14446	4	f
+PT Karminah Sejahtera Abadi	Jl. Raya Blitar - Tulungagung No.24	-8.14107	112.15211	4	
+GUS samsudin JADAB	Jalan Blitar-Tulungagung 1	-8.14105	112.14461	4	
+Masjid At Ta'Awun Rejowinangun	Blitar	-8.14918	112.15668	4	m
+Vi Salon	Jl. Banteng Blorok, RT.3/RW.1, Blitar	-8.14889	112.15080	4	
+Lpk/Lpk Modes Putri	Blitar	-8.14181	112.14070	4	
+Draco World	Jalan Sadewo 74, Blitar	-8.14098	112.14268	4	
+Madrasah Ibtidaiyah Negeri Sumberjati	Jalan Trisula, Blitar	-8.15052	112.14410	4	
+Soto daging & soto babat panjang umur	Jl. Raya Trisula, Blitar	-8.14710	112.14405	3	f
+Pos polisi	National Rte 3, Blitar	-8.14067	112.14478	3	
+Warung Mak Mi	Jl. Biluk No.31, Blitar	-8.14074	112.14420	3	f
+Dapur Zans Frozen Food And Bakery	Jl. Udowo, RT.2 RW4, Blitar	-8.14603	112.14647	3	f
+Tokone Ayah Khoiri	Jl. Raya Trisula No.9, Blitar	-8.14426	112.14488	3	f
+Karunia Bakery	Jl. Raya Trisula No.27, Blitar	-8.14525	112.14424	3	f
+Musholla Langgar Al-Ichsan	Jl. Kresna No.28, Blitar	-8.14825	112.14619	3	m
+Pakan Ayam Gudang	Jalan Trisula 33B, Blitar	-8.15452	112.14278	3	f

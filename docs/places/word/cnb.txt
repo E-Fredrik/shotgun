@@ -1,0 +1,5 @@
+CNB Motors	Jl. Samosir, RT.01/RW.01, Blitar	-8.10816	112.17936	9	
+CNBeaulash Surabaya	Denver Apartment, CBD CitraLand, Surabaya	-7.28625	112.63248	9	
+Centratama Nasional Bank (Bank CNB)	Jalan Kedungdoro 31, Surabaya	-7.25989	112.73240	6	a
+Bank CNB	Jl. MT. Haryono No.127, Malang Kota	-7.94510	112.61159	5	a
+Bank CNB Kedungdoro	Jalan Kedungdoro, Surabaya	-7.26062	112.73180	5	a

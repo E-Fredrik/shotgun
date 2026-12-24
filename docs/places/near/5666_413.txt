@@ -1,0 +1,9 @@
+Monas Cellular	Jalan Pb.Sudirman 109, Jember	-8.26443	113.33765	9	
+Pasar Tradisional Kecik	Jl. Untung Suropati No.36, Jember	-8.26545	113.33650	9	f
+Cakru Creative Village	Desa Cakru Kencong, Jember	-8.27119	113.33472	7	
+Jember Kencong	Jember	-8.26355	113.33701	7	f
+Masjid Walisongo Jombang	Jalan Krajan 2, Jember	-8.26238	113.33589	7	m
+Perkasa Gym Jombang	Jember	-8.26176	113.33883	6	
+Pondok Buah Al Mubarok	Jember	-8.26257	113.33835	5	f
+KUD Sumber Rejeki Cakru	Jember	-8.27560	113.33823	5	s
+Bullax Saung	Krajan III, Keting, Kec. Jombang, Kabupaten Jember	-8.26550	113.33795	4	c

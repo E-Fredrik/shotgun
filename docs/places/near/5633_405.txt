@@ -1,0 +1,18 @@
+Toko Rafa Jaya	Jl. Raya Bakalan No.40, RT.003/RW.001, Malang Kabupaten	-8.11207	112.66239	9	s
+latar_pojok	Latar Pojok\nJl. Terusan, Jl. Ikan Tombro Jl. Sudimoro, Mojo	-8.11612	112.66618	9	c
+SD Negeri 3 Sudimoro	Jalan Raya Sudimoro 9, Malang Kabupaten	-8.11711	112.66679	8	
+Toko Sanga Barokah	Jl. Raya Sudimoro No.125, Malang Kabupaten	-8.11968	112.66959	8	s
+Bhumi Ngasor	Pondok pesantren BHUMI NGASOR, Jalan Raya, Malang Kabupaten	-8.11222	112.66392	8	
+Musholla Al Ikhlas	Jl. Raya Bakalan No.16 01, Malang Kabupaten	-8.11187	112.66208	8	m
+Dirga Jaya Motor	Jl. Raya Bakalan, Malang Kabupaten	-8.11486	112.66512	8	
+Qmuna Media	Jalan Raya Sudimoro 9, Malang	-8.11711	112.66679	7	
+Jm Printing	Dusun Krajan No. 02 Rt. 14 Rw. 05 Desa Kasri, Kecamatan Bululawang	-8.10862	112.67561	7	
+Smk Al-Munawwariyyah	Jalan Raya Sudimoro 9, Malang	-8.11711	112.66679	7	
+Bakalan Regency	Jalan Raya Bakalan, Malang Kabupaten	-8.11139	112.66174	7	
+Maspekik Kaos Custom	Malang Kabupaten	-8.11941	112.66901	6	
+Toko Ang99	Malang Kabupaten	-8.11233	112.66326	5	
+Malang AC	Jalan Sidomulyo 89, Malang	-8.11939	112.67104	5	
+Rempeyek Bikang	Jalan Raya Bakalan 1, Malang	-8.11052	112.66026	5	
+Caffe Gank Joss	Sudimoro Timur, Sudimoro, Bululawang, Malang, Jawa Timur 651	-8.11612	112.66618	5	c
+TBM Darussalam	Jl. Raya Bakalan No.47, Malang Kabupaten	-8.11129	112.66131	5	
+Kedai Kopiku	Jl. Raya Sudimoro No.9 RT01, RW.01, Malang Kabupaten	-8.11706	112.66682	4	c

@@ -1,0 +1,27 @@
+SMA Negeri 1 Soko Tuban	Jalan Raya Mentoro Soko, Tuban	-6.76238	111.70309	9	
+Yuni Gym	Jl. Raya Sukolilo, RT.02/RW.02, Tuban	-6.76849	111.71531	9	
+Gaung Guitar	Jl. Raya Rengel, Rengel, Kec. Rengel, Kabupaten Tuban, Jawa 	-6.76863	111.71481	9	
+MTS Hasyimiyah	Jl. Raya Sukolilo No.55, Tuban	-6.76801	111.71355	9	
+Puskesmas Bulu Bancar TUBAN	Jln. Raya Bulu - Jatirogo , Desa Sukolilo Kec.Bancar, Tuban	-6.76062	111.70042	9	
+POLSEK Bancar - Tuban	Jl. Raya Bulu No.111, Tuban	-6.76923	111.71666	9	
+RM Timurtengah	Bagorkerep, Sukolilo, Bancar, Tuban	-6.76295	111.70423	9	f
+SD Negeri Sukolilo	JL. Raya Bulu, RT.002/RW.01, Tuban	-6.76493	111.70626	8	
+Indo Optical	Jl. Raya Bulu-Jatirogo, RT.01/RW.02, Tuban	-6.77234	111.71464	8	
+Warung Hijau	Jl. Raya Sukolilo No.231, Tuban	-6.76492	111.70760	8	f
+Jecko Jecky Petshop	AH2 Kradenan Kradenan Sukolilo Kecamatan Bancar, Tuban	-6.76741	111.71227	8	
+Depot Kali Jodo	Jl. Desa Bulu Jowo No.136 KM.45, Depan Polsek, Tuban	-6.76909	111.71667	8	f
+Gedung Olahraga Bulu Bancar	Jalan Raya Bulu Jowo, Tuban	-6.77045	111.71940	8	
+Puskesmas Bulu	Jalan Raya Bulu-Jatiroco, Tuban	-6.77387	111.71347	8	
+Masjid Mbah Guru	Tuban	-6.77663	111.71188	7	m
+Cafe Pantura Perbatasan	jalan raya Sukolilo bancar Tuban	-6.76062	111.70042	7	
+SMP SMA NU Bancar	Jl. Desa No. 04 Bulujowo - Bancar - Tuban	-6.77101	111.71909	7	
+Pantai Laut Sarang-Tuban	Tuban	-6.76235	111.70384	7	
+Bank Jatim KCP Bancar	Jl. Raya Bulu, Tuban	-6.77002	111.71831	5	a
+Masjid Baitur Rohman	Tuban	-6.77201	111.71830	5	m
+TPA An-Nidaut Tholabah	Jln. masjid Al Amin karangrejo rt 02 rw 06 tegalrejo merakur	-6.76238	111.70309	5	
+Sugiharjo Tuban	Jalan Raya Sugiharjo, Tuban	-6.76238	111.70309	5	
+Bengkel Mas Choirul Kerek - Tuban	jl. Raya Kerek KM 69, Tuban	-6.76774	111.71246	5	
+Seven Futsal	Jl. Raya Bulu-Jatirogo, Tuban	-6.77294	111.71427	4	
+Polsek Kerek	jl. Raya Kerek, Tuban	-6.76238	111.70309	4	
+SMP Negeri 1 Widang	Jalan Raya Compreng 1, Tuban	-6.76896	111.71574	4	
+Fajar Putih Plant	Jalan Raya Bulu-Jatiroco 350, Tuban	-6.77726	111.71197	3	

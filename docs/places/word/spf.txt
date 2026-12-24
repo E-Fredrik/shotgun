@@ -1,0 +1,4 @@
+UPTD SPF SMP Negeri 1 Maesan	Jl. Sukowono, Bondowoso	-8.03784	113.78937	9	
+UPTD SPF SDN Gadingsari 2	Desa gadingsari, Bondowoso	-7.87627	113.73437	8	
+UPTD SPF SMP Negeri 4 Sukowono	Jember	-8.07326	113.79704	6	
+UPTD SPF SMP Negeri 2 Bondowoso	Jalan Letjen M T Haryono 23, Bondowoso	-7.91110	113.81741	5	

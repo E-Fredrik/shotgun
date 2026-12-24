@@ -1,0 +1,783 @@
+bp	340 JL Dr. Ir. H. Soekarno, Surabaya City	-7.31616	112.78042	9	g
+Merindu Donat Surabaya	Ruko Galaxi Bumi Permai J1 No. 25, Surabaya	-7.30197	112.78426	9	f
+Super Indo MERR	Jl. Dr. Ir. H. Soekarno No.351, Surabaya	-7.31430	112.78102	9	f
+Bernardi The Factory Shop	Jalan Dokter Ir. Haji Soekarno No.409-411, Kedung Baruk, Run, Surabaya	-7.31859	112.78110	9	f
+Foremore Resto & Cafe	Jalan Dr Ir Haji Soekarno 256, Surabaya	-7.30562	112.78084	9	c
+Sekolah Alam Insan Mulia	Jl. Medokan Semampir Indah No.99-101, Surabaya	-7.30756	112.78822	9	
+Daycare Dian Ceria	Jl. Medokan Semampir Indah VII No.3, Surabaya	-7.30704	112.79548	9	
+Shell	Jalan Baruk Utara I, Utara, no. 19, Kota SBY	-7.31263	112.78094	9	g
+Intan Permata Hati Schools	Jl. Raya Kedung Baruk No.112 - 114, Surabaya	-7.31019	112.78573	9	
+Pizza Hut	Jl. Dr. Ir. H. Soekarno No.Kel, Surabaya	-7.31694	112.78104	9	f
+Indofrozen Food	Wonorejo Indah Tim. VII No.68, Surabaya	-7.31094	112.79995	9	f
+IKBIS	Jl. Medokan Semampir Indah No.27, Surabaya	-7.30913	112.78354	9	
+Burger King	CC15-CC16, Jl. Baruk Utara, Surabaya	-7.31715	112.78130	9	f
+fourbunchcoffee	Jalan Raya Kendalsari 69, Surabaya	-7.31270	112.78918	9	c
+MTs Nurul Khoir	Jl. Wonorejo Gg. Masjid, Surabaya	-7.31104	112.79656	9	
+Dapoer Kecombrang	Jl. Wonorejo Timur, Surabaya	-7.30886	112.78864	9	f
+Eiger Merr Surabaya	Jalan Dr Ir Haji Soekarno 297, Surabaya	-7.31907	112.78072	9	
+Sentra UKM MERR Surabaya	Jalan DR. Ir. H. Soekarno, Surabaya	-7.30618	112.78061	9	f
+Cloudku	Koala Regency D20, Semolowaru bahari, Surabaya	-7.30653	112.79371	9	
+GKT Hosana Nirwana	Jl. Raya Wonorejo Permai No.31-32, Surabaya	-7.31444	112.78979	9	m
+PT Anugerah Tama Sejati	J - 1 Ruko Galaxi Bumi Permai No.23, Surabaya	-7.30183	112.78436	9	
+Yayasan Pondok Kasih	Jl. Medokan Keputih No.29, Surabaya	-7.30125	112.79991	9	
+Magic Laundry and Dry Cleaning	Ruko Galaxy Bumi Permai Blok H5 No 27-28, Jl. Semolowaru, Surabaya	-7.30120	112.78366	9	
+Global Transport	Jalan Pandugo Baru X 35, Surabaya	-7.31640	112.78794	9	
+Dynamite Velg	Sebelah FIT HUB, MERR, Jl. Dr. Ir. H. Soekarno No.51, Surabaya	-7.31807	112.78072	9	
+Starbucks	Jalan Dr Ir H Soekarno No. 351 Kedung Baruk Rungkut, Surabaya	-7.31438	112.78099	9	c
+Universitas Dinamika	Jl. Raya Kedung Baruk No.98, Surabaya	-7.31089	112.78214	9	
+SMK Kesehatan Surabaya	Jalan Medokan Semampir 27, Surabaya	-7.30751	112.79446	9	h
+Lumpia Surabaya Ny. Herdi	Jl. Baruk Utara XIII No.ND - 65, Surabaya	-7.31338	112.78207	9	f
+Virto Office Sewa Kantor Surabaya	Grha Virto Ruko Galaxi Bumi Permai Blok J1 No 23A-25 Jalan R, Surabaya	-7.30183	112.78426	9	
+Toko Baju Muslim Butik Shira	Jl. Galaksi Klampis Asri Selatan II No.31 Blk J1, Surabaya	-7.30173	112.78403	9	
+FixPrint Indonesia - Araya Surabaya	Ruko Araya Tahap II, J1-9 Semolowaru, Kec Sukolilo Surabaya 	-7.30197	112.78493	9	c
+Citra Linguist Penerjemah Tersumpah Surabaya	Virto Office JL Suko Semolo Ruko Galaxy Bumi Permai J1 no. 2, Kota Surabaya	-7.30186	112.78426	9	
+Junior High School State 30 of Surabaya	Jl. Medokan Semampir Indah, Surabaya	-7.30718	112.79012	9	
+Jotun PM Mart	Jalan Raya Pandugo 207, Surabaya	-7.31924	112.79717	9	
+Kelurahan Wonorejo, kecamatan Rungkut	Jalan Raya Wonorejo 1, Surabaya	-7.31096	112.79601	9	
+EZ Study Bimbingan Belajar	Jl. Penjaringan Palem Indah III No.39, Surabaya	-7.31439	112.78603	9	
+Masjid Rungkut Jaya	Jl. Wonorungkut Utara VII, Surabaya	-7.31315	112.79488	9	m
+Mister Mampet Surabaya	Jalan Kendal Sari Selatan 28, Surabaya	-7.31393	112.78433	9	
+Bale Hinggil Apartment	Jl. Dr. Ir. H. Soekarno Jl. Medokan Semampir Indah No.63, Surabaya	-7.30987	112.78149	9	
+Pascasarjana FBE UBAYA	Jln. Raya Kalirungkut, Surabaya	-7.31649	112.79078	9	
+Carraka.id	Jalan Raya Medayu Utara 3, Surabaya	-7.31177	112.79173	9	
+Al Uswah Integrated Islamic Senior High School of Surabaya	Jl. Medokan Semampir Indah No.127, Surabaya	-7.30692	112.79228	9	
+Yong Chun Chinese Language Centre	Ruko Araya Galaxy Bumi Permai I1/07, Surabaya, Jl. Raya Suko	-7.30220	112.78624	9	
+Masjid Al Hikmah	Jl. Wonorejo Sel. VI No.200a, Surabaya	-7.31710	112.79974	9	m
+ACtive Araya Edu Centre	Galaxy Bumi Permai, Jl. Semolowaru No.11 Block J1, Surabaya	-7.30198	112.78491	9	
+BnD Cafe	Jl. Semolo Waru No.19, Surabaya	-7.30406	112.79442	9	c
+Kedai Tawon Teloe	Jl. Raya Pandugo No.204, Surabaya	-7.31916	112.79720	9	c
+Arie Salon & Spa	Ruko Central Park No. 33, Jl. Dr. Ir. H. Soekarno, Surabaya	-7.30453	112.78107	9	
+Bakoel Gitar	Jl. Pandugo Baru VIF Blok F no.17, RW.4, Surabaya	-7.31873	112.78657	9	
+Sd Khadijah Wonorejo	Surabaya	-7.31149	112.79655	9	
+Domino's Pizza	Ruko Promenade, MERR, Jl. Dr. Ir. H. Soekarno No.29, Surabaya	-7.31587	112.78107	9	f
+Gunawangsa Merr Apartment	Jalan Raya Kedung Baruk 96 Tower A 1526, Surabaya	-7.31123	112.78149	9	
+Yayasan Bina Muwahhidin	Jl. Medokan Semampir No.5, Surabaya	-7.30478	112.79800	9	
+Republika Cafe & Resto	Jl. Dr. Ir. H. Soekarno No.338, Surabaya	-7.31595	112.78066	9	c
+Concerto Surabaya	Jl. Sukosemolo No.12, Surabaya	-7.30107	112.78030	9	
+PT. Insan Prima Sejahtera Indonesia	Jalan Wonorejo Rungkut Utara II 11, Surabaya	-7.31392	112.79526	9	
+Jembatan Merr	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.31086	112.78046	9	
+Mobiltronik Surabaya	Jalan Suko Semolo 12, Surabaya	-7.30132	112.78056	9	
+Green Lake Surabaya	Jl. Wonorejo Timur Baru, Surabaya	-7.31714	112.79766	9	
+Toko Listrik SINAR MULIA Surabaya	Jalan Wonorejo Rungkut Utara VI 6, Surabaya	-7.31276	112.79472	9	
+BM Coffee Surabaya Mer	Jl. Dr. Ir. H. Soekarno, Penjaringan Sari, Kec. Rungkut, Sur	-7.31780	112.78542	9	c
+Toko Iffoods	Jalan Wonorejo Indah Gang III 68, Surabaya	-7.31027	112.79813	9	
+Karbs Cafe Surabaya	Ruko Galaxy Bumi Permai J/1, Surabaya	-7.30211	112.78526	9	f
+Galaxy Bumi Permai Araya	Jalan Arif Rahman Hakim, Surabaya	-7.30009	112.78416	9	
+Perpustakaan Universitas Dinamika	Jl. Raya Kedung Baruk No.98, Surabaya	-7.31186	112.78239	9	
+Oemah Koss Eksklusif	Jalan Semampir Tengah 38, Surabaya	-7.30709	112.78149	9	
+Rumah Makan Amen	Jalan Sentral Park Klempis Regency 29, Surabaya	-7.30438	112.78091	9	f
+Lapangan Basket Araya	Jalan Galaxy Klampis Asri Selatan XXI, Surabaya	-7.30688	112.78539	9	
+ASBKI KyodoKyokushin Indonesia	Jalan Baruk Utara XIII 63, Surabaya	-7.31348	112.78198	9	
+Soto Kwali Pak Wasis	Jl. Semolowaru No.26, Surabaya	-7.30129	112.78123	9	f
+Aqiqah Sidoarjo K-QiQu	Jalan Medayu Utara I 49a, Surabaya	-7.31903	112.79771	9	
+Rumah Sakit Umum Gotong Royong	Jl. Medokan Semampir Indah No.97, Surabaya	-7.30799	112.78783	9	h
+Kedai Nasi Rawit	Perumahan Wisma Jl. Pandugo Baru XX No.8, Surabaya	-7.31857	112.78848	9	
+Warung Nasi Kuning Bu Kristin	Jl. Raya Kendalsari No.85 Blok RK No, Surabaya	-7.31277	112.78876	9	f
+Universal bike HQ	Raya Rungkut Lor no.147, Surabaya	-7.31876	112.79865	9	
+Mushola Al Washilah	Jl. Wonorejo Indah Tim. III No.82a, Surabaya	-7.31112	112.79844	9	m
+PMB UHW Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.31486	112.79169	9	
+Warkop THE KALONKZ	Gg. Dalam No.34A, Surabaya	-7.31032	112.79566	9	c
+Kelurahan Penjaringansari	Jalan Kendal Sari Selatan 28, Surabaya	-7.31496	112.78390	9	
+Data Gifts and Stationery	Ruko Nirwana Eksekutif RK-83, Indonesia, Surabaya	-7.31306	112.78879	9	
+Pruf Ritz Communications Hub	Virto Office, Ruko Galaxy Bumi Permai J/1, Surabaya	-7.30195	112.78423	9	
+Sekolah Lanika	Jl. Semampir Tengah No.21, Surabaya	-7.30723	112.78007	9	
+Kedai Rejo	Jl. Wonorejo Asri XIV No.37, Surabaya	-7.31460	112.79621	9	c
+ELIM Filter	Pondok Citra Eksekutif 26B, Surabaya	-7.31434	112.78413	9	s
+Yayasan Masjid Al-Istiqomah	Jalan Sukosemolo Tgh 1 Gg Masjid,Medokan Semampir,Sukolilo, Surabaya	-7.30088	112.78155	9	
+Telaga Bahari Bird Club	Jl. Semolowaru Bahari XII, Surabaya	-7.30385	112.79288	9	
+Lexanny Hair and Makeup Parlour	Samping Taman Mansion Clubhouse, Perum Nirwana Executive M74, Surabaya	-7.31399	112.78998	9	
+MTs Negeri 1 Kota Surabaya	Jalan Medokan Semampir Indah 91, Surabaya	-7.30743	112.78934	9	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Sukolilo	Jl. Semolo Waru, Surabaya	-7.30402	112.78783	9	m
+Shcbabyspa	Jalan Raya Kalirungkut 23, Surabaya	-7.31659	112.79919	9	
+99 Merr Family Reflexology	Ruko Promenade, Jl. Dr. Ir. H. Soekarno No.37 Kav. PR 36, Surabaya	-7.31614	112.78106	9	
+Citi 9	Jalan Dr. Ir. H. Soekarno, Surabaya	-7.31906	112.78115	9	
+Warkop Kendalsari	Jl. kendal Sari Selatan No.6, Surabaya	-7.31612	112.78400	9	c
+HU Acupuncture Center	Jl. Pandugo Timur XIII No.8, Surabaya	-7.31965	112.78896	9	h
+Universitas Hayam Wuruk Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.31486	112.79169	9	
+Indomaret Ir. Soekarno 2	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.30697	112.78080	9	s
+GOR Bulutangkis Serbaguna Semampir	Jl. Semampir Tengah VIII No.4-8, Surabaya	-7.30674	112.78180	9	
+Alfamart Semampir Tengah	Jl. Semampir Tengah No.31, Surabaya	-7.30709	112.78075	9	s
+Auditorium STIKOM Surabaya Lt.1 Gedung Biru	Kedung Baruk 98, Surabaya	-7.31058	112.78081	9	
+Klinik Bersalin Yayuk Ismail	Jl. Pandugo Tim. XV No.203, Surabaya	-7.31894	112.79702	9	h
+Plafon PVC Surabaya-Toko Plafon Hanjaya	Jalan Wonorejo Selatan I 119, Surabaya	-7.31520	112.79832	9	
+Sentra Wisata Kuliner Wonorejo	Jl. Raya Kendalsari No.70, Surabaya	-7.31242	112.78874	9	f
+Universitas Hayam Wuruk Perbanas	Jalan Wonorejo Utara No.16, Surabaya	-7.30922	112.79514	9	
+Nakamura Surabaya Merr	Ruko Central Business Park, Jl. Dr. Ir. H. Soekarno MERR No., Surabaya	-7.30426	112.78108	9	
+PT. Wahana Inti Megahraya	Jalan Kendal Sari 18, Surabaya	-7.31295	112.78464	9	
+Alfamart Kendalsari	Jl. Raya Kendalsari No.1, Surabaya	-7.31281	112.78529	9	s
+Sekretariat Kelurahan Penjaringan Sari	Kantor Lurah Penjaringan Sari, Surabaya	-7.31476	112.78405	9	
+Sophie Kitchen	Jl. Baruk Utara XIII No.14, Surabaya	-7.31327	112.78262	9	
+Kopi Lain Hati Gunawangsa Merr	Jalan Kedung Baruk 96, Surabaya	-7.31121	112.78151	9	c
+PT Surya Prima Implantama	KOMPLEK RUKO, Jl. Galaxi Bumi Permai No.8A BLOK G6, Surabaya	-7.30172	112.78660	9	
+Sekolah Dasar Islam Al-Khoiriyyah	Jl. Wonorejo Gg. Masjid No.1 - 2, Surabaya	-7.31103	112.79669	9	
+Toko Bangunan VIA STEEL	Jl. Wonorejo Selatan pojokan No.58, Surabaya	-7.31870	112.79790	9	
+Make Mber	Jalan, Semampir Selatan IV A No.73 B, Surabaya	-7.30861	112.78432	9	f
+Wedhasmara Tour & Travel	Jl. Dr. Ir. H. Soekarno No.17A, Surabaya	-7.30644	112.78056	9	
+SPMB Perbanas	Wonorejo, Rungkut, Surabaya City, East Java 60296	-7.31885	112.79688	9	
+Gedhong Pusoko MeSir	Medokan Semampir Blok L No. 3, RT. 06 / RW. 02, Sukolilo, Surabaya	-7.30564	112.79454	9	
+Kapel Gotong Royong	Jl. Raya Jl. Medokan Semampir Indah No.97, Surabaya	-7.30798	112.78775	9	m
+Nuzula	Jl. Wonorejo Asri XXI No.16, Surabaya	-7.31231	112.79652	9	
+Araya Lounge & Bar	Galaksi Bumi Permai Resort, Surabaya	-7.30085	112.78342	9	
+Rajawali Meubel Merr	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.30594	112.78071	9	
+Musholla Baitul Huda	Gg. Dalam No.3, Surabaya	-7.31111	112.79479	8	m
+Wisata Rasa	Jalan Ir. H. Soekarno, Surabaya	-7.31967	112.78113	8	c
+Warteg Orens Bahari	Jl. Semolowaru No.176A, Surabaya	-7.30119	112.78101	8	f
+Aula MAN Kota Surabaya	State Madrasah Aliyah Surabaya	-7.30884	112.79852	8	
+Namira Ecoprint	Wisma Kedung Asem Indah 7, Surabaya	-7.31854	112.78194	8	
+Pottapots Warehouse	Jl. Wonorejo Permai Utara III No.46, Surabaya	-7.31346	112.79330	8	
+Dwikarya Prasetya Nusantara	Jl. Penjaringan Tim. No.50, Surabaya	-7.31750	112.78389	8	
+PT Delta Upakarti Ekaprindo	Jl. Galaksi Klampis Asri Selatan II No.27 L2, Surabaya	-7.30425	112.78341	8	
+Nirwana Regency	Jl. Penjaringan Palem Indah V No.663, Surabaya	-7.31535	112.78555	8	
+Nirwana Regency NR 782	Jl. Nirwana Regency No.782, Surabaya	-7.31588	112.78483	8	
+Howard Consultant	Jl. Raya Wonorejo, Ruko Regency One, Kav - 2, Surabaya	-7.31155	112.79437	8	
+Kampung Anak Negeri - Dinsos Surabaya	Jalan Wonorejo Rungkut, Surabaya	-7.30873	112.79065	8	
+Wovi Stationery	Jl. Kri Fatahillah No.25, Surabaya	-7.30536	112.79353	8	
+Surabaya Timur, Indonesia	Surabaya	-7.30738	112.79465	8	
+New Primagama Wonorejo	Jl. Wonorejo Selatan No.119A, Surabaya	-7.31709	112.79784	8	
+SMP Negeri 52 Surabaya	Semampir, Surabaya	-7.31091	112.78559	8	
+SMP Negeri 52 Surabaya	Semampir, Surabaya	-7.30510	112.78214	8	
+Nasi Goreng Nirwana Eksekutif	Perum. Nirwana Eksekutif, Surabaya	-7.31028	112.78974	8	f
+Perum Puri Indah	Jalan Pandugo Baru 11, Surabaya	-7.31923	112.79018	8	
+Masjid Al Burhan	Jalan Baruk Timur XV 1, Surabaya	-7.31447	112.78008	8	
+Shine Barrier Indonesia	Jalan Kendal Sari Selatan 20, Surabaya	-7.31608	112.78374	8	
+Masjid Jendral Sudirman	Jl. Pandugo Baru V No.2, Surabaya	-7.31901	112.78716	8	
+Masjid Fastabikhul Khoirot	Jalan Medokan Semampir Indah, Surabaya	-7.30700	112.79019	8	m
+Warkop Pilot	Jl. Raya Kendalsari No.4, Surabaya	-7.31287	112.78558	8	c
+Abang Express	Jalan Pandugo 24, Surabaya	-7.31675	112.78641	8	
+Warung Kopi dan Tembakau Surabaya	Jalan Demak, Surabaya	-7.30887	112.78086	8	c
+Alfamidi Wonorejo Selatan	Jl. Wonorejo Selatan No.45, Surabaya	-7.31812	112.79790	8	s
+Sate Kuno Maranggi	Jl. Wonorejo Timur No.128, Surabaya	-7.30855	112.79020	8	f
+Moost Kopipressio Gunawangsa Merr	Jl. Raya Kedung Baruk, Surabaya	-7.31164	112.78155	8	c
+Prologic Computer	Jl. Raya Kendalsari No.56, Surabaya	-7.31311	112.78614	8	
+Ud. Sinar Jaya	No.19, Jl. kendal Sari Selatan, Surabaya	-7.31276	112.78717	8	
+Warkop Al Mubarok	Jl. Penjaringan No.17, Surabaya	-7.31940	112.78265	8	c
+Stikes Surabaya	Jalan Medokan Semampir 26, Surabaya	-7.30881	112.78317	8	
+deliziososurabaya	Jalan Wonorejo Permai Selatan CC/51, Surabaya	-7.31680	112.79459	8	f
+Es Tebu Semampir Praja	Jalan Medokan Semampir, Surabaya	-7.30851	112.78572	8	f
+D-Fish Aquatic	Jalan Baruk Tengah XI 88, Surabaya	-7.31554	112.78180	8	
+Kopithink Nusantara	Jalan Dr Ir Haji Soekarno 390, Surabaya	-7.31911	112.78011	8	f
+Wisma Penjaringan Sari R/36	Jl. Pandugo Timur XII No.R/36, Surabaya	-7.31863	112.78764	8	f
+Masjid Nurul Iman	Jalan Penjaringan Timur VIII, Surabaya	-7.31940	112.78483	8	m
+Merr 88 Thai Tea and Coffee	Jl. Wonorejo Selatan No.21, Surabaya	-7.31242	112.79771	8	c
+Sekolah	Jalan Medokan V 42, Surabaya	-7.30788	112.79950	8	
+Tk Mustika Rini	Jl. Wonorejo Asri XXI No.9, Surabaya	-7.31215	112.79636	8	
+TheLapak Gadget	Ruko Galaxy Bumi Permai, Jl. Sukosemolo No.33A, Surabaya	-7.30174	112.78391	8	
+Nasi Bebek Ayam Goreng Cab. PURNAMA	Jl. Wonorejo Selatan VI No.15, Surabaya	-7.31465	112.79763	8	f
+Palapa Electronics	Jl. Sukosemolo Jl. Galaxi Bumi Permai No.19 Blok J-1, Surabaya	-7.30181	112.78424	8	
+Sambal Bu Sandra	Jl. Wonorejo Permai Selatan X No.65, Surabaya	-7.31893	112.79529	8	
+Kebun Bibit Wonorejo	Kebun Bibit, Jl. Raya Kendalsari, Surabaya	-7.31238	112.78905	8	
+The Choice Studio Pilates	Jl. Raya Kendalsari No.66 RK- 55, Surabaya	-7.31311	112.78598	8	
+Agripina Daycare	Jl. Raya Pandugo, Surabaya	-7.31930	112.79682	8	
+Sari Bumi Bangunan	Jl. kendal Sari Selatan No.2, Surabaya	-7.31343	112.78438	8	
+Kelurahan Medokan Semampir	Jalan Raya Semampir 63, Surabaya	-7.30690	112.78194	8	
+Tania Bakery	Perumahan Pondok Nirwana Executive, JL. Wonorejo Permai Sela, Surabaya	-7.31809	112.79131	8	f
+Koala Regency	Semolowaru bahari, Surabaya	-7.30635	112.79206	8	
+Rehan Bakery	Jl. Medokan Semampir No.46, Surabaya	-7.30662	112.79906	8	f
+Danensa Store	Jl. Pandugo Tim. XV, Surabaya	-7.31782	112.78940	8	
+Pt. Bushido Tovarich Technology	Jl. Semolowaru Indah II Blok Q 11, Surabaya. 60119 Blok Q 11	-7.30382	112.78211	8	
+GL Plus Bird Farm	Jl. Wonorejo Sel. III No.166, Surabaya	-7.31769	112.79950	8	
+Cantik Supplies	ND - 13, Jl. Baruk Utara XI, Surabaya	-7.31404	112.78138	8	
+Angkringan Ketan Susu	Depan Indomaret Kedung Asem, Surabaya	-7.31892	112.78223	8	c
+Kedai Langgeng	Jl. Medokan Semampir No.100, Surabaya	-7.30729	112.79900	8	c
+Depot LEZAT	Pondok Citra Eksekutif Rk-22, Surabaya	-7.31281	112.79420	8	f
+Akademi Seni Bertarung Karate Kyokushin	Jl. Baruk Utara 13 ND 63, Surabaya	-7.31350	112.78175	8	
+Ezmo Dental Aesthetic Clinic	Promenade MERR, Jl. Dr. Ir. H. Soekarno No.30, Surabaya	-7.31590	112.78108	8	h
+Le Ezmod	Jalan Dr Ir Haji Soekarno 17, Surabaya	-7.30919	112.78040	8	f
+D'Uun Salon	Jl. Penjaringan Tim. No.28, Surabaya	-7.31894	112.78377	8	
+Matahati Autism Clinic Center	Jalan Sukosemolo Ruko Araya Tahap 2, Jl. Galaxi Bumi Permai , Surabaya	-7.30228	112.78675	8	
+Nirwana Abadi UD	Jalan Raya Wonorejo Permai Selatan Bl CC/587, Surabaya	-7.31427	112.79000	8	
+Masiga Korean Food - Merr	Apartment Gunawangsa Merr, Food Terrace, Jl. Raya Kedung Bar, Surabaya	-7.31097	112.78163	8	f
+Srijaya Tour And Travel	Office OA218, Gunawangsa Apartment Merr, Tower A, Jl. Raya K, Surabaya	-7.31177	112.78168	8	
+Drg. Theodora	Jalan Baruk Utara Blok CC No.49, Surabaya	-7.31466	112.78285	8	h
+Purnama Mas Transport	Jalan Penjaringan Timur XII Blok PL No.23, Surabaya	-7.31834	112.78556	8	
+PT Mettler Toledo Indonesia - Surabaya Office	Ruko Central Business Park No. 1, MERR, Jalan Dokter Ir. Haj, Kota Surabaya	-7.30330	112.78117	8	
+Psyche Humanus | Konsultan HR Surabaya - Layanan Psikotest, Konsultasi	Jln. Wonorejo Permai Timur II blok DD-57, Nirwana Eksekutif, Surabaya	-7.31498	112.79505	8	
+Feryxz Developer | PesanWebApps.com - Jasa Pembuatan Website, Sistem D	Jalan Wonorejo Selatan II Blok KAV No.39, Wonorejo, Kecamata, Surabaya	-7.31552	112.79874	8	
+Cv Karunia Anugerah Abadi	AA 188, Jalan Wonorejo Permai VII, Wonorejo, Kecamatan Rungk, Kota Surabaya	-7.31573	112.78957	8	f
+Warkop Biasane 1	Jl. Semampir Selatan IIA No.131, Surabaya	-7.30793	112.78344	8	c
+Dimsum and Suki XL Xtra Lezat	Jl. Dr. Ir. H. Soekarno No.388, Surabaya	-7.31964	112.78072	8	f
+Window Films Surabaya	Jalan Raya Wonorejo, Ruko Regency One, Kavling 1, Surabaya	-7.31150	112.79444	8	
+Muttonbird Bistro and Rooftop	Ruko City9 MERR Kav. 2-3 Kedung Baruk, Jalan Dr. Ir. H. Soek, Surabaya	-7.31766	112.78053	8	f
+CV. Sekawan Jaya	Jl. Pandugo Baru XIII No.25 Blok U, Surabaya	-7.31693	112.78767	8	
+San's Sport Boutique	Pakuwon Trade Center ~ Ground Floor D5 No. 20, 36, Surabaya	-7.31520	112.79272	8	
+Ppt Tunas Mekar	Jl. Wonorejo Asri XII No.4, Surabaya	-7.31479	112.79663	8	
+Ersa Buana Isuzu Surabaya	Jalan Dr Ir Haji Soekarno 555, Surabaya	-7.30403	112.78111	8	
+Nasgorin Wonorejo	Jl. Wonorejo Selatan, Surabaya	-7.31189	112.79765	8	f
+Elang Makmur Niaga. PT	Jalan Penjaringan Sari I, Blok J/42, Surabaya	-7.31891	112.78278	8	h
+Roti Bakar Bandung	Jalan Arief Rahman Hakim 150, Surabaya	-7.30115	112.78036	8	f
+alikhlasmusholaku	Jl. Wonorejo Asri XII No.15, Surabaya	-7.31480	112.79618	8	m
+Warkop Sawo	Jl. Raya Pandugo No.36, Surabaya	-7.31846	112.79958	8	c
+Ritz Coast	Ritz Coast Juanda, Banjar Kemuning, Kabupaten Sidoarjo, Jawa	-7.31440	112.79711	8	
+CV. Galaxi Mega Electric	Jalan Sukosemolo, ruko galaxi bumi permai blok J 1 7, Ruko G, Surabaya	-7.30194	112.78506	8	
+YaNur	Jalan Wonorejo Masjid 2, Surabaya	-7.31093	112.79671	8	
+Dwi Tunggal Toyo	Jalan Semolowaru Utara 1 117, Surabaya	-7.30123	112.78149	8	
+Taman Kunang-Kunang	Rusun Penjaringan, Surabaya	-7.31851	112.78403	8	
+Let's Go Gelato	Jalan Dr Ir Haji Soekarno 400, Surabaya	-7.31627	112.78110	8	f
+Kurnia Sukma Ekalaya	perumahan YKP, Pandugo I Blok PG/6, Penjaringan Tim. IX, Surabaya	-7.31908	112.78523	8	
+FAB Screen Printing	Wonorejo Indah 38, Surabaya	-7.31108	112.79108	8	
+Galaxy Dental Care	Jalan Ir Soekarno 28, Surabaya	-7.30389	112.78140	8	h
+Pisang Nugget Kece	R-20, Pd. Citra Eksekutif Jl. kendal Sari Selatan, Surabaya	-7.31430	112.78416	8	f
+Gitar surabaya	Jalan Suko Semolo 40, Surabaya	-7.30112	112.78027	8	
+Dewa Dewi Sepatu	Perum YKP Pandugo Blok PR-7 No.1, Surabaya	-7.31861	112.78600	8	
+Desa wonorejo	Jalan Raya Wonorejo Selatan, Surabaya	-7.31161	112.79574	8	
+Classica Music Course	Ruko Galaxi Bumi Permai Tahap 2 blok J1 no. 33, Surabaya	-7.30182	112.78398	8	
+Ahsan Tour	Jalan Pandugo Timur VIII 26, Surabaya	-7.31676	112.79005	8	
+Tumbuh Bulk Store	Jl. Semampir Praja IV No.58, Surabaya	-7.30729	112.78594	8	
+Bebek & Cafe Alas Daun	Jalan Wonorejo Selatan A/1, Surabaya	-7.31421	112.79764	8	c
+The Avenue MERR	Jl. Dr. Ir. H. Soekarno No.18-21, Surabaya	-7.30193	112.78131	8	
+OSIS Sma-It Al Uswah Surabaya	Jalan Medokan Semampir Indah 127, Surabaya	-7.30721	112.79322	8	
+AHZA Grosir Surabaya	Jalan Raya Pandugo 9, Surabaya	-7.31929	112.79665	8	
+faki.id Cake n Desert	Jl. Suko Semolo IV No.15, Surabaya	-7.30146	112.78058	8	
+Ekowisata Mangrove Wonorejo	Jalan Raya Medayu Utara 1C, Surabaya	-7.31811	112.79689	8	
+Vinc Merchandise	Jl. Medayu Utara III No.8, Surabaya	-7.31928	112.79857	8	
+Sungai Wonokromo	Surabaya	-7.30750	112.79915	8	
+Masjid Alwi Asy'ari	Jl. Wonorejo Asri V No.6, Surabaya	-7.31782	112.79723	8	m
+State Senior High School 20 Surabaya	Jl. Medokan Semampir Indah No.119, Surabaya	-7.30755	112.78915	8	
+Komplek Perumahan Semolowaru Indah	Jalan Semolowaru Indah II, Surabaya	-7.30186	112.78228	8	
+PT Viktori Profindo Automation	Ruko Galaxi Bumi Permai, Jl. Sukosemolo No.116 blok j1-12a, Surabaya	-7.30189	112.78489	8	
+Stikom Library	Jl. Raya Kedung Baruk 98, Surabaya	-7.31193	112.78236	8	
+Rumah Plakat Surabaya	Jalan Semolowaru Indah II 14, Surabaya	-7.30402	112.78234	7	
+Royale Durian	Jalan Ir Soekarno 62, Surabaya	-7.30527	112.78065	7	f
+Anafa Garment	Jalan Penjaringan 30B, Surabaya	-7.31865	112.78323	7	
+Ventour Travel Cabang Surabaya	Ruko, Wonorejo Permai Selatan No.RK-59, Surabaya	-7.31329	112.78957	7	
+Shelter Indonesia	Jalan Semapir Selatan I 18, Surabaya	-7.30825	112.78508	7	
+Griya Airlangga C15	Griya wonorejo III, Surabaya	-7.31390	112.79688	7	
+Toko Velg dan Ban Mobil	Jalan Dr Ir Haji Soekarno J/50, Surabaya	-7.31810	112.78067	7	
+Feeka	Jl. Penjaringan Palem Indah VI No.766, Surabaya	-7.31575	112.78568	7	f
+Masjid Al-Murtadlo	Jl. Kendalsari Gg. I No.12, Surabaya	-7.31228	112.78564	7	m
+Agape pelayanan kedukaan	Jalan Margomulyo 51A, Surabaya	-7.31131	112.79093	7	
+Masjid Arroyan	Jl. Galaksi Klampis Asri Selatan II.20, Blk. N No.7, RT.002/, Surabaya	-7.30736	112.78300	7	m
+Elementary School State of Wonorejo 274	Jl. Raya Wonorejo No.1, Surabaya	-7.31144	112.79686	7	
+Car Wash Auto Bridal Club	Jalan Dr. Ir. H. Soekarno 390, Surabaya	-7.31964	112.78068	7	
+Supclean Laundry Surabaya	Jalan Raya Kendalsari 41A, Surabaya	-7.31449	112.78537	7	
+Pandugo baru	Jalan Pandugo Baru, Surabaya	-7.31949	112.78628	7	f
+Bossna dan Bullzen Indonesia	Graha Santoso No.21, Surabaya	-7.31052	112.78951	7	
+Lots Strap (Tali Jam Tangan Nato dan Zulu Strap)	Jl. Wonorejo Indah Timur V, Surabaya	-7.31175	112.79801	7	
+Toko Kue Lapis Legit & Brownies Nayyara	Jl. Sukosemolo Jl. Nginden Semolo No.176F, Surabaya	-7.30116	112.78081	7	f
+Air Demineral Warih	Semampir Selatan VIA No. 11 B, Surabaya	-7.30858	112.78519	7	
+EXCELSO	NC-4, Jl. Dr. Ir. H. Soekarno, Kedung Baruk, Rungkut, Surabaya City	-7.31184	112.78027	7	c
+Institut Bisnis Informatika Stikom Surabaya (IBISS)	Jl. Raya Kedung Baruk No. 98, Surabaya	-7.31155	112.78194	7	
+Food Terrace	Gunawangsa Merr, Rungkut	-7.31110	112.78183	7	f
+Anang Family Karaoke	Gunawangsa Apartemen Merr, Rungkut	-7.31138	112.78146	7	
+AHZA Grosir Surabaya	Jalan Raya Wonorejo 9, Surabaya	-7.31156	112.79309	7	
+UB II	Jl. Raya Wonorejo No. 9, Surabaya	-7.31121	112.79340	7	g
+IPH Schools Indoor Gym	4th Floor of Raya Kedung Baruk 112-114, Surabaya	-7.31021	112.78582	7	
+Velvete Studio	Bale Hinggil, Kecamatan Sukolilo	-7.30847	112.78095	7	
+Mie Ayam Sak Wajan Asli Solo	jl. Semampir selatan 1A no 58, Kecamatan Sukolilo	-7.30853	112.78133	7	f
+JNE Express Across Nations	Jln. Raya Pandugo No. A-26, Surabaya	-7.30416	112.78643	7	
+Soon Kee	Ruko San Diego MR2-08, Pakuwon City, Kecamatan Sukolilo	-7.30276	112.78246	7	f
+Masjid Al-Istiqomah	Jl Semolowaru Indah II Blok M-7A, Surabaya	-7.30270	112.78201	7	m
+Kopi Kenangan	The Avenue Merr, Kecamatan Sukolilo	-7.30213	112.78127	7	c
+Kkado	Ruko Araya Tahap 2, Jl Galaxi Bumi Permai 1, Kecamatan Sukolilo	-7.30213	112.78532	7	f
+Yung's Noodle	Ruko Araya Galaxy Bumi Permai 154, Kecamatan Sukolilo	-7.30225	112.78611	7	f
+Masjid IBRAHIM BIN MUHAMMAD (MIM)	Jl. Semolowaru Bahari Blok II, Surabaya	-7.30284	112.78851	7	m
+Sg Nguyen Pho	Ruko Galaxy Bumi Permai Tahap 1 Blok G6 no 23, Kecamatan Sukolilo	-7.30237	112.78716	7	f
+SMA Negeri 20 Surabaya	Jl. Medokan Semampir Indah No. 119, Surabaya	-7.30703	112.78886	7	
+Gereja Katolik Santo Yosafat	Jl. KRI Yos Sudarso, Kecamatan Sukolilo	-7.30587	112.79238	7	m
+TK Bina Karya	Jalan Medokan Semampir Tim. II 28, Surabaya	-7.30612	112.79916	7	
+Club House	Koala Regency, Jl. KRI Yos Sudarso, Surabaya	-7.30550	112.79365	7	
+Taman Bhinneka	Jl. Medokan Keputih No.29, Keputih, Kec. Sukolilo, Surabaya,, Kecamatan Sukolilo	-7.30253	112.79952	7	
+Elba Fitrah Mandiri Sejahtera	Jalan Medokan Semampir 6, Surabaya	-7.30712	112.79560	7	
+Soto Madura Wawan Premium	Jl. Dr. Ir. H. Soekarno No. 437, Surabaya	-7.31943	112.78111	7	f
+Kopi Ruah	Galaxy Bumi Permai H5 no 33A, Kecamatan Sukolilo	-7.30107	112.78336	7	c
+Wisdom Academy	Ruko Galaxy Bumi Permai 45, Surabaya	-7.30115	112.78350	7	
+Mie Asui 168	Ruko Galaxy Bumi Permai Tahap 1 Blok H5/12, Kecamatan Sukolilo	-7.30134	112.78461	7	f
+Warjok Araya	Galaxy Bumi Permai, Kecamatan Sukolilo	-7.30154	112.78609	7	f
+Grosir Auto	Ruko Galaxy Bumi Permai G6 / 3, Surabaya	-7.30161	112.78571	7	
+Serodja	Ruko Galaxy Bumi Permai 3B blok G6, Kecamatan Sukolilo	-7.30172	112.78632	7	f
+Binh Binh	Ruko Araya Tahap 2, Jl. Galaxi Bumi Permai No.1 Blok J1 Lt. , Surabaya	-7.30199	112.78547	7	f
+Lion Parcel - King Logistik (PCU)	Jl. Penjaringan Timur No 15B,Rungkut, Surabaya	-7.31929	112.78377	7	
+BCA KCP Kas Galaxy Bumi Permai	Jl. Sukosemolo, Blok J/1/03, No 136, Surabaya	-7.30194	112.78519	7	a
+YKP Pandugo II	Jl. Pandugo, Surabaya	-7.31848	112.78936	7	
+Napsky Technology	Jl. Penjaringan Sari 2, Surabaya	-7.31943	112.79160	7	
+Diding Hitam	Keputih Gang 1A No.15A Surabaya ((Daerah ITS Surabaya) Belak	-7.31345	112.79517	7	
+Kolam Renang Apartement Gunawangsa MERR	Jalan Kedung Baruk 96, Surabaya	-7.31229	112.78056	7	
+Spbu Shell Merr	Ir H Soekarno 289, Kecamatan Rungkut	-7.31270	112.78120	7	g
+Eiger Tropical Adventure	Jl. Dr. Ir. H. Soekarno Blok NC No. 11-15, Surabaya	-7.31314	112.78100	7	
+Alfamart	Jl. Semampir Tengah No. 31, Surabaya	-7.31275	112.79424	7	s
+Sogogi Shabu & Grill Surabaya MERR	Jalan Dr. Ir. H. Soekarno 311, Kedung Baruk, Rungkut, Suraba	-7.31393	112.78109	7	f
+Gokuzen Nikudon	Jalan Doktor Insinyur Haji Soekarno No. 360B, Surabaya	-7.31767	112.78081	7	f
+Dazbet Fishing Official	Jalan Wonorejo Selatan I 115, Surabaya	-7.31517	112.79778	7	
+Aiola Canteen	Dr. H. Ir. Soekarno 320, Kecamatan Rungkut	-7.31456	112.78004	7	f
+Fresh laundry' kilos	Jl. Rungkut alang-alang 99, Surabaya	-7.31445	112.78096	7	
+Bonnepate Bakeshop	Ruko Nirwana Executive, Kecamatan Rungkut	-7.31522	112.78992	7	f
+Bayudefa Mulia Abadi	Jl Baruk Timur X Blok i No. 5, Kecamatan Rungkut	-7.31965	112.78004	7	
+Wei Hong	Jl Raya Wonorejo Permai RK 3, Kecamatan Rungkut	-7.31543	112.78995	7	f
+Kantor BCA Finance Surabaya	Jl. Kertajaya Indah Timur / Soekarno, Surabaya	-7.31483	112.78591	7	
+BRI Pandugo Cs_0811342428	Pandugo 50-C, Surabaya	-7.31781	112.78373	7	a
+INGCO Tools Indonesia	Jalan Pandugo Baru X 31, Surabaya	-7.31667	112.78725	7	
+OemahPus Pet Hotel and Aesthetic	Jalan Raya Pandugo 36, Surabaya	-7.31876	112.79765	7	
+Samsung Premium Store	Jalan Dr. Ir. H. Soekarno 374-374, Surabaya	-7.31864	112.78063	7	
+Cafe Sonata	Ruko Galaxy Bumi Permai Tahap 2 Blok J1 no 33, Kecamatan Sukolilo	-7.30181	112.78388	7	c
+Bangkok Crab	Ir Soekarno MERR, Kecamatan Rungkut	-7.31340	112.78036	7	f
+Pt Insan Prima Sejahtera Indonesia	GRAHA IPSI, Ruko Nirwana Regency, Jl. Raya Kendalsari Blok R, Kecamatan Rungkut	-7.31317	112.78619	7	
+Sate Ayam Asli Ponorogo Pak Siban	Nirwana Eksekutif, Surabaya	-7.31475	112.78985	7	f
+Hokben	Jl. Dr. Ir. H. Soekarno No 412, Kedung Baruk, Surabaya	-7.31864	112.78119	7	f
+Wahyu Print Rungkut	Jalan Wonorejo Selatan 5, Surabaya	-7.31378	112.79771	7	
+Titik Koma Nirwana	RK-59 Wonorejo Permai Selatan, Kecamatan Rungkut	-7.31329	112.78957	7	c
+Gorengan Nirwana Eksekutif	kiri Gerbang Nirwana Eksekutif, Kecamatan Rungkut	-7.31262	112.78979	7	f
+Indomaret	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.31793	112.78111	7	s
+Susan Himawan & Associates	No. 35 Ruko Promenade MERR, Penjaringan Sari	-7.31586	112.78079	7	
+Bakaran Cak Tris	Jl. Ir. H. Soekarno No. 338, Kecamatan Rungkut	-7.31611	112.78042	7	f
+MI Muhammadiyah 27, Surabaya	Wonorejo Indah Timur Kav.21, Surabaya	-7.31323	112.79337	7	
+Alana Group	Jalan Galaksi Bumi Permai F6/8, Surabaya	-7.30186	112.78416	7	
+Indomaret	Wonorejo Permai, Surabaya	-7.31807	112.79163	7	s
+Lion Parcel - SemoloOwaru 193	Jl. Semolowaru No 193, Semolowaru, Kota Surabaya	-7.30078	112.78064	7	
+Dim Sum Ekstra Lezat	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.31965	112.78077	7	f
+Meet Garden Cafe & Resto	Jalan Dr. Ir. H. Soekarno 307, Kedung Baruk, Rungkut, Suraba	-7.31369	112.78101	7	c
+Bakso Rusuk Joss	Jl Ir H Dr Soekarno Merr, Rungkut	-7.31767	112.78124	7	f
+Transparan Coffee	Jl. Raya Kendalsari RK 68, Kecamatan Rungkut	-7.31321	112.78572	7	c
+Fans Dental Studio | Dokter Gigi Surabaya	Kompleks Ruko, Jl. Nirwana Regency Blok RK-68, Wonorejo, Kec	-7.31384	112.78633	7	h
+Mipro - Printer 3D Indonesia	Ruko Galaxy Bumi Permai blok J-1 no.36, Sukolilo	-7.30180	112.78381	7	
+PT. Rodamas, kalirungkut, Surabaya	Jalan Raya Pandugo 19, Surabaya	-7.31924	112.79633	7	
+Masjid Al-Ikhlas	Jl. Pandugo Tim. XV No.8, Surabaya	-7.31674	112.78978	7	m
+Tahu Campur Nirwana Pak Andre	Jl. Raya Kendalsari No.04, Surabaya	-7.31299	112.78463	7	f
+TK Pengawas II	Jl. Raya Wonorejo No.6, Surabaya	-7.31157	112.79446	7	
+SPBU Suko Semolo	Jalan Suko Semolo, Surabaya	-7.30110	112.78130	7	g
+Taman Mansion Nirwana Eksekutif	Jalan Wonorejo Permai Utara III, Surabaya	-7.31360	112.79762	7	
+Wonorejo asri XI J - 5	Jl. Wonorejo Asri XI, Surabaya	-7.31539	112.79720	7	
+Kebab Turki Baba Rafi - Indomaret Merr	Wisma Kedung Asem Indah AA No.6, Surabaya	-7.31795	112.78105	7	f
+Kebab Turki Baba Rafi	Jalan Dr Ir Haji Soekarno 372, Surabaya	-7.31860	112.78064	7	f
+Taman Mansion Nirwana Eksekutif	Jalan Wonorejo Permai Utara III, Surabaya	-7.31971	112.79995	7	
+Victory Welding Surabaya	Surabaya	-7.31882	112.79858	7	
+Mansion Club	Nirwana Eksekutif, Surabaya	-7.31435	112.79060	7	
+Pecel Tulungagung	Jl. Raya Kendalsari No.2B, Surabaya	-7.31325	112.78343	7	f
+D' Makassar	Jalan Ir Soekarno 62, Surabaya	-7.30364	112.78111	7	f
+Wonorejo Selatan Kav. 5, Kec. Rungkut, Kota Surabaya - Jawa Timur	Surabaya	-7.31504	112.79922	7	
+birostatistik	Jalan Raya Sukosemolo J1/22, Semolowaru Kel., Sukolilo, Sura	-7.30191	112.78731	7	
+Wisma Penjaringan Sari Blok V-29	Jl. Pandugo Baru XIX No.65, Surabaya	-7.31678	112.78804	7	
+Graha Santoso Regency	Graha Santoso Regency No.D-29C, Surabaya	-7.31061	112.78870	7	
+Satoria Pharma	Jalan Raya 25, Pasuruan Kabupaten	-7.31181	112.79218	7	h
+Mirage Indonesia	Jalan Galaxi Bumi Permai, Ruko J1-36, Surabaya	-7.30172	112.78387	7	
+Angkasaprint	Surabaya	-7.31847	112.79934	7	
+Jaya Speed Surabaya	Surabaya	-7.31187	112.79755	7	
+Radana Finance Surabaya	Jalan Dokter Ir. Haji Soekarno No.407, Kedung Baruk, Rungkut, Surabaya	-7.31844	112.78107	7	
+Dne EventProperties	Jalan Raya Medayu Utara 24, Surabaya	-7.31896	112.79794	7	
+Klinik Shine Beauty Care Surabaya	Surabaya	-7.30573	112.78120	7	h
+Jogging Track Taman Mangrove Wonorejo	Bosem Wonorejo, Surabaya	-7.31247	112.79772	7	
+ProTronics	Jl Medayu Utara VI No.5A, Surabaya	-7.31874	112.79993	7	
+Autorace Fastuner	Jl. Wonorejo Permai Selatan VI No.410, Surabaya	-7.31870	112.79347	7	
+Jasa Bikin Kaos Sablon Jawa Timur	Perumahan Semampir Praja 60, Surabaya	-7.30768	112.78506	7	
+Semolowaru Bahari	Jl. Semolowaru Bahari, Surabaya	-7.30324	112.78983	7	
+Semolowaru Bahari	Jl. Semolowaru Bahari, Surabaya	-7.30534	112.79578	7	
+Regency One Wonorejo	Surabaya	-7.31121	112.79415	7	
+ADP GROUP	JL. PATIMURA NO. 3 RUKO ADAMAS BLOK B15 SUKOMANUNGGAL, Surabaya	-7.31869	112.78999	7	
+Toko Plastik Sh Jaya	Jl. Raya Wonorejo, Surabaya	-7.31157	112.79741	7	
+Medokan Semampir Indah	Jalan Medokan Semampir Indah V 10, Surabaya	-7.30683	112.79543	7	
+GKA Gloria Nirwana Eksekutif	Jl. Wonorejo Permai VIII / AA RK. 98-101, Surabaya	-7.31313	112.78883	7	m
+Bank Mandiri MERR	Jl. Dr. Ir. H. Soekarno No.386, Surabaya	-7.31941	112.78057	7	a
+Pondok Citra Eklesusif	Pondok Citra Eksekutif, Surabaya	-7.31451	112.78400	7	
+KueAsix Surabaya	Jalan Medayu Utara III 11, Surabaya	-7.31926	112.79865	7	f
+Transparan Coffee	Jalan Penjaringan Timur 68, Surabaya	-7.31539	112.78844	7	c
+Komplek Hantu Laut Armada Timur Semolowaru Bahari Surabaya	Jalan Semolowaru Bahari II 23, Surabaya	-7.30373	112.78878	7	
+Wisma Kedung Asem Indah II	Jl. Wisma Kedung Asem Indah II No.22, Surabaya	-7.31823	112.78189	7	
+Chipenk motor	Jl. Semampir Tengah IX A No.5a, Surabaya	-7.30756	112.78236	7	
+Wonorejo Asri	M., Jl. Wonorejo Asri XII Blok K No.8, Surabaya	-7.31487	112.79707	7	f
+Medokan Semampir Indah	Jalan Medokan Semampir Indah V 10, Surabaya	-7.30011	112.78506	7	
+Candy Photoworks	Ruko Nirwana Regency, Jl. Raya Kendalsari RK 20, Surabaya	-7.31302	112.78706	7	
+Centralpark Klampis Regency	Semolo Waru, Surabaya	-7.30114	112.78150	7	
+Pandugo Children's Playground	Surabaya	-7.31759	112.78941	7	
+Kedai Kopiku	Jalan Wonorejo Selatan 65, Surabaya	-7.31190	112.79755	7	c
+Pt Sinarmas Rungkut Industri	rungkut industri surabaya	-7.31885	112.79688	7	
+Merr Kedung Baruk	rungkut, Surabaya	-7.31345	112.78039	7	f
+OYO 1091 Ace Business Hotel Galaxy Syariah	Ruko Galaxy Bumi Permai Blok I-1.16, Jl. Sukosemolo No.16, Surabaya	-7.30223	112.78661	7	
+MNC Playmedia - Branch Surabaya	Super Indo, Jalan Dr Ir Haji Soekarno 351, Surabaya	-7.30401	112.78114	7	
+Gereja JKI Filadelfia	Jl. Sukosemolo 64 Ruko Araya Galaxi Bumi Permai blok J1/ 39, Surabaya	-7.30169	112.78362	7	m
+Prudential Trustee Agency SB 10	Perumahan Araya, Surabaya	-7.30221	112.78622	7	
+Lbb Sigma Center	Jalan Wonorejo Selatan I iv/123, Surabaya	-7.31592	112.79890	7	
+Tahu neng farrah	Surabaya	-7.31926	112.78532	7	f
+Permak Express	Pakuwon Trade Centre (PTC) lt UG blok F1-03, Surabaya	-7.30540	112.79572	7	
+Masjid Baiturrahman	Gg. Anggrek No.9, Surabaya	-7.30829	112.78539	7	m
+Pasar Wonorejo Baru	Jalan Raya Wonorejo Selatan, Surabaya	-7.31174	112.79746	6	
+Mr.MboisBarbershop	Jalan Raya Wonorejo 6, Surabaya	-7.31181	112.79218	6	
+Joika Cheesecake and Kitchen	Ruko Promenade, Jl. Dr. Ir. H. Soekarno No.26-27, Surabaya	-7.31567	112.78091	6	f
+Perumahan Wonorejo Indah	Jalan Raya Wonorejo, Surabaya	-7.31160	112.79269	6	
+Griya Galaxy	510, Surabaya	-7.30966	112.79276	6	
+Ykp Pandugo 2 Blok O No. 3	Jl. Pandugo Timur XIII, Surabaya	-7.31761	112.78865	6	
+Sekolah Tinggi Ilmu Kesehatan	Jalan Medokan Semampir Indah 99, Surabaya	-7.30737	112.78837	6	
+Komplek Wonorungkut Utara	Surabaya	-7.31335	112.79578	6	
+Bank Syariah Indonesia KCP Surabaya MERR	Ruko Business Park, Jl. Dr. Ir. H. Soekarno No.6, Surabaya	-7.30366	112.78114	6	
+Kolam Pancing Bumi Gancar	Jl. Wonorejo Selatan No.I, Surabaya	-7.31591	112.79990	6	
+Hutan Amazon	Surabaya	-7.30233	112.78268	6	
+Yayasan kunfayakun	Jalan Raya Pandugo 7, Surabaya	-7.31921	112.79685	6	
+Potong Rambut Hasan (Hasan Haircut)	Jl. Raya Pandugo No.193, Surabaya	-7.31927	112.79637	6	
+Variasi Mobil Autorace	Jalan Taman Wonorejo Permai 2, Surabaya	-7.31432	112.78854	6	
+Perumahan Rungkut Jaya	Wonorejo Rungkut Jaya, Surabaya	-7.31312	112.79535	6	
+Teknisi Listrik Makassar	Surabaya	-7.31483	112.78098	6	
+ROMAN Optik Kacamata - Rungkut Surabaya Periksa Mata Gratis	Komplek Ruko Kendalsari Selatan, Jl. kendal Sari Selatan Kav, Surabaya	-7.31632	112.78384	6	
+Panin Bank	Jl. Sukosemolo, Komplek Ruko Galaxy Bumi Permai Blok I-1 No., Surabaya	-7.30211	112.78597	6	a
+Depot Lezat	Jl. Kendalsari Selatan PCE Rk 22, Surabaya	-7.31425	112.78415	6	f
+Virto Building	Ruko Galaxy Bumi Permai J1/12A, Surabaya	-7.30194	112.78451	6	
+Galvalumart	Ruko Nirwana Executive blok RK 56, Jalan Wonorejo Permai, Su	-7.31337	112.78957	6	
+Kebab Bosman - Medayu	Jl. Raya Pandugo, Surabaya	-7.31886	112.79839	6	f
+Varash Herbal Oil	Nirwana Eksekutif CC 21A Raya, Surabaya	-7.31637	112.79185	6	
+Caya Laboratorium Klinik	Jalan Ir Soekarno 28, Surabaya	-7.30456	112.78107	6	
+Udang Hidup Wonorejo	Jalan Wonorejo Selatan IV C1/32, Surabaya	-7.31699	112.79894	6	
+CK Bandana	Jalan Dr Ir Haji Soekarno 31, Surabaya	-7.30566	112.78112	6	
+tetaclinicsurabaya	Jalan Kertajaya Indah Timur 9, Surabaya	-7.30389	112.78140	6	
+Joika Japanese Cheesecake	Jalan Dr Ir Haji Soekarno 26, Surabaya	-7.31567	112.78091	6	f
+Pecel Jembatan MERR	Jembatan MERR IIC, Surabaya	-7.30990	112.78097	6	f
+Wonorejo Permai Utara BB 569	Surabaya	-7.31560	112.79374	6	
+Kantor Akuntan Publik Habib Basuni dan Rekan	Galaxi Bumi Permai J1 No. 08, Surabaya	-7.30189	112.78483	6	
+Wonorejo selatan 2 /46	Jl. Wonorejo Selatan II No.46, Surabaya	-7.31645	112.79871	6	
+Nirwana Frozen food	Jl. Raya Wonorejo Permai Ruko No.20, Surabaya	-7.31482	112.78986	6	f
+Pesan Kaos Sablon Surabaya	Jalan Medokan Semampir 25, Surabaya	-7.30632	112.79722	6	
+Pesan Kaos Sablon Surabaya	Jalan Medokan Semampir 25, Surabaya	-7.30563	112.79520	6	
+Wonorejo Permai Utara	Jl. Wonorejo Permai Utara V BB 586, Surabaya	-7.31451	112.79226	6	
+Agen_beras_sumber_rejeky	Surabaya	-7.31867	112.78181	6	
+Nirwana Eksekutif	Jl. Wonorejo Permai Utara IV No.49, Surabaya	-7.31376	112.79323	6	
+Kedai Kopi & STMJ Temu Kamu	Jl. H. Ir. Soekarno No.418, Surabaya	-7.31906	112.78119	6	c
+BJA Alat Lab	Jalan Wonorejo Permai Timur VI 6, Surabaya	-7.31728	112.79565	6	
+MamaHamil Butik	Galaxy Bumi Permai Blok i-4 / 02, Jl. Galaxy Klampis Asri Se, Surabaya	-7.30311	112.78669	6	
+Masjid IBROHIM BIN MUHAMMAD	Jalan Semolowaru Bahari, Semolowaru, Surabaya	-7.30331	112.78893	6	m
+Rahmawati Suki & Grill	Jalan Penjaringan 29, Surabaya	-7.31889	112.78287	6	f
+PT. Wijaya Kontruksi Perkasa	Jl. Raya Wonorejo Permai, Surabaya	-7.31452	112.79021	6	
+Renus Global Indonesia	Koala Regency 18, Surabaya	-7.30616	112.79222	6	
+Lapangan Basket Pandugo	Jl. Penjaringan Timur XVI, Surabaya	-7.31687	112.78552	6	
+Pelet Nirwana	Wonorejo permai utara IX/102, Surabaya	-7.31542	112.79408	6	
+HG Bridal	Jl. Wonorejo Permai Utara V No.40, Surabaya	-7.31450	112.79297	6	
+Warung Bu Nyoto	Jalan Baruk Utara XII 9, Surabaya	-7.31441	112.78180	6	f
+Hijup Store Surabaya	Ruko Galaxi Bumi Permai J1 No 31, Surabaya	-7.30177	112.78404	6	
+Galaksi Bumi Permai Blok J No. 20	Galaksi Bumi Permai Blok J, Surabaya	-7.30286	112.78481	6	
+MI Muhammadiyah 27	Jl. Wonorejo Indah Timur No.26, Surabaya	-7.31191	112.79900	6	
+Energy GYM	Jl. Wonorejo Selatan 3/147 Rungkut, Surabaya	-7.31832	112.79940	6	
+Toko Jaya	Nirwana eksekutif, Jl. Raya Wonorejo Permai Blok RK no. 1, Surabaya	-7.31562	112.79002	6	s
+Griya Kencana Asri C4	Jl. Wonorejo Kencana Asri IV, Surabaya	-7.31672	112.79675	6	
+Nirwana Executive	Jl. Wonorejo Permai Selatan X No.238, Surabaya	-7.31589	112.79476	6	
+Masjid Al Ukhuwwah Al Islamiyyah	Jl. Wonorejo Selatan I, Surabaya	-7.31579	112.79812	6	m
+Nasi Tumpeng Surabaya	Surabaya	-7.31983	112.78609	6	f
+Graha Santoso Lapangan Badminton	Surabaya	-7.30949	112.78894	6	
+Kotta.cafe	Jalan Dr Ir Haji Soekarno 470, Surabaya	-7.31627	112.78110	6	c
+Liponsos	Jalan Medokan Semampir Indah, Surabaya	-7.30873	112.79044	6	
+RKM - ruangkopimanual	Ruko Galaxy Bumi Permai 45, Surabaya	-7.30324	112.78452	6	c
+Galaxi Bumi Permai	Jl. Galaxi Bumi Permai blok B5, Surabaya	-7.30179	112.78668	6	
+Rusunawa Wonorejo	Rusunawa Wonorejo WD No.407, Surabaya	-7.30954	112.79076	6	
+Penjahit Surabaya	Perumahan Semampir Praja 60, Surabaya	-7.30787	112.78519	6	
+Triagri Jaya lestari	Jalan Suko Semolo 10, Surabaya	-7.30164	112.78622	6	
+Duta Icetube	Surabaya	-7.31350	112.79781	6	f
+Mayla Salon & Wedding Service	Jalan Penjaringan 27, Surabaya	-7.31902	112.78378	6	
+Mars Wisata Tour and Travel	Jl. Perumahan Semampir Praja II No.62, Surabaya	-7.30773	112.78513	6	
+Soto Daging 213	Jl. Penjaringan Sari, Surabaya	-7.31945	112.78375	6	f
+kopijoss_warungmilenial	Wisma Kedung Asem Indah blok AA no 6, Surabaya	-7.31816	112.78098	6	f
+Makam Islam Medokan Semampir	Jl. Semolo Waru, Surabaya	-7.30372	112.79945	6	
+Meet Garden Cafe & Resto	Jalan Dr Ir Haji Soekarno 307, Surabaya	-7.31919	112.78072	6	f
+Semolowaru Indah 1	Jl. Suko Semolo XI T No.2, RW.07, Surabaya	-7.30126	112.78119	6	
+Semampir Selatan IIA. No. 104	Jl. Semampir Selatan IIA, Surabaya	-7.30873	112.78226	6	
+Taman Pandugo Timur	Jl. Raya Pandugo No.119, Surabaya	-7.31963	112.79481	6	
+Masase Terapi Cedera Olahraga	Jl. Medokan Semampir Indah No.27, Surabaya	-7.30925	112.78351	6	
+CV. mulia makmur	Jalan Wonorejo Selatan 11, Surabaya	-7.31178	112.79607	6	
+Kuburan Kendal sari	Jl. Raya Kendalsari No.2, Surabaya	-7.31299	112.78459	6	
+Jdf Koi Food and Koi	Jalan Baruk Utara I 21, Surabaya	-7.31344	112.78287	6	f
+Energy GYM	Jalan Wonorejo Selatan 3, Surabaya	-7.31187	112.79755	6	
+DAOEN DJATI Culinary	Penjaringan - Rungkut, Surabaya	-7.31922	112.78294	6	f
+Umroh Backpacker Indonesia	Perumahan Rungkut Jaya, Jl. Wonorungkut Utara III No.63, Surabaya	-7.31214	112.79581	6	
+Servis motor 24jam surabaya	Jalan Medokan Semampir 11, Surabaya	-7.30377	112.79353	6	
+Masjid Al Ikhlas	Jl. Semampir Tengah VII A No.20, Surabaya	-7.30822	112.78152	6	m
+Cristina novianti Make up dan hair do	Jalan Medokan Ayu Utara 22, Surabaya	-7.31949	112.79663	6	
+Cakra Express	Jalan Wonorejo Selatan 17, Surabaya	-7.30844	112.79815	6	
+Jawa Tour and Travel	Jl. Penjaringan No.12 A, Surabaya	-7.31995	112.78275	6	
+Medikids Surabaya	Jalan Dr Ir Haji Soekarno 3, Surabaya	-7.30281	112.78123	6	h
+Masjid siti amari anas	Jl. Wonorejo Sel. IV No.142, Surabaya	-7.31541	112.79942	6	m
+Penjaringan	Jalan Penjaringan IV 2, Surabaya	-7.31790	112.78364	6	
+Fancy Hello Kitty	RUKO MERR BOULEVARD RAYA PANDUGO B19 SURABAYA	-7.31336	112.78241	6	
+Al Dawood Barokah Utama - Surabaya	Semampir Selatan IIA/69 RT 005 RW 007 Kel. Medokan Semampir , Surabaya	-7.30922	112.78146	6	
+Lap Badminton Graha Santoso	Surabaya	-7.30933	112.78898	6	
+Bengkel motor xtra 37	Jalan Wonorejo Selatan 1, Surabaya	-7.31561	112.79777	6	
+Perum Rungkut Surabaya	Surabaya	-7.31885	112.79688	6	
+Lemon Lime Kitchen Catering	Jl. kendal Sari Selatan No.8, Surabaya	-7.31602	112.78406	6	
+Kampung Hijau Binaan Astra - Keputih Sukolilo	Keputih Tegal Timur Baru, Surabaya	-7.31313	112.78600	5	
+Nirwana Motor	Perum Nirwana Executive, Jl. Wonorejo Permai V No.2, Surabaya	-7.31502	112.78849	5	
+Devdan Culinary	Ruko Galaxy Bumi Permai J1/3A, Surabaya	-7.30202	112.78523	5	
+Omah Plafon PVC Surabaya	Surabaya	-7.31917	112.78235	5	
+PT Galvalindo Utama Mandiri	Ruko Nirwana Eksekutif Blok RK 56, Jl. Wonorejo Permai, Surabaya	-7.31341	112.78963	5	
+Esa Sarana Anugrah	Jalan Graha Santoso Regency E 17, Surabaya	-7.31043	112.78992	5	
+Penerbit Buku Loka Media Surabaya	Jalan Baruk Tengah X 4b, Surabaya	-7.31520	112.78181	5	
+Dapur Bu Tatik Wonorejo	Jalan Wonorejo Indah Gang III 108, Surabaya	-7.31041	112.79762	5	f
+English Club UHW Perbanas Surabaya	Jalan Wonorejo Permai Utara X 16, Surabaya	-7.31521	112.79466	5	
+PT Media Pelopor Indonesia	Jl. Semampir Tengah No.43, Surabaya	-7.30713	112.78168	5	
+Mie Rajawali	Jl. Wonorejo Timur No.38, RT.3/RW.1, Surabaya	-7.31168	112.79575	5	f
+Kado-Ku	pasar rungkut baru, jl. rungkut alang-alang, Surabaya	-7.31885	112.79688	5	
+Superstar Education Surabaya	Dian Istana 12, Surabaya	-7.30823	112.79156	5	
+Rental / Sewa Mobil Surabaya	Jalan Pandugo Baru X 35, Surabaya	-7.31648	112.78413	5	
+Salon professional hair cutting	Ruko Galaxy Bumi Permai G6/6, Surabaya	-7.30143	112.78429	5	
+Taman Mansion Nirwana Eksekutif	Jalan Wonorejo Permai Utara III, Surabaya	-7.31399	112.79059	5	
+Mandarin English Course Surabaya	Jalan Wonorejo Selatan 1, Surabaya	-7.31962	112.79230	5	
+Pusat Kawat Las Surabaya	Jalan Kendal Sari Selatan R36, Surabaya	-7.31493	112.78397	5	
+Masjid Ar Rahman	Jalan Wonorejo Indah Timur III, Surabaya	-7.31183	112.79848	5	m
+Pondok Citra Eksekutif	Perumahan Pondok Citra Eksekutive, Jl. kendal Sari Selatan, Surabaya	-7.31454	112.78407	5	
+Medokan Semampir timur DAM	DAM II, Jl. Medokan Semampir Tim. I, Surabaya	-7.30550	112.79855	5	
+Good coffee for everyone	Jalan Wonorejo Permai Selatan I 78, Surabaya	-7.31641	112.79379	5	c
+Catalunya Surabaya Airsuspension System	Jalan Penjaringan Timur 50, Surabaya	-7.31797	112.78384	5	
+Barokah Frozen Food	Jalan Wonorejo Selatan VI 10, Surabaya	-7.31260	112.79906	5	f
+Sman 1 Gresik	Jl. Arief Rahman Hakim, Surabaya	-7.31519	112.79421	5	
+Magnate.Sub	Jalan Medokan Semampir BII 9, Surabaya	-7.30443	112.79596	5	c
+Cahaya Komputer	Jl. Wonorungkut Utara X/14 , Wonorejo, Kec. Rungkut, Surabay	-7.31408	112.79527	5	
+Rental / Sewa Mobil Surabaya	Jalan Pandugo Baru X 35, Surabaya	-7.31643	112.78802	5	
+Yayasan Nida'ul Fitrah	Ruko Galaxy Bumi Permai, Jl. Arief Rahman Hakim No.20-36 Blo, Surabaya	-7.30184	112.78686	5	
+UNO Label Stiker dan Gelang Pasien	Amerta Residence B/1, Surabaya	-7.31281	112.79620	5	
+Medokan Semampir RW II	Jl. Semolo Waru No.2, Medokan Semampir, Kec. Sukolilo, Surabaya	-7.30474	112.79745	5	
+Bazio Club	Araya, Surabaya	-7.30209	112.78936	5	f
+GKI Galaxi Bumi Permai	Galaxi Bumi Permai F7/3AF, Surabaya	-7.30322	112.78411	5	m
+Masiseo Grill	Jalan Dharmahusada Indah Timur 260, Surabaya	-7.30058	112.78194	5	f
+Nirwana Executive Regency	Wonorejo permai selatan, Surabaya	-7.31173	112.79754	5	
+Panti Asuhan Ora Et Labora	Jalan Wonorejo Permai Selatan IX, Blok CC 105, Surabaya	-7.31675	112.79436	5	
+Play Ground Nirwana Executive	Nirwana Executive, Surabaya	-7.31753	112.79158	5	
+Hayaku Steamboat And Yakiniku	Surabaya	-7.30672	112.78082	5	f
+Pom Bensin SIER	Jalan Raya Rungkut Industri, Surabaya	-7.31296	112.79807	5	g
+Soto Ayam Cak Cholis	Jl. Wonorejo Permai I, Surabaya	-7.31270	112.78949	5	f
+De'Sushi	Lenmarc Mall Lt.2 No. 9, Surabaya	-7.30552	112.79684	5	f
+GalaxyMall	Ir soekarno, Surabaya	-7.30196	112.78133	5	s
+Backry & Mini caffe	Icon 21, Surabaya	-7.31657	112.78598	5	c
+Fakultas Dakwah dan Ilmu Komunikasi UIN Sunan Ampel Surabaya	Surabaya	-7.30787	112.78590	5	
+Kertas Putih Digital Offset	Ruko Galaxy Bumi Permai J1/33, Surabaya	-7.30195	112.78681	5	
+Derry Auto Service	Jl. Raya Kendalsari No.9, Surabaya	-7.31275	112.78606	5	
+VIP Arch and Interior	A No. 26, Jl. Semampir Tengah IV, Surabaya	-7.30845	112.78024	5	
+By Vedlyn Store	no 2/ M32, Jl. Wonorejo Permai Utara V, Surabaya	-7.31472	112.79084	5	
+Perumahan AL Semolowaru Bahari	Surabaya	-7.30384	112.79321	5	
+GOR Graha Sentosa	Jalan Kedung Baruk, Surabaya	-7.31024	112.78982	5	
+Griya Wesi Aji Bayusuta	Jl. Pandugo Baru, Surabaya	-7.31703	112.78661	5	
+Minerhome Computer	Perumahan Wisma Indah, Jl. Wonorejo Asri XI No.K-4A, Surabaya	-7.31514	112.79745	5	
+Masjid Al-Ittihad	Blok K No.1A, Jl. Medokan Semampir, Surabaya	-7.30493	112.79457	5	m
+Agen Wahana Express Pustaka Elba	Jl. Medokan Semampir Indah VII No.6, Surabaya	-7.30709	112.79559	5	
+Saims	Jalan Medokan Semampir Indah 97, Surabaya	-7.30737	112.78837	5	
+Laksmi Islamic Bride	Jalan Galaxi Klampis Asri Selatan II L2/28, Surabaya	-7.30421	112.78323	5	
+MARKAZ catering	JL Baruk Utara 9/ CC45, PONDOK NiRWANA, Rungkut, Surabaya	-7.31473	112.78172	5	
+Teratai Hotel	Jalan Wonorejo 106, Surabaya	-7.30904	112.78828	5	
+Stasi Santo Agustinus	Jalan Arif Rahman Hakim, Surabaya	-7.30069	112.78483	5	m
+Masjid At-Taqwa	Jl. Penjaringan No.17, Surabaya	-7.31958	112.78256	5	m
+RMOL Jatim	Jalan Semolowaru Timur II 83, Surabaya	-7.30460	112.78172	5	
+Pusat Pembinaan Pelatihan K3	Jalan Raya Kendalsari 53, Surabaya	-7.31321	112.78606	5	
+Selis center	Jalan Dr Ir Haji Soekarno 29, Surabaya	-7.31627	112.78110	5	
+Ondine corporation	Jalan Medayu Utara III 24, Surabaya	-7.31982	112.79852	5	
+DNA Autogarage	Surabaya	-7.31158	112.79433	5	
+Duta Mall Banjarmasin	Jalan Ahmad Yani, Sungai Baru, Banjarmasin Tengah, Surabaya	-7.31894	112.78463	5	s
+AHASS Sumber Sari Bengkel Motor Honda	Surabaya	-7.31944	112.78115	5	
+citraland	Surabaya	-7.30345	112.78059	5	
+Toko Noer Raya	Jl. Dr. Ir. H. Soekarno No.31, Surabaya	-7.30684	112.78077	5	
+Rizky Aluminium	Jl. Penjaringan Tim. No.40D, Surabaya	-7.31775	112.78391	5	
+Masjid Baiturrohman Wit	Surabaya	-7.31200	112.79890	5	m
+Rumah Ultea	Jl. Pandugo Baru XIII No.R-41, Surabaya	-7.31849	112.78776	5	
+akimurah.com	Jl. Wonorejo Selatan I / 157A, Surabaya	-7.31577	112.79816	5	
+CMC Church Yakaya	Yakaya, Surabaya	-7.31678	112.78072	5	m
+Gila Njajan Surabaya	Jl.Endrosono 6 no 14, Surabaya	-7.31785	112.79639	5	f
+Masjid Abdus Salam	Surabaya	-7.30869	112.78612	5	m
+Importir Thin Client & Mini PC Indonesia	Milo Point Permata 05, Jalan Jemur Andayani 71, Surabaya	-7.30862	112.78104	5	
+ULTEA	Jalan Pandugo Baru XIII 42, Surabaya	-7.31850	112.78796	5	f
+TPQ Baitul Jabbar	Semolowaru Indah I Jl. Suko Semolo XIII, Surabaya	-7.30406	112.78004	5	m
+Let's Go Tour and Travel	Jl. Pegangsaan Dua Kelapa Gading, Surabaya	-7.31442	112.78918	5	
+Masjid Nurul Hikam	Jalan Wonorejo Permai Timur X, Surabaya	-7.31636	112.79644	5	m
+Teh Bajakah Asli, WA. 0813 5858 9169	Jalan Medokan Semampir Indah Gang IV Nomor 7 RT 04/RW 08, Me	-7.30743	112.78944	5	
+Nirwana Eksekutif CC 322	Perum. Nirwana Eksekutif, Jl. Wonorejo Permai Selatan VIII B, Surabaya	-7.31837	112.79143	5	
+Nirwana Digital Print Copy Scan	Surabaya	-7.31312	112.78574	5	s
+JavaGorca	Surabaya Sukolilo	-7.30011	112.78506	5	
+Nicky Ice Poeter & Ice Cream	Jl. Raya Pandugo Gg. X No.10 Blk Z, Surabaya	-7.31638	112.78825	5	f
+CS Beauty Centre	Jl. Baruk Utara XI No.13, Surabaya	-7.31390	112.78136	5	
+Unionlabs.id	Jalan Raya Kendalsari 1, Surabaya	-7.31072	112.78532	5	
+PIA Suroboyo	Jalan Raya Pandugo 19, Surabaya	-7.31919	112.79742	5	f
+Pusat Piala	Jalan Semolowaru Indah II 13, Surabaya	-7.30242	112.78244	5	
+Wisata Semanggi	jalan Raya WonorejoTimur Rungkut Surabaya	-7.31181	112.79218	5	
+Giant Rafindo Rent Car/Bus or Elf and Tour Service Surabaya&Sidoarjo	Jalan Wonorejo Selatan 17, Surabaya	-7.31896	112.79788	5	
+Bratang Grosir CCTV	Jalan Baruk Tengah X CC/56, Surabaya	-7.31499	112.78222	5	
+GOR Badminton WKAI	Rungkut, Surabaya	-7.31892	112.78197	5	
+Kenzo Towing Service Surabaya	Jalan Penjaringan Palem Indah VI 757, Surabaya	-7.31445	112.78574	5	
+Jogging Track Puri Galaxy	Puri Sukolilo Timur Raya, Surabaya	-7.30047	112.79221	5	
+Oasis Of Life	Ruko Panjang Jiwo, Surabaya	-7.31304	112.78659	5	m
+Restaurant mutiara	Manyar kertoarjo, Surabaya	-7.30488	112.79774	5	f
+Gekari Anggur Baru	Raya Sukosemolowaru 198 Blok i1 29, Surabaya	-7.30246	112.78716	5	m
+Kuli bangunan	Gang Wonorejo Tanghis 23, Surabaya	-7.30981	112.79816	5	
+Aqiqah Fithrah	Jl. Galaxi Bumi Permai No.G6, RW.16, Surabaya	-7.30186	112.78693	5	f
+Fritten	Ruko Central Business Park No. 8, Jl. Dr. Ir. H. Soekarno ME, Surabaya	-7.30791	112.78040	5	f
+Hari Kuncoro Nugraha - AXA Financial Indonesia	Jalan Embong Malang 3, Surabaya	-7.31159	112.78170	5	
+Pwo Studios	Jalan Penjaringan 31, Surabaya	-7.31846	112.78316	5	
+toko_obat_jian_an_tang	Jalan Dr Ir Haji Soekarno 16, Surabaya	-7.31439	112.78181	5	
+Kedai Mora Moro	Jalan Pandugo 151B, Surabaya	-7.31989	112.79464	5	c
+LỘC ThÀNh Group	Jalan Wonorejo Kencana Asri II B/1, Surabaya	-7.31674	112.79762	5	
+Tanah Murah ( Mujur Makmur )	Jalan Penjaringan 28, Surabaya	-7.31797	112.78384	5	
+Bad Boys Burger id	Jalan Wonorejo 112, Surabaya	-7.30987	112.78542	5	f
+Livana	Jalan Perum Pondok Nirwana CC No.39, Surabaya	-7.31472	112.78133	5	f
+PT HM Sampoerna, Rungkut - CA	Rungkut, Surabaya	-7.30911	112.79784	5	
+PT Vega Adhi Tama	Jalan Wonorejo Permai Utara VII 500, Surabaya	-7.31542	112.79408	5	
+Travel Umroh Sidoarjo	Jalan Raya Sukosemolo 60, Surabaya	-7.30091	112.78107	5	
+Minibrown_sby	Jalan Dr Ir Haji Soekarno 28, Surabaya	-7.31497	112.78098	5	f
+Raddin Wedding	Jalan Pandugo 50, Surabaya	-7.31838	112.78063	5	
+Surabaya Boxing	Jalan Wonorejo Selatan 4 130, Surabaya	-7.31644	112.79913	5	
+Broadband Learning Center Rusunawa Penjaringan Sari 3	Surabaya	-7.31706	112.78445	5	
+Dinas Sosial Kampung Anak Negeri Wonorejo	Jalan Wonorejo 112, Surabaya	-7.30987	112.78542	5	
+Pasar Klampis	Perempatan Klampis, Surabaya	-7.30238	112.78994	5	
+Lapangan Tenis AL semolobahari	Jl. Semolowaru Bahari, Surabaya	-7.30262	112.78809	5	
+SPMAA Surabaya Wonorejo	Rusunawa Wonorejo, Blok WB 201, Surabaya	-7.30972	112.79071	5	
+PT Andhara Karya Global Surabaya	Jl. Wonorejo Selatan, Surabaya	-7.31426	112.79946	5	
+Fast Creative Corporation	Jalan Semampir Tengah III 28, Surabaya	-7.30381	112.78210	5	
+Puskesmas Pembantu Pustu Penjaringan Sari	Jl. Wisma Medokan Selatan No.17 Blok X, Surabaya	-7.31797	112.78834	5	
+Kafe Kawok	Jl. Kendalsari Gg. I No.38, Surabaya	-7.31203	112.78700	5	c
+Truck Muatan Balen Jawa Bali	Jalan Wonorejo Selatan II 209, Surabaya	-7.31589	112.79852	5	
+PT. Amerta Dirja Putra	Jl. Raya Pandugo No.210, Surabaya	-7.31911	112.79742	5	
+Lia Afif Fashion Designer Boutique	Galaxy Bumi Permai No.H4 No 6, Surabaya	-7.30019	112.78384	5	
+Mie Mangkok	Jalan Pandugo Baru V E/18, Surabaya	-7.31927	112.78725	5	f
+Pondok Citra Eksekutif Blok C No 8	Surabaya	-7.31606	112.78333	5	
+Humas Smaitaluswahsurabaya	Jalan Medokan Semampir Indah 127, Surabaya	-7.30721	112.79322	5	
+Kumon Nirwana Eksekutif	Jl. Wonorejo Permai No.30 Blok RK No, Surabaya	-7.31442	112.78982	4	
+Langgeng Makmur Aluminium	Jalan Wonorejo Indah Timur IV 187, Surabaya	-7.30985	112.79913	4	
+Nasi Campur Kertajaya Indah, Cab Kendal Sari (Wonorejo/Nirwana)	Blok Jalan Raya Kendalsari Blok RK No.88, Surabaya	-7.31287	112.78864	4	f
+Musholla Al Hikmah	Jl. Wisma Kedung Asem Indah Tahap II Blok GG-15, Surabaya	-7.31900	112.78259	4	m
+Kantor Kelurahan Bungursari	Jalan Raya Wonorejo 1, Surabaya	-7.31007	112.78981	4	
+Kantor Kelurahan Bungursari	Jalan Raya Medayu Utara 1C, Surabaya	-7.31883	112.79916	4	
+Warkop Damai	Jl. Wonorejo Selatan No.4, Surabaya	-7.31254	112.79763	4	c
+Rahasia Art Space and Eatery	Rahasia Art Space & Collective, Perum YKP I Jl. Pandugo Tim., Surabaya	-7.31793	112.78566	4	c
+AP . Auto Garage	Wiskai 2, Jl. Wisma Kedung Asem Indah II blok dd 1, Surabaya	-7.31790	112.78156	4	
+Mumtazah Moslem Shop	No. 32 Ruko Central Business Park Jalan Dokter Ir. Haji Soek	-7.30441	112.78099	4	
+Seafood AMEN	Ruko Central Business Park, Jl. Dr. Ir. H. Soekarno No.30 No, Surabaya	-7.30433	112.78110	4	f
+Perempatan Semolowaru	Jl. Semolowaru Timur No.32, RT.006/RW.11, Surabaya	-7.30122	112.78170	4	
+costa_marble	Jalan Blok F-F1, Surabaya	-7.30215	112.78687	4	
+Mentari Camp	Jalan Medokan Semampir Indah VIII 1, Surabaya	-7.30693	112.79593	4	
+Playgroup & TK Bahtera Kasih Bunda	Jalan Wonorejo Permai Selatan III Bl CC/253, Surabaya	-7.31727	112.79288	4	
+Nasi Goreng Sodara	Jl. Raya Medayu Utara No.22, Surabaya	-7.31867	112.79888	4	f
+Stikes Surabaya	Jalan Medokan Semampir Indah V 27, Surabaya	-7.30704	112.79456	4	
+MARKAZ cleaning	JL Baruk Utara 9/ CC45, Surabaya	-7.31471	112.78226	4	
+INGAT Safety INGAT IPSI	Jalan Raya Kendalsari 53, Surabaya	-7.31321	112.78606	4	
+Warkop Cak Salim	Jalan Wonorejo Rungkut Utara II, Surabaya	-7.31179	112.79559	4	c
+Software Sekolah	YKP Pandugo II No.1 Blok P, Surabaya	-7.31730	112.78887	4	
+Microbiology Laboratory, Biologi ITS surabaya	Surabaya	-7.31862	112.78897	4	
+Tower A Gunawangsa MERR	Jl. Raya Kedung Baruk, Surabaya	-7.31170	112.78181	4	
+ASBKI Surabaya	Jalan Baruk Utara XIII 63, Surabaya	-7.31348	112.78198	4	
+Semampir Praja 68 Surabaya	Jl. Perumahan Semampir Praja No.68, Surabaya	-7.30773	112.78497	4	
+Indofrozen Food	Wisma Indah Wonorejo Asri 8, Surabaya	-7.31836	112.79704	4	
+Pos 3 Wonorejo Permai Selatan	Jl. Wonorejo Permai Selatan VII, Surabaya	-7.31907	112.79510	4	
+Depot Uenakk	Pondok Tanjung Permai II Jl. Wonorejo Asri No.5 Blok C, Surabaya	-7.31354	112.79688	4	f
+Shika-B Dental Boutique	Jl. Semolowaru Timur II No.83, Surabaya	-7.30434	112.78166	4	h
+Bubur Kacang Hijau + Ketan Hitam	Jalan Wonorejo Selatan 10, Surabaya	-7.31180	112.79651	4	f
+Intan Husada Apotik	Jalan Perum Galaxy Bumi Permai, Perum Galaxy Bumi Permai Bl , Surabaya	-7.30488	112.78362	4	
+JCK Enterprise	Jl. Griya Wonorejo III No.530, Surabaya	-7.30963	112.79227	4	
+Ayam Bakar Paklek Pondra	Jl. Dr. Ir. H. Soekarno No.376, Surabaya	-7.31892	112.78069	4	f
+PAUD Aisyiyah Rungkut	Kav, Jl. Wonorejo Timur No.21, Surabaya	-7.30834	112.79862	4	
+Bakso & Mie Ayam Pulsa	Jl. Raya Pandugo No.31, Surabaya	-7.31901	112.79755	4	f
+Baruk Utara I ND24	Jl. Baruk Utara I, Surabaya	-7.31261	112.78213	4	
+bengkel om deni debleng	c/21 a, Surabaya	-7.30553	112.79663	4	
+Wisma Indah	Wonorejo Asri III No.1, Surabaya	-7.31868	112.79700	4	
+HAIRU Beauty and Hair Design	Kompl Galaxi Bumi Permai Bl J-7/17, Surabaya	-7.30304	112.78307	4	
+UT Surabaya	Jl. Dr. Ir. H. Soekarno No. 559 MERR Rungkut, Surabaya	-7.31430	112.78111	4	
+Mie Gacoan - Merr	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.31976	112.78115	4	f
+Mall Gresik	Jalan Raya Pandugo 32, Surabaya	-7.31887	112.79726	4	
+Koala Regency	Semolowaru bahari, Surabaya	-7.30626	112.79087	4	
+Bonnepateshop	Ruko Nirwana eksekutif RK-8, Surabaya	-7.31267	112.78956	4	f
+SDN Penjaringan Sari II/608	Jl. Pandugo Baru V, Surabaya	-7.31908	112.78667	4	
+Warung Karyo	Jl. Wonorejo Timur No.120, Surabaya	-7.31046	112.78381	4	f
+Yayasan Sri Satha Sai Humanity Project Indonesia	Ruko Galaxi Bumi Permai, Jl. Sukosemolo, Surabaya	-7.30230	112.78666	4	
+Cak Ji Layangan Dan Benang Murah	Jalan Semampir Tengah 15, Surabaya	-7.30688	112.78124	4	
+Taman Pendidikan Al-Qur'an Fii Sabilillah	Jalan Penjaringan 37 Rt. 03 Rw. 2, Surabaya	-7.31881	112.78364	4	
+deKitchen	Wisma Kedung Asem Indah Blok DD No.4, Surabaya	-7.31808	112.78181	4	f
+Warung Mas Karyo	Kedung Baruk VI 98, Surabaya	-7.31088	112.78179	4	f
+BeeJay Chef	Jalan Baruk Utara X 17, Surabaya	-7.31442	112.78140	4	f
+Smoking Room	Galaxy Mall 2 lt 2, Surabaya	-7.30082	112.78341	4	f
+Dua Putra Auto Repair Shop	Jl. Wonorejo Indah Timur IV No.9, Surabaya	-7.31229	112.79881	4	
+Bravo Security Indonesia	Jalan Medokan Semampir Indah 95,Medokan Semampir,Sukolilo, Surabaya	-7.30784	112.78739	4	
+DetailWorks Surabaya	Jl. Wonorejo Permai Utara V No.568, Surabaya	-7.31643	112.79066	4	
+Taichi N Wingchun	Merr 112, Surabaya	-7.30140	112.78156	4	
+Rozak Audio	Jl. Medokan Semampir No.29 Blk H, RT.004/RW.02, Surabaya	-7.30595	112.79522	4	
+Warkop Mbah Joko	Jl. Semampir Tengah Gg. 9 A, Surabaya	-7.30736	112.78249	4	c
+redi research	Ruko Galaxy Bumi Permai 7F/11, Surabaya	-7.30186	112.78416	4	
+Medokan Semampir timur DAM II tower 4	Jl. Medokan Semampir Tim. II No.28, Surabaya	-7.30620	112.79913	4	
+Ovale laundry rungkut	Jl. Kendalsari Sel. A No.2, Surabaya	-7.31645	112.78386	4	
+New Kids Daily Wear	Pd. Citra Eksekutif No.H-12, Surabaya	-7.31451	112.78407	4	
+ND Kost 1 Kendalsari	Jl. Kendalsari Gg. II Jl. Kendalsari Gg. Masjid No.14, Surabaya	-7.31258	112.78571	4	
+Nirwana's Park	Nirwana Eksekutif, Surabaya	-7.31795	112.79157	4	
+Araya Tahap Satu	Jl. Galaksi Klampis Asri Selatan II No.1, RT.000/RW.00, Surabaya	-7.30121	112.78539	4	
+Vorse Coating & Detailing	Jalan Wonorejo Asri XI 15, Surabaya	-7.31512	112.79752	4	
+Duta Hyundai Surabaya	Jl. Dr. Ir. H. Soekarno No.178, Surabaya	-7.30636	112.78057	4	
+Ina Cookies Surabaya	Jalan Galaxi Klampis Asri Selatan 3A, Surabaya	-7.30419	112.78544	4	f
+Pasar Nol Kilometer	Wisma, Jl. Pandugo Baru Kelurahan, Surabaya	-7.31706	112.78643	4	
+Indomaret	Jalan Nginden Intan 20, Surabaya	-7.31459	112.78986	4	s
+Semolowaru Indah 2 blok Q-26	Jl. Semolowaru Indah II No.26 Blk Q, Surabaya	-7.30460	112.78214	4	
+Wisma Indah L6	Gang Pandugo I 4, Surabaya	-7.31449	112.79730	4	
+Dapur Kos	Wisma Kedung Asem Indah 13, Surabaya	-7.31796	112.78218	4	f
+Bimbingan Olimpiade Fisika	Puri Mas 32M, Surabaya	-7.30359	112.79977	4	
+Pempek Palembang Tjek Entis Pandugo	Jl. Raya Pandugo Depan TK Agripina No.201, Surabaya	-7.31910	112.79679	4	f
+Medokan semampir blok d no 29a	Kutisari, Blk. A, Surabaya	-7.30585	112.79646	4	
+Bakpao Gracio & Pak Mbendhol	Jl. Raya Kendalsari No.55 RK- 55, Surabaya	-7.31309	112.78623	3	f
+Martha Adi Pinasthika	Perum Semolowaru Elok Bl A-B/3,Medokan Semampir,Sukolilo, SU	-7.30151	112.78822	3	
+Indoultimate Store	Jalan Taman Wonorejo Permai 1, Surabaya	-7.31431	112.78854	3	
+Telu	Jl. Wonorejo Selatan No.II, Surabaya	-7.31541	112.79865	3	c
+Presun Indonesia Machinery	Perkantoran, Jl. Wonorejo Selatan No.Blok 3A, Surabaya	-7.31184	112.79771	3	
+Dreamland Photo Project	Araya Resident, Jl. Sukosemolo No.J1-32, Surabaya	-7.30182	112.78400	3	
+Nasi Campur Ayam Khas Bali Bu Dayu	The Amerta Residence Blok D-2, Surabaya	-7.31298	112.79738	3	f
+Distributor Kabizaku	Jl. Semampir Selatan IIA No.118, Surabaya	-7.30825	112.78315	3	
+Rumah Idaman Surabaya	Jalan Baruk Tengah X 3, Surabaya	-7.31504	112.78175	3	
+Bandar Jaya	Surabaya	-7.31866	112.79778	3	
+Schwarz Gadget Surabaya	Gg. Mawar No.2, Surabaya	-7.30844	112.78480	3	
+Kolam renang purimas	Purimas Jl. Tanah Lot C1 No. 3, Jalan Tanah Lot C/1, Surabaya	-7.31923	112.79957	3	
+Roofing Indonesia	Jalan Wonorejo Indah Timur 8 1A, Surabaya	-7.31087	112.79977	3	
+Praktisi Branding UMKM	Jalan Semolowaru Indah II 41, Surabaya	-7.30460	112.78210	3	
+Sejahtera Property	Jl. Wonorejo Indah Timur No.15, Surabaya	-7.31169	112.79806	3	
+CV Rajawali Mandiri Sejahtera	Wisma, Jl. Pandugo Baru VIII No.36 Blk H, Surabaya	-7.31699	112.78683	3	
+PT Suryasoft Konsultama	Galaxy Bumi Permai, Jl. Sukosemolo No.60, Surabaya	-7.30170	112.78345	3	
+YPLB Alpa Kumara Wardhana	Jl. Medokan Semampir Indah No.95, Surabaya	-7.30813	112.78694	3	
+ACDC Bengkel	Jalan Raya Pandugo 2, Surabaya	-7.31990	112.79169	3	
+Cafe Mocca	Jalan Raya Kendalsari 2, Surabaya	-7.31323	112.78365	3	
+AyKitchen	Jl. Wonorejo Sel. IV No.122, Surabaya	-7.31630	112.79916	3	f
+BAKSO NORJO.sentra kuliner wonorejo/kebun bibit2.WONOREJO-RUNGKUT	Jl. Raya Kendalsari, Surabaya	-7.31247	112.78893	3	f
+Elok Toko	Jalan Gejayan 11, Surabaya	-7.30152	112.78823	3	
+Hi-Music (Go-Music) Indonesia (East Surabaya)	Jl. Penjaringan Palem Indah III No.357, Surabaya	-7.31474	112.78492	3	
+vKios	Jalan Baruk Tengah X 38, Surabaya	-7.31526	112.78226	3	
+Klub Keluarga Bugar	Jl. Raya Wonorejo No.36, Surabaya	-7.31169	112.79462	3	
+Fafifa Adv	Jalan Wonorejo Selatan Baru 36a, Surabaya	-7.31168	112.79590	3	
+In Promo Corp	Jl. Pandugo Tim. VI No.28, Surabaya	-7.31859	112.79004	3	
+AutoKirim	Semampir Selatan 3A No 63, Kel. Medokan Semampir, Kec. Sukol	-7.30935	112.78091	3	
+Golden Senior Club	Jalan Medokan Semampir 27, Surabaya	-7.30751	112.79446	3	
+Nirwana Offset	Executive RK 45, Jl. Raya Wonorejo Permai Ruko Nirwana Regen, Surabaya	-7.31376	112.78974	3	
+Gelato by Massimo - Ir. Soekarno	Jl. Dr. Ir. H. Soekarno No.30, Surabaya	-7.30498	112.78097	3	f
+dr. Felmy	Perumahan Griya galaxy 612, Surabaya	-7.30822	112.79388	3	h
+Griya Airlangga C19	Jl. Wonorejo Selatan, Surabaya	-7.31522	112.79772	3	
+Shinesole.co	Wisma Kedung Asem Indah 2, Surabaya	-7.31849	112.78181	3	
+Ummaira Abaya	Jl. Wonorungkut Utara X No.28, Wonorejo, Kec. Rungkut, Surabaya	-7.31395	112.79600	3	
+Omah Kue	Jl. Wonorejo Sel. IV No.Kav. 126, Surabaya	-7.31697	112.79905	3	f
+Rayya Bf	Perum YKP Pandugo 2, Jl. Pandugo Timur XIII No.23, Surabaya	-7.31950	112.78883	3	
+Pusat mainan jaman dulu	Jalan Blok B 16, Surabaya	-7.31715	112.78679	3	
+Amboyna	Jl. Wonorejo Selatan No.kav.9, Surabaya	-7.31519	112.79775	3	
+Triagri Jaya Abadi. PT	Jalan Suko Semolo 63, Galaxi Bumi Permai Blok G6 No. 11, Surabaya	-7.30124	112.78291	3	
+Marvin Photography	Jalan pandugo raya No.178, Surabaya	-7.31939	112.79642	3	
+Citra Buana Mandiri	Jalan Penjaringan Asri VI Bl F/45, Surabaya	-7.31834	112.78300	3	
+Arya Putra Motor	Jalan Raya Insinyur Soekarno, Indonesia, Surabaya	-7.30368	112.78178	3	
+Pusat Sertifikasi K3 Surabaya	Jalan Raya Kendalsari 53, Surabaya	-7.31312	112.78600	3	
+Muryadi Warkop	Jl. Raya Kendalsari, Surabaya	-7.31313	112.78708	3	c
+Tiki	Jalan Dukuh Kupang, Surabaya	-7.30122	112.78130	3	
+Saha Garment	JL. Raya Wonorejo Permai Selatan, Surabaya	-7.31599	112.79205	3	
+Dapur Pojok	Jalan Brigadir Jenderal Slamet Riyadi 273, Surabaya	-7.31461	112.79693	3	f
+D3 Sistem Informasi Universitas Dinamika	Jl. Raya Kedung Baruk No.98, Surabaya	-7.31180	112.78224	3	
+Wajah Karikatur	Medokan Semampir Indah IV No.1, RT.004/RW.01, Surabaya	-7.30709	112.79418	3	
+Tidex Titan Persada. PT	Jl. Wonorejo Permai Selatan IV No.278-CC, Surabaya	-7.31791	112.79286	3	
+Bengkel Derry Auto Serevice	Jalan Kendal Sari 8, Surabaya	-7.31259	112.78603	3	
+Warung Sabila	Jl. Semampir Tengah No.24, Surabaya	-7.30727	112.78091	3	f
+Draps Group	Jl. Wonorejo Selatan No.4, Surabaya	-7.31250	112.79770	3	
+Cahaya Baja Timur Cemerlang	Ruko Galaxy Bumi Permai Blok I-1 No. 17, JL. Sukosemolo, No., Surabaya	-7.30226	112.78651	3	
+DCBA Fire & Safety Training	Jalan Raya Kendalsari 53, Surabaya	-7.31306	112.78648	3	
+Dalton Music Studio	No Jl. Wonorejo Selatan No.kav 7, Surabaya	-7.31388	112.79774	3	
+Dunia Taxi | Surabaya	Perum Puri Widya Kencana, Blok K-2/16, Surabaya	-7.30551	112.79684	3	
+RRA Ecobag	Jl. Raya Medayu Utara Gg. 1 A No.10, Surabaya	-7.31990	112.79784	3	
+Custom komunitas	Wisma Kedung Asem Indah 20, Surabaya	-7.31802	112.78156	3	
+PT. BCM	Jalan Wonorejo Permai Selatan I 7, Surabaya	-7.31290	112.79835	3	
+PT. BCM	Jalan Wonorejo Permai Selatan I 7, Surabaya	-7.31807	112.79167	3	
+Bengkel kawan kita alminium	Jalan Kendal Sari Gang I 31K, Surabaya	-7.31188	112.78674	3	
+Edward Tan	Jalan Baruk Tengah I 35, Surabaya	-7.31503	112.78168	3	
+Pick Park	Penjaringan Sari Pandugo, Surabaya	-7.31783	112.78367	3	
+Snack Corner	Jl. Pandugo Baru VII F No.6, Surabaya	-7.31840	112.78683	3	f
+Bye bye nyetot 'Nyeri Otot'	Jalan Wonorejo Selatan iv/42, Surabaya	-7.31175	112.79498	3	
+Bramasta Digital Marketing Agency	Bale Hinggil Tower, Jl. Dr. Ir. H. Soekarno Jl. Medokan Sema, Surabaya	-7.30760	112.79712	3	
+PT Guna Jasa Mitra Teknik	Nirwana Executive BB359a, Jl. Wonorejo Permai Utara V No.2, Surabaya	-7.31486	112.79075	3	
+Garda Pangan Office	Jl. Semolowaru Indah I No J4, Surabaya	-7.30156	112.78115	3	f
+Rumah sehat oxy	Jl. Galaxi Klampis Asri Selatan XVI No.27 Blk K1, Surabaya	-7.30419	112.78619	3	f
+Groovy Reflexology	Ruko Central Bussiness Park, Jl. Dr. Ir. H. Soekarno, Surabaya	-7.30389	112.78117	3	
+Ronday Mamaku	Jl. Galaxi Klampis Asri Selatan VII, Surabaya	-7.30396	112.78427	3	f
+AHASS 13568 Sumber Sari	Jl. Dr. Ir. H. Soekarno No.435, Surabaya	-7.31930	112.78122	3	
+Nathania Snack House	Surabaya	-7.31268	112.79757	3	f
+Desain Interior AP GLOBAL SOLUSINDO	Thec Green Leaf Regency I/14, Surabaya	-7.31859	112.78828	3	
+UD.Dwi Logam	Jl. Wonorejo Selatan Baru No.7A, Surabaya	-7.31332	112.79830	3	
+Ayam Amertha	Jalan Wonorejo Selatan 7, Surabaya	-7.31415	112.79778	3	f
+Haka MERR Surabaya	Jl. Dr. Ir. H. Soekarno No. 285, Kedung Baruk, Kec. Rungkut,	-7.31893	112.78072	3	
+Power Station Nusantara	Ruko Galaxy Bumi Permai J/1, Surabaya	-7.30204	112.78522	3	
+Nasi goreng Pak Nur	Jl. Medokan Semampir Blok K No.12, RT.005/RW.02, Surabaya	-7.30551	112.79470	3	f
+Kedai online kang salim (salimie)	Jl Semampir Selatan VI A-B No.11 B, Surabaya	-7.30727	112.78634	3	f
+Kamikawa Tour and Travel	PTC Supermall Lt LG B5/49, Surabaya	-7.30091	112.78072	3	
+Ayam Bakar "Bu Nani"	Gang Salak 27, Surabaya	-7.30790	112.78329	3	f
+Ishoku,s Bakery	Jl. Pandugo Tim. XIV No.4 Blok M No, Surabaya	-7.31833	112.78932	3	f
+Ruang Dosen Stikom Surabaya	Stikom Surabaya	-7.31184	112.78150	3	
+Blondies Ofc	Jalan Medokan Keputih 2, Surabaya	-7.30476	112.79935	3	s

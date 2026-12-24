@@ -1,0 +1,6 @@
+Same Hotel	Jl. Patimura No.19, Malang Kota	-7.97249	112.63371	9	
+Same Hotel	Jl. Randu Blatung, RT.01/RW.01, Blora	-7.15742	111.55173	9	
+Same Hotel Cepu	Jl.Cepu-Randublatung, Ds. Mernung, Kec. Cepu	-7.19024	111.42509	9	
+Seblak & Aneka Bakaran Kedai Samer	Jalan Cindelaras, Kecamatan Sukun	-7.98731	112.59856	7	f
+Kedai Samer	Jalan Cindelaras, Kecamatan Sukun	-7.98725	112.59840	7	f
+Perumnas Samesta Kalipuro Asri Banyuwangi	Jalan raya durian, Banyuwangi	-8.17620	114.35506	6	

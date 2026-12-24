@@ -1,0 +1,47 @@
+Afrida Jaya Motor	Jl. Singajaya, RT.04/RW.02, Blitar	-8.12277	112.25723	9	
+Madu An-Nikmah Blitar	Jeblog, talun, blitar	-8.12012	112.25887	9	f
+Warung Siwalan	Jalan raya sambong, Blitar	-8.12669	112.24308	9	f
+Kantor Desa Tumpang	Jl. Singajaya, Blitar	-8.12407	112.25273	9	
+SPBU Sawentar	Jl. Irian No.25, Blitar	-8.12689	112.24075	9	g
+Masjid Jami' Baitul Ma'mur	Jl. Masjid Baitul Ma'mur Tritihrejo 01/07 Desa Tumpang Kecam, Blitar Kabupaten	-8.13068	112.24683	9	m
+PP Al-Falah Jeblog	Dsn Pundensari, RT.04/RW.01, Blitar	-8.12439	112.25803	9	
+Bengkel Sugeng Mulya	Bendilnongko RT.01/RW.03, Blitar	-8.12003	112.24767	9	
+Perumahan BMW Emerald Blitar	Desa Jeblog, Kecamatan Talun, Kabupaten Blitar	-8.12781	112.25942	8	
+Pandu Galvalum	Jl. Irian, Centang, Sawentar, Kec. Kanigoro, Kabubaten Blita	-8.12650	112.24311	8	
+Bakso Kerucut	Jl. Singajaya, RT.04/RW.04, Blitar	-8.12397	112.25236	8	f
+Aura Fashion	Jl. Irian, RT.01/RW.16, Blitar	-8.12730	112.24004	8	
+Baqii Collection	Jl. Randu Gede RT. 02/RW. 04 Gendilputih, Blitar	-8.12241	112.24958	8	
+Wina Nana	dsn.sumber asri rt.02/04 ds jeblog, Blitar	-8.12295	112.25674	7	
+Warung Mbah Masini	Desa Tumpang, Kecamatan Talun, RT.04/RW.04, Kabupaten Blitar	-8.12502	112.24837	7	f
+Kopi Angon Tumpang	Jalan Proyek Wlingi Raya 03/05, Blitar	-8.12665	112.25011	7	f
+AN Audio & Lighting Blitar	Jl. Raden Hadi Kusuma No.RT 04, RW.06, Munggalan, Karangsono, Blitar Kabupaten	-8.12685	112.24183	7	
+Aditya mebel	dsn.sumber asri rt.02/04 ds jeblog, Blitar	-8.12295	112.25674	7	
+Kali Lodeng	Blitar	-8.13139	112.24334	7	
+Kali Ganggang (vattendrag i Indonesien, lat -8,14, long 112,25)	Blitar Kabupaten	-8.13861	112.25417	7	
+Bakso Anyar Sambong Pangeran Gunung	Jl. Irian, RT.01/RW.16, Blitar	-8.12673	112.24285	7	f
+MTsN 2 Blitar	Jl. Singajaya No.33, Blitar	-8.12404	112.25392	6	
+Kanigoro paradise cafe	Blitar	-8.12691	112.24184	6	f
+Banakita	Jl. Masjid, Blitar	-8.13100	112.24607	6	f
+Suplier Benih Padi Unggul Blitar	Jalan Talun 7, Blitar	-8.13311	112.24429	6	
+Kedai 36 Blitar	Jalan Masgapur, Blitar	-8.12685	112.24183	5	
+MI Al Hikmah Tulungrejo	Tulungrejo Jabung Talun, Blitar	-8.13900	112.25954	5	
+0 km jeblog talun blitar garis keras	jeblog talun blitar	-8.12229	112.25961	5	c
+0 km jeblog talun blitar garis keras	jeblog talun blitar	-8.12482	112.25385	5	c
+Wisma Ababil	Blitar	-8.12692	112.24184	5	
+SMP Darul Falah Jeblog Talun	Blitar	-8.12394	112.25818	5	
+Madrasah Diniyah Thoriqun Naja	Jl. Randu Gede, Blitar	-8.12412	112.24967	5	
+Masjid Jami' At-Taqwa	Blitar	-8.12493	112.24872	4	m
+SDL Garage	Jl. Kenongo, Blitar	-8.12604	112.25987	4	
+Griya Hijab Naufal	Blitar	-8.12205	112.25969	4	
+Warung Gimpo	Jl. Singajaya, Blitar	-8.12230	112.25890	4	f
+Salon Romantis	Jl. Singajaya, RT.04/RW.02, Blitar	-8.12294	112.25642	4	
+Warung Kopi Angon	Jl. Proyek Wlingi Raya, Blitar	-8.12608	112.24971	4	c
+Seven Car Wash	Blitar	-8.13140	112.24474	4	
+Penjahit Tintrim Tailor	Jl. Singajaya RT 02 RW 02 Jeblog Talun Jatim, Jl.Menur, Blitar	-8.12271	112.25980	3	
+Silat Sport Center	Blitar Kabupaten	-8.13801	112.25645	3	
+zeroinestuff	jln banjarsari kanigoro blitar	-8.12685	112.24183	3	
+Rizky jati mebel	Blitar	-8.13311	112.24429	3	
+Hanania Store	Jl. Randu Gede, Blitar	-8.12381	112.24975	3	
+Warung Krese	Blitar	-8.12336	112.24978	3	f
+Lapangan Sepakbola Tumpang	Jl. Tumpang, Blitar	-8.12490	112.24576	3	
+Langgar Nurul Amin	Blitar	-8.12833	112.25181	3	m

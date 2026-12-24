@@ -1,0 +1,25 @@
+PHD Nusantara	Jalan Raya Durenan 10, Trenggalek	-8.11238	111.82272	9	f
+PHD	Jalan R A Kartini 286, Gresik	-7.16665	112.64154	9	f
+PHD Mondoroko Singosari	Malang	-7.90559	112.66051	9	f
+PHD Dinoyo	Jalan Mt Haryono 9, Malang	-7.94093	112.60885	9	f
+Pizza Hut Delivery - PHD Indonesia	Jl. Raya Mulyosari No.8 Blok AA, Surabaya	-7.26605	112.79618	9	f
+PHD Nusantara	Jalan Raya Durenan 10, Trenggalek	-8.09824	111.81165	9	f
+PHD	YAKAYA Pasaraya, Lt. 1, Surabaya	-7.33182	112.77520	9	f
+Phd Probolinggo	Jln Soekarno Hatta, Probolinggo	-7.75382	113.20612	8	f
+PHD	Deltasari Indah Blok J an/9, Sidoarjo	-7.36454	112.73359	8	f
+Phd Jombang	Jombang	-7.54206	112.23746	8	f
+PHD Indonesia	Jl. Kedung Doro No.202 A, Surabaya	-7.26689	112.72990	7	f
+PHD	Jalan Galunggung 76, Malang	-7.96711	112.61367	7	f
+PHD (Pizza Hut Delivery)	Jalan Pahlawan No.7, Kecamatan Sidoarjo	-7.44964	112.70749	7	f
+PHD (Pizza Hut Delivery)	Jl. Prapen Raya No. 252B, Surabaya	-7.31371	112.75600	7	f
+PHD (Pizza Hut Delivery)	Jl. Kedungdoro No. 201A, Surabaya	-7.26690	112.72994	7	f
+PHD (Pizza Hut Delivery)	Jl. Dharma Husada No. 115, Surabaya	-7.26602	112.76514	7	f
+PHD Pizza Hut Delivery	Jl. KH Wachid Hasyim No 195-197, Kota Kediri	-7.82460	112.00572	7	f
+PHD Menganti Wiyung	Jalan Menganti 25, Surabaya	-7.31469	112.69971	7	f
+PHD Kalijaten	Sidoarjo	-7.35306	112.69156	7	f
+Phd	Taman Gapura 3, Surabaya	-7.28733	112.65570	7	f
+Phd Sukun	Jalan Supriyadi 31, Malang Kota	-7.99924	112.61864	6	f
+Garasi PO PHD Trans	Nganjuk	-7.57722	112.06140	5	
+PHD Mondoroko Singosari	Jalan Raya Singosari 142, Malang Kabupaten	-7.89628	112.66499	5	f
+Phd Kapas Krampung sur	Jalan Kapas Krampung, Surabaya	-7.25120	112.76783	5	f
+Phd Edu Farm	Trenggalek	-8.12434	111.82298	5	

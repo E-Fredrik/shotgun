@@ -1,0 +1,3 @@
+LBQ Al Furqon	Jalan Perumahan Puri Indah 10, Sidoarjo	-7.36294	112.72285	5	
+LBQ Cahaya Nusantara	Putat Selatan RT.12/RW.01 Tanggulangin, Sidoarjo	-7.50601	112.72569	5	
+TPQ & LBQ Cahaya Nusantara	Sidoarjo	-7.50384	112.73190	5	

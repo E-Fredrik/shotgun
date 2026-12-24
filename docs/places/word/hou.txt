@@ -1,0 +1,968 @@
+Pinky Guest House Batu	Jalan Samadi 3 no. 97, Batu	-7.86738	112.51340	9	
+Putri Utari Guest House	Jl. Raya Sengkaling No.23, Malang Kabupaten	-7.91652	112.58755	9	
+Sweet Garden Boutique Guest House	Jl. Retawu No.6, Malang Kota	-7.97099	112.62049	9	
+Ndalem Katong Guest House	Jl. Batoro Katong No.134, Ponorogo	-7.85719	111.48333	9	
+Emas 23 Guest House Syariah	Jl. Emas No.23, Malang Kota	-7.95740	112.64896	9	
+Dedaunan Guest House	Jl. Trunojoyo No.8, Batu	-7.90111	112.55743	9	
+Class Premium Guest House	Jl. Lembah Dieng No.14, Malang Kabupaten	-7.96958	112.60332	9	
+Pana House - Gayung Kebonsari	Jl. Gayung Kebonsari No.61 - 65, Surabaya	-7.32895	112.72304	9	
+Lovender Guest House	Jl. Lamongan No.12, Malang Kota	-7.97080	112.62405	9	
+Nibras House Pati Juwana	Jalan Ki Hajar Dewantara No.57, Pati	-6.70853	111.14103	9	
+Bima Guest House	Jl. Danau Sentani Raya C4/G21, Malang Kota	-7.97521	112.66550	9	
+AMALIA Guest House & Cafe	Jl. Merbabu No. 18 Oro-oro Dowo, Kec. Klojen, Kota Malang, J, Malang Kota	-7.96779	112.62621	9	
+East Java Batik House	Jl. Dukuh Bulak Banteng Tim. No.94, Surabaya	-7.21741	112.76943	9	
+Coffee House And Resto	Jl. YOS Sudarso No.72, Banyuwangi	-8.43677	114.18178	9	c
+Nibras House Kota Madiun Kartoharjo	Ruko Pemkot Madiun, Jl. S. Parman No.49A	-7.62369	111.53328	9	
+Bata Merah Batu - Guest House & Camping Ground	Jl. Mawar Putih, Gunungsari, Kec. Bumiaji, Batu	-7.87202	112.53115	9	
+Mojo Meat House	Jalan Raya Mojo 102, Kediri	-7.88300	111.97102	9	c
+Shakila Guest House	Jl. Arumdalu No.179, Batu	-7.86392	112.50376	9	
+Bataputi Coffee House	Jl. Araya Megah No.9, Malang Kota	-7.94031	112.66422	9	c
+Pesona Guest House	Jl. Prambanan No.73 No. 19, Banyuwangi	-8.21871	114.36501	9	
+Beach House West Bali	Jl. Ikan Paus, Jembrana	-8.26042	114.47756	9	
+Hasanah Guest House Gajayana	Jalan Simpang Gajayana 12, Malang	-7.94582	112.60786	9	
+Griya Samara Guest House (Islami untuk Keluarga Harmonis)	Jl. Sunan Giri No.4, Tuban	-6.89683	112.04579	9	
+Griya Gribig Guest House	Jl. Ki Ageng Gribig No.100, Malang Kota	-7.98038	112.66518	9	
+Enny's Guest House Malang - East Java	Jalan Taman Wilis 1A, Malang	-7.97269	112.61637	9	
+Fendi's Guest House	Jalan Kawi Atas 48, Malang	-7.97489	112.61864	9	
+Guest House Kelud Syariah	Jl. Kelud No.32, Blitar	-8.09698	112.16769	9	
+Curry House	Papaya Fresh Gallery, Jl. Raya Darmo Permai Selatan No.3 Lt , Surabaya	-7.28055	112.68394	9	f
+Hasanah Guest House	Jl. Buring No.09, Malang Kota	-7.97243	112.62711	9	
+Shinta Guest House	Jl. Lasem No.6, Malang Kota	-7.96742	112.62502	9	
+Noura Guest House Syariah	Ruko Taman Niaga, Blk. B No.30-31, Malang Kota	-7.94316	112.62171	9	
+Bambam House Syariah	Jl. Kadaka No.3, Malang	-7.94528	112.61996	9	
+Kedaton House Syariah	Jl. Kolonel Sugiono No.17, Banyuwangi	-8.22597	114.37063	9	
+Nibras House Gununganyar Surabaya	Jalan Dr Ir Haji Soekarno 46, Surabaya	-7.33202	112.78098	9	
+Merbabu Guest House	Jalan Merbabu 26, Malang	-7.96695	112.62609	9	
+Sultan Guest House and Resto	Jalan I Gusti Ngurah Rai 10, Tulungagung	-8.06679	111.90646	9	
+Sate House Bogowonto	Jl. Musi No.37, Surabaya	-7.28739	112.73269	9	f
+Family Guest House	Jl. Gubeng Kertajaya VIII C No.15, Surabaya	-7.28019	112.75826	9	
+Omah Anin Guest House	Perumahan, Beji, Jl. Batu Permai Jalan Cendrawasih Blok A No	-7.88608	112.53065	9	
+Nibras House Gringging	Jln Jawa, Jl. Raya Gringging kidul, RT.04/RW.01, Kediri Kabupaten	-7.74561	111.96178	9	
+Kroesel House Of Coffee	Jl. Krukah Selatan No.52, Surabaya	-7.29442	112.75037	9	c
+Toiwo House	Jl. Candi Telaga Wangi No.49, Malang Kota	-7.94563	112.63604	9	c
+Penginapan Bromo Guest House Kepanjen	Jalan Bromo 51, Malang Kabupaten	-8.12677	112.56477	9	
+Bromo Camp House	Raya Bromo KM 31 Sapikerep Sukapura Dusun Krajan, RT.3/RW.1, Probolinggo	-7.90496	113.04121	9	
+De Laia Guest House	Jalan Pisang Kipas 5, Malang	-7.94364	112.61809	9	
+Wijsoen Coffee House	Jl. M. Thamrin No.69, Ponorogo	-7.86578	111.47296	9	c
+House of Sampoerna	Taman Jl. Sampoerna No.6, Surabaya	-7.23081	112.73424	9	
+Tong Tji Tea House	Tunjungan Plaza, Jl. Basuki Rahmat No.1 2 Lantai 1, Surabaya	-7.26331	112.74049	9	c
+Tlogomas Guest House	Jl. Raya Tlogomas No.22, Malang	-7.93328	112.60358	9	
+Granada Syariah Guest House	Jl. Ade Irma Suryani No.23, Malang Kota	-7.98443	112.62728	9	
+Zenbu House Of Mozaru	Jalan Pakuwon Indah 2, Surabaya	-7.28814	112.67650	9	f
+Amaranta Guest House	Jl. Melati Kavling Atas No.15, Batu	-7.86837	112.50618	9	
+Nine House Kitchen	Jl. Tangkuban Perahu No.9, Malang Kota	-7.97624	112.62564	9	f
+Pancious Pancake House	Ciputra World, Jl. Mayjen Sungkono No.89, Surabaya	-7.29221	112.71918	9	f
+Hibiscus House Bali	Jalan Gillimanuk - Singaraja, Buleleng	-8.14330	114.64974	9	
+Baraka Coffee House	Baraka Coffee House, Malang	-8.00621	112.62769	9	c
+WatuKarung SackStone Guest House	Watukarung, Pacitan	-8.23638	110.97448	9	
+Ebony Guest House	Jl. Gubernur Suryo, Probolinggo	-7.75871	113.20433	9	
+House Of Coffee	Jl. Brigjen Katamso No.24, Banyuwangi	-8.22715	114.36868	9	c
+Kulino House	Jl. Kapten Waroka No.08, Banyuwangi	-8.22442	114.37013	9	f
+Zenbu House of Mozaru	Puro Tanjungan Plaza Surabaya, Jalan Basuki Rahmat 6	-7.26222	112.73823	9	f
+Lily Guest House	Jalan Pasar Besar Square 124, Malang	-7.98766	112.63464	9	
+Palem Asri Guest House	Jl. Gondorejo, Batu	-7.89396	112.53508	9	
+Syariah Guest House	Jalan Perusahaan 6, Malang Kabupaten	-7.91260	112.64253	9	
+Alianda Guest House Syariah	Jl. Ir. Soekarno No.32, Batu	-7.89004	112.54673	9	
+Pondok Asri Family Guest House	Jalan Kalibokor Selatan 108, Surabaya	-7.28728	112.75456	9	
+Manson House	Manson House Jalan Raya Sarangan, Magetan	-7.66438	111.19099	9	
+Ijen Resto and Guest House	jalan Kawaijen 1 RT.02 / RW.04, Banyuwangi	-8.16426	114.25373	9	
+Lumiere Guest House	Jl. Ade Irma Suryani No.9 Blk C-5, Malang Kota	-7.98529	112.63000	9	
+Zavier Guest House	Jl. Imam Bonjol No.19a, Batu	-7.88058	112.53060	9	
+Marry Ind Vila & Guest House Gunung Kawi Malang	Jalan Terusan Wisnu Wardhana 3, Malang	-8.05535	112.50125	9	
+houseofcustomland	Jalan Griya Kebraon Selatan 12, Surabaya	-7.33192	112.70111	9	
+Assalam Town House	Lorong 4, Blora	-7.15766	111.57668	9	
+Albani's Guest House	Jl. Sumatra No.135a, Jember	-8.17072	113.71014	9	
+Aranthera Guest House	Perumahan Green Orchid Resiendce ,Cluster Aranthera F 17, Malang	-7.92941	112.62228	9	
+Angus House	Jl. Mayjen HR. Muhammad No.Kav. 41, Surabaya	-7.28625	112.69817	9	f
+Bodhi Tree House	Jl. Kerang, Banyuwangi	-8.21359	114.38173	9	
+House of Dharmawan	Jalan Sutorejo Utara Baru 25, Surabaya	-7.26538	112.79494	9	
+Mojo Meat House	Jalan Raya Mojo 102, Kediri	-7.87921	111.95718	9	c
+Roemah Djadoel Guest House & Resto	Jalan KH Ahmad Dahlan 4, Jombang	-7.55338	112.23209	9	f
+Michuu Coffee House	Ruko Taman Gapura Jalan Puri Widya Kencana No.K6/11, Surabaya	-7.29303	112.65206	9	c
+House of Mustika Ratu	HOUSE OF MUSTIKA RATU SPA, Mitra Aiko Tower, Jl. Penjawi No., Pati	-6.74355	111.03870	9	
+Fox Steak House and Coffee Shop	Jl. Jaksa Agung Suprapto No.26, Kediri Kota	-7.80649	112.00505	9	f
+Loft Tea House	Jl. Raya Darmo Permai I No.54, Surabaya	-7.28216	112.69561	9	c
+Ritma Guest House Syariah	Jl. KH. Wachid Hasyim No.4, Banyuwangi	-8.21609	114.37053	9	
+The Pavilion Gym and Guest House	Jl. Merpati No.02, RT.03/RW.10, Sragen	-7.42026	111.03835	9	
+Noodle House and Kitchen	Supermal Pakuwon Indah, Surabaya	-7.29050	112.67473	9	f
+Nibras House Warujayeng	Jalan Basuki Rahmat 15, Nganjuk	-7.62632	112.02631	9	
+Tarbantin Dining House	Jl. Wilis No.39A, Malang Kota	-7.97291	112.61646	9	c
+Sachio Coffee House	Jl. Camar IV Perumnas No.1, Blora	-6.96280	111.43060	9	c
+House Of Wok	Level G, East Coast Center, Jl. Raya Laguna KJW Putih Tambak, Surabaya	-7.27691	112.80576	9	f
+TRIJAYA Guest House	TRIJAYA Guest House, Singaraja, Jalan Raya Seririt-Gilimanuk, Buleleng	-8.14560	114.64928	9	
+Cozy Guest House	Jalan TGP 8, Malang Kota	-7.96448	112.62599	9	
+Batu Adem Guest House	Jl. Bromo No.17, Batu	-7.86770	112.52586	9	
+Kara Guest House	Jl. Rokan No.5, Sragen	-7.43048	111.02460	9	
+Angler Guest House	Jalan Simpang Ijen 20, Malang	-7.96344	112.62320	9	
+Mi Casa Guest House	Banyuwangi	-8.19575	114.25591	9	
+Metro House	Jalan Raya Dukuh Kupang Barat 50a, Surabaya	-7.27764	112.70935	9	
+ITNA House	Jalan Raya Kludan No.18, RT.02/RW.02, Kludan, Kabupaten Sidoarjo	-7.49958	112.69810	9	
+Tengger Guest House	Jl. Tengger, Blitar	-8.09377	112.16647	9	
+Bunga Matahari Guest House & Hotel	Jalan Suropati 49, Batu	-7.87422	112.51950	9	
+Teppan House	Pakuwon Mall Lt. 2M - 17 A, Surabaya	-7.28819	112.67660	9	f
+Villa House of Canela Resort	Jalan K.H.Abd.Adzim, Pasuruan	-7.84154	112.81232	9	
+House Music Store	JL Majapahit, No. F-1, Jemberkidul	-8.18734	113.66703	9	
+Unno Guest House	Jalan Dewi Sartika 83, Batu	-7.88288	112.53075	9	
+Pandowo Coffee House	Jl. Lap. No.5, Trenggalek	-8.12081	111.80348	9	c
+The GreenLake Club House	Jalan Wisma Lidah Kulon C6/1, Surabaya	-7.30522	112.66039	9	
+The GreenLake Club House	Jalan Wisma Lidah Kulon C6/1, Surabaya	-7.31077	112.65121	9	
+Soka Guest House	Perum Kendal Asri Jl. Poros Keluruhan Langenharjo, Ngawi	-7.55765	111.29108	9	
+Roots Social House	Jl. Tegalsari No.29 - 31, Surabaya	-7.26593	112.73851	9	
+Armyn Luxury Guest House	Jl. Telomoyo No.22, Malang Kota	-7.97297	112.61802	9	
+Mitra Guest House	EH-6, Jalan Majapahit, Jember	-8.19127	113.66940	9	
+Ratu Boarding House and Homestay	Jl. Bogor No.44, Malang Kota	-7.95807	112.62344	9	
+OCBC Premium Guest House	Jl. Manyar Kertoarjo No.61, Surabaya	-7.27999	112.76938	9	a
+Family Guest House	Jl. Barata Jaya No.48, Surabaya	-7.29903	112.75875	9	
+Dapuria Houseware Ponorogo ( BosKeramik.com )	Jl. Sultan Agung No.67, Ponorogo	-7.86511	111.47488	9	
+Tong Tji Tea House	A&W, Jalan Kawi Raya 24, Malang Kota	-7.97735	112.62343	9	c
+Kismo Coffee House	Jl. Baiduri Sepah No.4, Malang	-7.92978	112.60351	9	c
+Roasterrich Coffee House and Eatery	Jalan Raya Tenggilis.152, B Jl. Raya Tenggilis No.152 B, Surabaya	-7.32046	112.75965	9	c
+d'Java Coffee House	Jl. Pangeran Diponegoro No.78, Tulungagung	-8.06969	111.90162	9	c
+3D Clinic House of Renal	Jl. Bhaskara Sari No.15, Surabaya	-7.26740	112.79728	9	h
+Yagami Ramen House	Jl. Panderman No.03, Malang Kota	-7.97502	112.61964	9	f
+Mapan Guest House	Jl. Samudra No.58, Magetan	-7.66041	111.33803	9	
+New BANDOENG Guest House Syariah	Jl. Bandung No.20, Malang Kota	-7.96146	112.62366	9	
+The Arya Guest House	Banjar Penginuman, Gg 1, 19, Jembrana	-8.17902	114.43748	9	
+Xpresso Coffee House	Jalan Mayor Sujadi 67, Tulungagung	-8.07768	111.92384	9	c
+Exodus House of Printing	Jalan Trunojoyo 17, Mojokerto	-7.45912	112.44110	9	
+Nibras House Gurah	nibras house gurah, Kediri	-7.81611	112.09386	9	
+Fun House Resto	Jl. Maospati - Solo, Sragen	-7.48268	110.92381	9	f
+Hey House Cafe	Jl. Sirsat No.7, Madiun	-7.63467	111.52789	9	c
+PJB Guest House Surabaya	Jalan Raya Jemur Sari 185, Surabaya	-7.31825	112.75010	9	
+Yarn Shop Julia House	Jl. Brigjend Slamet Riadi No.16, Malang Kota	-7.97303	112.62874	9	
+House Of Wok	Jl. Benteng Pancasila No.25, Mojokerto Kota	-7.47141	112.44330	9	f
+Singosari Guest House	Jl. Singosari, Banyuwangi	-8.22663	114.36211	9	
+Housaku	Jalan Taman Gapura 12, Surabaya	-7.29016	112.65495	9	f
+Warung Siji House and Resto	Jl. Danau Kerinci Raya E1 B12, Malang Kota	-7.97722	112.66080	9	f
+Dian Istana Club House	Jalan Raya Dian Istana, Surabaya	-7.30489	112.69402	9	
+Nibras House Talun Kab Blitar	RT.2/RW.1, Blitar	-8.12065	112.27073	9	
+Top Noodle House	Jalan Basuki Rahmat 12, Surabaya	-7.26273	112.73975	9	f
+Tya Family Guest House	Jl. Joyo Agung No.99A, Malang	-7.93850	112.58849	9	
+Mimie Noodle House	Jl. Menuwo No.2, Malang Kota	-7.97966	112.61267	9	f
+House of Hobbit	Jalan Jalak Putih 69, Pejarakan	-8.15668	114.57944	9	
+Pine Tree House Jember	Jember	-8.14895	113.71358	9	
+Bethany House Of Glory	Jl. Diponegoro No.16-20, Sidoarjo	-7.45365	112.71458	9	m
+The GreenLake Club House	Jl. citra Utama Lidah Kulon I C6/1, Surabaya	-7.30959	112.65637	9	
+Kadupul 24 Hours Cozy Cafe	Jl. Anjasmoro No.78, Blitar	-8.09450	112.16517	9	c
+Nibras House	Jl. Raya Kludan No.17, Sidoarjo	-7.49971	112.70107	9	
+Peye Guest House	Jl. Simpang Dieng No.1, Malang Kota	-7.97360	112.61115	9	
+Unnie House Cosmetics	Jalan KH Ahmad Dahlan 18, Jombang	-7.55480	112.23219	9	
+Bels House	Jl. Punden No.19, Madiun	-7.62168	111.48801	9	
+Ejji Coffee House - Kediri	Jl. Imam Bonjol No.356, Kediri Kota	-7.81433	112.02986	9	c
+House Of Research	Jalan Sutorejo Selatan 19, Surabaya	-7.26338	112.78602	9	
+Production House Gethuk Semar	Dusun Gedangan, RT.01/RW.04, Karanganyar	-7.62838	111.08975	9	f
+Nibras House Candirejo Magetan	Magetan	-7.65559	111.31470	9	
+The Peak Guest House	Jalan Perumahan Gunung Batu No.H16, Jember	-8.17756	113.71487	9	
+House of Donatello	Jl. Kawi Atas No.46, Malang Kota	-7.97490	112.61886	9	
+Nibras House	Jl. Supriadi No.30a, Tulungagung	-8.07306	111.90495	9	
+Bethany Church of Indonesia House of Restoration Kediri	Jl. Yos Sudarso No.117-119, Kediri Kota	-7.81816	112.00937	9	m
+Warung Siji House and Resto	Jl. Stadion Barat No.18, Malang Kabupaten	-8.17036	112.69038	9	f
+Istana Garden House Cafe and Resto	Jl. Nakulo, RT.002/RW.005, Blitar	-8.14573	112.14075	9	f
+Griya Shanta Guest House	Perumahan Griya Shanta, Jl. Soekarno Hatta Bl. C No.236, Malang	-7.93963	112.62329	9	
+House of Pet Malang	Bisnis Center, Ruko Soekarno Hatta, Jl. Soekarno Hatta No.Ka, Malang	-7.94284	112.62038	9	
+Tulip Cafe and Guest House	Jl. Hasanudin No.218, Batu	-7.90318	112.55486	9	c
+Kertanegara Premium Guest House	Jl. Semeru No.59, Malang Kota	-7.97282	112.62245	9	
+Isro Guest House Syariah	Jl. Sumedang No. 12, Cepokomulyo, Kepanjen, Malang Kabupaten	-8.13276	112.56842	9	
+Soto House	Jl. Kenjeran No.72D, Surabaya	-7.24174	112.75581	9	f
+House of Wok	Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2 L, Malang Kota	-7.93676	112.65056	9	f
+Nibras House Wage Sidoarjo	Jl. Ratu Ayu No.12-18, Sidoarjo	-7.36875	112.71367	9	
+House Of Donatello	Jl. Trunojoyo No.102, Jember	-8.17533	113.69832	9	
+Guest House Cafe Sawah	Kawasan Cafe Sawah, Desa Wisata, Malang Kabupaten	-7.85460	112.45370	9	
+Sekartaji Cat House	Jl. Pamenang RT 01 RW 01, Pagu	-7.79332	112.08377	9	
+STROLL bake house	Jl. Darmo Indah Tim. I No.6 Blok R, Surabaya	-7.26367	112.68670	9	f
+Nibras House	Jl. Hayam Wuruk, Tuban	-6.90649	112.06498	9	
+B-P House Indonesia	Jalan Ngagel Dadi III A 15, Surabaya	-7.29293	112.74950	9	
+Midas Pancake & Coffee House	Jalan Mojopahit, Mergelo, Kranggan, Mojokerto	-7.47296	112.43226	9	c
+Ejji Coffee House - Malang	Jl. Wuni No.8, Malang Kota	-7.97879	112.61403	9	c
+Lir Ilir Social House	Jl. KH. Wahid Hasyim No.28, Banyuwangi	-8.36311	114.14626	9	f
+Muslim Guest House	Jalan Ir. Soekarno Gg. 4 no. 8, Dadaprejo, Batu	-7.91039	112.58131	9	
+The Club House Restaurant. Lounge. Bar	Jl. Trunojoyo No.99, Batu	-7.86791	112.49898	9	f
+Sate House Bogowonto	Jl. KH Mukmin No.77, Sidoarjo	-7.45974	112.71378	9	f
+Lebak Indah Town House	Jalan Lb. Indah Town House, Surabaya	-7.24222	112.78078	9	
+Nibras House Gurah Kab Kediri	Jl. Pamenang, RT.1/RW.1, Kediri Kabupaten	-7.80548	112.08913	9	
+Nibras House Ponorogo	Jalan Raya Sultan Agung 83, Ponorogo	-7.86475	111.47495	9	
+Teddy House	Galaxy Mall 1, Jl. Dharmahusada No.35-37 Lt 2 No. 210, Surabaya	-7.27616	112.78239	9	
+Graha Prana Kost Exclusive and Guest House	Jl. Sumbawa No.3a, Ponorogo	-7.87078	111.46531	9	
+Nibras House	Jl. Kawi Ruko Mojoroto Indah No.20, Kediri Kota	-7.80884	112.00201	9	
+Nibras House Sumobito Jombang	Jl. Raya Ingas Pendowo, Jombang	-7.51609	112.34181	9	
+Tong Tji Tea House	Jalan Hayam Wuruk, Jember	-8.18459	113.66319	9	c
+Vievie House	Jl. Ade irma Suryani 33 Sumbang Bojonegoro	-7.13079	111.77028	9	
+House of Ikigai Madiun	Jalan Margatama 9c, Madiun	-7.63468	111.54064	9	
+D'Zeera House Laundry	National Rte 3, Pacitan	-8.19595	111.09230	9	
+Nurosoft Consulting | Software House Surabaya | Odoo Partner Indonesia	Jln. Margorejo Indah XV Blok C 814, Surabaya	-7.31620	112.74633	9	
+Asri Aesthetic House	Jl. Karang Asem IV No.119, Surabaya	-7.25051	112.77626	9	h
+GRIYA ASRI - Kost Putra & Guest House	Jalan Sawo Indah 9, Banyuwangi	-8.22578	114.36703	9	
+FIFI House of yoga	Jl. Teluk Kumai Barat No.83, Surabaya	-7.21870	112.73333	9	
+Cinzano Wine Cellar & Beer House	Jalan Darmo Permai III, Surabaya	-7.27714	112.69052	9	
+ananta houseware	Jl. Kutai No.58, Madiun Kota	-7.63116	111.51778	9	
+House of Wok	Jl. Mayjen Sungkono No.89, Surabaya	-7.29249	112.71877	9	f
+Anasun Beauty House	Ruko San Antonio. N1-7, Surabaya	-7.26591	112.80425	9	
+House Of Maulana Everyday	Perumahan Bina Marga Jl. Sentot Prawirodirdjo No.41, Jember	-8.18131	113.68089	9	c
+ABC House Of Beauty	Jl. Dr. Sutomo No.77, Kediri Kabupaten	-7.76641	112.16579	9	
+Club House Istana Dieng	Istana Dieng Club House, Malang	-7.97705	112.60139	9	
+Cahaya Guest House BWI	Jalan Batur 1, Banyuwangi	-8.20414	114.37350	9	c
+Merdeka Guest House Syariah	Depan kantor dinas kominfo, Jl. Merdeka No.28, RT.02/RW.01, Nganjuk	-7.60370	111.90357	9	
+Esther House of Beauty Kediri	Jalan Hayam Wuruk 20F, Kediri	-7.81494	112.01571	9	
+B Syariah Guest House	Jalan Cokrosujono 1, Lumajang	-8.13440	113.22639	9	
+House of Seruni	Jl. Dr. Wahidin No.107, Blitar	-8.08933	112.17052	9	
+House of Ferlia	Jl. Trunojoyo No.65a, Kediri Kota	-7.81702	112.01020	9	
+De'Bronto's Coffee House	Jl. Erlangga No.35, Kediri	-7.81601	112.02221	9	c
+Kimplast.Houseware	Jalan Raya Kemasan 116, Sidoarjo	-7.38276	112.61543	9	
+House of Roman	Jl. Mayjen Sungkono No.46, Surabaya	-7.29213	112.72632	9	
+Elinoki Guest House by OYO Rooms	Surabaya	-7.28732	112.71631	9	
+Socialite beauty house	Safira Garden No.11 ruko A1, Sidoarjo	-7.46235	112.69091	9	
+Lava Guest House	Jl. Kapi Sraba Raya No.13F/26, Malang Kabupaten	-7.96170	112.66495	9	
+Riyadi Guest House	Jl. Panjang Jiwo Permai III / 7, Surabaya	-7.31187	112.76535	9	
+Bukit Darmo Golf Club House	Jl. Bukit Darmo Golf No.2 Blk G, Surabaya	-7.28734	112.68941	9	
+Pizza House	Jl. Cokroaminoto No.2, Blitar Kota	-8.09794	112.16924	9	f
+OYO Flagship 3869 Metro House	Jl. Raya Dukuh Kupang Barat No.50A, Surabaya	-7.27767	112.70936	9	
+Tuan Kazam Barber House	Jl. Dako No.30, Malang Kota	-7.96262	112.60268	9	
+Nibras House Pamekasan	Jalan KH Wahid Hasyim 4, Pamekasan	-7.16489	113.48882	9	
+Klinik Hewan Drh. Firda Vet House Sidoarjo	Jalan Raden Patah 60, Sidoarjo	-7.45728	112.72079	9	
+Djangkrik Guest House	Jl. Wijaya Kusuma No.46, Banyuwangi	-8.20812	114.35115	9	
+Guest House Qudsi	Jl. Gajayana No.575, Malang Kota	-7.94635	112.60905	9	
+Megumi House	Jalan Tunjungan 4, Surabaya	-7.25660	112.73722	9	
+Olivia Steak House	Jl. H. Muslich Blimbing No.03/06, Sukoharjo	-7.61613	110.89244	9	f
+House of Beauty dr. Maulidha	jl.raya Pikatan,wonodadi,blitar (depan balai desa pikatan)	-8.05012	112.00996	9	
+Nathan Cat House Bojonegoro	Jalan Panglima Sudirman 3, Bojonegoro	-7.16251	111.87481	9	
+Nitha Cat House	Jl. Makam Pahlawan No.114, Surabaya	-7.32581	112.79797	9	
+Guest House Syariah Nusaindah 2	Jalan Raya Tlekung 2, Batu	-7.90839	112.53845	9	
+Huang Hou	Jalan Mayjend Sungkono 89, Surabaya	-7.29255	112.71925	9	f
+Tong Tji Tea House - Kediri Town Square	Jl. Hasanudin No.2, Kediri Kota	-7.81240	112.01586	9	f
+Nibras House	Jl. Arif Rahman Hakim Ruko Citra Puri Keniten I No.4, Ponorogo	-7.84093	111.48090	9	
+Eston House	Komplek Permata Indah, Jl. Kepiting, Banyuwangi	-8.23403	114.36311	9	
+Nibras House Blitar	Jl. Urip Sumoharjo No.119, Blitar	-8.08050	112.32478	9	
+Parama Guest House	Jalan Gelatik 18, Batu	-7.82967	112.52406	9	
+Petong Cafe and Art House	jl. petong, Pasuruan	-7.90649	112.84236	9	c
+Pink Purple House	Jl. Sunan Giri No.182, Gresik	-7.17070	112.63244	9	
+Bryan House of Food	Jl. Kutisari Selatan XI No.14, Surabaya	-7.33703	112.74552	9	f
+@housteL Darma-ProboLinggo	Probolinggo	-7.74285	113.21149	9	
+Luméa Beauty House	Jl. Mastrip No.50, Madiun Kota	-7.63211	111.53097	9	
+Helena Guest House	Jl. Muria No.5, Malang Kota	-7.97056	112.62707	9	
+Family Guest House Kupang Baru	Jl. Kupang Baru I No.140, Surabaya	-7.27582	112.69909	9	
+White House Coffee	Jl. Gentengan Barat No.13, Tulungagung	-8.10880	112.00920	9	c
+Safa Guest House	Jl. Danau Tondano Raya No.No No.A14 Blok F4, Malang Kota	-7.97233	112.66270	9	
+Oishii Ne House Of Yakitori	Flormar Pakuwon Mall, Jalan Mayjen Yono Suwoyo 2, Surabaya	-7.28790	112.67603	9	f
+LaSonya House Of Lasagna	Jl. A Yani, Malang Kabupaten	-7.82462	112.71371	9	f
+Ciliwung Guest House Syariah	Jl. Ciliwung No.8, Malang Kota	-7.95263	112.64085	9	
+Nibras House	Jl. Kusuma Bangsa No.15, Blitar	-8.13047	112.21913	9	
+Juwita Guest House	Jl. Patimura Jl. Grand Mandiri Land No.1, Batu	-7.90584	112.55867	9	
+Houten Hand	Jalan Basuki Rahmat 56, Malang Kota	-7.97702	112.62936	9	f
+House of Wok	Jl. Jati Raya No.1, Sidoarjo	-7.44682	112.69850	9	f
+Wonogiri Coffee House	Jl. Nakula III No.3, Wonogiri	-7.80282	110.91844	9	c
+Kase Coffee & Pool House	Jl. Kalimaya No.10, Malang Kota	-7.93375	112.60187	9	c
+Shaeskin Beauty House	Regency, Perum Sakura, Jl. Ketintang Baru Sel. I No.02, Surabaya	-7.32284	112.72655	9	
+Nibras House Canggu	DUSUN KEDUNG SUMUR DESA CANGGU JL. RAYA CANGGU, Mojokerto Kabupaten	-7.43279	112.46140	9	
+Perdana Cat House	Jalan Pacar Kembang V C 4a, Surabaya	-7.25958	112.76762	9	
+Nibras House	Jl. Bupati Ismail No.88, Jombang	-7.69224	112.27133	9	
+Guest House KPRI UNS	Jl. Ki Hajar Dewantara No.1, Surakarta	-7.55639	110.86034	9	
+EKO GUEST HOUSE Syariah	Jl. Hos Cokroaminoto No.05, Pacitan	-8.19346	111.10188	8	
+Zakiyya House	Jl. Dahlia Raya Perumnas No.2A, Kediri Kota	-7.85109	112.03094	8	
+Ruma Tamu Guest House & Villa	Kertanegara Green Residence Jl. Morotanjek, Malang Kabupaten	-7.90186	112.66035	8	
+Nibras House Sukosewu Bojonegoro	jalan raya Sukosewu, Bojonegoro	-7.26453	111.92647	8	
+Cah Ayu Guest House - Double Room	Malang Kota	-7.95288	112.60957	8	
+Nibras House Denanyar Jombang	Jalan KH Bisri Syansuri 77, Jombang	-7.53380	112.21899	8	
+House of wheels	Jl. Raya Menganti No.112, Gresik	-7.30292	112.63103	8	
+Dodik Green House	Jl. Raya Mojo No.829, Kediri Kabupaten	-7.91349	111.96146	8	c
+Rezawu Atelier Fitting House	Jl. Danau Bratan Tim. No.2 I H5C, Malang Kota	-7.97771	112.66745	8	
+PLN UP-Paiton Housing	Conveyor St, Probolinggo	-7.72417	113.50829	8	
+ABC House of Beauty	Ruko Maron Square, Jl. Raya Blimbing - Pulorejo no 10, Jombang	-7.64540	112.23755	8	
+Hobee's Cat House	Krian Sejahtera Indah Regency C2 No 9, Sidoarjo	-7.40956	112.59558	8	
+Pepito Guest House	Jl. Jaksa Agung Suprapto No.159, Banyuwangi	-8.21525	114.35529	8	
+Bayleaf Guest House Syariah	Jl. Argopuro No.2, Batu	-7.87663	112.53336	8	
+Harmony Guest House	Jalan Raya Silayukti III 7, Kudus	-6.80530	110.86002	8	
+Ohana Boarding House	Jl. Hayam Wuruk No.12, Blora	-7.14046	111.59126	8	
+Meteor House Of Fashion	Sambiroto RT.01 RW.01, Jl. Raya, Gresik	-7.26182	112.44686	8	
+Chara House	Jl. Tentara Pelajar No.12, Blora	-6.96765	111.41439	8	f
+Coffee House 2 Suko	Jl. Raya Suko Legok No.2, Sidoarjo	-7.37045	112.69515	8	c
+Nibras House Mantup Lamongan	Jl. Raya Mantup No.03, Lamongan	-7.26068	112.36078	8	
+Tong Tji Tea House	Jl. S. Parman, Madiun	-7.62245	111.53594	8	f
+SDH House Of Beauty	Jl. Karang Empat Besar No.154, Surabaya	-7.25209	112.77461	8	
+Astina House Kost Putri	Jl. Glagah No.4B, Kediri Kabupaten	-7.75599	112.18776	8	
+Nibras House Jember	Jl. Trunojoyo No.101, Jember	-8.17549	113.69807	8	
+Stockport Fashion House	Jalan Retawu 4, Malang	-7.97105	112.62078	8	
+Nibras house porong	depan masjid al Ikhlas, Relokasi mindi baru Jl. Anggrek Raya, Sidoarjo	-7.53192	112.68258	8	
+BiBi House	Jl. Hos Cokroaminoto No.46A, Rembang	-6.70786	111.35259	8	
+De Sapphire Hasanah Guest House	Perumahan D'Sapphire, Jl. Ikan Gurami Dalam No.Kelurahan, Malang	-7.92622	112.62518	8	
+Kartika Cat House	Jl. Sempol No.608, Malang Kabupaten	-7.88104	112.67574	8	
+Tak Kunjung Padam Coffee House	Jl. Tumapel No.35, Surabaya	-7.28384	112.74146	8	c
+Nibras House Ngawi	Jl. Diponegoro No.7, Ngawi	-7.39859	111.44685	8	
+Chandra Kirana Aesthetic House	Jl. Ir. Soekarno No.178, Batu	-7.90503	112.56985	8	
+ARG Guest House Syariah	Jl. Dahlia Jl. Raya Sengkaling No.1, Malang Kabupaten	-7.91206	112.58576	8	
+Angkringan Chaniago House	Jl. Halim Perdana Kusuma No.13, Madiun	-7.63562	111.53109	8	c
+Fu Xi Dimsum House	Jl. Genteng Besar No.85, Surabaya	-7.25870	112.73890	8	f
+Albanis House	Jalan Sumatra 135A, Jember	-8.16896	113.71079	8	
+MansCave Gaming & Vape House	Jalan Simpang Sumatra 60, Blitar	-8.10103	112.17107	8	
+Latte House Coffee and Pasta	Jalan Pasar Besar 140, Malang	-7.98707	112.63522	8	c
+House of Titi Salon	Jl. Sulawesi No.42 B, RT.23/RW.04, Jombang	-7.56208	112.24168	8	
+Teppan House	Tunjungan Plaza 4 Lantai 5 / Unit 37-38, Surabaya	-7.26253	112.73910	8	f
+Suryana Coffee House	Jalan Munif 03, Batu	-7.87154	112.52631	8	c
+Maison Belle - Three-Bedroom House	Batu	-7.89187	112.51511	8	
+Dandelion Fashion House	Jl. Masjid No.01, Blitar	-8.09873	112.16417	8	
+Tong Tji Tea House	Jl. Benteng Pancasila No.9, Mojokerto Kota	-7.47153	112.44315	8	f
+Red Island Jessi's Beach House	Dusun Pancer 008/001 Ds. Sumber Agung, Banyuwangi	-8.59678	114.02927	8	
+Sila House	Jl. Tenggilis Timur Dalam No.44, Surabaya	-7.31892	112.75687	8	
+House of Kopi Kepi	Blok A-18, Bondowoso	-7.93715	113.81039	8	c
+Syariah Housing	Jalan prenjak Surabaya Utara	-7.23745	112.73654	8	
+YUE House of Learning	Jl. Nanas No.14, RT.002/RW.02, Surabaya	-7.25183	112.75396	8	
+30 Seconds Coffee House	Jalan Raya Rungkut Madya 81, Surabaya	-7.33130	112.77806	8	c
+Old City Wear House	Jl. Kebalen Wetan Jl. Laksamana Martadinata Gg. VII No.32, Malang Kota	-7.98982	112.63837	8	
+Nibras House	Jl. Trunojoyo, Sampang	-7.20086	113.25070	8	
+Oikos House	Jl. Manyar Kerta Adi No.68, Surabaya	-7.28216	112.78551	8	f
+Arrabon Ink House	Hi Tech Mall, Lt Dasar A1 no.02, Jl. Kusuma Bangsa No.116-11, Surabaya	-7.25250	112.75014	8	
+Lusy Homestay & Guest House	jl raya bromo km 31 rt 002 rw 001 dusun tambak desa sapikere	-7.91103	113.03771	8	
+Geprek White House	Jalan Letjen Witarmin 170, Blitar	-8.17320	112.20988	8	f
+English House Kediri	Jl. Urip Sumoharjo No.86, Kediri Kota	-7.83097	112.00974	8	
+Kawah Ijen Guest House	Jl. Kenjo glondok. Desa licin. Kec licin, Banyuwangi	-8.21446	114.28979	8	
+guest_house_blitar	Halir 28, Blitar	-8.09176	112.17937	8	
+Dia2 Guest House	Jl. Soekarno Hatta Ptp I No.10, Malang	-7.93785	112.62472	8	
+House Of Violet	Jl. Prof. Moh. Yamin Desa, RT.01/RW.05, Lumajang	-8.13055	113.22544	8	
+Baegopa House Of Hungry	Jl. Trs.Candi Mendut No.39, Malang	-7.94099	112.62870	8	f
+Nibras House Panggul Trenggalek	Jl. Raya Panggul, RT.09/RW.02, Trenggalek	-8.23644	111.45535	8	
+House Of Maorra Beauty Salon	Jl. Dr. Sutomo No.06, Kediri Kabupaten	-7.76307	112.17071	8	
+Kedai Naung Full House Coffee Break	Jl. Ronggowuni No.21, Malang Kabupaten	-7.89024	112.66170	8	c
+Komfie Coffee House	Jl. Darmo Permai Selatan V No.30, Surabaya	-7.28192	112.69157	8	c
+Saerah Coffee House	Jl. Krapyak No.34 RT/RW 04/01, Malang Kabupaten	-8.14439	112.56360	8	c
+Nibras House Garum	Jl. Pusaka No.20, RT.03/RW.Lingk, Blitar	-8.07193	112.21696	8	s
+Omistore House of Pomade	Gg. II No.18, Surabaya	-7.34084	112.77923	8	
+Continentals House of Beans	Jl. Raya Sumbersekar No.89, Batu	-7.91775	112.56742	8	c
+Veldan Syariah Guest House	JL K Lemah Duwur Jl. Trunojoyo Gg. VII No.2D, Bangkalan	-7.01974	112.75442	8	
+Mubarok Houseware	Jl. Keningar No.24B, Madiun	-7.60792	111.51669	8	
+Comet Cafe Rice Bowl & Steak House	Jalan Klampis Jaya 4, Surabaya	-7.28945	112.77546	8	c
+Kartika House	Jalan Dharmawangsa 8, Surabaya	-7.26697	112.75636	8	
+House Of Georgea A. Radji	Jalan Musi 36, Surabaya	-7.28718	112.73276	8	f
+Altindo Mulia - House of Bestfresh. PT	Jalan raya Juanda, Sedati, Sidoarjo	-7.38079	112.75962	8	
+Sidewalk Coffee House	Jalan Airlangga Kediri, Kediri Kota	-7.81414	111.99946	8	c
+House of Scorpio	Jl. Raya Taman Asri No.D-29, Sidoarjo	-7.34458	112.77651	8	f
+No. D13 House Nirmala Regency	Jl. Rambutan, Diwek, Kec. Diwek, Kabupaten Jombang, Jawa Tim	-7.59305	112.24095	8	
+Juni House Cafe	Sragen	-7.41205	111.03437	8	f
+Sumber Rejeki Houseware&furniture	Jl.raya wonokerto-bantur malang, Malang Kabupaten	-8.24072	112.60264	8	
+Houze of Spring	Jl. Imam Bonjol Bawah Gg. III No.33, RT.002/RW.001, Batu	-7.87821	112.52930	8	c
+Feliz Guest House Hotel	Jl. Raya Kendangsari No.80, Surabaya	-7.32204	112.74628	8	
+House of Mastering English Course	Jl. Diponegoro I No.15, Nganjuk	-7.60018	111.90547	8	
+Anugerah House Ware	Jl. Keputih Tegal Jl. Keputih Tegal Timur No.50, Surabaya	-7.29102	112.80153	8	
+Yonk Wear House	Mlati Norowito Gg. 9, Kudus	-6.81100	110.85607	8	
+Azm plastik supplier plastic house ware	jalan raya sido lemu desa sidojangkung kecamatan menganti ka, Surabaya	-7.30426	112.63753	8	
+Felicia Collection House of Sleepwear	Jl. T.G.P. No.4, Malang Kota	-7.96465	112.62566	8	
+TOKO Simple Cake House	Perumahan istana kanjuruhan No.81, Malang Kabupaten	-8.16068	112.60235	8	f
+Sackstone Guest House and Surf Accommodation	RT 01 RW 06 dusun ketro desa, Pacitan	-8.23608	110.97435	8	
+Vievie House and Galery	Jl. Randu Blatung No.01, Blora	-7.15459	111.57980	8	
+House of Neema	Jl. Syarif Al-Qodri No.33, Malang Kota	-7.98632	112.62875	8	
+Rizky House Batik	Jl. Pasar Turi Jl. Raya Tubanan Baru No.8 Blk C1, Surabaya	-7.24539	112.73431	8	
+Triple-N Canaries Breeding House	Ds. pelem RR.01/01, Blora	-6.99579	111.43227	8	
+House Of Andini Salon and Wedding	Jl. Karah Agung VI No.5, Surabaya	-7.31377	112.71735	8	
+Housing Sarirejo Emerald Cluster	Gg. Meteor, Pati	-6.74789	111.05421	8	
+Toko Plastik Fajar Houseware	Jl. Raya Sembon, RT.01/RW.01, Tulungagung	-8.01096	111.90295	8	
+Jagad Cat House	PERUM GREEN LAND, BLOK G4, Jombang	-7.54608	112.20733	8	
+Dee Lumbung House	Jl. Wisanggeni, Malang Kabupaten	-8.00516	112.59419	8	f
+House Of Kargo Malang	Jalan Adi Mulyo 73, Malang Kabupaten	-8.12210	112.57278	8	
+House of Lea	Blok N No.15-17, Darmo Hill, Jl. Pakis Bukit Akasia, Surabaya	-7.29524	112.71586	8	
+House Of King Salon	Jl, Kebalen Wetan IV No.7, Surabaya	-7.22734	112.73559	8	
+Jambuluwuk Coffe House	Jambuluwuk Convention Hall & Resort Batu, Jalan Trunojoyo 99	-7.86781	112.49908	8	c
+House Kitchen Pandaan	Belakang Sneakers Pandaan, Jl. RA. Kartini, Pasuruan	-7.65736	112.69626	8	f
+Promosia Services Guest House	Jl. Dukuh Kupang X No.20, Surabaya	-7.27960	112.71588	8	
+Penang's House	Jalan Dharmahusada Indah Timur 35-37 Mal Galaxy Lt 4 Unit 41, Surabaya	-7.27481	112.78210	8	f
+Mehru Cat House	Gg. Salak, Sidoarjo	-7.37428	112.64944	8	
+Dejavu Fashion House	ITC Mega Grosir Surabaya Lantai 1 Blok D10 Nomor 3-3A, Jl. G	-7.24120	112.74625	8	
+Guest House	Jl. Emas No.23, Purwantoro, Kec. Blimbing, Kota Malang, Jawa	-7.95740	112.64896	8	
+Oase House	Jl. Nusa Penida No.36 Blok S, Blitar	-8.10595	112.17779	8	h
+Nibras House Sidoarjo Sukodono	Perum Graha Asri Sukodono No.4 Blok C, Sidoarjo	-7.40938	112.67020	8	
+MOOI House	Jl. Untung Suropati No.101, Surabaya	-7.28572	112.73659	8	
+Sablon Magetan Tandang Production house	Desa Bangsri RT.01/RW.01, Magetan	-7.67119	111.30312	8	
+OYO 3909 ARG Guest House Syariah	Jl. Dahlia Jl. Raya Sengkaling No.1, Sengkaling, Mulyoagung,	-7.91682	112.58775	8	
+WebCitySoft House Of Software	Jalan Ciujung, Lowokwaru, Malang	-7.95406	112.64100	8	
+RR House of Flower	Jalan Kutai No.mor 60, Darmo, Kecamatan Wonokromo, Kota Surabaya	-7.29274	112.73296	8	
+OYO 93976 Maluku Guest House	36a Jl. Maluku 36a, Blitar, Jawa Timur, Jawa, Indonesia Alun	-8.11678	112.17711	8	
+SPOT ON 93967 Hasna Guest House Syariah	12 JI. Sunan Ampel III No.57, Rejomulyo, Kec. Kota, Kediri	-7.84602	112.02502	8	
+SPOT ON 93966 Dhiya Guest House Syariah	4 JI. Pandean Gg. 2 No.21.A, RT.07/RW.01, Setono Pande, Kediri	-7.82271	112.01353	8	
+Shabu Shabu House	Town Square Surabaya, Plaza Level Unit 47 - 47	-7.29468	112.73044	8	f
+Giri Hills Coffee House	Jl. Awikoen Tirta No.25, Gresik	-7.17590	112.63850	8	c
+House Of Divara	Graha Asri Sukodono Blok C-4 Sukodono, Sidoarjo	-7.40940	112.67071	8	
+Sumber Rejeki Houseware&furniture	Jl.raya wonokerto-bantur malang, Malang Kabupaten	-8.22995	112.59848	8	
+Nibras House Karanganyar	Jl. Kolonel Sugiono Badranasri, RT.03/RW.11, Karanganyar	-7.59280	110.93938	8	
+Aquila House Of Cake and Resto	Jalan Puncak Borobudur, Blok J-520, Malang Kota	-7.93438	112.62035	8	f
+Esther House Of Beauty	Jalan Darmo Permai Selatan XIV 24, Surabaya	-7.28122	112.68925	8	
+Sociale House	Jalan Semeru 72, Malang Kota	-7.97284	112.62346	8	
+Gerbera House	Jl. Kenanga Indah No.3A, Malang	-7.93450	112.61136	8	
+Tsubomi House TLC	Puri Citra Rungkut No.11 Blok G, Surabaya	-7.34127	112.77898	8	
+Griya Kita House of Yoga Art	Jl. Medayu Selatan IV No.31, Surabaya	-7.33199	112.79755	8	
+Fu House Kitchen	Jl. Jend. Suprapto, RT.01/RW.04, Lumajang	-8.12889	113.22605	8	f
+Pink House	Jl. Mawar Permai No.26, Probolinggo	-7.75198	113.20770	8	
+Trix House	Jl. Terusan Cikampek No.31, Malang Kota	-7.95497	112.61678	8	
+Murah Houseware and Boutique	Jalan Pantai Pebuahan, Dusun Pebuahan, Jembran, Jembrana	-8.33605	114.54916	8	
+House of Felix	Jl. Petemon Bar. No.127, Surabaya	-7.26777	112.71919	8	
+Arjosari 46 Guest House	Jalan Teluk Mandar 46, Malang	-7.93205	112.66052	8	
+MagiCmoringa House	blok H perumahan pondok darussalam Jl. Kini Balu No.8, Bangkalan	-7.04866	112.72272	8	f
+Teng W Cafe and House	Jl. Anyelir, Kediri Kabupaten	-7.75539	112.18179	8	c
+After Hour Coffee	Jalan Serayu Madiun, Kompleks Ruko PGM kav. B7	-7.64846	111.53059	8	c
+Srikandi Guest House	Jl. Panderman No.10, Malang Kota	-7.97425	112.62003	8	
+House Of Cireng Ina	Perum Bluru Permai Blok JA-1 No 01, Jl. Bluru Kidul, Sidoarjo	-7.44897	112.72963	8	f
+The Blue Boarding House Karanganyar	RT.Jengglong rt2/RW.2, Karanganyar	-7.59257	110.95406	8	
+MARUMME Coffee HOUSE	Jl. Manyar Kertoarjo IV, Surabaya	-7.27764	112.76538	8	f
+Untsa House Of Cake	Jl. Grand Mutiara No.10, Jombang	-7.55046	112.22299	8	c
+Cozy House Family Reflexology	Jl. Dhoho No.24, Kediri Kota	-7.81526	112.01379	8	
+Hill House Batu	Jl.Mawar, Songgokerto, Batu	-7.86501	112.49950	8	f
+24 Hour Fitness Indonesia	Jl. Veteran No.2, Malang Kota	-7.95765	112.62029	8	h
+Top Noodle House & Kitchen	Jalan Raya Langsep 28, Malang	-7.97828	112.61260	8	f
+Town House Emerald	Jalan K. H. Syafii, Dahanrejo, Gresik	-7.16291	112.58684	8	
+Nibras House Perum Tas Sidoarjo	Perum Tas 3 Blok F4 No.2, Sidoarjo	-7.44469	112.63018	8	
+Palm guest house	Jl. Bawean No.50, Banyuwangi	-8.19326	114.37944	8	
+House of Prisma Tobacco	Unnamed Road, Trenggalek	-8.28290	111.71406	8	f
+Vanity Beauty House | Nails • Eyelash • Waxing	Wisata bukit mas, London Park Avenue No.AA3-15, Surabaya	-7.31087	112.67143	8	
+meru house	Jl. Klayatan II No.29, Malang Kota	-8.00139	112.61346	8	c
+TKP Coffee House	Jl. Hos Cokroaminoto No.30, Kudus	-6.80718	110.85571	8	f
+Guest house & resto	Jalan Terusan Ijen 8, Malang	-7.97984	112.61731	8	
+HOTA (House of Tjokro Abadi)	Jl. Raya Daendles, Lamongan	-6.87001	112.31986	8	c
+The Dynasty Club House	Jl. Prambanan Lidah Kulon I No.Kavling 126, Surabaya	-7.31343	112.66162	8	
+Tamperan Guest House	Pacitan	-8.22590	111.07149	8	
+Houki	Jl. Jambangan VI No.23b, Surabaya	-7.32105	112.71216	8	
+Andalan Bake House	Ruko TOMAS, Jl. Raya, Gresik	-7.00481	112.50774	8	f
+Wilis House by Assalam	Jalan Wilis kelurahan Sisir, Batu, Batu City, East Java 6531	-7.87039	112.52962	8	
+House Of Seventeen	Jl. PM. Yamin No.17, Malang Kota	-7.98897	112.63222	8	f
+Santosa Houseware Malang	Jl. Laksmana Martadinata, Malang	-7.98911	112.63480	8	
+GBT House Of Grace Ponorogo	Jalan Mt Haryono 71, Ponorogo	-7.85828	111.46046	8	m
+House of Cerutu	Bumi Candi Asri N 1-19, Sidoarjo	-7.49528	112.71626	8	f
+Bossthons House Muaythai	Jl. Soekarno Hatta No.3, Malang Kota	-7.94309	112.62112	8	
+Perumahan Premium Joyo Agung White House	Jalan Joyo Agung 2, Malang	-7.93976	112.59373	8	
+Ijen kingdom guest house and travel	jl.kenjo glondok licin, Banyuwangi	-8.19405	114.26813	8	
+Harry's Ocean House	Dor..Pacitan, Jln Arah Pantai Pancer	-8.21855	111.09032	8	
+Cake House Jember	Graha Permata indah M24.Jln soetoyo JEMBER	-8.18325	113.70435	8	f
+Green House Laundry	Jalan Raya No.04/11, Kediri Kabupaten	-7.72382	111.94279	8	
+Wayang tattoo house	Jl. Simpang Sulfat Selatan 1 No.23, RT.01/RW.06, Malang Kota	-7.96555	112.65455	8	
+Ahlan houseware	Jl. Barata Jaya XVII, Surabaya	-7.30547	112.76161	8	
+MasBro_coffee_House	Jalan Raya Tugu-Lelea 59, Indramayu	-8.10157	112.72791	8	c
+NiEr Guest House	Jl. Gajah Mada No.6, Lumajang	-8.11697	113.22700	8	
+Samata House	Cafe Samata House, Jalan Pucang Anom VII 53, Surabaya	-7.28444	112.75391	8	
+Harry's Ocean House 2	Jln Pantai Jl. Teleng Ria I, Pacitan	-8.21909	111.09250	8	
+Studio House	Jl. Jemursari I No.21, Surabaya	-7.32115	112.74052	8	
+Lookatme House	Jl. M.T. Haryono Gg. IV No.36a, Tulungagung	-8.07175	111.91711	8	
+Club House Green Hills Residence	Jl. Bukit Palem Raya no 9,Ngijo Karang Ploso, Malang	-7.90091	112.60621	8	
+My Little Farm Guest house	Dusun Jl. Tegal Pasangan No.06/06, Malang Kabupaten	-7.96318	112.71768	8	
+Smonk House	Jl. Raya Sumber Penang No.Km 29, Sampang	-6.97789	113.29253	8	
+House of Monica	Jl. Bali No.74B, Jombang	-7.56144	112.23225	8	
+Esther House Of Beauty	Jalan KH Agus Salim 159, Madiun	-7.63544	111.51746	8	
+Nibra's House	Jl. Jendral Ahmad Yani No.126, Mojokerto Kabupaten	-7.56202	112.48183	8	
+Astoria Syariah Guest House	Jl. Bendungan Siguragura, Malang	-7.95791	112.60905	8	
+Figoz Cat House	Jl. Nuri No.22, Pasuruan	-7.67149	112.89957	8	
+Megumi House	Jalan Bunguran 45 Psr Atoom Thp V 1045, Surabaya	-7.24152	112.74532	8	
+Child Center House of Fatima	Jl. Sumbing No.10, Malang Kota	-7.97436	112.62309	8	h
+MHB 2 ( Murah Houseware & Boutique )	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.35080	114.59557	8	
+House Of Rahma Collections	Lidah Wetan Gg. VII No.41B, Surabaya	-7.30710	112.66854	8	
+Hotel O Setia Budi Guest House 1	Jalan Raya Solo - Ngawi, Gebang, Sragen, Jawa Tengah, Jawa, 	-7.45800	110.95719	8	
+Hotel O Setia Budi Guest House 2	Jalan Raya Solo - Ngawi, Gebang, Sragen, Jawa Tengah, Jawa, 	-7.45787	110.95745	8	
+Hotel O 45 Guest House	Gebang, Sragen, Jawa Tengah, Jawa, Indonesia, Sragen	-7.45802	110.95769	8	
+OYO Madani Guest House Syariah	Jl. Tapak Liman No.2A, Sengkaling, Mulyoagung, Kec. Dau, Kab	-7.91075	112.58270	8	
+Hotel O Avisha Guest House Syariah	Jl. Lahor No. 41 Malang, Kelurahan Bunulrejo Kecamatan Blimb	-7.96710	112.64288	8	
+OYO 354 32 Guest House	Jl. Suropati, Batu	-7.87421	112.52062	8	
+Hotel O Ara Guest House	Beji, Kota Batu, Jawa Timur, 65316, Indonesia, Batu	-7.89258	112.53262	8	
+OYO 91588 Ananda Guest House Batu	Kota Batu, Jawa Timur, 65316, Indonesia, Batu	-7.88592	112.51631	8	
+Capital O 90151 Guest House 180	Jl. Agus Salim, Sisir, Kec. Batu, Batu	-7.87641	112.52792	8	
+Hotel O Bidara Guest House Syariah	Plintahan, Pasuruan, Jawa Timur, Jawa, Indonesia, Mojokerto	-7.66471	112.68332	8	
+Dancenter Alif House Syariah	Plintahan, Pasuruan, Jawa Timur, Indonesia, Pasuruan	-7.66413	112.68279	8	
+OYO 95035 Harmony Guest House Syariah Sawojajar	Jl. Kapi Sraba Raya, Jarakan, Sekarpuro, Kabupaten Malang, J	-7.96223	112.66591	8	
+OYO 90299 Corner Guest House	Jl. Stadion, Kemiri, Sidoarjo, Sidoarjo	-7.43995	112.72945	8	
+Flagship 90723 Berlima Guest House Syariah	Jalan Terusan Wisnu Wardana Kav.4, Sawojajar, Wiagar, Sekarp	-7.96944	112.66841	8	
+Hotel O Guest House Bu Iin Syariah	Jl. Jeruk Bar. No.1, Tambaksumur, Kec. Waru, Kabupaten Sidoa	-7.34636	112.78258	8	
+Hotel O near Juanda Airport formerly Azzahra Guest House Family	Azzahra Guest House Syariah, Jalan Bypass Juanda, Sedati Ged	-7.37410	112.75831	8	
+OYO Titik Koma Guest House	Jl. Sidoluhur No.43, Krembangan Sel., Kec. Krembangan, Surab	-7.24170	112.72994	8	
+OYO 93628 Scorpion Guest House & Beach	S Traffic Rte, Keboireng, Tulungagung, Jawa Timur, Jawa, Ind	-8.26489	111.76988	8	
+EXPRESS O 91293 House	Jl. Kasuari No.22, Kedawung Kidul, Gebang, Kec. Patrang, Kab	-8.15293	113.68104	8	
+OYO 90729 Sekar Guest House Jember	Jalan Kaca Piring, Jember Lor, Jember, Jawa Timur Indonesia,	-8.16632	113.68642	8	
+SPOT ON 91672 House Of Henny Tea	Jl. Perum Istana Tidar No. A1/3, Krajan Barat, Sumber Sari, 	-8.16709	113.72895	8	
+Hotel O Sirih Gading Family Guest House	Jalan Wahidin Sudiro Husodo Kedungwaru Tulungagung 66229, Pe	-8.05541	111.91637	8	
+Hotel O Family Guest House Syariah	Jalan Wahidin Sudiro Husodo (Gang Depan/Selatan RSUD Dr. Isk	-8.05604	111.91802	8	
+Hotel O Solo - 6 Hour Stay	No.13 Jalan Brigif, Solo	-7.57137	110.86709	8	
+Hotel O Alif House Syariah 2	Jalan Sersan Suharmaji, Cluster Duta Persada B2, Kota, Kedir	-7.85012	112.00416	8	
+Dancenter Sabina House Syariah	Pakunden, Blitar, Jawa Timur, Jawa, 66122, Indonesia, Blitar	-8.09866	112.15009	8	
+Hotel O Gm Guest House	Jl. Diponegoro No. 27B, Wonoboyo, Wonogiri, 57615, Wonogiri	-7.81294	110.93471	8	
+Hotel O Melati House Syariah	Jl. Melati No. 307, Cepokomulyo, Malang	-8.13364	112.56763	8	
+Hotel O Chikam House Syariah	Jalan Urip Sumoharjo, Gang 2 no.58, Kota, Kediri, Jawa Timur	-7.84389	112.00986	8	
+Top Noodle House & Kitchen	Jalan Dharmahusada Indah Timur 37, Surabaya	-7.27449	112.78203	7	f
+Aiko Guest House	Jl. P. Sudirman Jl. Panglima Sudirman Gg. 8 No.31, Tulungagung	-8.06269	111.91065	7	
+Guest House Semen Gresik	Jl. Ibrahim Zahier, Gresik	-7.17123	112.66159	7	
+BJM Steel House	Segong, Mojodoyong, Kedawung, Sragen	-7.51582	111.04097	7	
+PINK HOUSE Tour and Rent a Car	Jalan Perumahan Safira Juanda Resort B7/1, Sidoarjo	-7.40980	112.75491	7	
+Distributor Alat Kandang ayam Close House ,Perhitungan RAB dan Pemasan	Jalan Wisma Lidah Kulon 43, Surabaya	-7.31345	112.65215	7	f
+ONNI House Surabaya	Jl. Opak No.56, Surabaya	-7.28589	112.73298	7	c
+De Clove Guest House	Jalan B. Cengkeh 58, Malang	-7.94533	112.62106	7	
+House by Jethree	Jl. Dahlia Tempurejo Rw002 No.RT 11	-7.89378	112.14048	7	
+Housing Kepanjen Permai II	NASIONAL3, Malang	-8.12830	112.55003	7	
+Arya Guest House	Jalan Doktor Wahidin Sudiro Husodo No.10 Kedungwaru, Tulungagung	-8.05588	111.90823	7	
+Princess House	Jl. Veteran No.8a, Kediri Kabupaten	-7.75333	112.17808	7	
+Perabotku Houseware	Jl. Jalak III No.4, Madiun Kota	-7.64914	111.51628	7	
+Villa Lusy & Guest House Lusy	Probolinggo	-7.90190	113.04176	7	
+New Kawi Guest House	Jalan Kawi Atas 40, Malang	-7.97477	112.61822	7	
+Kafein Coffee house	Banyuwangi	-8.47198	114.22928	7	c
+Roemah Moeslim Guest House	Malang Kota	-7.97734	112.64883	7	
+Amin Jaya Boarding House & Home Stay	Jl. Trunojoyo No.46, Kediri Kota	-7.81693	112.01014	7	
+Rhema art Photography "House of Wedding"	ATM Bank Jatim, Jalan Panglima Sudirman 8, Tulungagung	-8.06078	111.90723	7	
+House Of Bikers Surabaya	Jalan Diponegoro 141, Surabaya	-7.28133	112.73205	7	
+House Of Lisa	Jl. Raya Dukuh Kupang Barat No.16/17, Surabaya	-7.28143	112.70972	7	
+House of Sekar	Jl. Gunung Jati No.001/008, Malang Kabupaten	-8.21134	112.76176	7	
+AH Guest House	Perumahan De Prima, Blk. C No.5, Malang Kota	-7.92377	112.61912	7	
+Muji Rahayu Guest House	Jalan Darsono Barat 18, Batu	-7.87160	112.51643	7	
+Green House Murai Batu	Jl. Jeruk No.250, Jember	-8.24769	113.44379	7	s
+Muji Rahayu Guest House	Jl. Darsono No.18C, Batu	-7.87297	112.51833	7	
+Guest House Rumah Wahidin Syariah	Jalan Dr Wahidin Sudirohusodo 8, Probolinggo	-7.75145	113.21120	7	
+Pepen Guest House Pancer Door	jl. pancer door, Pacitan	-8.21897	111.09275	7	
+Asakita Guest House	Jln. Loncat Indah Tunggulwulung, Malang	-7.92037	112.61929	7	
+Ciputra Family Club House	Surabaya	-7.29170	112.63668	7	
+Tong Tji Tea House	Jalan Kawi Nomor 24, Malang	-7.98093	112.62721	7	c
+neTurmeric Software House	Taman Mutiara Blok G, Perumahan No.13, Bondowoso	-7.91043	113.84224	7	
+Astarabica Coffee House	Jl. Yos Sudarso 1, Nganjuk	-7.60760	111.90179	7	c
+Cis Dessert House	Sragen Kota, Kecamatan Sragen	-7.43054	111.02480	7	f
+Nibras House Bojonegoro	Jalan WR Supratman 54, Bojonegoro	-7.14777	111.89017	7	
+Veloce Coffee House	Jalan Surya Kusuma, RT., 2/RW.1, Kudus	-6.82594	110.86852	7	f
+Tong Tji Tea House	Malang Town Square	-7.95697	112.61864	7	c
+House of Maven	Jalan Terusan Dieng 65, Malang	-7.97270	112.60781	7	
+House Of Donatello Woman	Jl. Dieng No.5, Klojen Malang	-7.97414	112.61507	7	
+Guest House Kota Malang	Jl. Kawi 24, Malang	-7.97656	112.62235	7	
+Moshi Moshi (House Of Ramen)	Jalan Kawi, Klojen, Malang	-7.97642	112.62120	7	f
+Ijen 2 - House of Major	Jalan Ijen, Malang	-7.97574	112.62075	7	
+NOVA Guest House	Jl. Kedawung No.19, Malang	-7.95286	112.63756	7	
+Bms Farm House	Kecamatan Kesamben	-7.48595	112.33257	7	
+Pinky Guest House	Jl. Samadi 3 No 63-65, Kecamatan Batu	-7.86975	112.51559	7	
+Bakao House of Tea & Bakery	Jalan Diponegoro, Sisir, Kec. Batu, Kota Batu	-7.87194	112.52795	7	f
+Hill House	Jl Mawar Batu	-7.86832	112.50549	7	c
+Light House of Printing	Jl. Soekarno Hatta no. 25, Malang	-7.95558	112.58483	7	
+Sogo House Of Textile	Jalan Pasar Besar 27, Malang	-7.98542	112.63201	7	
+Nibras House Sukosewu Bojonegoro	Jl. raya sukosewu no.147	-7.26013	111.92404	7	
+House Of Dwijaya Makmur	Simpang Borobudur Utara VII No. 5-6, Malang	-7.93635	112.63984	7	
+Nathan Cat House Bojonegoro	Jalan Panglima Polim No.42, Bojonegoro Sub-District	-7.16327	111.87770	7	
+White House Villa Batu	Perum. Fiorence Hills B.11, Temas, Kec. Batu, Kota Batu	-7.88646	112.53532	7	
+Djamari's Fam House	Ngareng Sawahan Lr. 2B, Cepu	-7.14101	111.59492	7	
+Restu Ibu 24 Hour Pet Shop	Jalan Brawijaya 20, Malang	-7.97766	112.63121	7	
+Zama Housewear	griya shanta J439, Kecamatan Lowokwaru	-7.93590	112.62025	7	
+The Club House Batu	Jl. Trunojoyo No. 99, Batu	-7.86790	112.49416	7	f
+House Of WOK	Lippo Plaza, Lt. GF, Batu	-7.87866	112.53452	7	f
+Yoschi's Guest House	Jalan Wonokerto 1, Probolinggo	-7.92138	112.99992	7	
+Frittella House of Pancake	Jl. Kartini No. 35, Sidoarjo	-7.44725	112.72234	7	c
+Club House Graha Natura	2 Jl. Natura Lontar, Kecamatan Sambikerep	-7.27990	112.66022	7	
+Taman Paradise Guest House	Jalan Bulu Jaya 9, Surabaya	-7.28120	112.67597	7	
+Town House 2Go	Jl. Raya Darmo Permai II/11, Kecamatan Dukuhpakis	-7.28060	112.68642	7	f
+Esther House of Beauty	Jalan Darmo Permai Selatan XIV no.24, Surabaya	-7.27987	112.68681	7	
+Matly Bake House	Jl. Raya Darmo Permai I no 24, Kecamatan Dukuhpakis	-7.28331	112.69450	7	c
+House of Hwang	Jalan Puncak Indah Lontar 2, Surabaya	-7.29002	112.67448	7	
+Pork House 1719 (Cabang)	Sentra Taman Gapura D-17 G-Walk, Citraland, Kecamatan Sambikerep	-7.28533	112.65179	7	f
+Aurora House Surabaya	Jalan Raya Menganti Karangan 488, Babatan, Kec. Wiyung, Surabaya	-7.31148	112.68764	7	
+Hanaichi Teppan House	Mayjen Sungkono, Surabaya	-7.29269	112.71934	7	f
+RR House of Flower	Jl. Kutai No 60, Surabaya	-7.29728	112.72472	7	
+Pumpkin Bake House	Ruko Northwest Boulevard NV-2/18, Citraland Utara, Pakal	-7.25530	112.62344	7	f
+Tong Tji Tea House	BG Junction, Kecamatan Sawahan	-7.25471	112.73363	7	c
+Bento House	BG Junction Ground Floor, Jl. Bubutan No 1-7, Surabaya	-7.25533	112.73302	7	f
+House Of Wok	BG Junction, Kecamatan Bubutan	-7.25447	112.73296	7	f
+House of Roman	Jl. Raya Diponegoro No. 27, Surabaya	-7.29369	112.73762	7	
+House of Indogress	Baliwerti kav 5/ 119-121, Surabaya	-7.29507	112.73772	7	
+EXCELSO House Of Airlangga	Dr Soetomo no 61, Surabaya	-7.28282	112.73622	7	c
+FILTR House	Jl. Darmokali No.16, Keputran, Kec. Tegalsari, Surabaya, Kecamatan Tegalsari	-7.28955	112.74284	7	c
+Visual Power Creative House	Ruko RMI Blok K-12, Surabaya	-7.29638	112.75680	7	
+Tammmu Coffee House	Jl. Ngagel Jaya Selatan III No. 8, Kec. Gubeng, Surabaya, Kecamatan Gubeng	-7.29206	112.75468	7	c
+Brunsj Bake House	Jl. Nias 96, Kecamatan Gubeng	-7.27549	112.75050	7	c
+P'House Pecel Kota	Ruko Ngagel Jaya Indah, Surabaya	-7.28885	112.76334	7	f
+Club House Wisma Sier	Jl. Rungkut Industri Raya No. 10, Surabaya	-7.33194	112.75809	7	f
+Gyudon House Sidoarjo	Jalan Rambutan 2 No.D273, Tambaksumur, Waru, Sidoarjo Regenc	-7.34298	112.77512	7	f
+Club House	Koala Regency, Jl. KRI Yos Sudarso, Surabaya	-7.30550	112.79365	7	
+Moop Garage House Of Vespa	jl.Jojoran 3E no.3 Surabaya, Kecamatan Gubeng	-7.27560	112.76830	7	
+Noodle House & Kitchen Galaxy Mall	Galaxy Mall Extension Lt 4, Surabaya	-7.27470	112.78217	7	f
+Cartel House	Jalan Gubernur Suryo 6, Surabaya	-7.26290	112.74129	7	f
+Bella House Of Beauty	Tunjungan plaza 1, Kecamatan Tegalsari	-7.26350	112.74071	7	
+Surabaya Language Learning House	Jalan Yos Sudarso 15, Embong Kaliasin, Genteng, Surabaya, Ea	-7.26361	112.74550	7	
+Lstari Food & Common House	Jl. Seruni No. 34, Kecamatan Genteng	-7.25438	112.74889	7	c
+Dee Coffee House	Graha Tirta, Kecamatan Waru	-7.35319	112.73837	7	c
+Jatinangor House	Jalan Blauran 76, Sawahan, Kec. Genteng, Surabaya	-7.25761	112.73320	7	c
+House Of Meat	Jalan Karah III 21, Surabaya	-7.31000	112.71706	7	f
+Zenbu House of Mozaru	Jl. Manyar Kertoarjo No. 98, Surabaya	-7.28032	112.76989	7	f
+House Of Spuds	Jl. Barata Jaya No.598-B, Kecamatan Gubeng	-7.29848	112.76031	7	c
+Adam Jaya Tabung Mika Souvenir Packaging and Household	Jalan Asem Bagus 2 9, Surabaya	-7.25413	112.71939	7	
+Houz Coffee & Eatery	Jl. Laguna Kejawan Putih Selatan Blok MUI no 2, Kecamatan Mulyorejo	-7.28107	112.80894	7	c
+Epilogue Coffee Dining Social House	Jl. Tegalsari No. 50, Surabaya	-7.26609	112.73631	7	f
+Feliz Guest House & Cafe	Jl Raya Kendangsari No. 80, Surabaya	-7.32213	112.74634	7	
+House of Diego	Ruko Klampis Anom A1-1, Surabaya	-7.28973	112.77563	7	
+Sage House	52 Jalan Prapanca, Surabaya	-7.28162	112.73084	7	
+House of WOK	Foodcourt Plasa Marina Lantai 1, Surabaya	-7.31619	112.74883	7	f
+House Of Wok Trans Icon Mall	Jl Ahmad Yani No.260 Siwalankerto, Gayungan ,Surabaya Jawa t, Kecamatan Gayungan	-7.33885	112.72829	7	f
+Purnama Guest House	Jalan Gatot Subroto, Ploso Pacitan	-8.20702	111.09297	7	
+Al Kiswah Guest House	Jalan Kelud, Kecamatan Kepanjenkidul	-8.09693	112.16821	7	
+Mad House	Jatikunir, Kecamatan Talun	-8.09878	112.29704	7	c
+Santoso Houseware	Jl. Laksmana Martadinata, Malang	-7.98870	112.63496	7	
+Oku Guest House & Resto	kemiren, Kecamatan Glagah	-8.21199	114.33540	7	
+Esther House Of Beauty	Ruko Hayam Wuruk 20 F, Kediri	-7.81501	112.01530	7	
+ABC House Of Beauty	Jalan Dr.Soetomo Pelem Pare, Kediri	-7.75952	112.17481	7	
+Arjuna House	Jl. asparaga no. 94, Kecamatan Pare	-7.75120	112.18189	7	
+Haidar House	Jl. Aselia No.01 Tulungrejo, Kecamatan Pare	-7.75632	112.18144	7	
+Samata House	Jl. Lingga No. 6, Gubeng, Kec. Gubeng, Surabaya, Kecamatan Gubeng	-7.27025	112.75137	7	c
+Pork House 1719	Jl. Raya Mulyosari No. 149, Kecamatan Mulyorejo	-7.26902	112.79658	7	f
+Hanaichi Teppan House	San Antonio N1-117, Kecamatan Mulyorejo	-7.26540	112.80621	7	f
+Mursalim House	Desa Mojopurno RT03 RW04 Kecamatan Ngariboyo Kabupaten Maget	-7.67595	111.34563	7	
+Cokro's House	Jl Dharmahusada 190, Kecamatan Gubeng	-7.26877	112.77357	7	f
+Radja House	perumahan mastrip blok w no 9, Kecamatan Sumbersari	-8.16613	113.72070	7	f
+Golf House	Grand City, 3rd Floor, Surabaya	-7.26192	112.75014	7	
+Cake House Jember	Graha Permata indah M24, Kecamatan Sumbersari	-8.20070	113.71931	7	f
+Mitra Guest House	EH-6, Jalan Majapahit, Kaliwates Kidul, Jember	-8.38573	113.67557	7	
+Ngebel steak house	Telaga ngebel, Ponorogo	-7.79692	111.63605	7	f
+Peco Peco Sushi House	Jl. Majapahit 36, Kecamatan Kaliwates	-8.18285	113.67058	7	f
+Samodra 58 Guest House	Jalan Samodra 58, Magetan	-7.65872	111.33420	7	
+Tong Tji Tea House	Jln. Pangeran Diponegoro, Kecamatan Tulungagung	-8.06874	111.90140	7	f
+Seventree House	Malang	-7.92956	112.62788	7	
+Magal Korean Bbq House	Jalan Dharmahusada Indah Timur 35-37, Surabaya	-7.27612	112.78078	7	f
+Good Karma Guest House	Jalan Cemara Lawang, Probolinggo Kabupaten	-7.92135	112.96576	7	
+Pamela purwosuman house	Griya purwosuman asri, blok b, Sragen	-7.45422	110.96157	7	
+Lake House ponorogo	Jl. Mawar No.2, Sultanagung, Nologaten, Kec. Ponorogo, Kabup	-7.86567	111.47543	7	c
+Lake House ponorogo	Jl. Mawar No.2, Sultanagung, Nologaten, Kec. Ponorogo, Kabup	-7.86366	111.47993	7	c
+Menari Guest House	Jl. Menari No.35, Malang Kota	-7.99208	112.62534	7	
+Pazz Garden Coffee House and Resto	Jl. Panglima Sudirman No.70, Pasuruan	-7.65377	112.89880	7	c
+Light House of Printing	Jalan Soekarno Hatta 25, Malang	-7.94178	112.62191	7	
+Nibras House Gresik	PPI, Jl. Pasir Raya Perumahan Pongangan Indah No.41, Gresik	-7.14345	112.60835	7	
+Merbabu LAND TOWN HOUSE	Ponorogo	-7.85924	111.47141	7	
+Ayu House of Beauty	Jl. Pd. Jati No.AH-10, Sidoarjo	-7.44240	112.70347	7	
+24-Hour Clinic Griya Bromo	Jalan Bromo 7, Malang Kota	-7.97825	112.62538	7	h
+Samodra 58 Guest House	Jl. Samudra No.58, Magetan	-7.66040	111.33799	7	
+Guest house bromo tengger saputra	DS. WONOKITRI , TOSARI, PASURUAN, Pasuruan Kabupaten	-7.89473	112.90936	7	
+Nibras House Kalibaru	Banyuwangi	-8.28789	113.97159	7	
+Farila Guest House	Dukuh Kupang Timur XX No.52, Surabaya	-7.28706	112.71671	7	
+Guest House Ramelan Surabaya	Surabaya	-7.30878	112.74085	7	
+Distributor Alat Kandang ayam Close House ,Perhitungan RAB dan Pemasan	Jalan Wisma Lidah Kulon 43, Surabaya	-7.31105	112.65266	7	f
+Green House Melon & Sayur Hidroponik Jati Unggul	jl. raya by pass pandaan, Pasuruan	-7.66522	112.69696	7	
+Pride The Social Coffee House	Jl. Pahlawan Kusuma Bangsa, Kediri Kabupaten	-7.76253	112.18045	7	c
+ITIS Housewares	Jl. Jaksa Agung Suprapto III No.47, Malang Kota	-7.96697	112.63636	7	
+D'chandra Caffe & Guest House	Jl Cinta Ngimbang, Lamongan	-7.28551	112.21291	7	c
+Ndoro Donker Tea House	Jl. Afdeling Kemuning No.18, Karanganyar	-7.60624	111.11750	7	c
+House of Najwa	Dusun karanganyar rt 002 rw 005 Kedungcaluk, Krejengan	-7.81114	113.43616	7	
+Perumahan Sukodono Town House	Perumahan Sukodono Town House, Blok B 14, Sidoarjo	-7.40887	112.67494	7	
+Bali House Spa	Jl. Tenggilis Permai A No.15, Surabaya	-7.31946	112.76015	7	
+Natural Green House	RT.05/RW.02, Trenggalek	-8.12434	111.79483	7	
+Villa Tengger Asri 7 Gunung Bromo - Three-Bedroom House	Probolinggo	-7.91569	112.98570	7	
+Azzahra town house	ARUMBA, Malang	-7.97634	112.62899	7	
+Dewi House	Jalan Raya Kediri 19	-7.91731	112.12688	7	
+Town House joyoagung greenland	jl joyoagung, malang, east java	-7.93758	112.58291	7	
+Guest House Eboni Madiun	Jalan Rimba Mulya NO. 11, Madiun	-7.62788	111.52711	7	
+Yasmin Cat House	Jalan Mangga Raya 32, Bangkalan	-7.16778	112.71899	7	
+Kintamani Guest House Syariah	Jalan Imam Bonjol 5, Batu	-7.85716	112.53246	7	
+Coffee House Jezz	Gresik	-7.15531	112.58646	7	c
+MauliDa Guest House	RanduaGung, Banyuwangi	-8.18178	114.23858	7	
+House of Lion Citra Raya River View C 10	Malang Kabupaten	-8.06125	112.59354	7	
+raja melek coffee house	Tanjung Pasar Kambingan Kalidawir, Tulungagung	-8.14792	111.96351	7	c
+Yeye Pizza and steak house	jl dieng 4A Tanjungrejo, kolam renang sri tanjung ke timur 5, Nganjuk	-7.60155	111.90456	7	f
+Nibras House pajarakan	Jln.condong 715 ketompen Pajarakan Probolinggo Jawa timur	-7.74892	113.44865	7	
+Bimbingan Belajar Les Sempoa Triple C Edu House	Jl. Babatan Pratama VIII No.F-2, Surabaya	-7.31535	112.68634	7	
+Ladede House	KM. 0, 5, Jl. Juwana - Pencian, Pati	-6.71748	111.15296	7	
+Suroboyo House	Jl. Bulak Banteng Wetan III No.34, Surabaya	-7.22215	112.76320	7	
+Vivie House of Pizza	Jl. Sersan Mulyono No.20, Bojonegoro	-7.15785	111.87558	7	f
+Club House Taman Dayu	Jalan Purwosari - Gempol, Pasuruan	-7.70300	112.67501	7	
+Club House Greenhills Bukit Palma	Surabaya	-7.26003	112.63391	7	
+Amarta Boarding House!	Jl. Pancawarna No.8, Kediri Kabupaten	-7.75403	112.18909	7	
+Happy House Probolinggo	Probolinggo	-7.76682	113.17434	7	
+R A D Z Coffee House	Jalan Pattimura 5, Malang Kota	-7.97411	112.63639	7	c
+sc_dental_house	Jalan Juanda 8, Banyuwangi	-8.43928	114.18497	7	
+Club House Citraland	Jalan Citralabd Utara, Surabaya	-7.25997	112.63386	7	
+be on guest house	jl. Candi Mendut IV, Malang	-7.94415	112.63090	7	
+Noodle House N Kitchen East Cost	East Coast Centre, Surabaya	-7.27685	112.80600	7	f
+Nibras House Berbek	Jalan Jenderal Ahmad Yani 133, Nganjuk	-7.60747	111.90013	7	
+Nibras House Berbek	Jalan Jenderal Ahmad Yani 133, Nganjuk	-7.59940	111.90199	7	
+Jero Sading Guest House	Jl. Serang No.2, Malang Kota	-7.96020	112.62389	7	
+Ejji Coffee House - Sidoarjo	Jl. Raya Taman Asri No.D-3, Sidoarjo	-7.34416	112.77360	7	c
+Pumpkin Bake House	Jl. Taman Gapura Blok i No.1, Surabaya	-7.28939	112.65508	7	f
+Triple C Edu House	Jalan Karangan 6A 5, Surabaya	-7.30971	112.68189	7	
+Triple C Edu House	Jalan Karangan 6A 5, Surabaya	-7.31535	112.68634	7	
+Tourism Family Guest House	Jl. Cengger Ayam No.31, Malang Kota	-7.94676	112.63190	7	
+Bali house cafe	Kediri Kabupaten	-7.75496	112.18586	7	
+ROSA house of beauty	Yamaha Timbul Jaya Putra, Jalan Mayor Bismo 36, Kediri Kota	-7.80047	112.00896	7	
+Mitra Guest House Syariah	Batu	-7.90127	112.55881	7	
+Esther House of Beauty	Jalan Thamrin 2, Sidoarjo	-7.45219	112.71552	7	
+Kandang Closed House	Jalan Wisma Lidah Kulon C105, Surabaya	-7.30982	112.65226	7	
+AA Packaging House	Jalan Siguragura Barat 23, Malang Kota	-7.95734	112.60509	7	
+Sigura gura Boarding House	Jl. Simpang Sunan Kalijaga, Dinoyo, Kec. Lowokwaru, Malang	-7.95543	112.60548	7	
+Nibras House Sragen	Jalan Raya Sukowati 2, Sragen	-7.42784	111.02209	7	
+Angus House	Jalan Pemuda 26-31, Surabaya	-7.26370	112.74657	7	f
+House of David	Galaxy Mall 3, Jl. Dr. Ir. H. Soekarno Lantai 3, Surabaya	-7.27642	112.78043	7	
+Eny salon house of beauty	66272, Tulungagung, Indonesia	-8.15193	111.86507	7	
+Bodhi Tree House	Jln, Kerang No. 75, Banyuwangi	-8.21585	114.37312	7	
+Embun Pagi House	Jl. Apel Jl. Bukit Panderman Hill No.83A, Batu	-7.89342	112.52117	7	
+Tegalalang Wooden House	Jl. Bypass Gempol No.153, Pasuruan	-7.66130	112.69295	7	
+Klanrock House	Jl. Pajajaran No.61, Jember	-8.18293	113.70805	6	
+Zhie Guest House	Jl. Sultan Agung No.16A, Batu	-7.87918	112.52467	6	
+The Bun House Malang	Jalan Indraprasta 11, Malang	-7.97678	112.64694	6	
+The House of D and D Resto and Cafe	Jl. Jaksa Agung Suprapto No.8, Trenggalek	-8.04639	111.71194	6	f
+Guest House Inara	Jl. Ikan Tengiri No.10, Banyuwangi	-8.23323	114.36329	6	
+Strawberry House Kusuma Agrowisata	JLAbdul Gani Atas, Batu Malang, Indonesia	-7.88152	112.51923	6	f
+PhotoKopi Coffee House	Jl. Diponegoro No.79, Bondowoso	-7.90923	113.81586	6	c
+Guest House of NU	Jalan Raya Ngasem 1, Bojonegoro	-7.24717	111.76888	6	
+The Bun House Bunul,malang	Jalan Hamid Rusdi 9, Malang Kota	-7.97248	112.64558	6	f
+OYO 751 Hoormoes House	Jl. Khairil Anwar No.10, Surabaya	-7.28105	112.73071	6	
+Omah Kawi Guest House	Kawi St No.7a, Malang Kota	-7.98039	112.62661	6	
+Mahatma Guest House	Jl. Kalikepiting Jaya X No.27 005, RT.005/RW.13, Surabaya	-7.26126	112.76832	6	
+Yasmin Cat House	Jalan Mangga Raya 32, Bangkalan	-7.15419	112.71877	6	
+Jelita House of Ice	Jalan Karimata 17, Jember	-8.17941	113.71616	6	f
+Gladiola Guest House	Jl. Bend. Palasari No.1, Malang Kota	-7.95838	112.60591	6	
+Cuta House	Jl. Sentrapoint Kav. AA No.9, Surabaya	-7.33407	112.79341	6	c
+Green House Kos	Nangger, RT.04/RW.05, Wonogiri	-7.76021	110.88438	6	
+Garasi House Of Coffee	Jalan Imam Bonjol Dusun Magetan Magetan Kec. Magetan	-7.65801	111.32676	6	c
+Nibras House Sragen	Jalan Raya Sukowati 2, Sragen	-7.42142	111.03436	6	
+Kawah Ijen Guest House	Banyuwangi	-8.23909	114.35994	6	
+Kawah Ijen Guest House	Banyuwangi	-8.20000	114.35001	6	
+Budget Guest House Tunas Mandiri Jaya	Jalan Raya Tidar 2, Malang Kota	-7.96714	112.61327	6	
+Nibras House pajarakan	Jln.condong 715 ketompen Pajarakan Probolinggo Jawa timur	-7.79311	113.37440	6	
+Nibras House	Pertokoan riskuna No.16, RT.03/RW.02, Rembang	-6.70022	111.45014	6	
+La Riz Golf Club House	Ritz Embassy, Jalan, Surabaya	-7.29403	112.65820	6	
+Nibras House Sragen	Jalan Raya Sukowati 2, Sragen	-7.42474	111.03059	6	
+HAMUR EBES Koffe House	Jl. Malino No.15a, Malang Kota	-7.96574	112.61238	6	c
+Loesje Guest House	Jalan Tangkuban Perahu 21, Malang	-7.97701	112.62502	6	
+Gladiola Guest House	Jalan Bendungan Darma 1, Malang	-7.95963	112.61324	6	
+Surya Guest House - Standard Double or Twin Room	Probolinggo	-7.75818	113.20313	6	
+Noodle House & Kitchen PTC	Pakuwon Trade Center Lt. 3 Unit 1 No. 31-32, Surabaya	-7.29246	112.73705	6	f
+Tarita Salon and House Beauty Skin Care	Jl. Raya Panekan, RT.9/RW.3, Magetan	-7.62653	111.30463	6	
+Rumah Putih Coffee House	Jl. Ahmad Yani Timur No.76, Tulungagung	-8.06583	111.90244	6	c
+PINK HOUSE	Jalan Bendul Merisi 4, Surabaya	-7.30603	112.73755	6	c
+GBT House of Peace (HOPE) - Raya Kutisari Indah	Jl. Raya Kutisari Indah No.24, Surabaya	-7.34157	112.74912	6	m
+Juni house	jl.raya sukowati, Sragen	-7.43224	111.00021	6	
+AKOR Guest House	Jl. Imam Bonjol No.47, Batu	-7.88082	112.52956	6	
+Raysha Guest House	Jl. Merapi, Probolinggo	-7.76773	113.17400	6	
+Eton House	Bukit Telaga Golf, Surabaya	-7.29891	112.65004	6	
+House of Lian	Jalan Pucang Anom II 5, Surabaya	-7.28462	112.75537	6	
+Sandubaya Guest House	Perum. Istana Gajayana No.A5, Malang Kota	-7.94846	112.60815	6	
+Egglyn house	Jl. Cemp. No.41c, Kediri Kabupaten	-7.75245	112.18157	6	
+Productive Housing	Jl. Ikan Piranha Atas, Kel. Tunjungsekar, Kec. Lowokwaru, Ko	-7.92850	112.62772	6	
+The Houston	Jl. Joyo Tambaksari, Merjosari, Kec. Lowokwaru, Malang	-7.95983	112.62360	6	
+Kemayuu House of Fashion	Dr Sutomo, Ruko De Villa No. 11, Kediri Kabupaten	-7.76011	112.17382	6	
+Diumbah House of Laundry	Nginden 1no. 20A, Surabaya	-7.30102	112.76330	6	
+English house	Jl. Mastrip No.40, Blitar Kota	-8.10122	112.16646	6	
+Club House Bdg	Jalan Bukit Darmo Golf, Surabaya	-7.28759	112.68934	6	
+Bento House	Jember	-8.18237	113.66209	6	
+Aqila Collection House of Hijab	Jl. Sunan Ampel, Gresik	-7.26541	112.58948	6	
+Graha Mas Town House	Jalan Soekarno Hatta 32A, Madiun	-7.66140	111.52831	6	
+English House	Jalan Raya Rungkut Madya Ruko Grand City Bl B/1, Surabaya	-7.33163	112.77877	6	
+Esther House Of Beauty	Jalan Yulius Usman 64, Malang Kota	-7.98533	112.62529	6	
+Surya Guest House Urbanview Probolinggo	Jalan Gubernur Suryo 2, Probolinggo Kota	-7.75974	113.20612	6	
+Nibras House Batangan Jaken KM 4	Jl.Batangan Jaken Km 4 (depan lapangan sepakbola kuniran), Pati	-6.74285	111.23215	6	
+Sevilla Town House	Jalan Slamet Riyadi, Pasuruan	-7.64267	112.89312	6	
+Nibras House Soetta Trenggalek	Trenggalek	-8.07497	111.70624	6	
+House Of Pinisi	Jalan Perumahan Permata 8, Sidoarjo	-7.39976	112.67432	6	f
+The Mayana Beach House	Jalan Pantai Petangehan Banjar Surabrata, Jembrana	-8.36667	114.61700	6	
+English House	Jalan Green Lake 9, Surabaya	-7.30550	112.76275	6	
+Cokro Guest House Syariah	Jalan Hos Cokroaminoto NO. 1, Pacitan	-8.20704	111.09311	6	
+Tulip Cafe and Guest House	Batu	-7.90744	112.54890	6	c
+MARRY IND Villa Guest House Kost Malang Jatim	Terusan Wisnuwardhana Kavling NO. 86, Malang	-7.96933	112.66903	6	
+Linn's House	Jl. Taman Borobudur Agung No.126, Malang Kota	-7.93517	112.63526	6	
+House Net	Jl Gunung Raung Tama No .1, Situbondo	-7.70590	114.00526	6	c
+Pet House Sidoarjo	Jalan Sekawan Anggun VII 23, Sidoarjo	-7.46254	112.72604	6	
+House of Jhony	Jl. Raya Dharmahusada Indah No. D-9, Jl. Raya Dharma Husada , Surabaya	-7.27522	112.77314	6	
+Putri Prima House Of Beauty	Jl. Prumtas III, Sidoarjo	-7.44870	112.56439	6	
+Pet House Sidoarjo	Jalan Sekawan Anggun VII 23, Sidoarjo	-7.46668	112.72417	6	
+GAB House Of Prayer	Ruko Sun City B/9-10, Sidoarjo	-7.44955	112.71066	6	m
+Azzahra Guest House Syariah	perum Gran Juanda City, Jl. Raya By pass Juanda, Sidoarjo	-7.37413	112.75835	6	
+Putri Duyung Guest House	Toh Kuning, Karanganyar	-7.61344	111.05405	6	
+House of egois	Jl. Sultan Abd. Kadirun No.12, Bangkalan	-7.02889	112.74709	6	
+Sobo Water Spring Housing	Sobo, Kecamatan Banyuwangi	-8.23568	114.36670	6	
+Yulianda House	KUTUS KUTUS PAGELARAN MALANG\n0823-1498-2225\nhttps://maps.a, Malang Kabupaten	-8.19783	112.61909	6	
+Natalia Soetjipto Bridal Couture and Fashion House	Tokan Soho Waterplace C -16, Surabaya	-7.29242	112.67351	6	
+Halimah Guest House Syariah	Ishak, Jl. K.H. Nawawi Depan SDN 2 No.222, Banyuwangi	-8.36307	114.31258	6	
+House of David Salon	Waterplace Residence Tower D Jl. Puncak Indah Lontar, Jl. Pa, Surabaya	-7.29187	112.67371	6	
+Tong Tji Tea House - Suncity Mall Sidoarjo	Suncity Mall Sidoarjo	-7.44902	112.71117	6	f
+Wardah Beauty House	Ruko Klampis Jaya No 25P, Jl. Klampis Jaya No.86, Surabaya	-7.28534	112.77605	6	
+Bali house II Roesville	Roseville, Kediri	-7.75560	112.18665	6	f
+English House	Ruko Amerta Green Land R.8 - R.9, Surabaya	-7.30541	112.76297	6	
+Nine Coffee House	Kali Nangkaan Dabasah Bondowoso	-7.91446	113.82322	6	c
+Nibras House	Jl. Bermi - Gembong, RT.02/RW.01, Pati	-6.72051	110.94851	6	
+OYO 1109 Bing Jaya Guest House	Jl. Hasanudin No.25, Batu	-7.87148	112.51029	6	
+35 Farm House	JL.Doho no. 16 Ds. Rejotangan. Kec. Rejotangan, Tulungagung	-8.12139	112.08369	6	
+Ever House Jayanata | Lash & Brow	Jl. Mawar No.4-6, Surabaya	-7.26830	112.73723	6	
+Mrs Presiden House	Jl. Bagong G7 RT.006/RW. 022 Ngringo Indah - Jaten - Karanga	-7.56616	110.86250	6	f
+Nibras House Kalitidu	Bojonegoro	-7.14191	111.71539	6	
+Zamrud Brew House Karaoke & Cafe	Jl. Abdul Gani Atas No.111, Batu	-7.88242	112.51778	6	
+HouseofDura Surabaya	Jalan Kartini 152, Surabaya	-7.27868	112.73218	6	
+C8 Coffee House	Jalan Comal 8, Surabaya	-7.28255	112.74082	6	c
+Asmona Houseware Store	Jl. Urip Sumoharjo No.133, Ponorogo	-7.86491	111.46801	6	
+Ever House Darmo Permai | Lash, Brow, Nail, & Wax	Jl. Raya Darmo Permai II No.19B, Surabaya	-7.27869	112.68812	6	
+House of fighters	Jl. Bendungan Sutami No.148, Malang Kota	-7.96165	112.61320	6	
+Yneth.house	Jl. Paviliun No.32, Lamongan	-7.11770	112.40967	6	
+Bamboo Guest House Banyuwangi	Wringin Putih Kel., Muncar, Banyuwangi, Indonesia	-8.49181	114.33664	6	
+Housaku Sushi & Bento	Ruko North Junction, Jl. Taman Puspa Raya RA No. 21, Surabaya	-7.27905	112.64569	6	f
+Guest House Asri	Jl. Aj Insp Jl. Sasuit Tubun No.34, Pacitan	-8.18998	111.09509	6	
+C8 Coffee House	Jalan Comal 8, Surabaya	-7.28714	112.74002	6	c
+Green House Beauty Aesthetic Salon & Spa	Jalan Diponegoro 34, Tuban	-6.89167	112.04990	6	
+Happy Hours Malang Cafe	Jl. Sapudi No.1A, Malang Kota	-7.98970	112.62778	6	c
+Hambrenk Wear House	Jombok RT/RW 01/01, Jl. Plosorejo, Mojokerto	-7.48614	112.36796	6	
+Happy Hours Shoes Laundry	Surabaya	-7.27750	112.76038	6	
+Puri Golden House	Jalan Raya Puri, Mojokerto	-7.54435	112.45309	6	
+Puncak Trawas Villa, Pool and Club House	Puncak Trawas, Mojokerto Kabupaten	-7.65061	112.60204	6	
+Pet House Drh	Desa Sumberagung Rt 3 Rw 1 Kecamatan Panggungrejo, Malang	-7.97778	112.62801	6	h
+White House Den Bagoes	Kediri Kabupaten	-7.93220	112.17996	6	
+SAMA House	Jl. Samadi No.36, Batu	-7.87109	112.51315	6	
+The Able House Dinas Sosial P3AP2KB Kota Malang	Jl. Sulfat No.12, Malang Kota	-7.96051	112.64980	6	
+Shanty's House	Jl. Nitijayin No.31, Batu	-7.84747	112.53036	6	
+Edu House	Jalan Kejawan Putih Mutiara 16 AA1, Surabaya	-7.27702	112.80489	6	
+Guest House NMU	Jl. Gajah Mada No.15, Jember	-8.18102	113.67515	6	
+House of Coffee Barista	No.17, Jalan Griya Kebraon Barat XIII Blok CD, Surabaya	-7.32854	112.69778	6	c
+Alfalfa Club House 2 Camp	Jl. Glagah No.46, Kediri Kabupaten	-7.75666	112.18967	6	
+Avocado Coffee House	Jl. Raya Tumpang-Gubug Klakah, Malang Kabupaten	-8.03135	112.78657	6	c
+Van Hou Bakery	brigjend slamet riadi X/277, Malang	-7.96676	112.62933	6	f
+Sidewalk Coffe House (Kediri,East Java)	Kediri	-7.80693	112.00452	6	
+House of Surabaya Dimsum Ngagel	Jalan Ngagel Jaya Tengah II 5, Surabaya	-7.28951	112.75475	5	f
+Paloma house	Jalan Ir Soekarno 36, Blitar	-8.09233	112.17319	5	c
+SamWon House	Jalan Adityawarman 55, Surabaya	-7.29461	112.73042	5	f
+Java Cat House	Jalan Kapas Madya 4H 5, Surabaya	-7.32918	112.74161	5	
+Jemur Andayani House	Jl. Jemur Andayani No.23, Surabaya	-7.32778	112.73825	5	
+Garden House	Jalan Raya Dukuh Kupang Barat 27, Surabaya	-7.28267	112.71320	5	
+Deviro House of Beauty	Jl. KH. Wahid Hasyim No.1, Jombang	-7.53860	112.23785	5	
+Sweet House	Jl. Anyelir No.4, Kediri Kabupaten	-7.75409	112.17857	5	
+Rizky Guest House	Jl. Danau Limboto Raya F5K19, Malang Kota	-7.96987	112.66185	5	
+Club House Regency 21	Jl.arif rahman hakim, Surabaya	-7.30078	112.64915	5	
+GELIGI Dental House	Ruko Perumahan Tiara Indah, Jl. DR. Soebandi No.209, Jember	-8.15016	113.71271	5	h
+Software House Maxtech	Jl. Raya No.15, Pasuruan	-7.75200	112.73177	5	
+Butterfly Fashion House	BNI Pasar Atom, Jalan Bunguran 45, Surabaya	-7.24252	112.74297	5	
+Esemge Solution Electronic and Household Appliance	Jl. Raya Mastrip No.120, Surabaya	-7.33553	112.70380	5	
+Sate House Bogowonto	Jalan P Diponegoro 93, Surabaya	-7.28780	112.73477	5	f
+House of Pinisi – Cafe & Event Sidoarjo	Jl. Permata Sukodono Raya No.27, Sidoarjo	-7.39899	112.67571	5	c
+Grafita House	Dusun Watu Ulo, RT.01/RW.01, Banyuwangi	-8.22797	114.33930	5	
+AK9 Worm House	Jl. Bukit Karang Blok AK No. 9, Tuban	-6.90191	112.03925	5	
+Bon Ami Steak House	Cempaka, Surabaya	-7.32047	112.77061	5	f
+Nibras House	Tulungagung	-8.17109	111.78275	5	
+Farmer House	Jalan Jagung Suprapto 60, Surabaya	-7.35397	112.76627	5	f
+AA GUEST HOUSE Malang	Jalan Perumahan Mutiara Jingga 42, Malang	-7.92744	112.61552	5	
+Antosa House Specialist	JL. Kertajaya II, Jember	-8.17632	113.68851	5	
+House of dr. Dewi aries - aesthetic clinic	Jalan Raya Sukowati 640A, Sragen	-7.42855	111.01643	5	h
+House Petshop Story	Jalan Brigjen Katamso 60, Kediri	-7.82854	112.01353	5	
+DG Pet House	Jalan Jambu 3, Sidoarjo	-7.34455	112.77419	5	
+RCA(houseofbeauty) bangkalan	Jl re Martadinata, Bangkalan	-7.05078	112.73215	5	
+Triple’S Housware	Jl. Danau Batur, Tegal Badeng Tim., Kec. Negara, Kabupaten J	-8.37000	114.60381	5	
+BONAMI Bakery, Steak house, Indonesian Food	Jalan Kombes Pol. M. Duryat, Surabaya	-7.27570	112.72745	5	f
+BONAMI Bakery, Steak house, Indonesian Food	Jalan Kombes Pol. M. Duryat, Surabaya	-7.26813	112.73830	5	f
+Nibras house kanor	Jl.raya kanor sumberrejo (depan pasar kanor) kab bojonegoro	-7.11447	112.04852	5	
+Gutenham Coffee House	Jl. Mt Haryono 9 No.332, Malang Kota	-7.94262	112.61158	5	c
+Urban Boarding House	Jl. Griyashanta Eksekutif No.20 P 19, Malang	-7.94221	112.62001	5	
+House Of Sambal HW 7	Jl. Hayam Wuruk, Pasuruan	-7.64720	112.90369	5	f
+GREEN HOUSE menjual Bunga Lily.anggrek aglonema.dll	dusun jagung.kec.kras.kab.kediri	-7.94769	111.96375	5	
+Dewandaru Boarding House	Jl. Dewandaru No.29, Malang	-7.94975	112.62350	5	
+Nibras House Winong Kidul Pati	Pati	-6.81938	111.10677	5	
+House Of Coffee	Jalan Raya Banyu Urip 242, Surabaya	-7.26984	112.71897	5	c
+Wak Co Coffe House	Jl. Raya Kebonagung Kec. Puri Mojokerto	-7.54058	112.46481	5	c
+Rumah Kost Exclusive Granada Student House Malang	Jl. Kenanga, Banjartengah, Sumbersekar, Kec. Dau, Kabupaten 	-7.91417	112.56599	5	
+KV beauty house	Sebelah lapangan futsal, Dinoyo Sekolahan Gg. IV No.5, Surabaya	-7.28629	112.74200	5	
+Nibras House Sutojayan	Jl. Raya Utara RT. 03/01 Lingkungan Bulu Kalipang, Kec. Suto, Blitar	-8.16453	112.21767	5	
+deLantus House	Keprabon 07/05, Karanganyar	-7.61497	111.08308	5	
+Kayu Kopi Yubi House	krajan a bangsalsari, Jember	-8.20128	113.53315	5	
+Noodle House & Kitchen	Galaxy Mall Ext. 4th floor, Sidoarjo	-7.34597	112.77842	5	f
+HOUDVAN Coffee Co	Jl. Ikan Arwana No.J 14, Malang Kota	-7.92476	112.63293	5	c
+Loji Rejo Guest House	Villa Puncak Tidar blok H- No.14) Karangwidoro, Jl. Karang A, Malang Kabupaten	-7.95733	112.59097	5	
+Emanuel Guest House	Jalan Darmo Permai Utara 44, Surabaya	-7.27883	112.68640	5	
+House of Barber-By Mr Stylish	Jalan Melati 26, Blitar Kota	-8.10421	112.16631	5	
+Family Guest House	Jl. Dr. Wahidin Sudiro Husodo, Tulungagung	-8.05577	111.91199	5	
+D'Amor Coffee House & Resto	Jl. Sunan Ampel No.21, Pasuruan	-7.65416	112.90648	5	c
+Kalandra Guest House - Four-Bedroom House	Griya Mapan Krajan Brotonegaran Nomor 76H, Ponorogo	-7.87670	111.46036	5	
+Cotton House Pati, Konveksi Seragam, Penjahit Seragam, Supplier Seraga	Jalan Kol. Sugiono 10C, Pati	-6.74340	111.03406	5	
+Lentera Software House	Jalan Raya Banjar Sugihan 100, Surabaya	-7.25313	112.65543	5	
+Stream Guest House	Malang	-7.97402	112.59559	5	
+Omah mertuo guest house	Jalan Candi Sewu 31, Banyuwangi	-8.21638	114.36823	5	
+Glamruna Beauty House	Jalan Balerina Raya Rd C1/17, Surabaya	-7.28837	112.64902	5	
+Club House Puncak Trawas	Trawas, Pacet	-7.66997	112.59554	5	
+Arjuna Houseware dan LarisB&T	jln.wonokerto Rt02 rw01 bantur, Malang	-7.97778	112.62801	5	
+Smart House English Course	jl. kemuning no. 6 suropati, Malang Kabupaten	-8.09685	112.73614	5	
+House Of Technology	Jl. Kalimantan No.14, Jember	-8.15992	113.71404	5	
+Smart House	Jl Reksodiputro, Blora	-6.97434	111.41347	5	
+Nibras House	Jalan Bromo 100, Blitar Kabupaten	-8.07774	112.32677	5	
+Villa Elawana Resort & Town House	Madiun	-7.61655	111.52377	5	
+Sepanjang town house	Sidoarjo	-7.35013	112.69399	5	
+House Of Lian	Jalan Bratang Gede 51, Surabaya	-7.29813	112.75122	5	
+oscat cat house	Jl. Anggrek Vanda No.4a, Malang Kota	-7.95625	112.62605	5	
+VVIP Tazkia Guest House 1	Perumahan Bukit Bestari Indah, landungsari, Dau, Malang, Ind	-7.96150	112.56229	5	
+MieJell Rika House	Jl. Kebonsari, Jombang	-7.57308	112.34738	5	f
+House of Bougainville	Jalan Surya Tenggelam 10, Surakarta	-7.55364	110.85419	5	
+JJ Promotion In House Production Communication and Strategy	Jalan Raya Jemur Sari 203, Surabaya	-7.31713	112.75224	5	
+Jawaica Printing House	Jl. Cemp. No.82 RT 2, RT.2/RW.22, Jember	-8.31946	113.55524	5	
+Guest house Universitas brawijaya malang	Sidoarjo	-7.51989	112.70535	5	
+House of Learning	Villa Bukit Indah AAL, Jl. Pakuwon Indah No.82, Surabaya	-7.29813	112.67047	5	
+Relic House	Jl. Mawar Blok - B Dsn. Betiring Ds. Banjarsari - Cerme, Gresik	-7.20704	112.56950	5	
+Emanuel Guest House	Jalan Darmo Permai Utara 44, Surabaya	-7.27616	112.68706	5	
+Nibras House Letda Sucipto	Jl. Letda Sucipto, Tuban	-6.88259	112.01952	5	
+Tsurayya House	Dsn Dukuh, Sudimoroharjo, Wilangan, Nganjuk Jawa Timur	-7.66456	111.78811	5	
+Aqiela Muslim House	61471, Perum Cluster Kurnia Asri 3 No.A-33 Blok A-33, Jombang	-7.59082	112.23787	5	
+Dm_house cafe	Jl.Halim Perdana Kusuma, Burneh, Khayangan Residence, Kec. B	-7.04995	112.74638	5	c
+Nibras House Srengat	Jl. Raya Dandong (depan SD Dandong) Srengat, Blitar	-8.07178	112.07783	5	
+Alekz Guest House Banyuwangi	Jalan Raya Jember, Banyuwangi 68462, Indonesia	-8.30099	114.30249	5	
+Midas Pancakes Coffee House	Jalan Mojopahit 145, Mojokerto	-7.55702	112.37256	5	c
+House of Athaya	Jalan Airlangga 46, Surabaya	-7.27070	112.75929	5	
+Pagesangan Town House	Jalan Pagesangan I 47, Surabaya	-7.33211	112.71105	5	
+Tompotika Housing PT	Jalan Manyar Tirtomoyo 63, Surabaya	-7.28708	112.76678	5	
+PT House of Quality Indonesia	Jalan Majapahit 68, Surabaya	-7.28309	112.73921	5	
+Takidy House	Pasuruan	-7.57271	112.71400	5	
+Nibras House Tulangan Sidoarjo	Jl. Griya Flamboyan No.Gang 3A, RT.15/RW.05, Sidoarjo	-7.48221	112.64510	5	
+Zahra House of Chocolate	Jalan Letjen Suprapto II/32, Jember	-8.18574	113.70284	5	f
+Laris Houseware	Panglima sudirman, Malang Kabupaten	-8.16501	112.69317	5	
+House of Wok	Tunjungan Plaza 1 Lantai 4 No. 51-56, Jl. Basuki Rahmat No.8, Surabaya	-7.26337	112.74068	5	f
+Grey House Homestay	Perumahan Borobudur Regency, Banyuwangi	-8.22227	114.36507	5	
+Green House Bangga Petani Muda	RT 3 b Desa Sambogunung Kecamatan Dukun, Gresik	-6.98700	112.49590	5	
+D'lapan Coffee House	Jalan Selowogo, Situbondo	-7.73026	113.79659	5	c
+Rus Canary House	Jalan Kelud XVI 2, Mojokerto	-7.49368	112.43290	5	
+Eatrock Coffee House	Pondok Jati, Sidoarjo	-7.44019	112.70499	5	c
+Mamita's Snack House	Jangkang, Desa Wotan, Kecamatan Sukolilo, Pati Jawa Tengah	-6.92101	110.90804	5	f
+Safa Boarding House	Jalan Bendungan Sigura Gura, Malang	-7.95785	112.60939	5	
+Noodle House & Kitchen East Coast	Kejawan Putih, Surabaya	-7.26718	112.77322	5	f
+Tea House E-Mall	WTC SBY, Jalan Pemuda No.27-31, Lt.5 Food Galeria, Surabaya	-7.26299	112.74816	5	c
+House of AKARA	Jalan Ikan Tombro 115, Malang	-7.92790	112.63235	5	c
+OPEN HOUSE Perumahan Lantai 2 Exclusive New Desain di Gedangan Sidoarj	Jalan Singo Menggolo 3, Sidoarjo	-7.40085	112.70148	5	
+Rakki Curry House	LOOP Graha, Surabaya	-7.33011	112.71584	5	f
+Ijen Resto & Guest House	Ijen road | Desa Taman Sari, Banyuwangi	-8.23044	114.34895	5	
+Nibras house kanor	Jl.raya kanor sumberrejo (depan pasar kanor) kab bojonegoro	-7.13499	112.00900	5	
+Club House Dharmahusada Regency	Surabaya	-7.27220	112.78646	5	
+House of cana	Ruko Manyar Indah, Jl. Ngagel Jaya Sel. Blok G No.27, Surabaya	-7.29475	112.76018	5	m
+Nibras HOUSE Bululawang	Jalan Raya Bululawang 244, Malang Kabupaten	-8.07433	112.64101	5	
+Tsurayya House	Dsn Dukuh, Sudimoroharjo, Wilangan, Nganjuk Jawa Timur	-7.65324	111.78690	5	
+Tea House Caffee , Kebun Teh Malang	Kebun Teh, Malang Kabupaten	-7.85173	112.65640	5	c
+Guest house syariah buring	Jalan Buring 3, Malang Kota	-8.01071	112.65514	5	
+Ijen Hill guest house	Jl. Raya Lijen No.352, Banyuwangi	-8.21772	114.30939	5	
+Aiko_houseware	Jl. Setiabudi Timur No.168B, Kanigoro, Kec. Kartoharjo, Kota	-7.63458	111.54498	5	
+Skandia House	Jalan Ir H Juanda 6, Tulungagung	-8.05201	111.90298	5	
+Study House Surabaya	Jalan Kalibokor Selatan 172, Surabaya	-7.28767	112.76112	5	
+The House of Training Centre	Jalan Muria Raya 60, Mojokerto	-7.45677	112.45457	5	
+Kiddie House	Jalan Bukit Dieng 3 2A, Malang	-7.97371	112.60027	5	
+Gloria Noodle House	PTC lantai UG blok E7, Surabaya	-7.31895	112.70892	5	f
+Wood House Creative	Ds. Madigondo RT. 13/V, Magetan	-7.65862	111.49171	5	
+Nibras House Kab Blitar Wlingi	Jl. Bromo No.9, Blitar	-8.07419	112.32839	5	
+House of Ricky Wedding Galery	Jl. Junggo No.10, Malang Kota	-7.96153	112.63394	5	
+House Coffee	Banyuwangi	-8.56502	114.10585	5	c
+Guest House Organik Syariah Malang	Jl sulfat Malang\n	-7.96343	112.65100	5	
+Chijji House	Jalan Watu Ulo, Jember	-8.38247	113.59536	5	
+House of Wok	Jalan Gubeng Pojok 1, Surabaya	-7.26173	112.75045	5	f
+The House Thematic Village	Nirwana Sulfat 34, Malang Kota	-7.95660	112.65675	5	
+Pabrik Plastik UV - Green House	Perumahan Prima Garden Estate 22, Sidoarjo	-7.41843	112.66743	5	
+Housparahayu Probolinggo	Gang 3 16, Probolinggo Kota	-7.74492	113.21709	5	
+Sky House Genteng	Jln Kalisetail Genteng Banyuwangi	-8.34224	114.14863	5	f
+Dwiga house jl. Banjarsari asri	Jl. Banjarsari Asri XIV No.31, Gresik	-7.17944	112.58538	5	
+Purnama guest house & karaoke	Jalan Jenderal Gatot Subroto 100, Pacitan	-8.19952	111.10275	5	
+Koces Birds House	Jalan Demak Timur 6 90, Surabaya	-7.25025	112.72472	5	
+Nathania Snack House	Jalan Kejawan Putih Tambak 17, Surabaya	-7.30936	112.80820	5	c
+Green House Puring Indah	Pasuruan	-7.61961	112.68880	5	
+Latansa Zakiyya House	Jl. WR. Supratman No.54, Bojonegoro	-7.14777	111.89012	5	
+Bukit Trawas Club House	Mojokerto	-7.65969	112.60125	5	
+Decking House	Kudus	-6.82077	110.89949	5	
+Edelweiss Beauty House	Jl. Raya Palur Gg. Sidobejo No.120, RT.4/RW.3, Karanganyar	-7.56774	110.87231	5	
+Putra Dewa Boarding House	Jl. Padepokan, Krajan, Ngrupit, Kec. Jenangan, Kabupaten Pon	-7.82242	111.54359	5	
+Fitness & Gym Center's Istana Dieng Club House	Istana Dieng, Malang Kabupaten	-7.88962	112.59680	5	
+Nibra's House Kota Kediri	Jalan Kawi 20, Kediri	-7.80602	112.00257	5	
+Alfians House	Jl. KHR Abdul Fattah No.07J Rt04, RW.04, Tulungagung	-8.05635	111.89744	5	
+Jasson Guest House	Jalan Keben 2, Malang	-8.00943	112.62122	5	
+MM House and Resto	Jl. Brawijaya No.128, Kediri Kabupaten	-7.75565	112.17972	5	
+House of PERKI Surabaya	Jl. Manyar Jaya II No.10-12, Surabaya	-7.29535	112.76962	5	
+Light house	Barata Jaya, Surabaya	-7.29609	112.75770	5	
+Gudang Houseware Surabaya	Kebraon Indah Permai B53, Surabaya	-7.32473	112.69353	5	
+House of Tufiana	Jl. Tirta Raya No.26, Sidoarjo	-7.35340	112.73808	5	
+Guest house Bromo view	Pasuruan Kabupaten	-7.89097	112.91145	5	
+Nibras House Kedungpring	Jl. Ahmad Yani No.01, RT.02/RW.03, Lamongan	-7.16982	112.19840	5	
+OYO 1562 Green House	Jl. Simpang Borobudur Utara 4 No.12, Malang Kota	-7.93682	112.63922	5	
+House of WOK - MOG	Mall Olympic Garden, Jl. Kawi No.24 Lantai 3 TF, Malang Kota	-7.97708	112.62360	5	f
+Loemintu Caffe House	Jl Arjuna, Blitar	-8.16829	112.21601	5	c
+Pondok Nirwana Guest House	Jl. Yos Sudarso No.28, Sidoarjo	-7.44483	112.72129	5	
+Culinary Sentra Dharmawangsa / Hokky Open 24 Hours	Jl. Dharmawangsa, Surabaya	-7.26732	112.75618	5	f
+Leadership House	Jl. Loncat Indah, Malang	-7.92141	112.61913	5	
+Hill House Tulungagung	Unnamed Road, Tulungagung	-8.23173	111.99991	5	
+Oceanic House	Jl. Yos Sudarso No.16, Kediri Kabupaten	-7.76075	112.19575	5	
+Nibras House	Jl. Pamotan No.Km 02, Rembang	-6.75412	111.48479	5	
+GBI House Of Healing	Jl. Rajawali No.70, Surabaya	-7.23425	112.73186	5	m
+BNI Sepanjang Town House	ruko town house, Sidoarjo	-7.35187	112.69260	5	
+New Asipra Guest House	Jl. Mataram No.45, Banyuwangi	-8.22495	114.36178	5	
+Amsterdam Garden Resto and Steak House	Jalan Pahlawan Trip 25, Malang	-7.96710	112.61976	5	c
+Savira Guest House	Surabaya	-7.31421	112.74390	5	
+Bin Hasy Guest House	Banyuwangi	-8.45008	114.09979	5	
+Alekz Guest House	Banyuwangi	-8.25798	114.33678	5	
+House Of Lantika Kost	Jl. Gadel Sari Madya I No.9A, Surabaya	-7.26911	112.67455	5	
+Nibras House distributor	Jalan Ruko 7, Banyuwangi	-8.21514	114.37070	5	

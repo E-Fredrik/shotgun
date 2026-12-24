@@ -1,0 +1,29 @@
+HARDRIDE Bicycle Cafe	Jalan S Parman 15, Madiun	-7.62339	111.53361	9	c
+Cafe Bicopi	Jalan Raya, Jl. Dr. Ir. H. Soekarno Merr No.678, Surabaya	-7.34159	112.78570	9	c
+Maju Bicycle	Jl. Trunojoyo No.26, Malang Kota	-7.97444	112.63681	9	
+Bicap Jagalan	ITC Mega Grosir, Lt. 3, Blok FC 28, Jl. Gembong No.20-30, Surabaya	-7.24136	112.74704	9	f
+SIT BIC	Jl. Rajawali II No.84, Pasuruan	-7.66966	112.90015	8	
+Toko Adirta Bicycle Shop	Jl. Raya Sidodadi, Blitar	-8.03942	112.24783	8	
+BIC MALANG	Perum Griya Shanta Blok D No. 320, Jalan Soekarno Hatta, Moj, Kota Malang	-7.94097	112.62251	8	
+Candu Bicara	Perumahan Griya Husada A4/2, Malang Kabupaten	-7.82421	112.71806	8	c
+Bica Frozen Food Tuban	Bica Frozen Food Tuban	-6.88508	112.03954	8	f
+Karunia Bicycle	Jalan Rajasa 6, Malang Kota	-8.02211	112.64310	7	
+Permana Bike Singosari, Technical Support Bicycle	Jalan Kertarejasa 63, Malang	-7.88604	112.66682	7	
+Wijaya Indonesia Makmur Bicycle Industries PT	Jalan Raya Bambe Driyorejo Km 20, Surabaya	-7.35530	112.65623	7	
+Bicopi Brilliant Coklat Kopi	jalan ir Soekarno, Kecamatan Gunung Anyar	-7.34318	112.78629	7	c
+Karunia Bicycle	Jalan Rajasa 6, Malang	-8.02488	112.63593	7	
+Bicycle Shop Bing Jaya	Jalan Kapas Krampung 34, Surabaya	-7.24898	112.75714	7	
+Mustofa Custom Bicycle	Badas	-7.72933	112.23455	7	
+Kantor Desa Bicak	Jalan Raya Modongan, Mojokerto Kabupaten	-7.50034	112.38922	7	
+Cara Bicara Course	Jalan Diponegoro 1, Batu	-7.87399	112.52917	7	
+Zirgo Bicom Jatim	Ruko Depan Perumnas Bogo jl.RA Kartini,Mulyosari, Bogo Kidul, Kediri Kabupaten	-7.71529	112.13200	7	
+Bicorong		-7.05353	113.54514	7	
+Toko Bunga Bickley Florist	Ruko, Jl. Taman Tiara Jl. Taman Tiara Regency No.5, Sidoarjo	-7.44157	112.71518	7	
+Masjid Ashabul Quran SMPIT BIC Yayasan Fasihul Quran	Jalan Rajawali 99, Pasuruan	-7.67852	112.89703	7	m
+SBG BIC Tegalbang	Jalan Masjid Hikmah, Banjarsari, Tuban	-6.93505	112.09940	6	
+PT. Q-BIC Space Indonesia	Wisata Bukit Mas 2, Ruko Paris Junction RE-02, Surabaya	-7.31208	112.66586	5	
+SMPIT BIC Bondowoso	Bondowoso	-7.91672	113.81890	5	
+Pempek Bicek Utik	Jalan Medayu Utara 8a, Surabaya	-7.32065	112.79984	5	
+United Bike Sukun Bicycle	Jl. S. Supriadi No.15, Malang Kota	-8.00014	112.61815	5	
+Ima Shop Bicak	Gang 2, RT.03/RW.02, Mojokerto Kabupaten	-7.50705	112.39487	5	
+PonPes Bicharul Muta'alimin	Jalan Raya Pamotan, Rembang	-6.76898	111.56779	5	

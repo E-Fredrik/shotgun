@@ -1,0 +1,7 @@
+Cafe Prima	Jl. Raya Dampit-Lumajang	-8.19485	113.08132	9	c
+SMA Candipuro	Jl. Jend. Sudirman No.61, Lumajang	-8.19719	113.08264	8	
+adituka_alislam	Jalan Jendral Sudirman no 59, Lumajang	-8.19460	113.08131	8	
+Klinik Nahada	Lumajang	-8.19733	113.08349	7	h
+sdit_permata_candipuro	Jalan jendral Sudirman no 59, Sumberrejo Candipuro, Lumajang	-8.19469	113.08138	6	
+Sekolah Al Islam Madani	Jalan Jenderal Sudirman 8, Lumajang	-8.19947	113.08578	6	
+Sekolah Al Islam Madani	Jln. Jendral Sudirman no 59, Lumajang	-8.19469	113.08138	6	

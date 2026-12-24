@@ -1,0 +1,37 @@
+RSU Fastabiq Sehat PKU Muhammadiyah	Jl. Raya Pati - Tayu No.Km 3	-6.72901	111.05128	9	h
+RS PKU Muhammadiyah Cepu	Jl. Ronggolawe No.137, Blora	-7.15126	111.58429	9	h
+RSU PKU Muhammadiyah Rogojampi	Jalan Diponegoro No.20, Banyuwangi	-8.30465	114.29597	9	h
+RS PKU Muhammadiyah Sekapuk	Jalan Raya Dandels No.21, Sekapuk, Ujungpangkah, Gresik	-6.95652	112.50418	9	h
+RS PKU Muhammadiyah Pamotan Rembang	Jalan Pamotan 21, Rembang	-6.76444	111.48972	9	h
+Rs Pku Muhammadiyah Karanganyar	Karanganyar	-7.58449	110.92813	9	h
+Hospital PKU Sragen	Jl. Raya Sragen - Solo No.Km. 8	-7.46022	110.95319	9	h
+PKU Muhammadiyah Hospital	Jalan Raya Jepon, Blora	-6.97128	111.45025	9	h
+RS PKU Muhammadiyah Wonogiri	Jl. Durian No.28, Wonogiri	-7.81565	110.92994	9	h
+RSU PKU Muhammadiyah Mojoagung	Jl. Raya Sumobito No.03 Terusan Gambiran-Betek, Jombang	-7.56718	112.33887	9	h
+PKU Muhammadiyah	Jalan Sayid Sulaiman, Jombang	-7.56982	112.33841	8	h
+PKU Muhammadiyah	Jalan Sayid Sulaiman, Jombang	-7.56814	112.34502	8	h
+Klinik PKU Muhammadiyah Dukun	Jl. Timur Alun-alun No.219, Gresik	-7.00992	112.50749	8	h
+Rs Pku Muhammadiyah Masaran	Jl Raya Masaran-sragen	-7.46033	110.95310	8	
+Klinik PKU Muhammadiyah Pacitan	Jl. Manggribi No.41B, Pacitan	-8.19775	111.11876	8	h
+RS PKU Muhammadiyah Surabaya	Jl. KH Mas Mansyur No.180 - 182, Surabaya	-7.22989	112.74107	8	h
+Pku Kalitidu	KAlitidu, Bojonegoro	-7.12974	111.76418	8	h
+Rumah Sakit PKU Nambangan	Nambangan Selogiri, Wonogiri	-7.75703	110.88161	8	h
+PKU Muncar	Jl. Brawijaya, Banyuwangi	-8.43620	114.32870	7	h
+Rumah Sakit Umum Pku Muhammadiyah	Jalan Letjen Suprapto 12, Grobogan	-7.02172	110.96258	7	h
+Klinik Utama Rawat Inap PKU Muhammadiyah	Dusun Mancilan Kauman Mojoagung, Jombang	-7.56809	112.34516	7	h
+Rsu Pku Muhammadiyah Mojoagung	Jalan Raya Sumobito 03, Jombang	-7.57090	112.33987	7	
+RS PKU Muhammadiyah Sragen	Jalan Solo-Sragen 8	-7.46586	110.93489	7	
+RS PKU Muhammadiyah Sragen	Jalan Raya Solo-Sragen KM/11	-7.47338	110.92780	7	
+Rumah Sakit PKU Muhammadiyah	Jl. Jend. A. Yani, Karanganyar	-7.58487	110.92751	7	h
+Klinik PKU Muhammadiyah Pamotan - Rembang	Jalan Raya Jatirogo KM/1, Rembang	-6.76375	111.48744	7	
+PKU Muhammadiyah Pamotan	Rembang	-6.75565	111.48692	7	h
+PKU UNIDA Gontor	jl. Siman, Ponorogo	-7.88167	111.49239	7	
+Panti Asuhan Yatim PKU Muhammadiyah Cab. Blimbing	wonorejo Rt 4 Rw 3, Polokarto, Lamongan	-6.87445	112.29713	7	
+Rumah Sakit Umum PKU Muhammadiyah	Jl. Raya Sragen - Solo	-7.46035	110.95318	7	h
+PKU Muhammadiyah Hospital Baturetno	Jl. Raya Solo - Pacitan No.KM.2, Wonogiri	-7.99346	110.93495	6	
+PKU Karangasem-ER	Jalan Raya Paciran 170, Lamongan	-6.87002	112.34050	6	h
+PKU Muhammadiyah Batuwarno	Wonogiri	-7.98542	111.00684	5	h
+Rs PKU Muhammadiyah	Jalan KH Ahmad Dahlan 31, Ponorogo	-7.82838	111.53484	5	h
+Klinik Pku Muhammadiyah Kalitidu	Bojonegoro	-7.13829	111.76563	5	h
+Klinik PKU Muhammadiyah Kertosono	Lambang Kuning, Jl. Lengkong No.68, Nganjuk	-7.58644	112.08837	5	
+Rsu Fastabiq Sehat Pku Muhammadiyah Pati	Tambakromo	-6.87530	111.00731	5	

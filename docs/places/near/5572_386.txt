@@ -1,0 +1,15 @@
+Etawa_indonesia	Dusun kerjo, Madiun	-7.73979	111.45769	9	
+Ayam Panggang Bu Idang	Unnamed Road, Madiun	-7.73089	111.45749	9	f
+Smk Ar-Rohman Tegalrejo	Jl. Raya, Magetan	-7.73524	111.45053	9	
+MTs Ar-Rohman Tegalrejo	Magetan	-7.73826	111.45009	8	
+MIN 9	Semen, Nguntoronadi, Magetan	-7.73667	111.44991	8	
+Pondok Pesantren Modern Babussalam	Pondok Modern Babussalam Kerjo Mojorejo, Kebonsari, Madiun	-7.73914	111.45945	7	
+Markas EsQi Production	Jln.Watu Gede, Magetan	-7.73610	111.44147	7	m
+Masjid Al-Asnawi	Dukuh Dosaren RT 11 RW 02 Desa Semen, Kecamatan Nguntoronadi	-7.73381	111.45525	7	m
+Kali Kenteng (vattendrag i Indonesien, Jawa Timur, lat -7,74, long 111		-7.73778	111.45583	7	
+Kampung KB DesaSemen	Desa Semen Kecamatan Nguntoronadi, Magetan	-7.72957	111.45337	7	
+Pirukunan Sasmitha Jati Kota Malang	Ndosaren desa semen kec. Nguntoronadi Magetan	-7.72968	111.45341	7	
+Masjid Ar-Rohman	Takeran	-7.73115	111.45126	5	
+Pesantren Ar- Rohman	Takeran	-7.73850	111.44585	5	
+Wignyo Sumarwan	Unnamed Road Suro, RT.004/RW.002, Magetan	-7.72851	111.45495	4	c
+Masjid Al Hidayah	Magetan	-7.72898	111.44689	4	m

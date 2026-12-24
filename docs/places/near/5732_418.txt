@@ -1,0 +1,103 @@
+Ary Computer	Jl. Majapahit No.01, Jembrana	-8.36198	114.64845	9	
+Srikaya Aksesoris Pernak Pernik Aksesoris Negaroa	Jl. Pulau Buru, Jembrana	-8.36605	114.64362	9	
+Kantor Perbekel Desa Batuagung	Jalan Patih Jelantik 2, Jembrana	-8.36054	114.64342	9	
+Kampus Monarch Bali - Negara	Jalan Pulau Irian 6, Jembrana	-8.36323	114.64150	9	
+Pasar Umum Jembrana	Jalan Ngurah Rai, Jembrana	-8.36197	114.64243	9	f
+Warung Mbah Duok	Jalan Hayam Wuruk 23, Jembrana	-8.36171	114.64626	9	f
+Desa Dangin Tukadaya	Jl. Majapahit No.02, Jembrana	-8.36205	114.64847	9	
+Toko Cetasa Mart	Jl. Sriwijaya No.Desa, Jembrana	-8.37037	114.64925	9	s
+SD Negeri 1 Dangin Tukadaya	Jl. Blambangan, Jembrana	-8.36432	114.64813	9	
+RSU BaliMed State	Jl. Hayam Wuruk No.23, Kel, Jembrana	-8.36119	114.64576	9	h
+Pura Candi Rawi	Jl. Hayam Wuruk, Jembrana	-8.36081	114.64299	9	m
+SD Negeri 1 Sangkaragung	Jl. Sriwijaya, Jembrana	-8.37247	114.64897	8	
+Kedai Glorie Bali	Jl. Sriwijaya, Jembrana	-8.37281	114.64932	8	c
+Local Ice Dangintukadaya	Jl. Sriwijaya, Jembrana	-8.36686	114.64859	8	c
+Apotek Paris Farma	Dangin Tukadaya Jembrana	-8.36173	114.64626	8	h
+Arundaya Motor Negara	Jl. Jendral Sudirman No.88, Batuagung, Kec. Jembrana, Kabupa	-8.36054	114.64243	8	
+Praktek Sore drg. Indah Permatasari	Jalan Hayam Wuruk 23, Jembrana	-8.36149	114.64495	8	h
+Anugrah Plastik	Jl. Ngurah Rai, Jembrana	-8.36180	114.64246	8	
+Warung Rujak Gaul Menega	Jl. P. Irian No.78, Jembrana	-8.36661	114.64132	8	s
+IPDAY Store	Jl. Hayam Wuruk No.Desa, Jembrana	-8.36050	114.64198	8	
+Pondok Pesantren Firdaus BALI	Jembrana Bali	-8.36214	114.64848	8	
+Ud. Dika	Jl. Pulau Bali, Jembrana	-8.36237	114.64011	8	s
+Klangen Ethnic Bali Store	Jl. Pulau Sumatra No.46, Jembrana	-8.36234	114.64406	8	
+Bali Fish Aquarium	Jl. Hayam Wuruk, Jembrana	-8.36147	114.64485	8	
+Toko Estetika Busana	Jl. Ngurah Rai No.212, Jembrana	-8.36159	114.64171	8	
+Masjid Baitussholihin	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.36175	114.64548	8	
+Graha Insan Surya	Jalan Ngurah Rai 212, Jembrana	-8.36159	114.64166	7	
+Balimed Hospital, Negara, Jembrana, Bali	Jembrana	-8.36098	114.64587	7	h
+Kursus Menjahit Wiguna	Jalan Pulau Bali 14, Gianyar	-8.37007	114.64292	7	
+Puri Agung Pacekan Jembrana	Puri Agung Pacekan Jembrana	-8.36315	114.64204	7	
+GIS Negara	Jalan Ngurah Rai 212, Jembrana	-8.36158	114.64170	7	
+RM Padang Restu Bundo	Jembrana	-8.36060	114.64192	7	f
+Sepeda Bike	Gang Mawar 14, Denpasar	-8.36394	114.64198	7	
+Sanggar Pradnya Swari	Jalan Pulau Irian 35, Jembrana	-8.36377	114.64217	7	
+Babi Guling Bu Yuni	Jalan Ngurah Rai, Jembrana	-8.36140	114.64056	7	f
+Puri Kaleran Jembrana	Jl. Ngurah Rai, Jembrana	-8.36159	114.64285	7	m
+Kantor Lurah Sangkaragung	Jl. Sriwijaya, Jembrana	-8.37278	114.64920	7	
+Ganes Orchid Sebual	Jalan Sabda Palon Dusun Sebual Desa Dangintukadaya, Jembrana	-8.36211	114.64848	7	
+Cwan Phonsel Negara	Jembrana	-8.36229	114.64806	7	c
+Biangmongkeg Wild & Free	Jl. P. Irian, Jembrana	-8.36300	114.64240	7	f
+Bakso Pak Sugeng Negara	Sangkaragung, Jembrana	-8.36228	114.64875	7	f
+Puskesmas Dangin Tukadaya	Jl. Hayam Wuruk No.68, Jembrana	-8.36226	114.64864	7	h
+D&d Atribut	Belakang Pasar Umum Jembrana, Dauhwaru, jembrana, Bali	-8.36244	114.64221	7	
+Pura Gede Jembrana	Jalan Hayam Wuruk, Jembrana	-8.36096	114.64339	7	m
+Warung Simple	Jl. Serma Gara, Jembrana	-8.36134	114.64122	7	
+Wirnaya Artha Motor	Pengeragoan Dauh Tukad, Jembrana	-8.36667	114.64999	7	
+Batuagung, Jembrana	Jembrana	-8.36026	114.64334	7	
+Desa Sangkaragung, Jembrana-Bali	Jembrana	-8.37566	114.64981	7	
+Bank BRI UNIT Jembrana	Jl. P. Irian No.15, Jembrana	-8.36284	114.64251	6	a
+Pura dalem Sangkaragung	Pura Dalem Desa Pekraman Sangkaragung, Jembrana	-8.36841	114.64761	6	m
+Yayasan Suar Agung	Sangkaragung Jembrana	-8.37532	114.64862	6	
+Puri Andul Jembrana	Jalan Patih Jelantik Batuagung Kec. Jembrana	-8.36054	114.64317	6	
+Lowcall Bali Desain Grafis	kantor perbekel desa, Jl. Sawe Batu Agung, Jembrana	-8.36022	114.64340	6	
+Premana Loundry	Jl. Majapahit, Jembrana	-8.36194	114.64844	6	
+Sanggar Seni Gayatri OnArt	Sangkaragung Jembrana	-8.37454	114.64872	6	
+Kedai 5758	Jalan Denpasar - Gilimanuk, Jembrana	-8.36226	114.64844	6	c
+Merajan Dadia Pasek Gelgel	Unnamed Road, Jl. Pulau Sumatra Lingk. Pemedilan No.29, Jembrana	-8.36235	114.64318	6	m
+CN Grafika Production	BR.TUNAS MEKAR, DS. MANISTUTU, KEC.MELAYA, Jembrana	-8.36667	114.64999	6	
+pasar jembrana	Jembrana	-8.36258	114.64467	6	f
+Akupunktur Negara	Jalan Pulau Irian 6, Jembrana	-8.36323	114.64150	6	
+Toko SWT	8f8db5a29cb0c03, Jembrana	-8.36227	114.64897	5	s
+Raja Corner	Jl. Ngurah Rai, Jembrana	-8.36149	114.64111	5	s
+Arcana Laundry	Jl. Sriwijaya, Jembrana	-8.36745	114.64866	5	
+Salon Manik Ayu	Jembrana	-8.36304	114.64465	5	
+Ud. Agus Karya	Jalan Pulau Buru 44, Jembrana	-8.36478	114.64318	5	
+MOMO BALI Pet Shop	Jl. Kepuh Depan SMPN 2 Melaya, Desa Tuwed, Kecamatan Melaya, Jembrana	-8.36667	114.64999	5	
+Paud Canang Sari	Jembrana	-8.36342	114.64422	5	
+Panca-Tattwa Vegetarian	Jl.Denpasar-Gilimanuk 108x ,Br.Tembles Penyaringan ,Jembrana	-8.36667	114.64999	5	f
+Pura Trisakti Dalem Ped	Jl. Sriwijaya, Jembrana	-8.36782	114.64957	5	m
+Nyali Vape Bali	nyali vape bali, Jembrana	-8.36667	114.64999	5	
+Abing photography	Andremian Photography, Kelurahan Sangkaragung, Lingkungan, S	-8.37452	114.64868	5	
+Sinar Bangunan	Jl. Hayam Wuruk No.47, Jembrana	-8.36208	114.64806	5	
+NomNom Kidz	Jalan Brigjen Jl. Ngurah Rai No.223, Jembrana	-8.36185	114.64236	5	
+Pulukan computer&cell	Jembrana	-8.36667	114.64999	5	
+Kantor Perbekel Dangintukadaya	Jalan Raya Denpasar - Gilimanuk Dangin Tukadaya Kec. Jembran	-8.36207	114.64864	5	
+Sate Segitiga	Jl. Ngurah Rai No.237, Jembrana	-8.36128	114.64277	5	f
+Club Makepung	Jalan Pulau Irian Dauhwaru Kec. Negara, Jembrana	-8.36244	114.64317	5	
+Sideways Photo	82217, Jl. Pulau Sulawesi No.8, Jembrana	-8.36238	114.64095	4	
+Sema Desa Dangin Tukadaya	Jembrana	-8.36396	114.64565	4	
+Sate Cak ali	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.36171	114.64575	4	f
+Pondok Pesantren Riyadhus Sholihin	Jl.Raya Denpasar Gilimanuk, Jembrana	-8.36667	114.64999	4	
+Madrasah Diniyah Hidayatussibyan	Jalan Gunung Semeru Gg V 11, Jembrana	-8.36180	114.64182	4	
+Warung Bu. Arya	Jl. Sungai Berantas, Jembrana	-8.37033	114.64683	4	
+SD Negeri 1 Pengambengan	Jl.TPI Pengambengan, Jembrana	-8.36667	114.64999	4	
+Gandhi Toko	JL. Pulau Sulawesi I, No. 5, Dauh Puri Kangin, Jembrana	-8.36437	114.64040	4	
+Smp Nasional Negara	Jl. P. Irian No.56, Jembrana	-8.36536	114.64157	4	
+Salut Jalak Putih	Jl. Sriwijaya, Jembrana	-8.36924	114.64896	4	
+Depo RO Arah Jaan	Jl. Sriwijaya, Jembrana	-8.37461	114.64931	4	f
+UD. Jawa Ban Jembrana ᬳᬸᬤ᭄᭟ᬚᬯᬩᬦ᭄ᬚᭂᬫ᭄ᬩ᭄ᬭᬦ᭟	Jembrana	-8.36179	114.64664	4	
+Warung nasi buk tu	Jalan Pulau Sumatra 24, Jembrana	-8.36134	114.64391	4	f
+Warung BJ	Jalan Brigjen Jl. Ngurah Rai, Jembrana	-8.36184	114.64233	4	f
+Salon Puspa	Jl. Ngurah Rai, Jembrana	-8.36192	114.64240	4	
+Kue Balok Legenda Negara	Jl. Nusa Ceningan No.1, Jembrana	-8.36117	114.64465	4	f
+Merajan Ageng Ida Dalem Putih Jimbaran	Desa Penyaringan, Jembrana	-8.37007	114.64705	4	m
+Sincity Shop	Jl. Ngurah Rai, Jembrana	-8.36173	114.64215	3	
+Beauty Salon Agung	Jl. Sriwijaya, Jembrana	-8.36872	114.64870	3	
+Eva Jaya	Jalan Pramuka 454, Jembrana	-8.36243	114.64825	3	
+Lapangan Pemedilan	Jembrana	-8.36520	114.64527	3	
+Negara Valas	Jalan P B Sudirman 8, Jembrana	-8.36025	114.64061	3	
+Jasmine	Jalan Waturenggong, Jembrana	-8.36015	114.64066	3	
+Bidan Ni Ketut Tini Ernawati	Jl. P. Seram, Jembrana	-8.36913	114.64261	3	h
+Xl Home Bali	negara bali, Jembrana	-8.36239	114.64813	3	
+Buah Segar Toko	JL. Pulau Sumatera, No. 51, Dauh Puri Kangin, Jembrana	-8.36353	114.64353	3	

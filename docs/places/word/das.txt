@@ -1,0 +1,285 @@
+Sekolah Dasar Katolik R.A. Kartini	Jl. Jagir Sidomukti Lebar No.21, Surabaya	-7.30354	112.74755	9	
+Sekolah Dasar Yapita	Jalan Keputih Tegal 8, Surabaya	-7.29184	112.80183	9	
+Dash Automobil	Jalan Kertajaya 29, Surabaya	-7.27739	112.75202	9	
+Sekolah Dasar Negeri 2 Jambesari	Jambesari, Giri, Banyuwangi	-8.19823	114.32577	9	
+Daster Bordir Red Tulip	Jl. Tumenggung Suryo No.131d, Malang Kota	-7.95906	112.64307	9	
+Sekolah Dasar Negeri 4 Wates	Krajan Kulon, Wates, Slahung, Ponorogo	-8.02660	111.38041	9	
+Marsalia Daster Khas Malang	Jalan Puncak Borobudur 405, Malang	-7.93560	112.62418	9	
+Distributor Daster, Babydoll dan Piyama Sidoarjo	Jl. Jati Sel. I No.16, RT.002/RW.001, Sidoarjo	-7.44707	112.69425	9	
+Sekolah Dasar Negeri 1 Kamulan	Ds. Kamulan, Trenggalek	-8.09889	111.81750	9	
+Sekolah Dasar Trisula	Jl. Johor No.3, Surabaya	-7.22348	112.73335	9	
+Sekolah Dasar Margo Basuki	Jl. Jaksa Agung Suprapto Gg. 1 No.22A, Malang Kota	-7.96592	112.63177	9	
+Sekolah Dasar Kristen Anak Panah	Jl. Kenjeran No.440, Surabaya	-7.24879	112.77966	9	
+Sekolah Dasar Negeri Jebeng	Jalan Sambirejo Desa Jebeng Kecamatan Slahung, Ponorogo	-8.00254	111.42014	9	
+Sekolah Dasar Negeri Sukun 3	Jl. Rajawali No.1, Malang Kota	-7.99093	112.62013	9	
+Sekolah Dasar Mardisiswo	Jalan Teuku Umar 64, Bojonegoro	-7.15228	111.88841	9	
+Shafa Daster Motif	Jalan Monginsidi, Kp. Baru, Gg. III No.24, Bojonegoro	-7.16812	111.88076	9	
+Dasapratama	Jl. Dewi Sartika No.8 A, Nganjuk	-7.59162	112.10876	9	
+Sekolah Dasar Negeri Mantren	Dusun Klagen, Desa Mantren, Kec. Kebonagung, Kab. Pacitan	-8.22495	111.20021	9	
+Sekolah Dasar Negeri 1 Sukorejo Ponorogo	Jalan Hayam Wuruk 14, Ponorogo	-7.84852	111.41888	9	
+Vien Store Daster Modis	Jalan Yos Sudarso 3, Trenggalek	-8.05372	111.70685	9	
+Sekolah Dasar Katolik Santo Redemptus	Jl. Stadion No.172, Pamekasan	-7.15340	113.49023	9	
+POLSEK Dasuk - Sumenep	Jalan Raya, Sumenep	-6.90166	113.81381	9	
+Lantai Dasar RUANG KOPI	Jl. Samratulangi, Ngawi	-7.43604	111.44328	9	c
+Suplier Daster Jombang	GERDU LAUT, SIDOWAREK, NGORO, Jombang	-7.64526	112.23973	9	
+Putera Dasrim	Jalan Raya Candi V 2, Malang Kota	-7.95728	112.59927	9	
+Dash Bearleen Barbershop	Jl. Mayjend Sungkono No.122, Jombang	-7.54876	112.21782	9	
+Sekolah Dasar Negeri 7 Sumberpucung	Jl. Jend. Sudirman No.194 A, Malang Kabupaten	-8.15715	112.47446	9	
+Masjid Dasar Taqwa	Banaran, Sambung Macan, Dusun II, Sragen	-7.36459	111.12978	9	m
+Daster Embroidery	Jalan Jakarta No.56 Sumbersari Klojen, Malang Kota	-7.96503	112.62019	9	
+MI Dwi Dasa Warsa	Jl. Ki Ageng Tambak Boyo No.91, Mojokerto Kabupaten	-7.66773	112.60193	9	
+Puskesmas Dasuk	Jl. Raya Dasuk, Sumenep	-6.89597	113.80420	9	
+Daster Ayu by Safira Kediri	Jalan Jamsaren 26B, Kediri	-7.82142	112.01994	9	
+Sekolah Dasar Negeri Bubutan V-73	Jalan Semarang 90, Surabaya	-7.25026	112.73053	9	
+Sekolah Dasar Katolik Santo Vincentius 1	Jl. Tidar No.113, Surabaya	-7.25725	112.72143	9	
+Sekolah Dasar Putra Harapan Bangsa	Jl. Wonosari Lor No.60, Surabaya	-7.22132	112.75029	9	
+Office Dastajaya Creative	Jl. Raya Arjowinangun No.26 e, Malang Kota	-8.03767	112.63764	9	
+Sekolah Dasar Negeri Cangkringmalang II	Jl. Raya Cangkringmalang No.34, Pasuruan	-7.57627	112.73047	9	
+Sekolah Dasar Islam Baitul Mukmin	Jl. Jangkungan I No.20A, Surabaya	-7.30533	112.76350	9	
+Sekolah Dasar Negeri Sukabumi 7	Jl. Wijaya Kusuma, Probolinggo	-7.75000	113.20367	9	
+Toko Bunga Dasimoen	Jl. Dr. Sutomo No.104, Madiun Kota	-7.62970	111.52333	9	
+Sekolah Dasar Negeri Tunjungsekar	Jl. Ikan Mas I No.18, Malang Kota	-7.92700	112.63784	9	
+Sekolah Dasar Ana Maritim	Jl. Pondok Maritim Blok p19 No.34, Surabaya	-7.32704	112.68826	9	
+Sekolah Dasar Hidayatul Mustaqim	Lembaga Pendidikan Ma'arif Nu, Jl. Lombok No.1 A, Surabaya	-7.27788	112.74555	9	
+Sekolah Dasar Negeri Manduro 1	Jalan Manduro Ngoro No.279, Mojokerto Kabupaten	-7.56250	112.63984	9	
+Sekolah Dasar Muhammadiyah 07	Jl. Panglima Sudirman No.319, Malang Kabupaten	-8.10379	112.73195	9	
+Sekolah Dasar MA'arif Nu Diponegoro	Kedung Sroko V, Surabaya	-7.26289	112.75791	9	
+Sekolah Dasar Kartika	Jl. Simo Gn. Kramat Barat No.42, Surabaya	-7.27152	112.71511	9	
+Sekolah Dasar Negeri 2 Kabat	Jl. Tambong Dsn. Bodean Ds. Kabat Kec. Kabat, Banyuwangi	-8.25818	114.30058	9	
+Sekolah Dasar Negeri Sumberejo 03	Jl. Terusan Metro No.22, Batu	-7.85275	112.51912	9	
+Sekolah Dasar Negeri Ronowijayan	Jalan Ronowijayan, Magetan	-7.59795	111.45892	9	
+Distributor Daster Kencana Ungu Pasuruan, 0857-9100-4944	Gang Hasanudin III / Gang Masakan Padang Jogonalan RT 04 RW , Pasuruan	-7.64907	112.69611	9	
+Distributor Daster Kencana Ungu Pasuruan, 0857-9100-4944	Gang Hasanudin III / Gang Masakan Padang Jogonalan RT 04 RW , Pasuruan	-7.65877	112.69585	9	
+Omah Daster & Frozen Food Mr Azka	Jl.Indrokilo Gg.masjid Annur RT.02 RW.04 Dusun BuluKrajan, D, Pasuruan	-7.69213	112.69079	9	
+Sekolah Dasar Negeri Sawojajar 4	Jalan Simpang Ranu Grati 57, Malang	-7.98294	112.65113	9	
+Sekolah Dasar Negeri 1 Kamulan	Ds. Kamulan, Trenggalek	-8.09799	111.82090	9	
+Sekolah Dasar Islam Terpadu Insantama Jember	Jalan Sriwijaya 10, Jember	-8.18483	113.72134	9	
+Sekolah Dasar Islam Al-Khoiriyyah	Jl. Wonorejo Gg. Masjid No.1 - 2, Surabaya	-7.31103	112.79669	9	
+Sekolah Dasar Kristen Baptis	Jl. Simo Kwagean No.47, Surabaya	-7.26639	112.71734	9	
+Klinik Utama Dasa Medika	Jl. Diponegoro, Surabaya	-7.28505	112.73348	9	h
+Sekolah Dasar Manguni	Jl. Satelit Indah III No.6, Surabaya	-7.26538	112.69232	9	
+Sekolah Dasar Negeri Ranuagung II	Jalan Raya Tancak, Probolinggo	-7.95395	113.40060	9	
+Sekolah Dasar Negeri Gamping Dua	Jalan Raya Popoh, Tulungagung	-8.20932	111.82381	9	
+Sekolah Dasar Kristen Petra 9 Jemur Andayani	Jl. Jemur Andayani XVII No.2, Surabaya	-7.32982	112.73868	9	
+Sekolah Dasar Negeri Ngembung	Jalan Raya Ngembung, Gresik	-7.25397	112.52931	9	
+Sekolah Dasar Dahlanuddin	Jl. Gn. Anyar Tambak I No.3, Surabaya	-7.34504	112.80287	9	
+Sekolah Dasar Khadijah 3	Jl. Raya Lontar Candi Lempung No.2-4, Surabaya	-7.26939	112.66936	8	
+Sekolah Dasar Negeri Tenggulunan Candi	Jalan Tenggulunan, Sidoarjo	-7.46896	112.70863	8	
+Daster Bordir Malang	Gg. V No.26, Malang Kota	-7.97801	112.65334	8	
+Sekolah Dasar Negeri Nguling 3	Jalan Raya Kabupaten 5, Pasuruan	-7.72944	113.03896	8	
+Sekolah Dasar Nahdlatul Ulama Bangil	Jl. Untung Surapati No.366, Pasuruan	-7.59898	112.78374	8	
+Sekolah Dasar Mabadiul Ulum	Jl. Rodah Sekolahan, Surabaya	-7.28192	112.78783	8	
+Sekolah Dasar Negeri Jiken	Jalan Jiken, Sidoarjo	-7.50732	112.65786	8	
+Dasilva Batik	Jl. Simpang Tlk. Grajakan Blk. III No.14, Malang Kota	-7.94540	112.65799	8	
+Sekolah Dasar Tahfidz Al-Wildan	Dusun Margomulyo Rt.017 Rw.006 Desa Margomulyo Kecamatan Wat, Trenggalek	-8.28212	111.71638	8	
+Sekolah Dasar Taman Muda	Jl. Taman Siswa No.04, Malang Kota	-7.94897	112.63861	8	
+Sekolah Dasar LP Maarif Nu Ngaban	Jl. Raya Ngaban No.23, Sidoarjo	-7.50247	112.70957	8	
+Sekolah Dasar Negeri 1 Bulusan	Jalan Jenderal Gatot Subroto 70, Banyuwangi	-8.14517	114.39964	8	
+Sekolah Dasar Negeri 01 Kebonagung	Jalan Panglima Sudirman, Pasuruan	-7.65692	112.89692	8	
+Sekolah Dasar Tahfidz Al-Wildan	Dusun Margomulyo Rt.017 Rw.006 Desa Margomulyo Kecamatan Wat, Trenggalek	-8.26617	111.70667	8	
+Sekolah Dasar Negeri Kedungsumber 1	Jl. Raya Nganjuk - Bojonegoro, sugihan, temayang, bojonegoro	-7.39761	111.87579	8	
+Percetakan DASA (DASA Group)	Jl. Kyai Tambak Deres No.157, Surabaya	-7.23183	112.78281	8	
+Sekolah Dasar Bustanul Huda	Jl. Simolawang Baru I No.95, Surabaya	-7.23666	112.75153	8	
+Sekolah Dasar Negeri Purworejo 1	Jalan Erlangga 3, Pasuruan Kota	-7.65048	112.89861	8	
+Sekolah Dasar Negeri Tunjungsekar 2	Jl. Ikan Tombro No.1, Malang Kota	-7.92712	112.63264	8	
+Sekolah Dasar Maarif NU Tri Bhakti	Dinoyo Baru No.25A, Surabaya	-7.28498	112.74420	8	
+Sekolah Dasar Negeri 02 Curahnongko	Jalan Kotta Blater, Jember	-8.33103	113.61834	8	
+Kantor Kecamatan Dasuk	Jl. Raya Dasuk - Manding, Sumenep	-6.89738	113.80728	8	
+Sekolah Dasar Swasta Dapuan	Jl. Jangkar No.10, Surabaya	-7.23000	112.73647	8	
+Sekolah Dasar Negeri Duduklor	Jalan Duduklor, RT. 002/01, Lamongan	-7.07135	112.50137	8	
+Sekolah Dasar Maarif Nu Kyai Rodliyah	Jl. Raya Sendang Bulu No.19, Surabaya	-7.25916	112.62772	8	
+Sekolah Dasar Negeri Kalanganyar	Jalan Kalang Anyar 43, Sidoarjo	-7.40102	112.80376	8	
+Sekolah Dasar Negeri Dermo 01	Jalan Merbabu, Gang 5 No.5, Dermo, Mojoroto, Kediri	-7.77512	112.00864	8	
+Sekolah Dasar Negeri 04 Tertek Pare	Jalan Kenitu, Tertek, Pare, Kediri Kabupaten	-7.78063	112.21053	8	
+Dynay Daster	Unnamed Road, Jember	-8.24812	113.52258	8	
+Sekolah Dasar Tribahasa Harapan Bangsa	Jl. Pahlawan No.16, Pasuruan	-7.64473	112.91000	8	
+Sekolah Dasar Sumber Taman 2	Jl. Sunan Giri No.2, Probolinggo Kota	-7.77983	113.23129	8	
+Sekolah Dasar Wahid Hasyim	Jalan Mayor Jenderal MT Haryono 165, Malang Kota	-7.94408	112.61051	8	
+Sekolah Dasar Plus Muhammadiyah Brawijaya	No Jl. Brawijaya No.268, Mojokerto	-7.47517	112.42893	8	
+Sekolah Dasar Negeri Sisir 1	Jl. Arjuno, Batu	-7.86885	112.53012	8	
+Sekolah Dasar Negeri 01 Bedewang	JL. Wiyayu Barat, Banyuwangi	-8.33146	114.30376	8	
+Sekolah Dasar Islam Nu Klojen Kidul	Jl. Aries Munandar No.VI B, Malang Kota	-7.98202	112.63577	8	
+Daster Malang	Jl. Raya Segenggeng No.29, Malang Kabupaten	-8.07129	112.62671	8	
+Sekolah Dasar Negeri Jati 4	Jl. S. Parman No.53, Probolinggo	-7.75214	113.22485	8	
+Sekolah Dasar Semen4	Dsn. Ngreco, Desa Semen Kecamatan Paron Kabupaten Ngawi	-7.47550	111.35776	8	
+Sekolah Dasar Negeri Pangongsean 1	Jalan Kaseran Null, Sampang	-7.19079	113.25322	8	
+Sekolah Dasar Tahfidz Al-Wildan	Dusun Margomulyo Rt.017 Rw.006 Desa Margomulyo Kecamatan Wat, Trenggalek	-8.23977	111.70400	8	
+Sekolah Dasar Semen4	Dsn. Ngreco, Desa Semen Kecamatan Paron Kabupaten Ngawi	-7.48376	111.34345	8	
+Sekolah Dasar Plus Baitussalam Tulungagung	Jalan Dr. Sutomo 41, Tulungagung	-8.06849	111.89610	8	
+Daster Bordir Kartini	Jl. Ciliwung No.84, Surabaya	-7.29522	112.73345	8	
+Sekolah Dasar Plus Baitussalam	Jl. Kapitan Pattimura Gg. IV No.65, Tulungagung	-8.06877	111.89291	8	
+Sekolah Dasar Negeri Bebekan	Bebekan Baru Gang Masjid, Sidoarjo	-7.34390	112.70052	8	
+Toko Bagus Cabang Dasuk	Jalan Raya Dasuk, Sumenep	-6.90205	113.81410	8	s
+Omah Daster Eva	Jl. Borobudur Agung Bar. III No.1, Malang Kota	-7.93509	112.63178	8	
+Dasak Furniture	Jl. Raya Pantai Prigi, RT.28/RW.06, Trenggalek	-8.27277	111.71557	8	
+Sekolah Dasar Negeri 4 Rogojampi	Jl. Kh. Zaenuddin No.17, Banyuwangi	-8.30963	114.29551	8	
+Sekolah Dasar Negeri 05 Sidokumpul	Jalan Akasia 22, Gresik	-7.16098	112.65588	8	
+Sekolah Dasar Negeri Karangsuko 01	Jalan Karangsuko 2, Malang Kabupaten	-8.15837	112.59738	8	
+Sekolah Dasar Negeri 2 Tonatan	Jl. Sekar Putih Tim. No.27A, Ponorogo	-7.87195	111.48280	8	
+Sekolah Dasar YPPI-IV Surabaya	Jl. Sutorejo Utara I No.2-6, Surabaya	-7.26794	112.79554	8	
+Sekolah Dasar Katolik Santa Melania	Jl. Pumpungan III No.11 A, Surabaya	-7.29567	112.76278	8	
+Sekolah Dasar Negeri Jalen Balong	Jalan Gajah Mada 11, Ponorogo	-8.03521	111.41343	8	
+Sekolah Dasar Negeri 3 Ngebel	Jl. Raya Semenok No.1, Ponorogo	-7.78814	111.62957	8	
+Sekolah Dasar Negeri 01 Temu Guru	JL. Temuguruh Krajan, Banyuwangi	-8.33167	114.30724	8	
+Sekolah Dasar Negeri Mojosulur	Jalan Randu Bango, Mojokerto Kabupaten	-7.50255	112.55582	8	
+Sekolah Dasar Negeri Resapombo 1	Jalan mochamad yamin, RT.3/RW.1, Blitar	-8.04647	112.41773	8	
+Sekolah Dasar Negeri Sidokerto	Jl. Kesatrian No.21, Sidoarjo	-7.42823	112.71425	8	
+Sekolah Dasar Negeri Gedangrowo	Jalan Gedangrowo, Sidoarjo	-7.47751	112.57337	8	
+Sekolah Dasar Negeri Prajekan Lor	Jalan Raya Prajekan, Bondowoso	-7.82878	113.94894	8	
+Sekolah Dasar Negeri 2 Conto	Dalisemar, RT.5/RW.6, Wonogiri	-7.75946	111.20020	8	
+Sekolah Dasar Negeri 02 Tulus Besar	Jalan Padepokan Mangun Darmo 85, Malang Kabupaten	-8.00295	112.76143	8	
+Bojonegoro Bambu Dasyat	Pacul, Bojonegoro	-7.16859	111.87546	8	f
+Sekolah Dasar Kristen Eleos	Jl. Kutisari Indah Utara II No.59, Surabaya	-7.33726	112.75090	8	
+Sekolah Dasar Islam Aisyah	Jalan Pulo Wonokromo 140, Surabaya	-7.30204	112.72881	8	
+Sekolah Dasar Negeri 3 Purwoasri	Dsn. Kalisari, Banyuwangi	-8.54354	114.29642	8	
+Sekolah Dasar Negeri Talunkidul	Jalan Sumber Mulyo Jogoroto, Jombang	-7.51242	112.34213	8	
+Sekolah Dasar Negeri Sumber Jeruk	Jalan Sumber Jeruk Kalisat, Jember	-8.09963	113.53120	8	
+Sekolah Dasar Unggulan Al-Ya'lu	Jalan Teluk Mandar 55, Malang Kota	-7.93293	112.65999	8	
+Baic Das Surabaya : Zulmy	Jl. Raya Jemursari No.339, Surabaya	-7.30923	112.75885	8	
+Gudang Daster Anneclaire Sidoarjo	1 Blok E7, Perum Jl. Villa Jasmine, Sidoarjo	-7.44595	112.67204	8	
+Sekolah Dasar Negeri Sambirejo 2	Jl. Desa Sambirejo No.2, Ngawi	-7.36568	111.16165	8	
+Rumah Daster LiSanda	Griya Shanta, Jl. Candi Jolotundo I No.E 320, Malang Kota	-7.94157	112.62353	8	
+Sekolah Dasar Santa Maria	Jalan Hayam Wuruk 45-47, Kediri	-7.81444	112.01653	8	
+Sekolah Dasar Negeri 05 Wonorejo	JL. Kendal, RT 004/02, 68374, Banyuwangi	-8.00374	114.40325	8	
+Dasmed Purwodadi	Let. Jend, Jl. S. Parman, Grobogan	-7.08314	110.91513	8	
+Sekolah Dasar Luar Biasa Negeri 05 Badean	Jalan Jenderal A Yani Gg Perintis 64, Bondowoso	-7.90915	113.82581	8	
+Sekolah Dasar Negeri 05	Jalan Gn Semeru 17, Lumajang	-8.18256	113.07334	8	
+Sekolah Dasar Negeri 03 Krajan	Jalan Sumatera 34, Madiun	-7.55969	111.66024	8	
+Das Aquarium	Jl. Tambak Rejo Gang Kyai Hujer No.22, RT.01/RW.01, Sidoarjo	-7.35144	112.77203	8	
+Sekolah Dasar Negeri Pandanlandung 3	Jalan Sunan Kalijogo 55, Malang Kota	-7.95026	112.60602	8	
+Official DAS Jeep Indonesia – Surabaya	Raya Jemursari 339-341, Surabaya	-7.30924	112.75893	8	
+Sekolah Dasar Semen4	Dsn. Ngreco, Desa Semen Kecamatan Paron Kabupaten Ngawi	-7.48037	111.34377	8	
+Sekolah Dasar Ahmad Yani	Jl. Gubeng Airlangga III No.41, Surabaya	-7.27267	112.75532	8	
+Dasmed Wonogiri	Jl. Jenderal Ahmad Yani No.64, Wonogiri	-7.81166	110.92447	8	
+Grosir Daster	Jl. Kebalen Wetan gg.4 No.56, RT.9/RW.3, Malang Kota	-7.99214	112.63608	8	
+Daster Bordir	Jalan Candi Bajang Ratu I 18, Malang	-7.94434	112.63724	8	
+Sekolah Dasar Islam Darul Falah	Jl. Kalilom Lor I No.25, Surabaya	-7.22921	112.77328	8	
+Sekolah Dasar Negeri 02 Lembah Babadan	Jalan Malang, Ponorogo	-7.82114	111.49576	8	
+Sekolah Dasar Katolik Santa Maria	Jalan WR Supratman 58, Ponorogo	-7.87296	111.45344	8	
+Sekolah Dasar Negeri Bektiharjo 6	Dusun Medokan Desa Bektiharjo, Tuban	-6.95156	112.02830	8	
+Sekolah Dasar Negeri 02 Keboananom	Jalan Sukodono 51, Sidoarjo	-7.39076	112.72028	8	
+Sekolah Dasar Negeri 02 Kauman	Jalan Kradenan 4, 5, Mojokerto Kota	-7.45583	112.42171	8	
+Sekolah Dasar Negeri 2 Lawang	Jalan Kartini 8, Malang Kabupaten	-7.83214	112.69579	8	
+Daster Kekinian Tulungagung	Perum Sobontoro Permai blok j19, Tulungagung	-8.05043	111.92535	8	
+Sekolah Dasar Ybpk Bulusari	Jl. Semeru, Kediri	-7.82736	112.00107	8	
+Sekolah Dasar Negeri I Glanggang	Jalan Balai Agung 34, Pasuruan Kabupaten	-7.58752	112.77962	8	
+Sekolah Dasar Negeri Bakung Temenggungan	Jalan Bakung Tumenggungan 1, Jombang	-7.53567	112.23714	8	
+Sekolah Dasar Negeri 01 Watutulis	Jalan Watutulis 272, Sidoarjo	-7.44437	112.57104	8	
+Toko Dasi Khalvina	Jl. K.H. Hasyim Ashari No.8E, Malang Kota	-7.98176	112.62716	8	
+Sekolah Dasar Al Islamiyah	Ketapang Ardiguno No.39A, Surabaya	-7.23287	112.74143	8	
+Sekolah Dasar Negeri 08 Kilensari	Jalan Panglima Besar Sudirman, Situbondo	-7.70706	114.00102	8	
+Pondok Das’ad Banat	MTS Darul Faizin, Jalan Pemuda 17, Sampang	-6.94366	113.16756	8	
+Grosir Daster Tuban (Dasteran’s)	Jl. Walisongo No.22, Tuban	-6.89534	112.04082	8	
+Sekolah Dasar Negeri Jambearjosatu	Jl kepala Desa No. 117, Malang	-8.22149	112.69027	8	
+Daster Hits Malang	Jl. Janti Tim. No.05, Malang Kota	-8.00224	112.62634	8	
+Daster Santi	Perum mojopurno indah 2 blok m12, Madiun	-7.65756	111.56719	8	
+Daster Bordir Khas Malang	Jalan Borobudur Agung Barat III 1, Malang	-7.93486	112.63171	8	
+Sekolah Dasar Negeri Gedingan 5	Jalan Desa Gedingan 5, Ngawi	-7.40983	111.44469	8	
+Rumah Daster Malangan	The Green Dome, Jl. Ahmad Yani No.17 Lt 2, Malang Kota	-7.94144	112.64215	8	
+Das Bengkel Indonesia	Jl. Jagir Wonokromo No.300, Surabaya	-7.30517	112.75661	8	
+Grosir Daster Ngawi	Sadang, RT.03/RW.06, Karangtengah Prandon	-7.39279	111.47038	8	
+Sekolah Dasar Negeri Ngunut 06	Jl. Demuk No.56, Tulungagung	-8.10706	112.01295	8	
+Sekolah Dasar Negeri 04 Jaten	Jalan Seruningan, RT. 14 RW. 18, Karanganyar	-7.55245	110.88602	8	
+Aini Daster Surabaya	Jl. Raya Semampir No.49C, Surabaya	-7.30661	112.77856	8	
+Sekolah Dasar Katolik Kristus Raja	Jl. Wisma Permai Tengah No.1, Surabaya	-7.27504	112.78948	8	
+Sekolah Dasar Kristen YBPK	Jalan Luntas 33, Surabaya	-7.26460	112.75594	8	
+Sema'an Dasuk Sumenep	Kecamatan Dasuk, Sumenep	-6.92558	113.82310	8	
+Sekolah Dasar Negeri Tambakromo 01	jln. tambakromo-kayen km1, Pati	-6.88006	111.04461	8	
+Sekolah Dasar Negeri 02 Purworejo	Jalan Doktor Soetomo 27, Pasuruan Kabupaten	-7.60262	112.79305	8	
+KiosNet by dasarata	Jl. Terusan Ambarawa No.41 E, Malang Kota	-7.96150	112.61472	8	
+Dasoe Cafe	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2, Surabaya	-7.26515	112.80604	7	c
+PT. Damai Sentosa Properti - Dascoland Indonesia	Jalan Raya Raci 174, Surabaya	-7.28897	112.73512	7	
+Daster Kiara	Kayu apu kulon, gondangmanis, bae, Kudus	-6.80343	110.89248	7	
+Sekolah Dasar Negeri 02 Sawahmulya	Ruko Plaza Graha Family 26, Surabaya	-7.53602	112.23848	7	
+Sekolah Dasar Al Irsyad Al-Islamiyyah	Jalan Hasanuddin 26, Pasuruan	-7.64109	112.90037	7	
+Sekolah Dasar Negeri Bebekan	Bebekan Baru Gg Masjid, Sidoarjo	-7.34417	112.69981	7	
+Klinik Modern Dasa Medika	Jln. Diponegoro no. 161, Surabaya	-7.28250	112.73197	7	h
+Sekolah Dasar Negeri Babat Jerawat 2	Jalan Dukuh Jerawat 10, Surabaya	-7.24654	112.62921	7	
+Sekolah Dasar Maarif Nu Nurul Huda	Jalan Gayungan PTT 49, Surabaya	-7.33567	112.72723	7	
+Sekolah Dasar Tunas Bahari	Jalan Kalianak 1, RW.8, Surabaya	-7.22934	112.70815	7	
+Sekolah Dasar Negeri Wiroborang 4	Jalan Abdul Rahman 6, Probolinggo	-7.75462	113.23005	7	
+Sekolah Dasar Katolik Don Bosco	Jalan Tidar 117, Surabaya	-7.25656	112.72099	7	
+Sekolah Dasar Negeri Ngadri 01 Binangun	Jalan Raya Lumba Lumba 12, Blitar	-8.17832	112.35939	7	
+Sekolah Dasar Negeri 02	Jalan Raya Senduro, Lumajang	-8.06790	113.08266	7	
+Rm. Bu DASRI	Ds. Nongkodono Dkh. Krajan RT/RW 03.01, Kauman	-7.89874	111.40656	7	f
+Daster Bima Suci	Jalan Kebak 3, Karanganyar	-7.58069	110.93439	7	
+Daster rumah An-Nur	Pesona Bougenville 8, Ponorogo	-7.82761	111.49352	7	
+Sekolah Dasar Negeri Pengantigan	Jalan Tidar 71, Banyuwangi	-8.20357	114.36921	7	
+Penjualan Gula Premium Dasa Manis	Jalan Jembatan Merah 3, Surabaya	-7.23712	112.73770	7	
+Ina Daster	Jl. Masjid Astana Jenu, Gg. Calak Krajan, RT.01/RW.02, Tuban	-6.83873	112.00924	7	
+Sekolah Dasar Kristen Baptis Pengharapan	Jl. Pandegiling No.213, Surabaya	-7.27463	112.72866	7	
+Pondopo Kecamatan Dasuk	Kerta Barat, Sumenep	-6.89729	113.80736	7	
+Pasar Dasri	Pacitan	-8.18103	111.29742	7	
+Dasbor Variasi Truck Canter,Dina,Elf	Lumajang	-8.20556	113.10249	7	
+Ud Dasmen Buah 47	Jl. Tj. Sari No.47, Surabaya	-7.25371	112.70332	7	f
+Madrasah Ibtidaiyah / Sekolah Dasar Noor Musholla	Jl. Bogen II No.49-51, Surabaya	-7.25027	112.76038	7	
+Suplier Daster Jombang	GERDU LAUT, SIDOWAREK, NGORO, Jombang	-7.68553	112.25591	7	f
+Sekolah Dasar Negeri Perak Utara III- 60	Jalan Teluk Betung 64, Surabaya	-7.21374	112.72962	7	
+Kios BAKOEL DASTER	Jl. Irian Jaya, Jombang	-7.60704	112.23588	7	
+Sekolah Dasar Islam Peradaban Yadika Bangil	Jalan Salim 3, Pasuruan	-7.59160	112.78924	7	
+Grosir Daster Babydoll Amro Sidoarjo	Jl. Jati Sel. I No.16, RT.002/RW.1, Sidoarjo	-7.44706	112.69430	6	
+Grosir Daster Henny WJJ Collection	Jln sutoyo. Perum kebonsari indah U/23 Lingk, Jember	-8.18770	113.70676	6	
+Konveksi daster malang	Jalan Perumahan Malang Anggun Sejahtera D/5, Malang Kabupaten	-7.82505	112.71442	6	
+Drg. Dasuki	Jl. Thamrin No.71, Madiun Kota	-7.62974	111.53255	6	h
+Kertah Barat Dasuk Sumenep	Kecamatan Dasuk, Sumenep	-6.92558	113.82310	6	
+Kertah Barat Dasuk Sumenep	Kecamatan Dasuk, Sumenep	-6.89548	113.80319	6	
+Konveksi daster malang	Jalan Perumahan Malang Anggun Sejahtera D/5, Malang Kabupaten	-7.82171	112.72567	6	
+Grosir daster kaos babydoll piyama wa: 0856-4890-2659	dsn. selolor RT/RW:01/02 Selorejo Bagor, Nganjuk	-7.57809	111.86965	6	
+Susilo tenda Gg. Dasimah8rt0001rw0001 Mlati kidul kudus	Kudus	-6.81101	110.85558	6	
+Toko Sunder Grosir Pakaian Dalam dan Daster Rayon	Jl. Joyoboyo Depan SDN No.38, Sidoarjo	-7.35611	112.72044	6	
+Dasarasa Kopi	Jl. Sisingamangaraja No.8, Jombang	-7.53940	112.23040	6	c
+Depot Rica Rica Mentok Bu Win Dasun	Jl. Raya Sampung No.53, Ponorogo	-7.83255	111.38968	6	f
+Sekolah Dasar Negeri 3 Kilensari	Jl. Karangsari, Panarukan	-7.69917	113.97022	6	
+Sekolah Dasar Negeri Sruni 1	Jalan Jambu 473, Sidoarjo	-7.39995	112.71712	6	
+Sekolah Dasar Negeri (Sdn) Dr Soetomo V- 327	Surabaya	-7.28318	112.73418	6	
+Sekolah Dasar Negeri Penanggungan	Jl. Cimanggis No.2, Malang Kota	-7.95447	112.61795	6	
+Dasa Warsa Net	Jln. Soca Center, Ds. Waru Barat, Kec. Waru, Pamekasan	-7.15811	113.47556	6	
+Dasco Office Warehouse	Jl, Manyar Nol Jalur Pantura, Gresik	-7.15389	112.65601	6	
+Dasco Office Warehouse	Jl, Manyar Nol Jalur Pantura, Gresik	-7.12423	112.59110	6	
+PT Dasaplast Nusantara Unit Flexible Packaging	Jl. Raya Tulangan No.30, Sidoarjo	-7.47713	112.64735	6	
+Masjid Jami' Ad-Dasuqi	Sumenep	-7.04988	113.65189	6	
+Dasom Beauty Studio	Ruko San Antonio, Surabaya	-7.27120	112.81400	6	
+Masjid Dasar Taqwa	Ngawi	-7.36428	111.13792	6	m
+El Dastan	Jalan Raya Bangil-Pandaan (Dpn. Adam Hotel) kec. Bangil kab., Pasuruan Kabupaten	-7.60402	112.82066	6	
+Lapangan Desa Dasin	Tuban	-6.81043	111.84469	6	
+Grosir/ecer daster pandaan	Jalan Indrokilo 21, Pasuruan Kabupaten	-7.69731	112.68452	6	
+Kantor Notaris Yulita Dasawati	JL. Panglima Sudirman 71, Mojokerto, 69212	-7.47085	112.43487	6	
+Kertah Timur Dasuk Sumenep	Kecamatan Dasuk, Sumenep	-6.92558	113.82310	6	
+Sekolah Dasar Negeri Kalangbret	Tulungagung	-8.04683	111.85911	5	
+Grosir/ecer daster pandaan	Jalan Indrokilo 21, Pasuruan Kabupaten	-7.69211	112.69081	5	
+Sekolah Dasar Negeri Rejotangan 1	Tulungagung	-8.12426	112.08120	5	
+Tlogo Dasar	Tlogo Dasar, Pacitan	-8.15028	110.99501	5	
+Sekolah Dasar Negeri Dukuh Menanggal IV	Jalan Dukuh Menanggal I 7, Surabaya	-7.34440	112.72670	5	
+Sekolah Dasar Banjarsari	Jalan Banjar Sari, Sidoarjo	-7.41157	112.74284	5	
+Sekolah Dasar Negeri 1 Ploso	Jalan Tegalombo-Bandar	-8.01845	111.31915	5	
+Omah Daster	JL soekarno hatta (utara kantor desa Bagelenan)ONCINAN ) BLI	-8.06208	112.06435	5	
+Bekleed Mobil, Karpet Dasar Mobil, Plafon Mobil	Jalan Platuk Donomulyo V 24, Surabaya	-7.22963	112.76463	5	
+Sekolah Dasar Negeri (Sdn) Romokalisari 132	Surabaya	-7.20414	112.65081	5	
+Sekolah Dasar Negeri (Sdn) Dukuh Kupang V- 534	Jalan Dukuh Kupang, Surabaya	-7.28525	112.71555	5	
+ROSMA Collections - Gamis Mukena & Daster	Jalan Pati-Tayu 37	-6.73437	111.04562	5	
+Sekolah Dasar Negeri (Sdn) Nginden Jangkungan I No. 247	Jalan Nginden Baru IV, Surabaya	-7.30232	112.77204	5	
+Sekolah Dasar Kristen Bethel Sulung 3	Jl. Kutisari Utara VII No.1, Surabaya	-7.33216	112.74349	5	
+AnR Collection - Grosir / Ecer Daster	Jalan Perumahan Puri Indah 4, Sidoarjo	-7.46137	112.58755	5	
+Sekolah Dasar Negeri Sidomulyo	Jalan Ental Sewu 40 RT. 007 RW. 02, Sidoarjo	-7.43135	112.72539	5	
+Juragan Daster Malang	Jl. Kendalsari III No.3, Malang Kota	-7.94572	112.62570	5	
+Sekolah Dasar Sukoagung	Batangan	-6.74577	111.19184	5	
+YPLP Dasmen PGRI Jawa Timur BPH. Kab. Banyuwangi	Jl. Jenderal Ahmad Yani No.84, Banyuwangi	-8.22164	114.36793	5	
+Sekolah Dasar Negeri Kebon Agung	Jalan Kebon Agung, Pacitan, Indonesia	-8.19957	111.10435	5	
+Sekolah Dasar Negeri Ental Sewu	Jalan Ental Sewu 40, Sidoarjo	-7.43558	112.70927	5	
+DAS Surabaya Service	Jalan Raya Jemursari 351, Surabaya	-7.30919	112.75887	5	
+SD Negeri 6 Dasri	Genteng	-8.37441	114.12240	5	
+Distributor Daster Ouma	Jl. Manyar Airdas No.15, Surabaya	-7.28647	112.76482	5	
+Grosir Daster rotari sritex by Hafiya	Sukoharjo	-7.70338	110.86800	5	
+Sekolah Dasar Negeri Ngrupit 1	Jalan Raya Babadan 23, Ponorogo	-7.82164	111.49652	5	
+Grosir daster	Jalan Solo-Sragen 24	-7.46676	110.93456	5	
+Sekolah Dasar Negeri Ngingas	Jalan Ambeng- Ambeng 83, Sidoarjo	-7.35319	112.74751	5	
+Sarang Burung Walet Berbahan Dasar Daun Cemara Asli	Gki Purwodadi Grobogan, Jalan Raya Solo 121	-7.16423	110.90215	5	
+Promo daster motif dan Piayama kimono murah	Binangun Indah 9, Sidoarjo	-7.41935	112.72771	5	
+Grosir Daster Malang	Gg. Sekar Putin, Malang Kabupaten	-7.96361	112.58875	5	
+Sekolah Dasar Negeri (Sdn) Lebo	Sidoarjo	-7.44981	112.67453	5	
+Daster premium, cantik, nyaman, adem	Jalan Trunojoyo 6, Ponorogo	-7.86477	111.46069	5	
+Omah Daster Batik	Pasar Legi, PASAR CITRA NIAGA, Jl. A.Yani Blok L 136, Jombang	-7.53686	112.23344	5	
+Distributor Daster RGB Original Jawatimur	Jl. Dr. Wahidin Sudiro Husodo Gg. Arjuno, RT.01/RW.02, Tulungagung	-8.05682	111.91380	5	
+Sekolah Dasar Negeri 02 Munggur	Karanganyar	-7.52945	110.98912	5	
+Sekolah Dasar Negeri Tunjung Sekar 1	Jalan Ikan Piranha Atas 185, Malang Kota	-7.93238	112.63918	5	
+Dasdes Media	Jl. KHA. Dhalan, Sukoharjo	-7.62263	110.89144	5	

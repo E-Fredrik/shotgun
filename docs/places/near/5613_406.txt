@@ -1,0 +1,33 @@
+ABC Frozen Food	Jl. Raya Bendosewu No.16, Blitar	-8.12053	112.27093	9	f
+Nibras House Talun Kab Blitar	RT.2/RW.1, Blitar	-8.12065	112.27073	9	
+Raja Pisang	Jl. Raya Bendosewu, RT.02/RW.01, Blitar	-8.12068	112.27042	9	s
+Vega Phone	Jl. Singajaya, RT.02/RW.03, Blitar	-8.12142	112.26035	8	
+Saqeena Grosir	RT.2 RW.1 Selatan Lapangan, Blitar	-8.12255	112.27100	8	
+Kedai Mini YB	Jln. Singa Jaya No 2 Jeblog Talun Blitar	-8.12033	112.26220	8	c
+MI Al Umron	Jl. Raya Bendosewu No.16, Blitar	-8.12064	112.27231	8	
+SDN Jeblog	Jl. Raya Bendosewu No.4, Blitar	-8.12018	112.26260	8	
+Kali Srondol (vattendrag i Indonesien, lat -8,13, long 112,28)		-8.13306	112.27972	8	
+Kali Gondopuro	Blitar	-8.12083	112.27861	7	
+Adbstore singosari	jalan jaya negara gang rabina, Kecamatan Singosari	-8.12351	112.26225	7	
+BRI Cs_0811342428 unit Bendosewu	Desa Bendosewu, Blitar	-8.12057	112.27706	7	a
+Kali Mlalo		-8.13333	112.27723	7	
+Masjid Jeblog	Blitar	-8.12011	112.26218	7	
+Bank BRI UNIT Bendosewu	Jl. Raya Bendosewu, Blitar	-8.12080	112.27704	7	a
+Karanggayam Jabung Talun Blitar	Talun, Blitar	-8.13633	112.26637	7	
+Kanigoro,Blitar	Blitar	-8.12258	112.26868	7	
+masjid al umron	Jl. Raya Bendosewu No.16, Blitar	-8.12062	112.27211	7	m
+Konveksi Rizquna	Jalan Melati Dusun Pundensari, RT.01/RW.01, Blitar	-8.12757	112.26158	6	
+Lapangan Bendosewu	Blitar	-8.12162	112.27167	6	
+Mas Al Muhtaduun Jabung	MAS AL MUHTADUUN, Blitar	-8.13204	112.26472	6	
+Masjid At Taqwa Kalongan Bendosewu	Unnamed Road, Blitar	-8.12634	112.27525	5	m
+Gedung Olahraga Bendosewu	Blitar	-8.12150	112.27139	5	
+kantor desa bendosewu	Blitar	-8.12009	112.27229	5	
+Smpn 1 Talun	Desa Bendosewu, Blitar	-8.12065	112.27231	5	
+Near koi	Jalan Ahmad Yani 23, Blitar Kabupaten	-8.12103	112.27168	5	
+Billion JAYA Mebel	Jln Singajaya Bendosewu Talun, Blitar	-8.12103	112.27168	5	
+Griya Busana Dina	karanggayam, Blitar	-8.13684	112.26861	4	
+Jabkoi	Blitar	-8.13088	112.26089	4	f
+Bakso Solo 99	Jalan Raya, RT.01/RW.02, Blitar	-8.12014	112.27504	3	f
+Rumah Hydrogen Fontaine	Blitar	-8.13193	112.26043	3	
+Ananda Food Dan Bilyard	Blitar	-8.12065	112.27580	3	c
+Cemonggaul Network	Blitar	-8.12784	112.26955	3	

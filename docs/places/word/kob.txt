@@ -1,0 +1,59 @@
+Ayam Bakar Kobongan	Jl. Wijaya Kusuma No.37, Jember	-8.16371	113.45029	9	f
+Jembatan Besuk Koboan	Piket Nol	-8.18177	113.01949	9	
+Kober Mie Setan Lamongan	Jl. KH. Ahmad Dahlan No.63, Lamongan	-7.12346	112.41917	9	f
+Pasar Buah dan sayur Induk Koblen ( AGRIPAPZ )	Jl. Koblen Kidul No.18, Surabaya	-7.25393	112.73260	9	f
+Kobiku	Jl. Raden Santri I No.20, Gresik	-7.15586	112.65487	9	
+Kober Mie Malang - Suhat	Jl. Soekarno Hatta No.1-2, Malang	-7.94844	112.61670	9	f
+Warkop KOBER	Jl. Raya Gn. Anyar Sawah No.15, Surabaya	-7.33275	112.80054	9	c
+Kober Mie Setan Trans Mart Mall Sidoarjo	Transmart, Jalan Raya Taman Tiara 35, Sidoarjo	-7.43967	112.71538	9	f
+Kober Mie Setan Sidoarjo	Jalan Raya Ponti 5, Sidoarjo	-7.44599	112.70457	9	f
+FISH kobong BUKCI	Ds.Terik Rt.15 Rw.05, Sidoarjo	-7.41083	112.58099	9	f
+Kobe Undangan Souvenir	Dsn Sedayu, RT.1/RW.1, Tulungagung	-8.03500	111.88611	8	
+Kober Mie Jember - Karimata	Jl. Karimata, Jember	-8.17431	113.71879	8	f
+Kober Mie Setan Kaca Piring	Jl. Kaca Piring No.14, Surabaya	-7.25994	112.75166	8	f
+Mie Kober Probolinggo	Jl. Soekarno - Hatta No.247, Probolinggo Kota	-7.75410	113.19494	8	f
+kober cell N jetic cafe	Jl. Untung Suropati, Jember	-8.31536	113.63366	8	c
+Warkop Kober's	Jl. Tambak Dukuh I No.8, RT.001/RW.09, Surabaya	-7.25110	112.75042	8	c
+Kobin keramik	Nip, Mojokerto	-7.56458	112.61503	8	s
+Warung Koblen Tengah	Jl. Koblen Tengah Surabaya	-7.25217	112.73467	8	s
+Ayam Bakar Kobongan	Jalan Wijaya Kusuma 45, Jember	-8.16638	113.70225	8	f
+Gedung Mulyadi-KobangdikaL	Surabaya	-7.22179	112.71561	8	
+Kober Mie	Jalan Sulfat 96C, Malang Kota	-7.95855	112.64664	7	f
+Kober Mie Setan	Jl. Soekarno Hatta, Malang	-7.94855	112.61671	7	f
+Kober Mie Setan	Jl. Sulawesi No. 2, Gresik	-7.15286	112.61532	7	f
+Daya Kobelco Construction Machinery Indonesia PT	Jalan Berbek Industri I 25, Surabaya	-7.33436	112.75120	7	
+Mie Kober Lidah Kulon	Jl. Sepat Lidah Kulon 1, Kecamatan Lakarsantri	-7.30620	112.66028	7	f
+Koboi Cafe	Kecamatan Kota Kediri	-7.81968	112.02464	7	c
+Sate Kobong	Jl. Panglima sudirman No. 21, Kediri	-7.82273	112.19803	7	f
+Cafe Koboi Pasirian	pasirian, Lumajang	-8.20828	113.11441	7	c
+Kobbok Galeri Aquascape	Jalan Margotaruno Kebonagung, Pasuruan	-7.65247	112.88931	7	
+Kobo Dental Care	Kota Jl. Saxophone No.35, RT./RW/RW.07/05, Malang Kota	-7.92836	112.60716	7	h
+Kobe Clean Group	Central Motor, Jalan Tidar 222, Surabaya	-7.26832	112.80459	7	
+Pujasera Kobangdikal	Bumi Moro, Surabaya	-7.22154	112.71573	7	f
+Cilok Pak Koboi	Jl. Surabaya No.46, Malang Kota	-7.96508	112.61631	7	f
+Kober Mie Setan	Jalan Semolowaru Utara 5, Surabaya	-7.29941	112.77953	7	f
+Aquascape Kobbokkoko Bolobanyu	Jalan Margo Taruno 19, Pasuruan	-7.64950	112.89539	7	
+Kopi Koboy	Jalan Ahmad Yani, Malang Kabupaten	-8.12611	112.57144	7	c
+Kober Mie Malang - Bromo	Jl. Bromo No.:16b, Malang Kota	-7.97659	112.62677	7	f
+Kombonge Bebek Kobong	Jl. Ikan Tengiri No.7b, Banyuwangi	-8.23351	114.36375	7	f
+Kobin Group	Kawasan Ngoro Industri Persada Kav O/3, Ngoro, Mojokerto	-7.54674	112.61996	7	
+Mie Kober Ponti	Jl. Raya Ponti No.8, Sidoarjo	-7.44563	112.70473	6	f
+Lpk Kobe Gakkou	Gg. Sidobejo No.03/03, Karanganyar	-7.56750	110.87160	6	
+Pantai Aru Kobangdikal Bumimoro	Surabaya	-7.23282	112.69686	6	
+Kobexindo Tractors PT	Jalan Raya Bandara Juanda Km 3, Sidoarjo	-7.38522	112.78008	6	
+Kobexindo Tractors PT	Jalan Raya Bandara Juanda Km 3, Sidoarjo	-7.37529	112.79439	6	
+Kobexindo Tractors PT	Jalan Raya Bandara Juanda Km 3, Sidoarjo	-7.38081	112.75202	6	
+Pasar Koblen	Jl. Pirngadi No.43, Surabaya	-7.25245	112.73325	5	f
+Kopi Kobeng	Kepuh Kemiri, RT.07/RW.03, Sidoarjo	-7.45312	112.63223	5	c
+Daya Kobelco Construction Machinery Indonesia PT	Jalan Rungkut Industri 3 9, Surabaya	-7.33516	112.75771	5	
+Pantai Pondok Kobong	Pulau Sempu, Malang	-7.99294	112.62679	5	
+Kobaya Living Interior	Kavling Jl. Sidorejo, Ponorogo	-7.82210	111.45135	5	
+Kober Mie Setan	Jalan Karimata, Jember	-8.18020	113.71774	5	f
+Mie Kober	Jl. Moch. Sruji No.94, Jember	-8.15280	113.71596	5	f
+Kedai Bakaran D'Kobong	Jalan S Parman 52, Jember	-8.18233	113.71745	5	f
+Kobangdikal Tni Al	Surabaya	-7.22258	112.71301	5	
+Warung Bebek Kobong Banyuwangi	Jl. Brigjen Katamso, Banyuwangi	-8.22682	114.36723	5	f
+Kobill & Pachan Tropodo	Wisma Tropodo, Jl. Raya Wisma Tropodo No.T-17, Sidoarjo	-7.35583	112.75919	5	f
+Kober Pintu Langit	Jl. Raya Tulang, Pasuruan	-7.71334	112.65414	5	f
+Roti Kobong	Jalan Solo-Sragen km.12	-7.46616	110.93958	5	
+Kerang Kobong madiun	jl.taman praja mojorejo taman kota madiun	-7.64849	111.52753	5	f

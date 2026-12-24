@@ -1,0 +1,20 @@
+BKD Provinsi Jawa Timur	Jalan Jemur Andayani XX 1, Surabaya	-7.33505	112.73534	9	
+BKD Jember	Jl. Nusantara No.16, Jember	-8.18408	113.67734	9	
+BKD Provinsi Jawa Timur	Jalan Jemur Andayani XX 1, Surabaya	-7.32885	112.73650	8	
+Kantor BKD Bandung	Pasar Desa Bandung, Jombang	-7.58978	112.25578	8	a
+BKD Kabupaten Gresik	Jalan Dr Wahidin Sudirohusodo 245, Gresik	-7.17087	112.59966	8	
+Bidang Mutasi BKD Kabupaten Sidoarjo	Jl. Majapahit No.5, Sidoarjo	-7.46875	112.71656	8	
+BKD Kab. Sidoarjo	Jalan Mojopahit 7, Sidoarjo	-7.46850	112.71694	7	
+BKD Kota Kediri	Jalan Himalaya 11, Kediri	-7.81364	111.99378	7	
+Kantor BKD Pemerintah Kabupaten Rembang	JL. Pangeran Diponegoro No.90, Rembang	-6.70440	111.34650	7	
+BKD Kab.Probolinggo	jln. Panglima Sudirman No 134, Probolinggo	-7.76400	113.23914	7	
+BKD Trenggalek	Trenggalek	-8.14488	111.68563	7	
+Bkd Kota Kediri	Kediri	-7.91430	112.12350	7	
+BKD Kota Pasuruan	Pasuruan	-7.64650	112.90763	7	
+BKD Karanganyar	Jl. KH. Wachid Hasyim No.2, Karanganyar	-7.59712	110.94705	6	
+Kantor BKPSDM Wonogiri / BKD	Jl. Kab. Jl. Sanggrahan No.6, Wonogiri	-7.81539	110.92613	6	
+Graha Personalia BKD Kab. Wonogiri	Jalan Kabupaten 4, Wonogiri	-7.82588	110.92332	6	
+BKD Tulungagung	Jl. Ahmad Yani Tim. Gg. IV No.7, Tulungagung	-8.06676	111.90520	6	
+Kantor BKD Kab. Sampang	Jalan Wahid Hasyim 43, Sampang	-7.18817	113.24265	5	
+BKD Kota Surabaya	Jalan Jimerto 25, Surabaya	-7.25827	112.74722	5	
+BKD Diklat Kabupaten Madiun	Jl. Alun Alun Utara No.4, Madiun	-7.54196	111.65331	5	

@@ -1,0 +1,26 @@
+Vaname Cafe	Jl. Raya Gresik - Lamongan No.KM 13, RW.No. 137	-7.15623	112.52399	9	c
+Puskesmas Duduk Sampeyan	Jl. Raya No.45, Gresik	-7.15477	112.52129	9	h
+Pergudangan Panca Bizpark	Pergudangan Panca Bizpark Duduksampeyan, Gresik	-7.15381	112.52569	9	
+Masjid Istikmal	Jl. Samir Jl. Raya Duduk Sampeyan, Gresik	-7.15789	112.52918	9	m
+SD Negeri Petis Benem	Jalan Raya Kampung Baru, Gresik	-7.14618	112.52225	9	
+KUA Duduksampeyan	Jalan Panglima Sudirman, Gresik	-7.15424	112.52039	8	
+Hans Coffee	Jalan Petis Benem No. 47 Rt 5 / Rw 3, Kecamatan Gresik	-7.14940	112.52026	8	c
+SD Negeri Pandanan	Jalan Raya Pandanan, Duduksampeyan	-7.15151	112.52343	8	
+MasakanMama Gresik	Jl. Pantura, RT.04/RW.02, Gresik	-7.15908	112.53208	8	f
+Alfamart	Jalan Raya Duduk Sampeyan, Setrohadi, Duduk Sampeyan, Gresik	-7.15707	112.52930	7	s
+Stasiun Duduk	Gresik	-7.15464	112.52113	7	
+Kantor Camat Duduksampeyan	Gresik	-7.15444	112.52138	7	
+Polsek Duduksampeyan	Jl. Raya Duduk Sampeyan, Gresik	-7.15495	112.52153	6	
+Pergudangan Panca Bizpark	Pergudangan Panca Bizpark Duduksampeyan, Gresik	-7.15589	112.52352	6	
+Nasi Boran PEMDA	Jalan Lamongan 26, Gresik	-7.15779	112.52645	6	f
+Warung Kopi Dayat	Samir 01/03, Gresik	-7.15720	112.52934	5	c
+Makam Islam Petis Benem	jl. kawisto windu, Gresik	-7.14602	112.52155	5	
+Smp Ypi Nasrul Umam	Gresik	-7.14740	112.52440	5	
+Faza Jaya	jln. Raya Duduk Sampeyan, Gresik	-7.15603	112.52329	5	
+TK Islam Kartini	Jalan Raya Pasar Duduksampeyan, Area Sawah/Kebun, Duduk Samp	-7.15167	112.52365	5	
+Madrasah Ibtidaiyah Infarul Qoyyi	Ds Wadak Kidul,Duduksampeyan, DUDUK SAMPEYAN, Indonesia	-7.15506	112.52434	4	
+Lokasi Gudang Panca Bizpark	Jl. Raya Gresik - Babat No.137	-7.15626	112.52412	4	
+Mensana In Corpore Sano	DudukSampeyan, Gresik	-7.15589	112.52352	3	
+SMA Islam	Jalan Masjid Jami', 242	-7.15174	112.52341	3	
+Al Chabibah Konveksi ꦄꦭ꧀ꦕ꧀ꦲꦧꦶꦧꦃꦏꦺꦴꦤ꧀ꦮ꦳ꦺꦏ꧀ꦱꦶ꧉	Petis No 20, RT.1/RW.2, Gresik	-7.14747	112.52502	3	
+Duduk Sampeyan	Gresik	-7.15487	112.52460	3	

@@ -1,0 +1,350 @@
+KFC	Jl. Ngurah Rai, Jembrana	-8.36061	114.62909	9	f
+Rumah Sunat Sirkum Medika	Jl. Kedondong No.76, Jembrana	-8.36799	114.62058	9	h
+Optik Ema	Jl. Ngurah Rai No.89, Jembrana	-8.36051	114.62767	9	
+CV. Kasih Motor	Jl. Gatot Subroto, Jembrana	-8.36055	114.62272	9	
+Negara Hotel	Jl. Ngurah Rai No.107, Jembrana	-8.36046	114.62902	9	
+Q Coffee	Jl. Gatot Subroto, Jembrana	-8.36048	114.62318	9	c
+Griya Binatu	Jl. Pulau Buton No.15b, Jembrana	-8.36250	114.63284	9	
+Noval cell	Jl. D.Kalimutu, Jembrana	-8.36120	114.62251	9	
+Rahayu Swalayan	Jalan I Gusti Ngurah Rai 8, Jembrana	-8.36077	114.62637	9	f
+Bank Mandiri KCP Jembrana	Jl. Ngurah Rai No.77-79, Jembrana	-8.36059	114.62742	9	a
+Cahaya Komputer	Jl. Gn. Batur Gg. 2 No.15, Jembrana	-8.36271	114.62966	9	
+Rsu Kertayasa Negara	Jl. Ngurah Rai No.143, Jembrana	-8.36118	114.63764	9	h
+MAN 1 Jembrana	Jl. Ngurah Rai No.103, Jembrana	-8.36078	114.63261	9	
+Optic Yasmin	Jl. Ngurah Rai No.81, Jembrana	-8.36062	114.62723	9	s
+Monarch Bali-Negara	Jl. P. Menjangan Gg IV No. 6, Kel. Dauhwaru, Jembrana-Bali	-8.36642	114.63475	9	
+UD. Bintang Mas Motor	Jl. Ngurah Rai No.66, Jembrana	-8.36095	114.63093	9	
+Shopping Anything at Artasedana Negara	Jalan Ngurah Rai 95, Jembrana	-8.36021	114.62792	9	s
+Praktik Mandiri Bidan Happy	Jembrana	-8.36860	114.62143	9	h
+Apotekku Negara	Jl. Ngurah Rai No.22, Jembrana	-8.36079	114.62724	9	h
+Ireng Kopi	Jl. Ngurah Rai No.64, Jembrana	-8.36091	114.63055	9	c
+Rin's Lele	jl d buyan No.14, Jembrana	-8.36152	114.62061	9	
+Apotek Harapan	Jl. Ngurah Rai, Jembrana	-8.36108	114.63602	9	h
+Brosis Cellular	Jl. Gatot Subroto, Jembrana	-8.36036	114.62331	9	
+Agung Putra Clinic Aesthetic & Antiaging	Jl. Gatot Subroto, Jembrana	-8.36029	114.62100	9	
+SMAN 1 Negara	Jalan Jenderal Sudirman 155, Jembrana	-8.36080	114.63979	9	
+Masjid Raya Negara	Jl. pulau Natuna No.1, Jembrana	-8.36164	114.63168	9	m
+Bull's Coffee Negara	Jl. Ngurah Rai, Jembrana	-8.36132	114.63739	9	c
+Artasedana Negara	Jl. Ngurah Rai No.95, Jembrana	-8.36050	114.62791	9	s
+SD Negeri 2 Lelateng	Jl. Kepundung No.7, Jembrana	-8.36477	114.62060	9	
+mocan photo studio	Jl. Gatot Subroto No.25C, Jembrana	-8.36042	114.62399	9	
+Kemenag Jembrana	Jalan Hasanuddin 1, Jembrana	-8.36059	114.63477	9	
+Yayasan Nida'ul Islam Bali	Jalan Salak Gang 1 No. 10, Lelateng, Jembrana	-8.36434	114.62246	9	m
+Juara Sport & Fashion	Jl. Gn. Agung No.83, Jembrana	-8.36550	114.62582	9	
+Satria Mas Sticker	Jl. Gn. Batur No.11, Jembrana	-8.36250	114.62980	9	
+Masjid Agung Baitul Qodim	Loloan Timur JEMBRANA	-8.36858	114.62312	9	m
+Klinik Utama Mutiara Hati	Jl. Ngurah Rai No.135, Jembrana	-8.36090	114.63386	9	h
+Les Cepat Baca Tulis Bali	Jalan Danau Kalimutu 30, Jembrana	-8.36167	114.62251	9	
+Mandiri Taspen KCP Negara	Jl. Ngurah Rai No.117B, Jembrana	-8.36066	114.63014	9	a
+masakan bali CUCUN SORO	Jl. Danau Buyan No.18, Jembrana	-8.36184	114.62052	9	f
+Bisma Rahayu Grosir	Jl. Ngurah Rai No.8, Jembrana	-8.36071	114.63053	9	
+Queen Digital Printing	Jl. Ngurah Rai, Jembrana	-8.36135	114.63533	9	
+Pasar Ijo Gading ᬧᬲᬃᬇᬚᭀᬕᬤᬶᬂ᭟	Jalan Gunung Agung 72, Jembrana	-8.36085	114.62504	9	f
+Peken Ijo Gading	Gg. 2 No.1, Jembrana	-8.36099	114.62524	9	f
+Toko Bahan Kue Putri Kembar	Jl. Gn. Agung No.72, Jembrana	-8.36420	114.62576	9	
+Woowbgt cafe	Jalan Gatot Subroto II 35, Tabanan	-8.36054	114.62431	9	c
+MIN 3	Jl. Gn. Merapi No.28, Jembrana	-8.36827	114.62658	9	
+BTN KCP Negara	Jalan Gusti Jl. Ngurah Rai, Jembrana	-8.36078	114.63195	9	a
+Loloan Style	Jl. Gn. Merapi No.1, Jembrana	-8.36733	114.62486	9	
+Apotek Anggita II	Jl. Kepundung, Jembrana	-8.36504	114.62057	9	h
+Istambul	Jalan Durian Loloan Bar. Kec. Jembrana	-8.36567	114.62111	9	
+Merta Motor Garage	Jl. Pulau Jawa II, Jembrana	-8.36849	114.63091	9	
+Kopi Lorong	Jl. Ngurah Rai No.42, Jembrana	-8.36086	114.62859	9	c
+Toko Sripuja Elektronik	Jl. Danau Buyan No.12, Jembrana	-8.36123	114.62062	9	
+Pura Dang Kahyangan Mertasari	Banjar Mertasari Kelurahan Loloan Timur Jembrana Bali	-8.37129	114.62385	9	m
+SMK Marsudirini Negara	Jalan Kartini 3, Jembrana	-8.36041	114.63736	9	
+Kantor Kelurahan Loloan Barat	Jl. Semangka, Jembrana	-8.36988	114.62062	9	
+Toko Emas Alam Sari	Jl. Gn. Agung No.50, Jembrana	-8.36218	114.62562	9	
+Kantor Perbekel Budeng	Budeng Jembrana	-8.37885	114.63454	9	
+Izzy Resto Negara	Jl. Ngurah Rai, Jembrana	-8.36114	114.63274	9	f
+RA. Mutiara Hati Jemrana	Jl. Gn. Semeru Gg. 4 No.21, Jembrana	-8.36210	114.62806	9	
+Toko Gunung Mas Electronics	Jalan Gatot Subroto, Jembrana	-8.36055	114.62358	9	
+Kedai 77	Jalan Gatot Subroto 12, Jembrana	-8.36049	114.62330	9	f
+Toko SUBUR	Jalan Ngurah Rai 24, Jembrana	-8.36105	114.62805	9	
+Toko Bunga Negara jembrana bali	Jalan Gatot Subroto 24, Jembrana	-8.36035	114.62172	9	
+Waroeng Tepi Sawah	Jl. Pulau Jawa, Jembrana	-8.37071	114.62740	9	f
+Sari Laundry Lelateng	Jl. Danau Buyan, Jembrana	-8.36284	114.62021	9	
+Laboratorium Krisna Medika	Jalan Ngurah Rai, Jembrana	-8.36089	114.63151	9	h
+Clandys Mart	Dauh Waru, Jembrana	-8.36160	114.63995	9	
+Ayam Kecak	Jl. Ngurah Rai, Jembrana	-8.36058	114.62949	9	f
+Desa Budeng	Jalan Lemuru, Desa Budeng, Kec. Jembrana, Kab. Jembara, Prov	-8.37942	114.63538	9	
+MTs. Negeri Jembrana	Jl. Pulau Jawa No.60, Jembrana	-8.36939	114.62973	9	
+Peralatan Kandang AYAM	Jalan Pulau Jawa 1, Jembrana	-8.36842	114.63113	9	
+Apotek Sriwijaya	Jl. Ngurah Rai, Jembrana	-8.36090	114.63016	9	h
+Gedung Pusat Layanan Usaha Terpadu Kabupaten Jembrana	Jl. Ngurah Rai No.120, Jembrana	-8.36110	114.63328	9	
+Semeton Suzuki Bali	Jl Ngurah Rai, Jembrana	-8.36139	114.63931	9	
+Adi Computer	Jl. Pulau Singkep, Jembrana	-8.36405	114.63430	9	
+Toko laris	Jl. Gn. Agung Gg. XIII No.80 A, Jembrana	-8.36505	114.62576	9	
+Indomaret Negara	Jl. Ngurah Rai No.159, Jembrana	-8.36112	114.63704	9	s
+Istana Buah	Jl. Gn. Agung, Jembrana	-8.36822	114.62418	9	s
+Grace Gold Coffee	Jl. Pulau Bali, Jembrana	-8.36295	114.63989	9	c
+Baguz Fitness	Jl. Pulau Batam, Jembrana	-8.36450	114.63784	9	
+PLN Rayon Negara	Jl. Gatot Subroto No.33, Jembrana	-8.36046	114.62509	9	
+Toko Kurnia Jasa	Jl. Gn. Agung No.103, Jembrana	-8.36724	114.62489	8	s
+Optik Ema	Jl. Gatot Subroto No.3, Jembrana	-8.36034	114.62280	8	
+Gatot Subroto Indomaret	Jl. Gatot Subroto No.22, Jembrana	-8.36069	114.62401	8	s
+Join Kopi	Jl. Katulampo, Jembrana	-8.36842	114.62083	8	c
+Nov Gadget Bali	Jalan Danau Buyan, Kelurahan Lelateng, Negara, Jembrana	-8.36239	114.62011	8	
+Deval Computer	Banjar Budeng, Desa Budeng (Timur Kantor Desa Budeng), Jembrana	-8.37517	114.63152	8	
+SDN 3 Lelateng	Gg. 2 No.7, Jembrana	-8.36149	114.62294	8	
+Wong Cilik Cell Negara	Jl. Gatot Subroto No.23, Jembrana	-8.36039	114.62363	8	
+Kedai Ijo Gading	Jl. Katulampo, Jembrana	-8.36868	114.62259	8	f
+Taman Kanak-Kanak Pembina	Jl. Gatot Subroto No.9, Jembrana	-8.36030	114.62307	8	
+Wijaya Game	Gg. 9, Jembrana	-8.36505	114.62794	8	
+Firsya Cell	Jl. Gn. Agung No.105, Jembrana	-8.36753	114.62483	8	
+Ud Izdihaar	Jl. Kepundung No.8, Jembrana	-8.36504	114.62070	8	
+Warung Bu Ketut	Jl. Hasanudin, Jembrana	-8.36006	114.63510	8	f
+Radja Barbershop Hairstudio	Jl. Ngurah Rai No.129, Jembrana	-8.36086	114.63302	8	
+HydroFach	Jalan Nangka No.01, Jembrana	-8.36677	114.62078	8	f
+Warung Echo	Jl. Ngurah Rai, Jembrana	-8.36085	114.63278	8	f
+Toko Umi	Jl. Gn. Agung, Jembrana	-8.36754	114.62486	8	
+Hartanta Spa	Jalan Ngurah Rai 111, Jembrana	-8.36089	114.63416	8	
+Timur Raya Toko	Jalan I Gusti Ngurah Rai 46, Jembrana	-8.36026	114.62871	8	
+Telekomunikasi Selular	Jalan I Gusti Ngurah Rai 86, Jembrana	-8.36040	114.63305	8	
+LancaR	Jl. Gatot Subroto No.5, Jembrana	-8.36035	114.62304	8	
+Variasi Mobil	Jl. Ngurah Rai No.18, Jembrana	-8.36070	114.62686	8	
+TK Negeri Canang Sari	Jalan Pulau Sumba 4, Jembrana	-8.36217	114.63453	8	
+Masjid Ad-Dawwah	Jl. Gn. Semeru No.37, Jembrana	-8.36416	114.62687	8	m
+UD Wiraguna	Jl. P. Irian No.103, Jembrana	-8.37393	114.63943	8	
+Setra Lelateng	Lelateng, Jembrana	-8.36506	114.62313	8	
+Satria Mas	Jalan Ngurah Rai Pendem Kec. Jembrana	-8.36053	114.62644	8	
+Dibia Foto Studio dan Cetak Foto	Jl. Ngurah Rai No.143, Jembrana	-8.36093	114.63428	8	
+Eat Kuy	Jl. Ngurah Rai, Jembrana	-8.36111	114.63317	8	c
+SPBU Pertamina Loloan Timur	Jl. Ngurah Rai No.44, Jembrana	-8.36088	114.62974	8	g
+Barberman academy Parahiangan Jembrana Bali	jln p Jawa Dauhwaru jembrana Bali	-8.36310	114.62582	8	
+Kantor Camat Jembrana	Jalan Jenderal Sudirman 55, Jembrana	-8.36003	114.63863	8	
+Star KTV & Bar	Jembrana	-8.36111	114.62522	8	
+Creative	Jl. Gn. Agung No.79, Jembrana	-8.36503	114.62584	8	s
+Toko Lautan Mas	Jl. Ngurah Rai, Jembrana	-8.36077	114.62830	8	
+Belvilla Surga Pandawa Bali	82212, Pendem, Jembrana, Bali, Nusa Tenggara, Bali	-8.36061	114.62772	8	
+Western Union	Jl Gatot Subroto No 24 Negara, Jembrana	-8.36030	114.62231	8	
+Kantor Pos Negara	Jl. Ngurah Rai No.76, Jembrana	-8.36111	114.63237	8	
+Hay Fashion	Jl. Ngurah Rai No 87 Negara Pendem, Kec. Jembrana, Kabupaten	-8.36057	114.62762	8	
+Bank Surya Cabang Negara	Jl. Ngurah Rai, Jembrana	-8.36107	114.63297	8	a
+Mie Ayam Anugrah	Dauhwaru, Jl. Ngurah Rai No.123, Jembrana	-8.36092	114.63587	8	f
+Toko Kanaya Hijab	Jl. D.Kalimutu No.29, Jembrana	-8.36193	114.62222	8	
+Toko Terang	Jl. D.Kalimutu, Jembrana	-8.36275	114.62215	8	
+Apotek Krisna Farma	Jl. Ngurah Rai No.70B, Jembrana	-8.36098	114.63145	8	h
+Toko Merdeka	Jl. Ngurah Rai No. 70, Jembrana	-8.36125	114.63692	8	
+Pondok Pesantren Firdaus BALI	Jembrana Bali	-8.36456	114.63790	8	
+Vigo Net Bali	Jl. Pulau Jawa, Loloan Tim, Jembrana	-8.37066	114.62425	8	
+Green Corner	Jalan Gatot Subroto 35, Jembrana	-8.36013	114.62218	8	
+Griya Ketugtug	Jl. Gn. Agung, Jembrana	-8.36276	114.62505	8	m
+Sari Bhuana NEGARA	Jl. Gatot Subroto, Jembrana	-8.36051	114.62341	8	
+Ratu Hotel, Bar & Resto	Jalan Ngurah Rai 111, Jembrana	-8.36057	114.63096	8	
+Ahass Palujaya	JL. DANAU BUYAN, LELATENG, Jembrana	-8.36305	114.62019	8	
+Kantor Lurah Dauhwaru	Dauhwaru Jembrana	-8.36259	114.63615	8	
+Extreem Shop	Jalan Jenderal Gatot Subroto 29, Jembrana	-8.36017	114.62415	8	
+Yuda Toko	Jl. D.Kalimutu No.33, Jembrana	-8.36226	114.62215	8	
+Bank BRI Unit Ngurah Rai	Jl. Gatot Subroto No.15, Jembrana	-8.36031	114.62170	8	a
+Pick O Donut	LC Residence, Jalan Pulau Belitung No.2, Jembrana	-8.36347	114.63535	8	f
+PURI AGUNG Negara	Jalan Gatot Subroto 5, Jembrana	-8.36015	114.62189	8	
+Mahamerta Motor	Banjar mertasari, Jembrana	-8.37346	114.62885	8	
+Serabi Dulu Lanan	Jl. Ngurah Rai, Jembrana	-8.36102	114.62843	8	c
+ATM Bank BCA	Jl. Ngurah Rai, Jembrana	-8.36057	114.62757	8	a
+Chamber Computer	B Ketugtug, Jl. Gn. Semeru No.48, Jembrana	-8.36488	114.62673	7	
+John's English Course	Jl. Pulau Lombok No.6, Jembrana	-8.36247	114.63613	7	
+Griya Coffee Space and Roastery	Jl. Ngurah Rai No.86, Jembrana	-8.36114	114.63383	7	c
+Bakso Bintang	Jl. Gn. Agung, Jembrana	-8.36885	114.62402	7	f
+Bank Danamon Negara	Jalan Ngurah Rai, Jembrana	-8.36072	114.62841	7	a
+Salon Jegeg Bagus	Jl. Pulau Serangan No.3, Jembrana	-8.36283	114.63506	7	
+Mitra Mandiri Computer	Jl. Danau Buyan No.28, Jembrana	-8.36233	114.62044	7	
+Hardys Malls Negara	Jalan Ngurah Rai 95, Jembrana	-8.36042	114.62850	7	s
+bitedown_eatery	Bitedown (eatery),Ketugtug,LoloanTimur, Jembrana	-8.36289	114.62527	7	f
+STARS Negara	Jembrana	-8.36899	114.62028	7	
+Kantor Majelis Desa Adat mda Kab Jembrana	Jembrana	-8.36070	114.63570	7	
+SMP Negeri 1 Negara	Jl. Ngurah Rai No.124, Jembrana	-8.36157	114.63814	7	
+Clandy's Mart Grosir	Jl. Ngurah Rai 138, Negara	-8.36166	114.63988	7	
+Mie Ayam Anugerah	Jalan Ngurah Rai Negara, Jembrana	-8.36066	114.63152	7	f
+Graparikios Negara	Jalan Ngurah Rai 119, Jembrana	-8.36055	114.62843	7	
+Bank Central Asia	Jalan Ngurah Rai 83, Jembrana	-8.36056	114.62746	7	a
+Lion Parcel Lelateng	Jalan Danau Buyan 2, Jembrana	-8.36045	114.62067	7	
+Indomaret Negara 1	Negara	-8.36057	114.62354	7	s
+Institut Teknologi dan Bisnis Muhammadiyah Bali	Jalan Danau Kalimutu 53, Jembrana	-8.36356	114.62180	7	
+Sheza Cell	Jalan Gunung Agung 42, Jembrana	-8.36229	114.62581	7	
+Novita Jewelry	Jalan Gunung Agung 81, Jembrana	-8.36521	114.62585	7	
+Bank BTN Cabang Negara	Jalan Gusti Jl. Ngurah Rai, Jembrana	-8.36081	114.63200	7	a
+Subur Fashion Center	Jl. Ngurah Rai No.40, Jembrana	-8.36081	114.62818	7	
+SD 1 Lelateng	Jl Danau Buyan, Jembrana	-8.36254	114.62023	7	
+Eka Jaya Motor	Jembrana	-8.36145	114.63912	7	
+Perpustakaan SMK Negeri 1 Negara	Jembrana	-8.37227	114.62083	7	
+Desa Yehkuning	Jalan Parimata Banjar Tengah, Desa Yehkuning, Jembrana	-8.37768	114.62360	7	
+MMC MEDIA	Jalan Pulau Nias 9, Jembrana	-8.36191	114.63351	7	
+Pangkung Lampali	Jembrana	-8.36000	114.62472	7	
+Pura Desa Puseh Dauhwaru	Jembrana	-8.36438	114.63805	7	m
+Nizza Salon	Jl. Gn. Batur, Jembrana	-8.36107	114.63002	7	
+Gereja Bethany Indonesia	JI. Ngurah Rai No.139, Dauhwaru, Kec. Jembrana	-8.36035	114.63419	7	m
+Xtreme Shop Negara	Jl. Gatot Subroto, Jembrana	-8.36047	114.62417	7	
+Kedai Biru	Jalan Gunung Tangkuban Perahu 1, Jembrana	-8.36827	114.62434	7	s
+Toko Sandal Fipper Negara Jln Ngurah Rai 118 Negara	Jalan I Gusti Ngurah Rai 86, Jembrana	-8.36115	114.63351	7	
+CK Bandana	Negara Hotel, Jalan Ngurah Rai 107, Jembrana	-8.36076	114.63081	7	
+Warung Makan Yenny Chinese Food	Jalan Gatot Subroto 13, Jembrana	-8.36028	114.62247	7	f
+Lordfish Aquatic	Jalan Gatot Subroto 18a, Jembrana	-8.36054	114.62380	7	s
+Pramanamedika	Jalan Danau Buyan 35, Jembrana	-8.36304	114.62012	7	
+Masjid Ustman Bin Affan Negara Bali	Jembrana	-8.36514	114.62245	7	m
+Pasar Senggol Negara	Jembrana	-8.36103	114.62557	7	f
+Makam Habib Ali Bafaqih - Negara, Jembrana, Bali	Jalan Kedondong, Jembrana	-8.36904	114.62112	7	
+Majesty Barber	Jalan Gatot Subroto 16, Jembrana	-8.36033	114.62163	7	
+Gumi Mas Elektronik & Furniture	Jembrana	-8.36057	114.62816	7	
+TK Maria Fatima	Jl. Kartini No.3, Jembrana	-8.36020	114.63751	7	
+Plaza Telkom Negara	Jembrana	-8.36069	114.63586	7	
+B&B Pet Shop	Jl. Pulau Nias No.01, Jembrana	-8.36219	114.63400	7	
+Kodim 1617 Jembrana	Jl. Ngurah Rai, Jembrana	-8.36114	114.63630	6	
+Lapangan Dauhwaru	Jembrana	-8.36130	114.63960	6	
+Pura Melanting, Pasar Negara	Jembrana	-8.36003	114.62667	6	m
+Pasar Inpres Negara	Jalan Pahlawan, Jembrana	-8.36008	114.62608	6	
+Warkop JNTX 46	jalan gunung batur, Jembrana	-8.36139	114.63000	6	
+KUA Kec. Jembrana	Jl. Ngurah Rai No.147 82217, Jembrana	-8.36094	114.63483	6	
+Apotik Segara Medika	Jl. Dr. Sutomo No.4, Jembrana	-8.36031	114.62183	6	h
+SDK Marsudirini	Jl. Kartini, Jembrana	-8.36071	114.63740	6	
+Pantai airkuning , Jembrana Bali	Airkuning Jembrana	-8.36642	114.63475	6	
+Pantai airkuning , Jembrana Bali	Airkuning Jembrana	-8.36305	114.62672	6	
+Rosari Bistro	Jl. Danau Buyan, Jembrana	-8.36289	114.62009	6	f
+Zee Cell	Jalan Gatot Subroto Banjar Tengah Kec. Negara, Jembrana	-8.36036	114.62289	6	
+Puri Vape and Lounge	Jl. Pulau Sumba No.01, Jembrana	-8.36167	114.63482	6	f
+Pengadilan Agama Negara	Jl. Ngurah Rai No.122, Jembrana	-8.36106	114.63367	6	
+Duniawi Computer	Jl. Ngurah Rai No.102, Jembrana	-8.36123	114.63577	6	
+Asrama Polri Polsek Kota Negara	Jl. Ngurah Rai No.159, Jembrana	-8.36117	114.63794	6	
+Bronet cling's	jln pulau Menjangan gang 3 no 9 LC Dauhwaru Jembrana Bali	-8.36292	114.63535	6	
+Pantai airkuning , Jembrana Bali	Airkuning Jembrana	-8.36456	114.63790	6	
+Bale Banjar Ketugtug	Jl. Gn. Batur No.18, Jembrana	-8.36243	114.62943	6	
+Warung Makan Bu Aminah	Jalan Katulampa, Jembrana	-8.36827	114.62012	6	f
+SD Negeri 6 Dauhwaru	Bawean no 11Kec. Jembrana, Jl. Pulau Batam	-8.36234	114.63537	6	
+Jasa pembuatan sumur bor Jembrana	jalan semangka, terusan, belakang makam habib ali bafaqih, l, Jembrana	-8.36856	114.62109	6	
+Mega Biro Jasa Denpasar Bali	Jalan Puncak Jaya 14, Jembrana	-8.36496	114.62576	6	
+Hotel Ana	Jl. Ngurah Rai, Jembrana	-8.36116	114.63327	6	
+Adira Finance	Jl. Ngurah Rai No.70, Jembrana	-8.36098	114.63181	6	
+Stockist NASA	LC, Jl. Pulau Batam No.15, Jembrana	-8.36416	114.63545	6	
+Praktek Dokter Gigi Ferdy Candra	Jl. Gatot Subroto No.25B, Jembrana	-8.36038	114.62383	6	h
+BMC	Jl. Danau Kalimutu Negara-Bali, Jembrana	-8.36293	114.62209	6	
+TK Aisyiyah Bustanul Athfal I	Jl. D.Kalimutu No.53, Jembrana	-8.36373	114.62020	6	
+Hanz Bakery	Jl. Ngurah Rai, Jembrana	-8.36056	114.62769	6	f
+Qatar Ponsel	Jalan D.Kalimutu Loloan Bar. Kec. Negara, Jembrana	-8.36202	114.62231	6	
+I Gusti Ketut Alit Wirawan	Jalan Gunung Batur 2, Jembrana	-8.36125	114.63000	6	
+Makam Wali Bali 7 (Pitu)	Jalan Katulampo Loloan Tim. Kec. Jembrana	-8.36878	114.62321	6	
+Kyai Hajji Sayyid ALI BIN UMAR BAFAQIH	Jalan Semangka, Jembrana	-8.36898	114.62119	6	m
+Panti Asuhan Alas Kasih	Jembrana	-8.36116	114.63329	5	
+Bali Village Tourism	Jalan Pulau Menjangan Gang III A, No.8 Dauh Waru, Negara Jem	-8.36594	114.63688	5	
+Kedaimu de jsm jembrana	Jalan Danau Kalimutu 53, Jembrana	-8.36102	114.62234	5	f
+Royal Crystal	Jalan Durian 7, Jembrana	-8.36595	114.62122	5	
+Ratu cafe & bar	Negara, Jembrana	-8.36060	114.63097	5	c
+Ranting NU Loloan Barat	Loloan Barat, Jembrana	-8.36506	114.62165	5	
+TK kusuma negara	Jl. Gn. Agung Gg. 6 No.2, Jembrana	-8.36311	114.62514	5	
+Tk Budi Utama	jalan singosari, Jembrana	-8.36328	114.63583	5	
+Lucky Karaoke Keluarga	Loloan Timur Kecamatan Jembrana Loloan Tim. Kec. Jembrana	-8.36113	114.62537	5	
+AR CELL	Jl. Danau Buyan No.48A, Jembrana	-8.36148	114.62048	5	
+LKP Mahavidya	Jl. Pulau Serangan No.6, Jembrana	-8.36303	114.63539	5	
+Pandawa Kaca Dan Aluminium	Jembrana	-8.36090	114.63011	5	s
+Ambenan Ijo Gading	Jembrana	-8.36650	114.62380	5	
+LPK Sanjiwani Aura Spa Academy	Jalan Pulau Bali, Jembrana	-8.36320	114.63992	5	
+Tukang Gigi Adi Rachman	Gg. VIII, Jembrana	-8.36422	114.62520	5	
+Agen Obat Herbal Negara Jembrana Bali	Jalan Gunung Semeru 17, Jembrana	-8.37293	114.62373	5	
+Wiraswasta Bengkel Sendiri	loloan timur, Jembrana	-8.37452	114.62530	5	
+Subur Fashion Center H	Jalan Ngurah Rai, Jembrana	-8.36115	114.63374	5	s
+Musholla Nurul Fatah	Loloan Barat, Negara Jembrana, Denpasar, Indonesia	-8.36588	114.62104	5	m
+Agen Obat Herbal Negara Jembrana Bali	Jalan Gunung Kerinci 19, Jembrana	-8.36717	114.62375	5	
+Toko Bharata Sport & Fashion	Jl. Ngurah Rai No.36, Jembrana	-8.36076	114.62794	5	
+Primagama Jembrana Bali	Jalan Danau Buyan 50, Jembrana	-8.36170	114.62009	5	
+Gunung Harta. Po - Jembrana	Jalan Ngurah Rai, Jembrana	-8.36146	114.63840	5	
+Bakso Martin	Jalan Danau Kalimutu, Jembrana	-8.36195	114.62241	5	f
+Mie Ayam Pak Lek	Salak, Jembrana	-8.36508	114.62151	5	f
+Pandawa Kaca Dan Aluminium	Jembrana	-8.36119	114.63144	5	s
+Naratoz Pizza	Jl Ngurah Rai Negara, Jembrana	-8.36054	114.62888	5	f
+Jembatan TK. Ijo Gading	Jl. Gatot Subroto, Jembrana	-8.36043	114.62449	5	
+Outloud Factory	Jl. Pulau Menjangan, Jembrana	-8.36952	114.63504	5	
+Dupa Sastra Bajra Sandi	Jl. Pulau Lembongan, Jembrana	-8.36324	114.63364	5	
+Rolland Car Care Bali	Jl. Ngurah Rai, Dauhwaru, Kec. Jembrana, Kabupaten Jembrana,	-8.36125	114.63693	5	
+bank BPD negara	Jalan Gatot Subroto, Jembrana	-8.36118	114.62493	5	a
+Musholla al-Karomah	Jembrana	-8.36487	114.62576	5	m
+Vicky Aquarium Negara	Jalan Danau Buyan 14, Jembrana	-8.36129	114.62057	5	
+Wiguna elektronik service	lingkungan dewasana Pendem Jembrana bali	-8.36059	114.62890	5	
+ATM Bank Muamalat	Jalan Gatot Subroto 11, Jembrana	-8.36049	114.62222	5	a
+HABIBAH Cake Store	Jl. D.Kalimutu No.59, Jembrana	-8.36365	114.62177	5	f
+Bank Central Asia	Jalan Ngurah Rai 83, Jembrana	-8.36104	114.63617	5	a
+Lalapan Jaka Tingkir	Jl. Gatot Subroto, Jembrana	-8.36028	114.62241	5	f
+Warung Makan Putri Barokah	Central Banjar Negara, Jembrana	-8.36010	114.62176	5	f
+NeKTo Store	Jl. Ngurah Rai No.169, Jembrana	-8.36126	114.63860	5	
+Pura Dalem Mertasari	Unnamed Road, Jembrana	-8.37028	114.62173	5	m
+Bakso Aulia	Jl. Ngurah Rai, Jembrana	-8.36084	114.62969	5	f
+Toko Dewi	Jl. Pulau Sumba, Jembrana	-8.36243	114.63455	5	
+Pawon Dahar	Jalan Pulau Natuna No.4, LC, Jembrana	-8.36203	114.63172	5	f
+LPD	Jl. Pulau Batam, Jembrana	-8.36441	114.63799	5	a
+Warkop Mami papi	Jl. Gn. Agung No.1, Jembrana	-8.36401	114.62757	5	c
+Majelis Taklim An Nisa Nidaul Islam	Jalan Gunung Agung, Negara, Kecamatan, Jembrana	-8.36480	114.62578	5	
+Warung Lay's	Jl. Pulau Bali, Jembrana	-8.36289	114.63997	5	f
+Parahiangan salon	Jl. Gn. Rinjani No.29, Jembrana	-8.36137	114.62843	5	
+Depot Saraswati	Jl. Gatot Subroto, Jembrana	-8.36022	114.62107	5	f
+Kantor Notaris dan PPAT I Gede Putu Yudi Kharisma	Jl. Ngurah Rai No.114 Blok A, Jembrana	-8.36122	114.63728	5	
+LKP Dibia Nihon Gakun	JL. Ngurah Rai, No. 121, Dauhwaru, Jembrana, 82217	-8.36081	114.63331	5	
+LC Dauhwaru	Jl. Pulau Buton No.11, Jembrana	-8.36713	114.63440	5	
+Nusantara	Jl. Kedondong No.46, Jembrana	-8.36684	114.62094	5	
+Waroeng S	Jl. D.Kalimutu No.50, Jembrana	-8.36105	114.62268	5	f
+Butik Bunda Kenzie	Jl. Gn. Agung No.75, Jembrana	-8.36413	114.62586	4	
+Bidan Anisa Surya	Jl. Durian, Jembrana	-8.36691	114.62089	4	h
+Jayuzz	Jl. D.Kalimutu No.52, Jembrana	-8.36236	114.62220	4	f
+MAP KlinQuad	Jl. Gn. Batur No.6, Jembrana	-8.36176	114.62957	4	
+Toko Sumber Makmur	Jl. D.Kalimutu No.89, Jembrana	-8.36458	114.62152	4	s
+Dr I Made Utama	Tim, Jembrana	-8.36074	114.62770	4	h
+Asrama PRG Polres Jembrana	Jl. Ngurah Rai No.159, Jembrana	-8.36114	114.63809	4	
+Smart-G	Jalan Danau Kalimutu 77, Jembrana	-8.36214	114.62204	4	
+Gadai bpkb mobil jembrana WA 08123-75075-31 Cair full tanpa potongan	Jalan Ngurah Rai 133A, Jembrana	-8.36140	114.63712	4	
+Parahyangan Beauty Salon & School	Jl. Gn. Agung, Jembrana	-8.36148	114.62543	4	
+Point Coffe	Jalan Ngurah Rai 159, Jembrana	-8.36090	114.63065	4	c
+Merta Motor Garage	Jl. Pulau Jawa II, Jembrana	-8.37358	114.62897	4	
+Kumala Salon	Jl. Gatot Subroto, Jembrana	-8.36051	114.62324	4	
+Princessfashionbali	Jl. Ngurah Rai No.129, Jembrana	-8.36086	114.63303	4	
+Kerupuk Tenggiri Berkat	Jl. Pulau Flores No.9, Jembrana	-8.36319	114.63913	4	f
+Store Qiswah Collection	Jalan Gunung Agung, Jembrana	-8.36874	114.62331	4	
+Panti Asuhan Yatim Piatu Muhammadiyah Asrama Putri	no. 2 LC, Jl. Pulau Nias, Jembrana	-8.36178	114.63194	4	
+Warung nasi tivany	Jl. Gn. Agung No.131, Jembrana	-8.36855	114.62415	4	f
+Pnm Ulamm	Jl. Ngurah Rai, Jembrana	-8.36095	114.63454	4	
+TKK Maria Fatima	Jalan Ngurah Rai 143, Jembrana	-8.36114	114.63347	4	
+Dexlon Barber	Jl. Ngurah Rai, Jembrana	-8.36138	114.63774	4	
+Regina Footwear	Jalan WR Supratman 5, Jembrana	-8.36057	114.62798	4	
+Mie Petir Jembrana	Jembrana	-8.36144	114.62350	4	f
+Melayu Asri Penginapan	Jalan Gn Agung, Jembrana	-8.36435	114.62604	4	
+GraPARI Telkomsel Negara	Jl. Ngurah Rai No.86, Jembrana	-8.36059	114.63001	4	
+DOKTER UMUM dr. Nia Latifiah	Jl. Kedondong No.76, Jembrana	-8.36779	114.62065	4	h
+Barberman and Barbergirl Parahiang	Jl. Pulau Jawa, Jembrana	-8.36824	114.62914	4	
+Cake Salju	Gg. 4 No.9, Jembrana	-8.36275	114.62334	4	f
+Carrel Secret	Jl. Ngurah Rai, Jembrana	-8.36078	114.63309	4	
+Warung Muslim Amira	Jl. Gn. Agung, Jembrana	-8.36368	114.62584	4	f
+Bright Career Monarch Negara	Jalan Pulau Serangan 5, Jembrana	-8.36291	114.63531	4	
+Kuta Cell Negara	Jalan D.Kalimutu Loloan Bar. Kec. Negara, Jembrana	-8.36458	114.62173	4	
+Pondok Pesantren Darut Ta'lim	Loloan Barat, Negara, Jembrana, Indonesia	-8.36611	114.62151	4	
+HAPPY Baby Shop	Jembrana	-8.36859	114.62142	4	
+Global Indo	Jl. P.Jawa Gg. I No.6, Jembrana	-8.36495	114.63480	4	
+Warung Makan Yayan	Jl. Pulau Sumba, Jembrana	-8.36215	114.63472	4	f
+Dokter Gigi Putu PG Ari Merdana Putra	Jl. Pulau Serangan, Jembrana	-8.36288	114.63535	4	h
+Toko Damai	Jl. Ngurah Rai, Jembrana	-8.36095	114.63458	4	
+Toko Emas Novita / Novita Jewelry	Jl. Gn. Agung No.75A, Jembrana	-8.36431	114.62589	3	
+Musholla Nurul Ulum	Loloan Timur, Jembrana, Denpasar	-8.37281	114.62381	3	m
+Angkringan KQ5	Jl. Ngurah Rai, Jembrana	-8.36079	114.62844	3	c
+Rumah Jamur Datuk	Jl. Gn. Merapi No.14, Jembrana	-8.36745	114.62564	3	
+Isvara Photo Studio	Jalan Pulau Jawa - LC, Jembrana	-8.36692	114.63274	3	
+SekarEmas Collection's	Jalan Pulau Buton 19, Jembrana	-8.36247	114.63235	3	
+Warung Makan Madura Prasmanan	Jl. Pahlawan, Jembrana	-8.36007	114.62536	3	f
+Bank Btpn	Jalan Ngurah Rai, Indonesia, Jembrana	-8.36048	114.63229	3	a
+bakso kikil bang toyib	Jembrana	-8.36124	114.63647	3	f
+Eiger Jembrana	Jl. Ngurah Rai No.34, Jembrana	-8.36090	114.62785	3	
+WDS English	Jl. Ngurah Rai No.143, Jembrana	-8.36096	114.63448	3	
+Momitha Milkshake and Pudot	LC, Jl. Pulau Tarakan No.8, Jembrana	-8.36343	114.63912	3	f
+Western Union	Indomaret TLA3, JL. Brigjen Jl. Ngurah Rai No.159, Jembrana	-8.36096	114.63154	3	
+Flickers	Jalan Ngurah Rai Dauhwaru Kec. Jembrana	-8.36122	114.63567	3	
+RandD Store Supplement Fitness	Jl. Durian No.23, Jembrana	-8.36643	114.62099	3	f
+Hana Laundry	Jl. Pulau Lombok, Jembrana	-8.36221	114.63599	3	
+UD Mentari 2	Jl. Ngurah Rai No.139, Jembrana	-8.36117	114.63702	3	
+Nyoklatyuks Hotel Negara	Hotel Negara Depan, Jembrana	-8.36062	114.62878	3	c
+Dwi Guna	Jalan Jenderal Gatot Subroto 18, Jembrana	-8.36058	114.62368	3	
+Griya Asri Residence 3	Jl. Pulau Buton No.15, Jembrana	-8.36253	114.63263	3	
+Toko Menara	Jl. Ngurah Rai No.24-A, Jembrana	-8.36071	114.62742	3	
+King Konveksi	Jl. Ngurah Rai, Jembrana	-8.36085	114.63287	3	
+Toko Jelita	Jl. Pulau Batam, Jembrana	-8.36415	114.63556	3	
+Apotik Puji Waras	Jalan Brigadir Jenderal Ngurah Rai 141, Jembrana	-8.36057	114.63097	3	h
+Wijaya Game	Jalan Ngurah Rai Pendem Kec. Jembrana	-8.36082	114.63338	3	
+Seblak Prasmanan Kak Nor	Jl. P.Jawa, Jembrana	-8.36837	114.63058	3	f
+AntaraDelivery	Jalan Danau Buyan 16, Jembrana	-8.36174	114.62048	3	
+Nasi Tempong Ibu Abi	Jl. Ngurah Rai No.139, Jembrana	-8.36090	114.63407	3	f
+BARBERMAN Jembrana Bali	Unnamed Road, Jembrana	-8.36324	114.62943	3	
+MI As-Shiddiqiyyah	Jl. Gn. Batur, Jembrana	-8.36621	114.62939	3	
+Gallery Sinar Mutiara Muda	Jalan Gunung Agung 81, Jembrana	-8.36513	114.62589	3	

@@ -1,0 +1,7 @@
+Panel lantai aac sidoarjo	Grand Rose Regency C 45 Kemiri, Sidoarjo	-7.43567	112.72819	9	
+Panel lantai aac sidoarjo	Grand Rose Regency C 45 Kemiri, Sidoarjo	-7.44583	112.73089	9	
+Blesscon AAC	Jalan Kupang Indah 8 27, Surabaya	-7.28013	112.70164	8	
+AAC Resto	Jl. Argopuro No.30, Banyuwangi	-8.19161	114.37372	8	f
+AACell Server Pulsa Elektrik	Jalan Jombang 28A, Malang	-7.96611	112.61572	7	
+AACell Server Pulsa Elektrik	Jalan Jombang 28A, Malang	-7.96293	112.61295	7	
+AAC Cell	Jl. Raya Kalisetail, Banyuwangi	-8.32974	114.14911	5	

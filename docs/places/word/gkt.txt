@@ -1,0 +1,31 @@
+GKT Hosana Bumi Permai	Jl. Galaxi Klampis Asri Barat No.5-6 blok F2, Surabaya	-7.29614	112.78384	9	m
+GKT Jemaat Nazareth	Jl. Penghela No.42, Surabaya	-7.24825	112.73391	9	m
+GKT Blimbing	Jalan Taman Borobudur 88, Malang	-7.93651	112.63442	9	m
+GKT Hosana Nirwana	Jl. Raya Wonorejo Permai No.31-32, Surabaya	-7.31444	112.78979	9	m
+GKT 3 Malang	Jalan Pahlawan Trip 4, Malang	-7.96785	112.62246	9	
+GKT Kanaan	Jalan Yos Sudarso, Kediri Kota	-7.81973	112.00952	9	m
+GKT Siloam Rogojampi	Jalan Raya Srono 106, Banyuwangi	-8.36901	114.14601	9	
+Gereja GKT Anugerah	Jalan Babatan Pantai Utara V 6, Surabaya	-7.25399	112.79036	9	m
+GKT Jemaat Sidoarjo	Pondok Mutiara Blok F, Sidoarjo	-7.44717	112.69601	9	m
+GKT Immanuel Ambulu	Jl. Raya Suyitman, Jember	-8.34361	113.60706	9	m
+GKT Kanaan PPI Pare	Jalan Jaya Wijaya, Perumahan, Jl. Puncak Jaya No.145 B2, No., Kediri Kabupaten	-7.77028	112.19121	8	m
+Gkt Ekklesia - Surabaya	Jalan Simo Pomahan Baru Barat Gang IV 16, Surabaya	-7.25992	112.70541	8	
+GKT Banyuwangi	Jalan Kapten Ilyas 44, Banyuwangi	-8.20918	114.37044	8	m
+GKT Sola Gratia Probolinggo	Jl. Suroyo, Probolinggo	-7.75049	113.21548	8	m
+GKT Pos Pi Mimbo	Jalan Gajah Mada 290, Banyuwangi	-8.36454	114.14436	8	m
+GKT Haleluyah Lumajang	Jalan KH Wahid Hasyim 71, Lumajang	-8.13062	113.21892	8	m
+GKT Jember	Jl. Trunojoyo No.100, Jember	-8.17515	113.69846	7	m
+GKT Antiokhia (ALCC)	Jl. Patuha No.46, Malang Kota	-7.96320	112.60085	7	m
+GKT Sinai Batu	Jl. Panglima Sudirman No. 97, Batu	-7.86772	112.51498	7	m
+GKT III Malang	Jl. Tumapel 24, Malang	-7.97762	112.63151	7	m
+GKT EKKLESIA	Jl. Darmo Indah Barat IV/B-16, Surabaya	-7.26215	112.68689	7	m
+Gereja GKT 1 Malang	Jalan Prof M Yamin 5, Malang	-7.99105	112.63129	7	m
+GKT Kanaan Gurah	Jalan Doktor Wahidin Sudirohusodo, Kecamatan Gurah	-7.81180	112.07861	7	m
+GKT Hosana	Jl. Galuhan No.1, Surabaya	-7.25268	112.76421	7	
+Kantor Sinode GKT	Jl. Argopuro No.6, Malang Kota	-7.97158	112.62410	7	m
+GKT Nazareth Pondok Indah	Jl. Taman Pd. Indah, Surabaya	-7.31703	112.69491	6	m
+I-Care GKT3	Jalan Pahlawan Trip 4, Malang	-7.96682	112.61982	5	
+Gereja Kristus Tuhan (GKT) Syalom	Jl. YOS Sudarso No.3, Banyuwangi	-8.43494	114.17862	5	m
+GKT Kepanjen	Jl. Adimulyo No.22, Malang Kabupaten	-8.12640	112.57276	5	m
+GKT Galilea Muncar	Jl. Raya Mancar No.17, Banyuwangi	-8.43401	114.31607	5	m
+Gereja GKT Hosana	Jl. Galuhan No.1, Surabaya	-7.25201	112.73120	5	m

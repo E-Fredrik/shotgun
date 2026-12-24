@@ -1,0 +1,8 @@
+Toko Mas Putra Sederhana Gubug	Pasar Margomulyo, Kecamatan Margomulyo	-7.36222	111.49986	7	
+Bengkel Mobil San Jaya	Jl. Bojonegoro - Ngawi, Banyuurip	-7.36507	111.49222	7	
+Pasar Margomulyo	Margomulyo, Bojonegoro	-7.36186	111.49986	6	f
+kantor desa banyu urip	Banyuurip	-7.36788	111.48741	5	
+Warung Sego Pecel Mak Eneng Kamto	Banyuurip	-7.36889	111.48454	5	f
+Pasar Cilik (Ngarung)	Jalan Raya Paron 3, Ngawi	-7.36814	111.48650	5	f
+Pertashop Sultan Ketoro Group Banyuurip	Jl. Nasional 20, Banyuurip	-7.36471	111.49303	5	g
+SDN Banyuurip	Dsn, RT.002/RW.004, Banyuurip	-7.36811	111.48727	4	

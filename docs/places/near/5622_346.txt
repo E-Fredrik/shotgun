@@ -1,0 +1,11 @@
+Mahkota Minimarket	Jalan Raya Ketanen 19, Gresik	-6.92506	112.44007	9	
+Mahkota Toys Center	Jalan Raya Ketanen, Panceng, Gresik	-6.92207	112.44434	9	
+Warung Monggo Mampir	Jalan Raya Ketanen, Gresik	-6.92193	112.44449	9	f
+Pecel Lele Lamongan	Gresik	-6.92396	112.44214	8	f
+MTs Tashwirul Afkar	Jl. Raya Ketanen No.19, Gresik	-6.92504	112.44209	8	
+Puncak Bukit Surowiti	Dukun	-6.93758	112.45478	7	
+Puncak Bukit Surowiti	Dukun	-6.93340	112.45158	7	
+Gunung Surowiti	Gresik	-6.93250	112.45195	5	
+TK PGRI Ketanen	Jl. Raya Ketanen No.1, Gresik	-6.92456	112.44162	4	
+Petilasan Sunan Kalijogo	Gresik	-6.93135	112.45193	4	m
+Parkir Wisata Bukit Surowiti	Unnamed Road, Gresik	-6.93744	112.45338	3	p

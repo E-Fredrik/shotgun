@@ -1,0 +1,52 @@
+BPS Kabupaten Tulungagung	Jl. Soekarno Hatta Kelurahan Kutoanyar Tulungagung 66215 - J	-8.03580	111.91517	9	
+BPS Kabupaten Bojonegoro	Jl. Sawunggaling No.62, Bojonegoro	-7.14829	111.89352	9	
+Bps Kabupaten Magetan	Jalan Mayjen Sukowati 1a, Magetan	-7.63953	111.32905	9	
+BPS Kota Blitar	Jalan Kenari 62, Blitar	-8.11274	112.16489	9	
+BPS Kabupaten Jembrana	Jalan Sugianyar 7, Jembrana	-8.35543	114.63622	9	
+BPS Kabupaten Blora	Jalan Rajawali 8, Blora	-6.96899	111.42488	9	
+BPS Kab Sumenep	Jln. Seludang No.4, Sumenep	-7.01362	113.86485	9	
+BPS Prov Jawa Timur	Jalan Raya Kendangsari Industri 32/32A, Surabaya	-7.32896	112.74586	9	
+BPS Kabupaten Banyuwangi	Jalan KH Agus Salim 109, Banyuwangi	-8.22274	114.35553	9	
+BPS Kabupaten Sragen	Jalan Letjen Suprapto 47, Sragen	-7.41897	111.01690	9	
+BPSDM Jatim	Kawi St No.41, Malang Kota	-7.97647	112.62135	9	
+Bps Kabupaten Gresik	Jl Dr Wahidin Sudirohusodo, Gresik	-7.16843	112.59142	9	
+BPS Kab. Madiun	Jl. Marsma TNI Anumerta R. Iswahjudi No.30, Madiun	-7.62486	111.49549	9	
+BPS Karanganyar	Komplek Perkantoran Cangakan, Jalan Majapahit No.11 B, Karanganyar	-7.59616	110.94091	9	
+BPSDM Provinsi Jawa Timur	Jl. Balongsari Tama, Surabaya	-7.26780	112.67741	9	
+Bpsda Bengawan Solo	Jalan Solo - Karang Anyar, Karanganyar	-7.57465	110.88519	9	
+BPS Kota Malang	Jl. Janti Bar. No.47, Malang Kota	-8.00138	112.62119	9	
+BPS Kabupaten Jember	Jalan Cendrawasih 20, Jember	-8.15513	113.69477	8	
+bpspamekasankab	Jalan Bonorogo 34A, Pamekasan	-7.15719	113.49477	8	
+BPS Kabupaten Trenggalek	Jl. Brigjend Soetran, Trenggalek	-8.04639	111.71680	8	
+BPS Garment	Jl Setiabudi No 1, Pasuruan	-7.66389	112.90272	8	
+BPS Garment	Jl Setiabudi No 1, Pasuruan	-7.63387	112.90192	8	
+BPS Kota Mojokerto	Jalan Raya Puri 7, Mojokerto	-7.54523	112.45837	7	
+BPS Kabupaten Wonogiri	Jalan Pelem II 8, Wonogiri	-7.81763	110.92406	7	
+BPS Kota Kediri	Jalan Penanggungan 14, Kediri Kota	-7.81917	111.99810	7	
+BPS Kabupaten Sampang	Jalan Wahid Hasyim 37, Sampang	-7.18751	113.24155	7	
+Kantor BPS Kab Blora	Jalan Rajawali 12 Blora	-6.96902	111.42625	7	
+BPS Kabupaten Tuban	Jalan Manunggal 8, Tuban	-6.90472	112.08071	7	
+BPS Kab. Probolinggo	Jl. Lumajang Km.5 Sumbertaman, Probolinggo	-7.78539	113.23373	7	
+bps.sidoarjo	Jalan Pahlawan 140, Sidoarjo	-7.44836	112.70395	7	
+Bps Riefha Banyu Legi_beji	Banyu Legi_beji, Gununggangsir	-7.60255	112.74121	7	h
+Bps Kab. Grobogan	Grobogan	-7.07859	110.91661	7	
+Posko Cv Bps Jl Imam Bonjol 106 Kediri	Jalan Imam Bonjol 106, Kediri	-7.81432	112.02921	7	
+Kantor Bps Nganjuk	Nganjuk	-7.61164	111.90530	7	
+BPS Kabupaten Jombang	Jalan Airlangga 46a, Jombang	-7.54882	112.24189	6	
+BPS by Golden East cerme	Jalan Raya Cerme, Gresik	-7.23316	112.56526	6	
+BPSDMP Kominfo Surabaya	Jl. Raya Ketajen No.36, Sidoarjo	-7.38647	112.73362	6	
+BPS Kabupaten Pamekasan	Jl. Bonorogo No.34A, Pamekasan	-7.15772	113.49607	6	
+BPS Kota Madiun - My Office	Jalan Mayor Jenderal DI Panjaitan No. 111, Madiun	-7.65656	111.52726	6	
+BPS Kabupaten Kudus	Jl. Mejobo Kompleks Perkantoran, Mlati Kidul, Kudus	-6.81544	110.85954	6	
+BPS Kabupaten Kudus	Jl. Mejobo Kompleks Perkantoran, Mlati Kidul, Kudus	-6.81284	110.85548	6	
+BPS Kabupaten Kediri	Kediri	-7.80598	112.04408	6	
+UPTD BPS Surabaya I	Jalan Jemursari ii/33, Surabaya	-7.31541	112.75278	5	
+BPS Kota Madiun - My Office	Jalan Mayor Jenderal DI Panjaitan No. 111, Madiun	-7.65641	111.52729	5	
+BPS Kota Surabaya	Jalan A Yani 152, Surabaya	-7.25939	112.73487	5	
+UPTD BPS Kecamatan Mulyorejo	Jalan Mulyorejo 184, Surabaya	-7.26455	112.77824	5	
+UPTD BPS Kecamatan Mulyorejo	Jalan Mulyorejo 184, Surabaya	-7.26355	112.77757	5	
+bpskabprobolinggo	Jl. Lumajang Km. 5, Sumbertaman, Wonoasih, Probolinggo	-7.79398	113.22968	5	
+bpskabprobolinggo	Jl. Lumajang Km. 5, Sumbertaman, Wonoasih, Probolinggo	-7.77955	113.22817	5	
+Kantor bps	Jalan Pemuda Kedungdoro Leteh Kec. Rembang	-6.71949	111.34637	5	
+BPS Prov Jawa Timur	Kendangsari, Sidoarjo	-7.38164	112.78594	5	
+BPS Kabupaten Nganjuk	Jalan Dermojoyo 34a, Nganjuk	-7.61147	111.90331	5	

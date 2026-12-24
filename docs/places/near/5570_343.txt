@@ -1,0 +1,6 @@
+SMP Negeri 1 Bulu Rembang	Jalan Raya Rembang-Blora	-6.86406	111.41705	8	
+Kantor Kecamatan Bulu	Rembang	-6.86012	111.40751	5	
+Kantor Kecamatan Sulang	Jalan Raya Rembang	-6.86491	111.41700	5	
+SD Negeri 1 Mantingan	Rembang	-6.86456	111.41599	5	
+WM. Bu Yatini	Rembang	-6.86241	111.40667	4	c
+Masjid Baitul Muttaqin	Jl Mantingan, RT 25 RW 9, Tahunan, Rembang	-6.86662	111.41644	3	m

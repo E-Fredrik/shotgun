@@ -1,0 +1,15 @@
+LSP BDI Surabaya	Jalan Gayung Kebonsari Dalam 12, Surabaya	-7.33042	112.72191	8	
+LSP TIK Indonesia	Jl. Pucang Anom Tim. No.23, Surabaya	-7.28382	112.75594	8	
+Lsp P2 Maarif Jawa Tengah	Jl. Siliwangi I No.99, Kudus	-6.80692	110.92278	8	
+LSP P2 Maarif Jawa Tengah	Jalan Siliwangi 99, Kudus	-6.81265	110.92326	8	
+LSP PERKAPALAN	l. Raya Bringin No.146, Bringin, Kec. Sambikerep, Surabaya, 	-7.26155	112.64676	7	
+LSP TIK Surabaya	JL Pucang Anom Timur 23, Surabaya	-7.28391	112.75603	7	
+LSP SMK Sunan Drajat Lamongan	Lamongan	-6.88097	112.38962	7	
+Lsp P1 SMKN 1 Baureno	Jalan Raya Jurusan Kepohbaru 258, Bojonegoro	-7.13130	112.10529	7	
+LSP P1 Polinema	Jalan Soekarno Hatta 9, Malang Kota	-7.94348	112.62070	7	
+Lsp Unesa	Surabaya	-7.31584	112.72695	6	
+LSP SMK Negeri 6 Surabaya	Jl. Margorejo No.76, Surabaya	-7.31679	112.74162	5	
+LSP Polije	Jalan Mastrip 164, Jember	-8.16002	113.72305	5	
+LSP Pertanian Nasional	Jl. Kertanegara No.103, Malang Kabupaten	-7.88986	112.66788	5	
+LSP Polije	Jalan Mastrip 164, Jember	-8.16255	113.72379	5	
+LSP SLBN Pembina Tingkat Nasional Bagian C Malang	Jl. Dr. Cipto VII/32 Lawang, Malang	-7.96830	112.63548	5	

@@ -1,0 +1,94 @@
+PITIK ndower	Jalan Hayam Wuruk 3, Mojokerto	-7.51821	112.55887	9	f
+warung mangan pak ndoz	Jl. Raya Pasirian No.230, RT.005/RW.002, Lumajang	-8.20885	113.11625	9	f
+Seblak Ndon	Jl. Gabugan - Tanon, Sragen	-7.38393	110.91282	9	f
+Rajungan Ndoro Bei Tuban	Jalan Dr Soetomo 9, Tuban	-6.89388	112.05612	9	f
+Mie Ndower Kediri	Jl. Slamet Riyadi Ds. Semen Kec. Semen Kab. Kediri	-7.83399	111.97925	9	f
+Rujak Ndower	Jl. Bend. Batu Jahe No.11, Malang Kota	-7.95861	112.60828	9	f
+ndopo cafe	Jl. Kawah Ijen, Bondowoso	-7.87883	113.91088	9	c
+Lesehan Ndoogg	Jl. Rajawali, Bojonegoro	-7.17602	112.00298	9	f
+Pak Ndoz	Jalan Pasirian 225, Lumajang	-8.20707	113.11548	9	f
+Ndoro Olshop	Jl. Raya Sumbergempol No.18, RT.02/RW.04, Tulungagung	-8.08267	111.94871	9	
+Mbok Ndower	Jalan Manyar Kertoarjo 84, Surabaya	-7.28040	112.76921	9	f
+Ndobos Cafe	Jl. Jeruk Wangi, RT.02/RW.07, Jombang	-7.49656	112.33040	9	c
+Almaas Bebek Ndower	Jl. KH. Wahid Hasyim, Banyuwangi	-8.35842	114.14623	9	f
+Rumah Teh Ndoro Donker	Jalan Afdeling Kemuning 18, Karanganyar	-7.60638	111.11752	9	c
+Mie Ndower Kertosono	Jl. Imam Bonjol No.50, Nganjuk	-7.60504	112.10236	9	f
+Rujak Ndongki	Jalan Tentara Genie Pelajar 30, Blitar	-8.10101	112.17094	9	f
+Pondok Bakso Pakde Ndoll	Jl. Ngadirojo-Batu, Wonogiri	-7.84119	110.99549	9	f
+Bakso Ndower Pak Dk	Dsn Jabang Ds.Sidomulyo Kec.Semen Kediri, Kediri Kabupaten	-7.85088	111.98695	9	f
+Warkop Omah Ndoyong	Jl. Untung Suropati No.63, Grobogan	-7.08204	111.09211	9	c
+Ndoli	Jl.jarak, Sidoarjo	-7.35079	112.72929	8	
+Bakso Cak Ndot	Perum Park Royal Regency Blok L1 No.18, Buduran - Sidoarjo, 	-7.42672	112.70914	8	f
+Cabe Ndower	Jl. S. Supriadi No.106, Malang Kota	-7.99562	112.61987	8	f
+Warung Kopi Yoko Ndoweh Ngisor Pelem	Jl. Slamet Riyadi No.72, Rembang	-6.71610	111.34200	8	c
+Mbok Ndower Malang	Jalan Semeru 40, Malang	-7.97559	112.62652	8	f
+Pondok Es Teler & Ayam Panggang Mas Ndomien	kendal kidul jatipuro, Karanganyar	-7.75386	111.01442	8	f
+Ndondit Bamboo	Rt 1 Rw 4 Jamprit Kulon, Belikurip. Batu Retno Wonogiri	-7.97954	110.96117	8	
+Warkop Angkringan Boga Ndomblong	giribelah, Jl. Giritontro - Giriwoyo, Wonogiri	-8.08205	110.87198	8	c
+Mie Ndoweh Mama Ponjen	Jl. Kh Agus Salim, Jember	-8.27767	113.36742	8	f
+Sate Kambing Barokah Mbah Ndolok	Jalan Raya Goranggareng Lembeyan RT.07/RW.01, Magetan	-7.71231	111.42129	8	f
+Mbah Ndoro Cafe	Jl. Wilis No.25, Tulungagung	-8.04757	111.86174	8	c
+Waroeng Sego Lento Ndoro	Jl. Brigjend Katamso Jl. Wedoro Utara No.188, Sidoarjo	-7.34988	112.75111	8	f
+Ndok Bendot	Jl. Delima, RT.04/RW.02, Jombang	-7.56923	112.34631	8	
+Ndoe Cell Waroenk Reload	Jalan Raya Sambeng No.226 Stand Pasar, Lamongan	-7.29286	112.27145	8	
+Markas Bebek Ndower	Jl. Dr. Wahidin No.100, Blitar	-8.09034	112.17043	8	f
+Bakso Ndower Pak Dk Ngronggo	Jalan Raya Sumber Jiput No.Desa, Ngronggo, Kec. Kota Kediri, Kediri Kota	-7.84387	112.02074	8	f
+Waroeng Ndower	Banyuwangi	-8.20662	114.26987	8	c
+Bakso Kembar & Mie Ayam Ndower	Sidoarjo	-7.35070	112.73717	8	f
+Mak Ndon Coffee	Ngletih RT.07, Kandat, Purworejo, Kandat, Kediri	-7.90749	112.05835	8	c
+Ayam Geprek Kremes Ndowerr	Jl. Hayam Wuruk No.109, Kediri Kota	-7.81528	112.01823	8	f
+Warkop Warni ( Gonjor Ndoweh ) Suyoko	Jalan Slamet Riyadi 3, Rembang	-6.71604	111.34180	8	c
+Pentol Ndower Solo	Jl. Ir. H Juanda No.172, Ponorogo	-7.87104	111.48565	8	f
+Coffee Ndomblong Blitar	Jl. Suryat No.112, Blitar	-8.10383	112.18565	8	c
+Ndop Studio	Perumahan Al Kautsar, Jl. Citandui Blok C16, Nganjuk	-7.59233	111.90726	8	
+Kedai Mr. Ndoet	Pujasera Pak Edgar, Jl. Simpang Darmo Permai Utara No.14, Surabaya	-7.27741	112.68340	8	f
+Mie Ndower Kediri	Jl. Slamet Riyadi Ds. Semen Kec. Semen Kab. Kediri	-7.84366	111.99857	8	f
+Bakul Ndog Asin	Jojoran 5 timur blok B 3, Surabaya	-7.27405	112.76571	8	
+Ndoro putri	Sidomulyo RT.6 RW.6 - Sumberberas, Banyuwangi	-8.47157	114.31807	8	f
+Ndoro putri	Jalan Simo Sidomulyo VI 6, Surabaya	-8.46965	114.31649	8	f
+Pecel Lambe NDower	Jl. Irian No.05, Blitar	-8.13056	112.22212	8	f
+Ndoro bei	Jalan Dr Wahidin 147, Malang Kabupaten	-7.85209	112.69445	8	f
+Warung Ndoweh	Jalan Dokter Wahidin, Bojonegoro	-7.15553	111.88280	7	f
+Ndoro Bei Resto Kafe Tuban	Jalan Dr.Sutomo, Tuban	-6.89279	112.05353	7	f
+Warung Mbok Ndower	Simpang Balapan, Oro-oro Dowo	-7.96601	112.62522	7	f
+angkringan mas ndomin	Jatipuro, Karanganyar	-7.75330	111.01387	7	f
+Curah Ndoso	Malang Kabupaten	-7.96250	112.57417	7	
+Bebek Ndower Bu Ely	bluru kidul sebelum jembatan, Sidoarjo	-7.45389	112.71999	7	f
+Bebek Ndower Bu Ely	bluru kidul sebelum jembatan, Sidoarjo	-7.44677	112.73043	7	f
+Mie Ndower Selera Pedas	Jl Raya Prambon - Kediri, Gondang Legi, Prambon, Kabupaten N, Sidoarjo	-7.47739	112.57185	7	f
+Ndoro Donker Tea House	Jl. Afdeling Kemuning No.18, Karanganyar	-7.60624	111.11750	7	c
+Warung Mbok Ndower	Jalan Diponegoro 47, Kediri	-7.81150	112.01128	7	f
+Pos Kulon Ndondang	Widodaren Gerih, Ngawi	-7.53736	111.36404	7	
+Cafe Ndoweh	timur pasar ploso, Jombang	-7.45269	112.23123	7	c
+Sumber Ndorjo Ngoro	dusun sidorejo desa wonosari kecamatan ngoro, Mojokerto	-7.55497	112.61852	7	
+Masjid DARUSSALAM Gondekan,Jabon,Jombang,Jawa Timur,Indonesia,Ndonyo	Jombang	-7.56826	112.21033	7	m
+Mie Ndower Selera Pedas	Nganjuk	-7.66860	112.01446	6	f
+Chicken Ndoweh Resto	Jalan Tanjung Sari 189, Malang Kabupaten	-8.16836	112.68983	6	f
+NDORO Sandal	Jalan Raya Sumbergempol 21, Tulungagung	-8.08265	111.94874	6	
+Warung Start Ndoyo	Jl. Hasanudin, RT.04/RW.05, Magetan	-7.64874	111.31582	6	c
+Warung kopi sorwit ndoyo magetan	Selosari, Magetan	-7.65477	111.31879	6	c
+Jembatan Ndoyo	Magetan	-7.64678	111.31711	6	
+Studio Rehearsal Ndolops	Jalan Purwodadi, Surabaya	-7.23733	112.72092	6	
+Punden Dusun Ndowo	Madiun	-7.72188	111.66529	6	
+Ndoro Putri Resto	Jl. Raya Sragen - Batu Jamus	-7.52858	111.04635	6	f
+Penyetan Ndower WBS	Surabaya	-7.25383	112.70424	6	f
+Ayam ndower	Jalan raya babat ploso jombang dusun kunden desa kedung dowo	-7.42953	112.22237	6	f
+Kedai kopi cak ndok	Perumahan Alam Singgasana blok G19 desa betiting,Cerme, Gresik	-7.23598	112.55158	6	c
+Ndok Ceplok Poles	Unnamed road, Wonogiri	-8.01151	110.90032	5	
+Bakso Kembar & Mie Ayam Ndower 86	Jl. Brigjend Katamso No.101, Sidoarjo	-7.34938	112.74326	5	f
+Ndoyo Drag Sirkuit	Jalan Hasanudin Terbono Selosari Kec. Magetan	-7.64998	111.31503	5	
+Waroeng Pak Ndower	Royal Plaza, Jl. Ahmad Yani No.27 Lantai 3, Unit 01, Surabaya	-7.30921	112.73465	5	f
+Cak ndon gypsum	Pikatan Kel., Wonodadi, Blitar Kabupaten, Indonesia	-8.05488	112.01353	5	
+NDOM Garage	sumolawang, kec. kab.Mojokerto, Mojokerto Kabupaten	-7.51541	112.45638	5	
+Ndoro Property Kediri	Ruko Regency Pesona Puncak Permai, Jl. Mastrip, Sukorame, Mo, Kediri	-7.80973	111.98347	5	
+Ndoro Property Kediri	Ruko Regency Pesona Puncak Permai, Jl. Mastrip, Sukorame, Mo, Kediri	-7.84029	111.98756	5	
+Warkop Cak Ndon	Jl. Pahlawan I No.19, Tulungagung	-8.05444	111.91340	5	c
+Ayam Ndower Suroboyo	Jalan Karang Gayam 9, Surabaya	-7.27905	112.67526	5	f
+Ayam Ndower Suroboyo	Jalan Karang Gayam 9, Surabaya	-7.25273	112.75526	5	f
+Ndoweh Coffe Shop	Jalan Ir. Soekarno Desa RT.01/RW.02, Ngawi	-7.42721	111.44166	5	c
+Ndondong paint	Sumberjalin rt.01 rw.04 desa sumberame kec wringinanom, Gresik	-7.39030	112.51028	5	
+Dapoer Ndoho	Jl. Joyoboyo kweden - Tepus ( utara RS.Aura Syifa), Kediri	-7.81345	112.09937	5	f
+Pecel Lambe Ndower	Jl. Basuki Rahmat No.51, RT.06/RW.02, Blitar	-8.16864	112.21997	5	f
+Pace ndoyong manyar gresik	Jalan Kyai Sahlan 14 12, Gresik	-7.11876	112.60435	5	
+kedai.ndower.id	Jalan Sambiroto I 21, Sidoarjo	-7.36931	112.66776	5	f
+Cowek Cak Gimbul Ayam Geprek Mie Pedes Dan Ceker Ndoweh	Jombang	-7.52308	112.21722	5	c

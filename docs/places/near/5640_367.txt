@@ -1,0 +1,93 @@
+Apotek Gunung Anyar	Jl. Central Park Gn. Anyar Regency No.6 Blk AA, Surabaya	-7.34176	112.80180	9	h
+GAT Car Wash	Jl. Gn. Anyar Tambak IV No.5, Surabaya	-7.34239	112.80207	9	
+Dunia Herman Mobil	Gang IA No.22, Surabaya	-7.35110	112.80751	9	
+Paud Maharani	Jl.Sarip RT08 RW02 Gg.bandeng,Tambak oso, Sidoarjo	-7.35121	112.81937	9	
+Trevizo	Jl. H. Anwar Hamzah, RT.09 RW03/RW.03, Surabaya	-7.35008	112.80444	9	
+Xinau	Ruko Royal Crown Palace, Jalan Kampung Baru, Sidoarjo	-7.34621	112.80149	9	
+SDN Tambakoso	jalan Pasar, Sidoarjo	-7.34701	112.80563	9	
+Bumi Pratama Asri	Gunung Anyar Tambak, Surabaya	-7.34251	112.80072	9	
+Apoteka - Indonesia	Puri Gunung Anyar Regency 6, Surabaya	-7.34157	112.80056	9	h
+The OSO	Jl. AMD Gajah Putih No.16 Tambakoso, Waru-Sidoarjo	-7.34662	112.80508	9	
+D'Kost Gununganyar Surabaya	Jalan Gunung Anyar Tambak I 2, Surabaya	-7.34473	112.80547	9	
+The Royal Crown Palace	JALAN TAMBAK OSO, Surabaya	-7.34649	112.80110	9	
+Sekolah Dasar Dahlanuddin	Jl. Gn. Anyar Tambak I No.3, Surabaya	-7.34504	112.80287	9	
+Yayasan Pendidikan dan Sosial Al-Fatimah	Jalan Gunung Anyar Tambak 1 25, Surabaya	-7.34360	112.80281	9	
+Warkop Blue	Jl. Gn. Anyar Asri IV No.Perumahan, Surabaya	-7.34198	112.80161	8	c
+Warkop Gores	Jl. H. Anwar Hamzah, RT.07/RW.02, Surabaya	-7.34671	112.80128	8	c
+Warung Anyar	Jalan Wiguna Timur 92, Surabaya	-7.34157	112.80167	8	f
+PT Pillar Handal Sejati - Surabaya Office	Ruko Royal Crown Palace RA-12, Jl. Sarip, Desa Tambakoso, Wa, Surabaya	-7.34653	112.80096	8	
+Sirkuit BlackStone Otomotif Superblock	Sirkuit Drag Racing Bertaraf Internasional > Kedurus, Kec. K, Sidoarjo	-7.35848	112.80830	8	
+Warkop Pak Dhi	Jalan Raya Wiguna Timur, Surabaya	-7.34124	112.80074	8	c
+Makkah-Madinah	Pertokoan New Greenhill Residance S3 Gunung Anyar, Surabaya	-7.34332	112.80242	8	f
+Cv Rizky Barokah Jaya	Jl. Gn. Anyar Tambak No.2, Surabaya	-7.34422	112.80250	8	
+Jahe Merah Sarwo Barokah	Jl. H Yasin No.8, RT.01/RW.01, Surabaya	-7.34589	112.80373	8	
+Kampung Sarep Tambak Oso	Sidoarjo	-7.34682	112.80420	8	
+Warung Bu Umi	Jl. Pasar No.06 Ds, RT.06/RW.02, Sidoarjo	-7.34671	112.80452	7	s
+SAE POINT | Cuci Mobil, Motor dan Warkop Modern	Jl. H. Anwar Hamzah No.100, RT.07/RW.02, Surabaya	-7.34695	112.80180	7	
+Toko Herbal Uni Lis	Surabaya	-7.34245	112.80032	7	h
+Mahawira Grup	Jl. Gajah Putih, Sidoarjo	-7.35840	112.80717	7	
+Perum Central Park Gunung Anyar	Jl. Raya Wiguna Timur, Surabaya	-7.34161	112.80033	7	
+Andry Palace Oso	Jl Alana Regency B1 NO 8, Sidoarjo	-7.35825	112.80840	7	
+PT ENDO MEDICA NUSANTARA - SURABAYA	Jl. Alana Regency No.2 blok H6, Tambak, Tambakoso, Kec. Waru, Kecamatan Waru	-7.35370	112.80722	7	h
+Alana Regency Tambak Oso Blok H5-25	Alana Regency Tambak Oso Blok H5-25, Kecamatan Waru	-7.35345	112.81570	7	
+MASJID BAITUL FADLI	Gunung Anyar Tambak IV Gang Pisang, Surabaya	-7.34295	112.80294	7	m
+Indomaret	Central Park Wiguna, surabaya	-7.34176	112.80171	7	s
+Terminal Sembako	jl. gunung anyar tambak kav no 02, Kecamatan Gunung Anyar	-7.34289	112.80222	7	f
+Terminal Degan	jl. gunung anyar tambak kav no 02, Kecamatan Gunung Anyar	-7.34294	112.80225	7	f
+Ud. Lufit Jaya	jl. gunung anyar tambak kav no 02, Kecamatan Gunung Anyar	-7.34293	112.80225	7	
+Bakso AKJ	Central Park Gunung Anyar, Surabaya	-7.34206	112.80181	7	f
+J&T Lufit Jaya	jalan gunung anyar tambak kav no 02 Surabaya, Kecamatan Gunung Anyar	-7.34292	112.80228	7	
+Aqua Republic	Jalan Gunung Anyar Tambak 1 25, Surabaya	-7.34508	112.80389	7	
+Multi Power Abadi PT	Jalan Gn. Anyar Tambak IV 50, Surabaya	-7.34405	112.80483	7	
+Lesehan Mazz Benn	jalan gunung anyar tambak IV no 4, Kecamatan Gunung Anyar	-7.34397	112.80289	7	f
+Alfamart	Jalan Gunung Anyar Tambak 1 27, Surabaya	-7.34505	112.80408	7	f
+G.A.TambaK	Surabaya	-7.34569	112.80495	7	
+Juragan Gelas Plastik	Jalan Gunung Anyar Tambak 1, Surabaya	-7.34534	112.80272	7	
+Multi Power Abadi	Jl. Gn. Anyar Tambak IV No.50, Gn. Anyar Tambak, Kec. Gn. An, Surabaya	-7.34109	112.80563	6	
+Dreamkernel	Jalan Wiguna Selatan Indah III 22, Surabaya	-7.34170	112.80422	6	
+GM Car Accessories	Perumahan New Syandana 20, Surabaya	-7.34533	112.80308	6	
+Masjid As Sakinah	Surabaya	-7.34339	112.80020	6	m
+Toko Bangunan Surabaya Sidoarjo	Jl. H. Anwar Hamzah, RT.09 RW03, Kp. Baru, Tambakoso, Kec. W	-7.35010	112.80455	6	
+Madrasah Ibtidaiyah (MI) Darul Ulum Tambakoso	Sidoarjo	-7.34786	112.80354	6	
+Exotic Turtle Carapace	Jalan Gunung Anyar Tambak 1 25, Surabaya	-7.34520	112.80560	6	
+BAKSO SOLO Pokcan	pondok candra, Sidoarjo	-7.35152	112.80071	6	f
+de Royalle Bakery	Jl. H. Anwar Hamzah, Surabaya	-7.34662	112.80054	6	f
+Ayam Goreng Nelongso	Jl. Raya Gn. Anyar Sawah No.22, Gn. Anyar, Kec. Gn. Anyar, K, Surabaya	-7.34310	112.80205	6	f
+Den Hang Martabak Terang Bulan Bangka	Surabaya	-7.34309	112.80208	6	
+Workshop Tandon	Tambak Oso Amd. Jalan Gajah Putih Kampung Baru Rt9/rw3, Sidoarjo	-7.35898	112.80689	6	h
+GN FISH 🐬	Jl. Sarip No.48, RT.7/RW.2, Sidoarjo	-7.34677	112.80247	6	f
+Wiguna Selatan	Jl. Wiguna Sel. VI, Surabaya	-7.34130	112.80325	6	
+Kawasan Mangrove Gunung Anyar	Surabaya	-7.34575	112.80712	6	
+Bengkel Las Pak No	Jl. Gajah Putih No.49, Sidoarjo	-7.35347	112.80621	6	
+sewajeepbromo.indo	Barat, RT.05/RW.03, Sentono, Ngepung, Kec. Sukapura, Kabupat, Surabaya	-7.34362	112.80247	5	
+Aulia Fashion	Komplek Pergudangan Gunung Anyar, Gg. Tempura II No.Kav 40, Surabaya	-7.34420	112.80160	5	
+Aulia Fashion	Komplek Pergudangan Gunung Anyar Jl Tempura 2 KaV. 40, Gunun, Surabaya	-7.34009	112.80219	5	
+AJIR Modern	Jl. Sarip, Gg. Mutiara Blok C 14 (Depan Komplek Sipoa-Juanda	-7.34709	112.80486	5	
+Tpq Qowiyul Islam	Jl. Gn. Anyar Tambak No.II / 2, Surabaya	-7.34473	112.80271	5	
+KJA JFK Plus	Central Park Regency 7, Surabaya	-7.34523	112.80286	5	
+UD HOKI	Jalan Pasar Waru 25, Sidoarjo	-7.34660	112.80360	5	
+Cyclone Turbine Ventilator Indonesia	Pergudangan, No 76 kav 76, Jl. Gn. Anyar Tambak, Surabaya	-7.34500	112.80022	5	
+HUTAN CAFE	kompleks pergudangan dan perindustrian gunung anyar tambak, Surabaya	-7.34025	112.80202	5	c
+Bakwan Cak Goendul Surabaya	Surabaya	-7.34309	112.80209	5	f
+Andreas n Dwi Sprei	Taman Wiguna Selatan III / 17, Surabaya	-7.34036	112.80313	5	
+PT. Lastindo Jaya	Gg. Tempura III KAV Blok KAV No.103-105, Surabaya	-7.34491	112.80120	5	
+Amazy Family Resto	Jl. H. Anwar Hamzah, Surabaya	-7.34652	112.80122	5	f
+Basudewa Law Firm	Ruko the royal crown palace blok e no. 15, Sidoarjo	-7.34593	112.80037	4	
+Lapangan Desa Tambak Oso	Jl. H. Anwar Hamzah, Surabaya	-7.34685	112.80117	4	
+Toko Pamurbaya	Jl. Gn. Anyar Tambak No.63, Surabaya	-7.34531	112.80531	4	s
+Kerupuk Pamurbaya	Jl. Gn. Anyar Tambak I No.63, Surabaya	-7.34516	112.80279	4	
+Resto ayam bakar bu sati	Jalan gunung anyar, Surabaya	-7.34153	112.80190	4	f
+Kursus kecantikan & salon	Jalan Gunung Anyar Tambak 1 10, Surabaya	-7.34527	112.80312	4	
+Gunung Anyar Asri	Jl. Gn. Anyar Asri No.I B, Surabaya	-7.34331	112.80158	3	
+Ujian Nyaman Berbasis Komputer	Jl. Wiguna Selatan VII /45, Surabaya	-7.34099	112.80396	3	
+Asri Gorden Surabaya	Alana Regency Tambak Oso Blok E1 No. 35, Sidoarjo	-7.35417	112.81206	3	
+Bandara Culinary Shophouse	Jl. Tambak Oso, Sidoarjo	-7.35844	112.80729	3	f
+Aerofasc Indonesia	Ruko The Royal Crown Palace, Jl. H. Anwar Hamzah B - 08, Surabaya	-7.34628	112.80127	3	
+SICMA	Jl. Wiguna Sel. VII No.17, Surabaya	-7.34162	112.80338	3	
+Bima Putra Towing	Jalan Gajah Mada 10, Sidoarjo	-7.35045	112.80575	3	
+Opera Pastry	Jalan Raya Wiguna Timur 125, Surabaya	-7.34016	112.80264	3	
+Bangkit	Gunung Anyar Tambak, Surabaya	-7.34478	112.80473	3	
+Swadaya Teknika Utama	Jl. Gn. Anyar Tambak No.1/2B, Surabaya	-7.34507	112.80427	3	
+Basecamp Central Park Gunung Anyar	Jl. Central Park Gn. Anyar Regency No.B 12, Surabaya	-7.34106	112.80148	3	
+Mama tin ware	Jalan Wiguna Selatan XIII 14, Surabaya	-7.34181	112.80354	3	
+jastipcce	Jalan Sarip 6, Sidoarjo	-7.34734	112.80534	3	

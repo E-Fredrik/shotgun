@@ -1,0 +1,6 @@
+Pempek Bujang Tuo	Blitar Square lt 3	-8.09883	112.16669	9	f
+Angku Tuo	Jl. Indragiri No. 3, Kecamatan Wonokromo	-7.28581	112.73183	7	f
+Pempek Bujang Tuo	Diponegoro 14, Surabaya	-7.29351	112.73821	7	f
+pempek_bujang_tuo_dipo14	Jalan Diponegoro 14, Surabaya	-7.29409	112.73837	6	f
+Kafe Restu Wong Tuo	Telon Sendang - Paciran - Lamongan	-6.86997	112.34708	6	f
+Tuổi Thọ Năng Động	Jalan Raya Kediri-Blitar 29	-8.01319	112.03130	5	

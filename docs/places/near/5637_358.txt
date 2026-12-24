@@ -1,0 +1,5 @@
+Waroeng Pesisir	jln. basis TNI-AL, Jl. Baturubuh No.56, Bangkalan	-7.17111	112.74073	7	f
+Bandara Udara Sjamsudin Noor Banjarmasin	Banjarmasin, Jalan Sukodono V 40A, Surabaya	-7.16723	112.75677	6	
+Patkamla Batuporon	Jalagatra Batuporon, Surabaya	-7.16959	112.75369	6	
+Lapangan Jalagatra Batuporon TNI AL	Jalagatra Batuporon	-7.16812	112.74324	6	
+Masjid At-Taqwa Jalagatra	Wisma Jalagatra Batuporon, Bangkalan	-7.16848	112.74243	4	m

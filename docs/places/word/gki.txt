@@ -1,0 +1,92 @@
+GKI Emaus	Jalan Argopuro 17, Surabaya	-7.25973	112.72951	9	m
+Gki Residen Sudirman	Jalan Residen Sudirman 14, Surabaya	-7.25682	112.75383	9	
+GKI Pasuruan	Jalan Panglima Sudirman 23, Pasuruan	-7.64902	112.90245	9	
+GKI Gresik	Gki (Gereja Kristen Indonesia) Gresik, Jl. Dr. Wahidin Sudir	-7.16652	112.60507	9	m
+Gki Sidoarjo	Jl. Trunojoyo No.39A, Sidoarjo	-7.44809	112.72378	9	m
+GKIN Pelita Kasih	Jl. Simpang Grindulu No.3, Malang Kota	-7.96802	112.64574	9	m
+GKI Kutisari	Jalan Raya Kutisari Indah 139, Surabaya	-7.33780	112.75384	9	m
+GKI Batu	Jl. Sudarno No.16, Batu	-7.87353	112.52170	9	m
+GKI Pondok Tjandra Indah	Jalan Taman Asri Utara 12, Sidoarjo	-7.34043	112.77687	9	
+GKI Jombang	Jalan Prof Buya Hamka 4, Jombang	-7.53916	112.23745	9	m
+GKI Gayungsari	Jl. Gayungsari Barat III No.54, Surabaya	-7.33176	112.71926	9	m
+GKI Gajah Mada	Jalan Gajah Mada 116, Mojokerto Kota	-7.46991	112.44045	9	m
+GKI Bromo	Jalan Bromo 2, Malang Kota	-7.97904	112.62550	9	m
+GKI Darmo Satelit	Jalan Kupang Indah V 7, Surabaya	-7.28410	112.70078	9	m
+GKI Ngagel - Page Resmi	Jalan Ngagel Jaya Utara 81, Surabaya	-7.28886	112.75738	9	m
+Gki Lawu Mojokerto	Jl. Lawu Raya No.2a, Mojokerto Kota	-7.45946	112.44425	9	m
+@ GKI Merisi Indah	Jalan Taman Bendul Merisi Selatan 14, Surabaya	-7.31191	112.74496	9	m
+GKI Jemursari	Jalan Jemursari Selatan VII 10, Surabaya	-7.32689	112.74104	9	m
+Gki Pos Jemaat Wiyunagn	Jalan Raya Wiyung, Indonesia, Surabaya	-7.31381	112.69756	9	m
+Gki Residen Sudirman	Jalan Residen Sudirman 14, Surabaya	-7.25622	112.75227	9	
+GKI Bojonegoro	Jalan Rajawali 156, Bojonegoro	-7.14840	111.88475	9	m
+GKI Tumapel Malang	Jalan Tumapel 24, Malang	-7.97746	112.63219	9	m
+Gkin Hosana	Jalan Bandulan Barat 332, Malang	-7.98321	112.60439	9	m
+GKIN Ephata Wlingi	Jl. Mastrip No.18 115, RT.02/RW.02, Blitar	-8.07580	112.33096	9	m
+Indonesian Christian Church (GKI) Diponegoro	Jl. Diponegoro No.146, Surabaya	-7.28172	112.73233	9	m
+GKI SW Jatim	Jalan Taman Bendul Merisi Selatan 18, Surabaya	-7.31180	112.74564	9	
+GKI CitraLand	Ruko Sentra Taman Gapura G/12-14, Citra Raya, Surabaya	-7.28580	112.65513	9	m
+GKI Jember	Jl. Sentot Prawirodirdjo No.18, Jember	-8.18121	113.68143	9	m
+GKI Wiyung Royal Residence	Surabaya	-7.31707	112.67619	9	m
+GKIN Getsemani	Jl. Kolonel Sugiono 5 No.380A, Malang Kota	-7.99903	112.63654	9	m
+GKI Juwana	Jl. Sunan Ngerang No.50 A, Pati	-6.71238	111.14771	9	m
+GKI Sepanjang	Jl. Raya Wonocolo No.90, Sidoarjo	-7.34441	112.69432	9	m
+GKIN Imanuel 2	Gg. II No.3, Malang Kota	-7.97359	112.62721	9	m
+GKI Tulungagung	Jalan Panglima Sudirman 7 29, Tulungagung	-8.06079	111.91476	9	m
+GKI Krian	Jl. Gub Jl. Gubernur Sunandar Prijosoedarmo, RT.22/RW.01, Sidoarjo	-7.40404	112.57823	8	m
+Gereja Kristen Indonesia GKI Bromo	Jl. Bromo No.2, Malang Kota	-7.97895	112.62553	8	m
+GKI Kediri	Jalan Yos Sudarso 31, Kediri	-7.81486	112.00903	8	m
+GKI Masaran	Jl. Raya Barat No.Km.11 No.26, Sragen	-7.46939	110.93130	8	m
+Gki Pondok Chandra	Jalan Raya Taman Indah 1, Surabaya	-7.34245	112.72359	8	m
+GKI Bajem Pacet	Jalan Rute Gerilya 5, Mojokerto	-7.69551	112.53020	8	m
+GKI Bromo Malang di Jalan Probolinggo	Jl. Probolinggo No.2, Malang Kota	-7.96741	112.61699	8	m
+GKIN Agape 2	Jl. Ronggo Warsito No.45, Trenggalek	-8.05464	111.71655	8	m
+Indonesian Christian Church (GKI) Darmo Permai	Jl. Raya Pradah Indah No.9, Surabaya	-7.28108	112.67903	8	m
+Komisi Dewasa GKI Bromo Malang	Jalan Bromo Malang	-7.95983	112.62360	8	m
+GKI Blora	Jalan Dr Sutomo 18A, Blora	-6.96632	111.41641	8	m
+GKI Madiun	Jalan Barito 91, Madiun Kota	-7.63890	111.51840	8	m
+GKI Mojosari	Jl. Niaga No.111, Mojokerto Kabupaten	-7.52465	112.56129	7	m
+GKI Blimbing Malang	Jl. Kerapu No.10, Malang Kota	-7.93096	112.64630	7	m
+Gkin Sedati	Jl merpati I Q2, Sidoarjo	-7.36665	112.75901	7	m
+GKIN Torsina	Ruko Jemur Andayani, Surabaya	-7.33573	112.73177	7	m
+GKI Bondowoso	Jl. Yos Sudarso 147, Bondowoso	-7.91418	113.82259	7	m
+Gereja Kristen Indonesia (GKI) Darmo Permai	Jalan Raya Pradah Indah No. 9, Surabaya	-7.28083	112.67805	7	m
+Gereja Kristen Indonesia (GKI) Jemursari	Jalan Jemursari Selatan VII No. 6-10, Surabaya	-7.32689	112.74106	7	m
+GKI Sidoarjo	Jl. Trunojoyo 39A, Sidoarjo	-7.49582	112.72858	7	
+GKI Wonogiri	Jl.Pelem 2 no :6, Wonogiri	-7.81299	110.92496	7	m
+GKI Wonogiri	Jl. Pelem 2 No.6, Wonogiri	-7.81754	110.92381	7	m
+GKI Cepu	Jl. Stasiun Kota No.9-11, 50242, Blora	-7.14165	111.59513	7	m
+GKI Wonogiri Bajem Ngadirojo	Jl. Raya Ngadirojo, Wonogiri	-7.81602	110.99614	7	m
+Gereja Gki Pwdd	Grobogan	-7.07789	110.91679	7	m
+GKII Filadelfia Gilimanuk	Jl. Duyung Gg. 5 No.64, Jembrana	-8.17059	114.43275	7	m
+Gkin Hosana	Jl Bandulan Barat 332, Malang	-7.97983	112.59974	7	m
+Gkin Nafiri Sion	Jl. Manunggal Kebonsari Gg. Manunggal Trt No.9, RT.010/RW.01, Surabaya	-7.32739	112.71328	7	m
+GKIN Ebenhaezer Selorejo	Jalan Raya, Blitar	-8.13445	112.41203	7	m
+Gki Gurah	Kediri Kabupaten	-7.80790	112.08656	7	m
+Gkii Bethesda	Surabaya	-7.25012	112.72737	7	m
+GKI Pos Manukan	Jalan Manukan Tama C/6, Surabaya	-7.26318	112.66862	7	m
+GKIN Immanuel Jagoan Ponggok	Blitar	-8.02966	112.11018	7	m
+Gkii	Jalan Dharma Husada Indah Barat III 153, Surabaya	-7.27270	112.77194	7	m
+GKI Rungkut Asri	Jalan Dr Ir Haji Soekarno 16, Surabaya	-7.32832	112.78111	6	
+GKI Bondowoso	Jl. Yos Sudarso No.147B, Bondowoso	-7.90938	113.82330	6	m
+GKIN Elkana Malang	Jl. Semangka No.29, Malang Kota	-7.97716	112.61671	6	m
+GKI Bajem Benowo	Jl. Pd. Benowo Indah Blk. OO No.1, Surabaya	-7.23595	112.62764	6	m
+GKIN sikhar	Jl. Bunga Lely No.5, Malang Kota	-7.95549	112.62888	6	m
+KPI GKI PB	Jalan Pregolan Bunder 36, Surabaya	-7.26721	112.73766	6	
+GKI Bajem MT Haryono	Jl. MT. Haryono No.107, Malang Kota	-7.94739	112.61350	6	m
+Komisi Pemuda | GKI Bromo Malang	Jalan Bromo 2, Malang	-7.97896	112.62560	6	
+GKI Banyuwangi	Jalan Jenderal Ahmad Yani 46, Banyuwangi	-8.23579	114.36971	6	
+GKII Sawojajar	Jl. Ruko Maninjau No.44 Kav. A 43, Malang Kota	-7.98004	112.65719	6	
+GKI Wonogiri	Jalan Surya II 6, Surakarta	-7.55325	110.85362	6	m
+GKIN Shikar	Jalan Bunga Lely 5, Malang Kota	-7.95485	112.62764	6	m
+Gkin Bethesda Surabaya	Jl. Lb. Indah Utara III No.A, Surabaya	-7.24094	112.78296	6	m
+GKI Tuban	Jl. Yos Sudarso No.4, Tuban	-6.89355	112.06582	5	m
+GKI Wiyung Royal Residence	Jl. Royal Residence, Surabaya	-7.32374	112.67145	5	m
+Bajem Mulyosari GKI	No Jl. Mulyosari Utara XI No.76, RT.011/RW.01, Surabaya	-7.26186	112.79971	5	m
+GKI Bakal Jemaat Citraland	Jalan Taman Gapura 12, Surabaya	-7.27907	112.68477	5	m
+GKI Kebon Agung	Jalan Raya 2, Malang	-8.02275	112.61469	5	m
+GKI Kebon Agung	Jl Raya KebonAgung No. 5, Malang	-8.02377	112.61739	5	m
+GKIN "Mahanaim" Sidoarjo	Pondok Jati 19, Sidoarjo	-7.44489	112.69976	5	m
+GKI Galaxi Bumi Permai	Galaxi Bumi Permai F7/3AF, Surabaya	-7.30322	112.78411	5	m
+GKI Purwodadi Bajem Toroh	Grobogan	-7.16445	110.90205	5	m
+Gki Darmo Satelit - Surabaya	Darmo satelit, Surabaya	-7.27038	112.68713	5	
+GKIN Smirna	Kediri Kota	-7.79460	112.00280	5	m

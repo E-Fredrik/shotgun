@@ -1,0 +1,9 @@
+SDN Cenlecen 1	Unnamed Road, Pamekasan	-7.04453	113.59527	8	
+Warung Sederhana Mbak Elin	Jl. Galang, RT.1/RW.2, Pamekasan	-7.04393	113.58757	7	f
+Masjid Miftahul Falah Bajang	Dusun Laras Desa Bajang, Pakong	-7.04711	113.58802	7	m
+Masjid Haibatullah	Pon-Pes Raudatul Mubtadiin, Jalan, Pamekasan	-7.04399	113.59035	6	m
+Masjid Miftahul FALAH	Dusun Laras Desa Bajang Kec. Pakong, Pamekasan	-7.04871	113.58727	5	
+Kios Pertanian Agro Tani	jl. raya cenlecen, pakong, Pamekasan	-7.04412	113.59050	5	
+Pesantren Raudhatul Mubtadiin	Pamekasan	-7.04406	113.59017	5	
+SMA As-Salam Cenlecen	Sumenep	-7.04454	113.59906	4	
+SDN Bajang 1	Pamekasan	-7.04672	113.58430	4	

@@ -1,0 +1,3 @@
+afp_speedometer	Dsn Cigrok rt/rw 03/03 Ds.plabuhan Kec Plandaan, Jombang	-7.45855	112.16318	8	
+afp_speedometer	Dsn Cigrok rt/rw 03/03 Ds.plabuhan Kec Plandaan, Jombang	-7.46343	112.16393	8	
+AFP Gramadia	Jalan Jemursari V 12b, Surabaya	-7.32378	112.73511	5	

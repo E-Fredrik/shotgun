@@ -1,0 +1,182 @@
+OYO 1652 Hotel Tampiarto	Jl. Suroyo No.15, Probolinggo	-7.75176	113.21539	9	
+OYO 3706 Griya Tentrem Syariah	Jl. Veteran No.150, Lamongan	-7.12497	112.42173	9	
+OYO 1306 Kraton Mas Family Residence	Jl. Letjend MT. Haryono No.57, Pacitan	-8.20063	111.09367	9	
+Warkop Pak Oyos	Jl. Kapten Kasihin Gg. 6 No.15A, Tulungagung	-8.05429	111.90388	9	c
+OYO 475 Kartika Syariah Homestay	No. 29, Jl. Gayungsari XI, Surabaya	-7.33271	112.72057	9	
+OYO 90730 Padekosan	30 Jl. Jenderal Ahmad Yani Timur Gg. III, Bago, Tulungagung	-8.06933	111.90428	9	
+OYO 2403 Hotel Bip	Jl. Pringgosari No.38, Karanganyar	-7.66648	111.12106	9	
+OYO 1194 Villa Bukit Panderman Residence	Jl. Leci Blok HH 1019, Batu	-7.89269	112.51295	9	
+OYO 91743 Choirul Residence	440 Semambung, Gedangan, Sidoarjo, Jawa Timur, 61623, Indone	-7.37880	112.74417	9	
+OYO 91746 Kost Sedati Syariah	Blok L No. 21 Sedati Gede, Sedati, Sidoarjo, East Java, 6162	-7.37630	112.76296	9	
+Super OYO 2771 D'Soetta	Ruko Puncak Borobudur Megah, 3, Jl. Soekarno Hatta No.3, Malang	-7.93922	112.62523	9	
+OYO Flagship 91290 Pondok Inap Shofwa 2	Jl. Pesawon Semampir No.60000, Sidoarjo	-7.36482	112.77586	9	
+OYO 1351 Tanggulasi Resto and Residence Syariah	Jl. Raya Telaga, RT.07/RW.01, Magetan	-7.67754	111.22363	9	
+OYO 3329 Hotel Mulya Jaya	Jl. Raya Blitar No.29, Tulungagung	-8.10442	112.01537	9	
+OYO 2376 Tiara Residence Syariah	Jl. Simpang Imam Bonjol Atas No.1, Batu	-7.88089	112.52795	9	
+OYO 927 Carina Hotel	Mojokerto Kabupaten	-7.67897	112.54174	9	
+OYO 223 Penginapan Nabila Syariah	Jl. Pesawon Semampir No.51 A, Sidoarjo	-7.36918	112.77496	9	
+OYO	2 H2, Surabaya	-7.28626	112.65208	9	
+OYO	2 H2, Surabaya	-7.27974	112.64791	9	
+OYO	Jl. Kedondong, Surabaya	-7.27168	112.73888	9	
+OYO 90829 Sahara Homestay Syariah	Mertajasah, Bangkalan, Jawa Timur, 69116, Indonesia, Surabay	-7.04171	112.72041	9	
+Elinoki Guest House by OYO Rooms	Surabaya	-7.28732	112.71631	9	
+OYO Homestay Bougenville	Jalan Sumargo, Gg. Bougenville No.26, Lamongan	-7.12821	112.41931	9	
+OYO Flagship 3869 Metro House	Jl. Raya Dukuh Kupang Barat No.50A, Surabaya	-7.27767	112.70936	9	
+oyot coban talun	jalan raya coban talun\n, Batu	-7.80164	112.51626	9	
+OYO 90349 Edotel Tebe Syariah	Jl. Sebuku No.12, Malang Kota	-7.96087	112.64809	9	
+OYO 667 Demilo Inn	Jl. Raya Tlekung No.105, Batu	-7.91501	112.53828	9	
+OYO 91292 Pondok Inap Shofwa 1	Jl. Raya By pass Juanda No.28, Sidoarjo	-7.37685	112.75754	9	
+OYO 95211 Duta Hotel Banyuwangi	Jl. Anjasmoro No.9, Banyuwangi	-8.43836	114.18873	8	
+Rame Rame Oyonid	Jl. Mt Haryono 9, Malang Kota	-7.94059	112.60841	8	c
+OYO 233 Hotel Global Inn	Jl. Raya Bandara Juanda No.22, Sidoarjo	-7.38087	112.74511	8	
+OYO 1160 Apache Camp Batu	Batu	-7.79964	112.51688	8	
+OYO 90891 Parang Kusumo Residence	Jl. Parang Kusumo No.16, Surabaya	-7.23995	112.72953	8	
+OYO Life 538 Villa Handayani Syariah	Jl. Raya Selecta No.119, RT.3/RW.3, Batu	-7.81956	112.52771	8	
+oyot coban talun	jalan raya coban talun\n, Batu	-7.87275	112.56136	8	
+OYO 3165 Papa Kana Farm	Jl. Raya Gondang - Pacet No.88, Kesimantengah	-7.64340	112.51682	8	
+OYO 92007 Mutiara Serayu Syariah	C-4 Madiun, Jawa Timur, Indonesia Alun Alun Madiun Madiun	-7.54662	111.55106	8	
+OYO 94148 Forzando Hotel	Jalan Sasando Perumahan Pinayungan No.4, Malang Regency	-7.91729	112.61214	8	
+OYO 3909 ARG Guest House Syariah	Jl. Dahlia Jl. Raya Sengkaling No.1, Sengkaling, Mulyoagung,	-7.91682	112.58775	8	
+OYO Life 90786 De Campus Homestay Syariah	Kav 11 Pr de Campus Inside kav 11 Rt 0 Rw 0 Tunjungtirto, Ma	-7.92522	112.61666	8	
+OYO 90138 Dear Darlin Villa - Family Stay	Jl. Purwosenjoto, Bulukerto, Kec. Bumiaji, Batu	-7.83755	112.52991	8	
+OYO 1454 111 Residence	Jl. Diponegoro No.86, Batu, Jawa Timur, Batu	-7.87601	112.53151	8	
+SUPER OYO Flagship 90502 Holistay Malang New	16 Jl. Pulosari 1 no. 16 Purwodadi, Kec Blimbing kota Malang	-7.93578	112.64726	8	
+OYO Life 91814 Griya Asoka Syariah	51 Jalan K.H. Ahmad Dahlan, Ledok Wetan, Bojonegoro, Jawa Ti	-7.14991	111.87753	8	
+OYO Life 91869 Insan Mulia Kost Syariah	61361 Gemekan, Mojokerto, Jawa Timur, 61362, Indonesia rumah	-7.52936	112.40398	8	
+OYO 1288 Kepayon Family Residence	No. 2, Jl. Cengger Ayam I, Malang	-7.94761	112.63197	8	
+OYO 1480 Villa Dua Putri	Jl. Taman Wisata No.2, Semeru, Prigen, Kec. Prigen, Pasuruan	-7.68466	112.63335	8	
+OYO Life 2090 Ratna Backpacker Syariah	No. 16B, Jl. Raya Panglima Sudirman, Probolinggo	-7.75341	113.21227	8	
+OYO 91766 Fortuna Hotel Syariah	Triwungan, Probolinggo, Jawa Timur, Indonesia Pantai Bohay P	-7.72562	113.52627	8	
+OYO Life 93300 Homestay Puri Anggrek Syariah - Wage	WageJl. Anggrek terusan, Sidoarjo Regency	-7.36798	112.71209	8	
+OYO 91795 Kos Jeehel Syariah	AK/02 Perumahan Gebang Raya, Sidoarjo, Sekardangan, Sidoarjo	-7.47098	112.72836	8	
+OYO Life 91856 Griya Gedangan Syariah	126 1, Gedangan, Sruni, Gedangan, Sidoarjo, Jawa Timur, 6125, Surabaya	-7.38642	112.72817	8	
+OYO Life 91727 Luxury Homestay Sidoarjo	B 34 Komplek Ruko Gateway, Jalan Raya Pepelegi, Waru, Gedang	-7.36764	112.72814	8	
+OYO 3219 Kristian Residence	Manukan Dalam No.12, Manukan Kulon, Tandes, Surabaya	-7.26290	112.66947	8	
+Super OYO Capital O 91962 Pavilion Permata Surabaya	Jalan Dukuh Pakis No. 3, Baru II A, Kec. Dukuh Pakis, Suraba	-7.29259	112.70623	8	
+SUPER OYO 91964 Menara Rungkut Surabaya	Jl. Kyai Abdul Karim No.37-39, Rungkut Menanggal, Kec. Gn. A	-7.33612	112.76647	8	
+OYO 1354 Ace Homestay	No. 30, Jl. Keputih Tegal Tim. II, Surabaya	-7.29117	112.80182	8	
+OYO Life 93979 Gubeng Homestay Syariah	VIIIA no 9, Gudeg Bu Toegijo, Nomor 46, Surabaya	-7.24808	112.74987	8	
+OYO 90870 C16 Siwalankerto Syariah	C16 Jl. SiwalanKerto VIII C16 , Wonocolo, Surabaya, Jawa Tim	-7.34214	112.73633	8	
+OYO Life 91718 Kost Damai Syariah	Sedati Agung, Sedati, Sidoarjo, Jawa Timur, Indonesia Juanda	-7.37947	112.75639	8	
+OYO 998 La'ana Residence Syariah	S 21, Jl. Babatan Pratama XVI, Surabaya	-7.31847	112.68523	8	
+OYO 1985 F7 Residence	No.7, Jl. Siwalankerto VIII, Surabaya	-7.34205	112.73615	8	
+OYO 93785 Aero Kost Bu Lisa Syariah Near Pasar Tradisional Lawang	Glatik, Gresik Regency	-7.09451	112.58963	8	
+OYO 93161 Nurul Hikmah Homestay Syariah & Sport Center	Semampir, Sidoarjo Regency	-7.37316	112.76528	8	
+OYO 90838 Pojok Lor Homestay	60236 Jalan Dukuh Kupang Utara, RW 01, Dukuh Kupang, Dukuh P	-7.27733	112.71072	8	
+OYO 91747 Gamping Homestay Syariah	No. 9 Jl. Gamping No. 09 Rt5/Rw3 Kel. Pongangan Kec. Manyar,	-7.13828	112.60817	8	
+OYO 93643 Hidayah Homestay Syariah	Sidokerto, Sidoarjo Regency	-7.42838	112.71040	8	
+OYO 91848 Kost As-salaam Syariah	10A Jalan Sumargo Gg. Bougenville No. 10A, Tlogoanyar, Lamon	-7.12961	112.41762	8	
+OYO Life 2498 Kost Putri Purimas 23	No. 23, Jl. Gianyar C7 , Surabaya	-7.33544	112.78294	8	
+OYO 603 Ebizz Hotel	Jalan Kalimantan No.4, Sumbersari, Sumbersari, Kabupaten Jember	-8.16374	113.71294	8	
+OYO 93976 Maluku Guest House	36a Jl. Maluku 36a, Blitar, Jawa Timur, Jawa, Indonesia Alun	-8.11678	112.17711	8	
+OYO 1230 Kampoeng Osing Syariah Guesthouse	No. 9, Jl. Kemiren, Banyuwangi	-8.20450	114.31857	8	
+OYO 91773 Ab Homestay	68413 RW 2 Kramat Kertosari, Banyuwangi, Jawa Timur, 68411, 	-8.20371	114.37330	8	
+Oyot Coban Talun Batu	Jalan Coban Talun RT 2 RW 15 Obyek Wisata Coban Talun, Wonor	-7.86920	112.52502	8	
+OYO 2295 Daffi Family Residence	Blok O1 No. 5 dan 6, Jl. Raya Blimbing Indah, Malang Kota	-7.94128	112.65742	8	
+OYO 522 Majapahit Homestay Syariah	Jl. Majapahit No.30, Banyuwangi	-8.22767	114.36242	8	
+Oyot Witing Gesang Mbah Agam	Ds. Kayangan, Jombang	-7.62453	112.23993	8	
+OYO 95103 Madiun Dkost Syariah	Jl. Graha Mas, RT.01/RW.01, Dungus, Kaligunting, Kec. Mejaya	-7.64098	111.53645	8	
+OYO Life 93662 Kost Pak Budi	Purwosuman, Sragen, Jawa Tengah, Jawa, Indonesia, Sragen	-7.44599	110.95000	8	
+OYO 91812 Nh Kost Syariah	Jalan Panglima Besar Sudirman, Bojonegoro, Jawa Timur, 62112	-7.15162	111.87590	8	
+OYO Life 92785 Wisma Trubus Syariah	Jalan Pramuka II, Sidorejo, Tuban, Jawa Timur, Jawa, Indones	-6.89698	112.04711	8	
+OYO 1439 Gang Guest Homestay Syariah	Jl. Sunan Giri, Tuban	-6.89707	112.04590	8	
+OYO Life 92647 Edelweis Homestay	Asrama Haji 4, Sidorejo, Tuban, Jawa Timur, Tuban	-6.90010	112.04013	8	
+OYO Life 92886 Rumah Nyaman Radhika 2 Syariah	Jalan Mastrip 6, Sidorejo, Tuban, Jawa Timur, Jawa, Indonesi	-6.90051	112.03927	8	
+OYO Life 92773 Griya Trubus Syariah	Griya Trubus, Jalan Mastrip 1, Sidorejo, Tuban, Jawa Timur, 	-6.90164	112.04087	8	
+OYO Madani Guest House Syariah	Jl. Tapak Liman No.2A, Sengkaling, Mulyoagung, Kec. Dau, Kab	-7.91075	112.58270	8	
+OYO 354 32 Guest House	Jl. Suropati, Batu	-7.87421	112.52062	8	
+OYO Life 3387 Nakula Homestay Syariah	Jl. Nakula, Tuban	-6.90405	112.04534	8	
+OYO Life 3531 Wisma Eka	Jl. Bendungan Sigura-gura Barat I, Gg I, Karang Besuki, Mala	-7.95673	112.60458	8	
+OYO Life 2760 Kost Simpang Borobudur 47	Jl. Simpang Borobudur, Malang	-7.93639	112.63798	8	
+OYO 90749 Ameswari Homestay Syariah	Jl. Raya Tlekung No. RT.3 RW.6, Junrejo, Batu, Jawa Timur, I	-7.91214	112.53809	8	
+OYO 91588 Ananda Guest House Batu	Kota Batu, Jawa Timur, 65316, Indonesia, Batu	-7.88592	112.51631	8	
+OYO 2663 Jombang Permai Syariah Residence	Jalan Nanas N-1, Jombang, Jawa Timur, Jombang	-7.54293	112.24643	8	
+OYO 95348 Kost Baituna Syariah	Krewen, Gunungrejo, Kabupaten Malang, Jawa Timur 65126, Mala	-7.89584	112.68056	8	
+OYO 95293 Citra Homestay Syariah	Jatirejo, Pasuruan, Jawa Timur, Jawa, Indonesia, Pasuruan	-7.66065	112.98306	8	
+OYO 95035 Harmony Guest House Syariah Sawojajar	Jl. Kapi Sraba Raya, Jarakan, Sekarpuro, Kabupaten Malang, J	-7.96223	112.66591	8	
+OYO 90604 Menara Sakti Syariah Homestay	Jalan Mastrip, Jrebeng Kulon, Probolinggo, Jawa Timur, 67237	-7.78492	113.21196	8	
+OYO 1639 Penginapan Anggrek Syariah 1	Jl. Anggrek, Probolinggo	-7.75107	113.19465	8	
+OYO 92590 Wisma Bhayangkara & Diving Club	Jl. Raya Pasir Putih no.258, Mlandingan, Pandansari, Pasir P	-7.69434	113.82854	8	
+OYO 94769 Griya Djati Syariah 2	Lesanpuro, Kota Malang, Jawa Timur, Jawa, Indonesia, Malang	-7.98598	112.65980	8	
+OYO 90299 Corner Guest House	Jl. Stadion, Kemiri, Sidoarjo, Sidoarjo	-7.43995	112.72945	8	
+OYO 377 Istana Permata Juanda	Jl. Raya Bandara Juanda, Sidoarjo	-7.37523	112.73206	8	
+OYO 90935 Rumah Kost Metroliving	Jalan Kupang Baru I, RW 05, Sono Kwijenan, Sukomanunggal, Su	-7.27584	112.69971	8	
+Super OYO Naomi Heritage	Jl. Simpang Darmo Permai Utara II, Surabaya	-7.27675	112.68260	8	
+OYO 91035 De Ritz Residence	Jalan Kalijudan Taruna I, RW 03, Kalijudan, Mulyorejo, Surab	-7.28588	112.61808	8	
+OYO Dupak Inn	Jl. Dukuh Kupang Utara 11, Dukuh Kupang, Kec. Sawahan, Surab	-7.27914	112.71597	8	
+OYO 91198 Hotel Mahkota 2 Lamongan	Jalan Lamongrejo No. 99, Lamongan, East Java, 62211, Indones	-7.04182	112.46667	8	
+OYO Flagship 90890 Bratang Gede Residence	PQ23+8F8, Jl. Bratang Gede III B No.4, RT.007/RW.07, Ngagelr	-7.29621	112.75456	8	
+OYO 2327 Dome Hotel	Jl. Mawar No.37, Sukapura, Sukapura, Probolinggo	-7.88853	113.04778	8	
+OYO 3033 Pandawa Residence Syariah	Gg. 14A 5-29, Injen Barat, Tlogobendung, Gresik	-7.16701	112.64761	8	
+OYO 91695 Hotel Benteng Portugis	Jalan Bypass Juanda, Sedati Agung, Sedati, Sidoarjo, Jawa Ti	-7.37897	112.75661	8	
+OYO Pratama Dukuh Kupang Sub	Jl. Dukuh Kupang XXXI No.38-40, Dukuh Kupang, Kec. Dukuhpaki	-7.28485	112.71253	8	
+OYO 93107 Homestay H Syarif Syariah – Bandar Gresik	Jl. Kh. Kholil Gg. 2 No.31, Pekelingan, Kec. Gresik, Kabupat	-7.15155	112.65669	8	
+OYO 92006 Kost Sejahtera Syariah	Sugih Waras, Candi, Sidoarjo, Jawa Timur, 61271, Indonesia, 	-7.48040	112.70350	8	
+OYO 94899 Homestay Syariah Near UPN	Jalan Medayu Sentosa, RW 01, Medokan Ayu, Rungkut, Surabaya,	-7.32982	112.79948	8	
+OYO 91558 Y 5417 Homestay Syariah	Jalan Raya Darmo Baru Barat, RW 01, Sono Kwijenan, Sukomanun	-7.27976	112.69689	8	
+OYO 473 Darmo Permai Guesthouse	Pradah Permai VII, Surabaya	-7.28093	112.69460	8	
+OYO 95290 Incess Diana Syariah	Kebonsari Wetan, Kota Probolinggo, Jawa Timur, Jawa, 67229, 	-7.77027	113.21206	8	
+OYO 648 Sungkono Inn	Surabaya, Mulyorejo, Surabaya, East Java, Surabaya	-7.26248	112.72639	8	
+OYO 93448 Padang Pasir Homestay	Jl. Siwalankerto VIII blok D3 - 4, Dukuh Menanggal, Kec. Gay	-7.34153	112.73686	8	
+OYO 93108 Homestay H Syarif Syariah – RA Kartini	Jln. RA Kartini Gg. XVIII No.17 Kabupaten Gresik, Jawa Timur	-7.16648	112.64555	8	
+OYO Life 92310 Banyu Homestay	Real Estate Wisma Waru Indah, Wedoro, Waru, Sidoarjo, Jawa T	-7.35027	112.75544	8	
+OYO 91415 De Wijaya Hotel	Jalan Letnan Jenderal Sutoyo, Bungurasih, Waru, Sidoarjo, Ja	-7.35335	112.72074	8	
+OYO 2092 Menara Sakti Sejahtera Syariah Hotel	Jl. Raya By pass Juanda, Sidoarjo	-7.38142	112.76225	8	
+Super OYO Capital O 92633 Spring Hotel Gubeng	Jl. Ngagel Tama No.1, Baratajaya, Kec. Gubeng, Surabaya, Jaw	-7.28751	112.75787	8	
+OYO Titik Koma Guest House	Jl. Sidoluhur No.43, Krembangan Sel., Kec. Krembangan, Surab	-7.24170	112.72994	8	
+OYO 90154 Anugrah Rr Syariah	Jl. H. Syukur VII Gg .Batavia, Sedati Gede, Sedati, Sidoarjo	-7.37173	112.75554	8	
+OYO 91194 Manyar Residence Syariah	Jalan Manyar Kartika VI No.8, RW 07, Menur Pumpungan, Sukoli	-7.29123	112.76589	8	
+OYO Living 2093 Kyla Residence	Jl. Sidosermo PDK III A, Surabaya	-7.31095	112.75052	8	
+OYO 93623 Assalam Homestay Syariah	Jalan Menanggal I, RW 03, Menanggal, Gayungan, Surabaya, Jaw	-7.34092	112.72486	8	
+OYO 485 Marcello Residence	Jl. Siwalankerto VIII Blok F, Surabaya	-7.34200	112.73608	8	
+OYO 93628 Scorpion Guest House & Beach	S Traffic Rte, Keboireng, Tulungagung, Jawa Timur, Jawa, Ind	-8.26489	111.76988	8	
+OYO 91773 Ab Homestay	RW 2 Kramat Kertosari, Banyuwangi, Jawa Timur, 68411, Indone	-8.23113	114.38782	8	
+OYO 90729 Sekar Guest House Jember	Jalan Kaca Piring, Jember Lor, Jember, Jawa Timur Indonesia,	-8.16632	113.68642	8	
+OYO 92083 Lailik Gilang Guesthouse	Watu Karung, Pacitan, Jawa Timur, Indonesia, Kabupaten Pacit	-8.23582	110.97270	8	
+OYO 95235 Griya Manisa Homestay Syariah	Tanjungsari, Sukonolo, Kabupaten Malang, Jawa, Indonesia, Ma	-8.11294	112.61555	8	
+OYO 437 Hnr Homestay Syariah	Puncak Buring Indah Blok E3, Malang	-8.01096	112.64967	8	
+OYO 90734 Konzo Kostel Syariah Malang	Perumahan Konzo Kav 10, Bandungrejosari, Malang, Jawa Timur,	-8.00669	112.62142	8	
+OYO 92387 Ratu Homestay Syariah	Jl. K.H. Agus Salim No.75 Banyuwangi, Banyuwangi	-8.22476	114.35696	8	
+OYO 3214 Puri Amalia	Desa Ketapang RT.03 / RW.04, Kalipuro, Lkr. Kp. Baru, Bulusa	-8.14926	114.39781	8	
+OYO 90199 JEC Residence Syariah	Jl. Dahlia No.19, Mangunrejo, Tulungrejo, Kec. Pare, Kediri	-7.75564	112.18539	8	
+OYO 3378 Al Barokah Syariah Family	Jl. telaga sarangan, Magetan	-7.67479	111.22211	8	
+OYO 90442 Almeira Homestay Syariah Sub	Pegirian, Simolawang, Simokerto, Surabaya	-7.22549	112.75320	8	
+OYO 1706 Hotel H&w Solo	Jl. Raya Palur, Jurug, Ngringo, Solo	-7.56611	110.86565	8	
+OYO 2570 Griya Kinanthi Family	Jl. Kediri - Kelud, Kediri	-7.92693	112.22534	8	
+OYO 92289 Hotel Aji Kusuma	Ngadiroyo, Wonogiri, Jawa Tengah, Indonesia, Wonogiri	-7.90473	110.95655	8	
+OYO Life 91323 Omah Victoria Homestay & Culinary	Wonogiri, Jawa Tengah, 57612, Indonesia, Wonogiri	-7.85302	110.91528	8	
+OYO 91502 Kost Bu Lilies Syariah	Tertek, Tulungagung, Jawa Timur, Indonesia, Tulungagung	-8.07195	111.89306	8	
+OYO Life 2508 Alba Suites Homestay Syariah	Jl. Panglima Sudirman gang 8 no 3 Kepatihan. Kec. Tulungagun	-8.06300	111.90788	8	
+OYO 95262 Hotel Djatmiko Villa's Family Syariah	Dusun Pancer, Suberagung, Pesanggaran, Banyuwangi, Jawa Timu	-8.59825	114.02946	8	
+OYO 92759 Penginapan Piji Kembar	Twangmangu, Karanganyar, Jawa Tengah, Jawa, Indonesia, Karan	-7.66338	111.12973	8	
+OYO 3027 Griya Temenggungan Syariah	Jalan Tumenggungan, Parteker, Pamekasan	-7.16261	113.48161	8	
+OYO 95309 Ijen Homestay	Jalan Raya Lijen 35 Licin, Banyuwangi, Banyuwangi	-8.19355	114.26711	8	
+OYO 1774 Griya Dahlia	Jl. Tamansari, Banyuwangi	-8.18592	114.25771	8	
+Super OYO 91618 Hotel Nawangwulan	Jl. Mastrip No.93, Purwerejo, Kepanjen Kidul, Kec. Kepanjenk	-8.10046	112.16229	8	
+OYO Homes 91095 Desa Wisata Conto	Bulukerto, Wonogiri, Jawa Tengah, Indonesia, Wonogiri	-7.75496	111.20462	8	
+OYO 1687 Griya Harmoni Syariah	Batu	-7.89269	112.58218	7	
+Oyo 1566:El Reyshi Family Residence Syariah	Jl. Kapten Sutaji No.27, Kecamatan Banyuwangi	-8.22483	114.36935	7	
+Hotel OYO Penginapan	Jalan Tumenggungan 1, Pamekasan	-7.16270	113.48135	7	
+OYO 930 Griya Imafa	Batu	-7.88727	112.53068	7	
+Villa Bukit Panderman Residende by OYO Rooms	Batu	-7.89314	112.51305	7	
+OYO 1091 Ace Business Hotel Galaxy Syariah	Ruko Galaxy Bumi Permai Blok I-1.16, Jl. Sukosemolo No.16, Surabaya	-7.30223	112.78661	7	
+OYO 3712 Hotel Palem Sari	Jalan Punten 2, Malang	-7.96220	112.63461	7	
+Oya Oyo Cabang Karang Indah	Jl. Mastrip No.7, Tuban	-6.90236	112.04406	6	f
+OYO 751 Hoormoes House	Jl. Khairil Anwar No.10, Surabaya	-7.28105	112.73071	6	
+OYO 90075 Feliz Hotel	Jalan Raya Kendangsari 80, Surabaya	-7.32215	112.74637	6	
+Salon Clayzhang Tumpak Oyot	tumpak oyot, RT.01/RW.04, Blitar	-8.27839	112.05512	6	
+OYO 1978 Central City Family Residence	tembok dukuh no 52, Jl. Tembok Dukuh No.52, Surabaya	-7.25535	112.72449	6	
+OYO 91035 De Ritz Residence	Jl. Kalijudan No.125, Surabaya	-7.25722	112.77835	6	
+Super Oyo 1579 Kate'el Inn	Jl. Letjen S Parman No.26, Banyuwangi	-8.23714	114.35692	6	
+OYO 1109 Bing Jaya Guest House	Jl. Hasanudin No.25, Batu	-7.87148	112.51029	6	
+Omah Oyot	Malang Kabupaten	-7.85206	112.49020	6	f
+OYO Life 2615 Menik Jaya	Jl. Margobawero No.20, Madiun	-7.63625	111.53509	6	
+OYO 3350 Cozy Residence	Hotel near Mpu Purwa Museum 1, 16, Hotel near, Jl. Candi Men, Malang Kota	-7.94539	112.63486	6	
+OYO Life 92542 Griya Sakinah Syariah	Jl. Soponyono VI No.8, Grobogan	-7.08759	110.91265	6	
+OYO 90735 Palem Garden	Jl. Sultan Agung No.3, Tulungagung	-8.04804	111.90601	5	
+Oyoun.net	Jl. Mawar Rt.28 - Rw.04 Jatikerto, Malang Kabupaten	-8.13273	112.57357	5	c
+OYO 179 68 Residence	Surabaya	-7.33594	112.74528	5	
+OYO 565 Mutiara Panderman Inn Syariah	Jl. Gondorejo No.1, Batu	-7.89375	112.53580	5	
+Oyote Coffee	RT.7/RW.2, Sidoarjo	-7.50219	112.72715	5	c
+OYO 1562 Green House	Jl. Simpang Borobudur Utara 4 No.12, Malang Kota	-7.93682	112.63922	5	
+OYO 2986 D&a Guesthouse Syariah And Rent	Jl. Perak No.19, Malang Kota	-7.95533	112.64888	5	

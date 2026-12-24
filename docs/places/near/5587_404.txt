@@ -1,0 +1,68 @@
+Swalayan BUDI 2 Pogalan	Jalan Pogalan- Trenggalek	-8.09525	111.74830	9	f
+Musholla Baiturrohman Bendorejo	Jalan Raya Bendorejo-Pogalan 8, Trenggalek	-8.09665	111.75384	9	m
+Depot Rama	Jl. Raya Durenan, RT.10/RW.5, Trenggalek	-8.09605	111.75288	9	f
+Klinik TP Medika	Jalan Raya, Trenggalek	-8.09420	111.74879	9	
+SMP Negeri 1 Pogalan	Bendorejo, Pogalan, Trenggalek	-8.09598	111.74685	9	
+Toko Ban Arik Ban	Jalan Raya RT.03/RW.01 Duwet, Trenggalek	-8.09512	111.74168	9	
+Omega 2 AC Variasi Mobil T. Galek	Grojokan, RT.01/RW.01, Trenggalek	-8.09500	111.74364	9	
+Zahira Music and Collection	Pasar Bendo, Jl. Nasional III Kios No. 7, Trenggalek	-8.09540	111.75005	9	
+Warung Lodho Edi Kithuk	Jalan Dusun Bendo, RT.7/RW.3, Trenggalek	-8.09604	111.75014	9	f
+Ratna Salon & Rias Pengantin	Jalan Nasional III, RT.4/RW.2, Trenggalek	-8.09500	111.74123	9	
+Bakoel Jajan	Jalan Dusun, RT.07/RW.04, Trenggalek	-8.09567	111.74834	9	
+Puskesmas Pogalan	Jalan Raya, Trenggalek	-8.09522	111.74358	9	
+Pasar Rakyat Bendo	Bendo, Pogalan, Trenggalek	-8.09540	111.75004	8	f
+Sate Kambing Pak Yasim	Jl. Raya Durenan, RT.9/RW.3, Trenggalek	-8.09569	111.75105	8	f
+RejekiBaru2	Bendorejo, Trenggalek	-8.09527	111.74825	8	
+Bokir Autotechnic	Jl. Desa Ngadirenggo, Trenggalek	-8.09501	111.74246	8	
+Ali Jaya Ban	Jalan Raya, RT.04/RW.02, Trenggalek	-8.09504	111.74010	8	
+Warung Bunda Puput	Jalan Raya Ngetal, Trenggalek	-8.09504	111.74496	8	c
+Wr Coffee	Jalan Dusun, RT.1/RW.1, Trenggalek	-8.09187	111.74456	8	c
+TRENS aluminium & kaca	Trenggalek	-8.08139	111.74697	8	
+Smoot Distro	Jl. Raya Bendo, RT.1/RW.1, Trenggalek	-8.09509	111.74829	8	
+Aisya Hidroponik Shop	Trenggalek	-8.08708	111.74872	8	
+DP Muslim Elegan	Dusun Bendo RT 011 RW 007 Desa Bendorejo, Trenggalek	-8.09680	111.75405	7	
+Majlis Ta'lim Nurudh Dholam	RT. 07, Kecamatan Pogalan	-8.08548	111.74055	7	
+Madrasah Ibtidaiyah Swasta Yapendawa	Jalan Dawung, RT.13 / RT. 07, Trenggalek	-8.08201	111.75001	7	
+Warkop Grembus & Crllular	ngetal pogalan, Kecamatan Pogalan	-8.09730	111.74214	7	c
+Aisya Hidroponik Shop	Trenggalek	-8.08467	111.74843	7	
+Kantor Desa Bendorejo	Jalan Raya Bendorejo-Pogalan, Trenggalek	-8.09461	111.74857	7	
+Kantor Kecamatan Pogalan	Ngrayung Ngadirenggo Pogalan, Trenggalek	-8.09410	111.74429	7	
+Sanita	Jl. Raya Durenan No.2, Trenggalek	-8.09549	111.74841	7	
+DP Collection	Dusun Bendo, RT.011/RW.007, Trenggalek	-8.09678	111.75403	7	
+Villa Wilis Indah Ngulanwetan Pogalan Trenggalek	Ngulanwetan Pogalan, Trenggalek	-8.09660	111.75682	7	
+CV. Paramitha RAHMA JAYA Trenggalek	NGLEMBU RT 25 RW 08 DESA BENDOREJO KECAMATAN POGALAN, Trenggalek	-8.09662	111.75666	7	
+Kantor Alex Ornament	Trenggalek	-8.09520	111.74563	7	
+BOSS Caffeee Kopi ijooo	RT.25/RW.08, Trenggalek	-8.09658	111.75664	6	c
+Musholla Dusun Nglembu Bendorejo	Jl. Raya Bendorejo No.26, Trenggalek	-8.08402	111.74808	6	m
+Depot Pring Ireng	National Rte 3, RT.10/RW.5, Trenggalek	-8.09638	111.75362	6	f
+Masjid Nurul Huda	ngrenggo,Pogalan, Trenggalek	-8.08522	111.74047	6	m
+RM Sate Kambing Roso Lego	Jl. Raya Bendorejo, RT.02/RW.02, Trenggalek	-8.09507	111.74776	6	f
+Sate Kambing Pak Manyol	Jl. Raya Bendorejo, Trenggalek	-8.09565	111.75021	6	f
+BIBIT NAFIS Trenggalek	Jalan Raya Trenggalek-Tulung Agung 5	-8.08746	111.74200	6	
+Warung Sate Kambing Sido Lego	Jalan Raya Bendorejo RT. 11 RW. 07, Trenggalek	-8.09580	111.75098	6	f
+LPK Shitazumi Indonesia Berkah Trenggalek	Jl Nasional 3 Ngrandu,Ds Kendalrejo,Kec Durenan,Kab Trenggal	-8.09537	111.74776	5	
+Depo Air Minum Isi Ulang Fata Tirta	Trenggalek	-8.09551	111.74203	5	
+Halte Bus Bendo	Perempatan Bendo, Trenggalek	-8.09513	111.74894	5	
+glowskincaretrenggalek	Bendorejo - Pogalan - Trenggalek ( Timur Lampu Merah Bendore	-8.09539	111.75013	5	
+Kecamatan pogalan	Trenggalek	-8.09403	111.74422	5	
+SD Negeri 2 Bendorejo	Trenggalek	-8.09616	111.74821	5	
+SD Negeri 4 Ngadirenggo	Trenggalek	-8.09289	111.74451	5	
+Distributor Nadheera Luxury	RT.011/RW.007, Trenggalek	-8.09676	111.75401	5	
+Masjid Bendorejo	Trenggalek	-8.09416	111.74792	5	
+Bayu mpm	jln raya NASIONAL III . bendorejo Pogalan Trenggalek ( barat	-8.09558	111.75025	5	
+SD Negeri Negeri Ngadirenggo 2	Trenggalek	-8.08254	111.74266	5	
+Istana Wingit	Trenggalek jawa timur	-8.09678	111.75400	5	
+TK Dharma Wanita Persatuan	Trenggalek	-8.09557	111.74702	4	
+Jembatan Dawung	Jl. Raya Tulungagung - Trenggalek	-8.09980	111.75596	4	
+Bd Cell	Jalan Desa Gembleb, RT.21/RW.10, Trenggalek	-8.08581	111.75259	4	
+Cahya Mebel Kec.Pogalan	Trenggalek	-8.09674	111.74153	4	
+Revitalisasi KUA Kecamatan Pogalan	Trenggalek	-8.09326	111.74886	4	
+Gubuk Kelinci Bendorejo	rt21, Nglembu, Trenggalek	-8.08571	111.75345	4	
+Lia Penjahit dan Restorasi Mesin Jahit Klasik	Jl. Raya Bendorejo, RT.05/RW.03, Trenggalek	-8.09327	111.74902	4	
+SDN 3 Bendorejo	Jl. Raya Bendorejo, Trenggalek	-8.09522	111.74670	4	
+Gereja Pantekosta Kampak	Jalan Bendorejo, Trenggalek	-8.08271	111.74947	3	m
+Gereja GPdI Elohim Bendorejo	National Rte 3, Trenggalek	-8.09462	111.75240	3	m
+Ragel Jaya Per	Jalan Raya Trenggalek - Tulung Agung 37	-8.09548	111.74446	3	
+Yuni Cell	Trenggalek	-8.09501	111.74262	3	a
+TEH POCI / POCCI ALAMI 1001 cabang 1	Jl. Raya Bendorejo, Trenggalek	-8.09522	111.74745	3	c
+Praktek Mandiri Psikolog Klinis Izza Ummu Harisa	RT. 21, RW. 10, Trenggalek	-8.08576	111.75506	3	h

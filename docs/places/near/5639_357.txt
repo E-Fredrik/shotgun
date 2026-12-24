@@ -1,0 +1,46 @@
+MA Nurul Iman	Jl. KH. Dimyathi No.Los No.128, Bangkalan	-7.15581	112.79736	9	
+Taman Budaya Sentra IKM Suramadu	Morkepek Timur, Ba'engas, Kec. Labang, Bangkalan	-7.14459	112.78920	9	f
+Puskesmas Sukolilo	Jl. Raya Sukokilo Barat No.140, Bangkalan	-7.15820	112.78872	9	
+SDN Ba'engas 2	Jl. Tambak Agung, Bangkalan	-7.14729	112.79295	9	
+Masjid Al Jihad Sukolilo	Jl. Raya Sukolilo, Bangkalan	-7.15789	112.79751	9	m
+Blandongan Sukolilo Barat	Bangkalan	-7.15790	112.79671	8	c
+RA Al Islamiyah Labang	Jl.masjid Al Muttaqien, Bangkalan	-7.15824	112.79494	8	
+POLSEK Sukolilo - Bangkalan	Jl. Sukolilo Barat, Dsn. Jungkar, Bangkalan	-7.15798	112.78832	8	
+Warunk Majapahit	Kamp Tambak agung barat, desa ba'engas, kec labang, Bangkalan	-7.14884	112.79050	8	f
+Ponpes Assanusiyah Dalem Timur	Tambak Agung, Bangkalan	-7.14835	112.79305	8	
+Warung Tanean Suramadu	Jl. Tol Suramadu, Bangkalan	-7.15476	112.78220	8	f
+Soponyo Nasi Bebek Suramadu	Sekarungu, Bangkalan	-7.15968	112.78275	8	
+Komplek Makam Sunan Dhalem	Bangkalan	-7.15324	112.79603	8	
+Taman Budaya Sentra IKM Suramadu	Morkepek Timur, Ba'engas, Kec. Labang, Bangkalan	-7.15865	112.78168	8	f
+Pondok Pesantren Al-akhyar Tambak agung	Dusun Tambak Agung, Desa Baengas, Kecamatan Labang, Bangkalan	-7.14716	112.79282	7	
+Di Makamnya Sunan Dalem Kolak	Dsn Kolak Sukolilo Barat Labang 69163 Bangkalan	-7.15322	112.79580	7	
+Pondok Pesantren Addimyathi Nurul Iman	Jalan KH Addimyathi 128, Bangkalan	-7.15597	112.79726	7	
+BULMA Lab	Gang Bulma Jl. KH. Dimyathi, Mormakam, Sukolilo Bar., Kec. L	-7.15730	112.79526	7	
+Kali Soga	Bangkalan	-7.15002	112.79999	7	
+Pondok Pesantren Internasional Ummul Quro	Jl KH Abd. Rohim No 5, Bangkalan	-7.15758	112.79424	7	
+LPI YASI	Bar, Bangkalan	-7.15781	112.79810	7	
+Pintu Tol Suramadu Sisi Madura	Bangkalan	-7.15813	112.78423	7	
+Perumahan Kwanyar Residence	Jalan Raya Kwanyar Barat, Bangkalan 69163, Indonesia	-7.15957	112.78289	7	
+SDN Sukolilo Barat 2 Labang	Jl. Raya SekarBungoh, Bangkalan	-7.15957	112.78289	6	
+Kebab Briboz	Cungker, Sukolilo Bar., Kec. Labang, Bangkalan	-7.15740	112.79917	6	f
+Lapangan Labang Baru	Bangkalan	-7.14284	112.78282	6	
+BPM Ny. Azizah Bambang	Bangkalan	-7.15718	112.79369	6	h
+Kebab Briboz	Cungker, Sukolilo Bar., Kec. Labang, Bangkalan	-7.15812	112.79027	6	f
+Bebek Soponyono	Sekarbungoh, Bangkalan	-7.15972	112.78283	6	f
+UGD Puskesmas Labeng	Jl. Raya Sukolilo Barat No.140, Bangkalan	-7.15816	112.78869	6	
+Smas Islam Yasi	Jalan Raya Darmo 17, Surabaya	-7.15810	112.78181	6	
+Suramadu Bridge Monitoring Building	Km 0 Access Madura, Surabaya	-7.15553	112.78178	6	
+Bakso Mercon	Desa Pang Pong, Bangkalan	-7.15323	112.78341	5	f
+Kedai Nazla	Bar, Bangkalan	-7.15810	112.78450	5	f
+Arrohah_cafe	Desa Kesek.Kecamatan Labang (Arrohah cafe), Bangkalan	-7.14735	112.79273	5	
+Masjid Syaichona Labang Baru	Bangkalan	-7.14337	112.78243	5	m
+Kutai Sukbar	Bangkalan	-7.15939	112.79433	5	f
+Masjid Al Jabbariyah	tambak agung, Bangkalan	-7.14777	112.79305	5	m
+PP Addimyathy	Sukolilo Barat - Labang - Madura, Bangkalan	-7.15636	112.79759	5	
+Desa Planggiran	madura, Bangkalan	-7.15526	112.78239	4	
+Bakso Putri Solo	Jalan Raya Kwanyar Barat, Bangkalan	-7.15810	112.78458	4	f
+Warung TeSoMad Suramadu	madura, Accessroad Suramadu sisi Madura, Bangkalan	-7.15255	112.78397	4	f
+LKP. El Hikmah Education Center	Jl. Raya Sukolilo Timur No.15, Bangkalan	-7.15752	112.79921	4	
+Nasi Bebek Ayam Bumbu Hitam	Jl. H. M. Noer Morkepek Timur, Bangkalan	-7.14208	112.78864	3	f
+Smps Ujung Baru	Tambak Agung Ba'engas Labang, Bangkalan	-7.14862	112.79404	3	
+Jelita Rias	Jl. KH. Dimyathi, Bangkalan	-7.15657	112.79607	3	

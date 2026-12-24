@@ -1,0 +1,87 @@
+Maksideh	Jl. Trunojoyo No.60, Sampang	-7.20042	113.25053	9	c
+Aroedam Frozen	Jl. Syamsul Arifin No.84, RT.01/RW.05, Sampang	-7.20233	113.24422	9	f
+Hotel Rahmat	Jalan KH Agus Salim 31, Sampang	-7.20623	113.25203	9	
+Rumah Sakit Nindhita Sampang	Jl. Syamsul Arifin No.87, Sampang	-7.20207	113.24173	9	h
+Kantor Bersama Samsat Sampang	Jl. Syamsul Arifin No.86, Sampang	-7.20201	113.24303	9	
+Depot Kaldu Al Ghazali	Jl. Diponegoro No.34, Sampang	-7.20924	113.25487	9	f
+Kenkaro Cafe	Jl. Makboel No.22, Sampang	-7.20507	113.24712	9	c
+Klinik Utama Qona'ah	Jl. Diponegoro No.7, Sampang	-7.20862	113.25314	9	
+SDN Banyuanyar 2	Jl. Mutiara No.94A, Sampang	-7.20825	113.25448	9	
+Cemerlang Auto Center	Jl. Kamal - Kalianget, Sampang	-7.20982	113.25797	9	
+Klinik Sukma Wijaya	Jalan KH.Agus Salim Taman Arum Banyuanyar Sampang	-7.20519	113.25187	9	h
+Rumah Sakit Nindhita	Sampang	-7.20295	113.24776	9	h
+Warung Sate B.Tari	Rw. V Polagan Sampang	-7.20263	113.24708	9	f
+Sucia Imron	Jl. Diponegoro No.42, Sampang	-7.20971	113.25758	9	
+Markas PMI Kabupaten Sampang	Jl. Mutiara No.85, Sampang	-7.20741	113.25479	9	
+Es Teler Trunojoyo	Jl. Diponegoro No.49, Sampang	-7.20962	113.25912	9	c
+Coffee Sukses Cak Dul	Jl. Syamsul Arifin, Sampang	-7.20197	113.24213	8	c
+Pasar Anyar Margalela	Jl. Syamsul Arifin No.42, Sampang	-7.20259	113.24702	8	f
+Apotek RCA farma	Jl. Syamsul Arifin, Sampang	-7.20305	113.24859	8	h
+Dapur Bunda VIVIN	Jl. Diponegoro No.50, Sampang	-7.20954	113.25658	8	f
+Nibras House	Jl. Trunojoyo, Sampang	-7.20086	113.25070	8	
+Smk Negeri 2 Sampang (Goes To International Standart School)	Jl. Syamsul Arifin, Sampang	-7.20195	113.24190	8	
+Intan Jaya Baru. CV	JL. Mutiara, No. 1/10 A, 69213, Sampang	-7.20365	113.25241	8	
+Pondok Pesantren Nurul Ulum Banyuanyar Sampang	jl. KH. Agus Salim III/16 Banyuanyar Sampang	-7.20376	113.25137	8	
+Pengusaha Batik Tulis Madura Kerlengker	Jl. Rajawali No.60, Sampang	-7.20086	113.24026	8	
+Satlantas Polres Sampang	Sampang	-7.20251	113.25147	8	
+Taman Syamsul Arifin	Jalan Raya Syamsul Arifin, Sampang	-7.20152	113.24097	8	
+SMKN 2 Sampang	Jalan Syamsul Arifin, Sampang	-7.20251	113.24543	8	
+PT Saida Asiyah Wisata	Jl. Diponegoro, Sampang	-7.20945	113.25571	8	
+Puskesmas Banyuanyar	Jalan Banyuanyar 14, Probolinggo	-7.20327	113.24574	7	
+Bebek Songkem Pak Salim	Jalan H. Agus Salim No.34, Sampang	-7.20641	113.25192	7	f
+Kedai Kopiten	Jl. Syamsul Arifin No.84 b, Kecamatan Sampang	-7.20223	113.24404	7	c
+Kost "Dua Enam"	Jalan dr. Hendri Ariyanto, Kecamatan Sampang	-7.21114	113.25877	7	
+PERUSAHAAN PETIS Hj. DIYA FOOD	Jalan Mutiara 101, Sampang	-7.20443	113.25339	7	f
+Rumdin Rsud Sampang	Sampang	-7.20154	113.25075	7	
+3D Coffee	Jalan KH.Agus Salim 7, Sampang	-7.20651	113.25208	7	c
+Kantor Dispendaloka kab. Sampang	Jalan Rajawali 4, Sampang	-7.20083	113.24033	7	
+Perum Permata Indah	Sampang	-7.21245	113.25959	7	
+Pelabuhan Tanglok	No Jl. Diponegoro No.9d, Sampang	-7.20810	113.25226	7	
+Kantor Pcnu Sampang	Sampang	-7.21008	113.25620	7	
+Desa Juklanteng Sampang	Sampang	-7.21112	113.25381	7	f
+Bandar Pasir	Gg. I, Sampang	-7.20665	113.24951	6	
+Busana Murah - BuMa Sampang	Jalan Syamsul Arifin 3, Sampang	-7.20273	113.24588	6	
+Masjid Miftahul Ulum	Desa Bunreh, Kedondong, Desa Kramat, Kedondong, Sampang	-7.20760	113.25671	6	m
+VILA Computer	Perumahan Permata Selong Blok I / 38 Kel. Gunung Sekar Kec. 	-7.20264	113.24569	6	
+Masjid Darul Qona'ah	Jl. Syamsul Arifin Gg. III, Sampang	-7.20635	113.25044	6	m
+BRI Unit Sampang Kota	Jalan Trunojoyo 64, Sampang	-7.20037	113.25059	6	a
+TK Kemala Bhayangkari	Sampang	-7.20266	113.25153	6	
+Sman 3 Sampang	Jalan Diponegoro 50, Sampang	-7.20879	113.25359	5	
+Dokter Wahyu Skincare Madura	Jl. Kramat no.147 Bledanah Karang Dalem Kec. Sampang	-7.20645	113.25191	5	
+SMP Negeri 3 Sampang	Sampang	-7.20407	113.24935	5	
+Institut Teknologi dan Bisnis	Jalan Diponegoro 67, Sampang	-7.20940	113.25658	5	
+Klinik Utama Nindhita	Jl. Syamsul Arifin No.86, Sampang	-7.20189	113.24149	5	h
+Bakul Bunda	Jalan Diponegoro, Sampang	-7.20979	113.25832	5	
+Sepeda Listrik Uwinfly Sampang	Jalan Diponegoro 49b, Sampang	-7.20879	113.25359	5	
+Perusahaan Jamu Madura Sari	Jalan Merapi 3, Sampang	-7.20764	113.25607	5	
+Sppg Polres Sampang	Jl. Trunojoyo, Sampang	-7.20243	113.25175	5	
+Lorensia Resto & Cafe	Sampang	-7.20576	113.25177	5	f
+Ponpes Irsyadus Sholihin	Sampang	-7.20169	113.24539	5	
+Depot Pak Salim	Sampang	-7.20695	113.25220	5	f
+Institut Teknologi dan Bisnis Nazhatut Thullab Al-Muafa Sampang	Jalan Diponegoro 56, Sampang	-7.20940	113.25658	5	
+Jembatan Tanglok	Jl. Syamsul Arifin, Sampang	-7.20768	113.25166	5	
+Riezz Carbon	Jl. Semeru No.7, Sampang	-7.20051	113.25117	5	
+Klinik Utama Nindhita	Jalan Syamsul Arifin Rw. IV Polagan Sampang	-7.20269	113.24559	5	h
+PP. Nurul Ulum Sampang	Jalan KH Agus Salim 28, Sampang	-7.20532	113.25182	5	
+Puskesmas Jrengik	Jalan Raya Jringik Jrengik, Sampang	-7.20801	113.25558	5	h
+RM Padang Bersaudara	Jl. Rajawali, Sampang	-7.20060	113.24055	5	f
+Toko Oleh-oleh Bunga Mutiara	Jl. Mutiara, Sampang	-7.20575	113.25479	5	f
+Karang ANYAR Ketapang Sampang	Madura sampang	-7.20942	113.25633	5	
+Lesehan Lumintu	Jl. Syamsul Arifin, Sampang	-7.20255	113.24580	4	f
+Medist Mandiri Sampang	Jl. KH.Agus Salim No.31, Sampang	-7.20599	113.25193	4	
+Pasar Margalena	Jl. Syamsul Arifin depan pasar margalela, Sampang	-7.20281	113.24738	4	f
+Mutiara Timur. UD	JL. Dharma Camplong, Camplong, Sampang	-7.20733	113.25598	4	f
+UD Sumber Mutiara	Jl. Mutiara No.66, Sampang	-7.20572	113.25455	4	f
+Anisa collection	Jalan Mutiara 2, Sampang	-7.20348	113.25207	4	
+Ra Tuhfatut Thullab	Sampang	-7.20643	113.25732	4	
+Semilir Sampang	Jalan Syamsul Arifin 73, Sampang	-7.20295	113.24776	4	
+NSC by dr.Nina	Jl. KH.Agus Salim No.15, Sampang	-7.20402	113.25154	4	
+Rumah Makan Sae Salera	Sampang	-7.20093	113.25065	3	f
+Matahari Dept Store	Bangkalan Plaza, Sampang	-7.20184	113.24357	3	
+Sewa Kamera Sampang	Jl. Syamsul Arifin, Sampang	-7.20290	113.24887	3	
+Toko Camilan Madura	Jalan Mutiara, Sampang	-7.20809	113.25682	3	f
+Rujak Pentol Mutiara	Jl. Mutiara, Sampang	-7.20710	113.25476	3	s
+Toko Alfin Wangi Sampang	Sampang	-7.20096	113.25067	3	
+CV. Rejeki Mahaningsih	Jalan Kamboja 34, Sampang	-7.20833	113.25598	3	
+Merpati Putih CV	Jalan Syamsul Arifin, I/19, Sampang	-7.20245	113.24534	3	
+banana urisuals	jl hj Gg. IX, Sampang	-7.20592	113.25300	3	f

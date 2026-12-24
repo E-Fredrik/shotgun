@@ -1,0 +1,110 @@
+RSI Aminah	Jl. Kenari No.54, Blitar	-8.11502	112.16342	9	h
+RSIA Husada Bunda	Jl. Pahlawan Trip No.2, Malang Kota	-7.96832	112.62283	9	
+RSIA Melinda	Jl. Balowerti II No.59, Kediri Kota	-7.80931	112.01263	9	h
+RSIA Mawar	Jl. W.R. Supratman No.1, Malang Kota	-7.96484	112.63526	9	
+RSIA Kendangsari MERR Surabaya	Jl. Dr. Ir. H. Soekarno No.2, Surabaya	-7.25051	112.78377	9	h
+Rsi Jombang Run PT CMI	Jalan Jombang-Peterongan 16	-7.53095	112.23748	9	h
+RSIA Samudra Husada	Jl. Samudra No.30, Magetan	-7.65954	111.33555	9	
+RSIA Muhammadiyah	No, Jl. Raya Panglima Sudirman No.65, Probolinggo	-7.75388	113.21633	9	h
+Klinik Fertilitas Indonesia - RSIA Muslimat Jombang	Jl. Urip Sumoharjo, Jombang	-7.54430	112.23383	9	
+Igd Rsi Nyai Ageng Pinatih	Jl. KH. Abdul Karim No.76 - 78, Gresik	-7.15672	112.65221	9	h
+RSI Aisyiyah Malang	Jl. Sulawesi No.16, Malang Kota	-7.98869	112.62557	9	h
+RSI Masyithoh	Jl. A. Yani No.6-7, Pasuruan	-7.59787	112.78019	9	h
+RSIA Melati Husada	Kawi St No.32, Malang Kota	-7.97611	112.62136	9	h
+RSIA Lombok Dua Dua Surabaya	Jl. Flores No.12, Surabaya	-7.27859	112.74893	9	h
+RSIA Melati Children Hospital	Jl. Suropati No.12, Malang Kota	-7.97547	112.63448	9	h
+RSIA Puri	Jl. Taman Slamet NO. 18-20, Malang Kota	-7.97431	112.62196	9	h
+RSI Muhammadiyah Sumberrejo	Jl. Raya No 1193, Sumberrejo, Bojonegoro	-7.17594	112.00443	9	h
+RSIA IDAF Husada	Wisata Bukit Mas 7, Surabaya	-7.31248	112.66477	9	h
+RSI Amal Sehat Sragen	Jl. Veteran No.35, Sragen	-7.43466	111.02444	9	h
+RSIA Lombok Dua Dua Lontar Surabaya	Jalan Raya Lontar 109, Surabaya	-7.28449	112.66956	9	h
+RSI Cahaya Giri Gresik	Jl. Raya Bringkang No.90-94, Gresik	-7.28808	112.56314	9	h
+RSIA Adi Guna	Lap. Putro Agung, 1-3 Alun-Alun Rangkah Kelurahan Rangkah Ke, Surabaya	-7.24905	112.76506	9	
+RSIA Melati Magetan	Jl. A. Yani No.90, Magetan	-7.65181	111.32265	9	h
+RSIA NUN Surabaya	Jalan Manukan Tengah 51, Blok J 4-6, Surabaya	-7.26489	112.66346	9	h
+RSIA Muslimat Ahmad Yani Ponorogo	Jalan Jenderal Ahmad Yani 155, Ponorogo	-7.87799	111.46796	9	h
+Taman RSI Garam Kalianget	Jalan Raya, Sumenep	-7.04719	113.93005	9	h
+Rsi. Aisyiyah Nganjuk	Jalan Imam Bonjol 20, Nganjuk	-7.61057	111.90621	9	
+RSIA Puri Bunda Sulfat	Jl. Simpang Sulfat Utara No. 60A, Malang Kota	-7.95863	112.65538	9	h
+rsia_mitrahusada	Jalan Raya Sruni No. 159 Gedangan, Sidoarjo	-7.40105	112.72699	9	h
+rsia_mitrahusada	Jalan Raya Sruni No. 159 Gedangan, Sidoarjo	-7.42357	112.71539	9	h
+RSI Hasanah Muhammadiyah Mojokerto	Jl. HOS. Cokro Aminoto No.26 - 28, Mojokerto	-7.46846	112.43683	9	h
+Poliklinik RSIA Mardi Waloeja	Jalan Kauman 23, Malang	-7.98293	112.62778	9	h
+RSIA Putri Surabaya	Jalan Arif Rahman Hakim 130, Surabaya	-7.28994	112.78209	9	h
+Dokter Gigi Bedah Mulut RSI Siti Aisyah Madiun	Jl. Mayjen Sungkono No.38, Madiun	-7.63239	111.51229	9	h
+RSIA Siti Fatimah	Jl. Letjens Suprapto No.55, Probolinggo	-7.76456	113.41253	9	h
+Rsia Alf Subtin	Jalan Anjuk Ladang Candirejo Kec. Loceret, Nganjuk	-7.63606	111.89479	9	h
+RSI GondangLegi	Jalan Hayam Wuruk 66, Malang Kabupaten	-8.17040	112.63993	9	h
+RSIA Sekar Wangi	Jl. Raya Maospati No.46-48, Magetan	-7.64602	111.34782	9	h
+RSIA Aisyiyah	Jl. Letnan Ramli No.21, Bangkalan	-7.02875	112.75289	9	h
+RSIA Soerya Sidoarjo	Jalan Raya Kalijaten 11, Sidoarjo	-7.35216	112.69167	9	h
+RSI Fatimah Banyuwangi	Jl. Raya Jember No.25, Banyuwangi	-8.24764	114.34872	9	h
+RSI Wonokromo, Surabaya	Wonokromo, Surabaya	-7.30635	112.73492	9	h
+RSI Mabarrot NU Bungah	Jalan Raya Bungah Dukun 100, Gresik	-7.04580	112.55534	9	
+RSIA Amanda	Jalan Mayor Sujadi Tulungagung Jepun Kec. Tulungagung	-8.07523	111.91520	9	h
+RSIA Kirana	Jl. Raya Ngelom No.87, Sidoarjo	-7.34907	112.69164	9	h
+RSIA Mukti Husada	Jl. Kabupaten No.68, Pamekasan	-7.15800	113.47532	9	h
+IGD RSIA Refa Husada	Jl. Mayjen Sungkono No.9, Malang Kota	-8.03569	112.64260	9	h
+Ruang Mina 1 RSI Wonokromo	Jalan Ahmad Yani 2, Surabaya	-7.30690	112.73092	9	h
+Gedung Al-Muawwanah RSI Sakinah	Jl. R.A Basuni No.14, Mojokerto Kabupaten	-7.50431	112.42133	9	h
+TOKO NASA Nganjuk - Depan RSI	Jalan Imam Bonjol 37, Nganjuk	-7.61084	111.90646	9	
+RSIA Cempaka Putih Permata	Jl. Jambangan Kebon Agung No.8, Surabaya	-7.32160	112.71416	9	h
+RSI Malang Mosque	Jalan MT. Haryono, Malang Kota	-7.94009	112.60905	9	m
+RSIA Dian Pertiwi	Jl. Raya Solo-Tawangmangu No.KM 12, Karanganyar	-7.58808	110.92203	9	h
+RSI At-Tin Husada	Jl. Raya Solo No.Km. 4, Ngawi	-7.40388	111.41481	9	h
+RSIA IDAF Husada	Wisata Bukit Mas 7, Surabaya	-7.31578	112.67171	8	h
+RSIA dr. Syafiie Bangkalan	Jalan Letnan Singosastro 45, Bangkalan	-7.03469	112.74744	8	h
+Tiaraivf RSIA Putri	Jalan Arif Rahman Hakim 122, Surabaya	-7.29072	112.79231	8	h
+Tiaraivf RSIA Putri	Jalan Arif Rahman Hakim 122, Surabaya	-7.29085	112.78271	8	h
+RSIA Prima Husada	Jl. Letjen Suprapto No.3, Sidoarjo	-7.35289	112.76634	8	h
+RSIA Karinda Husada	Jl.Raya Kota Timur No.26 B, Situbondo	-7.73258	113.69652	8	
+Rsia Haji	Jalan Agus Salim 35, Batu	-7.87656	112.52777	8	h
+RSIA Annisa Blora	Jalan R A Kartini 7, Blora	-6.96517	111.41313	8	h
+RSI Jimbun	Jl. Jimbun, Kediri Kabupaten	-7.90467	112.03690	8	h
+RSIA Perdana Medica	Jl. Kutisari No.6, Surabaya	-7.32949	112.74291	8	h
+RSIA Abdhi Famili	Kembiritan, Banyuwangi	-8.37807	114.17949	8	h
+RSI Lumajang	Jalan kyai muksin, Lumajang	-8.13402	113.22004	8	h
+RSIA Pusura Tegalsari	Jalan Tegalsari 59, Surabaya	-7.26615	112.73701	8	h
+Rsi.arofah mojosari	Jalan Gajah Mada 1, Mojokerto	-7.51283	112.55358	8	h
+RSI Fatimah Banyuwangi	Jl. Jember No. 25, Dusun Krajan, Kalirejo, Kec. Kabat, Banyuwangi	-8.24706	114.34000	8	h
+RSI Surabaya Islamic Hospital	Surabaya	-7.30608	112.73515	8	h
+RSIA Metro Hospitals	Jl. Raya Sruni No.159, Sidoarjo	-7.40105	112.72699	7	h
+RSIA Fauziah Tulungagung	Jalan Dr Sutomo 47, Tulungagung	-8.07009	111.89503	7	
+RSIA Kendangsari	Jalan Raya Kendangsari 38, Surabaya	-7.32519	112.74534	7	h
+RSIA Tanjungsari	Jl. Mahakam No.147 - 149, Blitar	-8.08513	112.14031	7	h
+RSIA Ganesha Medika	Jl. Mayjend D.I. Panjaitan No. 176, Malang	-7.95312	112.61945	7	h
+RSIA Muhammadiyah	Jl.Wahid Hasyim 26-30, Malang	-7.98430	112.62876	7	h
+RSI nasrul ummah	Jalan merpati, Lamongan	-7.11685	112.42120	7	h
+RSIA Siti Aisyah Pamekasan	Jalan KH Amin Jakfar V/7, Pamekasan	-7.15460	113.47907	7	h
+Rsi. Mabarrot Bungah	Gresik	-7.05284	112.57497	7	h
+RSI Aminah	Jl. Soenandar Priyo Sudarmo, Sidoarjo	-7.44048	112.57343	7	h
+Rsia Permata Hati Darungan Pare	Kediri Kabupaten	-7.76554	112.14965	7	
+RSI Jombang	Jalan Brigjen Kretarto 22A, Jombang	-7.53122	112.24637	7	h
+RSI Al-Arafah Kediri	Jalan Raung 190, Kediri	-7.83707	111.99386	7	h
+RSIA Aslamy	Jalan Jambu Raya Perumnas Desa Perumahan Kamal Banyu Ajuh Ka, Bangkalan	-7.15760	112.71784	7	h
+RSIA Muhammadiyah Mojoagung	Pekunden Kademangan Mojoagung, Jombang	-7.56935	112.34639	7	h
+Rumkitban RSIA	Rumkitban, Jl. Panglima Sudirman No.E20, Malang Kota	-7.97409	112.63872	6	
+Poli Spesialis RSIA Muslimat	Jalan Urip Sumoharjo 34, Jombang	-7.54423	112.23382	6	h
+RSIA Hermina Tangkuban Perahu	Jalan Tangkuban Perahu 33, Malang	-7.97613	112.62888	6	h
+Rsia Pondok Tjandra	Sidoarjo	-7.34525	112.77921	6	
+RSIA Mitra Husada	Sidoarjo	-7.38179	112.72784	6	h
+Ruang ICU RSI Madiun	Jalan Mayjend Sungkono, Madiun	-7.63252	111.51231	6	h
+Klinik Fisioterapi Anak RSIA Putri	Arief Rahman Hakim No.122, Surabaya	-7.28959	112.78287	6	
+Rsia Ferina-Ho	Surabaya	-7.27513	112.74349	6	h
+LazisMu RSI Aminah Blitar	Jalan Kenari 54, Blitar	-8.11224	112.16521	6	
+Masjid Al Furqan RSI Aisyiyah Malang	RSI Aisyiyah, Jl. Sulawesi, Malang Kota	-7.98883	112.62531	6	m
+rsia_kasih_bunda_pare_official	Jalan Jaya Wijaya 1, Kediri	-7.76974	112.19091	6	h
+IGD RSI A Yani	Jl. Ahmad Yani No.2-4, Surabaya	-7.30644	112.73511	6	h
+Rsi Madinah	Jl. Jatiwayang Lk2 Ngunut, Tulungagung	-8.10213	111.95721	6	h
+RSI Muhammadiyah	Kalitidu, Bojonegoro	-7.12950	111.76540	6	h
+Instalasi rawat jalan RSIM SUMBERREJO	Jl. Nasional 20, Bojonegoro	-7.17592	112.00471	6	h
+RSI Muhammadiyah	Kalitidu, Bojonegoro	-7.12963	111.76381	6	h
+RSI Mubarrot (MWC-NU)	Jl. Raya Bungah Dukun 63, Gresik	-7.09477	112.58961	5	h
+RSIA Kirana	Jl. Raya Ngelom, Gresik	-7.35490	112.65564	5	h
+RSI Klaten	Jalan Raya Klaten-Solo Km.4, Surakarta	-7.56059	110.85062	5	
+RSI madiun	Madiun	-7.64939	111.50864	5	h
+RSI Jemursari Surabaya	Jalan Jemursari 51-57, Surabaya	-7.29384	112.75572	5	h
+RSIA Mardi Waluyo	Kauman, Malang	-7.98317	112.63612	5	h
+UGD RSI AISYIYAH Malang	Jalan Sulawesi 18, Malang Kota	-7.98704	112.63357	5	h
+RSI Jemursari Surabaya	Jalan Jemursari 51-57, Surabaya	-7.29483	112.75252	5	h
+Masjid RSI Sakinah	Jl. R.A Basuni No.12, Mojokerto Kabupaten	-7.50389	112.42104	5	m

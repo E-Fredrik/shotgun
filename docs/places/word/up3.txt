@@ -1,0 +1,9 @@
+PLN UP3 Mojokerto	Jl. R.A Basuni No.69, Mojokerto Kabupaten	-7.49425	112.42527	9	
+PT PLN UP3 Surabaya Barat	Jl. Taman Bar. No.48, Sidoarjo	-7.35457	112.69501	9	
+PLN UP3 Malang	Jl. Jenderal Basuki Rahmat No.100, Malang Kota	-7.97456	112.63000	9	
+PLN UP3 Banyuwangi	Jl. Nusantara No.1, Banyuwangi	-8.21003	114.37782	9	
+PLN UP3 Situbondo	Jl. Cemp. No.35, Situbondo	-7.71257	113.99709	8	
+PLN UP3 Gresik	Jl. Dr. Wahidin Sudirohusodo No.134, Gresik	-7.16290	112.63244	8	
+AMIL YBM PLN UP3 Mojokerto	Jalan R.A Basuni 69, Mojokerto	-7.50252	112.42217	7	
+PLN UP3 Madiun	Jl Mt Hariyono Mediun, Madiun	-7.63653	111.53210	7	
+PLN (Persero) UP3 Kediri	Jl. Basuki Rahmat No.1, Kediri Kota	-7.81354	112.01416	6	

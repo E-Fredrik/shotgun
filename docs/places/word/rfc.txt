@@ -1,0 +1,6 @@
+Studio RFC Mojokerto	Jl prajurit Kulon, Ruko putih depannya gapura jalan riyanto,, Mojokerto	-7.47336	112.42837	7	
+RFC Resto & Pizza	Jalan Raya Surabaya-Malang 37, Pasuruan Kabupaten	-7.66916	112.70161	6	f
+RFC 138 Lumajang	Jl HOS Cokroaminoto, Lumajang	-8.12519	113.21720	6	f
+RFC 138 Lumajang	Jl HOS Cokroaminoto, Lumajang	-8.12555	113.22008	6	f
+RFC	Grobogan	-7.16537	110.86012	6	f
+RFC Lumajang	Jalan Jenderal Sudirman 29, Lumajang	-8.12657	113.22594	5	f

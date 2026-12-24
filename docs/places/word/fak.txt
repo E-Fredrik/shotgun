@@ -1,0 +1,260 @@
+Fakultas Perikanan dan Kelautan Universitas Airlangga	Kampus C univrsitas airlangga, Jl. Mulyorejo, Surabaya	-7.27040	112.78870	9	
+Fakultas Psikologi Universitas Airlangga	Jalan Airlangga 4, Surabaya	-7.27227	112.75856	9	
+Fakultas Kedokteran UNAIR	Jalan Mayjen Prof. Dr. Moestopo 47, Surabaya	-7.26540	112.75809	9	
+Fakultas Teknik	Jl. Presiden KH. Abdurrahman Wahid No.29 A, Jombang	-7.53963	112.24805	9	
+Fakultas MIPA Universitas Annuqayah	PP. Annuqayah, Jl. Bukit Lancaran, Sumenep	-7.06540	113.67542	9	
+Fakultas Kedokteran Gedung A Universitas Sebelas Maret	Jalan Kolonel Sutarto, Surakarta	-7.55803	110.85950	9	
+Fakultas Ilmu Budaya	Jalan Airlangga 4-6, Surabaya	-7.27290	112.75985	9	
+Fakultas Teknik Universitas Surabaya	Jl. Tenggilis Mejoyo, Surabaya	-7.32206	112.76775	9	
+Fakultas Syariah IAIN Kudus	Jl. Conge Ngembalrejo, Kudus	-6.80189	110.88089	9	
+Fakultas Teknik UNESA	Kampus Ketintang, Surabaya	-7.31695	112.72552	9	
+Fakultas Matematika dan Ilmu Pengetahuan Alam	Universitas Brawijaya, Jalan Veteran 10, Malang Kota	-7.95348	112.61255	9	
+Fakultas Teknik Sipil Universitas Kadiri	Jalan Selomangleng 1, Kediri	-7.80945	111.97485	9	
+KEPK - Fakultas Farmasi Universitas Airlangga	Jl. Mulyorejo, Surabaya	-7.26659	112.78437	9	
+Fakultas Sastra Universitas Negeri Malang	Jalan Semarang 5, Malang	-7.96117	112.61616	9	
+Fakultas Vokasi Universitas Airlangga	KAMPUS B FAKULTAS VOKASI, Jl. Unair Jl. Dharmawangsa Dalam S, Surabaya	-7.27293	112.75793	9	
+Fakultas Hukum Universitas Airlangga	KAMPUS B FAKULTAS VOKASI, Jl. Unair Jl. Dharmawangsa Dalam S, Surabaya	-7.27293	112.75793	9	
+Fakultas Kesehatan IIK Strada Indonesia	Jalan Manila 37, Kediri	-7.82997	112.01887	9	
+Fakultas Kedokteran Hewan UNAIR	Universitas Airlangga Kampus C, Surabaya	-7.26994	112.78753	9	
+Fakultas Ilmu Sosial dan Ilmu Politik	Universitas Brawijaya, Jalan Veteran 10, Malang Kota	-7.94994	112.61179	9	
+Fakultas Kesehatan Masyarakat Universitas Airlangga	Fakultas Kesehatan Masyarakat, Kampus C Mulyorejo Unair 6011, Surabaya	-7.26749	112.78352	9	
+Fakultas Agama Islam Universitas Muhammadiyah Surabaya	Jl. Raya Sutorejo No.59, Surabaya	-7.26023	112.78902	9	
+Gedung UKM-ORMAWA Fakultas Ilmu Budaya Universitas Jember	Jl. Jawa 7 No.28Tegal, Jember	-8.16837	113.71755	9	
+Fakultas Pertanian Universitas Jember	Jl. Kalimantan No.37, Jember	-8.16357	113.71658	9	
+Gedung A1 Fakultas Teknik UNESA	Kampus Ketintang, Surabaya	-7.31698	112.72662	9	
+Fakultas Ilmu Komputer Universitas Brawijaya	Jalan Veteran 8, Malang	-7.95819	112.61835	9	
+Fakultas Hukum Univ Brawijaya Malang	Jln MT. HARIYONO, Malang	-7.95056	112.61364	9	
+Fakultas Perikanan dan Ilmu Kelautan	Universitas Brawijaya, Malang Kota	-7.95563	112.61313	9	
+Fakultas Vokasi Pelayaran	Jalan Arief Rahman Hakim 150, Surabaya	-7.29297	112.79501	9	
+Fakultas Ekonomi dan Bisnis Universitas Dr. Soetomo	Jl. Semolowaru No.84, Surabaya	-7.29955	112.76577	9	
+Aula Fakultas Ekonomi UNS	Universitas Sebelas Maret, Jalan Ir Sutami 36, Surakarta	-7.55857	110.85378	9	
+Fakultas Kedokteran Unida Gontor	Jl. Raya Siman, Dusun I, Demangan, Kec. Siman, Kabupaten Pon	-7.86386	111.48853	9	
+Fakultas Hukum UKDC	Jl. Dr. Ir. H. Soekarno No.201, Surabaya	-7.29157	112.78118	9	
+Fakultas Kedokteran	Jl. Kalisari I, Surabaya	-7.27012	112.81176	9	
+Fakultas Pertanian Universitas Darul'Ulum Jombang	Jl. Gus Dur No.29 A, Jombang	-7.53937	112.24842	9	
+Fakultas Ilmu Keolahragaan	Jalan Veteran 1, Malang	-7.95969	112.62089	9	
+Fakultas Kedokteran UPN Veteran Jawa Timur	Jl. Rungkut Madya No.191, Surabaya	-7.33417	112.78972	9	
+Fakultas Hukum	Jalan Adi Sucipto 26, Banyuwangi	-8.22978	114.36385	9	
+Fakultas Ilmu Sosial dan Ilmu Politik Universitas Airlangga	Kampus B Dharmawangsa Dalam Surabaya	-7.27201	112.75941	9	
+Gedung H5 Fakultas Teknik UM	Jalan Semarang 5, Malang Kota	-7.96245	112.61795	9	
+Fakultas Tarbiyah IAIN Kudus	Jl. Conge Ngembal Rejo, Kudus	-6.80006	110.88019	9	
+Fakultas Teknik Sipil dan Perencanaan ITS	Rektorat ITS, Surabaya	-7.28069	112.79347	9	
+Fakulta Farm	Jember	-8.16223	113.71559	9	h
+Fakultas Teknik Sipil dan Perencanaan	UPN “Veteran”, Surabaya	-7.33353	112.78748	9	
+Fakultas Ekonomi dan Bisnis UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12830	112.72455	9	
+Fakultas Tarbiyah IAIN Kediri	Jl. Jokoriyo No.3, Kediri Kota	-7.84677	112.02616	9	
+Fakultas Ilmu Kesehatan UMAHA	Jl. Raya Ngelom No.86, Taman, Sidoarjo	-7.34966	112.68896	9	
+Fakultas Keperawatan Universitas Jember	Kalimantan 37, Jember	-8.16034	113.71554	9	
+Fakultas Pertanian UMSIDA	Jalan Raya Gelam 222, Sidoarjo	-7.49163	112.71079	9	
+Kemahasiswaan dan Alumni Fakultas Hukum Universitas Jember	Jalan Kalimantan 37, Jember	-8.16350	113.71265	9	
+Fakultas Kedokteran Hewan	Jalan Pasar Dukuh Kupang, Surabaya	-7.28184	112.71102	9	h
+Fakultas Hukum Universitas Wijaya Kusuma Surabaya	Jalan Pasar Dukuh Kupang 54, Surabaya	-7.28035	112.72569	9	
+Gedung Perkuliahan Fakultas Ekonomi Bisnis Islam	Jl. Mataram No.1, Jember	-8.19727	113.65681	8	
+Gedung Pusat Pendidikan Fakultas Kedokteran UB	Jalan Veteran, Malang	-7.91686	112.58471	8	
+Fakultas Teknik Unitri	Jalan Telagawarna, Malang	-7.96113	112.65026	8	
+Fakultas Kewirausahaan	Universitas Katolik Widya Mandala Surabaya, Jl. Dinoyo Lanta	-7.28141	112.74502	8	
+Ponpes Al Fakhriyah Jagalan	Jalan KH Abd Muin Jagalan Bangkalan	-7.02250	112.74962	8	
+Fakultas Kedokteran UWKS	Jalan Dukuh Kupang I 54, Surabaya	-7.28254	112.71581	8	
+Fakultas Ushuluddin IAI-BAFA Tambakberas Jombang	Apotek Tambakberas, Jalan KH Abd Wahab Hasbulloh 182, Jombang	-7.52170	112.23411	8	
+Fakultas Teknik dan Ilmu Kelautan	Arief Rahman Hakim No.150, Surabaya	-7.29442	112.79310	8	
+Fakultas Dakwah Ibrahimy Genteng	Jalan KH Hasyim Asyari 14, Banyuwangi	-8.36430	114.15790	8	
+Fakultas Agama Islam - Universitas Islam Lamongan	Gedung D Unisla, Jl. Veteran No.53 A, Lamongan	-7.12309	112.42297	8	
+Fakultas Ilmu Budaya Gedung B	Gedung Kuliah Bersama, Malang Kota	-7.95153	112.61266	8	
+Fakultas Pariwisata Universitas Merdeka	Jalan Bandung 1, Malang Kota	-7.96247	112.62547	8	
+Fakultas Kedokteran Gigi FKG UM Surabaya	Jl. Raya Sutorejo No.59, Surabaya	-7.26073	112.78851	8	
+Al Fakhal	JL Tanjung Jl. Raya Besel No.02, Bangkalan	-7.04503	112.78240	8	
+Fakultas Keperawatan Universitas Jember	Jalan Kalimantan 37, Jember	-8.16343	113.71297	8	
+Fakultas Teknik UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12840	112.72320	8	
+Fakultas Keguruan dan Ilmu Pendidikan Unipdu Jombang	Kompleks PP. Darul 'Ulum Peterongan, Jombang	-7.53940	112.27854	8	
+Fakultas Ushuluddin IAI-BAFA Tambakberas Jombang	Apotek Tambakberas, Jalan KH Abd Wahab Hasbulloh 182, Jombang	-7.55000	112.23299	8	
+Fakultas Hukum UPN Veteran Jawa Timur	Surabaya	-7.33448	112.78741	8	
+Fakultas Kedokteran	Universitas Sebelas Maret, Surakarta	-7.55699	110.85471	8	
+Fakultas Ilmu Sosial Dan Hukum Unesa	Kampus Unesa Ketintang Surabaya	-7.31235	112.72959	8	
+Fakultas Psikologi UM	Jalan Surabaya 6, Malang	-7.96506	112.61765	8	
+Fakultas Matematika Komputasi dan Sains Data	Kampus ITS Sukolilo, Surabaya	-7.28566	112.79430	8	
+Fakultas Bahasa dan Seni UNESA Lidah	Lidah wetan, Surabaya	-7.30205	112.66904	8	
+Fakultas Teknik, Universitas Jember	Jalan Kalimantan, Jember	-8.16211	113.72108	8	
+Tata Busana Fakultas Teknik UM	Jl. Ambarawa No.17 B, Malang Kota	-7.96145	112.61787	8	
+Fakultas kesehatan Universitas Nurul Jadid	Jalan PP Nurul Jadid Paiton, Probolinggo	-7.70977	113.49815	8	
+Fakboy Secondhand	Jl. Industri No.126, Sidoarjo	-7.41888	112.70863	8	
+Fakultas Kedokteran UMM	Jalan Bendungan Sutami 188, Malang	-7.96092	112.61235	8	
+Fakultas Kedokteran UMM	Jalan Bendungan Sutami 188, Malang	-7.95007	112.55763	8	
+Fakultas Keguruan dan Ilmu Pendidikan UKWMS	Surabaya	-7.26013	112.77343	8	
+Fakultas Pertanian Unisma	Jalan M T Haryono 193, Malang	-7.93654	112.60737	8	
+FaktualNews.co	Jalan Halmahera 100, Jombang	-7.56384	112.22364	8	
+Dema Fakultas Ushuluddin IAIN Kudus	Jalan Kampus Umk 51, Kudus	-6.79542	110.87840	8	
+Masjid Aiman Fakihani (Persyarikatan Muhammadiyah Lumajang)	Lumajang	-8.29014	112.97720	8	m
+Fakultas Kesehatan Sains dan Teknologi Universitas Triatma Mulya	Jalan Danau Batur, Kelurahan Lelateng, Jembrana	-8.36774	114.61652	8	
+Fakultas Psikologi Universitas Surabaya	Jalan Kalirungkut, Surabaya	-7.31861	112.76833	8	
+Fakultas Peternakan	Jalan Raya Tlogomas 246, Malang	-7.93705	112.60680	8	
+Catering Bang Fakhri	Jl. Merak, Jember	-8.15702	113.68481	8	f
+Fakultas Ekonomika dan Bisnis Unesa	Jalan Ketintang 2, Surabaya	-7.30917	112.72350	8	
+Fakultas kesehatan Universitas Nurul Jadid	Jalan PP Nurul Jadid Paiton, Probolinggo	-7.72538	113.50892	8	
+Unit Konseling Fak.Psikologi UIN Malang	Jalan Gajayana 50, Malang Kota	-7.94997	112.60883	8	
+Fakultas Hukum Universitas Wiraraja	Sumenep	-7.04401	113.84525	8	
+Fakhrina Media	Jl. Raya Saimbang Sukodono, Sidoarjo	-7.41959	112.67319	8	
+Fakultas Peternakan Universitas Brawijaya Malang	Malang	-7.95177	112.61099	8	
+faki.id Cake n Desert	Jl. Suko Semolo IV No.15, Surabaya	-7.30146	112.78058	8	
+Fakultas Hukum Universitas Muhammadiyah Ponorogo	Jl. Budi Utomo No.10, Ponorogo	-7.86475	111.49540	8	
+Fakultas Ilmu Sosial dan Politik Universitas Islam Balitar	Blitar	-8.09853	112.18360	8	
+Fakultas Teknik Unesa	Ketintang, Surabaya	-7.30992	112.72942	8	
+Fakultas Hukum Universitas Sebelas Maret	Jalan Ir Sutami 36A, Surakarta	-7.55657	110.85467	8	
+Perpustakaan Fakultas Pertanian Universitas Brawijaya	Jalan Veteran, Malang Kota	-7.95591	112.61317	8	
+Fakultas Pertanian Peternakan UMM	Jalan Raya Tlogomas 246, Malang	-7.92143	112.59583	8	
+Manajemen, Fakultas Ekonomi, UIN Maulana	Gajayana Street Number 50, Malang	-7.95141	112.60880	8	
+Fakultas Agama Islam Universitas Darul 'Ulum	Jl. Gur Dur No. 29 A Jombang, Jawa Timur	-7.60707	112.23746	8	
+UPNV Jawa Timur - Fakultas Ilmu Komputer (FIK)	UPN Veteran Jawa Timur, Surabaya	-7.33472	112.78814	7	
+Fakultas Hukum Universitas Surabaya	Jl. Tenggilis Mejoyo, Surabaya	-7.31929	112.76807	7	
+Fakultas Teknik Universitas Madura	Unnamed Road, 69371, Jl. Raya Panglegur No.Km 3,5, Pamekasan	-7.19198	113.47710	7	
+Fakultas Tarbiyah IAIN Madura	Pamekasan	-7.18993	113.47582	7	
+Fakultas Pertanian Universitas Sebelas Maret	Universitas Sebelas Maret, Surakarta	-7.59381	110.93890	7	
+Fakultas Pertanian Universitas Sebelas Maret	Universitas Sebelas Maret, Surakarta	-7.56418	110.85550	7	
+Pawon Fakhri	Jl. Simo Kalangan No.232, Surabaya	-7.26812	112.71095	7	f
+Fakultas Psikologi Universitas Muria Kudus	Gondangmanis, Bae, Kudus	-6.77224	110.86958	7	
+Fakultas Ekonomi dan Manajemen	Jl. Raya Siman Demangan Ponorogo	-7.86667	111.45000	7	
+Fakultas Kesehatan Universitas Muhammadiyah Gresik	Jl. Proklamasi No.54, Gresik	-7.16369	112.64500	7	
+Pascasarjana Fakultas Hukum	Universitas Brawijaya, Malang Kota	-7.95022	112.61374	7	
+Fakultas Hukum Universitas Jember	Jalan Kalimantan, Jember	-8.16743	113.71474	7	
+Fakultas Ilmu Administrasi (FIA)	Universitas Brawijaya, Malang	-7.94980	112.61487	7	
+Fakultas Ilmu Komputer (FILKOM)	Universitas Brawijaya, Malang	-7.95373	112.61494	7	
+Fakultas Ilmu Kesehatan, UMM	Jl. Bendungan Sutami 188A, Malang	-7.95758	112.61405	7	
+Gedung 03 Jurusan Psikologi Fakultas Ilmu Pendidikan UNESA	Lidah Wetan, Surabaya	-7.30171	112.67181	7	
+Fakultas Teknologi Pertanian Unika WM Surabaya	Jl. Dinoyo 42-44, Surabaya	-7.28093	112.74223	7	
+Fakultas Bisnis WM Dinoyo	Jalan Dinoyo 42-44, Surabaya	-7.28136	112.74445	7	
+Fakultas Teknologi Elektro Its	Gedung B, C, dan AJ Institut Teknologi Sepuluh Nopember Sura	-7.28525	112.79627	7	
+Fakultas Sains dan Teknologi (FST)	Universitas Airlangga Kampus C, Surabaya	-7.26603	112.78378	7	
+Fakultas Kedokteran Gigi	Universitas Airlangga Kampus A, Surabaya	-7.26505	112.75773	7	
+Warung Kopi Deket Fakultas Ekonomi UNEJ	Jalan Jawa, Jember	-8.16952	113.71494	7	f
+Gedung Serba Guna Fakultas Hukum Universitas Jember	Jalan Kalimantan No. 37, Kampus Tegalboto, Jember	-8.16744	113.71529	7	
+Fakultas Ekonomi Universitas Merdeka Pasuruan	Pasuruan	-7.65914	112.91346	7	
+Fakultas Kesehatan Unipa	Surabaya	-7.34281	112.72523	7	
+Gedung Serba Guna Fakultas Hukum Universitas Jember	Jalan Kalimantan 37, Jember	-8.16895	113.71362	7	
+Gedung A22 Fakultas Vokasi Universitas Negeri Malang	Jalan Veteran 16, Malang	-7.95998	112.62103	7	
+Fakultas Kedokteran dan Kesehatan Institut Teknologi Sepuluh November	gedung fakultas kedokteran dan kesehatan, kampus its lantai , Surabaya	-7.28062	112.79540	7	
+Masjid Rahmi Fakultas Kedokteran UNS	Kampus Kentingan Fakultas Kedokteran UNS, Surakarta	-7.55858	110.85959	7	m
+Gedung E Fakultas Ekonomi dan Bisnis	Universitas Brawijaya, Malang Kota	-7.95076	112.61458	7	
+Fakultas Kedokteran	Universitas Islam Malang	-7.93730	112.60719	7	
+Kampus Upn Fakultas Arsitektur Dan Desain	Surabaya	-7.33364	112.78880	7	
+Fakultas Kedokteran Universitas Surabaya	Jl. Raya Kalirungkut, Surabaya	-7.31950	112.76851	7	
+Fakultas Sains Teknologi dan Analisis IIK BW	Jl. KH Wachid Hasyim No.65, Kediri Kota	-7.81750	112.00593	7	
+Fakultas Hukum	Jl. Semolowaru No.45, Surabaya	-7.29931	112.76638	7	
+Gedung C Fakultas Syariah dan Hukum UIN Sunan Ampel	Unnamed Road, Surabaya	-7.32300	112.73445	7	
+Fakultas Keguruan dan Ilmu Pendidikan Gedung 1	Jl. Universitas Jember	-8.16349	113.71481	7	
+Fakultas Ilmu Pendidikan Universitas Negeri Malang	Universiras Negeri Malang, Malang Kota	-7.96256	112.61523	7	
+Fakultas Kedokteran Universitas Airlangga, Kampus A	Jalan Airlangga 4, Surabaya	-7.27072	112.75720	7	
+Fakultas Hukum uwps	Jajar Tunggal, Wiyung, Gresik	-7.29740	112.56657	7	
+Fakultas Keguruan dan Ilmu Pendidikan	Jalan Kalimantan, Jember	-8.16664	113.71536	7	
+Gedung 4 Fakultas Peternakan	Universitas Brawijaya, Jalan Veteran 10, Malang Kota	-7.95110	112.61355	7	
+Program Studi Sarjana Teknobiomedik Fakultas Sains dan Teknologi Unive	Kampus C, Mulyorejo, Surabaya	-7.26646	112.78304	7	
+Fakultas Sains dan Teknologi	Jl. Gajayana No.50, Malang Kota	-7.95081	112.60685	7	
+Fakultas Sains Dan Teknologi Universitas Airlangga	Surabaya	-7.34002	112.77874	7	
+Fakultas Syariah	Jl. Sunan Kalijaga No.15, Malang Kota	-7.95171	112.60703	7	
+Departemen Matematika, Fakultas Sains dan Teknologi, Universitas Airla	Kampus C, Mulyorejo, Surabaya	-7.26646	112.78304	7	
+Fakultas Ilmu Kesehatan Universitas Brawijaya	Gedung Keperawatan Universitas Brawijaya, Malang Kabupaten	-7.96954	112.59203	7	
+Fakultas FISIP Ubhara	Jalan A. Yani 116, Surabaya	-7.32106	112.73109	7	
+Fakultas teknik sipil unmer malang	Jl. Terusan Dieng No.48-62, Malang Kota	-7.97270	112.60896	7	
+Fakultas Ekonomi dan Bisnis Universitas Islam Malang	Jalan Mayor Jenderal MT Haryono 193, Malang	-7.93738	112.60679	7	
+Fakultas Teknobiologi Universitas Surabaya	Jl. Tenggilis Mejoyo, Surabaya	-7.32142	112.76714	7	
+Fakultas Farmasi Universitas Jember	Kalimantan St, Jember	-8.15603	113.69310	7	
+Fakultas Ilmu Kesehatan	Jl. Selomangleng No.1, Kediri Kota	-7.80945	111.97447	7	
+Fakultas Dakwah dan Komunikasi Islam IAI Syarifuddin Lumajang	Lumajang	-8.07869	113.24451	7	
+Fakultas Ilmu Kesehatan Umsida	Jl. Raya Lebo, Pilang, Sidoarjo	-7.44626	112.66445	7	
+Fakultas Hukum Islam IAIN PONOROGO	Jalan Pramuka 156, Ponorogo	-7.86298	111.49239	7	
+Fakultas Bahasa dan Sastra - Universitas Kristen Petra	Surabaya	-7.33977	112.73501	7	
+Fakultas Kesehatan Universitas Islam Jember	Jl. Tidar No.19, Jember	-8.16954	113.72546	7	
+BEM Fakultas Ekonomi dan Bisnis UPN Veteran Surabaya	Jalan Raya Kalirungkut, Surabaya	-7.32111	112.76743	6	
+Pascasarjana Fakultas Teknik	Fakultas Ilmu Administrasi Universitas Brawijaya Gedung B, J, Malang Kota	-7.94830	112.61350	6	
+Fakultas Agama Islam Universitas Muhammadiyah Malang	Gedung Kuliah Bersama, GKB) III Jl. Raya Tlogomas No.246 Lan, Malang Kota	-7.92090	112.59899	6	
+"Fakultas Teknologi Industri UPN "Veteran" Jatim"	Jalan Rungkut Madya, Surabaya	-7.33441	112.78872	6	
+PMB Fakultas Teknik Univ. Widyagama	Jalan Taman Borobudur 3, Malang	-7.93958	112.63580	6	
+Fakultas Ekonomi dan Bisnis Islam IAIQ Gresik	Jalan Raya Bungah No. 01, Bungah Gresik 61152	-7.03793	112.53374	6	
+Gedung A8 Fakultas Teknik Unesa	Jl. Ketintang Baru No.89-A, Surabaya	-7.31753	112.72629	6	
+Gazebo Fakultas Syariah & Ilmu Hukum	Jl. Mataram No.1, Jember	-8.19486	113.65670	6	
+Fakultas Teknobiologi Ubaya	Jln. raya kalirungkut, Surabaya	-7.32037	112.76275	6	
+Fakultas Ilmu Sosial dan Politik UNS	Kentingan Jl. Ir. Sutami No.36A, Surakarta	-7.55722	110.85316	6	
+Fakultas Kesehatan Masyarakat Universitas Jember	Jalan Kalimantan 37, Jember	-8.16424	113.71265	6	
+Fakultas Ekonomi Dan Bisnis Universitas Narotama	Kampus Narotama, Surabaya	-7.28820	112.77628	6	
+Fakultas Teknik UNS	Jl. Ir. Sutami No.36 A, Surakarta	-7.56187	110.85390	6	
+Basement Fakultas Ekonomi dan Bisnis Universitas Brawijaya	Jalan MT. Haryono 165, Malang Kota	-7.94377	112.61105	6	
+Gedung 1 Fakultas Ekonomi	Universitas Sebelas Maret, Surakarta	-7.55838	110.85371	6	
+Masjid Baitul Makmur Fakultas Pertanian	Universitas Negeri Sebelas Maret, Jl. Ir Sutami No.36A Fakul, Surakarta	-7.56046	110.85834	6	m
+LKBH Fakultas Syariah IAIN Ponorogo	Jalan Pramuka 156, Ponorogo	-7.86298	111.49239	6	
+Fakultas Teknik Universitas Wahidiyah	Ponpes Kedunglo, Jalan KH Wachid Hasyim, Mojoroto, Kediri Kota	-7.82651	112.00805	6	
+Fakutas Magister Teknik SipiL UNTAG	Jalan Semolowaru 45, Surabaya	-7.29800	112.76700	6	
+Fakultas Ushuluddin IAIN Kudus	Jl. Gondangmanis No.51, Kudus	-6.80092	110.88072	6	
+Fakultas Tarbiyah dan Keguruan UINSA	Jalan A Yani 117, Surabaya	-7.32154	112.73465	6	
+Fakultas Ilmu Sosial dan Ilmu Politik	Surabaya	-7.32147	112.73201	6	
+Gedung B Fakultas Teknologi Pertanian	Jl. Veteran, Malang Kota	-7.95337	112.61501	6	
+Fakultas Ekonomi Universitas Hasyim Asy'ari	Surabaya	-7.22208	112.78049	6	
+Fakdakom IAIN Kudus	Kudus	-6.80055	110.87865	6	
+Ruang Jurnal Fakultas Ilmu Tarbiyah dan Keguruan	Maulana Malik Ibrahim State Islamic University Malang, Malang Kota	-7.95148	112.60731	6	
+Fakultas Teknik Sipil dan Perencanaan	Kampus ITS Sukolilo, Surabaya	-7.28995	112.77895	6	
+Fakultas Teknik Universitas Tribhuwana Tunggadewi	Universitas Tribhuwana Tunggadewi, Malang	-7.93273	112.60023	6	
+Gedung I1 Fakultas Ilmu Sosial dan Hukum universitas negeri surabaya	Jalan ketintang wiyata, Surabaya	-7.31347	112.71498	6	
+Gedung 4 Fakultas Teknik UNS	Kampus, Surakarta	-7.56146	110.85358	6	
+Fakultas Ekonomi dan Bisnis Islam - IAIT	Jalan Desa Ngoro km.3, Jombang	-7.72485	112.27693	6	
+Fakultas Hukum Universitas Trunojoyo Madura	jl. raya telang, Bangkalan	-7.12528	112.71587	6	
+Fakultas Ilmu Pendidikan	Universitas Negeri Surabaya	-7.30170	112.74612	6	
+Fakultas Ekonomi Universitas Wahidiyah	Jl. Bandar Ngalim Jl. Bandar Kidul Gg. 1 No.4, Kediri Kota	-7.82717	112.00771	6	
+Fakultas Ushuluddin dan Filsafat	Jl. Jemur Wonosari Gg. IV No.124, Surabaya	-7.32262	112.73499	6	
+Fakultas Ilmu Sosial dan Ilmu Politik Universitas Brawijaya	Jalan Veteran, Surabaya	-7.29386	112.74013	6	
+Fakultas Tarbiyah	kraksaan, Probolinggo	-7.74892	113.44865	6	
+Fakhri Motor	Jl. Sidodadi barat No.mor 114, RT.6/RW.3, Malang Kabupaten	-8.10449	112.57447	6	
+BEM Fakultas Syari'ah IAI Tribakti	Kediri	-7.81667	112.00558	6	
+Fakultas Teknik Universitas Muhammadiyah Malang	Jalan Raya Tlogomas 246, Malang Kabupaten	-7.92136	112.59731	6	
+MTs. Miftahul Fakhirin Kembang Kuning	Sumenep	-7.01770	113.87559	6	
+Airlangga Hall Fakultas Vokasi	Jalan Srikana 57, Surabaya	-7.27383	112.75868	6	
+Al Fakhri Umroh & Haji Tour	Jl. Cendrawasih Raya No.2, Sidoarjo	-7.35022	112.75443	6	
+Fakultas Teknologi Pertanian Universitas Jember	Kpri Universitas Jember, Jalan Kalimantan 27	-8.16271	113.71910	6	
+BEM Fakultas Ilmu Komputer UNEJ	Jalan Kalimantan 37, Jember	-8.15915	113.71439	5	
+Fakultas Sastra Unair	Jl.Dharmawangsa Dalam, Surabaya	-7.27301	112.75990	5	
+Fakultas Saintek Uin Malang	Jalan Gajayana, Malang	-7.94727	112.60880	5	
+Fakultas Hukum UHT	Jalan Arief Rahman Hakim, Surabaya	-7.29317	112.79209	5	
+Fakultas Teknik UNMUH Ponorogo	Ponorogo	-7.84685	111.52415	5	
+Fakultas Ilmu Budaya Universitas Airlangga	Surabaya	-7.30101	112.74898	5	
+Mading Biru Fakultas Teknik	Jalan M T Haryono, Malang Kota	-7.94926	112.61338	5	
+Fakhruddin Yamaha Surabaya	Jalan Kenjeran 366, Surabaya	-7.29036	112.76254	5	
+Fakultas Ushuluddin Instika	Sumenep	-7.04988	113.65189	5	
+Fakultas Ekonomi dan Bisnis Islam	Jl. Ahmad Yani No.117, Surabaya	-7.32207	112.73533	5	
+fakultas ilmu sosial dan ilmu politik	Jember	-8.16689	113.71783	5	
+Fakultas Teknik Universitas Jember	Bondowoso	-8.00772	113.78143	5	
+Fakultas Kedokteran	Jl. Kalimantan Kampus Bumi Tegal Boto No.37, Jember	-8.16123	113.71848	5	
+Fakultas Hukum Universitas Sebelas Maret	Sukoharjo	-7.59333	110.85564	5	
+Fakultas FMIPA(fisika) unesa	Ketintang, Surabaya	-7.31993	112.73164	5	
+Gazebo Fakultas Pertanian UB	Jalan Veteran, Malang Kota	-7.95310	112.61036	5	
+Kampus Lapangan Fakultas Kehutanan UGM	Jalan Ahmad Yani	-7.31863	111.38427	5	
+Event & Workshop Fakultas Hukum Unair	Jl. Dharmawangsa Dalam Selatan, Airlangga, Kec. Gubeng, Kota, Surabaya	-7.27334	112.75832	5	
+Fakultas Sains dan Teknologi UYR Rembang	Jl. Raya Rembang–Pamotan KM 04 Rembang, Jawa Tengah	-6.76375	111.48744	5	
+Fakultas Dakwah dan Ilmu Komunikasi UIN Sunan Ampel Surabaya	Surabaya	-7.30787	112.78590	5	
+Unit Layanan Pengujian Fakultas Farmasi Universitas Airlangga	Surabaya	-7.27235	112.75845	5	
+Auditorium Graha BIP-IPTEKDOK Fakultas Kedokteran UNAIR	Jalan Prof. Dr. Moestopo, Surabaya	-7.24955	112.78687	5	
+Fakultas Ekonomi Unesa	Kampus ketintang, Sidoarjo	-7.36390	112.72445	5	
+BEM Fakultas Ilmu Keolahragaan Universitas Negeri Malang	Jalan Veteran 1, Malang	-7.95173	112.61240	5	
+Gedung A7 Fakultas Teknik Mesin UNESA	Ketintang, Sidoarjo	-7.36404	112.73991	5	
+Fakultas Psikologi UWP	Jalan Bukit Benowo Asri Raya 1, Surabaya	-7.24469	112.63213	5	
+Fakultas Ilmu Komunikasi	Surabaya	-7.28136	112.74446	5	
+Fakultas Pendidikan Psikologi Universitas Negeri Malang	Jalan Veteran, Malang	-7.95919	112.62020	5	
+Masjid Alumni Fakultas Teknik Universitas Sebelas Maret	Jalan Ir Sutami 36, Surakarta	-7.56402	110.85571	5	
+Fakultas Ekonomi dan Bisnis Islam IAIN Ponorogo	Jl. Puspita Jaya, Ponorogo	-7.82352	111.51176	5	
+Fakultas hukum Universitas airlangga	Ruang 301, Surabaya	-7.25998	112.67182	5	
+Kantin Fakultas Pertanian UNS	Jalan Ir. Sutami 36, Surakarta	-7.56002	110.85842	5	f
+Rayon Fakultas Dakwah dan Komunikasi Islam	Komisariat IAI Syarifuddin Lumajang	-8.12650	113.22597	5	
+Fakultas Teknik	Jalan Slamet Riyadi, Indonesia, Jember	-8.14955	113.72060	5	
+Fakultas Teknik Industri UPN Jawa Timur	Rungkut Madya, Surabaya	-7.32896	112.78297	5	
+Fakultas Hukum Islam UIN Sunan Ampel Surabaya	Surabaya	-7.34792	112.75214	5	
+Fakultas Teknologi Pertanian	Ketawanggede, Jl. Veteran, Malang Kota	-7.95238	112.61490	5	
+Unisma-Fakultas Keguruan Dan Ilmu Pendidikan	Jalan Tata Surya, Malang	-7.93612	112.60635	5	
+Fakultas Psikologi Universitas Darul 'Ulum Jombang	Jalan Merdeka, Jombang	-7.53919	112.33192	5	
+Aula fakultas MIPA	Jalan Gombong, Malang Kota	-7.96046	112.61864	5	
+G9 - Fakultas Ekonomi, Universitas Negeri Surabaya	Surabaya	-7.29463	112.72850	5	
+Fakultas Ilmu Pendidikan	PO BOX, Jl. Raya Telang No.02, Bangkalan	-7.13000	112.72401	5	
+Plang Nama Fakultas Ilmu Pendidikan	Bangkalan	-7.13000	112.72421	5	
+Fakultas farmasi Universitas Katolik Widya Mandala Surabaya	Jalan dinoyo 42-44, Surabaya	-7.28180	112.73937	5	
+Fakultas Ekonomi dan Bisnis Universitas Airlangga	Jalan Airlangga 4, Surabaya	-7.27314	112.75948	5	
+Bakso Fakhri	Jl. Jagir Wonokromo, Surabaya	-7.30339	112.74995	5	f
+Gedung A5 Fakultas Teknik Universitas Negeri Surabaya	Jalan Ketintang, Surabaya	-7.31614	112.72685	5	
+Auditorium G3 Fak. Ekonomi UNESA	Jalan Ketintang, Surabaya	-7.31021	112.72871	5	
+Fakultas Keislaman	Universitas Trunojoyo Madura, Bangkalan	-7.12861	112.72330	5	
+Fakultas Hukum Universitas Bhayangkara	Jalan Ahmad Yani 42, Surabaya	-7.30996	112.73466	5	
+Fakultas Teknik Sipil and Perencanaan	Dukuh menanggal, Surabaya	-7.34412	112.72253	5	
+Kantin Fakultas Kedokteran UNISMA	Jalan MT Haryono 193, Malang Kota	-7.94390	112.61134	5	f

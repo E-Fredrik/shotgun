@@ -1,0 +1,20 @@
+PNM Cabang Tulungagung	Jl. Pahlawan No.157, Tulungagung	-8.04145	111.91225	9	
+PNM Blitar	Jalan Kalimantan 37, Blitar	-8.10308	112.18153	9	
+PNM Mekaar Indonesia	Jalan A Yani 83, Trenggalek	-8.04478	111.71209	8	a
+PNM Mekaar Indonesia	Jl. A. Yani No.49, Krajan, Surodakan, Kec. Trenggalek	-8.04678	111.70997	8	a
+PNM Mekaar Indonesia	Jalan A Yani 83, Trenggalek	-8.04229	111.70998	8	a
+PNM Cabang Mojokerto	Jl. Joko Tole No.12, Mojokerto Kota	-7.46019	112.44146	8	a
+Pnm Cabang Kediri	Jalan Kawi Mojoroto Indah No.E1, Mojoroto, Kec. Mojoroto, Ko, Kecamatan Mojoroto	-7.80877	112.00166	7	
+Pnm Mekaar Unit Maospati Magetan	Jl. Raya Maospati - Solo, Kecamatan Maospati	-7.61291	111.46040	7	
+Pnm Mekaar Unit Bendo Magetan	Watupelen, ds. Belotan, kec. Bendo, kab. Magetan, Kecamatan Bendo	-7.65834	111.41093	7	
+Ronde Depane PNM	Jalan HOS Cokroaminoto, Kediri Kota	-7.82419	112.02638	6	f
+PNM - Purnama	Panggih palur kebonsari madiun, Magetan	-7.74892	111.45607	6	
+Klaster Lamongan PT.PNM - persero	Jalan Lamongrejo 45, Lamongan	-7.11667	112.41701	5	
+Nanang PT. PNM Persero ULAMM BUMN	Jalan KA Petung 64, Pacitan	-8.20210	111.11530	5	
+Nanang PT. PNM Persero ULAMM BUMN	Jl. KA. Buwono Keling NO. 68 Pacitan	-8.18910	111.10410	5	
+PNM mekar	Sragen	-7.44782	110.97070	5	
+PNM Ulamm	Jl. Ahmad Yani No.134, Nganjuk	-7.60023	112.10410	5	a
+PRIYO PNM	Jalan Penanggungan 44e, Kediri	-7.82108	111.99815	5	
+Pnm Mekar Kalisat	Jl. MH. Thamrin No.16, Jember	-8.12994	113.82186	5	a
+PT PNM Mekaar	Jl. Lawu Raya, Ngawi	-7.41449	111.43726	5	
+PNM ULaMM PSPD	No Jl. RA. Kartini No.40, Pasuruan	-7.65775	112.69653	5	a

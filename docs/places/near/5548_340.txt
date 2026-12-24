@@ -1,0 +1,9 @@
+Kha Cell	Jl. Tompe Jajar, Kudus	-6.80455	110.96535	8	
+Warung Mas Aqyn	Jl. Tompe Jajar, Kudus	-6.80523	110.96529	8	c
+Makam Mbah Ki Ageng Ngereng	Makam Mbah Ki Ageng Ngereng, Pati	-6.80670	110.97983	6	
+Kali Plumbungan	Kudus	-6.81520	110.96069	6	
+Jni_Jamur_Jamkid	Desa jambean kidul rt 07 rw 04 Gg melati, margorejo, Pati	-6.80769	110.97472	5	f
+Masjid Rohmatul Muttaqin	Kudus	-6.80651	110.97137	5	m
+Madu Gajah Terbang	Kudus	-6.80597	110.96702	4	
+Pemakaman Muslim Dusun Tompe-Jajar	Kudus	-6.80129	110.96549	3	
+RA Karmaini	Desa Gondoharum Rt 3 Rw 1 Kecamatan Jekulo, Kudus	-6.80397	110.96436	3	

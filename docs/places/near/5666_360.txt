@@ -1,0 +1,22 @@
+Pasar Camplong	Jalan Raya Camplong Sampang	-7.21289	113.32953	9	f
+Alfamart	Jalan Raya Camplong, Pesisir Barat, Dharma Camplong, Sampang	-7.21345	113.33345	9	s
+Masjid Nurul Yaqin	Jl. Proyek, Sampang	-7.21339	113.32773	8	m
+SMA Al-Arifin	Jl. Langgar Sari, Sampang	-7.21106	113.33451	8	
+Pasar Camplong	Jalan Raya Camplong Sampang	-7.21324	113.32838	8	f
+Teknik Listrik Industri	Jalan Raya Camplong km.4, Sampang	-7.21309	113.33221	8	
+Masjid Sabilul Muttaqien Camplong Sampang Madura East Java	Pesisir Camplong, Sampang	-7.21361	113.33133	7	m
+Toko Madura ONGGHUSae	Jl. Raya Camplong, Sampang	-7.21283	113.33076	7	s
+Kali Pateman	Sampang	-7.21257	113.32629	7	
+Kantor Kecamatan Camplong	Jl. Raya Camplong, Sampang	-7.21537	113.32235	7	
+Hotel Wisata Camplong	Pesisir Barat Dharma Camplong Camplong, Sampang	-7.21380	113.32949	6	
+Dapur ladziedza	Ambat Tlanakan, Pamekasan, Indonesia	-7.21404	113.33620	5	
+SMPN 1 Camplong Sampang	Tlanakan	-7.21438	113.33910	5	
+Polsek Camplong	Jl. Raya Camplong, Sampang	-7.21366	113.32496	5	
+Camplong Hotel	Jalan Raya Camplong 157, Sampang	-7.21308	113.33334	5	
+Al Ittihad Al Islami Camplong Boarding School	Jl. Raya Camplong No.15, Sampang	-7.21286	113.33121	5	
+Smp Nurul Falah	Sampang	-7.20446	113.33447	4	
+Cemplong Beach Cottages	Jalan Raya Camplong 157, Sampang	-7.21308	113.33334	4	
+Warung Nasi Kobel Nyai Sum	Sampang	-7.21274	113.32914	4	f
+SDN Dharma Camplong 1 and 5	Sampang	-7.21288	113.33061	3	
+Toko Madinah	Home, Jl. Raya Camplong No.15, Sampang	-7.21288	113.33122	3	f
+Warung Nasi Kobel Bu Amina	Sampang	-7.21484	113.32300	3	f

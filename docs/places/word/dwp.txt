@@ -1,0 +1,20 @@
+TK DWP Seduri	Desa, RT.4/RW.2, Sidoarjo	-7.41479	112.51707	8	
+Tk Pertiwi Dwp Setda Trenggalek	Jalan KH Hasyim Ashari 2, Trenggalek	-8.04960	111.71220	8	
+TK DWP Ponokawan	Jl. Raya Ponokawan No.1, Sidoarjo	-7.39170	112.60226	8	
+TK DWP Tenggulunan	Jalan Raya Tenggulunan 14, Sidoarjo	-7.46950	112.70779	8	
+Dwp Kota Surabaya	Jalan Kalibokor Selatan 2, Surabaya	-7.28761	112.75025	7	
+TK Dwp Gelam	Jl. Raya Gelam No.1, Sidoarjo	-7.48748	112.71226	7	
+Tk Dwp Betro	Jl. Makmur No.10, Sidoarjo	-7.38780	112.76013	7	
+TK DWP Dahanrejo	Jl. KH Syafi'i IV, Gresik	-7.15809	112.59277	7	
+Paud & Tk Dwp Kedungturi	Sidoarjo	-7.35893	112.69636	7	
+Tk Dwp Sidowungu	Jl.Raya SIDOWUNGU, Gresik	-7.29051	112.61354	7	
+Tk Dwp Waru	Jl Jend.S.Parman IV A Waru, Sidoarjo	-7.36069	112.72635	7	
+Dwp Kota Surabaya	Jalan Kalibokor Selatan 2, Surabaya	-7.28727	112.75500	7	
+TK DWP Cangkir	Jalan Raya Cangkir 186, Gresik	-7.36040	112.64471	6	
+TPA KB TK DWP Setda Kota Surabaya	Jalan Kebon Sari 1, Surabaya	-7.29760	112.74300	6	
+Tk Dwp Pranti	Desa Pranti Menganti Gresik	-7.28820	112.53887	6	
+TK DWP Gulomantung	Jalan Mayjend Sungkon XIV / 2, Gresik	-7.18972	112.63585	5	
+Tk Dwp Indro	Jalan Kapten Darmo Sugondo 12, Gresik	-7.18956	112.65633	5	
+TK Dwp Sooko	Ponorogo	-7.90997	111.66135	5	
+TK Dwp Panggreh	Sidoarjo	-7.56055	112.72376	5	
+TK Dwp Kemasan	Jalan Raya Kemasan, Sidoarjo	-7.40018	112.59151	5	

@@ -1,0 +1,14 @@
+EDC TV Tulungagung	Jalan Mayor Sujadi 101, Tulungagung	-8.07457	111.91230	9	h
+Klinik Mata EDC Mojoagung	Jl. Raya Veteran No.437, Jombang	-7.56893	112.35642	9	h
+Klinik Mata EDC Trenggalek	Jl. Setyabudi No.28 RT/RW 04/02, Trenggalek	-8.05504	111.70420	9	h
+EDC TV Mojokerto	Ruko Royal RG 6 Jl Airlangga no 55, Mojokerto Kabupaten	-7.51838	112.55645	9	h
+Klinik Mata EDC Magetan	Magetan	-7.65527	111.32580	9	h
+EDC TV Mojokerto	Jalan Airlangga 55, Mojokerto Kabupaten	-7.52149	112.55721	9	h
+Klinik Mata EDC Warujayeng Nganjuk	Jalan Ahmad Yani Warujayeng Tanjunganom, Nganjuk	-7.61998	112.02023	9	h
+EDC TV Sidoarjo	Jalan Kalijaten I 6, Sidoarjo	-7.35074	112.69205	9	h
+EDC TV Madura	jl. Bhayangkara M. Hosen no. 29 Pejagan Bangkalan	-7.02152	112.75212	9	h
+Klinik Mata EDC	Jl. Mayor Sujadi No.101, Tulungagung	-8.07417	111.91029	9	h
+Klinik Mata EDC Warujayeng Nganjuk	Jalan Ahmad Yani Warujayeng Tanjunganom, Nganjuk	-7.63318	112.01785	8	h
+Klinik Mata EDC Sepanjang	Ruko Sepanjang Town House, Jl. Raya Kalijaten, Sidoarjo	-7.35075	112.69202	7	h
+EDC TV Pasuruan	Ruko Ahmad Yani Center, Pasuruan	-7.59768	112.77954	6	h
+EDC Bondowoso	Jl. Diponegoro, Bondowoso	-7.90177	113.80485	5	

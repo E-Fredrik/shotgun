@@ -1,0 +1,34 @@
+Alfamart	Jl. Raya Pelabuhan, Sumenep	-7.05481	113.93980	9	s
+Taman RSI Garam Kalianget	Jalan Raya, Sumenep	-7.04719	113.93005	9	h
+Bank BRI	Jl. Raya Pelabuhan, Sumenep	-7.05475	113.93967	9	a
+PAUD Kumarajaya	Jl. Sultan Agung, Sumenep	-7.05287	113.93774	9	
+Masjid Al Ikhlas	Jl. Raden Panji Bustami, Sumenep	-7.05263	113.93706	9	m
+Kantor Kesehatan Pelabuhan Kelas I Wilker Kalianget	Jl. Brawijaya No.23, Sumenep	-7.04894	113.93377	9	
+Riyan Cell Kalianget	"Jl. Khairul Bustami Waji, RT.03/RW.03", Sumenep	-7.04051	113.92706	8	f
+PT. Garam (Persero)	Jl. Raya Kalianget, Sumenep	-7.05232	113.93605	8	
+Cahaya Cell	Jl. Kamal - Kalianget No.118, Sumenep	-7.04470	113.92469	8	
+Masjid Babussalam	Jalan Raya Kalianget, Sumenep	-7.04189	113.92117	8	m
+Internet patah hati	Kalianget barat	-7.04624	113.93395	8	c
+Ud. Akor Keramik	Jl. Raya Kalianget, Sumenep	-7.04525	113.92710	8	
+BMKG Kalianget Madura	Jalan Raya Kalianget Barat, Sumenep	-7.04369	113.92313	8	
+Pos SAR Sumenep	Jl. Raya Pelabuhan, Sumenep	-7.05453	113.93930	8	
+SD Negeri 04 Kalianget Barat	Jalan Raya Kalianget Barat, Sumenep	-7.04681	113.93021	8	
+Suara Demokrasi	XW3G+WRC Kalianget Bar., Kabupaten Sumenep, Jawa Timur	-7.04507	113.92704	8	
+Rumah Sakit Islam Kalianget	Jl. Raya Kalianget No.10, Sumenep	-7.04708	113.92996	8	h
+Bank Rakyat Indonesia	Jalan Raya Pelabuhan, Sumenep	-7.05422	113.93916	7	a
+UD Akor	Jl. Raya Kalianget, Sumenep	-7.04775	113.93057	7	
+Bintang Plastik Sumenep	Sumenep	-7.05449	113.93929	7	
+Pantai Batu Kurung	Sumenep, jawa timur, indonesia	-7.04717	113.93017	7	
+Gedung Rakyat	Sumenep	-7.05372	113.93781	7	
+Pantai Batu Kurung	Sumenep, jawa timur, indonesia	-7.05497	113.93961	7	
+Lapangan Tenis PT Garam	Jl. Raden Panji Bustami, Sumenep	-7.05320	113.93555	7	
+Syaroh Makeup Sumenep	Jalan Raya Kalianget 1, Sumenep	-7.04700	113.92995	6	
+Bank Jatim	Jl. Raya Pelabuhan, Sumenep	-7.05459	113.93913	6	a
+Times Madura	Kalianget Tim., Kalianget, Kabupaten Sumenep, Jawa Timur 694	-7.04625	113.93369	6	
+Kalsot Kokot Kalianget Timur	Jl. KH. Sujiono Waji Gg. Ps, Sumenep	-7.04940	113.93577	6	f
+Kebab Sumayyah	Sumenep	-7.05496	113.93963	6	f
+Gpib Pancaran Kasih (Gereja Kristen)	Sumenep	-7.05169	113.93909	5	m
+Gedung Rakyat PT. Garam	Sumenep	-7.05393	113.93774	4	
+FY Canary B.F	RUMAH DINAS PT GARAM, Jl. Raya Pelabuhan No.5, Sumenep	-7.05486	113.93948	3	
+UD Sukma	Cakra Ningrat, RT. 03 RW. 02, Kalianget Timur, Sumenep	-7.04325	113.92242	3	
+Perusahaan Umum Bulog	Jalan Raya By Pass 52, Sumenep	-7.05040	113.93370	3	f

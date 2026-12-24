@@ -1,0 +1,33 @@
+Indomaret Tarik (F1FY)	Jl. Raya Tarik No.5, RT.16/RW.04, Sidoarjo	-7.45878	112.51579	9	s
+Bakso Juglang	Jalan Raya Singogalih 6, Sidoarjo	-7.45839	112.51447	9	f
+RA al Hidayah 2	Jalan Raya Tarik, Sidoarjo	-7.45847	112.51669	8	
+Sego Kucing	Jl. Raya Singogalih, Sidoarjo	-7.45739	112.50648	8	f
+Faradila Tas Grosir	Jalan Raya Tarik 08, Sidoarjo	-7.45669	112.51475	8	
+SDN Tarik 1	Jl. Raya Tarik No.234, Sidoarjo	-7.45999	112.51640	8	
+Kantor Pos Tarik	Jl. Raya Tarik RT.06/04, Sidoarjo	-7.45421	112.51847	8	
+Toko Tiga Saudara	Jl. Raya Tarik No.1, Sidoarjo	-7.45951	112.51643	8	
+Warkop Royo Royo	Dpn koramil, Jl. Raya Tarik, Sidoarjo	-7.45205	112.51952	8	c
+Kantor Kecamatan Tarik	Jl. Raya Tarik No.1, Sidoarjo	-7.45291	112.51917	8	
+Kopisahyo	Sidoarjo	-7.45675	112.51670	8	
+Larisyaa Salon & Seblak Tarik.sidoarjo	jln.Raya Tempuran ,utara BRI unit Tarik, Sidoarjo	-7.45663	112.51745	8	
+Galea Skincare 2	Jl. Raya Singogalih, RT.06/RW.03, Sidoarjo	-7.45814	112.50946	8	
+Pitstop Coffee	Jl Tarik Lor 16, Kecamatan Tarik	-7.45768	112.51691	7	c
+Warkop Tarik -Warunge Gouk	Jalan Raya Tarik 16, Sidoarjo	-7.45739	112.51717	7	c
+Gotech Q Elektronik	Jl raya, Sidoarjo	-7.45125	112.51981	7	
+Masjid Thoriqul Jannah	Sidoarjo	-7.45961	112.51620	6	m
+Balai Desa Balongmacekan	Balong Macekan, Sidoarjo	-7.45149	112.51212	6	
+Warkop gok pon	Sidoarjo	-7.44084	112.51921	6	c
+Tirta Sejahtera Singogalih	Jalan Raya Singogalih 12, Sidoarjo	-7.45733	112.50571	6	f
+Hot Coffee Spesial Kopi Arab & Juice free WIFI	Jalan raya Singogalih, Sidoarjo	-7.45871	112.51482	5	c
+Cuci Motor Cak Teguh	Sidoarjo	-7.45610	112.51773	5	g
+Tempuran kec tarik	Sidoarjo	-7.45879	112.51965	5	f
+Warung Sate Mak Toyal	Jl. Raya Tarik, Sidoarjo	-7.45960	112.51649	5	f
+Kantor Desa Tarik	Sidoarjo	-7.45846	112.51666	5	
+Hot Coffee Spesial Kopi Arab & Juice free WIFI	Jalan raya Singogalih, Sidoarjo	-7.45651	112.50374	5	c
+Stasiun Tarik	Jl. Desa Mergosari, Sidoarjo	-7.45922	112.51878	5	
+Kantor MWC NU Tarik	Sidoarjo	-7.45095	112.51957	5	
+Kolam Pancing Cak Jamil	Sidoarjo	-7.45917	112.51255	4	
+Wisma Baga Warung Makan	Sidoarjo	-7.45914	112.51820	4	f
+MI Balongmacekan	Sidoarjo	-7.44841	112.50289	4	
+Produk Tape Mindu	rt 5 rw 2, Sidoarjo	-7.44240	112.50694	4	
+Warung Cak Ron	Jl. Balonggabus, Sidoarjo	-7.45284	112.51875	3	f

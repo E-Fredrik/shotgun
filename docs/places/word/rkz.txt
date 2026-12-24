@@ -1,0 +1,11 @@
+Rumah Sakit - RKZ Surabaya	Jalan Diponegoro 51, Surabaya	-7.28250	112.73235	9	h
+RKZ Malang	Nusakambangan, Malang	-7.98684	112.62489	9	h
+Fisioterapi Stikes RKZ	Jalan Jambi 20, Surabaya	-7.29287	112.73454	9	
+Klinik Spesialis Mata Rkz	Jalan Kutai 39, Surabaya	-7.29169	112.73429	7	h
+Poliklinik RSK St. Vincentius a Paulo (RKZ)	Jl. Ciliwung No. 22, Surabaya	-7.29237	112.73648	7	h
+RS Katolik St. Vincentius A Paulo (RKZ)	Jl. Diponegoro No. 51, Surabaya	-7.29133	112.73609	7	h
+Klinik Pratama RKZ	Jl.Karah No. 200, Surabaya	-7.31123	112.71437	7	h
+Bkia RKZ	Jalan Ciliwung, Surabaya	-7.29266	112.73611	6	h
+Klinik Pratama RKZ	Jalan Karah 200, Surabaya	-7.30944	112.71371	6	h
+Stikes RKZ Jalan jambi surabaya	Surabaya	-7.29369	112.73273	6	
+Ruang tunggu poli klinik rkz	Jalan ciliwung, Surabaya	-7.29832	112.66000	5	h

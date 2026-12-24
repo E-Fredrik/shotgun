@@ -1,0 +1,827 @@
+Superindo Citraland	⛉ Jalan Telaga Utama D1 No.31-32, Surabaya	-7.29135	112.64812	9	f
+Super Indo Wahid Hasyim	Jl. KH. Wahid Hasyim No.3, Jombang	-7.53912	112.23833	9	f
+Super Indo Langsep	Jl. Raya Langsep No.3, Malang Kota	-7.97433	112.61304	9	f
+Super Indo MERR	Jl. Dr. Ir. H. Soekarno No.351, Surabaya	-7.31430	112.78102	9	f
+Super Indo Arief Rahman Hakim	Arief Rahman Hakim No.169 - 171, Surabaya	-7.29004	112.78770	9	f
+Super Indo	Jl. Jenggolo No.27 - 29, Sidoarjo	-7.44071	112.72024	9	f
+Reny Supermarket	Jl. Bratang Gede No.132-134, Surabaya	-7.29865	112.75529	9	f
+Superindo Sulfat Malang	Jalan Sulfat Agung X 5, Malang Kota	-7.95886	112.64718	9	f
+Super Indo Kenjeran	Pertokoan Kenjeran Indah, Jl. Kenjeran No.564 - 572, Surabaya	-7.25223	112.79167	9	f
+Super Indo	Jl. Raya Rungkut Mapan, Surabaya	-7.33167	112.77502	9	f
+Superindo Puri Surya Jaya	Jl. Raya Gedangan, Sidoarjo	-7.39563	112.72974	9	f
+Super Indo Singosari	Jl. Raya Singosari Kel, RT.003/RW.009, Malang Kabupaten	-7.90170	112.66268	9	f
+Super Indo	Jl. Mayjen HR. Muhammad No.111, Surabaya	-7.28438	112.69146	9	f
+Superindo	Jl. Raya Mastrip No.4, Surabaya	-7.32819	112.70812	9	f
+Super Indo	Jalan Raya Mulyosari Blok AA 1, Surabaya	-7.26640	112.79636	9	f
+Bravo Supermarket Cepu	Cepu-Randublatung, Tambakromo, Cepu, Blora	-7.15463	111.57972	9	f
+Super Indo Jemur Sari Surabaya	Jl. Raya Jemursari Utara I No.170, Surabaya	-7.31953	112.74882	9	f
+Superindo Wadung Asri	Jl. Raya Wadung Asri No.76, Sidoarjo	-7.34758	112.76751	9	f
+Super Indo	Jl. Sukarno Hatta No.S-104, Surabaya	-7.28068	112.78156	9	f
+Superindo Tlogomas	Jalan Tlogomas 1, Malang	-7.93443	112.60484	9	f
+Super Indo Sukun	Jl. Kebonsari No.45, Malang Kota	-8.01412	112.62054	9	f
+Superindo	Jl. Manukan Tama, Surabaya	-7.26290	112.66748	9	f
+Superindo	Plaza Surabaya, Jl. Pemuda No.31-34	-7.26501	112.74842	9	f
+Super Indo	Jl. Nginden Semolo No.98, Surabaya	-7.30030	112.77142	9	f
+Super TOP Swalayan Kota Pare	Jl. Cokroaminoto No.41, Kediri Kabupaten	-7.75421	112.19837	9	
+Super Indo Satelit	Jl. Raya Satelit Utara, Tanjungsari, Kec. Sukomanunggal, Surabaya	-7.26458	112.69080	9	c
+Depo Griyo Langgeng Supermarket	Jl. Letkol Slamet Wardoyo No.17, Lumajang	-8.13504	113.21189	9	
+Superindo	Jl. Raya Tropodo No.57, Sidoarjo	-7.35935	112.76431	9	f
+Super Indo	Sidoarjo	-7.44921	112.71063	9	f
+The Gourmet Supermarket	galaxy mall 3, Surabaya	-7.27266	112.74645	9	f
+The Gourmet Supermarket	galaxy mall 3, Surabaya	-7.26849	112.78400	9	f
+ABC Supermarkets & Wholesale	Jl. Jokotole, Pamekasan	-7.16211	113.49157	9	
+DOSS Superstore Surabaya	Jl. Mayjen HR. Muhammad No.374, RT.001/RW.001, Surabaya	-7.28495	112.69556	9	
+Bebi Super Sidoarjo	Jl. Rawan Bligo, Sidoarjo	-7.47565	112.72623	9	
+KDS Department Store & Supermarket	Jalan Dr. Sutomo 55, Probolinggo	-7.74953	113.21748	9	
+Bonnet Supermarket	Jl. Manyar Kertoarjo V No.62, Surabaya	-7.27894	112.76538	9	f
+Super Indo	Jl. Dharma Husada No. 191 Surabaya	-7.26755	112.77151	9	f
+Hero Supermarket	Komplek Taman Pinang Blok A1 No. 1-6, Jalan Pahlawan, Sidoarjo	-7.44943	112.70489	9	f
+Bravo Supermarket	Jl. Pemuda Timur No.37 - 39, Bojonegoro	-7.15349	111.89487	9	f
+Roxy Supermaket	Jalan Jenderal Ahmad Yani 21, Banyuwangi	-8.21819	114.36956	9	f
+Toko Supermart	Jl. Pare-Wates, Kediri Kabupaten	-7.84855	112.17322	9	f
+Hokky Supermarket	Jl. Raya Darmo Harapan, Surabaya	-7.27185	112.69015	9	f
+Hotel Super Capital O 217 A1	Hotel near Gudetama Ball Pool, RW.1km Jl. Raya Lontar No.1, Surabaya	-7.29052	112.67247	9	
+Samudra Supermarket	Jl. Diponegoro No.33, Tuban	-6.89159	112.04985	9	
+Bilka Supermarket	Ngagel Jaya Selatan St No.103, Surabaya	-7.29344	112.75622	9	f
+PT. Bali Oxygen Supply	Jl. Panji Sakti, Banjar Taman, Batuagung, Jembrana - Bali	-8.35543	114.64217	9	
+Vionata Supermarket	Jl. Jenderal Ahmad Yani No.37A, Banyuwangi	-8.22075	114.36873	9	f
+SMAK MR Supra	Jl. Panglima Sudirman No.64, Pasuruan	-7.65300	112.89935	9	
+Supermarket fiber optik	Jl. Margo Rukun XII No.2 B No.2 B, Surabaya	-7.25274	112.72444	9	f
+Canary Rak Supermarket	Jl. Peltu Sujono No.2B, Malang Kota	-7.99313	112.63121	9	f
+English 1 Jember WR Supratman	Jalan WR Supratman 64, Jember	-8.17673	113.70104	9	
+Superheru Snack Factory	Jl. Anggrek 4 No.2A, RT.08/RW.3, Malang Kabupaten	-7.95171	112.69136	9	f
+Mr. Suprek	Jalan Raya Tenggilis Mejoyo 13, Surabaya	-7.31641	112.76472	9	f
+Super Onyx	Jl. Raya Sengkaling No.560 A, Malang Kabupaten	-7.91197	112.58338	9	
+SDN Supiturang 01	Jl. Ampera No.12 A, Lumajang	-8.18503	112.99422	9	
+Sup Buntut Bu Ugi Tawangmangu	Jalan Lawu Tawangmangu, Karanganyar	-7.66345	111.14028	9	f
+Super Indo	Jl. HOS Cokroaminoto, Kel. Pandean, Kec. Taman, Madiun, Jawa	-7.63424	111.51919	9	f
+Super OYO 2771 D'Soetta	Ruko Puncak Borobudur Megah, 3, Jl. Soekarno Hatta No.3, Malang	-7.93922	112.62523	9	
+Amanu Group Supplier Telur	JALAN RAYA SUKARNO HATTA No.39, Blitar	-8.12734	112.23557	9	
+Superstar Foto Copy Ondomohen	Jl. Walikota Mustajab No.27, Surabaya	-7.25999	112.74464	9	
+Novi Nasi Goreng Super Lezat	Jl. Wilis Rt003Rw001, Nganjuk	-7.61052	111.86795	9	f
+Supri bengkel official	pokoh wonoboyo wongiri kota wonogiri	-7.81468	110.93687	9	
+Lurah Basman - Warung kopi & Spesialis Tembakau Tambeng Super	Jl. Polowijen II, No. 400, Polowijen, Kec.Blimbing, Kota Malang	-7.92641	112.64252	9	
+Jamur Super Pak Aris	Bligo, karanganyar / prayan rt 2/6, karangrejo, kerjo, karan	-7.54058	111.06133	9	
+KDS Department Store & Supermarket	Jalan Dr. Sutomo 55, Probolinggo	-7.75693	113.21149	9	
+PT Mulya Husada Jaya - Hospital & General Supplier	Jl. Raya Kendangsari No.10, Surabaya	-7.32819	112.74493	9	
+Aster Salon Supplier	Jalan KH Zainul Arifin 57, Malang	-7.98316	112.63408	9	
+DELTA Superstore Kraksaan	PB SUDIRMAN 199B KRAKSAAN, Probolinggo	-7.76048	113.42333	9	s
+Super Bakso	Jl. MT Haryono No.29, Madiun	-7.63442	111.53297	9	f
+Supplier Bubuk Minuman Gresik	PERUM GKB, Jl. Kalimantan No.56, Gresik	-7.13945	112.61669	9	
+The Gourmet Supermarket	galaxy mall 3, Surabaya	-7.26762	112.80360	9	f
+DC Superindo Mojokerto	Jalan Raya Surabaya Madiun, Mojokerto Kota	-7.46597	112.45898	9	
+EIGER Adventure Store Jaksa Agung Suprapto Ngawi	Jl. Jaksa Agung Suprapto No.35, Ngawi	-7.40099	111.44653	9	
+Papaya Supermarket	Jalan Raya Margorejo Indah 146, Surabaya	-7.31853	112.74513	9	f
+Bagoes General Supplier Sidoarjo	Toko Sembako Bu Nur Desa Medalem rt 03 rw 01 Depan Puskesmas, Sidoarjo	-7.46906	112.65982	9	
+Super Indo	Jl. RA. Basuni, Desa Sooko, Kec. Sooko, Kab. Mojokerto, Jawa	-7.48678	112.42661	9	f
+Super Indo	Jl. Bringin Kulon Desa Bringinbenda, Kec. Taman - Sidoarjo	-7.37244	112.65076	9	f
+Super Indo	Jl. Ahmad Yani no. 2A, Kel. Blimbing, Kec. Blimbing, Malang,	-7.94441	112.64131	9	f
+Super Indo	Jl. Bhayangkara 33-35 Kel. Sentanan, Kec. Magersari Kotamady	-7.47152	112.43372	9	f
+Super Indo	Jl. Teuku Umar No. 20, Kel. Kadipaten, Kec. Bojonegoro, Kab.	-7.15227	111.89004	9	f
+Super Indo	Jl. Bendungan Sutami No.4, Kel. Sumbersari, Kec. Lowokwaru, 	-7.96344	112.61357	9	f
+Super Indo	Jl. Raya Waru, no. 02, Kel. Waru, Kec. Waru, Kab. Sidoarjo, 	-7.36667	112.72778	9	f
+Super Indo	Jl. Bukit Palma Blok G no. 1, Citraland Utara, Kel. Babat Je	-7.25360	112.63042	9	f
+Super Indo	Jl. Dr. Wahidin SH, No.26, Kebomas, Ngipik, Kec. Gresik - Ka	-7.16302	112.63074	9	f
+Super Indo	Jl. Kalimantan no. 193, Kel. Yosowilangun, Kec. Manyar, Kab.	-7.14691	112.61409	9	f
+Super Indo	Jl. Menganti No. 479, Kel. Babatan, Kec. Wiyung, Surabaya	-7.31060	112.67924	9	f
+Super Indo	Jl. Hasanudin no. 24, Kel. Dandangan, Kec. Kota Kediri, Kedi	-7.81235	112.01665	9	f
+Supermarket Mobil Bekas DTC	Showroom RR AUTO Surabaya, Darmo Trade Center, Jl. Jagir Won	-7.30202	112.73872	9	
+Bravo Supermarket	Jl. Basuki Rachmad No.64, Tuban	-6.89959	112.06319	9	s
+Pangsit Mie Bandung Super	PAkuwon Trade Center, Lt. 3 #E747, Surabaya	-7.29042	112.67496	9	f
+Vionata Supermarket	Jalan A Yani 15, Banyuwangi	-8.44067	114.17890	9	f
+Super Bimbel AEC	Sragen	-7.33549	110.86355	9	
+Kumon Supriyadi Kertosono	Jl. Supriadi No.24A, RT.002/RW.001, Nganjuk	-7.59141	112.10796	9	
+Galaxy Super Store	Jl. Kartini No.35, Bojonegoro	-7.14980	111.88375	9	
+Warung Super Madura Pak Sabar	Jalan Mayjen D.I. Panjaitan, Malang	-7.96195	112.62583	9	f
+Super Shop and Drive Soekarno Hatta	Jl. Soekarno Hatta No.A6, Malang	-7.94377	112.62000	9	
+SuperSkin Clinic Jember	Jl. HOS Cokroaminoto No.8, Jember	-8.17445	113.69371	9	
+SuperSkin Clinic Bojonegoro	Jl. Kartini No.14, Bojonegoro	-7.15045	111.88395	9	
+PT. Suparma Tbk	Jl. Raya Mastrip No.856, Surabaya	-7.34977	112.67345	9	
+Sinar Makmur Supermarket TGP Branch	Jalan Tentara Genie Pelajar 10, Bojonegoro	-8.10181	112.16605	9	f
+Lokanimal Veterinary and Pet Supplies	Ruko Graha Safira A3, Jl. Pramuka, Sukoharjo	-7.59552	110.85078	9	
+Super Cell Sumenep(jual beli hp baru dan bekas bergaransi)	Gg. I No.11, Sumenep	-7.00545	113.85354	9	
+Warung Mbak Supi	Jl. Raya Lidah Wetan No.19, Surabaya	-7.30689	112.66568	9	f
+Super Sambal Blora	Jl. Reksodiputro No.51, Blora	-6.97471	111.41377	9	f
+Super Seblak Jumjum	Jl. Sumbawa No.15, Kediri Kabupaten	-7.77504	112.18341	9	f
+NTN Battery and Oil Supply	Gemblongan 25-27, Surabaya	-7.25480	112.73666	9	
+Suplier Daster Jombang	GERDU LAUT, SIDOWAREK, NGORO, Jombang	-7.64526	112.23973	9	
+HW Ambyar Superclub Surabaya	Jalan Basuki Rahmat 25a, Surabaya	-7.26769	112.74184	9	
+Superdigna	Jalan Raya Solo - Tawangmangu 5, Karanganyar	-7.57951	110.90054	9	
+Hero Supermarket	Kedungdoro Tegalsari, Surabaya	-7.26319	112.74090	9	f
+Roti Bakar Super Premium	Jl. Adi Sucipto No.36, Banyuwangi	-8.22978	114.36380	9	f
+SuperSkin Clinic Rungkut	Jl. Raya Rungkut Kindul No.21, Surabaya	-7.32887	112.76883	9	
+Bakso Solo Super	Jalan Raya Puncak Indah Lontar 2, Surabaya	-7.29114	112.67347	9	f
+Panggung Sport Toys & Supers	Jl. Diponegoro No.4A, Ngawi	-7.39781	111.44732	9	
+Supresso Coffee Gallery	Pakuwon Square AK-1/37, Surabaya	-7.29335	112.67540	9	c
+Super Laundry Juanda	Raya, Jl. Raya By pass Bandara Juanda No.35, Sidoarjo	-7.37504	112.75797	9	
+Alfamidi Super Nusa Indah	Jl. Raya Sragen - Solo No.km 7, Karanganyar	-7.55905	110.88236	9	s
+Ayam Geprek Mr. Suprek	Jl. Dharmawangsa No.119, Surabaya	-7.28005	112.75600	9	f
+DusPak Packaging Paperbag Supplier	Raya, Jl. Raya Medokan Sawah No.47 - 49, Surabaya	-7.33286	112.79823	9	
+Ayam Geprek Mr Suprek Dukuh Kupang	Jl. Raya Dukuh Kupang No.27, RT.008/RW.013, Surabaya	-7.28068	112.71706	9	f
+Corbin Super Lemper	Jl. Ranumenggalan No.28, Madiun	-7.63505	111.53351	9	f
+Wiraraja Supermarket Pusat Oleh Oleh Lumajang	Lumajang	-8.09846	113.23402	9	f
+SuperSkin Clinic Rembang	Jl. Pemuda No.15, Rembang	-6.71226	111.34242	9	
+Universitas W R Supratman	Arief Rahman Hakim No.14, Surabaya	-7.28971	112.78418	9	
+Barbar Chinese Food Super	Jalan Veteran 137, Blitar Kota	-8.10558	112.16769	9	f
+Remaja Motor Pak Supi'i	Dsn Mlaten Ds Gadingmangu Kec Perak, Jombang	-7.57475	112.16412	9	
+Bakso Super Pacitan Pak Mino	Jl. Gatot Subroto No.15, RT.03/RW.01, Pacitan	-8.19631	111.10608	9	f
+Prima Food & Bakery Supplier	Jl. Kyai Tamin No.60, Malang Kota	-7.98821	112.63214	9	f
+Bravo Supermarket Tulungagung	Jl. Mayor Sujadi No.9, Tulungagung	-8.07674	111.91692	9	s
+Depot Supo Cafe and Resto	Jl. Arumdalu No.54, Batu	-7.86225	112.49651	9	f
+Pelangi Supermarket	Ruko Taman Gapura, Jl. Sentra Taman Gapura No.20 Blok F No.1, Surabaya	-7.28895	112.65519	9	f
+Superindo Menganti	Jl. Raya Menganti Babatan, Surabaya	-7.31054	112.67928	9	f
+Suplier Grosir Ecer Nayla Busana Shop	Jalan Patimura 235, Sidoarjo	-7.35833	112.68171	9	
+Jl jaksa agung suprapto	Jl. Jaksa Agung Suprapto, Kediri Kota	-7.80791	112.00454	9	f
+W Superclub Surabaya	Jalan Mayjend Jonosewojo 43, Surabaya	-7.28561	112.68085	9	
+Kumon Suprapto	Jl. Jaksa Agung Suprapto, Bangkalan	-7.02519	112.74972	9	
+Indonesian Super Guide	Jalan Munif 3, Batu	-7.87162	112.52697	9	
+AICIRO Apollo Supermall	Apollo Super Mall, Jl. Pangeran Diponegoro No.96 No. 3, Tulungagung	-8.06836	111.90147	9	f
+Rumah Sunat Superbot Madiun	Komplek ruko Suncity, Jl. S. Parman No.8 Blk B, Madiun	-7.62187	111.53395	9	
+Kraton Superblock Krian	Jalan Bypass Krian 32, Sidoarjo	-7.39566	112.58472	9	
+Super Eye Optic	JL. Diponegoro, Tulungagung, Karangwaru, 66217	-8.06753	111.90101	9	
+warung kopitan cak supri	Jl. Raya Wonorejo No.5, Pasuruan	-7.69982	112.83936	9	f
+Supresso Coffee Bar	Lenmarc, GF, Surabaya	-7.28566	112.68086	9	c
+Super Donat Ratna Roti	Jl. KHR Abdul Fattah, Tulungagung	-8.05331	111.88778	9	c
+Jayanata Supermal	Jalan Raya Puncak Indah Lontar, Surabaya	-7.28972	112.67586	9	
+Iqos Superindo Nginden Semolo	Nginden semolo 98, nginden jangkungan, sukolilo, Kec. Sukoli, Surabaya	-7.30027	112.77152	9	f
+Bakso Super	Jalan Veteran, Lumajang	-8.11976	113.22678	9	f
+Supplier Bata Merah Pres	Jln.Gondang Rt 03 RW 11, Ds, Jl. Desa Gondang No.14, Grobogan	-6.99411	111.12523	9	
+Supri Honda	jl. parang kusumo, Surabaya	-7.23953	112.73071	9	f
+Supplier Daging Surabaya - Kana Daging	Jl. Tambak Jati No.20, Surabaya	-7.24625	112.75664	9	
+Supermarket Bahan Bangunan, Arga Bangun Ideal	Jalan Sekawan Raya 1, Sidoarjo	-7.45749	112.72565	9	
+Ayam Geprek Mr Suprek Koni	Jl. Raya Kertajaya Indah No.77, Surabaya	-7.27992	112.78070	9	f
+Graha SA Mojosari - Supermarket Bahan Bangunan	Jalan Brawijaya 150, Mojokerto	-7.52129	112.56863	9	s
+Hilya suplier	hilya suplier labanasem kabat banyuwangi	-8.27503	114.30572	9	
+Warung Lodeh Bapak Supani	Jl. Petukangan No.28, Jombang	-7.62909	112.19128	9	f
+W Superclub Surabaya	Jalan Basuki Rahmat 23, Surabaya	-7.26470	112.74254	9	
+Kraton Superblok	Jalan Sidomukti 51, Sidoarjo	-7.40728	112.57417	9	
+BARBAR Chinese Food Super	Jalan RE Martadinata 44, Jombang	-7.54068	112.23280	9	f
+Bandung Super Model	Jalan Raya Sengkaling, Malang Kabupaten	-7.91575	112.58701	9	
+Super Laundry Takeran	Jl. Raya Takeran No.30, Magetan	-7.68329	111.46921	9	
+PKBM S. Supriadi Kota Malang	Gg. Pendidikan, Malang Kota	-7.99648	112.62261	9	
+Manggolo Martabak Super	Jl. Soekarno Hatta – Katang – Kediri	-7.77569	112.13061	9	f
+MBS Co IT Technical Support	Jl. Flamboyan No.158, Kediri Kabupaten	-7.75738	112.18885	9	
+DM Archery Supply	Jalan Nusa Indah 23, Bojonegoro	-7.16335	111.87212	9	
+Bakso Super Jati Mulyo	Jl. Jember, Banyuwangi	-8.31396	114.05185	9	f
+Supernova Global Nusantara	Jl. Suroharjo, Jombang	-7.51000	112.22300	9	f
+Olivia Salon Supplier	Jl. Kilisuci No.15, Kediri Kota	-7.82320	112.01844	9	
+AZAM JAYA Agen & Supplier Madu	Jalan KH Mukmin 56, Sidoarjo	-7.45989	112.71558	9	
+Super Indo	Jalan KH Wahid Hasyim 3, Jombang	-7.55622	112.23515	9	f
+Toko garuda super	Jalan Perumahan Citra Gading 15, Sidoarjo	-7.40984	112.68913	9	
+SKS - Supplier Kebab Surabaya	Jl. Semolowaru Elok Blk. B No.2, Surabaya	-7.30328	112.77260	9	f
+Warung Lesehan Buk Sup	Jl. Manyar No.38, Jember	-8.15093	113.69209	9	f
+Innoprint Supplier Toner	Jl. Tambak sawah, pergudangan permata jabon jj2 no b6, Surabaya	-7.27293	112.74630	9	
+Enchanting Luxurious 2BR Apartment at Tanglin Supermall Mansion	Jl. Mayjend. Jonosewojo No.2, Surabaya	-7.28915	112.67575	9	
+Bandar Udara Supadio Pontianak	Jl. Adisucipto, Surabaya	-7.25900	112.65900	9	
+Warung Rawon Bu Supiani	Jl. Gempol - Mojokerto No.86, Mojokerto Kabupaten	-7.56499	112.65163	9	f
+Angkringan otomotif Pas Barat Bravo Supermarket	Jalan Mayor Sujadi 19D, Tulungagung	-8.07394	111.91081	9	
+Supermarket Graha Mulia Toserba Probolinggo	Jalan Dr Sutomo 42, Probolinggo Kota	-7.75146	113.21709	8	
+Bakso kaki sapi super	Jl. Raya giripurno bumiaji, Batu	-7.86576	112.56036	8	f
+Seriola fishing supply	Jalan Kalijudan Asri 48, Surabaya	-7.25470	112.77927	8	
+Mr. Suprek	Medokan Asri Barat XII/34, Surabaya	-7.33131	112.78856	8	f
+Mete super Wonogiri	Jalan Wonogiri-Ponorogo 7	-7.82842	111.12798	8	f
+Aneka Jus Dan Sup Buah Hoki	Karanganyar	-7.60191	110.94954	8	f
+Toko Pakan Ternak Super Jaya PS	Jl. Barito I No.67, Nganjuk	-7.59535	111.90459	8	s
+Kraton Superblok	Jalan Sidomukti 51, Sidoarjo	-7.40149	112.57452	8	
+Marketing Gallery Kraton Superblock	Marketing Galery Kraton SuperBlock, Jl. Bypass Krian No.KM. , Sidoarjo	-7.40057	112.57475	8	
+Hompimpa Baby Shop & Supermarket	Jl. Raya Satelit Indah, Surabaya	-7.26818	112.69337	8	
+Garuda Super	Unnamed Road, Sidoarjo	-7.40509	112.72442	8	
+Sentra Support Service. PT	Jalan Jemur Andayani XX 2, Surabaya	-7.32903	112.73766	8	
+Agen Handuk SH GROSIR (Supplier Handuk, Pusat Souvenir Handuk, Distrib	Gg. 5 No.7, Malang	-7.99113	112.63571	8	
+Resto Barbar Chinese Food Super	Jl. Letjend Suprapto No.35, Jember	-8.18048	113.70370	8	f
+Super Mobil	Jl. Raya Siwalan Panji II, Kec. Buduran, Kab. Sidoarjo 61252	-7.43845	112.72556	8	
+CV. SM " Super Makmur Active & Kreatif "	desa karangasem dukuh sarip rt07 rw04 kec.Wirosari kab.Grobo	-7.01137	111.11652	8	
+SuperSkin Clinic Tuban	Jl. Diponegoro No.25, Tuban	-6.89064	112.05047	8	
+UD. Genteng Super Ngetuk Kudus	Jl. Tanah Mas Raya No.536A, RT.9/RW.1, Kudus	-6.80089	110.87434	8	
+BSA - Branding Support Asia	Jalan Menur 1 74A, Surabaya	-7.29055	112.76408	8	
+Airy Eco WR Supratman	Jl. WR. Supratman No.61, Batu	-7.87342	112.52554	8	
+Rajadaun Superstore	perum karangrejo asri blok B17, Jember	-8.19976	113.72894	8	
+PT Supralita Mandiri	Jl. Raya Babat - Bojonegoro No.88, Lamongan	-7.11322	112.15730	8	
+Aw Supermall Pakuwon Indah Surabaya	Surabaya	-7.29118	112.67385	8	f
+Kedai Bakso Super	Jl. DR. Wahidin Sudirohusodo No.105, Tuban	-6.89669	112.03999	8	f
+Coban Supit Urang	Madiredo, Pujon, Wiyurejo, Kabupaten Malang	-7.79100	112.46035	8	
+Supplier Benih Padi Unggul	Sumbersari, Blitar	-8.11989	112.25835	8	
+SuperSoccer Arena	Jl. Mayor Kusmanto, Kudus	-6.80097	110.85697	8	
+Supar AC	Jl. Gajah Mada No.38, Mojokerto Kabupaten	-7.51320	112.55395	8	
+Supit Urang Perkasa	Jalan Sudirman 12, Banyuwangi	-8.43617	114.19621	8	
+Supercut Ngimbang	Jl. Bojonegoro - Jombang No.17, Lamongan	-7.28851	112.21637	8	
+Superindo Bendungan Sutami	Jl. Bendungan Sutami, Malang Kota	-7.96336	112.61375	8	f
+Mie Ayam Supan	Jl. Maron, Malang Kabupaten	-7.85124	112.46980	8	f
+Warung Mak Supin	Jl. Teuku Umar No.13, RT.13/RW.03, Madiun	-7.66756	111.52531	8	f
+Superstar Digital Printing	Jl. Semeru No.34, Malang Kota	-7.97627	112.62778	8	
+Kebab SuperBoo	Jl. Brawijaya, Kediri Kabupaten	-7.75737	112.18340	8	f
+Lestari Supply	Jl. Ahmad Yani No.187, Nganjuk	-7.60931	111.89977	8	
+Warung Pojok Bu Supri	Jl. Urip Sumoharjo No.114, Tulungagung	-8.05888	111.91621	8	f
+PT Superior Prima Sukses Tbk	Jalan Raya Kupang Baru 28, Surabaya	-7.27829	112.70354	8	
+W Superclub Surabaya	Jalan Basuki Rahmat 23, Surabaya	-7.26420	112.74152	8	
+Supernova Warnet	Jalan Dharma Husada III, Surabaya	-7.26521	112.76128	8	c
+Nyoklat Super Made	Jl. Raya Made, Lamongan	-7.12074	112.39446	8	c
+Lestari Makmur Building Supplies	WA O&2I77SSSS49, Jl. Ki Ageng Kutu No.1B, Ponorogo	-7.87370	111.49287	8	
+Andik Grosir Superstore	Jalan Riau, Blitar	-8.10280	112.29089	8	
+PT. Kemas Super Indonesia	Jl. Industri No.2, Malang Kabupaten	-7.86448	112.68411	8	
+Bebek super by ahlan Food	Jl. Raya Ketengan No.KM.21, Bangkalan	-7.04338	112.77845	8	f
+Warung Ayam Betutu Super Spesial Mbak Timah	Jl. Raya Situbondo No.Km 12, Banyuwangi	-8.10238	114.40951	8	f
+Toko Super Galaxy	Jl. Tagangser Laok, Pamekasan	-6.92887	113.53764	8	
+Super Galaxy Ponsel	Jl. Kol. H. Ismail Jl. Kaplingan No.24, Jombang	-7.53625	112.27702	8	
+Rawon Setan Ibu Sup	Jalan Embong Malang, Surabaya	-7.25966	112.73637	8	f
+Waroeng Super Penyat - Penyet	Jl. Letjend Suprapto, Ponorogo	-7.86819	111.49291	8	f
+MR Suprek	Jl. Manukan Tama, Surabaya	-7.26158	112.66728	8	f
+Arjuna Supermarket	Jl. Panglima Besar Sudirman No.199, Banyuwangi	-8.20653	114.37352	8	f
+Superbaksomagetan	Jalan Sumatera 20, Magetan	-7.65216	111.32848	8	f
+Super Pentol Ponorogo	Jl. Ir. H Juanda No.46, Ponorogo	-7.87140	111.47753	8	f
+Alumunium Super	Jl. Sunan Ampel No.41, Malang Kabupaten	-7.96620	112.69973	8	
+Distributor DOC Ayam Kampung Super	Prayan, Rt 01/06, Karangrejo, Kerjo, Solo, Karanganyar	-7.53575	111.06998	8	f
+Toko Super 2	Dupak Grosir Surabaya, Jl. Gundih Lantai 2 Blok B2 No 15	-7.24723	112.72961	8	
+Cantik Supplies	ND - 13, Jl. Baruk Utara XI, Surabaya	-7.31404	112.78138	8	
+Blenger Chinese Food Super	Jalan Joyoboyo 33, Kediri	-7.81811	112.02260	8	f
+Bakso Super Hot Pak Demo	duaun lemah putihRT 2 RW 2 no 63, Jl. Raya Sumber Brantas, Batu	-7.76924	112.53186	8	f
+Galaxy Super Store	Jl. Raya Durenan - Bandung Polsek No.Selatan, Tulungagung	-8.16797	111.78409	8	
+SUPER INDO Mojokerto	Jalan Bhayangkara 41, Mojokerto	-7.47175	112.43367	8	
+The Sup Drink	Jl. Barengkrajan No.74, RT.09/RW.03, Sidoarjo	-7.37985	112.60166	8	c
+Baksone Cak Pri Super IGA	Jl. Hasyim Asyari No.134, Malang Kabupaten	-8.18291	112.62678	8	f
+Griya Suplemen	Jl. Suro Mulang Tim. No.08, Mojokerto Kota	-7.48739	112.41827	8	f
+Bengkel Supar Teter Mobil	Dalam No.63, Jl. Kluwe I, Malang Kota	-8.00822	112.63396	8	
+Dokter Gigi Supandi	Jl. Wonosari Kidul, Surabaya	-7.29291	112.72801	8	h
+K-Galaxy Supermarket	Jalan Kusuma Bangsa 116, Surabaya	-7.25262	112.75098	8	
+Kedai Super Toleran	New VBS C9/05, Malang Kabupaten	-7.92801	112.58588	8	c
+Maju Jaya Supplies and Workshop of Technology	Jl. Raya Wisma Tropodo No.6 blok AE, Sidoarjo	-7.35654	112.76315	8	
+Superindo Citraland Utara	Jl Citra Kencana Sememi 30 Bukit palma surabaya	-7.25774	112.64504	8	
+Azm plastik supplier plastic house ware	jalan raya sido lemu desa sidojangkung kecamatan menganti ka, Surabaya	-7.30426	112.63753	8	
+Super Indo	Jalan Mastrip, Surabaya	-7.30025	112.70731	8	f
+Super Cell	Jl. KH. Bisri Syansuri No.58, Jombang	-7.53579	112.21907	8	
+El Malik Supermarket	Jl. Jendral Sudirman No.28, Sumenep	-7.00690	113.86153	8	s
+Superman	Jalan Mustajab No.9, Mojokerto Kabupaten	-7.50141	112.42078	8	
+Joe Mart Supplier Ayam Potong	Jl. Kebalen Wetan Gg. VI Gang Mores No.12 12, RW.2, Malang Kota	-7.99076	112.63719	8	f
+Indomaret WR Supratman	Jl. WR. Supratman No.54, Situbondo	-7.70647	113.99644	8	s
+TMTN Supply	Jl. Mastrip No.36, Tulungagung	-8.08236	111.90749	8	
+Rumah Jahit Suparti	Pulorejo, RT.04/RW.7, Karanganyar	-7.50895	110.92515	8	
+Super Indo	Jl. Raya Margorejo Indah, Kel. Jemur Wonosari, Kec. Wonocolo	-7.31727	112.73851	8	f
+Bengkel Las Supri Gita	Jl. Singo Mudo, Ponorogo	-7.81092	111.49365	8	
+Gudang GTX Fish Supplier	Pantai Prigi, Trenggalek	-8.28685	111.73150	8	
+Gani Supadman dr SpTHT	Jalan Dr Sutomo 28, Ngawi	-7.41906	111.45741	8	h
+Superina-Water	Jalan Bakah 12, Blora	-7.05190	111.23873	8	
+Superneonbox.com (jasa pembuatan neon box, bulat, kotak, 1 sisi, 2 sis	Jalan danau maninjau tengah III B3E No 36, Malang Kota	-7.97207	112.65759	8	
+Super Chicken Surabaya	Jl. Griya Kebraon Tengah Blok L no.8, Surabaya	-7.32967	112.69917	8	f
+Warkop Super Paijo	Jl. Kng Brotonegoro No.1, RT.01/RW.02, Gresik	-7.14743	112.61500	8	c
+Toko Suplemen Sidoarjo	Green Park Regency, Blok L-5, Sidoarjo	-7.46676	112.72740	8	f
+Kharisma supermarket	Jalan Gajah Mada 404, Sidoarjo	-7.43295	112.51736	8	f
+Superior Computer & Course	Jalan Raya Bancar - Bungkal, Ponorogo	-8.00002	111.45166	8	
+Central Sup Iga	Jalan Mayjen Sungkono 71, Surabaya	-7.29227	112.72448	8	c
+SUPER OYO Flagship 90502 Holistay Malang New	16 Jl. Pulosari 1 no. 16 Purwodadi, Kec Blimbing kota Malang	-7.93578	112.64726	8	
+Confidental W.R. Supratman - Klinik Gigi dan Dokter Gigi Malang	Jalan Wage Rudolf Supratman No.Kav.6, Rampal Celaket, Kecama, Kota Malang	-7.96620	112.63749	8	h
+Super OYO Capital O 91962 Pavilion Permata Surabaya	Jalan Dukuh Pakis No. 3, Baru II A, Kec. Dukuh Pakis, Suraba	-7.29259	112.70623	8	
+OWNDAYS Supermall Pakuwon	Pakuwon Mall Lt. GF No. 49 Jl. Puncak Lontar no.2, Kota Surabaya	-7.28781	112.67628	8	s
+SUPER OYO 91964 Menara Rungkut Surabaya	Jl. Kyai Abdul Karim No.37-39, Rungkut Menanggal, Kec. Gn. A	-7.33612	112.76647	8	
+Permata Bank KCP WR Supratman Tulungagung	Jalan WR Supratman No. 107, WWV2+H3C Kenayan, Tulungagung Re, Kab. Tulung Agung	-8.05880	111.90000	8	a
+Superjib | Jual Rental Jimmy Jib Surabaya	San Diego M4/35 Pakuwon City, Surabaya	-7.26810	112.80667	8	
+Bakwan Super Fc	Jl. Raya Prambon No.84, Sidoarjo	-7.46957	112.56268	8	f
+Sirkuit BlackStone Otomotif Superblock	Sirkuit Drag Racing Bertaraf Internasional > Kedurus, Kec. K, Sidoarjo	-7.35848	112.80830	8	
+Sirkuit BlackStone Otomotif Superblock	Sirkuit Drag Racing Bertaraf Internasional > Kedurus, Kec. K, Sidoarjo	-7.38235	112.79572	8	
+UD Sidodadi - supplier kacang METE	Ngadipiro RT 02/07 Tanjungsari Jatisrono, Wonogiri	-7.82324	111.14280	8	f
+Supandi Drg	Jalan Wonosari Kidul 5, Surabaya	-7.29293	112.72640	8	h
+Warung Pak Sholeh Suprapto	Jalan Kertanegara, Malang Kabupaten	-7.89697	112.59997	8	f
+Mie Ayam Bakso Solo Super Mas Joko	Jl. Raya Malangsuko, Malang Kabupaten	-7.99584	112.76073	8	f
+Depo Kaca Film Super Black	Jl. Raya Wiyung No.67, Surabaya	-7.31320	112.70343	8	
+Super Cabe Srengat	Dsn Bedali Ds Kec Kab, Tulungagung	-8.10316	112.04399	8	
+Produsen Tali Rafia Super Prambon Sidoarjo	Jl. Persatuan I, Sidoarjo	-7.45709	112.57957	8	
+New Kirana Salon & Cosmetic Supplies	Jl. S.W Pranoto No.2C, Malang Kota	-7.98502	112.63085	8	
+Warkop Mas Bandi Super	Unnamed Road, Bojonegoro	-7.13998	111.92632	8	c
+Kita Beauty and Salon Supplier	Jl. Pengampon No.41, Surabaya	-7.24736	112.74706	8	
+Submit Graffiti Supply	Jalan Gatot Subroto 8, Sidoarjo	-7.46855	112.71638	8	
+Supiah	Pasar Menganti Blok L.B No.9, JL Raya Menganti, Menganti, Gresik	-7.29396	112.58858	8	f
+Avan Super Market	RKG 2-8 Ruko Citra Harmoni Jalan Raya Trosobo Bringinbendo T	-7.37280	112.64969	8	s
+Top Food - Distributor dan Supplier Frozen Food	Jl. Penjawi No.48, Pati	-6.74306	111.03895	8	f
+Zero Printing Supply	Jl. Toba No.A11 No.9, Blitar	-8.08958	112.14680	8	
+W Superclub Surabaya	Jl. Mayjend. Jonosewojo No.31A, Surabaya	-7.28899	112.67855	8	
+Chaos Supply HQ	Jl. Pattimura No.110 C, Kediri Kota	-7.82204	112.01688	8	
+Cinema XXI Supermal Pakuwon Indah	Jalan Puncak Indah Lontar Barat, Surabaya	-7.28863	112.67575	8	
+Super Motor	Sukarno Hatta Malang	-7.99472	112.61983	8	
+Ohgee supply second branded	Jl. Ki Ageng Gribig No.2, Malang Kota	-7.98031	112.66852	8	
+Warung Bu Supinah	Jalan Raya Tlogomas, Terminal Landungsari Kios A3, Lowokwaru, Malang Kabupaten	-7.92436	112.59806	8	f
+Nasi Goreng Super Mewah	Jalan Raya, RT.02/RW.02, Blitar	-8.05093	112.10077	8	f
+Genteng SUPER - SGM	Sarip Karangasem wirosari, Grobogan	-7.00964	111.11658	8	
+Sate Kambing Pak Supardi	Jl. Balowerti II No.87, Kediri Kota	-7.80914	112.01134	8	f
+Distributor Dan Supplier Besi Surabaya	Jalan Bypass Krian 32, Sidoarjo	-7.39635	112.58376	8	
+Abid Supportindo Pratama	Jl. Tuban II No.26, Surabaya	-7.24016	112.72269	8	
+Supper	Jalan Bendungan Sigura Gura Barat 10, Malang	-7.95717	112.60571	8	f
+Trawas Building Material Supplier	Ds. Trawas Kec. Trawas, Mojokerto	-7.66517	112.59955	8	
+Supermarket Properti Kota Wisata Batu	jl dewi sartika batu	-7.88227	112.53337	8	
+Baby Shop Super Barokah	Jl. Asem Mulya No.50, Surabaya	-7.25229	112.71161	8	
+Kraton Superblock Bypass Krian	Jalan Bypass Krian, Sidoarjo	-7.39985	112.57655	8	
+Sayur Nara ( Supplier Sayuran Segar & Bumbu Dapur )	Jl. Raya Menganti Sidowungu, RT.03/RW.01, Gresik	-7.29676	112.60378	8	
+Pan Asia Superintendence	Jl. Pulo Wonokromo No.243, RT.006/RW.02, Surabaya	-7.30242	112.72888	8	
+SuperSkin Clinic Pati	Jl. Jenderal Sudirman No.157a, Pati	-6.75235	111.03670	8	
+Supermarket Properti Kota Wisata Batu	jl dewi sartika batu	-7.86436	112.52074	8	
+Ramr.supply	Jl. Jembawan No.8, Malang Kabupaten	-7.96589	112.66270	8	
+Muezza Store (Supplier Topping Seblak Dan Baso Aci)	Jalan Terusan Sigura gura, Perum, Jl. Pd. Harapan Indah No.1, Malang Kota	-7.96014	112.60590	8	f
+Wan Chai Supper	Jl. Sunan Kalijaga No.12, Malang Kota	-7.94827	112.60601	8	f
+Toko mainan super toys	Depan indomart kebun kelapa, Jl. Raya Jl. Ketapang Sel. No.3, Blora	-7.14727	111.59480	8	
+Genteng winong super	jalan duren, Magetan	-7.59089	111.41795	8	
+Supermarket Mom & Kids	Jl. HOS. Cokroaminoto No.199, Kediri Kota	-7.82393	112.02599	8	
+Super Toys	Jl. Kusuma Bangsa No.81, RT.04, Jombang	-7.54642	112.23004	8	
+Ibad Office Supplies	50 A, Jl. Jetis Kulon No.Gang 10, Surabaya	-7.30859	112.72858	8	
+ROXY Supermarket Situbondo	Situbondo	-7.70174	114.01929	8	f
+Thirsty Superhero drinks & ice cream	Thirsty Superhero drinks & ice cream, Jl.Srigunting V, Greme, Surakarta	-7.55254	110.86243	8	f
+Melati Super Laundry Malang	Malang Kabupaten	-7.93700	112.75529	8	
+Bravo Supermarket - Tuban	Jalan Basuki Rahmat 64, Tuban	-6.89963	112.06335	8	f
+STMJ Super SW41	Jalan panglima sudirman gresik	-7.16859	112.65435	8	f
+Auriga Supplier Daging Ayam	Jalan Klampis Anom 7a, Surabaya	-7.29231	112.77518	8	f
+Warung makan Bu supi lontong sayur	Jl. Raya Ngampel, Ngampel, Panunggalan, Kec. Pulokulon, Kabu	-7.13136	111.07044	8	
+NUSA JAYA ABADI - Supplier Bebek Terbesar	Desa Mayangan Kecamatan Gumukmas, Jember	-8.35739	113.39594	8	
+Supardi Subur Jaya CV	Jalan Bulak Bogorami I 1, Surabaya	-7.23242	112.78194	8	f
+SUPRIDAILY	Jl. Jatisari Gg. Anggrek No.23, RT./RW/RW.02/04, Sidoarjo	-7.36388	112.71796	8	
+Rumah Wafat Wage Rudolf Supratman	Jl. Mangga No.21, Surabaya	-7.25063	112.75378	8	
+Toko H. Supardi Achsan - Alat Kebersihan	SD Negeri 01 Jepun, Jalan Mayor Sujadi 61, Tulungagung	-8.07814	111.92438	8	
+Superstar Photo Copy	Jl. Raya Waru No.38, Sidoarjo	-7.35431	112.72902	8	
+Super Indo	Jl. P. Sudirman 76, Kel. Pati Kidul, Kec. Pati, Kab. Pati, J	-6.75207	111.03385	8	f
+Super Indo	Jl. Blimbing Indah Megah no. 3, Kel. Purwodadi, Kec. Blimbin	-7.93660	112.65034	8	f
+Super Indo	Jl. Raya Sawojajar, Kel. Sawojajar Kec. Kedungkandang, Malan	-7.97956	112.65450	8	f
+SPBU Grobogan Suprapto TAC	Jl. R.Suprapto No.141- 143, Kwarungan, Kalongan, Kec. Purwod	-7.09653	110.91306	8	g
+Super Indo	Jl. Soekarno – Hatta, Kel. Sukabumi, Kec. Mayangan, Probolin	-7.75358	113.20014	8	f
+Super OYO Naomi Heritage	Jl. Simpang Darmo Permai Utara II, Surabaya	-7.27675	112.68260	8	
+Super Indo	Jl. Raya Laban, Desa Laban, Kec. Menganti, Kab. Gresik, Jawa	-7.30155	112.61602	8	f
+Super Indo	Jl. Raya Dukuh Kupang no. 126, Dukuh Pakis, Kec. Dukuh Pakis	-7.28738	112.71367	8	f
+Super Indo	Jl. Tidar No.350, Kel. Tembok Dukuh, Kec. Bubutan, Surabaya	-7.25423	112.71574	8	f
+Super Indo	Jl. Menur no. 34, Kel. Airlangga, Kec. Gubeng, Surabaya, Jaw	-7.27704	112.76185	8	f
+Super Indo	Jl. Ketintang Madya, Kel. Karah Surabaya	-7.32087	112.72139	8	f
+Super Indo	Jl. Raya Darmo Permai II/38, Kel. Pradah Kalikendal, Kec. Du	-7.27943	112.68629	8	f
+Super OYO Capital O 92633 Spring Hotel Gubeng	Jl. Ngagel Tama No.1, Baratajaya, Kec. Gubeng, Surabaya, Jaw	-7.28751	112.75787	8	
+Super Indo	Jl. Jagir Wonokromo, Kel. Jagir, Kec. Wonokromo, Surabaya, J	-7.30253	112.74365	8	f
+Skechers Supermall Pakuwon	JALAN MAYJEND JONOSEWOJO N 2, BABATAN KEC WIYUNG, Surabaya	-7.28990	112.67693	8	
+Super Indo	Jl. Hayam Wuruk no. 71, Kel. Sempusari, Kec. Kaliwates, Kab.	-8.18492	113.66660	8	f
+Super Indo	Jl. Letjen Panjaitan no. 44, Kel. Tinalan, Kec. Pesantren, K	-7.82997	112.03096	8	f
+Super OYO 91618 Hotel Nawangwulan	Jl. Mastrip No.93, Purwerejo, Kepanjen Kidul, Kec. Kepanjenk	-8.10046	112.16229	8	
+Apollo Super Store	Jl. Cokroaminoto, Blitar	-8.09821	112.17052	7	
+Super Eye Optic	Ruko Mtc, Jl. Ahmad Yani Blok -J, Blitar	-8.09920	112.16946	7	
+AP Home Supermarket	Jl. Raya Ngantru No.189, Tulungagung	-8.00046	111.93427	7	
+BSA Branding Support Asia	Jl. Menur Pumpungan No.74, Surabaya	-7.28968	112.77142	7	
+Anugerah Rak Supermarket	Jalan Simokerto 118, Surabaya	-7.23760	112.75420	7	f
+Supplier Air Bersih Toya Lawu	Jl. Berjo, RT.004/RW.001, Karanganyar	-7.57562	111.13657	7	
+Bakso Super Doa Ibu	Jl. Pulo Wonokromo No.38, Surabaya	-7.30097	112.73586	7	f
+Supplier Rubber Fender Kapal, Call 0813-3413-8384	PT Adiyasa Cipta Gemilang, Jalan Kavaleri 19, Malang Kabupaten	-7.82056	112.64288	7	
+Warung Ijo Spesial Sup Iga	Tawangmamgu, Karanganyar	-7.66892	111.12134	7	f
+Supermarket Kambing Aqiqah	Jl. Jemur Ngawinan No.56, Surabaya	-7.32765	112.73482	7	
+Pondok Pesantren Supercamp La Raiba Hanifida	Bandung Kencur Mart, Jalan Diwek 33, Jombang	-7.58952	112.25513	7	
+Super Unggas Jaya PT	Ds Raya Tutur, Pasuruan	-7.64467	112.90346	7	f
+Kemala 19A Suparji	Jl. Kemala No.19 A, Sumenep	-7.00714	113.85584	7	
+Supclean Laundry Surabaya	Jalan Raya Kendalsari 41A, Surabaya	-7.31449	112.78537	7	
+M-ONE super club surabaya	Jalan Niaga Gapura 35B, Surabaya	-7.29045	112.67301	7	
+M-ONE super club surabaya	Jalan Niaga Gapura 35B, Surabaya	-7.28442	112.65652	7	
+Permana Bike Singosari, Technical Support Bicycle	Jalan Kertarejasa 63, Malang	-7.88604	112.66682	7	
+PT Kosmetikatama Super Indah	JL. Industri 6, Singosari, 65153, Malang Kabupaten	-7.86527	112.68496	7	
+Soto Ayam Super P.Djari	Jl. Diponegoro No.84, Batu	-7.87494	112.53064	7	f
+Gunawangsa Tidar Superblock	Kantor Samsat - Surabaya Timur, Jalan Manyar Kertoarjo 3	-7.28193	112.77418	7	
+Suparman Jr	Jalan kolonel sugiono gang srikaya iv no 27, Kecamatan Purwodadi	-7.07729	110.91312	7	
+Samudra Supermarket	Jl. Terusan Dieng, Kecamatan Sukun	-7.97409	112.61137	7	f
+Super Chicken	Jl. Merbabu 21, Kecamatan Klojen	-7.96800	112.62553	7	f
+Supercell Mojokerto	Jalan Prajurit Kulon 44, Mojokerto	-7.47269	112.42551	7	
+Rujak Cingur Hot Super Jumbo	Jalan Agus Salim 12, Batu	-7.87189	112.52757	7	
+Warung Sup Kikil	Jl. Raya Mojorejo No. 37, Batu	-7.90181	112.56071	7	f
+Superskin pati	P. Sudirman, Pati	-6.75223	111.03612	7	
+Samsung Super Cell	Jln. Terusan Borobudur 80 A	-7.94090	112.63775	7	
+ACE HARDWARE Supermall	PAKUWON TRADE CENTER LT LG & GF, SURABAYA	-7.38012	112.62911	7	
+Planet Ban R Suprapto Purwodadi	Jl. R Suprapto No. 2A Rt.005/12, Kabupaten Grobogan	-7.08323	110.91480	7	
+Kepiting Super Cjdw	Jl.LA Sucipto 23, Kecamatan Blimbing	-7.94139	112.64358	7	f
+Supplier Vinyl Homogeneous Medis - PT Pilar Mas Jaya	Komplek Bulan Terang Utama Blok KR25 Kav 20, Kelurahan Madyo, Malang	-7.98664	112.67359	7	
+Bengkel Supersonic	Jl. Industri Mangliawan No.318, Malang	-7.95259	112.66859	7	
+Supplier Lapangan Padel	Ruko Pasar Wisata No.15 Blok C, Tanggulangin, Kedensari, Sid	-7.44659	112.72027	7	
+Ken 88 Supermarket	Jalan Raya Darmo Indah ss/23, Surabaya	-7.26412	112.68578	7	f
+HW Superhouse Surabaya	Jalan Mayjend Jonosewojo 43, Surabaya	-7.28899	112.67855	7	
+Sport Station - Supermall Pakuwon	Jln. Puncak Bukit Lontar No. 2, Surabaya	-7.28947	112.67726	7	
+Optik Seis Supermall Pakuwon Indah	Jl. Raya Lontar, Surabaya	-7.28982	112.67555	7	
+Supermal Surabaya Convention Center	Pakuwon Mall, Surabaya	-7.29058	112.67458	7	
+Supermal XXI	Pakuwon Trade Center, Surabaya	-7.28994	112.67553	7	
+Supermal Ballroom	Pakuwon Mall, Surabaya	-7.28832	112.67614	7	
+Supermall Mansion Tanglin Tower	Jalan Pakuwon Indah Lontar Barat, Kecamatan Wiyung	-7.28789	112.67503	7	
+Kost 48 Near PTC Supermall Pakuwon Mall	Gg. Hikmah V 48, Lontar, Sambikerep, Surabaya, East Java	-7.28541	112.67178	7	
+Super Bersih Laundry	Jl. Raya Menganti Babatan Ruko No. 11A, Surabaya	-7.30979	112.67864	7	
+Superindo Dukuh Kupang	208 Jalan Raya Dukuh Kupang, Surabaya	-7.28779	112.71394	7	f
+Bakso Super Pak De	Jl. Bogowonto 39, Kecamatan Wonokromo	-7.28913	112.73319	7	f
+Super Gizi Sea Food	Jl. Adityawarman No. 57, Surabaya	-7.29385	112.73062	7	f
+Super Kitty	BG JUNCTION, Kecamatan Bubutan	-7.25516	112.73363	7	s
+Samudra Supermarket	BG JUNCTION, Kecamatan Sawahan	-7.25450	112.73248	7	f
+Special Belut Super	Jalan Tidar 1, Surabaya	-7.25830	112.73270	7	f
+Green Living Support	Jalan Penjaringan Asri VI 11, Surabaya	-7.32416	112.79041	7	
+Supp. Selendang Tari	Jl. Medokan Semampir AWS No. 7, Kecamatan Sukolilo	-7.30870	112.77350	7	
+Sakinah Supermarket	Jl. Arif Rahman Hakim No. 32, Surabaya	-7.29043	112.79623	7	f
+Fanda Balloons & Party Supplier	Taman A. I. S. Nasution 31, Surabaya	-7.26825	112.74383	7	
+Superstar Digital Printing	Jl. Walikota Mustajab No. 27, Surabaya	-7.25997	112.74468	7	
+Star (Spa, Cosmetic, & Salon Supplier)	Jl.Pengampon No.45, Surabaya	-7.24787	112.74704	7	
+Warung Rawon H. Suparan	Jl. Raya Lidah Wetan No. 41, Surabaya	-7.30603	112.66156	7	f
+Supra Gold PT	Jalan Rungkut Industri I 17, Surabaya	-7.32892	112.75014	7	
+Jl. Jaksa Agung Suprapto Gang Vi No.1 Gresik	Jl. Jaksa agung suprapto Gang VI no.1, Kecamatan Gresik	-7.16116	112.65247	7	
+Sate Ayam Ponorogo Asli "Pak Supandi"	Jl. Dharmahusada 142, Surabaya	-7.27676	112.75579	7	f
+Super Pig	Jl Raya Kertajaya Indah 168, Kecamatan Sukolilo	-7.28012	112.78773	7	f
+Supermarket Sinar Terang	Jl. Dr. Soetomo No. 89/125, Probolinggo	-7.74977	113.21751	7	f
+BlengeRR Chinese Food Super	Jl. Usman Sadar No.69, Gresik	-7.15664	112.64922	7	f
+PT. Suparma Tbk	Jl. Sulung Sekolahan No. 6, Surabaya	-7.25656	112.72259	7	
+Seafood Super Gizi	Rungkut, Surabaya	-7.33163	112.77988	7	f
+iSolution Apple Support & Community	Jalan Margorejo Indah 95 - 97, Surabaya	-7.31669	112.74881	7	
+Bakso AA' Supri	Wisma Penjaringan Sari, Surabaya	-7.32050	112.78838	7	f
+Cantik Beauty Salon Supplies	Jalan Baruk Utara V xi/13, Surabaya	-7.27990	112.78110	7	
+Bintang Panama Suplayer	Rt.20 Rw.03 Dusun Krajan Desa Urek-Urek, Kecamatan Gondanglegi	-8.14645	112.66825	7	
+Planet Ban Letjend Suprapto Kebonsari	Jl Letjend Suprapto No 100,Kec. Sumbersari, Jember	-8.19130	113.70158	7	
+Rajawali Supermarket	Jalan Dharmawangsa 143, Jember	-8.19666	113.63483	7	
+Stadion Gelora Supriyadi	Jl. Kelud, Blitar	-8.09331	112.16797	7	
+Kopi Keliling Motor Pak Supri	WH3M+C7G, Dawukan, Jatirejoyoso, Kec. Kepanjen, Kabupaten Ma, Kecamatan Kepanjen	-8.09643	112.58321	7	c
+Planet Ban Jalan Supriadi Sukun	Jl. Supriadi No 8A/8B Kelurahan Sukun, Kota Malang	-8.00070	112.61793	7	
+STMJ JAGALAN - RAMUAN SUPER	Jl. Nusakambangan, Malang	-7.98850	112.62965	7	c
+Warung Lumayan "Super Ayam Pedas"	Stand Terminal Genteng Lama, Genteng - Banyuwangi	-8.36465	114.14592	7	f
+Airy Mojoroto Jaksa Agung Suprapto 26 Kediri	Jl Jaksa Agung Soeprapto 26, Kediri	-7.80658	112.00521	7	
+Samudra Supermaket	Jalan Pahlawan, Madiun	-7.62456	111.52020	7	f
+Mr. Suprek	Jl. Melati No 17, Kecamatan Genteng	-7.26052	112.75108	7	f
+Museum Rumah Wafat WR. Supratman	Jalan Mangga No 21, Surabaya	-7.25110	112.75338	7	
+Giant Supermarket	Jl. Mulyosari No. 300, Surabaya	-7.26892	112.79639	7	f
+Ahli Gigi Supaknan Permateh	desa waru timur, Kecamatan Waru.. kab.pamekasan	-6.97137	113.54109	7	
+HM. MITRA USAHA Supplier Palawija Madura	Jungdurih Tobai Timur, Sokobanah	-6.96881	113.39508	7	
+Mr. Suprek	Jalan Kenjeran 271, Gading, Tambaksari, Surabaya, East Java	-7.24494	112.76822	7	f
+Puspita Sari 2 Salon Supplier	Jalan Jenderal Sudirman 17, Banyuwangi	-8.21516	114.37054	7	
+Trunojoyo Airport (Bandara Trunojoyo (SUP))	Marengan, Sumenep	-7.02346	113.89086	7	
+Kito Supermarket Mulyosari	Jl. Raya Mulyosari, Surabaya	-7.26370	112.79581	7	
+galaxy super store	Jalan Panglima Besar Sudirman 41, Lumajang	-8.13114	113.21914	7	
+Super Syifa Cell	Jl. Raya Kudus - Colo Jl. Madu	-6.74113	110.86424	7	
+Bakso Super Kikil	Magetan	-7.68620	111.41722	7	f
+WR Supratman Memorial Grave	Jalan Kenjeran, Surabaya	-7.24363	112.76083	7	
+Pak Yon Coffee Supply	Jalan Karimata Gang Masjid, Perumahan Wahana Tata Regency bl, Jember	-8.17599	113.71765	7	c
+Supermall Pakuwon PTC Center Kredit Elektronik	Jl Lontar No 2, Sambikerep, Surabaya	-7.28327	112.66972	7	
+Perusahaan Genteng H Supardi	Rt.48 rw.23 Nglayur, Trenggalek	-8.13439	111.68375	7	
+Gunawangsa Gresik Superblock	Jl. Veteran, Gresik	-7.18389	112.64529	7	
+Xiaomi Store Pakuwon Super Mall Surabaya	Kota, Jalan Puncak Indah Lontar 2, Surabaya	-7.29022	112.67456	7	
+Robinsons Supermarket	Mall Alun - Alun, Jl. Merdeka Timur, Malang Kota	-7.98160	112.63181	7	f
+PT Supranusa Indogita	Jalan Surabaya-Krian Km 25, Sidoarjo	-7.38360	112.61481	7	
+Kali Supiturang		-8.03083	112.83167	7	
+Supercell_paciran	Jalan Raya Daendels 381, Lamongan	-6.87033	112.34473	7	
+Suply Ikan HKA	Jalan Raya Kragan 4, Rembang	-6.70362	111.63229	7	
+Ayam Jowo Super / Ayam Kampung Unggul Balitbangtan - KUB	Dusun buyutan Desa keboncandi, Pasuruan	-7.72505	112.92770	7	f
+Sinar Eka Cipta Packaging - SEC Supplier kotak mika souvenir dan Packa	Jalan Dukuh Kupang XX 54, Surabaya	-7.28107	112.71286	7	
+Bakso Urat Super Beranak 7 Rasa	Jl. Bukit Berbunga, Batu	-7.85229	112.52737	7	f
+Toko 86 Supplier & Distributor Stainless Steel	Jalan Laksda Adi Sucipto 296, Malang	-7.94644	112.65370	7	
+Planet's Chicken Supply	Jalan Mayjend Bambang Yuwono 12, Sidoarjo	-7.41215	112.54088	7	f
+Kapok fiber suppliers	Jalan Raya Sengkaling 11, Batu	-7.90935	112.57961	7	
+Ruko Sentra Fortuna Jl Jaksa Agung Suprapto Surabaya	Surabaya	-7.25659	112.74588	7	
+Hose Supply - Angkasa Jaya	Jalan Ploso Timur VII 11a, Surabaya	-7.25843	112.77448	7	
+Gunawangsa Tidar Superblock	Kantor Samsat - Surabaya Timur, Jalan Manyar Kertoarjo 3	-7.27000	112.73520	7	
+Kali Supiturang (vattendrag i Indonesien, lat -7,74, long 112,24)	Kediri Kabupaten	-7.73611	112.23888	7	
+Kali Supiturang	Madiun	-7.71401	111.74373	7	
+Kali Supiturang (periodiskt vattendrag i Indonesien, lat -8,21, long 1	Malang Kabupaten	-8.21000	112.47055	7	
+HMJ PGSD Universitas WR Supratman	Jalan Arif Rahman Hakim 14, Surabaya	-7.28953	112.77745	7	
+Senggreng SUPER Sniper - SSS	senggreng, Malang Kabupaten	-8.15000	112.46700	7	
+Supplier Kopi Arabika Liberica Luwak	Jalan Raya Star Safira IV B1/22, Sidoarjo	-7.38421	112.69804	7	c
+@Jco Supermall	Jl. Raya Lontar, Surabaya	-7.28975	112.67543	7	f
+PT.Superindo Utama Corps	Surabaya	-7.29006	112.78568	7	
+Warung Super OCL	Mojokerto Kabupaten	-7.40009	112.45367	7	
+Supercell	Jl. Basuki Rachmad No.99-100, Tuban	-6.89901	112.05944	7	
+cv.wahyu jaya contractor-supplier-manufacturing	Tambakan-gandusari-blitar	-8.05647	112.30254	7	
+Jadah bakar supe pak min	Jl. Dr. Sutomo No.03, Madiun	-7.61952	111.52458	7	c
+"Mie Ayam "Malioboro" Supersemar"	Jalan Supersemar - Ngronggo, Kediri Kota	-7.84396	112.02497	7	f
+Pt. Superior Prima Sukses Ii	Ds. Warukulon, Lamongan	-7.09570	112.27692	7	
+Natura Water Supply	Jalan Prof Buya Hamka 25, Jombang	-7.53944	112.23592	7	
+Natura Water Supply	Jalan Prof Buya Hamka 25, Jombang	-7.53950	112.23759	7	
+Halaman supatmin	desa kumbo, Rembang	-6.71849	111.52677	7	
+Super Gizi Maijend Sungkono	Mayjen Sungkono, Surabaya	-7.29193	112.72332	7	f
+Genteng Madura Bagus Super no1	69254, Sampang, Indonesia	-6.99828	113.28996	7	
+Supranusa Rubber	Jalan Raya Madiun-Surabaya 45, Sidoarjo	-7.38307	112.61620	7	
+Súp Bào Ngư	Desa Rejosari Rt.02 Rw.01, Kec. kebonsari, Kab. Madiun	-7.72337	111.46728	7	
+Warung Lotek Supriyadi Bu Amah	Gg. Jeruk No.138, Pati	-6.75421	111.03046	7	f
+Advokat Adi Supriyanto, SH. Home's	Dusun Nganjir Rt.03/Rw.07, Desa Sindurejo, Kecamatan Toroh, Grobogan	-7.16788	110.89070	7	
+suplayer produk nasa	Perumnas Talang Kelapa 2, Palembang	-7.89919	112.60284	7	
+Puri Pangan Sejati Food Supply & Distribution	Jalan Raya Putri 28, Mojokerto Kabupaten	-7.52290	112.44041	7	f
+Supplier Fotocopy JawaTimur	Jalan Perum Denayar Indah, Jombang	-7.52919	112.22340	7	
+Sate Ayam WR. Supratman	Jalan WR Supratman 52, Surabaya	-7.28031	112.73626	7	f
+Jaksa Agung Suprapto Surabaya	Jaksaagung Suprapto Surabaya	-7.25352	112.74778	7	
+Pempek Tanpa Ikan Mas Supri	Karanganyar	-7.59581	110.94926	7	f
+Peternak Murai Batu Medan Super Kota Surabaya	Jalan Bogorami 5 1, Surabaya	-7.25135	112.77703	7	
+Supplier Rubber Fender Kapal, Call 0813-3413-8384	PT Adiyasa Cipta Gemilang, Jalan Kavaleri 19, Malang Kabupaten	-7.90419	112.66480	7	
+Supplier Rubber Fender Kapal, Call 0813-3413-8384	PT Adiyasa Cipta Gemilang, Jalan Kavaleri 19, Malang Kabupaten	-7.87273	112.68359	7	
+Suplier Daster Jombang	GERDU LAUT, SIDOWAREK, NGORO, Jombang	-7.68553	112.25591	7	f
+Diva Supermarket Kraksaan	Jalan Panglima Sudirman, Probolinggo	-7.75923	113.42984	7	
+Supplier Amenities Hotel	Jl Sumber Gareng, Pasuruan	-7.72712	112.72301	7	
+Kantor Hukum Suprianto, Sh & Partners, Advokat & Konsultan Hukum	JL. Raya Paron KM 5, Paron RT 06 RW 01, PARON, Ngawi	-7.43741	111.39359	7	
+HnF Archery Supply	Jalan Rungkut Barata I 19, Surabaya	-7.33620	112.77513	7	
+Hero Supermarket	Jalan Bukit Darmo Boulevard, Surabaya	-7.28075	112.68586	7	f
+Supermarket	Jalan Ali Gunong, Calang, Malang	-7.97364	112.61242	7	f
+Lion Superindo Sidoarjp	Sidoarjo	-7.44067	112.72031	7	
+Supplier Seafood Frozen	Jalan Lebak Premai Utara III 19a, Surabaya	-7.24236	112.77995	7	f
+Appartement Tanglin Supermall	Jalan Puncak Indah Lontar 2, Surabaya	-7.28763	112.67509	7	
+Kali Supiturang (vattendrag i Indonesien, lat -7,75, long 112,23)		-7.75250	112.23112	7	
+Supermama Frozen Foods	Malang	-7.96827	112.64847	7	
+SuperSkin Clinic Pasuruan	Jl. Kh. Wachid Hasyim No.171, Pasuruan	-7.64670	112.90364	7	
+Produsen Supplier Jual Kopi Luwak Asli	Desa Bringin RT.19 RW.08, Kec. Wajak, Surabaya	-7.26294	112.63989	7	c
+Supermama Frozen Foods	Malang	-7.96556	112.64449	7	
+Budidaya puyuh & Ayam kampung super jember	Dusun krajan tengah rt03/10 balung kulon, Jember	-8.30064	113.52213	7	f
+SuperSkin Clinic Probolinggo	Jl. Ahmad Yani No.3, Probolinggo	-7.74459	113.21087	7	
+Superstar Education Surabaya	Ray White Villa Bukit Mas, Jalan Abdul Wahab Siamin 15, Surabaya	-7.29607	112.70667	7	
+Supercamp Lbb-Eic & Music	Jalan Tambak Beras 3, Jombang	-7.52577	112.23400	7	
+Delta Supermall	37,, Jl. Pemuda No.33, Surabaya	-7.26506	112.74846	7	s
+Hokben Supermall Pakuwon Indah	Surabaya	-7.29150	112.67395	7	
+Super Indo	Jalan Babatan Surabaya	-7.31171	112.68517	7	f
+Kantor Akuntan Publik Drs Suprihadi & Rekan	Jl. Bunga Andong Sel. Perum Simpang Soekarno Hatta No.65141 , Malang	-7.94912	112.61821	7	
+Pusat Supplier Stone Crusher Plant 08111987089	Jalan Raya Mojoagung 2, Jombang	-7.56606	112.36238	7	
+Mita jaya suplayer material	kemantren, Mojokerto	-7.45489	112.41500	7	
+Tiberias Pakuwon Supermall Surabaya	Surabaya	-7.29011	112.67540	7	m
+Tiara Supermarket	Jl. Raya Maospati - Ngawi No.45	-7.42825	111.44031	7	f
+Indrakso Suprapto	Jl. Patiunus No.46, Kediri Kota	-7.81930	112.01780	7	h
+Singapore Supermarket Surabaya	Jalan Graha Famili Utara 5, Surabaya	-7.29247	112.67751	7	f
+Agen properti Sidoarjo, Perumahan kraton superblock Krian - Sidoarjo	Dsn. Kasak Ds. terung kulonKec. Krian, Kabupaten Sidoarjo, J	-7.40736	112.58105	7	
+Delta Supermarket Kraksaan	Jalan Panglima Sudirman, Probolinggo	-7.76040	113.42326	7	
+Supplier Buah Frozen Malang	Jalan Candi Mendut 32, Malang Kota	-7.94395	112.63162	7	f
+Pesona Semeru Super trip	Pronojiwo, Lumajang	-8.21600	112.97680	7	
+Wahyu Adhi Suprobo corp	Jalan Ternate 16, Banyuwangi	-8.19501	114.37691	7	
+Mie Perang Level Pedas Super	Jalan K.H.Hasyim Asyari 37, Bangkalan	-7.02753	112.74488	7	f
+Supllier Dimsum Surabaya	Jalan Kapas Krampung 119, Surabaya	-7.24937	112.76025	7	c
+Distributor Supplier Rujak Cireng Brexcelle Surabaya	Jalan Wonorejo 4 47, Surabaya	-7.27192	112.73466	7	f
+Rak supermarket gondola SBY	Sidoarjo	-7.41907	112.57693	7	
+Sumber Lancar Salon Supplier Pandaan	Jalan Pandaan 7, Pasuruan Kabupaten	-7.66752	112.69902	7	
+Bank Mandiri Jaksa Agung Suprapto	Jl. Jaksa Agung Suprapto, Malang	-7.96672	112.63313	7	a
+Jenggermas - Supplier Ayam	RT.01 RW.02,Dusun Guyangan, Desa Sukoanyar, Kecamatan Pakel , Tulungagung	-8.16945	111.80502	7	f
+Supit Urang Wear	Supit Urang Wear, Sidorangu, Watugolong, Kabupaten Sidoarjo,	-7.38824	112.58550	7	
+East Java Super Corridor	Tegalboto Jl. Kalimantan No.42, Jember	-8.16235	113.71301	7	
+Lpk.Supit Urang Perkasa Bwi	Banyuwangi	-8.43941	114.18662	7	
+Mawar Melati Super Laundry	Malang Kabupaten	-7.93647	112.75647	7	
+Super Bakso Ponorogo	Ponorogo	-7.86508	111.45168	7	f
+Bong Supit Koeng	Dusun Sabuk RT.07/RW.04 Lor Gapuro Tanggulangin, Wonogiri	-7.82837	111.15261	7	
+Sinar Makmur Supermarket	Jl. Tentara Genie Pelajar (TGP) No.10, Blitar	-8.10192	112.16882	6	f
+Betta Solo - Suplayer Bibit Ikan Solo Raya	Jalan Grogol Sukoharjo 3	-7.63472	110.91187	6	
+SuperSkin Lakarsantri	Jl. Lakarsantri No.37, Lakarsantri, Kec. Lakarsantri, Surabaya	-7.29908	112.63290	6	
+Ayam Geprek Super Pedas	Batu	-7.87163	112.52711	6	f
+Warung Kuthuk Supeno	Jalan Raya Kebalandono, Lamongan	-7.10042	112.23786	6	f
+Ayam Geprek Mr. Suprek Kusuma Bangsa	Jl. Melati No.17, Surabaya	-7.26051	112.75103	6	f
+Hero Supermarket	Jalan Dharmahusada Indah Timur 35-37 Mal Galaxy Bl G/40-41, Surabaya	-7.27445	112.78198	6	f
+Muraa Supermarket Malang	Jalan S Supriadi 42, Malang	-8.01303	112.62035	6	
+Muraa Supermarket Malang	Jalan S Supriadi 42, Malang	-7.99378	112.62032	6	
+Kapok Fiber Supplier	Pasuruan	-7.68818	112.70634	6	
+Superkids	Ruko Taman Pd. Indah, A-25, Surabaya	-7.31400	112.69842	6	
+Klinik Supratiknyo	Jl. Kertajaya Indah Tengah No.27, Surabaya	-7.28218	112.77658	6	
+Ar Rahman Suplier	Jalan Kiai Tamin 3, Malang	-7.98742	112.63062	6	s
+Supplier Kopi Jawa	Jl. Raya Malang - Surabaya, Gang Kopi - Lemahbang, Pasuruan	-7.70351	112.71063	6	c
+Sinar Jaya Abadi Surabaya Bangunan Teknik Supplier, Retail dan Consult	Jalan Iris 4, Surabaya	-7.25307	112.74841	6	
+Jetak Langenhargo SUPER	Pati	-6.77748	111.03548	6	
+Kedai Kopi Wijaya Sumbersari by pak yon coffee supply	Jl. Bengawan Solo No.19, Jember	-8.16795	113.70992	6	c
+Suplier Madu al Qubro I Jual Madu Premium al Qubro 085606648555	Jl Sawahan DKA 4 No 12, Surabaya	-7.25670	112.71712	6	
+Bata tempel super	Mojosari	-7.52650	112.52801	6	
+Hero Supermarket	Jalan Kawi Atas 58, Malang Kota	-7.97510	112.61909	6	f
+Soto Depot Kita Hj. Supini	Jl. Laras Liris No.98, Lamongan	-7.11320	112.41613	6	f
+Super Indo	Jalan Panglima Sudirman, Kediri Kota	-7.81275	112.00381	6	
+Super Galaxy Ponsel Sambi	Jalan Raya Sambi-Kediri, Kediri Kabupaten	-7.98298	112.03481	6	
+Rumah Praktek Dr. Suparmin	Jl. Sam Ratulangi No.33, Jombang	-7.54792	112.23476	6	h
+bengkel supri sumberagung	Gandusari	-8.05510	112.27853	6	
+Super Smart Study Center	Jalan Darsono (Selatan Lab. Darsono) Ngaglik Batu	-7.87000	112.52801	6	
+Thomasong Dental Supply Sentrum	Jl. Embong Wungu No.11, Surabaya	-7.26640	112.74348	6	h
+Bazic SuperStore	Jalan S Supriadi 42, Malang	-8.01303	112.62035	6	
+Galaxy SUPER STORE	Jln P Sudirman, Selatan Polsek Bandung, Bandung, Tulungagung	-8.17124	111.78629	6	
+Super Engineering	Jl. Pergudangan Meiko Abadi No.D17, Sidoarjo	-7.39038	112.74934	6	
+Mr Suprek Ayam Geprek	Keputih Tegal Timur 84b, Tenggilis mejoyo AA 12, Medokan Asr, Surabaya	-7.29168	112.80173	6	f
+toko SUPER	Ruko Pasific Megah, Jalan Dupak A/16, Surabaya	-7.24543	112.72580	6	s
+Golden Supermarket	Jl. Hayam Wuruk No.121-125, Kediri Kota	-7.81515	112.01890	6	
+Samudera Supermarket Kediri	Jl. Brigjen Katamso No.1, Kediri Kota	-7.82753	112.01079	6	
+Nasi Goreng Super Pedas Sentra Batik	Jl. Maospati - Solo No.55, Sragen	-7.42739	111.02242	6	f
+Warung Makan Ayam Bakar Anjuk Ladang Pak Suparji	Jalan Anjuk Ladang 2, Nganjuk	-7.61839	111.89781	6	f
+Supplier/distributor Tas & Dompet Import Jimshoney	jl trip banyakan rt 04 rw 02 banyakan, Kediri	-7.76267	111.97826	6	
+BPJS Family Physician Health dr. Eni Suprapti	Gg. 10, Malang Kota	-8.00240	112.62959	6	h
+suparto	Jalan Jambu I 37, Jombang	-7.56265	112.22221	6	
+Gajah Mada Supermarket	Jalan Gajah Mada, Indonesia, Pasuruan	-7.64665	112.90282	6	
+Digal It Support	Dsn. Panggungwinong Ds. Sumberagung Rt03Rw06 Kec. Panggungre, Blitar	-8.24727	112.28977	6	
+Es Teh Solo Letjen Suprapto	Jl. Letjend Suprapto No.127, Tulungagung	-8.06373	111.91540	6	c
+PT.Superior Prima Sukses (BLESSCON)	Ds Kembangringgit Kec Pungging, Mojokerto	-7.52597	112.60245	6	
+PT. Supa Surya Niaga	Pergudangan Sinar Gedangan Blok C8-9, Sidoarjo	-7.39319	112.75185	6	
+Chiaki Baking Tools & Supplies	Jl. Wonorejo II No.122, RW.04, Surabaya	-7.26751	112.73033	6	
+Parks Blora Superblock	Jalan Gor Tegalgunung Karangjati Kec. Blora	-6.96442	111.42011	6	
+"Bakso Super "Daging Sapi""	Jalan Dukuh Kupang Barat, Surabaya	-7.28081	112.71095	6	f
+Nasgor Super Pedas Sentra Batik	Sragen Tengah, kec.sragen, kabupaten Sragen Jawa Tengah	-7.41412	111.01575	6	f
+Kraton Superblock, by pass lrian	Jl. Raya Lilium Barat No.B/23, Sidoarjo	-7.40361	112.57460	6	
+Mete Super Wonogiri	Jl cempaka V Pokoh Wonoboyo Wonogiri	-7.81175	110.94217	6	
+Basmalah Supermarket	Bondowoso	-7.97744	113.89590	6	f
+Super Galaxy	Jember	-8.29131	113.69311	6	
+Pangsit Mie Ayam Simpang Super	Jalan Simpang Darmo Permai Selatan VII, Surabaya	-7.28115	112.68058	6	f
+Supermall pakuwon indah	Jalan Puncak Sambisari 2, Surabaya	-7.28011	112.67654	6	s
+Kaffah Pro - Muslim Super App	Jalan Nginden II 126, Surabaya	-7.30182	112.76868	6	
+Supermarket Jago 2	Jalan Taruna VII 19, Sidoarjo	-7.36706	112.70638	6	
+Bakso Super	Jalan Raya Besuki, Situbondo	-7.73531	113.68946	6	f
+Perumahan Superblok Krian - Sidoarjo	Kraton Kel., Krian, Sidoarjo, Indonesia	-7.40520	112.57030	6	
+GAYUH Rahayu BATIK, WA 0817-0666-635, Supplier Baju Batik Tangan Perta	Jl.Raya Masaran - Plupuh KM 1, Pakis , masaran, Sragen	-7.47107	110.92815	6	
+Cahaya Super	Jl. Raya Kudus - Pati No.KM 2	-6.75793	111.01823	6	
+Supralita Mandiri. PT	Jalan Bandulan 8, B / 14, Malang	-7.98258	112.60551	6	f
+Super Potato Crunch Lawang	Jalan A Yani 34, Malang	-7.82607	112.71294	6	f
+Kito Supermarket	Jalan Raya Mulyosari, Surabaya	-7.25959	112.79559	6	
+Graha SA Mojosari Supermarket Bahan Bangunan Terlengkap	Jalan Brawijaya 29, Mojokerto Kabupaten	-7.52025	112.56522	6	
+Supri	Pucang Tuwo Village, RT.003/RW.006, Pucangtuwo, Gedompol, Do, Pacitan	-8.15176	110.92309	6	
+Supplier Dimsum Mbledos	Jalan Kalijudan 25, Surabaya	-7.25467	112.78123	6	f
+Bong Supit Masaran | Sunat Modern	Jl. Raya Sragen - Solo	-7.46827	110.93390	6	
+Sup Sehat Kaki Kambing Cak Yus	Jl. Raya Nginden No.99, Surabaya	-7.30368	112.76231	6	f
+SUS Mebel Jati Super	Blitar	-8.18617	112.29807	6	
+PT.Superior Prima Sukses (BLESSCON)	Ds Kembangringgit Kec Pungging, Mojokerto	-7.52760	112.59264	6	
+Minimarket Suprobo FSJG	Jl. Suprobo No.58, Banyuwangi	-8.56459	114.09573	6	s
+Toko Alat Listrik and Catering Suparani	Sobo, RT.04/RW.06, Pasuruan	-7.60466	112.71321	6	
+Avan Supermarket	Jl. Tumenggung Suryo No.32, Malang Kota	-7.96418	112.64001	6	f
+Supplier Daging Burger, Roti Burger dan Kebab	Jalan Randu 74, Surabaya	-7.22653	112.76313	6	f
+Superfaroz	Jalan M H Thamrin 60, Gresik	-7.15762	112.65282	6	f
+Supplier Pasir & Batu Kediri	7°52'45.0S 112°03'12 Jalan Raya Joho Dsn.Pandean Ds.Joho RT/, Kediri Kabupaten	-7.87919	112.05338	6	
+All dispaly toko dan supermarket	Jalan Kedungdoro 2d, Surabaya	-7.26018	112.72781	6	
+Taman Supplier	jl.imam bonjol 19 wlingi, Blitar	-8.08761	112.32224	6	f
+Seaquest Seafood Supplier	Jalan Mastrip 10, Surabaya	-7.32372	112.70934	6	f
+Bakso Super Daging Sapi Terbit Mantep	Jalan R Suprapto No .60, Grobogan	-7.08982	110.91412	6	f
+Wijaya Department Store and Supermarket	Jalan Muhammad Husni Thamrin 15-23, Banyuwangi	-8.20460	114.37362	6	f
+Super Oyo 1579 Kate'el Inn	Jl. Letjen S Parman No.26, Banyuwangi	-8.23714	114.35692	6	
+Bakso Urat Super	Jl. Raya Sumber Brantas, Batu	-7.78073	112.52839	6	f
+Supermall Surabaya Convention Center, PTC	Matahari, Jalan Puncak Indah Lontar 2, Surabaya	-7.28743	112.76601	6	s
+Apollo Super Store	Jalan P Diponegoro 96, Tulungagung	-8.06798	111.90132	6	f
+Suplier material sport	Jl. Tenggilis Mejoyo Utara V No.21, Surabaya	-7.31889	112.76201	6	
+SuperGame Mlokorejo	Jl.Raya kencong krajan timur mlokorejo, Jember	-8.16937	113.72011	6	
+Bakwan Supri	130,, Jl. Jagalan No.128, Surabaya	-7.24772	112.74307	6	f
+Juragan Genteng Super	DS.SARIP, RT. 01 / RW. 04, DESA KARANGASEM, KEC. WIROSARI, K	-7.00662	111.11279	6	
+Doremi Chicken Dira supermarket Balung Jember	BALUNG JEMBER JAWA TIMUR	-8.28185	113.52976	6	f
+Branded Matahari Super Mura	Rembang	-6.71326	111.34557	6	
+Alfamidi Super Dr. Soetomo	Jalan Dokter Soetomo, Pasuruan	-7.60225	112.79165	6	f
+Blengerr Chinese Food Super	Jl. Ahmad Yani No.25, Probolinggo Kota	-7.74543	113.21872	6	f
+0813 3342 6939 Supplier Jual Madu Asli di Kampak Trenggalek	jl raya kampak, Trenggalek	-8.06875	111.71447	6	f
+supremesneakersurabaya	Plaza Surabaya, Jl. Pemuda No.33-37	-7.26478	112.74870	6	
+Kueku Bakery Supply	Jalan Bareng Kulon 851, Malang	-7.97782	112.62032	6	f
+SSCC Supermall Pakuwon Indah, Surabaya	Jalan Puncak Indah Lontar, Surabaya	-7.28364	112.67156	6	s
+Suppliyer Terpal Kolam Ikan Bulat Depok	Jalan Masjid 12, Bojonegoro	-7.16288	111.88387	6	
+Super World	Jalan Ahmad Yani 19, Pasuruan	-7.59808	112.78268	6	
+Supermarket Pasir	8f8d8532318082e, Tulungagung	-8.02127	111.93233	6	f
+Suplayer batu kumbong	tuban semanding	-6.95690	112.10126	6	
+Suplier Benih Padi Unggul Blitar	Jalan Talun 7, Blitar	-8.13311	112.24429	6	
+Toke Menjangan - Superior Double Room	Buleleng	-8.13910	114.58189	6	
+Gresik Wedang - Supplier Grosir Wedang Secang dan Uwuh khas Yogya	Komplek Ruko no.6 Perumahan Bukit Randuagung Indah, Gresik	-7.15492	112.61446	6	c
+Warung Makan Ibu Sup	Desa Banyuanget No.68359, Situbondo	-7.72324	113.60667	6	f
+Super Potato Crunch Lawang	Jalan Ahmad Yani 14, Malang	-7.82975	112.69019	6	f
+PT. Supracor Sejahtera	Jl. Raya Pungging-Mojosari, Pungging, Mojokerto Kabupaten	-7.52307	112.58926	6	
+Avan Supermarket	Plaza Dieng, Malang Kota	-7.97358	112.61186	6	f
+Ramuan super STMJ	Jalan Raya Mulyo Agung, Malang Kabupaten	-7.91235	112.58363	6	f
+Super Executive Kost	Jl. Ketintang No.171, Surabaya	-7.30888	112.72727	6	
+Supplier Baut dan Mur di Gresik, WA 0812-3356-2857	Peganden, Manyar, Gresik	-7.15078	112.64581	6	
+PT Angkasa Pura Suport	Perumahan Surya Inti Permata, Blk. C No.23, Sidoarjo	-7.38423	112.75678	6	
+Mie Lidi Super Sapu Jagad	Jl. Banyu Anyar, RT.06/RW.01, Malang Kabupaten	-8.14009	112.64277	6	f
+Kebab Turki Baba Rafi - Superindo Citra Harmoni	Jl. Raya Beringin Kulon, Sidoarjo	-7.37246	112.65073	6	f
+Nasi Goreng dan Bakmi SPECIAL SUPER PEDAS	Jalan Sudiro, Batu	-7.87111	112.52380	6	f
+Depot Blenger - Chinese Food Super	Jl. Jaksa Agung Suprapto, Mangkujayan, Ponorogo	-7.86503	111.45778	6	f
+Jl. S. Supriadi II/07 Sukun, Malang	Jalan S Supriadi ii/07, Malang	-7.98732	112.62280	6	
+SS super sambel	Jalan Hos Cokroaminoto, Kudus	-6.80565	110.85613	6	f
+Tembakau Super	Banyuwangi	-8.41511	114.32778	6	f
+Suplyer Sembako Pati	Pati	-6.77948	111.10596	6	f
+Garasi Supermarketmobil	Jl. Griya Amarta, Malang Kota	-7.93997	112.58942	6	
+ALHAMRA Restaurant - Jaksa Agung Suprapto	Jl. Jaksa Agung Suprapto No.19, Surabaya	-7.25887	112.74622	6	f
+Yayasan Supporter Surabaya	Jl. Simpang Dukuh No.1, Surabaya	-7.26114	112.74201	6	
+CV. Sentral Medical Support	Jl. Sidomukti Cengkarukwatu No.01, Pasuruan	-7.78767	112.73955	6	
+Alfamart Letjen Suprapto Kdr	Jalan Letjen Suprapto 39, Kediri Kota	-7.82146	112.02777	6	
+Sate Kelapa Daging Super Mantap	Surabaya	-7.31331	112.76617	6	f
+Supplier Baut dan Mur di Gresik, WA 0812-3356-2857	Peganden, Manyar, Gresik	-7.13700	112.59499	6	
+Supplier Icepack Coolpack Pembeku Eskrim Murah O81234456632	Taman Pondoklegi Blok C 10, Sidoarjo	-7.36798	112.72363	6	
+Supplier Salon & Kosmetik Pingky	Jl. Latsari II No.25, Tuban	-6.89105	112.04633	6	
+Star Premier Supply	Jalan Kapasari 100, Surabaya	-7.24504	112.75140	6	h
+Manggolo Martabak Super	Jl. Soekarno Hatta – Katang – Kediri	-7.78753	112.04257	6	f
+Padepokan Supranatural Tenaga Dalam Langit Pitu	Jalan HOS Cokroaminoto, Trenggalek	-8.05052	111.71079	6	
+All dispaly toko dan supermarket	Jalan Kedungdoro 1, Surabaya	-7.25871	112.73338	6	
+Supplier Daging Sapi	Jalan Medayu Utara I 67, Surabaya	-7.31837	112.80089	5	f
+Laptop second builtup super murah	Tong Tji, Jalan Ahmad Yani 73, Surabaya	-7.29402	112.76810	5	
+Jatirejo Computer Supplayer Komputer Dan Perlengkapanya	Trenggalek	-8.14030	111.69656	5	
+BSI KCP Purwodadi Suprapto	Jl. R.Suprapto No.90, Grobogan	-7.09279	110.91377	5	a
+Supplier ATK Jawa Timur	Grand Royal Regency 1, Sidoarjo	-7.37419	112.70551	5	
+Bakso Super Rasa	Jl. Deltasari Indah, Sidoarjo	-7.36489	112.73410	5	f
+Yamaha Music K2C Supermall Pakuwon Indah	Jalan Supermall Pakuwon Indah, Unit I-1001, Surabaya	-7.28834	112.67228	5	
+Telp/WA : 0857-0858-1174 Agen Supplier Wedang Uwuh Surabaya Sidoarjo G	Jl. Taman Bungkul, Darmo, Kec. Wonokromo, Kota SBY, Jawa Tim, Surabaya	-7.29098	112.73880	5	
+SuperSkin Kenjeran	Jalan Kenjeran 353, Surabaya	-7.24681	112.77464	5	h
+Unity Supra Bojonegoro	Kopdar di Jln. Panglima Sudirman (depan kantor dinasker pas 	-7.15245	111.88226	5	
+Super Glow	Jalan Soekarno Hatta A/5, Malang	-7.93951	112.63171	5	
+Supra Tour And Travel	Luky Advertising, Jl. Tumapel No.37, Surabaya	-7.28387	112.74146	5	
+SuperSofa	Jl. Mayjend. Jonosewojo No.2, Surabaya	-7.29032	112.67395	5	
+Superstar Education Surabaya	Dian Istana 12, Surabaya	-7.30823	112.79156	5	
+Surya Sayur Vegetables Supplier	Desa Gendro Dusun Tuban, Kecamatan Tutur Nongkojajar, Pasuruan	-8.00956	112.75124	5	
+Dr. Mursito Suprapto	Jl. Nusakambangan No.44, Malang Kota	-7.98751	112.62540	5	h
+Resto-Mart Kitchen Super Store	Jalan Raya Kertajaya 41-43, Surabaya	-7.27726	112.75227	5	
+Super Holding Farm	desa pendem kec junrejo, Batu	-7.90169	112.58614	5	f
+Suppliyer Terpal Kolam Ikan Bulat Depok	Jalan Masjid 12, Bojonegoro	-7.19207	111.92329	5	
+Super Burger and Cafe	Jl. Kol. Sunandar No.44, Blora	-6.97300	111.41455	5	f
+Avan Supermarket	Citra Harmoni, Sidoarjo	-7.37644	112.64381	5	
+Supplier Jilbab Murah	Pasar Pasinan Blok E17 Lemah Putih Wringinanom, Gresik	-7.38813	112.56577	5	
+Rak Supermarket / Gondola Minimarket	Galaxy Mall 3, Surabaya	-7.27327	112.74692	5	f
+PT Star Paper Supply	Jl. Sumber, Mojokerto Kabupaten	-7.56640	112.64032	5	
+SuperSkin Pasuruan	Jalan KH Wachid Hasyim 169, Pasuruan	-7.64649	112.90341	5	
+Sate Legend Wr. Supratman	Jl. WR. Supratman No.52, RT.001/RW.14, Surabaya	-7.27977	112.73651	5	f
+Parkiran Pakuwon Supermall	Gresik	-7.15313	112.59364	5	
+Christi General Supplies	Jalan Kahuripan 8, Sidoarjo	-7.46542	112.71767	5	f
+Hokben Supermall	Surabaya	-7.34008	112.67609	5	f
+Lavish Studio At Orchard Supermall Mansion Apartment	Surabaya	-7.28843	112.67500	5	
+Super Pintar: Bimbel Private Offline Surabaya	Jl. Lidah Wetan Gg. III No.62, Surabaya	-7.30413	112.66618	5	
+Metronome Resto - Cafe and Homestay supported by Goeboeg Dau	Jl. Depan, Krajan, Sumbersekar, Dau, Kab. Malang	-7.94304	112.57353	5	
+Roxy Supermaket	Jalan Jenderal A Yani 21,Penganjuran,Banyuwangi	-8.22365	114.36686	5	f
+Supplier Mur Baut & Sparepart Sepeda Motor	PERUMTAS 3 BLOK A6 NO.17 WONOAYU Sidoarjo	-7.44115	112.62991	5	
+Abon Ayam Super Tunggal Roso Ngawi	Jalan Supriyadi 1, Ngawi	-7.41172	111.45947	5	f
+0853 3645 8751 Supllier Madu Murni Terbaik di Bekasi Jawa Barat	Madiun	-7.64456	111.52906	5	
+Oppo Apollo Pakuwon Mall (Supermall )	PAKUWON MALL, Lantai 1 Corridor C6-006 (Samping Kkv arah mas, Surabaya	-7.28916	112.67575	5	
+yogsrw supermarket	Surabaya	-7.32385	112.76745	5	f
+Madu Khadijah : Pusat Supplier & Distributor Madu Asli	Jalan Raya Arosbaya 1, Bangkalan	-6.95126	112.82597	5	
+Supplier Alpukat Mentega Terpercaya	Jalan Thamrin ds Manding Purwosari Wonoasri Madiun	-7.54995	111.65216	5	f
+MPStore SuperApps	Ruko Khayangan Residence Blok RA Lt.2, Bangkalan	-7.03935	112.76210	5	
+Bibit Cabe Jamu Super - Mahakam Farm	Mahakam Farm, Jl. Manggar XI, Kel. Gebang, Kec. Patrang, Jem	-8.16176	113.69312	5	
+KandoyoGroup supplier kayu Kalimantan	Jalan Raya Jati 24C, Sidoarjo	-7.44304	112.69054	5	
+KandoyoGroup supplier kayu Kalimantan	Jalan Raya Sarirogo 12, Sidoarjo	-7.44087	112.68301	5	
+Barokah Tanaman Super	jl kawedanan ll turen, Malang	-8.16629	112.69415	5	f
+KD FARM Suplier Unggas	Jalan Raya Jekulo 10, Kudus	-6.81520	110.92332	5	
+Aroma makasar sup konro	Jalan Perak Timur 544, Surabaya	-7.20071	112.73328	5	f
+Apotek Jagung Suprapto	Jl. Jaksa Agung Suprapto No.58, Gresik	-7.16153	112.65121	5	h
+Celebrity Fitness Supermall Indah, PTC	SPI, Surabaya	-7.28567	112.64958	5	
+Supermarket Rumah Malang	Jalan Koptu Yatemo 11, Malang	-7.16540	112.65469	5	
+Fanda Party Supplies	Jl. Taman AIS Nasution No.31, Surabaya	-7.26823	112.74380	5	
+seriola fishing supply	Jl. Kalijudan Asri Indah No.48, Surabaya	-7.25854	112.78003	5	
+Honda Super Cub Indonesia	Jalan Tales I 1, Surabaya	-7.30400	112.73918	5	
+Suplayer Material Bangunan, Penyedia Dump Truck Serta Alat Berat Jembe	Jalan Brigjen Katamso 45, Jember	-8.18703	113.75817	5	
+UD Kurnaiwan Putra - Supplier beras poles, bekatul dan sekam	Jalan Jambangan Grompol 7, Sragen	-7.51860	110.98376	5	
+Barokah Makmur Building Supply Store	Blitar	-8.03479	112.18167	5	
+Tembakau super	Sumberejo,sukodono,lumajang	-8.12250	113.23724	5	
+Super ADW UD Kristade	Jalan Pramuka 190, Kediri	-7.89590	111.99844	5	
+Sukses Sejahtera Suplier Cafe	Jalan Ir Juanda Damasih 6, Sidoarjo	-7.40637	112.76077	5	c
+Super Premium	Ds.Sumari RT : 04 RW : 02 Kec.Duduk Sampeyan	-7.17136	112.53094	5	
+Point Coffee - Letjend Suprapto (TSRC)	Jl. Letjen Suprapto No.11-A, Sidoarjo	-7.35692	112.76498	5	c
+Soto madura super	Jl. Raya kedung baruk , jl. Rungkut asri RL, Surabaya	-7.31085	112.77585	5	f
+Cotton House Pati, Konveksi Seragam, Penjahit Seragam, Supplier Seraga	Jalan Kol. Sugiono 10C, Pati	-6.74340	111.03406	5	
+Supplier Air Santri	Jl. Jambangan No.147, Surabaya	-7.32190	112.71159	5	
+Baskin Robin Supermall	Surabaya	-7.30482	112.73065	5	f
+GM Supermarket	Jalan Panglima Besar Sudirman 46, Lumajang	-8.12902	113.22425	5	f
+Indomaret WR Supratman	Jl. W.R. Supratman, Malang Kota	-7.96614	112.63754	5	s
+Giant Supermarket Banyuwangi	Jalan Basuki Rachmat Banyuwangi	-8.20725	114.37450	5	s
+Samudra Supermarket	Jalan Dr. Sutomo, Bojonegoro	-7.15369	111.88107	5	f
+Levis Pakuwon Supermalll	Surabaya	-7.28889	112.67467	5	
+UD. Batu Kumbung Super Tuban	Tuban	-6.92810	112.03562	5	
+Supriadi Koi Center	Jalan Bakung 3, Blitar	-8.09974	112.16473	5	
+CV. Gabriel Pradana supplier kebutuhan sekolah	jln Umar Said Sumbo NO17 RT5 RW2 Desa Masanganwetan kecamata	-7.39601	112.71628	5	
+Super Power Chemical	Surabaya	-7.34908	112.74513	5	
+Supplier Kandang Ayam, Kucing dan Kelinci Wonosalam, Jombang	Pokah mangirrejo wonosalam, Jombang	-7.70620	112.37286	5	
+Attanwir Super Model	RT.009/RW.003, Bojonegoro	-7.17458	112.01777	5	
+Kolam Pemancingan " ALAM INDAH " Bu. Suparti	Jalan KH Abdul Qodir Zaelani 3, Malang	-7.98490	112.65047	5	
+IftithaR Gallery - Suplier Kesenian Jaranan dan Barongan	jl. raya sumber jiput kelurahan Rejomulyo Kota Kediri	-7.85585	112.01784	5	s
+Periplus BookStore - Pakuwon Trade Center (Supermall)	Surabaya	-7.34603	112.75249	5	
+Munjiati Supriyanto	jl. gang asyafiiyah rt/rw 02/03 gadon tambakboyo, Tuban	-6.90000	112.05000	5	
+Lontong Tahu Mbah Supi	Jl. Kol. Sunandar No.8a, Blora	-6.97237	111.41010	5	f
+Superstar Tristar	Jalan Soekarno Hatta 27, Malang	-7.93948	112.63126	5	
+Supaya Grobogan Maju	Jalan Mark Zuckerberg no 1 Purwodadi, Grobogan	-7.09804	110.91294	5	
+KandoyoGroup Suplier Kayu Kalimantan	Sidokepung Kel., Buduran, Sidoarjo, Indonesia	-7.42093	112.70074	5	
+Supplier Durian Praktis	Jalan Dr Sutomo 24, Nganjuk	-7.60638	111.89761	5	
+Support Dakwah Community	Bembem, RW.rt2 rw2, Sukoharjo	-7.65477	110.86091	5	
+RAJA DAUN superstore	perum d'Kebonsari Village blok Camelia 5, Jember	-8.19198	113.71124	5	f
+Suparma	Jalan Mastrip 856, Surabaya	-7.34183	112.67397	5	
+Warung Belut SUPERHORE	Jl. Panglima Sudirman, Pasuruan	-7.65806	112.89619	5	f
+Pabrik Rak Supermarket & Rak Gondola Display Toko Ritel	Jawa Timur Indonesia, Gresik	-7.24949	112.58704	5	
+Distributor of Industrial Supply	Graha Anggrek Mas Regency 48, Sidoarjo	-7.43968	112.70541	5	
+Agen JATIM Pupuk Organik Super Aci & Rentcar	Jalan Jambangan 81, Surabaya	-7.31826	112.71180	5	
+Mie Perang Level Pedas Super	Jl. Kapten Syafiri Gg. VI No.41b, Bangkalan	-7.02617	112.75789	5	f
+Monumen Patung W.R. Supratman	Jl. Kenjeran, Surabaya	-7.24348	112.76079	5	
+Unit Supplier Air Tawar	Jl. Perak Timur No.294, Surabaya	-7.21424	112.73370	5	
+Perseba Super Bangkalan	Jalan KH M Yasin 46, Bangkalan	-7.03058	112.74612	5	
+Pengrajin Perak & Alpaka Super. Kerajinan Perak Bangil	Jalan Layur Gempeng, Pasuruan	-7.60402	112.82066	5	
+Falina Superior	Desa Jabung Kecamatan Talun, Blitar	-8.11362	112.18140	5	
+Kantor Manajemen Supermall Pakuwon Indah	Supermal Pakuwon Indah, JL Puncak Lontar Indah No.2 Lower Gr, Surabaya	-7.28975	112.67598	5	
+Hero Supermarket	Jalan Pahlawan 2, Sidoarjo	-7.44897	112.71307	5	f
+Supplier Jual Bubuk Herbal Probolinggo 0823-5081-8416	Jalan Raya Sebaung 3, Probolinggo	-7.81299	113.31874	5	
+Suplier Mesin Laundry	Jalan Dukuh Kupang Barat II 16b, Surabaya	-7.27774	112.71098	5	
+Bumbu Pecel - Ibu Supini	Jalan Manukan Subur VI 32f, Surabaya	-7.26039	112.67104	5	f
+Warung Mbah Supar	Karanganyar	-7.75197	111.02588	5	
+Batako press super	Rajekwesi raya, Mojokerto	-7.43292	112.46127	5	
+Martabak and Terang Bulan Super Wisman	Komplek ruko, Jl. Raya Wiguna Utara Jl. Raya Wiguna Tengah N, Surabaya	-7.33414	112.79974	5	f
+Supplier frozen food di surabaya	Jalan Kedinding Lor Gang Lamtana 39, Surabaya	-7.22016	112.77209	5	f
+Mahkota Salon Supplier	Ruko Jati Kepuh, Sidoarjo	-7.46916	112.71568	5	
+Wood Furniture Wholesale Supplier	Jalan Klampis Semolo Barat 25, Surabaya	-7.29704	112.77698	5	
+Super Green Tanaman	Jl. Kali brantas Juwet Ngronggot Nganjuk	-7.67487	112.05505	5	
+Toko Grosir Agen Distributor Supplier Jual Sparepart Lampu Barokah 3	Jl. Raya Sebaung, Kertah, Sebaung, Gending, Probolinggo	-7.81073	113.31200	5	
+Sup Buntut	Pasar besar, Malang	-7.95724	112.63200	5	f
+Sop Kaki Kambing Sapi Supri Jangkung	Arief Rahman Hakim No.65-A, RT.000/RW.00, Surabaya	-7.28940	112.77911	5	f
+Bakso Super Mie Ayam Malvinas	Jalan Raya Solo-Tawangmangu, Karanganyar	-7.57126	110.87891	5	f
+Super Ball Futsal Center	Jalan Sidotopo Wetan 1, Surabaya	-7.23298	112.75739	5	
+Masjid Suprapto	Jalan J A Suprapto 3 58, Malang	-7.96571	112.63042	5	m
+Trijaya Dental and Medical Supply	Jl. Praban No.46, Surabaya	-7.25577	112.73528	5	h
+WA 0878 3609 2333, Supplier Baju Batik Tangan Pertama	Jl Raya Masaran Plupuh KM1, Masaran< Sragen	-7.46290	110.93029	5	
+Supranusa Rubber International	Sidoarjo	-7.39247	112.62273	5	
+Supercell Acc Handphone	Jl.WR Supratman. depan indomaret Pajeksan, Pati	-6.71192	111.14635	5	
+Jas Suparman cemani majapahit	Dsn dogong RT 01 RW 13 DS GOGODESO Kec Kanigoro Blitar Jawa 	-8.14384	112.17934	5	
+Bakso Super Cak Man	Jl. Raya Lumajang - Probolinggo, RT.02/RW.01	-8.02379	113.23443	5	f
+Batu kumbong umpak pondasi boto putih tuban super murah	Jl. Raya batu malang No. 99	-7.96674	112.64551	5	
+Supplier Susu Kambing Etawa Jawa Timur LABN GOAT 0895335640042	Jalan Krukah Utara 16, Surabaya	-7.29373	112.75346	5	
+Mahameru Supplies	Ruko, Jl. Kalijudan Elok No.II D, Surabaya	-7.25485	112.78128	5	
+Support Computer Banyuwangi	Dasri, Tegalsari, Banyuwangi Regency, East Java, Genteng	-8.37270	114.12576	5	
+Super Skin Surabaya	Jalan Margorejo 65, Surabaya	-7.31448	112.73898	5	
+Craft Supply Co	Jl. Tamtama No. 519 Purwokerto Ngadiluwih, Kediri	-7.89966	111.99944	5	
+Supertop swalayan	Kediri Kabupaten	-7.77836	112.17336	5	
+Tahu Bakso Super	Jalan Gotong Royong 23, Malang Kabupaten	-8.02475	112.61639	5	f
+Supplier Alat Fitness Surabaya	The Royal Crown Palace RA no 36 Sidoarjo, Surabaya	-7.29062	112.71700	5	
+Super Sangkar	Jl. Mulyomukti No.Kel No.11, Surabaya	-7.23939	112.62308	5	
+Mitra10 Supermarket Bahan Bangunan	Jl. Ahmad Yani No.270, Menanggal, Kec. Gayungan, Surabaya, J	-7.34135	112.72885	5	
+YokMurai : Burung Murai Batu Medan Super	Kedinding Lor Melati, Surabaya	-7.21999	112.77274	5	
+Warkop Galih N Supri Travel	Jalan Raya Pucakwangi, Pati	-6.84310	111.12022	5	c
+CV Prasetya - Supplier Bahan Bangunan Kontruksi Dan Sipil	Permata Sidoarjo Regency 4	-7.50393	112.70061	5	
+Suplayer, Pupuk Organik cair dan granul, Wa/Telp: 0815-5398-1168	Nglegok, Blitar Kabupaten	-8.03901	112.20554	5	
+Dr. H. Supriyadi (Dr Istiqomah Antik)	Jl. Raya Wonogiri	-7.81905	110.92377	5	h
+Nasi Pecel Bu Supan Pasar	Pojok Perempatan Barat Pasar, Bondowoso	-7.91300	113.81892	5	f
+Warkop supir	Jl. Ahmad Yani No.3b, Sidoarjo	-7.44438	112.71972	5	c
+Decision Support System Laboratory	Jalan ITS Raya, Surabaya	-7.27832	112.79217	5	
+Super Bak Pao	Jl. Kupang Jaya No.16, Surabaya	-7.27406	112.69894	5	f
+Crazy Tattoo Supply	Jl. Dukuh Kupang Timur I No.16, Surabaya	-7.28271	112.72053	5	
+PT. Supralita Mandiri Surabaya	Jl. Raya Wisma Tropodo No.1A, Sidoarjo	-7.35714	112.76424	5	f
+Dokter Gigi Agus Suprapto	Jl. Raya Dukuh Kupang Barat, Surabaya	-7.28281	112.70844	5	h
+Yopie salon supermal	PTC supermall, Surabaya	-7.28605	112.67621	5	
+Oranyono Salon Suplier	Jl. W.R. Supratman No.01, Tulungagung	-8.05601	111.90032	5	
+Genteng Karang Penang SUPER	Tlambah, Karang Penang, Sampang	-7.00969	113.37467	5	
+Genteng Karang Penang SUPER	Tlambah, Karang Penang, Sampang	-7.03355	113.38647	5	
+Super Benih	Perumahan Kresna Asri No.20 Blok Q, Malang Kabupaten	-8.00235	112.59032	5	f
+Bakso Super Sugihwaras 2	Jl. Prambon-Tanom, RT.01/RW.02, Nganjuk	-7.65651	112.01204	5	f
+Mie Ayam Bakso Pak Supar	Jalan Banyumeneng-Kradengan, RT.05/RW.02, Ngawi	-7.49399	111.22283	5	f

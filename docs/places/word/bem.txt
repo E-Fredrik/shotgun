@@ -1,0 +1,31 @@
+Bemax BengkelMobil	Jl. Raya Ngeduk, Dusun Singgahan, Tunggulrejo, Kec. Singgaha	-7.01862	111.78435	9	
+Warung Bemo 99	Jl. Gubeng Kertajaya VI D No.99a, Surabaya	-7.28055	112.75429	9	f
+bemoid	Jalan Simpang Santoso Dalam 28, Malang	-7.98418	112.67818	8	
+Bem Stamidiya	komplek PP Al-Hamidiyah Sen asen Konang 69175 Bangkalan Jawa	-7.23642	112.76562	7	
+BEM FIK UM	Universitas Malang, Jl. Veteran, Malang Kota	-7.96084	112.61747	7	
+BEM STABN Raden Wijaya	Jalan Kantil, Bulusulur, Wonogiri	-7.81667	110.91701	7	
+BEM STABN Raden Wijaya	Jalan Kantil, Bulusulur, Wonogiri	-7.81678	110.94115	7	
+H and Jee Bemper	Jl. Kalianyar Buring No.16, Malang Kota	-8.01368	112.64814	7	
+BEM FT Universitas Wijaya Kusuma Surabaya	Jln. Dukuh Kupang XXV/54, Surabaya	-7.28234	112.71703	7	
+BEM Polije	Jl. Mastrip, Krajan Timur, Sumbersari, Kec. Sumbersari, Kabu	-8.15898	113.72337	7	
+Bemfmipa Unisda	Gedung Rektorat Lantai 3 No. 318 Kampus UNISDA Jl. Airlangga, Lamongan	-7.09716	112.34435	7	
+BEM Fakultas Ekonomi dan Bisnis UPN Veteran Surabaya	Jalan Raya Kalirungkut, Surabaya	-7.32111	112.76743	6	
+Sekretariat BEM/DEMA IAI Al-Khairat	Jl. Raya Palengaan No.2, Pamekasan	-7.09912	113.47398	6	
+Sekretariat BEM Vokasi Universitas Airlangga	Jl. Airlangga No.4 - 6, Surabaya	-7.27294	112.75864	6	
+BEM Stebia Bangkalan	Bangkalan	-7.20793	113.02879	6	
+BEM stesfa	petung panceng gresik	-6.93433	112.47530	6	
+BEM Fakultas Syari'ah IAI Tribakti	Kediri	-7.81667	112.00558	6	
+BEM Fakultas Ilmu Komputer UNEJ	Jalan Kalimantan 37, Jember	-8.15915	113.71439	5	
+Bem Fisib Utm	Sekber FISIB Ged. RKB-E Lt.03 UTM, Jl. Raya Tellang, Kamal, Bangkalan	-7.12556	112.72488	5	
+sekertariat bem fisip uwks	Jl. Dukuh Kupang XXV No.54, Surabaya	-7.28253	112.71194	5	
+Bem Fasilkom Upnjatim	Jalan Raya Rungkut Madya, Surabaya	-7.33446	112.79501	5	
+Bem Cell Cakru	Jember	-8.28563	113.33614	5	
+BEM STTR Cepu	Blora	-7.12903	111.59015	5	
+BEM Stikes BHM Madiun	Madiun	-7.64289	111.53605	5	
+BEM Fakultas Ilmu Keolahragaan Universitas Negeri Malang	Jalan Veteran 1, Malang	-7.95173	112.61240	5	
+Bem Km Fkh Unair	Jl. Mulyorejo Kampus C, UNAIR, Surabaya	-7.27048	112.78774	5	
+Bem Iai Dalwa	Jalan Raya Raci 51, Pasuruan Kabupaten	-7.60532	112.82507	5	
+BEM Perguruan Tinggi Ibrahimy	Sukorejo Banyuputih Situbondo Jawa Timur	-7.70139	114.00401	5	
+BEM STAI Grobogan	Danyang Kec.Purwodadi Kab.Grobogan	-7.11136	110.90133	5	
+BEM Ma'had Aly Nurul Qadim	Paiton	-7.71783	113.55491	5	
+BEM STAI Nurud Dhalam	Jln. Kh. Moh. Ilyas Asy'ari, Ganding Sumenep Madura	-6.88582	113.74791	5	

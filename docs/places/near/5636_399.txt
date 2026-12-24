@@ -1,0 +1,25 @@
+carikcenik	Jalan Raya Selamat 35, Malang	-7.99774	112.72781	9	c
+Kedai Mbak Selfi	Gg. Gusdur No.10, Malang Kabupaten	-7.99665	112.72408	9	f
+Bakso Cahaya Barokah	Jl. Raya Wringinanom, RT.31/RW.10, Malang Kabupaten	-7.99111	112.72790	9	f
+SD Negeri 1 Slamet	Jl. Wringinanom Raya, Malang Kabupaten	-7.99711	112.72573	8	
+SD Asy-Syadzili	Jalan Krajan 15, Malang	-7.98912	112.72598	8	
+Sdn Pucangsongo	Jl. Simpang Tiga Jl. Pucangsongo No.01, Malang Kabupaten	-7.99110	112.72761	8	
+Kang Dur Fishing and Cafe	Gang Gusdur, desa slamet, RT 2 RW 3, Tumpang, Malang	-7.99844	112.72755	8	c
+Warung Gowes Pinine Bike Park	Jalan Krajan 2, Malang	-7.98697	112.72117	8	c
+MauL Official Shop	Gg. Gusdur, Malang Kabupaten	-7.99669	112.72408	8	
+Masjid Darussalam	Jl. Raya Slamet, Malang Kabupaten	-7.99950	112.72886	7	m
+Wisata Lembah Tumpang	Jl.Slamet Gg.Gumuk Agung, Glanggang Slamet, Kecamatan Tumpang	-7.99458	112.73817	7	
+Oren's Home	Jl. Dukuh Baran, Kabupaten Malang	-7.98799	112.73663	7	
+Lembah Tumpang Resort	Jl Slamet Tumpang, Malang Kabupaten	-7.99833	112.72754	7	
+PPS Sumeleh Raudlatul Arifin	Jl. Raya Slamet Gang Pesantren No.28, RT.01/RW.01, Malang Kabupaten	-7.99635	112.72559	6	
+Pinine Test Track and Bike Park	Dsn Krajan 1, RT.4/RW.2, Malang Kabupaten	-7.98697	112.72117	6	c
+Bromo tengger semeru national park Jeep touris trans	Jalan Raya Jenu 9, Malang	-7.99923	112.72886	6	
+Kolam Pancing Banjarsari	Warung Makan Tumpang Solo, Jalan Raden Mas Said 121, Surakarta	-7.99438	112.72256	5	
+Masjid Al Hidayah Sukoanyar	Malang Kabupaten	-7.98784	112.73972	5	m
+Jayandra Automatic	Jalan Banjarejo 1, Malang	-7.99533	112.72310	5	
+Wijaya Motor	Jalan Ngamprong RT/RW 02/05 banjarejo pakis, Malang	-7.99459	112.72154	5	
+Rhuekamp Indonesia	Dsn Krajan Pucangsongo 1, No1, Malang Kabupaten	-7.98667	112.72007	4	
+TK Dharma Wanita Persatuan 1 Slamet	Jl. Gajahmada No.28, Malang Kabupaten	-7.99717	112.72579	4	
+Mushollah Thoriqotus Saadah	Malang Kabupaten	-7.99912	112.72737	4	m
+Musholah Sabilillah	Malang Kabupaten	-7.99144	112.72928	4	m
+Wakjonk Guppy Farm	Jl. Dukuh Baran, Malang Kabupaten	-7.98268	112.73898	3	f

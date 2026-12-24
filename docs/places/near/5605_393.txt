@@ -1,0 +1,24 @@
+Boy Cafe	Kediri Kabupaten	-7.87520	112.11614	9	c
+Bita Aluminium	RUKO PASAR, Gondang, Kediri Kabupaten	-7.87555	112.11597	9	
+Depot Jamu Herbal	Jalan Dusun Mangunrejo, RT.05/RW.01, Kediri Kabupaten	-7.86318	112.10697	9	s
+Warung Sarirasa	Jalan Diponegoro 5, Kediri Kabupaten	-7.87121	112.10014	8	f
+Wiwik Salon & Rias	Nunjem, Jl. Diponegoro, RT.02/RW.01, Kediri Kabupaten	-7.87604	112.11267	8	
+Apotek Zabylyan	Jl. Diponegoro No.26, Kediri Kabupaten	-7.87703	112.11459	8	h
+Sd Islam Al Firdaus	Unnamed Road, Kediri Kabupaten	-7.86333	112.10708	7	
+Idaman Travel	Gurah	-7.86209	112.10389	6	
+TK Dharma Wanita Gondang	Jl. Eko RT 13 Rw 3 Ds Gondang, Kediri Kabupaten	-7.87839	112.11716	6	
+Aawan Paw	Nglumbang, Gurah, Kediri	-7.87121	112.10014	6	
+Bidan Delima	Kediri Kabupaten	-7.87746	112.11565	5	
+Yayasan Miftahus Shibyan	Kediri Kabupaten	-7.87161	112.11997	5	
+Kebun Bunga Mas Irfan KDR	Jalan Diponegoro 26, Kediri	-7.87531	112.11111	5	
+Doremi English	Jl. Camelia Block A.20, Mulyoasri, Tulungrejo, Kec. Pare, Ka, Kediri Kabupaten	-7.87482	112.11623	5	
+Kandang Untulan Kebon	Kediri	-7.86942	112.10129	5	
+SMP Negeri 3 Plosoklaten	Kediri Kabupaten	-7.87622	112.10707	5	
+GBI Gondang	Kediri Kabupaten	-7.87568	112.11414	4	m
+Onair Ag892	jalan Strawberry RT 01 RW 09 Tretek Pare \n, Kediri Kabupaten	-7.87483	112.11623	4	
+Studio 88 Gondang	Kediri Kabupaten	-7.87558	112.11402	4	
+Impacta	Jl. Pare Kandangan No.390, Krenceng, Kec. Kepung, Kabupaten , Kediri Kabupaten	-7.87483	112.11623	4	
+Warung GERDON 98	Kediri Kabupaten	-7.87742	112.11510	4	c
+Gubuk Sehat Terapi	Ds. Nglumbang gurah kediri	-7.87123	112.10017	3	h
+Riptography studio	RT.03/RW.01, Gurah	-7.86856	112.11072	3	
+Lbb Rilis Privat Blimbing	RT.12/RW.02, Gurah	-7.86538	112.10967	3	

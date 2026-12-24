@@ -1,0 +1,21 @@
+KSU Sumber Baru	Jl. Pesantren Putri Wetan No.108, Banyuwangi	-8.30924	114.29250	9	a
+KSU Bimantara	Jalan Raya Srono 76, Banyuwangi	-8.33665	114.28297	9	
+KSU Mulyo Agung	Jl. Sunandar Priyo Sudarmo No.12, Malang Kota	-7.95241	112.64624	8	a
+KSU Unggul Makmur Nginden Surabaya	Jalan Nginden 2 8, Surabaya	-7.29978	112.76227	8	
+Ksu Berlian Mrican	Jalan Merbabu 106, Kediri	-7.77803	112.00721	8	
+KSushi	Jl. Kranggan No.79-I, Surabaya	-7.25630	112.73055	8	f
+KSU Alam Raya Makmur	Pasar Baru Kraksaan, Jalan Raya Kebon Agung, Kebonagung, Kra, Probolinggo	-7.75697	113.21157	8	a
+KSU Sejahtera Mandiri	Jl. Kertanegara No.21, Banyuwangi	-8.22950	114.35660	8	
+Ksu Niaga	Jl. Pare-Wates, Kediri Kabupaten	-7.84410	112.17534	8	a
+KSU Unggul Makmur Wiyung	Jalan Raya Tandes Lor 29A, Surabaya	-7.29073	112.77811	8	
+KSU Karya Makmur	Ruko Gaya Baru, Jl. Diponegoro Blok B07, Malang Kabupaten	-8.17723	112.63725	8	a
+KSU Unggul Makmur Gedangan	Jalan A Yani 75, Sidoarjo	-7.38492	112.72806	8	
+KSushi.sby	Jalan Raya Mulyosari 173, Surabaya	-7.27069	112.79697	8	f
+KSU Mitra Sejati	Jalan Batu Jamus, Karanganyar	-7.54481	111.04968	7	a
+KSU.PutRa Surya MandiRi	Sidoarjo	-7.45897	112.70442	7	a
+KSU Sumber DANA Mandiri	Jl. Dr. Wahidin Sudirohusodo No. 590 Gresik Sebelah Utara Ma	-7.16286	112.63131	7	
+KSU Karya Makmur	Jl. Raya Gatot Subroto No.34, Malang Kabupaten	-8.17671	112.68522	6	a
+Ksu Bina Shafir Mubarok Rengel	Desa Banjararum Kecamatan Rengel Kabupaten Tuban	-7.06468	112.05315	6	a
+KSU Artha Raharja	Jl. Jember Kalibaru-Banyuwangi	-8.36675	114.20491	6	a
+KSU Pondok Indah	Lamongan	-6.87042	112.34492	5	
+Ksu Berdikari Banyuwangi	Jalan Letjen S Parman 157, Banyuwangi	-8.25634	114.33926	5	

@@ -1,0 +1,36 @@
+sekawan_motor_bangsal	Jalan Raya Tawangsari 12, Mojokerto	-7.50005	112.50510	9	
+Rumah Racing RefaMX	Jalan Raya Pendowo 89, Mojokerto Kabupaten	-7.50216	112.50809	9	
+Margo Utomo	Desa Mojotamping Dusun Mlaten RT 25 RW 07, Mojokerto	-7.51287	112.51620	9	
+Margo Utomo	Desa Mojotamping Dusun Mlaten RT 25 RW 07, Mojokerto	-7.51887	112.51958	9	
+SPBU Pertamina Ngrowo	Jl. Raya Pendowo No.429, Mojokerto Kabupaten	-7.50157	112.51598	9	g
+Bu Muk Kuliner	Jalan Raya Pendowo 27, Mojokerto Kabupaten	-7.50124	112.51588	9	f
+Udin Cell	Jl. Raya Ngranggon, RT.25/RW.6, Mojokerto Kabupaten	-7.50184	112.51794	8	
+SMK Kusuma Bangsa Mojokerto	Mojokerto Kabupaten	-7.50000	112.50301	8	
+Balai Desa Ngrowo Bangsal	Jln Raya Ngranggon Bangsal, Mojokerto	-7.50063	112.51424	8	
+Bakso Solo Bu Umi	Jalan Raya Ranggon No.37, Mojokerto Kabupaten	-7.50179	112.51744	8	f
+Zacky Studio Foto	Jl. Raya Pendowo No.125, Mojokerto Kabupaten	-7.50018	112.50990	8	
+Kantor Notaris PPAT Arie Sudono	Jl. Raya Pendowo No.125 A, Mojokerto Kabupaten	-7.50022	112.50990	8	
+AnDA Express Mojokerto	Kabupaten, Jl. Raya Ngrowo, RW.rt4, Mojokerto Kabupaten	-7.50013	112.50564	8	
+Les AHE 7017	JALAN NORANGON, Mojokerto	-7.50130	112.51627	7	
+Ranggon	ranggon city, Mojokerto Kabupaten	-7.50221	112.51874	7	m
+Batu Bata Press Mrh	Rt. 010 Rw. 003 Dsn. Mojoroto Ds. Mojotamping Kec. Bangsal K	-7.51287	112.51614	7	f
+Plosorejo,kutorejo,mojokerto	Kutorejo, Mojokerto Kabupaten	-7.51640	112.51714	7	c
+Pendowo Rent Car	Jl. Raya Pendowo, Ngrowo, Bangsal, Mojokerto	-7.50073	112.51292	7	
+Japan Auto Speed	Jl. Ngrowo-Kutorejo, Tamping Baru, Mojotamping, Bangsal, Mojokerto	-7.50767	112.51678	7	
+Basuki MPM	Jalan Raya Pendowo 88, Mojokerto	-7.50167	112.50803	7	
+Alfamart Ngrowo Mojokerto	JL. RAYA NGROWO KEC. BANGSAL KEC. BANGSAL KAB. MOJOKERTO	-7.50160	112.51765	6	
+Rey Tour Solutions (RENTAL : MOBIL+DRIVER) Mojokerto	07/02, Dsn. Gampang Ds. Sumbertebu Kec. Bangsal Kab. Mojoker, Mojokerto Kabupaten	-7.50272	112.50076	6	
+Icun BF	Kaligoro	-7.51114	112.51334	6	
+Makam Pendowo	Jl. Raya Tawangsari, Mojokerto Kabupaten	-7.50118	112.51324	6	
+Masjid Jami Ki Buyut Langkay	Jl. Ki Buyut Langky, Mojokerto Kabupaten	-7.50079	112.50017	6	m
+Amarta Bangsal Residence Mojokerto	Jalan Raya Pendowo 11A, Mojokerto	-7.50090	112.51241	5	
+Ammar Cell	Dsn. Kaligoro Ds. Kaligoro Rt.03 Rw.01, Mojokerto Kabupaten	-7.51199	112.51605	5	
+Bakso Gede Mojosari	mojosari, Mojokerto	-7.50251	112.51022	5	f
+Madin Hidayatul Hikmah	Kaligoro	-7.51353	112.51169	5	
+Masjid Baitul Hidayah	Jalan Raya Pekukuhan, Mojokerto Kabupaten	-7.50212	112.51810	5	
+Warkop Gilla Rasa	Jl. Raya Ngrowo No.434, Mojokerto Kabupaten	-7.50071	112.51318	5	c
+Warung Yuk Rin	Jl. Raya Pendowo No.429, Mojokerto Kabupaten	-7.50055	112.51247	4	f
+Mie Ayam Jakarta	Jl. Raya Ngranggon RT.26 RW.6, Mojokerto Kabupaten	-7.50237	112.51981	4	f
+MI Ma'badul Muttaqin Kaligoro	Kaligoro	-7.51227	112.51138	4	
+Warkop wifi ikmal	Sugian Wifi, Kutorejo	-7.51090	112.50643	4	c
+MI Hidayatul Athfal	Jl. Kutorejo-Bangsal, Mojokerto Kabupaten	-7.51834	112.51544	3	

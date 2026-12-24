@@ -1,0 +1,36 @@
+Villa Mediana Pacet	Jalan Raya Pacet NO. 1, Mojokerto Kabupaten	-7.65925	112.53687	9	
+Indraprasta View	jl. air panas, Petak ,Pacet, Mojokerto	-7.64705	112.53758	9	
+Kantor Kecamatan Pacet	Jl. Pacet No.45, Mojokerto Kabupaten	-7.65047	112.53736	9	
+ATTIN Riyadlul Jannah	ATTIN Riyadlul Jannah, Mojokerto	-7.64625	112.52294	9	
+Cafeine Fresh Coffee	Jl. Air Panas No.111, Mojokerto Kabupaten	-7.65297	112.53759	9	c
+PLN ULP Pacet	Jl. Pacet No.10, Mojokerto Kabupaten	-7.65734	112.53699	9	
+Villa Kangen Omah	Jl. Pacet No.111, Mojokerto Kabupaten	-7.65411	112.53733	9	
+Petani Susu Sapi Pacet	Jl. Pacet No.37, Mojokerto Kabupaten	-7.65395	112.53745	8	c
+Sdn Kemiri 2	Jalan Teratai, Mojokerto	-7.65331	112.52251	8	
+Kedai Gress	Jl. Raya Sajen No.10, Mojokerto Kabupaten	-7.65843	112.52557	8	c
+SD Negeri 02 Sajen	Jalan Sultan Agung 7, Mojokerto Kabupaten	-7.65779	112.52451	8	
+Shopingmania	Dsn. Kembangsore, Rt1 Rw1, Mojokerto Kabupaten	-7.65345	112.53745	7	
+Balai Desa Kemiri	Jl. Youn Bambang Yuwono No.1, Mojokerto	-7.65343	112.52303	7	
+omah_asri.pacet	dsn.nono desa kemiri -pacet, Mojokerto	-7.65438	112.52318	7	
+Warung ijo mbah min	Jalan Hayamwuruk, Mojokerto Kabupaten	-7.65176	112.53743	7	f
+Sederhana pacet	dsn kembangsore,ds petak,kec pacet,kab mojokerto	-7.64803	112.53799	7	
+Galenglo Pacet	Pacet	-7.64161	112.52896	7	
+Villa ToTi Pacet	Kemiri Kel., Pacet, Mojokerto, Indonesia	-7.65438	112.52318	6	
+Villa SB Pacet	Nono Ds, Jl. Motruno, Mrasih, Kemiri, Kec. Pacet, Mojokerto Kabupaten	-7.65166	112.52144	6	
+Jolopeto Asri Hills	Jl. Pacet No.46, Mojokerto Kabupaten	-7.64824	112.53726	6	
+Rumah Retret Dharmaningsih - Claket	Pacet, Mojokerto	-7.64744	112.53777	6	
+SMK Thoriqul Ulum	JL. Hansip 61374 No.1, Mojokerto Kabupaten	-7.65961	112.53034	6	
+Wisata Mojo Lampion Garden Mojokerto	Mojokerto	-7.65501	112.53796	6	f
+Masjid Al Ikhlas	kembang Sore Petak, Pacet, Hutan, Petak, Pacet, Mojokerto Kabupaten	-7.64895	112.53835	6	m
+backdrop_rustic_mojokerto	Jalan Hayam Wuruk 39, Mojokerto	-7.65558	112.53724	6	
+Villa Green Garden Pacet	Jl. Pacet No.33, Mojokerto Kabupaten	-7.65767	112.53722	5	
+PT Synergis Beverage Indonesia	Jalan Raya Pacet 3, Mojokerto Kabupaten	-7.65865	112.53773	5	
+Homestay Villa Paradiso Pacet-Mojokerto	Jalan Raya Pacet 80, Mojokerto Kabupaten	-7.64039	112.53529	5	
+Molagar Sensasional	Jl Komando Hayam wuruk,Kembang sore,Petak,Pacet, Mojokerto	-7.64705	112.53758	5	
+Pasar Pandan	Jl. Raya Pacet, Mojokerto	-7.65156	112.53729	5	f
+Sativa Sanggraloka Hotel	Jalan Raya Pacet Km. 3, Mojokerto	-7.64408	112.53661	5	
+Lesehan Hokky's	Desa, RT.12/RW.3, Mojokerto Kabupaten	-7.65989	112.52641	4	f
+Banyu Panas Pacet	Mojokerto, Mojokerto Kabupaten	-7.64207	112.53933	4	
+Warung Santi	Jl. Air Panas, Mojokerto Kabupaten	-7.64604	112.53715	4	f
+Madrasah Ibtidaiyah Hasyim Asy'ari	Desa Mojoroto Petak, Mojokerto Kabupaten	-7.64226	112.53613	4	
+Hi Frozen	Jl. Sekar Sari II No.24, Mojokerto Kabupaten	-7.65740	112.52471	3	

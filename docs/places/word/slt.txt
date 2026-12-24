@@ -1,0 +1,18 @@
+SLTP Negeri 5 Rembang	Jalan Pangeran Diponegoro 92, Rembang	-6.70455	111.34544	9	
+SLTP 4 Banyuwangi	Jalan Borobudur 4, Banyuwangi	-8.22229	114.36517	9	
+SLTP Negeri 1 Trowulan	Jln Wonorejo Trowulan, Surabaya	-7.24334	112.75480	8	
+SLTP Negeri 1 Kabat	Jalan Desa Kedayunan 32, Banyuwangi	-8.29100	114.31792	8	
+SLTP Negeri 2 Pacitan	Jalan A. Yani 31, Pacitan	-8.19544	111.09681	8	
+SLTP Negeri 1 Srono	JL. Raya Srono, Srono, 68471, Banyuwangi	-8.39948	114.26123	8	
+SLTP Negeri 1 Kebon Agung	Jalan Raya Kebon Agung Krajan Kidul Nanggungan Kec. Pacitan	-8.18813	111.12572	8	
+SLTP Negeri 2 Prambon	Jalan Bandung, Nganjuk	-7.59888	111.91031	8	
+SLTP Negeri 1 Gemarang	Jalan Mundu 3, Madiun Kabupaten	-7.60288	111.74174	8	
+SLTP Negeri 1 Wonorejo	Jl. Raya Wonorejo No.5, Pasuruan	-7.69978	112.83922	8	
+SLTP Negeri 1 Tempursari	Jalan Raya Tempursari Tempursari Ditotrunan Kec. Lumajang	-8.13616	113.22314	8	
+SLTP Negeri 2 Talun	Jalan Kendalrejo, Blitar	-8.08241	112.25264	8	
+SLTP Negeri 2 Durenan	Jl. Raya Kamulan - Durenan, Trenggalek	-8.09658	111.82104	8	
+SLTP Negeri 2 Wuluhan	Jalan Kemuningsari Kidul 157, Jember	-8.36490	113.53503	8	
+SLTP Negeri 2 Gabus	Grobogan	-7.12955	111.19061	8	
+SLTPN 2 Sukodadi	Jalan Sukolilo, Lamongan	-7.13628	112.34531	7	
+SLTPN 3 Negara	Jl. Cendrawasih No.21, Jembrana	-8.35436	114.62746	6	
+SLTPK. ST. Stanislaus 1 (lulusan 2003)	Jalan Residen Sudirman 5, Surabaya	-7.25671	112.75453	6	

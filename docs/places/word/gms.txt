@@ -1,0 +1,29 @@
+GMS Surabaya Selatan	Jalan Siwalankerto 145, Surabaya	-7.33721	112.73738	9	
+GMS Blitar	Grand Mansion Hotel, Jl. Melati No.90, Blitar	-8.10301	112.16104	9	m
+GMS Transport | Antar Jemput Bandara, Tour, Rental	Jl.Satria Kav B.10, Betro, Sedati, Sidoarjo	-7.38910	112.75853	9	
+GMS CHURCH	Pakuwon Mall, Jalan Lontar Indah 2, Surabaya	-7.28364	112.67156	9	m
+GMS 2	Maspion Square, Jl. Ahmad Yani No.73, Surabaya	-7.31562	112.73491	9	m
+GMS Gereja Mawar Sharon	Jalan Medang Kamulan 38, Kediri Kota	-7.80596	112.01419	9	m
+GMS Surabaya Barat	Jalan Raya Lontar 2, Surabaya	-7.29033	112.67446	9	m
+GMS Malang	Jalan Kolonel Sugiono 6A, Malang Kota	-8.01049	112.62965	9	m
+GMS Surabaya Timur	Jalan Raya Ngagel 121, Surabaya	-7.28912	112.74565	9	
+GMS NextGen	Jl. Cempaka 16-24, Surabaya	-7.26960	112.73853	9	m
+Frozen GMS Sidoarjo	Jalan Griya Mapan 33, Sidoarjo	-7.36410	112.77448	9	f
+GMS Malang	Gereja Mawar Sharon, Malang	-7.97353	112.61416	9	
+GMS LIVE	Jalan Cempaka 24, Surabaya	-7.27021	112.73862	9	
+GMsport Adventure	Jl. Ki Jokotoyo, RT.07/RW.02, Sidoarjo	-7.39412	112.78417	8	
+Gmsc Mojokerto	Mojokerto	-7.46895	112.43913	8	
+GMS CHURCH	Pakuwon Mall, Jalan Lontar Indah 2, Surabaya	-7.25337	112.66193	8	m
+Eaglekidz GMS	Surabaya Convention Center (SCC), Pakuwon Trade Center Lt.1	-7.29022	112.67459	8	
+Rumah Doa GMS		-7.97220	112.85156	8	
+GMSspro	Jalan Cempaka 16, Surabaya	-7.27034	112.73820	8	
+GMS Malang	Jalan Kolonel Sugiono 6A, Malang Kota	-7.99711	112.63174	8	m
+GMS Surabaya Barat	Jalan Raya Lontar 2, Surabaya	-7.27230	112.69744	7	m
+GMS Nextgen by SAMUEL A. BUDIONO & ASSOCIATES	SAMUEL A. BUDIONO & ASSOCIATES, Surabaya	-7.26933	112.73869	7	
+Gms 2 Surabaya Timur	Pakuwon City Mall, Sukolilo	-7.27602	112.80536	7	m
+GMS HCML	Sawah & Tambak Semare Kraton	-7.61146	112.87631	7	g
+Lapangan Olahraga Rw5 Gms	Griyo Mapan Sentosa, Sidoarjo	-7.36300	112.77282	7	
+Gms Computer	Jalan Raya Bambe 4, Gresik	-7.35003	112.63025	6	
+PT Gms Gaya Makmur Surabaya	Sidoarjo	-7.38127	112.76269	6	
+Annex Building Room GMS Cempaka	Surabaya	-7.27058	112.73853	5	
+Perumahan RSS GMS Karangboyo	Blora	-7.13270	111.59860	5	

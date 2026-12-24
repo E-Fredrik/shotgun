@@ -1,0 +1,6 @@
+Lontong Rumahan Mbah Saroh	Jl. Malo	-7.10032	111.71220	8	f
+Balai Desa Sadengrejo	Malo	-7.10050	111.70525	7	
+Smas Islam Wasilatul Huda	Jalan Raya Ngasem 231, Bojonegoro	-7.11420	111.70911	5	
+Masjid Baitul Mu'minin	Malo	-7.10041	111.70399	5	m
+Masjid Al Akbar	Jln masjid al akbar, RT.04/RW.02, Bojonegoro	-7.10257	111.71351	4	m
+Pengobatan Alternatif Rumah Pusat Terapi Saraf Bojonegoro	Jalan Brawijaya 1, Bojonegoro	-7.10601	111.71307	3	h

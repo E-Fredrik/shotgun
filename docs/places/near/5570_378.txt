@@ -1,0 +1,25 @@
+SMAN 1 Karas	Jalan Raya Karas - Temenggungan, Magetan	-7.57711	111.40594	9	
+SMA Negeri 1 Karas	Jl. Raya Karas, Magetan	-7.57719	111.40594	9	
+Kampus SDIT Al Ikhlas Mantren	Mantren Tengah, Magetan	-7.57655	111.41868	8	
+Angkringan Paijo	Jl. Karas - Karangrejo, Magetan	-7.57529	111.40159	8	c
+Nasi Pecel Mb.CEMPLUK	Jalan Diponegoro, Karangrejo, Magetan	-7.56921	111.41899	8	f
+SMPN 1 Karangrejo	Ds.Pelem, Karangrejo, Magetan	-7.57157	111.41372	8	
+Pawon Sorlem	Jl. Diponegoro No.9, RT.1/RW.2, Magetan	-7.56924	111.41956	8	f
+Shis Pakan Ternak	No Jl. Diponegoro, Magetan	-7.56892	111.41762	8	
+CleanGarage	Jl. Turi No.43, Magetan	-7.56675	111.41624	8	
+Wes_ajur audio	Jalan kartini barat rt 03 rw 02, Magetan	-7.56040	111.41206	7	
+Toko Bangunan ADIL-1	Jalan Diponegoro No.19-21, Manisrejo, Karangrejo, Magetan	-7.56918	111.41851	7	
+Pustaka Alam	Jalan Diponegoro RT.:07 RW:/RW.02, Magetan	-7.57639	111.41886	7	
+Temboro Madinah	Babadan, Temboro, Kec. Karas, Magetan	-7.56474	111.40524	6	
+Iskandar Plafon Gypsum	Magetan	-7.56472	111.40897	6	
+Kantor Kepala Desa Pelem	Magetan	-7.57025	111.41544	5	
+Puskesmas Karangrejo Magetan	Magetan	-7.57138	111.41714	5	h
+Gereja Utusan Pantekosta	Magetan	-7.56620	111.41722	5	m
+Warung Laperpool	Unnamed Road, Magetan	-7.57936	111.40720	5	c
+Masjid Nglengki	Magetan	-7.56376	111.40193	5	m
+PinterNet	Depan SMPN 1 Jl. Karas - Karangrejo, RT./RW/RW.013/003, Magetan	-7.57170	111.41390	5	
+Warung Nasi Pecel Tumpang Bu Katini	Jalan Raya Glodok-Kendal, Magetan	-7.56993	111.41503	4	f
+Bakso Sabar	Jl. Diponegoro No.11, Magetan	-7.56924	111.41975	4	f
+SDN Temenggungan 1	Magetan	-7.57846	111.40729	4	
+Warung Nasi Pecel Mak Martinah	Magetan	-7.57081	111.41391	3	f
+GBT KP Lawu	Magetan	-7.57002	111.41792	3	m

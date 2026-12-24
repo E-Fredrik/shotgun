@@ -1,0 +1,508 @@
+Hotel C1	Jl. Sultan Abdurahman, Sumenep	-7.01663	113.86524	9	
+SMA Muhammadiyah 1 Sumenep	Jl. Urip Sumoharja No.14, Sumenep	-7.01504	113.87021	9	
+Jipex Teen Eatery	Jl. Seludang No.27, Sumenep	-7.01290	113.86138	9	f
+Kaberaz Hotel Sumenep	Jl. Siwalan, Sumenep	-7.00761	113.87022	9	
+SDILH Sumenep	Jalan Payudan Barat 3, Sumenep	-7.01546	113.87551	9	
+Tricomp Sumenep	Jl. Kapten Tesna No. 20 Pajagalan (sisi timur selatan taman 	-7.00900	113.86095	9	
+Asmi Hotel	Jl. Kapten Tesna, Sumenep	-7.00905	113.86086	9	
+Dinas Perikanan Kabupaten Sumenep	Jalan Raung 5A, Panglegur, Sumenep	-7.01686	113.87778	9	
+RSUD Dr. H. Moh.Anwar	Jl. DR. Cipto No.35, Sumenep	-7.01512	113.86361	9	h
+SMP Negeri 1 Sumenep	Jl. Payudan Barat No.7, Sumenep	-7.01562	113.87435	9	
+Bengkel Kopi (Hidden Area)	Lingkungan Dhalem, Pajagalan, Kec. Kota Sumenep, Kabupaten S	-7.01152	113.86148	9	c
+Pondok Pesantren Mathali'ul Anwar	Jl. Kartini Gg. VI No.05, Sumenep	-7.00324	113.86752	9	
+De Baghraf Hotel Sumenep	Jalan Panglima Sudirman 5-5, Sumenep	-7.00696	113.86172	9	
+SD Negeri Payudan Daleman I Guluk-Guluk Sumenep	Jl. Potre Koneng Ds. Payudan Daleman Kecamatan Guluk-Guluk, Sumenep	-7.01667	113.86700	9	
+Dinas Sosial Kabupaten Sumenep	Jl. Asoka No.10, Sumenep	-7.01327	113.86552	9	
+Jamu and STMJ Kedai Rimpang	Jl. Seludang No.37, Sumenep	-7.01326	113.86327	9	c
+SDIT Al Hidayah	Sumenep	-7.00723	113.86955	9	
+SDN Pangarangan 3	Jalan Urip Sumoharjo, Sumenep	-7.01201	113.86828	9	
+Pondok Pesantren Mathalia'ul Anwar	Jalan RA Kartini, Sumenep	-7.00388	113.86562	9	
+Laundry Tri Jaya	Jl. KH. Agus Salim, Sumenep	-7.00721	113.86751	9	
+DPC PKB Sumenep	Jl. Imam Bonjol No.35, Sumenep	-7.00049	113.86646	9	
+Asatu	Jl. Kh Mansyur No.16, Sumenep	-7.00947	113.86891	9	
+KPU Sumenep	Jl. Raya Gapura, Desa Pamolokan, Kecamatan Kota Sumenep	-7.00098	113.87457	9	
+El Malik Hotel	Jl. HOS Cokroaminoto No.9, Sumenep	-7.00715	113.86482	9	
+Polres Sumenep	Jl. Urip Sumoharja No.35, Sumenep	-7.01716	113.87195	9	
+Stokis MCI Laili Defianto	Jl. Adenium No.17, Sumenep	-7.01354	113.87069	9	
+Sumenep Digital Printing	Jln. Sultan Abdurrahman Gg. IV Blok DC / 04 Perum. BSA Bumi , Sumenep	-7.01679	113.86388	9	
+Bawaslu Sumenep	Jalan KH Mansyur 65A, Sumenep	-7.00835	113.86777	9	
+Mie Gobyoss	Jalan raya Ambunten Tengah, pasar ikan barat sungai, Ambunte	-7.01667	113.86700	9	
+Puncak Bromo Villas	Jalan Raya Bromo, Sumenep	-7.01118	113.86378	9	
+Lee Riya Coffee	Jl. A. Yani 269, Selatan PDAM Taman Lakek, Sumenep	-7.00869	113.86436	9	c
+We Street Toast & Cafe	Jalan Halim Perdanakusuma 51, Sumenep	-7.00320	113.86050	9	
+Depot Mariyani	Jl. Raya Gapura No.1, Sumenep	-7.00099	113.87617	9	f
+Lpp Rri Sumenep	Jalan Urip Sumoharjo, Sumenep	-7.01840	113.87351	9	
+Ponpes Mathali'ul Anwar Putri	Jl. Meranggi No.17, Sumenep	-7.00574	113.86629	9	
+JBL Resto and Cafe	Jl. Seludang No.8, Sumenep	-7.01368	113.86533	9	f
+Rumah Makan Anugerah	Jl. Jendral Sudirman No.32, Sumenep	-7.00688	113.86130	9	f
+Kolam Renang Mutiara	Lingkungan Dhalem Pajagalan Kotasumenep	-7.01080	113.86401	9	
+Madurock Studio	Jl. Raya Manding No.41, Sumenep	-7.00007	113.86511	9	
+BPS Kab Sumenep	Jln. Seludang No.4, Sumenep	-7.01362	113.86485	9	
+Ummi Cafe dan Resto	Jl. DR. Cipto, Sumenep	-7.01502	113.86481	9	c
+Toko Manalagi	Jl. DR. Cipto No.39d, Sumenep	-7.01461	113.86273	9	
+Resik Laundry	Jl. Kartini No.108-98, Sumenep	-7.00446	113.86658	9	
+MTsN 2 Sumenep	Jl. Kurma, Sumenep	-7.00279	113.86774	9	
+Mahdaly Department Store	Jl. Wahidin Sudiro Husodo No.50-48, Sumenep	-7.01469	113.86240	9	
+MTs. Al Hidayah Arjasa	Jl. Al hidayah arjasa, Sumenep	-7.01667	113.86700	9	
+MWC NU Kota Sumenep	Jalan Jati Emas 2, Sumenep	-7.01690	113.86388	9	
+Yayasan Alhidayah Sumenep	Jl. KH.Agus Salim Pangarangan Sumenep	-7.00291	113.86929	9	
+Apotek Kimia Farma	Jl. Kh Mansyur No.42, Sumenep	-7.01029	113.87025	9	h
+Pondok Pesantren Darurrahman	Jl. Kartini Gg. VI No.04, Sumenep	-7.00386	113.86777	9	
+Wiwik Warung Makan	Jalan Raden Ajeng Kartini 8, Sumenep	-7.00370	113.86476	9	f
+Disperindag Sumenep	Jalan Urip Sumoharjo 5, Sumenep	-7.01629	113.87173	9	
+ReShare Rabbani Sumenep	Pujangga Kepanjin Kotasumenep	-7.00676	113.86229	9	
+Kedai KW Sumenep	Jl. DR. Cipto No.99, Sumenep	-7.01520	113.86594	9	c
+Enna Poncell	Jl. Sultan Abdurahman No.9a, Sumenep	-7.01656	113.86546	9	f
+Ruang Rapat Pemkab Sumenep	Sumenep	-7.01442	113.86337	9	
+Warkop Madscoffe RPM	Manggeling, Kolor, Kotasumenep, Kabupaten Sumenep, Jawa Timu	-7.01357	113.86488	9	
+Bakso mie ayam kabul cb tanjung sari	Jalan tanjungsari raya 121 surabaya, Sumenep	-7.01527	113.87931	9	f
+Spectra Computer & Gadget	Jl. KH. Agus Salim No.4, Sumenep	-7.00764	113.86757	9	
+SMA Yayasan Abdullah	Jl. Kartini, Sumenep	-7.00373	113.86799	9	
+Zest Chicken Plus	Jl. DR. Cipto No.39, Sumenep	-7.01502	113.86421	9	f
+Soraya Beauty Clinic	Jl. Sultan Abdurahman, Sumenep	-7.01688	113.86543	9	
+Kantor Cabang Dinas Pendidikan Wilayah Kabupaten Sumenep	Jalan Urip Sumoharja Mastasek Pabian Kotasumenep	-7.01843	113.87414	9	
+Sebaya Dental	Jl. Imam Bonjol No.92A, Sumenep	-7.00024	113.86736	9	
+PAUD Idaman Al Munawarah	Jl. Kartini Gg 3 No.562, Sumenep	-7.00703	113.86838	9	
+P. Eko Buah	Jalan Setia Budi 6, Sumenep	-7.01391	113.86191	9	
+Al Makki Swalayan	Jl. KH. Agus Salim No.20, Sumenep	-7.00407	113.86859	9	f
+Warung Bakso Pak Joko Tauu	Jl. Kurma No.2, Sumenep	-7.00314	113.86829	9	f
+Yayasan Ar-Rasyid	Jalan Taman Siswa 10, Sumenep	-7.01436	113.86306	9	
+Institut Ilmu Keislaman Annuqayah	Bukit Lancaran Guluk-Guluk, Sumenep	-7.01667	113.86700	9	
+Baznas Kab Sumenep	Jalan Dr Cipto 19, Sumenep	-7.01496	113.86327	8	
+Angkringan Pallotan	Jalan KH Masyur, Sumenep	-7.01090	113.87085	8	f
+Maricar Cell	Jl. HOS Cokroaminoto, Sumenep	-7.00723	113.86462	8	
+PAUD Sumekar	Jalan Kartini, Sumenep	-7.00338	113.86437	8	
+Masjid Al Amin	Jl. Imam Bonjol No.65a, Sumenep	-7.00028	113.86862	8	m
+Pasta Kangen Manalagi	Jl. DR. Cipto No.39, Sumenep	-7.01462	113.86258	8	f
+Toko Era Digital	Jalan KH Agus Salim 18, Sumenep	-7.00602	113.86808	8	
+Mal Pelayanan Publik Sumenep	Jl. Dr. Soetomo, Sumenep	-7.00823	113.86113	8	
+Erick Comp	Jl. Imam Bonjol, Sumenep	-7.00036	113.86574	8	
+Bigimart	jl. Raya Gapura, Sumenep	-7.00095	113.87663	8	
+Masjid Laju Kepanjin	Jl. Jendral Sudirman, Sumenep	-7.00681	113.86303	8	m
+El-Ha Kacamata	BANK RAKYAT INDONESIA-Indomaret Gapura, Jalan Raya Gapura 2, Sumenep	-7.00044	113.87149	8	h
+Badan Pendapatan Pengelolaan Keuangan dan Aset	Jl. Kamboja No.29, Sumenep	-7.01471	113.86437	8	
+Toko Camilan Khas Madura Mega Rosita	Jl. DR. Wahidin No.113/32, Sumenep	-7.01063	113.86190	8	s
+SMPN 1 Sumenep	Jalan Payudan Barat, Sumenep	-7.01545	113.87408	8	
+Eka Darma Apotik	JL. KHM Mansyur No.72, Sumenep	-7.01229	113.87318	8	h
+Nasi Daun Seludang	Jl. Seludang, Sumenep	-7.01325	113.86324	8	f
+RM Cendana	Blok BL 16 No.1, Jl. Cendana, Sumenep	-7.01885	113.86450	8	f
+Bupatie Wash	Jl. K.H. Mansyur, Sumenep	-7.01203	113.87278	8	
+Mahdaly Cafe	Jl. DR. Cipto No.48, Sumenep	-7.01469	113.86224	8	f
+Yayasan Al-Hakimi Lobuk Bluto	Jl. Raya Lobuk Bluto, Sumenep	-7.01667	113.86700	8	
+Restu Bundo	Jl. Kh Mansyur No.44A, Sumenep	-7.01029	113.87052	8	f
+2W Percetakan	Jalan Dr Wahidin 1, Sumenep	-7.01116	113.86013	8	
+Pengadilan Negeri Sumenep	Jl. KH. Mansyur No.49, Sumenep	-7.01413	113.87585	8	
+SD Negeri 01 Pajagalan	Jalan DR. Wahidin 12, Sumenep	-7.01066	113.86132	8	
+Plastik 28	MH Thamrin No. 10 Desa Pangarangan Kota Sumenep\n\n	-7.00554	113.86829	8	f
+Ayam Bakar Madiun	Jl. Dr. Cipto, Sumenep	-7.01449	113.86185	8	f
+Bakso Kondang 99	Jl. KH. Agus Salim, Sumenep	-7.00747	113.86741	8	f
+Cangkir Cafe	Jl. Siwalan No.21, Sumenep	-7.00716	113.86904	8	f
+Dewi Sri Cake and Bakery	Jl. DR. Cipto No.22, Sumenep	-7.01434	113.86073	8	f
+BPN Sumenep	Sumenep	-7.01459	113.87490	8	
+Masjid Zainol Hasan Pabian	Jl Kiyai H Mansyur, Sumenep	-7.01177	113.87191	8	m
+Riyadlul Quran	Jalan Melati 12, Sumenep	-7.01667	113.86700	8	
+Toko Fani	Jalan KH Mansyur 8, Sumenep	-7.01176	113.87232	8	f
+Warung Cak Yunus	Jl. Jendral Sudirman, Sumenep	-7.00695	113.86287	8	f
+Bakso TOP	Jl. Lontar No.5, Sumenep	-7.01195	113.86938	8	f
+Warung Miyapa Noodles	Jl. Raya Gapura, Sumenep	-7.00052	113.87047	8	c
+Apotek Setiadarma	Jalan Setya Budi 09, Sumenep	-7.01676	113.86270	8	h
+Flower Life	Pulau Madura, Jl. Pujangga No.13 A, Sumenep	-7.00514	113.86249	8	
+Pom Mini Sumekar	depan bakso adil, Jl. Sultan Abdurahman perum bumi sumekar a, Sumenep	-7.01808	113.86475	8	g
+TPA Langgar Baiturrahman	Jl. Urip Sumoharja No.41-B, Sumenep	-7.01565	113.87148	8	
+Perkasa Motor Toko	Jl. Halim Perdana Kusuma No.96, Sumenep	-7.00351	113.86079	8	
+Bakso Malang Pak Mat	Jl. Aditya Perumahan Bumi Sumekar, Sumenep	-7.01850	113.86446	8	f
+Percetakan LaePasTe	Jl. Raya Gapura, Sumenep	-7.00089	113.87413	8	
+Kantor DPPKA Kabupaten Sumenep	Jl. Asoka No.29, Sumenep	-7.01456	113.86428	8	
+Amor Fitnes	Jl. Kartini No.30, Sumenep	-7.00294	113.86254	8	
+Indomaret	Jalan Halim Perdanakusuma 43, Sumenep	-7.00265	113.86069	8	s
+Tuman	Jalan Potre Koneng x6, Perumahan Bumi Sumekar, Sumenep	-7.01904	113.86298	8	f
+Hotel Family Nur Sumenep	Sumenep	-7.01605	113.86565	8	
+Yayasan Madrasah DARUL ULUM	Jl. Yayasan Darul Ulum Dsn. Angsanah I Ds. Lenteng Barat Kec	-7.01667	113.86700	8	
+Museum Keraton Sumenep	Jalan Dr. Soetomo 6, Sumenep	-7.00850	113.86190	8	
+Shakila Boutique and Gallery	Jl. Raung No.14B, Sumenep	-7.01712	113.87849	8	
+El Malik Supermarket	Jl. Jendral Sudirman No.28, Sumenep	-7.00690	113.86153	8	s
+MDT Al-Alim	Jl. Letnan Ramli No.25b, Sumenep	-7.00385	113.86195	8	
+Kantor Pemda Sumenep	JL. Doktor Cipto Mangunkusumo No.1, Sumenep	-7.01428	113.86364	8	
+Cahaya Laundry Sumenep	Sumenep	-7.01366	113.86526	8	
+Bety Meow Pet Shop	Jl. Meranggi No.14, RT.13/RW.04, Sumenep	-7.00629	113.86647	8	
+Ayoka Cafe and Kitchen	Jl. Seludang, Sumenep	-7.01323	113.86339	8	c
+Depot Uwais	Jl. Dr. Setia Budi, Sumenep	-7.01267	113.86190	8	f
+Toko Busana Muslim Arafah	JL. Tongkol, Gang 3 C, Kolor, Sumenep	-7.01988	113.86128	8	
+SMP Negeri 1 Guluk Guluk	Jalan Raya Guluk-Guluk, Sumenep	-7.00167	113.86422	8	
+Masjid Al Alim	Sumenep	-7.00379	113.86133	8	m
+SD Kepanjen 3	Jalan Pepaya 11, Sumenep	-7.00474	113.86018	8	
+Bharung Kona	Jl. Raya Gapura, Sumenep	-7.00048	113.87927	8	c
+SMA Negeri 1 Sapeken	Jalan Kota Kp, Sumenep	-7.00170	113.86420	8	
+SMP Nurul Jadid	Jl. Raya Batuputih No. 35 8atangbatang, Sumenep	-7.01667	113.86700	8	
+Madrasah Ibtidaiyah Tarate	Jalan Kyai Haji Usmuni Tarate, Sumenep	-7.00200	113.86430	8	
+Dieng Travel Sumenep	Jl. Lontar, Mastasek, Pangarangan, Kec. Kota Sumenep	-7.01021	113.86987	8	
+Western Union	Jl Raya Kartini No 15 Sapeken, Sumenep	-7.00338	113.86371	8	a
+Mitrabangsa	JL. HP KUSUMA NO. 37 PAMOLOKAN, SUMENEP	-7.00013	113.86479	8	
+916 Garage Autodetailing	Jl. DR. Wahidin, Sumenep	-7.01077	113.86452	8	
+Yayasan Nurul Iman	Dsn. Kombung Barat 22 Ellak Daya Lenteng, Sumenep	-7.01667	113.86700	8	
+SMA PGRI Sumenep	Jl. Kh Mansyur No.43, Sumenep	-7.01642	113.87901	8	
+Bakoel Moza	Jl. Kiyai H. Mansyur No.23, Sumenep	-7.00902	113.86821	8	f
+Apotek Raksaka Surabaya	Sumenep	-7.01527	113.87931	8	h
+Pecel Samping Masjid Agung Sumenep	Jalan P Trunojoyo, Sumenep	-7.01350	113.86305	8	f
+Saudaraku Umroh dan Haji	Jl. Jendral Sudirman No.89, Sumenep	-7.00702	113.86388	8	
+Pipi Cell	Jl. Iman Bonjol No.24, Sumenep	-7.00022	113.86434	8	
+Difa Cell	JL. Pangeran Sudirman No.17, Sumenep	-7.00855	113.86088	8	
+Lui Boutique & Lui Beauty Salon	Lui Boutique : Jln. Kh. Mansyur (selatan jalan barat kantor 	-7.01308	113.87399	8	
+Camilan Madura 2 Trijaya	Jl. KH. Agus Salim Kepanjin, Sumenep	-7.00781	113.86742	8	
+Toko Al-Uswah Batu Lasak Gulbar	Guluk-guluk Sumenep Madura	-7.01667	113.86700	8	
+Depot Pecel Madiun	Jl. Jendral Sudirman, Sumenep	-7.00683	113.86203	8	f
+Syifana Handphone Accessories	Jl. Halim Perdana Kusuma No.205 A, Sumenep	-7.00091	113.86187	8	
+Taman Adipura	Jl. Veteran, Sumenep	-7.00818	113.86026	8	
+Al-Falah	lenteng barat sumenep madura	-7.01667	113.86700	8	
+Pantai Badur Batuputih Sumenep Madura	Badur Batuputih Sumenep	-7.01667	113.86700	8	
+SD Negeri 04 Pabian	JL. Kejora No.5, Sumenep	-7.00167	113.86422	8	
+Musholla Al Amin	Jalan Imam Bonjol, Sumenep	-7.00050	113.86972	8	m
+Madrasah Ibtidaiyah Darussalam	Jl. Urip Sumoharja No.22, Sumenep	-7.01556	113.87156	8	
+Toko sepeda DJAMAL	Jl. Raya Gapura No.11, Sumenep	-7.00072	113.87216	8	
+DRT surf	Jl. Raya Gapura, Sumenep	-7.00077	113.87132	8	
+Hotel Dubai	Jl. Payudan Barat No.1, Sumenep	-7.01638	113.87369	8	
+Dinas Pendidikan Sumenep	Sumenep	-7.01422	113.86570	8	
+Depot Maju Sumenep	Jalan Panglima Sudirman, Kepanjin, Kotasumenep	-7.01388	113.86125	8	f
+LOKER Miss Cimory Indonesia	Jalan Taman Pinang Indah 19, Sidoarjo	-7.01496	113.86369	8	
+LPS Afifiyah	Jalan Masjid Sabilul Huda Desa Pragaan Laok Kecamatan Pragaa, Sumenep	-7.01667	113.86700	8	
+Masjid Besar Riyadhus Sholihin	Jl. Sultan Abdurahman No.9a, Sumenep	-7.01606	113.86526	8	m
+GPSI Hamaaloth Sumenep	Sumenep	-7.01787	113.86335	8	m
+Kejaksaan Tinggi Sumenep	Jl. Kiyai H. Mansyur, Sumenep	-7.01379	113.87509	8	
+Masjid Romadlan	Jl. Kiyai H. Mansyur No.219, Karangpanasan, Kecamatan Kota, Sumenep	-7.01348	113.87791	8	m
+Fancy Dental Care - Praktek Dokter Gigi Sumenep	Jl. Seludang No.17 A, Sumenep	-7.01274	113.86041	8	h
+Universitas Wiraraja Madura	Jln.raya patean sumenep madura	-7.01667	113.86700	8	
+Asatu Solusindo	Jalan KH Mansur 16, Sumenep	-7.00477	113.86760	8	
+Taman Bunga	Jalan Trunojoyo, Sumenep	-7.00828	113.86028	8	
+Warung Selingkuh	Jalan Pajagalan, Sumenep	-7.01011	113.86129	8	f
+Stadion A.Yani Sumenep	Jalan Payudan Tengah, Sumenep	-7.01669	113.87408	8	
+ANITA CAFE	Jalan Setia Budi 6, Sumenep	-7.01385	113.86166	8	c
+LPI. Nurul Jadid	Ds Batuampar, Sumenep	-7.01667	113.86700	8	
+Hotel O Lagalleria	Jalan Dokter Setiabudi, Pajagalan, Sumenep, Jawa Timur, 6941	-7.01335	113.86185	8	
+Warung Lamongan INDAH 3	Steak 36 Sumenep, Jalan Diponegoro 159	-7.01665	113.86713	7	f
+SDN Pajagalan II	Sumenep	-7.00805	113.86195	7	
+Pondok Pesantren At-Taqwa Muhammadiyah	Sumenep	-7.01667	113.86700	7	m
+@ Gedung Korpri	sumenep	-7.01441	113.86534	7	
+CV Trisakti Motor Sumenep	Jalan KH Agus Salim 157, Sumenep	-7.00225	113.86884	7	
+MA. Al-Hidayah Arjasa	Jl. Al hidayah arjasa, Sumenep	-7.01667	113.86700	7	
+SMP Negeri 1 Lenteng	Lenteng, Sumenep	-7.01667	113.86700	7	
+SMK NURUL Muchlishin	Pakondang, Rubaru, Sumenep	-7.01667	113.86700	7	
+Wisata Gili Labak - Laut Biru Express	jl. gersik putih timur kalianget timur, Sumenep	-7.01667	113.86700	7	
+MTs Nurul Huda Pangilen	Sumenep	-7.01628	113.86813	7	
+PAUD Ma'arif Al-Furqan Kacongan	Desa Kacongan, Sumenep	-7.01433	113.87985	7	
+Kantor Bagren Polres Sumenep	Jalan Urip Sumoharjo 35, Sumenep	-7.01616	113.87296	7	
+SMK Al-Amien Tegal	Kompleks Pondok Pesantren Al-Amien Tegal PRENDUAN, Sumenep	-7.01667	113.86700	7	
+Dapoer umma	Jl. Letnan Ramli Gg. V No.10, Sumenep	-7.00421	113.86249	7	f
+Lapangan Gotong-royong	Sumenep	-7.00747	113.86221	7	
+Taman Impian Kangean	Nyangkreng,Arjasa - Kangean, Sumenep	-7.01667	113.86700	7	
+Bakso and Mie Ayam Adil	Jl. H. O.S. Cokroaminoto No.11, Sumenep	-7.00704	113.86503	7	f
+Yayasan Al-Hasyir Bahri	Romben Guna, Dungkek, Kabupaten Sumenep, Jawa Timur	-7.01667	113.86700	7	
+Klinik Az Zahro Pangarangan	Jalan KH Mansur 41, Sumenep	-7.00933	113.87060	7	h
+Mambaul Ihsan Larangan Perreng	Jalan Simpang Tiga Sumber Gentong Larangan Perreng, Sumenep	-7.01667	113.86700	7	
+Pondok Pesantren Nurul Hikmah	Jl. Payudan Tengah No.5a, Sumenep	-7.01595	113.87555	7	
+Quzafah	jl halim perdana kusuma no89A karangduak, Kecamatan Kota Sumenep	-7.00323	113.86071	7	s
+Mtsn Sumenep	Jalan KH Agussalim, Sumenep	-7.00429	113.86859	7	
+Rumah Makan 17 Agustus	Jl. Jenderal Sudirman No. 34, Sumenep	-7.00675	113.86160	7	f
+Substokis Mci Innyandri	Podak, Pangarangan, Kecamatan Kota Sumenep	-7.00902	113.87186	7	
+SMA PGRI Sumenep	Jalan KH Mansur 41, Sumenep	-7.00976	113.87035	7	
+Annuqayah Senior High School	Jalan Bukit Lancaran PP. Annuqayah, Sumenep	-7.01667	113.86700	7	
+Dr.Dian Marcia, SPA	Rumah dinas dokter, Sumenep	-7.01527	113.86292	7	
+Melita Kitchen Resto	Jl. DR. Cipto, Gudang, Kolor, Kecamatan Kota Sumenep	-7.01539	113.86671	7	f
+Lion Parcel - Cahaya Gading Perkasa, PT	Jl.Kiyai Haji Mansyur,Podak, Sumenep	-7.01326	113.87437	7	
+Kedai Dapor Pao	Jalan Payudan Barat 7, Sumenep	-7.01594	113.87412	7	f
+Osis Sma Negeri 2 Sumenep	Jalan KH Wahid Hasyim Iii/11, Sumenep	-7.01678	113.86503	7	
+AL- Iftitahiyah Batuputih	Batuputih laok, Sumenep	-7.01667	113.86700	7	
+Rumah Sakit Bersalin Esto Abhu	Jalan Dr Cipto 38, Sumenep	-7.01461	113.86205	7	h
+Tenorio Coffee Shop	Tenorio Coffee Shop, Jalan Kamboja, Pajagalan, Sumenep, Madu	-7.01124	113.86471	7	f
+Badan Pelayanan Perizinan Terpadu Sumenep	Jalan Dr Cipto 35, Sumenep	-7.01486	113.86436	7	
+Kwartir Cabang Sumenep	Jalan Payudan Tengah 3, Sumenep	-7.01542	113.87601	7	
+LBB PMA Sumenep	jl. jaksa agung suprapto no.14 pajagalan, Kecamatan Kota Sumenep	-7.01029	113.86297	7	
+Perdana motor	Jalan Halim Perdana Kusuma 213, pamolokan, Sumenep	-7.01160	113.86399	7	
+Lotus Cafe	JL. Kiyai H.Mansyur No.168, Kecamatan Kota Sumenep	-7.01285	113.87367	7	c
+Ma'had Tahfidh Al-Qur'an Al-Amien Prenduan	Jl. Raya Pamekasan- Sumenep. Pragaan laok, pragaan	-7.01667	113.86700	7	
+Inspektorat Kabupaten Sumenep	Jl. Kamboja No.31, Sumenep	-7.01419	113.86438	7	
+Rampak Indah	Sumenep	-7.00957	113.87162	7	
+Perumahan Griya Mapan Kacongan	Jl. Kiyai H. Mansyur No.91, Sumenep	-7.01513	113.87917	7	
+Sitipol Polres Sumenep	Jalan Urip Sumoharjo 35, Sumenep	-7.01497	113.87032	7	
+Masjid Sumekar Pemda Sumenep	Pemkab, Sumenep	-7.01376	113.86353	7	m
+Bidang Informasi dan Komunikasi Publik	Jl Kiyai H Mansyur, Sumenep	-7.01246	113.87299	7	
+Oud Soemênêp , Labhang Mêsêm - Paleis Poort	Sumenep	-7.00863	113.86292	7	
+Lontar Permai	Sumenep	-7.01257	113.87057	7	f
+Puskesmas Pamolokan	Area Sawah Pamolokan Kotasumenep	-7.00156	113.87030	7	h
+TB Adipura Sumekar Sumenep	kota, Sumenep	-7.01046	113.86115	7	
+Satpas Polres Sumenep	Sumenep	-7.01169	113.86788	7	
+Nahdlatul Ulama Pangarangan Sumenep	Jl. Mahoni Pangarangan, Sumenep	-7.00404	113.86962	7	
+Dr. Wongso Suhendro	Jl. Jendral Sudirman No.50a, Sumenep	-7.00721	113.86362	7	
+Apotik Farhan	Jalan Kamboja 16, Sumenep	-7.01271	113.86445	7	h
+Yayasan Al-Hidayah Sumenep	Gang 1, Jl. Siwalan Jl. KH. Agus Salim d/h, Sumenep	-7.00713	113.86964	7	
+Ar Rawiyah-Yasar	Kabupaten Sumenep	-7.01667	113.86700	7	
+Rumah Dinas Bupati Sumenep	Jl. Jendral Sudirman, Sumenep	-7.00731	113.86302	7	
+Karangpanasan Sumenep	Sumenep	-7.01564	113.87804	7	
+Karangpanasan Sumenep	Sumenep	-7.00864	113.86450	7	
+Kominfo Sumenep Page	Sumenep	-7.01277	113.87293	7	
+MTs Al-Azhar Bahaudin	Jl. Kartini No.17, Sumenep	-7.00265	113.86169	7	
+Kantor Bpjs Kabupaten Sumenep	Sumenep	-7.01595	113.86812	7	
+RA Nururrasyad Padatar Timur	Jl. Raya Padatar Timur 05/02 Duko Rubaru, Sumenep	-7.00064	113.87218	7	
+Ipunk Estoh Publishing	Jl. Jati Emas, Sumenep	-7.00388	113.87075	7	
+Dinas Kesehatan	Gudang Kolor Kotasumenep	-7.01358	113.86412	7	
+Percetakan Mitra Setia Advertising	toko, Jl. Dr. Setia Budi No.1, Sumenep	-7.01435	113.86178	7	
+Prima Apotik	Jalan Dr Wahidin 47, Sumenep	-7.01027	113.86464	7	h
+Tailor TEXAS	Sumenep	-7.01005	113.86025	7	
+Larissa Homestay Sumenep	Jalan KH Mansyur 31, Sumenep	-7.00957	113.86893	7	
+Perum Bumi Sumekar Indah	Unnamed Road, Sumenep	-7.01858	113.86447	7	
+Warung RAMA Sumenep	Jalan Mahoni 45, Sumenep	-7.00788	113.87013	7	f
+SDN Lenteng Barat I	Jalan Raya Ganding Lenteng Barat, Sumenep	-7.01667	113.86700	7	
+Pemdes Aeng Panas	Jln. Desa Aeng Panas No. 113 Dusun Galis RT/RW. 03/03 Desa A, Sumenep	-7.01667	113.86700	7	
+Bina Marga Sumenep	Sumenep	-7.00825	113.86162	7	
+Warung Lamongan Taman Lake'	Jalan Ahmad Yani 464, Sumenep	-7.01667	113.86700	7	f
+SDN Pangarangan 1	Jl. Kartini No.77, Sumenep	-7.00427	113.86620	7	
+Suramadu Store	Jl. Iman Bonjol No.60, Sumenep	-7.00044	113.87098	7	
+Yayasan Salsabila Pp Hidayatullah Sumenep	Jl. Payudan Tengah No.5a, Sumenep	-7.01473	113.87565	7	
+Dr Specialis Anak Dominicus Husada, Sp A	Sumenep	-7.00691	113.86118	7	h
+Apotek Tufail	Jl. Kartini No.551, Sumenep	-7.00384	113.86468	7	h
+Warnet Mandiri Jl. Larangan Ganding Sumenep	Jln. Larangan Ganding, Sumenep	-7.01667	113.86700	7	
+Masjid Naqsyabandi	Sumenep	-7.00809	113.86660	7	m
+Desa Pamolokan Kec. Kota Kab. Sumenep	Sumenep	-7.00136	113.86614	7	
+Kampung Arab (Sumenep, Madura)	Sumenep, Madura	-7.00973	113.86646	7	
+Kampung Arab (Sumenep, Madura)	Sumenep, Madura	-7.01035	113.87139	7	
+Dokter Anak Dian Marcia	Rumah dinas dokter, Sumenep	-7.01498	113.86318	7	h
+Remas Masjid Darus Salam Al Pacinan	Pacinan-Togu, Batang-Batang Daya, Batang-Batang, Sumenep	-7.01667	113.86700	7	m
+Kantor Kementerian Agama Kabupaten Sumenep	Jl. KH. Agus Salim No.286, Sumenep	-7.00171	113.86927	6	
+Batik Tulis Canteng Koneng	Jl. Kartini Jl. Masalembu Gg. II No.01, Sumenep	-7.00253	113.86378	6	
+Taman Giling Sumenep	Jalan KH Agus Salim, Sumenep	-7.00090	113.87002	6	
+Stadion Karapan Sapi	Jalan KH Agus Salim Pangarangan Kotasumenep	-7.00196	113.86974	6	
+Mall De Baghraf City	Lingkungan Delama Pajagalan Kotasumenep	-7.00716	113.86171	6	s
+NSC Sumenep	Jalan Iman Bonjol 60, Sumenep	-7.00117	113.87088	6	
+AHASS Indra Motor	Jl. Ps. 17 Agustus No.7, Sumenep	-7.00740	113.86048	6	
+Balai Desa Pabian	Podak Pabian Kotasumenep	-7.01314	113.87431	6	
+Kebab Sumayyah	Sumenep	-7.01057	113.86478	6	f
+Kantor Kelurahan Pajagalan	Sumenep	-7.01229	113.86461	6	
+Larissa Home Stay & Cafe	Jalan KH Mansur 41, Sumenep	-7.00554	113.86818	6	c
+Brobaks Nusantara Coffee	Jl. Urip Sumoharja, Sumenep	-7.01619	113.87213	6	c
+SDN Pajagalan I	Jl. DR. Wahidin No.25, Sumenep	-7.01058	113.86322	6	
+Syakira Advertising	Jl. DR. Wahidin No. 35, Kel. Pajagalan, Sumenep	-7.01151	113.86048	6	
+Pendopo Agung Sumenep	Jalan Dr. Soetomo, Sumenep	-7.00829	113.86294	6	
+Gedung Gni Sumenep	Dr. Soetomo, Sumenep	-7.00818	113.86108	6	
+KrispiKu fried chicken	Sumenep	-7.00866	113.86440	6	f
+Point On View Sumenep	Jl. Brigjen Abdullah No.11, Lingkungan Delama, Pajagalan, Ke	-7.01073	113.86269	6	f
+SMPIT Al-Hidayah	Jl. Siwalan Jl. Akasia Gg. I, Sumenep	-7.00678	113.86937	6	
+Mami Muda Cafe	Sumenep	-7.00893	113.86087	6	c
+Percetakan 2 Warna Sumenep	Jalan Dr Wahidin 10, Sumenep	-7.01076	113.86131	6	
+Taman Bunga Sumenep	Depan Masjid Jami', Sumenep	-7.00831	113.86110	6	
+MTs Raudhatut Thalibin	Jl. DR. Cipto No.5-A, Sumenep	-7.01545	113.86060	6	
+Dinas Lingkungan Hidup Kab. Sumenep	NASIONAL21, Sumenep	-7.00931	113.86906	6	
+Dinas Kesehatan Kab. Sumenep	Sumenep	-7.00185	113.86461	6	
+Kantor Kecamatan Kota Sumenep	Jalan KH Agus Salim 25, Sumenep	-7.00133	113.86992	6	
+Keraton Foodz Sumenep	jl. imam bonjol pamolokan kota sumenep	-7.00041	113.86494	6	f
+Laundry 88	Akses, Jl. DR. Cipto jalan perumahan Griya Utama No.08, Sumenep	-7.01699	113.86806	6	
+Larissa Home Stay & Cafe	Jalan KH Mansur 41, Sumenep	-7.00922	113.86967	6	c
+Plaza Telkom Sumenep	Jalan Urip Sumoharjo No.41, Sumenep	-7.01862	113.87503	6	
+PLN Rayon Sumenep	Jalan Trunojoyo, Sumenep	-7.01311	113.86906	6	
+Indomaret Dr. Cipto	Jl. DR. Cipto, Sumenep	-7.01537	113.86739	6	s
+SDIT. Sabiluttaqwa	Dusun Korma Pagerungan Kecil, Sumenep	-7.00210	113.86504	6	
+Daihatsu sumenep	Jl. Imam Bonjol No.65a, Sumenep	-7.00046	113.86884	6	
+Mitra Setia Agung. CV	Jalan DR. Cipto 2, Sumenep	-7.01504	113.86263	6	
+Waroeng Cak Die	Jl. KH. Agus Salim No.48, Sumenep	-7.00437	113.86858	6	f
+Waroeng Cak Dhuroo	Jl. Imam Bonjol Pamolokan, Sumenep	-7.00041	113.86494	6	f
+Tobaku Dzikrie & Del' Ice	Jl. Urip sumoharjo, Pangligur, Sumenep	-7.01541	113.87122	6	
+Razin Digital Printing	Jalan Kartini 562, Sumenep	-7.00237	113.86578	6	
+Warung Makan Simpang Lima	Jl. Kiyai H. Mansyur Jl. M. H. Thamrin, Sumenep	-7.00888	113.86688	6	f
+Taman Bunga Pamolokan	Area Sawah Pamolokan Kotasumenep	-7.00115	113.86154	6	
+Amanah Salon Kecantikan Dan Gerai Jamu Herbal	Jalan Raya Gapura 53, Sumenep	-7.00063	113.87277	6	
+Mie Bajak	Jl. HOS Cokroaminoto No.13, Sumenep	-7.00714	113.86506	6	f
+Klinik Utama Farhan	Jl. Kamboja No.16, Sumenep	-7.01270	113.86446	6	h
+Tabularasa	Jl. DR. Cipto No.50, Sumenep	-7.01477	113.86233	6	c
+Kantor L M I Sumenep	Jalan Dr Cipto 16, Sumenep	-7.01508	113.86742	6	
+TK Negeri Pembina	Jl. Dewi Sartika, Sumenep	-7.01901	113.86628	6	
+Rumah sakit	Jl. DR. Cipto No.42, Sumenep	-7.01442	113.86098	6	h
+Vaporking Sumenep	Jalan KH Agus Salim 20, Sumenep	-7.00620	113.86800	6	
+Mie Atuh	Unnamed Road, Sumenep	-7.00972	113.87065	6	f
+Sekretariat TP PKK Sumenep	Jalan Panglima Sudirman 423, Sumenep	-7.00682	113.86210	6	
+MTs. Miftahul Fakhirin Kembang Kuning	Sumenep	-7.01770	113.87559	6	
+Zoya	Jalan P. Sudirman No 39, Kepanjin, Kotasumenep	-7.00672	113.86132	6	
+Gereja Bethel Indonesia	Jl. Lontar, Sumenep	-7.01096	113.86982	6	m
+BNN Kabupaten Sumenep	Jalan Seludang 05, Sumenep	-7.01318	113.86341	6	
+Kampung arab	Sumenep	-7.00944	113.86522	6	
+warung soto kikil kaldu kokot ibu adnan	Jl. DR. Wahidin No.5, Sumenep	-7.01012	113.86195	6	f
+Warung Pak Timbul	Perumnas Giling, Sumenep	-7.00155	113.86949	6	f
+Taman Adipura Kota Sumenep	Jalan KH Mansyur Sumenep	-7.00065	113.86099	6	
+Bakso Jumbo Malang	Jl. Halim Perdana Kusuma, Sumenep	-7.00477	113.86031	5	f
+PT PLN (Persero) ULP Sumenep	Jl. Urip Sumoharja, Sumenep	-7.01358	113.86946	5	
+BAG SDM Polresta Sumenep	Jalan Urip Sumoharjo 35, Sumenep	-7.01497	113.87032	5	
+OSIS MA Al-Wathan	Jalan Makam Pahlawan 2, Sumenep	-7.00238	113.86057	5	
+Amora Advertising	Jl. Nasional 21, Sumenep	-7.01418	113.86992	5	
+Masjid Al Khoir	Jl. Jendral Sudirman No.37, Sumenep	-7.00679	113.86216	5	m
+Anita Family Bakery	Jl. Jendral Sudirman, Sumenep	-7.00681	113.86211	5	f
+Jembatan SURAMADU	Sumenep	-7.01737	113.87585	5	
+Violet Parfum two " VP 2 " :A Yani 468 Pabian Sumenep	Jalan Ahmad Yani 469, Sumenep	-7.00892	113.86491	5	
+BAG SDM Polresta Sumenep	Jalan Urip Sumoharjo 35, Sumenep	-7.01184	113.86829	5	
+Gili labak surganya madura	Talango-Sumenep-Madura	-7.01667	113.86700	5	
+Soto Ayam Kampung Pak Joyo	Jl. Kartini No.444, Sumenep	-7.00342	113.86365	5	f
+Kantor BPKB POLRESTA Sumenep	Jalan Urip Sumoharjo 2, Sumenep	-7.01716	113.87119	5	
+Lapangan Karapan Sapi	Jl. KH. Agus Salim, Sumenep	-7.00190	113.86969	5	
+Maricar Parfum	Jl. HOS Cokroaminoto No.581, Sumenep	-7.00722	113.86470	5	
+meubel Al-arika	Jl. seludang no, 41 Pajagalan, Sumenep	-7.01318	113.86341	5	
+Toko Madinah	Jl. KH. Agus Salim No.27 A, Sumenep	-7.00541	113.86822	5	
+PWI Sumenep	Gudang Kolor Kotasumenep	-7.01490	113.86456	5	
+Ponpes Islam al Uswah Sumenep	Sumenep	-7.00989	113.86836	5	
+Bakso Bohai	Sumenep	-7.01935	113.86465	5	f
+ceode.id	Pajagalan, Sumenep	-7.00140	113.86369	5	
+Tengkleng Gadjah	Jalan Raung 10b, Sumenep	-7.01933	113.87608	5	f
+Gili labak surganya madura	Talango-Sumenep-Madura	-7.00879	113.86088	5	
+Masjid At Taqwa Parsanga	Jl. Raya Gapura No.65, Sumenep	-7.00028	113.87859	5	m
+Evo Plafond Sumenep	Jl. Halim Perdana Kusuma, Sumenep	-7.00056	113.86263	5	
+Kedai Kopi Adon-Jandon	Jalan Imam Bonjol 29, Sumenep	-7.01667	113.86700	5	c
+Kedai Kopi Adon-Jandon	Jalan Imam Bonjol 29, Sumenep	-7.00024	113.86816	5	c
+Kwarcab Sumenep	Sumenep	-7.01522	113.87505	5	
+Masjid Al Muhajirin	Sumenep	-7.00294	113.87186	5	m
+Ponpes Al-Ahsan Loteng	Sumenep	-7.00292	113.86005	5	
+Perum Bumi Sumekar Asri	Jl. Potre Koneng III Jl. Bumi Sumekar No.30, Sumenep	-7.01977	113.86143	5	
+Ecky Dental Center	Jalan Adirasa 15, Sumenep	-7.01840	113.86165	5	
+P.P. Salafiyah Syafi'iyah Darussalam Saobi	Pulau Saobi, Sumenep	-7.01220	113.86575	5	
+VAPE STORE "Pod&Mod"	kota sumenep	-7.01450	113.86199	5	
+Ganesha Operation Agus Salim	Jl. KH. Agus Salim No.158 B, Sumenep	-7.00708	113.86771	5	
+MAN 1 Sumenep - FP Resmi	Jalan KH Agus Salim 17, Sumenep	-7.00195	113.86926	5	
+MAN 1 Sumenep - FP Resmi	Jalan KH Agus Salim 17, Sumenep	-7.00596	113.86790	5	
+Hotel Garuda	Jalan Kamboja 20, Sumenep	-7.01289	113.86427	5	
+Righinal Abon Ikan	Jalan RA Kartini No.84, Sumenep	-7.00422	113.86577	5	f
+Kantor Pos Sumenep	JL. Urip Sumoharjo No.5, Sumenep	-7.01379	113.86983	5	
+Bakso Dan Mie Ayam Adil	Jl. Sultan Abdurahman No.12, Sumenep	-7.01805	113.86466	5	f
+Pemerintah Kabupaten Sumenep	Jalan Dr Cipto 33, Sumenep	-7.01498	113.86118	5	
+klinik kuret sumenep dr. nadya sp.og	Jl. Kamboja No.11, Sumenep	-7.01159	113.86481	5	h
+Waroeng Takur	Lingkungan Dhalem Pajagalan Kotasumenep	-7.01321	113.86308	5	f
+Sentra HNI HPAI Sumenep - Sentra HNI Sumenep	Jalan Raya Gapura 2, Sumenep	-7.00062	113.87164	5	
+Wisata Alam Sumenep	Kota Sumenep	-7.00098	113.87457	5	
+Daihatsu Sumenep	Jalan Halim Perdanakusuma 51, Sumenep	-7.00467	113.86047	5	
+Kabag Tata Usaha	Aeng Panas Sumenep	-7.01373	113.86964	5	
+Kabag Tata Usaha	Aeng Panas Sumenep	-7.01667	113.86700	5	
+Setia Cell	Sumenep	-7.00496	113.87146	5	
+cv. Zafirah Konsultan	Perum Permata Bukit Daun 07	-7.01361	113.87642	5	
+Selangkaret_industri	Jalan Surabaya, Sumenep	-7.01527	113.87931	5	
+SMA Negeri 1 Sumenep	Jalan Payudan Timur 1, Sumenep	-7.01837	113.87537	5	
+SMP Negeri 1 Ra'as	Jalan Raya Candi 1, Sumenep	-7.00064	113.87215	5	
+Salon Hikmah dan Catering Roti Salera	Jalan Setia Budi 11, Sumenep	-7.01226	113.86189	5	
+SMAN 1 Sumenep	Jl. Payudan Timur No.1, Sumenep	-7.01810	113.87547	5	
+Warung Takur	Jl. Seludang No.16A, Sumenep	-7.00170	113.86421	5	f
+Temposo Studio	Jalan KH Agus Salim 286, Sumenep	-7.00480	113.86832	5	
+Azka Tour Travel & Rent Car Sumenep	jl sultan abdurrahman II kolor sumenep	-7.01675	113.86272	5	
+J&T CARGO Sumenep	XQCM+G7Q Ellak Laok, Kabupaten Sumenep, Jawa Timur	-7.00098	113.87457	5	
+Bimbel Jatimas	Jl. Jati Emas, Sumenep	-7.00500	113.86877	5	
+Masjid Nurul Huda	Jl. Kartini No.50a, Sumenep	-7.00310	113.86317	5	m
+Ma'had Al-'Ulya MAN Sumenep	Jalan KH Agus Salim 17, Sumenep	-7.00195	113.86926	5	
+LK PCNU Sumenep	Kabupaten Sumenep	-7.01357	113.86488	5	
+Anugerah Rumah Makan	Jalan Jenderal Sudirman 32, Sumenep	-7.00681	113.86304	5	f
+Pangkas Rambut Coronk	Jl. Menari No.3, Sumenep	-7.00561	113.86434	5	
+GREEN Computer	Jalan Halim Perdanakusuma 91, Sumenep	-7.00150	113.86047	5	
+Musholla Al Ikhlas	Jl. Jendral Sudirman No.37, Sumenep	-7.00679	113.86215	5	m
+Afaza Media	Kangean : Jl. Raya Bujutan - RT/001 RW/001 - Kalinganyar - A, Sumenep	-7.00069	113.87173	5	
+Central Seaweed Indonesia	Jalan Pendekar 6, Sumenep	-7.00532	113.86367	5	
+TK Tat Twan Asih	Jl. Halim Perdana Kusuma No.86, Sumenep	-7.00360	113.86051	5	
+Stkip Pgri Sumenep	Jalan Gapura 25, Sumenep	-7.00100	113.87296	5	
+RUTAN Kelas IIB Sumenep	Jl. Kiyai H. Mansyur No.355, Sumenep	-7.01458	113.87633	5	
+Sumenep Pulau Madura	Jalan Taman Siswa 10, Sumenep	-7.01436	113.86306	5	
+Poliklinik Polres Sumenep	Jl. Payudan Barat, Sumenep	-7.01675	113.87334	5	h
+Pasar Minggu Sumenep	Jalan Dr.Soetomo, Sumenep	-7.00865	113.86204	5	f
+Pondok Pesantren Darut Tauhid Assalafiyah	Jl. Melati No.521, Sumenep	-7.00858	113.86584	5	
+Kantor KONI Kabupaten Sumenep	Sumenep	-7.01744	113.87444	5	
+Warung Soto YKS	Sumenep	-7.00076	113.87709	5	f
+Hitam Putih Cafe	Sumenep	-7.00737	113.86002	5	f
+Abiy jaya farm	Jalan Urip Sumoharjo, Sumenep	-7.01091	113.86803	5	
+SDIT Al Wathoniyah	Jl. Melati No.516, Sumenep	-7.00877	113.86615	5	
+Galeri Kesenian Sumenep	Lingkungan Delama Pajagalan Kotasumenep	-7.00881	113.86086	4	
+Monumen Ayam Jago	Jl. Iman Bonjol No.24, Sumenep	-7.00028	113.86505	4	
+Koran Madura	Jl. Raya Adirasa No.7, Sumenep	-7.01965	113.86355	4	
+Dinas PU Pengairan	Jalan Urip Sumoharjo, Sumenep	-7.01591	113.87109	4	
+Nestle Gudang	Jalan KH Mansyur, Sumenep	-7.01382	113.87524	4	f
+Warung Ayu Dewi	Jl. DR. Cipto No.38, Sumenep	-7.01474	113.86255	4	f
+Fress Mobile	Jl. Kurma No.24, Sumenep	-7.00146	113.86380	4	
+Pangkas Rambut Arik	Jl. Jendral Sudirman No.79, Sumenep	-7.00694	113.86358	4	
+Dinas Sosial Sumenep	Jalan Asoka 10, Sumenep	-7.01648	113.86830	4	
+Bq Comp	Sumenep	-7.01567	113.87150	4	
+Yayasan Rabitah Alawiyah	JL. MH Thamrin, No. 501, Bangselok, Sumenep	-7.00669	113.86764	4	
+Nada FM Madura	JL. KH. Mansyur No.65 A, Sumenep	-7.01368	113.87472	4	
+BPBD	Jl. Raung No.12, Sumenep	-7.01881	113.87654	4	
+Panti Asuhan Taman Harapan	Jl. Halim Perdana Kusuma No.86, Sumenep	-7.00218	113.86110	4	
+Service AC Mobil Ipung AC	Jl. Raya Adirasa, Sumenep	-7.01922	113.86234	4	
+dr. Sri Agustina	Jl. Kiyai H. Mansyur No.72, Sumenep	-7.01231	113.87313	4	h
+Straight Away	Jl. Dr. Setia Budi No.1, Sumenep	-7.01434	113.86179	4	
+Islamic Centre Ali Bin Abi Tholib RA	Jalan KH Agus Salim 1, Sumenep	-7.00134	113.86945	4	
+Kartika Dewi SH	Jalan Irama 11, Sumenep	-7.00391	113.86115	4	
+Koperasi Pegawai Republik Indonesia Serba Usaha	JL. Urip Sumoharjo No.3, Sumenep	-7.01220	113.86832	4	a
+Rumah Makan Pak Udin Kumis	Jl. DR. Wahidin No.82, Sumenep	-7.01080	113.86617	4	f
+Toko Kacamata Musdalifah	Pasar Bangkal, Sumenep	-7.00047	113.87171	4	
+Perumahan Permata Bukit Daun	Sumenep	-7.01383	113.87672	4	
+Bola-bola Ponsel	Jalan Urip Sumoharjo, Sumenep	-7.01553	113.87141	4	
+Sekretariat Insan GenRe Sumekar	Jl. Seludang No.06, Sumenep	-7.01372	113.86518	4	
+SDN Bangkal II	Sumenep	-7.00157	113.87305	4	
+Talangan HAJI Sumenep	Jalan Urip Sumoharjo 5, Sumenep	-7.01705	113.87296	4	
+Apotek Prima	Jl. DR. Wahidin No.33, Sumenep	-7.01071	113.86401	4	h
+Rumah Sehat Fila Club	Jl. Kartini No.420, Sumenep	-7.00488	113.86807	4	h
+Perdana Motor	Jl. Halim Perdana Kusuma No.213, Sumenep	-7.00066	113.86224	4	
+Makam Al Habib Muhsin bin Ali Al Hinduan	Sumenep	-7.00077	113.86375	4	m
+Lapangan Tenis Pemda Sumenep	Jalan Asoka, Sumenep	-7.01335	113.86340	4	
+Boekit Tinggi	Daramista, Lenteng, Sumenep	-7.01667	113.86700	4	
+Mas Bro food service	Sumenep	-7.01542	113.86185	4	f
+Dr. Sari Yuli Yarti	Sumenep	-7.01112	113.86845	4	h
+Koperasi Wanita Potre Koneng	Jl. DR. Cipto No.16-17, Sumenep	-7.01464	113.86293	4	a
+Dr. Amril Huda	Jl. Cendana No.7, Sumenep	-7.01900	113.86494	4	h
+Plasa Telkom Sumenep	Jalan Urip Sumoharjo 41, Sumenep	-7.01562	113.87151	4	
+Madura Channel	Jalan Adirasa 7, Sumenep	-7.01828	113.86240	4	
+Depot Sehat	Dr Wahidin 30, Sumenep	-7.01031	113.86124	4	f
+Klub Sehat Yakin Ceria	Jl. Urip Sumiharjo No.33, Sumenep	-7.01204	113.86801	4	f
+Koperasi Pegawai Republik Indonesia Al Ikhlas	Jl. KH. Agus Salim No.286, Sumenep	-7.00156	113.86949	4	a
+SMA Muhammadiyah	Jalan Jenderal Urip Sumoharjo, Sumenep	-7.01861	113.87381	4	
+Salad Buah Brewok	Jalan Letnan Ramli 15, Sumenep	-7.00406	113.86172	4	f
+Lembaga Penyiaran Publik Radio Republik Indonesia	Jalan Urip Sumoharjo 26, Sumenep	-7.01686	113.87101	4	
+Sanggar Tari Ludwiranata	Jl. Meranggi Gg. 2 No.18, Sumenep	-7.00695	113.86531	4	
+Gadai BPKB	Jalan Surabaya, Sumenep	-7.01527	113.87931	3	
+Markas Pimpinan Cabang PSNU Pagar Nusa Sumenep	Sumenep	-7.01636	113.86398	3	
+Adira Dinamika Multi Finance	Jalan Imam Bonjol 41, Sumenep	-7.00040	113.86767	3	
+Taman PKL Bangkal	Sumenep	-7.00197	113.87136	3	
+Asia Motor	Pujangga Kepanjin Kotasumenep	-7.00685	113.86214	3	
+Adamlabs	Jalan Sukolilo Mulia V 23, Surabaya	-7.01527	113.87931	3	
+News Satu	Jl. Imam Bonjol, Sumenep	-7.00067	113.86513	3	
+Callista Collection	Jl. Mahoni Pangarangan, Sumenep	-7.00530	113.87154	3	
+Toko Besi Sumber Bening	Jl. Iman Bonjol No.1, Sumenep	-7.00028	113.86742	3	
+Warung Cak Mat	Sumenep	-7.01431	113.86055	3	f
+Kantor Notaris dan PPAT Syeh	Jl. DR. Cipto No.26, Sumenep	-7.01444	113.86118	3	
+Mie dan Nasi Goreng Pak Kumis	Sumenep	-7.01079	113.86487	3	f
+PC Lakpesdam Sumenep	Sumenep	-7.01465	113.86308	3	
+Soto Marengan	Jl. Irama, Sumenep	-7.00390	113.86079	3	f
+Pembantu UPT Bina Marga	Jl. Urip Sumoharja No.2, Sumenep	-7.01632	113.87226	3	
+Dpd Psi Sumenep	Jl. KH. Agus Salim No.22, Sumenep	-7.00614	113.86802	3	
+Halal Mart HNI HPAI Pa Junaidah	Jl. Seludang No.V, Sumenep	-7.01236	113.86329	3	h
+Kosgoro	Jalan Cimanuk 174, Sumenep	-7.01456	113.86182	3	
+SKCK Polresta Sumenep	Jalan Urip Sumoharjo 2, Sumenep	-7.01621	113.87280	3	
+Alfa Motor	Jalan Urip Sumoharjo No.23, Sumenep	-7.01154	113.86760	3	
+Dr Hari Purwanto Clinic	Jl. KH. Agus Salim No.286, Sumenep	-7.00168	113.86932	3	h
+Nafisa Kost	JL. Sultan Abdurrahman Perum Bumi Sumekar Blok DA-3, Sumenep	-7.01660	113.86552	3	
+Bkpp	Jalan DR. Cipto Gudang Kolor Kotasumenep	-7.01516	113.86293	3	
+Pusara Habib Muhsin Alhinduan	Jalan Halim Perdana Kusuma, Sumenep	-7.00076	113.86377	3	
+Khampoeng Spa	Perum. Bumi Sumekar Asri, Jl. Nusa Indah No.07 Blok BF, Sumenep	-7.01967	113.86343	3	
+Detik Kota	Jl. Kartini No.II/01, Sumenep	-7.00312	113.86336	3	
+Kurnia Adi Poday. UD	Jalan Payudan Timur 9, Sumenep	-7.01713	113.87462	3	
+Tk El-Fath	Jl. Kh Mansyur No.31-D, Sumenep	-7.01395	113.86182	3	
+Melita Makeup	Jalan Dr. Cipto Perumahan pondok indah no 12, BTN, Sumenep	-7.01688	113.86095	3	
+Dr. Winarhadi	Sumenep	-7.01510	113.86316	3	h
+Istana Sport	Jl. Dr. Setia Budi No.1, Sumenep	-7.01367	113.86169	3	
+Yayasan Pondok Pesantren Nurul Yakin	Ds Babalan,Kolor,Sumenep	-7.00166	113.86580	3	
+Kedai zapta	Jl. Iman Bonjol No.60, Sumenep	-7.00118	113.87100	3	f
+Komunitas Jurnalis Sumenep	Perum Sekar Agung Regency No.Kav 46, Sumenep	-7.01450	113.86683	3	
+Warung Kopi Pak Wi	Jl. Raya Gapura, Sumenep	-7.00048	113.87167	3	c
+Primkop Veteran RI Sumenep	Jl. Halim Perdana Kusuma No.4a, Sumenep	-7.00146	113.86050	3	
+Komplek makam Jeruk Porot	Jl. Imam Bonjol No.24, Sumenep	-7.00034	113.86411	3	
+Rumah Sayur & Ikan	Jalan Letnan Ramli 47, Sumenep	-7.00376	113.86178	3	
+K-Link	Jl. Dr. Setia Budi II No.11, Sumenep	-7.01237	113.86194	3	h
+Arya Duta Graha. CV	JL. Adurasa Gg. Durian I, No. 12 C, Perum Bumi Sumekar Asri, Sumenep	-7.01541	113.86555	3	
+Studio Romantis Music	Sumenep	-7.01254	113.87589	3	
+SDN Karduluk IV	Jalan Kamboja 12, Sumenep	-7.01154	113.86424	3	
+flowerlife.id	Jl.Pujangga No.13 A Kepanjin, Sumenep	-7.00514	113.86249	3	
+alirifqi9	Jalan Meranggi 16, Sumenep	-7.00602	113.86645	3	
+Ana Lalapan 333	Jl. KH. Agus Salim No.24, Sumenep	-7.00597	113.86806	3	f
+Warung Mbak Fat	Jl. Asoka No.8, Sumenep	-7.01386	113.86562	3	f
+SDT2Q Insan Permata Mulia	Jl. Angkasa barat - Perum Satelit, Sumenep	-7.01956	113.86895	3	
+Bagiberita	Jl. Kapten Tesna No.20, Sumenep	-7.00899	113.86089	3	
+Karangan Bunga Sumenep Madura 24 Jam	Jalan Dr Wahidin 53, Sumenep	-7.01085	113.86263	3	
+Markas GMC always gaasssss ppppoooolll	Jalan Urip Sumoharjo 14, Sumenep	-7.01497	113.87032	3	
+Warkop Sakera	Jl. DR. Wahidin No.34, Sumenep	-7.01153	113.86276	3	c
+Adira Finance RO Sumenep Cab. Pamekasan	Jalan Imam Bonjol 45, Sumenep	-7.00020	113.86953	3	
+PT Mata Sumenep Intermedia	Jl. Matahari No.64, Sumenep	-7.01960	113.87381	3	

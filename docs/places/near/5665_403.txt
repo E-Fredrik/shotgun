@@ -1,0 +1,37 @@
+Masjid Besar Nurul Huda	Jl. Raya Randuagung No.45, Lumajang	-8.07003	113.30075	9	m
+Cafe & Resto Bambu Kuning	Jln. Raya Gedangmas, Randuagung, Lumajang	-8.07090	113.30537	9	f
+Indomaret	Jalan Randu Agung, Lumajang	-8.07022	113.30879	9	s
+Puskesmas Randuagung	Jl. Raya Randuagung, Lumajang	-8.07127	113.30551	9	
+Ram Nu Babul Ulum	RT.01/RW.05, Lumajang	-8.07258	113.30378	9	
+Alfamart	Jl. Raya Randuagung, RT.01/RW.01, Lumajang	-8.07008	113.30141	9	s
+Bakso Sayur Terlena	Jl. Raya Randuagung No.45, Lumajang	-8.07004	113.30470	9	f
+Pasar Randuagung	Jl. Raya Randuagung, Lumajang	-8.07026	113.30769	9	f
+Stasiun Randuagung Lumajang	Randuagung Lumajang	-8.06989	113.30516	8	
+Doom Cafe	Jl. Raya Gedangmas No.16, Lumajang	-8.07073	113.31290	8	c
+Ayura Statech	Jl. Candi Agung, Lumajang	-8.07033	113.30188	8	f
+Masjid Istiqlal Timur Pasar Randuagung	Jl. Raya Randuagung No.4954, Lumajang	-8.06959	113.30988	8	m
+TK Nurul Hasanah Ranuwurung	Jalan Desa Ranuwurung - Salak Dusun Glabag RT.014, RW.002 De	-8.07090	113.31341	8	
+Western Union	Jl Randuagung No 94, Lumajang	-8.06959	113.30444	8	
+Istana Buah Abah No	Jl. Raya Randuagung, RT.01/RW.02, Lumajang	-8.07137	113.30620	8	f
+Lapangan Randuagung	Jalan Raya Randuagung, Lumajang	-8.07261	113.30686	8	
+Lapangan Randuagung	Jalan Raya Randuagung, Lumajang	-8.07835	113.30634	7	
+BRI Unit Randuagung Cs_083133355955	Jl. Raya Randuagung-Jember, Lumajang	-8.07022	113.30126	7	a
+Kecamatan Randuagung, Lumajang	Randuagung, Lumajang	-8.07045	113.30476	7	
+Bank BRI Unit Randuagung	Jl. Raya Randuagung, Lumajang	-8.07010	113.30129	7	a
+Sekretariat Randuagung Community	Jl. Narno Adi, Lumajang	-8.07408	113.30415	6	
+CV. Agrotama Indonesia	Dusun Krajan Rt. 17 Rw. 05 Kel. Gedangmas Kec. Randuagung, Jawa	-8.06935	113.31419	6	
+Sekretariat Majelis Nurul Huda	Lumajang	-8.07015	113.30080	6	
+Bakso Bintang	Randuagung Lumajang	-8.07002	113.30292	6	f
+Badar Acc Randuagung	Gg. Merdeka, Lumajang	-8.07111	113.30615	6	
+TK PGRI Randuagung	Jl. Raya Randuagung No.45, Lumajang	-8.06955	113.30188	5	
+Lapangan Desa Randuagung	Jl. Raya Randuagung, Lumajang	-8.07240	113.30585	5	
+Cafe and Resto Bambu Kuning	Lumajang	-8.07135	113.31577	5	f
+Kantor Kecamatan Randuagung	Jalan Raya, Lumajang	-8.07038	113.30469	5	
+Warkop Bambang Mantap	Jl. Raya Randuagung No.45, Lumajang	-8.06878	113.30056	4	c
+MA Islamiah	Jl. Raya Randuagung No.76, Lumajang	-8.07234	113.30653	4	
+Cafe Kacang	Jl. Raya Gedangmas No.22, Lumajang	-8.07034	113.31155	3	c
+Keripik Caesar Azumi	Barat lapangan, RT.001/RW.007, Lumajang	-8.07204	113.30512	3	
+Garuda Motor	RT.001 / RW003, Lumajang	-8.07043	113.30424	3	
+Fahzhads	Randuagung, Lumajang	-8.07186	113.30872	3	c
+Yayasan Darul Aytam	Jalan Banyuputih, Lumajang	-8.06200	113.30203	3	
+ZLA Servis	W8H4+Q7H, Elosan, Randuagung, Kec. Randuagung, Kabupaten Lum	-8.07054	113.30582	3	

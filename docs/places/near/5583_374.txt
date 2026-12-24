@@ -1,0 +1,23 @@
+Arina Phone	Jl. Pacar Cino, RT.27/RW.05, Madiun	-7.48599	111.66646	9	
+Angkringan Kentis	Jalan Raya Notopuro RT.1/RW.1, Madiun	-7.48506	111.67088	9	c
+SDN Bulu 02	Jl. Bulu Raya, Madiun	-7.48500	111.67488	8	
+Jamu Tlagan	Jl. Raya Pilangkenceng, RT.03/RW.01, Madiun	-7.48577	111.66114	8	s
+GP Elektronik	Jl. Raya Duren, RT.17/RW.03, Madiun	-7.49910	111.66566	8	
+Puskesmas Pilang Kence	Puskesmas Kenongorejo, Ngawi	-7.48844	111.66238	8	
+Elsa Wedding Organizer	Jalan Dusun Sumbergandu, RT.15/RW.2, Madiun	-7.49945	111.66406	8	
+Suka Murah	Jl. Raya Pilangkenceng, RT.08/RW.01, Madiun	-7.48582	111.66125	8	
+Sekretariat PSHW Kenongorejo	Jl. Pacar Cino, Madiun	-7.48591	111.66598	7	
+SMK Al Basyariyah	Jalan Tirtotejo 54, Madiun	-7.48792	111.66308	6	
+Bakso Mie Ayam Simpang	Jl. Raya Kenongrejo RT. 2 RW. 1 Kenongo, Madiun	-7.48611	111.66122	6	f
+Waduk Kedungbrubus	ds bulu kec pilangkenceng, Madiun	-7.48556	111.67628	6	
+Mentari Cell	Ds Kenongorejo Kec Pilangkenceng, Madiun Kabupaten	-7.48318	111.66054	6	
+AP Mobile SHOP	Ds. Kenongorejo Rt 27 Rw 05, Madiun	-7.48556	111.67081	5	
+AP Mobile SHOP	Ds. Kenongorejo Rt 27 Rw 05, Madiun	-7.48611	111.66644	5	
+Pasar Desa Sumbergandu	Pilangkenceng	-7.49910	111.66521	5	f
+Pasar Tlagan	Jl. Raya Pilangkenceng Desa No.10, RT.03/RW.RW, Madiun	-7.48497	111.66093	5	
+Pondok Pesantren Al Anwar 3	Jalan Karangmangu, Pilangkenceng	-7.48556	111.67564	4	
+Warkop Ngisor Nongko	Jl. Raya Pilangkenceng No.728, RT.24/RW.5, Madiun	-7.49208	111.66370	4	c
+MA Al-Burhan	JL. Gondosuli, Madiun	-7.48305	111.66146	4	
+Kedai Mbak Wid	Jl. Raya Pilangkenceng Desa No.01, RT.07/RW.RW, Madiun	-7.48528	111.66096	4	f
+Warung Kopi	Jl. Raya Notopuro, Madiun	-7.48546	111.67422	3	c
+Koramil Pilangkenceng	Jl. Raya Pilangkenceng, Madiun	-7.49038	111.66301	3	

@@ -1,0 +1,990 @@
+Rumah Sakit Adi Husada Kapasari	Jl. Kapasari No.97-101, Surabaya	-7.24271	112.75204	9	h
+Rumah Sakit Wilujeng	Padangan Kayen Kidul, Plemahan	-7.73093	112.11805	9	h
+Rumah Sakit Anak dan Bunda Citra Keluarga	Jalan Jenderal Urip Sumoharjo 189, Kediri	-7.83445	112.01052	9	h
+Rumah Sakit Aisyiyah Siti Fatimah	Jl. Raya Kenongo No.14, RT.01/RW.01, Sidoarjo	-7.48574	112.65297	9	h
+Rumah Sakit Umum Lavalette	Jalan WR Supratman 10, Malang Kota	-7.96561	112.63761	9	h
+Rumah Sakit Panti Nirmala	Jl. Kebalen Wetan No.2-8, Malang Kota	-7.99433	112.63422	9	h
+Rumah Sakit Umum Astrini	Brigjen Katamso, Wonogiri	-7.79326	110.90798	9	h
+Rumah Sakit Orthopedi dan Traumatologi Surabaya	Jl. Emerald Mansion TX 10, Jl. Lontar, Surabaya	-7.29969	112.66223	9	h
+SMP SMA Islam As Sakinah	Jl. Raya Sungon, Sidoarjo	-7.45178	112.67970	9	
+Rumah Sakit Mitra Sehat Mandiri	Jl. Krian-Mojosari No.KM, RW.3, Sidoarjo	-7.43200	112.57398	9	h
+Cahaya Sakti Motor - Ngawi	Jalan P B Sudirman 71, Ngawi	-7.40762	111.43343	9	
+Yamaha Mataram Sakti	Jalan Gatot Subroto 55, Blora	-6.97003	111.40705	9	
+Rumah Sakit An Nisaa	Jl. Raya Blitar-Wlingi No.1	-8.08329	112.30167	9	h
+Rumah Sakit Utama Husada	Jalan Mangga 81, Jember	-8.15440	113.71037	9	h
+Rumah Sakit Ibu Dan Anak Al Hasanah Madiun	Jalan Sri Rejeki 91B, Madiun	-7.61926	111.53233	9	h
+Grand Mulia Sakinah Boutique Hotel	Jalan Raya Sakinah No.88, Pasuruan	-7.63706	112.67720	9	
+Sakura Auto Clinic	Jl. Raya Pasuruan No.45	-7.71024	112.81504	9	
+Rumah Sakit Islam Purwodadi	Jalan Dr. Sutomo, Grobogan	-7.09802	110.91557	9	h
+Rumah Sakit Paru-Paru	Jalan Nusa Indah 28, Jember	-8.15986	113.70538	9	h
+Mie Sakera kalisat	Jl. DR. Wahidin, Jember	-8.13379	113.82006	9	f
+Rumah Sakit Intan Medika	Jl. Raya Utara Pasar, Lamongan	-7.04684	112.45670	9	h
+Rumah Sakit Reksa Waluya	Jl. Mojopahit No.422, Mojokerto	-7.47790	112.43191	9	h
+Cahaya Sakti Motor Sragen	Jalan Raya Sukowati 412, Sragen	-7.42247	111.03323	9	
+Rumah Sakit Nahdlatul Ulama Babat	Lamongan	-7.10154	112.21201	9	h
+Saka Parfume	Grobogan	-7.11856	110.99883	9	
+Gereja Katholik Sakramen Maha Kudus	Jl. Pagesangan Baru No.4, Surabaya	-7.33369	112.71580	9	m
+Gadai Sakti Pati Kidul (Pegadaian)	Jln Panglima Sudirman No.174, Pati	-6.75320	111.03912	9	
+Sekolah Alam SAKA Kediri	Jl. Mawar No.312, Kediri Kabupaten	-7.90957	112.12988	9	
+Kursus Mengemudi Bima Sakti	Jalan I Gusti Ngurah Rai 64, Tulungagung	-8.07155	111.90723	9	
+Rumah Sakit Islam Siti Aisyah	Jl. Mayjen Sungkono No.38, RW.40, Madiun	-7.63236	111.51252	9	h
+Rumah Sakit Citra Medika	Jl. Raya Madiun - Surabaya No.Km.44, Mojokerto Kabupaten	-7.43308	112.46363	9	h
+Rumah Sakit Umum Walisongo 1	Jl. Raya No.KM 4, Gresik	-7.29021	112.43580	9	h
+Rumah Sakit Jiwa Daerah Surakarta	Jalan Ki Hajar Dewantara 80, Surakarta	-7.55733	110.86388	9	h
+Rumah Sakit Mata Undaan Surabaya	Jalan Undaan Kulon 19, Surabaya	-7.25433	112.74364	9	h
+Toko Sakti Putra Perdana	Jalan Ade Irma Suryani 19, Malang	-7.98382	112.62679	9	
+Sakha Phone	Jl. Dr. Wahidin Sudirohusodo No.170, Kediri Kabupaten	-7.80798	112.08788	9	
+Rumah Sakit Umum Saras Ibnu Sina Sukowati	Jl. Sukowati No.552, Sragen	-7.41717	111.04182	9	h
+Sakura Banner and Sticker	Jl. A.R. Saleh No.78, Nganjuk	-7.60196	111.89424	9	
+Saka Domdem Apparel	Jl. Terusan Titan IV No.8, Malang Kota	-7.95391	112.65195	9	
+Rumah Sakit Islam Lumajang	Jalan Kyai Muchsin, Lumajang	-8.13087	113.21972	9	h
+Rumah Sakit Universitas Airlangga	Jl. Dharmahusada Permai, Surabaya	-7.26999	112.78498	9	h
+Rumah Sakit - RKZ Surabaya	Jalan Diponegoro 51, Surabaya	-7.28250	112.73235	9	h
+Rumah Sakit Lawang Medika	Jalan Dr Cipto 8, Malang	-7.85329	112.69302	9	h
+Rumah sakit surya medika	jl.laban kulon no.58, Gresik, 61174	-7.30221	112.62511	9	h
+Rumah Sakit Jiwa Menur	Jl. Raya Menur No.120, Surabaya	-7.28578	112.76196	9	h
+RS Sakinah	Jalan R A Basuni 12, Mojokerto	-7.50360	112.42103	9	h
+Mataram Sakti Purwodadi	Jalan M T Haryono 53, Grobogan	-7.07741	110.91562	9	
+LPK Sakura Indonesia	Grasak, RT.03/RW.04, Grobogan	-7.25464	111.08426	9	
+Rumah Sakit Kamar Medika	Jalan Empu Nala 351, Mojokerto	-7.46479	112.45118	9	h
+Rumah Sakit Mitra Medika Bondowoso	Jalan HOS Cokroaminoto, Bondowoso	-7.92134	113.83203	9	h
+Rumah Sakit Universitas Brawijaya	Jl. Soekarno Hatta, Malang	-7.94133	112.62171	9	h
+Nusantara Sakti Nguter	Jl. Raya Nguter No.15, Sukoharjo	-7.74611	110.87959	9	
+Rumah Sakit Putra Waspada	Jl. Jayeng Kusuma No.66, Tulungagung	-8.02584	111.92023	9	h
+CV Sumber Jaya Maha Sakti Purwoharjo	Jl. Raya Grajagan No.10, Banyuwangi	-8.47279	114.22590	9	
+Rumah Sakit Umum Dr. Wahidin Sudiro Husodo Mojokerto	Surodinawan, Mojokerto	-7.49071	112.42007	9	h
+Gadai Sakti Sragen	Jalan Raya Sukowati 468, Sragen	-7.42590	111.02934	9	
+Rumah Sakit Muhammadiyah Gresik	Jalan Sindujoyo 2, Gresik	-7.15061	112.65487	9	h
+Rumah Sakit Islam Sakinah	Jalan RA Basuni 12, Mojokerto Kabupaten	-7.50315	112.42092	9	h
+Yamaha Mataram Sakti	Jl. Pemuda No.36, Blora	-7.14264	111.59504	9	
+Toko, Kursus dan Bluder Sakura	Jl. Asahan No.42, Madiun Kota	-7.63895	111.52351	9	f
+SAK Connect	Jalan Ahmad Jais 34, Surabaya	-7.25448	112.73809	9	
+Rumah Sakit Nindhita Sampang	Jl. Syamsul Arifin No.87, Sampang	-7.20207	113.24173	9	h
+Rumah Sakit Mata Fatma	Jl. Raya Kalijaten No.40, Sidoarjo	-7.35305	112.69137	9	h
+Jaya Sakti Auto Care	Jalan R.A Kartini 63, Kediri Kabupaten	-7.81442	112.03846	9	
+Sumiyanto YamahaMataram Sakti	Jalan Jendral a Yani 148, Ponorogo	-7.87810	111.47044	9	
+Sakura Karaoke, Resto & Bar	Jl. Progo No.1, Madiun Kota	-7.63683	111.51928	9	
+Rumah Sakit Islam Darus Syifa	No Jl. Raya Benowo No.5, Surabaya	-7.23552	112.61262	9	h
+Rumah Sakit Hewan Pendidikan Universitas Airlangga	Mulyorejo Kel., Mulyorejo, Surabaya, Indonesia	-7.27017	112.78809	9	h
+SakuraNet	Ds. Klaling Kambang RT.04 RW.03, Kudus	-6.79632	110.92037	9	c
+RUMAH SAKIT Aisyiyah Ponorogo	Jalan Dr Soetomo 18, Ponorogo	-7.86852	111.47173	9	h
+Rumah Sakit Muji Rahayu Poli Mata	Jl. Raya Manukan Wetan No.68-68 A, Surabaya	-7.25730	112.67092	9	h
+Rawon Sakinah	Jalan Kartini 89, Pasuruan	-7.64136	112.90901	9	f
+Grand Mulia Sakinah	Jalan Raya 113, Pasuruan	-7.55116	112.70142	9	
+Rumah Sakit Islam Batu	Jalan Agus Salim, Batu	-7.87986	112.52838	9	h
+Rumah Sakit Kartini	Jalan Airlangga 137, Mojokerto Kabupaten	-7.51454	112.56395	9	h
+Sakura Hills Tawangmangu	Sakura Hills, Cemoro Kandang, Tawangmangu, Karanganyar	-7.66416	111.18537	9	
+Rumah Sakit Bersalin Buah Delima	Jalan Sunandar Priyo Sudarmo 154, Sidoarjo	-7.46299	112.71343	9	h
+SANGGAR SENAM DWI SAKTI	Jl. Veteran No.115, Tompokersan, Karangsari, Sukodono, Lumajang	-8.11874	113.21896	9	
+Rumah Sakit Ortopedi Siaga Utama	Jl. Pemuda, Grobogan	-7.07087	110.90926	9	
+Rumah Sakit Darmo	Jl. Raya Darmo No.90, Surabaya	-7.28741	112.73772	9	h
+Rumah Sakit Bhayangkara	Jalan Jend. Pol. S. Judhodiharjo No.12, Bondowoso	-7.91115	113.82210	9	h
+Toko Sakti	Jl. Ahmad Yani No.79, Madiun	-7.54237	111.65831	9	
+Prima Sakti Malang	Jalan Industri 12, Malang	-7.86572	112.68567	9	
+Rumah Sakit Bersalin DKT Gubeng Pojok	Jalan Gubeng Pojok 21, Surabaya	-7.26262	112.75022	9	h
+Rumah Sakit Muhammadiyah	Jalan Jenderal Gatot Subroto 84, Kediri Kota	-7.78917	112.00109	9	h
+Rumah Sakit Muhammadiyah Babat	Jl. KH. Ahmad Dahlan No.14, Lamongan	-7.10513	112.16718	9	h
+Rumah Sakit Muslimat NU Muna Anggita	Jl. Jend. Ahmad Yani No.10, Bojonegoro	-7.16880	111.89294	9	h
+SAKA Bakery	saka bakery, Pati	-6.74770	111.09618	9	f
+Rumah Sakit Umum Permata Blora	Jl. Reksodiputro Kel No.57, Blora	-6.97484	111.41836	9	h
+Rumah Sakit Daerah Balung	Jl. Rambipuji, Jember	-8.27093	113.53983	9	h
+Rawon Sakinah	Jl. Raya Pleret No.25, Pasuruan	-7.67597	112.88696	9	f
+Rumah Sakit Griya Waluya	Jl. Sultan Agung No.68, Ponorogo	-7.86692	111.47516	9	h
+Sakera Barbershop and Salon	Jl. KH. Moh. Kholil No.71, Bangkalan	-7.03446	112.74376	9	
+Warkop Bintang Sakti Perning	perning - jetis - mojokerto	-7.43002	112.46384	9	
+Rumah Sakit Sms Surabaya	Jalan Kapuas 2, Surabaya	-7.28920	112.74147	9	h
+Nuris Shudur Sakti	Bungbaruh kadur, Pamekasan	-7.08724	113.59306	9	
+Rumah Sakit Trisna Medika	Jl. Pahlawan, Tulungagung	-8.04459	111.91024	9	h
+Yamaha Surya Sakti Bojonegoro	Jalan Gajah Mada 35, Bojonegoro	-7.16228	111.88429	9	
+Yamaha Mataram Sakti	Jalan Pemuda 295, Pati	-6.75373	111.04275	9	
+KBTK Islam Sakha	Perum Griya Permata Gedangan tahap 3, Jl. Krisna No.1 blok O, Sidoarjo	-7.38672	112.71564	9	
+Rumah Sakit Islam Unisma	Rumah Sakit Islam UnismaMT. Haryono Malang	-7.94016	112.60902	9	h
+Saka bakti husada puskesmas walikukun	jl.raya walikukun ngrambe, Ngawi	-7.37630	111.23401	9	
+Rumah Sakit Umum Wonolangan	Jalan Raya Dringu 118, Probolinggo Kabupaten	-7.76450	113.23975	9	h
+Rumah Sakit Panti Siwi	Jalan R A Kartini 20, Jember	-8.17091	113.70078	9	h
+Rumah Sakit Siaga Utama	Jl. Pemuda, Ngramut, Menduran, Kec. Brati, Kab. Grobogan	-7.08745	110.91753	9	h
+Rumah Sakit Wiyung Sejahtera	Jalan Karangan PDAM 1-3, Surabaya	-7.31124	112.68793	9	h
+Rumah Sakit Bhayangkara Lumajang	Jl. Kapten Kyai Ilyas No.7, Lumajang	-8.13289	113.22188	9	h
+Rumah Sakit Baladika Husada	Jalan PB Sudirman 45, Jember	-8.16410	113.70656	9	h
+Mataram Sakti Madiun	Jl. Mastrip No.10, Madiun Kota	-7.63239	111.53265	9	
+PT. ABB Sakti Industri	Jalan Margomulyo 44, Surabaya	-7.23602	112.68331	9	
+Rumah Sakit Bersalin Sayang Ibu	Jalan Cimanuk 8, Surabaya	-7.29209	112.73642	9	h
+Cahaya Sakti Motor	Jl. Jenderal Ahmad Yani No.108, Wonogiri	-7.80585	110.92178	9	
+Rumah Sakit Mitra Keluarga Kenjeran	Jl. Kenjeran No.506, Surabaya	-7.25150	112.78495	9	h
+Rumah Sakit Bala Keselamatan Bokor	Jalan Jenderal Ahmad Yani 32, Malang Kabupaten	-8.17000	112.70007	9	h
+Rumah Sakit Mitra Sehat	RT.02/RW.11, Situbondo	-7.69896	114.01372	9	h
+Ayam SaKo Sukodono	Jl. Raya Sukodono Jl. Raya Gesi, Sragen	-7.32798	110.96521	9	f
+Sakabato Koi	SAKABATO Koi Farm\nJl. Pare-wates Dsn, Pranggang Barat, Pran	-7.84859	112.17310	9	
+Sakamoto Pasuruan	Ruko Grand Parimas C4-5 Jln. Pangsud 10-14, Pasuruan	-7.64861	112.90240	9	
+Rumah Sakit Assyifa Pamekasan	Jalan Mandilaras 90, Pamekasan	-7.15511	113.48138	9	h
+GBI SAKTI Kediri	Jalan Letjen Suprapto 2 14, Kediri Kota	-7.82224	112.02754	9	m
+Sakha Buah	Jl. Gemolong-Sragen	-7.40854	110.93987	9	f
+Ayam Geprek SaKo	Jalan Ahmad Yani 77 Kebayan 3, Sragen	-7.42383	111.02047	9	f
+Rumah Sakit Dian Husada	jalan raya gemekan sooko, Mojokerto	-7.53298	112.40428	9	h
+Sakato Jaya Madiun	Jl. Diponegoro No.39, Madiun	-7.62398	111.53221	9	f
+Toko Anugerah Snack Grosir.Eceran Pak Haji Sakimun	Jalan Letjen. S. Parman, Nganjuk	-7.60800	111.88746	9	s
+Rumah Sakit Bhayangkara Nganjuk	Jl. Abdurahman Saleh VI No.56, Nganjuk	-7.60007	111.89488	9	h
+Yamaha Mataram Sakti	Jl. Raya Nganjuk - Madiun Km. 2 No. 9	-7.58481	111.87981	9	
+Rumah Sakit Umum Bunda	Jalan Kundi 70, Sidoarjo	-7.35227	112.77074	9	h
+Jogya Sakti Motor Yamaha	Jl. Dr. Sutomo No.31, Tulungagung	-8.07147	111.89436	9	
+Saka Bhayangkara Polsek Gemolong	Jalan Sukowati 3, Sragen	-7.42722	111.02319	9	
+Kursus Mengemudi Sakura	blok fx No, Jl. Dukuh Kupang Utara I No.18, Surabaya	-7.27664	112.71216	9	
+Rumah Sakit Teja Husada	Jalan Panglima Sudirman 75, Malang Kabupaten	-8.11230	112.57605	9	h
+Rumah Sakit Siti Khadijah	Jl. Anjasmoro No.42, Blitar	-8.09485	112.16493	9	h
+Rumah Sakit Muhammadiyah Kalitidu	Bojonegoro	-7.12968	111.76376	9	h
+Rumah Sakit Krikilan	Krikilan - Glenmore, Banyuwangi	-8.32803	114.08698	9	h
+Gedung Bedah Pusat Terpadu Rumah Sakit Umum Daerah Dr. Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26946	112.75713	9	h
+Rumah Sakit Grha Husada	Komplek Perum, Jl. PT Petrokimia Gresik Jl. Padi No.3	-7.15396	112.64632	9	h
+Yamaha Mataram Sakti Ponorogo	Jalan Jendral a Yani 148, Ponorogo	-7.87810	111.47044	9	
+Rumah Sakit Dian Husada	jalan raya gemekan sooko, Mojokerto	-7.52840	112.41021	9	h
+Masjid As-Sakinah	Jl. Janti Bar. No.9A, Malang Kota	-8.00206	112.62369	9	m
+Saku Yatim	Jalan Veteran, Lumajang	-8.11979	113.22700	9	
+Rumah Sakit Islam Jombang	Jl. Brigjen Kretarto No.22a, Jombang	-7.53077	112.23714	9	h
+PT. Patra Panca Sakti	JL Argomulyo, No. 92, RT 001/RW 001, Kertosari, Geger, Madiun	-7.67549	111.53447	9	
+Yamaha Mataram Sakti	Jl. Dr. Soetomo No.25, Rembang	-6.70721	111.34485	9	
+Rumah Sakit Islam Jemursari	Jl. Raya Jemursari No.51-57, Surabaya	-7.32264	112.73979	9	h
+Rumah Sakit Angkatan Laut Dr. Ramelan	Jalan Gadung 1, Surabaya	-7.30874	112.73716	9	h
+Rumah Sakit Islam Gondanglegi	Jl. Hayam Wuruk, Malang Kabupaten	-8.17022	112.64014	9	h
+Rumah Sakit Al Huda	Gambiran Kel., Gambiran, Banyuwangi, Indonesia	-8.38951	114.14220	9	h
+Rumah Sakit Umum Rachmi Dewi	Jalan Jawa 79, Gresik	-7.15083	112.61312	9	
+Rumah Sakit Muhammadiyah	Jalan KH Mas Mansyur 180-182, Surabaya	-7.23003	112.74096	9	h
+Rumah Sakit Nindhita	Sampang	-7.20295	113.24776	9	h
+Kolam Renang Sakura, Bangil	Jl. Raya Pandaan-Bangil, Pasuruan	-7.60495	112.77007	9	
+Es Krim Sakinah	Jalan Banaran 12, Tulungagung	-8.03282	111.86761	9	f
+Sakha Boutique	Jl. Pramuka Gg. II No.13, Ponorogo	-7.86265	111.48653	9	
+PT Surya Timur Sakti	Jl. Basuki Rahmat No.45 - 47, Surabaya	-7.26601	112.74121	9	
+Sakinah Mart Kediri	Jalan KH Wahid Hasyim 144, Kediri Kota	-7.82197	112.00578	9	
+Rumah Sakit HVA Toeloengredjo	Jalan Jenderal A Yani 25, Kediri Kabupaten	-7.76409	112.19796	9	h
+CIMA SAKTI	Banyuwangi	-8.22772	114.36551	9	
+Rumah Sakit Bersalin Lombok Dua Dua	Jalan Lombok 22, Surabaya	-7.27859	112.74722	9	h
+Rumah Sakit Bedah Mitra Sehat Lamongan	JL RAYA LAMONGAN BABAT KM 5 DS KARANGLANGIT - LAMONGAN	-7.10268	112.37204	9	h
+Pt. Lingga Sakti Indonesia	Jalan Ngoro, Ngoro, Mojokerto Kabupaten	-7.55841	112.61634	9	
+Viar Jari Sakti Bojonegoro	Jalan Gajah Mada.3-5 Blok A, Bojonegoro	-7.16176	111.88382	9	
+Rumah Sakit Marganingsih	Jl. Raya Purwodadi - Blora No.KM. 5, Grobogan	-7.07210	110.95029	9	h
+Resto Ayam Brewok Sakera	Jl. Pahlawan No.15, Sumenep	-7.00218	113.85951	9	f
+Pura Sakti Raden Wijaya	Jl. Royal Residence, Surabaya	-7.32370	112.67120	9	m
+Rumah Sakit Umum Al Islam HM Mawardi	Jl. Kyai Mojo No.12 A, Sidoarjo	-7.41698	112.58328	9	h
+Akbid Sakinah Pasuruan	Jalan Karya Bhakti Jl. Raya Pasuruan No.1	-7.69890	112.84354	9	
+Politeknik Sakti Surabaya	Jl. Jemursari Sel. IV No.3, Surabaya	-7.32653	112.73991	9	
+Rumah Sakit Satiti Prima Husada	Ds. Balesono, Tulungagung	-8.14046	111.98109	9	h
+Rumah Sakit Umum Gotong Royong	Jl. Medokan Semampir Indah No.97, Surabaya	-7.30799	112.78783	9	h
+Gading Sakti Motor	Jl. Raden Abdul Azis, Pamekasan	-7.16822	113.48051	9	
+Rumah Sakit Mabarrot	Jalan Raya Bungah, Gresik	-7.05283	112.57501	9	h
+Rumah Sakit Umum Negara	Jl. Wijaya Kusuma No.17, Jembrana	-8.35472	114.62173	9	h
+Yamaha Mataram Sakti Ngembal	Jl. Raya Kudus - Pati No.Km. 4	-6.80502	110.87868	9	
+Sakinah Swalayan Keputih	Jalan Arief Rachman Hakim 32, Surabaya	-7.29056	112.79630	9	
+Rumah Sakit Katolik Budi Rahayu	Jalan A. Yani 18, Blitar	-8.09981	112.17210	9	h
+Rumah Sakit Umum Daerah Bhakti Dharma Husada	Jl. Kendung No.115-117, Surabaya	-7.25549	112.63550	9	h
+Sakinah Cell	Arief Rahman Hakim No.32, Surabaya	-7.29056	112.79630	9	
+Sakala Coffee and Beverages	Jl. Untung Suropati No.87, Grobogan	-7.08968	110.90884	9	c
+Rumah Sakit Usada	Jl. Jeruk No.117, Sidoarjo	-7.37055	112.71312	9	h
+Bengkel spesialis Toyota & Lexus Sakura Auto Clinic Pasuruan	Jalan Raya 25, Pasuruan	-7.71767	112.80370	9	
+Waroeng Sakera	Jl. Raya Larangan Pasar No.Depan, Pamekasan	-7.12954	113.54707	9	f
+PT. Matahari Sakti	Industri I, Jl. Margomulyo No.13 Blk A9, Surabaya	-7.23862	112.68616	9	
+Rumah Sakit Umum Islam Madinah	Jalan Raya Sukosari No.32 RT.3/RW.2 Besuk, Malang Kabupaten	-7.77655	112.30608	9	h
+Saka Mulya Toko	Jalan Dr Setiabudi 77, Madiun	-7.63519	111.54568	9	s
+Rumah Sakit Paru Paru Pamekasan	Jalan Nugroho 46, Pamekasan	-7.15706	113.49088	9	h
+Rumah Sakit Sido Waras	Jalan Raya Pasar Sawahan, Km. 10, Mojokerto Kabupaten	-7.49971	112.49852	9	h
+PT Agus Jaya Sakti	Jl. Bongkaran No.65, Surabaya	-7.23980	112.74158	9	
+Ud Bunga Sakti	Jl. Dr. Soetomo No.44, Bojonegoro	-7.16454	111.61153	9	
+Instalasi Gawat Darurat Rumah Sakit Paru Manguharjo Provinsi Jawa Timu	Jl. Yos Sudarso No.108-112, Madiun	-7.61560	111.52401	9	h
+Gedung Al-Muawwanah RSI Sakinah	Jl. R.A Basuni No.14, Mojokerto Kabupaten	-7.50431	112.42133	9	h
+Yamaha Mataram Sakti Pos Gabus	Jl. Raya Pati-Gabus No.Km. 1	-6.82126	111.05301	9	
+Bakso Kres Sakera	Jalan Gajah Mada 90, Banyuwangi	-8.36574	114.14054	9	f
+Jaya Sakti Motor Tulungagung	JAYA SAKTI MOTOR TULUNGAGUNG \nJl. Patimura, Tertek, Tulunga	-8.07215	111.88905	9	
+Rumah Sakit Al-Irsyad	Jalan KH Mas Mansyur No.210-214 dan 191, Surabaya	-7.22803	112.74054	9	h
+Gadai Sakti Blora	Jalan Pemuda 71, Blora	-6.96924	111.41389	9	
+Rumah Sakit Usada Karya	Jalan Desa Tempeh Kidul 3, Lumajang	-8.21518	113.20425	9	h
+Rumah Sakit Ibu Dan Anak Pondok Tjandra	Jl. Mangga E-225 Pondok Tjandra Indah, Waru Sidoarjo, Surabaya	-7.34547	112.77918	9	h
+Rumah Sakit Bhayangkara Polda Jatim, Jl. A. Yani Surabaya	Dinas Peternakan, Jalan Jenderal Ahmad Yani 202, Surabaya	-7.33112	112.72991	9	h
+Agen Sosis Sakinah Frozen Food	pintu masuk perumahan sakinah residence, Jl. Raya Paiton, Probolinggo	-7.71577	113.51847	9	f
+Rumah Sakit Muslimat	Jalan Urip Sumoharjo 32-34, Jombang	-7.54419	112.23621	9	h
+Enggarira Yamaha Mataram Sakti Danyang	Jalan Pangeran Diponegoro 96, Grobogan	-7.10553	110.91193	9	
+Rumah Sakit Bhakti Husada Krikilan	Jl. rs Bhakti Husada No.11, Banyuwangi	-8.29488	114.02898	9	h
+Sakral Technology	Perum. Bhumi Ketawang C10, Jl. Sido Utomo, Ngadilangkung, Ke, Malang Kabupaten	-8.11484	112.57973	9	
+Rumah Sakit Umum Daerah Padangan	Jl. Dr. Soetomo No.02, Bojonegoro	-7.16784	111.60935	9	h
+Klinik Pratama Dewa Saka	Jl. Hayam Wuruk, Trenggalek	-8.25827	111.45290	9	h
+Sakinah Swalayan	Jl. Raya Sawahan No.64, Mojokerto Kabupaten	-7.49912	112.50008	9	f
+Rumah Sakit Umum Rizky Amalia	Jalan Jenderal Ahmad Yani Cantel Wetan No.100, Sragen	-7.42168	111.01976	9	h
+Rumah Sakit Aulia	Jalan Raya Utara 4, Blitar	-8.16049	112.21771	9	h
+Naga Sakti	Banyuwangi	-8.30144	114.10974	9	
+Sakinah Nimah Bakery	Jl. Airlangga No.28, Mojokerto Kabupaten	-7.51685	112.55798	9	f
+Mataram Sakti Juwana	JL. JUWANA-REMBANG KM.01, DS. TRIMULYO, SEBELAH POM BENSIN B, Pati	-6.71316	111.15871	9	
+Kredit Motor Baru Yamaha Mataram Sakti Nganjuk	Jalan Raya Nganjuk-Madiun km.2	-7.56868	111.84908	9	
+TK Bima Sakti	Jl. Kedinding Tengah Baru VIII No.26, RT.009/RW.02, Surabaya	-7.22553	112.77167	9	
+Rumah Sakit Bersalin Siti Mariam	Jl. DR. Wahidin No.101, Malang Kabupaten	-7.84819	112.69646	9	h
+Rumah Sakit Petrokimia	Jalan Jenderal A Yani 69, Gresik	-7.15856	112.64308	9	h
+Toko Raja Sakti	Jalan Raya Tlogo Mas, Malang	-7.92434	112.59943	9	
+PT. Global Anugrah Sakti	Jalan Kalimaya 1 25, Gresik	-7.33276	112.63245	9	
+Kavling Darus Sakinah	watu pokak, blimbing - Paciran, Lamongan	-6.88423	112.29702	9	
+Sakura Hotel Yogyakarta	Sosrowijayan Wetan GT 1/59, Surabaya	-7.26600	112.75199	9	
+Laser Jaya Sakti	Jl. Raya Surabaya - Malang No.39, Pasuruan	-7.58922	112.69039	9	
+Rumah Sakit Al Dr. Oepomo	Jalan Tj Sadari 57, Surabaya	-7.22711	112.72604	9	h
+Surya Sakti	Jl. Raya Genengan No.224, Malang Kabupaten	-8.05584	112.60352	9	
+Rumah Sakit Bersalin HST	No Jl. DR. Sutomo No.41, Trenggalek	-8.05820	111.70642	9	
+Rumah Sakit Muhammadiyah Bandu	Jalan Panglima Sudirman 42, Tulungagung	-8.16895	111.78281	9	h
+Rumah Sakit Bhayangkara	Jalan A.yani, Surabaya	-7.32459	112.73029	9	h
+yamaha mataram sakti	jl raya nganjuk-madiun km 2 no 09 guyangan kec bagor kab nga	-7.56762	111.84763	9	f
+Rumah Sakit Umum Daerah dr. Haryoto	Jl. Basuki Rahmat No.5, Lumajang	-8.12201	113.22767	9	h
+Surya Sakti Elektrik	Jalan Baliwerti 119, Surabaya	-7.25210	112.73612	9	
+Sma Wd Taruna Sakti Nusantara	Malang Kabupaten	-8.17017	112.70534	9	
+Sun Life Financial Syariah Lazuardin De'sakinah Jember	Jalan Mastrip, Jember	-8.15895	113.71603	9	
+Bima Sakti Mebel	Jalan Raya Ngantru, Tulungagung	-7.98794	111.94070	9	
+Sekolah Alam Saka Joyoboyo	Jl. Joyoboyo No.38, Kediri Kota	-7.81967	112.01904	9	
+Yamaha Mataram Sakti	Jl. Mastrip No.10, Madiun	-7.63251	111.53272	9	
+Rumah Sakit Lapangan Joglo	Jl. Raya Kandangan, Madiun	-7.68769	111.61803	9	h
+Smp Sma Saka	Jalan Rejomulyo VI 208, Kediri	-7.85190	112.02721	9	
+Sate Kelinci Pak Sakiyo	Jl. Raya Tawangmangu No.16, Karanganyar	-7.66603	111.12723	9	f
+Rumah Sakit Pelengkap	Jombang	-7.55408	112.23537	9	h
+Istana Sakura Garum	Kemloko Sidodadi Garum, Blitar	-8.03392	112.25278	9	
+Naga Sakti Jewellery	Pasar No. 48 Tegalsari, Jalan Kupang Panjaan 4 No.43, Kupang, Surabaya	-7.27472	112.72696	9	
+Rumah Sakit	Jl. Panglima Sudirman No.02, Malang Kabupaten	-8.17428	112.68626	9	h
+Rumah Sakit Bersalin Gili Putri	Gantung Pacitan Pacitan Sub-District	-8.19164	111.10358	9	h
+Villa Sakinah Batu	Batu Hill Residence, Kav 26, Jl. Panderman	-7.89517	112.53072	9	
+PT. Sembilan Matahari Sakti (SEMMATSA)	Siwalan, RT.01/RW.09, Kudus	-6.75162	110.87300	9	
+Rumah Sakit TNI AD TK IV Kediri	Jalan Mayjen Sungkono 44, Kediri	-7.80855	112.00907	9	h
+Yamaha Mataram Sakti Juwana	Jalan Raya Juwana-Tayu KM/1, Pati	-6.71322	111.16059	9	
+Sarana Surya Sakti. PT	Jl. Demak Timur No.7, Surabaya	-7.25025	112.72370	9	
+Rumah Sakit Anak Dan Bersalin Muhammadiyah	Jalan KH Kholil 88, Gresik	-7.15061	112.65488	9	h
+Sakura Park Blitar	Jalan Trisula 1, Blitar	-8.03377	112.25262	9	
+Rumah Sakit Ibu dan Anak Khodijah	Jl. Pelita III No.20, Gresik	-6.99428	112.56520	9	h
+Masjid Jami' As-Sakinah	Jl. Mentari Kenjeran Sel. III No.11, Surabaya	-7.23883	112.79327	9	m
+Pt. Lestari Abadi Sakti	Perum. Pantai Mentari Blok N-24 Kenjeran, Surabaya	-7.25079	112.78706	9	
+Dapur Sakura	Jl. Taman Sakura, Malang Kota	-7.95352	112.63095	9	f
+Rumah Sakit Eka Husada	Jl. Raya Menganti, Gresik	-7.29184	112.57613	9	h
+Rumah Sakit Umum Daerah Kalisat	Jalan M H Thamrin 23, Jember	-8.21270	113.69151	9	h
+Sakamoto Blitar	Jl. Mastrip No.38A, Blitar Kota	-8.10122	112.16653	8	
+Nusantara sakti sragen	Jalan Raya Sukowati 468, Sragen	-7.42590	111.02934	8	
+Rumah Sakit Umum Prof Dr Soekandar	Jalan Hayam Wuruk 25, Mojokerto Kabupaten	-7.51871	112.55991	8	h
+Rumah Sakit Dharma Husada Probolinggo	Jl Raya Panglima Sudirman Probolinggo	-7.75306	113.20982	8	h
+Pusat Freezer Kota Malang - Mulia Aji Sakti	Jl. Jenderal Basuki Rahmat No.47 A, Malang Kota	-7.97823	112.62930	8	
+Rumah Sakit Umum Dinastel Wlingi	Jl. Dokter Sucipto No.5, Blitar Kabupaten	-8.08285	112.31519	8	h
+RM Sakato	Jl. Bojonegoro - Ngawi No.RT. 14, RT.14/RW.02	-7.13169	111.73736	8	f
+Sumber Purnama Sakti PT	Jalan Jaksa Agung Suprapto 32, Gresik	-7.16153	112.65083	8	
+Coronk Sakti Phone	Jl. Gandusari-Trenggalek, RT.06/RW.3	-8.10292	111.72247	8	
+Rumah Sakit Mitra Delima	Jalan Raya Bulupayung 1, Malang Kabupaten	-8.08381	112.63751	8	h
+Balai Pengobatan & Rumah Sakit Bersalin An-nisa	Jalan Raya Belung, Malang Kabupaten	-8.03259	112.76482	8	h
+Rumah Sakit Pelengkap	Jombang	-7.54893	112.23541	8	h
+Rumah Sakit Anak dan Bersalin Aisyiyah	Jalan KH Hasyim Ashari 11, Bojonegoro	-7.13055	111.82547	8	h
+Sakha Mobil	Depan Ruko Pasar Kambangan Desa Lamongrejo Kec Ngimbang Lamo	-7.34142	112.22083	8	
+P.B Naga Sakti	Jalan Semeru 19, Blitar	-8.09741	112.16727	8	
+Sakha Printing	Jl. MH. Thamrin, RT.11/RW.02, Bojonegoro	-7.14915	111.87402	8	
+Sakinah Mart	Jalan Kejawan Putih Tambak 110, Surabaya	-7.28382	112.80282	8	
+Putra Andalan Sakti PT	Jalan Semarang 106, Surabaya	-7.25050	112.73006	8	
+Dealer yamaha mataram sakti	Jalan Juana km.3, Pati	-6.71898	111.13967	8	
+Sakari Lestari, PT	Ds. Cangkringmalang, Beji, Pasuruan	-7.58381	112.73804	8	
+LP3S SAKA	Perum TAS 4 Regency, C7-11, Jambangan, Candi, Sidoarjo	-7.46189	112.68336	8	
+Rumah Sakit Marga Husada	Jalan Panglima Sudirman 77, Pati	-6.75242	111.03618	8	h
+PT. Nusantara Surya Sakti	Jl. Arjuno No.117, Surabaya	-7.26551	112.72765	8	
+Mulia Sakti	Jl.Garuda Bendo Karangpandan Pakisaji, Malang Kabupaten	-8.07274	112.59354	8	
+sakamurti_trans	Unnamed Road, Bedingin, Dadapan, Kec. Kendal, Kabupaten Ngaw	-7.53606	111.29252	8	
+Homestay Sakinah	Jl. Gondorejo No.892, Batu	-7.89362	112.53613	8	
+Ud. najwa Sakti	Ds. Sedan, Rembang	-6.77120	111.57980	8	
+Yamaha Tulungagung Mataram Sakti	Jalan Khr Abdul Fatah 110, Tulungagung	-8.05318	111.88741	8	
+PT Hume Sakti Indonesia Surabaya	Jalan Manyar Kertoarjo V 42, Surabaya	-7.27832	112.76546	8	
+Suzuki Jari Sakti Tuban	Jalan Dr Wahidin Sudirohusodo 50, Tuban	-6.89820	112.04346	8	
+Sangkar Garuda Sakti	Dusun Paras 19, Malang Kabupaten	-8.04721	112.77034	8	
+LPK Media Sakti	Jl. Surya IV, RT.03/RW.24, Surakarta	-7.55048	110.85520	8	
+RM Ayam Geprek Sako	Jl. Raya Ketengan, Bangkalan	-7.04179	112.77457	8	f
+PT. Vinilon Jaya Sakti	Jl. Sidorogo Trosobo No.88, Gresik	-7.37316	112.62722	8	
+Rumah Sakit Umum Daerah Padangan	Jalan Raya Ngawi, Bojonegoro	-7.15825	111.87937	8	h
+Griya As-Sakinah	Jalan Madiun-Ponorogo, Ds. Sumberejo, Kec. Geger	-7.63377	111.52464	8	
+PT Sahabat Sakinah Senter	Unit Ballroom, Royal Square, Jl. Raya Menganti No.479 Lt 3, Surabaya	-7.31071	112.67924	8	
+Rumah Sakit Ibu & Anak Mitra Husada	Jalan Raya Gedangan, Sidoarjo	-7.40109	112.72682	8	
+Rumah Sakit Ben Mari	Jl. Raya Kendalpayak No.17, Malang Kabupaten	-8.05225	112.62745	8	h
+Sakinah Collection	Jalan Kapten Kyai Ilyas 50, Lumajang	-8.13266	113.22002	8	
+Yamaha Mataram Sakti Pamotan	Jl. Pamotan No.7, Rembang	-6.76366	111.48973	8	
+Yamaha mataram sakti blitar	Jalan Bali 49, Blitar Kota	-8.11009	112.16904	8	
+Toko Putra Sakura	Jl. Sakura 3, Batu	-7.87513	112.51146	8	s
+Rumah Sakit Mitra Keluarga	Jalan Jenderal A Yani 1, Sidoarjo	-7.36267	112.72863	8	h
+Rumah Sakit Paru Karang Tembok	Jalan Karang Tembok 39, Surabaya	-7.22414	112.74644	8	h
+Ahsana Darus Sakinah Tuban Tahap I	Gg. Asem 1, Tuban	-6.89962	112.03465	8	
+Sakura Grosir Sragen	bokor, RT.33, Sragen	-7.43922	110.94597	8	
+Jaya Sakti Motor, Gleduk, Tulungagung	Perempatan Gleduk, Tulungagung	-8.07323	111.89324	8	
+Mie Pak Sakim	Jl. Akim Kayat No.06, Gresik	-7.15638	112.64953	8	f
+Saka Bhayangkara Polsek Bojonegoro Kota	Jalan Lisman 60, Bojonegoro	-7.14705	111.90151	8	
+Pos Kamling SAKURA	Jl. Sakura, Kediri Kabupaten	-7.76209	112.18964	8	
+Saka Buana Yasa Selaras	Jalan Puncak 5, Malang	-7.96671	112.62505	8	
+Pt Sakajaja Makmur Abadi	Surabaya	-7.23427	112.77186	8	
+Rumah Sakit Umum Daerah Kalisat	Jalan MH Thamrin 31, Jember	-8.21419	113.67722	8	h
+Yamaha mataram sakti ponorogo	Jalan Jendral a Yani 148, Ponorogo	-7.86508	111.45168	8	
+Rumah Sakit Dr. Soedono Madiun	Jl. Dr. Sutomo No.59, Madiun	-7.62638	111.52419	8	h
+Gadai Sakti Sambungmacan (PEGADAIAN)	Jl. Tunjungan, Sragen	-7.38500	111.08661	8	
+Rumah Sakit Mata Situbondo	jl. PB. Sudirman No.05 RT2/RW2, Kelurahan Patokan, Situbondo	-7.70922	113.98978	8	h
+PT Nusantara Surya Sakti Malang	Jalan Soekarno Hatta D/510, Malang	-7.94104	112.62295	8	
+Yamaha Mataram Sakti Magetan	JL MAYJEN SUKOWATI KM 2 MAGETAN	-7.63499	111.32935	8	
+Rumah Sakit Umum Daerah Bangil	Jalan Dr Soetomo 101, Pasuruan	-7.60547	112.81882	8	h
+Rumah Sakit Kartini	Jl. Airlangga No.137, Mojokerto Kabupaten	-7.52369	112.55655	8	
+Ud. Dharma Sakti	Wa O&l2lllOO74O, Jl. Kapten Piere Tendean No.32, Malang Kota	-7.98734	112.63004	8	
+Raya Sakti CV	JL. Trunojoyo, No. 150, Nambangan Kidul, Mangunharjo, Madiun	-7.64255	111.51761	8	
+Ayam Geprek SAKO Cepu	Jawa Tengah58312, Jl. Surabaya No.50, Blora	-7.14856	111.59555	8	f
+Bakso Sakinah	Jl. Raya Kediri - Blitar, Kediri Kabupaten	-7.91255	112.03352	8	f
+Masjid As-Sakinah	Surabaya	-7.25956	112.76836	8	
+Musholla Al-Sakinah	Jl. Kolonel Sugiono, Malang Kota	-8.01928	112.62946	8	m
+Sumber Jaya Sakti	Jl. Sidosermo Indah VI No.2, Surabaya	-7.31108	112.75665	8	
+UD Edo Jaya Sakti	Gg. Rambutan, Malang Kabupaten	-8.04728	112.62953	8	
+Panah Sakti	Jl. Ki Ageng Kutu, RT.02/RW.02, Ponorogo	-7.91432	111.48357	8	
+Gandiva Anugrah Sakti	Jalan Raya Bambe km18, Gresik	-7.16540	112.65469	8	
+Yamaha Mataram Sakti Madiun	Jalan Raya Madiun-Ponorogo	-7.67021	111.53110	8	s
+Rumah Sakit Bersalin Islam Aisyiyah	Jalan Pahlawan Sunaryo 257, Sidoarjo	-7.44878	112.70672	8	h
+Rumah Sakit Amelia	Jl. Pahlawan Kusuma Bangsa No.25A, Kediri Kabupaten	-7.76252	112.18184	8	h
+PT Denko wahana sakti Surabaya	Jalan Panglima Sudirman 1, Sidoarjo	-7.35121	112.70087	8	
+TB. Sakura Jaya	Jl. Kelud No.9, Blitar Kabupaten	-8.08991	112.28979	8	
+Wedangan Mas Sakti	Kuliner Katamso, Depan dokter Djatmiko, Jl. Brigjen Katamso , Grobogan	-7.08025	110.91354	8	f
+Rumah Sakit Soemitro	Jalan Serayu 17, Surabaya	-7.29146	112.74081	8	h
+Rumah Sakit Bersalin Ibu dan Anak Lirboyo	Jalan Dr Saharjo, Kediri	-7.82794	111.99566	8	h
+Sakera Production	Unnamed Road, Jember	-8.28554	113.66885	8	
+Masjid As-Sakinah	Surabaya	-7.24995	112.76036	8	
+Warkop Sak Wontene	Unnamed Rd, Sidoarjo	-7.44546	112.58112	8	c
+Rumah Sakit Prasetya Husada	Jl. Raya Ngijo Karangploso No.25, Malang Kabupaten	-7.90477	112.60866	8	h
+Rumah Sakit Amanah Mahmudah		-7.01367	113.90625	8	h
+Roda Sakti PT	Jalan Dupak 182, Surabaya	-7.24480	112.72435	8	
+Rumah Sakit Bhayangkara Watukosek	Jalan Raya Watukosek, Pasuruan	-7.56690	112.65839	8	h
+Rumah Sakit Manyar Medical Centre	Jl. Raya Manyar No.9, Surabaya	-7.28984	112.76321	8	h
+Rumah Sakit Khusus Bedah Al-Ishaqi	Jalan RE Martadinata No.34, Bangkalan	-7.04985	112.73052	8	h
+Gadai Sakti Nusantara	Samping Indomaret, Jl. Hos Cokroaminoto No.3, Kudus	-6.81039	110.85435	8	
+SMP-SMA Kristen Dian Sakti	Jl. Raya Pagerwojo No.14, Blitar	-8.13310	112.37851	8	
+Rumah Sakit Galeri Candra	Jalan Andong 3, Malang Kota	-7.94842	112.61878	8	h
+PT Global Narotama Sakti	Jl. Candi Agung III No.11, Malang	-7.94409	112.63632	8	
+PT. Santoso Teguh Sakti Surabaya	Jalan Kenjeran 633, Surabaya	-7.25104	112.79078	8	
+Sakura Mart	Jl. Salak No.2, Pasuruan Kota	-7.65741	112.91162	8	f
+Rumah Sakit Umum dr. Moedjito Dwidjosiswojo	Jl. Hayam Wuruk No.9, Jombang	-7.54287	112.24352	8	h
+AHASS Sakura MOTOR	Blitar	-8.11143	112.15639	8	
+RM Sakura	Jalan Pemuda, Surabaya	-7.26478	112.74831	8	f
+Bayu Sakti Auto	Jl. Patimura No.144, Kediri Kabupaten	-7.72674	112.20171	8	
+MAS Sakti	JL. Karang Asri, No. 27, Nglingi, Ngebel, Ponorogo	-7.79477	111.64029	8	
+Yamaha Mataram Sakti	Jl. Pemuda No.295, Pati	-6.75302	111.05042	8	
+Sakat Swalayan	Jl. Raya Wonogiri- Ponorogo No.16	-7.82670	111.12997	8	f
+Surya Abadi Sakti. PT	Pusat Grosir Jembatan Merah Plaza Lantai 5 Blok C No. 7, JL., Surabaya	-7.23538	112.73781	8	
+Yamaha Mataram Sakti	Jl. Diponegoro No.96, Grobogan	-7.11422	110.91152	8	
+Saka Wanabakti Kota Kediri	Jalan Diponegoro 56, Kediri Kota	-7.81106	112.00949	8	
+Dapur Sakhaffe Sentraland	Sentraland Perumnas, Cluster The saphire Blok B105, Gadung, , Kabupaten Gresik	-7.32768	112.63892	8	
+Rumah Sakit Ganesha Medika	Jalan Mayjend D.I. Panjaitan 176, Malang Kota	-7.95308	112.61940	8	h
+Rumah Sakit Dr Sutomo Surabaya	jl.dr.soetomo surabaya	-7.26916	112.74976	8	h
+Sentral Sakti Motor	Jalan Laks L RE Martadinata 42, Malang	-7.99106	112.63394	8	
+PT Trimurti Sakti	Jl. Bubutan No.56-58, Surabaya	-7.25367	112.73485	8	
+Nusantara SAKTI Nguter	Jalan Raya Solo-Wonogiri 40, Sukoharjo	-7.74202	110.87553	8	
+AHASS Nusantara Sakti surabaya	Jalan Arjuna 116, Surabaya	-7.26536	112.72703	8	
+Gentong Sakti	Jl. Sriwijaya No.96B, Kediri Kota	-7.82009	112.01697	8	
+Yamaha Mataram Sakti	Jl. MT. Haryono No.52, Grobogan	-7.07738	110.91547	8	
+CV. Indojaya Sakti	Puri sejàhtera III blok S2 no 2, Sidoarjo	-7.41258	112.70448	8	
+Sakura beauty	Kupang Gn. Jaya IX A No.7, Surabaya	-7.28198	112.72209	8	
+Sinar Sakti Lombok. CV	Komplek Pertokoan Semut Indah, Jl. Semut Kali No.11-12 Blok , Surabaya	-7.24541	112.74343	8	
+Rumah Makan Saiyo Sakato	Raya no. A, Jl. Tropodo 1 No.20, Sidoarjo	-7.36161	112.76434	8	f
+Pentawira Agraha Sakti	Jalan Jenderal Jl. Basuki Rahmat No.564, Sidoarjo	-7.41034	112.57856	8	
+Rumah Makan Sakato	Jalan Joyo Utomo 22, Malang Kota	-7.94263	112.60323	8	f
+Gadai Sakti Gebang	jl.kemiri, seren, Kec. Gebang\n\n, Wonogiri	-7.82378	110.95355	8	
+PT Dwi Putra Sakti	Jl. Raya Pakisjajar No.08, Malang Kabupaten	-7.95088	112.72990	8	
+Rumah Sakit Dr. Subandi, Jember	Jalan dr. Subandi, Jember	-8.15120	113.71564	8	h
+KSP Sakya Dana Kencana	Jl. Raya Kludan No.12, Sidoarjo	-7.49991	112.70184	8	a
+Rumah Sakit Umum Puger	Jalan Jenderal Ahmad Yani, Jember	-8.16940	113.70277	8	h
+Rejeki Abadi Sakti PT	Jalan Sisingamangaraja 4, Sidoarjo	-7.45392	112.71574	8	
+Rumah Sakit Muslimat Singosari	Jl. Ronggolawe No.24, Malang Kabupaten	-7.89090	112.66531	8	h
+Sake Market	Jalan Anjasmoro Bl A/51, Surabaya	-7.25822	112.72950	8	f
+Saka Wirakartika Koramil 0810/13 Lengkong	Jl. Rimba Mulya,Ds. Lengkong,Kec. Lengkong, Nganjuk	-7.53644	112.05596	8	
+PT.Surya Mentari Saktindo	Jl dekem rt05.rw02 desa Doudo kec panceng, Gresik	-6.95427	112.50101	8	
+Sekolah Bahasa Jepang Sakura	Jalan Simpang Borobudur No. 2 Tunjungsekar, Malang	-7.93951	112.63864	8	
+Rumah Sakit Gigi dan Mulut Pendidikan Universitas Jember	Jl. Universitas Jember	-8.16073	113.71797	8	h
+Bilyan Mataram Sakti	Jalan Khr Abdul Fatah 110, Tulungagung	-8.05375	111.88979	8	
+Sakura Laptop	Jl. KH. Agus Salim No.117a, Kediri Kota	-7.82761	111.99742	8	
+Rumah Sakit Umum Daerah Genteng	Jalan Sultan Hasanuddin 98, Banyuwangi	-8.36530	114.16331	8	h
+Cahaya Sakti Motor Karanganyar	Jalan Lawu 460, Karanganyar	-7.59242	110.96819	8	
+Cahaya Sakti Motor Karanganyar	Jalan Lawu 460, Karanganyar	-7.60138	110.96410	8	
+Rumah Sakit Batil Delopo Madiun	Madiun	-7.74351	111.52965	8	h
+Masjid As Sakinah	Jl. Gubernur Suryo No.11, Surabaya	-7.26328	112.74500	8	m
+Rumah Sakit Lanuma Abdul Saleh	Jl. Dr. M. Munir No.18, Malang Kabupaten	-7.93392	112.70273	8	h
+Hino Parts Shop Sakura Motor	Jl. Ki Hajar Dewantara No.122, Sidoarjo	-7.41161	112.57838	8	
+Mataram Sakti Prambatan	Jalan Jepara 420, Kudus	-6.83319	110.88622	8	
+Jari Sakti Mojokerto	Jl. Gajah Mada No.83c, Mojokerto Kota	-7.46423	112.43966	8	
+Gadai Sakti Rembang	Jl. Dr. Soetomo No.17, Rembang	-6.70706	111.34383	8	
+Naga Mas Sakti PT	Ds Ngadirejo SUMBERPUCUNG, Malang Kabupaten	-8.13424	112.50958	8	
+Rumah Sakit Dharma Medika	Jalan Kapt Pattimura, Tulungagung	-8.06893	111.88197	8	h
+Cv. Cipta Tunas Sakti	Jalan Raya Purwodadi 44, Surabaya	-7.23956	112.72215	8	
+Dymas Suara Sakti FM PT Radio	Jalan Raya Ngadisuko, Trenggalek	-8.12432	111.79735	8	
+Rumah Sakit Mitra Keluarga Pondok Candra	Jl. Raya Taman Asri No.8, Sidoarjo	-7.34482	112.77541	8	h
+Yamaha Dwi Semar sakti	Jl. Raya Mastrip No.185, Surabaya	-7.33310	112.70598	8	
+Sakinah Guesthouse Sragen	Jl. Sukowati No.314, Sragen	-7.42724	111.02432	8	
+Rumah Sakit Brilliant	Jalan Soekarno Hatta 34, Malang Kota	-7.94362	112.61990	8	h
+Rumah Sakit Tuberkulosa Paru	Jalan Jenderal A Yani 10-13, Batu	-7.87112	112.52358	8	h
+Toko Sakura krian	JL.kh.dewantara122krian, Sidoarjo	-7.41161	112.57838	8	
+Perhimpunan Rumah Sakit Seluruh Indonesia	Jalan Karangmenjangan 12, Surabaya	-7.26823	112.76026	8	
+Rumah Sakit Islam Kalianget	Jl. Raya Kalianget No.10, Sumenep	-7.04708	113.92996	8	h
+PT. Bumindo Sakti	Jalan Raya Satelit Indah.6 JN, RW.11, Surabaya	-7.26543	112.69047	8	
+ICU Rumah Sakit Khusus Infeksi	Kampus C Mulyorejo, Surabaya	-7.26974	112.78679	8	h
+IKSPI Kera Sakti Desa Siwalanrejo	Jl. Maospati No. 2 Desa Siwalanrejo Kecamatan Sukodadi Kabup	-7.13802	112.31990	8	
+Lautan Sakti. CV	Jl. Rungkut Mapan Utara No.Blok AA/8, Surabaya	-7.33161	112.77657	8	
+Rumah Sakit Umum Pasirian	Kebonan Pasirian, Lumajang	-8.20866	113.11579	8	h
+Saka Bhayangkara Kwartir Ranting Parang	Jalan Raya Parang-Ponorogo 17, Magetan	-7.74785	111.33129	8	
+Rumah Sakit Bunda Sidoarjo	Surabaya	-7.24094	112.77132	8	h
+SAMSAT Sakera Pamekasan	Jl. KH. Wahid Hasyim No.11, Pamekasan	-7.16069	113.49616	8	
+Aula Bima Sakti	Jalan Trunojoyo 93, Batu	-7.86492	112.50157	8	
+IKSPI Kera Sakti Desa Siwalanrejo	Jl. Maospati No. 2 Desa Siwalanrejo Kecamatan Sukodadi Kabup	-7.13472	112.31532	8	
+Gading Sakti Motor	Jalan Bonorogo 75, Pamekasan	-7.15734	113.49438	8	
+Rumah Sakit Umum Daerah Padangan Bojonegoro	Jalan Veteran Bojonegoro	-7.15964	111.89964	8	h
+Wedangan Sak Jos'e Dhe Jenggot	Jawa T, Sengon, Sukoharjo	-7.69823	110.85117	8	f
+Rumah Sakit PKU Nambangan	Nambangan Selogiri, Wonogiri	-7.75703	110.88161	8	h
+CV. Agung Sakti Motor	Jl. Brigjend Slamet Riyadi No.69, Lumajang	-8.12779	113.21561	8	
+Mitra Sakti Motor	Jalan Kol Sugiono 97-99, Malang	-8.00819	112.62970	8	
+Rumah Sakit Perkebunan Jember	Jalan Bedadung 2, Jember	-8.16729	113.70573	8	h
+Rumah Sakit Panti Waluya Sawahan	Jalan Yulius Usman 49, Malang Kota	-7.98575	112.62548	8	h
+Sakura Ahli Jok Sadel	Jl. Kapten Mulyadi, Karanganyar	-7.59723	110.94347	8	
+Perumahan Darus Sakinah Residence Mojokerto	Sooko, Mojokerto	-7.49069	112.42879	8	
+Rumah Sakit Rizani	Probolinggo	-7.75000	113.21700	8	h
+Dancenter Sakeena Syariah	Jalan Soponyono VI No. 8, Kelurahan Jetis Barat, Kecamatan P	-7.08769	110.91216	8	
+Hotel O near Alun-Alun Purwodadi formerly Sakeena Syariah	Purwodadi, Grobogan, Jawa Tengah, Indonesia, Grobogan	-7.08757	110.91264	8	
+OYO 90604 Menara Sakti Syariah Homestay	Jalan Mastrip, Jrebeng Kulon, Probolinggo, Jawa Timur, 67237	-7.78492	113.21196	8	
+OYO 2092 Menara Sakti Sejahtera Syariah Hotel	Jl. Raya By pass Juanda, Sidoarjo	-7.38142	112.76225	8	
+Hotel O Sakinah Homestay Bromo Syariah Near Rest Area Wringinanom	Kunci Utara, Wringinanom, Kabupaten Malang, Jawa Timur, Jawa	-8.02904	112.80608	8	
+Sakinah La Mode	Jl. Kolonel Sugiono 5 No.8, Malang Kota	-7.99779	112.63322	7	
+Rumah Sakit Umum Daerah Dr. Sayidiman	Jalan Letjen S Parman 2, Magetan	-7.65333	111.33533	7	h
+Saka Cipta	Jalan Kerang Raya 8, Gresik	-7.13455	112.61526	7	
+Saka Wira Kartika Kodim 0826 Pamekasan	Badan Pengelolaan Keuangan dan Pendapatan Daerah, Jalan Stad, Pamekasan	-7.15838	113.47424	7	
+Rumah Sakit Umum Daerah Sidoarjo	Jalan Mojopahit 667, Sidoarjo	-7.46382	112.71689	7	h
+Rumah Sakit Katolik St Vincentius A Paulo	Jalan Ciliwung 22, Surabaya	-7.29240	112.73648	7	h
+Sakha Kids	JL. Dieng, Gresik	-7.16649	112.65808	7	
+Bumindo Sakti PT	Jalan Krikilan Driyorejo Km 27, Gresik	-7.37521	112.58768	7	
+PT Wirifa Sakti Feed Mill	Industri Persada, Jl. Raya Blok T3, Lolawang	-7.55981	112.60818	7	
+Rumah Sakit Baptis Kediri	Jl. Brigjend Pol. IBH Pranoto No.1, RW.7, Kediri	-7.82718	112.03201	7	h
+Rumah Sakit Umum PHC	Jalan Griyo Kebraon Selatan Bl FA/37, Surabaya	-7.32774	112.69595	7	h
+Sakinah Laundry	Unnamed Road, Banyuwangi	-8.22631	114.35156	7	
+Kalak Sakti	Jalan pantai klayar kalak donorojo pacitan	-8.22393	110.94833	7	
+Kalak Sakti	Jalan pantai klayar kalak donorojo pacitan	-8.18364	110.91241	7	
+Kalak Sakti	Jalan pantai klayar kalak donorojo pacitan	-8.20135	110.94386	7	
+Sakinah Kerudung	Jl. Tanjung No.12, Blitar Kota	-8.10221	112.15554	7	
+AHASS PT Galaxy Purbaya Sakti	Jalan Jenderal Sudirman 32, Kediri	-7.76740	112.19254	7	
+Rumah Sakit Muhammadiyah	Jalan Dr Sutomo 17, Jombang	-7.55330	112.23258	7	h
+Pesantren Unggulan Terpadu Arraudhoh Pancasila Sakti	RT.01/RW.08, Wonogiri	-7.82850	111.02818	7	
+Rumah Sakit William Booth	Jalan Citarum 5, Surabaya	-7.28995	112.73391	7	h
+Rumah Sakit Tentara Kelas III Brawijaya	Jl. Kesatriyan No.17, Surabaya	-7.29695	112.72306	7	h
+Bakmie Djawa Sakinah_Sukodono	Jl.Raya Sukodono - Gesi KM 01, Sragen	-7.33705	110.96077	7	f
+Panah Sakti Ponorogo	Jalan Ki Ageng Kutu 2, Ponorogo	-7.92634	111.47893	7	
+Sjs Sumber Jaya Sakti	Jalan Tenaga Utara 4, Malang	-7.94404	112.64556	7	
+Pesantren Kaligrafi SAKAL	F68F+Q74, Jl. Laksda Adi Sucipto, RT.4/RW.1, Jombang, Denany	-7.53322	112.22317	7	
+Sakinah" Swalayan & Grosir	Jalan Raya Parangargo 17, Malang	-8.00632	112.59689	7	f
+Rumah Sakit Bhayangkara Moh Dahlan	Jalan Sriti 2, Surabaya	-7.23843	112.73495	7	h
+Suzuki Jari Sakti	Jl. Arif Margono No.45, Malang Kota	-7.98631	112.62385	7	
+Rumah Sakit Anwar Medika	Jl. Semawut Kali, Sidoarjo	-7.41090	112.55733	7	h
+Central Sakti Motor Jatisrono	Wonogiri	-7.82706	111.13015	7	
+Matematika Sakamoto Pucang Adi	Jl. Pucang Adi No.43, Surabaya	-7.28300	112.75373	7	
+Xerox Bintang Sakti	Jl. Jenderal Basuki Rachmat No.62-64, Surabaya	-7.26703	112.74103	7	
+Kali Sakosa'an	Bangkalan	-7.09611	113.00333	7	
+Pt Matahari Sakti,, Gempol Pasuruan	Gempol Pasuruan, Sidoarjo	-7.56857	112.72185	7	
+Klinik Sakti Medika Nganjuk (Woundcare-Diabetes)	RT.02 RW.07 Dsn. Gebangayu Ds. Kedungdowo Kec. Nganjuk Kab N, Kabupaten Nganjuk	-7.55944	111.91530	7	h
+Mataram Sakti Prambon	Jl. Raya Warujayeng Kediri No 48 Kurungrejo Gading Prambon, Kecamatan Prambon	-7.66406	112.01344	7	
+Yamaha Mataram Sakti Kediri	Jalan KH Ahmad Dahlan 146, Kediri	-7.67550	112.01559	7	
+Sakhie Cake & Bakery	Kaligawe, Kecamatan Kepoh Baru	-7.22279	112.09689	7	f
+Rumah Sakit Umum Pku Muhammadiyah	Jalan Letjen Suprapto 12, Grobogan	-7.02172	110.96258	7	h
+Sakti Jaya Motor	Jalan Raya Jakenan - Winong, Dukuh Sempu Rt01 Rw01, Puluhan 	-6.76030	111.14706	7	
+AHASS Honda Remaja Sakti Motor	Jalan Raya Rengel 694, Tuban	-7.06170	112.00508	7	
+Adisa Homestay Near Rumah Sakit Saiful Anwar Malang	Jalan J a Suprapto II 247, Malang	-7.96558	112.63206	7	
+Nusantara Surya Sakti Malang	Jl. Soekarno Hatta, Malang	-7.94071	112.62313	7	
+CV. Cahaya Sakti Malang	Ruko Plaza Ciliwung Kav. 7, Malang	-7.95327	112.64127	7	
+Tidar Sakti 90.3 FM	Jl. Ir. Soekarno No. 110, Batu	-7.89370	112.55023	7	
+Rumah Sakit Emma Mojokerto	Jl. Ijen, Mojokerto	-7.45409	112.45114	7	h
+PT. Ramagloria Sakti Tekstil Industri	Jl. Embong Trengguli No. 22, Surabaya	-7.42488	112.49982	7	
+Toko Sakura	Jl. KH Dewantoro 122, Krian	-7.41255	112.58004	7	
+Rumah Sakit Nahdlatul Ulama Jombang	Jl KH Hasyim Asy'ari 211, Jombang	-7.59145	112.23879	7	h
+Sakura Indah Rotan	Jl. Raya Balearjosari no. 7, Malang	-7.93497	112.64539	7	
+Rumah Sakit Keluarga Sehat Hospital (KSH) Pati	Jl. Pati - Kudus	-6.76039	111.01463	7	h
+Risol Sakti	Danau Sentani Raya, Malang	-7.97544	112.66596	7	f
+Rumah Sakit TNI-AU Abdulrachman Saleh	Abdulrachman Saleh, Malang	-7.93353	112.70322	7	h
+Rm Tuah Sakato	Jl Gempol Mojokerto, Kecamatan Gempol	-7.56401	112.69003	7	f
+Tuju Kuda Hitam Sakti, PT	Raya Sidogiri, Kecamatan Kraton	-7.64102	112.86214	7	
+Aneka Forklift Indonesia Pt. Denko Wahana Sakti	pergudangan dan industri ragam Jemundo jl. industri 1 Blok A, Kecamatan Taman	-7.36638	112.68310	7	
+Material Handling Jawa Timur Pt. Denko Wahana Sakti Sidoarjo	komplek pergudangan dan industri Ragam Jemundo Blok A 5 , Si, Kecamatan Taman	-7.36671	112.68307	7	
+Pt Denko Wahana Sakti Sidoarjo	Kawasan Industri Ragam & Pergudangan Jemundo Jl Industri 1 N, Kecamatan Taman	-7.36653	112.68320	7	
+Rumah sakit Wates Husada Balongpanggang	Balongpanggang Gresik	-7.29510	112.46563	7	h
+Rumah Sakit Mitra Keluarga	Jl. Satelit Indah 2, Surabaya	-7.26680	112.69119	7	h
+Sakamoto Kupang Jaya	Kupang Jaya VI/16, Suko Manunggal	-7.27583	112.70531	7	
+Rumah Sakit Petrokimia Gresik	Jl. Jendral Ahmad Yani 69, Gresik	-7.29160	112.64354	7	h
+Rumah Sakit Angkatan Darat	Jalan Kesatrian 17, Surabaya	-7.29419	112.72433	7	
+Furnimart Mebelindo Sakti PT	Jalan Raya Kepatihan Ruko Gading Mutiara Permai Bl AC/ 1-3, Gresik	-7.23737	112.60416	7	
+Rumah Sakit Bersalin Ibunda	Jalan Demak 318, Surabaya	-7.23638	112.72198	7	h
+Jaya Sakti Trans PT	Jalan Kalianget 110, Surabaya	-7.20367	112.73442	7	
+CV. Sakti Bersama	Jalan Johor 34, Surabaya	-7.22369	112.73271	7	
+Rumah sakit ibu dan anak (IBI)	Jl.dupak 15 A, Surabaya	-7.24528	112.72771	7	h
+KYODAI Robatayaki & Sake Bar	1914 Surabaya	-7.28903	112.74306	7	f
+Mie Ayam Sak Wajan Asli Solo	jl. Semampir selatan 1A no 58, Kecamatan Sukolilo	-7.30853	112.78133	7	f
+Sakinah Supermarket	Jl. Arif Rahman Hakim No. 32, Surabaya	-7.29043	112.79623	7	f
+Kantor notaris sakinah hasan assegaff	Jl.KHM mansyur no.248, Surabaya	-7.22526	112.73925	7	
+Semesta Sakti Buana PT	Jalan Pecindilan 26, Surabaya	-7.24757	112.74754	7	
+Rumah Sakit Bedah Surabaya	Jl. Raya Manyar no. 9, Surabaya	-7.28991	112.76346	7	h
+Rumah Sakit Manyar Medical Center	Manyar Kertajaya, Menur Pumpungan	-7.29079	112.76339	7	h
+Dealer Honda Nusantara Sakti Surabaya	Jalan Arjuno 117, Surabaya	-7.26551	112.72765	7	
+PT Sakti Setia Sentosa	Jl Kertopaten No 16, Surabaya	-7.23196	112.74508	7	
+Cafeteria Rumah Sakit Adi Husada	Rumah Sakit Adi Husada, Surabaya	-7.25115	112.74589	7	f
+Cv. Garis Mutiara Sakti	Ruko King Safira B1-06, Kecamatan Candi	-7.46306	112.69463	7	
+Rumah Sakit Al-Irsyad Surabaya	Jl. KH. Mas Manysur No. 210-214, Surabaya	-7.22818	112.74098	7	h
+Gantangan Gagak Sakti	Jalan Kyai H. Syafiꞌi 8, Gresik	-7.15569	112.59336	7	
+Rumah sakit mata fatma	Jl Raya Kalijaten No 40, Sidoarjo	-7.32776	112.71130	7	h
+Rumah Sakit Umum Daerah Waluyojati	Jalan Dr Sutomo 1, Probolinggo	-7.74986	113.21761	7	h
+Rumah Sakit Wonolangan Probolinggo	JL. RAYA DRINGU 118 KEC DRINGU, PROBOLINGGO	-7.76895	113.24895	7	h
+Tuju Kuda Hitam Sakti, PT	Raya Pantura, Kecamatan Deket	-7.12232	112.46767	7	
+PT. Bima Sakti Berjangka	Jl. Tegal Sari 20, Surabaya	-7.32341	112.79817	7	
+Melon Sakti	kunir,lumajang, Kecamatan Kunir	-8.21850	113.23012	7	
+Rumah Sakit Hutama Husada	Jalan Manggar 134, Jember	-8.34287	113.58674	7	h
+Rumah Sakit Putra Waspada	Jl. Jayeng Kusumo, Tulungagung	-8.05353	111.91092	7	h
+Junia Mataram sakti	Jalan Khr Abdul Fatah 110, Tulungagung	-8.05375	111.88979	7	
+Gemini Bintang Sakti	Jln. Mayor Sujadi No.50, Tulungagung	-8.07558	111.91476	7	
+Rumah Sakit Tentara dr. Soepraoen	Jl. S. Supriyadi No. 22, Malang	-7.99042	112.62134	7	h
+Sakinah Mart Kediri	Jalan KH Wahid Hasyim 144, Kediri	-7.81122	111.99217	7	
+Rumah Sakit Kusta Kediri	Jl. Veteran No. 48, Kediri, East Java	-7.81080	111.99776	7	h
+Kampung Sakinah Nglurah Tw	Kampung Sakinah Nglurah Tw, Kecamatan Tawangmangu	-7.67236	111.13634	7	
+Sakaw Coffee & Chocolate	JL. Lawu, Tawangmangu	-7.66315	111.13377	7	c
+Mojolaban gadai sakti	Jalan Veteran 69, Sukoharjo	-7.59667	110.87782	7	
+Rumah Sakit Bersalin Ibu Kartini	Jalan Sidotopo Lor 8, Surabaya	-7.23100	112.75299	7	h
+BPK Saksang Goyang Lidah	Ruko San Antonio N1/180, Kecamatan Mulyorejo	-7.26485	112.80695	7	f
+Smk Wira Yudha Sakti Nusantara	Jalan Veteran 82, Lumajang	-8.11878	113.22238	7	
+Rumah Sakit Bersalin Esto Abhu	Jalan Dr Cipto 38, Sumenep	-7.01461	113.86205	7	h
+Rumah Sakit Islam Arrisalah	Jalan D I Panjaitan 70, Ponorogo	-7.87737	111.48395	7	h
+Gua Maria Waluyaning Tiyang Sakit	Sumberjati, RT.004/RW.004, Banyuwangi	-8.54813	114.23291	7	m
+Rumah Sakit Kencong Asuniyyah Jln Tanggul	Jember	-8.26654	113.37183	7	h
+Kalak Sakti	Pacitan	-8.19315	110.93760	7	
+Rumah Sakit Bedah Dr Benggol	Jalan Ciliwung 20, Malang Kota	-7.95341	112.64208	7	
+Rumah Sakit Grati	Pasuruan	-7.71406	112.99854	7	h
+Mataram sakti ponorogo	Ponorogo	-7.83585	111.49438	7	
+Rumah Sakit Amal Sehat	Jalan Taman Sari Kroyo Kec. Karangmalang, Sragen	-7.43348	111.02307	7	h
+Rumah Sakit Marinir Ewa Pangalila	Jl. Golf 1 Surabaya	-7.30415	112.70836	7	h
+Rumah Sakit Surya Medika	Jalan Laban Kulon 58, Gresik	-7.30161	112.62101	7	h
+Sakura Cell Ngawi	Jl. Ahmad Yani No.545, Ngawi	-7.41855	111.44215	7	
+Lembaga Pendidikan Sakinah Komputer	Jl. Brawijaya No.48, Kediri Kabupaten	-7.75765	112.18399	7	
+Rumah Sakit Ibu Dan Anak Tanjung Sari	Blitar	-8.10061	112.14954	7	
+Suzuki Motor Jari Sakti Bojonegoro	Jalan Gajah Mada A/5, Bojonegoro	-7.16226	111.88448	7	
+New Griya Sakinah	Karanganyar	-7.53133	110.85863	7	
+Rumah Sakit Unipdu Jogoroto	Jl. Jogoroto - Peterongan No.KM 0.5, Jombang	-7.54871	112.28286	7	h
+Rumah Sakit Umum Jasem	Jalan KH Samanhudi 81, Sidoarjo	-7.45917	112.72186	7	h
+Kavling Sakinah Sumberanyar Paiton	Probolinggo	-7.71570	113.51833	7	
+RS Umum Islam Sakinah	Jalan Raya R. A. Basuni, Mojokerto	-7.49624	112.42409	7	h
+Cahaya Sakti Motor Caruban	Jalan Ahmad Yani 9, Caruban	-7.53292	111.64857	7	
+Akademi Kebidanan Sakinah	Pasuruan	-7.65143	112.90509	7	
+Anugerah Cendrawasih Sakti Motor	Jl. Raya Karangpandan No.66, Malang Kabupaten	-8.07947	112.59136	7	
+Masjid As Sakinah Mojoroto Indah	Perum Mojoroto Indah, Kediri Kota	-7.82012	112.01894	7	m
+Ayu Yamaha Mataram Sakti Seso	Jalan Raya Blora-Cepu KM4	-6.97148	111.45068	7	
+Sakila Jaya	Jalan Tidar 155, Surabaya	-7.25600	112.71769	7	f
+Ud. Sima Sakti	Jl. Raya Prambon No.4, Sidoarjo	-7.47137	112.56177	7	
+Mongkrang view sakura lawu	Tawangmangu	-7.64084	111.10452	7	
+Yamaha Mataram Sakti Magetan	Jl. Mayjen Sukowati, Magetan	-7.62771	111.32999	7	
+Gedung Halim Sakti	Gedung Halim Sakti, Surabaya	-7.28626	112.69822	7	f
+Gadai Sakti Jaten	Jalan Raya Solo Sragen KM 10.5, Karanganyar	-7.53602	110.89629	7	
+Sakha Rumah Kue	Jl. Petemon Kuburan No.14, Surabaya	-7.26816	112.72742	7	f
+Lapangan Bola Voli Bima Sakti Desa Sambirejo	Jl. Raya Sambirejo, RT.13 Rw006, Sragen	-7.42681	110.88821	7	
+CLusteR D'Sakinah KaLisat Jember	Jalan Dr. Wahidin, Jember	-8.13198	113.81735	7	f
+Sekar Sakti	Nganjuk	-7.61388	111.89777	7	
+Sakti Tv	Jl. Klp. Manis No.38, Madiun	-7.64146	111.53818	7	
+Warung apung sakinah boyolayar	Boyolayar, Sragen	-7.31702	110.86819	7	f
+Fikri Nusantara Sakti Negara	Jalan Udayana 49, Jembrana	-8.35518	114.61292	7	
+Klinik dan Apotek Sakinah	Jl. Raya Bakalan-Tembelang, Jombang	-7.50601	112.23305	7	h
+Pt.halim Jaya Sakti	Jalan Porong Raya, Pasuruan	-7.55483	112.69245	7	
+Sakura FARM	kendalkemlagi,karanggeneng,lamongan	-7.02890	112.35335	7	
+Bayu Sakti Car&Wash-Pare-Kediri-Jatim	Jalan Pattimura 144, Kediri Kabupaten	-7.76122	112.19678	7	
+Tirai Rumah Sakit	Jln. Wilis No.44, RT.3/RW.6, Batu	-7.89004	112.56171	7	h
+PT. Surya Timur Sakti Jatim	Jalan Jenderal Basuki Rahmat 45, Surabaya	-7.26514	112.74092	7	
+LPK Sakura	Jl.HOS Cokroaminoto RT1 RW14 Tompokersan, Lumajang	-8.12555	113.22008	7	
+Klinik Wira Sakti	Jember	-8.16351	113.70660	7	h
+Rumah Sakit Angkatan Darat	Jalan Kesatrian 17, Surabaya	-7.29730	112.72246	7	h
+Rumah Sakit Sumber Sentosa	Jl. Raya Kebonsari No.221, Malang Kabupaten	-8.01313	112.75649	7	h
+Yamaha Mataram Sakti	Jalan Ahmad Dahlan 138, Kediri	-7.79272	112.00072	7	
+Rumah Sakit NU Tuban	Jalan Letda Sucipto 211, Tuban	-6.89847	112.04671	7	h
+Rumah Sakit Islam Aisyiyah	Jalan Sulawesi 16, Malang Kota	-7.98788	112.62594	7	h
+IGD Rumah Sakit Muhammadiyah	Jalan Jaksa Agung Suprapto 76, Lamongan	-7.10952	112.40424	7	h
+Grand Mulia Sakinah Boutique Hotel	Jalan Raya Sakinah No.88, Sumbersuko, Gempol, Ngipik, Sumber	-7.56235	112.71656	7	
+Nusantara Sakti Nguter Dealer Resmi Honda	Jalan Raya Solo Wonogiri 8, Sukoharjo	-7.73662	110.87289	7	
+sakinah edu center	Jl. Sunan Kalijaga No.51, Lamongan	-7.11839	112.41006	7	
+Sakura Multimedia ART	Jl. Raya Lembeyan - Parang Km.1 Lembeyan Kulon Kec. Lembeyan, Magetan	-7.75622	111.38443	7	
+Rumah Sakit Tentara Blora	No Jl. Dr. Sutomo No.12, Blora	-6.96746	111.41933	7	h
+Sak Sak Timur	Bangkalan	-7.02844	112.75243	7	
+Bumi Ngoro Sakinah Permai	Jalan Jombang 24	-7.55374	112.62173	7	
+Andre Yamaha Mataram sakti	Desa Banaran kulon, Nganjuk	-7.55581	111.85741	7	
+Ayam Geprek Sako	Jl. Bojonegoro - Ngawi	-7.16949	111.60836	7	f
+Rumah Sakit PKU Muhammadiyah	Jl. Jend. A. Yani, Karanganyar	-7.58487	110.92751	7	h
+SAKUR FOOD	Masjid Ldii Baitul Muttaqin, Jalan Setya Budi 9, Bojonegoro	-7.15525	111.87505	7	f
+Ramagloria Sakti Textil Industri PT	Raya Cangkringmalang, Pasuruan	-7.57685	112.72715	7	
+Rumah Sakit Badan Kesehatan Ibu dan Anak	Jalan Ambulu 5, Jember	-8.33998	113.55814	7	h
+Perumahan Griya Mega Sakinah	Sumberejo	-7.72188	113.51312	7	
+LISA lidah sakti cafe & kuliner	jl Raya Tulungagung - Blitar, kebon agung, Buntaran, kec. Re	-8.14843	112.11340	7	c
+Jaya Sakti	Jalan Ambulu 108, Jember	-8.33993	113.55882	7	
+Rumah Sakit Umum Daerah Jombang	Jalan KH Wachid Hasyim 52, Jombang	-7.54984	112.23676	7	h
+Rumah Sakit Umum daerah pare	Kediri	-7.75983	112.17588	7	h
+CV Bargowo INDO SAKTI	Jalan Mastrip Warugunung 8b Karang Pilang, Surabaya	-7.34999	112.67461	7	
+Rumah Sakit Umum Muhammadiyah Lumajang	Jl. Letkol Slamet Wardoyo No.103, Lumajang	-8.13910	113.20865	7	h
+Pt. KAWI SAKTI MEGAH	Malang	-8.00190	112.62346	7	
+UD.Gemini Bintang Sakti	Jalan Mayor Sujadi 47D, Tulungagung	-8.07418	111.91064	7	
+Tpa Cita Sakinah	Perum Griya Permata Alam Blok O, Malang	-7.89368	112.60678	7	
+Rumah Sakit Telapak Randegansari	Gresik	-7.32346	112.63501	7	h
+Sakha Business ID	UD. Sakha Global Niaga, Tulungagung	-8.17598	111.73681	7	
+Distro 1980 IKS.PI KERA SAKTI	Jalan Sugio - waduk gondang, Lamongan	-7.17884	112.27175	7	s
+Rumah Sakit Mata Puspa Dewi Saraswati	Wonogiri	-7.78801	111.24062	7	h
+Rumah Sakit Santa Anna	Jalan Soekarno Hatta 65, Kediri	-7.80682	112.03690	7	h
+Griya Sakinah Al Kautsar	Jln. Ringroad Barat Madiun	-7.60165	111.53308	7	
+LISA lidah sakti cafe & kuliner	jl Raya Tulungagung - Blitar, kebon agung, Buntaran, kec. Re	-8.13542	112.10444	7	c
+SAKUR FOOD	Masjid Ldii Baitul Muttaqin, Jalan Setya Budi 9, Bojonegoro	-7.15000	111.86700	7	f
+Pt.Turangga Jaya Sakti	Sambonggedhe merakurak, Tuban	-6.87342	111.98622	7	
+Pangkalan Truck Sidoarjo Sakti	Sidoarjo	-7.47448	112.70669	7	
+PT. Sakura Makmur Wijaya, Balongbendo - Sidoarjo	Jalan Mayjen Bambang Yuwono 16, Sidoarjo	-7.41596	112.54588	7	
+Rumah Sakit Umum daerah pare	Kediri	-7.75597	112.18296	7	h
+Adiguna Sakti Motor	Jl. Raya Pabean, Pasuruan	-7.67468	112.70384	7	
+IGD Trauma Center Rumah Sakit Umum	Jalan DR. Wahidin Sudirohusodo Sidorejo Kec. Tuban	-6.89973	112.04697	7	h
+Sakina Kom	Jalan Pattimura 8, Jombang	-7.55759	112.22569	7	
+Rumah Sakit Bersalin Karunia	Jalan Dr Soetomo III 18-22, Sidoarjo	-7.44447	112.71565	7	h
+Ayam SAKO Sragen	Jl. Ahmad Yani No.77, Sragen	-7.42370	111.02059	7	f
+Bengkel ac mobil sakura	Jalan Soekarno Hatta 76, Malang Kota	-7.94165	112.62257	7	
+Dealer Motor YAMAHA MATARAM SAKTI	Blora	-7.05046	111.24081	7	
+Kandang Nongko Sak Ugel	Jalan Erlangga 26, Kediri	-7.80976	112.04356	7	
+Bengkel Mobil Bintang Sakti	Jl. Raya Luwung Sarirogo No.142, Sidoarjo	-7.42196	112.67585	7	
+Sakato	Jalan Dr Muhammad Hatta 251, Batu	-7.90743	112.54729	7	f
+Rumah Sakit Simpang Lima Gumul	Kediri Kabupaten	-7.82267	112.05866	7	h
+Rumah Sakit Umum Prima Medika Tulungagung	Jl Ir. Soekarno Hatta, Tulungagung	-8.06871	111.88033	7	h
+Sakinah 2	Pehkulon-papar-kediri	-7.72863	112.07588	7	s
+Rumah Sakit Kab. Pamekasan	Panglegur, Pamekasan	-7.18388	113.47491	7	h
+Nusantara Sakti Karanganyar	Jl. Raya Solo-Tawangmangu No.km.11, Karanganyar	-7.58873	110.92397	7	
+Workshop Sakinah	Jalan Kebon Agung 2, Surabaya	-7.32093	112.71371	7	
+Kampus Sakinah Pasuruan	Jl. Patimura No. 177 Bugul Kidul Kec. Bugul, Pasuruan	-7.65634	112.91180	7	
+Rumah Sakit Asembagus Situbondo	Asembagus Jawa Timur, Situbondo	-7.74980	114.22466	7	h
+Rumah Sakit Islam Banyuwangi	Jalan Jenderal Basuki Rachmad 129, Banyuwangi	-8.19859	114.37558	7	h
+Pt.Turangga Jaya Sakti	Sambonggedhe merakurak, Tuban	-6.87642	111.98278	7	
+Rumah Sakit Bunda	Jalan Kandangan 23-24, Surabaya	-7.25172	112.65013	7	h
+Rumah Sakit Dr.OEN Surakarta	Kediri Kabupaten	-7.82421	112.13469	7	h
+PT.SAKTI,Ngawi	jln raya madiun ngawi	-7.50394	111.42863	7	
+Rumah Sakit Umum PKU Muhammadiyah	Jl. Raya Sragen - Solo	-7.46035	110.95318	7	h
+PT. BPR Danaputra Sakti	JL. RAYA PANDAAN - BANGIL KM. 01 KUTOREJO - PANDAAN, Pasuruan	-7.64927	112.70409	7	
+PT. BPR Danaputra Sakti	Jalan Raya Bangil-Pandaan 33, Pasuruan	-7.66230	112.69386	7	
+Suzuki Roda Sakti	Jl. Urip Sumoharjo No.46, Ponorogo	-7.86506	111.46412	7	
+Rumah Sakit Dr Sutomo Surabaya	kertajaya, Tuban	-6.90131	112.14775	7	h
+Cahaya Sakti Motor Jaten	Jln Nusama Puntukrejo Ngringo Jaten Karanganyar	-7.55280	110.87695	7	
+UGD Rumah Sakit Sampang	Jalan Rajawali 10, Sampang	-7.19760	113.24352	6	h
+Roda Sakti Motor PT	Jalan Jenderal Urip Sumoharjo 46, Ponorogo	-7.86510	111.46394	6	
+Rumah Sakit Bersalin Melati Husada	Jalan Kawi 32, Malang Kota	-7.97604	112.62119	6	h
+Rumah Sakit Yasmin Banyuwangi	Jalan Letkol Istiqlah 80-84, Banyuwangi	-8.20888	114.36745	6	h
+Rumah Sakit Marinir Gunungsari	Jalan Golf 1, Surabaya	-7.30474	112.70843	6	h
+PT. BPR Danaputra Sakti	Jalan Raya Bangil-Pandaan 33, Pasuruan	-7.63960	112.71526	6	
+Grand Mulia Sakinah Boutique Resort	Jalan Raya Surabaya-Malang 88, Pasuruan	-7.56232	112.69292	6	
+Sakura Trans Malang	Jalan Kunta Bhaswara II 20, Malang	-7.97776	112.64791	6	
+Perum Griya Sakinah Trayang Ngronggot	jl.desa trayang ngronggot Nganjuk	-7.64811	112.08685	6	
+IRD Rumah Sakit dr. Sutomo Surabaya	Jalan Dharmawangsa, Surabaya	-7.26870	112.75684	6	h
+Cahaya Sakti Motor	Grobogan	-7.09110	110.91383	6	
+Rumah Sakit Ibu Dan Anak Dentatama	Jl. Perintis Kemerdekaan, Sragen	-7.42071	111.03798	6	
+Rumah sakit	Jl. Sukun No.1, Pasuruan Kota	-7.66165	112.90094	6	h
+MULIA SAKTI Undangan	Jl. Garuda Bendo Karangpandan Kec.Pakisaji, Malang	-8.07084	112.59325	6	
+LISA lidah sakti cafe & kuliner	jl Raya Tulungagung - Blitar, kebon agung, Buntaran, kec. Re	-8.14428	112.02927	6	c
+Yamaha Mataram Sakti Ngadiluwih	Jl. Raya Kolak No.77A, Kediri Kabupaten	-7.86145	112.00256	6	
+Rumah Sakit Umum Pamekasan	Jalan Raya Panglegur, Pamekasan	-7.18126	113.47914	6	h
+Nusantara Sakti Motor Sragen	Jl. RA Kartini, Plumbungan, Karang Malang, Sragen	-7.43271	111.03510	6	
+Suzuki Motor Jari Sakti Jombang	Jl. Keplaksari No.60 Peterongan, Jombang	-7.50575	112.26865	6	
+Kebur sakhi	Jl. Terusan Ijen No.10, Malang Kota	-7.97721	112.62047	6	f
+Rumah Sakit dr Etty Asharto	Jalan Sajid 44, Batu	-7.86862	112.51163	6	h
+Yamaha Mataram Sakti Juwana	Jalan Raya Juwana-Rembang 11, Pati	-6.71923	111.14561	6	
+Pt. Sinar Surabaya Sakti	Kalijaten, Sidoarjo	-7.35140	112.69147	6	
+CV Bargowo INDO SAKTI	Jalan Mastrip 8b, Surabaya	-7.35012	112.66685	6	
+Rumah Sakit Petrokimia Gresik	Jalan Ahmad Yani 69, Surabaya	-7.30941	112.73476	6	h
+UGD Rumah Sakit Islam 2	Jalan Jemursari 51, Surabaya	-7.32729	112.73299	6	h
+Rumah Sakit Soedono Madiun	Madiun, Caruban	-7.54985	111.67200	6	h
+Furnimart Mebelindo Sakti PT	Jalan Raya Kepatihan Ruko Gading Mutiara Permai Bl AC/ 1-3, Gresik	-7.23626	112.60725	6	
+PT Sakari Sumber Abadi	Pasuruan	-7.58378	112.73824	6	
+Rumah Sakit Bersalin INNA	Jalan Sayid Sulaiman 151, Jombang	-7.56231	112.34612	6	h
+Rumah Sakit Umum Aminah Blitar	Jl. Veteran No.39, Blitar	-8.10160	112.16866	6	h
+perumahan grand sakura	mancar, Peterongan, jombang	-7.53796	112.27641	6	
+Sate Kambing Sakera BRI	Jl. Citarum, Jember	-8.16871	113.70335	6	f
+Rumah Sakit Umum Daerah Karanganyar	Jalan Kom L Yos Sudarso,Karanganyar,Karang Anyar, Karanganya	-7.59149	110.94997	6	h
+Sakti Computer	Jl. S. Supriadi No.151, Blitar	-8.08932	112.18671	6	
+Jaya Sakti Trussindo	Jalan Terusan Wijaya Kusuma 28, Malang	-7.95096	112.62939	6	
+Sakanti Spa and Beauty	RT08, Jl. Kis Mangunsarkoro No.18, RW.04, Bondowoso	-7.92847	113.82721	6	
+Rumah Sakit Sumber Sehat	Jalan Raya Kedamean 20, Gresik	-7.31664	112.56564	6	h
+Suzuki Jari Sakti	Jalan Basuki Rahmat 139, Lamongan	-7.12014	112.40768	6	
+Griya Sakha	Jalan Perum Mutiara Panderman A2/1, Batu	-7.89313	112.53583	6	
+Rumah Sakit Reksa Waluya	Jalan Mojopahit 422, Mojokerto	-7.47339	112.43169	6	h
+SMA Manggala Sakti	Sumur mojo, Lamongan	-6.92338	112.31166	6	
+Jaya Sakti Motor	Jalan Ahmad Yani 115, Wonogiri	-7.80758	110.92335	6	
+IPAL Puskesmas WA +62899-717-3518 Jual Ipal Rumah Sakit,Ipal Klinik,Ip	Malang	-7.93860	112.62947	6	h
+Rumah Sakit Umum Sumekar	Jl. Arya Wiraraja No.99, Sumenep	-7.02906	113.86443	6	h
+Rumah Sakit PTPN XII Kaliwates	JL. Ajung Krajan, Ajung, Jember	-8.18169	113.67516	6	h
+Masakan Padang Ampera Saiyo Sakato	Jl. Sunandar Priyo Sudarmo, Malang Kota	-7.95616	112.64462	6	f
+Perum Graha Citra Sakinah	Gg. VII No.25, Bangkalan	-7.03299	112.74189	6	
+MULIA SAKTI Undangan	Jl. Garuda Bendo Karangpandan Kec.Pakisaji, Malang	-8.07062	112.59532	6	
+Rumah Sakit Santa Clara	Jalan Biliton 17, Madiun Kota	-7.62060	111.52623	6	
+Rumah Sakit Umum Lirboyo	Jl. Dr Saharjo, RT.01/RW.02, Kediri Kota	-7.81662	111.98950	6	
+Rumah Sakit Besuki	Jalan Melati, Situbondo	-7.73641	113.69533	6	h
+Salon Sako	Jl. Ahmad Yani Krajan No.03, Krajan No.03, RT.01/RW.RW, Ponorogo	-7.87099	111.40862	6	
+Sakura Indah Rotan	Jl. Raya Balearjosari No.6, Malang Kota	-7.92441	112.65133	6	
+Mie Pangsit dan Bakso Pak Sakim	Jl. Jaksa Agung Suprapto, Gresik	-7.16190	112.65400	6	f
+Suzuki Motor Jari Sakti Lamongan	Jalan Basuki Rahmat 139, Lamongan	-7.12195	112.41241	6	
+Masjid As Sakinah	Surabaya	-7.34339	112.80020	6	m
+Rumah Sakit Islam Aisyah	Jalan Imam Bonjol 20, Nganjuk	-7.61103	111.90598	6	
+IGD Rumah Sakit Umum Haji	Jl. Manyar Kertoadi No.1, Surabaya	-7.28332	112.77969	6	h
+Rumah Sakit Ibu Dan Anak Putri Bunda	Jalan Simpang L a Sucipto, Malang	-7.95890	112.65559	6	h
+Putra sakera minimotor	Greges Bar. Gg. Dalam No.IV/15 Utara Greges Kec. Asemrowo, Pamekasan	-7.19326	113.48947	6	
+LISA lidah sakti cafe & kuliner	jl Raya Tulungagung - Blitar, kebon agung, Buntaran, kec. Re	-8.11710	112.09093	6	c
+Situs Sumur Sakti	Dusun Beloh, Desa Beloh Rt/Rw 03/01 Kec. Trowulan Kab. Mojok	-7.56008	112.40417	6	
+Rumah Sakit Umum Daerah Dr Iskak	Jalan Dr Wahidin Sudirohusodo, Kediri Kabupaten	-7.81014	112.08279	6	h
+Naga Sakti Makmur PT	Jalan Rungkut Industri I/31-33, Surabaya	-7.32686	112.76115	6	
+Rumah Sakit Brimob	Jalan Gresik 39, Surabaya	-7.23147	112.71565	6	h
+Ikspi Kera Sakti 1980	Jalan Merpati 45, Madiun	-7.63469	111.51453	6	
+Sakura Florist Ponorogo	Jalan Soekarno Hatta 2, Ponorogo	-7.87147	111.47037	6	
+Rumah Sakit Islam At-Tin Husada	Jalan raya ngawi-solo km 4	-7.40684	111.41913	6	h
+Sakura Regency	Jl. Ketintang baru Sel. VII No.AA-18, Surabaya	-7.32278	112.72499	6	
+PT Kharisma Suma Jaya Sakti	Jl. Rungkut Industri III No.20, Surabaya	-7.33344	112.75093	6	
+Enggarira Yamaha Mataram Sakti Danyang	Jalan Diponegoro 56, Grobogan	-7.09999	110.91305	6	
+Rumah Sakit Khusus Geriatri Teja Husada	Jalan Panglima Sudirman 73, Malang	-7.97276	112.63820	6	h
+Sakura Land	kramat, sumbersari jember	-8.16982	113.71622	6	
+Villa Sakura	Bukit Trawas 2 B 701, Mojokerto Kabupaten	-7.67531	112.60522	6	
+Rumah Sakit PTPN XI Wonolangan	Jalan Raya Dringu 115, Probolinggo	-7.76840	113.24755	6	h
+Ikspi Kera Sakti Go International	Jalan Maospati Dusun Siwalan Desa Siwalanrejo Kecamatan Suko, Lamongan	-7.13541	112.32088	6	
+Rm Padang Saiyo Sakato	Jl. Marmer No.74, Malang Kota	-7.95636	112.64461	6	f
+Rumah Sakit Islam Dinoyo	Jalan Mayor Jenderal MT Haryono 139, Malang Kota	-7.94317	112.61031	6	h
+Sakinah Minimarket	Jalan Jemur Andayani, Surabaya	-7.32864	112.74129	6	f
+Pendidikan dan Pelatihan Hemodialisis Rumah Sakit Universitas Airlanga	Jl. Dharmahusada Permai, Surabaya	-7.27001	112.78558	6	h
+Rumah Sakit Semen Gresik	Gresik, Surabaya	-7.16647	112.64224	6	h
+Poli Gizi Rumah Sakit Haji Surabaya	Jalan manyar kertoadi, Surabaya	-7.28378	112.78078	6	
+Sakurabakery	Jl. Tengger Kandangan XVII No.32, RT.01/RW.05, Surabaya	-7.26098	112.65821	6	f
+Bakso Sakinah	Jl. Veteran No.102, Lamongan	-7.12071	112.42223	6	f
+Rumah Sakit Bunda	Jalan Laksda Adi Sucipto 9, Banyuwangi	-8.23423	114.35933	6	h
+Toko Tri Sakti	Jl. Brawijaya No.77, Kediri Kota	-7.81356	112.00945	6	
+Rumah Sakit Islam	Jalan KH Abd Fatah 80,Mangunsari,Kedungwaru, Tulungagung	-8.05125	111.87905	6	h
+SPS PPT Sakinah Ceria	Jl. Petukangan No.56, Surabaya	-7.22908	112.74153	6	
+PT Denko Wahana Sakti	Komplek Pergudangan & Industri Ragam Jemundo Jl. Industri I 	-7.36790	112.67886	6	
+Sakha Cellular	Perum Griya Permata Alam 24, Malang	-7.89368	112.60678	6	
+Salma yamaha mataram sakti ponorogo	Jalan Ahmad Yani 124, Ponorogo	-7.87715	111.46684	6	
+RM Minang Sakato	Jalan Raya, Malang	-7.92213	112.59596	6	f
+Ikspi Kera Sakti Cabang Sragen	sragen	-7.39093	111.01884	6	
+Gadai Sakti Nusantara Pati	Jalan Jenderal Sudirman 152, Pati	-6.75308	111.03812	6	
+Gunung Sakembaran	Margomulyo	-7.36917	111.54000	6	
+Rumah Sakit Bersalin Sitti Khodijah	Jalan Masjid 24, Blitar Kota	-8.09561	112.16458	6	h
+Cahaya Sakti Motor	Jl. Lawu No.460, Karanganyar	-7.59244	110.93721	6	
+Rumah Sakit Nahdatul Ulama Mondokan	Jalan Letda Sucipto, Tuban	-6.88563	112.02579	6	h
+Rumah Sakit Hantu	Wisata Bahari Lamongan	-6.86639	112.35912	6	
+Sakti Indonesia Sertifikasi	Jalan Rungkut Industri Raya 10, Surabaya	-7.33090	112.76212	6	
+Lapangan Manggala Sakti	Jl. Raden Saleh No.40-30, Pacitan	-8.20293	111.10683	6	
+Saka Kencana Kwarran Pakong Pmk	Pamekasan	-7.16667	113.46700	6	
+Rumah Sakit Islam NU Kudus	Jalan Kudus Permai 1, Grobogan	-7.08469	110.91995	6	h
+Rm.sakato Masakan Padang	Jalan Munif, Batu	-7.87000	112.52801	6	f
+Rumah Sakit Widodo	Jalan Kom L Yos Sudarso 8, Ngawi	-7.40713	111.44365	6	h
+Stadion Domas Sakti	Malang Kabupaten	-8.28238	112.43035	6	
+Ahass 12046 Soni Saktie Motor	Jl. Raya Kapas No.70A, Bojonegoro	-7.19788	111.93086	6	
+Rumah Sakit Pendidikan Univ. Muhammadiyah Malang	Jalan Raya Tlogomas 45, Malang Kota	-7.92481	112.59977	6	h
+Suzuki Jari Sakti Jawa Timur	Jalan Dr Wahidi Sudiro Husodo 3a, Gresik	-7.16434	112.63094	6	
+SAKTI Computer - Babat	Dusun Babat RT.1 RW. 11 Desa Randupitu, Pasuruan	-7.55000	112.68301	6	
+Ikspi Kera Sakti Go International	Jalan Maospati Dusun Siwalan Desa Siwalanrejo Kecamatan Suko, Lamongan	-7.20550	112.27954	6	
+IKS.PI KERA SAKTI Sragen	Dk. Bulak Rejo, Tangkil, Sragen	-7.42737	111.02332	6	
+Rumah sakit	Jl. DR. Cipto No.42, Sumenep	-7.01442	113.86098	6	h
+Saka Bhayangkara Polsek Mejayan	Madiun	-7.54489	111.65803	6	
+Rumah Sakit Dina. L	Jl. Hayam Wuruk No.90, Kediri Kota	-7.81547	112.01794	6	h
+Rumah Sakit Umum Daerah Cepu	Jalan RSU 50, Blora	-7.15136	111.58585	6	h
+Brian Sakti	Pasuruan	-7.64751	112.69027	6	
+Masjid Baitus Sakinah	Gg. Pringgodani 1, Grobogan	-7.09187	110.91508	6	m
+Istana Sakura Garum	Kemloko Sidodadi Garum, Blitar	-8.07558	112.22977	6	
+IKS.PI KERA SAKTI Sragen	Dk. Bulak Rejo, Tangkil, Sragen	-7.44316	110.99958	6	
+PT. Global Anugrah Sakti	Jalan Kalimaya 1 25, Gresik	-7.32777	112.61346	6	
+Villa Waru Sakti	Jl. Batok, Pasuruan	-7.69979	112.63541	6	
+Griya Sakinah Jember	Jl. Bangka III No.17, Jember	-8.16960	113.71931	6	
+Rumah Sakit Bunda	Jalan Bibis Tama IV 11, Surabaya	-7.26061	112.67477	6	h
+Rumah Sakit PTPN XII Bhakti Husada	Jalan Krikilan, Banyuwangi	-8.30089	114.07269	6	h
+GOR Bima Sakti	Jl. S. Supriadi Gg. 4 No.91, Malang Kota	-7.99540	112.62025	6	
+Dealer Sumber Jaya Maha Sakti Glenmore	https://maps.app.goo.gl/6fZpAsPeLPHzoMQv7, Banyuwangi	-8.36527	114.13863	6	
+Grand Sakinah	Jalan Pamotan - Gambiran, Rembang	-6.77443	111.49034	6	
+Rumah Sakit Bersalin	Jalan Raden Panji Suroso 9, Malang	-7.93197	112.65021	6	h
+Rumah Sakit UNAIR	Surabaya	-7.28668	112.70428	6	h
+Kedai gagak sakti	No Jl. Kyai H. Syafiꞌi No.8, Gresik	-7.15569	112.59336	6	
+UGD rumah sakit premier	Nginden Intan Barat Blok B, Surabaya	-7.30412	112.76745	6	
+Perumahan Graha Sakinah	jln raya banten kasemen serang banten, Jombang	-7.54041	112.25387	6	
+Pt.Catur Sakti Wisata	Kediri	-7.85247	112.04574	6	
+IKSPI KERA SAKTI Cab.BOJONEGORO	Ds Ngupakdalem Kec.Dander, Bojonegoro	-7.25058	111.84145	6	
+Industri Genteng dan Paving Jember New Jaya Sakti	Jl Patimura No.5, Jember	-8.31090	113.54745	6	
+Central Sakti Motor Wonogiri	Jl. Jenderal Ahmad Yani No.141, Wonogiri	-7.81052	110.92423	6	
+Sekretariat Ikspi Kera Sakti Cabang Blitar	Jl. Bhirawa No.27, Blitar	-8.14887	112.24007	6	
+Cafe Sakura	Dsn Pandanarang Ds Dibe Kec Kalitengah, Lamongan	-7.00030	112.38544	6	c
+Sakti Abadi Garmindo	Wonogiri	-7.83021	110.91746	6	
+Yamaha Mataram Sakti	Jl. Gajah Mada, Grobogan	-7.07844	111.08887	6	
+Rumah Sakit Bhayangkara	Jalan Gayung Kebonsari B/6, Surabaya	-7.32900	112.72511	6	h
+Dealer Resmi Yamaha Mataram Sakti Area Plat K-H	Indomaret, Depan, Jl. Raya Pati - Kudus No.km, RW.4, Krasak,	-6.80532	110.87547	6	
+Rumah Sakit Mitra Sehat Medika	Bypass Pandaan, Pasuruan	-7.69394	112.62840	6	h
+Rumah Sakit Bersalin Tiara	Jalan Dr Soetomo 4, Sidoarjo	-7.44852	112.71203	6	h
+Rumah Sakit Mitra Bunda	Jl. Airlangga No.25, Jombang	-7.54845	112.24140	6	
+Galeri Busana Sakinah	Jalan Dukuh Kupang Barat I 8, Surabaya	-7.28097	112.71147	6	
+Taman Sakura Sakral	Gondosuli, Magetan	-7.66235	111.18674	6	
+Puja Sakti Motor	Jalan Dr Sutomo VIII 32, Tulungagung	-8.07008	111.89512	6	
+Rumah Sakit Jiwa Daerah Surakarta	Jalan Ki Hajar Dewantara 74, Surakarta	-7.55552	110.85468	6	h
+Rumah Sakit Bhayangkara	Jalan A.yani, Surabaya	-7.30925	112.73687	6	h
+Ayam SaKo Bojonegoro	Jalan Sawunggaling 1, Bojonegoro	-7.15253	111.88706	6	f
+Jual Konveksi Gorden Rumah Sakit Anti Bakteri Medan Malang, 0812-1645-	Jalan Sidomulyo 15, Surabaya	-7.22900	112.75919	6	h
+Saka Bhayangkara Tingkat Cabang Kota Kediri	Jalan Brawijaya 25, Kediri Kota	-7.81409	112.01179	6	
+HONDA Nusantara Sakti Nguter	Jalan Raya Solo Wonogiri 40, Sukoharjo	-7.75092	110.88528	6	
+Rumah Sakit Dr. Soepraoen	Jalan S. Supriadi 22, Malang	-7.99374	112.62020	6	h
+OYO Life 92542 Griya Sakinah Syariah	Jl. Soponyono VI No.8, Grobogan	-7.08759	110.91265	6	
+Bina Utama Sakti	Grand Panjer Regency, Panjer Gg. Masjid, Mojokerto Kabupaten	-7.51601	112.56589	6	
+Rumah Sakit Anak dan Bersalin Prima Husada	Jalan Letjen Suprapto 3, Surabaya	-7.25755	112.74678	6	h
+Brian Sakti	Pasuruan	-7.65459	112.69427	6	
+Rumah Sakit Aisyiah Diponegoro	Jl. Diponegoro No.50, Ponorogo	-7.86630	111.46378	6	h
+PAUD Sakinah	Lumajang	-8.13612	113.22438	6	
+Sakramen Mahakudus Catholic Church	Jl. Pagesangan Baru, Surabaya	-7.32708	112.72570	6	m
+Yamaha Mataram Sakti	Pati	-6.71361	111.16409	6	
+Sakinah Catering Sidoarjo	Jalan Pasar Jetis 10, Sidoarjo	-7.45694	112.71487	5	
+Sakti Jaya Garage	Sambirejo, Sragen	-7.48605	111.11075	5	
+Tidar Sakti	Villa omah ijo, Jl. Ir. Soekarno No.110, Batu	-7.89517	112.55225	5	
+Rumah Sakit Mardi Lestari	Jalan Jati 8, Sragen	-7.47584	110.92617	5	h
+Mutiara Islam - Souvenir Buku Saku	Jalan Kapten Tendean 61, Kediri	-7.84478	112.03051	5	
+Indra Sakti	Jalan Kolonel Sugiono, Malang	-7.99937	112.63213	5	
+Yamaha Mataram Sakti Magetan	Jln. Mayjend. Sukowati , Milangasri , Tawanganom , Magetan	-7.68512	111.24991	5	
+Rumah Sakit Ibu dan Anak Sitti Aisyah	Jalan Pacar Keling 15, Surabaya	-7.25901	112.75658	5	h
+Grand Sakura1	manacar barat, kec. peterongan, Jombang	-7.53375	112.27180	5	
+Rumah Sakit Umum Daerah Dr. Soetomo	Jalan Prof Dr Moestopo 47, Surabaya	-7.26500	112.75799	5	h
+Rumah Sakit Bersalin Siti Aminah	Jalan Semolowaru Utara I 16, Surabaya	-7.30175	112.77908	5	h
+Rumah Sakit Umum	Sukabumi Mayangan, Probolinggo	-7.74524	113.21046	5	h
+Karang Taruna Sakti	Rande, Lamongan	-7.11108	112.47251	5	
+Halaman Rumah Sakit Petrokimia Gresik	Jalan Jenderal Ahmad Yani 16, Gresik	-6.95565	112.50114	5	
+Rumah sakit umum sragen	Sragen	-7.44853	111.03725	5	h
+Ikhtiar Sakinah	Jalan Raya Guluk Guluk 20, Sumenep	-7.09255	113.67232	5	
+Rumah sakit hermina,malang	Jl.tangkubanperahu, Surabaya	-7.27552	112.68470	5	h
+Gama Sakti Mandiri Madiun	Jalan Soekarno Hatta 4, Madiun	-7.65716	111.52654	5	
+Rumah Sakit Bedah Surya Darma Husada	Jl. KH. Hasyim Asy'ari No.123, Jombang	-7.56698	112.23624	5	h
+Cahaya Sakti Motor Karanganyar	Karanganyar	-7.56900	110.87932	5	
+Yamaha Mataram Sakti Jateng	59381, Kudus, Indonesia	-6.83319	110.88622	5	
+Kos Graha Sakinah Syariah	Jl. Gajah Magersari No.99, RT.20/RW.06, Sidoarjo	-7.44078	112.70828	5	
+Cahaya Sakti	Ruko Plaza, Jl. Ciliwung No.Kav.7, Malang Kota	-7.95270	112.64051	5	
+Rumah Sakit Jiwa Daerah Surakarta	Jalan Ki Hajar Dewantoro 80, Surakarta	-7.56062	110.85074	5	h
+Rumah Sakit Umum Dr Soewandhi	Jalan Tambak Rejo 45, Surabaya	-7.22031	112.76552	5	h
+Rumah Sakit Umum Muhammadiyah Surya Melati	Jl. Ngadiluwih Wates No.KM.10, Kediri	-7.91788	112.07002	5	h
+Klinik Mutiara Sakinah	Jl. Pd. Trosobo Indah B No.18, Sidoarjo	-7.37347	112.64236	5	h
+Griya Sakhakhi	Kreatif, Jl. Iswahyudi Gg. - I, RT.02/RW.09, Tulungagung	-8.06405	111.91791	5	
+Dealer Honda Nusantara Sakti Nguter	Jalan Raya Solo-Wonogiri 40, Sukoharjo	-7.74202	110.87553	5	
+Bintang Sakti UD	Jalan KH Mas Mansyur 35, Surabaya	-7.23246	112.74116	5	f
+Rumah Sakit Umum Daerah Kepanjen	Jalan Panggung 1, Malang	-7.96515	112.62582	5	h
+Sakma Cell	Jl. Raya Mantup No.16, Lamongan	-7.17234	112.39887	5	s
+Rumah Sakit Islam Al Munawaroh	Jalan Raya Bringkang, Gresik	-7.28795	112.56274	5	h
+Graha Sakura Badminton Court	Jl. Sakura Regency G No.13, Surabaya	-7.32286	112.72301	5	
+Rajawali Sakti Travel	Jalan Mandurejo 19, Pekalongan Kabupaten	-6.89997	110.98298	5	
+PT. Surya Timur Sakti Jatim	Jalan Basuki Rahmat 45, Surabaya	-7.27170	112.74178	5	
+Saka Logistics	Central Business Park Royal Regency Blok A1 No.12, Sidoarjo	-7.42771	112.71078	5	
+Tembakau Djaja Sakti. PT	JL. Pattimura No.50-54, Malang Kota	-7.97337	112.63608	5	
+Rumah Sakit Kanjuruhan	Malang Kabupaten	-8.06446	112.61073	5	h
+Sakana Food Pati	Perum Griya Permata Jl. Mutiara No.138B, Pati	-6.73663	111.02916	5	f
+PT. Multi Razulka Sakti	Jl. Raya Bakalan, Malang Kabupaten	-8.10303	112.65202	5	
+Rumah Sakit Ibu dan Anak Ben Mari	Jalan Kendal Payak 17, Malang	-7.97844	112.62511	5	h
+Villa Sakinah	Perumahan villa sakinah blok E 3, RT.4/RW.02, Banyuwangi	-8.15183	114.39458	5	
+Rumah Sakit Petrokimia gresik driyorejo	Legundi Driyorejo, Sidoarjo	-7.38599	112.57909	5	h
+Sakura Badminton	Sakura Regency 12B, Surabaya	-7.32351	112.72610	5	
+ATM Rumah Sakit Umum Sragen	tempat di rumah sakit umum, Sragen	-7.41910	111.03790	5	a
+Rumah Sakit Angkatan Laut Juanda	Bandara Internasional Juanda, Sidoarjo	-7.38644	112.76886	5	h
+PT.agung mitra jaya sakti	jl.komud ABD.saleh No.6A,malang,jawa timur.indonesia	-7.98898	112.62440	5	
+Youseph354 Konco saklawase Cell	jln.raya perak pasar jeruk ( gadingmangu ), Jombang	-7.57968	112.15556	5	
+Rawon Sakinah	Jalan RA Kartini 80, Pasuruan	-7.60906	112.80274	5	f
+SAKA Wira Kartika	Jalan Jaksa Agung Suprapto 17, Tulungagung	-8.06365	111.90244	5	
+Rumah Sakit Bersalin Nuraini	Jalan Yos Sudarso 84, Kediri Kabupaten	-7.76068	112.19502	5	h
+Sakura Koi Farm Banyumili	Jalan Perkebunan 89, Blitar	-8.08655	112.28474	5	
+SMK Kesehatan Sakinah	Jl. Patimura No.177, Pasuruan	-7.65174	112.91403	5	
+IKSPI Kera Sakti 1980	Jalan Raya Pantai Prigi 40, Trenggalek	-8.28239	111.72076	5	
+Markas Garuda Sakti	Jl. Soeharjo, Ngawi	-7.40262	111.49661	5	
+Rumah Sakit Mitra Keluarga	Waru, Sidoarjo	-7.41883	112.58125	5	h
+Sak Lirang Merchandise	House of Kebbez, Jalan Veteran 73, Lumajang	-8.10605	113.25085	5	
+Rumah Sakit Ibu dan Anak Muhammadiyah Malang	Jl. Kyai H. Wahid Hasyim, Malang Kota	-7.98447	112.62876	5	
+UD Wahyu Djojo Pelangi Sakti Nusantara	Jalan Pattimura, Gang 2, Gedangsewu, Boyolangu, Tulungagung	-8.07550	111.88816	5	
+Rumah Sakit Umum Daerah	Jalan Yetro Sinseng 65,Lanjas,Teweh Tengah, Muarateweh, Situbondo	-7.69709	113.99500	5	h
+Masjid Saksak	Sampang	-7.04047	113.36227	5	m
+Rumah Sakit Usada	Jalan Jeruk, Sidoarjo	-7.36680	112.72789	5	h
+Pt. Sinar Kediri Sakti Bigland Napolly	Kediri	-7.78735	112.12598	5	
+Depo Air Minum Tirta Sakura	Jl. Raya Juwana - Rembang, Pati	-6.71215	111.18389	5	
+Angkringan Sakera	Ngledok, RT.04/RW.02, Karanganyar	-7.67199	111.16283	5	c
+Rumah Sakit Wild x10	Jalan Ahmad Yani 116, Surabaya	-7.32237	112.73041	5	h
+Rumah Sakit Wild x10	Jalan Ahmad Yani 116, Surabaya	-7.32508	112.73113	5	h
+Rumah Sakit Pertamina	Jalan Jenderal Sudirman, Malang	-7.93460	112.62540	5	h
+Saka Widya Budaya Bakti Surabaya	Jalan Kejawan Gebang 10, Surabaya	-7.28606	112.80103	5	
+Masjid As-Sakinah	54, Ponorogo	-7.87301	111.46466	5	m
+Rumah Sakit Wijaya	Jalan Menganti Babatan 398, Surabaya	-7.30964	112.67696	5	h
+Iks Pi Kera Sakti	mejayan, kabupaten madiun	-7.61655	111.52377	5	
+Al-Jidda Sakinah	Jalan La Sucipto 22, Malang Kota	-7.94865	112.65591	5	
+Al-Jidda Sakinah	Jalan La Sucipto 22, Malang Kota	-7.94910	112.66004	5	
+Sinar Gemala Sakti. PT	Jalan Pemuda Barat 200, Pati	-6.75392	111.04628	5	
+Bima sakti	Jalan Kutisari Selatan XV 30, Surabaya	-7.33815	112.74174	5	
+Pura Sakti	Jalan Raya Gilimanuk-Singaraja	-8.15428	114.57614	5	m
+Sakura Cafe&Resto	Ds.Dibee Dsn.Pandanarang, Lamongan	-7.02061	112.39265	5	c
+Sakamoto Kupang Jaya	Jalan Kupang Jaya V vi/16, Surabaya	-7.27518	112.69924	5	
+Tri Sakti Motor	Jl. Brigjend Katamso No.1, Sidoarjo	-7.35041	112.75898	5	
+Sekretariat IKSPI Kera Sakti Mojogedang	Unnamed Road Munggur, Karanganyar	-7.52644	110.98263	5	
+Rumah Sakit Daerah Panti Waluyo Caruban	Jalan Jenderal A Yani Km 2, Caruban	-7.53856	111.65411	5	h
+Rumah Sakit Kusuma Bhakti	Jalan DR. Sutomo, Potos, Badean, Kec. Bondowoso	-7.91809	113.81884	5	h
+Rumah Sakit Kusuma Bhakti	Jalan DR. Sutomo, Potos, Badean, Kec. Bondowoso	-7.91770	113.81319	5	h
+Fresh Sakura	Desa Cepoko, RT. 02 / 01, Panekan, Magetan	-7.63302	111.30695	5	f
+Ramagloria Sakti Tekstil Industri	Jl. Embong Trengguli No.22, Surabaya	-7.26494	112.74384	5	
+TK Sakinah	Jl. Tepus Kaki No.17, Malang	-7.94682	112.62590	5	
+Rumah Sakit Ganesha Medika	Pasuruan	-7.75392	112.73277	5	h
+Cv. Sinar Abadi Sakti	Perum Janti Regency No.Kav. 18, Malang Kota	-8.00044	112.62244	5	
+rumah sakit DKT sidoarjo	Jalan Dr Soetomo 4, Surabaya	-7.28167	112.73927	5	h
+Yamaha Mataram Sakti Purwodadi	Purwodadi Grobogan	-7.03979	111.00948	5	
+Distro Santri Kera Sakti	RT.01/RW.08, Lamongan	-7.17993	112.26199	5	
+Sako Sampang	Jl. Wijaya Kusuma, Sampang	-7.18836	113.23890	5	f
+Putra Andalan Sakti PT	Jalan Semarang 106, Surabaya	-7.25004	112.73083	5	
+Padepokan Iks.pi Kera Sakti Cab. Lamongan - Jawa Timur	Cce Babat Lamongan, Jalan Raya Sugio 132	-7.15739	112.29288	5	
+Cuap rizky saka parfume gatak pulokulon	jalan gatak-ki ageng selo, Grobogan	-7.11060	110.99986	5	
+Pt. Sakari Lestari	Jalan Kembang Jepun, Surabaya	-7.23745	112.74085	5	
+Rumah Sakit Jiwa Dr. Radjiman Wediodiningrat	Jalan Jenderal A. Yani Lawang, Malang	-7.92898	112.64871	5	h
+Rumah Sakit Umum Daerah	Jembrana	-8.35906	114.59621	5	h
+Rumah Sakit Daerah Mardi Waluyo	Jalan Dr Soetomo 29, Blitar	-8.09625	112.17901	5	h
+Pelayaran Sakti Inti Makmur	Jalan Pahlawan 36, Gresik	-7.15986	112.65524	5	
+Rumah Sakit Bersalin Ibunda	Jalan Demak 318, Surabaya	-7.24311	112.72108	5	h
+Rumah Sakit Nahdlatul Ulama	Jalan KH Hasyim Asy'ari 211, Jombang	-7.53679	112.23319	5	h
+Dealer Resmi - Yamaha Mataram Sakti Ngembal Kudus	Jalan Raya Kudus-Pati KM 7/53	-6.80233	110.94062	5	
+Rumah Sakit Brawijaya	Jalan Pucang Adi, Surabaya	-7.30577	112.76318	5	h
+PT Borneo Jaya Sakti	Nganjuk	-7.61500	111.84853	5	
+Saka Bhayangkara Banyuwangi	Jalan Wijaya Kusuma 107, Banyuwangi	-8.20984	114.35059	5	
+Padepokan Iks.pi Kera Sakti Cab. Lamongan - Jawa Timur	Lamongan - Sugio	-7.09978	112.35698	5	
+Toko Sakobere	Jombang	-7.44029	112.27215	5	f
+Percetakan Sakila	Jl. Kolonel Sugiono, Banyuwangi	-8.22422	114.37182	5	
+Tri Sakti Lautan Mas	Ketapang, Banyuwangi	-8.14319	114.40059	5	
+Agen Karung Sak Lamongan	Depan POM Tikung, Bakalanpule, Kec. Tikung, Lamongan	-7.19815	112.41270	5	
+Sinar Sakti Jaya Motor	Jl. Diponegoro No.30, Sidoarjo	-7.45426	112.71458	5	
+Surya sakti bojonegero	Jalan Gajah Mada 35, Bojonegoro	-7.16228	111.88429	5	
+University Of IKS.PI Kera Sakti Kung-Fu	Charuban Madiun	-7.63377	111.52464	5	
+Tri Sakti Lautan Mas	Ketapang, Banyuwangi	-8.15234	114.39700	5	
+Sma Manggala Sakti	SUNGEGENENG-SEKARAN-LAMONGAN	-7.25600	112.27869	5	
+Nusantara Sakti Motor Honda	Jalan Ahmad Yani 4b, Sidoarjo	-7.51157	112.71951	5	
+Kampus Terpadu Sakinah	jl ry sby- malang km 42 kepulungan gempol, Sidoarjo	-7.61963	112.68613	5	
+Yamahamataram Sakti Ngadiluwih	Jalan Raya Kolak 77a, Kediri	-7.86884	112.00121	5	
+Rumah Sakit Mitra Kluarga	Jalan Mojopahit, Sidoarjo	-7.45493	112.71507	5	h
+KT&G Tri Sakti Purwosari Makmur (Purwosari Factory)	Jl. Raya Surabaya No.341, Pasuruan	-7.76586	112.74047	5	
+SakuTenang Spill	Jalan kendang rt 5 rw 3 dusun kawis desa pucangan kec. ngram, Ngawi	-7.47740	111.22102	5	
+Genta Bawana Sakti PT Radio	Jalan Puncak Lijen 88, Banyuwangi	-8.21601	114.33146	5	
+Rumah Sakit Medika Mulya	Jalan Raya Wonogiri Ngadirojo	-7.81557	110.96915	5	h
+Tulus Care Center - Tcc - Pusat Rawat Luka & Sunat Tidak Sakit Blitar	Blitar	-8.08273	112.33578	5	h
+Rumah Sakit Mardi Santosa	Jalan Demak 443, Surabaya	-7.23292	112.72102	5	h
+Perumahan Gadang Sakinah	Jalan Raya Gadang, Malang	-8.02092	112.62810	5	g
+Dealer cahaya sakti motor	jl jrubong Ngawi	-7.39481	111.45844	5	
+Dealer Resmi - Yamaha Mataram Sakti Ngembal Kudus	Jalan Raya Kudus-Pati KM 7/53	-6.80549	110.88531	5	
+Tk As Sakinah Sapeken Jawa Timur	JL RA KARTİNİ SAPEKEN SUMENEP JAWA TİMUR	-7.00800	113.85999	5	
+Toko sakura	raya boteng menganti\nutara balai desa boteng, Gresik	-7.27073	112.56644	5	
+Klinik Mutiara Sakinah 75	Sidoarjo	-7.48476	112.65233	5	h
+Rumah Sakit Islam Aisyiyah	Jalan KH Wachid Hasyim 30, Malang	-7.98421	112.62891	5	h
+Jaya Sakti. CV	Jalan Kramat Langon 13, Gresik	-7.16394	112.65784	5	
+Pagoda Sakti Raya	Jl. Embong Sawo No.30, Surabaya	-7.26680	112.74191	5	
+Saka Cipta	Jl. Balikpapan, Gresik	-7.14465	112.61600	5	
+Kampus Terpadu Sakinah	jl ry sby- malang km 42 kepulungan gempol, Sidoarjo	-7.70336	112.69672	5	
+Rumah SAKURA	Jalan Sedati Agung II 1, Sidoarjo	-7.37922	112.75206	5	
+Wirifa Sakti PT	Kawasan Rungkut Industri, Surabaya	-7.33602	112.75732	5	
+Depot sakinah	Raya pleret, Pasuruan	-7.68272	112.88245	5	f
+Rumah Sakit Panti Nirmala	Jalan Kebalen Wetan II 8, Surabaya	-7.25019	112.80405	5	h
+Bukit Sakura Lawu	desa: Tlogodringo Gondosuli kecamatan: Tawang Mangu Cemoroka, Karanganyar	-7.66398	111.18629	5	
+Sakinah Hayyu	Jl. Siwalan, Malang Kabupaten	-7.88659	112.65248	5	
+Masjid RSI Sakinah	Jl. R.A Basuni No.12, Mojokerto Kabupaten	-7.50389	112.42104	5	m
+Naga Sakti Golden Collection	Jl. Bumi Marina Emas Utara Blk. F No.16, RT.006/RW.006, Surabaya	-7.28750	112.80267	5	
+Sakinah Catering Solo	Jalan Jaten A/30, Karanganyar	-7.58830	110.91434	5	f
+Outbound Griya Sakinah Pandaan	Pasuruan	-7.63596	112.67645	5	
+Nusantara sakti madiun	Jalan Mayjend Panjaitan 22, Madiun	-7.65310	111.52892	5	
+Padepokan SAKTI BC	Jl. Lkr. Mbah Tro, Sidoarjo	-7.42179	112.76279	5	
+Rumah Sakit WIJAYA	Jalan Raya Menganti 398, Surabaya	-7.31244	112.68275	5	h
+Sakamata Studio	Jalan Raya Solo Purwodadi KM/15, Sragen	-7.32886	110.86176	5	
+Rumah Sakit Panti Nirmala	Jalan Kebalen Wetan II 8, Surabaya	-7.22787	112.73550	5	h
+Rumah Sakit Bersalin Siti Fatimah	Jalan Letjen Suprapto 55, Probolinggo	-7.76250	113.41717	5	h
+UD Kencana Sakti Teknik	Pertokoan Raden Saleh Permai, Jl. Raden Saleh No.29 Kav. 3, Surabaya	-7.25100	112.73327	5	
+Rumah Sakit Umum Daerah dr. Soeroto	Jalan Dokter Wahidin No.27, Ngawi	-7.39246	111.44558	5	h
+Lesehan Pentol Karangtalun Sakdulur	Jl. Dusun, RT.01/RW.02, Jawa	-7.96630	111.95942	5	f
+Lumenindo Saka	Jalan Raya Kalirungkut 41, Surabaya	-7.31885	112.76936	5	
+Rumah Sakit Bersalin Agung Mulia	Jalan Sasuit Tubun 25, Pacitan	-8.19489	111.09473	5	h
+Rumah Sakit Bersalin Siti Fatimah	Jalan Jenderal A Yani 34, Kediri Kabupaten	-7.76642	112.19682	5	h
+Rumah Sakit Umum Aisyiyah Dr Soetomo	Jalan DR. Sutomo 18-24, Ponorogo	-7.88037	111.46632	5	h
+Rumah Sakit Bersalin St. Melania	Jalan Tambaksari 7, Surabaya	-7.25316	112.75509	5	h
+Rumah Sakit Hutama Husada	Jalan Manggar 134, Jember	-8.33144	113.61787	5	h
+Rumah Sakit Tuberkulosa Paru Dungus	Jalan Kom L Yos Sudarso 60-62, Madiun	-7.60889	111.52894	5	h
+Rumah Sakit Umum Panti Waluyo Sawahan	Jalan Nusa Kambangan 46, Malang Kota	-7.98759	112.62868	5	h
+Saka Toyota Surabaya	Jalan Raya Lidah Wetan 27, Surabaya	-7.30885	112.67242	5	
+Bima Sakti Motor	Jalan Brigjen Kretarto 115, Jombang	-7.53044	112.24055	5	
+Rumah Sakit Bethesda	Jalan Jenderal Sudirman Kotabaru, Probolinggo Kabupaten	-7.92629	112.96668	5	h
+Ayam Geprek Sako Blora	Jl. Reksodiputro No.30, Blora	-6.97486	111.41962	5	f
+Rumah Sakit PTPN XI	Jalan Jenderal Sudirman 81, Lumajang	-8.13439	113.32281	5	h
+Rumah Sakit Umum Anwar Medika	Ds Semawut, Sidoarjo	-7.41233	112.58684	5	h

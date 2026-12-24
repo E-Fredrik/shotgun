@@ -1,0 +1,80 @@
+SD Almadany	Perumahan Griya Karya Giri Asri (GKGA) Blok T 11, Gresik	-7.18764	112.61653	9	
+Pt.Ssc Works	Jalan Mayjen Sungkono 38, Gresik	-7.19198	112.61942	9	
+Regency Mayjend Soengkono	Jalan Perum Jl. Mayjend Sungkono, Gresik	-7.18384	112.61561	9	
+Kopi Tambak	Jl. Kedanyang - Gresik	-7.19066	112.61725	9	c
+Warkop Dealova	Jalan Raya Kedanyang Perumahan Alam Bukit Mas Blok A, Kedany, Gresik	-7.18098	112.61658	9	c
+Gudeg Akherat	Perumahan Green Prambangan Residence Blok E6-7, Gresik	-7.18844	112.61598	8	f
+Dapoer Eva	Jl. Raya Kedanyang No.7, Gresik	-7.18155	112.61954	8	f
+Sego Krawu Mbak Ree	Blok GB, Jl. Gn. Kelud No.14, Gresik	-7.18625	112.61239	8	f
+Nasi Pecel Buk Yun	Jl. Raya Kedanyang, Gresik	-7.18494	112.61287	8	f
+Hari Motor	Perumahan Green Prambangan Regency No.E-7 No. 39, Gresik	-7.18760	112.61505	8	
+Bakso dan Mi Ayam Pak Gendut	Jl. Raya Kedanyang No.1, Gresik	-7.18518	112.61584	8	f
+Warung BL	Jalan Raya, RT.01/RW.01, Gresik	-7.18182	112.61004	8	f
+SPBU Pertamina	Gresik	-7.18253	112.61399	8	g
+Warkop CAK GONDES	Ruko D'Royal, Jl. Raya Kedanyang blok A1, Gresik	-7.18167	112.61820	8	c
+Rest Area KM 25 Gresik	Jalan Tol Surabaya-Gresik	-7.18242	112.61366	8	
+toko Lia	Jl. Raya Kedanyang, Gresik	-7.18380	112.61176	8	f
+Death Fragrance	Perum Graha Kencana Blk. B No.12, Gresik	-7.18473	112.61653	8	
+Food Court Rest Area Gresik	Jl. Tol Surabaya-Gresik	-7.18299	112.61346	8	f
+Bakso Kedanyang	Perum GKGA, Jl. Raya Kedanyang No.6, Gresik	-7.18564	112.61523	7	f
+Pom Bensin Dan Rest Area	Gresik	-7.18281	112.61356	7	g
+GPdI Immanuel Kedanyang	Perumahan Graha Kencana No.B-15, Gresik	-7.18494	112.61644	7	m
+Warung Sang Kopi	Jalan Gunung Krakatau Blok CC 01, Perum GKGA, Gresik	-7.18525	112.61423	7	c
+Z's Kingdom	RJ57+62, Kedanyang, Kec. Kebomas, Kabupaten Gresik, Jawa Tim	-7.19189	112.61253	7	
+Ani Store	Jl. Permata Regency Blok Cc - 23, Kecamatan Kebomas	-7.18260	112.60320	7	f
+Relin Laundry Express	Perum grand pesona madani ruko no 10, Kedanyang, Kecamatan Kebomas	-7.18293	112.60654	7	
+Perumahan Permata Regency	Jl. Kedanyang, Kecamatan Kebomas	-7.18118	112.60416	7	
+GMcoffe	Randuagung, Gresik	-7.18360	112.61471	7	c
+Pasar Kedanyang	Gresik	-7.18517	112.61301	7	
+Klinik Citra Medika	Kedanyang, Gresik	-7.18590	112.61581	7	h
+Ayam lodho Semanding	Perumahan GKGA, Blk. ED No.12, Gresik	-7.18558	112.61427	7	f
+Mutiara Regency	Jl. Hasan Mashum, Gresik	-7.18109	112.61641	7	
+TK Aisyiyah 34 GKGA Kedanyang	Perum GKGA, Jl. Raya Kedanyang T No.11, Gresik	-7.18753	112.61658	7	
+Sangkopi21	Perum Kedanyang, Gresik	-7.18509	112.61455	7	c
+Daun Laundry Gresik	Jl. Raya Kedanyang, RT./RW/RW.002/002, Gresik	-7.18414	112.60735	7	
+Indomaret	Jalan Kedanyang Timur 3, Gresik	-7.18193	112.61966	7	s
+Perum. Emerald Resident Kedanyang	Gresik	-7.18180	112.61597	7	f
+Perum GKGA	Perum GKGA Blok EC 09, Gresik	-7.18683	112.61475	6	
+PT FCM Crushing Equipment Indonesia	Jalan Desa Prambangan 19, Gresik	-7.18767	112.61526	6	
+Perum taman anggrek BB 18 Kedanyang Kebomas 6	Gresik	-7.18255	112.61256	6	
+Perum graha kencana Blok M-20	PERUMA GRAHA KENCANA No.K-06, Gresik	-7.18625	112.61620	6	
+Lapangan Sepak Bola Desa Kedanyang	Kedanyangg, Gresik	-7.18515	112.60880	6	
+Hj. Lestari H. Amd Keb	FE, Perum GKGA, Jl. Raya Kedanyang No.18, Gresik	-7.18584	112.61546	6	h
+Masjid Baitul Amin	Jl. Raya Kedanyang No.17, Gresik	-7.18635	112.61523	6	m
+Optik Moro Joyo	Perumahan Griya Karya Giri Asri No.14 Blok EF, Gresik	-7.18758	112.61462	6	
+Lapangan Sri Waringin Kedanyang	Gresik	-7.18525	112.60878	6	
+Kedanyang Park	Jl. Raya Kedanyang, Gresik	-7.18302	112.61720	6	
+Perum Grand Galaxy	Jalan Hasan Mashum, Gresik	-7.18025	112.61439	5	
+Perum Platinum Kedanyang	Gresik	-7.18099	112.61607	5	
+RJB Paint Modified	Perum.GKGA Kedanyang Blok FD.01 ,RW05/RT03, Gresik	-7.18619	112.61535	5	
+SOR Tri Dharma Petrokimia Gresik	Jl. A. Yani Gresik	-7.18613	112.61263	5	
+Warnyet Wong Bejo	Jl. Raya Kedanyang No.A18, Gresik	-7.18151	112.61871	5	f
+Michael Wenata Delafare	perum Istana Regency blok A1/22, Gresik	-7.18025	112.61349	5	
+Agen Varash Ibu Komang 0812.3575.3119	Jalan Gunung Kelud 16, Gresik	-7.18516	112.61225	5	
+Kumis Coffe	Jalan Kedanyang 05, Gresik	-7.18653	112.61720	5	c
+KOPI KAYON	Jalan Raya Kedanyang 2, Gresik	-7.18187	112.61292	5	
+Warkop FR Gresik	Jalan Kedanyang 8, Gresik	-7.18653	112.61720	5	c
+TK Dharma Wanita Persatuan	Jl. Raya Kedanyang, Gresik	-7.18468	112.61053	5	
+Musholla Baitul Ikhsan	Gresik	-7.18449	112.61045	5	m
+Rest Area Gresik	Gresik	-7.18405	112.61626	5	
+Obat Herbal Hipertensi Aman Alami Minyak Varash Classic WA 0812.3575.3	Jalan Gunung Kelud 16, Gresik	-7.18593	112.61591	5	
+Toko Bangunan S A A	sekarkurung gresik	-7.18025	112.61647	5	
+Makam Mbah Jambul	Jalan Raya, Gresik	-7.18460	112.60944	5	
+English Club Gresik	Perumahan Taman Anggrek Blk. A-B No.05, Gresik	-7.18343	112.61230	5	
+Lap Volly	Jl. Raya Kedanyang No.99, Gresik	-7.18569	112.61626	4	
+TK Muslimat NU 179 Pelangi	Jl. Raya Kedanyang No.01, Gresik	-7.18528	112.61449	4	
+Feluxe Florist Malang	Gresik	-7.18572	112.61352	4	
+MI Al Falah	Gresik	-7.18458	112.60896	4	
+Cafe	Perumahan grand sungkono, Blk. I No.6, Gresik	-7.18032	112.61143	4	c
+Raden Birdshop	Jl. Raya Kedanyang No.30, Gresik	-7.18559	112.61514	4	
+Lapangan RW 05 Kedanyang	Gresik	-7.18630	112.61526	4	
+Masjid At-Taqwa	Jalan Perum GKGA, Gresik	-7.18611	112.61320	4	m
+Warkop Barokah	Kebomas, Gresik	-7.18342	112.60692	4	c
+Green Prambangan Residence	Jl. Mayjend Sungkono, Gresik	-7.18814	112.61516	3	
+Warkop Biru	Jl. Raya Kedanyang No.2, Gresik	-7.18145	112.61990	3	c
+warkop pak DUL	Gresik	-7.18595	112.61086	3	c
+CBS	Jalan Gunung Bromo 8, Gresik	-7.18526	112.61263	3	
+Omah Durendol	perum, Jl. Taman Anggrek Blk. B No.07, Gresik	-7.18273	112.61172	3	f
+wijayacoffe	perum gkga blok B14 kedanyang gresik	-7.18574	112.61485	3	
+Sathya Nivasa Residence	Jl. Boulevard Utama, Kedanyang, Kec. Kebomas, Kabupaten Gres	-7.18739	112.61659	3	
+cipta medika kedanyang	Jalan Raya Kedanyang 10, Gresik	-7.18214	112.61285	3	

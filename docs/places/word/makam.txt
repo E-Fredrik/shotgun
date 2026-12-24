@@ -1,0 +1,604 @@
+Makam Bung Karno	Jl. Ir. Soekarno, Blitar	-8.08482	112.17607	9	
+Makam Mbah Mas Sanusi Basyaiban	Jl. Zainal Abidin No.12, RT.01/RW.01, Sidoarjo	-7.34984	112.77550	9	m
+Makam Muslim Wikondo Bali	Banyu Biru, Jembrana	-8.34236	114.55032	9	
+Makam KH. Usman	Jl. Diponegoro No.90, Bojonegoro	-7.15500	111.61349	9	
+Taman Makam Pahlawan Sidoarjo	Jalan Pahlawan 1, Sidoarjo	-7.44921	112.71018	9	
+Makam KH. Wahab Chasbullah	Jombang	-7.51723	112.23808	9	
+𝓜𝓪𝓴𝓪𝓶 𝓗𝓪𝓫𝓲𝓫 𝓢𝓱𝓸𝓵𝓮𝓱 𝓣𝓪𝓷𝓰𝓰𝓾𝓵, 𝓙𝓮𝓶𝓫𝓮𝓻	Jalan Kemuning 30, Jember	-8.16509	113.44762	9	
+Taman Makam Pahlawan Canda Bhirawa	Jl. Pahlawan Kusuma Bangsa No.25, Kediri Kabupaten	-7.76291	112.18125	9	
+Makam Syeh Jumadil Kubro Troloyo, Trowulan, Mojokerto Jawa Timur	Jl. Syech Jumadil Kubro, Troloyo, Kedaton, Sentonorejo, Kec.	-7.47404	112.42506	9	
+Makam Mbah Asy'ari Keras Diwek	Diwek, Jombang	-7.59979	112.21746	9	
+Taman Makam Pahlawan Kusuma Bangsa	Taman Makam Pahlawan Kusuma Bangsa, Jl. Kusuma Bangsa No.49,, Surabaya	-7.25216	112.74945	9	
+Makam Islam	Jl. Manyar Sambongan No.3, Surabaya	-7.28154	112.75921	9	
+Makam Pangeran Sidomargi	Mantup Tengah Sendang Bulus, Lamongan	-7.27250	112.35503	9	
+Makam Ki Ageng Basyariyah	Desa Sewulan, Madiun	-7.70070	111.55167	9	m
+Makam Maulana Ibrahim Asmoro Qondi ayah Sunan Ampel Surabaya	Gesikharjo-palang,Tuban	-6.90423	112.12747	9	
+Makam sesepuh Desa Jeli	Jl. Jeli No.54, Tulungagung	-7.99082	111.91547	8	m
+Makam KH. Abd. Hamid Pasuruan Jawa Timur	alun alun pasuruan	-7.64192	112.90586	8	
+Makam Muslim Wikondo Bali	Banyu Biru, Jembrana	-8.36667	114.61700	8	
+Taman Makam Pahlawan Raden Wijaya	Jl. S. Supriadi Supriyadi, Blitar	-8.09330	112.17716	8	
+Makam Keramat Jaka Tingkir	Butuh, Gedongan, Plupuh, Sragen	-7.45912	110.90054	8	
+Makam Habib Abdullah bin Umar BSA	Jalan Sumatera, Wetan Kali, Balung Lor, Jember	-8.28024	113.53977	8	m
+Parkir Makam Bung Karno	Jalan Dr. M. Hatta 66, Blitar	-8.08998	112.17192	8	p
+Makam Mbah KH. Tholcha Warungdowo	Gg. Masjid Jami, Pasuruan	-7.68668	112.88646	8	m
+Makam Sayyid Ismail	Jl. Corogo Kulon Lor, Jombang	-7.55962	112.28767	8	m
+Taman Makam Pahlawan Yudonegoro	Jalan Pahlawan, Magetan	-7.65302	111.33626	8	
+Makam Sunan Prapen	Jl. Sunan Prapen, Gresik	-7.16749	112.62861	8	
+Warkop Makamndas	Jl. Panglima Sudirman No.21, Gresik	-7.04389	112.59236	8	c
+Makam Peneleh	Jalan Makam Peneleh 38, Surabaya	-7.25228	112.74157	8	
+Makam Shekh Mohammad Bin Yusuf	Sunan Ampel Great Mosque, Jalan Petukangan Tengah 43, Surabaya	-7.23011	112.74227	8	
+Makam Jemaat GITJ Kayuapu	Jl. Gondangmanis, Ngelo, Karangbener, Bae, Kabupaten Kudus, 	-6.78721	110.86617	8	
+Makam Jemaat GITJ Kayuapu	Jl. Gondangmanis, Ngelo, Karangbener, Bae, Kabupaten Kudus, 	-6.78083	110.87711	8	
+Makam Cell	Jl. Raya Negara-Pengambengan, Jembrana	-8.37776	114.57057	8	
+Taman Makam Pahlawan Joyoboyo of Kediri	Jalan Pahlawan Kusuma Bangsa, Kediri	-7.81789	112.02746	8	
+Makam Islam Klampis Ngasem	Gg. Buntu No.82-B, Surabaya	-7.28383	112.77629	8	
+Makam Wali Tugurejo	Tugurejo, Wlingi	-8.11213	112.29744	8	m
+Makam Maulana Ibrahim Asmoro Qondi ayah Sunan Ampel Surabaya	Gesikharjo-palang,Tuban	-6.90462	112.12679	8	
+Makam Waliyullah Mbah Ihsan Jampes	Gg. Waqaf Desa Putih, Kediri	-7.78017	112.01408	8	
+Makam Keluarga PP Tebuireng	Jalan Irian Jaya 10, Jombang	-7.60721	112.23786	8	
+Makam Syaikh Abdul Jabar Nglirip	Nglirip, Desa Mulyoagung, Tuban	-6.96795	111.79333	8	
+Taman Makam Pahlawan	Jl. Slamet Riyadi No.173, Jember	-8.14668	113.72436	8	
+PIPP Makam Bung Karno	Jl Mohammad Hatta, Blitar	-8.09003	112.17194	8	p
+Makam KH Abdul Karim dan Kyai Lirboyo	Jalan Kh. Abdul Karim, Kediri	-7.81879	111.99323	8	
+Makam Islam Beciro Jumputrejo	Desa Jumputrejo RT 02 RW 01 Kecamatan Sukodono, Sidoarjo	-7.41418	112.69727	8	
+Makam Waliyullah Maulana Ishaq	Jl. Malik Ibrahim No.50, Gresik	-7.15994	112.65646	8	
+Taman Makam Pahlawan Jarakan Trenggalek	Jarakan, Trenggalek	-8.07748	111.70596	8	
+Makam Pahlawan Jombang Jawa Timur	Jln. Tugu Pahlawan, Jombang	-7.54460	112.23182	8	
+Makam Habib Syech Boto Putih	Jalan Pegirian 176, Surabaya	-7.23295	112.74436	8	
+Makam Mbah Sayyid Sulaiman ( Mojoagung )	Jombang	-7.56160	112.34724	8	
+Makam K.T Poesponegoro Gresik	Jalan Pahlawan 24, Gresik	-7.16061	112.65546	8	
+Makam Islam Kelurahan Prapen	Jl. Kyai Abdullah No.29, Surabaya	-7.31341	112.75377	8	
+Makam Syaikh Ihsan bin Dahlan	jalan raya kediri - kertosono, Kediri Kota	-7.76667	112.01701	8	
+Makam Marmer Tulungagung	Jalan Kanigoro 4, Tulungagung	-8.15904	111.87173	8	
+Krembangan Makam	Krembangan Makam, Surabaya	-7.23668	112.73268	8	f
+Makam Waliyul Qutub Al Habib Abu Bakar Bin Muhammad Bin Umar Assegaf G	masjid jami' gresik	-7.15679	112.65516	8	
+Komplek Makam Sunan Dhalem	Bangkalan	-7.15324	112.79603	8	
+Makam Islam Dusun Salam	Jalan Raya Salam, Suko, Sidoarjo	-7.44429	112.67709	8	
+Makam Troloyo, Trowulan - Mojokerto	Troloyo Ds Sentonorejo Kec. Trowulan, Mojokerto Kabupaten	-7.57526	112.38050	8	
+Makam Umum Putat Jaya	Putat Jaya, Surabaya	-7.27780	112.71741	8	
+Surabaya Makam Wali ALLAH Sunan AMPEL	Surabaya	-7.23028	112.74278	8	
+Makam Bung Karno, Blitar, Jawa Timur	Blitar	-8.09023	112.17184	8	
+Makam Raden Paku Sunan Giri Gresik	Desa Giri, Kecamatan Kebomas, Kabupaten Gresik, Jawa Timur, 	-7.16919	112.63100	8	
+Makam Wali Batu Ampar Barat	Pamekasan	-7.09811	113.37646	7	
+Makam Sunan Maulana Malik Ibrahim	Jalan Malik Ibrahim, Gresik	-7.15995	112.65604	7	
+Taman Makam Pahlawan Kusuma Bhakti	Jl. Ir. Sutami, Surakarta	-7.56615	110.85809	7	
+Taman Makam Pahlawan Tumpang	Malang	-8.01514	112.75570	7	
+Makam Mbah Lamong, Lamongan Kota	Tumenggungan, Lamongan	-7.11716	112.41563	7	
+Makam Islam Margorejo	Gang Makam Margorejo, Surabaya	-7.31363	112.73833	7	
+Taman Makam Pahlawan Purwodadi	Grobogan	-7.09039	110.91068	7	
+Makam Buyut Mojo Kaliasin-Sby	Kaliasin, Surabaya	-7.26435	112.73740	7	
+Makam Maulana ishkak	Kemantren, Lamongan	-6.89095	112.38999	7	m
+Makam Mbah Shiddiq	Jl. Gajah Mada No.128, Jember	-8.17579	113.68450	7	
+Makam Sadar Timur	jl sadar timur, Jember	-8.27506	113.36102	7	
+Makam Buyut Selong	Jl. Usman Sadar Perumahan TNI AL, Gresik	-7.15577	112.65055	7	
+Makam Syarifah binti Sayyidina Hasan Pekojan	Jalan Pekojan, Pasuruan	-7.60096	112.78561	7	m
+Makam KH Bisri Musthofa	Jl. Taman Bahagia No.12, Rembang	-6.71046	111.35332	7	
+Di Makamnya Sunan Dalem Kolak	Dsn Kolak Sukolilo Barat Labang 69163 Bangkalan	-7.15322	112.79580	7	
+Makam KH.M. Ali Manshur	Jl. Raya Jegulo No.158, Tuban	-7.07298	111.97844	7	
+Masjid & Makam Kuno Taman Madiun	Taman, Madiun	-7.63686	111.52207	7	m
+Makam KH Sa'dulloh Zein Tawang	Dusun Tawang Desa Kampung Baru, Kecamatan Tanjunganom	-7.65678	112.01018	7	m
+Makam Umum Desa Wonokerto Plemahan	Dsn. Bolowono, Kecamatan Plemahan	-7.70645	112.12566	7	
+Makam Ki Ageng Kafiluddin Dan KH. Munawwar Kholil	Menduran, Kecamatan Brati	-7.07799	110.90974	7	m
+Makam Mbah Maimun Dan Keluarga	Bringan, Kecamatan Kalitidu	-7.16353	111.66421	7	
+Makam Mbah Sayyid Trosobo	Dusun Pulo Karobelah 2, Kecamatan Mojoagung	-7.54010	112.34586	7	
+Makam Mbah Lanang Sejati	Dusun Karobelah 1, Karobelah, Kecamatan Mojoagung	-7.53548	112.34715	7	
+Kawasan Makam Gus Dur	Cukir, Diwek, Jombang	-7.60756	112.23271	7	
+Parkir Makam Mbah Sulaiman Mojoagung	PARKIR MAKAM MBAH SULAIMAN MOJOAGUNG, Kecamatan Mojoagung	-7.56075	112.34731	7	p
+Makam Mbah Kaji ( Sarintem)	ndandang, Kecamatan Beji	-7.58975	112.78316	7	
+𝙈𝙖𝙠𝙖𝙢 𝙆𝙃. 𝙎𝙮𝙖𝙧𝙬𝙖𝙣𝙞 𝘼𝙗𝙙𝙖𝙣, 𝘽𝙖𝙣𝙜𝙞𝙡	@HBO_27 : Makam Guru Bangil Al-Banjari, Jl. Gurami No. 226, , Kecamatan Bangil	-7.59606	112.78078	7	
+Makam Mbah Sentono( Mbah Muin)	GLanggang, Kecamatan Beji	-7.58437	112.78072	7	
+Makam Islam Kendangsari	Jalan Raya Kendangsari Lebar, Surabaya	-7.32734	112.74873	7	
+Makam Asem Jajar	Jl. Kalibutuh No. 158 Surabaya	-7.25167	112.71674	7	
+Makam Kh Miftahul Ma'na	Jl. Brantas No. 40, Paqak, Kecamatan Talun	-8.09201	112.28490	7	
+Makam Kradinan Syekh Izzudin Misri	Jl. Setinggil, Kecamatan Taman	-7.66022	111.51473	7	m
+MAKAM BAPAK H SUTARJO MBAH CARIK ATMOMARTONO MBAH DARYATNI	XV58+678, Pendem, Pucanganom, Kec. Giritontro, Kabupaten Won, Kecamatan Giritontro	-8.04195	110.86563	7	
+Makam Kh Abdul Halim Rohman	Pondok Pesantren MHI, Kecamatan Bangsalsari	-8.20875	113.53654	7	
+Alaztuban Makam	Banyuwangi	-8.30339	114.13667	7	
+Makam Umum Dk Mlawat	Sukolilo	-6.94215	110.87963	7	
+Makam Sayyid Jumadil Kubro	Jl syeh jumadil kubro troloyo, Mojokerto Kabupaten	-7.57605	112.38035	7	m
+Kawasan Makam Gus Dur	Tebuireng, Cukir, Diwek, Jombang	-7.60757	112.23598	7	
+Makam Gusdur	jln Irian Jaya . diwek jombang ( ponpes Tebuireng )	-7.60712	112.23758	7	
+Makam Syech Abdullah Mursyad	Ds. Bakalan, Kec. Grogol, Kediri	-7.76574	111.99458	7	m
+Makam Sunan Makdum Sayyid Abdurrohman Al Maqdhum Al Hadhromie	Pati	-6.74705	111.04235	7	
+Makam Mbah Ratu Ayu	Jl. Untung Surapati, Pasuruan	-7.59877	112.78697	7	m
+Makam Mbah Mbun	Glenmore	-8.37878	114.05723	7	
+Makam Krukah Lama	Surabaya	-7.29496	112.75597	7	
+Di Depan Taman Makam Pahlawan Jember	Jalan Gajah Mada, Jember	-8.17938	113.67804	7	
+Wisata Religi - Makam Sunan Derajad (Lamongan)	Drajat, Paciran, Kabupaten Lamongan, Jawa Timur 62264	-6.88423	112.38939	7	
+Masjid "Ainul Yaqin " Komplek Makam Sunan Giri	Gresik	-7.16959	112.63114	7	m
+Makam Manyung Nganjuk	Makam Manyung Nganjuk, Jl. Bagor-Madiun	-7.56256	111.83533	7	
+Makam Agung	Tuban	-6.89233	112.05708	7	
+Taman Makam Pahlawan Lawang	Malang Kabupaten	-7.83286	112.69276	7	
+Makam Syeh Maulana Isqak	Kemantren, Lamongan	-6.86996	112.40470	7	
+Makam Ki Ageng Gribig	Malang Kota	-7.98120	112.66557	7	
+Bendul Jaya Gg Makam	Surabaya	-7.30838	112.74422	7	
+Makam Adipati Aryo Blitar	Jl. Pamungkur No.24, Blitar	-8.10183	112.14812	7	
+Makam Habib Husein Bin Hadi Al Hamid	Brani Kulon Kec Maron Probolinggo	-7.82842	113.37189	7	m
+Taman Makam Pahlawan Untung Suropati	Jl. Veteran No.8, Malang Kota	-7.95909	112.62183	7	
+Makam Keluarga Mbah K.H. Moch Sholeh, Sulfat-Malang	Malang	-7.95730	112.64467	7	
+Makam Mbah Hamid Pasuruan	JALAN IKAN MUNGSING 7, Pasuruan	-7.64132	112.91408	7	
+Makam Mbah Mayang Madu	BANJARANYAR PACIRAN LAMONGAN	-6.87762	112.38904	7	
+Makam Syeh Djalaudin buyut Sangguru	Kelurahan Trate Gresik	-7.15545	112.65260	7	
+Makam Sayyid Hosen	Bangkalan	-6.88294	113.02335	7	
+Makam Ki Ageng Selo	Jl. Kyai Ageng Selo, Grobogan	-7.09779	111.00040	7	m
+Puncak Taman Makam Raja2 Madura	Sumenep	-6.99745	113.84396	7	
+Makam Syech Abu Hasan	kuningan.kanigoro, Blitar	-8.11792	112.18231	7	
+Makam Mbah Putri Kukusan	Jl.sunan Prapen, Gresik	-7.16922	112.62564	7	
+Makam Mbah Achmad Ali	Jalan Sememi Gang VI, Surabaya	-7.23848	112.63862	7	
+Makam Keramat Mbah Sapu Angin	Jl.sukorejo Keramat, Sidoarjo	-7.42335	112.71531	7	
+Makam Sunan Amangkurat 3	Setono Gedong, Kediri	-7.76772	112.03512	7	
+Makam Kanjeng Djimat	Nganjuk	-7.66020	111.86514	7	
+Makam Gus Mat Bulang Komplek Makam KH. Makhfudz Tohir	Ketok, Tunggalpager, Mojosari, Mojokerto	-7.52281	112.57018	7	
+Makam Islam Dusun Gedongan	Jl. Brigjend Katamso No.1, Sidoarjo	-7.35006	112.76669	7	
+Makam Menak Sopal	Trenggalek	-8.04051	111.70718	7	
+Makam Sentong Lama	Desa Wonorejo,Lawang, Malang	-7.82421	112.68759	7	
+Makam Desa Ampel	Dusun Krajan, Jember	-8.34745	113.54352	7	
+Makam Aulia Jufri Alfaqih	Kediri	-7.73158	112.06020	7	
+Taman Makam Pahlawan Mayjend Sungkono Surabaya	Surabaya	-7.28898	112.70821	7	
+Makam Bago	Jalan Mt Haryono, Tulungagung	-8.06685	111.91544	7	h
+Taman Makam Pahlawan Kusuma Bangsa	Jl. Jendral Ahmad Yani No.29, Lumajang	-8.11796	113.22966	7	
+Makam Al Habib Ahmad bin Umar Al Aydrus	Jl. KH. Asyari, Bondowoso	-7.91322	113.83683	7	
+Makam Nyi Ageng Karang	Karanganyar	-7.60031	110.95363	7	
+Makam Ngrowo	Rejo, Bojonegoro	-7.14614	111.89578	7	
+Makam Gunung Poncol	Unnamed Road, Wonogiri	-7.79459	110.89710	7	
+Taman Makam Polehan ꦠꦩꦤ꧀ꦩꦏꦩ꧀ꦥꦺꦴꦭꦺꦲꦤ꧀	Jl. Puntodewo, Malang Kota	-7.98925	112.64452	7	
+Makam Auliya'illah Sunan Giri Gresik - Jawa Timur	Gresik	-7.17584	112.62400	7	
+Makam R.Nur Rohmat (Sunan Sendang)	Sendang Duwur, Lamongan	-6.89552	112.34676	7	m
+Makam Tebo Selatan	Jalan Tebo Selatan, Malang	-7.98844	112.60357	7	
+Makam Islam Manyar Sabrangan	Jl. Nginden Semolo, Surabaya	-7.29979	112.76962	7	
+Taman Makam Umum Balung Lor	Jalan Ambulu, Jember	-8.28206	113.53951	7	
+Makam mnva holil bangkalan	Jl. HOS. Cokroaminoto, Bangkalan	-7.02901	112.74428	7	m
+Taman Makam Umum Delta Paroloyo	Lingkar Timur SIDOARJO	-7.47370	112.74580	7	
+Makam Keluarga Tan Njoo Ong	Jl. RA. Kartini, Blora	-6.94920	111.41295	7	
+Makam Kuncen Madiun	Madiun	-7.65670	111.51408	7	
+Makam Ronggolawe	Gg. Aryolawe No.433, Tuban	-6.89403	112.06051	7	
+Taman Makam Pahlawan Ngagel Rejo	Ngagel Jaya Selatan St, Surabaya	-7.29198	112.74839	7	
+Pantai Makam Kramat Bancar-Desa Bancar-Kec.bancar,tuban,jatim	Desa Bancar, Tuban	-6.78197	111.77516	7	
+Pantai Makam Kramat Bancar-Desa Bancar-Kec.bancar,tuban,jatim	Desa Bancar, Tuban	-6.78396	111.78294	7	
+Makam Eyang Ratu, Ibunda Patih Gajah Mada	Gunung Ratu Ngimbang Lamongan	-7.11745	112.41877	7	
+Taman Makam Pahlawan Gresik	Jl. Pahlawan No.37-39, Gresik	-7.16027	112.65524	7	
+Makam Umum Mbah Ratu	Jalan Gresik, Surabaya	-7.23507	112.72194	7	
+Mbah Makam Sarah	Sarangmeduro, Jl. Pantura No.3, Rembang	-6.73610	111.66880	7	
+Makam Habib Ali Bafaqih - Negara, Jembrana, Bali	Jalan Kedondong, Jembrana	-8.36904	114.62112	7	
+Makam Islam Siwalankerto Rw 06	Jalan Siwalankerto Selatan, Surabaya	-7.33812	112.73093	7	
+Taman Makam Pahlawan Gajahmada	Jl. Pahlawan No.10 E, Mojokerto	-7.47575	112.43929	7	
+Kantor Pengurus Makam Tembok	Jl Tembok Ps Kuburan No.8, Surabaya	-7.25525	112.72659	7	
+Makam Gunung Bugel	Jl. Raya Lasem, Rembang	-6.71521	111.46001	7	
+Makam Krapyak Bajo Mulyo Juwana	Pati	-6.70704	111.15100	7	
+Makam Habib Ali,gumitir	Jember	-8.24868	113.92689	7	
+Taman Makam Pahlawan	Jalan Sumboro, Jember	-8.16944	113.45160	7	
+Makam Dawung	Malang Kabupaten	-8.15880	112.45799	7	
+Makam Dr.Soetomo	Surabaya	-7.25011	112.73545	7	h
+Makam Warga Tlogojopok	Jl. Gub. Suryo XI No.2, Gresik	-7.15234	112.64455	7	
+Makam Sayyid Mahmud Ibrahim	Dsn. Tirim, Ds. Plososari, Kec. Puri, Mojokerto	-7.56145	112.43179	7	
+Makam Pahlawan Kusuma Bangsa Sampang	Sampang	-7.18840	113.24141	7	
+Makam Buyut Mbah Phang	Jl.Jaksa Agung Suprapto Gg.VI F, Gresik	-7.15918	112.65305	7	
+Makam Jabung Ngeleng Baleasri	Magetan	-7.68246	111.32487	7	
+Taman Makam Pahlawan Pare	pare, Kediri	-7.76246	112.18135	7	
+Makam Desa Tanjungkalang	Jl. Jabon, Nganjuk	-7.71496	112.03691	7	
+Kantor Makam Asem Jajar	Jalan Kalibutuh 158, Surabaya	-7.25117	112.71641	7	
+Makam Sunan Kuning (Masjid Tiban)	Macanbang,Gondang,Tulungagung	-8.08598	111.85033	7	
+Makam Syeh Hisamuddin Bin Sunan Ampel	Deket, Lamongan	-7.11757	112.44217	7	
+Makam Mbah Widjil	Jalan Ketintang Barat, Surabaya	-7.30929	112.72173	7	
+makam mbah kyai kalam	Jl. Bhayangkari, Sidoarjo	-7.54109	112.69080	7	
+Makam Raden Santri Sayid Ali Murtadlo	Jl. Raden Santri, Gresik	-7.15571	112.65618	7	
+Makam Mbah Ki Ageng Ngereng	Makam Mbah Ki Ageng Ngereng, Pati	-6.80670	110.97983	6	
+Coban Makam	Dusun Krajan, Desa Sumber Brantas, Kecamatan Bumiaji, Kota B	-7.80267	112.52370	6	
+Makam Islam Dusun Belahan Wedoro	Jalan Belahan Widoro, Sidoarjo	-7.35266	112.74652	6	m
+makam Mbah Wareng	Pasuruan	-7.72148	113.07462	6	
+Makam Al Ghofilin	Jl. KH. Siddiq IV, Jember	-8.17636	113.69057	6	m
+Makam Kyai Agung Rahwan	Unnamed Road, Sumenep	-7.04450	113.82108	6	
+Makam Syaichona Abdul Adzim	Bangkalan	-7.04056	112.72718	6	
+Taman Makam Pahlawan	Ds. Puri, Pati	-6.74612	111.02313	6	
+Makam Dukuh Menanggal	Surabaya	-7.34376	112.72755	6	
+Makam Mojopitu	Jalan Syeh Jangkung, Pati	-6.75773	111.03240	6	
+Warkop Makam Ngening	Pati	-6.70339	111.13650	6	c
+Makam kembang kunig	Jl. Makam Kembang Kuning, Surabaya	-7.28441	112.72421	6	
+Taman Makam Pahlawan Karanganyar	Makam Pahlawan Beji Bejen Kec. Karanganyar	-7.59812	110.95375	6	
+Makam Sunan Ngerang	Unnamed Road, Juwana	-6.72337	111.16306	6	
+Makam Syekh Karimun	Panyuran Palang, Tuban	-6.89723	112.08412	6	
+Makam Islam Kelurahan Menanggal	Jl. Menanggal VI, Surabaya	-7.33943	112.72681	6	
+Makam Buju' Sara	Bangkalan	-7.04088	112.71792	6	
+Makam Islam Pakis	Surabaya	-7.28963	112.72896	6	
+Makam Maulana Ishaq Lamongan	Lamongan	-6.87161	112.40215	6	
+Makam Aji Gunung Raden Qobul	Jalan Wahid Hasyim, Sampang	-7.18671	113.24339	6	
+Makam Pangeran Benowo	Jalan Benowo Krajan Gang Makam, Surabaya	-7.23639	112.61217	6	
+Makam Islam Desa Rungkut Kidul	Gg. VI, Surabaya	-7.32741	112.76888	6	
+Makam Raden Jakandar	Bangkalan	-7.03360	112.68343	6	
+Makam Ki Gedhe Jiwonolo Pati	Jl. Jiwonolo, Pati	-6.75301	111.03279	6	
+Makam Sunan Drajat Lamongan	Jalan sunan drajat, Lamongan	-6.88533	112.38971	6	
+Makam Sayyid Hasan Madinah Syarif Basyaiban	Jl. Bagessantri No.2A, Sidoarjo	-7.38009	112.70524	6	
+Makam Nyai Ageng Ngerang	Jalan Raya Gabus-Tambakromo 1, Pati	-6.87299	111.04604	6	m
+Makam Mbah Bolong	Gg. Masjid, Jl Ampel No.43, Surabaya	-7.23028	112.74223	6	
+Makam Islam Kejawan Putih Tambak	Jalan, Surabaya	-7.27682	112.80179	6	
+Makam Islam Kauman Jekulo	Kudus	-6.80550	110.91809	6	
+Makam Kh. Moch. Khozin	Jalan Raya Antartika, Sidoarjo	-7.43333	112.73209	6	
+Makam Marmer Tulungagung	081554917900, Tulungagung	-8.16578	111.86056	6	
+Makam Keputih	Jalan Keputih Tegal Gang 3, Sidoarjo	-7.29425	112.80128	6	
+Makam Buyut Sewelas	Jl. Raya Manyar No.84I, Gresik	-7.12449	112.60745	6	
+Makam Mbah Rono Ngarinah	Pati	-6.75897	111.04228	6	
+Makam Para Leluhur Sampoerna	Jl. Banyu Urip Kidul Gg. II, Surabaya	-7.27657	112.72009	6	
+Makam Pahlawan Kyai Asmadi	Jl. Makam Pahlawan, Surabaya	-7.32586	112.79908	6	
+Makam Sungkul	Jl. Ring Road, Sragen	-7.44222	111.03411	6	
+Makam Islam Ngemplak Cemeng Kalang	Jl. Raya Suko, Sidoarjo	-7.44447	112.68244	6	
+Makam Auliya Sunan Geseng	Jalan Brigjen. Katamso, Kediri	-7.82857	112.01675	6	
+Makam Panjang Trowulan	Mojokerto Kabupaten	-7.55544	112.38567	6	
+Makam Islam Jojoran	Makam Islam Jojoran, Jl. Jojoran III, Surabaya	-7.27491	112.76842	6	
+Makam Islam Wonosari	Jalan Wonosari Kidul Daru, Surabaya	-7.29464	112.72629	6	
+Parkir Makam Sunan Ampel	Surabaya	-7.22935	112.74216	6	
+Makam Sunan Bungkul	Taman Bungkul St, Surabaya	-7.29121	112.73994	6	
+Makam Ki Ageng Katong	desa kec, Grobogan	-7.13520	110.86203	6	
+Makam Islam Gunung Anyar Lor Surabaya	Surabaya	-7.33692	112.78059	6	
+Makam Mbah Husain	Gresik	-6.98118	112.45036	6	m
+Makam Keling	Keling, Jalan Gajah Mada 18, Grobogan	-7.10891	110.91209	6	
+Makam Islam Dusun Gamping Kulon	Sidoarjo	-7.41472	112.58900	6	
+Makam Sunan Kalijogo	Senori	-7.00902	111.69971	6	
+Makam Islam Bratang Gede	Jl. Bratang Perintis Raya No.2A, Surabaya	-7.30015	112.75068	6	
+Produsen Batu Nisan Makam Marmer	Jalan Kanigoro 4, Tulungagung	-8.16518	111.85728	6	
+Makam Keluarga Kyai Guru Mintar	Jalan H.M. Noer, Jember	-8.21463	113.72178	6	
+Makam Mbah Muhdlor	Sidoarjo	-7.44809	112.67713	6	
+Makam Islam Kel Kauman	Jl. Kalibrantas, Blitar	-8.08925	112.15707	6	
+Makam Datuk Ibrahim	Jalan Basuki Rahmat, Banyuwangi	-8.19903	114.37495	6	m
+Makam Mbah Rahmat	Jl. Ijen No.32, Sidoarjo	-7.47074	112.70532	6	
+Makam Syeh Jalaluddin Lowo Ijo	Pasuruan	-7.59017	112.77549	6	m
+Masjid makam agung arosbaya	Bangkalan	-6.95551	112.84631	6	m
+Makam Islam Juwingan	Makam Islam Juwingan, Jl. Juwingan, Surabaya	-7.28104	112.75124	6	
+Makam Mbah Drajid	Wot Galih, Yosowilangun, Lumajang	-8.23124	113.31154	6	
+Kebonsari gang sejati makam no 2	jalan kebonsari tengah gang sejati makam, Surabaya	-7.32935	112.71165	6	
+Makam Islam Sumur Welut Rw. I	Jalan Sumur Welut, Indonesia, Surabaya	-7.32538	112.66903	6	
+Makam Islam Desa Karangbong	Jalan Sepani No.11, Gedangan, Sidoarjo	-7.40697	112.71868	6	
+Makam Islam Desa Sukomulyo	Jl. Desa Sukomulyo Jl. Raya Sukomulyo, Gresik	-7.13668	112.61542	6	
+Makam Sunan Bonang	Sebelah Barat Alun-alun Tuban~Jawa Timur	-6.89532	112.06311	6	
+Makam Mbah Kyai Kiromul Abidin	Patran Sonobekel Tanjunganom, Nganjuk	-7.63597	111.97076	6	
+Makam Guru Bangil	Jl. Gurami No.226, Pasuruan	-7.59567	112.78094	6	
+Makam Plaosan Barat	Jl. Plaosan Barat, Malang Kota	-7.93796	112.64823	6	
+Makam Link Kedundung	Mojokerto	-7.46356	112.45712	6	
+Taman Makam Pahlawan Probolinggo	Jalan Arif Rahman Hakim, Probolinggo	-7.75653	113.20583	6	
+Makam Mbah Teguh	Jalan Kapten Dulasim, Gresik	-7.17077	112.65910	6	
+Makam Pendowo	Jl. Raya Tawangsari, Mojokerto Kabupaten	-7.50118	112.51324	6	
+Makam Rangkah	Jl. Sidotopo Kali Selatan No.2, RT.004/RW.12, Surabaya	-7.24121	112.76115	6	
+Makam pekiwen	Jl. K.H. Nawawi, Banyuwangi	-8.36248	114.30623	6	m
+Makam Mbah Nanggullaini	Jalan KH Khamdani 1, Sidoarjo	-7.43200	112.73042	6	
+Makam Islam Taman Pinang	Sidoarjo	-7.45725	112.69861	6	
+Taman Makam Pahlawan Nasional Kesuma Negara Lamongan	Jalan Pahlawan Groyok Tumenggungan Kec. Lamongan	-7.11798	112.40278	6	
+Taman Makam Pahlawan 10 Nopember	Jl. Mayjen Sungkono No.190, Surabaya	-7.28980	112.70838	6	
+Makam Mbah Nanggullaini	Jalan KH Khamdani 1, Sidoarjo	-7.42878	112.72326	6	
+Makam Umum Kelurahan Madyopuro	Jl. Kenongo, Malang Kabupaten	-7.97213	112.67323	6	
+Makam Rewwin	Jl. Rajawali Utara V No.2, Sidoarjo	-7.34513	112.75630	6	
+Makam Wali Banyuwangi	Banyuwangi	-8.26306	114.23405	6	
+Makam Kenteng	Grobogan	-7.17232	110.97643	6	
+Makam sunan geseng,pakah-tuban	Hutan jati, Desa gesing kec semanding tuban, Palang	-6.96451	112.10901	6	
+Makam Mbah Merah Delima	Gresik	-7.18694	112.65318	6	
+Makam Islam Tenggilis Mulya	Jalan Kendangsari, Surabaya	-7.32274	112.75462	6	
+Makam Umum Platuk	Surabaya	-7.22632	112.76569	6	
+Alfamart Makam Peneleh	Jl. Makam Peneleh, Surabaya	-7.25171	112.73916	6	s
+Makam Islam Pagerwojo	Jl. Raya Sugio No.45, Lamongan	-7.11950	112.40083	6	
+Makam Sentono Kragas	Jln. Astono Kragas, Tulungagung	-8.15379	111.88244	6	
+Makam Sayyid Sulaiman Basyaiban	Sidoarjo	-7.49290	112.72782	6	
+Makam Mbah Kyai Kasan Besari	Ponorogo	-7.93095	111.48269	6	m
+Makam Islam Medokan Semampir	Jl. Semolo Waru, Surabaya	-7.30372	112.79945	6	
+Kantor Makam Tionghwa Simokwagean	Jl. Simo Kwagean Kuburan, Surabaya	-7.27428	112.71671	6	
+Makam Mbah Singo Ludro	Jl. Sunan Giri RT 15/RW 19, Gresik	-7.17534	112.63041	6	
+Makam Eyang Surgi Mbah Mendek	Mojokerto	-7.56513	112.58797	6	m
+Taman Makam Pahlawan	Kandang Jati, Probolinggo	-7.76303	113.43457	6	
+Makam Desa Tanggungharjo	Grobogan	-7.04399	110.95856	6	
+Makam Dusun Katerungan	Sidoarjo	-7.41563	112.58235	6	
+Makam Mbah KH. Usman	Tambak Rejo Jombang	-7.52018	112.23709	6	
+Makam Bathoro Katong	Jalan Karto Sardjikun, Setono, Ponorogo	-7.85021	111.49753	6	
+Makam Sayyid Abdullah	Unnamed Road, Mliwang	-6.83233	111.89028	6	
+Makam Dk. Kramat	Surabaya	-7.31096	112.70084	6	
+Makam Habib Alwi al Haddad	Jombang	-7.53994	112.27566	6	
+Makam Islam Dukuh Gajah	Jl. Gajah, Sidoarjo	-7.44583	112.71234	6	
+Makam Cangkring	Jl. Diponegoro, Madiun	-7.63019	111.52654	6	
+Makam Umum Semambung	Sidoarjo	-7.56433	112.76770	6	
+Makam Sultan Hadi Wijaya	Butuh, Jl. Dukuh Butuh, Sragen	-7.45905	110.90009	6	m
+Makam Karang Asem	Lamongan	-7.12618	112.16274	6	
+Makam Mbah Dul	Pasuruan	-7.62538	112.75748	6	
+Makam Desa Kunjang	Kediri Kabupaten	-7.65513	112.15283	6	
+Makam Platuk Lama	Jl. Platuk, RT.004/RW.02, Surabaya	-7.23367	112.76251	6	
+Makam Pegirian Majannatul Arob	Surabaya	-7.22785	112.74902	6	
+Makam Mbah Abdullah Fattah	Karanganyar	-7.54705	110.97121	6	
+Makam Islam Rungkut Lor	Jl. Raya Kalirungkut No.11, Surabaya	-7.32720	112.76873	6	
+Makam Desa Siwalanpanji	Sidoarjo	-7.43336	112.73224	6	
+Makam Mbah Batu	Bumiaji, Batu	-7.87381	112.52958	6	
+Makam Karanglo	Blitar	-8.10587	112.17343	6	
+Makam Karanglo	Blitar	-8.10825	112.17297	6	
+Makam Semaji	Sidoarjo	-7.39988	112.59378	6	
+Makam Syeikh Abdurrohman Mbah Jurit	Jl. Sunan Giri XIII, Gresik	-7.17520	112.63320	6	
+Makam Campursari	Banyuwangi	-8.44961	114.16428	6	
+Makam Islam Kelurahan Kebonsari	Gg. Kebonsari Kota, Sidoarjo	-7.46157	112.71910	6	
+Makam Ds.Jerukwangi Kec.Kandangan Kab.Kediri	Jombang	-7.72698	112.27852	6	
+Makam Mbah Mangundikoro	Jl. Kartini, Nganjuk	-7.60069	111.90106	6	
+Taman Makam Pahlawan	Jalan Pahlawan, Tulungagung	-8.04456	111.91039	6	
+Makam Warga Semen Gresik Kembangan	Gresik	-7.16304	112.61276	6	
+Makam Untung Surapati Pasuruan	Pasuruan	-7.65790	112.88799	6	
+Taman Makam Pahlawan	Jember	-8.27006	113.64668	6	
+Makam Mbah Raden	Pasuruan	-7.59594	112.80651	6	
+Makam Syeh Jamaluddin	Lamongan	-7.16171	112.32593	6	
+Makam Mbah Wali Punjul	Jatirogo	-6.83259	111.67436	6	
+Makam Raden Gagar Manik Tundung Musuh	Unnamed Road, Tuban	-6.89604	112.10471	6	
+Makam Klotok	Klotok, Kediri	-7.81936	111.97678	6	
+Taman Makam Pahlawan Situbondo	Jalan Pemuda, Krajan Mimbaan, Mimbaan, Situbondo	-7.71287	114.01369	6	
+Makam Sunan Pojok	Blora	-6.96995	111.41278	6	
+Makam Islam Kel Polowijen	Jl. Polowijen II, Malang Kota	-7.92855	112.64394	6	
+Jual Kijing / Makam Marmer	Jalan Kanigoro 35, Tulungagung	-8.16664	111.85384	6	
+Makam Agung Sengon	Jombang	-7.55613	112.21903	6	
+Makam Wonocolo	Jalan Wonocolo Gang V, Surabaya	-7.34727	112.69461	6	
+Makam KH Bisri Syansuri	Jl. KH. Bisri Syansuri No.41 D, Jombang	-7.53319	112.21809	6	m
+Makam Islam Alang Alang	Jl. Nusa Indah No.20, Sidoarjo	-7.35704	112.73838	6	
+taman makam pahlawan	Jl. Raya Menganti No.81, Gresik	-7.29459	112.59437	6	
+Makam Bujuk Macan Laut	Jl. Ikan Tengiri, Probolinggo	-7.73950	113.21746	6	
+Makam Pangeran Sedo Laut	Kutoharjo Barat Masjid Agung, Rembang	-6.70590	111.34798	6	
+Makam Islam Tubanan Tandes	Surabaya	-7.27517	112.68339	6	
+Makam Tajug	Ponorogo	-7.86765	111.50256	6	
+Makam Bangunsari Ponorogo	Ponorogo	-7.86757	111.48277	6	
+Taman Makam Pahlawan	Jalan Raya Panglegur, Pamekasan	-7.18612	113.47801	6	
+Makam Wali Bali 7 (Pitu)	Jalan Katulampo Loloan Tim. Kec. Jembrana	-8.36878	114.62321	6	
+Makam Islam RW X Manukan Kulon	Surabaya	-7.25847	112.66579	6	
+Makam Joho	Nganjuk	-7.71169	111.79015	6	
+Makam Umum Desa Gadungan	Jl. Diponegoro No.12, Kediri Kabupaten	-7.79306	112.21007	6	
+Makam Mbah Sari	Kayen	-6.85537	110.98001	6	
+Makam Kristen Kunden	Jl. RA. Kartini, Blora	-6.96148	111.41344	6	
+Makam Kalongan	Grobogan	-7.11138	110.91354	6	
+Makam Sayyid Yunus Bin Sulaiman Al Jailani Al Hasani	Jl. DR. Cipto, Malang Kabupaten	-7.85531	112.69131	5	
+Makam Syeikh Abdul Adhim	Jl. KH Ahmad Dahlan No.16, Tulungagung	-8.05636	111.89631	5	m
+Makam Ngemplak Mipitan	Jl. Agung Timur, Surakarta	-7.54931	110.85739	5	
+Jabal Kanil ( Makam Syeh Maulana Maghribi )	Karanganyar	-7.66690	111.08531	5	
+Makam Islam Desa Rungkut Kidul	Jalan Rungkut Kidul Pesantren, Indonesia, Surabaya	-7.33123	112.76858	5	
+Makam Kanjeng Jimat	Trenggalek	-8.05548	111.74660	5	
+Makam Islam Gunung Anyar Kidul RW iii	No., Jl. Amir Machmud No.1B, Surabaya	-7.34006	112.77802	5	
+Makam TNI AL Sedati Juanda Sidoarjo	Sidoarjo	-7.38917	112.80592	5	
+Makam Taman	Jl. Tempursari, Madiun	-7.64027	111.52280	5	
+Taman Makam Pahlawan	Jalan Pahlawan, Indonesia, Pasuruan	-7.65215	112.90883	5	
+Makam Raden Aryo Bebangah	Jl. Singojoyo IV No.23, Sidoarjo	-7.36901	112.71564	5	
+Makam Patih Barat Ketigo	Tuban	-6.92205	112.05795	5	
+Jual Kijing / Makam Marmer	Jalan Kanigoro 35, Tulungagung	-8.14553	111.88682	5	
+Makam Ki Ageng Brondong	Surabaya	-7.23290	112.74514	5	
+Makam Siwalankerto	Surabaya	-7.33961	112.72269	5	
+Makam Samaan	Jl. Lembang No.42, Malang Kota	-7.96596	112.63106	5	
+Taman Makam Pahlawan Ronggolawe	Jl. Pahlawan No.19, Tuban	-6.90385	112.06915	5	
+Makam Bibis	Jl. Soroito No.20, Ponorogo	-7.87277	111.47047	5	
+Makam Islam Desa Wedoro	Jalan Kolonel Sugiono, Surabaya	-7.35050	112.74960	5	
+Makam Islam Gebang Lor	Jl. Gebang Lor No.5-12, Surabaya	-7.28000	112.79003	5	
+Makam Trophy Piala Vandel Prasasti	Jalan Kanigoro 40, Tulungagung	-8.14867	111.88348	5	
+Makam Sunan Bejagung Kidul	Tuban	-6.91819	112.05921	5	
+Makam Islam Simo	Jl. Simo Kwagean, Surabaya	-7.27113	112.71649	5	
+Makam Habib Ahmad Assegaf	Blitar	-8.13418	112.15052	5	
+Makam Umum Wungu	Jalan Raya Kare, Madiun	-7.69114	111.63084	5	
+Makam Raden Santri Raja Pendita Wunut	Jl. Raden Santri, Gresik	-7.15641	112.65684	5	
+Makam Mbah Karampung R. Talangpatih	Jl. Mayjend Sungkono, Gresik	-7.17345	112.62545	5	
+Makam sunan	Pati	-6.74492	111.04590	5	
+Makam Tanah Merah Umum	Jl. Tanah Merah No.5, Surabaya	-7.22690	112.76997	5	
+Makam Mertosari	Jl. Nasional, Sukoharjo	-7.60495	110.86462	5	
+Taman Makam Pahlawan	Jember	-8.27310	113.64474	5	
+Makam Syech Subakir	Tuban	-6.77330	111.93493	5	
+Makam Keramat Mbah Demang Pramono	Dsn semambung, RT: 18 RW: 07 DS, Sidoarjo	-7.39226	112.64925	5	m
+Makam Pak Kamilun Mukhtadin PMII Kota Malang	Malang Kota	-7.98830	112.62405	5	m
+Khusus Makam Islam Wonocolo SBY	Jl. Jemur Wonosari Gg. Lebar Jl. Jemur Wonosari, Surabaya	-7.31744	112.73802	5	
+Makam Islam Bibis Karah	Jalan Karah V, Surabaya	-7.31036	112.71349	5	
+Makam Islam Desa Kepatihan	Jalan Desa, Sidoarjo	-7.48640	112.65988	5	
+Makam Keramat Mbah Sapu Jagad	Gresik	-7.26837	112.57655	5	
+Makam Islam Lawang Ketindan	Krajan, Malang Kabupaten	-7.83147	112.68560	5	
+Makam Islam Krian	Jalan Imam Bonjol, Sidoarjo	-7.41110	112.57738	5	
+Makam Desa Turus	Kediri Kabupaten	-7.75446	112.03920	5	
+Makam Sukarno Proklamator RI	Blitar	-8.08778	112.17525	5	
+Makam Islam Kemendung	Jalan, Sidoarjo	-7.37702	112.64951	5	
+Makam Desa Cemandi	Sidoarjo	-7.39451	112.78135	5	
+Makam Kel Sonokwijenan	Jalan Darmo Baru Barat XII, Surabaya	-7.27756	112.69762	5	
+Makam Ki Demung Plakaran	Plakaran Timur Plakaran Arosbaya, Bangkalan	-6.95325	112.84641	5	
+Makam Desa Ngaban	Jl Raya Ngaban, Sidoarjo	-7.49870	112.68916	5	
+Makam Bangah Barat	Sidoarjo	-7.36870	112.71558	5	
+Makam Sunan Cendana	Bangkalan	-7.15872	112.85488	5	
+Kios Makam Bung Karno	Jl Ir Sukarno, Blitar	-8.10000	112.14999	5	
+Makam Mbah Demang Jebres	Jalan Panggung Rejo, Surakarta	-7.55387	110.85642	5	
+Kijing makam marmer granit murah	Jln. Raya Popoh Ds. Gamping kec. Campurdarat kab. Tulungagun	-8.18266	111.84003	5	
+Makam Desa Pepelegi	Jl. Kenongosari &, Jl. Jatisari, Sidoarjo	-7.36463	112.71982	5	
+Makam Telogo Pojok Gresik	Gresik	-7.17144	112.65369	5	
+Makam Dukuh Karang	Area Sawah, Sragen	-7.35669	110.88564	5	
+Makam Sayyid Al Baqir	Geluran, Sidoarjo	-7.36313	112.69555	5	
+Makam Taman-Sepanjang	Jalan Raya Taman, Sidoarjo	-7.35057	112.70081	5	
+Makam Panjang Losari	Mojokerto Kabupaten	-7.45243	112.42965	5	
+Makam Kanjeng Sepuh	Jl. Kanjeng Sepuh No.#5, Gresik	-6.98973	112.56364	5	
+Makam Desa Kepatihan Jombang	I, Jl. WR. Supratman, Jombang	-7.54756	112.23307	5	
+Makam Joko Tingkir	dusun dukoh desa pringgobogo, Lamongan	-6.98143	112.30224	5	
+Makam Pule Honggosoco	Kudus	-6.77786	110.89860	5	
+Makam Mbah Djaelani	Jalan Pesarehan Mbah Djaelani, Sidoarjo	-7.46292	112.63356	5	
+Makam Putri Cempo Gresik	Gresik	-7.17528	112.64117	5	
+Makam Islam Ketintang Barat	Jl. Ketintang Brt, Surabaya	-7.31124	112.72137	5	
+Makam mergan	Jl. Mergan Keramat, Malang Kota	-7.98552	112.61255	5	
+makam samaan malang	Jl. Candikusuma No.11, Malang Kota	-7.95951	112.62749	5	
+Makam Anjir	Jalan Simpang Palengaan, Robatal	-7.03381	113.38918	5	
+Makam Desa Pranggang	Jl. Pare-Wates, Kediri Kabupaten	-7.84811	112.17335	5	
+Makam Islam Gendot	Jl. Makam Gendot, RT.02 RW10, Kudus	-6.82420	110.87269	5	m
+Makam Polaman Blora	Blora	-6.94452	111.41258	5	
+Makam Islam Dusun Bedrek Siwalan Panji	Jalan KH Ahmad Khozin, Sidoarjo	-7.43562	112.73316	5	
+Makam Sayyid Bujuk Biro dan Bujuk Sulaiman	Sampang	-7.07157	113.12450	5	m
+Makam Syech Ahmad Kholil	Tuban	-6.79419	111.97857	5	
+Taman Makam Pahlawan	Jalan Diponegoro, Bondowoso	-7.90576	113.80798	5	
+Makam Desa Tawangharjo	Pati	-6.70758	111.08741	5	
+Makam Keramat Sawo	Tuban	-6.82971	112.00751	5	
+Makam Sendang Duwur	Paciran, Lamongan	-6.99525	112.39950	5	
+Makam Laksamana Cheng Ho	Jalan Demak, Surabaya	-7.23732	112.72238	5	
+Makam Sunan Giri	Torjun, Sampang	-7.20000	113.23299	5	
+Jono Cafe Makam Syekh Jangkung	Jl. Kiageng, Pati	-6.90048	110.98032	5	c
+Makam Gedong Trenggalek	Jl. Kapiten Pattimura No.10, Trenggalek	-8.04595	111.70741	5	
+Makam Islam Desa Bluru Kidul	Sidoarjo	-7.44460	112.72536	5	
+Makam Mbah Wali H. Amin	Pasuruan	-7.69976	112.97347	5	m
+Taman Makam Pahlawan Panddan 1	Jalan Raya Bangil-Pandaan, Pasuruan	-7.64991	112.70356	5	
+Krematorium Dan Makam Wire	Jl Pahlawan, Tuban	-6.90806	112.07764	5	
+Makam Santren	Trenggalek	-8.05196	111.73463	5	
+Makam Santren	Trenggalek	-8.04869	111.72730	5	
+Makam Islam	Jl. Rangkah VII No.29, RW.01, Surabaya	-7.24510	112.76498	5	
+Makam Pahlawan	Karanganyar	-7.60241	110.93988	5	
+Makam Nyai Ageng Ngerang	Jalan Raya Gabus-pati	-6.88862	111.04691	5	m
+Taman Makam Pahlawan Mayjen	Jl. Mayjend Sungkono, Surabaya	-7.29247	112.72969	5	
+Makam family Desa Wonokasian	Sidoarjo	-7.42855	112.65648	5	
+Makam Ki Ageng Jalalain	Kedaton, Grobogan	-7.06886	110.85802	5	m
+Taman Makam Pahlawan Kepanjen	Jl. Ahmad Yani, Malang	-8.11892	112.57343	5	
+Makam Muslim Kelurahan Arjosari	Jl. Tlk. Pelabuhan Ratu, Malang Kota	-7.92854	112.65424	5	
+Makam Bupati Juwana	Makam Bupati Juana, Jl. Mangkudipuro	-6.71529	111.13977	5	
+Makam Islam Proyogati	Leran Wetan, Palang, Tuban	-6.92553	112.15129	5	
+Makam Mbah Soro	Desa Pegandan,Margorejo,Pati	-6.76711	111.00011	5	
+Makam Sawahan	Jombang	-7.55643	112.30300	5	
+Makam KH Hamid Pasuruan	Pasuruan	-7.65633	112.92648	5	
+Makam Islam Kelurahan Bebekan	Jalan Raya, Sidoarjo	-7.34544	112.69962	5	
+Makam Tumenggung Kopek Pakuncen Patianrowo	Nganjuk	-7.55066	112.11495	5	m
+Makam Desa Tambakrejo	Jombang	-7.52129	112.23605	5	
+Makam Kh. Muh. Muin Abalfaqir	dk.posono klakahkasihan gembong, Pati	-6.70927	110.94745	5	
+Makam Nglano	RT.4/RW.2, Karanganyar	-7.57125	110.92915	5	m
+Makam Desa Lestari	Nganjuk	-7.58150	112.11211	5	
+Makam Umum Desa Sengguruh	Jalan Raya, Malang Kabupaten	-8.16865	112.55001	5	
+Taman Makam Bahagia	Jl. Raya Gondangleci, Malang Kabupaten	-8.16618	112.64175	5	
+Makam Syeikh Maulana Ishaq	Jombang	-7.51957	112.23073	5	
+Makam Syech Maghribi	Karanganyar	-7.66701	111.08562	5	
+Makam Islam Simo Kalangan	Jl. Simo Kalangan Barat Toll I No.160, Surabaya	-7.26817	112.70860	5	
+Makam Ki Merto Yudho	Jl. Ade Irma Suryani No.42, Bojonegoro	-7.15650	111.87925	5	
+Makam Mbah Pringgoloyo	Ponorogo	-7.89021	111.40922	5	
+Makam Umum Desa Jombatan	Jalan Dokter Setiabudi, Jombang	-7.55199	112.23194	5	
+Makam Mbah Ageng Jabung	Jl. Jatirejo - Jabung, Mojokerto Kabupaten	-7.61494	112.41448	5	
+Makam Kristen Arimatea	Jl. Sunan Kalijaga, Pati	-6.74083	111.03617	5	
+Kantor Makam Kalianak	Surabaya	-7.23924	112.72515	5	
+Makam Islam Desa Manyar	Lamongan	-7.06319	112.24939	5	
+Makam Sidomulyo	Mojokerto Kabupaten	-7.53506	112.38003	5	
+Bintang Makam Marmer	jalan raya popoh, Tulungagung	-8.17351	111.83869	5	
+Makam Ungup 2 Asabri	Jl. Kh. Wahid Hasyim, Probolinggo	-7.76010	113.20864	5	
+Makam Kyai Ibrahim	Jl. Siwalankerto, Surabaya	-7.33708	112.72965	5	
+Makam Keluarga Tjondronegoro	Jalan Dr. Sutomo - Sidoarjo, Indonesia	-7.44440	112.71716	5	
+Makam Keluarga H. Abdul Hamid M	Jalan Raya Malang - Batu, Areng-Areng - Junrejo	-7.90687	112.57835	5	
+Makam Bathoro Katong	Ponorogo	-7.85106	111.49632	5	
+Taman Makam Pahlawan Bunga Bangsa	Pacitan	-8.19544	111.10017	5	
+Makam Dusun Wirun	Surakarta	-7.60408	110.85980	5	
+Makam Kucure	Pacitan	-8.21314	111.08115	5	
+Mburi Makam	Jalan Cianjur (Belakang TMP, depan Perkumpulan Kematian Eko , Malang	-7.95851	112.62208	5	f
+Makam Auliya' Tambak Ngadi Mojo Kediri	Tambak Ngadi Mojo Kab.Kediri	-7.85119	112.02940	5	
+Taman Makam Pahlawan	Jl. Mayjen Sungkono, Surabaya	-7.28940	112.70966	5	
+Makam Dukuh Mlaten	Jl. Raya Surabaya - Malang, Pasuruan	-7.57302	112.69073	5	
+Makam Adipati Pragola Pati II	Pati	-6.72528	111.02102	5	
+Makam Islam Kendangsari	Jl. Raya Tenggilis, Surabaya	-7.32355	112.75362	5	
+Makam Adipati Condro Negoro	Jl. Taman Makam Pahlawan, Pati	-6.74605	111.02470	5	
+Taman Makam Pahlawan Kusuma Bangsa Wonogiri	Jl. Melati I, Wonogiri	-7.81207	110.93155	5	
+Makam Islam Petis Benem	jl. kawisto windu, Gresik	-7.14602	112.52155	5	
+Kijing Makam Papan Nama Prasasti Marmer Granit	Alamat : jln. raya popoh gamping campurdarat kab. tulungagun	-8.18266	111.84003	5	
+Makam Pangeran Syarif Arosbaya	Jalan Rongkemasan, Bangkalan	-6.94515	112.83741	5	
+Makam Bambe	Jl. Bambe Dukuh Menanggal III No.19, Sidoarjo	-7.34132	112.71581	5	
+Makam Sidorekso	Gg. Pesarean, Tuban	-6.89226	112.04739	5	
+Taman Makam Pahlawan Puger	Jl. Ketut Adi Sanyoto, Jember	-8.36940	113.47245	5	
+Kantor Makam Putat Gede	Surabaya	-7.27805	112.71906	5	
+Makam Kutobedah	Bandulan, Malang	-7.98129	112.60795	5	
+Makam Kwangsan Barat	Jl. Malik Ibrahim, RT.06/RW.3, Sidoarjo	-7.40112	112.75588	5	
+Makam Umum Kebalenan	Jl. Tunggul Ametung, Banyuwangi	-8.23397	114.35655	5	
+Makam Islam Kedungcangkring	Jl. Kedungcangkring No.18, Sidoarjo	-7.54941	112.71550	5	
+Makam Pangeran Sumendhe	Pertokoan Raya Jimbun (PRJ) Blok .A-8, JL. Raya Kandat, No. , Kediri Kota	-7.81695	112.01170	5	m
+Makam Islam Wadungasri Dalam	Jl. Wadung Asri I, Sidoarjo	-7.34256	112.76514	5	
+Makam Islam Kelurahan Bulak Surabaya	Surabaya	-7.23103	112.78552	5	
+Makam Moedjair	Jalan Raya, Blitar	-8.11109	112.19322	5	
+Makam Mbah Kharomah	Surabaya	-7.33740	112.74310	5	
+Masjid makam KH ABDULLOH FAQIH	Banyuwangi	-8.27467	114.24674	5	
+Makam Syaichonah Cholil Bangkalan	Batangan	-7.04016	112.86923	5	
+Makam Mbah Buyut Srambi "Sayyid Abdullah"	Tengger Wetan 1, Kerek	-6.92316	111.85023	5	
+Makam Islam Cagak Agung	Gresik	-7.22337	112.56110	5	
+Makam R.B Aryo damar	Jl. Adil, Pati	-6.87499	111.00354	5	
+Makam Islam RW.01	Jl. Kwadengan Bar. No.01, Sidoarjo	-7.45342	112.70918	5	
+Makam KANJENG SUNAN GIRI	Surabaya	-7.26414	112.67719	5	
+Makam Kyai Haji Muhtadi	Desa Katimoho Kecamatan Kedamean Kabupaten Gresik	-7.30948	112.55461	5	
+Makam Ki Ageng Balak	Sukoharjo	-7.67463	110.88921	5	
+Makam Sunan Gresik	Jalan Raden Santri, Gresik	-7.15531	112.65625	5	
+Makam Syekh Maulana Ismail Al-Idrissi	Tuban	-6.80662	111.88995	5	
+Makam Islam	Jalan Raya Ngemplak, Indonesia, Gresik	-7.16297	112.63128	5	
+Makam Islam Sumur Songo	Gang no 16, Jl. Jaksa Agung Suprapto No.6, Gresik	-7.16442	112.65226	5	
+Makam Syeh Maulana Iskhak Al Maghribi	Tuban	-6.91310	112.06638	5	
+WA 0812-3014-4751 Makam Marmer Tulungagung	Jalan Kanigoro 4, Tulungagung	-8.16147	111.86010	5	
+Taman Makam Pahlawan	Jl. Pahlawan, Ponorogo	-7.86656	111.47154	5	
+Makam Islam Karah	Jl. Karah Agung I No.12, Surabaya	-7.31172	112.71709	5	
+Makam Keramat Kediren	Banjarworo	-6.96430	111.72087	5	
+Makam Islam Purutrejo II	Jl. Dokter Wahidin Sudiro Husodo, Pasuruan	-7.65729	112.90093	5	
+Makam Islam Terusan	Jl. Raya Sidoharjo, Mojokerto Kabupaten	-7.45645	112.43065	5	
+Makam Islam Gumuk	Jl. Kramat Langon, Gresik	-7.16549	112.65714	5	
+Makam Kh.Hasan Besari Badas	Kediri Kabupaten	-7.73466	112.17762	5	
+Makam Juwet Kel. Kartoharjo	Nganjuk	-7.60793	111.89538	5	
+Makam Desa Menunggal	Jl. Raya Menunggal No.141, Gresik	-7.35301	112.54464	5	
+Taman Makam Pahlawan Kecamatan Benjeng	Jalan Raya Purworejo, Gresik	-7.21362	112.50439	5	
+Makam Belanda DI Ngawi 1885	Jalan Monginsidi, Ngawi	-7.39709	111.45119	5	
+Makam Sayyid Yusuf Bin Yusuf	Pasuruan	-7.65419	113.00808	5	
+Makam Ki Mageti	Jalan Basuki Rahmat, Magetan	-7.65536	111.32911	5	
+Makam Sentono Dowo	Blitar	-8.00820	112.21163	5	
+Makam Kebangsaan Wonorejo	Makam Wonorejo, Situbondo	-7.92085	114.39674	5	
+Makam Sebanen	Jember	-8.23185	113.35386	5	
+Makam Mbah Sholeh Dan Ummat Islam	Jl. Mbah Sholeh No.88, Sidoarjo	-7.42503	112.74163	5	
+Makam Citraharmoni	Sidoarjo	-7.38345	112.63998	5	
+Makam Kalanganyar	Sidoarjo	-7.40174	112.78902	5	
+Makam K.H. Abdurrahman Wachid (Gus Dur) Tebuireng	Tebuireng, Jombang	-7.59825	112.23601	5	
+Makam Gayungan	Jl. Gayungan I No.5, Surabaya	-7.33786	112.72783	5	
+Makam Sekebo	Jalan Raya Pulung-Sugihan	-7.86043	111.61979	5	
+Makam Mbah Batu	Jl. Masjid, Batu	-7.85622	112.53528	5	
+makam banyulegi	Pasuruan	-7.60144	112.74033	5	
+Makam Desa Winong	Pati	-6.73438	111.02425	5	
+Makam Islam Ngarus	Jl. Tentara Pelajar No.50, Pati	-6.74892	111.03327	5	
+Taman Makam Robyong	Malang Kabupaten	-7.94865	112.72646	5	
+Pabrik Kijing Makam Prasasti Papan Nama Plakat Marmer Granit	Jln.raya popoh campurdarat kab. Tulungagung - jawa timur	-8.16444	111.85394	5	
+Taman Makam Umum Ngadi	Kediri Kabupaten	-7.95935	111.92566	5	
+Makam Desa Sobontoro	Tulungagung	-8.07759	111.89494	5	
+Makam Marsinah	Nganjuk	-7.59790	111.97175	5	
+Makam Dusun Ngantru Desa Ngawi	Jl. Bojonegoro - Ngawi	-7.38880	111.46667	5	
+Makam Ki Ageng Panohan	Rembang	-6.81652	111.43819	5	m
+Makam Islam Boto Putih Tenggilis Mejoyo	Jl. Raya Tenggilis Mejoyo, Surabaya	-7.31552	112.76463	5	
+Makam Mbah Serebon	Sidoarjo	-7.41547	112.67270	5	
+Makam Mbah Santren Dan Habib Burhan	Sedan	-6.70878	111.37427	5	
+Makam Agung Arosbaya Pangeran Pragalbo	Bangkalan	-6.95614	112.84761	5	
+Makam Mbah Ngaliman Nganjuk	Nganjuk	-7.76959	111.76395	5	
+Makam Islam Ngelom Selatan	Tawang Sari Gg. I, Sidoarjo	-7.34866	112.69072	5	
+Makam Patih Batik Madrim	Krajan, RT.09/RW.01, Sukolilo	-6.93690	110.89509	5	
+Makam Islam Rawa 05	Jl. Brigjend Katamso, Sidoarjo	-7.35101	112.73563	5	
+Makam Driyorejo Nguntoronadi	Jl. Uteran-Goranggareng No.16, Magetan	-7.70120	111.43375	5	
+Makam Desa Wajak Lor	Jl. Raya Wajak Lor Tulunngagung, Tulungagung	-8.10432	111.91256	5	
+TPU Makam Islam Tembok Gede	Jalan Karang Tembok - Bubutan, Surabaya	-7.22510	112.74736	5	
+Makam Mbah Santri	Unnamed Road, Gresik	-7.15180	112.49163	5	
+Makam Raja Joyoboyo	Jalan Pamenang, Kediri Kabupaten	-7.77776	112.08284	5	
+Makam Umum Candi Adan Adan	Dusun Candi, Desa, Kediri Kabupaten	-7.76963	112.11771	5	
+Makam Pangeran Sukowati	Kranggan Tanon, Pekanbaru	-7.38769	110.97284	5	
+Taman makam pahlawan	Probolinggo	-7.75394	113.19279	5	
+Makam Umum Gumelar Lor	Jember	-8.24988	113.55804	5	
+Makam Mbah Suro Sentono	Kayen	-6.87431	110.98192	5	
+Makam Kristen	Jl. Jaksa Agung Suprapto, Gresik	-7.16202	112.64864	5	
+Makam Bujuk Ishaq	Pamekasan	-7.10854	113.47237	5	
+Makam Islam Kedamean	Gresik	-7.32711	112.56074	5	
+Makam Simbah Roto Ridwan	Boto , Jaken , Pati	-6.80949	111.19632	5	m
+Taman Makam Pahlawan Ambulu	Jember	-8.34953	113.61291	5	m
+Makam Desa Tondokerto	Jakenan	-6.76923	111.13039	5	
+Makam Sayyid Ahmad bin Abdurrahman	Buduran, Sidoarjo	-7.42206	112.72234	5	
+Makam K.H. Abdurrahman Wachid (Gus Dur) Tebuireng	Tebuireng, Jombang	-7.60850	112.23369	5	
+Makam Jabang Bayi Mbok Loro Siyo	Jalan Pati-Gabus	-6.76091	111.05010	5	
+Makam Desa Pucangan	Ngawi	-7.49175	111.21951	5	
+Makam Cinde Amoh	Ngawi	-7.45900	111.61571	5	
+Makam Islam Karanganom Kulon	Lamongan Regency	-7.05033	112.42570	5	m
+Makam Tumenggung	Jl. Mayjen Bambang Yuwono No.27, Sidoarjo	-7.41588	112.50170	5	m
+Makam Buyut Poncowati	Jalan H.Panembahan Didik, Kudus	-6.80818	110.88327	5	
+Suketteki Coffee & Food Barat Makam Sunan Drajat	Drajat Paciran Lamongam, Lamongan	-6.88482	112.38846	5	
+Makam Gotong Royong	Jl. Sidokerto, Pati	-6.73460	111.02468	5	
+Makam Islam Bogangin	Surabaya	-7.32689	112.70824	5	
+Makam Mbah Raden Sunaryo	Koperasi Bmt Nurul Jannah, komplek Jl. Jenderal Ahmad Yani, Gresik	-7.15848	112.64250	5	
+Makam Umum Graha Bunder Asri	Gresik	-7.17805	112.60886	5	
+Makam Islam Desa Roomo	Jl. Raya Roomo No.387, Gresik	-7.14250	112.62379	5	
+Makam Kembar	Jl. Pramuka, Kudus	-6.81170	110.85206	5	
+Makam Mulyorejo	Jl. Mulyorejo Selatan, Surabaya	-7.26922	112.77657	5	
+Makam Ekoproyo	Jl. Ekoproyo, Mojokerto Kabupaten	-7.45612	112.42976	5	
+Makam Ahli Waris Dinoyo	Dinoyo Baru, Surabaya	-7.28251	112.74558	5	
+Makam Islam RW VIII	Jl. Karangrejo VI No.8, Surabaya	-7.30307	112.73035	5	
+Makam Turus Gede	Jl. Rembang - Blora	-6.74971	111.36505	5	
+Makam KH Abu Amar Chotib	Pasuruan	-7.74875	112.90397	5	
+Makam Umum Desa Bangorejo	Banyuwangi	-8.46401	114.17388	5	
+Taman Makam Pahlawan Kusuma Bangsa	Jalan Veteran, Jombang	-7.54449	112.23134	5	
+Makam Cina Sukorejo	Jalan Makam Cina, Surabaya	-7.24114	112.70074	5	
+Makam Umum Bagong	Jl. A.Yani Gg. Wijayakusuma No.7, Trenggalek	-8.04100	111.70761	5	
+Makam Desa Sekapuk	Desa Sekapuk, Kec. Ujungpangkah, Gresik	-6.95077	112.50197	5	
+Makam Islam RW 7 Pulo Wonokromo	Jl. Pulo Wonokromo, Surabaya	-7.30156	112.73353	5	
+Makam Mbah Pungkur	Unnamed Road, Blora	-7.00411	111.31155	5	
+Makam Islam Celep Selatan	Jl. Kahuripan No.3, Sidoarjo	-7.46462	112.71933	5	
+Makam Islam Dusun Legupit	Pasuruan	-7.58494	112.69057	5	
+Gapura Makam Mbah Sanusi	Jl. Kauman, Jombang	-7.40683	112.26206	5	m
+Makam Mbah Jambul	Jalan Raya, Gresik	-7.18460	112.60944	5	
+Makam Mbah Bayi	Jalan Letnan Jenderal S.Parman Jl. MT Haryono Gg. V, Ponorogo	-7.84908	111.46249	5	
+Makam	Rembang	-6.70334	111.44375	5	
+Makam Kyai Rante	Jalan Kembang Joyo, Pati	-6.75250	111.05061	5	
+Makam Raden Ayu Mlati	Kudus	-6.81448	110.85528	5	
+Makam Mbah Aris Kerto Leksono	Jl. Raya Pamotan, Malang Kabupaten	-8.20320	112.73915	5	

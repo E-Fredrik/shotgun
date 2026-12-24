@@ -1,0 +1,8 @@
+Myrra Residence	Jl. Vinolia I, Malang	-7.93619	112.61054	9	
+MyRepublic Madiun	Jl. Panglima Sudirman No.208, Madiun Kota	-7.63033	111.51965	8	
+MyRepublic Banyuwangi	Jl. Panglima Besar Sudirman No.83, RT.1, Banyuwangi	-8.21443	114.37078	8	
+MYRRA Residence	Jl Bunga Vinolia Lowokwaru, Malang	-7.93512	112.61291	8	
+MYRRA Residence	Jalan Bunga Vinolia Lowokwaru, Malang	-7.91933	112.61703	7	
+Wifi Myrepublic Malang	Jl. Sunandar Priyo Sudarmo No.Kav 7, Malang Kota	-7.95566	112.64460	7	
+Myrepublic Malang Raya	Jalan Jenderal Basuki Rahmat 40, Malang	-7.97792	112.62949	6	
+Myrepublic Jember	Jalan Gajah Mada 7, Jember	-8.16743	113.68985	6	

@@ -1,0 +1,21 @@
+MDC Musik	BG Junction Mall, Jl. Bubutan No.1-7 Lantai L1 unit B66, Surabaya	-7.25580	112.73355	9	
+MDC Fried Chicken n Resto Pare	Jalan HOS Cokroaminoto 25, Kediri Kabupaten	-7.76032	112.19798	9	
+MDC Group Polim	Jl. Panglima Polim No.63, RT.3/RW.01, Bojonegoro	-7.16532	111.87729	9	
+GKPB MDC Krian	Citra harmoni, Surabaya	-7.26511	112.75645	8	m
+GKPB MDC Malang	Jalan Halmahera 15, Malang	-7.99560	112.62756	8	m
+MDcom Bangil	Pasuruan	-7.60274	112.79028	8	c
+MDC Dental Care	Ruko Villa Podo rukun No.6, Batu	-7.91648	112.56709	8	h
+MDC Resto N Fried Chicken Pare	Jalan Ahmad Yani 25A, Kediri	-7.76661	112.19711	8	f
+MDC Surabaya	Surabaya	-7.28620	112.69788	7	m
+Gereja Kristen Perjanjian Baru MDC Jombang	Jl. Merdeka 133E Jombang, Jombang Kota	-7.53845	112.23879	7	m
+MDC Junior High School	Diamond Hill DH 111, Surabaya	-7.28088	112.64669	7	
+MDC Junior High School	Diamond Hill DH 111, Surabaya	-7.28041	112.64368	7	
+GKPB MDC Manukan	Ruko Niaga, Jl. Manukan Tama, Surabaya	-7.26298	112.66853	7	m
+Garasi Bus MDC	Lamongan	-7.12258	112.41896	7	
+Gereja MDC Jombang	Jalan Merdeka 133, Jombang	-7.53897	112.23474	7	m
+Gkpb Mdc Jombang	Jl. Buya Hamka No.34, Jombang	-7.53897	112.23474	7	m
+MDC Galaxy	Optik Seis Galaxy Mall, Jalan Dharmahusada Indah Timur 37, Surabaya	-7.27459	112.78194	7	m
+MDC Galaxy	Optik Seis Galaxy Mall, Jalan Dharmahusada Indah Timur 37, Surabaya	-7.27672	112.78039	7	m
+Gereja MDC Putat	Jalan Putat Gede 2, Surabaya	-7.29085	112.69743	6	m
+MDC Mojokerto	Jl. Riyanto No.53, Mojokerto Kota	-7.46767	112.42738	6	m
+MdC - Pucuk Pisang	Desa Angkinang No. 38 Kec. Angkinang, Surabaya	-7.24967	112.64697	5	c

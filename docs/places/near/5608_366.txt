@@ -1,0 +1,9 @@
+SDN Jejel Ngimbang Lamongan	Jalan Jejel Klembak No.5	-7.33741	112.17554	9	
+Balai Desa Ngasemlemahbang	Unnamed Road, Ngasemlemahbang	-7.32037	112.16045	7	
+Desa Jejel, Kecamatan Ngimbang, Kabupaten Lamongan	Kaohsiung	-7.33435	112.17802	7	
+Desa Jejel, Kecamatan Ngimbang, Kabupaten Lamongan	Kaohsiung	-7.33755	112.17542	7	
+Masjid Al-Muttaqin	Jejel	-7.33108	112.17023	6	m
+Masjid Darussalam	Jejel	-7.33482	112.17496	5	m
+Winda Cell	Unnamed Road, Jejel	-7.33725	112.17515	4	
+GJKI Ngasemlemahbang	Ngasemlemahbang	-7.32039	112.16350	4	m
+Cafe Ricky Putra	Unnamed Road, Jejel	-7.33148	112.16931	3	c

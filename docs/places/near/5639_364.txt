@@ -1,0 +1,716 @@
+Oakwood Hotel & Residence Surabaya	Jl. Raya Kertajaya Indah No.79, Surabaya	-7.28007	112.78136	9	
+bp	132 Jalan Kertajaya Indah, Surabaya	-7.28055	112.78416	9	g
+Super Indo Arief Rahman Hakim	Arief Rahman Hakim No.169 - 171, Surabaya	-7.29004	112.78770	9	f
+RS. Onkologi Surabaya	Jalan Galaxy Bumi Permai 3, Surabaya	-7.29081	112.78934	9	h
+Super Indo	Jl. Sukarno Hatta No.S-104, Surabaya	-7.28068	112.78156	9	f
+Sult Cafe and Eatery	Arief Rahman Hakim No.185, Surabaya	-7.29024	112.78860	9	c
+Regency 21 Family Club	Jalan Arif Rahman Hakim 138, Surabaya	-7.29286	112.78375	9	
+RM Padang Sederhana	Jl. Raya Kertajaya Indah No.100, Surabaya	-7.28090	112.78119	9	f
+GKT Hosana Bumi Permai	Jl. Galaxi Klampis Asri Barat No.5-6 blok F2, Surabaya	-7.29614	112.78384	9	m
+Departemen Teknik Sipil	Jl. Taman Alumni, Gedung Teknik Sipil, Kampus ITS, Kel. Kepu, Surabaya	-7.28052	112.79294	9	
+Kwik Print	20 Jalan Keputih 1B, Sukolilo	-7.29049	112.79969	9	
+Laboratorium Hidrodinamika	Jalan hidrodinamika, Surabaya	-7.28034	112.79910	9	
+Deckside Lounge and Cafe	Oakwood Hotel & Residence Surabaya, Jl. Raya Kertajaya Indah	-7.28022	112.78142	9	c
+Pondok Pesantren Modern As-Sholihin Keputih Surabaya	Jl. Keputih Gg. III No.52, Surabaya	-7.29231	112.79809	9	
+VITA School - Lighthouse Campus	Arief Rahman Hakim No.189-191, Surabaya	-7.29005	112.78901	9	
+Balai Bahasa Provinsi Jawa Timur	Jl. Gebang Putih No.10, Surabaya	-7.28857	112.78487	9	
+Duta Pratamindo	Ruko Mega Galaxy, Blok 16A no.20 (belakang Bank BNI, Surabaya	-7.28363	112.78049	9	
+Autopoint Carwash Surabaya	Jalan Arief Rahman Hakim 68, Surabaya	-7.28981	112.78015	9	
+Tekno Sains Academy	Sepuluh Nopember Institute of Technology, Gedung Research Ce, Surabaya	-7.28134	112.79723	9	
+Wisata Kuliner Deles	Arief Rahman Hakim No.14, Surabaya	-7.29005	112.78395	9	f
+Toyota Auto2000 Kertajaya	Jl. Dr. Ir. H. Soekarno.35, Samping Sinar Galaxy, Klampis Ng, Surabaya	-7.28282	112.78117	9	
+Grand Royal Ballroom	Perum Kertajaya Indah Regency, Gebang Pratama, No.6-8, Surabaya	-7.28890	112.78787	9	
+Coto Makassar Daeng Rewa	Jalan Manyar Kertoadi 81e, Surabaya	-7.28169	112.78401	9	f
+Galeri Riset & Inovasi Teknologi (GRIT)	Gedung Pusat Riset ITS, Jl. Raya ITS Lantai L, Kampus, Surabaya	-7.28126	112.79731	9	
+SMPN 19 Surabaya	Jalan Arief Rahman Hakim 103, Surabaya	-7.28809	112.78028	9	
+Putri Maternity Hospital	Arief Rahman Hakim No.130, Surabaya	-7.28965	112.78281	9	h
+Vkool PPF Merr	Jalan Dr Ir Haji Soekarno 12, Surabaya	-7.29387	112.78168	9	
+Masjid Manarul Ilmi ITS	Kampus ITS, Jalan Raya ITS Campus, Sukolilo, Surabaya	-7.28241	112.79311	9	m
+Hartono Kertajaya Indah	Jl. Dr. Ir. H. Soekarno No.35, Surabaya	-7.28422	112.78127	9	
+Indah Jaya CCTV	Arief Rahman Hakim No.45, Surabaya	-7.28954	112.78217	9	
+Geeko Komputer	Cabang ITS, Kampus ITS, Jl. Gebang Lor No.83, Surabaya	-7.28063	112.78851	9	
+Bca Kcu Galaxy	Jl. Dr. Ir. H. Soekarno No.37-39, Surabaya	-7.28448	112.78137	9	a
+Kantor Kelurahan Klampis Ngasem	Arief Rahman Hakim No.103C, Surabaya	-7.28737	112.78043	9	
+Toko Apik Merr Surabaya (Bahan Kue dan Kemasan Murah)	Jl. Dr. Ir. H. Soekarno.215 Ruko A8-A9 Lantai 2-4, Surabaya	-7.29486	112.78204	9	
+Teknik Elektro ITS	Jalan Teknik Kimia, Surabaya	-7.28507	112.79609	9	
+RSIA Putri Surabaya	Jalan Arif Rahman Hakim 130, Surabaya	-7.28994	112.78209	9	h
+Steak Lab	Jalan Dr Ir Haji Soekarno 208, Surabaya	-7.29122	112.78024	9	f
+Bayu Wana Asri II	Deles IV No.4A, RT.005/RW.04, Surabaya	-7.29098	112.78083	9	
+Lembaga Layanan Pendidikan Tinggi Wilayah VII	Jalan Dr Ir Haji Soekarno 177, Surabaya	-7.28750	112.78147	9	
+Apartemen Cosmopolis-resort	Jalan Arief Rahman Hakim 147, Surabaya	-7.28910	112.78593	9	
+Wizzmie MERR Surabaya	Jl. Dr. Ir. H. Soekarno No.203, Surabaya	-7.29176	112.78088	9	f
+Pusat Teknologi Informasi Universitas Hang Tuah	Jalan Arif Rahman Hakim No.150, Keputih, Sukolilo, Kota Surabaya	-7.29319	112.79250	9	
+Fakultas Vokasi Pelayaran	Jalan Arief Rahman Hakim 150, Surabaya	-7.29297	112.79501	9	
+Helen's Live Bar	Jl. Raya Kertajaya Indah, Surabaya	-7.28078	112.78196	9	
+RSUD Haji Provinsi Jawa Timur	Jalan Manyar Kertoadi 10, Surabaya	-7.28543	112.78420	9	
+Shinjuku Hairmake Oakwood	Shinjuku Oakwood, Jl. Raya Kertajaya Indah No.79a, Surabaya	-7.28031	112.78150	9	
+Universitas Hang Tuah	Jalan Arif Rahman Hakim 150, Surabaya	-7.28966	112.78568	9	
+Dimsum Choie	Jalan Dokter Ir. Haji Soekarno, Surabaya	-7.29590	112.78212	9	f
+SMA Swasta YAPITA	Jalan Arief Rahman Hakim, Surabaya	-7.28990	112.79729	9	
+KFC	Jl. Ir. H. Soekarno Hatta No.222, Kel. Semolowaru, Kec. Suko	-7.29753	112.78172	9	f
+Gereja Kristen Indonesia Manyar Araya	Galaxy Bumi Permai F7 / 3AF, Surabaya	-7.29889	112.78370	9	m
+Soto Ayam Lamongan Cak Har	Arief Rahman Hakim, Surabaya	-7.28972	112.78321	9	f
+Hattori Coffee - Gebang Kidul	Jl. Gebang Kidul No.61, Surabaya	-7.28263	112.78802	9	c
+Ayam Geprek Joder ka Dhani	Jl. Gebang Lor No.38 No 32 A, RT.002/RW.01, Surabaya	-7.28172	112.78693	9	f
+Sovie Cafe	Ir. Sukarno, Surabaya	-7.29561	112.78127	9	c
+Jurusan Matematika ITS	Jalan Teknik Mesin, Surabaya	-7.28472	112.79469	9	
+Ranji Doro Iwan Mgl / Surabaya	Jalan Keputih 2B 33, Surabaya	-7.28902	112.79881	9	
+Sempoa SIP Jawa Timur	Ruko Mega Galaxy, Surabaya	-7.28407	112.78030	9	
+Megah Terang Pharmacy	shop 1 cosmopolis apartemen, Arief Rahman Hakim No.147, Surabaya	-7.28963	112.78589	9	h
+Aulia juice	Jalan Keputih 3 20, Surabaya	-7.29222	112.79980	9	
+Kantin Pusat ITS	Jl. Teknik Mesin No.173, Surabaya	-7.28397	112.79389	9	f
+Resto Padang Simpang Raya	Jalan Dr Ir Haji Soekarno 208, Surabaya	-7.29120	112.78019	9	f
+Mobilestar Indonesia	Ruko MK Square, Jl. Manyar Kerta Adi No.34 A, Surabaya	-7.28221	112.78321	9	
+Fakultas Hukum UKDC	Jl. Dr. Ir. H. Soekarno No.201, Surabaya	-7.29157	112.78118	9	
+SOTO Lamongan CAK JAMAL	Jalan poros Balikpapan-Samarinfa Km.28 Kalimantan Timur, Surabaya	-7.29558	112.78126	9	f
+Iga Bakar & Steak Sidoarjo	Jalan Arif Rahman Hakim 8, Surabaya	-7.28969	112.78320	9	f
+Polsek Sukolilo	Jl. Manyar Kertoadi 1 No.701, Surabaya	-7.28553	112.78157	9	
+PT. Sinar Galaxy	Jl. Sukarno Hatta, Surabaya	-7.28224	112.78120	9	
+Autobacs Surabaya	Jalan Arif Rahman Hakim 60, Surabaya	-7.28994	112.78040	9	
+Universitas Katolik Darma Cendika	Jalan Deles I 27, Surabaya	-7.29154	112.78113	9	
+Natasha Skin Clinic Center	Jl. Sukarno Hatta No.25, Surabaya	-7.28130	112.78118	9	
+Gedung Jurusan Teknik Material dan Metalurgi	Jl. Teknik Industri, Surabaya	-7.28516	112.79729	9	
+IDP Education Surabaya Timur	Ruko Mega Galaxy, Blok 14C no 3A, Surabaya Timur	-7.28324	112.78046	9	
+RSGM Nala Husada	Jalan Arief Rahman Hakim 150, Surabaya	-7.28980	112.78394	9	h
+Astra International	Jalan Kertajaya Indah Timur 35, Surabaya	-7.28277	112.78116	9	
+Goeboeg 99 Coffee Shop	Arief Rahman Hakim No.23, Surabaya	-7.28982	112.79731	9	c
+SD Kristen Petra 5	Jl. Galaxi Klampis Bar. No.1-3, Surabaya	-7.29065	112.78488	9	
+Badan Penyelesaian Sengketa Konsumen Kota Surabaya	Jalan Arif Rahman Hakim 99, Surabaya	-7.28927	112.78035	9	
+Pondok Pesantren Darussalam Keputih Surabaya	Jalan Arif Rahman Hakim 09, Surabaya	-7.29018	112.79663	9	
+RSGM Nala Husada	Arief Rahman Hakim No.150, Surabaya	-7.29114	112.79520	9	h
+Bermakna Mulia	Jl. Dr. Ir. H. Soekarno No.247, Medokan Semampir, Kec. Sukol, Surabaya	-7.28092	112.78067	9	
+Nomuji Cafe	Kertajaya Indah Regency No.ca 07, Surabaya	-7.28427	112.78928	9	c
+Baba Chef	Jalan Ir Soekarno Ruko Icon 21 Bl S/22-23, Surabaya	-7.29310	112.78111	9	f
+Universitas W R Supratman	Arief Rahman Hakim No.14, Surabaya	-7.28971	112.78418	9	
+Prodia Mega Galaxy	Ruko Mega Galaxy, Jl. Dr. Ir. H. Soekarno No.190 B-5, Surabaya	-7.28352	112.78065	9	
+Taman Alumni ITS	ITS Kampus Sukolilo, Surabaya	-7.28060	112.79205	9	
+D-Arts Dental Clinic	Ruko Mega Galaxy, Jl. Sukarno Hatta No.26 Blk 16C, Surabaya	-7.28450	112.78051	9	h
+Sakinah Swalayan Keputih	Jalan Arief Rachman Hakim 32, Surabaya	-7.29056	112.79630	9	
+Sakinah Cell	Arief Rahman Hakim No.32, Surabaya	-7.29056	112.79630	9	
+Fakultas Teknik Sipil dan Perencanaan ITS	Rektorat ITS, Surabaya	-7.28069	112.79347	9	
+Telkom Indonesia Divisi Regional 5	Jl. Dr. Ir. H. Soekarno No.175, Surabaya	-7.28500	112.78114	9	
+Kedai Mie Bajak	Arief Rahman Hakim No.51-A, Surabaya	-7.28979	112.79819	9	f
+Universitas Narotama Surabaya	Jalan Arief Rachman Hakim 46, Surabaya	-7.28986	112.79694	9	
+Universitas Narotama Surabaya	Jalan Arief Rachman Hakim 46, Surabaya	-7.29030	112.78944	9	
+MORA Group	Arief Rahman Hakim No.187, Surabaya	-7.29019	112.78879	9	
+A2 Hair & Beauty Salon	Jalan Manyar Kertoadi VII/49, Surabaya	-7.28412	112.78481	9	
+21 Dental Care	Jalan Arief Rahman Hakim. 138 - 142, Perumahan Regency 21 Bl, Surabaya	-7.29321	112.78353	9	h
+Cosmopolis Pool and Playground	Cosmopolis Apartment, Surabaya	-7.28977	112.78598	9	
+Chug | Eat Out - Hang Out	Jalan Arif Rahman Hakim 19, Surabaya	-7.28964	112.78658	9	
+Soto Ayam Lamongan Cak Har	Jl. Dr. Ir. H. Soekarno No.220, Surabaya	-7.29565	112.78135	9	f
+Spice Restaurant by Oakwood	Oakwood Hotel & Residence Surabaya, Jl. Raya Kertajaya Indah	-7.28023	112.78144	9	f
+Stellar Powerhouse east	Jalan Arief Rahman Hakim 193, Surabaya	-7.28994	112.78910	9	
+My English Language Course	Jalan Rangkah Kidul 18, Sidoarjo	-7.28940	112.78073	9	
+Dinas Sosial	Arief Rahman Hakim No.131-133, Surabaya	-7.28825	112.78403	9	
+Toyota Auto2000 Kertajaya	Jalan Kertajaya Indah Timur 16A/5, Surabaya	-7.28720	112.78109	9	
+Departemen Teknik Sistem dan Industri	Campus ITS 60111, Jl. ITS Raya, Surabaya	-7.28379	112.79739	9	
+Jurusan FISIKA ITS	Kampus ITS Sukolilo, Surabaya	-7.28445	112.79493	9	
+RS Putri	Jalan Arif Rahman Hakim 122, Surabaya	-7.29090	112.78271	9	
+Sd Islam Al Azhar 35 Surabaya	Laguna, Surabaya	-7.29025	112.79617	9	
+Bengkel GGS	Jl. Klampis Semolo Timur XII No.15, Surabaya	-7.29876	112.78038	9	
+Feng Acupuncture	Jl. Galaxi Klampis Asri Utara XIII No.8 Blok D2, Surabaya	-7.29387	112.78479	9	
+Kopi Ruah	Galaxy bumi permai, Surabaya	-7.29077	112.78545	9	c
+PT Tunas Abadi Makmur	Jalan Kertajaya Indah Timur 16A/5, Surabaya	-7.28465	112.78068	9	
+Departemen Kimia FMIPA Institut Teknologi Sepuluh Nopember	Kampus ITS Sukolilo, Surabaya	-7.28387	112.79497	9	
+Faculty of Engineering and Marine Science, Hang Tuah University	Jalan Arif Rahman Hakim 150, Surabaya	-7.28966	112.78568	9	
+Gedung Pusat Riset ITS	Kampus ITS Sukolilo, Surabaya	-7.28120	112.79742	9	
+LBB Eduvisi Pusat	Keputih, Galaxi Bumi Permai No.5 Blok B5, Surabaya	-7.29320	112.78433	9	
+Pijat Tuna Netra Insan Cipta	Jalan Gebang Putih 10, Surabaya	-7.28871	112.78522	9	
+Teknik Transportasi Laut	Jl. Teknik Kimia, Surabaya	-7.28206	112.79855	9	
+Sentra UKM MERR Surabaya	Jalan DR. Ir. H. Soekarno, Surabaya	-7.28177	112.78059	9	f
+Ruang Sidang Departemen Teknik Perkapalan FTK	Gedung W, Jalan Teknik Kimia ITS, Surabaya	-7.28305	112.79604	8	
+ITS BNI	Kampus Institut Teknologi Sepuluh Nopember, Jl. Keputih, Surabaya	-7.28382	112.79356	8	a
+JS Auto Mobil	Jalan Arif Rachman Hakim 153, Surabaya	-7.28999	112.78648	8	
+Ayam Bakar Pak D	Jalan Arief Rahman Hakim 2, Surabaya	-7.28953	112.78143	8	f
+Sekolah Dasar Mabadiul Ulum	Jl. Rodah Sekolahan, Surabaya	-7.28192	112.78783	8	
+Bank Permata MERR	Jalan Dokter.Ir.H.Soekarno, Surabaya	-7.29623	112.78063	8	
+FKG (Universitas Hangtuah), Surabaya	Jl.Sukolilo, Surabaya	-7.29159	112.79243	8	
+Ceker monyor	Jl. Gebang Putih No.80a, Surabaya	-7.28234	112.78580	8	f
+D'Tekape Coffee	Soto Ayam Lamongan Cak Har, Surabaya	-7.29568	112.78125	8	c
+Pasadena Steak	Jalan Prof Dr Mustopo 46, Surabaya	-7.29597	112.78054	8	f
+Himatekpal ITS	Jalan teknik kimia, Surabaya	-7.28238	112.79772	8	
+Kumon Manyar Kertoadi	Jl. Manyar Kerta Adi VIII No.W-219, Surabaya	-7.28475	112.78392	8	
+Warung Makan SK Keputih	Arief Rahman Hakim No.61a, Surabaya	-7.29026	112.79972	8	f
+CV Permadi Bangun Sukses	Jl. Gebang Kidul No.75, Surabaya	-7.28266	112.78848	8	
+Fakultas Teknik dan Ilmu Kelautan	Arief Rahman Hakim No.150, Surabaya	-7.29442	112.79310	8	
+Gema Servis	Arief Rahman Hakim No.98, Surabaya	-7.29030	112.79921	8	
+SMP Negeri 19 Surabaya	Jalan Arief Rahman Hakim 103, Surabaya	-7.29007	112.78764	8	
+Pullman Suvadiva Diving Center	Surabaya	-7.28237	112.78055	8	
+KentangKentung	Arief Rahman Hakim No.23, Surabaya	-7.28982	112.79731	8	f
+Klinik Lingyan	Jl. Manyar Kerta Adi V No.2 Blk T-401, Surabaya	-7.28356	112.78201	8	h
+Warkop Jdoor	Jl. Gebang Putih No.64, Surabaya	-7.28449	112.78530	8	c
+Jurusan Teknik Sipil	Kampus ITS Sukolilo, Surabaya	-7.28062	112.79324	8	
+Geldboom Surabaya	Jalan Kertajaya Indah Timur 36, Surabaya	-7.28736	112.78053	8	f
+Ketan Susu dan Wedang Ronde Mbokne Ancuk	Soto Ayam Lamongan Cak Har, Surabaya	-7.29565	112.78151	8	f
+LBB Rumah Cerdas	Jl. Gebang Kidul No.64, Surabaya	-7.28279	112.78821	8	
+Tiaraivf RSIA Putri	Jalan Arif Rahman Hakim 122, Surabaya	-7.29072	112.79231	8	h
+Tiaraivf RSIA Putri	Jalan Arif Rahman Hakim 122, Surabaya	-7.29085	112.78271	8	h
+Oikos House	Jl. Manyar Kerta Adi No.68, Surabaya	-7.28216	112.78551	8	f
+RUF Coffee & Eatery	Ruko 21 Klampis, Surabaya	-7.29030	112.78944	8	c
+PT Bumi ( Bahtera Utama Magnarindo )	Jalan Manyar Kertoadi 20, Surabaya	-7.28318	112.78297	8	
+Nurani Medika Lestari	Jalan Gebang Kidul 26A, Surabaya	-7.28271	112.78657	8	
+Hallo Surabaya Kertajaya	Jl. Raya Kertajaya Indah No.130, Surabaya	-7.28041	112.78365	8	f
+Jacob cell gebang	Jl. Gebang Putih No.60, Surabaya	-7.28474	112.78523	8	
+Esa Sampoerna Center	Jl. Dr. Ir. H. Soekarno No.198, RT.002/RW.009, Surabaya	-7.28619	112.78061	8	
+Lakone Koffie	Jl. Keputih No.I / 20, Surabaya	-7.28831	112.79779	8	c
+Toko Ning Ju	Jl. Gebang Lor No.39, Surabaya	-7.28139	112.78708	8	f
+Mini Market Handayani	Arief Rahman Hakim No.103, Surabaya	-7.28916	112.78102	8	s
+Vihara Ekadharma Kakusandha (Maitreya)	Jl. Galaxi Klampis Bar. RW.5, Surabaya	-7.29421	112.78423	8	m
+Pusat Informasi Kwarda Jatim	Jalan Raya Kertajaya Indah 77, Surabaya	-7.28373	112.78037	8	
+MPM Finance	Komplek Perkantoran Mega Galaxy, Surabaya	-7.28381	112.78005	8	
+Fakultas Matematika Komputasi dan Sains Data	Kampus ITS Sukolilo, Surabaya	-7.28566	112.79430	8	
+Wisma Flamboyan	Jalan Hidrodinamika 1, Surabaya	-7.28625	112.79749	8	
+Kolam Pancing Harapan	Jl. Klampis Harapan No.31, Surabaya	-7.29234	112.78118	8	
+Masjid Jami' As-Sa'adah Keputih	Arief Rahman Hakim No.21, RT.003/RW.01, Surabaya	-7.28995	112.79691	8	m
+R.M. Boemi Abi	Jalan Gerbang Putih 24, Surabaya	-7.28696	112.78317	8	f
+Warung T'enant	Jalan Arief Rahman Hakim 138, Surabaya	-7.28983	112.78336	8	f
+Persada Mulia	Jalan Klampis Semolo, Surabaya	-7.29878	112.78024	8	
+Iki Kawasaki Merr	Jalan Dr Ir Haji Soekarno, Surabaya 60117, Indonesia	-7.28799	112.78046	8	
+Klinik Lestari	Jl. Gebang Kidul No.15, Surabaya	-7.28237	112.78638	8	
+Extra Lounge	Jalan Arif Rahman Hakim 126, Surabaya	-7.28973	112.78262	8	
+Apartemen Puncak Kertajaya - Lobby B Utara	apartemen puncak kertajaya, Kertajaya Indah Regency, Surabaya	-7.28803	112.78667	8	
+Permata Bank KCP MERR Surabaya	Ruko Icon 21, Jalan Dr. Ir. Soekarno (MERR II C) Kavling S-0	-7.29071	112.78065	8	a
+asa studio	Jl. Manyar Kertoadi No.38, RT.001/RW.11, Surabaya	-7.28225	112.78342	8	
+Teater B ITS	Kampus ITS Sukolilo, Surabaya	-7.28423	112.79509	8	
+Kwang Tung Cuisiine	EAST VILLAGE, Jl. Raya Kertajaya Indah No.168 - 174, Surabaya	-7.28009	112.78825	8	f
+Gitronik Labs	Jalan Keputih 2 16a, Surabaya	-7.28838	112.79932	8	
+Toko WIDADI	Jalan Deles iv/9, Surabaya	-7.29036	112.78044	8	
+Hana Auto	Jalan Arief Rachman Hakim 173, Surabaya	-7.28990	112.78790	8	
+Teknik Fisika	Surabaya	-7.28367	112.79603	8	
+Bakwan 32	Jl. Manyar Kerta Adi IV No.32, Surabaya	-7.28306	112.78360	8	f
+Perumahan ITS Sukolilo -Surabaya	Jalan Ilmu Pasti Alam 6, Surabaya	-7.28871	112.79453	8	
+Ikan Bakar Jimbaran	Jalan Dr Ir Haji Soekarno 220, Surabaya	-7.29405	112.78111	8	f
+Homefresh Klampis	Jl. Deles I No.5, Surabaya	-7.29012	112.78072	8	f
+Waroeng bamboe	Jalan Arief Rahman Hakim, Surabaya	-7.29085	112.79441	8	f
+The TestCoach	Ruko Mega Galaxy, Jl. Sukarno Hatta 16B - 2, Surabaya	-7.28418	112.78065	8	
+Baby Smile School	Jl. Manyar Kerta Adi IV No.2, Surabaya	-7.28308	112.78196	8	
+Escobar jus sehat	Jalan Gebang Lor 52, Surabaya	-7.28110	112.78793	8	f
+Aksara Communications	Jl. Klampis Harapan IX No.17, Surabaya	-7.29504	112.78028	8	
+Cincaufellas	Jl. KH. Ahmad Dahlan No.10, Surabaya	-7.28971	112.79999	8	f
+Prodi Teknik Industri UKDC	Jl. Dr. Ir. H. Soekarno No.201, Surabaya	-7.29155	112.78128	8	
+Convention Hall Arif Rahman Hakim Surabaya	Jalan Arief Rahman Hakim 131, Surabaya	-7.28862	112.78359	8	
+Araya Family Club	Blok B1 No, Perumahan Galaxi Bumi Permai, Jl. Arief Rachman , Surabaya	-7.29071	112.78559	8	
+Gallery Mamasusi	Jl. Rodah Sekolahan no.4, Jl. Gebang Lor No.Rt.001, RT.001/R, Surabaya	-7.28188	112.78783	8	
+HP Store-in-Store Hartono Klampis	Jalan Kertajaya Indah Timur 16A/5, Surabaya	-7.28418	112.78146	8	
+Classica Music Course	Ruko Galaxy Bumi Permai J/1, Surabaya	-7.29398	112.78564	8	
+Sugali Transport & Tour	Jalan Gebang Wetan 10, Surabaya	-7.28115	112.78831	8	
+Najlilah Shop	Jl. Gebang Kidul No.42, Surabaya	-7.28269	112.78722	8	s
+Smk Adhikawacana	Perumahan Sukolilo Muli 1, Surabaya	-7.29317	112.79967	8	
+Garasi Kopi - Gebang Wetan	Jl. Gebang Wetan No.18, Surabaya	-7.28171	112.78873	8	c
+Arsitektur ITS	Campus ITS 60111, Jl. ITS Raya, Keputih, Sukolilo, Kota SBY, Surabaya	-7.28124	112.79407	8	
+Snixkker	Jl. Manyar Kertoadi IX No.317 Blok W, RT.000/RW.00, Surabaya	-7.28524	112.78358	8	
+Vocational High School of Adhikawacana	Jl. Keputih Gg. IIIC Perumahan No.1, Surabaya	-7.29317	112.79967	8	
+UKM Selam UHT DC	Jalan Arief Rahman Hakim 150, Surabaya	-7.29029	112.78431	7	
+Komplek Perkantoran Mega Galaxy	Jalan Kertajaya Indah Timur, Surabaya	-7.28445	112.78042	7	
+D'Nathan Shop	Jl. Gebang Lor Belakang No.23, Surabaya	-7.28099	112.78674	7	
+Sentra Wisata Kuliner Convention Hall	Arief Rahman Hakim No.131, Surabaya	-7.28943	112.78348	7	f
+Teknik Perkapalan UHT Surabaya	Surabaya	-7.29331	112.79251	7	
+Katresnan Beauty Studio	Ruko Dharma Indah Regency Blok A2, Surabaya	-7.28424	112.78874	7	
+Universitas Putra Bangsa	Jalan Arief Rahman Hakim 107-109, Surabaya	-7.28968	112.78500	7	
+Masjid Besar Al Ibrohim	Jalan Gerbang Lor, Surabaya	-7.28126	112.78706	7	m
+KLampis HaRapaN	Jalan Klampis Harapan VII/18, Surabaya	-7.29315	112.78010	7	
+UHT Blue Ocean Campus	Jalan Arief Rahman Hakim, Surabaya	-7.29019	112.79101	7	
+Klampis harapan VII blok Aa no 147	Jl. Klampis Harapan VII No.147 Blok Aa, Surabaya	-7.29397	112.78044	7	
+Theater Print	Jl. Gebang Lor No.102, Surabaya	-7.28027	112.78948	7	
+PPNS	Kampus ITS Sukolilo, Jl. Teknik Kimia, Keputih, Sukolilo, Surabaya	-7.28427	112.79800	7	
+Dinas PERINDUSTRIAN dan PERDAGANGAN ( DISPERINDAG ) Jawa Timur	Jalan Arif Rahman Hakim, Surabaya	-7.28933	112.78026	7	
+M H (Marcella Halim) Music Studio	Jl. Arief Rahman Hakim (Cosmopolis), Surabaya	-7.28949	112.78605	7	
+Cosmopolis Apartment	Jl. Arief Rahman Hakim No. 147, Surabaya	-7.28892	112.78627	7	
+Convention Hall	Jl. Arief Rahman Hakim No. 131-133, Surabaya	-7.28897	112.78381	7	
+Kaki 45 Printing & Production	Jalan Arif Rahman Hakim, Surabaya, Jawa Timur	-7.28900	112.78654	7	
+Perumdos ITS blok D-4	Jalan Teknik Pemukiman, Surabaya	-7.28917	112.79330	7	
+Hypermart	Arief Rahman Hakim No. 155, Kecamatan Sukolilo	-7.28995	112.78767	7	f
+AADK Coffee and Eatery	Jl Arief Rahman Hakim 181, Kecamatan Sukolilo	-7.28992	112.78838	7	c
+SPBU Arief RH	Jalan Arief Rahman Hakim, Surabaya	-7.29007	112.78437	7	g
+Ijen Cafe N Resto	Jl. Arif Rahman Hakim 138, Surabaya	-7.28989	112.78310	7	c
+Djimbaran cafe	Arif rahman hakim, Surabaya	-7.28980	112.78308	7	f
+FTL Gym	93 Jalan Arief Rahman Hakim, Surabaya	-7.28966	112.78254	7	
+Hotel Meritus Surabaya	Jln. Basuki Rahmat 67-73, Surabaya	-7.29002	112.78031	7	
+Wheels and Brakes Cafe	Jl. Arief Rahman Hakim No. 68, Surabaya	-7.29007	112.78010	7	c
+Helden Coffee	Jl Dr. Ir. H. Soekarno 15, Kecamatan Sukolilo	-7.29031	112.78085	7	c
+Prospecs Photo Copy & Print	Jalan Dr Ir Haji Soekarno 208, Surabaya	-7.29121	112.78027	7	
+Jiakopi	Jl Dr Ir H Soekarno, Surabaya	-7.29142	112.78004	7	c
+Hokky Merr	Halte ITATS, Kecamatan Sukolilo	-7.29165	112.78014	7	f
+Sakinah Supermarket	Jl. Arif Rahman Hakim No. 32, Surabaya	-7.29043	112.79623	7	f
+Brum Stove & Pan	Jl. Ilmu Pasti Alam No. F12, Surabaya	-7.28860	112.79558	7	c
+Fakultas Teknologi Elektro Its	Gedung B, C, dan AJ Institut Teknologi Sepuluh Nopember Sura	-7.28525	112.79627	7	
+Bank BRI KC Manukan Tengah	Manukan tengah, Surabaya	-7.28494	112.79494	7	
+Direktorat PPNS ITS	Sukolilo, Surabaya	-7.28264	112.79300	7	
+Ojo Lali Adventure	Jl. Gebang kidul No. 38 , Gebang putih, Kecamatan Sukolilo	-7.28275	112.78712	7	
+BestCamp Indev	Gebang Wetan 31M, Surabaya	-7.28251	112.78925	7	
+BCA	Jalan Kertajaya Indah, Surabaya	-7.28363	112.78194	7	a
+ATS Vacations	Jl. Kertajaya Indah Timur 14A/11, Surabaya	-7.28417	112.78011	7	
+Kantor Kredit Konsumer Surabaya - BCA	Jln. Kertajaya Indah Timur No. 37-39 Surabaya	-7.28460	112.78141	7	a
+Telkom STO Manyar	Jl. Manyar Kertoadi I/1, Surabaya	-7.28480	112.78168	7	
+SKK Migas Jabanusa	Jl. Ir. H. Soekarno, Surabaya	-7.28500	112.78117	7	
+Dante Coffee	Galaxy Mall, Lt. 2, Surabaya	-7.28444	112.78169	7	c
+Hungry District	Kertajaya Indah Regency No.ca 07, Gebang Putih, Kec. Sukolil, Kecamatan Sukolilo	-7.28427	112.78928	7	f
+Prodes ITS	Gedung Desain ITS Kampus ITS Sukolilo, Surabaya	-7.28382	112.79340	7	
+Institut Teknologi Sepuluh Nopember	Sukolilo, Surabaya	-7.28135	112.79738	7	
+Ayam Bakar Banjar Monosuko	Ruko 221 Lane Merr, Kecamatan Sukolilo	-7.29715	112.78220	7	f
+Nasi Goreng Mandala	Jl. Rungkut Madya, Surabaya	-7.28589	112.78716	7	f
+Ah Pek Kopitiam	Jl. Dr. Ir. Soekarno No. 221, Kecamatan Sukolilo	-7.29742	112.78217	7	f
+Bon Ami Bakery Merr	Ir Soekarno 215, Kecamatan Sukolilo	-7.29613	112.78207	7	f
+Al Homsi Shawarma	Jln Dr Ir Sukarno 220, Kecamatan Sukolilo, Surabaya	-7.29569	112.78139	7	f
+Masjid Al Koni	Jl. Kertajaya Indah Timur IV/ 5 Surabaya, Kecamatan Mulyorejo	-7.28185	112.78025	7	
+Masakan Padang "Ampera Uni"	Jalan Gebang Lor No. 40, Surabaya	-7.28132	112.78719	7	f
+Puskrip VI	Jalan Gebang Lor 57, Surabaya	-7.28087	112.78798	7	
+Super Pig	Jl Raya Kertajaya Indah 168, Kecamatan Sukolilo	-7.28012	112.78773	7	f
+Mookata Lingnoi	Jl Raya Kertajaya Indah 174 Unit A9-12B, Kecamatan Sukolilo	-7.28032	112.78777	7	
+Warung Tegal Gebang Lor	Gebang lor, surabaya	-7.28038	112.78964	7	f
+Travellora	Jalan Gebang Lor 99, Gebang Putih, Sukolilo, Surabaya, East 	-7.28045	112.78889	7	
+Regency 21 Pool	Arif rahman hakim 138, Surabaya	-7.29282	112.78378	7	
+Gedung Rektorat ITS	Jl. Taman Teknologi, Surabaya	-7.28149	112.79450	7	
+Warkop Loodech	Jl. Dr. Ir. H. Soekarno No.221, Semolowaru, Kec. Sukolilo, S, Kecamatan Sukolilo	-7.29722	112.78221	7	f
+Cafe Betawi	Sutos Mall, Surabaya	-7.29877	112.78723	7	f
+Zeribowl	Ruko Easton Square, Jl Dr. Ir. H. Soekarno 215 Kav A6, Surabaya	-7.29499	112.78185	7	f
+Arah Coffee	Kompleks Neo Lumina, Jl. Dr Ir H Soekarno 232 Unit GF A, Kecamatan Sukolilo	-7.29903	112.78168	7	c
+gebang wetan	Jalan Gerbang Wetan, Surabaya	-7.28177	112.78914	7	
+Masjid Al Wasathiyah	Jl. Ir. H. Soekarno, Surabaya	-7.28523	112.78133	7	m
+Kultur Haus	Jalan Raya Kertajaya Indah No. 79, Mulyorejo	-7.28003	112.78129	7	f
+Enny Skin Health	Jl. Dharmahusada Indah Timur No.7, Mulyorejo, Kec. Mulyorejo	-7.28376	112.78967	7	
+One East Residence	Jl. Kertajaya Indah No. 79, Surabaya	-7.28016	112.78101	7	
+Warung Kasih Karunia	Jl. Kertajaya Indah Timur VII No.7, Kecamatan Sukolilo	-7.28105	112.78577	7	f
+Pangsit Mie Ayam Jakarta Gebang	Jl. Gebang Kidul 4, Surabaya	-7.28242	112.78586	7	f
+Mie Rampok	Jalan Ir. Soekarno No. 62, Surabaya	-7.29466	112.78114	7	f
+Marugame Udon MERR Surabaya	Jl. Dr. Ir. H. Soekarno GF-A,Unit MERR 2, Semolowaru, Kota Surabaya	-7.29859	112.78163	7	f
+Planet Ban Merr Semolowaru Sukolilo	Jl. Ir. Soekarno, Kel. Semolowaru,Kec. Sukolilo Kota, Kota Surabaya	-7.29875	112.78212	7	
+Hungry Tong	Jl Dr. Ir. H. Soekarno 230 unit GF-B, Kecamatan Sukolilo	-7.29897	112.78168	7	f
+Perpustakaan ITS Surabaya	Kampus ITS Sukolilo, Surabaya	-7.28188	112.79533	7	
+Tomat Timun	Jl Manyar Kertaadi 93, Kecamatan Mulyorejo	-7.28173	112.78490	7	f
+McDonald's	Jl Ir Dr H Soekarno, Kecamatan Sukolilo	-7.29517	112.78101	7	f
+Sushi Yay!	Jl Raya Kertajaya Indah 138 Blok S - 304, Kecamatan Mulyorejo	-7.28037	112.78464	7	f
+Cubic Pilates	Ruko Mega Galaxy, Sukolilo	-7.28289	112.78062	7	
+Panties Pizza	Jl. Klampis Jaya No. 20-21, Surabaya	-7.28641	112.78285	7	f
+HW Helen's Nightmart	Kertajaya, Kecamatan Mulyorejo	-7.28099	112.78200	7	
+Stadion ITS	Kampus ITS Sukolilo, surabaya	-7.28537	112.79243	7	
+Telkom Landmark Tower (Tlt)	Ir. Soekarno (MERR), Kecamatan Sukolilo	-7.28552	112.78161	7	
+Soto Cak Har - Merr Surabaya	Jl. Soekarno MERR Surabaya	-7.29567	112.78116	7	f
+Pondok Pesantren Muhyiddin	Jl. Gebang Kidul No.64-66, Surabaya	-7.28283	112.78828	7	
+Cepu Jawa Tengah	Surabaya	-7.29456	112.78716	7	
+Tpq Nurul Hikmah	Keputih Gg. III E No.8B, Surabaya	-7.29025	112.79837	7	m
+Xavier Marks Epicentrum	Ruko Icon 21, Jl. Dr. Ir. H. Soekarno Blok S 20, Surabaya	-7.29331	112.78091	7	
+Bumbu Masak Pring Mas	San Antonio Cluster 26, Surabaya	-7.29030	112.79623	7	f
+Bakso Asli Solo Pak Tono	Jl. Gebang Lor No.49, Surabaya	-7.28122	112.78741	7	f
+Warkop Campus D	Deles IV No.8D, RT.005/RW.04, Surabaya	-7.29126	112.78082	7	c
+LPMK	Surabaya	-7.29145	112.79826	7	
+Galaxy Bumi Permai Araya	Jalan Arif Rahman Hakim, Surabaya	-7.29019	112.79101	7	
+Wahdah Islamiyah Jawa Timur	Jalan KH Ahmad Dahlan 57, Surabaya	-7.29241	112.79681	7	
+Departemen Teknik Perkapalan	ITS Surabaya	-7.28256	112.79649	7	
+Fakultas Kedokteran dan Kesehatan Institut Teknologi Sepuluh November	gedung fakultas kedokteran dan kesehatan, kampus its lantai , Surabaya	-7.28062	112.79540	7	
+BP-PAUD Dan Dikmas Jatim	Jalan Gebang Putih 10, Surabaya	-7.28879	112.78500	7	
+Fast Archery Club Surabaya	Jalan Kertajaya Indah Timur 77, Surabaya	-7.28710	112.78056	7	
+Lapangan Basket Flexy	Campus ITS, Jl. ITS Raya, Surabaya	-7.28514	112.79329	7	
+Photonics Engineering Lab. ITS Surabaya	Jalan Puri Sukolilo Utara 2 102, Surabaya	-7.28323	112.79550	7	
+PT.Superindo Utama Corps	Surabaya	-7.29006	112.78568	7	
+Puri Galaxy	Surabaya	-7.29944	112.79011	7	
+Es kelapa muda pak ipin	Jalan Gebang Lor 49, Surabaya	-7.28094	112.78799	7	
+Perumahan Regency 21	Surabaya	-7.29340	112.78188	7	
+Yayasan Manarul Ilmi ITS	Kompleks Masjid Manarul Ilmi ITS, Surabaya	-7.28284	112.79256	7	
+Kampus Laut Biru Angkatan Laut Yayasan Nala	Surabaya	-7.29250	112.79304	7	
+Jurusan Teknik perkapalan	ITS Surabaya	-7.28199	112.79655	7	
+TK Yapita	Jalan Keputih III 6, Surabaya	-7.29094	112.79852	7	
+UHT Blue Ocean Campus	Jalan Arief Rahman Hakim, Surabaya	-7.29337	112.79350	7	
+Puskesmas Keputih, Sukolilo, Surabaya	Surabaya	-7.29494	112.79650	7	
+ITS Research Center	Surabaya	-7.28114	112.79746	7	
+Jurusan Biologi ITS	Surabaya	-7.28570	112.79420	7	
+KONI Jatim	Jalan Kertajaya Indah Timur VIII iv/5, Surabaya	-7.28162	112.78013	7	
+Timezone Indonesia	Galaxy Mall 3 lt 4 Jl Dr IR H Soekarno No 178 Surabaya	-7.28615	112.78075	7	
+Fast Archery Club Surabaya	Jalan Kertajaya Indah 77, Surabaya	-7.28037	112.78067	7	
+Soto Ayam Cak Har	Jalan Arif Rachman Hakim, Surabaya	-7.28967	112.78500	7	f
+Multi Dimensi - Gallery Kacamataku	Jalan Gebang Putih 14, Surabaya	-7.28476	112.78691	7	
+RDS Aqua Design	Jalan Gebang Lor 12, Surabaya	-7.28183	112.78613	7	
+Tentang Kesehatan	Mega Galaxy 16, Surabaya	-7.28317	112.78061	7	h
+Pasar Keputih	Jalan Keputih Gang II, Surabaya	-7.28993	112.79938	7	
+Heroes City	Surabaya	-7.29958	112.79971	7	
+avestar.idn	Jalan Dr Ir Haji Soekarno 201, Surabaya	-7.29165	112.78140	7	
+Pusat EMAS LM mini 08123265021 ANTAM Dinar Dirham UBS	Jalan Arief Rahman Hakim 1, Surabaya	-7.28990	112.78588	7	
+Psikologi Hang Tuah	Jalan Arief Rahman Hakim 150, Surabaya	-7.28980	112.78394	7	h
+Nona Indisch - Resto Diner Keloearga Surabaya	Arief Rahman Hakim No.185, Surabaya	-7.29013	112.78857	7	f
+GOR Araya	Jalan Galaxi Klampis Barat Surabaya East Java Indo	-7.29161	112.78462	7	
+Graha Samudra Ganesha	Kampus Univ. Hang Tuah, Surabaya	-7.29112	112.79310	7	
+Surgika Alkesindo	Ruko Mega Galaxy, Jl. Dr. Ir. H. Soekarno No.22-23, Surabaya	-7.28411	112.78033	7	
+Hasonangan Hutabarat and Associates	Arief Rahman Hakim Sebelah RS.Putri No.2, Surabaya	-7.28967	112.78300	7	
+Sentosa Seafood Market	Jalan Arief Rahman Hakim 60, Surabaya	-7.28989	112.78017	7	f
+Official Teknik Elektro UNESA	Gedung A5, Jurusan Teknik Elektro, Fakultas Teknik Unesa, Ka, Surabaya	-7.28788	112.79293	7	
+Asrama ITS	Kampus ITS, Surabaya	-7.28814	112.79118	7	
+Rektorat ITS	Kampus ITS, Sukolilo, Jl. Raya ITS, Surabaya	-7.28151	112.79436	7	
+Ypac	Jalan Semolowaru, Surabaya	-7.29976	112.78046	7	
+Starbucks Coffee Galaxy Mall	Mega Galaxy, Surabaya	-7.28224	112.78049	7	c
+Simpang Raya Merr Surabaya	Surabaya	-7.29131	112.78009	7	
+Surabaya Panas Brow	Surabaya	-7.28663	112.78350	7	
+Showroom Auto2000 Surabaya	Jalan Kertajaya Indah 29, Surabaya	-7.28286	112.78142	7	
+MARKAZ organizer	Jalan Arief Rahman Hakim 21, Surabaya	-7.28982	112.79736	7	
+Mie Ayam Bangka SDR	Jl. Keputih Tegal No.1, Surabaya	-7.29046	112.79976	7	f
+Ruko Icon 21	Jalan Dr. Ir. H. Soekarno, Surabaya	-7.29350	112.78130	7	
+Mega Galaxy	Mega Galaxy, Surabaya	-7.28320	112.78075	7	
+Keputih Traditional Market	Jl. Keputih Gg. III No.55 B, Surabaya	-7.29006	112.79930	7	f
+ABR Suite	Ko Galaxi Bumi Permai Blok B 2 No.19, RT.000/RW.00, Surabaya	-7.29199	112.78520	6	
+NDE Center Indonesia	Surabaya	-7.28257	112.79679	6	
+Peterban tire shop & service center	Jalan Dr Ir Haji Soekarno 5, Surabaya	-7.29019	112.78072	6	
+Geo Terra Mapping	Gang 3C 1, Surabaya	-7.29150	112.79958	6	
+Ikon	Jalan Keputih Makam 18, Surabaya	-7.29189	112.79655	6	
+Ikon	Jalan Keputih Makam 18, Surabaya	-7.28856	112.79460	6	
+Surabaya convention hall	Jalan Arif Rahman Hakim, Surabaya	-7.28636	112.78082	6	
+Rasa Makassar Surabaya	Icon 21, Surabaya	-7.29312	112.78140	6	f
+Lapangan Tenis ITS	Jalan Raya ITS Campus ITS Sukolilo Surabaya Jawa Timur 60111	-7.28391	112.79272	6	
+Sanggar Kopi Spesial Es Campur	Arief Rahman Hakim No.131-133, Surabaya	-7.28943	112.78349	6	c
+Kelurahan Manyar Sabrangan	Jalan Manyar Kertoadi 14, Surabaya	-7.28243	112.78152	6	
+Panin Bank KCP Ar.Hakim	Jalan Arif Rahman Hakim 55, Surabaya	-7.28990	112.79894	6	
+Rsgm-Fkg Uht	Jalan Arif Rahman Hakim 150, Surabaya	-7.29181	112.79534	6	
+Masakan Padang Cahaya Minang	Arief Rahman Hakim No.35, Surabaya	-7.28977	112.79801	6	f
+Kantor Kelurahan Gebang Putih	Jl. Gebang Putih No.62, Surabaya	-7.28312	112.78559	6	
+Toko Tiara	Jalan Gebang Putih 10 3, Surabaya	-7.28695	112.78539	6	
+Cocomoco Bakery & Snacks	Jalan Galaxy Bumi Permai 3, Surabaya	-7.29069	112.78914	6	f
+Wheels and Brakes Cafe	Jalan Arif Rahman Hakim 70, Surabaya	-7.29018	112.78819	6	c
+Warkop Kopi Thole	Jl. Gebang Wetan No.5, Surabaya	-7.28109	112.78877	6	c
+Bank Jatim Syariah Merr	Ruko Icon 21, Jl. Dr. Ir. H. Soekarno No.41 Blk R, Surabaya	-7.29307	112.78134	6	a
+Miracle Aesthetic Clinic Kertajaya	Jl. Raya Kertajaya Indah No.81 Blok O-123, Surabaya	-7.28021	112.78172	6	
+perum its u16	Jl. Teknik Komputer No.RT.000, RW.00, Surabaya	-7.28348	112.79985	6	
+Klampis Sacharosa	Arief Rahman Hakim, Surabaya	-7.28938	112.78130	6	
+Klinik Fisioterapi Anak RSIA Putri	Arief Rahman Hakim No.122, Surabaya	-7.28959	112.78287	6	
+Kost Putra 3E	Keputih Gg. III E No.37A, RT.001/RW.01, Surabaya	-7.29237	112.79861	6	
+Klinik Komputer	Jalan Arif Rahman Hakim 71A, Surabaya	-7.28959	112.78073	6	
+Lapangan Futsal Pertamina	Kampus ITS, Surabaya	-7.28383	112.79211	6	
+Hartono Elektronika	Jalan Dr Ir Haji Soekarno, Surabaya	-7.28415	112.78143	6	
+Elyon International Christian School	Kertajaya Indah Timur IV/41, Surabaya	-7.28101	112.78611	6	
+HapPup Karaoke	Jalan Jenderal Sudirman, Surabaya	-7.29257	112.78014	6	
+Warung Tegal Citra Baru	Jl. Gebang Lor No.01, Surabaya	-7.28025	112.78963	6	f
+Plasa Dr. Angka ITS	Kampus ITS Keputih, Surabaya	-7.28236	112.79459	6	
+BNI Mega Galaxy	Ruko Mega Galaxy, Surabaya	-7.28408	112.78032	6	
+Dfsk Arh 173	Jalan Arif Rahman Hakim 173, Surabaya	-7.28949	112.78477	6	
+Pakuwon City Mall	Surabaya	-7.28726	112.79371	6	s
+Mentari Books	Ruko Mega Galaxy, Jl. Sukarno Hatta, Surabaya	-7.28239	112.78065	6	
+warkop paimo	Jl. Gebang Lor No.17, Surabaya	-7.28160	112.78652	6	c
+KUA Sukolilo	Jl. Gebang Putih No.8, Surabaya	-7.28935	112.78460	6	
+ITS Electrical Engineering Plaza	Jl. Teknik Mesin No.175, Surabaya	-7.28506	112.79566	6	
+Telkomsel Area Jawa Bali	Jl. Manyar Kertoadi No. 1 RT. 01 / RW. 07 Kel, Jl. Dr. Ir. H, Surabaya	-7.28498	112.78123	6	
+Prof. dr. Prajitno Prabowo SPOG	Jalan Kertajaya Indah Timur 7 15, Surabaya	-7.28149	112.78571	6	
+Masjid Assakienah	Jalan Arif Rahman Hakim 107-108, Surabaya	-7.28915	112.78308	6	m
+Global Art ARH	Jalan Arif Rahman Hakim 70, Surabaya	-7.29018	112.78819	6	
+Bank Mandiri	Esa Sampoerna Center, Surabaya	-7.28612	112.78052	6	a
+Dinas Perdagangan dan Perindustrian Kota Surabaya	Jalan Arif Rachman Hakim 99, Surabaya	-7.28926	112.78035	6	
+Poli Gizi Rumah Sakit Haji Surabaya	Jalan manyar kertoadi, Surabaya	-7.28378	112.78078	6	
+Doctor pangkas	Arief Rahman Hakim No.57, Surabaya	-7.29028	112.79962	6	
+Lion Parcel Surabaya	Jalan Manyarketa Adi, Surabaya	-7.28153	112.78399	6	
+Cosmopolis Resort	Arief Rahman Hakim No.147, Surabaya	-7.28910	112.78593	6	
+Kolam Renang Araya	Blok B1 No, Perumahan Galaxi Bumi Permai, Jl. Arief Rachman , Surabaya	-7.29072	112.78538	6	
+KING Print Surabaya	Jalan Arif Rahman Hakim 92, Surabaya	-7.29014	112.79897	6	
+Puncak Kertajaya Sewa Apartemen	GRAND DAYU VILLAGE PRIGEN, Pasuruan Kabupaten	-7.28741	112.78773	6	
+East Cost Apartement	Pakuwon City Residence, Surabaya	-7.28074	112.78176	6	
+Mie Ayam Nusantara	Jl. Gebang Lor No.71, Surabaya	-7.28084	112.78812	6	f
+Rumah Dannis Surabaya	Mumtazah Moslem Shop Ruko Central Business Park Kav. 32 Jala, Surabaya	-7.28164	112.78108	6	
+Yayasan Pendidikan Anak Buta	Jalan Gebang Putih No. 5, Kalisari, Mulyorejo, Surabaya	-7.28728	112.78465	6	
+Einstein Clinic	Surabaya	-7.28266	112.78061	6	h
+Botanika Restaurant	Jalan Kertajaya Indah 306, Surabaya	-7.28042	112.78424	6	f
+Õmah Öranye Erlina	Jalan Klampis Sacharosa 37, Surabaya	-7.28771	112.78134	6	
+SabangMerauke19	Jalan Arief Rahman Hakim 103b, Surabaya	-7.29007	112.78764	6	
+LAZIM	Jalan Asempayung I/32A Surabaya	-7.28606	112.78593	6	
+Jackpot Pancing (Distributor KENZI)	Komplek, Ruko Mega Galaxy, Jl. Sukarno Hatta No.5 Blk 14 B, Surabaya	-7.28311	112.78066	6	
+Kajawan Handcrafted Drinks	Jalan Arief Rahman Hakim 40, Surabaya	-7.29039	112.79005	6	c
+Kedai Alpet	Jalan Arif Rahman Hakim 183, Surabaya	-7.29003	112.78852	6	c
+Gedung Convention Hall ex UPB	Jalan Arif Rahman Hakim, Surabaya	-7.28911	112.78466	6	
+Depot PKL Mega Galaxy	Ruko Mega Galaxy 14A No.20, Jl. Sukarno Hatta No.19, Surabaya	-7.28230	112.78036	6	f
+221lane	Jalan Dr Ir Haji Soekarno 221, Surabaya	-7.29721	112.78220	6	s
+Gedung Pusat PT Semen Gresik (Persero) Tbk Jl. Veteran, (Gresik, East 	Surabaya	-7.28030	112.79341	6	
+Pascasarjana ITS	Gedung Program Pascasarjana ITS Kampus ITS Sukolilo, Jl. Ari, Surabaya	-7.28084	112.79549	6	
+LBB Expert Plus	Jalan Wisma Permai X 16, Surabaya	-7.28930	112.79719	6	
+Stadion Brawijaya, Kodam	Brawijaya, Surabaya	-7.28166	112.79285	6	
+Prasarana Dojo Karate Dispora Jatim	Jl. Raya Kertajaya Indah No.77, Surabaya	-7.28028	112.78038	6	
+Jl. Hidrodinamika ITS SBY	Surabaya	-7.28599	112.79754	6	
+Auditorium Jurusan Teknik Industri ITS	Departemen Teknik Industri FTI ITS, Surabaya	-7.28352	112.79746	6	
+Rumah Makan Goyang Lidah	Arief Rahman Hakim No.54, Surabaya	-7.29020	112.79736	6	f
+Bendungan Wonorejo Tulung Agung	Surabaya	-7.29053	112.78172	6	
+PT. Coca Cola Amatil, Pandaan	Surabaya	-7.29000	112.79475	6	
+Energy Engineering and Environmental Conditioning Laboratory	Jalan Teknik Komputer 1 204, Surabaya	-7.28372	112.79646	6	
+Gebang Kidul No 7	Jl. Gebang Kidul No.7, Surabaya	-7.28273	112.78614	6	
+Posyandu Remaja Basmalah Puskesmas Klampis Ngasem	Jalan Arief Rahman Hakim 99, Surabaya	-7.29007	112.78764	6	
+Pusat Studi Bisnis Maritim	Teknik Perkapalan Itats, Jalan Arif Rahman Hakim 100, Surabaya	-7.28230	112.79669	6	
+JMAXX Toko Baking Murah	Ruko Central Business Park Merr, Jl. Dr. Ir. H. Soekarno No., Surabaya	-7.29339	112.78095	6	
+Pesantren Mahasiswa Ash Sholihin	Surabaya	-7.29143	112.79778	6	
+Pabrik Tangki Fiberglass, Hub: 0851-5748-8977	Surabaya	-7.28837	112.79971	6	a
+Paradise hotel batu malang	Surabaya	-7.28957	112.79842	6	
+Dins Model School	RUKO MEGA GALAXY, Surabaya	-7.28224	112.78049	6	
+Bank BRI	Jalan Keputih Makam Blok E 7, Surabaya	-7.29074	112.79771	5	a
+Lab. Konstruksi dan Kekuatan Teknik Perkapalan ITS	Surabaya	-7.28072	112.78961	5	
+Alfa Express	Jalan Arief Rahman Hakim 69, Surabaya	-7.29007	112.78757	5	s
+Ayam Goreng Nelongso Surabaya	Jalan Arief Rahman Hakim 63a, Surabaya	-7.29006	112.78754	5	f
+Toyota Astra Surabaya	Icon 21, Surabaya	-7.29299	112.78130	5	
+Toyota Astra Surabaya	Icon 21, Surabaya	-7.28608	112.78075	5	
+AXA Financial Indonesia	Komplek, Ruko Mega Galaxy, Jl. Sukarno Hatta No.2, Surabaya	-7.28366	112.78064	5	
+Asrama Taming Sari Karimun Surabaya	No Jl. Klampis Semolo Timur IV No.100, Surabaya	-7.29637	112.78014	5	
+PRM Keputih - Sukolilo Surabaya	Keputih, Surabaya	-7.28845	112.79879	5	
+Foodcourt Galaxy Mall Extention 4th Floor	Surabaya	-7.28567	112.78181	5	f
+Plasa teknik perkapalan ITS	Jalan Teknik kimia ITS, Surabaya	-7.28186	112.79593	5	
+Gym Villa Westwood, Pakuwon City	Surabaya	-7.28209	112.79981	5	
+Sehat Ala Natural	Jalan Arief Rahman Hakim 58, Surabaya	-7.28993	112.79898	5	
+bukit darmo boulevard	Surabaya	-7.29039	112.78172	5	
+Makam Islam Gebang Lor	Jl. Gebang Lor No.5-12, Surabaya	-7.28000	112.79003	5	
+Indskin.id	Icon 21, Surabaya	-7.29339	112.78150	5	
+Fakultas Hukum UHT	Jalan Arief Rahman Hakim, Surabaya	-7.29317	112.79209	5	
+FSMS - Forum Silaturahmi Mahasiswa as-Sunnah Surabaya	Jalan Keputih Tegal 3, Surabaya	-7.29057	112.79990	5	
+SMPN 45 Surabaya	Surabaya	-7.28241	112.79758	5	
+Haji Hospital Sukolilo, Surabaya East Java, Indonesia	Sukolilo, Surabaya	-7.28208	112.78022	5	h
+Gedung Yayasan Bhakti Raga	Jalan Kertajaya Indah 77, Surabaya	-7.28002	112.78041	5	
+Regency 21 club sports center	Surabaya	-7.29047	112.78500	5	
+Yudha Toyota Surabaya	Jalan Kertajaya Indah Timur 16A/5, Surabaya	-7.29315	112.78140	5	
+Yudha Toyota Surabaya	Jalan Kertajaya Indah Timur 16A/5, Surabaya	-7.28432	112.78117	5	
+Pusat Nasi Tumpeng Surabaya, WA/Telp : 081-333-444053	Jalan Keputih 2B 11, Surabaya	-7.28946	112.79942	5	f
+ITATS English Competition	Jalan Arief Rahman Hakim 100, Surabaya	-7.29033	112.79916	5	
+Biro Jasa Pendirian Badan Hukum	Jl. Arief Rahman Hakim No.59, Surabaya	-7.28988	112.79887	5	
+Chemistry Plaza ITS	Surabaya	-7.28384	112.79509	5	
+Kopi Kenangan	SPBU bp Kertajaya Indah, Kertajaya Indah Timur I Jl. Raya Ke, Surabaya	-7.28062	112.78401	5	c
+Hakasima	Ruko Mega Galaxi, Jl. Sukarno Hatta Blok 16 B No 11 - 12, Surabaya	-7.28439	112.78011	5	
+Mulyono	Jalan Arif Rahman Hakim 7, Surabaya	-7.29019	112.79101	5	
+IPNU IPPNU Keputih	Jl. Keputih Gg. III No.23, Surabaya	-7.29189	112.79849	5	
+Laboratorium Konversi Energi Listrik	Teknik Elektro, Jalan, Surabaya	-7.28501	112.79591	5	
+ITATS Desain Produk	Jalan Arief Rahman Hakim 100, Surabaya	-7.29033	112.79916	5	
+Backry & Mini caffe	Icon 21, Surabaya	-7.28029	112.78102	5	c
+Masjid Muhammadiyah Baitul Muttaqien	Jl. Keputih Gg. II Ps. No.23, Surabaya	-7.28890	112.79976	5	m
+Terminal purboyo madiun	Surabaya	-7.28988	112.78044	5	
+PT Agrotera Integria Solusindo	Jalan Dr Ir Haji Soekarno, Surabaya	-7.29369	112.78124	5	
+Disperinaker Surabaya	Jalan Arief Rahman Hakim 131, Surabaya	-7.28935	112.78271	5	
+Panti Asuhan Yatim Piatu BJ Habibie	Jalan Keputih Tegal 1, Surabaya	-7.29042	112.79980	5	
+tk adiyaksa	Manyar, Surabaya	-7.28438	112.78539	5	
+ICTS	Department of Informatics, Institut Teknologi Sepuluh Nopemb, Surabaya	-7.28514	112.79757	5	
+Warkop Thole Jos	Arief Rahman Hakim No.8, Surabaya	-7.28975	112.78321	5	c
+Darul Arqam Hidayatullah	Jl. Keputih No. 51-53, Surabaya	-7.28748	112.79799	5	
+Fotocopy Pulsa Hp	No Jl. Gebang Lor No.105, Surabaya	-7.28005	112.78969	5	
+ARAPRINT	Jl. Gebang Lor No.59, Surabaya	-7.28079	112.78809	5	
+Karya Mas Sejati	Ruko Mega Galaxy, Jl. Sukarno Hatta No.12-A Blok B-14, Surabaya	-7.28319	112.78035	5	
+Lapangan Basket Vita School	Jalan Arif Rahman Hakim, Surabaya	-7.28992	112.78784	5	
+Keputih Public Cemetery	Surabaya	-7.28964	112.78157	5	
+Dinas Perdagangan dan Perindustrian Kota Surabaya	Jalan Arief Rahman Hakim 99, Surabaya	-7.29008	112.78770	5	
+Plaza Teknik Kimia ITS	Jalan Teknik Kimia, Surabaya	-7.28180	112.79417	5	
+Toko Rainbow pelangi batu alam	Toko Rainbow Pelangi Batu Alam, Surabaya	-7.28177	112.78059	5	
+TK Sepuluh November	Jl. Teknik Sipil No.3, Surabaya	-7.28886	112.79613	5	
+Media Sugesti	Apartment Puncak Kertajaya tower A Lt. 11 No. 39 Jl. Kertaja, Surabaya	-7.28778	112.78660	5	
+Puskesmas Pembantu Gebang Putih	Surabaya	-7.28394	112.78544	5	
+Warung Sederhana Kertajaya	Jalan Kertajaya VIII a, Surabaya	-7.28103	112.78107	5	f
+Nasi Goreng Pak Tohir	Jl. Manyar Kerta Adi IV No.33, Surabaya	-7.28285	112.78409	5	f
+Erindo Mandiri. PT	Jalan Arief Rachman Hakim 139, Surabaya	-7.28986	112.78659	5	
+Disperinaker Surabaya	Jalan Arif Rahman Hakim 131/133, Surabaya	-7.28824	112.78399	5	
+Ayam Bakar Walisongo	Jalan Arif Rahman Hakim 84, Surabaya	-7.28989	112.78761	5	f
+SDN Keputih 245	Jalan Arief Rachman Hakim No.1, Surabaya	-7.28960	112.78484	5	
+Gedung Riset Mobil Listrik	Jl. Teknik Sipil No.2, Surabaya	-7.28932	112.79648	5	
+PLH Siklus ITS	Jl. ITS Raya, Keputih, Sukolilo, Kota SBY, Jawa Timur 60117, Surabaya	-7.28347	112.79340	5	
+Panasonic Gobel Indonesia Service Center	Jalan Kertajaya Indah Timur Ruko Mega Galaxy 14-C/3, Surabaya	-7.28519	112.78049	5	
+Sambal Nusantara	Komples Perumahan Diamond Regency No A09, Keputih, Sukolilo, Surabaya	-7.29079	112.78376	5	
+Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.28965	112.78483	5	
+Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.28383	112.79211	5	
+TrioAbdillah EduStore	Jalan Klampis Harapan 4, Surabaya	-7.29079	112.78233	5	
+IndiHome Jatimbalinusra	jalan dr. ir soekarno hatta surabaya	-7.28459	112.78210	5	
+@Beach Walk Kuta, bali	Surabaya	-7.29592	112.78029	5	s
+Dr quirinus sprm	Jl. Klampis Harapan I No.8, Surabaya	-7.29238	112.78017	5	h
+Hydrodinamic Laboratory	Surabaya	-7.28579	112.79446	5	
+Medicom Merr	Surabaya	-7.29048	112.78038	5	
+Estetiderma	Jalan Arif Rahman Hakim, Surabaya	-7.29038	112.79309	5	h
+Bebek songkem bangkalan	Surabaya	-7.28455	112.79730	5	f
+Computer Engineering Department ITS	Gedung WA Kampus ITS Sukolilo, Surabaya 60111	-7.28499	112.79646	5	
+Books and Journal	Jl Asem Payung I No.3, Surabaya	-7.28672	112.78546	5	
+Masjid Irrsyaduddiin	Gebang, Surabaya	-7.28150	112.78689	5	
+D'Beautie by dr Meilya Sie	Jalan Arif Rahman Hakim 21, Surabaya	-7.29019	112.79101	5	
+Alfatah Mitra Surya	Jalan Keputih Makam Blok E 7d, Surabaya	-7.29234	112.79739	5	
+Cv abdurrahman steel contractor	Deles Gg. III No.3/ 8, Surabaya	-7.28987	112.78209	5	
+Danau ITS	Surabaya	-7.28059	112.79410	5	
+Pollariz Olshop	Jalan Arief Rahman Hakim 58, Surabaya	-7.28993	112.79898	5	
+Laboratorium Beton dan Bahan Bangunan	Jalan Taman Alumni ITS, Surabaya	-7.28079	112.79328	5	
+Pesantren Mahasiswi as-Shulha	Surabaya	-7.29234	112.79819	5	
+Ammi Abdulegend Part Motor	Jalan Keputih Tegal 3B, Surabaya	-7.29042	112.79980	5	
+Ma'had Ukhuwah Islamiyah Surabaya	Jalan Kejawan Gebang I 16, Surabaya	-7.28998	112.79996	5	
+Jasis Ringkar	Jalan Keputih Makam Blok E 27a, Surabaya	-7.29182	112.79662	5	
+Pom Bensin Mulyosari	Jalan Mulyosari, Surabaya	-7.28402	112.78101	5	g
+Laboratorium Struktur	Department of Civil Engineering ITS, Surabaya	-7.28039	112.79292	5	
+SPBU Pertamina Arief Rahman Hakim	Arief Rahman Hakim No.150, Surabaya	-7.29021	112.78434	5	g
+KACA FILM Panggilan Surabaya	Jalan Keputih Gang 1 3, Surabaya	-7.29005	112.79779	5	
+GOR Pertamina ITS	Kampus ITS, Surabaya	-7.28373	112.79211	5	
+Sentosa Seafood Surabaya	Jalan Arif Rahman Hakim 60, Surabaya	-7.28975	112.78529	5	f
+Tridiku 3D Print Technology	Ruko Cloverville A3, Jl. Tambak Medokan Ayu, Medokan Ayu, Ke, Surabaya	-7.28481	112.79703	5	
+taman nimbrung	Teknik Kimia, Surabaya	-7.28312	112.79616	5	
+Sabeni Sambal and Fried Chicken	Jl. Keputih Tegal No.3A, Surabaya	-7.29052	112.79996	5	f
+SbmptnMandiri	Jalan T Komputer 167, Surabaya	-7.28642	112.79969	5	
+Pt hosana inti	Ruko Mega Galaxy, Jl. Dr. Ir. H. Soekarno, Surabaya	-7.28295	112.78079	5	
+BCA KCU Dharmahusada Indah	Dharmahusada Indah, Surabaya	-7.28939	112.78065	5	a
+Roti John MR. JOHN Surabaya	Jalan Arief Rahman Hakim 100, Surabaya	-7.29033	112.79916	5	f
+genautocare	Jalan Arif Rahman Hakim 103, Surabaya	-7.28939	112.78088	5	
+Mekah & Madinah	Surabaya	-7.28122	112.78883	5	
+Kab. Bone Bolango	Beaute Id, Jalan Dharma Husada 5, Surabaya	-7.29030	112.79623	5	
+Gedung PDP-KPN hangtuah surabaya	Universitas hangtuah surabaya	-7.29330	112.79581	5	
+Mas Wil Motor Jatim	Icon 21, Surabaya	-7.29299	112.78130	5	
+Warung Gang Telu Jus	Jl. Keputih Gg. III No.9, Surabaya	-7.29090	112.79888	5	f
+Lab. Beton Teknik Sipil	ITS, Surabaya	-7.28205	112.79155	5	
+Club Deputih	Jl. Keputih Gg. II Ps, Surabaya	-7.28996	112.79937	5	
+Warkop cak pen	Jl. Gebang Kidul No.25, Surabaya	-7.28235	112.78674	5	c
+Evie Salon	Jalan Kertajaya Indah Tgh II Bl I-408/17, Surabaya	-7.28276	112.78053	5	
+TK Kristen Petra 5	Jalan Galaxi Klampis Asri Utara I 1A, Surabaya	-7.29137	112.78922	5	
+Trustmedis	Surabaya	-7.29312	112.78372	5	h
+Addinta Printing Online	Jalan Teknik Arsitektur 19, Surabaya	-7.28652	112.79516	5	
+Depot Mas dimas	Arief Rahman Hakim No.90, Surabaya	-7.29013	112.79885	5	f
+"Nasi Goreng "Jancuk""	Delta plasa, Surabaya	-7.28651	112.79349	4	f
+Warung Ibu	Jl. Gebang Kidul No.37, Surabaya	-7.28261	112.78717	4	f
+Gedung Gulat Lapangan Koni	Jalan Raya kertajaya indah, Surabaya	-7.28450	112.78172	4	
+Satulima laser	Jl. Gebang Lor No.15, Surabaya	-7.28169	112.78634	4	
+Technopreneurship Development Centre - TDC ITS	Surabaya	-7.28365	112.79499	4	
+SIP Group Mega Galaxy	Mega Galaxy 16A/16, Surabaya	-7.28300	112.78024	4	
+Laboratorium Komputasi dan Pemodelan Numerik Jurusan Teknik Kelautan I	ITS, Surabaya	-7.28176	112.79742	4	
+Perpustakaan Pusat ITS	Kampus ITS Sukolilo, Surabaya	-7.28286	112.79402	4	
+Artha Raya Citra Mandiri	Jl. Gebang Kidul No.43, Surabaya	-7.28274	112.78677	4	
+Magister Ilmu Hukum Universitas Hang Tuah	Jalan Arief Rahman Hakim 150, Surabaya	-7.28980	112.78394	4	
+Shop at MuKu	Ruko MK Square, Jl. Manyar Kertoadi No.36, Surabaya	-7.28207	112.78334	4	
+Plasa Telkom Manyar	Jalan Manyar Kerto Adi 1, 1, Surabaya	-7.28181	112.78336	4	
+Warung Seafood Pak Rejo	Jalan Semolo Waru Utara, Surabaya	-7.29980	112.78007	4	f
+Laboratorium Arsitektur dan Jaringan Komputer	Jalan Teknik Kimia Gedung Teknik Informatika Ruang IF-307, Surabaya	-7.28514	112.79757	4	
+Laboratorium Arsitektur dan Jaringan Komputer	Jalan Teknik Kimia Gedung Teknik Informatika Ruang IF-307, Surabaya	-7.28220	112.79600	4	
+Travel Bromo Cak Ferdi	Jl. Klampis Semolo Timur X No.19 (AB-224, Surabaya	-7.29839	112.78077	4	
+Melukis Harapan	Jalan Klampis Sacharosa 51, Surabaya	-7.28663	112.78142	4	
+Bahan Baku Makanan	Jl. Klampis Sacharosa No.31, Surabaya	-7.28783	112.78133	4	f
+Laundrypedia Indonesia	Jalan Kertajaya Indah Timur 45, Surabaya	-7.28268	112.78111	4	
+Cafe & Kantin SSC ITS	Raya ITS, Surabaya	-7.28308	112.79693	4	f
+Warung Cahaya Gg Makam	Jl. Keputih Makam No.46, Surabaya	-7.29019	112.79714	4	f
+Guardian	Arief Rahman Hakim No.155, Surabaya	-7.28989	112.78674	4	h
+Oikos	Jalan Manyar Kerta Adi IX 98, Surabaya	-7.28527	112.78423	4	f
+Kampus D3 Teknik Mesin ITS	Ramen Kampus, Jalan Keputih Perintis I 1, Surabaya	-7.29015	112.79970	4	
+Warung Abah	Jl. Keputih Gg. IB No.25, Surabaya	-7.28829	112.79803	4	f
+Vape hitz surabaya	Ruko 21 Klampis, Jalan Arif Rahman Hakim 51, Surabaya	-7.28953	112.78139	4	
+PUSAKA RENT a CAR	Jalan Semolowaru Utara 33, Surabaya	-7.29847	112.78040	4	
+Kenzi Fishing Indonesia	Mega Galaxy 14C, Surabaya	-7.28598	112.78033	4	
+Toko Al Fatih Gebang Wetan	Jl. Gebang Wetan No.2, Surabaya	-7.28075	112.78864	4	
+Wall Climbing FPTI Jatim	Surabaya	-7.28030	112.78035	4	
+Ski Fkg Uht	Jalan Arif Rahman Hakim 150, Surabaya	-7.28966	112.78568	4	
+Panti Werdha Usia	Undaan Kulon, Surabaya	-7.29078	112.79619	4	
+zein_toyota_surabaya	Jalan Dr Ir Haji Soekarno 35, Surabaya	-7.28615	112.78075	4	
+Kantin Biologi	Jurusan Biologi ITS Sukolilo, Surabaya	-7.28583	112.79434	4	f
+Warkop Setia	Arief Rahman Hakim No.42, Surabaya	-7.29042	112.79659	4	c
+Lapangan Badminton Balai RW	Gebang Kidul, Surabaya	-7.28271	112.78606	4	
+TAF Surabaya - MERR	Ruko icon 21, Jl. Dr. Ir H. Soekarno Merr Blok R21-R22, Surabaya	-7.29342	112.78161	4	
+Masjid UHT	Univ UHT, Surabaya	-7.29405	112.79342	4	m
+Wahana Ottomitra Multiartha	Jalan Kertajaya Indah Timur XVI-B/17-18, Surabaya	-7.28455	112.78103	4	
+Cafe & Kantin SSC ITS	Raya ITS, Surabaya	-7.28394	112.79411	4	
+Laboratorium Pengolahan Limbah Industri dan Biomassa	Jl. Teknik Kimia, Surabaya	-7.28302	112.79643	4	
+REDI Research Office	Jl. Arief Rahman Hakim No.152, Galaxy Bumi Permai Blok B1-03, Surabaya	-7.29008	112.78471	4	
+Ruang Tutorial Lt.3 Gedung F6 Fakultas Kedokteran Universitas Hang Tua	Arief Rahman Hakim 150, Surabaya	-7.29175	112.79240	4	
+Depot Sumber Sari	Kertajaya Indah Regency 1, Surabaya	-7.28482	112.78636	4	f
+A&A Audio	Jl. Gebang Lor No.23 f, Surabaya	-7.28152	112.78677	4	
+Warkop Thole Gankz	Surabaya	-7.28335	112.78554	4	c
+Bakso Bakar Pak Man	Jalan Diponegoro, Surabaya	-7.28081	112.78172	4	f
+Gebang Lor No. 38	Jalan Gebang Lor 38, Surabaya	-7.28127	112.78718	4	
+Invenio Creative Agency	Jalan Teknik Arsitektur 13, Surabaya	-7.28815	112.79374	4	
+Laboratorium Teknologi Biokimia ITS	Jurusan Teknik Kimia ITS, Surabaya	-7.28297	112.79684	4	
+Virgin Cafe	Jalan Arif Rahman Hakim 138, Surabaya	-7.29286	112.78375	4	c
+Yayasan Cahaya Lestari	JL. Kertajaya Indah Timur I, 1, Manyar Sabrangan, Mulyorejo, Surabaya	-7.28498	112.78039	4	
+Warkop Giras Petek	Jl. Gebang Lor No.21, Surabaya	-7.28164	112.78665	4	c
+Pendidikan Ahli Pemrograman Sistem Informasi ITS	Jalan Teknik Mesin Kampus ITS Ged U Lt 4, Surabaya	-7.28460	112.79352	4	
+𝙃𝙚𝙧𝙞 𝙏𝙤𝙮𝙤𝙩𝙖 𝘼𝙨𝙩𝙧𝙖 𝙎𝙪𝙧𝙖𝙗𝙖𝙮𝙖	Jalan Dr Ir Haji Soekarno 35, Surabaya	-7.28432	112.78117	4	
+Bee's Kitchen	Jl. Manyar Kerta Adi III No.5, Surabaya	-7.28254	112.78218	4	f
+Depot Pratiwi	Jalan Kertajaya Indah Timur, Surabaya	-7.28824	112.78083	4	f
+Kertajaya Indah Regency H-10	Kertajaya Indah Regency No.H-9, Surabaya	-7.28500	112.78633	4	
+Departemen Teknik Mesin	Jl. Teknik Industri, Surabaya	-7.28442	112.79639	4	
+Lapangan Basket Flexi B ITS	Surabaya	-7.28581	112.79312	4	
+dr. Mahmudi Ismail	Jl. Gebang Putih No.22, Surabaya	-7.28706	112.78487	4	
+Asrama Panti Asuhan Yatim Piatu Arif Rahman Hakim	Jalan Arif Rahman Hakim 2, Surabaya	-7.28921	112.78371	4	
+Lautan Anugerah Tritunggal	Jl. Manyar Kerta Adi VII No.1, Surabaya	-7.28424	112.78193	4	
+Kopi Kuto	Jl. Klampis Semolo Timur XII No.10A, Surabaya	-7.29904	112.78046	4	c
+Djiraf Toko Kado & Grosir	Jalan Arief Rahman Hakim 57, Surabaya	-7.29010	112.79951	4	
+Sego Njamoer	Arief Rahman Hakim No.32, Surabaya	-7.29056	112.79627	4	f
+Astra Multi Finance PT	Jalan Kertajaya Indah Timur Ruko Mega Galaxy Bl 16-A/3, Surabaya	-7.28351	112.78048	4	
+Giant Ekspres	Jalan Arif Rahman Hakim 155, Surabaya	-7.29010	112.78691	4	f
+GOR Bulu Tangkis ITS	Kampus ITS Sukolilo, Surabaya	-7.28671	112.79301	4	
+Mushollah Al-Maryam	Arief Rahman Hakim, Surabaya	-7.28991	112.79912	4	m
+Malta Sby	Galaxy Bumi Permai, Surabaya	-7.29879	112.78363	4	f
+Lenatha Harlette	Jalan Gebang Kidul 3, Surabaya	-7.28246	112.78603	4	
+Kedai Mawar	Gg. V, Surabaya	-7.29113	112.78017	4	c
+Real Madrid - Surabaya	Jalan Klampis Sacharosa 37, Surabaya	-7.28771	112.78134	4	
+Koordinasi Perguruan Tinggi Swasta Wilayah VII Jawa Timur	Jalan Kertajaya Indah Timur 55, Surabaya	-7.28906	112.78029	4	
+Keputih tegal VI No.30	Jl. Keputih Tegal VI No.30, Surabaya	-7.29691	112.79987	4	
+Yopie Salon	Jalan Arif Rachman Hakim 155, Surabaya	-7.29029	112.79482	4	
+Dinding Hitam	Keputih Gg 1A 15A Surabaya Belakang Warnet/Print Klik	-7.28871	112.79868	4	
+Koperasi Pegawai Republik Indonesia Kopertis Wilayah VII	Jalan Arief Rahman Hakim 103, Surabaya	-7.28975	112.78640	4	
+Ahli Kunci Hilang Mobil Motor Pintu	Surabaya	-7.29000	112.78075	4	
+Printku	Jalan Arif Rahman Hakim 84, Surabaya	-7.28989	112.78761	4	
+ALFALINK Konsultan Kuliah & Pendidikan Luar Negri di Surabaya | Mega G	Ruko Mega Galaxy, Jl. Dr. Ir. H. Soekarno No.10 Blok 16A, Surabaya	-7.28420	112.78053	4	
+DGS Dental Specialist	Mega Galaxy 16A/16, Surabaya	-7.28322	112.78007	4	h
+Warung Harta Berlimpah	Gebang Putih, Surabaya	-7.28235	112.78568	4	f
+Toko Sahabat	Jl. Gebang Putih No.74, Surabaya	-7.28256	112.78572	4	
+Bengkel Non Metal - PPNS - ITS	Surabaya	-7.28112	112.79205	3	
+Warung Kopi AK 2023	Jl. Gebang Putih No.87, RW.89, Surabaya	-7.28548	112.78504	3	c
+Warkop Seduluran Tanpo Wates	Jl. Gebang Putih No.24, Surabaya	-7.28673	112.78493	3	c
+Nawa Donuts	Ir.Soekarno, Deles iv/ gang H.Soleh 12 A-Z, Surabaya	-7.29131	112.78194	3	f
+Aisyahsyari.id	Jalan Joyoboyo Belakang 2, Surabaya	-7.28091	112.78847	3	
+Toko Anugrah Jaya Sembako	Jl. Gebang Lor No.92, Surabaya	-7.28039	112.78927	3	f
+Perumdos blok V	Perumahan dosen ITSJl. Teknik Sipil, blok No.5, Surabaya	-7.28849	112.79609	3	
+Gym Cosmopolis Apartment	Cosmopolis Resort, Surabaya	-7.28482	112.78293	3	
+Sate Pak Imam	Jl. Klampis Sacharosa No.68, Surabaya	-7.28570	112.78158	3	f
+GIO Photography and Video	Jl. Manyar Kerta Adi VII No.49, Surabaya	-7.28419	112.78461	3	
+Scudetto Carwash	Jalan Kertajaya Indah Timur 45, Surabaya	-7.28268	112.78111	3	
+Mitragemilang Indolab	Jalan Kertajaya Indah Timur Ruko Mega Galaxy Bl 16 A/16, Surabaya	-7.28551	112.78034	3	
+Program Diploma Pelayaran	Keputih Sukolilo, Surabaya	-7.29439	112.79353	3	
+LP2	Jalan Teknik Kimia, Surabaya	-7.28245	112.79774	3	
+Mosaik Cafe	Jalan Arif Rahman Hakim 193, Surabaya	-7.29005	112.78867	3	c
+Mosaik Cafe	Jalan Arif Rahman Hakim 193, Surabaya	-7.29402	112.78835	3	c
+Bengkel motor	Jl. Gebang Kidul Sepuhan No.2, Surabaya	-7.28300	112.78874	3	
+ciciasuransi	Kertajaya Indah Regency, Keputih, Kec. Sukolilo, Surabaya	-7.28827	112.78661	3	
+Program Diploma Pelayaran	Keputih Sukolilo, Surabaya	-7.28976	112.78464	3	
+Lapangan Futsal PLN	Campus ITS 60111, Jalan ITS Raya, Sukolilo, Surabaya	-7.28742	112.79287	3	
+jkbirdshop	Jl. Gebang Putih No.45, Surabaya	-7.28672	112.78491	3	
+Rujak Manis Semeru	Jalan Semeru, Surabaya	-7.28081	112.78172	3	f
+Nasi Uduk Cak Uji	Jalan Arif Rahman Hakim, Surabaya	-7.29041	112.79297	3	f
+Indie Motor	Jalan Arief Rahman Hakim, Surabaya	-7.29029	112.79964	3	
+Kaktus Murah Surabaya	Jalan Deles I 1, Surabaya	-7.28980	112.78152	3	
+Laboratorium Tegangan Tinggi	ITS Surabaya	-7.28475	112.79639	3	
+Surya Pratama Jaya Mandiri PT	Jalan Raya Kertajaya Indah 150, Surabaya	-7.28044	112.78137	3	
+Auto Design	Regency 21 Blok A10, Surabaya	-7.29128	112.78365	3	
+Wom Finance	Ruko Mega Galaxy Blok 14-A No. 8, RT.002/RW.009, Surabaya	-7.28287	112.78059	3	
+Sekretariat Himatika-ITS	Kampus ITS Ruang F-103 Jurusan Matematika, JL ITS Raya, Suko, Surabaya	-7.28486	112.79499	3	
+Warung Bambu	Jalan Arif Rahman Hakim, Surabaya	-7.29012	112.78898	3	f
+Ampera Minang Raya	Jalan Arif Rahman Hakim 24, Surabaya	-7.28966	112.78278	3	f
+Ampera Minang Raya	Jalan Arif Rahman Hakim 24, Surabaya	-7.28924	112.79565	3	f
+Gedung Baru SMP Negeri 19 Surabaya	Jalan Arief Rahman Hakim 103b, Surabaya	-7.29007	112.78764	3	
+PMII Sepuluh Nopember	Jl. Arif Rahman Hakim Keputih IIIB No. 3 Sukolilo, Surabaya	-7.29067	112.79829	3	
+warung kopi gebang	Jl. Gebang Lor No.8, Surabaya	-7.28186	112.78603	3	c
+Flamingo Walk	Matthea Coffee Galaxy Mall, Jalan Dr Ir Haji Soekarno 35, Surabaya	-7.28749	112.79136	3	f
+Tk kristen petra 5 araya	Arif Rachman Hakim, Surabaya	-7.29117	112.78485	3	
+Gedung Baru SMP Negeri 19 Surabaya	Jalan Arief Rachman Hakim 103, Surabaya	-7.28895	112.78049	3	
+Aquase	Arief Rahman Hakim No.139, Surabaya	-7.28931	112.78532	3	
+PMII Sepuluh Nopember	Jalan Arif Rahman Hakim 3, Surabaya	-7.29007	112.78692	3	
+SS Rent Car	Jl. Hidrodinamika III T No.64, Surabaya	-7.28653	112.79894	3	
+Bubur Ayam Anisa Hang Tuah	Jl. T. Arsitektur, Surabaya	-7.29049	112.79389	3	f
+Kedai Quinza	Jl. Manyar Kerta Adi VI No.3, Surabaya	-7.28345	112.78201	3	f
+Any's Art and Craft	blok D, Jl. Teknik Industri perum dosen ITS No.20, Surabaya	-7.29015	112.79268	3	
+Frozen Food	Jl. Keputih Tegal No.1, RT.002/RW.02, Surabaya	-7.29054	112.79977	3	f
+Warkop Mally	Jl. Gebang Lor No.10, Surabaya	-7.28186	112.78607	3	c
+Loco Padel Club	Jalan Arif Rahman Hakim A/2, Surabaya	-7.28947	112.78362	3	
+Mangan Terus Cak	Jalan Gebang Wetan 25, Surabaya	-7.28197	112.78907	3	
+Warung Keputran Pak Imron	Jalan Keputran, Surabaya	-7.28481	112.78175	3	f
+Prima Untung Bersama PT	Jalan Kertajaya Indah Timur Bl 16/B-10, Surabaya	-7.28311	112.78112	3	
+Wisma Teratai	Jalan Keputih 15A, Surabaya	-7.28757	112.79861	3	
+Nael's Bakery	Jalan Arif Rahman Hakim 71, Surabaya	-7.28988	112.78822	3	f
+Workshop Instrumentasi	Fakultas Teknologi Industri ITS, Surabaya	-7.28405	112.79599	3	
+Kedai salbut	Jl. Keputih, Surabaya	-7.29065	112.79206	3	c
+Cafe SCC ITS	Institut Teknologi Pembangunan Surabaya, Jalan Balongsari Pr	-7.28384	112.78386	3	c
+Kerta Indah Farma Apotik	Jalan Kertajaya Indah Timur VII 11-15, Surabaya	-7.28067	112.78593	3	h
+Himpunan Mahasiswa Oseanografi	Jalan Arif Rahman Hakim 150, Surabaya	-7.28966	112.78568	3	
+Budi Speed	Jl. Manyar Kerta Adi VI No.6, Surabaya	-7.28407	112.78218	3	
+Warung Camel	Jalan Arif Rahman Hakim 2, Surabaya	-7.29009	112.78687	3	
+CatatPro	Jalan Manyar Kertoadi 32, Surabaya	-7.28227	112.78061	3	
+Cafe RSOS	Rumah Sakit Onkologi Surabaya, Jalan Arif Rahman Hakim 7	-7.29074	112.78917	3	f
+Teknik Sipil	W16, Jl. Teknik Sipil, Surabaya	-7.28819	112.79571	3	
+Dokter Gigi Keputih	Perumahan ITS, Jl. Hidrodinamika IV No.71 Blk T, Surabaya	-7.28598	112.79942	3	h
+Bundaran KIR	Jl. Kanoman II No.21, Surabaya	-7.28072	112.78988	3	
+J-one ITS	Jalan Teknik Arsitektur J/1, Surabaya	-7.28743	112.79459	3	
+Solargard PPF Merr Surabaya Timur	Kec, Ruko Icon 21, Jl. Dr. Ir. H. Soekarno No.R35-36, Surabaya	-7.29303	112.78126	3	
+Achan Toyota	Jalan Kertajaya Indah Timur 16A/5, Surabaya	-7.28432	112.78117	3	
+Martabak hollywood	Jalan Arif Rahman Hakim 131, Surabaya	-7.28824	112.78397	3	f
+Anya Toyota	Jalan Kertajaya Indah Timur 35, Surabaya	-7.28538	112.78056	3	
+Iwan Bengkel Mobil	Jl. Gebang Putih No.65, Surabaya	-7.28402	112.78537	3	
+Wintek PT	Jalan Arief Rahman Hakim 51 Ruko Klampis Jaya 21 Bl E/22, Surabaya	-7.28913	112.78313	3	
+Warung Nastain	Jl. Keputih Makam Blk. E No.58 C, Surabaya	-7.29000	112.79771	3	c
+Bank OCBC NISP	Jalan Kertajaya Indah Timur XVI Bl B/5, Surabaya	-7.28448	112.78111	3	a
+Rumahmurahbagussby	Jalan Raya Kertajaya Indah 14a, Surabaya	-7.28007	112.78120	3	
+Warkop NU	Jl. KH. Ahmad Dahlan No.15, Surabaya	-7.28963	112.79999	3	c
+Rizki Technik AC	Jalan Galaxy Bumi Permai Bl N-4/37, Surabaya	-7.29955	112.78298	3	
+Testing CT	Jalan Arif Rahman Hakim 51, Surabaya	-7.28934	112.78333	3	
+Laundry Pagi Sore	Jalan Arief Rahman Hakim 57, Surabaya	-7.29010	112.79951	3	
+Bank Syariah Mandiri PT	Jalan Arief Rahman Hakim 100, Surabaya	-7.29129	112.78007	3	a
+Warung Kopi parkiran ITATS	Jalan Deles Lebar, Surabaya	-7.29121	112.78044	3	c
+Warung Caca	Jalan Arief Rahman Hakim, Surabaya	-7.29042	112.79552	3	f
+Warkop Loodech	Jalan Dr Ir Haji Soekarno 220, Surabaya	-7.29405	112.78111	3	

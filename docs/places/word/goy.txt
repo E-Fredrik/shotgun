@@ -1,0 +1,42 @@
+Goya Hotel Probolinggo	Jl. Raya Panglima Sudirman, Probolinggo	-7.74769	113.15633	9	
+Pangsit Bakso Goyang Lidah	Jl. Raya Bakalan, RT.02/RW.03, Malang Kabupaten	-8.10858	112.65697	9	f
+Jaran Goyang Resto	Jalan Kolonel Sugiono 91, Banyuwangi	-8.22580	114.37047	9	f
+Ampera Goyang Lidah Masakan Padang	Jl. Semolowaru No.148, Surabaya	-7.30087	112.77868	9	f
+goya.hotel	Jl Raya lemahkembar sumberasih probolinggo	-7.74742	113.15474	9	
+Depot Goyang Lidah	Jl. Borobudur Ruko I No.45, Malang Kota	-7.94089	112.63987	9	f
+Warung Mie Ayam dan Pangsit Goyang Lidah	Jl. Sindoro, Banyuwangi	-8.19804	114.37507	8	f
+Bakso Goyang Lidah Cak Paidi	Jl. Mojosari - Pacet, Mojokerto Kabupaten	-7.58358	112.53307	8	f
+Kacang Hijau Goyang Lidah Pak Rosidi	Blok, Jl. Niaga Gapura Blok J No.7, Surabaya	-7.28875	112.65549	8	f
+Warung goyang	Malang Kabupaten	-8.17208	112.66835	8	f
+Bakso Goyang Lidah	Jalan Dokter Wahidin, Bojonegoro	-7.15281	111.88427	8	f
+Produsen Sarung Goyor ATBM	Jl. Melati No.rt 1, Lamongan	-7.09740	112.49773	8	
+Bakso Goyang Lidah	Jl. Kalasan No.24, Surabaya	-7.25854	112.75742	8	f
+Bakso Goyang Lidah Cak Su'in	Diponggo, Jalan Semolowaru 14, Surabaya	-7.28788	112.71971	8	f
+Depot Goyang Lidah	Bukit Cemara Tidar, Malang	-7.95462	112.59225	7	f
+BPK Saksang Goyang Lidah	Ruko San Antonio N1/180, Kecamatan Mulyorejo	-7.26485	112.80695	7	f
+goyalgayilsnack	jln abu bakar no99 RT/RW 25/05 ds jajar,kecamatan Wates kabu	-7.74479	112.19254	7	f
+Tlogo Goyangwarak	Pacitan	-8.14389	110.99888	7	
+SATE Goyang Lidah	Jalan Mr Iskandar 42, Blora	-6.97571	111.41228	7	
+Pentol Goyang Lidah Cempaka	Jalan Kalijudan 25-33, Surabaya	-7.26980	112.73856	7	f
+Bakso Urat Goyang Lidah	Jl. Raya Sukoraharjo, RT.03/RW.02, Malang Kabupaten	-8.12756	112.58705	7	f
+Bakso Solo & Mie Ayam Bakso Goyang Lidah Pak Tris	Jl. Darmokali No.1E, Surabaya	-7.29280	112.74167	6	f
+Mie Ayam Bakso Goyang Lidah	Jalan Sunan Kalijaga, Malang Kota	-7.94821	112.60581	6	f
+RM Padang Goyang Lidah	Pasar Turi, Surabaya	-7.24562	112.73566	6	f
+Bakso Goyang Lidah cak Malik	Jalan Kombespol M. Duryat, Lamongan	-7.12129	112.41698	6	f
+goya.hotel	Jl Raya lemahkembar sumberasih probolinggo	-7.74930	113.16064	6	
+Warkop Pentol Goyang Gaul	Jalan Raya, Tulungagung	-8.10412	111.95194	6	
+Bakso Solo Goyang Lidah	Jl. Karah No.51, Surabaya	-7.30895	112.71729	6	f
+Rumah Makan Goyang Lidah	Arief Rahman Hakim No.54, Surabaya	-7.29020	112.79736	6	f
+Warung Cilok GoyaNg LidaH	jalan darmawangsa kampus B UNAIR, Surabaya	-7.27135	112.75641	6	f
+Jaran Goyang Kuda Genjot Edu Game Kediri	betet kec. pesantren, Kediri	-7.85036	112.04200	5	
+Ampera Goyang Lidah	Jl. Kenjeran No.85, Surabaya	-7.24159	112.75604	5	f
+Bakso Goyang Lidah	Jl. Tamtama, Kediri Kabupaten	-7.89965	111.99739	5	f
+Rombong Mie Goyang Lidah Cak Rudi	Jl. Gayung Kebonsari No.37, RT.001/RW.05, Surabaya	-7.32875	112.72128	5	f
+Seblak Goyang Lidah	Jl Serayu, Ngates, Werungotok, Nganjuk	-7.59132	111.91644	5	f
+Bakso Goyang Lidah H. Herman Zainuri	Jl. Imam Bonjol No.24, Madiun	-7.62517	111.54089	5	f
+Depot Bakso Goyang Lidah	Jl. Raya Kajang, RT.01/RW.02, Madiun Kabupaten	-7.54882	111.54298	5	f
+Warkop Jaran Goyang	Jl. Mbokong Ngisor, Sidoarjo	-7.46387	112.54533	5	c
+Mesin Es Puter & Es Goyang	Jalan Semeru 245, Kediri	-7.82819	111.98801	5	f
+Kopi Jaran Goyang, Kemiren	Kemiren, Kec. Glagah, Kab.Banyuwangi	-8.20877	114.32988	5	c
+Kopi Jaran Goyang, Kemiren	Kemiren, Kec. Glagah, Kab.Banyuwangi	-8.20000	114.35001	5	c
+Kopi Jaran Goyang, Kemiren	Kemiren, Kec. Glagah, Kab.Banyuwangi	-8.20484	114.31971	5	c

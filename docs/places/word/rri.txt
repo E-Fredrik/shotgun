@@ -1,0 +1,19 @@
+RRI Surabaya	Jalan Pemuda 82-90, Surabaya	-7.26468	112.74712	9	
+Lpp Rri Sumenep	Jalan Urip Sumoharjo, Sumenep	-7.01840	113.87351	9	
+RRI Soccer Zone Futsal	Jalan Candi Panggung 58, Malang Kota	-7.93663	112.61961	9	
+RRI Jember	Jalan Letjen Panjaitan 61, Jember	-8.17919	113.70904	9	
+LPP RRI Jember	Jember	-8.17918	113.70901	8	
+Stecom RRI	Jalan Candi Panggung 58, Malang Kota	-7.93577	112.61929	8	
+Warung Lamongan RRI Malang	No.D1 Perumahan Permata Savira, Jl. Candi Panggung Bar, Malang	-7.93584	112.61800	8	f
+Jembatan Penyeberangan RRI	Jalan Pemuda, Surabaya	-7.26643	112.74924	7	
+RRI madiun	Jalan Letjen Panjaitan 10, Madiun	-7.64615	111.53203	7	
+RRI Malang	Jl. Candi Panggung, Malang	-7.93615	112.61890	7	
+Pro 2 RRI Madiun	Jl. Mayjend Panjaitan No.10, Madiun	-7.64601	111.53217	7	
+PRO1 RRI Surabaya	Jalan Pemuda 82, Surabaya	-7.22469	112.76974	7	
+Perumahan Graha Angkasa RRI Blok E-19A	Sidoarjo	-7.35194	112.73615	6	
+Perum Graha Angkasa RRI Blok H	ko, Perum Graha Angkasa RRI No.Blok H, RW.nomer 3, Sidoarjo	-7.35288	112.73569	6	
+RRI Pro Dua Surabaya	Jalan Pemuda 82, Surabaya	-7.26479	112.74809	6	
+Studio Pertunjukan RRI Surabaya	jalan Pemuda, Surabaya	-7.26530	112.74571	6	
+Kantin RRI	Jalan Pemuda, Surabaya	-7.26587	112.74741	6	f
+PRO 1 RRI Jember	Jalan Letjen Panjaitan 61, Jember	-8.17952	113.70950	5	
+RRI Hydrofarm	Unnamed Road, Kudus	-6.82019	110.90538	5	

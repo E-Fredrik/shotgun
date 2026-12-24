@@ -1,0 +1,21 @@
+Angkasa Computer	Jl. Imam Bonjol, Tuban	-6.96661	111.76458	9	
+Sate Banyu Urip	Jl. Imam Bonjol No.12, Tuban	-6.96877	111.77699	9	f
+Lesehan Kembang Arum	Jl. Imam Bonjol, RT.04/RW.01, Tuban	-6.96947	111.77821	9	f
+KUA Kecamatan Singgahan	Jl. Imam Bonjol No.453, Tuban	-6.96661	111.76628	8	
+Ayu Motor	Jl. Montong Tuban No.RT. 1, RW.1	-6.96729	111.77987	8	
+Warung Anjlok Mbak Tik	Ruko Perempatan Anjlok Jl. Panglima Sudirman No.3, Tuban	-6.96994	111.77893	8	f
+Politeknik Pertanian dan Peternakan Mapena	Jl. Imam Bonjol, Tuban	-6.96652	111.76587	8	
+Indomaret Singgahan	Jalan Kampung Parit Baru & Parit Singgahan, Tuban	-6.97007	111.77942	8	s
+Bakso Cakil Singgahan	RT 11 RW 04 Tunggulrejo singgahan Tuban	-6.96635	111.76373	8	f
+Spbu Podang	Jalan Raya Jatirogo, Tuban	-6.96609	111.76201	8	g
+Goebog Coffee	Jl. Panglima Sudirman No.RT. 01, RT.01/RW.01, Tuban	-6.97013	111.77909	8	c
+Laundry Qu	depan SPBU Podang, Kecamatan Singgahan	-6.96627	111.76157	7	
+Mie Ayam Jogan	singgahan, Kecamatan Singgahan	-6.96907	111.77928	7	f
+RTH Singgahan - Tuban	Podang singgahan tuban	-6.96582	111.76183	7	
+Outbound Jatiwangi	Jl. Raya Merakurak - Jenu, Kedungsari, Tuwiri Wetan,Montong, Tuban	-6.96650	111.76624	7	
+Outbond Jatiwangi Tuban	Jl. Imam Bonjol, Ngaglik, Laju Lor, Singgahan, Kabupaten Tub	-6.96787	111.76964	7	
+Warung Bakso Dan Mie Ayam Anjlok	Jl. Panglima Sudirman, Tuban	-6.96990	111.77888	7	f
+Kolam Renang Tirtamulya	Tuban	-6.96635	111.76373	5	
+Balai Benih Ikan Jojogan	Jalan Raya Bojonegoro-Jatirogo, Mulyoagung, Singgahan, Tuban	-6.96897	111.77674	5	
+Kantor Pos Jojogan	Jalan Raya Jatirogo, Tuban	-6.96847	111.77396	5	
+Maos Sholawat15	singgahan,lajulor,gomang, Tuban	-6.96635	111.76373	5	

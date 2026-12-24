@@ -1,0 +1,10 @@
+MIN 13 Ngawi	Jl. Desa Babadan - Pangkur, Ngawi	-7.51289	111.57373	9	
+dua garis waktu	Bayur, Babadan, Kec.Pangkur, Kabupaten Ngawi	-7.51311	111.57145	9	
+MHNT Craft Babadan Pangkur	Babadan Pangkur, Kediri	-7.51236	111.57905	8	
+SDN Babadan 1 Pangkur	Jl Raya Utara Pasar Desa Babadan Kecamatan Pangkur, Ngawi	-7.51413	111.57082	8	
+Babadan Pangkur Ngawi Dkh Bende Dsn Tengahan, Kecamatan Pangkur, Jawa 	Babadan Pangkur Ngawi Dkh Bende Dsn Tengahan, Kecamatan Pang	-7.51430	111.57133	7	
+Mbs (Mijil Berkah Sejahtera)	Jl. Raya Nguluh - Kasren, RT.003/RW.016, Nguluh, Babadan, Ke, Kecamatan Pangkur	-7.51554	111.56284	7	
+Pondok Pesantren Baitul Akbar	Desa Babadan, Kecamatan Pangkur, Ngawi	-7.51818	111.57316	7	
+Pelajar NU Pangkur	Dsn. Nguluh, Ds. Babadan, Kec. Pangkur, Kab. Ngawi	-7.51232	111.57905	6	
+Pondok Pesantren Baitul Akbar	BABADAN PANGKUR NGAWI	-7.51413	111.57866	6	
+Warung Kopi Buk Tri	loran1, Jl. Raya Desa Babadan, Jawa	-7.51241	111.57844	4	c

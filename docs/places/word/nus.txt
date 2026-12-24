@@ -1,0 +1,887 @@
+NUSAC Computer	Jl. Puntodewo No.3, Blitar	-8.14012	112.14304	9	
+PT Nusantara Medika Utama	Jl. Hayam Wuruk No.88, Mojokerto Kota	-7.45797	112.43887	9	
+SMA Islam Nusantara	Jl. Mayjen Haryono XXI/30, Malang	-7.93697	112.60841	9	
+PT. Luas Nusantara	Jl. Hayamwuruk No.102, Bojonegoro	-7.14729	111.88257	9	
+Jaringanku Sarana Nusantara	Jl. Pratomo No.40, RT.004/RW.001, Pati	-6.74037	111.02174	9	
+Jet Print Nusantara	Jl. Sultan Agung No.29-31, Ponorogo	-7.86744	111.47491	9	
+Optik Nusa	Jl. Sumatra No.129, Jember	-8.17093	113.70995	9	
+Optik Nusa Raya Sidoarjo	Jl. Ngampelsari, RT.02/RW.03, Sidoarjo	-7.49425	112.72054	9	
+Apotek Nusa Cendana Farma	Jl. Blora No.625, Tuban	-6.88876	111.65617	9	h
+Nusantara Keramik Sda	Jl. Raya Kepadangan No 180, Sidoarjo (depan masjid, sebelah 	-7.48099	112.64610	9	
+NusaBay Menjangan	Kotal Beach, West Bali National Park, Buleleng, Singaraja, Sumberklampok	-8.12118	114.51345	9	
+Nusaraya Tour and Travel	Ngagel Jaya Selatan St No.115A, Surabaya	-7.29357	112.75764	9	
+SMK Nusantara	Jalan K H Shobari 48, Jombang	-7.60486	112.26076	9	
+PT. Perwita Nusaraya	Jalan Raya By Pass KM 31 Kraton Krian, Sidoarjo	-7.40611	112.56472	9	
+Hotel O Nusantara	JL Gambiran - Genteng, Banyuwangi	-8.37139	114.14584	9	
+Nusantara Sakti Nguter	Jl. Raya Nguter No.15, Sukoharjo	-7.74611	110.87959	9	
+CV. Berkah Nusantara	Jl. Perak Timur No.132, RT.001/RW.05, Surabaya	-7.22503	112.73200	9	
+Gereja Kristen Injili Nusantara Agape	Jl. Raya Blitar No.10, Tulungagung	-8.10483	112.01913	9	m
+PHD Nusantara	Jalan Raya Durenan 10, Trenggalek	-8.11238	111.82272	9	f
+Gereja Kristen Injili Nusantara Kalfar	Jl. Werkudoro No.33, Malang Kota	-7.98509	112.64475	9	m
+Jaya Nusantara Komputer	Jl. Basuki Rahmat No.80, Bojonegoro	-7.15653	111.89169	9	
+LPI. NUSBA	Bulmatet Karangpenang, Sampang	-7.02443	113.39848	9	
+PT.Bajra Bumi Nusantara	PT.Bajra BN, Lumajang	-8.14363	113.18134	9	
+MI Fajar Nusantara	Dusun Tangi Desa, Jembrana	-8.37255	114.59792	9	
+Sekolah Tinggi Alkitab Nusantara	Jl. Bandulan Bar. No.332, Malang Kota	-7.98029	112.59988	9	
+Nusantara Warunk Kopi Premium	Jl. Bronggalan II No.42, Surabaya	-7.25546	112.76711	9	c
+Sambal Pencit Selera Nusantara	Putat Jaya C Bar. Gg. I No.55, Surabaya	-7.28215	112.71600	9	f
+Nusantara vape	Jl. Pilang Widya, Pilangbango, Kec. Kartoharjo, Kota Madiun,, Madiun Kota	-7.62022	111.54864	9	f
+Sumber Nusantara Aditya Pratama	Jalan Margomulyo Indah 11, Surabaya	-7.24303	112.66733	9	
+RICA NUSANTARA	Jl Jawa 37, Magetan	-7.65139	111.32591	9	
+Nusa Motor Ponorogo	Jl. Jenderal Sudirman No.11-15, Ponorogo	-7.87203	111.46377	9	
+PT Petro Oxo Nusantara	Jl. Gubernur Suryo No.134, Gresik	-7.15006	112.64432	9	
+Al Fatih Nusantara Sawur	Jalan Mundu 29, Madiun Kabupaten	-7.58152	111.74837	9	
+PT Seger Agro Nusantara	Jalan Raya Sumengko 31, Gresik	-7.39030	112.55730	9	
+Gereja Kristen Injili Nusantara Adonai Madiun	Jl. Melati No.18, Madiun	-7.62112	111.53407	9	m
+Bmt Ugt Nusantara	Jl. Raya Sidogiri, Barat Lapangan RT.03/02 Sidogiri Kraton, Pasuruan	-7.66710	112.83746	9	
+Yayasan Pondok Pesantren Uniq Nusantara	RT.01/RW.01, Malang Kabupaten	-8.19682	112.72805	9	
+PT Madurasa Unggulan Nusantara	Jl. RM Said, Wonogiri	-7.79492	110.90551	9	
+Pusdiklat III Pimpinan Pusat Pagar Nusa	Jl. Karah Agung III No.32, RT.001/RW.10, Surabaya	-7.31225	112.71658	9	
+PT. Putra Leo Nusantara	Jl. Raya Juwana - Pati No.KM. 4	-6.72411	111.12202	9	
+Nusantara Edupark	Raya Dungus kelurahan munggut mojopurno wungu, Madiun	-7.65714	111.56065	9	
+Literasi Nusantara	Jalan Joyo Agung B/11, Malang	-7.93828	112.58199	9	
+MTs Nusantara Kota Probolinggo	Jalan Sunan Giri 52, Probolinggo	-7.77977	113.23210	9	
+Klinik Nusa Medika Meritjan	Jl. Merbabu No.12A, Kediri Kota	-7.78079	112.00432	9	h
+Nusantara Apotik	Jalan Undaan Kulon 109, Surabaya	-7.24901	112.74631	9	h
+Kedai Kopi Nusantara Pandan Arum	Jl. Raya Tirtowening Pacet No.1, Mojokerto Kabupaten	-7.60754	112.53339	9	c
+Samudra Nusantara	Jalan Griya Mapan 4, Sidoarjo	-7.36420	112.77451	9	
+Garden, Resto & Therapy Suwuk Nusantara	jl.Tombo ati dsn.sendangsari ds.tambirejo kec.toroh kab.grob	-7.02329	110.92148	9	
+PT Weltes Energi Nusantara	Jl. Raya Kedamean No.168, Gresik	-7.30669	112.56505	9	
+PT. Wax Industry Nusantara	Jl. Raya Ngawi - Caruban No.KM04	-7.41089	111.48075	9	
+PT Karunia Usaha Nusantara	Jalan Griya Sejahtera 57, Sidoarjo	-7.38465	112.71304	9	
+Yayasan Lentera Anak Nusantara	Jalan Desa Paowan 5, Situbondo	-7.70848	113.96799	9	
+PT Tiara Abadi Nusantara Jaya	Jl. Raya Dupak 63, Ko Mutiara Dupak Blok E-10, Gundih, Bubut, Surabaya	-7.24668	112.72501	9	
+PT Nusantara Mulia Abadi	kav 25 No. 222, Jl. Kedung Cowek, Surabaya	-7.23168	112.77473	9	
+SD Pilar Nusantara	jl diponegoro, Tuban	-6.89113	112.04996	9	
+Sekolah Tinggi Ilmu Kesehatan Wira Husada Nusantara	Jalan Kecubung 2, Malang Kota	-7.93486	112.60073	9	
+Dharma Nusa Group Kediri	Jalan Urip Sumoharjo 350, Kediri	-7.84301	112.00848	9	
+SMP Mandala Nusantara	Jl. Raya Kramat, RT.004/RW.004, Pasuruan	-7.61277	112.85900	9	
+Pt.energi Nusantara Perkasa	Jalan Harun Tohir 16, Gresik	-7.16774	112.66569	9	
+Nusantara book store	Semarang St No.55, Surabaya	-7.25193	112.72882	9	
+Nusanet Surabaya	Rukan Graha Asri, Jl. Ngagel No.179 – 183 Blk RK No. 12 A-B, Surabaya	-7.29592	112.74329	9	
+Nusantara Fitness Center	Jl. A. Yani No.51, Magetan	-7.65350	111.32606	9	
+SMK Nusantara Turi Lamongan	Kemlagigede Turi Lamongan	-7.06632	112.38795	9	
+Mitra Flora Nusantara	Jl. Mawar Putih No.85, Batu	-7.84331	112.52422	9	
+PT Traktor Nusantara Cab.Surabaya	Jalan Jemursari 63, Surabaya	-7.32305	112.74169	9	
+SRI Sultan Prigen Masakan Khas Nusantara	Jl. Raya Prigen No.23, Pasuruan	-7.66666	112.66736	9	f
+Showroom Pusat Mobil Nusantara	Jl. Raya Muncar No.105, Banyuwangi	-8.40655	114.27405	9	
+CV.CAKRA NUSANTARA, Palur	Jalan Raya Palur 204, Karanganyar	-7.57039	110.87726	9	
+Sekolah Tinggi Alkitab Nusantara	Jalan Raya Bandulan 332, Malang Kota	-7.97355	112.62706	9	
+Menaksopal Link Nusantara	Jl. Raden Saleh No.13D, Trenggalek	-8.05001	111.71504	9	
+Radjateh Nusantara Gatak	Jl. Danyang - Kuwu, Grobogan	-7.12038	110.99773	9	c
+Nusatec	Jl. Amuntai No.48, Gresik	-7.14395	112.61333	9	
+Indah Pelangi Nusantara	Jalan Alas Malang 99, Surabaya	-7.26216	112.64301	9	
+PT Cendana Putra Nusantara	Jalan Tegalsiwalan, Probolinggo	-7.87467	113.25990	9	
+Toko Sembako Sinar Nusantara	Jl. Bhayangkara, RT.01/RW.01, Magetan	-7.68385	111.41729	9	s
+CV. Cahaya Nusa - Toko Bangunan dan Scaffolding	Jl. Masjid, Desa Karangrejo, Kecamatan Ngasem, Kabupaten Ked	-7.79016	112.04224	9	
+kost el nusha	Gg. XII No.48, Gresik	-7.17919	112.66003	9	
+Alfamidi Super Nusa Indah	Jl. Raya Sragen - Solo No.km 7, Karanganyar	-7.55905	110.88236	9	s
+Bank Nusamba Srono	Jl. Raya Jember Dusun Kebaman Srono, Banyuwangi	-8.31525	114.28699	9	a
+PT. Sekar Nusa Baruna Surabaya	Jl. Rungkut Industri IV No.14, Surabaya	-7.33333	112.75455	9	
+PT. Bina Religi Nusantara	Jl. Raya Ngandengan RT 01/01 Tegalrejo, Selopuro, Blitar	-8.09549	112.16341	9	
+Toko Listrik Sinar Nusantara	Jl. Kariyo Tamat, Sukoharjo	-7.68189	110.87819	9	
+Berkat Karya Nusantara	Jl. Pulosari III No.49A, Surabaya	-7.29978	112.72040	9	
+Nusa Bhakti Trans	Jalan Raya Cepu - Blora No 37, Wonorejo, Cepu, Karangboyo, C	-7.13562	111.58370	9	
+Batik Nusantara	Jl. Puri Jambangan Baru III, Surabaya	-7.32173	112.71973	9	
+Optik Nusa Jaya	pertokoan Pengkok Square, Jl. Dr. Soetomo Pengkok, RT.04/RW., Bojonegoro	-7.16407	111.61185	9	h
+TV9 Nusantara	Jalan Raya Darmo 96, Surabaya	-7.28935	112.73883	9	
+PT Perkebunan Nusantara XI	Jalan Merak 1, Surabaya	-7.23829	112.73470	9	
+Rula Nusantara	Jl. Kutisari Sel. XV No.63, Surabaya	-7.33829	112.74473	9	
+Tani Nusantara Blitar	Jl. Cipunegara RT02 RW03 no.22 Gogolatar, Kaweron, Talun, Bl	-8.07674	112.30280	9	
+Nusantara T-shirt Production	Jl. Hamid Rusdi Timur IV/305 RT 01 RW 15 kel. bunulrejo Kec , Malang	-7.97229	112.64530	9	
+PT Media Nusa Mandiri	Jl. Griyo Mapan Utara No.AA 42, Sidoarjo	-7.36520	112.76511	9	
+Warkop nuskustom	Jl. Ikan Nus No.8, Malang Kota	-7.93408	112.63704	9	c
+KB-TK Taman Nusa Indah	Jl. Lb. Indah Utara VI No.20, Surabaya	-7.23726	112.78239	9	
+Nusantara Bottle Shop	Jalan Gajah Mada 103, Batu	-7.87039	112.52591	9	f
+Rajawali Nusindo PT	Jalan Delima 7, Malang	-7.97696	112.61300	9	
+PLN Nusantara Power	Jalan Ketintang Baru 11, Surabaya	-7.31858	112.72720	9	
+Optik Nusantara	Jl. Ranugrati No.29, Malang Kota	-7.98084	112.65337	9	
+Global Nusa	JL IMAM BONJOL, RT.003/RW.003, Banyuwangi	-8.44068	114.31699	9	
+BPR Krian Nusantara	Jl. Imam Bonjol No.4A, Sidoarjo	-7.41141	112.57478	9	a
+Berdikari Meubel Nusantara	Jalan Raya Kluncing Desa Petungasri Pandaan - Pasuruan	-7.66066	112.69042	9	
+SMK Nusantara	Jl. Raya Balerejo-Muneng Desa No.123, RT.12/RW.2, Madiun	-7.55603	111.58342	9	
+Gethuk Pisang Citra Rasa Nusantara	Jl. Kertosono - Tulungagung No.39, Kediri Kabupaten	-7.86970	112.00246	9	f
+Ikan Nusantara	Jl. Jayanegara No.177, Mojokerto Kabupaten	-7.48686	112.43996	9	f
+Nusa Indah Store	Jl. KH, Jl. KH. Moh. Kholil No.105, Bangkalan	-7.03644	112.74253	9	
+Warung Nusakambangan 78	Jl. Nusakambangan, Malang Kota	-7.98828	112.62863	9	f
+LPD Desa Nusasari	NUSASARI, Jembrana	-8.27162	114.50424	9	a
+Jasa Nusantara	Jl. Gajah Mada No.16, RT.1/RW.3, Blitar	-8.07867	112.33059	9	
+SMK Kesehatan Nusantara Pamekasan	Jl. Raya Nyalaran, Pamekasan	-7.13609	113.49656	9	
+PHD Nusantara	Jalan Raya Durenan 10, Trenggalek	-8.09824	111.81165	9	f
+Klinik Pratama Nusa Medika Pesantren Baru	Jl. Mauni No.334, Kediri	-7.83602	112.05541	9	
+PT Multiverse Offroader Nusantara	Ruko Jl. Dieng No.1-C, Malang Kota	-7.97362	112.61549	9	
+Nusa Optik	Jalan Lurah Surodarmo 20, Nganjuk	-7.60316	111.89167	9	
+Toko Buku Nusantara	Jalan Dokter Wahidin No.1, Bojonegoro	-7.15539	111.88270	9	
+Guest House Syariah Nusaindah 2	Jalan Raya Tlekung 2, Batu	-7.90839	112.53845	9	
+SMK Kesehatan Nusantara	Jalan Simpang Dukuh 11, Surabaya	-7.26212	112.74236	9	
+PT. Multi Aneka Pangan Nusantara	Jalan Kalisari 1 8, Surabaya	-7.25097	112.74770	9	f
+Asrama Mahasiswa Nusantara	Jalan Siwalankerto 2, Surabaya	-7.33761	112.73074	9	
+Smk Nusantara Bangorejo	Jln kyai mujahid sambirejo, Banyuwangi	-8.50549	114.15282	9	
+Sarang Kopi Nusantara	Jl. raya deandles Karang Mangu Sarang, Rembang	-6.74996	111.68468	9	c
+PT Adhitama Mitra Nusantara	Jalan Bangah Jaya Indah II 504, Sidoarjo	-7.37427	112.71390	9	
+Kantor Regional Telkomedika Jawa Timur & Bali Nusra	Jl. Ketintang No.152, Surabaya	-7.30991	112.72762	9	
+Pasar Apung Nusantara	Jalan Raya Sultan Agung, Batu	-7.87865	112.51928	9	f
+Indah Nusantara Homestay	Jl. Ternate 68413 No.22 2, RT.03/RW.03, Banyuwangi	-8.19465	114.37736	9	
+PT. Pramudya Mulya Nusantara	Jalan KH Syafii 70, Gresik	-7.14100	112.60371	9	
+Nusantara Grocery	Toko Nusantara, Jl. K H Agus Salim No.145, Malang Kabupaten	-8.13228	112.57271	9	
+Nusantara Coffee	Jl. Pesantren Ngalah Gang Nusantara No.Rt.04, RT.04/RW.2, Pasuruan	-7.75778	112.73154	9	c
+TK Nusa Indah 02	Jl. Kinanti No.10, Batu	-7.85795	112.51315	9	
+Pt. Ikhlas Mulia Teknik Nusantara	Jl. Rukun, Bojonegoro	-7.14799	111.87303	9	
+Sumber Logam Nusantara PT	Jalan Ngaglik 19, Surabaya	-7.24914	112.75214	9	
+Cahaya Teknik Nusantara Surabaya	Jalan Raya Sukolegok 10, Sidoarjo	-7.37845	112.70033	9	
+PKBM Lentera Nusantara	jl. sido luhur 102 Ngadilangkung Kepanjen, Malang	-8.11153	112.57343	9	
+Sma Wd Taruna Sakti Nusantara	Malang Kabupaten	-8.17017	112.70534	9	
+SMA Nusantara Bungah	Jl. Merdeka Gg. I No.5, Gresik	-7.03486	112.52772	9	
+Restoran Nusantara	Jalan Raya Kertajaya Indah 303, Surabaya	-7.28014	112.77493	9	f
+Supernova Global Nusantara	Jl. Suroharjo, Jombang	-7.51000	112.22300	9	f
+Warkop Nusantara	Jalan KH Ahmad Dahlan, Kediri	-7.79690	112.00259	9	c
+Travel Nusantara Mandiri	Jalan Ikan Lodan 37, Malang	-7.93439	112.63891	9	
+PT Rahayu Indah Nuswantoro	Jalan Taman Kebun Raya A1 No 9, Malang Kabupaten	-7.94377	112.70413	9	
+Cahaya Teknik Nusantara	Sidoarjo	-7.37484	112.69418	9	
+PT. Utama Sejahtera Nusantara	Perumahan Griya Utama 14, Bangkalan	-7.04418	112.75628	9	h
+KPS Nusantara Gresik	Perum Jl. OMA Indah Menganti No.F.6 No. 1, RT.27/RW.09, Gresik	-7.29326	112.55654	9	
+Kopi Kopen Kopi Nusantara	Jalan Raya Becirongengor RT.4/RW.2, Sidoarjo	-7.41500	112.64204	9	c
+PO. Luas Nusa Trans	Jl. Raya PUK No.117, Bojonegoro	-7.17821	112.00041	9	
+Apotek Nusa	Jl. Rajekwesi No.47, Bojonegoro	-7.16151	111.87045	9	h
+Marga Nusantara Jaya. PT	Jalan Berbek Industri 3 23, Surabaya	-7.33991	112.75492	9	h
+Driver lintas nusantara	Jl. Sido Dadi RW001 No.RT002, Malang Kabupaten	-8.18564	112.54478	9	
+Forza Nusantara Steel	Komplek Pertokoan Sulung Mas No.17, Surabaya	-7.24474	112.73970	9	
+Nusantara sakti sragen	Jalan Raya Sukowati 468, Sragen	-7.42590	111.02934	8	
+Kopi Nusantara Jolly Roger	No, Jl. Simo Pomahan I No.24 i, Surabaya	-7.26638	112.70680	8	c
+Nicko Nusa	Jalan Villa Bukit Mas 27, Surabaya	-7.29347	112.70786	8	
+PT Duta Lintas Nusa Surabaya	Jl. Raya Surabaya - Malang No. 5, Pasuruan	-7.58303	112.69044	8	
+PT. Nusakargo Sentral Mandiri	Geluran Trade Center, Sidoarjo	-7.36424	112.69579	8	
+Nusantara Optik	Jalan Brigjen Slamet Riyadi 124, Malang	-7.96616	112.62870	8	
+Wiyata Nusantara	Jalan Simo Kwagean Kuburan 44, Surabaya	-7.27294	112.71709	8	
+Taruna Nusa Harapan	Jl. Letkol Sumarjo No.67, Mojokerto Kota	-7.46412	112.43546	8	
+Nusantara Mart Pacitan	National Rte 3, Pacitan	-8.19570	111.09555	8	
+PT. Skynet Lintas Nusantara	Gg VIII No.01, RT.03/RW.07, Gondang, Randuangung, Kecamatan , Malang	-7.86353	112.68128	8	
+Dwikarya Prasetya Nusantara	Jl. Penjaringan Tim. No.50, Surabaya	-7.31750	112.78389	8	
+Stokist Natural Nusantara - NASA Jember	Jalan Trunojoyo 22, Jember	-8.17521	113.70349	8	
+PT. Al Refada Nusantara	Jl. Ciliwung No.74-D, Surabaya	-7.29483	112.73378	8	
+Nusantara 77 Aquatic	Jl. Gresik No.617, Tuban	-6.89692	112.08481	8	
+Cahaya Teknik Nusantara	Sidoarjo	-7.37175	112.69651	8	
+Coffe Nusantara	Jl. Raya Tuban, RT.06/RW.02	-6.90007	112.16644	8	c
+Es Teh Nusantara Raden Wijaya Probolinggo	Jl. Raden Wijaya, Probolinggo	-7.75978	113.23049	8	c
+Pagar Nusa Gudo Jombang	Dusun Kasemen, No.50 Desa Wangkalkepuh, Kecamatan Gudo, Kabu	-7.62321	112.17621	8	
+BMT UGT Nusantara	Jl. Raya Wringin, Bondowoso	-7.81899	113.75805	8	a
+PT. Nusantara Surya Sakti	Jl. Arjuno No.117, Surabaya	-7.26551	112.72765	8	
+Nusamba Rogojampi	Jalan Raya Rogojampi, Banyuwangi	-8.30142	114.29974	8	a
+Rujak Pujasera Nusantara	Jl. Blimbing Indah Megah No.E1 4, Malang Kota	-7.93747	112.65835	8	f
+Panalpina Nusajaya Transport	KOPERASI MULTI NASIONAL CIPTA, Jl. Basuki Rahmat No.809, Surabaya	-7.27276	112.74167	8	
+SMA Nusantara	Jalan Brawijaya 1, Balongpanggang, Balung Panggang, Gresik	-7.27409	112.44678	8	
+Graftex Nusa Prima	Jalan Tuban II 42, Surabaya	-7.23959	112.72266	8	
+Sanwa Antar Nusa	Jalan Kalimas Baru 26, Surabaya	-7.22125	112.73657	8	
+Dapur Nusantara	Jl. Benteng Pancasila No.27, Mojokerto Kota	-7.47102	112.44698	8	f
+Sanggrila Lintas Nusantara	Unnamed Road, Blitar	-8.11284	112.14050	8	
+Martabak Nusantara	Jl. Sedap Malam, Pasuruan	-7.65524	112.69343	8	f
+Warkop Nusantara Bahagia	Jl. Panglima Sudirman Jl. Nasional 1, RW.1, Jombang	-7.58834	112.13529	8	c
+Kampus Nusantara	Universitas PGRI Adi Buana, Jl. Dukuh Menanggal XII Surabaya	-7.34328	112.72632	8	
+Raja Pindang Nusantara	Jl. Bhakti No.79, Kudus	-6.80198	110.85160	8	f
+Wiyasa Teknologi Nusantara PT	Jalan Imam Bonjol 120, Surabaya	-7.28431	112.73666	8	
+PT. Veseltek Persada Nusantara	Pakuwon centre - Tunjungan City Superblock, Jl. Embong Malan, Surabaya	-7.26153	112.73949	8	
+Toko Bangunan Nusantara	Jl. Cokroaminoto No.115, Malang Kota	-7.97319	112.63653	8	
+BPR Nusamba Wlingi KPO	JL Raya Tangkil No. 9A Wlingi, Blitar	-8.08544	112.32840	8	a
+Soto Nusantara Bu. Har	Gg. Statistik No.10A, Jember	-8.15372	113.69465	8	f
+CV. Kalaseba Nusantara	Jalan KH Yusuf 43, Malang	-7.99311	112.65476	8	
+Mitra Lintas Nusantara	Jl. Pesapen No.3B, Surabaya	-7.23393	112.73237	8	
+CV. Linggis Nusantara	Jalan Raya Peganden 2, Gresik	-7.00413	112.56207	8	
+CV. Linggis Nusantara	Jalan Raya Peganden 2, Gresik	-6.98864	112.56705	8	
+Nusantara Packindo	Jl. Dr. Sutomo No.34, Banyuwangi	-8.21472	114.37202	8	f
+Yayasan Generasi Madani Nusantara	Jln. Gemanusa, Dusun Sumberkepuh RT 02 / RW 06 Desa Klurahan	-7.65537	112.06548	8	
+Nusantara Fotocopy and Print	Jl. Tawangmangu No.29, Malang Kota	-7.96202	112.63067	8	
+Komando Usaha Nusantara Citra Internasional Jaya Abadi	Jl. Semolowaru Elok No.29 Blok K No, Surabaya	-7.30520	112.77410	8	
+Oleh-Oleh Nusantara Pong Tahu and Takwai	Jalan A. Yani 6, Kediri	-7.81581	112.02600	8	f
+Koperasi Karyawan Nusantara Plywood	Jalan Kapt Darmo Sugondo 56, Gresik	-7.19080	112.65355	8	
+Mahkota Alam Nusantara Furniture	Jalan Gatot Subroto RT 15 RW 04 Sedayu, Malang Kabupaten	-8.18108	112.69225	8	
+Angkringan Team Lewong Nusantara	Jl. Jember-Banyuwangi, Dusun Wadung Kamidin	-8.32503	114.08182	8	c
+Kopithink Nusantara	Jalan Dr Ir Haji Soekarno 390, Surabaya	-7.31911	112.78011	8	f
+Nusa Raya Cipta PT	Jalan Darmokali 60, Surabaya	-7.29224	112.74145	8	
+galeri_dahayu_karya_nusantara	Jalan Danau Limboto A/4, Malang	-7.96990	112.66187	8	
+BPR Dwi Cahaya Nusa Perkasa	Ruko Rejoso 11A-B, Jalan Raya Mojorejo, Mojorejo, Batu	-7.89056	112.54790	8	a
+Primavit Bhakti Nusantara	Jl. Raya Pepen No.177, Malang Kabupaten	-8.08826	112.58717	8	
+AHASS Cahaya Unggul Nusantara I	Jalan A. Yani 57, Madiun	-7.62416	111.51786	8	
+Warkopie Nusantara	Jalan Trunojoyo 8, Malang Kabupaten	-8.14871	112.57602	8	f
+Nusantara Ojek	Taman Bungkul St No.25, Surabaya	-7.29076	112.74053	8	
+Nusantara Ponsel	Jl. Ki Hajar Dewantara No.38, Sidoarjo	-7.41225	112.57810	8	
+Mie Ayam Nusantara	Jl. Putat No.35, Surabaya	-7.27858	112.72055	8	f
+Griya Batik Nusantara	Jl. Letjen Sutoyo No.20, RT.12/RW.03, Kediri Kabupaten	-7.92476	112.12700	8	
+Apotek Nusantara Medika	Jl. Cemara No.169, Blitar	-8.10934	112.15704	8	h
+PT Nusantara Surya Sakti Malang	Jalan Soekarno Hatta D/510, Malang	-7.94104	112.62295	8	
+PT Perkebunan Nusantara XII	Jl. Dokter Wahidin No.54, Malang Kota	-7.96746	112.63610	8	
+LPI. NUSBA	Bulmatet Karangpenang, Sampang	-7.00969	113.37467	8	
+PT Agrindo Cipta Nusa	Jl. Semarang No.114 b2 b, Surabaya	-7.24978	112.73170	8	f
+Bank Nusamba Kepanjen	Jalan Panglima Sudirman 19, Malang Kabupaten	-8.12913	112.57025	8	
+Trivia Nusantara	Ruko Section One, Blok D-12, Jl. Rungkut Industri Raya No.1, Surabaya	-7.32910	112.75188	8	
+Nusantara Multi Agro PT	Jalan Perak Timur 228, Surabaya	-7.21930	112.73312	8	
+BPR Nusamba Ngunut. PT	Jalan Raya Sambi, Kediri Kabupaten	-7.98752	112.03642	8	a
+WOM Finance Jawa Timur - Bali & Nusa Tenggara	Jalan Raya Waru 19, Sidoarjo	-7.37501	112.72746	8	
+Institut Nusantara Surabaya	Jalan Raya Rungkut Kidul 15, Surabaya	-7.33081	112.76539	8	
+PT Suryagita Nusaraya	Jalan Sedati DS, Komplek, Jl. Pergudangan Meiko Abadi No.1 B, Sidoarjo	-7.38842	112.74944	8	
+Bank Nusamba Kepanjen	Jalan A. Yani 45, Malang Kabupaten	-8.12634	112.57098	8	
+WARUNG NUSANTARA BU JUM Nasi Empok Nasi Jagung	Jl. KH. Ahmad Dahlan No.8c, Malang Kabupaten	-8.13197	112.57385	8	f
+PT BPR Nusumma Jatim Pusat	Jl. Sukarno Hatta Blok B20-B21, Jombang	-7.53669	112.25189	8	a
+Benua Biru Nusa PT	Jalan Perak Timur 512 Bl E/9, Surabaya	-7.21812	112.73312	8	
+PT Dharma Motortama Nusantara	Jl. Kedung Doro Blok IB No.80, RT.003/RW.13, Surabaya	-7.26579	112.72999	8	
+Optik Nusa	Jl. Dokter Wahidin Sudiro Husodo, Pasuruan	-7.65906	112.90218	8	
+Nusantara Jaya Group	Jl. Kh. Hasyim Asy'ari, Kediri Kota	-7.82857	112.00548	8	
+Graha Nusantara Mwc Nu Buduran	Jalan Raya Wadungasih, Sidoarjo	-7.42055	112.73354	8	
+Toko Nusantara Mebel	Jl. Barito No.9, Blitar Kota	-8.09322	112.16138	8	
+CV Indocat Nusatama Perkasa (Every Paint)	Jl. Kalikepiting No.169, Surabaya	-7.26380	112.77599	8	
+Sumber Nusantara	Dusun Karang Sari, RT.02/RW.01, Blitar	-8.02650	112.02387	8	
+Martabak Nusantara	Jl. Lawu Badranasri No.425, Karanganyar	-7.59428	110.94254	8	f
+Depot Nusa Indah	Jl. Raya Karang Asem No.4, Surabaya	-7.25489	112.76571	8	f
+TK Nusa Harapan	Jalan Rungkut Menanggal Harapan Bl T, Surabaya	-7.33866	112.77465	8	
+Nusantaratrip Malang	Jl. Hamid Rusdi Tim. No.350, Malang Kota	-7.97379	112.64863	8	
+CV Jalacu Nusantara Motor	Jl. Raya Dungus No.23, Madiun	-7.64875	111.55173	8	
+Nusa Utama Alexsindo PT	Jalan Mayjen Sungkono Kompl Darmo Park I Bl IV-B/10-11, Surabaya	-7.28841	112.72373	8	
+Skyland Nusantara	Jalan Dr Sutomo 26, Malang	-7.97108	112.63509	8	
+Gereja Kristen Injili Nusantara Bethesda Surabaya	Jl. Lb. Indah Utara III No.11A, Surabaya	-7.23960	112.78259	8	m
+Sapta Pusaka Listrik Nusantara	Pajejeran Gununggangsir, Beji, Pasuruan	-7.59507	112.76477	8	
+LPI. NUSBA	Bulmatet Karangpenang, Sampang	-7.03685	113.37299	8	
+Jati Terang Nusa	Jalan Ketintang Wiyata 26, Surabaya	-7.31289	112.72508	8	
+Jilbab Nusantara	Jl. Pramuka No.161, Kediri Kabupaten	-7.89606	111.99863	8	
+Pt.rajawali Nusantara Indonesia	Jalan Undaan Kulon 57/59, Surabaya	-7.25175	112.74453	8	
+Koperasi Karyawan PT Perkebunan Nusantara X	Jalan Jembatan Merah 3-11, Surabaya	-7.23806	112.73726	8	
+Gadai Sakti Nusantara	Samping Indomaret, Jl. Hos Cokroaminoto No.3, Kudus	-6.81039	110.85435	8	
+SMK Swasta Nusantara Gubug	JL. Letjend Suprapto, Grobogan, Kuwaron, Gubug	-7.15386	110.95090	8	
+Klinik Rawat Inap Nusantara	Malang Kota	-7.98412	112.63274	8	h
+LKP Nusa Indah Jombang	Jl. Raya Gambiran No.119, Jombang	-7.56983	112.33948	8	
+AHASS Nusantara Putra Motor 07825	Jl. Jend. Ahmad Yani No.112, Ponorogo	-7.87805	111.46959	8	
+PT Bela Krosea Nusantara	Lamongan	-6.90353	112.17836	8	
+Gereja Kristen Injil Nusantara ( G.K.I.N )	Surabaya	-7.24015	112.78250	8	m
+Turangga Titian Nusantara	Jalan Wadungasri 69, Sidoarjo	-7.34361	112.76797	8	
+Kedai Kopi Nusantara	Pasar Sekar Asri Blok B.11 Jalan Raya Sekarpuro, Sekarpuro, Malang Kabupaten	-7.96680	112.68002	8	c
+LKSA Lentera Anak Nusantara	Jalan Desa Sumber Kolak 1, Situbondo	-7.70782	113.96714	8	
+Agries Nusantara	Jl. Gajah Mada I No.75, Surabaya	-7.30402	112.72057	8	
+Pelangi Nusantara Kindergarten	Jl. Raya Mojo Gg. Merapi No.80, Kediri Kabupaten	-7.89242	111.96584	8	
+Bank Perkreditan Rakyat Krida Dhana Citra Nusa	Jalan Semeru Selatan 316, Malang	-8.21094	112.74861	8	a
+Nusantara Beton	Jalan Sumput 6, Gresik	-7.35364	112.61356	8	
+PT Tanama Persada Nusantara	Jl. Delima Perum Bumi Citra Praja Blok D No. 5 Ponorogo - In	-7.86634	111.47804	8	
+P3MI PT. Perwita Nusaraya	Jl. Raya By Pass KM 31, Krian, Sidoarjo	-7.39248	112.62251	8	
+Penamas Nusa Prima PT	Jalan Bandulan 92, Malang	-7.98340	112.60855	8	
+LKSA Lentera Anak Nusantara	Jalan Desa Sumber Kolak 1, Situbondo	-7.70817	113.96421	8	
+Nusantara Makmur Sadhana. PT	Jl. MT Haryono No.120, Madiun	-7.64329	111.53320	8	
+PT Juragan Kreatif Nusantara - Jasa Digital Marketing & Branding	Rumah Depan Balai, RT.:03 RW:/RW.03, Tlanak Timur, Tlanak, K, Kabupaten Lamongan	-7.16947	112.19826	8	
+Kantor AMSI Jawa Bali Nusa Tenggara	Jl. Ijen No.90, Oro-oro Dowo, Klojen, Kota Malang, Jawa Timu	-7.96305	112.62574	8	
+PT. Tanuri Nusatama	Jalan Margomulyo Permai Blok AA No.10, Greges, Asemrowo, Kota Surabaya	-7.24413	112.68522	8	
+Opentrip, Private Trip, Study Tour, Paket Wisata, Sewa Bus (Roro Nusan	jl raya gadungan rt34 rw14, Krajan, Karanganyar, Kecamatan P, Kabupaten Malang	-8.07890	112.74979	8	
+Yayasan Andum Luwih Nusantara	Jl. Mayjen Bambang Yuwono No.25, Sidoarjo	-7.41433	112.54908	8	
+PT Tehnik Nusantara	Jl. Margomulyo Indah No.29B, Surabaya	-7.24817	112.67400	8	
+PT Tanama Persada Nusantara	Jl. Delima Perum Bumi Citra Praja Blok D No. 5 Ponorogo - In	-7.85879	111.46339	8	
+Rajawali Nusindo. PT	Jl. Kalimas Barat No.35 - 37, Surabaya	-7.22834	112.73792	8	
+SMP Bhakti Nusa	Jalan Pare Wates, Kediri Kabupaten	-7.86310	112.15351	8	
+UD Cipta Kreasi Nusa	Jl. Bukit Kismadani XI, Sidoarjo	-7.44293	112.72617	8	
+Nusantara SAKTI Nguter	Jalan Raya Solo-Wonogiri 40, Sukoharjo	-7.74202	110.87553	8	
+AHASS Nusantara Sakti surabaya	Jalan Arjuna 116, Surabaya	-7.26536	112.72703	8	
+Pelabuhan Perikanan Nusantara Brondong	Lamongan	-6.86888	112.29150	8	
+Anugrah Nusantara Ban	Jalan Raya Pandugo 50, Surabaya	-7.32176	112.78593	8	
+Erasindo Inter Nusa PT	Jalan Manyar Kertoarjo VIII 31, Surabaya	-7.27820	112.76469	8	
+Warung dan Cafe Nusantara	Jl. Mauni No.22, Kediri Kota	-7.82800	112.03357	8	f
+PT Geosolution Pratama Nusantara	Komplek Pertokoan, Jl. Diamond Regency No.A009, Surabaya	-7.28992	112.81120	8	
+Apotik Nusa Kambangan	Jalan Nusa Kambangan 136, Malang Kota	-7.98778	112.62518	8	h
+Nusantara Pomade	Jl. Raya Rungkut Tengah No.23G, RT.02/RW.04, Surabaya	-7.33335	112.76857	8	
+Pt. Citicon Nusantara Industries	Mojokerto	-7.55037	112.54484	8	
+PT. Lintas Nusa Logistik (LINUS)	Jl. Ikan Sepat 4 No.26, Surabaya	-7.22627	112.72655	8	
+PT Sentrawaras Nusatama	Jalan Bali 20, Madiun	-7.62461	111.52546	8	
+Pura Dalem Penataran Ped Nusasakti	Jl. Dusun Tetelan, Jembrana	-8.27395	114.52855	8	m
+Trans Nusantara Baru	Banyu Urip Wetan V No.68 007, RT.007/RW.04, Surabaya	-7.27976	112.72466	8	
+Brewog Ashley Nusantara	Jl. Jawa, Togogan, Kec. Srengat, Kab. Blitar	-8.06224	112.06499	8	
+Kantor Kas Gurah PT BPR Nusamba Ngunut	Jalan Dr Wahidin Sudirohusodo, Kediri Kabupaten	-7.80744	112.08701	8	a
+Dapur Nusantara Nasi Goreng	ITC Mega Grosir, Food Court Lt. 3 No. 111, Jl. Gembong No.20, Surabaya	-7.24147	112.74636	8	f
+Pesantren Center Nusantara	Jl. Raya Dusun Baron, Putat Lor, Gondanglegi, Malang	-8.15725	112.64417	8	
+Hotel Nusa Indah	Jl. Raya Telaga Sarangan No.171, Magetan	-7.67522	111.22202	8	
+Dewata Atap Nusantara	Jl. Raya Mastrip No.198, Surabaya	-7.33821	112.70075	8	
+PT Perkebunan Nusantara XII	Jalan Rajawali 44, Surabaya	-7.23447	112.73309	8	
+Seger Nusantara	Prasian, Jatian, Kec. Pakusari, Jember	-8.17643	113.69086	8	
+Natura Aromatik Nusantara	Jl. Raya Sragen - Solo No.Km, RW.7, Karanganyar	-7.56134	110.88121	8	
+Nusantara Busana	Jl. Dr.Sutomo, Probolinggo	-7.75330	113.21677	8	
+Total Buah Nusantara	perumahan BTN rejomulyo II/41, jl kapten tendean, Kediri	-7.84389	112.03055	8	f
+Universitas Nusantara PGRI Kediri	Kediri Kota	-7.80691	112.00385	8	
+Toko Nusantara 97	Jl. K H Agus Salim, Malang Kabupaten	-8.13248	112.57264	8	
+Nusantara Prefab	Jalan Raya Sumput 12, Gresik	-7.36789	112.60329	8	
+Karya Nusantara Medica	Jalan Danau Maninjau 33, Malang	-7.97684	112.65650	8	
+Esteh Nusantara The Eighteen	Jl. KH. A. Dahlan No.18, Jombang	-7.55482	112.23220	8	c
+Toko Bunga Yoe Nusa Indah	Jalan Kayoon Pasar Bunga 12, Surabaya	-7.27165	112.74529	8	
+Nusantara Market	Masjid Nur Hasanah Lt.2 Jl. Mega 2B Rt 002/14 Gedhingan Jebr, Surakarta	-7.56208	110.85156	8	f
+Kurnia Nusa CV	Jalan Mayjen Sungkono 12-A, Kompl Darmo Park I Bl III-C, Surabaya	-7.29049	112.71792	8	
+Nusa Indah Truss	Krajan, Jember	-8.26602	113.64838	8	
+Semar Sell Nusantara	Jalan Sultan Agung 67, Ponorogo	-7.86767	111.47512	8	
+SMK Taruna Nusantara Pati	Jl. Jakenan - Jaken Km 04 Plosojenar Jakenan Pati Jawa Tenga	-6.77314	111.22465	8	
+Nusa Juice	Jalan Gubeng Kertajaya VII C, Surabaya	-7.27660	112.75645	8	c
+PT Jembatan Nusantara Group	Jalan Rajawali 14A, Surabaya	-7.23590	112.73593	8	
+PT. Teman Jalan Nusantara	Jl. Bima Lingkungan No.1, Banyuwangi	-8.22568	114.36211	8	
+Yayasan SURYO Kanthil Nuswantoro	Mojokerto Kabupaten	-7.51275	112.39433	8	
+NUSANTARASeafooddanChinesefood	Pati	-6.75377	111.04234	8	f
+PT.Tigaputra Nusantara Gemilang	Mutiara Tambak Langon 10, Surabaya	-7.23165	112.66499	8	
+Praktik Dokter Hewan Nusantara Vet	Jl. Banjar Sugihan I No.15 E, Surabaya	-7.25546	112.66201	8	
+LPK RESTU BUMI Nusantara magang jepang	Wonogiri	-7.81025	110.93729	8	
+sinema_nusantara	Jalan Simpang Dirgantara III 21, Malang	-7.98338	112.65318	8	
+EF English First Nusantara	Jalan Letjen MT Haryono 27, Kediri	-7.82929	112.01961	8	
+Klinik Nusa Medika Tjoekir	Jl. RAYA CUKIR-MOJOWARNO NO.1 CUKIR DIWEK, Jombang	-7.55000	112.23299	8	h
+Nusa Barong Motor	Jl. Raya Kebonagung No.132, Malang Kabupaten	-8.02972	112.61484	8	
+Tosa Nusantara Motor	Jl. Usman Sadar No.53, Gresik	-7.15492	112.64999	8	
+Enka Digital Nusantara	Pati	-6.70983	111.22925	8	
+Klinik Pratama Nusa Medika	Perum B.1A-1B Jalan Puri Majapahit Gatul Banjaragung Kec. Pu, Mojokerto Kabupaten	-7.48364	112.43999	8	h
+Ciliwungcamp Nusantara	Jl. Ciliwung I No.76, Malang Kota	-7.95198	112.64361	8	
+BPR Nusamba Kademangan	Jalan Trisula 14, Blitar	-8.21364	112.03271	8	a
+Rempah Rempah Nusantara	Pertokoan Podomoro, Jl. Panglima Polim No.72, Bojonegoro	-7.17260	111.87489	8	c
+Ypp Santri Nusantara-Ponpes Almurodi	Ypp Santri Nusantara Ahsanal Murod.Masjid Dusun Gendingan.Jl, Blitar	-8.04780	112.30251	8	
+Museum Islam Nusantara KH Hasyim Asyari	Cukir Diwek Kwaron Kec. Diwek, Jombang	-7.60853	112.23508	8	
+Smks Kristen Nusantara Kudus	Jalan Mejobo Mlati Norowito, Kudus	-6.81416	110.86083	8	
+oto_nusantara_express	Jalan H R Muhammad 15, Surabaya	-7.28218	112.68634	8	
+Camilan Nusantara	Pondok Wage Indah 1 L-30, Sidoarjo	-7.36458	112.70559	8	f
+Pia Nusantara	Kedawung IV No.11, Malang Kota	-7.95294	112.63586	8	
+NUSA JAYA ABADI - Supplier Bebek Terbesar	Desa Mayangan Kecamatan Gumukmas, Jember	-8.35739	113.39594	8	
+Klinik Rawat Inap Nusantara	Malang	-8.13474	112.57574	8	h
+PT. Lintas Nusantara Perdana Cabang Mojokerto	Jalan Bhayangkara 20, Mojokerto	-7.47226	112.43458	8	
+Nusantara Jeep	Jalan Ploso II 20, Surabaya	-7.25589	112.77294	8	
+Herball Nusantaraa	Jl Ikan Kerapu, Malang	-7.93134	112.64661	8	
+PT Inersia Alif Nusantara	Jl. Raya Sukodono No.66 D, Sidoarjo	-7.39664	112.67271	8	
+Argamas Nusantara PT	Jalan Raya Tebel 52, Sidoarjo	-7.40691	112.72375	8	
+Cv sinar madu nusantara	Jalan Krembangan Timur 43, Surabaya	-7.23622	112.73489	8	
+Pt.hazanah Bahari Nusantara	Jalan Ikan Dorang 1, Surabaya	-7.23210	112.72583	8	
+Universitas Nusantara PGRI Kediri	Jl. KH. Achmad Dahlan No. 76 Mojoroto, Kediri	-7.80026	112.00208	8	
+Nusantara Agro Lestari	Jl. Jawa VI/5 Sumbersari, Jember	-8.16982	113.71635	7	
+Asrama Mahasiswa Nusantara	Jl. Jemur Andayani I, Siwalankerto, Wonocolo, Surabaya	-7.33508	112.73680	7	
+sinema_nusantara	Jalan Simpang Dirgantara III 21, Malang	-7.98399	112.65457	7	
+PT PLN Nusantara Power UP Tanjung Awar awar	Jl Tanjung Awar - awar Ds Wadung Kec Jenu, Tuban	-6.76422	111.95860	7	
+Indoflora Nusantara - Alat Berkebun	Jl. Cemara Kipas No.69, Batu	-7.85038	112.52512	7	
+Diklat Penerbangan Nusantara Tjahja Cipta	Delta Fortuna 35, Sidoarjo	-7.36344	112.74551	7	
+Yamaha Nusantara Motor	Jl. Dharmawangsa No.97, Surabaya	-7.27872	112.75597	7	
+CV Karya Teknik Nusantara	Jl. Raya Boboh No.66, Gresik	-7.24879	112.57355	7	
+Cahya Spa Nusantara	surabaya	-7.29572	112.74249	7	
+PT.Rahmi Ida Nusantara	Komp. Ruko Surya Inti Permata, Blok E 36-37, Jl. Jemur Anday, Surabaya	-7.33315	112.74030	7	
+PT. Nusa Traveller Indonesia	RT./RW/RW.002/011, Jember	-8.08388	113.85245	7	
+Nusantara Car Wash	Jalan Mayjen Sungkono 160, Surabaya	-7.28876	112.71042	7	
+Warkop Nusantara	Jalan Brogalan I 42, Surabaya	-7.25542	112.76714	7	c
+Wijaya Bangun Nusantara	Jl. Mulyosari Prima I Blok MA-26 No.49, Surabaya	-7.26296	112.79781	7	
+Terminal Gapura Nusanta Surya	Jln. Tanjung Perak, Surabaya	-7.19698	112.73273	7	
+Klinik Pratama Nusa Medika	Jl. Raya Gempolkrep, Mojokerto	-7.45757	112.38239	7	h
+BLK Komunitas Agroindustri Widya Mandala Nusantara	Dusun Putuk Desa Banaran Kecamatan Kandangan, Kediri	-7.75387	112.30440	7	
+Preman Taubat An_Nusa	dsn Tunjung Desa Bareng RT 4/1 Kec. Ngasem, Bojonegoro	-7.20531	111.76187	7	
+Perumahan Bumi Nusantara Cerme	Desa Lengkong Kecamatan Cerme Kapubaten Gresik	-7.24769	112.51801	7	
+PT. Perkebunan Nusantara X Pabrik Gula "Meritjan"	Jalan Merbabu desa Mrican, Kediri	-7.78050	112.00613	7	
+Sekolah Tinggi Teknik Atlas Nusantara	Jl. Teluk Pacitan No.14, Malang Kota	-7.93285	112.66113	7	
+PT Bahari Biru Nusantara	Jl. Daendels No.KM 82, RW.No.88, Lamongan	-6.88809	112.25706	7	
+BPR Nusamba Ngunut	Jl. Raya Pulosari Jl. Karang Tengah No.18, Tulungagung	-8.09546	111.99213	7	a
+Lensa Nusantara	Jl. Kawah Ijen No. 26 - Bondowoso - Jawa Timur - Indonesia	-7.95229	113.97214	7	
+Cafe Nusa	Gempoldampit kedungwungu tegaldlimo, Banyuwangi	-8.51460	114.29803	7	c
+Yonif 741 Garuda Nusantara	Jalan Ahmad Yani 61, Jembrana	-8.35493	114.61161	7	
+PT Madina Cipta Nusantara	Jl. Ahmad Yani No.151r, Surabaya	-7.32829	112.73189	7	
+Bangun Tirta Nusantara	Jl. Ketintang Barat no. 37, Surabaya	-7.30834	112.72292	7	
+Hotel Nusantara	Jl. Wijaya Kusuma No.10, Jember	-8.16682	113.70177	7	
+PT. Borland Nusantara	Jl. Diponegoro No.61, RT.01/RW.05, Surabaya	-7.29000	112.73591	7	
+Warung Bebek Nusantara	Jalan Teuku Umar, Bojonegoro	-7.15266	111.88838	7	f
+Toko Laptop Nusa Comp Malang	jalan may jend panjaitan ruko no.223, Kecamatan Klojen	-7.95197	112.61771	7	
+Nusantara Surya Sakti Malang	Jl. Soekarno Hatta, Malang	-7.94071	112.62313	7	
+SD Taruna Nusa Harapan (TNH), Mojokerto	Jl. WR. Supratman no 11, Mojokerto	-7.46560	112.43419	7	
+BPR Nusumma Jatim	Jalan Irian Jaya, Jombang	-7.60791	112.23882	7	a
+Terang Bulan Nusasari	Indomaret Joyo Agung, Malang	-7.94062	112.59620	7	f
+Nusantara KOPI tubruk	Jalan Belakang Rsu 1, Malang	-7.97411	112.63287	7	f
+PT. Marga Nusantara Jaya Cabang Malang	Jalan Panji Suroso No. 20, Malang	-7.93385	112.65389	7	
+NUSA PRIMA LAKSANA sub agen AQUA galon	jalan bondowoso no. 25, malang	-7.91462	112.65094	7	
+Selera Nusantara	Jalan Graha Anggrek Mas Regency No. BLOK A/45, Sidoarjo	-7.43941	112.70557	7	f
+Tosoto Selera Nusantara	Jl. Pahlawan 138 Sidoarjo	-7.44843	112.70407	7	f
+PT ENDO MEDICA NUSANTARA - SURABAYA	Jl. Alana Regency No.2 blok H6, Tambak, Tambakoso, Kec. Waru, Kecamatan Waru	-7.35370	112.80722	7	h
+Tower TV9 Nusantara	Jalan Sambisari Utara 10, Surabaya	-7.27306	112.67592	7	
+Ayam Goreng Agopan Nusantara	Jl Puncak Indah Lontar No. 2, Surabaya	-7.29081	112.67508	7	f
+Cawan Nusantara	Ruko G Walk Galeria CG 1/17, CitraLand, Kecamatan Lakarsantri, Surabaya	-7.29208	112.65442	7	f
+Nasi Kandar Nusantara	Jl. Lidah Wetan, Lakarsantri	-7.29873	112.66927	7	f
+Lintas Nusantara Gas PT	Jalan Ahmad Yani 88, Surabaya	-7.32062	112.73227	7	
+Nusacom	Dusun Bungah RT. 17B RW. 06, Kecamatan Bungah	-7.05186	112.56976	7	
+pt sandi bahari nusantara	Jl.laksda.m.natsir 29 C3, Surabaya	-7.21535	112.72504	7	
+Teguh Abadi Nusantara PT	Jalan Kalianget 122, Surabaya	-7.20334	112.73480	7	
+Nusa Tenggara PT Pelayaran	Jalan Perak Timur 18, Surabaya	-7.21898	112.73311	7	
+Lion Parcel - PT Mega Titian Nusantara Mega Cargo	Jl. Kranggan No 80, Surabaya	-7.25614	112.73090	7	
+Nusa Cipta Rancana PT	Jalan P Diponegoro 37, Surabaya	-7.29221	112.73694	7	
+PT. Bank Nusantara Parahyangan, Tbk	Raya Darmo No. 71, Surabaya	-7.28581	112.74004	7	
+Trivia Nusantara	Baratajaya XIII/22, Surabaya	-7.30291	112.76828	7	
+Karya Simpati Adi Nusantara PT	Jalan Kalimas Baru 140-144, Surabaya	-7.21066	112.73630	7	
+Ayam Goreng Pahlawan Nusantara	TP.1 Lantai 5, Surabaya	-7.26357	112.74076	7	f
+PT. Karya Lintas Nusa Sejati	jl.gembong No.2, Surabaya	-7.23393	112.74961	7	
+Agip Indo Nusantara PT	Jalan Kalianyar 15, Surabaya	-7.24867	112.74932	7	
+Dealer Honda Nusantara Sakti Surabaya	Jalan Arjuno 117, Surabaya	-7.26551	112.72765	7	
+Cv. Happy Artha Nusantara	Jl.Surowongso No.408, Karangbong, Kecamatan Gedangan	-7.40762	112.71316	7	
+Mercure Bali Nusa Dua	Jl. Nusa Dua Selatan Lot SW 03	-7.31811	112.67986	7	
+Surya Optima Nusa Raya PT	Jalan Raya Wonoayu 26, Pasuruan	-7.55808	112.70450	7	
+PT. White Oil Nusantara	Jl. Raya Sukomulyo KM 24, Manyar	-7.13072	112.60703	7	
+Pelabuhan Perikanan Nusantara Brondong	Brondong, Lamongan	-6.87370	112.29538	7	
+SMK Bina Nusantara Situbondo	Jalan Raya Tribungan 13, Situbondo	-7.74020	113.76691	7	
+Nusa Indah Pusat Oleh Oleh Khas Madura	Jl. KH Moh Kholil 105, Bangkalan	-7.03643	112.74255	7	
+Padepokan Tapak Langit Nusantara	jln Besuki Rahmat, Kecamatan Panji	-7.69975	114.01850	7	m
+Nusantara Tjahja Cipta	Delta Fortuna No. 35, Kecamatan Waru	-7.36320	112.74503	7	
+Pt. Jaringanku Sarana Nusantara Ngalam	Jl. Brantas II Dsn. Judeg RT/RW 10/03 Desa Tlogorejo, Kecamatan Pagak	-8.21014	112.49306	7	
+Toko Nusantara	Jl. PB. Sudirman No. 102A, Lumajang	-8.13049	113.22400	7	
+RM. Masakan Padang Nusupan	Jalan Raya Wonogiri- Ponorogo	-7.82595	111.18835	7	f
+Baja Nusa Ponorogo	Jalan Letjen Suprapto 59, Ponorogo	-7.86246	111.49303	7	
+Universitas Nusantara PGRI Kediri	Jalan KH. Ahmad Dahlan Kota Kediri	-7.75900	112.17570	7	
+Omah Oleh-oleh Nusantara Madiun	Jl. Tidar No.5, Madiun Lor, Kec. Manguharjo, Kota Madiun, Kecamatan Manguharjo	-7.62090	111.52063	7	f
+Indo Tunggal Aroma Nusantara PT	Jalan Ambengan 1, Surabaya	-7.25587	112.75101	7	f
+Padepokan Pagar Nusa Bangkalan	Dsn Tengginah Desa Ombul Arosbaya, Kecamatan Arosbaya	-6.99315	112.83572	7	
+Nusantara Rent Car	Jalan Rinjani 9, Kediri	-7.82113	111.98302	7	
+Seger Nusantara	Prasian, Jatian, Kecamatan Pakusari	-8.15795	113.78236	7	
+Gedung Jember Nusantara	PB Sudirman, Jember	-8.16783	113.70278	7	
+Smk Wira Yudha Sakti Nusantara	Jalan Veteran 82, Lumajang	-8.11878	113.22238	7	
+PT. Nusantara Group Sinergi	Ruko JBC, Gank SMAK, Jl. Trunojoyo, Sawahan Catian, Kepatiha	-8.17484	113.70241	7	
+Bpr Nusamba Wlingi Kantor Pusat	Jl. Raya Tangkil 9A Wlingi Blitar, Kecamatan Wlingi	-8.08549	112.32856	7	a
+Sanggar Seni Cahya Nuswantara	Jl. Jambu Raya II, Kecamatan Grogol	-7.74527	111.96571	7	
+Indah Nusantara	Jalan Ternate 19, Rt.04/Rw.03, Banyuwangi	-8.19476	114.37738	7	
+Cafe Nusa	Gempoldampit kedungwungu tegaldlimo, Banyuwangi	-8.54755	114.32467	7	f
+Poli Terpadu RS Jember Klinik PT Nusantara Medika Utama	Bedadung No. 2, Jember	-8.16804	113.70535	7	
+Wijaya Pratama Nusantara PT	Jalan Kedung Cowek 11, Surabaya	-7.24406	112.76881	7	
+nusamba kalibaru	Jl. Raya Jember, Banyuwangi	-8.28925	113.98705	7	a
+Cendawan Nusa Prima	sambi, Kecamatan Ringinrejo	-7.98051	112.02686	7	
+Nusantara Auto Care	Jalan Gayungsari Barat 33, Surabaya	-7.33320	112.71722	7	
+Grand Nusa Indah	Jalan La Sucipto 3, Malang	-7.95034	112.66332	7	
+Hero Properti Nusantara Malang	Jalan Jaksa Agung Suprapto II 59, Malang Kota	-7.96568	112.63448	7	
+Rajawali Nusindo. PT	Jalan Kom L Yos Sudarso 36-38, Madiun	-7.60824	111.52908	7	
+Pagar Nusa Banyuwangi	Jalan Raya Banyuwangi 127	-8.21556	114.37315	7	
+Lembaga Perlindungan Konsumen Nusantara Indonesia	Jurangmenjing, RT.03/RW.01, Blitar	-8.07419	112.22444	7	
+Alfamart Nusakambangan Malang	JL. NUSA KAMBANGAN N KLOJEN MALANG KOTA	-7.98744	112.62466	7	
+Nusa Indah Motor	Jalan Raya Kaliwungu 60, Surabaya	-7.30186	112.76190	7	
+NUsantara Mart Rejotangan	Desa Tenggur Kec. Rejotangan, Tulungagung	-8.11667	112.10123	7	s
+Madu Televisi Nusantara	Jalan Sukomakmur 19, Tulungagung	-8.16049	111.85770	7	
+Kebun Inovasi Nusantara	Dsn. Blimbing, Ds. Banjaranyar, Kec. Tanjunganom, RT.04 / RW	-7.60542	111.90669	7	
+SDI Melati Nusantara	Gresik	-7.32443	112.64346	7	
+Kebaya Nusantara	DS. gandekan, Blitar	-8.08369	112.00070	7	
+PT. Eterindo Nusa Graha	kawasan industri, Jl. Prof. Dr. Moh. Yamin, Gresik	-7.14716	112.63020	7	
+Warung Tekno Nusantara	jl.pantai blimbingsari, dusun krajan, blimbingsari, rogojamp, Banyuwangi	-8.31493	114.33742	7	c
+Nusantara Mart Sumberjo	Bojonegoro	-7.17600	112.00461	7	
+PT Nusantara Segar Abadi	Blitar	-7.99662	112.30933	7	
+Widjojo Trans Nusantara	Toko Nusantara, Jalan Gajah Mada 65, Batu	-7.85286	112.53622	7	
+PT. Bintang Prima Nusatrans	perum kelapa gading , dusun krajan , kedungrejo , muncar, Banyuwangi	-8.44113	114.31554	7	
+TOKO Nusantara	jatirejo purwoharjo, Banyuwangi	-8.47519	114.22548	7	f
+Klinik Pratama Nusa Medika Lestari	Jl. Raya Lestari No.DS, Nganjuk	-7.56056	112.11248	7	
+Shelter Nusantara PT	Jalan Semapir Selatan I 18, Surabaya	-7.30938	112.77750	7	
+Sumber Samudra Nusantara	Jalan Ikan Mungsing V 25, Surabaya	-7.22612	112.72559	7	
+Warung Nusantara	Jl. P.K. Bangsa, Kediri Kabupaten	-7.76049	112.17829	7	f
+Toko Nusantara	Jl. Desa Kedungcaluk, RT.005/RW.003, Jombang	-7.42841	112.33719	7	
+Nusantara Mart Sumberjo	Bojonegoro	-7.17165	111.99979	7	
+Rajawali Nusindo PT	Jalan Tanjung Sari 1, Sidoarjo	-7.36487	112.64030	7	
+TIKA NASA - Natural Nusantara sragen	pertigaan turi ( utara smpn2 karangmalang), Sragen	-7.44316	110.99960	7	
+Nusantara Tourism Center	Jalan Brantas 6, Batu	-7.86872	112.52402	7	
+HSE Kantor Pusat PLN Nusantara Power Services	Jalan Raya Bandara Juanda 20, Sidoarjo	-7.38029	112.74232	7	
+Pt Lokon Nusantara Internasional	Ruko cintraland nortwest Like, Surabaya	-7.28564	112.65559	7	
+HSE Kantor Pusat PLN Nusantara Power Services	Jalan Raya Bandara Juanda 20, Sidoarjo	-7.37119	112.76052	7	
+Pagar Nusa Sugio	Kantor MWC NU Sugio, Jln. Raya Sugio-Lamongan, 62256 Jawa Ti	-7.16205	112.27802	7	
+BALE ILMU Nusantara	Jalan Jaya Srani V 7i, Malang	-7.97634	112.62899	7	
+Nusa Optik	Jalan Dr Soetomo 42, Jombang	-7.55333	112.23471	7	
+Taman Suwuk Nusantara	Grobogan	-7.12081	110.91702	7	
+Kopi Jolong Kopi Nusantara	Jalan Penjawi 5, Pati	-6.74272	111.03510	7	c
+PT PLN Nusantara Power UP Rembang	Jalan Semarang km.130, Surabaya	-7.24855	112.73260	7	
+Fikri Nusantara Sakti Negara	Jalan Udayana 49, Jembrana	-8.35518	114.61292	7	
+Alimedia Karya Nusantara	Wonokoyo Barat RT.002 RW.002 (Belakang Balai, Dusun Jl. Wono, Pasuruan	-7.59217	112.71645	7	
+Widjojo Trans Nusantara	Toko Nusantara, Jalan Gajah Mada 65, Batu	-7.84400	112.54636	7	
+BALE ILMU Nusantara	Jalan Jaya Srani V 7i, Malang	-7.96583	112.67175	7	
+Kos Putri - Wisma Nusantara	Jl. Baskoro 3, Jebres, Surakarta (bangunan paling ujung)	-7.55377	110.86312	7	
+SMK F Cendekia Medika Nusantara	Jl raya By pass pandaan, Pasuruan	-7.66150	112.69823	7	
+PT Pura Nusapersada	Raya Kudus-Pati Km 12	-6.80215	110.94102	7	
+Cobek Bakar Nusantara	Surabaya	-7.26947	112.66975	7	f
+Nusatek Lamongan	Jl. A. Yani No.34 Tlanak Kedungpring, Lamongan	-7.22095	112.18705	7	
+Biro Jasa Nusantara	Awar awar, Nganjuk	-7.59970	111.81351	7	
+Bee Way 97 & CV Fajar Nusantara	Jalan Simpang Kepuh 15, Malang	-8.01167	112.62175	7	
+Cahaya Timur Nusantara	JL Medokan Tambak Timur, Surabaya	-7.29621	112.77779	7	
+Dirham Nusantara	Jl. Arga Raya No.86, Karanganyar	-7.58460	110.92336	7	
+Wahana Inti Nusantara	Jalan Tembok Dukuh 134, Surabaya	-7.25481	112.72095	7	
+Dirham Nusantara	Jl.Arga Raya No.86 Papahan Tasikmadu Karanganyar jawa tengah	-7.58843	110.92368	7	
+Agro Kompleks Nusantara	\nBagong Ginayan I No.2, Ngagel, Wonokromo, Kota SBY, Jawa T, Surabaya	-7.27996	112.74662	7	
+Nusantara Sakti Nguter Dealer Resmi Honda	Jalan Raya Solo Wonogiri 8, Sukoharjo	-7.73662	110.87289	7	
+PT.PERKEBUNAN NUSANTARA X (PERSERO) Jelbuk-Jember	Jalan R A Kartini 10, Jember	-8.05189	113.78036	7	
+Surya Nusantara Residence -SNR"	Hulaan Kel., Menganti, Gresik, Indonesia	-7.28370	112.59367	7	
+Nusantara Apotek	Jalan Jenderal A Yani 51, Magetan	-7.65380	111.32641	7	h
+Pondok Alam Adat Dan Budaya Nusantara	Jl.Petirtaan Candi Jolotundo Dusun Biting Desa Seloliman Kec, Mojokerto	-7.60739	112.59369	7	
+Media Nusantara	Perumahan Istana Tegal Besar Cluster Demak B19 Kaliwates Jem	-8.20574	113.68159	7	
+Pandawa Nusantara	Jalan Karang Rejo Sawah VI 4, Surabaya	-7.30714	112.73296	7	
+BPR Nusamba Rambipuji KPO	Jalan Airlangga 26, Jember	-8.21587	113.59606	7	a
+PAGAR NUSA jagat86 BADAS	Jl.Angsa Ds.Canggu Kec.Badas Kab.Kediri	-7.71441	112.20569	7	
+Damai Lautan Nusantara	Jalan Perak Barat 61, Surabaya	-7.22918	112.72969	7	
+Nusantara Garden	Jln. Hoscokrominoto, Bringin, ds. Tulung Rejo (Rumah Samping, Kediri Kabupaten	-7.74530	112.19965	7	
+PT. Ciputra Nusantara	Surabaya	-7.28253	112.63579	7	
+Bumdes Pelangi Nusantara Lobuk	Jl. Raya Lobuk - Tanjung Bluto Sumenep	-7.12581	113.81895	7	
+Pw Pagar Nusa Jawa Timur	Jl. Masjid Al-AkbarTimur No.09, Surabaya	-7.33569	112.71727	7	
+Nusantara Jaya Tour	Jalan Letjen Sutoyo 33, Sragen	-7.41723	111.02834	7	
+SMA Taruna Nusa Harapan	Jalan Letkol Sumarjo 67, Mojokerto	-7.46068	112.43528	7	
+Sembilan Mediadata Nusaraya	Intiland Tower, Jalan Panglima Sudirman 101, Surabaya	-7.23963	112.72129	7	
+Nusantara Jaya Unggul	Arief Rahman Hakim No.34-A, Surabaya	-7.28991	112.77641	7	
+PC Pagar Nusa Tuban	Jl. Diponegoro No.17, Tuban	-6.88851	112.05167	7	
+Optik Nusa Mojokerto	Jl. Pahlawan No.40, Mojokerto	-7.47954	112.43958	7	
+Wahana Inti Nusantara	Jalan Tembok Dukuh 134, Surabaya	-7.25571	112.72707	7	
+Warung Bebek Nusantara	Jl. Dr. Sutomo No.17, Tuban	-6.89367	112.05560	7	f
+Pagar Nusa Gresik	Jalan M H Thamrin 74, Gresik	-7.15901	112.65113	7	
+PT. PERKEBUNAN NUSANTARA X (persero) PABRIK GULA TJOEKIR - JOMBANG	Jombang	-7.61058	112.24100	7	
+Pt Keraton Agri Nusantara	Ponorogo	-7.96421	111.46480	7	
+PT. PERKEBUNAN NUSANTARA X (persero) PABRIK GULA TJOEKIR - JOMBANG	Jombang	-7.61406	112.23975	7	
+PT Marga Nusantara Jaya	Jl. Raden Panji Suroso No.20, Malang Kota	-7.93332	112.64963	7	
+PT. Penamas Nusaprima	Jalan Raya, Malang Kabupaten	-8.03486	112.61217	7	
+PT Juhara Tropika Nusantara	Jl. Iswahyudi III BD No.26, Malang Kota	-7.99222	112.68538	7	c
+PT Primatama Energi Nusantara	Jl. Perak Timur No.512 Blk K1-K7, Surabaya	-7.20162	112.73364	7	
+SMK Permata Nusantara	Pati	-6.83626	111.05710	7	
+Nusma Water Filter	Jl. Pati - Gembong Km.01 Muktiharjo (depan samsat pati)	-6.73599	111.01970	7	a
+Sumber Nusantara Aditya Pratama PT	Surabaya	-7.28559	112.69843	7	
+Akademi Kebidanan Wira Husada Nusantara	Jalan Kecubung 2, Malang	-7.93486	112.60073	7	
+Elvasindo Nusantara	Jalan Randuagung Gg Cocacola, Randutelu, Randuangung, Singos, Malang Kabupaten	-7.86819	112.67734	7	
+PT. Tatamulia Nusantara Indah	Ruko Manyar Indah, Jl. Ngagel Jaya Sel. No.36 Blk K 32, Surabaya	-7.29649	112.76067	7	
+Boss Image Nusantara	Jalan Brawijaya 5, Jember	-8.19489	113.64053	7	f
+Nusantara Sakti Karanganyar	Jl. Raya Solo-Tawangmangu No.km.11, Karanganyar	-7.58873	110.92397	7	
+Optik Nusa Lamongrejo	Depan PDAM, Jl. Lamongrejo No.55, Lamongan	-7.11645	112.41688	7	
+Rujak Cingur Nusa Barong	Jl. Nusa Barong No.8, Malang Kota	-7.99551	112.62596	7	f
+RORO Nusantara Tour And Travel	Jalan Raya Karanganyar 15, Malang	-8.07890	112.74978	7	
+Terminal Penumpang Gapura Surya Nusantara	Jalan Tanjung Perak, Surabaya	-7.19710	112.73158	7	
+PT Dharma Satya Nusantara	Jl. Kapten Darmo Sugondo No.2, Gresik	-7.18954	112.66081	7	
+PT. Anori Digipreneur Nusantara	Jl. Taman Indah Soekarno Hatta No.25B, Malang	-7.93429	112.61792	7	
+Java Digital Nusantara - Malang	Jalan Garuda 6, Malang Kabupaten	-8.07396	112.59377	7	
+Energi Agro Nusantara	jalan raya gempolkerep, Mojokerto	-7.45677	112.38960	7	
+SMK Nusa Dua Gerokgak	Jalan Taman 9, Buleleng	-8.14526	114.60177	7	
+CV. Jaya Yudha Nusantara	Piranha Residence 6, Malang	-7.93024	112.63667	7	
+PT. Cubiespot Pilar Data Nusantara	Jalan Wahidin Sudirohusodo 18, Pasuruan	-7.66059	112.90182	6	
+Cahaya Nusantara Express	Jl. Sidotopo Lor I Pintu Cargo Selatan No.24C, Surabaya	-7.23117	112.75350	6	
+Klinik Pratama Nusa Medika Djombang Baru	Jl. Panglima Sudirman No.01, Jombang	-7.53745	112.22968	6	
+Pagar Nusa Pon.pes Haji Ya'qub Lirboyo Kodya Kediri	Pondok Pesantren Haji Ya'qub Lirboyo, Kediri	-7.82084	111.99287	6	
+Nusa Trans Travel	jalan raya mastrip, Bondowoso	-7.92810	113.82217	6	
+Nusa Indah Catering	Jl. Nusa Indah No.32, Probolinggo	-7.74337	113.20986	6	
+HmI Komisariat Nusantara	Jl. Soejoso bengkingan Desa kalirejo kecamatan dringu, Probolinggo	-7.76516	113.24158	6	
+Klinik Pratama Nusa Medika	Tulungagung	-8.05045	111.87296	6	h
+Pameling Agro Nusantara X Heritage Agro Community	Tlogorejo, Wonorejo, Malang Kabupaten	-7.82479	112.67635	6	
+Nusa Babat Optik	Jalan Raya Babad, Lamongan	-7.10001	112.23463	6	
+Nusantara Furniture	Jalan Soekarno Hatta 225, Pasuruan	-7.63350	112.89210	6	
+Cafe Tembakau Nusantara II	Jalan Simpang Wilis Indah 4, Malang Kota	-7.97119	112.61636	6	c
+Ngeteh Nusantara	Jalan R A Kartini 15, Probolinggo Kabupaten	-7.76416	113.41714	6	f
+Warung Pawon Nusantara	Jl. Letjen Sutoyo, Banyuwangi	-8.22075	114.37051	6	f
+Nusantara Cell	Jl. Kol. Sunandar No.11, Pati	-6.74760	111.02795	6	
+BPR Nusamba Brondong KPO	JL. Raya Brondong 77, Brondong, 69416, Lamongan	-6.87319	112.29252	6	a
+Nusantara Sakti Motor Sragen	Jl. RA Kartini, Plumbungan, Karang Malang, Sragen	-7.43271	111.03510	6	
+PT Kanca April Nusantara	Jalan Pemuda 27, Surabaya	-7.26322	112.74791	6	
+Perikanan Nusantara	Jl. Nilam Barat No.16, Surabaya	-7.20815	112.72166	6	
+Nusa Indah Metalindo	Jalan Sumput 17, Gresik	-7.35337	112.60712	6	
+CV Amida Nusantara	Pasuruan	-7.56705	112.70331	6	
+Tugu Pagar Nusa Gambiran	Jl. Pantai Popoh No.39, Tulungagung	-8.23026	111.80965	6	
+Kemenko Nusantara	Jl. Raya Modongan No.1560, Mojokerto Kabupaten	-7.50517	112.38285	6	c
+Biji Nusantara	Jalan Bunga Sri Rejeki 9, Malang	-7.94794	112.62354	6	c
+PT. Perwita Nusaraya MJI Gresik	Jalan Surakarta 3, Gresik	-7.15105	112.61694	6	
+SMK Nusantara Banjarejo	Pulo Mojowetan Banjarejo, Blora	-7.03020	111.36646	6	
+Forklift Heli Nusantara	komplek pergudangan Ragam Jemundo Jl industri 1 blok B1A jem	-7.36510	112.67955	6	
+Brobaks Nusantara Coffee	Jl. Urip Sumoharja, Sumenep	-7.01619	113.87213	6	c
+AJ_jya bird shop UD Nusantara Indah	Jalan Prenduan, Sumenep	-7.10509	113.67175	6	
+PT Orlet Pantau Nusantara	Perum perak Regency indah Blok A20, Jombang	-7.57100	112.17017	6	
+Griya Terapi Sehat Bagus Nusantara	Harjowinangun Rt 4 Rw 8, dukuh sampangponcolan, Grobogan	-7.17744	110.91734	6	
+Asrama Mahasiswa Nusantara	Jalan Siwalankerto 2, Surabaya	-7.33746	112.72974	6	
+Perumahan Citra Nusantara	perum citra, Mojokerto Kabupaten	-7.55507	112.59567	6	
+nusaelektronik	Jalan Kebayanan 3 1, Sragen	-7.45952	110.93931	6	
+Akademi Parawisata Widya Nusantara	Jalan Raya Palur Km 5, Karanganyar	-7.56682	110.86785	6	
+Optik NUSA TIARA	Jalan Gunung Sari Indah Blok AY 31, Surabaya	-7.32128	112.69997	6	
+PT Kanca April Nusantara	Gedung Medan Pemuda, Jalan Pemuda 27, Surabaya	-7.26465	112.74744	6	
+Jilbab Nusantara Trenggalek	Jalan Soekarno Hatta 178, Trenggalek	-8.07090	111.70649	6	
+PT. Makmur Sejahtera Nusantara	Surabaya	-7.24645	112.73976	6	
+Padepokan Riyadho Jagate Ati Nusantara	Unnamed Road, Pasuruan	-7.71123	112.73106	6	
+Nusantara CUCI MOTOR	JL. MAYJEN SOEKERTIYO, Lumajang	-8.17971	113.31116	6	
+Pelabuhan Nusantara Sedayulawas	Jl Raya deandles sedayulawas, Lamongan	-6.87842	112.27100	6	
+Griya Madu Nusantara	Dusun Tanggul Kulon 4, Sidoarjo	-7.43016	112.59232	6	h
+Nusantara	Jalan Soekarno Hatta 9, Malang	-7.94316	112.62086	6	f
+Pagar Nusa Mano'an	Jl. Simpang Tiga Balantas, Pamekasan	-6.98083	113.08134	6	
+Trans Nusantara Cargo	Jl. Raya Karangpandan No.8, RT.05/RW.01, Malang Kabupaten	-8.07889	112.59190	6	
+Perkebunan Nusantara X PT Persero	Ds Ploso Kidul,Wates, WATESKEDIRI, Indonesia, Kediri Kabupaten	-7.85902	112.15022	6	
+Perkebunan Nusantara X PT Persero	Ds Ploso Kidul,Wates, WATESKEDIRI, Indonesia, Kediri Kabupaten	-7.86213	112.14687	6	
+Soto Ayam Nusa Indah Pak Min	Toloengrejdo, Kediri	-7.76175	112.19167	6	f
+PT. Madina Cipta Nusantara	Jl. Delta Sari Indah No.AN 40, Sidoarjo	-7.36398	112.73376	6	
+PT. Anugrah Lautan Nusantara	Jalan Perak Barat 84, Surabaya	-7.22816	112.73059	6	
+PT Energi Agro Nusantara	Jl. Raya Gempolkrep, Mojokerto	-7.45517	112.38432	6	
+Pt Sarana Nusa Indoteknik	Jalan Nginden Intan Selatan 49, Surabaya	-7.30656	112.76550	6	
+PT. Hokimoro Marin Nusantara	C 58, Ruko Rungkut Makmur Jl. Raya Kalirungkut No.27, Surabaya	-7.32124	112.77160	6	
+Nusantara Network Official	Krajan, Krampilan, Kec. Besuk, Probolinggo	-7.77740	113.45626	6	
+Mitra Dai Nusantara	Jalan Kejawan Putih Tambak 5, Surabaya	-7.28370	112.80190	6	
+Tugu Pagar Nusa Cangsewu Tasikmadu	Jl. Pucang Sewu, Trenggalek	-8.27853	111.72382	6	
+BPR Nusamba Genteng	Jalan Jenderal Basuki Rahmat, Banyuwangi	-8.19922	114.37512	6	a
+Sps Nusa Indah 31	Jl. Raya Suyitman, Jember	-8.35965	113.60419	6	
+Perkebunan Nusantara I Regional 4	Jl. Merak No.1, Surabaya	-7.23817	112.73486	6	f
+Antar Nusantara Travel Arema	Jl. Raya Gatot Subroto No.23, Malang Kabupaten	-8.18369	112.69685	6	
+Pagar Nusa Cimande Ponorogo	Jalan Halim Perdanakusuma 1/38A, Ponorogo	-7.86747	111.54678	6	
+Pelabuhan Perikanan Nusantara Brondong, Lamongan	Lamongan	-6.90665	112.22229	6	
+PT. Lintas Nusantara Perdana	pergudangan PJKA, Jl. Semut Kali Pergudangan PJKA No.6-7 pin, Surabaya	-7.24372	112.74399	6	
+NUsantara Mart Sumberrejo	Jl. PUK komplek wali songo sumur agung sumberrejo Bojonegoro	-7.14423	112.15179	6	
+Smks Farmasi Berlian Nusantara	Ds.MOJOPURO, Magetan	-7.66239	111.34071	6	
+Cahaya Nusantara	Jalan Raya Candi Lontar 27, Surabaya	-7.26885	112.66772	6	
+Honda Nusa Caruban	Jalan Ahmad Yani 95, Caruban	-7.53259	111.64925	6	
+Karya Nusantara	Jalan Margorejo Indah 136, Surabaya	-7.31739	112.73882	6	
+PG-TK Nusantara Plus	Jalan Nusantara 5 61, Sidoarjo	-7.38257	112.74789	6	
+BPR Nusumma Jateng	Jl. Ronggolawe No.15-A, Blora	-7.15068	111.58694	6	a
+Otomotif Nusantara ID	kutoharjo, Pati	-6.73010	111.04327	6	
+PG-TK Nusantara Plus	Jalan Nusantara 5 61, Sidoarjo	-7.38296	112.74169	6	
+Keong Nusantara Abadi PT	(WONG COCO) DS.MOJOAYU RT.08 RW.01 KC.PLEMAHAN	-7.68976	112.14721	6	f
+PT Kelola Laut Nusantara	Jl. Pati-Juwana Km. 5,3 Desa Widorokandang	-6.73587	111.08957	6	
+AHASS NUSA	Jalan Jenderal Sudirman 11, Ponorogo	-7.87192	111.46377	6	
+AHASS NUSA	Jalan Jenderal Sudirman 11, Ponorogo	-7.90600	111.46288	6	
+PG TK TPA Pelangi Nusa	Jl. Trunojoyo No.10, Sidoarjo	-7.44811	112.72306	6	
+PT Massindo Solaris Nusantara	Jl. Bypass Krian No.33,3, Sidoarjo	-7.40964	112.54781	6	
+Yayasan Peradaban Nuswantara	pondok bestari indah, Jl. Klandungan No.E6/230, Malang Kota	-7.93639	112.58649	6	
+SMP Nusantara Krian	Jln Jl. Raya Krian, Sidoarjo	-7.42117	112.58448	6	
+Nusa Palapa Gemilang PT	Balong bendo, Sidoarjo	-7.42658	112.50142	6	
+Nusa Palapa Gemilang PT	Balong bendo, Sidoarjo	-7.41670	112.50122	6	
+Nusantara Cell	Nusantara Cell, Jl. Wilis No.61, Blitar	-8.07541	112.32777	6	
+Mie ayam barokah Nusantara 02	Gemolong, Sragen	-7.39864	110.85197	6	f
+Mie Ayam Nusantara	Jl. Gebang Lor No.71, Surabaya	-7.28084	112.78812	6	f
+Mie ayam barokah Nusantara 02	Gemolong, Sragen	-7.40464	110.85863	6	f
+PT Sabda Digital Nusantara	Jl. Taman Bahagia, RT.06/RW.03, Rembang	-6.70885	111.35516	6	
+LKP Nusa Media	Dusun Silirbaru	-8.57340	114.05888	6	
+Gadai Sakti Nusantara Pati	Jalan Jenderal Sudirman 152, Pati	-6.75308	111.03812	6	
+Ayam Goreng Satu Nusa	Jalan Manyar Indah VII 12, Surabaya	-7.29282	112.77164	6	f
+Distributor ox pw di pt Natural nusantara	Jalan Diponegoro, Kediri	-7.76611	112.08892	6	h
+CV Nusantara Tehnik	Gresik	-7.32448	112.51347	6	
+Karya Nusantara	Jalan Margorejo Indah 136, Surabaya	-7.31855	112.74448	6	
+nusantarajeep	Jalan Kahuripan Raya 7, Sidoarjo	-7.43778	112.69585	6	
+PAUD Bhakti NUSA	Kediri Kabupaten	-7.66704	112.18382	6	
+Bibit Buah Nusantara	Jalan semanding 2, Tuban	-6.92890	112.05935	6	
+cahaya_teknik_nusantara	Jalan Taman Aloha 4 3, Sidoarjo	-7.36983	112.70332	6	
+Hotel School and Tourism Pelita Nusantara	Jl. Balowerti II No.26-30, Kediri Kota	-7.81018	112.01559	6	
+PT Dasaplast Nusantara Unit Flexible Packaging	Jl. Raya Tulangan No.30, Sidoarjo	-7.47713	112.64735	6	
+PT Singgasana Terang Nusantara	Tawangsari Permai, Sidoarjo	-7.35688	112.67508	6	
+Pagar Nusa PAC Gesi	Jl Gesi-Sukodono Km 01, Margo Mulyo, Gesi, Kec. Gesi, Kabupa	-7.33204	110.98917	6	
+Capoeng Digital Nusantara	Jl. Griya Permata Alam No.Lt. 2 Blok HN 24, Malang Kabupaten	-7.89409	112.60606	6	
+Varia Niaga Nusantara	Dsn Dermo, Pasuruan	-7.59172	112.73475	6	
+Gereja Kristen Injili Nusantara Air Hidup	Jalan Dukuh Pakis Baru II 106, Surabaya	-7.29315	112.70631	6	m
+Graha Nusantara	Jl. Bibis Tama, Surabaya	-7.26043	112.67450	6	
+SPBE Riau Mas Nusantara	Malang Kabupaten	-8.17410	112.62466	6	g
+CV Sahabat Teknik Nusantara	Jalan Sidodadi, Sidoarjo	-7.38441	112.64172	6	
+Nusantara Electro	National Rte 3 No.Rt 1, RW.2, Ponorogo	-8.03295	111.41466	6	
+Gajah Putra distributor NusaHome PVC	Jalan raya Bojonegoro - Babat JATIM	-7.14736	111.88255	6	
+Nabila nusantara	Jl. Babatan cassava regency D9 No.g3, Malang Kota	-8.03899	112.63249	6	
+Praktek Dokter Keluarga PT Nusantara Sebelas Medika	Jl. Bung Tomo No.5-7, Surabaya	-7.29054	112.74667	6	h
+KB & TK IT Wafiq Nusantara	Sambilandak, RT.24, Sragen	-7.45266	111.08041	6	
+PT. MAV Entertainment Media Inspirasi Sahabat Nusantara Televisi	Jalan Ikan Wader Pari 38, Banyuwangi	-8.22766	114.37048	6	
+PT Wira Agro Nusantara Sejahtera	Jl. Pepaya No.03 B, Kediri Kabupaten	-7.76558	112.20560	6	
+Bumi Survey Nusantara	Komplek Pertokoan Diamond Blok A009 Sukolilo Keputih, Surabaya	-7.29012	112.81139	6	
+SD Islam Nusantara	KMP. Palatok Desa. Banyoneng Laok Kec. Geger, Bangkalan	-6.97678	112.96588	6	
+NUsantara Mart Kalitidu	Bojonegoro	-7.13135	111.78204	6	
+Nusantara Tama	Jalan Nusantara 7, Jember	-8.18000	113.67043	6	
+Coffe Nusantara - Bondowoso	Jalan Locare krajan, Desa Locare, Kec. Curahdami, Bondowoso	-7.91667	113.81699	6	c
+Nusantara Mesin	Jalan jembawan I 4L/ 11 sawojajar, Mangliawan, Pakis, Malang Kabupaten	-7.96617	112.66269	6	
+PT. Sutraco Nusantara Megah	Jalan Legundi 24, Gresik	-7.36032	112.57175	6	
+Campursari Sekarsari Nusantara	Ngelo, Jatiroto, Wonogiri	-7.90793	111.11388	6	
+Laskar gendeng nusantara	Jalan Nusantara 4, Blora	-6.97545	111.41074	6	
+PT Perkebunan Nusantara X	Surabaya	-7.23778	112.73746	6	
+CV. Bumi Nusantara Abadi	Banyuwangi	-8.53698	114.12379	6	
+PTP Nusantara XII Kebun Kendeng Lembu	Karangharjo/Terblasala 04, Glenmore, Banyuwangi	-8.36470	114.02206	6	
+Brimob ADT Nusantara	gempol - mojokerto, Pasuruan	-7.55000	112.68301	6	
+Nusantara Hypnotism Center	Jl. Ngudhi Kaweruh No. 132 Rt. 003 Rw. 001 Ds. Karanglo-lor,, Ponorogo	-7.86576	111.43018	6	
+PT. MAV Entertainment Media Inspirasi Sahabat Nusantara Televisi	Jalan Ikan Wader Pari 38, Banyuwangi	-8.24780	114.37298	6	
+Pt. Inti Sumber Nusa Rejeki	Jalan Gresik 92, Surabaya	-7.23235	112.72176	6	
+Wijaya Kusuma Nusantara	Jatimarto, Kec. Ngadirojo, Wonogiri	-7.78834	111.03353	6	
+Keong Nusantara Abadi PT	(WONG COCO) DS.MOJOAYU RT.08 RW.01 KC.PLEMAHAN	-7.66888	112.15155	6	f
+BPR Nusamba Tanjungsari	Jalan Raya Tanjungsari 115, Surabaya	-7.26019	112.69022	6	a
+HONDA Nusantara Sakti Nguter	Jalan Raya Solo Wonogiri 40, Sukoharjo	-7.75092	110.88528	6	
+Optik Nusa	JL. Raya, Lamongan	-6.87454	112.30122	6	
+Mandiri Nusantara	Jl. Sunan Muria VII No.19, Malang Kota	-7.95346	112.60428	6	
+PT Pameling AGRO Nusantara	Krajan Tengah, Wonorejo, Kec. Lawang\n, Malang	-7.82065	112.65836	6	
+Peternakan nusantara pacet	Dsn podorejo, Pacet	-7.67877	112.53059	6	
+Sari Laut Nusantara	Wonogiri	-7.82766	111.17634	6	f
+Perkebunan Nusantara XI	Jalan Raya Situbondo-Banyuwangi 17	-8.02524	114.41356	6	
+Pagar Nusa PAC Kampak	Jalan Kampak - Gandusari, Trenggalek	-8.20792	111.63775	6	
+BMT UGT Nusantara Cabang Pare Kediri	Jl. Muria, Kediri Kabupaten	-7.76506	112.19431	6	a
+Nusa Indah Village	Jalan Nusa Indah Durek Giripurno Kec. Bumiaji, Batu	-7.87031	112.56372	5	
+Pt Nusapro Telemedia Persada Malang	Jalan Bunga Lily 35, Malang	-7.95497	112.62589	5	
+Santri Kalong Nusantara	Wonorejo Glagah Lamongan	-7.25623	112.27943	5	
+Perumahan Griya Asri Nusantara	Griya Asri Nusantara, Lamongan	-7.11041	112.38483	5	
+Kreatif Nusantara Kimia	Sawojajar, Malang	-7.97261	112.65749	5	f
+Legong Bali Nusantara	Jalan raya Surabaya - Pandaan Km 40, Nganjuk	-7.60105	111.93348	5	f
+PT Secco Nusantara	km 138, Probolinggo	-7.71855	113.53632	5	
+Sangkar Perkutut Nusantara	Jember	-8.05141	113.84333	5	
+Hanan Nusantara	Jalan Pagesangan I 23b, Surabaya	-7.33225	112.71062	5	
+Nusantara GPS	Kavling Tunjungtirto Singosari Malang, Jalan Perusahaan Raya, Malang Kabupaten	-7.92973	112.61662	5	
+PAUD Nusa Indah Asemrowo	Surabaya	-7.25058	112.71179	5	
+Tour Nusantara	Jl. Danau Tambingan, Malang Kota	-7.97654	112.66054	5	
+Nusantara Agro Indonesia	Jalan Bukit Cemara Tidar 5, Malang	-7.95310	112.59618	5	f
+CV. DINAR Nusatara CARGO	Jalan Raya Mastrip 124, Surabaya	-7.33588	112.70341	5	
+Nusantara Group	Jl. Diponegoro, No. 01, RT. 001 / RW. 003, Ngebrak, Tawangsa	-8.07099	112.21964	5	
+Nusantara Restaurant	The Balava Hotel, Jalan Kolonel Sugiono 6, Malang Kota	-7.99412	112.63434	5	f
+Agen Distributor Resmi PT Natural nusantara	Jalan S Supriadi 94, Malang	-7.99547	112.61997	5	
+Radar Pojok Nusantara 2	Situs ndalem Pojok Persada Soekarno, Pojok, Kec. Wates, Kabu	-7.80801	112.04137	5	
+Kain Warisan Nusantara	Jalan KH Agus Salim 21, Kediri	-7.82881	112.00143	5	
+Rumah Sayur Nusantara	Jalan Trosobo Utama 5, Sidoarjo	-7.37389	112.64526	5	f
+Rolas Nusantara Tambang	Jalan Semangka 1 49, Sidoarjo	-7.35411	112.79186	5	
+Nusa Mart	Jalan Abdul Ghani No.99 Tukum, Lumajang	-8.15345	113.24841	5	
+Nusantara Penginapan	Jalan Sarangan, Magetan	-7.67081	111.22179	5	
+Dealer Honda Nusantara Sakti Nguter	Jalan Raya Solo-Wonogiri 40, Sukoharjo	-7.74202	110.87553	5	
+Nusa Indah tour & travel	Jalan Dharmawangsa III 9, Surabaya	-7.27085	112.75655	5	
+Mushollah Sinoman Nusantara	Jl. Mbah Sholeh No.213, Sidoarjo	-7.42944	112.74683	5	m
+Anak Turun Nusantara	Jln Raya Slamet Riyadi Timur Pasar Pojok Kwadungan, Ngawi	-7.50139	111.47536	5	
+PT Farmindo Coco Nusantara	onggoleksono st , Blitar, East java , Indonesia	-8.02963	112.08687	5	
+Rendi Pangestu Nusantara	Jalan Paiton 21, Probolinggo	-7.72764	113.50439	5	
+Mentari Nusantara Fedmill	Jalan Raya Ngantru 2, Tulungagung	-8.07308	111.90317	5	
+Pelangi Nusantara	Jalan Wijaya Barat 84, Malang	-7.96886	112.60665	5	
+Yayasan Pelangi Nusantara Singhasari	Jalan Wijaya Barat 84, Malang Kabupaten	-7.88976	112.66312	5	
+Porang umbi emas nusantara	Desa Bedoho rt 03 rw 01, Ponorogo	-7.90992	111.66158	5	
+PT. Duta Pangan Nusantara	Jl. Semeru II No.15, Gresik	-7.34255	112.66096	5	
+JW Marriot hotel nusa dua bali	Nusa Dua, Surabaya	-7.30152	112.77670	5	
+Laskar UNIQ NUsantara	PONPES UNIQ NUSANTARA JL. DULAMIN RT.01/RW.01 PAMOTAN, Malang Kabupaten	-8.20192	112.73727	5	
+Trisakti Cipta Nusantara	Jalan Medokan Asri Barat V/37 Perum YKP Medokan Ayu MA 1H/24, Surabaya	-7.31498	112.76489	5	
+Nusantara Penginapan	Jalan Sarangan, Magetan	-7.67528	111.22103	5	
+Pt.Nusa Motor Maospati	Jalan Raya Solo 18, Madiun	-7.62531	111.49619	5	
+PT. Kahiyang Nusa Global	Malang	-7.93775	112.63309	5	
+CV Bintang Nusantara	Jalan Raya Dolopo 34, Madiun	-7.74247	111.52805	5	
+Produsen Beras Sorgum Nusantara, WA 0831 3000 0564	Jalan Gatot Subroto 2, Jombang	-7.53357	112.24548	5	
+Betjik Hidangan Khas Nusantara	Jalan Otto Iskandardinata 3, Jombang	-7.54556	112.23582	5	c
+Ayam Rempah Sambal Nusantara Krian Sidoarjo	Jalan Raya Kemasan 42, Sidoarjo	-7.39887	112.59328	5	f
+Anak Turun Nusantara	Jln Raya Slamet Riyadi Timur Pasar Pojok Kwadungan, Ngawi	-7.50695	111.46973	5	
+PT Integrasi Media Nusantara	GEDUNG JX INTERNATIONAL, Jl. Ahmad Yani No.99, Surabaya	-7.31836	112.73417	5	
+Widya Naara Nusantara	Jalan Perunggu Utara 4, Malang	-7.95441	112.64936	5	
+PT Hijau Alam Nusantara	Dusun Manduro Manggung Gajah Km.1.00	-7.57313	112.64156	5	
+Nusantara Travel	Jalan Dr Saharjo 76, Kediri	-7.82308	111.98701	5	
+Perwita Nusaraya Ponorogo	Ponorogo	-7.84713	111.48893	5	
+Cafe Nusantara	Perumahan Griya Kencana 1B, Madiun	-7.64962	111.53008	5	c
+Lapangan Bulutangkis Gor Nusantara	Jalan Raya Labang Kamal, Bangkalan	-7.16593	112.73793	5	
+Satria Nusantara Gypsum	Desa Karang RT 4 RW 4 Kecamatan semanding, Tuban	-6.90000	112.05000	5	
+PT Sumber Pangan Nusantara	Jl. Brigjen Katamso No.24-26, Kediri Kota	-7.82746	112.01311	5	f
+Tanaman Nusantara	Jalan Raya Pandaan 66, Malang	-8.02064	112.72231	5	
+Nusa indah gorden Gresik	RT 10 RW 04 dsn delik wetan ds delik sumber, Gresik	-7.26474	112.48305	5	
+Masjid Rahmatullah Nusantara II	Jl. Sumatra GKB, Gresik	-7.15688	112.61594	5	m
+Selera Nusantara	Jalan Sunan Ngerang 10, Pati	-6.70185	111.12914	5	f
+Ipsnu Pagar Nusa	jl jawa, Kediri	-7.79735	112.00041	5	
+Yayasan Bhinneka Nusantara	Jl. Potroagung, Surabaya	-7.24993	112.76855	5	
+Nuswantoro Persewaan busana/kostum dan rias	Perumahan Puri Safira blok D9 no 3 menganti gresik dan Pakis	-7.18868	112.66093	5	
+Bariklana Burdah Nusantara	Bojonegoro	-7.16800	111.89211	5	
+PT Kelola Limbah Nusantara	Jalan Wisma Pagesangan 197, Surabaya	-7.33796	112.71403	5	
+pelatihan terapis totok jari Nusantara	Harmoni Kota A/4, Sidoarjo	-7.46226	112.66441	5	
+BPR Nusamba Genteng KPO	Jl. Kh. Hasyim Asyari, Banyuwangi	-8.35862	114.16021	5	a
+Satria Nusantara Gypsum	Desa Karang RT 4 RW 4 Kecamatan semanding, Tuban	-6.90526	112.05286	5	
+Kokoh Exa Nusantara	JI. Raya Sukolilo, Tebul, Kwanyar Bangkalan 69163	-7.16005	112.77441	5	
+Perkebunan Nusantara XII PT Persero	Jalan Ngrangkah Pawon, Kediri	-7.78643	112.17159	5	
+Perkebunan Nusantara XII PT Persero	Jalan Ngrangkah Pawon, Kediri	-7.76524	112.19736	5	
+Gallery July - Gallery NuSkin	Perumahan Nirwana Exclusive TUBAN	-6.91813	112.09265	5	
+Shelter Nusa Indah	Jalan Semampir Selatan I A 18, Surabaya	-7.30896	112.77927	5	
+Sekolah NUSA	Jalan Dusun Sumberagung 28, Kediri	-7.98075	112.01521	5	
+Ethama nusa palapa	Ruko SIP C50 SURABAYA	-7.32695	112.73177	5	
+UD Wahyu Djojo Pelangi Sakti Nusantara	Jalan Pattimura, Gang 2, Gedangsewu, Boyolangu, Tulungagung	-8.07550	111.88816	5	
+Dapur Setia Special Nusantara	Rw. 3, Kedalingan, Tambakromo, Kabupaten Pati, Jawa Tengah 5	-6.85276	111.04881	5	f
+nusacell	Jl Khaudlul Ulum RT 05 RW 04, Malang	-8.03533	112.65308	5	
+Kb Nusantara	Gg. Manunggal II No.230, Probolinggo	-7.76070	113.23424	5	
+CV Agro Hasil Nusantara	Pantai Mentari Blok Y No. 1, Surabaya	-7.23373	112.79327	5	f
+Performa Inti Nusantara	Jalan Klampis Indah IX ii/30, Surabaya	-7.29365	112.77631	5	
+kayu_sepuh_nusantara	Jember	-8.28108	113.50925	5	
+Notaris Dyah Nuswantari Ekapsari	Griya Candi Asri, Jl. Griya Candi Asri Blok AC-02, Sidoarjo	-7.48807	112.70766	5	
+Nusantara Futsal Jember	Jalan Nusantara, Jember	-8.18057	113.67943	5	
+Siomay Nusa Sari Bandung	Blok e 5, Malang	-7.94959	112.64365	5	f
+Satria Nusantara Kediri	Jl. Arjuna No. 44 Plosokidul - Plosoklaten - Kab. Kediri, Kediri Kabupaten	-7.86050	112.13145	5	
+Nusantara Motor	nusantara motor buduran, Sidoarjo	-7.43018	112.72182	5	
+Lapangan Nusasari	Jembrana	-8.27120	114.50388	5	
+Warkop Nusantara	Jl. Kutuk Barat Kelurahan No.1, Sidoarjo	-7.45918	112.71014	5	c
+Java Digital Nusantara Gresik	Jalan KH Ahmad Dahlan 28, Gresik	-6.95640	112.49892	5	
+Warung Kopi Nusantara	Jl. Diponegoro No.8, Sidoarjo	-7.54397	112.69751	5	c
+Perkebunan Nusantara XII PT Persero	Ds Sumbergondo, Glenmore, Banyuwangi	-8.30719	114.05155	5	
+Talaga Nusantara Abadi	Jalan Kuntulan 135, Banyuwangi	-8.21967	114.34824	5	
+Pagar Nusa Sugihan	Sawahnongko, Sugihan, RT.01/RW.01, Trenggalek	-8.17071	111.67406	5	
+Fastlink Data Nusantara	Jln. Sehat, Jenak RT006 RW002, Patihan, Sidoharjo, Sragen	-7.42179	110.96788	5	
+PT. Nusa Inter Gemilang - ENKAI	PT Nusa Inter Gemilang, Jalan Simo Tambaan II 70, Surabaya	-7.26387	112.70517	5	
+Pt. Natural Nusantara - Nasa	Ds.tarokan kab.kediri jawa timur	-7.72989	111.94793	5	
+Property Nusantara	jl. Arjuno, Dsn Mojosari ( Glugor). Ngenep. kec karang ploso, Malang	-7.90691	112.61464	5	
+PT.Redtroindo Nusantara	Jl. Veteran Tama Utara No.8-9, Gresik	-7.18372	112.65447	5	
+Toko Santri Nusantara	Jl. Pondok Pesantren Tashwirul Afkar Langgar Batuporo Timur , Sampang	-7.08032	113.23714	5	
+CV. Nusaraya Konstruksindo	Jalan Pondok Benowo Indah 8, Surabaya	-7.33822	112.74522	5	
+Sambal Nusantara	Komples Perumahan Diamond Regency No A09, Keputih, Sukolilo, Surabaya	-7.29079	112.78376	5	
+Yayasan Karya Bhakti Nusantara	Setro Baru X, Surabaya	-7.25711	112.74780	5	
+Warkop Nusantara Sememi	Jl. Sememi Jaya Gg. 10 No.2, Surabaya	-7.24776	112.64070	5	c
+Balai Banjar Nusasakti	Jl. Beringin Kaja, Jembrana	-8.27806	114.52627	5	
+Warung Bebek Nusantara	Jalan Teuku Umar 63, Bojonegoro	-7.15125	111.88484	5	f
+NUSAKOM	Jalan Jenderal A Yani 66, Surabaya	-7.31858	112.73326	5	
+Rajawali Shakti Nusantara	Jalan Prambanan 5 Graha Rakhmat 1 St Floor Suite 101-104, Surabaya	-7.25991	112.75534	5	
+Nusa Indah	Jl. Untung Surapati No.11-12, Pasuruan	-7.59885	112.78474	5	
+Pt. Duta Pangan Nusantara	Surabaya	-7.35065	112.66112	5	f
+LBQ Cahaya Nusantara	Putat Selatan RT.12/RW.01 Tanggulangin, Sidoarjo	-7.50601	112.72569	5	
+Markas Pagar Nusa	Jl. Pesanggrahan, Situbondo	-7.74377	113.69629	5	
+NUSABALIgraphia	Jalan Nusa Indah 176, Jembrana	-8.34412	114.61987	5	
+Merpati Nusantara Airlines PT	Bandara Internasional Juanda, Surabaya	-7.37000	112.78152	5	
+Kopi Nusantara	Puncak Permata Sengkaling Blok H-10, Malang Kabupaten	-7.92378	112.57301	5	c
+CV Nusantara Tani Indonesia	Blitar	-8.06150	112.02940	5	
+Yayasan Nusantara Bhakti Wira Nagara	Jl. Guntur I No.7, RT.10/RW.02, Sidoarjo	-7.40798	112.68058	5	
+Gawean IKM Nusantara	Balung Kidul, Balung, Jember	-8.29297	113.54281	5	
+Nusantara trans	Jalan Mayjen Sungkono 82, Malang	-8.00022	112.64510	5	
+Nusantara trans	Jalan Mayjen Sungkono 82, Malang	-8.02939	112.64252	5	
+Putera Nusantara Group	Jl. Raya Darmo No.000, RT.000/RW.00, Surabaya	-7.28516	112.73956	5	
+PT Langgeng Agung Nusantara Plastik	Karanganyar	-7.52295	110.87762	5	
+Nusantara Konveksi Surabaya	Jalan Tanjung Sadari 23, Surabaya	-7.22391	112.72530	5	
+Egglio Caffe Nusantara	Jl. Bojonegoro - Ngawi No.20	-7.18855	111.59618	5	c
+Klinik Pratama Nusa Medika Ajong Gayasan	Jl. MH. Thamrin No.39, Jember	-8.21475	113.67633	5	
+PT Rolas Nusantara Medika	Jalan Gajah Mada 15, Jember	-8.17336	113.69016	5	h
+Perum Nusa Indah no: 26	Jl. Nusantara, Probolinggo	-7.84459	113.22221	5	
+Pondok Nusa Indah Syariah	Jl. Nusa Indah No.101, Sidoarjo	-7.35882	112.73640	5	
+Bengkel nusantara remaja	Jalan Karangan 1, Trenggalek	-8.06760	111.69215	5	
+Pencak Silat Pagar Nusa Gasmi	Jawa Timur, Tuban	-6.90159	112.14616	5	
+Klinik Pratama Argosari Nusantara Sebelas Medika	Jl. Marsma TNI Anumerta R. Iswahjudi No.63, Madiun	-7.62514	111.49516	5	
+PT. Nusa Cipta Sarana	Komplek Pergudangan Ritzgate (Permata Gedangan), JL. Muncul 	-7.38114	112.71783	5	
+Villa Nusantara Tretes	Jalan Wilis, Pasuruan	-7.70144	112.63274	5	
+Dewana Nusantarawisata	Perum Griya Asri Kentjana BE 25 Gending, Probolinggo	-7.79069	113.32106	5	
+Nusa Coffee Shop	Nusa Coffee Shop, Jl. Brigjend Pol. IBH Pranoto, Bangsal, Pe, Kediri	-7.82916	112.03751	5	c
+Nusantara Transport & Tour	Jalan Selat Karimata 2, Malang	-7.98109	112.65736	5	
+Istana Cendikia Nusantara	Ry. Jemursari, Surabaya	-7.27296	112.74687	5	
+Gracia Nusantara School	Sekolah Gracia Nusantara, Jl. Bunga Lely No.57, Malang	-7.95405	112.62535	5	
+PT Energi Nusantara Prima	Jl. Margomulyo No.31 Blk A3, Surabaya	-7.24441	112.68175	5	
+Nusantara Optikal	Jalan Pasar Kembang VIII-A 12, Surabaya	-7.27064	112.72857	5	
+Agrofarm Nusa Raya PT	Jalan Tirtorejo 18-B, Ponorogo	-7.85815	111.48106	5	
+Toko Nusantara	Jl. Gajah Mada No.65, Batu	-7.87027	112.52447	5	f
+DUTA FLORA Nusantara	Jalan RA. Kartini, Sragen 57252, Indonesia	-7.43924	111.06413	5	
+Mega Titian Nusantara	Jalan Kranggan 80, Surabaya	-7.25667	112.73048	5	
+CV. Nusaraya Sukses Mandiri	Ruko Sentra Niaga Blok RE No. 05 Perumahan Citra Garden, Ent	-7.43808	112.70007	5	
+TPQ & LBQ Cahaya Nusantara	Sidoarjo	-7.50384	112.73190	5	
+PT Indo Mandiri Nusantara	Jalan Raya Merakurak 1, Tuban	-6.86630	111.94655	5	
+Pt.Indojaya Wijaya Nusantara	Jl.Punden Terang Songo .Jadi Semanding, Tuban	-6.94639	111.99632	5	f
+Multi Aneka Pangan Nusantara. PT	Ds Cangkir Driyorejo Km 21, Gresik	-7.36269	112.63046	5	
+Nusantara Sakti Motor Honda	Jalan Ahmad Yani 4b, Sidoarjo	-7.51157	112.71951	5	
+Kedai Kopi Saribumi Nusantara	Jl. Pakis Sidorejo III No.15, Surabaya	-7.28730	112.72249	5	c
+PT. Nusa Raya Cipta (Proyek Praxis)	Jalan Sono Kembang 4, Surabaya	-7.27287	112.74353	5	
+Ayam Tulang Lunak Nusa Indah	Perumnas Palur, Jl. Nusa Indah III No.10Randurejo, Karanganyar	-7.55587	110.87451	5	f
+PT Sekar Nusa Baruna	Jl. Doro Putih No.1, Gogorante, Ngasem, Kota Kediri, Jawa Ti	-7.82528	112.05098	5	
+BPR Nusamba Brondong	Lamongan	-6.87926	112.39169	5	a
+Keraton Agri Nusantara	Jalan Gajah Mada 6, Ponorogo	-7.95419	111.46984	5	
+Pt. Wahana Nusantara Permai	Jl. Gatot Subroto Gg. Masjid Abnaissabil, RT.001/RW.004, Banyuwangi	-8.14337	114.39799	5	
+Java Nusantara	Jl Dadapan 3 (Gg.masjid) RT 2 RW 1, Sidoarjo	-7.36798	112.80775	5	
+PT. Nusantara Chemical Indonesia	Jalan Puri Surya Jaya E3/63, Sidoarjo	-7.42067	112.76366	5	
+PT Natural Nusantara	Sekargadung Rt 04 Rw 01 Kecamatan Dukun, Gresik	-7.00166	112.47300	5	
+Karangtaruna GARDA NUSA Sekuning	dusun sekuning desa besowo kecamatan kepung, Kediri	-7.85879	112.30826	5	
+wifi_nusantara	Dusun Cangkring Desa Titik Kecamatan Semen, Tamanan	-7.83300	111.96436	5	
+BPR Nusamba Genteng PT	Jalan Raya Rogojampi 32, Banyuwangi	-8.43394	114.22717	5	a
+Smas Nusantara 2 Brondong	DS.BRENGKOK-BRONDONG, Lamongan	-6.89659	112.23863	5	
+NusantaraMart Rejotangan	Jalan Panjerejo 23, Tulungagung	-8.13283	112.04073	5	
+Dapur rasa nusantara	Jalan Soekarno Hatta 12, Malang	-7.94227	112.62125	5	f
+OM New Arista Bintang Nusantara	Ds ringinrejo, Kediri	-7.98616	112.04491	5	
+Optik Nusa Maospati	Magetan	-7.59428	111.42681	5	
+Koperasi Citra Bahari Nusantara	Dsn Panaro'an Desa Noreh, Sampang	-7.21278	113.04176	5	
+Nusantara Stone	Jalan Urip Sumoharjo 12, Jombang	-7.54414	112.23598	5	
+Smk Tunas Nusantara Jaten	Jalan Jaten 3, Karanganyar	-7.54970	110.90691	5	
+Omah Kopi Nusantara	Jl. Nasional 23 No.6C, Malang Kabupaten	-8.07637	112.59259	5	c
+Toko Nusantara	Jl. Trunojoyo, Sumenep	-7.00701	113.85968	5	
+Suryagita Nusaraya Airport	Cargo Area - Juanda Airport, Surabaya	-7.37428	112.78387	5	
+Suryagita Nusaraya Airport	Cargo Area - Juanda Airport, Sidoarjo	-7.38141	112.78770	5	
+Senja Nusantara Foto - Video - Sewa Kamera dan Alat Photography	Jalan Basuki Rahmat 41, Lamongan	-7.12083	112.41431	5	
+SMP Nusantara	Tiris	-7.92388	113.35339	5	
+Produsen Pom Mini Nusantara	JL.Haruwi No.01 Blok 1 Girimoyo malang jawa timur	-7.88973	112.58802	5	
+Yayasan Al Fajar Nusantara Gresik	Jalan Raya Iker-Iker Geger 14, Gresik	-7.20400	112.57394	5	
+NUSO	Jalan Sambi Arum X 16, Surabaya	-7.26500	112.66188	5	f
+Hanan Nusantara (Operational & Warehouse)	Jl. Pagesangan Baru No.22, Surabaya	-7.33349	112.71691	5	
+Stockist L.585 PT. Natural Nusantara Gresik	Perumahan Mutiara Graha Agung, Blk. H No.15, Gresik	-7.16896	112.60658	5	
+Apotek Nusantara	Jalan Pattimura Besuki, Situbondo	-7.73593	113.67533	5	h
+Tk Nusa Indah	Jl. Zamhuri No.29e, Surabaya	-7.33042	112.77049	5	
+PT. Nusa Indah Mas	Jl. Kelud No.12, RT.01/RW.01, Gresik	-7.34998	112.66330	5	
+Bakso Nusa	Jl wirun-bekonang, Sukoharjo	-7.59926	110.85786	5	f
+Pt. Solusi Nusantara Indonesia	RT.03/RW.01, Sidoarjo	-7.45656	112.52742	5	
+Gereja Kristen Injili Nusantara	Jalan Taman Dieng I 1, Malang	-7.97084	112.60310	5	m
+PT. Candra Semesta Nusantara	No, Jl. Pucang Rinenggo No.62, RT.005/RW.03, Surabaya	-7.28389	112.75766	5	
+LBH Jaya Nusantara	Jl. Ngagel Mulyo XV No.12A, Surabaya	-7.29676	112.75268	5	
+Nusantara sakti madiun	Jalan Mayjend Panjaitan 22, Madiun	-7.65310	111.52892	5	
+Gereja Kristen Injili Nusantara	Jalan Taman Dieng I 1, Malang	-7.97197	112.60761	5	m
+PT Almultazam Utama Nusantara	Komplek Stadion Gelora Delta, Jalan Raya 9 Jl. Pahlawan No.2, Sidoarjo	-7.44494	112.70473	5	
+Nusantara Notebook	ITC Mega Grosir, Jl. Gembong No.20-30 LANTAI 2 BLOK.D10 NO.1, Surabaya	-7.24123	112.74685	5	
+Cipta Gemilang Nusantara	JL. Raya, Pasuruan	-7.56279	112.71420	5	
+Bakti Nusantara Private Vocational School	Wonogiri	-7.82632	111.06418	5	
+Jasa Penerjemah Nusa	Jl. Srigading No.42, Blitar	-8.10249	112.16656	5	
+Usaha Era Pratama Nusantara PT	Jalan Prapat Kurung Utr 48, Surabaya	-7.21059	112.72898	5	
+Toko Nusa Indah	Jl. Adi Sucipto No.34, Tulungagung	-8.05902	111.90242	5	
+Mas an Nusyur	JL. S. GELOMBANG RT 04 RW 04 DUSUN CECEK DESA AENG PANAS, Sumenep	-7.08860	113.69749	5	
+Keliling Nusantara	Jalan Stasiun Wonokromo 103, Surabaya	-7.30283	112.73798	5	
+Kopi Nusantara gwalk Citraland surabaya	Siomay Ginuk Ginuk Bg Junction, Jalan Bubutan 1, Surabaya	-7.28469	112.65520	5	c
+Gereja Kristen Injil Nusantara Nafirizion	Jalan Kebonsari Gang Manunggal Tirto 8, Surabaya	-7.32797	112.71576	5	m
+Pantai Nusa dua Bali	Sampang	-7.18876	113.24127	5	
+Nusantara Agen	Jalan Jendral Sudirman 16, Pati	-6.75051	111.02848	5	
+PT. Cakra Guna Karya Nusa	Jalan Mondoroko 8, Malang	-7.90808	112.66311	5	
+PAUD Pelangi Nusantara	Jl. Klengkeng Rt 6 Rw 3 Dsn Klagen Ds, Malang Kabupaten	-8.05490	112.68728	5	
+Nusantara	Jl. Kedondong No.46, Jembrana	-8.36684	114.62094	5	
+PT. Karya Lintas Nusa Sejati	Pertokoan Wisma Gemini Jl. Gembong No.2-16 Blok B 8-9, Surabaya	-7.24274	112.74764	5	
+Perkebunan Nusantara XI PT Persero	Ds. Prajekan Kidul, Bondowoso	-7.81071	113.97515	5	

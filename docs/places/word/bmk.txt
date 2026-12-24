@@ -1,0 +1,9 @@
+BMKG Juanda	Stasiun Meteorologi Juanda Sidoarjo, Jl. Bandara Internasion	-7.37286	112.78190	9	
+BMK Motocases	Jl. Corekan Raya No.98, Kediri Kota	-7.83299	112.01358	9	
+BMKG Stasiun Meteorologi Tuban	Tuban	-6.82315	111.97471	9	
+BMKperformance	Jl. Raya Ngasinan No.97 Rejomulyo Kec.Kota, Kab.Kediri, Kediri Kabupaten	-7.91779	111.96168	8	
+BMKG Kalianget Madura	Jalan Raya Kalianget Barat, Sumenep	-7.04369	113.92313	8	
+BMKG Kalianget Madura	Jalan Raya Kalianget Barat, Sumenep	-7.04069	113.91663	8	
+Kantor BMKG Negara	Jl Lely BB Agung, Jembrana	-8.34091	114.61759	7	
+BMKG Karangkates Malang	Jalan Raya Senggreng 45, Malang Kabupaten	-8.15224	112.45070	7	
+PT bmku	Jl. Dusun Pohkecik, Pasuruan	-7.62274	112.73064	6	

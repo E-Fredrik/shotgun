@@ -1,0 +1,152 @@
+Shell	Jalan Doktor Wahidin, Malang	-7.85003	112.69502	9	g
+Rumah Sakit Lawang Medika	Jalan Dr Cipto 8, Malang	-7.85329	112.69302	9	h
+Depot HTS	Jl. DR. Wahidin No.123, Malang Kabupaten	-7.85027	112.69547	9	f
+Ndentist Dentalwellness	Jl. Sumber Wuni No.233, Malang Kabupaten	-7.84831	112.69969	9	h
+POLES Aesthetic Clinic	Ruko Bedali Square, Jl. DR. Wahidin No.20 Kav.4, Malang	-7.85146	112.69433	9	
+BCS Tehnik	Jalan Dr Cipto 29, Malang	-7.85746	112.68967	9	
+Kolam Renang Asril Park	Jl. Indrokilo Utara, Malang Kabupaten	-7.84068	112.69141	9	
+Peternakan Tawon Rimba Raya	Jl. DR. Wahidin No.8 (120, Malang Kabupaten	-7.85162	112.69438	9	
+RM Kertosono	Malang Kabupaten	-7.84811	112.69668	9	f
+Depot Sari Rasa	Jl. DR. Wahidin No.61, Malang Kabupaten	-7.84494	112.69771	9	f
+MTs Negeri 3 Malang	Jl. Mandiri No.9, Malang Kabupaten	-7.84055	112.69635	9	
+Warnet Sumberwuni, Lawang	Jalan Sumberwuni, Malang Kabupaten	-7.84727	112.69742	9	
+Wisata Textile LaGross	Jl. Indrokilo Sel. No.28, Malang Kabupaten	-7.84966	112.68963	9	
+Kantor Desa Bedali	Jl. DR. Cipto No.65, Malang Kabupaten	-7.85725	112.69043	9	
+Agung Sejahtera Motor	Jl. DR. Cipto No.44, Malang Kabupaten	-7.85591	112.69084	9	
+Roti Bakar Bandung Sam LOEK Man	Jl. Thamrin, Lawang, Malang, Jawa Timur 65211	-7.84323	112.69812	9	f
+Hotel Arjuna Lawang	Jl. DR. Wahidin No.25, Malang Kabupaten	-7.84546	112.69756	9	
+Toko Tjahaja	Jl. Sumber Mlaten, RT.05/RW.13, Malang Kabupaten	-7.84134	112.68417	9	
+PETIK MADU - sarana belajar & outbound	Jalan Dr Wahidin 8, Malang	-7.84879	112.69515	9	
+Rumah Jahit dan Konveksi Nadia	Gg. VII No.130, Malang Kabupaten	-7.85784	112.68716	9	
+Rumah Sakit Bersalin Siti Mariam	Jl. DR. Wahidin No.101, Malang Kabupaten	-7.84819	112.69646	9	h
+Kedai AR	Perum Kalianyar Permai Blok D 10 Dsn, Jl. Kalianyar Selatan, Malang Kabupaten	-7.85614	112.69710	9	f
+Sarirasa Malang	Jalan Raya Singosari 61, Malang	-7.84492	112.69781	8	f
+sandal murah kentha	Jl. Indrokilo Sel. No.4, RT.07/RW.8, Malang Kabupaten	-7.85038	112.69070	8	
+Wijaya Plywoods Indonesia	Jalan Dr Cipto 16, Malang	-7.85433	112.69263	8	
+Panti Rehabilitasi Jiwa Dr. Onny Subakir	Jl. DR. Wahidin No.49, Malang Kabupaten	-7.84664	112.69717	8	h
+Gemilang Motor	Jl. DR. Cipto No.115, Malang Kabupaten	-7.85936	112.68806	8	
+SMK PGRI Lawang	Jalan Raya Singosari 17, Malang Kabupaten	-7.85110	112.69463	8	
+Smk Dinasty Family	Jalan Raya Singosari 17, Malang Kabupaten	-7.84551	112.69621	8	
+Bukit Shangrilla Asri	Jl. Indrokilo No.135, Malang Kabupaten	-7.84039	112.69009	8	
+Rs.Siti Miriam Lawang	Jalan Dr Wahidin 101, Malang	-7.84832	112.69669	8	h
+Gsja Boro	Sidodadi, Malang	-7.85038	112.69956	8	m
+Wisata Murah Kentha Tour Holiday	Jl. Indrokilo, Malang Kabupaten	-7.85066	112.69070	8	
+Kevin Burger & Snack	Perumahan Jl. Bukit Lawang Indah No.3 Blok J, Malang Kabupaten	-7.84539	112.69343	8	c
+SMA Negeri 1 Lawang	Jalan Pramuka 152, Malang	-7.84188	112.69907	8	
+Karunia Pancing	Jl. DR. Wahidin No.14, Malang Kabupaten	-7.85099	112.69466	8	
+KBIHU Al-Khoiroot Lawang	Jalan Dr Cipto 108, Malang	-7.85746	112.68967	8	
+KLONENG -ice&milk	Jalan Pramuka B1, Malang Kabupaten	-7.84297	112.69831	8	f
+Heksa Print	Jalan Inspektur Suwoto 123, Malang Kabupaten	-7.84760	112.69478	8	
+PT Green Mountains Natural Foods	Malang	-7.85406	112.69256	8	
+Ndoro bei	Jalan Dr Wahidin 147, Malang Kabupaten	-7.85209	112.69445	8	f
+Apotek Bedali	Jl. DR. Cipto No.128, Malang Kabupaten	-7.85985	112.68736	7	h
+Grand Royal Hill	Jalan veteran dalam turirejo, Malang Kabupaten	-7.84323	112.69812	7	
+Vihara Pondok Metta	Jl. DR. Wahidin No.38, Malang Kabupaten	-7.84537	112.69736	7	m
+Dubeedu Babykids	Jalan Sumber Wuni 4, Malang Kabupaten	-7.84969	112.69905	7	
+LPK CTI	Jalan Dr Cipto 75, Malang	-7.85791	112.68948	7	
+Masjid Ismail	Jl. DR. Cipto No.110, Malang Kabupaten	-7.85741	112.68958	7	m
+Es Teh Satoe Negeri	Jalan Pramuka, Malang	-7.84300	112.69859	7	f
+Toko Tahu Susu Tasura	Jl. Sumber Wuni 225, Kalirejo, Kec. Lawang, Kab. Malang, Jaw, Kecamatan Lawang	-7.84888	112.69974	7	
+Kos Kosan Pak Karso	Jl. Dr Cipto VII kel. Bedali, Kecamatan Lawang	-7.85824	112.68508	7	
+SDLB Nasional Lawang	Jalan Dokter Cipto 21, Malang	-7.85691	112.68492	7	
+Laboratorium Klinik Kencana	Ruko Puri Kencana, Jl. DR. Wahidin No.Kav 1-2, Malang Kabupaten	-7.84947	112.69550	7	
+Panti Karya Asih Lawang	Malang	-7.84600	112.69652	7	h
+Kumon Dr. Wahidin Lawang	Jalan Dr Wahidin 35, Malang Kabupaten	-7.85176	112.69453	7	
+Kali Polaman (periodiskt vattendrag)	Malang Kabupaten	-7.84167	112.69723	7	
+Spbu 54.651.74	Jl. Dr. Wahidin, Lawang, Malang	-7.85050	112.69446	7	g
+Alfamart Sumberwuni Mlg	Jalan Sumber Wuni 133, Malang Kabupaten	-7.84835	112.69962	7	
+Wiskul Petik Madu Agro Tawon	Puri Kencana Lawang, Malang Kabupaten	-7.84887	112.69527	7	f
+SENTRA SERVICE Bengkel Mobil Tiga Empat Lawang Malang	Malang	-7.84440	112.69749	7	
+Wisata Petik Madu Walang	Jalan Dr Wahidin 8, Malang	-7.84058	112.69730	7	
+Wisata Petik Madu Walang	Jalan Dr Wahidin 8, Malang	-7.84883	112.69519	7	
+SLB Bedali Lawang Malang	Bedali Lawang Jawa Timur, Malang	-7.85786	112.68508	7	
+Ampera Salero Baru Bedali Lawang	Malang	-7.85705	112.69006	7	f
+Library Polbangtan Malang	Jalan Dr Cipto 140, Malang Kabupaten	-7.85746	112.68967	7	
+Telaga Polaman Lawang	Jalan Indrokilo, Malang Kabupaten	-7.84325	112.68919	7	
+Anton Metode Bedali Lawang Malang	Malang	-7.85786	112.68507	7	h
+Gedung kita KARTINI lawang	Malang	-7.84331	112.69900	7	
+Lapangan Kali Surak	Jalan Sumber Waras, Malang	-7.84260	112.69998	6	
+Bukit Lawang Indah B_9 LAWANG	perum bukit Lawang Indah B_9, Malang Kabupaten	-7.84514	112.69511	6	
+Rumah Makan Padang Minang Saiyo	Jl. DR. Cipto No.71, Malang Kabupaten	-7.85738	112.68989	6	f
+Alun alun jember	Alun-alun, Malang	-7.84808	112.68872	6	
+Bodhimandala Sanggar Suci	JL. Dokter Wahidin No.36-38, Malang Kabupaten	-7.84500	112.69746	6	m
+Masjid Al Ikhlas	Jl. DR. Wahidin, Malang Kabupaten	-7.84810	112.69615	6	m
+Permata Ayu Toyota	Jalan Letjen Sutoyo 25, Malang Kota	-7.85651	112.69073	6	
+LaGross Futsal	Jl. Indrokilo Sel. No.28, Malang Kabupaten	-7.84978	112.68976	6	
+Vivace Lawang	Jalan Raya Singosari 17, Malang	-7.85110	112.69463	6	
+Alfamart	Jl. DR. Cipto No.101, Malang Kabupaten	-7.85893	112.68844	6	s
+Warung KK	Jl. Sumber Sekar Gg. Musholah No.137, Malang Kabupaten	-7.84728	112.69884	6	f
+Lapis Kukus Tugu Malang	Malang	-7.85147	112.69458	6	f
+PT New Minatex	Jl. Indrokilo Sel. No.7, Malang Kabupaten	-7.85033	112.68967	6	
+Kumon Dr. Wahidin Lawang	Jl. DR. Wahidin No.35, Malang Kabupaten	-7.84583	112.69807	6	
+RS. Dr. R. Sosodoro Djatikoesoemo	Jalan Dr Wahidin 34, Malang	-7.85065	112.69492	6	h
+Rumat Lawang	Jl. DR. Wahidin No.49, Malang Kabupaten	-7.84660	112.69717	6	h
+Apotek SumberWuni	Jl. Sumber Wuni No.6a, Malang Kabupaten	-7.84750	112.69769	6	h
+Kantor Notaris PPAT Arini Jauharoh	Jl. DR. Wahidin No.131, Malang Kabupaten	-7.85081	112.69514	6	
+Balai Desa Bedali	Jl. DR. Cipto No.65, Malang Kabupaten	-7.85738	112.69069	6	
+Makam Sayyid Yunus Bin Sulaiman Al Jailani Al Hasani	Jl. DR. Cipto, Malang Kabupaten	-7.85531	112.69131	5	
+Belajar Tani	Jalan Dr Cipto 6, Malang	-7.85715	112.68798	5	h
+Green City Residence	Green City resident, Blk. A Jl. Kalianyar Selatan No.17, Malang Kabupaten	-7.85740	112.69560	5	
+NITHY CAFE	jl dr wahidin sebelah pom patal lawang, Malang Kabupaten	-7.84693	112.69702	5	f
+Mie Setan Lawang	Jalan Sumber Waras Kecamatan Lawang, Malang	-7.84364	112.69922	5	f
+PT Wijaya Plywood Indonesia	Jalan Dr Wahidin 31B, Malang Kabupaten	-7.84974	112.69534	5	
+Presisi Interior	Perumahan Bedali Indah 28, Malang	-7.85105	112.69440	5	
+SMK PGRI Lawang	Jl. DR. Wahidin No.17, Malang Kabupaten	-7.84621	112.69689	5	
+Indomaret Bedali	Jl. DR. Cipto No.21, Malang Kabupaten	-7.85769	112.68962	5	s
+Lawang Medical Hospital	Jl. DR. Cipto No.8, Malang Kabupaten	-7.85340	112.69318	5	h
+Spbu Shell Lawang	Jalan Indrokilo, Malang Kabupaten	-7.84660	112.68872	5	g
+Daihatsu Singosari	Jl raya Singosari Malang	-7.84557	112.69445	5	
+Kios Aksesoris Unik	Jalan Dr Cipto 4, Malang	-7.85862	112.68861	5	
+SD Negeri 5 Kalirejo	Jl. Sumber Wuni Gg. Kluwih No.52A, Malang Kabupaten	-7.84911	112.69706	5	
+34 Autodetailing	Jalan Dr Wahidin 35, Malang	-7.85176	112.69453	5	
+GRIYA Singosari inside	Jalan Raya Singosari, Malang Kabupaten	-7.84596	112.69714	5	
+DheSa jakarut dan healthy Juice	Jalan Dr Wahidin 99, Malang	-7.84323	112.69812	5	f
+Rumah Tahfidz Balita Nurul Qur'an Lawang	Jalan Indrokilo 2, Malang	-7.85008	112.68970	5	
+KENZU Food And Beverage	Jl. Pramuka No.29, Malang Kabupaten	-7.84054	112.69919	5	c
+Forestria Indah Gemilang	Jalan Inspol Suwoto 189, Malang Kabupaten	-7.84872	112.69859	5	
+Warung Mie Ayam 41	Jl. Dr. Cipto VB, Malang Kabupaten	-7.85906	112.69032	5	f
+BMB Air-LANGGA Lawang	Jalan Dr Cipto 70, Malang	-7.85708	112.68991	5	
+SAMIRA TRAVEL Haji dan Umroh Lawang	Jl. DR. Cipto Gg. VIII, Malang Kabupaten	-7.85836	112.68703	5	
+SD Negeri 2 Bedali	Jl. DR. Cipto No.18, Malang Kabupaten	-7.85721	112.69009	5	
+PT. Pregolan Sakti	Jl. DR. Cipto No.24B, Malang Kabupaten	-7.85470	112.69200	4	
+PT Jamrud Nusantara Waringin Candi	Jl. DR. Cipto No.99, Malang Kabupaten	-7.85874	112.68869	4	
+Medalist Academy	Jalan Dr Cipto 8, Malang	-7.85339	112.69308	4	
+Taman Wisata Purwodadi	Malang Kabupaten	-7.84347	112.69778	4	
+ADA Pizza House	Jl. Indrokilo Sel. No.39, Malang Kabupaten	-7.84921	112.68867	4	f
+Mushola Al-Amin	Gg. Mangga No.155, Malang Kabupaten	-7.85047	112.69831	4	m
+Pemandian Polaman	Malang Kabupaten	-7.84480	112.68887	4	m
+Alifa Store Jaya - Lemari Plastik Murah	Jalan Dr Cipto 1, Malang	-7.85339	112.69308	4	
+Apotik Elma Farma	Jl. DR. Cipto No.70, Malang Kabupaten	-7.85706	112.68988	4	h
+Pemandian Sanggar	Jl. Sumber Waras No.5B, Malang Kabupaten	-7.84332	112.69930	4	
+Kedai Bintang	Jl. Dr. Cipto 130 Belakang Griya KUMKM Krajan, Malang Kabupaten	-7.85920	112.68852	4	c
+Losmen Gaya Baru	Jl. DR. Wahidin No.2, Malang Kabupaten	-7.84121	112.69804	4	
+MESS Puslatker TNI-AL	Jl. DR. Cipto, Malang Kabupaten	-7.85998	112.68715	4	
+Masjid Al Ishlah Polbangtan Malang	Jl. Doktor Cipto No.144a, Malang Kabupaten	-7.85734	112.68161	4	m
+Sumber waras indah	Malang Kabupaten	-7.84151	112.69917	4	
+Bebek Goreng Cak Lan	Jalan Dr.cipto, Malang Kabupaten	-7.85640	112.69085	4	f
+Griya Rias and Beauty Salon Keiko	No., Jl. DR. Cipto No.12, Malang Kabupaten	-7.85568	112.69110	4	
+Kedaib1nt4ng	Jl. Dr. Cipto 130 Belakang Griya KUMKM Krajan, Malang Kabupaten	-7.85909	112.68848	4	c
+Bakso asri bedali lawang	Jalan Dr Cipto, Malang Kabupaten	-7.85686	112.69040	4	f
+Budidaya Cacing Polaman	Jl. Indrokilo Sel., RT.02/RW.11, Malang Kabupaten	-7.84570	112.68903	4	
+Rumah Makan Citra Minang	lawangsakti, Jalan dokter Wahidin no 2 RT 01 rw 6 Bima sakti, Malang Kabupaten	-7.85050	112.69529	3	f
+Lalapan Sambel Uleg Cak Imam	Jl. DR. Cipto No.24b, Malang Kabupaten	-7.85469	112.69165	3	f
+D Jagad Store Printing & Sembako Murah Lawang	Gg. 1B No.46, RT.04/RW.01, Malang Kabupaten	-7.85763	112.69207	3	
+Pelayanan Kesehatan	Jl. DR. Wahidin No.101, Malang Kabupaten	-7.84934	112.69575	3	h
+Queen Hair Studio	Jl. DR. Wahidin, Malang Kabupaten	-7.84939	112.69554	3	
+Makmur Sejati	Jl. DR. Wahidin, Malang Kabupaten	-7.85045	112.69524	3	a
+Pisang Keju Hauna	Jl. Indrokilo Utara gang Gapura Hijau rumah No.2, Malang Kabupaten	-7.84238	112.68943	3	
+Asrama Polbangtan Malang Blok A	Malang Kabupaten	-7.85616	112.68049	3	
+YNR Bakery	Jl. DR. Wahidin No.51, Malang Kabupaten	-7.84690	112.69699	3	f
+Makam Muslim Polaman	Jl. Sumber Mlaten, Kabupaten Malang	-7.84189	112.68611	3	
+Rujak cingur Mak Ni	Jl. Sumber Wuni No.65, Malang Kabupaten	-7.84680	112.69813	3	f
+GPdI Mahanaim Lawang	Jl. Indrokilo Sel. No.10, Malang Kabupaten	-7.85219	112.69356	3	m
+dr.dadang	Malang Kabupaten	-7.85942	112.68765	3	h
+Salon Emmy	Jl. Sumber Waras No.4, Malang Kabupaten	-7.84324	112.69870	3	
+Esweje	Jalan Raya Singosari 17, Malang Kabupaten	-7.85433	112.69263	3	
+GPdI Mahanaim Lawang	Jl. Indrokilo Sel. No.17, Malang Kabupaten	-7.84963	112.68999	3	m
+Tpq Nur Hidayah	Malang Kabupaten	-7.85732	112.68717	3	m
+Bakoel Bakso	Jl. Sumber Waras No.1, Malang Kabupaten	-7.84309	112.69829	3	f
+Bengkel SBM	Jl. Indrokilo No.12, Malang Kabupaten	-7.85217	112.69350	3	
+Tiga Empat Auto Service	Jl. DR. Wahidin No.34, Malang Kabupaten	-7.84404	112.69765	3	
+SLB Pembina Tingkat Nasional Bagian C	Jalan Doktor Cipto 8/32, Malang Kabupaten	-7.85978	112.68748	3	
+Sigobang Mang Encip	Jalan MT Haryono, Malang Kabupaten	-7.85209	112.69414	3	f

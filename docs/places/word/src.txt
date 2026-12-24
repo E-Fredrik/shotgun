@@ -1,0 +1,63 @@
+SRC Sari Bumi Jaya	Jl. Raya Janti Mojoagung, RT.1/RW.1, Jombang	-7.57669	112.33105	9	f
+SRC Toko Ngemplak	Jl. Dusun Ngemplak, RT.01/RW.06, Jombang	-7.57363	112.24689	9	
+Toko SRC D'JAYA Jombang	Jl. Kapten Pierre Tendean Puskesmas No.depan, Jombang	-7.55983	112.21609	9	
+SRC Maju Mapan Mart	Jalan Singaraja-Gilimanuk Pejarakan Gerokgak, Buleleng	-8.14297	114.58703	9	s
+SRC Munggalan Cell	Karangsono Kel., Kanigoro, Blitar, Indonesia	-8.14405	112.19797	9	
+SRC Az-Zahra	Jl. Slamet Riyadi, Rembang	-6.71959	111.34280	9	f
+SRC Toko Bu Isti	Unnamed Road, Kediri Kabupaten	-7.93226	111.98593	9	s
+SRC hm putra	Jl. Raya Mento, Wonogiri	-7.75672	110.95521	9	s
+SRC MAYAR Kediri	Jalan Kenari 147, Kediri	-7.84937	112.03004	9	
+Src Pojok	Jl. Sukarno Hatta No.225, Trenggalek	-8.07381	111.70610	9	
+SRC Alfin Jaya Pak Sahlan	Bira timur sokobanah sampang dsn marengit timur	-6.91165	113.40433	9	
+SRC Anisa	Jl. Raya Deandles, Gresik	-6.96482	112.51470	9	f
+SRC Halimah	Jl. Jeruk No.06, Sidoarjo	-7.37272	112.70917	9	s
+SRC Prabamart	Klumpit Rt 03 Rt 07, desa, Wonogiri	-7.76649	111.00784	9	f
+SRC City	Jln.Raya Grobogan - Lebengjumuk Dusun Ngrumpeng RT02 RW03	-7.03247	110.96017	9	s
+SRC Maloseink	Jl. Taman Mangrove Labuhan 755275, Bangkalan	-6.89354	112.98347	9	s
+SRC Toko Lia Pojok	Jl. Raya Gayam No.RT. 6, RT.6/RW.1, Bojonegoro	-7.14130	111.72470	9	s
+SRC Candra	Jl. Raya Sumber Kombang, Malang Kabupaten	-8.19659	112.46690	9	
+SRC Khaizura Tukulrejo	Jl. Raya Tukulrejo, Wonogiri	-8.04284	110.97720	9	
+SRC ILIQ	Dsn banjarmlati, RT.4 rw4/RW.4, Mojokerto Kabupaten	-7.44882	112.47022	9	f
+TOKO SRC Wahyudi	Dusun Kaliampel RT/RW 11/02,Desa Malingmati,Kec Tambakrejo, Bojonegoro	-7.28342	111.68262	8	
+Toko SRC Bu Wagiyo	Jl. Kelengkeng IV, Wonogiri	-7.80905	110.92694	8	f
+src okta baru	8f8d8e9a566b9b1, Pati	-6.84963	111.11082	8	f
+SRC Gumbreg	Jl. Raya Giritontro - Baturetno, Wonogiri	-8.08451	110.87202	8	
+Src Toko Johan Pasar Legi Blitar 08585655979	Jalan Kerantil 79, Blitar	-8.09869	112.15685	8	s
+Mbah Ros SRC	Dusun Sugihan RT 02/07 Ds. Sugihan Kec. Toroh (Depan SD N 2 , Grobogan	-7.16364	110.90189	8	s
+Mbah Ros SRC	Dusun Sugihan RT 02/07 Ds. Sugihan Kec. Toroh (Depan SD N 2 , Grobogan	-7.17881	110.86758	8	s
+Toko SRC LILIK	Jl. Teluk Mandar No.66, Malang Kota	-7.93202	112.66053	8	
+Src Barokah	Taman Aloha Beryl Blk. B5 No.29, Sidoarjo	-7.37051	112.70244	8	
+SRC Toko Bu Maisaroh	Jl. Raya Gading, RT.01/RW.04, Mojokerto Kabupaten	-7.58136	112.41597	8	f
+Mbah Ros SRC	Dusun Sugihan RT 02/07 Ds. Sugihan Kec. Toroh (Depan SD N 2 , Grobogan	-7.12427	110.87846	8	s
+SRC Riyadh Cell	Selorejo, RT.02/RW.04, Mojokerto Kabupaten	-7.54062	112.51566	8	f
+SRC Noerama	Jl. Halim Perdana Kusuma, RT.3/RW.2, Ponorogo	-7.87055	111.49448	8	f
+Toko SRC Teratai	Gg. Teratai, RT.01/RW.06, Malang Kabupaten	-7.87471	112.63876	8	s
+SRC UUN Cell	Dekat SAIKU SERVICE SEPEDA MOTOR, Sidoarjo	-7.41848	112.73214	8	
+SRC Abell	Jalan Raya Telang, Perumahan Telang Inda, Telang, Bangkalan	-7.12531	112.71772	8	f
+SRC YUN	Jl. Ronggolawe No.442, Bojonegoro	-7.14295	111.61224	8	
+Toko SRC Risa	Jl. DR. Sutomo No.03, Lumajang	-8.13028	113.22241	8	
+SRC Toko Kasini	Jl. Mastrip, RT.01/RW.01, Trenggalek	-8.01651	111.73737	8	f
+Src Be One Cell	Jl. Stasiun No.161, Kelurahan Doromukti, Kecamatan Tuban	-6.89997	112.05814	7	f
+SRC Cahaya Mart	Perum Tegal Besar Permai 2 Blok AF-1, Jember	-8.19623	113.68320	7	f
+SRC Toserba Haji Halik	8f8d80c70671519, Bangkalan	-6.94667	112.83733	7	s
+SRC Sinar Abadi	Jl. Mangga Dusun Krajan III Jombang Jember	-8.24540	113.36507	7	
+Src Heri putra	Wonogiri	-7.94778	111.05462	7	
+Src Toko Ria	Jl.Raya Sitiarjo, Malang Kabupaten	-8.37705	112.68535	7	
+SRC Toko Endang	Gang 1 3, Sragen	-7.45879	111.04391	7	f
+SRC Tazamart	Jl. KH. Hasyim Asy'ari No. 8, Brakung, Tambaharjo 3/1, Pati	-6.86830	111.01001	6	
+SRC Toko Endang	Gang 1 3, Sragen	-7.44036	111.01913	6	f
+SRC Yattur	Dsn.Sambikerep, Ds.Sumberkepuh, Kec.Tanjunganom, Kab.Nganjuk	-7.60564	111.99705	6	
+Toko SRC Fitri	8f8d84962118c2e, Jember	-8.11154	113.37172	6	s
+SRC Sumber Rejeki GODO	Desa Godo rt 09 rw 03 kecamatan Winong kabupaten Pati Jawa T	-6.89386	111.10149	6	
+Src Kusmiati	Jalan Pelabuhan Tanjung Emas, Malang	-7.99973	112.59921	6	
+SRC Bu Rini	Jombang	-7.62396	112.28001	6	
+SRC BARIK WOOD - jati belanda	Sidoarjo	-7.43158	112.65115	6	
+Src Fatimah Jepang	Ds.Jepang rt1 rw10, kec. Mejobo,kab. Kudus	-6.84051	110.87151	6	f
+SRC Modern	Jalan Raya Deandels RT.01/RW.01 Sentul, Lamongan	-6.88208	112.43063	6	s
+Masjid Al Kautsar SRC	Jl. Simp. Raya Candi 6, Malang Kota	-7.95021	112.60339	5	m
+SRC Riski	8f8d8543613026b, Mojokerto Kabupaten	-7.56814	112.53434	5	f
+SRC Syarofah	Ketimang, Pekoren, Pasuruan	-7.62690	112.80508	5	
+SRC Kerabat 1	Jl. Bungur No.11A, Malang Kota	-7.95595	112.63146	5	s
+Src Aulia Comp	Rejosari-Grompol Lor sumberame, Gresik	-7.37838	112.54428	5	f
+SRC Toko Bening	Mojokerto Kabupaten	-7.40022	112.42593	5	
+Src Ariq Cell	Jl.Honggokusuman pele 002/003 Kec.gabus Kab.Grobogan	-7.02329	110.92148	5	

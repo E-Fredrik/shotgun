@@ -1,0 +1,42 @@
+SMA Negeri Kabuh	Jalan Raya Ploso 38A, Jombang	-7.39880	112.20869	9	
+Kedai Hamidah	Jl. Tapen - Kabuh, Jombang	-7.39895	112.21970	9	c
+RJF Cafe Kabuh	Jl. Kabuh Babat, Jombang	-7.39892	112.21577	9	c
+SDN Kedungjati 1 Kabuh	Jalan Raya Jombang 12	-7.39891	112.21597	9	
+Apotek Deksiana	Jalan Raya Kabuh-Tapen, Jombang	-7.39858	112.21774	9	h
+Pia Alaska	Jl. Raya Babat - Jombang No.09	-7.39522	112.21529	9	f
+Polsek Kabuh	Jalan Raya Ploso, Jombang	-7.39906	112.21593	9	
+Bank BRI CRM - Unit BRI Kabuh Jombang	Jl. Raya Babat - Jombang No.20	-7.39798	112.21584	8	a
+Warkop Nogleng	Jl. Bojonegoro-Jombang No.97	-7.39866	112.21587	8	c
+Toko Mawaddah	Jl. Tapen - Kabuh, RT.3/RW.4, Jombang	-7.39869	112.21888	8	s
+Warung Mas Pri Kabuh	Jalan Tapen - Kabuh RT. 3 RW. 4, Jombang	-7.39858	112.21751	8	f
+Lawu Resort	Tawangmangu, Jombang	-7.39504	112.21542	8	
+Bakso Saleho Mie Ayam Mas Edi	Jl. Raya Babat - Jombang, RT.01/RW.01	-7.39865	112.21574	8	f
+Cafe Lingga	Jalan Raya Karang Pakis RT3, Jombang	-7.39892	112.21925	8	c
+Point Cafe Jombang	Jalan KH A Dahlan 23, Jombang	-7.39508	112.21516	8	c
+Pasar Kabuh	Jl. Bojonegoro-Jombang No.97	-7.39839	112.21576	7	f
+SPBU Pertamina 54.614.23 Kabuh	Jalan Raya Jombang	-7.39425	112.21532	7	g
+Bengkel Wahyudi	jl. tanjung wadung, Kecamatan Kabuh	-7.39959	112.20576	7	
+Bank BRI Unit Kabuh	Jl. Raya Kabuh, Kabuh - Jombang	-7.39778	112.21588	7	a
+Service AC JOMBANG,AC MOBIL,Service kulkas,Service mesin cuci,Service 	Jln Raya, Jombang	-7.39731	112.21565	7	
+ID Express Kabuh	Jalan Raya Jombang 46	-7.39562	112.21529	7	
+Pom Bensin Kabuh	Jombang	-7.39436	112.21507	7	
+Nasi Bakar Kemangi dan Lemet Singkong Bakar	Jalan KH Agus Salim 6, Jombang	-7.39203	112.21504	6	f
+Puskesmas Kabuh	Jalan Raya Kabuh Babat No.84, Jombang	-7.39280	112.21532	6	
+Kantor Pos Kabuh	Jombang	-7.39589	112.21517	6	
+KB Pelangi	grobogan gg:2, Jombang	-7.39381	112.21601	6	
+Sweetie family care	Jalan Gang 1 42, Jombang	-7.39202	112.21532	6	h
+Kantor Kecamatan Kabuh	Jombang	-7.39573	112.21528	6	
+KDS Service Jombang	Jalan Raya Gudo-Jombang 5	-7.39315	112.21506	5	
+Masjid Grobogan Gang 2	Jombang	-7.39367	112.21652	5	m
+N'You Beauty Corner	Jombang	-7.39796	112.21534	5	
+MI Nidhomiyah Tanjungwadung	Jl. Raya Tanjungwadung, Jombang	-7.39678	112.21271	5	
+Warung Dua Putra	Jl. Raya Babat - Jombang, RT.04/RW.02	-7.38939	112.21446	5	f
+Grc krawangan	Jombang	-7.39504	112.21542	5	
+Bakso Salju	Jl. Raya Ploso - Babat, RT.02/RW.04, Jombang	-7.39529	112.21543	5	f
+PT. Bangunperkasa Adhitamasentra	Jl. Babat - Jombang No.32	-7.38689	112.21559	5	
+Warkop Bar Bar	Jl. Raya Tanjungwadung, Jombang	-7.39887	112.20802	4	c
+Desa Karang Pakis	Kabuh, Jombang	-7.39267	112.21627	4	
+Toko Karang Pakis	Jalan Babat - Jombang RT. 3 RW. 4	-7.39721	112.21574	4	
+Barata Maumere	Kabuh	-7.38914	112.20995	4	
+TK Muslimat	Jombang	-7.39660	112.21268	4	
+Warung Sate Barokah Bung Cino	Jombang	-7.38957	112.21468	3	f

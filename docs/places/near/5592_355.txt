@@ -1,0 +1,7 @@
+SMP Negeri 1 Trucuk	Jalan Sumberejo 1, Bojonegoro	-7.11763	111.84538	9	
+SMK Negeri Trucuk	Jl. Malo No.16, Bojonegoro	-7.11843	111.84651	8	
+Putra Frozen Food	Ponco, Jl. Raya Ponco - Jatirogo, RT.04/RW.01, Tuban	-7.10385	111.85980	8	f
+Pendopo Kecamatan Trucuk	Jalan Raya Puk 7, Bojonegoro	-7.11803	111.84615	8	
+Pondok Pesantren Sunan Bonang Fatkhurrochman	Gg. Pondok, RT.05/RW.01, Tuban	-7.10306	111.85893	7	
+Pasar Gilang	Jl. Malo No.16, Bojonegoro	-7.11975	111.85469	5	
+Kantor Kecamatan Trucuk	Jl. Malo No.16, Bojonegoro	-7.11830	111.84620	4	

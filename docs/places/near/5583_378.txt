@@ -1,0 +1,26 @@
+Puskesmas Klecorejo	Jl. Caruban-Gemarang No.10, Madiun	-7.57226	111.67053	9	h
+Mampir Pangkas Rambut	Jl. Hayam Wuruk, RT.05/RW.02, Madiun	-7.56515	111.67496	9	
+SD Negeri Sidodadi	Unnamed Road, Madiun	-7.56553	111.67480	8	
+Warung Mbak Umi	Jl. Dusun Togaten, RT.05/RW.02, Madiun	-7.56651	111.67484	8	c
+Irma Laundry	Jl. Caruban-Gemarang, RT.14/RW.03, Madiun	-7.57293	111.67181	8	
+Warung Mbak Mega	Jl. Hayam Wuruk, Madiun	-7.56929	111.67493	8	f
+Kali Klecorejo	Madiun	-7.57306	111.67583	7	
+Wates Kebonagung Mejayan Caruban	Jalan Wates 3, Madiun Kabupaten	-7.57620	111.67702	7	
+Ds Sidodadi	Jalan Hayam Wuruk 10, Madiun Kabupaten	-7.56926	111.67549	7	c
+Masjid Jami' Ki Ageng Anom Besari	Madiun	-7.56731	111.67149	7	m
+Pasar Gemblung	Pasar gemblung, Madiun Kabupaten	-7.57765	111.67675	6	
+Aqiqah Berkah	Jl. Caruban-Gemarang RT. 14 RW. RW. 04 Ds. Klecorejo Kec. Me	-7.57353	111.67339	6	
+Angkringan Mbendol	Jl. Hayam Wuruk, RT.11/RW.03, Madiun	-7.57050	111.67468	6	c
+Masjid Al Ikhlas	Sidodadi Kauman, Majeyan, Klecorejo, Madiun	-7.57474	111.67805	6	m
+Maju Makmur	Jalan Hayam Wuruk 50, Ponorogo	-7.56927	111.67551	5	
+Masjid Al Amin	Sawahan Sidodadi, Majeyan, Madiun	-7.57604	111.67825	5	m
+Masjid Al Muflikun	Patihan, Majeyan, Madiun	-7.57517	111.67716	5	m
+Masjid Ar Rahmat	Jl. Mawar No.3, Madiun	-7.56268	111.66660	5	m
+Masjid Al Hikmah	Togaten Sidodadi, Majeyan, Kaligunting	-7.56144	111.67960	5	m
+KUA Mejayan	Madiun	-7.57254	111.67088	4	
+Masjid Darul Marwan	Wonorejo, Majeyan, Klecorejo, Madiun	-7.57473	111.67804	3	m
+VA Nature Shop	Jl. Sawahan RT. 2 RW. 1 Sidodadi, Madiun	-7.56465	111.67094	3	
+Masjid As Syafii	Kali Gunting, Majeyan, Madiun	-7.57516	111.67715	3	m
+Masjid Al Muhajirin	Robahan Mejayan, Majeyan, Madiun	-7.57562	111.67757	3	m
+Masjid Al Kholilullah	Kali Gunting, RT. 5, Majeyan, Madiun	-7.57516	111.67715	3	m
+Omah Lukchup || Caruban-Madiun	Jl Penanggung 3 Mejayan, Madiun	-7.57566	111.67809	3	f

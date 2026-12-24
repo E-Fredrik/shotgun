@@ -1,0 +1,30 @@
+RM Asella	Dsn selok. 66193, Blitar	-8.23738	112.32847	8	f
+Taman Kanak-Kanak Yaa Bunayya Binangun	Jl. Ahmad Yani No.12, Blitar	-8.23382	112.33458	8	
+Hs Jaya Teknik	Utara Pom Pertamina Binangun Blitar, Jl.Raya	-8.22684	112.33646	8	
+Pasar Binangun Blitar	jln. raya pasar, Blitar	-8.23400	112.33566	7	f
+Pasar Baru Desa Binangun	RT.2/RW, Blitar	-8.23409	112.33656	7	f
+Meo coffe	Jl. Utung Suropati, Blitar	-8.23558	112.33626	7	c
+Kali Selok	Blitar	-8.22374	112.33727	7	
+Telkom Binangun	Ds. Binangun Kec. Binangun	-8.23427	112.33332	7	
+Kodim Binangun	Blitar	-8.23118	112.33564	6	
+SMP Negeri 1 Wates	Mojorejo, RT. 003/03, Blitar	-8.23570	112.33186	6	
+GSJA Binangun	Jl. A. Yani, Binangun	-8.23222	112.33566	6	m
+Puskesmas Binangun Blitar	Jalan S. Supriadi No.19, Blitar	-8.23425	112.33440	6	
+Gerai Madu Asli Binangun Blitar	Selok, Binangun, Blitar	-8.23687	112.33434	6	
+SPBU 54.661.21 Binangun	Jl. Ahmad Yani, Blitar	-8.23083	112.33545	5	g
+Toko Miseni	Jl. Utung Suropati, Blitar	-8.23412	112.33607	5	s
+RIZAL Furniture II	dsn. kedungowo ds. kedungwungu kec. binangun, Blitar	-8.23687	112.33434	5	
+Lapangan Desa Binangun	Blitar	-8.23141	112.33343	5	
+Polsek Binangun Polres Blitar	Blitar	-8.23268	112.33558	5	
+MAS Baiturrahman	Jalan A Yani 1, Cilacap	-8.23358	112.33575	5	m
+Cakrawala Express	Jl. Ahmad Yani, RT.02/RW.04, Blitar	-8.23224	112.33578	5	
+Kantor Desa Sumber Kembar	Jl. Brantas No.no, Blitar	-8.23536	112.32097	4	
+Gereja St Fransisco	Dsn Mojorejo, Binangun	-8.22844	112.33972	4	m
+Mahkota Salon	Rt2 Rw3, Jl. Ahmad Yani No.2, Blitar	-8.22559	112.33661	4	
+Hary Salon	Jl. Utung Suropati, RT.03/RW.01, Blitar	-8.23384	112.33646	4	
+AWINDRA Salon	Jl. Ahmad Yani, Blitar	-8.23241	112.33586	4	
+Rumah Makan Bukit Senyum	Jl. Ahmad Yani, Blitar	-8.23053	112.33562	4	f
+SDN Binangun 01	Blitar	-8.23450	112.33306	4	
+Toko Dewa Pustaka	Jl. Utung Suropati, Binangun	-8.23410	112.33584	3	
+Gorengan Jajan Pak Tek	Blitar	-8.23702	112.32840	3	f
+CGS Production	Dsn. Kaliwungu, Ds. Binangun, Blitar	-8.23687	112.33434	3	

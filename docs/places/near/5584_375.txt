@@ -1,0 +1,14 @@
+Kantor Desa Tulung	Jalan Raya Tulung, Pilangkenceng	-7.50362	111.69586	9	
+Masjid Baitul Muhtadin	Sumberejo, Saradan, Sumberejo II, Sambirejo, Saradan, Madiun Kabupaten	-7.51298	111.69502	9	m
+kantor desa Duren	Jl. Raya Duren, Madiun	-7.50181	111.68008	8	
+Bengkel Las Saif	Jl. Raya Durian, RT.15/RW.02, Madiun	-7.50247	111.68706	8	
+PKBM Bumi Tulung Saradan Madiun	Jalan Raya Tulung 75, Madiun	-7.50362	111.69604	8	
+Warung Anggoro	Dusun Sumberagung RT 013 RW 2, Madiun	-7.50292	111.69296	8	c
+SAFANA TRANS DUREN	Jalan Waduk Notopuro, RT.15/RW.02, Kabupaten Madiun	-7.50136	111.68611	7	
+Kamayama Cabang Desa Tulung	Desa Tulung, Kecamatan Saradan, Kabupaten Madiun	-7.50417	111.69998	7	c
+MASJID MIFTAHUL HUDA DUREN	duren, Kecamatan Pilangkenceng	-7.50214	111.68513	7	m
+JIHAN ELEKTRONIK / SAFANA TRANS	Jalan Waduk Notopuro, RT.15/RW.02, Kabupaten Madiun	-7.50140	111.68607	7	
+RUMAH JIHAN/MBAK HIMMA	Kedungceleng, Kecamatan Pilangkenceng	-7.50541	111.68452	7	
+Birahimalam	Madiun	-7.50000	111.68502	5	c
+Balai Desa Tulung	Madiun	-7.50356	111.69590	4	
+Ninik Salon	Jl. Dusun Jl. Sumberagung, RT.15/RW.02, Madiun	-7.50166	111.69548	4	

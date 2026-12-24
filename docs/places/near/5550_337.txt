@@ -1,0 +1,108 @@
+Graha Sabar	Jalan Raya Slamet Riyadi 243, Sukoharjo	-6.74779	111.00874	9	
+Paud It Abu Bakar Ash Shidiq Pati	Jl. Soewondo No.1, RT.: 02 RW/RW.: 03, Pati	-6.74116	111.01804	9	
+Bengkel Mobil Sito Pati	Jl. P. Sudirman No.8, Gebyaran, Puri, Kec. Margorejo, PATI	-6.75806	111.01867	9	
+SMA Negeri 3 Pati	Jl. Jenderal Sudirman No.1A, Pati	-6.75681	111.01917	9	
+Produsen Kubah Masjid	Metaraman, Kec. Margorejo, Kabupaten Pati, Jawa Tengah 59163	-6.74359	111.00563	9	
+SD Islam Terpadu Abu Bakar Ash Shidiq	Jl. Soewondo No.1, Pati	-6.74196	111.01752	9	
+Selasar Coffee and Gelato	Jl. Sudiono No.1, Pati	-6.74248	111.01814	9	c
+JNTCARGO MargorejoPati	Dk.Gambiran Desa Sukoharjo Margorejo Pati Jateng	-6.74519	111.01686	9	
+SMP IT Insan Mulia Pati	JL. Soewondo, No. 1, Sekarkurung Margorejo, Pati	-6.74185	111.01730	9	
+JK Printing & Sablon Kajen-Pati	Jl. KH Ahmad Mutamakkin, Pati	-6.75055	111.01604	9	
+SMK Negeri 2 Pati	JL. GEMBONG KM 4 RENDOLE TROMOL POS 5, Pati	-6.75000	111.01701	8	
+Maysa Herbal	Jl. Soewondo No.5, Pati	-6.74218	111.01845	8	
+Sasa Makeup Official	Jl. Mawar No.11, Pati	-6.75821	111.01620	8	
+Masjid Jabal Khoir	Jl. Raya Kudus - Pati No.7	-6.75689	111.01894	8	m
+klinikultima_rawatinap	Jl.Raya Pati-Tayu Km.11.5 Trangkil Pati Jawa Tengah	-6.75000	111.01701	8	h
+Luxurious Rent Gown	Jl. Mawar No.11, Pati	-6.75823	111.01619	8	
+TB Faisal	Jl. Raya Banyu Urip, Pati	-6.75546	111.01102	8	
+TB. Vivi Jaya	Jl. Raya Banyu Urip, Pati	-6.75829	111.01478	8	
+AMC PHONE Karaban	Jalan Pati Kayen 14	-6.75000	111.01701	8	
+DS Paloma Ratih	Perumda RT 02 / RW 06, Jl. Nusa Indah No.10, Sukoharjo, Marg, Pati	-6.75787	111.01756	8	
+Bengkel injeksi pati	dk. kendil ds.klakah kasihan kec.gembong, Pati	-6.75202	111.01892	8	
+Bengkel injeksi pati	dk. kendil ds.klakah kasihan kec.gembong, Pati	-6.75000	111.01701	8	
+Pesantren Masyarakat Nguter Sukoharjo	Barusari, Lawu, Nguter, Sukoharjo Jawa Tengah, Pati	-6.75187	111.01151	8	
+Graha Manglayang	Jl. Sudiono, Pati	-6.74337	111.01759	7	
+Papa Ron's Pizza Pati	Jalan Pemuda 278, Pati	-6.75000	111.01701	7	f
+Kopi Klotok Pati	jl. Sudirman Gg. Litbang, Kecamatan Margorejo	-6.75079	111.01627	7	c
+hotel graha wisata pati	jalan raya kudus-pati	-6.75847	111.01654	7	
+FOG TKIT Abubakar Pati	Jalan Suwondo 1, Pati	-6.74219	111.01855	7	
+Desa Tambaharjo Runting	Desa Tambaharjo Runting, Pati	-6.75000	111.01701	7	
+PT Dua Putra Utama Makmur Tbk	Jalan Raya Pati-Tayu 9	-6.75000	111.01701	7	
+Vidi Car Wash	Belakang Kantor Kemenag, Jl. P. Sudirman Gg. Litbang, Pati	-6.75359	111.01981	7	
+PT Jasa Raharja	Jl. P. Sudirman No.Km 3, Pati	-6.75970	111.01675	7	
+Al-Mardliyah	Kajen Margoyoso, Pati	-6.75000	111.01701	7	
+Penjualan Photocopy - Ekayanapati	jl. taman makam pahlawan puri pati	-6.75000	111.01701	7	
+Fafa CellNet	Perumda - Sukoharjo Margorejo, Pati	-6.75823	111.01559	7	
+Disperkim Kab Pati	Jl P Sudirman Km 5 Kab Pati	-6.75917	111.01656	7	
+Studio Foto Pati	Studio Foto Pati, Jalan Mawar 11	-6.75825	111.01618	7	
+Depo Pasir Selena Depa jaya sejahtera	Jalan Gembong-Pati 4	-6.74502	111.01526	7	
+Gunung Rawa	Pati	-6.74254	111.01762	7	
+Salon Delana	Jl. Bekonang-Lalung km 3, Pati	-6.75152	111.01186	7	
+Yellows Pati	Jalan Amarta I 2, Pati	-6.75844	111.01232	7	
+Perum Rendole Indah	Blok i2. 30 B, Pati	-6.74071	111.01550	6	
+Dinas Perhubungan Kabupaten Pati	Jalan Raya Pati-Kudus KM.3	-6.75993	111.01639	6	
+Pemancingan Girli 88	Pati	-6.75438	111.01608	6	
+Griya Rias Yulia	Pati	-6.75000	111.01701	6	
+SLB N Pati	Jl. Soediono, Pati	-6.75553	111.01503	6	
+Cahaya Super	Jl. Raya Kudus - Pati No.KM 2	-6.75793	111.01823	6	
+Batik Tulis Bakaran Pati	Jalan Raya Juwana-Tayu KM/1, Pati	-6.74981	111.01715	6	
+Berkah Omah Lele	Gambiran, Pati	-6.74509	111.01538	6	
+RM Pemancingan Rizki	Belakang Perumahan, Puri Taman Gading II, Pati	-6.75221	111.01941	6	f
+Real Estate Karisidenan Pati	Sukoharjo Gambiran Kecamatan Margorejo Kabupaten Pati	-6.75207	111.01427	6	
+An Rofi Copier Pusat jual beli mesin Foto copy	pusat penjualan fotocopy se-jateng(kudus-jepara--pati-remban	-6.75000	111.01701	6	
+Lembaga Pemberdayaan Masyarakat dan Perempuan - LPMP	Jl. Gabus -Tlogoayu km. 2 Kuryokalangan Gabus, Pati	-6.75000	111.01701	6	
+Rujak Cingur	Jalan P.Sudirman, Sawah, Dadirejo, Pati	-6.75813	111.01794	6	f
+The Boss Karaoke	Jalan Diponegoro, Pati	-6.75040	111.01280	6	
+Kb Aisyiyah Sekarkurung	Dukuh, RT.2/RW.3, Pati	-6.74339	111.01936	5	
+Graha Nabila kost	Rt 4 rw 3 Dk bertek, Pati	-6.75943	111.01841	5	
+Lapangan Gelora Bumi	Pati	-6.75280	111.01409	5	
+Terpal Indo Perkasa, Produsen Terpal Indo	Jl. Kayen-Pati Km.16 Ruko Syeh Jangkung Square No. a5	-6.75000	111.01701	5	
+reglowpati_	Jalan Raya Pati-Kudus 1	-6.75968	111.01730	5	
+MTs. Roudlotul Huda Tegalarum	Ds. Tegalarum RT 06/RW 01 Kec. Margoyoso Kab. Pati	-6.75420	111.01765	5	
+Spesial Mahkota Kubah	DESA LANGENHARJO, RT 2 RW 2, Pati	-6.75000	111.01701	5	
+Bpbd Kabupaten Pati	Jalan Raya 3, Pati	-6.75969	111.01735	5	
+Cuci Mobil Pati	Gang II 2, Pati	-6.75000	111.01701	5	
+Kolam Renang Byar-Byur	Pati	-6.75335	111.01074	5	
+Pelangi TOYS Tegalwero	Selatan Jembatan Tegalwero, Pati	-6.74981	111.01708	5	
+Tiang Pancang Indonesia	Jl.Pati-Tayu Km 15 Mojoangung, Ketauan, Tranhkil, Kabupaten 	-6.75000	111.01701	5	
+lepasmalamcoffee	Desa Dadirejo, Pati	-6.75888	111.01757	5	f
+Majlis Dzikir wa Ta'lim ''Asmaul Husna''	Jalan Soewondo Rendole Muktiharjo Kecamatan Margorejo, Pati	-6.75000	111.01701	5	
+KOPI padasuka	Jalan Raya Banyu Urip 7, Pati	-6.75789	111.01414	5	c
+Wisma Giri Asri	Cacah, Pati	-6.75241	111.00811	5	
+Abu Bakar Group Pati	Pati	-6.74237	111.01761	5	
+Majlis Dzikir wa Ta'lim ''Asmaul Husna''	Jalan Soewondo Rendole Muktiharjo Kecamatan Margorejo, Pati	-6.74192	111.01781	5	
+Pecinta Drakor	Pati	-6.75034	111.01604	5	
+Sewa mobil dan bus pariwisata PATI	Ds Gunungwungkal rt 01 rw 02 kecamatan gunung wungkal. kab. 	-6.75000	111.01701	5	
+Ayam cemani	Wedarijaksa RT. 03/02 Wedarijaksa Pati	-6.75000	111.01701	5	
+Nurul Luthofa'	Kayen, Pati	-6.74992	111.01740	5	
+Linne Sticker Gabus	tambahmulyo, Pati	-6.74989	111.01601	5	
+Bata merah desa kembang kec. Dukuhseti kab. Pati	Pati	-6.75000	111.01701	5	
+Patuna Travel Perwakilan Pati Dan Sekitarnya	Jalan Panglima Sudirman 4, Pati	-6.75000	111.01701	5	
+Punden Mbah Gamirah Cacah	Cacah, Pati	-6.75509	111.00884	5	
+Cluster Griya Mutiara Permai 2	Sukoharjo, margorejo, kab. Pati	-6.75970	111.01211	5	
+War Garage	Jl. Sudiono No.865, Pati	-6.74328	111.01510	5	
+Tempat Mancing dan Makan Metaraman Asri	RT.03/RW.02, Pati	-6.74294	111.00578	5	f
+PB Rahmat Badminton	Pati	-6.75765	111.01215	5	
+Doyok Sport	Dukuh Cacah, RT.06/RW.02, Pati	-6.75439	111.01044	4	
+Jual beli rumah tanah di pati	Komplek ruko semampir, Jalan raya pati-gabus ,kecamatan pati	-6.75000	111.01701	4	
+PUSAT MADU jateng	Jl.gumpang baru no 6. gumpang. kartasura\n sukoharjo, Pati	-6.75152	111.01186	4	
+Bakso and Mie Ayam Bang Ari	Jl. Raya Banyu Urip, Pati	-6.75841	111.01479	4	f
+Best FM Pati	Jln. Banyuurip 88, Margorejo, Pati	-6.75750	111.01327	4	
+ponpes ragil al fatah	dk gambiran, Pati	-6.74698	111.01649	4	s
+arum salon	Pati	-6.74458	111.01685	4	
+Pati Real Estate and Property	Jalan Raya Banyu Urip 7, Pati	-6.75827	111.01311	4	
+Seraya Tunggal Packaging	Jalan Kartasura 1, Sukoharjo	-6.75152	111.01186	4	
+KSPS Abu Bakar Ash Shidiq	Jl. Soewondo No.1, Pati	-6.74215	111.01769	4	
+SD Negeri Sukoharjo 01	Pati	-6.75389	111.01010	4	
+Apotek Gambiran	Unnamed Rd, Pati	-6.75044	111.01596	4	h
+Warung Mbah Jarmo	Pati	-6.74985	111.01632	4	f
+Serba ada pati	desa kasian, Pati	-6.75000	111.01701	3	
+Slamet"tepo"southkrandon	Jalan Amarta II 53, Pati	-6.75887	111.01147	3	
+Kelinci Rumahan Pati	Sukoharjo Gebyaran RT. 3 / RW. 5, Margorejo, Pati	-6.75290	111.01274	3	
+DYN	Jl. Kaliselok Rt05/Rw03 Langgenharjo juwana, Pati	-6.75000	111.01701	3	
+SMK Negeri 1 Sukoharjo	Jalan Raya Sukoharjo, Pati	-6.75932	111.01609	3	
+Angkringan FK	Jl. Nasional 1, Pati	-6.75911	111.01711	3	c
+mutiarasehat_id	jl yos sudarso\n\n\n, Pati	-6.75152	111.01186	3	h
+Nan's Creative	Jalan Kyai Saleh 15A, Pati	-6.75000	111.01701	3	
+Adhistana Pati	Perumahan Sukoharjo Indah, JL. Amarta II No. 20d. \t\t\t\t\t	-6.75799	111.01154	3	
+Jual Lakban Pati	Jl. Soediono Pati	-6.75213	111.01601	3	

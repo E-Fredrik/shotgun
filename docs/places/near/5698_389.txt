@@ -1,0 +1,17 @@
+SMAN 1 Prajekan	Jl. Raya Situbondo, Bondowoso	-7.79911	113.97808	9	
+Arnold Gym	Seraten I Prajekan Kidul Prajekan, Bondowoso	-7.79833	113.97866	9	
+J Parfume	jl.raya prajekan, Bondowoso	-7.79951	113.97812	9	
+SD Negeri Curahtaal	JL. Curahtaal, Bondowoso	-7.79213	113.96531	8	
+Pos Indonesia	Jalan Prajekan Kidul, Bondowoso	-7.79228	113.96577	8	
+Biru Jaya	Bondowoso	-7.79730	113.97947	7	f
+Sumberkanco - Prajekan	Bondowoso	-7.79657	113.97144	7	f
+Bima Jaya	Bondowoso	-7.79723	113.97939	6	h
+PT Bumi Indah Pertiwi Indonesia	Jalan Raya Prajekan 15, Bondowoso	-7.79783	113.97868	5	
+Puskesmas Klampokan	Jalan Cermee, Bondowoso	-7.79957	113.97803	4	h
+Dokter Lesa Lolita	Jl. Raya Situbondo, Bondowoso	-7.79986	113.97794	4	h
+Lesehan Tepi Sawah	Prengan Dusun sraten 2, RT.003/RW.009, Bondowoso	-7.79291	113.97784	4	c
+Warung Makan Pecel Lele Sido Makmur	Bondowoso	-7.79696	113.97942	4	f
+Kedai Teman Kopi	Bondowoso	-7.79933	113.97828	4	c
+Madrasah Ibtidaiyah Nurut Taqwa	JL. Grujugan, RT.001/RW.01, Bondowoso	-7.79229	113.96571	3	
+SD Negeri Besuk	Jl. Klabang No.282, Bondowoso	-7.79212	113.96530	3	
+SMK 1 Cerme Malik	Jalan Suling Kulon, Bondowoso	-7.79211	113.96529	3	

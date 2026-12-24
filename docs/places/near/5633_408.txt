@@ -1,0 +1,57 @@
+MI Amanah	Jl. W.R. Supratman No.4A, RT.02/RW.04, Malang Kabupaten	-8.16865	112.67815	9	
+SMK Shirothul Fuqoha	Jl. Jenderal Basuki Rahmat No.104, Malang Kabupaten	-8.17376	112.66150	9	
+Pondok Pesantren Salafiyah Shirothul Fuqoha	Jalan Basuki Rahmat No.104, Malang Kabupaten	-8.17279	112.66088	9	
+Toko Listrik Pijar Jaya	Jl. Raya Sepanjang No.201, Malang Kabupaten	-8.17242	112.66779	9	
+Klinik Rawat Inap Al-Bashiroh	Jl. S.Suparman No.14, RT.03/RW.08, Malang Kabupaten	-8.17356	112.67480	9	h
+SDN Tanggung 01	Jl. Kihajar Dewantara No.10, Malang Kabupaten	-8.17025	112.67968	9	
+SD Negeri 01 Tawangsari	Jalan Tawangsari 317, Malang Kabupaten	-8.17423	112.67747	8	
+SMA Ulul Albab	Jalan Bebekan Masjid 1-2, Malang Kabupaten	-8.17171	112.67566	8	
+SD Maarif YPM	Jalan Wonocolo VI 103, Malang Kabupaten	-8.17343	112.67675	8	
+Catur Pilar Sejahtera PT	Jalan Satria Gg 2, Ketegan Taman Sepanjang, Sepanjang, Malang Kabupaten	-8.17315	112.66284	8	
+LANGGENG CELL Sepanjang	Jl. Raya Gondanglegi-Dampit, Malang Kabupaten	-8.17255	112.66782	8	
+Warung goyang	Malang Kabupaten	-8.17208	112.66835	8	f
+Awan Cellular	Jalan Raya Sepanjang Gondanglegi, Malang Kabupaten	-8.17209	112.67076	8	
+Barokah Jaya Cell Turen	Jl.Teuku Umar, Turen, Malang	-8.16658	112.67870	8	
+Surya Buana Sentosa PT	Jalan Raya Gilang 85, Malang Kabupaten	-8.17256	112.66051	8	
+Sangkar Jaya	Jl. Raya Tanggung, Malang Kabupaten	-8.17197	112.67710	8	
+Pinarak Ngombe - Sepanjang - Gondanglegi	Jl. Basuki Rachmat, RT.01/RW.01, Malang Kabupaten	-8.17347	112.66476	8	f
+SD Negeri 02 Bringinbendo	Jalan Bringin Bendo 40, Malang Kabupaten	-8.17252	112.67599	8	
+Rusun PP Shirotul Fuqoha Gondanglegi Malang	Sepanjang, Malang Kabupaten	-8.17287	112.66155	8	
+Elshakhib Fashion	Griya Elshakhib, Malang Kabupaten	-8.16711	112.67763	7	
+Lion Parcel - Arrasya Cargo	Jl. Diponegoro, No 06, Rt01/07,Turen, Kabupaten Malang	-8.17187	112.67935	7	
+Potong Rambut Cak Su Sepanjang Gondanglegi	Jl. Raya Sepanjang Gondanglegi, Malang	-8.17245	112.66812	7	
+SMP Muhammadiyah 09 Gondanglegi	Jl. Raya Singajaya 140 Putat Kidul Gondanglegi, Malang	-8.17643	112.67675	7	
+Gunung Plumpung	Malang Kabupaten	-8.16166	112.66444	7	
+MTs Al-Ihsan 15 Jeru	Jl. Al-Ihsan No.15, Malang Kabupaten	-8.16329	112.67467	7	
+MTs Raudlatul Ulum Putra	Jalan Raya 2, Malang	-8.17264	112.66322	7	
+Morfious Gallery	Jl. Basuki Rachmat, Malang Kabupaten	-8.17346	112.66396	6	
+Naomisiren	Jl. Raya Sepanjang No.207, Malang Kabupaten	-8.17225	112.66810	6	f
+Waduk Sepanjang	Dusun Krajan Sepanjang Gondanglegi, Malang Kabupaten	-8.17218	112.66838	6	
+Masjid Baitul Muhsinin	Jl. Al-Ihsan, RT.09/RW.3, Malang Kabupaten	-8.16298	112.67511	5	m
+Masjid Tanggung	Jl. Raya Sepanjang No.58, Malang Kabupaten	-8.17390	112.67831	5	m
+Kantor Kepala Desa Sepanjang	Jl. Basuki Rachmat No.111, Malang Kabupaten	-8.17243	112.66203	5	
+Mesin Jamur	Jalan Sultan Agung 4, Malang	-8.17142	112.66853	5	
+SMK Madani Turen	Jl. Pandowo, RT.11 RW04, Malang Kabupaten	-8.16159	112.67736	5	
+Masjid AL KHAIRAT PRM Sepanjang	Malang Kabupaten	-8.17180	112.66698	5	m
+PPDB Albashiroh	tendean tanggung turen, Malang	-8.17197	112.67736	5	
+Retro Digital Photography	Jl. Teuku Umar, RT.02/RW.02, Malang Kabupaten	-8.16723	112.67995	5	
+TK Al Ihsan	Unnamed Road, Malang Kabupaten	-8.16119	112.67630	5	
+Ponkesdes Sepanjang	Malang Kabupaten	-8.17221	112.66215	4	h
+Warung Rujak	Jl. Raya Tanggung No.58, Malang Kabupaten	-8.17180	112.67723	4	f
+Warkop berkah	Jl. Ahmad Yani, Malang Kabupaten	-8.16681	112.66295	4	f
+GB Gunawan Business	Jalan Mayjen D I Panjaitan 1, Malang Kabupaten	-8.17174	112.67995	4	
+WARUNG PECEL BLITAR (Hj. Suaswati)	Jl. Raya Sepanjang No.207, Malang Kabupaten	-8.17206	112.66893	4	f
+Kabupaten turen malang	Jl. Turen, Malang Kabupaten	-8.17230	112.67810	4	
+Warung Berkah	Jl. Raya Sepanjang No.93, RT.02/RW.02, Malang Kabupaten	-8.17250	112.66751	4	f
+Sewu Segar Nusantara PT	JL Beringin Bendo Kawasan Industri Ragam II Kavling 8, Malang Kabupaten	-8.17234	112.66064	4	f
+potong rambut 96	Jalan raya, RT.05/RW.01, Malang Kabupaten	-8.17261	112.66774	4	
+Mahkota Sakti Jaya PT	Jl. Raya Sepanjang No.93, Malang Kabupaten	-8.17338	112.66445	4	
+bakso arema	Jalan Raya Sepanjang 1, Malang	-8.17383	112.66508	3	
+Puskesmas Bakalan	JL. Bakalan, RT. 001/03, Malang Kabupaten	-8.17258	112.67703	3	h
+SD Negeri 02 Panjunan	Jalan Raya Panjunan, Sukodono, Sepanjang, Malang Kabupaten	-8.17497	112.67712	3	
+Kaukah Panjer	Jl. Al-Ihsan, RT.10/RW.03, Malang Kabupaten	-8.16271	112.67577	3	
+Sambal Bergizi Nusantara	Jl. Sultan Agung RT13 RW01 No.11, Dusun Krajan, Desa Sepanja, Malang	-8.17053	112.66933	3	
+Tepat Guna Utama PT	Jalan Tanjungsari, Sepanjang, Sepanjang, Malang Kabupaten	-8.17340	112.66364	3	
+Panggon Njajan	Jalan Katamso 2, Malang	-8.16894	112.67422	3	
+SD Negeri 01 Wonocolo	Jalan Stasiun 23, Sidoarjo	-8.17571	112.67612	3	
+Surya Farma PT	Jalan Raya Dungus, Malang Kabupaten	-8.17256	112.66051	3	

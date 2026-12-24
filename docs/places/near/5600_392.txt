@@ -1,0 +1,158 @@
+Konter Iska Cell	Jl. Raya Kolak No.117, Kediri Kabupaten	-7.85996	112.00292	9	s
+Toyota Kediri	Jalan Sersan Suharmaji 198, Kediri	-7.85167	112.00481	9	
+AX Aluminium	Jl. Sersan Suharmaji No.358, Kediri Kota	-7.84344	112.00834	9	
+Auto2000	Jl. Sersan Suharmaji No.198, Kediri Kota	-7.85165	112.00495	9	
+Rave Auto Garage	Jl. Urip Sumoharjo No.288, Kediri Kota	-7.84037	112.00895	9	
+Seblak Incezz	Jl. Sumber No.59, Kediri Kota	-7.84801	112.01951	9	f
+PKBM Al Azhar	Jl. Perintis Kemerdekaan No.145, Kediri Kota	-7.84000	112.01783	9	
+Oleh Oleh Tahu Shinta	Jl. Perintis Kemerdekaan No.122, Kediri Kota	-7.84033	112.01643	9	s
+Madu Alhamra Kediri	Jl. Perintis Kemerdekaan 220 RT.004/003, Kediri Kota	-7.84154	112.01757	9	f
+Sman 4 Kediri	Jalan S Suharmaji ix/52, Kediri	-7.85399	112.00697	9	
+NVL Vape Shop	Jl. Perintis Kemerdekaan No.173, Kediri Kota	-7.84122	112.01838	9	
+Kantor Kelurahan Manisrenggo	Jl. Kebangkitan No.1, Kediri Kota	-7.85352	112.00978	9	
+SD Negeri Rejomulyo	Jl. Sumber No.32, Kediri Kota	-7.84743	112.01948	9	
+Universitas Islam Kadiri	Jl. Sersan Suharmaji No.38, Kediri Kota	-7.84545	112.00639	9	
+D'Wif Cafe	Jl. Perintis Kemerdekaan No.132, Kediri Kota	-7.84053	112.01588	9	c
+Laundry QU Kediri	Jl. Kh. Hasyim Asy'ari No.63, RT.02/RW.05, Kediri Kabupaten	-7.84440	112.00401	9	
+Dharma Nusa Group Kediri	Jalan Urip Sumoharjo 350, Kediri	-7.84301	112.00848	9	
+Yohan Nursery	Jl. Urip Sumoharjo No.413, Kediri Kota	-7.84026	112.00907	9	
+Kolam Renang Taman Bulusan	Kec. Bulusan, Kediri Kota	-7.84249	112.00639	9	
+Jaya mandiri motor kediri	Jalan Sersan Suharmaji 251, Kediri	-7.84379	112.00842	9	
+Yayasan Adz Dzikra	Jl. Sersan Suharmaji Gg. Masjid Al-Muttaqun No.5, RT.04/RW.0, Kediri Kota	-7.85149	112.00584	9	
+Teknik Elektro Uniska	Jalan Sersan Suharmaji 38, Kediri	-7.85064	112.00288	9	
+Teknik Elektro Uniska	Jalan Sersan Suharmaji 38, Kediri	-7.84500	112.00620	9	
+Bank Taja	Jl. Raya Kolak No.297, Kediri Kabupaten	-7.85591	112.00410	9	a
+Paradise Mode	Jl. Desa Bulu No.20 RT.1 RW.5, Bulusan, Kediri Kota	-7.84512	112.00258	9	
+Sate Kaming & Gulai TEGAR Kediri	Jalan Urip Sumoharjo 342, Kediri	-7.84282	112.00858	9	
+Kantor Notaris ARDIAN ARMY, S.H., M.Kn	Raya Kolak, Wonorejo Ngadiluwih, Kediri Kabupaten	-7.85992	112.00300	8	
+SMP Airlangga	Jl. Perintis Kemerdekaan, Kediri Kota	-7.84071	112.01717	8	
+Bengkel Mobil Woro Jaya	Jl. Perintis Kemerdekaan, Kediri Kota	-7.84335	112.01930	8	
+Bar Cell	Jl. Urip Sumoharjo No.457, Kediri Kota	-7.84328	112.00861	8	
+Griya Muslimah Kediri	Jl. Kyai Ageng Usman Ali No.4, Kediri Kota	-7.85081	112.00523	8	
+Pijat Tuna Netra Nuanza Fajar	Jl. Urip Sumoharjo No.356, Kediri Kota	-7.84318	112.00850	8	
+Angkringan Kopi Teduh	Jl. Harmoni, RT.01/RW.06, Kediri Kota	-7.85116	112.01205	8	c
+Mie Ayam Pas Mantab	Jalan Dusun, Kediri Kota	-7.85957	112.01855	8	f
+Merdeka Stiker	Jl. Sersan Suharmaji No.mor 100, Kediri Kota	-7.84791	112.00615	8	
+Yamaha Gading Mas Motor	Jalan Raya Kediri - Blitar 306, Kediri Kota	-7.84801	112.01781	8	
+Surya Jaya Per	Jl. Raya Kolak, RT.03/RW.01, Kediri Kabupaten	-7.85946	112.00290	8	
+Musholla Asy-Syukur	Jl. Kemiri Raya, Kediri Kota	-7.85053	112.00256	8	m
+Berkah Rajut and Donkids Sablon	Cluster Mawar, Jl. Manisrenggo Residence Blk. I No.4 - 6, Kediri Kota	-7.84538	112.00875	8	
+MH Kopi	Jl. Perintis Kemerdekaan No.114, Kediri Kota	-7.84015	112.01564	8	c
+Nanda Kaca Film Bogor	Jalan Sersan Suharmaji 251, Kediri	-7.84379	112.00842	8	
+Pascasarjana UNISKA	Jl. Sersan Suharmaji, Kediri Kota	-7.84565	112.00665	8	
+HAN Barbershop	Jl. Perintis Kemerdekaan No.141, Kediri Kota	-7.84062	112.01704	8	
+Mie Ayam Suharmadji	Jl. Sersan Suharmaji, Kediri Kota	-7.85174	112.00516	8	f
+Auto2000kediri	Jalan Sersan Suharmaji, Kediri	-7.84921	112.00578	8	
+Panji Toyota Kediri	Jalan Sersan Suharmaji 198, Kediri	-7.85158	112.00477	8	
+Sebelas Duabelas	Jl. Sersan Suharmaji No.221, Kediri Kota	-7.85066	112.00543	8	
+Waserda Bita Agen BRILink	Jl. Perintis Kemerdekaan No.131, Kediri Kota	-7.84034	112.01631	8	s
+Optimus IT Center	Jl. Sersan Suharmaji No.221, Kediri Kota	-7.85066	112.00543	8	
+Puskesmas Pembantu Banjarmelati	Jalan KH Hasyim Asyari, Kediri Kota	-7.84350	112.00243	8	
+Warung Makan Bu Is	Jl. Sersan Suharmaji No.mor 28, Kediri Kota	-7.84560	112.00700	8	f
+Toko Kelontong Pak Iksan	Jalan Sersan Suharmaji 226, Kediri	-7.85281	112.00475	8	f
+Miftahul Falaah Manisrenggo	Manisrenggo, Jl. Sersan Suharmaji Gang 8 No.113, Kediri Kota	-7.85249	112.00914	8	
+Warung Kali	Jl. Urip Sumoharjo No.294, Kediri Kota	-7.84052	112.00894	8	f
+Hotel O Alif House Syariah 2	Jalan Sersan Suharmaji, Cluster Duta Persada B2, Kota, Kedir	-7.85012	112.00416	8	
+Hotel O Chikam House Syariah	Jalan Urip Sumoharjo, Gang 2 no.58, Kota, Kediri, Jawa Timur	-7.84389	112.00986	8	
+Warung Santai 82	Jalan Kh. Hasyim Ashari RT. 2 RW. 5 Bulusan, Kediri Kota	-7.84538	112.00275	7	c
+Flash Art Creative	Jl. Sersan Suharmaji No.307, Kediri Kabupaten	-7.85257	112.00497	7	
+Kangenwater Munjata	Jalan Raya Sumber Jiput 7, Kediri	-7.85343	112.01887	7	h
+Warung Legane Jiwo Rogo	Jalan Sumber Tretes 2, Kediri	-7.84355	112.01874	7	f
+Nariyah Sumber Jiput Pusat Nariyah Bakery	Jalan Raya Sumber Jiput 6, Kediri	-7.85543	112.01807	7	f
+Omahe Dewe Kediri	Jl. Sumber, Rejomulyo, Kecamatan Kota	-7.85664	112.01749	7	f
+Handbrick Service Handphone	jl.sumber jiput , Rejomulyo, Kota Kediri, Jawatimur 64129, Kecamatan Kota	-7.84876	112.01932	7	
+Taman Kanak-Kanak Dharma Wanita Manisrenggo	Jalan Kiai Ageng Usmanali 2, Kediri	-7.85297	112.01055	7	
+Kediri Premier Residence	Jl. Sawah Besar, Kel. Ngronggo, Kecamatan Kota	-7.84535	112.01717	7	
+Pradana Computer	Perum Manisrenggo, Cluster Anggrek Blok M4, Kecamatan Kota Kediri	-7.84643	112.00959	7	
+Bakso Prasmanan Bu dewi	Jalan Sersan Suharmaji Desa 123, Manisrenggo, Kec. Kota, Kot	-7.84896	112.00593	7	f
+MTs Miftahul Falah	Jalan Sersan Suharmaji, Manisrenggo, Kec. Kota Kediri	-7.85052	112.00266	7	
+Kedai MamaMuda sumber jiput kediri	Wisata Sumber jiput. Kediri	-7.85336	112.01794	7	f
+Warung Santoso	Dsn. Bulusan, Ds. Bulu, Kec. Semen, Kediri	-7.84531	112.00269	7	c
+Joloarto Regency 1	Jalan Kemiri, Manisrenggo, Kota Kediri, Kediri Kota	-7.85155	112.00325	7	
+Warkop Jiput	Kediri Kota	-7.85358	112.01873	7	c
+PT. Sinarniaga Anugrah Mulya	Kediri	-7.84098	112.00968	7	
+Graha Jayabaya	Kediri Kabupaten	-7.85271	112.00999	7	
+Wali - Warung Kali	jln urip sumoharjo, Kediri	-7.84039	112.00890	7	f
+Kolak Wonorejo NGADILUWIH KEDIRI	Wonorejo Kolak, Kediri	-7.85763	112.00315	7	
+Masjid Al-Muttaqun	Jalan Usman Ali, Kediri Kota	-7.85155	112.00574	7	m
+Musholla Al-Amin	Jl. Perintis Kemerdekaan No.132 A, Kediri Kota	-7.84149	112.01614	7	m
+Gunung Mas Bengkel Las	Jalan Urip Sumoharjo 336, Kediri	-7.84209	112.00886	6	
+MTs Miftahul Falah	Jl. Sersan Suharmaji, Kediri Kota	-7.84698	112.00491	6	
+Bagian Pemasaran Uniska Kediri	Jalan S Suharmaji 38, Kediri	-7.84545	112.00639	6	
+KUB Maju Jaya	Gg. Rukun 3 Jl. Perintis Kemerdekaan No.216, Kediri Kota	-7.84148	112.01731	6	
+Doktor Mustadim	Jl. Sersan Suharmaji, Kediri Kota	-7.84977	112.00556	6	h
+Ponpes Al-Aziz Manisrenggo	Jalan Sersan Suharmaji 31, Kediri Kota	-7.84567	112.00700	6	
+Mas_Rabbitdin_farm	Jl. Sersan Suharmaji Jl. Kyai Ageng Usman Ali, Kediri Kota	-7.85190	112.00676	6	
+Uniska Kediri Language Center (Uklc)	Jl. Sersan Suharmaji No.31, Kediri Kota	-7.84570	112.00700	6	
+Alamnas trans jasa transportasi	Jl,urip Sumoharjo,ngronggo, kediri, Ngronggo, Kecamatan Kota	-7.84371	112.00961	6	
+Gedung Ekonomi UNISKA Ruang E17	Manisrenggo, Kediri	-7.85265	112.00520	6	
+Cnd Coffee&lounge	Jalan Urip Sumoharjo 100, Kediri	-7.84308	112.00838	6	c
+Kampus Cahaya Surya Kediri	Jalan Perintis Kemerdekaan 36, Kediri Kota	-7.84108	112.01830	6	
+Yayasan Darul Hikmah Elfath	Jl. KH. Ageng Usman Ali No.140, Kediri Kota	-7.85314	112.01095	6	
+Trendy Jaya Tambal Ban	Jalan S Suharmaji 88, Kediri Kota	-7.85176	112.00591	6	
+Garuda Arsitek	Jalan Raya Sumber Jiput 6, Kediri	-7.85268	112.01913	6	
+Aswaja rental dan travel	Jalan Mawar 5, Kediri	-7.85201	112.00610	6	
+Gedung Ekonomi UNISKA Ruang E17	Manisrenggo, Kediri	-7.84543	112.00615	6	
+Pesantren Trainerpreneur dan Quran	Jalan Raya Sumber Jiput 6, Kediri	-7.85268	112.01913	5	
+Mathabeangrosir.kediri	Jalan Sersan Suharmaji 16, Kediri	-7.84474	112.00748	5	
+Home Cleaning Service Kediri	jl.hasyim ashari ,bulu, Kediri	-7.84437	112.00396	5	
+Good Car Audio Kediri	Jalan sumber, Kediri	-7.84912	112.01923	5	
+TPU Bulusan Lor	Dsn. Bulusan, Ds. Bulu, Kec. Semen, Kediri Kota	-7.84061	112.00550	5	
+SDN Manisrenggo	Jalan Kebangkitan 3, Kediri	-7.85347	112.00960	5	
+Warles & KP LJR Legane Jiwo Rogo	Jalan Sumber ll, Kediri Kota	-7.84355	112.01876	5	f
+TPU Bulusan Lor	Dsn. Bulusan, Ds. Bulu, Kec. Semen, Kediri Kota	-7.84214	112.00569	5	
+Warung Cabe Rawit	Jl. Perintis Kemerdekaan No.113, Kediri Kota	-7.84000	112.01578	5	f
+Kamto panjol bonsai	Unnamed Road, Kediri Kota	-7.84056	112.00538	5	
+Yayasan Redline	Jalan S Suharmaji 60, Kediri Kota	-7.84687	112.00626	5	
+IftithaR Gallery - Suplier Kesenian Jaranan dan Barongan	jl. raya sumber jiput kelurahan Rejomulyo Kota Kediri	-7.85585	112.01784	5	s
+Wisata Alam Sumber Jiput Kediri	Jl. Sumber, Kediri Kota	-7.85370	112.01858	5	
+DEWA Toyota Kediri	Jalan Sersan Suharmaji 204, Kediri	-7.85209	112.00491	5	
+Alat listrik elektronik kediri	1. ruko pasar 15c Ngadiluwih\n2. jl.taruna bakti keras, Kediri	-7.84168	112.01958	5	
+Taman Bacaan Anak-Anak	Perumahan Jl. Rejomulyo Estate, Kediri Kota	-7.85439	112.01994	5	
+Sarirasa	Jalan Sersan Suharmaji 125, Kediri	-7.84897	112.00586	5	f
+Istana Popok	Jl. Sersan Suharmaji No.307, Kediri Kabupaten	-7.85272	112.00487	5	
+Masjid Al-Ma'ruf	BTN Rejomulyo, Kediri Kota	-7.84538	112.01707	5	m
+RAJA USAHA	Jalan Tambangan 1, Kediri	-7.85856	112.00111	5	
+Kenongo Organizer	Jl. Sersan Suharmaji Gg. X, Kediri Kota	-7.84969	112.00421	5	
+Fresh Laundry Express	Perum Banjarejo view, Blk. C No.11, Kediri Kabupaten	-7.85862	112.01343	5	
+Fakultas Hukum Universitas Islam Kadiri	Jl. Sersan Suharmaji No.32, Kediri Kota	-7.84497	112.00626	4	
+Art Freedom Tattoo Studio	Jalan Perintis Kemerdekaan, Ngronggo, Kediri	-7.84113	112.01572	4	
+Rumah Printer	Jalan Perintis Kemerdekaan 212, Kediri	-7.84103	112.01749	4	
+Mr.Coffee	Jl. Sersan Suharmaji No.130, Kediri Kota	-7.84918	112.00569	4	c
+Depot Tommy	Jl. Sersan Suharmaji No.225, Kediri Kota	-7.85093	112.00534	4	f
+Al-Muttaqun Islamic School	Komplek Masjid Al Muttaqun, Jalan Usman Ali No, 20, Manisren, Kediri Kota	-7.85173	112.00622	4	
+Apotek Manisrenggo	Jl. Sersan Suharmaji No.216, Kediri Kota	-7.85239	112.00484	4	h
+Pusat Kesehatan	Jalan S Suharmaji 84, Kediri	-7.84566	112.00694	4	
+Omahlemah Property	Jl. Harmoni, Kediri Kota	-7.84982	112.01613	4	
+Godril 88 Nasi Uduk Tempe Penyet	Kediri Kota	-7.84932	112.00582	4	f
+Falco Apparel (Custom Jersey & Sablon Kaos DTF)	Gang Lurung, Kediri Kota	-7.85099	112.00813	4	
+Manisrenggo Residence	Kediri Kota	-7.84705	112.00786	4	
+Mahesa Kediri	Jl. Sersan Suharmaji, Kediri Kota	-7.85217	112.00501	4	
+PUI Kediri Raya	Jalan Sersan Suharmaji 172, Kediri	-7.85236	112.00475	4	
+Depot Sate Sari Rasa	Jalan Sersan Suharmaji 101, Kediri	-7.84069	112.00938	4	f
+Rawon Nagihi	Jl. Urip Sumoharjo No.435, Kediri Kota	-7.84239	112.00892	4	f
+Masjid Al-Hikmah	Jl. Perintis Kemerdekaan No.143, Kediri Kota	-7.84051	112.01743	4	m
+Oma Palm Residence	Jl kyai ageng usman ali, Kediri	-7.85217	112.00751	4	
+SPBU 54.641.11 Urip Sumoharjo	Jl. Urip Sumoharjo No.417, Kediri Kota	-7.84118	112.00921	4	g
+Raudhatul Athfal Miftahul Ulum	Kediri, Jalan Raya Pasar Centong, Bawang, Pesantren, Indones, Kediri Kabupaten	-7.85641	112.00121	4	
+Perkumpulan Penyembuhan Alternatif Ikhlas	Jl. Sersan Suharmaji No.184, Kediri Kota	-7.85109	112.00517	4	
+LBB Sakti Komputer	Jl. Perintis Kemerdekaan No.242, Kediri Kota	-7.84142	112.01858	4	
+MPA Reksa Buana	Jl. Sersan Suharmaji No.216, Kediri Kota	-7.85242	112.00485	3	
+Tian Shop	Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13220, Kediri Kota	-7.85167	112.00481	3	
+Tama Food	Jl. Sersan Suharmaji, RT.02/RW.02, Kediri Kota	-7.84858	112.00839	3	f
+Perumahan Jolo Artho View II Blok B-10 Manisrenggo	Jl Kemiri Raya, Perumahan, Jl. Jolo Arto View No.II Blk B-10, Kediri Kota	-7.85004	112.00280	3	
+Perum Jolo Arto 1	Jl. Kemiri Raya, Kediri Kota	-7.85139	112.00323	3	
+Warkop Pak Waluyo	Jl. Perintis Kemerdekaan No.mor 131, Kediri Kota	-7.84031	112.01633	3	c
+Drh. Sugeng Astri Puspasari	Jl. Sunan Ampel III No.71, Kediri Kota	-7.84843	112.01981	3	
+n&n Mom and Baby Spa	Jl. Sersan Suharmaji, Kediri Kota	-7.85050	112.00574	3	
+Sumber Jaya Senapan Angin	Jl. Raya Kolak, RT.01/RW.02, Kediri Kabupaten	-7.85614	112.00382	3	
+Jasa Angkut Barang di Kediri	Belakang ShowRoom Toyota 2000 200m Area Perumahan JoloArto R, Kediri Kota	-7.85009	112.00271	3	
+Makam Syaikh Adzkia	Jl. Sersan Suharmaji No.120, Kediri Kota	-7.84822	112.00445	3	
+Mbah Kyai Adzkiya'	Polaman, Kel. Manisrenggo, Kediri Kota	-7.84827	112.00447	3	m
+Setia Printing Kediri	Jalan Sersan Suharmaji 225, Kediri	-7.85082	112.00542	3	
+Fkip Bahasa Inggris Uniska	Jalan S Suharmaji 38, Kediri	-7.84494	112.00617	3	
+kediri_property	jl harmoni, Kediri	-7.84209	112.01781	3	
+Hermawan Shop	Jl. Kertosono - Tulungagung No.57-73, Kediri Kota	-7.84620	112.00529	3	h
+Jaya Mandiri Motor Kediri	Jalan Perintis Kemerdekaan 42, Kediri Kota	-7.84047	112.01505	3	
+Fakultas Ekonomi UNISKA KEDIRI	Jl. Sersan Suharmaji, Kediri Kota	-7.84578	112.00683	3	
+Enna.BettaFarm	Jl. Kyai Ageng Usman Ali No.25, Kediri Kota	-7.85190	112.00683	3	

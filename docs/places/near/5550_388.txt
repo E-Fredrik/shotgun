@@ -1,0 +1,5 @@
+SRC Prabamart	Klumpit Rt 03 Rt 07, desa, Wonogiri	-7.76649	111.00784	9	f
+Masjid AL MUJAHIDIN Santen Kasihan	Santen, Wonogiri	-7.77269	111.01268	8	m
+Dam Klumpit	Karanganyar	-7.76306	111.00917	7	
+SD Negeri 1 Kasihan	Kasihan, Wonogiri	-7.77271	111.00726	3	
+Iyan Cukur	Santen, Lingkungan, RT.02/RW.01, Wonogiri	-7.77147	111.01038	3	

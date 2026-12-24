@@ -1,0 +1,25 @@
+Rifnamart	Tim., Ambunten, Kabupaten Sumenep, Jawa	-6.88879	113.73975	9	f
+WR Lamongan Indah Ambunten	jl.raya ambunten timur, Sumenep	-6.88940	113.73602	9	f
+Bank BPRS Bhakti Sumekar	Jl. Kh. Hasyim Asyari, Sumenep	-6.88971	113.73957	9	a
+Alfamart	Jl. Raya Ambunten Kel, RT.008/RW.004, Sumenep	-6.88957	113.73846	9	s
+Warung 7 Saudara	Jl. Raya Ambunten, Sumenep	-6.88856	113.73055	9	f
+Cafe Kabere' Katemor Asepsap	Jalan Perikanan, Sumenep	-6.88580	113.73803	8	c
+Kopi Wolu	Sebelah timur Alfamart, Jl. Raya Ambunten, Sumenep	-6.88970	113.73882	8	c
+SMPN 1 Ambunten	Jalan Raya Pasar Minggu, Sumenep	-6.88847	113.73306	8	
+TK Al Hasan	JL. Tambak Agung Tengah, Sumenep	-6.89268	113.73497	8	
+Pentol Gepek mbak zakiyah	Jl. Perikanan Ambunten, Sumenep	-6.88566	113.73811	8	f
+Gracia salon	Jl. Raya Ambunten, Sumenep	-6.88978	113.73956	8	
+Toko Waril	Jl. Raya Ambunten, Sumenep	-6.88918	113.73695	8	
+Pegadaian UPC Ambunten	Jl. Raya Ambunten, Sumenep	-6.88898	113.73614	8	
+Masjid Al-Alawy	Ambunten, Sumenep	-6.88597	113.73725	8	m
+Pasar Ikan Ambunten	Jl Raya Ambunten Tengah, Sumenep	-6.88921	113.73681	7	f
+Pasar IKAN Ambunten Tengah	Jl Raya Ambunten Tengah, Sumenep	-6.88921	113.73681	7	f
+Masjid Al Istiqomah Ambunten	JL RAYA AMBUNTEN TENGAH, Sumenep	-6.88808	113.73716	7	
+Yayasan Pondok Pesantren Ahlussunnah Waljama'ah Ambunten Timur	Jalan KH Hasyim Asy'ari Gg VII / 29, Sumenep	-6.88662	113.73999	7	
+WARIL Kafe	Ambunten Tengah, Sumenep Madura	-6.88825	113.72089	6	c
+Kios Pertanian Alan Makmur	Jalan Raya, Sumenep	-6.89053	113.73999	6	
+Kedai Jerman	Jalan Raya, Sumenep	-6.88850	113.73198	5	f
+KING	Simpang Jalan Raya, Sumenep	-6.88943	113.73956	5	c
+Yayasan MA Aswaj	Jalan KH Hasan Ashari VII 29, Sumenep	-6.89328	113.73566	4	
+Jago Tower Farm	Sumenep	-6.88873	113.73939	4	
+KUD Tunas Mekar	Ds Ambunten, Sumenep	-6.89268	113.73492	3	

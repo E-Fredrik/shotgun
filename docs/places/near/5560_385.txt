@@ -1,0 +1,5 @@
+WONOMULYO	Dsn.Wonomulyo, Ds.GeniLangit, Kec.Poncol, Kab.Magetan, Jawa 	-7.70729	111.20571	9	
+Gunung Gajah	Magetan	-7.71694	111.21278	7	
+Njeblok Negeri Atas Awan Genilangit Poncol Magetan	Genilangit, Poncol, Magetan	-7.70991	111.21645	5	
+Njeblok Negeri Atas Awan Genilangit Poncol Magetan	Genilangit, Poncol, Magetan	-7.70776	111.20011	5	
+Genilangit Square Park	Jl. Gonggang - Karangudi No.1978, Magetan	-7.70995	111.21728	5	

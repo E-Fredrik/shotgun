@@ -1,0 +1,51 @@
+SD Negeri Pakis	Desa Pakis, Trenggalek	-8.10255	111.80966	9	
+ABADI Genteng	Jalan Raya Kamulan 1, Trenggalek	-8.10073	111.81733	9	
+Azmi Cell	Jalan Raya Durenan, Trenggalek	-8.10665	111.81811	9	
+SMK Kesehatan Brawijaya Durenan	Trenggalek	-8.11984	111.80424	9	
+Polsek Durenan	Jl. Raya Pandean Durenan, Trenggalek	-8.11993	111.80953	9	
+SMK Terpadu Assalam Durenan	Jl. Raya Karangrejo Sumbergayam Durenan Trenggalek	-8.11382	111.80988	9	
+Pondok Pesantren Al Kautsar	Jalan Raya Durenan 1, Trenggalek	-8.11966	111.80040	9	
+Apotek Kamulan Sehat	Jl. Raya Kamulan - Durenan, Trenggalek	-8.10015	111.81832	8	h
+Apotek Padjadjaran Sehat	National Rte 3, Trenggalek	-8.10712	111.81820	8	h
+Nawasena Coffee	Jl. Gatak - Tawing Durenan Trenggalek	-8.11881	111.81229	8	c
+Shop Surya Mas	Jl. Widoyoko, Trenggalek	-8.10265	111.81637	8	
+RealOne Store	Jln raya Durenan - Trenggalek - Tulung Agung	-8.10665	111.81811	8	
+Sdn sumbergayam	Jl. Raya Sumbergayam, Jajar, Sumbergayam, Kec. Durenan, Kabu	-8.10461	111.81730	8	
+PON PES DARUSSALAM, Jajar	Pondok Pesantren Darussalam RT 002 RW 001 Dusun Jajar Desa S, Trenggalek	-8.10858	111.81860	8	
+BK SMPN 1 Durenan	Jalan Raya Durenan, Trenggalek	-8.11457	111.81607	7	
+Balai Desa Kamulan	Kamulan, Durenan	-8.10269	111.81831	7	
+Smk Darussalam Jajar	Jalan Raya Sumbergayam, Trenggalek	-8.10645	111.81868	7	
+Warung Asem Rest Area Km.170	jalan raya Tulungagung - Trenggalek	-8.11854	111.81292	7	f
+Pondok Pesantren Darussalam	Desa SumberGayam, Trenggalek	-8.10259	111.81782	7	
+Alfatah Kamulan	Kamulan,Durenan, Trenggalek	-8.10243	111.81570	7	
+SMP Darussalam Durenan	Trenggalek	-8.11881	111.81229	7	
+Warkop & karaoke new angsana	DSN BOTO KIDUL RT 27, 07 DS MALASAN, Trenggalek	-8.11148	111.81892	7	
+Lapangan Durenan	Trenggalek	-8.11965	111.80389	7	
+Balai Desa Pandean	Jl. Raya No.1, Trenggalek	-8.11998	111.80684	7	
+Daffa Elektronik	Jl. Widoyoko No.16, Trenggalek	-8.10249	111.81409	6	
+Talia Mart	Trenggalek	-8.10259	111.81648	6	s
+INDO KUBAH Advertising	Jalan Raya Durenan 2, Trenggalek	-8.11638	111.81422	6	
+CV. Bengkel Murni	Trenggalek	-8.11881	111.81229	6	
+Masjid Al Ahya Kamulan	Jalan Raya Durenan, Trenggalek	-8.10380	111.81802	6	m
+Genteng Kamulan Trenggalek	Kamulan Durenan Trenggalek Jawa Timur	-8.11881	111.81229	6	
+Sumber Urip Toko	Jalan Raya Durenan 1, Trenggalek	-8.10979	111.81886	6	
+Kebun Buah Tin Trenggalek	TRENGGALEK	-8.11639	111.81423	5	
+Masjid Nurul Huda	Sumbergayam, Durenan, Pucang, Pakis	-8.10224	111.80620	5	m
+Desta Phone Service Hp	barat tikungan warung asem, Trenggalek	-8.11932	111.81045	5	
+Ayam geprek liya	Ds malasan Rt/Rw : 03/01, Trenggalek	-8.11148	111.81892	5	f
+Genteng trenggalek	Trenggalek	-8.10005	111.81113	5	
+Kaff Cell Service Centre	Jalan Raya Durenan 1, Trenggalek	-8.11015	111.81895	5	
+Faeyza aluminium	Pakis, Durenan, Trenggalek, Jawa Timur,Indonesia	-8.10361	111.80392	5	
+V-Kios Busana	Panggungsari Durenan, Trenggalek	-8.11457	111.81607	5	
+sedayuasridurenan	Sedayu Asri Durenan, Depan Pasar Durenan, Trenggalek	-8.11967	111.80688	5	
+Warkop Pojok Kamulan	Jl. Raya Kamulan - Durenan, RT.27/RW.04, Trenggalek	-8.10277	111.81817	4	c
+Masjid Darussalam	Pakis, Durenan, Trenggalek	-8.10223	111.80637	4	m
+Kartika Hijab Store	Jalan Raya Durenan 10, Trenggalek	-8.11764	111.81318	4	
+Kartika Hijab Store	Jalan Raya Durenan 10, Trenggalek	-8.11155	111.81822	4	
+Liburjaya bengkel	sumbergayam. durenan, Trenggalek	-8.10488	111.81930	4	
+Dapoer Melvi	Pucang RT. 15 RW. 5, Trenggalek	-8.10257	111.80627	4	
+Warcop ijo khaira	Jl. Melati, Trenggalek	-8.11029	111.81855	4	c
+Bhotax'z Ijo Cafe	National Rte 3, Trenggalek	-8.11848	111.81279	3	c
+warkop stc	Unnamed Road, Trenggalek	-8.10040	111.80930	3	c
+Kedai Bunga Cahya Ning Lintang	Trenggalek	-8.11391	111.80447	3	
+Kedai Family	Trenggalek	-8.10126	111.81818	3	c

@@ -1,0 +1,4 @@
+SMP Negeri 1 Talango	Gapurana	-7.07361	113.99718	6	
+Masjid Nurul Jannah	Sumenep	-7.07540	113.98870	5	m
+Warkop Janda	gapurana, Sumenep	-7.07433	113.98875	4	c
+Asta Ju'aji	Unnamed Road, Sumenep	-7.07284	113.98427	3	m

@@ -1,0 +1,13 @@
+SMAS Simanjaya	SMA 1 Simanjaya, Siman, Sekaran, Lamongan	-7.04741	112.27926	9	
+CV Mada Karya Baja	Jalan Raya Pucuk Sekaran, Lamongan	-7.05662	112.27802	9	
+Virgin's Bakery	Jl. Raya Pangean, RT.10/RW.01, Lamongan	-7.04606	112.27943	9	f
+Bentaru.com	Jalan Raya Siman RT.1/RW.1, Kembangan	-7.04480	112.27987	9	
+Puskesmas Sekaran	JL. Raya Kembangan No.2, Lamongan	-7.04416	112.27989	8	h
+Layya cafe id	Jl. Raya Pucuk - Brondong No.148, Lamongan	-7.05604	112.27776	8	c
+Ranie Cafe	Jl. Raya Pucuk - Brondong No.354, Lamongan	-7.05652	112.27792	8	c
+SPBU Pertamina	Jl. Raya Pangean, Lamongan	-7.04755	112.27917	7	g
+Telaga	JlCimanuk 56, Lamongan	-7.04694	112.27936	6	
+SD Negeri Bulutengger	Jalan Raya Bulutengger, Lamongan	-7.05571	112.27793	6	
+KUA Kecamatan Sekaran	Lamongan	-7.05125	112.27863	5	
+Kantor Camat Sekaran	Jalan Raya Bulutengger, Lamongan	-7.05484	112.27805	5	
+Universitas Billfath Lamongan	Komplek PP AL Fattah Siman, Sekaran Lamongan	-7.04741	112.27926	5	

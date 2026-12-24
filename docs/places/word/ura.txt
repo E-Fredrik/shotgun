@@ -1,0 +1,87 @@
+Urangagung Public Medical Center	Jl. Raya Cemeng Kalang No.15, Sidoarjo	-7.44212	112.68599	9	
+Toko Buku Uranus	Jl. Ngagel Jaya No.89-91, Surabaya	-7.29296	112.75552	9	
+Urang Ae Store	Perum Bluru Permai Jl. Cakalang No.21 Blok FD, Sidoarjo	-7.45150	112.72945	9	
+Bakso Durian & Bakso Urat Iis Marta	Jl. Soekarno Hatta No.24, Jombang	-7.66957	112.29566	9	f
+Indomaret Merak Urak	Jl. Raya Merakurak - Tuban No.2	-6.87740	111.98544	9	s
+Bakso Urat Pak Cilik	Jln Jl. Dewi Sekardadu No.31, RT.1/RW.2, Gresik	-7.17187	112.63631	9	f
+Bakso Urat Bang Kevin	Jl. KH Hasyim Asyari, Banyuwangi	-8.30556	114.29907	9	f
+Bakso Urat Cak Nono	Jl. Gajayana, Malang Kota	-7.94485	112.60957	9	f
+Bakso Urat Sritikah & Pentol Pedas Sritikah	Jl. Keben I Blk. B No.12, Malang Kota	-8.00464	112.61897	9	f
+Masjid Sarah Al Uraifi Buya Hamka	Jl. Band. Abd. Rahman Saleh, Malang Kota	-7.98909	112.67998	9	m
+Cak Ran Bakso Urat	Jl. Raya Pasar Sawahan No.1 Blok B, Mojokerto Kabupaten	-7.49900	112.49683	8	f
+Bakso Urat Kulon Kali	Jl. Anggrek No.23, Batu	-7.86899	112.50859	8	f
+Bakso Urat Lingser Wengi	Jl. Ngagel Rejo Kidul, Surabaya	-7.29616	112.74355	8	f
+Coban Supit Urang	Madiredo, Pujon, Wiyurejo, Kabupaten Malang	-7.79100	112.46035	8	
+Supit Urang Perkasa	Jalan Sudirman 12, Banyuwangi	-8.43617	114.19621	8	
+Bakso Urat dan Mie Ayam Jempol	Jl. Gronong, Sragen	-7.49386	110.91804	8	f
+Toko Buku Uranus HR Muhammad	Jalan Taman Pondok Indah 10, Surabaya	-7.31541	112.69997	8	
+Bakso Urat Dua Jempol	Jl. Randupitu-Gunung Gangsir, Pasuruan	-7.63786	112.70199	8	f
+Bakso Urat and Es Boba Zena Zen	Jl. Raya Karang Anyar, Blitar	-7.97934	112.10746	8	f
+Bakso Kikil dan Urat Srengat Indah	Jl. Raya Kediri - Blitar No.12	-8.06346	112.06975	8	f
+Bakso Kikil dan Urat Sedap Mantap	Jl. Gatut Kaca, RT.04/RW.01, Blitar	-8.05519	112.12449	8	f
+Bakso Urat Lek Kidi	Jalan Penjawi Randukuning Pati Lor Kec. Pati	-6.74126	111.03897	8	f
+Obat Herbal Asam Urat NASA	Jalan Jawa 11, Ponorogo	-7.80782	111.51183	8	f
+Warung Makan Bu Endro - Nasi Pecel - Lontong Pecel - Nasi Urap	Jl. Ronggolawe, Blora	-7.15000	111.58817	8	f
+Bakso urat sebelah TK mujahidin	Jalan Teluk Aru Utara 103, Surabaya	-7.21421	112.73260	8	
+Bakso Urat Lumintu Om Sugeng	Jl. Kutai No.75, Surabaya	-7.29316	112.73281	8	f
+Bakso Kikil & Urat Srengat Indah	Jl. Pb. Sudirman No.42, Kediri Kabupaten	-7.76597	112.18898	8	f
+Bakso Urat Kikil Pak Kumis	Jl. Imam Bonjol No.1, Surabaya	-7.27633	112.73582	7	f
+Gunung Urang	Wonogiri	-7.83333	111.29694	7	
+Kantor Kelurahan Urangagung	Jalan Kelurahan, Urang Agung, Urangagung, Kec. Sidoarjo	-7.43134	112.66714	7	
+Obat Herbal Asam Urat NASA	Jalan Jawa 11, Ponorogo	-7.82232	111.54398	7	f
+Kopi Urang Agung	Jl. Kapten Tendean Gg. VI, Sengon, Kec. Jombang, Kabupaten J, Kecamatan Jombang	-7.54672	112.22417	7	c
+Bakso Urat & Mie Ayam Mas Agus	desa semampir, Kecamatan Pati	-6.75688	111.04826	7	f
+Tamam Brewok Pijat Urat	rt 01 rw 09, Kecamatan Plumpang	-7.03078	112.09991	7	
+Pondok Tahfidzul Q'uran Al Hasanah	Ngawen. Mojorejo. Karangmalang, Sragen	-7.46019	111.08152	7	
+Bakso Urat Cak Nono	Jl.raya asrikaton no 140 pakis, Kecamatan Pakis	-7.95347	112.69653	7	f
+Bakso Urat Cak Kan	Jl. Kartini, Kecamatan Sidoarjo	-7.44553	112.72244	7	f
+Sambal Ijo Urap Urap	jl. welirang kepuh kiriman, Kecamatan Waru	-7.35312	112.76508	7	f
+Bakso Urat Super Beranak 7 Rasa	Jl. Bukit Berbunga, Batu	-7.85229	112.52737	7	f
+Bebek Goreng Urap Cak Ipul	Jl. Raya Manyar, Gresik	-7.11456	112.59480	7	f
+Bakso Urat "Pak Sabar"	Jalan Brigjen Katamso 31, Surabaya	-7.33412	112.74854	7	f
+Bakso Urat Cak Nono	Jl. Hamid Rusdi Tim. No.43 No.K, Malang Kota	-7.96808	112.64127	7	f
+Kali Urang (periodiskt vattendrag i Indonesien, Jawa Timur)		-8.28583	111.98806	7	
+Cupit urang barber	Genteng, Banyuwangi, Indonesia	-8.36648	114.18938	7	
+Supit Urang Wear	Supit Urang Wear, Sidorangu, Watugolong, Kabupaten Sidoarjo,	-7.38824	112.58550	7	
+Lpk.Supit Urang Perkasa Bwi	Banyuwangi	-8.43941	114.18662	7	
+Bakso Urat Goyang Lidah	Jl. Raya Sukoraharjo, RT.03/RW.02, Malang Kabupaten	-8.12756	112.58705	7	f
+Bakso Urat	sragen, Surakarta	-7.40684	111.05385	6	f
+Pasar Blu'uran	Sampang	-7.04841	113.35537	6	f
+Bakso urat kawi	Jalan Tanjung, Blitar	-8.12614	112.22122	6	f
+Bakso Kikil and Urat Bang Poer	Jl. Brawijaya No.03, Kediri Kabupaten	-7.75475	112.17760	6	f
+Bakso Urat & Mie Ayam Mas Gendon	Banyuwangi	-8.18096	114.35647	6	f
+Pentol Urat Mas Nano	Jalan Jaksa Agung Suprapto, Gresik	-7.16185	112.65279	6	s
+Bakso Urat & Mie Ayam Mas Gendon	Banyuwangi	-8.17580	114.35413	6	f
+Bakso Urat Super	Jl. Raya Sumber Brantas, Batu	-7.78073	112.52839	6	f
+SDN Urangagung	Desa Urangagung Sidoarjo	-7.43030	112.66836	6	
+ATM Bank Mandiri Merak Urak	Tuban	-6.87739	111.98545	6	a
+Pujasera PAK JOK (Bakso Urat, Bakso Mercon)	Pakis Songgon, Banyuwangi	-8.24315	114.21185	6	c
+Bakso kikil n urat	Jalan Pangeran Antasari 8, Tulungagung	-8.06254	111.90437	6	f
+Bakso Urat Kebon Agung	Jl. Raya Kebonagung No.97, Malang Kabupaten	-8.03148	112.61429	6	f
+KOIM MWR Cabang Blu'uran	Sampang	-7.19856	113.23286	6	
+Bakso Urat Mas Nano	Jalan Kalimantan 28, Gresik	-7.14182	112.61624	5	f
+Pantai Pondok Urang	Desa Bandungrejo Kecamatan Bantur Kabupaten Malang	-8.39804	112.48432	5	
+Bakso Urat & Mie Ayam Raffaza	Warung Bakso Urat & Mie Ayam Raffaza, Desa Kunir, Rembang	-6.78224	111.39071	5	f
+SDN Uranggantung 01	Lumajang	-8.12680	113.26289	5	
+Bakso Kikil and Urat Srengat Indah	Kediri Kota	-7.81527	112.01743	5	f
+Bakso Urat Cak Suid	Jl. Mayjen.M.Wiyono, Malang Kota	-7.97915	112.64909	5	f
+Warkop Urip Urap Urup	sekertariat CB3U lamongan, dusun wates No.RT 04/01	-7.18636	112.33872	5	c
+Polsek Merak Urak	Tuban	-6.87188	111.96816	5	f
+Alfamart Merak Urak	Jl. Prof. Drs Jl. Prof. Dr. KH Fathurrahman Kafrawi No.25, Tuban	-6.87948	111.99162	5	s
+Bakso Kikil dan Urat Kenanga	Jl. Kenanga selatan, Blitar	-8.09993	112.16486	5	f
+Bakso Urat	JL. Raya kuwolu Desa Kuwolu, Kec. Bululawang, Malang	-8.09724	112.66510	5	f
+Bakso Urat putra Dono	Jl. Sucipto No.57, Situbondo	-7.69967	114.00766	5	f
+Jati Wangi Merak Urak	Jatiwangi Park Merakurak, Tuban	-6.88828	111.97540	5	
+Bakso Urat Mr Black	Jl. Gunung Jati No.04, Malang Kabupaten	-8.21412	112.75500	5	f
+Urat Madu Original	Dusun Wangkal Sidogiri RT 03 RW 03 (Gang Kedua Dari Timur Ma	-7.66775	112.83933	5	
+Bakso Urat Wong Solo	Rembang	-6.76862	111.57671	5	f
+PSB Blu'uran	Sampang	-7.05494	113.35394	5	
+Bakso Urat Kantor Pos	Belakang Kantor Pos, Sidoarjo	-7.44681	112.71651	5	f
+Puskesmas Urangagung Cab. Pembantu	Sidoarjo	-7.43066	112.66833	5	h
+Dam Jebol Rak Urak	Tuban	-6.88272	111.98536	5	
+Bakso Urat Mrican	Jl. Sersan Bahrun No.26, Kediri Kota	-7.77997	111.99950	5	f
+Asam urat milagros malang probolinggo 08121685673	jl pahlawan rt.10 rw.03 the balearjosari residence B 8 Blimb, Malang	-7.92394	112.65272	5	
+Warkop "UrangAwak" Pulo wonokromo Surabaya baya	Jalan Pulo Wonokromo 267, Surabaya	-7.30514	112.72675	5	c
+Nasi Pecel dan Urap Mbak Yayuk	Jl. Gajah Mada, Grobogan	-7.09738	110.91200	5	f
+TK Dharma Wanita Urang Agung	Jl. Sukodono, Sidoarjo	-7.43176	112.66774	5	
+Bakso Urat Sambung Roso	Malang Kabupaten	-8.02646	112.61635	5	f

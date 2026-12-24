@@ -1,0 +1,12 @@
+Gyu-Kaku	Tunjungan Plaza 4, Jl. Jenderal Basuki Rachmat No.8-12 Lt.5 , Surabaya	-7.26334	112.73991	9	f
+Gyu-Kaku Japanese BBQ	Pakuwon Mall. 2nd Floor Mezzanine, Unit. #12, Jl. Mayjend. J, Surabaya	-7.28828	112.67649	9	f
+Gyu-Kaku Japanese BBQ	Galaxy Mall, Jl. Dharmahusada Indah Timur No.35-37 1st Floor, Surabaya	-7.27532	112.78250	9	f
+Gyukaku Pakuwon	Sogo Pakuwon Mall, Jalan Puncak Indah Lontar 2, Surabaya	-7.29022	112.67456	9	f
+Gyukaku Pakuwon	Sogo Pakuwon Mall, Jalan Puncak Indah Lontar 2, Surabaya	-7.28862	112.67624	9	f
+Gyutori Meatshop	Ahmad Yani Barat I no 30, Tulungagung	-8.06895	111.89824	8	f
+Gyuunyuu	Little Tokyo, Surabaya	-7.28748	112.67652	8	c
+Gyu-Kaku	Pakuwon City Mall, Jl. Raya Laguna KJW Putih Tambak No.2 1st, Surabaya	-7.27546	112.80576	8	f
+Gyu Jin Teppan	Tunjungan Plaza, Jalan Basuki Rahmat 12, Surabaya	-7.26235	112.73905	8	f
+Gyudon House Sidoarjo	Jalan Rambutan 2 No.D273, Tambaksumur, Waru, Sidoarjo Regenc	-7.34298	112.77512	7	f
+Gyuniku	Jalan WR Supratman 20, Tuban	-6.89658	112.06949	6	f
+Gyuniku	Jalan WR Supratman 20, Tuban	-6.90004	112.06490	6	f

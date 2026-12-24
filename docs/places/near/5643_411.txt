@@ -1,0 +1,33 @@
+DSCM Ampelgading	Jalan Tawangsari No.41, RT.22/RW.09, Malang Kabupaten	-8.23612	112.87900	9	m
+Polsek Ampelgading	Jl. Raya Tirtomarto, Malang Kabupaten	-8.23442	112.87875	9	
+Pasar Bakroto	Jalan Raya Tirtomarto, Malang Kabupaten	-8.23654	112.87526	9	
+Puskesmas Ampelgading	Tirtomarto Ampelgading, Malang	-8.23436	112.87834	8	
+Bregas BF	Jl pertanian No.28, RT.11/RW.04, Malang Kabupaten	-8.23224	112.87487	8	
+Indomarco Prismatama PT	Jalan Raya Tirtomarto, Malang Kabupaten	-8.23752	112.87220	8	
+Akbar Motor	Jl. Raya Tirtomarto, RT.08/RW.3, Malang Kabupaten	-8.23587	112.87525	8	
+SDN 3 Tirtomarto	Unnamed Road, Malang Kabupaten	-8.23514	112.87415	8	
+Ara Ayu Shop	Malang Kabupaten	-8.23438	112.87889	8	
+STT Elohim Indonesia Malang	Jalan Bali 37, Malang	-8.23810	112.87858	8	
+Gunung Batok	Malang Kabupaten	-8.23528	112.86444	8	
+Gunung Andong	Malang Kabupaten	-8.23251	112.87111	8	
+Bank BRI Unit Ampelgading Cs_085134080129	Ampelgading, Kab.Malang	-8.23347	112.87846	7	a
+Depot Semeru	Jalan Semeru 27, Malang	-8.23449	112.87849	7	f
+Masjid Besar Baiturahman Tirtomarto Ampelgading	Malang Kabupaten	-8.23589	112.87637	7	m
+SMK Negeri 1 Ampelgading	Bakroto, Jl. Klampis Ireng, Malang Kabupaten	-8.23325	112.87624	7	
+SMP Negeri 1 Ampelgading	Jl. Raya Tirtomarto No.9, Malang Kabupaten	-8.23612	112.87195	7	
+Stan Plat Bakroto	jln. malang lumajang/ tirtomarto-Ampelgading	-8.23616	112.87624	7	
+Bakroto City	Malang	-8.23585	112.87636	7	
+JMB ACCU	Jl.Raya tirtomarto, putukrejo, Ampelgading, Malang	-8.23673	112.87286	6	
+Global cell ampelgading	Jalan Semeru 82, Malang	-8.23756	112.87414	5	
+Java Cell	Jl. Raya Tirtomarto No.02, RT.008/RW.003, Malang Kabupaten	-8.23631	112.87435	5	
+GKJW Ampelgading	Malang Kabupaten	-8.23649	112.87759	5	m
+SMA Mahaputra Ampelgading	Jl. Bali No.37-38, Malang Kabupaten	-8.23874	112.87894	5	
+Filosofi R&B	Jl. Raya Tirtomarto No No.49, RT.08/RW.03, Malang Kabupaten	-8.23606	112.87560	4	c
+Ampelgading	Malang Kabupaten	-8.23581	112.87659	4	m
+Bharata Bird Club	Jl. Raya Dampit-Lumajang, Malang Kabupaten	-8.23651	112.87481	4	
+Phitagofood	Jl. Raya Tirtomarto, Malang Kabupaten	-8.23602	112.87528	4	c
+KENT Stempel Bakroto	Jl. Madura No.28, RT.07/RW.2, Malang Kabupaten	-8.23673	112.87704	3	
+Pasar Ampelgading Lama	Malang Kabupaten	-8.23609	112.87521	3	f
+Warung Apache	Jl. Raya Tirtomarto, RT.08/RW.03, Malang Kabupaten	-8.23597	112.87652	3	f
+KUD Ampelgading	Jalan Tirtomarto, Malang Kabupaten	-8.23612	112.87528	3	
+Chika Salon dan Aksesoris	Jalan Raya, Malang Kabupaten	-8.23715	112.87732	3	

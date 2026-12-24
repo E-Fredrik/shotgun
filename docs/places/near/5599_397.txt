@@ -1,0 +1,36 @@
+MIN 1 Kediri	Jl. Raya Kanigoro, Blitar Kabupaten	-7.95254	111.99383	9	
+Sanjaya Textile	Jl. sanjaya, jagalan, kanigoro, kras, Kediri	-7.95286	111.99414	9	
+Puskesmas Krandang	Krandang rt rw, Blitar Kabupaten	-7.94344	111.99715	9	
+Konveksi & Grosir Sanjaya group	kanigoro - krandang, Blitar Kabupaten	-7.94351	111.99770	9	s
+Surya Swalayan Kanigoro	Jl. Raya Kanigoro No.173, Blitar Kabupaten	-7.95855	111.99239	9	f
+Murai Rimba Kediri	RT.04/RW.02, Blitar Kabupaten	-7.95965	111.99240	8	
+Bakso Sonya	Jl. Raya Kanigoro, RT.03/RW.02, Blitar Kabupaten	-7.95869	111.99295	8	f
+Warkop Enor Kanigoro Kras	Kanigoro Perempatan Utara MTsN2, Kediri	-7.95072	111.99470	8	c
+Minthuk Barokah	Jl. Raya Kanigoro No.32, Blitar Kabupaten	-7.95785	111.98480	8	f
+Kape Kediri	Jl. Kanigoro - Krandang, Blitar Kabupaten	-7.94945	111.99522	8	c
+Es Teh Pak Rete Stand Kanigoro	Jl.Totok Kerot Jatirejo,Kanigoro, Kecamatan Kras	-7.95858	111.99287	7	c
+Ngadiluwih	ngadiluwih,kediri	-7.94770	111.99871	7	
+Lbb Smart Kanigoro	Kanigoro, Kecamatan Kras	-7.95848	111.98820	7	
+Sdi Darul Qur'an Kanigoro	Desa Kanigoro RT 013 RW 006, Kecamatan Kras	-7.94961	111.99271	7	
+Kanigoro Kras Kediri Jawatimur	Kanigoro, Kras, Kab. Kediri, Jawatimur	-7.95286	111.99414	7	
+Balai Desa Kanigoro	Blitar Kabupaten	-7.95043	111.99473	7	
+Perempatan Kanigoro Wi-Fi Free	WarkOpenoor Perempatan Kanigoro Kras Kediri	-7.95286	111.99414	7	
+Kanigoro Orchid	kanigoro kras, Blitar Kabupaten	-7.95286	111.99414	7	
+Kali Dondong		-7.94444	111.99305	7	
+Perempatan Kanigoro Wi-Fi Free	WarkOpenoor Perempatan Kanigoro Kras Kediri	-7.95050	111.99477	7	
+Murai Rimba Kediri Management	desa kanigoro, Kediri	-7.95286	111.99414	6	
+Pt. Anak Elang Majapahit	Jl Kanigoro Krandang, Blitar Kabupaten	-7.94787	111.99538	6	
+Sahabat Kopi Bendosari	Desa Bendosari, Kediri	-7.95909	111.99854	6	f
+Budidaya Jangkrik	Jalan Jagalan 1 14, Kediri	-7.94809	111.99398	6	
+Griya Permata Utama	Jl. Krandang - Kras, Blitar Kabupaten	-7.94351	111.99770	6	
+Karaoke Keluarga Matoa	Blitar Kabupaten	-7.95909	111.98318	6	c
+Jesicca & Maria Shop	Jawa	-7.94687	111.98866	5	
+SA Bakery	Blitar Kabupaten	-7.95910	111.99252	5	f
+Griyo Jamur Kromasan	Jl.Nambakan, Dsn.Kromasan, RT.017, RW.005, Ds.Bendosari, Kec	-7.95588	111.99071	5	
+SMPN 2 Kras	Kediri	-7.95909	111.99854	5	
+MonaSusilo MONAS	Jl Raya Kras Kanigoro, Kediri	-7.95286	111.99414	5	
+Toko Mebel Sumber Lancar	Jl. Raya Kanigoro, RT.06/RW.03, Jawa	-7.95898	111.99603	4	
+Ponpes KJNU	Jawa	-7.94768	111.99249	4	m
+Makam Mbah Parik	Blitar Kabupaten	-7.95483	111.98370	4	
+Warkop Cethe Mbak Ipul	Jl. Dharma Bakti, Blitar Kabupaten	-7.95773	111.98314	3	c
+Sir Donat	Jl. Raya Kanigoro No.106, Blitar Kabupaten	-7.95854	111.99219	3	f

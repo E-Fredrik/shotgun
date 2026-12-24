@@ -1,0 +1,49 @@
+Koenig BMW Surabaya	Jl. Raya Satelit Sel. No.IN 37, Surabaya	-7.26866	112.69231	9	
+RSUD Dr. R. Koesma Tuban	Jl. DR. Wahidin Sudirohusodo No.800, Tuban	-6.89910	112.04610	9	h
+Omah Koempoel	Jalan Sultan Hasan Jl. Sutan Hasan Halim, Sisir, Kec. Batu	-7.87162	112.53442	9	f
+Sumawe Koe Real Java Coffee	Jl. Raya Sumbermanjing Wetan, RT.14/RW.04, Malang Kabupaten	-8.25919	112.68501	9	c
+Angkringan Koe Pie	Mushola Assalam, Jl. Timor Gg. II, Blitar Kota	-8.10703	112.16800	9	f
+Special Nasi Goreng Cak Koes	Jalan Raya Tondano B/18, Malang Kota	-7.97084	112.66083	9	f
+RSUD dr. H. Koesnadi Bondowoso	Jalan Kapten Pierre Tendean 3, Bondowoso	-7.92119	113.81702	9	h
+Notaris PPAT MM Ira Koesvitasari	Jl. Rungkut Asri Utara No.75, Surabaya	-7.32458	112.77728	9	
+Koes Cell	jalan, Blitar	-8.04519	112.21405	9	
+Waroeng Koe	Jl. Gajah Mada No.116, Jember	-8.17340	113.68993	9	f
+Mbah Koeng Coffee	Jalan Raya Pulung - Ponorogo	-7.87418	111.65813	8	c
+Waroeng Koe 99	Jl. Jawa No.63, Blitar	-8.10879	112.17059	8	f
+Bluder Koe	Jl. Masjid No.9B, RT.21/RW.05, Madiun	-7.63045	111.54742	8	f
+Angkringan koe	Gg. VII Utara, Surabaya	-7.30476	112.66977	8	c
+Warung Ndeso_Koe	Jalan Kedung Rahmad 10, Sidoarjo	-7.46108	112.70010	8	
+Koeklat	Jl. Nongko Kerep, RT.06/RW.02, Gresik	-7.05669	112.57439	8	f
+Roti Bakar Koe	Jl. Manukan Tengah, Surabaya	-7.26335	112.66121	8	f
+KOEMBANG Cafe & Billiard	Jalan Raya Sumberaden, Blitar	-8.13202	112.29214	8	c
+Bubur Ayam Elisabet Koe	Jl. Imam Bonjol, Surabaya	-7.28256	112.73632	7	f
+Balaikota Koesoemo Wicitra	Jl. S. Supriadi No.18, Blitar	-8.09548	112.17437	7	
+Waroeng Koe	Gg. 1, Kediri Kabupaten	-7.76026	111.94398	7	c
+MASJID DARUL MAGHFIROH RSUD dr R KOESMA Tuban	RSUD dr R KOESMA, Tuban	-6.89824	112.04651	7	
+Titiek Koempoel Foodcourt	Jalan Watu Miring No 63 Kapas, Kecamatan Kapas	-7.19617	111.92899	7	f
+Koekjes 5	jl. raya purwosari pasuruan, Kecamatan Purwosari	-7.77214	112.74563	7	f
+Kang 1981 X Koeslans Coffee & Roastery	Lontar 1, Kecamatan Sambikerep	-7.28149	112.65803	7	c
+Warung KoeNing	Jalan Olah Raga 386, Probolinggo	-7.80967	113.31427	7	f
+Warung Ndeso Koe	Perum Gading Fajar, Sepande, Kecamatan Candi	-7.46050	112.70048	7	f
+Kedai Koembang	Jalan Raya Sumberaden Desa Mronjo Kecamatan Selopuro Kabupat	-8.13213	112.29214	7	f
+dr. Koentjahja, SpP	Jl. Nusakambangan No. 56, Malang	-7.98707	112.62451	7	h
+Yussi Kue Koe Bolu Kukus	Jalan Prof. Moch Yamin Gg 2D 52, Malang	-7.98838	112.63087	7	f
+Boba Koe Mojo	Jalan Mojo Kidul Blok B 102, Surabaya	-7.26954	112.77100	7	f
+Toko Cemilan Langganan Koe	Jember	-8.19069	113.70168	7	
+property.koe.mlg	graha mulia residence, Malang	-7.38085	112.70016	7	
+Sablon Kaos Koe	Jl. Simpang Kyai H. Yusuf No.a6, Malang	-7.92198	112.63136	7	
+Bong Supit Koeng	Dusun Sabuk RT.07/RW.04 Lor Gapuro Tanggulangin, Wonogiri	-7.82837	111.15261	7	
+Museum Koes Plus	Karangrejo Sugihwaras Jenu, Tuban	-6.88294	112.04669	6	
+Waroeng Koe Dw	Jl. Thamrin No.58, Malang Kabupaten	-7.83152	112.69739	6	f
+Hamoer koe Paino Camp	Jl. Ronggowuni No.82 Rt 09 / 06, Malang Kabupaten	-8.00627	112.76340	6	
+Gedung Koesoema Wicitra	National Rte 3, Blitar	-8.09503	112.17408	6	
+Boba Koe	Jalan Mojo Kidul 149, Surabaya	-7.26903	112.76724	6	c
+Apotek Koesbani Farma	Jl. Mayor Adi Dharma No.46, Jember	-8.37066	113.47547	6	
+Dr. Koentjahja	Jalan Nusakambangan 56, Malang Kota	-7.98808	112.62747	6	h
+Poli Rawat Jalan RSUD Dr H Koesnadi	Jl. Khairil Anwar No.175b, Bondowoso	-7.91806	113.81446	6	h
+UD. Koentjoro	Jl. Kalimati Kulon No.6-8, Surabaya	-7.23663	112.74008	6	
+Koembang Worker	Jalan Jaksa Agung suprapto, Malang	-7.97180	112.63148	5	
+Angkringan KOPI KOEH	Jl. Semeru No.02, Blitar	-8.09770	112.16875	5	c
+Koerir SP	Jalan Kupang Baru I 16, Surabaya	-7.27614	112.70199	5	
+Koeching Ndheso Catteryng	Jalan Banyu Urip Lor 3 5, Surabaya	-7.26920	112.72005	5	
+Warung Makan Bu Koes	Jalan Letnan Sudiono 73, Bondowoso	-7.92001	113.82120	5	f

@@ -1,0 +1,31 @@
+Puskesmas Batangan	Jalan Raya Rembang, Jembangan	-6.70707	111.23263	9	h
+Apotek Anugerah Sehat	Jalan Raya Batangan-Jaken 2, Pati	-6.71904	111.22812	9	h
+PT Garam Mulia	Jl. Raya Juwana - Rembang No.KM 12 No.5	-6.70570	111.23939	9	
+Alfamart batangan	Jl. Raya Pati - Rembang No.Km 11	-6.70848	111.23006	9	s
+Jundi Cell and Computer	Samping Gedung Haji, Jl. Raya Batangan-Jaken No.Km 1, Pati	-6.71169	111.22973	9	
+Masjid Baitul Muttaqiin	Jl. Raya Pati-Rembang	-6.70619	111.23840	8	m
+Warung Makan Bu Surati	Jalan Raya Juwana-Rembang, Pati	-6.70889	111.22321	8	f
+Kopi Lanang	Jl. Raya Juwana - Rembang, Pati	-6.70855	111.22955	8	c
+Enka Digital Nusantara	Pati	-6.70983	111.22925	8	
+Ribby Cell Group	Batangan, Pati	-6.70889	111.23044	7	
+KUA Kec. Batangan	Jalan Raya Batangan-Jaken, Pati	-6.71350	111.22952	7	
+Afc Alifa Fried Chicken	Jl. Raya Batangan-Jaken, Pati	-6.70933	111.23016	7	f
+Balai Desa Kedalon	Pati	-6.71869	111.22871	7	
+UPTD Puskesmas Batangan	Jl. Raya Juwana - Rembang No.KM 10, Batangan	-6.70781	111.23283	7	
+Kedai Cinta	Jl. Raya Batangan-Jaken, Pati	-6.71417	111.22923	6	f
+Masjid Nurul Iman	Jalan Raya Juwana - Rembang KM. 10, Batangan, Pati	-6.70901	111.23016	6	m
+PANTI Laundry Batursari Batangan	Batangan	-6.70776	111.23234	6	
+Warung LAMONGAN Mas Har	Jalan Raya Batangan Pati	-6.70814	111.23059	5	f
+Cafe Kismi	Jalan Raya Batangan-Jaken KM 1.5, Pati	-6.71148	111.23060	5	c
+Kantor Kecamatan Batangan	Jl. Raya Juwana - Rembang No.KM. 11, Pati	-6.70888	111.22339	5	
+Bengkel Budi Jaya Per	Jalan Rembang- Tuban	-6.70692	111.23656	5	
+UT Nurul Fikri Pati	Ds. Raci Batangan Pati	-6.70899	111.23093	5	
+Jundi Foto Copy	Jl. Raya Batangan-Jaken No.KM. 1, Pati	-6.71169	111.22977	5	
+Toko Adi Busana	Jl. Raya Batangan-Jaken, Pati	-6.71712	111.22882	5	
+es tebu mbak ninuk	Pati	-6.71034	111.23949	4	c
+Toko Ayla Jaya	Samping Gedung Haji, Jl. Raya Batangan-Jaken Jl. Gadel No.Km, Pati	-6.71164	111.22977	4	
+Tani Asih	Jalan Batangan - Kuniran KM.0 Batursari, RT.05/RW.03, Pati	-6.71020	111.23014	4	f
+Swike rica perbatasan Kaliori	Batangan	-6.70760	111.23341	4	f
+Grahasc.net	Jl. Kuniran Jl. Tulis, Pati	-6.71946	111.23505	4	
+Toko Tani Jaya	RT.05/RW.03, Pati	-6.71005	111.23022	3	
+Twins clodi	Pati	-6.71332	111.22957	3	

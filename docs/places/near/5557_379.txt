@@ -1,0 +1,22 @@
+Ceto Coffee	Cetho, RT.01/RW.03, Karanganyar	-7.59513	111.15629	9	c
+De Villa Cetho	De Villa Cetho Dusun Ceto RT 03 RW 03 Desa, Karanganyar	-7.59480	111.15449	9	
+Kedai Watu Wangi	Dusun Gadungan, Girimulyo kec. Ngargoyoso, Karanganyar	-7.59536	111.15675	9	f
+Balai Desa Gumeng	Jalan Karang Pandan-Ngargoyoso	-7.59152	111.14346	9	
+Candi Kethek	lereng lawu Anggrasmanis Gumeng Jenawi, Karanganyar	-7.59516	111.15604	9	
+Sekar Tanjung Homestay	lapangan wisata candi, Karanganyar	-7.59472	111.14939	8	
+bukit_paralayang_karanganyar	Sedonorejo,Rt/Rw 01/08 Segorogunung,Kecamatan Ngargoyoso, Karanganyar	-7.59536	111.15675	8	
+Cetho Temple. Karanganyar. Central Java	Karanganyar	-7.59528	111.15657	8	
+Pesantren An Noer	Jalan Pesantren An Noer, Kemuning, Kec. Ngargoyoso, Karanganyar	-7.59536	111.15675	8	
+Tahura Mangkunagoro I di Karanganyar	Sukuh Berjo Ngargoyoso, Karanganyar	-7.59536	111.15675	7	
+Legender Eatery & View	Kecamatan Tawangmangu	-7.58517	111.14278	7	f
+Mako Rengganis (Relawan Anggrasmanis)	Anggrasmanis Desa Anggrasmanis, Kecamatan Jenawi	-7.58158	111.15202	7	
+Mulazamah Mutiara Muslimah	Gadungan, Girimulyo, Ngargoyoso, Karanganyar	-7.59536	111.15675	7	
+Candi Ceto	Ceto RT.01/RW.03, Karanganyar	-7.59571	111.15799	7	m
+Candi Cetho	Dusun Ceto, Gumeng, Jenawi, Karanganyar	-7.59533	111.15644	7	
+SMP Negeri 2 Ngargoyoso	Jl. Dukuh, Pandananom, Karanganyar	-7.59536	111.15675	7	
+Puri Taman Saraswati	Cetho Gumeng Jenawi, Karanganyar	-7.59588	111.15862	6	m
+Griyo Budoyo Kemuning	kemuning Rt01 / Rw 02 Ds Kemuning, kecamatan Ngargoyoso kabu	-7.59536	111.15675	6	
+Base camp Lawu via Ceto (INDRASTA)	Gumeng Jenawi, Karanganyar	-7.59523	111.15620	6	
+Cetho Temple	Ceto, RT.01/RW.03, Karanganyar	-7.59564	111.15765	5	m
+Drojo,puntukrejo,ngargoyoso	Drojo,puntukrejo,ngargoyoso, Karanganyar	-7.59536	111.15675	5	
+Kemuning Holiday Tour	kemuning ngargoyoso, Karanganyar	-7.59536	111.15675	5	

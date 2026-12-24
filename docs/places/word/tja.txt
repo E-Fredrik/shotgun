@@ -1,0 +1,72 @@
+tjakap	Jl. C.Trowulan No.44B, Malang	-7.94070	112.63641	9	c
+Ayam Guling Tjahaja	Blok JG no, Jl. Jemursari Tim. VI No.10, Surabaya	-7.32612	112.74310	9	f
+GKI Pondok Tjandra Indah	Jalan Taman Asri Utara 12, Sidoarjo	-7.34043	112.77687	9	
+Tjahaja Baroe Syariah	Dukuh Kupang Timur XX No.34, Surabaya	-7.28737	112.71793	9	
+Lembaga Bantuan Hukum Tjakraningrat	Jl. HOS. Cokroaminoto No.29 A, Bangkalan	-7.02939	112.74455	9	
+Kopi Tjap Payoeng	Jalan Diponegoro 4, Malang	-7.87270	112.67358	9	c
+Cafe Tjap Daoen	Jl. Pelita No.34, Bondowoso	-7.92668	113.82269	9	c
+Kedai Tjakalang	Jl. Cakalang, Malang Kota	-7.92798	112.64050	9	c
+Rumah Sakit Ibu Dan Anak Pondok Tjandra	Jl. Mangga E-225 Pondok Tjandra Indah, Waru Sidoarjo, Surabaya	-7.34547	112.77918	9	h
+Tjandra Elektronik	Jl. Tebon - Karangmojo No.41, Magetan	-7.56098	111.45441	9	
+Toko Tjahaja	Jl. Sumber Mlaten, RT.05/RW.13, Malang Kabupaten	-7.84134	112.68417	9	
+Arya Tjahjadi Dr SpA	Jalan Teuku Umar 37, Surabaya	-7.27898	112.73763	9	h
+Praktek Dokter Tjahjo	Jalan Veteran 89, Lumajang	-8.11961	113.22530	9	h
+Tjap Nyonyah Frozenfood	Jalan Bhayangkara 10, Blora	-6.96406	111.43343	9	f
+Tjangkir Koffie	Jalan Yos Sudarso 36, Lumajang	-8.13661	113.22134	9	c
+Pondok Tjandra Indah Sports Club	Jl. Taman Asri Selatan No.48, Sidoarjo	-7.35181	112.78462	9	
+Tjap Pregolan	Jalan Pregolan Bunder 44, Surabaya	-7.26764	112.73759	8	c
+Kedai Kuno Tjap Djamoe Bar	Jalan Raya Kupang Indah 51, Surabaya	-7.27746	112.70806	8	f
+Depot Tjantik Bu Jujuk Sutrisno	Jl. Balas Klumprik No.105A, Surabaya	-7.33186	112.69036	8	f
+Tjahaja Baroe Group	Jalan Dukuh Kupang 34, Surabaya	-7.28730	112.71788	8	
+Xavier Marks Tjandra South	Raya Kendangsari No. 64 Kav. 89, YKP, Surabaya	-7.32279	112.74545	8	
+Gpps Siloam Pondok Tjandra	Jalan Perumahan Pondok Tjandra Indah 6, Surabaya	-7.34138	112.76955	8	m
+Waroeng Tja'kim	Jl. Jenderal Basuki Rahmat No.15 b, Malang Kota	-7.97956	112.62956	8	f
+Tjap Pengkol	Kedung Pengkol Gg. III No.9, Surabaya	-7.26572	112.76413	8	f
+Bengkel-TjapTjoeroed	Perumahan Pasuruan Anggun Sejahtera H8/21, Pasuruan Kabupaten	-7.66109	112.80000	8	
+Tjandi Susan Indah UD	Jalan Pasar Turi Baru 7, Surabaya	-7.24483	112.73403	8	
+SiroopIndisch TjapTangsi	Surabaya	-7.30243	112.63226	8	
+Kopi Tjap Giling	Jalan Raya Candi V 135, Malang	-7.95743	112.60120	8	c
+Diklat Penerbangan Nusantara Tjahja Cipta	Delta Fortuna 35, Sidoarjo	-7.36344	112.74551	7	
+PT. Tjakrindo Mas	Jl. Raya Kepatihan No.168A, Gresik	-7.23910	112.59882	7	
+CV. Tjakra Karya Kristade	Jalan Tinalan 1 54, Kediri	-7.82728	112.02789	7	
+Tjap Njonja	11 Jalan Panglima Besar Sudirman, Kabupaten Bojonegoro	-7.15270	111.88116	7	c
+Bakmie Tjap 99	Jl. Soekarno Hatta No. 44, Kecamatan Lowokwaru	-7.94372	112.62044	7	f
+De Tjangkul	Kusuma Agrowisata, Batu	-7.88039	112.51385	7	
+Omah Tjandoe	Jl. Modong No.13-14 Kel. Modong, Kecamatan Tulangan	-7.46110	112.65129	7	c
+Timur Terasing Tjap Panorama	Jl. Danau Maninjau Raya No.69, Kecamatan Kedungkandang	-7.97522	112.65739	7	c
+Lion Parcel - Dani Tjahajo	Jl. Darmo Baru Barat Xii,Kel. Sonokwijenan, Surabaya	-7.27686	112.69833	7	
+Mitra Keluarga Pondok Tjandra	raya taman asri kav DD no 1-8, Kecamatan Waru	-7.34459	112.77548	7	h
+Mie Ayam Bangka Tjap Bawang	Ngagel Rejo Utara no. 37, Kecamatan Wonokromo	-7.29435	112.74641	7	f
+Nusantara Tjahja Cipta	Delta Fortuna No. 35, Kecamatan Waru	-7.36320	112.74503	7	
+Es teh tjan	53M6+VPR, Dadapan, Sumberejo, Kec. Ngasem, Kabupaten Kediri, Kecamatan Ngasem	-7.81535	112.06179	7	c
+Tjangkir Kuppi	Jl Trunojoyo 81, Kecamatan Kaliwates	-8.17580	113.69965	7	c
+Es teh tjandu Kediri	Jl. Raya Kediri No.243, Jayaraya, Wates, Kec. Wates, Kabupat, Kecamatan wates	-7.91634	112.12532	7	c
+Xavier Marks Tjandra Patos	Ruko Pakuwon Town Square, AA2 no.33, Surabaya	-7.27616	112.80499	7	
+Kantor Notaris dan PPAT Jusuf Patrianto Tjahjono	Ktr. Notaris&Ppat Jusuf Patrianto, Jl. Melawai No.5, Surabaya	-7.28925	112.73634	7	
+SiroopIndisch TjapTangsi	Surabaya	-7.30273	112.63037	7	
+Tjangkir Tjoekoer	Jalan Ahmad Yani 41, Malang	-8.12987	112.57021	7	
+Masjid An-Nur Tjangkromo Jln.raya Solo-Sragen	Karanganyar	-7.55560	110.88554	7	m
+Xavier Marks Tjandra	Jl. Bengawan No.35, Surabaya	-7.28989	112.73798	7	
+Masjid Annur Duku Pondok Tjandra	Sidoarjo	-7.34791	112.77031	7	
+Perumahan Pondok Tjandra Indah Surabaya	Jalan Melon Selatan I 2, Sidoarjo	-7.35299	112.78853	7	
+Bakmie Tjap Macan	Simpang Empat, Jalan Hayam Wuruk 15, Jombang	-7.54424	112.24318	6	f
+Rsia Pondok Tjandra	Sidoarjo	-7.34525	112.77921	6	
+Xavier Marks Tjandra Nyoto	Jl. Dharmahusada Indah Timur M No.195, Surabaya	-7.27078	112.78185	6	
+Palem TC Pondok Tjandra Indah	PCI, Surabaya	-7.34489	112.76829	6	
+Tjah Ayu	Jl. Lingkar Timur, RT.01/RW.03, Area Sawah, Payaman, Kec. Me	-6.82772	110.88342	6	c
+Notary and PPAT Maria Tjandra, SH	Jl. Teuku Umar No.16, Surabaya	-7.27807	112.73789	6	
+Tjaraka (Coffee & Books)	Jalan Bratang Gede III D 2, Surabaya	-7.29948	112.75415	6	c
+tjak noer motor	ds.leran dkh.kalipang rt/rw:13/004, Bojonegoro	-7.14369	111.82092	6	s
+Kost Palem Residence Pondok Tjandra	Pd. Tjandra Indah, Jl. Palem Utara II No.08, Sidoarjo	-7.33983	112.77235	6	
+Laskar Tjakraningrat	Jl. KH Moh. Kholil 124 Kebbhunan, Bangkalan	-7.03809	112.74121	6	
+Agen Tiket Murah Waterpark dan Spot Foto De Tjangkul Kusuma Agrowisata	Malang	-7.95983	112.62360	6	
+Holland Martabak Pondok Tjandra	Pondok Tjandra Indah Sports Club, Jalan Taman Asri Selatan 4, Sidoarjo	-7.35756	112.76399	6	c
+Pasar Pagi Pondok Tjandra	Jl. Nanas, Sidoarjo	-7.35466	112.78873	5	
+Palem pondok tjandra	Surabaya	-7.34067	112.77275	5	
+Palem pondok tjandra	Surabaya	-7.33998	112.77292	5	
+Puri Tjaraka	Jl. Teratai, Kediri Kota	-7.79669	111.99387	5	
+Angkringan Tjap Tiga Njonja	Jalan Soekarno Hatta 9, Madiun	-7.65626	111.52576	5	c
+Gereja Kristen Indonesia Pondok Tjandra Indah	Jalan Tmn Asri Utr 1, Surabaya	-7.35094	112.78658	5	m
+Waroeng Tjap Djempol Tegang	Trowulan, Mojokerto Kabupaten	-7.54332	112.38838	5	f
+Xavier Marks Tjandra Patos	Ruko Pakuwon Town Square AA2-33, Surabaya	-7.27293	112.74630	5	
+Dr. I. S. Tjahjadi	Jl. Kusuma Bangsa No.11, Surabaya	-7.25915	112.75098	5	h

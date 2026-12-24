@@ -1,0 +1,121 @@
+SMAS Yosuke	Jalan Kawi 44, Malang Kabupaten	-8.13040	112.56680	9	
+SMAS Islam Diponegoro	Jl. Yon. Munasir No.36, Mojokerto Kabupaten	-7.61322	112.49255	9	
+SMAS Simanjaya	SMA 1 Simanjaya, Siman, Sekaran, Lamongan	-7.04741	112.27926	9	
+SMAS PGRI Maospati	Jl. Raya Jurusan Ngawi Maospati, Magetan	-7.55553	111.42626	9	
+SMAS Zainul Hasan 1 Genggong	Jl. Raya Condong No.Km.03, Probolinggo	-7.78855	113.37572	9	
+Smas Katolik Mater Dei	Jalan D I Panjaitan 62, Probolinggo Kota	-7.74530	113.20960	9	m
+SMAS Khozainul Ulum	JL. BOJOASRI RT.02/RW.01 DESA BOJOASRI, Lamongan	-7.04415	112.40838	9	
+SMAS Muhammadiyah 2	Jl. Jend. Sudirman No.193, Malang Kabupaten	-8.15600	112.47785	9	
+Smas Mobil	Darmo Trade Center, Jl. Wonokromo No.37 Lt 5 Blok C, Surabaya	-7.30194	112.73865	9	
+Smas Pomosda Tanjunganom	Jalan KH Wahid Hasyim 267, Nganjuk	-7.63900	112.03561	9	
+Smas Al-Izzah Batu	Jalan Indragiri Gang Pangkur 78, Batu	-7.85780	112.50829	9	
+Smas K Petra Kediri	Kediri	-7.80773	112.01564	9	
+Smas Sunan Giri Probolinggo	Jl. Prof. Dr. Hamka No.54A, Probolinggo Kota	-7.78397	113.18085	9	
+Smas Islam Sidoarjo	JL. PAHLAWAN III SDA, Sidoarjo	-7.45150	112.71130	9	
+Smas Islam Al-Aly	Jalan Masjid 19, Bojonegoro	-7.12802	111.78575	9	
+Smas 45 Bandung	DS.SURUHAN KIDUL, Tulungagung	-8.17030	111.79321	9	
+Smas Nurul Quran Rambipuji	JL. NURUL QUR AN 1, Jember	-8.22795	113.58585	9	
+Smas Wiyata Dharma Kesamben	JL. BRONGKOS SIRAMAN KESAMBEN, Blitar Kabupaten	-8.14319	112.35277	9	
+Smas Mamba Unnur	JL.WAKHID HASYIM III, Malang	-7.98460	112.62894	9	
+SMAS Mazra'atul Ulum Paciran	Jalan Masjid Baitul Ghafur 127, Lamongan	-6.87260	112.34389	9	
+Smas Islam Tlogosari	Jalan KH Ali Maksum 63, Bondowoso	-7.99380	113.92551	9	
+Smas a Yani 2 Baureno	JL. RAYA 29 A BAURENO, Bojonegoro	-7.13272	112.09350	9	
+SMAS Muhammadiyah 4	JL.RAYA KEBUNAN NO 10 GAYAM, Sumenep	-7.16052	114.32396	9	
+Smas Pgri Ngambon	Jalan Raya Cepu 113, Bojonegoro	-7.28730	111.76530	9	
+Kantor Bersama Smasat Magetan	Jalan mayjensukowati, Magetan	-7.63754	111.32889	8	
+SMAS Nurul Hidayah	Jl. KH. Fadhol No.524, Probolinggo	-7.77803	113.18700	8	
+SMAS Nurul Marifah Curahdami	DS.PONCOGATI CURAHDAMI, Bondowoso	-7.90678	113.79625	8	
+Smas K Adhiwiyata	Jalan Letjen Suprapto 18 29A, Jember	-8.18911	113.70000	8	
+Smas Al in Am	JL. RAYA GAPURA	-6.97750	113.95049	8	
+Smas Al Falah Silo	JL. KH. SYAMSUL ARIFIN 01, Jember	-8.24900	113.82150	8	
+Smas Zainul Hasan 2 Krucil	PONPES ZAHA 2 TEMBELANG, Probolinggo Kabupaten	-7.96420	113.48759	8	
+Smas Migas Senori	JL. RAYA PERTAMINA DESA BANYUURIP SENORI, Tuban	-7.06500	111.69691	8	
+Smas Muhammadiyah 2	Jalan Pucang Taman 1, Surabaya	-7.28379	112.75927	8	
+SMAS Raudlatul Ulum Gondanglegi	Jl. Sunan Ampel No.02b, Malang Kabupaten	-8.12637	112.63258	8	
+SMAS Nahdlatul Ulama Modo	Jalan Raya Modo 59, Lamongan	-7.24062	112.14942	8	
+Smas Taman Madya	Jl. Ahmad Yani No.46, Blitar	-8.09984	112.17557	8	
+Smas Khairul Ulum	JL. RAYA TAMBELANGAN	-7.04640	113.18259	8	
+Smas Pgri 6	Jl. KH. Wahid Hasyim, Banyuwangi	-8.35636	114.14742	8	
+SMAS NU Centini	Desa Centini Kecamatan Laren, Lamongan	-7.02446	112.22388	8	
+Smas Mujahidin	Surabaya	-7.21421	112.73260	8	
+Smas Muhammadiyah 2 Palang	JL. GRESIK KARANGAGUNG PALANG, Tuban	-6.90020	112.16190	7	
+Smas Darul Ulum	PONCOL MAGETAN	-7.72945	111.25751	7	
+Smas Kristen Sragen	Jalan R A Kartini 22, Sragen	-7.45590	111.00649	7	
+Smas Islam Roudlotun Nasyiin	Jalan Pendidikan 1, Mojokerto	-7.42954	112.37279	7	
+Smas Islam Ykhs	Jalan Raya Labuhan 21, Bangkalan	-6.88651	112.99274	7	
+Smas Darut Tauhid	Jalan Raya Katol Barat, Bangkalan	-6.99717	112.96605	7	
+Smas Islam Dempo Timur	Ds.Dempo Timur Pasean, Pamekasan	-6.91844	113.62225	7	
+SMAS Mardi Utomo	Jalan Raya Tarokan Kaliorong Kab. Kediri	-7.73403	111.95304	7	
+Smas Kemala Bhayangkari 4	Jl. A. Yani No.1, Sidoarjo	-7.35350	112.70998	7	
+Smas Antartika	Jalan Banyu Urip Kidul 2 37, Surabaya	-7.27395	112.72370	7	
+lapangan Upacara SMAS MISBAHUL ULUM	Situbondo	-7.71096	114.00229	7	
+SMAS Tarbiyatul Ulum	Jl. Raya Jegulo No.247Dusun, Tuban	-7.07379	111.97346	7	
+Smas Maarif Nu Nuris Jatirejo Kunir	Jalan Pesantren 21, Lumajang	-8.24163	113.21976	7	
+SMAS Dharma Wanita 1	Gg. Glatik No.107, Sidoarjo	-7.39077	112.72757	7	
+Smas Siti Aminah Pekalongan Sampang	Bunga Manis Bistah Pakalongan Sampang	-7.07736	113.26755	7	
+Smasga Bondowoso	Jalan Situbondo 133, Bondowoso	-7.92323	113.84344	7	
+SMAS Hasmun	Jl. Raya Karangan-Suruh, Trenggalek	-8.09740	111.64821	7	
+Smas Pgri Batu	Jalan Imam Bonjol, III/9, Batu	-7.87928	112.53369	6	
+SMAS Puteri Attanwir	Jl. Pemuda Baru, Sampang	-7.19912	113.24916	6	
+Smas Pancasila 3 Paranggupito	JL. PARANGGUPITO - PANTAI SADENG, Wonogiri	-8.15050	110.85291	6	
+Smas Jenderal Sudirman Kalipare	Jalan Jenderal Sudirman 20, Malang Kabupaten	-8.20930	112.47141	6	
+Smas Nahdlatul Ulama Kepanjen	Jalan Pb Sudirman 244, Malang	-8.11063	112.57700	6	
+SMAS Darussyahid	Rw. III Rong Tengah Sampang	-7.19595	113.25192	6	
+Smas Al Maisaroh Randuagung	DESA SALAK, Lumajang	-8.02656	113.31281	6	
+Smas Al Maisaroh Randuagung	DESA SALAK, Lumajang	-8.02660	113.31239	6	
+Smas Islam Al Fatah	JL.PAKISAN PECALONGAN RT05/01 SUKOSARI	-7.95500	113.93739	6	
+SMASA Bondowoso	Jalan Curahdami 1294, Bondowoso	-7.92923	113.79887	6	
+SMAS Muhammadiyah 4 Lamongan	Jl. KH. Ahmad Dahlan No.41, Lamongan	-7.12297	112.41817	6	
+Smas Al Muqri Prenduan	JL. SIMPANG TIGA PRENDUAN, Sumenep	-7.09290	113.69260	6	
+Smas Maarif Nu Solokuro	DS.BANYUBANG, Lamongan	-6.94231	112.41347	6	
+Smas Al - Kautsar Sekaran	JL. Komplek Al-Kautsar Manyar, Lamongan	-7.06329	112.25114	6	
+Smas Anajiyah	Jalan Sidosermo V iv/7, Surabaya	-7.30659	112.75425	6	
+Smas Anajiyah	Jalan Sidosermo V iv/7, Surabaya	-7.30736	112.75072	6	
+Smas Darut Tauhid	JL. RAYA KATOL BARAT, Geger	-6.99000	112.98949	6	
+Smas Darul Ulum Nyamplong	JL. KH. ABD. FATTAH NYAMPLONG, Situbondo	-7.75020	114.29140	6	
+SmaSa Pamekasan	Jl. Raya Km.11 Pamekasan, Pon Pes Miftahul Ulum Panyeppen	-7.15878	113.47726	6	
+Smas Al Khairiyah	JL.PANGSUD SUMBERLELE, Probolinggo	-7.75100	113.43031	6	
+Smas Nurul Jadid	JL. BATU PUTIH NO.24, Sumenep	-6.95104	113.99796	6	
+SmaSa Pamekasan	Jl. Raya Km.11 Pamekasan, Pon Pes Miftahul Ulum Panyeppen	-7.08438	113.45472	6	
+Smas an Nur Tempeh	Jalan Soekarno Hatta 20, Lumajang	-8.20696	113.17223	6	
+Smas Islam Yasi	Jalan Raya Darmo 17, Surabaya	-7.15810	112.78181	6	
+Smas Al Fatah	JL. BANJARSARI, Sidoarjo	-7.41250	112.73949	6	
+Smas Karya Pembangunan Ngawi	Jalan A. Yani 72, Ngawi	-7.42060	111.44141	5	
+Smas Nurul Jadid	JL. BATU PUTIH NO.24, Sumenep	-6.94790	113.99480	5	
+Smas Fathul Maarif	JL. TIKUNGAN BANYURIP 04/05, Grobogan	-7.20860	110.85539	5	
+Smas as - Suhuf	JL. RAYA KRAMAT, Pamekasan	-7.21732	113.40236	5	
+Smas an Nur Bululawang	JL. RAYA BULULAWANG, Malang Kabupaten	-8.07970	112.63921	5	
+Smas as - Suhuf	JL. RAYA KRAMAT, Pamekasan	-7.21050	113.41180	5	
+Smas Pgri 1 Karangmalang	TEGUHJAJAR NO. 22 PLUMBUNGAN, Sragen	-7.42792	111.03439	5	
+Smas Kalam Kudus	Surabaya	-7.27420	112.70039	5	
+Smas Al Aziz	JL.PP.SUMBER GEDANG, Sampang	-7.03060	113.37469	5	
+Smas an Nur Bululawang	JL. RAYA BULULAWANG, Malang Kabupaten	-8.08371	112.63988	5	
+Smas as Syuja I Rambipuji	JL.KELAPA 7, Jember	-8.22180	113.59280	5	
+Smas Islam Assirojiyah	R. AHMAD NO. 1, Sampang	-7.11590	113.28529	5	
+Smas Shalahudin	Jalan J A Suprapto 3 10, Malang	-7.96653	112.63389	5	
+Smas Islam Wasilatul Huda	Jalan Raya Ngasem 231, Bojonegoro	-7.11420	111.70911	5	
+Smas Ma Arif Walisongo	Jalan Cempaka Putih 8, Pasuruan Kabupaten	-7.54840	112.70049	5	
+Smas Muhammadiyah 1 Pare	JL.MAYJEN MAS ISMAN NO.1, TULUNGREJO, Kediri Kabupaten	-7.77520	112.16830	5	
+Smas Surya Buana	Jalan Gajayana IV 631, Malang	-7.94470	112.60851	5	
+Smas Al Aziz Karang Penang	JL SUMBER GEDANG, Sampang	-7.03665	113.39748	5	
+Smas Al Hamidy	DUSUN NANGGER, Robatal	-6.96820	113.30431	5	
+Smas Diponegoro Tulungagung	Tulungagung	-8.06960	111.90160	5	
+Smas Taswirul Afkar Sarirejo	Lamongan	-7.14670	112.44370	5	
+Smas Islam Diponegoro Wagir	Jalan Raya Gondowangi 105, Malang	-8.01022	112.58398	5	
+Smas Majapahit 1 Trowulan	JL. SYEH JUMADIL KUBRO, Mojokerto Kabupaten	-7.57130	112.38149	5	
+Smas Toha Praktika	GILIGENTING, Sumenep	-7.18830	113.89970	5	
+Smas Muhammadiyah 3 Bancar	JL. DESA TERGAMBANG BANJARJO BANCAR	-6.80110	111.72440	5	
+Smas Bustanul Ulum Puger	JL.KH. ABDL YAQIN 1-5, Jember	-8.30520	113.46429	5	
+Smas Islam Banyuglugur	Jalan Raya Kalianget 153, Situbondo	-7.73830	113.66451	5	
+Smas Al - Muhajirin	Dusun Arnih Timur Gunung Rancak, Sampang	-7.00278	113.31453	5	
+Smas Terpadu Al Maarif	JAYA MAKMUR, Sampang	-7.19260	113.16479	5	
+SMAS Firdaus	Jembrana	-8.34870	114.56261	5	
+Smas Nusantara 2 Brondong	DS.BRENGKOK-BRONDONG, Lamongan	-6.89659	112.23863	5	
+Smas Az - Zain	Jl. Desa Jelgung, Sampang	-6.99990	113.27950	5	
+Smas Nurul Ulum	DESA KARANG MANGGIS, Pamekasan	-7.07090	113.44279	5	
+Smas Sunan Ampel	JL.PONPES DARUSSALAM, Jember	-7.06180	112.78719	5	m
+Smas Muhammadiyah 1 Sragen	Jl.Raya Sukowati KP108 Sine, Sragen	-7.40070	111.01730	5	
+Smas Islam Al Ikhlash Kasembon	Jalan Raya Pasir 87, Serang Kabupaten	-7.79480	112.33501	5	
+Smas Islam Nu Malo	DS. KEMIRI NO 100 KEMIRI MALO, Kedungadem	-7.29640	112.01649	5	
+SMAS Ma'arif Bangkalan	Bangkalan	-7.03082	112.74461	5	
+Smas Nurul Hidayah	JL.TOBAI TENGAH, Sokobana	-6.97170	113.36160	5	

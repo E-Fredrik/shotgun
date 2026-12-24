@@ -1,0 +1,200 @@
+SODUS - Soto Kudus Kedai Taman	Jl. Raya Taman Jl. Gayungsari Tim. No.7, Surabaya	-7.33793	112.72233	9	f
+Kedai Expo	Jalan Penanggungan 33, Kediri	-7.81654	111.99982	9	c
+Kedai Kopi Omah kayu	Jl. Bend. Sigura Gura Bar. IV No.17, Malang Kota	-7.95535	112.60764	9	c
+Kedai Aqiqah Malang K-Qiqu	Jl. Dali Utara No.1, RT.3/RW.8, Malang Kota	-7.98942	112.61551	9	f
+KEDAI D-5	Jalan Lumajang - Jember, Jombang, Kecamatan Jombang, Kabupaten Jember	-8.25850	113.34306	9	f
+Kedai Kopicho	Jl. Raya Panjerejo - Rejotangan No.3000, Tulungagung	-8.13146	112.05362	9	c
+Kedai Munyik	Jl. MH.Tamrin No.131, Banyuwangi	-8.20359	114.36590	9	f
+Kedai Kosim	Jl. Kyai Haji Wahid Hasyim No.62, Tulungagung	-8.06525	111.89758	9	c
+Kedai clean coffe matic	Jl karangrejo, Pasuruan	-7.73980	112.70679	9	c
+Kedai Haji Umar	Gg. 3 No.3, Jember	-8.17822	113.68628	9	f
+Kedai kopi ABUD	Gresik	-7.03919	112.53413	9	c
+Kedai O	Jl. Trunojoyo No.69, Batu	-7.86495	112.50227	9	c
+Kedai Masmus	Jl lingkar Utara dukuh langgen, RT.10/RW.02, Pati	-6.70147	111.12308	9	c
+Kedai Melotot Pangkalan	Jl. Raya Pasuruan No.155	-7.77061	112.74682	9	f
+Akong Kedai	Jl. Gladiol No.9A, Malang	-7.94892	112.62949	9	f
+Banaran Kedai Coklat	Jl. Hayam Wuruk Gg. Banaran II No.50, RT.03/RW.22, Grobogan	-7.09092	110.91874	9	f
+Kedai Rembukan	Dsn. Tambakberas Barat Ds. Tambakrejo Kec/Kab. Jombang	-7.54132	112.26595	9	c
+Kedai Kongkow	Kedai Kongkow Jl. Pemuda no. 73 Rt 4 / Rw 4 Kabupaten Remban	-6.71769	111.34604	9	c
+Kedai Aa Jus & Capcin	Jl. Raya Kalirungkut No.120a, Surabaya	-7.32469	112.76913	9	f
+Kedai Perko	Jl. Pemuda No.333, Pati	-6.75311	111.04927	9	c
+Kedai Rhythm	Jl. Ngagel Jaya Utara No.50, Surabaya	-7.28925	112.75665	9	c
+Kedai Steak and Chicken	Jl. Barat No.Kelurahan, Magetan	-7.59685	111.43594	9	f
+Kedai HK	Jl. Trunojoyo No.5A, Sumenep	-7.02146	113.85706	9	f
+Kedai Kopi Pete Malang	Jl. JoyoAgung Kav. 5 "KOPI PETE" Tlogomas, Malang	-7.93748	112.58560	9	c
+Kedai 59	Jl. S. Supriadi No.59b, Malang Kota	-7.99204	112.62115	9	c
+Kedai Rafady	Jl. Rungkut Mapan Utara, Blok BA No.1, Surabaya	-7.33166	112.77473	9	f
+Kedai Mie Ayam Mbulet & Bakso Kotak	Jl. Makam Dalem Manyar, Gresik	-7.12437	112.60059	9	f
+Kedai Pojok Pitu	Jl. Karangan No.238 A2, Surabaya	-7.29811	112.72163	9	f
+Kedai Kopi Kalimetro	Jl. Joyosuko Metro No.42, Malang Kota	-7.94943	112.60226	9	c
+Kedai Sentosa Blitar	Jl. Mastrip, Blitar	-8.06193	112.33502	9	c
+Kedai Serba Sambal SS	Jl. Raya Purwodadi - Pati	-6.89234	110.98689	9	f
+Kedai Latar 2.0	Jalan D I Panjaitan 93, Lumajang	-8.13520	113.21426	9	c
+Kedai Kopi Papringan	Jl. Urip Sumoharjo No.58, Kediri Kota	-7.82989	112.00957	9	c
+Kedai Kopi Bengkel	Jl. Raya Sengkaling No.10, Malang Kabupaten	-7.91977	112.59340	9	c
+Kedai Pakcik Abin Sulfat	Ruko Sulfat Corner Kav. 10, Jalan Raya Sulfat, Purwantoro, Malang	-7.96087	112.65123	9	f
+Jamu and STMJ Kedai Rimpang	Jl. Seludang No.37, Sumenep	-7.01326	113.86327	9	c
+Kedai Pempek Salisah	Jl. Resosentono, Blitar	-8.12859	112.17104	9	f
+Kedai Sor Sawo	Jl. Pramuka No.1, Ponorogo	-7.86427	111.47545	9	c
+Kedai Cangkir Noroyono	Jln Jend Sutoyo Jl. Siswomiharjo No.62, Grobogan	-7.08710	110.91569	9	f
+Kedai Tabularasa	Jl. Mastrip No.71, Jember	-8.16409	113.72421	9	
+Kedai Kopi MSP	Jl. Raya Karangan, RT.27/RW.08, Trenggalek	-8.09197	111.65746	9	c
+Kedai Kelapa	Trenggalek	-8.04920	111.71358	9	c
+Kedai Alamie	pasar dusun sidorejo No.73 - 75, Jl. Raya Campurejo No.69, Gresik	-6.90381	112.48973	9	f
+Kedaibilitas	Jl. Sampoerna No.17, Surabaya	-7.23141	112.73371	9	c
+Kedai Pakcik Abin	Jl. Ters. Kendalsari No.01, Malang Kota	-7.94458	112.62791	9	f
+Kedai Sinyo	Jalan Tegal Rejo, Sragen	-7.46763	110.93433	9	f
+Kedai BRONSON	Jl. Cengkeh No.20a, Malang Kota	-7.94677	112.62349	9	c
+Kedai 7WATT	Jl. Gajah Magersari No.36, Sidoarjo	-7.44748	112.71267	9	c
+Kedai Tahu Petis	Jalan Raya, Banyuwangi	-8.49312	114.31042	9	c
+Kedaibifas	JL. Raden Prajitno No. 291, Jl. Raden Prayitno No.295, RT.05, Malang Kabupaten	-8.14110	112.58407	9	c
+Kedai Kopi Sabin	Jl. Meri Timur, RT.1/RW.2, Mojokerto	-7.47737	112.44721	9	c
+Kedai Aroma Kopi	Jalan HOS Cokroaminoto 3, Trenggalek	-8.05085	111.70964	9	c
+Kedai Kopi Nikmat	Jalan Dr. Wahidin S.H. 85, Gresik	-7.16430	112.63516	9	c
+Kedai Abanakota	Jl. Letjen Di. Panjaitan No.114, Banyuwangi	-8.21015	114.37953	9	f
+Kedai Mii Land	RT.1/RW.3 Dsn.Sembak Grogol, Kediri Kabupaten	-7.75283	111.95939	9	f
+Kedai Kawan Lama	Jl. Veteran No.9B, Kediri Kota	-7.81153	111.99605	9	f
+Kedai Pak Ipong	Lingkungan 10, Jl. Adil, RT.01/RW.02, Tulungagung	-8.10239	112.01178	9	f
+Kedai Rajasa	Jl. Rajasanegara No.108, Mojokerto Kabupaten	-7.49684	112.43927	9	c
+Kedai Yudhastira	Jombang	-7.44102	112.30672	9	f
+Kedai 27	Jalan Mampang perapatan 24, Surabaya	-7.26521	112.74955	9	c
+Kedai Mie Ayam SorPelem Khas Wonogiri	Jl. Tinalan Gg. III No.10, Kediri Kota	-7.82870	112.03062	9	f
+Kedai Camilan	Jl. Wukir No.143, RT.03/RW.05, Batu	-7.88870	112.56110	9	f
+Jamu dan STMJ Kedai Rimpang	Jl. K. H. Hasyim As'yari, Sampang	-7.19440	113.25091	9	c
+Oke Kedai Kopi	Jl. Pattimura No.102, Kediri Kota	-7.82151	112.01550	9	c
+Kedai Watu Wangi	Dusun Gadungan, Girimulyo kec. Ngargoyoso, Karanganyar	-7.59536	111.15675	9	f
+Kedai Cadivus	Jl. Totok Kerot, Kediri Kabupaten	-7.72519	112.12176	9	c
+Kedai Kopi Taman Ayu Nganteb	Pantai Taman Ayu Nganteb Malang Selatan	-8.40757	112.57494	9	c
+kedaiteraskulo	Jalan Raya Penarukan 12 67, Malang	-8.12339	112.59033	9	c
+Kedai Kopi dan Makan Jingkrak	Jl. Rogonoto No.199, Malang Kabupaten	-7.89568	112.67987	9	f
+Kedai Mie Suyoto	Jalan Letjen Sutoyo 41A, Malang	-7.96062	112.63663	9	f
+Kedai terminalbambu kraksaan	jln raya sumberlele, Probolinggo	-7.75291	113.44517	9	c
+Kedai Mbak Bro	no Jl. Anggrek No.12, Sidoarjo	-7.37589	112.63614	9	f
+Kedai Tanpiwo	Jl. Raya Kalibaru No.4, Banyuwangi	-8.30050	114.02592	9	c
+De'Balkon Kedai Kopi Gym & Cafe	Jl. Kedok Ombo GG Kali Sombo/Tugu Abang No.70, RT.06/RW.01, Pasuruan	-7.68792	112.64100	9	c
+Kedai Mbak Selfi	Gg. Gusdur No.10, Malang Kabupaten	-7.99665	112.72408	9	f
+Kedai Pring SEMAR	Jl. Nganjuk-Gondang No.RT. 02, RT.02/RW.1	-7.57902	111.90826	9	c
+Kedai Mie Mertua Jl Kaliurang Jember	Jl. Kaliurang No.160, Jember	-8.16390	113.72915	9	f
+Kedai Dapur Ibu	RT.002/RW.003, Lumpur, Bumirejo, Kec. Margorejo, Kabupaten P	-6.75195	111.02538	9	f
+Bakso Lawang - Kedai Malakha	Jalan Kombespol M Duryat No 52, Sidoarjo	-7.45161	112.72036	9	f
+Kedai Mie Laksa K-Tong	Jl. Kertajaya No.97A, Surabaya	-7.27812	112.75667	9	f
+Kedai Bubuk Karanglo	Jl. Raya Perusahaan No.18, Malang Kabupaten	-7.91034	112.63361	9	f
+Kedai Mie Mertua	Jl. Sunan Giri No.19, Jember	-8.18071	113.68964	9	f
+Kedai Ayam Par	Jl. Joyo Tamansari No.15-49, Malang Kota	-7.94239	112.59713	9	f
+Kedai Rawit Solo	Palur Plaza, Jl. Raya Sragen - Solo Jl. Banaran, Karanganyar	-7.56760	110.87399	9	f
+Kedai Kopi 32	Jl. Srikana No.32, Surabaya	-7.27423	112.75845	9	c
+Kedai Jamur Bu Indah	Desa Bibrik Jalan Semendung RT. 10 RW. 04 Jiwan, Madiun	-7.57233	111.49432	9	f
+Kedai Es Teller Duren Menganti	Jl. Kecepek, Gresik	-7.26669	112.56865	9	f
+Kedai Susu Murni	Jl. Kabupaten No.96, Pamekasan	-7.15769	113.47433	9	c
+Kedai Astaghfirullah Hot	Lemahbang Kel., Sukorejo, Pasuruan, Indonesia	-7.70217	112.71190	9	c
+Kedai ndeso	jalan raya pakel, Banyuwangi	-8.28370	114.28989	9	c
+Kedai Jujugan	Jl. Sriwijaya No.30, Surabaya	-7.27960	112.74201	9	f
+Kedai Merak	Jl. Raya Mulyosari No.392, Surabaya	-7.27299	112.79728	9	f
+Kedai Kopin	Jl. Lawu, Karanganyar	-7.64926	111.10502	9	c
+Kedai Mungil D'Pos	Jl. Raya Kepohbaru, RT.04/RW.02, Bojonegoro	-7.22643	112.08907	9	c
+Kedai Tawon Teloe	Jl. Raya Pandugo No.204, Surabaya	-7.31916	112.79720	9	c
+Kedai Lahan Tiens Coffee	Jalan Mayjend Sungkono, Klangonan, Gresik	-7.16917	112.61666	9	c
+Kedai Chuphachip	Jl. Gajah Mada, RT.02/RW.08, Blora	-7.13803	111.59319	9	c
+Kedai & Mini Bar Fresh Story	Jalan Sumbersari Kel/Desa Sukosari Kec. Jogoroto Kab. Jomban	-7.57342	112.29604	9	c
+Kedai Ketan Kediri	Jalan Pahlawan Kusuma Bangsa, Ruko Stadion Brawijaya. Banjar, Kediri Kota	-7.81794	112.02824	9	c
+Kedai Kopi Kei Za	Jl. Raya Kemantren No.2, RW.2, Sidoarjo	-7.46986	112.64944	9	c
+Kedai Nyeruput Coffee	Jl. Bhayangkara No.10, Banyuwangi	-8.48375	114.14047	9	c
+Kedai Makan Salesa	Jalan Dusun Singgihan, RT.11/RW.03, Trenggalek	-8.31068	111.57395	9	f
+Kedai Lima Waktu	Jl. Mulyorejo No.156, Surabaya	-7.26331	112.78399	9	c
+Kedai Sari Nikmat	Jl. Arowana Lingkungan, Jember	-8.15816	113.67829	9	f
+Kedai Hamidah	Jl. Tapen - Kabuh, Jombang	-7.39895	112.21970	9	c
+Kedai Kopi Mama	bendo ponggok, Blitar	-8.08244	112.11804	9	c
+Kedai Leluhur	Jl. Raya Bululawang, Bululawang, Jalan Sidodadi No.7, Malang Kabupaten	-8.07325	112.64124	9	f
+Kedai Kopi Nusantara Pandan Arum	Jl. Raya Tirtowening Pacet No.1, Mojokerto Kabupaten	-7.60754	112.53339	9	c
+Kedai Kampung 18	Jl. Kedung Sumur, Banyuwangi	-8.50395	114.33782	9	c
+Kedai Tonsuki	Jl. Pesanggrahan, Situbondo	-7.74531	113.69640	9	c
+Kedai Nyoesoe	Jl. Patimura No.67, Bojonegoro	-7.16308	111.87154	9	c
+Kedai HARRU	Jalan Gajah Mada 146, Sidoarjo	-7.45784	112.71740	9	f
+Kedai Pok Ami Ami	Jl. Jaksa Agung Suprapto No.1, Malang Kota	-7.97386	112.62981	9	c
+Kedai STMJ	Jl. Ploso Baru No.20, Surabaya	-7.25741	112.77193	9	c
+Kedai Pempek Ladas	Jalan Raya Rolak Songo, RT.01/RW.02, Mojokerto Kabupaten	-7.44750	112.46004	9	f
+Kedai LenQuas	Jl. Karimata, Jember	-8.17577	113.71785	9	f
+Kedai Kopi 96	Jl. Wonocolo Pabrik Kulit No.96, Surabaya	-7.31895	112.73830	9	c
+Kedai Kopi Lirang	dusun belahan rt. 01 rw. 02 desa brayung kec. puri, Mojokerto	-7.53651	112.43581	9	c
+Kedai 58 Kitchen and Coffee	Jl. DR. Wahidin Sudirohusodo No.58, Tuban	-6.89789	112.04227	9	c
+Kedai Kayu Bakar	Jalan Jagir Wonokromo 290, Surabaya	-7.30507	112.75618	9	f
+Kedai Nong	Jalan Semeru 07, Jember	-8.17640	113.72417	9	c
+Kedai Sorwit	Jl. Banyu Urip No.111, RT.004/RW.03, Surabaya	-7.27097	112.72202	9	c
+Kedai Bali Ungu	Jl. Raya Pantai Prigi-Margomulyo, Trenggalek	-8.27630	111.71584	9	c
+Kedai Sukaria	Jl. Indrakila No.8, Surabaya	-7.26092	112.75533	9	c
+Kedai 27 Grand Flower	Ruko Grand Flower, Jalan Pasar Kembang No.4-6 Blok B-4, Kupa, Surabaya	-7.26951	112.72861	9	c
+Kedai Kopi SanJung (SJ)	Jl. Ki Mangun Sarkoro Gg. 5 No.25, Tulungagung	-8.08170	111.90319	9	f
+Kedai Wak Edoy	Jalan Coklat 5, Malang	-7.94534	112.62039	9	f
+Kedai 27	Jalan Rungkut Madya 117, Surabaya	-7.33139	112.78017	9	c
+Kedai Kopi RENES	Jalan Ploso Baru 57, Surabaya	-7.25627	112.76949	9	c
+Kedai Rama Shinta	Jl. Gubernur Suryo No.27, Gresik	-7.15084	112.64746	9	c
+kedai ngelaras coffee	belakang gor pujasera roromendhut, Jl. Kol. Sunandar, Pati	-6.74922	111.02803	9	c
+Kedai Galnis	Jalan Rembang Selatan 101, Surabaya	-7.24175	112.71931	9	f
+Kedai Kopi Dirin's	Jalan Pondok Jati BF/2, Sidoarjo	-7.43985	112.70359	9	c
+Kedai Kopi Vintage Point	Jl. Agus Salim No.20, Batu	-7.87206	112.52753	9	c
+Kedai Pandawa	Sumberjaya, Banyuwangi	-8.43958	114.17626	9	f
+Kedai Tjakalang	Jl. Cakalang, Malang Kota	-7.92798	112.64050	9	c
+Kedai Laron	Jl. Raya Punten No.6, Batu	-7.83938	112.52772	9	c
+Kedai OmahMami46 Tidar	Jl. Ratah Tiga Jl. Raya Tidar No.46, Malang Kota	-7.96300	112.60104	9	c
+kedai satu tujuh	Jl. Sumber Kembar No.17, Malang Kabupaten	-7.84803	112.70212	9	f
+Kedai Kopi Kencono Ungu	Jl. Kedungmaling 2, RT.011/RW.005, Mojokerto Kabupaten	-7.52239	112.41307	9	c
+Kedai Kita Gondang	Dusun Kedungpen RT. 2, RW.1, Mojokerto Kabupaten	-7.61825	112.49187	9	c
+Kedai Kopi Manalagi	Jl. Raya Nongkojajar No.36, Pasuruan	-7.80297	112.73513	9	c
+One Stop Service Carwash & Kedai	Jalan Teratai 27, Jember	-8.16602	113.68114	9	
+Kedai Kopi Simple	Embong Sawo Samping Kelurahan, Surabaya	-7.26715	112.74542	9	c
+Kedai Rupa Duta	Jl. Pekalongan No.15, Malang Kota	-7.96283	112.62213	9	c
+Kedai Kebonan	Jl. Ngadisimo 1 No.95, Kediri	-7.81529	112.02396	9	c
+Kedai Pinarak Bakso Tomyum and Aneka Sapi	Jl. Petinggi No.2, Batu	-7.87399	112.52919	9	c
+Kedai Monggo Mampir	Jl. Krajan nomer No.6, RT.1/RW.5, Tuban	-6.92131	112.14949	9	c
+Kedai Kopikamu	Jalan Sunan Kalijaga 32, Tuban	-6.89334	112.04581	9	c
+Kedai Kubu Bamboe	Jl. Rajawali, Jembrana	-8.35041	114.62728	9	c
+Kedai Kopi Toejoe Toejoe	Jalan Pelem II 14, Wonogiri	-7.81737	110.92496	9	c
+Kedai Ice Cream RAYYA	Jl. Raya Sumberayu, Banyuwangi	-8.44180	114.31635	9	c
+Kedai Nyekapi	Jalan Dewi Sri No. 01, Payaman - Durenan (Depan Warung Bu Su, Trenggalek	-8.09626	111.82054	9	c
+Kedai Messcafe	Mamamia's Pizza, Jalan Pemuda 11, Blora	-7.13261	111.60478	9	c
+Jamu Madura STMJ Kedai Rimpang	Jl. Jokotole No.177a, Pamekasan	-7.16242	113.49777	9	c
+Kedai Ketan Bromo dan STMJ	Jl. Raya Panglima Sudirman, Probolinggo	-7.72955	113.10336	9	
+Kedai Pak Pri	Jl. Kav. Bumi Sedati, Sidoarjo	-7.39833	112.76334	9	f
+Kedai Ciamso	Taman Apsari St No.25 a, Surabaya	-7.26517	112.74261	9	c
+kedaiRubath	Jl. Raya Tlogomas No.49, Malang	-7.93066	112.60284	9	c
+Kedai Makan Restu Ibu	Jalan Raya Ketapang, Sampang	-6.89586	113.27029	9	f
+Kedai Mie Nyonyor Tanggul	Jl. Nangka, Jember	-8.16717	113.45307	9	f
+Kedai Athaya Kediri	Jalan Erlangga Paron Kab. Kediri, Kediri Kabupaten	-7.81504	112.05779	9	c
+Kedai Susu Segar Pak No	Jl. Pacet No.33, Mojokerto Kabupaten	-7.66491	112.53831	9	c
+Kedai Bebek Mbegor	Jalan Karimata 55, Jember	-8.17598	113.71764	9	f
+kedai Kopi Pinus	Komplek Villa The Kusuma Piinus, Jl. Abdul Gani Atas, Batu	-7.88446	112.51206	9	c
+Kedai Bang Mus	Jl. Mawar No.65, Banyuwangi	-8.20578	114.35363	9	f
+Kedai Big Bike Motor Sports	Jalan Dawuhan Lor Blok B4, Lumajang	-8.10028	113.20908	9	
+Kedai Ichiee Suki & Dimsum	Jalan Mendut 67, Banyuwangi	-8.22201	114.36532	9	f
+Kedai Pelangi Sutojayan	Jl. Urip Sumoharjo Gg. IV, Pasuruan	-7.65919	112.89015	9	f
+Kedai Lebah Madu	A. Yani Beran, Ngawi	-7.42167	111.44132	9	f
+Kedai Si Mbok	Lippo Plaza, Jl. Jati Raya No.1, Sidoarjo	-7.44600	112.69832	9	f
+IKJ Ini Kedai Jus Kuliner Tulungagung	Jl. Teuku Umar No.43, RT.03/RW.01, Tulungagung	-8.06516	111.89835	9	f
+Kedai Duta-Qu	Jl. Ronggowarsito No.42B, Ngawi	-7.39909	111.44382	9	c
+Kedai Poci	Jl. Arjuna VII, Wonogiri	-7.79930	110.91708	9	f
+Kedai Mr. Ijo Sugio	Jl. Raya Sugio - Lamongan Depan SMA Muhammadiyah No.10	-7.16185	112.27831	9	c
+Kedai Cangkruk 24	Jl. Jendral Sudirman No.186, Blora	-6.97136	111.42798	9	c
+Kedai Kamelia	Jl. Parijatah Wetan Dusun Sumberwangi, RT.03 Rw18, Banyuwangi	-8.37075	114.25992	9	c
+Kedai Conel UNS	No Jl. Kartika No.8, Surakarta	-7.55184	110.86315	9	f
+Kedai korea	Jalan Cokroaminoto, Madiun	-7.63925	111.51965	9	f
+KEDAI Garasi	Jalan Pintu Gerbang 02, Pamekasan	-7.15465	113.47440	9	c
+Kedai Teras Lumajang	Jl. Salak - Kepuharjo, Lumajang, Jatim	-8.11194	113.22944	9	f
+Kedai Teras Kopi	Jl. Kapten Jama'ari, Lumajang	-8.20132	113.16993	9	c
+Kedai Kalea	Jalan 𝚁𝚎𝚌𝚘𝚋𝚊𝚛𝚘𝚗𝚐,𝚂𝚞𝚖𝚋𝚎𝚛𝚓𝚘 𝙺𝚞𝚕𝚘𝚗,𝙽𝚐𝚞𝚗𝚞𝚝, Tulungagung	-8.10714	112.01283	9	f
+Kedai AnDara	Jl. Ikan Piranha, Malang Kota	-7.93618	112.64258	9	c
+Kedai Hao Tjuan	Jl. Diponegoro No.97, Batu	-7.87448	112.53030	9	f
+Kedai Loksa (Loka Sentosa)	Jl. Bromo No.47, Malang Kota	-7.97310	112.62738	9	f
+Kedai Riverside	Jl. Raya Sumobito, Jombang	-7.55949	112.34106	9	c
+Kedai Kadin	Jl. Ahmad Yani Jl. Banurejo No.64, Malang Kabupaten	-8.12959	112.57006	9	f
+Kedai Remboeg Pawon	Jalan Terusan Sulfat 19, Malang Kota	-7.96395	112.65635	9	c
+Kedai Brothers	Jl. Pendidikan, RT.02 RW02, Gresik	-6.91748	112.55442	9	f
+Kedai Pizza Ajwah Lumajang	Jalan Veteran 36, Lumajang	-8.11953	113.22598	9	f
+Ronggolawe Kedai	Jalan Dukuh Menanggal V 1, Surabaya	-7.34224	112.72271	9	f
+Kedai Stmj 51	Jl.PB. Sudirman,Tanggul kulon (Timur Pom Bensin Tanggul), Jember	-8.16321	113.44402	9	f
+Kedai Konco Ngopi	Jl. Watu Ulo No.63, Jember	-8.35519	113.60396	9	c
+"Kedai "Kampoengan" Pandan Lor"	Jalan Kamboja, Kediri Kabupaten	-7.73357	112.21199	9	f
+Kedai Nasi Rawit	Perumahan Wisma Jl. Pandugo Baru XX No.8, Surabaya	-7.31857	112.78848	9	
+Kedai Kopi Sendaren	Jl. Tantular No.26, Blitar	-8.17162	112.21685	9	c
+Kedai Kopilogue	Jalan Antariksa 70, Surakarta	-7.55594	110.86082	9	c
+Kedai Kopi Gong	Jl. Brawijaya, Banyuwangi	-8.47380	114.22339	9	f
+Kedai Judes	Jl. Dr. Cipto No.109, Bojonegoro	-7.15701	111.88647	9	f

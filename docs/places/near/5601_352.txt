@@ -1,0 +1,15 @@
+MAN 2 Tuban	Jl. Raya Beron No.728, Tuban	-7.04981	112.02265	9	
+Warung Mojosari	Jalan Raya Beron RT.01 RW.02, Tuban	-7.05032	112.02203	9	f
+Akuntansi Smkn Rengel	Jl. Kalisat No.5, Tuban	-7.05394	112.03367	9	
+MIN 2 Tuban	Jl. Pd. Beron No.696, Tuban	-7.05190	112.02428	9	
+Ra Al-Birru Beron	Jalan Pondok Beron 696, Tuban	-7.05157	112.02473	8	
+Bengkel TBSM SMK Negeri Rengel	Jl. Kalisat, Tuban	-7.05341	112.03325	8	
+Bakso dan mie ayam Jonegoro	Jl. Raya Beron No.123, Tuban	-7.05016	112.02570	7	f
+Danau Beron	Tuban	-7.05223	112.02251	7	
+Mobil 86	Jl. Ta'isa Beron, Tuban	-7.05295	112.02762	5	
+Skala Adidaya	Tuban	-7.05879	112.03766	4	
+Pondok Pesantren Al-Falah	Tuban	-7.05758	112.03766	4	
+Masjid At Taqwa	Jl. Pd. Beron No.696, Tuban	-7.05157	112.02416	4	m
+Toko Kain dan Konveksi Makrifah Unnis	Tuban	-7.05011	112.02429	4	
+PT Cahaya mulia	Komplek masjid Al ilyas desa punggulrejo kec. Rengel, Tuban	-7.05858	112.03772	3	f
+Warung Lesehan	Jl. Raya Beron, Tuban	-7.05015	112.02407	3	f

@@ -1,0 +1,43 @@
+MAN 10 Jombang	Jalan Raya Utama 57, Jombang	-7.58502	112.12231	9	
+TK Daarut Taqwa	jln.masjid no.109A kayen bandarkedungmulyo, Jombang	-7.58903	112.13705	9	
+Warkopkayen	Jl. Raya Kayen 10, Kayen, Kec. Bandarkedungmulyo, Kabupaten 	-7.58773	112.13570	9	c
+Masjid islamic center moeldoko (JOMBANG)	Jombang	-7.58508	112.13968	9	m
+SPBU mbrakan kertosono	jl.raya kertosono, Jombang	-7.59067	112.13190	9	
+SMAN Bandarkedungmulyo	Jalan Raya Bandarkedungmulyo, Jombang	-7.58930	112.13161	9	
+Indomaret Kayen	Jl. Panglima Sudirman, Jombang	-7.58827	112.13543	9	s
+Warkop Nusantara Bahagia	Jl. Panglima Sudirman Jl. Nasional 1, RW.1, Jombang	-7.58834	112.13529	8	c
+Omah Fashion	Ruko Pasar Manisrenggo RT. 1 RW. 1 Manisrenggo, Jombang	-7.59077	112.12950	8	
+Warung Makan Ibu Sundari	Jalan Raya Kayen, Jombang	-7.58890	112.13454	8	f
+Masjid Daarut Taqwa (Jombang)	Jl. Raya Kayen No.10, Jombang	-7.58862	112.13522	8	m
+Rumah Makan Pecel Lele Salsabila	Jl. Raya Kayen No.16, Jombang	-7.59146	112.12883	8	f
+Warung Bu Nita	Jl. Panglima Sudirman, Jombang	-7.59058	112.13048	7	f
+Warung Pecel Lele H Fadil	Jalan Raya Jombang-Kertosono	-7.59220	112.12766	7	f
+Yayasan Darussalam Almusthofa	Dsn. Tegalsari Ds. Kayen Kec. Bandarkedungmulyo Kab. Jombang, Kecamatan Bandarkedungmulyo	-7.58943	112.13795	7	
+Sd Negeri Kayen Kec. Bandarkedungmulyo	Ds. Kayen, Kecamatan Bandarkedungmulyo	-7.58541	112.13946	7	
+Warung Nasi Mak Yem	dsn. manisrenggo, ds. gondangmanis, Kecamatan Bandarkedungmulyo	-7.59173	112.12894	7	f
+Bengkel AC MOBIL Jombang	Jl. Raya Kayen ( Pertigaan pintu masuk tol Kayen ) Perak Jom	-7.59352	112.12347	7	
+Depot Putri Pertama	Jl. Panglima Sudirman, RT.2/RW.9, Jombang	-7.59241	112.12733	7	f
+Pom Bensin Bandar Kedung Mul	Pom Bensin Bandar Kedung Mulyo, Jombang	-7.59032	112.13186	7	c
+Masjid Ampiran	Alun - Alun Jombang	-7.58843	112.13532	6	m
+Pecel Lele Pertama H. Fadlil	Jl. Panglima Sudirman, RT.2/RW.9, Jombang	-7.59218	112.12769	6	f
+TK Dharmawanita Bandar KDM	Jombang	-7.59437	112.12256	6	
+Cahaya Permai Residence	Karang Dagangan, Jombang	-7.59022	112.12186	6	
+MIN 3 Jombang	Jombang	-7.59143	112.12901	6	
+Perbatasan Kediri - Jombang	Gudo, Jombang	-7.58901	112.13931	5	
+AHE Bandar Kedungmulyo	dusun kedung gabus desa bandar kedungmulyo kecamatan bandar , Jombang	-7.59437	112.12256	5	
+Lesehan PW Tengah Sawah	Jombang	-7.59078	112.13728	5	f
+Masjid Baitur Rohim	Kandangan Gondang Manis, Bandar Kedung Mulyo, Gondang Manis, Jombang	-7.59536	112.12035	5	m
+Balai Desa Kayen	Jombang	-7.58569	112.13758	5	
+Brak'an Kertosono	Kertosono, Jombang	-7.59319	112.12547	5	
+Rental Mainan & Perlengkapan Bayi Tweety	masuk 200 m rumah pojokan, Dusun Semelo RT 002 RW 002 Desa K, Jombang	-7.58223	112.13956	5	
+Wedding Service " WISMA RHEZA "	Jombang	-7.59437	112.12256	4	
+Warung Pecel Lele Lumayan	Jl. Raya Bandar Kedungmulyo, Jombang	-7.59301	112.12550	4	f
+SPBU Pertamina	Jl. Raya Bandar Kedung, Jombang	-7.59048	112.13187	4	g
+Masjid Al Muhtadin	Jayan, Bandang Kedung Mulyo, Kalipuri, Bandar Kedung Mulyo, Jombang	-7.59500	112.12048	4	m
+SMA Negeri 1 Bandarkedungmulyo	Ds Gondang Manis, Jombang	-7.58515	112.12813	4	
+Dapur Nyonyo	Jombang	-7.58666	112.13543	4	c
+Masjid As Shuhada	Jalan Raya Kayen, Bandang Kedung Mulyo, Gondang Manis, Jombang	-7.59049	112.13123	3	m
+SD Negeri Gondangmanis 02	Jombang	-7.58404	112.13335	3	
+Andy Cell	Jombang	-7.58794	112.13681	3	f
+Pecel Lele Putri Pertama	Jalan Raya Kayen, Jombang	-7.59250	112.12737	3	f
+Hasan Electro Servis Kulkas dan TV	Jombang	-7.58517	112.13085	3	f

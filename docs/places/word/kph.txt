@@ -1,0 +1,28 @@
+Kantor Perhutani KPH Jember	Jl. Letjen S.Parman No.4, Jember	-8.18234	113.71537	9	
+Perum Perhutani KPH Kediri	Jl. Hasanudin No.27, Kediri Kota	-7.81202	112.01785	9	
+Perum Perhutani KPH Mojokerto	Jl. HOS. Cokro Aminoto No.31, Mojokerto	-7.46818	112.43787	9	
+Perum Perhutani KPH Bojonegoro	Jl. Imam Bonjol No.4, Bojonegoro	-7.14821	111.88074	9	
+Perhutani Kph Banyuwangi Selatan	Jalan Jaksa Agung Suprapto 34, Banyuwangi	-8.21576	114.36836	8	
+Komando Polisi Hutan Mobil KPH Ngawi	Jl. Yos Sudarso No.6, Ngawi	-7.40710	111.44374	8	
+Perhutani KPH Banyuwangi Barat	Jalan Jaksa Agung Suprapto 34, Banyuwangi	-8.21599	114.36745	8	
+Perhutani KPH Kediri	Jalan Hasanuddin 27, Kediri Kota	-7.81192	112.01785	8	
+Kantor Perum Perhutani KPH Padangan	Jalan Diponegoro 83, Bojonegoro	-7.15612	111.61488	8	
+Kantor Perum Perhutani KPH Padangan	Jl. Diponegoro 83, Padangan, Bojonegoro	-7.15902	111.62927	7	
+Perum Perhutani KPH Ngawi	Jalan Yos Sudarso No.10, Margomulyo, Padas, Ngawi	-7.40745	111.44426	7	
+Perhutani Kph Tuban	Jalan Gajah Mada 12, Tuban	-6.90331	112.05994	7	
+Perhutani KPH Parengan	Jalan Teuku Umar 2, Bojonegoro	-7.15203	111.89136	7	
+Perum Perhutani KPH Cepu	Jl. Sorogo No.7, Blora	-7.14079	111.60646	7	
+Kantor Perhutani KPH Madura	Jalan Jokotole 190, Pamekasan	-7.16217	113.49343	7	
+Ruang PSDH KPH Lawu Ds	Jl. Rimba Mulya No.5, Madiun Kota	-7.62659	111.52914	7	
+Perum Perhutani KPH Jombang	Jl. KH. Wahid Hasyim No.170, Jombang	-7.55175	112.23532	6	
+Wisata KPH Blora	Jalan Dr Sutomo 56, Blora	-6.96796	111.42191	6	
+Perhutani KPH Mantingan	perhutani kph mantingan di dekat, Jl. Diponegoro, Rembang	-6.70443	111.33981	6	
+TPK Kesamben KPH Blitar	National Rte 3, Blitar	-8.14609	112.36060	6	
+Perhutani KPH Madiun	Jl. Rimba Mulya No.6, Madiun Kota	-7.62700	111.52911	6	
+KPH Audio & Lighting Singosari	Jl. Raya Wonorejo, Dsn. Banyol Rt.16 Rw.06, Desa. Wonorejo, , Malang Kabupaten	-7.89960	112.73885	6	
+Perum Perhutani KPH Jatirogo	Jalan Raya Barat 17, Tuban	-6.88257	111.65430	5	
+TPK Perhutani KPH Saradan	Madiun	-7.54974	111.73473	5	
+Perum Perhutani KPH Nganjuk	Nganjuk	-7.60068	111.90307	5	
+Perumahan Dinas Karyawan Perhutani KPH Blora	Jl. Ahmad Yani, Blora	-6.96708	111.42362	5	
+Perum Perhutani KPH Banyuwangi Utara TPK Bajulmati	Jl. Raya Situbondo No.61, Banyuwangi	-7.93970	114.39082	5	
+Kantor Perum Perhutani KPH Randublatung	Jl. Cepu Blok. III No.28, Blora	-7.19113	111.39622	5	

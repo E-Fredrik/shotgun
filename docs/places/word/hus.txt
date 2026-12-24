@@ -1,0 +1,461 @@
+RS Wava Husada	Jl. Panglima Sudirman No.99A, Malang Kabupaten	-8.11639	112.57437	9	h
+RSIA Husada Bunda	Jl. Pahlawan Trip No.2, Malang Kota	-7.96832	112.62283	9	
+Rumah Sakit Adi Husada Kapasari	Jl. Kapasari No.97-101, Surabaya	-7.24271	112.75204	9	h
+RSUD Karsa Husada Batu	Jl. Ahmad Yani No.11-13, Batu	-7.87231	112.52344	9	h
+Citra Husada Hospital	Jl. Teratai No.22, Jember	-8.16678	113.68068	9	h
+RS Husada Utama	Jl. Prof. DR. Moestopo No.31-35, Surabaya	-7.26482	112.75613	9	
+Rumah Sakit Utama Husada	Jalan Mangga 81, Jember	-8.15440	113.71037	9	h
+RSIA Samudra Husada	Jl. Samudra No.30, Magetan	-7.65954	111.33555	9	
+RS Prima Husada Sukorejo	Raya Surabaya-Malang Km 54, Desa Lemahbang Kec. Sukorejo, Pasuruan	-7.71180	112.71426	9	h
+RSUD Husada Prima	Jl. Karang Tembok No.39, Surabaya	-7.22415	112.74651	9	h
+SMK Kesehatan Bina Husada Surabaya	Jl. Rangkah VII No.76, Surabaya	-7.24606	112.76657	9	
+RSIA Melati Husada	Kawi St No.32, Malang Kota	-7.97611	112.62136	9	h
+Bhina Bhakti Husada Hospital	Jl. Pemuda KM 4, Ngotet, Rembang	-6.73664	111.35686	9	h
+RSU Maguan Husada	Jalan Raya Giri Belah No.Km.6, Wonogiri	-8.07909	110.85410	9	h
+RSU Wajak Husada	Jl. Raya Kidangbang No.02, RT.016/RW.05, Malang Kabupaten	-8.09508	112.70780	9	h
+RSUD Daha Husada	Jl. Veteran No.48, Kediri Kota	-7.81102	111.99745	9	h
+RSIA IDAF Husada	Wisata Bukit Mas 7, Surabaya	-7.31248	112.66477	9	h
+Klinik Puspa Husada	Jl. Raya Penataran No.39, Blitar	-8.02504	112.21459	9	h
+Institut Teknologi dan Kesehatan Malang Widya Cipta Husada	Jalan Jenderal Sudirman, Malang Kabupaten	-8.11131	112.57627	9	
+Klinik Husada Mulia Klakah	Jalan Raya Mlawang Klakah, Lumajang	-7.98092	113.25024	9	h
+Kartika husada	Tempursari. Donomulyo Malang	-8.30191	112.43618	9	
+Pesantren Luhur Al Husna Surabaya	Jalan Jemur Andayani XII 42, Surabaya	-7.32943	112.73547	9	
+Husgendam	Batu	-7.89463	112.53421	9	c
+SLB Nur Husnina Kota Madiun	Jl. Sido Rukun, Madiun	-7.62162	111.50063	9	
+Pesantren Salafiyah Al Husni	Pondok Pesantren Salafiyah Al Husni, Dsn. Genuk RT.22/RW.07 , Kediri Kabupaten	-7.77379	112.10866	9	
+Rumah Sakit Umum Dr. Wahidin Sudiro Husodo Mojokerto	Surodinawan, Mojokerto	-7.49071	112.42007	9	h
+Griya Lansia Husnul Khatimah	Dusun Baran RT.03 RW.19, Malang Kabupaten	-8.08303	112.73161	9	
+Apotek Yoso Husodo	Jalan Ahmad Yani 63, Pacitan	-8.19643	111.09782	9	h
+Bakmi Husin	Ruko Bizhome Blok RL 6 No.18, Surabaya	-7.25948	112.80730	9	f
+Klinik Mitra Husada	Jln.raya Dempel,pangean,maduran, Lamongan	-7.00852	112.28091	9	
+Brawijaya AKBID Husada	Jl. Manisa No.18B, Malang Kota	-8.01349	112.64199	9	
+Husada Mulia Tunjung	jalan raya Tunjung kecamatan randuagung, Lumajang	-8.07130	113.32150	9	
+Aqiqah Abah Husein	Graha Pelita Asrikaton 24, Malang	-7.96435	112.68269	9	
+Kampus Akademi Keperawatan Giri Satria Husada	Jl Tentara Pelajar No.1, Wonogiri	-7.80612	110.91508	9	
+Laboratorium Klinik Mitra Husada	Jl. Pahlawan No.10 F, Mojokerto	-7.47682	112.43956	9	
+Kampus 2 STIKES Buana Husada	Jl. Gabah Sinawur No.9a, Ponorogo	-7.85639	111.47965	9	
+Pemandian Air Panas Tirta Husada	Jl. Raya Ngebel, Ponorogo	-7.81695	111.63565	9	
+UGD Griya Husada Lalung	Ngaliyan RT 05 RW 01 Lalung Karanganyar, Sukoharjo	-7.61500	110.94760	9	h
+Al Husaini	Batu Korogan Barat, Bangkalan	-6.93342	113.02129	9	
+Pondok Pesantren Al Husaini		-6.93579	113.02296	9	
+Klinik Perdana Husada Utama	Jalan Manukan Krajan 32P/1, Surabaya	-7.25975	112.66966	9	h
+Klinik Perdana Husada Utama	Jalan Manukan Krajan 32P/1, Surabaya	-7.25990	112.67079	9	h
+PT Mulya Husada Jaya - Hospital & General Supplier	Jl. Raya Kendangsari No.10, Surabaya	-7.32819	112.74493	9	
+Sarila Husada Hospital	Jl. Veteran No.41-43, Sragen	-7.43556	111.02408	9	h
+SMK Wiyata Husada	Jl. Kenanga No.300, Batu	-7.83900	112.53071	9	
+Apotek Giri Husada	Jl. Pemuda I No.6, Wonogiri	-7.81392	110.92461	9	h
+Asrama Putri STIKES Widyagama Husada	Jl. Taman Borobudur Indah, Malang	-7.93821	112.63265	9	
+Klinik Panca Husada Satata	Jl. Majapahit, Blitar Kabupaten	-7.97461	111.99059	9	
+Saka bakti husada puskesmas walikukun	jl.raya walikukun ngrambe, Ngawi	-7.37630	111.23401	9	
+STIKes Adi Husada	Jl. Kapasari No.95, Surabaya	-7.24305	112.75172	9	
+Rumah Sakit Baladika Husada	Jalan PB Sudirman 45, Jember	-8.16410	113.70656	9	h
+RS Wava Husada Kesamben	JL. Kesamben-Jugo.1, Blitar	-8.14885	112.36604	9	h
+Husada Mart	Jl. Hos Cokroaminoto, Probolinggo	-7.76722	113.21350	9	s
+Sekolah Tinggi Ilmu Kesehatan Griya Husada	Jl. Dukuh Pakis II Baru No.110, Surabaya	-7.29242	112.70467	9	
+Rumah Sakit Dian Husada	jalan raya gemekan sooko, Mojokerto	-7.53298	112.40428	9	h
+Klinik Mitra Husada	Jl. Manyar Kertoadi No.19, Surabaya	-7.28226	112.77740	9	
+Sekolah Tinggi Ilmu Kesehatan Wira Husada Nusantara	Jalan Kecubung 2, Malang Kota	-7.93486	112.60073	9	
+Permata Husada Bangil	Jl. R.A.Kartini No.23, Pasuruan	-7.60497	112.79830	9	
+Rumah Sakit Teja Husada	Jalan Panglima Sudirman 75, Malang Kabupaten	-8.11230	112.57605	9	h
+Masjid Asma'ul Husna	Jalan Hos Cokroaminoto, Bojonegoro	-7.16579	111.86929	9	m
+"Laboratorium Klinik "Arya Husada Medika""	Jalan Raya Sukolegok 2, Sidoarjo	-7.37158	112.69485	9	h
+Rumah Sakit Grha Husada	Komplek Perum, Jl. PT Petrokimia Gresik Jl. Padi No.3	-7.15396	112.64632	9	h
+Rumah Sakit Dian Husada	jalan raya gemekan sooko, Mojokerto	-7.52840	112.41021	9	h
+Klinik Setia Husada	Jalan Pucakwangi-Juana 33, Pati	-6.74246	111.15521	9	
+Baladhika Husada Hospital	Jalan Panglima Besar Sudirman No.45, Jember	-8.16393	113.70619	9	h
+Klinik Mitra Husada	Jl. Imam Bonjol, Nganjuk	-7.60144	112.10387	9	h
+Apotek Sarana Husada	Jl. Raya Pakis Baru, RT.Manglu Rt01/RW.04, Wonogiri	-7.87443	111.25750	9	h
+Instalasi Fisioterapi RSUD Bhakti Dharma Husada	Jl. Kendung No.115-117, Surabaya	-7.25540	112.63541	9	h
+Masjid Al-Husaini	Jl. Sidomulyo III A No.22, RT.04/RW.05, Surabaya	-7.22971	112.75885	9	m
+apotik widya husada	Jl. Sudimoro No.16, Malang	-7.93828	112.63161	9	h
+RSGM Nala Husada	Jalan Arief Rahman Hakim 150, Surabaya	-7.28980	112.78394	9	h
+SMK Bina Husada	Jl. Dirgahayu, Pamekasan	-7.15481	113.47260	9	
+STIKES Karya Husada Pare	Jalan Soekarno Hatta 09, Kediri Kabupaten	-7.80715	112.03815	9	
+Jati Husada Hospital	Jl. Raya Solo-Tawangmangu No.Km.10, RW.3, Karanganyar	-7.58454	110.91275	9	h
+Klinik Nayaka Husada	Jalan Raya Kebarepan Km 15 12, Surabaya	-7.27608	112.73534	9	h
+Klinik Pratama Wahyu Husada	RT.09/RW.02, Kediri Kabupaten	-7.83146	112.09904	9	h
+Klinik Giri Husada	Teleng Girirejo Bagor, Nganjuk	-7.61363	111.86776	9	
+Klinik Nayaka Husada 03	Jalan Asemrowo 1, Surabaya	-7.24932	112.71568	9	h
+Wates Husada Hospital	Jl. Raya Wates No.Utara, Gresik	-7.27085	112.44283	9	h
+Klinik Mata Netra Husada Wonogiri	Wonogiri	-7.81207	110.93897	9	h
+Rumah Sakit Satiti Prima Husada	Ds. Balesono, Tulungagung	-8.14046	111.98109	9	h
+Kantin Mitra Husada RSUD Raden Tumenggung Notopuro	Jl. Sps Gg III, Sidoarjo	-7.46612	112.71547	9	f
+Abah Husein Catering	Perumahan Taman Anggrek 23, Malang	-7.95567	112.68626	9	
+RSGM Nala Husada	Arief Rahman Hakim No.150, Surabaya	-7.29114	112.79520	9	h
+SMK Al-Husna Loceret	Nganjuk	-7.64738	111.89986	9	
+Utama Husada Hospital	Jl. Manggar No.134, Jember	-8.34437	113.59828	9	h
+Taman Husada Graha Famili	Jalan Simpang Graha Famili Blok P, Babatan, Wiyung, Surabaya	-7.30402	112.68774	9	
+Akademi Kebidanan Graha Husada	Jl. Raya Pliyang 26A, Sampang	-7.17687	113.22691	9	
+Stikes Buana Husada Ponorogo	Jl. Gabah Sinawur No.9A, Cokromenggalan, Ponorogo	-7.84863	111.47632	9	
+Rumah Sakit Umum Daerah Bhakti Dharma Husada	Jl. Kendung No.115-117, Surabaya	-7.25549	112.63550	9	h
+Klinik Utama Rawat Jalan Pelangi Husada	Jl. Jend. A. Yani No.110, Pacitan	-8.19569	111.09519	9	h
+Klinik Husada Mulia	Jl. Nasional 25, Lumajang	-8.07734	113.23740	9	h
+Klinik Simpang Lima Husada	Jalan R.Suprapto 137, Grobogan	-7.09605	110.91330	9	h
+RSIA Mukti Husada	Jl. Kabupaten No.68, Pamekasan	-7.15800	113.47532	9	h
+Lab klinik dan rontgen erba husada	Jalan Ahmad Yani 370, Pasuruan	-7.65460	112.68855	9	h
+SMA Islam Ra'iyatul Husnan	Jalan Raya, Bondowoso	-7.81866	113.75999	9	
+Klinik Nayaka Husada 42	Jalan Kalirungkut Raya 52, Surabaya	-7.31216	112.76942	9	h
+Klinik Karya Husada	Jl. Barengkrajan, Sidoarjo	-7.37826	112.60708	9	
+Jasa Bordir Komputer Murah Surabaya - Hussein Bordir	Jalan Tenggilis Lama IV 27, Surabaya	-7.31770	112.76279	9	
+IGD RSIA Refa Husada	Jl. Mayjen Sungkono No.9, Malang Kota	-8.03569	112.64260	9	h
+Pemandian Banyu Anget Tirto Husodo	Jalan Arjosari-Banyu Anget, Krajan RT.1/RW.2, Karangrejo, Ar, Pacitan	-8.09099	111.13112	9	
+Smks Kesehatan Insan Bhakti Husada Lamongan	RAYA LAMONGAN BABAT	-7.09718	112.31441	9	
+TPQ Husnul Khotimah JAWAR	Jalan Kedinding Lor Gang Mawar 35, Surabaya	-7.22056	112.77303	9	
+Masjid Al Husna	Jalan Raya Panggul, Wonocoyo, RT.13 / RW.05, Panggul, Trenggalek	-8.25084	111.45362	9	m
+Rumah Sakit Bhakti Husada Krikilan	Jl. rs Bhakti Husada No.11, Banyuwangi	-8.29488	114.02898	9	h
+Klinik Nayaka Husada 15	Jalan Semambung, Gresik	-7.37049	112.59267	9	h
+TK PAUD Al Husna	Jl. Merak, Jember	-8.15544	113.68549	9	
+Mts Ibnu Husain	Jl. Pragoto No.39, Surabaya	-7.23145	112.74987	9	
+RS.Dharma Husada	Jalan Soekarno Hatta, Probolinggo	-7.75299	113.20976	9	h
+Masjid Husnul Khotimah	Jalan Bhayangkara 2, Ponorogo	-7.86864	111.46642	9	m
+Stikes Ganesha Husada Kediri	Jalan Soekarno Hatta 2, Kediri	-7.80627	112.03922	9	
+RS Arga Husada	Jl. Raya Branggahan No.100, Kediri	-7.91213	111.98312	9	h
+Griya Husada Hospital	Jl. Mayjend Panjaitan No.22, Madiun	-7.65303	111.52882	9	h
+Medika Clinic Husada	Jl. Mojopahit No.540, Mojokerto	-7.48101	112.42912	9	h
+SMK Kesehatan Rahani Husada	Gg. Wijaya Kusuma, Ngawi	-7.40652	111.43852	9	
+Toko Al Husna Parfume	Jl. Veteran Kios No.14, Pasuruan	-7.64611	112.91557	9	
+Masjid Husnul Khotimah	Jl. Nyai Ageng Manyuro, Tuban	-6.90038	112.09479	9	m
+KRI Ramdani Husada	Jl. Raya Jatikerto No.78, Malang Kabupaten	-8.13071	112.54612	9	h
+Apotek Derma Husada	Jl. Kolonel Marhadi No.12, Madiun Kota	-7.62980	111.51554	9	h
+Klinik Sifa Husada	Desa Nglaban RT.002/RW.002 Kec. Loceret, Kab. Nganjuk - Jawa	-7.62816	111.93682	9	h
+Mitra Husada Pojok	Jl. Ngadiluwih Wates No.107, Kediri Kabupaten	-7.92342	112.08841	9	
+Griya Lansia Husnul Khatimah	Dusun Baran RT.03 RW.19, Malang Kabupaten	-8.09575	112.73681	9	
+Klinik Citra Husada	Perumahan Citra Garden, Jl. Melrose Place No.A1 - 3, Sidoarjo	-7.43809	112.70109	9	h
+Samudra Husada Kusuma Clinic	Jl. Sultan Iskandar Muda No.15, Kediri Kota	-7.79359	112.00864	9	h
+Poli Mata Utama Husada Jember	Jl. Manggar No.134, Tegalsari, Ambulu, Kabupaten Jember, Jaw	-8.33542	113.60023	9	
+LKP Amanah Husada	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.58, Lumajang	-8.10362	113.23107	9	
+LKP Farma Husada Lumajang	Jalan Sunandar Priyo Sudarmo 49, Lumajang	-8.10340	113.22691	9	
+Rumah Sakit Eka Husada	Jl. Raya Menganti, Gresik	-7.29184	112.57613	9	h
+RSI At-Tin Husada	Jl. Raya Solo No.Km. 4, Ngawi	-7.40388	111.41481	9	h
+Rumah Sakit Dharma Husada Probolinggo	Jl Raya Panglima Sudirman Probolinggo	-7.75306	113.20982	8	h
+STIKes Hutama Abdi Husada Tulungagung	Jl. Dr. Wahidin Sudiro Husodo No.1, Tulungagung	-8.05530	111.90833	8	
+Apotek Ndaru Husada Farma	Jl. Gajah Mada No.1 Blok A, RT.006/RW.003, Mojokerto Kabupaten	-7.51423	112.55545	8	h
+Griya Husada	Jalan Raya Karanganyar Ngarjosari Popongan Kec. Karanganyar	-7.60435	110.97429	8	h
+Akademi Kebidanan Ngudia Husada Madura	Jl.RE martadinata, Bangkalan	-7.03625	112.73191	8	
+Klinik Utama Husada Asih YPAC	Jl. Tumenggung Suryo No.39, Malang Kota	-7.96274	112.64090	8	h
+Clinic Griya Husada Center	Unnamed Road, Kediri Kota	-7.82778	112.00808	8	
+Akbid Aifa Husada Madura	jl. raya ceguk, Pamekasan	-7.19703	113.48215	8	
+Klinik Tirta Husada	Jl. Raya Desa Wonotirto, Blitar	-8.22382	112.15340	8	
+Smks Kesehatan Bina Mitra Husada	JALAN RS PRAWIRODIRJO NO 1A, Jenggawah	-8.23473	113.68366	8	
+Klinik Pratama Griya Husada 1	Mekarasri, RT.003/RW.002, Karanganyar	-7.60434	110.97411	8	h
+Klinik Utama Sukowati Husada	Jl. Sukowati No.552A, Sragen	-7.41667	111.04097	8	
+Ud Husen Jaya	Jl. Lowokdoro No.19, Malang Kota	-8.02954	112.62697	8	
+SMK Kesehatan Rahani Husada Madani	Jl. Babat - Caruban No.176, Madiun	-7.60073	111.53484	8	
+Rumah Sakit Marga Husada	Jalan Panglima Sudirman 77, Pati	-6.75242	111.03618	8	h
+SMK Graha Husada	Kediri Kabupaten	-7.74701	112.17081	8	
+Masjid Ponpes Husnul Hidayah	Jalan Raya Mojokerto, Mojokerto Kabupaten	-7.62402	112.50184	8	m
+RS Prima Husada	Jl. Raya Karanglo No.2, Malang Kabupaten	-7.90775	112.65840	8	h
+Apotek Husada	Jl. Banyuono 1 No.28, RT.01/RW.16, Grobogan	-7.08575	110.91368	8	h
+Klinik Nining Husada	Jln. Supriyadi no. 435 RT 11 RW 03, Madiun	-7.53548	111.67870	8	
+Klinik Allodia Husada Palang	Jalan Raya Gresik Glodog Palang, Tuban	-6.90130	112.14663	8	h
+Paviliun Graha Hita Husada	Kedung Taman Kedungwaru, Tulungagung	-8.05350	111.91769	8	h
+Ponpes Al Husna 2 Putra	Jl. Banjaran 1, Kediri Kota	-7.81912	112.02563	8	
+Apotek Setia Husada	Jl. Raya Ganding Sumenep No.7	-7.03761	113.77600	8	h
+RSIA IDAF Husada	Wisata Bukit Mas 7, Surabaya	-7.31578	112.67171	8	h
+Ponpes Husnul Ri'ayah-المعهد الاسلامي حسن الرعاية	Kembang Suko suboh, Situbondo	-7.74810	113.73685	8	
+Rumah Sakit Ibu & Anak Mitra Husada	Jalan Raya Gedangan, Sidoarjo	-7.40109	112.72682	8	
+Surya Prima Husada	Kediri Kabupaten	-7.65859	112.15412	8	h
+Klinik Pratama Marga Husada	Jl. Kol. Sunandar, Pati	-6.75137	111.03322	8	
+SMA Islam Al Husen	Unnamed Road, Pamekasan	-7.09136	113.54231	8	
+Pusdiklat RS. Bhina Bhakti Husada	Jalan Pemuda KM/3, Rembang	-6.72795	111.35078	8	
+Klinik Bintara Husada	Jl. Jakenan Winong, Pati	-6.80699	111.10182	8	h
+KB TK PAUD Al-Husna	Jl. KH. Malik Dalam, Malang Kota	-8.00843	112.64606	8	
+Institut Sains Teknologi Kesehatan Insan Cendekia Husada Bojonegoro	Jalan Dokter Wahidin No.68A, Bojonegoro	-7.15343	111.88426	8	
+RS Tedja Husada	Jalan Jenderal Sudirman 73, Malang Kota	-7.98821	112.62477	8	h
+Masjid Husnul Khotimah Muhammadiyah Kota Kediri	Jl. Ngadisimo 1, Kediri	-7.81455	112.02112	8	m
+RS Griya Husada Surabaya	Jalan Dukuh Pakis 2 110, Surabaya	-7.29234	112.70484	8	h
+Asrama AkBid Griya Husada Surabaya	Jalan Dukuh Pakis II 110, Surabaya	-7.29249	112.70511	8	h
+Hush Puppies	Jalan Mayjend Sungkono 89, Surabaya	-7.29229	112.72033	8	
+TK Nurul Husada	Desa, RT.4/RW.4, Banyuwangi	-8.29904	113.99624	8	
+Institut Teknologi Kesehatan Malang Widya Cipta Husada	Jalan Jenderal Sudirman, Lemah Duwur, Dilem, Kec. Kepanjen, , Malang Kabupaten	-8.11637	112.57513	8	
+Cafe Husna	Jl. Raya Demuk No.14, RT.07/RW.01, Tulungagung	-8.19137	112.02103	8	c
+Rumah Al Husna	Jl. Mangga No.62, Sidoarjo	-7.37073	112.70919	8	
+Akademi Perawat Dian Husada	Jalan Jabon, Mojokerto	-7.48742	112.45530	8	
+Apotek K24 Dharma Husada	Jl. Prof. DR. Moestopo Jl. Dharmahusada No.121, Surabaya	-7.26588	112.76579	8	h
+Amanah Husada	Jalan Suyoso 46, Probolinggo Kota	-7.74862	113.21253	8	
+Apotek Tina Husada	Menganti, Jl. Raya Laban, Gresik	-7.30125	112.61727	8	h
+RSIA Prima Husada	Jl. Letjen Suprapto No.3, Sidoarjo	-7.35289	112.76634	8	h
+UD Sari Husada	Dsn Purut, Banyakan	-7.78888	111.90904	8	
+RSIA Karinda Husada	Jl.Raya Kota Timur No.26 B, Situbondo	-7.73258	113.69652	8	
+Poli Bedah RS. Adi Husada	Undaan Wetan, Surabaya	-7.25089	112.74581	8	h
+Klinik Pratama Srikandi Husada	Jl. Raya Kudus - Colo	-6.77405	110.85426	8	h
+Pondok Pesantren Zainal Husain	Kudus	-6.80892	110.89154	8	
+Rumah Sakit Prasetya Husada	Jl. Raya Ngijo Karangploso No.25, Malang Kabupaten	-7.90477	112.60866	8	h
+Klinik Fisioterapi RS Khusus Bedah Hasta Husada	Jalan Bromo 100, Malang Kabupaten	-8.12409	112.56607	8	h
+RSKB Hasta Husada Kepanjen	Jl. Bromo Kabupaten No.98-100, Malang Kabupaten	-8.12429	112.56581	8	h
+Klinik Pratama Nining Husada	Jl. Supriyadi No.435, RT.11/RW.03, Madiun	-7.53676	111.68137	8	h
+Panti Asuhan Nurul Husna	Jl. Jambu No.39, Jember	-8.15679	113.70706	8	
+klinik tri husada	Klinik Tri Husada, Malang Kabupaten	-8.22672	112.83540	8	
+STIKES Bhakti Husada Mulia	Jl. Taman Praja No.25, Madiun	-7.64272	111.53656	8	
+Pondok Pesantren Al Husna	Jalan Banjaran I 83,Banjaran,Kediri, Kediri Kabupaten	-7.75920	112.18240	8	
+Klinik Utama Asfiah Husada	Sukoharjo	-7.61061	110.87769	8	
+Laboratorium Klinik Sam Husada	Jl. Trunojoyo No.58-60, Kediri Kota	-7.81826	112.01219	8	
+Klinik Husada Mulia Wonorejo	Jalan Wonorejo 210, Lumajang	-8.07548	113.24651	8	
+STIKES Mitra Husada Karanganyar	Jalan Mayor Kusmanto, Indonesia, Karanganyar	-7.58630	110.92632	8	
+Satya Husada Meeting Room Dinkes Prov. Jatim	Jalan Ahmad Yani 118, Surabaya	-7.34542	112.72813	8	
+Darma Husada Indah III/J-28	Surabaya	-7.27098	112.78236	8	h
+Klinik Pratama Aba Husada	Jl. Raya Karangan No.KM. 7, Trenggalek	-8.07966	111.66664	8	h
+SMK Kesehatan Amanah Husada Batu	Batu	-7.90293	112.55934	8	
+Klinik Gelora Husada Sidoarjo	Taman Pinang Indah 3, Sidoarjo	-7.45405	112.70586	8	h
+Toko Husin Aroma Parfum	Jl. Syarif Al-Qodri No.28, Malang Kota	-7.98600	112.62861	8	
+Husna Catering and Cake	NO. 19 Gg. 3, 66133, Jl. Prambanan, Blitar	-8.08816	112.17889	8	
+Al Husna Production	Jl. Plontang, RT.2/RW.7, Ngawi	-7.49690	111.42136	8	
+Clinic Pringgo Husada	Jl. Batoro Katong No.136, Ponorogo	-7.85712	111.48360	8	h
+Klinik Husada Mulia Wonorejo	Jalan Wonorejo 210, Lumajang	-8.07584	113.24590	8	
+STIKES Widyagama Husada Malang	Jl. Taman Borobudur Indah No.3a, Malang Kota	-7.93735	112.63312	8	
+Masjid Husnul Khotimah	Jl. Tembok Dukuh No.116-120, Surabaya	-7.25473	112.72208	8	m
+Bhakti Husada Apotik	JL. Jend A Yani No.20, Ngawi	-7.40858	111.44385	8	h
+Ronde & tahwa karsa husada	Jl. Ahmad Yani, Batu	-7.87131	112.52365	8	c
+YEPA HUSADA Kaibon	Madiun	-7.66882	111.52469	8	
+STIKes "Surya Mitra Husada" Kediri	Jalan Manila 37, Kediri Kota	-7.83021	112.01845	8	
+Excelso - SUB Adi Husada Undaan Hospital	Jl. Undaan Wetan No.44, RT.005/RW.10, Surabaya	-7.25155	112.74577	8	c
+Klinik Graha Delta Husada RSUD Sidoarjo	Sidoarjo	-7.46441	112.71616	8	h
+TK Islam Al Husna	Jl. Abdul Karim No.13, Jombang	-7.50455	112.23065	8	
+Masjid Besar Al-Husna	Sumbergempol, Tulungagung	-8.08141	111.94301	8	m
+Pt. Husada Mulia Indonesia	Jl. Kolonel Suwandi No.17, Lumajang	-8.11910	113.23045	8	
+Klinik Amalia Husada	Wonogiri	-7.78178	111.21796	8	
+Klinik Utama DERIN Husada	Jl. Panglima Sudirman No.55, Blitar	-8.08615	112.31728	8	h
+Smk Bhakti Husada Pgri Blora	Blora	-6.97908	111.42104	8	
+Dharma Husada Permai	Surabaya	-7.27223	112.78343	8	
+Darma Husada Indah III/J-28	Surabaya	-7.27526	112.77382	8	h
+TKA-TPQ MTQS Nurul Husna	Jl. Jambu No.39, Jember	-8.15681	113.70707	8	
+RSU Satiti Prima Husada	Jln. Raya Balesono, Tulungagung	-8.10370	112.00860	8	h
+Klinik Syifa Husada Unggul	Jl. Raya Mulyorejo No.118, Malang Kota	-7.99194	112.60152	8	h
+Klinik Pratama Wira Husada	Jl. S. Supriadi, Malang Kota	-7.99084	112.62136	8	h
+RSU Bhakti Husada Krikilan	Jalan Bhakti Husada 5, Banyuwangi	-8.29900	114.02995	8	
+Pusdiklat RS. Bhina Bhakti Husada	Jalan Pemuda KM/3, Rembang	-6.72143	111.34688	8	
+Rs.kirana Husada	Jalan Panglima Sudirman 55, Blitar Kabupaten	-8.08603	112.31724	8	h
+Setia Husada	Jl. Adityawarman No.43A, Jombang	-7.55148	112.23819	8	h
+Ponpes Ro'iyatul Husnan-المعهد الاسلامى راعية الحسنان	Jln Ponpes Roiyyatul Husnan, Bondowoso	-7.81949	113.76067	8	
+Klinik Rawat Inap Intan Husada	Jl. Raya Jatirogo - Bojonegoro Gg. Intan No. 3, Lumutan RT 0, Tuban	-6.89930	111.67405	8	h
+PPI. Al-Habib Muhammad Shodiq Bin Husein	Jln. Hb. Husein Rt 07 rw 02 brani kulon maron, Probolinggo	-7.78789	113.34727	8	
+Klinik Prima Husada Sidorejo Ponggok Blitar	Sidorejo, Ps Patok Ponggok Blitar	-7.98150	112.13357	8	
+Academy of Health Delima Analis Husada	Jl. Arif Rahman Hakim Gresik No.2B O82l-8458-0449	-7.16702	112.65266	8	
+Klinik Edi Husada	Desa Jonggol,Jambon,Ponorogo	-7.86667	111.45000	7	
+Griya Kitan Prasetyo Husodo	Ponorogo	-7.95286	111.53587	7	h
+Husnul Az	Jalan Kenongosari 5, Sidoarjo	-7.36484	112.72164	7	
+Apotek Soemarmo Husada	Batu Tengah, Baturetno, Wonogiri	-7.98230	110.93412	7	h
+Sounds Husky	Jl. Manukan Luhur XI GG. 2H No.1, Surabaya	-7.26360	112.66521	7	
+Klinik Rawat Inap Mitra Husada Magetan	Tanjungsepreh Kel., Maospati, Magetan, Indonesia	-7.59060	111.40977	7	h
+RS Salsabila Husada	Jl. Raya Jatikerto No.305, Malang Kabupaten	-8.13954	112.53168	7	h
+Klinik Widata Husada	Ds Pulerejo RT20 RW 04 Kecamatan Pilangkenceng Kabupaten Mad	-7.50769	111.62404	7	
+Dharma Husada Indah, Surabaya	Surabaya	-7.27651	112.77014	7	m
+Klinik Pratama Syifa Husada	Jl. Situbondo - Banyuwangi No.110	-7.93353	114.38816	7	
+Hush Puppies	Level 1, Grand City Mall, Jl. Walikota Mustajab No.1, Surabaya	-7.26190	112.75068	7	
+Klinik Endisa Husada	Jl. Komud ABD. Saleh No.17, Malang Kabupaten	-7.94325	112.69565	7	h
+Rs. Icu Persada Husada	Perum. Araya, Malang	-7.93497	112.65045	7	h
+STIKes Husada Jombang	Mancar, Jombang	-7.53177	112.27427	7	
+Cafe Glass Dharma Husada 186 Surabaya	Jalan Prof Dr Mustopo 186, Surabaya	-7.26874	112.77318	7	c
+Apotek Syifa Husada Unggul	Jl. Raya Mulyorejo No.118, Malang Kota	-7.99192	112.60139	7	h
+Sam Husada	Jalan Veteran, Nganjuk	-7.60378	111.90752	7	
+RS Graha Husada Singgahan	Jl. Imam Bonjol, Podang, Laju Lor, Kecamatan Singgahan	-6.96552	111.75928	7	h
+Klinik Pratama Rhamadiqa Husada	jl Slamet Riyadi, Kecamatan Paron	-7.48531	111.38329	7	h
+Cikko Prima Husada	jl.Gajah Mada 97 Mojokerto	-7.47115	112.43780	7	
+Chalishtashop X Colorbox Hush Puppies Pati	Jl. Penjawi No. 19 Pati, Kecamatan Pati	-6.74667	111.03819	7	
+Klinik Anugrah Prima Husada	Jalan Honggokusuman 42, Grobogan	-7.14484	111.14162	7	h
+Klinik Melati Husada	Jl. Jaksa Agung Suprapto No. 23, Malang	-7.97085	112.63140	7	
+Abah Husein Catering	Perumahan Taman Anggrek 23, Malang	-7.95254	112.69125	7	
+Jl. Dr. Wahidin Sudiro Husodo No. 79, Puturejo, Kec. Purworejo, Kota P	Jl. Dr. Wahidin Sudiro Husodo No. 79, Puturejo, Kec. Purwore, Kecamatan Purworejo	-7.66134	112.90148	7	f
+𝙋𝙐𝙎𝘼𝙏 𝙎𝙐𝙉𝘼𝙏 𝙈𝙊𝘿𝙀𝙍𝙉 𝙎𝙄𝘿𝙊𝘼𝙍𝙅𝙊 𝗥𝗨𝗠𝗔𝗛 𝗞𝗛𝗜𝗧𝗔𝗡 𝗦𝗔𝗛𝗔𝗕𝗔𝗧 𝗛𝗨𝗦𝗔𝗗𝗔	Desa Sambibulu RT 10 Rw 02 Taman Sidoarjo, Kecamatan Taman	-7.37747	112.66383	7	
+Rumah sakit Wates Husada Balongpanggang	Balongpanggang Gresik	-7.29510	112.46563	7	h
+Sds Ibnu Husain	Jalan Irawati III 1, Surabaya	-7.23065	112.74976	7	
+Cafeteria Rumah Sakit Adi Husada	Rumah Sakit Adi Husada, Surabaya	-7.25115	112.74589	7	f
+Hush Puppies	Tunjungan Plaza, Surabaya	-7.26279	112.73917	7	
+Rumah Sakit Hutama Husada	Jalan Manggar 134, Jember	-8.34287	113.58674	7	h
+Klinik Teja Husada Kepanjen	Jalan Panglima Sudirman, Malang	-8.11191	112.57610	7	
+MI AL-Husna	Jalan jambuan 04, Jember	-8.19208	113.66820	7	
+Britania Citra Husada	Jalan Teratai 22, Jember	-8.17001	113.67899	7	h
+Klinik Mitra Husada Gesi	Gesi, Sragen	-7.33536	111.00553	7	h
+STIKes Kediri Ganesha Husada	Jl. Soekarno Hatta Gang, Jl. Budaya Cipta 2 No.02, Kediri Kabupaten	-7.80753	112.03282	7	
+Marga Husada Hospital	Jl. Jenderal Sudirman No.77 A, Pati	-6.75128	111.03367	7	h
+Griya Husada 2 Tasikmadu	suruh kalong 01/07, 57761, Karanganyar	-7.56878	110.93754	7	h
+Lalapan dan Seafood Bang Husein	Malang Kota	-7.97120	112.62858	7	f
+Klinik Satria Namira Husada 18	Jl. A.Yani Desa Trompoasri RT06/RW02 Jabon, Sidoarjo	-7.56429	112.73817	7	h
+Laboratorium Klinik Sam Husada Nganjuk	Jl. Veteran No.35-37, Nganjuk	-7.60364	111.90730	7	
+SMK Wiyata Husada	Jalan Purwosenjoto 14, Batu	-7.83752	112.52982	7	
+RSU Asyifa Husada	Jalan Mandilaras 88, Pamekasan	-7.15488	113.48141	7	h
+Musholla Husnul Arba'in	001/001 Ds. Wonokerto, Gresik	-6.97080	112.39560	7	m
+Bisnis Husus Toyota	Jalan Raya Sukomulyo 72, Gresik	-7.12992	112.60892	7	
+Klinik Wisma Husada	Jalan Dukuh Setro VII, Block A 2, Surabaya	-7.23718	112.77572	7	h
+Klinik Akma Husada	Sragen	-7.39563	110.92123	7	h
+Klinik Keluarga Dharma Husada	Jl. Urip Sumoharjo No.16A, Blitar	-8.08557	112.32155	7	
+Apotik Puspa Husada	Jalan Soekarno-Hatta, Ponorogo	-7.86020	111.46922	7	h
+Klinik 24 Jam Widodo Husodo	Jalan Solo-Sragen 5	-7.49532	110.91860	7	h
+Klinik Syifa Husada bajulmati banyuwangi	bajulmati wongsorejo banyuwangu, Banyuwangi	-7.93374	114.38844	7	h
+Klining Rawat Inap Prima Husada	Torongrejo Junrejo, Batu	-7.88465	112.55305	7	h
+Galuh Husada Health Clinic	Jl. Sersan Usman No.21, Nganjuk	-7.58966	112.10261	7	
+Cv.Mitra KIMIA Husada	Jalan Dorowati 12, Malang Kabupaten	-7.83353	112.70747	7	
+Masjid Al Husna Randublatung	Blora	-7.20261	111.39134	7	
+Makam Habib Husein Bin Hadi Al Hamid	Brani Kulon Kec Maron Probolinggo	-7.82842	113.37189	7	m
+Akademi Kebidanan Griya Husada Surabaya	Jalan Dukuh Pakis II 110, Surabaya	-7.29326	112.70758	7	
+Klinik Setia Husada Juwana	Jalan Sambas 25, Pati	-6.71593	111.14438	7	
+Klinik Widya Husada	Jl. Sudimoro No.16, Malang	-7.93822	112.63232	7	h
+Universitas Kusuma Husada Surakarta	Karanganyar	-7.62028	111.11287	7	
+Sekolah Tinggi Ilmu Kesehatan Dian Husada	Mojokerto	-7.52863	112.41079	7	
+Klinik Nayaka Husada 03 Sukorejo	Jalan Raya Glagasari, Pasuruan	-7.69349	112.70985	7	h
+RSP Sukosari Husada	Jalan Dokter Muwardi Pojok Mulur Kec. Bendosari, Sukoharjo	-7.69131	110.87226	7	h
+Pesantren Trenggulun Husnul Khatimah	Karanganyar	-7.61535	111.05883	7	
+Dzikrul Husnani	Jl. Soekarno Hatta Desa Wringin Kecamatan Wringin (Komplek P, Bondowoso	-7.82001	113.76289	7	
+Ponpes Al-Husna Sidomulyo	Sidomulyo, Kudus	-6.81962	110.94717	7	
+Husqvarna	Malang Kota	-8.01993	112.64272	7	
+Masjid Husnul Khotimah Mu	Tuban	-6.87918	111.98449	7	m
+Masjid Husnul Khotimah Mu	Tuban	-6.88333	111.98299	7	m
+SMK Kesehatan Bhakti Husada PGRI Blora	Jl. Gatot Subroto, Blora	-6.96922	111.39621	7	
+Apotik Husada	Jalan Ahmad Yani 28, Kediri Kabupaten	-7.76336	112.19786	7	h
+Apotek Karya Husada	Jalan Trunojoyo No. 1-3, Tambakbayan, Mangkujayan, Kecamatan	-7.86503	111.46080	7	h
+Klinik Pratama Rawat Inap Warno Husada	Jl. Jakenan Winong, Pati	-6.79444	111.10412	7	
+Dr Specialis Anak Dominicus Husada, Sp A	Sumenep	-7.00691	113.86118	7	h
+Kampus Amanah Husada Probolinggo	Probolinggo	-7.75004	113.21217	7	h
+Apotek Trio Husada	Jl. Ikan Tombro Barat No.47, Malang Kota	-7.92302	112.63392	7	h
+Klinik Pengobatan Trio Husada	Jalan Ikan Tombro Barat 47, Malang Kota	-7.92289	112.63423	7	
+Klinik Utama IDAF HUSADA	Wisata Bukit Mas 7, Surabaya	-7.31190	112.66544	7	h
+Akademi Kebidanan Wira Husada Nusantara	Jalan Kecubung 2, Malang	-7.93486	112.60073	7	
+Masjid Darul Husna	Kabupaten Malang	-8.33326	112.69692	7	m
+Klinik Cikko Prima Husada	Jl. Gajah Mada No.97, Mojokerto	-7.46508	112.43964	7	h
+Sekolah Tinggi Ilmu Kesehatan Ngudia Husada Madura	Jalan RE. Martadinata 45 Wr 06, Bangkalan	-7.04990	112.72839	7	
+Klinik Pratama Aulia Husada	Jl. Raya Jetis, Mojokerto Kabupaten	-7.42376	112.46526	6	h
+Medika Clinic Husada	Jalan Mojopahit 533, Mojokerto	-7.46591	112.43220	6	h
+Pesantren al Husna Malo	Bojonegoro	-7.10996	111.72903	6	
+Rumah Sakit Bersalin Melati Husada	Jalan Kawi 32, Malang Kota	-7.97604	112.62119	6	h
+STIKES Patria Husada	Jl. S. Supriadi No.168, Blitar	-8.08686	112.19270	6	
+Dafa Husada	Jl. Ahmad Yani, Malang Kabupaten	-8.30324	112.49969	6	h
+Klinik Intan Zahra Husada	Jalan Gempol 13, Pasuruan	-7.55690	112.68690	6	h
+Akademi Kebidanan Wiyata Mitra Husada	Jl. Panglima Sudirman No.139, Nganjuk	-7.60211	112.09341	6	
+Klinik Pratama Cita Husada	Jl. Raya Kedung Asem No.100, Surabaya	-7.32196	112.77626	6	
+Homestay Husna & Ichang	Dusun Karang Jati Desa Darungan Kecamatan Tanggul, Jember	-8.15842	113.48380	6	c
+Griya Bekam & Ruqyah Al-Husna	Jl. Slamet Riyadi No.139, Jember	-8.14763	113.72251	6	
+Perum Griya Husada Sumber Porong, Lawang - Malang	sumber porong-lawang, Malang Kabupaten	-7.82390	112.72444	6	
+Klinik Kartika Husada	Jl. Dewi Sartika, Malang Kabupaten	-8.28957	112.42516	6	h
+Sasana Citta Husada PT	Jalan Tri Dharma 8 Kompl Kawasan Industri Gresik Raya Barat 	-7.15985	112.63334	6	f
+Stikes Dian Husada Mojokerto	Jalan Raya Brangkal 104, Mojokerto	-7.52824	112.41454	6	
+RS. Darma Husada	Surabaya	-7.26700	112.75671	6	h
+Clinic Surya Husada	Randualas RT. 27, Madiun	-7.70744	111.69035	6	h
+Adi Husada Cancer Center	Jl. Undaan Wetan No.40-44, Surabaya	-7.25225	112.74622	6	h
+Sekolah Tinggi Ilmu Kesehatan Karya Husada Pare Kediri	Kediri Kabupaten	-7.76733	112.16311	6	
+RSIA Mitra Husada	Sidoarjo	-7.38179	112.72784	6	h
+Klinik Nayaka Husada	Surabaya	-7.26355	112.68371	6	h
+Klinik Mahkota Husada	Jl. Dr. Sutomo kab No.41, Tuban	-6.89229	112.05189	6	
+YPIS AL-Husnah	Jl. Nusa Indah Tulungrejo Segodorejo Sumobito, Jombang	-7.52014	112.34221	6	
+TK Islam Al Husna	Jl. Mayor Abdullah No.250, Malang Kabupaten	-7.83015	112.69034	6	
+Klinik Prima Husada	Sragen	-7.33249	111.06287	6	
+Asrama Al-Husna PP Darul Ulum	Jombang	-7.54303	112.27710	6	
+TK Al Husna	Jl. Tj. Raya XI No.30B, Madiun	-7.64155	111.54684	6	
+Soewandi Husada	Jalan Raya, Sidoarjo	-7.47313	112.61839	6	
+PPI RS Prima Husada Malang	Jl. Banjararum Selatan Jl. Raya Mondoroko No.3 - 7, Malang Kabupaten	-7.90743	112.65883	6	
+G. Giri Husada	Jalan Abc, Wonogiri	-7.79786	110.93875	6	h
+RS Bersalin Melati Husada Malang	Jalan Kawi Sel., Bareng, Malang Kabupaten	-8.14550	112.62402	6	h
+Klinik Asy Syifa Husada	Jl. Raya Gorang Gareng No.03, Jomblang	-7.67122	111.49174	6	h
+Rumah Sakit Islam At-Tin Husada	Jalan raya ngawi-solo km 4	-7.40684	111.41913	6	h
+Klinik Adi Husada	Jl. Bukit Dieng Permai No.10 Blok A, Malang Kota	-7.97206	112.60298	6	
+Klinik Nabila Husada	Jl. Wonosari, Mojokerto Kabupaten	-7.61158	112.53094	6	h
+Makam Mbah Husain	Gresik	-6.98118	112.45036	6	m
+Rumah Sakit Khusus Geriatri Teja Husada	Jalan Panglima Sudirman 73, Malang	-7.97276	112.63820	6	h
+Klinik Rawat Inap Kusuma Husada	Jl. Raya Bendorejo, Malang Kabupaten	-7.86499	112.37793	6	h
+SD Al Husna	Jalan Tj Raya 12, Madiun	-7.64178	111.54679	6	
+Masjid Jami' Husnul Khotimah Jambangan Surabaya	Jl. Jambangan No.30, Surabaya	-7.31512	112.71171	6	m
+Hush Puppies	Pakuwon Mall, Jl. Mayjend. Jonosewojo No.2 level g, Surabaya	-7.28917	112.67503	6	
+Kasa Husada Wira Jatim	Jl. Kalimas Barat No.17-19, Surabaya	-7.23061	112.73795	6	
+Masjid Husnul Khotimah	Jl. Imam Bonjol No.87, Blitar	-8.09291	112.18334	6	m
+Klinik Abdi Husada Pucuk	Lamongan	-7.09758	112.26157	6	h
+Klinik Mitra Husada	Jl. Yos Sudarso No.37, Kediri Kabupaten	-7.76059	112.19461	6	
+warung kikil H. husen	Sedati, Jl. Raya Sedati Gede No.88, Sidoarjo	-7.37580	112.76296	6	f
+MA Ibnu Husain	Jl. Irawati I, Surabaya	-7.23062	112.74961	6	
+Klinik Nayaka Husada	Jl. Tenaga No.2b, Malang Kota	-7.94331	112.64211	6	h
+Klinik Khusus Mata Husada Medika	Jalan Pemuda II 60, Wonogiri	-7.81384	110.92695	6	h
+Akademi Kebidanan Ngudia Husada Madura	JL R.E. Martadinata No.9, 69116, Bangkalan	-7.04550	112.72889	6	
+Doktor Gunawan Angga Husada	Jl. Cokroaminoto No.10, Surabaya	-7.27824	112.73965	6	h
+Klinik Satria Namira Husada	Jl. Raya Buduran No.337, Sidoarjo	-7.42532	112.72300	6	h
+Klinik Utama Sam Husada	Jl. Monginsidi No.5, Kediri Kota	-7.81826	112.01218	6	
+Klinik Wachid Husada	Jl. Raya Tulung Rejo No.41, Blitar	-8.00447	112.35340	6	
+Laboratorium Klinik Sam Husada	JL Pangeran Diponegoro No.3, Nganjuk	-7.59814	112.10561	6	
+Estetika Dria Husada Surabaya	Jalan Raya Mastrip 40, Surabaya	-7.35100	112.66479	6	
+Klinik Nayaka Husada 01	Surabaya	-7.23805	112.73660	6	h
+MTs Al Husen	Pamekasan	-7.08983	113.53528	6	
+RS Ibu & Anak Mitra Husada	Wedangan, Jalan Wiyung 7, Surabaya	-7.29081	112.76133	6	h
+Rumah Sakit PTPN XII Bhakti Husada	Jalan Krikilan, Banyuwangi	-8.30089	114.07269	6	h
+TK Al Husna	Kediri Kabupaten	-7.74937	112.08842	6	
+SMK Kesehatan Adi Husada	Jalan Mayjen Wiyono 11, Malang	-7.97870	112.64751	6	
+Apotek dan Praktek Dokter Enggal Husada	Jl. Raya Mulyosari No.292, Surabaya	-7.26852	112.79623	6	h
+SMK Taruna Husada	Diponegoro, Curah Dami, Bondowoso	-7.90262	113.80081	6	
+Stikes Bhakti Husada Mulia	Pacitan	-8.18754	111.09551	6	
+Masjid Husnul Hamidiyah	Kudus	-6.82771	110.85225	6	m
+Pesantren Al Husna	Jl. Raya Desa Mojoagung, Bojonegoro	-7.13570	111.93453	6	
+Klinik Pratama Nita Jaya Husada	Tulungagung	-8.13538	112.01722	6	
+Klinik Al-Ahmad Husada	Pati	-6.85780	111.00340	6	
+Rumah Sakit Anak dan Bersalin Prima Husada	Jalan Letjen Suprapto 3, Surabaya	-7.25755	112.74678	6	h
+Kalismala Husada	Sembung, Wonogiri	-7.94617	111.05689	6	h
+STIKES Karya Husada	Jl. Soekarno Hatta No.7, Kediri Kabupaten	-7.76656	112.16296	6	
+Husnamart	Jl. Kelud No.25, RT.02/RW.1, Blitar	-8.07348	112.29474	6	
+Klinik Budi Husada	Rt 3 Rw 2, Jalan Suryo Kusumo 337, Kudus	-6.82962	110.89523	5	h
+Masjid Al Husein	Jember	-8.13970	113.67837	5	m
+Kantor Abah Husein Properti Syariah	Jl. Kyai Mojo No.62, Malang Kabupaten	-8.17701	112.63486	5	
+Mi Ma'Murotul Husna	JL Kandangan Jl. Badas No.20, Kediri Kabupaten	-7.73056	112.23793	5	
+Klinik Kesatria Husada Utama	Jl. Raya Mastrip No.396, Surabaya	-7.33843	112.70000	5	h
+SMK Kesehatan Wijaya Husada Trenggalek	Jalan Sukarno Hatta 6, Trenggalek	-8.07576	111.70380	5	
+PT Ladang Karya Husada	Jalan Kutisari II 8, Surabaya	-7.33029	112.74612	5	
+Klinik Rawat Inap Cakra Husada	Jalan Turen 28, Malang Kabupaten	-8.17627	112.68423	5	h
+Rumah Sakit Bedah Surya Darma Husada	Jl. KH. Hasyim Asy'ari No.123, Jombang	-7.56698	112.23624	5	h
+Nur husna korden	Urip sumoharjo, Kediri	-7.83846	112.00909	5	
+Griya Lansia Husnul Khatimah	Jl. Suropati Wajak, Malang Kabupaten	-8.08715	112.73357	5	
+Asmaul Husna	sonotengah - kebonagung - pakisaji, Malang Kabupaten	-8.04114	112.60571	5	
+Rs. Husada Utama	Jl.Mayjen Prof.Dr.Moestopo, Bojonegoro	-7.17925	111.87401	5	h
+Griya Khitan Prima Husada	Kediri Kabupaten	-7.78538	111.97691	5	h
+RS Dharma Husada	Jl. Ngoro No.192, Mojokerto Kabupaten	-7.55457	112.62354	5	h
+Klinik Madena Husada	Magetan	-7.57061	111.44505	5	
+Masjid Al Husaini	Genting, Menang, Kec. Jambon, Ponorogo	-7.86813	111.38509	5	m
+Pondok Pesantren Raudlatul Husna	Sidorejo Pamotan Rembang	-6.76739	111.47467	5	
+Akademi Kebidanan Graha Husada Sampang	Jalan Raya Noreh 22, Sampang	-7.20000	113.23299	5	
+Masjid Al Husain	Jl. Sidomulyo No.36, Malang Kabupaten	-8.10611	112.57155	5	m
+Yayasan Hidayatul Husnayan	Sragen	-7.42643	110.88630	5	
+Apotek Muria Husada	Sebelah barat Pasar Gembong, Pati	-6.70927	110.94745	5	h
+Klinik Arjuna Husada	Jl. Arjuna No.45, Malang Kabupaten	-8.11747	112.49100	5	
+Klinik Kalisat Husada	Jl. Pattimura, Jember	-8.12215	113.80579	5	h
+Smk Prima Husada	Jl. Sidorejo 24/05, Ds. Sidomulyo, Kec. Sawahan, Kabupaten M	-7.60280	111.52831	5	
+Mushola Thoriqul Husna	JL AGUNG KARANGMOJO BALONG PONOROGO	-7.94711	111.44055	5	m
+Masjid Husnul Khotimah	Kamp. Germacan, Sampang	-7.01607	113.31852	5	m
+Pondok Pesantren Salafiyyah Al Husna	Jl. Banjaran 1 No.175, Kediri Kota	-7.81943	112.02515	5	
+Galery Kacamata Husny	Banyuwangi	-8.43578	114.33617	5	
+Apotek Fadila Husada	Sragen	-7.33233	110.95914	5	
+Klinik Medis Dharma Husada	Jalan Raya Ngoro 192, Mojokerto Kabupaten	-7.55416	112.62278	5	h
+Panti Asuhan Husnul Khotima	ashari, Jl. KH. Wahid Hasyim, Banyuwangi	-8.30785	114.30035	5	
+Masjid Nurul Husna	Campor Barat, Sumenep	-6.88609	113.75571	5	m
+Graha Puspa Husada RSSA	Jl. Jaksa Agung Suprapto No.2, Malang Kota	-7.97182	112.63265	5	h
+Klinik Teja Husada Wonokerto	Jalan Taman Suci, Malang Kabupaten	-8.22525	112.58841	5	h
+Klinik Lailia Husada	Jl. Raya Jarot No.09, Mojokerto Kabupaten	-7.33084	112.41656	5	h
+TK Al Husna	Jalan Bali 29, Madiun	-7.62575	111.52525	5	
+Akper Krida Husada	JL Lambu, No. 1, Singocandi, Kudus	-6.82230	110.87586	5	
+STIKES Patria Husada Blitar	Jl. Raya Sawahan Pojok Kecamatan Garum, Blitar	-8.07513	112.19865	5	
+perpustakaan STIKES Widyagama Husada	Jalan Taman Borobudur, Malang Kota	-7.93659	112.63360	5	
+Majlis Dzikir wa Ta'lim ''Asmaul Husna''	Jalan Soewondo Rendole Muktiharjo Kecamatan Margorejo, Pati	-6.75000	111.01701	5	
+STIKES Widyagama Husada	Jalan Sudimoro 16, Malang	-7.93558	112.62711	5	
+Villa Murni Husen	Jl. Srikaton Gundulan RT5 RW1, 57792, Karanganyar	-7.66527	111.11736	5	
+Husna halal mart	Magetan	-7.54820	111.45502	5	
+Al Husna Darul Ulum	Rejoso Peterongan, Jombang	-7.54376	112.27699	5	
+STIKES Dian Husada Mojokerto	Jl. Raya Teras No.4, Mojokerto Kabupaten	-7.50241	112.45911	5	
+Akademi Kebidanan Husada Jombang	Jombang	-7.53275	112.27548	5	
+Gedung Sabha Husada Bakti	Tulungagung	-8.05571	111.90846	5	
+Klinik Destya Husada	Blitar	-7.99989	112.10493	5	h
+Majlis Dzikir wa Ta'lim ''Asmaul Husna''	Jalan Soewondo Rendole Muktiharjo Kecamatan Margorejo, Pati	-6.74192	111.01781	5	
+Apotek Wado Husada	Blora	-7.20051	111.50446	5	h
+Husein Bjr	Jl. Pahlawan Kota Probolinggo	-7.75644	113.21494	5	
+Tirta Husada Farma Group	Jl. Tondonegoro No.17, Pati	-6.75224	111.04360	5	
+Apotek bintara husada	59181, Pati, Indonesia	-6.89133	111.09827	5	h
+𝗛𝘂𝘀𝗻𝗮 𝗕𝗲𝗮𝘂𝘁𝘆 𝗦𝗸𝗶𝗻𝗰𝗮𝗿𝗲	Jalan Raya Taman Bunga 23, Sidoarjo	-7.36680	112.76585	5	
+Pondok Pesantren Darul Ulum Al-Husainy	Dang Lanjang Kampak, Bangkalan	-7.00507	112.94192	5	
+Hush Puppies	Sogo Tunjungan Plaza, Jalan Embong Malang 21, Surabaya	-7.28143	112.74477	5	
+Hush Puppies	Sogo Tunjungan Plaza, Jalan Embong Malang 21, Surabaya	-7.26146	112.73944	5	
+Apotek Teja Husada Farma	Jl. Panglima Sudirman No.1A, Malang Kabupaten	-8.11218	112.57634	5	h
+Akademi Kebidanan Dharma Husada	Jalan Penanggungan 41, Kediri	-7.81991	111.99905	5	
+Radiologi RS Husada Utama Lt.3	Prof. Dr. Moestopo, Surabaya	-7.25857	112.77777	5	h
+Klinik Bangga Husada	Wonogiri	-7.82660	111.13976	5	h
+Masjid Al Husna	Sidoarjo	-7.49865	112.70598	5	m
+MTs Al Husna	JL. KH. Mokhazin, Probolinggo	-7.79172	113.42780	5	
+Hasta Husada	Jalan Mulyosari Mas 69, Surabaya	-7.26008	112.79871	5	
+Lalapan cak husain	Jalan b.s.riyadi, Malang Kota	-7.96521	112.62794	5	f
+Masjid Al-Husna	Jember	-8.23361	113.63313	5	m
+Gerbang Belakang RSU Karsa Husada Batu	Unnamed Road, Batu	-7.87341	112.52384	5	h
+Smks Kesehatan Mulia Husada	Sumenep	-7.01402	113.85897	5	
+Graha Puspa Husada	RSU dr. Saiful Anwar, Malang Kota	-7.97231	112.67246	5	h
+Pangsit Mie Ayam Husna	Jl. Ki Ageng Gribig, Malang Kota	-7.98229	112.66165	5	f
+Rumah Sakit Hutama Husada	Jalan Manggar 134, Jember	-8.33144	113.61787	5	h
+Husna Bird Farm	Jl. Simo Rejo XII No.3, Surabaya	-7.25582	112.71199	5	

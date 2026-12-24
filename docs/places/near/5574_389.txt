@@ -1,0 +1,5 @@
+kim bakery	Jl. Randualas Jl. Banjarjo 1, Ponorogo	-7.79198	111.49451	8	f
+Kantor Desa Lembah	Kantor Desa Lembah, Ponorogo	-7.78724	111.49862	6	
+Lapangan Desa Purwosari	Jl. Ahmad Yani, Ponorogo	-7.79981	111.49641	6	
+Angkringan Ineke Cell	padangan, Madiun	-7.78592	111.48617	6	
+Bidan Susrini	Madiun	-7.78624	111.49913	4	h

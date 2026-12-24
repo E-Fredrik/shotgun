@@ -1,0 +1,22 @@
+Puskesmas Mentaras	Jl. Raya Mentaras, Gresik	-6.97523	112.45666	9	
+Aldam Mart	Jl. Raya Mentaras, Gresik	-6.97410	112.45130	9	f
+Depot Restu	Dukun, Jl. Raya Mojopetung, Gresik	-6.97537	112.45747	8	f
+UD. Bumi Jaya	Jalan Raya, Gresik	-6.97385	112.45518	8	
+Pondok Pesantren Hidayatulloh Tebuwung Dukun Gresik	Gresik	-6.96944	112.44366	8	
+Echoustic Music	Jl. Raya Mentaras, Gresik	-6.97949	112.44881	8	
+Abe Jaya Ternak	jl cendrawasih tebuwung dukun gresik	-6.97992	112.44037	7	
+Warung Nis0r Bar0ngan Tebuwung Dukun Gresik	Gatra Serdadu Arteb, Dukun	-6.96864	112.44362	7	c
+Kantor Dinas Upt Dinas Pertanian Dukun	Dukun	-6.96983	112.44855	7	
+Balai Dusun Sidobangun	Gg. Sidobangun, Gresik	-6.97474	112.45723	7	
+Tebuwung	Gresik	-6.97614	112.45038	7	
+Pesantren Hidayatulloh Tebuwung	Jalan Raya Tebuwung, Gresik	-6.97645	112.44067	6	
+Sman 1 Dukun	Gresik	-6.97695	112.45798	6	
+Karya Tani	Desa Mentaras, Kec. Dukun, Gresik	-6.97846	112.44927	5	
+POLSEK Dukun	Jalan Raya Mentaras, Gresik	-6.97042	112.44959	5	
+Warkop Coffe Beldek	Gresik	-6.97059	112.44994	5	c
+SMA Negeri 1 Dukun	Jalan Raya Mentaras Mentaras, Mentaras, Gresik	-6.97690	112.45793	5	
+Toko Iis Agen Nasa	Gresik	-6.97602	112.45607	5	s
+ROTOR (galow)	jalan raya lowayu dukun gresik	-6.96858	112.44487	5	
+J&T Cargo Gresik Dukun (GSK002A)	Jalan Raya, RT.11/RW.04, Gresik	-6.97585	112.45893	4	
+Kedai Assalamualaikum	Jl. Raya Mojopetung, Gresik	-6.97534	112.45733	3	c
+Warung Kopi Yono	Rejosari, Gresik	-6.97200	112.45226	3	c

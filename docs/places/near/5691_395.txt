@@ -1,0 +1,389 @@
+Hotel Slamet	Jalan PB Sudirman 45, Bondowoso	-7.91279	113.82577	9	
+Laboratorium Safari	Jl. Ahmad Yani No.10, Bondowoso	-7.91420	113.82068	9	
+SMP YIMA Islamic School	Jalan HOS Cokroaminoto 32, Bondowoso	-7.91718	113.83870	9	
+Madrasah Ibtidaiyah At-Taqwa	Jl. Imam Bonjol No.16, Bondowoso	-7.91270	113.82054	9	
+Depot JOJO	Jalan Diponegoro, Bondowoso	-7.91101	113.82050	9	f
+Hotel Baru	Jalan RA Kartini 26, Bondowoso	-7.91086	113.82423	9	
+Gereja Katolik Santo Yohanes Penginjil	Jl. Ahmad Yani No.20, Bondowoso	-7.91517	113.82015	9	m
+TK At Taqwa	JL. Letnan Sutarman No.8, Bondowoso	-7.91312	113.82101	9	
+Masjid Al Awwabin	Jl. K. H. Asyari, Bondowoso	-7.91394	113.83624	9	m
+Le Minerale Ampera Toko	Jl. kh . Agus Salim, Bondowoso	-7.91133	113.82816	9	f
+Pusat Sepeda Listrik Pasifik Bondowoso	Jalan Teuku Umar 1 62, Bondowoso	-7.91536	113.82792	9	
+Ma'had Al Irsyad Al Islamiyyah Bondowoso	Jl. Supriyadi, Bondowoso	-7.91759	113.83263	9	
+Toko Jaya Indah	Jl. Teuku Umar No.52, Bondowoso	-7.91432	113.82736	9	
+Bondowoso Ijen Bamboo Homestay	Jl. Kolonel Sugiono No.26, Bondowoso	-7.91583	113.83096	9	
+Rumah Makan Vita	Jl. RE Martadinata No.39A, Bondowoso	-7.91491	113.82529	9	f
+BCA KCP Bondowoso	Jl. KH. Wahid Hasyim No.63, Bondowoso	-7.91284	113.82987	9	a
+NAF Parfum	Jl. RE Martadinata, Bondowoso	-7.91475	113.82446	9	
+ATQIA Bondowoso	Jalan HOS Cokroaminoto 17, Bondowoso	-7.91678	113.83730	9	
+Seblak Cipan	Notaris Niko, Jalan Kolonel Sugiono, No. 7 Pertokoan Kanan J, Bondowoso	-7.91638	113.83043	9	f
+Rumah Sakit Bhayangkara	Jalan Jend. Pol. S. Judhodiharjo No.12, Bondowoso	-7.91115	113.82210	9	h
+Jaya Swalayan	Jalan Re. Martadinata, Indonesia, Bondowoso	-7.91521	113.82659	9	f
+Gladiator Futsal	Jalan Supriyadi, Bondowoso	-7.91815	113.83344	9	
+Avocado F1	Jl. Diponegoro No.10, Bondowoso	-7.91123	113.82095	9	f
+Kantor Pos Bondowoso	Jl. Jaksa Agung Suprapto No.9, Bondowoso	-7.91427	113.82339	9	
+GPdI Bethel Bondowoso	Jl. RE Martadinata No.115, Bondowoso	-7.91500	113.82774	9	m
+SD Negeri 01 Kotakulon	Jalan Letnan Sutarman 12, Bondowoso	-7.91245	113.82121	9	
+SMPN 1 Bondowoso	Jl. Letnan Karsono No.3, Bondowoso	-7.91187	113.82270	9	
+BelanjaOK.com	Perumahan Cemara Baru Jl. Dr. Wahidin Sudiro Husodo No.10, Bondowoso	-7.90981	113.82751	9	
+Toko Doni	Jl. Ra. Kartini, Bondowoso	-7.91142	113.82443	9	
+Bondowoao	Jalan Letnan Suparman 8, Bondowoso	-7.91450	113.82321	9	
+C'Bezt Fried Chicken	Timur BCA, Bondowoso	-7.91311	113.83141	9	f
+CV.Adiputra Utama Motor	JL. KH Wahid Hasyim No.188 Blindungan, Bondowoso	-7.91317	113.83040	9	
+Masjid Al-Ikhlas	Jl. Supriyadi, Bondowoso	-7.91747	113.83272	9	m
+Pengadilan Agama Bondowoso	Jl. Jaksa Agung Suprapto No.01, Bondowoso	-7.91295	113.82408	9	
+SD Darut Thalabah	Jalan KH. Ghozali No.90, Bondowoso	-7.91369	113.83562	9	
+Apotek Safari	Jalan Raya Puncak Cisarua, Bondowoso	-7.91420	113.82037	9	h
+SD Negeri Blindungan 1	Jl. kh . Agus Salim No.82, Bondowoso	-7.91066	113.82748	9	
+SDK Indra Siswa	Jl. Letnan Sudiono No.33, Bondowoso	-7.91701	113.82240	9	
+Pojok Wareg	Jl. Ra. Kartini No.42, Bondowoso	-7.91009	113.82492	9	f
+Zirro Pizza	Jl. Kh. Zainul Arifin, Bondowoso	-7.91357	113.82051	9	f
+Alfamart Kh.Asyari	Jalan KH Asyari 17, Bondowoso	-7.91384	113.83710	9	
+Toko Podo Seneng	Jl. Teuku Umar No.10, RT.036/RW.008, Bondowoso	-7.91349	113.82755	9	f
+BPN Kabupaten Bondowoso	Jalan Imam Bonjol 5, Bondowoso	-7.91610	113.82955	9	
+My Gym Fitness and Aerobic Centre	Jl. Kolonel Sugiono No.7, Bondowoso	-7.91688	113.83000	9	
+Rameyza Wisata Indonesia	Jalan Diponegoro 19, Bondowoso	-7.91142	113.82082	9	
+Bakso Solo Kencana	Jl. Imam Bonjol No.29, Bondowoso	-7.91646	113.82953	9	f
+Pusat Aksesoris Handphone	Jalan Imam Bonjol 27, Bondowoso	-7.91565	113.83018	9	
+SDN Dabasah 1	Jalan Ahmad Yani 1, Bondowoso	-7.91305	113.82155	9	
+Ruang OSIS SMKN 1 Bondowoso	Jalan HOS Cokroaminoto 110, Bondowoso	-7.91834	113.83827	9	
+Aisyah Collection	Unnamed Road, Bondowoso	-7.91783	113.82823	9	
+Pendopo Agung Kab Bondowoso	Alun - Alun, Bondowoso	-7.91188	113.82372	9	
+SD Al Irsyad	JL. Imam Bonjol I, No. 37, Kademangan Kulon, Bondowoso	-7.91589	113.83346	9	
+Green View Bondowoso	Bondowoso	-7.90346	113.83813	9	
+Pondok Pesantren Al Irsyad Islamiyah	Jalan S Supriyadi 144, Bondowoso	-7.91759	113.83308	9	
+Shinta Salon & Spa	Jl. Imam Bonjol No.19, Bondowoso	-7.91572	113.83288	9	
+Museum Kereta Api Bondowoso	Mandaluki Kademangan Bondowoso	-7.91695	113.82934	9	
+Anang Studio	Jl. HOS Cokroaminoto No.72, Bondowoso	-7.91975	113.83438	9	
+Pondok Pesantren Azzahro	Jl. Imam Bonjol No.533, Bondowoso	-7.91448	113.83421	9	
+tomoro coffe Alun alun bondowoso	Jl. RE Martadinata, Bondowoso	-7.91445	113.82339	9	c
+Toko hamdalah-nova	Jalan KH Agus Salim 29, Bondowoso	-7.91209	113.82780	9	
+Istana Motor	Jalan KH Wahid Hasyim 63, Bondowoso	-7.91317	113.83044	9	
+Cahaya Utama Mobil	Jalan Imam Bonjol 70, Bondowoso	-7.91555	113.82823	9	
+Toko Kidang Kencana	Jalan RE Martadinata Kali Nangkaan Dabasah Kec. Bondowoso	-7.91417	113.82743	9	
+TK Aisyiyah Bustanul Athfal	Jl. KH Ahmad Dahlan No.18, Bondowoso	-7.91124	113.82307	9	
+Grosir Roket Mini Moto	utara hotel baru, Jl. Ra. Kartini No.41, Bondowoso	-7.91055	113.82455	9	
+Lapas Kelas IIB	Jl. Jaksa Agung Suprapto No.05, Bondowoso	-7.91348	113.82358	8	
+Pesantren Darunnajah	Jalan Sekar Putih Indah, Bondowoso	-7.90250	113.82861	8	
+Dinas Kesehatan Kabupaten Bondowoso	Jalan Imam Bonjol 13, Bondowoso	-7.91611	113.82881	8	
+Inspektorat Daerah Kabupaten Bondowoso	Jl. Ahmad Yani No.19, Bondowoso	-7.91589	113.82034	8	
+Shakila Busana	Jl. Teuku Umar, Bondowoso	-7.91428	113.82751	8	
+Masjid Agung At-Taqwa	Jl. Letjen Sutarman, Bondowoso	-7.91272	113.82094	8	m
+Birunya Cinta Phone Cell	Bondowoso	-7.91501	113.82522	8	
+Orkes Gambus Jalsah Yamani	Bondowoso	-7.91359	113.83749	8	
+PC IPNU Bondowoso	Jalan KH Agus Salim 85, Bondowoso	-7.91059	113.82655	8	
+DeeShopp Bondowoso	Jln Ra Kartini, Bondowoso	-7.91039	113.82505	8	
+Berlian Bakery	JL KH. Ashari No.288, Bondowoso	-7.91377	113.83478	8	f
+Rm Lezat	Jalan PB Sudirman 75, Bondowoso	-7.91292	113.82658	8	f
+Rudi Sport	Jl. RE Martadinata No.18, Bondowoso	-7.91514	113.82720	8	
+Dapur Heny	Jalan HOS Cokroaminoto 78, Bondowoso	-7.91967	113.83427	8	
+Pemda Bondowoso	pusat kota dilingkungan alon alon, Bondowoso	-7.91468	113.82181	8	
+Taman Surya	Jalan Zainal Arifin Kauman Kotakulon Kec. Bondowoso	-7.91798	113.82027	8	f
+Khalid Cell	Jl. Imam Bonjol Komp. Terminal Bondowoso No.27	-7.91621	113.83214	8	
+Tb. Jembatan Baru	Jl. Imam Bonjol No.12 B, Bondowoso	-7.91597	113.83000	8	
+Pom Bensin Pejaten	Jalan Kyai Haji Wahid Hasyim, Bondowoso	-7.91409	113.83990	8	g
+Toko Al-Madinah	Jl. KH. Asyari No.303, Bondowoso	-7.91390	113.83785	8	
+Depot Jempol	Jl. Letjen Suprapto No.75, Bondowoso	-7.91916	113.82145	8	f
+Toko Al Hadi	Jl. RE Martadinata Jalan Laksamana Laut No.54, Bondowoso	-7.91484	113.82541	8	
+NU Kabupaten Bondowoso	Jalan KH Agus Salim 85, Bondowoso	-7.91079	113.82745	8	
+Depot Banyuwangi	JL Ki S. Mangunsarkoro No.8, Bondowoso	-7.91709	113.82871	8	f
+Pelangi Busana	Jl. P.b. Sudirman No.130, Bondowoso	-7.91310	113.82755	8	
+Snack Leonard	Jl. Letnan Sudiono No.4, Bondowoso	-7.91630	113.82179	8	
+Sumber Kilat UD	Jalan Kol. Soegiono 17, Bondowoso	-7.91537	113.83215	8	
+Galaxi Toko	JL Laks L Jl. RE Martadinata No.60, Bondowoso	-7.91478	113.82471	8	
+Martabak Lamiyem	samping Polisi Militer/ Dinkes Bws, Jl. Imam Bonjol No.80, Bondowoso	-7.91524	113.83065	8	f
+Ijen Bondowoso homestay	Jl Diponegoro Gg1/19 Kotakulon, Bondowoso	-7.91154	113.82083	8	
+MA Al Khairiyah	Jalan KH Asyari 326, Bondowoso	-7.91408	113.83809	8	
+Pecel Madiun Pak Muh	Jl. Diponegoro, Bondowoso	-7.91153	113.82150	8	f
+Bermi	Jl. P.b. Sudirman No.55, Bondowoso	-7.91276	113.82623	8	
+Dimsum E Manan Depot JOJO	Jalan RE Martadinata 16, Bondowoso	-7.91494	113.82469	8	f
+Billy & Dimmy Warung	Bondowoso	-7.91000	113.82690	8	f
+Bondowoso Smart Phone	Jl. P.b. Sudirman, Bondowoso	-7.91274	113.82450	8	
+Junior Highschool Of Indra Prastha	Jl. Ahmad Yani No.20, Bondowoso	-7.91539	113.82008	8	
+Indho Busana	Jl. Teuku Umar No.56, Bondowoso	-7.91435	113.82736	8	
+BUANA CELL Bondowoso	Jalan KH Wahid Hasyim 168, Bondowoso	-7.91324	113.83160	8	
+Alfamart	Jl. Panglima Sudirma-433234 Kel.Dabasan, Bondowoso	-7.91275	113.82461	8	s
+Dsp Barbershop	Jl. Supriyadi No.50, Bondowoso	-7.91862	113.83355	8	
+Shaba Bina Praja	Bondowoso	-7.91489	113.82290	8	
+Exotic	Jalan Letnan Sudiono, Bondowoso	-7.91551	113.82275	8	f
+Dodo Toys	Jl. P.b. Sudirman No.114, Bondowoso	-7.91298	113.82717	8	
+Gletser Clothing	Jl. RE Martadinata Gg. 4 No.22, Bondowoso	-7.91500	113.82546	8	
+Sekolah Dasar Luar Biasa Negeri 05 Badean	Jalan Jenderal A Yani Gg Perintis 64, Bondowoso	-7.90915	113.82581	8	
+Samurai Paint Bondowoso	Jalan Teuku Umar 11, Bondowoso	-7.91368	113.82768	8	
+Saef parfume Bondowoso	Jalan Imam Bonjol 47, Bondowoso	-7.91576	113.83034	8	
+Pojok Gallery	Pertokoan PJKA, Jl. Imam Bonjol, Bondowoso	-7.91544	113.83044	8	
+Conato Cafe & Bakery	Jl. Diponegoro, Bondowoso	-7.91132	113.82107	8	c
+Western Union	Jl Pb Sudirman No 1, Jember	-7.91220	113.82407	8	
+Western Union	Jl Letnan Karsono No 4 Bondowoso	-7.91172	113.82173	8	
+Jakarta Collection	JL KH. Hasyim Ashari No.330, Bondowoso	-7.91417	113.83859	8	
+Warung Lumintu Pak Kromo	JL. Letjen Sudiono No.03, Bondowoso	-7.91483	113.82317	8	f
+Cafe Isoen	Jl. Veteran No.34, Bondowoso	-7.91584	113.82841	8	c
+UD. Putra Harapan	Jalan KH Hasyim Ashari 330, Bondowoso	-7.91414	113.83856	8	
+UD. Budi Motor	Jalan Ki Mangunsarkoro 21, Bondowoso	-7.91763	113.82866	8	
+BOY Production	Jl. HOS Cokroaminoto, Bondowoso	-7.91954	113.83508	8	
+Rental Ps3 & Ps4 Bondowoso - Gerbong Game	Jl yos sudarso, blindungan (Pinggir jalan), Bondowoso	-7.91139	113.82802	8	
+LKP Asri	JL. KH Agus Salim No.25, RT.17/RW.05, Bondowoso	-7.91062	113.82687	8	
+Bank Jatim KC Bondowoso	Jl. Letnan Karsono No.1, Bondowoso	-7.91147	113.82221	8	a
+Texas Perfume	Jl. Imam Bonjol Ruko Depan Terminal Kav No A-1, Bondowoso	-7.91565	113.83195	8	
+Jojo Resto n Coffee	Jl. Diponegoro No.22, Bondowoso	-7.91101	113.82044	8	f
+Buana Bike	Jalan K.H.Wahid Hasyim 168, Bondowoso	-7.91324	113.83160	8	
+The Sisters Official	Jl. Supriyadi No.50, Bondowoso	-7.91838	113.83365	8	
+Pm One Shop	Jl. RE Martadinata Jalan Laksamana Laut, Bondowoso	-7.91474	113.82380	8	
+Hiib Milk Drink	Jl. RBA Ki Ronggo No.18, Bondowoso	-7.90979	113.82251	8	c
+Jembatan Ki Ronggo	Bondowoso	-7.90784	113.82321	8	
+Kopi Arabica dan Kopi Robusta Asli Bondowoso	Jalan Supriyadi 1, Bondowoso	-7.91804	113.83389	8	c
+SD Negeri 03 Kotakulon	Jalan Saliwiryo Pranowo Gg SDN 3 -4, Bondowoso	-7.90177	113.83091	8	
+Warung Bu WATIK	Jl. Veteran, Bondowoso	-7.91574	113.82834	8	f
+Stasiun Kraksaan	Bondowoso	-7.91691	113.82941	8	
+Buana Cell	Jl. P.b. Sudirman No.19, Bondowoso	-7.91257	113.82485	8	
+DRK Cafendistro	Jalan RBA Ki Ronggo 777, Bondowoso	-7.90898	113.82285	8	c
+Alun Alun Bondowoso	Jalan Ahmad Yani, Bondowoso	-7.91329	113.82304	8	
+SMA Negeri 3 Bondowoso	Jl. Supriyadi No.50, Bondowoso	-7.91820	113.83443	7	
+Dinas Perumahan Dan Kawasan Pemukiman	Jalan Imam Bonjol Mandaluki Kademangan Kec. Bondowoso	-7.91541	113.83007	7	h
+LPPL Radio Mahardhika	Jl. Letnan Karsono No.47, Bondowoso	-7.91237	113.82294	7	
+Alfamart	"Jl. HOS Cokroaminoto Kel, RT.02/RW.01", Bondowoso	-7.91841	113.83699	7	s
+Bondowoso Pomade Store	Jl. KH. Wahid Hasyim No.473, Bondowoso	-7.91344	113.83308	7	
+avocado.bws	Senyum Media, Jalan Santawi 98, Bondowoso	-7.91120	113.82133	7	f
+Puskesmas Tegalampel	Jl. RBA Ki Ronggo, Bondowoso	-7.90180	113.82564	7	
+Garasi Azmy 24/7 jual beli mobil second	Jalan Supriadi 33, Bondowoso	-7.91939	113.83431	7	
+Kantor POLRES Bondowoso	Jl. Veteran No.1, Bondowoso	-7.91553	113.82890	7	
+Dj music n sport	Jalan Kartini 6, Bondowoso	-7.91124	113.82452	7	
+Terminal Bus Bondowoso	Jl. Imam Bonjol, Bondowoso	-7.91608	113.83148	7	
+GBI Mojopahit Bondowoso	Jl. Kolonel Sugiono No.36, Bondowoso	-7.91582	113.83093	7	m
+Bank Central Asia	Jalan KH Wahid Hasyim 63, Bondowoso	-7.91284	113.82987	7	a
+SMK Negeri 1 Bondowoso (High School)	Jalan KH Wahid Hasyim, Bondowoso	-7.91324	113.82908	7	
+Bank BRI	Jl. Teuku Umar 10, Bondowoso	-7.91426	113.82729	7	a
+GKI Bondowoso	Jl. Yos Sudarso 147, Bondowoso	-7.91418	113.82259	7	m
+Rumah Makan Padang Pagi Sore	Jl. Letjen Sudiono No D, Bondowoso	-7.91347	113.82191	7	f
+Soto Blindungan	KH Haji Agus Salim, Kecamatan Bondowoso	-7.91119	113.82816	7	f
+Kantor Cabang NU Bondowoso	Blindungan, Kecamatan Bondowoso	-7.91052	113.82661	7	
+analisis data statistik (spss, amos) bondowoso	jalan kh agus salim gg. taman rt.08/03 no. 58 blindungan, bondowoso	-7.91028	113.83031	7	
+Bank BNI 46	Jl A Yani No 46, Bondowoso	-7.91645	113.82056	7	a
+Anaga Cafe	Jalan Letjen Suprapto, Bondowoso	-7.91696	113.82240	7	c
+SD Yima Islamic School	Jalan KH Asyari 326, Bondowoso	-7.91436	113.83815	7	
+Alfamidi	Diponegoro, Kecamatan Bondowoso	-7.91153	113.82099	7	f
+Mixue	Jl Diponegoro, Kecamatan Bondowoso	-7.91165	113.82103	7	f
+NSC Finance Bondowoso	Jalan Imam Bonjol 06, Bondowoso	-7.91561	113.83210	7	
+Nasi Goreng Arif	Jl. Bondowoso Jember, Kecamatan Bondowoso	-7.91543	113.82040	7	f
+Lamongan Indah Seafood	Jl Bondowoso - Jember	-7.91555	113.82002	7	f
+Warung Nasi Bu Banjir	Jl. Veteran, Kecamatan Bondowoso	-7.91492	113.82787	7	f
+Cafe Tridaruu	Jalan Letnan Sudiono No.2, Kali Nangkaan, Bondowoso. (CAFE T, Kecamatan Bondowoso	-7.91541	113.82233	7	c
+Toko Pangestu	Jln. RE. Martadinata, Bondowoso	-7.91514	113.82738	7	
+Warung Pojok 1	Jalan Imam Bonjol 27, Bondowoso	-7.91619	113.83209	7	f
+Bank BTN Bondowoso	Jalan Ahmad Yani, Bondowoso	-7.91453	113.82055	7	a
+BNI 46 KC BONDOWOSO l Whatshapp 0816868673	Jalan A. Yani 26, Bondowoso	-7.91598	113.82017	7	
+Sahara Anak	Jalan Teuku Umar 1 26, Bondowoso	-7.91453	113.82725	7	
+Toko Amin	Jalan RE Martadinata, Bondowoso	-7.91487	113.82526	7	
+Kaldera Ijen Purba	Jalan Letnan Karsono 3, Bondowoso	-7.91176	113.82269	7	
+Warung dan Angkringan Mr Bond	Jalan Letjen Suprapto 40A, Bondowoso	-7.91797	113.82172	7	c
+GPIB Jemaat Immanuel Bondowoso	Jl. Letnan Sudiono No.18-22, Bondowoso	-7.91631	113.82238	7	m
+Sumber Kasih	Jalan KH Wahid Hasyim, Bondowoso	-7.91284	113.83012	7	
+UPT Pelayanan Sosial Lanjut Usia	Bondowoso	-7.90681	113.82558	7	
+Showroom Mutiara Mobil Bondowoso	Jalan KH Asyari 326, Bondowoso	-7.91415	113.83810	7	
+Kali Kijing	Bondowoso	-7.91260	113.83654	7	
+Fundraising Lazismu Bondowoso	Bondowoso	-7.91633	113.82124	7	
+Indomaret	Jalan Ahmad Yani 8-10, Bondowoso	-7.91269	113.82114	7	s
+SMK Manbaul Ulum	Jl. Kitogo ambarsari tangsil wetan wonosari bondowoso	-7.91531	113.83749	7	
+Lesehan Alun Alun Bondowoso	Jalan Jaksa Agung Suprapto, Bondowoso	-7.91423	113.82317	7	
+Aula ex. Infokom Bappeda Bondowoso	Bondowoso	-7.91481	113.82265	7	
+TK Indra Rini	Jalan Sudiono 33,Dabasah,Bondowoso	-7.91550	113.82266	7	
+Monumen Gerbong Maut	Jl. Amir Kusman, Bondowoso	-7.91407	113.82198	7	
+Makam Al Habib Ahmad bin Umar Al Aydrus	Jl. KH. Asyari, Bondowoso	-7.91322	113.83683	7	
+Kali Nangkaan	Bondowoso	-7.91556	113.82778	7	
+Gsjpdi Batu Karang	Bondowoso	-7.91109	113.82176	7	m
+Padepokan Yamani	Jl Kh Ashari, Bondowoso	-7.91260	113.83828	7	
+Kademangan Utama Residence	Kademangan Bondowoso	-7.91892	113.83737	7	
+RM Pagi Sore	Jl. Letnan Sudiono No.5, Bondowoso	-7.91523	113.82301	7	f
+Toko Plastik Barokah	Bondowoso	-7.91555	113.83791	7	
+Stasiun Bangsal	Bondowoso	-7.91691	113.82941	7	
+Bunda Shop Threefa	Bondowoso	-7.90184	113.82767	7	
+Kejaksaan Negeri - Bondowoso	Jalan KH Zainul Arifin, Bondowoso	-7.91350	113.82075	7	
+Anugerah Hotel	Jl. Mayjen Sutoyo No.12, Bondowoso	-7.91691	113.82076	6	
+Deluna Beauty	Jl PB Sudirman, Bondowoso	-7.91334	113.82586	6	
+Pecinan-China town	Jalan P Sudirman 70, Bondowoso	-7.91281	113.82636	6	
+Pizza Hut Indonesia (Official)	KPPN Bondowoso, Jalan Ahmad Yani 86	-7.91632	113.82610	6	f
+Bodaz Garage	Jalan Tlogosari 12, Bondowoso	-7.91562	113.83138	6	
+Bakso Tenis Mie Ayam Tulungagung	Jl. RE Martadinata No.2, Bondowoso	-7.91517	113.82710	6	f
+Hotel Grand	Jalan KH . Agus Salim, Lumbung, Blindungan, Kec. Bondowoso	-7.91053	113.82672	6	
+Bakso Sumo	Jalan Raya Situbondo Blk. Timur Kademangan Kec. Bondowoso	-7.91421	113.83978	6	f
+GKI Bondowoso	Jl. Yos Sudarso No.147B, Bondowoso	-7.90938	113.82330	6	m
+Lana Salon	Jl. Imam Bonjol No.Ruko 28, Bondowoso	-7.91644	113.82955	6	
+TK Kemala Bhayangkari 26 Bondowoso	Jalan Abdul Wahid 53A, Bondowoso	-7.90916	113.82574	6	
+Pasar Induk Bondowoso	Jl. Teuku Umar, Bondowoso	-7.91385	113.82809	6	
+Tci Mci Mul	Jalan KH Agus Salim 8, Bondowoso	-7.91044	113.82842	6	
+Indomaret A.Yani	Jl. Ahmad Yani No.57, Bondowoso	-7.91423	113.82063	6	s
+Join Kopi	Jl. kh . Agus Salim No.03, RT.12/RW.03, Bondowoso	-7.91087	113.82777	6	c
+Toko Mekkah	Jl. KH. Asyari No.303, Bondowoso	-7.91390	113.83777	6	
+Lapangan hasanudin bondowoso	Bondowoso	-7.91451	113.82320	6	
+Fun Fun Beauty and Treatment Salon	Jl. kh . Agus Salim No.28, Bondowoso	-7.91224	113.82798	6	
+SMK MUTU BWS Official	jalan sucipto yudodiharjo, Bondowoso	-7.90894	113.82278	6	
+Badan Pertanahan Nasional Bondowoso	Jalan Imam Bonjol 5, Bondowoso	-7.91576	113.82832	6	
+Kantor POS Bondowoso	Jalan Letjen Suprapto 8, Bondowoso	-7.91421	113.82218	6	
+Reborn Studioku	Jl. Ahmad Yani, Bondowoso	-7.91663	113.82025	6	
+SMA Nahdlatul Ulama 1 Bondowoso	Jalan KH . Agus Salim 85, Bondowoso	-7.90933	113.82413	6	
+Nine Coffee House	Kali Nangkaan Dabasah Bondowoso	-7.91446	113.82322	6	c
+Pangsit Mie ATA	Gang Menang, Bondowoso	-7.91411	113.82572	6	f
+SD Negeri Sekarputih 2	Jalan Jenderal Pol Sucipto, Bondowoso	-7.90385	113.82478	6	
+BPR Cinde Wilis. PT	Jalan Kyai Haji Wahid Hasyim 168, Bondowoso	-7.91374	113.83224	6	a
+Praktek Dokter Slamet Santoso	Jl. Mayjen Sutoyo, Bondowoso	-7.91680	113.82092	6	h
+Prima Rasa Lesehan	Jalan Mastrip Depan Dinas Pertanian, Bondowoso	-7.91934	113.82049	6	f
+Bondowoso Flasher	Jl. HOS Cokroaminoto, Bondowoso	-7.91987	113.83547	6	s
+Cafe Shisha 1001 Malam	Jl. Teuku Umar No.62, Bondowoso	-7.91481	113.82715	6	c
+Rafika Salon WO & Designer	jln supriadi kademangan bondowoso	-7.91779	113.83276	6	
+rocket chicken	Jl. Diponegoro No.8B, Bondowoso	-7.91141	113.82125	6	f
+NaaJani MUA & Attire	Jl. Yos Sudarso No.140, Bondowoso	-7.90936	113.82412	6	
+Dinas Perhubungan Bondowoso	Bondowoso	-7.91338	113.83366	6	
+SMA 1 Bondowoso	Dekat Stadion Magenda, Bondowoso	-7.91546	113.82520	6	
+J U K S J O	Bondowoso	-7.91518	113.82427	6	f
+Madrasah Diniyah Darus Salam	Tegal Pasir, Tamanan, Bondowoso	-7.91052	113.82151	6	
+Garskin Jember Bondowoso - GWS Gallery	Jalan Supriadi 25, Bondowoso	-7.91766	113.83262	6	
+Yayasan Sabilul Muttaqin Bondowoso	Jl. Kis Mangun Sarkoro, RT.30/RW.07, Bondowoso	-7.91911	113.82732	6	
+Swalayan Pusat Plastik	Bondowoso	-7.91689	113.83730	5	
+Praktek RUMAH SEHAT Dr. Rasmono	Jl. HOS Cokroaminoto, Bondowoso	-7.91795	113.83704	5	h
+Masjid Baiturrohim	Krajan, Jumpong, Bondowoso	-7.91171	113.82242	5	m
+Ijen View Hotel	Jalan Jend. Pol. Sucipto, Bondowoso	-7.91107	113.82211	5	
+Dinkes Bondowoso	Jl. Imam Bonjol No.13, Bondowoso	-7.91583	113.82983	5	h
+Masjid Baitul Jannah	Desa Sempolan, Tlogosari, Bondowoso	-7.91053	113.82150	5	m
+Alun-alun Bondowoso	Bondowoso	-7.91789	113.83183	5	p
+Ahass Central Buana	Jalan Panglima Besar Sudirman, Bondowoso	-7.91247	113.82446	5	
+Bank Mandiri	Jl. Letnan Sudiono No.2, Bondowoso	-7.91522	113.82278	5	a
+Kedai Kang Memedt	Jl. Kol Suaryono, Bondowoso	-7.91716	113.82988	5	c
+Kantor Agen Almatlub	Jl. Supriyadi No.50, Bondowoso	-7.91850	113.83368	5	
+alun-alun ki ronggo bondowoso	bondowoso	-7.91363	113.82318	5	p
+BAF Finance Bondowoso	Jalan Dr Sutomo 18, Bondowoso	-7.91704	113.82120	5	
+Bakso Solo Asli JAWARA	Bondowoso	-7.91692	113.82902	5	f
+Stasiun Kereta Bondowoso	Jalan Veteran, Bondowoso	-7.91567	113.82837	5	
+Pondok Pesantren Nurul Quran	Cerme, Cerme, Bondowoso	-7.91052	113.82150	5	
+Sd Negeri Dabasah 01 Bondowoso	Bondowoso	-7.91683	113.82533	5	
+Grosir Kembang Api Bondowoso	Jl. Ra. Kartini No.41, RT./RW/RW.24/07, Bondowoso	-7.91051	113.82466	5	
+Fadilah MSI Agen PB Bondowoso	Jalan KH Agus Salim 8, Bondowoso	-7.91079	113.82745	5	
+Masjid at Taqwa	Jalan Jend. Pol. Sucipto, Bondowoso	-7.90599	113.82396	5	m
+Sate Kambing Muda Bin Salamah	Bondowoso	-7.91565	113.82824	5	f
+Misa florist bondowoso	Jl. Letnan Sudiono No.13, Bondowoso	-7.91554	113.82291	5	
+Gerbong Maut Televisi	jalan KH Wahid Hasyim, Bondowoso	-7.91355	113.83304	5	
+PLUTO CELL	Jalan Letjen Suprapto 40, Bondowoso	-7.91964	113.82133	5	
+Bondowoso Central Park	Kauman Kotakulon Bondowoso	-7.91315	113.82259	5	
+Puskesmas Kademangan	Jl. Supriyadi, Bondowoso	-7.91736	113.83229	5	
+Marketing Adira Situbondo - Bondowoso	Jalan KH Wahid Hasyim 168, Bondowoso	-7.91321	113.83109	5	
+Kodim 0822	Jl. Letnan Sutarman, Bondowoso	-7.91240	113.82125	5	
+Serasacoffee	Jalan Kartini 47, Bondowoso	-7.91125	113.82451	5	c
+Yayasan Pondok Al Huda	Purbosari,Kotakulon, Kec, Bondowoso, Kabupaten Bondowoso, Ja	-7.91348	113.82368	5	
+Central Buana Motor Bondowoso	Jl. P.b. Sudirman No.11, Bondowoso	-7.91256	113.82454	5	
+New Strawberry	Jalan Imam Bonjol 17, Bondowoso	-7.91612	113.82954	5	
+Rumah Wallpaper ARJUNA	belakang masjid Annur, Jl. Imam Bonjol, Bondowoso	-7.91446	113.83293	5	
+ZOOM Game Center	Jalan KH Agus Salim 14, Bondowoso	-7.91176	113.82774	5	
+Yayasan Al Ishlah	Jalan Grujukan Dadapan, Bondowoso	-7.91164	113.82196	5	
+Balita Jaya	Jl. RE Martadinata No.10, Bondowoso	-7.91508	113.82744	5	
+Wahana Aquarium	JL.LET SUDIONO ,DEPAN GEREJA AYAM, Bondowoso	-7.91358	113.82330	5	
+Apple Hot N Cool	Jl. Mayjen Sutoyo No.10, Bondowoso	-7.91690	113.82053	5	c
+Widiya Snack	widiyashop.com Jl. Dr. Wahidin Sudirohusodo No. 10 Blindunga, Bondowoso	-7.91687	113.82880	5	f
+Widiya Snack	widiyashop.com Jl. Dr. Wahidin Sudirohusodo No. 10 Blindunga, Bondowoso	-7.91004	113.82769	5	f
+Kantor Agen Almatlub Bondowoso	Jalan Bali 10, Bondowoso	-7.91780	113.83104	5	
+Minigold Bondowoso	Jalan Sekar Putih Indah 46, Bondowoso	-7.90206	113.82774	5	
+Yayasan Al Fajri	Jalan Jenderal A Yani Gg Perintis, Bondowoso	-7.90916	113.82574	5	
+Rehab Hati Bondowoso	Bondowoso	-7.91519	113.82642	5	h
+Mie Ayam Solo P.Teguh	Jl. Mayjen Panjaitan No.18, Bondowoso	-7.91701	113.82178	5	f
+Pondok Pesantren Raudlotul Mustarsyidin	Jalan Lunggusari, Sumber Wringin, Dabasah, Kec. Bondowoso	-7.91755	113.82594	5	
+Distributor Wedang Uwuh Bondowoso	Kauman, Kotakulon, Kec. Bondowoso, Kabupaten Bondowoso, Jawa	-7.91313	113.82249	5	f
+Pinjaman dana bondowoso WA 082115551303 Proses Sehari Cair Tanpa Poton	bondowoso jawa timur	-7.91789	113.83183	5	a
+alana_garden_bws	Jalan KH Ahmad Dahlan 60, Bondowoso	-7.91256	113.82771	5	
+Dani Jaya Stationary Store	Jl. Ra. Kartini No.18, RT.021/RW.006, Bondowoso	-7.91146	113.82439	5	
+PO. TIKET Terminal Bondowoso	Jl. Imam Bonjol No.31, Bondowoso	-7.91597	113.83151	5	f
+Sahara Busana	Jl. P.b. Sudirman No.41, Bondowoso	-7.91263	113.82551	5	
+Happy Store	Jl. RE Martadinata No.81, Bondowoso	-7.91476	113.82346	5	
+BTN KCP Bondowoso	Jl. Ahmad Yani, Bondowoso	-7.91453	113.82055	5	a
+Depot Timur	Jl. Imam Bonjol No.8, Bondowoso	-7.91574	113.83017	5	f
+Pendopo Kab. Bondowoso	Bondowoso	-7.91941	113.82068	4	
+HONDA Bondowoso	Jl. A. Yani Bunderan Nangkaan Bondowoso	-7.91128	113.82063	4	
+Utama raya Supermarket	Jalan P Sudirman 45, Bondowoso	-7.91266	113.82590	4	
+piramidoutdoorgearshop	Jalan Letnan Sudiono 9, Bondowoso	-7.91531	113.82304	4	
+Pondok Pesantren Aniesah	Jalan Imam Bonjol 178, Bondowoso	-7.91548	113.82873	4	
+Kantor DPC PARTAI DEMOKRAT KAB. BONDOWOSO	Jl. Mayjen Sutoyo, Bondowoso	-7.91685	113.82088	4	
+KB RA Harapan Bangsa	Toko Plastik Gang, Bondowoso	-7.91395	113.82634	4	
+toko_bunga_bondowoso	Jalan Ahmad Yani 3, Bondowoso	-7.91469	113.82072	4	
+Angkringan Merdeka	Jl. Kolonel Sugiono No.37, Bondowoso	-7.91826	113.82887	4	c
+Nasional Elektronik	Jl. P.b. Sudirman No.43, Bondowoso	-7.91264	113.82559	4	
+Rumah Kita	Jalan Letjen Suprapto 26, Bondowoso	-7.91955	113.82252	4	
+TKKatolik Indra Rini	Jl. Letnan Sudiono 4, Bondowoso	-7.91717	113.82288	4	
+Warung Sate Madura	Jl. Imam Bonjol, Bondowoso	-7.91561	113.83098	4	f
+Cafe Palace Ice Cream	Jalan KH Agus Salim 21, Bondowoso	-7.91324	113.82944	4	f
+Gereja Bethel Indonesia Jemaat Bethani	Jalan Kol Sugiono 7-8, Bondowoso	-7.91763	113.82977	4	m
+Lapak Beli Emas Bondowoso	Depan Toko Garuda Mas, Jl. Teuku Umar, Bondowoso	-7.91356	113.82774	4	
+Rumah Sakit Siti Hatijah	Jalan Saliwiryo Pranowo, Bondowoso	-7.91046	113.82196	4	h
+Warung Stasiun	Jl. Kis Mangun Sarkoro, Bondowoso	-7.91684	113.82866	4	f
+Cafe Palace Ice Cream	Jalan KH Agus Salim 21, Bondowoso	-7.90938	113.82432	4	f
+LENSA Outdoor bondowoso	Jalan Mayjend Panjaitan 234, Bondowoso	-7.91489	113.82304	4	
+Kotakulon Utara GOR PELITA Bondowoso	Kota Kulon Bondowoso	-7.91082	113.82107	4	
+Lezat Resto Bondowoso	Jl. P.b. Sudirman, Bondowoso	-7.91279	113.82633	4	f
+Nurtanio Studio	Jl. Kolonel Sugiono No.37, Bondowoso	-7.91822	113.82890	4	c
+Straft Cell Cafe	Jl. Jaksa Agung Suprapto No.05, Bondowoso	-7.91337	113.82394	4	
+Retta Salon & Spa	Jl. Letjen Suprapto No.54, Bondowoso	-7.91997	113.82099	4	
+Mie Pangsit Ayam Jember	Jalan Letjen. Suprapto 53, Bondowoso	-7.91842	113.82181	4	f
+layak_pakai_store	Jalan KH Wahid Hasyim 473, Bondowoso	-7.91355	113.83304	4	
+Bramasta photography	Jl. P.b. Sudirman No.gg:2/52, Bondowoso	-7.91164	113.82614	4	
+Dokter Gigi Soegiarto	Jl. Letjen Suprapto, Bondowoso	-7.91982	113.82104	4	h
+Indra Sport Bondowoso	JL RE Martadinata Gang Pantekosta RT.26/RW.06, Bondowoso	-7.91584	113.82653	4	
+Kantor Notaris Sholeh	Jalan Kol Sugiono 9, Bondowoso	-7.91455	113.83304	4	
+ATM Muamalat Indomaret A. Yani	Jalan Ahmad Yani, Lumbung, Badean, Kec. Bondowoso	-7.91553	113.82293	4	
+ABC Toko	JL Panglima Sudirman No.7468211, Bondowoso	-7.91299	113.82701	4	
+Warung Bu Sayik	Jl. Kolonel Sugiono, Bondowoso	-7.91600	113.83080	4	f
+Ninety Nine ' C Photo & Video	Bondowoso	-7.91509	113.82053	4	
+Toko Sahara Baru	Jl. Teuku Umar No.16-33, Bondowoso	-7.91402	113.82755	4	
+Ekasakti Toko	Jalan Kyai Haji Agus Salim 90, Bondowoso	-7.91257	113.82796	4	
+Masjid Adz Dzakirin	Jl. kh . Agus Salim No.78, Bondowoso	-7.91075	113.82898	4	m
+Toko Mebel Eka Mulia	Jl. P.b. Sudirman No.91-93, Bondowoso	-7.91289	113.82713	4	
+Bidan Endang Tuhu	Jl. RBA Ki Ronggo, Bondowoso	-7.90126	113.82590	4	h
+Dinas Pendapatan dan Pengelola Keuangan	Jl. Letjen Suprapto, Bondowoso	-7.91862	113.82182	4	
+NSC Finance Bondowoso	Dinas Kesehatan, Jalan Imam Bonjol 13, Bondowoso	-7.91576	113.82980	4	
+SMP Al Irsyad Bondowoso	Jalan Imam Bonjol, Gg I/37, Bondowoso	-7.91540	113.82833	4	
+Perumahan Cadas Tirta Indah	Jl. Letjen Suprapto, Bondowoso	-7.91976	113.82171	4	
+Altek Cell Cetak Foto studio	Jl. Letjen Suprapto No.17, Bondowoso	-7.91962	113.82133	4	
+PPOB JB Online Plus	Jalan Kolonel Sugiono 15, Bondowoso	-7.91652	113.83051	4	
+Idola Burung	Jl. Letnan Sudiono No.3, Bondowoso	-7.91475	113.82319	4	
+Kolaborasu Farm	Jl. Ahmad Yani Gg. Nol No.32, Bondowoso	-7.91554	113.82159	3	
+Rumdin KPPN Bondowoso	Jl. HOS Cokroaminoto, Bondowoso	-7.91703	113.83729	3	
+Pupuk Sriwidjaja PT Persero	Jalan Raya Wonosari, Bondowoso	-7.91045	113.82234	3	
+Depot Jamu SHANGRI	Jalan Raya Situbondo 25, Bondowoso	-7.91253	113.82503	3	s
+Bakso Pak Kromo	Bondowoso	-7.91549	113.82291	3	f
+Tirtajaya UD	Jalan Wonosari Sumber Kalong, Bondowoso	-7.91163	113.82196	3	f
+Warung ratu	KH mansyur, Bondowoso	-7.91070	113.82276	3	c
+Usaha Tape 82	Ds.nangkaan Bondowoso	-7.90964	113.82114	3	f
+Ledokombo. PT	Jalan Grujukan Kidul, Bondowoso	-7.91020	113.82265	3	
+Istana Es Krim & Pop Ice	Jl. kh . Agus Salim No.98, Bondowoso	-7.91027	113.82626	3	f
+Andy Service Elektronik	Bondowoso	-7.91003	113.82216	3	
+Bebek Galak	Bondowoso	-7.91522	113.83057	3	f
+Depot Dua Pemuda	Gg. FlashX, Bondowoso	-7.91515	113.82525	3	f
+BPR Mitra Jaya Mandiri	Jalan Raya Situbondo 14, Bondowoso	-7.91241	113.82508	3	a
+Lumpia 77	Gang Tetong, Bondowoso	-7.91204	113.82620	3	c
+Sujame	Jl. HOS Cokroaminoto, Bondowoso	-7.91681	113.83750	3	c
+Koperasi Serba Usaha Pemerintah Kabupaten Bondowoso	Jalan Amir Kusman, Bondowoso	-7.91190	113.82182	3	
+Flash Counter	Jalan Letjen Suprapto 33, Bondowoso	-7.91718	113.82222	3	
+Dinas Pekerjaan Umum Bina Marga	Jalan Imam Bonjol 84, Bondowoso	-7.91592	113.82838	3	
+Az-Zahro	Jl. Imam Bonjol No.69, Bondowoso	-7.91569	113.83266	3	
+Dinar salon n boutique	Jalan K. Hashari 318, Bondowoso	-7.91385	113.82845	3	
+Gerai Hurma	Jalan KH Agus Salim 32, Bondowoso	-7.91207	113.82806	3	
+Toko Sepatu Tjinta	Jl. Raya Situbondo, Bondowoso	-7.91306	113.82946	3	
+Ahsana Syafila Residence Kediri	Jalan Mangunkarso No. 48, Bondowoso	-7.91736	113.82851	3	
+Depot Ayam Goreng H Asun	Jalan Re. Martadinata Kali Nangkaan Dabasah Kec. Bondowoso	-7.91537	113.82715	3	f
+Iconnect Service Iphone Bondowoso	Jl. Letnan Sudiono, Bondowoso	-7.91532	113.82298	3	
+iConnect Service iPhone Murah Bondowoso	Jalan Letnan Sudiono Nangkaan, Bondowoso	-7.91532	113.82298	3	
+Strawberry	Jalan Imam Bonjol 32, Bondowoso	-7.91658	113.82935	3	
+Lestari. UD	Jalan Supriyadi 127, Bondowoso	-7.91667	113.83211	3	s
+Ommi Houseware	Jl. P.b. Sudirman No.19, Bondowoso	-7.91259	113.82487	3	
+Mentari Computer & Cctv	Jl. RE Martadinata No.68, RW.06, Bondowoso	-7.91470	113.82447	3	
+Bermi UD	Jalan Raya Wonosari, Bondowoso	-7.90972	113.82169	3	
+Asosiasi Kontraktor Listrik Dan Mekanikal Indonesia	JL. HOS Cokroaminoto, No. 162, Kademangan Kulon, 68217, Bondowoso	-7.91863	113.83656	3	
+CDI Motor UD	Jalan KH Agus Salim 44, Bondowoso	-7.91117	113.82780	3	
+Rian Mandiri. UD	Jalan Basuki RT. 01 RW. 06, Bondowoso	-7.90998	113.82337	3	s
+Mandiri Axa Insurance	Jl. RE Martadinata No.39, Bondowoso	-7.91490	113.82527	3	
+Balai Kesehatan Ibu Anak Muna Parahita	Jl. Imam Bonjol No.29, Bondowoso	-7.91564	113.82845	3	h
+Masjid Nurul Huda	Dusun Yudomulyo, Bondowoso	-7.91021	113.82047	3	m
+AkunTani Official	Jl KH Ali Sekarputih, Bondowoso	-7.90342	113.82478	3	
+Dewa Alam Surya PT	Jl Sucipto Yudhodihardjo 9 Kompl Perum Sekar Putih Indah, Bondowoso	-7.91016	113.82221	3	
+Fatimah Bakery	Jl. Diponegoro No.24 C, Bondowoso	-7.91103	113.82055	3	f
+Toko Tape Handayani	Jl. P.b. Sudirman No.29, Bondowoso	-7.91268	113.82519	3	
+Nasi Bebek Sanjay Bws	Jalan KH Asyari 280, Bondowoso	-7.91375	113.83392	3	
+Kelas Bahasa Arab	Jalan Jawa 1, Bondowoso	-7.91803	113.83173	3	
+Arta Kencana Abadi. CV	Jalan Kol Sugiono 2,Kademangan Kulon,Bondowoso	-7.91427	113.83314	3	
+Meubel Umar-Umar	Jalan KH Wahid Hasyim 7, Bondowoso	-7.91292	113.83103	3	
+Koperasi Simpan Pinjam Asri	Jl. Diponegoro No.5, Bondowoso	-7.91132	113.82069	3	

@@ -1,0 +1,40 @@
+BDI Bukit Doa Immanuel	Sukolilo, Jl. Junggo Sukolelo, Pasuruan	-7.68873	112.65144	9	m
+Taman Doa Santa Perawan Maria di Fatima	Pilangsari, Gesi, Jl. Raya Gesi - Sragen	-7.33983	110.99007	9	m
+Warung Makan Doa Si Embok	Jl. KH. Mimbar No.92, Jombang	-7.53258	112.23550	9	f
+Taman Doa Pasionis Malang	Jl. Raya Pandanlandung No.48b, Malang Kabupaten	-7.96882	112.58730	9	m
+Rumah Doa GPdI BETHSEAN	Jl. Griya Bhayangara Permai No.9 Blok DD2, Sidoarjo	-7.42818	112.67108	9	m
+Doa ibu bengkel cat mobil	Jalan Raya empunala, Mojokerto	-7.46311	112.45617	9	
+Doa Ayah Kopi	Sidomulyo Gg. VI No.104, Mojokerto Kota	-7.46674	112.43151	9	c
+Rujak Jambu Kristal - Doa Bersama - Taruna Wage	Jl. Taruna No.75, Sidoarjo	-7.36853	112.70965	9	f
+Doa Ibu Laundry	Jl. Raya Candi VI C No.218, Malang Kota	-7.95341	112.60056	9	
+Apotek Doa Ibu	Jalan Raya, Sampang	-6.90447	113.28035	8	h
+Warung Doa Mande	Jl. Trunojoyo No.17, Malang Kabupaten	-8.14657	112.56966	8	f
+Warung Tenda Doa Ibu	Depan UD harapan, Jl. Raya Tubanan Lama I Jl. Nongko Kerep N, Gresik	-7.05795	112.57679	8	f
+Sas Doa Ibu Parfum	Kupang Gn. Tim. Gg. V Raya, Surabaya	-7.28174	112.72137	8	
+Pecel Lele DOA IBU	Jl. Mastrip. Karangpilang Surabaya	-7.33993	112.69763	8	f
+Toko Doa Ibu	Jl. Kp. Malang Tengah I No.67, Surabaya	-7.27514	112.73465	8	
+Toko Susu Doa Ibu	Jalan Pahlawan 24, Madiun Lor Kel., Mangu Harjo, Madiun, 631	-7.64586	111.51814	8	
+Apotik Doa Sehat	Jl. Stasiun, Tuban	-6.89894	112.05846	8	h
+Persekutuan Doa Agape	Jalan Raya Sukomanunggal Jaya 29, Surabaya	-7.27249	112.69823	8	
+Rumah Doa GMS		-7.97220	112.85156	8	
+Rumah Doa Getsemani	Jl. Kedung Banteng, Malang Kabupaten	-8.36580	112.71451	8	m
+Bakso Super Doa Ibu	Jl. Pulo Wonokromo No.38, Surabaya	-7.30097	112.73586	7	f
+Taman Doa Alpha Omega	Gereja St. Maria Diangkat Surga, Karanganyar	-7.55717	110.87505	7	m
+Persekutuan Doa Agape	Jalan Raya Sukomanunggal Jaya 29, Surabaya	-7.26891	112.69415	7	
+Nasi Goreng Doa Ibu	Jl. Adityawarman, Kecamatan Jombang	-7.54956	112.23875	7	f
+Warkop Cap Doa Ibu	Jalan Kelud 1, Malang	-7.98017	112.62614	7	f
+UD. DOA IBU	Jln Raya Kludan No. 35, Sidoarjo	-7.50102	112.70476	7	
+Doasis	Trans snow world mall, Lantai 1, Menanggal, Waru, Surabaya, 	-7.33808	112.72858	7	f
+Kardus Balap Doa Ibu	kismorejo jl.mandala raya No.rt03/07,jumok,Kec.jaten,kebupat, Kecamatan Tasikmadu	-7.57776	110.90939	7	
+GBI Maker_doamalam	Jalan Dharma Husada 112, Surabaya	-7.26752	112.78215	7	m
+Villa Durian doa yatim Sejahtera	Seaa jubel, Mojokerto	-7.66290	112.56557	7	
+Rumah Doa Getsemani	Jl. Raya Bandara Juanda, Sidoarjo	-7.38255	112.75376	6	m
+Bukit Doa Imanuel Prigen	Surabaya	-7.24058	112.74879	6	m
+warung lalapan sambal ijo doa ibu	Jalan Mayjend Panjaitan 5, Lumajang	-8.13088	113.20937	6	f
+DOAN Restaurant Malang	Jalan Kapten Pierre Tendean 8C, Malang	-7.98679	112.62875	6	f
+Donat Doank	Gg. Wijaya Kusuma II, Tuban	-6.89298	112.05006	6	c
+Parkir Bus Taman Doa Ngrawoh	Sragen	-7.34200	110.99088	5	
+Warung Doa Ibu	Kuliner SKJ, Jl. Sunan Kalijogo No.22, Tuban	-6.89354	112.04636	5	f
+Paguyuban Doa Santo Petrus	Jl. Pandan Arum No.18, Malang	-7.95062	112.62442	5	
+Pangkas Rambut King Doa	Jl. Wonokusumo Jaya No.122, Surabaya	-7.22444	112.75462	5	
+Masakan Padang Doa Mande	Jl. H mukmin No.8, Sidoarjo	-7.38987	112.72697	5	f

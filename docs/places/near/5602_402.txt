@@ -1,0 +1,48 @@
+Al-Ittihad Hospital	Jalan Raya, Blitar	-8.05930	112.05292	9	h
+Masjid AL FITHRAH Blitar	Jl. Raya Kolomayan Wonodadi, Blitar	-8.05694	112.04652	9	m
+Kantor Kecamatan Srengat	Jl Kediri Blitar	-8.05925	112.05256	9	
+Imigrasi Blitar	Blitar	-8.05983	112.05634	9	
+R.ali Rsu Al Ittihad	jl. raya Togokan Srengat Blitar	-8.05946	112.05293	9	
+Darisa shop	Jl. Raya Kolomayan Wonodadi, Blitar	-8.05687	112.04099	8	
+AN STORE - Amirul Ollshop Dermojayan	Dsn. Demangan Rt. 1 Rw. 3 Ds, Blitar	-8.05365	112.04478	8	
+PSD Sound System	Blitar	-8.05695	112.04095	8	
+Toko Pertanian Anugerah Tani	Jl. Mastrip No.05/RW.01, Blitar	-8.05840	112.05057	8	f
+Bojana Group	Jl. Raya Kediri - Blitar, RT.05/RW.01	-8.05897	112.05287	8	
+Waterpark 3G	srengat-blitar	-8.05671	112.05695	8	
+Salon Surya Dewi	Jl. Raya Kediri - Blitar	-8.04566	112.04935	8	
+laptopitstore / Farasyha Store	jalan raya Kediri blitar	-8.05869	112.05170	8	
+Masjid Yayasan Amal Bhakti Muslim Pancasila Srengat Blitar	Togogan, Blitar	-8.05920	112.05437	8	m
+Fresco Chicken	Jl. Raya Bening, Blitar	-8.04375	112.05106	7	f
+Kantor Pos Srengat	Jl. Mastrip, Srengat	-8.05817	112.04900	7	
+BANK ARTHA PRAJA Kota Blitar	Jalan Mastrip 75, Blitar	-8.05965	112.05550	7	
+Angkringan Sego Bakar Srengat	Jln.Mastrip Srengat, Blitar	-8.05947	112.05358	7	f
+SPBU Pertamina	Blitar	-8.05941	112.05367	7	g
+Kali Bening (vattendrag i Indonesien, Jawa Timur, lat -8,05, long 112,	Blitar	-8.04871	112.05885	7	
+Mhd Lesehan	Jalan Raya, Blitar	-8.05991	112.05630	7	f
+Patria Palace Hotel	Jalan Mastrip 60, Blitar	-8.05961	112.05550	7	
+MI Darussalam Kolomayan	Blitar	-8.05660	112.04328	6	
+Arjuna Weddinggallery	Jalan Raya Kediri-Blitar 01	-8.04923	112.04906	6	
+Kuliner INDRA JAYA	Jalan Mastrip 45, Blitar	-8.05965	112.05550	6	f
+Sanggar Senam Idolla	Blitar	-8.04622	112.05360	6	
+Bsc Multimedia	Jalan Raya Kediri-Blitar	-8.04988	112.04926	6	s
+Nawawi Gypsum	Blitar	-8.05381	112.05193	6	
+Salon Rias Kimberlie	Salon Rias Kimberlie, Tulungagung	-8.04394	112.05022	6	
+Brewog Audio Profesional	jalan Ngantru togogan Srengat Blitar	-8.05749	112.05727	6	
+Queen Rabbani	Jalan Bali 231, Blitar	-8.05965	112.05550	5	
+SPBU Pertamina Pasti Pas	Jl. Raya Kediri - Blitar	-8.04935	112.04922	5	g
+Mustika Toko	Jl. Anggrek No.31, Blitar	-8.05211	112.04848	5	f
+Puraperkasa jaya. PT	Jl. Anggrek, Blitar	-8.05155	112.04581	5	s
+Saelur Servis	Jl. Raya Kediri - Blitar	-8.05171	112.04930	5	
+SLB-C.D Ngudi Hayu	Jl. Raya No.001, Blitar	-8.05831	112.04926	5	
+Hand Asta Sih	Jln.Raya Togogan, Kec.Seengat, Kab.Blitar Jawa Timur Indones	-8.05868	112.05169	5	f
+𝗰𝗮𝗻𝘀𝗸𝗮𝗻𝗮 𝗺𝗮𝗸𝗲 𝘂𝗽	jalan raya kediri blitar	-8.05868	112.05169	5	
+Honda Mpm Pare	jl blitar kediri kawedusan	-8.05868	112.05169	5	
+Hairfit salon	jln.raya Kediri, Blitar	-8.04944	112.04923	5	
+Surya Plastik Srengat	Jl. Masjid, Srengat, Blitar	-8.05954	112.05457	5	
+Rukun Optik	Jalan Anggrek 63, Blitar Kabupaten	-8.05170	112.04804	5	
+Sanggar Senam Kendedes	Blitar	-8.05792	112.04881	5	
+Magang Jepang LPK Taruna Blitar	Blitar	-8.05696	112.05536	5	
+Angkringan Dek Vanes	RT.004/RW.004, Blitar	-8.04356	112.04909	4	c
+Lapangan Desa Dermojayan	Blitar	-8.05033	112.05087	3	
+Koizora Indonesia	Srengat, Blitar	-8.05139	112.04927	3	
+SERVICE KOMPUTER LAPTOP & PRINTER - CnC COMPUTER	Blitar	-8.05003	112.05275	3	

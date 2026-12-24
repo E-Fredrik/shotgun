@@ -1,0 +1,588 @@
+Palm Park Hotel & Convention	Jl. Kapas Krampung No.45, Surabaya	-7.24757	112.75832	9	
+Bromo Park Hotel	Jl. Dr.Sutomo No.70, Probolinggo	-7.74862	113.21748	9	
+New Grand Park Hotel	Jl. Samudra No.3-5, Surabaya	-7.24056	112.74318	9	
+Taman Pinus Campervan Park	Jalan Langsep No.412 Jalibar, Batu	-7.90402	112.52210	9	
+Complang Park	Dsn. Gondang, RT.06/RW.01, Kediri	-7.91210	112.05630	9	
+Mojosemi Forest Park	Jl. Tawangmangu-Plaosan No.5, Magetan	-7.66471	111.21702	9	
+Amansaka Villa Park	Jalan Raya Beji 110, Batu	-7.89536	112.55218	9	
+Jawa Timur Park	Jl. Raya Oro-Oro Ombo No.9, Batu	-7.88810	112.52946	9	
+Nangkula Park	Jl. Raya Bono, Tulungagung	-8.11361	111.88157	9	
+Pondok Jatim Park Hotel and Cafe	Jl. Kartika No.3, Batu	-7.88219	112.52538	9	
+Kasembon Park	Jl. Raya Kasembon, Malang Kabupaten	-7.78197	112.31037	9	
+Jawa Timur Park 1 Batu Malang	Jalan Kartika 2, Batu	-7.88388	112.52475	9	
+Regent's Park Hotel Malang	Jl. Jaksa Agung Suprapto No.12-16, Malang Kota	-7.96977	112.63273	9	
+Jawa Timur Park	Jalan Ir. Soekarno 144, Batu	-7.89955	112.55308	9	
+Klub Bunga Theme Park Hotel	Jl. Kartika No.1, Batu	-7.88551	112.52149	9	
+The Lawu Park	Jl Tawangmangu-Magetan KM 9 Bulakrejo Gondosuli Tawangmangu, Karanganyar	-7.66394	111.17651	9	
+Tirtasani Water Park	Tirtasani Royal Resort 1, Malang	-7.90902	112.62785	9	
+Utama Sport Center Water Park	Jl. Mayjen Sungkono No.78, Trenggalek	-8.05597	111.69812	9	
+Tugu Durian Park	Tugu Durian Park, Tulungagung	-7.97141	111.85705	9	
+wisata padi park	dsn tameng,padi,kec.gondang,kabupaten mojokerto,jawa Timur	-7.61192	112.48145	9	
+Sriwulung Bike Park	Dsn. Rembang, Ds. Banjar Licin Banyuwangi	-8.19652	114.25436	9	
+Keraton Water Park	Jalan Gatot Subroto No. 8, Brotonegaran, Ponorogo	-7.87323	111.46219	9	
+Millward's Offroad Park Prigen	Jl. Kaliandra, Pasuruan	-7.73056	112.67085	9	
+Joglo Park	Jalan Pacet No.KM.3, Mojokerto Kabupaten	-7.63801	112.53456	9	
+Wahana Wisata Pundungsari Park	Pundungsari,, Tempursari, Lumajang, Indonesia	-8.27986	112.97260	9	
+Kumon Royal Park Kutisari	No. 62 B, Ruko Royal Park, Jl. Kutisari Selatan II, Surabaya	-7.33457	112.74431	9	
+Memorial Park Kediri	Jalan Pahlawan Kusuma Bangsa 93, Kediri Kota	-7.81752	112.02724	9	
+Master Park Purwodadi	Jl. Gajahmada No.10 purwodadi jawa tengah, Grobogan	-7.08717	110.89540	9	
+Parkiran Sebrang Alfamidi	Jl. Kedinding Lor No.9, Surabaya	-7.22181	112.77586	9	s
+Batu Ekonomis Park (BEP)	Jl. Raya Gangsiran Wetan No.315, Batu	-7.91289	112.54856	9	
+Newtown Park Juanda	Jl. Newton Park Juanda, Sidoarjo	-7.42574	112.77066	9	
+Sleep Center Sungkono Park	Sungkono, Bussines Park, Jl. Mayjen Sungkono Jl. KH Abdul Wa	-7.29283	112.70688	9	
+Waterboom Tiara Park	Jl. Kaliurang No.158, Jember	-8.16628	113.73070	9	
+Master Park Purwodadi	Jalan Gajah Mada 10, Grobogan	-7.09405	110.90688	9	
+Garuda Park	Jalan Veteran, Kediri Kabupaten	-7.75886	112.17551	9	
+Magetan Park	Jl. Pahlawan No.14, Magetan	-7.65183	111.33755	9	
+Panderman Gravity Park	Jalan Suropati 123, Batu	-7.87302	112.51392	9	
+Toko pertanian PARK EKO	Sedarat Kel., Balong, Ponorogo, Indonesia	-7.95464	111.42458	9	
+Kolam Renang Asril Park	Jl. Indrokilo Utara, Malang Kabupaten	-7.84068	112.69141	9	
+Coffee Parking	Jl. Irawan No.16, Ponorogo	-7.87489	111.46636	9	c
+D Premier Park Residence	Jl. Sunan Giri, Malang Kabupaten	-8.12610	112.58929	9	
+Pacet Mini Park	Jalan Raya Pacet 47, Mojokerto	-7.66157	112.53661	9	
+Perum de Bougenville Park	Teluk Grajakan, Malang Kota	-7.94246	112.65282	9	
+Semeru Park Hotel	Jalan Ir H Juanda 3, Pasuruan	-7.64320	112.91167	9	
+Permata Water Park	Regency, Permata Sidoarjo, Jl. Raya Kludan	-7.50302	112.70284	9	
+Sumber Dandang Park	Jl. Raya Jagil, Pasuruan	-7.67198	112.65176	9	
+Selecta Recreational Park	Jalan Raya Selecta 1, Batu	-7.81856	112.52599	9	
+Waterboom Ayu Rezeki Park Official Account	Jl. KH. Mansyur Krajan 1, Krepangan Selatan, Kerpangan, Kec., Probolinggo	-7.72035	113.49339	9	
+Askara Park	Jl. Panglima Sudirman No.19, Batu	-7.86985	112.52285	9	f
+Bamboo Mewek Park	Tunjungsekar, Malang	-7.92893	112.63280	9	
+Gangsar Park	Jl. Sumber Pasir No.136, Malang Kabupaten	-7.97314	112.73729	9	
+Warujunction Park	Jl. RA Kartini Warujayeng Kecamatan Tanjunganom, Nganjuk	-7.59940	111.90231	9	
+Tenggir Park	Karanganyar	-7.63001	111.13293	9	
+Wisata River Park	Jawuh Kweden Ngetos, Cepoko	-7.68286	111.81844	9	
+Jawa Timur Park 2 Batu Malang	Jalan Oro Oro Ombo 9, Batu	-7.87353	112.52638	9	
+Outbound Wisata Agro Park Tuban	Dusun Bentaor, Desa Klumpit, Kecamatan Soko, Tuban	-7.03385	111.92657	9	
+Outbound Wisata Agro Park Tuban	Dusun Bentaor, Desa Klumpit, Kecamatan Soko, Tuban	-7.06204	111.92043	9	
+Sumber Dandang Park	Jagil, Gambiran, Kec. Prigen, Pasuruan, Jawa Timur	-7.66805	112.65795	9	
+Big Stone Park	Jl. Anjasmoro, Jombang	-7.70365	112.36559	9	
+Pandanwangi Royal Park	Blk. A No.23, Malang Kota	-7.95793	112.65754	9	
+DeDurian Park	Dusun Segunung, Desa Carangwulung, Kec. Wonosalam, Jombang	-7.70030	112.38924	9	
+Park And Ride Mayjen Sungkono	Jalan Mayjen Sungkono 124, Surabaya	-7.28983	112.71506	9	p
+Banyuwangi Park	Jl. Raya Jember Km. 7, Dadapan, Kabat, Banyuwangi	-8.36511	114.13808	9	
+Greenland Palazoo Park	Jl. Gajah Mada, Kediri Kabupaten	-7.79183	112.03042	9	
+Heavenland Park Sidoarjo	Jl. Raya Lkr. Timur, Sidoarjo	-7.48160	112.72556	9	
+Gardenia Arcapada Park	Jl. Imam Bonjol, Lumajang	-8.13347	113.21368	9	
+The Legend Stars Park	Jalan Ir Soekarno 144, Batu	-7.89780	112.55302	9	
+Dedurian Park Wonosalam Jombang	Wonosalam Kel., Wonosalam, Jombang, Indonesia	-7.70620	112.37286	9	
+De Durian Park	segunung,carang wulung wonosalam, Jombang	-7.56384	112.21967	9	
+Park Jeong Hwan Grill - Tunjungan Plaza 6	Tunjungan Plaza 6, Lt 4, Surabaya	-7.26144	112.73854	9	f
+Perumahan Green Park Wonokoyo	XMC4+324, Green Park Wonokoyo, Wonokoyo, Kec. Kedungkandang, Malang	-8.02907	112.65099	9	
+K-Park Resto	Jl. Raya Kasembon No.28, Malang Kabupaten	-7.78157	112.31048	9	f
+Parkir Timur	Jalan Pemuda, Surabaya	-7.26582	112.74986	9	
+Skate & BMX Park Ketabang	Jl. Ketabang Kali No.2, Surabaya	-7.26399	112.75027	9	
+Bromo Tengger Semeru National Park	Jalan Raya Tumpang 200, Malang	-8.00707	112.76112	9	
+Taman Petrokimia Park	Jl. Cengkeh No.1, Gresik	-7.15578	112.64593	9	
+Bromo Tengger Semeru National Park	Jalan Raya Tumpang 200, Malang	-8.01563	112.72170	9	
+Wendit Water Park	Malang Kabupaten	-7.95457	112.67358	9	
+Absolute Industrial Park	Jl. Raya Bringkang, Gresik	-7.30703	112.56467	9	
+Tirtoyoso Park	Jalan Manyar Tirtoyoso Selatan 8, Surabaya	-7.28691	112.77223	9	
+Taman Nasional Baluran (Baluran National Park)	Jalan Raya Situbondo-Banyuwangi KM 35	-7.92078	114.38793	9	
+Parkiran Penyebrangan Labuan Lalang Pulau Menjangan	Labuan Lalang Teluk Terima, Buleleng	-8.14361	114.53979	9	
+Dino Park Batu Malang	Jalan Raya Beji 110, Batu	-7.89692	112.55302	9	
+HSBC Bank Darmo Park	Darmo Park 1, Blok IA no. 1-2, Jl. Mayjen Sungkono, Surabaya	-7.29120	112.71704	9	a
+Perumahan Green Park Wonokoyo	XMC4+324, Green Park Wonokoyo, Wonokoyo, Kec. Kedungkandang, Malang	-8.02995	112.65516	9	
+Predator Fun Park	Jalan Raya Tlekung 314, Batu	-7.91264	112.54806	9	
+Bromo Tengger Semeru National Park	Malang Kabupaten	-8.01388	112.85336	9	
+mojo_kembangsore_park	Pasar Rakyat Mojo Kembangsore Park, Kembang Sore, Petak, Kec	-7.67066	112.53967	9	
+Resto Park Cafe	Jalan H R Muhammad 383, Surabaya	-7.28518	112.69710	9	f
+Mojosemi Forest Park - Magetan - Jawa Timur	MOJOSEMI FOREST PARK, Jl. Raya Sarangan Jl. Cemoro Sewu No.K	-7.66505	111.21729	9	
+Srikandi Park	Jl. Raya Tulus Ayu No.26, Malang Kabupaten	-8.01821	112.76217	9	
+Water Park Sumberudel Blitar	Jalan Kali Brantas 31, Blitar	-8.09197	112.16569	9	
+Dino Park Batu Malang	Jalan Raya Beji 110, Batu	-7.89281	112.54980	9	
+Punokawan Park	Taman Wisata Desa Banaran, Kediri Kota	-8.03698	111.86784	9	
+Grand Peninsula Park	Dukuh Sutorejo, Kec. Mulyorejo, Surabaya	-7.25970	112.79295	9	
+Padusan Park	jalan air panas desa Padusan Kecamatan Pacet, Mojokerto Kabupaten	-7.68156	112.54301	9	
+Padusan Park	jalan air panas desa Padusan Kecamatan Pacet, Mojokerto Kabupaten	-7.68415	112.54625	9	
+O2 Park	Jl. Raya Mulyosari No.366 A, Surabaya	-7.27253	112.79587	9	
+Bermi Eco Park	Jl. Ayerdingin, Probolinggo	-7.95910	113.49402	9	
+Pascamp Park	Cawan Paspan Glagah Banyuwangi	-8.20501	114.31939	9	
+Pascamp Park	Cawan Paspan Glagah Banyuwangi	-8.21197	114.33591	9	
+Ngebel Adventure Park	Desa Ngebel Kecamatan Ngebel Kabupaten Ponorogo Provinsi Jaw	-7.79397	111.62640	9	
+Suroboyo Carnival Park	Jalan Ahmad Yani 321, Surabaya	-7.34537	112.73214	9	
+KTG Jungle Water Park Ketegan Tanggulangin	Jalan Raya Ketegan, Jl. K.H Mashum Achmad, Sidoarjo	-7.49660	112.68385	9	
+Suruan Eco Park Tuban	Suruan Tuwiri Wetan Merakurak Tuban	-6.88566	111.98090	9	
+Museum Jatim Park 2	Jalan Oro-Oro Ombo, Sidoarjo	-7.35410	112.78787	9	
+Sakura Park Blitar	Jalan Trisula 1, Blitar	-8.03377	112.25262	9	
+Tutur - Welang Bike Park Jawa Timur	Jalan Puntir, Purwosari, Indonesia, Pasuruan	-7.76820	112.76726	9	
+SunCity Water and Theme Park	Jl. S. Parman No.2, Madiun	-7.62237	111.53494	9	
+D'Park City Malang	Perumahan Persada Bhayangkara Blok F 5, Pangentan, kecamatan	-7.88801	112.66985	8	
+Sentono Water Park Bancar	Desa bancar kecamatan bancar, Tuban	-6.78126	111.77238	8	
+Puri Berlian Park	Jalan Raya Rembang-Blora km.07	-6.70566	111.35506	8	
+Cluster Oakwood Park CitraLand Surabaya	Sambikerep, Surabaya City, East Java 60217	-7.27703	112.65179	8	
+The Lawu Park	Jl Tawangmangu-Magetan KM 9 Bulakrejo Gondosuli Tawangmangu, Karanganyar	-7.67159	111.16223	8	
+Bromo Transit Park	Jalan Raya Petungsewu- Duwet, Malang Kabupaten	-8.01878	112.77258	8	
+Parkir Mobil TP 6 & TP 3	Four Point, Tunjungan Plaza, Surabaya	-7.26138	112.73883	8	p
+Siti Soendari Bike Park	Unnamed Road, Krajan Dua, Burno, Senduro, Lumajang Regency, 	-8.05902	113.04028	8	
+Jawa Timur Park 3 kota batu	Beji Ngemplak jln saminto, Batu	-7.89258	112.54988	8	
+Batu Villa Park	Jalan Mustari, Batu	-7.87573	112.52219	8	
+D'fresh Park Rengel	Rengel Kel., Rengel, Tuban, Indonesia	-7.06267	112.00321	8	
+Grand Peninsula Park Dharmahusada Mapan	Surabaya	-7.26996	112.78989	8	
+Cimory Dairyland Farm Theme Park Prigen	Jl. Raya Prigen No.8, Pasuruan	-7.68029	112.64035	8	
+mojo_kembangsore_park	Pasar Rakyat Mojo Kembangsore Park, Kembang Sore, Petak, Kec	-7.60546	112.53194	8	
+Bromo Tengger Semeru National Park	Malang Kota	-7.96665	112.61636	8	
+Parkiran Blangkon	Jl. Raya Sumbersekar No.73, Malang Kabupaten	-7.92218	112.57365	8	
+Wonosalam City Park	Surabaya	-7.23551	112.62737	8	
+Diamond Park Residence	Raya Juanda, Sidoarjo	-7.38575	112.75223	8	
+Sukolilo Park Regency	Jl. Park Regency, Surabaya	-7.28791	112.81161	8	
+Parkir Makam Bung Karno	Jalan Dr. M. Hatta 66, Blitar	-8.08998	112.17192	8	p
+Natura Food Park	Jl. Stadion, Sidoarjo	-7.43762	112.72421	8	f
+Embun Bening KedungOmbo Park	Ds rambat kec geyer kab grobogan Jawa Tengah ( barat wisata 	-7.02328	110.92146	8	
+Aura Park Malang	Jl. Puncak Landungsari N0 58, Malang	-7.92840	112.59028	8	
+Madakaripura Forest Park, Probolinggo, East Java	Desa Negororejo, Kecamatan Lumbang, Probolinggo, Jawa Timur , Lumajang	-8.13333	113.21700	8	
+De Naila Park	Jl. Pahlawan Mubin, Wedoroanom, Kec. Driyorejo, Kabupaten Gr	-7.31596	112.59063	8	
+Swan Menganti Park Residence	swan mennganti park, blok i No.08, Gresik	-7.26001	112.58620	8	
+Blitar Park Wisata	Jalan Raya Pojok Garum, Blitar	-8.06910	112.20515	8	
+Tirtoyoso Skate Park	Capore Ardirejo Panji, Situbondo	-7.71236	114.01291	8	
+Aura Park Malang	Jalan Bandung 58, Malang	-7.89127	112.65948	8	
+Tretes Treetop Adventure Park	Jl. Raya Trawas ,Desa Lumbangrejo, Pasuruan	-7.67716	112.62473	8	
+Wisata Jawa Timur Park 3 Batu Malang	Jalan Ir Soekarno 144, Batu	-7.89822	112.55355	8	
+Special Economic Zone Halal Industrial Park Sidoarjo - HIPS	Jl. Veteran km. 5,5 ( lingkar timur ) SAFE ‘n’ LOCK Eco Indu	-7.45169	112.68681	8	
+Special Economic Zone Halal Industrial Park Sidoarjo - HIPS	Jl. Veteran km. 5,5 ( lingkar timur ) SAFE ‘n’ LOCK Eco Indu	-7.45050	112.66367	8	
+Wisata Klurak Eco Park Pacet	Kembangbelor, Pacet	-7.66414	112.56474	8	
+Laguna Thematic Park	Jl. Banteng Blorok No.157, Blitar	-8.15190	112.15776	8	
+Special Economic Zone Halal Industrial Park Sidoarjo - HIPS	Jl. Veteran km. 5,5 ( lingkar timur ) SAFE ‘n’ LOCK Eco Indu	-7.46087	112.75866	8	
+Lawang Park Residence	Lawang, Malang, Indonesia, Malang Kabupaten	-7.83453	112.69730	8	
+Barokah Park (penginapan)	Jl. Raya Asembagus, Krajan, Wringinanom, Asembagus, Kabupate	-7.75103	114.23451	8	
+Brilliant Water Park	Plunturan, Ponorogo	-7.86667	111.45000	8	
+Mojosemi Forest Park - Magetan - Jawa Timur	Magetan	-7.68321	111.25301	8	
+Eco Park Bremi	Eco Park, Probolinggo Kabupaten	-7.95853	113.48895	8	
+Dungus Forest Park	Jalan Raya Kare, Madiun	-7.68672	111.61697	8	
+Kopi Parkir Cafe	Jl. Rajek Wesi, Batu	-7.85454	112.49020	8	c
+Dino Park	Jl. Ir. Soekarno No.112, Batu	-7.89796	112.55401	8	
+Loji Campervan Park	Tulungrejo Gandusari	-7.95950	112.34717	8	
+Park Royal Regency	Park royal Regency, Blk. Q2 No.23, Sidoarjo	-7.42840	112.70943	8	
+Wisata Klurak Eco Park Pacet	Kembangbelor, Pacet	-7.66158	112.56245	8	
+Panorama Park Official	Jalan Lowokjati 17, Malang Kabupaten	-7.88224	112.70731	8	
+Parkiran Pakde Om	Jl. Raya Sumbersekar No.73, Malang Kabupaten	-7.92220	112.57367	8	f
+Saraswati Royal Park	Ulesari, Tirtomoyo, Kec. Pakis, Malang, Jawa Timur 65154	-7.92404	112.69225	8	
+Parkit dan Lovebird Ring KZR93 Surabaya	Pantai Kenjeran Surabaya	-7.24298	112.79847	8	
+Mahagoni Grand Park - Probolinggo	tukul, Probolinggo Kabupaten	-7.92102	113.11765	8	
+Masjid Al Ikhlas Swan Park	Pelemwatu Kel., Menganti, Gresik, Indonesia	-7.27576	112.58173	8	m
+Singapure Park	Ds Karangsari, Rejotangan, Tulungagung	-8.12691	112.02478	8	
+Grand Arya Park	Jalan Kepel, Lumajang	-8.08625	113.24300	8	
+Tirtayasa Park Kediri	Jalan Ahmad Yani 5, Kediri Kota	-7.81241	112.03143	8	
+Suwono Indah Park -SIP	DS.Hargo mulyo kec.Ngrambe, Ngawi	-7.51809	111.22707	8	
+EJD KINCO Pacet Bike Park	Wisata pemandian air panas Pacet, Nganjuk	-7.67066	112.53967	8	
+Mojosemi Dino Park	Jl. Raya Sarangan KM 5, Plaosan, Magetan, Jawa Timur	-7.68411	111.25134	8	
+Gading Education Park	Ngerjo, Desa Gading, Kecamatan Tugu, Trenggalek	-8.06017	111.66585	8	
+Kenjeran Park	Jalan Pantai Ria Kenjeran Kenjeran Bulak Kenjeran Kec. Bulak, Surabaya	-7.24726	112.80143	8	
+Kenjeran Park	Jalan Pantai Ria Kenjeran Kenjeran Bulak Kenjeran Kec. Bulak, Surabaya	-7.24814	112.79903	8	
+park2park925	Jl. Anggrek, RT: 004 RW: 003, Desa Mojowangi, Kecamatan Mojo, Kabupaten Jombang	-7.63380	112.29936	8	
+park2park925	Jl. Anggrek, RT: 004 RW: 003, Desa Mojowangi, Kecamatan Mojo, Kabupaten Jombang	-7.53411	112.24687	8	
+Plataran L'Harmonie - West Bali National Park	West Bali National Park, Jl. Raya Seririt – Gilimanuk, Pejar, Singaraja	-8.14022	114.56036	8	
+Meiji Park Café at Shoji Land	Perumahan Shoji Land, Sambiroto, Karangtanjung, Kec. Candi, Sidoarjo	-7.48855	112.69913	8	c
+Parkiran Pasar Singosari	Jalan Raya Singosari, Malang Kabupaten	-7.89372	112.66631	8	p
+Alas Purwo National Park	Banyuwangi	-8.55731	114.35095	8	
+Warung Gowes Pinine Bike Park	Jalan Krajan 2, Malang	-7.98697	112.72117	8	c
+Notorejo Industrial Park "Mitra Jangkrik Tulungagung"	Jalan Raya Notorejo, Tulungagung	-8.08976	111.82733	8	
+Bromo Mount National Park	Wonokitri, Pasuruan Kabupaten	-7.89286	112.91106	8	
+Park Sunrise	Jl. Wonorejo Indah Timur No.38, Surabaya	-7.31192	112.80003	8	
+Outbound Jatiwangi Park Tuban 0812-4954-8615	Desa Tuwiri Wetan Kecamatan Merakurak, Tuban	-6.89559	112.05056	8	
+Sigura-gura GREEN PARK	Jl. Candi VI D, Karangbesuki, Kec. Sukun, Kota Malang, Jawa 	-7.95655	112.60033	8	
+Swan Menganti Park Residence	swan mennganti park, blok i No.08, Gresik	-7.25931	112.58165	8	
+Tanjung Water Park	Grobogan	-7.05703	111.18213	8	
+Waterland Park	Jl. Nasional 15 No.54, Mojokerto Kabupaten	-7.51521	112.42324	8	
+Mulyosari Central Park Hotel	Jl. Raya Mulyosari No.121, Surabaya	-7.26638	112.79665	8	
+Parkir Depan Coffee and Eatery	Jl. Slamet Riadi No.15, Kediri Kota	-7.82026	112.02311	8	c
+BCL Park	Rembang	-6.70825	111.35672	8	
+Parkir Mobil Grand City	Jl. Gubeng Pojok No.19, Surabaya	-7.26198	112.75035	8	p
+Bromo Mountain National Park East Java Indonesia	Surabaya	-7.24819	112.75189	8	
+Nara Park Surabaya	Jl. Medokan Sawah Timur X , Medokan Ayu, Kec. Rungkut, Surab	-7.33157	112.80369	8	
+Kreasi Park (Dapur Move On Panjaitan)	Jl. D.I. Panjaitan No.62, Probolinggo	-7.74649	113.21001	8	f
+Nationaal park Bromo Tengger Semeru	Senduro	-8.01667	112.96666	8	
+Kedai 79 Dungus Forest Park	Jl. Raya Kandangan No.292, Madiun	-7.68772	111.61845	8	c
+Ocean Park	Blk. SA No.10, Surabaya	-7.23256	112.79211	8	
+Baluran National Park	Banyuputih	-7.83333	114.36666	8	
+West Bali National Park	Jembrana	-8.23806	114.46383	8	
+Perumahan Palm Park Residence	Jalan Bonorogo Taman Lawangan Daya Pademawu, Pamekasan	-7.15683	113.49005	8	
+Bromo Tengger Semeru National Park	Rembang	-7.64810	112.78111	8	
+Mojokerto Fantastic Park	Benteng Pancasila, Mojokerto	-7.47029	112.44716	8	
+New Age Cluster Park	Sidoarjo	-7.43677	112.71325	8	
+Area Parkir Air Terjun Cuban Rondo	Jl. Coban Rondo, Kabupaten Malang	-7.88221	112.47760	8	
+Merbabu Family Park	Jl. Merbabu, Malang	-7.96770	112.62589	8	
+Prime park residence Blok B3	Prime park Residence, Blok B3 No.23, Sidoarjo	-7.44202	112.59483	8	
+Havana Park	Jl. Raya Tirtasani, Malang	-7.90908	112.62520	8	
+Tawangmangu Park	Jalan Raya Lawu KM/34, Karanganyar	-7.62510	111.08649	8	
+Surabaya Parket	Jalan Tropodo Indah 29, Sidoarjo	-7.35954	112.76093	8	
+Perumahan Anvaya Park	Jl. KH. Saedang, Kediri Kabupaten	-7.91215	111.99532	8	
+Trenggalek Green Park	Jalan Brigjend Sutran 3, Trenggalek	-8.05694	111.71670	8	
+Kenjeran Park - KenPark	Kenjeran, Surabaya	-7.30800	112.71230	8	
+Green Park Regency	Green Park, Sidoarjo	-7.46618	112.72728	8	
+National Park Bromo	National Park Bromo Tengger Semeru, Probolinggo Kabupaten	-7.92292	112.96449	8	
+Perumahan subsidi Pandawa green park	jl baran temboro cemorokandang kec Kedungkandang, Malang	-7.99626	112.64573	8	
+Graha park residence	Jl.Soekarno Hatta Sukodono - Lumajang	-8.09419	113.23554	8	
+Fortune Business & Industrial Park	Jalan Tambak Sawah 3, Sidoarjo	-7.36105	112.78091	8	
+Hotel O Central Batu Near Jatim Park 3 Formerly Bunga Matahari Hotel	Jl. Suropati, Batu	-7.87494	112.52036	8	
+Hotel O MUMU HOMESTAYNearCarnival Park Surabaya	C26Jl. Siwalankerto VIII No.C-26, Dukuh Menanggal, Kec. Gayu	-7.34104	112.73576	8	
+Hotel O near Blitar Park formerly Herlingga Jaya Hotel	Hotel & Taman Patria, Jalan Sudanco Supriyadi, Bendogerit, B	-8.09088	112.18290	8	
+Dinoyo Royal Park	Jl. Mertojoyo Bar. No.14, Malang	-7.93879	112.60301	7	
+Kolam Renang Banyu Redjo Park	Ngawi	-7.41255	111.31869	7	
+Juanda City Park	Surabaya	-7.25498	112.72279	7	
+D'fresh Water Park Rengel	Tuban	-7.06544	111.99810	7	
+Park of Jami' Jember Mosque	Jember	-8.16868	113.70109	7	
+Tjerme Park	Jalan Cerme Oro-oro Dowo Kec. Klojen, Malang Kota	-7.97032	112.62595	7	
+Central Park Juanda	Jl. Pesawon Semampir, Sidoarjo	-7.36631	112.77419	7	
+Golden Park	Boyolangu, Tulungagung	-8.06496	111.90389	7	
+Central Park Melati (complex site H-25)	Komplek Perum Griya Melati Indah, Central Park Melati (CPM), Blitar	-8.10774	112.16669	7	
+Darmo Park 1	Jalan Mayjend Sungkono, Surabaya	-7.29137	112.71812	7	
+Goa Terawang Eco Park	Kunduran-Tondanan, Blora	-6.96160	111.19496	7	
+Sheza Park	Jl. Sembilang VII, Malang Kota	-7.92886	112.64558	7	
+Kanjeng Park	Jalan Sukolilo V 3, Surabaya	-7.24270	112.79797	7	
+Kambang Putih Tuban Park	Tuban, Desa Sugih Waras, Samping/Belakang Terminal Baru Tuba	-6.83717	112.01123	7	
+Perumahan Sambirejo Park	Jalan Raya Kediri-Pare, Kediri Kabupaten	-7.77246	112.13581	7	
+Adara Park	Jl. Adara Park No.D20, Lumajang	-8.18108	113.21841	7	
+Terminal and Parkir Khusu Wonorejo	Pasuruan	-7.71710	112.80427	7	
+Oma Green Park Canggu	Mojokerto Kabupaten	-7.41954	112.46997	7	
+Geo Park Karangsari	Grobogan	-7.02551	110.88992	7	
+Astonia Parkview	Jl. Domas Indah Barat No.6, Gresik	-7.28749	112.56242	7	
+Park Avenue Regency Dian Istana	Surabaya	-7.30562	112.69582	7	
+Parkir Dan Loket Wisata Tumpak Sewu	Desa Sidomulyo Kecamatan Pronojiwo Lumajang	-8.23005	112.92025	7	
+Parkir Dan Loket Wisata Tumpak Sewu	Desa Sidomulyo Kecamatan Pronojiwo Lumajang	-8.22604	112.93322	7	
+Grand City Park	Grand City Park, Jl. Grand City Park Perum Taman Legok Asri , Sidoarjo	-7.37623	112.70045	7	
+Krida Wisata Park Kudus	Jl. Gor Wergu Wetan, Kudus	-6.81479	110.85044	7	
+Parkir Timur Gelora Delta Sidoarjo	Sidoarjo	-7.44816	112.70689	7	
+To Meet Cafe - Heavenland Park	Ruko Heavenland Park, BB-26, Sidoarjo	-7.48116	112.72673	7	c
+Twins Shop & Parking School	Jalan Kelud 8, Batu	-7.86764	112.52856	7	c
+Tirta Winata Water Park	Jombang	-7.55989	112.19466	7	
+Perumahan subsidi Pandawa green park	jl baran temboro cemorokandang kec Kedungkandang, Malang	-7.99576	112.68597	7	
+Blitar Park	Blitar	-8.08076	112.19575	7	
+Kantor Pemasaran Green Park Residence	Jln Telaga Indah Ganting, Sidoarjo	-7.39476	112.70591	7	
+Ngulahan PARK	Ngulahan park\n, Rembang	-6.77120	111.57980	7	
+Perum Central Park Gunung Anyar	Jl. Raya Wiguna Timur, Surabaya	-7.34161	112.80033	7	
+Anvaya Park Residencee	jl Saedang Branggahan, Ngadiluwih, Kediri	-7.90435	111.98705	7	
+Ngrowo Bening Edu Park Kota Madiun	Jln. Salak, Kecamatan Taman	-7.63734	111.53017	7	
+The Nice Park Solo	Jalan mayor achmadi, Kecamatan Gondangrejo	-7.50947	110.85699	7	
+Tanaria Park	Jalan Prigen - Trawas, Kecamatan Prigen	-7.67677	112.62428	7	
+Batu Eco Green Park Fun & Study	Jalan Oro-oro Ombo 9, Batu	-7.88824	112.52724	7	
+Eco Green Park	Jawa Timur Park 2, Batu	-7.88836	112.52708	7	
+Parkiran Samson / Java	Jln Gajah Mada, Kecamatan Bojonegoro	-7.16399	111.88718	7	p
+Techno Park Pangan Kabupaten Grobogan	Jl. Purwodadi-Blora KM. 24, Dapurno, Wirosari, Grobogan	-7.08262	111.11577	7	
+Parkir Makam Mbah Sulaiman Mojoagung	PARKIR MAKAM MBAH SULAIMAN MOJOAGUNG, Kecamatan Mojoagung	-7.56075	112.34731	7	p
+Pergudangan Sehati Industrial Park	Jalan Raya Pilang, Peganggong, Ketimang, Kabupaten Sidoarjo,, Kecamatan Wonoayu	-7.44485	112.64825	7	
+Padi Park	Jalan Raya Gondang-Pacet Desa Padi, Kecamatan Gondang	-7.62406	112.50478	7	
+Rabbit Park	Samaan Klojen, Jurangrejo, Pandesari, Kec. Pujon, Kabupaten 	-7.85138	112.49371	7	
+La Tahzan Wunut Park - Office	Jalur Wisata Pacet Kedung Galih, Sampangagung, Kecamatan Kutorejo	-7.58934	112.53622	7	
+Hotel Regent's Park Malang	Jl. Jaksa Agung Suprapto 12-16 Malang	-7.93652	112.51712	7	
+Wpap (Welirang Penanggungan Adventure Park)	dusun kemloko, Kecamatan Trawas	-7.67888	112.58249	7	
+Museum D'Topeng Kingdom Jatim Park 1	Jalan Kartika 2, Sisir, Kec. Batu, Kota Batu	-7.88392	112.52491	7	
+Adrenalin Park	The Taman Dayu, Pasuruan	-7.65621	112.69192	7	
+Sun City Water Park Sidoarjo	Jalan Raya Pahlawan, Sidoarjo	-7.43774	112.70394	7	
+Jogging Track Green Park Regency	Perum Green Park Regency, Sidoarjo	-7.46630	112.72716	7	
+Central Industrial Park	CIP, Kecamatan Sidoarjo	-7.44608	112.75256	7	
+Park Stand 16	SUB Airport, Surabaya	-7.37536	112.79214	7	p
+Park Stand 23	SUB Airport, Sidoarjo	-7.37480	112.78966	7	p
+Oakwood Park Swimming Pool	Oakwood Park Cluster, Kecamatan Sambikerep	-7.27418	112.65070	7	
+Mijoo Studio (lenmarc Ruko Office Park 1)	Ruko Office Park I B1-8 (sebelum Lenmarc Mall) BDG, Surabaya	-7.28381	112.68227	7	
+Hadi Park Inn Surabaya	Jalan Pagesangan Baru V 6, Surabaya	-7.33454	112.71645	7	
+Bank Mandiri Cs_0811342019 Darmo Park	☎️0811342019 Ruko Darmo Park III-A No. 2, Surabaya	-7.29143	112.71861	7	a
+Park & Ride Adityawarman	Jl. Adityawarman No. 110, Kecamatan Wonokromo	-7.29228	112.72970	7	p
+Parkiran Graha Pena	Jl. Ahmad Yani No. 88, Surabaya	-7.31988	112.73174	7	p
+Lion Parcel - Northwest Park	Northwest Park Nb 3-39, Surabaya	-7.25172	112.62372	7	
+Parkir PGS	Pusat Grosir Surabaya	-7.24650	112.73284	7	p
+PALM PARK Hotel Surabaya	Jl. Kapas Krampung No. 45, Surabaya	-7.23939	112.74927	7	
+Park And Ride Kertajaya	Jl. Kertajaya No.92, Kertajaya, Kec. Gubeng, Kota Surabaya, , Kecamatan Gubeng	-7.27825	112.75388	7	p
+Lion Parcel - Eastern Park	Eastern Park Ruko B 11,Jl. Raya Sukolilo Mulia, Keputih, Kota Surabaya	-7.29416	112.81458	7	
+Resto Park Cafe (Pujasera)	Manyar Kertoarjo 110, Surabaya	-7.28235	112.77140	7	f
+Resto Park Cafe	Jalan Manyar Kertoarjo 110-112, Surabaya	-7.28050	112.77104	7	f
+Havana Water Park, Cafe & Resto	Jl. PB Sudirman No.52, Dusun Kp. Baru, Jajag, Kecamatan Gambiran	-8.44138	114.18777	7	
+Banyuwangi Park	jalan Jember Banyuwangi, Kecamatan Kabat	-8.26194	114.33752	7	
+Parkir 5 Benua Madiun BY: ST	madiun, Kecamatan Kartoharjo	-7.62506	111.52132	7	p
+BCA KCP Kas Central Park Muliosari	Jl. Raya Muliosari, Blok AB/03, Surabaya	-7.26694	112.79610	7	a
+Kolam Renang Palm Water Park	Jalan Purba 16, Pamekasan	-7.16537	113.48267	7	
+Perumahan Griya Sejahtera Park Jiwan	Desa Sukolilo Jiwan, Kecamatan Jiwan	-7.63102	111.48380	7	
+Parkiran Kampus B Unair	Universitas Airlangga Kampus B, Surabaya	-7.27089	112.75840	7	p
+D'Embung Park Pandanmulyo	Jalan Raya Dusun Jambu Pandanmulyo Kecamatan Tajinan, Malang	-8.07129	112.67908	7	
+Parkiran Plaza Surabaya	Jl. Pemuda No. 31-37, Surabaya	-7.26473	112.74987	7	p
+Darmo Park	Jl. Mayor Jendral Sungkono, Surabaya	-7.29095	112.71749	7	
+HuKo Park Tulungagung	Tulungagung	-8.04977	111.90489	7	
+Green River Park	Unnamed Road, Gresik	-7.26196	112.56995	7	
+Arjowinangun Green Park	Malang Kota	-8.04512	112.64282	7	
+Miracle Park Bromo	Krajan, Kec. Puspo, Surabaya	-7.83153	112.86552	7	
+Kweden River Park	Ds. Kweden Kec. Ngetos Kab. Nganjuk	-7.60054	111.92049	7	
+Sungkono Bussiness Park	Surabaya	-7.29276	112.70683	7	
+Parkir Bandara Juanda	Jl.Bandar Udara Juanda, Sidoarjo	-7.37382	112.79343	7	
+Adara Park II	Jl. Peltu Sawal Desa Dorogowok Kec. Kunir, Lumajang	-8.18230	113.22339	7	
+Outbound Predator Fun Park	Jalan Raya Tlekung 314, Batu	-7.91519	112.53757	7	
+Srikaton Park Arena	Desa Srikaton Kecamatan Ngantru Kabupaten Tulungagung	-8.03949	111.95698	7	
+Havana Park Malang	jalan Raya Tirtasani Kepuh Selatan Karangploso Malang,Jawa T	-7.90857	112.62717	7	
+GREEN PARK Residence	Jalan Raya Gedangan, Sidoarjo	-7.39295	112.72771	7	
+Jawa Timur Park 2 - Batu, Malang	Malang	-7.94978	112.61868	7	
+Watesari Mini Park	Watesari Mini Park, Sidoarjo	-7.42569	112.55220	7	
+Rumah Murah Subsidi de'Diamond Park	Raya kedamean, Gresik	-7.32477	112.56547	7	
+Jawa Timur Park 2 - Batu, Malang	Malang	-7.94448	112.60989	7	
+Orchid Park Regency	Orchid Park Regency\nDahanrejo, Kebomas, Gresik Regency, Eas	-7.16079	112.58846	7	
+Kepanjen Green Park	Jl. Raya Kemiri, Malang Kabupaten	-8.17288	112.55873	7	
+Ndalem Prabu Park and Eatery	Utara terminal ngluweng sarangan, Magetan	-7.67364	111.22103	7	
+Jatim Park 1 Malang	Malang	-7.96522	112.64223	7	
+Lembah Wilis Park	Jl. Raya Kresek, Madiun	-7.70088	111.62835	7	
+Skate Park Surabaya	Jalan Gubeng Pojok 410, Surabaya	-7.26399	112.75027	7	
+SL Park, Kraksaan	Probolinggo	-7.75262	113.44566	7	
+Perumahan Gresik Green Menganti & Green River Park	Jalan Diponegoro 200, Surabaya	-7.28604	112.73364	7	
+Tugu Park HoteL	Malang	-7.97708	112.63310	7	
+Grand Sinensis Park	Malang Kabupaten	-7.82864	112.67323	7	
+Juanda-Parkir Terminal Domestik	Bandar Udara Internasional Juanda Surabaya, Sidoarjo	-7.37351	112.79324	7	p
+Parkiran Bis..wisata Religi Sunan Ampel Surabaya	Surabaya	-7.22939	112.74596	7	p
+Dino Park Batu	Jatimpark, Jalan Kartika 2, Batu	-7.87000	112.52801	7	
+Puslitkoka : Eduwisata Coco Park	Pusat Penelitian Kopi dan Kakao Indonesia, Kebun Percobaan K, Jember	-8.25663	113.61152	7	
+Royal park juanda Blok BL7	Perumahan Royal Park Juanda Blok BL7, Sidoarjo	-7.41381	112.76700	7	
+Royal Park Juanda B22	Jl. Royal Park Juanda No.31, Sidoarjo	-7.41271	112.76942	7	
+Soedirman Park Residence	Jalan Panglima Sudirman, Pati	-6.76131	111.01463	7	
+RedDoorz near Baluran National Park	Jl. Pandean, Randu Agung, Wonorejo, Kec. Banyuputih, Kabupat, Situbondo	-7.92651	114.40491	7	
+Parkir Timur Plaza Surabaya	Jalan Pemuda 31, Surabaya	-7.26445	112.75016	7	s
+Taman Wisata ,nDayu PARK	Sragen	-7.46320	110.99094	7	
+Metro Park Gkb	Gresik	-7.15109	112.61256	7	
+Nyiur Melambai Family Park	Jembrana	-8.24103	114.51413	7	
+Golden park E9	Perum Golden Park Regency, blok E9, Batu	-7.90884	112.57133	7	
+SL Park, Kraksaan	Probolinggo	-7.76014	113.43906	7	
+Intan Pari Educational Park	Jl. Jend. Gatot Subroto, Karanganyar	-7.58839	110.95238	7	
+Parkiran Sunan Drajat	Jl sunan drajat, Lamongan	-6.88569	112.39038	7	
+Eastern Park Residence	Raya Sukolilo Mulia, Surabaya	-7.25291	112.79549	7	
+Metro Park Adigraha	Bandulan baru, Malang	-7.98776	112.60690	7	
+Bosstania Park	Jl. Pati - Tlogowungu, Jl. Ke Bangsri	-6.72562	111.01707	7	
+De Diamond Park Kedamean Gresik	jl. slempit, Kedamean Gresik	-7.33249	112.56684	7	
+Kingstone Park Menganti	l. Raya Pranti, Area Sawah/Kebun, Pranti, Kec. Menganti, Gresik	-7.28739	112.54865	7	
+Parkir Motor Pak Yono Sawotratap	Jl. Raden Wijaya No.4, Sidoarjo	-7.37222	112.72936	7	p
+Bromo Tengger Semeru Mountly Park	Pasuruan Kabupaten	-7.91406	112.94025	7	
+Parkiran School Bank Jack	Jl. Asparaga, Malang Kabupaten	-8.15832	112.45753	7	
+Gedung Parkir Mayjen Sungkono	Jl Mayjen Sungkono, Surabaya	-7.29185	112.71785	7	
+Parkiran Jetis	Jalan Raya Jetis No.Km.43 RT.01/RW.RT.01, Mojokerto Kabupaten	-7.40513	112.47595	7	p
+Bumi Perkemahan Klurak Eco Park		-7.67066	112.53967	7	
+Penthungan Sari Water Park	Dusun Glatik Desa Toyomarto Singosari, Malang Kabupaten	-7.87258	112.67779	7	
+Penthungan Sari Water Park	Dusun Glatik Desa Toyomarto Singosari, Malang Kabupaten	-7.85204	112.65849	7	
+Parks GOR Sampang	Jalan KH Wahid Hasyim Rw. V Gn. Sekar Sampang	-7.18727	113.24090	7	
+Dumilah Water Park	Jalan Slamet Riyadi 93, Madiun	-7.63406	111.54325	7	
+Tunjungan Water Park	Blora	-6.96764	111.38493	7	
+Water Park Marbagong	Probolinggo	-7.80496	113.30425	7	
+Havana Park malang	Jalan Karangploso, Malang Kabupaten	-7.88638	112.61138	7	
+Palazzo Park	Cluster Palazzo ParkKomplek, Jl. Raya Bumi Citra Fajar Jl. R, Sidoarjo	-7.46173	112.73232	7	
+Jatiwangi Park Merakurak	Jatiwangi Park Merakurak, Tuban	-6.88333	111.98299	7	
+Pt.karya Energi Semesta Pergudangan Biz-Park	Sidoarjo	-7.36136	112.78046	7	
+Kesambi Tree's Park	Jatianom Jatilengger Ponggok, Blitar	-8.06691	112.12151	7	
+Bromo Tengger Semeru National Park	Lumajang	-8.13470	113.21704	7	
+Raden Sekar Park	Unnamed Road, Madiun	-7.79738	111.55420	7	
+Perumahan Heavenland Park Cluster Golden Gate Blok Y-10	Perumahan Heavenland Park Cluster Golden Gate, Blk. Y No.10, Sidoarjo	-7.48338	112.72648	7	
+Cosmo Park Malang	Jalan Tombro, Malang	-7.93393	112.62911	7	
+Water Park 3 Kab,kediri	Waterpark, Kediri	-7.82300	111.93533	7	
+Puslitkoka : Eduwisata Coco Park	Pusat Penelitian Kopi dan Kakao Indonesia, Kebun Percobaan K, Jember	-8.22599	113.61423	7	
+Tunjungan Water Park	Blora	-6.96420	111.38933	7	
+Lorencia Water Park	Wonogiri	-7.83630	110.95501	7	
+Parkiran PIPP	Jalan Dr Cipto, Blitar	-8.09035	112.17194	7	
+Bromo Tengger Semeru National Park	Lumajang	-8.13147	113.21374	7	
+Villa Batu Green Park	Jl. Raya Oro-Oro Ombo No.44, Batu	-7.88749	112.53059	7	
+Parkiran Bus Wisata Religi S.Giri	Gresik	-7.17579	112.62373	7	
+Kdr Park	Blora	-7.05186	111.23200	7	
+Museum Musik Dunia Jatim Park 3	Malang	-7.93829	112.63461	7	
+Beiji Park	Desa Dadapan, Kecamatan Pringkuku, Pacitan	-8.19800	111.10600	7	
+parkiran mobil ITC	Jalan Gembong, Surabaya	-7.24199	112.74702	6	p
+Sirkuit Green Park	Jl. Resowijoyo, Blitar	-8.07882	112.18436	6	
+Rodex Tours&Travel Darmo Park	Jalan Mayjen Sungkono 27, Surabaya	-7.29219	112.71915	6	
+Ritzgate Industrial Park	Kawasan Industri Ritzgate, Sidoarjo	-7.38069	112.71677	6	
+Jati Park	Jember	-8.27263	113.65260	6	
+Perumahan Green Park Residence II No.E3/21	Perumahan Green Park Residence II No.E3/21, Sidoarjo	-7.39427	112.70840	6	
+Parkiran Royal Plaza	Royal Plaza, Surabaya	-7.30894	112.73424	6	p
+Sistem Parkir Maxpro	Jalan KH Parseh Jaya 2, Malang	-8.00591	112.64198	6	
+3D Cinema Jatim Park 1	Jawa Timur Park Jl. Kartika 2 No.1, Batu	-7.88349	112.52508	6	
+Parkvie Residence	Jalan Smu VI 6, Kediri	-7.85530	112.02740	6	
+Graha Family Park Bangil	Pasuruan	-7.58816	112.80148	6	
+Swan Menganti Park Residence	Driyorejo, Gresik	-7.27310	112.58469	6	
+Blitar Green Park	Bendogerit Sananwetan, Blitar	-8.07969	112.18375	6	
+The Nest Park	Jl. Foresta, Tretes, Prigen, Kec. Prigen, Pasuruan, Jawa Tim	-7.69634	112.62724	6	
+Astoria Park	Jl. Babatan Pantai Barat IV No.I, Surabaya	-7.25594	112.78711	6	
+Memorial park delingan	Delingan karanganyar, Surakarta	-7.56863	110.85844	6	
+DeDurian Park	Dusun Segunung, Desa Carangwulung, Kec. Wonosalam, Jombang	-7.71395	112.39548	6	
+Joglo Park Pacet Mojokerto	Jl raya pacet km2. Pacet, Mojokerto Kabupaten	-7.66238	112.53667	6	
+Parkir Lancar Jaya	rt11/04, Sidoarjo	-7.40998	112.55750	6	p
+Banyu Biru Water Park	Jalan Maospati - Magetan	-7.61679	111.38849	6	
+Food Court Jatim Park	Jl. Bukit Panderman Hill No.B7 Temas Kec. Batu Malang	-7.88982	112.52603	6	f
+UFO PARK	Jalan Abdul Manan Wijaya 314, Pujon Lor Kel., Pujon, Malang,	-7.84192	112.44917	6	
+Rahayu Park	Kedung Wonokerto - Prambon, Sidoarjo	-7.46240	112.57844	6	
+Jawa Timur Park 4	Batu Malang	-7.86247	112.54337	6	
+De naila park	Menganti gresik	-7.30705	112.59003	6	
+Pinine Test Track and Bike Park	Dsn Krajan 1, RT.4/RW.2, Malang Kabupaten	-7.98697	112.72117	6	c
+Parks Blora Superblock	Jalan Gor Tegalgunung Karangjati Kec. Blora	-6.96442	111.42011	6	
+Dira Park Garden and Resto	Jalan Kotta Blater KM/3, Jember	-8.36633	113.63622	6	
+Baluran National Park	Situbondo, Indonesia	-7.70674	114.01186	6	
+Boom Marine Park Banyuwangi	Pantai Boom, Banyuwangi	-8.20971	114.37624	6	
+Central park Mulyosari bb6	Jl. Mulyosari Mapan I Blok BB No.6, RT.004/RW.04, Surabaya	-7.26605	112.79694	6	
+Central Park Regency Mulyosari HB No 8	Jl. Mulyosari Mapan Blok HB No.8, RT.004/RW.04, Surabaya	-7.26578	112.80212	6	
+QUEEN PARK Residence	pertukangan, Sidoarjo	-7.40977	112.58321	6	
+Parkir Makam Sunan Ampel	Surabaya	-7.22935	112.74216	6	
+Starbuck central park mall jakarta	Sidoarjo	-7.37457	112.79469	6	c
+Paliatif Park	Jalan Kesumba Tambaksari Kec. Tambaksari, Surabaya	-7.25556	112.75328	6	
+Royal Park 1 Taman	Surabaya	-7.29603	112.65630	6	
+Precet Forest Park	Precet, RT.027/RW.08, Malang Kabupaten	-8.00049	112.50838	6	
+Sempu Exotic Park	Jl. Kelud Desa Sempu, Ngancar, Kediri	-7.95577	112.22816	6	
+Aura Park	puncak landungsari, Malang	-7.93762	112.58343	6	
+Parkir Tamu	Jl. Dharmawangsa Dalam Selatan No.4, Surabaya	-7.27175	112.75774	6	p
+Event JawaTimur Park 2	Jalan Raya Oro Oro Ombo 9, Batu	-7.89386	112.53336	6	
+Water Park Lumajang	Wonorejo, Kedung Jajang, Lumajang	-8.04852	113.23572	6	
+Baity Jannaty Green Park	Jl. Margo Utomo, Area Sawah, Sawohan, Kec. Buduran, Kabupate	-7.41819	112.73131	6	
+Perum Sigura-gura Green Park	Green Park, Jl. Sigura - Gura Jl. Sigura-Gura Barat, Malang Kota	-7.95191	112.60149	6	
+ECO Green PARK	Jl. Oro Oro Ombo, Malang Kota	-7.98614	112.65845	6	
+Citra harmoni water park	Taman, Sidoarjo	-7.34204	112.70061	6	
+Edelweis Park	Jalan Sanggabuana 20, Malang	-7.97284	112.61510	6	
+Convention Hall Bali Barat National Park	Gilimanuk, Jembrana	-8.18870	114.44051	6	
+Monstero Fishing Park	Jalan Raya Lingkar Timur Desa Gebang Kecamatan Gebang, Sidoarjo	-7.47218	112.74361	6	
+Parkiran Sepeda Motor Tunjungan Plaza	Jl. Margoyoso III No.43, RT.007/RW.10, Surabaya	-7.26123	112.73730	6	p
+Elpico Food Park	Blk. AC No.ac-4, Malang Kabupaten	-7.96357	112.59321	6	f
+Warkop Parkiran	Malang Kota	-7.93290	112.65794	6	c
+SWAN Menganti PARK	MENGANTI, Gresik	-7.29429	112.58531	6	
+JPS Park	Trenggalek, Jawa Timur	-8.10124	111.68275	6	
+Lawang Park Residence 2	Malang Kabupaten	-8.01895	112.61887	6	
+Meiji Park Cafe	Perumahan Shoji Land, Sidoarjo	-7.48427	112.69733	6	c
+Prima Swalayan Parking park	Payaman Nganjuk Sub-District	-7.60653	111.90302	6	
+Perumahan Havana PARK Malang	Jalan Tirtasani Royal Resort, Malang Kabupaten 65152, Indone	-7.90702	112.63088	6	
+Pacet Green Park	Mojokerto Kabupaten	-7.55744	112.53833	6	
+Bromo tengger semeru national park Jeep touris trans	Jalan Raya Jenu 9, Malang	-7.98927	112.76162	6	
+Bromo tengger semeru national park Jeep touris trans	Jalan Raya Jenu 9, Malang	-7.99923	112.72886	6	
+Tirtoyoso Water Park	Jl. A Yani Kediri	-7.81938	112.02440	6	
+Apollo Park Jombang	Jombang, Indonesia	-7.54379	112.21775	6	
+Asri Abadi Funeral Park	Malang Kabupaten	-7.86220	112.71452	6	
+Jawa Timur Park 1	Jalan Dewi Sartika 33, Batu	-7.86959	112.52187	6	
+Musium Hewan Jatim Park 2 Batu, Malang	Sidoarjo	-7.53365	112.70190	6	
+Regent's Park Hotel , Malang	Jombang	-7.58086	112.14491	6	
+Ngawi Agro Techno Park	Ngawi	-7.51066	111.21211	6	
+Urung Urung Park	Gadungan	-8.02144	112.29094	6	
+PARK Circuit Kenjeran	Kenjeran Beach Side, Surabaya	-7.33899	112.78128	6	
+Malang Airport Parking	Malang Kabupaten	-7.93701	112.71062	6	p
+Ciputra Park Surabaya	Jalan Citra Raya, Surabaya	-7.29653	112.64875	6	
+Notredame Adventure Park Wisata Bukit Mas 2	Jalan Raya Lidah Wetan 23, Surabaya	-7.31562	112.66213	6	
+Pangsit Mie Ayam Jakarta Bu Sri, Parkir Motor Plasa Marina	Food Court Parkir Plaza Marina, Jl. Sidosermo II, Surabaya	-7.31458	112.74882	6	f
+Bunderan Park	Madiun	-7.64889	111.54110	6	
+Baluran National Park	Situbondo, Indonesia	-7.70286	114.01472	6	
+Bank Sampah Park Royal	Perum Park Royal Regency, Desa T2/29, RT.05/RW.09, Sidoarjo	-7.42925	112.70945	6	
+Parkiran Candi Penataran	Jl. Raya Penataran, Blitar	-8.01469	112.20892	6	p
+Perumahan Swan Menganti Park	Blk. G No.156 Kencana, Jl. Swan Menganti Park No.1, Gresik	-7.25998	112.58241	6	
+Central Park Regency	Jl. Raya Mulyosari, Surabaya	-7.26631	112.79418	6	
+Mandiri Park	Jl. Sukarno Hatta No.225, Trenggalek	-8.07232	111.70617	6	
+Lumbung Park Blimbinggede	Bojonegoro	-7.14859	111.88435	6	
+Wisata Suruan Eco Park Tuban - 0812 5914 8132 by outboundtuban.com	Merakurak, Tuban	-6.81846	111.96285	6	
+Kedanyang Park	Jl. Raya Kedanyang, Gresik	-7.18302	112.61720	6	
+Perumahan Murah Jombang Grand Royal Simo Park	Ds, Jombang	-7.56865	112.12298	5	
+Bromo Tengger Semeru National Park	malang	-7.97640	112.62939	5	
+Parkiran skul Bank jack	Jalan Asparaga 20, Malang	-7.91581	112.58414	5	
+Singhasari Royal Park	klampok, Singosari	-7.86320	112.62382	5	
+Jatim Park Halloween Season	Jalan Sudarno 1, Batu	-7.87363	112.52284	5	
+International Park	Surabaya	-7.29853	112.65997	5	
+De Diamond PARK	Jalan Raya Kedamean 36, Gresik	-7.16867	112.65833	5	
+Sky Swinger Jatim Park	Batu	-7.88499	112.52406	5	
+Perumahan Green Menganti Dan River Park	hulaan, Surabaya	-7.24394	112.60287	5	
+Jawatan, Secret Park	Banyuwangi	-8.42736	114.23136	5	
+nangkula_park	desa kendalbulur kecamatan boyolangu, Tulungagung	-8.11832	111.87775	5	
+Keukenhof Park	Lisse, Holland, Karanganyar	-7.55616	110.87772	5	
+Perumahan Cendrawasih Park	Banjarmlati Kel., Mojoroto, Kediri Kota, Indonesia	-7.81682	112.00085	5	
+Airsoft Zone Mojosemi Forest Park	Jalan Raya Sarangan, Magetan	-7.67170	111.21661	5	
+Airsoft Zone Mojosemi Forest Park	Jalan Raya Sarangan, Magetan	-7.67588	111.22136	5	
+Parking Stand 22 - Apron Bandara Juanda SUB	Sidoarjo	-7.37562	112.79288	5	
+Goa Pote Water Park	Bukit Jaddih, Bangkalan	-7.08095	112.75851	5	
+Bukit Awan Water Park	Jl. Qomaruddin No.26, Gresik	-7.16318	112.62261	5	
+Area Parkir Wismilak Karangbong	Jalan Surowongso 200, Sidoarjo	-7.40783	112.71445	5	
+River Side Kalimas Park	Jalan Keputran, Surabaya	-7.27813	112.74133	5	
+Jatim Park Halloween Season	Jalan Sudarno 1, Batu	-7.88811	112.54401	5	
+Djarum Foundation Park	DOKF - OASIS, Kudus	-6.78095	110.85901	5	
+Bungkul Skate Park	Taman Bungkul, Surabaya	-7.29160	112.73988	5	
+ISS Parking Management	Jalan Kutisari 10, Surabaya	-7.32965	112.74340	5	
+Kantin Parkiran FEB	Jalan Dharmawangsa Dalam 5, Surabaya	-7.27193	112.75731	5	f
+Tretes Treetop Adventure Park	Jalan Dupak Rukun I 12, Surabaya	-7.24525	112.71883	5	
+Parkiran Pakuwon Supermall	Gresik	-7.15313	112.59364	5	
+Perumahan University Park 3	Jalan Janti Barat 1, Malang	-8.00204	112.62299	5	
+Notredam Adventure Park	Wisata Bukit Mas, Surabaya	-7.31251	112.66178	5	
+DeNaila Park Menganti Official sales	menganti gresik	-7.29716	112.60056	5	
+Parking area Tunjungan Plaza	Surabaya	-7.28080	112.74274	5	
+Garuda Wisnu Kencana Cultural Park	Kediri	-7.80919	112.06380	5	
+Central Park Probolinggo	Probolinggo	-7.74439	113.21499	5	
+parkiran tp 6	Tunjungan Plaza, Surabaya	-7.26328	112.73916	5	s
+Jatim park	63512, Pacitan, Indonesia	-8.20715	111.11475	5	
+Parkiran Sepeda Motor Tunjungan Plaza 2	Jl. Margoyoso No.1, Surabaya	-7.26239	112.73984	5	p
+Lapindo Theme Park 2	Sidoarjo	-7.54633	112.69799	5	
+Water Park Kenjeran	Jalan Kenjeran, Surabaya	-7.24677	112.77247	5	
+Water Park Kenjeran	Jalan Kenjeran, Surabaya	-7.24441	112.76754	5	
+DELIMA Residences Park	Jl. Raya Delima, Sidoarjo	-7.35385	112.78310	5	
+Havenland park official	Jalan Lingkar Timur, Sidoarjo	-7.48094	112.72606	5	
+Parkir Bus Taman Doa Ngrawoh	Sragen	-7.34200	110.99088	5	
+Nguri MTB Park	Unnamed Road, Tulungagung	-8.15454	111.75944	5	
+Central Park Mulyosari	Jalan Mulyosari Blok E 2, Surabaya	-7.26656	112.79596	5	
+BCA -- Komplek Darmo Park	Surabaya	-7.29501	112.72327	5	
+Library Green Park	Jl. Airlangga No.4-6, RT.011/RW.02, Surabaya	-7.27263	112.75864	5	
+Parkir Timur Pasar Baru	Jalan Yos Sudarso, Magetan	-7.65174	111.33199	5	
+JATIM PARK pohon inn	Surabaya	-7.34907	112.77357	5	
+Parkir Timur Plaza Surabaya	Jalan Pemuda, Surabaya	-7.22487	112.73186	5	
+Hotel Malang Regent's Park	Jalan Jaksa Agung Suprapto 12, Surabaya	-7.34849	112.79214	5	
+Hollywood Adventure Park	Dr Wahidin Sudirohuodo, Gresik	-7.16443	112.63227	5	
+Parkiran Ramayana Kediri	Jalan Panglima Sudirman, Kediri Kota	-7.82646	112.01698	5	p
+parkiran putra jaya arjosari	Malang	-7.93294	112.65826	5	g
+Palang Parkir Surabaya	perumahan De Alamuda Residence blok L no.15, Balasklumprik\n, Surabaya	-7.33303	112.68143	5	
+Warung Kopi GREEN PARK	warung kopi GREEN PARK, Blitar	-8.12328	112.15923	5	c
+GreenSeason Median Park	karangploso ngenep, Malang	-7.88730	112.60799	5	
+Parkir Makoya	Pasuruan	-7.66798	112.68531	5	p
+Bondowoso Central Park	Kauman Kotakulon Bondowoso	-7.91315	113.82259	5	
+RedDoorz Near Suroboyo Carnival Park	Jalan Siwalankerto 11, Surabaya	-7.33730	112.73069	5	
+Water Park Bukit Randuagung	gresik, Surabaya	-7.16325	112.62267	5	
+Amega West Park	jalan raya wiyung menganti, Gresik	-7.27464	112.56635	5	
+Waterland Swimming Pool and Amusement Parks	Bypass Mojokerto, Mojokerto Kabupaten	-7.51365	112.44240	5	
+Mushola Al-Hadiyah PARK ROYAL	Park Royal Regency, Sidoarjo	-7.42992	112.70840	5	m
+AMPED Trampoline Park - Indonesia	A&W, Jalan Puncak Indah Lontar 2, Surabaya	-7.28994	112.67484	5	
+International Park	Surabaya	-7.28699	112.64945	5	
+Tourist Information Center. Bali Barat National Park	Jalan Gilimanuk 2, Jembrana	-8.17534	114.44073	5	
+Central Park Merr	Jl. Central Park MERR No.AB-12, Surabaya	-7.34443	112.79224	5	
+Emerald Parking	Jalan Citra Harmoni Cluster Stamford SA/2, Sidoarjo	-7.38256	112.64371	5	
+Water Park Citraland Surabaya	Ciputra Waterpark Surabaya	-7.31031	112.71069	5	
+Taman Hayati and Skate Park	Petahunan Gadingrejo, Pasuruan	-7.64697	112.88438	5	
+Central park merr	Gunung anyar, Surabaya	-7.33406	112.80579	5	
+Pacet Mini Park	Surabaya	-7.26839	112.79520	5	
+Gulun Sport Park	Jl. Kapten Saputra No.20, Madiun	-7.63477	111.52666	5	
+Baluran National Park	Banyuputih, Situbondo	-7.77600	114.28408	5	
+Central Park Mall	Surabaya	-7.26858	112.74191	5	
+Lapangan Parkir Stadion Rejoagung	Tulungagung	-8.04360	111.91090	5	
+holywood Downhill Bike Park	Gresik	-7.14299	112.61613	5	
+De Watoe Gambang Park	Merdeka St, Malang Kota	-7.98232	112.63007	5	
+Bunga Aura Park - Villa Premium Estate	Jalan Landungsari Indah 3, Malang	-7.93208	112.59669	5	
+Havenland park official	Jalan Lingkar Timur, Sidoarjo	-7.44041	112.73517	5	
+Srabah Water Park	Tulungagung	-8.04282	111.89286	5	
+Pacet Mini Park	Jalan Raya Pacet, Mojokerto Kabupaten	-7.62519	112.53345	5	
+Agrotechno Park University of Jember	Krajan Timur, Jember	-8.16234	113.71828	5	
+Warung Kopi GREEN PARK	warung kopi GREEN PARK, Blitar	-8.10000	112.14999	5	c
+C-PArk	Jalan Basuki Rahmat 22, Kediri	-7.81308	112.01530	5	p
+OCBC NISP Cab. Darmo Park	Jalan Mayjen Sungkono, Surabaya	-7.29069	112.73145	5	a
+Kutoanyar green park	Kutoanyar, Tulungagung	-8.07313	111.89516	5	
+Parkiran Motor dan Mobil Mahasiswa Ubaya	Surabaya	-7.31453	112.76737	5	
+Central park surabaya	Gayungsari, Surabaya	-7.33275	112.72441	5	
+Double Dipps Central Park	Surabaya	-7.26363	112.80131	5	
+Parkiran Apollo	Jalan Diponegoro, Tulungagung	-8.06851	111.90282	5	
+Tirtoyoso Water Park	Kediri	-7.81211	112.03573	5	
+Family Water Park	kromengan, Malang	-8.13075	112.49248	5	
+Kunang-kunang park ( playing basketball ) jl.pandugo	Surabaya	-7.32427	112.78929	5	
+Circle K Darmo Park	Darmo Park, JL. Jendral Sungkono, Komplek, I. Blok II. C1, Surabaya	-7.29097	112.71835	5	s
+MPM Park	Jl. Mutiara Sel. V No.bl17, Sidoarjo	-7.45287	112.69757	5	
+Central Park Ayani	Central park ayani, Surabaya	-7.32061	112.72632	5	
+Hanoman Theatre, Eco Green Park, Malang	Batu	-7.88752	112.52731	5	
+Perumahan Palm Park 2	Kepatihan Tulungagung	-8.06047	111.90917	5	
+West Bali National Park Juggle Trekking	Jalan Pecatu Desa Nusasari Melaya Jembrana Bali Indonesia	-8.27833	114.51414	5	
+Genteng City Park	Jalan Diponegoro 60, Banyuwangi	-8.36848	114.14657	5	
+Genteng City Park	Jalan Diponegoro 60, Banyuwangi	-8.36327	114.14777	5	
+Genilangit Square Park	Jl. Gonggang - Karangudi No.1978, Magetan	-7.70995	111.21728	5	
+Dream Park	Sidoarjo	-7.35719	112.78611	5	
+perum sudirman park residence	perum sudirman park residence, blok O no.2, Pati	-6.76350	111.01460	5	
+Lepen Park	Perumahan Bululawang Permai No.29 Blok I, Malang Kabupaten	-8.07790	112.64890	5	
+Perumahan Syariah Kepanjen Green Park	Jl. Kemiri, Sengguruh, Kepanjen, Malang, JawaTimur	-8.16036	112.55286	5	
+Perumahan Green Menganti & Green River Park	Perum. Green Menganti Surabaya, Gresik, Bandut, Kel. Gempolk	-7.26535	112.58817	5	
+Parkiran motor galaxy mall	Surabaya	-7.27743	112.78028	5	
+Wisata Pemandian Kolam Renang Kucur Park	Unnamed Road, Malang Kabupaten	-7.96414	112.55630	5	
+Srabah Water Boom And Park	Srabah, Tulungagung	-8.05374	111.90228	5	
+Caldera Park Homestay	Malang	-7.96735	112.61659	5	
+GoFun Bojonegoro Theme Park	Jalan Veteran Utara 99, Bojonegoro	-7.16174	111.89690	5	
+Parkir Cargo Bangil	Jl beji, Pasuruan	-7.59326	112.75597	5	
+Parkiran Pasar Gedhe	Surakarta	-7.54851	110.85062	5	
+Perumahan Cendrawasih Park	Banjarmlati Kel., Mojoroto, Kediri Kota, Indonesia	-7.83794	112.00410	5	
+Bunga Aura Park - Villa Premium Estate	Jl. Puncak landungsari No.58, Malang	-7.92281	112.59531	5	
+Parkiran Air Terjun Ngleyangan	Banyakan	-7.78941	111.87992	5	
+Rilawidi Royal Park	Jalan Raya Sengkaling 137, Malang	-7.91587	112.58701	5	
+Draconian Muscle Park	Jl. Sulawesi, Surabaya	-7.27675	112.74619	5	
+Parkir Wisata Religi Mbah Kholil	Blandungan Mertajasah Bangkalan	-7.04143	112.72339	5	p
+Cluster Hasanah Park	Unnamed Road, Lumajang	-8.10338	113.24050	5	
+Villa Banana Jatim Park	Villa New Green Park Kav 11, Depan Jatim Park 2, Oro Oro Omb	-7.88741	112.53015	5	
+Stonegate Park	Jl. Bongso Wetan No.12, Gresik	-7.27912	112.62668	5	
+Parkiran Motor Stasiun Madiun	Jalan Kompol Sunaryo 6, Madiun Kota	-7.61914	111.52454	5	p
+Parkir Bis Kym di Bungurasi	Jl. Bungurasih Timur No.31, Sidoarjo	-7.35042	112.72575	5	

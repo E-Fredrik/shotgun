@@ -1,0 +1,61 @@
+SDN Bagorkulon I	Bagor Kulon, Bagor, Nganjuk	-7.56568	111.84661	9	
+Toko Mas Brotoseno	Jl. Raya Madiun - Surabaya No.22, Nganjuk	-7.56841	111.84850	9	
+Depot Bu Intan	Jl. Raya Surabaya, Nganjuk	-7.56836	111.84880	9	f
+Alfamart	Jl. Raya Bagor No.15, Nganjuk	-7.57006	111.85110	9	s
+Depot Surya 2	Jl. Raya Bagor, RT.8/RW.4, Nganjuk	-7.56837	111.84831	9	f
+Masjid Al Qomer	Ds Petak Bagor, Nganjuk	-7.56828	111.84880	9	m
+Kredit Motor Baru Yamaha Mataram Sakti Nganjuk	Jalan Raya Nganjuk-Madiun km.2	-7.56868	111.84908	9	
+SDI Baiturrahman Bagor	Jl. Patimura No.10, Nganjuk	-7.56996	111.85594	9	
+MTsN Bagor	Bagor Kulon, Bagor, Nganjuk	-7.56579	111.84767	9	
+yamaha mataram sakti	jl raya nganjuk-madiun km 2 no 09 guyangan kec bagor kab nga	-7.56762	111.84763	9	f
+Warung Kopi Joglo Mbah Sri	Jl. Raya Bagor, RT.01/RW.02, Nganjuk	-7.57149	111.85740	8	c
+Yamaha Motor Mataram Nganjuk	Jalan Raya Nganjuk-Madiun 2	-7.56868	111.84908	8	
+Puskesmas Bagor	Jalan Pramuka, Nganjuk	-7.56566	111.84716	8	h
+Pasar Bagor	Jalan Raya Nganjuk-Madiun	-7.56862	111.84915	8	
+Kopi Ireng Ndeso	Jl. Raya Madiun - Surabaya, RT.1/RW.1, Nganjuk	-7.56696	111.84634	8	c
+Bengkel KJM ( KEMBAR JAYA MOTOR)	Jl. Kediri, Nganjuk	-7.56626	111.84921	8	
+Bakso Re Maja	Jl. Raya Bagor, RT.01/RW.01, Nganjuk	-7.56679	111.84586	8	f
+Indomaret Bagor	Jl. Raya Wilangan, Nganjuk	-7.56836	111.84834	8	s
+Duta parfum	Jl. Raya Madiun - Nganjuk No.14	-7.56707	111.84650	8	
+Stasiun Bagor	Nganjuk	-7.57167	111.85300	8	
+Kost Bagor	Jl. Raya Surabaya-Madiun Karang Tengah Bagor No.25, Nganjuk	-7.57128	111.85658	8	
+Alfamart Bagorkulon Nganjuk	Jl. Nasional 15, Nganjuk	-7.56585	111.84464	8	s
+Rel sepur wilangan	Nganjuk	-7.56447	111.84109	8	
+Bagor, Kabupaten Nganjuk	Nganjuk	-7.57617	111.85062	7	
+Pom bagor	Jl. Raya Wilangan No.35, Nganjuk	-7.56446	111.84119	7	g
+SPBU Pertamina 54.644.15	Jl. Raya Madiun-Surabaya, Nganjuk	-7.56440	111.84084	7	g
+Balai Desa Paron	Desa Paron, Kecamatan Bagor, Nganjuk	-7.56999	111.85295	7	
+Desa Petak, Bagor	Nganjuk	-7.56780	111.84779	7	
+Ferry Sales Yamaha Mataram	Jalan Raya Madiun-Ponorogo 37	-7.56868	111.84908	7	
+Pecel Ayu Bu Intan	Depan Pasar Bagor, Nganjuk	-7.56829	111.84873	7	f
+SPBU Bagor-Wilangan	Jln. Surabaya - Madiun, Desa Bagor Kulon, Kecamatan Bagor, Nganjuk	-7.56465	111.84103	7	g
+Warung Sederhana Bu Tien	Jl. Raya Madiun - Surabaya, RT.1/RW.1, Nganjuk	-7.57107	111.85560	7	f
+Klinik Almira	Karang Tengah Central Karang Bagor, Nganjuk	-7.57119	111.85731	6	h
+Bank BRI UNIT Bagor	Jl. Raya Wilangan, RT.01/RW.01, Nganjuk	-7.56718	111.84644	6	a
+Kantor Camat Bagor, Kab. Nganjuk	Jalan Pramuka 5, Nganjuk	-7.56905	111.85026	6	
+SD Negeri Paron	Nganjuk	-7.57303	111.85252	6	
+Nasi Pecel Mbah Gun	Bagor, Nganjuk	-7.57119	111.85606	6	f
+Puskesmas Bagor Nganjuk	Petak Bagor, Nganjuk	-7.56938	111.85013	6	
+SPBU Kamar Mandi Masjid Luar Bagor Nganjuk	Jl. Raya Wilangan No.35, Nganjuk	-7.56451	111.84081	6	g
+Taman Jayastamba	Nganjuk	-7.56678	111.84948	6	c
+Dpmdnganjuk	Jalan Raya Nganjuk-Madiun 3	-7.56790	111.84802	5	
+Putri Yamaha MS Nganjuk	Jalan Raya Nganjuk-Madiun 2	-7.56868	111.84908	5	
+Bibit Bawang Merah Nganjuk	KECAMATAN BAGOR- DS.PARON, Nganjuk	-7.57058	111.85230	5	
+Terminal Nganjuk	jl raya nganjuk madiun	-7.57156	111.85867	5	
+Musholla Al Ikhlas	Jalan Raya, Nganjuk	-7.56975	111.85281	5	m
+Dealer yamaha nganjuk	Jalan Raya Nganjuk-Madiun 9	-7.56868	111.84908	5	
+Puskesmas Bagor	Jalan Raya Nganjuk-Madiun	-7.56969	111.85006	5	h
+Zee Coffee	Nirwana Griya Sakinah A-3, Mancilan - Mojoagung, Jombang	-7.57480	111.84707	5	c
+Puskesmas Bagor	Jalan Raya Nganjuk-Madiun	-7.56615	111.84492	5	h
+pemakaman kandangrejo	Unnamed Road, Nganjuk	-7.57556	111.85119	5	
+Warung Pojok	Jl. Raya Madiun - Surabaya, RT.11/RW.3, Nganjuk	-7.56850	111.84871	4	f
+Nasi Goreng and Mie Goreng Mas Petir	Nganjuk	-7.56871	111.84900	4	f
+Kantor Urusan Agama Bagor	Jl. Raya Madiun - Nganjuk No.5	-7.56752	111.84790	4	
+Waroeng Nganjuk	Jl. Raya Bagor, RT.04/RW.01, Nganjuk	-7.56422	111.84098	4	f
+MI Swasta al Qamar	Nganjuk	-7.56802	111.84851	4	
+Yamaha Mataram Sakti Prambon Nganjuk	Jalan Raya Warujayeng-Kediri NO.48 Gading Prambon, Nganjuk	-7.56662	111.84898	4	
+zhaee elektronik	RT.03/RW.02, Nganjuk	-7.57502	111.84217	4	
+Warung Barokah Pasar Bagor	Jl. Raya Bagor, RT.11/RW.04, Nganjuk	-7.56883	111.84943	4	f
+Toko Bintang Harapan	Nganjuk	-7.57917	111.84393	4	
+Penjualan Yamaha Nganjuk	Jalan Raya Nganjuk-Madiun 2	-7.56855	111.84901	3	
+P'King Laundry	RT.02/RW.1, Nganjuk	-7.57042	111.85755	3	

@@ -1,0 +1,70 @@
+KPU Kabupaten Grobogan	Jalan S Parman 2, Grobogan	-7.08340	110.91673	9	
+KPU Kabupaten Tulungagung	Jalan Khr Abdul Fatah 7, Tulungagung	-8.05456	111.89098	9	
+KPU Kabupaten Tulungagung	Jalan Khr Abdul Fatah 7, Tulungagung	-8.05297	111.88651	9	
+KPU Kota Surabaya	Jalan Adityawarman 87, Surabaya	-7.29293	112.72947	9	
+KPU Kabupaten Tuban	Tuban	-6.89853	112.04554	9	
+Gedung KPU Jembrana	Jalan Udayana 40, Jembrana	-8.35571	114.61579	9	
+KPU Kabupaten Malang	Jl. Panji No.119, Malang Kabupaten	-8.13856	112.57314	9	
+KPU Kota Probolinggo	Jl. Raya Panglima Sudirman No.514, Probolinggo	-7.76146	113.23492	9	
+KPU Rembang	Rembang	-6.72235	111.34824	9	
+KPU Sumenep	Jl. Raya Gapura, Desa Pamolokan, Kecamatan Kota Sumenep	-7.00098	113.87457	9	
+KPU Kabupaten Pati	Jalan Kolonel Sunandar 54, Pati	-6.74833	111.02831	9	
+KPU Kabupaten Lamongan	Jl. Basuki Rahmat No.207, Lamongan	-7.11971	112.40490	9	
+KPU Bondowoso	Jl. Mastrip No.3, Bondowoso	-7.93971	113.81218	9	
+KPU Provinsi Jawa Timur	Jalan Raya Kendangsari 1, Surabaya	-7.32100	112.74812	9	
+Kantor KPU Lumajang	Jl. Veteran No.70, Lumajang	-8.11907	113.22392	9	
+KPU Banyuwangi	Jalan KH Agus Salim 6, Banyuwangi	-8.22540	114.35744	9	
+KPU Kota Mojokerto	Jl. Pahlawan No.11, Mojokerto	-7.47457	112.43980	9	
+Kantor KPU Kabupaten Jember	Jl. Kalimantan No.31, Jember	-8.16518	113.71249	9	
+KPU Kota Malang	Jalan Bantaran 5, Malang	-7.95002	112.63850	9	
+KPU Kabupaten Kediri	Jl. Pamenang No.1, Kediri Kabupaten	-7.80738	112.04208	9	
+KPU Kabupaten Pacitan	Jalan Veteran 66, Pacitan	-8.19097	111.10201	9	
+JDIH KPU Bondowoso	Jalan Mastrip Km 03 Kembang - Bondowoso	-7.94106	113.80762	9	
+KPU Kabupaten Jombang	Jl. KH. Romly Tamim, Ds.Sumbermulyo, Kec.Jogoroto, Jombang	-7.56591	112.22256	9	
+KPU Kabupaten Probolinggo	Jl. Raya Panglima Sudirman No.440, Probolinggo	-7.76120	113.40976	9	
+KPU Magetan	Jl. Karya Dharma No.70, Magetan	-7.65957	111.32148	9	
+KPU Kabupaten Blora	Jl. Halmahera No.11, Blora	-6.97144	111.40967	9	
+KPU Kota Blitar	Jl. Pemuda Sumpono No.72, Blitar	-8.09446	112.19141	9	
+Kantor KPU Kota Batu	Jalan Raya Tlengkung 212, Batu	-7.91284	112.54790	9	
+KPU Kab. Gresik	Jalan Dr Wahidin Sudirohusodo 698C, Gresik	-7.16247	112.63387	9	
+KPU Kab. Probolinggo	Jalan Panglima Sudirman 440, Probolinggo	-7.76186	113.40085	9	
+KPU Kabupaten Gresik	Jalan Dr Wahidin Sudirohusodo 346, Gresik	-7.16780	112.64043	9	
+Kpud Jember	Jl. Kalimantan No.64A, Jember	-8.16524	113.71251	9	
+KPU Kabupaten Wonogiri	Jl. Gunung gandul Rt 03 rw 05 joho lor, Giriwono, Wonogiri	-7.80696	110.91231	9	
+KPUD Kota Surabaya	Jalan Adityawarman, Surabaya	-7.32030	112.75005	8	
+KPU Kabupaten Bangkalan	Bangkalan	-7.04899	112.72794	8	
+KPU Ponorogo	Jalan Soekarno Hatta 401, Ponorogo	-7.84921	111.47354	8	
+JDIH KPU Kota Kediri	Jalan Jaksa Agung Suprapto 32, Kediri	-7.80547	112.00471	8	
+KPU Kabupaten Sragen	Jl. Letjen Sutoyo No.74, Sragen	-7.41696	111.02809	8	
+Soto Daging Madura (Gedung KPU)	Jl. Adityawarman, Surabaya	-7.29271	112.72894	8	f
+Jdih Kpu Batu	Jalan Sultan Agung 16, Batu	-7.88134	112.52914	8	
+Jdih Kpu Batu	Jalan Sultan Agung 16, Batu	-7.87908	112.52441	8	
+KPU Kabupaten Blitar	Jalan Raya, Blitar	-8.07276	112.22203	8	
+KPU Kabupaten Sidoarjo	Jalan Raya Suko 4, Sidoarjo	-7.44617	112.69595	8	
+JDIH KPU Kabupaten Pamekasan	Pamekasan	-7.15817	113.47434	8	
+KPU Kabupaten Bojonegoro	Jalan KH R Muhammad Rosyid 93, Bojonegoro	-7.17444	111.86686	8	
+KPU Kota Pasuruan	Jalan Panglima Sudirman 119, Pasuruan Kota	-7.65408	112.89530	8	
+KPU Trenggalek	Jl. Ponorogo - Trenggalek No.KM.03	-8.05584	111.68914	8	
+Sekretariat Kpu Blora	Kelurahan Jetis, Kecamatan Blora	-6.97149	111.40968	7	
+KPUD BONDOWOSO	Kembang, Bondowoso	-7.94088	113.80193	7	
+KPU Banyuwangi	Jalan Agus Salim 19, Banyuwangi	-8.22824	114.36089	7	
+KPU magetan	Jl. Karya dharma no. 70, Magetan	-7.65514	111.32425	7	
+KPU Kabupaten Blitar	Jalan Raya Sawahan Garum, Kecamatan Garum	-8.08492	112.19328	7	
+KPU Kab. Sidoarjo	Jalan Raya Jati 24C, Sidoarjo	-7.44270	112.68643	7	
+KPU Kota Pasuruan	Jalan Panglima Sudirman 119, Pasuruan	-7.65795	112.89690	7	
+Kpud Jembrana	Jembrana	-8.35574	114.61627	7	
+KPU Jombang	Jl.Tamrin Jombang	-7.55164	112.25042	7	
+Kantor KPU Nganjuk Begadung	Jalan Widas-Begadung, Nganjuk	-7.58067	111.90453	7	
+KPU Kabupaten Situbondo	Situbondo	-7.71055	114.00690	7	
+Kantor KPU Kab. Mojokerto	Mojokerto	-7.48961	112.42645	7	
+KPU Kabupaten Madiun	Madiun	-7.71468	111.53551	7	
+KPU Kab. Karanganyar	Jalan Lawu, Karanganyar	-7.59443	110.94147	6	
+KPU Kabupaten Pati	Jalan Kolonel Sunandar 54, Pati	-6.74421	111.03008	6	
+KPU Kabupaten Sidoarjo	Jalan Raya Jati 24C, Sidoarjo	-7.44304	112.69054	6	
+KPU Kabupaten Sampang	Jl. Diponegoro No.49, Sampang	-7.21092	113.26144	6	
+KPU Kabupaten Jembrana	Jalan Udayana 40, Jembrana	-8.35583	114.61636	6	
+KPU Kabupaten Lamongan	Lamongan	-7.12343	112.40337	5	
+JDIH KPU Sumenep	Sumenep	-7.00180	113.84628	5	
+KPUB Sapijaya	Jalan Imam Fakih 98, Kediri Kabupaten	-7.75616	112.27827	5	
+KPUD Kabupaten Mojokerto	Jalan R A Basuni 34, Mojokerto	-7.50235	112.42065	5	
+Warkop KPU ßojonegoro	Halaman dpan KPUD, Bojonegoro	-7.16505	111.88730	5	c

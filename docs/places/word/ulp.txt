@@ -1,0 +1,31 @@
+PLN ULP Prigen	Jl. Taman Wisata, Pasuruan	-7.69651	112.63097	9	
+Kantor PLN ULP Mantingan	Jl. Raya Solo - Ngawi	-7.36480	111.15443	9	
+Pt Pln Ulp Padangan	Jl. Bojonegoro - Ngawi	-7.16630	111.61058	9	
+PT PLN (Persero) ULP Warujayeng	Jl. Basuki Rahmad No.17, Nganjuk	-7.62581	112.02215	9	
+PT PLN (Persero) ULP Wonosari	Jl. Raya Situbondo, Bondowoso	-7.87612	113.91173	9	
+PLN ULP Jombang	Jl. KH. Wahid Hasyim No.73, Jombang	-7.54458	112.23721	9	
+Pln Ulp Kepanjen	Jl. Panji No.1, Malang Kabupaten	-8.13405	112.57395	9	
+PLN ULP Pandaan	Jalan Raya Kasri 46, Pasuruan Kabupaten	-7.65015	112.68814	9	
+Pln Ulp Lamongan	Jalan Veteran. 33 A, Mendalan, Banjarmendalan, Kec. Lamongan	-7.11807	112.42258	9	
+PLN ULP Rembang	PLN ULP Rembang, Jl. Pemuda	-6.72915	111.35175	9	
+PLN ULP Karanganyar	Jl. Slamet Riyadi, Karanganyar	-7.59585	110.93782	9	
+PLN ULP Pacet	Jl. Pacet No.10, Mojokerto Kabupaten	-7.65734	112.53699	9	
+PT. PLN ULP Babat	Jl. Pantura No.151, Lamongan	-7.10037	112.19273	9	
+PLN ULP Purwodadi	Jl. S. Parman No.14, Grobogan	-7.08335	110.91589	9	
+PT PLN (Persero) ULP Sragen	Jl. RA. Kartini No.22, Sragen	-7.43219	111.02742	8	
+PLN ULP Rungkut	Jl. Rungkut Industri VIII No.27, Surabaya	-7.33609	112.75040	8	
+Pln Ulp Gedangan	Sidoarjo	-7.37396	112.72763	8	
+PLN ULP Sumberlawang	Sragen	-7.33477	110.85322	7	
+PLN ULP Bangkalan	Jl. Letnan Mestu No.4, Bangkalan	-7.02630	112.75047	7	
+PLN ULP Darmo Permai	Jl. Raya Darmo Permai Utara No.5, Surabaya	-7.27568	112.68417	7	
+PT PLN Persero ULP Palur	Jl. Nusa Indah, Karanganyar	-7.55776	110.87852	7	
+PLN ULP Balong	Jl. Jend. Sudirman No.12, Ponorogo	-7.95198	111.43943	6	
+PLN ULP Rambipuji	Jl. Dharmawangsa No.42, Jember	-8.20746	113.60885	6	
+PLN ULP Indrapura	Jl. Indrapura No.48, Surabaya	-7.23383	112.73092	6	
+PT PLN (Persero) ULP Sumenep	Jl. Urip Sumoharja, Sumenep	-7.01358	113.86946	5	
+PT PLN ULP Karangpilang	No, Jl. Raya Mastrip No.114, Surabaya	-7.33478	112.70444	5	
+PLN ULP Sampang	Jalan Trunojoyo 23, Sampang	-7.19698	113.25063	5	
+PLN ULP Tanggul	Jl. PB.Sudirman No.144, Jember	-8.15688	113.43999	5	
+PLN ULP Pati	Jl. P. Sudirman, Pati	-6.75505	111.02239	5	
+PLN ULP Trenggalek	Jl. Ki Mangun Sarkoro No.7, Trenggalek	-8.04929	111.71703	5	
+Kantor PLN ULP Kalisat	Jl. DR. Wahidin No.20, Jember	-8.13028	113.81408	5	

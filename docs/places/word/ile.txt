@@ -1,0 +1,4 @@
+Ilegal	Jalan Pulosari 13, Malang Kota	-7.97401	112.61739	8	c
+ILEGAL bloc	Jl. Tunjungan No.88A, Surabaya	-7.26045	112.73949	8	f
+Nasi Kulit Ilegal Timur	Jl. Dr. Ir. H. Soekarno No.36, Surabaya	-7.25905	112.78214	8	f
+Nasi Kulit Ilegal	Jl. Tunjungan No. 88A, Kecamatan Genteng	-7.26079	112.73952	7	f

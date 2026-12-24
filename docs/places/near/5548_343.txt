@@ -1,0 +1,12 @@
+SMA Joyo Kusumo	JL. DESA PASURUHAN KAYEN, Pati	-6.87720	110.96812	9	
+Safa Bakery	Jln.Gatotkaca, RT.03/RW.01, Pati	-6.87686	110.96956	9	f
+Yayasan Joyo Kusumo	Pasuruhan Kayen, Pati	-6.87102	110.96439	8	
+Yayasan Al-Hayah Hayatuna Pati	Desa Pesagi, Kec. Kayen, Pati	-6.87429	110.97710	7	
+Desa Pasuruhan Kayen	Pasuruhan, Kayen, Pati	-6.86900	110.96501	7	
+Madrasah Sirojul Huda	Pati	-6.87608	110.96732	6	
+Alhayah Jateng	Desa Pesagi, RT 05 / RW 03 Kec. Kayen, Pati	-6.87429	110.97733	6	
+MA Sirojul Huda Pasuruhan Kayen	Pati	-6.87608	110.96732	6	
+Ke'dai wande	Jl. Bener, Pati	-6.87939	110.96816	4	c
+Gethuk Bahagia Pakcik Zamtrans	Kayen	-6.87199	110.97649	4	c
+Pondok Pesantren Al Hayah Hayatuna	RT.05/RW.03, Kayen	-6.87403	110.97714	4	
+Warung Kopi Sederhana	Pati	-6.87392	110.97176	3	c

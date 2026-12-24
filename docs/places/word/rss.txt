@@ -1,0 +1,32 @@
+Resto Joglo RSS	Jalan Juanda 3, Sidoarjo	-7.37074	112.76011	9	f
+Ruang Pertemuan Komite Medis Rssa	Jalan Jaksa Agung Suprapto 2, Malang Kota	-7.97266	112.63151	9	
+RSSG	Jalan Kartini 236C, Gresik	-7.16795	112.64528	8	h
+joglo_rss_resto	Jl. Raya bypass, Sidoarjo	-7.39983	112.76427	8	f
+Kopmart RSSA	Jl Belakang RSU, Malang	-7.97396	112.63309	7	
+Grand Pavilyun Rssa	Jl. Belakang RS, Klojen	-7.97404	112.63216	7	h
+Kantin Bedah RSSA	Jl. Belakang RSU, Malang	-7.97346	112.63299	7	f
+Bank BRI KCP RSSA WhatsApp 085691102639	Jl. Jaksa Agung Suprapto, Malang	-7.97228	112.63187	7	a
+Klinik Bedah TKV RSSA	2JGJ+VPF, Klojen	-7.97281	112.63181	7	h
+SMF Bedah RSSA	Jl. Jagung suprapto no. 2 malang	-7.97351	112.63226	7	h
+Perum Sambak RSS bu Hartini	Jl. Kemuning No.7, Grobogan	-7.09928	110.90775	7	
+RSS. sambak indah Purwodadi	Grobogan	-7.09943	110.90736	7	
+Instalasi Radiologi RSSP Sragen	Jalan Raya Sukowati 534, Sragen	-7.41912	111.03877	7	h
+RSSA Kota Malang	Jalan Jaksa Agung Suprapto 2, Malang Kota	-7.97201	112.63199	7	
+Masjid Asy Syifa RSSP	Sragen	-7.41948	111.03914	7	m
+Bag. Ilmu Kesehatan Kulit dan Kelamin RSSA	Jalan Jaksa Agung Suprapto 2, Malang Kota	-7.97486	112.63165	6	
+CAPD Center RSSA Malang	Jalan Belakang RSU 9, Malang	-7.97552	112.63181	6	h
+Ruang 24 A IRNA I Penyakit Dalam RSSA	Jalan j. Suprapto, Malang Kota	-7.97439	112.63203	6	
+Ugd Rssa	Jalan Jaksa Agung Suprapto, Malang Kota	-7.97123	112.63123	6	
+Kpri Rssa	Jalan Belakang Rumah Sakit, Malang Kota	-7.97335	112.63279	6	
+Aula Majapahit RSSA	Jalan Jaksa Agung Suprapto, Malang Kota	-7.97273	112.63149	6	
+Cvcu, Rssa	Jalan J.A Suprapto, Malang Kota	-7.97188	112.63245	6	h
+R.12 ICU RSSA Malang	Jalan Patimura, Malang Kota	-7.97132	112.63313	5	
+Rss Mondoteko	Jalan Slamet Riyadi, Rembang	-6.72979	111.34425	5	
+Kopkar Zam-Zam RSSH	Jalan Tanjung 158, Blitar	-8.09918	112.14787	5	
+Graha Puspa Husada RSSA	Jl. Jaksa Agung Suprapto No.2, Malang Kota	-7.97182	112.63265	5	h
+Emergency Room RSSA	Jalan J A Suprapto 3 2, Malang	-7.97191	112.63205	5	
+Ruang 19 RSSA	JA Soeprapto, Malang Kota	-7.97377	112.63232	5	
+KPN Rssa	Jalan Belakang RSU, Malang Kota	-7.97366	112.63271	5	
+Perumahan RSS GMS Karangboyo	Blora	-7.13270	111.59860	5	
+Perum Rss Sidokerto Pati	Jl. Arwana II No.60, RT.12/RW.01, Pati	-6.73812	111.03162	5	
+New Joglo Rss Resto	Sidoarjo	-7.40081	112.80328	5	f

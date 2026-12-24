@@ -1,0 +1,11 @@
+SD Negeri Bonagung 1	Pancuran, RT. 19 RW. 10, Bonagung, Tanon, Sragen	-7.36760	110.90973	9	
+SMP IT Darussalam Tanon	Jl. Tanon - Mondokan - Sukodono Buduran, Sragen	-7.37466	110.91844	9	
+Gunung tugel	bonagung,tanon,sragen	-7.36234	110.90399	8	
+Masjid al muslimun sidorejo	Jl.Sidorejo, RT.11/RW.04, Sragen	-7.36736	110.91804	7	m
+Pondok Pesantren Darussalam Tanon	Jalan Tanon - Mondokan Buduran, Sragen	-7.37446	110.91800	6	
+Al Ijtihad	Jl. Gambaran, Sragen	-7.37910	110.91566	6	m
+Buper Pramuka Raden Ranu Kusumo	Jalan, Sragen	-7.36791	110.90831	6	
+Lapangan Kalikobok	Geneng Sari, Kalikobok, Tanon, Sragen	-7.36875	110.91986	5	
+JerukManis	Bonagung,Tanon,Sragen	-7.36679	110.90804	4	c
+Pos Lungset	Unnamed Road, Sragen	-7.36449	110.90961	3	c
+Sego Tumpang Mbah Tini	Sragen	-7.36858	110.91423	3	f

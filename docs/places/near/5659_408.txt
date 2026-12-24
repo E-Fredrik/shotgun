@@ -1,0 +1,23 @@
+Rumah Rawung Cafe	Jalan Desa, RT.16/RW.3, Lumajang	-8.17762	113.18059	9	c
+Polsek Tempeh	Jalan Raya Tempeh, Tempeh Lor, Lumajang	-8.16368	113.19059	8	
+Angkringan Warkut	Jl. Raya Tempeh No.153, Lumajang	-8.17859	113.18228	8	c
+Mustika Buana Sejahtera	Jalan Raya Besuk, Lumajang	-8.17581	113.18285	8	
+Warung Biru Mustika	Unnamed Road, Lumajang	-8.17364	113.18565	8	c
+Warung Kopi P.ARBAI	Jl. Raya Sumbersuko No.16, RW.Warungkutil, Lumajang	-8.17581	113.18340	8	c
+Spesialis Ban Lumajang	Jln Raya Tempeh, Ruko warungkutil-Besuk-TEMPEH, Lumajang	-8.17851	113.18217	8	
+Yuli Jus	Jl. Raya Sukoanyar No.19, RT.19/RW.3, Lumajang	-8.17751	113.18423	8	f
+Viko Cell	Jl. Raya Besuk Warkut, Kec. Tempeh, Kab. Lumajang, Kecamatan Tempeh	-8.17808	113.18146	7	
+Pesona Persada Grati	Jalan Curah Jero 6, Lumajang	-8.16049	113.19958	7	
+Mustika Djiwa	Jl Airlangga Desa besuk Kecamatan Tempeh, Lumajang	-8.17614	113.18308	7	
+UD. Papan Jaya	JL. Raya Pasirian, Km. 5, 67351, Lumajang	-8.16378	113.19212	6	
+Studio X-Grind.ink Tattoo	Besuk Warkut Rw03/Rt16, Lumajang	-8.17780	113.18111	6	
+Kedai Kopi Biji Qepompong	raya besuk warkut, Lumajang	-8.17763	113.18248	6	c
+PT. Anugerah Rimba Raya	Besuk Kel., Tempeh, Lumajang, Indonesia	-8.17803	113.18159	6	
+Bni	Jalan Alun-Alun Timur, Lumajang	-8.16389	113.19212	6	a
+Lembaga Amil Zakat Nasional: Kantor Layanan Lazismu Tempeh	Jl. Raya Tempeh, Tempeh Lor, Lumajang	-8.16706	113.18708	5	
+Barokah Buah Lumajang	Jalan Dusun Krajan 15, Lumajang	-8.17803	113.18159	5	
+Warkop MBK Firra	Lumajang	-8.17802	113.18578	4	c
+PT Mustika Buana Sejahtera	Jl. Raya Lumajang - Jember No.Km 7	-8.17709	113.18741	4	
+Sumbersuko	Lumajang	-8.16440	113.18148	4	
+Warung Almer	Jalan Dusun, RT.17/RW.3, Lumajang	-8.17349	113.18470	4	f
+Warung J-Ramy	Lumajang	-8.17786	113.18563	3	c

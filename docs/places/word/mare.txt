@@ -1,0 +1,72 @@
+Fakultas Kedokteran Gedung A Universitas Sebelas Maret	Jalan Kolonel Sutarto, Surakarta	-7.55803	110.85950	9	
+D'Marem	Jl. Pademonegoro Jl. Desa No.32, RT.1/RW.1, Sidoarjo	-7.40316	112.66505	9	f
+Bakso Mie Ayam Marem	RUKO KESAYANGAN, Jl. Urip Sumoharjo No.157, Ponorogo	-7.86493	111.46867	9	f
+Marem Frozen Foods	Jl. Salak No.21, Madiun	-7.55009	111.65457	9	f
+Universitas Sebelas Maret	Solo, Surakarta	-7.55442	110.85699	9	
+Toko Podo Marem	Jl. Merdeka Tengah, RT.3/RW.8, Blitar	-8.05793	112.15479	9	
+Angkringan Gandem Marem Timur Pom Sambit	Jl. Nasional 3, Ponorogo	-7.96399	111.53165	9	c
+Mareno Cafe	Jl. Pandean No.8, Tulungagung	-8.10372	112.00610	9	c
+F. Kedokteran UNS (Universitas Sebelas Maret)	Jalan Ir Sutami 36A, Surakarta	-7.55803	110.85950	9	
+Sambal Ulek Marem Rasa	Jl. Adityawarman No.5 Blk G, Jombang	-7.54584	112.23965	9	f
+Ikan Asap Sedep Marem	depan pom bensin, Jombang	-7.64643	112.29468	9	f
+Bakso Marem	Jl. Raya Sugio, Lamongan	-7.13024	112.36221	9	f
+Soto Ayam Sido Maren Pak Ji	Jl. KH Hasyim Asyari No.67, Tulungagung	-8.05201	111.86685	9	f
+Sate Gule Kambing Moro Marem	Jl. Ponorogo - Trenggalek No.1, RT.1/RW.RW	-7.90345	111.46169	8	f
+Warung Eco Marem	Jl. Empu Sedah No.10, Jombang	-7.54883	112.23962	8	f
+Dawet Bathok Embok Marem	Jl. Pagotan - Dungus, Madiun	-7.70288	111.56904	8	f
+SD Negeri 02 Daya Marengan	Gg. II No.7, Sumenep	-7.02889	113.88498	8	
+Tani Marem Farm Shop	Jalan Raya, Pati	-6.77322	111.22491	8	f
+Kantin FEB Universitas Sebelas Maret	Jl. Ir Sutami, Surakarta	-7.55718	110.85423	8	f
+Warung Kopi Gandem Marem	Sidoarjo	-7.38616	112.69794	8	c
+Pangsit mie Jakarta Marera	Jl. Raya Saimbang, Sidoarjo	-7.41230	112.67351	8	f
+Pasar Marengan	Jl. Yos Sudarso, Sumenep	-7.03488	113.89333	8	
+Kopi Gayeng Marem	Jl. Diponegoro No.48, Madiun	-7.54268	111.66290	8	c
+Pondok Makan Joko Marem	Jl. Raya Pangkur, Ngawi	-7.48997	111.55093	8	f
+Nasi Uduk Marem	Jl. Mayjend Sungkono No.20, Kediri Kota	-7.81253	112.00888	8	f
+Ahsan Batrei Podo Marem	Tulungagung	-8.12067	111.96090	8	
+Warung GAYENG MAREM	Jl. Raya Karangkates-Kepanjen, Malang Kabupaten	-8.15193	112.51212	8	f
+Griya Marem	Kantor Desa Pandean-Paiton, Probolinggo	-7.75262	113.50954	8	c
+Maremieati	Pasar Dolopo Baru, Jalan Raya Ponorogo 345, Madiun	-7.75711	111.52753	8	f
+Fakultas Hukum Universitas Sebelas Maret	Jalan Ir Sutami 36A, Surakarta	-7.55657	110.85467	8	
+Rm marem official	jl raya pasekon km 10 sukaraja sukabumi, Malang	-7.89677	112.59949	8	f
+Fakultas Pertanian Universitas Sebelas Maret	Universitas Sebelas Maret, Surakarta	-7.59381	110.93890	7	
+Fakultas Pertanian Universitas Sebelas Maret	Universitas Sebelas Maret, Surakarta	-7.56418	110.85550	7	
+Mareno Futsal	BENDO, Blitar	-8.08800	112.16642	7	
+Apotek Mareni	Dsn. Mangsulan RT.04 RW.04 Ds. Jambon, Kecamatan Pulokulon	-7.14771	111.00723	7	
+Toko Rotan Marem Jaya	JL. RAYA BALEARJOSARI NO. 5, MALANG	-7.92455	112.65128	7	
+Warung Pecel Mbok Marem	Sumberarum Barat, Tegalasri, Kec. Wlingi, Kabupaten Blitar, , Kecamatan Wlingi	-8.01947	112.36031	7	f
+Perumahan GRAND MARES bangil	sili kel.manaruwi kec.bangil, Pasuruan	-7.59062	112.80032	7	
+Kali Marengan	Sumenep	-7.04726	113.90656	7	
+Pondok Marengan Indah	Sumenep	-7.03045	113.89008	7	
+Pecel Marem, Raya Tlogomas	Jalan Raya Tlogomas 46, Malang Kota	-7.93496	112.60465	7	f
+Depot Marem	Plasa Gempol No.1-3 Jalan Raya Gempol Kel.Gempol Kec.Gempol, Pasuruan	-7.54891	112.69831	7	f
+Warung Marenta Mojokerto	Mojokerto Kabupaten	-7.50705	112.42280	7	
+International Office Universitas Sebelas Maret	Gedung Perpustakaan Lantai 4 Universitas Sebelas Maret, Jl. , Surakarta	-7.55913	110.85648	7	
+Raos marem	Jl. Mayjen Sungkono No.82, Malang Kota	-8.02862	112.64307	6	f
+Warung Soto Ayam MAREM	Jlm Raya Kebonagung Km 6, Pacitan	-8.22460	111.15826	6	f
+Warung Soto Ayam MAREM	Jlm Raya Kebonagung Km 6, Pacitan	-8.22088	111.15785	6	f
+Soto Mojorayung Bu Marem	Jl. Raya Mojorayung, RT.23/RW.06, Madiun	-7.62901	111.56370	6	f
+Warung Sate Marem	Jl. Betet Bawang No.185, Kediri	-7.85116	112.04382	6	f
+Career Development Center Universitas Sebelas Maret	Jalan Ir. Sutami 36A, Surakarta	-7.56447	110.85648	6	
+Toko marem pasirian	Raya pasirian, Lumajang	-8.21087	113.11488	6	s
+Perumahan Grand mares	jln.rombo wetan - rembang pasuruan	-7.65512	112.85638	6	
+Sate Marem	Jl. Surodinawan No.7, Mojokerto	-7.48106	112.42446	6	f
+Depot Bu Marem	Jl. Wilis No.05, Nganjuk	-7.66061	111.86250	6	f
+Bakso Marem Pak Man	Grobogan	-7.07876	111.09222	6	f
+Marem BF	Gg. 2 No.17, Mojokerto	-7.48191	112.42500	6	
+Warung Marem	Jombang	-7.53693	112.22588	6	f
+Sambel Ulek Marem Rasa Pusat Ngimbang	RT.009/RW.005, Lamongan	-7.29089	112.21614	6	f
+Bakwan marem surabaya	Jl. Kalibutuh No.231, Surabaya	-7.25268	112.71584	6	f
+Selasa Maret	Kabupaten Malang	-8.20326	112.85123	5	
+Bakso Marem	Warung Kopi Stasiun, Jalan Trunojoyo 10, Malang	-7.97991	112.63709	5	f
+Fakultas Hukum Universitas Sebelas Maret	Sukoharjo	-7.59333	110.85564	5	
+Depot Sedep Marem	Jl. RA. Kartini No.6, Jombang	-7.55497	112.23588	5	f
+Mareta Pulsa	Krajan Ploso Nglerep	-8.01224	111.31537	5	s
+Fk. Kedokteran Univ. Sebelas Maret	Surakarta	-7.55799	110.85803	5	h
+Bollotani Marem Kediri	Jalan Raya Kediri-Pare 15, Kediri Kabupaten	-7.77570	112.13007	5	
+Masjid Alumni Fakultas Teknik Universitas Sebelas Maret	Jalan Ir Sutami 36, Surakarta	-7.56402	110.85571	5	
+Maretji GondrongThukangurutd Desa Getas Cepu Jawa Tengah Indonesia	Desa Getas Cepu Jawa tengah Indonesia, Blora	-7.18481	111.57027	5	
+SDN Marengan Laok 1	Jalan Yos Sudarso 213, Sumenep	-7.03826	113.89595	5	
+Kedai kopi Manteb Marem	Perumahan karang duren permai No.3 Blk. E, Malang Kabupaten	-8.06264	112.60850	5	f
+Waroeng Pojok Marem	Ruko WM No 7 Gayungan, Jl. Cipta Menanggal Utara, Surabaya	-7.34017	112.71732	5	f
+Apotek Sebelas Maret	Jl. Ki Hajar Dewantara No.60A, Surakarta	-7.55567	110.85725	5	h

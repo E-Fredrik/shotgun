@@ -1,0 +1,49 @@
+Perumnas Winong Pati	Jl. SAWO IV No.01, Pati	-6.74049	111.02985	9	
+Stokis Nasa Perumnas Made	Jl. Made Kidul Gg. 14, Lamongan	-7.12687	112.38806	9	s
+jl.Perumnas Gubernur Suryo Selatasn Blok E No 8 Probolinggo	Probolinggo	-7.76155	113.20664	8	
+Perumnas Cabang Pasuruan	Jalan Raya Lesanpura 2, Pasuruan	-7.62487	112.86246	8	
+Tk Aba 7 Perumnas Karangjati	Prumnas Karangjati, Blora	-6.95186	111.42765	7	
+Masjid Raya Perumnas Tandes	Jalan Manukan Lor V, Surabaya	-7.25819	112.66335	7	m
+Perumnas Bumi Tegalrejo	Perumahan Bumi Tegal Rejo Blok A 10 Tempursari Wungu Kabupat, Madiun Kabupaten	-7.62250	111.55638	7	
+Perumnas Giling	Jl. Masalembu Jl. Perumnas Giling Pamolokan No.28, Sumenep	-6.99704	113.87140	7	
+Perempatan Perumnas Palur	Palur Gecko, Jalan Salak 2 22, Karanganyar	-7.55663	110.87605	7	
+Perumnas Pesona Griya Sidokerto	Pati	-6.73051	111.04083	7	
+Tpai Imamul Kholil Perumnas	Jalan Salak I 9, Bangkalan	-7.15608	112.72282	7	
+Perum Perumnas	Jl. Raya Taman Indah No.36a, Surabaya	-7.34190	112.72366	7	
+Mie Chicken 2000 Perumnas Palur	Surakarta	-7.55722	110.87157	7	f
+Warung Mie Ayam Telur Dan Ceker Perumnas Palur	Surakarta	-7.55548	110.87304	7	f
+Perumnas Palur	Karanganyar	-7.55581	110.87182	7	
+Perumnas kamal	Jalan Nangka III 12, Bangkalan	-7.15720	112.72262	7	h
+Perumnas kamal	Jalan Nangka III 12, Bangkalan	-7.15445	112.72046	7	h
+Perumnas Candirejo	Jalan Raya Kediri-Nganjuk	-7.62847	111.89539	7	
+Perumnas Rejomulyo	Madiun	-7.61202	111.54788	7	
+Perumnas Karangjati	Blora	-6.96529	111.43076	6	
+Perumnas Candirejo Blok M 1	Perumnas No.1 Blk M, Nganjuk	-7.62954	111.89460	6	
+Perum Perumnas – Malang-Malang	Jalan Terusan Danau Kerinci 1, Malang	-7.97007	112.66474	6	
+Perumnas Samesta Kalipuro Asri Banyuwangi	Jalan raya durian, Banyuwangi	-8.17620	114.35506	6	
+Perumnas Patrang	Jember	-8.14373	113.72115	6	
+Perumnas Ngronggo	Jl. Kapten Tendean, Kediri Kota	-7.85197	112.02972	6	
+Perumnas Ponjen H10	Jember	-8.27917	113.36868	6	
+BLOK A1, perumnas ngujung barat pratama	Jl. Jiwan - Bar. No.12, Magetan	-7.58182	111.45999	6	
+Perumnas GGM Cangaan	Jl KH Ahmad Kholil Genteng Wetan, Banyuwangi	-8.37609	114.15969	6	
+Perumnas Kamal	Jl. Salak VIII, Bangkalan	-7.15542	112.71764	6	
+Perumnas Pokoh Kidul	Wonogiri	-7.83209	110.93534	6	
+Perumnas made	Jl. Basuki Rahmad, Lamongan	-7.12282	112.38928	6	
+Perumnas Sentraland	Jl.Silindri 9 R-16, Gresik	-7.32760	112.63370	6	
+Perumnas Jatiroto Permai	Perumnas Griya Jatiroto Permai Blok F8, RT.03 RW07, Lumajang	-8.11579	113.36137	6	
+Perumnas Kutoharjo	Jl. Nakula I Perumnas No.46, Pati	-6.73344	111.04476	6	
+Masjid Al-Amien Perumnas Kamal	Jl. Nangka VII, Bangkalan	-7.15523	112.72032	5	m
+Perumnas	Jl. Mahoni I No.07, Tuban	-6.91272	112.08993	5	
+Perumnas Tasik Madu	Perumnas, Jl. Bambu Raya, Tasikmadu, Tuban	-6.91195	112.09056	5	
+Perum Perumnas – Pasuruan-Pasuruan	Pasuruan	-7.62843	112.87277	5	
+Pasar Perumnas Patrang	Jl. Anggur, Jember	-8.14492	113.72015	5	
+Perumnas Kelutan Permai	Perumnas No.1 blok C, Trenggalek	-8.07005	111.71150	5	
+Perumnas Bumi Mojopurno Indah	Jl. Raya Dungus No.1, Madiun	-7.65269	111.55533	5	
+Perumnas Sentraland Driyorejo	Ruko Sentraland driyorejo blok B 100-102, Gresik	-7.33264	112.64204	5	
+Perumnas jalagriya Candi	Sidoarjo	-7.47816	112.69965	5	
+Perumnas Bb Agung	Jl. Nusa Indah, Jembrana	-8.34598	114.61970	5	
+Perumnas Candirejo Blok S No. 2	Perumnas Candirejo Megah, Jl. Raya Kediri - Nganjuk	-7.62724	111.89448	5	
+Perumnas Sukomulyo	Lamongan	-7.12807	112.39211	5	
+Perumnas Sukomulyo	Lamongan	-7.12326	112.38980	5	
+Perumnas Sentraland Driyorejo	Ruko Sentraland driyorejo blok B 100-102, Gresik	-7.32779	112.63361	5	
+Perumnas Sraten Permai	Perumnas Sraten Permai No.g6, RT.03/RW.05, Banyuwangi	-8.41236	114.25424	5	

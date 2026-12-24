@@ -1,0 +1,70 @@
+MTSN 1 Blitar	Jl. Ponpes Al Kamal Kunir Wonodadi, Blitar	-8.08311	112.01901	9	
+Poli Pandu Ptm Puskesmas Ngunut	Jl. Raya I No.95a, Tulungagung	-8.09989	112.00455	9	h
+RS Era Medika	Jl. Raya Pulosari No.15, Tulungagung	-8.09894	112.00237	9	h
+Apotek Kunir Sehat	Dsn. Cemandi RT.04 RW.02 Kec.Wonodadi, Blitar	-8.08508	112.01031	9	h
+Daniel Car Audio Kunir	Jl. Raya Kunir, Blitar	-8.08599	112.01654	9	
+MTR Variasi	Jl. Raya I No.11, Tulungagung	-8.09915	112.00179	9	
+Warkop Dermaga Pema Mbak Aris	Jalan tambangan ngunut, Tulungagung	-8.09718	112.00925	9	f
+SDI Ar-Rohmah Balesono	Dsn.Balekambang,Balesono,Kec.Ngunut,Kab.Tulungagung	-8.10000	112.01701	9	
+Indra Jaya Petshop	Jl. Raya Kunir No.5, RW.9, Blitar	-8.08567	112.01415	9	
+SMA Islam Sunan Gunung Jati	Jl. Raya I No.299, Tulungagung	-8.09938	112.00563	9	
+Mie Ayam Solo Om Jon	Jl. Raya Gandekan, RT.02/RW.02, Blitar	-8.08490	112.00735	8	f
+Mangkasari Audio & Lighting	Jalan Raya Karanggayam 13, Blitar	-8.08355	112.00074	8	
+Amanah Elektronik	Jl. Raya Kunir, RT.04/RW.04, Blitar	-8.08643	112.01878	8	
+PPHM Asrama Putra Sunan Gunung Jati	Jl. Raya I No.299, Tulungagung	-8.09935	112.00523	8	
+MTsS Wahid Hasyim	Setinggil Gandekan Wonodadi	-8.08146	112.00282	8	
+Cilox's Gandekan	Jalan, RT.03/RW.05, Blitar	-8.08738	112.00503	8	c
+Rajawali Hanger	Ngunut LK II, Tulungagung	-8.09915	112.00195	8	
+Pema Express	Kali Brantas Ngunut, Tulungagung	-8.09799	112.00909	8	f
+Memey Salon	Jalan Dusun Manggar, RT.05/RW.08, Blitar	-8.08851	112.01060	8	
+Salon Kecantikan & Spa	cemandi RT 001 RW 003 Kunir Wonodadi Blitar	-8.08240	112.01913	8	
+Lapangan Futsal Kaliwungu	Krajan Kaliwungu Ngunut, Tulungagung	-8.09905	112.01617	8	
+Toko 24 Dua Empat	Tulungagung	-8.09932	112.00222	8	
+Korima Kedai Kopi	Jalan Raya I 7C, Tulungagung	-8.09947	112.00259	8	c
+Kedai Ulung	Jl. Raya Gandekan, RT.03/RW.05, Blitar	-8.08475	112.00602	8	c
+Keong Mas Toko	Jalan Pasar Atom, Tulungagung	-8.09997	112.01602	8	
+Pasukan Reseller Ferswit Indonesia	Jl. Raya Blitar-Tulungagung	-8.09992	112.00455	8	f
+She One Collection	Dsn Manggar RT004/RT008, Blitar	-8.08577	112.01499	8	
+GBT Yesus Penolong	JL Raya, Tulungagung	-8.09953	112.00356	8	m
+Tok Till Craft	Jalan Dusun Wadang, RT.01/RW.08, Blitar	-8.08758	112.00352	7	s
+Hotel Mulya Jaya	Jl. Raya Blitar Tulungagung	-8.09296	112.01340	7	
+Kebaya Nusantara	DS. gandekan, Blitar	-8.08369	112.00070	7	
+Pondok Madu Santri	Ds. Kunir RT/RW : 002/002 Kec. Wonodadi, Blitar	-8.08240	112.01913	7	
+Balai Desa Gandekan	Ds Gandekan,wonodadi	-8.08353	112.00037	7	
+Masjid Jami Al-Jabbar	Jl. Raya Kunir, Blitar	-8.08603	112.01697	7	m
+Grosir Citra Ngunut	Jalan Lingkungan 8, Tulungagung	-8.09923	112.01279	7	
+KRON FARM	Gandekan Wonodadi, Blitar	-8.08374	112.00085	6	
+Ngunut, Tulungagung	Jalan Ngunut, Tulungagung	-8.09936	112.00113	6	
+Warkop free wifi Mbak Aris	Jalan tambangan ngunut, Tulungagung	-8.09718	112.00925	6	f
+Tepi Barat Farm	dsn wadang, RT.2/RW.9, Tulungagung	-8.09376	112.00614	6	
+Manggar audio	jalan manggar desa kunir wonodadi kab blitar	-8.08861	112.01460	6	
+TB Sumber Subur	Jl. Raya Ngantru, Blitar	-8.08416	112.00214	6	
+Ud. Restu Jaya	Jalan Brantas II 18, Tulungagung	-8.09968	112.01339	6	
+Info Promo Shopee	Jalan Raya I 95, Tulungagung	-8.09997	112.00449	5	
+Untung Jaya Ps	Ds kunir kecamatan Wonodadi Blitar	-8.08311	112.01901	5	
+Gor Ngunut	Tulungagung	-8.09818	112.00497	5	
+Gandekan City	gandekan, Blitar	-8.08374	112.00085	5	
+BCA KCP Ngunut ™	Jalan Raya I 95, Tulungagung	-8.09997	112.00449	5	
+Pondok Pesantren Darul Huda Wonodadi Blitar	Wonodadi, Blitar	-8.08508	112.01031	5	
+HNS AUDIO & Lighting	GANDEKAN, Blitar	-8.08374	112.00085	5	
+Kantor Pos Induk Tulungagung	Jalan R A Kartini 35, Tulungagung	-8.09999	112.00114	5	
+Kantor Desa Kunir	Jl. Raya Kunir, Blitar	-8.08590	112.01850	5	
+Aww Fashion Wonodadi	wonodadi, Blitar	-8.08508	112.01031	5	
+Yenis Salon	Jl. Raya Gandekan, RT.02/RW.06, Blitar	-8.08505	112.00880	5	
+Bakso Badool Tulungagung	Jalan Raya Kedungsoko Tulungagung	-8.09992	112.00455	5	f
+ATF - Achala Tara Farm	depan Baldes, Jl. Wadang, Blitar	-8.08729	112.00198	5	
+Wira Sakty Feed	Blitar	-8.08501	112.01670	4	
+Pemakaman Umum Lak Alung	Tulungagung	-8.09804	112.00394	4	
+Selecta Photo	Jl. Raya Kunir, RT.04/RW.05, Blitar	-8.08618	112.01956	4	
+Sari Rasa	Jl. Raya I No.90, Tulungagung	-8.09973	112.00375	4	f
+zacky plafon gypsum	Blitar	-8.08624	112.01040	4	
+Supliyer Hijab Gamis Tangan Pertama Blitar Raya	https://maps.app.goo.gl/cUeauR1vRP3yhwZZ9, Blitar	-8.08508	112.01031	4	
+Happy gaming net	Jalan Raya 2 15, Tulungagung	-8.09865	112.00220	4	c
+Kopi Senja dan Pagi	Jl. Raya Kunir, Blitar	-8.08561	112.01291	3	c
+Haqi Jaring	kec. Wonodadi, kab. Blitar	-8.08374	112.00085	3	
+Depo Air Minum ARROW	RT.2/RW.09, Blitar	-8.08405	112.01095	3	
+Yamaha Timbul Jaya Motor	Jalan Raya Blitar 5, Tulungagung	-8.09796	112.00012	3	
+Harapan Jaya. PO – Pool	Jalan Raya 2 15, Tulungagung	-8.09989	112.00253	3	
+SD Negeri Gandekan 04	Tulungagung	-8.09217	112.00252	3	
+MK Jaya	Dsn Kunir, Blitar	-8.08545	112.01765	3	f
+Radio Rama Blitar	RT.03/RW.04, Blitar	-8.08418	112.01893	3	

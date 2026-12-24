@@ -1,0 +1,949 @@
+Hotel Mutiara	Jalan Jaksa Agung Suprapto I 30, Malang Kota	-7.96784	112.63326	9	
+Pondok Pesantren Bustanul Muta'allimin	Jl. Sungai Hilir No.timur, Blitar	-8.09274	112.16319	9	
+Mutiara Hati Hospital	Jl. Raya Kemantren Wetan No.49, Mojokerto Kabupaten	-7.45534	112.41898	9	h
+Hotel Mutiara Garden	Jl. Brigjend Katamso No.9, Jember	-8.18781	113.75365	9	
+Mutiara Islam Plus	Jl. Raya Kendangsari Industri No.23-24, Surabaya	-7.32928	112.74782	9	
+KB TK Islam Mutiara Bunda	Jl. Lurah Surodarmo IA No.03, RT.003/RW.003, Nganjuk	-7.60191	111.89083	9	
+SMK Mutu Kemlagi	Mojokumpul, Jl. Kepuh Sawo	-7.40027	112.40362	9	
+Pondok Pesantren Sabilul Muttaqin Basyaiban	Jl. Gerilya No. 45 Karangbayat Blok Manggis, Jember	-8.07990	113.44920	9	
+Pondok Pesantren Nurul Muttaqin	Jl. Kolonel Marhadi Gg. Kenari, Madiun	-7.63020	111.51440	9	
+YPI Jabal Nur Lil Muttaqin	Jalan Raya Wonokerto 12, Malang	-8.22543	112.59811	9	
+Mutiara Komputer	Samping PDAM, Jalan Raya Jogorogo-Ngawi, Jegorogo, Jogorogo,, Kabupaten Ngawi	-7.51599	111.26057	9	
+Pondok Pesantren Sabilil Muttaqin	Jl. Raya Baron, Nganjuk	-7.60248	112.03724	9	
+Masjid Daarul Muttaqin Berangbang	Dsn. Berangbang Ds. Kalimo'ok Kec. Kalianget, Sumenep	-7.03700	113.89616	9	m
+PT Al Madinah Mutiara Sunnah	Ruko Sentra Niaga RK 16 Citra Garden Entalsewu Kecamatan Sid	-7.43834	112.70090	9	
+PONDOK PESANTREN AL MUTHI'AH Tahfidhul QUR'AN	Ds. Kunir Kec. Wonodadi Kab. Blitar	-8.08311	112.02239	9	
+Kost Mutiara	Gg. Selorejo 2 No.220, Tuban	-6.89908	112.07411	9	
+Masjid Hidayatul Muttaqin	Turi, RT. 01 / RW.01, Maduran, Lamongan	-6.98879	112.30360	9	m
+KB-TK Islam Terpadu Mutiara Hati	Jl. D. Paniai Utara No.C7 J37, Malang Kota	-7.97168	112.66608	9	
+SMK MUTU Pandaan	Jl. Raya Pandaan - Bangil KM.02 Kebonwaris Pandaan, Pasuruan	-7.68189	112.69746	9	
+Mutiara Baby Spa Tulungagung	Tunggulsari Kepatihan Tulungagung	-8.07561	111.92538	9	h
+Ponpes Darul Muttaqien	PP. Darul Muttaqin, Banyuwangi	-8.56564	114.10782	9	
+MTSS Hidayatul Muta'allimin	Jl. Ki Hajar Dewantoro No.002, Lamongan	-7.04898	112.30080	9	
+SMP Islam Mutiara Hati	Jl. Untung Sudiro, Malang Kota	-7.97594	112.68407	9	
+Indomaret Mutiara Citra Graha	Perum Mutiara Citra Graha F1 No.12, Bligo, Candi, Sidoarjo	-7.47491	112.72345	9	s
+Mutiara Kunir Residence	Perum Mutiara Residence A/3, Malang	-8.21608	113.22266	9	
+Masjid Baitul Muttaqin Panunggalan	Jalan Raya, Grobogan	-7.12709	111.05752	9	m
+Hotel Mutiara Baru	Jl. Panglima Sudirman No.89, Batu	-7.86817	112.51618	9	
+SD Alam Mutiara Umat	Jl. Adi Pranoto, RT.02/RW.04, Tulungagung	-8.06283	111.88774	9	
+Masjid Baitul Muttaqien	Jl. Cendana No.85, Kediri Kota	-7.82658	112.02138	9	m
+Mutif Store Gembong Pati	Pasar Gembong (Barat Tugu Pahlawan Jalan Pati Muria KM. 19	-6.70961	110.94364	9	
+Sekolah Menengah Pertama Mutu Sempu	SMP Muhammadiyah No.7, Banyuwangi	-8.30489	114.14175	9	
+Mutif Store Lasem	Jl eyang sambu nomer 26 B lasem, Rembang	-6.70140	111.44720	9	
+SMA Nurul Muttaqin Albarokhah	Jl. Nurul Muttaqin No.39, Malang Kota	-8.03720	112.66266	9	
+Pondok Pesantren Roudlotul Mutaabbidin	Roudlotul Muta'abbidin, Jalan Pondok Pesantren, Lamongan	-6.91962	112.35016	9	
+Masjid Darul Muttaqin	Jl. Raya Buncitan No.258, Sidoarjo	-7.39664	112.78690	9	m
+Mutiara Garden Pasuruan	Jalan Slamet Riyadi 191, Pasuruan Kota	-7.64332	112.89246	9	
+Mutamtour Bojonegoro Travel Umroh dan Haji Khusus	Jalan KH R Muhammad Rosyid 100, Bojonegoro	-7.17593	111.86623	9	
+Masjid Mutaqien Kotta Timur	Jl. Maospati - Solo, Sukoharjo	-7.56810	110.87110	9	m
+Klinik Utama Mutiara Hati	Jl. Ngurah Rai No.135, Jembrana	-8.36090	114.63386	9	h
+MI Plus Mutiara ISLAM Surabaya	Jalan Tenggilis Raya 23, Surabaya	-7.31878	112.74899	9	
+Tanaman Hias Dan Pot Mutiara	Tanaman Hias & Pot Mutiara, Retjo, Magersari, Kec. Rembang, 	-6.70170	111.32308	9	
+Masjid Jami' Darul Muttaqin Tanggul	tanggul jember	-8.16246	113.45081	9	m
+Paud Terpadu Mutiara Bunda II	Ngadirejo, Wonoasri, Madiun	-7.58443	111.60799	9	
+Pondok Pesantren Roudlotul mutaalimin Minggirsari Blitar	Jalan Masjid 1, Blitar	-8.14104	112.17081	9	
+Masjid Pondok Mutiara	Perumahan, Jl. Perum Pondok Mutiara, Sidoarjo	-7.45328	112.69843	9	m
+Masjid Darul Muttaqin	Jl. Pemuda, Grobogan	-7.10998	110.88902	9	m
+Jamik Makbadul Muttaqin Mosque	Jl. Masjid, Mojokerto Kabupaten	-7.52032	112.55914	9	m
+Masjid Sabillul Mutaqin Margomulyo	Jl. Masjid, Medayun, Margomulyo, Bojonegoro	-7.18827	111.97285	9	m
+Mutiara Cuci Karpet Tuban Bojonegoro Lamongan Babat	Jalan Pemuda 75, Tuban	-6.89746	112.06110	9	
+Masjid Jami' Darul Muttaqin	Jl. Raya Selecta, Batu	-7.82469	112.52952	9	m
+RA Baitul Muttaqin	Jalan Raya, Jombang	-7.49502	112.22381	9	
+Masjid Al Muttaqin Kendal Karanggeneng Lamongan	Kendal 1/5 Kendalkemlagi, Lamongan	-7.02279	112.35064	9	m
+Masjid Baitul Muttaqiin	Jalan Perum Taman Puspa, Sidoarjo	-7.41971	112.68905	9	m
+Halte Pondok Mutiara	Pondok Mutiara, Sidoarjo	-7.44833	112.70235	9	
+RA DARUL MUTTAQIN Mangli	Jl. Jumat, Jember	-8.19621	113.65385	9	
+Villa B8 Mutiara Residence	Jl. Indragiri II, Batu	-7.86257	112.51126	9	
+Pangsit Mie Mutiara	Jalan Raya Candi no 5A, Sidoarjo	-7.49243	112.71118	9	f
+Roudlotul Mosque Muttaqin	Jl. Raya Sekarpuro, Malang Kabupaten	-7.96699	112.67902	9	m
+Mutiara Cell	Jl. Ahmad Yani No.66, Sragen	-7.42462	111.02059	9	
+Masjid Baitul Muttaqin - Langon Ambulu	Langon Ambulu, Jember	-8.34262	113.63001	9	
+Masjid Sabilul Muttaqin	Jl. Raya Morowudi, Gresik	-7.25117	112.56044	9	m
+Mutiara Timor Hotel	Jl. Ngagel Jaya Barat No.15-17, Surabaya	-7.28817	112.75246	9	
+Mutiara Regency Sidoarjo	Mutiara Regency C-11, Sidoarjo	-7.44802	112.69564	9	
+Apotek Mutia Farma	Jl. Raya Magetan-Ponorogo Sukorejo	-7.84257	111.42307	9	h
+Masjid Hidayatul Muttaqin	Jl. Simorejo Sari A No.23, Surabaya	-7.25530	112.70901	9	m
+Masjid Darul Muttaqin	Jl. Raya Jatipasar, Mojokerto Kabupaten	-7.54352	112.38696	9	m
+PG TK SD Plus Mutiara Ilmu	Jl. Raya Pandaan - Bangil, Pasuruan	-7.64552	112.70868	9	
+Masjid Muttaqien Jl Ketintang Barat 2	Jalan Ketintang Barat ii/7, Surabaya	-7.30924	112.72192	9	m
+Mutiara Laundry	Jl. Sumatra No.25, Gresik	-7.15689	112.61550	9	
+Mutamtour Babat Travel Umroh dan Haji Khusus	Jl. Raya Widang No.99, Tuban	-7.08723	112.17216	9	
+Masjid Sabilul Muttaqin Semut	Jalan Raya Menden KM 2.6, Blora	-7.22490	111.45840	9	m
+Mulazamah Mutiara Muslimah	Gadungan, Girimulyo, Ngargoyoso, Karanganyar	-7.60843	111.11304	9	
+SMK Mutu Go Gedung Pusat	Jl. Niken Gandini No.19, Ponorogo	-7.85559	111.49461	9	
+Yayasan Pesantren Terpadu Daarul Muttaqien	Jl. Manukan Tama No.201, RT.01/RW.08, Surabaya	-7.26846	112.66618	9	
+Yayasan Pendidikan Darul Muttaqin	Bangkalan	-7.11602	113.08552	9	
+Ruko Mutiara Dupak	Jalan Raya Dupak 63, Surabaya	-7.24590	112.72491	9	
+Mutif Store Wates	Jl. Raya Kediri	-7.91455	112.12343	9	
+Masjid Besar Darul Muttaqin Kauman	Kauman RT 02 RW 07 Wirosari, Grobogan	-7.07437	111.08769	9	m
+Darul Muttaqin Sambak Mosque	Simpang Selatan Danyang Grobogan	-7.09991	110.90804	9	m
+Pondok Pesantren ALI MUTTAQIN	Jl. Parang Menang, Ponorogo	-7.85061	111.48752	9	
+Distributor Mutif Kudus	Jl. Hastrodirono No.50, RT.04/RW.06, Kudus	-6.81454	110.91811	9	
+Mutiara Garden Pasuruan	Jalan Slamet Riyadi 191, Pasuruan Kota	-7.64726	112.88972	9	
+Masjid Jami' Al Muttaqien	Perum Tawangsari Permai, Sidoarjo	-7.35697	112.67551	9	m
+Kolam Renang Mutiara	Lingkungan Dhalem Pajagalan Kotasumenep	-7.01080	113.86401	9	
+TK Mutiara	Jl. Wonorejo IV No.54, Surabaya	-7.27157	112.73243	9	
+Mutiara Herbal	Jalan Raya Jati 5, Sidoarjo	-7.44611	112.69499	9	h
+SMP NU Sabilul Muttaqin	7°29'49.0S 112°16'.E, 3 No.31, Jombang	-7.49694	112.27536	9	
+Al-Muttaqin Mosque	Jl. H. Syukur No.65-67, RT.15/RW.8, Sidoarjo	-7.37812	112.75934	9	m
+Masjid Jami' Al-Muttaqin	Jl. Raya Brayublandong No.184	-7.34888	112.45789	9	m
+Masjid Jami Roudlotul Muttaqin	Jl. Raya Sedenganmijen, Sidoarjo	-7.42483	112.58698	9	m
+Masjid Baitul Muttaqiin	Jl. Raya Tebo Sel. No.02, Malang Kota	-7.98927	112.60488	9	m
+Masjid Darul Muttaqin	Jl. Sunan Giri 6, Gresik	-7.16743	112.63551	9	m
+Masjid Baitul Muttaqin	Jl. Anusanata Jl. Satria Kav. No.98, Sidoarjo	-7.37046	112.73994	9	m
+Perumahan Mutiara Cepu B1 No 11	Perum Mutiara B1 No.11, Blora	-7.13776	111.57570	9	
+RA. Mutiara Hati Jemrana	Jl. Gn. Semeru Gg. 4 No.21, Jembrana	-8.36210	114.62806	9	
+Bumdesa Mutiara Welirang	Taman Ghanjaran, Mojokerto Kabupaten	-7.66627	112.60444	9	
+Masjid Jami' Roudlotul Muttaqin	Jl. Raya Putat Lor No.183a, Gresik	-7.26216	112.56715	9	m
+Sekolah Mutiara Bunda	Pondok Mutiara 4, Sidoarjo	-7.45033	112.70247	9	
+Play Group Al Muttaqin	Jl. H. Syukur No.65-67, RT.15/RW.RW, Sidoarjo	-7.37816	112.75973	9	
+Elementary School Mutiara Bunda	Pondok Mutiara Blok MEC no. 1-10, Jl. Pasar Jetis, Sidoarjo	-7.45033	112.70247	9	
+SDS Mutiara Hati	Jl. Kalimantan No.69, Ponorogo	-7.85842	111.46481	9	
+TK Mutiara Hati	Jl. Keputih Tegal IV No.28, Surabaya	-7.29611	112.80088	9	
+PP Darul Muttaqin Putra	Jl. KH. Mimbar, Jombang	-7.53204	112.23560	9	m
+Masjid Toriqotul Muttaqin	Lembenah Nonggunong Bates Blega Bangkalan Madura	-7.08976	113.10840	9	m
+Masjid Sabilul Muthi'in	Sumberejo Joho, Ngasem, Kediri, Jawa Timur	-7.80983	112.06271	9	m
+Hotel Mutiara Pasir Putih	Jalan Raya Pasir Putih 160, Situbondo	-7.70061	113.95145	9	
+Masjid Al Muttohar	Jl. Raya Sidomulyo No.23a, Kediri Kota	-7.84158	111.99380	9	m
+Makmur Jaya Cellular Mutiara Plaza	Mutiara Plaza, Jl. Diponegoro No.Kav. 23, Jember	-8.17419	113.69727	9	
+MTs Roudlotul Mutaallimin Tampo	Jl. Hasanudin No.13, Tampo, Cluring, Banyuwangi	-8.45254	114.23171	9	
+Warung Mutiara	jl. lingkar waduk gunung rowo, Pati	-6.70862	111.15521	9	f
+Panti Asuhan Mutiara Gemilang	Jl. Raya Gampeng No.48, Kediri Kabupaten	-7.77057	112.02600	9	
+Masjid Jami Baitul Muttaqin	Jalan Raya P. Sudirman, Indonesia, Probolinggo	-7.76181	113.23450	9	m
+Masjid Al Mutaqqin	Jalan Lingkar Timur, Sidoarjo	-7.43831	112.73488	9	m
+Mutif Store Madiun	Jl. Dr. Sutomo No.69c, Madiun	-7.62836	111.52360	9	
+Smp Al Mutamakkin Putwoasri	Jl. Raya Balen - Sugihwaras, Bojonegoro	-7.25988	111.95507	9	
+Pondok Pesantren Roudlotul Muttaqin	Jl. Raya Codo - Wajak No.85, Malang Kabupaten	-8.13401	112.72289	9	
+Masjid Al Ichsan Pondok Mutiara	Jl. Perum Pondok Mutiara Blk. A No.16, Sidoarjo	-7.44883	112.70126	9	m
+Masjid Baitul Muttaqin	Jl. Duren, Magetan	-7.63293	111.42822	9	m
+Mutif Store	Jl. KH Agus Salim No.47b, Tulungagung	-8.06011	111.90511	9	
+Toko Mas Mutiara	Jl. Pattimura No.165, Kediri Kota	-7.82209	112.01852	9	
+Pondok Pesantren Darul Muta'allimiin Pandanasri Kertosono Nganjuk Jati	Pandan Asri Kidul Sepur RT/RW 002/004 Ds, Lambang Kunig Kec., Nganjuk	-7.59508	112.08163	9	
+MTs Darul Muta'allimin	Jl. Raya, Dayu	-7.61745	112.14372	9	
+PT. Lingkar Mutu Indonesia	Jl. Barata Jaya XI No.27, Surabaya	-7.30164	112.75846	9	
+Masjid Baitul Muttaqin	Jalan Raya Ngetal, Trenggalek	-8.09481	111.73534	9	m
+TK IT Mutiara Hati	Jl. Ahmad Yani, Bondowoso	-7.92444	113.81857	9	
+Masjid Jami Muttaqien	Jl. Wukir, Batu	-7.87738	112.54564	9	m
+Warkop Pujasera Pondok Mutiara	Pujasera, Jl. Perum Pondok Mutiara Jalan Perumahan No.01 Blk, Sidoarjo	-7.45011	112.70142	9	c
+Masjid Riyadlul Muttaqin	Jl. Raya Bendosewu No.21, Blitar	-8.11208	112.27488	9	m
+Kumon Mutiara Jember	Mutiara Shopping Center, Jl. Diponegoro No.20 No.19, RT.004/, Jember	-8.17427	113.69756	9	
+Masjid LDII Baitul Muttaqin	Jl. Setya Budi No.9, Bojonegoro	-7.15508	111.87506	9	m
+Pondok Pesantren Sabilul Muttaqin (PPSM)	Jalan KH Wahid Hasyim 38, Mojokerto	-7.47256	112.43095	9	
+Foodcourt Mutiara	Komplek Ruko Mutiara Plaza, Jl. Diponegoro No.24, Jember	-8.17403	113.69770	9	f
+Lion Parcel - Mutiara Trans	Jl. Raya Tlogomas No.35B, Malang	-7.92654	112.60181	9	
+Masjid Al Muttaqin	Mecadan, Baban, Sumenep	-7.00038	113.92548	9	
+Masjid Besar Baitul Muttaqin	Jalan Pelabuhan Jangkar, Situbondo	-7.73300	114.21001	9	m
+PT. Graha Mutu Persada	Jalan Raya Pacing 8, Mojokerto	-7.49941	112.47634	9	
+Mutiara Panderman Inn	Jl. Gondorejo No.144, Batu	-7.89374	112.53537	9	
+MI Darul Muttaqin Sadang	Jalan Sadang I, Sidoarjo	-7.37485	112.68008	9	
+Masjid Sabilil Muttaqiin	Jl. Mancung Sari No.10, Madiun	-7.64581	111.54162	9	m
+BCA KCP Kas Pondok Mutiara	Komplek Komp. Ruko Pd. Mutiara, Sidoarjo	-7.44862	112.70244	9	a
+Mutiara Frozen	Jalan Dr Wahidin Sudirohusodo 65, Tuban	-6.89654	112.03967	9	f
+Perumahan Mutiara CEPU	JL. PRAMUKA BYPASS CEPU, Blora	-7.13698	111.57545	9	
+Mutif Store Pare	Jl. Mastrip No.19b, Kediri Kabupaten	-7.77388	112.19592	9	
+Mutif Store Nganjuk	Jl. Yos Sudarso No.82, Nganjuk	-7.60820	111.90576	9	
+Masjid Baitul Mutaqien	Jalan Raya Desa Prasunoani, Sidoarjo	-7.42730	112.74387	9	
+Mutqinah Halalmart	Jalan kebalen wetan VI No.974, Jl. Laksamana Martadinata v N, Malang Kota	-7.99045	112.63596	9	
+Masjid Jami Al Muttaqin	Jl. Raya Bakalan, Malang Kabupaten	-8.12257	112.67176	9	m
+Masjid Roudlotul Muttaqin	Jl. Kol. H. Ismail, Jombang	-7.53541	112.27731	9	m
+Masjid Muthohhar	Jl. Ir. H. Juanda, Malang Kota	-7.98721	112.63877	9	m
+Mutiara Restaurant	Jalan Manyar Kertoarjo VIII 10, Surabaya	-7.27851	112.76472	9	f
+TK Al Muttaqien	Jl. Pakis Gn. I Blok C No.83, Surabaya	-7.28678	112.72550	9	
+Rumah Cantik Mutiara	Ruko Mars GW10 Jl. Biliton, Madiun	-7.62224	111.52579	9	
+Mutiara Collection	Jl. Kyai Nawawi No.24, RT.06/RW.03, Sidoarjo	-7.35049	112.77139	9	
+Mutiara Bunda Hospital	Jalan Ciujung No.19 Purwantoro Kecamatan Blimbing lewat, Jl., Malang Kota	-7.95329	112.64103	9	
+Ponpes Raudlatul Muta'allimin	Jl.PTP . Nusantara XII Afd. Karanganom Gelang Sumberbaru Jem	-8.04331	113.44324	9	
+SDIT Mutiara Ummat Durenan	Jl. Raya Durenan - Bandung, Trenggalek	-8.13444	111.79079	9	
+Masjid Muttaqim Pcm Wonocolo	Jalan Jemur Gayungan II 14, Surabaya	-7.32572	112.72832	9	m
+Mutiara Tunas Daud	Jl. Mojopahit No.139, Mojokerto	-7.46906	112.43235	9	
+Masjid Al-Muttaqin	Jl. Raya Ngemplak No.30, RT.02/RW.05, Surabaya	-7.27173	112.64404	9	m
+Masjid Sabilul Muttaqin	Jl. Mangga VI, Sidoarjo	-7.34622	112.77663	9	m
+TK Mutiara Bangsa	Unnamed Road, Surabaya	-7.25077	112.64847	9	
+mutif store kudus kota	Jl. Menur No.84, Kudus	-6.80729	110.85264	9	
+SMP Darul Muta'allimin	Jalan Kyai Haji Raden Mas Ali 1, Sidoarjo	-7.35379	112.68229	9	
+Dapur Mutiara	Jalan Purba, Pamekasan	-7.16527	113.48284	9	c
+TK Mutiara Indah	Jalan Kapten Darmo Sugondo Gang 2 10, Gresik	-7.17976	112.66177	9	
+PPAl Sabiilil Muttaqiin	Gg. V No.50, Malang	-7.93710	112.59869	9	
+Masjid Al-Muttaqin Sawahan	Jl. Sumatra No.25, Blitar	-8.14149	112.22034	9	m
+Masjid Al Muttaqin	Kemiri Krajan, Panti, Jember	-8.00171	113.64388	9	m
+PAUD RA Mutiara Al-Ikhwan	Jl. Perum Mutiara Citra Graha No.2 Blk i2, Sidoarjo	-7.47207	112.72528	9	
+Apotik Mutiara Bunda	Jalan Ciujung 19, Malang	-7.95363	112.64078	9	h
+Masjid Baitul Muttaqin	Jl. Wana Bhakti No.212, Probolinggo	-7.82802	113.06342	9	m
+Mutiara Cellular	Jl Mastrip Gg. 1, RT.3/RW.3, Tulungagung	-8.07746	111.91495	9	
+Masjid Baitul Muttaqin	Jl. Kedung Bulus No.101, Sidoarjo	-7.50478	112.67377	9	m
+MIS Sabilal Muttaqin	Jl. Alun-alun Bangunsari Sel. No.21, RT.006/RW.05, Surabaya	-7.23994	112.71722	9	
+Masjid Besar Al Muttaqin	Jl. Jember-Banyuwangi No.20	-8.40209	114.26247	9	m
+SDIT Mutiara Hati	Jl. Raya Wonogiri-Ponorogo No.KM.5	-7.81835	110.97573	9	
+TPQ dan Mushola Al Muttaqien	Malang Kota	-7.94900	112.61488	9	
+Masjid Baitul Muttaqiin	Jl. Raya Pati-Rembang	-6.70619	111.23840	8	m
+PT Graha Mutu Persada (Head Office)	Jl. Raya Pacing No.35A, Mojokerto Kabupaten	-7.49954	112.47645	8	
+Mutif Store Sidoarjo	Jl. Raya Cemeng Kalang No.35 C, Sidoarjo	-7.44332	112.68897	8	
+KB TK Mutiara Hikmah	Jl. Raya Cemeng Jl. Kapuk, RT.09/RW.04, Sidoarjo	-7.44187	112.69030	8	
+Masjid Darul Mutaawwinin Masaran Pakong	Jl. Pd. Masaran, Bangkalan	-7.12894	112.92303	8	m
+Istana Sandang Mutiara	Jl. Pasar Besar No.26, Malang Kota	-7.98546	112.63153	8	
+Muay Thai Surabaya "MUTHAS"	Jalan Bratang Binangun 5 27, Surabaya	-7.29531	112.75880	8	
+Toko Mbak Mut	Karangtowo srawun Wadang, Bojonegoro	-7.16114	111.79600	8	f
+SMP Raudlatul Muta'allimin Babat	Jl. Raya Gembong, Lamongan	-7.10257	112.21989	8	
+MI Mutiara Iman	Dusun Kopang, Desa Slateng, Kecamatan Ledokombo, Jember	-8.12701	113.95271	8	
+Mutamtour Probolinggo	Jl. Hayam Wuruk No.17, Ruko No.5 Mangunharjo, Kec. Mayangan, Probolinggo Kota	-7.75028	113.22759	8	
+Pondok Pesantren Bustanul Muta'allimin	Dsn. Jubak No.015/006, Lamongan	-7.13928	112.16365	8	
+Masjid baitul muttaqien	Jl. Palurejo-Sumbersewu, Banyuwangi	-8.40328	114.32674	8	m
+Masjid Baitul Muttaqiin	Jl. Diponegoro, Blitar	-8.16926	112.21018	8	m
+Masjid Al-Muttaqin	Jalan Merdeka Barat 10, Nganjuk	-7.53425	112.07430	8	m
+Masjid Syariful Muttaqin	Jl. Raya Boyolangu, Tulungagung	-8.11409	111.89470	8	m
+Pg Islam Mutiara Hati	Jalan Raya Sambung Rejo, Sidoarjo	-7.38948	112.65104	8	
+Masjid Nurul Muttaqin	Jalan Raya Banyuputih, Situbondo	-7.77914	114.28808	8	m
+STIE MUTU	Jl. Raya Semarang No.km 4, Karangrejo, Sugihwaras, Kec. Jenu	-6.90460	112.06271	8	
+PG/TK Mutiara Hati	Jalan Siberut 18, Ponorogo	-7.86777	111.46794	8	
+Masjid Baitul Muttaqin	Jl. Bojonegoro - Jombang No.108, Lamongan	-7.19005	112.17113	8	m
+Masjid Al Muthmainnah	Jl. Dusun Ngepos, Karanganyar	-7.61742	111.01202	8	m
+Panti Asuhan Mutiara Insan	Jalan Perumahan Griya Dadapan Indah 8, Banyuwangi	-8.25997	114.33984	8	
+Musholla Al-Muttaqin	Jalan Balai Desa Randu Agung Gondang, Malang Kabupaten	-7.86362	112.68124	8	m
+PPTQ Sabilul Muttaqiin Al Kholily Sidoarjo	Jl. Raya Ciro Kulon, RT.20/RW.005, Sidoarjo	-7.42372	112.48782	8	
+Mutif Store Winong Kidul	Jl. Winong-Pucakwangi No.km 01, Pati	-6.81351	111.10268	8	
+Mutiara Fitness Center	Jl. Demuk No.37A, Tulungagung	-8.10674	112.01279	8	
+Musholla Sabilul Muttaqin	Jl. Bumira A3 No.28, RT.13/RW.05, Gresik	-7.26869	112.56925	8	m
+Masjid Baitul Muttaqien	Watu Tumpeng, Madiun	-7.67663	111.59428	8	m
+Mutiara Sani Collection	Jl. Raya Sugio - Lamongan, RT.03/RW.05	-7.15534	112.29959	8	
+Yayasan Perguruan Islam Pesantren Sabilil Muttaqien - YPI PSM	Jl. Raya Takeran 01, Takeran, Magetan, Jawa Timur, Indonesia	-7.68325	111.47166	8	
+Mutif Store Mojokerto	Jl. Mojopahit No.377, Mojokerto	-7.47939	112.43208	8	
+Masjid Sabilil Muttaqin Jogorogo	Jalan sadewa	-7.52629	111.29118	8	m
+Masjid Al-Muttaqien Srono	Srono, Banyuwangi	-8.40190	114.26256	8	m
+MI-MTS-MA Raudlatul Muta'allimien	Jl. Mastrip No.154, Probolinggo Kota	-7.79539	113.21008	8	
+SDIT Mutiara Hati	Jl. Untung Sudiro No.Kav.1, RT.4/RW.4, Malang Kota	-7.97577	112.68400	8	
+Masjid Baitul Muttaqin	Sawahan, Sawahan, Madiun	-7.54900	111.54333	8	m
+Bakso Mutiara	Jl. Wonogiri - Sukoharjo	-7.75696	110.88617	8	f
+Masjid Baittul Muttaqin	Jl. Sriwijaya 5, Jember	-8.18782	113.72478	8	m
+Mutiara Bank Kertajaya	Jalan Kertajaya 97, Surabaya	-7.27803	112.75626	8	a
+Kpay non panti al muttaqin	jl sayyid mahmud ds plososari kecamatan puri, Mojokerto Kabupaten	-7.55447	112.43201	8	
+MA Maarif 15 Hidayatul Muta'allimin	Jalan Pendidikan 544, Lamongan	-7.10709	112.22326	8	
+UPT Balai Pengujian dan Sertifikasi Mutu Barang dan Lembaga Tembakau S	Jalan Gayung Kebonsari Dalam 12, Surabaya	-7.33014	112.72161	8	f
+MI Darul Muta'alimin Cepoko	Jalan Raya Wilis, Nganjuk	-7.67645	111.83341	8	
+Yayasan Pendidikan Mutiara Hati	Jalan Bluru Kidul 22, Sidoarjo	-7.44808	112.73112	8	
+Masjid Jami' Baitul Muttaqin	Jl. Raya Bungah Dukun No.10, Gresik	-7.04608	112.55324	8	m
+Mutiara_City	GMXV+FW5, Unnamed Road, Benda, Banjarbendo, Kec. Sidoarjo, K	-7.46843	112.72660	8	
+Intan Mutiara Cell	Jalan Kupan Kraupan II 220, Surabaya	-7.27028	112.73138	8	
+Rawon Dengkul Mutiara	Jl. Perum Pondok Mutiara No.11 Blok Y, Sidoarjo	-7.45085	112.69730	8	f
+MDT Al Muthhari	Barat, Bangkalan	-7.12796	112.92043	8	
+Masjid Sabielil Muttaqien	Jl. Tanah Wulan No.16, Bondowoso	-8.03074	113.77533	8	
+Al Azhar Roudlotul Muttaqiin Malang	Jalan Pb Sudirman 47, Malang	-7.89583	112.59257	8	
+Warung Ijo Mak Mut	Jalan Dusun Jl. Widoyoko, RT.17/RW.3, Trenggalek	-8.09380	111.81504	8	c
+Aska mutiara buah	kios pasar pungsari blok A6, Sragen	-7.46294	110.87943	8	
+Perumahan pondok mutiara bonagung	gang Dahlia rumah pjok sendiri, no rumah e4 17, perum Pd. mu, Malang Kabupaten	-8.01689	112.59930	8	
+Mutamtour Tuban	Jl. Raya Daendles No.224, Tuban	-6.89672	112.08611	8	
+Masjid Al Muttaqin Fisabilillah	Jalan Randublatung 6, Blora	-7.15697	111.53922	8	
+Masjid Al Muttaqin Fisabilillah	Jalan Raya Cepu-Randublatung KM/12, Blora	-7.16366	111.50719	8	
+Remas Baitul Muttaqien Petung Sambi Kediri	Jl. Antasari No. 55 Dsn. Petung DS. Sambi Kec. Ringinrejo Ka	-7.98616	112.04491	8	
+Salon Mutiara	Jl. Brigjend Katamso No.Kel No 5, Sidoarjo	-7.35110	112.73643	8	
+MTs Baitul Muttaqin Tumbrasanom	Jl. Kauman No.04 Tumbrasanom Kedungadem, Bojonegoro	-7.31312	112.05041	8	
+SD Mutiara Anak Sholeh	Jalan Raya Perkarungan 5, Sidoarjo	-7.40609	112.67280	8	
+Mutiara Ratu Salon	Jl. Sultan Agung, Tulungagung	-8.04454	111.90729	8	
+Surya Sinar Mutiara	Jl. Kelengkeng, RT.07/RW.01, Malang Kabupaten	-8.05255	112.63435	8	
+Ra Al-muttaqin	Jl. Serayu Barat, Madiun	-7.64628	111.52122	8	
+Gerai Cik Mut	Jl. Raya Daendles No.12, Lamongan	-6.87347	112.37057	8	f
+MTs Al-Muttahidah	JL. KH. ROFII ABD. KARIM, Probolinggo	-7.77742	113.40704	8	
+Pantai mutiara trenggalek	Pantai Mutiara Trenggalek, Dusun Karanggoso, Desa Tasikmadu,	-8.31809	111.74506	8	
+Yayasan Yatim Dhuafa Mutiara Gemilang	Jl Raya Gampeng no 19 Ds Gampeng,Kec Gampengrejo, Kediri	-7.81667	112.01701	8	
+Notaris Agnes Ninik Mutiara Widjaja	Jl. Imam Bonjol No.106, Surabaya	-7.28261	112.73619	8	
+Pondok Pesantren Al Hikmah Lil Muttaqin	Jl. Raya Tanjungsari No.150, Malang Kabupaten	-8.09764	112.65809	8	
+Mutif Store	Jl. Mr. Iskandar No.54c, Pati	-6.76001	111.03968	8	
+Pt Tiga Mutiara Prima	Unnamed Road Brigjen Katamso No.6, Wonogiri	-7.79371	110.90696	8	
+CV Mutiara jaya kubah	jln raya sembon Karangrejo, Tulungagung	-8.00774	111.90572	8	
+Masjid Besar Baitul Muttaqin	Jl. Raya Kandangan No.8, Madiun	-7.71960	111.68847	8	m
+MI Hudalil Mutaqin Kedung Panas	Jl. Muhammad Basyar Kedungpanas, Ngawi	-7.38932	111.14804	8	
+Sdplus Mutiarailmu Pandaan	Pasuruan	-7.64404	112.70922	8	
+Pondok Pesantren Al Mutamakkin Sitiaji	TLAPAK SITIAJI SUKOSEWU BOJONEGORO	-7.27341	111.95290	8	
+Pondok Pesantren Hidayatul Muta'alimin Jalen	Banyuwangi	-8.34224	114.14863	8	
+MA Nurul Muttaqin	Bojonegoro	-7.18143	111.89600	8	
+Musholla Darul Muttaqin	Pati	-6.70650	111.14169	8	m
+Depo Air Minum Al-Muttaqin	Jl. Kalimosodo No.54A, Madiun	-7.65503	111.51931	8	
+CV Mutiara jaya kubah	jln raya sembon Karangrejo, Tulungagung	-8.01255	111.90321	8	
+Mutif Store Mojosari	Jl. S. Parman, RT.001/RW.012, Mojokerto Kabupaten	-7.50132	112.53515	8	
+Ponpes Darut Tauhid Al Mutamakkin	Dusun semen rejo, Desa Trowolu, Kec. Ngaringan, Kabupaten Gr	-7.04978	111.19648	8	
+Mutiara Print Syifa Offset	Jalan Tenggilis Mulya 88, Surabaya	-7.31902	112.75883	8	
+Masjid Baitul Muttaqin	Jalan Raya Randugading 11, Malang Kabupaten	-8.04167	112.66796	8	
+Klinik Mutiara Sehat PTP	Komp. PTP Perkebunan 23 Jl. Raya Karanglo No.27, Malang Kabupaten	-7.92074	112.65508	8	
+Raudhatul Athfa Darul Muttaqien PSM	Jl arjuna rt 5 rw 6 pupus jatisari, Kawedanan	-7.73850	111.41279	8	
+Mutiara Hati Elementary School	Ponorogo	-7.87112	111.46135	8	
+Mutiara Mode	Jl. Pilang Muda No.27, RT.20/RW.5, Madiun	-7.60730	111.55623	8	
+Masjid Baitul Mutaqin	Jl. Santana No.1, Lamongan	-6.93558	112.33536	8	m
+Mutiara Prima Bakery	sabuk rt 07 rw 04 gunung sari jatisrono, Wonogiri	-7.82624	111.14941	8	f
+PT. Graha Mutu Persada	Jalan Raya Puloniti 1, Mojokerto	-7.49704	112.40486	8	
+Majelis Thoriqul Muttaqien	Jalan Pelatuk 24a, Malang	-7.99097	112.61871	8	
+Masjid Baitul Mutaqqin	Unnamed Rd, Pasuruan	-7.75597	112.71049	8	m
+Mutiara Bunda Baby Shop	Jl. Argopuro No.15, Malang Kabupaten	-7.83748	112.69580	8	
+OYO 92007 Mutiara Serayu Syariah	C-4 Madiun, Jawa Timur, Indonesia Alun Alun Madiun Madiun	-7.54662	111.55106	8	
+Pondok Pesantren Salafiyah Darul Muta'alimin	Pandanasri, Kerosono, Lambang Kuning, Lambang Kuning, Nganju, Kabupaten Nganjuk	-7.59489	112.08137	8	
+Perumahan Mutiara Sulfat 2	Pandanwangi, Blimbing, Kota Malang	-7.96732	112.65259	8	
+Mutiara Timung	Jl. Salak 415, Bangil	-7.60050	112.78319	8	
+Masjid Baitul Muttaqin Jatisumber	Mojokerto Kabupaten	-7.53488	112.39601	8	
+UD Mutiara Kemulyaan	Jl. Leo Desa No.4, Pati	-6.71008	111.14758	8	
+Yayasan Cahaya Hati Mutiara Madani	Nganjuk	-7.58741	112.09258	8	
+Madrasah Ibtidaiyah Hidayatul Mutaalimin	Jalan Raya Syayid Mahmud,Dlangu, DLANGGU, Indonesia, Mojokerto Kabupaten	-7.53569	112.43978	8	
+Al Muttaqin TV	Dusun Galis, Lar Lar, Kabupaten Sampang, Jawa Timur, Banyuates	-6.96175	113.22349	8	
+MTs Hidayatul Muta'allimin	Kediri Kabupaten	-7.81957	112.10146	8	
+Toko mutiara	Selatan Perempatan Spesial, Jl. Setiabudi No.46, Sragen	-7.43240	111.02209	8	
+Muttonbird Bistro and Rooftop	Ruko City9 MERR Kav. 2-3 Kedung Baruk, Jalan Dr. Ir. H. Soek, Surabaya	-7.31766	112.78053	8	f
+YPDI Al Muttaqin	Jl. sriti No.128, Jember	-8.11289	113.67284	8	
+Mutif Store Perak	Jalan Pasar Jeruk Perak Gadingmangu, Depan Indomaret Plumpun, Jombang	-7.57913	112.15798	8	
+Masjid Besar Baitul Muttaqin	Jl. Raya Modo Dradah No.62275, Lamongan	-7.23955	112.14754	8	m
+RedDoorz @ Hotel Mutiara Ponorogo	Jl. Let. Jend. Mt. Haryono, Ponorogo	-7.85485	111.45995	8	
+Pondok Sate Mutiara	Jl. Dr. Sutomo No.61, Banyuwangi	-8.21342	114.37442	8	f
+Masjid Al Muttaqin Tembokrejo	Tembokrejo, Pasuruan	-7.67941	112.89847	8	
+Tanur Muthmainnah Kudus	Jalan Hos Cokroaminoto 33, Kudus	-6.80643	110.85619	8	
+Mushalla Minjahul Mutaallimin	Karangharjo, RT. 05 RW. 01, Kragan, Sawah, Karangharjo, Karanganyar	-6.70396	111.61876	8	m
+Mutamtour Padangan	Jalan Dr Sutomo 8, Bojonegoro	-7.17507	111.60532	8	
+Mushola Wasilatul Mutaqin Kluwih Sendangrejo	Gg. Ploso Kerep, Kluwih, Sendangrejo, Kec. Dander, Kabupaten	-7.25058	111.84145	8	
+MI Raudotul Mutaallimin	I, Jl. Karang Tembok No.21, Surabaya	-7.22482	112.74532	8	
+Mutiara Rent Toys	Gg. Damai No.07, RT.02/RW.02, Surabaya	-7.32885	112.71198	8	
+Masjid Nurul Muttaqin	Asrama Kompi A Yonzipur 5/ABW, Jl. Raya Babat Jombang Sendan, Lamongan	-7.12242	112.16380	8	m
+Rumah Makan Mutiara	Jl. Manyar Kertoarjo V No.62, Surabaya	-7.27907	112.76540	8	f
+Mebel Sinar Mutiara	Jalan Letjend Suprapto, Kebonsari, Jember	-8.18191	113.70325	8	
+Purimas Kebonagung & Mutiara Cluster	purimas kebonagung, Mojokerto	-7.50933	112.53947	8	
+KB TK Mutiara Bangsa	Jalan Penjaringan Asri V 38, Surabaya	-7.32459	112.79073	8	
+Sinar Mutiara Cell	Jl. Raya Bratang Binangun No.11, Surabaya	-7.29827	112.75965	8	
+Homestay Muthia	Jl. Panderman No.9, RT.02/RW.0rw 05, Batu	-7.89420	112.53262	8	
+Masjid Besar Darul Muttaqin	Jl. Bojonegoro - Ngawi No.129	-7.15694	111.61703	8	m
+Yayasan Mutiara Bunda Surabaya	Perumahan Lembah harapan Jl. Lidah Harapan XXIX No.25 blok A, Surabaya	-7.31568	112.66711	8	
+Mutia Hijab Jember	Jl. Bumi Tegal Besar Blk. AI No.15, Jember	-8.20246	113.68706	8	
+MTS Assasul Muttaqin	Jl. Trunojoyo No.126, Sumenep	-7.01046	113.85892	8	
+Mutiara Cluster Pacing Bangsal - Mojokerto	Sumberwono, Bangsal - Mojokerto	-7.46569	112.40891	8	
+Madrasah Ibtidaiyah Raudlatul Muta'allimin	Jalan P Diponegoro 4, Blitar Kabupaten	-8.09684	112.08133	8	
+Masjid Sabilul Muttaqin	Unnamed Road, Gresik	-6.98171	112.40417	8	m
+Kos Putri Muslimah Mutiara Sigura gura 12	Mutiara sigura gura No.kav 12, Malang Kota	-7.96663	112.63264	8	
+Masjid Baitul Muttaqqin	Jl. Satriyan No.II, Ngawi	-7.49071	111.40499	8	m
+Masjid Jami' Baitul Muttaqin	Jl. Air Terjun, RT.2/RW.2, Mojokerto Kabupaten	-7.66764	112.60103	8	m
+Umi Muthmainah Berkah Tour and Travel	Jl. Kanwa No.mor 22, Surabaya	-7.28466	112.73061	8	
+Pantai Mutiara Trenggalek	Jawa	-8.31878	111.74435	8	
+SIT Mutiara Insan	Gg. 5 No.21, Blora	-7.14407	111.59114	8	
+Mutiara cafe	Jl. Raya Sumobito, Jombang	-7.56538	112.34030	8	c
+Toko Mutiara Jaya	Jalan Kapas Gading Madya I 19, Surabaya	-7.23981	112.77510	8	
+Yayasan Al Islam Darul Mutasidah	Jl.Celep,mlokolegi,celep,Kedawung, Sragen	-7.50269	111.03584	8	
+SMK Raudlatul Muta'allimien Probolinggo	Jalan Mastrip 119, Probolinggo Kota	-7.79540	113.20998	8	
+Sinar Mutiara Elektronik	jalan poros banjarsari, Gresik	-7.13983	112.59913	8	
+Langgar Waqof Dan Tpq Al Muttaqien	Jalan Mt Haryono 36, Malang	-7.94898	112.61485	8	
+Masjid Baitul Muttaqin	Jalan Jawa 68, Jember	-8.16923	113.71541	8	m
+Kolam Pancing Jombang - Telaga Mutiara	Jombang	-7.53356	112.21912	8	
+Pondok Mlorah Pesantren Nahdlotul Muta'allimin	Jalan Diponegoro 1, Nganjuk	-7.53413	111.91303	8	
+Pondok Mlorah Pesantren Nahdlotul Muta'allimin	Jalan Diponegoro 1, Nganjuk	-7.60000	111.91701	8	
+Mutiara Prima Raya	Jl. Balai Desa No.15, Sidoarjo	-7.47720	112.71045	8	
+Masjid Jami' Sabilul Muttaqin	Banyuwangi	-8.32916	114.09838	8	m
+Mutiara Indah Perhiasan Lapis	Jl. Lawu No.31, Blitar	-8.09749	112.16281	8	
+Smk Mutu Kmlg		-7.40077	112.40446	8	
+Masjid Besar Baitul Mutaqien	Depan alun alun ambulu, Jember	-8.34484	113.60508	8	m
+Masjid Fauzie Al Muttaqy	Jl. Perum Kahuripan Nirwana Village Blok CA Raya No. 13, Sidoarjo	-7.43392	112.68929	8	m
+Masjid Besar Sabilil Muttaqin Pasrepan Pasuruan	Jalan Raya Bromo (Ranggeh-Wonokiti), Pasuruan	-7.73652	112.89202	8	
+Masjid Jami' Darul Muttaqin	Jl. Raya Karangduren No.58, Malang Kabupaten	-8.06348	112.62650	8	m
+Mutiara Cluster Pacing Bangsal - Mojokerto	Sumberwono, Bangsal - Mojokerto	-7.51261	112.47506	8	
+Shafa Mutiara Residence	Jalan Embong Turi, Genengan, Pakisaji, Malang	-8.05239	112.60515	8	
+Ma'hadul Muta'allimin Media	Dsn. Katerban RT/RW 004/001 Ds. Sekaralas Kec. Widodaren, Ngawi	-7.46932	111.22295	8	
+Masjid Al-Muttaqin	Gg. ⅩⅩ No.45, Gresik	-7.16602	112.64512	8	m
+Bidang Mutasi BKD Kabupaten Sidoarjo	Jl. Majapahit No.5, Sidoarjo	-7.46875	112.71656	8	
+Mutiara Mas TRANS	Sawahan Turen, Malang	-8.21271	112.65533	8	
+Dawud - Mutiara Bangil Asri	Ketimang Pekoren Kec. Rembang Kab. Pasuruan	-7.61641	112.79910	8	
+Perum Mutiara Garden, Buring, Jawa Timur	Malang	-8.00085	112.64760	8	
+Bata Merah Irfan Mutasi	Jl. Merdeka Bodang, Lumajang	-8.10888	113.20257	8	
+Ponpes, SMK APHP, SMP, dan TK Islam Darul Muta'allimin	Jember	-8.10107	113.88754	8	
+Mutiara Residence Tawangsari	Jl. Mataram Gg. Masjid, Kediri Kabupaten	-7.79765	112.02063	8	
+PG/TK Mutiara Anak Sholeh	Graha Mutiara 1, Sidoarjo	-7.41568	112.67803	7	
+Masjid Sabilul Mutathohhirin	Jalan Bratang Binangun 1 67, Surabaya	-7.29523	112.75717	7	m
+Mutiara Prima Raya,sidoarjo	Sidoarjo	-7.47826	112.71184	7	
+Ponpes Tarbiyatul Muta'allimin 2	Jl. Gunung kawi Desa Langkap Kecamatan Besuki Kabupaten Situ, Situbondo	-7.74451	113.69084	7	
+Griya Mutiara Buran	Perumahan Griya Mutiara Buran, RT.04/RW.08, Jongkang Buran T	-7.57515	110.91362	7	
+Masjid Darul Mutaqqin	Gg. VI, Sidoarjo	-7.34915	112.69048	7	m
+REMAS Al - Muttaqien	Jalan Kebalen Wetan IV 4, Malang	-7.99132	112.63435	7	
+Mutiara gemilang	Jalan Raya Putih 9, Kediri	-7.78240	112.01250	7	
+Lembaga Penjaminan Mutu Pendidikan (LPMP) Jawa Timur	Ketintang Wiyata, Surabaya	-7.31631	112.72448	7	
+Ruko Mutiara Square	Jl. Slamet Riyadi, Rembang	-6.71389	111.34079	7	
+Mutiara Graha Agung Resort	Jalan Doktor Wahidin Sudirohusodo, Gresik	-7.16824	112.60685	7	
+KB RA Mutaalimin, Gunungsari, Batu	Jl. Mbah Singo RT.4/RW.9 GUNUNGSARI, BUMIAJI, Batu	-7.83882	112.50555	7	
+SMK Sabilul Muttaqin Margoagung	Jl. Pudak Wangi No.293, Bojonegoro	-7.17911	112.03364	7	
+Masjid Al Muttaqien Sugihan	Bojonegoro	-7.39788	111.87659	7	
+Mutiara Salon	Jalan Anggrek 100, Blitar	-8.09768	112.33284	7	
+Smpt Daarul Muttaqien	Surabaya	-7.26932	112.66386	7	
+Masjid Baitul Muttaqin kec. Kampak	Desa Bendoagung Kecamatan Kampak, Trenggalek	-8.17913	111.66724	7	m
+Cv Mutiara Bumi Wilis	Desa Wagir Kidul Kcmatan Pulung Ponorogo Jawa Timur	-7.87361	111.67720	7	
+Perumahan Mutiara Garden	Mutiara Garden, Blok i1, Malang Kota	-8.00095	112.64732	7	f
+LPI. Sabilul Muttaqin	Dusun Nancak, Desa Bujur Barat, Pamekasan	-6.95189	113.47018	7	
+Mutif Ngunut Tulungagung	Demuk, Blitar	-8.10401	112.00863	7	
+Perumahan alam mutiara blok D3 no 03	Perumahan Alam Mutiara BlokD3 No.03, Sidoarjo	-7.49101	112.74384	7	
+Perumahan alam mutiara	Alam mutiara, C2/16, Sidoarjo	-7.49116	112.74380	7	
+Masjid Baitul Muttaqien	Jalan Pahlawan Wuluhan, Jember	-8.33768	113.54984	7	m
+Masjid Al-Muttaqin Tlogowungu	Tlogowungu, Pati	-6.70808	111.01592	7	m
+Masjid Daarul Muttaqin	Jl. Raya Kasembon No.5, Malang Kabupaten	-7.78397	112.31144	7	m
+Masjid Al-Muttaqiin	Dusun Kejoyo, Desa Tambong, Banyuwangi	-8.25422	114.30104	7	m
+Kumon Pondok Mutiara Sidoarjo	Perumahan Pondok Mutiara No.9 Blok MEL No. 8, Sidoarjo	-7.45355	112.69992	7	
+Masjid Al-Muttaqin	Jalan, Sragen	-7.39818	110.85256	7	m
+Mutiara City Sidoarjo	https://maps.app.goo.gl/HynCjca4oXcmK8GH9, Sidoarjo	-7.45262	112.69711	7	
+Masjid Baitul Muttaqien Pesucen	Jl. Mahoni, Banyuwangi	-8.16877	114.31810	7	m
+Pt.mutiara Rachma Jaya	pingin tengah, macanan ,kebakkramat,karanganyar, Kecamatan Kebakkramat	-7.54393	110.92706	7	
+Kolam Pemancingan Mutiara	loram wetan, Kecamatan Jati	-6.82570	110.85371	7	
+Mutari Greenhouse	Jl Grobogan-Lebengjumuk, Ketileng, Putatsari, Grobogan, Purwodadi	-7.03465	110.94465	7	
+Cv Agro Mutiara Sukses	magersari 01/02 , kec.rembang, kab. rembang, jawa tengah, Kecamatan Rembang	-6.70184	111.32310	7	
+Al-Muttaqin	Jalan Driyorejo Raya	-7.36882	112.60365	7	
+Masjid Al Muttaqin	Klitih, Wonokasian, Kec. Wonoayu, Kabupaten Sidoarjo, Jawa T, Kecamatan Wonoayu	-7.43922	112.65005	7	m
+Lion Parcel - Pondok Mutiara Asri	No 23, Pondok Mutiara Asri,Blok F4, Wagir, Malang	-7.97450	112.58147	7	
+Mutiara Coffee Corner Cafe	Jalan Pemuda No. 75, Tuban	-6.89758	112.06079	7	c
+UD. Kertas Mutiara	Jalan Raya Pandanrejo 39, Batu	-7.86374	112.53561	7	
+Masjid Jami' Baitul Muttaqien	F7P5+H3V, Jl. Raya Kedunggalar, Dawung Rejo, Dawung, Kec. Jo, Kecamatan Jogorogo	-7.51352	111.25768	7	m
+Nasi Gandul Kasmaran Pak Mutiman	Jl. K Saleh Pati "Gajah Mati"	-6.75130	111.03722	7	f
+Mutiaracahaya Plastindo PT	Jalan Raya Karang Pilang 33, Surabaya	-7.34670	112.68259	7	
+Masjid Darul Muttaqin Western Village	Western Village blok C1, Kecamatan Pakal	-7.23829	112.63470	7	m
+WARUNG UMMI MUTI	Jl. Tidar No.91 N, Petemon, Kec. Sawahan, Surabaya, Kecamatan Sawahan	-7.25724	112.72529	7	f
+Biro Jasa STNK AJP | Perpanjangan pajak, mutasi lintas propinsi, dll	Jl.Manyar Sambongan No.81-B ☎ 24 jam wa 081233333112, Gubeng	-7.28094	112.75985	7	
+AHASSS 10933 Mutiara Motor	Jl. Kali Rungkut No. 70 B, Surabaya	-7.32096	112.76955	7	
+Bakwan Mutiara Pasar Atom	Pasar Atom Lantai 1 Tahap 3 Nomer 1031B, Surabaya	-7.24100	112.74364	7	f
+Cv. Garis Mutiara Sakti	Ruko King Safira B1-06, Kecamatan Candi	-7.46306	112.69463	7	
+Ponpes Hidayatul Muta'allimin Maron	Jalan Kerto Jeruk Dusun Keramat Desa Wonorejo Kec. Maron, Probolinggo	-7.74795	113.21810	7	m
+Depot Al Mutlik	Jl. KH. Mas Mansyur No. 94, Surabaya	-7.23255	112.74087	7	f
+masjid al muttaqin	Jalan Nginden Kota II no. 42, Surabaya	-7.30998	112.72375	7	m
+Soto Kokot Pak No / Bu Mut	Dusun krajaan 1, Kecamatan Besuk	-7.76175	113.47574	7	f
+Batik Muthidea	Jalan Panglima Sudirman 45, Malang	-8.19955	112.63802	7	
+Mutiara Rasa Jember	Jl. Cendrawasih 60 Pancakarya, Kecamatan Ajung	-8.20433	113.65041	7	
+Mutiara Bird & Fishing Shop	Dsn. Sambigede, RT.03/RW.06, Tulungagung	-8.06528	111.97009	7	
+UPT Pengujian Mutu dan Pengembangan Produk Kelautan dan Perikanan	Jalan Barong, Banyuwangi	-8.22150	114.35191	7	
+Mts Sabilil Muttaqin Mangiran Lamong	Jln Sikatan 329, Kecamatan Badas	-7.75130	112.20666	7	
+Masjid Thoriqul Muttaqin	Bulak Setro III, Surabaya	-7.23363	112.78355	7	m
+Sumber Mutiara	Jalan Mutiara, Sampang	-7.20000	113.23299	7	f
+MAS Nasyatul Muta'allimin	Candi Dungkek, Sumenep	-6.96505	114.03267	7	
+Toko Meubel Mutiara	Jl. Letjen Suprapto No. 57, Jember	-8.18147	113.70947	7	
+PAUD Mutiara Kasih	Jalan Trenggalek-Ponorogo	-8.04829	111.66965	7	
+PT Mutu Prima	Jl Kyai Mansyur 69, Kediri	-7.82068	112.04298	7	
+Masjid Fathul Muttaqiin Jalas	RT/RW 09/01 Desa Glonggong, Kecamatan Dolopo	-7.77488	111.53758	7	m
+Pondok Pesantren Daarul Muttaqiin	Jl. Manggis Gg. I No.99, Dusun Onggoprayan, Kepolorejo, Kecamatan Magetan	-7.65706	111.32091	7	
+Masjid Al Muttaqin	Jalan Kalilom Lor Indah 10, Surabaya	-7.22746	112.78233	7	m
+Masjid Sabiilul Muttaqin	Desa Banjarjo Kec Bancar Kab Tuban	-6.77339	111.72540	7	m
+Yayasan Mutiara Insani Bojonegoro	Kacangan, Tambakrejo, Bojonegoro	-7.27969	111.72353	7	
+Mulazamah Mutiara Muslimah	Gadungan, Girimulyo, Ngargoyoso, Karanganyar	-7.59536	111.15675	7	
+Perum Mutiara Regency Kweden	Kediri	-7.79253	112.04188	7	
+Muteran Baru, Surabaya	Surabaya	-7.22747	112.73618	7	
+Masjid Darul Muttaqien	Duaraan, Banyuwangi	-8.44677	114.34511	7	m
+Masjid Sabilul Muttaqien Camplong Sampang Madura East Java	Pesisir Camplong, Sampang	-7.21361	113.33133	7	m
+Masjid Sabilul Muttaqin	Jl. Raya Sugio - Lamongan No.126	-7.12319	112.38691	7	m
+CV Mutiara Indonusa	Jalan Sumber Sari 87a, Malang	-7.95175	112.60902	7	
+TPQ. MADIN Baitul Muttaqin	Desa Pasiraman, Blitar	-8.24016	112.13100	7	
+Perumahan Mutiara ResidenceBlok F12	Batu	-7.86244	112.51207	7	
+Baitul Muttaqien	Jl. Raya Lidah Wetan No.66, Surabaya	-7.30659	112.67178	7	
+Pondok Komunitas Usaha dan Dakwah Mutiara 99 NKRI	Jl. Mutiara No.2 Jagan 02/01 Sukoharjo Margorejo, Pati	-6.74736	110.99989	7	
+Masjid Baitul Mutaqin Tejo Babadan Wlingi	Tejo Babadan, Blitar	-8.05146	112.33582	7	m
+Pesantren Sabilil Muttaqien (PSM)	Magetan	-7.67945	111.48296	7	
+Perumahan BMW Mutiara Blitar	Jl. Flores, Jatinom, Blitar	-8.13075	112.17532	7	
+Masjid Jami Al Muttaqiin	Jl. MT. Haryono, Kalikotok, Jl. MT. Haryono No.46, Jember	-8.18657	113.73112	7	m
+PG-TK-SD-SMP Mutiara Harapan Lawang	Jalan Mayor Abdullah 28, Malang	-7.83013	112.69187	7	
+Balai Posyandu Mutiara Kasih Bundamkb	Lumajang	-8.07127	113.23623	7	
+Smpt Daarul Muttaqien	Surabaya	-7.23768	112.60632	7	
+Masjid Baitul Muttaqien Omaview Atas Malang	Jl. Bandara Abdurrahman Saleh Omaview Atas Cemorokandang, Malang	-7.93724	112.71143	7	
+Sd plus mutiara ilmu Pandaan	Jl.ry.Pandaan Bangil.kebonwaris, Pasuruan	-7.64288	112.71403	7	
+SMPIT Mutiara Insan Cepu	Jalan Lapangan Terbang 2, Blora	-7.18816	111.54809	7	
+Masjid Besar Daarul Muttaqien	Jl. Rambipuji No.126, Jember	-8.27629	113.53532	7	m
+Masjid Sabilul Muttaqin	Jalan Pahlawan, Sumenep	-7.00363	113.85523	7	m
+Perum gading mutiara permai blok A 12 Benowo	Komplek Gading Mutiara Permai Benowo, Surabaya	-7.23784	112.60596	7	
+Masjid Al-muttaqin Sumput Sumberbendo	Lamongan	-7.24918	112.33831	7	m
+Masjid Agung Al-Mutamakkin	Grobogan	-7.09000	111.13785	7	m
+Showroom Mutiara Mobil Bondowoso	Jalan KH Asyari 326, Bondowoso	-7.91415	113.83810	7	
+PP. Sabilul Muttaqin Karanganyar Kraton Pasuruan	Pasuruan	-7.65966	112.84276	7	m
+Pantai mutiara	jakarta utara, Sidoarjo	-7.35030	112.73000	7	
+Masjid Darul Muttaqin	Blitar	-8.12417	112.28895	7	m
+Segoro Tambak Sedati Masjid Baitull Muttaqin	Sedati Sidoarjo	-7.36667	112.80801	7	m
+Mutiara Laundry Gresik	Gresik	-7.16779	112.64043	7	
+Masjid Baitul Muttaqin Timur	Jalan, Pati	-6.82865	111.01780	7	m
+Mutiara Regency	Jl. Hasan Mashum, Gresik	-7.18109	112.61641	7	
+Mutiara Bunda School	Perum Ciputra Citra Harmoni, Blok B 14-16, Sidoarjo	-7.37546	112.64412	7	
+SMK Cendekia Muttaqin	Jl. Magersari - Ngareskidul No.147, Mojokerto Kabupaten	-7.45429	112.36790	7	
+Tk Baitul Muttaqien	Jalan Lidah Wetan 10, Surabaya	-7.30655	112.67178	7	
+Al-Muttaqien Mosque	Jl. C.Trowulan No.65A, RW.02, Malang	-7.94136	112.63826	7	m
+Tk Roudlotul Muttaqien Ngronggot	Ngronggot, Nganjuk	-7.67884	112.06658	7	
+Masjid Baitul Muttaqin	Jl. Raya Kedungsoko No.154, Tulungagung	-8.08108	111.87794	7	m
+Masjid Sabilul Muttaqiin	Kunci, Malang Kabupaten	-8.03277	112.80740	7	m
+Masjid Baitul Muttaqin	Jalan Tangkis, Lamongan	-6.97814	112.29682	7	m
+Perum Mutiara Resident Anggaswanggi	Sidoarjo	-7.41450	112.67706	7	
+Pertokoan Mutiara Dupak	Jalan Raya Dupak 65, Surabaya	-7.24549	112.72489	7	
+Mutiara Citra Asri	Perumahan Mutiara Citra Asri 2, Sidoarjo	-7.49566	112.70589	7	
+Yayasan Ponpes Roudlotul Muta'allimin Bedanten Bungah Gresik	Gresik	-7.05244	112.57584	7	
+Masjid Al Muttaqin	Gempol Sampurno, Sidoarjo	-7.54551	112.68932	7	m
+Masjid Besar Baitul Muttaqin	Jl. Raya Tubanan Baru No.10 Blk i, Surabaya	-7.26750	112.68503	7	m
+Lapangan Tennis & Basket Pondok Mutiara	Pondok Mutiara, Sidoarjo	-7.44884	112.69809	7	
+Sekolah Mutiara Bunda	Jl. Medokan Ayu 2 No.1 Blok S, RW.3, Surabaya	-7.32576	112.79319	7	
+Pondok Mutiara CA 14	Sidoarjo	-7.45434	112.69756	7	
+Masjid Sabilul Mutaqim Sidorejo	Tuban	-6.90310	112.05387	7	m
+Masjid Al Mutaqin Mbodo Ngebruk	Mbodo Ngebruk Sumberpucung, Malang Kabupaten	-8.14624	112.50880	7	m
+Masjid Al-Muttaqin	Wedung, Lamongan	-6.89759	112.23664	7	m
+Masjid Al Muthmainnah	Jl. Jemursari III, Surabaya	-7.32176	112.74265	7	m
+Masjid Al-Muttaqin	Gresik	-7.24640	112.50541	7	m
+Koprasi Daarul Muttaqien	Jl. Manukan Tama No.201-203, Surabaya	-7.26406	112.66699	7	a
+Masjid Baitul Muttaqien Glenmore	Jalan Jember 47, Banyuwangi	-8.32981	114.09412	7	
+Mutual Plus	Pelita Trowulan Square, Jl. C.Trowulan No.1 Kav. 2-3, Malang	-7.93950	112.63330	7	
+Masjid Roudhlotul Muttaqien	Soket Dajah, Bangkalan	-7.10157	112.82984	7	m
+Ruko Gading Mutiara	Jalan Gading 7, Surabaya	-7.23750	112.60485	7	
+MTs Al Muttaqin	Jalan Raya Kudus-Jepara Km10	-7.24453	112.72758	7	
+Masjid Al Muttaqin	Jl. Nginden Kota II No.40-42, Surabaya	-7.30113	112.76115	7	m
+Masjid Baitul Muttaqin Al Abror DSN. BANTENGAN	Unnamed Road, Pasuruan	-7.69680	112.94074	7	m
+Masjid Jami Hidayatul Muttaqien	Sarang Kaligede Senori	-7.02997	111.70656	7	m
+GKPB Mutiara Kasih	Jalan Raya Singaraja-Gilimanuk, Buleleng	-8.14529	114.62214	7	m
+Masjid Besar Roudhotul Muttaqin	Pasuruan	-7.68209	112.95715	7	m
+Pesantren Mahasiswa Al-Mutawakkil	Jalan Singajaya 5, Ponorogo	-7.85522	111.50030	7	
+Perumahan Subsidi Griya Alta Mutiara	Unnamed Road, Sawah, Bulakan, Kec. Sukoharjo, Kabupaten Suko, Pacitan	-8.16821	111.28471	7	
+Masjid Baitul Mutaqin Puser Sumberdadap Pucanglaban Tulungagung	Puser Sumberdadap Pucanglaban Tulungagung	-8.20689	112.01957	7	
+Masjid Al Mutaqqin	Malang Kabupaten	-8.18484	112.72771	7	m
+SD Al Muttaqien Surabaya	Komplek TNI AL Kenjeran, Jl. Memet Sastrawirya No.43-45, Kom, Surabaya	-7.24458	112.79009	7	
+Sumber Mutiara	Jl. Mangga No.05, Probolinggo	-7.78849	113.18880	7	
+Perum Villa Mutiara Hijau	Banyuwangi	-8.22441	114.37767	7	
+Mutiara Citra Graha, Larangan-Candi, Sidoarjo	Sidoarjo	-7.47186	112.72330	7	
+Kali Mutungan	Karanganyar	-7.60889	111.01749	7	
+Masjid Al-Muttaqun	Jalan Usman Ali, Kediri Kota	-7.85155	112.00574	7	m
+Yayasan Ponpes Roudlotul Muta'allimin Bedanten Bungah Gresik	Gresik	-7.05512	112.58593	7	
+Mutiara Regency	Banyuwangi	-8.31383	114.29848	7	
+Perumahan Gading Mutiara Permai B - 5 Kepatihan, Menganti, Gresik	Perumahan Gading Mutiara Permai, Jl. Raya Ngasinan B - 5, Gresik	-7.23795	112.60650	7	
+Masjid Baitul Muttaqin	Jalan Singajaya, Ponorogo	-7.85598	111.49689	7	m
+Masjid Hudalil Muttaqin	Jl. Ngagel Mulyo VII No.6, Surabaya	-7.29744	112.75017	7	m
+Masjid Al Muttaqien	Jl. Rungkut Asri Timur II No.6, Surabaya	-7.33025	112.78013	7	m
+Tk Mutiara Bunda, Barata Jaya 14 Sby	Surabaya	-7.27315	112.75535	7	
+Masjid Baitul Muttaqin	Jalan Raya, Malang Kabupaten	-8.15879	112.69366	7	m
+Muttaqin Family	Bondowoso	-8.03713	113.78732	7	
+Masjid AL-Muttaqin	Batu	-7.85268	112.52758	7	m
+Masjid Al-Muttaqin	Perumahan GGM, RT.05/RW.04, Banyuwangi	-8.17828	114.38108	7	m
+Perumahan Mutiara Garden Pasuruan Exclusive Property	Jl. Basuki Rachmat, Kel. Bukir, Kec. Gadingrejo, Pasuruan	-7.65103	112.88480	7	
+T.P.Q Mutiara Qolbu	Jl. St. Sengon Agung, RT.06/RW.02, Pasuruan	-7.75503	112.72059	7	
+Klinik Pratama Mutiara Sehat	Tambakrejo RT 02 / RW 01, Tiyaran,Bulu, Kabupaten Sukoharjo,, Wonogiri	-7.77307	110.85253	7	
+Kampung Seni Pondok Mutiara	Sidoarjo	-7.45389	112.71999	7	
+PP. Hidayatul Muta'allimien Ambulu	Jl.Payangan krajan Kidul sumberejo, Jember	-8.34963	113.60080	7	
+PP. Hidayatul Muta'allimien Ambulu	Jl.Payangan krajan Kidul sumberejo, Jember	-8.34515	113.60558	7	
+Masjid Jami' Nur Muttaqien Wonokerto	Barat Pasar Wonokerto, Malang Kabupaten	-8.22420	112.59712	7	m
+Pondok Pesantren Raudlatul Muta'allimin Al Usmaniah	Jalan Jatipurwo VII 15,Ujung,Semampir, Surabaya	-7.22122	112.74689	7	
+Mutiara Dental Care	GnY Residence Palur B1-B2, Jl. Mahabarata, Karanganyar	-7.56021	110.86953	7	h
+Grand Mutiara Regency	Jl. Raya Mojorejo, Batu	-7.89616	112.55945	7	
+NH Villa - Grand Mutiara Regency - Batu	Grand Mutiara Regency, Batu	-7.89554	112.55772	7	
+Masjid Baitul Muttaqin	Jimbaran, Kayen, Pati	-6.91196	110.97230	7	m
+Restoran Mutiara Manyar Kertoarjo	Surabaya	-7.27840	112.76507	7	f
+PAUD Mutiara Hati 1	Jl. Raya Sumokali No.01, RT.14/RW.03, Sidoarjo	-7.46665	112.70061	7	
+Masjid Al Muttaqin Mulur	Jl. Sukoharjo - Mulur	-7.69739	110.87804	7	m
+PP. Hidayatul Muta'allimien Ambulu	Jl.Payangan krajan Kidul sumberejo, Jember	-8.42281	113.59476	7	
+Toko Pertanian Mutiara Tani	Jalan Raya Bagusan 97, Mojokerto	-7.45634	112.42564	7	
+Baitul Mutaqien Bagelenan	Bagelenan, Blitar	-8.05966	112.08594	7	m
+Mutiara koi pasuruan	Pasuruan	-7.71959	112.89597	7	
+Mutiara Decoration Pamekasan	Jalan raya palengaan potoan laok palengaan pamekasan madura	-7.09238	113.46481	7	
+Masjid Al Muta'allimin	Sumberan - Karanganyar, Jember	-8.33377	113.60255	7	m
+Masjid Jami Darul Muttaqin	Masjid jami darulmuttaqin, Jl. Kampung Masjid No.50, Gresik	-7.12745	112.59655	6	m
+Masjid Besar Nurul Muttaqin	Jl. Satsui Tubun I, Malang Kota	-8.02099	112.62109	6	m
+Perum. Villa Mutiara Hijau E/14	perum villa mutiara hijau, Jl. Ikan Arwana Blok E29, Banyuwangi	-8.22511	114.37666	6	
+YPI Riyadlotul Muttaqien	Jl. Cemoro, Cemororejo Warujayeng Tanjunganom, Nganjuk	-7.61397	112.02430	6	
+Masjid Al Mutohhirin	Jl. Pucang Jajar Timur, Surabaya	-7.28423	112.76109	6	m
+Perumahan Mutiara Kepanjen	Jl. Mutiara Kepanjen, Malang Kabupaten	-8.12737	112.57876	6	
+Masjid Raudlatul Muttaqin	Jalan Raya probolinggo	-7.77045	113.17372	6	m
+Mutiara Sepeda	Jl. Pasar Turi No.27-C, Surabaya	-7.24529	112.73685	6	
+Pondok Pesantren Darul Muttaqien Madiun	Jl. Masjid At-Taqwa No.06, Sidorejo, Dolopo, Madiun	-7.76392	111.52573	6	
+Kali Muteran	Ponorogo	-7.88378	111.66990	6	
+Cluster Baru Perumahan Pondok Mutiara Singosari Malang	Cluster Baru Perumahan Pondok Mutiara Singosari Malang 65153, Malang Kabupaten	-7.90366	112.70663	6	f
+Mutiara Kebonagung D-01	Jl. Mutiara Kb. Agung, Sidoarjo	-7.41974	112.66940	6	
+Masjid Asasul Muttaqin	Jember	-8.18077	113.85873	6	m
+Masjid Muthohharun	Jl. Klayatan Gg. 3 No.02, RT.8/RW.2, Malang Kota	-8.00253	112.61602	6	m
+Musholla Nurul Muttaqien	Ampel, Wuluhan, Jember	-8.35460	113.53987	6	m
+Masjid Al-Muttaqien	Pd. Tjandra Indah, Jl. Nanas IX, Sidoarjo	-7.35644	112.78712	6	m
+Masjid Muttaqin	Jl. Dr. Muwardi No.RT.3, RT.3/RW.12, Karanganyar	-7.59367	110.94353	6	m
+Graha Mutiara B4-23	Graha Mutiara No.B4-23, Sidoarjo	-7.41804	112.67805	6	
+Masjid Baitul Muttaqiin	Jl. Anjasmoro, Blitar	-8.03975	112.04802	6	m
+Ma'hadul Muta'allimin Plus	Ngawi	-7.46802	111.22380	6	
+Taman Mutiara Citra Graha	Sidoarjo	-7.47032	112.72346	6	
+KUMON Pondok Mutiara - Sidoarjo	Pondok Mutiara, Sidoarjo	-7.44653	112.69575	6	
+PPT Mutiara Bunda	Jalan Petemon Sidomulyo I Tengah 16, Surabaya	-7.25893	112.71934	6	
+Masjid Sabilul Muttaqin	Jl. Bronggalan Sawah Timur I No.15, Surabaya	-7.25920	112.76955	6	m
+Masjid Baitul Muttaqim	Sragen	-7.44216	111.01989	6	m
+Perumahan Mutiara Megah Asri	Perum mutiara megah asri jl.anggrek raya no.1, Rembang	-6.72813	111.34577	6	
+Masjid Al-Muttaqin	Bar, Bangkalan	-7.16391	112.85239	6	m
+Alam Mutiara 2 Residence - Caruban	Desa Singgahan Kecamatan Pulung Kabupaten Ponorogo, Madiun	-7.54931	111.68066	6	
+Mutakhorrijiin MMH Darul Huda Mayak	Jln. Ir. Juanda Gng KH Hasyim Sholeh, Pondok Pesantren Darul	-7.87098	111.48699	6	
+Mutif Store	Jl. Dr. Sutomo No.22, Grobogan	-7.09769	110.91737	6	
+Masjid Baitul Muti	Jl. Jendral Sudirman No.82, Kediri Kabupaten	-7.89783	111.99319	6	m
+Ma'had Sabilul Muttaqin	Bendunganjati	-7.64647	112.54978	6	
+Masjid Roudlotul Muttaqin	Mojokerto Kabupaten	-7.55887	112.44642	6	m
+Langgar Sabilul Muttaqin	Jl. Panjang Jiwo SDI No.50, Surabaya	-7.30965	112.76304	6	m
+SMP Terpadu Roudhlotul Muttaqiin	Jakenan, Kabupaten Pati, Jawa Tengah	-6.74961	111.17723	6	
+Perum. Mutiara Kebonagung Blok H-7	Jalan Raya Bogem Saimbang Kebonagung, Sidoarjo	-7.41851	112.66986	6	
+Masjid Darul Muttaqin	Sumenep	-6.93555	114.00515	6	m
+MA Roudlotul Muta'abbidin	Jl. Raya Payaman Asem, RT.004/RW.011, Lamongan	-6.91970	112.35014	6	
+PT. Sumber Mutli Rejeki	Jl. Kalianak, Surabaya	-7.23006	112.70137	6	
+Masjid Hidayatul Muttaqin	Kepatihan Pamotan, Dampit, Malang Kota	-7.98172	112.62679	6	m
+Masjid Darul Muttaqien	Bumi Mondoroko Raya, Lamongan	-7.17680	112.39592	6	m
+Masjid Baitul Muttaqin	Baruharjo, Durenan, Jetak, Baruharjo, Trenggalek	-8.09724	111.83189	6	m
+Masjid Baitul Muttaqin	Jl. Tegal Besar Permai ll blok h 10, Jember	-8.19730	113.68438	6	m
+Yayasan Pendidikan Mutiara Kasih	Jalan Raya Karang Asem 74, Surabaya	-7.25231	112.76800	6	
+Yayasan Pendidikan Mutiara Kasih	Jalan Raya Karang Asem 74, Surabaya	-7.25363	112.76579	6	
+Pg Tk Mutiara Aji	perumahan mutiara citra graha blok A4 no.3, Sidoarjo	-7.47036	112.72217	6	
+Mutiara Kampus	Mutiara Kampus, Babatan, Tegalgondo, Karang Ploso, Malang	-7.91934	112.59637	6	
+Masjid Jami' Al Muttaqin	Unnamed Road, Bojonegoro	-7.12449	111.75236	6	m
+Mutiara Esa Catering Surabaya	Jalan Asem III 16, Surabaya	-7.25052	112.71293	6	
+Musholla Darul Muttaqin	Jl. Dr. Wahidin Sudirohusodo Jl. DR. Wahidin Sudirohusodo Gg, Gresik	-7.15939	112.62119	6	m
+Masjid Baitul Muttaqin	Krapyakrejo, Pasuruan	-7.64699	112.88211	6	m
+Masjid Jami'atul Muttaqiin	JL. KH Moh Qosyim Gg Masjid Buluh Dakiring Socah, Surabaya	-7.07396	112.67979	6	m
+Masjid Al-Muttaqien	Jalan Raya Solo, Mojorejo, Grudo, Ngawi	-7.40503	111.42236	6	m
+Masjid Daarul Muttaqin	Jember	-8.35520	113.44658	6	m
+PG - TK Mutiara Hikmah	Perumahan lawang indah bedali, Malang Kabupaten	-7.83143	112.69724	6	
+RA Sigma Mutiara Hati	Jalan Kyai Husein 2, Sidoarjo	-7.36377	112.75420	6	
+Masjid Al Muttaqin	Jember	-8.27716	113.37553	6	m
+Masjid Al-Muttaqiin	Jl. KH Shiddiq Lingkungan Talangsari No.15, Jember	-8.17777	113.69328	6	m
+Masjid Sabilil Muttaqin	Jl. Martorejo, Malang Kabupaten	-7.90990	112.57835	6	m
+Masjid Al Muttaqin Pengangsalan	Desa Pengangsalan, Kalitengah, Lamongan	-6.99132	112.38363	6	
+Masjid Da'watul Muttaqin	Trenggalek	-8.28060	111.73356	6	m
+Masjid Jami Al-Muttaqin	Gg. Masjid, Kudus	-6.81792	110.86829	6	m
+Masjid Darul Muttaqin	Lamongan	-7.17504	112.27500	6	m
+Mutif Store Gringging	Jalan Raya Gringging 11, Kediri Kabupaten	-7.74535	111.96539	6	
+Masjid Baitul Muttaqin	Wonokromo	-7.20099	112.39312	6	m
+Kantor Pos Mutiara Jaya	Jl. Urip Sumoharjo No.4, Pasuruan	-7.65267	112.69598	6	
+Masjid Baitul Muttaqin	Jln K.H. Hasan Basri, Bondowoso	-7.88875	113.79933	6	m
+Kedai mutiara, Banjarsari permai blok H-19 suci Manyar gresik	Gresik	-7.14413	112.59229	6	f
+Masjid Al - Muttaqin Canggu Permai	Perum Canggu Permai No.13-14 Blok 3c, Mojokerto Kabupaten	-7.43506	112.45779	6	m
+SDI NU Al Muttaqin	rt/rw 04/01seloagung siliragung, Banyuwangi	-8.56545	114.10756	6	
+Masjid Jami Ma'wal Muttaqin	Lamongan	-7.11828	112.27540	6	m
+Perumahan Grand Mutiara	Unnamed Road, Grobogan	-7.07337	110.88512	6	
+Masjid Al-Muttaqin Kebonsari	Jember	-8.18655	113.73111	6	m
+Masjid Al-Muttaqin Kebonsari	Jember	-8.17400	113.69958	6	m
+Masjid Darul Muttaqien	Jalan Akordion, Malang	-7.92853	112.60769	6	m
+Mutiara Herbal 2 Sidoarjo	Jalan Kutuk Barat 56, Sidoarjo	-7.45914	112.71092	6	
+TKIT Mutiara	Gg. Turi, Surabaya	-7.22775	112.78095	6	
+Pesona Mutiara Tidar 2 BB 12A	Jl. Pesona Mutiara Tidar II No.BB 12A, Malang Kabupaten	-7.95178	112.57938	6	
+MD.Raudlatul Muta'allimin Al-Musaidiyah	Tejeteh Murbatoh, Sampang	-6.90000	113.14999	6	
+Mutiara Trans	Jl. Gn. Anyar Tengah Sekolahan No.12, Surabaya	-7.33818	112.78141	6	
+Pesantren Darut Tauhid Al-Mutamakkin	Grobogan	-7.09024	111.13783	6	
+Masjid Jami' Darul Muttaqin	Bojonegoro	-7.07755	112.05454	6	m
+Masjid Al-Muttaqin	Gang pelita, RT 15, Sawohan, Buduran, Sidoarjo	-7.42680	112.76971	6	m
+Masjid Darul Muttaqien	Jalan Akordion, Malang	-7.93096	112.61404	6	m
+Omah Kayu Pantai Mutiara	jalan hutan pantai mutiara, Trenggalek	-8.26371	111.80872	6	
+Masjid Al Muttaqin	Desa, Ponorogo	-7.87844	111.41325	6	m
+Masjid Agung Siradjul Muttaqin Bukkol Katol Timur Kokop Bangkalan	Bangkalan	-6.98653	113.00877	6	m
+Masjid Sabilul muttaqin	Kedung boto, RT.16/RW.03, Sidoarjo	-7.34972	112.70208	6	m
+Masjid Baitul Muttaqiin Sumberagung Wates Kediri	Kediri Kabupaten	-7.87936	112.08598	6	m
+SMK MUTU BWS Official	jalan sucipto yudodiharjo, Bondowoso	-7.90894	113.82278	6	
+Perumahan Mutiara Citra Residence	Perumahan Mutiara Citra Residence Blok G No 08, Lamongan	-7.12274	112.19066	6	
+KB Mutiara Bangsa	Jl. Kacer Link No.1, Pacitan	-8.20808	111.10442	6	
+Paud Nurul Muta'Allimin	Jl. Brigjen Katamso I / 81A RT.15 RW.03 Kedungrejo Waru Sido	-7.35348	112.73221	6	
+Panti Asuhan Al Muthi	Pamekasan	-7.11961	113.56671	6	
+Masjid Darul Muttaqien ꦩꦱ꧀ꦗꦶꦢ꧀ꦣꦫꦸꦭ꧀ꦩꦸꦠ꧀ꦠꦏꦶꦤ꧀	desa, Mojokerto Kabupaten	-7.59005	112.55725	6	m
+Masjid Sabilul Muttaqin	Jalan Kenjeran 103, Surabaya	-7.24656	112.77374	6	m
+Mutiara Rindang Indonesia	Jl. Juwingan No.6, Surabaya	-7.28046	112.75005	6	
+Masjid Mutaqin Al Mubarok Singget	Pucangan	-6.94459	112.13200	6	m
+Mutif Store Sumbersari Jember	PT Arum Berlian Utama, Jalan Parangtritis 26, Jember	-8.14181	113.73599	6	
+Mutiara Regency	Malang Kabupaten	-7.97999	112.59660	6	
+Masjid Al Muttaqien	Jl. Raya Yosomulyo, Banyuwangi	-8.39237	114.14594	6	m
+Pupuk Mutiara	Jl. Pahlawan, Lamongan	-7.12008	112.40247	6	
+Masjid Darul Muta'allimin Gunungsari	Jember	-8.25874	113.43058	6	m
+Vitta Mutiara Make Up	🏠 Jln raya sragen balong km 20. Somomulyo musuk sambirejo, Karanganyar	-7.52910	111.09973	6	
+Nurul Muta'allimin	Desa Batokaban, Kecamatan Konang, Kabupaten Bangkalan, Jawa 	-7.03379	112.74400	6	
+Masjid Baitul Muttaqin	Jl.Dusun Baru, Lamongan	-7.05195	112.39025	6	m
+Masjid Al Muttaqin	Sukosari, Sukorejo, Udanawu, Sukorejo	-8.01241	112.05592	6	m
+Masjid Al-Muttaqin	Jejel	-7.33108	112.17023	6	m
+Perum Graha Mutiara Indah	No.5 Blok AA7, Perum Perumahan Graha Mutiara Indah No.5, Gresik	-7.34822	112.59490	6	
+Masjid Muttaqin	Mojoroto Sn Duwur, Tanon, Sragen	-7.39403	110.88210	6	m
+Mutiara Quran Islamic Boarding School	Wonogiri	-7.94756	110.85939	6	
+TK Al Muttaqien	Yayasan Masjid Al Muttaqien, Komplek TNI AL Kenjeran, Jl. Me, Surabaya	-7.24480	112.79031	6	
+RM. Mutiara Minang	G-Walk, Citraland (Pujaera Jl. Niaga Gapura, Surabaya	-7.28712	112.65620	6	f
+Masjid Baitul Muttaqin	Bojonegoro	-7.22303	111.85912	6	m
+Masjid Baitul Muttaqin	Jl. Pulo Wonokromo Jl. Karangrejo Gg. Baru, Surabaya	-7.30256	112.72916	6	m
+PT Mutiara Bangun Berkah	Perum Griya Permata Meri Blok A4 - 20 Kec. Kranggan, Mojokerto	-7.48157	112.44753	6	
+Mushola Makanul Muttaqin	Jalan Rungkut Industri Kidul 59, Surabaya	-7.32973	112.76613	6	m
+Masjid Al-Muttaqin (LDII)	Jl. Sunan Kalijaga, Pati	-6.74049	111.03711	6	m
+Pondok Pesantren Raudlatul Muttaqin	Jl. Pantura No.38, Lamongan	-7.09509	112.33519	6	
+Masjid al-Mutaqin Sidoarjo	Pacitan	-8.20040	111.09251	6	m
+Masjid Baitul Muttaqin	Jl. Sukorame, Gresik	-7.06357	112.57056	6	m
+Masjid Jami' Sabilul Mutaqqin	Gresik	-7.32380	112.49210	6	m
+MA Roudlotul Muta'alimin Pondok Minggirsari	Minggirsari Kec. Kanigoro Kab. Blitar	-8.13812	112.16248	6	
+Masjid Al Muttaqin	Gondanglegi, Malang Kabupaten	-8.18135	112.62179	6	m
+Taman Kanak-Kanak Mutiara Hikmah	Malang Kabupaten	-7.86240	112.68891	6	
+Perumahan Mutiara Garden Mojokerto	PERUMAHAN MUTIARA GARDEN BLOK C1 NO. 11, Mojokerto Kabupaten	-7.45212	112.46825	6	
+Masjid Baitul Muttaqien	Jl. Kalidami, Surabaya	-7.27694	112.76772	6	m
+Perumahan Mutiara Sukojati	Banyuwangi	-8.28343	114.34995	6	
+Yayasan Mutiara Kasih Terapis & Home Scholling	Jalan Pulo Seloko, Sidoarjo	-7.42597	112.70448	6	
+Mutiaraku Kost Elite	Jl. Letda Sucipto No.88, Tuban	-6.88298	112.02186	6	
+PT Mutiaracahaya Plastindo	Jl. Raya Mastrip No.33, Surabaya	-7.34022	112.69695	6	
+Masjid Baitul Muttaqin Hadiwarno	Kudus	-6.82468	110.90255	6	m
+MTs MA Raudlatul Muttaqin	Jl. Raudloh, No. 308, Pakong, Modung, Bangkalan	-7.12295	112.92264	6	
+PP. Roudlotul Muta'allimin	Jl. Perikanan, Panumbu'an, Raci, Bangil, Pasuruan	-7.57973	112.80541	6	
+Masjid Nurul Muttaqin	Sidoarjo	-7.37820	112.60099	6	m
+Masjid Besar Baitul Muttaqin	Purwojati, Jember	-8.33679	113.54982	6	m
+Masjid SABILUL MUTTAQIN Sapon	Sapon Jombatan Kesamben, Jombang	-7.45970	112.30142	6	m
+PP. Raudlatul Muttaqin pakong	Jl. Raudloh 308 Pakong Modung Bangkalan	-7.17124	113.05357	6	
+Masjid Roudlotul Muttaqin	Mayong, Karang Binangun, Kauman, Sidoharjo, Kec. Lamongan	-7.12460	112.41277	6	m
+Perum mutiara keluarga kav.25 RT 11	Perum mutiara keluarga blok G12, Pasuruan	-7.65095	112.89410	6	
+Masjid Baitul Muttaqin ꦩꦱ꧀ꦗꦶꦢ꧀ꦧꦻꦠꦸꦭ꧀ꦩꦸꦠ꧀ꦠꦏꦶꦤ꧀	Jl. Diponegoro, Mojokerto Kabupaten	-7.66490	112.59274	6	m
+Masjid Baitul Muttaqien	Unnamed Road, Malang Kabupaten	-8.01981	112.81585	6	m
+Mosque of Makanul Muttaqin	Jl. Rungkut Industri Kidul No.53A, Surabaya	-7.33098	112.76480	6	m
+Perumahan Gading Mutiara Permai D-08	Jl. Gading Mutiara Permai No.18 Blok D, Gresik	-7.23736	112.60448	6	
+PT Mutiara Masyhur Sejahtera	Jl. Kahuripan Raya No.7, Sidoarjo	-7.43668	112.69522	6	
+Masjid Raudhatul Muttaqin	Jl. Sampung, Rembang	-6.78153	111.63939	6	m
+Perumahan Mutiara Bogowonto	Jl. Bogo Wonto, Probolinggo	-7.77718	113.20414	6	
+Warung Mutiara	Jalan Adhirasa, Sumenep	-7.02183	113.86852	6	c
+Masjid Mutiara Hikmah	Lumajang	-8.10134	113.26967	6	m
+MI Darul Muttaqin Sadang	Jalan Sadang I, Sidoarjo	-7.37534	112.68501	6	
+Yayasan Sabilul Muttaqin Bondowoso	Jl. Kis Mangun Sarkoro, RT.30/RW.07, Bondowoso	-7.91911	113.82732	6	
+Air Minum Mutiara	Ngawi	-7.56529	111.30099	6	
+Mutiara Bank RMI	Jalan Bratang Binangun 5 10, Surabaya	-7.29559	112.75963	5	a
+Pondok Pesantren Sabilil Muttaqin	Kediri Kabupaten	-7.94826	111.94140	5	
+Masjid Baitul Muttaqin	Lembah, Ponorogo	-7.80602	111.46954	5	m
+Masjid Baitul Muttaqin	Blitar	-8.25999	112.12798	5	m
+Mutiara Hati	Jl. Sumberagung No.53, Malang Kabupaten	-7.85365	112.37068	5	
+Masjid Al Muttaqien	Nganjuk	-7.69182	112.01900	5	m
+Mutiara Islam - Souvenir Buku Saku	Jalan Kapten Tendean 61, Kediri	-7.84478	112.03051	5	
+Mutiara Residence	Jl. Raya Tebo Sel, Malang	-7.99589	112.60360	5	
+Masjid Jami' Baitul Mutaqien	Jl. Raya Utara Lodoyo, Blitar	-8.15593	112.21702	5	m
+Pondok Mutiara Regency MEI	Sidoarjo	-7.45304	112.70167	5	
+Masjid Baitul Muttaqin	Jalan Pattimura 171, Pasuruan	-7.76885	112.74875	5	m
+Masjid Darul Muttaqin	Jember	-8.35193	113.41729	5	m
+Swimming Pool Mutiara Regency	Mutiara Regency, Sidoarjo	-7.44865	112.69606	5	
+Masjid Baitul Muttaqin	Jl. Ahmad Yani, Ngawi	-7.51220	111.20506	5	m
+Rumah Perum Istana Mutiara No F9	Jl. Istana Mutiara, Situbondo	-7.72555	114.00574	5	
+Perpustakaan Mutiara Ilmu	Sobowidoro Jl. Raya Trosobo No.2, RW.Sobowidoro, Sidoarjo	-7.37323	112.63987	5	
+Masjid Sabilil Mutaqin	Jalan Muncung Sari, RT 2 RW 1, Madiun	-7.64018	111.54909	5	m
+Souvenir n coklat Mutiara"Purwosari	Purwosari Regency 19, Pasuruan	-7.63801	112.91451	5	
+Mutiara Pare Residence	Jl. Puncak Jaya Jl. Slamet No.17, Kediri Kabupaten	-7.77077	112.19290	5	
+Mutiara Citra Apsari	Sidoarjo	-7.44523	112.58441	5	
+TPQ Sabilul Muttaqin	kweden 16 05 Balongwono, Mojokerto	-7.50504	112.37939	5	
+Masjid Baitul Muttaqin	Jalan Blimbing, RT.12, Madiun	-7.63908	111.52637	5	m
+Ud.mutiara fajar	Jalan Dupak Rukun 20, Surabaya	-7.24502	112.71988	5	
+Pondok Pesantren Raudlatul Muta'allimin Al-Aziziyah 2	Jalan Raya Sebaneh Bancaran Bangkalan Madura Jatim 69112	-7.00137	112.77235	5	
+Masjid Riyadhul Muttaqiin	Jalan Melati 39, Jember	-8.21745	113.44524	5	
+Mutiara Regency E-12	Jl. Mutiara Regency, Sidoarjo	-7.44821	112.69601	5	
+Musholla Subulul Muttaqin	Ponorogo	-7.81804	111.53251	5	m
+Mutiara Alam.poktan	Jalan Wongso 45, Batu	-7.84119	112.51402	5	
+TKQ Darul Muta'allimin	JL.RETJO BANTENG GANG MASJID, Nganjuk	-7.56108	112.07732	5	
+Masjid Zainul Muttaqin	Sumenep	-6.91190	113.74828	5	m
+Mutiara Megah Wisata	Jalan Raden Wijaya V 27, Sidoarjo	-7.37171	112.73412	5	
+Masjid Al-Muttaqiin	Jl. Ciliwung No.274, Blitar	-8.06166	112.17837	5	m
+Corified Sulingan Mutiara	Jalan Ahmad Yani 58, Malang	-7.94376	112.64085	5	
+Mutiara Laundry	Jl. Mutiara Gg. V No.27, Sumenep	-7.00818	113.85446	5	
+Masjid Baitul Muttaqin	Blitar	-8.14083	112.28767	5	m
+Masjid Rohmatul Muttaqin	Kudus	-6.80651	110.97137	5	m
+Mutiara Megah Wisata	Jalan Raden Wijaya V 27, Sidoarjo	-7.37245	112.73035	5	
+PAUD Roudlotul Muttaqin	Ngawi	-7.42588	111.57980	5	
+Masjid Darul Muttaqin	JL Pegundan, Bungah, Gresik	-7.01761	112.56049	5	m
+Sma Mutiara Dt	Bangkalan	-6.93717	112.95708	5	
+Masjid Baitul Muttaqin	Jalan Leran, RT 1 RW 1, Gresik	-7.11667	112.59415	5	m
+Pondok Mutiara	Jl. Perum Pondok Mutiara, Sidoarjo	-7.45296	112.69808	5	
+Masjid Baitul Muttaqin	Kudus	-6.84010	110.86064	5	m
+PAUD Mutiara Kartika	Sidoarjo	-7.45624	112.55900	5	
+Mutiara Genteng Ponorogo	Jalan Soekarno Hatta 206, Banyudono Kel., Ponorogo, Ponorogo	-8.01852	111.50346	5	
+PAUD Mutiara Desa Keraswetan	keraswetan 2, Ngawi	-7.52096	111.42534	5	
+Musholla Al Muttaqien	Jl. Rogo Jati 1, Magetan	-7.68244	111.46701	5	m
+Penginapan mutia	JL.Raya Cukir Sebrang Ponpes Tebu Ireng, Jombang	-7.60644	112.23752	5	
+Langgar BAITUL MUTAQIN	Jl. Gubernur Suryo Gg. VIII, Gresik	-7.14977	112.64574	5	m
+Klinik Mutiara Sakinah	Jl. Pd. Trosobo Indah B No.18, Sidoarjo	-7.37347	112.64236	5	h
+Masjid Darrul Muttaqin	Pati	-6.90890	110.96038	5	m
+Masjid Baitul Muttaqin	Banyuwangi	-8.26470	114.19285	5	m
+Masjid Baittul Muttahidiin	61272, Jl. Melati, Sidoarjo	-7.50699	112.70368	5	m
+Masjid Darul Mutaqin	Jalan Gajah Mada, Batu	-7.87057	112.52525	5	m
+Masjid Baitul Muttaqin	Sidowangi, Wongsorejo, Pinggirpapas, Sidowangi, Banyuwangi	-7.95363	114.37573	5	m
+Pondok Pesantren Raudlatul Muta'allimin Al Aziziyah	Jalan Raya Sebaneh Bancaran Bangkalan Madura Jatim 69112	-7.00447	112.77028	5	
+Nasi Bebek mutilasi	Jalan Lempung Tama 4, Surabaya	-7.26388	112.67120	5	f
+Musholla Al Muttaqiin	Paras tembok, Jambewangi, Sempu, Banyuwangi	-8.30190	114.14231	5	m
+Masjid Darul Muttaqin	Tuban	-7.00542	111.78664	5	m
+Masjid Raudhotul Muttaqin	Jl. Pandean Gg. Masjid No.29, Sidoarjo	-7.35700	112.73926	5	m
+Masjid Baitul Muttaqiin	Barong Barongsawahan Bandar, RT. 02 /03, Kedung Mulyo, Jombang	-7.54355	112.22697	5	m
+Badan Penjaminan Mutu Unesa	Jalan Raya Menganti Lidah 886, Surabaya	-7.30682	112.66602	5	
+Mutiara Furniture Kediri	Kediri	-7.81765	112.01723	5	
+Bank Sampah Mutiara Indah	Jalan Permata Alam Permai 1, Sidoarjo	-7.40277	112.74603	5	
+Masjid Roudhotul Muttaqin	Jl. Raya Lumajang - Jember	-8.20119	113.54808	5	m
+Pondok Pesantren Salafiyah Roudhotul Muttaqin	Jl. Raya Ngares Kidul No.129, Mojokerto Kabupaten	-7.45500	112.36751	5	
+Yayasan Sabilul Muttaqin Karang Anyar	Nancak Bujur Barat Batu Marmar, Pamekasan	-6.97228	113.48437	5	
+Masjid Baitul Muttaqin	Jember	-8.31685	113.64095	5	m
+Masjid Baitul Muttaqin	Sumur Nangka, Bangkalan	-7.18104	112.95781	5	m
+Grand Mutiara Regency	lawang malang	-7.83440	112.69711	5	
+Masjid Baitul Mutaqin	Jalan Ponco Taruno, Madiun	-7.66670	111.52612	5	
+Mushola Baitul Muttaqin	Ponorogo	-7.83731	111.47038	5	m
+Masjid Muhammadiyah Baitul Muttaqien	Jl. Keputih Gg. II Ps. No.23, Surabaya	-7.28890	112.79976	5	m
+Baitul Muttaqin Mosque	Jl. Kedurus Dukuh I No.18-16, Surabaya	-7.32266	112.70898	5	m
+Mas Sabilul Muttaqien	JL. PONPES SABILUL MUTTAQIEN BUDDAGAN, Pamekasan	-7.14340	113.50703	5	
+BLK Komunitas Raudlatul Muttaqin	Jalan Raudloh 308 Pakong Modung, Bangkalan	-7.18602	112.93459	5	
+Mutiara Kolam	rt1rw02, Tulungagung	-8.18373	111.78376	5	
+masjid al muttaquun	Kediri Kabupaten	-7.91972	112.12659	5	m
+Masjid Baitul Muttaqin	Jl. Raya Wonosari, Mojokerto Kabupaten	-7.55985	112.63363	5	m
+KB-TK Darul Muttaqien	Jl. Raya Sedati Agung No.2, Sidoarjo	-7.38093	112.76223	5	
+Masjid Muthoharun	Jalan Klayatan III, Malang	-8.00381	112.61250	5	
+Masjid BESAR Al Muttaqin	Jalan Raya Srono Banyuwangi	-8.37062	114.28539	5	
+Masjid Riyadlotul Muttaqin	Lumajang	-8.15191	113.24599	5	
+Masjid Darul Muttaqien	Jember	-8.37110	113.54413	5	m
+Masjid Al Muttaqien	tekenuwung, Kediri	-7.87025	112.08662	5	m
+Mutiara Ilmu	Jln. Pepaya Gg. Sidodadi No. 20 RT. 04 RW. 05 Kec. Pandaan K, Pasuruan	-7.64907	112.69611	5	
+TK Al Muttaqien	Jl. C.Trowulan No.65A, RW.02, Malang	-7.94134	112.63830	5	
+Perumahan Mutiara Kencana C24	Perumahan mutiara kencana, Jl. Serayu Timur, Madiun	-7.64740	111.52895	5	
+Mutiara Ihlas	Jl. Raya Pancawarna 11 B, Gresik	-7.34034	112.63658	5	
+Masjid Mutaqin Klepu Krajan	Pacitan	-8.15670	110.92350	5	m
+Masjid Jamik Baitul Mutaqin	Kesilir	-8.53541	114.11145	5	m
+Masjid Jami' Baitul Muttaqin Besole	Campurdarat	-8.23357	111.81168	5	m
+Raudlatul Muta'allimin Moropelang corporation	Jl. Gresik - Babat Ds. Moropelang Kec. Babat, Lamongan	-7.10121	112.17120	5	
+Masjid Darul Muttaqin	Dengkol, Malang Kabupaten	-7.89836	112.68575	5	m
+Masjid Muttaqien	Pamekasan	-7.17363	113.47944	5	m
+Pondok Pesantren Nurul Muttaqin	Jl. Raya Wringin, Bondowoso	-7.86274	113.77011	5	
+Masjid Baitul Muttaqin	Jl jawa, Jember	-8.06205	113.75439	5	m
+Masjid Sabilul Mutaqin	Desa Tanjung, Blora	-7.18398	111.49648	5	m
+Griya Mutiara-Rumah Bersubsidi	jl. Pahlawan no. 204 Burneh Bangkalan ( Depan foto ria ada j	-7.05750	112.78139	5	
+Pon Pes Hidayatul Muttaqin	gunung sereng kwanyar, Bangkalan	-7.11468	112.89062	5	
+Pon Pes Sabiilul Muttaqin Ikatrina	Jalan Raya Ponorogo-Madiun 16	-7.83568	111.48537	5	
+Mi Swasta Manbaul Muttaqin	Tuban	-6.99839	112.16724	5	
+Mutiara Tour & Travel	Jalan Mutiara 7 20, Gresik	-7.33872	112.63699	5	
+PT Mutiara Alam Gumelar	Jalan Tugu 5B/74, Malang Kabupaten	-7.97640	112.59155	5	
+Masjid Jami Al Muttaqiin	Lamongan	-7.29618	112.27099	5	m
+Masjid Baitul Muttaqin	No Jl. Wringin Rejo No.4, Mojokerto Kabupaten	-7.49844	112.41575	5	m
+Masjid Baitul Muthohhirin	Kramatagung Dsn Pengombin, Bantaran	-7.82906	113.21047	5	m
+Mutiara biru	pecaron, Situbondo	-7.68657	113.87354	5	s
+Masjid Al-Muttaqiin	Jl. MT Haryono No.Gang 5, Tulungagung	-8.06767	111.91463	5	m
+Masjid DARUL MUTTAQIEN	Bojonegoro	-7.07676	112.02374	5	m
+Masjid Sabilil Muttaqin	Jl. Rangkah VI No.69, Surabaya	-7.24702	112.76656	5	m
+Masjid Al Muttaqin	Jl. Lkr. Krukuk, Kayen	-6.92016	111.02621	5	m
+Masjid Baitul Muttaqiin Pule	Jombang	-7.45602	112.12669	5	m
+Nurul Muthohhar Islamic Boarding School	penjalinan di dekat, Grobogan	-7.06723	110.98586	5	
+Masjid Al-Muttaqin	Jl. Raya Perum No.45, Sidoarjo	-7.35702	112.67390	5	m
+Musholla Sabilil Muttaqin	Kediri	-7.83238	112.06959	5	m
+Masjid Sabilul MutaQiM Sendangrejo	Dander	-7.21766	111.84243	5	m
+Masjid Roudlotul Muttaqin	Lamongan	-7.09616	112.25451	5	m
+Mutif Store Ngoro	Jln.Raya Jombok ds. Jombok Ngoro Jombang	-7.68553	112.25591	5	
+Pondok Pesantren Sabilul Muttaqin	Pamekasan	-7.12086	113.56015	5	
+TK Mutiara	Jalan Merbabu 17, Kediri Kota	-7.78050	112.00573	5	
+Masjid Nurul Muttaqin	Sampang	-6.89664	113.14906	5	m
+PT Umi Muthmainah Berkah, Admin 1	Jalan Jemursari 19, Surabaya	-7.32568	112.73695	5	
+Masjid Jami Baitul Muttaqiin	Jl. Bratang Gede VI G No.64A, Surabaya	-7.30310	112.75384	5	m
+RA Al-Muttaqin Ngerdani	Rt.08 Rw 02 Dsn Krajan,Ds Ngerdani Kec Dongko, Trenggalek	-8.23735	111.61217	5	
+Masjid Roudlotul Muttaqin	Jombang	-7.62489	112.24123	5	m
+Pondok Pesantren Sabilul Muttaqin	Jl. Wilis No.4, Sumenep	-7.04133	113.77515	5	
+Sdit Mutiara Ilmu	Bangkalan	-7.02280	112.74946	5	
+Masjid Baitul Muttaqin	Blitar	-8.06346	112.13956	5	m
+Masjid Baitul Muttaqin	Nganjuk	-7.60373	112.08592	5	m
+Madin Al-Muttaqin	Lamongan	-7.20081	112.39326	5	
+Perumahan Mutiara Village	Jalan mastrip, Probolinggo	-7.78010	113.21426	5	
+Masjid Al Muttaqin	Soket Dajah, Tragah, Bangkalan	-7.10419	112.83183	5	m
+TK Islam Mutiara	Jalan Raya Kedung Asem 125, Surabaya	-7.32220	112.78022	5	
+Masjid Baitul Muttaqin	Desa, Bondowoso	-7.92725	113.97021	5	m
+TK al Muttaqin	Surabaya	-7.23226	112.72137	5	
+Mutiara Gorden Gresik	Haus Gkb Gresik, Jalan Kalimantan 149	-7.14491	112.61549	5	
+Pondok Pesantren Sabilul Muttaqin	Pasuruan	-7.64247	112.90134	5	
+Panti Asuhan Muhammadiyah Al Muttaqin	Jl. Jemur Gayungan II No.14, Surabaya	-7.32540	112.72810	5	
+Masjid Baitul Muttohirin	Jatiroto	-8.11720	113.35499	5	m
+Garam Mutiara/Intan Putih Rembang	Jl. Nasional 1, Nyamplung, Kalipang, Kec. Sarang, Rembang	-6.72281	111.65308	5	
+Masjid Jami' Pesantren Sabilil Muttaqien (PSM)	Nganjuk	-7.63708	112.03551	5	m
+Depot Mutiara Rujak Cingur Sidoarjo	Jl. Perum Pondok Mutiara No.6 Blok AA, Sidoarjo	-7.44681	112.69611	5	f
+OYO 565 Mutiara Panderman Inn Syariah	Jl. Gondorejo No.1, Batu	-7.89375	112.53580	5	
+Mutiara Jingga Residence	Mutiara Jingga Residence, Jl. Poh Payung, RT.07/RW.04, Malang	-7.92114	112.61884	5	
+Masjid Jami' Baitul Muttaqin	Pati	-6.82823	111.01669	5	m
+Masjid Baitul Muttaqin Klampisan Janti Wates Kediri	Kediri	-7.84922	112.06062	5	m
+KA. Mutiara Timur	Stasiun Banyuwangi Baru	-8.14139	114.39722	5	
+Masjid Baitul Muttaqin	Jalan Kayen, Pati	-6.95474	111.03932	5	m
+Masjid Baitul Muttaqin	Jl. Raya Dermo, Malang Kabupaten	-7.92602	112.59011	5	m
+Pondok Pesantren Darul Mutaqin	Jalan Pandowo, Magetan	-7.59584	111.42731	5	
+Masjid Roudhotul Muttaqin	Tuban	-7.08407	112.12885	5	m
+MTs.RAUDLATUL MUTAALLIMIN	Tegalrejo Datinawon, Lamongan	-7.10275	112.22030	5	
+Masjid Nurul Muttaqin	Jl. Bumi Asri Sengkaling, Malang Kabupaten	-7.91478	112.58048	5	m
+TPQ Sigma Mutiara Hati	Jl. Genengan I No.33, Sidoarjo	-7.36520	112.77556	5	
+Masjid Sabilil Muttaqin	Unnamed Road, Pasuruan	-7.67073	112.82243	5	m
+Masjid Darul Muttaqin	Talang, Sendang, Talang, Tulungagung	-8.06624	111.89784	5	m
+Masjid Jami' Baitul Muttaqin	Jawa	-7.49730	111.46715	5	m
+Masjid MUTTAQIEN	Jl. Juwingan No.34, Surabaya	-7.28118	112.75177	5	m
+Masjid Baitul Mutaqien	Banyuwangi	-8.29516	113.97150	5	m
+Rumah Makan Mutiara Minang	Kediri Kabupaten	-7.73157	112.05235	5	f
+Masjid Baitul Muttaqin	Rembang	-6.74298	111.62309	5	m
+Masjid Baitul Muttaqin	Ngawi	-7.40115	111.39854	5	m
+Masjid Baitul Muttaqin	Krajan, Purut, Probolinggo	-7.80843	113.09029	5	m
+Masjid Darul Muttaqin	Kebunsari, Bangkalan	-7.11585	113.08580	5	m
+Yayasan Darul Muta'alimin	Karanganyar	-7.50845	110.92359	5	
+Masjd Al-Muttaqin	Dsn Surak, Ds Pesanggrahan, Kec. Gudo, Jombang	-7.61467	112.19463	5	m
+Tpq Darul Muttaqin	Wajak	-8.11509	112.78218	5	
+Mutiara Nazha Truss	Menganti, Surabaya	-7.24908	112.67764	5	
+Perumahan Graha Mutiara Indah	Perumahan Graha Mutiara Indah, Gresik	-7.34848	112.59222	5	
+Gunung Mutiara backery	kalipare, Malang	-8.19327	112.44698	5	f
+Mas Sabilul Muttaqin	JL. RAYA TRAWAS MOJOSARI KEC. PUNGGING KAB. MOJOKERTO, Mojokerto Kabupaten	-7.54370	112.55959	5	
+Badan Kendali Mutu Akademik UMM	Jalan Raya Tlogomas 246, Malang	-7.92143	112.59583	5	
+TK Mutiara Hati	JL. Bromo III, No. 1, Kertosono, Nganjuk	-7.60009	111.89874	5	
+Mushola Daarul Muttaqin	Simo Gn. Kramat Tim. III No.70, Surabaya	-7.27456	112.71748	5	m
+Griya Mutiara-Rumah Bersubsidi	jl. Pahlawan no. 204 Burneh Bangkalan ( Depan foto ria ada j	-7.06461	112.78153	5	
+Masjid Sabilul Muttaqin	Gresik	-7.24558	112.49187	5	m
+Smks Sabilil Muttaqin	JL. TANAH WULAN NO. 16, Sukowono	-8.02540	113.77190	5	
+Perumahan Mutiara Alam Regency B2	Perumahan Mutiara Alam Regency B2, Tulungagung	-8.07438	111.87909	5	
+Mutiara Jati Mebel	Grobogan	-7.03567	110.95367	5	
+Masjid Baitul Mutaqorribin Puri Indah	Sidoarjo	-7.46282	112.69364	5	m
+Masjid Sabilil Muttaqin	Unnamed Road, Jawa	-7.95480	112.07173	5	m
+Masjid Baitul Muttaqin	Kedungrejo Bandungan, Saradan, Kedungrejo, Bandungan	-7.53474	111.82996	5	m
+Masjid Sabilil Muttaqin Binoh	Bangkalan	-7.01603	112.84393	5	m
+Masjid Baitul Muttaqin	Malang	-8.02160	112.76784	5	m
+Masjid Al Muttaqqin	Jalan Kayoon 50, Surabaya	-7.26972	112.74583	5	m
+Masjid Jami'atul Muttaqiin Balongrejo Sugihwaras	Sugihwaras	-7.28098	111.95414	5	m
+Masjid Darul Muttaqien	Unnamed Road, Bangkalan	-7.08917	112.80092	5	m
+Masjid al Muttaqin	Jalan Raya Ponorogo-Pacitan	-8.03625	111.41404	5	m
+Masjid Baitul Muttaqin	Jl. Masgapur, Blitar	-8.11835	112.19114	5	m
+Mutiara Indah	Jalan Lawu 31, Blitar Kota	-8.09751	112.16277	5	
+Masjid Baitul Mutaqqien	Jalan Nanas, Madiun	-7.62848	111.51367	5	m
+Masjid Al Muttaqin	Jalan Himalaya, Jember	-8.13266	113.73274	5	m
+Masjid Darul Muttaqin	Bangkalan	-7.01576	113.07594	5	m
+Masjid Al Muttaqin	Jl. Kalijaten No.23, RT.23/RW.03, Sidoarjo	-7.35555	112.68611	5	m
+Masjid Baitul Muttaqin Klampisan Janti Wates Kediri	Kediri	-7.85455	112.05870	5	m
+Masjid Sabilil Muttaqin	Kerjo, Karangan, Krandon, Trenggalek	-8.05652	111.65736	5	m
+Dapur Bu Mutli	Jl. Imam Bonjol No.3B, Sampang	-7.19262	113.25135	5	f
+SMP AL-Mutamakkin Purwoasri	Jalan Raya Sugihwaras 22, Bojonegoro	-7.29289	111.95500	5	
+Ternak Mutu	Jalan Raya Bromo, Pasuruan Kabupaten 67177, Indonesia	-7.88625	112.90330	5	
+Restaurant mutiara	Manyar kertoarjo, Surabaya	-7.30488	112.79774	5	f
+Pp. Sabilul Muttaqin Daramista	Sumenep	-7.02485	113.80117	5	
+Rumah Makan Mutiara	Jajan Pasar Bonnet, Jalan Manyar Kertoarjo 1, Surabaya	-7.26160	112.71565	5	f
+Musholla Wakaf Baitul Muttaqin	jambangan RT 07 RW 05, Jombang	-7.66651	112.28959	5	m
+Masjid Al-muttaqin	Situbondo	-7.92948	114.41787	5	m
+Masjid Sabilil Muttaqin	Temulus, Mantingan, Talang, Sambirejo	-7.38273	111.15942	5	m
+Masjid Baitul Muttaqin (LDII)	Joho, RT.16/RW.04, Wonogiri	-7.81754	111.13599	5	m
+Apotek Mutiara Farma	Jl. Raya Beji, Pasuruan	-7.59764	112.78004	5	h
+SMP Raudlatul Mutaallimin Babat	Lamongan	-7.09862	112.21619	5	
+Masjid Baital Muttaqin Maddis	Pamekasan	-7.10331	113.50900	5	m
+Masjid Darul Mutaqin	Jalan Perintis Kemerdekaan, Indonesia, Madiun	-7.62698	111.52170	5	m
+Perumahan Pondok Mutiara Asri D4 no 22	Blok D3 - D4, Malang Kabupaten	-7.97248	112.58114	5	
+PG TK Mutiara Biru	perum cerme indah, Jl. Kurma I Blok O No.84 Blk O, Gresik	-7.23065	112.55467	5	
+Umroh PT UMI Muth Mainah Berkah	Surabaya	-7.34087	112.77669	5	
+Masjid Jami' Baitul Muttaqin Bapangan	Dusun Bapangan RT 05/RW 03, Blora	-7.23488	111.43291	5	
+Sdit Mutiara Hati	Bojonegoro	-7.14154	111.76287	5	
+Mutiara emas	Modo	-7.17550	112.14693	5	
+Masjid Jami' Bahrul Muttaqin	Bangkalan	-7.04257	112.69086	5	m
+Musholla Nurul Muttaqin	Parengan	-6.99752	111.88275	5	m
+Klinik Mutiara Sakinah 75	Sidoarjo	-7.48476	112.65233	5	h
+KA Mutiara Selatan	Malang-Surabaya Gubeng-Bandung PP, Malang Kota	-7.97797	112.63705	5	
+Masjid Hidayatul Muttaqin	Bangkalan	-7.10750	112.99541	5	m
+Mutiara Jaya mebel	Jombang	-7.59745	112.32872	5	
+Masjid Al Muttaqin	Ds, Lamongan	-7.18607	112.22301	5	m
+Masjid Al Muttaqin	Bojonegoro	-7.21898	111.95877	5	m
+Masjid al Muttaqin	Gayam	-7.16750	114.35475	5	m
+Mutiara Imam as Syafi'i	Jalan Kh. Hasyim Asyari, Banyuwangi	-8.34803	114.16575	5	
+Mutiara City Gallery Office	banjarbendo kabupaten sidoarjo	-7.45254	112.69685	5	
+Masjid Baitul Muttaqin	Kediri	-7.81422	112.01328	5	m
+Masjid Baitul Muttaqin	Madiun	-7.66072	111.52501	5	m
+Masjid Riyadul Muttaqin	Kaju Anak, Galis, Bangkalan	-7.13654	112.96709	5	m
+Pondok Pesantren Darul Muttaqin	Jalan Jatiprahu, Trenggalek	-8.08933	111.66212	5	
+Masjid Al Muttaqien	Jl. Gresik No.99, Surabaya	-7.23231	112.72030	5	m
+Masjid Baitul Muttaqin I	Pati	-6.83278	111.03697	5	m
+Ponpes Darul Muttaqien	Jember	-8.32746	113.54824	5	
+Cluster Griya Mutiara Permai 2	Sukoharjo, margorejo, kab. Pati	-6.75970	111.01211	5	
+Masjid Baitul Muttaqien	Sidoarjo	-7.44315	112.52202	5	m
+Masjid Al Mutaqin	Banyuwangi	-8.51114	114.25675	5	m
+Masjid Al-Muthoharu	Jalan Gang Masjid Al-Muthoharu No.003, RT./ RW:005, Jombang	-7.50757	112.23918	5	m
+Pondok Pesantren Hidayatul Muta Alimin	Jalan Krajan Kidul, Jember	-8.32998	113.61971	5	
+Yayasan Mutiara Insan	Blora	-7.14424	111.59088	5	
+Masjid Sabilul Muttaqin	Tawangsari, Mojokerto Kabupaten	-7.50985	112.42832	5	m
+Masjid Muttaqin	Pacitan	-8.18274	111.11671	5	m
+Masjid Darul Muttaqin	Jl. Pd. Sidokare Asri, Sidoarjo	-7.46246	112.70553	5	m
+Mushola Sabilil Muttaqin	Ponorogo	-7.81913	111.51067	5	m
+Masjid Baitul Muttaqin Kuwojo	Grobogan	-7.16546	110.86083	5	m
+Taman Pendidikan Al-Quran Nurul Muttaqin	Lamongan	-7.05929	112.22945	5	m
+Masjid Baitul Muttaqin	JL Desa Bumirejo, Kecamatan Juwana, Pati	-6.71690	111.15158	5	m
+Masjid Baitul Muttaqin Men Armed 2	Jl.Untung Suropati Utara, Malang Kota	-7.97941	112.64038	5	m
+Masjid Sabilul Muttaqin	Sono Kembung, Malang Kabupaten	-8.18378	112.64100	5	m
+PP Sabilul Muttaqien	Jl. Raya Rungkut Tengah No.1B, Surabaya	-7.33258	112.76637	5	m
+Wisma 9 Mutiara	Bangkalan	-7.08951	112.88871	5	f
+Masjid Al Muttaqin	Bungatan GUnung Sari, Bungatan, Situbondo	-7.69724	113.99960	5	m
+Pondok Pesantren Roudlotul Muta'allimin Wono Salam	Lamongan	-7.11816	112.27822	5	
+Mutiara Transport	Jl. St. Blimbing No.22, Malang Kota	-7.94054	112.64488	5	
+PonPes Bicharul Muta'alimin	Jalan Raya Pamotan, Rembang	-6.76898	111.56779	5	
+MASJID AL MUTTAQIIN Garden Dian Regency	Jl. Raya Taman Bunga No.64a, Sidoarjo	-7.36661	112.76773	5	m
+Pondok Pesantren Al-Mutaqin	Jalan Temboro - Selawe Balibatur, Magetan	-7.59298	111.39353	5	
+Masjid Baitul Muttaqin	Tulungagung	-8.15363	112.00562	5	m
+Masjid Darul Muttaqin	Jalan Sidoluhur, Kertoharjo, Madiun	-7.62957	111.51382	5	m
+Pesantren Mahasiswa Putri Mutiara	Jalan Keputih Tegal 44, Surabaya	-7.29080	112.80100	5	
+Masjid Zainul Muttaqin	Jl. Brigjen Katamso I No.39, Sidoarjo	-7.35451	112.73269	5	m
+Kedai Mutiara (Es Campur & Buah)	Jl. A. Yani, Malang Kabupaten	-8.16928	112.69712	5	f
+Masjid Darul Muttaqin	Jl. Arepastel Raya, Tuban	-7.06460	111.81125	5	m
+Masjid Baitul Muttaqiin Purwosari	Gg Durasit, Pasuruan	-7.76586	112.73988	5	m
+Batu Mutiara Indah PT	Jalan Gajah Mada 1, Batu	-7.87067	112.52510	5	f
+Masjid Al-Muttaqien	Jl. Panglima Sudirman No.17, Nganjuk	-7.59903	111.90265	5	m
+Toko Oleh-oleh Bunga Mutiara	Jl. Mutiara, Sampang	-7.20575	113.25479	5	f
+Masjid Al Muttaqin	Sukosari, Sukorejo, Udanawu, Blitar	-8.01045	112.05830	5	m
+Masjid Baitul Muttaqin Bedanten Bungah	Gresik	-7.05537	112.58669	5	m
+Masjid Al-Muttaqin	Sukoharjo	-7.74978	110.87622	5	m
+Mushollah Darul Muttaqin	Jl. Sindujoyo Gg. 2 No.75, RT.7/RW.02, Gresik	-7.14884	112.65554	5	m

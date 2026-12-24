@@ -1,0 +1,1078 @@
+Shell	11 Jalan Dokter Muhammad Hatta, Kota Blitar	-8.08949	112.17114	9	g
+Hotel Tugu Blitar	Jalan Merdeka 173, Blitar Kota	-8.09899	112.16204	9	
+Patria Plaza Hotel	Jl. RA.Kartini No.10, Blitar	-8.09554	112.17003	9	
+O-odabli	Jalan Dr. Ismail 3, Blitar	-8.09769	112.17396	9	f
+Moroseneng Smartphone	Jl. Lawu No.49-51, Blitar	-8.09583	112.16298	9	
+Pondok Pesantren Bustanul Muta'allimin	Jl. Sungai Hilir No.timur, Blitar	-8.09274	112.16319	9	
+SMA Muhammadiyah 1 Blitar	Komplek Perguruan Muhammadiyah, Jl. Cokroaminoto No.3A, Blitar	-8.09719	112.17014	9	
+Global Art Blitar	Jalan Sudanco Supriadi 5, Blitar Kota	-8.09555	112.17253	9	
+Saint Hanna School Blitar	JL. DIPONENGORO NO 15 BLITAR, Sananwetan, Kec. Sananwetan, K	-8.09784	112.17484	9	
+RSK Budi Rahayu	Jalan Jendral Ahmad Yani No.18, Blitar	-8.09966	112.17225	9	h
+Eye Level Blitar	Jl. Kelud No.102B, Blitar	-8.09405	112.16786	9	
+CGV Cinemas Blitar Square	Jl. Merdeka No.6-7, Blitar	-8.09895	112.16672	9	
+Kuning Kitchen and Cafe	Jl. S. Supriadi No.16, Blitar	-8.09570	112.17281	9	f
+MTsN 2 Kota Blitar	Jl. Ciliwung No.140, Blitar	-8.08349	112.17004	9	
+Guest House Kelud Syariah	Jl. Kelud No.32, Blitar	-8.09698	112.16769	9	
+Masjid Ar Rahman	Jalan Ciliwung 2, Blitar Kota	-8.09183	112.16755	9	m
+Ivan Jaya	Jalan Anjasmoro No.62A. Ruko anjasmoro kav1-2, Blitar	-8.09492	112.16611	9	
+Kejaksaan Negeri Blitar	Jl. S. Supriadi No.54, Blitar Kota	-8.09294	112.17989	9	
+Toko Emas SB	Jl. Merdeka Barat No.13, Blitar	-8.09877	112.16028	9	
+Pempek Dok Sikam	Utara Perumahan Cicadas Regency, Jl. Cicadas No.18, Blitar	-8.08172	112.16650	9	f
+Friends Reborn	Jl. Kalibrantas No.28-26, Blitar	-8.09102	112.16438	9	c
+Masjid Agung Blitar	Jalan Merdeka 72, Blitar Kota	-8.09735	112.16161	9	m
+Linang Kopi	Jl. DR. Sutomo No.3, Blitar	-8.09981	112.17842	9	c
+Restaurant President	Jl. Dr. Wahidin No.1, Blitar	-8.09066	112.16992	9	f
+Kementerian Agama Kota Blitar	Jl. Ir. Soekarno No.11B, Blitar Kota	-8.09330	112.17243	9	
+Dermachoice Clinic	Jl. Dr. Wahidin, Blitar	-8.09733	112.16892	9	
+Waroeng Mak Nyak	Jl. Ir. Soekarno No.184, Blitar Kota	-8.08246	112.17812	9	f
+Makam Bung Karno	Jl. Ir. Soekarno, Blitar	-8.08482	112.17607	9	
+Ava Cafe	Jl. Ciliwung No.43, Blitar Kota	-8.08859	112.16766	9	c
+Toko Roti Orion	Jl. Merdeka No.115, Blitar Kota	-8.09897	112.16360	9	f
+Blitar Omah Sablon	Kode pos 66112, Jl. Dewa Ruci D15 Wisma Indah, Blitar	-8.09317	112.17144	9	
+SMPN 7 Kota Blitar	Jl. Raung No.01, Blitar	-8.09194	112.16874	9	
+Kopi Soe Blitar	Jl. Ahmad Yani No.36, Blitar Kota	-8.09993	112.17491	9	c
+Raharja Notebook Center	Jl. Anjasmoro No.60, Blitar Kota	-8.09495	112.16616	9	
+Teratai Printing	Jl. Terate No.5, Blitar	-8.09948	112.16267	9	
+Kios Buah Wiguna	Jl. Dr. Moh. Hatta No.18, Blitar	-8.08963	112.17245	9	s
+Telkom Blitar	Jl. A Yani No 10 Sananwetan Kota Blitar 66100	-8.09947	112.17091	9	
+PMI Kabupaten Blitar	Jalan Ahmad Yani 9, Blitar	-8.09902	112.16972	9	
+Indra Optik	Jl. Merdeka No.127, Blitar	-8.09899	112.16320	9	
+Gedung DPRD Kota Blitar	Jalan Ahmad Yani Kepanjen Lor Kec. Kepanjenkidul, Blitar	-8.09974	112.17031	9	
+PMI Kota Blitar	Jl. Jenderal Sudirman No.28, Blitar Kota	-8.09881	112.17138	9	
+Warung Mak Yah	Jl. Kalasan No.24, Blitar	-8.08665	112.17592	9	f
+Al Qassam Martabak Terang Bulan Crepees	ALAMAT\nJl. Kalibrantas No.21, Rt 02 Rw 01, Bendo, kec. Kepa	-8.09174	112.16660	9	f
+Javacom Laptop Blitar	Jl. Ir. Soekarno No.241 B, Blitar	-8.08169	112.17870	9	
+Budi Luhur Drum Pusat Toko Kendang Hadroh Rebana Darbuka	Jl. Antasari No.75, Blitar	-8.08019	112.17771	9	
+Toko Pelangi	Jl. Merdeka No.75, Blitar Kota	-8.09932	112.16615	9	
+Vihara Samaggi Jaya	Jl. Ir. Soekarno No.67, Blitar	-8.08790	112.17401	9	m
+Sempoa Kreatif Blitar Kota	Jl. Hasanudin Blitar No.8	-8.09263	112.17767	9	
+SD Katolik Santa Maria Blitar	Jalan Sudanco Supriadi 21, Blitar	-8.09390	112.17664	9	
+Kantor Pertanahan Kota Blitar	Jalan Supriyadi, Blitar	-8.09492	112.17386	9	
+BPKAD Kota Blitar	Jalan Merdeka 105, Blitar	-8.09937	112.16436	9	
+UPT PSBR Blitar	Jl. Ahmad Yani No.30, Blitar Kota	-8.09977	112.17359	9	
+Patria Family Hotel	Jl. Ir. Soekarno No.50 -52, Blitar	-8.09123	112.17329	9	
+Gereja Katolik Santo Yusuf	Jalan Diponegoro, Indonesia, Blitar	-8.09643	112.17569	9	m
+Brocode Barbershop Blitar	Jl. DR. Sutomo No.10, Blitar Kota	-8.09937	112.17852	9	
+Radjah Berdarah Tattoo Studio	Jl. Borobudur No.68, Blitar	-8.08508	112.17882	9	
+Merdeka Jaya	Jl. Merdeka No.18, RT.20 RT02/RW.02, Blitar	-8.09915	112.16795	9	
+Moroseneng Swalayan	Jalan Lawu 49, Blitar	-8.09577	112.16296	9	s
+Kantor Kelurahan Bendo	Jl.Belawan, Blitar	-8.08561	112.16640	9	
+Alfamart	Jalan Ir. Soekarno 51, Blitar	-8.08862	112.17347	9	s
+Jenny Salon	Jl. Cokroaminoto No.15, Blitar	-8.09808	112.17091	9	
+Mie Nyonyor Blitar	Jl. Ir. Soekarno No.146, Blitar	-8.08645	112.17462	9	f
+Roda Mas Motor	Jalan Dr Wahidin 35, Blitar	-8.09641	112.16893	9	
+Kopi Lain Hati Merdeka Blitar	Jalan Ahmad Yani 4, Blitar	-8.09949	112.16929	9	c
+daharpecel	Jl Jenderal sudirman, Blitar	-8.09180	112.16961	9	f
+Maerokoco Hotel	Jl. Dr. Moh. Hatta No.3, Blitar	-8.08986	112.17295	9	
+Rumah Makan Padang Sari Bundo	Jl. Masjid No.7, Blitar	-8.09864	112.16427	9	f
+Cafe 17	Jl. Hasanudin Blitar No.15	-8.09068	112.17783	9	c
+CV Cipta Karya Samudra	Jl. Kalibrantas No.81, Blitar	-8.09084	112.16312	9	
+Padaganan Warung	Jl. Ir. Soekarno No.36, Blitar	-8.09228	112.17310	9	c
+Sambel Bawang Cobek Mbok Djilah	Jl. Wr. Supratman No.73, Blitar Kota	-8.09035	112.17825	9	f
+Pusat Listrik Blitar	Jalan Kartini 4, Blitar	-8.09553	112.17184	9	
+Gong Perdamaian Dunia	Jl. Ir. Soekarno No.244, Blitar	-8.08511	112.17548	9	
+Elegant Barbershop	Jl. Kalibrantas No.107, Blitar Kota	-8.09048	112.16193	9	
+Tengger Guest House	Jl. Tengger, Blitar	-8.09377	112.16647	9	
+Rumah Tas Siska	Jl. Ciherang No.3, Blitar	-8.08280	112.16837	9	
+Cafe & Resto Bung Karno	Jl. Ir. Soekarno, Blitar	-8.08575	112.17484	9	c
+Sido Makmur Primajaya	Jalan Merdeka 102, Blitar	-8.09879	112.16286	9	
+Java Coffee Classic	Open 6am-3am K.05 Jl Dr Ismail, SELATAN Jl. Kb. Rojo, Blitar	-8.09716	112.17410	9	c
+Dinas Kominfo Kabupaten Blitar	Jalan Sudanco Supriadi 17, Blitar	-8.09444	112.17435	9	
+Es Dawet Pleret Patria	Jalan Semeru Blitar, Indonesia	-8.09761	112.16606	9	f
+Khavego Food and Drink	Jl. Ir. Soekarno No.58, Blitar	-8.09071	112.17346	9	c
+Depot Diponegoro Blitar	Jl. Diponegoro No.3, Blitar	-8.09921	112.17450	9	f
+MPP Kota Blitar	Jalan Hos Cokroaminoto 1, Blitar	-8.09774	112.16933	9	
+Toko Gemilang	Jl. Ir. Soekarno No.171, Blitar Kota	-8.08467	112.17558	9	
+Rm.pacifik	Jl. Merdeka No.161, Blitar	-8.09888	112.16205	9	f
+Sumber Waras Putera Pharmacy	Jl. Seruni No.14, Blitar	-8.09968	112.16730	9	h
+Salon Tiara Ayu	Jl. Anjasmoro No.46, Blitar	-8.09502	112.16689	9	
+Soto Ayam Jawa FAUZI	Jalan Dr Wahidin RT 01 RW 03 (dpn kantor CPM Kelurahan Kepan, Blitar	-8.09686	112.16889	9	f
+Rocket Chicken Blitar	Jl. Semeru No.47, Blitar	-8.09751	112.16745	9	f
+Angkringan Barokah	Jl. Cakraningrat, Blitar	-8.08600	112.17167	9	c
+Hotel Saptra Mandala	Jl. Ir. Soekarno No.77, Blitar Kota	-8.08709	112.17420	9	
+Yamaha Motor Blitar	Jalan Dr Wahidin 35, Blitar	-8.09577	112.16898	9	
+Yuuta Auto Body Repair and Painting	Gg. 5 No.7, Blitar	-8.08957	112.17732	9	
+Bawaslu Kabupaten Blitar	Jalan Ahmad Yani 42, Blitar	-8.09984	112.17531	9	
+uptodate.blitar	Jalan Anjasmoro 82, Blitar	-8.09483	112.16373	9	f
+JNE Blitar	Jalan Ir Soekarno 61, Blitar Kota	-8.08851	112.17387	9	
+SDI Kota Blitar	Jalan Semeru 55, Blitar	-8.09719	112.16398	9	
+RA Perwanida Blitar	Jalan Ahmad Yani 103, Blitar	-8.09972	112.17804	9	
+Siti Khodijah Inpatient Clinic	Jl. Anjasmoro No.42, Blitar	-8.09485	112.16493	9	h
+Barokah Abadi Gr	Jalan Barito 38, Blitar	-8.09121	112.16244	9	
+Quick Chicken	Jl. Semeru No.30A, Blitar	-8.09737	112.16657	9	f
+Algorista Robotics	Jl. Ahmad Yani Jl. Moeradi Gg. 1 No.5, Blitar	-8.09904	112.17360	9	
+waroeng TERAZ	Jl. Anjasmoro No.10, Blitar	-8.09519	112.16866	9	f
+Interior Galeri Blitar	Jalan Kelud 30, Blitar	-8.09751	112.16765	9	
+MI Perwanida	Jl. Sultan Agung, Blitar	-8.09890	112.17802	9	
+Kadupul 24 Hours Cozy Cafe	Jl. Anjasmoro No.78, Blitar	-8.09450	112.16517	9	c
+Dadoz Lesehan Blitar	Jl.Cakraningrat,Sentul, Blitar	-8.08631	112.17136	9	f
+Nasi Pecel Mbok Bari 3	Jl. Ahmad Yani No.93, Blitar	-8.09979	112.17625	9	f
+Rumah Sakit Siti Khadijah	Jl. Anjasmoro No.42, Blitar	-8.09485	112.16493	9	h
+Pendapa Ageng Hand Asta Sih	Kelurahan Togogan, Kecamatan Srengat, Kabupaten Jawa Timur, Blitar	-8.09897	112.16454	9	
+Kantor PCNU Kota Blitar	Jl. Cisadane, Blitar	-8.08796	112.16383	9	
+HDI Blitar	Jalan Sudanco Supriadi 5, Blitar	-8.09563	112.17251	9	
+Taoloops Blitar square lantai.3	Blitar Square, Jl. Merdeka No.30 Lt 3	-8.09880	112.16672	9	f
+Samsung Store Blitar	Jl. Semeru No.73, Blitar Kota	-8.09698	112.16315	9	
+Warung Sego Sambel Iwak Peyek	Jl. Ir. Soekarno No.22, Blitar	-8.09308	112.17291	9	f
+NU Kota Blitar	Jl. Cisadane, Kel. Bendo, Kec. Kepanjenkidul, Blitar	-8.08796	112.16383	9	
+Cormods Store	Jl. Ir. Soekarno No.84, Blitar Kota	-8.08933	112.17381	9	
+Taman Sentul Blitar Kota	Sentul Kepanjenkidul, Blitar	-8.08354	112.17375	9	
+Galeri Kamera Blitar	Jl. Kalibrantas No.71, Blitar Kota	-8.09098	112.16370	9	
+Tropis Coffee	Jl. Kapuas No.53, Blitar	-8.08252	112.16371	9	c
+Ronde Jogja dan Kolak Roti	Jl. Diponegoro No.14a, Blitar	-8.09887	112.17467	9	f
+Haji Didik Darsono	Jalan Merdeka 105, Blitar	-8.09928	112.16409	9	f
+Sop Ayam Kampung Raja	Jl. Kalibrantas No.02, Blitar	-8.09150	112.16612	9	f
+Istana Gebang Blitar	Jl. Sultan Agung No.59, Blitar	-8.09822	112.17627	9	
+STMJ Lawu	Jl. Lawu, Blitar	-8.09792	112.16286	9	c
+Bakso Dieng	Jalan Sudanco Supriyadi, Blitar	-8.09281	112.17886	9	f
+Depot RETNO 1, Sentul, Blitar	Jalan Ir Soekarno 37, Blitar	-8.08963	112.17348	9	f
+Muslim Albarkah Store	Jl. Merdeka No.60, Blitar Kota	-8.09890	112.16412	9	
+Miniso Blitar Square	Jl. Merdeka, Blitar	-8.09896	112.16662	9	
+Filosofi jowo	Blitar	-8.09335	112.16632	9	
+Tropi Kopi	Jalan Ir Soekarno 58, Blitar	-8.09066	112.17352	9	c
+Honda Sales Motor Blitar	Jalan Merdeka 100, Blitar	-8.09909	112.16455	9	
+Creativkids Uart Coding	Jl. Kelud No.102, Blitar	-8.09415	112.16785	9	
+BAKSO Mbak Sus	Jl. Trunojoyo No.37, Blitar	-8.08501	112.17400	9	f
+RKPD Mahardika FM Radio	Jalan DR. Moch. Hatta, Area PIPP, East Java, Blitar	-8.08956	112.17260	9	
+PAUD Kedung Asri	Dewi sartika no. 39, Blitar Kota	-8.08798	112.17261	9	
+Bakso Jabrix	Jl. Dr. Wahidin No.24, Blitar	-8.09370	112.16922	9	f
+Dpd Ppni Kab. Blitar	Jl. Semeru No.50, Blitar	-8.09710	112.16498	9	
+Ipong Teknik	Jl. Borobudur No.128, Blitar	-8.08359	112.17728	9	
+Pemerintah Kota Blitar	Jalan Merdeka 105, Blitar Kota	-8.09957	112.16455	9	
+Terang Bulan Mini	Jl. Lawu No.64, Blitar	-8.09566	112.16309	9	c
+Warung Makan WR 47	Jalan WR. Supratman 47, Blitar	-8.08997	112.17673	9	f
+PT. Bina Religi Nusantara	Jl. Raya Ngandengan RT 01/01 Tegalrejo, Selopuro, Blitar	-8.09549	112.16341	9	
+Samudra Cosmetics	Jalan Merdeka 211, Blitar	-8.09876	112.16035	9	
+Merdeka Fried Chicken	Jl. Merdeka No.30, Blitar	-8.09879	112.16673	9	f
+Rumah Sakit Katolik Budi Rahayu	Jalan A. Yani 18, Blitar	-8.09981	112.17210	9	h
+My Baby Spa Blitar	Jl. Kalibrantas No.45, Blitar Kota	-8.09128	112.16486	9	
+Koteh	Kios Pasar Pon No. 109, Blitar Kota	-8.09517	112.17038	9	c
+Rumah Koala Playdate	Jl. Wr. Supratman No.95, Blitar	-8.09059	112.17917	9	
+Hai Baby Shop	Jalan Ahmad Yani 36, Blitar Kota	-8.09980	112.17493	9	
+Brantas Fashion	Jl. Kalibrantas No.78, Blitar Kota	-8.09017	112.16112	9	
+Nyambung Janji	Kali brantas No.30, Blitar Kota	-8.09065	112.16333	9	c
+Waroeng Suki & Barbeque	Jalan Anjasmoro 85, Blitar Kota	-8.09468	112.16483	9	f
+Griya Lapis Kukus	Jl. Semeru No.56, RT.3/RW.2, Blitar	-8.09705	112.16411	9	f
+Mr.clean cuci mobil	Jalan Kali Brantas 55, Blitar	-8.09129	112.16438	9	
+Jaya Computer	Jl. Seruni No.02, Blitar	-8.09963	112.16730	9	
+Universitas Putra Sang Fajar	Jalan DR. Sutomo 51, Blitar	-8.09572	112.17901	9	
+Toko Restu	Jalan Merdeka 47, Blitar	-8.09926	112.16727	9	
+Asia Raya Toko	Jl. Merdeka No.125, Blitar	-8.09898	112.16327	9	
+Omah Cokro	Jalan Cokroaminoto 12A, Blitar Kota	-8.09796	112.17014	9	c
+House of Seruni	Jl. Dr. Wahidin No.107, Blitar	-8.08933	112.17052	9	
+Seblak Setan	Stadion supriyadi, Blitar Kota	-8.09378	112.16789	9	f
+Bank BRI ATM	Jl. Ahmad Yani No.4, Blitar	-8.09936	112.16935	9	a
+Pendopo Kabupaten	Jalan Semeru 40, Blitar	-8.09664	112.16573	9	
+Kampung Coklat	Blitar Square lt. 3	-8.09831	112.16656	9	c
+Wesmrengesgung	Jalan Arjuno 45, Blitar	-8.09314	112.16564	9	
+Ayamjoper.id - Jual Bibit, DOC, Karkas & Ayam Joper Siap Panen	Jalan Drs Muhammad Hatta 7, Blitar	-8.09058	112.17184	9	f
+SD Islam Kota Blitar	Jl. Masjid No.13, Blitar	-8.09805	112.16436	9	
+Wajawa kopi	Jl. Cisadane Jl. Riam Kiri No.Gang, RT.01/RW.03, Blitar	-8.08441	112.16576	9	f
+Bakso Rejeki	Jl. RA.Kartini No.7, Blitar	-8.09548	112.16977	9	f
+Permata Bank KCP Merdeka Blitar	Jl. Merdeka No. 165, Kepanjen Kidul, Kota Blitar	-8.09884	112.16184	9	a
+Gadai BPKB Mobil BFI Finance Blitar	Jalan Lawu 2, Blitar Kota	-8.09837	112.16290	9	
+Redcar Parfum	Jl. Borobudur No.42B, Blitar	-8.08689	112.17855	9	
+Pizza House	Jl. Cokroaminoto No.2, Blitar Kota	-8.09794	112.16924	9	f
+Lion Parcel Blitar	Jl. RA.Kartini No.36, Blitar	-8.09557	112.17053	9	
+Rumah Kreatif BUMN Blitar	Jl. Ahmad Yani No.23, Blitar	-8.09938	112.17212	9	
+Adira Finance (dahulu Mandala Finance) Cabang Blitar	Jl. Dr. Wahidin No.72, RT.003/RW.005, Blitar	-8.09454	112.16942	9	
+Trend Fashion Blitar Kota	Jalan Semeru 82, Blitar Kota	-8.09691	112.16342	9	
+Kim Indonesia	Jalan Merdeka 72, Blitar	-8.09889	112.16371	9	c
+Soto Ayam Kampung P. Cholili	Sentul Kepanjenkidul, Blitar	-8.08887	112.17076	9	f
+SMK Negeri 3 Blitar	Jl. S. Supriadi No.24C, Blitar Kota	-8.09477	112.17596	9	
+haimartblitar	Jalan Ir Soekarno 130, Blitar	-8.08706	112.17442	9	
+Omah Ketan Kopi Ndeso	Jl. Riam Kiri, Blitar	-8.08752	112.16692	9	c
+Timezone Indonesia	Apollo Super Store Blitar, Jalan Hos Cokroaminoto 9	-8.09831	112.17088	9	
+ProClean Laundry and Dryclean	Jalan W R Supratman 94, Blitar	-8.09067	112.17921	9	
+Techtonic Komputer	Jl. Merapi No.14, Blitar	-8.09687	112.16622	9	
+Water Park Sumberudel Blitar	Jalan Kali Brantas 31, Blitar	-8.09197	112.16569	9	
+Warung Kopi Noer	Jl. Ciliwung No.78, RT.01/RW.02, Blitar	-8.08622	112.16879	9	c
+Hai Mart	Jl. Ahmad Yani No.34, Blitar	-8.09979	112.17469	9	f
+Dinas Perikanan Tangkap	Kepanjen Lor Kepanjenkidul, Blitar	-8.09845	112.17078	9	
+Kedai 55	Jalan Lawu 55, Blitar	-8.09532	112.16299	9	f
+Industri Batik Sawunggaling	Jl. Wr. Supratman No.99, Blitar Kota	-8.09060	112.17940	9	
+Raja Banyu	Jl. Seruni No.15, Blitar Kota	-8.09971	112.16740	9	
+Jakarta Ponsel Mastrip	Jalan Mastrip 82, Blitar	-8.09988	112.16042	9	
+Soto Kudus Bu Is	Jl. Jenderal Sudirman No.30, Blitar	-8.09889	112.17139	9	f
+ATM Bank Muamalat Jl. Ahmad Yani Blitar Ruko MTC	Ruko MTC, Blok H, Blitar	-8.09916	112.16939	9	a
+Surya plastik	Jl. Masjid no.69 Srengat, Blitar	-8.09738	112.16435	9	
+Ninon Griya Olshop	Jl. Dr. Wahidin No.6, Blitar	-8.09450	112.16967	9	
+Senyawa Kopi	Jalan DR. Sutomo 2, Blitar	-8.09989	112.17846	9	c
+SD Islam Srengat	Jalan Masjid 7, Blitar	-8.09664	112.16441	9	
+Mitra Agung Mebel	Jl. Semeru No.103, Blitar	-8.09680	112.16194	9	
+Grands Coffee	Jl. Cakraningrat No.11, Blitar	-8.08524	112.17243	9	c
+Sport Center Kota Blitar	Jl.Belawan, Blitar	-8.08703	112.16617	9	
+Rumah Makan Gratis Blitar	Jl. Anjasmoro No.33, Blitar Kota	-8.09511	112.16680	9	f
+Bank Jatim Cabang Blitar	Jl. Cokroaminoto No.36-38, Blitar	-8.09840	112.17130	9	a
+Toko Cordova	Jl. Ir. Soekarno No.92, Blitar	-8.08883	112.17393	9	
+Warung Mbok Bari 6	Jalan Ir. Soekarno, Indonesia, Blitar	-8.08296	112.17728	9	f
+Aman Bahan Bangunan Blitar - Cat & Keramik	Jl. Merdeka No.145, Blitar	-8.09897	112.16253	9	
+Angkringan anggrek	Jl. Anggrek No.22, Blitar	-8.09973	112.16037	9	c
+Ahass Sido Makmur Motor	Jl. Lawu No.29, Blitar Kota	-8.09751	112.16277	9	
+Koperasi Kaoeman Kampoeng Wisata	Jl. Sungai Hilir No.3, Blitar	-8.09209	112.16106	9	
+Dinas Komunikasi, Informatika dan Statistik Kota Blitar	Jl. Dr. Moh. Hatta No.05, Blitar	-8.09117	112.17223	9	
+BAROKAH Fotocopy	Jl. Ahmad Yani No.51, Blitar	-8.09958	112.17387	9	
+Nadia Yamaha Roda Mas	Jalan Dr Wahidin 25, Blitar Kota	-8.09750	112.16869	9	
+Pempek Bujang Tuo	Blitar Square lt 3	-8.09883	112.16669	9	f
+Universal Cell	Jl. Serayu No.84, Blitar	-8.08351	112.16498	9	
+Dinas Sosial Kabupaten Blitar	Jl. Ahmad Yani No.28, Blitar Kota	-8.09982	112.17503	9	
+Taichiro Street Food	Jl. RA.Kartini No.03, Blitar	-8.09532	112.16934	9	c
+Doolan Playground	Jalan Raya Kesemben 12, Blitar	-8.09898	112.16451	9	
+Danamon Simpan Pinjam	Jalan Semeru 31, Blitar Kota	-8.09718	112.16655	9	a
+Look Salon	Jl. Ahmad Yani No.61, Blitar	-8.09960	112.17411	9	
+Everyday English	Jl. Ciliwung No.101, Blitar	-8.08547	112.16890	9	
+Soto Bok Ireng	Jl. Kelud, Blitar	-8.09775	112.16755	9	f
+D'poci Corner Cafe & Car Wash	Jalan anjasmoro, Blitar	-8.09526	112.16792	8	f
+Glory Outfit	Jalan Ciliwung 6, Blitar	-8.08970	112.16722	8	
+Kantor Cabang Pembantu CIMB Niaga Blitar - Merdeka	Jl. Merdeka No.111, Blitar Kota	-8.09910	112.16404	8	a
+Pondok Pesantren Ta'limiyah Wa Tahfizh Al Qur'an "Dzikrul Qur'an"	Jalan Kali Brantas 79, Blitar	-8.09091	112.16319	8	
+Lesehan Barokah Bangil	Jl. Ir. Soekarno No.235, Blitar Kota	-8.08205	112.17829	8	f
+Mega finance blitar	Jalan Anjasmoro 55, Blitar	-8.09499	112.16537	8	
+Kedai Teras Dalam	Jl. Dr. Wahidin, Blitar	-8.09044	112.16956	8	f
+UPT Satuan Pendidikan SDN Kepanjenlor 2	Jl. Semeru No.28, Blitar	-8.09744	112.16702	8	
+UD. Kharisma Motor	Jl. Kalibrantas, RT.01/RW.09, Blitar	-8.09010	112.16048	8	
+Ragil Roti Home Industri	Jalan W R Supratman 57, Blitar Kota	-8.08977	112.17740	8	f
+Alon-alon Kota Blitar	Jl. Merdeka, Blitar	-8.09828	112.16479	8	
+Cuci Motor dan Mobil 77	Jl. Dr. Moh. Hatta No.32, Blitar	-8.08938	112.17147	8	
+Harvest Hydroponic	Jl. Masjid Desa Mronjo 1/2, Blitar	-8.09839	112.16425	8	
+P.B Naga Sakti	Jalan Semeru 19, Blitar	-8.09741	112.16727	8	
+Munchies Cafe	Jalan Semeru 69, Blitar Kota	-8.09718	112.16386	8	c
+Madyo Utomo Law Office	Jl. Cokroaminoto No.26, Blitar	-8.09702	112.17067	8	
+Kopi Reborn	Jl. Ahmad Yani No.10, Blitar	-8.09957	112.17100	8	c
+Taman Makam Pahlawan Raden Wijaya	Jl. S. Supriadi Supriyadi, Blitar	-8.09330	112.17716	8	
+Sumber Berkat Mandiri	Jl. Terate No.7, Blitar	-8.09928	112.16269	8	
+Pelangi Satu	Jl. RA.Kartini No.10, Blitar	-8.09560	112.17005	8	
+SMA Katolik Diponegoro	Jl. Diponegoro No.32, Blitar	-8.09713	112.17529	8	
+TK Negeri Pembina	Jl. Ciliwung No.9, Blitar	-8.08562	112.16779	8	
+Ronde & Kolak Roti Bentar	Jalan Merdeka, Blitar	-8.09923	112.16676	8	f
+lesehan & kolam pancing ciliwung	Jl. Cisadane, Blitar	-8.08595	112.16895	8	f
+Hena Dental	Gg. IV, Blitar	-8.08414	112.17839	8	h
+Ayam Gelut	Jl. Dewi Sartika No.28, Blitar	-8.08764	112.17214	8	f
+Bom-Bom Laundry	Jl. Musi No.5, Blitar Kota	-8.09439	112.16194	8	
+Masjid At Taqwa	Jalan Hos Cokroaminoto 3, Blitar Kota	-8.09809	112.17000	8	m
+Warung Mbah Darmo	Jl. Dieng No.38, Blitar	-8.08805	112.17610	8	c
+Bapenda Kab. Blitar	Blitar	-8.08924	112.17444	8	
+Ayam Geprek Sai Semeru Blitar	Jl. Kelud No.78B, Blitar	-8.09478	112.16785	8	f
+Union motor blitar	Jl. Jenderal Sudirman No.18, Blitar	-8.09786	112.17181	8	
+Masjid FiSabilillah	Kepuh Jl. Sudanco Supriadi Gg. V, Blitar	-8.09264	112.17868	8	m
+Ong Jaya Motor	Jl. Ir. Soekarno No.122, Blitar Kota	-8.08747	112.17426	8	
+Sanggar Senam ABP	Jl. Wr. Supratman No.109, Blitar	-8.09064	112.17989	8	
+Parkir Makam Bung Karno	Jalan Dr. M. Hatta 66, Blitar	-8.08998	112.17192	8	p
+Aqiqah Blitar Nurul Hayat	Jl. Ahmad Yani No.56, Blitar	-8.09998	112.17672	8	
+Hotel Budi Manis	Jl. Ir. Soekarno No.75, Blitar	-8.08736	112.17417	8	
+Warung 18 Cak Sarimo	Jl. Ciliwung No.97, Blitar Kota	-8.08567	112.16892	8	f
+Berubetto Homebaked	Jl. Kelud, Blitar	-8.09880	112.16739	8	f
+Tibal	Jl. Sultan Agung No.94, Blitar Kota	-8.09900	112.17837	8	c
+Toko Yusuf	Jl. Merdeka No.74, Blitar	-8.09888	112.16367	8	
+Lembaga Pemasyarakatan Klas IIB Blitar	Jalan Merapi 2, Blitar	-8.09705	112.16628	8	
+Gelato Blitar	Jalan S Supriadi 5, Blitar Kota	-8.09545	112.17387	8	c
+RA Yaa Bunayya	Jl. Untung Suropati, Blitar	-8.08153	112.17789	8	
+Toko Merpati Sport	Jl. Semeru No.19, Blitar	-8.09771	112.16786	8	
+Roti Bakar Pojok Lawu	Jl. Lawu No.47, Blitar	-8.09608	112.16297	8	f
+Polres Blitar Kota	Jl. Jenderal Sudirman No.17, Blitar Kota	-8.09693	112.17195	8	
+Samsung Service Center	Jl. Willis No.23, Blitar	-8.09713	112.16112	8	
+Kozuki Farm	Jalan Ciliwung 157, Blitar Kota	-8.08254	112.17016	8	
+Akademi Komunitas Negeri Putra Sang Fajar	Jl. DR. Sutomo No.29, Blitar	-8.09727	112.17856	8	
+Berkah Tani Mukti PT	Perum Wisma Indah Bl PS-3/6,Kepanjen Lor,Kepanjen Kidul, Blitar	-8.09248	112.17134	8	
+Warung 8Card	Jl. Cimedang No.5, Blitar	-8.08296	112.16474	8	f
+Pineapple Pie	Jl. Ahmad Yani No.87, RT.03/RW.08, Blitar	-8.09978	112.17613	8	s
+PAUD Tunas Bangsa	Jl. Diponegoro, Blitar	-8.09546	112.17545	8	
+GPIB Eben Haezer Blitar	Jl. JEND. Sudirman No.20, Blitar	-8.09918	112.17192	8	m
+Aneka Sambal	Jl. Hasanudin Blitar No.26	-8.09116	112.17793	8	f
+Madrasah As Sunnah An Nabawiyah	Jl. Kapuas No.20, Blitar	-8.08839	112.16142	8	
+3 Stars Electronics	Jalan Anjasmoro 96, Blitar	-8.09452	112.16428	8	
+Radja Printing	Jl. Lawu No.45, Blitar Kota	-8.09619	112.16297	8	
+BMB Air-LANGGA Blitar	Jalan Anjasmoro 35, Blitar	-8.09493	112.16701	8	
+Dandelion Fashion House	Jl. Masjid No.01, Blitar	-8.09873	112.16417	8	
+Express Laundry	Jl. Sambas No.1, RT.03/RW.09, Blitar	-8.09037	112.16267	8	
+Ayam Kremes WR'47	Jalan WR Supratman No 47 Blitar Kecamatan Sananwetan Kelurah	-8.08991	112.17692	8	f
+Lapangan Merdeka SMK IP	Jl. Merdeka, Blitar	-8.09901	112.16372	8	
+Mr. Irul Meatballs	Jl. Dr. Ismail, Blitar	-8.09696	112.17415	8	f
+Smas Taman Madya	Jl. Ahmad Yani No.46, Blitar	-8.09984	112.17557	8	
+PAS Laundry Blitar	Jl. Ciliwung No.6, Blitar	-8.09174	112.16717	8	
+Grand Sentul Residence	Blitar	-8.08040	112.17785	8	
+Warung Ciduk	Jl. Wr. Supratman No.124, Blitar Kota	-8.09075	112.17960	8	f
+Bengkel Las Bubut Anjasmoro Junior	Jalan Kalideres RT.03 RW.08 Kelurahan Kuman Kecamatan, Blitar	-8.09267	112.16049	8	
+Dinas Pertanian Dan Pangan Kabupaten Blitar	Jalan A. Yani 25A, Blitar	-8.09932	112.17238	8	
+Semeru Telecom	Jl. Semeru No.76, Blitar	-8.09693	112.16348	8	
+SMP Negeri 3 Kota Blitar	Jalan Sudanco Supriadi 24, Blitar	-8.09453	112.17681	8	
+Depot Sari Rasa	Jalan Lawu, Blitar	-8.09856	112.16279	8	f
+Bakpo Nampol	Halaman Alfamidi Sudanco Supriadi, Jl. S. Supriadi, Blitar Kota	-8.09265	112.17926	8	f
+Persada FM Blitar	Jl. Semeru No.40, Blitar	-8.09665	112.16517	8	
+Cocoland	Blitar Square Lt. 2	-8.09895	112.16681	8	
+SMP Laboratorium UM Kota Blitar	Jl. Ir. Soekarno, Blitar	-8.09438	112.17210	8	
+Markas Bebek Ndower	Jl. Dr. Wahidin No.100, Blitar	-8.09034	112.17043	8	f
+Yamaha Rodamas Motor	Jalan Dr Wahidin 35, Blitar	-8.09577	112.16898	8	
+Pawon Bambu Kuliner Keluarga	Jalan Borobudur 17, Blitar Kota	-8.08721	112.17839	8	f
+Prima Phone	Jl. Semeru No.113, Blitar	-8.09674	112.16144	8	
+Kantor Kelurahan Kauman	Kantor Kelurahan Kauman, Blitar	-8.09477	112.16424	8	
+guest_house_blitar	Halir 28, Blitar	-8.09176	112.17937	8	
+Toko Mainan Niaga Putra	Jl. Dr. Wahidin No.48, Blitar Kota	-8.09581	112.16917	8	
+Remover Store	Jl. Ir. Soekarno No.94, Blitar	-8.08877	112.17399	8	
+Jamu Tradisional Gendis	Jl. Merdeka No.07, Blitar	-8.09928	112.16835	8	s
+Kios Diana Baru	Jl. Ir. Soekarno No.14, Blitar	-8.08644	112.17459	8	
+Warung Mbak Endang	Jalan Semeru, Kepanjen Lor, Blitar	-8.09752	112.16792	8	f
+Mebel jati indah	Jl. Cisadane No.26, RT.2 rw7, Blitar	-8.08740	112.16328	8	
+Toko Nusantara Mebel	Jl. Barito No.9, Blitar Kota	-8.09322	112.16138	8	
+Jeen Sneakers and Apparel	Jl. Ciliwung No.10, Blitar	-8.09145	112.16703	8	
+Litbang Bappeda Kab. Blitar	Jalan Semeru 40, Blitar	-8.09668	112.16612	8	
+Nanno Konveksi	Jalan Kalibrantas No.30 rt 02 rw 03. kel. Bendo, Blitar	-8.09121	112.16489	8	
+Kantor Walikota Blitar	Jl. Merdeka No.105, Blitar	-8.09930	112.16453	8	
+Little Ichecha	Jl. Borobudur No.79, Blitar	-8.08516	112.17870	8	
+Nash Fern Cafe and Cake	Jl. Dr. Moh. Hatta No.102, Blitar	-8.08931	112.17086	8	c
+SOTO SIMPANG LAWU - Sotone Wong mBlitar	Jalan Lawu 31, Blitar	-8.09468	112.16471	8	f
+Apotek Lumbung Sehat	Jl. Ir. Soekarno No.251, Blitar	-8.08122	112.17925	8	h
+Tirza	Jl. Ahmad Yani No.45, Blitar	-8.09957	112.17377	8	f
+Pangkalan Bakmi Holic	Jl. Cakraningrat No.1, Blitar	-8.08914	112.17065	8	f
+Blitar Youth & Sport Center	Jalan Ahmad Yani 11, Blitar	-8.09909	112.16985	8	
+Loyalty Store	Jl. Bromo No.21, Blitar	-8.09402	112.16848	8	
+Vapelog Vape Store	Jalan Mastrip 5, Blitar Kota	-8.09970	112.16580	8	
+Warung Arema	Jalan Ir. Soeakrno, Blitar	-8.09452	112.17441	8	f
+Time To Boba	Jl. Dr. Wahidin No.19, Blitar	-8.09815	112.16899	8	f
+Sumber Koi	Jalan Cicadas 25, Blitar Kota	-8.08108	112.16660	8	f
+Sentul Kota Blitar	Blitar	-8.08780	112.17191	8	
+Jamsostek PT Persero	Jalan Ir Soekarno 71, Blitar	-8.08698	112.17278	8	
+Galaksi Handmade	Jalan Arjuna Jl. Arjuno Gg. III No.2, RT.005/RW.004, Blitar	-8.09353	112.16683	8	
+Jadah Bakar Lawu	Jl. Lawu, Blitar	-8.09790	112.16275	8	c
+Dinas Kebudayaan dan Pariwisata	Jl. Ahmad Yani No.11, Blitar	-8.09883	112.16999	8	
+Patria Myhome	Jalan Merdeka 142, Blitar	-8.09860	112.16022	8	
+Kopa Kopi Blitar	Jl. Jenderal Sudirman No.22, Blitar Kota	-8.09787	112.17155	8	c
+Toko Gloria	Jl. Anggrek No.20, Blitar	-8.09967	112.16037	8	f
+Toko Bakul Kerajinan	Jl. Ir. Soekarno No.181, RT.01/RW.04, Blitar Kota	-8.08422	112.17604	8	
+Lego Aquatic	Pasar ikan hias, Jl. Dr. Wahidin No.105, Blitar	-8.09195	112.16960	8	
+Grosir Kembang Api	No. 35 c, 66111, Jl. Kelud, Blitar	-8.09555	112.16771	8	
+Misama Gataria Tour and Travel	Jl. Hasanudin Blitar No.6	-8.09275	112.17766	8	
+NIA Collections	Jl. Barito No.9, Blitar Kota	-8.09330	112.16139	8	
+Dumbo III	Jl. Merdeka No.175, Blitar	-8.09886	112.16148	8	
+Soepriadi Stadium	Jl. Kelud No.125, Blitar	-8.09302	112.16815	8	
+Mie Family	Jl. Hasanudin Blitar No.17	-8.09067	112.17784	8	f
+LaMora Anakku	Jl. Semeru No.64, Blitar Kota	-8.09664	112.16402	8	
+Kedai Kopi Fais	Jl. Barito, Blitar	-8.09372	112.16137	8	c
+Dony Motor	Jl. Dr. Wahidin, Blitar	-8.09071	112.17009	8	
+SEIKO Watch Store	CallWa, Jl. Merdeka No.No, Blitar	-8.09884	112.16312	8	
+Mie Baper	Jl. Abiyoso No.A 20, Blitar	-8.09198	112.17107	8	f
+Bakoel Wedhang Ronde and Kolak Roti Mas Pendik	Jl. Serayu No.93, Blitar Kota	-8.08338	112.16422	8	
+Garden By Mitos	Jalan Ir Soekarno 30, Blitar Kota	-8.09275	112.17295	8	c
+Universitas Nahdlatul Ulama Blitar	Jl. Masjid No.22, Blitar Kota	-8.09500	112.16493	8	
+Maestro Toserba	Jl. Cimalaya No.20, Blitar	-8.08173	112.16875	8	f
+Central Toys	Jl. Dr. Wahidin No.52, Blitar Kota	-8.09564	112.16918	8	
+Glo Home Spa	Jl. Sultan Agung No.80, Blitar	-8.09867	112.17677	8	
+Universal Quotient	Jl. Diponegoro No.1, Blitar Kota	-8.09907	112.17453	8	
+Honda Service	Jalan Lawu 21, Blitar Kota	-8.09600	112.16251	8	
+PIPP Makam Bung Karno	Jl Mohammad Hatta, Blitar	-8.09003	112.17194	8	p
+Rumah Makan Putra Minang	Jl. Ir. Soekarno No.82, Blitar	-8.08935	112.17377	8	f
+Eat Toast	Jl. Masjid No.15, Blitar	-8.09752	112.16444	8	f
+Dilan Seluler	Jl. Dr. Wahidin No.38, Blitar	-8.09655	112.16911	8	
+Pendopo Agung Ronggo Hadi Negoro	Kepanjen Kidul, Kepanjenkidul, Kota Blitar, Jawa Timur 66117	-8.09655	112.16572	8	
+Kedai MantuL	Jl. Candi Jawi No.19, Blitar	-8.08709	112.17673	8	c
+Bengkel dan Pengecatan Katimin	Jl. Kelud No.125, Blitar	-8.09316	112.16650	8	
+Gamma Kidz Zone	IR Soekarno, Blitar	-8.08643	112.17469	8	
+Toko Alfi	Jl. Riam Kanan No.52, Blitar Kota	-8.08631	112.16316	8	f
+Bank Mandiri	Jalan Merdeka, Blitar	-8.09878	112.16665	8	a
+Ingkung Bakar Dan Lodho Bapak Sujoko	Jl. Candi Jawi No.7, Blitar	-8.08781	112.17650	8	f
+Kedai KOPI Abah	Jl Kedawung No.12, Blitar	-8.08544	112.16790	8	c
+InoVeye ( Cataract Center )	Jalan Merdeka 72, Blitar	-8.09883	112.16302	8	
+Pusat Layanan Autis Kota Blitar	Jalan Simpang Kapuas No.1, Blitar	-8.08768	112.16116	8	
+Kamu Suka Sablon	Jl. Semeru No.98, Blitar Kota	-8.09677	112.16245	8	
+Hastag Fruit Bar	Jalan Ciliwung, Blitar	-8.08552	112.16899	8	f
+Yayasan Yohanes Gabriel Sub Perwakilan Blitar	Jalan Diponegoro 34, Blitar	-8.09598	112.17517	8	
+Warung Mie Jawa Pak Jiran	Jalan Wilis, Blitar	-8.09778	112.16104	8	f
+Pondok Bendito	Jl. Ir. Soekarno, Blitar	-8.08899	112.17390	8	f
+SDN Kepanjen Kidul 2 , Blitar , Jawa Timur	Kacapiring, Blitar	-8.08819	112.16280	8	
+Dhizicorner	Merdeka streetfood, Jl. Merdeka No.165, Blitar	-8.09893	112.16197	8	f
+Warung Mamimu	Jl. Serayu No.01, Blitar	-8.08567	112.17031	8	f
+gendrux cell com	Jl. Dr. Moh. Hatta No.22, Blitar	-8.08948	112.17211	8	
+SD Negeri 03 Kauman	Jalan Barito Selatan 32, Blitar	-8.09402	112.16244	8	
+Penggir Pecinan	Kota Blitar	-8.09895	112.16309	8	p
+Husna Catering and Cake	NO. 19 Gg. 3, 66133, Jl. Prambanan, Blitar	-8.08816	112.17889	8	
+Kedai 56	Jl. Cakraningrat, Blitar	-8.08646	112.17153	8	f
+Aneka Cipta Rasa	Jl. Ir. Soekarno No.22, Blitar	-8.09303	112.17285	8	
+Wijaya Fotokopi & Digital Printing	Jl. Jenderal Sudirman No.33, Blitar	-8.09814	112.17171	8	
+SMK Islam 1 Blitar	Jl. Musi No.6, Blitar Kota	-8.09407	112.16214	8	
+Erlin Estetika International Institute	Jalan Anjasmoro 68, Blitar	-8.09482	112.16586	8	
+Dawuhan Kauman	Pondok Pesantren Putri Bustanul Mutaallimat, Blitar	-8.09371	112.16137	8	
+Dealer Suzuki blitar	Jalan Merdeka 67A, Blitar	-8.09917	112.16586	8	
+Ratna Kosmetik Blitar	Jl. Musi No.27A, Blitar	-8.09368	112.16058	8	
+Amanda Brownies Blitar	Jl. Dr. Moh. Hatta No.36, Blitar	-8.08934	112.17132	8	f
+Paket Robot Arduino	Seberang Bekas Kantor Dinas Pertanahan, Jalan Ahmad Yani, Jl, Blitar	-8.09919	112.17379	8	
+Oppo Store Blitar	Kepanjen Lor Kepanjenkidul, Blitar	-8.09929	112.17020	8	
+Chicken Noodle and Meatball Gemini	Jl. Merdeka No.13, Blitar	-8.09926	112.16821	8	f
+Galeri E-Banking Bank Bri	Jl. Ahmad Yani, Blitar	-8.09936	112.16907	8	a
+Sunday Morning	Jalan Dr Wahidin 118, Blitar	-8.09737	112.16879	8	c
+Rumah Nasi Goreng 99 Blitar	Jl. Lawu, Blitar	-8.09597	112.16308	8	f
+Sukardi buah	Jl. RA.Kartini No.31 No kios, Blitar	-8.09537	112.17033	8	f
+Masjid Ar-Rahman design Masjid Nabawi - Pintu Masuk Utama	Jl. Raung, Blitar	-8.09230	112.16773	8	m
+Bapperinda Kota Blitar	Jl. Merdeka No.105, Blitar	-8.09983	112.16438	8	
+Bank BRI Unit Kartini Blitar	Jl. RA.Kartini No.13, Blitar Kota	-8.09574	112.17117	8	a
+PSBI Zone	Jl. Ahmad Yani, Blitar	-8.09928	112.17069	8	
+Pesan Label Baju Online	0878-3886-5009 (Bu Puji) - Jl. Anjasmoro, Blitar	-8.09488	112.16364	8	
+Rahmat KOI Blitar	Jalan Sungai Hilir 1, Blitar Kota	-8.09254	112.16248	8	
+SMP Katolik Yohanes Gabriel	Jl. Diponegoro No.38, Blitar Kota	-8.09554	112.17567	8	
+Mars Donuts	Jalan Kali Brantas 8, Blitar	-8.09141	112.16591	8	
+Iponk Servis	Jl. Borobudur No.39, Blitar Kota	-8.08755	112.17839	8	
+Liea cookies	Jl. Ir. Soekarno No.22, Blitar	-8.09303	112.17289	8	f
+SMK Katolik Santo Yusup Blitar	Jl. Jenderal Sudirman No.35, Blitar	-8.09862	112.17177	8	
+moorookopi	Jl. Anjasmoro No.49, Blitar	-8.09500	112.16569	8	c
+YESI MPM MOTOR Blitar	Jalan S Supriadi 5, Blitar	-8.09545	112.17387	8	
+PT Oofydi Media Group	Jl. Lawu No.48, Blitar Kota	-8.09635	112.16309	8	
+Kantor Notaris & PPAT I Putu Adeks Putra Igmas	Jl. Dr. Wahidin No.32, Blitar	-8.09713	112.16916	8	
+Kebonrojo	Jalan Diponegoro 12, Blitar	-8.09661	112.17447	8	
+BOSS Boutique By Inara	Jl. Semeru No.83B, Blitar	-8.09705	112.16261	8	
+Chevan Pasyandra Fashion Shop	Jl. Dusun Besole, RT. 004 / RW. 004 Desa Darungan Kecamatan , Blitar	-8.09859	112.17007	8	
+POTRET Photo Studio	Jl. Merapi No.11, Blitar	-8.09545	112.16653	8	
+ADSA Outdoor Gear	Jalan Ahmad Yani 70, Blitar	-8.09951	112.17273	8	
+Ranting Baby Shop	Jl. Tengger No.20, Blitar	-8.09373	112.16671	8	
+Point Coffee	Jl. Merapi, Blitar	-8.09709	112.16353	8	c
+Temple de Panataran	Blitar	-8.09838	112.16219	8	
+Ruang Rapat Perdana Pemkab Blitar	Jl. S. Supriadi No.17, Blitar	-8.09444	112.17437	8	
+Command Center Diskominfotik Kota Blitar	Jalan Soekarno Hatta 3, Blitar	-8.09118	112.17220	8	
+Pabbsi Kota Blitar	Jalan Belawan, Blitar	-8.08653	112.16692	8	
+Mutiara Indah Perhiasan Lapis	Jl. Lawu No.31, Blitar	-8.09749	112.16281	8	
+Masjid Syuhada Haji	Jl. S. Supriadi No.18, Blitar	-8.09543	112.17381	8	m
+Yongkru Store	Jl. Dr. Wahidin No.88, Blitar	-8.09258	112.16939	8	
+Pak No Lapak	Kode Pos 66116, Jl. Cisadane No.50 RT 002/007, Blitar	-8.08763	112.16345	8	
+Happy Dental	Jl. Ahmad Yani, Blitar	-8.09918	112.16915	8	h
+Indomaret Hybrid Semeru	Jl. Merapi, Blitar	-8.09712	112.16351	8	s
+Makam Bung Karno, Blitar, Jawa Timur	Blitar	-8.09023	112.17184	8	
+Toko Buku Wira Agung	Jl. Cokroaminoto No.28, Blitar	-8.09808	112.17023	8	
+Es Buah Mba Lina	Jl. Kalibrantas, Blitar	-8.09130	112.16543	8	c
+R&R Coffee Cafe	Jl. Dr. Moh. Hatta, Blitar	-8.09013	112.17195	8	f
+Label Baju Blitar	0878-3886-5004 (Bu Okvi) - Jalan Merdeka, Blitar	-8.09953	112.16393	8	
+Dinas Pemberdayaan Perempuan, PA, PP dan KB Kota Blitar	Jalan Dr Soetomo 50, Blitar Kota	-8.09840	112.17881	8	
+Suzuki Indomobil	Jalan Merdeka 67, Blitar	-8.09917	112.16586	8	
+Niaga Keramik	Jl. Mastrip No.106a, Blitar	-8.09995	112.16118	8	
+Bata	JL.MERDEKA 55 BLITAR JL.MERDEKA 55	-8.09927	112.16650	8	
+Brownka	Jl. Anjasmoro No.68, Blitar Kota	-8.09489	112.16581	7	f
+Alvina Indah Motor CV	Jalan Jenderal A Yani 11, Blitar	-8.09946	112.17328	7	
+Alun Alun Blitar	jl merdeka, Blitar	-8.09808	112.16515	7	
+Apollo Super Store	Jl. Cokroaminoto, Blitar	-8.09821	112.17052	7	
+Super Eye Optic	Ruko Mtc, Jl. Ahmad Yani Blok -J, Blitar	-8.09920	112.16946	7	
+HDI Learning Center	Jl. S. Supriadi No.5, Blitar	-8.09556	112.17263	7	
+Pengkot Perbakin Blitar	Jalan Ciliwung 73, Blitar	-8.08752	112.16805	7	
+Pegadaian Blitar	Jl. Merdeka, Blitar	-8.09924	112.16650	7	
+Dallas Komputer	Jl. Merdeka No.8, Blitar Kota	-8.09911	112.16815	7	
+Toko Sumber Terang Electronics	Jl. Sultan Agung No.11, Blitar	-8.09793	112.17273	7	
+Omah Mbako Linting	Jl. Ir. Soekarno No.227, RT.01/RW.05, Blitar	-8.08233	112.17800	7	f
+HD Autocare Blitar	Jl. Dr. Wahidin No.2, Blitar Kota	-8.09808	112.16901	7	
+Politeknik Kesehatan Kemenkes Malang	Jalan Dr Soetomo 56, Blitar Kota	-8.09654	112.17929	7	
+Blitar Interior Galeri	Jl. Kelud No.30, Blitar	-8.09714	112.16766	7	
+Muscle Cafe 2	Kec, Jl. Jenderal Sudirman No.31, RT.06/RW.3, Blitar	-8.09814	112.17168	7	c
+Kantor Kementerian Agama Kabupaten Blitar	Jl. Ahmad Yani No.103, Blitar	-8.09981	112.17794	7	
+Jaya Trans Tour and Travel	Jl. Singasari No.9B, Blitar Kota	-8.08323	112.17809	7	
+Sate & Gule Kambing 29	Jl. Dr. Wahidin No.12, Blitar Kota	-8.09854	112.16897	7	f
+Kuning Toko	Jalan Merdeka 100, Blitar Kota	-8.09867	112.16187	7	
+Ramayana Resto	Jl. Merdeka, Blitar	-8.09914	112.16673	7	f
+Central Elektronik	Jl.Belawan No 2, Blitar	-8.08521	112.16690	7	
+Algorista Center	Jl. Moeradi Gg. 1 No.2, Blitar Kota	-8.09941	112.17372	7	
+travel umroh kampung coklat internasional KCI	Jalan Ahmad Yani 10, Blitar	-8.09943	112.16904	7	
+Cicadas Regency	Blitar	-8.08213	112.16665	7	
+Balaikota Koesoemo Wicitra	Jl. S. Supriadi No.18, Blitar	-8.09548	112.17437	7	
+TMP Blitar	JL. S. Supriadi, Blitar	-8.09379	112.17722	7	
+Yamaha Pendawa Motor	Jalan Mastrip 112, Blitar	-8.09986	112.16084	7	
+Kampus III Universitas Negeri Malang	Jalan Ir. Soekarno, Sentul, Blitar	-8.09539	112.17156	7	
+Mareno Futsal	BENDO, Blitar	-8.08800	112.16642	7	
+Jaya Abadi Elektronik & Laptop	Jl. Merdeka 16, Kepanjenkidul	-8.09915	112.16790	7	
+Ramayana	Jln. Merdeka No. 63, Blitar	-8.09895	112.16660	7	f
+at Mother Blue Bakery & Cafe	Jalan Dr. Wahidin 5, Kepanjen Lor, Kec. Kepanjenkidul, Kota 	-8.09880	112.16871	7	f
+Berkah Toko	Jalan Merdeka 209, Blitar	-8.09885	112.16657	7	
+Surya Djaja	Jalan Merdeka 54, Blitar	-8.09885	112.16425	7	f
+Toko Jaya	Jl. Merdeka No. 149, Blitar	-8.09897	112.16234	7	
+Toko RESTU	Jl Semeru no. 22, Blitar	-8.09677	112.16376	7	
+Al Kiswah Guest House	Jalan Kelud, Kecamatan Kepanjenkidul	-8.09693	112.16821	7	
+Laptop Blitar By Satria Laptop	Jl. Lawu No. 35C Kepanjen Kidul Blitar, Kecamatan Kepanjenkidul	-8.09717	112.16274	7	
+Dimsum Umayumcha	Jl Semeru no 16, Kecamatan Kepanjenkidul	-8.09757	112.16811	7	f
+Depot Sedap	Jl. DR. Wahidin, Blitar	-8.09841	112.16858	7	f
+Rumah Makan Es Mini 2	Jl. Dr. Wahidin No. 14A, Blitar	-8.09846	112.16903	7	f
+Kantor Notaris Nadya Kusuma Dewi, S.h., M.kn	Jl. Sultan Agung No. 33, Kecamatan Sananwetan	-8.09803	112.17410	7	
+Bang Cupang	Jalan Hos Cokroaminoto 22, Blitar	-8.09702	112.17083	7	
+Hotel Blitar indah	Jl. A Yani no.62, Blitar	-8.09641	112.17519	7	
+Farrel Yamaha Blitar	Jalan Dr Wahidin 35, Blitar	-8.09577	112.16898	7	
+Oishi street food	Jl Kelud, Blitar	-8.09564	112.16975	7	f
+Tiara Ayu Salon	Jl. Anjasmoro, Blitar	-8.09507	112.17060	7	
+CAP LAPAN KUDA	Jl Lawu 48, Kota Blitar	-8.09613	112.16305	7	f
+Stadion Gelora Supriyadi	Jl. Kelud, Blitar	-8.09331	112.16797	7	
+Pie Nanas Blitar	Jalan Sungai Hilir 1, Blitar	-8.09179	112.16253	7	f
+Perumahan Wisma Indah	Kepanjen Lor, Kepanjen Kidul, Blitar	-8.09221	112.16982	7	
+Muhammadiyah Boarding School	Jalan Ir Sukarno 71, Blitar	-8.09147	112.17323	7	
+Sans WM Hotel Blitar	Jalan Drs Muhammad Hatta 11, Blitar	-8.09020	112.17088	7	
+Warung Sayur Segar	Jl. Wr Supratman, Kecamatan Sananwetan	-8.09076	112.17950	7	f
+Arigo Steak & Ice Cream	Jl. Sudanco Supriadi 37, Blitar	-8.09276	112.17897	7	f
+Nakamura Holistic Therapy	Jl. Dr Sutomo 100, Blitar	-8.09330	112.17969	7	
+Hotel Santika Blitar	Kota Blitar, Bendogerit Sananwetan	-8.09393	112.17287	7	
+SMP Negeri 4 Blitar	Jl. Dr. Sutomo, Blitar	-8.09410	112.17953	7	
+Ayam Geprek Sai	Jl. Ir. Soekarno 144, Kecamatan Kepanjenkidul	-8.08643	112.17445	7	f
+Kedai Diponegoro	Jalan Diponegoro 3, Blitar	-8.09928	112.17439	7	f
+Waroeng Mbak Wiek	Jl. Wr. Supratman No. 62, Blitar	-8.09003	112.17616	7	f
+Dinas Pendapatan Kabupaten Blitar	JL. WR. SUPRATMAN NO.9, Blitar	-8.08932	112.17489	7	
+Warung Leko Blitar	Jl. Dr Wahidin 109, Kecamatan Kepanjenkidul	-8.08922	112.17068	7	f
+Want More Coffee & Eatery	Jl. Drs Moh Hatta, Blitar	-8.08935	112.17099	7	c
+Siomay dan Batagor Pitoe (7)	Jl. Ahmad Yani, Blitar	-8.09947	112.16956	7	f
+Apotek Sumber Waras	Jln Ahmad yani, Blitar	-8.08924	112.16952	7	h
+Nasi Goreng Mas Gembel	Jalan Ir Soekarno 72, Blitar	-8.08982	112.17368	7	f
+Dallas Computer	Jl.Merdeka 8, Blitar	-8.09982	112.17221	7	
+Perpustakaan Proklamator Bung Karno	Jl. Kalasan No. 1, Blitar	-8.08522	112.17577	7	
+Brocode Gentlemen's Barbershop	Jl. Dr Sutomo No. 10, Blitar	-8.09951	112.17855	7	
+Edubisnis Training Center	Bendo Rt 3 Rw 9, Blitar	-8.08164	112.16639	7	
+Slacker Barbershop	Jalan Ciliwung 103, Blitar	-8.08550	112.16898	7	
+Want More Bakery and Cafe	No.98 Jalan Dokter Muhammad Hatta, Kecamatan Kepanjenkidul	-8.08941	112.17095	7	f
+Mie Ayam Pak Sir	Jl. Diponegoro, Sananwetan	-8.09952	112.17468	7	f
+Kantor Notaris Dimas Yoviano, S.h., M.kn	jl. ahmad yani no.50, Kecamatan Sananwetan	-8.09999	112.17603	7	
+Kemenag	Kantor Kementerian agama, Blitar	-8.09994	112.17809	7	m
+Helena (Women's Bag)	Jln Veteran 99/97, Blitar	-8.08858	112.17796	7	
+PAUD Kedung Asri	Dewi sartika 39, Blitar	-8.08491	112.17553	7	
+SMAN 1 Blitar	Jl.Ahmad Yani 112, Blitar	-8.09982	112.17404	7	
+Pp. Nurul Ulum Kota Blitar	Jl. Ciliwung No. 56, Kecamatan Kepanjenkidul	-8.08868	112.16811	7	
+BRI Cabang Blitar Cs_0811342428	Jl Ahmad Yani No. 2, Blitar	-8.09971	112.16895	7	a
+Sate Kambing & Gule Ibu Hj. Amimah	Jl Dr Wahidin No 12, Blitar	-8.09877	112.16903	7	f
+Suzuki Umc Blitar	Jl. Merdeka No.66, Blitar	-8.09877	112.16394	7	
+Masjid Al-Huda	Jl. Ahmad Yani No.99, Blitar Kota	-8.09980	112.17767	7	m
+Kantor Kabupaten Blitar	Blitar	-8.09299	112.17854	7	
+Lapis Kukus Blitar - Mitra JL.Kartini	Jalan Kartini 4, Blitar	-8.09547	112.17184	7	
+Lapangan Tenis Agung Blitar	Jl. Insinyur Soekarno, Blitar	-8.09123	112.17293	7	
+Mclean Wash & Care	Jalan S Supriadi 5, Blitar	-8.09578	112.17274	7	
+Huis Van SPH 35	Parto Hardjono, Jl. Sudanco Hardjono, Blitar	-8.09491	112.17846	7	c
+Taman Pecut Kota Blitar	Jl. Merdeka, Blitar	-8.09926	112.16507	7	
+Pt.Dewa Elang Perkasa	Blitar	-8.09085	112.16592	7	
+Mebel Randu Agung	Jl. Kalibrantas No.62, Blitar	-8.09042	112.16204	7	
+Toko Permata Stationary	Jl. Kelud No.103, RT.03/RW.04, Blitar	-8.09418	112.16775	7	
+Cafe Melaway	Blitar	-8.08851	112.16498	7	c
+Kantor Kejaksaan Negeri Kab. Blitar	Jl. Ahmad Yani No.11, Blitar	-8.09893	112.16976	7	
+Bung Karno Library	Jl. Kalasan No.1, Blitar	-8.08581	112.17542	7	
+Taman Sentul, Blitar	Kampung PANCASILA, Sentul-Kota Blitar	-8.08850	112.17208	7	
+MI Misbahul Munir	Jalan Masjid 13, Blitar	-8.09802	112.16431	7	
+Bakso Rejeki Alon Alon	Jalan Semeru Kauman Kepanjenkidul Kepanjen Lor Kec. Kepanjen, Blitar	-8.09727	112.16477	7	f
+Kampus III Poltekkes Kemenkes Malang	Jalan Dr Sutomo 29, Blitar Kota	-8.09687	112.17920	7	
+Toko Matahari	Jl. Merdeka No.147, Blitar	-8.09891	112.16248	7	
+Salon Permata Hijau Blitar	Jalan Ciliwung 110, Blitar	-8.08458	112.16949	7	
+Blitar Optik	Jalan Merdeka 24, Blitar Kota	-8.09936	112.16612	7	
+Santana Syariah STEAK	Jalan Anjasmoro 37, Malang Kabupaten	-8.09518	112.16560	7	f
+Royal Palace Resto Pizza	Jalan Hos Cokroaminoto 5, Blitar	-8.09812	112.17114	7	f
+Rental Tenda Blitar	Blitar	-8.09601	112.16101	7	
+Perpus Nasional Bung Karno Blitar	Blitar	-8.08509	112.17575	7	
+Lamhong Motor	Jl. Semeru No.8 A, Blitar	-8.09767	112.16859	7	
+Dinny Salon	Jl. Wolter Monginsidi No.1a, Blitar Kota	-8.08844	112.17158	7	
+DPC PBB Kota Blitar	Jalan Cilincing 3, Blitar Kota	-8.08031	112.16559	7	
+PSC 119 Kabupaten Blitar	Jl. Semeru No.50, Blitar	-8.09714	112.16483	7	
+Argia Cyber	Jl. Dr. Moh. Hatta No.11, Blitar	-8.09101	112.17248	7	
+Dikaios Santo Yusuf Blitar	Blitar	-8.09351	112.17583	7	m
+Toko Warna Jaya	Jl. Merdeka No.27/19, Blitar	-8.09924	112.16776	7	
+SMA Al Muhafizhoh	Jl. Kalibrantas, Blitar	-8.09096	112.16322	7	
+Perpustakaan Pijar	Jalan Diponegoro 12, Blitar	-8.09665	112.17473	7	
+Gedung PABSI	Bendo Kepanjenkidul, Blitar	-8.08662	112.16719	7	
+REX Kiriman Express Blitar	Jalan Dr Wahidin 84, Blitar	-8.09639	112.16924	7	
+REX Kiriman Express Blitar	Jalan Dr Wahidin 84, Blitar	-8.09130	112.17028	7	
+Kebun Rakyat Blitar	Blitar	-8.09639	112.17444	7	
+Mandiri Utama Finance Blitar	Jalan Kelud 101, Blitar Kota	-8.09434	112.16770	7	a
+Wisata Kampung Afrika Blitar	Jl Sultan Ageng Tirtayasa,Kel.Tanggung, Kec. Kepanjen kidul, Blitar	-8.09787	112.17252	7	
+Dealer Suzuki Blitar	Blitar	-8.09413	112.16174	7	
+TK ABA 1blitar	Jalan Hos Cokroaminoto 1, Blitar	-8.09777	112.16994	7	
+Pasar Pusat Kuliner	Jl. A. Yani Blitar	-8.09996	112.17747	7	f
+RAJA WANGI Refill Parfume	Blitar	-8.09562	112.16891	7	
+Resto President	Blitar	-8.09069	112.16975	7	f
+Geprek Patria	Jl. Ahmad Yani No.63, Blitar Kota	-8.09967	112.17484	7	f
+GanZh Guitar Lab	Jalan Perumahan Mojoronto Indah 33, Kediri Kota	-8.09400	112.17088	7	c
+KM Retro Cafe	Jl. Ciliwung No.113, Blitar	-8.08472	112.16925	7	c
+Griya Fresh	Jalan Tidar 19, Blitar	-8.09765	112.16174	7	
+Sehati KOPI	Jl. Trisula Plandirejo, Blitar	-8.09898	112.16451	7	c
+Toko Palawija Bu Anik - Grosiran	Pasar Wage, Blitar	-8.09615	112.16113	7	
+JKI Bless Ministry	Jalan Sudanco Supriadi 41, Blitar	-8.09274	112.17912	7	
+Apotik Lawu	Jalan Lawu 10, Blitar Kota	-8.09623	112.16267	7	h
+Java Cafe Blitar	Jalan Kelud 93, Blitar	-8.09481	112.16766	7	c
+Kantor Pemerintah Kota Blitar	Jalan Masjid, Blitar	-8.09839	112.16425	7	
+Perumahan Wisma Indah Blitar (Home)	Kepanjen Lor, Kepanjen Kidul, Blitar	-8.09377	112.17151	7	
+Rumah Ibu 1953	Jl. Muradi No.31, Blitar	-8.09592	112.17681	7	c
+Toko hadijah pusat oleh oleh haji dan umroh	Jl. Willis No.19, Blitar Kota	-8.09723	112.16105	7	
+Warung Tahu Lontong Barat Stadion	Jl. Kelud No.127, Blitar	-8.09291	112.16770	7	f
+Malang Hotel School	Jalan Masjid 37, Blitar	-8.09690	112.16447	7	
+Bengkel Bangunan	Blitar	-8.09868	112.16199	7	s
+Pasar pon blitar	jl kartini, Blitar	-8.09511	112.17043	7	s
+Daharpecel	pasar ikan hias blitar kota	-8.09727	112.16890	7	f
+Jl Semeru Kauman Blitar	Jl Semeru, Blitar	-8.09671	112.16217	7	
+New Duta Bakery	Jl. Lawu No.39, Blitar	-8.09653	112.16290	7	f
+O10thic Social Place	Jalan Diponegoro 24, Blitar Kota	-8.09454	112.17590	7	c
+Museum Mbah Karno	Blitar	-8.09034	112.17148	7	
+Musholla At-Taubah	Jl. Semeru, Blitar	-8.09651	112.16116	7	m
+Vivace Cafe & Karaoke Blitar	RUKO TANJUNG INDAH BLOK A NO 8 B, JALAN TANJUNG NO 40, Blitar	-8.08756	112.16774	7	c
+Sumber Waras Medica	Jalan Seruni 3, Blitar Kota	-8.09953	112.16756	7	h
+Soto Ayam Kampung "FAUZI"	Jalan Dr Wahidin 38, Blitar	-8.09688	112.16850	7	f
+Parkiran PIPP	Jalan Dr Cipto, Blitar	-8.09035	112.17194	7	
+New trisna beauty salon	Jl. Dr. Wahidin No.4B, Blitar	-8.09895	112.16891	7	
+Pemkot Blitar	Jalan Merdeka Blitar	-8.09963	112.16425	7	
+Bonrojo Kota Blitar	Jalan Diponegoro 12, Blitar	-8.09661	112.17447	7	
+Pusat Informasi Agribisnis Ikan Hias	Blitar	-8.09203	112.16956	7	
+Warung Soto pak Tukimin	Jl. Kalibrantas No.49, Blitar Kota	-8.09126	112.16468	7	f
+Jl Trunojoyo Blitar	Blitar	-8.08539	112.17414	7	
+BPJS	Jalan Ir Sukarno 71, Blitar Kota	-8.08765	112.17409	7	
+Pinguin Accessories, Gifts, & Fancy	Jalan Dr Wahidin 25b, Blitar	-8.09640	112.16891	7	
+Famous Pizza & Gelato	Jalan Lawu D4, Blitar	-8.09619	112.16346	7	f
+Kursus Kecantikan Skincare	Jalan Anjasmoro 68, Blitar	-8.09482	112.16586	6	
+Tkn Pembina Kec. Kepanjenkidul	Blitar	-8.08546	112.16763	6	
+Tahu Lontong JO-JO	Jl. Ir. Soekarno No.80A, Blitar	-8.08952	112.17379	6	f
+aida beauty studio	Jalan Brau 5, Blitar	-8.08452	112.17921	6	
+Credo Indoelektra. PT	Jl. Masjid Utara No.52, Blitar	-8.09410	112.16491	6	
+Agen Kue Kacang Mbah Genit	Jl. Dr. Moh. Hatta No.4, Blitar	-8.08982	112.17328	6	f
+Ndan Koi Blitar	Jl. Kapuas, RT.02/RW.09, Blitar	-8.08921	112.16207	6	
+Pemadam Kabupaten Blitar	Blitar	-8.09413	112.16174	6	
+Nasi Goreng Djan Oke	Jl. soedarmo No.1, Blitar	-8.09987	112.17706	6	f
+Laboratorium Sumber Waras	Jl. Seruni No.17, Blitar Kota	-8.09959	112.16741	6	h
+Riverside Golf and Family Club	Jalan Ciliwung 22, Blitar	-8.09012	112.16837	6	
+Pondok Sambal	Jl. Kelud No.16, Blitar	-8.09825	112.16753	6	f
+Suzuki Jawa Timur	Jalan Merdeka 67A, Blitar Kota	-8.09924	112.16603	6	
+Toko Mulia Blitar	Jl. Semeru No.62, Blitar	-8.09700	112.16415	6	
+Metro	No Jl. RA.Kartini 10 I - J, Blitar	-8.09557	112.17017	6	
+Depot Moro Seneng Cepitan	Jl. Willis, Blitar	-8.09702	112.16125	6	f
+Mandala Multi Finance	Jl. Dr. Wahidin No.27, RT.006/RW.001, Blitar	-8.09456	112.16926	6	
+Kost Blitar	Pramuka 12, Blitar	-8.09601	112.17812	6	
+Sam Bistro	Jalan S Supriadi 23, Blitar Kota	-8.09316	112.17934	6	c
+LPI Al-Kindi DOKO	RT 04/ RW 01 Ds. Resapombo Kec. Doko, Blitar	-8.09830	112.16682	6	
+Nasgor Gerobak	Jl. Cakraningrat No.40-28, Blitar Kota	-8.08626	112.17149	6	f
+Rumah Ibu Japanese Street Food	Muradi 42, Blitar	-8.09652	112.17725	6	f
+Graha Kagawara Puri Perdana Hotel	Jalan Anjasmoro 78, Blitar Kota	-8.09344	112.16296	6	
+Hotel Santika Blitar	Jl. Ir. Soekarno, Bendogerit, Kec. Sananwetan, Kota Blitar, 	-8.08507	112.17545	6	
+Gedung Koesoema Wicitra	National Rte 3, Blitar	-8.09503	112.17408	6	
+RUMAH Minimalis Blitar City	Jalan Sambas No 4, Blitar	-8.09027	112.16329	6	
+Bank CIMB Niaga	Jalan Mawar 30, Blitar	-8.09859	112.16708	6	a
+Sidodadi	Jalan Anjasmoro 23, Blitar	-8.09519	112.16804	6	
+Masjid Ar-Rohmah	Jl. Ahmad Yani No.61, Blitar	-8.09957	112.17468	6	m
+Micro Minishop	Jalan R A Kartini 3, Blitar Kota	-8.09527	112.16927	6	s
+Mayangkara News	Jalan Ciliwung 32, Blitar Kota	-8.08594	112.16882	6	
+Tambak rejo.ngadri.Blitar	Desa Ngadri,kec.Binangun,Blitar\njalan GARUDA	-8.09784	112.16085	6	
+B-Koi Mart	Jl. Sungai Hilir timur No.1, Blitar	-8.09260	112.16248	6	
+Gallery Smartfren Blitar	Jl. Lawu No.37-47, Blitar	-8.09647	112.16299	6	
+Grazia Cake Decoration	Jalan Jenderal Sudirman 19, Blitar	-8.09756	112.17178	6	f
+Kansa Lesehan	Jalan Dr. M. Hatta, Blitar	-8.08946	112.17116	6	f
+SMP Negeri 1 Blitar	Jl. Ahmad Yani No.8, Blitar	-8.09949	112.17034	6	
+Label Baju Blitar	CALL/WA 0858-5009-3543 Jln. Lawu Kel. Kauman Kec. Kepanjen K, Blitar	-8.09677	112.16296	6	
+GPI Bukit Hermon Blitar	Borobudur 23, Blitar	-8.08497	112.17873	6	
+Kantor Kelurahan Sentul	Jalan Ir Sukarno 226, Blitar	-8.09057	112.17233	6	
+Aura Cake N Cathering	Jalan Sungai Hilir 5, Blitar	-8.09361	112.16039	6	
+kodi_kopi	Blitar	-8.09808	112.16972	6	c
+Padang Golf Mayangkara	Jl. Ciliwung, Blitar	-8.09070	112.16747	6	
+LEO BOYS aquatic	Blitar	-8.09968	112.17227	6	
+Nahdatul Ulama	Jl. Masjid No.24, Blitar Kota	-8.09501	112.16486	6	
+Moki Moki Chicken	Jl. Dewi Sartika 9, Blitar Kota	-8.08686	112.17306	6	f
+Padang Golf Mayangkara	Jl. Ciliwung, Blitar	-8.09312	112.17046	6	
+Badan Kesatuan Bangsa dan Politik Kota Blitar	Blitar	-8.09897	112.16454	6	
+Hari Hari Store	Jl. Semeru No.2, Blitar	-8.09761	112.16879	6	
+AmtFotografi	Jalan Ir Sukarno 226, Blitar Kota	-8.09057	112.17233	6	
+Alexsa laundry	Jalan Barito 12, Blitar Kota	-8.09300	112.16147	6	
+Samira Travel Blitar	Jalan Abimanyu 25, Blitar	-8.09602	112.17206	6	
+Oruka Cloth	Jalan Ismoyo B/22, Blitar Kota	-8.09214	112.17071	6	
+Oruka Cloth	Jalan Ismoyo B/22, Blitar Kota	-8.09233	112.17032	6	
+Kopiinsaja2	Jalan R A Kartini 1, Blitar Kota	-8.09529	112.16928	6	f
+Warung Mbah Be	Blitar	-8.09879	112.17332	6	f
+StreetCoffee Alun Alun Blitar Custography	Merdeka 143, Blitar	-8.09900	112.16264	6	c
+SMP Negeri 3 Blitar	Jalan Sudanco Supriadi 30, Blitar	-8.09379	112.17727	6	
+Koffie time cafe resto	Jalan R A Kartini 1, Blitar Kota	-8.09791	112.17160	6	c
+Pt. Credo Indoelektra	Jalan Masjid 37a, Blitar	-8.09675	112.16422	6	
+Sanjaya Spool Speaker	Kasan Subari, Blitar	-8.08560	112.16348	6	
+Koi Blitar Raya	Dewi Sartika 28, Blitar Kota	-8.08758	112.17216	6	f
+Soto Ayam Sor Seri	Jl. Kelud, RT.1/RW.3, Blitar	-8.09753	112.16762	6	f
+Gedung Serbaguna Pemkab Blitar	Bendogerit Sananwetan, Blitar	-8.09342	112.17442	6	
+Aman Keramik Blitar	Jalan Ternate 5, Blitar Kota	-8.09948	112.16277	6	s
+Subur	Jl. Merdeka No.181, Blitar	-8.09883	112.16151	6	
+Warung Totokan Bu Sidik	Jalan Wilis, Blitar	-8.09717	112.16132	6	f
+Rumah Sakit Bersalin Sitti Khodijah	Jalan Masjid 24, Blitar Kota	-8.09561	112.16458	6	h
+BUKET BUNGA Blitar	Jl Sumantri Brojonegoro, Blitar	-8.08505	112.17408	6	
+Teras Cafe	Jl. Cisadane No.11, Blitar	-8.08918	112.16660	6	c
+Santya SPA n YOGA	Wisma Indah, Perum Jl. Larasati No.F36, Blitar	-8.09265	112.17177	6	
+Kampung Tualang	Jalan Semeru 100, Blitar	-8.09669	112.16232	6	c
+Om Rama Yamaha Blitar	Jalan Dr Wahidin 35, Blitar	-8.09577	112.16898	6	
+Rengginang Udang Cassava MURNI	Jalan Ahmad Yani 57, Blitar	-8.09954	112.17406	6	f
+Dinas Budaya dan Pariwisata Kota Blitar	Jl. Ir. Soekarno, Blitar	-8.09305	112.17267	6	
+Rumah Undangan	jl. kalibrantas, Blitar	-8.09202	112.16678	6	
+Call Center 112 Kota Blitar	Jalan Drs Muhammad Hatta 7, Blitar	-8.09191	112.17201	6	
+Fahmi Koi center	Jalan Sungai Hilir 1, Blitar	-8.09253	112.16242	6	
+Mendakilari Adventure	Jl Bogenvil 28 Sanan Dayu RT 03 RW 03 Nglegok Blitar	-8.08052	112.17097	6	
+Kantor Koni Kota Blitar	Jalan Cokroaminoto 32, Blitar	-8.09837	112.17101	6	
+Rumah Dinas Walikota Blitar	Jl. S. Supriadi, Blitar	-8.09516	112.17462	6	
+Bank Sampah Jasmine	Jl. Dewi Sartika No.15, Blitar	-8.08642	112.17315	6	a
+Aqiqah Kepanjenkidul Blitar	desa bendo kecamatan kepanjenkidul kota blitar, Blitar Kota	-8.09110	112.16277	6	
+Nasi Pecel Mbak Ndari	Jl. DR. Sutomo No.14, Blitar	-8.09940	112.17849	6	f
+SABDA Photography	SABDA PROJECT [Photography & Makeup Studio]\n0896-5319-2777\, Blitar	-8.09897	112.16454	6	
+Sate ayam dan kambing bang ali tanggung	Blitar	-8.08495	112.16647	6	f
+Pendopo Bupati Blitar	Blitar	-8.09568	112.16620	6	
+Gamada cafe	jalan jeruk no 25 dsn Tegalrejo RT 05 RW 02 semen Gandusari, Blitar	-8.09897	112.16451	6	
+Pimda 65 Tapak Suci Blitar Raya	Jalan Hos Cokroaminoto 3, Blitar	-8.09783	112.17010	6	
+Kantor Kelurahan Kepanjenlor	Jl. Dr. Wahidin No.84-80, Blitar	-8.09391	112.16952	6	
+lesehan kanza	Jl. Dr. Moh. Hatta No.98, Blitar	-8.08890	112.17015	6	f
+PPID Kab. Blitar	Jalan Sudanco Supriadi 17, Blitar	-8.09444	112.17435	6	
+Islamic Boarding School Nurul Ulum	Jl. Ciliwung No.56, Blitar Kota	-8.08862	112.16778	6	
+Kantor Lingkungan Hidup Kabupaten Blitar	Jalan Sultan Agung 66, Blitar Kota	-8.09829	112.17558	6	
+Arafah Tour & Travel	Jl. Semeru No.81 A, Blitar Kota	-8.09690	112.16267	6	
+Tam Tree Blitar	Jl. Borobudur No.60, Blitar	-8.08586	112.17870	6	c
+Dallas Computer Blitar	Blitar	-8.09413	112.16174	6	
+Aura Cake N Cathering	Jalan Sungai Hilir 5, Blitar	-8.08929	112.16232	6	
+Koi Center Blitar	Jl. Sultan Agung No.05, Blitar	-8.09781	112.17229	6	
+Kantor Satpol PP Kabupaten Blitar	Jl. Semeru No.40, Blitar	-8.09714	112.16532	6	
+Fresh Resto and Boutique	Jalan Dr Wahidin 69, Blitar	-8.09438	112.16895	6	f
+Warung Mbok Bari 2	Jalan Dr. Wahidin, Blitar	-8.08677	112.17151	6	f
+Warung Gantung	Jl. Musi No.2 RT02, RW.07, Blitar	-8.09409	112.16245	6	c
+Tata Usaha SMK Indonesia Putera	Jl. Seruni No.3, Blitar	-8.09954	112.16745	6	
+Bakso Royal	Jl. Kalibrantas No.32, Blitar	-8.09077	112.16322	6	f
+Blitar KOTA Patria	Jalan Trisula 2, Blitar	-8.09897	112.16505	6	c
+Casanova Toko	Jl. Merdeka, Blitar	-8.09878	112.16642	6	
+Kantor Kecamatan Kepanjen Kidul	Bendo Kepanjenkidul, Blitar	-8.08934	112.16756	6	
+Astono Pasarean Karang Mulyo, Yayasan Mardi Mulyo, Kota Blitar	Jl. Kalasan, Blitar	-8.08566	112.17618	6	
+Monumen PETA	Jalan Sudanco Supriyadi Bendogerit Kec. Sananwetan, Blitar	-8.09401	112.17707	6	
+Bakso Lestari Jaya	Jl. Dr. Wahidin No.45, Blitar	-8.09570	112.16903	6	f
+Omah Ketan 2	Jalan Cokroaminoto, Kepanjen Lor, Blitar	-8.09813	112.17120	6	c
+Bea Cukai Blitar	Jalan Sudanco Supriadi 60, Blitar	-8.09331	112.17788	6	
+Masjid Baitul Hakim	Blitar	-8.08368	112.16895	6	m
+slulop BandaraPlant	Jl. Kalibrantas No.27, Blitar	-8.09216	112.16687	6	
+Nasi Pecel Mbok Bari	Jalan Dr. Wahidin, Blitar	-8.08678	112.17146	6	f
+souvenirmurah.blitar	Jalan Dr Sutomo 13, Blitar	-8.09742	112.17809	6	
+Azimuth Outdoor	Ruko Semeru, Jl. Semeru No.16, Blitar	-8.09753	112.16730	6	
+Toko Emas Kencana	Jl. Merdeka No.94, Blitar	-8.09885	112.16315	5	
+The Post Institute	Muradi 4, Blitar	-8.09830	112.17690	5	
+Kantor Direktorat 33	Jl. Kapuas No.1, Blitar	-8.08979	112.16090	5	
+Paloma house	Jalan Ir Soekarno 36, Blitar	-8.09233	112.17319	5	c
+PT PLN UPJ Blitar	Jl. Ahmad Yani No.23, Blitar	-8.09950	112.17166	5	
+Vaporious Vapestore & Lounge	Jalan Anjasmoro, Blitar	-8.09502	112.16708	5	
+Masjid Depag	Blitar	-8.09990	112.17780	5	m
+BTN Wisma Indah	Jl. Ir. Soekarno, Blitar	-8.09262	112.17278	5	
+Toko Jaya Abadi	Jalan Merdeka Barat Kecamatan No.16, Blitar	-8.09913	112.16795	5	
+Polkesma	Blitar	-8.09697	112.17895	5	
+Famous Pizza Blitar	Jl. Anjasmara no 17 Kepanjen lor, kec. Kepanjen kidul, Blitar	-8.09777	112.16435	5	f
+Lakpesdam Blitar	Blitar	-8.09530	112.16490	5	
+Lapangan Tenis Kebon Rojo	Jl. Kb. Rojo, Blitar	-8.09702	112.17386	5	
+Apotek Puji Sentosa	Jl. Semeru No.104, Blitar	-8.09671	112.16214	5	h
+Gudeg Yogya Mbok Nok	Jl. Seruni No.7, Blitar	-8.09953	112.16743	5	f
+Pareha Komputer	Depan SMASA, Blitar	-8.08913	112.17023	5	
+Bengkel Dinamo ANUGRAH	Jl. Cimalaya No.37, RT.4/RW.9, Blitar	-8.08163	112.16674	5	
+AAN Production Blitar	Jl. Dr. Moh. Hatta, Blitar	-8.08948	112.17202	5	
+Shafira Laundry Blitar	Jalan Dr Sutomo 100, Blitar	-8.09886	112.17876	5	
+Bale Karisa Resto	Jalan Merapi 12, Blitar	-8.09631	112.16661	5	f
+Toko Ilham	Jl. Merdeka No.159, Blitar	-8.09892	112.16214	5	
+Hattori	Blitar	-8.09055	112.17353	5	f
+Angkringan 27	Jl. Merdeka No.03, Blitar Kota	-8.09887	112.16051	5	f
+Raja Unik Blitar	Jalan Merdeka 32, Blitar	-8.09906	112.16727	5	
+Makam Sukarno Proklamator RI	Blitar	-8.08778	112.17525	5	
+Mobil Blitar Raya	Dewi Sartika 12, Blitar Kota	-8.08778	112.17294	5	
+Wisma Moeradi	Jalan Merdeka, Blitar	-8.09909	112.16860	5	
+Vihara Bodhigiri (Panti Semedi Balerejo)	Jalan Ir Soekarno, Blitar	-8.09132	112.17300	5	
+Kedai loka	Jalan Lawu 18, Blitar	-8.09750	112.16290	5	c
+Amanda Baby Shop	Jl. Merdeka No.75, Blitar Kota	-8.09925	112.16605	5	
+Bee Pie & More	Jl. Sungai Hulu Timur No.03, Blitar Kota	-8.09179	112.16253	5	f
+Bakso 2000	Trunojoyo, Blitar	-8.08501	112.17397	5	f
+Maulana abadi koi	jl pakubuwono, Blitar	-8.08495	112.16647	5	
+Eagle National Academy	Jl. Masjid, Blitar	-8.09563	112.16485	5	
+Mushola Perum Dimoro Asri	Kapuas, Blitar	-8.08864	112.16001	5	
+Bank Pohon Blitar	Blitar	-8.09700	112.16286	5	
+Warung Mbak Santi Blitar	Dr Cipto 58, Blitar Kota	-8.08993	112.17056	5	f
+Masjid Hasanudin	Blitar	-8.09099	112.17801	5	m
+Polsek Sananwetan	Blitar	-8.09897	112.16454	5	
+MUI Kota Blitar	Jalan Kenanga 1, Blitar	-8.09994	112.16479	5	
+SMP Muhammadiyah 2	Jalan Ir Sukarno 71, Blitar	-8.09478	112.17286	5	
+MASE Listrik	Jl. Masjid Utara No.59, Blitar	-8.09414	112.16492	5	
+Banjarjo Doko	Jln Protokol Banjarjo, Blitar	-8.09904	112.16341	5	
+SDN Bendo 2 Kota Blitar	Jl. Cimedang No 10 Bendo Kepanjenkidul, Blitar	-8.08148	112.16566	5	
+Pusaka blitar bungkarno	Blitar	-8.09970	112.16390	5	s
+Suzuki trada blitar	Jalan Merdeka 67A, Blitar	-8.09873	112.16557	5	
+Shafira Laundry	Jl. Borobudur No.89, Blitar Kota	-8.08476	112.17877	5	
+Endless Rumah Undangan	Jl. Ciliwung No.129, Blitar	-8.08377	112.16964	5	
+Restu	Jl. Anjasmoro No.45, Blitar Kota	-8.09500	112.16582	5	
+Bale Karisa Restaurant	Jl. Merapi No.12, Blitar	-8.09630	112.16638	5	f
+Fahri Suzuki Trada Jatim	Jalan Merdeka 67A, Blitar	-8.09873	112.16557	5	
+Angkringan KOPI KOEH	Jl. Semeru No.02, Blitar	-8.09770	112.16875	5	c
+Angkringan Nasi Kendil	Jalan Dr Wahidin 75, Blitar	-8.09640	112.16891	5	f
+Honda Promo Blitar	Jalan S Supriadi 5, Blitar Kota	-8.09545	112.17387	5	
+Bakso Kikil dan Urat Kenanga	Jl. Kenanga selatan, Blitar	-8.09993	112.16486	5	f
+Garage87 Cafe	Jalan Kali Brantas 87, Blitar	-8.09054	112.16193	5	c
+Warkop	Jl. Dr. Wahidin No.68, Blitar	-8.09443	112.16783	5	c
+Soto Ayam Lamongan	Jl. Veteran, Blitar	-8.09968	112.16869	5	f
+CK Bandana	Jalan Semeru 100, Blitar	-8.09752	112.16734	5	
+SMP Negeri 4 Kota Ternate	Jalan Doktor Sutomo 97, Blitar	-8.09493	112.17894	5	
+L. Hakim Suzuki	Jalan Merdeka 67A, Blitar	-8.09944	112.16618	5	
+Satgas Pemeliharaan Jalan Kota Blitar	Jalan A. Yani 23, Blitar	-8.09943	112.17259	5	
+Supriadi Koi Center	Jalan Bakung 3, Blitar	-8.09974	112.16473	5	
+DO Noodles	JlL, Jl. Ciherang No.4, Blitar	-8.08286	112.16845	5	f
+Masjid LDII	Jalan Brau, Blitar	-8.08778	112.17517	5	m
+Hangtag Baju Bagus di Blitar	0823-3651-2700 (Bu Okvi) Jl. Musi Kec. Sukorejo Kota Blitar 	-8.09381	112.16293	5	
+Yu Jem Cafe	Jl. A. Yani Blitar	-8.09955	112.17102	5	c
+Susu Racik Mbok Ndewor Reborn	Jalan Wilis 20, Blitar Kota	-8.09722	112.16129	5	f
+Pusat Studi Maqashid Al-Qur'an	Jalan Masjid 22, Blitar Kota	-8.09501	112.16496	5	
+Wiring Kuning 2	Jl. Wr. Supratman No.96, Blitar	-8.09031	112.17760	5	f
+ABNA CCTV	Jalan Ciliwung 32, Blitar	-8.09050	112.16710	5	
+Yunita Mainan2 Cabang Mojokerto	YUNITA MAINAN 3 CABANG BLITAR WIDURI 0822-3468-4166 https://	-8.09897	112.16451	5	
+Wahyu Ari Yamaha	Jalan Dr Wahidin 35, Blitar	-8.09621	112.16901	5	
+Ocikopi Express Blitar	Muradi 5, Blitar	-8.09623	112.17670	5	c
+Cuci Gudang	Jl. Semeru No.9, Blitar	-8.09783	112.16835	5	
+Breakthrough Generation	Jalan Ciliwung 56, Blitar	-8.08668	112.16863	5	
+MTs Maarif NU Kota Blitar	Jl. Ciliwung No.56, Blitar Kota	-8.08863	112.16790	5	
+Apotek Keluarga Blitar	Jalan Cilincing 1, Blitar	-8.08004	112.16708	5	h
+Khan Handicraft Blitar	Jalan Antasari 45, Blitar	-8.08030	112.17770	5	
+Moki Moki Group	Jl. Dewi Sartika No.18, Blitar	-8.08780	112.17255	5	
+Blitar City Square	Blitar	-8.09897	112.16453	5	
+Budaya Ngopi	Jl. Ahmad Yani No.11, Blitar	-8.09925	112.17032	5	c
+Jual Ban Bekas Kondisi Msh Baik Dan Tubless	Borobudur 69, Blitar Kota	-8.08565	112.17857	5	
+Radio Mayangkara FM	Jl. Ciliwung No.32a, Blitar	-8.09033	112.16726	5	
+Tas Souvenir Blitar	Jl. Sambas, Blitar	-8.08973	112.16260	5	
+Terminal Blitar	Rembang, Sananwetan, Rembang, Blitar	-8.09932	112.17448	5	
+Depot Sederhana	Jl. Dr. Wahidin No.17, Blitar	-8.09801	112.16888	5	f
+Rumah Sakit Daerah Mardi Waluyo	Jalan Dr Soetomo 29, Blitar	-8.09625	112.17901	5	h
+English Laboratory Centre	Prambanan 17, Blitar Kota	-8.09012	112.17966	5	
+Mutiara Indah	Jalan Lawu 31, Blitar Kota	-8.09751	112.16277	5	
+Atakom Store	Jl. Ciliwung No.50, Blitar	-8.08876	112.16771	5	
+Zila Elektronik	Blitar	-8.09813	112.17019	5	
+Home Inggil	Jalan Kali Brantas 55, Blitar	-8.09129	112.16438	5	
+Toko Al Choir	Jl. Ir. Soekarno No.84, Blitar Kota	-8.08922	112.17381	5	
+Griya Arafah butik n taylor	Jalan Semeru 69, Blitar	-8.09703	112.16322	5	
+Navida MPM Blitar	Jalan S Supriadi 5, Blitar Kota	-8.09545	112.17387	5	
+Stmi blok praktek	Jl. Kalilahar, Blitar	-8.09360	112.16295	5	
+0856-4863-2193 Jasa Sewa Proyektor & Laptop Wonotirto Kepanjenkidul	Jatinom Kanogoro, Blitar	-8.09897	112.16454	5	
+HMP PGSD UNU Blitar	Jalan Masjid 22, Blitar	-8.09518	112.16492	5	
+ATM Bank Danamon Blitar Merdeka	Jl. Merdeka No.28 Kav. 4-5, Blitar	-8.09903	112.16727	5	a
+Warung Baarikle Soto Sulung	Jl. Ahmad Yani No.67, Blitar	-8.09970	112.17509	5	f
+Gereja Pantekosta di Indonesia Narwastu	Jl Dr Soetomo, Blitar	-8.09625	112.17912	5	m
+Erglossy Skincare	Jl. Anjasmoro No.68 A, Blitar Kota	-8.09483	112.16581	5	
+LK3 Kab Blitar	Jalan A. Yani 35, Blitar	-8.09984	112.17493	5	
+Imanda Beautycare	Jl. S. Supriadi No.31, Blitar	-8.09298	112.17862	5	
+Wa 0857.1899.3717, Bebek Ungkep Surabaya Yuk Sri Indonesia	Jalan Ciliwung 123, Blitar Kota	-8.08297	112.16877	5	f
+C'bezt Friedchicken Blitar	Jalan Ahmad Yani 39, Blitar	-8.09952	112.17342	5	f
+PIAUD UNU Blitar	Jalan Masjid 22, Blitar Kota	-8.09501	112.16496	5	
+deDureno Sentul	Jl. Ir. Soekarno No.267, Blitar	-8.08073	112.17984	5	c
+Bshop Ponsel	Dewi Sartika 18, Blitar	-8.08774	112.17258	5	
+Bakso Gemini 2	Jl. Anjasmoro No.44-34, Blitar	-8.09518	112.16742	5	f
+Masjid Jami Darussalam	Jl. Wr. Supratman No.21, Blitar Kota	-8.08965	112.17557	5	m
+Sultan Sanse	Blitar	-8.09897	112.16454	5	
+Gedok	jalan kasan sobari, Blitar	-8.08552	112.16353	5	
+Duatuju Production	Jl. Arjuna No.47, RT.004/RW.004, Blitar	-8.09295	112.16568	5	
+Pusat Informasi Pariwisata Dan Perdagangan Kota Blitar	Jalan Dr. Cipto, Blitar	-8.08497	112.17596	5	
+HavanaKopi	Blitar	-8.09985	112.17655	5	c
+Warung Bu Rini	Jl. Jenderal Sudirman, Blitar	-8.09760	112.17177	5	f
+Perumahan Green Family Ciliwung Blok D No 4	Jl. Ciliwung No.4, Blitar	-8.08854	112.16902	5	
+Yamaha Alvina Indah Motor	A Jl. Ahmad Yani No.11, Blitar	-8.09924	112.17033	5	
+Bogor Shoes	Jl. Semeru No.60, Blitar	-8.09707	112.16423	5	
+Madutv Blitar	Jl Ciliwung,Perum Green Family blok B 23, Blitar	-8.08848	112.16914	5	
+Bakso medan	Jalan Merdeka 108, Blitar	-8.09875	112.16254	5	
+Jokher Buket	Sultan Agung 77, Blitar Kota	-8.09869	112.17786	5	
+PT Adikarya Sejahtera Lestari Perkasa	Blok A10 perumahan Green Family, Jl. Ciliwung, Blitar Kota	-8.08724	112.16927	5	
+Panti Asuhan Muhammadiyah Putra	Jl. Ir. Soekarno No.44, Blitar	-8.09153	112.17325	5	
+3 TJ Coffee dan Ice Cream	Jalan Ir Soekarno 72, Blitar	-8.08986	112.17371	5	c
+Kebon Rojo UD	Jalan Diponegoro 19, Blitar	-8.09666	112.17545	5	f
+Soto Ayam Kampung Pak Wachid	National Rte 3 No.27-31, Blitar	-8.09297	112.17863	5	f
+Toko Nikimura	Jl. Semeru No.54, Blitar	-8.09709	112.16443	5	
+Dr. I Wayan Rupana	Jl. Lawu No.78, Blitar Kota	-8.09514	112.16317	5	
+Griya Krengsengan Bu Ettik	Jl. Sumantri Brojonegoro No.32, Blitar	-8.08597	112.17281	5	f
+Griya Batik Anyelir	Jl. Merdeka No.152, Blitar Kota	-8.09863	112.16141	5	
+Jl. Griya Kalimas Indah B/5 Pakunden, Sukorejo	Jl. Griya Kalimas Indah B/5 Pakunden, Sukorejo, Blitar	-8.08866	112.16755	5	
+Nasi Pecel Zarimah	Jl. Ahmad Yani, Blitar	-8.09987	112.17613	5	f
+Kedai Ungu	Jl. Dr. Ismail No.23, Blitar	-8.09726	112.17371	5	c
+Admin Jaya Konstruksi YJS	Jalan Semeru 37, Blitar	-8.09767	112.16721	5	
+SMK Taman Siswa	Jalan Raya Ahmad Yani 44, Blitar	-8.09936	112.17325	5	
+Istana Jilbab Alfain	Jl. Lawu No.25, Blitar	-8.09769	112.16277	4	
+SPBU kebonrojo	Bendogerit Sananwetan, Blitar	-8.09474	112.17542	4	g
+Bakso Kikil & Urat	Jl. Seruni, Blitar	-8.09972	112.16739	4	f
+Angkringan Semar Blitar	Jl. Anjasmoro No.39, Blitar	-8.09507	112.16624	4	c
+Purnama Salon	Jalan Merdeka 166, Blitar	-8.09854	112.16016	4	
+Cafe Zii	Jl. Cokroaminoto No.14, Blitar	-8.09797	112.17078	4	c
+Sewa Alat Kesehatan Blitar	Jalan Serayu 38, Blitar	-8.08477	112.16811	4	
+Gereja Sidang Jemaat Kristus	Jl. Lawu No.7, Blitar	-8.09828	112.16268	4	m
+SD Negeri 01 Kepanjen Lor	Jalan Masjid 2, Blitar Kota	-8.09681	112.16381	4	
+Bakso Kota Cak Man	Blitar Square lt. 3	-8.09835	112.16650	4	f
+Dealer Motor Blitar	Blitar, Indonesia	-8.09897	112.16454	4	
+Taman Kanak-Kanak Maria Fatima Garum	Jl. Merdeka No.105, Blitar	-8.09911	112.16403	4	
+Pinjaman Dana 1 hr langsung cair	Jalan Dr Wahidin 70, Blitar	-8.09641	112.16893	4	
+AHMAD Futsal Center	Jl. Kelud, Blitar	-8.09716	112.16750	4	
+Masjid Baitun Nuur	Blitar	-8.08707	112.17564	4	m
+SPBU Pertamina	Sentul Kepanjenkidul, Blitar	-8.09083	112.17039	4	g
+Koperasi Koi Indonesia	Jl. Sungai Hilir No.2, Blitar	-8.09239	112.16252	4	
+Bank Sampah SEGAR	Jl. Candi Jago, Blitar	-8.08688	112.17530	4	a
+Warung Mie TKP	Jl. Anjasmoro No.90, Blitar Kota	-8.09469	112.16451	4	f
+Inspektorat Daerah Kabupaten Blitar	Jl. S. Supriadi No.17, Blitar	-8.09425	112.17474	4	
+Soto Madura cak Saini	Jl. Semeru No.79, RT.03/RW.4, Blitar	-8.09697	112.16277	4	f
+Warung Mie Pangsit	Blitar	-8.09957	112.17450	4	f
+Lembaga Pendidikan Primagama	Jalan Sodanco Supriyadi 49, Blitar	-8.09239	112.17854	4	
+LPQ Pusat Thoriqoty	Jl. Sungai Hulu Timur No.15, Blitar	-8.09206	112.16324	4	
+Es Buah Tercyduk	Jl. Cokroaminoto Gg. I, Blitar	-8.09792	112.16966	4	f
+WOM finance	Jl. Ahmad Yani No.39, RT.003/RW.008, Blitar	-8.09953	112.17347	4	
+Adjie Salon	Jalan A. Yani 35, Blitar	-8.09844	112.17705	4	
+Lapangan Sepak Bola Surya Muda	Blitar	-8.08583	112.16680	4	
+Kspps Bmt Peta	Jl. Kelud No.65 04, RW.03, Blitar	-8.09652	112.16757	4	a
+Ganesha Operation	Jalan Ahmad Yani 22, Blitar	-8.09777	112.17245	4	
+Praktek Dokter Lulus Prasetyo Hadi	Jl. Kalibrantas No.67, Blitar	-8.09102	112.16385	4	h
+Bank Jatim PT	Jalan WR. Supratman 9, Blitar	-8.09037	112.17792	4	a
+Candi Sawentar	Jalan Sawentar, Blitar	-8.09905	112.16171	4	
+Cafeku	Jl. Ciliwung No.64, Blitar Kota	-8.08756	112.16830	4	c
+LBB Pusat Edukasi dan Konsultasi Dieng	Jl. Dieng Gg. 1 No.4, Blitar	-8.08713	112.17509	4	
+SimpleFit	Jalan Cicadas 25, Blitar	-8.08183	112.16667	4	
+Brau Photography	Jl. Brau Gg. 6 No.4, Blitar	-8.08378	112.17986	4	
+Gereja Masehi Advent Hari Ketujuh	Jalan Doktor Cipto 44, Blitar	-8.09046	112.16282	4	m
+SPBU Dr. Wahidin	Jalan Dr. Wahidin, Blitar	-8.09434	112.16678	4	g
+Susu Idola	Jl. Ir. Soekarno, Blitar	-8.08658	112.17451	4	f
+PGSD Blitar	Jalan Ir.Soekarno, Blitar	-8.09515	112.17179	4	
+Kantor Nu Blitar	Jl. Masjid No.22, Blitar Kota	-8.09506	112.16492	4	
+Warkop Kirana	Jl. Mastrip No.106A, Blitar	-8.09992	112.16120	4	c
+Bakso Gangsar	Jl. S. Supriadi, Blitar	-8.09517	112.17345	4	f
+TK Jaya Elektronik	Jl. Ir. Soekarno No.120, Blitar Kota	-8.08760	112.17422	4	
+Sate Dan Gule Kambling Wilis	Jl. Willis No.24, Blitar	-8.09708	112.16122	4	f
+Nikeisha Womencare	Perum Wisma Indah Jalan Permadi Timur Blok F No. 2, Blitar	-8.09320	112.16954	4	h
+TK Al-Hidayah	Blitar	-8.08180	112.16867	4	
+Bakso Sedap	Jl. Dr. Wahidin No.3, Blitar	-8.09846	112.16879	4	f
+Dapuroti Cake & Cafe	Pasar Ikan Hias, Jalan Dr Wahidin 41, Blitar Kota	-8.09193	112.16955	4	c
+Kelas TKJ	STMI No.1, Blitar	-8.09384	112.16273	4	
+Gereja Kristen Injili Nusantara	Jalan Gg Gapura Agung Bendo Kec. Kepanjenkidul, Blitar	-8.08906	112.16648	4	m
+Es Pleret Blitar Bu Ti	Jl. Masjid No.23, Blitar	-8.09682	112.16451	4	f
+Badan Kesatuan Bangsa dan Politik	Jl. DR. Sutomo No.53, Blitar	-8.09392	112.17939	4	
+Ganesha Operation	Jl. S. Supriadi No.51, Blitar Kota	-8.09243	112.17992	4	
+Blitar yamaha Rmm	Jl. Anjasmoro No.5b, Blitar	-8.09536	112.16885	4	
+Bakso Kikil Seruni	Jalan Seruni, Kepanjen Kidul, Blitar	-8.09978	112.16726	4	f
+Soto Pak Bari	Jl. Kalibrantas No.97, Blitar Kota	-8.09072	112.16267	4	f
+Apotek Sehat Barokah Dr. Lulus Prasetyo Hadi	Jl. Kalibrantas No.67, Blitar	-8.09110	112.16382	4	h
+ADS TOUR & Travel	Jalan Barito 30, Blitar	-8.09147	112.16235	4	
+BKD Kabupaten Blitar	Jl. Wr. Supratman No.13, Blitar Kota	-8.08941	112.17500	4	
+Toko Wijaya Putra Sejahtera / Santoso	Jl. Dr. Wahidin, Blitar	-8.09503	112.16910	4	s
+Mbak Vera ice	Jalan Cokroaminoto 3, Blitar Kota	-8.09845	112.16879	4	
+Rumah Kacamata Mayumi	Blitar	-8.08567	112.16889	4	
+Lalapan Mbak Ning	Jl. Muradi Gg. 3 No.4, Blitar	-8.09601	112.17664	4	f
+Soto Sulung	Jl. Semeru, Blitar	-8.09686	112.16309	4	f
+CamilanUYE	Jl. Cibareno, Blitar	-8.08295	112.16741	4	f
+Kodim 0808	Jl. Ahmad Yani No.6, Blitar	-8.09947	112.16966	4	
+Dinas Kominparda	Jalan Ir Soekarno 11, Blitar Kota	-8.09275	112.17262	4	
+Arif MPM HONDA	Jl S Sudanco, Blitar	-8.09331	112.17788	4	
+Warung Mak Sri Ani	Jl. Serayu, Blitar	-8.08506	112.16853	4	f
+Leasing Bpkb Mobil Termurah Blitar	Jalan Anjasmoro 5, Blitar Kota	-8.09543	112.16882	4	
+Sushi and Kimbab Oppa	Jalan Jenderal Sudirman Kepanjen Lor Kec. Kepanjenkidul, Blitar	-8.09810	112.17150	4	f
+Pusar Koi	Jl. Sungai Hilir timur No.1, Blitar	-8.09251	112.16237	4	
+Bengkel Edy Jaya Motor	Jl. Ir. Soekarno No.243, Blitar Kota	-8.08179	112.17860	4	
+Rossa PS	Jl. Ciliwung No.52, Blitar	-8.08871	112.16771	4	
+Beringin Kurung	Kepanjen Lor Kepanjenkidul, Blitar	-8.09820	112.16513	4	
+Pangsit Mie & Bakso MIRASA	Jalan Semeru 1, Blitar	-8.09955	112.16473	4	
+Nasi Pecel Pring Kuning	Jl. Ciater No.43-45, Blitar	-8.08264	112.16434	4	f
+Toko Kelontong 23	Jl. Ir. Soekarno No.27, Blitar	-8.09063	112.17329	4	f
+Ngepancong	Jl. Dr. Wahidin No.8, Blitar Kota	-8.09876	112.16899	4	
+Siomay & Pentol Cilot Anugrah	Blitar	-8.09944	112.16872	4	f
+Siomay & Batagor Bandung	Jl. Dr. Wahidin, Blitar	-8.09901	112.16872	4	f
+Anugerah Motor	Jl. Semeru No.96, Blitar	-8.09675	112.16254	4	
+Pallapa Sport	Jl. Dr. Wahidin, Blitar	-8.09296	112.16934	4	
+Jl Ir Soekarno no 28, Blitar-Jawa Timur	Jalan Ir Soekarno 28, Blitar	-8.09017	112.17432	4	
+BPR Pulau Intan Sejahtera	Jl. S. Supriadi No.25, Blitar	-8.09337	112.17776	4	a
+Toko Restu Mode	Jalan Masjid 4, Blitar Kota	-8.09655	112.16449	4	
+Blitar tempoe doeloe	Jalan Sungai Hilir 5, Blitar	-8.09257	112.16290	4	
+Toko mainan anak"	Jalan Merdeka 32, Blitar Kota	-8.09898	112.16758	4	
+Depot es vidia	Jalan kelud, Blitar	-8.09458	112.16805	4	f
+Warung Nasi Pecel Mbok Bari 2 Bu Sih	Jl. Dr. Wahidin No.33, Blitar Kota	-8.09336	112.16922	4	f
+Matahari Photo	Jl. Jenderal Sudirman, Blitar	-8.09711	112.17175	4	
+Djan'ul	Jl. Dieng No.49, Blitar	-8.08822	112.17677	4	f
+Sidomulyo Stenlis Steel	Jalan Candi Jawi.20-21 RT.01/07 Kecamatan Sananwetan, Blitar	-8.08696	112.17676	4	
+Pisang Bugil Blitar	Jl. Semeru No.2, Blitar	-8.09768	112.16869	4	f
+Anto Koi Blitar	Perum dimoro asri ad 17, Blitar	-8.08820	112.16023	4	f
+Sumber Koi Center	Jl. Cicadas No.18, Blitar Kota	-8.08170	112.16650	4	
+Anang Motor	Jalan Diponegoro 14, Blitar Kota	-8.09619	112.17521	4	
+"Nasi Pecel "Rido""	Jalan Lawu, Blitar	-8.09869	112.16846	4	f
+Rinai Cell	Jl. Kelud No.55, Blitar Kota	-8.09676	112.16759	4	
+Departemen Pertahanan	Jalan GunungSemeru 9, Blitar	-8.09716	112.16662	4	
+Dierajaya Komputer	Jl. Serayu No.54, Blitar	-8.08467	112.16750	4	
+Warung Mbak Yu	rombong warna pink, Jl kali brantas, sumberudel utara jalan , Blitar Kota	-8.09162	112.16660	4	f
+Wajik Kletik Bu Prayitno	Jalan Sultan Agung 24, Blitar Kota	-8.09775	112.17405	4	f
+Perum Perhutani KPH Blitar	Jl. S. Supriadi No.168, Blitar Kota	-8.09485	112.17490	4	
+Nasi Liwet Instant Kabayan	Jl. Insinyur Soekarno No.250, Blitar	-8.08638	112.17431	3	f
+BCA Multifinance Blitar	Jl. Anjasmoro No.5a, Blitar Kota	-8.09533	112.16872	3	a
+Olin's Wardrobe	Nomer Jl. Ciliwung No.93, Blitar	-8.08599	112.16869	3	
+"Nasi Pecel "Rido""	Jalan Lawu, Blitar	-8.09699	112.16590	3	f
+Warung Lesehan Pak Is	Jl. Ir. Soekarno No.67, Blitar	-8.08786	112.17395	3	f
+bakso fajar kuningan	Jl. Dr. Wahidin, Blitar	-8.09753	112.16889	3	f
+Kaos Blitar Media	Jl. Dieng No.22, Blitar	-8.08767	112.17507	3	
+Bagus Dan Rapi	Jalan Ciliwung 164, Blitar Kota	-8.08120	112.16563	3	
+Toko mainan anak"	Jalan Merdeka 32, Blitar Kota	-8.09716	112.16750	3	
+Graha Paripurna	Jl. Ahmad Yani No.19, Blitar	-8.09921	112.17103	3	
+Puspa Ayu Catering	Jl. Kelud Jl. RA.Kartini Gg. III No.5, RT.4/RW.2, Blitar	-8.09807	112.16709	3	
+Steak Boom Boom	Pasar Ikan Hias, Jalan Dr Wahidin 41, Blitar Kota	-8.09218	112.16949	3	f
+Bebek Peking Asap 78	Jalan Kelud 34, Blitar Kota	-8.09901	112.16735	3	f
+Jeensneakers & apparel	kota blitar	-8.09413	112.16174	3	s
+Mbah Bendo Koi	Jl. Kapuas No.92, Blitar	-8.08169	112.16415	3	
+Bank BRI CRM Kartini Branch	Jl. RA.Kartini No.24, Blitar	-8.09583	112.17115	3	a
+Toko Variety Fashion	Jl. Merdeka No.84, Blitar Kota	-8.09885	112.16343	3	
+azeconsultant	Jalan Cilincing 3, Blitar Kota	-8.08020	112.16702	3	
+KA Express Gajayana Executive	Stasiun KA Blitar	-8.09031	112.16058	3	
+Bakpo Nampol GrandSentul Blitar	pager kayu depan pos satpam, Grandsentul kav B5, Blitar	-8.08033	112.17787	3	f
+Yayasan Widarta	Jalan Dr Soetomo 20, Blitar	-8.09597	112.17921	3	
+Koffie Time Cafe	Jalan Semeru 58, Blitar	-8.09688	112.16434	3	c
+Mebel Jaya Makmur	Jalan Merdeka 133, Blitar Kota	-8.09886	112.16342	3	
+Warung Sumber Berkah (Nasgor)	Jl. Sudanco Hardjono, Blitar	-8.09605	112.17880	3	f
+Penginapan ZAHRONI	Jl. Ir. Soekarno No.43, Blitar	-8.08909	112.17363	3	
+Quick Chicken	Plaza Sudirman C4, Jalan Hos. Cokroaminoto, Blitar	-8.09774	112.17014	3	f
+Masjid Baitul A'la	Blitar	-8.08889	112.16874	3	m
+Badan pemberdayaan masyarakat dan keluarga berencana daerah Blitar	Jalan Dr Soetomo 50, Blitar Kota	-8.09479	112.17919	3	
+Relawan Donasi Indonesia	Dewi Sartika 19, Blitar	-8.08649	112.17311	3	
+LBB Ipiems	Jalan Dr Soetomo 30, Blitar Kota	-8.09719	112.17860	3	
+Aqua Koi Blitar	Jl. Candi Surawana, Blitar	-8.08599	112.17773	3	f
+Produk Produk Pelembahan	Jalan Sudanco Supriadi 5, Blitar	-8.09554	112.17258	3	
+Drg. Feby Christanty Widyaja	Blitar	-8.09467	112.16791	3	h
+Tazaka Hil	Jl. Semeru No.56, Blitar	-8.09712	112.16441	3	
+Badan pemberdayaan masyarakat dan keluarga berencana daerah Blitar	Jalan Dr Soetomo 50, Blitar Kota	-8.09699	112.17426	3	
+Koperasi Simpan Pinjam Dana Mandiri	Dsn Pucungsari Lor, Blitar	-8.09455	112.17368	3	a
+Toko Ilham Jaya Grosir Kaos Bung Karno	Jl. Cakraningrat, Blitar	-8.08518	112.17249	3	
+Cingkir Kembang	Jalan S. Partohardjono. 17, Blitar	-8.09581	112.17808	3	c
+Puccan Hidroponik	Jl. Brau Gg. IV No.5, Blitar	-8.08435	112.17981	3	
+Warung Pojok	Jalan Sultan Agung 24, Blitar Kota	-8.09800	112.17406	3	f
+Mas Boy Yamaha	Blitar	-8.09577	112.16898	3	
+Hyjo Space 2	Blitar	-8.09897	112.16454	3	
+Cahaya Holiday Travel Consultant	Jl. RA.Kartini No.36, Blitar	-8.09561	112.17050	3	
+Alumni SD Negeri 2 Bendo	Jalan Amd 1 IX/37, Blitar	-8.08305	112.16561	3	
+""Starboss" Caffe"	Jalan Merdeka, Blitar	-8.09906	112.16492	3	c
+Gado2rujak Bu anik asli BLITAR	Jalan Diponegoro 5, Blitar	-8.09910	112.17451	3	f
+Yodira Fashion	Jl. Willis No.20, Blitar	-8.09732	112.16125	3	
+Batik Warna	Jl. Kalasan Gg. IV No.7, Blitar	-8.08754	112.17738	3	
+es pasco vitha	Jln Ciliwung Kota Blitar	-8.08854	112.16747	3	c
+Gus Iqdam SabiluTaubah	blitar	-8.09677	112.16705	3	
+Ratu Sabhu	Jl. Kalibrantas No.40, Blitar Kota	-8.09064	112.16275	3	f
+Master Kacamata	Jl. Dr. Wahidin No.71, Blitar	-8.09443	112.16917	3	
+Warung Nasi Liwet Laris Manis Diponegoro	Jl. Diponegoro No.14, Blitar	-8.09894	112.17467	3	f
+Warung Sate 02 Cabang Siraman	Blitar	-8.09533	112.16979	3	f
+wesmrengesgung_	Jalan W R Supratman 13, Blitar	-8.08914	112.17464	3	
+Eiger Store Blitar	Jalan Kalicari 1, Blitar	-8.08906	112.17069	3	
+Kelorcap Lullabee - Mom Novi	Grand Sentul Residence, Jalan R A Kartini 13, Blitar	-8.09531	112.16991	3	
+Mendoan Bu Giyo	Jl. Semeru No.2, Blitar	-8.09769	112.16877	3	f
+Centro Gift n Accessories	Merdeka 143, Blitar	-8.09866	112.16199	3	
+Hotel Purnama Indah	Jalan Anjasmoro 74, Blitar	-8.09509	112.16888	3	
+Agung futsal	Jalan Insinyur Soekarno, Blitar	-8.09368	112.17252	3	
+Agung futsal	Jalan Insinyur Soekarno, Blitar	-8.09139	112.17262	3	
+Jl. Prambanan No. 5 Bendogerit, Sananwetan	Prambanan 5, Blitar	-8.09215	112.17970	3	
+Jagal Sapi Suling	Jalan Kelud 152, Blitar	-8.09596	112.16740	3	f
+CFD Kota Blitar	Jl. Merdeka, Blitar	-8.09904	112.16508	3	
+Aneka Usaha	Ngadirejo Lk I Rt. 03 / Rw. 03, Kepanjen Kidul, Kota Blitar,	-8.08594	112.16296	3	
+Warung Petung (TKP)	Jl. Anjasmoro No.42, Blitar	-8.09494	112.16495	3	c
+Bratajaya Design and Print	Jl. Lawu No.9, Blitar Kota	-8.09829	112.16269	3	
+Koperasi Pegawai Negeri Pensiunan	Jl. Pahlawan No.17, Blitar	-8.09573	112.17268	3	a
+Rumah Safa Brilliant	Jl. Cimalaya No.15, Blitar	-8.08187	112.16821	3	
+PT Sakalaguna Semesta	Jl. S. Supriadi No.16B, RT./RW/RW.001/001, Blitar	-8.09543	112.17330	3	
+Mex Garment	Jl. Sentot Prawirodirjo No.15, Blitar	-8.08317	112.17584	3	
+GKIN Bukit Zaitun	Jl. Ahmad Yani No.60 B, Blitar Kota	-8.09994	112.17674	3	m
+Cari Studio Aja	Jl. Dr. Wahidin No.83, Blitar	-8.09121	112.16996	3	
+Ethes Sosis	Jalan Ahmad Yani, Blitar	-8.09950	112.17267	3	f
+Dapur mamichaa	Jl. Terate No.11, RT.01/RW.04, Blitar	-8.09957	112.16271	3	f
+Dapur Dwiky	Jl. Barito Selatan No.23, Blitar	-8.09521	112.16070	3	f
+revolmerchid	Jalan Ir Soekarno 37, Blitar	-8.08960	112.17358	3	
+TK Alhidayah XI	Jl. Borobudur, Blitar	-8.08370	112.17731	3	
+Juice Jumbo	Jalan Merdeka, Blitar	-8.09927	112.16791	3	f
+Prima Jaya Sejahtera	dsn Krajan Jambewangi RT.03 RW.02, Blitar	-8.09898	112.16451	3	
+Indah Jati Mebel	Jalan Barito 7, Blitar Kota	-8.09193	112.16280	3	
+Sumber Waras Tower	Jl. Merdeka No.47 49KecamatanKec, Blitar	-8.09931	112.16719	3	
+Sempoa SIP Blitar Kota	Jl. Dr. Wahidin No.15d, Blitar	-8.09737	112.16884	3	
+Gadai BPKB Blitar	Jl. RA.Kartini No.10B, Blitar	-8.09547	112.16982	3	
+Omah Diapers Blitar	Jl. Ir. Soekarno No.227, Blitar Kota	-8.08233	112.17799	3	
+sjsport.store	Jalan Kelud 31, Blitar	-8.09813	112.16740	3	
+Albar Suzuki BIT Blitar	Merdeka 143, Blitar Kota	-8.09917	112.16586	3	
+Shella Suzuki bit bltr	Suzuki Blitar jl merdeka	-8.09920	112.16637	3	
+Bayu Honda MPM Blitar	Jalan S Supriadi 23, Blitar Kota	-8.09309	112.17789	3	
+Bank Lippo PT Tbk	Jalan Kelud 11, Blitar	-8.09576	112.16734	3	a
+Amoeba Gift Collection	Jl. Lawu No.11, Blitar	-8.09833	112.16265	3	
+Dita Electronic Service	Jalan Lawu 69, Blitar Kota	-8.09697	112.16286	3	
+Susteran Putri Kasih	Jl. Merdeka No.47, Blitar	-8.09937	112.16772	3	
+8AREA	Jalan Dr Wahidin 32, Blitar	-8.09414	112.16912	3	c
+Kelompok Bermain PAUD Surya Agung	Jl. Dr. Wahidin No.73, Blitar	-8.09375	112.16936	3	
+Koperasi Bhakti Praja	Jalan Merdeka 105, Blitar Kota	-8.09881	112.16504	3	
+Padaganan Cafe	Jalan insinyur soekarno, Blitar	-8.08445	112.17886	3	c
+Toko Sinar Terang	Jl. Kelud 66112 No.Kav. 7, Blitar	-8.09570	112.16766	3	
+Centro Smartphones	Jalan Anjasmoro Kepanjen Lor Kec. Kepanjenkidul, Blitar	-8.09505	112.16766	3	
+Koperasi Sejahtera SMUN 1 Garum	Dsn Sumber Agung, Blitar	-8.09479	112.17301	3	
+Warung Kangen Rumah	Jalan Mastrip 75, Blitar Kota	-8.09981	112.16090	3	
+Anggi saputri	Jalan Ciliwung 22, Blitar	-8.09095	112.16708	3	
+Damar Wulan Hotel	Jalan Anjasmoro 78, Blitar	-8.09487	112.16891	3	
+Dapur Mama Fisya	Jl. Kelud Gang 6 No.7, RT.3/RW.3, Blitar	-8.09681	112.16789	3	f
+Gangsar Mebel UD	Dsn Ngebrak, Blitar	-8.09523	112.17205	3	
+Nasi Lontong Tahu Ayu Patria	Jl. Lawu, Blitar	-8.09758	112.16283	3	f
+Tahu Lontong Baru Muncul	Jalan Dr Wahidin, Blitar	-8.09715	112.16894	3	f
+Produsen Madu Nijma	Jl. Merdeka No.52, Blitar	-8.09889	112.16371	3	

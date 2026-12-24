@@ -1,0 +1,20 @@
+Klinik NSC	Plosorejo, Karanganyar	-7.54372	111.05286	9	
+Politeknik NSC Surabaya	Jalan Basuki Rahmat 85, Surabaya	-7.26842	112.74154	9	
+NSC Digitals	Jl. Kaliurang, Gg. Jaya Lingkungan, Jember	-8.16445	113.73038	8	
+NSC Finance	Hub_Cs.Resmi (0814)2201_9055, Jl. Sultan Agung No.14, Ponorogo	-7.87017	111.47514	8	
+Bioskop NSC Pati	Pati Kidul Pati	-6.76581	111.00963	8	
+Bioskop Nsc Jombang	Jalan KH Wahid Hasyim 3, Jombang	-7.53917	112.23846	7	
+NSC Finance Bondowoso	Jalan Imam Bonjol 06, Bondowoso	-7.91561	113.83210	7	
+Nsc Nganjuk	Jalan Raya Kediri-Nganjuk 191	-7.64863	111.89832	7	
+NSC Finance Sidoarjo	Ruko Pondok Mutiara Blok N/07, Sidoarjo	-7.44863	112.70253	7	
+Nsc Lamongan	Informa Electronics Lamongan Plaza, Jalan Panglima Sudirman 	-7.11204	112.41531	7	
+NSC Finance kediri	Jalan Panglima Sudirman 32, Kediri Kota	-7.82194	112.01152	7	a
+NSC Finance Sidoarjo	Pondok Mutiara 5, Sidoarjo	-7.44806	112.69637	7	
+Nsc Finance 329 Malang Kota	Jalan Soekarno Hatta D/510, Malang	-7.94090	112.62309	7	
+NSC Sumenep	Jalan Iman Bonjol 60, Sumenep	-7.00117	113.87088	6	
+Multiguna NSC Finance Sidoarjo - Surabaya	Perumahan Pondok Mutiara 7, Sidoarjo	-7.45224	112.69714	6	
+NSC Ultima Bondowoso	Kali Nangkaan Dabasah Bondowoso	-7.92004	113.82721	6	
+NSC Tuban	Tuban	-6.89715	112.05138	5	
+NSC Finance Cabang Nguter 2	Jalan Raya Solo-Wonogiri 40, Sukoharjo	-7.74823	110.88297	5	
+NSC Madiun	Jalan Pahlawan 46, Madiun Kota	-7.62738	111.51904	5	
+NSC finance | Ponorogo	Jalan Sultan agung no 14 (deretan ruko SAA), Ponorogo	-7.86492	111.46700	5	

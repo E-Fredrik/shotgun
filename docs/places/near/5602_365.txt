@@ -1,0 +1,48 @@
+Gangsar jaya	Jl. Raya Kesongo Kedungadem, RT.4/RW.1, Bojonegoro	-7.30147	112.04663	9	s
+Toko Baru Elektrik	Jl. Taraban, RT.1/RW.1, Bojonegoro	-7.30238	112.04608	9	s
+Ayam Bakar Pacitan Kedungadem City	Jalan Raya Kedungadem, Bojonegoro	-7.30104	112.04691	9	f
+Polsek Kedungadem	Jl. Gajah Mada No.27, Bojonegoro	-7.30392	112.04667	9	
+Puskesmas Kedungadem	Jl. Gajah Mada, Bojonegoro	-7.30279	112.04683	9	
+MTs Muhammadiyah 2	Jl. Gadjah Mada, Bojonegoro	-7.30274	112.04660	9	
+SMA Negeri 1 Kedungadem	Bojonegoro	-7.31293	112.04753	9	
+Toko Perhiasan Emas Center Raya	Jl. Diponegoro, RT.10/RW.1, Bojonegoro	-7.30183	112.04626	8	
+Amanah Cellular	Jl. Raya Kesongo Kedungadem, RT.3/RW.2, Bojonegoro	-7.30602	112.04633	8	
+Luminto Soto Ayam Lamongan	Jl. Megale - Kedungadem, RT.1/RW.Rawa 2, Bojonegoro	-7.30180	112.04618	8	f
+MTs Baitul Muttaqin Tumbrasanom	Jl. Kauman No.04 Tumbrasanom Kedungadem, Bojonegoro	-7.31312	112.05041	8	
+Pecel pantera 3	Jl. Raya Kesongo Kedungadem, Bojonegoro	-7.30215	112.04662	8	c
+Bakso Ayu	Bojonegoro	-7.30102	112.04684	8	f
+Es Campur Kedungadem	Pasar Kedung Adem, Bojonegoro	-7.30178	112.04643	8	s
+Prapatan Pasar Kedungandem	Pasar Kedung Adem, Bojonegoro	-7.30178	112.04643	8	s
+Rias Cinta Jaya	Jl. Raya Tumbrasanom- Kedungadem Krajan, RT.1/RW.1, Bojonegoro	-7.31296	112.04596	8	
+Joeragan Barber Kedungadem	Joeragan barber dpn pukesmas kedungdem, Bojonegoro	-7.30295	112.04659	8	
+Ternak Kelinci Ndeso Kedungadem	Bojonegoro	-7.30263	112.05115	8	
+Toko Barokah	Jl. Raya Kesongo Kedungadem, RT.3/RW.1, Bojonegoro	-7.31488	112.04586	7	
+SDN Siwalan III Sugihwaras	Jl. Wono Agung, Bojonegoro	-7.30080	112.04247	7	
+Zona Coffe Shop	Tumbrasanom, Kedungadem	-7.31008	112.04613	7	c
+Puskesmas Kedungadem	Kedungadem	-7.30961	112.04716	7	
+SD Negeri Tumbrasanom	Jalan Adipati Anom, Bojonegoro	-7.31127	112.04595	7	
+Masjid Nurul Yaqin Kedungadem	Jl. Gajah Mada No.16a, Bojonegoro	-7.30362	112.04643	7	m
+Mts Plus Nabawi Kedung Adem	Jln Gajah Mada Kadung Adem Bojonegoro Jatim	-7.30531	112.04691	7	
+Kedai Hitz	Jalan Raya Kedungadem, Bojonegoro	-7.31020	112.04619	7	c
+SD Islam Nabawi	Bojonegoro	-7.30082	112.04259	6	
+Bank Jatim Kedungadem	Jalan Raya Dander, Bojonegoro	-7.30292	112.04659	6	
+UD Ashada Mulia Motor	Jalan Raya Tumbrasanom-Kedungadem Krajan RT.02/RW.02, Bojonegoro	-7.31355	112.04578	6	
+Pemakaman Sawahan Kedungadem	Bojonegoro	-7.30224	112.04996	6	
+Kantor Kecamatan Kedungadem	Jl. Gajah Mada No.813, Bojonegoro	-7.30312	112.04678	5	
+Bank Jatim KCP Kedungadem	Jl. Gajah Mada No.1, Bojonegoro	-7.30040	112.04670	5	a
+Bakul Tempe Mbah Mul & Umminya Zahra	Jl. Taraban, Bojonegoro	-7.30480	112.04450	5	s
+Cafe Esspresso	Jalan Utara Pasar Rt 2 Rw. 2, DS, Bojonegoro	-7.30039	112.04601	5	c
+Lapangan Tumbras	Jl. Raya Tumbrasanom- Kedungadem No.16, Bojonegoro	-7.31377	112.04618	5	
+Rs.islam muhammadiah (BP)	Jl.drokilo, Bojonegoro	-7.30150	112.04428	5	h
+Giras Coffee 777	Bojonegoro	-7.30932	112.04631	5	c
+fNd Chicken	Jl. Gajah Mada, RT.05/RW.03, Bojonegoro	-7.30619	112.04657	4	f
+Pasar Kedungadem	Jl. Pasar, Bojonegoro	-7.30123	112.04545	4	
+Bakso Gaul Pojok Kampung	Stan Pasar Kedungadem Jl. Diponegoro No.8, Bojonegoro	-7.30139	112.04559	4	f
+Nur Tailor Matoh	Jl. Raya Tumbrasanom- Kedungadem, Bojonegoro	-7.31171	112.04594	4	
+A Goong Salon	Jl. Raya Tumbrasanom- Kedungadem Krajan, RT.02/RW.02, Bojonegoro	-7.31394	112.04591	3	
+Huda plastik	Pasar kedungadem, Bojonegoro	-7.30197	112.04665	3	
+Ayam Geprek Mbak Alfi	Bojonegoro	-7.30184	112.04616	3	f
+Warung Ijo Mas Pepi	Bojonegoro	-7.30353	112.04550	3	f
+Rin's Coffee	Bojonegoro	-7.30729	112.04643	3	c
+Galin Batik	RT.03/RW.01, Bojonegoro	-7.31455	112.04590	3	
+Hello Choco Drink Kedungadem	Bojonegoro	-7.31513	112.04566	3	c

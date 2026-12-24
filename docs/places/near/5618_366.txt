@@ -1,0 +1,15 @@
+SMPN 2 Mantup	Jalan Desa Kedungsoko, Mantup	-7.32183	112.36983	9	
+Sanjaya Residence Lamongan	Jl. Raya Mantup-Balongpanggang, Dusun Jelag, Kab. Lamongan	-7.32652	112.36089	9	
+RS Umum Daerah Ngimbang	Jalan Raya Jombang, Lamongan	-7.32448	112.36188	9	h
+Masjid Baitut Taqwa	Jalan Raya Simongagrok, Mojokerto Kabupaten	-7.33896	112.36144	9	
+Alifid'z Cangkruk Lamongan Q-doel	jl.kyai kusdi No.11, Lamongan	-7.32454	112.36201	9	c
+Apotek Satria Farma	Jl. Mantup, Lamongan	-7.32902	112.36165	8	h
+Warunge Venny	Jl. Raya Mantup, Lamongan	-7.32552	112.36063	8	f
+SMA Islam Simongagrok	Jl. Yon Isa Idris Jl. Raya Simongagrok, Mojokerto Kabupaten	-7.33016	112.36105	8	
+Kalijogo Coffee	Jl. Sumberdadi 46 Sumberdadi Mantup Lamongan, Kecamatan Mantup	-7.32619	112.36105	7	c
+Satya Abdi Buana, CV	Raya Simongagrok, Kecamatan Dawar Blandong	-7.32894	112.37566	7	
+Kantor Pemdes Jombangdelik	Jl Jombang Delik - Dapet, Gresik	-7.32308	112.37952	7	
+Masjid Baiturridwan	Masjid Baiturridwan Dusun genceng, Mojokerto	-7.32747	112.36842	6	m
+Pandawa Alumunium	Jalan Raya Babatan 53, Lamongan	-7.32482	112.36047	5	
+Indomaret	8f8d80b0c4c1993, Lamongan	-7.32919	112.36128	5	s
+Kentaki kediri	Lamongan	-7.32445	112.36006	4	f

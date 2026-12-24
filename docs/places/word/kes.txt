@@ -1,0 +1,565 @@
+Dinas Kesehatan Kota Malang	Jalan Simpang Laksda Adi Sucipto No.45, Malang Kota	-7.95703	112.65673	9	
+Perkasa Medika - Alat Kesehatan Alkes Malang Kursi Roda Walker Tabung 	Jalan Sawojajar 2 13f, Malang	-7.96243	112.66634	9	h
+SMK Kesehatan Bina Husada Surabaya	Jl. Rangkah VII No.76, Surabaya	-7.24606	112.76657	9	
+Dinas Kesehatan Kabupaten Bojonegoro	Jalan Panglima Sudirman 30, Bojonegoro	-7.15184	111.87985	9	
+STIE Kesuma Negara Blitar	Jl. Mastrip No.59, Blitar	-8.10100	112.16479	9	
+Institut Teknologi dan Kesehatan Malang Widya Cipta Husada	Jalan Jenderal Sudirman, Malang Kabupaten	-8.11131	112.57627	9	
+Dinas Kesehatan Kabupaten Nganjuk	Jalan Dr Sutomo 75, Nganjuk	-7.60494	111.89592	9	
+Dinas Kesehatan Kota Mojokerto	Jalan Pahlawan 42, Mojokerto	-7.47902	112.44074	9	
+Dewan Kesenian Malang	Jalan Majapahit 3, Malang Kota	-7.97869	112.63158	9	
+Keshini Restaurant Cafe	Jl. Cemara No.199, Blitar	-8.11114	112.15643	9	f
+BPJS Kesehatan	Jalan Tumenggung Suryo 44, Malang Kota	-7.96270	112.64127	9	
+SPBU Kesamben	Jl. Raya Kesamben, Blitar	-8.14306	112.37315	9	g
+Dinas Kesehatan Kabupaten Pasuruan	Jl. Raya Raci, Pasuruan	-7.60612	112.81964	9	
+SMK Kesehatan Bakti Indonesia Medika	Jl. Raya Sumbergempol No.20, Tulungagung	-8.08145	111.93863	9	
+MI Mubtadiul Ulum Carangrejo Kesamben	Jalan Dusun Carangrejo 3, Jombang	-7.49746	112.33839	9	
+Dinas Kesehatan Kabupaten Rembang	Jalan Kartini 11, Rembang	-6.70552	111.34187	9	
+Badan Kesbangpol	Jl. Pb. Sudirman No.1D, Situbondo	-7.70876	113.98530	9	
+Purnama Cell Kesamben	Jl. Raya Kesamben meter timur terminal No.150, Blitar	-8.14549	112.36814	9	
+SMA Negeri 1 Kesamben	Jl. Bromo, Desa Kesamben, Kecamatan Kesamben, Kabupaten Blit	-8.14287	112.37180	9	
+Akademi Teknik dan Keselamatan Penerbangan Surabaya	Jl. Jemur Andayani I No.73, Surabaya	-7.33385	112.73608	9	
+SMK Kesehatan Surabaya	Jalan Medokan Semampir 27, Surabaya	-7.30751	112.79446	9	h
+SMK Kesehatan Bakti Indonesia Medika Blitar	Jl. Raya Desa Pojok-Garum, Blitar	-8.07406	112.20779	9	
+Fakultas Kesehatan IIK Strada Indonesia	Jalan Manila 37, Kediri	-7.82997	112.01887	9	
+Laboratorium Kesehatan Daerah	Jl. Bendul Merisi No. 126, Surabaya	-7.30604	112.74557	9	
+Politeknik Kesehatan Kemenkes Surabaya	Jl. Pucang Jajar Tengah No.56, Surabaya	-7.28380	112.76163	9	
+Kesatuan Binmas Polres Jember	Jl. R.A. Kartini No.17, Jember	-8.17304	113.70097	9	
+SMP Muhammadiyah 4 Kesamben	Jalan Raya Jombok 93, Jombang	-7.47688	112.37788	9	
+Fakultas Kesehatan Masyarakat Universitas Airlangga	Fakultas Kesehatan Masyarakat, Kampus C Mulyorejo Unair 6011, Surabaya	-7.26749	112.78352	9	
+Dinas Kesehatan Kota Surabaya	Jl. Raya Jemursari No.197, Surabaya	-7.31707	112.75170	9	
+Jayabaru Gas - Gas Medis dan Industri, Alat Kesehatan dan Keselamatan	Jalan Soekarno Hatta D/344C, Malang	-7.94161	112.62298	9	h
+Gereja Bala Keselamatan	Jalan Dr Cipto 28, Malang Kota	-7.96921	112.63678	9	m
+Gedung Kesenian Cak Durasim	Taman Budaya, Surabaya	-7.25653	112.74001	9	
+Gedung Kesenian Gajayana	Jalan Nusakambangan 19, Malang Kota	-7.98845	112.62659	9	
+Puskesmas Pembantu Kesamben	Jl. Raya Tugu No.40, Jombang	-7.66128	112.26499	9	
+SMK Kesehatan Brawijaya Durenan	Trenggalek	-8.11984	111.80424	9	
+Dinas Kesehatan Kota Kediri	Jalan Kartini 10, Kediri	-7.81318	112.01331	9	
+Balai Kesehatan Mata Masyarakat	Jalan Gayung Kebonsari Timur 49, Surabaya	-7.32738	112.72602	9	h
+Laboratorium Kesehatan Masyarakat Veteriner Pati	Jl. Tunggul Wulung No.103, Pati	-6.74821	111.02760	9	
+Sekolah Tinggi Ilmu Kesehatan Jembrana	Jalan Sudirman 18, Jembrana	-8.35765	114.62585	9	
+RS Wava Husada Kesamben	JL. Kesamben-Jugo.1, Blitar	-8.14885	112.36604	9	h
+Rumah Sakit Bala Keselamatan Bokor	Jalan Jenderal Ahmad Yani 32, Malang Kabupaten	-8.17000	112.70007	9	h
+SMAN 1 kesamben	Jalan Bromo Desa Kesamben, Kabupaten Blitar, Jawa Timur, Ind	-8.14390	112.36559	9	
+Indomaret Kesamben Barat	Jalan Raya, Blitar	-8.14641	112.36439	9	s
+SMK Kesehatan BIM	Jl. Raya Maospati Solo No.342, Magetan	-7.61403	111.46208	9	
+Puskesmas Kesamben Kulon Gresik	Jl. Kesamben Kulon Wringinanom, Gresik	-7.35286	112.50809	9	h
+Sekolah Tinggi Ilmu Kesehatan Griya Husada	Jl. Dukuh Pakis II Baru No.110, Surabaya	-7.29242	112.70467	9	
+Akademi Kesehatan Rustida	Jl. RSU Bakti Husada Glenmore, Banyuwangi	-8.29729	114.03018	9	
+Sekolah Tinggi Ilmu Kesehatan Al Qodiri	Jalan Manggar 139, Jember	-8.15222	113.71410	9	
+Posko Ppdb Smk Kesehatan Bim Maospati	Jl Raya Solo, Ds. Klagen Gambiran, Magetan	-7.61484	111.46288	9	
+Sekolah Tinggi Ilmu Kesehatan Wira Husada Nusantara	Jalan Kecubung 2, Malang Kota	-7.93486	112.60073	9	
+Dinas Kesehatan Kabupaten Karanganyar	Jl. Lawu No.168, Karanganyar	-7.59918	110.95892	9	h
+Kantor BPJS Kesehatan Kabupaten Situbondo	Situbondo	-7.69438	113.99516	9	
+kesbangpolgrob	Jalan D I Panjaitan 6, Grobogan	-7.08024	110.91875	9	
+Toko Alat Kesehatan Surabaya	No 11 G-H, Jl. Raya Manyar Lt. 1, Surabaya	-7.29029	112.76305	9	h
+MTs Sains Salahuddin Wahid Tebuireng Kesamben Jombang	Jalan Raya Ngembul-Watudakon, Kecamatan Kesamben, Kabupaten 	-7.46910	112.33695	9	
+Klinik Kesatrian	Jl. Kesatrian Baru No.156, Surabaya	-7.29647	112.72305	9	h
+SMK Kesehatan Brawijaya	Jl. Yos Sudarso IV No.mor 100, Tulungagung	-8.08118	111.89088	9	
+Dinas Kesehatan Kabupaten Banyuwangi	Jl. Letkol Istiqlah No.42, Banyuwangi	-8.20820	114.36691	9	
+Dinas Kesehatan dan KB Kabupaten Sampang	Jl. KH Wahid Hasyim No.53, Sampang	-7.18705	113.24043	9	
+Sekolah Tinggi Ilmu Kesehatan Artha Bodhi Iswara	Jl. Pumpungan III No.29, Surabaya	-7.29682	112.76270	9	
+Dinas Kesehatan Kota Kediri	Jalan Kartini 8, Kediri	-7.81213	112.03909	9	
+Sekolah Tinggi Ilmu Kesehatan	Jl. Manila No.37, Kediri Kota	-7.83159	112.01929	9	
+Dinas Kesehatan Kabupaten Pati	Jl. Diponegoro No.153, Pati	-6.74893	111.04363	9	h
+Dinas Kesehatan Kabupaten Jember	1 No. 3, Jl. Srikoyo, Jember	-8.13986	113.72001	9	h
+PT Menembus Cakrawala Kesatuan	Jl. Cimanuk No.43, Surabaya	-7.29167	112.73816	9	
+SMK Kesehatan Bhakti Indonesia Medika	Lingkungan Barehan, RT.003/RW.012, Pacitan	-8.21411	111.08855	9	
+Dinas Kesehatan Kabupaten Kediri	Jl. Pamenang No.1-C Selatan Gedung Bagawanta Bhari, Kediri Kabupaten	-7.80710	112.04189	9	
+Balai Kesehatan Driyorejo	Jl. Raya Batu Mulia AA No.23, Gresik	-7.33590	112.64467	9	
+BPJS Kesehatan Wilayah Sidoarjo	Jalan Pahlawan 98, Sidoarjo	-7.44943	112.71004	9	
+Ayam Kesrut Kanggo Riko	Unnamed Road, Banyuwangi	-8.20054	114.25249	9	f
+Ponpes Nurul Hikam Kesambirampak	JL. KH. Moh. Ro'is, JL. KH. Ahmad Zaini RA. Kesambirampak Ka	-7.78425	114.22005	9	
+Alat fitnes, kesehatan & rumah tangga - new quality	Deltasari Indah Blok J 12, Sidoarjo	-7.36500	112.73920	9	
+PP AL-Falah Siraman Kesamben Blitar	Gg. Santri Siraman, Blitar	-8.14212	112.33896	9	
+Pasar Kesiman	Jl. Raya Kesiman No. 28 Pas Perempatan Pasar Kesiman, Mojokerto	-7.66011	112.60350	9	
+Sekolah Tinggi Ilmu Kesehatan Katolik St. Vincentius A Paulo Surabaya	Jalan Jambi 12, Surabaya	-7.29307	112.73466	9	
+Smks Kesehatan Insan Bhakti Husada Lamongan	RAYA LAMONGAN BABAT	-7.09718	112.31441	9	
+Kantor Kesehatan Pelabuhan Kelas I Wilker Kalianget	Jl. Brawijaya No.23, Sumenep	-7.04894	113.93377	9	
+UD Mulia Abadi Kesamben	National Rte 3, Blitar	-8.14388	112.37200	9	
+Smk Sunan Ampel Kesambi Porong	Jl. Raya Kesambi, Sidoarjo	-7.53159	112.67727	9	
+Dinas Kesehatan Kabupaten Sidoarjo	Jl. Mayjen Sungkono No.46, Sidoarjo	-7.44245	112.71571	9	h
+Fakultas Ilmu Kesehatan UMAHA	Jl. Raya Ngelom No.86, Taman, Sidoarjo	-7.34966	112.68896	9	
+Upt lab keswan disnak prov jatim di Tuban	Jalan Majapahit 100, Ngawi	-6.90520	112.05746	9	
+Politeknik Kesehatan Kemenkes Malang	Ijen St No.77C, Malang Kota	-7.96535	112.62387	9	
+Semeru Telecom Kesamben	Jl. Raya Kesamben No.125, Blitar	-8.14514	112.36881	9	
+Masjid Al Himmah Kesongo	Kesongo, RT.02/RW.I, Sukoharjo	-7.70808	110.85670	9	m
+SMK Kesehatan Nusantara Pamekasan	Jl. Raya Nyalaran, Pamekasan	-7.13609	113.49656	9	
+BRI Unit Kesamben	Jalan Raya Kesamben, Jombang	-7.46169	112.33741	9	a
+SDI Tebuireng Ir. Soedigno Kesamben	Jombang	-7.45935	112.33788	9	
+SMK Kesehatan Nusantara	Jalan Simpang Dukuh 11, Surabaya	-7.26212	112.74236	9	
+SMK pemuda 1 kesamben	Jalan Ahmad Yani 7, Blitar Kabupaten	-8.14560	112.36259	9	
+Smas Wiyata Dharma Kesamben	JL. BRONGKOS SIRAMAN KESAMBEN, Blitar Kabupaten	-8.14319	112.35277	9	
+Sma Negeri Kesamben	Jalan Balai Desa 8, Jombang	-7.49740	112.34451	9	
+Puskesmas Kesongo	Jl. Raya Kesongo Kedungadem No.322, Bojonegoro	-7.32834	112.06844	9	
+J&T Cargo Kesamben	Jl. Raya Kesamben, Blitar	-8.14620	112.36478	9	
+SMK Kesehatan Rahani Husada	Gg. Wijaya Kusuma, Ngawi	-7.40652	111.43852	9	
+Smk analis kesehatan jember	jln. ikan kakap gg.masjid al awwalul khoir, kebon agung kali	-8.16592	113.68516	9	
+Depot Mie Panorama Kesamben	Jl. Raya Wlingi-Karangkates No.125, Blitar	-8.14580	112.36715	9	f
+Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Tanjung Perak	Jalan Kalimas Baru 194, Surabaya	-7.19971	112.73435	9	
+SMA Negeri 1 Kesamben	Jl. Bromo, Blitar	-8.14390	112.36536	9	
+Kantor Kesehatan Pelabuhan Kelas 1 Surabaya	Juanda, Sidoarjo	-7.38130	112.76497	9	
+Dinas Kesehatan Kabupaten Sragen	Jl. Sukowati No.599, Sragen	-7.42894	111.01440	9	
+SMK Kesehatan Bakti Medika Ngawi	Jalan Raya Ngawi-Madiun, Km. 03	-7.45697	111.43440	9	
+Dinas Kesehatan Tentara Magetan	Jl. Yos Sudarso No.36, Magetan	-7.65062	111.32932	9	h
+Dinas Kesehatan Kabupaten Grobogan	Jl. Gajah Mada No.19, Grobogan	-7.09337	110.90709	9	
+MsGlow Kesamben	Jl.raya kesamben (depan kecamatan kesamben), Blitar	-8.14270	112.33356	9	
+Masjid Al-amin kesek	Jl. Raya Labang, Bangkalan	-7.15815	112.77435	9	m
+Dinas Kesehatan Kabupaten Ngawi	Jl. S. Parman No.25A, Ngawi	-7.41497	111.43940	9	h
+Griya Medika Alat Kesehatan	Jl. Dr. Sutomo No.65, Madiun	-7.62786	111.52364	9	
+Dinas Kesehatan Kabupaten Blora	Jalan Dr Sutomo 40, Blora	-6.96693	111.41962	9	
+SDN Kesamben 05	Jl. Raya Pagerwojo No.2, Blitar	-8.14325	112.37228	9	
+SMP Negeri 2 Kesamben	Jalan Raya Jombok 37, Jombang	-7.47680	112.37714	9	
+BPJS Kesehatan Cabang Mojokerto	Jalan Empunala 46, Mojokerto	-7.46672	112.44190	9	
+Kesehatan	Jl pakunden 1 No.117, Kediri Kota	-7.82764	112.02426	9	
+UPT Pusat Kesehatan Hewan Klinik Hewan Satwa Sehat Kota Kediri	Jl. Brigadier General Pol. Imam Bachri No.98 A, Kediri	-7.83213	112.04295	8	h
+Dinas Kesehatan Kab Probolinggo	Panglima Soedirman, Probolinggo	-7.76184	113.41197	8	
+UPTD Laboratorium Kesehatan Kabupaten Sragen	Nglangon, Jl. Ahmad Yani, RT.002/RW.002, Sragen	-7.41770	111.01792	8	
+Dinas Kesehatan Kabupaten Bondowoso	Jalan Imam Bonjol 13, Bondowoso	-7.91611	113.82881	8	
+Smks Kesehatan Bina Mitra Husada	JALAN RS PRAWIRODIRJO NO 1A, Jenggawah	-8.23473	113.68366	8	
+Bagian Kesra Pemkot Mojokerto	Jalan Gajah Mada 145, Mojokerto	-7.47009	112.44028	8	
+Dinas Kesehatan Kabupaten Tulungagung	Jln. Pahlawan, Tulungagung	-8.05577	111.90159	8	
+Mangut Kesumba	Jl. Kesumba Dalam No.27, Malang	-7.94543	112.61794	8	f
+Agen Nasa Pojokrejo Kesamben	Jalan Pojok Rejo 3, Jombang	-7.46292	112.34766	8	
+SDN Kesambirampak 2	kp. rambutan. desa kesambirampak kec.kapongan Situbondo 6836	-7.68715	114.05747	8	
+Sekolah Tinggi Ilmu Kesehatan Banyuwangi	Jalan Letnan Kolonel Istiqlah 109, Banyuwangi	-8.20797	114.36732	8	
+SMK Kesehatan Rahani Husada Madani	Jl. Babat - Caruban No.176, Madiun	-7.60073	111.53484	8	
+Pasar Kesamben	Blitar Kabupaten	-8.14653	112.36601	8	f
+UPT Materia Medica Dinas Kesehatan Provinsi Jawa Timur	Jalan Lahor 87, Batu	-7.86713	112.52033	8	h
+SMK Kesehatan Green Putra Medika	Jalan Sumatera 23, Madiun	-7.54803	111.65024	8	
+Smk Kesehatan Bhakti Indonesia Medika Juwana	Jalan Bajo 7, Pati	-6.70742	111.14806	8	
+Dinas Kesehatan Kabupaten Pasuruan	Jl. Raya Raci, Pasuruan	-7.60700	112.82909	8	
+Laboratorium Kesehatan Daerah Kabupaten Lumajang	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.125, Lumajang	-8.10359	113.22450	8	
+Sumber Kesehatan Baru	JL. Jawa, Wadungasih Buduran, Sidoarjo	-7.41940	112.72810	8	h
+Apotek Kedungwaras BPJS Kesehatan	Jalan WR. Supratman 33, Bojonegoro	-7.15205	111.88982	8	h
+Giras Dayak Keset	Jl. Randu No.61A, Surabaya	-7.22490	112.76281	8	c
+Kantor Dinas Kesehatan Kabupaten Bangkalan	Jln RAYA KETENGAN TONJUNG, Bangkalan	-7.03691	112.76649	8	
+Gereja Bala keselamatan korps 1 Surabaya	Jl. Jagaraga No.8, Surabaya	-7.23869	112.73372	8	m
+UPTD Instalasi Farmasi dan Alat Kesehatan	Jl. Ahmad Yani No.2, Bojonegoro	-7.16983	111.89425	8	h
+Gudang Farmasi Laboratorium Kesehatan Daerah Magetan	Jl. Tripandita No.19, Magetan	-7.64066	111.33459	8	
+Terminal Kesamben	Jl. Raya Kesamben, Blitar	-8.14581	112.36642	8	
+Pegadaian Kesamben	Jl. Jugo No.17, Blitar	-8.14940	112.36592	8	
+Alat Kesehatan Madiun IRE Medika	Jl. Trunojoyo No.153, Madiun	-7.64384	111.51794	8	
+Warkop Kesya	Jl. K.H. Abdul Halim, RT.01/RW.10, Grobogan	-7.02412	111.19270	8	c
+Gereja Bala Keselamatan Korps 4 Surabaya	Jl. Cimanuk No.20A, Surabaya	-7.29139	112.73773	8	m
+UPT Laboratorium Kesehatan	Jl. DI. Panjaitan No.8, Pacitan	-8.19747	111.10342	8	
+SD Negeri Jombok 02 Kesamben	Jl. Raya Jombok No.- Desa, Jombang	-7.47639	112.37959	8	
+Institut Sains Teknologi Kesehatan Insan Cendekia Husada Bojonegoro	Jalan Dokter Wahidin No.68A, Bojonegoro	-7.15343	111.88426	8	
+Pondok Pesantren Darul Mukhtar Kesilir	Jl. H Ikhsan No.38, Banyuwangi	-8.52856	114.11121	8	
+Kopi Kesan Pertama	Jl. Bunga Coklat No.4, Malang Kota	-7.94508	112.62081	8	c
+Institut Teknologi Kesehatan Malang Widya Cipta Husada	Jalan Jenderal Sudirman, Lemah Duwur, Dilem, Kec. Kepanjen, , Malang Kabupaten	-8.11637	112.57513	8	
+Badan Koordinasi Kegiatan Kesejahteraan Sosial Jatim	Jl. Raya Tenggilis No.10 Blok Gg, Surabaya	-7.32070	112.75411	8	
+Laboratorium UPT Dinas Kesehatan	Jl. Trunojoyo VIa No.8, Sumenep	-7.01651	113.85810	8	
+Dinas Kesehatan	Jalan Pb. Sudirman 14, Situbondo	-7.70933	113.99509	8	
+Laboratorium Kesehatan Dinas Kesehatan Karanganyar	Jl. Yos Sudarso, Karanganyar	-7.59029	110.94946	8	
+Sumber Keselamatan Kerja	JL. Raya Jemursari, No. 76 BI D/11, Jemur Wonosari, Winocolo, Surabaya	-7.32373	112.74271	8	
+SD Negeri Kesiman Tengah	Jalan Kesiman Tengah, Ledok, Pacet, Mojokerto Kabupaten	-7.66223	112.53619	8	
+SMK Kesuma	Jalan Raya Pati-Tayu	-6.72568	111.05193	8	
+Dinas Kesehatan Kab. Lamongan	Jalan Dr Wahidin Sudirohusodo 57, Lamongan	-7.11801	112.42012	8	
+Rocket chicken Kesamben	Jalan Raya Kesamben 6, Blitar	-8.14642	112.36452	8	f
+Warkop Cak Keso	Jl. Sidorogo Trosobo No.5, Sidoarjo	-7.37872	112.62737	8	c
+Dinas Kesehatan Kota Blitar	Jl. S. Supriadi No.61, Blitar	-8.09216	112.18052	8	
+Kopi Kesuwon	Ruko Elpa Shindo,jalan Mastrip 59C, Jember	-8.15950	113.71816	8	c
+SMA Negeri 1 Kesamben	Jalan Bromo, Blitar	-8.07729	112.32675	8	
+SMP Islam Hasanuddin Kesamben	Jl. St. No.25, Blitar	-8.14897	112.36548	8	
+Toko Rohmat Pasar Kesamben	Depan Parkiran Pasar Hewan Pasar Kesamben, Malang	-8.14719	112.36651	8	
+Gedung Mendopo Kesari	Jembrana	-8.35724	114.62167	8	
+Pendopo Kesari	Jembrana	-8.35719	114.62115	8	
+Dinas Kesehatan Kabupaten Magetan	Jl. Imam Bonjol No.4, Magetan	-7.65783	111.32665	8	h
+Klinik Kesehatan	Jalan Jenderal Gatot Subroto 124, Kediri	-7.78634	112.00053	8	h
+Masjid Jami' Daarussalaam Jombatan Kesamben Jombang		-7.45296	112.31234	8	m
+Puskesmas Blimbing Kesamben	Jl. Kimia Farma No.12, Jombang	-7.46146	112.38761	8	
+Kesyahbandaran dan Otoritas Pelabuhan Gresik	Jl. Pelabuhan Gresik Jl. Yos Sudarso No.36	-7.15531	112.66038	8	
+Fakultas kesehatan Universitas Nurul Jadid	Jalan PP Nurul Jadid Paiton, Probolinggo	-7.70977	113.49815	8	
+SMK Kesehatan Mitra Sehat Mandiri Sidoarjo	Jalan Ki Hajar Dewantoro 200, Sidoarjo	-7.41790	112.57729	8	
+Sekolah Tinggi Ilmu Kesehatan An-Nur Purwodadi	Grobogan	-7.08462	110.89598	8	
+SMP Muhammadiyah 4 Kesamben	Jalan Raya Jombok 93, Jombang	-7.46490	112.29594	8	
+PO. Pundi Kencana - Kesamben Blitar	Jalan Raya Sembung 2, Blitar	-8.13903	112.38366	8	
+Pijat Refleksi dan Kesehatan Kediri	Jl. Raung No.164, Kediri Kota	-7.83342	111.99480	8	
+Balai Kesehatan Ibu dan Anak Pertiwi	Jalan Ngagel Jaya Tgh 104-106, Surabaya	-7.29138	112.75476	8	
+Kantor Kesehatan Pelabuhan Kelas II Probolinggo	Jalan Ikan Tenggiri 41, Probolinggo Kota	-7.73945	113.21494	8	h
+Kantor Bpjs Kesehatan Tuban	Jl. Basuki Rahmat, Tuban	-6.89855	112.05790	8	
+Klinik Kesehatan Masyarakat Benjeng	Jl Bulurejo 112 Benjeng Gresik	-7.26205	112.50167	8	
+PT Griya Kesadaran Yogi	Ruko Business Park 2, Jl. Pb. Sudirman No.19, Kediri Kabupaten	-7.76420	112.18646	8	
+SISKA Laundry kesilir wuluhan	Jember	-8.15644	113.77212	8	c
+SMK Kesehatan Amanah Husada Batu	Batu	-7.90293	112.55934	8	
+Kantor Kesehatan Pelabuhan Kelas 1 Surabaya	Juanda, Sidoarjo	-7.38191	112.75613	8	
+Smk Kesehatan Bina Karya Medika Ponorogo	Ponorogo	-7.87682	111.48615	8	
+Fakultas Kesehatan Sains dan Teknologi Universitas Triatma Mulya	Jalan Danau Batur, Kelurahan Lelateng, Jembrana	-8.36774	114.61652	8	
+Batas kesilir-siliragung	kesilir siliragung, Banyuwangi	-8.55048	114.10964	8	c
+Stasiun Kesamben	Blitar Kabupaten	-8.14917	112.36401	8	
+PENDOPO Kesenian	Jl. Yos Sidarso No.8, Ngawi	-7.40069	111.44544	8	
+Institut Teknologi Kesehatan Cendekia Utama Kudus	Jalan Lingkar Kudus-Pati KM.5 Desa Jepang, Kecamatan Mejobo,	-6.82982	110.87554	8	
+Dinas Kesehatan Kab Malang	Jalan Raya Penarukan, Malang Kabupaten	-8.13868	112.57226	8	
+BPJS Kesehatan KC. Sidoarjo	Jalan Pahlawan 80, Sidoarjo	-7.45004	112.71133	8	
+Pusat Pelayanan Kesehatan Al Aziz	Jalan Raya Tembelang 40, Jombang	-7.54618	112.22617	8	h
+kedai kesusu	Jl. KH. Samanhudi No.01, Karanganyar	-7.59500	110.94424	8	f
+Smks Kesehatan Kendedes	Jl. Raden Panji Suroso No.6, Malang Kota	-7.93175	112.64946	8	
+Dewan Kesenian Sidoarjo	Sidoarjo	-7.46029	112.71748	8	
+Nang Jerone Aty Hang Kesepian	Kampung mandar, Banyuwangi	-8.20058	114.37482	8	
+Desa Kesambi	Lamongan	-7.09770	112.27123	8	
+Kantor BPJS Kesehatan Wonogiri	Jl. Raya Pracimantoro-Wonogiri	-7.83107	110.91701	8	
+Les Bimbingan Belajar Kesamben	Jl. Ahmad Yani, RT.3/RW.4, Blitar	-8.14555	112.36424	8	
+Gereja Ratu Rosari Kesatrian	Malang	-7.96942	112.66750	8	m
+Fakultas kesehatan Universitas Nurul Jadid	Jalan PP Nurul Jadid Paiton, Probolinggo	-7.72538	113.50892	8	
+Gedung Kesenian Kota Blitar	Jalan Kenari 9, Blitar	-8.11324	112.16324	8	
+PAUD Al-Anwar Gunung Kesan	Jl. Dusun Gunung Kesan Desa Gunung Kesan, Sampang	-6.98343	113.37180	8	
+PAUD Al-Anwar Gunung Kesan	Jl. Dusun Gunung Kesan Desa Gunung Kesan, Sampang	-7.00932	113.38125	8	
+PAUD Al-Anwar Gunung Kesan	Jl. Dusun Gunung Kesan Desa Gunung Kesan, Sampang	-7.01289	113.35001	8	
+Dinas Kesehatan Kabupaten Mojokerto	Japan 4, Mojokerto	-7.50253	112.42194	8	
+Dewan Kesenian Kudus	Jl. Raya Kudus - Colo, Baekrajan, Bae, Kec. Bae, Kabupaten K	-6.75959	110.85932	8	
+Minyak Kesambi Madura	saronggi, Sumenep	-7.07269	113.83369	8	
+Dewan Kesenian Kudus	Jl. Raya Kudus - Colo, Baekrajan, Bae, Kec. Bae, Kabupaten K	-6.77525	110.85432	8	
+Dinas Kesehatan Kota Pasuruan	Jalan Ir. H. Juanda, Pasuruan	-7.64919	112.91853	8	
+Gedung Kesenian Dr. Ir. Soekarno	Jl. Jenderal Sudirman, Jembrana	-8.35951	114.63629	8	
+Balai Kesehatan Islam Ar Rahma	Jalan Alun Alun Timur 409, Pasuruan	-7.66377	112.90206	8	h
+Pom Bensin Kesamben Ngoro	Jombang	-7.67827	112.27226	8	g
+Kantor Dinas Kesehatan Kab. Tuban	jl.Brawijaya, Tuban	-6.93352	112.01856	8	
+Dinas Kesehatan Kab Tulung Agung	Jalan Pahlawan 1, Tulungagung	-8.05560	111.90845	8	
+Sewa Alat Kesehatan Sidoarjo	Natura Residence 7, Sidoarjo	-7.43693	112.72533	8	
+Masjid Al Amin Kesambi	Rembang	-6.73279	111.66493	8	m
+Pemerintah Desa Kesambirampak	jl. raya banyuwangi, Situbondo	-7.75036	114.21178	8	
+Dinas Kesehatan Kab. Jombang	Jalan KH Wahid Hasyim 137, Jombang	-7.55098	112.23708	8	
+BPJS Kesehatan Cabang Surabaya	Jl. Raya Dharma Husada Indah No.2, Surabaya	-7.26896	112.77385	8	
+Keluarga Segitiga Teater ( Keset )	Jalan Jend Sudirman Desa Rendeng, Kudus	-6.80379	110.86057	8	
+Gedung Kesenian Jombang	Jombang	-7.55066	112.22815	8	
+Kantor Kesehatan Pelabuhan Kelas I Surabaya	Jalan Perak Timur 514, Surabaya	-7.20464	112.73402	7	h
+Kesiss-Shop	No. 3, Building 16, Zone 1, Lu Village, Jingang Village, Jia, Surabaya	-7.23788	112.73091	7	
+Kantor Bpjs Kesehatan Klok Pasuruan	Jalan Raya Kartini, Pasuruan	-7.60547	112.80167	7	
+BPJS Kesehatan	Balowerti, Kediri	-7.81257	112.02032	7	a
+Gereja Bala Keselamatan Korps Talok	Gg. 5 No.49, Malang Kabupaten	-8.19318	112.70101	7	m
+Laboratorium Kesehatan Kota Blitar	Jl. Ciliwung No.180, Blitar	-8.07733	112.17237	7	
+Dinas Kesehatan Kota Probolinggo	Jl. Suroyo No.58, Probolinggo	-7.74516	113.21559	7	
+Warung Sejati Kesamben	Pohgajih	-8.13413	112.38731	7	f
+Kantor BPJS Kesehatan Rembang	Jalan P. Sudirman, Rembang	-6.70542	111.35207	7	
+Politeknik Kesehatan Kemenkes Malang	Jalan Dr Soetomo 56, Blitar Kota	-8.09654	112.17929	7	
+Smp taman siswa kesamben	Jalan Ahmad Yani 120, Blitar Kabupaten	-8.14301	112.34734	7	
+UPT Puskesmas Kesamben	Jl. Ahmad Yani No.62, Blitar Kabupaten	-8.14552	112.35983	7	h
+Smk Analis Kesehatan Muhammadiyah 2 Sumberrejo	Kompleks Masjid At-Taqwa Sumberrejo Bojonegoro	-7.15000	111.86700	7	
+Toko Herbal Kesehatan dan Kecantikan	Jalan Dusun Banjarbendo II 3, Sidoarjo	-7.45262	112.69711	7	
+Kantor Badan Kesbangpol Kabupaten Gresik	Jalan Dr Wahidin Sudirohusodo 245, Gresik	-7.17132	112.59998	7	
+Alfalah Kesamben	Jalan Raya Tugu Pahlawan 74, Jombang	-7.46200	112.34380	7	
+Sekolah Tinggi Ilmu Kesehatan Maharani	Jl. Simpang Candi Panggung No.133, Malang	-7.93364	112.61329	7	
+Kali Kesambian	Situbondo	-7.74611	113.77916	7	
+Bpjs Kesehatan Kantor Layanan Operasional Kabupaten Grobogan	Grobogan	-7.07883	110.89379	7	
+Fakultas Kesehatan Universitas Muhammadiyah Gresik	Jl. Proklamasi No.54, Gresik	-7.16369	112.64500	7	
+Kantor BPJS Kesehatan Ngawi	Jl. PB. Sudirman, Ngawi	-7.41142	111.44482	7	
+Poli Kesehatan Jiwa RSJ Lawang	Jalan Sumber Porong Lawang, Malang	-7.82503	112.71530	7	
+Ponkesdes Kesamben	Jl. Kranggan, Malang Kabupaten	-8.07221	112.57507	7	
+Politeknik Kesehatan Dr. Soepraoen	Jl. Kolonel Slamet Riyadi No.26, Malang Kota	-7.99071	112.62140	7	h
+Pasar Kesamben	Jombang	-7.46139	112.33819	7	
+Dsn Karangan Ds.kesimantengah, Pacet	Pacet	-7.64102	112.51762	7	
+Balai Pengamanan Alat Dan Fasilitas Kesehatan Surakarta	Jl. Sindoro Raya Jl. Ring Road No.km 1, Mojosongo, Kec. Jebr, Kecamatan Jebres	-7.54236	110.85082	7	
+Smk Kesehatan Bojonegoro	Jalan Lisman 5, Bojonegoro	-7.15280	111.90123	7	
+Les Baca Ahe Kesambi	Jalan Kesambi 1, Kudus	-6.84026	110.90192	7	
+Dinas Kesehatan Kab Blora	Jl ϑr Sutomo 40 Blora	-6.97040	111.40917	7	
+Fakultas Ilmu Kesehatan, UMM	Jl. Bendungan Sutami 188A, Malang	-7.95758	112.61405	7	
+Dinas Kesehatan Kota Batu	Jl, Samadi No. 71, Batu	-7.87115	112.51398	7	
+Bagian Administrasi Kesra dan Sosial Setda Kota Batu	Jalan Panglima Sudirman 507, Batu	-7.86594	112.51355	7	
+Dinas Kesehatan Kabupaten Grobogan	Jalan Gajah Mada no. 19, Purwodadi - Grobogan	-7.09133	110.90563	7	
+Dr. M Kes. Inawati	Vila Taman Telaga TJ-5/21, CitraLand, Lakarsantri	-7.29553	112.65195	7	h
+Lembaga Kesehatan Mahasiswa Islam	Jalan nias No. 68, Surabaya	-7.27401	112.75079	7	h
+Kesultanan Indronesia	indro gresik, Kecamatan Gresik	-7.17875	112.66196	7	
+Balai Kesehatan Islam Amalia	Jalan Golokan, Gresik	-6.87425	112.30454	7	h
+Badan Kesatuan Bangsa, Politik dan Perlindungan Masyarakat	Jl. KIS Mangunsarkoro 136b, bondowoso	-7.92599	113.82580	7	
+Klinik Kesehatan	Sukoharjo. Jalan KH Hasan Genggong GG anggrek, Probolinggo	-7.77389	113.22882	7	
+Balai Pengobatan Kesetiaan	Jalan Brigjen Katamso 132, Surabaya	-7.35089	112.73506	7	h
+Depot SATE Kambing H.Moch Roji. Kesamben Blitar	Jl.Raya Kesamben, BLitar	-8.14621	112.36439	7	f
+BPJS Kesehatan Kabupaten Malang	Jalan Panji 154, Malang	-8.14116	112.57047	7	
+Al Hamidy Layanan Kesehatan Ummat	Dusun Renes RT 003 RW 005 Desa Wirowongso Kecamatan Ajung, Jember	-8.23132	113.70259	7	h
+Yayasan Kesejahteraan Umat Banyuwangi	Jalan Hasanuddin 81, Banyuwangi	-8.36934	114.17635	7	
+badan kesatuan bangsa dan politik	Jl. KH. Agus Salim No. 109, Banyuwangi	-8.21903	114.35241	7	
+Kesbangpol prov jawa timur	Jalan putat indah 1, Surabaya	-7.24825	112.75292	7	
+Pelayanan Kesehatan 44 Care Jember	Depan Balai desa Gunung Malang, Kecamatan Sumberjambe	-8.09837	113.90424	7	h
+Bpjs Kesehatan Cabang Pamekasan	Jalan Raya Tlanakan 1, Pamekasan	-7.18895	113.47632	7	
+Smks Analis Kesehatan Jember	Jalan Kaca Piring 23, Jember	-8.16688	113.68780	7	
+Gereja Bala Keselamatan	Jl.KH.Wahid Hasyim 46, Banyuwangi	-8.21772	114.37138	7	m
+STKW surabaya (Sekolah Tinggi Kesenian Wilwatikta)	Surabaya	-7.22831	112.72941	7	
+PONPES YASINAT kesilir ambulu JEMBER	jL KH IMAM BUKHORI, Jember	-8.35152	113.60186	7	
+Museum Kesehatan Surabaya	Jalan Krembangan Barat 17, Surabaya	-7.24090	112.73203	7	
+Kursus Mengemudi Otomotif Kesamben	National Rte 3, Blitar	-8.14578	112.35754	7	
+Kesan PAC Kepohbaru	Jl. Baureno, Bojonegoro	-7.12912	112.09744	7	
+Puncak Rikmo Tepas Kesamben	Tepas, Doko	-8.10199	112.38432	7	c
+Atfg-8 Terapi Kesehatan & Kebugaran	Jalan Rungkut Mapan Utara 22, Surabaya	-7.33184	112.77824	7	
+Fakultas Kesehatan Unipa	Surabaya	-7.34281	112.72523	7	
+KesiLir viLLage	Jalan Raya Ambulu, Jember	-8.34355	113.58920	7	
+Kantor Desa Kesambi	Suruhan	-8.15082	111.79822	7	
+Kantor Kecamatan Kesamben	Jl. Raya Kesamben No.17, Blitar	-8.14416	112.37077	7	
+Kali Keseran	Banyuwangi	-8.24878	114.18157	7	
+Fakultas Kedokteran dan Kesehatan Institut Teknologi Sepuluh November	gedung fakultas kedokteran dan kesehatan, kampus its lantai , Surabaya	-7.28062	112.79540	7	
+Dinas Kesehatan Kab Trenggalek	Trenggalek	-8.05847	111.70448	7	
+Institut Teknologi Kesehatan Cendekia Utama Kudus	Jalan Lingkar Kudus KM5	-6.82218	110.87606	7	
+Klinik Pratama Kesejahteraan XI Rungkut	Jalan Baruk Utara VIII aa/17, Surabaya	-7.31413	112.77785	7	h
+Sekolah Tinggi Ilmu Kesehatan Muhammadiyah Lamongan	Lamongan	-7.10591	112.38996	7	
+KesiLir viLLage	Jalan Raya Ambulu, Jember	-8.34682	113.58746	7	
+Kantor Kesbangpol Kab. Blora	Jalan KH Ahmad Dahlan 25, Blora	-6.96757	111.41123	7	
+Smk Kesehatan BIM Kota Mojokerto	Jalan Surodinawan 1 25, Mojokerto	-7.48618	112.41901	7	
+Politeknik Kesehatan Madiun	Jalan Imam Bonjol 1, Madiun	-7.62924	111.54379	7	
+Dinas Kesehatan Kabupaten Malang	Malang	-7.90500	112.61401	7	
+Promosi Kesehatan Dinkes PPKB Kab Trenggalek	Jalan Dr Sutomo 4, Trenggalek	-8.05825	111.70583	7	
+Gedung kesenian Kota Batu	Batu	-7.89030	112.53256	7	
+Sekolah Tinggi Ilmu Kesehatan Dian Husada	Mojokerto	-7.52863	112.41079	7	
+Wartini Nasa Skincare Kesehatan 085708122306	Jl Sumatera Rt 01 Rw 02 Togogan Srengat, Blitar	-8.06137	112.05657	7	
+Kali Kesongo	Bojonegoro	-7.34000	112.07695	7	
+BPJS Kesehatan	Jalan Jenderal Basuki Rahmad, Bojonegoro	-7.15969	111.89135	7	
+Madrasah Al Sirojuddin Batu Kessel Bandsel	Jln KH Sirojuddin longkak Ds Bandang Laok Kokop bkl madura j, Bangkalan	-6.95891	113.06042	7	
+Dinas Kesehatan Ponorogo	Rahmat, Gedung Terpadu, Jl. Basuki Rahmad No.2 Lt. 1, Ponorogo	-7.87339	111.47540	7	
+Dinas Kesehatan Kab. Gresik	Gresik	-7.16985	112.60123	7	
+Gedung Kesenian Padepokan Reyog	Jl. Pramuka No.19, Ponorogo	-7.86395	111.47895	7	
+Desa Kesilir	Jl. Ambulu, Jember	-8.33896	113.57871	7	
+Kantor Kesehatan Pelabuhan Banyuwangi	Jalan Raya Situbondo No. 51, Kalipuro, Banyuwangi	-8.12946	114.39812	7	
+Sekolah Tinggi Ilmu Kesehatan Nahdlatul Ulama Tuban	Jalan Letda Sucipto 211, Tuban	-6.88388	112.02172	7	
+Dinas Kesehatan	Gudang Kolor Kotasumenep	-7.01358	113.86412	7	
+Tentang Kesehatan	Mega Galaxy 16, Surabaya	-7.28317	112.78061	7	h
+Kantor Desa Kesamben	Jl. Jaksa Agung Suprapto No.01, Blitar	-8.14667	112.36726	7	
+Futsal Kesamben	Blitar	-8.14728	112.36095	7	
+Futsal RAYA kesamben	Blitar Kabupaten	-8.14551	112.36246	7	
+Warkop Jadah Bakar & STMJ @Pojok Pasar Kesamben	Blitar Kabupaten	-8.14641	112.36577	7	c
+Dinas Peternakan dan Kesehatan Hewan Kabupaten Pasuruan	Kompleks Pemerintah Kabupaten Pasuruan, Gedung Kapiten, Lant	-7.61056	112.82777	7	
+Dinas Kesehatan Tuban	Jl. Brawijaya No.3, Tuban	-6.90180	112.06599	7	h
+Dinas Kesehatan Pacitan	Jalan Letjen Suprapto 42, Pacitan	-8.20112	111.09332	7	
+Rumah Sakit Badan Kesehatan Ibu dan Anak	Jalan Ambulu 5, Jember	-8.33998	113.55814	7	h
+Akademi Analisis Kesehatan	Jalan Mega Mendung 7, Malang	-7.97039	112.60847	7	h
+Smk Kesehatan Terpadu Surabaya	Jalan Ngagel 89, Surabaya	-7.28255	112.74722	7	
+Gereja Ratu Rosari Kesatrian	Malang	-7.97640	112.62939	7	m
+Kesatria Outdoor	Jalan Bandar Rejo 3 Gang 2, Gg. Candi 4 No.27, RT.07/RW.05, Surabaya	-7.25238	112.64135	7	
+Kantor Bpjs Kesehatan Kota Batu	Jalan Brantas 24, Batu	-7.86870	112.52470	7	
+Desa Jombatan Kesamben Jombang	Desa Jombatan Kecamatan Kesamben Kabupaten Jombang Provinsi 	-7.46496	112.33128	7	c
+SMK Kesehatan Bhakti Husada PGRI Blora	Jl. Gatot Subroto, Blora	-6.96922	111.39621	7	
+KEDAI SUSU Kesoesoe	Jl. jend Sudirman ( Depan Kodim Wonogiri )	-7.81978	110.92249	7	c
+Dinas Peternakan Dan Kesehatan Hewan Kabupaten Lamongan	Jalan Kombespol 44, Lamongan	-7.12133	112.41750	7	
+Curah Kesa		-7.81667	114.32639	7	
+Lapangan Kesilir	Jl. Manggar, Jember	-8.34400	113.59233	7	
+Kantor Bpjs Kesehatan Blitar	Dander Talun, Blitar	-8.09067	112.28114	7	
+Poli kesehatan ibu & anak RS William Booth	Jalan Diponegoro Raya, Surabaya	-7.29185	112.73727	7	h
+BPJS Kesehatan	Jalan Tridarma, Komplek Ruko KIG Kav. A-25, Gresik	-7.15999	112.63490	7	
+Balai Desa Kesilir	Jalan Wuluhan, Jember	-8.34251	113.58659	7	
+MWC NU Kesamben	Mojokerto Kabupaten	-7.45863	112.34937	7	
+SMK Kesehatan Bakti Indonesia Medika	Jalan Basuki Rahmat 42 RT. 01 RW. 15, Probolinggo	-7.74685	113.22984	7	
+Gereja Bala Keselamatan	Jalan Citarum 19, Jember	-8.16879	113.70412	7	m
+Kelurahan Kesatrian	Malang	-7.97716	112.63880	7	
+Kelurahan Kesatrian	Malang	-7.97702	112.63470	7	
+︻ↂᴸ̳။٭٭_______________________ ‾‾/̳/̳'''''‾l̳l̳‾KESATRIA SENJA	Dusun Truwili. RT/RW. 006/011. Kel/Desa. Dimoro. Kecamatan. , Grobogan	-7.02350	110.91531	7	
+Puskesmas Kesamben	Jl. Sumobito - Kesamben Raya No.3A, Jombang	-7.46479	112.33674	7	
+Fakultas Ilmu Kesehatan Universitas Brawijaya	Gedung Keperawatan Universitas Brawijaya, Malang Kabupaten	-7.96954	112.59203	7	
+Kali Kesang	Tahunan	-7.16186	111.23931	7	
+Kali Kesek	Situbondo	-7.76251	113.71861	7	
+UPTD Kesehatan Kecamatan Sukorejo	Jl. Cemara No.163, Blitar Kota	-8.10885	112.15723	7	
+@ Dr. Hartanto ( Klinik bakti Kesuma )	Surabaya	-7.24939	112.76842	7	h
+Dinas Kesejahteraan Sosial	Pendem Jembrana	-8.35686	114.63587	7	
+Kantor Kesehatan Pelabuhan Kelas II Probolinggo	Jalan Tanjung Tembaga Baru, Probolinggo	-7.73357	113.21721	7	
+Fakultas Ilmu Kesehatan	Jl. Selomangleng No.1, Kediri Kota	-7.80945	111.97447	7	
+Nasi Kikil Kesukaan Gus Dur	Jombang	-7.57433	112.23649	7	f
+Sebeng Etan Ban Kesamben Blitar	Dsn.Sebeng, Ds.Pagergunung, Kesamben, Blitar Kabupaten	-8.15706	112.36750	7	
+Kesambi Tree's Park	Jatianom Jatilengger Ponggok, Blitar	-8.06691	112.12151	7	
+Kesiman Sukoreno Prigen	Kesiman - Candi - Sukoreno, Pasuruan Kabupaten	-7.64132	112.64786	7	
+Smk Kesehatan Terpadu Surabaya	Jalan Ngagel 89, Surabaya	-7.28730	112.74599	7	
+Fakultas Ilmu Kesehatan Umsida	Jl. Raya Lebo, Pilang, Sidoarjo	-7.44626	112.66445	7	
+Kesehatan	Jl. Tropodo 1, Sidoarjo	-7.35770	112.74768	7	
+Toko Rekamba Kesamben	Blitar Kabupaten	-8.15010	112.36578	7	
+Politeknik Kesehatan Depkes Malang Kampus 1	Jl. Srikoyo No.106, Jember	-8.14071	113.72044	7	
+Masjid jatiduwur kesambeN j0mbaNg	Jombang	-7.44257	112.29792	7	
+Gereja Bala Keselamatan Korps Blora	Jalan Gunung Sumbing 4, Blora	-6.96795	111.41689	7	m
+Kali Kesonggo	Sarirejo	-7.11816	111.14869	7	
+Dinas Peternakan dan Kesehatan Hewan Kabupaten Situbondo	Jl. Pb. Sudirman No.77c, Situbondo	-7.70912	113.98643	7	
+Laboratorium Kesehatan Daerah Dinas Kesehatan Kabupaten Rembang	Jalan Raden Saleh 3, Rembang	-6.70612	111.33987	7	
+Fakultas Kesehatan Universitas Islam Jember	Jl. Tidar No.19, Jember	-8.16954	113.72546	7	
+Sekolah Tinggi Ilmu Kesehatan Ngudia Husada Madura	Jalan RE. Martadinata 45 Wr 06, Bangkalan	-7.04990	112.72839	7	
+BPJS Kesehatan Kabupaten Kediri	Jl. Pb. Sudirman No.102, Kediri Kabupaten	-7.76558	112.18863	6	
+Smk Kesehatan Putra Waluya Bhakti	Sidoarjo	-7.39395	112.76344	6	
+Smk Kesehatan Putra Waluya Bhakti	Sidoarjo	-7.39532	112.76701	6	
+Tentang Kesehatan	Jl. Manyar kertoadi sukolilo surabaya	-7.28271	112.77892	6	h
+UPT Laboratorium Kesehatan Daerah	Jl. Dr. Wahidin Sudirohusodo No.702, Gresik	-7.16655	112.60721	6	
+Smk Kesehatan Bhakti Indonesia Medika Juwana	Jl. Raya Juwana Tayu KM 03smksmkkesbimjuwana@gmail.com, Pati	-6.72490	111.11855	6	
+RS Bala Keselamatan (Salvation Army)	Malang Kabupaten	-8.16981	112.69990	6	h
+Masjid Jamik Kesamben	Blitar Kabupaten	-8.14869	112.36552	6	m
+SMK Kesehatan Miftahul Jannah	Jalan Kaswari 18, Sragen	-7.41604	111.04359	6	
+Gereja Bala Keselamatan Korps Ngunut	Sumberejo Wetan Ngunut, Tulungagung	-8.11677	112.00652	6	m
+Sekolah Tinggi Ilmu Kesehatan	Jalan Medokan Semampir Indah 99, Surabaya	-7.30737	112.78837	6	
+Pusat Souvenir Kesilir Banyuwangi	Banyuwangi	-8.53698	114.12379	6	
+Sd Negeri Kesamben	Jombang	-7.46574	112.33583	6	
+Akademi Analis Kesehatan YPM	Jl. Raya Ngelom No.86, Taman, Sidoarjo	-7.34962	112.68893	6	
+Puskesmas Kesugihan	Puskesmas Kesugihan, Ponorogo	-7.84746	111.61236	6	h
+Bag. Ilmu Kesehatan Kulit dan Kelamin RSSA	Jalan Jaksa Agung Suprapto 2, Malang Kota	-7.97486	112.63165	6	
+dr. Anang Wibowo klinik kesehatan & Khitan	Jl. Adityawarman No.61, Jombang	-7.55309	112.23781	6	h
+Kesdam V Brawijaya	Jl. Patimura No.1, Malang Kota	-7.97073	112.63215	6	
+SMK Kesehatan Darussalam	Jl. Raya Modong No.5, Sidoarjo	-7.46279	112.64931	6	
+Pusat Souvenir Kesilir Banyuwangi	Banyuwangi	-8.53109	114.12631	6	
+Dep/SMF ILmu Kesehatan Anak FKUA/RSUD Dr. Sutomo Surabaya	Jalan Prof Dr Mustopo 8, Surabaya	-7.26770	112.75938	6	h
+Kantor Kesehatan Pelabuhan Pasuruan	Jl. Jend. S Parman No.80, Pasuruan	-7.63313	112.91924	6	
+Sekolah Tinggi Ilmu Kesehatan Insan Cendekia Medika	Jl. Halmahera No.33, Jombang	-7.55913	112.23932	6	
+Jual Bibit Tanaman Obat, Ramuan Berfermentasi, Dan Minuman Kesehatan	Jalan Desa Pikatan 20, Blitar	-8.05488	112.01353	6	h
+Politeknik Kesehatan Kemenkes Surabaya	Jalan Tripandita 6, Magetan	-7.63992	111.33249	6	
+Fakultas Kesehatan Masyarakat Universitas Jember	Jalan Kalimantan 37, Jember	-8.16424	113.71265	6	
+Rumah Daarut Taqwa Jatipandak Kesamben	Jalan Kesamben 22, Jombang	-7.46151	112.39201	6	
+Klinik Kesira	Perempatan Sleko.. Depan Polsek Jakenan - Pati, Jateng	-6.76177	111.15545	6	
+Perumahan Kesambi 2	Perum Kesambi 2 No 17, Tuban	-6.91174	112.04756	6	
+Sekolah Tinggi Ilmu Kesehatan Karya Husada Pare Kediri	Kediri Kabupaten	-7.76733	112.16311	6	
+Gereja Bala Keselamatan	Jalan P Diponegoro 51,Tasikagung,Rembang	-6.70373	111.33724	6	m
+Klinik Kesira Warasblas	Jl. Jaksa Agung Suprapto No.27, Pasuruan Kabupaten	-7.65077	112.68435	6	h
+Balai Kesehatan Kecamatan Wonoasri	Jalan Raya, Madiun	-7.57020	111.62370	6	
+UPTD Pendidikan Kecamatan Kesamben	JL. Malang - Blitar, Pagerwojo	-8.14614	112.36844	6	
+Gudang Farmasi Dinas Kesehatan Kota Batu	Jl. Samadi No.71, Batu	-7.87111	112.51337	6	h
+Dinas Peternakan dan Kesehatan Hewan	Jl. Trunojoyo No.Kavling 4, Malang Kabupaten	-8.14796	112.57566	6	
+Dewan Kesenian Kota Surabaya	Kompleks BALAI PEMUDA Jl. Gubernur Suryo No.15, Surabaya	-7.26406	112.74519	6	
+Kantor Desa Kesilir	Banyuwangi	-8.53759	114.10970	6	
+BPJS Kesehatan Kantor Cabang Tulungagung	Jalan Ki Mangunsarkoro 35, Tulungagung	-8.07495	111.90248	6	
+Balai Desa Kesamben	Jombang	-7.46122	112.33759	6	
+Badan Kesatuan Bangsa, Politik dan Perlindungan Masyarakat	Jalan A Yani 100, Malang Kota	-7.93853	112.64384	6	
+Atfg-8 Terapi Kesehatan & Kebugaran	Jalan Sentot Prawirodirjo 1, Jember	-8.18322	113.69096	6	
+Smk Kesehatan Pgri Magetan	Magetan	-7.64192	111.35308	6	
+Dinas Kesehatan Kab. Sumenep	Sumenep	-7.00185	113.86461	6	
+TPK Kesamben KPH Blitar	National Rte 3, Blitar	-8.14609	112.36060	6	
+SDN Kesatrian 1	Jl.Untung Suropati Selatan No.16, Malang Kota	-7.98144	112.64021	6	
+GPdI Kesamben	Jalan Raya, Blitar	-8.14610	112.36154	6	m
+Badan Kesatuan Bangsa dan Politik Kota Blitar	Blitar	-8.09897	112.16454	6	
+Klinik Kesehatan Yonif 509	Jember	-8.17716	113.72972	6	h
+Sekolah Tinggi Ilmu Kesehatan Icsada	Jalan Dr Wahidin Sudirohusodo 68, Bojonegoro	-7.15432	111.88402	6	
+BPJS Kesehatan Kantor Layanan Operasional Kabupaten Bondowoso	Jalan Letjen M T Haryono 57A, Bondowoso	-7.91679	113.81602	6	
+Badan Kesatuan Kebangsaan dan Politik Banyuwangi	Jalan KH Agus Salim 109, Banyuwangi	-8.22047	114.35417	6	
+Warung Bu Kesi	Jl. Raya Bromo No.33, Pasuruan	-7.70412	112.90128	6	f
+Klinik Kesehatan UTM	Kampus Universitas Trunojoyo Madura, Jl. Raya Telang, Kamal,	-7.12586	112.72176	6	h
+Dinas Kesehatan	Jalan Surapati 1, Jembrana	-8.35686	114.63728	6	
+Taman Makam Pahlawan Nasional Kesuma Negara Lamongan	Jalan Pahlawan Groyok Tumenggungan Kec. Lamongan	-7.11798	112.40278	6	
+Kantor Kesehatan Pelabuhan Kelas II Probolinggo	Situbondo	-7.70107	113.95272	6	
+"Bakso Kesatrian "Raja Tega""	Jalan Kesatrian 10, Malang	-7.97988	112.64223	6	f
+Yayasan Kesehatan Telkom	Jalan Ketintang 156, Surabaya	-7.30972	112.72772	6	
+Bp3mnu Sunan Ampel Kesambi Porong	Jl Raya Kesambi Porong Sidoarjo	-7.53288	112.67776	6	
+Gereja Bala Keselamatan Korps 3 Surabaya	Jl. Bendul Merisi Utara IV, Surabaya	-7.30684	112.74670	6	m
+Gereja Bala Keselamatan Korps Turen	Jl. Jend. A Yani No.91, Malang Kabupaten	-8.16967	112.69933	6	m
+Smk Kesehatan Bina Mandiri	Rembang	-6.70505	111.31142	6	
+Dinas Kesehatan Kab. Sragen	Jalan Raya Sukowati 599, Sragen	-7.42936	111.00990	6	
+UPT Laboratoratorium Dinas Kesehatan Kabupaten Wonogiri	Wonogiri	-7.80534	110.92062	6	h
+Jalan Kesembuhan Anggapraja Buana	Situbondo	-7.73314	113.92500	6	
+Toko Kalika Alkesmed Alat Kesehatan	Samping harapan variasi salam, Jl. Jend. Sudirman No.563, Kudus	-6.80415	110.86654	6	
+Kantor Kesehatan Pelabuhan Kelas 1 Surabaya Wilker Gresik	Jalan Harun Thohir Gang 9 11, Gresik	-7.15666	112.65930	6	h
+Wisata Religi Batu Ampar Bujuk Kesambi	Pamekasan	-7.09828	113.37958	6	
+Smks Kesehatan Nurul Ummah Babat	Lamongan	-7.08710	112.21700	6	
+Bank BRI KCP Kesamben	Jl. Raya Wlingi-Karangkates No.10, Blitar	-8.14607	112.36205	6	a
+Pusat rumah kesehatan kecantikan jawatimur	Jalan Jembatan 98, Malang	-8.14692	112.55605	6	
+SMK Kesehatan Adi Husada	Jalan Mayjen Wiyono 11, Malang	-7.97870	112.64751	6	
+UKM Kesenian Universitas Jember	Jl Kalimantan 1 No 1 Kampus Tegal Boto UNEJ, Jember	-8.16216	113.71466	6	
+UPTD Kesehatan Puskesmas Sukorejo	Pasuruan	-7.72060	112.71951	6	h
+Kantor Kesyahbandaran Utama Tanjung Perak	Surabaya	-7.19634	112.73404	6	
+Perumahan Royal Kesuma Piranha	Malang Kota	-7.93319	112.63487	6	
+Datasemen Kesehatan Wilayah Madiun Dkt	81, Ponorogo	-7.86474	111.46516	6	h
+UNIT Kesamben Blitar	Jl. Raya Kesamben, RT.01 RW05, Blitar	-8.14642	112.36338	6	a
+SMK Kesehatan	Jalan Raya Sudimoro 1, Sidoarjo	-7.46855	112.66068	6	
+Lembaga Kesejahteraan Sosial Anak - LKSA "Sunan Kalijaga"	Jalan Diwek 12, Jombang	-7.57184	112.25014	6	
+SMK Farmasi/Kesehatan Mojokerto	Jl. Raya Jabon Km. 07 Mojoanyar, Mojokerto	-7.49387	112.45478	6	
+Pusat Riset Keselamatan Pasien Universitas Airlangga	Jalan Dr Ir Haji Soekarno 200, Surabaya	-7.27418	112.78191	6	
+Madrasah Tsanawiyah Negeri Kesamben	Jalan Carangrejo, Jombang	-7.49886	112.33858	6	
+Gudang Farmasi Dinas Kesehatan	Mayor Sugianyar, Jembrana	-8.35475	114.63454	6	
+Balai Besar Laboratorium Kesehatan	Karangmenjangan 18, Surabaya	-7.27004	112.75990	6	
+Dewan Kesenian Jawa Timur	Jl. Genteng Kali No.85, Surabaya	-7.25663	112.74007	6	
+SDN 2 Kesilir	Jl.Kamboja Barat No 6 Kesilir Siliragung, Banyuwangi	-8.53698	114.12379	6	
+SD Negeri 06 Kesatrian	Jalan Kesatrian Dalam, Kesatrian, Blimbing, Malang	-7.97942	112.64335	6	
+Konten keseharian keluarga kecil	Krikilan kalipang - grati - Pasuruan	-7.73152	112.99799	6	f
+Pusat Penelitian dan Pengembangan Manajemen dan Humaniora Kesehatan	Jl. Indrapura No.17, Surabaya	-7.24033	112.73153	6	h
+Perumahan Taman Kesilir Indah Blok F5	Banyuwangi	-8.55488	114.11427	5	
+Smks Kesehatan Nurul Ummah Babat	Lamongan	-7.10110	112.20584	5	
+Smk Kesehatan Bojonegoro	Jalan Lisman 2, Bojonegoro	-7.16408	111.89086	5	
+Balai Desa Kesambi	Jl. Raya Kesambi No.1, Kudus	-6.83301	110.89949	5	
+Bank Jombang Kecamatan Kesamben	Jombang	-7.46179	112.33739	5	a
+Kecamatan Kesamben	Kesamben, Blitar	-8.14606	112.36251	5	
+Raya Futsal Kesamben	Jalan Raya timur Perhutani, Barat Stasiun Kesamben, Blitar	-8.16385	112.36732	5	
+Puskesmas Kesambon	Malang Kabupaten	-7.78222	112.30964	5	h
+Politeknik Kesehatan Kemenkes Surabaya	Jalan Pahlawan 173, Sidoarjo	-7.44995	112.70621	5	
+Klinik Kesatria Husada Utama	Jl. Raya Mastrip No.396, Surabaya	-7.33843	112.70000	5	h
+SMK Kesehatan Wijaya Husada Trenggalek	Jalan Sukarno Hatta 6, Trenggalek	-8.07576	111.70380	5	
+Nutrisi kesehatan kecantikan stamina	jln sendang coyo nanggungan rt 05 rw 03 desa jatiharjo kec p, Grobogan	-7.14603	111.06319	5	f
+Kesenian Tongklek "Singo Legino" Desa Dagan, Solokuro, Lamongan	Desa Dagan RT/RW 003/001 Kecamatan Solokuro, Lamongan	-6.90746	112.39828	5	
+Smk Kesehatan Bojonegoro	Jalan Lisman 2, Bojonegoro	-7.14345	111.90186	5	
+SMK Kesehatan Bakti Medika Ngawi	Jalan Raya Ngawi-Madiun, Km. 03	-7.43714	111.43883	5	
+Poltekkes Surabaya Jurusan Kesehatan Lingkungan	Jalan Menur 80, Surabaya	-7.28435	112.76247	5	
+Kantor Desa Kesilir	Jl. Ambulu, Jember	-8.34254	113.58665	5	
+TPQ Al-Azhar Kesamben	Jalan Imam Bonjol 12, Jombang	-7.45906	112.33702	5	
+Kantor Desa Kesambirampak	Jalan Raya Asembagus, Situbondo	-7.69076	114.06241	5	
+Badan Kesatuan Bangsa dan Politik Kabupaten Pamekasan	Jalan KH Agus Salim 44, Pamekasan	-7.15693	113.48402	5	
+Polsek Kesamben	Jl. Raya Gedek - Ploso, Jombang	-7.46589	112.33656	5	
+MWC NU Kesamben Blitar	Sembung Pagergunung Kesamben, Blitar	-8.13705	112.38567	5	
+Kesehatan Herbal Nasa	Jalan Ngrambe 13, Ngawi	-7.51177	111.20840	5	
+Kantor Kesehatan	Jalan Tanjung Tembaga Baru, Probolinggo	-7.73441	113.21770	5	h
+SDN 2 Kesilir	Jl.Kamboja Barat No 6 Kesilir Siliragung, Banyuwangi	-8.52636	114.11115	5	
+Lab Kesmavet FKH UNAIR	Kampus C Mulyorejo, Surabaya	-7.27004	112.78769	5	
+Detasemen Kesehatan Wilayah Mojokerto	Mojokerto	-7.46388	112.43356	5	
+SMK Kesehatan Bhakti Bangsa Medika	Jl. Raya Panglima Sudirman, Pasuruan	-7.71791	113.07174	5	
+Pondok Kesehatan Desa Sidowangi	Unnamed Road, Banyuwangi	-7.95689	114.37342	5	
+Sekolah Tinggi Ilmu Kesehatan Bhakti Mulya Pare	Jalan Matahari 1, Kediri Kabupaten	-7.76462	112.18346	5	
+Balai Pelayanan Kesehatan Kecil, Khusus, dan Berkelanjutan	Jl. Raya Nguter No.01, Sukoharjo	-7.73213	110.87081	5	
+BPJS Kesehatan Cab. Pamekasan	Jl. Raya Panglegur No.46, Pamekasan	-7.18888	113.47644	5	
+Pura Kesawa Kusuma Natha	Unnamed Road, Banyuwangi	-8.38404	114.33289	5	m
+Kopi Keshatan	dsn lumpang.ds sedapurklagen.benjeng gresik	-7.26408	112.47401	5	c
+Gereja Bala Keselamatan Korps Banyuwangi	Jl. KH. Wahid Hasyim No.46, Banyuwangi	-8.21662	114.37207	5	m
+Kesatrian Dalam K73	Jl. Kesatrian Dalam, Malang Kota	-7.97921	112.64308	5	
+Kesieegtart	Panorama, Jalan Suropati 74, Batu	-7.88414	112.53497	5	f
+Warung Makan Kestu	Jember	-8.13441	113.41548	5	f
+Padepokan Kesenian Jaranan Karyo Budoyo	Jl. Sragi, Banyuwangi	-8.27817	114.18576	5	
+Sekolah Tinggi Ilmu Kesehatan Kepanjen	Jalan Trunojoyo 16, Malang Kabupaten	-8.14645	112.56951	5	
+Sekolah Tinggi Ilmu Kesehatan Hafshawaty Pesantren Zainul Hasan	Jl. Raya Genggong Pajarakan Probolinggo	-7.85195	113.28565	5	
+Museum Kesehatan Jiwa	RSJ Dr. Radjiman Wediodiningrat, Malang Kabupaten	-7.82515	112.71439	5	
+Klinik Kheiria Dr. H. Muhammad Al Muhdar M.Kes	Jalan Hasanuddin, Situbondo	-7.70861	113.99773	5	h
+Balai desa wuluh kecamatan kesamben jombang	Desa Wuluh Kesamben Jombang, Mojokerto Kabupaten	-7.45583	112.36124	5	m
+SMK Kesehatan Sakinah	Jl. Patimura No.177, Pasuruan	-7.65174	112.91403	5	
+SDN 2 Keser	Blora	-6.92251	111.43036	5	
+Balai Kesehatan Lanal Malang	Jalan Menari, Malang	-7.99181	112.62606	5	h
+Smks Kesehatan Widya Usadha Besuki	JL. RAYA BESUKI-SITUBONDO KM. 2 DEMUNG - SITUBONDO	-7.73330	113.70911	5	
+NU Jombatan Kesamben	Jombang	-7.46027	112.30720	5	
+Balai Besar Teknik Kesehatan Lingkungan dan Pemberantasan Penyakit Men	Jalan Sidoluhur 12, Surabaya	-7.24151	112.73203	5	
+SMP Harapan Kesamben	Jombang	-7.45615	112.31868	5	
+PR NU Pojokkulon Kesamben	Jombang	-7.45712	112.28213	5	
+Kantor Dinas Kesehatan	Malang	-7.94631	112.63985	5	
+Sedot wc kesamben jombang 081234422612	Jombang, Gresik	-7.32550	112.55498	5	
+UPT Balai Hiperkes dan Keselamatan Kerja Surabaya	Jl. Dukuh Menanggal Sel. No.122, Surabaya	-7.34135	112.71994	5	
+IftithaR Gallery - Suplier Kesenian Jaranan dan Barongan	jl. raya sumber jiput kelurahan Rejomulyo Kota Kediri	-7.85585	112.01784	5	s
+Smk Kesehatan Bhakti Indonesia Medika Juwana	Jalan Bajo 7, Pati	-6.70550	111.15160	5	
+SD Negeri Kesamben 01	Jl. Garuda No.38, Malang Kabupaten	-8.06391	112.56983	5	
+Depot Bakso Mie Ayam Mbak Kesi	Jl. Kendal Geneng, RT.06/RW.02, Jawa	-7.53614	111.36402	5	f
+Kesenian Malang Raya	Jl.sanan, Malang	-7.96084	112.64307	5	
+SMK NU Kesehatan Tulungagung	Jl. Jaksa Agung Suprapto, Kampungdalem, Kec. Tulungagung, Ka	-8.06262	111.90729	5	
+Klinik Kesehatan Ar Razy	Malang	-7.98899	112.61289	5	h
+Dinas Kesehatan Kab Tuban	Tuban	-6.90581	112.06004	5	
+Konsultasi Kesehatan Milagros Indonesia	Jalan Mulyosari Bpd 16, Surabaya	-7.26481	112.80080	5	
+teh kesehatan leafy	perumahan Jl. Gate Garden Juanda 2 No.49, Sidoarjo	-7.36723	112.77975	5	c
+Akademi Teknik dan Keselamatan Penerbangan Surabaya	Surabaya	-7.21303	112.77795	5	
+Konsultan kecantikkan Dan kesehatan	Jalan Raya Sidogiri 5, Pasuruan	-7.67163	112.84918	5	
+Konsultan kecantikkan Dan kesehatan	Jalan Raya Sidogiri 5, Pasuruan	-7.67089	112.83762	5	
+SD Negeri Kesamben 01	Malang Kabupaten	-8.06122	112.56258	5	
+Stokist Nasa Kesamben Jombang 085730314842	Jalan Kesamben 8, Jombang	-7.46496	112.33128	5	
+Balai Pengamanan Fasilitas Kesehatan	Karang Menjangan, Sidoarjo	-7.37513	112.79197	5	
+Warkop Kesatrian	Jl. Terusan Kesatrian No.E 36, Malang Kota	-7.98078	112.64117	5	c
+Wisata Alam Kesek	Unnamed Road, Bangkalan	-7.16114	112.77228	5	
+Nurul Jamilah konsultan kecantikan dan kesehatan	Jalan Raya Sidogiri 5, Pasuruan	-7.67089	112.83762	5	
+Masjid manbaul abbror sumber suko kesilir	Desa Kesilir Kecamatan Siliragung, Banyuwangi	-8.58747	114.12424	5	
+Gudang Farmasi Kesehatan Kota Surabaya	Surabaya	-7.32646	112.77139	5	
+Nurul Jamilah konsultan kecantikan dan kesehatan	Jalan Raya Sidogiri 5, Pasuruan	-7.66486	112.82908	5	
+Infokom Ansor Kesamben	Dsn Sapon Ds Jombatan Kecamatan Kesamben, Mojokerto Kabupaten	-7.45990	112.36137	5	
+BPJS Kesehatan	Jl. Aloon-Aloon Utara No.4, Madiun	-7.62807	111.51679	5	
+Desa Pagergunung, Kesamben	Jalan Raya Malang Blitar	-8.10223	112.15912	5	
+Sekolah Tinggi Ilmu Kesehatan Surabaya	Surabaya	-7.27562	112.71168	5	
+Dinas Peternakan "Upt. Lab. Keswan"	Jalan Ledak Dowo, Malang Kabupaten	-7.95390	112.72791	5	
+Museum Kesehatana Jiwa Lawang	JL.A Yani, Pasuruan	-7.81503	112.71694	5	
+Red Koffiee "Kopi Kesehatan Pria & Wanita"	Jalan Perum Cahaya Permata VI/6, Kediri	-7.84567	112.03526	5	c
+Kesbangpol Kota Kediri	Jl. Jaksa Agung Suprapto No.30, Kediri Kota	-7.80590	112.00475	5	
+UPT SD Negeri Kesamben 07	Jl. Raya Pagerwojo No.2, Blitar	-8.14326	112.37215	5	
+Bag Kesra Pemkab Jember	Jalan Sudarman, Jember	-8.17214	113.69971	5	
+SEWA Rental ALKES Alat Kesehatan Malang	Jalan Kapi Sraba Raya 2, Malang	-7.96244	112.66634	5	h
+Laboratorium Patologi Anatomi Kessima Medika	Jalan Sumba 11, Malang	-7.98795	112.62487	5	h
+Pusat layanan kesehatan vitalitas	jl hj mansyur probolinggo	-7.74332	113.21580	5	
+Kantor Badan Kesatuan Bangsa dan Politik	Jalan A Yani 100, Malang	-8.16970	112.69807	5	
+Kopi kesehatan herbal redkaffe	Jalan Akim Kayat Gang 3 49, Gresik	-7.15753	112.65125	5	c
+Poltekes Surabaya Jurusan Analis Kesehatan	Jalan Karang Menjangan, Surabaya	-7.27033	112.76227	5	
+0812 1776 0588 Golo Gingseng, Kesagi, M Ganik	Pasuruan	-7.75984	112.69360	5	h
+Dinas Kesehatan	Komplek Perkantoran Cangakan, Karanganyar	-7.59478	110.94199	5	
+Makanan Kesehatan Herbal Tiens	perum ykp depan UPN, Jl. Rungkut Asri Timur XIV No.27, Surabaya	-7.33004	112.78339	5	
+Sekolah Tinggi Ilmu Kesehatan Yarsi Surabaya	Surabaya	-7.30473	112.73376	5	
+Lapangan Sepakbola Kesamben	Blitar	-8.14556	112.35844	5	
+Gereja Bala Keselamatan	Jl. Raya Blora - Cepu, Gang Pasar No. 69-70, Jepon	-6.97400	111.48051	5	m
+SMP Negeri 2 Kesamben	Jombang	-7.47009	112.29860	5	
+Gereja Bala Keselamatan Korps Jember	Jl. Citarum No.25, Jember	-8.16874	113.70489	5	m
+Klinik Kesehatan Jiwa	RSJ Dr. Radjiman Wediodiningrat, Malang Kabupaten	-7.82369	112.71809	5	h
+Lab bakteriologi Analis kesehatan	Jalan Karang Menjangan 18A, Surabaya	-7.26934	112.76291	5	
+SMA Pemuda Kesamben	Jalan Jenderal A Yani 46, Kesamben, Blitar	-8.09101	112.32429	5	
+Smks Kesehatan Mulia Husada	Sumenep	-7.01402	113.85897	5	
+BJM Kesamben	Jombang	-7.46282	112.35088	5	a
+Gamg Kesatrian dalam	Malang Kota	-7.97953	112.64203	5	
+TK ABA Kesamben	Unnamed Road, Blitar	-8.14103	112.36360	5	

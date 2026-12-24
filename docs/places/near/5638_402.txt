@@ -1,0 +1,48 @@
+Prilla Sport Arena	Jalan Raya Soetomo, Malang Kabupaten	-8.04001	112.76903	9	
+Masjid Besar Sabilal Muhtadin	Jl. Raya Subandi, Malang Kabupaten	-8.04129	112.77094	9	m
+Pasar Wonomulyo	Jalan Wonorejo, Malang Kabupaten	-8.04155	112.77058	9	f
+Satu cell	Jl. Wates Kulon No.1A, Malang Kabupaten	-8.04048	112.76931	9	
+Eksotika Poncokusumo	Jalan Raya Wonorejo 4, Malang Kabupaten	-8.04239	112.77293	9	
+Eksotika Poncokusumo	Jalan Raya Wonorejo 4, Malang Kabupaten	-8.05084	112.77042	9	
+SMK NU Sunan Ampel	Jl. Raya Subandi, Malang Kabupaten	-8.04168	112.77225	9	
+SDN 01 Wonomulyo	Jl. Raya Karangnongko, Malang Kabupaten	-8.04161	112.76896	9	
+SMP Sunan Ampel	Jl. Raya Subandi No.59, Malang Kabupaten	-8.04154	112.77148	8	
+Boto Abang	Jl. Raya Subandi No.5, Malang Kabupaten	-8.04193	112.77229	8	c
+Sangkar Garuda Sakti	Dusun Paras 19, Malang Kabupaten	-8.04721	112.77034	8	
+UPT Puskesmas Poncokusumo	Jl. Raya Paras No.101, Malang Kabupaten	-8.04398	112.77000	8	
+ATM Mandiri Koperasi Lestari Poncokusumo	Jl. Sutomo No.29, Malang Kabupaten	-8.04140	112.76913	8	a
+MI KH Hasyim Asy'ari	Jl. Raya No. 34, Karangnongko, Poncokusumo, Malang Kabupaten	-8.04814	112.76193	8	
+Nisfa Foto Copy dan Studio Foto	Jalan Raya, Malang Kabupaten	-8.04174	112.77177	8	
+Rumah Jahit Neza	Jl. Kenanga, Malang Kabupaten	-8.04587	112.76315	8	
+Kantor kwaran	Jalan Raya Wonorejo 4, Malang Kabupaten	-8.04240	112.77282	8	
+Wisata Umkm	Malang Kabupaten	-8.05204	112.76089	7	
+Kantor Kecamatan Poncokusumo	Jl. Raya Wonorejo, Poncokusumo	-8.04230	112.77200	7	
+Koramil 0818/24 Poncokusumo	Jl Raya Soetomono No : 48 Wonomulyo, Malang	-8.04173	112.76904	7	
+Jamur Restu Bunda	Jl. Raya Wonorejo Poncokusumo Malang	-8.04145	112.77100	7	
+Masjid Jami' Babussalam	Jalan Raya, Malang Kabupaten	-8.04798	112.76227	7	m
+Modern Klinik	Jl. Sutomo No.90, Malang Kabupaten	-8.04343	112.76739	7	h
+Dwi Mulia Cctv	rt12, RW.4, Malang Kabupaten	-8.04244	112.76929	7	
+Wonorejo Kec Poncokusumo	Jalan Raya Wonorejo Kec. Poncokusumo, Malang	-8.04145	112.77100	6	
+Lapangan Wates Wonomulyo	Jl. Raya Subandi No.53, Malang Kabupaten	-8.04190	112.77105	6	
+POLSEK Ponco Kusumo	Malang Kabupaten	-8.04285	112.76838	6	
+SGS agroteknopark	Jl. Raya Paras No.18, Paras, Karangnongko, Kec. Poncokusumo,	-8.04861	112.76219	6	
+Pawon Luwe Cafe	Jl. Sutomo No.52, Malang Kabupaten	-8.04170	112.76901	6	f
+Pemdes Wonorejo	Desa Wonorejo 6, Malang	-8.04387	112.77883	6	
+Lestari Makmur Swalayan	Jl. Raya Wonomulyo No. 44, Malang Kabupaten	-8.04836	112.76369	6	f
+SMP PGRI Poncokusumo	Jl. Raya Paras No.805, Malang Kabupaten	-8.04696	112.77079	6	
+Lembah Bromo	Desa Wisata Wringinanom, Jalan Raya 12, Malang	-8.05306	112.76054	5	f
+Village Office Karangnongko	Jalan Raya, Malang Kabupaten	-8.04699	112.76370	5	
+Toko Loma Casila	Malang Kabupaten	-8.04144	112.77113	5	
+Koperasi Lestari Makmur	Jl. Raya Karangnongko, Malang Kabupaten	-8.04144	112.76902	5	f
+Jeep Bromo Semeru	wates, Malang Kabupaten	-8.04323	112.77002	5	
+Batik Selaras Karangnongko	Jln mawar, RT.01/RW.01, Malang Kabupaten	-8.04371	112.76562	5	
+Kantor Pemkab Malang (baru)	JL. Panji Suroso, Malang Kabupaten	-8.04894	112.76225	5	
+Sumber jamban argosuko wangkal lor	wangkal lor, Malang	-8.05306	112.76054	4	
+Daffa Bakery	Jl. Raya Paras No.20, Malang Kabupaten	-8.04965	112.77033	4	f
+RA Al-Ittihad	Jl. Raya Paras, Malang Kabupaten	-8.04825	112.77091	3	
+Bank Rakyat Indonesia	Jalan Raya Ngebruk 34, Malang Kabupaten	-8.04837	112.76228	3	a
+Kedai Mewah	Jl. Raya Wonorejo, RT.01/RW.01, Malang Kabupaten	-8.04237	112.77349	3	f
+RA Perwanida 3	Jl. Raya Karangnongko No.34, Malang Kabupaten	-8.04838	112.76225	3	
+Rumah Pelangi	Jl. Raya Karangnongko, Malang Kabupaten	-8.04212	112.76866	3	
+official.osis_esensip	Dusun Paras 8, Malang	-8.05299	112.77180	3	
+Gerai Casila	Wonorejo, Jl. Raya Wonorejo, Malang Kabupaten	-8.04209	112.77270	3	

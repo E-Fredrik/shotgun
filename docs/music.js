@@ -170,7 +170,7 @@ function build() {
     el("button.open", { onclick: () => openMusic(), ariaLabel: "Open music" }, art(), el("div", {}, el("div.title.two"), el("small.sub.two"))), keys(), wake());
   if (!loggedIn()) return buildSetup();
   $("#music").replaceChildren(
-    el(".card.player", {}, art(), el("div", {},
+    el(".player", {}, art(), el("div", {},
       el(".row", {}, el("div", { style: "flex:1;min-width:0" }, el("h2.title.one"), el("div.sub.one.dim")), el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle"))),
       el("button.soft.move", { onclick: moveHere }), el("p.why"), el(".bar", {}, el("span"), el("i"), el("span")), keys(), wake())),
     el(".lists"));
@@ -182,10 +182,10 @@ function buildSetup() {
   const go = el("button.big", { onclick: () => logIn(id.value.trim()) }, "Log in");
   const check = () => (go.disabled = !/^[\w-]{8,64}$/.test(id.value.trim()));
   id.addEventListener("input", check); check();
-  $("#music").replaceChildren(el(".card.setup", {},
+  $("#music").replaceChildren(el(".setup", {},
     el("h2", {}, "Connect Spotify"), el("p.why"),
     el("p", {}, "1. Open the Spotify developer page and create an app. Tick Web API."),
-    el(".row", {}, el("a.soft", { href: "https://developer.spotify.com/dashboard", target: "_blank", rel: "noopener", style: "display:grid;place-items:center;color:#fff;text-decoration:none" }, "Open the page"),
+    el(".row", {}, el("a.soft", { href: "https://developer.spotify.com/dashboard", target: "_blank", rel: "noopener", style: "display:grid;place-items:center;text-decoration:none" }, "Open the page"),
       el("button.soft", { onclick: () => navigator.clipboard.writeText(REDIRECT).then(() => toast("Copied"), () => toast("Hold the address to copy it")) }, "Copy redirect URI")),
     el("p", {}, "2. Use this as the redirect URI: ", el("code", {}, REDIRECT)),
     el("p", {}, "3. Paste the app's Client ID here, then log in. This needs Spotify Premium."),
@@ -193,7 +193,7 @@ function buildSetup() {
 }
 
 function renderLists() {
-  $("#music .lists")?.replaceChildren(...s.lists.map((l) => el("button.card.list", { ariaLabel: "Play " + l.name, onclick: () => run(() => start({ context_uri: l.uri })) }, el("img.art", { alt: "", src: l.art ?? "icon-180.png", loading: "lazy", referrerPolicy: "no-referrer" }), el("span.two", {}, l.name))));
+  $("#music .lists")?.replaceChildren(...s.lists.map((l) => el("button.list", { ariaLabel: "Play " + l.name, onclick: () => run(() => start({ context_uri: l.uri })) }, el("img.art", { alt: "", src: l.art ?? "icon-180.png", loading: "lazy", referrerPolicy: "no-referrer" }), el("span.two", {}, l.name))));
 }
 
 function statusLine(trouble) {

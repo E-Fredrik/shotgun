@@ -1,0 +1,91 @@
+Kajoetangan Food Court	Jl. Jenderal Basuki Rahmat No.48, Malang Kota	-7.97755	112.62946	9	f
+Bakmi Jogja Kajoetangan	Bakmi Jogja Fit Everyday, Malang	-7.96671	112.66098	9	f
+Grand Citihub Hotel @Kajoetangan	Jl. Jenderal Basuki Rahmat No.56, Malang Kota	-7.97715	112.62948	9	
+Kebuli Cak Kaji	Jalan Pangandaran 6, Jember	-8.15199	113.74245	9	f
+Garru Alas Tukbuntung Kaji Wek	Jalan Tuk Buntung Cepu, Blora	-7.15177	111.58972	9	f
+Kajja Coffee	Jalan Garuda 8, Sidoarjo	-7.37416	112.73572	9	c
+Toko Kaji Elektronik	Jalan Kuwu, Grobogan	-7.12421	111.12345	9	
+Kolam Renang Krida Tirta Kajen Wonogiri	Jl. Pisang No.10, Wonogiri	-7.81705	110.92735	9	
+Pasar Kajang	Jl. Raya Kajang No.2, Madiun Kabupaten	-7.54665	111.54261	9	f
+Toko Kayu Kajeng Jaya	Ruko Pasar Wisata, Jalan Raya Desa No.3, Magetan	-7.68244	111.25346	9	
+JK Printing & Sablon Kajen-Pati	Jl. KH Ahmad Mutamakkin, Pati	-6.75055	111.01604	9	
+Ronde Sulfat Asli Cabang Pujasera Kajoetangan	Jl. Jenderal Basuki Rahmat No.48, Malang Kota	-7.97756	112.62955	9	f
+Musholla Faidlurrohman (Langgar Kaji Katsur)	Cendono, RT.05/RW.03, Kudus	-6.73989	110.86177	8	m
+SD Negeri 2 Kajarharjo	Jalan Lapangan Gunung Raung Dsn. Gunung Raung, Banyuwangi	-8.25692	114.01991	8	
+Pujasera Kaji Gopar	Jl. Mardian No.11, Batu	-7.85993	112.53922	8	f
+Istana Kajar	Jl. Grape No.01, Madiun	-7.69335	111.62567	8	c
+Waroeng mbok tin kajar	Jalan Raya Gemboong Colo KM/2, Kudus	-6.70958	110.93320	8	f
+Kajat Cell	Jl. Ahmad Yani No.111, Blora	-6.95735	111.42533	8	
+Pasar Krempyeng Heritage Kajoetangan	Jl. Semeru Gg. 1 No.1081, Malang Kota	-7.97761	112.62842	8	f
+JA Kajen Giri	Jl. Sunan Prapen No.1 no 9, RW.02, Gresik	-7.17120	112.63091	8	c
+Lembaga Kajian dan Pengembangan Sumberdaya Manusia Nahdlatul Ulama	Jl. Wisnu Wardhana No.40, Jombang	-7.55484	112.23991	8	
+pentol kabul kajate	Jl. Aryo Bebangah No.120, Sidoarjo	-7.37018	112.72054	8	f
+Pujasera Kajoetangan	Jalan Jenderal Basuki Rahmat 49, Malang	-7.97675	112.62946	8	f
+PKBM Tahfidz Cendekia Mulia Kajar	Jalan Raya Pati-Tayu KM/10	-6.73097	111.05276	8	
+Warung Bu Kaji	Jalan Kyai Jl. KH. Wahid Hasyim No.15, Lumajang	-8.13050	113.22235	8	f
+De'Kajoetangan 1880 Planet Nasi Goreng	Jl. Jenderal Basuki Rahmat No.69, Malang Kota	-7.97732	112.62907	8	f
+Bli Badre Kajoetangan	Jalan Jenderal Basuki Rahmat 48, Malang Kota	-7.97690	112.62971	8	f
+Kali Kajar (vattendrag i Indonesien, Jawa Timur, lat -7,98, long 112,3		-7.97667	112.36167	8	
+Kali Kajar (vattendrag i Indonesien, Jawa Timur, lat -7,99, long 112,1	Blitar	-7.99111	112.15277	8	
+Getuk I Kajar Bu Kanthi	Jl. Raya Jurang, Kudus	-6.70396	110.88601	8	f
+Kali Kajar	Banyuwangi	-8.24285	114.18384	8	
+Kali Kajar (vattendrag i Indonesien, Jawa Timur, lat -8,02, long 112,0	Blitar	-8.01583	112.08362	8	
+Kali Kajar (vattendrag i Indonesien, Jawa Tengah, lat -6,77, long 110,		-6.76889	110.91306	7	
+Griyo Kajeng by Krajan	Jalan Rusman 16A, Batu	-7.83607	112.52690	7	
+Pantai Kajaran	Desa Gajahrejo, Kecamatan Gedangan, Kabupaten Malang, Jawa T	-8.43115	112.62004	7	
+KajumskiStudio	Jalan Imam Bonjol 68, Batu	-7.88030	112.53044	7	
+Gunung Kajangkasa	Lumajang	-8.21611	113.02389	7	
+Sungai Kajuron		-8.04722	110.97945	7	
+Kali Kajen (periodiskt vattendrag)		-7.98778	114.19862	7	
+Sdn 1 Kajar Kec.gunem	Desa Kajar Kec.Gunem, Kecamatan Gunem	-6.88158	111.48174	7	
+De'kajoetangann1880	Jl. Jendral Basuki Rahmat 69, Kecamatan Klojen	-7.97727	112.62897	7	f
+Bakmi Jogja Kajoetangan	Jl. Jenderal Basuki Rahmat No. 18, Kecamatan Klojen	-7.97943	112.62972	7	f
+Bakso Bakar Bu Kaji Klojen	Jl. Cokroaminoto No.02, Klojen, Malang	-7.97326	112.63689	7	f
+Makam Mbah Kaji ( Sarintem)	ndandang, Kecamatan Beji	-7.58975	112.78316	7	
+Es Teh Istimewa Kajaba Sumput	Jalan Raya Sumput RT. 3 RW. 2 no. 90, Kecamatan Sidoarjo	-7.43764	112.68288	7	c
+Geprek KaJe	Jombang	-7.62974	112.28758	7	
+Kali Kajartengguli	Sidoarjo	-7.47500	112.64639	7	
+Kali Kajarharjo		-8.27556	114.03889	7	
+Kampoeng Heritage Kajoetangan	Jl. Widodaren, Malang Kota	-7.97898	112.62766	7	
+Kantor Desa Kajarharjo	kalibaru, Banyuwangi	-8.29096	114.00473	7	
+Asrama Puteri Attanwir Kajuk Sampang	Sampang	-7.19731	113.25018	7	
+Pondok Pesantren Assirojiyyah Kajuk	Jl. Pemuda, Sampang	-7.19813	113.24824	7	
+Kali Kajarolo		-8.31667	114.03334	7	
+Patapan, Kajuanak, Galis, Bangkalan	patapan, kajuanak, galis, bangkalan	-7.02961	112.75991	7	
+Kali Kajar (periodiskt vattendrag)		-8.05806	112.41806	7	
+Muhammad Vermak levis Kajar Sumberjati	dusun kajar sumberjati, Jember	-8.18930	113.88548	7	
+Tegalgondo Kajarharjo Kalibaru Banyuwangi	Banyuwangi	-8.29775	114.00964	7	
+Kajen City	Wonogiri	-7.81724	110.92702	7	
+GPdI Sejahtera Kajang	Jl. Raya Mojorejo, Batu	-7.89726	112.56518	7	m
+Kajar Raya	Batu	-7.86471	112.53773	7	
+Kaji Bebek Group	Jl. Warujayeng - Kediri, RT/RW 03/05 Krajan Utara, Kampung B, Nganjuk	-7.60564	111.99705	6	
+MTs. Miftahul Munir Kajuanak Galis Bangkalan	kajuanak, Bangkalan	-7.14285	112.95811	6	
+Kajian Sunnah Ngawi 1	Jln. Panjaitan jururejo Ngawi	-7.37491	111.22305	6	
+Kajian Umum Muhajirin	Jalan Manukan Mulyo II 9, Surabaya	-7.26355	112.66196	6	
+Waroeng Kaja Pedas	Probolinggo	-7.75184	113.17500	6	f
+Omah Kajang	Jl. Mojowarno No.53, RT.20/RW.03, Batu	-7.89870	112.56020	6	
+Kajarharjo	Kalibaru	-8.23382	114.03471	6	
+Balai Desa Kajar	Ds. Kajar, Gunem	-6.88188	111.48020	6	
+Kajawan Handcrafted Drinks	Jalan Arief Rahman Hakim 40, Surabaya	-7.29039	112.79005	6	c
+SD Negeri 1 Kajarharjo	Banyuwangi	-8.29547	114.00473	6	
+Bu Kaji Klojen	Jalan HOS Cokroaminoto 2, Malang	-7.97139	112.63635	6	f
+KaJI arsitek	Firdaus Mansion G-7, RT.1/RW.9, Jombang	-7.54594	112.21907	6	
+Kedai Kopi Kajijen	Jalan Pattimura, Malang	-7.97337	112.63807	6	c
+Sate Kambing KAJEN	Sragen	-7.52214	110.99634	6	f
+PT. Kajasindo DMC Tours & Travel	Jalan Sumatera 179, Jember	-8.16847	113.71103	5	
+Pentol Bakar Kajiru	Gresik	-7.38471	112.55237	5	f
+Kajian Sunnah Ngawi 1	Jalan raya Mantingan Ngawi	-7.37536	111.21999	5	
+Pusat Kajian Pancasila dan Konstitusi	Jl. Kalimantan No.37, Jember	-8.16751	113.71475	5	
+Cak Kaji Food	Desa Bangsal No.11 RT.11/02, Mojokerto Kabupaten	-7.49717	112.48586	5	
+Sendang Kajengan	Jl. Raya Todanan, Blora	-6.94522	111.21191	5	
+Kajengan city	ds kajengan kcm.todanan kab.Blora jateng	-6.95000	111.41701	5	
+Sambel Pecel Mbah Kaji	Magetan	-7.64899	111.31770	5	f
+Kali Kajenggintung	Banyuwangi	-8.19450	114.13815	5	
+Kajawa Coffee	Jl. Jaya Srani VIII No.7C-18, Malang Kabupaten	-7.96669	112.67099	5	c
+Kajian Sunnah Masjid Al-Hidayah	Jl. Gatot Subroto 220 lumajang	-8.10440	113.22199	5	
+Kajiku Special By Chodir efendi	Jalan Teluk Grajakan 48, Malang	-7.94678	112.65807	5	f
+Kopi Kajoe Cafe	Jl. Ikan Piranha Atas No.195, Malang Kota	-7.93150	112.63725	5	c
+Villa Kajang	Batu	-7.89834	112.56041	5	
+Kajian Rutin PP. Asy-Syarofiyah Bariza	jl.KH. Hasun Mursyid Bariza Kembang jeruk Banyuates Sampang	-6.92385	113.14478	5	
+Warung Kopi Kaji Prayit	Jl. Supriadi No.38, Tulungagung	-8.07407	111.90382	5	c
+Waroeng Kopi Cak Kajie	Jl. Sidorame No.22, Surabaya	-7.22668	112.74747	5	c

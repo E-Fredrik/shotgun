@@ -1,0 +1,26 @@
+Alfamart	Jl. Raya Talang Suko Rw No.Rt 01, Malang Kabupaten	-8.13158	112.67926	9	s
+Prisma.art.printing	Jalan Raya Kepuh 223, Malang	-8.12188	112.67204	9	
+Pondok Pesantren Sentono Agung Darurrohman	Jl. Pesantren Desa, RT.12/RW.1, Malang Kabupaten	-8.13748	112.66376	9	
+Toko Mainan Cak Har	Jl. Raya Sudimoro No.30, RT./RW/RW.05/02, Malang Kabupaten	-8.12173	112.67136	9	
+Masjid Jami Al Muttaqin	Jl. Raya Bakalan, Malang Kabupaten	-8.12257	112.67176	9	m
+Syarif ac	Jl. Sidomulyo No.66, RT.06/RW.02, Malang Kabupaten	-8.12094	112.67195	8	
+Pondok Pesantren Al Munawwariyyah	Jl. Raya Sudimoro No.278, RT.13/RW.14, Malang Kabupaten	-8.12659	112.67565	8	
+Pucuk Rosan Baru	Jl. Raya Bakalan No.47, Malang Kabupaten	-8.12084	112.67054	8	
+Ruud Cellular	Jl. Raya Sudimoro No.223, Malang Kabupaten	-8.12200	112.67197	8	
+Turen Indah Beton	Jl. Raya Talang Suko No.15 B, Malang Kabupaten	-8.13186	112.67934	8	
+Rumah Anggrek Malang	Jalan Raya Talangsuko Desa Padi, Malang	-8.13178	112.67989	7	
+Kedai kopi puro	Jalan Sidomulyo 3, Malang	-8.12106	112.67249	7	f
+Kopi Ketan Rakjat	Jalan Raya Sudimoro, RT.04/RW.01, Malang	-8.12024	112.66991	7	f
+SMK Al Munawwariyyah	Jl. Sudimoro No.9, Malang Kabupaten	-8.12489	112.67727	7	
+Turkey Royal Village	Malang Kabupaten	-8.13173	112.67986	7	
+Pensantre Almunawwariya	Jl Sudimoro, Malang Kabupaten	-8.12581	112.67645	7	
+MTs Mamba'ul Jadid	Jalan Pesantren 11, Malang Kabupaten	-8.13801	112.66322	6	
+Ponpes Al-Munawwariyah	Sudimoro, Malang Kabupaten	-8.12604	112.67738	6	
+Depot Kenes	Jl. Raya Sudimoro No.46, Malang Kabupaten	-8.12784	112.67648	6	f
+SD Negeri 3 Sudimoro	Jl. Raya Sudimoro No.9 RT 12 RW 4 Sudimoro, Kecamatan Bulula	-8.12371	112.67316	5	
+Berkah Laundry	Urek urek baran gondanglegi, Malang Kabupaten	-8.13395	112.66444	5	
+Ara Laundry	Jl. Raya Sudimoro, RT.1/RW.1, Sudimoro Selatan, Sudimoro, Ke, Malang Kabupaten	-8.12219	112.67197	5	
+Warna Mebel	Jl.Gatot Subroto (Depan SPBU Sedayu), Malang Kabupaten	-8.12253	112.67223	5	
+Soto Ayam Kampung Bululawang	Jalan Raya Sudimoro 7, Malang	-8.12659	112.67577	5	f
+Warung Omah Mbak Zam	Malang Kabupaten	-8.12084	112.67088	4	f
+Warung Kopi Bu Sum	Jl. Raya RT. 9 RW. 3 Kec, Malang Kabupaten	-8.12333	112.67335	3	c

@@ -1,0 +1,56 @@
+D'Burno Cafe and Lounge	Unnamed Road, Lumajang	-8.09106	113.08341	9	f
+Pura Mandhara Giri Semeru Agung	Jl. Serma Dohir, Lumajang	-8.09125	113.08812	9	m
+Cemoro Tunggal Adventure Shop	Stand Pasar Senduro, Jl. P.B Sudirman No.35, Lumajang	-8.09921	113.09101	9	
+SMP Wahidiyah Senduro	Jl. Serma Dohir No.167, Lumajang	-8.09467	113.08813	9	
+Erlis Bhinar Salon	Jl. Serma Dohir, RT.02/RW.10, Lumajang	-8.09872	113.09052	9	
+Widodo Cell	Jalan Serma Dohir No.67 Sumbermulyo, Lumajang	-8.09928	113.09111	9	
+Edison Senduro	Jl. Serma Dohir, Lumajang	-8.09794	113.09019	9	
+Hotel Somanake	Desa Kandang Tebus, Jl. Raya Senduro, RT.01/RW.01, Lumajang	-8.08826	113.08651	9	
+Griya Kopi Dan Coklat Lereng Semeru	Jl. Brojosari, RT.02/RW.01, Lumajang	-8.08682	113.08532	9	c
+Blackred Cafe	Gg. Katab Senduro, RT.01/RW.06, Lumajang	-8.09540	113.09157	9	c
+Pasar Senduro	Senduro, Lumajang	-8.09937	113.09157	9	
+EO Store	Jl. Serma Dohir No.67, Lumajang	-8.09890	113.09064	9	
+Masjid Besar Baitussalam LTMNU	Jl. Serma Dohir, Lumajang	-8.09736	113.08995	8	m
+CHIP Cellular	Jalan Sherma Dhohir 4, Lumajang	-8.09888	113.09061	8	
+Rumah Makan Tompo Kerso	Jl. Serma Dohir No.183, RT.01/RW.01, Lumajang	-8.09036	113.08733	8	f
+FIF Group	Jl. Serma Dohir, Lumajang	-8.09436	113.08923	8	
+Warung Nasi Bu Siti	Jl. Serma Dohir, RT.2/RW.1, Lumajang	-8.09246	113.08835	8	f
+Kerupuk Senduro	Jalan Serma Dohir No.60, Sumberrejo, Senduro, Kabupaten Lumajang	-8.09649	113.09036	8	
+Stokist Drwskincare Lumajang	Aka Cellular Jalan jendral Basuki Rachmat Kelurahan Tompoker, Lumajang	-8.09342	113.08883	7	
+Warung Cikgu	Jalan Ranupani, Lumajang	-8.09400	113.08846	7	f
+Omah Kopi Mbah Slamet Senduro	Lumajang	-8.09527	113.08852	7	c
+Musholla Nurul Hudda	Pandansari Jawa Timur, Lumajang	-8.08453	113.09253	7	m
+Gpdi Jemaat Senduro	Lumajang	-8.09420	113.08739	7	m
+Masjid Umar Bin Khatab (Pimpinan Cabang Muhammadiyah Senduro)	Lumajang	-8.09935	113.09294	7	m
+UD Maharani	gang supatmo no 17. RT2 RW1 Dusun Sumberagung senduro Lumaja	-8.09197	113.08907	6	f
+Warung Gunung Semeru	Jl. Desa, RT.01/RW.01, Lumajang	-8.08489	113.08434	6	f
+Mie Al-Azhar	Jalan Semeru, Lumajang	-8.09717	113.09068	6	
+Bank Bri	Jl. Serma Dohir, Lumajang	-8.09811	113.09021	6	a
+Djodok Cafe	Jl. Serma Dohir, RT.1/RW.1, Lumajang	-8.09076	113.08755	6	c
+Ella Salon	Jl. Serma Dohir, RT.2/RW.1, Lumajang	-8.09252	113.08837	6	
+KUD Tani Makmur	Lumajang	-8.08122	113.08081	6	a
+Pesona Bromo Tengger Semeru	Jl. Ranupani - Senduro desa Ranupani Kec Senduro, Lumajang	-8.09929	113.09160	6	
+Creative Center	Jalan Semeru, Lumajang	-8.09995	113.09361	5	
+Planet Sendurock	Jalan Semeru, Lumajang	-8.09594	113.08969	5	
+Kantor Camat Senduro	Jalan Semeru, Lumajang	-8.08981	113.08716	5	
+Masjid Madaniyah	Lumajang	-8.09266	113.08952	5	m
+Salon Betty	Jl. Brojosari, RT.02/RW.01, Lumajang	-8.08679	113.08565	5	
+Kantor DPK Peradah Indonesia	Lumajang	-8.09139	113.08790	5	
+Bank Jatim KK Senduro	Jl. P.B Sudirman, Lumajang	-8.09534	113.08961	4	a
+Toko Bu Ririn	RT.02/RW.02, Lumajang	-8.08293	113.08308	4	s
+Zafran Rental	jln. no.11, Lumajang	-8.09402	113.08814	4	c
+Nobel Cell	Jl. P.B Sudirman No.366, Lumajang	-8.09958	113.09271	4	
+Gapero Indonesia	Senduro jalan ranu pani bromo semeru, Lumajang	-8.09394	113.08844	4	
+SDN 1 Senduro	Lumajang	-8.09398	113.08900	4	
+Kantor Perhutani BKPH Senduro	Lumajang	-8.09901	113.09035	4	
+gms audio	Jl. Serma Dohir Gg. Melati, RT.01/RW.04, Lumajang	-8.09454	113.08961	4	
+S-MART Senduro	Jl. Serma Dohir, Lumajang	-8.09882	113.09045	4	s
+sagan studio lumajang	jl s dhohir No.86, Lumajang	-8.09551	113.08948	4	
+Anda Cell Senduro	Sumbermulyo, Jl. P.B Sudirman, RT.01/RW.15, Lumajang	-8.09980	113.09279	4	
+Semeru Caffee and Juice	Jl. Serma Dohir, Lumajang	-8.09396	113.08902	4	c
+Warung DPR	Jl. Serma Dohir, RT.01/RW.07, Lumajang	-8.09752	113.09015	4	f
+Kambing jenis senduro	jln banaspati kecamatan senduro, Lumajang	-8.08698	113.08580	4	
+Koramil 0821/03 Senduro	Jl. Serma Dohir, Lumajang	-8.09892	113.09006	3	
+Imlix's Salon	Jl. P.B Sudirman, RT.01/RW.17, Lumajang	-8.09950	113.09217	3	
+Kolam pemancingan Sumber Sino	Lumajang	-8.09701	113.09191	3	
+Rujak Cingur Mbak Yuyun	Jl. Serma Dohir No.167, Lumajang	-8.09385	113.08872	3	c

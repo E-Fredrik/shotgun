@@ -1,0 +1,6 @@
+SD Negeri 3 Bulurejo	Dsn.Ngadimulyo RT.03 RW.02, Purwoharjo	-8.50036	114.18996	8	
+Masjid Jami Baitul Abror	Banyuwangi	-8.51115	114.18716	8	m
+Warung Magapu Banyuwangi	Banyuwangi	-8.51041	114.18864	7	f
+Masjid Jami' Al-Amin Ngadimulyo	Banyuwangi	-8.50366	114.19373	5	m
+Pura Satya Dharma	Banyuwangi	-8.50098	114.19409	5	m
+Gereja Katolik Santo Paulus Stasi Temurejo	Banyuwangi	-8.51127	114.19319	4	m

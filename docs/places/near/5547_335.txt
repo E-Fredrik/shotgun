@@ -1,0 +1,87 @@
+Puskesmas Gembong	Jln. Raya Kecamatan Gembong, Pati	-6.70885	110.94383	9	h
+PAUD Insan Mulia	Jalan Raya Gembong-Pati 13	-6.70505	110.94405	9	
+Mutif Store Gembong Pati	Pasar Gembong (Barat Tugu Pahlawan Jalan Pati Muria KM. 19	-6.70961	110.94364	9	
+SD N Gembong 01	DS. GEMBONG RT. 02 RW. 02 KEC. GEMBONG, Pati	-6.70852	110.94418	9	
+Tugu Gembong	Jl. Pati - Gembong	-6.70990	110.94375	9	
+Modjo Coffee	Dk.Bengkal, Rt.03/Rw.06 Ds.Plukaran Kec. Gembong, Pati	-6.70927	110.94745	9	c
+Toko Mbak Diah	Jl. Pati - Gembong	-6.70342	110.94087	9	f
+SD N Gembong 01	DS. GEMBONG RT. 02 RW. 02 KEC. GEMBONG, Pati	-6.70516	110.94482	9	
+KING Laundry Gembong	Jl Raya Dk Godang KM.1, RT.1/RW.10, Pati	-6.70979	110.94540	8	
+Alwy Salon	Jl. Pati - Gembong	-6.70909	110.94184	8	
+Sumber Lestari Motor	Jalan Alternatif Cranggang, Pati	-6.70773	110.94022	8	
+Toko mas gajah	Jl.Raya Pati-Gembong	-6.70960	110.94370	8	
+Smp Islam Raudlatul Falah Gembong	Jalan Raya Bermi - Gembong Km.1 Pati	-6.70658	110.95245	8	
+Kedai Kane Sate Kelinci	Jl. Pati - Gembong No.1	-6.70736	110.94291	8	f
+pelangi cell	Jl. Pati - Gembong	-6.70664	110.95951	8	
+Masjid Nurul Huda	Pati	-6.70706	110.95421	8	m
+Warung Makan pak BG	Jl. Pati - Gembong	-6.70938	110.94630	8	f
+Ponpes Shofa Azzahro	Pati	-6.70815	110.94442	8	
+Pasar Gembong	Jl. Raya Gembong-Kudus, Pati	-6.70984	110.94350	8	s
+Agrowisata Kebun Jollong	Situluhur, Gembong, Pati	-6.70927	110.94745	8	
+Apotek Gembong	Jln. Gembong - Bermi Km 1, Dukuh: Godang, Desa:, Gudang, Pati	-6.71051	110.94464	8	h
+Mulia Jamur Jamur Udin	Jl.raya Pati-Kec,gembong Km15	-6.70927	110.94745	8	
+Nasi Uduk Ayam Bakar Mbak Lya Pasar Gembong	Gembong, Pati	-6.70994	110.94319	7	f
+Gedung Haji Gembong Pati	Pati	-6.70885	110.94480	7	
+Pusat Gadai Indonesia	Jl. Pati Gembong,Gembong, Kabupaten Pati	-6.70954	110.94286	7	
+Antok Motor	Jl. Pati - Gembong	-6.70642	110.95995	7	
+Sandeng Pasar Gembong	Pati	-6.71158	110.94484	7	
+Mulia Jamur Jamur Udin	Jl.raya Pati-Kec,gembong Km15	-6.70679	110.95007	7	
+Masjid Baiturrochim Bergat Gembong	Masjid Baiturrochim, Bergad Rt 02 / Rw 08 Dk Bergat / Bergad, Pati	-6.71265	110.94440	7	m
+Alfamart Gembong	Pati	-6.70844	110.94405	7	s
+KSPPS "KUD Bahagia" Gembong	Jl Raya Pati-Colo Km 14, Kecamatan Gembong, Kabupaten Pati, 	-6.70936	110.94573	7	
+Sentul Raya,gembong	Pati	-6.70379	110.94406	7	
+waduk gembong(loji)	Pati	-6.70749	110.95148	7	
+MTs Al-Ma'arif	Pati	-6.70368	110.94514	6	
+Hitam Putih Studio	jln raya Pati-Gembong,Desa Gembong (depan BRI Gembong)	-6.70927	110.94745	6	
+Nasi Goreng Pemuda	Pati	-6.70792	110.94357	6	f
+Pusat Bibit Mekar Sari	Bergat Gembong Rt1 Rw7, Pati	-6.71386	110.94582	6	
+Hitam Putih Studio	jln raya Pati-Gembong,Desa Gembong (depan BRI Gembong)	-6.70813	110.94382	6	
+Agung Computer	Sentul, Pati	-6.70226	110.94607	6	
+Bank BRI Unit Gembong	Hub_Cs_24jam_0819_5884_3939, Pati	-6.70828	110.94414	6	a
+Lapangan Joko Tingkir	Pati	-6.70615	110.94688	6	
+Yuka Rigging Stage	Pati	-6.70261	110.95547	6	
+lapangan selorejo	Pati	-6.70196	110.95552	6	
+Pondok Pesantren Muwahidun 2	Jl. Muria, RT.2/RW.8, Pati	-6.71123	110.94221	6	
+Najib Las kastem	Najib Las Kastem, Pati	-6.70927	110.94745	5	f
+Polsek Gembong	Pati	-6.70508	110.94369	5	
+Balai Penyuluhan Kecamatan Gembong	Jalan Raya Pati-colo	-6.70610	110.94347	5	
+Smk Nu Gembong	RT.4/RW.2, Pati	-6.70344	110.94492	5	
+Apotek Muria Husada	Sebelah barat Pasar Gembong, Pati	-6.70927	110.94745	5	h
+Foto Anak Bangsa	Pati	-6.70997	110.94415	5	
+Warung mbah salim	Jalan gembong bermi, RT.2 rw10, Pati	-6.71238	110.94544	5	f
+Makam Kh. Muh. Muin Abalfaqir	dk.posono klakahkasihan gembong, Pati	-6.70927	110.94745	5	
+Balai Pengobatan Sumber Waras	Pati	-6.70929	110.94163	5	h
+𝗖𝗮𝗸𝗴𝗿𝗼𝘀𝗶𝗿.𝗶𝗱	Pati	-6.70927	110.94745	5	c
+Istana Ayam Gembong	Gembong, Pati	-6.70933	110.94259	5	f
+Waduk Gunung Rowo	Ds Sitiluhur, Kec Gembong, Pati	-6.70363	110.94814	5	
+Pondok Dahar Sekar Prasmanan	GEMBONG PATI KM2	-6.70646	110.95875	5	f
+Indomaret Gembong	Pati	-6.71005	110.94411	5	s
+Dream Buz Cafe	Pati	-6.70577	110.94374	5	c
+SD Negeri Gembong 02	Pati	-6.70916	110.94199	5	
+Gudang Manuk Jenggot	8f8d8e8ab64c61a, Pati	-6.70806	110.94345	5	s
+SPI Jateng	jalan pati colo KM 3	-6.70765	110.94028	5	
+KOPI BRINS Jollong	Desa Gembong . Rt.03 Rw.02 Kecamatan Gembong, Pati	-6.70927	110.94745	5	c
+Islamic Elementary School Hidayatul Islam Gembong	Jln. Km 1 Kec. Gembong Kab, Pati	-6.70311	110.94462	5	
+AA variasi mobil pati	DS sitiluhur RT 04 RW 04 kec gembong kab pati	-6.70927	110.94745	5	
+Makam Mbah Ki Ageng Selo	Pati	-6.70101	110.95548	4	
+Bakso Boom Super Cak Manto	Jl. Pati - Gembong	-6.70945	110.94698	4	f
+Kantor Kecamatan Gembong	Pati	-6.70480	110.94378	4	
+Warung Lontong Bu Karini	Pati	-6.70513	110.94433	4	f
+Babe Coffee Shop	Pati	-6.70855	110.94392	4	c
+GITJ Gembong	Pati	-6.70531	110.94434	4	m
+Toko Sandal Dan Elektronik	dk gudang mulyo rt 4 rw 9, Pati	-6.71010	110.94419	4	
+Warung Makan Bu Tin	Pati	-6.70936	110.94655	4	f
+Pasar Pasir 789	Dk. Sentul, RT.04/RW.02, Pati	-6.70314	110.94225	4	
+Kamila Store	Pati	-6.71220	110.94532	4	
+Shantik Salon	Unnamed Road, Pati	-6.71946	110.94778	4	
+Lion Parcel Gembong	RT.2/RW.8, Pati	-6.71309	110.94322	4	
+Rujak Godang Bu Mar	Pati	-6.71128	110.94667	4	f
+Warung Pojok Ngembes	Jl .gabus-tlogoayu Km 2, Pati	-6.70544	110.95214	4	c
+Ngunyah ricebowl	Pati	-6.70256	110.95554	4	f
+Perpustakaan Al-Azizy	Pati	-6.71189	110.94386	3	
+Garasi PO Dreamliner	Unnamed Road, Pati	-6.70608	110.94372	3	
+Meet Up cafe	Pati	-6.70900	110.94395	3	c
+Gesutan Sablon	Pati	-6.70778	110.94313	3	
+MJ tech	ds gembong, Pati	-6.70927	110.94744	3	
+HWI Gembong Kecantikan dan Kesehatan	Pati	-6.70374	110.94437	3	
+Jual Beli Ayam Pak Sarwi Edy	Pati	-6.70749	110.95022	3	

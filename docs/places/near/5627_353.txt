@@ -1,0 +1,10 @@
+SDN Gumeno	Jalan Beji 30, Gresik	-7.07113	112.55547	8	
+MI Muhammadiyah 1 Gumeno	Jl. Ronggolawe, RT.05/RW.02, Gresik	-7.06892	112.55497	8	
+Warung De Djo	Jl. Manunggal 2, Gresik	-7.06266	112.55996	8	f
+Kitchen Ratih	jl.kemasan no 34 gumeno manyar gresik rt08 rw03	-7.07044	112.55486	6	f
+Desa Gumeno	Gresik	-7.07029	112.55585	5	f
+Kota kembang	Gresik	-7.07789	112.55730	5	
+GOR Gumeno	Gresik	-7.07094	112.55822	4	
+Warung Rujak Blonyo Mbak Mona	Unnamed Road, Gresik	-7.07100	112.55370	3	c
+Kali Anyar	Gresik	-7.07265	112.55418	3	
+warkop sinyo	Gresik	-7.06199	112.55396	3	c

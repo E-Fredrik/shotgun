@@ -1,0 +1,24 @@
+SMK N 1 Kendit Situbondo	Jalan Arjokusumo 2, Situbondo	-7.72241	113.93701	9	
+Puskesmas Kendit	Jl. Raya Kendit No.38, Situbondo	-7.73426	113.92649	9	h
+Pp Zainul Fauzi	Gang Pahlawan, Krajan, Kendit, Situbondo	-7.73117	113.93855	9	
+SDN 2 Kendit	Kendit, Kec.kendit, Situbondo	-7.73450	113.93751	8	
+Dapur Mini Cik Mur	Jalan Raya, Situbondo	-7.73397	113.93520	8	f
+Puputan Payu	Jalan Raya, Situbondo	-7.73431	113.92561	8	f
+Western Union	Jl Raya Kendit No 36 Kendit, Balung Kendit, Situbondo	-7.73239	113.92240	8	
+Kenta Collection	Jl. Raya Kendit kp, Situbondo	-7.73176	113.92029	8	
+BARRAMUNDI Resto	Jalan Raya Pasir Putih, Situbondo	-7.73656	113.92381	7	f
+TK Nu 01 Kendit	Situbondo	-7.73392	113.93494	7	
+Kali Muhya	Situbondo	-7.72817	113.92702	6	
+Polsek Kendit Situbondo	Jl. Raya Pasir Putih, Situbondo	-7.73472	113.92891	6	
+Jalan Kesembuhan Anggapraja Buana	Situbondo	-7.73314	113.92500	6	
+Lapangan Kendit	Area Sawah Kendit, Situbondo	-7.73538	113.92817	5	
+Masjid Nurul Faidah	Dusun Krajan Tengah, Desa Balung, Kendit, Situbondo, Jawa Ti	-7.73574	113.92326	5	m
+Lapangan Kendit	Jalan Raya Kendit Bugeman Kec. Kendit, Situbondo	-7.73556	113.93156	5	
+Muiscraft	Muiscraft: kmp. Semekan Tengah, Klatakan Kendit, Situbondo	-7.73392	113.93494	5	
+Akademi Kebidanan Ibrahimy Situbondo	Situbondo	-7.73420	113.92208	5	
+Warung Nasi Kolhu	Situbondo	-7.73469	113.92218	4	f
+Masjid Besar At-Taqwa	Situbondo	-7.73606	113.92802	4	m
+UD Wahid Acc Sederhana	Jl. Raya Kendit Kp. Krajan Utara RT:02 RW:02, Situbondo	-7.73602	113.92079	4	
+SD Negeri 3 Kendit	Situbondo	-7.73469	113.92720	4	
+SD Negeri 4 Kendit	Situbondo	-7.73461	113.93849	3	
+Kantor Desa Balung	Situbondo	-7.73648	113.92207	3	

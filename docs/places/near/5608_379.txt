@@ -1,0 +1,34 @@
+SMP Negeri 1 Perak	Jalan Raya Perak, Jombang	-7.58012	112.16980	9	
+Masjid Baitussalaam	Jl. Raya Sembung, Jombang	-7.58534	112.17092	9	m
+MTs Negeri 13	Jl. Raya Sembung No.02, Jombang	-7.58442	112.16821	9	
+TKN Pembina Perak	dusun piyak, desa sembung, kecamatan Perak, Jombang	-7.58516	112.17027	9	
+SMP Budi Utomo Gadingmangu	Jl. Masjid Luhur Nur Hasan, Jombang	-7.59424	112.16973	9	
+Sma Pgri Perak	JL. RAYA PERAK, Jombang	-7.58249	112.16609	9	
+Nesa Salon	Unnamed Road, Jombang	-7.58964	112.17485	8	
+Perusahaan Umum Bulog	Jalan Raya Sembung Perak, Jombang	-7.58055	112.16853	8	f
+Madrasah Ibtidaiyah Tarbiyatut Tholibin	Jln. Raya Sembung-Gudo, Gg. Masjid No.7, Jombang	-7.58498	112.17111	8	
+SD Negeri 02 Perak	Jalan Perak, Jombang	-7.58244	112.16251	8	
+Pusat Konveksi Bintang Sembilan	Desa, Jombang	-7.58762	112.17320	8	
+Jatishop	dsn cepoko ds Kepuhkajang perak jombang	-7.59579	112.16633	8	
+Stasiun Sembung	Jombang	-7.58267	112.16710	8	
+Kantor Urusan Agama Kecamatan Perak	Jalan Raya, Jombang	-7.58404	112.16740	8	
+TK Islam Dewi Maryam	Perak, Jombang	-7.58099	112.17084	7	
+Dapur Etis Resto & Cafe	Raya Sembung, Kecamatan Perak	-7.58364	112.16614	7	f
+Daffa bakery	kepuhsari, kepuhkajang, perak Jombang	-7.59247	112.16134	7	f
+Las Sinar Aulia	dsn pedes,ds Sukorejo kec perak kab jombang	-7.59424	112.16973	7	
+Las Sinar Aulia	dsn pedes,ds Sukorejo kec perak kab jombang	-7.58099	112.17084	7	
+Gemol Packaging	Utara, RT./RW/RW.04/02, Jombang	-7.58520	112.17370	6	f
+Saiin Piyak	Jl. Ps. Jeruk, Jombang	-7.58268	112.16455	6	
+ksinterior	Dsn kepuhsari No.1, RT./RW/RW.01/03, Jombang	-7.59368	112.16335	6	
+Boedoet	Jl. Masjid Luhur No.12, Gadingmangu, Perak, Jombang	-7.59424	112.16973	5	
+Indomaret	Jalan Raya Perak 291 Rt, Jombang	-7.58094	112.17074	5	s
+Jalan Raya Perak	Raya Perak Jombang	-7.58109	112.17312	5	g
+Jago Chicken	Dsn.Benjeng Ds.Kepuhkajang, Jombang	-7.59487	112.16718	5	f
+Polsek Perak	Jalan Raya Perak, Jombang	-7.58090	112.17049	5	
+Daffa bakery	kepuhsari, kepuhkajang, perak Jombang	-7.59487	112.16718	5	f
+SMPN 1 Perak	Jombang	-7.58020	112.16956	5	
+Halal Mart Inonesia	Dusun Sembung Desa Sembung Kec . Perak Kab. Jombang 6	-7.58504	112.17106	5	
+Anugerah Mutiara Luhur Indonesia Jaya	Jalan Perak, Jombang	-7.58278	112.16523	4	
+Putri Group	Jalan Raya Sembung 7, Jombang	-7.58504	112.17106	3	
+Anton Motor	Jalan Raya Penggilingan 17, Jombang	-7.58196	112.16689	3	
+Pegadaian. PT Persero	Jalan Raya Perak 10, Jombang	-7.58176	112.16201	3	

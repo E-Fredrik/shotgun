@@ -1,0 +1,9 @@
+Klinik Andamari	Jl. Raya Nongkojajar, Pasuruan	-7.82606	112.76469	9	h
+Yasmin bakery	Dusun cari, RT.03/RW.02, Pasuruan	-7.82707	112.76470	9	f
+Lebakrejo	Purwodadi	-7.82908	112.76369	8	
+GPdI Bukit Zaitun	Jl. Raya Nongkojajar No.35-36, Pasuruan	-7.82492	112.76381	8	m
+Desa wisata gerbo	desa gerbo, Pasuruan	-7.83895	112.77477	7	
+masjid nurul huda dusun pedes	Pasuruan Regency	-7.82578	112.76952	6	m
+Masjid Nurul Huda Pohtatal	Pasuruan Kabupaten	-7.83402	112.77670	5	m
+Balai Desa Lebakrejo	Purwodadi	-7.82558	112.76453	5	
+Sunjaya Farm	Dusun Pogal Putuk, Desa Lebak Rejo, Kec. Purwodadi, Kab. Pas	-7.82249	112.76247	3	

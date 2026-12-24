@@ -1,0 +1,21 @@
+SMK Negeri 1 Kalitengah	Jl. Mahkota No.280, Lamongan	-7.00001	112.38626	9	
+SDN Mungli	Jl. Pandan Rejo, Lamongan	-7.01074	112.38515	9	
+POLSEK Kalitengah - Lamongan	Jl. Mahkota No.108, Lamongan	-7.00048	112.39174	9	
+Puskesmas Kalitengah	Jl. Mahkota No.100, Lamongan	-7.00052	112.39149	9	h
+Sayonara Lestari	Jalan Sepat RW 1 RT 2, Desa, Lamongan	-7.01956	112.39542	8	c
+Kedai Kopi Pak Yooss	Jl. Mahkota No.18, RT.005/RW.002, Lamongan	-7.00066	112.39091	8	c
+Percetakan Hoed's Duta Reklame	Jalan Mahkota Rt. 01/Rw. 03, Lamongan	-7.00078	112.39754	8	
+warung kopi wonge teko	Jl. Mahkota, Lamongan	-7.00067	112.39742	8	c
+Pendopo Agung Kecamatan Kalitengah	Lamongan	-7.00029	112.39217	7	
+Bank BRI Unit Kalitengah	Lamongan	-7.00051	112.39143	6	a
+Cafe Sakura	Dsn Pandanarang Ds Dibe Kec Kalitengah, Lamongan	-7.00030	112.38544	6	c
+Meubel AZOLA	Jl. sugihwaras Dsn pengkol Ds. Sugihwaras Rt 3 Rw 5. kec. Ka	-7.00161	112.39059	6	
+Masjid Al Akbar	Desa Kalitengah, Lamongan	-7.00075	112.39822	5	m
+mungli_lamongan	Mungli, Lamongan	-7.01339	112.38367	5	
+Perumahan Baru Lukrejo	Perumahan baru, Lamongan	-7.01535	112.39344	5	
+Sungai Hening	Jl. Raya Kalitengah - Karangbinangun No.16, Lamongan	-7.00000	112.38386	4	c
+Kantor Kecamatan Kalitengah	Lamongan	-7.00020	112.39222	4	
+Warung Kopi Mak Cang	Lamongan	-7.00021	112.38478	3	c
+Warung Pinggiran	Jalan Raya Embong Anyar, mertani, karanggeneng, Lamongan	-7.00007	112.38206	3	c
+Kedai Ka' Zhu	Jl, Lamongan	-7.00085	112.39076	3	c
+Griya Mahkota	Jl. Raya Kalitengah - Karangbinangun, RT.13/RW.1, Lamongan	-7.00007	112.38559	3	c

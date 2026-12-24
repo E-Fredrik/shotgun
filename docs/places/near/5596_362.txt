@@ -1,0 +1,23 @@
+Puskesmas Sukosewu	Jl. Raya, Bojonegoro	-7.25899	111.92831	9	
+Warkop Monesa	Jl. Raya Sukosewu, RT.27/RW.03	-7.24092	111.93484	9	c
+Apotek TATA Sukosewu	Jl. Raya Sukosewu, Bojonegoro	-7.25982	111.92393	9	h
+Warkop Janmbuh	Jl. Raya Sukosewu, RT.09/RW.01, Bojonegoro	-7.25943	111.92461	8	c
+PPDB SMK Al-Kyai Sukosewu	Jl. Sutojiwo No. 708 Dk.Tlapak Ds. Sitiaji Kec. Sukosewu, Bojonegoro	-7.24965	111.93179	8	
+Dam Klepek	Bojonegoro	-7.25706	111.92842	8	
+KANTOR LAYANAN MBG	Timur Dam Klepek No. 59, KAB. BOJONEGORO	-7.25727	111.92988	7	c
+Al Agrofarm	Bojonegoro	-7.25951	111.92518	6	
+Bendungan Klepek Sukosewu	Cekdam Klepek Semen Kidul Sukosewu, Bojonegoro	-7.25668	111.92818	6	
+MI Fathul Ulum Sukosewu	Jl. Raya Sukosewu, Bojonegoro	-7.25728	111.92701	6	
+Rapido.NetCom & Access Point	Ds. Klepek RT.05 RW.01 Kec. Sukosewu, Bojonegoro	-7.25838	111.92822	6	c
+Kali Bakalan	Bojonegoro	-7.25237	111.93998	5	
+Potlot Community	Klepek Sukosewu, Bojonegoro	-7.25916	111.92815	5	
+TB. Mulya Abadi	Jl. Raya Sukosewu, RT.17 RW.03 Soko, Bojonegoro	-7.25216	111.93027	5	
+Sman 1 Balen	Bojonegoro	-7.24917	111.93211	5	
+MTs Salafiyah Syafi'iyah Sukosewu	Bojonegoro	-7.25737	111.92699	4	
+Pondok Pesantren Al Abror Sukosewu	Jl. Raya Sukosewu No.17, Bojonegoro	-7.25743	111.92695	4	
+Kodam buah dan pommini	Bojonegoro	-7.25651	111.92779	4	
+Warung Kodam Kulon Dam	Jl. Dukuh Puthuk, RT.01/RW.01, Bojonegoro	-7.25654	111.92780	4	c
+Mahad Mertogolo Sukosewu	Bojonegoro	-7.24972	111.93163	4	
+Nayatosh	Jl. Raya Sukosewu, Bojonegoro	-7.25876	111.92544	4	
+Zahra Cell	Jl. Raya Sukosewu, RT.09/RW.01, Bojonegoro	-7.25955	111.92520	3	
+warkop kopi Bambang	Sukosewu	-7.25996	111.93848	3	c

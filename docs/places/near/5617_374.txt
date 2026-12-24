@@ -1,0 +1,17 @@
+Filter air	Jalan Balai Desa 8, Jombang	-7.49790	112.34671	9	
+Apotek Carangrejo	Jalan Dusun Carangrejo 3, Jombang	-7.49958	112.34155	9	h
+Sma Negeri Kesamben	Jalan Balai Desa 8, Jombang	-7.49740	112.34451	9	
+Masker Cell	Jl. Balai, RT.03/RW.01, Jombang	-7.49760	112.34530	8	
+Masjid Besar At Taqwa	Carangrejo, Jalan Raya, Jombang	-7.49805	112.34153	8	m
+Ada Pallet	Dusun Carangpranti, Desa Carangrejo, Kecamatan Kesamben, Jombang	-7.49901	112.34594	8	
+Toko Arafah	8f8d854c5b43859, Jombang	-7.49962	112.34155	7	s
+Fiber glass jombang grup		-7.48601	112.34061	7	
+Agen Nasa Jombang 0858-4309-7978	Dsn Kandangan Ds Carangrejo Kec Kesamben Kab Jombang	-7.48818	112.34833	7	
+Bank BRI Unit Gempolkerep	Jl. Sumobito - Kesamben, Jombang	-7.49772	112.34097	6	a
+Tpq Al-Hikmah	Jombang	-7.49454	112.35450	6	
+Masjid AL AZIZ	Jombang	-7.49840	112.34624	6	m
+EX88id joss	Carangrejo kesamben, Jombang	-7.49717	112.34219	5	
+Kimjon koi farm	carangrejo, kesamben, jombang	-7.49717	112.34222	5	
+Toko Herbal Asy Syifa Jombang	Jombang	-7.49964	112.34393	4	s
+SD Negeri Kendalsari 02	Jombang	-7.49662	112.35268	4	
+Warkop & Es Degan Mantap Cak Pitono	Jombang	-7.49759	112.34605	3	c

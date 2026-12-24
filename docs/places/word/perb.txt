@@ -1,0 +1,71 @@
+Kantor Perbekel Desa Batuagung	Jalan Patih Jelantik 2, Jembrana	-8.36054	114.64342	9	
+Kantor Perbekel Desa Melaya	Jalan Raya Melaya-Gilimanuk, Jembrana	-8.27419	114.49810	9	
+Kantor Perbekel Budeng	Budeng Jembrana	-8.37885	114.63454	9	
+Jasa perbaikan AC kediri 2	Jalan Dandang Gendis 7, Kediri	-7.81903	112.04568	9	
+Kantor Perbekel Tukadaya	Jl. Desa Banyu Biru, Jembrana	-8.33037	114.54704	9	
+PMB UHW Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.31486	112.79169	9	
+PMB UHW Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.29942	112.76454	9	
+Balai Besar Perbenihan dan Proteksi Perkebunan	Jl. Raya Mojoagung No.52, Jombang	-7.56746	112.33162	9	
+Universitas Hayam Wuruk Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.31486	112.79169	9	
+Universitas Hayam Wuruk Perbanas	Jalan Wonorejo Utara No.16, Surabaya	-7.30922	112.79514	9	
+Perbanas university	Jalan Nginden Semolo 34, Surabaya	-7.30023	112.76505	9	
+SPMB Perbanas	Wonorejo, Rungkut, Surabaya City, East Java 60296	-7.31885	112.79688	9	
+Warkop Perbatasan	Jl. KH. Sahlan, RT.1/RW.3, Sidoarjo	-7.39143	112.58395	9	c
+SDN Perbon I	Jl. Delima No.36, Tuban	-6.88589	112.03825	9	
+Kantor Perbekel Desa Banyubiru	Jl. Raya Pantai Cupel, Jembrana	-8.34973	114.57434	8	
+Kantor Pelayanan Perbendaharaan Negara Banyuwangi	Jalan Jend. A. Yani No.120, Banyuwangi	-8.22629	114.36594	8	
+Warung Perbatasan	Jl. Raya Gombang, RT.03/RW.01, Tulungagung	-8.16764	111.80486	8	f
+Pengprov Perbakin Jawa Timur	Jalan Gajah Mada Lapangan Tembak Brawijaya No.1, Sawunggalin, Surabaya	-7.30232	112.72351	8	
+Kantor Pelayanan Perbendaharaan Negara Bondowoso	Jl. Ahmad Yani No.86, Bondowoso	-7.92595	113.81561	8	
+Kantor Pelayanan Perbendaharaan Negara	Jl. Jokotole No.141, Pamekasan	-7.16201	113.49411	8	
+Pusat perbelanjaan tas dan sepatu tanggulangin	Jalan Raya Kludan, Sidoarjo	-7.49539	112.69138	8	
+Warkop Perbatasan Gondel	Jalan Raya Tumbrasanom- Kedungadem, Krajan, Tumbrasanom, Bojonegoro	-7.32355	112.04780	8	c
+bengkel_perbaikanbodi	Jalan Veteran 5, Kediri	-7.75253	112.18156	8	
+Site Perbanas Surabaya	Nginden Semolo 34 36, Surabaya East Java	-7.29942	112.76459	8	
+Pengkot Perbakin Blitar	Jalan Ciliwung 73, Blitar	-8.08752	112.16805	7	
+bengkel_perbaikanbodi	Jalan Veteran 5, Kediri	-7.75434	112.17744	7	
+Kantor Pelayanan Perbendaharaan Negara	Jalan Pangeran Diponegoro 102, Pati	-6.74909	111.04070	7	
+Perbanas Entrepreneur Centre	Jl. Nginden Semolo No.36, Surabaya	-7.30033	112.76515	7	
+Kantor Perbekel Desa Pengambengan	Jl. Raya Pengambengan No.1, Jembrana	-8.39229	114.58311	7	
+Perbon Asri	Jalan Letda Sucipto 115, Tuban	-6.88688	112.02914	7	
+Musholla Al Ihsan Perbon	Jl. Delima Perbon Tuban, Kabupaten Tuban	-6.87956	112.03815	7	m
+Kantor Pelayanan Perbendaharaan Negara ( KPPN ) Bondowoso	Jl. Ahmad Yani No.86, Bodowoso	-7.92155	113.81819	7	
+Tugu Perbatasan Kecamatan Panggul - Munjungan	PGL - MJG - Ngulungwetan, Kecamatan Munjungan	-8.28973	111.47868	7	
+Cafe Pantura Perbatasan	jalan raya Sukolilo bancar Tuban	-6.76062	111.70042	7	
+Perbakin Banyuwangi	Jl. K.H. Agus Salim No.38a, Banyuwangi	-8.22700	114.35957	7	
+Perbatasan jatim jateng	Jalan Raya Pasean, Rembang	-6.86379	111.61093	7	
+Pom Bensin Perbatasan Jateng Jatim	Jalan Raya, Tuban	-6.75752	111.69579	7	g
+Perbankan Syariah - UAC	Jl. Tirtowening No. 17 Desa Bendunganjati, Pacet, Bendorejo,	-7.63511	112.55286	7	
+Moro Seneng Pusat Perbelanjaan	Jalan Doho 126, Kediri Kota	-7.81643	112.01322	7	f
+Perbatasan Sragen-Karanganyar	JL. Raya Sukowati, Karanganyar	-7.51353	110.91264	6	
+Perbatasan Sragen-Karanganyar	JL. Raya Sukowati, Karanganyar	-7.51464	110.91233	6	
+Perbankan Syariah IAIN Madura	Jalan Raya Panglegur 8, Pamekasan	-7.19371	113.47376	6	
+Perbankan Syariah IAIN Madura	Jl. Raya Panglegur Km. 4 Pamekasan	-7.18070	113.47907	6	
+Perbengkelan dan Pengerolan " Sinar Bulan "	Jalan Kolonel Sugiono 12A, Malang	-8.01076	112.62937	6	
+Kedai CofFee Perbatasan	jln.raya Cepu - Purwodadi, Blora	-7.14946	111.59003	6	c
+Perbankan Syariah IAIN Madura	Jl. Raya Panglegur Km. 4 Pamekasan	-7.16667	113.46700	6	
+Ukm Band (Stie Perbanas Surabaya)	Jalan Nginden Semolo 34, Surabaya	-7.29942	112.76459	6	
+Perbengkelan LAS DAN BUBUT	Griya Candi Asri W/47, Sidoarjo	-7.48840	112.70705	6	
+PMB UHW Perbanas	Jalan Raya Medayu Utara 14, Surabaya	-7.31802	112.80206	6	
+Perbatasan Kediri - Jombang	Gudo, Jombang	-7.58901	112.13931	5	
+Perbatasan Ngawi - Bojonegoro	Jl. Raya Ngawi - Bojonegoro	-7.35519	111.50343	5	
+English Club UHW Perbanas Surabaya	Jalan Wonorejo Permai Utara X 16, Surabaya	-7.31521	112.79466	5	
+Pantura Perbatasan Jateng-Jatim	Rembang	-6.70454	111.62976	5	
+Perbatasan Jawa Timur - Jawa Tengah	Jalan Raya, Tuban	-6.75219	111.68883	5	
+Perbatasan nganjuk madiun	saradan - ponorogo, Madiun Kabupaten	-7.54659	111.75783	5	
+Perbatasan Bojonegoro dan Lamongan	Jalan Babat - Caruban 249, Lamongan	-7.11458	112.15424	5	
+Perbatasan Jawa Timur - Jawa Tengah	Jalan Raya, Tuban	-6.76074	111.69864	5	
+Rest Area Pantai Perbatasan	AH2, Tuban	-6.75564	111.69214	5	p
+Perbatasan trenggalek - tulungagung	Notorejo, Tulungagung	-8.11184	111.95714	5	
+tugu Gading Gajah perbatasan Karanganyar-Sragen	masaran, Sragen	-7.49332	110.91929	5	
+Kantor Perbekel Desa Perancak	Jalan Perancak, Jembrana	-8.40211	114.61639	5	
+Perbaikinhp	Jl. Mayjend Sungkono, Magetan	-7.64407	111.32883	5	
+Cuci Sofa Springbed / Perbaikan Sofa Springbed Malang , P/ Royal Clean	Jalan Bantaran 9, Malang	-7.95028	112.63594	5	
+Diploma Keuangan dan Perbankan FEB Universitas Merdeka Malang	Jalan Taman Agung 1, Malang Kota	-7.97307	112.60895	5	
+Pantai Perbatasan	Tuban	-6.75465	111.69181	5	
+PMB UHW Perbanas	Jalan Wonorejo I 16, Surabaya	-7.26470	112.74300	5	
+IPMI - Perbankan Management - Artha Persada Indonesia	Jalan Pahlawan 24, Madiun	-7.61954	111.52155	5	
+Kantor Perbekel Desa Tegal Badeng Barat	Jl. Candra Kirana, Jembrana	-8.36983	114.58356	5	
+English Club STIE Perbanas Surabaya	Jalan Nginden Semolo 34, Surabaya	-7.29997	112.76632	5	
+Amalia Perbaikan Ponsel	Jl. Melati 3 No.22, Karanganyar	-7.55794	110.87630	5	
+Kantor Perbekel Dangintukadaya	Jalan Raya Denpasar - Gilimanuk Dangin Tukadaya Kec. Jembran	-8.36207	114.64864	5	

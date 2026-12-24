@@ -1,0 +1,34 @@
+SMAN Model Terpadu Bojonegoro	Jl. Raya sukowati No. 00 Kapas, Bojonegoro	-7.17600	111.90691	9	
+Warung Gelas Jumbo	Jalan Raya Kapas, Bojonegoro	-7.17653	111.90241	9	f
+Bengkel Kopi X-pank	Ds.Sukowati dukuh.kalipang RT.18 RW.02 kec.kapas kab.bojoneg	-7.17297	111.91415	9	
+Dinas Perdagangan	Jalan Raya Kapas, Bojonegoro	-7.17534	111.90120	9	
+Camil Mashallo	Perum Bomai Blok S.10 Rt6 Rw3, Bojonegoro	-7.17217	111.90474	8	f
+Kantor Kecamatan Kapas	Jalan Raya Jatirogo- Bojonegoro	-7.17486	111.90100	8	
+Man 3 Bojonegoro	Jl. Raya Tinggang No.157 A Ngraho, Bojonegoro	-7.17654	111.90273	8	
+PT. Dali Jaya Mandiri	Jl. Ahmad Yani No.39, Bojonegoro	-7.17455	111.90031	8	
+SMT Bojonegoro	Jl. Raya Sukowati, Bojonegoro	-7.17600	111.90678	7	
+Edelweiss Outdoor Bojonegoro	Jl. Cendekia, Bojonegoro	-7.16748	111.90099	7	s
+SD Negeri Tikusan Kapas	Desa Tikusan, Kecamatan Kapas	-7.17262	111.90597	7	
+Terapi Tinggi Badan Hang Lana	Jl. Cendikia, Kecamatan Kapas	-7.16766	111.90176	7	
+Bojonegoro Express	desa sukowati , dukuh kalipang kec.kapas kab.bojonegoro, Kecamatan Kapas	-7.17281	111.91441	7	
+Hartono motor	Jl. A. Yani 41, Bojonegoro	-7.17430	111.90014	7	
+Sma Negeri Model Terpadu	Jl. Sukowati No. 00 Kapas - Bojonegoro, Kecamatan Kapas	-7.17645	111.90708	7	
+Kali Kedungbanteng (vattendrag i Indonesien, Jawa Timur, lat -7,18, lo	Bojonegoro	-7.17889	111.90445	7	
+Dinas Pertanian Kabupaten Bojonegoro	Jl. Raya Sukowati No.412, Bojonegoro	-7.17988	111.90693	7	
+SMP Negeri Model Terpadu Bojonegoro	Bojonegoro	-7.17552	111.90726	7	
+Warkop Mas NduT	Jalan Raya Kapas 103, Bojonegoro	-7.17663	111.90295	7	c
+Dinas Disperindag Bojonegoro	Bojonegoro	-7.17513	111.90121	7	
+Kantor Hukum Pinto Utomo & Partners	Jalan Cendekia 22, Bojonegoro	-7.16261	111.90409	6	
+SDN Tikusan Kapas	Jl. Desa Tikusan No.129 Kec.Kapas, Bojonegoro	-7.17817	111.90446	6	
+Kayara Farm	Kampung Ternak, Sukowati, Kapas, Bojonegoro	-7.17226	111.91167	5	
+Pabrik Genteng Beton	Jl. Raya Margomulyo 156 Bojonegoro - Indonesia Kabupaten Boj	-7.17654	111.90273	5	
+Gudang Djarum HSA Ds. Tikusan	Ds. Tikusan, Bojonegoro	-7.17644	111.90180	5	
+Perumahan Tikusan	Jalan Raya Kapas, Bojonegoro	-7.17716	111.90320	5	
+Lapangan SMT	Bojonegoro	-7.17692	111.90630	5	
+Masjid SMT	Bojonegoro	-7.17600	111.90629	5	m
+TK Sekolah Model Terpadu Bojonegoro	Jalan Raya Kapas 37, Bojonegoro	-7.17871	111.90561	5	
+Mbah Mantan Kos & Cafe	Jl. Tikusan No.163, Bojonegoro	-7.17388	111.90465	5	
+Masjid Farij alal Mu'minin	Jl. Tikusan No.179, Bojonegoro	-7.17462	111.90501	4	m
+Masjid Abdullah	Bojonegoro	-7.16335	111.90774	4	m
+Rafasindo	Jl. Cendekia, Bojonegoro	-7.16746	111.90106	4	
+Sekolah Model Terpadu Negeri	Jl. Raya Sukowati No.00, Bojonegoro	-7.17835	111.90537	3	

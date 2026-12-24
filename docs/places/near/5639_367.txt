@@ -1,0 +1,217 @@
+Politeknik Pelayaran Surabaya	Jl. Gunung Anyar Lor No.1, Surabaya	-7.34303	112.79484	9	
+Sekolah Vision	Pd. Tjandra Indah, Jl. Taman Asri Tengah No.19-21, Sidoarjo	-7.35560	112.78865	9	
+Klinik Utama Altair	Jl. Gunung Anyar Permai, Surabaya	-7.34294	112.79519	9	h
+New Green Hill Residence	Jl. New Green Hill Residence 2/CC-15, Surabaya	-7.34312	112.79348	9	
+Puskesmas Gunung Anyar	Jl. Gn. Anyar Tim. No.70, Surabaya	-7.34062	112.78395	9	h
+Pesantren Mahasiswa Annawawi	Jl. Gn. Anyar Tambak No.Kav 7, Surabaya	-7.34310	112.79909	9	
+Galaxy Medical Center	Jalan Nanas 4 433, Sidoarjo	-7.35303	112.78644	9	
+TK Permata Ibu	Jl. Amir Machmud No.81, Surabaya	-7.34111	112.78214	9	
+Bengkel LAS MULYA JAYA	Jalan Saikoni 35A, Sidoarjo	-7.34835	112.78127	9	
+Peek A Boo Play Group and Kindergarten	Jl. Taman Asri Tengah No.61256 no 19-21, Sidoarjo	-7.35552	112.78859	9	
+Cafe Bicopi	Jalan Raya, Jl. Dr. Ir. H. Soekarno Merr No.678, Surabaya	-7.34159	112.78570	9	c
+Almiskufah Toko Oleh Oleh Haji Umroh	Pesona Alam Gunung Anyar III N-6 Kav 10 Pesona Alam Gunung A, Surabaya	-7.34304	112.79261	9	
+Samaya Group - Event & Wedding Venue	Jalan Melon Utara II 22, Sidoarjo	-7.35156	112.79106	9	
+Masjid Al-Hidayah	Tambak Bulak, Tambak Rejo, Sidoarjo	-7.35630	112.78090	9	m
+The OSO Group	Jl Gajah Putih ,Tambak Oso, Waru Sidoarjo, Surabaya	-7.34600	112.79231	9	
+City Aquaworld Surabaya	Pondok candra, Jl. Jeruk IX No.521-522, Sidoarjo	-7.35043	112.78307	9	
+Livya Kitchen	Pondok Tjandra Indah, Jl. Semangka VI No.32, Sidoarjo	-7.35568	112.79098	9	f
+Waroeng Joglo Merah Putih	Jl. Dr. Ir. H. Soekarno No.678, Sidoarjo	-7.34245	112.78554	9	c
+Kantor Kelurahan Gunung Anyar	Jalan Gunung Anyar Timur 64, Surabaya	-7.34115	112.78253	9	
+MAPAN Catteries	Jalan Green Mansion Regency Blok Kasandra 21, Sidoarjo	-7.35335	112.78002	9	
+Masjid Nurul Bahari	Politeknik Pelayaran Surabaya	-7.34414	112.79658	9	m
+PT Varia Usaha Beton	The Royal Business Park, Jl. H. Anwar Hamzah No.F03 Blok F02, Surabaya	-7.34835	112.79917	9	
+Warkop Warok	Gn. Anyar Kidul Gg. VI No.1, Surabaya	-7.34252	112.78004	9	c
+Museum Jatim Park 2	Jalan Oro-Oro Ombo, Sidoarjo	-7.35410	112.78787	9	
+Pondok Tjandra Indah Sports Club	Jl. Taman Asri Selatan No.48, Sidoarjo	-7.35181	112.78462	9	
+Crown Residence by Amega	Tambak oso, Surabaya	-7.34643	112.79974	9	
+Kantor Polisi	No.35 A, Jl. Zainal Abidin No.35a, Sidoarjo	-7.34607	112.78254	8	
+Karya Sukses Mandiri	Jl. Pesona Alam Gn. Anyar II, Surabaya	-7.34324	112.79295	8	
+Kb Tk Shafira	Jl. Taman Gn. Anyar Timur No.3, Surabaya	-7.34276	112.79675	8	
+Tahu Bakso Surabaya	Regency no.9 Surabaya, Jl. Gunung Anyar Permai	-7.34152	112.78994	8	f
+Warkop Marva	Jl. Gn. Anyar Jaya Sawah, No. 16, Surabaya	-7.34298	112.79638	8	c
+Toko Diana Harapan Jaya Beton	Jl. Zainal Abidin No.35 A, Sidoarjo	-7.34687	112.78211	8	
+Kantor Kecamatan Gunung Anyar	Jalan Gunung Anyar Timur 62, Surabaya	-7.34109	112.78745	8	
+Sawasdee Thai Tea and Coffee	Jl. Central Park Gn. Anyar Regency No.G5, Surabaya	-7.34178	112.79974	8	c
+Alana Regency Group	Surabaya	-7.35861	112.78252	8	
+Benang Rajut Q	Perum. Pondok Tjandra Indah, Jl. Nanas GANG 3 No.323, Sidoarjo	-7.35327	112.78614	8	
+Bakwan Kungkung	Green Mansion Regency, Blok Anora 8, 61256, Sidoarjo	-7.35184	112.78036	8	f
+Perumahan Citra Candra Asri blok B/7	Citra Chandra Asri,blokA17, Jl. H. Anwar Hamzah, Sidoarjo	-7.34644	112.79724	8	
+Warkop Solo	Jl. Alam Gn. Anyar I, Surabaya	-7.34256	112.79494	8	c
+Warkop mak'e (Mameng)	Jl. Merr Kalijudan Jl. Gn. Anyar Baru III, Surabaya	-7.34059	112.78495	8	c
+Warkop Sedjati	Jl. Gn. Anyar Tim. No.1, Surabaya	-7.34228	112.79257	8	c
+Warkop Ndeprok	Jl. Tambak Sari No.146, Sidoarjo	-7.35481	112.78082	8	c
+ConcepTalk	Bumi Pratama Asri No.B6, Surabaya	-7.34308	112.79975	8	
+Alana Regency Tambak Oso	Tambak Oso Sidoarjo Waru	-7.34600	112.79231	8	
+Apotek Kita	Jalan Gunung Anyar Tengah 17, Surabaya	-7.34027	112.78040	8	h
+Paud Smart Kids School	Jl. Tambak Sari No.58, Sidoarjo	-7.35654	112.78057	8	
+Honger.sub Merr	Merr Gunung Anyar, Surabaya	-7.34106	112.78585	8	f
+Ayam Geprek Wani	Jl. Gunung Anyar Kidul No.5a, Surabaya	-7.34101	112.78049	8	f
+Warkop Rahayu	jl.Gunyung anyar timur No.25, Surabaya	-7.34097	112.78635	8	c
+CV Kalino Jaya	Jl. Green Mansion Regency Blok Cassandra No.28, Sidoarjo	-7.35358	112.78025	8	
+PT BIOLI Lestari	Gunung Anyar Tambak Kav 115-121, Surabaya	-7.34426	112.79973	8	
+Wiguna	Perumahan Wiguna Regency, Surabaya	-7.34227	112.79255	8	
+Les privat Surabaya - Cordova education	Jl. Alam Gn. Anyar I No.43, Surabaya	-7.34132	112.79533	8	
+Pt. Adhimix Rmc Indonesia Plant Tambak Sumur	ADMIN : O&2I5OOO615, Surabaya	-7.34619	112.79639	8	
+Puri Gorden	Stand Pasar, Jl. Gn. Anyar Tim. No.35 Lt 2, Sidoarjo	-7.34084	112.78432	8	
+Pulsaku Reload	PPOB, PULSA, KARTU PERDANA, Jl. Amir Machmud Jl. Gn. Anyar T, Sidoarjo	-7.34094	112.78170	8	s
+Pakistan Kitchen	Jl. Amir Mahmud IX No.71a, Sidoarjo	-7.34099	112.78167	8	f
+Perumahan Citra Candra Sari	Jalan Tambak Oso, Surabaya	-7.34658	112.79700	8	
+Perumahan Alam Gunung Anyar	Alam Gunung Anyar, Surabaya	-7.34192	112.79527	8	
+Perum the Riverview Tambak Rejo, Waru. Sidoarjo	Perum The Riverview Regency , Tambak Rejo, Waru Sidoarjo	-7.35831	112.78149	8	
+Domestico	Southlake, Prestige Living@Juanda,\nBanjar Kemuning. Dekat M, Sidoarjo	-7.35292	112.79205	8	f
+Yumapu shop	Pasar Gn. Anyar, Jl. Gn. Anyar Tim. No.70 Lt. 2/42, Surabaya	-7.34078	112.78417	8	
+VINS Kitchen Eatery n Gelato	Jalan Palem Tengah 3, Sidoarjo	-7.35520	112.78419	8	c
+Oserba Bagus	Gg. II No.6, Surabaya	-7.34088	112.78015	8	
+Green Mansion village D-7	Jalan Nanas 9, Surabaya	-7.35678	112.78506	8	
+Annur Herbal	Jl. Amir Mahmud Gg. VII No.16 A1, Surabaya	-7.34198	112.78253	8	
+Room4Smart Travelers-Backpackers & Group Travelers	Sidoarjo	-7.35307	112.78852	8	
+Dealer Isuzu	Jalan Raya Waru K/18, Sidoarjo	-7.35806	112.78111	8	
+Hotel O Guest House Bu Iin Syariah	Jl. Jeruk Bar. No.1, Tambaksumur, Kec. Waru, Kabupaten Sidoa	-7.34636	112.78258	8	
+Collection O 30 Amega Crown Sub	Jln, H. Anwar Hamzah Kp. Baru, Kp. Baru, Tambakoso, Waru, Su	-7.34632	112.79954	8	
+Insanutama Umroh	Jalan Semangka 3, Sidoarjo	-7.35440	112.79023	7	
+Pesona Alam Gunung Anyar blok R no. 17	Jl. Pesona Alam Gn. Anyar II No.17 Blok R, Surabaya	-7.34384	112.79288	7	
+Sport Club Pondok Candra	Pondok Tjandra, Sidoarjo	-7.35180	112.78460	7	
+Vespa Surabaya Pusat	Jalan Raya Kambuna 92, Sidoarjo	-7.35697	112.78139	7	
+CV Avodamitra Indotech	Jl. Nugroho Bumi Loka I No.82, Surabaya	-7.34358	112.79774	7	
+Gerbang Tol Tb Sumur	Surabaya	-7.34598	112.78609	7	
+Bimbel Fbi	Jalan Raya Gunung Anyar Kidul, Surabaya	-7.34143	112.78010	7	
+Anak Kita Day Care Bunda Vismi	Jl. Amir Mahmud IX No.46, Sidoarjo	-7.34099	112.78122	7	
+Evergreen De Parc	Jl. Evergreen De Parc No.H-35, Surabaya	-7.34110	112.79874	7	
+Evergreen de Parc G-50	Evergreen de Parc G-50, Surabaya	-7.34114	112.79853	7	
+Puskesmas Tambakrejo Sidoarjo	Jalan Tambak Sari 6, Sidoarjo	-7.35536	112.78358	7	h
+Warkop Ijo	Jalan Tambak Bulak 5, Sidoarjo	-7.35529	112.78173	7	f
+Kedai Bakwan Dapur Sehat	Jalan Nanas 4 419, Sidoarjo	-7.35355	112.78531	7	f
+Richsoles.Id	Pondok Tjandra Indah, Sidoarjo	-7.35702	112.79083	7	f
+Peduli Kanker Anak Jawa Timur	Jalan Gunung Anyar Timur Pertokoan New Greenhill Residence, , Surabaya	-7.34262	112.79331	7	
+Abc	Jl. Amir Machmud Gang 7B No. 10 Gunung anyar Surabaya, Kecamatan Gunung Anyar	-7.34230	112.78188	7	s
+Bicopi Brilliant Coklat Kopi	jalan ir Soekarno, Kecamatan Gunung Anyar	-7.34318	112.78629	7	c
+Perumahan Alam Gunung Anyar	Alam Gunung Anyar, Surabaya	-7.34350	112.79273	7	
+Abadi Jaya Isolasi	Jalan Pesona Alam Gunung Anyar III 57, Surabaya	-7.34458	112.79256	7	
+Rujak Uleg Mbak Dur	Jalan Gunung Anyar Kidul III 11, Surabaya	-7.34130	112.78018	7	f
+Dcoffeecup.Id	Merr Surabaya	-7.34015	112.78574	7	c
+Taman Gunung Anyar	Perumahan Taman Gunung Anyar (TGA), Surabaya	-7.34647	112.79937	7	
+Dandozz Clth & Wrp Store	JL KALI SAWO RT04 RW02, Kecamatan Waru	-7.34867	112.78164	7	
+Vin's Kitchen	Jl. Melon Tengah No. 3, Kecamatan Waru	-7.35154	112.79047	7	f
+Theta Medika	BLOK M/656 Jalan Manggis 8, Sidoarjo	-7.35024	112.78633	7	h
+Kampus 2 POLTEK Pelayaran Surabaya	Surabaya	-7.34287	112.79502	7	
+Umi Pitut kitchen	Kedung Peluk, Sidoarjo	-7.34091	112.79733	7	
+PT. Gosyen Jaya	JL Alam Gn. Anyar Tim. II No.2 Blk F-01, Surabaya	-7.34267	112.79589	7	
+Masjid At-thohirin	jl.gunung anyar sawah, Surabaya	-7.34274	112.79619	7	m
+Gedung Rektorat Universitas Brawijaya	Surabaya	-7.34591	112.78287	7	
+Forum Belajar Indonesia (FBI)	Jalan Gunung Anyar Kidul III 10, Surabaya	-7.34144	112.78010	7	
+F8ers Martial Arts	Jl. Taman Asri Selatan No.10, Sidoarjo	-7.35178	112.78354	7	
+Kampus 2 BP2IP Surabaya	Surabaya	-7.34305	112.79465	7	
+PT Sentra Tama Mandiri	Pergudangan Gunung Anyar Tambak Kav. 16 Gang Tempura III, Surabaya	-7.34411	112.79945	7	
+Perum Kartika Chandra Tambak Rejo Waru	Tambak Bulak Tambak Rejo Waru, Sidoarjo	-7.35579	112.78012	7	
+Tambak Sari City	Jalan Tambaksari, Sidoarjo	-7.35522	112.78062	7	
+DAFFA	Jalan Alam Gunung Anyar I 3, Surabaya	-7.34260	112.79335	7	
+Franchise Bisnis Laundry 0814-5502-2394	Jalan Nanas 4 387, Sidoarjo	-7.35405	112.78786	7	
+Perumahan Pondok Tjandra Indah Surabaya	Jalan Melon Selatan I 2, Sidoarjo	-7.35299	112.78853	7	
+Warkop Menol	Jl. Gn. Anyar Jaya No.1, Surabaya	-7.34249	112.79443	7	c
+Wisata Samudra Biru	jl gajah putih no 114 Tambak oso Waru sidoarjo, Surabaya	-7.34587	112.79215	7	
+Joker Pool Sidoarjo	Jalan Kavling Mentari 3 1, Sidoarjo	-7.35253	112.78076	6	
+Warkop Revo 99 Poltekpel	Jl. Gn. Anyar Jaya No.112, Surabaya	-7.34273	112.79559	6	c
+Pisanggorengmbaanik	Evergreen De Parc, Surabaya	-7.34209	112.79811	6	f
+Gerbang Tol Tambak Sumur 2	Sidoarjo	-7.34619	112.78381	6	
+Gunung Anyar Permai Regency	Jl. Gn. Anyar Tim, Surabaya	-7.34150	112.78877	6	
+GM Car Accessories	NBL1 Gang Kenongo No.3 Kavling 20, Surabaya	-7.34368	112.79799	6	
+Masjid Al-Muttaqien	Pd. Tjandra Indah, Jl. Nanas IX, Sidoarjo	-7.35644	112.78712	6	m
+queenpooh1722	Jalan Kavling Mentari 3 36, Sidoarjo	-7.35321	112.78061	6	f
+Stockist Nasa Surabaya	Jalan Kavling Mentari 3 2, Sidoarjo	-7.35387	112.78064	6	
+Muria Karya Furniture	Jalan Zainal Abidin 18, Sidoarjo	-7.34740	112.78095	6	
+Gym PTI Sport Club	Jl. Taman Asri Selatan No.48, Sidoarjo	-7.35164	112.78465	6	
+Pentol Barokah	New Greenhill Residence Blok S Nomor 3, Surabaya	-7.34331	112.79333	6	
+Green mansion regency blok adonia no 5	Jl. Green Mansion Regency No.1, Sidoarjo	-7.35265	112.78005	6	
+Toko Desta Grosir Sidoarjo	Jalan Zainal Abidin 64B, Sidoarjo	-7.34633	112.78222	6	
+Kolam Pancing BEJO	Gunung Anyar Tengah, Surabaya	-7.34140	112.78435	6	
+Pondok Candra Play Ground	Sidoarjo	-7.35344	112.78342	6	
+Taman Wiguna Selatan	Jl. Taman Wiguna Selatan, Surabaya	-7.34018	112.79825	6	
+Taman Manggis	Jalan Manggis Tengah 10, Sidoarjo	-7.35085	112.78746	6	
+Bngkl las Rheksa mandiri jaya	Jalan Tambak Bulak 7, Sidoarjo	-7.35710	112.78095	6	
+Sewa Motor Surabaya Rentranss	Jalan Wiguna Tengah VII 20, Surabaya	-7.34021	112.78171	6	
+Pusat Otomotif	Amerta Greenland G-2, Sidoarjo	-7.34591	112.79884	6	
+QIS Surabaya	Pesona Alam Gunung Anyar 12, Surabaya	-7.34139	112.79278	6	
+Petra Acitya Christian Junior High School	Jl. Taman Asri Selatan No.101, Sidoarjo	-7.35136	112.78944	6	
+Denaila garden	Jalan Tambak Sari 4, Sidoarjo	-7.35537	112.78349	6	
+Hutan Bakau Gunung Anyar	Jln. Gunung Anyar Tambak, Surabaya	-7.34669	112.78799	6	
+GMC Orthosis Prostesis	Jalan Nanas 3 355, Sidoarjo	-7.35348	112.78626	6	
+Purimas Kutaraya	Surabaya	-7.34069	112.78792	6	
+Rumah Khitan Dr SONY	Jalan Amir Mahmud III 14, Surabaya	-7.34200	112.78095	6	h
+Jalafood	Jalan Kavling DPR III 8, Sidoarjo	-7.35378	112.78046	6	f
+Kantin Politeknik Pelayaran Surabaya	Surabaya	-7.34358	112.79472	6	f
+BSG Bullzen Surabaya Group	Gg. Gn. Anyar Permai Regency No.51, Surabaya	-7.34292	112.78854	5	
+Pasar Nanas Pondok Candra Indah	Jl. Nanas, Sidoarjo	-7.35481	112.78883	5	
+Pasar Pagi Pondok Tjandra	Jl. Nanas, Sidoarjo	-7.35466	112.78873	5	
+Rolas Nusantara Tambang	Jalan Semangka 1 49, Sidoarjo	-7.35411	112.79186	5	
+Indomaret Tambak Rejo Indah	Surabaya	-7.34933	112.78145	5	f
+Poltekpel	Poltekbang Surabaya	-7.34303	112.79481	5	
+DELIMA Residences Park	Jl. Raya Delima, Sidoarjo	-7.35385	112.78310	5	
+Gereja Kristen Indonesia Pondok Tjandra Indah	Jalan Tmn Asri Utr 1, Surabaya	-7.35094	112.78658	5	m
+Syailendra Tour & Travel	Jalan Mangga 2 275, Sidoarjo	-7.34662	112.78004	5	
+Sewa Alat Konstruksi, WA/HP : +62 813-3107-9079	Jl. Gunung Anyar Tambak PS 39 (Komplek Pergudangan Gunung An	-7.34414	112.79935	5	
+Hotel Malang Regent's Park	Jalan Jaksa Agung Suprapto 12, Surabaya	-7.34849	112.79214	5	
+Kolam pancing SAMUDRA	Sidoarjo	-7.35531	112.78266	5	
+VITA SCHOOL Lighthouse Campus	Arif Rahman Hakim, Sidoarjo	-7.35460	112.79074	5	
+Praktek Dokter Gigi OMAH UNTU WARU	Jalan Melon Selatan 1 2, Sidoarjo	-7.35275	112.79098	5	h
+DooLand RenToys	Jalan Melon Tengah Jasmine Park 41, Sidoarjo	-7.35194	112.79179	5	
+Central Park Merr	Jl. Central Park MERR No.AB-12, Surabaya	-7.34443	112.79224	5	
+Varia Beton Serut	Perumahan Mutiara Citra Asri 24, Sidoarjo	-7.34655	112.79687	5	
+PT. Nugroho Abadi Sentosa	Jl. Kambuna III No.39, Sidoarjo	-7.35814	112.78036	5	
+Prima Swalayan	Jalan Nanas 5 519, Sidoarjo	-7.35290	112.78593	5	
+Lestari Snack	Evergreen de Parc 39, Surabaya	-7.34218	112.79812	5	f
+Kantor Jasa Akuntan & Konsultan Pajak	Jalan Nanas 7 620, Sidoarjo	-7.35520	112.78641	5	
+Mamam Frozen Food	Pondok Wiguna Regency, Jl. Taman Gn. Anyar Timur IV No.10, Surabaya	-7.34206	112.79710	5	f
+Surabaya Real Estate	Jalan River View 7, Sidoarjo	-7.35743	112.78185	5	
+Surabaya Rental Mobil	Jalan Raya Gunung Anyar Kidul 33, Surabaya	-7.34282	112.78021	5	
+Masjid At-Tamim	Wadungasri Waru, Sidoarjo	-7.35052	112.78410	5	m
+Granit dan Marmer	Jalan Delima Tengah 1, Sidoarjo	-7.35516	112.78410	5	
+Dream Park	Sidoarjo	-7.35719	112.78611	5	
+Al fatimah Gatsby	Gunung anyar tambak, Surabaya	-7.34411	112.79945	5	
+Futsal keputih	Keputih, Surabaya	-7.34586	112.78185	5	
+Indo Rihlah Utama Tour and Travel	Tambakrejo 2 1 9, Sidoarjo	-7.35580	112.78638	5	
+WARFE	No.IV Blok R1, Jl. Pesona Alam Gn. Anyar II No.IV Blk R1, Surabaya	-7.34218	112.79321	5	c
+Jagad	Jalan Nanas Utara 2 21, Sidoarjo	-7.35280	112.78616	5	
+Nabila Jaya Computer	Sidoarjo	-7.35613	112.78114	5	
+Guruku Hebat	Perumahan Pesona Alam 99, Surabaya	-7.34139	112.79278	5	
+D'fashion & bookstore	Pondok Wiguna Regency Jl.Raya Taman Gunung Anyar Timur no.9, Surabaya	-7.34284	112.79716	5	
+Ayam Kentucky Krispi	Jl. Gn. Anyar Tengah No.41, Surabaya	-7.34043	112.78047	5	f
+Radio Tokcer FM	Jl. Saikhoni No.90, RT.04/RW.02, Sidoarjo	-7.34984	112.78048	5	
+Bumi Perkasa Plastindo	no 60294, Jl. Gn. Anyar Pratama Tim. No.1, Surabaya	-7.34385	112.79893	4	
+SSB PSG Gununganyar	Lapangan Poltekpel, Surabaya	-7.34415	112.79607	4	
+KMS BOGA	Jalan Nanas 6 538, Sidoarjo	-7.35473	112.78683	4	
+Rahmah. UD	Jalan Raya Kalanganyar 14, Sidoarjo	-7.34239	112.78014	4	
+Coffe Green	Surabaya	-7.34253	112.79440	4	c
+Theta Hipnoterapi	Jalan Manggis VIII 654, Sidoarjo	-7.35006	112.78615	4	
+ACP	Jl. Gn. Anyar Tambak No.5 Kav 1, Surabaya	-7.34385	112.79964	4	
+Bidan v. Ismijati	Jl. Amir Machmud No.46, Surabaya	-7.34101	112.78120	4	
+theraskin market	Jl. Gunung Anyar Kidul No.1A, Surabaya	-7.34063	112.78040	4	
+Fasum PTI	Taman Asri Tengah, Sidoarjo	-7.35511	112.78936	4	
+CV DIFA Pack Indonesia	Jl. Tambak Bulak No.16 A, Sidoarjo	-7.35536	112.78166	4	
+perumahantheoso.com	Tambak Oso, Sidoarjo	-7.34600	112.79231	4	
+Green Mansion Regency Blok Camelia 5	Sidoarjo	-7.35188	112.78053	4	
+Pondok Mie Mangga Dua	Rungkut Madya, Surabaya	-7.34861	112.79086	4	f
+CV. Arekmedia Indonesia	Jalan Amir Mahmud, Jl. Gn. Anyar Tengah VII C No.19, Surabaya	-7.34253	112.78215	3	
+Warkop Bambu Dan Penyetan	Jl. Abu Bakar, RT.3/RW.2, Sidoarjo	-7.34656	112.78032	3	f
+Green Mansion Regency Blok Adonia No. 12	Jl. Tambak Rejo No.12, Sidoarjo	-7.35264	112.78014	3	f
+Mess Perwira Poltekpel Surabaya	Jl. Gn. Anyar Jaya No.86, Surabaya	-7.34462	112.79697	3	
+PT. Farhan Surya Indah	Jl. Royal Paka Perum Pesona Alam No.1 Blok Q, Surabaya	-7.34214	112.79337	3	
+Kresna Rent Car	MANGGIS TENGAH II BLOK T NO.131 Pondok Candra indah, RT.04/R, Sidoarjo	-7.35104	112.78825	3	
+Les Privat Calistung Surabaya TK PAUD SD SMP SMA	Jl Tambak Rejo 76A, Sidoarjo	-7.35962	112.78008	3	
+Iniyasui Co Ltd	Jl. Nanas VIII No.752 Pd. Tjandra Indah, Sidoarjo	-7.35584	112.78688	3	
+Malikha Shop	Jalan Alam Gn. Anyar Tim. II No.22, Surabaya	-7.34184	112.79585	3	
+Gifa Frozen Food	Jl. Wiguna Selatan Indah IX No.6, Surabaya	-7.34121	112.79909	3	f
+Prima Group Surabaya	Jl Kalisawo, Kelurahan, RT.004/RW.002, Sidoarjo	-7.34851	112.78178	3	
+Ashfia Grosir Surabaya	Jalan Alam Gunung Anyar I 23, Surabaya	-7.34221	112.79507	3	
+Depot Lembang	Jl. Mangga II No.302 Blk E, Sidoarjo	-7.34600	112.78017	3	f
+Crystal Pool Indonesia	Perum Pesona Alam No.25 Blok R, Surabaya	-7.34084	112.79340	3	
+JualanProperty	Green Mansion Regency Blok Alisha 16, Sidoarjo	-7.35332	112.78001	3	
+Stagebarstudio Official	Evergreen de Parc E39, Surabaya	-7.34155	112.79857	3	
+Pengobatan Alternatif Pendampingan Mental & Spiritual	Jl. Amir Mahmud III A No.18 a, Surabaya	-7.34210	112.78187	3	
+Galila Herbal	Jalan Saikoni 90C, Sidoarjo	-7.35023	112.78052	3	h
+Mitra Asia Jaya	Jl. New Green Hill Jl. Royal Paka Residence 2, RUKO Blok. CC, Surabaya	-7.34483	112.79343	3	
+Bursa Mobil Surabaya	Jalan Mayjend Jonosewojo 3, Surabaya	-7.34326	112.79961	3	
+M O V I N G	Surabaya	-7.34090	112.79510	3	
+Mitra Kreasindo Cctv Surabaya	Jalan Semangka VIII 461, Sidoarjo	-7.35638	112.79076	3	
+Mitra Residence D5	Jl. Mitra Residence, Sidoarjo	-7.34906	112.78159	3	
+Kebutuhan Interior dan Eksterior Besi	jalan tambaksari, Tambakrejo, Sidoarjo	-7.35514	112.78175	3	
+Haji Ahmad Gus Fahrur	gunung kawi, Surabaya	-7.34326	112.79961	3	

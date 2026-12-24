@@ -1,0 +1,38 @@
+SMP Al Ikhlash Gresik	Jalan Raya Pasir Putih Mulyorejo, Gresik	-6.89338	112.46821	9	
+Pasir putih cell	Jalan Campurejo 17, Gresik	-6.89225	112.46539	9	
+KUB Bintang Pantura	Dalegan Panceng	-6.89183	112.46867	8	c
+MTs Muhammadiyah 6 Banyutengah	Jl. Raya Banyutengah Panceng Gresik	-6.89901	112.47598	8	
+MTS Swasta al-Khoiriyah 1	Jalan Dalegan, Gresik	-6.89881	112.46367	8	
+Depot Sehati	Jl. Pasir Putih, RT.01/RW.06, Gresik	-6.89277	112.46612	8	f
+Depot Java	Jl. Raya Dalegan, Gresik	-6.89519	112.46537	8	f
+Cafe Jaber	Jl. Pasir Putih, RT.01/RW.06, Gresik	-6.89228	112.46675	8	c
+Mi Al Khoiriyah 1&3 Dalegan	Jalan Pasir Putih Dalegan, Gresik	-6.89898	112.46374	8	
+Warkop Binta	Jl. Pasir Putih, Gresik	-6.89222	112.46519	8	c
+Holaa Cafe Indonesia	Jl. Raya Dalegan, Mulyorejo, Dalegan, Panceng, Gresik	-6.89330	112.46643	8	c
+BBCoffee	tpi camporejo-panceng, Gresik	-6.89214	112.46650	8	f
+Sibe Cafe	rejodadi, campurejo, Kecamatan Panceng	-6.88965	112.46323	7	c
+Sdn 1 Dalegan Kec Panceng Kab Gresik	Jl Pasir Putih Dalegan Kec Panceng Kab Grsik, Gresik	-6.89293	112.46602	7	
+Soho Cafe & Raraoke	Delegan, Gresik	-6.89142	112.46537	7	c
+Hamas School	Jalan Campurejo 17, Gresik	-6.89225	112.46539	7	
+Paket Wisata Semar Tour & Travel	Jl Raya Dalegan Panceng, Gresik	-6.89706	112.46477	7	
+North Cafe	Jl Raya Campur Rejo RT 3 RW 7,Mulyorejo, Gresik	-6.89493	112.47014	6	c
+Pantai Delegan	Gresik	-6.89214	112.46650	6	
+Warkop Pj wetan	Jl. Raya Campurejo, RT.3/RW.7, Gresik	-6.89894	112.47582	6	c
+MI Al Khoiriyah	Jl. Raya Campurejo No.59, Gresik	-6.89912	112.47695	6	
+Warung Eyang Prapat	Jalan Raya Campurejo RT. 03 RW. 01 Mulyorejo, Gresik	-6.89893	112.47643	6	c
+Pantai Palurejo	Gresik	-6.89841	112.47688	6	
+Kantor Desa Dalegan	Jalan Dalegan, Gresik	-6.89733	112.46445	5	
+Warkop Trimo Ing Pandum	Jl. Raya Dalegan No.25, Gresik	-6.89253	112.46622	5	c
+Bengkel DMC 59	pasir putih 03/07 Mulyorejo, Panceng, Jl. Raya Dalegan, Gresik	-6.89426	112.46894	5	
+KUB Rejodadi	Campurejo Panceng, Gresik	-6.89052	112.46432	5	
+Kopi Pantai 73	Gresik	-6.89268	112.46660	5	f
+Lapangan Bola Delegan	Jalan Dalegan, Gresik	-6.89333	112.46695	5	
+Warkop Bintang Surya	Laut Jawa, RW.11, Gresik	-6.89748	112.47323	4	c
+Warkop WPL	Panceng, Gresik	-6.89885	112.47565	4	c
+TPQ Al Khoiriyah I	Jl. Raya Nenggala, Gresik	-6.89841	112.46214	4	
+Lapangan Sepakbola Persada	Jl. Dukun Gresik	-6.89335	112.46651	4	
+Warkop dan Billiard Gronjong	Gresik	-6.89680	112.46479	4	c
+Delegan Beach	Gresik	-6.89183	112.46629	4	
+Benjo Beach	Gresik	-6.89944	112.47527	4	c
+Jenny's Cafe	Dalegan, RT.01/RW.06, Gresik	-6.89263	112.46728	3	c
+Kirana Wedding Organizer	Jl. Pasir Putih, RT.002/RW.006, Gresik	-6.89234	112.46426	3	

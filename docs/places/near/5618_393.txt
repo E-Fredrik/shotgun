@@ -1,0 +1,51 @@
+Riverside cafe	Jalan Raya Mulyorejo, Malang Kabupaten	-7.87460	112.37643	9	c
+Selorejo Hotel & Resort	Jalan Raya Ngantang, Malang Kabupaten	-7.87732	112.36375	9	
+Warung Sidomulyo	Jl. Raya Mulyorejo, RT.2/RW.1, Malang Kabupaten	-7.87160	112.37677	9	f
+Masjid Ar Rohman	Malang Kabupaten	-7.87240	112.37659	8	m
+City Cell	Jl. Raya Mulyorejo, RT.2/RW.1, Malang Kabupaten	-7.87207	112.37690	8	
+SDN Mulyorejo 01	Jalan Raya, Malang Kabupaten	-7.87026	112.37665	8	
+Griya Busana Yee Yee	Jl. Raya Mulyorejo, Malang Kabupaten	-7.87056	112.37694	8	
+SMP Negeri 1	Jalan Raya Mulyorejo 253, Malang Kabupaten	-7.87725	112.37988	8	
+Balai Desa Mulyorejo	Jl. Raya Mulyorejo No.212, Malang Kabupaten	-7.87095	112.37695	8	
+Sman 1 Ngantang	Jalan Raya Mulyorejo 253, Malang Kabupaten	-7.87842	112.37993	8	
+Taman Wisata Waduk Selorejo	Malang Kabupaten	-7.87845	112.36107	8	
+Kantor Bumdesma Arta Pesona Ngantang	Jalan Raya Mulyosari 40, Surabaya	-7.87143	112.37691	7	
+Waduk Selorejo	Waduk Selorejo,Malang	-7.87756	112.36147	7	
+Waduk Selorejo	Ngantang	-7.86528	112.36111	7	
+Kali Batang (vattendrag i Indonesien, Jawa Timur)		-7.86833	112.36138	7	
+Tendaku Outdoor	Kecamatan Ngantang	-7.87738	112.36076	7	
+SPBU 54.651.56 Ngantang	Jl. Raya Mulyorejo Ngantang Kab. Malang, Ngantang, Kab. Malang	-7.87173	112.37720	7	g
+Bumdesma Arta Pesona	Jln.Raya No 40 Maron Mulyorejo Ngantang, Kecamatan Ngantang	-7.87140	112.37702	7	
+SPBU Ngantang [ Kabupaten Malang ]	Malang Kabupaten	-7.87178	112.37718	7	
+Bendungan Selorejo	Malang Kabupaten	-7.87852	112.36176	7	
+77 Lesehan	Jalan Raya, Malang Kabupaten	-7.86727	112.37775	6	f
+Choice Digital Ngantang	Jalan Raya Mulyorejo 1, Malang	-7.87734	112.37984	6	
+Rest Area SPBU Ngantang	Jalan Raya, Malang Kabupaten	-7.87160	112.37734	6	c
+Choice Digital Ngantang	Jalan Raya Mulyorejo 1, Malang	-7.87313	112.37698	6	
+Pasar Wisata Sidorejo Waduk Selorejo	Rest Area Wisata Bendungan Selorejo, Malang Kabupaten	-7.87187	112.37703	6	
+Klinik Rawat Inap Kusuma Husada	Jl. Raya Bendorejo, Malang Kabupaten	-7.86499	112.37793	6	h
+Rega Motor	Jl. Raya Mulyorejo No.1945, Malang Kabupaten	-7.86826	112.37750	6	
+Depot and Lesehan Tompo	Jl. Raya Mulyorejo No.1945, Malang Kabupaten	-7.86833	112.37728	6	f
+Payung Puncak Batu Malang	Batu, Malang Kabupaten	-7.87733	112.36368	6	
+Bumi Perkemahan Waduk Selorejo	Malang Kabupaten	-7.87930	112.36373	6	
+Alif PS	Jl. Raya Mulyorejo, Kaweden, Mulyorejo, Kec. Ngantang, Kabup	-7.87102	112.37685	5	
+Rest Area Sidorejo Ngantang	Jl. Raya Bendorejo, Malang Kabupaten	-7.86651	112.37805	5	
+Pujasera Maron Mulyorejo	Jl. Brigjend Abd Manan Wijaya, Malang Kabupaten	-7.87139	112.37694	5	s
+SyifaPlastik	Pasar dan Telon Ngantang	-7.87187	112.37703	5	
+Srege Mountain	Jalan Raya Mulyorejo, Malang Kabupaten	-7.86226	112.37998	5	
+Obex COFFE and Resto Sumampir Mart	Jl Raya Mulyorejo Ngantang, Malang Kabupaten	-7.87178	112.37701	5	c
+Rumah Makan Pesona Alam Masakan Padang	Jalan Raya Mulyorejo, Malang Kabupaten	-7.87068	112.37695	5	f
+Warung Bu Asih	Jalan Raya, Malang Kabupaten	-7.86622	112.37801	5	f
+lapangan Selorejo	Banu, Malang Kabupaten	-7.87932	112.36380	5	
+iik salon	Malang Kabupaten	-7.86145	112.37842	5	
+Masjid Walidain Kuwung	Jl. Raya Mulyorejo No.1945, Malang Kabupaten	-7.87610	112.37824	5	m
+Depot Amanah Bu Ega	WADUK SELOREJO, Malang Kabupaten	-7.87773	112.36119	4	f
+Pasar Wisata Sidorejo	Jl. Raya Mulyorejo No.1945, Malang Kabupaten	-7.86693	112.37785	4	f
+Excito Cafe	Malang Kabupaten	-7.87119	112.37669	4	c
+Fishing Sultan Class	Malang Kabupaten	-7.86340	112.37498	3	
+Warung 5758	Jl. Raya Mulyorejo, Malang Kabupaten	-7.87122	112.37692	3	f
+Cottage Anggrek Jasumin	Malang Kabupaten	-7.87701	112.36307	3	
+Cottage mawar Selorejo	Malang Kabupaten	-7.87730	112.36317	3	
+Depot Sari Rasa	Taman wisata bendungan selorejo, Malang Kabupaten	-7.87759	112.36129	3	f
+Bakso Pom	Rest Area Pom Bensin Ngantang, Jalan Raya Mulyorejo, Mulyore, Malang Kabupaten	-7.87175	112.37774	3	f
+Warung Lesehan 'Sari Rasa 2'	Jalan Raya Tulungrejo, Malang Kabupaten	-7.86749	112.37766	3	f

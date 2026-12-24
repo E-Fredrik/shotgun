@@ -1,0 +1,74 @@
+SMA Negeri 1 Srono - Banyuwangi	Jln. Raya Wonosobo, Banyuwangi	-8.37178	114.29173	9	
+Kantor Kecamatan Srono	Jalan Raya Srono Sukomaju Srono, Banyuwangi	-8.39746	114.26958	9	
+Pasar Srono	Jalan Benculuk, Banyuwangi	-8.40154	114.26424	9	
+Smp Negri 1 Srono Banyuwangi	Jl.Raya Srono-Rogojampi, Banyuwangi	-8.38508	114.27703	9	
+SMA Negeri 1 Srono - Banyuwangi	Jln. Raya Wonosobo, Banyuwangi	-8.37942	114.27995	9	
+Smks Taruna Mandiri Srono	Jalan Pekula 18, Banyuwangi	-8.40150	114.26099	9	
+indolaga_srono	Indolaga Cellular Jl. S.parman No.69 Pakis Banyuwangi 68419,	-8.40262	114.26247	9	
+Keyfood Srono	Jl. Srono - Muncar, Banyuwangi	-8.41057	114.28173	9	f
+H-Track Store Srono Banyuwangi	utara kecamatan srono banyuwangi	-8.39746	114.27013	9	
+Langgeng Center Srono	Jalan Raya Srono 96, Banyuwangi	-8.39977	114.26684	9	
+Bank Nusamba Srono	Jl. Raya Jember Dusun Kebaman Srono, Banyuwangi	-8.31525	114.28699	9	a
+KUA SRONO	Jalan Raya Rogojampi 55, Banyuwangi	-8.39565	114.27232	9	
+Yamaha SIP Srono	Jl. Raya Rogojampi No. 07 Kebaman Srono, Banyuwangi	-8.40431	114.26894	9	
+Toko Jepang srono	Jl. Jember-Banyuwangi	-8.40071	114.26528	9	
+SLTP Negeri 1 Srono	JL. Raya Srono, Srono, 68471, Banyuwangi	-8.39948	114.26123	8	
+Masjid Al-Muttaqien Srono	Srono, Banyuwangi	-8.40190	114.26256	8	m
+Kepundungan, Srono, Banyuwangi	Dsn. Kepundungan RT.001 RW.002, Ds. Kepundungan, Kec. Srono, Banyuwangi	-8.36065	114.23602	8	
+Kepundungan, Srono, Banyuwangi	Dsn. Kepundungan RT.001 RW.002, Ds. Kepundungan, Kec. Srono, Banyuwangi	-8.37635	114.23933	8	
+Toko Anyar Srono	Jl. Jember-Banyuwangi No.16	-8.40440	114.25977	8	f
+Indomart Srono 1	Depan Warung Mba Lis, Banyuwangi	-8.40820	114.26972	8	
+Universitas Much Sroedji	Jalan Sriwijaya 32, Jember	-8.18831	113.72002	8	
+Lion Parcel - Srono Rejoagung	Jl. Pattimura No.21-22, RT.2/RW.1, Banyuwangi	-8.39219	114.29793	8	
+Soto Pak Sawal Lapangan Sroyo	Jl. Kasak, Karanganyar	-7.54117	110.89383	8	f
+Yayasan Pondok Pesantren Sroja (Sirojul Adzkiya')	Jl. Ki Ageng Sindujoyo No.1, Lamongan	-7.17998	112.41515	8	
+Garuda Jaya Motor Srono	Jl. Raya Banyuwangi No.156	-8.39117	114.27510	8	
+Halte Sroyo	Bojonegoro	-7.16391	112.04383	8	
+MAN 3 Banyuwangi SRONO	Jalan Raya Srono, Banyuwangi	-8.34467	114.22469	8	
+Kali Srondol (vattendrag i Indonesien, lat -8,13, long 112,28)		-8.13306	112.27972	8	
+Pasar Sroyo	Jalan Raya Baureno, Bojonegoro	-7.16163	112.04734	8	f
+Kali Srondol		-8.02333	112.34777	7	
+Smk Nu Darussalam Srono	jl.sohan 50, Banyuwangi	-8.30643	114.29452	7	
+Bulak Cumpat Srono 2	Jl. Bulak Cumpat Srono Gg. II No.9, Surabaya	-7.23087	112.78027	7	
+Lapangan Cumpat Srono	Surabaya	-7.23014	112.77976	7	
+Srobz Coffee & Eatery	Jalan Jemursari Sel. IV 16, Jemur Wonosari, Kec. Wonocolo, Surabaya	-7.32681	112.74029	7	c
+SMK NU DARUSSALAM Srono Banyuwangi	Jalan Sohan No.50 Desa Rejoagung, Kec. Srono, Kab. Banyuwang	-8.37935	114.30513	7	
+Kantor Desa Wonosobo,srono	Banyuwangi	-8.37231	114.28477	7	
+Desa Srowo	Desa Srowo Kecamatan Sidayu, Gresik	-6.98252	112.56432	7	
+Depot Sate Gule Sroyo	Jl. Raya Dlanggu, RT.02/RW.01, Mojokerto Kabupaten	-7.56909	112.48403	7	f
+Jati Srono, Surabaya	Jalan Jatisrono Tengah 24, Surabaya	-7.21925	112.74865	7	
+Ppmp Alkautsar Sumbersari Srono	Banyuwangi	-8.36820	114.20095	7	
+Klinitan-Srono	Banyuwangi	-8.40051	114.25999	7	f
+Kantor SROP Probolinggo	Jl. Tanjung Tembaga Baru, Probolinggo	-7.73402	113.21777	7	
+Terminal Bis Srono	Banyuwangi	-8.40206	114.26322	7	
+Indomaret Srono 2	8f8da2d512dd98e, Banyuwangi	-8.40008	114.26662	7	s
+Hotel Srono Indah	Banyuwangi	-8.39965	114.26666	7	
+Andros cafe srono	ANDROS CAFE\n0822-2321-6262\nhttps://maps.app.goo.gl/khd227j, Banyuwangi	-8.36065	114.23602	7	f
+Elghozy Srono	Jl. Jember-Banyuwangi	-8.40216	114.26312	6	s
+Jasa Badut Banyuwangi Rogojampi Srono Muncar Purwoharjo Jajag Genteng	Jalan Letjen S Parman 63, Banyuwangi	-8.24344	114.35268	6	
+Betta sroyo	Karangasem ,sroyo ,jaten, Karanganyar	-7.54559	110.88593	6	
+Yamaha sip srono	Jalan raya rogojampi 07 Kebaman Srono, Banyuwangi	-8.40226	114.26305	6	
+Arena gaming srono	jalan raya pekulo depan smk taruna mandiri, Banyuwangi	-8.37568	114.26157	6	c
+SMA PGRI 2 Srono	Jalan Raya Rogojampi 55, Banyuwangi	-8.39596	114.27239	6	
+MTs dan SMA Tarbiyatul Muridin Srono	Jl. Parihatan Kulon, Banyuwangi	-8.35275	114.23890	6	
+MI Sunan Giri Srono	Desa Kebaman, Banyuwangi	-8.40182	114.26246	6	
+Sman Srono	Jl. Raya Wonosobo, Banyuwangi	-8.37160	114.29150	6	
+Alumni MTsN SRONO 2008/2009	Jalan Raya Srono 171, Banyuwangi	-8.40323	114.26215	6	
+Toko Cinta Srono	Jalan Raya Srono - Muncar, Banyuwangi	-8.40826	114.25616	6	
+Yayasan Pendidikan Moch Sroedji	Jalan Sriwijaya 32, Jember	-8.18784	113.72089	6	
+Tundungan, Sroyo	Karanganyar	-7.53985	110.87415	6	
+SMAN 1 SRONO, Banyuwangi Sekolah Adiwiyata	Jalan Wonosobo 1, Banyuwangi	-8.37704	114.28571	5	
+SMP Muhammadiyah 9 Srono	Jl. Raya Srono No.72, Banyuwangi	-8.39739	114.27027	5	
+Klinik Pratama Rahayu Medika Srono	Dsn.Sukomukti RT 02/01, Banyuwangi	-8.39513	114.25324	5	
+SMK Muhammadiyah 5 Srono	Jl. Raya Srono No.72, Banyuwangi	-8.39739	114.27027	5	
+Toko Cinta Srono	Jalan Raya Srono - Muncar, Banyuwangi	-8.40239	114.26506	5	
+Kedung sroko tengah no 2b	Jl. Kedung Sroko Tengah No.2 B, RT.007/RW.02, Surabaya	-7.26343	112.75984	5	
+Bank BRI Unit Srono	Jl. Raya Srono No.104, Banyuwangi	-8.40040	114.26632	5	a
+KSPPS BIM Cabang Sroyo	Jl. Raya Sragen - Solo No.Km. 9, Karanganyar	-7.53560	110.89713	5	
+Perumahan Griya Sendang Sroyo	Perumahan griya sendang, Karanganyar	-7.54260	110.87592	5	
+Kecamatan Srono	Srono, Banyuwangi	-8.32553	114.25018	5	
+Sukopuro srono banyuwangi	Banyuwangi	-8.36065	114.23602	5	
+KUA Kecamatan Srono	Srono, Banyuwangi	-8.36618	114.28699	5	
+Takmir Masjid Ar-Royyan SMAN 1 Srono	Bertempat di SMAN 1 Srono, Banyuwangi	-8.37213	114.28439	5	
+Apotek Sroyo	Jl. P. Sudirman Mejuwet' No.213, Bojonegoro	-7.16241	112.04633	5	h
+Puskesmas Srono	Ds Kebaman Srono, Banyuwangi	-8.39977	114.26125	5	h

@@ -1,0 +1,11 @@
+Warung Pasar Bendungan	Jl. Trenggalek-Bendungan, RT.01/RW.01	-7.93877	111.70801	8	f
+Coban Rambat Bendungan, Trenggalek	Dompyong, Bendungan, Trenggalek	-7.93699	111.70946	8	
+Pendopo Kecamatan Bendungan	Trenggalek	-7.93674	111.70950	7	
+Kali Cobankidang		-7.92583	111.70833	7	
+Kali Bulujaran	Trenggalek	-7.93365	111.70177	7	
+Polsek Bendungan Trenggalek	Trenggalek	-7.93734	111.70982	6	
+Desa Wisata Dompyong	Desa Dompyong Kecamatan Bendungan Kabupaten Trenggalek	-7.93700	111.70972	6	
+Kopi Ndilem	jl.Dompyong Bendungan, Trenggalek	-7.93738	111.71001	6	c
+Kedai Senja	Trenggalek	-7.93392	111.71378	5	c
+Masjid RT 22	Dompyong, Bendungan, Trenggalek	-7.92665	111.70706	4	m
+SDN 3 Dompyong	Trenggalek	-7.93783	111.71296	3	

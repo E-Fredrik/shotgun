@@ -1,0 +1,14 @@
+RamenQu - Perumahan Sidosermo Indah	Perumahan Sidosermo Indah Jl. Sidosermo Indah No.35, Surabaya	-7.30864	112.75578	9	f
+Puskesmas Sidosermo	Jl. Sidosermo Gg. Damri No.51, Surabaya	-7.30721	112.75571	9	h
+STMJ Sidosermo Indah	Jalan Raya Sidosermo Indah, Surabaya	-7.30758	112.75550	9	f
+SDN Sidosermo I/427	Jalan Sidosermo Pondok I 7, Surabaya	-7.31281	112.74931	8	
+Sppg Bendul Merisi Sidosermo	Jl Bendul Merisi Selatan Airdas II, Kecamatan Wonocolo	-7.31341	112.74853	7	
+Kelurahan sidosermo	Sidosermo PDK IV, Surabaya	-7.31084	112.75081	7	
+Sidosermo Indah	Jl. Sidosermo Indah, Surabaya	-7.31038	112.75546	7	
+Kebalen wetan/sidosadar 1 malang	Malang	-7.99323	112.63747	7	f
+@pondok pesantren AN-NAJIYAH. Sidosermo	Jalan Sidosermo 3 2, Surabaya	-7.30680	112.75245	7	
+Bimbel Rajin Sidosermo	Jl. Sidosermo II No.2 Blok D, Surabaya	-7.30824	112.74987	6	
+Jl. Sidosermo Airdas II Blok H No. 165	Jl. Sidosermo Airdas II No.67, Surabaya	-7.31394	112.75206	6	
+Sidosermo PDK III	Sidosermo, Surabaya	-7.31171	112.75237	6	
+Sidosermo PDK	Jl. Sidosermo Pd. I No.306, Surabaya	-7.31329	112.75206	6	
+Sidosermo II	Jl. Sidosermo II No.88, RW.1, Surabaya	-7.31341	112.74945	6	f

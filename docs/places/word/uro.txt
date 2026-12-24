@@ -1,0 +1,4 @@
+Warkop Urop	RT.05/RW.01, Tuban	-6.80261	111.84977	6	c
+Poli Urologi	Rsu Dr. Wahidin Sudiro Husodo, Jalan Raya Surodinawan 170, Mojokerto	-7.48869	112.42490	5	h
+Poli Bedah Urologi-RSUD Ibnu Sina	Jalan Dr. Wahidin Sudirohusodo, Gresik	-7.16850	112.60150	5	h
+Poli Bedah Urologi-RSUD Ibnu Sina	Jalan Dr. Wahidin Sudirohusodo, Gresik	-7.17463	112.60750	5	h

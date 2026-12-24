@@ -1,0 +1,98 @@
+MMT ITS	Jl. Cokroaminoto No.12A, Surabaya	-7.27807	112.73887	9	
+Masjid Manarul Ilmi ITS	Kampus ITS, Jalan Raya ITS Campus, Sukolilo, Surabaya	-7.28241	112.79311	9	m
+Teknik Elektro ITS	Jalan Teknik Kimia, Surabaya	-7.28507	112.79609	9	
+ITSK RS dr. Soepraoen	Jl. S. Supriadi No.22, Malang Kota	-7.99019	112.62119	9	
+Jurusan Matematika ITS	Jalan Teknik Mesin, Surabaya	-7.28472	112.79469	9	
+RedDoorz near ITS University	Jl. Manyar Kertoadi No.H-345, RW.7, Surabaya	-7.28223	112.77698	9	
+Kantin Pusat ITS	Jl. Teknik Mesin No.173, Surabaya	-7.28397	112.79389	9	f
+Teknik Informatika ITS	Surabaya	-7.27978	112.79723	9	
+ITS Mandala	Jalan Sumatera 118, Jember	-8.17024	113.71066	9	
+ITSKes Insan Cendekia Medika Jombang	Jalan Kemuning 57, Jombang	-7.53386	112.23946	9	
+Jurusan Manajemen Bisnis ITS	Jalan Raya ITS Kampus ITS Sukolilo, Surabaya	-7.27559	112.79266	9	
+Teknik Biomedik - ITS	Kampus ITS Keputih Sukolilo, Surabaya	-7.29233	112.80180	9	
+Graha Sepuluh Nopember ITS	Kampus ITS, Graha 10 Nopember, Jl. Raya ITS Lt 2, Surabaya	-7.27703	112.79155	9	
+Taman Alumni ITS	ITS Kampus Sukolilo, Surabaya	-7.28060	112.79205	9	
+Fakultas Teknik Sipil dan Perencanaan ITS	Rektorat ITS, Surabaya	-7.28069	112.79347	9	
+Jurusan FISIKA ITS	Kampus ITS Sukolilo, Surabaya	-7.28445	112.79493	9	
+Gedung Pusat Riset ITS	Kampus ITS Sukolilo, Surabaya	-7.28120	112.79742	9	
+ITS BNI	Kampus Institut Teknologi Sepuluh Nopember, Jl. Keputih, Surabaya	-7.28382	112.79356	8	a
+Himatekpal ITS	Jalan teknik kimia, Surabaya	-7.28238	112.79772	8	
+Taman Air Mancur Menari ITS	Bund. ITS Gebang Putih Kec. Sukolilo, Surabaya	-7.27931	112.79066	8	
+Ronggolawe ITShop	Jl. Pemuda No.24D, Tuban	-6.89495	112.06190	8	
+Teater B ITS	Kampus ITS Sukolilo, Surabaya	-7.28423	112.79509	8	
+Perumahan ITS Sukolilo -Surabaya	Jalan Ilmu Pasti Alam 6, Surabaya	-7.28871	112.79453	8	
+ITS Executive Education	Jalan HOS Cokroaminoto 12, Surabaya	-7.27814	112.73891	8	
+Departemen Teknik Geofisika ITS	Kampus ITS Sukolilo, Surabaya	-7.29005	112.77908	8	
+Arsitektur ITS	Campus ITS 60111, Jl. ITS Raya, Keputih, Sukolilo, Kota SBY, Surabaya	-7.29231	112.80175	8	
+Teknik Mesin ITS	Jalan Teknik Industri, Keputih, Sukolilo, Surabaya	-7.28244	112.75584	8	
+Ruang Sidang Jurusan Teknik Sipil ITS	Kampus ITS Sukolilo, Surabaya	-7.27961	112.79023	8	
+Arsitektur ITS	Campus ITS 60111, Jl. ITS Raya, Keputih, Sukolilo, Kota SBY, Surabaya	-7.28124	112.79407	8	
+Gedung Robotika ITS	Bundaran Robotika ITS, Surabaya	-7.27763	112.79749	7	
+UPT Pusat Bahasa & Budaya ITS	Sukolilo, Surabaya	-7.27702	112.79282	7	
+Prodi Rekam Medis & Infokes Itsk Rs Dr Soepraoen Malang	Jalan Sudanco Supriadi 25, Malang	-7.98671	112.61961	7	
+Pt. Annisa Ahmada Travelindo Its Grup Jombang	Jln. KH Wahid Hasyim No. 172, Kecamatan Jombang	-7.54199	112.23766	7	
+PT Alliance One Indonesia - PT. ITS	Ngoro Industri Persada Block S1, Mojokerto	-7.56250	112.61090	7	
+Perumdos ITS blok D-4	Jalan Teknik Pemukiman, Surabaya	-7.28917	112.79330	7	
+Fakultas Teknologi Elektro Its	Gedung B, C, dan AJ Institut Teknologi Sepuluh Nopember Sura	-7.28525	112.79627	7	
+Direktorat PPNS ITS	Sukolilo, Surabaya	-7.28264	112.79300	7	
+Prodes ITS	Gedung Desain ITS Kampus ITS Sukolilo, Surabaya	-7.28382	112.79340	7	
+Kantin SI ITS	Kampus ITS Sukolilo, Surabaya	-7.27856	112.79249	7	f
+Gedung Rektorat ITS	Jl. Taman Teknologi, Surabaya	-7.28149	112.79450	7	
+Institut Teknologi Sepuluh Nopember (ITS)	Kampus ITS Sukolilo, Surabaya	-7.27751	112.79320	7	
+Perpustakaan ITS Surabaya	Kampus ITS Sukolilo, Surabaya	-7.28188	112.79533	7	
+Jurusan Sistem Informasi ITS	Kampus ITS Sukolilo, Surabaya	-7.27836	112.79236	7	
+Stadion ITS	Kampus ITS Sukolilo, surabaya	-7.28537	112.79243	7	
+ITSK RS dr. Soepraoen	Jalan Sudanco Supriadi 2 22, Malang	-7.99281	112.61932	7	
+Itservicedeskid	Jalan Masjid Arraudal 44, Balikpapan	-8.17937	113.68060	7	
+Photonics Engineering Lab. ITS Surabaya	Jalan Puri Sukolilo Utara 2 102, Surabaya	-7.28323	112.79550	7	
+Jalsah Itsnain Nganjuk	Dusun Kurunglor, Desa Kampung Baru, Kecamatan Tanjunganom, Nganjuk	-7.60564	111.99705	7	
+Yayasan Manarul Ilmi ITS	Kompleks Masjid Manarul Ilmi ITS, Surabaya	-7.28284	112.79256	7	
+Pascasarjana ITS Surabaya	Plaza Dr. Angka lt. 3 Kampus ITS Sukolilo, Surabaya	-7.27965	112.79106	7	
+ITS Research Center	Surabaya	-7.28114	112.79746	7	
+Jurusan Biologi ITS	Surabaya	-7.28570	112.79420	7	
+Laboratorium Pemrograman Sistem Informasi ITS	Kampus SI ITS, Surabaya	-7.27832	112.79202	7	
+Hall Gedung D4 PENS, Jalan Raya ITS	Jalan Raya ITS, Surabaya	-7.27645	112.79487	7	
+Asrama ITS	Kampus ITS, Surabaya	-7.28814	112.79118	7	
+Rektorat ITS	Kampus ITS, Sukolilo, Jl. Raya ITS, Surabaya	-7.28151	112.79436	7	
+Pascasarjana ITS Surabaya	Plaza Dr. Angka lt. 3 Kampus ITS Sukolilo, Surabaya	-7.29944	112.77960	7	
+Lapangan Tenis ITS	Jalan Raya ITS Campus ITS Sukolilo Surabaya Jawa Timur 60111	-7.28391	112.79272	6	
+ABDI ITService	Pusat Pertokoan Niaga Blok B02 Perumnas Kamal Bangkalan	-7.03379	112.74400	6	
+Jalsatuna Jalsah Itsnain Ponorogo	Jl. Sumatra\nhttps://goo.gl/maps/FGamxfr5ifB2, Ponorogo	-7.94814	111.47096	6	
+perum its u16	Jl. Teknik Komputer No.RT.000, RW.00, Surabaya	-7.28348	112.79985	6	
+Plasa Dr. Angka ITS	Kampus ITS Keputih, Surabaya	-7.28236	112.79459	6	
+Diploma Teknik Sipil ITS Surabaya	Jalan Menur 85B, Surabaya	-7.28825	112.76794	6	
+ITS Electrical Engineering Plaza	Jl. Teknik Mesin No.175, Surabaya	-7.28506	112.79566	6	
+Nogogeni ITS Team	Departemen Teknik Mesin Industri, ITS, Surabaya	-7.27842	112.79171	6	
+Itsna CellShop Situbondo	Situbondo	-7.70198	114.00500	6	
+Jalsatul Itsnain Tulungagung	Sekertariat JALSATUL ITSNAIN TULUNGAGUNG\n0895-3993-67040\nh	-8.07308	111.90317	6	
+Nasdec Its	Kampus ITS Sukolilo, Surabaya	-7.27924	112.79830	6	
+It’s my Timeline	Jl. Mojopahit, Sempusari, Kaliwates, Jember	-8.40759	113.59622	6	c
+Pascasarjana ITS	Gedung Program Pascasarjana ITS Kampus ITS Sukolilo, Jl. Ari, Surabaya	-7.28084	112.79549	6	
+Jl. Hidrodinamika ITS SBY	Surabaya	-7.28599	112.79754	6	
+Auditorium Jurusan Teknik Industri ITS	Departemen Teknik Industri FTI ITS, Surabaya	-7.28352	112.79746	6	
+Kampus Despro ITS	Jalan Despro, Surabaya	-7.27981	112.74913	6	
+Lab. Konstruksi dan Kekuatan Teknik Perkapalan ITS	Surabaya	-7.28072	112.78961	5	
+Gedung direktorat PPNS ITS	Teknik kimia PPNS ITS, Surabaya	-7.27772	112.79557	5	
+Plasa teknik perkapalan ITS	Jalan Teknik kimia ITS, Surabaya	-7.28186	112.79593	5	
+Chemistry Plaza ITS	Surabaya	-7.28384	112.79509	5	
+UPT Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.29005	112.77908	5	
+Interior Design ITS	sukolilo, Surabaya	-7.27924	112.79575	5	
+PT. Itsawa Media Suyasa	Jalan Raya Situbondo114 (Timur Kantor DPRD Kab.Bondowoso) Ke	-7.89450	113.88170	5	
+Kalam Teknik Elektro ITS	Elektro ITS | Sukolilo Surabaya | Jawa Timur | Indonesia	-7.29233	112.80178	5	
+Plaza Teknik Kimia ITS	Jalan Teknik Kimia, Surabaya	-7.28180	112.79417	5	
+DTMI FV ITS Surabaya	Surabaya	-7.29672	112.80116	5	
+Microwave, Antenna & Propagation Lab at ITS	Kampus ITS Sukolilo, Surabaya	-7.29233	112.80180	5	
+Gedung Teknik Informatika ITS	Surabaya	-7.29196	112.71282	5	
+PLH Siklus ITS	Jl. ITS Raya, Keputih, Sukolilo, Kota SBY, Jawa Timur 60117, Surabaya	-7.28347	112.79340	5	
+Kost Surabaya Timur ITS	Jalan Keputih Tegal Timur II 112, Surabaya	-7.28769	112.80405	5	
+Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.28965	112.78483	5	
+Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.28383	112.79211	5	
+Computer Engineering Department ITS	Gedung WA Kampus ITS Sukolilo, Surabaya 60111	-7.28499	112.79646	5	
+Laboratorium Rekayasa Akustik dan Fisika Bangunan Teknik Fisika ITS	Jalan Teknik Industri Gedung E Teknik Fisika ITS, Surabaya	-7.26896	112.75858	5	
+Cultural Centre ITS	Jalan HOS Cokroaminoto 12, Surabaya	-7.27816	112.73944	5	
+Danau ITS	Surabaya	-7.28059	112.79410	5	
+GOR Pertamina ITS	Kampus ITS, Surabaya	-7.28373	112.79211	5	
+Masjid Roudhotul Jannah Perumahan ITS	Jl. Kalikepiting No.21A, Surabaya	-7.26113	112.76789	5	m
+GOR Pertamina ITS	Kampus Stts, Jalan Ngagel Jaya Tengah 73, Surabaya	-7.28389	112.75276	5	
+Bunderan ITS Pakuwon City	Surabaya	-7.27494	112.79723	5	
+ITS Global Engagement	Gedung Global Kampong, Kampus ITS Sukolilo, Surabaya	-7.29005	112.77908	5	

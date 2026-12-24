@@ -1,0 +1,48 @@
+SMP Negeri 1 Ngadirojo	Jalan Raya Ngadirajo, Pacitan	-8.20632	111.32888	9	
+Polsek Ngadirojo Lorok	Jalan Raya Ngadirajo, Pacitan	-8.21283	111.32372	9	
+Kantor Camat Ngadirojo	Jalan Raya Ngadirajo, Pacitan	-8.20923	111.32607	9	
+Pondok Ricande	Jl. Lorok - Pacitan Desa, RT.14/RW.07	-8.21234	111.32385	9	f
+Kantor Desa Ngadirojo	Jl. Pacitan - Trenggalek, Desa Ngadirojo	-8.21441	111.32404	9	
+Lorok Jaya Motor	Jl. Pacitan - Trenggalek No.03, RT.03/RW.5	-8.21461	111.32297	9	
+Sidomulyo Cell	Jalan Raya Ngadirojo, Pacitan	-8.20999	111.32581	9	
+Puskesmas Ngadirojo	Jl. Lorok - Pacitan	-8.20166	111.33208	9	
+SDIT Tawakkal	Dusun Dembo Lor, RT.15/RW.7, Pacitan	-8.20956	111.32809	9	
+Surya Dharma Hotel	Jl. Lorok - Pacitan	-8.21697	111.32084	9	
+Abadi Jaya Cellular	Komplek pertokoan utara pasar Lorok, Pacitan	-8.21866	111.32004	8	
+Multi Computer	Depan Lapangan, Pacitan	-8.21198	111.32420	8	
+Pondok Miftahul Huda Pacitan - Situs Resmi	Jln.Cucak Rowo No.25 Dusun Mojo Desa Wiyoro Kecamatan Ngadir, Pacitan	-8.21990	111.32172	8	
+Rujak tanggul	Jembatan Dembo, Jl. Kediri Utama, Pacitan	-8.21028	111.32925	8	f
+Bank BRI Unit Ngadirojo Utara	Jl. Lorok - Pacitan	-8.20971	111.32626	8	a
+Putra Langgeng Swalayan	Jl. Lorok - Pacitan Desa, RT.14/RW.07	-8.21066	111.32545	8	f
+Lina Salon	Jalan Pacitan - Lorok Dembo Lor	-8.21061	111.32527	8	
+UD. Kedawung	JL Pacitan Lorok, Km. 25, Mentoro	-8.20757	111.32784	8	
+Klinik Fisioterapi Estu Afiat	Kaliatas, Wiyoro Lorok Pacitan, Ngadirojo	-8.21972	111.32651	8	
+Maestro Pancing Lorog Pacitan	Jalan Raya Ngadirojo 9, Pacitan	-8.20798	111.32760	7	
+Kali Kapuran (vattendrag i Indonesien, Jawa Timur, lat -8,21, long 111	Pacitan	-8.20694	111.32722	7	
+Masjid Al Mukarrom	Dembolor Ngadirojo Lorok Pacitan	-8.20791	111.32955	7	m
+Kecamatan Ngadirojo, Kabupaten Pacitan	Pacitan	-8.20896	111.32642	7	
+Balai Desa Ngadirojo	Gg. Kawedanan, Pacitan	-8.21451	111.32401	7	
+Pondok Pesantren Miftahul Huda	Jl. Cucak Rowo No.25, Pacitan	-8.21999	111.32208	6	
+Tupani	Jl. Pacitan - Trenggalek	-8.21593	111.32178	6	s
+Rumah Makan Family	Rt01/03, Pacitan	-8.21804	111.32006	6	f
+SPBU Pertamina Ngadirojo	Jl. Pacitan - Trenggalek	-8.21035	111.32578	6	g
+Sdi Nurul Yaqin Wiyoro	Pacitan	-8.21799	111.32246	6	
+Masjid Besar al Mujahidin	Pacitan	-8.21564	111.32206	6	
+Sewa Sepeda Pacitan	Dembo Lor, Ngadirojo Lorok Pacitan Jawa Timur	-8.20798	111.32760	6	
+SDN Ngadirojo 1	Pacitan	-8.21320	111.32427	5	
+Mugen Studio Musik	Dembo Kidul, Ngadirojo, Pacitan	-8.20798	111.32760	5	
+Smpn 2 Ngadirojo	Pacitan	-8.20798	111.32760	5	
+Kedai Kopi Djowo	Jl. Raya Ngadirojo - Lorok , Pacitan	-8.20992	111.32603	5	c
+PAUD Budi Mulia Ngadirojo	Pacitan	-8.21114	111.32489	5	
+Tyfa Salon & Rias Pengantin	Jl. Lorok - Pacitan, RT.01/RW.01	-8.20541	111.32931	4	
+DJ Trans Tour and Travel	Jl. Kediri Utama, Pacitan	-8.21001	111.32901	4	
+Kedai Sor Kluwih	Jl. Kediri Jl. Lorok - Pacitan No.Km. 38	-8.21053	111.32736	4	c
+Boutique Cipta	Jl. Lorok - Pacitan No.3, RT.4/RW.RW	-8.20548	111.32949	4	
+Bakso & Mie Ayam Bonafid	Jalan Raya Lorok - Tulakan, Pacitan	-8.20485	111.32957	4	f
+Kedai Klekehan	Jl. Lorok - Pacitan, RT.02/RW.01	-8.20820	111.32735	4	c
+warung kopi jowo	Jalan Raya Ngadirajo, Pacitan	-8.20638	111.32877	4	c
+Warung Sate Moro Seneng	Jalan Raya Ciawi Japura, Pacitan	-8.21069	111.32523	4	f
+Mbah Lurah Kopi	Jl. Lorok - Pacitan	-8.20426	111.33043	4	c
+W Cell	Pacitan	-8.20668	111.32851	4	
+Mie Ayam & Bakso Mercon 77	Pacitan	-8.21056	111.32540	4	f
+Anna Salon	Jl. Jend. Sudirman, RT.01/RW.01, Pacitan	-8.20085	111.33328	3	

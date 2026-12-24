@@ -1,0 +1,5 @@
+bp	Jalan Tol Rembang-Pasuruan, Kabupaten Probolinggo	-7.74815	113.07117	9	g
+SPBU BP-AKR Rest Area KM 819A	Rest Area KM 819A Tol Pasuruan-Probolinggo, Pilang Kacir, Ta, Kota Surabaya	-7.74816	113.07119	8	g
+Alfamart Rest Area Km 819 B	Jalan Tol Probolinggo, Kecamatan Tongas	-7.74911	113.07030	7	s
+Mandala Cell	Pasar Baru, Jl. Dusun Krajan Lor, Probolinggo	-7.74944	113.06373	5	
+Bedak arumi	Probolinggo	-7.75036	113.06257	3	

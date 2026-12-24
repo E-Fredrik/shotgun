@@ -1,0 +1,67 @@
+PetGround	Jalan Sukolilo 100, Surabaya	-7.96048	112.73996	9	
+PPSQ Asy Syadzili 1	Jalan Sumber Pasir 95, Malang	-7.97216	112.73894	9	
+Annur Lembah Kemuning	Jl. Kemuning Baran RT. 03 RW . 06 Sukoanyar Pakis Malang	-7.97923	112.73501	9	
+Bakso Kraton	Jalan Raya Pakis Kembar, Malang Kabupaten	-7.96761	112.72629	9	f
+SD Asy-Syadzili	SMA Tahfidz Asy Syadzili Jl. PA. Hj. Khodijah no 99B Sumberp	-7.97226	112.73849	9	
+Gangsar Park	Jl. Sumber Pasir No.136, Malang Kabupaten	-7.97314	112.73729	9	
+Masjid Ar Rochman	Jl. Raya Pakis Kembar, Malang Kabupaten	-7.96487	112.72227	9	m
+Sicantik Cellular	Jl. Raya Sumberpasir Timur, Pakis, Malang	-7.97300	112.73797	9	
+Puskesmas Pakis	Jl. Raya Pakis No.69, Malang Kabupaten	-7.96874	112.72864	9	
+Fuad Diesel Cabang Pakis	Pasar Pakis, Ruko Pertigaan Timur Jl. Raya Pakis No.8 Blok E, Malang Kabupaten	-7.96229	112.72057	9	
+Fiber Laser Indonesia	Jalan Raya Sekarpuro 33, Malang Kabupaten	-7.96195	112.72002	9	
+Coffee And Chess	Jl. Ledok Dowo, Malang Kabupaten	-7.96146	112.72108	9	c
+Warung Spesial Mentok Pedes	Jl. Sumber Pasir No.168, Malang Kabupaten	-7.97100	112.73255	9	f
+SMKIT Asy-Syadzili	Malang Kabupaten	-7.97101	112.73837	9	
+Warung Njerit	Jl. Raya Pakis Kembar No.184, Malang Kabupaten	-7.96743	112.72623	9	f
+Rumah Keramik Rizqy Barokah	Jln. Raya Ngrangin Sumberpasir pakis, Malang	-7.97300	112.73797	8	
+SMK Muhammadiyah 8	Jl. Sumber Pasir No.188, RT.02/RW.04, Malang Kabupaten	-7.97337	112.73923	8	
+Desa Pakiskembar	Jalan Raya Pakiskembar, Kecamatan Pakis, Kabupaten Malang, Malang Kabupaten	-7.97070	112.72494	8	
+Lion PlayStation	Jalan Raya Sumberpasir, Ruko Kav.C Ngrangin, Malang Kabupaten	-7.97182	112.73460	8	
+PT Shica Jaya Sentosa	Jl. Sumber Pasir No.168, Malang Kabupaten	-7.97051	112.73273	8	
+PPSQ Asy-Syadzili	Jl. Sumber Pasir No.99A, Malang Kabupaten	-7.97170	112.73910	8	
+Karunia Catur Perkasa	Jalan Raya Sumber Pasir Timur 189, Malang Kabupaten	-7.97230	112.73585	8	
+Salon Sella	Ruko Pertigaan Pakisjajar Kav.F, Jalan Raya Pakis Jajar, Pak, Malang Kabupaten	-7.96235	112.72060	8	
+Randu Alas Bike	Jalan Raya, RT.05/RW.03, Malang Kabupaten	-7.96509	112.72284	8	
+TK Muslimat 5	Jalan Sumberpasir, Malang Kabupaten	-7.97220	112.73584	8	
+Apotek Harry Farma	Jl. Raya Pakis Kembar No.2, Malang Kabupaten	-7.96204	112.72007	8	h
+Roti Bakar Kang Santri	warung mbak Nis, Jl. Sumber Pasir Sebelah barat No.99A, Malang Kabupaten	-7.97302	112.73801	8	f
+Apotek Warga Sehat	Jl. Raya Pakisjajar No.1, Malang Kabupaten	-7.96196	112.72038	8	h
+Kelengkeng Apotik	Jl. Raya Pakis Kembar No.4, Malang Kabupaten	-7.96227	112.72032	8	h
+yayasan Pondok Pesantren Al Falah	Yayasan Pondok Pesantren Al Falah Jl. Pesantren Rt 004 Rw 00, Malang Kabupaten	-7.97283	112.73724	8	
+SDN Pakiskembar	Jl. Raya Pakis Kembar No.2, Malang Kabupaten	-7.96532	112.72377	7	
+SMP Negeri 1 Pakis - Malang	Jalan Sumber Pasir 17, Malang	-7.97017	112.73074	7	
+SMA IT Asy Syadzili	Jalan. Pa. Hj. Khodijah No.99B, Malang Kabupaten	-7.97103	112.73865	7	
+Papan data malang	Jalan Cempaka 1, Malang Kabupaten	-7.97255	112.73638	7	
+SMK IT Asy-Syadzili	Jalan. Pa. Hj. Khodijah No.99B, Malang Kabupaten	-7.97088	112.73856	7	
+Taman Gangsar Sumberpasir	Malang Kabupaten	-7.97314	112.73729	7	
+Salon Tiara Ayu	l. Raya Pakis 20-285, Malang	-7.97255	112.73638	7	
+Kedai Kopi 'coffee and chess pakisjajar'	Raya Pakisjajar, Malang	-7.96354	112.72184	7	c
+Nidu Garasi	Krajan, Pakisjajar, Kec. Pakis, Kabupaten Malang, Jawa Timur	-7.96000	112.72020	7	
+Sdn 1 Slamet	Malang	-7.96138	112.72067	7	
+Warung Lombok Pakiskembar	Malang Kabupaten	-7.96536	112.72345	7	f
+Stmj Sumberpasir	Jl. Sumber Pasir, Malang Kabupaten	-7.97331	112.73991	7	c
+Mantri Cafe	Malang Kabupaten	-7.96627	112.72469	6	c
+Al-Hakim Bike Store	jl.sumberpasir ngrangin pakis Malang	-7.97300	112.73797	6	
+Bakso Mas Ricky	Jl. Raya Pakis Kembar No.41, Malang Kabupaten	-7.96667	112.72517	6	f
+Warung Soto Mak Yana	Jl. Raya Pakis Kembar No.5, Malang Kabupaten	-7.96605	112.72416	6	f
+bumpasysyadzili	Jl. PA. Hj. Khodijah 99A Sumber Pasir Kec. Pakis - Kab. Mala	-7.97222	112.73515	6	
+Masjid Al-Falah Ngrangin	Dusun Ngrangin Sumber Pasir Pakis, Malang Kabupaten	-7.97300	112.73797	6	
+Masjid Jami Al-Ibrahim	Jalan Raya Sumberpasir, Malang Kabupaten	-7.97144	112.73453	6	m
+SPBU Asrikaton Pakis Tumpang	Asrikaton Pakis Tumpang, Malang Kabupaten	-7.96271	112.72085	6	g
+KPRI Mekar Guna	Jl. Ledok Dowo No.2, Malang Kabupaten	-7.96155	112.72047	6	a
+Klinik Rawat Jalan	Malang Kabupaten	-7.96057	112.72201	5	h
+FTRC. Family Tech Racing Concept	Jalan Raya Sumberpasir, Malang	-7.97296	112.73544	5	
+Markas BANSER Sumberpasir	jln panti asuhan hj. khodijah. rt:22 rw:7. Gagak asinsn, t, Malang Kabupaten	-7.97053	112.73913	5	
+Warung Pojok	Jl. Sumber Pasir, RT.03/RW.01, Malang Kabupaten	-7.97079	112.73222	5	f
+Ayam setan dan tea chi	Jalan Raya Gg. Taruna, Malang Kabupaten	-7.96964	112.72462	5	f
+Panorama_residence	Jl.kh Ghozali pakis kembar malang	-7.97057	112.73183	5	
+Pondok Pesantren Al-Amin III	Jl. Raya No.173 - 175, RT.10/RW.03, Malang Kabupaten	-7.97328	112.73607	5	
+Tety prameswari dan mulya dekorasi	Jambon, RT.9/RW.2, Malang Kabupaten	-7.97048	112.72423	4	
+Es Degan JASMINE	Jl. Krajan Barat, Malang Kabupaten	-7.96135	112.72104	4	f
+fabs.tech	Jalan Pakis Kembar 11, Malang	-7.96697	112.72543	4	
+MINU Sumberpasir	Gg. VII, Malang Kabupaten	-7.97221	112.73772	4	
+Vivo Servis HP and Rental Outdoor	Ngrangin, Malang Kabupaten	-7.97113	112.73277	3	
+Vivo	Malang Kabupaten	-7.97115	112.73278	3	s
+Surya Beton Indonesia PT	Jalan Raya Sumber Pasir, Malang Kabupaten	-7.97211	112.73450	3	
+Surya Beton Indonesia PT	Jalan Raya Sumber Pasir, Malang Kabupaten	-7.97334	112.73447	3	
+Seagull Resto	Jl. Raya Pakis, RT.05/RW.02, Malang Kabupaten	-7.96759	112.72626	3	f

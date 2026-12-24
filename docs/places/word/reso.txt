@@ -1,0 +1,263 @@
+Menjangan Dynasty Resort	Desa Pejarakan, Gerokgak, Buleleng	-8.13512	114.56197	9	
+Lembah Metro Resort	Jalan Metro 46, Batu	-7.85783	112.52193	9	
+Sumberkima Resort	Banjar Dinas, Jl. Taman Ayun, Buleleng	-8.15137	114.60807	9	
+Jawa Dwipa Heritage Resort and Convention	Jl. Raya Solo - Tawangmangu No.KM. 34, Karanganyar	-7.63784	111.10316	9	
+IstanaOmbak Eco Resort	Jl. Kerapu No.151, Pacitan	-8.23709	110.97365	9	
+Tanjung Kodok Beach Resort	Jl. Raya Paciran, Lamongan	-6.86666	112.35773	9	
+Zamzam Hotel and Resort	Jalan Abdul Gani Atas, Batu	-7.88282	112.51825	9	
+Sapta Nawa Resort and Budget	Jl. Arif Rahman Hakim Gresik No.79	-7.16660	112.64943	9	
+Grand Harvest Resort and Villas	Jalan Raya Sumber Watu. Tamansari, Licin, Banyuwangi	-8.17762	114.25095	9	
+Baobab Safari Resort	Jalan Taman Safari II, Desa Jatiarjo, Pasuruan	-7.75760	112.66213	9	
+Hotel Filadelfia Gallery Resort	Jl. Bukit Berbunga No.6, Batu	-7.86229	112.52700	9	
+Ijen View Hotel & Resort	Jl. Kis Mangunsarkoro No.888, Bondowoso	-7.92889	113.82415	9	
+Jiwa Jawa Resort Bromo	Jl. Raya Bromo, Probolinggo	-7.91658	112.98540	9	
+Allura Azana Resort	Karanganyar	-7.66347	111.14323	9	
+Batu Wonderland Waterpark and Resort Hotel	Jl. Imam Bonjol No.17, Batu	-7.88020	112.53302	9	
+Amarta Hills Hotel and Resort	Jl. Abdul Gani Atas, Batu	-7.88932	112.51433	9	
+Seulawah Resort & Cafe	Jl. Mawar No.8, Batu	-7.86746	112.50549	9	
+Oak Tree Glamping Resort	Jalan Raya Tawangargo No.1, Batu	-7.86556	112.52647	9	
+Pakuwon Imperial Ballroom Managed by Westin Hotels & Resorts	Villa Bukit Regensi Pakuwon Indah, Surabaya	-7.29368	112.66531	9	
+BJ Perdana Hotel and Resorts	Jl. Sultan Agung No.21, Pasuruan	-7.66190	112.90208	9	
+Ijen Suites Resort & Convention	Jl. Ijen Nirwana Raya Blok A No. 16, Malang Kota	-7.98082	112.61553	9	
+Samara Resort	Jl. Imam Bonjol No.17B, Batu	-7.88067	112.53100	9	
+Puncak Ayanna Hotel and Resort	Jalan Udayana 9, Mojokerto Kabupaten	-7.66215	112.59715	9	
+Batu Paradise Resort Hotel	Jl. Diponegoro No.6, Batu	-7.87749	112.53346	9	
+Margo Utomo Eco Resort	Jl. Lap. No.10, Kalibaru Kulon, Banyuwangi	-8.28809	113.98436	9	
+Swaloh Hill Resort	Bendungan Wonorejo, Tulungagung	-8.01052	111.80975	9	
+Mulyanus Hotel & Resort	Jalan Prambanan Nomor 75, Desa Kertosari, Kecamatan Pakusari, Jember	-8.17100	113.76603	9	
+Kunang Kunang Tent Resort	Dusun Glondok, RT.001/RW.001, Banyuwangi	-8.18976	114.27148	9	
+Resor Tuban Tropis	Jl. Basuki Rachmad No.3, Tuban	-6.90119	112.06707	9	
+Ubud Boutique Resort & SPA Malang	Jalan Bendungan Sigura Gura Barat 6, Malang	-7.95987	112.60489	9	
+Damar Mas Resort	Jl. Wates Ngancar	-7.92901	112.20184	9	
+Foresta Resort Tretes	Jl. Wilis No.37, Pasuruan Kabupaten	-7.69987	112.63159	9	
+Margo Utomo Hill View Resort	Jl. Putri Gunung No.3, Banyuwangi	-8.30119	114.00481	9	
+Jambuluwuk Convention Hall and Resort	Jl. Trunojoyo No.99, Batu	-7.86763	112.49935	9	
+Rollaas Hotel and Resort	PT Perkebunan Nusantara XII, Wisata Kebun Wonosari, Jl. Joyo, Malang Kabupaten	-7.82275	112.64253	9	
+The Singhasari Resort and Convention Batu	Jl. Ir. Soekarno No.120, Batu	-7.89372	112.54976	9	
+Grand Mega Resort & Spa	Jalan Raya Tambakromo 27, Blora	-7.15483	111.57358	9	
+resortistanabromo	Sdn Sapikerep 2, Jalan Raya Bromo 149, Probolinggo	-7.91961	113.02686	9	
+The Onsen Hot Spring Resort	Jl. Arumdalu No.98, Batu	-7.86336	112.50037	9	
+Kali Catur Resort Hotel	Jl. Karang Anyar No.3, Madiun	-7.66398	111.53059	9	
+Perumahan Bale Nirwana Resort	Jl. Kapten Pierre Tendean, Jombang	-7.55809	112.21645	9	
+Bukit Wilis Hotel & Resort Tuban	Jalan Raya Semarang 10, Tuban	-6.82035	111.96790	9	
+Bali Oase Resort	Sendang Pasir 43, Buleleng	-8.12910	114.62576	9	
+Maniva Particael Resort	Jl. Ir. Soekarno, RW.Nomer 1, Batu	-7.88750	112.54395	9	
+Azana Garden Hill Resort Blora	Jl. G. Slamet No.02, Blora	-6.96003	111.41373	9	
+Naya Gawana Resort and Spa	Jl. Banyuwedang, Buleleng	-8.13670	114.56852	9	
+De Resort Hotel	Jl. Raya By Pass No.KM 48, Mojokerto Kota	-7.47578	112.45653	9	
+Blessing Hills Resort & Hotel	Jalan Grand Boulevard No.8 Dsn Slepi, RT.2/RW.1, Sukorame, K	-7.66482	112.59114	9	
+Mimpi Resort Menjangan	Jalan Mimpi, Buleleng	-8.13836	114.57182	9	
+Sun Garden Resort	Jl. Karangpandan-Mojogedang, Karanganyar	-7.63191	111.09563	9	
+Safira Juanda Resort	Safira Juanda Resort No.G6/21, Sidoarjo	-7.41389	112.75356	9	
+Insumo Palace Hotel & Resort	Jalan Jenderal Urip Sumoharjo 75, Kediri	-7.83120	112.00916	9	
+Blessing Hills Resort & Hotel	Jalan Grand Boulevard No.8 Dsn Slepi, RT.2/RW.1, Sukorame, K	-7.66745	112.61291	9	
+Shanaya Resort	Jalan Raya Griya Permata Alam, Perun Gpa, Ngijo, Malang Kabupaten	-7.90279	112.60940	9	
+Pantai Teleng Ria Beach Resort	Jl. WR. Supratman, Pacitan	-8.21982	111.07968	9	
+Batu Suki Resort	Jalan Bukit Berbunga 20-24, Batu	-7.85943	112.52769	9	
+Kusuma Agrowisata Resort	Jl. Abdul Gani Atas, Batu	-7.88353	112.51496	9	
+Putri Kori Villa and Resort	Jembrana	-8.25602	114.47511	9	
+Golden Tulip Holland Resort Batu	Jl. Cherry No. 10, Kompleks Panderman Hill, Batu	-7.89396	112.53114	9	
+Kepolisian Resort Blitar	Jl. Raya Talun 88, Blitar	-8.09014	112.27267	9	
+Villa House of Canela Resort	Jalan K.H.Abd.Adzim, Pasuruan	-7.84154	112.81232	9	
+Tambak Kemangi Resort ‐ ꦠꦩ꧀ꦧꦏ꧀ꦏꦼꦩꦔꦶꦫꦺꦱꦺꦴꦂꦠ꧀	Jalan Ir. Juanda, Ponorogo	-7.87073	111.48565	9	
+Hotel Resort Musdalifah	Jl. Trunojoyo No.292, Sumenep	-7.02731	113.85389	9	
+Apartemen Cosmopolis-resort	Jalan Arief Rahman Hakim 147, Surabaya	-7.28910	112.78593	9	
+Selorejo Hotel & Resort	Jalan Raya Ngantang, Malang Kabupaten	-7.87732	112.36375	9	
+Bee Jay Bakau Resort	Pelabuhan PPP Mayangan, Wisata Primadona, Mangunharjo, Mayan, Probolinggo	-7.73191	113.22521	9	
+resortistanabromo	Raya Bromo dsn2 jombok sapikerep sukapura, Probolinggo	-7.91103	113.03771	9	
+Jiwa Jawa Resort Ijen	Banyuwangi	-8.17502	114.25959	9	
+Ningrat Tuban Resort	Jl. Moh. Yamin, Tuban	-6.90522	112.06808	9	
+Jamboo Kingdom Hotel & Resort	Jl. Wilis No.32, Tulungagung	-8.04248	111.84994	9	
+Rayana Resort	Desa Pandesari Blk. L No.6, Batu	-7.85254	112.49333	9	
+Kepolisian Resort Surabaya Selatan	Jalan Dukuh Kupang Barat 16, Surabaya	-7.28135	112.71112	9	
+BeSS Resort and Waterpark	Malang Anggun Sejahtera Residence Lawang Samaan, Malang Kabupaten	-7.82677	112.72748	9	
+Plataran Menjangan Resort and Spa	Jalan Raya Seririt – Gilimanuk, Gerokgak, Singaraja, Buleleng	-8.13331	114.55771	9	
+Ijen Estate Resorts And Villas	Jalan Trenggono 12, Banyuwangi	-8.23757	114.35216	9	
+The Village Resort - Metro	Jl. Metro No.36, Batu	-7.86204	112.52225	9	
+Gatsu Resort	jalan raya pendem junrejo, Batu	-7.90110	112.57836	9	
+Omah Londo Luxury Resort	Jl. Abdul Gani Atas No.25, Batu	-7.88705	112.51875	9	
+Finna Golf & Country Club Resort	Jalan Raya Barsari, Surabaya	-7.27055	112.72004	9	
+Batu Wonderland Water Resort	Jalan Imam Bonjol 09, Batu	-7.88049	112.52925	9	
+Safira Juanda Resort	Surabaya	-7.28652	112.73976	9	
+Dusun Telaga Boutique Villa Resort	Jl. Raya Ngijo Karangploso, Malang Kabupaten	-7.90270	112.60943	9	f
+Ningrat Tuban Resort	JL. HOS Cokroaminoto, Tuban	-6.90819	112.07166	9	
+Ijen Resort and Villas	Randu Agung, RT.01/RW.01, Banyuwangi	-8.17847	114.23582	9	
+Raya Resort Hotel	Jl. Yos Sudarso No.21-23, Kediri	-7.81452	112.00869	9	
+Grand ICON Resort - Alas Purwo	Kedungwungu, Tegaldelimo, Banyuwangi	-8.67755	114.37383	9	
+UPT Resource Center	Jl. Proklamasi Gg. IV No.8, Gresik	-7.16377	112.64404	9	
+Resort Wonorejo	Tulungagung	-8.01692	111.80790	9	
+Mbah Djoe Resort	Jl. Tawangmangu-Plaosan, Magetan	-7.67053	111.21294	9	f
+Taman Dayu Golf Club and Resort	Jalan Raya Surabaya-Malang, Pasuruan	-7.66691	112.69993	9	
+Nilaya Resort and Residences	Jl. Raya Oro-Oro Ombo, Batu	-7.89017	112.53441	9	
+Kaliandra Eco Resort & Organic Farm	Dusun Gamoh Desa Dayurejo Kecamatan Prigen, Pasuruan	-7.74899	112.65483	9	
+Shanaya Resort Malang	Jl. Raya Ngijo, Karangploso, Malang	-7.90301	112.60621	9	
+Votel Manyar Resort Banyuwangi	Jl. Gatot Subroto No.110, Bulusan, Kalipuro, Lingkungan Tj.,	-8.14384	114.40139	8	
+Shanaya Resort Malang	Jl. Raya Ngijo Karangploso, Malang Kabupaten	-7.90055	112.61065	8	
+Alcazar Villa & Resort	Oro-Oro Ombo, Kec. Batu, Kota Batu, Jawa Timur 65316	-7.90117	112.53123	8	
+Kubukubali Dive Resort	Buleleng	-8.15801	114.63988	8	
+Tirtasani Royal Resort Malang	Jl. Raya Tunjungsari, Malang	-7.90439	112.63129	8	
+Grand Harvest Resort & Villas Banyuwangi	Dusun Krajan, Tamansari, Kec. Licin, Kabupaten Banyuwangi, J	-8.22780	114.36040	8	
+Perum Karangasem Resort	Banyuwangi	-8.21982	114.34310	8	
+Warung Pecel Tumpang Bu Reso	Jl. Ahmad Yani No.24, Nganjuk	-7.59468	112.10645	8	f
+Selopanggung Hotel, Resort & Wisata	Jalan Haji Raya km.1, Kediri	-7.81667	112.01701	8	
+Eight Resort	Jembrana	-8.40688	114.62756	8	
+Bareeq HILL Resort	Jl. Sumber Ngepoh, Puncak Barek, Kec. Lawang, Kab. Malang, Malang Kabupaten	-7.83030	112.72599	8	
+Lawu Resort	Tawangmangu, Jombang	-7.39504	112.21542	8	
+Royal Hospitality Hotel & Resort	Jalan Demak 172, Surabaya	-7.24591	112.72141	8	
+Selopanggung Hotel, Resort & Wisata	Jalan Haji Raya km.1, Kediri	-7.82147	112.02299	8	
+Resort Wiraraja	whatsapp owner 085880054163, Pamekasan	-7.22038	113.44473	8	
+Bulu Beach Resort	Tuban	-6.77106	111.72411	8	
+Rollaas Hotel & Resort Wisata Agro Wonosari Malang	PT Perkebunan Nusantara XII, Wisata Kebun Wonosari, Toyomarto	-7.83877	112.67645	8	
+Helipad Menjangan Dynasty Resort	VH87+59J, Pejarakan, Kecamatan Gerokgak, Kabupaten Buleleng	-8.13454	114.56338	8	
+Finna Golf & Country Club Resort	Jl. Raya Barsari, Kec. Prigen, Kab. Pasuruan	-7.68097	112.64037	8	f
+Putting Green Taman Dayu Golf Club & Resort	Pasuruan	-7.70298	112.67537	8	
+Ipienk Resort Tawang Mangu	Gandu Berjo Ngargoyoso, Karanganyar	-7.63317	111.12759	8	
+Welirang Resort	Padusan, Mojokerto Kabupaten	-7.68286	112.54214	8	
+Soma Bloom Resort - West Bali	Jalan Munduk Jati, Madiun	-7.56976	111.74432	8	
+Omah Bapak Eco Resort	Jl. Pakel, Banyuwangi	-8.20210	114.25066	8	
+Paiton Resort Hotel	Probolinggo	-7.72538	113.50892	8	
+Blessing Hills Family Resort and Hotel	Jalan Raya Grand Boulevard No.8 Dsn Slepi, Mojokerto Kabupaten	-7.66676	112.61382	8	
+Camping Tawangmangu Resort	Karanganyar	-7.67559	111.22207	8	
+Country Heritage Resort Hotel Nginden Sby	suncity sidoarjo	-7.44910	112.71021	8	
+Peninsula Bay Resort	Jalan Pratama, Malang Kota	-7.96099	112.63503	8	
+Camping Tawangmangu Resort	Karanganyar	-7.65940	111.14487	8	
+Lestari Global Resource	Jalan Gatot Subroto 10, Karanganyar	-7.57810	110.93723	8	
+Gunung Bale Resort	Gunung Bale, Tamiajeng, Trawas	-7.64497	112.60595	8	
+Plataran Menjangan Resort and Spa	West Bali National Park, Buleleng	-8.14362	114.55246	8	
+Hotel O Coconut Island Homestay & ResortNearPantai Pulau Merah	Dusun Pancer, Banyuwangi, Jawa Timur, Indonesia, Banyuwangi	-8.60493	114.02612	8	
+Palette 93389 Osanna Beach Resort	Gunturharjo, Wonogiri, Jawa Tengah, Jawa, Indonesia, Wonogir	-8.20925	110.90499	8	
+Margo Utomo Eco Resort & Hill View Resort	Jalan Lapangan 10, Desa Kalibaru Kulon Banyuwangi , East Jav	-8.28566	113.97668	7	
+Parai Beach Resort Telengria	Pacitan	-8.22001	111.07939	7	
+Golden Tulip Resort, Batu Malang	Batu	-7.87100	112.52706	7	
+Mutiara Graha Agung Resort	Jalan Doktor Wahidin Sudirohusodo, Gresik	-7.16824	112.60685	7	
+Hortensia Villa resort	taman ndayu, Surabaya	-7.26055	112.76614	7	
+Hortensia Villa resort	taman ndayu, Surabaya	-7.30747	112.75381	7	
+Plataran Menjangan Resort & Spa	West Bali National Park, Jl. Raya Seririt – Gilimanuk, Gerok, Pejarakan	-8.13289	114.55278	7	
+Lestari Global Resource	Jalan Raya Gatot Subroto Ngijo no.24 RT 7/24 Ngijo Tasikmadu, Karanganyar	-7.58373	110.94553	7	
+Ijen Suites Resort & Convention Malang	Jl. Ijen Nirwana Raya Blok A No. 16, Malang	-7.97243	112.62391	7	
+9 Holes Mini Golf "Singhasari Resort" - Batu	Jalan Raya Beji 120, Batu	-7.89508	112.54996	7	
+The Singhasari Resort	Jl. Ir. Soekarno No. 120, Batu	-7.89459	112.54981	7	
+Pines Garden Resort	Jl. Ijen No. 5, Pasuruan	-7.69706	112.62590	7	
+Singhasari Resort	Jl.Raya Beji 120, Malang	-6.89723	112.06929	7	
+Jambuluwuk Batu Village Resort & Convention Hall	Jalan Trunojoyo 99, Batu	-7.86278	112.49231	7	
+Meghalaya Hotel and Resort	Jl. Rajek Wesi, Pandesari, Kec. Pujon, Kabupaten Malang, Jaw	-7.85401	112.49250	7	
+Nilaya Resort & Residences	Jalan Raya Oro-oro Ombo, Kota Wisata Batu	-7.89081	112.53632	7	
+Jambuluwuk Hotels & Resorts	Jl. Trunojoyo No. 99, Batu	-7.86776	112.49903	7	
+Taman Dayu Golf Club & Resort	Jl. Raya Surabaya Malang Km. 48, Pasuruan	-7.69212	112.67850	7	
+Kuta Timur Resort	Bypass ngurah rai, Denpasar	-7.28281	112.74100	7	
+Seulawah resort & cafe	Jln. Mawar No. 8, Batu	-7.34808	112.72348	7	
+Country Heritage Resort Hotel	Jl. Nginden Intan Utara 7, Surabaya	-7.29724	112.77182	7	
+BeeJay Bakau Resort	Jl.PPP Mayangan, Probolinggo	-7.73409	113.22211	7	
+Klub Bunga Butik Resort	Jl. Kartika No.1, Surabaya	-7.29374	112.76811	7	
+Labuan Resort Pasir Putih Situbondo	Jl Raya Situbondo, Kecamatan Bungatan	-7.68695	113.83460	7	
+ß̍̍̊ε̲̣̣̣̥є̲̣̥ ǰα̇̇̇̊γ̥ Bakau Resort Rest-O-Tent Seafood & Bar	Pelabuhan/Beach Mayangan Baru, Probolinggo	-7.73509	113.22255	7	f
+Kantor UPT Resort Sintelis 9.2 Klakah	Jalan Raya Klakah No. 2, Lumajang	-7.99491	113.24894	7	
+eL ROYAL Hotel & Resort Banyuwangi	Jl. Raya Jember KM. 7 Dadapan Banyuwangi, Kabat	-8.25979	114.33797	7	
+Ijen Resort & Villas	Randuagung, Banyuwangi	-8.17810	114.23602	7	
+Best Western Resort Kuta	Jl.Kubu Anyar 118, Denpasar	-8.14277	114.39983	7	
+The Osing Bamboo Resort & Restaurant	Kec, Jl. Perkebunan Kalibendo No.Km. 5 No. 9, Dusun Wonosari	-8.19116	114.30319	7	f
+Andung Andung Resort	dusun krajan desa tamansari kecamatan licin kabupaten banyuw	-8.18191	114.25375	7	
+Cobanrondo Palawi Resort	Malang Kabupaten	-7.87082	112.48451	7	
+Swaloh resort a spa	wonorejo, Tulungagung	-8.05463	111.90031	7	
+Boloasri Resort	perum Taman Bolo Asri Kauman, Tulungagung	-8.06716	111.86001	7	
+Safira stone resort blok c2 no 22	Safira Stone Resort No.C2/22, Sidoarjo	-7.38846	112.69864	7	
+Safira Stone Resort	Safira Stone Resort No.7 .d1, Sidoarjo	-7.38848	112.69888	7	
+Arca Cottages and Resort	Jl. Arca Medika, Mojokerto Kabupaten	-7.67046	112.58322	7	
+Lava Hill Resort	Probolinggo	-7.90496	113.04047	7	
+Skypark resort	Jl. Imam Sujono Bulukerto, Kec. Bumiaji, Batu	-7.84537	112.52822	7	
+Lady Hill Villa & Resort	Tawangargo, Malang Kota	-7.86691	112.57993	7	
+Resoles Mayo Divenka	Griya Candi Pratama A1/10, Sidoarjo	-7.46069	112.66573	7	f
+Camar Resources Canada	Jl. Perak Bar. No.81, Surabaya	-7.22818	112.73007	7	
+Foresta Inn Family Resort	Jalan Foresta 13, Pasuruan Kabupaten	-7.70044	112.63129	7	
+Villa Perhutani Resort Padusan Pacet	Pacet, Mojokerto Kabupaten	-7.68521	112.54896	7	
+Kepolisian Resort Ngawi	Jalan Jaksa Agung Suprapto, Ngawi	-7.40040	111.44625	7	
+Puncak Villa Pacet Resort	Mojokerto	-7.66678	112.53819	7	
+Puncak Villa Pacet Resort	Mojokerto	-7.68547	112.54870	7	
+Pondok Indah Resort & Garden	Jalan Lawu Tawangmangu 22, Karanganyar	-7.66297	111.13183	7	
+Bungalow Taman Dayu Golf Club & Resort	Jalan Raya Surabaya-Malang 37, Pasuruan	-7.76712	112.74179	7	
+Menjangan Jungle Beach Resort	Jalan Raya Gilimanuk-Singaraja Km 17, Buleleng	-8.14410	114.55138	7	
+The Village Resort Batu	Jalan Metro 22, Batu	-7.85218	112.51929	7	
+Padi Resort and Hotel	Jalan Kapten Mulyadi 17, Karanganyar	-7.59578	110.93626	7	
+Melaya International Resort	Jembrana	-8.26002	114.47726	7	
+Putri Kori Villa and Resort	Melaya, Jembrana Regency, Bali 82252, ឥណ្ឌូណេស៊ី, Denpasar	-8.26323	114.48869	7	
+Safira Juanda Resort	Safira Juanda Resort No.B7/04, Sidoarjo	-7.40935	112.75498	7	
+Hotel Singhasari Resort BATU - MALANG	Batu	-7.89440	112.54953	7	
+Misool Eco Resort	No 1 Bukit Baru | Komplex Pertamina, Papua, Sidoarjo	-7.35377	112.76144	7	
+Lembah Tumpang Resort	Jl Slamet Tumpang, Malang Kabupaten	-7.99833	112.72754	7	
+Hotel Nature Bromo and Resort	Jalan Raya Bromo 17, Pasuruan	-7.85767	112.89460	7	
+Selecta Hotel & Resort	Taman Rekreasi Selecta, Batu	-7.86690	112.52370	7	
+Azana Garden Hill Resort Blora	Jl. G. Slamet No.02, Kunden, Kec. Blora, Kabupaten Blora, Ja	-6.96522	111.41142	7	
+Azana Garden Hill Resort Blora	Jl. G. Slamet No.02, Kunden, Kec. Blora, Kabupaten Blora, Ja	-6.97093	111.42290	7	
+The Menjangan Resort	Jalan Raya Singaraja-Gilimanuk KM/25, Buleleng	-8.13300	114.55745	7	
+Villa Perhutani Resort Padusan Pacet	Pacet, Mojokerto Kabupaten	-7.67066	112.53967	7	
+Tawangmangu Resort	Karanganyar	-7.66004	111.14536	7	
+Riverfront Urban Resort	Perumahan Riverfront, Jl. Ki Ageng Gribig, Malang Kota	-7.98180	112.66819	7	
+Penginapan D'Jamus Resort	Mbalimangu, RT1/RW1, Nglingi, Ngebel, Ponorogo	-7.80104	111.62012	6	
+Taman Dayu Golf Club & Resort	Pasuruan	-7.64902	112.70599	6	
+Grand Mulia Sakinah Boutique Resort	Jalan Raya Surabaya-Malang 88, Pasuruan	-7.56232	112.69292	6	
+Azana Essence Villa at Million Love Resort Sarangan	Jl Raya Sarangan, Plaosan, Magetan	-7.67229	111.22953	6	
+Finna golf & country resort	Jalan Barsari, Pasuruan	-7.67587	112.66821	6	
+Mangrove Beach N Resort	Ujung Piring, Surabaya	-7.30712	112.84544	6	
+Resomulyo Genteng Banyuwangi	Genteng wetan, Banyuwangi	-8.34167	114.16565	6	
+The Singhasari Resort	Jalan Ir. Soekarno 120, Sidoarjo	-7.37484	112.75416	6	
+Plataran Menjangan Resort & Spa	Buleleng	-8.13682	114.54815	6	
+West Lake Resort	Gunungsari, Sumbergondo, Glenmore, Banyuwangi	-8.27722	114.09152	6	
+Margo Utomo Agro Resort Kalibaru	Jalan Lapangan 10, Desa Kalibaru Kulon	-8.26335	113.94901	6	
+Perum Tirtasani Royal Resort	Hilton Head No.10, Malang	-7.90923	112.62889	6	
+Amithya Hotels and Resorts	Jl. Progo No.1-3, Surabaya	-7.29192	112.74093	6	
+UD Karya Wijaya Resort	Jln.Mentaraman GG.I Talok, Malang Kabupaten	-8.19017	112.70457	6	
+Azana Essence Villa at Million Love Resort Sarangan	Jl Raya Sarangan, Plaosan, Magetan	-7.67588	111.22136	6	
+Panorama Hotel & Resort	Jalan KH Agus Salim 28, Jember	-8.18623	113.68959	6	
+Tirta Mahakam Resources PT Tbk	Jalan Raya Roomo 387, Gresik	-7.14165	112.62344	6	
+BeSS Resort	Malang Kabupaten	-7.82536	112.72822	6	
+Cosmopolis Resort	Arief Rahman Hakim No.147, Surabaya	-7.28910	112.78593	6	
+Kampung Nelayan Resort Situbondo	Jalan Raya Surabaya-Situbondo No.Km 189	-7.69642	113.93993	6	
+Reza - Majesty City Resort	Jalan Kalimantan 34, Madiun	-7.62698	111.52142	6	
+Kalibaru Cottage and Resort	Kalibaru Kulon, Jember	-8.17308	113.71520	6	
+Ijen Resort & Villas	Ijen banyuwangi	-8.19527	114.37205	6	
+Reef Seen Divers' Resort	Desa Pemuteran, Gerokgak, Buleleng	-8.14713	114.64423	6	
+Melaya Beach Resort & Resto	ikan paus, Jembrana	-8.26028	114.47714	6	
+Tretes Raya Hotel & Resort	Jl. Malabar 168-169, Tretes, Surabaya	-7.29315	112.71985	6	
+Polri Daerah Jawa Timur Resort Sidoarjo	Jalan Pahlawan 76, Sidoarjo	-7.45135	112.72160	6	
+Polri Daerah Jawa Timur Resort Sidoarjo	Jalan Pahlawan 76, Sidoarjo	-7.44883	112.70528	6	
+Resort Tulungagung Sektor Tulungagung Kota	Jl. Yos Sudarso (barat Terminal bus), Tulungagung	-8.07324	111.89456	6	
+Prigi Hotels and Resort	Jalan Raya Pantai Prigi Watulimo Trenggalek	-8.27455	111.71600	6	
+Resort Grajagan	Alas Purwo National Park, Banyuwangi	-8.55022	114.26220	6	
+Batu Wonderland Resort Hotel	Jalan Imam Bonjol 9, Surabaya	-7.27830	112.73550	6	
+PT. Perfect Resource Options	Jalan Raya Kepulungan KM 41 – Kepulungan Kec. Gempol, Jawa T, Pasuruan	-7.60784	112.68642	5	
+Damar mas Resto dan Resort	dsn.panceran DS.ngancar kec.ngancar kab.kediri jawatimur	-7.93541	112.19692	5	
+Foresta Padusan Resort, whirlpool & lodging	Mojokerto Kabupaten	-7.68655	112.54677	5	
+Swaloh,Hotel&Resort.Bendungan Wonorejo-Tulungagung	Surabaya	-7.33990	112.74393	5	
+club bunga hotel & resort #1 batu	batu , malang , east java, Surabaya	-7.28779	112.74425	5	
+Lorin Solo - Business Resort	Solo - Central Java, Surakarta	-7.55277	110.88371	5	
+Villa Wellirang Taman Dayu Golf Resort	Taman Dayu Pandaan, Pasuruan	-7.69328	112.67986	5	
+hotel ramayana resort bali	Bakungsari-kuta, Surabaya	-7.33590	112.72124	5	
+Sheraton Kuta Resort Bali	Tuban	-6.91780	112.05474	5	
+Parupa Savanas Resort	Lumajang	-8.27338	113.22007	5	
+Batu Wonderland Hotel and Resort	Jalan Imam Bonjol 9, Probolinggo	-7.74846	113.21912	5	
+Higher Ground Cafe by Allura Azana Resort Tawangmangu	Karanganyar	-7.62510	111.08649	5	c
+Resort Wonorejo	Wonorejo, Tulungagung	-8.11519	111.96327	5	
+Kantor Pemasaran Safira Juanda Resort	Safira Juanda Resort No.1, Sidoarjo	-7.41389	112.75339	5	
+Cafe 'n Bar Batu Paradise Resort & Hotel	Malang	-7.92786	112.61802	5	c
+Villa Elawana Resort & Town House	Madiun	-7.61655	111.52377	5	
+Baobab Safari Resort	Lumajang	-8.22775	113.10881	5	
+Bukit Daun Hotel and Resort	Argowilis 777 Semen Kec.Semen, Gresik	-7.14554	112.60841	5	
+Margo Utomo Agro Resort	Jalan Lapangan Koni 2 No.10, Jombang	-7.53794	112.23409	5	
+Bank Resona Perdania	Jalan Raya Darmo 29-31, Surabaya	-7.28446	112.73965	5	a
+Resomulyo Genteng Wetan	Banyuwangi	-8.34748	114.16357	5	
+Kasumi Resort Gondang Mojokerto		-7.63723	112.49290	5	
+Resto Swaloh Hotel N Resort	Jalan wisata waduk wonorejo, Tulungagung	-8.01659	111.80695	5	f
+Wilis Hill Resort	Karangrejo Rawasan Jenu, Bojonegoro	-7.16378	111.88398	5	
+Socah Beach Resort	Socah, Bangkalan Carok Line, Junganyar	-7.09139	112.68668	5	
+Batu hotel & resort	Pasuruan	-7.65050	112.68853	5	
+Jambuluwuk Batu Resort & Convention Hall	Kota Batu	-7.86747	112.49213	5	
+Triyana Resort BALI	Jalan Letkol Suwarno, Madiun	-7.63593	111.54038	5	
+The Onsen Hot Spring Resort	Jalan Arumdalu 89, Batu	-7.86385	112.49506	5	
+Banyualit Spa And Resort	Jl. Laviana, Banyuwangi	-8.36309	114.15059	5	
+Villa Merauke Jambu Luwuk Hotel & Resort	Jalan Trunojoyo, Batu	-7.86546	112.50700	5	
+Villa gorontalo jambuluwuk resort	Malang batu	-7.87087	112.48499	5	
+CV Bumi Resource Indonesia	glumo 001/003 desa jelak catur kecamatan kalitengah, Lamongan	-7.02826	112.38936	5	
+Padi City Resort	Jalan Regulus 9, Malang Kota	-7.93226	112.60674	5	
+Paiton Resort Hotel	Jalan Paiton, Surabaya	-7.32103	112.69051	5	
+Jambu luwuk resto and resort batu	Rm. Roda Batu, Jalan Satsuit Tubun 25, Malang	-8.03687	112.60905	5	f
+Gantasan Resort Ijen	Banyuwangi	-8.12781	114.24812	5	

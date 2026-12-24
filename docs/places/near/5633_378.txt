@@ -1,0 +1,21 @@
+Rumah Makan Lumintu	Jl. Gempol - Mojokerto, RT.02/RW.04, Pasuruan	-7.56768	112.66031	9	f
+Warkop M2M	Jl. Gempol - Mojokerto RT 2 RW 1, Watukosek,, Gempol, Pasuruan	-7.56905	112.67249	8	c
+Warkops GVNDZT	dsn.Tamping, Pasuruan	-7.56759	112.66135	8	f
+Pondok pesantren Darussalam 2	Jl. Kolam Lama No.31, Pasuruan	-7.56675	112.66417	8	
+Kedai Mbois	Jl. Gempol - Mojokerto, Pasuruan	-7.56203	112.67978	8	c
+Mirza Racing	Jl. Gempol - Mojokerto, RT.02/RW.01, Pasuruan	-7.56901	112.67004	8	
+Faztrans	JL.KOLAM LAMA NO.10 RT/RW 04, RT.02, Pasuruan	-7.56724	112.66478	8	
+Focon Indonesia. PT	Jl. Gempol - Mojokerto No.Km, RW.3, Pasuruan	-7.56400	112.67760	8	
+Bengkel Per Mn 16	jln Gempol Ngoro, carat Japanan, Kecamatan Gempol	-7.56279	112.67957	7	
+Ikan Bakar & Ikan Asap	Watukosek Rt 03/ Rw 04, Pasuruan	-7.56737	112.67467	7	c
+Balai Desa Watukosek	Jalan Raya No.1, Pasuruan	-7.56875	112.66698	6	
+Knalpot Murah Purbalingga	jln air mancur watukosek,gempol-pasuruan	-7.56725	112.67471	5	
+Planetarium & Climatology Station LAPAN	Jalan Raya Carat, Pasuruan	-7.56916	112.66549	5	
+Altechindo Office Pasuruan	Jl. Gempol - Mojokerto No.8, Pasuruan	-7.56668	112.66494	5	
+Pura Jagad Sahasra Pasopati	Mojokerto Kabupaten	-7.57257	112.66067	5	m
+Pawon Dyfi Mbak Iro	Watukosek RT 08/RW 03, Pasuruan	-7.56711	112.66274	4	f
+SD Negeri Watukosek	Jalan Raya Watukosek 30	-7.56951	112.66937	4	
+Dadi Fishing	Jalan Masjid 25, Pasuruan	-7.56825	112.67284	4	
+Warung Sri	Jl. Gempol - Mojokerto No.30, Pasuruan	-7.56917	112.67235	4	f
+Mbamboeng Outdoor Pas	Ngelawang Watukosek, Gempol, Pasuruan	-7.56716	112.67337	3	
+Yayuk's Shop NASA	Dsn. Ngelawang, RT.1/RW.1, Pasuruan	-7.56794	112.67411	3	

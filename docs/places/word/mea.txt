@@ -1,0 +1,45 @@
+Mojo Meat House	Jalan Raya Mojo 102, Kediri	-7.88300	111.97102	9	c
+Mojo Meat House	Jalan Raya Mojo 102, Kediri	-7.87921	111.95718	9	c
+Plataran Coffee and Meal	Jl. Warujayeng - Kediri No.15, Nganjuk	-7.71902	112.02419	9	c
+GEMINI Meal & Drink	Jl. Kyai Haji Wahab Hasbullah No.132, Jombang	-7.52171	112.23342	9	f
+MealHub Food Court	Jl. Embong Kenongo No.10, Surabaya	-7.26620	112.74619	9	f
+Arion Meatshop	Jl. Puncak Mandala No.8, Malang Kota	-7.96521	112.60539	9	f
+Meatshop and Gourmet	Jl. Darmo Permai Sel. I No.93, Surabaya	-7.28265	112.68869	9	f
+Best Meat Point Kalirungkut	Jl. Rungkut Mejoyo Selatan VI No.32, Surabaya	-7.32364	112.76263	8	f
+Pak Bari Meatball	Jl. Kyai H. Syafiꞌi No.1, Gresik	-7.14122	112.60275	8	f
+Meat Soup Bu Hardjo	Pasar Besar, Jl. Panglima Sudirman No.12 lantai 2, Madiun	-7.63149	111.52177	8	f
+Meam Kane	Jl. Ketanen Penarukan No.19, Malang Kabupaten	-8.13990	112.57903	8	
+Rib Meatball Cak Yudi	depan indomaret, Jl. Raya Bringin No.39, Surabaya	-7.25885	112.64761	8	f
+Gyutori Meatshop	Ahmad Yani Barat I no 30, Tulungagung	-8.06895	111.89824	8	f
+Ribloin Meat Shop	Jalan Veteran 195a, Blitar	-8.10822	112.16712	8	f
+P-Do Baby Meal	Jalan Sunandar Priyo X, Kelurahan No.10, Sidoarjo	-7.46679	112.71383	8	f
+Mr. Irul Meatballs	Jl. Dr. Ismail, Blitar	-8.09696	112.17415	8	f
+Arfina Meals	Jl. Kumbokarno No.18, Ponorogo	-7.87268	111.47266	8	f
+Lemboe Meat Pasuruan	Jl. Kyai Sepuh Gg. 18 No.16, Pasuruan	-7.64239	112.89323	8	f
+Meatball Kabul and Chicken Noodle Restaurant	Jl. Simo Rejo Sari B No.30, Surabaya	-7.25619	112.70691	8	f
+Chicken Noodle and Meatball Gemini	Jl. Merdeka No.13, Blitar	-8.09926	112.16821	8	f
+D' Mealbox	Jl. Indragiri No.43, Surabaya	-7.29177	112.73060	8	f
+Theta Meatshop	Jalan Perumahan Graha Sentosa 10, Boyolali	-7.59378	110.94064	8	f
+Subur Pork Meatball	Jalan Wuni 25, Malang Kota	-7.97876	112.61398	8	f
+Best Meat Magetan	Jl. Pahlawan No.1, Magetan	-7.65336	111.33582	7	f
+Meating Point	Di dalam Titik Kumpul, Mojokerto	-7.61351	112.53104	7	f
+Inskop Coffee & Meal	Jl. Kav. DPR III no.4, Kecamatan Buduran	-7.44057	112.71297	7	c
+Meat Shop & Gourmet	Jl. Darmo Permai Selatan I No. 93, Surabaya	-7.28264	112.68881	7	f
+House Of Meat	Jalan Karah III 21, Surabaya	-7.31000	112.71706	7	f
+PAPA's Meat Shop	Jl. Jenderal Ahmad Yani No. 66, Banyuwangi	-8.21907	114.36884	7	f
+dadi.meatstore	Jalan Mastrip 29, Lamongan	-7.11978	112.40137	7	f
+Rumah Daging Meat & Grill	Jalan Mojoroto Gang 2 29, Kediri	-7.81213	112.01532	7	f
+Rumah Daging Meat & Grill	Jalan Mojoroto Gang 2 29, Kediri	-7.80033	112.00356	7	f
+MealHub Food Court	Jalan Embong Kenongo 10, Surabaya	-7.26470	112.74300	7	f
+Budi Jaya Meatshop	Jalan Puri Palma I 60, Malang	-7.94304	112.66125	7	f
+Dr. Meal	Dinoyo Baru No.7, RT.7/RW.3, Surabaya	-7.28405	112.74474	6	f
+FORUM coffee & meal	Jalan Sidomakmur 73, Malang	-7.91650	112.58312	6	c
+Lakon Coffee and Meals	Jl. Merbabu No.E12, Sidoarjo	-7.35267	112.76408	6	c
+Sizi Meal	Jalan Cipanas 6, Malang Kota	-7.95768	112.62133	5	f
+Benardi meat 'n shop	Linkgkar Timur, Sidoarjo	-7.46255	112.72831	5	f
+Go Meal Kitchen	Jalan Magersari 3 4, Sidoarjo	-7.44852	112.71378	5	f
+ROU Asian Meatery	Jalan Dharma Husada Indah Selatan 7 19, Surabaya	-7.27684	112.77637	5	f
+ROU Asian Meatery	Jalan Dharma Husada Indah Tengah V 19, Surabaya	-7.27076	112.77581	5	f
+Rumah Bubur Bayi Organik Hepi Meal	Perum De Valley,ibu wiluk wulandari Jalan Kauman Pakisaji, d, Malang Kabupaten	-8.06288	112.59258	5	f
+Mealbox	Jalan Basuki Rahmat, Tunjungan Plaza 3 LT.5, Surabaya	-7.26331	112.74063	5	f
+Master Meals	Jl. Dharmawangsa Barat No.22, Surabaya	-7.26999	112.75499	5	f

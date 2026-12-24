@@ -1,0 +1,58 @@
+RS. Fathma Medika	Jl. Raya Pendopo No.45, Gresik	-7.07462	112.57407	9	h
+Zahid Laptop	JALAN PENDOPO RT 19 SEMBAYAT MANYAR GRESIK	-7.06910	112.57513	9	
+Bengkel Body & Cat Mery Putra	Jalan Raya Sembayat 19, Gresik	-7.07277	112.57440	9	
+Puskesmas Sembayat	Jl. Pendopo Sembayat, Gresik	-7.07499	112.57351	9	h
+Sanggar Lukis Gradasi	Jl. KA. Siddiq No.52, Gresik	-7.06345	112.57533	9	
+Masjid Al Mubarrok	Jl. Raya Sembayat No.35, Gresik	-7.07629	112.57317	9	m
+dr H Trisna Hadi Wijaya	Jalan Raya Sembayat, Gresik	-7.06670	112.57626	9	h
+Optik Shandy	Jl. Raya Sembayat No.4, Gresik	-7.06628	112.57585	9	
+Bengkel Cat Faiz Putra	Jalan tambak ombo Jl. Raya Sembayat No.28, Gresik	-7.07277	112.57440	9	
+Warung Jaya Lestari	Jalan Raya Pendopo Sembayat Manyar, Gresik	-7.07237	112.57465	8	f
+Warkop Samudera	Unnamed Road, Gresik	-7.06819	112.57828	8	c
+B'smart Education Centre 2	Jalan Manunggal 2 04, Gresik	-7.06323	112.57199	8	
+Masjid Baiturrahim	Sembayat, Gresik	-7.06643	112.57679	8	m
+Caffe Walet	Jalan Pendopo, Gresik	-7.07095	112.57467	8	c
+Toko Megatama	Jl. Raya Pendopo No.10, Gresik	-7.07035	112.57500	8	
+AKR GEM City	Jalan Raya Manyar Sembayat, Betoyoguci, Betoyokauman, Kec. M	-7.06808	112.57645	8	
+AKR GEM City	Jalan Raya Manyar Sembayat, Betoyoguci, Betoyokauman, Kec. M	-7.06876	112.57571	8	
+Indomaret Sembayat	Jl. Raya Pendopo Jl. Raya Sembayat No.21, Gresik	-7.06723	112.57546	8	s
+PUSKESMAS SEMBAYAT	JL Pendopo, Gresik	-7.07066	112.57428	7	h
+Gudang Freeport	Jl. Raya Daendels Manyar, Gresik	-7.06417	112.57748	7	
+Pasar Sembayat	Jl.K.A Siddik, Gresik	-7.06394	112.57486	7	
+Gumeno City	Gresik	-7.07629	112.57343	7	
+Jembatan Sembayat	No, Jl. Raya Bungah No.1, Gresik	-7.06217	112.57662	7	
+Garasi Hss Tanggok	Gresik	-7.07918	112.57207	7	
+Desa Sembayat	Gresik	-7.06530	112.57520	7	
+Desa Sembayat	Gresik	-7.06934	112.56934	7	
+Jokubend Coffe	Gresik	-7.06275	112.56869	6	c
+Budhi AKR	AKR LAND Desa Sembayat Manyar, Gresik	-7.07413	112.56876	6	
+Warung Kertajaya	Jl. Raya Embong Baru Jl. Raya Sembayat No.29a, Gresik	-7.06525	112.57586	6	f
+klinik kamila sembayat	Jl. Raya Pendopo No.9, Gresik	-7.07561	112.57339	6	h
+Masjid Baitul Muttaqin	Jl. Sukorame, Gresik	-7.06357	112.57056	6	m
+Jembatan Sembayat	Jalan Raya Sembayat, Gresik	-7.07048	112.57487	5	
+PT. Harmony Pilar Sentosa	Jalan Raya Manyar, Gresik 61151, Indonesia	-7.06417	112.57748	5	
+Warung Kopi Baduq Kulon	Jl Manunggal II Ngampel, Manyar, Gresik	-7.06118	112.56596	5	c
+Depot Gresik	Jl. Raya Embong Baru No.27, Gresik	-7.06522	112.57583	5	f
+Warung Elkahmah	Gresik	-7.06584	112.57597	5	f
+PT ADI RAYA Construction	Jl. Raya Sembayat KM 16, Gresik	-7.07750	112.57301	5	
+BPR Jawa Timur. PT	Jalan Pendopo 19, Gresik	-7.07306	112.57388	5	a
+Al Azizi Aqiqah Catering	Jl. Budi Jaya, RT.17/RW.5, Gresik	-7.06476	112.57851	5	f
+Bengkel Siang Malam	Jl.K.A Siddik Jl. Raya Sembayat No.95, Gresik	-7.06280	112.57571	5	
+R.M Padang SINAR ULAKAN	Gresik	-7.07405	112.57372	4	f
+Ud. Priyanto Jaya	Jalan Pendopo 18, Gresik	-7.07408	112.57401	4	
+Bandeng Mentari	Jl. Raya Pendopo No.7, Gresik	-7.07027	112.57481	4	f
+Warung Manuk Bu Ketty	Jl. Raya Embong Baru, Gresik	-7.06567	112.57593	4	f
+Warkop Pak Dadang	Jl. Raya Daendles No.97, Gresik	-7.07803	112.57268	4	c
+SD Negeri 1 Sembayat	Jalan Embong Baru 1, Gresik	-7.06557	112.57570	4	
+Dr. Hj. Wahyuni Rianto	JL Pendopo, No. 36, Sembayat, Gresik	-7.06881	112.57532	4	h
+Madrasah Ibtidaiyah Nurul Ulum	Jalan Gumeno 22, Gresik	-7.07457	112.57120	4	
+Sego Bu Sukarsih	Jl. Raya Pendopo No.17, Gresik	-7.07191	112.57447	4	
+Apotik Sembayat	Apotik, Jl. Raya Pendopo Jl. Raya Sembayat No.7A, Gresik	-7.07059	112.57481	4	h
+TK Dharma Wanita Al-Mu'minah Sembayat	Jalan Sidomulyo RT 21 RW 02 Sembayat Manyar, Gresik	-7.06659	112.57516	4	
+Tiki	Jalan Embong Baru, Gresik	-7.06616	112.57615	4	
+Sumur Sapi	Jl.K.A Siddik, Gresik	-7.06305	112.57556	3	c
+Citra Abadi. CV	Jalan Raya Sembayat, Gresik	-7.07474	112.57114	3	
+Perusahaan Daerah BPR Kurk Jatim	JL. Pendopo, No. 19, Sembayat, Manyar, Gresik	-7.07186	112.57462	3	a
+MGB pancing galeri	Jl.kauman No.45, Jl. Raya Sembayat No.04, RT.13, Gresik	-7.06650	112.57735	3	
+TK Muslimat 14	Ds Sembayat, Manyar, Gresik	-7.06695	112.57187	3	
+Warkop Tekong	Gresik	-7.06853	112.57746	3	c

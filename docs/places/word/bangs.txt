@@ -1,0 +1,316 @@
+sekawan_motor_bangsal	Jalan Raya Tawangsari 12, Mojokerto	-7.50005	112.50510	9	
+Sekolah Harapan Bangsa	Jl. Supriyadi Gg. III RT 05 RW 04 Bendan, Pati	-6.75565	111.03575	9	
+Mitra Bangsa General Hospital	Jl. Kolonel Sugiyono No.75, Pati	-6.74252	111.02937	9	h
+Bunga Bangsa Elementary School	Jl. Marina Emas Barat I No.69, Surabaya	-7.29224	112.80521	9	
+SMP Negeri 1 Bangsal	Jalan Raya, Mojokerto Kabupaten	-7.49760	112.48654	9	
+Alfamidi - Kusuma Bangsa Jombang	Jl. Kusuma Bangsa No.25, Jombang	-7.54742	112.22888	9	s
+OTOPIA Surabaya Kusuma Bangsa - Nano Coating & Detailing	Jl. Kusuma Bangsa No.45, Surabaya	-7.25321	112.74955	9	
+MI Sunan Ampel Sidomulyo Bangsal	Jalan Raya Bangsal 10, Mojokerto	-7.49912	112.49242	9	
+Bangsus Semolowaru	Jalan Semolowaru Selatan V 2, Surabaya	-7.30538	112.77495	9	f
+Mie Mapan Kusuma Bangsa	Jl. Kusuma Bangsa No.50, Surabaya	-7.25811	112.75104	9	f
+TK Citra Adi Bangsa Pesanggaran	Jl. Sukamade Pesanggaran, Banyuwangi	-8.52261	114.01125	9	
+Lp2k Dharma Bangsa	Jl. Anggrek, Jombang	-7.53515	112.24608	9	
+Paud Pelita Kasih Bangsa Papua & SD Terang Kasih Bangsa Papua	Kampung Koya Koso, Sagu Dua, Jayapura Kota	-7.30391	112.80789	9	
+SDN Bangsri Plandaan	Jalan Raya Bangsri 42, Jombang	-7.46712	112.18555	9	
+SMK Harapan Bangsa	Jl Pontren Bustanul Ulum 2 Pangerreman Batumarmar, Pamekasan	-6.99204	113.51855	9	
+Bina Bangsa School	Jl. Jendral A. Yani Utara, Malang Kota	-7.92602	112.64909	9	
+SMK Plus Darussalam Bangsalsari	Jl Proyek UPCA Tisnogambar Bangsalsari, Jember	-8.20140	113.56074	9	
+SDN 01 Bangsri	Depok, Bangsri, Kec. Karangpandan, Karanganyar	-7.61854	111.02476	9	
+SMK Cendika Bangsa	Jalan Raya Mojosari 02, Mojosari, Malang Kabupaten	-8.08138	112.58940	9	
+SMK Bina Bangsa Dampit	Jl. Raya Majang Tengah, Malang Kabupaten	-8.19357	112.71418	9	
+Indomaret Kusuma Bangsa	Jl. Pahlawan Kusuma Bangsa No.12, Kediri Kabupaten	-7.75997	112.17735	9	s
+PAUD Tunas Bangsa Kidul Kali	Jl. Gn. Jati No.85, Malang Kabupaten	-7.97961	112.58906	9	
+JC Sport Bangsalsari	Jl. Jenderal Ahmad Yani No.102, Jember	-8.20146	113.53535	9	
+SMP Bunga Bangsa Terpadu Dolopo	Jl Masjid At Taqwa no 06 Sidorejo Dolopo Madiun Jawa Timur	-7.76309	111.52531	9	
+Sekolah Anak Bangsa Cerdas	Jl. Taman Dayu No.09, Pasuruan	-7.66777	112.69859	9	
+Bangsa Helm	Jalan Citra Kracil 5A, Sidoarjo	-7.42303	112.70919	9	
+Geprek BangSus ponorogo	Jl. Jend. Ahmad Yani No.104, Ponorogo	-7.87805	111.46903	9	f
+Mentari Cell Bangsalsari	Jl. Agus Salim, Jember	-8.20204	113.53647	9	
+Polsek Bangsalsari	Jl. Jenderal Ahmad Yani No.16, Jember	-8.20108	113.53333	9	
+PT. DEWI PENGAYOM BANGSA - P3MI Resmi	Jl. Raya Pati - Tayu	-6.73356	111.04643	9	
+Indomaret Bangsri	No Jl. Bangsri No.260, Sidoarjo	-7.38854	112.66380	9	s
+SMK Maarif Bangsalsari	Jl. Balung No.164, Jember	-8.22569	113.53059	9	
+Omah Bangsal	Jalan Raya Sidomulyo 29, Mojokerto	-7.49881	112.49345	9	c
+Sekolah Bunga Bangsa Surabaya	Jalan Ngagel Madya V 59, Surabaya	-7.29162	112.75950	9	
+SMK Bina Bangsa	Jl. Raya Solo Sragen, Km. 10, 5, Kebakramat Gedangan Kemiri, Karanganyar	-7.53402	110.89712	9	
+Sekolah Dasar Putra Harapan Bangsa	Jl. Wonosari Lor No.60, Surabaya	-7.22132	112.75029	9	
+Hasta Karya Benih Bangsa	Jl. Klayatan II No.18, Malang Kota	-8.00305	112.61459	9	
+Taman Makam Pahlawan Kusuma Bangsa	Taman Makam Pahlawan Kusuma Bangsa, Jl. Kusuma Bangsa No.49,, Surabaya	-7.25216	112.74945	9	
+Al Khas Biryani Express - Kusuma Bangsa	Jl. Kusuma Bangsa No.36A, Surabaya	-7.25893	112.75117	9	f
+Kediri Bangsal Post Office	Jalan Wanoyo Pranoto 1 17, Sukoharjo	-7.82826	112.03408	9	
+TK Tunas Bangsa Ceria	Jl. Kenjeran No.440, Surabaya	-7.24869	112.77972	9	
+Kantor Persatuan Bangsa dan Pamgan	Jl. KH.Agus Salim No.44, Pamekasan	-7.15546	113.48411	9	
+Harapan Bangsa Ready to Go Coffee Shop	S NO 1, Jl. Rungkut Menanggal Harapan B, Surabaya	-7.33845	112.77528	9	c
+Pesantren Mahakarya Anak Bangsa	Unnamed Road, Sumenep	-7.01819	113.76260	9	
+Tunas Bangsa Vocational High School	Jl. Sebuku No.12, Malang Kota	-7.96082	112.64803	9	
+STIE Bakti Bangsa	PP, Jl. Sumber Anyar, Pamekasan	-7.21539	113.47023	9	
+Kampus Duta Bangsa	Jl. Raya Wonogiri-Ponorogo	-7.81139	110.95227	9	
+UPTD SATDIK SMPN 2 Bangsalsari	Jl. Jawa No.23, Jember	-8.18753	113.51408	9	
+Foodpedia Bangsal	Jl. Raya Sawahan, Mojokerto Kabupaten	-7.49941	112.50181	9	f
+SMK Putra Bangsa	Tim., Waru, Kabupaten Pamekasan, Jawa	-6.94237	113.56004	9	
+TK Mutiara Bangsa	Unnamed Road, Surabaya	-7.25077	112.64847	9	
+Ayam Geprek Bangsus Termurah	Jl. Jakgung. Suprapto No.10, Jombang	-7.55403	112.23350	9	f
+Bangsring Breeze	Km. 17 No.Gg Bangsring Wongsorejo Kabupaten Banyuwangi Jawa 	-8.06603	114.41286	9	
+Bangsawan Computer	jln raya kedungmoro, Lumajang	-8.18040	113.23737	9	
+TK Tunas Bangsa II	Jalan Babatan Gang Tengah, Surabaya	-7.30832	112.67817	8	
+RS Sido Waras Bangsal - Mojokerto	Jl.Raya Bangsal KM 10 Bangsal - Mojokerto, Pasuruan	-7.65691	112.68852	8	h
+Bina Bangsa Elementary School	Jalan Krembangan Jaya Utara Gang 8 5, Surabaya	-7.23806	112.72737	8	
+TK Primadona Bangsa	Jalan Banyuono, Grobogan	-7.08718	110.91325	8	
+TK Harapan Bangsa	Jl. Sumatra IX No.71, Jember	-8.17464	113.70937	8	
+Mie Ayam Klepek Klepek Kusuma Bangsa	Jl. Kusuma Bangsa No.81, Kepanjen, Jombang	-7.54647	112.22998	8	f
+Bank Mandiri Surabaya Kusuma Bangsa	Jl. Kusuma Bangsa, Surabaya	-7.25487	112.75037	8	a
+Bimbel Brain Academy Ruangguru Kusuma Bangsa	Jl. Kusuma Bangsa No.74, Surabaya	-7.25674	112.75079	8	
+Madrasah Tsanawiyah Negeri Bangsal	Jalan Pendidikan, Gampang, Sumbertebu, Mojokerto Kabupaten	-7.50697	112.49509	8	
+Soto Gubeng Pojok Asli Cabang Kusuma Bangsa	Jalan Raya Darmo 19, Surabaya	-7.29203	112.71822	8	f
+Warkop Anak Bangsa	Jl. Gunungsari No.217, Surabaya	-7.30616	112.72340	8	c
+Terang Bagi Bangsa Christian Elementary School	Jl. Penjawi No.29B, Pati	-6.74589	111.03838	8	
+SMA Putra Bangsa	JL. RAYA PENAMBANGAN, Sidoarjo	-7.40929	112.53145	8	
+Toko Linda Jaya Bangsri	Dsn. Kledan No.Ds, Blitar	-8.05723	112.19244	8	
+PAUD Tunas Bangsa	Jl. Raya Sambiroto, Mojokerto Kabupaten	-7.52842	112.46301	8	
+PAUD Tunas Bangsa	Jl. Diponegoro, Blitar	-8.09546	112.17545	8	
+PG dan TK Bunga Bangsa	Jl. Tirta Raya No.29, Sidoarjo	-7.35369	112.73828	8	
+Sekolah Dasar Tribahasa Harapan Bangsa	Jl. Pahlawan No.16, Pasuruan	-7.64473	112.91000	8	
+Waroeng Spesial Sambel SS, Jl. Pahlawan Kusuma Bangsa. Kediri-East Jav	Jalan PK Bangsa 26, Kediri	-7.81694	112.02454	8	f
+Kejenan. Bangsri	Kejenan Bangsri, Karanganyar	-7.62097	111.02789	8	
+Kejenan. Bangsri	Kejenan Bangsri, Karanganyar	-7.61884	111.02337	8	
+SMPN 4 Bangsalsari	Tugusari - Bangsalsari, Jember	-8.17021	113.53381	8	
+SLB Bina Bangsa	Jalan Ngelom 6, RT. 3 RW. 3, Sidoarjo	-7.35935	112.67869	8	
+Ori Fish Bangsri	RT 01/ RW 01 Desa Bangsri Kecamatan Ngelegok, Blitar	-8.00864	112.18699	8	
+Warung Ikan Bakar Istana Bangsring	Jl. Raya Situbondo, Banyuwangi	-8.06811	114.42047	8	f
+Lapangan Bangsalsari	Bangsalsari, Jember	-8.16644	113.54462	8	
+LKP TUNAS Bangsa	Jalan Ngemplak II 394, Tuban	-6.92416	112.06622	8	
+SDN Bangsongan 1	JL Raya no 56, Gerdu, Bangsongan, Kayen Kidul, Kediri, Jawa 	-7.75818	112.11780	8	
+PT Mega Cipta Bangsa	Jl. Kertosono-Kediri, Kediri Kabupaten	-7.71696	112.06776	8	
+SMK Kusuma Bangsa Mojokerto	Mojokerto Kabupaten	-7.50000	112.50301	8	
+Ori Fish Bangsri	RT 01/ RW 01 Desa Bangsri Kecamatan Ngelegok, Blitar	-8.05132	112.18357	8	
+KB TK Pelangi Bangsa	Gg. 1, Kediri Kota	-7.81925	112.02356	8	
+Pasar Bangsongan	Jl. Kertosono - Tulungagung No.3, Kediri Kabupaten	-7.73024	112.05401	8	f
+TK Putra Bangsa	Dusun Krajan, RT.01/RW.07, Bektiharjo	-6.94839	112.03722	8	
+TK Putra Bangsa	Blok 41 K / I, Jl. Candi Lontar, Surabaya	-7.26471	112.66788	8	
+Balai Desa Ngrowo Bangsal	Jln Raya Ngranggon Bangsal, Mojokerto	-7.50063	112.51424	8	
+MI Bunga Bangsa	Jl. Raya Ponorogo-Geger No.325, Madiun	-7.76395	111.52582	8	
+Lapangan Bangsalsari	Bangsalsari, Jember	-8.20133	113.53601	8	
+Geprek Bangsus Madiun	Madiun	-7.63297	111.53284	8	f
+Kantor Urusan Agama Kecamatan Bangsalsari	Jl. Agus Salim, Jember	-8.20211	113.53625	8	
+Yayasan Sentuhan Kasih Bangsa	Jl. Cempaka No.25, Surabaya	-7.27065	112.73852	8	
+Sekolah Anak Bangsa	Jalan Manyar Kartika Timur V 6, Surabaya	-7.29357	112.76996	8	
+Sinar Bangsa	Jl. Harjuna II, Grobogan	-7.09673	110.91275	8	
+Pesantren Mahakarya Anak Bangsa	Dusun Duko Barat Desa Ellak Laok Kec. Lenteng, Sumenep	-7.00800	113.85999	8	
+SMK Harapan Bangsa	Jl Pontren Bustanul Ulum 2 Pangerreman Batumarmar, Pamekasan	-6.95558	113.44227	8	
+SD Negeri 01 Bangsal	Jalan Raya Bangsal 17, Mojokerto Kabupaten	-7.49713	112.47578	8	
+SD Islam Puspa Bangsa	Jalan Sempu, RT. 003/04, Banyuwangi	-8.42472	114.23519	8	
+Swiwings PK Bangsa	Jl. Pahlawan Kusuma Bangsa No.22, Kediri Kota	-7.81668	112.02406	8	f
+TK Citra Tunas Bangsa	Jl. Jenggolo I No.C-15 61219, Sidoarjo	-7.43583	112.71689	8	
+SD Pelita Bangsa	Jl. Agus Salim No.22-26, Lumajang	-8.13299	113.21754	8	
+Sdi Al Akbar Bangsal	Raya bangsal, Mojokerto Kabupaten	-7.49862	112.48048	8	
+Yayasan Pemulihan Anak Bangsa	Kebraon Indah Permai 23, Surabaya	-7.32480	112.69434	8	
+Smks Cendika Bangsa Kepanjen	Jalan Raya Genengan 1A, Malang Kabupaten	-8.09797	112.58185	8	
+TK Harapan Bangsa, Kota Blitar	Jalan Kali Oyo 1, Blitar Kota	-8.08886	112.13172	8	
+KB TK Mutiara Bangsa	Jalan Penjaringan Asri V 38, Surabaya	-7.32459	112.79073	8	
+Bank BRI Kusuma Bangsa	Jl. Ambengan No.35, Surabaya	-7.25583	112.74809	8	a
+Mutiara Cluster Pacing Bangsal - Mojokerto	Sumberwono, Bangsal - Mojokerto	-7.46569	112.40891	8	
+Dr.Emile Sp.Akupunktur Jl.Kusuma Bangsa	Jalan Kusuma Bangsa 5, Surabaya	-7.25957	112.75097	8	h
+KUA Bangsal	Jl. Raya Tawangsari No.12, Mojokerto Kabupaten	-7.49965	112.50306	8	
+PATABA (Pramoedya Ananta Toer Anak Semua Bangsa)	Jalan Pramoedya Ananta Toer 40 Jetis, Blora	-6.97536	111.40498	8	
+Kantor Kecamatan Bangsal	Jl. Bangsal-Mojoanyar No.10, Mojokerto Kabupaten	-7.49741	112.48129	8	
+SMK Putra Bangsa	Jl. Pontren Al-Mustaqim SMK PUTRA BANGSA, Tim., Waru, Kabupa	-6.95446	113.55006	8	
+LKP Dharma Bangsa	Jalan Anggrek 9, Jombang	-7.53215	112.24652	8	
+Dukuh Bangsri	Jalan Bengawan Solo 31, Pacitan	-8.19451	111.11086	8	
+UPTD Puskesmas Bangsalsari	Jl. Jenderal Ahmad Yani No.3, Jember	-8.20055	113.52824	8	
+Gunung Bangsereh	Bangkalan	-6.93001	112.96778	8	
+Mutiara Cluster Pacing Bangsal - Mojokerto	Sumberwono, Bangsal - Mojokerto	-7.51261	112.47506	8	
+Kali Bangsal (vattendrag i Indonesien, Jawa Timur, lat -7,52, long 111	Ngawi	-7.51694	111.37056	8	
+SMK Puspa Bangsa	Jl. Banyuwangi - Jember No. 40, Cempokosari Draten	-8.41324	114.25012	8	
+Pantai Bangsring	Banyuwangi	-8.05376	114.43077	8	
+Tunas Bangsa	Jl. Husni Tamrin No.226, Kediri Kabupaten	-7.77264	112.18472	7	
+Megelenan Karangsono Bangsalsari Jember	Jember	-8.23433	113.51497	7	
+Universitas Putra Bangsa	Jalan Arief Rahman Hakim 107-109, Surabaya	-7.28968	112.78500	7	
+Kongas Arum Kusumaning Bangsa Pavilion	Kel.Kampungdalem, Kec./Kab.Tulungagung	-8.06270	111.90043	7	
+Putra Bangsa Abdinusa	Jl. Raya Jemursari No.183, Surabaya	-7.31832	112.74975	7	
+Smp Negeri 1 Bangsalsari	Jember	-8.21504	113.53285	7	
+Paud Tunas Bangsa Nguter	Nguter, Sukoharjo	-7.71389	110.86103	7	
+Yayasan Bersama Anak Bangsa Malang	Ciptomulyo, Kecamatan Sukun, Malang	-7.99202	112.63369	7	
+KB Anak Bangsa Sembungrejo	Dsn. Banguran Desa Sembungrejo, Tuban	-7.07092	112.08893	7	
+Jln Kemala, Bangselok	Sumenep	-7.00705	113.85609	7	
+UPTD Puskesmas Bangsongan	Jl. Raya Bangsongan No.02, Kediri Kabupaten	-7.73218	112.05780	7	
+Pendopo Balai Desa Pekuwon Bangsal Mojokerto	Desa Pekuwon Bangsal, Mojokerto	-7.49278	112.50826	7	
+Masjid Baiturrahman Paguan Petung Bangsalsari Jember	Baiturrahman Paguan Petung BANGSALSARI, Jember	-8.20354	113.57325	7	m
+Kantor Kepala Desa Bangsri	Jl. Raya Bangsri No.1, Blitar	-8.05517	112.18020	7	
+Kali Bangsal	Mojokerto Kabupaten	-7.47240	112.48579	7	
+Kali Bangsal (vattendrag i Indonesien, Jawa Tengah)	Pati	-6.90361	110.98638	7	
+Bangsring Underwater	Jl. Bangsring Under Water, Banyuwangi	-8.05429	114.43085	7	
+Puskesmas Bangsal	Jl. Puloniti No.1, Mojokerto Kabupaten	-7.49874	112.48870	7	h
+Kusuma Bangsa Foodcourt	Jl. Kusuma Bangsa, Jombang	-7.54673	112.22980	7	f
+PG & TK Tunas Bangsa	Jl. Jend. Basuki Rachmad No. 233, Tuban	-6.89595	112.05119	7	
+Kanca BRI Cs_0811342428 Kusuma Bangsa	Jl. Kusuma Bangsa, Surabaya	-7.25201	112.74352	7	a
+BRI Kusuma Bangsa Cs_0811342428	Jl. Ambengan No.35, Surabaya	-7.25245	112.74992	7	a
+TK Kusuma Bangsa Gresik	Jalan Raden Santri 02, Gresik	-7.15610	112.65611	7	
+Madrasah Tsanawiyah Unggulan Tunas Bangsa	Jalan Citarum 57, Probolinggo	-7.75912	113.19468	7	
+Badan Kesatuan Bangsa, Politik dan Perlindungan Masyarakat	Jl. KIS Mangunsarkoro 136b, bondowoso	-7.92599	113.82580	7	
+LBB Pelita Bangsa	Jalan Gentengan Barat 4, Tulungagung	-8.10855	112.01173	7	
+badan kesatuan bangsa dan politik	Jl. KH. Agus Salim No. 109, Banyuwangi	-8.21903	114.35241	7	
+Pusat Gadai Indonesia - Bangsri	Jl. Raya Purwantoro Desa Bangsri,Kec. Purwantoro, Wonogiri	-7.84632	111.26100	7	
+Mie Gacoan P K Bangsa, Kota Kediri	Kota Kediri, Kecamatan Kota	-7.81758	112.02640	7	f
+SDN Bangsongan 1	Jalan Raya 56, Gerdu, Bangsongan, Kayen Kidul, Kediri	-7.75770	112.11629	7	
+Planet Ban Kusuma Bangsa Burneh	Jl. Kusuma Bangsa 103 Rt 1 Rw 2,Kec. Burneh, Kabupaten Bangkalan	-7.04842	112.78513	7	
+Posko Partai Kebangkitan Bangsa	Dusun Onggaan Desa Prenduan, Kecamatan Pragaan	-7.10453	113.67200	7	
+Warkop Bangsawan 24 Jam	kemiren, Kecamatan Glagah	-8.20356	114.31795	7	c
+Kedai Bangsat Warung Kopi	Jalan Lawu 109, Magetan	-7.61524	111.29597	7	f
+Jl.pk Bangsa No.13B	jl.pk bangsa no.13b pare, Kecamatan Pare	-7.76148	112.17999	7	
+Sekolah Pelita Bangsa Lumajang	Lumajang	-8.13309	113.21732	7	
+Pemerintah Desa Bangsri	JL. RAYA BANGSRI DSN BANGSRI I KECAMATAN NGLEGOK KAB.BLITAR , Blitar Kabupaten	-8.03550	112.21714	7	
+SMK Bina Bangsa Dampit	Jl.raya majang tengah, Malang	-8.19790	112.72165	7	
+TK Putra Bangsa Annuur	Jalan Tosaren 1 2, Kediri	-7.83076	112.02734	7	
+Pasar Bangsalsari	Bangsalsari, Jember	-8.20065	113.53062	7	f
+Perumahan Flower Bangsal Regency Blok L-18	Jl. Pendidikan Sumbertebu Bangsal, Mojokerto	-7.50128	112.49308	7	
+IBox Pahlawan Kusuma Bangsa Kediri	Jalan Pahlawan Kusuma Bangsa 24, Kediri	-7.81679	112.02435	7	
+KUA Bangsalsari Jember	Jalan Desa Balung Lor 6, Jember	-8.20206	113.53616	7	
+YPPPI Al-Ikhlas Bangsri	Mojosari	-7.52022	112.52670	7	
+Pemerintah Desa Bangsri	JL. RAYA BANGSRI DSN BANGSRI I KECAMATAN NGLEGOK KAB.BLITAR , Blitar Kabupaten	-8.01119	112.21008	7	
+Cahaya Motor Jl.Raya Tisnogambar-Bangsalsari	JL.RAYA TISNOGAMBAR KRAJAN BANGSALSARI JEMBER 68154	-8.16635	113.55605	7	
+Madrasah Aliyah MHI Bangsalsari	Jember	-8.20865	113.53630	7	
+Bangsa Helm	Jalan Citra Kracil 5A, Sidoarjo	-7.42094	112.70074	7	
+TK Tunas Bangsa	Jalan Laban Sari 1, Surabaya	-7.25580	112.79208	7	
+PT. Graha Duta Bangsa	Jalan Mayjend Soekartyo 382 Yosowilangun, Lumajang	-8.23714	113.31229	7	
+STIKes Karya Putra Bangsa	Jl. Raya Blitar - Tulungagung	-8.08165	111.94079	7	
+Pom Bensin Bangsring	Banyuwangi	-8.06582	114.41848	7	
+KB-RA Karakter Luhur Bangsa	Jl. Slamet Riadi No.90, Malang Kabupaten	-7.83321	112.69212	7	
+Taman Makam Pahlawan Kusuma Bangsa	Jl. Jendral Ahmad Yani No.29, Lumajang	-8.11796	113.22966	7	
+Puskesmas Bangsalsari	Jalan Urip Sumoharjo, Jember	-8.20074	113.52825	7	h
+TK Harapan Bangsa	Jl. Manyar Tegal No.51, Surabaya	-7.27782	112.77937	7	
+SDN Bangsalsari 01	Jember	-8.20052	113.53150	7	
+Kuncen Bangsri	Geyer	-7.25349	110.97537	7	
+Bangsal Sari Banyu Urip	Gresik	-6.90805	112.50976	7	
+Alief Collection Jln Balung Sukorejo Bangsalsari Jbr	Alief Collection Jln Balung Sukorejo Bangsalsari, Jember	-8.22465	113.52950	7	
+TK Tunas Bangsa	Jl. Basuki Rachmad No.233, Tuban	-6.89594	112.05082	7	
+Kantor Desa Bangsring	Jln.PB.Sudirman/Jln.Perhutani no. 2001, Banyuwangi	-8.05859	114.41402	7	
+Lapangan Bangsal	Jl. Mahoni Jl. Industri No.7, Kediri	-7.82842	112.03893	7	
+Kecamatan Bangsal Desa Sumber Tebu	Mojokerto Kabupaten	-7.50785	112.49610	7	
+KB TK Harapan Bangsa	Jl. Gunung Agung, Q Jl. Raya Kepuh Permai No.1, Sidoarjo	-7.35225	112.76329	7	
+SDN Bangsal Mojokerto	Bangsal Mojokerto	-7.49752	112.48172	7	
+Makam Pahlawan Kusuma Bangsa Sampang	Sampang	-7.18840	113.24141	7	
+Stasiun Bangsalsari	Jember	-8.20294	113.53300	7	
+Ds.mejoyo Bangsal Mojokerto	Ds.Mejoyo Bangsal Mojokerto, Mojokerto Kabupaten	-7.49521	112.51974	7	
+Kelurahan Bangsal Kota Kediri	Jalan Mauni 35, Kediri	-7.82753	112.03351	7	
+Stasiun Bangsal	Bondowoso	-7.91691	113.82941	7	
+Kedungsuko Bangsalsari - Jember	bangsal sari, Jember	-8.20131	113.53802	7	
+Lilis Mufaridah NASA N-480186 Bangsri Sukodono	Jalan Bangsri 6, Sidoarjo	-7.39006	112.66143	6	
+Kantor Pos (Agen Pos) Loket Bangsal	Jl. Letjend Sutoyo No.107, Kediri Kota	-7.82629	112.03136	6	
+Ayam Geprek Mr. Suprek Kusuma Bangsa	Jl. Melati No.17, Surabaya	-7.26051	112.75103	6	f
+Kantor Desa Bangsal	Jl. Karya No.06, Mojokerto Kabupaten	-7.49902	112.48416	6	
+SPBU 54.661.36 Bangsri Nglegok	Jl. Ciliwung, Blitar	-8.05591	112.18043	6	g
+MTs MHI Bangsalsari	Jl. Bangsalsari - Tanggul, Jember	-8.20850	113.53674	6	
+Pantai Bangsong	Malang Kabupaten	-8.44315	112.66396	6	
+SLB Autis Harapan Bangsa	Puri amerta regency D4, Gresik	-7.32400	112.63683	6	
+Geprek BangSus	semolowaru selatan IX, Surabaya	-7.27945	112.72102	6	f
+PAUD PKK Tunas Bangsa	Malang Kabupaten	-7.97348	112.74933	6	
+Sekolah Inspirasi Bangsa	Jalan Kapten Tendean 1, Kediri Kota	-7.82620	112.02280	6	
+TK Bunga Bangsa	Jl. Usman Sadar Gg. XV No.23, Gresik	-7.15913	112.64784	6	
+Optik - PABD Melawai - P. Kusuma Bangsa Kediri	Jl. Pahlawan Kusuma Bangsa No.14, Kediri Kota	-7.81659	112.02351	6	
+Badan Kesatuan Bangsa, Politik dan Perlindungan Masyarakat	Jalan A Yani 100, Malang Kota	-7.93853	112.64384	6	
+Lapangan Bangsri Karangpandan	Bangsri Karangpandan, Karanganyar	-7.61991	111.03005	6	
+Sego Sambel Bangsad	Jalan R A Kartini 21, Mojokerto Kabupaten	-7.66596	112.53696	6	f
+Toko Bangunan Bumi Barokah Bangsri	Sukodono, Sidoarjo	-7.38380	112.66294	6	
+Badan Kesatuan Bangsa dan Politik Kota Blitar	Blitar	-8.09897	112.16454	6	
+POLSEK Bangsal - Mojokerto	Jl. Raya Bangsal, Mojokerto Kabupaten	-7.49758	112.48186	6	
+SDN 2 Bangsalan	Jl. Minak Agung RT/RW : 001/001, Ponorogo	-7.95106	111.51855	6	
+KB TK Bunga Bangsa	Jl. Pakal Pejuang No.3a, Surabaya	-7.24229	112.62220	6	
+Karang Taruna Bunga Bangsa 1	jln. Raya Kedungsumber Timur, Desa Kedungsumber, Kecamatan B, Gresik	-7.26999	112.42391	6	
+UD Tiga Tunas Bangsa	Kudus	-6.82919	110.89092	6	f
+Duta Bangsa Transportasi	Jl. Raya Surabaya - Malang No.81A, Pasuruan	-7.72829	112.72354	6	
+Lembaga pendidikan putra bangsa	Malang	-7.94470	112.61635	6	
+SMK Plus Darussalam Bangsalsari	Jl. Jatisari, Jember	-8.20050	113.56564	6	
+Graha Berkat Bagi Bangsa	Jl. Manyar Kartika IX No.2, Surabaya	-7.28995	112.76789	6	m
+junet gypsum bangsring	dusun krajan1 desa bangsring, Banyuwangi	-8.05670	114.42345	6	
+Yayasan Pendidikan Tunas Bangsa	Jl. Darmorejo III No.54 - 56, Surabaya	-7.29683	112.74145	6	
+Bangsal Samba Rehabilitasi NAPZA	Kentingan Jebres Surakarta	-7.55578	110.86272	6	
+KB Mutiara Bangsa	Jl. Kacer Link No.1, Pacitan	-8.20808	111.10442	6	
+SD Negeri Bangsongan 1	Kediri	-7.73108	112.05528	6	
+Perpustakaan Harapan Bangsa	Belung Buntaran rt3 rw 5 Kec. Poncokusumo, Malang	-8.02564	112.75549	6	
+PAUD Tunas Bangsa	Malang Kabupaten	-8.04613	112.60547	6	
+KB Anak bangsa	Jalan Gajah Mada 20, Nganjuk	-7.67082	112.04037	6	
+Campus Duta Bangsa Wonogiri	Jl. raya Wonogir Ngadirojo Km 3 BBulusulur wonogiri jawa ten	-7.81746	111.02670	6	
+Alfamart Kusuma Bangsa 2 Bkl	Jalan Kusuma Bangsa 2, Bangkalan	-7.05197	112.78371	6	
+SDN Bangsalsari 03	Jember	-8.20312	113.53486	6	
+Asrama Ar-Ruqoyyah PP.MHI Bangsalsari	Jl. Balung Kedungsuko Bangsalsari, Jember	-8.21548	113.53297	6	
+Gedung Bangsal Pancasila Universitas Wijaya Kusuma Surabaya	Jalan Dukuh Kupang, Surabaya	-7.28206	112.71215	6	
+Raddhin Batik Bangsawan Madura	Jalan Jokotole 37, Pamekasan	-7.16094	113.48701	6	
+Bengkel Kubah Aneka Karya Kubah Bangsalsari	JL.Madura, kulon, RT.03/RW09, Jember	-8.19403	113.50909	6	
+PAUD Putra Bangsa Tambakrejo	perum astapada indah 1 Tambakrejo jombang	-7.52305	112.23161	6	
+Lapangan Areba Bangsring	Bangsring Wongsorejo, Banyuwangi	-8.05926	114.41716	6	
+MTSN bangsal mojokerto	Mojokerto	-7.50377	112.49406	6	
+Putra Bangsa Talun	Jalan Raya Sumberrejo 138, Bojonegoro	-7.17482	112.01575	6	
+Bangsongan Barat - Bangbar	bangsongan Barat sukoanyar mojo kediri	-7.87953	111.97145	6	
+Smks Pelita Bangsa Sumberlawang	PROYEK KEDUNGOMBO KM. 1, Sragen	-7.32752	110.85997	6	
+Ayam geprek bangsus sawojajar	Jalan Danau Kerinci Raya 21, Malang	-7.97897	112.66064	6	f
+Bangsri Kost	Bangsri Kembangsri, Mojokerto Kabupaten	-7.53240	112.61919	6	
+KB Bunga Bangsa	Jl. Raya Kalipare No.09, Malang Kabupaten	-8.20596	112.46556	6	
+Smks Tunas Bangsa Pare	Jalan Husni Thamrin 226, Kediri Kabupaten	-7.77252	112.18205	6	
+Smk Tunas Bangsa	DUSUN RAAS DESA GEGER	-7.02260	112.93011	6	
+Smk Tunas Bangsa	DUSUN RAAS DESA GEGER	-7.00961	112.93519	6	
+Sekretariat Yayasan Kasih Bangsa	Jalan Kinibalu 41, Surabaya	-7.26088	112.72246	6	
+TK Harapan Bangsa	Jl. Panglima Sudirman No.204, Jombang	-7.53643	112.22165	5	
+Amarta Bangsal Residence Mojokerto	Jalan Raya Pendowo 11A, Mojokerto	-7.50090	112.51241	5	
+SMA Negeri 1 Bangsal	Bangsal, Mojokerto	-7.49968	112.50378	5	
+TK Bina Tunas Bangsa	Gg. 1A No.2, Surabaya	-7.30580	112.66386	5	
+Smpn 2 bangsal. Mojokerto	Kec.bangsal. kab.mojokerto	-7.52341	112.48707	5	
+Bangsal bobo 2 ruang rawat anak	Rsud Dr. Soetomo Surabaya	-7.26694	112.75925	5	h
+Ayam geprek bangsus sawojajar	Jalan Danau Kerinci Raya 21, Malang	-7.97642	112.66145	5	f
+Badan Kesatuan Bangsa dan Politik Kabupaten Pamekasan	Jalan KH Agus Salim 44, Pamekasan	-7.15693	113.48402	5	
+SMK Kesehatan Bhakti Bangsa Medika	Jl. Raya Panglima Sudirman, Pasuruan	-7.71791	113.07174	5	
+Kantor Camat Bangsalsari	Jember	-8.20124	113.53416	5	
+Smk Taruna Bangsa	JL. PATI - KAYEN KM 7	-6.81815	111.01951	5	
+Kantor Camat Bangsalsari	Jember	-8.20144	113.54145	5	
+Karang Taruna Etika Kusuma Bangsa	Desa Waduk RT.08 RW.02 Kecamatan Takertan Kabupaten Magetan	-7.66713	111.48039	5	
+Nasi Bebek Kusuma Bangsa	Surabaya	-7.25235	112.75040	5	
+Taman Kanak-Kanak Dharma Wanita Bangsal	Kediri, Jalan Mauni, Indonesia	-7.82977	112.03766	5	
+Foto Anak Bangsa	Pati	-6.70997	110.94415	5	
+UPT Pendidikan Bangsalsari	Jember	-8.20097	113.53151	5	
+Pondok pesantren Asy-Syafi'iyyah Sukorejo Bangsalsari	Jember	-8.20157	113.53883	5	
+UPT Dinas Pendidikan Kecamatan Bangsal	Jl. Raya Pacing No.12, Mojokerto Kabupaten	-7.49876	112.47713	5	
+TK Permata Bangsa	Jl. Jambangan II No.2, Surabaya	-7.31603	112.71193	5	
+SD Negeri Bangsereh 1	Bangkalan	-6.94205	112.95820	5	
+KB Putra Bangsa	Dusun Krajan RT 01 RW 01 Desa Silo, Jember	-8.21544	113.85297	5	
+Jl.pk Bangsa No.13B	Jalan Pk Bangsa 13, Kediri Kabupaten	-7.76032	112.17641	5	
+Bangsal Wisanggeni	Jl. Ki Hajar Dewantara No.80, Surakarta	-7.55673	110.86396	5	h
+SMA Bina Bangsa	Jl. Siwalankerto Utara II No.7, Surabaya	-7.33608	112.73275	5	
+Desa Bangsalan	Sambit, Ponorogo	-7.95662	111.52075	5	
+Bangsring Under Water (Bunder)	Jl. Raya Situbondo, Banyuwangi	-8.22663	114.35901	5	
+Auditorium BP3 Bangsring	Bangsring, Wongsorejo, Banyuwangi	-8.07225	114.42298	5	
+Taman Makam Pahlawan Bunga Bangsa	Pacitan	-8.19544	111.10017	5	
+Bina Bangsa Christian School	Jalan Borobudur 26, Malang Kota	-7.93946	112.63734	5	
+SSB Tunas Harapan Bangsa	Jl. Mojosari - Trawas km 09, Mojokerto Kabupaten	-7.58837	112.55691	5	
+TK Kurnia Bangsa	Lumajang	-8.12859	113.19650	5	
+Taman Makam Pahlawan Kusuma Bangsa Wonogiri	Jl. Melati I, Wonogiri	-7.81207	110.93155	5	
+Bangsus Blimbing Malang	Jalan Borobudur 5, Malang	-7.94034	112.63977	5	f
+Smks Kusuma Bangsa	Jalan KH Ahmad Dahlan 21, Mojokerto	-7.49872	112.47623	5	
+Wira Dharma Bangsa	Desa Sembungannyar, Gresik	-7.00117	112.50854	5	
+SMP PGRI Bangsalsari	Jember	-8.19990	113.53117	5	
+TMP Kusuma Bangsa	Jl. Masjid Al Huda No.114, Kediri Kota	-7.81122	112.02604	5	
+Koramil Bangsalsari	Jl. Jenderal Ahmad Yani No.0824/15, Jember	-8.20120	113.53699	5	
+Kantor UPTD Pertanian Bangsalsari	Jember	-8.20094	113.53144	5	
+Kusuma Bangsa Regency	Kel Tumenggungan, Lamongan	-7.11465	112.40435	5	
+Roma Bangsal Tlagah	Jalan desa Tlagah, Pamekasan	-7.05488	113.52924	5	
+SDN Bangsal 4	Jl. Brigjend Pol. IBH Pranoto No.101, Kediri	-7.83277	112.04663	5	
+Bangsus Lawang	jl Dr sutomo Komp Ruko Istana Lawang B9, Malang Kabupaten	-7.83094	112.69727	5	f
+Smks Tunas Bangsa	MANGARAN, Jember	-8.23290	113.65961	5	
+Ayam Djoeprek PK Bangsa	Jl. Pahlawan Kusuma Bangsa No.56, Kediri Kota	-7.81587	112.02508	5	f
+KB-TK Terang Bagi Bangsa	Jl. R. A. Kartini No.03, Pati	-6.75038	111.03860	5	
+Ayam Geprek Bangsus Pare	Jalan Panglima Besar Sudirman 50, Kediri	-7.76549	112.18829	5	f
+KB Harapan Bangsa	jalan raya Bungur, Tulungagung	-8.02806	111.88744	5	
+Pos PAUD dan TK PKK Harapan Bangsa	Jl. Borobudur, Malang Kota	-7.93952	112.64086	5	
+Bangsal Cempaka	Karanganyar	-7.59196	110.95115	5	h
+SD Negeri Bangsri 2	Magetan	-7.67614	111.30519	5	
+Kantor Badan Kesatuan Bangsa dan Politik	Jalan A Yani 100, Malang	-8.16970	112.69807	5	
+Pantai Bangsong Endek	Desa Bandungrejo Kecamatan Bantur, Kabupaten Malang, Jawa Ti	-8.40067	112.49185	5	
+Sekolah Menengah Pertama 2 Bina Bangsa	Jalan Krembangan Jaya V No.29, Surabaya	-7.23661	112.72777	5	
+Masjid Alfalahuh Mu'minin Bangsri Babat Agung	Jl. Dusun Dagangan, Lamongan	-7.08946	112.45765	5	m
+TK Bangsri 01	Karanganyar	-7.61882	111.02551	5	
+Istana Ilmu Agama dan Bangsa	Jennuh, Kedungdung	-7.10768	113.26257	5	
+JL. Raya Tisnogambar. Bangsalsari-Jember. Jawa Timur	Jember	-8.20108	113.55800	5	
+MTS Unggulan Tunas Bangsa	Jl. Citarum No.17, Probolinggo	-7.75915	113.19503	5	
+Taman Makam Pahlawan Kusuma Bangsa	Jalan Veteran, Jombang	-7.54449	112.23134	5	
+TK Tunas Bangsa	Griya Bayangkara VII Blok B 1 No 1 2, Sidoarjo	-7.37784	112.68990	5	
+Panti Asuhan Tunas Bangsa	JL. Sukoharjo Pati	-6.75308	111.02546	5	
+SLB Bangun Bangsa Surabaya	Oro-Oro II No.35, Surabaya	-7.25635	112.76038	5	
+SD Kusuma Bangsa	Trenggalek	-8.30137	111.58033	5	

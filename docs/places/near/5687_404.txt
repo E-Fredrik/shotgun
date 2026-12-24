@@ -1,0 +1,14 @@
+SMPN 1 Jelbuk	Jl. R.A. Kartini No.1, Jember	-8.08663	113.75906	9	
+Kantor Kecamatan Jelbuk	Jalan R. A. Kartini, Jember	-8.08408	113.75870	9	
+Kantor Desa Jelbuk	Jl. RA Kartini No.006, Jember	-8.08532	113.75867	9	
+Powdercoating Jember	Sudirman Cluster Jl Kemiri No. 14 Candijati Arjasa Jember 68	-8.09942	113.75195	9	
+Coffee Bean Java	Jalan Argopuro 2, Jember	-8.09357	113.75047	8	c
+Adjie Collection	Jl. Diponegoro, Jember	-8.09674	113.75550	8	
+Ragilkuningputra	Jember	-8.08888	113.75735	8	
+Indomaret Jelbuk	8f8da277326c75b, Jember	-8.08338	113.75916	8	s
+Giras Cafe	Jalan Diponegoro, Krajan Barat, Candijati, Arjasa, Jember 68	-8.09251	113.75625	7	c
+Puskesmas Arjasa	Jl. Diponegoro, Jember	-8.09572	113.75549	7	h
+Patung Selamat Datang Jember-Bondowoso	Raya Jember-Bondowoso	-8.08431	113.75867	6	
+Pijat Terapi Mas Pur Jelbuk	bondowoso -jember	-8.08889	113.74902	5	h
+Efhos Studio	Jember	-8.08036	113.75152	5	
+Musholla Nurul Hikmah	Krajan, Mangli, Jember	-8.08781	113.75651	5	m

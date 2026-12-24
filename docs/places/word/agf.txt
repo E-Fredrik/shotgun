@@ -1,0 +1,8 @@
+Agfa Frozen Food	Jalan Ratu Ayu 10, Sidoarjo	-7.36900	112.71336	9	c
+Agfa Cafe	Ruko Boulevard, Jl. Kahuripan Raya No.15-16, Sidoarjo	-7.44025	112.69580	9	f
+AGFA School	Jl. Dr. Sutomo No.72, Ponorogo	-7.86828	111.47465	8	
+AGFACOMPUTER	Bandung, RT. 07 / RW. 03, Genengan, Bandung, Tulungagung, Kabupaten Tulungagung	-8.16994	111.78348	8	
+Agfa Kuliner	Perumahan Kahuripan Nirwana 16, Sidoarjo	-7.43341	112.69212	8	f
+PT Agfari Bintang Perkasa	The Taman Dhika Cluster Wilis Blok F6 No 12, Sidoarjo	-7.43068	112.71165	7	
+Agfa Kuliner	Perumahan Taman Pinang Indah Blok BB I No. 6A, Sidoarjo	-7.45431	112.70352	7	f
+Agfa Pujasera	Perumahan Gading Fajar D2 No.05, Sidoarjo	-7.46559	112.70225	5	f

@@ -1,0 +1,15 @@
+MPS Cell	Jl. Pahlawan No.99-107, Sumenep	-7.00551	113.85437	9	
+MPS Ngantang	Jl. Raya Jombok No.23, Malang Kabupaten	-7.83931	112.37132	8	f
+MPS Brondong	Jl. Raya Tuban-Gresik KM.21 desa Sedayulawas kec. Brondong K	-6.89108	112.24565	7	
+MPS Sampoerna kapas BJN	Jalan Ahmad Yani 9, Bojonegoro	-7.17298	111.89867	7	
+MPS Ploso - Jombang	Jalan Raya Ploso, Jombang	-7.42968	112.22319	7	
+Gedung Panti Asuhan MPS Gresik	Gresik	-7.14978	112.65615	7	m
+Mps Widang Tuban	Jalan Raya Widang km.15, Tuban	-6.99077	112.12034	7	
+PPIS, MPS Pacitan	Pacitan	-8.20091	111.09242	7	
+MPS Karangjati	Jalan Caruban - Ngawi km 15	-7.45484	111.60086	6	
+Ruang Meeting MPS Karangjati	Jalan Caruban - Ngawi km 15	-7.45337	111.60133	6	
+MPStore SuperApps	Ruko Khayangan Residence Blok RA Lt.2, Bangkalan	-7.03935	112.76210	5	
+MPS Sukorejo	Jl. Dahlia No.18, Pasuruan	-7.73336	112.72493	5	
+MPS Sragen	Nglangon No.rt 03, Sragen	-7.41670	111.01725	5	
+Sampurna MPS	Ds Pugeran, Gondang, Mojokerto Kabupaten	-7.61251	112.48396	5	
+Tpo / Mps Padangan	Jl. Bojonegoro - Ngawi	-7.16211	111.63748	5	

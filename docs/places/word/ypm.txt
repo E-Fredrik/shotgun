@@ -1,0 +1,34 @@
+Smk Ypm 3 Taman Sidoarjo	Jalan Raya Kludan 36A, Sidoarjo	-7.34756	112.69059	9	
+SMP YPM 3	Jl. Bringin Bendo No.1, Sidoarjo	-7.37051	112.65003	9	
+SMK YPM 7 Tarik Sidoarjo	Jalan Raya, Sidoarjo	-7.44282	112.52202	9	
+Pondok Pesantren Unggulan An-Najah YPM Darul Ulum Poncol	Jl. H. Samanhudi No.39, RT.14/RW.05, Magetan	-7.72960	111.25715	9	
+SMK YPM 8 Sidoarjo	Jalan Raya Sarirogo 481, Sidoarjo	-7.42340	112.68018	9	
+SMP YPM 7 Sarirogo	SMP YPM 7, Jl. Sarirogo, Sidoarjo	-7.42330	112.68114	9	
+MTs YPM 1 Wonoayu	Jl. Raya Wonoayu, Sidoarjo	-7.43811	112.62742	9	
+Smk Ypm 2 Taman	Jl. Raya Ngelom No.86, Sidoarjo	-7.35018	112.69038	9	
+SMA YPM 4 Driyorejo	Jl. Sumput, Gresik	-7.35422	112.60361	9	
+SMA YPM 2 Sukodono	Jalan Raya Sukodono 3, Sidoarjo	-7.40468	112.67279	9	
+BLKK YPM Darul Ulum Poncol	Unnamed Road, Magetan	-7.72902	111.25666	9	
+SMK YPM 6 Bojonegoro	Jalan A Yani 10, Bojonegoro	-7.16822	111.89249	9	
+SMK YPM 4 Taman	Jl. Perum Beringin Indah No.1, Sidoarjo	-7.37067	112.65018	8	
+Sekolah Menengah Pertama YPM 1 Taman	Jalan Megare Ngelom 86, Sidoarjo	-7.34793	112.69045	8	
+MTs YPM 6	Jalan Raya Kedung Rukem 7, Gresik	-7.26490	112.47820	8	
+SMK YPM 5 Sukodono	Sidoarjo	-7.38661	112.68568	8	
+Madrasah Tsanawiyah YPM 1 Wonoayu	Jalan Raya Wonoayu, Jimbaran Kulon, Sidoarjo	-7.44039	112.63208	8	
+SMA YPM 3 Sumobito	Jl. Kauman No.19, Jombang	-7.52110	112.34283	8	
+SD Maarif YPM	Jalan Wonocolo VI 103, Malang Kabupaten	-8.17343	112.67675	8	
+SENENG SRAWUNG RESTO by SMK YPM 2 TAMAN	Jl Raya Ngelom No 86 Taman, sidoarjo	-7.35064	112.69053	7	f
+SMP YPM-5 Driyorejo	Desa sumput Driyorejo, Gresik	-7.35424	112.60271	7	
+SMP YPM-5 Driyorejo	Desa sumput Driyorejo, Gresik	-7.35998	112.61191	7	
+Smk Ypm 14 Sumobito	Jl. Raya Sumobito No.01, Jombang	-7.52098	112.34248	7	
+Smk Ypm 3 Taman	Jalan Raya Taman Timur 21, Sidoarjo	-7.33897	112.71056	7	
+Bkk Smk Ypm 12 Tuban	Jalan Manunggal 1, Tuban	-6.90308	112.07875	7	
+Akademi Analis Kesehatan YPM	Jl. Raya Ngelom No.86, Taman, Sidoarjo	-7.34962	112.68893	6	
+Klinik YPM	Jl. Raya Ngelom No.86, Sidoarjo	-7.34980	112.69145	6	h
+SMP YPM Panjunan Sidoarjo	Jalan raya panjunan, Sidoarjo	-7.38420	112.67766	6	
+Mabarrot Ypm	Jalan Raya Luwung, Sidoarjo	-7.42194	112.67584	5	
+Smks Ypm 11 Wonoayu	Sidoarjo	-7.43783	112.61738	5	
+Smks Ypm 11 Wonoayu	Sidoarjo	-7.42880	112.62711	5	
+SMK YPM 5 Sukodono	Sidoarjo	-7.37967	112.67633	5	
+MTS Swasta Ypm 2 Sidoarjo	Jalan Raya Sarjrogo, Sidoarjo	-7.42310	112.68124	5	
+YPM At-Tauhid Pusat	Jalan Mojo Kidul 55, Surabaya	-7.26521	112.76598	5	

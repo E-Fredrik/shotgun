@@ -1,0 +1,47 @@
+Toko Limas	Jl. Polosoro, Nganjuk	-7.64242	112.01640	9	f
+SMAN 1 Kertosono	Jalan Panglima Sudirman Kertosono, Nganjuk	-7.64012	112.00921	9	
+Tiga Telor	Jl. Warujayeng - Kediri, RT.03/RW.05, Nganjuk	-7.64514	112.01470	9	
+Xcomputerwarujayeng	Tawang kampung baru, kec. Tanjunganom, Nganjuk	-7.64705	112.01415	9	
+UD Alif Ban Mobil dan Kaki-Kaki	Jl. Warujayeng - Kediri, Nganjuk	-7.65374	112.01259	9	
+Warklamb	Jl. Prambon-Tanom No.8A, Nganjuk	-7.64022	112.01573	9	
+Bakso Cak Teguh	Jalan Panglima Sudirman RT.02/RW.01, Jetis, Nganjuk	-7.64034	112.00561	9	f
+Smk Intensif Baitussalam	Nganjuk	-7.65122	112.00691	9	
+MARGO TANI - produsen benih padi varietas unggul	Jalan Panglima Sudirman 1, Nganjuk	-7.64017	112.00581	9	
+STUDIO 68	Jalan Panglima Sudirman 39, Nganjuk	-7.64032	112.00153	9	
+Sha Studio	Jl. Panglima Sudirman No.53, Nganjuk	-7.64003	112.01050	9	
+Mie Ayam Jakarta Pak Andri	Tawang, RT.001/RW.001, Nganjuk	-7.65717	112.01212	8	f
+MASTER CELL Kampungbaru	Jl. Prambon-Tanom No.70, Nganjuk	-7.64372	112.01503	8	
+landogmu	Jl. Diponegoro ( Raya Jl. Warujayeng - Kediri No.KM 3, Kraja	-7.64599	112.01439	8	f
+SMK Intensif Baitussalam Tanjunganom	Jl.Lesmono Dsn.Putuk Ds.Kampungbaru Kec.Tanjunganom, Nganjuk	-7.64705	112.01415	8	
+Tsamaniya Minimarket	Jalan Panglima Sudirman 58, Nganjuk	-7.64032	112.00153	8	
+Sate Kambing Ayam Mbah Cikrak	Jl. Prambon-Tanom, RT.04/RW.06, Nganjuk	-7.64755	112.01397	8	f
+Warung Gasspoll	Jl. Warujayeng - Kediri, RT.02/RW.06, Nganjuk	-7.65002	112.01334	8	c
+Kedai Berkahku	Jl. Prambon-Tanom No.16, Krajan Selatan, Kampungbaru, Kecamatan Tanjunganom	-7.65068	112.01344	7	c
+Makam KH Sa'dulloh Zein Tawang	Dusun Tawang Desa Kampung Baru, Kecamatan Tanjunganom	-7.65678	112.01018	7	m
+Percetakan Aurel and Cell	Dusun Tawang, RT 02 / RW 01 Kampungbaru, Tanjunganom, Nganjuk	-7.65778	112.01116	7	
+Mahkota Pets & Vet	Nganjuk	-7.65932	112.01266	7	
+Masjid Dusun Putuk	Nganjuk	-7.65108	112.00889	7	m
+WARKUB / WarKop 99 lumpangrenteng - Prambon	Nganjuk	-7.65606	112.01363	6	c
+XComputer warujayeng	Nganjuk	-7.65583	112.01211	6	
+Optik Rahmah Nganjuk	Nganjuk	-7.64012	112.00921	6	h
+Cluster Harmoni	Jl. Panglima Sudirman, Nganjuk	-7.64012	112.00921	6	
+Pondok Kampungbaru	Nganjuk	-7.64197	112.01642	5	
+Es Buah Sukohardjo - Mami Dewi	Jl. Krajan Selatan , Kampungbaru , Nganjuk	-7.65028	112.01333	5	c
+PT. Dinasti Moringa Internasional	Desa Ngadirejo RT01 RW01, Kecamatan Tanjunganom, Nganjuk	-7.65903	112.00523	5	
+Madin Manba'ul Huda	Nganjuk	-7.65775	112.01071	5	
+baits_channel_	SMK Intensif Baitussalam Tanjunganom, Nganjuk	-7.65088	112.00688	5	
+Depot Sate Om Bandi	warujayeng, Nganjuk	-7.64632	112.01434	5	f
+Lavenia Cafe	Nganjuk	-7.64695	112.00935	5	c
+Rujak & Gorengan	Dsn. jajar, Ds. Sumberkepuh, Kec. Tanjunganom, Nganjuk	-7.65307	112.01163	5	f
+Praktek dr. Muhammad Faizullah	Jl. Warujayeng - Kediri No.KM 2, RT.5/RW.6, Nganjuk	-7.64604	112.01447	5	h
+Praktek dokter umum	Jl. Prambon-Tanom, RT.02/RW.04, Nganjuk	-7.64617	112.01453	5	h
+Bakso Super Sugihwaras 2	Jl. Prambon-Tanom, RT.01/RW.02, Nganjuk	-7.65651	112.01204	5	f
+Warkop Bajak Laut	Jl. Panglima Sudirman, Nganjuk	-7.64039	112.00259	4	c
+katalog.jatisongo.sofa	Nganjuk	-7.64647	112.01794	4	
+Bandung Mode Fashion Store	Jalan A.Yani, Nganjuk	-7.64735	112.01786	4	
+Sate Kambing Pak Bandi	Jalan Diponegoro, Nganjuk	-7.64641	112.01423	4	f
+Warung Mbah Nongko	Jl. Raya Prambon - Kediri No.354, Nganjuk	-7.65835	112.01414	4	c
+Nana Baby Shop	warujayeng, Nganjuk	-7.64630	112.01769	4	
+Artnet	Jalan Raya, RT.01/RW.02, Nganjuk	-7.65228	112.01291	3	
+Rumah Terapi Bismillah Sembuh	Jl. Prambon-Tanom, RT.5/RW.6, Nganjuk	-7.64613	112.01449	3	
+An-Nur Toko Sepatu Sandal Kulit	Jalan Prambon-Tanom RT. 1 RW. 1, Nganjuk	-7.65494	112.01233	3	

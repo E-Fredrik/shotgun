@@ -1,0 +1,44 @@
+Kemantren Sport Center	Kemantren paciran, Lamongan	-6.87186	112.40130	9	
+Longmas Star Cell	Jl. Maulana Ishaq, RT.01/RW.05, Lamongan	-6.87299	112.40406	9	
+Kolam Renang Jatimasasri	Jl. Raya Gresik, Lamongan	-6.87422	112.40638	9	
+Anindya Cell	Jalan Cindhe Amoh RT01 RW02, Desa, Lamongan	-6.87509	112.40188	9	
+Warung Kopi 86	Jalan Raya Kemantren, RT.03/RW.01, Lamongan	-6.87580	112.40115	8	c
+Tepi Laut Cafe	Jalan Raya Cinde Amoh No.05/03, Lamongan	-6.87426	112.40016	8	f
+Arsy seafood	Jl. Raya Gresik, RT.02 RW01, Lamongan	-6.87576	112.40268	8	f
+MTSS Maarif 11 Tarbiyatus Shibyan	Jl. Raya Daendles No.6, Lamongan	-6.87573	112.40179	8	
+UD.DADI MEKAR Pres hose hidrolik	Jl. Raya deandles, Lamongan	-6.87590	112.40594	8	
+PT. Bahtera Adhiguna Terminal Point	Daendels KM Jl. Raya Gresik No.65, Lamongan	-6.87571	112.40284	8	
+Pp. Syekh Maulana Ishaq Lamongan	Makam Syech Maulana Ishaq Kemantren, Lamongan	-6.87107	112.40221	8	
+Tirto Mulyo Coffee	Jalan Tuban Gresik 16, Lamongan	-6.87716	112.41479	8	c
+Warung Makan Sanul	Jl. Raya Daendles, RT.01/RW.01, Lamongan	-6.87580	112.40535	8	f
+Warung makan Ehem	Jl. Raya Daendles No.16, Lamongan	-6.87782	112.41725	8	f
+Mts sunan drajat	banjaranyar paciran lamongan	-6.86578	112.41740	8	
+Toko Modern Sentul	Jl. Deandels Sidokelar, Lamongan	-6.87706	112.41428	8	
+Balai Desa Kemantren	Jalan Raya Daendels, Lamongan	-6.87573	112.40440	7	
+Kemantren Wetan	Lamongan	-6.87439	112.40666	7	f
+Kemantren Wetan	Lamongan	-6.87429	112.40464	7	f
+PT Jayabrix Indonesia	Jl. Raya Daendles depan pabrik Jayabrix No.65, Lamongan	-6.87602	112.40558	7	
+Makam Syeh Maulana Isqak	Kemantren, Lamongan	-6.86996	112.40470	7	
+Resto Cafe "Izzi" Lamongan	Lamongan	-6.87634	112.41104	7	c
+Lamongan Shore Base	shore base, Lamongan	-6.86578	112.41740	7	
+Masjid Sunan Drajat	Lamongan	-6.87221	112.40237	7	m
+Sundra Wisata	Banjarwati Paciran Lamongan	-6.86578	112.41740	7	
+Monumen Watu Tumpang Syeikh Maulana Ishaq	Jalan Raya Daendels, Lamongan	-6.87720	112.41412	7	
+Pantai Mantren	Kemantren, Lamongan	-6.87072	112.40280	7	
+Makam Maulana Ishaq Lamongan	Lamongan	-6.87161	112.40215	6	
+PP Maulana Ishaq Kemantren Lamongan	Lamongan	-6.87157	112.40230	6	
+Universitas Gresik	Menganti, Lamongan	-6.86912	112.41216	6	
+Masjid Kemantren	Kemantren, Lamongan	-6.87257	112.40376	6	m
+Masjid Al Abror	Masjid Al-Abror Kemantren Paciran, Lamongan	-6.87248	112.40228	6	m
+Warkop Kartam Karang Taruna Mantren	Karangtaruna Mantren, Lamongan	-6.87261	112.40160	6	c
+CV. DEWI	Lamongan	-6.87690	112.40809	6	
+Rocket chicken paciran2	jln.deandles paciran depan masjid at-taqwa, Lamongan	-6.86578	112.41740	5	f
+KB Tarbiyatus Shibyan	Paciran, Lamongan	-6.87519	112.40262	5	
+Sunan Drajat Toserba	Jl. Raden Qosim Banjaranyar Paciran, Lamongan	-6.86578	112.41740	5	
+MI Tarbiyatus Shibyan	Jln. Syekh Maulana Ishak Desa Kemantren Kec Paciran kabupate	-6.87490	112.40352	5	
+Cemara Cafe	Desa Kemantren, Kecamatan Paciran, Kabupaten Lamongan, Jawa 	-6.86578	112.41740	5	c
+Kedai Risma Roti Canai	Lamongan	-6.87276	112.40376	4	f
+Al-Kautsar Mosque	Lamongan	-6.86577	112.41669	4	m
+Rumah Makan Ony	Jl. Raya Gresik No.Desa, RT.01 RW02, Lamongan	-6.87594	112.40685	3	f
+Warkop Zuhron	Lamongan	-6.87601	112.40073	3	c
+Official El Tsani Group	Makam Syeh Maulana Ishaq, Jl. Poros, Lamongan	-6.87231	112.40458	3	

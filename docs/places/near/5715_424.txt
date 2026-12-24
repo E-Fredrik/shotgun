@@ -1,0 +1,43 @@
+Kedai Tahu Petis	Jalan Raya, Banyuwangi	-8.49312	114.31042	9	c
+Puskesmas Sumberberas	Jl. Raya Sumberberas, Banyuwangi	-8.48413	114.31461	9	
+Mts Negeri Sumberberas Muncar	Jalan Raya Sumberayu, Banyuwangi	-8.48334	114.31422	9	
+Bengkel px jok	Sidomulyo, Sumbergayam, Kragan, Banyuwangi	-8.48338	114.30882	9	
+Warung Barokah Pak Slamet	Jl. Bung Karno, Banyuwangi	-8.49705	114.30933	8	f
+JOVE coffee and lounge	Unnamed Road, Banyuwangi	-8.49137	114.31355	8	c
+Toko Kitab Al Faqih	Dusun Sidomulyo Sumberberas Muncar, Banyuwangi	-8.48233	114.31448	8	
+GSI Mawar Saron	Jl. Bung Karno, Banyuwangi	-8.49540	114.30930	8	m
+Lio Cellular	Jl. KH Abdul Mannan, Banyuwangi	-8.48425	114.31879	8	
+Optik B Riski Muncar	Jalan Raya, Dusun Sidomulyo, Sumberberas, Kecamatan Muncar, 	-8.48452	114.31437	8	
+Batu Bata Merah wringinpitu	dusun mbayatrejo, Banyuwangi	-8.48492	114.30314	8	
+Kamaliyagroup	Jalan Raya Sidomulyo nomor 229, Sumberberas, Muncar, Banyuwangi	-8.48452	114.31437	8	
+Aisiblue Collection	Jl. Raya Sumberberas No.345, Banyuwangi	-8.48218	114.31458	8	
+Dapoer Hint	Damtelu, Banyuwangi	-8.49311	114.31421	8	f
+Masterpiece Warehouse	Jl. Raya Tegaldlimo, Dam 3, Desa Kedung Gebang, Kec. Tegaldl, Banyuwangi	-8.49332	114.31319	7	
+Yuyut Coffe	sidomulyo sumberberas, Banyuwangi	-8.48452	114.31437	7	c
+cosmoo coffee	Kedunggebang, Tegaldlimo, Banyuwangi	-8.48727	114.31380	7	c
+Zi'a Milk Shake	Wringinputih Selatan SMK N Darul Ulum, Muncar, Banyuwangi	-8.48401	114.31419	7	
+Bakso Miroso Pak Sukadi	UGD puskesmas patok 11, Banyuwangi	-8.48438	114.31435	7	f
+Princom	Jl. A YANI, Banyuwangi	-8.49762	114.31574	6	
+mona salon	jln raya sumberayu mona susy salon, Banyuwangi	-8.48116	114.31454	6	
+Poolgames	Jl. Jaya Wijaya, Banyuwangi	-8.48011	114.31556	6	
+Bakso Sopo Nyono	Banyuwangi	-8.48589	114.31434	6	f
+Aquarium Helm Sumberayu	Jl Sumberayu Muncar Banyuwangi	-8.48335	114.31432	5	
+Central Pancing dan Studio Photo	Jalan Ahmad Yani 4, Banyuwangi	-8.48299	114.31460	5	
+LKP Kampung Mandarin Muncar Banyuwangi	Nusa Indah, Banyuwangi	-8.48427	114.31405	5	
+Takur Jaya Plafon Banyuwangi	Jl. Tahuan RT. 030/RW. 004, Ds. Kedunggebang, Kec. Tegaldlim, Banyuwangi	-8.49728	114.30927	5	
+DNA Creative	Jalan Ahmad Yani 235, Banyuwangi	-8.48067	114.31481	5	
+J&T cargo banyuwangi	Banyuwangi	-8.48433	114.31290	5	
+ROCK LAND	Jl. Ahmad Yani - Kedunggebang - Tegaldlimo, Banyuwangi	-8.49784	114.31434	5	
+maju jaya sumberayu	Jalan Ahmad Yani 4, Banyuwangi	-8.48426	114.31368	5	
+maju jaya sumberayu	Jalan Ahmad Yani 4, Banyuwangi	-8.48109	114.31451	5	
+Mie Ayam Solo Manunggal Roso Mas Bintang	Jl. Raya Sumberberas No.286, Banyuwangi	-8.48121	114.31464	5	f
+Bakulan Ayam	Jalan Raya, Banyuwangi	-8.49504	114.30929	4	
+Kafein Coffee Seeds	Jl. Raya, Banyuwangi	-8.49677	114.30923	4	c
+Sidomulyo	RW No.05, Banyuwangi	-8.48284	114.31120	4	
+Depot Sate Patok	Jl. Raya Sumberberas, Banyuwangi	-8.48599	114.31421	4	f
+PT. Singgasana Unagi Indonesia	Jl. Diponegoro, Banyuwangi	-8.48132	114.30424	4	
+UD Moroseneng Bata Merah	Jl. Kedung Gebang, Banyuwangi	-8.48591	114.30910	4	
+Bakso Icuk	Banyuwangi	-8.49709	114.30931	4	f
+Mie Ayam Solo Maz Bintang Patok	Patok sebelas, Banyuwangi	-8.48361	114.31056	4	f
+PKBM Srikandi	Jl. Raya Tegaldlimo, Banyuwangi	-8.49491	114.30934	3	
+David Lensa	Jl. Raya Sumberberas, Banyuwangi	-8.48237	114.31458	3	

@@ -1,0 +1,17 @@
+Batu Flora	Jl. Raya Tulungrejo, Batu	-7.79788	112.52444	9	
+Pagupon Camp	Coban Talun, Batu	-7.79234	112.52113	9	
+Omah Bambu	Jalan Tjoreng A No.13, Batu	-7.79972	112.52390	9	
+Kios Apel Mbak Lukik	Unnamed Road, Batu	-7.78922	112.52302	8	f
+Villa Ebenheazer	Unnamed Road, Batu	-7.78497	112.53099	7	
+Galso Cafe Batu	Jl. Raya Arjuno, Batu	-7.79985	112.52773	7	f
+Kali Junggo	Kota Batu	-7.79880	112.53377	7	
+Pura Indra Jaya	Batu	-7.79922	112.52913	7	m
+Petik Apel Kebun 8 Kota Batu	Jl. Raya Sumber Brantas, Batu	-7.78176	112.52805	6	
+Omah Singgah Coban Talun	Coban Talun, Batu	-7.79612	112.53169	6	
+Bakso Urat Super	Jl. Raya Sumber Brantas, Batu	-7.78073	112.52839	6	f
+Arboretum Sumber Brantas	Taman Hutan Raya Raden Soeryo, Batu	-7.79060	112.52164	6	
+Resto Selecta	jl. Raya Selecta No 1 Desa Tulungrejo Kecamatan Bumiaji Kota	-7.79234	112.52113	5	f
+Pagupon Camp	Coban Talun, Batu	-7.79612	112.53169	5	
+GO wisata kota batu	65336, Batu, Indonesia	-7.79612	112.53169	5	
+Junggo,Batu	Batu	-7.79950	112.52277	5	
+Bakso 09 Mama Ndut	Jl. Raya Sumber Brantas No.21, Batu	-7.79790	112.52423	4	f

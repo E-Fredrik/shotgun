@@ -1,0 +1,29 @@
+Bank BRI UNIT Pulung	Jl. Dr. Soetomo No.05, Ponorogo	-7.87598	111.61716	8	a
+Puskesmas Pulung	Jl. Dr. Soetomo No.33, Ponorogo	-7.87545	111.61749	8	
+Swalayan Surya Pulung	Jl. Gajahmada No.40, Ponorogo	-7.87640	111.61702	8	f
+Aneka Sablon Ponorogo	Jl. Raya Pulung - Ponorogo No.16	-7.87534	111.60161	7	
+Karina Branded Store Ponorogo	Rt. 02 Rw. 03 Dukuh Bedagan (Senayu) Desa, Ponorogo	-7.87410	111.61968	6	
+Komplek Hutan Kayu Putih Pulung Po	Ponorogo	-7.87366	111.61687	6	
+Cakra edutoys	Jalan Raya Pulung 3, Ponorogo	-7.87571	111.60375	6	
+Cuci Salju KingCling Motor Mobil	Kerajan, Plunturan, Pulung, Ponorogo	-7.86682	111.61282	6	
+Masjid Al Qudus	Bedrug, RT. 1/1, Pulung, Ponorogo	-7.87695	111.61182	6	m
+Polsek Pulung	Perempatan Pulung, Ponorogo	-7.87641	111.61597	6	
+PG TKIT Al Hikmah Pulung	Pulung, Ponorogo	-7.87649	111.61325	5	
+Tomo Cakra Mandiri	Jl. Raya Pulung, Dukuh Krajan, RT.03/RW.02, Ponorogo	-7.87562	111.60365	5	
+Warung empal bu parini pulung	Dkh bedagan No.3/2, Ponorogo	-7.87551	111.61707	5	f
+Pasar Pulung	Komplek pasar pulung Pasar No.15B, Ponorogo	-7.87640	111.61757	5	
+Pendopo Kecamatan Pulung	jalan raya pulung ponorogo. barat pasar pulung	-7.87552	111.61727	5	
+SiBoss Express	Jl. Dr. Soetomo, Ponorogo	-7.87455	111.61660	5	
+warkop Bima	Jalan Raya, Ponorogo	-7.87740	111.61716	5	c
+Terminal Pulung	Ponorogo	-7.87664	111.61771	5	
+Makam Sekebo	Jalan Raya Pulung-Sugihan	-7.86043	111.61979	5	
+Alat Peraga Pendidikan	Jalan Raya Pulung - Ponorogo, Krajan RT. 03 RW. 02, Sidoharj	-7.87560	111.60364	5	
+SMA Negeri 1 Sooko	Jalan Raya Sooko - Pulung KM. 5, Ponorogo	-7.87628	111.61199	5	
+Warung Kopi Pak Ranto	Ponorogo	-7.87882	111.61653	5	f
+Toko Ratna pulung	Jln. Ponorogo- Pulung	-7.87753	111.61702	4	
+Rumah Sakit Pulung	Ponorogo	-7.87502	111.61739	4	
+Mie Ayam Bakso Griyo Dhahar	Ponorogo	-7.87858	111.61642	4	f
+Kedai Kopi Nusantara	Ponorogo	-7.86110	111.61996	4	c
+Sate ayam pak topo	RT./RW/RW.01/01, Ponorogo	-7.87613	111.61062	4	f
+Chicken Pok Pok	RT.02/RW.02, Ponorogo	-7.87629	111.61566	3	f
+Bayu Sehat Mandiri Pulung	Ponorogo	-7.86142	111.61563	3	

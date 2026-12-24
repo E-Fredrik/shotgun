@@ -1,0 +1,62 @@
+Warung Bakmi 3 Dara Mas Nyamuk	Jalan Ir Juanda, Surakarta	-7.56952	110.85128	9	f
+Unit Donor Darah PMI Kota Surabaya	Jalan Embong Ploso 15, Surabaya	-7.26811	112.74591	9	
+Dara Djingga	Jl. Semolowaru No.103, Surabaya	-7.30025	112.77656	9	c
+Ayam Goreng & Burung Dara Pahlawan	Jl. Pahlawan No.80, Surabaya	-7.24823	112.73840	9	f
+Bidang Pelayanan Darah PMI Jatim	Jl. Karang Menjangan No.22, Surabaya	-7.26649	112.76174	9	
+Unit Transfusi Darah PMI	Jalan Dr. Soebandi 293, Jember	-8.16193	113.71324	9	h
+Burung Dara Pecoro	Jl. Raya Lumajang - Jember	-8.20680	113.59049	9	f
+Kedai Tiga Dara	Jl. R.A. Kartini No.27, Jember	-8.17394	113.70080	8	f
+Praktek Jantung dan Pembuluh Darah Lombok 25	Jalan Lombok 25, Surabaya	-7.27823	112.74731	8	h
+Waroeng Kopie Darat	Jalan Babatan Unesa Lidah No. 12A, Surabaya	-7.30831	112.67417	8	c
+Toko Tiga Dara	Jl. Jend. Sudirman No.45, Pacitan	-8.19794	111.11589	8	
+Bakso 3 Dara	Jl. Panglima Sudirman No.5, Malang Kabupaten	-7.89363	112.59531	8	f
+Dara Bread and Drink	Jl. Bunga Camalia No.9, Malang Kota	-7.94620	112.62115	8	f
+Dara Elektronik	Jl. Sumodiharjo, Jember	-8.37120	113.47279	8	
+Dara Cafe dan PS	Jl. Panglima Sudirman No.63, RT.47/RW.13, Malang Kabupaten	-8.13550	112.71850	8	c
+Mi Burung Dara	Jalan Raya Sidoarjo Km 3, Desa Suko	-7.44317	112.68184	8	
+RM Ayam and Dara Goreng Kartini	Jalan Dr Cipto 176, Bojonegoro	-7.15668	111.88571	8	f
+Unit Transfusi Darah Cabang PMI	JL. Jend. Sudirman, No. 3, Blitar	-8.08529	112.31512	8	
+Dara Aulia Store	Jl. Bhayangkara, Banyuwangi	-8.56153	114.10923	8	
+Clinic Jantung dan Pembuluh Darah	Jalan Dokter Wahidin No.7, Bojonegoro	-7.15565	111.88311	7	
+Rumah Sakit Angkatan Darat	Jalan Kesatrian 17, Surabaya	-7.29419	112.72433	7	
+Warung Milenial Kopi Darat	Kayun no. 25, Surabaya	-7.27085	112.74597	7	c
+Kopi Darat Pusat	Jl.Agung Suprapto No 02, Kecamatan Magetan	-7.65625	111.33044	7	c
+Bus Donor Darah	Sidoarjo	-7.44910	112.70657	7	
+Klinik Jantung dan Pembuluh Darah KJP	Jalan Dokter Wahidin No.7, Bojonegoro	-7.15565	111.88311	7	
+Kafe Kopi Darat Jember	Jl. Wolter Monginsidi No.221, Langsepan, Kranjingan, Kec. Su	-8.20796	113.72498	7	c
+Rumah Sakit Angkatan Darat	Jalan Kesatrian 17, Surabaya	-7.29730	112.72246	7	h
+Kafe Kopi Darat Jember	Jalan Wolter Monginsidi 137, Jember	-8.21189	113.70850	7	c
+Jagung Bakar Darah Muda	Jalan Dr. Soetomo, Malang Kota	-7.97191	112.63625	7	f
+Unit Transfusi Darah PMI Kab. Malang	Jl. Panji Kepanjen, Malang Kabupaten	-8.13751	112.57233	7	
+Unit Transfusi Darah PMI Kabupaten Jombang	Jalan Wachid Hasyim 133, Jombang	-7.54735	112.23660	7	
+Lesehan Dua Dara	Jl. Pantai Pubuahan, Jembrana	-8.34309	114.53986	7	f
+Sanggar Senam Darabella	Surakarta	-7.55731	110.87147	7	
+Pesantren Raudlatud Darajat	Sukowat,Banjarwati,Kec.Paciran Kabupaten Lamongan Jawa Timur	-6.87522	112.39513	7	
+Tunggal Dara Indonesia	Jalan Raya Ngadirojo 2-4, Wonogiri	-7.83000	110.99751	7	
+Bascamp Pilot Jet Darat	Jl.Raya Gilang, Sidoarjo	-7.36266	112.67119	7	
+Bank Sampah DARA AISAH	Jl. Bolodewo, Banyuwangi	-8.31254	114.28426	6	
+CUMI DARAT	Jalan Jati Selatan 1 2, Sidoarjo	-7.44605	112.69437	6	
+Polsek Campur Darat	Jl. Kanigoro 1 Campur Darat, Tulungagung	-8.16497	111.85252	6	
+Dara Fitnes	Jl. MT. Haryono Gg. 3 No.27, Tulungagung	-8.07079	111.91313	6	
+Griya Purwosuman Darangan	Darangan, Purwosuman, Sragen	-7.45940	110.95396	6	
+Griya Purwosuman Darangan	Darangan, Purwosuman, Sragen	-7.43352	110.99606	6	
+JNT Campur Darat , Tulungagung	JL. RAYA BANDUNG, KEL. SURUHAN, KEC. SURUHAN KIDUL, TULUNGAG	-8.05577	111.91199	6	
+Nelayan Darat	Dam Sumber Songo jl. Ngrangkah Sepawon Bangunrejo Pranggang , Kediri	-7.85198	112.17126	6	
+Toko Dara Jaya	Utara Pasar Wringinanom, Ponorogo	-7.98681	111.48940	6	s
+Geprek bakar bunda dara	Jl. Warinoi I No.5-2, Malang Kota	-7.97034	112.64843	6	f
+Unit Transfusi Darah PMI Kabupaten Mojokerto	Jl. Raya Gayaman No.89, Mojokerto Kabupaten	-7.49616	112.46429	6	
+Daraka Advertising	Jalan Pahlawan 18, Lamongan	-7.12096	112.40222	6	
+Dara baby kids spa Tulungagung	jl. mundu RT 002 RW 002 ds.Kepuh kec. Boyolangu, Tulungagung	-8.09157	111.90787	5	
+Warkop Darat	Perumahan Jenggolo Permai A2,Jenu, Tuban	-6.83188	111.99796	5	
+Tiga Dara Fresh Fruit	Jalan Mawar Kuning 25, Batu	-7.84522	112.52566	5	f
+Salon Dara	Jl. Sambirobyong No.83, RT.1/RW.1, Ponorogo	-7.88028	111.47582	5	
+Telecenter Daragati Kota malang	Jalan Mayjen Sungkono 63, Malang	-7.99849	112.64568	5	c
+Unit Transfusi Darah PMI Cabang Lamongan	Jalan Kusuma Bangsa 39, Lamongan	-7.11468	112.41004	5	h
+Bengkel las baja cor mesin darat dan laut	Jalan Kalilom Lor Baru 1 41, Surabaya	-7.23584	112.77003	5	
+Kopi Dara Rembang	jln yos sudarso, Rembang	-6.70863	111.33862	5	c
+Kios burung dara	Aermata ibu buduran arosbaya, Bangkalan	-6.94797	112.85442	5	
+Pp. Sabilul Muttaqin Daramista	Sumenep	-7.02485	113.80117	5	
+Dara garden	Kediri	-7.92435	112.03355	5	
+Unit Donor Darah PMI Kabupaten Lumajang	UDD PMI, Jl. Imam Suja'i No.3, Lumajang	-8.13659	113.22508	5	
+Waroeng kopi darat surabaya	Jalan Simo Gunung Baru Jaya 120a, Surabaya	-7.27420	112.71349	5	
+Koki darat Nasgor dan lalapan	Jl. Tlogo Suryo No.10, Malang	-7.93694	112.60016	5	f

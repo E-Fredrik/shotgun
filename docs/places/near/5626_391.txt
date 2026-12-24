@@ -1,0 +1,154 @@
+Spencer Green Hotel	Jl. Raya Punten No.86, Batu	-7.83330	112.52888	9	
+Hotel Victory	Jl. Raya Junggo No.107, Batu	-7.82218	112.52985	9	
+Kopi Van Hoven	Jl. Pangeran Diponegoro, Batu	-7.82647	112.52962	9	c
+Hotel Selecta	Jl. Raya Selecta No.1, Batu	-7.82254	112.52709	9	
+De View Hotel Batu	Jalan Raya Selecta 157, Batu	-7.83011	112.52880	9	
+Villa Mulyono	Jalan Purwosenjoto RT04 RW03 Bumiaji, Batu	-7.83360	112.53678	9	
+Kripik Putri Alin Jaya	Jl. Semeru, Batu	-7.83434	112.52298	9	
+Junior High School State 4 of Batu City	Jl. Pangeran Diponegoro No.18, Batu	-7.82305	112.53123	9	
+Masjid Quba RS Puntén	Jl Kenanga, Batu	-7.83915	112.53088	9	h
+SMK Wiyata Husada	Jl. Kenanga No.300, Batu	-7.83900	112.53071	9	
+Pondok Kopi Sambel teri	Jl. Pangeran Diponegoro No.18, RT.03/RW.03, Batu	-7.82255	112.53233	9	f
+TK Mardisiwi	Jl. Kayun No.01, Batu	-7.83886	112.52706	9	
+Masjid Jami' Darul Muttaqin	Jl. Raya Selecta, Batu	-7.82469	112.52952	9	m
+Mustika Sari Hotel	Jl. Budiono Desa No.2, Batu	-7.83764	112.52793	9	
+Kantor Kecamatan Bumiaji	Jl. Raya Punten No.17, Batu	-7.83883	112.52794	9	
+Kedai Laron	Jl. Raya Punten No.6, Batu	-7.83938	112.52772	9	c
+Madu Bintang	Jl. Pangeran Diponegoro No.16a, Batu	-7.82595	112.52963	9	
+Imajimu Cafe & Greenhouse	Jl. Imam Sujono, Batu	-7.83762	112.53577	9	c
+Cleopatra Management	Jl. Budiono No.22, Batu	-7.83730	112.52660	9	
+De Potrek Coffee Batu	Jl. Pangeran Diponegoro No.19X, Batu	-7.82080	112.52975	9	c
+Omah Bambu Batu	Batu	-7.82313	112.53133	9	
+Parama Guest House	Jalan Gelatik 18, Batu	-7.82967	112.52406	9	
+Concrete Batu	Jl. Semeru, Batu	-7.83374	112.52180	9	c
+SMA Negeri 3 Batu	Jl. Joko Bundu No.1, Batu	-7.83464	112.53000	9	
+Masjid Al-Furqon	Jl. Pangeran Diponegoro No.26, Batu	-7.82620	112.52959	8	m
+Purnama Hotel	Jalan Raya Punten, Batu	-7.83623	112.52869	8	
+Mie Soden	Jl. Raya Selecta, Batu	-7.82291	112.52695	8	f
+Salon Wanda	Jalan Singorejo Nomor 1 C, Batu	-7.83359	112.53042	8	
+Wisata Petik Apel "Mitra Apel" Batu	Jalan Raya Sidomulyo, Batu, Kota Batu, Jawa Timur 65317	-7.83321	112.52873	8	
+Villa Cemara Kota Batu	Jl Sumbergondo - Bumiaji, Batu	-7.82003	112.53018	8	
+Pro Florist Batu	Jl. Purwosenjoto, Batu	-7.83907	112.53428	8	
+UD. Rizky Jaya	Jl. Raya Punten No.154, Batu	-7.83578	112.52867	8	
+Kelompok Tani Makmur Abadi	Jalan Tulungrejo 18, Batu	-7.82506	112.52991	8	
+Kedai Ice Boba Mampir Ngombe	Jl. Melati No.05, RT.003/RW.003, Batu	-7.83585	112.52828	8	f
+Gelora Garden	Jalan Imam Sujono 30, Batu	-7.83814	112.53339	8	
+Kedai Bapra	Jl. Anjasmoro, Batu	-7.82376	112.52291	8	c
+Warung Watu Gedhek	Jl. Raya Selecta, Batu	-7.82007	112.52367	8	f
+Sentra Industri Apel dan Keripik Buah	Jalan Raya, Batu	-7.82264	112.53021	8	
+OYO 90138 Dear Darlin Villa - Family Stay	Jl. Purwosenjoto, Bulukerto, Kec. Bumiaji, Batu	-7.83755	112.52991	8	
+Western Union	Jl Raya Punten No 17, Malang	-7.83810	112.52830	8	
+Warung Ijo	Jl. Raya Punten No.89, Batu	-7.83982	112.52799	8	f
+MNM omah topi	Jl. Budiono No.14, Batu	-7.83744	112.52700	8	
+Bunga Taman Batu	Jalan Imam Sujono 6, Batu	-7.83528	112.53437	8	
+Produsen Keripik Buah	Jalan Semeru 28, Batu	-7.83318	112.52226	8	
+Warung Kalinung	Jl. Anjasmoro No.6, RT.001/RW.007, Batu	-7.83163	112.52471	8	f
+Toko Warna Warni	Jl. Raya Punten No.26, Batu	-7.83799	112.52834	8	
+Wijaya Hotel	Jl.Raya punten 128, Batu	-7.83071	112.52982	7	
+Tempat Wisata di Batu Malang Jawa Timur	Jalan Raya Punten 17, Batu	-7.82570	112.52959	7	
+Balai Desa Punten	Jalan Raya Punten, Batu	-7.83793	112.52834	7	
+Adjie djaya mini market	Jalan Martorejo 2, Batu	-7.83718	112.52821	7	f
+Griyo Kajeng by Krajan	Jalan Rusman 16A, Batu	-7.83607	112.52690	7	
+Alakapuri Villa	Jl. Gadung Melati Sawahan V No.10, Batu	-7.83819	112.52528	7	
+Polsek Bumiaji kota Batu	Kantor Kecamatan Bumiaji, Jalan Raya Punten 17, Batu	-7.83924	112.52769	7	
+Cafe D'Lumpang	Jl. Anjasmoro, Batu	-7.82904	112.52395	7	c
+Villa Valencia Batu Malang	Jalan Raya Selecta, Punten, Batu	-7.84000	112.52841	7	
+De Royal Villa Batu	Jl. Imam Sujono, Bulukerto, Kec. Bumiaji, Batu (city) 65334	-7.83814	112.53339	7	
+Cafe Rumagunung	CAFE RUMAGUNUNG Gg. Tarman 20 RT 5 RW 1, Sumbergondo, Kecamatan Bumiaji	-7.83037	112.53317	7	c
+Stmj Nawasena_58	jalan Raya Punten 63, Kecamatan Bumiaji	-7.83551	112.52872	7	c
+Ipienk Hills	Jalan Raya Punten 6, Batu	-7.83560	112.52868	7	
+Kalinung	Jalan Anjasmoro 6, Batu	-7.83165	112.52471	7	f
+globe batu pet	jl. H.Ismail no 23 gintung. Rt04/04 Bulukerto Bumiaji, Batu	-7.83737	112.53160	7	f
+SMK Wiyata Husada	Jalan Purwosenjoto 14, Batu	-7.83752	112.52982	7	
+VINS Dental Clinic	Jalan Raya Punten 38, Batu	-7.83694	112.52856	7	h
+Kali Brantas	Batu	-7.82310	112.52338	7	
+Wisata Petik Jeruk	Jalan Semeru 28, Batu	-7.82967	112.52406	7	
+Wisata Coban Talun Batu Malang	Dusun Wonorejo, Desa Tulungrejo, Kec. Bumiaji, Batu	-7.82228	112.53226	7	
+Gunung Sari Pager Gunung	Batu	-7.83638	112.52192	7	
+Hotel Santoso	Tulungrejo, Batu Selecta, Malang, Batu, Indonesia	-7.82191	112.52899	7	
+Gunung Sari Pager Gunung	Batu	-7.83849	112.52618	7	
+Ds Kekep Taman Wisata Selecta - Batu	Batu	-7.82087	112.52236	7	
+Lampion Garden Djonet	Batu	-7.83595	112.52110	7	c
+Bliss Rumah Yoga Batu	Dsn Cangar Bulukerto, Batu	-7.83528	112.53437	7	
+Desa Punten Bumi Aji Batu Malang	Batu	-7.83663	112.52750	7	f
+Wisata batu	jl melati punten bbatu Malang	-7.83413	112.52521	7	
+Gorden Batu	Jl. Pangeran Diponegoro No.01, RT.02/RW.01, Batu	-7.82499	112.52995	6	
+Villa puncak permata batu	No. 15, Batu	-7.83920	112.53973	6	
+_NANANG AGRO APEL_ CV.BATU AGRO APEL Wisata Petik Apel & Edukasi	Batu	-7.83501	112.52862	6	
+MG Plants	Jl. Purwosenjoto, Batu	-7.83788	112.53099	6	
+Kedai Kungkuk	Kungkuk Punten Bumiaji, Batu	-7.82964	112.52409	6	
+Villa Indah Batu	Jalan Minsuarso II Punten, Batu	-7.82964	112.52409	6	
+banyuning 2	Batu	-7.83337	112.52602	6	
+Arjuno Penginapan	Jalan Raya Punten 90-92, Batu	-7.83287	112.52879	6	
+Kali Kungkuk	Batu	-7.82488	112.52287	6	
+Petani bunga	Jalan Imam Sujono 2, Batu	-7.83814	112.53339	6	
+Muncul Jaya Abadi	jl.h.ismail no.14b rt.03 rw.04 gintung, Batu	-7.83713	112.53053	6	
+Kali Payan	Batu	-7.82344	112.52302	6	
+Twinpine Villa	Unnamed Road, Batu	-7.83147	112.53860	6	
+Concrete Batu	Jl. Semeru, Dusun Kungkuk, Desa Punten, Batu	-7.83776	112.52692	6	c
+KEBUN TANI	Bumiaji, Batu, Malang	-7.82652	112.52956	6	f
+Mie Ayam Gondang	Jl. Raya Tulungrejo No.18, RT.01/RW.01, Batu	-7.82552	112.52976	6	f
+SD Negeri 01 Punten	Jalan Raya Punten 24, Batu	-7.83817	112.52834	6	
+Toko Bunga Hias terlaris	Jalan Welirang 5, Batu	-7.82967	112.52406	6	
+Wisata Sapi Perah dan Bening Efo	Jalan Melati 55a, Batu	-7.83518	112.52636	6	
+villa najwa	Unnamed Road, Batu	-7.83239	112.53810	6	
+Kampung Wisata Kungkuk	Jl. Semeru, Batu	-7.83353	112.52249	6	
+Jasa cutting plat besi & akrilik malang batu	Jalan Raya Sumbergondo, Batu	-7.83358	112.52998	6	
+Griya Babaran	Jl. Raya Punten, Batu	-7.82398	112.52979	6	h
+Batu Argo Apel	Jalan Raya Punten, Batu	-7.83899	112.52802	6	
+Aula Hotel Selecta 2	Batu	-7.82254	112.52723	5	
+Agrowisata Petik Apel	Jalan Raya Punten, Batu	-7.82508	112.52985	5	
+KEBUN TANI	Bumiaji, Batu, Malang	-7.83684	112.52837	5	f
+Agen Rejeki Berkah	Jalan Raya Punten 26, Batu	-7.83823	112.52558	5	
+Takmir Masjid Al-Ikhlas Prambatan	Batu	-7.83776	112.52261	5	m
+Global Desain	Jalan Raya Punten 124, Batu	-7.82756	112.52991	5	
+Warung Lalapan Bu Sri	Jl. Budiono No.18, Batu	-7.83758	112.52712	5	f
+Bengkel Las Mbah Pri	Jl. Imam Sujono No.4, RT.05/RW.04, Batu	-7.83871	112.53266	5	
+ATV Batu,Desa Punten	jl.raya punten,Kec.Batu,Jawa Timur 65337	-7.82963	112.52409	5	
+Villa Bali Selecta	Jl. Raya Selecta No.1-15, Batu	-7.82292	112.52650	5	
+Oleh Oleh Bibinputro Raya Selecta	Gg. VI, Batu	-7.82605	112.52973	5	
+Garuda Losmen	Jalan Rusman 7, Batu	-7.83617	112.52784	5	
+Krabbs Studio	Jl. Melati No.33, Batu	-7.83501	112.52605	5	
+SDN Sumbergondo 01	Jl. Raya Sumbergondo No.02, Batu	-7.83219	112.53034	5	
+Properti Malang Batu P.M.B	Jalan Raya Sumbergondo Kota Batu	-7.82240	112.53931	5	
+Francilia wedding	Jalan Singorejo Nomor 1 C, Batu	-7.83371	112.53041	5	
+ATM BNI	Jalan Raya Selecta, Tulungrejo, Kecamatan Batu	-7.83922	112.52796	5	a
+Cwie Mie Batu	Jl. Semeru Kungkuk No.1, RT.02/RW.06, Batu	-7.83417	112.52471	5	
+TK Mardi Putra 1	Batu	-7.82211	112.53079	5	
+Kolam Renang Selecta	Taman Rekreasi Selecta, Batu	-7.83281	112.52838	5	
+Akar lebat	Jalan Raya Sumbergondo 1, Batu	-7.83335	112.53043	5	
+Wisata Perah Susu Sapi	Jalan Semeru 28, Batu	-7.83330	112.52233	5	
+Wijaya Inn Hotel	Jalan Raya Selecta, Batu	-7.82408	112.52812	5	
+Omah Susu	Jalan Melati 58a, Batu	-7.83384	112.52538	5	
+Dian Coffee Arjuno	Jl. Imam Sujono, RT.2/RW.3, Batu	-7.83784	112.53467	5	c
+Parama Guest House	Jalan Gelatik, Batu	-7.83186	112.52836	4	
+Cafe Botanical	Jl. Raya Sumbergondo, Batu	-7.82804	112.53225	4	c
+Budidaya Jamur Iwan	Jl. Raya Sumbergondo, Batu	-7.82972	112.53190	4	f
+SDN Punten 02	Batu	-7.83119	112.52459	4	
+Warung Sate Pak Darum	Jl. Raya Punten, RT.1 RW4, Batu	-7.83364	112.52863	4	f
+Omah Chery	Batu	-7.83747	112.52955	4	
+Villa Melinda Home Stay	Jl. Pangeran Diponegoro No.184, Batu	-7.82148	112.53032	4	
+Yeni Salon	Jalan H. Ismail No.18, Batu	-7.83699	112.53087	4	
+Abdur Rochman Batu	Jalan Raya Punten, Batu	-7.83459	112.52911	4	
+Omarangin Cafe	Jl. Raya Punten No.62, Batu	-7.83522	112.52888	4	c
+Kanah omah backpackers	Batu	-7.83525	112.53071	4	
+Wisata Petik Jeruk Alin Jaya	Jl. Semeru No.32, RW.Dusun Kungkuk, Batu	-7.83326	112.52169	4	
+Breakflo Plants	Jl. Imam Sujono No.27B, RW.03, Batu	-7.83816	112.53619	4	
+Penginapan Embun Pagi	Jl. Raya Punten, Batu	-7.83945	112.52836	4	
+Pendopo Kasepuhan	Jl. Imam Sujono, Batu	-7.83749	112.53503	4	
+Cigoz Studio Music	Jl. Budiono No.13, Batu	-7.83753	112.52698	4	
+Ansa Flover	Jalan Wongso 7, Batu	-7.83636	112.52278	4	
+Berkah Tani Florist	Batu	-7.83825	112.53619	4	
+Jaya Losmen	Jalan Salam 6, Batu	-7.83638	112.53003	4	
+DMC Servis	Jalan jagal abilowo no 02 buludendeng, RT.02/RW.03, Batu	-7.83919	112.53548	3	
+Villa Embun Pagi Morndew - Villa	Batu	-7.83938	112.52822	3	
+Kios Tanaman Hias Selecta	Batu	-7.82045	112.52655	3	
+Luisha Cake And Bakery	Jalan Jagal Abilowo Gang VII C Nomor 10 Bumiaji, Batu	-7.83568	112.53434	3	f
+Kandang Kelinci Bagas	Jl. Melati No.56, Batu	-7.83338	112.52572	3	
+Rizkia florist	Jl. Imam Sujono, RT.6/RW.3, Batu	-7.83747	112.53689	3	
+Vila Cemara - Sumbergondo, Bumiaji	Jl. Raya Sumbergondo No.39d, Batu	-7.82455	112.53347	3	
+Kedai STMJ	Jl. Pangeran Diponegoro No.26, Batu	-7.82540	112.52964	3	c
+DNS Cat House	Jl. Tanjung, RT.02/RW.04, Batu	-7.83616	112.53038	3	
+Hijau_bibitku	Jl. Anjasmoro Gg. I No.4a, Batu	-7.83095	112.52446	3	
+Wisata Petik Apel KTMA	Jl. Raya Tulungrejo No.24, Batu	-7.82500	112.52981	3	
+Shall Audio Work	Jl. Kawi, Batu	-7.83473	112.52641	3	

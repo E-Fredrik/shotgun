@@ -1,0 +1,29 @@
+Pasar Ploso	Unnamed Rd Jl. Ps. Ploso, Blitar	-8.14434	112.33015	9	f
+MIS KASIM	Kasim Ploso Kec. Selopuro, Blitar	-8.15029	112.32371	9	
+Pondok Pesantren Roudhotul Muhtadin	Jl. Hasan Ahmad, Blitar	-8.14332	112.33635	9	
+Pasar Mini	Jl. Hasan Ahmad, Blitar	-8.14489	112.33012	9	f
+Warung Sate 02 Pak Gunawan	Jl. Hasan Ahmad Gg. 2, Blitar	-8.14292	112.33412	9	f
+PP AL-Falah Siraman Kesamben Blitar	Gg. Santri Siraman, Blitar	-8.14212	112.33896	9	
+Rahayu Laundry	Jl. Siraman Kidul Kedung, Blitar Kabupaten	-8.14594	112.33616	9	
+Masjid Besar Darussalam	Jl. Hasan Ahmad, Blitar	-8.14311	112.33626	9	m
+MsGlow Kesamben	Jl.raya kesamben (depan kecamatan kesamben), Blitar	-8.14270	112.33356	9	
+Bakso Beranak Siraman	Jl. Hasan Ahmad, RT.03/RW.01, Blitar	-8.14197	112.33467	8	s
+Sanggar Toys	Jl. Hasan Ahmad, RT.04/RW.03, Blitar	-8.14454	112.33456	8	
+Kedai sate AMANAH	Jl. Hasan Ahmad Gg. 2, Blitar	-8.14379	112.33702	8	f
+Warkop Mbulak Mbak Temon	Jl. Raya Selopuro, Blitar	-8.14263	112.32027	8	c
+Kantor Desa Siraman	Jalan Siraman, Blitar	-8.14375	112.33649	8	
+Banua durian	perumahan griya permata blok c8 pakel bangle kanigoro, Blitar	-8.15029	112.32371	7	f
+Warung Sambel Belut Mak Rumi	Brongkos, RT.003/RW.004, Blitar	-8.14627	112.33351	7	f
+Pondok CDT	Blitar	-8.14460	112.33145	7	
+MTs Hasanudin	Jalan Ahmad Yani 19, Blitar Kabupaten	-8.14307	112.33656	6	
+Kali Tiko	Blitar	-8.15608	112.32954	6	
+Masjid Baitul Makmur	Blitar	-8.14227	112.33024	6	m
+Alfamart	Jl. Raya Siraman, RT./Rw/RW.:02/03, Blitar	-8.14389	112.33450	6	s
+Kantor Desa Ploso	Blitar	-8.14373	112.32567	6	
+Warung makan Bu Lim	Desa Siraman Rt.04 Rw.07 Kesamben, Blitar	-8.14502	112.33347	5	f
+Warung Lesehan Bebek & Belut Aminin	Blitar	-8.14533	112.33418	5	f
+Rejeki Koi	Jl. Hasan Ahmad, RT.04/RW.3, Blitar	-8.14511	112.33112	5	f
+Kripik Belut Barokah	Blitar	-8.14389	112.33159	4	f
+RA Al Hidayah Siraman	Blitar	-8.14342	112.33616	4	
+Salon Valentine	siraman, kesamben, Blitar	-8.14534	112.33407	3	
+Warung Mbak Rizka	Jalan Desa, RT.4/RW.3, Blitar	-8.14557	112.33383	3	f

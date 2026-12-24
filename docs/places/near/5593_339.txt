@@ -1,0 +1,8 @@
+SPBU Pertamina Tambakboyo	Jl. Raya Socorejo, Glondonggede	-6.79765	111.87711	9	g
+PT Sinar Surya Alam	Jalan Raya Ketapang Indah, Tuban	-6.79948	111.87044	7	
+Masjid Al Huda	Jalan Raya Sokorejo, Tambakboyo	-6.79665	111.87983	6	m
+PT. KML Tuban Plant	Tuban	-6.79899	111.86852	5	
+Sepanjang Pantai Kota Tuban	Jalan Semarang - Jalan R.E Martadinata	-6.79390	111.87726	5	
+Warung Kopi Endang	Jl. Kragan - Rembang - Surabaya, Tuban	-6.79971	111.86462	5	c
+Minang Agung Depot	Jalan Raya Socorejo, Jenu, Tanjung Awar-Awar	-6.79807	111.87711	4	f
+Zuhri taylor	Tuban	-6.79987	111.86505	3	

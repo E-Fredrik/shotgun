@@ -1,0 +1,6 @@
+satulagi.rbg	Jalan Jenderal Sudirman 154, Rembang	-6.70564	111.35972	9	c
+satulagi.rbg	Jalan Jenderal Sudirman 154, Rembang	-6.70671	111.36485	9	c
+Markas Wayang Rbg	Pasucen RT. 006/001 Kec. Gunem, Rembang	-6.85126	111.48268	9	
+Markas Breeding Diedhant Bird Farm RBG	Jalan Gunem 1, Rembang	-6.85125	111.48267	8	
+RBG Farm Indo	Jalan Pattimura 17, Lumajang	-8.12480	113.22542	7	f
+RBG_cell	Jalan Dewi Sartika 1, Sragen	-7.44629	111.02682	7	

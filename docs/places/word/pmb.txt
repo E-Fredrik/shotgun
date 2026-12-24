@@ -1,0 +1,32 @@
+PMB Universitas Muhammadiyah Sidoarjo	Jalan Raya Candi 666, Sidoarjo	-7.46713	112.71677	9	
+PMB UHW Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.31486	112.79169	9	
+PMB UHW Perbanas	Jalan Wonorejo Permai Utara V 16, Surabaya	-7.29942	112.76454	9	
+PMB Unmuh Jember	Jalan Karimata 49, Jember	-8.17597	113.71748	8	
+Pmb.StikesMaharani	Jalan Simpang Candi Panggung 133, Malang	-7.93572	112.61543	8	
+Warkop PMB	Jl. Raya Manyar No.121, Gresik	-7.12340	112.60264	8	c
+UPT PMB Universitas Muhammadiyah Malang	Jalan tlogomas, Malang Kabupaten	-7.92089	112.59769	8	
+PMB UNZAH Genggong	Jalan P B Sudirman 364, Probolinggo Kabupaten	-7.76021	113.40852	8	
+PMB Institut Kariman Wirayudha	Beraji Gapura, Sumenep	-6.99997	113.90688	8	
+PMB UMG	Jl. Sumatera No.101, Gresik	-7.16113	112.61578	8	
+PMB Univ Muhammadiyah Ponorogo	Jalan Budi Utomo 10, Ponorogo	-7.86474	111.49508	8	
+PMB UISI	Kompleks PT Semen Indonesia (Persero) Tbk. Jl Veteran, Gresik	-7.18082	112.64802	8	
+PMB STAI IU Gresik	Jalan Raya Pasar Dukun 21a, Gresik	-7.00279	112.50822	7	
+Pmb Bidan Ninik Maghfiroh Amd. Keb	Jl. Mawar Desa Sedayulawas Kec. Brondong Kab. Lamongan	-6.87795	112.27307	7	
+Pmb Lia Handayani S Tr.keb	Jalan Raya Patuk Sari No 19 Desa Plaosan, Kecamatan Wonosari	-8.09631	112.52779	7	
+PMB Universitas Sunan Gresik	Jalan Jaksa Agung Suprapto 8, Gresik	-7.16191	112.65443	7	
+PMB Wartini	Jl. Kyai Abdul Karim No.48, Surabaya	-7.33893	112.77123	7	h
+PMB Bidan Muyati Str.keb	Jl.raya mojoarum Ds.bendungan kec.gondang, Tulungagung	-8.07151	111.84499	7	
+PMB Universitas YPPI Rembang	Jl. Raya Rembang–Pamotan KM 04 Rembang, Jawa Tengah	-6.76375	111.48744	7	
+PMB ISTTS	Jl. Ngagel Jaya Tengah No.73 - 77, Surabaya	-7.29142	112.75885	7	
+PMB Fakultas Teknik Univ. Widyagama	Jalan Taman Borobudur 3, Malang	-7.93958	112.63580	6	
+PMB Polisma	Jalan Mt Haryono 182, Malang	-7.94266	112.60957	6	
+PMB Polisma	Jalan Mt Haryono 182, Malang	-7.93827	112.60741	6	
+PMB UHW Perbanas	Jalan Raya Medayu Utara 14, Surabaya	-7.31802	112.80206	6	
+Meubel/pmborong pintu jendela dll	Selotambak kraton pasuruan	-7.64918	112.85264	5	
+PMB IKIP PGRI Bojonegoro	Bojonegoro	-7.16950	111.87581	5	
+PMB Ngudi Saras	Jl. Nusama No.1, Karanganyar	-7.55504	110.87649	5	h
+PMB UHW Perbanas	Jalan Wonorejo I 16, Surabaya	-7.26470	112.74300	5	
+pmb_unusida	Jalan Raya Lingkar Timur 1, Sidoarjo	-7.46695	112.73389	5	
+pmb_unusida	Jalan Raya Lingkar Timur 1, Sidoarjo	-7.45724	112.73695	5	
+PMB Syafaat Gresik	Jalan Raya Kedungsumber, Kedungsumber Timur RT.2/RW.3, Desa , Gresik	-7.27025	112.42349	5	h
+PMB Marsini S, ST	Indonesia, RT.04/RW.3, Magetan	-7.67382	111.33988	5	

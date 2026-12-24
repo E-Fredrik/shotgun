@@ -1,0 +1,26 @@
+SMAN 1 Jatirogo	Jalan Raya No.20, Tuban	-6.86944	111.65502	9	
+SMP Islam Ar Rohmah	Tuban	-6.87122	111.65407	9	
+Ukir Sari Prima Poultry Shop	Jl. Brawijaya No.100, Tuban	-6.87950	111.65148	9	
+SMK Negeri 1 Jatirogo	Jalan Raya Bader Kec. Jatirogo	-6.86085	111.65715	8	
+Warung Pecel Fatwa	Jl. Raya Bulu, Tuban	-6.87639	111.65321	8	f
+Mie Ayam Coek	Paseyan, Jl. Paseyan No.02, RW.07, Tuban	-6.87683	111.64390	8	f
+Warkop Mbak Vivi	Jl. Raya Bulu No.117, Tuban	-6.87727	111.65281	8	c
+Goto Mart	Jl. Ronggolawe, Tuban	-6.87734	111.65362	8	
+Abyplafonpvc	jatirogo, Tuban	-6.87808	111.64810	8	
+Abyplafonpvc	jatirogo, Tuban	-6.87950	111.65160	8	
+Servis Ac Mobil Jatirogo	Jln. Raya Paseyan, Kecamatan Jatirogo	-6.87970	111.65047	7	
+Pasar Kota Jatirogo Tuban	Tuban	-6.87933	111.65848	7	f
+Stock Point' Indomarco Jatirogo	Jln Ronggolawe Sadang, Tuban	-6.87820	111.65559	7	a
+Jago Swimming Pool	Jl. Jatirogo RT. 03/RW. 07, Tuban	-6.87125	111.64084	6	
+Balai Desa Bader	Jl. Raya Bulu No.21, Tuban	-6.86833	111.65593	6	
+Kolam Renang Jatirogo	Jalan, Tuban	-6.87090	111.64108	6	
+Warkop Cemplon	Jalan Ronggolawe Terminal Jatirogo, RT.02/RW.08, Tuban	-6.87715	111.65407	6	c
+Organik NASA Jatirogo	Jl. Brawijaya No.9 Jatirogo (Utara Terminal), Tuban	-6.87646	111.65326	6	
+Terminal bus Jatirogo	Jatirogo, Tuban	-6.87825	111.64105	5	
+Masjid Sunan Kalijogo	Bader	-6.86652	111.65363	5	m
+Terminal Jatirogo	Jl.terminal Bader Jtg, Tuban	-6.87690	111.65320	4	
+Mushola SMA Negeri Jatirogo	Tuban	-6.86886	111.65527	4	m
+Ud Ukir Sari	jalan raya lasem km 2 desa paseyan, Tuban	-6.87347	111.64352	3	
+Bengkel Panji Motor	Tuban	-6.87947	111.64987	3	g
+Pertiwi Losmen	Jalan Raya Sadang, Tuban	-6.87573	111.65337	3	
+I_P Plafon PVC ja-tim	Jalan Raya Bulu-Jatiroco 95, Tuban	-6.87542	111.65211	3	

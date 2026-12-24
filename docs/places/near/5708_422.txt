@@ -1,0 +1,37 @@
+RSU Al-Rohmah	Jalan Jenderal Ahmad Yani No.37, Banyuwangi	-8.44088	114.17912	9	h
+Masjid Zainul Abidin	Dusun Gembolo, Masjid Zainul Abidin, Banyuwangi	-8.44291	114.16609	9	m
+Vionata Supermarket	Jalan A Yani 15, Banyuwangi	-8.44067	114.17890	9	f
+SMK Muhammadiyah 9 Gambiran	Jl. Singosari, Banyuwangi	-8.44215	114.17713	9	
+Kandang Manuk	balai desa purwodadiKabupaten, Jl. Raya Gembolo, Banyuwangi	-8.45067	114.17693	9	f
+Apotek Endah Farma	Jl. Ahmad Yani No.37, Banyuwangi	-8.44120	114.17903	8	h
+MI Muhammadiyah 01	jl raya gembolo purwodadi gambiran, Banyuwangi	-8.45002	114.17723	8	
+12IPA4 SMAN 1 Gambiran	Jalan Raya Sriwijaya, Banyuwangi	-8.44047	114.17908	8	
+Ahass Chandra MOTOR	Jalan Ahmad Yani 16, Banyuwangi	-8.44136	114.17873	8	
+Erma Salon	Unnamed Road, Banyuwangi	-8.44061	114.17217	8	
+Kantor Kecamatan Gambiran	Jl. Jendral A. Yani No.26, Banyuwangi	-8.44078	114.17883	8	
+Mts Darul Amien Jajag	Banyuwangi	-8.44863	114.17854	7	
+Perumahan Pesona Riverside	dusun gembolo desa purwodadi, Kecamatan Gambiran	-8.45817	114.16866	7	
+Kali Lecari		-8.45861	114.16750	7	
+Pp Darul Hikmah	Jl. Tegalsari, Banyuwangi	-8.44270	114.16025	7	
+Masjid Sunan Kalijogo	Banyuwangi	-8.45758	114.17007	7	m
+Nasi Goreng Jawa	selatanya per4mpatan bangorejo timurnya saye, Banyuwangi	-8.45299	114.16431	7	f
+Rumah Kami Homestay	Jalan Kapten Sutaji 14, Banyuwangi	-8.44136	114.17873	6	
+RA Perwanida Purwodadi	Gembolo, Banyuwangi	-8.44549	114.17533	6	
+Kedai Kopi Gapple	RT.02/RW.03, Banyuwangi	-8.44508	114.17506	6	c
+Masjid al-Hidayah	Banyuwangi	-8.44231	114.17310	6	m
+Pemdes Gintangan	Jalan Ahmad Yani 74, Banyuwangi	-8.44044	114.17929	6	
+Togamas Banyuwangi	Jalan Ahmad Yani 38, Banyuwangi	-8.44136	114.17873	6	
+Makam Campursari	Banyuwangi	-8.44961	114.16428	6	
+Kedai Kue Lifo	kedai kue lifo Bwi, Banyuwangi	-8.45000	114.16701	5	f
+IKA PMII Banyuwangi	Jalan Ahmad Yani 58, Banyuwangi	-8.44044	114.17929	5	
+TK Sunan Kalijogo	Banyuwangi	-8.45754	114.17025	5	
+Mushola Al-Amin	Banyuwangi	-8.44035	114.16927	4	m
+Kedai Maregi786	Jl. Ahmad Yani, Banyuwangi	-8.44128	114.17873	4	f
+Kedai Dawet Jadoel	Jl. Raya Yosomulyo, Banyuwangi	-8.44045	114.17931	4	c
+Mushola Al-Muttaqin	Unnamed Road, Banyuwangi	-8.45636	114.16653	4	m
+Warung Kopi Yumi	Banyuwangi	-8.44068	114.17939	4	c
+Pixela Indonesia	Jl. Raya Gembolo No.30, RT 05 RW 03, Banyuwangi	-8.45047	114.17708	4	
+Focus Computer Jajag	Banyuwangi	-8.44140	114.17867	4	
+Komunitas Pegon	Jalan Ahmad Yani 58, Banyuwangi	-8.44044	114.17929	3	
+Devan Buah	Unnamed Road, Banyuwangi	-8.45775	114.16161	3	f
+MEKUY	Jalan Ahmad Yani 37, Banyuwangi	-8.44091	114.17960	3	

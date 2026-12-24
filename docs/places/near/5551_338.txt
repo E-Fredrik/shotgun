@@ -1,0 +1,57 @@
+Alfamart	Ds, Jl. Raya Purwodadi - Pati No.Km. 3, RT.23/RW.03	-6.77811	111.03689	9	s
+Mbak Riska Kerang 27	ruko kanan, Jl. Mr. Iskandar jln deket masjid, Pati	-6.76129	111.03956	9	f
+Khayangan RooftopCafe	Unnamed Road, Pati	-6.76338	111.02924	9	c
+Mitra Kubah Masjid	Ds.Jetak Langenharjo, RT.6/RW.2, Jetak Tempel, Langenharjo, 	-6.77929	111.03581	9	
+Sri Mulyo UD	Jalan Mr Iskandar 52, Pati	-6.76042	111.03983	9	f
+Akademi Kebidanan Bakti Utama Pati	Jalan Ki Ageng Selo 15, Pati	-6.76378	111.03912	9	
+RiantikaWarehouse	Jalan Raya Pati-Kayen 444	-6.76979	111.03871	9	f
+Berlian Ban Pati	Jl. Mr. Iskandar No.82, Pati	-6.76194	111.03968	9	
+SMK Bakti Utama Pati	Pati	-6.76257	111.03784	9	
+Queen Resto Pati	Jl. Mr. Iskandar No.65a, Pati	-6.76225	111.03991	9	f
+Klinik Pratama Gawe Waras	Jl. Raya pati-kayen km 1 pati	-6.76622	111.03924	8	
+Pemancingan Wates	Belakang Pengadilan Negeri / Radio PAS FM Pati	-6.76172	111.02156	8	
+Hanami Japanese All You Can Eat	Jl. Desa Dadirejo, Pati	-6.76243	111.02955	8	f
+SMP Negeri 1 Margorejo	Jalan Desa Langenharjo Kecamatan Margorejo, Pati	-6.77821	111.03162	8	
+Kee Donuts	Jl. Mr. Iskandar No.66, Pati	-6.76041	111.03957	8	f
+Mutif Store	Jl. Mr. Iskandar No.54c, Pati	-6.76001	111.03968	8	
+Bengkel mobil RUDY	Jl. Pati - Purwodadi	-6.76392	111.03992	8	
+SMK Gajah Mada 2	Jalan Syeh Jangkung 160, Pati	-6.76387	111.03894	8	
+Kharisma Mebel	Kharisma meubel Jl. Raya Pati - Tayu, Gatelan, Sukoharjo, Ke	-6.76928	111.03642	8	
+HA Transport	Jalan Margorejo 1, Pati	-6.77118	111.02535	8	
+Kubah Masjid Indah Jaya	Jl. Desa Langenharjo No.Rt.01/01, Pati	-6.77639	111.03596	8	
+Warung Makan Mbak Lis	Jl. Mr. Iskandar No.71, Pati	-6.76045	111.03967	7	f
+Jaya Ban	Jl. Mr. Iskandar No.62, Pati	-6.76214	111.03984	7	
+Perumahan Kusuma Asri Dadirejo	dukuh perakitan Rt.2 Rw.1 dadirejo pati, Kecamatan Margorejo	-6.76925	111.03099	7	
+Luarize Anggrek Pati	Desa Pelangitan RT.07 RW.02, Kecamatan Pati	-6.76322	111.02264	7	
+Konyubi Sushi & Yakiniku	Jl. Desa Dadirejo, Blaru, Kec. Margorejo, Kabupaten Pati, Ja	-6.77132	111.02840	7	f
+Spesial Bakso Maknyus	Bletek, Dadirejo, Margorejo, Dadirejo, Kec. Pati	-6.76360	111.02911	7	f
+Youwie Cell	ds langenharjo rt 02 rw 01 margorejo pati	-6.77574	111.03556	7	
+Gor Rajawali Pati	Pati	-6.77232	111.03846	7	
+Kantor Notaris dan PPAT Christiana	Jl. Mr. Iskandar No.442, Pati	-6.76831	111.03931	7	
+JSN NOC	Jalan Mr Iskandar 65e, Pati	-6.76244	111.03991	7	
+Jetak Langenhargo SUPER	Pati	-6.77748	111.03548	6	
+Ianah Baraka Utama	Ianah Baraka Utama, Pati	-6.76010	111.03545	6	
+Toko Riantika	Jl. Raya Pati-Kayen No.583A	-6.76727	111.03916	6	
+SD Muhammadiyah Pati	Jetak Langenharjo Margorejo, Pati	-6.77331	111.03660	6	
+Firamart	Pati	-6.77402	111.03785	5	s
+keperawatan_smkbaktiutama	Jalan Ki Ageng Selo 15, Pati	-6.76385	111.03909	5	
+LPK Heropati Gakkou Magang ke jepang	Jalan Penjawi 5, Pati	-6.76215	111.03989	5	
+Karangan Bunga Pati 0857-2727-8748	Jl. Ki Ageng Selo, Blaru, Pati	-6.76180	111.03841	5	
+Toko Spesialis Autocare	Jalan Raya Pati-Kayen 12	-6.76567	111.03954	5	
+Dino Renysahl	Jalan Mr Iskandar 236, Pati	-6.76108	111.03958	5	
+TPN Food and Coffee	Pati	-6.76243	111.03964	5	f
+Jagung Bakar Mr Iskandar	Jalan Mr Iskandar 27, Pati	-6.76215	111.03989	4	f
+Bakso Aci MbakYu	Pati	-6.77343	111.03305	4	f
+Rumah Makan Mbah Topo	Pati	-6.76988	111.02881	4	f
+kubah masjid	Jl. Ki Ageng Selo, Pati	-6.76366	111.03972	4	
+SDN Tlogoayu	Jalan Raya Pati - Kayen, Km. 9	-6.77634	111.03715	4	
+Man 1 Pati	Pati	-6.77370	111.02499	4	
+SDN Rogomulyo 02	Jalan Pati-Gabus km.14	-6.76701	111.03912	4	
+RM MBah Tukul	Pati	-6.76678	111.03923	3	f
+Mesin Fotocopy Digital Canon Rekondisi	Jalan Mr Iskandar 76a, Pati	-6.76081	111.03951	3	
+JK Audio	Unnamed Road, Pati	-6.76950	111.02236	3	
+The Ritz Cluster 2	Pati	-6.76071	111.03729	3	
+Angkringan Hendra Nyamen	Pati	-6.77766	111.03702	3	c
+Miss Cimory Center Pati	Jl. Kyai Santri Rogowangsan, RT.5/RW.2, Pati Kidul, Kec. Pat	-6.76010	111.03545	3	
+Kacang Atom	Jalan Ki Ageng Selo 9, Pati	-6.76373	111.03904	3	
+Djelati	desa dadirejo,dukuh bertek,rt 03,rw 03, Pati	-6.76332	111.02943	3	

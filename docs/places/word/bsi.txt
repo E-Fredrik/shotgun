@@ -1,0 +1,14 @@
+BSI KC Gresik DR. Sutomo	Jalan Dr Soetomo 138, Surabaya	-7.16503	112.64051	9	a
+Atm Bsi Kcp Surabaya Klampis	Jl. Klampis Jaya No.10A, Surabaya	-7.28806	112.77577	8	a
+PT.BSI RUMAH Gresik	Ds. Kedungrukem Kec. Benjeng kab. Gresik	-7.26612	112.44808	8	
+BSI KCP Mojokerto Gajah Mada	Jl. Gajah Mada No.60, Mojokerto Kota	-7.46420	112.43939	8	a
+BSIP Jestro	Jl. Raya Tlekung No.1, Batu	-7.90358	112.53486	8	
+Atm Bsi	Margomulyo, Kecamatan Ngawi	-7.40868	111.43745	7	a
+Masjid Al Hasanah Bsi	basuki rahmat, tegalsari	-7.26382	112.74120	7	m
+Warkop DUL Bunderan BSI	Bumi Suko Indah 26, Sidoarjo	-7.44328	112.67477	6	
+Bsi Kcp Ponorogo Soetta	Jl. Soekarno Hatta No.216, Ponorogo	-7.86024	111.46938	6	a
+Bsi Kcp Lamongan Babat	Jl. Raya Babat No.158, Lamongan	-7.10131	112.16824	6	a
+Bsi Kcp Jember Tanggul	Jl. PB.Sudirman No.25, Jember	-8.16409	113.45445	6	a
+BSI KCP Purwodadi Suprapto	Jl. R.Suprapto No.90, Grobogan	-7.09279	110.91377	5	a
+Bsi Kc Sidoarjo Jenggolo	Ruko Sentral Jenggolo, Jl. Jenggolo No.09, Sidoarjo	-7.43862	112.72061	5	a
+Bsi Kcp Surabaya Benowo	Jalan Raya Benowo 40, Surabaya	-7.22892	112.74532	5	

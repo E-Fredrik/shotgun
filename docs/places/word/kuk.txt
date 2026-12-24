@@ -1,0 +1,92 @@
+Lapis Kukus Pahlawan Diponegoro	Jl. Diponegoro No.73, Surabaya	-7.28943	112.73537	9	f
+Lapis Kukus Tugu Malang - Prof M Yamin	Jl. Prof. Moch Yamin No.16, Malang Kota	-7.98890	112.63206	9	f
+Lapis Kukus Surabaya - Jos Gandhos	Jalan Kapas Krampung 54, Surabaya	-7.24926	112.76093	9	f
+Kukini	Jl. Tinalan IV No.21B, Kediri Kota	-7.82992	112.02964	9	f
+Bolu Kukus Mangga Majalengka	Jalan Raya Pasar Balong 28, Majalengka	-7.14757	111.88129	9	f
+Mebel Kukuh Galeh Jati Brongkos	Gg. Krisna, Blitar	-8.13283	112.35210	9	
+Lapis Kukus Surabaya - Toko Pahlawan	Jalan Pacar Kembang II 4e, Surabaya	-7.25969	112.76105	9	f
+Lapis Kukus Tugu Malang	Jl. Soekarno - Hatta No.152, Probolinggo	-7.75398	113.19688	9	f
+Lapis Kukus Tugu Malang	Jl.Doho No.1a, Jember	-8.18016	113.71005	9	
+Griya Lapis Kukus	Jl. Semeru No.56, RT.3/RW.2, Blitar	-8.09705	112.16411	9	f
+Lapis Kukus Tugu Malang Jabung	Jl. Raya Sukolilo No.305, Malang Kabupaten	-7.94895	112.74587	9	f
+Lapis Kukus Balitar	Jl. Tanjung No.168, Blitar	-8.09953	112.14703	9	
+KUKS Siarah	Jl. Karang Menjangan VI No.49, Surabaya	-7.27159	112.76162	9	
+Amanda Brownies Kukus	Jalan Pahlawan 9, Sidoarjo	-7.44868	112.70560	9	f
+Lapis kukus tugu malang	Jalan Perusahaan Raya 1, Malang Kabupaten	-7.91349	112.64487	9	f
+Rojo Kukus	Jl. Gayungsari Bar. X No.27, Surabaya	-7.33754	112.71845	8	f
+Lapis Kukus Pahlawan	Jl. Raya Wadung Asri No.49, Sidoarjo	-7.34597	112.76818	8	
+Kukolo's Bakehaus and Coffee	Jl. Lembah Dieng No.G1 no.1, Malang Kota	-7.96836	112.60249	8	c
+Amanda Brownies Kukus	Jalan WR. Supratman, Malang	-7.96669	112.63797	8	f
+Amanda Brownies Kukus	Jalan Arief Rahman Hakim 26, Malang	-7.98103	112.62778	8	f
+Lapis Kukus Blitar Mitra Ngunut	Jalan Raya Ngunut, Tulungagung	-8.10290	112.00857	8	f
+Lapis Kukus Industries	Dsn. Plampangan RT 05, RW.02, Plampangan, Jugo, Kesamben	-8.16413	112.37207	8	f
+Siliwangi Bolu Kukus Palur	Jl. Veteran Perang Kemerdekaan, Sukoharjo	-7.58709	110.87960	8	
+Lapis Kukus Tugu Malang - Outlet Resmi Sanan	Jl. Tumenggung Suryo No.86, Malang Kota	-7.96022	112.64264	8	f
+Kukus	Jalan Ngagel Madya 46, Surabaya	-7.29049	112.75984	8	f
+Brownies Kukus Coklat Lucky	Plosojenar RT 01 RW 05 Kenteng Purwantoro, Wonogiri	-7.81770	111.25758	8	
+Kukismanis	Jl. Semeru No.191, Malang Kabupaten	-8.11919	112.57086	8	f
+Lapis Kukus Tugu Malang	Jl. Arif Rahman Hakim No.26E, Malang Kota	-7.98088	112.62768	8	f
+Lapis Kukus Tugu Malang	Jl. Danau Toba E5-12 Kav.5, Lesanpuro, Malang Kota	-7.97941	112.65952	8	f
+Lapis Kukus Pahlawan	Jl. Genteng Besar No.77, Surabaya	-7.25863	112.73965	8	s
+Gunung Kukusan	Hutan	-7.77527	110.91250	8	
+Gunung Kukusan	Pasuruan	-7.93278	112.82333	8	
+Gunung Kukusan	Oro-oro Ombo	-8.21195	113.01054	8	
+Gunung Kukusan	Sajen	-7.71862	112.51027	8	
+Gunung Kukusan (berg i Indonesien, Jawa Timur, lat -7,72, long 112,46)		-7.71944	112.45723	8	
+Gunung Kukusan	Ponorogo	-7.99417	111.54611	8	
+Gunung Kukusan	Kabupaten Malang	-8.05083	112.89639	8	
+Gunung Kukusan	Pacitan	-7.98767	111.32159	8	
+Gunung Kukusan	Madiun	-7.76194	111.66138	8	
+Gunung Kukusan	Kabupaten Malang	-7.83667	112.41472	8	
+Gunung Kukusan	Wonogiri	-7.72139	111.20277	7	
+Gunung Kukusan	Situbondo	-7.79167	113.93668	7	
+Gunung Kukusan	Banyuwangi	-7.99862	114.23528	7	
+Kali Kukusan (vattendrag)		-7.71889	113.91555	7	
+Kali Kukun (vattendrag i Indonesien, Jawa Tengah)	Wonogiri	-7.86333	111.01112	7	
+Coklat Brownies Kukus	Jl. Bunga Coklat No. 6, malang	-7.94468	112.61993	7	f
+Lapis Kukus Tugu Malang	Jln. Soekarno Hatta 30 Kav 8, Malang	-7.94594	112.61859	7	f
+Kukusan Sehat	Jl. Durian No. 27 Perumnas Winong, Pati, Kecamatan Pati	-6.74135	111.03013	7	f
+Klinik Hewan Kukiko	Jl. Kahuripan Nirwana Village No.CA 22/12, Kecamatan Sidoarjo	-7.43563	112.68800	7	
+Lapis Kukus Surabaya	Jl. Kutai Raya No. 53, Surabaya	-7.29261	112.73356	7	f
+Lapis Kukus Pahlawan Oleh-Oleh khas Surabaya	Jalan Karang Menjangan 159, Mojo, Kec. Gubeng, Surabaya	-7.27397	112.76243	7	f
+Apang Panas Talas Kukus	Jl. Raya Tenggilis No.5, Tenggilis Mejoyo, Kec. Tenggilis Me, Kecamatan Tenggilis Mejoyo	-7.32061	112.76196	7	f
+Kukusan Abi	depan JNE Deltasari, Kecamatan Waru	-7.36479	112.73351	7	f
+Lapis Kukus Pahlawan Jagir	Jalan Jagir Wonokromo 100, Jagir, Kec. Wonokromo, Surabaya	-7.30285	112.74789	7	f
+Lapis Kukus Surabaya	Jalan Tidar 145A, Petemon, Kec. Sawahan, Surabaya	-7.25611	112.71854	7	f
+Yussi Kue Koe Bolu Kukus	Jalan Prof. Moch Yamin Gg 2D 52, Malang	-7.98838	112.63087	7	f
+Lapis Kukus Pahlawan Stasiun Gubeng	Tambaksari	-7.26599	112.75256	7	f
+Lapis Kukus Tugu Malang	Jl. Laksamana Muda Adisucipto, Kecamatan Banyuwangi	-8.32016	114.34411	7	f
+Gunung Kukusan	Jember	-8.00028	113.60307	7	
+Kali Kukun	Banyuwangi	-8.51665	114.15829	7	
+Lapis Kukus Balitar	Jl. Veteran No.172, Blitar	-8.10907	112.16673	7	f
+Lapis Kukus Blitar - Mitra JL.Kartini	Jalan Kartini 4, Blitar	-8.09547	112.17184	7	
+Gunung Kukusan	Situbondo	-7.73362	113.89806	7	
+Gunung Kukusan	Pacitan	-8.11584	111.21889	7	
+KuKids Rent	Jl. Watu Ulo, Banyuwangi	-8.22457	114.34573	7	
+TOKO RANIA Lapis Kukus Pahlawan	Surabaya	-7.21889	112.77741	7	f
+Gunung Kukusan	Karanganyar	-7.55223	111.10584	7	
+KuKids Rent - Sewa Mainan & Perlengkapan Bayi Banyuwangi	Perum Sekar Bakung C37, Bakungan, Banyuwangi	-8.17630	114.32127	7	
+Makam Mbah Putri Kukusan	Jl.sunan Prapen, Gresik	-7.16922	112.62564	7	
+Kali Kukusan (periodiskt vattendrag)		-7.98472	111.54306	7	
+TOKO RANIA Lapis Kukus Pahlawan	Surabaya	-7.22387	112.77625	7	f
+Kukukiss Nail Art	Surya Residence 5, Sidoarjo	-7.42384	112.75639	6	
+Gunung Kukusanseriti	Lumajang	-8.21445	112.95528	6	
+Lapis Kukus Semangka	Perum. Srumput Asri Jl Seroja Tengah No.32 Blk AR, Gresik	-7.35943	112.61160	6	f
+Lapis Kukus Tugu Malang - Outlet Sukoraharjo	Jalan Raya Curungrejo 336, Malang	-8.11315	112.59843	6	f
+Lapis Kukus Tugu Malang	Malang	-7.85147	112.69458	6	f
+Lapis Kukus Pahlawan_SUKODONO	Jl. Karangnongko No.17, Sidoarjo	-7.40911	112.67273	6	f
+Lapis Kukus Dadak Merak	Jalan KH Ahmad Dahlan 82A, Ponorogo	-7.86358	111.47260	6	f
+Lapis Kukus Surabaya Pahlawan	Jalan Demak Jaya II 70, Surabaya	-7.24873	112.71786	5	f
+KUK La-Tansa Gontor	Jalan Raya Mlarak 151, Ponorogo	-7.91866	111.49174	5	h
+Kukuh Jati	Unnamed Road, Magetan	-7.67142	111.35920	5	
+Pemakaman Umum Kukun	Dusun Puntukrejo Desa Ngringo Jaten, Karanganyar	-7.55222	110.88118	5	
+Lapis Kukus Surabaya	Jl. Basuki Rahmat No.84, Sidoarjo	-7.40969	112.58150	5	f
+Lapis kukus Pahlawan_KRIAN	Jl. Basuki Rahmat No.420, Sidoarjo	-7.40941	112.58217	5	f
+Lapis Kukus Tugu Malang - Mawar	Mawar Gg. I/A No.11, Malang Kota	-7.95812	112.63155	5	f
+Roti kukus	Jalan Sunan Prapen 4, Gresik	-7.17122	112.62878	5	
+Kukisku	Jalan Wijaya Kusuma 28, Mojokerto Kabupaten	-7.49056	112.42918	5	f
+LAPIS KUKUS TUGU Malang Agen TIDAR	Jalan Candi 5, Malang	-7.95398	112.60027	5	
+Dd kuker n healthy dring	Jalan Kalimas Baru III 43A, Surabaya	-7.21995	112.73626	5	f
+Gunung Kukusan	Panceng	-6.90601	112.45238	5	
+Brownies dan Bolu Kukus Malang	Jl. Jambu Perumahan Puncak Permata Sengkaling No.G-11, Malang Kabupaten	-7.92389	112.57292	5	f
+Warung Kukun Bandar	Jl. KH. Agus Salim No.2, Kediri Kota	-7.82698	112.00549	5	f

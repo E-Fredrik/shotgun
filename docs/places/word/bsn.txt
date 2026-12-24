@@ -1,0 +1,3 @@
+BSN KC Surabaya	Jl. Diponegoro No.29, Surabaya	-7.29336	112.73742	9	a
+BSN KCP Madiun	Jl. Cokroaminoto No.93, Madiun	-7.63514	111.51968	6	a
+BSN KCP Sragen	Jl. Sukowati No.460, Sragen	-7.42288	111.03307	5	a

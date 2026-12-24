@@ -1,0 +1,32 @@
+Curves Gwalk Surabaya	Jl. Taman Gapura, Surabaya	-7.28512	112.65642	9	
+Dumpbao Gwalk	Ruko Gwalk CG3, Jl. Citraland Surabaya No.10	-7.29161	112.65522	9	f
+Tahu Walik Dieng Gwalk	Jalan Niaga Gapura 8, Surabaya	-7.28954	112.65328	9	f
+Pecel GWalk	Jl. Citralan No.10, Surabaya	-7.29094	112.65503	9	f
+Cipork Keriyuk Gwalk	Ruko Taman Gapura, Blk F15, Surabaya	-7.28877	112.65526	9	f
+Robokidz GWalk Citraland	Ruko Taman Gapura Blok L No.2 G-Walk, Citraland, Surabaya	-7.29189	112.65496	9	
+Slice of Cali Pizza Gwalk	Jl. Niaga Gapura Citraland Blok C NO 10, G.Walk, Surabaya	-7.28854	112.65550	9	f
+Crunchaus Salad Gwalk	G-Walk, Ruko Taman Gapura, Jl. Niaga Gapura No.2 Blk A, Surabaya	-7.28625	112.65601	9	f
+Liberty Salon Gwalk	G-Walk, Ruko Taman Gapura, Jl. Niaga Gapura No.7, Surabaya	-7.28623	112.65581	9	
+Gwa Kost Kota Ngawi Jatim	Jalan Kyai Mojo 11, Ngawi	-7.39458	111.45161	9	
+Kopi Wolu Gwalk	Jalan Puri Widya Kencana 3, Surabaya	-7.29029	112.65488	9	c
+Kopi Wolu Gwalk	Jalan Puri Widya Kencana 3, Surabaya	-7.29446	112.65446	9	c
+GWalk CitraLand	Niaga Gapura Road CitraLand Surabaya	-7.28881	112.65530	8	f
+WASABI Gwalk	Taman Gapura 12, Surabaya	-7.29014	112.65525	8	f
+AyamGedebuk Nex Carlos Gwalk	Jalan Niaga Gapura 11, Surabaya	-7.28864	112.65556	8	f
+Gwalk Garden	garden food 2 nomor 5 gwalk citraland , sampung lapamgan ten, Surabaya	-7.28994	112.64252	8	f
+Surga Kuliner Gwalk CitraLand	Jalan Niaga Gapura CitraLand Surabaya	-7.28910	112.65523	8	f
+Sederhana Gwalk	Surabaya	-7.28602	112.65578	7	f
+Spesialis Belut Surabaya Hj. Poer Gwalk	Jl. Taman Gapura No.17, Surabaya	-7.28749	112.65551	7	f
+Gwa Kost Kota Ngawi Jatim	Jalan Kyai Mojo 11, Ngawi	-7.40140	111.44958	7	
+Noon Tea Bar Gwalk	Jalan Taman Gapura 14-10, Lidah Kulon, Lakarsantri, Surabaya	-7.29132	112.65461	7	c
+Gwalk Garden	GF5 No2, Kota Surabaya	-7.29072	112.65463	7	c
+GBI Gwalk	Surabaya	-7.28659	112.65575	7	m
+Kebuli Ijab Qabul Gwalk	Area, Ruko G-Walk Citraland, Jl. Citraland Surabaya, Lontar	-7.28526	112.65636	7	f
+Shinjuku Hairmake GWalk	Jl. Niaga Gapura Blk F No.2, Surabaya	-7.28831	112.65532	6	
+GWalK Kuliner CitraLand	Jalan Niaga Gapura CitraLand Surabaya	-7.29444	112.65446	6	f
+Burger Bangor GWALK	G Walk, B, Surabaya	-7.29152	112.65488	6	f
+La Cyber Net - Gwarnet	ruko desa sawo pasar kliwon no 16 karangcangkring, Gresik	-6.97880	112.39100	5	c
+Bundaran Gwalk	Surabaya	-7.28802	112.65546	5	
+Bebek Jingkrak Gwalk	Jl. Niaga Gapura No.15 Blok C, Surabaya	-7.28878	112.65552	5	f
+Ikan Bakar Kalianak - Gwalk	Gapura Citraland No.E 15, Surabaya	-7.28756	112.65545	5	f
+Kopi Nusantara gwalk Citraland surabaya	Siomay Ginuk Ginuk Bg Junction, Jalan Bubutan 1, Surabaya	-7.28469	112.65520	5	c

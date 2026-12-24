@@ -1,0 +1,3 @@
+SDN Tunggun Jagir 3	Unnamed Road, Lamongan	-7.23147	112.32693	8	
+Toko Putra Jaya Santosa	Lamongan	-7.23394	112.32853	6	s
+Omah Coffe	Lamongan	-7.23008	112.32612	3	c

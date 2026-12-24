@@ -1,0 +1,306 @@
+RSUD R.A. Basoeni	Jl. Raya Gedek - Ploso No.17, Mojokerto Kabupaten	-7.45627	112.39395	9	h
+RSU Denisa Gresik	Jl. Dr. Wahidin Sudirohusodo No.736, Gresik	-7.16772	112.59789	9	h
+RSU Bunda Surabaya	Raya Kandangan 23-24, Surabaya	-7.25176	112.65032	9	h
+RSUD Dr. Iskak Tulungagung	Jl. Dr. Wahidin Sudiro Husodo, Tulungagung	-8.05508	111.91797	9	h
+RSUD Karsa Husada Batu	Jl. Ahmad Yani No.11-13, Batu	-7.87231	112.52344	9	h
+RSU Dr. Etty Asharto	Jl. Sajid No.44, Batu	-7.86852	112.51167	9	
+RSUD Lawang	Jl. Kartini No.5, Malang Kabupaten	-7.83190	112.69508	9	h
+RSUD Pasirian	Jl. Raya Pasirian No.225A, Lumajang	-8.20878	113.11595	9	h
+RSUD Dr. R Soetijono Blora	Jl. Dr. Sutomo No.42, Blora	-6.96726	111.42026	9	h
+RSU Darmayu Ponorogo	Jl. Dr. Sutomo No.44 - 50, Ponorogo	-7.86839	111.47339	9	h
+RSUD Kanjuruhan	Jl. Panji No.100, Malang Kabupaten	-8.14343	112.56995	9	h
+RSU Fastabiq Sehat PKU Muhammadiyah	Jl. Raya Pati - Tayu No.Km 3	-6.72901	111.05128	9	h
+RSUD Husada Prima	Jl. Karang Tembok No.39, Surabaya	-7.22415	112.74651	9	h
+RSUD Karangkembang Babat	Jalan Raya Jombang 5, Lamongan	-7.34420	112.59499	9	
+Rsud Kilisuci Kota Kediri	Jalan KH Wachid Hasyim 55, Kediri Kota	-7.81747	112.00562	9	h
+RSUD Mardi Waluyo	Jl. Kalimantan No.113, Blitar	-8.10952	112.17988	9	h
+RSUD Gambiran	Jl. Kapten Tendean No.16, Kediri	-7.83930	112.03175	9	h
+Rsu Kertayasa Negara	Jl. Ngurah Rai No.143, Jembrana	-8.36118	114.63764	9	h
+Rsu Unmuh Jember	Jl. Wolter Monginsidi No.91, Jember	-8.21101	113.70264	9	p
+RSU Muslimat Ponorogo	Jalan Jendral a Yani 155, Ponorogo	-7.87784	111.46985	9	
+RSU Al-Rohmah	Jalan Jenderal Ahmad Yani No.37, Banyuwangi	-8.44088	114.17912	9	h
+RSUD Dr. H. Moh.Anwar	Jl. DR. Cipto No.35, Sumenep	-7.01512	113.86361	9	h
+RSU Maguan Husada	Jalan Raya Giri Belah No.Km.6, Wonogiri	-8.07909	110.85410	9	h
+RSU Mardi Lestari	Jl. Rokan No.8, Sragen	-7.43078	111.02548	9	h
+RSUD Dr. Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26696	112.75774	9	h
+RSU Wajak Husada	Jl. Raya Kidangbang No.02, RT.016/RW.05, Malang Kabupaten	-8.09508	112.70780	9	h
+RSUD Daha Husada	Jl. Veteran No.48, Kediri Kota	-7.81102	111.99745	9	h
+Masjid Asy Syifa RSUD dr Soedono Madiun	Jl. Sumbawa, Madiun	-7.62748	111.52451	9	m
+POLIKLINIK RSU Kaliwates	Jl. Gajah Mada No.15, Jember	-8.18128	113.67550	9	
+RSUD Dr. Saiful Anwar	Jl. Jaksa Agung Suprapto No.2, Malang Kota	-7.97234	112.63135	9	h
+RSU Muhammadiyah Ponorogo	Jl. Diponegoro No.50, Ponorogo	-7.86671	111.46130	9	
+RSU Amanah Probolinggo	Jalan Dr Moh Saleh No.43, Probolinggo	-7.74351	113.21387	9	
+RSUD Dr. R. Koesma Tuban	Jl. DR. Wahidin Sudirohusodo No.800, Tuban	-6.89910	112.04610	9	h
+RSUD Caruban	Jl. Ahmad Yani No.KM 2, Madiun	-7.53904	111.65571	9	h
+RSUD Kota Mojokerto	Jl. Raya Surodinwan No.170 Prajurit Kulon Kota Mojokerto	-7.49131	112.42048	9	h
+RSU Bhakti Rahayu	Jl. Ketintang Madya I No.16, Surabaya	-7.31177	112.72305	9	h
+RSUD IR Soekarno	Jl. Dr. Muwardi No.71, Sukoharjo	-7.68337	110.85004	9	h
+RSUD Sampang Paviliun Bougenvile A1	Jl rajawali, Sampang	-7.19681	113.24400	9	
+RSUD dr Soehadi Prijonegoro	Jl. Sukowati No.534, Sragen	-7.41880	111.03844	9	h
+RSUD Sidoarjo Barat	Jl. Bibis Bunder, Sidoarjo	-7.40668	112.58509	9	h
+RSUD Ibnu Sina	Jl. Dr. Wahidin Sudirohusodo No.243B, Gresik	-7.16794	112.60083	9	h
+RSU PKU Muhammadiyah Rogojampi	Jalan Diponegoro No.20, Banyuwangi	-8.30465	114.29597	9	h
+RSUD Grati	Jalan Raya Grati No.199 Ranu Klindungan, Pasuruan	-7.71389	112.99828	9	h
+RSU Pindad	Jalan Semeru No.1, Malang Kabupaten	-8.17377	112.68653	9	h
+IGD RSUD Waluyo Jati Kraksaan	Jalan Dr Sutomo 1, Probolinggo Kabupaten	-7.76163	113.43783	9	h
+RSU Muhammadiyah Babat	Jl. Raya Babat - Sukorame Surabaya No.Km. 4, Lamongan	-7.10075	112.19783	9	h
+RSU Dr. Murdjito	Kepanjen Jombang	-7.54290	112.24358	9	h
+RSUD Dr. Harjono	Jl. Ponorogo - Pacitan	-7.89027	111.46119	9	h
+RSUD RAA Soewondo Pati	Jalan Dr Susanto 123, Pati	-6.73854	111.04401	9	h
+RSUD dr Soedomo Trenggalek	Jl. DR. Sutomo No.2, Trenggalek	-8.05879	111.70384	9	h
+RSUD Jombang	Jalan KH Wahid Hasyim 52, Jombang	-7.54996	112.23699	9	h
+RSUD Abuya Kangean	Sambakati, Kangean, Sumenep	-7.03065	113.88496	9	h
+IGD RSUD Bangil	Pasuruan	-7.60427	112.81915	9	h
+RSUD Dolopo Madiun	Jalan Raya Dolopo 142, Madiun	-7.62654	111.53642	9	h
+RSUD Kayen	Jl. Rumah Sakit No.1, Pati	-6.89448	110.98552	9	h
+RSU Ratih Kediri	Jl. Penanggungan No.32, Kediri Kota	-7.82052	111.99848	9	h
+RSUD Asembagus	Jl. Raya Banyuwangi, Situbondo	-7.75054	114.23440	9	h
+RSUD Haji Provinsi Jawa Timur	Jalan Manyar Kertoadi 10, Surabaya	-7.28543	112.78420	9	
+RSU Fitri Candra	Jl. Brigjend Katamso, Klampisan, Wonogiri	-7.79292	110.90756	9	h
+RSUD Geneng	Jalan Raya Ngawi-Madiun 9	-7.42817	111.44045	9	h
+RSUD Dolopo	Jalan Raya Dolopo No.117, Madiun	-7.74329	111.52943	9	h
+RSUD Ngudi Waluyo Wlingi	Jl. Dokter Sucipto No.5, Blitar Kabupaten	-8.08306	112.31513	9	h
+RSUD Kartini	Jalan Laksda Jl. Yos Sudarso, Karanganyar	-7.59102	110.94983	9	h
+RSU Srikandi IBI Jember	Jl. KH Agus Salim No.20, Jember	-8.18594	113.69043	9	h
+RSUD dr. Soediran Mangun Sumarso	Jl. Jenderal Ahmad Yani No.40, Wonogiri	-7.80480	110.91579	9	
+RSUD Sumberrejo	Jalan Raya Sumberrejo 231, Bojonegoro	-7.17682	112.00249	9	h
+RSUD Dr. Sayidiman Magetan	Jl. Pahlawan No.2, Magetan	-7.65259	111.33617	9	h
+RSUD Kabupaten Kediri	Jl. Pahlawan Kusuma Bangsa No.01, Kediri Kabupaten	-7.75972	112.17612	9	h
+RSU Aura Syifa Kediri	Jalan Joyoboyo 42, Kediri Kabupaten	-7.79783	112.03587	9	h
+Rsu Rahayu Medika	Banyuwangi	-8.39537	114.25308	9	h
+RSUD Besuki	Jl. Olahraga No.55, Situbondo	-7.73647	113.69518	9	h
+UGD RSUD Blambangan	Banyuwangi	-8.20825	114.36613	9	
+Pos Satpam RSU UMM	Jl. Raya Tlogomas, Malang	-7.92476	112.59972	9	h
+RSUD Padangan,Bojonegoro	Dr. Soetomo, Bojonegoro	-7.16746	111.60951	9	h
+RSUD dr Darsono Pacitan	Jl. Jend. A. Yani No.51, Pacitan	-8.19597	111.10036	9	h
+Rsud Sukowati Tangen	Jl. Raya Tangen-Gesi, Brakbunder, Katelan, Tangen, Sragen, S	-7.33575	111.04576	9	
+RSUD Waru	Jalan Raya, Pamekasan	-6.93915	113.55547	9	h
+RSUD Dungus	Jalan Raya Dungus - Wungu, Madiun	-7.69231	111.61951	9	
+RSUD dr. H. Koesnadi Bondowoso	Jalan Kapten Pierre Tendean 3, Bondowoso	-7.92119	113.81702	9	h
+Instalasi Hemodialisa RSU IT Orpeha Tulungagung	Jl. KHR Abdul Fattah, Tulungagung	-8.05034	111.87915	9	h
+Instalasi Fisioterapi RSUD Bhakti Dharma Husada	Jl. Kendung No.115-117, Surabaya	-7.25540	112.63541	9	h
+RSUD srengat	Jl. Raya Dandong, Dandong, Kec. Srengat, Kabupaten Blitar, J, Blitar Kabupaten	-8.06474	112.07594	9	h
+RSU dr. Suyudi Paciran	Jalan Raya Deandles, Lamongan	-6.86765	112.35747	9	h
+RSUD Ngimbang	Jl. Raya Babat - Jombang No.227, Lamongan	-7.28920	112.21569	9	h
+IGD RSUD Sidoarjo	Jalan Mojopahit 667, Sidoarjo	-7.46606	112.71661	9	h
+RSU Bakti Mulia	Jl. Brawijaya No.46, Banyuwangi	-8.43504	114.32030	9	h
+RSUD Srengat	Jl Raya Dandong, Blitar	-8.06504	112.08002	9	h
+Kantin Mitra Husada RSUD Raden Tumenggung Notopuro	Jl. Sps Gg III, Sidoarjo	-7.46612	112.71547	9	f
+RSU Muhammadiyah Surya Melati	Jl. Raya Ngadiluwih - Wates KM 10, Ngletih, Kandat, Kediri	-7.87370	112.05529	9	h
+Ruang Bersalin RSUD Kartini Karanganyar	Jalan Laksda, Karanganyar	-7.59172	110.95140	9	
+RSU Medical Mandiri	Jl, Pacitan	-8.20685	111.12451	9	
+Poli Kandungan dan Kebidanan RSUD dr. M. Soewandhie	RSUD dr. M. Soewandhie, Surabaya	-7.24634	112.75789	9	h
+RSUD Ketapang Sampang	Jalan Raya Ketapang - Sampang No.7, Ketapang	-6.89646	113.28207	9	h
+RSUD dr. Mohamad Saleh	Jl. D.I. Panjaitan No.65, Probolinggo Kota	-7.74517	113.21042	9	h
+RSUD Ploso	Jl. Darmo Sugondo No.83, Jombang	-7.46181	112.22259	9	h
+RSU Anna Medika Madura	Jalan R E Martadinata 12, Bangkalan	-7.05087	112.73228	9	h
+Unit Hemodialisis RSUD Caruban	Jl. Griya Kencana Permai, Madiun	-7.54065	111.65599	9	h
+Graha Amerta STOC - RSUD Dr Soetomo Surabaya	Jalan Airlangga I 9, Surabaya	-7.27154	112.76025	9	h
+Poli Hemodialisa(Dialisis) RSUD kertosono	Jl. Panglima Sudirman No.16, Nganjuk	-7.60034	112.09475	9	h
+RSUD Ki Ageng Selo Wirosari	Jalan Raya Purwodadi-Blora KM18, Grobogan	-7.07090	110.92384	9	
+RSUD Ki Ageng Selo Wirosari	Jalan Raya Purwodadi-Blora KM18, Grobogan	-7.06960	110.93999	9	
+RSUD Dr. R. Soedasono	Jalan Dr. Wahidin Sudiro Husodo 1-4, Pasuruan	-7.66344	112.89985	9	h
+GDC RSU Dr. Soetomo	Jl. Dharmawangsa, Surabaya	-7.26770	112.75721	9	h
+RSU Sumber Sentosa Tumpang	Jalan Raya Kebonsari 221, Malang Kabupaten	-8.01407	112.75646	9	h
+paviliun rengganis RSUD Genteng	Jalan Hasanudin, Banyuwangi	-8.36550	114.16324	9	h
+RSUMLumajang	Jalan Slamet Wardoyo 102, Lumajang	-8.13961	113.20905	9	h
+Bank Jatim Kantor Kas Rsud Syuhada Haji Blitar	Lekso, Blitar	-8.09859	112.14836	9	a
+RSU BaliMed State	Jl. Hayam Wuruk No.23, Kel, Jembrana	-8.36119	114.64576	9	h
+Ruang Merak RSUD Dr Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26692	112.75779	9	
+R.ali Rsu Al Ittihad	jl. raya Togokan Srengat Blitar	-8.05946	112.05293	9	
+Bank BRI KK RSUD Wonogiri	Jl. Jenderal Ahmad Yani No.32, Wonogiri	-7.80454	110.91747	9	a
+RSUD Simpang Lima Gumul Kediri	Jln. Galuh Candra Kirana, Tugurejo, Ngasem, Kediri, Kediri Kabupaten	-7.82125	112.05803	9	h
+RSU Nurussyifa	Jl. Kudus – Pati Km.10 Jekulo	-6.80550	110.92385	9	h
+RSU PKU Muhammadiyah Mojoagung	Jl. Raya Sumobito No.03 Terusan Gambiran-Betek, Jombang	-7.56718	112.33887	9	h
+Radiologi RSUD dr. Soeroto Ngawi	Jalan Doktor Wahidin 18C, Ngawi	-7.39184	111.44572	9	
+RSUD Bangil Kabupaten Pasuruan	Raya Raci, Pasuruan	-7.60820	112.83202	9	h
+RSUD dr. Abdoer Rahem	Jl. Anggrek No.68, Situbondo	-7.69538	113.99537	8	h
+Rsud Dr Soehadi Prijonegoro Sragen	Sragen	-7.48678	110.91832	8	h
+Poli Paru RSUD. Dr. Soetomo	Prof. Dr. Moestopo, Surabaya	-7.26742	112.75719	8	h
+RSUD Kabupaten Kediri	Jalan Pahlawan Kusuma Bangsa No 1 pare, Kediri	-7.81621	112.02277	8	h
+Poli Saraf RSU dr. Moh Saleh Probolinggo	Jalan D.I. Panjaitan 65, Probolinggo	-7.75088	113.21071	8	h
+Bank Jateng KCP RSU Wonogiri	Jl. Jenderal Ahmad Yani No.40, Wonogiri	-7.80449	110.91558	8	a
+R.Paviliun 1 RSUD dr.Soeroto Ngawi	Jalan Dr.Wahidin 27, Ngawi	-7.40816	111.42332	8	h
+Apotik KPN RSUD Pacitan	JL Mayor Jenderal Panjaitan No.26, Pacitan	-8.19636	111.10011	8	h
+RSUD Dr. H. Slamet Martodirdjo	Jl. Raya Panglegur No.4, Pamekasan	-7.18371	113.47813	8	h
+RSUD Ar Rozy Kota Probolinggo	Jl. Prof. Dr. Hamka, Kel. Sumber Wetan, Kec. Kedopok, Probolinggo	-7.76902	113.17081	8	
+IGD RSUD Cepu	Jl. RSU No.50, Blora	-7.15118	111.58583	8	
+RSUD Tongas	Jalan Raya Tongas 229, Probolinggo	-7.73511	113.11831	8	h
+RSU PKG	Jalan Jenderal Ahmad Yani 69, Gresik	-7.15915	112.64346	8	h
+RSU Aisyiyah Dipenogoro	Jalan Dipenogoro 50, Ponorogo	-7.86348	111.46542	8	h
+RSU Dr. Soetomo	Jalan Dharmawangsa, Surabaya	-7.26402	112.75513	8	h
+Kantor Pelayanan RSUD Balung	Jalan Rambipuji 19, Jember	-8.27143	113.53965	8	h
+Ruang ICU RSUD Kra	Jalan Laksda Jl. Yos Sudarso, Karanganyar	-7.59113	110.94875	8	h
+Poli Eksekutif RSUD Sidoarjo	Jl. Erlangga IX, Sidoarjo	-7.46629	112.71552	8	h
+rsud pare	Jl. Pahlawan Kusuma Bangsa No.01, Kediri Kabupaten	-7.75968	112.17525	8	h
+RSUD Jengglong	rsud Jalan Yos Sudarso Jengglong Bejen Kec. Karanganyar	-7.59182	110.95064	8	h
+Rsud Syamrabu Bkl	Jalan Pemuda Kaffa Junok Tunjung Kec. Burneh, Bangkalan	-7.02930	112.75899	8	h
+Instalasi Hemodialisis RSU Haji	Jl. Klampis Megah No.10 Blok B, RT.000/RW.00, Surabaya	-7.28363	112.77934	8	h
+Admisi Rawat Inap RSUD Dr. Soetomo	Jl. Mayjen Sungkono Jl. Prof. DR. Moestopo No.6-8, Surabaya	-7.26778	112.75710	8	h
+Instalasi Hemodialisis RSUD Dr. Soetomo	Jl. Prof. DR. Moestopo, Surabaya	-7.26597	112.75700	8	h
+Rsud Sosodoro, Jl.veteran 40 Bojonegoro	Jalan Veteran 40, Bojonegoro	-7.15942	111.89919	8	h
+RSUD Kertosono - NGANJUK	Jl. Panglima Sudirman No.16, Nganjuk	-7.60109	112.09419	8	h
+RSUD R. Ali Manshur	Jl. Raya Tim. No.131, Tuban	-6.88902	111.66325	8	h
+Instalasi Paliatif dan Bebas Nyeri RSUD Dr. Soetomo	Jl. Dharmawangsa No.10, Surabaya	-7.26732	112.75673	8	h
+UGD RSU Negara, Jembrana	Jembrana	-8.35479	114.62183	8	h
+IRD RSUD Negara	Baler Bale Agung Negara, Jembrana	-8.35496	114.62163	8	h
+Kamar Operasi RSUD Purwodadi	Jalan DI Panjaitan 34, Grobogan	-7.08498	110.92052	8	h
+RSUD Kota Malang	Jl. Rajasa No.27, Malang Kota	-8.02644	112.63934	8	h
+RSU Ja'far Medika Karanganyar	Munggur, Mojogedang, Karanganyar	-7.52455	111.00055	8	h
+RSUD Jatirogo	Tuban	-6.88936	111.66286	8	h
+RSUD Dr. R Soedjati	Jl. D. I. Panjaitan No.36, Grobogan	-7.08473	110.92015	8	h
+RSU Darmayu Madiun	Jalan Kapten Tendean 47B, Madiun	-7.65956	111.53831	8	h
+RSUD Kanjuruhan Kepanjen	Jl Panji Kepanjen, Malang	-7.97113	112.62386	8	h
+Mi Tek Tek Lor RSU	Jl. Trikora, Grobogan	-7.08307	110.91960	8	f
+Paviliun Alamanda RSUD Nganjuk	RSUD Nganjuk	-7.60312	111.89462	8	h
+RSUD Dr. R. Sosodoro Djatikoesoemo	Jl. Veteran No.36, Bojonegoro	-7.15943	111.89940	8	h
+Klinik Graha Delta Husada RSUD Sidoarjo	Sidoarjo	-7.46441	112.71616	8	h
+Radiologi RSUD Sidoarjo	Jalan Mojopahit, Sidoarjo	-7.46536	112.71612	8	
+RSU Satiti Prima Husada	Jln. Raya Balesono, Tulungagung	-8.10370	112.00860	8	h
+Rr (Pacu) Rsud Caruban	Jl. Ahmad Yani No.Km 2, Madiun	-7.53962	111.65510	8	h
+RSUD dr. Mohammad Zyn	Jl. Rajawali No.10, Sampang	-7.19701	113.24366	8	h
+Rsu Bhakti Persada	Jl. Ps. Legi No.145, Magetan	-7.55188	111.45331	8	h
+Oncology Center RSUD Dr. Soetomo	Surabaya	-7.26727	112.75723	8	h
+RSU Dr. Soetomo	Jalan Dharmawangsa, Surabaya	-7.29836	112.77766	8	h
+Laboratorium RSUD Sidoarjo	Jl. Raya Surabaya - Malang No.272, Sidoarjo	-7.46589	112.71625	8	
+poli bedah RSUD Genteng	Jalan Hasanuddin 98, Banyuwangi	-8.36602	114.16357	8	h
+RSU Bhakti Husada Krikilan	Jalan Bhakti Husada 5, Banyuwangi	-8.29900	114.02995	8	
+IRD RSUD Negara	Jl. Wijaya Kusuma, Jembrana	-8.35650	114.61746	8	h
+Pengembangan Profesi RSUD Dr. Saiful Anwar Malang	RSUD Dr. Saiful Anwar, Malang Kota	-7.97102	112.63181	7	h
+ICU Central RSUD Jombang	Jalan Raya Gempolkrep Kepanjen Gedek Kec. Jombang, Kabupaten	-7.55003	112.23798	7	h
+SMF BTKV FK Unair/RSUD Dr.Soetomo Surabaya	Surabaya	-7.26923	112.75749	7	
+Poli SARAF & BEDAH SARAF RSUD Kanjuruhan	Jalan Panji 100, Malang Kabupaten	-8.13697	112.57236	7	
+RSUD dr. Abdoer Rahem	Jalan Anggrek 68, Situbondo	-7.69992	113.99593	7	
+RSU Ja'far Medika Karanganyar	Munggur, Mojogedang, Karanganyar	-7.53113	111.01074	7	h
+Maternal Neonatal Emergency Rsud Sidoarjo	Jalan Raya Mojopahit, Sidoarjo	-7.46571	112.71622	7	h
+Rsu Islam	Jl. Basuki Rahmat No.113, Banyuwangi	-8.19623	114.37551	7	
+RSUD Prof. Dr. Soekandar	Jl. Hayam Wuruk Jl. Masjid No.25, Mojokerto Kabupaten	-7.51889	112.55987	7	h
+Paviliun Merpati RSUD dr. Soedono Madiun	Madiun, East Java	-7.62666	111.52513	7	h
+RSU Nurussyifa	Jalan Kudus Pati 17	-6.78606	110.93897	7	h
+MASJID DARUL MAGHFIROH RSUD dr R KOESMA Tuban	RSUD dr R KOESMA, Tuban	-6.89824	112.04651	7	
+RSU BRI Medika	Jl. Mayjend Panjaitan No.176, Kecamatan Klojen	-7.95290	112.61903	7	h
+RSUD Mojosari	Jalan Masjid 36, Mojokerto	-7.51884	112.56011	7	h
+RSU JA'FAR MEDIKA MUNGGUR MOJOGEDANG KARANGANYAR	Munggur, Karanganyar	-7.51703	110.98616	7	h
+RSUD Dr. R. Soeprapto	Jl. Ronggolawe 50, Cepu	-7.15595	111.58025	7	h
+Laboratorium RSUD Sidoarjo Barat	Jalan Bibis Bunder, Sidoarjo	-7.40733	112.58535	7	
+Rsu Pku Muhammadiyah Mojoagung	Jalan Raya Sumobito 03, Jombang	-7.57090	112.33987	7	
+RSUD dr. Abdoer Rahem	Jalan Anggrek No. 68, Situbondo	-7.69330	113.99494	7	h
+Garasi Ambulans Rsud Wonogiri	Jl. A.Yani, Kecamatan Wonogiri	-7.80495	110.91637	7	
+RSU MUSLIMAT PONOROGO	JL. Jend Ahmad Yani No.155, Ponorogo	-7.86783	111.46600	7	h
+RSU MUHAMMADIYAH PONOROGO	Jl Diponegoro 50, Ponorogo	-7.86555	111.48508	7	
+IRJ- RSUD Dr. Soetomo Surabaya	Jl. Mayjend Prof. Dr. Moestopo No. 6-8, Surabaya	-7.25749	112.75216	7	h
+RSU Sumekar	Jalan Arya Wiraraja Manggeling Kolor Kotasumenep	-7.02904	113.86413	7	h
+RSUD Kota Madiun	Jl. Campursari No. 12B, Madiun	-7.61229	111.51932	7	h
+Ruang Direktur RSU. Ngudi waluyo - Wlingi	Jl. Dr. Sucipto, Wlingi, Blitar	-8.04513	112.29790	7	h
+RSU Hermina Pasuruan	Sambirejo, Kec. Rejoso, Pasuruan, Jawa Timur 67181	-7.69789	112.94440	7	h
+RSU Ja'far Medika Karanganyar	Munggur, Mojogedang, Karanganyar	-7.52135	110.98962	7	h
+Poli Penyakit Dalam RSUD Dr. SOEGIRI Lamongan	Jalan Kusuma Bangsa 7	-7.15453	112.30148	7	h
+RSU Asyifa Husada	Jalan Mandilaras 88, Pamekasan	-7.15488	113.48141	7	h
+Instalasi Bedah Sentral RSUD Jombang	Jalan Wahid Hasyim, Jombang	-7.55018	112.23735	7	h
+RSU Habibullah	Jl. Raya Tahunan, Grobogan	-7.16928	111.22144	7	h
+Rumdin Rsud Sampang	Sampang	-7.20154	113.25075	7	
+HCU RSUD Sidoarjo	Sidoarjo	-7.46472	112.71555	7	
+RSUD dr. Soebandi	Jl. DR. Soebandi No.124, Jember	-8.15091	113.71548	7	h
+Rsu Mulia Medical Center	Jalan Pasir Putih Bletok	-7.73411	113.78582	7	h
+IGD RSUD Sukoharjo	Jalan Dr.Muwardi, Sukoharjo	-7.68340	110.85041	7	
+IGD RSUD Karanganyar	Jalan Laksda Jl. Yos Sudarso, Karanganyar	-7.59104	110.94846	7	h
+Rsud Sidoarjo Igd Lantai 2	Sidoarjo	-7.46609	112.71637	7	
+Ruang Perinatologi Rsud Blambangan Banyuwangi	Banyuwangi	-8.20793	114.36604	7	
+RDI RSUD Negara	Jalan Wijayakusuma, Jembrana	-8.35513	114.62187	7	h
+Poli Mata RSUD Dr. Soetomo Surabaya	Surabaya	-7.26695	112.75684	7	h
+Rsud Bojonegoro	Bojonegoro	-7.15563	111.88486	7	h
+Ruang Mawar Merah Putih RSUD Sidoarjo	jl hang tuah gg pulo sidoklumpuk, Sidoarjo	-7.46588	112.71519	7	h
+RSU Muhammadiyah Bandung Tulungagung	RS. Muhammadiyah Bandung, Regol, Indonesia, 66274, Tulungagung	-8.17479	111.77388	7	h
+RSU Mitra Delima	Jl. Raya Bulupayung No. 1B Krebet Bululawang, Malang Kabupaten	-8.11373	112.63969	7	h
+RSUD dr Sutomo	Surabaya	-7.25638	112.72729	7	h
+rsud_drdarsono	Jalan Jenderal Gatot Subroto 52, Pacitan	-8.19575	111.10174	7	h
+Instalasi Kedokteran Forensik Rsud Sidoarjo	Jalan Mojopahit 667, Sidoarjo	-7.46521	112.71571	7	
+RSUD Tamberu	Pamekasan	-6.90048	113.48582	7	h
+RSUD mumbulsari	Mumbul, Jember	-8.25744	113.74586	7	h
+Puri Rahayu RSUD Negara	Jembrana	-8.35487	114.62074	7	
+Picu ,, Rsud Sidoarjo	Sidoarjo	-7.46580	112.71588	7	h
+Rsu Sumberglagah	Mojokerto Kabupaten	-7.60730	112.54156	7	
+RSUD dr.wahidin New	Jalan Raya Surodinawan kec.prajurit kulon, Mojokerto Kota	-7.49070	112.41974	6	h
+RSU Muhammadiyah Bandung Tulungagung	RS. Muhammadiyah Bandung, Regol, Indonesia, 66274, Tulungagung	-8.16916	111.78339	6	h
+RSUD Besuki	Besuki, Situbondo	-7.71067	114.00686	6	
+Rsud Panggul Kab. Trenggalek	Jalan Raya Panggul 98, Trenggalek	-8.23549	111.45541	6	h
+Poli Mata RSU Haji	Jalan Manyar Kertoadi, Surabaya	-7.28316	112.77990	6	
+Dep/SMF ILmu Kesehatan Anak FKUA/RSUD Dr. Sutomo Surabaya	Jalan Prof Dr Mustopo 8, Surabaya	-7.26770	112.75938	6	h
+Forensik RSUD Dr Soetomo	Jl. Mayjen Prof. Dr. Moestopo No.6-8, Surabaya	-7.26845	112.75977	6	h
+RSUD Kayen Pati	Jl. Rumah Sakit No 1, Kayen, Pati	-6.87818	110.99454	6	h
+Masjid Ibnu Sina RSU Haji Surabaya	Jalan Kertoadji, Surabaya	-7.28911	112.77282	6	m
+Poli Bedah Mulut RSUD Pare	Kediri	-7.76118	112.17934	6	h
+RSUD Dr. Moch. Suwandi	Jalan Tambak Rejo, Surabaya	-7.23506	112.76002	6	h
+Gedung Serbaguna RSUD Dr Soedono	Jalan Sumbawa 6, Madiun Kota	-7.62710	111.52467	6	
+IGD RSUD Pacitan	Jalan A. Yani 51, Pacitan	-8.19647	111.10061	6	h
+Pintu Barat RSUD Kertosono	Jl. Panglima Sudirman, Nganjuk	-7.59995	112.09405	6	h
+RSUD Gambiran	Jalan KH Wahid Hasyim 64, Kediri Kota	-7.81762	112.00515	6	h
+RSUD .Dr.HARJONO Ponorogo	Jl.raya ponorogo -pacitan	-7.90627	111.46082	6	h
+Gedung Paviliun VIP RSUD Dr Soegiri	Jl. Kusuma Bangsa, Lamongan	-7.11673	112.41000	6	h
+Kelas 1 Tulip lantai 3 RSUD Sidoarjo	Jalan Majapahit 667, Sidoarjo	-7.46498	112.71568	6	
+RSUD Sogaten	Jalan Campur Sari 12, Madiun	-7.61231	111.51888	6	h
+Kantor Direktur RSUD dr Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26603	112.75810	6	
+RSU Pandanarang Boyolali	Surakarta	-7.55687	110.86432	6	h
+RSUD Dr. R. Soeprapto	Jl. Ronggolawe No.50, Blora	-7.15174	111.58508	6	h
+IRD RSU Dr.Soetomo Sby	Surabaya	-7.31615	112.75867	6	h
+Seruni B RSUD Dr. Soetomo	Jl. Airlangga No.29, Surabaya	-7.26950	112.75829	6	h
+Poli Rawat Jalan RSUD Dr H Koesnadi	Jl. Khairil Anwar No.175b, Bondowoso	-7.91806	113.81446	6	h
+Rumah Dinas Direktur RSUD dr.Soediran Mangun Sumarso Kabupaten Wonogir	Jl. Jenderal Ahmad Yani, Wonogiri	-7.80472	110.91658	6	
+Kantin & Cafe poliklinik eksekutif RSUD Sidoarjo	Jl. Mojopahit No.667, Sidoarjo	-7.46504	112.71690	5	f
+Poli Bedah RSUD Ngudi Waluyo	Jalan Dr. Sucipto 5, Blitar Kabupaten	-8.08213	112.31664	5	h
+RSUD Sumenep Madura	Sumenep	-7.02109	113.87324	5	h
+Bidang Pelayanan Medik RSUD Dr. Soetomo	Jalan Mayjen Prof Dr Moestopo 6, Surabaya	-7.26641	112.75861	5	h
+OK Central RSUD Kabupaten Kediri	Kediri	-7.75974	112.17416	5	h
+Ruang Jiwa Sejahtera (RSUD dr. Soetomo)	Jalan Profesor Doktor Mustopo, Surabaya	-7.26917	112.76064	5	h
+RSUD ''Ngudi Waluyo'' Wlingi	Jawa Timur - Indonesia, Blitar	-8.08273	112.33578	5	h
+RSUD Mojokerto	Jl Surodinawan, Mojokerto	-7.49541	112.43877	5	h
+Rsud Soedono Madiun	Jalan Dr. Sutomo 59, Madiun	-7.67371	111.52354	5	h
+Poli Penyakit Dalam RSUD Syarifah Ambami Rato Ebu	Jalan Pemuda Kaffa 9, Bangkalan	-7.02913	112.75903	5	h
+RSUD Bangakalan	Junok, Bangkalan	-7.04308	112.77277	5	h
+RSUD Dungus Pemprov Jatim	Jl. Raya Dungus Kecamatan Wungu, Madiun	-7.64756	111.55077	5	h
+Incinerator RSUD Nganjuk	Jl. Dr. Sutomo III, Nganjuk	-7.60297	111.89587	5	
+Rsu Habibullah	Jl. Raya Tahunan, Grobogan	-7.17701	111.22012	5	
+RSUD Kepanjen,Malang	Malang Kabupaten	-8.12361	112.57877	5	h
+IBS RSUD Karanganyar	Karanganyar	-7.59108	110.94995	5	h
+RSUD ponorogo	Ponorogo	-7.80734	111.47054	5	h
+RSUD Surodinawan	Mojokerto	-7.48212	112.42145	5	h
+Poli Paru RSUD Dr. Soeroto	Jalan Dokter Wahidin No.14, Ngawi	-7.39216	111.44608	5	h
+Instalasi Bedah Central RSU Dr. Saiful Anwar	Jalan Jaksa Agung Suprapto 2, Malang	-7.96457	112.63169	5	h
+Rsudharjono_po	Jalan Raya Ponorogo-Pacitan, Ponorogo	-8.03722	111.41128	5	
+Apotik RSUD Jombang	Jl. KH. Wahid Hasyim No.52, Jombang	-7.54955	112.23643	5	h
+Ruang IT RSU Negara	Jalan Wijayakusuma, Jembrana	-8.35437	114.62018	5	h
+PONEK RSUD Jombang	Jl. KH. Wahid Hasyim Kepanjen, Jombang	-7.55014	112.23636	5	h
+Ruang Picu RSUD Rembang	Rembang	-6.70884	111.35766	5	h
+Lab PK Rsud Sampang	Jalan Rajawali 10, Sampang	-7.19687	113.24408	5	h
+UGD RSUD Sidoarjo	Surabaya	-7.31256	112.73807	5	h
+RSUD Sudarsono	Pasuruan	-7.65661	112.89249	5	h
+RSUD Sidoarjo	Malang	-8.03747	112.63789	5	h
+Ruang Delima RSUD Dr. Harjono Ponorogo	Jalan Raya Ponorogo - Pacitan, Madiun	-7.63117	111.54335	5	h
+RSUD Hardjono Ponorogo	Jalan Dr Cipto Mangunkusumo 80, Ponorogo	-7.85397	111.46696	5	h
+R. Cempaka, RSUD dr. R. Soetrasno Rembang	Jalan Pahlawan, Rembang	-6.70903	111.35814	5	h
+RSUD Dr. Soetomo Kediri	Jl. Mayjend Sungkono No.44, Kediri Kota	-7.80885	112.00922	5	h
+UGD RSUD Pamekasan	Pamekasan	-7.18214	113.47880	5	h
+RSUD dr. H. Slamet Martodirdjo Pamekasan	Jalan Raya Tlanakan 1, Pamekasan	-7.19605	113.47234	5	h
+Ruang Anggrek RSUD Balung	Balung, Jember	-8.27377	113.53915	5	h
+Poli THT RSUD Dr.Soetomo	Surabaya	-7.24862	112.73422	5	h
+ICU RSUD Purwodadi	Grobogan	-7.08255	110.91568	5	h
+Poli Jiwa Rsud Jombang	Jl. KH. Wahid Hasyim, Jombang	-7.54987	112.23650	5	h
+RSUD Kota Mojokerto	Jalan Gajahmada, Mojokerto	-7.46414	112.43967	5	
+PKRS RSUD Waru Pamekasan	Pasean	-6.97493	113.53941	5	
+RSUD Dr. Wahidin Sudirohusodo	Jalan Gajah Mada 100, Mojokerto	-7.46874	112.43918	5	h
+RSUD Sidoarjo Paviliun Alamanda 9	Jalan Mojopahit, Surabaya	-7.26865	112.79408	5	h
+VVIP Graha Waluya RSUD Jombang	Jalan wahid hasyim, Jombang	-7.54783	112.23642	5	h
+Masjid Asyifa Rsud Bangil	Pasuruan	-7.60619	112.81831	5	m
+Ruang Sidang SMF Mata RSUD Dr.Soetomo	Jalan Prof. Dr. Moestopo, Surabaya	-7.27044	112.75954	5	
+Dept. Bedah RSUD Dr. Soetomo	Jl. Dharmawangsa, Surabaya	-7.27550	112.75536	5	
+POSA RSUD dr.SOETOMO SURABAYA	Jalan Prof Dr Mustopo 8, Surabaya	-7.26610	112.75896	5	h
+RSU Dr.Soedono	Jalan Dr.Soetomo, Magetan	-7.68299	111.47291	5	h
+Poli Bedah Urologi-RSUD Ibnu Sina	Jalan Dr. Wahidin Sudirohusodo, Gresik	-7.16850	112.60150	5	h
+Poli Bedah Urologi-RSUD Ibnu Sina	Jalan Dr. Wahidin Sudirohusodo, Gresik	-7.17463	112.60750	5	h
+Gerbang Belakang RSU Karsa Husada Batu	Unnamed Road, Batu	-7.87341	112.52384	5	h
+Rsu Fastabiq Sehat Pku Muhammadiyah Pati	Tambakromo	-6.87530	111.00731	5	
+Paviliun Kemuning RSUD Dr. Moh. Saleh	Jalan RA. Kartini, Probolinggo	-7.77784	113.22722	5	h
+RSUD dr. soedarso	Jalan Dr. Soedarso 1, Sidoarjo	-7.34099	112.73842	5	h
+RSUD Prof. Dr. Soekandar	Jalan Hayam Wuruk 42, Mojokerto	-7.46042	112.43457	5	h
+Poliklinik Kebidanan Dan Kandungan RSUD Negara	Jalan Wijayakusuma, Jembrana	-8.35692	114.62719	5	h
+Bank BRI KK RSUD Blora	Jl. Dr. Sutomo No.54, Blora	-6.96776	111.42152	5	a

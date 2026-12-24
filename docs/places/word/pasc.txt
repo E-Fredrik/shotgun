@@ -1,0 +1,75 @@
+PASCO cafe	pacitan	-8.09286	110.98740	9	f
+Pascasarjana IAIN Madura	Unnamed Road, Pamekasan	-7.19742	113.47289	9	
+Pascasarjana IAIN Ponorogo	Jl. Pramuka No.156, Ponorogo	-7.86350	111.49181	9	
+Pasco Bojonegoro	Jalan Wahidin 83, Bojonegoro	-7.15273	111.88439	9	c
+Pascasarjana FBE UBAYA	Jln. Raya Kalirungkut, Surabaya	-7.31649	112.79078	9	
+Gedung Pascasarjana IAIN Kudus	Jl. Gondangmanis No.2, Kudus	-6.80198	110.87955	9	
+Pascasarjana Unisma	Jalan Mt Haryono 182, Malang	-7.94266	112.60957	9	
+Pascasarjana STIESIA	Soto Ayam Samping Barat Kampus Stiesia, Jalan Manyar Kartika, Surabaya	-7.28976	112.76636	9	
+Pascasarjana UII DALWA	Jalan Raya Raci 51, Pasuruan Kabupaten	-7.60492	112.82594	9	
+Sekolah Pascasarjana UB	Jalan Mt Haryono 169, Malang	-7.94954	112.61443	9	
+Pascasarjana Undar	Jl. Presiden KH. Abdurrahman Wahid, Jombang	-7.53946	112.24763	9	
+Pascasarjana IAI Al Khoziny Sidoarjo	Jl. KH. Hamdani, Siwalanpanji, Buduran, Sidoarjo	-7.43023	112.72863	9	
+Pascasarjana Universitas Jember	Jalan Kalimantan 37, Jember	-8.15915	113.71439	9	
+Gedung Pascasarjana UNESA	Jl. Lidah Wetan, Surabaya	-7.30244	112.67337	9	
+Pascamp Park	Cawan Paspan Glagah Banyuwangi	-8.20501	114.31939	9	
+Pascamp Park	Cawan Paspan Glagah Banyuwangi	-8.21197	114.33591	9	
+Pascasarjana UIN Kediri	Jalan Sunan Ampel 7, Kediri	-7.85089	112.02454	9	
+Pascasarjana Universitas Jember	Jalan Kalimantan 37, Jember	-8.16350	113.71265	9	
+Gedung Pasca Sarjana	UPN Veteran, Surabaya	-7.33277	112.78635	8	
+Pascasarjana UNIPA	Jalan Dukuh Menanggal, Surabaya	-7.34397	112.72186	8	
+Pascasarjana Terapan Pens	Jalan Raya ITS Keputih Sukolilo, Surabaya	-7.27659	112.79371	8	
+Pascasarjana Al Qolam Malang	Putat Lor Kel., Gondanglegi, Malang Kabupaten, Indonesia	-8.15725	112.64417	8	
+Pascasarjana UNS	Jl. Ir. Sutami No.36 A, Surakarta	-7.55703	110.85680	8	
+Pascasarjana & Doktoral FEB	Gedung F Fakultas Ekonomi dan Bisnis, Malang Kota	-7.95168	112.61479	8	
+Pascasarjana Unigres	Jl. Arif Rahman Hakim Gresik No.2B, Kramatandap, Gapurosukol	-7.16540	112.65469	8	
+Pascasarjana UNISKA	Jl. Sersan Suharmaji, Kediri Kota	-7.84565	112.00665	8	
+Jus Buah dan Pasco kiya	Jl. Batoro Katong depan Mediabook No.32, Ponorogo	-7.86136	111.47768	8	f
+Alumni Pascasarjana Unmer Malang	Jalan Terusan Raya Dieng 59, Malang	-7.97292	112.60846	8	
+Kompleks Kampus Pascasarjana UIN Maulana Malik Ibrahim Malang	Jalan Raya Dadaprejo, Batu	-7.90982	112.57748	8	
+Kompleks Kampus Pascasarjana UIN Maulana Malik Ibrahim Malang	Jalan Raya Dadaprejo, Batu	-7.91013	112.57240	8	
+Pasco Gajah Mada	Jl. Gajah Mada Jalan Krajan, Ponorogo	-7.87160	111.47365	8	f
+Kompleks Kampus Pascasarjana UIN Maulana Malik Ibrahim Malang	Jalan Raya Dadaprejo, Batu	-7.90633	112.57895	8	
+Kampus Pasca Sarjana IKHAC Pacet Mojokerto	Mojokerto Kabupaten	-7.63456	112.55270	8	
+Pascasarjana Universitas Negeri Malang	Jalan Ir Soekarno 3, Malang	-7.96384	112.61745	8	
+Gedung Sekolah Pascasarjana Universitas Negeri Malang	Jl. Cakrawala No.5, Malang Kota	-7.96092	112.61958	8	
+PASCA SARJANA UNAIR (Universitas Airlangga Surabaya)	Jalan Airlangga 4, Surabaya	-7.27159	112.75824	8	
+Perumahan Alam Sari Pasca UB	Jl. Joyo Agung, Malang Kota	-7.93862	112.58581	8	
+Pascasarjana UMM	Jalan Raya Mulya 4, Malang	-7.93835	112.60371	8	
+GreenSA Pasca Sarjana UIN Sunan Ampel Surabaya	Sidoarjo	-7.38046	112.75298	7	
+Pascasarjana Fakultas Hukum	Universitas Brawijaya, Malang Kota	-7.95022	112.61374	7	
+PT ACHMADI PASCA PERINTIS	jl mayjen sungkono 11, Kebomas	-7.19580	112.63748	7	
+Meeting Room Pascasarjana Untag Surabaya	Jl. Semolowaru No.45 Surabaya, Sukolilo	-7.29803	112.76717	7	
+Pascasarjana IAIN Kediri	Jalan Sunan Ampel 7, Kediri	-7.84784	112.02667	7	
+Pascasarjana Unika Widya Mandala Surabaya	Jalan Dinoyo 48A, Surabaya	-7.28368	112.74609	7	
+Gedung Pascasarjana Universitas Brawijaya	Jalan MT.Haryono, Malang Kota	-7.94793	112.61314	7	
+Pascasarjana ITS Surabaya	Plaza Dr. Angka lt. 3 Kampus ITS Sukolilo, Surabaya	-7.27965	112.79106	7	
+Gedung Pasca Sarjana UNEJ	Universitas Negeri Jember	-8.16508	113.71734	7	
+Program Studi Pascasarjana - Departemen Teknik Sistem Dan Industri	Kampus ITS Sukolilo, Surabaya	-7.29233	112.80180	7	
+Pasca_unair	Jl. Airlangga, Airlangga, Kec. Gubeng, Kota SBY, Jawa Timur, Surabaya	-7.27267	112.76038	7	
+Pasca Sarjana Universitas Brawijaya	jl veteeran malang	-7.94387	112.60287	7	
+Pascasarjana IAIN Kudus	Jalan Conge Ngembalrejo, Kudus	-6.79906	110.87949	7	
+Meeting Room Pascasarjana Untag Surabaya	Jalan Semolowaru 45, Surabaya	-7.29884	112.76521	7	
+Pascasarjana ITS Surabaya	Plaza Dr. Angka lt. 3 Kampus ITS Sukolilo, Surabaya	-7.29944	112.77960	7	
+Universitas Muhammadiyah Malang Pasca Sarjana	Gedung GKB IV, Kampus III, Jl. Raya Tlogomas No.246, Malang Kabupaten	-7.92195	112.60001	7	
+Bimbingan Belajar Pascal	Jl.KH.Wahid Hasyim No.10 RT.02 RW.02 Dkh. Jogowangsan desa K, Ponorogo	-7.94204	111.52437	7	
+Pascal Theory Photography	Jalan Soekarno Hatta 15, Malang	-7.93971	112.63232	6	
+Pascal Theory Photography	Jalan Soekarno Hatta 15, Malang	-7.96171	112.65337	6	
+Pascasarjana Fakultas Teknik	Fakultas Ilmu Administrasi Universitas Brawijaya Gedung B, J, Malang Kota	-7.94830	112.61350	6	
+Ampera Dep Pasca	Jl. MT. Haryono No.90, Malang Kota	-7.94821	112.61398	6	f
+Gedung pascasarjana unair	Dharmawangsa, Surabaya	-7.27247	112.75873	6	
+Pasca Sarjana Universitas Surabaya	Kampus UBAYA Tenggilis, Surabaya	-7.32182	112.76834	6	
+Pasca Sarjana UNTAG Surabaya	Surabaya	-7.29793	112.76743	6	
+Gedung Program Pascasarjana Ulumuddin Addimyati	Jl. Diponegoro, Malang Kabupaten	-8.13248	112.60822	6	
+Pasca sarjana psikologi UNAIR	Jalan dharmawangsa dalam, Sidoarjo	-7.37075	112.80106	6	
+Pascasarjana ITS	Gedung Program Pascasarjana ITS Kampus ITS Sukolilo, Jl. Ari, Surabaya	-7.28084	112.79549	6	
+Service Printer Laptop Komputer Malang - Pascom	Jalan Merpati Utara 28, Malang	-7.99298	112.62053	6	
+pascasarjana.uinsa.official	Jalan Jenderal A Yani 117, Surabaya	-7.32233	112.73425	6	
+Pascasarjana Universitas Kanjuruhan Malang	Jalan S Supriadi 48, Malang	-8.01257	112.62025	6	
+Kampus Program Pasca Sarjana Ikip Budi Utomo	Jl. Semeru No.9, Batu	-7.86871	112.52785	6	
+Pascasarjana UNIPMA	Jl. Auri, Madiun	-7.63321	111.54125	5	
+Kantor Direktur Pascasarjana Universitas Negeri Surabaya	Jl. Ketintang No.42, Surabaya	-7.31188	112.72649	5	
+Gedung Pasca Sarjana UNS Surakarta	Jalan Ir Sutami 36A, Karanganyar	-7.76715	110.85785	5	
+Pascasarjana UPN veteran Jatim	Jl. Raya Rungkut Madya Gunung Anyar, Sidoarjo	-7.34589	112.73771	5	
+Pasca Sarjana Ubaya	Surabaya	-7.27228	112.72195	5	
+Pascasarjana UMM	Jalan Bandung 1, Malang Kota	-7.96238	112.62533	5	

@@ -1,0 +1,5 @@
+Pniel Chapel	Jalan Bukit Harmoni 1, Malang Kabupaten	-7.95665	112.59673	8	m
+GPIB Pniel	Jl. Cemara, Pasuruan	-7.64090	112.91444	8	m
+GPIB Pniel Surabaya	Jl. Rajawali No.80, Surabaya	-7.23431	112.73120	8	m
+GBT Pniel	Jl. Genteng Kali No.59, RW.61, Surabaya	-7.25634	112.74172	6	m
+Greja GKPB Pniel Blimbingsari	Jalan Sutomo	-8.24657	114.51587	5	m

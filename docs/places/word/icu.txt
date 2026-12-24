@@ -1,0 +1,14 @@
+ICU Central	Jl. Gadung No.1, Surabaya	-7.30986	112.73811	9	h
+Ruang ICU RSUD Kra	Jalan Laksda Jl. Yos Sudarso, Karanganyar	-7.59113	110.94875	8	h
+ICU Rumah Sakit Khusus Infeksi	Kampus C Mulyorejo, Surabaya	-7.26974	112.78679	8	h
+ICU Central RSUD Jombang	Jalan Raya Gempolkrep Kepanjen Gedek Kec. Jombang, Kabupaten	-7.55003	112.23798	7	h
+Rs. Icu Persada Husada	Perum. Araya, Malang	-7.93497	112.65045	7	h
+Icu Rs.universitas Airlangga	Surabaya	-7.27007	112.78497	7	
+Ruang ICU RSI Madiun	Jalan Mayjend Sungkono, Madiun	-7.63252	111.51231	6	h
+ICU	Rsud Dr. Soetomo Surabaya	-7.26945	112.75695	6	h
+Icun BF	Kaligoro	-7.51114	112.51334	6	
+R.12 ICU RSSA Malang	Jalan Patimura, Malang Kota	-7.97132	112.63313	5	
+ICU Royal Hospital	Jl. Rungkut Industri I No.1, Surabaya	-7.32891	112.75087	5	h
+Icu	Koperasi Primkopal Rumkital Dr. Ramelan, Jalan Gadung 1, Surabaya	-7.30508	112.73701	5	h
+ICU RSUD Purwodadi	Grobogan	-7.08255	110.91568	5	h
+Ruang Tunggu ICU RS dr sutomo	Surabaya	-7.26942	112.75770	5	h

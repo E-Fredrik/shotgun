@@ -1,0 +1,21 @@
+Le Cafe Gourmand	Jl. Pregolan No.2, Surabaya	-7.26617	112.73992	9	c
+The Gourmet Supermarket	galaxy mall 3, Surabaya	-7.27266	112.74645	9	f
+The Gourmet Supermarket	galaxy mall 3, Surabaya	-7.26849	112.78400	9	f
+Wasana Thai Gourmet	San Antonio N1/72-76, Surabaya	-7.26549	112.80489	9	f
+The Gourmet Supermarket	galaxy mall 3, Surabaya	-7.26762	112.80360	9	f
+Meatshop and Gourmet	Jl. Darmo Permai Sel. I No.93, Surabaya	-7.28265	112.68869	9	f
+Le Goub Boutique	Ruko Griya Shanta Eksekutif, Jl. Soekarno Hatta Blk Mp No 52, Malang	-7.94208	112.62148	9	
+The Gourmet	Galaxy Mall 3, Jl. Dr. Ir. H. Soekarno No.3, Surabaya	-7.27632	112.78075	8	f
+Kedai Opa Gouw	Jl. Hayamwuruk No.84, Bojonegoro	-7.14728	111.88538	8	c
+Publicate Caffe Gourmet	Jl. Embong Malang No.78A, Surabaya	-7.25884	112.73444	8	c
+Le Cafe Gourmand	Jl. Mayjend. Jonosewojo, Surabaya	-7.29592	112.67587	8	c
+Goughrih Donuts	Jl. M.H. Thamrin No.26, Surabaya	-7.28125	112.73652	8	f
+GOUW AUTO TRANSMISSION CENTER (Bengkel Spesialis Transmisi Automatic)	Jl. Kawi No.23-25, Surabaya	-7.26131	112.72507	8	
+Pioneerindo Gourmet International	Jl. Kyai Tamin No.108, Malang Kota	-7.98907	112.63411	7	f
+Meat Shop & Gourmet	Jl. Darmo Permai Selatan I No. 93, Surabaya	-7.28264	112.68881	7	f
+Manta Seafood Gourmet	Jalan MH Thamrin 77-79, DR. Soetomo, Tegalsari, Surabaya, Ea	-7.28458	112.73853	7	f
+Warkop Tarik -Warunge Gouk	Jalan Raya Tarik 16, Sidoarjo	-7.45739	112.51717	7	c
+Le Goub Beauty	Jl Soekarno Hatta Ruko Griyashanta Eksekutif blok MP 52, Malang	-7.94222	112.62198	7	
+Le Goub Beauty	Jalan Soekarno Hatta 52, Malang	-7.93827	112.62917	6	
+Gourmand Coffee and Dessert	Surabaya	-7.29595	112.67603	6	c
+Siropen Gourmet	Jalan Mliwis 5, Surabaya	-7.23703	112.73618	6	f

@@ -1,0 +1,29 @@
+sategulembahloso	📍Depot Sate Gule Mbah Loso Kerten, Ngawi	-7.47722	111.34383	9	f
+Mamba'ul Hikmah	Ponpes Mamba'ul Hikmah Kerten Jalan NGAWI-JOGOROGO No.45 Bar	-7.47399	111.34296	9	
+SMP Negeri 2 Paron	Jalan Kamboja, RT.01/RW.01, Ngawi	-7.46034	111.35702	9	
+SMAN 1 Jogorogo	Jl. Raya Jogorogo-Ngawi	-7.47827	111.34015	9	
+Rgbkomputer Kerten	Jl. Raya Sirigan No.16, Ngawi	-7.47565	111.34232	9	
+Toko Umbasa	Jl. Jogorogo No.10, RT.10/RW.4, Ngawi	-7.47668	111.34211	8	f
+Depot Sate Gule Mbah Loso	Jl. Semen, RT.02/RW.04, Ngawi	-7.47722	111.34387	8	f
+SDN Semen 4	Jl. Ngreco Semen Babadan, Ngawi	-7.47987	111.34402	8	
+Puskesmas Teguhan-ER	Jalan Raya Paron, Ngawi	-7.47518	111.34383	8	h
+Karto Lampu	Jalan Paron-Jogorogo RT. 3 RW.4 Kerten, Ngawi	-7.47767	111.34122	8	
+Sekolah Dasar Semen4	Dsn. Ngreco, Desa Semen Kecamatan Paron Kabupaten Ngawi	-7.47550	111.35776	8	
+SMP Al Islam Pehnongko	Jalan Peh Nangka, RT. 001, Ngawi	-7.47985	111.35609	8	
+Es Pisang Ijo Pasar Kerten	depan pasar kerten, Jl. Jogorogo, Ngawi	-7.47530	111.34364	8	c
+Panglima Kumbang Sablon	Jl. Tempel Lor, Jawa	-7.46677	111.34432	8	
+Klinik Afifa	jalan raya Ngawi jogorogo, Kecamatan Paron	-7.47456	111.34473	7	
+lapangan teguhan	Dusun kerten, RT.12/RW.4, Ngawi	-7.47441	111.34399	7	
+Lancar Abadi	Ngawi	-7.47702	111.34812	7	s
+Pasar Kerten	kerten, Ngawi	-7.47532	111.34348	6	
+Lesehan Lestari	Jl. Semen, RT.02/RW.03, Ngawi	-7.47720	111.34943	6	f
+Gama Digital & Grafika	jalan raya Jogorogo (depan SMPN 1 Jogorogo), Ngawi	-7.47827	111.34015	6	
+Ababila Farm	Gg. Ababil Jl. Sulursewu Tengah, Ngawi	-7.46293	111.34650	6	
+Mushola Al Irsyad	Dsn. Semen Ds. Semen Rt. 003 Rw. 007 Kec. Paron Kab. Ngawi	-7.47752	111.35987	6	m
+Kedai Abadi	Ngawi	-7.47702	111.34852	6	c
+RA PSM Sulursewu	Sulursewu, Teguhan, Paron, Jawa	-7.46120	111.34024	5	
+Masjid Darussalam	Ngawi	-7.46061	111.34752	5	m
+MI Mambaul Hikmah	Ngawi	-7.47438	111.34238	5	
+Masjid Semen	Ngawi	-7.47669	111.35891	5	
+TPA AL AZIZ Sulursewu	Jl. Sulursewu Tengah, Jawa	-7.46131	111.34075	4	m
+Toko dan warung PUNOKAWAN	Jl. Sulursewu Tengah, Jawa	-7.46158	111.34229	4	f

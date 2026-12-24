@@ -1,0 +1,200 @@
+SMKS Al-Hikam	Jl. Raya Perum Tonjung No.01, Bangkalan	-7.03556	112.78699	9	
+SMK Negeri 2 Surabaya	Jl. Tentara Genie Pelajar No.26, Surabaya	-7.25843	112.72555	9	
+SMK Islamic Qon	GKB, Jl. Rantau Jl. Rantau Gg. Masjid No.1, Gresik	-7.14212	112.61516	9	
+Smk Kimia Industri	Jl. Barito No.5, Malang Kota	-7.96012	112.63989	9	
+SMK Lemuria	Jl. Wijaya Kusuma, No. 88, area sawah, Karangbener, kec. Bae	-6.76301	110.88257	9	
+Smk Dwija Bhakti 2 Jombang	Jl. Kusuma Bangsa No.74, Jombang	-7.55009	112.22704	9	
+Smkbinnuskaranganyar	Jl.ringroad Beji Bejen Karanganyar	-7.59123	110.95926	9	
+SMK Cor Jesu	Jl. Jaksa Agung Suprapto No.55, Malang	-7.96708	112.63223	9	
+SMK Palapa Pare	Jl. Dr. Sutomo No.67, Kediri Kabupaten	-7.76611	112.16713	9	
+SMK Produktif Al Islam	Jl. Jaya Srani No.17F/12, Malang Kabupaten	-7.96528	112.67065	9	
+SMK Asta Mitra Purwodadi	Jl. Raya Purwodadi - Pati No.KM.2, RT.07/RW.02, Grobogan	-7.06850	110.92519	9	
+SMKN 4 Probolinggo	Jalan Semeru 1 143, Probolinggo Kota	-7.77495	113.18161	9	
+SMK Negeri 4 Madiun	Jl. Mastrip No.27, Madiun Kota	-7.63226	111.52939	9	
+SMK-Unggulan	Jalan Sayid Sulaiman 153B, Jombang	-7.56193	112.34648	9	
+SMK Negeri 2 Malang	Jalan Veteran 17, Malang Kota	-7.95632	112.61565	9	
+SMK Pelayaran Hang Tuah Kediri	Jl. Tembus Timur GOR Joyoboyo, Kel. Banjarmlati, Kec. Mojoro, Kediri	-7.83285	111.99677	9	
+SMK Muhammadiyah 2	Jl. Penanggungan No.5, Kediri Kota	-7.81370	112.00065	9	
+SMK Shirothul Fuqoha	Jl. Jenderal Basuki Rahmat No.104, Malang Kabupaten	-8.17376	112.66150	9	
+SMK AL-IKHLAS Tarokan	Jl. Sriwijaya, Kediri Kabupaten	-7.72246	111.95410	9	
+SMK Mutu Kemlagi	Mojokumpul, Jl. Kepuh Sawo	-7.40027	112.40362	9	
+SMK NU Miftahul Falah	Jl. Jember No.202, Banyuwangi	-8.32620	114.10088	9	
+SMK Islam Mbah Bolong	Gendong Watugaluh, Jombang	-7.59253	112.20396	9	
+SMK Kristen Harapan Sejati	Jl. Puncak Sambisari III No.6-9, Surabaya	-7.27900	112.67590	9	
+Smki Assalam Jambewangi Blitar	JL. Raya Desa Jambewangi, Kecamatan Selopuro, Blitar	-7.01367	111.09375	9	
+SMK Negeri 1 Jepon	Jl. Jatirogo No.Km 1, Blora	-6.96894	111.47805	9	
+SMK Negeri 6 Surabaya	Jalan Raya Margorejo Indah 76, Surabaya	-7.31474	112.73891	9	
+SMK Negeri 1 Tekung	Jl. Raya Tukum No.45, Lumajang	-8.15827	113.25478	9	
+SMK Pesantren Darul Dakwah	Jalan Kamas Setyoadi 136, Mojokerto	-7.52116	112.41135	9	
+SMK Mabdaul Maarif	Jl. KH. Wahid Hasyim No.30, Jember	-8.25181	113.33949	9	
+SMK Kesehatan Bina Husada Surabaya	Jl. Rangkah VII No.76, Surabaya	-7.24606	112.76657	9	
+SMKS Darussalam Torjun	jl. bumi darussalam kec. torjun, Sampang	-7.15879	113.20559	9	
+SMK Islam Kunjang	Dsn. Prayungan, Kediri Kabupaten	-7.68742	112.19712	9	
+SMK Raden Rahmat	Jl. Hasanuddin No.79, Mojokerto Kabupaten	-7.52855	112.55557	9	
+SMK Labschool UNESA 1	Jl. Teratai No.4, Surabaya	-7.25556	112.75592	9	
+SMK Muhammadiyah 7 Kedungpring	Jalan KH Rowi 5, Lamongan	-7.17472	112.19283	9	
+SMK PGRI Blora	Jl. RA. Kartini No.38A, Blora	-6.96146	111.41319	9	
+SMK Negeri 2 Probolinggo	Jalan Mastrip 153, Probolinggo	-7.77149	113.21326	9	
+SMK Darussalam	Jl. Sambirono Wetan RT 08 RW 02, Sidoarjo	-7.38328	112.64633	9	
+SMK ISLAM An-Nuuru Tirtoyudo Malang	Jalan Pesantren 21, Malang	-8.24966	112.81799	9	
+SMK Negeri 1 Purwodadi	Jl. Pangeran Diponegoro No.24, Grobogan	-7.10329	110.91289	9	
+Smk Negeri Ngasem-Bojonegoro	Jl. Raya kalitidu, Ngasem	-7.18694	111.75906	9	
+Smksepuluhnopembersidoarjo	Jl. Raya Siwalanpanji, Kec. Buduran, Sidoarjo	-7.43322	112.72124	9	
+Smks Pgri 1 Kota Blitar	Jl. Kemuning No.44, Blitar Kota	-8.10824	112.16328	9	
+SMK NU 1 Babat	Jl. Industri No.33, Lamongan	-7.09833	112.24727	9	
+SMK Graha Madina	Jalan Kebon Agung 141, Malang	-7.89581	112.67476	9	
+SMK BP Subulul Huda Kembangsawit	Kembangsawit Rejosari Kebonsari, Madiun	-7.72557	111.47916	9	
+SMK BUDI UTOMO Kertosono	Jalan Supriadi 1, Nganjuk	-7.59247	112.10513	9	
+SMK Negeri 1 Kalitengah	Jl. Mahkota No.280, Lamongan	-7.00001	112.38626	9	
+SMK PGRI 13 Surabaya	Jl. Sidosermo Pd. IV E No.2, Surabaya	-7.30881	112.75150	9	
+SMK Negeri 1 Panji Situbondo	Jalan Gunung Arjuno 17, Situbondo	-7.70424	114.02235	9	
+SMK Muhammadiyah Randublatung	Jl. Diponegoro No.13, Blora	-7.20205	111.39095	9	
+Smk Bakti Indonesia Medika Jombang	Jalan Kemuning 57A, Jombang	-7.53281	112.23946	9	
+SMK Negeri 1 Jombang	Jalan Dr. Soetomo 15, Jombang	-7.55338	112.23470	9	
+Smk Ryo Yuwaraja	Jalan Soekarno Hatta 2, Lumajang	-8.09326	113.23537	9	
+SMK PGRI Rogojampi	Jl. Terminal Gitik Kec. Rogojampi Tlp./Fax (0333) 632693, Banyuwangi	-8.30265	114.29498	9	
+SMK Negeri 2 Bangkalan	Area Sawah, Jl. Halim Perdana Kusuma Bangkalan RT 01 %2F RW 	-7.04746	112.75430	9	
+SMK Dian Kirana 1 Sragen	Jl. Raya Sekowati Barat, Km. 2,5, Gambiran, Sine, Sragen	-7.42474	111.03059	9	
+SMK Al-Munawwir IIBS	JL. KH. Rofi'i Ma'shum No.35, Banyuwangi	-8.28635	114.20332	9	
+SMKS Ibnu Cholil	Jl. Halim Perdana Kusuma No.9, Bangkalan	-7.04961	112.74521	9	
+Smk Islam Terpadu Ibnu Katsir	Jl. kilometer 7 wisata Rembangan kemuning lor, kecamatan Arj	-8.10397	113.70634	9	
+SMK Negeri 2 Buduran	Jalan Siwalan Panji, Sidoarjo	-7.43746	112.72260	9	
+UPJ DKV SMKN Kasiman	Jln. Wonosari sambeng, Kasiman, Bojonegoro ,Jawa Timur, Indo	-7.13636	111.63188	9	
+SMK Al-ASYARIYAH Prambon Nganjuk	Watudandang - Prambon - Nganjuk	-7.68939	112.02013	9	
+SMK 4 Pancasila	Jl. Raya Suyitman, Jember	-8.34384	113.60629	9	
+Smk Ypm 3 Taman Sidoarjo	Jalan Raya Kludan 36A, Sidoarjo	-7.34756	112.69059	9	
+SMK Muhammadiyah 1 Lamongan	Jl. Veteran No.51, Lamongan	-7.12186	112.42224	9	
+SMK TPI Gedangan	Jl. Raden Kanjeng Jimat Barat No.1, Sidoarjo	-7.38793	112.72962	9	
+SMK Plus Sabilur Rosyad	masuk, Jl. Hang Tuah Gg. Pulo No.22, Sidoarjo	-7.45465	112.72031	9	
+SMK Tamansiswa	Jl. Panderman VIII, Mojokerto Kota	-7.45838	112.45270	9	
+SMK Ahmad Yani Gurah Kediri	Jl. Dr. Soetomo 47 Gurah Kediri, Kediri Kabupaten	-7.88505	112.09486	9	
+SMK Negeri 2 Magetan	Jl. Kemasan No.13, Magetan	-7.65816	111.32718	9	
+SMK Negeri 2 Kota Mojokerto	Jl. Raya Pulorejo, Mojokerto Kota	-7.46459	112.42332	9	
+SMKS Al-Mahrusiyah Lirboyo Kediri	Jalan Ngampel Raya 1, Kediri	-7.78985	111.99956	9	
+SMK Muhammadiyah 2 Taman Sidoarjo	Smk Muhammadiyah 1 Taman, Jl. Raya Sawunggaling, RT.04/RW.02, Sidoarjo	-7.36959	112.67889	9	
+Smk Karya Wates	Jalan Mujair 20, Kediri Kabupaten	-7.91961	112.13233	9	
+SMK Negeri 1 Ponorogo	Jl. Jenderal Sudirman No.10, RT.01/RW.02, Ponorogo	-7.87216	111.46409	9	
+SMK Negeri Kalibaru ( KAMPUS UNGU )	Jalan Jember 124, Banyuwangi	-8.29532	113.98842	9	
+SMKN 1 Pagerwojo	Jalan Raya Pagerwojo Ds. Mulyosari Pagerwojo, Tulungagung	-7.99760	111.81770	9	
+SMK Darul Ulum Purwodadi	Jl. Sido Asri, Pasuruan	-7.81690	112.74226	9	
+SMK MUTU Pandaan	Jl. Raya Pandaan - Bangil KM.02 Kebonwaris Pandaan, Pasuruan	-7.68189	112.69746	9	
+SMKN Jateng DI PATI	Jalan Raya Pati-Tlogowungu 5	-6.73073	111.02114	9	
+SMK Swadaya Milenial	Jl. Raya Kesamben No.8, Jombang	-7.46065	112.33724	9	
+SMK Islam Krembung	Jl. Raya Rejeni, Sidoarjo	-7.51340	112.64066	9	
+SMK Negeri Mojoagung	Jl. Raya Veteran No.66, Jombang	-7.56950	112.35506	9	
+SMK PGRI 1 Bangkalan	Jl. Kapten Syafiri No.17, Bangkalan	-7.02696	112.75898	9	
+Smk Pgri 1 Nganjuk	Jalan Barito 112, Nganjuk	-7.58443	111.90498	9	
+SMK Negeri 5 Bojonegoro	Jalan Desa, Bojonegoro	-7.15746	111.91506	9	
+SMK Pendidikan Jombang	Jl. Kauman No.46, Jombang	-7.49447	112.16926	9	
+SMK Negeri 1 Probolinggo	Jl. Mastrip No.357, Probolinggo Kota	-7.78165	113.21191	9	
+SMK Assalamah Pati	Jl. Panunggulan No.17B, Pati	-6.75962	111.04299	9	
+Smk A. Yani Kampus 2	Jalan Mastrip 194, Probolinggo	-7.77604	113.21310	9	
+SMK Al-Inabah	Jl. Harapan Jaya, Ponorogo	-7.82251	111.46994	9	
+SMK Al-Azhar	Jl. Imam Syafi'i No.45, Banyuwangi	-8.30434	114.13801	9	
+SMK Nurul Islam Gresik	61151, Jl. Kyai H. Syafiꞌi Jl. Raya Sukomulyo No.21, Gresik	-7.13521	112.61326	9	
+SMK Pancasila Mojowarno	Jalan Windu 9, Jombang	-7.64024	112.30085	9	
+SMK PGRI Wlingi	Jl. Panglima Sudirman No.86, Blitar	-8.08639	112.31868	9	
+SMK Hasyim Asy'ari	Jalan Masjid Min, Mojogeneng, Jatirejo, Mojokerto Kabupaten	-7.57841	112.44096	9	
+SMK 45 Surabaya	Jalan Jojoran I 46, Surabaya	-7.27261	112.76426	9	
+SMK Roudlotus Sholihin Pucuk	RT.01/RW.01, Lamongan	-7.10829	112.29280	9	
+SMK Nurul Huda Mangunsari	Jl. Pesantren No. 178 Mangunsari Tekung Lumajang	-8.19526	113.28289	9	
+SMKN 1 Sukapura Kab. Probolinggo	JL.Raya Bromo Kec. Sukapura, Probolinggo	-7.87385	113.06068	9	
+SMK Muhammadiyah 5	Jl. Bromo Gg. Masjid, Malang Kabupaten	-8.12520	112.56262	9	
+SMK Nusantara	Jalan K H Shobari 48, Jombang	-7.60486	112.26076	9	
+SMK Unggulan Al Kamal	Jl. KH Mansyur No.09, Blitar Kabupaten	-8.08297	112.02259	9	
+SMK Negeri 2 Purwodadi	Jl. MH. Thamrin No.50, Grobogan	-7.10600	110.90818	9	
+SMKN1 Driyorejo Community	JL. MIRAH DELIMA KOTA BARU DRIYOREJO (KBD) GRESIK	-7.32937	112.63930	9	
+SMK Muhammadiyah 7 Gondanglegi	Jl. KH. Ahmad Dahlan No.20, Malang Kabupaten	-8.17211	112.64455	9	
+SMK Itaba	R.A Timur Jl. RA. Mustika, Sidoarjo	-7.40784	112.73771	9	
+SMK An Nur Al Muntahy	Jl. KH. Muntaha Kembang Jeruk Banyuates Sampang	-6.89762	113.15971	9	
+SMK Pelayaran Muhammadiyah Tuban	Jl. HOS Cokroaminoto Gg. Dondong No.23, Tuban	-6.90702	112.06887	9	
+SMK Miftahul Hikmah	Jl. Miftakhul Hikmah, Tuban	-7.05543	111.79531	9	
+SMKS KH Abdul Muiz	68359, Jl. Raya Kalianget No.Km. 153, Situbondo	-7.73746	113.66294	9	
+SMK NU 1 Pesanggaran	Dusun Ringinsari, RT.005/RW.001, Banyuwangi	-8.57932	114.10336	9	
+SMK Negeri 1 Slahung	Jl. Macan Tutul, Ponorogo	-8.01027	111.42114	9	
+SMK Hasanuddin Pare	Jl. Kelapa No.84, Kediri Kabupaten	-7.77060	112.20721	9	
+Smk Negeri Wonosalam	JL. ANJASMORO WONOSALAM, Jombang	-7.68850	112.35809	9	
+SMK Al Baisuny	Jl. Raya Ps. Perreng Tlokoh, Bangkalan	-6.99855	113.08102	9	
+SMK Muhammadiyah 2 Wuryantoro	Jl. Melati 5, Wonogiri	-7.90256	110.86490	9	
+SMK Negeri Jenawi	menjing, RT 01/RW 02, Menjing, Jenawi, Karanganyar	-7.53695	111.11811	9	
+SMK Akhmad Yani Kota Mojokerto	Jalan Irian Jaya 3, Mojokerto	-7.48456	112.43588	9	
+SMK Negeri 1 Kunduran	Jl. Doplang, Blora	-7.05545	111.23199	9	
+Smkmduta	Jalan Raya Sawunggaling 121, Sidoarjo	-7.36950	112.67899	9	
+SMK SORE 1 Ponorogo	JL. M. Haryono No.131, Ponorogo	-7.85348	111.45922	9	
+SMK Kartini Jember	Jl. Letjen Sutoyo No.30, Jember	-8.19110	113.70461	9	
+SMK Triyasa Surabaya	Jl. Kapasari Pedukuhan X No.24, Surabaya	-7.24594	112.75453	9	
+SMK Kesehatan Bakti Indonesia Medika	Jl. Raya Sumbergempol No.20, Tulungagung	-8.08145	111.93863	9	
+SMK Negeri 2 Pati	JL. GEMBONG KM 4 RENDOLE TROMOL POS 5, Pati	-6.74009	111.03497	9	
+SMK Negeri 2 Jombang	Jl. Bupati Raa Soeroadiningrat No.6, Jombang	-7.55591	112.23433	9	
+SMK Wiyata Mandala Kepung	Jl. Pare Kandangan No.1945, Kediri Kabupaten	-7.76504	112.27470	9	
+SMK Negeri 2 Bojonegoro	Jl. Patimura No.3, Bojonegoro	-7.16096	111.87762	9	
+SMKS Cluring	Jalan Karangrejo No.10, Banyuwangi	-8.43256	114.21539	9	
+SMK Muhammadiyah 6 Tirtomoyo	Jl. Raya Tirtomoyo, Wonogiri	-7.94962	111.06544	9	
+Smk Tamansiswa Surabaya	Jl. Lempung Mulyo, Surabaya	-7.26402	112.67308	9	
+Smk Krian 1 Sidoarjo	Jalan Raya Wonoayu 38, Sidoarjo	-7.42731	112.58904	9	
+SMK Al Muniroh	Jl. Ujung Pangkah, Gresik	-6.92080	112.55885	9	
+SMK Farida Adz-Dzikraa	Jl. Banyuwangi No.KM. 210, Situbondo	-7.72783	114.13227	9	
+SMK Negeri 3 Surabaya	Jalan Jenderal Ahmad Yani 315, Surabaya	-7.34380	112.72946	9	
+SMK Bhakti Pacet	Jl. Bung Tomo No.85, Mojokerto Kabupaten	-7.60610	112.53172	9	
+SMK 17 Agustus 1945 Surabaya	Jl. Nginden Semolo No.44, Surabaya	-7.30000	112.76659	9	
+SMK Negeri 1 Kedawung	Jl. Bend. No.RT.04, Sragen	-7.47627	111.04974	9	
+SMK Asy-Syafi'iyyah Pakisaji	Jl. Sidodadi No.23, Malang Kabupaten	-8.03177	112.62116	9	
+SMKN 3 Jember	Jl. DR. Soebandi No.31, Jember	-8.15189	113.70263	9	
+SMK Negeri 1 Pamekasan	Jl. Pintu Gerbang No.157, Pamekasan	-7.14502	113.47810	9	
+SMK Negeri 3 Bojonegoro	Jl. Panglima Polim No.49, Bojonegoro	-7.16346	111.87803	9	
+SMK Kesehatan Surabaya	Jalan Medokan Semampir 27, Surabaya	-7.30751	112.79446	9	h
+SMK Negeri Gudo	Jl. Pawiyatan No.06, Jombang	-7.62969	112.18726	9	
+Smk Siang 1 Bojonegoro	Jl. DR. Suharso, Bojonegoro	-7.15800	111.88878	9	
+SMK Muhammadiyah Watulimo	JL. Raya Prigi Desa Margomulyo, Jl. Raya Prigi, Trenggalek	-8.27477	111.71443	9	
+SMK 17 Agustus 1945 Genteng	Jl. R Supono, Banyuwangi	-8.36224	114.13432	9	
+SMK Burhanul Abrar	JL. Gunung Krakatau, No. 11, Rawan Barat, 68356, Situbondo	-7.73643	113.68481	9	
+SMK Kesehatan Bakti Indonesia Medika Blitar	Jl. Raya Desa Pojok-Garum, Blitar	-8.07406	112.20779	9	
+SMK Nasional Mojosari	Jalan Pemuda 6 A/9, Mojokerto Kabupaten	-7.50961	112.56150	9	
+SMK Nurur Rofi'	Jalan Sucipto 4, Situbondo	-7.70520	114.00594	9	
+SMK Negeri 3 Batu	Jl. Terusan Metro, Batu	-7.85222	112.51906	9	
+Smk Pgri 10	Jl. Simolawang Baru No.59, Surabaya	-7.23743	112.75361	9	
+SMK Muhammadiyah Jember	Jalan Panglima Besar Sudirman 31, Jember	-8.16030	113.70851	9	
+SMKN 1 Bandung Tulungagung	Jalan Desa Bantengan, Ds. Bantengan, Kec. Bandung, Tulungagung	-8.16990	111.75880	9	
+Smkn 8 Surabaya	Jalan Kamboja 18, Surabaya	-7.25317	112.74580	9	
+SMK Al Hidayah Wonorejo	Jl. KH Abdul Mu'thi, Pasuruan Kabupaten	-7.71214	112.79463	9	
+SMK Haya	Jalan Raya Ngetal 32, Trenggalek	-8.09015	111.58641	9	
+SMK Balung Technology	Jl. Rambipuji - Balung, Jember	-8.26270	113.54414	9	
+SMK SPP Negeri 1 Tegalampel Bondowoso	Jalan Gunung Purnama 19, Bondowoso	-7.88823	113.82789	9	
+SMKN 1 Kismantoro	Jalan Purwantoro-Pakisbaru Km.7, Wonogiri	-7.88987	111.25362	9	
+SMK Maqna'ul Ulum Sukowono	Jl. Trunojoyo No.72, Jember	-8.08165	113.83028	9	
+XI TKJ 1 (SMKN 1 Turen)	Jalan Panglima Sudirman 41, Malang	-8.16875	112.69021	9	
+Smkn 1 Gunem	JL. Gunem-Tegaldowo, Rembang	-6.85318	111.50459	9	
+Smkn 3 Batu	Jl. Terusan Metro Sumberejo, Batu, Indonesia	-7.85222	112.51906	9	
+SMK Al Inayah Purwosari Pasuruan	Jl. Majid Kemantren Purwpsari, Pasuruan	-7.65345	112.68761	9	
+SMK Maskumambang 1	Jalan Raya Ponpes Maskumambang, Sembungan Kidul, Gresik	-7.00344	112.50632	9	
+SMK Fathul Hidayah	Jl. Imam Bonjol, Lamongan	-7.01856	112.27586	9	
+SMK Negeri Poncol	Jl. Raya Genilangit - Poncol, Magetan	-7.71565	111.23405	9	
+SMK Muhammadiyah 1 Gresik	Jl. Raya Bungah No.Km.17, Gresik	-7.05166	112.57501	9	
+Smk Dr. Soetomo	Jl. Jaksa Agung Suprapto No.2, Nganjuk	-7.60056	111.89975	9	
+SMK Karya Dharma 1 Trenggalek	JL. KAWAK, Trenggalek	-8.08080	111.71169	9	
+SMK Terpadu Al-Ishlahiyah	Jl. Kramat No.81, Malang Kabupaten	-7.89156	112.66164	9	
+SMK Negeri 3 Pacitan	Jl. Letjen R. Suprapto No.47, Pacitan	-8.20372	111.09294	9	
+SMK Kusuma Negara	Jalan Panglima Sudirman No. 01 Klinter Pelem Kertosono, Ngan	-7.60479	112.07952	9	
+SMK Negeri 1 Sampang	Jl. Suhadak No.11 A, Sampang	-7.19008	113.25546	9	
+SMK Negeri 1	Jalan Raya Kedungsari Magersari, Mojokerto Kota	-7.46954	112.45670	9	
+SMK Tribakti Kunjang	Unnamed Road, Kediri Kabupaten	-7.65671	112.15804	9	
+SMK Negeri 2 Tuban	Tuban	-6.90392	112.06826	9	
+Smks Raudlatul Jannah	JL. RY. KLASEMAN DS. JATIADI, Probolinggo	-7.78695	113.34207	9	
+Smks Hidayatul Ummah	Jalan Raya Balongpanggang 23, Gresik	-7.26698	112.45642	9	
+SMK PPS 1 Ngrambe	Jalan Terminal 1a, Ngawi	-7.51545	111.20406	9	
+Smkn 1 Cepu	Jalan SMEA 14A, Srikaton, Balun, Cepu, Kabupaten Blora	-7.16092	111.58772	9	
+SMK Islam Tikung	JL. Raya Mantup, No. 96, Tikung, Jl. Raya Mantup, Lamongan	-7.17622	112.39625	9	
+SMK Muhammadiyah 4 Kalisat	Jln. Semeru No 12 Krajan II Kec. Kalisat SMK Muhammadiyah 4 , Jember	-8.12851	113.80888	9	
+SMK Al-Amien Tegal	Kompleks PONPES Al Amien Tegal Prenduan Pragaan, Sumenep	-7.09817	113.67690	9	
+SMK PSM Warujayeng	Jalan KH Wahid Hasyim 267, Nganjuk	-7.63786	112.03576	9	
+SMK PSM Randublatung	onggososro no.27, Jl. Nogososro, Blora	-7.20525	111.38602	9	
+SMK AL-Falah Gondanglegi	Jalan Sumber Ilmu 4, Malang	-8.13866	112.61395	9	
+SMK Harapan Bangsa	Jl Pontren Bustanul Ulum 2 Pangerreman Batumarmar, Pamekasan	-6.99204	113.51855	9	
+SMK Daya Wangsa Wonogiri	Jl. Raya Wonogiri - Ngadirojo km 8	-7.81466	111.00066	9	
+SMK National Media Center	Jl. Simpang Candi Panggung No.133, Malang	-7.93475	112.61341	9	
+SMK Muhammadiyah 08 Paciran	Jl. Raya Daendels KM 74.2 SBY Paciran, Lamongan	-6.88741	112.44194	9	
+SMK Islam 2 Durenan	Jl. Raya Kendalrejo No.28, Trenggalek	-8.12154	111.79491	9	
+SMK Muhammadiyah 02 Paleran	Jl. Raya Gambirono No.2, Jember	-8.21509	113.50103	9	
+SMK Negeri 12 Malang	Jalan Pahlawan, Balearjosari, Kecamatan Blimbing, Kota Malang	-7.92494	112.65886	9	
+PPDB SMK Nganjuk	ati, Katerban, Kec. Baron, Kabupaten Nganjuk, Jawa Timur 643	-7.58252	112.02383	9	
+SMK Budi Utomo	Jombang	-7.57570	112.16383	9	

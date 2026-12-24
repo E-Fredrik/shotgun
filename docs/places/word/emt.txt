@@ -1,0 +1,6 @@
+Enggal Motor Part EMTP	Jalan Jenderal Gatot Subroto 23, Pacitan	-8.20715	111.09229	8	
+Emtax	Gedung Graha EMG Lantai 3 Nomor 6, Jl. Tumenggung Suryo No.3, Malang Kota	-7.96430	112.64011	8	
+Depo Emtycon Greges Jaya 2	Jalan Greges 2, Surabaya	-7.22766	112.68063	7	
+Emte Accu	Jalan Kawi 43, Kediri	-7.66416	112.11691	6	
+Emti Galeri	Jl. Pamenang No. 68, Katang, Kediri Kabupaten	-7.80049	112.04603	5	
+Emti Galeri	Jalan Pamenang 68, Kediri	-7.80611	112.04369	5	

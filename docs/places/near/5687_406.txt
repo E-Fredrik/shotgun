@@ -1,0 +1,48 @@
+Stasiun Arjasa	Jl. Supriyadi, Jember	-8.12948	113.74277	9	
+Aghniya Busana	Asri 5, Perum No.RT/RW 05 Blok A1, Jember	-8.12174	113.74097	9	
+POS SAR Jember	Jl. Supriyadi Arjasa Jember	-8.12791	113.74414	9	
+Layar Ponsel	Jl. Sultan Agung No.100, Jember	-8.12124	113.74695	9	
+Pusat Khitan Sunat	Jalan Kalisat 13 Arjasa, Jember	-8.12126	113.74841	9	
+YDSF Jember	Jl. Kalisat No.24, Jember	-8.12147	113.74856	9	
+Bengkel Mobil Extra Joss	Perum Arjasa Asri 4, RT.4/RW.5, Jember	-8.12261	113.74172	9	
+Warung Lastri	Jl. Supriadi No.109, Jember	-8.12520	113.74487	9	f
+Pasar Arjasa	Jl. Letnan Suprayitno, Jember	-8.12187	113.74604	8	f
+Warung Sate Bu Wasil	Jl. Supriadi, Jember	-8.12280	113.74613	8	f
+Masjid Al Hidayah Baratan Jember	Jalan Rasamala Baratan Jember	-8.12791	113.74408	8	m
+Bengkel Hamid Jaya Motor	Jl. Mawar No.2, Jember	-8.12147	113.75083	8	
+Hidroponiku Jember	Dusun Krajan Selatan, RT.02/RW.09, Jember	-8.12777	113.74683	8	
+Kelamud Toraja	Jl. Kalisat No.22, Jember	-8.12145	113.75022	8	f
+Polsek Arjasa	Jl. Supriadi No.96, Jember	-8.12245	113.74611	8	
+Bledos Sablon	Perum. Arjasa asri 1 blok f8, Jember	-8.12297	113.74144	8	
+Jayy Cloth	Jl. Sultan Agung, Jember	-8.12711	113.74566	8	
+AZ Bangunanku	Jl. Tapaksiring, Jember	-8.13846	113.74007	8	
+Dinas Lingkungan Hidup Kabupaten Jember	Jl. Supriadi No.52, Jember	-8.12591	113.74486	7	
+Kali Arjasa	Jember	-8.13639	113.74249	7	
+Yuen Salon	Jember	-8.12240	113.74171	7	
+Praktek Mandiri Bidan Asrini Widayati, S.Tr.Keb, CHTT	Jln Supriyadi 47, Kecamatan Pakusari	-8.12934	113.74233	7	h
+Bidan Rini, S.Tr.Keb, CHTT	Supriyadi Street Number 47, Jember	-8.12916	113.74250	7	
+Kedai Bakso Menggendut	Jl Suprayitno, Kecamatan Arjasa	-8.12058	113.74435	7	f
+Wasabi Sushi	Jalan Tapaksiring 36a, Plinggan, Antirogo, Sumbersari, Jembe	-8.13866	113.74004	7	f
+Mobil™ Car Care	Perum Arjasa Asri 4 Rt 4 Rw 5 Tegal Bagus, Jember	-8.12242	113.74199	7	
+Produsen Gembreng	Kecamatan Arjasa	-8.12186	113.75132	7	
+Basarnas Pos SAR III	Jl. Supriadi, Jember	-8.12783	113.74396	7	
+Kopi Ketakasi Jember	Jalan Suprayitno 1, Jember	-8.12087	113.74538	7	c
+Kali Panggang (vattendrag i Indonesien, lat -8,13, long 113,75)	Jember	-8.13333	113.75000	7	
+Perum D'Harmony View No.4	Jl. Tapaksiring, Jember	-8.13828	113.74008	6	
+Dira Antirogo Residance	Jalan Tapak Siring Dusun Kloncing Selatan Desa Patemon Jalan, Jember	-8.13571	113.74775	6	
+ATM Mandiri Indomaret Kencong	Jalan Supriyadi, Jember	-8.12454	113.74481	6	a
+Arjasa Asri 1 Blok B no 5	Jember	-8.12349	113.74077	6	
+Arjasa Asri 1	Jember	-8.12326	113.74117	6	
+Khitan Modern Jember	Jl. Supriyadi 28 Selatan Koramil Arjasa, Jember	-8.12235	113.74646	6	h
+Terminal bus arjasa	Jalan bondowoso - Jember	-8.12197	113.74648	6	
+Brainbox sportwear	Perumahan panjilaras indah No.85, Jember	-8.12165	113.74255	5	
+Perum Panji Laras Indah	Jl. Letnan Suprayitno, Jember	-8.12035	113.74296	5	
+Perum Arjasa Asri 5	Jember	-8.12200	113.74239	5	
+PT Ibadurrahman Tur Indonesia	Panji Laras Indah No.83, Jember	-8.12142	113.74262	5	
+Dinas Pekerjaan Umum Bina Marga	Jalan Dewi Sartika 2, Jember	-8.12531	113.74510	5	
+Pustu Bedadung Pakusari	Jl. Gajah Mada, Jember Regency	-8.13203	113.75934	5	
+Puri Antirogo 1 Dan 2	Jember	-8.13797	113.74555	4	
+Laviva ShopQ	Jalan Letjen suprayitno No.11, RT.01/RW.01, Jember	-8.12009	113.74292	4	
+Berlian JOE MOTOR	pasar arjasa, Jember	-8.12187	113.74603	4	
+Puskesmas Pembantu Patemon	Jember	-8.12734	113.74635	4	h
+Nafiicakejember	Puri antirogo 1 No.kav 86, Jember	-8.13684	113.74497	3	f

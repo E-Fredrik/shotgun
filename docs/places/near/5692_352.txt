@@ -1,0 +1,8 @@
+Masjid Baiturrahman	Jalan Raya, Sumenep	-7.05288	113.84254	9	m
+BAPSI Universitas Wiraraja	Jl. Raya Pamekasan - Sumenep No.Km. 5	-7.04383	113.84617	8	
+Kecamatan Bluto	Jalan Raya Bluto 17, Sumenep	-7.05783	113.84103	8	
+Fakultas Hukum Universitas Wiraraja	Sumenep	-7.04401	113.84525	8	
+SMKN 1 Sumenep	Jl. Trunojoyo No.298, Sumenep	-7.04497	113.84526	7	
+SMK Negeri	Jalan Raya Seronggi, Sumenep	-7.05177	113.84251	3	
+Apotik Husen Farma	Jalan Raya Saronggi 21, Sumenep	-7.04390	113.84608	3	h
+Madura Agri Nusantara	Jl. Trunojoyo No.KM 6, Sumenep	-7.05296	113.84251	3	f

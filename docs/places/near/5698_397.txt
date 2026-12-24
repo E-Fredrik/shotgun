@@ -1,0 +1,25 @@
+Puskesmas Sukosari	Jl. Kawah Ijen No.53 Ds, Bondowoso	-7.94433	113.96498	9	h
+Basmalah Sukosari	Jl. Kawah Ijen, Bondowoso	-7.94380	113.96463	9	f
+SMA Negeri 1 Sukosari	Jl. Kawah Ijen, Bondowoso	-7.94204	113.96299	9	
+PAUD Terpadu Babul Ilmi	Jl. Kawah Ijen, Bondowoso	-7.95203	113.97404	9	
+Masjid Besar NU Zainul Huda	Jl. Kawah Ijen No.Desa, Bondowoso	-7.94645	113.96623	9	m
+Dapur Kopi Raja	Jl. Kawah Ijen, Bondowoso	-7.94975	113.96866	9	c
+Indomaret Sukosari	Jl. Raya Sukosari Kidul, Bondowoso	-7.94707	113.96666	8	s
+Coffee Processing Plant " JAVA IJEN "	Jalan Kawasan Wisata Ijen 4, Bondowoso	-7.94669	113.96632	8	
+Lapangan Sukosari	Jalan Kawasan Wisata Ijen, Bondowoso	-7.94664	113.96674	7	
+Lensa Nusantara	Jl. Kawah Ijen No. 26 - Bondowoso - Jawa Timur - Indonesia	-7.95229	113.97214	7	
+Sukosari bondowoso	sukosari bondowoso	-7.94479	113.96573	6	
+Java Raung Coffee	Jalan Kawasan Wisata Ijen 4, Bondowoso	-7.94669	113.96632	6	c
+Polsek Sukosari	Jl. Kawah Ijen, Bondowoso	-7.94701	113.96678	6	
+Rosella Homestay	Jalan Kawasan Wisata Ijen 4, Bondowoso	-7.94669	113.96632	6	
+Mie Ayam Podomoro	Bondowoso	-7.94493	113.96536	5	f
+Warung Kopi Mak Lampir	Pondok Jeruk, Bondowoso	-7.94509	113.96568	5	c
+Masjid Agung Sukosari	Bondowoso	-7.94669	113.96632	5	
+Masjid Babul Firdaus	onjur, Jl. Kawah Ijen, RT.028/RW.004, Bondowoso	-7.95230	113.97440	5	m
+Masjid Al Muawwanah	Bondowoso	-7.95963	113.96851	5	m
+Pasar Sukosari	Jalan Raya Sukosari, Sukosari Lor, Sukosari, Bondowoso	-7.94516	113.96567	5	
+Kantor Camat Sukosari	Bondowoso	-7.94516	113.96546	5	
+"Coffee Peocessing Plant "Java Ijen""	Sukosari Lor, Bondowoso	-7.94874	113.96550	4	c
+Warung Ijen Sukosari	Bondowoso	-7.94730	113.96700	3	f
+Bank BRI Unit Sukosari	Hub_cs_24jam_0821_4447_1937, Bondowoso	-7.94342	113.96432	3	a
+Gereja Batu Karang	Jalan Sumber Wringin, Bondowoso	-7.95092	113.97051	3	m

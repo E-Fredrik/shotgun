@@ -1,0 +1,54 @@
+Gubuk Bamboe NgReno	Dsn. Ngreno Ds. PunJuL Kec. PlosokLaten Kab. Kediri	-7.84051	112.16493	9	f
+Toko Supermart	Jl. Pare-Wates, Kediri Kabupaten	-7.84855	112.17322	9	f
+Pasar Dermo. Plosoklaten. Kab. Kediri	Pasar Dermo Desa Pranggang Kecamatan Plosoklaten, Kediri Kabupaten	-7.84630	112.17575	9	
+Puskesmas Pranggang	Jl. Pare-Wates, Kediri Kabupaten	-7.85262	112.17101	9	
+Masjid Al-Huda	Kediri Kabupaten	-7.84830	112.17665	9	m
+Warung pinggir sawah	Jl pranggang-punjul plosoklaten Kediri, Kediri Kabupaten	-7.85170	112.16321	9	f
+Sakabato Koi	SAKABATO Koi Farm\nJl. Pare-wates Dsn, Pranggang Barat, Pran	-7.84859	112.17310	9	
+Ruko Zainal Arifin	Pasar Dermo,Pranggang,Plosoklaten, Kediri Kabupaten	-7.84592	112.17513	9	
+Maydina Jaya	jl pare wates km 9.5 depan pasar dermo kecamatan plosoklaten, Kediri Kabupaten	-7.84569	112.17465	9	
+Ra Al-Islam Pranggang	BARAT, RT.005/RW.001, Kediri Kabupaten	-7.85196	112.17053	9	
+Pondok pesantren baitul quran putri	Jl. Muria, Kediri Kabupaten	-7.84892	112.17200	8	
+Sumber Complang	Pranggang Plosoklaten, Kediri	-7.84957	112.16505	8	
+Bakso Dan Mie Ayam Nambah Barokah	Jl. Pare-Wates, RT.02/RW.02, Kediri Kabupaten	-7.84881	112.17320	8	f
+Ghio jaya plafon	Pranggang plosoklaten, Kediri	-7.85198	112.17126	8	
+Dam sumber songo	plosoklaten, Kediri	-7.84631	112.17519	8	
+Koperasi Sentosa Makmur	Jl. Pare-Wates, Kediri Kabupaten	-7.85808	112.16354	8	a
+Toko Zahra Keramik	Jl. Pare-Wates, Kediri Kabupaten	-7.84921	112.17283	8	
+Angkringan Mberjo	Jl. Raya Kediri - Plosoklaten, RT.1/RW.1, Kediri Kabupaten	-7.85666	112.16423	8	c
+Toko Fani Jaya Snack Grosir	Jl. Ngrangkah Sepawon, Kediri Kabupaten	-7.84710	112.17673	8	
+Ksu Niaga	Jl. Pare-Wates, Kediri Kabupaten	-7.84410	112.17534	8	a
+Octave Carwash And Cafe	Jl. Pare-Wates, Kediri Kabupaten	-7.84079	112.17587	8	
+Sahabat Kijang	Kediri	-7.85397	112.17036	8	
+Apotik Muji Sehat	Jl. Pare-Wates No.47, Kediri Kabupaten	-7.84635	112.17452	8	h
+Kedai Es Krim Brenggolo	Jalan Raya Brenggolo 19, Kediri	-7.84630	112.17575	7	f
+Masjid Almujahidin Dermo	Jalan Imam Zainudin DermoBanjarjo,Pranggang, Plosoklaten, Ka	-7.84680	112.17481	7	m
+Express Laundry Pranggang	Jl. Pare-Wates Dusun Pranggang Barat, Desa Pranggang, Kecamatan Plosoklaten	-7.84861	112.17316	7	
+Sumber Dawung	Jl. Sumber Dawung, Kediri Kabupaten	-7.85003	112.17057	7	
+Wijaya Koi Farm	Plosoklaten	-7.85182	112.16805	7	
+Lapangan Pranggang	Kediri Kabupaten	-7.85279	112.17128	7	
+Kfe Coklat	Pasar Dermo, Kediri Kabupaten	-7.84654	112.17521	7	c
+Masjid Yamp - Plosoklaten	Kediri	-7.85491	112.16509	6	m
+Toko Sanjaya Lek ai	Jl. Sumber Complang, Plosoklaten	-7.85131	112.16781	6	f
+Gardu Induk Pare	Jl. Pare-Wates, Kediri Kabupaten	-7.85494	112.16990	6	
+Nelayan Darat	Dam Sumber Songo jl. Ngrangkah Sepawon Bangunrejo Pranggang , Kediri	-7.85198	112.17126	6	
+Langgar Gunung Gangsir	Plosoklaten	-7.85177	112.16833	6	m
+Makam Desa Pranggang	Jl. Pare-Wates, Kediri Kabupaten	-7.84811	112.17335	5	
+Mak Kar Cafe	Jalan Pare, Kediri	-7.85642	112.16866	5	c
+Elvin Pizza Kediri	Kediri Kabupaten	-7.85644	112.16836	5	c
+Bangkit Kosmetik Store	Sumbercangkring - Gurah, Kediri	-7.85397	112.17036	5	
+Plosoklaten Keren Production	Plosoklaten, Kediri	-7.85397	112.17036	5	
+Dini body repair	jl eko rt13 rw003 desa gondang kecamatan plosoklaten, Kediri	-7.85330	112.17052	5	
+Bengkel Iqbal Jaya	Jln pare wates manggunrejo pranggang, Kediri	-7.85778	112.16414	4	
+JoyoboyoKoi Kediri	Kediri Kabupaten	-7.85133	112.17341	4	
+Sempol Chaca	Jl. Pare-Wates, Kediri Kabupaten	-7.85627	112.16883	4	c
+Farizen koi farm	Jl. Sumber Complang, Dsn, Pranggang Barat, Ds Pranggangg, RT, Plosoklaten	-7.85214	112.17024	4	
+Joglo nDeso	Jaya, Jl. Irian, RT.01/RW.02, Kediri Kabupaten	-7.85922	112.16432	4	f
+Ayam Bakar Ploso	Jalan Pare Wates RT. 01 RW. 01 Sumberjo, Kediri Kabupaten	-7.85706	112.16580	4	f
+MI Ma'danul Ulum	sumberjo pranggang, Kediri Kabupaten	-7.85403	112.16454	4	
+Sumber Complang	Jl. Sumbercomplang Desa Pranggang Kec Plosoklaten, Kediri	-7.85397	112.17036	4	
+Adit KoiFarm	Pranggang, Plosoklaten, Kediri Kabupaten	-7.85410	112.16856	4	
+Servis Sprayer Elektrik	Ds. Pranggang Kec. Plosoklaten, Kediri	-7.85184	112.16940	3	
+Markas GSRNU Pranggang	Kediri Kabupaten	-7.84924	112.17384	3	
+Pusat Kanopi Pare Kediri	Jalan Pare 1, Kediri	-7.84602	112.17464	3	
+MI Al-Islam Pranggang	Kediri Kabupaten	-7.85231	112.17045	3	

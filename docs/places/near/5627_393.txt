@@ -1,0 +1,139 @@
+Warung Panggon Rembug	Unnamed Road, Batu	-7.87631	112.54209	9	c
+Warung Bilqis	Jl. Aji Mustofa, Batu	-7.87740	112.55267	9	f
+Dapur Nick's	Jl dorowati ngujung, Batu	-7.86372	112.55316	9	f
+Piknik Malang BATU	Jalan Ikan Piranha Atas 148, Malang	-7.87794	112.55318	9	
+Kaliandra Batu Adventure	Jalan Wukir 91, Batu	-7.87730	112.54215	9	
+Alfamart	Jl. Wukir No.277 Ds, RT.03/RW.05, Batu	-7.87863	112.54891	9	s
+Nasi Bakar Mang Yoyok	Jl. Aji Mustofa No.30, Batu	-7.87822	112.55103	9	f
+Wukir Dental Care	Jl. Wukir No.129, RT.01/RW.04, Batu	-7.87736	112.54182	9	h
+SMP Ahmad Yani Batu	Jl. Wukir Gg. VII Jl. Wukir, Batu	-7.87714	112.54315	9	
+Outbound Taman Dolan	Jalan Raya Pandanrejo 308, Batu	-7.86409	112.55401	9	
+Masjid Jami Muttaqien	Jl. Wukir, Batu	-7.87738	112.54564	9	m
+Merakjat	Jl. Serda Hariadi No.57, Batu	-7.86724	112.54097	9	c
+Galeri Dendro Florist	Jl. Raya Pandanrejo No.37, Batu	-7.86459	112.54017	9	
+Riyadlul Jannah	Jl. Wukir, Batu	-7.87844	112.54065	9	
+PandanArum Toko Bahan Kue dan Oleh-oleh Khas Kota Batu	Jalan Raya Pandanrejo 83, Batu	-7.86457	112.54199	9	
+Bakso Acar	Jl. Raya Pandanrejo, RT.01/RW.01, Batu	-7.86404	112.55297	8	f
+NDurek Kawitan	Dusun Durek Desa Giripurno Kecamatan Bumiaji, Batu	-7.86457	112.55859	8	
+SD Negeri Giripurno	Jl. Raya Giripurno, Batu	-7.86217	112.55253	8	
+Warung Griya Dahar	Jalan Raya Pandanrejo, Batu	-7.86467	112.54254	8	f
+Wisata Batu Love Garden Batu Malang	Jalan Raya Pandanrejo 91, Batu	-7.86233	112.54353	8	
+Surga Wisata	Jalan Wukir 250e Perum D themas View, Batu	-7.87808	112.54568	8	
+Batu Citra Indah	jalan alternatif batu malang, torongrejo, kec. junrejo, kota	-7.87678	112.54374	8	
+Taman Dolan	Jalan Raya Pandanrejo, Batu	-7.86448	112.54537	8	
+Nilla Salon	Jl. Samadi, Batu	-7.86844	112.54118	8	
+SMP Muslim Cendekia	Jl. Wukir gang Pondok, Batu	-7.87870	112.54445	8	
+Villa Reesty	Jl. Raya Pandanrejo No.61, Batu	-7.86415	112.54046	8	
+Katun Outbound	Jalan Bumi Perkasa 10, Malang Kabupaten	-7.87867	112.54762	8	
+Frozenfood Batu	Jl. Welirang No.13, Batu	-7.86357	112.55024	8	f
+SD Negeri 02 Pandanrejo	Jalan Pandanrejo 122, Batu	-7.86465	112.54539	8	
+Masjid Darul Nasikhin	Jalan Raya Ngunjun, Batu	-7.86427	112.55199	8	
+Gunung Pucung	Lereng Arjuno, Batu	-7.86237	112.55544	8	
+Villa Batu Malang	Jalan Wukir 4, Batu	-7.87787	112.54144	8	
+Aruna Villa	Unnamed Road Jl. Raya Pandanrejo, Batu	-7.86496	112.55323	8	
+Villa Avaya Batu	Batu	-7.86298	112.55285	8	
+Kedai Egga Pandanrejo	Jl. Raya Pandanrejo Jl. Masjid No.6, Batu	-7.86378	112.55241	8	f
+BJM - Batu Jati Mas	Batu	-7.86139	112.54498	8	
+Robby Kaca dan Alumunium	Jl. Raya Giripurno No.31, Batu	-7.86411	112.55661	8	
+Teguh Bumi Art Welding	Jl. Aji Mustofa, Batu	-7.87781	112.55209	8	
+Wakjon adventure	jalan wukir gg IV, Temas Batu	-7.87753	112.54485	8	
+Pandanrejo Kuy	Desa Pandanrejo, Batu	-7.86837	112.54047	8	
+Gedang Klutuk	Jl. Wukir Gg GOR Perdamaian, Batu	-7.87498	112.54163	8	
+Rafting Di Batu Malang	Dusun Klerek Desa Torongrejo Kota Batu	-7.87739	112.55270	8	
+PT Mandiri Langgeng Gemilang	Jl. Raya Pandanrejo No.256, Batu	-7.86418	112.55225	8	
+Dapur Manahayu	Batu	-7.86237	112.55544	8	
+Petik Stroberi	JL.nurul kamil ,pandanrejo, Batu	-7.86707	112.54633	8	
+Zulfi Teknik Servis	Dusun Krajan, RT.44/RW.5, Batu	-7.86389	112.55871	8	
+Anjas	Jl. Aji Mustofa, RT.5/RW.2, Batu	-7.87753	112.55383	7	
+Coklat Moncrot Kedai D'Vip	Jl. Wukir Gang 6C sebelah Utara Indomart, Batu	-7.87715	112.54440	7	
+Coban Kali Lanang	Dusun Ngujung Desa Pandanrejo, Batu	-7.87095	112.55196	7	
+Wisata Coban Lanang Batu Malang	Batu	-7.87138	112.55048	7	
+Agrista Fruit's Oleh Oleh Kota Wisata Batu Jawa timur	Jl.Kopral Kasdi No.02 Bumiaji, Batu	-7.86448	112.54537	7	
+Sma Immanuel Batu	Jalan Wukir 1, Batu	-7.87846	112.54974	7	
+Villa Mieli	Jl. Wukir gang 12A, Batu	-7.87715	112.54913	7	
+Lumbung Stroberi Official	Pandanrejo, Bumiaji, Batu City, East Java 65332, Kecamatan Bumiaji	-7.86842	112.54213	7	
+Transformer Center	Jalan Raya Pandanrejo 002, Malang	-7.86458	112.54436	7	
+Taman Dolan	Jalan Raya Pandanrejo, Batu	-7.86414	112.55402	7	
+Warung Soto Daging Sumber Rejeki	Jalan Raya Giripurno 6, Giripurno, Kec. Bumiaji, Kota Batu	-7.86404	112.55577	7	f
+Villa Panorama Batu	Jl. Raya Pandanrejo, Batu	-7.86436	112.55373	7	
+Smkn 2 Batu	Jalan Raya Pandanrejo 39A, Batu	-7.86460	112.54021	7	
+BST Kampoeng Kedung	Batu	-7.86572	112.55571	7	
+Kedai Joni | Batu	Jl. Imam Bonjol No. 15, Batu	-7.87822	112.54038	7	f
+Ngujung .pandanrejo.kwb	Batu	-7.86400	112.55193	7	
+Kali Ngujung (periodiskt vattendrag i Indonesien, lat -7,87, long 112,	Batu	-7.87250	112.55360	7	
+SPBU 54.651.67 Jln Pandanrejo Kota Batu Malang Jawa Timur	Jl. Raya Pandanrejo, Batu	-7.86498	112.54253	7	g
+SMP Negeri 06 Batu	Jl. Raya Giripurno, Batu	-7.86385	112.55479	7	
+Jembatan Pandanrejo	Jl. Raya Giripurno No.144, Batu	-7.86441	112.54834	6	
+Barokah Jaya MX Racing Apparel	Batu	-7.86221	112.55679	6	
+UMKM Kafe Ubi	Unnamed Road, Batu	-7.86835	112.55225	6	c
+Prohero paintball	Jl. Raya Pandanrejo, Bumiaji, Kec. Bumiaji, Kota Batu, Jawa 	-7.86467	112.54431	6	
+Lisa Cell	Jl. Wukir Gg. VII No.1, Batu	-7.87715	112.54321	6	
+NaRa Family Bakery	Jl. Raya Giripurno No.66, Batu	-7.86542	112.55984	6	f
+Jawa Timur Park 4	Batu Malang	-7.86247	112.54337	6	
+Tod's Autocare	Jl. Wukir No.233, Batu	-7.87730	112.54693	6	
+Kota Batu	mBatu	-7.86016	112.55289	6	
+Bogel Jasa Krom	jl. Serdahariadi 46 rt.10 rw.10 Pandan Pandanrejo Bumiaji, Batu	-7.86707	112.54633	6	
+Nasi Cimul Pusat (Dapur Cimul)	Jl. Wukir Gg. VI C No.rt 5, Batu	-7.87960	112.54234	6	f
+Villa Syariah Batu	Emerald Villas Blok H8, Batu	-7.87955	112.55116	6	
+Kedai Twin	Jalan Raya Ngunjun, Batu	-7.86427	112.55199	6	f
+Batu Love Garden - Baloga	Jl. Raya Pandanrejo No.91 Kota Batu	-7.86433	112.54935	6	
+Apuro	Batu	-7.87501	112.54158	5	f
+Rafting fun and fresh(kota wisata batu)	Jalan bungtomo no 19 pandan rejo bumiaji, Batu	-7.86447	112.54586	5	
+Laundry Syariah Kota Batu	jalan Wukir no 157 Kota Batu	-7.87750	112.54247	5	
+Joji Plants	Perum Villa Bukit Emas, Batu	-7.87955	112.55114	5	
+Syahin Villa Kota Batu	JL Raya Pandanrejo, Batu	-7.86467	112.54255	5	
+SDDM Sablon Dan Konveksi	Jalan Pandanrejo 23, Batu	-7.86448	112.54537	5	
+Loak CB	Jl. Raya Pandanrejo, RT.02/RW.07, Batu	-7.86464	112.54200	5	
+Temas Citra Indah	Jalan Wukir 288, Batu	-7.87748	112.54292	5	h
+The rooster sablon kaos	jl.kopi rt.55 rw.8 sabrang bendo , Giripurno, Batu	-7.86429	112.55359	5	
+Lutfia Indri rumah jahit	Temas Toko, Jalan Wukir 2, Batu	-7.87748	112.54292	5	
+Touris Guide	Jalan Wukir Gang 9 39, Batu	-7.87748	112.54292	5	
+Masjid Nurul Kamil	Batu	-7.86631	112.54495	5	m
+Toko Plastik Batu	Jalan Raya Pandanrejo, Batu	-7.86467	112.54254	5	
+Hotel Selecta - Batu	Jalan Raya Giripurno, Batu	-7.86364	112.54539	5	
+jikaji.studio	jalan Wukir GG 04 RT 01 RW11 Temas Genting, Batu	-7.87715	112.54440	5	
+Gauri akratama	giripurno, Batu	-7.86663	112.55331	5	
+Batik Batoga Dwihs	RT.39/RW.06, Batu	-7.86532	112.55914	5	
+Pondok Pesantren Darussalam	Jl. Pesantren, Dusun Kedung, RT.58/RW.09, Batu	-7.86434	112.55582	5	
+hidden villa	pandanrejo, Bumiaji, Batu	-7.86407	112.55157	5	
+Malang Batu tour	Jalan Wukir 300, Batu	-7.87843	112.54819	5	
+Twelve.vape	Jalan Aji Mustofa 1c, Batu	-7.87836	112.55161	5	
+Masjid Desa Pandanrejo	Batu	-7.86860	112.54103	5	m
+Kantor Kelurahan Temas	Jalan Wukir Temas Kec. Batu	-7.87768	112.54135	5	
+Temas	Jalan Dewi Sartika 31, Batu	-7.87885	112.54078	4	h
+Dilla Salon	Jl. Raya Giripurno No.8, Batu	-7.86556	112.55981	4	
+Tk Thoriqul Huda	JL Giripurno no 1, Giripurno, Bumiaji, Batu	-7.86332	112.55459	4	
+Batu Rafting Outbound Paintball Offroad	Jl aji mustofa no 74, klerek, torongrejo 3 Torongrejo 3, kle, Batu	-7.87797	112.55317	4	
+G.O.R. Perdamaian	Jalan Wukir Temas Kec. Batu	-7.87650	112.54070	4	
+Warung At-Nice	Jl. Raya Pandanrejo No.88, Batu	-7.86470	112.54037	4	f
+Taman Kuliner Kali Lanang	Jl. Raya Pandanrejo No.144, Batu	-7.86430	112.54751	4	c
+DF Studio Foto	Jl. Raya Giripurno No.4, Batu	-7.86442	112.55822	4	
+Perumahan Casa Madina	Jl. Raya Pandanrejo No.143, RW.11, Batu	-7.86268	112.54851	4	
+Kubika Interior	Jl. Wukir Gg SMP Muslim Cendekia, Batu	-7.87997	112.54456	4	
+Mushola Darut Tauhid	Jalan sabariman, Batu	-7.86148	112.54042	4	m
+Wisata Petik Jeruk Pandanrejo	Pondok Katering Sambel Stroberi, Jl. Arjuno, RT.13/RW.03, Batu	-7.86332	112.55134	4	
+Akker Koffie	Jl. Gor Perdamaian, Batu	-7.87498	112.54164	4	c
+PAUD Nusa Delima	Jl. Raya Pandanrejo No.37, Batu	-7.86459	112.54021	4	
+percetakan sablon	Jl. Raya Giripurno, Batu	-7.86108	112.55944	4	
+Warung Mbok Tun	Batu	-7.86434	112.54939	4	f
+Kampoeng Kidz	Jl. Raya Pandanrejo, Batu	-7.86413	112.55142	4	
+Soto Daging Kali Lanang	Jl. Raya Pandanrejo No.144, Batu	-7.86434	112.54907	4	f
+SDDM Studio Sablon	Jl sai No.8, Batu	-7.86651	112.54546	4	
+Holiday In Batu	Gg 11 A . No 11, Putuk, Jl. Wukir Temas, RT.03/RW.05, Batu	-7.87857	112.54852	4	
+Pak Brengos Farm	Temas Toko, Jalan Wukir 2, Batu	-7.87964	112.54816	4	
+ngujung 2	Batu	-7.86289	112.55212	3	
+Mama Yoona E-Kios	Jl. Sakura No.82, RT.30/RW.05, Batu	-7.86590	112.55775	3	
+Gadged Coffee	Jl. Raya Pandanrejo No.170 rt.02/04, Batu	-7.86464	112.54491	3	c
+Kita Jalan Yuk	Jalan Wukir 65, Batu	-7.87748	112.54292	3	
+Nasi Bakar	Depan balai, Jl. Raya Pandanrejo, Batu	-7.86470	112.54028	3	f
+NN	jl samadi pandanrejo, Batu	-7.86407	112.55157	3	
+Servis Elektronik	giripurno, Batu	-7.86457	112.55859	3	
+Villa Nima Kota Batu	Batu	-7.86421	112.54065	3	
+Carabicara	Jalan Welirang 50, Batu	-7.86429	112.54960	3	
+Servis Lampu Cahaya Terang	Jl. Raya Giripurno No.184, Batu	-7.86561	112.55984	3	
+Pandan Inn Family Guest House	Pandanrejo, Batu	-7.86405	112.55160	3	
+Pangkas Rambut BAROKAH	Jl. Raya Giripurno, Batu	-7.86392	112.55621	3	
+FACON Arsitek Interior Kontraktor	Jl. Wukir No.268, Batu	-7.87800	112.54655	3	
+Hasta Press	Jl. Wukir No.189, Batu	-7.87745	112.54452	3	
+Kebatuaja	Jalan Wukir 4, Batu	-7.87787	112.54144	3	
+Panti Asuhan Al kautsar	Jalan Aji Mustofa 5, Batu	-7.87829	112.55341	3	

@@ -1,0 +1,4 @@
+SMP Negeri 3 Sugio	Kompleks Pondok Pesantren Darul Ulum, Lamongan	-7.19907	112.28593	9	
+Pondok Pesantren Darul Ulum Medali	dusun medali, desa daliwangun, kecamatan sugio, Lamongan	-7.19942	112.28529	8	
+MIS Darul Ulum Medali	Pondok Pesantren Darul Ulum Medali, Lamongan	-7.19951	112.28495	6	
+SMA Darul Ulum Sugio	Sma Darul Ulum, Lamongan	-7.19904	112.28539	5	

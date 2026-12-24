@@ -1,0 +1,38 @@
+IIBS SMP Al-Izzah Batu	Jalan Indragiri 6, Batu	-7.86346	112.51067	9	
+Lapas Kelas IIB Tuban	Jl. Veteran No.1, Tuban	-6.89669	112.06578	9	
+Rumah Tahanan Negara Kelas IIB Blora	Jl. Abu Umar No.9, Blora	-6.96728	111.41118	9	
+Lapas Kelas IIB Lamongan	Jl. Sumargo No.19, Lamongan	-7.12895	112.41670	9	
+SMK Al-Munawwir IIBS	JL. KH. Rofi'i Ma'shum No.35, Banyuwangi	-8.28635	114.20332	9	
+IIBS Baitul Manshurin Malang - Mustajib	Jalan Kapi Minda 11B/28, Malang	-7.96224	112.66440	9	
+Smp Al Izzah Iibs & Als	Jl. Indragiri Gg. 6 Sumberejo Kota Batu	-7.85977	112.51134	9	
+Lapas Kelas IIB Ngawi	Jl. M.H. Thamrin No.35, Ngawi	-7.40443	111.44402	9	
+Lapas Kelas IIB Tulungagung	Jl. Pahlawan No.139, Tulungagung	-8.04589	111.90993	9	
+Rutan Kelas IIB Bangkalan	Jl. Pertempuran No.21, Bangkalan	-7.02402	112.74830	9	
+SMA IIBS Az-Zahra Sragen	Dukuhan, Nglorog, Sragen	-7.39431	111.01617	9	
+Thursina IIBS Malang	Malang Kabupaten	-7.93363	112.58826	9	
+Rutan Klas IIB Negara	Jl. Wijaya Kusuma No.23, Jembrana	-8.35320	114.62222	9	
+AL-Maahira IIBS Malang	Malang Kabupaten	-7.90687	112.62735	9	
+Lapas Kelas IIB	Jl. Jaksa Agung Suprapto No.05, Bondowoso	-7.91348	113.82358	8	
+Rutan Kelas IIB Nganjuk	Jalan Supriyadi 9, Nganjuk	-7.60201	111.90003	8	
+Rumah Tahanan Negara Kelas IIB Trenggalek	Jl. Supriadi No.15, Trenggalek	-8.03745	111.71061	8	
+Rutan Kelas IIB Magetan	Jl. Merapi No.168, Magetan	-7.65972	111.32621	8	
+Lembaga Pemasyarakatan Klas IIB Blitar	Jalan Merapi 2, Blitar	-8.09705	112.16628	8	
+Lembaga Pemasyarakatan Kelas IIB Lumajang	Jl. Alun-Alun Timur No.5, Lumajang	-8.13585	113.22533	8	
+RUTAN KLAS IIB KRAKSAAN	Jalan Raya Panglima Sudirman No. 69 Kraksaan, Kraksaan Probolinggo	-7.76149	113.41241	7	
+Lapas Kelas IIB Jombang	Jl. KH. Wahid Hasyim No.155, Jombang	-7.55624	112.23543	7	
+Rutan Kelas IIB Ponorogo	Jl. HOS Cokroaminoto No.53, Ponorogo	-7.86796	111.46935	7	
+Rutan Kelas IIB Pacitan	Jl. Ronggowarsito No.5, Pacitan	-8.19604	111.10480	7	
+SMA IIBS Az-Zahra Sragen	Dukuhan, Nglorog, Sragen	-7.44315	110.99960	6	
+LAPAS KELAS IIB Pasuruan	Jalan Panglima Sudirman 4, Pasuruan Kota	-7.65475	112.89877	6	
+Lapas Kelas IIB Probolinggo	Jl. Trunojoyo No.1, Probolinggo	-7.74464	113.21664	6	
+RUTAN Kelas IIB Gresik	Jl. Raya Banjarsari No.61171, Gresik	-7.18109	112.57998	6	
+IIBS Baitul Manshurin Malang - VIA	kota Malang	-7.98231	112.63007	6	
+Rutan Kelas IIB Kraksaan	Jl. Raya Panglima Sudirman No.69, Probolinggo	-7.76130	113.41317	6	
+Tazkia Iibs Putra	Malang Kota	-7.93212	112.57522	5	
+Rutan Kelas IIB Sampang	Jl. KH Wahid Hasyim No.151, Sampang	-7.19067	113.24714	5	
+iibsalikhlas	Ketapan,pekoren, Pasuruan Kabupaten	-7.62106	112.79733	5	
+Rutan Kelas IIB Kraksaan	Jalan Panglima Sudirman 71, Probolinggo Kabupaten	-7.76000	113.41000	5	
+Lembaga Pemasyarakatan Klas IIB	Jalan Taman Siswa 10, Mojokerto	-7.46554	112.43661	5	
+Lembaga Pemasyarakatan Kelas IIB Tuban	Jl. Veteran No.1, Tuban	-6.89644	112.06580	5	
+IIBF Banyuwangi	Jalan Muria 25, Banyuwangi	-8.36226	114.14867	5	
+RUTAN Kelas IIB Sumenep	Jl. Kiyai H. Mansyur No.355, Sumenep	-7.01458	113.87633	5	

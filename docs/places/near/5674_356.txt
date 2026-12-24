@@ -1,0 +1,30 @@
+Kota Cinema Mall	Jl. Raya Nyalaran No.224, Pamekasan	-7.13830	113.49871	9	
+Satlantas Pamekasan	Pamekasan	-7.13935	113.49655	9	
+SMK Kesehatan Nusantara Pamekasan	Jl. Raya Nyalaran, Pamekasan	-7.13609	113.49656	9	
+SMK Nahdliyatul Islamiyah	Jl. Pamekasan - Pakong No.196	-7.13423	113.49740	8	
+Sma plus Miftahul Ulum	Dsn. TORONAN BARA LEKE, Pamekasan	-7.12070	113.49351	8	
+Puskesmas Kowel	Jl. Raya Kowel, Pamekasan	-7.13623	113.48849	8	
+Rija Batik	Unnamed Road, Pamekasan	-7.13304	113.48357	8	
+Pondok Pesantren Darul Akhlaq Pamekasan	Dusun Tengah, Desa Toronan, Pamekasan	-7.12607	113.49363	8	
+Puskesmas kowel	Jln raya kowel, Pamekasan	-7.13084	113.49053	7	h
+Gudang Kuning	Raya Nyalaran, Larangan	-7.13019	113.49828	7	
+Yushie Frozen Food & Snack	Tomang Mateh - Blumbungan, Kecamatan Larangan	-7.12375	113.49928	7	f
+Musholla Nurul Amal Pao Rampak	Jl Kowel Jaya, Kecamatan Pamekasan	-7.13457	113.48511	7	m
+Cv. Sanusi	Jalan Raya Nyalaran 186A, Pamekasan	-7.13747	113.49612	7	f
+Kantor Polisi Wilayah Pameksan	Pamekasan	-7.13934	113.49636	7	h
+KCM Food Court	Jalan Raya Nyalaran 186, Pamekasan	-7.13823	113.49908	7	f
+MA Darul Ulum Banyuanyar	Pamekasan	-7.12876	113.48881	7	
+Polwil Madura	Jalan Nyalaran, Pamekasan	-7.13924	113.49628	6	
+Depot Chair	Jalan Raya Blumbungan, Pamekasan	-7.12090	113.49865	6	f
+Pondok Pesantren Karang Baru	Tomang Mateh Blumbungan Larangan Pamekasan Pamekasan	-7.12440	113.49920	6	
+DARUL Akhlaq	TORONAN, Pamekasan	-7.12396	113.49133	5	
+GOR Nyalaran Pamekasan	Jl. Pamekasan - Pakong No.196	-7.13703	113.49670	5	
+Polres Pamekasan	Jl. Raya Nyalaran No.224, Pamekasan	-7.13940	113.49574	5	
+Yayasan Al-Azhar	Jl. Kowel Jaya, RT.02/Rw04, Pamekasan	-7.13117	113.48462	5	m
+Perum Royal Nyalaran	Pamekasan	-7.13631	113.49542	5	
+Sdit al Azhar	Pamekasan	-7.13336	113.48643	5	
+MI Darul Akhlaq	JL. KOMPLEKS PP. DARUL AKHLAQ PLESTERAN, Pamekasan	-7.12507	113.49329	4	
+Kapten Rabbitry	Dsn. Nyalaran, Pamekasan	-7.12629	113.49803	4	
+SMP Al-Faqih	Komplek PP. Al-Faqih Sumber Nyamplong Kowel Pamekasan	-7.12997	113.48952	3	
+Yayasan Masjid Shirotul Mustaqim	Jl. Kowel Jaya No.69351, Pamekasan	-7.13938	113.48743	3	
+Sd Negeri Kowel 3	Jl. Kowel Jaya No. 43 Kel. Kowel Kec. Pamekasan	-7.13503	113.48804	3	

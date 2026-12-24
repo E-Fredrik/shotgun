@@ -1,0 +1,43 @@
+BDI Bukit Doa Immanuel	Sukolilo, Jl. Junggo Sukolelo, Pasuruan	-7.68873	112.65144	9	m
+E27 Caffee and Roastery	Block e27 Pasar, Pasuruan	-7.68145	112.64159	9	c
+Smkn Prigen	JL. PECALUKAN, Pasuruan	-7.69460	112.64539	9	
+De'Balkon Kedai Kopi Gym & Cafe	Jl. Kedok Ombo GG Kali Sombo/Tugu Abang No.70, RT.06/RW.01, Pasuruan	-7.68792	112.64100	9	c
+Dian Optik Prigen	Jl. Ps. Baru, Pasuruan	-7.68118	112.64085	9	
+Cafe Puncak Sempu	Gg. Sempu, Pasuruan	-7.68352	112.64020	9	c
+BWT Cafe	Jl. Krajan Timur, Pasuruan	-7.68714	112.64748	9	c
+Villa Restu Jaya ( Kamaran )	Jl. Utama No.50, Pasuruan	-7.69013	112.64067	9	
+Cimory Dairyland Farm Theme Park Prigen	Jl. Raya Prigen No.8, Pasuruan	-7.68029	112.64035	8	
+SD Negeri 02 Pecalukan	JL. Krajan Tgh Pck No.20, Pasuruan	-7.68495	112.64213	8	
+Puskesmas Prigen	Raya Prigen, Pasuruan	-7.68076	112.64082	8	h
+Finna Golf & Country Club Resort	Jl. Raya Barsari, Kec. Prigen, Kab. Pasuruan	-7.68097	112.64037	8	f
+WAROENG 97	Jl. Kedok Ombo, Pasuruan	-7.68475	112.64178	8	c
+Ruli Game	Desa, Jl. Pecalukan Geneng Sari V, RT.01/RW.01, Pasuruan	-7.68850	112.64087	8	
+Gang Kali Ruji	Jl. Krajan Timur No.15, Prigen, Kec. Prigen, Pasuruan, Kecamatan Prigen	-7.69006	112.64316	7	
+Akarsana	Raya Ledug, Kecamatan Prigen	-7.69848	112.64098	7	c
+SMP SMA Sejahtera Prigen	Jl. Raya Prigen No.25, Pasuruan	-7.68062	112.64091	7	
+Restujayacafesawah	Pecalukan Jln Kedok Ombo, Pasuruan	-7.69752	112.64365	7	c
+Putuk Truno Waterfall	Pasuruan	-7.68205	112.64083	7	
+Pasar Prigen	Pasuruan	-7.68204	112.64088	6	
+Kedok Ombo Pecalukan	Pasuruan	-7.68574	112.64231	6	
+Indomaret Raya Prigen	Jl. Raya Prigen, Pasuruan	-7.68089	112.64001	6	s
+Tretes Villa Pondok Dandung Kebon Agung	Unnamed Road, Pasuruan	-7.69741	112.64017	6	
+Villa Margomulyo	Jln ledug, Pasuruan	-7.69762	112.64140	6	
+Sdn Cangkringmalang Ii Beji	Jalan Raya Prigen 23, Pasuruan	-7.68090	112.64091	6	
+Pasar Indah - Taman Wisata Prigen	Jalan Malabar 10, Pasuruan	-7.69660	112.64371	6	
+MTs.Darul Ulum Rembang	Jalan Raya Rembang 7, Pasuruan	-7.68090	112.64091	6	
+Villa Margo Mulyo Tretes	Jl. Semeru, Pasuruan	-7.69799	112.64082	6	
+Choirul Anwar	Pasuruan	-7.69831	112.64325	5	
+Rooftop Farmer	Jalan Raya Tretes 8, Pasuruan Kabupaten	-7.68730	112.65302	5	
+Dairyland Prigen	Jalan Raya Prigen 8, Pasuruan	-7.68090	112.64091	5	f
+Villa Mario	Jl. Raya Ledug, Pasuruan	-7.69926	112.64030	5	
+Pondok Dandung Villa Club	Jl. Raya Ledug, RT.5/RW.9, Pasuruan Kabupaten	-7.69837	112.64091	5	
+Nious Coffee & Eatery	Jl. Ps. Baru, Pasuruan	-7.68099	112.64122	5	c
+Villa doa Bethany Miracle Center	Dusun Deresan, Pasuruan	-7.68036	112.65405	4	m
+SMP Taman Dewasa Prigen	Jl. Raya Prigen No.48, Pasuruan Kabupaten	-7.68003	112.64098	4	
+Warung Kopi Cak Bakir	Jalan Raya Prigen Prigen, Pasuruan	-7.68367	112.64047	4	c
+Villa Dharma Ledug, Prigen, Pasuruan, Jawa Timur	Jl. Raya Ledug, Pasuruan	-7.69285	112.64552	4	m
+MI Miftahul Huda Pecalukan	Jl. Kedok Ombo No.05, Pasuruan	-7.68595	112.64222	4	
+Kudamas Stable	Pasuruan	-7.68670	112.64181	4	h
+Villa Kencana Sari	Pecalukan, Jl. Genengsari Gg. V Jl. Pecalukan No.50, RT.01/R, Pasuruan	-7.68953	112.64009	4	
+Bakso Kobong	Jalan Raya 48, Pasuruan Kabupaten	-7.68097	112.64037	3	f
+Jati Makmur CV	Jalan Raya 48, Pasuruan	-7.68020	112.64111	3	

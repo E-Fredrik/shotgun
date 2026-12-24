@@ -1,0 +1,3 @@
+Ponyo Tea & Co	Royal Plaza, Jln. Akhmad Yani 16-18, Surabaya	-7.30885	112.73468	9	f
+ponyo.ind_pamekasan	Pamekasan	-7.16133	113.48611	7	c
+ponyo.ind_pamekasan	Pamekasan	-7.16087	113.48162	7	c

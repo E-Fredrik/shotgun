@@ -1,0 +1,34 @@
+SD Negeri Gending II	Jalan Panglima Sudirman, Probolinggo	-7.79209	113.31572	8	
+Indomaret Gending	Jl. Raya Gending No. 168, Randupitu, Gending, Probolinggo	-7.79233	113.31039	8	s
+Starmart	Jl. Raya Gending No.118, Probolinggo	-7.79213	113.31071	8	s
+Puskesmas Klenang Kidul	Jalan Klenang Kidul, Probolinggo	-7.79330	113.30635	8	h
+Masjid Besar AL HIKMAH Gending	Jalan Raya, Probolinggo	-7.79272	113.30730	8	m
+SD Negeri Banyuanyar Lor	Jalan Krajan Banyuanyar Lor, Gending, Probolinggo	-7.79237	113.30502	8	
+SD Negeri Klenang Lor	Jalan Klenang Lor, Banyuanyar, Probolinggo	-7.79224	113.30451	8	
+Puskesmas Gending	Jl. Raya Gending No.118, Probolinggo	-7.79207	113.31056	7	
+PT SASA INTI	Jalan Raya Gending Km. 12	-7.79220	113.31294	7	
+PT Sasa Inti Gending	Jl. Raya Gending KM.12, Probolinggo	-7.79223	113.31247	7	
+Kantor Kecamatan Gending	Jalan Raya Gending, Probolinggo	-7.79268	113.30978	7	
+Warung Blitar	Jl.Raya Pajurangan Gending, Probolinggo	-7.79300	113.30266	7	f
+Perumahan Gending Residence	jl raya sebaung desa gending kecamatan gending, Probolinggo	-7.79691	113.31050	6	
+Griya Grosir Probolinggo -rdkonveksigrosir	Jln smp randupitu kec gending, Probolinggo	-7.79197	113.31425	6	
+Bank BRI UNIT Gending	Jl. Raya Gending No.Km 12, Probolinggo	-7.79187	113.31811	6	a
+RDCollection (IG : iffa.rdc)	Jalan Raya, Probolinggo	-7.79329	113.31918	6	
+Kantor Desa Pajurangan	Jalan Raya Dringu, Probolinggo	-7.79288	113.30627	5	
+Lapangan Pajurangan	Probolinggo	-7.79357	113.30528	5	
+Doremi Pizza & Chicken Sebaung - Probolinggo	Jalan Raya Maron 204, Probolinggo	-7.79251	113.30512	5	f
+rest area gending jawa timur	Probolinggo	-7.79559	113.31639	5	
+Pengepul rongsokan dan limbah elektronik	Gending, Probolinggo	-7.79197	113.31425	5	
+Jual Kue Donat Brownies Panggang Terdekat Markita WA 0812-1985-3030	Jalan Raya Gending 7, Probolinggo	-7.79499	113.31147	5	f
+Griya Sheilla Amaris Mr Fera	Brumbungan-Gending, Probolinggo	-7.79189	113.31253	5	
+Pusat Produksi Terang Bulan Martabak Manis Markita	Dusun Krajan, RT.006/RW.002, Probolinggo	-7.79445	113.31127	5	f
+RD Pusat Grosir hijab probolinggo	JL.Ry RANDUPITU KESELATAN .UTARA SMP 1 GENDING Gg.1 KEC.GEND, Probolinggo Kabupaten	-7.79351	113.31960	5	
+Jl raya gending	Gending, Probolinggo	-7.79210	113.31045	5	
+SMP Negeri 3 Maron	Jalan Krajan Suko, Maron, Probolinggo	-7.79254	113.30512	5	
+Bakso Solo & Mie Ayam Muanteb	Jl. Raya Gending No.192, Probolinggo	-7.79193	113.31253	4	f
+Nasi Pecel Raya Gending	Depan Pabrik SASA atau Depan Kantor, Jl. Raya Gending No.128, Probolinggo	-7.79196	113.31406	4	f
+Sasa Inti Gending	jalan no Jl. Raya Gending No.128, Probolinggo	-7.79339	113.31456	4	a
+Sumber Padi. UD	Jl. Randupitu No.46, Probolinggo	-7.79265	113.30505	4	f
+TK Aba 2	Jalan Melati Pendil, Banyuanyar, Probolinggo	-7.79222	113.30481	4	
+Angkringan Wahyu	Gg. Melati, Probolinggo	-7.79085	113.31431	3	c
+Yayasan Thoriqotul Hasan	JL. Klenang Lor, Banyuanyar, Probolinggo	-7.79260	113.30506	3	

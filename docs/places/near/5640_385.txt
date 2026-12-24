@@ -1,0 +1,54 @@
+Sakura Auto Clinic	Jl. Raya Pasuruan No.45	-7.71024	112.81504	9	
+BRGTEAM	Jalan Karangasem No.84, Pasuruan	-7.70063	112.81169	9	
+SDN Wonorejo I Kec. Wonorejo	Wonorejo 23, Pasuruan	-7.71977	112.80033	9	
+Bengkel spesialis Toyota & Lexus Sakura Auto Clinic Pasuruan	Jalan Raya 25, Pasuruan	-7.71767	112.80370	9	
+Alun Alun Wonorejo	Jalan Raya Wonorejo, Pasuruan	-7.71874	112.80148	9	
+MTs Darul Falah	Jl. Sungai Gangga, RT.2/RW.1, Pasuruan	-7.70863	112.80550	9	
+PT. Satoria Aneka Industri	Jalan Wonorejo 9, Pasuruan	-7.71977	112.80033	9	
+PT. Satoria Aneka Industri	Wonorejo 23, Pasuruan	-7.71569	112.80733	8	
+Alfamart	Jalan Raya Wonorejo 5, Pasuruan Kabupaten	-7.71587	112.80598	8	s
+Zahro Cell	Jl. Raya Wonorejo, Pasuruan	-7.71845	112.80202	8	
+Pasar Wonorejo Pasuruan	Jalan Raya 25, Pasuruan Kabupaten	-7.71783	112.80309	8	f
+Home Industry Mie dan Kulit Pangsit Anis	Jl. Wonorejo Timur, Pasuruan	-7.71868	112.80492	8	f
+Toko Pribumi Rejo	Jl. Raya Wonorejo No.25, Pasuruan	-7.71810	112.80244	8	
+Derka Key Tukang Kunci	Jl. Raya Wonorejo, Pasuruan	-7.71863	112.80177	8	
+SPBU Pasuruan Wonorejo TAC	JL Raya kluwut Sambisirah, Kec. Wonorejo, Kab. Pasuruan, Jaw	-7.71415	112.80919	8	g
+Terminal and Parkir Khusu Wonorejo	Pasuruan	-7.71710	112.80427	7	
+Masjid Besar Baiturrokhman	Jl. Raya Pasuruan No.12	-7.71758	112.80306	7	m
+mastri toserba	Desa Wrati RT. 27 / RW.13, Kecamatan Kejayan	-7.71680	112.81667	7	
+Cuci Mobil Soponyono Motor	jl raya sambesirah wonorejo Pasuruan Jawa timur	-7.71211	112.81191	7	
+Gpdi Imanuel Wonorejo	Jl. Donorejo no. 09 (selatan Kantor Kecamatan) Wonorejo, Kab, Kecamatan Wonorejo	-7.71817	112.80026	7	m
+Balai Desa Wonorejo Kab. Pasuruan	Jl.Kabupaten, Pasuruan	-7.71806	112.80112	7	
+Kali Curahweragan	Pasuruan	-7.71951	112.81355	7	
+Kantor KB Kecamatan Wonorejo	Jl Soeroyo Wonorejo, Pasuruan	-7.71977	112.80033	7	
+Nort7 Sticker	Jalan Kabupaten 5, Pasuruan	-7.71734	112.80193	7	
+MMU A-10 Karangasem	Jalan Raya Karangasem 4, Pasuruan Kabupaten	-7.70101	112.81091	6	
+Waroeng Pinggir Sawah	Dsn.Limasan, RT.04/RW.01, Pasuruan	-7.71139	112.80751	6	f
+Bank BRI Unit Wonorejo	Jl. Raya Wonorejo, Pasuruan	-7.71703	112.80390	6	a
+PUSKESWAN Wonorejo	desa kluwut Raya Sambisirah, wonorejo pasuruan	-7.71131	112.81330	6	
+Alfamart Wonorejo	Wonorejo, Pasuruan	-7.71932	112.80072	6	s
+Madrasah Miftahul Ulum a45 Rebono	Rebono, Pasuruan	-7.71978	112.80029	5	
+Brickstore	Wonorejo, Pasuruan	-7.71967	112.80068	5	
+Yayasan Al-Ishlahiyyah	Jl. Panditorejo, Pasuruan	-7.71324	112.81347	5	
+Polsek wonorejo	Jalan Wonorejo 84, Pasuruan	-7.70894	112.81695	5	
+Mr Kopi	Jl.Donorejo No.07 Alun-alun Wonorejo, Ds.Wonorejo Kec.Wonore	-7.71869	112.80078	5	c
+SDN Karangasem	Jl. Kab, Pasuruan	-7.70076	112.81042	5	
+Upt Satuan Pendiidkan SDN Kluwut_Wonorejo_Pasuruan	Dusun Krajan desa Kluwut Kecamatan Wonorejo Kb. Pauruan_Jati, Pasuruan	-7.71416	112.80981	5	
+Kantor FkDT Wonorejo	Unnamed Road, Pasuruan	-7.70945	112.80489	5	
+中印生意合作Bisnis RI Tiongkok	Jalan Pasar Turi 1, Surabaya	-7.70569	112.80493	5	
+PT Satoria Agro Industri	Jl. Raya Kejayan - Purwosari KM. 16, Pasuruan	-7.71565	112.80701	5	
+Uji Kir Kab Pas	Jalan Raya 25, Pasuruan	-7.71767	112.80370	5	
+RA Miftahul Ulum 1	Pasuruan	-7.70935	112.80972	4	
+Bakso Enggal	Wonorejo, Pasuruan	-7.71826	112.80247	4	f
+Haidah CAKE & FOOD	Wonorejo 23, Pasuruan	-7.71569	112.80732	4	f
+Warung Sate	Wonorejo, Pasuruan	-7.71927	112.80096	4	f
+Tiens Pasuruan	Jl. Raya Wonorejo Jl. Sambisirah Barat, Pasuruan	-7.71411	112.81506	4	f
+Haidah CAKE & FOOD	Wonorejo 23, Pasuruan	-7.71978	112.80029	4	f
+Ampera Arina	Jl. Raya Wonorejo, RT.03/RW.03, Pasuruan	-7.71696	112.80408	4	f
+Warung Soto & Rawon Cak Kodier	Lapangan Alun, Pasuruan	-7.71860	112.80161	4	f
+Apotek Auliya Farma	Jl. Raya Wonorejo No.5, Pasuruan	-7.71941	112.80075	4	h
+Cafe Darurat	Jl. Raya Wonorejo No.45, Pasuruan	-7.71253	112.81182	4	c
+Dhalem Mbah Hamim	Pasuruan	-7.70400	112.81920	3	
+Hisana Fried Chicken Wonorejo	Jalan Raya, Pasuruan	-7.71807	112.80251	3	f
+Toko Madinah Parfum	Depan indomaret/basmalah, Jl. Raya Wonorejo, Pasuruan	-7.71977	112.80025	3	
+Madrasah Ibtidaiyah Muhammadiyah Wonorejo	Jalan Raya Wonorejo	-7.71335	112.80993	3	

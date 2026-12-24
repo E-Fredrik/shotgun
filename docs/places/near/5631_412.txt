@@ -1,0 +1,6 @@
+Celtic Cell	Jalan Raya, RT.08/RW.03, Malang Kabupaten	-8.24547	112.62979	8	
+UD Ummri Mitra Tani	Jalan Raya 13, Malang Kabupaten	-8.24194	112.62663	7	
+LKT Bengkel	RT.07/RW.02, Malang Kabupaten	-8.24480	112.62276	6	
+Musholla Nurul Hidayah	Malang Kabupaten	-8.24150	112.63605	5	m
+Masjid Al-Mubarok	Malang Kabupaten	-8.25998	112.63970	5	m
+Truckline.id Office	Malang Kabupaten	-8.24335	112.62355	4	

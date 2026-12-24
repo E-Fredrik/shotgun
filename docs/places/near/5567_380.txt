@@ -1,0 +1,8 @@
+Kedai Aliyan	Jl. Raya Kentangan, Desa, RT.05/RW.02, Magetan	-7.61481	111.35921	8	c
+Masjid Jami Al Hidayah	Jl. Gajah Mada, Magetan	-7.61517	111.35832	8	m
+Khitan	Magetan	-7.61334	111.35040	5	h
+Warong BAKSO pratama	Jl. Raya Taji, Magetan	-7.61374	111.35709	5	f
+SUNNY game	Jl. Raya Kentangan, timur kantor, Magetan	-7.61745	111.35026	3	
+Brilian Bird Farm	Jl. Raya Taji, Magetan	-7.61040	111.35043	3	
+Orchid Salon dan Rias Pengantin	Desa Kentangan RT05/RW02 Kec. Sukomoro, Magetan	-7.61585	111.35976	3	
+ARCsewacam	Magetan	-7.61742	111.35036	3	

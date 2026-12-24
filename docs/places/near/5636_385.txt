@@ -1,0 +1,30 @@
+Kampung Bambu Sukorejo	Jalan Sukorejo Bangil 6, Pasuruan Kabupaten	-7.70205	112.72883	9	f
+Desa Lecari	Jl. Raya Sukorejo - Bangil KM.2 Desa Lecari, Pasuruan	-7.70309	112.72845	9	
+Masjid Jami' Babul Mubaroq	Jl. Raya Sukorejo, Pasuruan	-7.70161	112.72906	9	m
+Ponpes Alhidayah Ii	Pasuruan	-7.70778	112.72564	9	
+Ayo Dolen Outdoor	Jl. Ps. Sukorejo No.11, Pasuruan	-7.71929	112.72222	9	
+MTs Tanwirul Mubtadi'in	Jl. Ps. Sukorejo, Pasuruan	-7.70748	112.72624	9	
+Warkop Alan	jl. Raya sukorejo bangil km2,5 dsn kutu'an Rt 01 Rw 05 67161, Pasuruan	-7.70330	112.72863	8	c
+Rumah Bersalin Dewi Masyithah	JL. Lecari, Bugul Kidul, Pasuruan	-7.70100	112.72943	8	h
+SMK Negeri 2 Sukorejo	Jl. Sukorejo Bangil No.Km.02, Pasuruan	-7.70431	112.72729	8	
+Kantor Pos Sukorejo	Jalan Raya Sukorejo, Sukorejo, Lecari Kutuk'an, Lecari, Pasuruan	-7.70114	112.73205	8	
+Western Union	Jl Raya Sukorejo No 15 Sukorejo, Pasuruan	-7.70362	112.72886	8	
+Madrasah Ibtidaiyah Lecari	Ds Lecari, Pasuruan	-7.70096	112.72921	8	
+Stasiun Sukorejo	Pasuruan	-7.71944	112.72355	8	
+Pondok Pesantren Ilmu Al Qur'an Sukorejo Pasuruan	Jalan Sukorejo 11, Pasuruan	-7.71969	112.72240	8	
+Bengkel Ganteng Haircut	Jl. Sukorejo Bangil Kutuan, Pasuruan	-7.70126	112.72944	8	
+CBK	Pasuruan	-7.70331	112.72890	7	c
+Mi. Nurul Islam Ngadimulyo	Jalan Pesantren 1, Pasuruan	-7.71868	112.72046	7	
+Distributor NASA	Dusun Telebuk RT/RW : 002/012 Desa Lemahbang Kecamatan sukor, Pasuruan	-7.70277	112.72164	6	
+Padepokan Riyadho Jagate Ati Nusantara	Unnamed Road, Pasuruan	-7.71123	112.73106	6	
+Pasar Sukorejo	Pasuruan	-7.71891	112.72235	6	
+BPP Kecamatan Sukorejo	Jl. Matoa Raya Glatik Timur No.2, Pasuruan	-7.71654	112.72179	5	
+Toko Zavina Sosis	Stand Depan Pasar Sukorejo Blok B-42, Jalan Pasar Sukorejo, , Pasuruan	-7.71854	112.72195	5	f
+Masjid Babus Salam	Pasuruan	-7.70061	112.72826	5	m
+Nur Cell	Jl. Pesantren No.36, Pasuruan Kabupaten	-7.71969	112.72134	4	
+Madrasah Diniyah Nurul Hidayah	Banyak Putih, Lecari, Pasuruan	-7.70192	112.72707	4	
+Toko Emas Simar Abadi	Jl. Raya Sukorejo, RT.01/RW.05, Pasuruan	-7.71889	112.72213	4	
+Konveksi and Outlet Santrikendil Merc	Pasuruan	-7.70183	112.72904	3	
+Warung Sate Sederhana Bu Tutik	Jalan Desa Karanglo 21, Pasuruan	-7.71008	112.72559	3	f
+Warwirwar Cafe	Pasuruan	-7.71013	112.72334	3	c
+Fiya NASA Lemahbang	Pasuruan	-7.70098	112.72118	3	

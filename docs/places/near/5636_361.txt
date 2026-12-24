@@ -1,0 +1,1357 @@
+Masjid Al-Hilal	Jl. Raya Purwodadi No.86-88, Surabaya	-7.23735	112.72235	9	m
+Maybank KC and Premier Surabaya	Jl. Jembatan Merah No.3, Surabaya	-7.23817	112.73708	9	a
+Zaman Dulu Cafe	Jl. Perak Bar. No.71, RT.002/RW.12, Surabaya	-7.22862	112.72984	9	c
+Elang Gallery	Jalan Elang 5, Surabaya	-7.23517	112.73597	9	
+SMP Labschool Unesa 1	Jl. Kawung No.9, Surabaya	-7.23523	112.72987	9	
+Holland Bakery	Jl. Indrapura 53A	-7.23469	112.73052	9	f
+Gereja Katolik Santo Michael	Jalan Tanjung Sadari 49, Surabaya	-7.22415	112.72755	9	m
+Bursa Toyota Indrapura	Jalan Krembangan Barat 47, Surabaya	-7.23651	112.73073	9	
+Depot Bamara	Jl. Raya Purwodadi No.82, Surabaya	-7.23797	112.72224	9	f
+Polrestabes Surabaya	Jl. Sikatan No.1, Surabaya	-7.23877	112.73593	9	
+PT. Hakiki Donarta	Jl. Sikatan No.39, Surabaya	-7.23904	112.73492	9	
+Suzuki Motor Surabaya	Jalan Indrapura 51, Surabaya	-7.23498	112.73066	9	
+Takopi	Jl. Perak Bar. No.69, RT.002/RW.12, Surabaya	-7.22872	112.72981	9	f
+Hotel Antariksa	Jalan Gresik 97, Surabaya	-7.23270	112.72093	9	
+Angkringan Baladewa	Jl. Jembatan Merah No.9, RT.003/RW.10, Surabaya	-7.23747	112.73780	9	f
+Hotel Berlian International	Jl. Perak Bar. No.63, Surabaya	-7.22901	112.72969	9	
+House of Sampoerna	Taman Jl. Sampoerna No.6, Surabaya	-7.23081	112.73424	9	
+Yoshinoya	Jl. Rajawali No.52, Surabaya	-7.23477	112.73325	9	f
+Professional Motorsports	Jl. Kepanjen No.25, Surabaya	-7.23945	112.73617	9	
+Junior High School State 38 of Surabaya	Jl. Kutilang No.9-11, Surabaya	-7.23430	112.73498	9	
+Hotel Arcadia Surabaya	Jl. Rajawali No.9-11, Surabaya	-7.23635	112.73674	9	
+RM laksana Jaya	Jalan Krembangan Timur 32, Surabaya	-7.23596	112.73489	9	f
+Sma Kawung 1 Surabaya	Jl. Parang Klitik No.2, Surabaya	-7.23691	112.73035	9	
+PT. Ikan Dorang	Jalan Ikan Dorang 2, Surabaya	-7.23254	112.72619	9	
+Lontong Balap Rajawali	Jl. Krembangan Timur No.32D, Surabaya	-7.23577	112.73508	9	f
+CV. Berkah Nusantara	Jl. Perak Timur No.132, RT.001/RW.05, Surabaya	-7.22503	112.73200	9	
+PT RUTAN	Jalan Ikan Dorang 5, Surabaya	-7.23195	112.72585	9	
+Rumah Makan Acu Aling	Gang Dapuan Bendungan III 1, Surabaya	-7.22938	112.73505	9	f
+Ganteng Barbershop	Jl. Jakarta No.2, Surabaya	-7.22232	112.73750	9	
+PT. Kamadjaja Logistics	Jl. Krembangan Makam No.11, Surabaya	-7.23666	112.73286	9	
+Gila Kopi	Jl. Ikan Duyung No.6, Surabaya	-7.22414	112.73071	9	c
+Alfamart	Jl. Krembangan Baru Kel No.14, RT.3/RW.7, Surabaya	-7.23948	112.72894	9	s
+Puskesmas Krembangan Selatan Surabaya	Jalan Pesapen Selatan 70, Surabaya	-7.23322	112.73123	9	h
+Sekolah Dasar Trisula	Jl. Johor No.3, Surabaya	-7.22348	112.73335	9	
+Kedaibilitas	Jl. Sampoerna No.17, Surabaya	-7.23141	112.73371	9	c
+Saat Seduh Coffee	Jl. Jembatan Merah No.6, Surabaya	-7.23838	112.73756	9	c
+Bank Mega	Kembang Jepun St No.180, Surabaya	-7.23674	112.73906	9	a
+PT Berkat Cipta Logistik	Jl. Ikan Dorang No.24, Surabaya	-7.23057	112.72672	9	
+Liek Motor Toyota	Jl. Indrapura No.47-49A, Surabaya	-7.23579	112.73070	9	
+Bandung Central Arteri Samudra	Kembang Jepun St No.194-196, Surabaya	-7.23658	112.73870	9	
+Prilia Laundry	Jl. Purwodadi II No.95, Surabaya	-7.23772	112.72113	9	
+PT Suntraco Intim Transport	Jl. Kalimas Baru No.29 Blk C-15, Surabaya	-7.22190	112.73555	9	
+Growing Kid School	Jl. Gatotan No.22-24, Surabaya	-7.23990	112.73552	9	
+Catering Harian Surabaya Nasi Bakar Angkringan Baladewa Catering	Jalan Kawung III 6, Surabaya	-7.23540	112.72884	9	f
+Sebu Clinic	Jl. Kelantan No.42, Surabaya	-7.22323	112.73585	9	
+Tes Psikologi SIM	Jl. Perak Bar. No.25-A, Surabaya	-7.23090	112.72869	9	
+Kopi Titik Koma	Jl. Parang Kusumo No.2I, Surabaya	-7.23939	112.73083	9	c
+Pura Agung Jagat Karana	Jl. Ikan Lumba-Lumba No.1, Surabaya	-7.23177	112.72163	9	m
+PT. Arina Multikarya	Jl. Rajawali No.18-20, Surabaya	-7.23568	112.73556	9	
+Depot Sari	Jalan Karet 112, Surabaya	-7.23697	112.73870	9	f
+Food and Drink Suket Bunder	Jalan Kalongan, Surabaya	-7.23919	112.73283	9	f
+Bank Jatim KCP Rajawali	Jl. Rajawali No.12, Surabaya	-7.23586	112.73625	9	a
+Panti Asuhan Muhammadiyah KH. Mas Mansyur 2	Jl. Sampoerna No.1, RT.008/RW.10, Surabaya	-7.23139	112.73415	9	
+Prima Master Bank	Jl. Jembatan Merah No.15-17, Surabaya	-7.23742	112.73775	9	a
+ATM UOB - UOB KCP Perak Timur	Ruko Tanjung Perak, Jl. Perak Timur No. 42, Kel. Perak Timur, Surabaya	-7.23012	112.72971	9	a
+Kantor Kecamatan Krembangan	Jalan Gresik 49, Surabaya	-7.23288	112.72259	9	
+Pangsit Mie Jagaraga	Jl. Jagaraga No.15, Surabaya	-7.23882	112.73306	9	f
+ALVIAN COLLECTION( pusat nya partai/eceran parfum dan botol terlengkap	Jl. Panggung No.52, Surabaya	-7.23504	112.73943	9	
+Maju Mapan Konveksi	Jl. Tuban I No.72, Surabaya	-7.23839	112.72304	9	
+Madrasah Diniyah Islamiyah MIFTAHUL ULUM BENTENG	Jalan Benteng Dalemi 24C, Surabaya	-7.22441	112.73969	9	
+Indomaret	Jl. Krembangan Baru No.33, Surabaya	-7.23951	112.72915	9	s
+Akiko Salon	Jl. Perak Timur No.190c, Surabaya	-7.22088	112.73283	9	
+Giras Mboize	Jl. Gresik No.27, Surabaya	-7.23341	112.72607	9	c
+PTPN X	Jalan Rajawali 29, Surabaya	-7.23762	112.73730	9	
+Bank CIMB Niaga	Jl. Perak Bar. No.121, Surabaya	-7.22606	112.73105	9	a
+Rawon Nguling	Jl. Rajawali No.110, Surabaya	-7.23269	112.72907	9	f
+Kampus Cordelia	Jl. Sampoerna No.17, RT.008/RW.10, Surabaya	-7.23010	112.73353	9	
+Klenteng Hok An Kiong	Jalan Cokelat 2, Surabaya	-7.23995	112.73985	9	m
+Posind Regional V Surabaya	Jalan Krembangan Barat 73, Surabaya	-7.23892	112.73412	9	
+Angkringan Baladewa	Krembangan Bhakti Gg. III No.6, Surabaya	-7.23464	112.72917	9	
+Laboratorium Pengelolaan Keuangan Daerah	Jalan Sikatan 10, Surabaya	-7.23876	112.73483	9	
+Restoran Muara	Jalan Perak Barat 155, Surabaya	-7.22434	112.73171	9	f
+Karina Konveksi	Jalan Tuban I 72, Surabaya	-7.23841	112.72310	9	
+Sharp Point Blinds	Jl. Sikatan No.47, Surabaya	-7.23888	112.73442	9	
+PT. Baruna Surindo Perkasa	Jalan Ikan Mungsing V No.81, Perak Barat, Kecamatan Krembang, Kota Surabaya	-7.22758	112.72427	9	
+Masjid Nurul Fattah	Jl. Demak No.319, Surabaya	-7.23885	112.72033	9	m
+Warkop V.O.C	Jl. Demak No.330, Surabaya	-7.23825	112.72068	9	c
+Pusat Majelis Dzikir Tqn Benteng Suryalaya Surabaya	Jl. Benteng, Surabaya	-7.22519	112.73985	9	
+GPdI Rajawali Surabaya	Jl. Rajawali No.92, Surabaya	-7.23355	112.73001	9	m
+Rumah Makan Kapau Perak	Jl. Perak Bar. No.127, Surabaya	-7.22573	112.73108	9	f
+Circle K Rajawali	Jl. Rajawali No.20, Surabaya	-7.23527	112.73441	9	
+Bubur Ayam 66	Jl. Johor No.66, Surabaya	-7.22477	112.73302	9	f
+Kartika Mie dan Ramen	Jalan Kalisosok 15, Surabaya	-7.23269	112.73525	9	f
+Kadir Batcha	Jl. Panggung No.36, Surabaya	-7.23546	112.73927	9	
+Rumah Makan SABAR	Jl. Mliwis No.43, Surabaya	-7.23644	112.73468	9	f
+Warung 58	Jl. Indrapura No.58, Surabaya	-7.23224	112.73127	9	f
+Yosindo. PT	Jl. Rajawali No.16, Surabaya	-7.23377	112.73045	9	
+Museum Hidup Polwiltabes Surabaya	Jl. Sikatan No.1, Surabaya	-7.23939	112.73733	9	
+Bakwan Cak No	Jl. Purwodadi Utara I No. 112 A, Surabaya	-7.23689	112.72197	9	f
+Sentra Wisata Kuliner Terminal Kasuari	Jl. Kasuari No.1, RT.007/RW.15, Surabaya	-7.23556	112.73637	9	f
+Tandoori Corner	Jl. Ikan Mujaer No.46, Surabaya	-7.22537	112.73087	9	f
+Dinas Komunikasi dan Informatika Pemerintah Provinsi Jawa Timur	Jalan Rajawali 6, Surabaya	-7.23501	112.73418	9	
+PT Makassar Trans	Jl. Kalimas Baru No.44, Surabaya	-7.22080	112.73648	9	
+PTPN I Regional 5	Jalan Rajawali 44, Surabaya	-7.23485	112.73367	9	
+Royal Thai Consulate	Jl. Perak Timur No.56, Surabaya	-7.22926	112.73008	9	
+Kantor Kelurahan Perak Barat	Jl. Ikan Dorang No.17 - 19, Surabaya	-7.23031	112.72672	9	
+Ayam Bakar Dinar	Sentra Kuliner kasuari No 1, Surabaya	-7.23550	112.73627	9	f
+Myco.Hub	Jalan Perak Timur 8, Surabaya	-7.23185	112.72871	9	
+LTI Express	Jalan Tanjung Batu 21k, Surabaya	-7.22108	112.72675	9	
+PashaRadith Shop	Jl. Ikan Mungsing VI No.79, Surabaya	-7.22803	112.72433	9	
+Karung goni surabaya	Jl. Jepara No.10, Surabaya	-7.23816	112.72511	9	
+Laznas Dewan Dakwah Jawa Timur	Jl. Raya Purwodadi No.86-88, Surabaya	-7.23726	112.72231	9	
+Posind Regional V Surabaya	Jalan Krembangan Barat 73, Surabaya	-7.23580	112.73385	9	
+HKBP Tanjung Perak Lutheran Church	Jl. Tanjung Sadari No.84b, Surabaya	-7.22545	112.72475	9	m
+Pasar Babaan	Kebalen Wetan Gg. I, Surabaya	-7.22826	112.73587	9	f
+DMK Cargo Perak Surabaya	Jalan Perak Timur 164, Surabaya	-7.22375	112.73231	9	
+Roemah Lilin	Jl. Kunir No.19, Surabaya	-7.23845	112.73299	9	
+SPIL Head Office	Jl. Karet No.104, Surabaya	-7.23727	112.73872	9	
+Warung Nasi Madura 79 Bu. Lilik	Jl. Raya Purwodadi No.79, Surabaya	-7.23825	112.72189	9	f
+Bank Mandiri	Jalan Veteran 42-44, Surabaya	-7.23965	112.73774	9	a
+Meliwis	Jl. Jalak No.4, Surabaya	-7.23767	112.73659	9	
+Masjid Baitil Jannah	Jl. Ikan Duyung No.27, Surabaya	-7.22459	112.72958	9	m
+Masjid Baitul Ghofur	Jl. Krembangan Jaya Selatan I No.22 A, RT.010/RW.07, Surabaya	-7.23927	112.72719	9	m
+PT Djakarta Lloyd Persero	Jl. Cendrawasih No.28, Surabaya	-7.23778	112.73596	9	
+Nasi Pecel Madiun Cak Gendut	Jl. Rajawali No.36, Surabaya	-7.23504	112.73401	9	f
+Syrup Siropen Telasih	Jalan Mliwis 5, Surabaya	-7.23735	112.73708	9	
+Kebab Central Indonesia	Jalan Kelasi 26, Surabaya	-7.23057	112.73658	9	f
+Geprek Bensu	Jl. Perak Timur No.78, RT.001/RW.05, Surabaya	-7.22805	112.73064	9	f
+Taman Sejarah dan Museum Hidup Kota Lama Surabaya	Jl. Taman Jayengrono No.2-4, Surabaya	-7.23620	112.73783	9	
+PT Perkebunan Nusantara XI	Jalan Merak 1, Surabaya	-7.23829	112.73470	9	
+Indomaret	Jl. Ikan Mungsing, Surabaya	-7.22577	112.72628	9	s
+TPAD Al-Mursyidin	Jl. Perlis Utara No.41, Surabaya	-7.22602	112.73305	9	
+Chinatown Surabaya	Jembatan Merah, Surabaya	-7.23686	112.73959	9	
+Spil PT	Jalan Perak Barat 9, Surabaya	-7.23160	112.72810	9	
+Santan Restaurant	Jl. Rajawali No.9-11 Lt M, Surabaya	-7.23647	112.73674	9	f
+Warkop Jenggot vape store	Jl. Krembangan Barat No.45, Surabaya	-7.23627	112.73119	9	c
+Sentosa Florist	Pasar Atum Mall lantai 4 no C-152, Surabaya	-7.22951	112.73476	9	
+Oriza Hotels	Jalan Perak Barat 75, Surabaya	-7.22909	112.72961	9	
+Jo. Bumikalog	Jl. Jakarta Barat No.1B, Surabaya	-7.22236	112.73406	9	
+Ayam Bakar Wong Krembangan	Jalan Krembangan Bakti 64, Surabaya	-7.23568	112.72894	9	f
+PT Mitra Cahaya Abadi Metalindo	Jl. Rajawali Jl. Perak Timur No.86, Surabaya	-7.23383	112.73034	9	
+CV. Embete Utama	Jl. Tanjung Sadari No.14 001, RT.001/RW.07, Surabaya	-7.22347	112.73038	9	
+Menara Ban Tire & Wheel Shop	Jalan Raya Demak 353, Surabaya	-7.23736	112.72060	9	
+Masjid Baitut Taufiq	Jl. Ikan Lumba-Lumba No.1a, Surabaya	-7.23211	112.72200	9	m
+PT. Limaputri Adikreasi	Jl. Laksda Moh. Nazir No.11 L, Surabaya	-7.22066	112.73054	9	
+Masjid Raudhatul Jannah	Jl. Johor No.10, Surabaya	-7.22331	112.73376	9	m
+Perak Surabaya	Surabaya	-7.22037	112.73002	9	
+Bank Mandiri	Jl. Indrapura No.45, Surabaya	-7.23629	112.73067	9	a
+BCA KCU Indrapura	Jl. Indrapura No.35, Surabaya	-7.23775	112.73095	9	a
+JSK Sablon	Jl. Ikan Sepat 4 No.2, RT.001/RW.04, Surabaya	-7.22513	112.72652	9	
+Graha Samudra Bumimoro	Kobangdikal, Jl. Moro Krembangan, Surabaya	-7.22636	112.72015	9	
+Ekspedisi Sungai Mas	Jl. Sikatan No.43-A, Surabaya	-7.23903	112.73463	9	
+Warung Bunga	depan klinik satbrimob, Jl. Sedayu No.39, Surabaya	-7.23405	112.72268	9	c
+Supri Honda	jl. parang kusumo, Surabaya	-7.23953	112.73071	9	f
+Toko Accesoris HP & Paketan Internet Centre of Cellular	Jl. Kebalen Tim. No.82, Surabaya	-7.22698	112.73590	9	
+CV Mantika Marine	Jalan Ikan Mungsing VI 35, Surabaya	-7.22696	112.72527	9	
+Madrasah Ibtidaiyah Miftahul Ulum	Gg. IX No.42, RT.6/RW.XI, Surabaya	-7.23515	112.73993	9	
+Jaya Laundry Express (Gratis Antar Jemput)	Jl. Indrapura No.197, RT.002/RW.10, Surabaya	-7.22655	112.73361	9	
+BPN Kota Surabaya II	Jalan Krembangan Barat 57, Surabaya	-7.23800	112.73407	9	
+PT. Primatrans Jaya Express	Ikan Mungsing VII / 61, Surabaya	-7.22810	112.72479	9	
+Jansen Grosir	Jl. Panggung No.18, Surabaya	-7.23598	112.73906	9	s
+Bengkel Mobil Wiwin Mardiono	Jl. Rajawali No.82 B, Surabaya	-7.23426	112.73084	9	
+McDonald's	Jalan Pahlawan, Surabaya	-7.23581	112.73787	9	f
+Kopid	Jl. Parang Barong, Surabaya	-7.23939	112.73059	9	f
+Elementary School State 1 of North Krembangan	Jl. Dapuan Baru No.80, Surabaya	-7.22864	112.73275	9	
+Asrama brimob	Jalan asrama brimob No.39, Surabaya	-7.23432	112.72424	9	f
+Faskes Klinik Pratama Polrestabes Surabaya	Jl. Rajawali No.41, RT.002/RW.10, Surabaya	-7.23592	112.73531	9	
+Rumah Sakit Al Dr. Oepomo	Jalan Tj Sadari 57, Surabaya	-7.22711	112.72604	9	h
+PT. Sari Ampenan	Jl. Teh No.7, Surabaya	-7.23950	112.73920	9	
+Lembaga Pemasyarakatan Kalisosok	Jalan Kalisosok, Surabaya	-7.23400	112.73667	9	
+Kopi Toger	Jl. Ikan Dorang, Surabaya	-7.23142	112.72717	9	c
+TK Barunawati	Jalan Ikan Duyung 42, Surabaya	-7.22451	112.73064	9	
+Dealer Toyota Surabaya	Jalan Indrapura 47, Surabaya	-7.23580	112.73058	9	
+Harga Mobil Jatim	Jl. Indrapura No.47, Surabaya	-7.23590	112.73057	9	
+Ayam Geprek Sambal Matah	Jl. Kebalen Wetan No.88, Surabaya	-7.22628	112.73607	9	f
+Podomoro toko kue dan oleh-oleh	Jembatan Merah Plaza 13, Surabaya	-7.23938	112.73928	9	f
+Puskopal Armada II	Jl. Ikan Dorang No.1, Surabaya	-7.23306	112.72601	9	
+PT Suboka Pratama Trans	Jalan Ikan Buntek 4, Surabaya	-7.23095	112.72697	9	
+Warkop Kartolo	Jl. Indrapura No.53, Surabaya	-7.23490	112.73061	9	c
+Jembatan Merah Plaza	Jalan Taman Jayengrono 2, Surabaya	-7.23540	112.73801	9	s
+Nayaka Transportama	Jalan Ikan Bandeng 29, Surabaya	-7.23095	112.72799	9	
+PT. Excellent Kencana	JL Indrapura, Km 23, Kesamben Wetan, Driyorejo, Surabaya	-7.23117	112.73134	9	
+Agen Bus EZRI	Jalan Demak 425, Surabaya	-7.23406	112.72083	9	
+CV Tunas Abadi	Jalan Jakarta 45, Malang Kota	-7.22274	112.73322	9	
+SMPN 38 Surabaya	Jalan Kutilang 11, Surabaya	-7.23423	112.73482	9	
+Budi Jaya Blazer Wanita	Jembatan Merah Plaza Blok C 50-51, Surabaya	-7.23495	112.73824	9	
+Mandiri University Surabaya	Jalan Jembatan Merah, Surabaya	-7.23664	112.73705	9	
+Taman Jayengrono	Jalan Rajawali, Krembangan Sel, Surabaya	-7.23620	112.73783	9	
+Bank Harda Internasional Rajawali	Jl. Rajawali No.49, RT.002/RW.10, Surabaya	-7.23544	112.73425	9	a
+Duta Mulia	Jl. Perak Timur No.146, Surabaya	-7.22423	112.73225	9	
+Mandiri Cold Storage	Jl. Sedayu I No.83, Surabaya	-7.23478	112.72298	9	
+DAC Skin Care	Jl. Johor No.8, Surabaya	-7.22754	112.73180	9	
+Sutono Bengkel	Jl. Ikan Kerapu III No.37, Surabaya	-7.22954	112.72646	9	
+Ikhtiar Jaya Logistics	Jalan Tambak Gringsing Baru 2, Surabaya	-7.22754	112.73180	9	
+Masjid BAITUSSALAAM	Tanjung Karang III / 1, Surabaya	-7.22355	112.73280	9	m
+Graha Korman Wahana Transindo	Jl. Tanjung Sadari No.107, Surabaya	-7.22757	112.72367	9	
+Bengkel Dira Motor	Jl. Indrapura No.151, Surabaya	-7.23034	112.73177	9	
+Mie Jembatan Merah	Jalan Jembatan merah, Surabaya	-7.23434	112.73185	8	f
+Bina Bangsa Elementary School	Jalan Krembangan Jaya Utara Gang 8 5, Surabaya	-7.23806	112.72737	8	
+PT. Multi Jaya Samudera	Jl. Perak Bar. No.57, RT.002/RW.12, Surabaya	-7.22932	112.72953	8	
+SD Negeri Punggul 1 Gedangan	Jalan Rajawali, Surabaya	-7.23608	112.73670	8	
+Kantor Kelurahan Krembangan Selatan	Jl. Pesapen Selatan No.4, Surabaya	-7.23455	112.73420	8	
+Gereja Huria Kristen Batak Protestan Tj Perak	Jalan Tanjung Sadari 84, Surabaya	-7.22538	112.72404	8	m
+Telkom Kebalen	Jalan Kebalen Barat 2, Surabaya	-7.23170	112.73526	8	
+SMA Kemala Bhayangkari 2	Jl. Gadukan Rukun No.39, Surabaya	-7.23511	112.72579	8	
+Jangkar Trans Ocean	Jl. Perak Bar. No.135, Surabaya	-7.22534	112.73141	8	
+Baiti Arabian Frozen Food	Jalan Kalimas Madya I 46, Surabaya	-7.23112	112.73943	8	f
+Indomaret Diponegoro 209	Tanjung Sadari, Surabaya	-7.22142	112.72266	8	s
+HDS Transportation	Jl. Dapuan Baru II No.17, RT.003/RW.05, Surabaya	-7.22890	112.73428	8	
+Warung Kopi Giras Wae	Jl. Kalimas Baru No.21, Surabaya	-7.22290	112.73608	8	c
+Cankru'an Petekan	Jl. Kalimas Baru Ps No.71, RT.008/RW.01, Surabaya	-7.22051	112.73769	8	c
+Smp Negeri 5 Surabaya	Jalan Rajawali 57, Surabaya	-7.23253	112.73645	8	
+Terminal Kalimas Barat	Jalan Kalimas Barat, Surabaya	-7.22373	112.73772	8	
+Detasemen Gegana	Jl. Gadukan Rukun asrama brimob No.39, Surabaya	-7.23312	112.72451	8	
+Corner Barbershop	Jl. Kalimas Baru No.15, Surabaya	-7.22321	112.73605	8	
+Queenzha Indonesia	Jl. Parang Barong No.1, Surabaya	-7.23925	112.73060	8	
+SMP Muhammadiyah 13	Jl. Sampoerna No.65, Surabaya	-7.23094	112.73234	8	
+PT. Yosomulyo Jajag	6th Floor, Yosindo Building, JL. Rajawali No. 84, Surabaya	-7.23376	112.73044	8	
+Graftex Nusa Prima	Jalan Tuban II 42, Surabaya	-7.23959	112.72266	8	
+Kejaksaan Negeri Tanjung Perak	Jalan Kemayoran Baru 1, Surabaya	-7.23133	112.72456	8	
+Masjid Serang	Jalan Panggung 141, Surabaya	-7.23396	112.73958	8	m
+Jagaraga Jamu	Jalan Krembangan Besar 1, Surabaya	-7.23939	112.73277	8	
+Sanwa Antar Nusa	Jalan Kalimas Baru 26, Surabaya	-7.22125	112.73657	8	
+Sate Pak Amad	depannya) Suket Bunder Food And Drink, Jl. Gatotan Gatotan -, Surabaya	-7.23924	112.73279	8	f
+Kantor Radar Surabaya	Kembang Jepun St No.167-169, Surabaya	-7.23688	112.73898	8	
+PT Inti Kreasindo Utama	Jl. Tanjung Torawitan No.37, Surabaya	-7.22169	112.73077	8	
+OYO 90891 Parang Kusumo Residence	Jl. Parang Kusumo No.16, Surabaya	-7.23995	112.72953	8	
+Warkop Majesta	I, Jl. Ikan Kerapu No.54, Surabaya	-7.22941	112.72910	8	c
+Mentari Ekspedisi. CV	Jl. Gatotan No.25-29, Surabaya	-7.23968	112.73508	8	
+STMJ Umur Dowo	Jl. Gadukan Rukun No.97, Surabaya	-7.23296	112.72104	8	
+PT. Iso Elektra	Jl. Rajawali No.82-I, Surabaya	-7.23430	112.73099	8	
+Berkah Jaya Selang	Jl. Sedayu IX No.42, Surabaya	-7.23592	112.72421	8	
+Darline Bakeria	Jl. Perak Timur No.98, Surabaya	-7.22684	112.73120	8	f
+Gereja Bala keselamatan korps 1 Surabaya	Jl. Jagaraga No.8, Surabaya	-7.23869	112.73372	8	m
+Koplak Caffe	Jl. Perlis Utara No.64, Surabaya	-7.22488	112.73370	8	c
+Sekolah Dasar Swasta Dapuan	Jl. Jangkar No.10, Surabaya	-7.23000	112.73647	8	
+PT. Gigan Translogistic	Jl. Ikan Tengiri Gg. Buntu No.23, Surabaya	-7.22979	112.72612	8	
+Kantor Kelurahan Bongkaran	Jalan Coklat 5, Surabaya	-7.23991	112.73981	8	
+PT Amarta Jaya Translogistik	Jl. Ikan Mungsing X No.2c, Surabaya	-7.22831	112.72601	8	
+SD Negeri 07-32 Ujung	Jl. Benteng Miring No.4, Surabaya	-7.22335	112.73950	8	
+Mitra Lintas Nusantara	Jl. Pesapen No.3B, Surabaya	-7.23393	112.73237	8	
+DPRD Provinsi Jawa Timur	Jalan Indrapura 1, Surabaya	-7.23563	112.73116	8	
+Tarbiyatul Mubtadiin Pamolaan	pamolaan, Surabaya	-7.23093	112.72459	8	
+Kishin & Sons Toko	Gula St No.7, Surabaya	-7.23907	112.73961	8	
+Arifin Saiboo PT	Jalan Panggung 58, Surabaya	-7.23488	112.73939	8	a
+Toko Savira	Jl. Indrapura No.247, Surabaya	-7.22504	112.73522	8	
+Sekolah Tinggi Teologi Tabernakel Indonesia	Jl. Johor No.47, Surabaya	-7.22388	112.73328	8	
+Mandiri Micro Business Unit Surabaya Tanjungperak	Jalan Perak Timur 398, Surabaya	-7.22097	112.73303	8	a
+ponpes alharomain	Jalan Raya Mayong 11, Jepara	-7.23865	112.72514	8	
+Arjuna Coffee	Jl. Kebalen Tim. No.92, Surabaya	-7.22592	112.73589	8	c
+BNI Syariah KCPS Rajawali	Jalan Rajawali 16, Surabaya	-7.23473	112.73365	8	a
+SD Nurul Huda	Jalan Krembangan Jaya Utara No.50, Surabaya	-7.23516	112.72894	8	
+Rosti Sport	Jl. Krembangan Bhakti No.76, Surabaya	-7.23610	112.72895	8	
+Provinsi Jawa Timur Indonesia	Jalan Rajawali 6, Surabaya	-7.23327	112.72893	8	
+Pertokoan Gula indah	Jalan Gula 14, Surabaya	-7.23888	112.73964	8	
+Konco Estrella Nove Coffie	Jl. Rajawali No.114, Surabaya	-7.23256	112.72886	8	c
+Masjid Salman Surabaya	Jl. Kelasi No.33, Surabaya	-7.23038	112.73619	8	m
+Utama Baliwerti Surabaya	Jalan Alun-Alun Priok 1A, Surabaya	-7.22221	112.73141	8	
+Vespa Rajawali	Jl. Rajawali No.102, Surabaya	-7.23308	112.72945	8	
+PT. Pelayaran Hub Maritim Indonesia	Jalan Ikan Mungsing 8, Surabaya	-7.22919	112.72429	8	
+Mie Ayam Jl Kalisosok	Jl. Kalisosok Lor No.28, Surabaya	-7.23289	112.73558	8	f
+RAME RESTO	Jl. Kasuari, Krembangan Selatan, Surabaya	-7.23498	112.73663	8	f
+Satuan Reserse dan Kriminal	Polrestabes Surabaya, Jalan Jembatan Merah 1	-7.23879	112.73535	8	
+Indomaret | Perak Barat - Surabaya | Tanjung Sadari	Jl. Tanjung Sadari No.41, Surabaya	-7.22398	112.72868	8	s
+Galeri Sabun My Najma	Jl. Tanjung Pura No.35, RW.10, Surabaya	-7.22087	112.72843	8	
+Gmist Ikhtus Surabaya	Jalan Ikan Gurame III 56, Surabaya	-7.22508	112.72818	8	m
+Syariah Housing	Jalan prenjak Surabaya Utara	-7.23745	112.73654	8	
+Surabaya	Surabaya	-7.23887	112.72643	8	
+Warkop Company	Jl. Ikan Mujaer No.42-36, Surabaya	-7.22565	112.73080	8	c
+Indayani Rias Pengantin	Jl. Pesapen Kali No.Kel, RT.32, Surabaya	-7.23285	112.73249	8	
+Central Container Consulindo	Jalan Jakarta Barat 1, Surabaya	-7.22232	112.73430	8	
+Chiko Crab N Lobster	Jl. Jepara Ppi Bar. No.22a, Surabaya	-7.23623	112.72574	8	f
+MORO Coffee Roastery	Jalan Sedayu III 8, Surabaya	-7.23551	112.72404	8	c
+Warkop Kawung	Jl. Kawung, Surabaya	-7.23559	112.73033	8	c
+Plaza Cafe	Jembatan Merah Plaza, Jl. Taman Jayengrono No.2 Lt Dasar, Surabaya	-7.23468	112.73830	8	c
+Agen Tiket Bus Lorena Perak Barat	Jl. Perak Bar. No.167, Surabaya	-7.22362	112.73189	8	
+Pos Pantau Polisi	Jl. Kebalen Tim. No.54, Surabaya	-7.22809	112.73589	8	
+Giras 12	Tambak Gringsing Baru Blk. 3 Gg. 2 Tambak Gringsing Baru Gg., Surabaya	-7.22904	112.73105	8	c
+Inwan Cargo Sby	Jalan Tanjung Sadari 2, Surabaya	-7.22934	112.73354	8	
+PT. Sunindo Transnusa Sejahtera	Jl. Tanjung Batu No.22 Blok B No. 9, Surabaya	-7.22172	112.72549	8	
+Coffee Time	Jl. Gadukan Rukun, Surabaya	-7.23278	112.72294	8	c
+Rajawali Trans Logistic	Rajawali Trans Logistik, Jl. Perak Bar. No.171, Surabaya	-7.22143	112.73222	8	
+Warkop Zein	Jl. Kebalen Barat No.69, Surabaya	-7.22735	112.73496	8	c
+Atlantic Sarana Transport Global	Jl. Tanjung Batu Blok A No.21-0 Stand 16, Surabaya	-7.22094	112.72642	8	
+Mabes Sisik Boyo	Jalan Tuban Raya 79, Surabaya	-7.23919	112.72336	8	
+Lombok Surabaya Transport PT	Jalan Karet 59, Surabaya	-7.23814	112.73883	8	
+Satpas Colombo	Jalan Ikan Kerapu 2/4, Surabaya	-7.22723	112.72903	8	
+SMP Wachid Hasyim 2	Jalan Tuban Raya 73-75, Surabaya	-7.23820	112.72340	8	
+Perwakilan BPKP Provinsi Jawa Timur	Jalan Indrapura 5, Surabaya	-7.23333	112.73085	8	
+Toko Laskar Pancing	Jalan Lasem 30, Surabaya	-7.23629	112.72070	8	
+Global Putra Indonesia	Jl. Perak Bar. No.55, Surabaya	-7.22939	112.72952	8	
+Efnatali Cargo	Jl. Tuban Raya No.39, RT.008/RW.03, Surabaya	-7.23969	112.72350	8	
+Inwan Cargo Sby	Jalan Tanjung Sadari 2, Surabaya	-7.22581	112.72472	8	
+BII ATM Giant Rajawali, Surabaya	Jl. Rajawali, Surabaya	-7.23588	112.73256	8	s
+Warung Enthong	Jl. Sedayu I No.20, Surabaya	-7.23485	112.72480	8	f
+Angkringan Rajawali	Jl. Rajawali No.102, Surabaya	-7.23304	112.72954	8	c
+Tenda Ayam Bakar Cak Joe	Jl. Sedayu IX No.11, Surabaya	-7.23633	112.72391	8	f
+Al Haromain Jaya UD	Jl. Kalimas Udik III No.63, Surabaya	-7.23115	112.73985	8	
+Penida Citranusa PT	Jalan Cendrawasih 10, Surabaya	-7.23829	112.73669	8	
+Depo 2 JPT	Jl. Teluk Kumai Timur No.58-8, Surabaya	-7.22064	112.73399	8	
+Dua Empat. UD	Jl. Panggung No.24, Surabaya	-7.23580	112.73914	8	s
+Gereja Kristen Grasia	Jalan Gatot 17, Surabaya	-7.23975	112.73429	8	m
+SD Darussalam	Jalan Pesapen Barat V 10, Surabaya	-7.23154	112.73325	8	
+Istana Tenda Surabaya	Jalan Ikan Sumbal 1, Surabaya	-7.23049	112.72427	8	
+Narita Textile	Pusat Grosir Jembatan Merah Plasa, Jl. Taman Jayengrono Lt 1, Surabaya	-7.23474	112.73824	8	
+Puskesmas Perak Timur	Jalan Jakarta Timur 9, Surabaya	-7.22271	112.73547	8	h
+PT Citra Hutama Mandiri Cemerlang	Jl. Kalimas Baru No.C-2 29, RT.001/RW.01, Surabaya	-7.22194	112.73576	8	
+SPBU Perak Barat	Tanjung Perak Barat, Surabaya	-7.22305	112.73170	8	g
+JM Top Optical	Kompl Pus Grosir Jembatan Merah Bl B/46-47 Lt 1, Surabaya	-7.23629	112.73772	8	
+Warung Mama	Jl. Kebalen Tim. No.55, RT.001/RW.04, Surabaya	-7.22957	112.73524	8	c
+Kantor Direksi PTPNX	Jalan Jembatan Merah 3, Surabaya	-7.23791	112.73737	8	
+Sarana Utama Cargo CV	Jalan Tanjung Sadari 79, Surabaya	-7.22575	112.72492	8	
+Wirajayadi Bahari PT	Jalan Perak, Surabaya	-7.22126	112.73221	8	
+Koperasi Karyawan PT Perkebunan Nusantara X	Jalan Jembatan Merah 3-11, Surabaya	-7.23806	112.73726	8	
+SMP Negeri 47 surabaya	jl sikatan manukan, Surabaya	-7.23884	112.73455	8	
+Toyota Surabaya	Jalan Indrapura no. 47, Surabaya	-7.23986	112.73134	8	
+Pelita Indonesia Djaya Corp	Jalan Perak, Surabaya	-7.22030	112.73213	8	
+Garuda Perdana Pacific	Jl. Jakarta No.54-D, Surabaya	-7.22247	112.73349	8	
+Warkop Toger Sadari	Jl. Tanjung Sadari No.18, Surabaya	-7.22366	112.73007	8	c
+Galisco Wahana Kencana	JL. Tanjung Batu, Blok 21-D/5, Pabean Cantikan, Surabaya	-7.22087	112.72636	8	
+HK Nabawi Travel Pusat	Jl. Dapuan Baru No.26, RT.001/RW.05, Surabaya	-7.22948	112.73431	8	
+PT Sukses Indotran Perkasa	Jl. Ikan Belanak No.22, Surabaya	-7.23097	112.72769	8	
+House Of King Salon	Jl, Kebalen Wetan IV No.7, Surabaya	-7.22734	112.73559	8	
+Wijaya UD	Jalan Rajawali 49, Surabaya	-7.23573	112.73447	8	
+Galuh Kirana Make Up	Jl. Tuban II No.74, Surabaya	-7.23834	112.72261	8	
+Sinar Dunia Makmur PT	Jalan Rajawali 31, Surabaya	-7.23564	112.73463	8	
+Surya Abadi Sakti. PT	Pusat Grosir Jembatan Merah Plaza Lantai 5 Blok C No. 7, JL., Surabaya	-7.23538	112.73781	8	
+PT Pasagung Prima Solution	Jl. Parang Kusumo No.22, Surabaya	-7.23998	112.72905	8	
+Koperasi Simpan Pinjam Jaya Wijaya	Jalan Pesapen Kali 5, Surabaya	-7.23302	112.73284	8	
+Derm Diamond Beauty Surabaya	Jalan Perak Barat 100, Surabaya	-7.22718	112.73048	8	
+PT Hersindo Logistic Indonesia	Jl. Indrapura No.353E, Surabaya	-7.22349	112.73763	8	
+Es Legen Bala Dewa	Jl. Jembatan Merah, Surabaya	-7.23792	112.73746	8	c
+Bebek Handayani	Jl. Parang Kusumo No.2-I, Surabaya	-7.23964	112.73090	8	f
+PT. Eagle Freight Logistik	Jl. Rajawali No.9-11, Surabaya	-7.23665	112.73672	8	
+Warkop Barokah	Jl. Rajawali Sidomulyo No.35, Surabaya	-7.23169	112.72931	8	c
+Distributor Propolis Melia Surabaya Utara	JL. Ikan Mungsing 7, No. 91, Perak barat	-7.22749	112.72540	8	f
+Kusuma Negara Trans - Shipping, Logistics & Moving Specialist	Jl Pesapen Jetis No 14 Kel Perak Utara Kec Pabean Cantian, Surabaya	-7.23307	112.73454	8	
+Western Union	Jl Rajawali No 70 C Krembangan, Surabaya	-7.23438	112.73194	8	
+Yayasan Peduli Umat Al Uswah	No. Blok B4, Jalan Kalimas Baru No.29, Perak Utara, Kecamata, Kota Surabaya	-7.22220	112.73574	8	
+Dua Bersaudara UD	Jl. Jepara VI No.27, RT.006/RW.01, Surabaya	-7.23883	112.72396	8	
+Grahaloka Mandiri Cakti	Jalan Perak Barat 5-11, Surabaya	-7.23157	112.72816	8	
+Pasar Ppi	Jl. Gadukan Rukun, Surabaya	-7.23351	112.72661	8	
+Sumber Hidup Sumatera Angkutan	Jalan Indrapura Baru Kompl Pe, Surabaya	-7.22363	112.73708	8	
+Rajawali Nusindo. PT	Jl. Kalimas Barat No.35 - 37, Surabaya	-7.22834	112.73792	8	
+Suben Dwipa Jaya PT	Jalan Perak, Surabaya	-7.22028	112.73219	8	
+Indomaret	Jl. Kebalen Tim, Surabaya	-7.23172	112.73440	8	s
+Nasi Madura Bu May	Jl. Parang Barong No.19, RT.010/RW.01, Surabaya	-7.23818	112.73034	8	f
+Klinik Utama Spektrum Surabaya	Jl. Perak Bar. No.87, Surabaya	-7.22783	112.73019	8	
+Pismatex PT	Jalan Panggung 88, Surabaya	-7.23539	112.73956	8	
+Bintang UD	Jalan Kebalen Timur 88, Surabaya	-7.22541	112.73583	8	
+PT Linus Trans Indonesia	Jl. Demak No.326A, Surabaya	-7.23840	112.72065	8	
+PT. Lintas Nusa Logistik (LINUS)	Jl. Ikan Sepat 4 No.26, Surabaya	-7.22627	112.72655	8	
+Sedayu Second Brand	Jl. Sedayu IV No.14a, RT.004/RW.03, Surabaya	-7.23573	112.72358	8	
+Lion Parcel Perak Surabaya	Jl. Perak Timur No.158, RW.05, Surabaya	-7.22378	112.73235	8	
+PT. Panji Mas Textile	Driyorejo KM 25, Surabaya	-7.23295	112.72350	8	
+Kopi Neira Demak	Jl. Purwodadi Utara No.10, RT.002/RW.04, Surabaya	-7.23664	112.72181	8	c
+Kembang Gula. PT	Gg. XI No.11, Surabaya	-7.23470	112.73952	8	f
+SMA Barunawati Surabaya	Jalan Perak Barat 171BC, Surabaya	-7.22024	112.73222	8	
+Mitra Banda Niaga. PT	Jl. Ikan Kerapu No.3, Surabaya	-7.22955	112.72668	8	
+Dinar Collection	Jl. Garuda No.2, Surabaya	-7.23546	112.73798	8	
+Jefa Print	Jl. Jepara IV No.19, Surabaya	-7.23969	112.72428	8	
+Sari Warna Asli. PT	Jl. Teh No.2, RT.003/RW.02, Surabaya	-7.23968	112.73935	8	
+Masjid Aqaba	Jalan Garuda Wedoro XV/1, Surabaya	-7.23550	112.73749	8	m
+Klinik Utama Oilia Medical Centre Surabaya	Jalan Perak Barat 39, Surabaya	-7.23005	112.72967	8	h
+Ahmad Saleh Toko	Jalan Panggung 157, Surabaya	-7.23485	112.73930	8	
+River Side	Jl. Krembangan Buyut No.36, RT.005/RW.12, Surabaya	-7.23724	112.73128	8	c
+Perak Jaya Diesel. PT	Jalan Perak Timur 38, Surabaya	-7.22065	112.73264	8	
+Bombay Textile Surabaya	Jembatan Merah Plaza, Surabaya	-7.23543	112.73771	8	
+Atlas Expedisi	Jl. Karet No. 69 (Lewat belakang, pinggir kali, Surabaya	-7.23775	112.73851	8	
+Ruang Kaca Thrift & Daily Wear	Jl. Ikan Trowani II No.7, Surabaya	-7.23192	112.72468	8	
+Sumber Baru UD	Jalan Kebalen, Surabaya	-7.22986	112.73395	8	
+PT Perkebunan Nusantara XII	Jalan Rajawali 44, Surabaya	-7.23447	112.73309	8	
+Putra Laut Perkasa PT	Jalan Perak Timur 202, Surabaya	-7.22007	112.73293	8	
+Glory Utama	Jembatan Merah Plaza 37, Surabaya	-7.23319	112.73793	8	
+Butik Sae	Jl. Purwodadi Utara No.90, Surabaya	-7.23698	112.72231	8	
+Bettina Shoes	Jembatan Merah Plaza Lantai Dasar Blok B no. 21-24, Surabaya	-7.23488	112.73827	8	
+Jala Mangara Bombang PT	Jalan Tj Sadari 123, Surabaya	-7.22592	112.72454	8	
+Dealer Honda Surabaya	Jalan Rajawali 49N, Surabaya	-7.23568	112.73457	8	
+Nuun Laundry	Jl. Kelantan No.42, Surabaya	-7.22321	112.73573	8	
+Jawa Timur UD	Jalan Kembang Jepun 137, Surabaya	-7.23721	112.73985	8	f
+Ersihan Satyapratama PT	Jalan Perak, Surabaya	-7.22518	112.73129	8	
+Salem Gpt Surabaya	Jalan Rajawali 108, Surabaya	-7.23302	112.72910	8	m
+Gerai Rokok Sin Nikmat	PESAREAN MBAH MULUD, Jl. Kebalen Barat No.25A, Surabaya	-7.22997	112.73408	8	
+Masjid Miftahul Ittihad	Jalan Sedayu 3 1, Surabaya	-7.23577	112.72387	8	m
+FarhiyaTrans	Jalan Kalimas Barat I A 17, Surabaya	-7.22620	112.73659	8	
+Pln Rayon Perak	Jalan Tanjung Sadari 82, Surabaya	-7.22507	112.72482	8	
+Yayasan Sabilul Huda	Blok 3 Gang 1 No., Tambak Gringsing Baru III Gg. I No.11, Surabaya	-7.22956	112.73212	8	
+PT Jembatan Nusantara Group	Jalan Rajawali 14A, Surabaya	-7.23590	112.73593	8	
+SD Katolik ST. Aloysius	Jalan Gatot 26, Surabaya	-7.23977	112.73537	8	
+Cv. Cipta Tunas Sakti	Jalan Raya Purwodadi 44, Surabaya	-7.23956	112.72215	8	
+Buana Mas	Jl. Kalimas Baru No.27 B, Surabaya	-7.22212	112.73612	8	
+Indomaret Rajawali	Jl. Rajawali, Surabaya	-7.23331	112.72985	8	s
+Masjid Sabilul Huda	Jalan Tambak Gringsing Baru 4, Surabaya	-7.22956	112.73212	8	m
+Wahana Global Inspectindo	Jl. Ikan Trowani No.5 A, Surabaya	-7.23131	112.72438	8	
+Inti Perkasa Indonesia	Jl. Ps. Krembangan No.6-8, Surabaya	-7.23700	112.73209	8	
+GPIB Pniel Surabaya	Jl. Rajawali No.80, Surabaya	-7.23431	112.73120	8	m
+Air Mas PT	Jalan Tuban Raya 95, Surabaya	-7.23837	112.72373	8	
+Devin Trans Buana. PT	Jl. Ikan Kerapu I No.7 001, RT.001/RW.03, Surabaya	-7.23007	112.72859	8	
+Bina Grahita Mandiri	Jl. Krembangan Barat No.31-I, Surabaya	-7.23944	112.73398	8	h
+Souvenir Kulit Surabaya	Jl. Ikan Mujaer No.11 Blk E, Surabaya	-7.22945	112.72917	8	
+Pabrik Koper Fiber Indonesia	Jl. Kalisosok No.14, Surabaya	-7.23251	112.73662	8	
+Yusak Body Repair	Jl. Merak No.7, Surabaya	-7.23760	112.73511	8	
+Warung Ravazan	Jalan Ikan Gurame Lebar, Surabaya	-7.22619	112.72908	8	f
+Sapta Eka Mulya PT	Jalan Tj Batu 22 Bl C/7, Surabaya	-7.22105	112.72594	8	
+HONDA Motor Setya	Jalan Perak Barat 153, Surabaya	-7.22458	112.73168	8	
+Maldives Spa	Jl. Ikan Belanak No.26, Surabaya	-7.23084	112.72775	8	
+Depot Pelangi	JMP Plaza 2 Lantai 3 Food Corner, Surabaya	-7.23471	112.73833	8	f
+Alam Barito Raya PT	Jalan Kebalen Timur 70, Surabaya	-7.22680	112.73605	8	
+Nasi campur mandiri	Kembang Jepun St No.94, Surabaya	-7.23685	112.73982	8	f
+Agung jasa cargo	Surabaya	-7.22095	112.72670	8	
+Cv aji jaya barokah steel	Jl. Demak No.445, Surabaya	-7.23301	112.72100	8	
+lsjlogistic	Jalan Tanjung Batu 21k, Surabaya	-7.22083	112.72662	8	
+Ikisepatusandal	Jl. Besuki No.14, RT.006/RW.01, Surabaya	-7.23219	112.72975	8	
+Toko Minyak Wangi Asli	Jl. Panggung No.83, Surabaya	-7.23440	112.73962	8	
+SMPN 7 Surabaya	Jl. Tanjung Sadari No.17, Surabaya	-7.22392	112.73003	8	
+Krembangan Makam	Krembangan Makam, Surabaya	-7.23668	112.73268	8	f
+Mas River	Surabaya	-7.23689	112.73850	8	
+Kemudimas Bahari PT EMKL	Jalan Krembangan Baru 27, Surabaya	-7.23949	112.72877	8	
+Warkop JKT43	Jl. Jakarta No.43, Surabaya	-7.22263	112.73348	8	c
+Gedung PTPN XXII	Surabaya	-7.23775	112.73496	8	
+Dungobuke Store	Seberang Bank BCA, Jl. Krembangan Buyut Jl. Indrapura No.32, Surabaya	-7.23742	112.73121	8	
+Konveksi Muslim	Pusat Grosir Jembatan Merah Plasa, Jl. Taman Jayengrono Lant, Surabaya	-7.23466	112.73844	8	
+Sinar Audio Toko	Pusat Grosir Jembatan Merah Bl A-5 4TH Floor, 60175, Surabaya	-7.23495	112.73761	8	
+Gianni Marmer	Jl. Kalimas Barat No.53, Surabaya	-7.22662	112.73783	8	
+Bank Panin	KC Coklat, Surabaya	-7.23999	112.73991	8	a
+Nana Olshop	Jl. Sampoerna No.44, Surabaya	-7.23088	112.73237	8	
+AHASS Benteng Motor	Jalan Kalimas Timur 10, Surabaya	-7.22408	112.73981	8	
+Meratus	Jalan Alun Alun Priok 27, Surabaya	-7.22169	112.73183	8	
+Mavin Law Firm	Jl. Kalongan Lor No.7, Surabaya	-7.23987	112.73314	8	
+Mangli Djaja Raya PT	Jalan Kalimati Kulon 36, Surabaya	-7.23661	112.73999	8	
+ATM Maybank	Jl. Jembatan Merah No.3, Surabaya	-7.23819	112.73716	8	a
+Bandar Pertiwi. PT	Jl. Merak Jl. Krembangan Timur No.4-6, Surabaya	-7.23771	112.73520	8	
+Surya Indo Pratama. PT	Jl. Karet No.67, Surabaya	-7.23798	112.73848	8	
+Aesthetic Clinic dr.Aldjoefrie SINCE 2008	jl.johor no.8, Surabaya	-7.22767	112.73186	8	
+Aesthetic Clinic dr.Aldjoefrie SINCE 2008	jl.johor no.8, Surabaya	-7.22322	112.73356	8	
+Pttal Agung Jlnkemudi No4	Surabaya	-7.22917	112.73718	8	
+Ekspedisi Tri Jaya	Jl. Raya Purwodadi No.74, Surabaya	-7.23822	112.72215	8	
+Pesapen Barat	Jalan Pesapen Lor 30, Surabaya	-7.23112	112.73025	8	c
+Taman Barunawati	Jalan Laksda M. Nazir, Surabaya	-7.22208	112.73192	8	
+Talentos03	jl. ikan lumba-lumba\n, Surabaya	-7.22962	112.72330	8	
+Prayasa Iman Pratama PT	Jalan Perak Timur 522, Surabaya	-7.22061	112.73293	8	
+Cv sinar madu nusantara	Jalan Krembangan Timur 43, Surabaya	-7.23622	112.73489	8	
+Pt.hazanah Bahari Nusantara	Jalan Ikan Dorang 1, Surabaya	-7.23210	112.72583	8	
+Depot Anda	Jalan Gatot 64, Surabaya	-7.23919	112.73238	7	f
+GMII Kalongan Surabaya	Jalan Kalongan 2, Surabaya	-7.23914	112.73363	7	
+"Bebek Goreng Cak Yudi "Sayang Anak""	Jalan Tanjung Torawitan 39, Surabaya	-7.22161	112.73092	7	f
+Kesiss-Shop	No. 3, Building 16, Zone 1, Lu Village, Jingang Village, Jia, Surabaya	-7.23788	112.73091	7	
+Bank Mandiri KCP Surabaya Kembang Jepun	Jalan Kembang Jepun 168-170, Surabaya	-7.23687	112.73892	7	a
+Pyramedia Fancy Stationery	Jalan Karet 51, Surabaya	-7.23844	112.73837	7	
+UD. Barokah Ekspedisi Surabaya	Jalan Kalimas Timur 114, Surabaya	-7.23059	112.73731	7	
+OTA Iebrahiem Accu	Ds, Jl. Indrapura No.187, Surabaya	-7.22702	112.73351	7	
+Veteran Coffee	Jalan Veteran 1, Surabaya	-7.23884	112.73730	7	c
+Sego Meduro Suramadu - Jl. Demak	Jalan Demak 304, Surabaya	-7.23939	112.72084	7	f
+Modes Aloha	JMP 1 Lt 2 No. 66 Jalan Taman Jateng Rono, Surabaya	-7.23336	112.73823	7	
+DEPO PELNI Logistics	Jalan Sarwajala 10, Surabaya	-7.22301	112.73858	7	
+Dr. Porman Harianja	Jl. Tuban Raya No.69, Surabaya	-7.23847	112.72342	7	h
+Ikan Laut Segar	Jalan Indrapura Jaya Gang Tengah 151, Surabaya	-7.23052	112.73167	7	f
+Ellbabykids	Jl. Jepara X No.31, RT.009/RW.01, Surabaya	-7.23790	112.72402	7	
+Bidan Kebalen	Jl. Kebalen Barat No.71, Surabaya	-7.22723	112.73497	7	h
+Indra Pura Baru	Surabaya	-7.22366	112.73668	7	
+Gereja Pantekosta Tabernakel Kristus Ajaib	Jl. Johor No.47, Surabaya	-7.22417	112.73315	7	m
+Lancar Rejeki	Jembatan Merah Plasa 1 Lantai II C No.47, Surabaya	-7.23509	112.73836	7	
+Kopi Sily	Jl. Kalimas Timur Jl. Nyamplungan No.4, RT.003/RW.09, Surabaya	-7.23411	112.73919	7	c
+Bank Artha Graha Internasional PT Tbk	Jalan Karet 64, Surabaya	-7.23962	112.73855	7	a
+Rumah Sakit Bhayangkara Moh Dahlan	Jalan Sriti 2, Surabaya	-7.23843	112.73495	7	h
+Soto Jaga Raga	Jl. Kalongan, Surabaya	-7.23914	112.73295	7	f
+Kursus Estetika dr. Aldjoefrie	Jl. Jakarta No.44, RW.01, Surabaya	-7.22241	112.73462	7	
+Museum Bank Indonesia, Surabaya	Surabaya	-7.23533	112.73680	7	
+Mbah Ratu Empire	Jl. Demak, Surabaya	-7.23363	112.72148	7	
+Propam Polrestabes Surabaya	Jalan Taman Sikatan, Surabaya	-7.23891	112.73679	7	
+Hoofd Bureau Politie	Surabaya	-7.23876	112.73562	7	
+Gereja Masehi Injili Sangihe Talaud	Jalan Ikan Gurami III 56, Surabaya	-7.22565	112.72855	7	m
+Pt.Pratama Expresindo Logistics	Jalan Ikan Dorang 17, Surabaya	-7.22989	112.72932	7	
+Ikan Gurami	Jalan Ikan Gurame Lebar 20a, Surabaya	-7.22608	112.72932	7	f
+Pacific TRANS Surabaya	Surabaya	-7.22038	112.72894	7	
+Warung Sego Meduro "Suromadu"	Jl. Demak 304, Surabaya	-7.23945	112.72079	7	f
+Bank BRI Unit Demak	Jalan Demak 302, Surabaya	-7.23986	112.72086	7	a
+57 Samudra	Jalan Tuban 2, Surabaya	-7.23868	112.72247	7	
+Yohana Elektronik	Jalan Raya Purwodadi 113, Surabaya	-7.23914	112.72219	7	
+Rumah Sakit Bersalin Ibunda	Jalan Demak 318, Surabaya	-7.23638	112.72198	7	h
+Joenat's Treasure Fun Bar and Grill	Jalan Raya Bedugul 99, Tabanan	-7.23725	112.72356	7	f
+Warung Pak Sholeh	Jl. Demak No. 427, Surabaya	-7.23427	112.72085	7	f
+Planet Ban Raya Demak Morokrembangan	Jl. Demak No 407, Morokrembangan,Kota Surabaya	-7.23499	112.72069	7	
+Kumon	Jl.Tanjung Sadari No.40, Surabaya	-7.22225	112.72241	7	
+PT HM Sampoerna Tbk - Plant Taman Sampoerna	Jl. Taman Sampoerna No. 6, Surabaya	-7.22997	112.72422	7	
+Calakan Inspection Services	Jl. Ikan Mungsing XII No.3, RT.004/RW.04, Perak Bar., Kec. K, Kecamatan Krembangan	-7.22904	112.72517	7	
+Mr King French and Fries 1	Jalan Tanjung Sadari, Perak Bar., Kec. Krembangan, Surabaya	-7.22576	112.72499	7	f
+Lion Parcel - Ikan Mungsing	Jl. Ikan Mungsing Via No 14B,Kel. Perak Barat, Gresik	-7.22638	112.72563	7	
+Warung Aliev	Jl. Ikan Sepat 4/2, Surabaya	-7.22515	112.72638	7	c
+Sdn Perak Barat Iv Surabaya	Jl. Ikan Kakap no.3, Kecamatan Krembangan	-7.23076	112.72562	7	
+Kedai Kumpul	Jl Perak Timur 30, Kecamatan Pabean Cantikan	-7.23074	112.72939	7	f
+Fajar Mulia Transindo	Jalan Tanjung Batu 38, Surabaya	-7.22108	112.72654	7	
+Masjid Al-Ikhlas	Jalan Tanjung Sadari No. 59, Surabaya	-7.22314	112.72675	7	m
+PT. Fajar Lautan Perkasa	JL.Tanjung Batu Blok A2 No.22, Surabaya	-7.22104	112.72540	7	
+Sinar Cendana Abdiputra PT	Jalan Tj Batu 21/B-3, Surabaya	-7.22122	112.72534	7	
+PT Matahari-Kuda Laut	Jl. Jakarta 54-DEF, Surabaya	-7.22140	112.73392	7	
+Meratus Line Lt.3 Div. KO	Jl. Aloon-aloon Priok no.27, Surabaya	-7.22074	112.73250	7	
+Bintang Pangsit Mie Ayam	Jalan Tanjung Karang 3, Surabaya	-7.22141	112.72965	7	f
+GBI Surya Kebenaran	Tanjung Torawitan No.35 Surabaya	-7.22202	112.73053	7	m
+Lion Parcel - Perak Barat Krembangan	Jln Tanjung Sadari 5A,Perak Barat, Surabaya	-7.22330	112.73088	7	
+Muara Masakan Padang	Jl Perak Barat 155, Surabaya	-7.22458	112.73164	7	f
+Bakwan Pak Yanto	Jalan Tanjung Torawitan 19, Surabaya	-7.22392	112.73099	7	f
+Junior High School State 7 of Surabaya	Jalan Tanjung Sadari 17, Surabaya	-7.22386	112.73000	7	
+Prima Freshmart	Tanjung Sadari, Kecamatan Krembangan	-7.22586	112.73077	7	f
+Niesphu Cell Servis Handphone	tambak gringsing baru blk 3 gang 2 no. 22, Kecamatan Pabean Cantian	-7.22885	112.73075	7	
+Lion Parcel - Perak Barat	Jl. Perak Barat 79, Surabaya	-7.22853	112.73003	7	
+Laritta Bakery Shop	Jl. Perak Timur No.38, Surabaya	-7.23033	112.72961	7	f
+Bank BRI KCP. Baba'an	Jln. Kebalen, Surabaya	-7.22967	112.73258	7	a
+CV. Sakti Bersama	Jalan Johor 34, Surabaya	-7.22369	112.73271	7	
+Market Pakaian Muslim	Jalan Pahang 1, Surabaya	-7.22418	112.73367	7	
+PT. Zorela Raya	Branjangan 5-7, Surabaya	-7.23424	112.73364	7	
+Depo Galvalum	Jalan Kalisosok No.37, Pabean Cantian	-7.23255	112.73425	7	
+Putra Risna	Jalan Pesapen Lor 30, Surabaya	-7.23150	112.73326	7	
+Pt Duta Sarana Transportasi	Jl.Pesapen Kali No. 31 SURABAYA, Kecamatan Krembangan	-7.23338	112.73327	7	
+Rumah Pompa Krembangan	Krembangan, Surabaya	-7.23640	112.73296	7	
+PT Pos Indonesia(Persero)	Jl. Krembangan Barat No. 73-75, Surabaya	-7.23585	112.73389	7	
+Breaky Eatery & Desserts	JL. Rajawali No. 49 J-K, Kecamatan Krembangan	-7.23556	112.73421	7	c
+PT. Wijaya Honda Motor	Jl. Rajawali 49 N, Surabaya	-7.23565	112.73441	7	
+McDonald's	Jl. Rajawali, Kecamatan Krembangan	-7.23574	112.73466	7	f
+PTPN XI	Jl. Merak No. 1, Surabaya	-7.23805	112.73474	7	
+Kantor Pertanahan Kota Surabaya II	Krembangan Barat No.57, surabaya	-7.23794	112.73399	7	
+BCA PRIORITAS INDRAPURA	Indrapura no 35, Surabaya	-7.23796	112.73284	7	a
+Masjid Al-Islah	JL Raya Purwodadi, Surabaya	-7.23830	112.73074	7	m
+Tanto Building	Indrapura 29-33, Surabaya	-7.23775	112.73168	7	
+Depo Bangunan	Jl Rajawali, Kecamatan Krembangan	-7.23584	112.73222	7	
+Lezen Indonesia PT	Jalan Rajawali Bl Industri/9, Surabaya	-7.23491	112.73221	7	
+EIGER Rajawali Surabaya Utara	Jalan Rajawali 68, Surabaya	-7.23458	112.73212	7	
+Bank Syariah Indonesia	Jalan Rajawali 16, Surabaya	-7.23443	112.73197	7	a
+Grha Futsal	Jl. Rajawali 55, Surabaya	-7.23562	112.73154	7	
+Sans Hotel Rajawali Surabaya	Jalan Rajawali 72, South Krembangan, Krembangan, Surabaya, E	-7.23425	112.73174	7	
+PT.Sinar Gemini	JL.Gilang 70, Sidoarjo	-7.23213	112.72958	7	
+PT. Delta Adiguna	Jl. Tanjung Sadari, Surabaya	-7.23086	112.72968	7	
+Misuper	Jl. Rajawali No.102, Perak Tim., Kec. Pabean Cantian, Suraba, Kecamatan Pabean Cantian	-7.23296	112.72950	7	f
+Lion Parcel - Gresik Krembangan	Jl. Gresik Ppi Ii,Kemayoran, Surabaya	-7.23311	112.72694	7	
+Warkop Mboize	Jalan Gresik, Kota Surabaya	-7.23347	112.72615	7	c
+PT. Samudera Perdana Selaras Surabaya	Jalan Ikan Lumba-Lumba No.28, Surabaya	-7.23340	112.72621	7	
+WANI NEKAT merch	IVA, Krembangan Jaya Selatan IV 4A, Surabaya	-7.23917	112.72879	7	
+Puskesmas Pembantu Kemayoran	Jalan Krembangan Baru 39, Surabaya	-7.23959	112.72891	7	h
+KKP Pasagung	Parang Kusuma 20, Surabaya	-7.23985	112.72935	7	
+PT. Cakrawala Mega Indah	Jalan Rajawali 31-33, Surabaya	-7.23641	112.73531	7	
+Planet Ban Kebalen Timur Krembangan	Jl. Kebalen Timur No 42,Kec. Pabean, Kota Surabaya	-7.22900	112.73565	7	
+Apotek An Jaya	Jl. Kebalen Timur No. 103, Surabaya	-7.22858	112.73630	7	h
+Alam Indah UD	Jalan Pesapen Jetis 10, Surabaya	-7.22892	112.73531	7	
+Depot Acu Aling	Dapuan Bendungan 3 No 1, Surabaya	-7.22928	112.73520	7	f
+Musholla Al Munawwar	kebalen wetan gang 8, Kecamatan Pabean Cantian	-7.22578	112.73512	7	m
+Pondok Mona	Jln. Kalimas Baru 56i, Surabaya	-7.22047	112.73654	7	
+Sop Buntut Pojok Kali Jembatan Merah	Jl. Kemudi no. 18, Pabean Cantian	-7.22893	112.73658	7	f
+Hotel Arcadia by Horison	Jl. Rajawali No. 9-11, Surabaya	-7.23646	112.73660	7	
+Bank BRI KC Rajawali l Whatshapp 081717430530	Jl. Rajawali No. 25-27, Surabaya	-7.23633	112.73634	7	a
+Titan Media Kreasi	Jalan Prenjak 5, Surabaya	-7.23759	112.73656	7	
+Kopi Sigan	Jl. Cendrawasih No. 8, Kecamatan Krembangan	-7.23812	112.73672	7	c
+Fifteenth Coffee	Jl. Mliwis No. 9, Surabaya	-7.23722	112.73679	7	c
+Horison Arcadia Heritage Rajawali Surabaya	Jalan Rajawali 9-11, South Krembangan, Krembangan, Surabaya,	-7.23640	112.73671	7	
+Gedung Eks De Javasche Bank	Jalan Garuda No. 1, Surabaya	-7.23553	112.73666	7	
+Hotel Ibis Surabaya Rajawali	Jl. Rajawali No. 9-11, Surabaya	-7.23640	112.73674	7	
+Halaman Kota	Jl. Gelatik No 15, Kecamatan Krembangan	-7.23683	112.73689	7	c
+Pabrik Limoen "Telasih" J.C van DRONGELEN & HELLFAGH	Jl Mliwis No. 5, Surabaya	-7.23744	112.73696	7	
+BII Jembatan Merah	Jl. Jembatan Merah, Surabaya	-7.23835	112.73685	7	a
+Plasa Telkom Garuda	Jl garuda no 4, Surabaya	-7.23545	112.73712	7	
+Zerogram	Jl Gelatik 7, Kecamatan Krembangan	-7.23688	112.73705	7	c
+GBT.Immanuel	Jl.panggung no 11, Surabaya	-7.23657	112.73697	7	m
+Bank BCA JMP, Kantor Cabang Pembantu	Rajawali St, Surabaya	-7.23404	112.73746	7	a
+Nude Coffee	Jl. Jembatan Merah No.2, Surabaya	-7.23874	112.73755	7	c
+Pusat Grosir Jembatan Merah Plasa (JMP)	Jl. Taman Jayengrono No. 2-4, Surabaya	-7.23638	112.73770	7	s
+Solemio	Jalan Taman Jayengrono 2, Surabaya	-7.23506	112.73770	7	
+KFC	Jembatan Merah Plaza, Surabaya	-7.23334	112.73817	7	f
+Lion Parcel - Jembatan Merah Plaza	No 27, Jl. Taman Jayengrono, Jembatan Merah Plaza,Lantai Das, Gresik	-7.23506	112.73814	7	
+Bank Artha Graha Cs_083833856835	Ruko Surya Inti Permata, Surabaya	-7.23871	112.73837	7	a
+Jembatan Merah	Jl. Rajawali, Surabaya	-7.23681	112.73831	7	
+SJA Fashion Baju Senam Surabaya	Jembatan Merah Plaza 13, Surabaya	-7.23495	112.73843	7	
+Emado's - Ampel	Jl. KH Mas Mansyur No 236,Ampel, Surabaya	-7.22677	112.73846	7	f
+Dr. Soraya Aldjufrie, SpOG	Jl. Jakarta 42, Surabaya	-7.22152	112.73814	7	h
+Jalajaya	Sarwajala, Surabaya	-7.22180	112.73865	7	
+Karya tehknik	Benteng no.18, Surabaya	-7.22462	112.73940	7	
+Kantor notaris sakinah hasan assegaff	Jl.KHM mansyur no.248, Surabaya	-7.22526	112.73925	7	
+Bandeng cabut duri mbak NANDA	Ps. Pabean, Nyamplungan, Kec. Pabean Cantian, Surabaya, Sidoarjo	-7.23427	112.73959	7	f
+O2 Ekspedisi	Jalan Teh 9, Surabaya	-7.23952	112.73910	7	
+Toko Besi Putraco	Jln. Waspada 94f, Surabaya	-7.23973	112.73804	7	
+PT Kenzie Abiah Wisesa	Jl. Gatotan No.54, Surabaya	-7.23934	112.73299	7	
+Depo Bangunan Raja	Jalan Rajawali 53G, Surabaya	-7.23537	112.73524	7	
+SDK Santa Melania	Jl. Menur Pumpungan III, Surabaya	-7.23826	112.72672	7	
+STKW surabaya (Sekolah Tinggi Kesenian Wilwatikta)	Surabaya	-7.22831	112.72941	7	
+Penjualan Gula Premium Dasa Manis	Jalan Jembatan Merah 3, Surabaya	-7.23712	112.73770	7	
+Muteran Baru, Surabaya	Surabaya	-7.22747	112.73618	7	
+Tempat Kos Ikan Mungsing Sby	Jalan Ikan Mungsing VIII B 60, Surabaya	-7.22491	112.72606	7	
+SD Kemala Bhayangkari 9	Jl. Gadukan Rukun No.39, Surabaya	-7.23490	112.72562	7	
+CV Juara	Jl. Tanjung Sadari No.1, Surabaya	-7.22322	112.73120	7	
+TX Travel Tanjung Perak	Jalan Perak Barat 198, Surabaya	-7.22026	112.73277	7	
+PT Landasindo Sahu Baruna Jaya	Surabaya	-7.22850	112.72988	7	
+Kereta Api Logistics (base Camp Kalog)	Surabaya	-7.22212	112.73450	7	
+Satlantas Surabaya	Jalan Ikan Kerapu 4, Surabaya	-7.22892	112.72892	7	
+Sumber Samudra Nusantara	Jalan Ikan Mungsing V 25, Surabaya	-7.22612	112.72559	7	
+kebalen_laundry	Gang Kebalen Wetan X 31, Surabaya	-7.22548	112.73515	7	
+Sop Buntut Bu Hanifah	Jl. Kemudi No.18, RT.007/RW.08, Surabaya	-7.22897	112.73654	7	f
+Ikan Kerapu IV	Jl. Ikan Kerapu IV No.38 A, Surabaya	-7.22918	112.72694	7	
+Ikan Kerapu 3 Surabaya	Jalan Ikan Kerapu V 3, Surabaya	-7.22977	112.72769	7	
+Giant jl.Rajawali SBY	Jalan Rajawali 64, Surabaya	-7.23554	112.73200	7	s
+Sinlogistik	Jalan Ikan Dorang 1, Surabaya	-7.23277	112.72570	7	
+Tanjung Sadari No 77	Jalan Ikan Lumba Lumba 127, Surabaya	-7.22371	112.72968	7	
+Kantor Kelurahan Krembangan Utara	Jalan Kali Sosok 27, Surabaya	-7.23213	112.73675	7	
+Camar Resources Canada	Jl. Perak Bar. No.81, Surabaya	-7.22818	112.73007	7	
+Rubi's Music and Coffee	No Jl. Ikan Mungsing No.28, Surabaya	-7.22643	112.72633	7	c
+Kos Kebalen daerah Perak Surabaya	Gang Kebalen Wetan X 31, Surabaya	-7.22549	112.73515	7	
+PT. Safinah Laras Persada	Jalan Ikan Mungsing XI 20, Surabaya	-7.22934	112.72593	7	
+Vespa Satya Jatim	Jalan Rajawali 102, Surabaya	-7.23308	112.72945	7	
+EIGER Adventure Store	Jl. Rajawali No.68, Surabaya	-7.23430	112.73196	7	
+58 Elektronik	Jl. Raya Purwodadi No.73, Surabaya	-7.23848	112.72198	7	
+Depo Surabaya Sejahtera. PT	Jalan Ikan Lumba-Lumba, Surabaya	-7.22618	112.72482	7	
+Alfamart Gresik Gadukan Timur	Jl. Gadukan Rukun No.20-B, Surabaya	-7.23322	112.72591	7	s
+Smp Hang Tuah 4 Surabaya	Jalan Ikan Sepat IV 1, Surabaya	-7.22709	112.72636	7	
+Mie Ayam & Bakso Rajawali	Jl. Rajawali, Surabaya	-7.23552	112.73473	7	f
+Warkop Perak	Jalan Perak Barat 283, Surabaya	-7.22633	112.73093	7	c
+Sushi Tomoko	Jalan Jepara VII 1, Surabaya	-7.23847	112.72495	7	f
+Gedung Baruna Wati	perak, Surabaya	-7.22050	112.73142	7	
+Depot Bakwan Bogo	Jl. Tanjung Torawitan No.19, Surabaya	-7.22300	112.73059	7	f
+BPJS Ketenagakerjaan Jl Perak Timur 82 Soerabaja	Surabaya	-7.22780	112.73086	7	
+Smp al-ikhlas	Jl. Tanjung Sadari No.59, Surabaya	-7.22460	112.72647	7	
+Ellina Toyota Jatim	Jalan Indrapura 47, Surabaya	-7.23570	112.73058	7	
+Depo Tanto	Jl. Tj. Tembaga No.11, Surabaya	-7.22136	112.72247	7	
+KUA Krembangan Surabaya	Jalan Ikan Lumba Lumba I 66, Surabaya	-7.22955	112.72419	7	
+Pp. Minhajul Islam	Jl. Pesapen Lor No.29, Surabaya	-7.23162	112.73325	7	
+Fima Wisata Tours & Travel Surabaya	Jalan Mayjen Sungkono 5, Surabaya	-7.23227	112.72813	7	
+Indah Cargo	Jalan Demak 351, Surabaya	-7.23735	112.72018	7	
+Pesapen Kali	Pesapen Kali, Surabaya	-7.23453	112.73133	7	
+The Grand Barunawati	Surabaya	-7.22063	112.73103	7	
+Demak-purwodadi	Jalan Purwodadi Utara 18, Surabaya	-7.23669	112.72108	7	f
+Jl Gresik PPI Surabaya	Jl.Gresik PPI Kel.Kemayoran, Surabaya	-7.23501	112.72681	7	
+Telkom NSR 5	Jalan Kebalen Barat 2, Surabaya	-7.23170	112.73531	7	
+Perak Sura Baya	Perak, Surabaya	-7.22723	112.72508	7	
+Pt. Meratus Line Surabaya, Jl. Alon-Alon Priok No.27 Surabaya	Surabaya	-7.22158	112.73161	7	
+Terminal Cargo, Juanda Airport Surabaya	Surabaya	-7.23706	112.73904	7	
+Kalimas Madya 4	Surabaya	-7.22955	112.73967	7	
+Damai Lautan Nusantara	Jalan Perak Barat 61, Surabaya	-7.22918	112.72969	7	
+As brimob Jl Gresik	Jalan Gresik 39A, Surabaya	-7.23395	112.72388	7	
+Perak Timur,Sby	Surabaya	-7.22901	112.72987	7	
+Mushollah nurul jadid	Jalan Sampoerna 2, Surabaya	-7.23028	112.73206	7	
+Depo Meratus,Jl. Tanjung Tembaga 5-7, Surabaya	Surabaya	-7.22005	112.72390	7	
+Bollo Eltatenun Suroboyo	Jl. Indrapura Jaya Dka No.9, RT.006/RW.10, Surabaya	-7.22381	112.73590	7	
+Tol Perak - Jalan Tol Panjang Surabaya	Surabaya	-7.22078	112.73136	7	
+Sembilan Mediadata Nusaraya	Intiland Tower, Jalan Panglima Sudirman 101, Surabaya	-7.23963	112.72129	7	
+Tahu Campur Cak H. Marsaid	Jalan Gresik 39, Surabaya	-7.23305	112.72351	7	f
+Sd Katolik St. Angela	Surabaya	-7.22742	112.72540	7	
+Jl Krembanhan Pasar	Surabaya	-7.23710	112.73206	7	m
+Mbs Logistics	Kompleks. Habour Nine, Jl. Gresik No.8 Ruko Blok C, Surabaya	-7.23234	112.72728	7	
+PT Salim Ivomas Pratama (Bimoli Surabaya)	Jalan Tanjung Raja 2 6, Surabaya	-7.22310	112.72948	7	
+Dupak masigit III/60	Jl. Dupak Masigit III, Surabaya	-7.23998	112.72579	7	
+Ramayana Jembatan Merah Plaza	Jl. Kasuari No.12, Surabaya	-7.23484	112.73817	7	
+Krembangan Jaya Utara Surabaya	Surabaya	-7.23751	112.72829	7	
+Susana Karaoke, Jl. Jakarta	Jl. Jakarta, Surabaya	-7.22235	112.73571	7	
+Kantor Kelurahan Morokrembangan	Jalan Sedayu IV/30, Surabaya	-7.23590	112.72396	7	
+Klinik Anugerah Karya Medika Jl Demak 375/surabaya	Jalan Demak 375, Surabaya	-7.23628	112.72046	7	h
+Jembatan Petekan	Jalan Jakarta, Surabaya	-7.22217	112.73788	7	
+Lontong balap cak pri	Jalan kebalen, Surabaya	-7.23047	112.73492	7	f
+Restoran Pancarasa	Jl. Perak Timur No.2-i, RT.002/RW.05, Surabaya	-7.23200	112.72863	7	f
+CV Jaya Utama Express | Surabaya	Jl. Krembangan Makam 8A, Surabaya	-7.23685	112.73347	7	
+Ktr Pos Kebon Rojo 10 Surabaya	Jalan Kebon Rojo, Surabaya	-7.22689	112.72397	7	
+PT. Hartini Putra - Surabaya	Surabaya	-7.22627	112.73724	7	
+SDIT Ar Rayyan	Jl. Benteng No.20, Surabaya	-7.22448	112.73915	7	
+Ramayana	Jalan Rajawali-Jembatan Merah Plaza 1 Lt. 1, Surabaya	-7.23630	112.73788	7	
+Makam Umum Mbah Ratu	Jalan Gresik, Surabaya	-7.23507	112.72194	7	
+Riona Cargo PT	Jalan Krembangan Makam 1, Surabaya	-7.23690	112.73368	7	
+Masjid an-Nur	Gg Kalimas Udik III, Surabaya	-7.23193	112.73946	7	
+TK Panca Manunggal Surabaya	Jl. Dapuan Baru II No.82, Surabaya	-7.22816	112.73297	7	
+"Sop kikil kaki kambing "Warung Barokah""	Jalan Jembatan Merah, Surabaya	-7.23772	112.73756	7	f
+Dep MERATUS LINE jln tanjung batu SURABAYA	Surabaya	-7.22459	112.72349	7	
+Indomart Jepara	Jalan Jepara 27, Surabaya	-7.23443	112.72604	7	s
+Panti Asuhan Aisyahtong Mariyam	Jalan Perlis Selatan 21, Surabaya	-7.22716	112.73262	7	
+Jl. Jepara , Demak, Sby	Surabaya	-7.23921	112.72469	7	
+Tanto Intim Line	Jl. Indrapura No.29-33, Surabaya	-7.23821	112.73107	7	
+Masstech	Jl. Purwodadi Utara No.4C, Surabaya	-7.23669	112.72211	7	
+Krembangan Bhakti	Jalan Krembangan Bakti 34, Surabaya	-7.23448	112.72932	7	
+Kantor Kelurahan Kemayoran	Jalan Krembangan Baru V/18, Surabaya	-7.23967	112.72904	7	
+Jalan Nelayan Surabaya	Jalan Nelayan, Surabaya	-7.23113	112.73660	7	h
+Griya al Quran Perak	Jalan Ikan Sepat IV 9, Surabaya	-7.22562	112.72671	7	
+Perak Barat, Surabaya	Surabaya	-7.23128	112.72733	7	
+Komando Armada RI Kawasan Timur	Jalan Hang Tuah, Surabaya	-7.22264	112.73456	7	
+Bank SBI Indonesia	Jalan Rajawali 51, Surabaya	-7.23525	112.73354	7	a
+Star_bike	Jalan Panggung 134, Surabaya	-7.23393	112.73965	7	
+Bank Danamon Surabaya – Rajawali	Jalan Rajawali 51, Surabaya	-7.23459	112.73305	7	a
+Akademi Akupuntur Surabaya	Jl. Parang Kusumo No.14, Surabaya	-7.23986	112.72962	6	
+Lapangan Voli Ikan Mungsing VI	Ikan Mungsing, Surabaya	-7.22584	112.72615	6	
+ITPercetakan Dan Sablon	Jalan Indrapura 4, Surabaya	-7.23328	112.73074	6	
+Warung Barokah Lumba-lumba	Jl. Ikan Lumba-Lumba No.4, Surabaya	-7.23193	112.72191	6	c
+Depot Wijaya Demak Sate & Gule Kambing	Jl. Demak No.311, Surabaya	-7.23955	112.72045	6	f
+Jual Jangkar Kapal Kodok	Jl. Jakarta No.47-49, Surabaya	-7.22273	112.73314	6	
+Indihome	Surabaya	-7.23667	112.73328	6	
+Kafe Ikan Bakar Khas Sulawesi	Jalan Jembatan Merah, Surabaya	-7.23791	112.73769	6	f
+Label Baju Hijab	0878-3886-5010 (Bu Lestari) - Jalan Veteran, Surabaya	-7.23902	112.73656	6	
+Pasar Pagi Pahlawan	Jalan Krembangan Bakti 2, Surabaya	-7.23489	112.72923	6	
+PTPN XII	Jalan Rajawali 44, Surabaya	-7.23485	112.73360	6	
+Klik Logistics Cabang Surabaya	Jalan Ikan Kakap 5, Surabaya	-7.23191	112.72781	6	
+Khitan modern surabaya	Hotel Antariksa, Jalan Demak 447, Surabaya	-7.23298	112.72101	6	h
+PT. Fajar Mulia Transindo	Jl. Tanjung Batu No.38, Surabaya	-7.22295	112.72406	6	
+CV Samudra Pratama	No Jl. Benteng No.11, Surabaya	-7.22497	112.73978	6	
+Lembaga Pendidikan Matahari	Jalan Krembangan Buyut Buntu 17, Surabaya	-7.23776	112.73203	6	
+Makmur 5	Jalan Demak 5, Surabaya	-7.23840	112.72025	6	
+Amartha Corp	Jalan Ikan Sumbal 30, Surabaya	-7.23009	112.72469	6	
+TK Kurniawati	Jl. Perlis Utara No.30, Surabaya	-7.22599	112.73332	6	
+Bintang Rejeki PT	Jalan Tanjung Batu 1, Surabaya	-7.22104	112.72472	6	
+BCA KCP Rajawali	Jl. Rajawali 53 G, Surabaya	-7.23519	112.73331	6	a
+Kantor Kelurahan Tanjung Perak	Jl. Johor, Surabaya	-7.22363	112.73356	6	
+Samsat Kolombo	Jalan Ikan Kerapu, Surabaya	-7.22720	112.72897	6	
+diwinri furniture	Krembangan Bhakti 4 No.6, Surabaya	-7.23478	112.72895	6	
+Gedung Rajawali	Surabaya	-7.23581	112.73547	6	
+Warung Bu Lily	Jl. Indrapura No.247, Surabaya	-7.22502	112.73515	6	f
+Gereja Santo Mikhael	Jalan Ikan Lumba Lumba 49, Surabaya	-7.22800	112.72327	6	m
+Soto Daging Madura	Jl. Krembangan Baru No.18, Surabaya	-7.23952	112.72877	6	f
+Masjid Babus Salam	Jalan Pesapen Barat 4, 19, Surabaya	-7.23386	112.73272	6	m
+Gedung Cerutu	Jalan Rajawali 7, Surabaya	-7.23582	112.73719	6	
+Singmapan Mie and Chinese Food	Jl. Ikan Mungsing V No.8, Surabaya	-7.22543	112.72597	6	f
+Rumah cantik Cadyakha	Jalan Tanjung Sadari 62, Surabaya	-7.22420	112.72655	6	
+Soto Asaka	Jalan Perak Timur 38, Surabaya	-7.23029	112.72971	6	f
+Boss Al Food	Jalan Raya Purwodadi 82, Surabaya	-7.23799	112.72215	6	f
+Gading Library	Jalan Ikan Mungsing IV 10, Surabaya	-7.22871	112.72325	6	
+Warkop P. Salim	Jl. Krembangan Bhakti No.13, Surabaya	-7.23487	112.72930	6	c
+Monument Jembatan merah	Surabaya, East Java, Indonesia	-7.23749	112.73756	6	
+Masjid Al Hidayah	Jl. Jepara IV No.12, Surabaya	-7.23930	112.72453	6	m
+Surabaya Pagi	Surabaya	-7.23787	112.73601	6	
+Victory Karaoke	Jalan Cendrawasih Selatan No 102, Surabaya	-7.23798	112.73562	6	
+Lapangan Voli Ikan Mungsing VI	Ikan Mungsing, Surabaya	-7.22652	112.72587	6	
+PT. BAS	Jalan Perak Timur 128, Surabaya	-7.22533	112.73193	6	
+Coto Makassar Manalagi	Jl. Rajawali No.32, Surabaya	-7.23520	112.73421	6	f
+AAA Flying School	Jalan Ikan Dorang 7, Surabaya	-7.22913	112.72731	6	
+Ayam Bakar Wijoyo	Jalan Demak, Surabaya	-7.23785	112.72028	6	f
+PT. Anugrah Lautan Nusantara	Jalan Perak Barat 84, Surabaya	-7.22816	112.73059	6	
+dr. Alvian Arifin Saiboo M.Ked.Klin., Sp D.V.E	Jalan Parang Kusumo 8, Surabaya	-7.23969	112.73000	6	
+Bri Kcp Jmp	JMP, Surabaya	-7.23417	112.73762	6	a
+Perkebunan Nusantara I Regional 4	Jl. Merak No.1, Surabaya	-7.23817	112.73486	6	f
+Adnan's Library and Garden	Jl. Gadukan Rukun No.94a, Surabaya	-7.23231	112.72155	6	
+Pangsit Mie Ayam Ronggolawe Cak Giyox	Jl. Tanjung Sadari No.6, Surabaya	-7.22324	112.73087	6	f
+Java Express - Ekspedisi	Jl. Kalisosok Lor No.10a, Surabaya	-7.23286	112.73666	6	
+Banjar Besar Surabaya	Jalan Ikan Lumba Lumba 1, Surabaya	-7.23211	112.72210	6	
+Delta Mitra Semesta	Jl. Tanjung Sadari No.15, Surabaya	-7.22382	112.73020	6	
+PT. Jakarta Sereal	Jl. Kasuari, Surabaya	-7.23170	112.73763	6	
+PT South Pacific Cruise	No Jl. Perak Bar. No.157, RT.001/RW.12, Surabaya	-7.22414	112.73180	6	
+PT Cemerlang Jaya Express	Jl. Perak Timur No.158, Surabaya	-7.22382	112.73233	6	
+Hotel Lestari	Jl. Demak No.331-333, Surabaya	-7.23831	112.72034	6	
+Graha Futsal Center	Jalan Rajawali 55, Surabaya	-7.23562	112.73154	6	
+Mandiri Micro Business Unit Surabaya Niaga	Jalan Veteran 42, Surabaya	-7.23971	112.73762	6	a
+Sate Cak Naim	Jl. Ikan Gurami I, Surabaya	-7.22686	112.73009	6	f
+SMP Negeri 5 Surabaya	Jl. Rajawali No.57, Surabaya	-7.23472	112.73142	6	
+Pegadaian PT Persero	Jalan Benteng 1, Surabaya	-7.22495	112.73973	6	
+Ramayana Department Store	Jalan Tmn Jayengrono 2-4 Pus Grosir Jembatan Merah Plaza Lt , Surabaya	-7.23463	112.73804	6	
+Alcatraz Night Club Surabaya	Jalan kasuari 8-11, Surabaya	-7.23447	112.73698	6	
+LTI Container - Ekspedisi Surabaya	Jalan Tanjung Batu 21k, Surabaya	-7.22098	112.72652	6	
+Gpdi Pemulihan Driyorejo	Jalan Kawung III 3, Surabaya	-7.23631	112.72977	6	m
+Herbal Nasa Cholifa	Jalan Krembangan Baru 50, Surabaya	-7.23934	112.72858	6	
+Kodim 0830	Jl. Gresik No.52, Surabaya	-7.23285	112.72459	6	
+Kantor Direksi PTPN 12	Jl. Rajawali No.44, Surabaya	-7.23494	112.73367	6	
+Kasa Husada Wira Jatim	Jl. Kalimas Barat No.17-19, Surabaya	-7.23061	112.73795	6	
+Studio Rehearsal Ndolops	Jalan Purwodadi, Surabaya	-7.23733	112.72092	6	
+Bourda Bakery	Jl. Kelasi No.35, Surabaya	-7.23036	112.73604	6	f
+DPP Logistics	Jl. Demak No.342, Surabaya	-7.23787	112.72063	6	
+Toko Arum Printing	Jalan Ikan Kerapu 6 16, Surabaya	-7.22892	112.72799	6	
+Bank Bri	Jalan Manyar Kertoadi Surabaya, Klampis Ngasem	-7.22386	112.73115	6	a
+Rusunawa Indrapura	Jl. Indrapura No.135, Surabaya	-7.23211	112.73103	6	
+Diantrijaya Utama Mukti	Jl. Kalimas Udik I No.34, RT.001/RW.09, Surabaya	-7.23247	112.73970	6	
+Bank BRI UNIT Babaan	Jl. Kebalen Tim. No.04, Surabaya	-7.23062	112.73492	6	a
+Kredit Motor dan tukar tambah Honda Perak Barat Surabaya	Jalan Perak Barat 153, Surabaya	-7.22438	112.73174	6	
+Krembangan Baru 7 no.24	Kremb Jaya Utara VII No.29, Surabaya	-7.23750	112.72932	6	
+Masjid Baitul Ma'mur	Surabaya	-7.23625	112.73139	6	m
+iJabah Tour & Travel	Jl. Ikan Mungsing VII No.51, Surabaya	-7.22788	112.72494	6	
+Ck rajawali	Jalan rajawali, Surabaya	-7.23526	112.73443	6	c
+Kuliner Soerabaya	Kota Satelit, Surabaya	-7.23279	112.72224	6	f
+PT. FKS Multi Agro tbk	Jl. Tanjung Batu No.25, RW.27, Surabaya	-7.22108	112.72458	6	
+Catur Kokoh Mobil Nasional	Jalan Kalimas Baru 22-24, Surabaya	-7.22167	112.73671	6	
+Adeem Tours	Jl. Kelantan, Surabaya	-7.22430	112.73501	6	
+Betta_gmr	Surabaya	-7.23623	112.72568	6	
+Persakmi Institute	Surabaya, East Java, Indonesia	-7.22570	112.72479	6	
+Lapangan Sepak Bola Colombo	Jl. Ikan Dorang Baru No.46, Surabaya	-7.22791	112.72768	6	
+Pertamina Trans Kontinental PT	Jalan Perak Barat 261, Surabaya	-7.23069	112.72934	6	
+Soto Madura Golden Pojok	Jl. Sisingamangaraja No.5c, Surabaya	-7.22233	112.73609	6	f
+Bank BRI KC Surabaya Rajawali	Jl. Rajawali No.23-27, Surabaya	-7.23615	112.73597	6	a
+Darul Kutub Ilmiyah Bayrut Libanon	Surabaya Sport, Jalan Panggung 107	-7.23458	112.73964	6	
+Bank BNI Capem Jembatan Merah Surabaya	Jl Jembatan Merah, Surabaya	-7.23477	112.73312	6	a
+Bank BNI Capem Jembatan Merah Surabaya	Jl Jembatan Merah, Surabaya	-7.23764	112.73776	6	a
+Info mobil toyota jawatimur	Jalan Indrapura 47, Surabaya	-7.22790	112.73282	6	
+Toko Bunda Ngampel	Jalan Kemudi 28, Surabaya	-7.22911	112.73687	6	
+FiF Finatra Surabaya	Jalan Rajawali 68, Surabaya	-7.23263	112.72739	6	
+Samsung Store TP 4	Jalan Embong Malang, Surabaya	-7.22949	112.73956	6	
+Jasamitra Propertindo	Jalan Tmn Jayengrono 2-4, Surabaya	-7.23463	112.73804	6	
+Ekspedisi Kalimantan Sulawesi	Jalan Ikan Mungsing V 115, Surabaya	-7.22837	112.72324	6	
+Pangkalan Utama TNI Angkatan Laut V	Jalan Jakarta, Surabaya	-7.22125	112.73829	6	
+Mi Nurul Hidayah	Jl. Ikan Gurami V No.16, RT.010/RW.06, Surabaya	-7.22538	112.72990	6	
+Bank Mega Capem Tanjung Perak	Jalan Perak Barat 195, Surabaya	-7.22560	112.73129	6	a
+Depo Tanto II	Jl. Tj. Emas No.1, Surabaya	-7.22049	112.72210	6	
+PLN ULP Indrapura	Jl. Indrapura No.48, Surabaya	-7.23383	112.73092	6	
+TK Hang Tuah 2	Jalan Ikan Sepat I 1,Perak Barat,Krembangan, Surabaya	-7.23037	112.72873	6	
+Pembina Jaya	Jalan Tuban Raya 89, Surabaya	-7.23783	112.72356	6	
+Penjara Kalisosok	Jalan kalisosok, Surabaya	-7.23250	112.73677	6	
+Gloria Indah Trans	Jl. Tanjung Raja II, Surabaya	-7.22323	112.72839	6	
+PT Depo Jangkar Pasifik	Jl. Tj. Tembaga No.12, Surabaya	-7.22066	112.72111	6	
+Alun - Alun Perak Barat	Surabaya	-7.22286	112.73193	6	
+Remaja Masjid Miftahul Jannah	Jalan Gresik Ppi 3 iv/14, Surabaya	-7.23406	112.72696	6	m
+Nurul Islam	Jalan Krembangan Bakti 21, Surabaya	-7.23371	112.72897	6	
+Pangsit Mie Sari Rasa	Jl. Mrico No.02, Surabaya	-7.23717	112.73322	6	f
+Klinik Nayaka Husada 01	Surabaya	-7.23805	112.73660	6	h
+Cakrawala Megah Indah	Jl. Rajawali No.31-33, Surabaya	-7.23599	112.73555	6	
+Label Baju di Surabaya	0878-3886-4997 (Bu Latifiyah) - Jalan Rajawali, Surabaya	-7.23828	112.73435	6	
+Pusat Baju Muslim Nibras	Jl. Sampoerna No.1, Surabaya	-7.23140	112.73413	6	
+Siropen Gourmet	Jalan Mliwis 5, Surabaya	-7.23703	112.73618	6	f
+Pasar Pabean Surabaya	Perak, Surabaya	-7.22264	112.73367	6	f
+Masjid Khoirul Huda	Jalan Purwodadi Utr 32, Surabaya	-7.23726	112.72143	6	m
+Hoofdbureau de Politia Museum	Surabaya	-7.23870	112.73644	6	
+Masjid Miftahul Khoir	Jl. Ikan Dorang No.37, Surabaya	-7.22956	112.72715	6	m
+Gugus Pasukan II Wiltim	Jl. Kalisosok No.20, RT.005/RW.15, Surabaya	-7.23194	112.73595	6	
+Kantor RW 3 Sedayu	Surabaya	-7.23481	112.72346	6	
+masjid assegaf / langgar segaf	Gg. III No.22, RT.004/RW.11, Surabaya	-7.23570	112.73977	6	m
+Puninar Logistics Group	Jl. Perak Bar. No.51 B, Surabaya	-7.22977	112.72931	6	
+Gereja Bethel Tabernakel Immanuel	Jl. Panggung No.11, Surabaya	-7.23601	112.73888	6	m
+Adha Sport Store	Jl. Rajawali No.103, Surabaya	-7.23367	112.72956	6	
+Penyetan Rajawali Cak Gendut	Jl. Perak Bar. No.59, Surabaya	-7.23510	112.73406	6	f
+PT. Berdikari Mitra Utama	Jl. Tanjung Batu No.22 B-9, Surabaya	-7.22102	112.72552	6	
+Catering Misiani	Jalan Krembangan Bakti 58, Surabaya	-7.23546	112.72890	6	
+PT International Trans Logistik	JL Rajawali No. 84 Gedung Yosindo, 60176, Surabaya	-7.23387	112.73038	6	
+PT Perkebunan Nusantara X	Surabaya	-7.23778	112.73746	6	
+Pasar Krembangan	Jl. Krembangan Makam No.11Krembangan, Surabaya	-7.23657	112.73273	6	
+Rumah Makan Toudano	Jalan Perak Timur, Surabaya	-7.22397	112.73239	6	f
+Stella Maris Catholic Senior High School	Jalan Krembangan Barat 34, Surabaya	-7.23860	112.73421	6	
+Repair Splicer Telkom Akses	Jl. Kebalen Tim., RW.no: 02, Surabaya	-7.23142	112.73453	6	
+TPIL Logistics	Jl. Tanjung Batu No.4, Surabaya	-7.22173	112.72354	6	
+Gedung Yosindo	Jl. Rajawali No.84, Surabaya	-7.23387	112.73038	6	
+Pt. Inti Sumber Nusa Rejeki	Jalan Gresik 92, Surabaya	-7.23235	112.72176	6	
+Masjid Al-Hidayah	Krembangan Jaya Utara 6 No.18, Surabaya	-7.23809	112.72887	6	m
+Nasi Uduk "Babeh"	Jalan Indrapura 49, Surabaya	-7.23690	112.73077	6	f
+Cafe Pisang	Jalan Ikan Gurame V 6, Surabaya	-7.22842	112.72971	6	c
+Halaman Pupuk Agrokompleks Nasa	Jalan Tanjung Sadari Colombo 16, Surabaya	-7.22382	112.72498	6	
+MAHEK Textile	Jembatan Merah Plaza 36, Surabaya	-7.23539	112.73809	6	
+Agung Taylor Surabaya	Surabaya	-7.23886	112.72331	6	
+PT. Pelayaran Cahaya Makmur Sejahtera	Gang Kebalen Wetan I 84A, Surabaya	-7.22722	112.73586	6	
+Warung Nasi Bebek Goreng	Jalan Indrapura 151, Surabaya	-7.23493	112.73028	6	f
+Gereja Pantekost	Jl. Rajawali No.92, Surabaya	-7.23336	112.73003	6	
+Syech Corner	Jl. Kalimas Udik I Blok A No.7 Blk A, RT.004/RW.08, Surabaya	-7.23291	112.74000	6	
+Grating Dermaga Surabaya	Surabaya	-7.22143	112.72267	6	
+Masjid Polrestabes Surabaya	Jl. Sikatan No.1, Surabaya	-7.23846	112.73652	5	m
+PT HM Sampoerna Tbk - Plant Taman Sampoerna	Jalan Sampoerna 6, Surabaya	-7.23026	112.73209	5	
+UPT Perlindungan Konsumen	Jl. Rajawali No.39, Surabaya	-7.23592	112.73530	5	
+Green Computer	Surabaya	-7.23440	112.72247	5	
+Masjid Nurul Islam	Jalan Kalimas Baru, Surabaya	-7.22019	112.73607	5	m
+CV.Rizky Cahaya Raya	Jalan Ikan Cumi Cumi 12, Surabaya	-7.23000	112.72417	5	
+Surabaya jembatan merah	Surabaya	-7.23466	112.73836	5	
+Akademi Refraksi Optisi Surabaya	Jalan Indrapura 17, Surabaya	-7.23014	112.73196	5	
+Toko Dupa Bintang Terang	Jalan Demak, Surabaya	-7.23874	112.72025	5	
+Sanggar Cempaka	Jalan Ikan Mungsing VIII B 60, Surabaya	-7.22491	112.72606	5	
+Depot AcuAling	Gang Dapuan Bendungan III 1, Surabaya	-7.22958	112.73555	5	
+Ahass Setya Wijaya Sentosa	Jl. Perak Bar. No.153, Surabaya	-7.22456	112.73161	5	
+Madives spa,salon&skin care	Jalan Perak Timur 26, Surabaya	-7.23683	112.72340	5	
+Hanoman logistik	Surabaya	-7.23716	112.72382	5	
+Jl ikan mungsing	Surabaya	-7.22669	112.72540	5	
+Panti asuhan immanuel	Jalan Gatotan 48 39, Surabaya	-7.23970	112.73483	5	
+Masjid Al-Ikhlash	Jalan Tanjung Sadari 59, Surabaya	-7.22476	112.72633	5	m
+Pt. Setio Budi Luhur	Surabaya	-7.22719	112.73116	5	
+TK Aisyiyah 46	Jalan Indrapura, Surabaya	-7.22503	112.73548	5	
+Pt. Utama jaya nitya	Jalan Tanjung Torawitan 30, Surabaya	-7.22564	112.72427	5	
+Kebab Mesir	Jalan Kapasan Kidul III 7, Surabaya	-7.22674	112.73294	5	f
+pelabuhan ujung - kamal	jln perak surabaya	-7.23069	112.72899	5	
+Martabak Ikan Gurami	Jalan Perak Barat 101, Surabaya	-7.22504	112.72771	5	f
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Tanjung Perak	Jl. Tanjung Sadari No.80, RT.001/RW.07, Surabaya	-7.22378	112.72651	5	m
+Permata Samudra	Jl. Panggung No.34, Surabaya	-7.23552	112.73921	5	
+Noni Rinjani wedding gallery	Jalan Arjuno 36, Surabaya	-7.23787	112.73603	5	
+Moro Coffee Roastery	Moro Roastery, Surabaya	-7.22638	112.72231	5	
+Museum Bank Mandiri	Kembang Jepun, Surabaya	-7.22899	112.72589	5	
+Masjid Miftahul Jannah	Jl. Gresik Ppi Gg. 4 No.14, Surabaya	-7.23523	112.72681	5	m
+Kedai Kopi Jakarta	Jalan Jakarta 2, Surabaya	-7.22263	112.73591	5	c
+Klinap Laundry	No Jl. Tuban Raya No.52, Surabaya	-7.23891	112.72373	5	
+PT. Gloria Terang Dunia	Jl. Rajawali No.9-11, Surabaya	-7.23665	112.73672	5	
+Dupak Bangunsari	Jalan Dupak Bangunsari, Surabaya	-7.22804	112.72098	5	
+Starbucks Juanda Airport	Surabaya	-7.22415	112.73085	5	
+Kantor Pos Jatim	Jalan Krembangan Barat 73, Surabaya	-7.23610	112.73407	5	
+Pratama Logistic System	Jalan Ikan Lumba-Lumba I 5, Surabaya	-7.23025	112.72237	5	
+@HOSampoerna Kebalen Timur	Gang Kebalen Wetan 3, Surabaya	-7.23090	112.73448	5	
+Angkasaria Indahabadi	Jl. Parang Barong No.19, Surabaya	-7.23834	112.73038	5	
+DPD AKLINDO Jawa Timur	Jl. Perak Bar. No.85, Surabaya	-7.22796	112.73012	5	
+Handoko Satrio Piningit	jalan ikan mujaer - Perak Barat Surabaya	-7.22699	112.73026	5	
+Gedung Garuda - Bank Indonesia	Jl. Garuda, Surabaya	-7.23338	112.73833	5	
+Cafe Pisang RS PHC	Surabaya	-7.22158	112.72556	5	c
+Mushola polres Surabaya	Jl. Sikatan No.4, Surabaya	-7.23920	112.73721	5	m
+Simpang raya perak	Surabaya	-7.22971	112.72934	5	f
+Masjid Nur Rahmah	Jalan Krembangan Bhakti VIII 3, Surabaya	-7.23658	112.72904	5	
+Pt. Setio Budi Luhur	Surabaya	-7.22228	112.73091	5	
+Bank Bumiputera Indonesia	Jalan Coklat 23, Surabaya	-7.23966	112.73995	5	a
+Cv.Vira Jaya Express	Jl. Kalimas Baru No.29 Blok A-15 No, Surabaya	-7.22219	112.73573	5	
+Sandy Negara Logistik	Jalan Ikan Trowani 26, Surabaya	-7.22989	112.72656	5	
+Rusha Tactical Equipment Store	Jl. Dapuan Baru II No.28-B, Surabaya	-7.22863	112.73385	5	
+Metro Female 88,5 Surabaya	Jalan Perak Utara 20B, Surabaya	-7.23192	112.72872	5	
+Bri	Jalan Danakarya, Surabaya	-7.22783	112.73834	5	a
+Batik Gazwaa By Haidar Ali	Surabaya	-7.23718	112.73583	5	
+Label Baju Harga	0878-3886-4997 (Bu Latifiyah) Jl. Dapuan Baru, Kec. Pabean C	-7.22857	112.73094	5	
+SDN Krembangan Selatan 1	Jl. Indrapura No.34, Surabaya	-7.23595	112.73103	5	
+Rewwin Motor Workshop Surabaya	Jl. Gatotan No.45, Surabaya	-7.23972	112.73442	5	
+Yayasan Sekolah Perak	Jalan Ikan Mujaer 50-52, Surabaya	-7.22732	112.72971	5	
+Juragan Durian Surabaya	I, Krembangan Bhakti Gg. I No.21B, Surabaya	-7.23410	112.72939	5	f
+Koperasi Dharma Artha Krama	Jalan Ikan Kakap 1, Surabaya	-7.23129	112.72598	5	a
+Pusat Konveksi Seragam Sekolah	Jalan Tuban I 72, Surabaya	-7.23848	112.72308	5	
+PT. Multi Jasa Transindo	Jalan Kalimas Timur 10, Surabaya	-7.22328	112.73952	5	
+Lapangan Kecil	Jalan Ikan Mungsing, Surabaya	-7.22881	112.72225	5	
+Masjid Quwwatul Bahriyah	Jalan Moro Krembangan, Surabaya	-7.22532	112.72069	5	
+Makam Laksamana Cheng Ho	Jalan Demak, Surabaya	-7.23732	112.72238	5	
+Gor Aal Bumimoro Surabay	Surabaya	-7.22764	112.72012	5	
+Depot Mie Ayam Pak Jhon	Jl. Sedayu No.19, Surabaya	-7.23534	112.72237	5	f
+Sate Klopo Tugu Pahlawan	Surabaya Country, Jalan Pahlawan 118	-7.23283	112.73020	5	f
+DFI Logistics	Jalan Perak Utara 3, Surabaya	-7.23169	112.72889	5	
+Masjid Nurul Huda	Jl. Ikan Duyung No.12a, Surabaya	-7.22424	112.73096	5	m
+PT. Berlian Dumai Logistics	Jl. Perak Timur No.12, Surabaya	-7.23169	112.72889	5	
+Usaha Tiga UD	Jalan Panggung 64, Surabaya	-7.23472	112.73994	5	
+Expedisi Surabaya - Makassar .Lagoliling	Jalan Perak Barat 251, Surabaya	-7.22128	112.73212	5	
+Candi Sambisari	Surabaya	-7.23840	112.72365	5	
+Wisata Surabaya	Jalan Kalimas Udik 1 18, Surabaya	-7.23280	112.73986	5	
+Kebalen kulon	Jl. Kebalen Kulon VI No.11, RT.006/RW.06, Surabaya	-7.22569	112.73456	5	
+Sanggar RIAS Pengantin	Jalan Sedayu IV 11, Surabaya	-7.23584	112.72318	5	
+CMA CGM Indonesia	JMA Arcade Building, Surabaya	-7.23897	112.73746	5	
+Spbu 54.60191 Rajawali	Jalan Rajawali, Surabaya	-7.23585	112.73604	5	g
+arcadiabyhorison	Jalan Rajawali 11, Surabaya	-7.23643	112.73679	5	
+Kodikal convention hall	Bumimoro, Surabaya	-7.22664	112.72077	5	
+SSB Colombo	Jalan Ikan Dorang 1, Surabaya	-7.22934	112.72899	5	
+Parkir Timur Plaza Surabaya	Jalan Pemuda, Surabaya	-7.22487	112.73186	5	
+Nesiatrip	Jalan Ikan Dorang 5, Surabaya	-7.22846	112.72947	5	
+Nesiatrip	Jalan Ikan Dorang 5, Surabaya	-7.23178	112.72585	5	
+Depot Sulawesi	Jl. Perak Timur No.16, Surabaya	-7.23153	112.72887	5	f
+Hansupack	Jalan Kunir 16, Surabaya	-7.23810	112.73315	5	
+Rm.ULI KHAS Makasar	Jalan Cendrawasih 18, Surabaya	-7.23804	112.73657	5	f
+Rs.soekarno HATTA	SURABAYA	-7.23783	112.72356	5	h
+Sinyo Cell Shop	DAPUAN BARU, Surabaya	-7.23005	112.73512	5	
+"Gereja GPIB "BAHTERA RAKYAT""	Jalan Teluk Tomini, Tanjung Perak, Surabaya	-7.22302	112.73157	5	m
+Ritra Cargo Indonesia. PT (Ritra Logistics)	Surabaya	-7.22028	112.73219	5	
+Penginapan Syariah Prenjak	Jalan Prenjak 2, Surabaya	-7.23810	112.73689	5	
+Bakul iwakSuroboyo	Jl. Gambir No.2, Surabaya	-7.23424	112.73948	5	f
+TK Aisyiyah Bustanul Athfal 33	Jalan Sampurna 25,Krembangan Utara, Surabaya	-7.23103	112.73298	5	
+Masjid Ukhuwah Islamiyah	Jalan Ikan Tongkol, Indonesia, Surabaya	-7.23026	112.72744	5	m
+CV Abinur Berkata Abadi	Jl. Jepara V No.2, Surabaya	-7.23914	112.72491	5	
+Kantor Makam Kalianak	Surabaya	-7.23924	112.72515	5	
+Indonesia Marina Shipyard	Jalan Rajawali 14A, Surabaya, East Java	-7.23445	112.73186	5	
+Rawis Sangkar Jati Surabaya	Jalan Ikan Mungsing IX 30, Surabaya	-7.22846	112.72531	5	
+dapuan tegal Surabaya	Indrapura Dapuan Tegal Gg. I No.gang 8, Surabaya	-7.22702	112.73321	5	
+GPDI Sion Permai	Jl. Layar No.37, Surabaya	-7.22930	112.73574	5	m
+TK al Muttaqin	Surabaya	-7.23226	112.72137	5	
+Pt. Indah Yatama	Jalan Demak, Surabaya	-7.23320	112.72105	5	
+Kebuli Surabaya	Surabaya	-7.23455	112.72621	5	f
+Stesia Surabaya	Surabaya	-7.22191	112.72376	5	
+Perusahaan Perdagangan Indonesia	Jl. Rajawali No.54 007, RT.007/RW.15, Surabaya	-7.23474	112.73306	5	
+Gedung Serbaguna Kartini	Surabaya	-7.23991	112.72517	5	
+Honda Motor Surabaya	Jalan Rajawali 49, Surabaya	-7.23548	112.73444	5	
+Panca Merak Samudera	Jl. Krembangan Timur No.8, RW.10, Surabaya	-7.23651	112.73483	5	
+Lapangan Aru	Morokrembangan, Surabaya	-7.22199	112.73875	5	
+Perumahan indrapura 151 blok A	Surabaya	-7.23117	112.73096	5	
+Chacha beauty salon	Jl. Krembangan Jaya Selatan I No.19, Surabaya	-7.23955	112.72713	5	
+Masjid Khoirul Huda (LDII)	Jl. Purwodadi Utara No.32, Surabaya	-7.23649	112.72098	5	m
+Socialab.sub	Pasar Soponyono, Surabaya	-7.23568	112.73100	5	
+Rio kang Random	Jalan Krembangan Barat 61, Surabaya	-7.23522	112.73444	5	s
+UD. Bangka Jaya	Surabaya	-7.22283	112.73314	5	
+Giras sedayu	Jalan Sedayu IX 54, Surabaya	-7.23667	112.72401	5	
+"Pangsit Mie Ayam & Pangsit Mie Bakwan "Tuban""	Jalan Indrapura, Surabaya	-7.22062	112.73067	5	f
+Es Teh Solo Surabaya	Jalan Tanjung Karang 5, Surabaya	-7.22124	112.72952	5	c
+POM Bensin Pertamina Indrapura	Jalan Indrapura, Surabaya	-7.23575	112.73563	5	
+San Variasi	Jl. Demak No.316, Surabaya	-7.23869	112.72070	5	
+Beauty Salon Yunita	Jl. Merpati No.3, Surabaya	-7.23787	112.73700	5	
+Pulau rindu	jl.krembangan pasar, Surabaya	-7.23574	112.73301	5	
+Graha Anugerah	Jalan Perak Timur 110, Surabaya	-7.22535	112.73137	5	
+Zorela Raya. PT	Jalan Branjangan 5-7, Surabaya	-7.23740	112.73566	5	h
+Collaskin Herbal Nasa	Jl. Tanjung Sadari No.16, Surabaya	-7.22380	112.72510	5	
+Depo Temas	Surabaya	-7.22600	112.72339	5	
+Tabel Berat Baja	Jl.Gununganyar Tambak Blok RA 08 Surabaya Jawa timur	-7.22824	112.73222	5	
+United Motors Centre PT	Jalan Perak Barat 90, Surabaya	-7.22729	112.73110	5	
+DEPO Bumi Wijaya Indorail (BWI)	Surabaya	-7.22156	112.73498	5	
+Depo NCL	Jl. Indrapura No.104, Surabaya	-7.22436	112.73676	5	
+BNI Tanjung Perak	Jalan Perak Timur 490, Surabaya	-7.22127	112.73273	5	a
+Masjid Babusallam Gadukan	Surabaya	-7.23004	112.72096	5	m
+Warkop Suramadu Cakdi	Jl. Kebalen Tim. No.3, RW.10, Surabaya	-7.23201	112.73431	5	c
+FUNS	Jln. HR Muhammad 31, Voza Premium Office, CoHive 20th Floor, Surabaya	-7.23491	112.73942	5	
+Ekspedisi Murah Surabaya	Jalan Ikan Lumba Lumba 50, Surabaya	-7.22959	112.72456	5	
+Salon kusus wanita.cahaya alami	Jalan Ikan Lumba Lumba 37, Surabaya	-7.22754	112.72339	5	
+Warkop Milla	Jl. Krembangan Bhakti No.76, Surabaya	-7.23611	112.72895	5	c
+Nusantara Konveksi Surabaya	Jalan Tanjung Sadari 23, Surabaya	-7.22391	112.72530	5	
+Kerembangan	Jalan Krembangan Jaya Utara VII 24, Surabaya	-7.23871	112.72819	5	
+PT Gas Bumi	Jalan Rajawali 1, Surabaya	-7.23626	112.73775	5	
+Warung Pojok	Jl. Krembangan Barat No.30A, Surabaya	-7.23908	112.73420	5	c
+GPIB Bukit Kasih	Jalan Garuda 4, Surabaya	-7.23383	112.73730	5	
+Alva Karya Perkasa PT	Jalan Rajawali 18, Surabaya	-7.23730	112.73526	5	
+Puskesmas Krembangan	Jalan Krembangan Baru, Surabaya	-7.23704	112.72932	5	h
+Yayasan Masjid Mujahidin	Jalan Perak, Surabaya	-7.22618	112.73080	5	m
+PT. Putra Abadi Trans	Surabaya	-7.22066	112.73019	5	
+Rental Sewa Mobil Sidoarjo Murah Dengan & Tanpa Sopir Lepas Kunci	Jalan Krembangan Bakti 58, Surabaya	-7.23579	112.72887	5	
+Erlen Verga	Surabaya	-7.23568	112.73100	5	
+Departemen Obstetri dan Ginekologi FK UNAIR	RSUD Dr Soetomo, Surabaya	-7.23349	112.73824	5	
+Al Maarief Engineering & Construction	Jl. Sedayu IV. 22 - 24 Surabaya Jawa Timur Jl. Walet III , G	-7.23574	112.72319	5	
+CV.Abinur berkat ABADI	Jl.jepara 5 no.2b, Surabaya	-7.23914	112.72491	5	
+Pos Polisi Perak	Surabaya	-7.22254	112.73258	5	
+Jesika Salon	Surabaya	-7.23823	112.72813	5	
+ATM bank bjb	Jl. Perak Timur No.52B, Surabaya	-7.22953	112.72992	5	a
+Al-Maarief.Eng.Const	Jalan Sedayu IV 22, Surabaya	-7.23574	112.72301	5	
+BAKSO ACI Tulang RANGU	Jalan Gresik 39, Surabaya	-7.23337	112.72579	5	
+Gereja Petrus Paulus AAL	Jalan Bumimoro, Surabaya	-7.22454	112.72256	5	m
+Hexa International Logistics	Jl. Tanjung Sadari No. 2-4, Gedung Graha Delta 3rd Floor Roo, Surabaya	-7.22302	112.73101	5	
+Adi's Bakery	Gg. Lebar Jl. Krembangan Kidul No.12, RT.001/RW.03, Surabaya	-7.23936	112.73212	5	f
+PT Continental Cargo Carrier Indotrans	Jl. Perak Bar. No.159, Surabaya	-7.22403	112.73182	5	
+Deelish Kebab	Surabaya	-7.22381	112.72785	5	f
+Al Fatich Surabaya	Sememi Tambak Osowilangun Benowo, Surabaya	-7.22993	112.73310	5	
+GrhaRajawali	Jalan Rajawali 57, Surabaya	-7.23549	112.73505	5	
+Gloria Berkat Utama	Jl. Ikan Mungsing VI No.10, Surabaya	-7.22630	112.72575	5	
+Pos Jaga Depan Krembangan Buyut Buntu	Jl. Krembangan Buyut Buntu, Surabaya	-7.23670	112.73143	5	
+Triguna Samudratrans. PT	Surabaya	-7.22180	112.72363	5	
+Mie Ayam & Sambelan Kangen Roso	Jalan Jepara, Surabaya	-7.23847	112.72512	5	f
+Bintang Jaya Tehnik	Jl Tambak gringsing (Surabaya)	-7.22911	112.73104	5	
+Bintang Laut Timur. PT	Jalan Tanjung Priuk 10, Surabaya	-7.22006	112.73067	5	
+Rumah Sakit Mardi Santosa	Jalan Demak 443, Surabaya	-7.23292	112.72102	5	h
+PT Isa Lines	Jl. Indrapura No.21, Surabaya	-7.23900	112.73117	5	
+Giras EPOZ	Jl. Jakarta, Surabaya	-7.22244	112.73665	5	c
+Angkringan Monggongopinarakriyen	depan toko mapan jaya, Jl. Demak No.407, Surabaya	-7.23499	112.72058	5	c
+Ikan Kakap. PT	Jl. Ikan Kakap No.23 005, RT.005/RW.02, Surabaya	-7.23076	112.72540	5	a
+Nagamas Makmur Mandiri	Jalan Kunir 19, Surabaya	-7.23815	112.73349	5	
+Food Court Mak Lin	Jalan Sarwajala 2, Surabaya	-7.22264	112.73988	5	f
+Luckindo Widyacitra PT	Jalan Perak Timur 512 Perkantoran Tj Priok Indah Permai Bl E, Surabaya	-7.22064	112.73208	5	
+Tanjung Redeb Indah Perkasa	Jalan Perak Barat, Surabaya	-7.22122	112.73219	5	
+Pasar Malam KODAM	Lap.Kodam V Brawijaya, Surabaya	-7.23623	112.72887	5	
+Sekolah Menengah Pertama 2 Bina Bangsa	Jalan Krembangan Jaya V No.29, Surabaya	-7.23661	112.72777	5	
+Warung Kopi SDP	Jl. Kalisosok, Surabaya	-7.23095	112.73476	5	c
+Expedisi IFA Trans (INDOFERO ABADI)	Jl. Tj. Tembaga No.11, Surabaya	-7.22183	112.72170	5	
+Benteng Advertising	Jalan Benteng 7, Surabaya	-7.22486	112.73946	5	
+Kantor Jaya Makmur	Pengampon Square, Surabaya	-7.23039	112.72776	5	
+Nisrina d'Jilbab	Jembatan Merah Plaza II Blok A No. 37-38, Surabaya	-7.23352	112.73823	5	
+Masjid Al Muttaqien	Jl. Gresik No.99, Surabaya	-7.23231	112.72030	5	m
+Warung Pak Kasan	Jl. Perak Timur No.Kel No. 6, Surabaya	-7.23189	112.72874	5	f
+Cempaka Indah Murni PT	Jalan Coklat 31, Surabaya	-7.23997	112.73946	5	h
+PT Gloria Lautan Kasih	Jl. Rajawali No.9-11, Surabaya	-7.23646	112.73679	5	
+Makmur Sentosa Toko	Gula St No.21, Surabaya	-7.23910	112.73981	5	
+Kawasan Kota Tua	Jalan Karet, Surabaya	-7.23546	112.73264	5	
+Special Belut Surabaya	Jalan Perak Timur 278, Surabaya	-7.22131	112.73280	5	f
+Warung Cholifah	Jl. Kebalen Barat No.101, Surabaya	-7.22523	112.73498	5	f
+Warung Kopi Palem	Jl. Kebalen Tim. No.3, RW.10, Surabaya	-7.23198	112.73420	5	c
+SDN KREMBANGAN SELATAN IX No.20	Jl. Pesapen Kali No.47, RT.007/RW.14, Surabaya	-7.23283	112.73187	5	
+Giras Sumber Berkah	No Jl. Benteng No.17, Surabaya	-7.22485	112.73914	5	c
+Bank Mestika Dharma	Jalan Perak Timur 144, Surabaya	-7.22500	112.73112	5	a
+Soto Ayam Ambengan Pak Sadi	Mall Jmp II Lt.3, Food court, Jl. Taman Jayengrono, Surabaya	-7.23332	112.73829	5	f
+Adiluhung Saranasegara Indonesia PT	Jalan Perak Timur 512, Surabaya	-7.22756	112.73080	5	
+Bank Permata Cabang Kedung Doro	Jalan Kedung Doro 76, Surabaya, Surabaya, East Java	-7.23227	112.73042	5	a
+Rumah Sakit Panti Nirmala	Jalan Kebalen Wetan II 8, Surabaya	-7.22787	112.73550	5	h
+SMP Negeri 1 Besuki	Jalan Besuki, Surabaya	-7.23019	112.73051	5	
+GBI House Of Healing	Jl. Rajawali No.70, Surabaya	-7.23425	112.73186	5	m
+Java Expedisi	Jalan Kalisosok Lor 10, Surabaya	-7.23335	112.73669	5	
+Pacific Transindo	Jalan Tanjung Batu 15XY, Surabaya	-7.22044	112.72929	5	
+Goodwill	JMP, Lantai Dasar Blok C No.38, Jl. Taman Jayengrono, Surabaya	-7.23482	112.73842	5	
+PT. Filma Utama Soap	Jl. Gadukan Rukun No.1-3-5, Surabaya	-7.23370	112.72748	5	
+Yon 5 Mar Kompi J	Jalan Benteng, Surabaya	-7.22458	112.73882	5	
+Entu	Jl. Demak No.381-B, Surabaya	-7.23584	112.72004	5	
+Produksi Sepatu Sansan	Indrapura Dapuan Tegal Gg. I Tambak Gringsing Baru Gg. V No., Surabaya	-7.22754	112.73311	5	
+Nilam Port Terminal Indonesia PT	Nilam UD, Jalan Slompretan 62, Surabaya	-7.22769	112.72421	5	
+Nasi Krawu Hl.Suliha	Surabaya	-7.23957	112.72871	5	f
+Warkop Giras 116	Jl. Gadukan Rukun No.116, Surabaya	-7.23212	112.72066	5	c
+Bersaudara	Jl. Krembangan Baru No.41, RT.009/RW.01, Surabaya	-7.23970	112.72879	5	f
+Lailai cafe malang	Jalan Arjuno Malang, Surabaya	-7.22415	112.73085	4	c
+Kantor Meratus	Alun-alun perak, Surabaya	-7.23167	112.73447	4	
+Asiskom Travel	Jl. Ikan Mungsing X No.Kel No. 1, Surabaya	-7.22826	112.72617	4	h
+dealer_toyotajatim	Jl Indrapura 47, Surabaya	-7.22781	112.73286	4	
+Teladan Sampoerna	Jl. Kebalen Barat No.21 - 22, Surabaya	-7.23012	112.73402	4	
+TK Dharma Wanita	Jalan Ikan Kerapu Selatan 5, Surabaya	-7.23030	112.72787	4	
+Seraya seven motor -SSM	Jalan Tanjungsari 4 11, Surabaya	-7.22153	112.72823	4	
+PT Citra Surya Sempurna	Jl. Perak Timur No.10, Surabaya	-7.23167	112.72881	4	
+dealer_toyotajatim	Gang Indrapura 1 34, Surabaya	-7.23553	112.73071	4	
+Gudpalrah	Jl. Jepara, Surabaya	-7.23795	112.72535	4	
+Gule Kacang Ijo Kembang Jepun	Kembang Jepun St No.188, RT.000/RW.00, Surabaya	-7.23673	112.73920	4	f
+Ekspedisi Jaya	Jl. Pesapen Kali No.760163, Surabaya	-7.23315	112.73305	4	
+Tekumeiki Sando Hair Studio	Jl. Tuban Raya No.90, Surabaya	-7.23754	112.72371	4	
+Jl Gadukan Timur Baru	Jl. Gadukan Timur, Baru Gg. 8A, Surabaya	-7.23008	112.72095	4	
+Balai RW 06 Kelurahan Kemayoran, Kecamatan Krembangan	Jl. Krembangan Masigit, Surabaya	-7.23887	112.72672	4	
+Pangkas Rambut Ceria	Jl. Ikan Mungsing, Surabaya	-7.22665	112.72623	4	
+Klinik Bekam Dr. Aldjoefrie	Jl. Johor No.8, Surabaya	-7.22761	112.73186	4	
+Depot Neng Anah	Jl. Gadukan Rukun No.106C, Surabaya	-7.23170	112.72128	4	f
+PT Kodja Terramarin	Jl. Perak Timur No.130, Surabaya	-7.22482	112.73209	4	
+Lontong mie bu sa	Jl. Ikan Kerapu III No.12 a, RT.003/RW.03, Surabaya	-7.22973	112.72741	4	f
+Pempek Palembang 202 Cabang Indrapura	Jl. Parang Barong, Surabaya	-7.23747	112.73074	4	f
+CV. Sinar Terang Transport	Jl. Kalimas Baru No.29 No. Blok B7, Surabaya	-7.22219	112.73573	4	
+peresak	Surabaya	-7.22663	112.73232	4	
+Rollaas Coffee and Tea Indrapura	Jl. Indrapura No.33A, Surabaya	-7.23794	112.73101	4	c
+Teddy Ontoseno Dr SpA	Jalan Perak Barat 137, Surabaya	-7.22530	112.73141	4	h
+Spektrum Laboratorium	Jl. Perak Bar. No.87, Surabaya	-7.22789	112.73022	4	
+Warkop Tanjung sadari	Jl. Tanjung Sadari No.29, RW.07, Surabaya	-7.22403	112.72931	4	c
+Surabaya Post Printing	Jalan Sikatan 11-15, Surabaya	-7.23900	112.73669	4	
+Toko Surya Kencana	Jalan Jagaraga 2, Surabaya	-7.23889	112.73414	4	
+Kirim Mobil Surabaya	Jl. Kalimas Barat 1A-1B No.17, Surabaya	-7.22600	112.73592	4	
+Shababshawarma	Jalan Sarwajala 20, Surabaya	-7.22011	112.73518	4	
+BRI Cabang Perak	Jalan Perak Barat 357, Surabaya	-7.22024	112.73212	4	
+Real Motor Sparepart Truck	Jl. Demak No.413, Surabaya	-7.23476	112.72073	4	
+Mbah Ratu	Jalan Demak, Surabaya	-7.23140	112.72192	4	m
+Krembangan Jaya Selatan	Jalan Krembangan Jaya Selatan I 4, Surabaya	-7.23916	112.72719	4	
+Pawon Ayra	Jl. Pesapen Gg. 3 No.62, RT.004/RW.01, Surabaya	-7.23203	112.73202	4	f
+SHP Cargo	Jl. Demak No.445, Surabaya	-7.23324	112.72108	4	
+PT. MITRA BINTANG SAMUDERA / MBS Logistic	Kompleks. Habour Nine, Jl. Gresik No.8 Ruko Blok C, Surabaya	-7.23234	112.72728	4	
+Laritta Bakery	Jalan Perak Timur 38, Surabaya	-7.22310	112.73257	4	
+Bengkel Resmi Suzuki Indrapura	Jalan Indrapura, Surabaya	-7.23806	112.73161	4	
+Grapari Telkomsel Perak Timur	Jalan Perak Timur, Surabaya	-7.22228	112.73135	4	
+Ayam Pedes Langgeng	Jl. Krembangan Barat No.30A, Surabaya	-7.23907	112.73418	4	f
+A.T Cafe	Jalan Ikan Dorang Baru I 48, Surabaya	-7.22474	112.72607	4	c
+SMP Mujahidin	Jalan Perak Barat 275, Surabaya	-7.23770	112.73494	4	
+Harbour Nine Surabaya	Jalan Gresik 10, Surabaya	-7.23210	112.72021	4	
+Duta Cargo	Jl. Krembangan Besar No.18, Surabaya	-7.23632	112.73286	4	
+Warung Pojok	Jl. Jepara VIII No.15, RT.008/RW.01, Surabaya	-7.23800	112.72461	4	f
+PT. Indadi Setia	No.29 D-3, Jl. Kalimas Baru, Surabaya	-7.22185	112.73565	4	
+PT. JPT Pandawa Karya Bersama	Jl. Purwodadi II No.113-115, Surabaya	-7.23692	112.72116	4	
+Khing Guan PT	Jalan Rajawali 10, Surabaya	-7.23599	112.73650	4	
+Piring Surabaya Giant Rajawali	Jalan Rajawali 55, Surabaya	-7.23480	112.73325	4	f
+Arpeni Pratama Ocean Line PT	Jalan Perak Timur 138, Surabaya	-7.22462	112.73224	4	
+Indriyasana I	Jl. Tanjung Sadari No.47, Surabaya	-7.22398	112.72799	4	
+Kopi Luwak Robusta | Surabaya	Tambak langon 6/10 Surabaya	-7.22992	112.73309	4	
+STO Telkom Kebalen	Jl. Kalisosok Jl. Dapuan Bend. Gg. I No.12, Surabaya	-7.23143	112.73494	4	
+Gajah Thailand	Jalan Tanjung Batu 1, Surabaya	-7.22104	112.72472	4	
+Sastro Cafe	Jalan Alun-alun Priok, Surabaya	-7.22234	112.73134	4	c
+Es Legen Paguyuban Legen Plumpang	Jl. Parang Klitik, Surabaya	-7.23752	112.73073	4	c
+Jasa Samudra Expedisi	Jl. Ps. Krembangan No.21, Surabaya	-7.23710	112.73183	4	
+TK Juwita	Jalan Parang Kusumo 14,Kemayoran,Krembangan, Surabaya	-7.23985	112.72952	4	
+CV. Pioner	Jl. Merak No.10, Surabaya	-7.23763	112.73518	4	
+BPD Korps Cacat Veteran RI Jawa Timur	Jalan Rajawali 49, Surabaya	-7.23557	112.73456	4	
+Sate sedayu 69	Jalan K H M Mansyur I 69, Surabaya	-7.23590	112.72014	4	f
+Bakti Kamajaya PT	Jl. Gresik No.16, Surabaya	-7.23287	112.72443	4	
+Remos Automotive Centre	Jalan Perak Barat, Surabaya	-7.22825	112.73063	4	
+Deelish Kebab	Jalan Tanjung Pura 25, Surabaya	-7.22094	112.72885	4	f
+Bumi Jasa PT	Jl. Tanjung Batu No.21 A, Surabaya	-7.22103	112.72695	4	
+PT Cipta Tunas Sakti	Jl. Raya Purwodadi No.44, RT.001/RW.03, Surabaya	-7.23546	112.72237	4	
+Madina Food	Jl. Gadukan Rukun No.14C, Surabaya	-7.23174	112.72129	4	
+Asuransi Jiwasraya. PT - Surabaya Utara	Jl. Sikatan No.1, Surabaya	-7.23932	112.73730	4	
+Sate Prima H. Senewi	Jl. Demak No.332, RT.001/RW.04, Surabaya	-7.23809	112.72057	4	f
+Dr. Soraya Aldjufrie	Jl. Jakarta Barat No.42, RT.003/RW.01, Surabaya	-7.22246	112.73483	4	h
+Pt. Javia Persada Trans	Jl. Ikan Mungsing VI No.49, Surabaya	-7.22730	112.72504	4	
+Lemkra Office	Jalan Karet, Surabaya	-7.23943	112.73885	4	
+Happy Modes	Jembatan Merah Plaza 37, Surabaya	-7.23213	112.73664	4	
+ATM BCA	Jalan Rajawali 55-57, Surabaya	-7.23514	112.73170	4	a
+BTN Kantor Kas Cabang Pasar Atom	Jalan Stasiun Kota, Surabaya	-7.23547	112.73501	4	a
+Martabak Terang Bulan Carmel	Jl. Parang Kusumo, Surabaya	-7.23935	112.73114	4	f
+Warung PS	Dupak Masigit XII No.38, RT.015/RW.02, Surabaya	-7.23906	112.72614	4	c
+Khitan Sunat Heboh	Jl. Jepara V No.1, RT.005/RW.01, Surabaya	-7.23925	112.72498	4	h
+Pelabuhan Kalimas	Jalan Kalimas Baru, Pabean Cantikan, Surabaya, Indonesia	-7.23449	112.73027	4	
+Yayasan Nurul Anwar	Jalan Gresik PPI V 25, Surabaya	-7.23514	112.72658	4	
+Circle K	Jalan Dupak Bandar Rejo III 1, Surabaya	-7.22853	112.73536	4	s
+Daday SangBrantas	Jalan Dapuan Baru 4, Surabaya	-7.22855	112.73438	4	
+SMAKemalaBhayangkari2.Sby	Jalan Gresik 39, Surabaya	-7.23337	112.72579	4	
+Warung Makan indomie	Jl. Tanjung Priuk No.7 A, Surabaya	-7.22138	112.73101	4	f
+Bank BJB	Hub, Jl. Perak Timur No.52 B, Surabaya	-7.22188	112.73262	4	a
+Mie ayam cetar si tika	Jl. Pabean Kulon IV Jl. Nyamplungan No.26, RT.003/RW.09, Surabaya	-7.23350	112.73932	4	f
+Media Computer	Jalan Indrapura 28-A,Kemayoran,Krembangan, Surabaya	-7.23678	112.73073	4	
+Rizquna Cell	Jl. Ikan Kerapu No.1B, Surabaya	-7.22883	112.72764	4	
+Ayam Geprek Nge-He	Jl, Krembangan Kidul Gg. IV No.29, RT.003/RW.03, Surabaya	-7.23889	112.73164	4	f
+Nasi Goreng Kokaw - Surabaya	Krembangan Jaya Selatan Gg. II No.31 A, Surabaya	-7.23843	112.72794	4	f
+Gunung Satria Permai Indah	Jalan Morokrembangan, Surabaya	-7.22691	112.72340	4	
+Yayasan Pegawai Bank Jatim	Jalan Rajawali 12, Surabaya	-7.23473	112.73294	4	
+PT Pelayaran Nusa Tenggara	Jl. Perak Timur No.18, Surabaya	-7.23138	112.72894	4	
+Kantor Inspeksi Pajak Ipeda PBB	Jalan Indrapura 5, Surabaya	-7.23287	112.73023	4	
+Armada Pasific	Jl. Demak No.358, Surabaya	-7.23711	112.72066	4	
+PT. Aman Samudera Logistics	Jl. Laksda Moh. Nazir 60165 No.11B, Surabaya	-7.22070	112.73061	4	
+Modern Motor	Jl. Demak No.361, Surabaya	-7.23678	112.72034	4	
+Gesit Express	Jl indrapura jaya tengah no 2 Rt. 04 Rw. 10 Kel. Pabean Cant, Surabaya	-7.22523	112.73418	4	
+BRI Cabang Rajawali	Jl. Rajawali No.23-27, Surabaya	-7.23615	112.73597	4	a
+FIF Surabaya	Jl. Rajawali, Surabaya	-7.23447	112.73205	4	
+Warkop toger kotalama	Jl. Kasuari No.3, Surabaya	-7.23527	112.73665	4	c
+Soto Madura Asli Nur Hasanah Jaya	Jl. Tanjung Torawitan No.30-B, RT.002/RW.11, Surabaya	-7.22108	112.73141	4	f
+Warkop Cak No	Jl. Krembangan Besar, Surabaya	-7.23517	112.73324	4	c
+SWK Ikan Duyung	Jl. Ikan Duyung No.18B, RT.014/RW.06, Surabaya	-7.22455	112.73074	4	f
+Ekspedisi Cahaya Rahmat	Jl. Tanjung Batu No.22, Surabaya	-7.22158	112.72588	4	
+Brimob Camp	Jalan Gresik, Surabaya	-7.23271	112.72147	4	
+Koperasi Primkopal	Jalan Demak 243-A, Surabaya	-7.23831	112.72028	4	
+Barong Offroad Surabaya 4x4	Jalan Parang Barong 7, Surabaya	-7.23847	112.73061	4	p
+Harga Motor Honda Surabaya	Jalan Indrapura 47, Surabaya	-7.23570	112.73058	4	
+Warkop Mas All	Surabaya	-7.22262	112.73591	4	c
+Aldo Jaya Motor	Jalan Krembangan Barat 5, Surabaya	-7.23850	112.73432	4	
+Warung Ikan Bakar Suroboyo	Jl. Perak Timur No.117, Surabaya	-7.22714	112.73088	4	f
+Fahrul interior	Gang Kebalen Kulon 1 42, Surabaya	-7.22634	112.73402	4	
+Cuci mobil Remos	Jalan Perak barat, Surabaya	-7.23040	112.72997	4	
+Kedai Es Bohay	Jl. Kebalen Tim. No.52, Surabaya	-7.22824	112.73592	4	f
+Biskuit Khong Guan	Jl. Kalimas Timur, Surabaya	-7.22987	112.73882	4	
+Ikan Trowani II No 9	Jl. Ikan Trowani II No.9, RT.001/RW.02, Surabaya	-7.23201	112.72487	4	
+Assyaif Toyota Jawa Timur	TOYOTA Surabaya, Jalan Indrapura 47	-7.23568	112.73100	4	
+JM International Tailor	Pusat Grosir Jembatan Merah Blok C/80, Surabaya, 60175	-7.23639	112.73772	4	
+Olimart GMP Perak	Jl. Ikan Kakap No.5, Surabaya	-7.23186	112.72771	4	
+Balai Pengobatan Satkes Kobangdikal	Jalan Bumi Moro, Surabaya	-7.22599	112.72100	4	h
+Hendra Bakul Honda	Jalan Rajawali 49N, Surabaya	-7.23432	112.73077	4	
+Warung Pecel Mbok DERAN	Jl. Pesapen Kali No.47, Surabaya	-7.23291	112.73220	4	f
+PT Rolas Nusantara Mandiri	Jl. Indrapura No.33, Surabaya	-7.23800	112.73101	4	
+Bengkel Mobil Injeksi Panggilan	Blok D No. 56, Jl. Jepara Ppi Bar, Surabaya	-7.23711	112.72552	4	
+Kost Surabaya mirza	Jl. Tuban I No.106, Surabaya	-7.23719	112.72338	4	
+Mie Ayam Pak Jhon	Jalan Sedayu, Surabaya	-7.23511	112.72466	4	
+Kantor Wilayah 6 Direktorat Pajak	Jalan Indrapura 5, Surabaya	-7.23499	112.73110	4	
+PT. Sinar Jatimitra	Jl. Gadukan Rukun No.1-5, Surabaya	-7.23293	112.72778	4	
+Warung Kopi Wares	Jl. Kalimas Bar. II No.31, Surabaya	-7.22578	112.73598	4	c
+Kontak Perkasa Futurex	Jalan Merak 16, Surabaya	-7.23701	112.73402	4	
+DressTutu FARAH Shop	Jalan Benteng 16, Surabaya	-7.22474	112.73948	4	
+Tirta Bahagia PT	Jalan Kelasi 1-3, Surabaya	-7.23011	112.73609	4	
+Lautan Indah Cargo. CV	Jl. Gadukan Rukun No.131, Surabaya	-7.23295	112.72504	4	
+ICT Logistik	Puskopal koarmada, gedung bima, Jl. Ikan Dorang No.1 Lt 2, Surabaya	-7.23299	112.72607	4	
+Timor Tour and Travel	Jalan Kalisosok 37, Surabaya	-7.23248	112.73411	4	
+Pt Sarana Lintas Langgenglestari	Jl. Tanjung Batu No.15 E-F, Surabaya	-7.22045	112.72872	4	
+Kantor Akuntan Publik Usman & Rekan	Jalan Jakarta, Surabaya	-7.22266	112.73557	4	
+Eyebrand Indonesia	Jalan Rajawali 86, Surabaya	-7.23334	112.73019	4	
+Bakso Solo & Es Teler Spesial	Jl. Perak Timur No.154, Surabaya	-7.22392	112.73232	4	f
+Alois gemilang	Jl. Tanjung Batu No.15 ZD, Surabaya	-7.22045	112.72872	4	
+TK Islam Bakti IV Surabaya	Jl. Raya Purwodadi No.86 - 88, Surabaya	-7.23724	112.72266	4	
+Alamanda Skin Care	Jalan Tj Sadari 5, Surabaya	-7.22624	112.72398	4	h
+Dunia Mas	Jalan Pesapen Kali 27, Surabaya	-7.23243	112.73186	4	
+Saeboba.sby	Jalan Indrapura 12, Surabaya	-7.22957	112.73280	4	f
+Intipratama Mulyasantika	Jl. Tanjung Sadari No.11, RT.005/RW.07, Surabaya	-7.22609	112.72480	4	
+Multi Logistik Service. PT	Jalan Tanjung Batu 21, Surabaya	-7.22097	112.72620	4	
+Tk Sekar Ratih	Krembangan Jaya Selatan Gg. II A No 10, Surabaya	-7.23953	112.72763	4	
+Cipta Adya Laras PT	Jalan Indrapura 43, Surabaya	-7.23508	112.73118	4	
+Kredit Motor Murah Surabaya	Jalan Ahmad Yani 246, Surabaya	-7.23607	112.73441	4	
+Mess Pelayaran Bulu Stalan	Jl. Johor Bar. No.25, Surabaya	-7.22305	112.73305	3	
+Mess pelaut Maumere Surabaya	Mes pelaut Flores Surabya, Jl. Perlis Utara Gg. III No.7 RT0, Surabaya	-7.22583	112.73322	3	
+KFC	Jalan Taman Jayengrono 2, Surabaya	-7.23493	112.73843	3	f
+Sutajaya	Jalan Indrapura Jaya 247, Surabaya	-7.23059	112.73129	3	
+Dr. J. Prajitno Arzt	Jl. Tanjung Sadari No.24, Surabaya	-7.22373	112.72967	3	h
+Lauder Elektronik Indonesia	Jalan Kalisosok 37, Surabaya	-7.23241	112.73655	3	
+Dwi Bahari Trans	Jalan Ikan Dorang Baru 56, Surabaya	-7.22775	112.72832	3	
+Depo SRIL Kalimas Baru	Jl. Kalimas Baru I No.28-30, Surabaya	-7.22118	112.73655	3	
+Bakso Keju	Jl. Dapuan Baru, Surabaya	-7.22950	112.73412	3	f
+Kantor	Jl. Benteng, Surabaya	-7.22470	112.73908	3	
+PT Multiguna International Persada	Jl. Tanjung Sadari No.37, Surabaya	-7.22396	112.72887	3	
+Aura Pet Shop	Jalan Perak Timur 46, Surabaya	-7.22201	112.73279	3	
+Rumah Makan Rantau	Jl. Sikatan, Surabaya	-7.23947	112.73654	3	f
+rumah bekam darul fitroh annisa	Jl. Krembangan Bhakti No.28, RT.013/RW.02, Surabaya	-7.23629	112.72791	3	
+ATM BNI Kapasan	Jalan Kapasan, Surabaya	-7.22225	112.73547	3	
+Warung Bu Sundari	Jl. Ikan Lumba-Lumba I No.16, Surabaya	-7.23143	112.72219	3	f
+Jasa Buana Pratama. PT	Jalan Perak Timur 120-122, Surabaya	-7.22183	112.73261	3	
+Dinoyo Baru	Jl. Karet No.27, Surabaya	-7.23977	112.73855	3	
+Soto Ayam Golden Pak Kasim	Jl. Kalimas Baru No.14, RT.008/RW.01, Surabaya	-7.22220	112.73650	3	f
+dR Grand Studio Surabaya	jalan wonokusumo wetan Surabaya	-7.22453	112.72491	3	
+Stfc alas roban mania	Jalan Panggung 134, Surabaya	-7.23393	112.73965	3	
+Tanair Pratama Nusantara	Jalan Perak Timur 24, Surabaya	-7.23040	112.72955	3	
+Ekspedisi murah surabaya	Jalan Gresik 52a, Surabaya	-7.23282	112.72462	3	
+Beckjorindo Paryaweksana PT	Jalan Rajawali 64, Surabaya	-7.23513	112.73193	3	
+Surya Segara PT	Jalan Raya Tuban 68-70, Surabaya	-7.23786	112.72343	3	
+Tiga Jaya Food	Gg. III No.15, Surabaya	-7.23584	112.73949	3	f
+Sholawad Muhammad_Rochmatan Lil'alamin	Jalan Pesapen Tengah 56, Surabaya	-7.23185	112.73246	3	
+Jayakusuma Perdana Lines	Jl. Tanjung Batu No.15 H, Surabaya	-7.22060	112.73035	3	
+Stiamak	Jalan Perak Barat 173, Surabaya	-7.22053	112.73170	3	
+Borobudur Indah	Jalan Ikan Dorang 6, Surabaya	-7.22717	112.72799	3	
+Kebab Marlin	Jl. Tanjung Sadari No.27-29, Surabaya	-7.22381	112.72937	3	f
+Telekomunikasi Selular. PT	Jalan Kebalen Timur 2, Surabaya	-7.22699	112.73598	3	
+Warung Kopi M 5758 AN	Jl. Benteng No.11, Surabaya	-7.22490	112.73984	3	c
+Sinar Baru Plastik CV	Jalan Tanjung Karang III 45, Surabaya	-7.22175	112.72877	3	
+ImogiMini4wd	Jalan Tanjung Sadari 14, Surabaya	-7.22348	112.73033	3	
+Bakwan Pak Di	No Jl. Kembang Jepun No.180, Surabaya	-7.23677	112.73980	3	f
+Wiwid Toyota	Jl. Indrapura No.47, Surabaya	-7.22779	112.73298	3	
+Bisama Nugraha Cargo	Jalan Jakarta 60, Surabaya	-7.22219	112.73565	3	
+Duta Reka Bumi	Jalan Tanjung Sadari 2, Surabaya	-7.22581	112.72472	3	
+Tni Ad Koterm A	Jalan Rajawali 57, Surabaya	-7.23564	112.73370	3	
+Bama Buana Sakti. PT	Jl. Perak Bar. No.225, Surabaya	-7.22034	112.73225	3	
+Pangsit Mie Ayam Ronggolawe	No. B, Bumimoro, Jalan Bumi Moro, Perak Bar, Surabaya	-7.23537	112.72246	3	f
+TPQ Al Jihad	Jalan Ikan Kerapu, Surabaya	-7.22951	112.72850	3	
+Bumimoro Golf Driving Range	Komplek Kobangdikal Surabaya, Jl. Moro Krembangan	-7.22565	112.72020	3	
+Eagle Eye Brand	Jalan Rajawali 86, Surabaya	-7.23403	112.73064	3	
+Jasa Pengiriman Cepat Seluruh Indonesia	Jalan Krembangan Timur 43, Surabaya	-7.23622	112.73489	3	
+Es Campur Jl Purwodadi	Jalan Purwodadi Utara, Surabaya	-7.23795	112.72099	3	f
+Pacific Transindo	Jalan Tanjung Batu Kav 15X, Jalan Tanjung Batu Kav 15Y, Surabaya	-7.22090	112.72534	3	
+Distributor Cireng Salju	Jl. Ikan Trowani II No.7, Surabaya	-7.23197	112.72469	3	f
+Rumah Shasa	Jembatan Merah Plaza No.2 lantai 2 blok a, Surabaya	-7.23459	112.73840	3	
+SPBU Pertamina Pasti Pas	Jalan Jakarta 3, Surabaya	-7.22274	112.73658	3	g
+PT. Zenith Zone Logistics	Jl. Tanjung Batu No.22 blok a3, Surabaya	-7.22108	112.72573	3	
+Karya Simpati Adi Nusantara PT	Jalan Kalimas Baru 139, Surabaya	-7.22225	112.73602	3	
+Rajawali Cafe	Jalan Rajawali 371, Surabaya	-7.23419	112.73412	3	c
+Toko Mandiri Utama	Jalan Kalimas Baru 2, Surabaya	-7.22447	112.73587	3	
+Galaxi Raya	Jalan Tmn Jayengrono 2-4 Pus Grosir Jembatan Merah Plaza Lt , Surabaya	-7.23634	112.73761	3	
+Library Cafe Gramedia Expo	Jalan Basuki Rahmat, Surabaya	-7.22657	112.72507	3	c
+Dunny Donuts	Jembatan Merah Plasa, Jl. Taman Jayengrono Lt 1, Surabaya	-7.23512	112.73828	3	f
+Bina Usaha Jaya CV	Jalan Krembangan Baru I 32, Surabaya	-7.23954	112.72912	3	
+Melrose Place	Pusat Grosir, Jl. Jembatan Merah Jl. Garuda No.34 Blok A, Surabaya	-7.23510	112.73737	3	f
+Penyetan Bu Tin	Jl. Ikan Mujaer, Surabaya	-7.22683	112.73011	3	f
+Makam Islam Kalianak	Jalan Sedayu 85, Surabaya	-7.23777	112.72556	3	
+Shaiin Toyota	Jl. Indrapura No.47, Surabaya	-7.23565	112.73064	3	
+Virgo Salon	Jalan Cendrawasih 2, Surabaya	-7.23729	112.73470	3	
+Kost Orange Jinten 7	Jl. Jinten No.7, Surabaya	-7.23797	112.73242	3	
+Ekspedisi Surabaya	Jalan Gresik 52, Surabaya	-7.23282	112.72462	3	
+Vicasa Kitchen - Bolen Pisang Cokelat Keju	Jl. Dapuan Baru I No.58, RT.002/RW.05, Surabaya	-7.22825	112.73323	3	f
+D'Fiuw Advertising	Jl. Jembatan Merah Jl. Rajawali, Surabaya	-7.23636	112.73692	3	
+Trans Segara Wisesa PT	Jalan Ikan Mungsing V 2, Surabaya	-7.22804	112.72593	3	
+Bite me	Jalan Ikan Teri 10, Surabaya	-7.23004	112.72517	3	f
+Sarirasa Depot	Pusat Grosir Jembatan Merah St B/65-66, JL. Garuda, 60175, Surabaya	-7.23489	112.73749	3	f
+TK Dharma Wanita Wedoro	Jalan Merak 3, Surabaya	-7.23755	112.73495	3	
+Master One International Tailor	Jl. Karet No.44, RT.004/RW.08, Surabaya	-7.23959	112.73868	3	
+Happy Shoes	Pus Grosir Jembatan Merah GA/48, Surabaya	-7.23605	112.73786	3	
+Surabaya Barbershop	Jl. Gadukan Rukun No.29-37, Surabaya	-7.23338	112.72585	3	
+Kharisma Samudera Lintasindo - Ksl	Jl. Teluk Kumai Timur No.17, Surabaya	-7.22080	112.73358	3	
+TK Darussalam	Jl. Pesapen Bar. Gg. V No.10, RT.005/RW.02, Surabaya	-7.23052	112.73003	3	
+Bocah petualang Indonesia	Jalan Teluk Nibung Timur IV 43, Surabaya	-7.22016	112.73080	3	
+Sulindo PT	Jalan Indrapura Baru 351, Surabaya	-7.22442	112.73644	3	
+Atam's Tailor Textile	JEMBATAN MERAH PLAZA ( JMP ) 1 LANTAI 1 BLOK C NO 72 SURABAY	-7.23488	112.73795	3	
+Naufal Salon	Jl. Tambak Gringsing II No.54, Surabaya	-7.23009	112.73241	3	
+Sumbermas Transindo PT	Jalan Ikan Lumba-Lumba 50, Surabaya	-7.23009	112.72308	3	
+Kebalen Wetan	Jl. Kebalen Wetan VI No.mor 22, Surabaya	-7.22725	112.73499	3	
+Kesatuan Pelaut Indonesia	Jalan Perak Timur 244, Surabaya	-7.22064	112.73286	3	
+PratamaSoft	Lantai 2 Kost, Jl. Ikan Gurami Lebar No.9A, Surabaya	-7.22658	112.72958	3	
+TPQ Istiqomah	Jalan Ikan Dorang IV 8, Surabaya	-7.22774	112.72793	3	
+Gracia	Jl. Karet No.37, Surabaya	-7.23818	112.73904	3	
+Warung Inul	Jl. Kebalen Kulon III, Surabaya	-7.22674	112.73506	3	c
+Matahari Kuda Laut. PT	Jl. Jakarta No.54-DEF, Surabaya	-7.22216	112.73711	3	
+Banyuwangi Pabrik	JL Kangean 6, Surabaya	-7.23863	112.73447	3	
+Pantograph Pole	Jl. Rajawali No.103, Surabaya	-7.23357	112.72960	3	
+Depot Nasi Madura Bu Fera	Jl. Krembangan Baru Gg. VI No.23, Surabaya	-7.23880	112.72987	3	f
+Masjid Al-Muttaqien	Jalan Merpati III/24, Surabaya	-7.23803	112.73682	3	m
+Vesaven Angkringan Jogja	Jl. Rajawali No.64, Surabaya	-7.23401	112.73255	3	c
+Bosem	Jl. Demak No.401, RT.011/RW.3, Surabaya	-7.23515	112.72024	3	
+Artha Jaya I Toko	Jalan Gula Indah 14, Surabaya	-7.23936	112.73949	3	
+Klenteng Mbah Ratu Sam Poo Tay Djien	Jl. Demak No.380, Surabaya	-7.23365	112.72126	3	m
+Bumi Diptanirwana PT	Jalan Perak Timur 226, Surabaya	-7.22209	112.73304	3	
+Depo tanto 2 lorong 3	Jl. Tj. Tembaga No.11, Surabaya	-7.22184	112.72153	3	t
+R.M. Putri Minang	Surabaya	-7.23293	112.72347	3	f
+Harapan Maju. CV	Jalan Kali Sosok 17, Surabaya	-7.23240	112.73640	3	
+Excellent	Jalan Boulevard Kelapa Gading Mal Kelapa Gading 184, Surabaya	-7.23782	112.73625	3	
+Welco Indonesia	Jalan Krembangan Barat 1, Surabaya	-7.23911	112.73386	3	f
+Warung Kopi Ayik	Jl. Laksda M Nasir No.10, RT.003/RW.11, Surabaya	-7.22124	112.73126	3	c
+Travel Umroh & Haji Daisha	Jl. Ikan Dorang Baru No.76, Surabaya	-7.22677	112.72863	3	
+Jiwasraya	Jalan Sikatan 1, Surabaya	-7.23886	112.73531	3	
+Sinar Intan Jaya PT	Jalan Perak, Surabaya	-7.22762	112.73087	3	
+Risquna Wedding Planer	Jalan Bromo 5 Batu-Malang, Surabaya	-7.22082	112.72707	3	
+MC Event Surabaya	Jalan Ikan Mungsing VI 6, Surabaya	-7.22637	112.72507	3	
+Sekolah Dasar Rajawali	Jalan Rajawali 49-51, Surabaya	-7.23537	112.73499	3	
+Jualan apa aja yang penting jujur	Jalan Pasar 24, Surabaya	-7.22864	112.73525	3	
+Premiere Shopping Mart	Jalan Tuban Raya 42, Surabaya	-7.23908	112.72353	3	
+Permata Hoki Expedisi	Jalan Gatotan 23, Surabaya	-7.23922	112.73314	3	
+Amin Bank	Jalan Songoyudan Surabaya, Indonesia	-7.23224	112.73992	3	a
+Agrindo Jaya PT	JL. Tuban II, No. 5, Jepara, Bubutan, 60171, Surabaya	-7.23827	112.72250	3	
+Banyam Percetakan	Jalan Kalimas Udik III/24, Surabaya	-7.23127	112.73984	3	
+Layya E-Store	Jalan Sampoerna 50, Surabaya	-7.23074	112.73228	3	
+SDN Perak Barat VI	Jl. Ikan Lumba-Lumba No.29, Surabaya	-7.22960	112.72356	3	
+Europack PT	Jalan Karet 76-78, Surabaya	-7.23823	112.73893	3	
+Koperasi Pelindo III	Jalan Perak Barat 19, Surabaya	-7.22023	112.73205	3	
+Kantor Konsultan Leo Tomasoa	Jalan Pesapen Lor 83, Surabaya	-7.23143	112.73180	3	
+Warunge Jenk Sri	Jl. Ikan Trowani No.8, Surabaya	-7.23131	112.72456	3	f
+Ekspedisi Kargo PT Indo Dharma Transport Logistics	Jl. Cendrawasih No.18, Surabaya	-7.23792	112.73632	3	
+Kedai Kopi Benteng Jepara	Jl. Jepara No.20 A, Surabaya	-7.23996	112.72502	3	c
+kitchen_kichi	Jalan Kalimas Baru 71, Surabaya	-7.22094	112.73752	3	f
+Budi Mandiri Ekspedisi	Jl. Krembangan Buyut No.9, Surabaya	-7.23885	112.73161	3	
+P.T Noor Semangat	Jl. Panggung No.40, Surabaya	-7.23525	112.73931	3	
+Kama Jaya	Jalan Indrapura 1, Surabaya	-7.23557	112.73102	3	
+Star Party	Jl. Karet No.63, Surabaya	-7.23815	112.73850	3	
+Warung Bu Ana	Jalan Sedayu, Surabaya	-7.23519	112.72255	3	f
+Sarina PT	Jalan Perak Timur 480, Surabaya	-7.22209	112.73289	3	
+Setia Hati UD	Jembatan Merah Plaza, Jalan Taman Jayengrono 2, Surabaya	-7.23634	112.73777	3	
+Robakus Pahlawan	Jl. Benteng, Surabaya	-7.22484	112.73932	3	f
+Farsal's Kitchen	Jl Kebalen Wetan III no 4, Surabaya	-7.22765	112.73559	3	f
+Sablon kresek	Jl. Indrapura No.239, RT.005/RW.10, Surabaya	-7.22528	112.73472	3	
+Basuma PT	Jalan Tuban Raya 4, Surabaya	-7.23786	112.72348	3	
+Batik Kusuma	Jl. Garuda, Surabaya	-7.23429	112.73821	3	
+Toko Bu Iva	Surabaya	-7.22756	112.73495	3	
+Delapan Sarana Niaga PT	Jalan Ikan Mungsing VII / 92, Surabaya	-7.22865	112.72411	3	
+Sop Buntut Jembatan Merah	Jalan Karet, Surabaya	-7.23763	112.73647	3	f
+DekorinteriorMurah	Jalan Tuban I 72, Surabaya	-7.23848	112.72308	3	
+Wahana Remaja Indonesia	Jalan Perak Timur 92, Surabaya	-7.22131	112.73280	3	
+Rajawali Restoran	Jalan Rajawali 68, Surabaya	-7.23458	112.73287	3	f
+Tahu Campur dan Tahu Telor Senno Jaya	Jalan Kupang Jaya, Surabaya	-7.22784	112.73513	3	f
+Samudera Bintang Gemilang	Jalan Pesapen Kali 31 RT. 004 RW. 014, Surabaya	-7.23271	112.73222	3	
+PT Bintang Rejeki Graha	Jl. Tanjung Batu No.1, Surabaya	-7.22679	112.72269	3	
+Pinggir Jalan raya Pemasaran Pekalongan Tambak Gresik Jawa Timur	gresik, Surabaya	-7.23516	112.72655	3	
+Muda Bervespa	Jalan Rajawali 102, Surabaya	-7.23550	112.73528	3	
+Indrapura Perus	Jl. Indrapura No.245, Surabaya	-7.23833	112.73121	3	
+Samsat Corner Giant Rajawali	Jalan Rajawali, Surabaya	-7.23525	112.73186	3	
+Eksis	Jl. Kawung No.4, Surabaya	-7.23524	112.73034	3	
+Bandar Bahari Permai PT Pelayaran Nasional	Jalan Kalimas Timur 222, Surabaya	-7.22816	112.73865	3	
+Jengkol Pete BGD	Jl. Ikan Mungsing VII No.24, Surabaya	-7.22728	112.72546	3	
+Pondok Inabah	Jalan Benteng 5, Surabaya	-7.22446	112.73922	3	
+Jaya Alam Laksana PT	Jalan Alun Alun Priok 19, Surabaya	-7.22266	112.73132	3	
+Wasaka Sudarma Putera	JL. Tanjung Priok No.11 Block M, Surabaya	-7.22492	112.72492	3	
+bengkel LAS	Bintaro Jaya. Pondok Aren Tanggerang, Surabaya	-7.23238	112.72196	3	
+Surya Mahakam. PT	Jl. Kalimas Timur No.140 001, RT.001/RW.06, Surabaya	-7.22982	112.73854	3	
+Eka Ormed Indonesia PT	Jalan Indrapura 43, Surabaya	-7.23669	112.73048	3	
+Ajenrem 084 Dam V BRW	Jl. Krembangan Barat No.65, Surabaya	-7.23756	112.73399	3	
+Praktek Dokter Gigi Bernarto Moetalib	JL.Tanjung Sadari, No. 61, Perak Utara, Pabean Cantikan, Surabaya	-7.22356	112.72890	3	h
+𝐂𝐜𝐚𝐤𝐞𝐬𝐮𝐫𝐚𝐛𝐚𝐲𝐚	Jalan Krembangan Jaya Utara Gang V 58, Surabaya	-7.23832	112.72874	3	
+Surabaya	Jl. Tj. Pandan No.2, Surabaya	-7.22183	112.72818	3	
+Hareem Hijab | Surabaya	Thamrin City lt.dasar blok D6 no.1, Surabaya	-7.22556	112.72176	3	f
+Pengacara Andre Asyhari	Jalan Pesapen Balokan 1 15B, Surabaya	-7.23138	112.72980	3	
+farhiyatrans	Jalan Kalimas Barat 17, Surabaya	-7.23026	112.73787	3	

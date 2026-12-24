@@ -1,0 +1,6 @@
+Jnita Cell	Jl. Jendral Sudirman No.155, Blora	-6.97100	111.43085	9	
+Jnita Cell ds Balong	nglawiyan2, rt2rw4, Blora	-6.96235	111.44833	8	
+JNI Mitrajaya	Jalan Greges Jaya 2 8, Surabaya	-7.22826	112.68157	7	f
+Jnimitrajaya	Jalan Greges Jaya II A/23, Surabaya	-7.22671	112.68266	6	f
+Jni_Jamur_Jamkid	Jalan Gembong-Pati 4	-6.80764	110.98535	5	f
+Jni_Jamur_Jamkid	Desa jambean kidul rt 07 rw 04 Gg melati, margorejo, Pati	-6.80769	110.97472	5	f

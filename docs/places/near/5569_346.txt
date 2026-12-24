@@ -1,0 +1,5 @@
+SDN 1 Gempolrejo	Unnamed Road, Blora	-6.92666	111.39938	8	
+VANIA CELL	DESA SEMNAGGI RT OO1 RW OO2, Blora	-6.93774	111.39037	5	
+Masjid Baiturrohman	JL Sambongrejo, Tunjungan, Blora	-6.93632	111.38575	5	m
+Sma N 1 Tunjungan	Blora	-6.93774	111.39037	5	
+warkop iteng	Blora	-6.93797	111.38306	4	c

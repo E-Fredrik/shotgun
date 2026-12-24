@@ -1,0 +1,805 @@
+HARRIS Hotel & Conventions Malang	Ahmad Yani Utara, Jl. Riverside Blk. C No.1, Malang Kota	-7.92591	112.64469	9	
+Mega Baja Malang	Jl. Jend. Ahmad Yani Utara, Balearjosari, Kec. Blimbing, Kot	-7.92337	112.65260	9	
+Prima Mobil	Jl. Ahmad Yani No.188, Malang Kota	-7.93385	112.64645	9	
+Aquazone Aquarium	Jalan Bale Arjosari 39, Malang	-7.93745	112.64478	9	
+AHASS Surya Bangkit Motor	Jalan Ahmad Yani 21, Malang	-7.92928	112.64870	9	
+Bayek Sticker Malang	Jl. Ahmad Yani No.104, Malang Kota	-7.93803	112.64406	9	
+GPIB Getsemani Malang	Pondok Blimbing Indah N 1/1-2, Malang Kota	-7.93977	112.65386	9	m
+Plaza Araya	Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93662	112.65051	9	s
+Automax Variasi	Jl. Ahmad Yani No.190, Malang Kota	-7.93342	112.64674	9	
+Burger King Plaza Araya	Plaza Araya, Jalan Blimbing Indah Megah 2, Malang	-7.93621	112.65021	9	f
+ZeeRAF Laundry	Perum Orange, Jl. Cakalang, RT.06/RW.08, Malang Kota	-7.92790	112.64046	9	
+Hawai Waterpark Malang	Jl. Graha Kencana Utara V, Malang Kota	-7.92337	112.65755	9	
+Rental Mobil Malang Choirul	Jl. St. Blimbing No.65, Malang Kota	-7.93960	112.64517	9	
+LPK Anugerah Usaha Jaya	Jl. Tlk. Pelabuhan Ratu No.69, Malang Kota	-7.92858	112.65434	9	
+Hotel Nugraha Malang	Jalan R Panji Suroso 16, Malang	-7.93584	112.64951	9	
+Cv. Fiberindo_divan Art Fiberglass	Jl. Satria Bar. No.446D, Malang Kota	-7.92225	112.64788	9	
+Persada Hospital	Jl. Raden Panji Suroso No.4, Malang Kota	-7.93488	112.65021	9	h
+Puskesmas Polowijen	Jalan Simpang Panji Suroso 9, Malang	-7.93222	112.65025	9	
+Bengkel Riverside	Jalan Ahmad Yani 1C, Malang	-7.92588	112.64775	9	
+Kantor Kemenag Kota Malang	Jalan Simpang Panji Suroso 2, Malang	-7.93272	112.65051	9	
+Elementary School Purwodadi 4	Jl. Ikan Piranha Blk. K No.66, Malang Kota	-7.93449	112.64304	9	
+POS PAUD Cempaka Tunjungsekar	Jalan Ikan Hiu 18, Malang	-7.93518	112.64169	9	
+Aquazone Aquarium	Jalan Bale Arjosari 39, Malang	-7.93037	112.64854	9	
+GKB Eklesia Malang	Jl. Ahmad Yani No.128, Malang Kota	-7.93716	112.64456	9	m
+Ngaso Is Break	Jalan Gg. Makam No.1, Malang Kota	-7.92908	112.64351	9	c
+Galaxy Motor	Jl. Ahmad Yani No.172, Malang Kota	-7.93447	112.64610	9	
+Polsekta Blimbing	Jl. Raden Intan No.5, Malang Kota	-7.92992	112.65055	9	
+PT. Arion Indonesia	Jl. Lodan No.129, Malang Kota	-7.93349	112.64049	9	
+Torilla Sport	Jl. Kemirahan II No.3, Malang Kota	-7.93802	112.64344	9	
+Museum Ganesya	Jl. Graha Kencana Raya Jl. Raya Karanglo, Malang Kota	-7.92316	112.65703	9	
+Macaroni Mangade	Jl. Simpang Borobudur Utara Gg. 4 No.26, Malang	-7.93750	112.64050	9	f
+Kampung Budaya Polowijen	Jalan Cakalang 2, Malang	-7.92914	112.64352	9	
+Pengadilan negeri	Jl. Polowijen 1, Malang Kota	-7.92929	112.64774	9	
+Cv Mitra jaya teknik jual mesin	Jalan Satria Barat 476, Malang	-7.92197	112.64529	9	
+Pengadilan Negeri Malang	Jalan Jenderal Ahmad Yani Utara 202, Malang	-7.92995	112.64924	9	
+Alfamart	Jl. Ahmad Yani No 14, 418306 No.Kel, Malang Kota	-7.93426	112.64594	9	s
+Hotel Tirto	Jl. Simpang Panji Suroso No.Kavling 133, Malang Kota	-7.93282	112.65144	9	
+Teras Dapur	Riverside D-346, Malang Kota	-7.92334	112.64502	9	f
+Araya XXI	Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2 L, Malang Kota	-7.93675	112.65069	9	
+Astra Daihatsu Malang	Jalan Ahmad Yani 175, Malang	-7.93199	112.64709	9	
+Hotel Grand Cakra	Jl. Green Boulevard No.2, Malang Kota	-7.93589	112.65134	9	
+Telasih Makmur	JL. PONDOK BLIMBING INDAH A5 No. 10 POLOWIJEN, Malang Kota	-7.93432	112.65410	9	
+Malang Smart Arena	Jalan Perusahaan Raya 55, Malang	-7.92234	112.65636	9	
+Starbuck Coffee Plaza Araya	plaza araya malang	-7.93652	112.65097	9	c
+Napoli King Pangsit Mie & Bakso	Jalan Cakalang No.100, Polowijen, Kecamatan Blimbing, Kota Malang	-7.92973	112.64598	9	f
+Rumah Catering	Jl Polowijen II No.421e, Polowijen, Kecamatan Blimbing, Kota Malang	-7.92703	112.64423	9	f
+Lurah Basman - Warung kopi & Spesialis Tembakau Tambeng Super	Jl. Polowijen II, No. 400, Polowijen, Kec.Blimbing, Kota Malang	-7.92641	112.64252	9	
+Griya Cake & Bakery	Jl. Polowijen II No. 380, Polowijen, Kec. Blimbing, Kota Malang	-7.92659	112.64331	9	f
+SMK Negeri 12 Malang	Jalan Pahlawan, Balearjosari, Kecamatan Blimbing, Kota Malang	-7.92494	112.65886	9	
+Bina Bangsa School	Jl. Jendral A. Yani Utara, Malang Kota	-7.92602	112.64909	9	
+Terminal Arjosari Malang	Jl. Raden Intan No. 1, Arjosari, Kec. Blimbing, Kota Malang	-7.92969	112.64986	9	
+Stasiun Blimbing (Jawa Timur)	Blimbing, Malang	-7.93990	112.64478	9	
+Kantor Imigrasi Kelas I TPI Malang	Jl. Raden Panji Suroso No.4, Malang Kota	-7.93140	112.64990	9	
+Kanwil DJBC Jawa Timur II	Jalan Raden Intan 3, Malang	-7.92939	112.65057	9	
+Balai Diklat Keuangan Malang	Jalan Ahmad Yani 196, Malang	-7.92928	112.64973	9	
+Excelso	Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93619	112.65041	9	c
+Wawan Mobil Malang	Jl. Pondok blimbing indah blok d5 no 40 blimbing, Malang Kota	-7.93595	112.65778	9	
+CV. KMBkaryamandiribersama	Jl. Satria Bar. No.344, RT.06/RW.02, Malang Kota	-7.92089	112.64288	9	
+RedDoorz Plus at Riverside Malang	Jl. Jendral Ahmad Yani Utara, Riverside Blok F9 No 5-6, Malang Kota	-7.92129	112.64327	9	
+R-Wheels and Modification	Jl. Kemirahan No.12, Malang Kota	-7.93704	112.64171	9	
+Halaman - Penerbit Gandum Mas	Jalan Raya Karanglo 100, Malang	-7.92024	112.65253	9	
+Rumah Cantik Cempaka Araya	Jl. Blimbing Indah Megah J7 No.4, Malang Kota	-7.93755	112.65364	9	
+Bank Syariah Mitra Harmoni	Jalan Jenderal Ahmad Yani 20G, Malang	-7.93616	112.64532	9	
+Kantor Kecamatan Blimbing	Jl. Raden Intan No.14, Malang Kota	-7.93043	112.65190	9	
+Assemblies of God Church Shalom	Jl. Ahmad Yani No.196B, Malang Kota	-7.93193	112.64756	9	m
+BDK Malang Official	Jalan Ahmad Yani 196, Malang	-7.92894	112.64944	9	
+Handoko Motor	Jl. Simpang Panji Suroso No.139, Malang Kota	-7.93311	112.65234	9	
+21 Cineplex	Jalan Blimbing Indah Megah 2, Malang	-7.93655	112.65054	9	
+RG Studio and Cafe	Jl. Graha Kencana Raya No.43, Malang Kota	-7.92247	112.65504	9	
+Dinas Koperasi dan Usaha Mikro Kota Malang	Jalan R Panji Suroso 18, Malang	-7.93613	112.64946	9	
+Brohym advertising	Jl. Tlk. Pelabuhan Ratu No.33, Malang Kota	-7.92753	112.65247	9	
+Optik B. Riski Malang	Jl. Ahmad Yani, Malang Kota	-7.93525	112.64565	9	
+Bidan Nyonya Soemidyah Ipung	Jl. Plaosan Barat No.26, Malang Kota	-7.93667	112.64671	9	h
+SD Muhammadiyah 8 KH Mas Mansur	Jl. Sumpil 1 No.53B, Malang Kota	-7.93364	112.64344	9	
+Madrid Coffee Shop	Jl. Jend. Ahmad Yani Utara No.176, Purwodadi, Kec. Blimbing, Kota Malang	-7.93215	112.64736	9	c
+Kedai Tjakalang	Jl. Cakalang, Malang Kota	-7.92798	112.64050	9	c
+Perum The Village Greenland	Jl. Pahlawan No.387, Malang Kota	-7.92775	112.65869	9	
+Sentral Bangunan	Jl. Raya Karanglo No.131, Malang Kabupaten	-7.92087	112.65305	9	
+Masjid Nur Muchammad	Jalan Pahlawan, Malang Kota	-7.92585	112.65505	9	m
+Sekolah Tinggi Ilmu Ekonomi Indocakti	Jl. Raden Panji Suroso No.91 A, Malang Kota	-7.93752	112.64890	9	
+Jardin Smart Residence	Jl. Simpang Borobudur Utara Gg. 4 No.50, Malang	-7.93741	112.64040	9	
+House of Wok	Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2 L, Malang Kota	-7.93676	112.65056	9	f
+Pasar Surya Arjosari Malang	Jl. Tlk. Pelabuhan Ratu,Pasar Surya - Arjosari, \nkec. blimb, Malang	-7.92907	112.65574	9	
+Rehab Hati Malang - Hidup Sehat	Jalan Sumpil I 46, Malang	-7.93340	112.64398	9	h
+Mukenah Malang Grosir	Jl. Tlk. Pelabuhan Ratu No.40, Malang Kota	-7.92799	112.65341	9	
+7 Ban Blimbing	Jl. Sembilang No.15 C, Malang Kota	-7.92920	112.64738	9	
+payaman secangkir kopi	Jl. Payaman No.60, Malang Kota	-7.92253	112.65144	9	c
+Kedai AnDara	Jl. Ikan Piranha, Malang Kota	-7.93618	112.64258	9	c
+Gimstransmalang	Jl. Pulosari 5 No.6, Malang Kota	-7.93520	112.64668	9	
+Horison Ultima Malang	Jalan Green Boulevard 2, Malang	-7.93583	112.65138	9	
+ALFA OMEGA Autocar	Greenwood Golf Araya, Malang	-7.93745	112.64442	9	
+Kue Qu Cake and Bakery	Jl. Borobudur x No.19, Malang	-7.93961	112.64046	9	f
+The Araya	Araya XXI, Jalan Blimbing Indah Megah 2, Malang	-7.93642	112.65153	9	
+Satria Online Printing	Jl. Simpang Satria No.1, Malang Kota	-7.92267	112.65012	9	
+De Museum Cafe	Ruko Malang Trade Center Jalan Panji Suroso Kav. 10 No. 12A , Malang Kota	-7.93362	112.64985	9	
+Novon Family Hotel	Jl. Raden Intan No.46, Malang Kota	-7.93083	112.65244	9	
+Kanwil Bri Malang	De Panorama Square A6-A8, Malang	-7.93519	112.64522	9	a
+Tanaman Ajja	Jl. Polowijen II, Gg. Masjid Darul Istiqomah No. 468B, Polow, Kota Malang	-7.92730	112.64819	9	
+Village Office Balearjosari	Jl. Raya Balearjosari No.9, Malang Kota	-7.92382	112.65145	9	
+Marlous Martabak & Coffee	Plaza Araya Lobby, Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93650	112.65007	9	c
+Nona Java	Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93650	112.65005	9	f
+Parco Laut PT	Jalan Teluk Pelabuhan Ratu 43, Malang Kota	-7.93045	112.65794	9	
+Islamic Primary School Plus Al-Azhar	Jl. Pulosari 1 No.30, Malang Kota	-7.93611	112.64757	9	
+Triple8 car wash&cafe	Jalan Simpang Panji Suroso, Malang	-7.93447	112.65449	9	c
+Produsen Shuttlecock Malang	Jl. Tlk. Pelabuhan Ratu No.67, Malang Kota	-7.92853	112.65429	9	
+ZeniS Advertising	Jl. Kemirahan II No.2, Malang Kota	-7.93788	112.64349	9	
+MINU Polowijen	Jl. Polowijen II, Malang Kota	-7.92724	112.64482	9	
+PT Nale System Integrator	Jalan R Panji Suroso 6, Malang	-7.93857	112.64986	9	
+The Kharisma Advertising	Jalan Cakalang 219, Malang Kota	-7.92945	112.64207	9	
+Golf Garden Taman Indie	Araya XXI, Jalan Blimbing Indah Megah 2, Malang	-7.93588	112.65008	9	
+Afen Hardiyanto	Jalan Blimbing Indah Megah 2, Malang Kota	-7.93646	112.65019	9	
+Mahboen Coffee	Jl. Simpang Panji Suroso No.136, Malang Kota	-7.93290	112.65179	9	c
+Kejaksaan Negeri Kota Malang	Jl. Simpang Panji Suroso No.5, Malang Kota	-7.93237	112.65105	9	
+Ming Motor	Jl. Ahmad Yani No.91, Malang Kota	-7.93796	112.64390	9	
+Mozen Wedding Gallery	Jl. Polowijen II No.304 A, Malang Kota	-7.92771	112.64737	9	
+Indomaret	Jl. Raden Intan, Malang Kota	-7.93310	112.65755	9	s
+M2 Furniture	jln. Sidomulyo Jaya no.3 RT 4 RW 10 Blimbing, Malang	-7.93846	112.64574	9	
+Soto Lamongan and Tahu Campur	Jl. Ahmad Yani No.120, Malang Kota	-7.93751	112.64435	9	f
+Masjid Abdul Rohman	Jalan Simpang Panji Suroso, Malang	-7.93638	112.64738	9	m
+TK Muslimat NU 14	Jl. Polowijen 1 No.964, Malang Kota	-7.92855	112.64724	9	
+Netto Laundry Cakalang	Jl. Cakalang V, Malang Kota	-7.93072	112.64427	9	
+Sunrise Indonesia Tour & Travel	Jalan Simpang Ikan Nila II 1, Malang	-7.93026	112.64014	9	
+DTMK	Jl. Sumpil 1 No.54, Malang Kota	-7.93319	112.64367	9	
+Ard wheels and bodywork	Jalan Pahlawan 346, Malang Kota	-7.92655	112.65611	9	
+savana garden	Jl. Lodan No.129, Malang Kota	-7.93354	112.64051	9	
+Bakesbangpol Kota Malang	Jl. Ahmad Yani No.98, Malang Kota	-7.93877	112.64384	9	
+CV Arfa Tehnikindo	Jl. Tlk. Etna III No.15, Malang Kota	-7.93117	112.65470	9	
+MalangMbois Office	Jl. Raden Panji Suroso Utara, Blk. I No.6, Malang Kota	-7.93915	112.65016	9	
+PT Dinamika Daya Segara	Jl. Raya Karanglo, Malang Kota	-7.92019	112.65327	9	
+Adi Putro Bus Builder	Jalan Bale Arjosari 35, Malang	-7.92167	112.65173	9	
+Tiban Jaya Rattan	Jl. Pahlawan No.249A, Malang Kota	-7.92440	112.65340	9	
+PT. Megah Utama Kriya Nugraha	Jl. Cakalang No.5A, Malang Kota	-7.93033	112.64694	9	
+Ikan Hias Genthonk's	Jl. Pahlawan No.296, Malang Kota	-7.92552	112.65498	9	
+Ajib Mobil	Jalan Ahmad Yani Utara 36D, Malang	-7.92375	112.65205	9	
+CINTA ANANDA (Centra Pendidikan Anak Berkebutuhan Khusus)	Pondok, Jl. Blimbing Indah Utara IV No.A5/14, Malang Kota	-7.93437	112.65311	9	
+Prima Cell	Jl. Cakalang, Malang Kota	-7.92954	112.64243	9	
+Pratama Dirtbike	Jl. Sumpil 1 No.60, Malang Kota	-7.93319	112.64359	9	
+Mama laundry	Jalan Satria 139, Malang	-7.92259	112.65018	9	
+Dunkin' Donuts	Komp. Araya Bussines Center, Jl. Blimbing Indah Megah No.2 L, Malang Kota	-7.93640	112.65051	9	f
+Abeecustom	Jl. Sumpil 1 No.18, Malang Kota	-7.93407	112.64502	9	
+TK-Daycare An-Nuur Rumah Cahaya	Jalan Perum Jl. Taman Raden Intan No.705, Malang Kota	-7.93510	112.65649	9	
+Muse Health Club	Jalan R Panji Suroso 7, Malang	-7.93857	112.64986	9	
+Jawara Laptop	Jl. Sembilang I No.50, Malang Kota	-7.92889	112.64798	9	
+PM Hairstudio & Makeup	Jalan Teluk Pelabuhan Ratu 75, Malang	-7.92865	112.65449	9	
+PT. Majoin Coness Indonesia	Jl. Teluk Cendrawasih No.1 65126, Malang Kota	-7.92784	112.64978	9	
+Balai Bantuan Hukum Malang	Jalan Sumpil 1, 35, Malang	-7.93366	112.64400	9	
+Indomaret Purwodadi	Jl. Ahmad Yani, Malang Kota	-7.93448	112.64581	9	s
+The Grand Kost	Jl. Simpang Borobudur Utara 4 No.50, Malang	-7.93725	112.64012	8	
+Platinum Arena Badminton	Jl. Raya Blimbing Indah Blok A - 7, Malang Kota	-7.93427	112.65178	8	
+Fortuna Laundry	FORTUNA LAUNDRY, Jl. Teluk Cendrawasih Gg. Kelurahan No.107,, Malang Kota	-7.92974	112.65405	8	
+SMK Negeri 12 Malang	Jalan Pahlawan Balearjosari, Malang Kota	-7.93514	112.64537	8	
+Adzkia Advertising	Jl. Tlk. Pelabuhan Ratu, RT.5/RW.2, Malang Kota	-7.92977	112.65636	8	
+Biger Store	Jalan Ikan Piranha atas 02G, Malang Kota	-7.93390	112.64285	8	s
+Masjid Darul Istiqomah	Jl. Polowijen 2 No, 69A, RT.04/RW.04, Malang Kota	-7.92692	112.64777	8	m
+Grosir Parfum	Jl. Pahlawan IV, Malang Kota	-7.92568	112.65427	8	
+Bali Pasadena Furniture	Jl. Jend. Ahmad Yani Utara, Malang Kota	-7.92343	112.65160	8	
+Krucil Betta Farm	Jl. Tlk. Etna II No.6b, RT.1/RW.2, Malang Kota	-7.93036	112.65385	8	
+Mandiri Micro Business Unit Malang Ahmad Yani	Jalan Jenderal Ahmad Yani 50, Malang Kota	-7.93874	112.64395	8	a
+Part ac mobil malang	Jalan Teluk Pelabuhan Ratu 102, Malang	-7.92939	112.65556	8	
+Masjid Al-Hikmah	Malang Kota	-7.92441	112.64444	8	m
+Arjosari Terminal	Jalan Teluk Mandar, Malang	-7.93424	112.65871	8	
+The Alana Hotel Malang	Jalan Ahmad Yani 10C, Malang Kota	-7.93036	112.64854	8	
+Rujak Pujasera Nusantara	Jl. Blimbing Indah Megah No.E1 4, Malang Kota	-7.93747	112.65835	8	f
+Klinik Kendedes	Jl. Ahmad Yani No.14, Malang Kota	-7.93023	112.64848	8	h
+Jasa Outbound Malang	Jl. Ikan Piranha Atas No.147, Malang Kota	-7.93291	112.64006	8	
+Grosir Fashion Murah	Jl. Sumpil 1 No.33A, Malang Kota	-7.93379	112.64436	8	
+BCA KCP Blimbing	Jl. Ahmad Yani No.183, Malang Kota	-7.93836	112.64362	8	a
+Nasatech Malang	Jl. Blimbing Indah Megah No.J2 24, Malang Kota	-7.93681	112.65130	8	
+Masjid Al-Ishlah Polowijen	Jalan Sembilang 19, Malang	-7.92903	112.64701	8	m
+New Hongkong Restaurant II	Jalan Simpang Panji Suroso 89, Malang	-7.93520	112.64937	8	f
+Pempek Cahaya Lemak Nian	Jl Pulosari 1P no 38, Malang Kota	-7.93527	112.64808	8	f
+Teras Kopi Araya	Araya J7-9, Malang Kota	-7.93836	112.65436	8	c
+Chrysant Premiere Residence	Riverside, F9 no, 5 Jl. Jend. Ahmad Yani Utara No.6, Malang Kota	-7.92135	112.64334	8	
+Igd Rs Bokor Turen	Jl. Ahmad Yani No.91, Malang Kota	-7.93795	112.64388	8	
+Kalindra malang	Jalan Bale Arjosari 14, Malang Kota	-7.92369	112.65181	8	
+Akira Refleksi	Ruko Puri Niaga A10 Araya (Samping Indomaret Araya), Malang	-7.92665	112.65031	8	
+Piranha Vape	Jalan Ikan Piranha 40, Malang Kota	-7.93549	112.64342	8	f
+Masjid Al-Muhajirin	Jalan Pondok Blimbing Indah Blok F, Malang Kota	-7.93861	112.65833	8	m
+Laptop-Workshop.com	Jalan Polowijen II 2/432A, Malang	-7.92673	112.64349	8	
+Malaya Baby	Jl. Cakalang Jl. Cakalang Kav. Auri No.20, Malang Kota	-7.93042	112.64330	8	
+TK Al Azhar	Jalan Pulosari I/30,Bandulan,Sukun, Malang	-7.93518	112.64725	8	
+Masjid Al-Ishlah Polowijen	Jalan Sembilang 19, Malang	-7.93139	112.64225	8	m
+Selma Araya Malang	Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93645	112.65007	8	
+Bengkel Las Pagar dan Kanopi Bunga Besi , Malang	Jl. Satria Bar., RT.7 Rw2, Malang Kota	-7.92036	112.64201	8	
+Rien's Salon	Jl. Polowijen 1 No.54, RT.03/RW.01, Malang Kota	-7.92934	112.64794	8	
+Terbul Alit Mbok Dhe	Jalan Polowijen, Malang	-7.92945	112.64649	8	f
+Klinik Muhammadiyah Blimbing Malang	Jl. Ahmad Yani No.165, Malang Kota	-7.93282	112.64674	8	h
+mafia lawas Store and vendor	Jl. Setia No.19, Malang Kota	-7.92362	112.65023	8	
+Asrama Kendedes	Jalan Ahmad Yani Utara 23, Malang	-7.93046	112.64867	8	
+Naufal Regency	Naufal Regency, Malang Kabupaten	-7.93981	112.65126	8	
+Soakikukaos	Jl. Ikan Piranha No.41D, Malang Kota	-7.93573	112.64281	8	
+Sushi Tei - The Courtyard Araya	Jl. Green Boulevard No.1, Malang Kota	-7.93547	112.65066	8	f
+Golek Kopi	Jl. Cakalang No.218, Malang Kota	-7.92854	112.64137	8	c
+parfumlaundrymalang	Jalan Sembilang 98, Malang	-7.93040	112.64400	8	
+TERAS second80 thrift	teluk cendrawasih 1 rt7 RW 1, Malang	-7.92783	112.64989	8	
+SMP Kartika IV-8 Malang	Jl. Ahmad Yani No.95, Malang Kota	-7.93733	112.64390	8	
+Sumber Mas Motor	Jl. Ahmad Yani No.169, Malang Kota	-7.93245	112.64692	8	
+DHM daily hijab AGEN WAHANA JNT ARJOSARI Yainiaja olshop	Jl. Tlk. Cendrawasih II No.13, Malang Kota	-7.92833	112.65300	8	
+Break One Coffee and Eatery	Jl. Cakalang No.219B, Malang Kota	-7.92934	112.64209	8	f
+Pegadaian Blimbing	Jalan Borobudur 10, Malang	-7.93865	112.64315	8	
+Alfamidi A Yani Malang	Jl. Ahmad Yani No.109, Malang Kota	-7.93807	112.64378	8	s
+Chonk New Garage	Jalan Ikan Hiu IV, Malang	-7.93640	112.64014	8	
+Baskin Robbins	Jalan Belimbing Indah Megah 2, Malang Kota	-7.93502	112.65063	8	f
+Kedai Mak Cot	Jl. Cakalang, Malang Kota	-7.92775	112.64030	8	f
+Orien Chinese Food & Wedding Catering Malang	Perum Orange, Jl. Cakalang No.02, Malang Kota	-7.92805	112.64045	8	f
+Kedai Regalia	Jl. Ahmad Yani No.126, Malang Kota	-7.93730	112.64448	8	c
+Halim Motor	Jl. Ahmad Yani No.129, Malang Kota	-7.93477	112.64565	8	
+SMK Ardjuna 2	Jl. Tlk. Pelabuhan Ratu No.41, RT.001 RW003, Malang Kota	-7.93013	112.65758	8	
+Toko Sayur Langganan	Mustika Piranha Residence C-12, Jl. Ikan Piranha Atas No.148, Malang Kota	-7.93162	112.64057	8	f
+RA Muslimat NU 17	Jl. Tlk. Pelabuhan Ratu No.115B 115, Malang Kota	-7.92879	112.65600	8	
+ATM PT Bank Central Asia Tbk	Jalan Raden Intan Blok LM, Arjosari, Blimbing, Arjosari, Malang Kota	-7.92946	112.64997	8	a
+Alhamdulillah Komputer	Jl. Polowijen II No.323, Malang Kota	-7.92768	112.64652	8	
+Sekolah Dasar Unggulan Al-Ya'lu	Jalan Teluk Mandar 55, Malang Kota	-7.93293	112.65999	8	
+Soto Madura	Jalan Raden Intan, Terminal Arjosari Kios No.11, Malang Kota	-7.93367	112.65946	8	f
+Violette's Massage & Spa	JL. TELUK ETNA KAV.X 164 C, Malang Kota	-7.93266	112.65379	8	
+Klinik Mutiara Sehat PTP	Komp. PTP Perkebunan 23 Jl. Raya Karanglo No.27, Malang Kabupaten	-7.92074	112.65508	8	
+alifah boutiqe	Jl. Cakalang No.29, RT.6 RW8, Malang Kota	-7.92783	112.64001	8	
+PT. Artisanjaya Internusa Makmur	Jl. Raden Intan No.105, Malang Kota	-7.93063	112.65152	8	
+Wignyo Tissue	Jl.Sumpil 1 27, belakang nya No.27, Malang Kota	-7.93393	112.64465	8	
+Bekam Malang	Jl. Sumpil 1 No.53, Malang Kota	-7.93331	112.64374	8	
+Latar Ijo	Jl. Tlk. Pelabuhan Ratu 2 No.29d, Malang Kota	-7.92690	112.65236	8	f
+Garasi seketpitu	Block I 46, Malang	-7.93724	112.65286	8	
+Jembatan Layang Arjosari	Jalan Jenderal Ahmad Yani - Jalan Bale Arjosari, Malang Kota	-7.92956	112.64878	8	
+Indomart Karang Loh	Jalan Perusahaan 29, Malang Kota	-7.93943	112.64381	8	s
+PT. Seulawah Inong	Jl. Pahlawan No.242, Malang Kota	-7.92363	112.65272	8	
+Warung Barokah - Bu Sutjiati	Jl. Sembilang 1 No. 42B, Polowijen, Kecamatan Blimbing, Kota Malang	-7.92887	112.64802	8	f
+SUPER OYO Flagship 90502 Holistay Malang New	16 Jl. Pulosari 1 no. 16 Purwodadi, Kec Blimbing kota Malang	-7.93578	112.64726	8	
+Papandayan Cargo Malang	Jl. Raden Panji Suroso No.96, Purwodadi, Kec. Blimbing, Kota Malang	-7.93340	112.64877	8	
+Klub Berkah Dalem Al - Merry (Konsultan Herbalife)	Jl. Simpang Borobudur No. 42B, Mojolangu, Kec. Lowokwaru, Malang	-7.93808	112.64015	8	h
+Warung Lalapan Bu Nurul	Jalan Jendral Ahmad Yani Utara, Polowijen, Kecamatan Blimbin, Kota Malang	-7.93099	112.64774	8	f
+Western Union	Jl A H Yani No 103 B Kepanjen, Malang	-7.93664	112.64420	8	
+Kampung Dolanan Panawidjen	Jalan Polowijen II Gang Sumur Windu, Polowijen, Kecamatan Bl, Kota Malang	-7.92731	112.64294	8	
+Derek & Towing Malang ( Banpoo Towing Service )	Pondok Blimbing Indah blok A2 no 3, Malang	-7.93575	112.65421	8	
+Rickland Gaming	Jl. Polowijen II No. 368, Polowijen, Kec. Blimbing, Malang	-7.92775	112.64668	8	
+HARRIS Lounge Bar	Jalan To Harris Hotel, Polowijen, Kecamatan Blimbing, Kota Malang	-7.92601	112.64543	8	c
+Salim Haircut	Jl. Polowijen Gg. II No.421Q, Polowijen, Kecamatan Blimbing, Kota Malang	-7.92808	112.64378	8	
+HARRIS Boutique	Jalan To Harris Hotel, Polowijen, Kecamatan Blimbing, Kota Malang	-7.92602	112.64524	8	
+KDS Cantonese Restaurant (KDS Ballroom) @Araya	Jalan Araya Megah No.01 Pandanwangi-Blimbing, Kota Araya, Malang	-7.93988	112.65745	8	f
+Al Amin Furniture	Jalan Piranha Atas 144, Malang Kota	-7.93286	112.64014	8	
+SMPN 11 Malang	Jalan Ikan Piranha Atas 185, Malang Kota	-7.93257	112.64056	8	
+Mebel SKK	Jl. Ikan Piranha No.39, Malang Kota	-7.93540	112.64294	8	
+Persewaan Alat grill Enjoy Grill	Jl. Sembilang VII, Malang Kota	-7.92752	112.64536	8	f
+SD Negeri 02 Arjosari	Jalan Teluk Pelabuhan Ratu 40, Malang Kota	-7.92823	112.65412	8	
+Garasie HD mlg	Jalan R Panji Suroso 1, Malang Kota	-7.93317	112.64856	8	
+Kota Malang, Jawa Timur, Indonesia	Jl.Gatot Subroto. Malang. www.instagram.com/indorehan	-7.93468	112.64030	8	
+Ud. Ulam Segar	Jalan Borobudur 10, Malang	-7.93780	112.64178	8	f
+Warung Kemirahan Bagor Lengko	Jl. Ikan Piranha No.24, Malang Kota	-7.93605	112.64400	8	f
+Undangan Pernikahan Murah	Jalan Ikan Piranha Bawah, Blok K 64, Malang	-7.93575	112.64348	8	
+Kyaraban	Samping Futsal Champion, Jl. Raya Blimbing Indah No.Blok A, Malang Kota	-7.93406	112.65128	8	f
+Salsabila N Najla Collection	Jl. A. Yani Gg. III No.12, Malang Kota	-7.93974	112.64220	8	s
+megono viral Malang	Jl. Ikan Hiu II No.22, Malang Kota	-7.93508	112.64152	8	f
+Bakso Solo Kidul Pasar	Jl. Ahmad Yani No.57, Malang Kota	-7.93934	112.64317	8	f
+Gudang Baju Gabrielle Jeans	Jl. Ahmad Yani No.73, Malang Kota	-7.93906	112.64317	8	
+Ahmad Elektronik	Jl. Cakalang No.236, Malang Kota	-7.92823	112.64093	8	
+Taman Nasional Bromo Tengger Semeru	Jalan Raden Intan 6, Malang Kota	-7.93005	112.65035	8	
+Winona Batik	Jl Cakalang 252/i, Rt4 Rw8 Gg masjid baiturohman, Polowijen, Malang Kota	-7.92632	112.64082	8	
+Anugerah Florist	JL Belimbing Indah, Blok A-15/15, Komplek Pd Belimbing Indah, Malang Kota	-7.93667	112.65652	8	
+Raja Cellular	Jalan Ahmad Yani, Malang	-7.92989	112.64813	8	
+Pandowo Meubel	Jl. Ikan Piranha Atas No.142, Malang Kota	-7.93293	112.64033	8	
+RiverSide Regency	Stone Pork 3, Malang	-7.92411	112.64581	8	
+Badchopper Workshop	Jalan Polowijen 2, Malang	-7.92753	112.64585	8	
+DPC PDI Perjuangan Kota Malang	Jl. Raden Panji Suroso No.5c, Malang Kota	-7.93162	112.65038	8	
+Smks Kesehatan Kendedes	Jl. Raden Panji Suroso No.6, Malang Kota	-7.93175	112.64946	8	
+Dapoer Mamaku	Jl. Ikan Piranha No.12 Blk E, Malang Kota	-7.93587	112.64358	8	f
+Mitra Jaya Mesin Penetas	Jl. Sumpil 1 No.17, Malang Kota	-7.93410	112.64494	8	f
+Asrama Kendedes	Jalan Ahmad Yani Utara 34, Malang	-7.92369	112.65192	8	
+Toko Lotus	Malang Kota	-7.93709	112.65498	8	f
+Al-Ya'lu International Outlook School	Jl. Teluk Mandar No.055, Malang Kota	-7.93300	112.65966	8	
+Scadsthrift	Jl. Graha Kencana Sel. II No.23, Malang Kota	-7.92336	112.65445	8	
+OLXmobbi Malang - Eric	Jalan Raya Karanglo 69, Malang	-7.92506	112.65096	8	
+Blimbing Motor	Jalan Jenderal A Yani 20, Malang Kota	-7.93911	112.64288	8	
+Kurnia elektronik	Jl. Sumpil 3 No.50, Malang Kota	-7.93162	112.64540	8	
+Pawon Mbak Iwed	Jalan Teluk Pelabuhan Ratu Timur No.37, Malang Kota	-7.93022	112.65728	8	f
+Pondok Blimbing Indah	Jl. Raya Blimbing Indah, Malang	-7.93965	112.65685	8	
+Kemping Ceria	Jalan Cakalang 1, Malang	-7.92982	112.64359	8	
+Fr Aksesoris	Jl. Cakalang/Polowijen I No.161, RT.2/RW.2, Malang Kota	-7.93009	112.64418	8	
+N46A MOBIL	Jalan Ahmad Yani 68, Malang	-7.93876	112.64342	8	
+Rawon Setan	Jl. Raden Intan No.3, Malang Kota	-7.93298	112.65931	8	f
+Guesthouse Syariah Cakalang 5	Jl. Cakalang V, Malang Kota	-7.93099	112.64418	8	
+Apotek Satria	Jl. Jend. Ahmad Yani Utara No.7A, Malang Kota	-7.92413	112.65140	8	h
+PT Vita Melati Indonesia	Jl. Tlk. Pelabuhan Ratu 2 No.42A, Malang Kota	-7.92830	112.65379	8	
+Panggone Bis Kumpul	Terminal Arjosari, Malang Kota	-7.93487	112.65846	8	
+Warung Tengah Sawah	Jalan Teluk Etna XIII, Malang Kota	-7.93350	112.65491	8	f
+Griya Polowijen FP	Jalan Polowijen 2 373a, Malang	-7.92770	112.64594	8	
+Ayam Geprek Cuma	Jl. Tlk. Pelabuhan Ratu No.112, Malang Kota	-7.92897	112.65504	8	f
+Herball Nusantaraa	Jl Ikan Kerapu, Malang	-7.93134	112.64661	8	
+Arzee Cake & Cookies	Jl. Ikan Hiu II No.3, Malang Kota	-7.93537	112.64160	8	f
+Super Indo	Jl. Blimbing Indah Megah no. 3, Kel. Purwodadi, Kec. Blimbin	-7.93660	112.65034	8	f
+Hotel O Arjosari Near Plaza Araya Formerly Hotel Nugraha	Jl. Raden Panji Suroso No.16, Kota Malang, Jawa Timur 65126,	-7.93550	112.64885	8	
+Dancenter Singgah Sini Homestay Syariah	Purwodadi, Kota Malang, Lowokwaru, Jawa, Indonesia, Malang	-7.93340	112.64728	8	
+Mazda Malang Raya	Jl. Raden Panji Suroso No.108, Purwodadi, Kec. Blimbing, Kot	-7.93653	112.64960	8	
+Hotel O Sumpil Syariah	Jalan Sumpil 1, no. 3 Kota Malang, Jawa Timur, Indonesia, Ma	-7.93434	112.64532	8	
+SPBU Malang Raden Intan TAC	Jl. Raden Intan No 4 Kel Arjosari Kec. Blimbing Kota Malang	-7.93330	112.65858	8	g
+M Trans Kantor Perwakilan Malang	Jalan Taman Raden Intan 31, Malang	-7.93199	112.65456	7	
+Mega Mobil Malang	Pengadilan Negeri Malang Kelas IA, Jalan Jenderal Ahmad Yani	-7.93003	112.64830	7	
+BINUS Malang	Jl. Raden Panji Suroso, Malang Kota	-7.93494	112.65025	7	
+Floweris Laundry	Malang Kota	-7.92343	112.65176	7	
+Kawan Sunat Malang	Jl. Tlk. Cendrawasih 1 No.22, Malang Kota	-7.92756	112.65202	7	
+Masjid fatkhurrohman	Jalan a. Yani utara, Malang Kota	-7.92833	112.64947	7	m
+salmastore	Jl. Ikan Piranha Atas No.60, Malang Kota	-7.93513	112.64282	7	
+Puengen Salad Buah	Kemirahan Gg.1b No. 9,Rt/Rw.001/001, Malang Kota	-7.93863	112.64271	7	f
+Ayam Jotos	Jl. Sembilang I No.317, Malang Kota	-7.92834	112.64804	7	f
+Sheza Park	Jl. Sembilang VII, Malang Kota	-7.92886	112.64558	7	
+Ah Yat Abalone Forum Restaurant	Jalan A. Yani, Jl. Riverside Blk. C No.1, Malang Kota	-7.92535	112.64416	7	f
+GKI Blimbing Malang	Jl. Kerapu No.10, Malang Kota	-7.93096	112.64630	7	m
+EKO Yamaha malang	JL.PANGLIMA SUDIRMAN NGADILANGKUNG, Malang Kota	-7.92827	112.64990	7	
+Pusat Koperasi Wanita Jawa Timur	Jl. Raya Balearjosari No.38, Malang Kota	-7.92315	112.65203	7	a
+SMP Negeri 16 Malang Mancaksa	Jalan Teluk Pacitan, Malang	-7.92459	112.65353	7	
+Berkah Terang Jaya	Jalan Sumpil I 2, Malang	-7.93449	112.64561	7	f
+Iron Works & Stainless Steel	Jln Satria Barat, Malang	-7.92034	112.64204	7	
+Bima Fried Chicken & Ayam Geprek	Malang Kota	-7.93512	112.64269	7	f
+SDN Mulyorejo 1	Jalan Pahlawan No 15, Malang	-7.92394	112.65272	7	
+Moro Grafis	Jalan Kertanegara Barat 58, Malang	-7.92888	112.65470	7	
+Optik Borneo	Jalan Teluk Cendrawasih 105, Malang	-7.93000	112.65456	7	
+Wash Time Car Wash	Jl. Raden Panji Suroso No.5, Malang Kota	-7.93565	112.64954	7	
+Rs. Icu Persada Husada	Perum. Araya, Malang	-7.93497	112.65045	7	h
+Dinas Perhubungan	Jl. Raden Intan No.1, Malang Kota	-7.92965	112.65007	7	
+Pipir Lepen Cafe	Jalan Brawijaya, Kota Malang	-7.92241	112.65255	7	c
+Mcdonald's Arjosari	Jl. Raya Malang - Gempol, Blimbing	-7.92191	112.65253	7	f
+Mercedes benz service	Jalan Jendral Achmad Yani Utara 23, Malang	-7.92854	112.64890	7	
+Klinik Pendidikan Mipa (Kpm)	Teluk Etna V, Kecamatan Blimbing	-7.93252	112.65399	7	
+Auditorium KH Masykur Masjid Sabilillah Malang	Jalan Jenderal Ahmad Yani 16, Malang	-7.93571	112.64484	7	
+Prima Utama AC	Jl. Raden Panji Suroso 8, Malang	-7.93462	112.64947	7	
+Hotel Arjosari Malang	Jl. Raden Intan 49, Singosari	-7.93027	112.64961	7	
+Kebab Bosman	Jalan Raden Panji Suroso 36, Purwodadi, Blimbing, Malang Cit	-7.93874	112.64970	7	f
+Courtyard - The Araya	Jl. Green Boulevard No.1, Purwodadi, Malang	-7.93588	112.65067	7	f
+PT. Marga Nusantara Jaya Cabang Malang	Jalan Panji Suroso No. 20, Malang	-7.93385	112.65389	7	
+Buku murah malang	Jalan Piranha Atas IVB, Malang	-7.93181	112.64099	7	
+Ayam Bakar Sultan	Jalan Sumpil I 3, Malang	-7.93222	112.64663	7	f
+Jaya Art Sign	Jl. Mayjen Panjaitan No. 79, Malang	-7.92631	112.65077	7	
+Museum Angkut	Jl. Terusan Sultan Agung No. 2, Batu	-7.92575	112.64558	7	
+Toko Rotan Marem Jaya	JL. RAYA BALEARJOSARI NO. 5, MALANG	-7.92455	112.65128	7	
+Fore Coffee - Plaza Araya	Blimbing Indah, Kotamadya Malang	-7.93644	112.65047	7	c
+JC Lounge & Cafe	Jl. Blimbing Indah Megah No.35 Blok A-6, Polowijen, Kec. Bli, Kecamatan Blimbing	-7.93610	112.65508	7	f
+Roofrack Malang - HSA Rack	Jl. Teluk Cendrawasih V No. 1, Malang	-7.93040	112.65595	7	
+Wuling Perdana Araya	Jalan Simpang Panji Suroso 15, Malang	-7.93281	112.64992	7	
+Sakura Indah Rotan	Jl. Raya Balearjosari no. 7, Malang	-7.93497	112.64539	7	
+Gc Bakmi Gocit	blimbing indah megah no.2, Kecamatan Blimbing	-7.93663	112.65031	7	f
+Cwie Mie Oma	Perumahan Pondok Blimbing Indah Blok J2 no.15, Kecamatan Blimbing	-7.93766	112.65193	7	f
+Pap's Donuts 717	jl. Payaman Gg Adi putro no.77B RT.01/ RW.01, Kecamatan Blimbing	-7.92210	112.65105	7	f
+Lady Elisabeth Bakery	Jalan A.Yani Utara Perum Riverside Blog BB Nomer 7 RT.002 Po, Kecamatan Blimbing	-7.92542	112.64735	7	f
+Fantasy Burger	Bawah Gapura RT.03 Kelurahan Purwodadi, Kecamatan Blimbing	-7.93658	112.64452	7	f
+Saint Joseph Montessori School	Mansion Boulevard No. 2, Araya, Kecamatan Pakis	-7.93578	112.65038	7	
+Indomaret Ahmad Yani	Jl. Ahmad Yani, Malang	-7.93420	112.64580	7	
+PT. Adiputro Wirasejati	Jl. Raya Balearjosari 35, Malang	-7.92011	112.65113	7	
+Dapur Perut KP	Jl. Raden Panji Suroso, Malang	-7.93955	112.65028	7	f
+Cititrans	JL A Yani no 190, Kecamatan Blimbing	-7.93312	112.64709	7	
+Mobil 9	Jl. Letjend S Parman 110, Malang	-7.93996	112.64272	7	
+TPQ Ya Syafi	Jalan Tlk. Lada 11, Malang	-7.92750	112.65001	7	
+Croco By Monsieur Spoon	Green Boulevard No.1, Kecamatan Blimbing	-7.93570	112.65054	7	c
+Ronde Sulfat	PBI blok C2 / 8, Kecamatan Blimbing	-7.93728	112.65746	7	f
+Elmumtazah	Jalan Teluk Cendrawasih 188, Malang	-7.93106	112.65690	7	
+Mi Nurul Ulum	Jl Teluk Pelabuhan Ratu 115A, Kecamatan Blimbing	-7.92882	112.65636	7	
+PT. Kokoh Karya Sejahtera	Komplek Pergudangan KL BIZ HUB, Gudang E - 8, Malang	-7.92664	112.65710	7	
+Travel Malang Madiun (OYI Trans)	Jl. Tlk. Pelabuhan Ratu, Malang Kota	-7.92745	112.65224	7	
+SDN Purwodadi 2 Malang	Jl. Plaosan Barat No.57, Malang Kota	-7.93833	112.64861	7	
+Sumur Windu Ken Dedes	Jl. Cakalang Gg. Sumur Windu Kendedes, Malang Kota	-7.92858	112.64275	7	
+Kolam Renang Hawai Singosari	Malang	-7.92343	112.65778	7	
+Asabri Kantor Cabang Malang	Jalan Raden Intan, Malang	-7.93271	112.65636	7	
+The Green Dome Malang Strudel	Jalan Ahmad Yani 19A, Malang	-7.92928	112.64870	7	
+Unit Pastoral St. Thomas Aquinas	Gereja Katolik Santo Thomas Aquinas\nhttps://maps.app.goo.gl, Malang	-7.92312	112.64723	7	
+Jual Kaca Patri Multi Warna Art Glass	Jl. Ikan Piranha Atas Gg. 4 No.100, Malang Kota	-7.93246	112.64137	7	
+Nailah OLSHOP	paud Mutiara Iman, Jl. Sumpil 1 Jl. Gg. Belakang paud No.33 , Malang Kota	-7.93471	112.64394	7	
+Blimbing Permai Estate Malang	Malang	-7.93301	112.64807	7	
+Perum Graha Kencana Cluster 4	Cluster 4, Jl. Graha Kencana Raya, Malang Kota	-7.92277	112.65513	7	
+Payaman Rok Mini, Malang Rock City	jl. payaman balearjosari, Malang	-7.92248	112.65139	7	
+Surya Production	Perum Pondok Blimbing Indah (ARAYA) Blok K7 / 15 , Jalan Bli, Malang	-7.93979	112.65105	7	
+Arscoot Garage	Perumahan Araya Malang, Jalan Blimbing Indah 1/4	-7.93989	112.65732	7	
+Rumah Kost Natalia	Gg. 2 No.2, Malang Kota	-7.93809	112.64122	7	
+SAM Custom Garage	Jl. Sumpil 2 No.121, Malang Kota	-7.93096	112.64083	7	
+Pangsit Mie Pak Mul	Jl. Polowijen 1 No.No, RT.02/RW.02, Malang Kota	-7.92974	112.64642	7	f
+SMK Negeri 12 Malang	Jalan Pahlawan, Balearjosari, Blimbing, Malang	-7.92526	112.65453	7	
+Hidayat & Co	Jalan Jenderal Ahmad Yani Utara 33a, Malang	-7.92749	112.64965	7	
+Ayam Ingkung	Malang	-7.93016	112.65542	7	f
+Wuling Perdana Malang	Jalan A Yani 140, Malang Kota	-7.93213	112.64735	7	
+Bakso Lava	Jl. Ikan Piranha No.68 A, Malang Kota	-7.93516	112.64279	7	f
+Amplop Lebaran Malang	Jalan Sumpil I 30j, Malang	-7.93472	112.64563	7	
+Catering Bu Anton	Jl. Cakalang No.247, Malang Kota	-7.92849	112.64109	7	
+STMJ Blimbing Full GIZI	Jalan A. Yani 75, Malang	-7.93892	112.64317	7	
+Ksm Gotong Royong Polowijen - Blimbing - Malang	Jalan Cakalang 219, Malang	-7.92943	112.64207	7	
+My Home Graha Balearjosari Kota Malang	Kel.Balearjosari Kec.Blimbing, Malang	-7.92257	112.65186	7	
+Kantor Kelurahan Arjosari	Jl. Tlk. Pelabuhan Ratu No.378, Malang Kota	-7.92799	112.65324	7	
+Anugerah Sticker Malang	Jl. Ikan Piranha No.28, Malang Kota	-7.93603	112.64400	7	
+New Hongkong Restaurant II	Jl. Raden Panji Suroso No.89, Malang Kota	-7.93490	112.64961	7	
+STIKes Kendedes Malang	Jl. Raden Panji Suroso No.6, Malang Kota	-7.93161	112.64953	7	
+Sentral Abadi Bangunan	Jalan Raya Karanglo 131, Malang Kabupaten	-7.92104	112.65300	7	
+SPBU Karanglo Malang	Malang	-7.92065	112.65268	7	
+𝘼𝙬𝙖𝙣𝙜 𝙆𝙧𝙞𝙨𝙩𝙞𝙖𝙣	Jalan A Yani 140, Malang	-7.93178	112.64690	7	
+Wisata Gunung Kawi	Gunung Kawi, Malang	-7.93895	112.64384	7	
+Brand Bag Deals	Jalan Sembilang 174, Malang	-7.92952	112.64262	7	
+Training Center Internet Marketing Piranhamas	Jalan Piranha Atas V/1, Malang	-7.93271	112.64056	7	
+Rakeri Diecast Custom	Jalan Cakalang 189, Malang Kota	-7.92991	112.64343	7	
+Komputer Malang	Jl. Teluk Pelabuhan Ratu, Malang	-7.92855	112.65430	7	
+duasisifashionstudio	Perum Citra Laras Cakalang 6, Malang	-7.92771	112.64095	7	
+PT PLN (persero) GI Blimbing	Jalan Ahmad Yani 58, Malang	-7.93932	112.64236	7	
+Depot Mahkota	Jalan A Yani 140, Malang Kota	-7.93171	112.64703	7	
+Naila Syafaah KC Malang	Ruko Taman Raden Intan Kav D, Arjosari - Kota Malang, Malang Kota	-7.93332	112.65617	7	
+NextStation	Jalan Teluk Pelabuhan Ratu 97b, Malang	-7.92895	112.65536	7	
+Kue Asix	Jalan Bale Arjosari 40, Malang	-7.92315	112.65205	7	f
+Taman Kendedes, Kota Malang, Jawa Timur	Jalan Jenderal Ahmad Yani Utara 4, Malang	-7.92642	112.65105	7	
+Kali Mewek	Malang Kota	-7.92522	112.65072	7	
+Graha Belida Indah	IV Jl. Ikan Belida, Malang Kota	-7.93110	112.64037	7	
+PT Marga Nusantara Jaya	Jl. Raden Panji Suroso No.20, Malang Kota	-7.93332	112.64963	7	
+KOPWAN Setia Budi Wanita Malang	Jalan Raden Intan 105, Malang	-7.93062	112.65128	7	a
+Anugerah Usaha Jaya	Jl. Tlk. Etna IV No.36, Malang Kota	-7.93070	112.65331	7	
+"PAUD & TK "Zam-Zam""	Jalan Cakalang 209, Malang Kota	-7.92996	112.64271	7	
+Transmarket Malang Blimbing	Jalan A Yani 2A, Malang	-7.93848	112.64356	7	s
+Ari Parfum Malang	Jalan Pahlawan 1, Malang	-7.92560	112.65382	7	
+Terminal Bus Malang	Malang Kota	-7.93488	112.65891	7	
+Ducting and Gas System Delta Mega Mandiri	Jalan Ikan Piranha Atas 63, Malang	-7.92986	112.64182	7	
+Tanaka Waterfall	Jl. Arjomulyo Bangelan, Malang	-7.93895	112.64384	7	
+KPP Madya Malang	Komplek Araya Business Center, Jl. Raden Panji Suroso Kav. 1, Malang Kota	-7.93432	112.64994	7	
+Pom Arjosari	Jalan Jendral Ahmad Yani, Malang	-7.92057	112.65247	7	f
+Perumahan Araya (Pondok Blimbing Indah) Malang-Jawa Timur	Ruko Puri Niaga, Sidoarjo	-7.93981	112.65300	7	
+Puskowanjati	Jalan Balearjosari 38, Malang	-7.92265	112.65131	7	
+Graha Kencana	Jl. Pahlawan No.346, Malang Kota	-7.92430	112.65661	6	
+BKK SMK Pekerjaan Umum Malang	Jalan Simpang Sulfat Utara 20, Malang	-7.93752	112.64877	6	
+Kebun Murbei Malang	Jalan Teluk Cendrawasih 507, Malang	-7.93112	112.65958	6	
+fantasy delivery	Jalan Ikan Piranha 18, Malang	-7.93590	112.64343	6	f
+Perum Puri Kartika Asri B-20	Perum Puri Kartika Asri Jl. Raden Panji Suroso No.B19, Malang Kota	-7.93836	112.64684	6	
+Kalindra Malang	Jl. Raya Balearjosari, Balearjosari, Kec. Blimbing, Malang	-7.92287	112.65198	6	
+Gereja Katolik Paroki St. Albertus	Jalan Jenderal A Yani 22, Malang	-7.93867	112.64381	6	m
+Perum Griya Damai Sejahtera	Unnamed Road, Malang Kota	-7.92203	112.64005	6	
+Kitchen Set Billio	Jalan Cakalang 282, Malang	-7.92927	112.64207	6	
+Burger Bakar Malang	Jalan Kemirahan II 1, Malang Kota	-7.93622	112.64427	6	f
+MAYWA Kopi Asli Gunung Kawi	Jalan Sumpil II 20, Malang Kota	-7.93323	112.64571	6	c
+Adiputro Group	Jalan Bale Arjosari 39, Malang	-7.92872	112.64960	6	
+D'Flavors Cafe and Resto	Jalan Perumnas Pondok Blimbing 2, Malang	-7.93645	112.65041	6	f
+Sumpil	Jalan Sumpil I 2, Malang Kota	-7.93368	112.64421	6	h
+Kantor Kelurahan Polowijen	Jalan Ahmad Yani Utara 2, Malang	-7.93092	112.64829	6	
+Java Mire Furniture	Perum istana karang asem kav 12, jln satria barat balearjosa, Malang	-7.92318	112.65150	6	
+Kantor Lurah Balearjosari	Malang	-7.92665	112.65031	6	
+Kementerian Agama Kota Malang	Jalan R.Panji Suroso, Malang Kota	-7.93138	112.65006	6	
+Rumah Syariah Malang	Jl. Ikan Piranha No.68 A, Malang Kota	-7.93515	112.64278	6	
+Plaosan Garden	Jl. Plaosan Garden, Malang Kota	-7.93864	112.64768	6	
+Ikan Bakar Cianjur	Raya Pandaan, Malang Kota	-7.92304	112.65548	6	f
+burgerbangormalang	Jalan Simpang Panji Suroso 16a, Malang	-7.93139	112.65038	6	f
+First Media Malang	Jl. Raya Surabaya - Malang, Malang Kota	-7.93564	112.64522	6	
+Kb Tk Islam Plus Al Azhar	Jl. Pulosari 1 No.22, Malang Kota	-7.93648	112.64725	6	
+Mahameru Group Management	Jalan Simpang Panji Suroso 1, Malang	-7.93586	112.65757	6	
+Pandawa 87 Motor	Jl. Ahmad Yani No.90, Malang Kota	-7.93952	112.64338	6	
+Pusat Dakwah Al Qur'an Mohiba	Ruko Taman Raden Intan Kav D\nArjosari, Kota Malang	-7.93280	112.65565	6	
+Pangkalan Angkot Terminal Arjosari	Arjosari, Malang	-7.93365	112.65285	6	
+Apotek Paramita Kendedes	Jalan Panji Suroso Blok A-5, Malang	-7.93323	112.64996	6	h
+Kalindra Malang	Jl. Raya Balearjosari, Balearjosari, Kec. Blimbing, Malang	-7.92589	112.64553	6	
+Angkringan Nawasena2	Jalan Ikan Piranha 2, Malang	-7.93419	112.64211	6	c
+GBKP Perp.Malang	Jl. Simpang Panji Suroso No.20, Malang Kota	-7.93306	112.65130	6	m
+Public Safety Center 119 Kota Malang	Jalan Simpang Panji Suroso 7, Malang	-7.93272	112.65051	6	
+PBI Araya Blok C6	Jalan Blimbing Indah Tengah 16, Malang Kota	-7.93823	112.65714	6	
+Kios Mama	Jalan Cakalang 315, Malang	-7.92643	112.64022	6	
+Sakura Indah Rotan	Jl. Raya Balearjosari No.6, Malang Kota	-7.92441	112.65133	6	
+Moza Studios	Malang	-7.93690	112.65771	6	
+Sambaka, grosir spare part-asesoris HP	Jalan Raden Intan 32, Malang	-7.93090	112.65279	6	
+Perumahan Arjuna B/7	perumahan arjuna B/7, Jl. Tlk. Pelabuhan Ratu, Malang Kota	-7.92916	112.65856	6	
+Perumahan Malang	Malang	-7.92861	112.65719	6	
+ISUZU Malang	Jalan Sunandar Priyo Sudarmo 40, Malang	-7.93116	112.65714	6	
+Konveksi Tas Malang	Jalan Simpang Panji Suroso 59, Malang	-7.93268	112.65121	6	
+Badan Kesatuan Bangsa, Politik dan Perlindungan Masyarakat	Jalan A Yani 100, Malang Kota	-7.93853	112.64384	6	
+grand cakalang regency	Jl. Cakalang No.277-285, Malang Kota	-7.92704	112.64014	6	
+Elephant and Spices Malang	Elpico Mall Lt.1, Malang	-7.93071	112.64001	6	f
+Tawwa Trip Organizer	Jl. Pahlawan No.358, Malang Kota	-7.92667	112.65703	6	
+Puri Kartika Asri Blok H-21	Perum Puri Kartika Asri, Malang Kota	-7.93902	112.64659	6	
+Bank CIMB Niaga	Jalan A.Yani 6, Malang	-7.93744	112.64360	6	a
+SBWmobile & SBWmart	Koperasi Setia Budi Wanita, Malang	-7.93932	112.64771	6	
+Gg melati polowijen II	Jalan Polowijen 2 37, Malang	-7.92707	112.64747	6	
+Perumahan Malang	Malang	-7.93040	112.64036	6	
+SDN Polowijen 3 Malang	Jl. Sembilang VII No.7, Malang Kota	-7.92876	112.64526	6	
+Puri Kartika Asri	Blok A, Malang Kota	-7.93755	112.64643	6	
+Harris Fitness	Jl. A Yani Utara Riverside Block C-1, Polowijen, Blimbing, Malang Kota	-7.92604	112.64511	6	
+Smkn 11 Malang	Jalan Teluk Pelabuhan Ratu 1, Malang	-7.92684	112.65112	6	
+Jemari Refleksi plaza araya malang	Jemari refleksi plaza araya malang	-7.92665	112.65031	6	
+Astra International MVD	Jalan Jenderal A Yani 175, Malang	-7.93189	112.64704	6	
+WA 0822.3691.0007 Distributor Bibit Parfum Laundry & Parfum Laundry Ma	Jalan Pahlawan 3, Malang	-7.92561	112.65385	6	
+Depot Putri Kembar	Jl. Ikan Piranha Atas No.107, Malang Kota	-7.93331	112.64085	6	f
+Makam Plaosan Barat	Jl. Plaosan Barat, Malang Kota	-7.93796	112.64823	6	
+Bird.828	Jalan Simpang Borobudur Utara V 3, Malang	-7.93685	112.64008	6	
+Bank BRI KC Kepanjen	Jl. Ahmad Yani No.106-107, Malang Kota	-7.93784	112.64417	6	a
+Kantor Kelurahan Purwodadi Kec Blimbing	Jalan Ahmad Yani Utara 148, Malang Kota	-7.93559	112.64518	6	
+Masjid Sunan Bonang	Jl. Tlk. Pelabuhan Ratu No.117, Malang Kota	-7.92945	112.65637	6	m
+Oema Design	Jalan Cakalang 282, Malang	-7.93071	112.64374	6	
+Warkop Parkiran	Malang Kota	-7.93290	112.65794	6	c
+Viky crome & Anodez	Jl. Raya Klampok Gg.Kenari Rt2/Rw2, Malang Kota	-7.93784	112.64336	6	
+Aceguard CCTV	Jalan Simpang Borobudur 41E, Malang	-7.93730	112.64008	6	
+Tata Motors	Jalan Simpang Panji Suroso 15, Malang Kota	-7.93278	112.64996	6	
+SD Islam Sabilillah	Jalan Jenderal A Yani 15, Malang	-7.93574	112.64481	6	
+Tifosi Cell	Jl. Tlk. Pelabuhan Ratu No.56, Malang Kota	-7.92802	112.65297	6	s
+Bank BRI ATM	Jl. Ahmad Yani, Malang Kota	-7.93511	112.64525	6	a
+Champion Futsal PBI	Jalan Raya Blimbing Indah, Blok A - 7, Malang	-7.93670	112.65681	6	
+Nasi Uduk Cak Gondronk	Jl. R.panji Suroso No.89 ruko kav 4, Malang Kota	-7.93832	112.64960	6	f
+MTrans	Jalan Raden Intan 8, Malang	-7.93453	112.65894	6	
+KamarKosku	Arjosari, Malang	-7.93519	112.64555	6	
+Jatim Times	Jalan Ahmad Yani Utara 34, Malang	-7.92369	112.65192	6	
+Musholla Miftakhul Jannah	Jl. Pahlawan, Malang Kota	-7.92522	112.65390	6	m
+Masjid Darul Aziz	Jl. Kemirahan No.1, Malang Kota	-7.93875	112.64133	6	m
+Graha Balearjosari	Jl. Pahlawan, Malang Kota	-7.92537	112.65294	6	
+Properti Malang Raya	Jalan Kanjuruhan Watugong Tlogomas Lowokwaru Malang	-7.92329	112.65201	6	
+Rohise Gorden Malang	tirtasani estate, Malang	-7.92691	112.64364	6	
+Malang Batu Tour & Travel	Jalan Pahlawan 229, Malang	-7.92376	112.65292	6	
+Nvix Computer Malang	Jalan Polowijen II 2/432A, Malang	-7.92753	112.64585	6	
+Karya Rukun Rattan Synthetic	Jl. Satria Bar. kel No.585, RT.05/RW.03, Malang	-7.92052	112.64358	6	
+Rumah Sakit Bersalin	Jalan Raden Panji Suroso 9, Malang	-7.93197	112.65021	6	h
+Rumah Dekat KebunRaya & ExitTol	Purwodadi Trans Gempol Malang, Malang Kota	-7.93676	112.64693	6	
+Masjid Al Hadid	Jl. Raden Intan No.99, Malang Kota	-7.93335	112.65942	6	m
+Masjid Jami' Assalaam Arjosari	Jl. Tlk. Pelabuhan Ratu, Kompleks Gg. Masjid Assalam, Malang Kota	-7.92869	112.65259	6	m
+Retrans Tour and Travel	Jl. Polowijen II No.372a, RT.03/RW.03, Malang Kota	-7.92680	112.64367	6	
+Embaa Jeans	Jalan Sidomulyo 19, Malang	-7.93851	112.64661	6	
+Gladiol Motor	Malang Kota	-7.93356	112.64635	6	
+Toko Dirgahayu Pandjoel Cell	Jalan Ikan Lodan 9, Malang Kota	-7.93500	112.64027	6	s
+Makam Islam Kel Polowijen	Jl. Polowijen II, Malang Kota	-7.92855	112.64394	6	
+Warung Tahu Campur Pak Gito	Jl. Raya Surabaya - Malang No.125-127, Malang Kota	-7.93521	112.64522	6	f
+Henzo garage mobil malang	GRIYA SAKURA KAV III POLOWIJEN II BLIMBING MALANG	-7.92821	112.64853	6	
+Fisgado Coffee	Jl. Cakalang No.2, Malang Kota	-7.93043	112.64723	6	c
+MBS Baut	Ruko Panorama Square Blok C5. Jl. A. Yani, Blimbing, Malang.	-7.93038	112.64810	6	
+Wanky Tour&Travel/Umroh	Jalan Simpang Panji Suroso 81, Malang	-7.93284	112.65157	6	
+HD Car Care Malang	Jl. Blimbing Indah Megah Blok P-1 No.1, Malang Kota	-7.93991	112.65899	6	
+Piranhamas Group	Jalan Piranha Atas V/1, Malang Kota	-7.93304	112.64043	6	
+Law Firm & Legal Consultants Imam Hidayat & Partners	Jalan Ahmad Yani Utara 34, Malang	-7.92704	112.64986	6	
+SDN Arjosari 2 Malang	Jalan Teluk Pelabuhan Ratu 40, Malang	-7.92785	112.65247	5	
+SDN Arjosari 2	Jl. Tlk. Pelabuhan Ratu No.40, Malang Kota	-7.93057	112.65847	5	
+Perumahan Cakalang Asri	Jl. Cakalang, RT.01/RW.08, Malang Kota	-7.92832	112.64088	5	
+Masjid Al Mujaahiddiin	Jalan Piranha Atas, Malang	-7.93336	112.64030	5	m
+Perumahan riverside	Jl. Riverside Blk. D No.14, Malang Kota	-7.92544	112.64850	5	
+Perumahan Permata Pulosari	Jalan Sumpil II 20, Malang	-7.93411	112.64760	5	
+Masjid Abdul Rohman	Jalan Simpang Panji Suroso, Malang	-7.93340	112.64840	5	m
+Live Bait Malang - Umpan Hidup Ngalam	Jalan Teluk Cendrawasih 36, Malang	-7.92860	112.65108	5	
+Noer Kaca Film Malang Raya	Perumahan mutiara bumi anindita Blok C52, Malang	-7.93811	112.64564	5	
+YukNgaji	Jalan Plaosan Barat 66, Malang	-7.93936	112.64928	5	
+Taman Bozem Blimbing	Jl. Borobudur Gg. X No.17, RW.9, Malang Kota	-7.93909	112.64092	5	
+Taman Kanak-Kanak Muslimat NU 38	Gg. Masjid Jl. Pahlawan, Malang Kota	-7.92588	112.65499	5	
+Pembicara UMKM All New Piranhamas, +62 813-3384-1183 Telkomsel	Jalan Piranha Atas V/1, Malang	-7.93271	112.64056	5	
+Nara Hotel	Jalan Balearjosari IV 10, Malang	-7.92438	112.65075	5	
+Paud Terpadu Zamzam Polowijen Malang	Jl. Cakalang No.209a, Malang Kota	-7.92966	112.64270	5	
+Pt. Bali Semesta Agung	Jalan R. Panji Suroso, Malang	-7.93749	112.64966	5	
+J99 Vape	Jalan Simpang Panji Suroso 160, Malang	-7.93280	112.65215	5	
+Tawwatour	balearjosari, Jl Pahlawan No 358, Malang	-7.92568	112.65540	5	
+Malang Kota	Jalan Sumpil II 20, Malang	-7.93240	112.64394	5	
+Prima Utama AC	Jalan Raden Panji Suroso 8, Malang	-7.93104	112.64990	5	
+Travel Malang Tulungagung PP	Jalan Brawijaya 52, Malang	-7.92284	112.65292	5	
+Harun Motor Service	Jl. Raden Panji Suroso No.9, Malang Kota	-7.93982	112.64972	5	
+Ningrat Paint and Auto Detailing	Jl. Tlk. Pelabuhan Ratu No.49, Malang Kota	-7.92789	112.65306	5	
+Jonathan Borobudur	Jalan Borobudur, Malang Kota	-7.93572	112.65830	5	
+Li restaurant	Jalan R Panji Suroso 99, Malang Kota	-7.93797	112.64983	5	f
+Terang Bulan Olava	Jl. Raden Intan No.46A, Malang Kota	-7.93065	112.65243	5	f
+Gereja Bukit Zaitun Malang	Malang	-7.92448	112.65125	5	m
+Bank BNI Blimbing	Jl. Ahmad Yani No.123, Malang Kota	-7.93553	112.64506	5	a
+Wisata Malang Bromo	Graha Belida Indah 12a, Malang	-7.93102	112.64062	5	
+Ulfamaisyaroh	Jalan Pahlawan 361, Malang	-7.92526	112.65453	5	
+Pengelasan besi	jl.cakalang/ Blimbing, Malang	-7.93010	112.64631	5	
+Two stroke zone	Perum Griya Asri 1, Malang	-7.92801	112.64049	5	
+Hotel Santika	Jalan Pandeglang 49, Malang	-7.93616	112.65015	5	
+SDN Purwodadi 1 Malang	Jl. Jend. Ahmad Yani Utara No.165 A, Malang Kota	-7.93262	112.64674	5	
+X Java Tour	Jl.LILIN MAS BLOK B1 NO.5 DADAPREJO JUNREJO KOTA BATU	-7.92855	112.65430	5	
+Bank Jatim	Malang	-7.93126	112.65363	5	a
+Pt. Agro Sari Tunggal	Plaza Araya, Jalan Blimbing Indah Megah 2, Malang	-7.93728	112.65244	5	
+Graha Kencana Cluster 3	Malang	-7.92558	112.65636	5	
+Makam Muslim Kelurahan Arjosari	Jl. Tlk. Pelabuhan Ratu, Malang Kota	-7.92854	112.65424	5	
+Plaosan Barat	Jl. Plaosan Barat No.56, Malang Kota	-7.93739	112.64764	5	
+Joger pabrik kata- kata ( kuta - bali )	Malang	-7.93949	112.65032	5	
+parkiran putra jaya arjosari	Malang	-7.93294	112.65826	5	g
+Konfeksi Garment Baju	Jalan Bale Arjosari 5, Malang	-7.92324	112.65183	5	
+Perkuliahan Karyawan Indocakti	Jl. Raden Panji Suroso No.91, Malang Kota	-7.93776	112.64935	5	
+Riverside T Food Garden	Jalan Ahmad Yani Utara, Malang Kota	-7.92544	112.64749	5	f
+Carrefour	Jalan Jenderal Ahmad Yani 2, Malang	-7.93591	112.64532	5	f
+Whinerva Make Up Artist	Jl. Plaosan Barat No.73, RT.05/RW.08, Malang Kota	-7.93887	112.64903	5	
+Rumah Makan Yogyakarta	Jalan Jendral Ahmad Yani, Malang	-7.93715	112.64463	5	f
+Arinda Roti Malang	Jl. Polowijen II Gg. Mpu Sendok No.396B, Malang Kota	-7.92645	112.64269	5	f
+Arnaini Griya Jahit	jalan Ikan Hiu, Malang	-7.93532	112.64209	5	
+Dinas Pertanian Kota Malang	Jalan Jenderal Ahmad Yani Utara 202, Malang Kota	-7.92870	112.64954	5	
+Dinas Pertanian Kota Malang	Jalan Jenderal Ahmad Yani Utara 202, Malang Kota	-7.92843	112.64958	5	
+Jelajah Mandiri Tour&Travel	Jalan Satria 187, Malang	-7.92244	112.64989	5	
+Teluk Cendrawasih	Jl. Teluk Cendrawasih No.64, Malang Kota	-7.92901	112.65216	5	
+kantor aice	Unnamed Road, Malang Kota	-7.93359	112.65272	5	
+TK Kemala Bhayangkari 10	Jl. Ahmad Yani No.57, Malang Kota	-7.93974	112.64294	5	
+Travel Malang-Batu-Bromo	Jalan Cakalang 1, Malang	-7.92576	112.64211	5	
+Kampus Politeknik Kota Malang	Tlogowaru, Malang	-7.92264	112.65220	5	
+RENTAL MOBIL | SEWA HIACE MALANG l SEWA BUS PARIWISATA	Jl. St. Blimbing No.2, Malang Kota	-7.93965	112.64526	5	
+Kantin Persada Hospital	Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93654	112.65015	5	h
+Smec Malang Klinik Mat	Malang	-7.93946	112.64767	5	h
+Hancabarasih Laundry Balearjosari	Jl. Satria Bar. No.558b, RT.05/RW.02, Malang Kota	-7.92100	112.64458	5	
+Malang Night Paradise	Jl. Graha Kencana Utara V No.66, Malang	-7.92345	112.65787	5	
+The Grooming & Petshop	Jalan Cakalang 16, Malang	-7.93015	112.64664	5	
+Lapak Hoki Camp	Jalan R Panji Suroso 99, Malang	-7.93797	112.64983	5	
+Masjid polowijen	Malang	-7.92784	112.64143	5	
+Tupperware PT Margo Pangestu Perkasa	Jalan A Yani 126, Malang	-7.93601	112.64472	5	
+Kedai Agung	Jalan Ikan Hiu 5, Malang Kota	-7.93550	112.64223	5	
+Sewa Mobil Murah Jogja,Surabaya,Bali	JALAN RADEN INTAN, Malang	-7.93332	112.65906	5	
+Sewa Motor Arek Malang_official	JALAN RADEN INTAN, Malang	-7.93332	112.65906	5	
+Starbucks	Jalan Panji Suroso Purwodadi Blimbing, Malang Kota	-7.93645	112.65098	5	c
+Perumahan Griya Sejahtera	Griya Damai Sejahtera 3, Malang	-7.92124	112.64088	5	
+Toko Buku Gandum Mas	Jl. Raya Karanglo No.103, Malang Kota	-7.92005	112.65240	5	m
+Toko Risma	"Jalan Balearjosari, Kota Malang"	-7.92777	112.64987	5	f
+Grosir Roof Rack	Jalan Teluk Cendrawasih 1, Malang	-7.92783	112.64989	5	
+PodoMoro Jaya	Jalan Ikan Piranha 9, Malang	-7.93636	112.64416	5	
+Gedung Serbaguna Graha Arjosari	Malang	-7.93266	112.65380	5	h
+Optik Melawai	Pondok Blimbing Indah Megah, Malang Kota	-7.93167	112.65034	5	
+Rumah Sakit Jiwa Dr. Radjiman Wediodiningrat	Jalan Jenderal A. Yani Lawang, Malang	-7.92898	112.64871	5	h
+Kanbara Kebab & merchandise	Jalan Polowijen 2, Malang	-7.92607	112.64297	5	
+Kanbara Kebab & merchandise	Jalan Polowijen 2, Malang	-7.92722	112.64837	5	
+Keluarga Besar STIE Indocakti Malang	Jalan R Panji Suroso 91, Malang	-7.93752	112.64890	5	
+SDN Blimbing 5	Jl. Borobudur Gg. X No.32, Malang Kota	-7.93941	112.64055	5	
+New Hongkong Restaurant II	Jalan Simpang Panji Suroso 89, Malang	-7.93290	112.65173	5	f
+Balearjosari	Jl Satria Barat, Malang	-7.92123	112.64445	5	
+Piranha Optik	Ikan Piranha, Malang	-7.93432	112.64194	5	
+Ayo Bangun Malang	Blimbing Malang	-7.92874	112.65706	5	
+Raja Rombong malang	Jalan Sumpil 2 76, Malang	-7.93492	112.64479	5	
+Dony	jl A Yani 188 Malang\n	-7.93423	112.64658	5	
+Pesantren Salafiyyah Sabilul Hikmah	Malang	-7.92733	112.64735	5	
+Lit Beauty Indonesia	Jalan Cakalang 1, Malang	-7.92981	112.64256	5	
+Dirga Rental Mobil	Jl. Satria Bar. No.461B, Malang Kota	-7.92079	112.64602	5	
+Kangen Water Indonesia	Jl. Ikan Piranha Atas, Malang	-7.93304	112.64043	5	
+BlackHorse Service Center	Jl Cakalang Polowijen, Malang	-7.92848	112.64108	5	
+Mas Andy Indihome Malang	jalan A Yani Gedung Telkom Plaza Blimbing Malang	-7.93568	112.64520	5	
+Spezial STMJ Sumpil	Jl. Ahmad Yani No.133, Malang Kota	-7.93475	112.64569	5	c
+Imigrasi Kelas II Malang	Jalan R. Panji Suroso, Malang	-7.93857	112.64971	5	
+Line-Interior	Jalan Polowijen 2 331, Malang	-7.92674	112.64368	5	
+Pos PAUD dan TK PKK Harapan Bangsa	Jl. Borobudur, Malang Kota	-7.93952	112.64086	5	
+Buat Label Baju di Malang	082336512700 (Bu Okvi) Jl. Satria Bar. Balearjosari Kec. Bli	-7.92146	112.64690	5	
+Rumah Kopi Malang	Jalan Sembilang 88, Malang Kota	-7.92981	112.64600	5	c
+Bebek Dan Ayam Spesial Bumbu Ireng	Jalan Satria, Malang	-7.92216	112.64851	5	f
+Sego Buntel Malang	Jl.Simpang Borobudur (depan alfamart), Malang	-7.93688	112.64101	5	f
+Grahawallpaper99	Jalan Ikan Hiu IV 12, Malang	-7.93526	112.64030	5	
+Family Club	Jalan Raya Golf Utama, Malang Kota	-7.92991	112.65659	5	
+Pengacara Teguh Karyani Putra SH	Jalan Pahlawan 262, Malang Kota	-7.92643	112.65675	5	
+Jasa Akuntansi Freelance Keuangan UMKM	Perumahan mustika piranha residence Jl. Ikan Piranha Atas ka, Malang Kota	-7.93159	112.64066	5	
+Cafe Ngopi Tengwe	Jl. Ikan Piranha Atas No.9, Malang Kota	-7.93451	112.64214	5	c
+HYC Hidroponik and Kitchen	Pondok Blimbing indah tengah xiii J6 No.27, Malang Kota	-7.93846	112.65280	5	f
+Asam urat milagros malang probolinggo 08121685673	jl pahlawan rt.10 rw.03 the balearjosari residence B 8 Blimb, Malang	-7.92394	112.65272	5	
+Archapadha Residence	Malang	-7.92522	112.64161	5	
+Pesantren Salafiyyah Sabilul Hikmah	Malang	-7.92897	112.64186	5	
+Riverside Swimming Pool	Malang	-7.92327	112.64651	5	
+Soegrill	Jalan Ahmad Yani Utara 25, Malang	-7.92928	112.64870	5	f
+TK Aba 12	Jl. Sumpil 1 No.51, Malang Kota	-7.93332	112.64371	5	
+The Top Of The Mt. Bromo	Malang Kota	-7.93862	112.65160	5	
+SDN Polowijen 2	Jl. Cakalang No.172A, Malang Kota	-7.92959	112.64274	5	
+Yayasan Al-Amin	Jl. Ahmad Yani No.96C, Malang Kota	-7.93781	112.64501	5	
+Arie Distro Malang	Jl. Polowijen II No.471, Malang Kota	-7.92630	112.64193	5	
+STMJ Kemirahan	Jalan A. Yani, Malang Kota	-7.93889	112.64333	5	f
+Masjid Mujahidin	Jalan Terusan Setaman 8, Malang Kota	-7.93467	112.64030	5	m
+Hotel Edotel	Jalan Veteran 17, Malang Kota	-7.93476	112.65816	5	
+Bengkel Top Mobil	Jl. Ahmad Yani No.92-94, Malang Kota	-7.93938	112.64347	5	
+Museum Benteng Vradeburg	Jalan A Yani 6, Malang	-7.93997	112.64246	5	
+Bikinimalang	Jl. Polowijen II No.420 A, RT.001/RW.003, Malang Kota	-7.92603	112.64173	5	
+Ranu Pane	Warung Lumajang, Jalan Kolonel Sugiono 33, Malang	-7.93355	112.65742	5	
+SD Negeri Arjosari 1	Jl. Tlk. Pelabuhan Ratu No.5, Malang Kota	-7.92678	112.65118	5	
+Malindo Solutions	Jl. Pahlawan Gg. Masjid, RT.04/RW.03, Malang Kota	-7.92584	112.65498	5	
+Lidya Dee	Jl. Teluk Cendrawasih No.125, Malang Kota	-7.93010	112.65486	4	
+CSR Cleaning Malang	Jl. Tlk. Etna XI No.kav. 224, RT.2/RW.4, Malang Kota	-7.93314	112.65400	4	
+Mutiara Studio	Jl. Polowijen II No.469, Malang Kota	-7.92644	112.64197	4	
+Nasi Goreng Nyonya Ake	Jl. Cakalang Jl. Polowijen 1 No.170, Malang Kota	-7.92971	112.64313	4	f
+Cakalang 85	Jl. Cakalang No.85, Malang Kota	-7.93019	112.64696	4	
+Bad Chopper Vespa Garage	Jl. Polowijen II No.421F, Malang Kota	-7.92770	112.64399	4	
+Pollux	Griya Damai Sejahtera 97, Malang	-7.92243	112.64005	4	
+Nouv Outdoor	Jl. Sumpil 2 No.76 H, Malang Kota	-7.93080	112.64221	4	
+Rotan Jaya. UD	Jalan Satria, Malang	-7.92285	112.65118	4	
+Nasi Goreng Areng khas Kediri	Jl. Ahmad Yani No.86, Malang Kota	-7.93992	112.64314	4	f
+Cerme	Jalan Bale Arjosari 25, Malang	-7.92277	112.65173	4	
+Kartika Oli	Jl. Ahmad Yani No.134, Malang Kota	-7.93672	112.64485	4	
+Gereja Kristen Batthani	Jalan Blimbing Indah Tama 6, Malang	-7.93893	112.65982	4	m
+Perumahan Griya Asem Manis	Jl. Satria Bar. No.461, Malang Kota	-7.92144	112.64655	4	
+Fa'an Cell	Jl. Ikan Piranha Atas No.131-A, Malang Kota	-7.93330	112.64068	4	
+PT. Mapan Berkah Jaya	Gg. Bakti No.51, Malang Kota	-7.93966	112.64619	4	
+Apotik Kendedes Farma	Jalan Ahmad Yani Utara, Np. 16, Malang	-7.92973	112.64891	4	h
+Koperasi Sri Rejeki	Jl. Raden Intan No.62, Malang Kota	-7.93102	112.65236	4	a
+Taman Patung Kendedes	Malang Kota	-7.92250	112.65067	4	
+tpq.alkarim	Jalan Teluk Pelabuhan Ratu 14B, Malang	-7.92724	112.65125	4	
+Stempel Malang	Jl. Borobudur No. 20, Blimbing, Kec. Blimbing, Kota Malang, , Malang Kota	-7.93974	112.64194	4	
+GekOnat Donat Kentang	Jl. Ikan Piranha Atas No.70, Malang Kota	-7.93344	112.64167	4	f
+Plasa Telkom Blimbing-Malang	Jalan Jenderal Ahmad Yani 11, Malang	-7.93902	112.64367	4	
+Bakoel Lalapan Belut	Jl. Blimbing Indah Megah Blok C1, Malang Kota	-7.93692	112.65677	4	f
+Bank Antardaerah Ahmad Yani	Jalan Jenderal A Yani 20, Malang	-7.93959	112.64275	4	a
+Rumah Incess	Jalan Teluk Cendrawasih 30b, Malang	-7.92784	112.64976	4	
+Warung grogol	Jl. Raden Panji Suroso No.20, Malang Kota	-7.93332	112.64960	4	f
+Jalan Ikan Piranha Blok C	Jl. Ikan Piranha, Malang Kota	-7.93619	112.64390	4	
+Festival kopi araya	Pbi Araya, Malang Kota	-7.93525	112.65108	4	
+Festival kopi araya	Pbi Araya, Malang Kota	-7.93830	112.65437	4	
+Reven	Jalan Pahlawan 80, Malang Kabupaten	-7.92586	112.65517	4	
+Indomaret	Jalan Ikan Piranha Atas 220, Malang	-7.93283	112.64059	4	s
+Tanah arjosari	Perum, Malang Kota	-7.92346	112.65118	4	
+Havaland Property	PONDOK BLIMBING INDAH, Jl. Blimbing Indah Tim. II No.11 Blok, Malang Kota	-7.93855	112.65771	4	
+Fajar Daihatsu A Yani Malang	Jalan A Yani 140, Malang	-7.93634	112.64523	4	
+Chladianplast Malang	Jalan Plaosan Barat 62, Malang	-7.93954	112.64947	4	
+Istana Wallpaper	Perum Cakalang Royal Garden No.5, Malang Kota	-7.93047	112.64513	4	
+CV. Puncak Agro Mandiri	Puri Indah, Jl. Pahlawan No.Kav.44A, Malang Kota	-7.92342	112.65600	4	
+Playgroup TK Islam Azzahra	Jl. Blimbing Indah Megah No.3 Blok.C1, Malang Kota	-7.93748	112.65491	4	
+Rumah Bersalin Pemda Malang	JL R Jl. Raden Panji Suroso No.9, Malang Kota	-7.93218	112.65050	4	
+M2 Car Wash	Jalan Panji Suroso 16, Malang Kota	-7.93241	112.64980	4	
+Purnama Meubel	Jalan Ikan Piranha 35, Malang	-7.93600	112.64406	4	
+Ahass Sahabat Junior	Jl. Raden Panji Suroso No.18A, Malang Kota	-7.93384	112.64960	4	
+Salad Buah Khas Malang	Jalan Teluk Etna VII 98, Malang Kota	-7.93228	112.65308	4	f
+Maybank Finance	Malang Kota	-7.93516	112.64492	4	a
+MlakuO Travel Malang	Jl. Pahlawan Gg. II No.kav 48, Malang Kota	-7.92459	112.65228	4	
+Angkringan Candi Prambanan	Jl. Raden Intan No.52b, Malang Kota	-7.93127	112.65356	4	f
+Musholla Salafiyah	Jalan Jemur Wonosari Lebar 68, Malang	-7.92414	112.65176	4	m
+Mahkota Jaya Bhakti, spesialis karet kaca mobil malang raya	Jl. Pahlawan No.8, Malang Kota	-7.92388	112.65285	4	
+Arigako Takoyaki	Jl. Sumpil 2 No.30, Malang Kota	-7.93231	112.64388	4	f
+Penangkaran Kenari Merah	in, Jl. Ikan Piranha Blok F No.:15, Jl. Ikan Piranha No.15 b, Malang Kota	-7.93512	112.64419	4	
+Ultimate Garage	Jalan Polowijen 2 485, Malang	-7.92615	112.64133	4	
+Arsya Trans and Tour Organizer	Riverside Blok E-395, Malang Kota	-7.92379	112.64390	4	
+GPdI Betlehem Arjosari	Jl. Tlk. Etna XIV No.1, Malang Kota	-7.93359	112.65548	4	m
+Griya Karya Malang	Jalan Polowijen 2 Gang Arsumi 410C Blimbing, Malang Kota	-7.92618	112.64194	4	
+Sulis Maharani Kitchen	perum Jl. Istana Karang Asem No.kav 9, Malang Kota	-7.92121	112.64580	4	f
+Sempoa SIP & Baca Tulis SIP TC Araya	Jl. Blimbing Indah Megah No.D2 no 34, Malang Kota	-7.93640	112.65645	4	
+Puisi Rasa Kopi Malam	Jalan Simpang Borobudur 29, Malang	-7.93670	112.64153	4	c
+Bil's Hot Paint	Jalan Ahmad Yani Utara Gang. 3, Malang	-7.93979	112.64278	4	
+Yoshinoya - Courtyard Araya Malang	Courtyard Lt 2, Jl. Blimbing Indah Megah No.2, Malang Kota	-7.93549	112.65054	4	f
+jasa arsitek & desain interior malang	Jl. Cakalang No.48, Malang Kota	-7.93010	112.64651	4	
+Beruang Jaya	Jl. Tlk. Etna IX No.165, Malang Kota	-7.93293	112.65361	4	
+Haviera Decoupage	Perum The Arcadia Kav. 17, Jl. Plaosan Barat, Malang Kota	-7.93704	112.64778	4	
+RK Fashion	Jl. Satria Bar. No.394, RT.01/RW.02, Malang Kota	-7.92200	112.64874	4	
+KapanLagi Office	Malang Kota	-7.93494	112.65283	4	
+Sukur Dynamo	Jalan Pulosari I, Malang Kota	-7.93486	112.64589	4	
+Teh Celup Telang Tejapan	Jl. Lodan No.122A, Malang Kota	-7.93368	112.64018	4	f
+Kos Arjosari TC 27	Jl. Teluk Cendrawasih No.27, Malang Kota	-7.92834	112.65108	4	
+Widuri Catering	No.5 2 No, Jl. Simpang Borobudur Utara No.5 2 No, Malang Kota	-7.93795	112.64111	4	
+Mwcnublimbing	Jalan Raden Intan 103, Malang	-7.93067	112.65150	4	
+Milagros	The Balearjosari Residence, Jl. Pahlawan No.8 Blok B, RT.010, Malang Kota	-7.92405	112.65440	4	
+kuliahkaryawanstieindocakti	Malang	-7.93851	112.64965	4	
+Ijen Perwira PT	Jl. Simpang Panji Suroso No.18, Malang Kota	-7.93630	112.64951	4	
+Raf Houseware	Jl. Tlk. Pelabuhan Ratu No.127H, Malang Kota	-7.92864	112.65745	4	
+Sekolah Dasar Negeri Mojosari	Jalan Jenderal A Yani 115, Malang	-7.93901	112.64336	4	
+Kantor Kelurahan Bale Arjosari	Jalan Ahmad Yani Utara 34, Malang	-7.92369	112.65192	4	
+Camping Pramuka	Malang Kota	-7.92888	112.64701	4	
+Madrasah Diniyah Sabiilul Hidaayah	Jalan Teluk Pelabuhan Ratu 37, Malang Kota	-7.92855	112.65450	4	
+Takara Desain	Jl. Blimbing Indah Megah No.27 Blok P5, Malang Kota	-7.93926	112.65994	4	
+Kantor kapanlagi.com	Pondok belimbing indah blok A1-3 no.7, Malang Kota	-7.93407	112.64986	3	
+Sempoa 2 Tangan	Jl. Bund. Blimbing Indah, Malang Kota	-7.93713	112.65515	3	
+Omah Budaya Balearjosari	Jl. Simpang Satria Jl. Rw. I No.RT 7, Malang Kota	-7.92279	112.64957	3	
+A Yani Rumah Makan	Jalan Jenderal A. Yani 109, Malang	-7.93926	112.64273	3	f
+Griya jubah Al haramain Malang Toserba As Sunnah	Jl. A. Yani Gg. III No.4, Malang Kota	-7.93996	112.64246	3	
+Ms Glow Malang	Jl. Raden Panji Suroso Utara IA No.44, RT.03/RW.09, Malang Kota	-7.93865	112.65054	3	
+Opa Resto	Jl. Raden Panji Suroso No.4, Malang Kota	-7.93484	112.65025	3	f
+Buka Baju Gubuk Makan Bakso Keju	Jalan Ahmad Yani 16, Malang	-7.93032	112.64848	3	f
+Soto Ayam Lamongan Cak Gondronk	Jl. Raden Panji Suroso, Malang Kota	-7.93692	112.64988	3	f
+Po. Nusantara	Terminal Arjosari Dalam, Malang Kota	-7.92967	112.65035	3	
+Teluk Pelabuhan Ratu	Gang Gg. Kelurahan, Malang Kota	-7.92728	112.65350	3	
+PT Asahi Family Indonesia	Jalan Simpang Panji Suroso 5, Malang Kota	-7.93187	112.65115	3	
+Es Suket Ireng Kendedes	Malang Kota	-7.93064	112.64789	3	f
+Adika Bhakti Nugroho PT	Jalan Jenderal A Yani 20, Malang Kota	-7.93892	112.64366	3	
+Apa Aja OK	Dimana Aja OK, Malang	-7.92665	112.65031	3	
+Kumon Panji Suroso	Jl. Raden Panji Suroso No.96k, Malang Kota	-7.93690	112.64934	3	
+Telasih DigiPrint	Jl. Simpang Panji Suroso No.10 PBI A5, Malang Kota	-7.93430	112.65412	3	
+Bavaria Rotan	Jl. Raya Balearjosari No.7, Malang Kota	-7.92429	112.65134	3	
+SPS Pos PAUD Pelangi	Jalan Polowijen 2 iv/4, Malang Kota	-7.92793	112.64896	3	
+Sate Ayam Surya Pak Har	Jl. Ahmad Yani No.73A, Malang Kota	-7.93901	112.64327	3	f
+Serenade Music School	Polowijen Blimbing, Malang	-7.93578	112.65463	3	
+Dea Bakery Panji Suroso	Jalan Simpang Panji Suroso 10, Malang Kota	-7.93534	112.64979	3	
+Lamour Skincare Malang	Jalan Cakalang 1, Malang	-7.92865	112.64820	3	
+PT Bangun Sarana Mandiri Utama	Jl. Ikan Belida IV, Malang Kota	-7.93070	112.64053	3	
+PBI A1 No.5	Araya, Jl. Blimbing Indah Megah No.5 Blok A1, Malang Kota	-7.93530	112.65335	3	
+Golf Driving Range	Mueang Chiang Rai, Chiang Rai, Malang	-7.93916	112.65503	3	
+Warung Makan Jas Merah	Jl. Raden Panji Suroso, Malang Kota	-7.93148	112.65025	3	c
+Heritage Motor Co	Jl. Raden Panji Suroso No.99, Malang Kota	-7.93808	112.64995	3	
+Siantar Mobil Indonesia	Jalan Jenderal A Yani 92-94, Malang	-7.93394	112.64616	3	
+Toko Pakan burung & kucing flyover	depan dealer mobil daihatsu, Jl. Ahmad Yani, Malang Kota	-7.93220	112.64732	3	
+Kelompok Bermain Taman Kreatifitas Anak Sholeh Dunia Suzan	Jl. Blimbing Indah Megah No.33, Malang Kota	-7.93760	112.65836	3	
+Otak Otak Bandeng	Jl. Cakalang No.104, Malang Kota	-7.92978	112.64551	3	f
+Clift Travelindo	Unnamed Road, Malang Kota	-7.93675	112.64346	3	
+Ruang Lantaskim	Jalan Panji Suroso, Malang Kota	-7.93154	112.65027	3	
+Toko Batik Malang dTanbi	Jl. Ikan Piranha No.20 blok .J, Malang Kota	-7.93675	112.64327	3	
+SAM Toys	Jalan Pondok Blimbing Indah P/6, Malang	-7.93460	112.65160	3	
+Jl. Teluk Cendrawasih XIII/27, Arjosari, Blimbing, Kota Malang	Jl. Tlk. Cendrawasih XIII No.27, Malang Kota	-7.93224	112.65941	3	
+Rendang Jengkol	Jalan Ikan Hiu 2 33, Malang	-7.93516	112.64088	3	
+Jumper Aki 24 Jam	Gg. Perusahaan No.12 Blok A, Malang Kota	-7.93967	112.64426	3	
+Food Corner Plaza Araya	Jalan Blimbing Indah Raya, Malang Kota	-7.93702	112.65768	3	f
+Gd. Tehnik Mesin	VEDC, Jalan Teluk Mandar 5, Malang Kota	-7.92744	112.65501	3	
+Moiss Kursus Bakeri & Patiseri	Graha Kencana, Jl. Graha Kencana Sel. I No.18 cluster 1, Malang Kota	-7.92305	112.65427	3	
+Ytkc farm malang	Jl. Cakalang GG watu kenong 3 No.250, Malang Kota	-7.92895	112.64095	3	f
+Akeh Rombong	Jalan Raya Blimbing Indah, Malang Kota	-7.93740	112.65890	3	f
+Roda Jaya	Gg. Perusahaan, Malang Kota	-7.93968	112.64443	3	
+Bakso Lapangan Tembak Senayan	Jalan Ahmad Yani, Malang	-7.93940	112.64262	3	f
+Wedding Malang	Jalan Polowijen 2 469, Malang	-7.92634	112.64194	3	
+Jilbab Cantiq Malang	Jalan Ikan Piranha 6, Malang	-7.93633	112.64439	3	
+Unggul	Jl. Raden Intan No.531, Malang Kota	-7.93200	112.65529	3	
+Dekopinda Kota Malang	Jalan Raden Panji Suroso 3, Malang	-7.93118	112.65051	3	
+Apotek Catur Farma	Jalan R. Panji Suroso 23, Malang	-7.93324	112.64996	3	h
+Sanjaya Rentcar Malang	Jl. Pulosari IV No.21, Malang Kota	-7.93402	112.64716	3	
+Parkir Motor Barokah	Jl. Raden Intan No.4, RT.4 RW3, Malang Kota	-7.93292	112.65855	3	p
+Kang Noer	jl. adi setia RT.4 RW.1, Malang	-7.92322	112.65125	3	
+Praktek Dokter Spesialis Anak Dr. dr. Ayling Sanjaya,M.Kes.,SpA(K)	Jl. Blimbing Indah Megah No.5 Blok G4, Malang Kota	-7.93963	112.65906	3	h
+Es Teler 77	Jalan Blimbing Indah Megah 2, Blimbing, Kota Malang, Indones	-7.93289	112.64970	3	f
+Kerajinan Rotan Pak Por	Gg. 2, Malang Kota	-7.93771	112.64569	3	
+KA Sanitary Wares	Jl. Bund. Blimbing Indah No.C1/8, Malang Kota	-7.93715	112.65514	3	
+Jasa Skripsi Olah Data Malang RR Statistics	Puri Indah, Jl. Pahlawan No.27, Malang Kota	-7.92415	112.65528	3	
+Warung Cak Uus	Jl. Sumpil 1 No.9D, RT.4/RW.5, Malang Kota	-7.93461	112.64486	3	f
+Sewa Kasur Malang KSOOR	Jalan Teluk Pelabuhan Ratu 156, Malang	-7.92977	112.65633	3	
+Kantor Pengacara MRP Law Office	Jl. Riverside No.373 Blok E, Malang Kota	-7.92435	112.64416	3	
+Leyeh-leyeh area BRI Martadinata Malang	Jalan RE Martadinata, Malang Kota	-7.93925	112.64978	3	
+Family plafon pvc malang	jl. Raden Panji Suroso No.76 , Purwodadi, kec. belimbing kot	-7.92668	112.65038	3	
+Pixiu Clothing	Jl. Ikan Piranha Atas Perum Mustika Piranha No.Kav. A12, Malang Kota	-7.93191	112.64063	3	
+Venny Cake And Catering	Jl. Ikan Piranha G No.49, Malang Kota	-7.93488	112.64334	3	f
+Piranha Green Park kav 14	Perumahan pandawa green park, Malang	-7.93142	112.64022	3	
+Binbintang Kidshop Store	Jl. Ikan Piranha No.64j Blok. K, Malang Kota	-7.93464	112.64335	3	
+Mbak Kayis	Jalan Cakalang 246, Malang	-7.92716	112.64046	3	
+Isnaini - Deutschnesia	Griya Damai Sejahtera 19, Malang	-7.92146	112.64085	3	
+Besek Warna - Malang	Jl. Mangun sarkoro No.48, Jodipan, Kec. Blimbing, Kota Malan	-7.92668	112.65038	3	
+Tri Sunhadji Shuttlecock	Jalan Teluk Pelabuhan Ratu 14F, Malang	-7.92889	112.65514	3	
+Rizki Omoway Malang	Jalan Simpang Panji Suroso 15, Malang	-7.93272	112.65051	3	
+BIDAN | Sumidjah, S.Keb.,Bd	Jalan Plaosan Barat 26, Malang	-7.93758	112.64812	3	h
+Smk Kesehatan Kendedes	Jalan R Panji Suroso 6, Malang	-7.93857	112.64986	3	
+SD Negeri 01-01 Balearjosari	Jalan Bale Arjosari 1, Malang Kota	-7.92229	112.65181	3	
+The Piranhaz Outfit	Jl. Ikan Piranha Atas, Malang Kota	-7.93172	112.64022	3	
+Fantasyndrome	Jl. Pahlawan, Malang Kota	-7.92526	112.65437	3	
+PT. Bintang Mas Wijaya	JL. Sidorahayu, Malang Kota	-7.93824	112.64457	3	
+Klin Labs	Jalan R Panji Suroso 5, Malang	-7.93122	112.65044	3	
+Mxm Sport Shop	Jalan Blimbing Indah Tengah 5 B3, Malang	-7.93616	112.65263	3	

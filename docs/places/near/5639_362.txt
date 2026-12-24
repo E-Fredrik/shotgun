@@ -1,0 +1,597 @@
+Shell	591 Jalan Kenjeran, Mulyorejo, Surabaya	-7.25041	112.78758	9	g
+Hotel Dafam Pacific Caesar	Jl. Dr. Ir. H. Soekarno No.45C, Surabaya	-7.25887	112.78284	9	
+Super Indo Kenjeran	Pertokoan Kenjeran Indah, Jl. Kenjeran No.564 - 572, Surabaya	-7.25223	112.79167	9	f
+Paroki St.Marinus Yohanes	Jalan Memet Sastra Wirya 1, Surabaya	-7.24741	112.79055	9	m
+GBI Gosyen Blessing Kenjeran	Jl. Kenjeran No.612c, Surabaya	-7.25268	112.79322	9	m
+Grace Setia Hotel	Jl. Dr. Ir. H. Soekarno KM.158 No.47, Surabaya	-7.25916	112.78265	9	
+Honda Royal Kenjeran	Jalan Kenjeran 621, Surabaya	-7.25078	112.78884	9	
+RSIA Kendangsari MERR Surabaya	Jl. Dr. Ir. H. Soekarno No.2, Surabaya	-7.25051	112.78377	9	h
+Santa Lorent Primary School	Jl. Kalijudan Madya II No.7, Surabaya	-7.25104	112.78313	9	
+Auto2000 Kenjeran	Jl. Kenjeran No.522-524, Surabaya	-7.25094	112.78714	9	
+Filadelfia School	Jl. Babatan Pantai Ut. No.11 A-C, Surabaya	-7.25250	112.79033	9	
+Starbucks Coffee Kenjeran	Surabaya	-7.25181	112.79044	9	c
+Pura Segara Surabaya	Jalan Memet Sastrowiryo 1A, Surabaya	-7.25207	112.79314	9	
+Nasi Campur Khas Makassar Nona Lanny	Jl. Babatan Pantai Utara XIII No.25-A, Surabaya	-7.25549	112.78703	9	f
+Anugerah Furniture Surabaya	Jl. Kenjeran No.610, Surabaya	-7.25249	112.79318	9	
+Surabaya Car Wash	No.641a18, Jl. Kenjeran, Surabaya	-7.25251	112.79459	9	
+Suzuki Kenjeran Surabaya	Jalan Kenjeran 452A, Surabaya	-7.24867	112.78159	9	
+Bonek Warkop Lebak Van Java	Jl. Lebak Indah Utara No.60, Surabaya	-7.24093	112.78156	9	c
+Victory Sport	Jalan Babatan Pantai Barat I No. 81, Dukuh Sutorejo, Surabaya	-7.25601	112.79053	9	
+Masjid Ar-Rahmah	Jl. Babatan Pantai Bar III No.1, Surabaya	-7.25652	112.79040	9	m
+Smésta Coffee & Dining	Jalan Kalijudan 168, Surabaya	-7.25936	112.78336	9	c
+KH Audio - Ko Hendra	KH Audio Ruko No 8H Apartemen Puncak Dharmahusada\nJl. Dr. I, Surabaya	-7.25429	112.78242	9	
+PT Sejahtera Buana Trada	Raya Jl. Kenjeran No.552 - 554, Surabaya	-7.25241	112.79071	9	
+Maxipro	Jl. Lebak Sari No 28 Pergudangan Lebak Sari Kav AA, Surabaya	-7.24630	112.78036	9	
+W Arena Surabaya	The Grand Kenjeran, Kalijudan, Mulyorejo, Surabaya	-7.25219	112.78648	9	
+bakso putra mantap	Jalan Kenjeran 490, Surabaya	-7.24980	112.78381	9	f
+pusat suzuki jatim	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	9	
+STI Vihāra Eka Dharma Loka	Jl. Babatan Pantai Utara IX No. 67, Surabaya	-7.25514	112.79195	9	m
+SMP Negeri 18 Surabaya	Jl. Bambang Sutoro, Surabaya	-7.24297	112.78987	9	
+Infinity Education	Jl. Kenjeran No.486-A, Surabaya	-7.24961	112.78293	9	
+Bakoel Botol	Jl. Lb. Tim. Asri No.82, Surabaya	-7.24792	112.78873	9	
+PT.Metro Abdibina Sentosa	Jalan Raya Gading Pantai 31, Surabaya	-7.24816	112.78978	9	
+Pets N Plants ID	Jalan Kenjeran 639, Surabaya	-7.25178	112.79221	9	
+Pantai Kenjeran, Surabaya, Jawa Timur	Kota Surabaya, Jawa Timur	-7.24225	112.79330	9	
+Rumah Sakit Mitra Keluarga Kenjeran	Jl. Kenjeran No.506, Surabaya	-7.25150	112.78495	9	h
+Piting Kerang	Jl. Dr. Ir. H. Soekarno No.10, Surabaya	-7.25351	112.78261	9	f
+Warna Tata Jaya. PT	Jl. Kenjeran No.557, Surabaya	-7.24970	112.78495	9	
+BCA Babatan Pantai	Jl. Babatan Pantai No.02-T, Surabaya	-7.25217	112.79131	9	a
+Bon Ami	Jalan Babatan Pantai Utara II 2, Surabaya	-7.25323	112.78934	9	f
+Bubur Ayam Cianjur Mang Kabayan	MS-21, Jl. Mulyosari Prima No.42, Surabaya	-7.25971	112.79926	9	f
+Wuling Motors Indonesia	Jalan Kenjeran 605, Surabaya	-7.25097	112.78938	9	
+Tintin Salon	Jl. Lb. Rejo II No.,60a, Surabaya	-7.24084	112.78108	9	
+Gereja GKT Anugerah	Jalan Babatan Pantai Utara V 6, Surabaya	-7.25399	112.79036	9	m
+GKA Gracia Gading Pantai	Jl. Gading Pantai Besar No.8-10, Surabaya	-7.24834	112.79057	9	m
+Depot Anin	Surabaya	-7.25015	112.79306	9	f
+No Label Distro & Gemstone	Jalan Lebak Rejo II 3, Surabaya	-7.24024	112.78097	9	
+SMK PGRI 4 Surabaya	Jl. Kalijudan IX No.26-28, Surabaya	-7.25550	112.78433	9	
+The Grand Kenjeran	Jl. Babatan Pantai, Surabaya	-7.25287	112.79257	9	
+Bakul Mie Surabaya	Jalan Kenjeran 452A, Surabaya	-7.24892	112.78046	9	f
+UD Tiga Saudara	Jl. Kalijudan No.184 A, Surabaya	-7.25499	112.78144	9	
+Masjid Sholihin	Sukolilo VI No.19, RT.004/RW.02, Surabaya	-7.24135	112.79839	9	m
+Golden Lian	Jl. Babatan Pantai No.23, Surabaya	-7.25370	112.79250	9	f
+Lebak Indah Town House	Jalan Lb. Indah Town House, Surabaya	-7.24222	112.78078	9	
+Alfamart	Jl. Kalijudan No.194, Surabaya	-7.25509	112.78194	9	s
+Warung Apung Rahmawati Kenjeran	Jl. Wiratno No.53E, Surabaya	-7.24813	112.79261	9	f
+Mi Kh. Romly Tamim	Jl. Pantai Kenjeran No.01, Surabaya	-7.24033	112.79533	9	
+Mesach Dentistry	Jl. Dr. Ir. H. Soekarno No.193, Surabaya	-7.25463	112.78233	9	h
+Warung Dimsum Mbledos	Jalan Ir. Soekarno 162, Surabaya	-7.25951	112.78259	9	f
+Surabaya Diabetic Foot Clinic	Jl. Kenjeran No.506, Surabaya	-7.25107	112.78497	9	
+SD Bahari Muhammadiyah 9	Jalan Sukolilo 104, Surabaya	-7.24079	112.79808	9	
+Graha PPAL	Jl. Abdul Latif No.1, Surabaya	-7.24110	112.79381	9	
+Hasem Warung Nasi	Jl. Raya Sutorejo No.222, Surabaya	-7.25981	112.79308	9	f
+Warkop Artika	Jl. Dr. Ir. H. Soekarno No.45, Surabaya	-7.25828	112.78220	9	c
+Scoliosis Surabaya	Jl. Mulyosari Timur No.83, Surabaya	-7.25970	112.79888	9	
+Habibie Jaya Petshop	Jl. Labansari No.135, Surabaya	-7.25972	112.79191	9	
+Kurma Haji	Jl. Raya Mulyosari, Surabaya	-7.25909	112.79503	9	s
+Depot Mayar Djaya	Jalan Kenjeran ruko komplek auri, RW.05, Surabaya	-7.25257	112.79483	9	f
+Kedai Mas Bro	No Jl. Raya Mulyosari No.29, Surabaya	-7.25998	112.79557	9	f
+Berkat Karunia Jaya	Jalan Kalijudan Asri 31, Surabaya	-7.25473	112.78101	9	
+Stellar way	Jl. Babatan Pantai Ut, Surabaya	-7.25257	112.78998	9	
+PT Manohara Asri Distribusi	Jl. Kenjeran No.546, Surabaya	-7.25144	112.78894	9	
+Ness Coffee	Jl. Kenjeran No.474, Surabaya	-7.24985	112.78385	9	c
+Ejji Coffee Corner District 25 Kenjeran	Ruko One Five Lane Grand Kenjeran Blok P, Surabaya	-7.25377	112.78925	9	c
+ChefMate Chocolate Kitchen	Jl. Kenjeran, Surabaya	-7.25136	112.78903	9	f
+Saisei Reflexology	Ruko One Five Lane, Jl. Babatan Pantai Ut, Surabaya	-7.25373	112.78925	9	
+Warkop Si Kembar	Jl. Lb. Jaya Utara No.62B, Surabaya	-7.24087	112.78117	9	c
+Gugun Suzuki	Jalan Kenjeran 552, Surabaya	-7.25179	112.79037	9	
+Lieza Yap Salon Spa Bridal	Ruko paling kiri , sebelah FITNESS dan ALFAMART, Ruko, Jl. L, Surabaya	-7.24067	112.78139	9	
+Kopitiam Akhai	Jl. Babatan Pantai No.4, Surabaya	-7.25277	112.79243	9	c
+Chyntia Plastik	Jl. Kenjeran No.570, Surabaya	-7.25292	112.79482	9	
+Mracang Market	Jalan Kalisari 3, Surabaya	-7.25873	112.79470	9	f
+KCP Bank BCA Kenjeran	Jl. Kenjeran, Surabaya	-7.25747	112.79449	9	a
+Kedai Soto Ayam Lamongan Cak Juri	Jl. Raya Tempurejo No.2B, Surabaya	-7.25352	112.79533	9	f
+Grand Peninsula Park	Dukuh Sutorejo, Kec. Mulyorejo, Surabaya	-7.25970	112.79295	9	
+Pura Agung Segara Kenjeran	Jalan Memet Sastrowiryo 1A, Surabaya	-7.24023	112.79037	9	m
+Jerami Resto Surabaya	Jalan Kenjeran 534, Surabaya	-7.25177	112.79027	9	f
+Fatsa cell	Sukolilo VII No.1, Surabaya	-7.24124	112.79790	9	f
+KB Avicenna	Sukolilo IV No.14, Surabaya	-7.24180	112.79835	9	
+Sdn Kenjeran 2 48	Jl. Pantai Kenjeran No.1, Surabaya	-7.24034	112.79533	9	
+WARKOP 56	Jl. Lebak Permai I Utara No.59, Surabaya	-7.24069	112.78010	9	c
+Doncell Store	Jl. Wiratno No.42 a, Surabaya	-7.24491	112.79309	9	
+Pt. Lestari Abadi Sakti	Perum. Pantai Mentari Blok N-24 Kenjeran, Surabaya	-7.25079	112.78706	9	
+PAUD Laskar Pelangi	Jalan Lebak Timur Gang XI, Surabaya	-7.24943	112.78622	9	
+BYD Surabaya Jatim	Jalan Kenjeran 589, Surabaya	-7.24862	112.78223	8	
+Kursus Bahasa Tionghoa Shhs	Kenjeran Park, Surabaya	-7.24953	112.79835	8	
+Pantai Mentari	Jalan Abdul Latif 2, Surabaya	-7.24035	112.79346	8	
+Mbahe Cafe	Jl. Kalijudan No.177, Surabaya	-7.25518	112.78098	8	c
+Sajira Ekspedisi Surabaya	Jl. Kenjeran No.581A, Surabaya	-7.25024	112.78662	8	
+UNCLE HO Barbershop	Jl, Jl. Lb. Rejo II No.59C, Surabaya	-7.24079	112.78085	8	
+Bubur Hokkien Surabaya	Jalan Babatan Pantai 21, Surabaya	-7.25362	112.79256	8	f
+toko mobil suzuki	jl kenjeran 552.554 surabaya	-7.25085	112.78738	8	
+Teknik Kimia Universitas Katolik Widya Mandala Surabaya	jl Kalijudan no.37, Surabaya	-7.25485	112.78300	8	
+CRSpeed Toko Ban Motor	Toko ban, Jl. Dr. Ir. H. Soekarno No.10, Surabaya	-7.25300	112.78287	8	
+Body Master Gym	Jl. Lebak Indah Utara No.57B, Surabaya	-7.24063	112.78141	8	
+Polsek Mulyorejo	Jl. Labansari No.28A, Surabaya	-7.25846	112.79239	8	
+Subur Jaya Perkasa	Jalan Karang Empat Timur II 58, Surabaya	-7.25417	112.78078	8	
+CV. Sentral Fastindo	Jl. Lebak Timur Indah XI No.4, Surabaya	-7.24553	112.78178	8	
+Bakso Cak Subiyanto	Jl. Sukolilo Lor No.15, Surabaya	-7.24073	112.79681	8	f
+Kedai Kopi Deswita	Jl. Kalijudan VIII C blok n, RW.3, Surabaya	-7.25536	112.78222	8	c
+Carnivora	Jl. Lb. Indah Jaya I No.7, Surabaya	-7.24157	112.78326	8	
+Warung Nelayan	Jl. Mulyosari Prima Utara No.28, Surabaya	-7.25826	112.79784	8	c
+GLÁM	Soho Waterplace A27, Apartemen Waterplace Pakuwon Indah, Surabaya	-7.24857	112.79002	8	
+Rumah Makan Babatan	Jl. Babatan Pantai No.2J, Surabaya	-7.25229	112.79193	8	f
+Giras Kopi Gusdur Kalijudan	Jl. Kalijudan No.191, Surabaya	-7.25491	112.78195	8	c
+GPIB Nazareth Surabaya	Kompleks-TNI-AL Kenjeran, Jl. Wiratno No.40, Surabaya	-7.24542	112.79304	8	m
+Masjid Baitul Makmur	Jl. Raya Mulyosari No.26, Surabaya	-7.25887	112.79538	8	m
+PT. Indal Aluminium Industry Tbk	PT Indal Aluminium, Sidoarjo	-7.24499	112.78500	8	
+Bagoes Honda surabaya	Jalan Kenjeran 621, Surabaya	-7.25097	112.78938	8	
+SD Negeri New Sukolilo	Jl. Pantai Kenjeran No.31-33, Surabaya	-7.24058	112.79624	8	
+Karang Empat Timur I No. 71	Jalan Karang Empat Timur I 71, Surabaya	-7.25369	112.78157	8	
+SD Muhammadiyah 9 Surabaya	Jalan Sukolilo 6 100, Surabaya	-7.24147	112.79800	8	
+Toko Krupuk Indah Surabaya	Jalan Sukolilo 26, Surabaya	-7.24724	112.79736	8	f
+The Acorn Cafe	Jalan Babatan Pantai Utara X ii/18, Surabaya	-7.25287	112.79050	8	f
+Bakso Cak Ateng	Jl. Kenjeran No.486c, Surabaya	-7.24963	112.78300	8	f
+Pizza one	Jalan Kalijudan 208, Surabaya	-7.25513	112.78165	8	f
+Beni Toko	Jalan Kenjeran 56, Surabaya	-7.24840	112.78239	8	f
+Persewaan Kuda dan Peternakan Kuda Surabaya	Jl. Larangan III No.36, RT.001/RW.01, Surabaya	-7.24707	112.79781	8	
+Warung cantika	Jl. Sukolilo VIII No.1, RT.005/RW.02, Surabaya	-7.24100	112.79783	8	f
+Warung Cak Ali dan Es Teller Khas Surabaya	Surabaya	-7.25293	112.79492	8	f
+Ferrary Motor	Jl. Raya Mulyosari Blk. A No.7, RT.000/RW.00, Surabaya	-7.25864	112.79574	8	
+Warkop Tempurejo	Jl. Raya Tempurejo No.44, Surabaya	-7.25656	112.79582	8	c
+Fitrah Wuling Wiyung Surabaya	Jalan Wiyung 101, Surabaya	-7.25081	112.78876	8	
+Alindexbox. PT	JL. Kalijudan Madya I 11-15, Kaliyudan, Mulyorejo, Surabaya,	-7.25035	112.78293	8	
+SD Hang Tuah 06	Jalan Memet Sastrowiryo 5, Surabaya	-7.24133	112.79051	8	
+New Dizzi Interior	Jalan Raya Kenjeran 623, Surabaya	-7.25068	112.78938	8	
+Parkit dan Lovebird Ring KZR93 Surabaya	Pantai Kenjeran Surabaya	-7.24298	112.79847	8	
+PangKupang Suroboyo	Jl. Sukolilo Lor No.1, Surabaya	-7.24102	112.79758	8	f
+Gading Puri Perkasa PT	Jl. Kenjeran No.61760114, Surabaya	-7.25041	112.78848	8	
+Sahabat Baru	Jalan Lebak Timur Asri 79, Surabaya	-7.24941	112.78450	8	
+Toolkit Hardware	Jl. Dr. Ir. H. Soekarno No.30, Surabaya	-7.25782	112.78109	8	
+Agen Wish Kalijudan	No., Jl no.24, Jl. Kalijudan VIII, Surabaya	-7.25659	112.78082	8	s
+Hairlina	Jalan Lebak Timur VI/23-27, Surabaya	-7.24880	112.78524	8	
+Kolam Pancing Alami	Jl. Merr Kalijudan No.19C, Surabaya	-7.25656	112.78241	8	
+Komplek TNI AL KENJERAN SURABAYA	komplek tni al kenjeran, Surabaya	-7.24280	112.79197	8	
+Victory Toys	Jl. Kenjeran No.506, Surabaya	-7.25203	112.78513	8	
+RK Garage	Jl. Kenjeran No.525, Surabaya	-7.24913	112.78252	8	
+PT. Santoso Teguh Sakti Surabaya	Jalan Kenjeran 633, Surabaya	-7.25104	112.79078	8	
+Bladio Store	Ruko Blok 7D Lt. 2 Puncak, Jl. Dharmahusada Indah Timur Jl. , Surabaya	-7.25834	112.78116	8	
+Babershop Pojur pole	Jl. Kenjeran No.486-B, RT.003/RW.14, Surabaya	-7.24959	112.78268	8	
+Gereja Kristen Injil Nusantara ( G.K.I.N )	Surabaya	-7.24015	112.78250	8	m
+Warung Seafood	Jl. Raya Tempurejo No.44, Surabaya	-7.25656	112.79582	8	f
+Satelit Electronics	Mulyosari utara III, Surabaya	-7.25856	112.79713	8	
+Bakso Mercon Prasmanan Surabaya	Jl. Raya Tempurejo No.63, Surabaya	-7.25688	112.79597	8	f
+Kopi Janji Jiwa Surabaya	Jalan Kalijudan Indah XVIII 89A, Surabaya	-7.25937	112.78200	8	c
+Kenjeran Park	Jalan Pantai Ria Kenjeran Kenjeran Bulak Kenjeran Kec. Bulak, Surabaya	-7.24814	112.79903	8	
+UD.Jaya Mapan Elektrik	Jalan Dokter Ir. Haji Soekarno No.22A, Kalijudan, Kecamatan , Surabaya	-7.25733	112.78201	8	
+RPJ Terpal - Distributor Terpal Surabaya	Jl. Mulyosari Prima Blok MS-23 No.46, Kalisari, Kec. Mulyore, Surabaya	-7.25800	112.79916	8	
+IQOS Partner Bare Coffee Grand Kenjeran	Jl. Babatan Pantai Ut. No.2, Kalijudan, Kec. Mulyorejo, Kota, Surabaya	-7.25322	112.78937	8	f
+Western Union	Jl Tugiman 1, Komplek Kenjeran Bulak, Surabaya	-7.24775	112.79268	8	
+Gereja Katolik Santo Marinus Kenjeran	Surabaya	-7.24744	112.79034	8	m
+Lili Food. UD	Jl. Babatan Pantai Utara IX No.26, Surabaya	-7.25509	112.79089	8	f
+Angelina Salon	Jl. Kalijudan Asri No.92, Surabaya	-7.25494	112.78094	8	
+Terapi Al Hayyan	Jalan Kalijudan Taruna V 14, Surabaya	-7.25528	112.78020	8	
+CGM.11	Kenjeran Permai 512U, Surabaya	-7.25275	112.78534	8	
+Indi Kopi Kenjeran	Jl. Kenjeran No.635, Surabaya	-7.25143	112.79122	8	c
+Muslimah Toko	Jalan Sukolilo V 20, Surabaya	-7.24288	112.79762	8	f
+Alaska UD	Jalan Lebak Indah 66-68, Surabaya	-7.24314	112.78112	8	
+Pasar Tradisional Tempurejo	Jalan Tempurejo, Surabaya	-7.25605	112.79523	8	
+GBI Jemaat Kasih	Jalan Kalijudan 4, Surabaya	-7.25617	112.78004	8	
+Fisioterapi Niniek Soetini & Team	Jalan Mulyosari Mas 69, Surabaya	-7.25922	112.79843	8	
+Toko Rinny	Jalan Sukolilo VIII No.4, Surabaya	-7.24114	112.79793	8	s
+Nasi Kulit Ilegal Timur	Jl. Dr. Ir. H. Soekarno No.36, Surabaya	-7.25905	112.78214	8	f
+Bengkel Las WISNU lestari jaya welding	rt 5 / rw 5 dsn. krajan ds. gesikan kec. pakel, Surabaya	-7.25417	112.78600	8	
+Mie Cawan	Lb. Tim. V No.17, Surabaya	-7.24841	112.78537	8	f
+Klinik Dokter Ayoman Keluarga	Jl. Sutorejo Prima Utara No.PDD 1, Surabaya	-7.25953	112.79387	8	h
+Pusdiklat Hanudnas TNI AU	Jalan Wiratno 1, Surabaya	-7.24754	112.79272	8	
+ARM Clothing	Jl. Lebak Arum IV No.115, RT.005/RW.14, Surabaya	-7.25070	112.78165	8	
+Toyota Surabaya	Jalan Kenjeran 524, Surabaya	-7.25100	112.78709	8	
+GOR Pacific Caesar	Jalan raya gading pantai 1A, Surabaya	-7.24701	112.79094	8	
+Hansel Suzuki Surabaya	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	8	
+Sanberto Tattoo Studio	Jl. Dr. Ir. H. Soekarno No.196, Surabaya	-7.25440	112.78218	8	
+Gsja Imanuel Babatan	Jl. Babatan Pantai No.27, Surabaya	-7.25394	112.79249	8	m
+Dealer Suzuki Kenjeran	Raya Jl. Kenjeran No.552 - 554, Surabaya	-7.25241	112.79071	8	
+Angkringan Sanberto	Jl. Dr. Ir. H. Soekarno No.196a, Surabaya	-7.25447	112.78221	8	c
+PetsNPlants.id Store & Urban Farm	Jl. Kenjeran, Surabaya	-7.25178	112.79221	8	
+Crown AutoCars	Bursa Kk Mobil, Jalan Ratna 14, Surabaya	-7.25938	112.79826	8	
+Gent's Barber Shop	Ruko, Jl. Babatan Pantai Jl. Kenjeran No.598, Surabaya	-7.25244	112.79264	8	
+Kelurahan Dukuhsutorejo	Surabaya	-7.25694	112.79306	8	
+Deedie Honda Kenjeran	Jalan Kenjeran 621, Surabaya	-7.25105	112.78957	8	
+Cozy Printing	Jalan Kenjeran 549, Surabaya	-7.24941	112.78368	8	
+Kenzou Drive Thru Car Wash	Sebelah klinik Ayoman Keluarga, Jl. Kalisari Timur No.2, Surabaya	-7.25955	112.79415	8	
+Lebak Indah Asri	Komplek Kenjeran, Surabaya	-7.24329	112.78162	8	
+Hotel O Koh Wat Homestay Syariah	Lebak Arum IV No.71 - 72, RT.006/RW.14, Kalijudan, Kec. Muly	-7.25076	112.78198	8	
+Star Cargo Merr Kalijudan	SPBU, Belakang, Jl. Dr. Ir. H. Soekarno Jl. Merr Kalijudan, Surabaya	-7.25751	112.78284	7	
+Kolam Tirta Lestari	JL. Memed, No. 3-5, Kenjeran, Surabaya	-7.24596	112.79042	7	
+Fastrata Buana	Jl. Kenjeran No.559, Surabaya	-7.24981	112.78528	7	
+Bakso Bonek and Mie Ayam	Jl. Kenjeran No.750, Surabaya	-7.25296	112.79499	7	f
+Masjid al-Miraj	Surabaya	-7.25093	112.79380	7	m
+Saudara Teknik	Jalan Bulak Kenjeran 1, Surabaya	-7.24873	112.79070	7	
+Kanjeng Park	Jalan Sukolilo V 3, Surabaya	-7.24270	112.79797	7	
+Anam Honda Kenjeran	Jalan Kenjeran 621, Surabaya	-7.25092	112.78886	7	
+Terminal Kenjeran Surabaya	Jl. Joyoboyo, Surabaya	-7.24092	112.79466	7	
+lapangan kuliner AURI jln wiratno	Surabaya	-7.25044	112.79298	7	f
+Masjid Nurul Islam	Jl. Kalijudan No.226, RT.005/RW.06, Surabaya	-7.25534	112.78350	7	
+Kaijudan X No. 8	Jl. Kalijudan X No.8, Surabaya	-7.25486	112.78477	7	
+UD Tidur Nyenyak	Jl. Kenjeran No.610-B, Surabaya	-7.25250	112.79316	7	
+Paud Berkarakteristik Bahari	Jalan Sukolilo 6 100, Surabaya	-7.24122	112.79823	7	
+CS Dental Pantai Mentari	Komplek Pantai Mentari The Havens Blok P63, Kenjeran, Surabaya	-7.25185	112.79251	7	h
+Gor Pasific	Jalan Raya Gading Pantai 1, Surabaya	-7.24947	112.78985	7	
+Klinik Fisioterapi Mulyosari	Jl Mulyosari Timur No 69, Surabaya	-7.25923	112.79846	7	
+Ayam Bakar Primarasa	Jl. Dr. Ir. H. Soekarno No.30-32, Kecamatan Mulyorejo	-7.25816	112.78120	7	f
+Warung Barokah	Jalan Dr Ir Haji Soekarno 19, Surabaya	-7.25710	112.78237	7	f
+Ayam geprek labansari	Jalan Labansari 44, Surabaya	-7.25696	112.79224	7	f
+Warkop Lancar Wae | Cak Yusak	Jl. Kalijudan no.182 | Cak Yusak, Surabaya	-7.25529	112.78127	7	c
+Mie Cetarrrrrr & Nasi Goreng Jotos	Jl. DR. Ir. H. Soekarno No. 210, Surabaya	-7.25552	112.78252	7	f
+Homestay Kalijudan	Villa Kalijudan Indah J-21, Surabaya	-7.25496	112.78386	7	
+Apotek K 24	Dr. Ir. H. Soekarno 193 E-1, Surabaya	-7.25484	112.78226	7	h
+Resep Ndeso	Jl. Dr. Ir. H. Soekarno No.10, Kalijudan, Kec. Mulyorejo, Su, Kecamatan Mulyorejo	-7.25434	112.78243	7	f
+Satu Dental Surabaya Kenjeran	Jl. Dr Ir H Soekarno, No 195A/B, MERR,Kalijudan, Surabaya	-7.25443	112.78273	7	h
+Ayam geprek moome	Jalan Kalijudan 241, Surabaya	-7.25451	112.78408	7	f
+THP Coffee and Eatery	Jalan Dr. Ir. H. Soekarno 8C, Kalijudan, Mulyorejo, Surabaya	-7.25328	112.78257	7	c
+Annyeong Market	Jl Babatan Pantai Utara no2 Grand Kenjeran, Kecamatan Mulyorejo	-7.25383	112.78970	7	f
+Teazzi	Babatan Pantai Utara No. II, Surabaya	-7.25320	112.78967	7	c
+Peek A Boo	Babatan Pantai Utara 2 No 8, Surabaya	-7.25324	112.78971	7	
+Kotalama	One Five Shopping Lane, Surabaya	-7.25336	112.78928	7	f
+Depot GOLDEN YEN	Jl. Raya Babatan Pantai No. 23, Surabaya	-7.25363	112.79260	7	f
+Waroeng Delima	Jl. Babatan Pantai Utara, Kecamatan Mulyorejo	-7.25469	112.78963	7	f
+Bank Central Asia	Jalan Babatan Pantai 2, Surabaya	-7.25217	112.79131	7	a
+Agen suzuki terpercaya	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	7	
+Firman Suzuki Trada	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	7	
+Tecky Suzuki Jatim	Jalan Kenjeran 552, Surabaya	-7.25222	112.79063	7	
+Apotek Alba Medika	Babatan Pantai 1A, Surabaya	-7.25262	112.79271	7	h
+Go Jie Mei Kopi Tiam	Jl. Babatan Pantai Utara 4, Kecamatan Mulyorejo	-7.25267	112.79134	7	c
+TK PKK Kalijudan	Kalijudan 132, Surabaya	-7.25272	112.78652	7	
+Bank mandiri Kenjeran WhatsApp:083161811440	Jl raya kenjeran, Surabaya	-7.25238	112.78288	7	a
+Canting Restaurant	Hotel Dafam Pacific Caesar Surabaya, Lt. 2	-7.25891	112.78268	7	f
+Planet Ban Sutorejo Dukuh Sutorejo	Jl. Raya Sutorejo No 214, RT.03/RW 07,Kec. Mulyorejo, Kota Surabaya	-7.25984	112.79277	7	
+Home Legacy	Jl. Lebak Timur 3C No.30, Kecamatan Tambaksari	-7.24794	112.78432	7	
+Lion Parcel - Sutorejo Prima	Jalan Sutorejo Prima Utara Pdd 6,Kel. Kalisari, Kota Surabaya	-7.25947	112.79385	7	
+Toko krupuk ANJANI	jalan sukolilo sukorejo no 31, Surabaya	-7.24653	112.79645	7	f
+Gereja Katolik St Marinus Yohanes	Jalan Memet Sastrowiryo 1, Surabaya	-7.24073	112.79072	7	m
+Mizell Honda Kenjeran	Jalan Kenjeran 621, Surabaya	-7.25092	112.78886	7	
+Alfian Wuling Perdana Kenjeran	Jalan Kenjeran 619, Surabaya	-7.25081	112.78876	7	
+Surya Mas Plastics	Lebak Indah 43, Surabaya	-7.24315	112.78162	7	
+Nasi Bigul Pura Segara	Jalan Memet Sastrowiryo 61, Kompleks Kenjeran, Bulak, Suraba	-7.24143	112.79085	7	f
+Nasgor Cak Tro	Mulyosari, Surabaya	-7.25905	112.79577	7	f
+Bli Jo Nasi Campur Halal Khas Bali	Ruko Sutorejo Prima Utara Blok PDD-3, Surabaya	-7.25977	112.79388	7	f
+Angkringan JJ	Jalan Kenjeran 480, Surabaya	-7.24951	112.78252	7	f
+PT. Fastrata Buana	Jl. Kenjeran 559, Surabaya	-7.24257	112.78505	7	
+Gereja Katolik Santo Marinus Yohanes	Komplek Perumahan TNI AL, Bulak	-7.25035	112.78412	7	m
+Calypso	Jl. kenjeran 534, Kecamatan Mulyorejo	-7.25115	112.78803	7	
+Pawon Rempah	Jl. Dr. Ir. H. Soekarno 34, Surabaya	-7.25848	112.78207	7	f
+Daycare KB-TK Assalam Bersama	Jl. Lb. Tim. Asri No.28-29, RT.004/RW.15, Gading, Kec. Tamba, Kecamatan Tambaksari	-7.24743	112.78291	7	
+Bebek Bumbu Hitam Sanjaya	Jl. Mulyosari 30d, Kecamatan Mulyorejo	-7.25962	112.79530	7	f
+Beadstown Craft	Jalan Jazuli 33, Surabaya	-7.24503	112.79113	7	
+Kenzhi AC	Jalan Lebak Rejo II 6, Surabaya	-7.24008	112.78130	7	
+Warkop Kai	Jl.Kenjeran no 500, Kecamatan Mulyorejo	-7.25014	112.78465	7	c
+Kalijudan Mulya	Surabaya	-7.25474	112.78271	7	
+Rias Pengantin Surabaya	Jalan Sukolilo Lor 40, Surabaya	-7.24822	112.79704	7	
+PT. Sumber Mas Gemilang	Surabaya	-7.25745	112.78030	7	
+PASAR YAMURI tempoerjo	Surabaya	-7.25835	112.79516	7	
+Sablon Kaos Bozhox"c	Jalan Tempurejo 18, Surabaya	-7.25412	112.79644	7	
+Kalijudan Mulya	Surabaya	-7.25346	112.78455	7	
+Komplek Kalijudan Madya Surabaya	Surabaya	-7.25197	112.78140	7	
+Mulyosari prima utara	Jalan Mulyosari Prima Utara Blok ML No.7B, RT.002/RW.07, Surabaya	-7.25913	112.79973	7	
+Kelurahan Sukolilo Baru	jl.Sukolilo Baru, Surabaya	-7.24144	112.79713	7	
+Sdn Komplek Kenjeran II 506	Jalan Wiratno, Surabaya	-7.24741	112.79272	7	
+Syaifudin Honda Surabaya	Jalan Kenjeran 621, Surabaya	-7.25105	112.78954	7	
+Puskesmas Kenjeran	Surabaya	-7.24108	112.79513	7	
+Emporium Horse Club	Jalan Kenjeran, Surabaya	-7.24939	112.79729	7	
+Suzuki MOBIL PUSAT Surabaya	jl. kenjeran no. 552 - 554 surabaya	-7.25198	112.79050	7	
+Siskal Kustom Garage Batam	Plaza Buana Ruko blok A no 18 tembesi, (jalan barelang, depa, Surabaya	-7.25617	112.78488	7	
+Warkop Putri Barokah	Surabaya	-7.24081	112.78066	7	c
+TK Tunas Bangsa	Jalan Laban Sari 1, Surabaya	-7.25580	112.79208	7	
+Oh Cafe Surabaya	Jalan Kenjeran 621, Surabaya	-7.25086	112.78925	7	c
+Waterpark Kenjeran	Jl. Pantai Ria Kenjeran, Surabaya	-7.24786	112.79971	7	
+Lembaga Penyuluhan Pendampingan Masyarakat Sehat Indonesia	Jalan Suripto 15, Surabaya	-7.24242	112.79242	7	
+Kenjeran Learning Centre	Jalan Kenjeran 543, Surabaya	-7.24888	112.78328	7	
+Ruko One Five	Jalan Babatan Pantai Utara, Surabaya	-7.25332	112.78955	7	
+Pesantren Alhuda Sedayulawas	Desa Sedayulawas, Surabaya	-7.25892	112.79530	7	
+Eastern Park Residence	Raya Sukolilo Mulia, Surabaya	-7.25291	112.79549	7	
+Ubs Gold PT	Kenjeran 395-399, Surabaya	-7.24390	112.78027	7	
+Babatan Pantai Utara	Surabaya	-7.25484	112.78923	7	
+Komorebi Detailing & Auto Modification	Jl. Mentari Kenjeran Selatan No.a1, Surabaya	-7.24006	112.79374	7	
+Pangsit Mie Bu Benny	Jl. Kalijudan No.172 A, Surabaya	-7.25554	112.78079	7	f
+Honda surabaya	Honda Sales Jatim, Jalan Mayjen Hr Muhammad 2, Surabaya	-7.25105	112.78957	7	
+Dealer Suzuki Surabaya	Jalan Kenjeran 554, Surabaya	-7.25189	112.79099	7	
+Angkringan Wong Ayu	Jl. Dr. Ir. H. Soekarno No.10, Surabaya	-7.25332	112.78268	7	c
+Niagara Garment	Jalan Karang Asem XV 54n, Surabaya	-7.25323	112.78071	7	
+Kenjeran indah (kenji)	Surabaya	-7.25737	112.79379	7	
+1up Coffee	The Kitchenware Paradise lt.2, Kenjeran 463-465, Surabaya	-7.25145	112.78921	7	c
+Depo Sutorejo	Jl. Kalisari Timur, Surabaya	-7.25840	112.79475	7	
+SD Al Muttaqien Surabaya	Komplek TNI AL Kenjeran, Jl. Memet Sastrawirya No.43-45, Kom, Surabaya	-7.24458	112.79009	7	
+Filadelfia Christian Senior High School	Jalan Babatan Pantai Utara 11, Surabaya	-7.25337	112.79254	7	
+Angkringan Matahari	Jl. Sukolilo Lor No.104, Surabaya	-7.24087	112.79807	7	c
+Bengkel Mischan	Jalan Kalijudan 254, Surabaya	-7.25411	112.78487	7	
+Taman Babatan Pantai Utara, Kenjeran	Surabaya	-7.25453	112.79144	7	
+Lebak Timur Asri	Jalan Lebak Indah 17, Surabaya	-7.24708	112.78256	7	c
+Lap. Basket gedung mayasi	Jl. Kenjeran No. 546, Surabaya	-7.25196	112.78908	7	
+Jl.Temporejo	Jalan Tempurejo 20, Surabaya	-7.25366	112.79541	7	s
+Surabaya Riding School	Surabaya	-7.24749	112.79749	7	
+Legian Hotel	Jl. Raya Tempurejo No.34-36, Surabaya	-7.25556	112.79537	7	
+TOEFL Surabaya - Indonesia	Jalan Kenjeran 486, Surabaya	-7.24978	112.78347	7	
+garage.corner_cafe	Jalan Babatan Pantai Utara 3, Surabaya	-7.25231	112.78944	7	f
+SPBU Pertamina MERR Kalijudan	Jl. Merr Kalijudan No.40-46, Surabaya	-7.25802	112.78259	7	g
+Raya Kenjeran, Ruko Fira 51	Fira 51, Jalan Kenjeran 475, Surabaya	-7.24762	112.78057	7	
+Masjid nurul huda syafi'i	Jl.kali juda Kalijudan Gg. XV, Surabaya	-7.25236	112.78844	6	m
+Elegance_barbershopsby	Ruko san antonio n1 - 121 pakuwon city, Surabaya	-7.25529	112.78252	6	
+Wuling Perdana Kenjeran	Jl. Kenjeran No.619, Surabaya	-7.25065	112.78869	6	
+Sales Gen Z	Jalan Kenjeran 524, Surabaya	-7.25141	112.78716	6	
+OSIS SMAN 3 Surabaya	MEMET SASTROWIRYO KOMPLEK TNI-AL, Surabaya	-7.24273	112.79050	6	
+Mie Hakka Surabaya	Jalan Kalijudan 4, Surabaya	-7.25617	112.78004	6	f
+Dealer Mobil Suzuki Jatim	Jalan Kenjeran 552, Surabaya	-7.25208	112.79069	6	
+Royal Coffee	Jl. Karang Empat Timur Gg. I No.71A, Surabaya	-7.25377	112.78159	6	c
+Promo Suzuki Jatim	Jalan Kenjeran 552, Surabaya	-7.25201	112.79089	6	
+Lapangan Basket Kenjeran	Jalan Kenjeran 546, Surabaya	-7.25189	112.78889	6	
+Toko Kerupuk ANJANI	Jalan Sukolilo Sukorejo No.31, Surabaya	-7.24140	112.79779	6	f
+Nikmat Nyata	Jalan Sukolilo Lor 34B, Surabaya	-7.24099	112.79633	6	
+Honda Mobil Surabaya	Honda Royal Kenjeran jl. Kenjeran no 621, Surabaya	-7.25252	112.79296	6	
+Mita Sales Honda Surabaya	Jalan Kenjeran 621, Surabaya	-7.25086	112.78925	6	
+Warmindo Flamboyan	Jl. Lb. Jaya V Utara No.2, Surabaya	-7.24043	112.78033	6	c
+OSIS SMAN 3 Surabaya	MEMET SASTROWIRYO KOMPLEK TNI-AL, Surabaya	-7.24234	112.79026	6	
+Nasi Krawu Ibu Hj.Suliha	Jalan Kenjeran, Surabaya	-7.25242	112.79293	6	f
+GPDI El Shaddai Kenjeran	Jl. Gading Pantai VII, Surabaya	-7.24884	112.79242	6	m
+Circle Q coffeeatery	Jalan Kenjeran 271, Surabaya	-7.25302	112.79527	6	c
+Mireco	Jalan Kalijudan Madya I 20, Surabaya	-7.25117	112.78267	6	
+Astoria Park	Jl. Babatan Pantai Barat IV No.I, Surabaya	-7.25594	112.78711	6	
+Sales Gen Z	Jalan Kenjeran 524, Surabaya	-7.25528	112.78537	6	
+Kelurahan Kenjeran	Jalan Tambak Deres 1, Surabaya	-7.24080	112.79539	6	
+Kenjeran Baru	Jalan Kenjeran, Surabaya	-7.24196	112.79802	6	
+PT Rihlah Alatas Wisata	Jalan Tempurejo 2, Surabaya	-7.25567	112.79554	6	
+Trotter Equestrian	Kenjeran Park, Surabaya	-7.24752	112.79845	6	
+Family Sushi	Jl. Lebak Arum IV No.97, Surabaya	-7.25048	112.78069	6	f
+Jatim Honda Mobil	Jalan Kenjeran 621, Surabaya	-7.25092	112.78886	6	
+L'John Salon	Jalan Raya Mulyosari, Surabaya	-7.25975	112.79576	6	
+GPT Getsemani	Jl. Kenjeran No.587, Surabaya	-7.25027	112.78726	6	m
+Bandar Udara Praya Lombok Timur	Lombok NTB, Surabaya	-7.25937	112.79790	6	
+Panti Yauma Kalijudan Asrama Yatim dan Dhuafa	Jl. Dr. Ir. H. Soekarno No.196, Surabaya	-7.25479	112.78231	6	
+Meneers Kofffie Surabaya	Jalan Dr Ir Haji Soekarno 89, Surabaya	-7.25844	112.78218	6	f
+Ellyanna Bridal&Salon	Jalan Raya Kenjeran, Surabaya	-7.24328	112.78320	6	
+Distributor Besi Baja CNP	Jalan Kalijudan Asri 31, Surabaya	-7.25459	112.78027	6	
+Dr. Gani Wangunhardjo Sp. A	Ruko Sentra Prima, Sutorejo Prima Utara PDD 9A, Surabaya	-7.25989	112.79390	6	h
+Top 5 Family Karaoke	Jalan Kenjeran No.505 Kec. Kenjeran, Surabaya	-7.24877	112.78143	6	
+Puskesmas Mulyorejo Surabaya	Jalan Mulyorejo Utara 201, Surabaya	-7.25681	112.78208	6	
+Prudential - United Agency	Jl. Sutorejo Prima Utara 2, PDD 8, Kec. Mulyarejo, Surabaya	-7.25972	112.79384	6	
+Histoire de Fleurs | Florist Surabaya	Jl. Taman Babatan Pantai IV, Surabaya	-7.25731	112.79343	6	
+Kito Supermarket	Jalan Raya Mulyosari, Surabaya	-7.25959	112.79559	6	
+Pertigaan Jl.Kenjeran-MERR	Surabaya	-7.25036	112.78309	6	
+Puncak Dharmahusada	Jl. Dr. Ir. H. Soekarno No.30-32, Surabaya	-7.25814	112.78014	6	
+Supplier Dimsum Mbledos	Jalan Kalijudan 25, Surabaya	-7.25467	112.78123	6	f
+Biru Bumi Hijau. CV	Jl. Kalijudan VIII No.36, RT.007/RW.03, Surabaya	-7.25596	112.78148	6	
+Asindo Global Tours & Travel	Jalan Raya Mulyosari 27, Surabaya	-7.25855	112.79582	6	
+Lebak timur 3	Lb. Tim. V No.1-31, Surabaya	-7.24853	112.78536	6	
+Juragan Suzuki Jatim	Jalan Kenjeran 554, Surabaya	-7.25189	112.79099	6	
+ADI Suzuki SBT	Jalan Kenjeran 554, Surabaya	-7.25189	112.79099	6	
+Pangsit Mie Ayam Cak Radi	Jalan Dr. Ir. H. Soekarno, Surabaya	-7.25434	112.78286	6	f
+ELC Galaxy Mall	Galaxy mall, Surabaya	-7.25954	112.78206	6	
+Bakso Kepala Sapi Jowo	Jl. Wiratno, Surabaya	-7.24088	112.79302	6	f
+Nutchies Indonesia	Jl. Kenjeran No.506, Surabaya	-7.25192	112.78532	6	
+Hutan Alam	Jalan Kenjeran 615, Surabaya	-7.25057	112.78788	6	
+Warkop Kenjeran 630	Jl. Kenjeran No.630, Surabaya	-7.25268	112.79383	6	c
+Dilon Carwash & Coffee	Jalan Raya Manyar 65, Surabaya	-7.25659	112.79583	6	
+Drg. Yonathan M. & Drg. Evy W. & Drg. Lina S	Jalan Kapas Krampung, Surabaya	-7.25466	112.78235	6	h
+Masjid Baiturrahman	Jl. Raya Tempurejo No.2, Surabaya	-7.25326	112.79523	6	m
+TK Al Muttaqien	Yayasan Masjid Al Muttaqien, Komplek TNI AL Kenjeran, Jl. Me, Surabaya	-7.24480	112.79031	6	
+Toko Kelontong Air Mancur	Jalan Memet 45, Surabaya	-7.24296	112.79073	6	f
+Gkin Bethesda Surabaya	Jl. Lb. Indah Utara III No.A, Surabaya	-7.24094	112.78296	6	m
+Frinza Speed	Jl. Kalijudan X No.55F, Surabaya	-7.25424	112.78652	6	
+Warung Bu Mar Nasi Campur Krengsengan Rawon	Jl. Wiratno No.21 A, Surabaya	-7.25026	112.79259	6	f
+Loket PPOB dan Reservasi Tiket Pesawat dan KAI	Jalan Lebak Indah 60a, Surabaya	-7.24402	112.78066	6	
+Aneka Kemasan dan Souvenir	Jalan Babatan Pantai Utara 24, Surabaya	-7.25402	112.79089	6	
+SD Angkasa	Jalan Kol Sukardi III, Surabaya	-7.25182	112.79358	6	
+TK Hang Tua 6	Jalan Memet Sastra Wirya, Surabaya	-7.24267	112.79082	6	
+Mozart Furniture & Interior Design	Jln. Lebak Arum III / 125, Surabaya	-7.25224	112.78082	6	
+Java Indo Cargo	Jalan Gading Pantai I 18, Surabaya	-7.25075	112.79105	6	
+Kalijudan IX Gang Randu	Jl. Kalijudan Gang Randu No.IX, RT.002/RW.06, Surabaya	-7.25564	112.78571	6	
+Kost Kalijudan	Jalan Kalijudan 302, Surabaya	-7.25492	112.78162	6	
+Warkop Ganesa	Jl. Wiratno, Surabaya	-7.25156	112.79253	6	c
+Masjid Al Idris	Jl. Sukolilo Larangan No.18, Surabaya	-7.24093	112.79565	6	m
+Taman Hiburan Pantai Kenjeran	Surabaya	-7.24073	112.79804	6	
+Warung GAUL Masroy	Jl. Kenjeran No.670 C, Surabaya	-7.25293	112.79485	6	c
+PT Fullhouse Servindo	Raya Gading Pantai No.15-17, Surabaya	-7.24953	112.78965	6	
+Bfit Indonesia | Surabaya	Jalan Raya Kenjeran no. 573 (Depan RS. Mitra Keluarga Kenjer, Surabaya	-7.25006	112.78582	5	
+Babatan pantai	Jl. Babatan Pantai Bar I No.6, Surabaya	-7.25421	112.79242	5	
+Centra Dental Kenjeran	Jalan Kenjeran 495, Surabaya	-7.25132	112.79256	5	h
+PT. Akuarium Berkat Bahari	Jl. Lb. Arum II No.92, RT.003/RW.14, Surabaya	-7.24965	112.78110	5	
+MADIN CAS	Jalan Kalisari 35, Surabaya	-7.25897	112.79456	5	
+Kantor Kecamatan Mulyorejo Surabaya	Jalan Dr. Ir. H. Soekarno, Surabaya	-7.25681	112.78208	5	
+Kunci Matahari	Jl. Lb. Tim. Indah No.6, Surabaya	-7.24509	112.78191	5	s
+Puskesmas Kenjeran Poli Gizi	Surabaya	-7.24107	112.79420	5	h
+Kalijudan gang 8	Kalijudan 8, Surabaya	-7.25537	112.78506	5	
+Sekolah Luar Biasa Optimal	Jalan Wardoyo 12, Surabaya	-7.24432	112.79385	5	
+Masakan Tio Ciu	Jl. Lebak Indah Utara No.8, Surabaya	-7.24315	112.78086	5	f
+Nekas hair gallery SUB	Jalan Ketintang 16, Surabaya	-7.25335	112.79234	5	
+Sepeda listrik murah CPJ	Jalan Gading II 51, Surabaya	-7.24509	112.78117	5	
+Hans Suzuki Kenjeran	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	5	
+Stasiun Kopi	Jl. Kalisari Timur No.20, Surabaya	-7.25826	112.79552	5	c
+Trusty Recruitment	Jalan Kenjeran 639, Surabaya	-7.25168	112.79202	5	
+Poliklinik Pusdiklat Hanudnas	Surabaya	-7.25143	112.79294	5	h
+Lebak Timur Vi 24 Ai Ai	Lb. Tim. VI No.26 A, RT.001/RW.15, Surabaya	-7.24805	112.78661	5	
+Gili noko	pulau gili bawean, Gresik	-7.25417	112.78600	5	
+Suzuki Jawa Timur jl kenjeran 552-554 sby	Jalan Kenjeran 552, Surabaya	-7.25189	112.79099	5	
+Speed Digital Banner	Jalan Kenjeran 633, Surabaya	-7.25445	112.79324	5	
+KEEKO	Jalan Kenjeran 633, Surabaya	-7.25483	112.79385	5	
+Gsjpdi Baitesda	Jl. Kalijudan Gg. XI No.10, Surabaya	-7.25368	112.78541	5	m
+Babatan Pantai IV No.2b	Jl. Babatan Pantai Barat IV No.6, Surabaya	-7.25380	112.79389	5	
+GOR Amerta	Jl. Kol. Sukardi III No.3, Surabaya	-7.25118	112.79340	5	
+seriola fishing supply	Jl. Kalijudan Asri Indah No.48, Surabaya	-7.25854	112.78003	5	
+Dhani Honda Jawa Timur	Jalan Kenjeran 621, Surabaya	-7.25086	112.78925	5	
+Putra Duta Pembangunan PT	Jalan Tempurejo 42, Surabaya	-7.25612	112.79546	5	
+Hokky Automotive Equipment	Jalan Babatan Pantai Utara X 40, Surabaya	-7.25547	112.78918	5	
+Bank Mandiri	Jl. Babatan Pantai No.24B, Surabaya	-7.25241	112.79248	5	a
+Dapur Mak Song	Jalan Villa Kalijudan Indah No.9 Blok M, Surabaya	-7.25954	112.78062	5	f
+Puncak Karya	Gading Pantai, Surabaya	-7.25006	112.79224	5	
+IMM Kota Surabaya	Jalan Sutorejo 72, Surabaya	-7.25990	112.79292	5	
+BYD Surabaya Jatim	Jalan Kenjeran 591, Surabaya	-7.25022	112.78757	5	
+Fokus Bangunan - Indo Perkasa Bangunan	Villa, Kalijudan Indah No.40, Kalijudan, Kec. Mulyorejo, Sur	-7.25432	112.78910	5	
+Babatan Basketball Court	Jl. Babatan Pantai Ut, Surabaya	-7.25345	112.79128	5	
+sdalmuttaqiensby	Jalan Memet Sastra Wirya 43, Surabaya	-7.24473	112.79073	5	
+PAUD Kenanga	Jalan Tambak Deres, Surabaya	-7.24084	112.79726	5	
+Harga Honda Surabaya	Jalan Kenjeran 633, Surabaya	-7.25097	112.78938	5	
+Pantai Mentari	Surabaya	-7.24703	112.79355	5	
+Gazebo Taman Mulyosari 7	Jalan Mulyosari Utara VII 8, Surabaya	-7.24290	112.79430	5	
+Royal Incoming Tour	Kalijudan Regency 15B, Surabaya	-7.25411	112.78176	5	
+Auditorium Graha BIP-IPTEKDOK Fakultas Kedokteran UNAIR	Jalan Prof. Dr. Moestopo, Surabaya	-7.24955	112.78687	5	
+My Home Studio	Jl. Babatan Pantai XII No.5, Surabaya	-7.25507	112.79276	5	
+Warmob Lestari	Jl. Kenjeran No.643, Surabaya	-7.25287	112.79453	5	f
+Alfamart	Jl. Lebak Indah Utara Kel No.57, Surabaya	-7.24068	112.78155	5	s
+PAUD Lestari	Surabaya	-7.24099	112.78207	5	
+Marionyx Kitchenware and Gift	Jalan Lebak Rejo Utara III 2, Surabaya	-7.24074	112.78101	5	
+Raja pisang keju juara di warkop Mahabarata	Jl. Kalijudan No.159-165, Surabaya	-7.25591	112.78054	5	f
+Villa Lebak Indah Regensi	Jalan Kenjeran, Surabaya	-7.24906	112.78072	5	
+Lontong kupang kenjeran	Kenjeran park, Surabaya	-7.24656	112.79582	5	f
+Toko Shintya Plastik	Jl. Kenjeran No.570b, Surabaya	-7.25292	112.79485	5	s
+Hotel Ibis Malioboro	Jalan Malioboro, Surabaya	-7.25021	112.78086	5	
+Ahass Utamasari Motor	Jalan Dr Ir Haji Soekarno 196, Surabaya	-7.25864	112.78259	5	
+Warkop Tahu Bantal	Jl. Kalijudan, Surabaya	-7.25526	112.78117	5	c
+Depot Soto Banjar	Jalan Kalijudan 25, Surabaya	-7.25467	112.78123	5	f
+Suzuki Ertiga promo	Jalan Kenjeran 552, Surabaya	-7.25179	112.79037	5	
+Pangkas Rambut Merdeka Jaya	Jl. Raya Mulyosari No.28, Surabaya	-7.25905	112.79543	5	
+Martabak Manis Zahfy And Kebabz	Sukolilo, Surabaya	-7.25287	112.79549	5	
+fb pro	Angkringan Merah Putih, Jalan Kenjeran 519, Surabaya	-7.25290	112.79482	5	
+Hotel RedDoorz Group	Babatan Pantai, Surabaya	-7.25481	112.79301	5	
+Orizano Fashion Produsen Baju Muslim & Hijab	Jl. Semampir Sel. I No.5, Medokan Semampir, Kec. Sukolilo, K, Surabaya	-7.25439	112.79770	5	
+aga_wulingjatim	Jalan Kenjeran 619, Surabaya	-7.25081	112.78876	5	
+Pacific Caesar Surabaya	Jalan Raya Gading Pantai 15, Surabaya	-7.24961	112.78938	5	
+Erwin Honda Kenjeran Surabaya	Jalan Kenjeran 621, Surabaya	-7.25092	112.78886	5	
+Madrasah Ibtidaiyah Tahsinul Akhlaq	Surabaya	-7.25649	112.79176	5	
+Solaria TP	Tunjungan Plaza Surabaya	-7.25910	112.78096	5	f
+Yayasan Jantung Indonesia	Jl. Mulyorejo Indah 4 No.10, Surabaya	-7.25877	112.78226	5	
+Harvin Motor	Jl. Kenjeran No.523 C, Surabaya	-7.24906	112.78238	5	
+Dimsum ayam josgandos	Jalan Tempurejo 30, Surabaya	-7.25444	112.79527	5	f
+Mahameru Supplies	Ruko, Jl. Kalijudan Elok No.II D, Surabaya	-7.25485	112.78128	5	
+Karya Utama Mandiri Energi	Jalan Pantai Kenjeran 1, Surabaya	-7.24039	112.79539	5	
+Decasa Cell	Jalan Mulyosari Prima 1, Surabaya	-7.25885	112.79850	5	
+SD Negeri Sutorejo I-240	Jalan Labansari, Surabaya	-7.25692	112.79221	5	
+Peternakan Giant rabbit	Jalan Kalijudan 9, Surabaya	-7.25522	112.78548	5	
+Sate Ayam Lisidu Jr	Jl. Kalisari Utara Blok N-1/07, Surabaya	-7.25939	112.79388	5	f
+Honda	Jl. Basuki Rahmat RT 10, RW 04, Kel. Sukosari, Kec. Kartohar, Surabaya	-7.25090	112.78893	5	
+Idasuzukijatim	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	5	
+Warung Khas Madam	Jl. Dr. Ir. H. Soekarno No.19, Surabaya	-7.25706	112.78242	5	f
+Gereja Katolik Tritunggal MK	Jalan Tuka Dalung Kuta, Surabaya	-7.24526	112.79339	5	m
+Seblak Beb	Gg. V No.6, Surabaya	-7.25448	112.79559	5	f
+faisal suzuki BIT kenjeran	Jalan Kenjeran 552, Surabaya	-7.25198	112.79050	5	
+Soto Daging Surabaya	Jl. Babatan Pantai No.4, Surabaya	-7.25264	112.79243	5	f
+Bimbel Kimia 123	(dekat MERR & Galaxy Mall), Jl. Kenjeran No.486-A, Surabaya	-7.24959	112.78294	5	
+Karunia Kaca	Fira 51, Blok B, No.7, Jl. Kenjeran No.475, Surabaya	-7.24784	112.78020	5	
+Fira 51	Jl. Kenjeran No.475, Surabaya	-7.24843	112.78035	5	
+Dealer Honda Surabaya	Jl. Kenjeran No.622, Surabaya	-7.25057	112.78901	5	
+Drg. FX. Suhariadji	Jl. Taman Mulyosari Utara No.24, RT.006/RW.01, Surabaya	-7.25956	112.79728	5	h
+Berkat Electronics	Jl. Raya Mulyosari No.7C, Surabaya	-7.25893	112.79560	5	
+Omar kunci	Jl. Raya Tempurejo No.38, Surabaya	-7.25575	112.79539	4	
+Potong Rambut Mahkota	Jl. Kalijudan No.194, Surabaya	-7.25507	112.78192	4	
+Depot Orange	Wisata Kenpark No.20 Bulak, Jl. Sukolilo Larangan, Surabaya	-7.24643	112.79852	4	f
+Nakamura The Healing Touch	Jalan Sutorejo Prima Utara 2, Surabaya	-7.25982	112.79369	4	
+ATM Bank Mandiri	Jalan Kalijudan 37, Surabaya	-7.25468	112.78297	4	a
+warung bu mimit	Jl. Labansari No.146, Surabaya	-7.25987	112.79220	4	f
+Bakso Tara	No Jl. Kalijudan No.8, Surabaya	-7.25605	112.78016	4	f
+Yayasan Yatim Piatu Sochibunnur	No Jl. Raya Sutorejo No.222, Surabaya	-7.25998	112.79309	4	
+Perum Griya Sutorejo Asri	Jl. Raya Sutorejo, Surabaya	-7.25888	112.79272	4	f
+Babatan Pantai Pemancingan	Jalan Babatan Pantai 1, Surabaya	-7.25300	112.79254	4	
+Edy Sales Suzuki	Jl. Kenjeran No.552-554, Surabaya	-7.25241	112.79072	4	
+Pascasarjana Informatika ITS	Kampus ITS Sukolilo, Surabaya	-7.25287	112.79549	4	
+Griya Manten	Jl. Kalijudan No.174, Surabaya	-7.25546	112.78089	4	
+Naura Fresh Seafood	Sukolilo Vb No.7, Surabaya	-7.24142	112.79916	4	f
+Warung Ijo Cak Di	Jalan Tempurejo, Surabaya	-7.25731	112.79541	4	f
+Bebek hitam sayeki	Jalan Wiratno 82, Surabaya	-7.24109	112.79323	4	f
+Precise Shoes	Jl. Gading Pantai V No.17, Surabaya	-7.24969	112.79222	4	
+TK Aisyiyah Bustanul Athfal 19	Jl. Sukolilo Lor No.104, Surabaya	-7.24094	112.79782	4	
+Pusat Penerimaan Mahasiswa Baru Universitas Airlangga	Airlangga Convention Center Kampus C Universitas Airlangga, Surabaya	-7.25249	112.78425	4	
+Tahu Telor	Jl. Raya Mulyosari Blk. A No.7, RT.000/RW.00, Surabaya	-7.25863	112.79569	4	f
+Bebek Oke	Jalan, Jl. Lb. Rejo II No.59 B, Surabaya	-7.24083	112.78092	4	f
+Love Sister	Jalan Babatan Pantai Barat I 78, Surabaya	-7.25627	112.79073	4	
+Griya Sutorejo Asri	Jl. Sutorejo Asri I No.2 Blk A, Surabaya	-7.25905	112.79260	4	
+Toko El Barokah	Jl. Labansari Utara II No.14, RT.001/RW.05, Surabaya	-7.25726	112.79132	4	
+TK Nadia	Jl. Babatan Pantai Barat IV No.38, Surabaya	-7.25662	112.78907	4	
+Kantor Telkom Flexi	Jalan Kenjeran 635, Surabaya	-7.25136	112.79076	4	
+Oke Cell	Jl. Raya Tempurejo No.2A, Surabaya	-7.25350	112.79535	4	
+UMZ Suzuki Jatim	Jalan Kenjeran 619, Surabaya	-7.25107	112.78809	4	
+TK At-Tasrif	Jl. Kalijudan VIII No.21, Surabaya	-7.25663	112.78105	4	
+Gucci	Grand City Mall Lv.Ground, Surabaya	-7.24117	112.78149	4	
+Kelompok Bermain Baby Smile School	Jalan Kenjeran 515, Surabaya	-7.24878	112.78185	4	
+Best Location And Homey 2Br At Twin Tower Apartment	Surabaya	-7.25917	112.79412	4	
+Divine and Infernal	Lebak Arum V No.104, RT.006/RW.14, Surabaya	-7.25118	112.78088	4	
+SanDyz Collection	Jalan Lebak Indah Utara IX 22, Surabaya	-7.24262	112.78101	4	
+Bidan Sri Wahyuni	Jalan Lebak gang Buntu No.2 Timur IV, RT.006/RW.15, Surabaya	-7.24874	112.78493	4	
+Ellyanna Salon	Jl. Kenjeran No.495, Surabaya	-7.24860	112.78092	4	
+Panti Asuhan Wisma Bunda Teresa	Jl. Madya Raya Gading Pantai No.2, Surabaya	-7.24815	112.79002	4	
+Depot Melyana	Jl. Lb. Permai II Utara No.77A, Surabaya	-7.24076	112.78032	4	f
+Studio Atensi	Jalan Kalijudan 234, Surabaya	-7.25516	112.78345	4	
+Warung kopi	Jl. Lb. Tim. Asri No.83, RT.009/RW.15, Surabaya	-7.24783	112.78850	4	c
+Pusdiklat Hanudnas	Jl. Wiratno, Surabaya	-7.24977	112.79442	4	
+Gedung Serba Guna Mulyorejo	Jl. Labansari, Surabaya	-7.25916	112.79194	4	
+Ecoly Unesa	Sekretariat Himpunan Mahasiswa Jurusan Pendidikan Ekonomi Ge, Surabaya	-7.24189	112.79288	4	
+Nasi Goreng Jawa Pak Nur	Jl. Kenjeran No.643, Surabaya	-7.25264	112.79524	4	f
+4Life Outbound Transformer	Jl. Kenjeran No.633 A, Surabaya	-7.25138	112.79070	4	
+PT Mahaghora	Jl. Kenjeran No.546, Surabaya	-7.25134	112.78890	4	
+Bubur Ayam Cak Anas	Jl. Kenjeran No.616, RT.006/RW.10, Surabaya	-7.25257	112.79356	4	f
+Warung Bu Lilik	Jl. Wiratno No.7b, Surabaya	-7.25076	112.79257	4	f
+Masjid Al-Fajar	Jl. Kalijudan X No.28, RT.002/RW.06, Surabaya	-7.25501	112.78565	4	m
+Queen Salon	Jl. Mulyosari Utara IV No.29, Surabaya	-7.25984	112.79719	4	
+psppiukwms	Jalan Kalijudan 37, Surabaya	-7.25485	112.78300	4	
+Indonesia Pride Consulting	Raya Gading Pantai No.15, Surabaya	-7.24949	112.78948	4	
+Mayasi Indonesia	Jalan Kenjeran 546, Surabaya	-7.25126	112.78851	4	
+Match Hardware	Villa, Kalijudan Indah No.40, Kalijudan, Kec. Mulyorejo, Sur	-7.25432	112.78910	4	
+Masjid Al Ikhlas	Jalan Barata Jaya II, Surabaya	-7.25371	112.79253	4	m
+Pohong Tata bukaaan pohoong Biasaaa	Jalan Gading Pantai V 12, Surabaya	-7.24984	112.79211	4	f
+Warung Mak Sum	Jl. Kalisari Timur No.Dekat, Surabaya	-7.25844	112.79459	4	c
+Sinut	Jl. Babatan Pantai No.2-B, Surabaya	-7.25227	112.79231	4	
+Angkringan Mak Kiper	Jl. Raya Tempurejo No.20, Surabaya	-7.25429	112.79533	4	c
+Lancar Bahagia Truss	Jl. Kalijudan No.166-A, Surabaya	-7.25578	112.78069	4	
+sbamachinery	Babatan Pantai, Surabaya	-7.25523	112.79276	4	
+Ksatria Dragon & Lion Dance Association	Jalan Gading Pantai I 29, Surabaya	-7.25103	112.79178	4	
+Wui Lahan cake	Jalan Babatan Pantai VII 41, Surabaya	-7.25494	112.79539	4	
+The Arundaya Apartemen	Jl. Dr. Ir. H. Soekarno No.205, Surabaya	-7.25177	112.78378	4	
+Bengkel Hutan Alam	Jl. Kenjeran No.615, Surabaya	-7.25067	112.78799	4	
+dr. Indah Setyawati	Jl. Kenjeran No.525, Surabaya	-7.24914	112.78259	4	
+Jasa urug buang gragal/sampah proyek	Jl. Lb. Tim. Asri, Surabaya	-7.24724	112.78230	3	
+Angguna Angkutan	Jalan Babatan Pantai Utara 1, Surabaya	-7.25415	112.79086	3	
+TK Aisyiyah Bustanul Athfal 58	Jl. Raya Tempurejo No.2, Surabaya	-7.25317	112.79523	3	
+Santoso Motor	Jalan Kenjeran 475 Bl B-23, Surabaya	-7.24896	112.78233	3	
+Supplier Mug Termurah - Daivan shop	Jalan Wiratno 23, Surabaya	-7.25000	112.79311	3	
+Al Ayubi Pigeon	Jl. Sukolilo Baru VIII No.25, Surabaya	-7.24114	112.79789	3	
+Ready to Work Indonesia	Raya Gading Pantai No.15, Surabaya	-7.24947	112.78951	3	
+Es Caola 99	Jl. Raya Mulyosari PA No.9, Surabaya	-7.25962	112.79194	3	c
+Warung Nyet	Jl. Lb. Tim. Asri No.4, Surabaya	-7.24840	112.78481	3	f
+tidurnyenyak.sby	Jalan Kenjeran 610B, Surabaya	-7.25248	112.79314	3	
+Bakso Langgeng Pak Man	Jl. Raya Tempurejo No.50, RT.009/RW.03, Surabaya	-7.25760	112.79572	3	f
+WelldoneSkills	Jalan Kalijudan 11 15, Surabaya	-7.25358	112.78587	3	
+RM Dicky Mulya Masakan Padang	Jl. Kenjeran, Surabaya	-7.25195	112.79246	3	f
+Kantor Konsultan Manajemen Suharyanto	Jalan Lebak Rejo II/47, Surabaya	-7.24204	112.78043	3	
+Nasi Pecel Tumpang Asli Khas Kediri	Depan Superindo Jalan Kenjeran, Surabaya	-7.25030	112.78588	3	f
+promomobilsuzukisurabaya.com	Jalan Kenjeran 552, Surabaya	-7.25207	112.79067	3	
+NAFA Dental Aesthetic and Medical Care	Jalan Dr Ir Haji Soekarno 221, Surabaya	-7.25796	112.78191	3	h
+Jayjay Groomers	Jl. Raya Sutorejo No.222, Surabaya	-7.25999	112.79308	3	
+Terbang Tinggi Mulia CV	Jalan Kenjeran 633, Surabaya	-7.25107	112.78990	3	
+Trusty Logistics	Jl. Kenjeran J No.639, Surabaya	-7.25186	112.79244	3	
+Cuci Mobil Beres	Jl. Dr. Ir. H. Soekarno No.26, Surabaya	-7.25770	112.78210	3	
+beta.design.studio	kalijudan merr, Surabaya	-7.25486	112.78577	3	
+Forever Land	Jalan Babatan Pantai Utara II 30, Surabaya	-7.25356	112.79205	3	
+Semut Megah Plaza PT	Jalan Babatan Pantai Utr 21, Surabaya	-7.25306	112.79182	3	
+Body Repair & Paint Buana Indomobil Trada Surabaya	Jl. Kenjeran No.552, Surabaya	-7.25214	112.79073	3	
+Musholah Al Amin	Surabaya	-7.25752	112.79723	3	m
+dagang surabaya	Jalan Sukolilo V 1, Surabaya	-7.24186	112.79806	3	
+Ampera Roda Baru Masakan Padang Asli	Jl. Kenjeran No.628, Surabaya	-7.25262	112.79356	3	f
+Pondok Pesantren Serbabakti Suralaya	Jalan Laban Sari I 63, Surabaya	-7.25665	112.79174	3	
+Ampera Masakan Padang Kedai Baru	Jl. Kenjeran No.611B, Surabaya	-7.25061	112.78787	3	f
+Dynasty Mas Prima. PT	Jl. Kenjeran No.627, Surabaya	-7.25090	112.78956	3	
+Sumarji Jaya Mobil	Jl. Raya Sutorejo No.206, RT.003/RW.07, Surabaya	-7.25995	112.79247	3	
+Sonni auto understeel	Jl. Kalijudan No.234, Surabaya	-7.25503	112.78378	3	
+Yenny Garment	Jl. Lebak Timur IV No.2A, Surabaya	-7.24889	112.78487	3	
+Ventela & Warior shoes	Jalan Babatan Pantai Utara IV 22, Surabaya	-7.25544	112.78870	3	
+Naga kembar coffee	Jl. Karang Empat Timur Gg. I No.71A, Surabaya	-7.25368	112.78158	3	c
+Indah Makmur UD	Jl. Raya Kalisari No.33, RT.002/RW.05, Surabaya	-7.25816	112.79574	3	
+RyanProperty20	Jalan Bulak Rukem Timur II 67, Bulak Kel., Bulak, Surabaya, 	-7.24225	112.79330	3	
+Ranggalawe CV	Jalan Lebak Indah Utr I/64,Gading,Tambaksari, Surabaya	-7.24336	112.78056	3	
+Mohda HondaJatim	Jl. Kenjeran, Surabaya	-7.25088	112.78934	3	
+Cv. Khi	Fira 51, Jalan Kenjeran 475, Surabaya	-7.24528	112.78107	3	
+Vivie Sales Consultant	Jalan Kenjeran 621, Surabaya	-7.25092	112.78886	3	
+Toilet lt. 1 Galaxy Mall	Jalan Dharmahusada Indah, Surabaya	-7.25945	112.78037	3	
+kamus AYO "Arlen YOnas"	Jalan Taman Gading Pantai II 17, Surabaya	-7.24922	112.79063	3	
+Hendra Wuling Surabaya	Jl. Kenjeran No.619, Surabaya	-7.25074	112.78859	3	
+rennianar_q	Jalan Sukolilo Lor 8, Surabaya	-7.24218	112.79778	3	
+Arte Coffee	Jl. Sukolilo Lor Jl. Pantai Ria Kenjeran No.100, Surabaya	-7.25018	112.79827	3	c
+Najah Coffee and Eatery	Jl. Raya Sutorejo No.210-C, Surabaya	-7.25996	112.79258	3	c
+Gereja Kristus Pencipta	Jalan Babatan Pantai I 1, Surabaya	-7.25138	112.79269	3	m
+Berdikari	Jalan Wiratno 7, Surabaya	-7.24659	112.79311	3	
+Indah Toko	Jalan Sukolilo VIII 6, Surabaya	-7.24098	112.79724	3	f
+Power Computer	Jalan Sutorejo Prima Indah Blok PDD No, 05, RT.003/RW.09, Surabaya	-7.25975	112.79385	3	
+Telur Pagi Indonesia	Jalan Lebak Indah Asri I-II 68, Surabaya	-7.24118	112.78207	3	f
+Kos Putri Taman Gading Pantai	Jalan Taman Gading Pantai I 20, Surabaya	-7.25043	112.79079	3	
+Bydcentraljatim	Jalan Kenjeran 585, Surabaya	-7.25005	112.78703	3	
+Persebaya arus bawah	suroboyo gk onok larangan, Surabaya	-7.24758	112.79726	3	
+Sultan Jaya Abadi	Jl. Karang Asem Gg. XV No.72, Surabaya	-7.25316	112.78111	3	
+Bakwan gang 13	Jl. Babatan Pantai XIII No.3, Surabaya	-7.25548	112.79288	3	f
+PD IPM Surabaya	Sutorejo 73-77, Surabaya	-7.25984	112.79277	3	m
+Frost Event Designer	Kenjeran Permai No.512F, Surabaya	-7.25130	112.78577	3	

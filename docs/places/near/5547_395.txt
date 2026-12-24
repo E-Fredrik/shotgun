@@ -1,0 +1,11 @@
+SMP N 1 Nguntoronadi	JL. Wonogiri-Pacitan Km. 24	-7.91200	110.95235	8	
+SMP N 1 Nguntoronadi	JL. Wonogiri-Pacitan Km. 24	-7.91696	110.95174	8	
+OYO 92289 Hotel Aji Kusuma	Ngadiroyo, Wonogiri, Jawa Tengah, Indonesia, Wonogiri	-7.90473	110.95655	8	
+SPBU Nguntoronadi	Jalan Wonogiri Pacitan	-7.90078	110.95943	7	g
+Masjid Umar Hamdan	Wonogiri	-7.90398	110.95892	6	m
+Rest Area Betal	Jalan Raya Wonogiri - Pacitan	-7.91318	110.95167	6	
+Agen Griya Bidara Solo	Melikan Kedungrejo Nguntoronadi, Wonogiri	-7.91804	110.95052	5	
+SMP Negeri 1 Nguntoronadi	Nguntoronadi	-7.91453	110.95161	5	
+Al Ghafari Online Shop	Jl. Wonogiri - Pacitan	-7.90997	110.95377	4	
+Mie Ayam Samidi	Wonogiri	-7.91910	110.94917	4	f
+SPBU Pertamina Betal Nguntoronadi	Jl. Wonogiri - Pacitan	-7.91865	110.94958	4	g

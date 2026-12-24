@@ -1,0 +1,79 @@
+Restaurant Pondok Kampoeng Nelayan	Jl. Singosari No.30, Kediri Kota	-7.80924	112.01933	9	f
+Ayam Goreng Nelongso	Jl. Mastrip No.54, Madiun	-7.63213	111.53072	9	f
+Ayam Goreng Nelongso	Ruko Landmark Kayoon, Jl. Raya Panjang Jiwo Permai No.37 Blo, Surabaya	-7.31196	112.76687	9	f
+Kampung Nelayan Klatak	Dkh. Klatak, Ds. Keboireng, Besuki, Tulungagung, Indonesia	-8.21200	111.77930	9	
+Kampung Nelayan Klatak	Dkh. Klatak, Ds. Keboireng, Besuki, Tulungagung, Indonesia	-8.26984	111.76968	9	
+Ayam Goreng Nelongso Singosari	Regency, JL. Ruko Singosari Jl. Raya Singosari No.5, Malang Kabupaten	-7.89975	112.66309	9	f
+Ayam Goreng Nelongso	Jl. Brantas No.8, Batu	-7.86792	112.52510	9	f
+Ayam Goreng Nelongso	Jalan DR. Soetomo 130, Gresik	-7.16496	112.64053	9	f
+Ayam Nelongso	Jl. Pahlawan No.39, Pasuruan	-7.64856	112.90851	9	f
+Ayam Nelongso	Pare Kediri, Kediri Kabupaten	-7.76626	112.18907	9	f
+Ayam Goreng Nelongso	Jalan Dharmawangsa 94, Surabaya	-7.27371	112.75618	9	f
+Ayam Goreng Nelongso	Jl. Pahlawan Sunaryo No.18, Pasuruan Kabupaten	-7.64913	112.70424	9	f
+Ayam Goreng Nelongso	Jl. Raya Gadang No.244, Bandungrejosari, Kec. Sukun, Kota Ma	-8.01516	112.62870	9	f
+Ayam Goreng Nelongso	Jl. KH. Amin Jakfar No.6, Pamekasan	-7.15825	113.47801	9	f
+Warkop Tombo Nelak	No, Jl. Raya Benjeng, Gresik	-7.26319	112.49699	9	c
+Ayam Goreng Nelongso	Ruko Raya Purwosari No. 89, Jl. Raya Purwosari Kav. D, Pasuruan	-7.77461	112.74411	9	f
+Ayam Goreng Nelongso Surabaya	Jalan Arief Rahman Hakim 63a, Surabaya	-7.28947	112.77692	9	f
+Fajar nelayan	Jalan deandles kranji, Lamongan	-6.87609	112.38284	9	
+Restoran Nelayan	Ruko Pattimura Indah 12 A-B, Malang Kota	-7.97299	112.63417	9	f
+Toko Tekstil Nelly	Jalan Pasar Besar 124, Malang	-7.98557	112.63319	9	
+Puskesmas Nelayan	Jl. Gubernur Suryo No.33, Gresik	-7.15052	112.64748	8	
+Pasar Nelayan Ujungpangkah Gresik	pangkah kulon kec. ujungpangkah, Gresik	-6.91572	112.54404	8	
+Toko nelayan DIRGANTARA JAYA	Jl.raya bulu tuban no:189	-6.77152	111.72667	8	
+Warung Nelayan	Jl. Mulyosari Prima Utara No.28, Surabaya	-7.25826	112.79784	8	c
+Toko Kain Nelly Malang	Jalan La Sucipto 85, Malang	-7.94903	112.66064	8	
+Padepokan Joko Nelongso	Jl. Langgar Safinatul Arkab, Buduran	-7.42815	112.77249	8	
+Warkop O'Nel	Jl. Brigjend Katamso No.118, Sidoarjo	-7.35089	112.73134	8	c
+Pondok Kampoeng Nelayan Surabaya	Area Komersial Graha Famili, Jalan Mayjend Yono Soewoyo, Surabaya	-7.29776	112.67805	8	f
+Nelly Laundry	Japan Asri blok HH 5, Kepindon Gg. 1, Mojokerto Kabupaten	-7.50001	112.42687	8	
+bebek goreng bu nella	timur perempatan sumurpandan, Sambirobyong, Nganjuk	-7.57700	112.06120	8	f
+Perahu nelayan	Jalan Raya Tenggilis Mejoyo 17, Surabaya	-7.31593	112.76495	8	f
+Ayam Goreng Nelongso	Jl. Raya Tlogomas No.31, Malang	-7.93551	112.60491	8	f
+Griya Nelwan	Sigura-gura Jl. Bend. Palasari Residence Kav. 47, Malang Kota	-7.96073	112.60547	8	
+Mie Nelongso	Jalan Teuku Umar 8, Tulungagung	-8.06584	111.89848	7	f
+GRAND Pathek Wisata Kampung Nelayan	Desa Gelung, Situbondo	-7.64735	114.00140	7	
+Kampung Nelayan Bulak	Jalan Cumpat, Surabaya	-7.22469	112.78790	7	
+Kampoeng Nelayan	Jl. Klampis Anom 48/A-24, Surabaya	-7.29602	112.77425	7	f
+Ayam Goreng NELONGSO	Jl Mastrip, Jember	-8.16671	113.72478	7	f
+Crew Nelongso	Jalan KH Amin Jakfar 6, Pamekasan	-7.15807	113.47813	7	f
+Ayam Goreng Nelongso Jl Surabaya No Malang 16	Jalan Surabaya 16, Malang	-7.96527	112.61632	7	f
+Ayam Goreng Nelongso - Borobudur Blimbing	Jl. Soekarno Hatta No.23, Malang	-7.93950	112.63166	7	f
+Griya Bebek Dan Ayam Nelongso	Jalan Raya Dieng 27A, Malang	-7.97352	112.61342	7	f
+Ayam Goreng Nelongso	Jl. Kalimantan, Krajan Timur, Sumbersari, Kec. Sumbersari, K	-8.16343	113.71297	7	f
+Kampung Nelayan	Jalan Raya Jatiwaringin 306, Kediri	-7.80991	112.01897	7	f
+Ayam Goreng Nelongso	Jalan Nginden Semolo 43, Surabaya	-7.29995	112.76638	7	f
+Ayam Goreng Nelongso	Jalan Soekarno Hatta 7, Malang Kota	-7.94599	112.61862	7	f
+Ayam Goreng Nelongso	Perumahan Taman Candi Panggung 6B, Malang	-7.93713	112.61959	7	f
+Ayam Goreng Nelongso	Jalan Dukuh Kupang XX 24, Surabaya	-7.28160	112.71465	7	f
+Ayam Nelongso Sawojajar	Malang	-7.97681	112.66361	7	f
+Jalan Nelayan Surabaya	Jalan Nelayan, Surabaya	-7.23113	112.73660	7	h
+Ricky Nelson Academy	Jl. MH. Thamrin Lawang Malang - Jawa Timur (Stadion Mini Law	-7.83143	112.69724	7	
+AYAM Nelongso DIENG - TUGAS	Jalan Dieng 27F, Malang	-7.97372	112.61340	6	f
+Ayam Goreng Nelongso Ketintang	Jl. Ketintang No.133 A, Surabaya	-7.30983	112.72940	6	f
+Ayam Goreng Nelongso	Jalan Raya Singosari 5, Malang	-7.89468	112.66609	6	f
+Toko Kain Nelly Pasar Besar	Pasar Besar Malang LT.1, Blok Barat Utara C Jl. Pasar Besar 	-7.98624	112.63324	6	
+Ayam Goreng Nelongso	Jalan Surabaya Dalam 16, Malang Kota	-7.96620	112.61861	6	f
+PT Nelayan Mina Lestari	Jl. Hang Tuah, Pati	-6.71150	111.15388	6	
+Pasar Ikan Kecil Nelayan Kenjeran	Jalan Pantai Kenjeran, Surabaya	-7.23621	112.75771	6	f
+AYAM Nelongso DIENG - TUGAS	Jalan Dieng 27F, Malang	-7.96446	112.64268	6	f
+Ayam Goreng Nelongso	Jl. Raya Kepuh Ruko Raya Kepuh No.Kav. 1, Malang Kota	-8.01317	112.62055	6	f
+Nelayan Darat	Dam Sumber Songo jl. Ngrangkah Sepawon Bangunrejo Pranggang , Kediri	-7.85198	112.17126	6	
+Ayam Goreng Nelongso	Jl. Raya Gn. Anyar Sawah No.22, Gn. Anyar, Kec. Gn. Anyar, K, Surabaya	-7.34310	112.80205	6	f
+Kampung Nelayan Resort Situbondo	Jalan Raya Surabaya-Situbondo No.Km 189	-7.69642	113.93993	6	
+Ayam Goreng Nelongso	Jl. Supriadi No.58, Tulungagung	-8.07323	111.90446	6	f
+Gunung Neleng	Sampang	-7.08417	113.35333	6	
+Desa Nelayan Perancak	Jembrana	-8.40395	114.62085	6	
+Ayam Goreng Nelongso Surabaya	Jalan Arief Rahman Hakim 63a, Surabaya	-7.29006	112.78754	5	f
+Ayam Goreng Nelongso.Sulfat	Jl.Raya Sulfat, Malang	-7.95896	112.64682	5	f
+Jalan Nelayan Kalimati Muncar	jln.Nelayan_Kalimati_Muncar, Banyuwangi	-8.46383	114.31496	5	
+Kampung Nelayan Paciran	Brondong	-6.88404	112.20174	5	
+Ayam Goreng Nelongso.Sulfat	Jl.Raya Sulfat, Malang	-7.96014	112.64906	5	f
+Ayam Nelongso12	Malang	-7.94646	112.61778	5	f
+Sambal Ayam Goreng Nelongso	Blok R 3, Malang	-7.92896	112.61350	5	f
+Neli Market	Jl. Kalbakal Dengok Gg. Masjid Muthoharul Janan, Lamongan	-6.87322	112.30617	5	
+Kampoeng Nelayan	Parai Teleng Ria Beach Resort Balong Sidoharjo Kec. Pacitan	-8.21988	111.07989	5	f
+Ayam Goreng Nelongso	Jalan Danau Bratan 13, Malang Kota	-7.97394	112.65891	5	f
+Ayam Goreng Nelongso	Jalan Terusan Sigura Gura 22a, Malang Kota	-7.95658	112.60700	5	f
+Ayam Goreng Nelongso	Jalan Terusan Sigura Gura 22a, Malang Kota	-7.95384	112.60673	5	f
+AYAM Goreng Nelongso Jombang	Jombang	-7.55954	112.23425	5	f

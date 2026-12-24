@@ -1,0 +1,30 @@
+Jasmine Furniture	Jl. Raya Dungus No.185, Magersari, Madiun	-7.68675	111.61190	9	
+RS Paru Dungus	Jl. Raya Dungus Kecamatan Wungu Kabupaten Madiun	-7.68942	111.61662	9	h
+RSUD Dungus	Jalan Raya Dungus - Wungu, Madiun	-7.69231	111.61951	9	
+Warung Papringan	Area Pesawahan & Kebun, Madiun	-7.69563	111.61990	9	f
+Puskesmas Wungu	Jl. Raya Dungus, Madiun	-7.68653	111.61402	9	
+Kantor Pos Wungu	Jl. Raya Dungus No.167, Madiun	-7.68584	111.60884	9	
+Bank BRI Unit Dungus	Jl. Raya Dungus No.122, Madiun	-7.68554	111.60792	9	a
+Rumah Sakit Lapangan Joglo	Jl. Raya Kandangan, Madiun	-7.68769	111.61803	9	h
+Seno Motor Dungus	Jl. Raya Dungus, RT.20/RW.02, Madiun	-7.68494	111.60681	8	
+Dungus Forest Park	Jalan Raya Kare, Madiun	-7.68672	111.61697	8	
+Toko Satria One	Jl. Raya Kresek, RT.36/RW.04, Madiun	-7.69161	111.61863	8	
+Warung Mbak Tatik	Jl. Raya Kresek No.04, Madiun	-7.68721	111.61353	8	f
+Kedai 79 Dungus Forest Park	Jl. Raya Kandangan No.292, Madiun	-7.68772	111.61845	8	c
+Masjid Al Istiqomah Dungus	Madiun	-7.68526	111.60773	7	m
+Sate Gule Kambing Muda - Mba Rini	Ds. Brumbun, Kecamatan Wungu	-7.68748	111.60876	7	f
+Smp Negeri 1 Wungu	Jalan Raya Dungus, Madiun	-7.68679	111.61552	7	
+Grey Sticker	DESA BRUMBUN KEC WUNGU KAB MADIUN	-7.69131	111.60281	7	
+RS. Paru-Paru Dungus Madiun	Jalan Dungus Kec Wungu, Madiun	-7.68854	111.61498	7	h
+Warung Ijo Barokah	Madiun	-7.68674	111.61220	5	f
+Cahpondok	Jalan Raya Dungus 9, Madiun	-7.68276	111.60374	5	
+Soto Daging Dalam Pasar Dungus	Jalan Raya Dungus, Madiun	-7.68513	111.60651	5	f
+Kios Buah dan Oleh-oleh Antariksa	Jl. Raya Dungus, RT.22/RW.02, Madiun	-7.68544	111.60799	5	f
+Indomaret Dungus	8f8d81940303c14, Madiun Kabupaten	-7.68677	111.61270	4	s
+SMPN 1 Wungu	Jl. Raya Kandangan, Madiun	-7.68702	111.61590	4	
+Sate Tahu Bakar Dungus	Madiun	-7.68577	111.60909	4	f
+Toko Mulya	Jl. Raya Dungus, RT.31/RW.12, Madiun	-7.68565	111.60230	4	
+Warung Pendopo Membak Ning	Jl. Raya Dungus Wungu No.82 B, Madiun	-7.68591	111.60967	3	f
+SDN Kresek 01	Madiun	-7.69682	111.61972	3	
+MilkMilk madiun	Jl. Raya Kandangan, Madiun	-7.68593	111.61362	3	f
+Pass Murah	Pasar Dungus Kios Jl. Raya Dungus No.5, Madiun	-7.68532	111.60660	3	

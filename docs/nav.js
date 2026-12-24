@@ -14,9 +14,9 @@ export function bearing([aLon, aLat], [bLon, bLat]) {
   return (Math.atan2(y, x) / R + 360) % 360;
 }
 
-/** Follows positions along one OSRM route and says what comes next. */
+/** Follows positions along one OSRM route and says what comes next. names: the stops on the way, without the end. */
 export class Tracker {
-  constructor(route) {
+  constructor(route, names = []) {
     this.points = route.geometry.coordinates;
     this.at = [0];
     for (let i = 1; i < this.points.length; i++) this.at.push(this.at[i - 1] + metres(this.points[i - 1], this.points[i]));
@@ -25,18 +25,25 @@ export class Tracker {
     this.along = 0;
     this.index = 0;
     this.last = this.mark = this.dir = null;
-    const steps = route.legs.flatMap((l) => l.steps);
-    this.start = instruction(steps[0]);
-    const total = steps.reduce((n, s) => n + s.distance, 0) || 1;
-    let start = 0;
+    const total = route.legs.reduce((n, l) => n + l.steps.reduce((m, s) => m + s.distance, 0), 0) || 1;
+    this.start = instruction(route.legs[0].steps[0]);
     this.steps = [];
-    for (const s of steps) {
-      // A road that only changes its name needs no action.
-      if (!["depart", "new name", "notification", "exit roundabout", "exit rotary"].includes(s.maneuver.type) && !(s.maneuver.type === "continue" && s.maneuver.modifier === "straight"))
-        this.steps.push({ text: instruction(s), icon: icon(s), start: start * this.length / total });
-      start += s.distance;
+    this.stops = [];
+    let start = 0;
+    for (const [n, leg] of route.legs.entries()) {
+      for (const s of leg.steps) {
+        const { type, modifier } = s.maneuver, at = start * this.length / total, last = n === route.legs.length - 1;
+        if (type === "arrive" && !last) {
+          this.steps.push({ text: `Arrive at ${names[n]}`, icon: "flag", start: at });
+          this.stops.push({ name: names[n], start: at });
+        } else if (!["depart", "new name", "notification", "exit roundabout", "exit rotary"].includes(type) && !(type === "continue" && modifier === "straight")) {
+          // A road that only changes its name needs no action.
+          this.steps.push({ text: instruction(s), icon: icon(s), start: at });
+        }
+        start += s.distance;
+      }
     }
-    if (this.steps.at(-1)?.icon !== "flag") this.steps.push({ text: "Arrive at your destination", icon: "flag", start: this.length });
+    if (this.steps.at(-1)?.icon !== "flag" || this.steps.at(-1).start < this.length - 1) this.steps.push({ text: "Arrive at your destination", icon: "flag", start: this.length });
   }
 
   update(here) {
@@ -63,8 +70,11 @@ export class Tracker {
     const i = this.index;
     const step = this.steps[i], then = this.steps[i + 1];
     const left = Math.max(0, this.length - this.along);
+    // Reached stops leave the list.
+    let reached = null;
+    while (this.stops.length && this.along > this.stops[0].start - 25) reached = this.stops.shift();
     return {
-      index: i, step, toStep: Math.max(0, step.start - this.along), off: hit.off, point: hit.point, wrongWay: hit.against,
+      reached, index: i, step, toStep: Math.max(0, step.start - this.along), off: hit.off, point: hit.point, wrongWay: hit.against,
       // Two turns close together: the driver has to pick the lane for the second one now.
       then: then && then.start - step.start < 250 ? then : null,
       left, time: this.duration * left / Math.max(1, this.length), heading: this.heading(),

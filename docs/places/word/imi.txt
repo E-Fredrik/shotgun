@@ -1,0 +1,38 @@
+Imigrasi Tanjung Perak	Surabaya	-7.26173	112.68459	9	
+Kantor Imigrasi Kelas II Blitar	Jl. Mastrip No.45, Blitar	-8.06327	112.07036	9	
+Kantor Imigrasi	Jalan Raya Pati-Kudus	-6.78279	110.98586	9	
+Kantor Imigrasi Bojonegoro	Jalan Pattimura 26, Bojonegoro	-7.16092	111.87643	9	
+Imigrasi Tanjung Perak	Surabaya	-7.26451	112.68023	9	
+Kantor Imigrasi Kelas I TPI Malang	Jl. Raden Panji Suroso No.4, Malang Kota	-7.93140	112.64990	9	
+Pelayanan Paspor Kantor Imigrasi Tanjung Perak	Lenmarc Mall Lt LG, Surabaya	-7.28565	112.68098	9	
+Kantor Imigrasi Kelas II Non TPI Kediri	Jl. Jawa No.135, Kediri Kabupaten	-7.75600	111.95761	9	
+Imigrasi Kediri	Jalan Jawa nomor 135, Bedrek Selatan, Grogol, Kabupaten Kedi, Kediri Kabupaten	-7.75633	111.95837	9	
+Kantor Pelayanan Imigrasi Pamekasan	Jl. Raya Panglegur No.14, Pamekasan	-7.19692	113.47182	9	
+Kantor Imigrasi Kelas I TPI Jember	Jl. Panjaitan No.47, Jember	-8.17810	113.70641	9	
+Kantor Imigrasi Kelas III Kediri	Jalan Ir Sutami 30, Kediri Kota	-7.81503	112.03388	9	
+Imigrasi Ponorogo	Jalan Sekar Putih Timur, Tonatan, Ponorogo	-7.87205	111.48681	9	
+Kantor Imigrasi Kota Madiun	Jalan Panglima Sudirman, Caruban, Kaligunting, Kec. Mejayan, Madiun	-7.54944	111.67716	9	
+PT IMIT	Jalan IMIT, Besole, Tulungagung	-8.22405	111.82407	9	
+Imigrasi Pati	Jalan Raya Pati-Kudus 1	-6.78327	110.98636	9	
+Imigrasi Blitar	Blitar	-8.05983	112.05634	9	
+Kantor Imigrasi Ponorogo	Jalan Ir H Juanda 172, Ponorogo	-7.87140	111.48592	9	
+Imigrasi Mojokerto	Mojokerto	-7.46892	112.43912	9	
+IMIKI SMST	Jl. Komp. Peni Jl. Menanggal I No.46, Surabaya	-7.34202	112.72773	9	
+Kantor Imigrasi Bg Junction	BG Junction, Surabaya	-7.25552	112.73370	9	
+Masjid kantor imigrasi tg.perak	Jalan Raya Darmo Indah 21, Surabaya	-7.26172	112.68456	8	
+Kantor Imigrasi Tanjung Perak	Jalan Raya Darmo Indah 21, Surabaya	-7.26475	112.68872	8	
+Warkop Cak Imin	Jl. Raya PUK Balen, Bojonegoro	-7.19518	111.95895	8	c
+IMI Jawa Timur	Ruko Manyar Mas Kav 27, Jl Manyar 63, Surabaya	-7.29235	112.76279	8	
+Imira Bakso	Jl. Nasional 21, Bangkalan	-7.03076	112.75276	8	f
+Kantor Imigrasi Kelas 2 Blitar	Jalan Raya Mastrip 45, Blitar	-8.06061	112.05810	8	
+Kantor Imigrasi Kelas II Madiun	Jalan Panglima Sudirman, Madiun	-7.54947	111.67733	7	
+Kementerian hukum dan hak asasi manusia RI. Direktorat jenderal imigra	Kementerian hukum, Jakarta	-7.29226	112.72231	7	
+Kantor Imigrasi Klas III Pamekasan	Jl.Raya Panglegur No.14, Pamekasan,Madura	-7.19681	113.47169	7	
+Kantor Imigrasi Pamekasan	Pamekasan	-7.22051	113.44325	7	
+Kantor imigrasi	Jl. Jenderal S. Parman No.58, Sidoarjo	-7.35840	112.72877	7	
+Kantor Imigrasi Kelas I Khusus TPI Surabaya	Jl. Raya By pass Juanda No.KM.3, RW.4, Sidoarjo	-7.38081	112.75833	7	
+Imigration Office	Jalan Raya Waru, Sidoarjo	-7.35861	112.72861	6	
+Tempat Pemeriksaan Imigrasi Tanjung Perak	Jl. Kalimas Baru No.97 A, Surabaya	-7.20547	112.73555	5	
+Imi Jatim	Ruko Manyar Mas, Surabaya	-7.29402	112.75993	5	
+Imigrasibanyuwangi	Jalan Lingkar 59, Banyuwangi	-8.12720	114.39680	5	
+Imigrasi Kelas II Malang	Jalan R. Panji Suroso, Malang	-7.93857	112.64971	5	

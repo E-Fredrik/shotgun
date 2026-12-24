@@ -1,0 +1,4 @@
+PKG Kecamatan Sokobanah Kab.Sampang	jln. merdeka sokobanah sampang	-6.94200	113.39539	9	
+RSU PKG	Jalan Jenderal Ahmad Yani 69, Gresik	-7.15915	112.64346	8	h
+PKG Kecamatan Sokobanah Kab.Sampang	jln. merdeka sokobanah sampang	-6.88824	113.41207	7	
+Gedung Pkg Kec. Pasirian	Pasirian, Lumajang	-8.20929	113.11775	7	

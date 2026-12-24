@@ -1,0 +1,7 @@
+Rehat cafe	National Rte 3, Pacitan	-8.19228	111.06997	9	c
+Kedai Batas Kota	Jl. Kom. Yos Sudarso, Pacitan	-8.19339	111.07545	8	f
+Kolam Renang Mina Barata Sundeng Pacitan	Pacitan	-8.19508	111.07912	7	
+GKJW Jemaat Pacitan	Jl. Kolonel Sugiono, Pacitan	-8.18850	111.06621	7	m
+PURI Permata INDAH Pacitan	Ds. Sedeng Kecamatan Pacitan	-8.18005	111.07005	6	
+Perumahan Puri Permata Indah	Jln. Pacitan- Sedeng- Pringkuku	-8.18874	111.06620	5	
+Warung Banyu Mili	Jalan Kom. Yos Sudarso Sundeng Sidoharjo Kec. Pacitan	-8.19537	111.07954	4	f

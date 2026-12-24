@@ -1,0 +1,22 @@
+DPU Bina Marga	Jalan HOS. Cokroaminoto 101, Banyuwangi	-8.21335	114.34818	9	
+DPUTR Kabupaten Pati	Jalan Panglima Sudirman 66, Pati	-6.75143	111.03168	9	
+Kantor Dpupr Purwodadi-Grobogan	Grobogan	-7.08241	110.89035	9	
+Dpuprpkp Kota Malang	Jln bingkil no 1, Malang	-7.95734	112.62972	8	
+DPU Bina Marga & Pematusan Kota Surabaya	Jalan Jimerto 6, Surabaya	-7.25825	112.74720	8	
+DPU Kab. Wonogiri	Jl. Diponegoro No.KM 3.5, Wonogiri	-7.81411	110.95027	7	
+Kantor Dpu Pati	Jalan Panglima Sudirman, Pati	-6.75120	111.03184	7	
+Kantin DPU BMSDA Kab. Jember	Jember	-8.19695	113.63586	7	
+Kantor DPU Kudus	Kudus	-6.80382	110.85940	7	
+DPU Kab. Sragen	Sragen	-7.43009	111.02264	7	
+Kantor Perwakilan Lamongan - DPU Pengairan Provinsi Jawa Timur	Jalan Jaksa Agung Suprapto No. 325, Deket Kulon, Deket, Lamongan	-7.11539	112.43289	6	
+DPU. Pengairan Daerah	Jl. Kyai H. Agus Salim No.21, Nganjuk	-7.60354	111.90403	6	
+Kantor DPU Malang	Jalan Kebalen Wetan 5, Malang Kota	-7.99857	112.63413	6	
+Kantor DPU Malang	Jalan Kebalen Wetan 5, Malang Kota	-7.99323	112.62932	6	
+Proyek Gedung Workshop DPU BINA MARGA	Candi, Sidoarjo	-7.49207	112.71125	6	
+Dpu Karanganyar	Karanganyar	-7.59484	110.94317	6	
+Perumahan DPU	Jl. Bungurasih Timur, RT.013/RW.01, Sidoarjo	-7.35242	112.72605	5	
+Kantor DPU PR Kab Karanganyar	kompleks perkantoran No.371, Karanganyar	-7.59435	110.93726	5	
+Dpu Bina Marga Provinsi Jatim	Jalan Gayung Kebonsari Dalam, Surabaya	-7.33026	112.72150	5	
+Gedung DPU Bina Guna	Gayung kebonsari, Surabaya	-7.33063	112.72289	5	
+Kantor DPU Malang	Jl. Kebalen Wetan No.5A, Malang Kota	-7.99423	112.63550	5	
+DPU Bina Marga - UPT PJJ Madiun	Jl. Pahlawan No.30, Madiun	-7.62433	111.52005	5	

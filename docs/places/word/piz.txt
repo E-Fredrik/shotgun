@@ -1,0 +1,321 @@
+Pizza Hut Delivery	Jl. Danau Toba No.1, Malang Kota	-7.98131	112.65405	9	f
+Pizza Hut Jember	Jl. PB Sudirman No.7, Jember	-8.16755	113.70221	9	f
+Pizza Hut Restoran	Jl. Mojopahit No.402-404, Mojokerto	-7.47573	112.43176	9	f
+Domino's Pizza	Komplek Ruko Deltasari AN 6, Jl. Delta Sari Indah, Sidoarjo	-7.36463	112.73388	9	f
+Domino's Pizza	Ruko Putro Agung Wetan, Jl. Kapas Krampung No.71c No71 C, Surabaya	-7.24964	112.76253	9	f
+Domino's Pizza	Jl. Ranugrati No.35, Malang Kota	-7.98046	112.65312	9	f
+Pizza Hut	Jl. Pahlawan No.1, Sidoarjo	-7.45009	112.71252	9	f
+Pizza Hut Restoran	Jl. Raya Menganti, Surabaya	-7.31109	112.68282	9	f
+Pizza Hut	Jl. Jenderal Ahmad Yani No.86, Banyuwangi	-8.22205	114.36772	9	f
+Pizza Hut Delivery	Jl. Letjend Suprapto No.111 B, Jember	-8.18515	113.70305	9	f
+Pizza Hut	Jalan Soekarno Hatta 25, Malang	-7.94432	112.61934	9	f
+Domino's Pizza	Jl. Raya Jemursari, Surabaya	-7.31277	112.75687	9	f
+Pizza Hut Indonesia (Official)	Jl. Semeru No.37, Malang Kota	-7.97625	112.62704	9	f
+Pizza Hut Indonesia (Official)	Jl. Raya Darmo No.79 A, Surabaya	-7.28696	112.73973	9	f
+Pizza Hut	Jl. Dr. Ir. H. Soekarno No.Kel, Surabaya	-7.31694	112.78104	9	f
+Domino's Pizza	Jalan Manyar Kertoarjo 10, Surabaya	-7.27961	112.76268	9	f
+Pizza Hut	Jalan Jenderal A. Yani 16 – 18, Surabaya	-7.30848	112.73492	9	f
+Domino's Pizza	Jl. Niaga Gapura No.14, Surabaya	-7.28822	112.65533	9	f
+Pizza Marzano	Pakuwon Mall, Jl. Mayjend. Jonosewojo, Surabaya	-7.28963	112.67590	9	f
+Malibu Steak and Pizza	Jl. Terusan Kawi No.6C 6D, Malang Kota	-7.97393	112.61631	9	f
+Pizza Hut Restoran	Jl. Raya Kupang Indah No.47-49, Surabaya	-7.27812	112.70796	9	f
+Pizza Hut Indonesia (Official)	Jl. Diponegoro No.8, Batu	-7.87697	112.53262	9	f
+Pizza Hut	Jalan Ciliwung 1, Malang	-7.95179	112.63939	9	f
+Domino's Pizza	Jl. Raya Larangan No.33, Sidoarjo	-7.47057	112.71619	9	f
+Domino's Pizza	Kartini Gresik Jl, No 47A & 47B	-7.16626	112.63995	9	f
+Pizza Hut	Icon Mall Gresik Lantai LG Unit 06,07,08A, Jl. Dr. Wahidin S	-7.16680	112.60088	9	f
+Pizza Hut	Jalan Raya Kertajaya Indah 79, Surabaya	-7.27461	112.78198	9	f
+Orlando Pizza Surabaya	Jl. Bulak Rukem Timur I-i No.2, Surabaya	-7.23466	112.77657	9	f
+Pizza Hut Delivery	Jalan Pangeran Diponegoro No. 26F & 26G, Tulungagung	-8.07187	111.90181	9	f
+Pizza Hut Delivery	Jl. S. Supriadi No.31, Malang Kota	-7.99927	112.61869	9	f
+Domino's Pizza	Jl. Kedung Doro, Surabaya	-7.26401	112.73103	9	f
+La Pizza Bangil	Jl. Raya Pandaan - Bangil No.Km.1, Pasuruan	-7.60665	112.76895	9	f
+Pizza Hut Delivery	Jl. Pahlawan No.7, Sidoarjo	-7.44958	112.70770	9	f
+Pizza Hut Delivery Indonesia	Jalan Niaga Gapura E/03, Surabaya	-7.28709	112.65556	9	f
+Alfie's Pizzeria	Jl. Raya Darmo Permai I No.59, Surabaya	-7.28136	112.69623	9	f
+Mai Pizza	Jl. Bung Tomo No.27, Mojokerto Kabupaten	-7.51666	112.55943	9	f
+Kinan Pizza Mama	Jl. Panglima Sudirman No.36, Bojonegoro	-7.15200	111.87910	9	f
+Pizza Hut Restoran	Jl. Mesigit No.1, Pamekasan	-7.16144	113.48221	9	f
+Pizza Hut Delivery	Jl. Soekarno - Hatta Ruko No.1, RW.2, Probolinggo	-7.75380	113.20609	9	f
+Pizza Hut Indonesia (Official)	Jalan Perintis Kemerdekaan 32, Madiun	-7.62465	111.51996	9	f
+Pizza Hart Tulungagung	Jl. Pahlawan Desa No.268, Tulungagung	-8.04220	111.91145	9	f
+Pizza Hut Restoran	Jalan Raya Jl. Manyar Kertoarjo No.21, Surabaya	-7.27968	112.76638	9	f
+Doremi Pizza & Chicken	Jalan K. Haji Jl. KH. Wahid Hasyim No.12, Lumajang	-8.13052	113.22250	9	f
+Pizza Crust ABG	Jalan Jambu 7, Sidoarjo	-7.34645	112.77274	9	f
+Pizza Hut Delivery	Jl. Kapas Krampung No.67 B, Surabaya	-7.24945	112.76172	9	f
+Pizza Radinka	Cukir Gg. 2 No.40, Jombang	-7.61390	112.23856	9	f
+Pizza Hut Restoran	Jl. Basuki Rachmad No.109, Tuban	-6.89888	112.05894	9	f
+Pizza Hut Delivery Indonesia	Jalan Raya Prapen 248, Surabaya	-7.31377	112.75610	9	f
+Hot N Fresh Pizza Pizza	Jalan Raya Soekarno Hatta, Karangketug, Pasuruan	-7.63537	112.89659	9	f
+Pizza Hut Delivery	Ruko Twenty One, Jl. Dharmahusada E No.115, Surabaya	-7.26573	112.76491	9	f
+Pizza Hut Delivery Indonesia	Jalan Raya Larangan 33, Sidoarjo	-7.47078	112.71613	9	f
+Pizza Hut Restoran	Jl. Panglima Sudirman No.99, Bojonegoro	-7.15199	111.87728	9	f
+JS Pizza	Jl. Genteng Sidomulyo No.11, Surabaya	-7.25683	112.74073	9	f
+Domino's Pizza	Pertokoan Central Park Mulyosari, Kel Kalisari Blok AB No8, , Surabaya	-7.26707	112.79634	9	f
+Pizza Hotz	Jl. Anggrek Raya Perumnas No.33, Kediri Kota	-7.85076	112.03137	9	f
+Pizza Hut Delivery	Jl. Lamongrejo No.84, Lamongan	-7.11724	112.41693	9	f
+Mr. O Pizza	Jl. Kertanegara No.7, Malang Kabupaten	-7.89011	112.66714	9	f
+Radja Chicken & Pizza Saradan	Jl. Mundu No.RT 07/02, Madiun	-7.55323	111.73448	9	f
+Pizza Hut Restoran	Kediri Mall Ground Floor Big Shop, Jl. Hayam Wuruk No.82	-7.81574	112.01893	9	f
+Yumna Pizza and Cakes	Jl. Rahayu No.201, Kediri Kabupaten	-7.77089	112.08701	9	f
+Pizza Hut Restoran	Jl. Pemuda No.219, RT.01/RW.02, Pati	-6.75360	111.04089	9	f
+Goodies Pizza Express	Darmo Trade Centre, Jl. Wonokromo Lt 4 Blok C No.30, Surabaya	-7.30205	112.73795	9	f
+Pizza Hut Restoran	Jl. Raya Pekarungan No.32A, RT.09/RW.03, Sidoarjo	-7.40994	112.67268	9	f
+Domino's Pizza	Ruko Promenade, MERR, Jl. Dr. Ir. H. Soekarno No.29, Surabaya	-7.31587	112.78107	9	f
+Luigi Pizza	Jl. Ardeli No.14B, Malang Kota	-7.95647	112.62687	9	f
+Pizza Hut Delivery	Ruko Menganti, Taman Pd. Indah No.30 Blok A, Surabaya	-7.31396	112.69813	9	f
+Pizza Hut Delivery	Jl. KH Wachid Hasyim no 195-197, RT.021/RW.09, Kediri Kota	-7.82455	112.00590	9	f
+Pizza Hut Restoran	Jl. Kenjeran No.455, Surabaya	-7.24800	112.77892	9	f
+Pizza Hits Indonesia	Jl. Adityawarman, Jombang	-7.54581	112.23962	9	f
+Papa's Kebab and Pizza	Mlatilor, Jl. Pramuka No.51, Kudus	-6.81132	110.85049	9	f
+Zirro Pizza	Jl. Kh. Zainul Arifin, Bondowoso	-7.91357	113.82051	9	f
+Pizza Hut	ITC Pasar Atom, Jl. Gembong No.20-30 Lt. 1 Blok BT/02, Surabaya	-7.24069	112.74632	9	f
+Papa Ron's Pizza	Jalan Bubutan 1-7, Surabaya	-7.25573	112.73388	9	f
+Pizza & Pasta Cafe	Jl. Veteran No.80, Bojonegoro	-7.16795	111.89528	9	f
+Pizza Cheese & Dough Pakuwon	Pakuwon Mall, Jalan Mayjen Yono Suwoyo No.2 level b1, Surabaya	-7.28919	112.67574	9	f
+Pizza Hut Indonesia (Official)	Jalan Alun Alun Timur 2, Ponorogo	-7.87087	111.46346	9	f
+Yours Pizza	Blok SS, Jl. Raya Jl. Darmo Indah Tim. No.16, Surabaya	-7.26408	112.68510	9	f
+Slice of Cali Pizza Gwalk	Jl. Niaga Gapura Citraland Blok C NO 10, G.Walk, Surabaya	-7.28854	112.65550	9	f
+Kedai Pizza Ajwah Lumajang	Jalan Veteran 36, Lumajang	-8.11953	113.22598	9	f
+JOYA - Steak & Pizza	Jl. Masaran, Dusun III, Gebang, Kec. Masaran, Sragen	-7.48888	110.97134	9	f
+RK Pizza	Jl. Bakung gang 09 No.07, Blitar	-8.09901	112.15285	9	f
+Domino's Pizza	Jalan M T Haryono 160, Malang Kota	-7.94482	112.61121	9	f
+D'Lila Pizza	Jl. Cendana No.33, Blora	-6.97901	111.41626	9	f
+Pizza Hut Indonesia (Official)	Jalan Panglima Sudirman 21, Pasuruan Kota	-7.65353	112.89877	9	f
+Pizza Hut Ristorante	Pakuwon Mall Lantai B1, Jl. Puncak Indah Lontar II No.2 Unit, Surabaya	-7.28884	112.67619	9	f
+Pizza Hut Indonesia (Official)	Jalan Letjen Suprapto 74, Grobogan	-7.09216	110.91435	9	f
+Pizza Hut Delivery	Jl. Sakura Regency No.5 Blok O, Surabaya	-7.32333	112.72672	9	f
+Pizzamini	Perum griya pesona, Karangrejo, blok k07.Rt002.Rw003, Banyuwangi	-8.22324	114.37984	9	f
+Pizza Hut Delivery - PHD Indonesia	Jl. Raya Mulyosari No.8 Blok AA, Surabaya	-7.26605	112.79618	9	f
+Pizza Fuzta	Jl. Karah Indah II No.H18, Surabaya	-7.31368	112.71793	9	f
+Indo Pizza	Jl. WR. Supratman No.95, Bojonegoro	-7.14638	111.89016	9	f
+Hungry Pizza Royal Plaza	Royal Plaza Mall, Jl. A. Yani No.16-18 Lt.03 Unit M01-03, Surabaya	-7.31028	112.73461	9	f
+Pizza Hut Delivery	Jl. KH. Wahid Hasyim, Jombang	-7.54203	112.23746	9	f
+La ZiZ Pizza	Jalan Manukan Bhakti I 20c, Surabaya	-7.26572	112.66283	9	f
+Venez Pizzeria	Tentara Pelajar No.2, Wonogiri	-7.80428	110.91471	9	f
+Pizza House	Jl. Cokroaminoto No.2, Blitar Kota	-8.09794	112.16924	9	f
+Pizza Dapoer Riena	Jl. Diponegoro Gg. II No.23, Batu	-7.87066	112.52855	9	f
+omah pizza	perum permata tisari blok d no1 Muktisari Muktisari, Pati	-6.73740	111.01023	9	f
+Pizza Me 2	Jalan Raya Balongsari 1, Surabaya	-7.25999	112.67894	9	f
+Keysha Pizza - Mojoklanggru Lor	Jl. Mojoklanggru Lor No.18a, Surabaya	-7.26562	112.76757	9	f
+PIZZA MomHunef	Jl. Ningrum Permai, RT.16/RW.08, Sidoarjo	-7.49498	112.62949	9	f
+Ning Eny Pizza	Jl. Setro Baru VI No.79, Surabaya	-7.23741	112.77854	9	f
+Enjoy Pizza	Jl. Raya Menganti No.38-40, Surabaya	-7.31331	112.70652	9	f
+Ichi pizza	Jl. Parikesit No.22, Ponorogo	-7.87325	111.46690	9	f
+Java Piza Good Pizza Good Snack	Jalan Basuki Rahmat 59, Tuban	-6.89997	112.06262	9	f
+Nawa Pizza Probolinggo	Gg. Kurma Jl. Mastrip No.10, Probolinggo	-7.77737	113.21342	9	
+Pizza en Bier	Town Square, Jalan Hayam Wuruk 6, Surabaya	-7.29475	112.73029	9	f
+Malibu Steak & Pizza	Puncak Mandala 46, Malang Kota	-7.96533	112.60522	9	f
+Deris Pizza	Jalan Mawar 9, Mojokerto	-7.49189	112.41287	9	f
+Papa Ron's Pizza	Jl. Ngagel, Surabaya	-7.28909	112.74517	9	f
+Pizza Hut Delivery	Kompleks Ruko Deltasari Indah Blok AN 09, Sidoarjo	-7.36461	112.73402	9	f
+Pizza Hut Indonesia (Official)	Transmart Jember XXI, Jalan Hayam Wuruk 71	-8.18490	113.66667	9	f
+Pizza Hut Restoran	Jl. Manukan Tama Blok 2H No.14, Surabaya	-7.26370	112.66698	9	f
+Davina Pizza	Jl. Raya Babat - Bojonegoro No.109, Lamongan	-7.11073	112.16042	8	f
+ePoss Pizza Jombang	Jalan KH Ahmad Dahlan 8, Jombang	-7.55391	112.23215	8	f
+Carltons Pizza	Jl. Raya Ngelo Tlogomas No.1, RW.3, Malang	-7.92664	112.60233	8	f
+Pizza Hut Delivery	Jl. MT Haryono Gg. VIII No.33, Malang Kota	-7.94091	112.60889	8	f
+Pizza azza jombang	Mojowarno Kel., Mojowarno, Jombang, Indonesia	-7.64311	112.29601	8	f
+Panties Pizza	Jalan Untung Suropati 6, Sidoarjo	-7.44715	112.71996	8	f
+Tribeca Pizza	Jl. Semeru No.47, Malang Kota	-7.97338	112.62357	8	f
+Pizza Combi Malang	Jalan Sukarno Hatta 18, Malang	-7.94165	112.62257	8	f
+Domino's Pizza Kupang Indah Surabaya	Jl. Kupang Jaya, Surabaya	-7.27588	112.70618	8	f
+Nun's Pizza	Jalan Mohammad Noer 315, Surabaya	-7.24813	112.77068	8	f
+Kedai Mama Pizza jl. KH.Hasan Genggong GG Pelita 129 Probolinggo	Jl. KH. Hasan Genggong Gg. Pelita No.129, Probolinggo	-7.76757	113.22704	8	f
+Mia Pizza Tuban	Jalan Basuki Rahmat 295, Tuban	-6.89579	112.05041	8	f
+Kinan Pizza Mama Tuban	Ruko Andalusia C6, Jl. Basuki Rahmat, Tuban	-6.90114	112.06697	8	f
+Kinan Pizza Mama Tuban	Ruko Andalusia C6, Jl. Basuki Rahmat, Tuban	-6.89800	112.05323	8	f
+Oemah Pizza	Jl. Ahmad Yani, Banyuwangi	-8.23059	114.19330	8	f
+Gralice's Pizza	Sukorejo 03/09, Wonogiri	-7.82560	110.92255	8	f
+Manna Pizza Purwodadi	Jl. Soponyono III No.77, Grobogan	-7.08606	110.90975	8	f
+Lazizaa Chicken & Pizza	Jalan Ngagel Rejo 22, Surabaya	-7.29535	112.74601	8	f
+Hot & Fresh Pizza Pizza	Jalan Majapahit, Sidoarjo	-7.46544	112.71555	8	f
+Pizza one	Jalan Kalijudan 208, Surabaya	-7.25513	112.78165	8	f
+PizzaHot Dapur Amel	Jl. Letjen S. Parman VIII, Jember	-8.18293	113.71743	8	f
+Lazizaa Chicken And Pizza	Jalan Raya Kebonsari, Malang Kota	-8.01485	112.61993	8	f
+Omah Pizza Nurista	Jl. Raya Sawahan No.Rt/Rw 56/17, Malang Kabupaten	-8.20762	112.65308	8	f
+Pizza Hut Delivery	Jl. Kartini No.286, Gresik	-7.16658	112.64158	8	f
+Pizza Combi Jember	Jalan Sumatera 103, Jember	-8.17224	113.70872	8	f
+Panties Pizza	Jl. Bandung No.38, Malang Kota	-7.96032	112.62239	8	f
+Pizza Hut Restoran	Jl. Raya Jemursari No.136, Surabaya	-7.32092	112.74655	8	f
+Pizza Hut Delivery	Jl. Pb. Sudirman No.Raya, Kediri Kabupaten	-7.76520	112.18736	8	f
+Pizza Azza Kediri	Pizza Azza Kediri	-7.84264	112.02136	8	f
+Bang Pizza - Sulfat	Jl. Terusan Sulfat No.1A, Malang Kota	-7.96305	112.65496	8	f
+Griya Pizza	Perum, Jl. Griya Kartika No.B 42, Sidoarjo	-7.39459	112.77944	8	f
+Papa-O Pizza	Jl. Panglima Sudirman Gg. V No.3, Tulungagung	-8.05715	111.90876	8	f
+Pizza Hut Restoran	Jl. Raya Waru B No.10, Sidoarjo	-7.36820	112.72870	8	f
+Pizza Krembung	Jalan Manggis 16, Sidoarjo	-7.46523	112.72462	8	f
+Pizza Hut Indonesia (Official)	Galaxy Mall, Jl. Dharmahusada Indah Timur No.35-37 Lt 1 Unit, Surabaya	-7.27581	112.78218	8	f
+Panties Pizza Mojokerto	Jalan Mojopahit 448, Mojokerto	-7.47766	112.43189	8	f
+Rainbow Ring Pizza	Jl. Benteng Pancasila, Mojokerto Kota	-7.47127	112.44685	8	f
+Pizza Hut	Jalan Jenderal Basuki Rachmad 8-12 Plaza Tunjungan III Lt LG, Surabaya	-7.26246	112.73975	8	f
+Mamamia pizza & brownie	Jl. Jayabaya No.33, Jombang	-7.54695	112.23856	8	f
+Malibu Steak and Pizza	Jalan Pahlawan Trip A-11, Malang	-7.96766	112.62184	8	f
+Zaff Pizza Madiun	Jl. Cokroaminoto Jl. Ringin No.3B, Madiun	-7.63574	111.52013	8	f
+Carlo Pizza and Cafe	Jalan Suhada 17, Grobogan	-7.08004	110.91451	8	f
+Pizza Hut Delivery	Jl. Raya Mondoroko No.134, Malang Kabupaten	-7.90549	112.66041	7	f
+Doremi chiken pizza dan burger klakah	klakah, Lumajang	-8.00936	113.24354	7	f
+Papa Ron's Pizza Pati	Jalan Pemuda 278, Pati	-6.75000	111.01701	7	f
+Roman Pizza	Jalan Doctor Wahidin Sudiro Husodo No.4, Banyuwangi	-8.21324	114.37622	7	f
+Papa Rons pizza	Jl. Rembang - Blora	-6.72440	111.34908	7	f
+Domino's Pizza	Jalan Bukit Dieng 31, Malang	-7.97588	112.60252	7	f
+Deizz Bakery & Pizza	Jl. Sunan Kalijogo No.66, Tuban	-6.89250	112.04385	7	f
+Papa Ron's Pizza Pati	Jalan Pemuda 278, Pati	-6.75298	111.05132	7	f
+Mommy Deea Pizza Lamongan	Kendalkemlagi Karanggeneng, Lamongan	-7.02890	112.35335	7	f
+Mommy Deea Pizza Lamongan	Kendalkemlagi Karanggeneng, Lamongan	-7.02221	112.35220	7	f
+Panties Pizza Malang	Jalan Soekarno Hatta, Malang	-7.93866	112.63040	7	f
+Cia Pizza	Jl. J A Suprapto 11, Kecamatan Klojen	-7.97331	112.63017	7	f
+Pizza Combi Sawojajar	Jl. Danau Sentani Raya 2a, malang	-7.98038	112.66245	7	f
+Waroenk pizza	Ruko citra harmoni taman sidoarjo	-7.36923	112.65903	7	f
+Domino’s Pizza	Jl. Raya Kalijaten No. 41, Sidoarjo	-7.35360	112.69161	7	f
+Java Pizza	Jalan Pahlawan, Sidoarjo	-7.45084	112.71370	7	f
+Pizza Time Pondok Jati	Jl Pondok Jati BF-06, Sidoarjo	-7.44001	112.70343	7	f
+Pizza Hut	Rest Area, Kecamatan Buduran	-7.42623	112.69440	7	f
+PHD (Pizza Hut Delivery)	Jalan Pahlawan No.7, Kecamatan Sidoarjo	-7.44964	112.70749	7	f
+Pizza Hut Waru Sidoarjo	Jl. Raya Waru Komplek Ruko Gateway, Kabupaten Sidoarjo	-7.36824	112.72864	7	f
+Pizza Perfetto	Jalan Ngagel raya 133a, Lontar, Sambikerep, Surabaya, East J	-7.26293	112.67329	7	f
+Pizza Dabumin	Jalan Sambisari 2 22, Surabaya	-7.27516	112.67439	7	f
+Papa Ron's Pizza	The Oasis, Surabaya	-7.28760	112.67632	7	f
+Pizza Pizza Pizza	Jl. Citra Raya Made I No. 6, Surabaya	-7.28649	112.63312	7	f
+US Pizza	Ciputra World, Kecamatan Dukuhpakis	-7.29315	112.72031	7	f
+Pizza Hut	Ciputra World Lt. 3 #25, Surabaya	-7.29288	112.71951	7	f
+Pizza Place	Jalan Untung Suropati No. 84, Tegalsari	-7.28526	112.73603	7	f
+Pizza Shack	Jalan Jawa 22, Gubeng, Surabaya, East Java	-7.27351	112.74834	7	f
+PHD (Pizza Hut Delivery)	Jl. Prapen Raya No. 252B, Surabaya	-7.31371	112.75600	7	f
+Inni Pizza & Stromboli	Kapulus Kedai Kopi, Surabaya	-7.32344	112.78082	7	f
+Papa Ron's Pizza	Jl Jenderal Basuki Rahmat No 8-12, Surabaya	-7.26377	112.74081	7	f
+Papa Ron's Pizza	City of Tomorrow, Surabaya	-7.34569	112.72751	7	f
+PHD (Pizza Hut Delivery)	Jl. Kedungdoro No. 201A, Surabaya	-7.26690	112.72994	7	f
+Hot Slice Pizza	Jl Tunjungan 57D Lt 2, Kecamatan Genteng	-7.25990	112.73933	7	f
+Sultan's Kebab and Pizza	Jalan Jatisari Permai 2 4, Sidoarjo	-7.36130	112.71989	7	f
+Bella Pizza & Trans	JL PASIR RAYA 12 WEDI, Kecamatan Gedangan	-7.38582	112.74184	7	f
+Hot & Fresh Pizza. Pizza	Jl. Raya Manyar No. 77 Surabaya	-7.29751	112.76083	7	f
+Panties Pizza Tp	TP2 Jl Basuki Rahmat, Tegalsari	-7.26303	112.74062	7	f
+Pizza Hut	Jl. Taman Apsari, Surabaya	-7.26450	112.74296	7	f
+Domino's Pizza	A/10, Ruko Taman Pd Indah,Jajar Tunggal, Kec Wiyung, Jawa Timur	-7.31242	112.69901	7	f
+Panties Pizza	Jl. Klampis Jaya No. 20-21, Surabaya	-7.28641	112.78285	7	f
+Pizza Roland	Jl PB Sudirman, Kecamatan Lumajang	-8.12667	113.22568	7	f
+Domino's Pizza	Jl. Letjen Suprapto 90, Kecamatan Sumbersari	-8.18296	113.70313	7	f
+Domino's Pizza	Jalan Pahlawan Kusuma Bangsa No 22, Kota Kediri	-7.81681	112.02430	7	f
+Pizza Hut	Jl. Mulyosari No. AA8, Surabaya	-7.26604	112.79611	7	f
+Gyopo Korean Pizza	Ruko San Diego, Kecamatan Mulyorejo	-7.26991	112.80522	7	f
+PHD (Pizza Hut Delivery)	Jl. Dharma Husada No. 115, Surabaya	-7.26602	112.76514	7	f
+Domino's Pizza Madiun	Jl. Panglima Sudirman 260 262 RT 026, RW 06 Pangongangan, Pa, Kecamatan Taman	-7.63011	111.51817	7	f
+Al Caffe ITALIA PIZZARISTOPASTA	Jalan Panglima Sudirman 32, Ringin Anom, Kec. Kota, Kota Ked	-7.82201	112.01141	7	f
+PHD Pizza Hut Delivery	Jl. KH Wachid Hasyim No 195-197, Kota Kediri	-7.82460	112.00572	7	f
+Pizza Up Uns	Jl. Ki Hajar Dewantara No.65a, Jebres, Kec. Jebres, Kota Sur, Kecamatan Jebres	-7.55599	110.85986	7	f
+Lidata'z Pizza	Jalan Bromo 29, Singotrunan, Kec. Banyuwangi, Kabupaten Bany	-8.20504	114.37212	7	f
+Nhemu Pizza	Jl. Sumatra No. 110a, Kecamatan Sumbersari	-8.17174	113.70970	7	f
+Sharalee Pizza and Bakery	Tawangsari Leteh Rembang	-6.70750	111.34198	7	f
+Pizza Hut Indonesia (Official)	Jalan Manukan Tama 2h, Surabaya	-7.26640	112.66634	7	f
+Pizza Hut Restoran - Basuki Rahmat Surabaya	Jl. Jenderal Basuki Rachmat No.25-31, Surabaya	-7.26450	112.74252	7	f
+Luca's Pizza at Hotel Blambangan	Banyuwangi	-8.21345	114.37619	7	f
+Pizza Hit's Tuban	Jalan Diponegoro 33, Tuban	-6.88895	112.05120	7	f
+Royal Palace Resto Pizza	Jalan Hos Cokroaminoto 5, Blitar	-8.09812	112.17114	7	f
+Panties Pizza	Jl. Karimata No.21, Jember	-8.17898	113.71638	7	f
+Pizza Ndezo	Jl. Raya Tegalgondo, RT.15/RW.4, Malang Kabupaten	-7.91601	112.59248	7	f
+Ainun Pizza	Jalan Kedinding Lor 7, Surabaya	-7.22190	112.77560	7	f
+Pizza Hut Indonesia (Official)	Jalan Basuki Rahmat 25, Surabaya	-7.27279	112.74214	7	f
+Domino's Pizza	Jl Raya Jemur Sari, Jemur Wonosari, Wonocolo, Kota SBY, Surabaya	-7.32343	112.73981	7	f
+The Pizza Hood	Ponorogo	-7.86331	111.47552	7	f
+Yeye Pizza and steak house	jl dieng 4A Tanjungrejo, kolam renang sri tanjung ke timur 5, Nganjuk	-7.60155	111.90456	7	f
+KRasti Pizza Surabaya	Jalan Semolowaru 100, Surabaya	-7.30046	112.77612	7	f
+Vivie House of Pizza	Jl. Sersan Mulyono No.20, Bojonegoro	-7.15785	111.87558	7	f
+Warung Pizza Kepanjen	Malang Kabupaten	-8.12412	112.56551	7	f
+Pizzahut TP	TP3 5th floor, Surabaya	-7.28508	112.73957	7	f
+Mojiro Pizza and Cake	Barat DPC Gerindra, Jl. M.H. Thamrin Barat No.33/17, Ngawi	-7.40432	111.44311	7	f
+Pizza Hut	Royal Plaza, Jln. Akhmad Yani 16-18, Surabaya	-7.29881	112.75973	7	f
+Famous Pizza & Gelato	Jalan Lawu D4, Blitar	-8.09619	112.16346	7	f
+Home Pizza Kudus	Jalan Jekulo 4, Kudus	-6.80639	110.88902	6	f
+RFC Resto & Pizza	Jalan Raya Surabaya-Malang 37, Pasuruan Kabupaten	-7.66916	112.70161	6	f
+Pizza Hut Indonesia (Official)	KPPN Bondowoso, Jalan Ahmad Yani 86	-7.91632	113.82610	6	f
+Monique's Pizza Malang	Jalan Raya Paus 25, Malang	-7.93553	112.63628	6	f
+Fast Pizza Almira	Pakis, Surabaya	-7.28237	112.72349	6	f
+Kelirku Pizza Jombangan	Jl. Rambutan No.69, Kediri Kabupaten	-7.77269	112.21318	6	f
+Pizza Mabruk	Jalan Ketintang Madya VII 132, Surabaya	-7.32199	112.72161	6	f
+Pizza goreng Sidoarjo	Jalan Kalijaten Timur 12, Sidoarjo	-7.35396	112.69161	6	f
+Pizza goreng Sidoarjo	Jalan Kalijaten Timur 12, Sidoarjo	-7.35055	112.69530	6	f
+Papa Pizza	Jl.Kiyai Nawawi No.109, Situbondo	-7.69802	114.00765	6	f
+pizza pizz	Perum alam singgasana blok i no 15, Gresik	-7.22872	112.55209	6	
+Le ezmod 'Pizzeria & pasta'	Jalan Ngagel Tama 65, Surabaya	-7.29238	112.75764	6	f
+B3 Pizza	Western Village, blok c6 /20, Surabaya	-7.23944	112.63416	6	f
+Vino Foods Pizza	Jl. Pabrik Es Kasri, Pasuruan	-7.63779	112.68034	6	
+PizzaEight Jember	Jember	-8.18584	113.71655	6	f
+Pondok Pizza Mondoroko	Perumahan Bumi Mondoroko, Jl. Bumi Mondoroko Raya No.BB 86, Malang Kabupaten	-7.91008	112.66777	6	f
+Doremi Pizza n' Chiken	Jalan MH Thamrin, Kerek, Margomulyo, Kec. Ngawi	-7.39875	111.44411	6	f
+Pizza Combi Gresik	Jalan Kalimantan 173, Gresik	-7.14313	112.61613	6	f
+Pizza Time Pondok Jati	Jalan Pondok Maspion 6, Sidoarjo	-7.36859	112.72562	6	f
+Roti PIZZA Fast Respon, Kecamatan Kepanjenidul,Kota Blitar, 0812175161	Kepanjenkidul, Blitar	-8.09194	112.15744	6	f
+Pizza Hut Indonesia (Official)	Jalan A Yani 15, Banyuwangi	-8.22781	114.36321	6	f
+Kinan Pizza Mama Express Tuban1	Depan Alfamart Merakurak. Jl. Tuban - Merakurak	-6.86630	111.94655	6	f
+Pizza Hut	Jalan Veteran 2, Malang Kota	-7.95713	112.61809	6	f
+HQQ Pizza	Jl. Soekarno - Hatta No.159, Probolinggo	-7.75415	113.19485	6	f
+Pizza Hut Delivery	Jl. Raya Kalijaten No.28, Sidoarjo	-7.35168	112.69141	6	f
+Doremi Pizza & Chicken Sebaung - Probolinggo	Jalan Raya Gending 168, Probolinggo	-7.78792	113.33820	6	f
+Agen ROTI PIZZA, WA 0812.175.1614, Kabupaten Bondowoso, Jawa Timur	Jalan Raya Bondowoso 2	-7.88693	113.89259	6	f
+Pizza ponorogo	Ponorogo	-7.85861	111.47376	5	f
+Famous Pizza Blitar	Jl. Anjasmara no 17 Kepanjen lor, kec. Kepanjen kidul, Blitar	-8.09777	112.16435	5	f
+Warsen (Pizza And Noodles)	Jl. St, Blitar	-8.08768	112.31936	5	f
+Terlaris Roti PIZZA, Kecamatan Wlingi, Kabupaten Blitar, WA 0812-175-1	Stasiun Wlingi, Blitar	-8.08757	112.31924	5	f
+Finoola Pizza	Jalan Raya Solo-Sragen 3	-7.44893	110.97182	5	f
+Malibu Steak & Pizza	Jalan Puncak Mandala 60, Malang Kota	-7.96518	112.60643	5	f
+Sicilian pizza Kaza City	Kapas Krampung, Surabaya	-7.24892	112.75951	5	f
+Doremi Pizza & Chicken Sebaung - Probolinggo	Jalan Raya Maron 204, Probolinggo	-7.79251	113.30512	5	f
+Panties Pizza	Jalan Soekarno Hatta Kav.A5, Malang Kota	-7.93963	112.63184	5	f
+Mumtaz Donuts N Pizza	Jalan Raya, Pasuruan	-7.76397	112.74004	5	f
+Pizza hut Matahari Plaza simpang lima semarang	Grobogan	-7.10329	110.91814	5	f
+High Quality Roti PIZZA, Kec. Tulungagung, Kab.Tulungagung, 0812-175-1	Tulungagung	-8.06688	111.90022	5	f
+Cafe Pizza Happ	Jl. Inspeksi Brantas No.29, Kediri Kota	-7.80675	112.00650	5	f
+Pizza Combi Malang	Jalan Sukarno Hatta 46, Malang	-7.97083	112.61423	5	f
+Rumah Pizza	Jalan Urip Sumoharjo 6, Tulungagung	-8.06005	111.90891	5	f
+Pizza Combi Sidoarjo	Jalan Kavling DPR III E/15, Sidoarjo	-7.44061	112.71348	5	f
+Charl's Pizza & Cafe	Apartemen Soekarno Hatta, Malang	-7.91635	112.65478	5	c
+Pamelo Pizza	Jl. Kol. Sunandar No.16, Pati	-6.74998	111.02895	5	f
+WA 0812.175.1614, Pabrik Roti Pizza Enak dan Lembut	Jalan Sawojajar 37, Malang	-7.97430	112.65404	5	f
+Nhemu pizza jember	Jalan Sumatera 110a, Jember	-8.18285	113.70316	5	f
+Reffalia pizza	Dsn balun rt02 rw01, Sidoarjo	-7.45681	112.68018	5	f
+Pizza Lokalsz	Jalan Candi Telaga Wangi 25, Malang	-7.94626	112.63750	5	f
+Adda Pizza	Jl. Mayjen Sungkono, Citra Garden City Bl.E4/19, Puncak Buri, Malang	-7.99659	112.64651	5	f
+El-Mazaya Pizza & Brownies	Pandian, Sumenep	-7.00972	113.84837	5	
+Dapur Pizzaku Nyuzz	Perum Gg. 3 No.27, Pati	-6.73992	111.01498	5	f
+Elvin Pizza Kediri	Kediri Kabupaten	-7.85644	112.16836	5	c
+Yours Pizza Surabaya	Jalan Raya Kupang Baru 20, Surabaya	-7.27621	112.70519	5	f
+Pizzadis	Jl. Dr. Sutomo No.34, Nganjuk	-7.62866	112.01698	5	c
+HQQ Pizza	Jalan Soekarno Hatta 160, Probolinggo	-7.75354	113.20123	5	f
+Kebab Time and Pizza - Bungah	Jalan Raya Masangan 30, Gresik	-7.04451	112.55238	5	f
+Pizza Hut	Jalan Pahlawan 1, Sidoarjo	-7.45499	112.70538	5	f
+Peem Pizza and Kopi	Trigonco, RT.01/RW.05, Situbondo	-7.75013	114.22607	5	f
+Pizza Hut Malioboro Mall	Jl.Malioboro,Yogyakarta, Malang Kabupaten	-8.14550	112.55961	5	f
+Naratoz Pizza	Jl Ngurah Rai Negara, Jembrana	-8.36054	114.62888	5	f
+D'Pizza L.A	Moronyampung, Kembangbahu, Gresik	-7.11667	112.41701	5	f
+Panties Pizza	Jalan Klampis Jaya 20-21, Surabaya	-7.28793	112.77583	5	f
+Pizza Chimut kedai_wkwk	Dusun Karang Kepuh, Desa Karangjati, Gresik	-7.24328	112.58969	5	f
+Pizza Hut	Jl. Semeru, Malang	-7.95363	112.68764	5	f
+PiKi Bolen & Pizza	Sugihan (Utara Kebun Buah Naga), Rembang	-6.71278	111.33546	5	f
+Franchise PizzaHotzz	alun-alun Karanganyar depan Disdikpora	-7.59411	110.93514	5	f
+Pizza Hut	Suncity mall, Surabaya	-7.39923	112.73193	5	f
+Pizza Pizza	Jalan Raya Pantura 21, Pasuruan	-7.65760	112.91212	5	f
+Pizza kotak exra keju mozzarella Sidoarjo	Jalan Pahlawan 247A, Sidoarjo	-7.44997	112.71004	5	f
+Pizza Hut Jember	Jember, Probolinggo	-7.71811	113.08175	5	f
+Pizzahut Jemursari	JL.Ry.jemursari 59, Sidoarjo	-7.39661	112.71429	5	f
+Pizzahut Jemursari	JL.Ry.jemursari 59, Sidoarjo	-7.34646	112.73748	5	f
+Cowboy's Pizza & Cafe'	Puri Maharani 11A, Sidoarjo	-7.39163	112.69643	5	c
+Pizza Hot and Cafe	Jalan Kerinci Raya 9, Malang	-7.97539	112.66177	5	f
+Rumah pizza.id	Jalan Raya Kebon Agung 116, Mojokerto	-7.54336	112.46494	5	f
+Mama Pizza	Jl. tengah No.1 rt02, RW.02, Pasuruan	-7.58819	112.74291	5	f
+Pide Turkish Pizza Blitar	Jl. Veteran, Kepanjen Kidul, Kota Blitar	-8.10253	112.16830	5	f
+PizzaQue Banyuwangi	Jl. Kepiting, Ruko Rich Palace II No. A, Banyuwangi	-8.22921	114.36852	5	f
+Pizza hut jemursari	Jemursari, Lamongan	-6.87687	112.39149	5	f
+Pizza Hut Jember	Probolinggo	-7.75049	113.17165	5	f
+PIZZA BY Wargens	Jalan Kapas Gading Regency 3, Surabaya	-7.23774	112.77261	5	f
+mammamia pizza	Jalan Argopuro 72, Malang	-7.83712	112.68957	5	
+Najma Pizza	Blitar	-8.09129	112.30172	5	f
+Grandma's Pizza	Jl. Raya Putat Gede No.46, Surabaya	-7.28946	112.69717	5	f
+Pizza Hut	Jalan Bromo, Malang Kabupaten	-8.37308	112.68062	5	f
+PizzaHit	Jalan Jatirogo, Rembang	-6.86425	111.60304	5	f
+Lezatoz - Donat & Pizza	Kandangan	-7.75600	112.35255	5	
+Bittybuddies Pizza Cupcake	Jl. Rungkut Mapan Barat II Jl. Rungkut Mapan Bar. I No.AA 22, Surabaya	-7.33247	112.77487	5	f
+Pizza in	Jl. DR. Sutomo No.25, Bondowoso	-7.91622	113.81744	5	f
+Doremi Pizza and Chicken	Jl. Rambipuji No.61, Jember	-8.26947	113.54009	5	f
+Pizza Q	Jl. St. No.252, Tuban	-6.88359	111.65507	5	f
+Mia Pizza Tuban	Jalan Basuki Rahmat 295, Tuban	-6.89838	112.05783	5	f

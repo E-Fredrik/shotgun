@@ -1,0 +1,17 @@
+Lautan Cell	Jl. Danyang - Kuwu, Grobogan	-7.11425	110.93584	9	s
+Agung Putra Elektronik	Jl. Danyang - Kuwu, Grobogan	-7.11414	110.93495	9	
+Klinik Pratama Darus Salam Medika	Jl. Danyang - Kuwu No.KM 1, Grobogan	-7.11312	110.92476	9	
+TK Ananda Elektronik and Furniture	Jl. Brigjend Sudiarto No.89, RT.02/RW.01, Grobogan	-7.11278	110.92105	9	
+Yuni Salon dan Spa	Jl. Danyang - Kuwu, Grobogan	-7.11319	110.92414	9	
+Alfira Cell dan Fotocopy	Jl. Danyang - Kuwu, Grobogan	-7.11327	110.92470	8	s
+Bengkel Mobil Indra	Jalan Desa Bakalan 1, Grobogan	-7.10563	110.92053	8	
+Desa Ngraji - Kec. Purwodadi	Jalan Raya Danyang Km.1, Grobogan	-7.11725	110.92736	8	
+Oemah Keris Grobogan	Perum ,asabri blok a no 15, Grobogan	-7.10824	110.92238	8	
+Dukuh Tempel, Ngraji, Purwodadi	Grobogan	-7.11300	110.92390	7	f
+Nadine Cell	Grobogan	-7.10886	110.92573	7	
+SDN 5 Ngraji	Grobogan	-7.11243	110.93571	6	
+Fuji San Elektronik Furniture	Ngraji, Grobogan	-7.11397	110.93221	6	
+Perum Asabri Dsn Tempel Ds Ngraji Purwodadi	Grobogan	-7.10793	110.92458	5	
+Fuji San Elektronik	Grobogan	-7.11836	110.92797	5	
+Masjid Baitut Taqwa	Grobogan	-7.11873	110.92924	5	m
+Musholla As Suchaimy	Ngablak RT.07 / RW.03, Ngraji, Purwodadi, Grobogan	-7.11774	110.93641	4	m

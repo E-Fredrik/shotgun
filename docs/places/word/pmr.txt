@@ -1,0 +1,8 @@
+Pmr Wira Sma Negeri 1 Badegan	Jalan Ki Ageng Poenoek 7, Ponorogo	-7.86508	111.45168	9	
+PMR SMK Negeri 1 Arosbaya	Jalan Raya Arosbaya 1, Bangkalan	-6.94412	112.83153	7	
+PMR Wira SMKN 2 Kediri	Jalan Veteran 5, Kediri	-7.81149	112.00085	7	
+PMR Wira SMAN 1 Kediri	Jalan Veteran 1, Kediri	-7.81125	112.00282	7	
+PMR SMK Negeri 2 Bojonegoro	Jalan Pattimura 3, Bojonegoro	-7.16123	111.87669	6	
+Pmr Madya Smp Negeri 2 Tulakan	Ds.Losari Kabupaten/Kota: Pacitan, Tulakan	-8.16667	111.26701	6	
+pmrmadya_smpn2jetis	Jl. Raya Canggu Kecamatan Jetis Kabupaten Mojokerto Kode Pos	-7.43279	112.46140	6	
+Pmr Madya Smpn 4 Pare Pakespa-RC	JL. Merbabu Pare-Kediri	-7.76517	112.19135	5	

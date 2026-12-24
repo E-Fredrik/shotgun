@@ -1,0 +1,1071 @@
+SODUS - Soto Kudus Kedai Taman	Jl. Raya Taman Jl. Gayungsari Tim. No.7, Surabaya	-7.33793	112.72233	9	f
+Soto Klethuk Pak Galo	Jalan Gunung Sindoro 1C, Blora	-6.96871	111.41521	9	f
+Soto Ayam Megilan	Jl. Raya Menganti No.148, Surabaya	-7.31323	112.70326	9	f
+Warung Soto Rampal	Jalan Panglima Sudirman 71A, Malang	-7.97421	112.63834	9	f
+Soto Ayam Pakelan Ny. Sien	Jl. Untung Suropati No.1 & 3, Kediri Kota	-7.81513	112.01064	9	f
+SOTO SMS Karanganyar	Jln. Mayor Sunaryo, Karanganyar, Jawa tengah	-7.59430	110.94514	9	f
+Depot Mak Ay Spesial Soto Banjar	Jalan Raya Kupang Jaya 1b, Surabaya	-7.27580	112.70553	9	f
+Soto Ayam Lombok	Jalan Lombok 1, Malang	-7.98658	112.62629	9	f
+Soto Ayam Mas Moen	Jl. Terusan Dieng, Malang Kota	-7.97195	112.60339	9	f
+Soto Ayam Kenari	Jalan Simpang Dukuh 14, Surabaya	-7.25949	112.74225	9	f
+Depot Soto Banjar Achmad Jais	Jl. Achmad Jais No.6, RT.001/RW.02, Surabaya	-7.25546	112.74235	9	f
+Warung Soto H. Syafik	Arief Rahman Hakim No.207, Surabaya	-7.28945	112.77855	9	f
+Asih Jaya Restaurant Soto Lamongan	Jl. Panglima Sudirman No.84, Lamongan	-7.11334	112.42142	9	f
+Soto Madura Gubeng Pojok Asli	Jl. Raya Gubeng No.50, Surabaya	-7.27226	112.74809	9	f
+Soto Ayam Kampung Pak Djayus	Jl. Raya Manyar No.81, Surabaya	-7.29805	112.76224	9	f
+Soto Ayam Ambengan	Jl. Patimura No.9, Malang Kota	-7.97210	112.63310	9	f
+Soto Ayam Ambengan Pak Sadi Asli	Jl. Ambengan No.3A, Surabaya	-7.25571	112.74501	9	f
+Soto Ayam Lombok	Jl. Raya Tlogomas No.50, Malang Kota	-7.93092	112.60283	9	f
+Soto Ayam Kampung Cak Mu'in	A1-3 No.14E, Arief Rahman Hakim, Surabaya	-7.28997	112.77512	9	f
+Ocisoba Omah Cilok & Soto Bathok	Unnamed Road, Sragen	-7.51051	111.00465	9	f
+Soto Ayam Cak To	Jl. Undaan Wetan No.36, Surabaya	-7.25499	112.74439	9	f
+Soto Ayam Kampung Neng Pina	Jl. Kartini No.17, Mojokerto Kabupaten	-7.66665	112.53782	9	f
+Warung Soto Ayam Jawa Resep Pak To	Jl. Asahan No.8, Madiun	-7.64192	111.52317	9	f
+Soto Podjok Kediri Citraland	Bukit Telaga Golf RD C-30 Citraland, Telaga Utama Road, Surabaya	-7.29401	112.65028	9	f
+Soto Ayam Hartono	Jl. Mas Soenjoto No.1, Surabaya	-7.25250	112.74409	9	f
+Soto "kondang"	Jalan Cokroaminoto 1, Madiun	-7.63347	111.51939	9	f
+Soto Ayam Hj. Tatik Lueekoh	Jl. Dr. Wahidin Sudirohusodo No.999, Gresik	-7.16637	112.61157	9	f
+Soto Ayam Hartono Undaan Joyoboyo	Jl. Joyoboyo No.52, Surabaya	-7.29918	112.73132	9	f
+Soto Ayam Cak Pardi	Jl. Embong Malang No.20, Surabaya	-7.26060	112.73827	9	f
+Warung Soto Lamongan Bu Jartik	Jl. Bakah, Blora	-7.05157	111.23922	9	f
+Soto Tapak Siring	Jl. Dharmahusada No.14C, Surabaya	-7.26577	112.76387	9	f
+Soto Mantenan Kediri	Jl. Singosari, Kediri Kota	-7.80925	112.01984	9	f
+Soto Ayam Tamanan Mas Toddu	Jl Raya Gringging no 236 (BARAT KANTOR KECAMATAN GROGOL / DE	-7.74290	111.95972	9	
+Soto N Sate Mas agus pilangbangu	pilangbango girirejo bagor, Nganjuk	-7.61232	111.85812	9	f
+Soto Boethek	Jl. Maospati - Solo No.KM.11, Sragen	-7.46691	110.93764	9	f
+Rawon and Soto Bu Netty	Jl. Raya Sragen - Solo	-7.46887	110.93288	9	f
+Soto Seger PAWUKIR	jl. Raya, Magetan	-7.71255	111.23962	9	f
+Soto Kemiri Lasdi Tarsan	Jl. Kembang Joyo No.83, Pati	-6.74546	111.04563	9	f
+Soto Daging Sedayu	Jl. Raya Gatot Subroto, Malang Kabupaten	-8.17872	112.68855	9	f
+Soto Madura Pak Machpud	Raya Kasri Pandaan, Pasuruan	-7.65289	112.68784	9	f
+Depot Soto Banjar Achmad Jais	Jl. Raya Langsep No.7a, Malang Kota	-7.97565	112.61285	9	f
+Soto Madura Wawan	Rest Area Km 754, Sidoarjo	-7.42644	112.69434	9	f
+Soto Ayam Wbl Lamongan	susuhbango kandat kediri, Kediri Kabupaten	-7.96932	112.02739	9	f
+Soto Abas Pabean	Jl. Raya Pabean No.06, Sidoarjo	-7.36758	112.76344	9	f
+Soto Girin	Jl. Brigjen Katamso No.16, Sragen	-7.42779	111.01399	9	f
+Teras Lohjinawi ( Sate,Soto JaNda/Sop Bening)	Jl. Raya Solo - Ngawi No.km 5	-7.40177	111.39994	9	f
+Soto Ayam Jawa FAUZI	Jalan Dr Wahidin RT 01 RW 03 (dpn kantor CPM Kelurahan Kepan, Blitar	-8.09686	112.16889	9	f
+Depot Dahlia Rujak Soto	Jl. Ngagel Jaya Barat No.5, Surabaya	-7.28789	112.75251	9	f
+Soto Ayam Semarang	Jalan Ronggowarsito 2, Karanganyar	-7.60164	110.97923	9	f
+Soto Semar	Jl. Kemiri No.24B, Madiun	-7.63684	111.52354	9	f
+Soto Ayam Cak Roni Pujasera Bumdes Wage	Pujasera Lapangan Dewata, Sidoarjo	-7.36810	112.70620	9	f
+Soto Madura Wawan	Jl. Mayjen Sungkono No.86, Surabaya	-7.29207	112.72475	9	f
+Soto Dok Lamongan Cak Ji	Jalan Ahmad Yani 438, Nganjuk	-7.61797	111.89804	9	f
+Rujak Soto Mbak Nana	Jalan Gatot Subroto 27, Banyuwangi	-8.15919	114.39165	9	f
+Soto Ayam Lamongan Cak Har	Arief Rahman Hakim, Surabaya	-7.28972	112.78321	9	f
+Soto Madura Barata Jaya	Jl. Raya Prapen No.5, Surabaya	-7.30719	112.76142	9	f
+Soto Madura Imam Bonjol	Jl. Imam Bonjol No.6, Surabaya	-7.27684	112.73553	9	f
+Toko Sotya	Jalan Tangkuban Perahu 3, Ponorogo	-7.86068	111.47472	9	f
+Soto Podjok	Jl. Dhoho No.146, Kediri Kota	-7.81825	112.01270	9	f
+Soto Ayam & Tahu Campur Lamongan H Darman	Jl. Panglima Sudirman No.180, Pasuruan	-7.66068	112.89442	9	f
+Soto Sedaap Boyolali Hj. Widodo	Kaborongan Pati Lor Pati	-6.75213	111.04079	9	f
+Republik Soto Ayam Malangan	Jl. Trunojoyo No.29, Malang Kota	-7.97457	112.63660	9	c
+Soto Ayam Kampung Semeru	Jl. Semeru, Madiun	-7.62848	111.51893	9	f
+Soto Mbak You	Jl. Citarum No.18, Malang Kota	-7.95432	112.64281	9	f
+Soto Banjar Sambang Borneo - Soto Ayam Jember Khas Kalimantan	Ruko, Jl. Bumi Tegal Besar No.3 Blok A3, Jember	-8.20260	113.68655	9	f
+Soto Otot Jimerto	Jl. Jimerto No.2, Surabaya	-7.25794	112.74595	9	f
+Soto Madura Gubeng Pojok Asli	Jl. Kusuma Bangsa No.30, Surabaya	-7.26024	112.75134	9	f
+Soto Pak Harto	Jl. Slamet Riyadi, Sukoharjo	-7.69889	110.85129	9	f
+Soto Ayu Pasar Tanjung	Jl. Samanhudi No.Kelurahan, Jember	-8.17486	113.69478	9	f
+SOTO Lamongan CAK JAMAL	Jalan poros Balikpapan-Samarinfa Km.28 Kalimantan Timur, Surabaya	-7.29558	112.78126	9	f
+Soto Daging Pak To	Jl. HOS. Cokroaminoto No.61, Kediri Kota	-7.82262	112.02072	9	f
+Warkop dan Soto	Jl. Mertojoyo Sel. No.07, Malang Kota	-7.94452	112.60394	9	c
+Soto Buntut Cak Choirul	Jl. Delta Mandala I No.5, Sidoarjo	-7.38071	112.74397	9	f
+Soto House	Jl. Kenjeran No.72D, Surabaya	-7.24174	112.75581	9	f
+Soto Ayam H. Khosim	Jl. Gubeng Kertajaya VII Raya No.11, RT.004/RW.04, Surabaya	-7.27680	112.75475	9	f
+Soto Phitik Jowo Cak Wakhid	Jl. Raya Kebonsari, RT.01/RW.3, Lamongan	-7.09377	112.31509	9	f
+Soto Ayam Ponorogo Pak Tukiman	Jl. Kutisari Utara No.47a, Surabaya	-7.33309	112.74830	9	f
+Soto Ayam Kampung Mbah Giman	Jl. Serayu, Madiun	-7.64807	111.52760	9	f
+Soto Ayam Lamongan Lonceng	Jalan Kyai Tamin 85/123, Malang	-7.98824	112.63239	9	f
+Soto Kwali Pak Wasis	Jl. Semolowaru No.26, Surabaya	-7.30129	112.78123	9	f
+Soto Abas - Lontar	Jl. Raya Lontar No.54, Surabaya	-7.28468	112.67210	9	f
+Soto Ayam Seger	Malang Kota	-7.97097	112.63342	9	f
+Soto Banjar Keluarga	Jalan Cengger Ayam I 13, Malang Kota	-7.94678	112.62959	9	f
+Soto Ayam H. Riduwan	Jl. Barata Jaya No.18, RT.001/RW.05, Surabaya	-7.29884	112.75719	9	f
+Soto Madura Wawan	Jombang - Mojokerto Toll Rd	-7.48627	112.31119	9	f
+Soto Ayam Madura Cak No	Jl. Kop Soetomo Sumberan No.91, Jember	-8.34165	113.60734	9	f
+Soto Madura Tropicana	Jl. Ngagel Jaya No.64, Surabaya	-7.29095	112.75563	9	f
+Soto Ayam Babon	Jalan Veteran, Malang Kota	-7.95822	112.61146	9	f
+Soto Ayam Cak Mufid	Jl. Komud ABD. Saleh No.56, Malang Kabupaten	-7.94194	112.69604	9	f
+Soto ayam arinda	Jalan letjen sutoyo, Sidoarjo	-7.35419	112.72121	9	f
+Soto Ayu Taman Gading	Perumahan Taman Gading A12a, Jember	-8.20107	113.70087	9	f
+Warung Soto Tenda Biru	jrubong, gang 1_, Ngawi	-7.40754	111.43136	9	f
+Soto Ayam Kampung Mbah Tum	golelo, Jl. M.H. Thamrin, Ngawi	-7.40480	111.44825	9	f
+Soto Ayam Lombok	Jl. Drs. Moh. Hatta No.103, Batu	-7.90119	112.58660	9	f
+Soto Resto and Coffe Shop Bang Lana	Jl. Simpang Pakisaji No.56, Malang Kabupaten	-8.06347	112.60049	9	c
+Warung Soto Bu Dewi	Jl. Raya Tlogomas No.24, Malang	-7.92361	112.59819	9	f
+Soto Ayam & Stmj Cak Imam - New	Jalan Kupang Jaya 35, Surabaya	-7.27495	112.70164	9	f
+Soto Senit	Jl. Gajah Mada, Mojokerto Kabupaten	-7.50847	112.53831	9	f
+Soto Ayam Lamongan Cak Har	Jl. Dr. Ir. H. Soekarno No.220, Surabaya	-7.29565	112.78135	9	f
+Soto Ayam Kampung	Jl. Ki Ageng Gribig, RT.05/RW.004, Malang Kota	-7.98062	112.66458	9	f
+Depot Soto Talang	Jl. Nasional 21, Pamekasan	-7.12658	113.59711	9	f
+Warung Mbak Dewi Soto Ayam Kampung Asli	Jalan KH. Sulaiman, Perum Graha Pratama A-1 RT1 RW2, Sidoarjo	-7.40167	112.74854	9	f
+Warung Nasi Soto Gule Rawon	Jl. Yulius Usman No.38, Malang Kota	-7.98584	112.62644	9	f
+Soto seger mang ewu	Jl. A. Yani No.57, Magetan	-7.65361	111.32579	9	f
+Soto Ayam Sokip	Jl. Sudarno No.27, Batu	-7.87370	112.52079	9	f
+Soto Ayam Prima Rasa Lamongan	Selatan SMPN 1, Jl. Raya Babat - Jombang	-7.40941	112.21735	9	f
+Soto Lamongan Podo Moro Tolok Tegal Gede	Jalan Karanganyar-Matesih, TOLOK, Kabupaten Karanganyar	-7.61423	110.97197	9	f
+Soto Ayam Rempah	Perum Sidokare Asri Blok WW, Jl. Margorejo XX, Sidoarjo	-7.45681	112.70370	9	f
+Warung Sate Gule Soto Daging Bu Ninuk	Pasar Tiron Kios No. 69, Jl. Raya Tiron, Madiun	-7.59038	111.53892	9	f
+Soto Garang Asem Mbah Kandar	Jl. Pangeran Diponegoro, Tulungagung	-8.06767	111.90073	9	f
+Warung Makan Soto Bening Bagong	Jl. Kartini No.2, Grobogan	-7.08337	110.91732	9	f
+Depot Soto Banjar Cik Moy	Jl. Nginden Intan Raya No.1 E, Surabaya	-7.30692	112.76826	9	f
+Soto Obor Ayam Kampung Bu Juri	Jln. Raya Sidomulyo Sawahan, Madiun	-7.59639	111.52566	9	f
+Warung Soto Daging Sapi Krawu	Jl. Kebraon V No.11B, Surabaya	-7.33396	112.70346	9	f
+Soto Lamongan and Tahu Campur	Jl. Ahmad Yani No.120, Malang Kota	-7.93751	112.64435	9	f
+Soto Bok Ijo Pak Di	Jl. Balowerti II No.15b, Kediri Kota	-7.82925	111.98465	9	f
+Soto Ayam Kampung P. Cholili	Sentul Kepanjenkidul, Blitar	-8.08887	112.17076	9	f
+Soto Kudus Mbah Darmo by Waroeng Depe	Square, Jl. Raya Darmo Permai III Darmo Permai Tim, Surabaya	-7.27866	112.69437	9	f
+Warung Soto Pak Djimin	Jl. Gajahmada, Malang Kabupaten	-8.17698	112.63842	9	f
+Soto Abas Wonocolo	Gang Wonocolo 5 31, Sidoarjo	-7.34508	112.69488	9	f
+Soto Banjar Karindangan	Jl. Warinoi Blk. A No.3, Malang Kota	-7.96932	112.64846	9	f
+Soto Ayam Cak Yahya	Kayoon St, Surabaya	-7.27017	112.74662	9	f
+Warung Soto Taneg	Jl. Raya Kediri - Plosoklaten, RT.02/RW.01, Kediri Kabupaten	-7.85945	112.14944	9	f
+Soto Madura Wawan H Sholeh	Jalan Raya Prapen 92, Surabaya	-7.31358	112.75565	9	f
+Soto Ayam Dan Nasi Goreng Lamongan Kak Sarbini	Jl. Salak No.353, Pasuruan Kabupaten	-7.59880	112.78355	9	f
+Soto Ayam Lamongan Cak Mardi	Jl. KH. Ahmad Dahlan No.53, Lamongan	-7.12321	112.41871	9	f
+Soto Daging	Malang Kabupaten	-8.09666	112.64481	9	f
+Soto Kudus Bu Is	Jl. Jenderal Sudirman No.30, Blitar	-8.09889	112.17139	9	f
+Soto Kudus Pak No	Jl. Raya Entalsewu, Sidoarjo	-7.43783	112.69976	9	f
+Kedai Soto Ayam Lamongan Cak Juri	Jl. Raya Tempurejo No.2B, Surabaya	-7.25352	112.79533	9	f
+Soto Ayam Lamongan Pak Habib	Jalan Jenderal Jl. Ahmad Yani No.123, Kediri Kota	-7.81658	112.02978	9	f
+Spesial Soto Boyolali (SSb) Hj Hesti, Cabang Anjasmoro, Surabaya	Jl. Anjasmoro No.17, Surabaya	-7.25910	112.73049	9	f
+Soto Ayam Cak UU	Jalan Terusan Dieng, Malang	-7.97280	112.60819	9	f
+Soto Daging Wachid	Jl. Kapas Krampung No.26, RW.01, Surabaya	-7.24900	112.75672	9	f
+Sota Kedai	Jalan KH Agus Salim 16, Batu	-7.87266	112.52782	9	c
+Soto Piyu Piyuk	No, Jl. Putat Jaya Lebar C No.19, Surabaya	-7.28063	112.71903	9	f
+Soto Payung	Jl. Mayor Achmadi No.91, Sukoharjo	-7.61011	110.87543	9	f
+Kang I Soto	Jl. Semeru No.216, Kediri Kota	-7.82789	111.99053	9	f
+Soto Stadion 79, Soto Sapi & Kopitiam	Jl. A. Yani No.23, Pati	-6.73982	111.03020	9	f
+Soto Sate Daging Sapi Pak Di	Jabon, Jl. Merbabu No.248, Kediri	-7.77274	112.00941	9	f
+Soto Kwali	Jl. Raya Ngrambe - Sine No.194, Ngawi	-7.51313	111.20399	9	f
+Soto Ayam Sido Maren Pak Ji	Jl. KH Hasyim Asyari No.67, Tulungagung	-8.05201	111.86685	9	f
+BAKSO SOTO Pak Syaiton	Jl. Barong No.169, Banyuwangi	-8.22003	114.34918	9	f
+Depot Soto Banjar "Selera Kita"	Jalan Manyar Kertoarjo 35, Surabaya	-7.27919	112.76878	9	f
+Soto cemara - Pasuruan	Jalan Cemara 35, Pasuruan	-7.64448	112.91765	9	f
+Warung Soto Ibu Hamilah	Jalan Raya Sukorejo RT01 RW01, Pasuruan	-7.68695	112.74253	9	f
+Soto Ayam Pak Qom (Bok Ijo-Terminal)	Kediri	-7.82863	111.98460	9	f
+Soto Daging Madura Cak Sugik	Jl. Petemon Kali No.42, Surabaya	-7.26348	112.72452	9	f
+Soto ayam cak opick	Jl. Ploso Baru No.26, RT.004/RW.05, Surabaya	-7.25859	112.77337	9	f
+Soto Bunderan	Unnamed Road, Kediri Kabupaten	-7.91810	112.12794	9	f
+Ria Negi 1 Soto Ayam Lamongan	jln raya, Sumenep	-7.10953	113.80604	9	f
+Soto Lamongan Pak Giri	Jalan Raya Madiun-Nganjuk RT.15 RW.3 Rebahan	-7.55244	111.60546	9	f
+Soto Bok Ireng	Jl. Kelud, Blitar	-8.09775	112.16755	9	f
+Soto Abas Ponokawan	Jl. Raya Ponokawan No.16, Sidoarjo	-7.39783	112.59435	8	f
+Soto Balap 88	Jalan Stasiun Gubeng 5B, Surabaya	-7.26377	112.75167	8	c
+Soto Kutilang	Jl. Kutilang Gg. Jalak No.No, Madiun	-7.63037	111.51501	8	f
+Cak san soto Lamongan	Jl. Letjend Suparman No.37, Kediri Kota	-7.82923	112.02420	8	f
+"Bakso dan Soto Babat "SALAM""	Cabe, Bendo, Tulungagung	-8.07680	111.85772	8	f
+Soto Daging Hartono	Jl. Raya Pilang, RT.11/RW.5, Sidoarjo	-7.44619	112.65211	8	f
+Warung Soto Lamongan Pak Sur	Jl. Ponorogo - Wonogiri No.62	-7.86661	111.40420	8	f
+Soto ayam kangen	Jalan danau bratan g6 i17, Malang Kota	-7.97551	112.66142	8	f
+Soto Kwali Wm.BuWarni	Jl. Grompol - Jambangan, Sragen	-7.49270	110.92825	8	f
+Soto Ayam Penyet Pingger Sawah	Gendengan, Jl. Pramuka, Sukoharjo	-7.59849	110.85625	8	f
+Warung Barokah Soto Ayam Babat	Jl. Situbondo - Banyuwangi	-7.69743	114.03126	8	f
+Soto Cak Bondet	Sidomulyo Lorong 3, Blora	-7.15113	111.59171	8	f
+Soto Ayam Jl. Sempu	Lapangan Shampo, Jl. Sempu Utara, RT.7/RW.2, Malang Kota	-7.99417	112.62471	8	f
+Soto Ayam Bu Mar Rajawali	Jl. Rajawali No.120, Bojonegoro	-7.14823	111.88587	8	f
+Warung Soto Klandungan	Jl. Tirto Mulyo Jl. Klandungan No.62, Malang Kabupaten	-7.93638	112.59429	8	f
+Soto Gubeng Pojok Asli Cabang Kusuma Bangsa	Jalan Raya Darmo 19, Surabaya	-7.29203	112.71822	8	f
+Soto Ayam Ceker dan Mie Ayam Cak Zain	Jl. Sumberwudi No.144, Lamongan	-7.00368	112.36565	8	f
+Warung Lancar Soto Lamongan	Jalan Raya Jati, RT.03/RW.01, Kediri Kabupaten	-7.69080	111.96920	8	f
+Angkringan & Soto HIK MARCO	Jalan Sadewa 3 6, Wonogiri	-7.80284	110.92007	8	f
+Soto Daging Pak Ali	Jalan Gubeng Masjid 39, Surabaya	-7.26633	112.75296	8	f
+Soto Ayam Lombok	Jalan Parangtritis 1, Malang Kota	-7.96039	112.63110	8	f
+Soto Madura 'TIDAR Pojok'	Jalan Tidar 116, Surabaya	-7.25681	112.72578	8	f
+Kedai Soto Ayam P. Malik	Jl. Raya Sidomulyo No.16, Kediri Kabupaten	-7.84958	111.99043	8	f
+Soto Kauman Juwana	Jl. P. Diponegoro, Pati	-6.71745	111.14693	8	f
+Soto Betawi Bang One	Jl. Rungkut Harapan Blk. E No.48, Surabaya	-7.32562	112.78008	8	f
+Soto Ayam Branggahan	Kediri	-7.90844	111.98471	8	f
+Soto Ayam Lamongan Cak Mukri	jalan Sedengan mijen, Sidoarjo	-7.42441	112.58662	8	f
+Soto Ayam Pak Joko	Jl. Bendul Merisi Raya No.30, Surabaya	-7.30597	112.74030	8	f
+Soto Ayam Lamongan Pak Di	Jl. Diponegoro No.97, Surabaya	-7.28771	112.73476	8	f
+Warung Soto 2K	Jalan Raya, Wonogiri	-7.79482	111.12662	8	f
+Soto Kambing Pak Doel	Jl. Bukit Berbunga, Batu	-7.85831	112.52689	8	f
+SOTO KWALI Dan MIE AYAM wong SRAGEN Dan Sub Agen Air Minum NUTRISI	Lontar, RT.41/RW.08, Mojokerto Kabupaten	-7.50364	112.53930	8	f
+Soto Nusantara Bu. Har	Gg. Statistik No.10A, Jember	-8.15372	113.69465	8	f
+Soto Seger Bu Asih	Jalan Pacitan-Solo RT. 1/RW. 7, Dusun Mblimbing, Desa Ngadir	-8.16928	111.04623	8	f
+Warung Soto Bu Tomo	Jl. Dr. Cipto Mangunkusumo No.2, Ponorogo	-7.85395	111.46066	8	f
+Soto Gerabah Ngarep Sinderan	Jalan Purwantoro No.KM.1, RT.01/RW.10, Wonogiri	-7.84325	111.25502	8	f
+Nasi Soto Ayam Dan Rawon Ngarep Omah	Jl. Perintis Kemerdekaan No.31, RT.007/RW.002, Madiun	-7.62528	111.52183	8	f
+Dhani Soto Ayam Lamongan	Jl. Raya Gondanglegi No.15, Pasuruan	-7.57305	112.72604	8	f
+Soto ayam Koya Surabaya	Surabaya	-7.34450	112.72985	8	f
+Soto Mbok Ting	Jalan Ambulu Balung, Jember	-8.34159	113.58057	8	f
+Soto Ayam Pak Bagong	Jalan Nasional 1 No.8, Sambirejo, Rejoso, Pasuruan	-7.66679	112.93697	8	f
+Soto Ayam Kampung	Jl. Raya Pagelaran No.40, Malang Kabupaten	-8.20009	112.61690	8	f
+Soto Peteng per3an Tepus	Jalan Soekarno Hatta, Kediri Kabupaten	-7.80624	112.03380	8	f
+Bebek Goreng & Soto Lamongan Barokahjaya	Masjid AR-RAHMAN, Jl. Raya Barat, Ngawi	-7.36388	111.14811	8	f
+SOTO AYAM thok donk	Jl. Ponorogo - Trenggalek	-7.95835	111.49374	8	f
+Sate Ayam Kambing Soto Madura Pak Udin	Jl. Manyar Sabrangan V No.66, Surabaya	-7.28953	112.76315	8	f
+Soto Ayam Cak Di	Jalan MH.Thamrin#Dr.Soetomo, Surabaya	-7.28222	112.73712	8	
+Soto Jombang H. Nasif	Jl. Anjasmoro No.19, Mojokerto Kota	-7.45637	112.45113	8	f
+Soto Semarang Mbak Yul	Ruko Sentra Tropodo, Blk. A5, Sidoarjo	-7.35956	112.76456	8	f
+Soto Lamongan Mas H'DI	Jl. Tuban - Babat	-6.92873	112.09369	8	f
+Soto Ayam Pak Hari	Jl. Sarimun No.1, Batu	-7.89161	112.54847	8	f
+Soto Ayam Lamongan Patria Cak Sun	Jl. Mertojoyo, Malang Kota	-7.94000	112.60455	8	f
+Soto Cak Nan	Jl. Gajah Mada, Banyuwangi	-8.36430	114.14510	8	f
+soto ayam NOTOROSO	Jl. W.R. Supratman No.91-88, Tulungagung	-8.05986	111.89995	8	f
+Soto Daging Sapi Mbak Wiwik	Jl. Manggar No.1, Jember	-8.34202	113.58451	8	f
+Soto Ndelik Khas Boyolali	Pasar Besar Batu, Jl. Dewi Sartika	-7.88250	112.53254	8	f
+Soto Kwali Balungan Mas Tamboer	Jalan Raya Jumapolo-Karanganyar	-7.69763	110.96351	8	f
+Soto "kondang"	Jalan Cokroaminoto 1, Madiun	-7.64909	111.51868	8	f
+Soto Pandhalungan Cak Sam	jalan raya, Sidoarjo	-7.40736	112.61427	8	f
+Warung Soto Daging RJ	Jl. Raya Kunir No.8, Blitar	-8.08635	112.02477	8	f
+Soto Ayam Soeroboyo | Surabaya	jl.gubeng kertajaya VIIC/56 surabaya	-7.27671	112.75700	8	f
+Luminto Soto Ayam Lamongan	Jl. Megale - Kedungadem, RT.1/RW.Rawa 2, Bojonegoro	-7.30180	112.04618	8	f
+Soto Ayam Pegadaian Krian	Jalan Raya Gubernur Soenandar, Sidoarjo	-7.41314	112.57433	8	f
+Soto Ayam Pak Jo 2	Jl. Raya Kras No.430, Blitar Kabupaten	-7.95000	111.96172	8	f
+Soto Kwali Bu Genthong	Bener Ngramal Sragen	-7.38488	111.08215	8	f
+Warung soto ayam kampung mbok Marini	Jl. Ponorogo - Wonogiri	-7.86505	111.44539	8	f
+Depot Soto Pak Latip	Jl. Raya Tunggangri No.29, Tulungagung	-8.14897	111.96304	8	f
+Soto Ayam Ning Ria	Jl. Raya Domas, RT.008/RW.003, Gresik	-7.27688	112.56436	8	f
+Soto Classic Pajarakan	Jl. Raya Pajarakan No.100, Probolinggo	-7.76547	113.38297	8	f
+Soto Madura Galis	Jl. Semampir 1 No.44, Kediri Kota	-7.80985	112.01104	8	f
+Warung Soto Ayam Surabaya P. Slamet	Jl. Agung Suprapto, Banyuwangi	-8.21594	114.36932	8	f
+Soto Daging Marmoyo	Jl. Marmoyo No.3, Surabaya	-7.29675	112.73995	8	f
+Soto Wagiman	Jl. Murcoyo 1 No.17, Malang Kabupaten	-8.17758	112.64075	8	f
+Soto Ayam Cak Tomo	Jalan Raya, Sidoarjo	-7.37856	112.70141	8	f
+Soto 35 Mbah Cokro	Jl. Raya Mojo, Kediri Kabupaten	-7.89322	111.96628	8	f
+Soto Semarang Bang Arip	Jl. A. Yani No.127, RT.5/RW.13, Grobogan	-7.08101	110.90096	8	f
+Soto Ayam Boldy	Ps. Embong Brantas, Jl. Embong Brantas Kios No.12, Malang Kota	-7.98059	112.63702	8	f
+Warung Soto Mbak Parni	Jl. Raya Solo - Ngawi, RT.05/RW.01	-7.36408	111.14880	8	f
+Warung Soto Ayam	Jl. Raya Kedunggalar No.35, Ngawi	-7.41865	111.30841	8	f
+Soto Ayam Kampung Bu Pur	Jl. Raya Krokeh, RT.02/RW.01, Madiun	-7.58383	111.53124	8	f
+Warung Soto dan Rawon Kiroman	Jl. Yulius Usman No.52, Malang Kota	-7.98571	112.62595	8	f
+Soto Cak Kin	Jl. Semeru No.20, Mojokerto Kota	-7.45769	112.44825	8	f
+Depot Soto Daging Putra Madura	Jl. Raya Wonocolo No.38, Sidoarjo	-7.34464	112.69347	8	f
+Soto Kemiri Mas Jodi	Jalan Raya Pati	-6.75331	111.05016	8	f
+Soto Daging Brawijaya	Jl. Brawijaya No.80, Mojokerto Kabupaten	-7.52063	112.56669	8	f
+Soto Kambing Pak Thosim	Jl. Sasando, Malang Kota	-7.91818	112.61157	8	f
+Soto GMP	Gajah Mada Plaza, Jalan K. Haji Agus Salim Lt 3, Malang Kota	-7.98486	112.63169	8	f
+Soto Ayam Cita Rasa Cak Jono	Jalan Raya Sekardangan, Sidoarjo	-7.46617	112.72543	8	f
+Soto Lamongan Pak Didik	Jl. Kinibalu No.6, Lumajang	-8.10551	113.22075	8	f
+Soto Ayam Mbah Ndut	Jalan Raya Bandara Juanda, Sidoarjo	-7.37501	112.75790	8	f
+Warung Pojok Soto Ayam Kampung Bu Temu	Jl. Ponorogo - Trenggalek, RT.01/RW.01	-7.95290	111.49473	8	f
+Soto Daging Cak Roni	Jl. Kebraon V No.5, Surabaya	-7.33436	112.70436	8	f
+Soto Ayam Cak Nan	Jl. Dharmahusada No.39, Surabaya	-7.26626	112.76776	8	f
+SOTO SEGER & SOP IGA - Bu Ugik	Jalan Purwantoro - Bulukerto KM.1 Blimbing, Purwantoro (sela, Wonogiri	-7.82500	111.26324	8	f
+Soto Daging Pasar Pagu	Jl. Totok Kerot No.34, Kediri Kabupaten	-7.76425	112.08871	8	f
+Warung Barokah Soto Ayam Wonogiri	Jl. Wonocolo Pabrik Kulit No.42, Surabaya	-7.31888	112.73618	8	f
+Warung Soto Daging Dan Ayam Cak Ri	Jalan Raya Bligo No. 92 Bendungan, RT.05/RW.02, Sidoarjo	-7.47291	112.71574	8	f
+Warung Soto Bu Blakinah	Jl. Sawit, RT.3/RW.1, Kediri	-7.87106	112.03226	8	f
+Soto Ayam Purbosuman Mbak Yanti	Jalan D I Panjaitan 45, Ponorogo	-7.87776	111.47906	8	f
+Soto Ayam Waluyo Kasidi	Jalan Raya Argopuro Bolorejo, Tulungagung	-8.06131	111.86736	8	f
+Soto Ayam Cak Wijianto Alfamart Pandaan	Jalan Raya Surabaya Malang Km. 45, Pasuruan	-7.65237	112.68700	8	f
+Soto Dhok Lamongan Pak Slamet	Jl. Terusan Pulosari, Malang Kota	-7.97479	112.61731	8	f
+Warung Soto Dan Ayam Penyet Bu Nur	Jl. Sawahan - Barat, Madiun	-7.57561	111.51594	8	f
+SOTO SIMPANG LAWU - Sotone Wong mBlitar	Jalan Lawu 31, Blitar	-8.09468	112.16471	8	f
+Mbok Mus Rujak Soto Restaurant	Jl. Raya Jember No.28Dusun, Banyuwangi	-8.24677	114.34931	8	f
+Soto Suraji	Jl. Otto Iskandardinata, Jember	-8.19135	113.65242	8	f
+Soto Daging Depan Alfamidi Roma	Jl. Gatot Subroto No.69, Malang Kota	-7.98628	112.63612	8	f
+Soto MBengi Mbah Sastro	Jl. HOS. Cokroaminoto No.18B, Sragen	-7.42546	111.03250	8	f
+Soto Ayam Kampung Cak To	Jl. Punten No.2, Malang Kota	-7.96197	112.63470	8	f
+Warung Soto PRJ	Jl. Kariyo Tamat, Sukoharjo	-7.63818	110.89133	8	f
+SotoOtos Resto	Jalan Tentara Pelajar 95, Pati	-6.75064	111.03291	8	f
+Soto	Jl. S. Supriadi No.81, Malang Kota	-7.99457	112.62019	8	f
+SOTO SEGER & SOP IGA - Bu Ugik	Jalan Purwantoro - Bulukerto KM.1 Blimbing, Purwantoro (sela, Wonogiri	-7.83601	111.26414	8	f
+Soto Ayam Kampung and STMJ H. Yasin	Jl. Tidar No.14, Surabaya	-7.25833	112.73283	8	f
+Warung Soto Kwali Asli Kembar	Jl. Krisak-kelir, Wonogiri	-7.78218	110.86839	8	f
+Soto Daging Khas Kudus	Jl. P. Diponegoro No.59, Pati	-6.71576	111.14928	8	f
+Soto seger pak tomi	Sukoharjo	-7.70311	110.93581	8	f
+Soto Madura cab. Imam Bonjol	Jalan Raya Darmo Permai I 68, Surabaya	-7.28183	112.69609	8	f
+Soto Ayam Mas Jun	Jl. Hayam Wuruk Ruko Watu Gajah Residence No.20, Tuban	-6.92311	112.06293	8	f
+Warung Soto Bu Sis	Jl. Lkr. Sel. Karanganyar	-7.61556	110.95501	8	f
+Soto Sore Jaten	Jl. Raya Solo-Tawangmangu No.Km.7, Sukoharjo	-7.57531	110.88779	8	f
+Soto Daging Cak Man	Jl. Wr. Supratman No.29, Kediri Kota	-7.81319	112.01225	8	f
+Soto Daging Madura (Gedung KPU)	Jl. Adityawarman, Surabaya	-7.29271	112.72894	8	f
+Soto Madura	Jalan Raden Intan, Terminal Arjosari Kios No.11, Malang Kota	-7.93367	112.65946	8	f
+Waroen Soto Daging	Jl. Kartini No.1, Bojonegoro	-7.15196	111.88342	8	f
+Soto ayam Lamongan GAPURO	Jalan Masjid 138, Surabaya	-7.32645	112.79594	8	f
+Rizma Jaya Soto Daging Gurah	Jln Dr Wahidin S No.70, Kediri Kabupaten	-7.81003	112.08380	8	f
+Warung Makan Soto Daging Sapi Pak Narno	Jl. Jend. Sudirman No.177A, Wonogiri	-7.82678	110.92079	8	f
+Soto Ayam	Jalan Ngampelsari, Sidoarjo	-7.49708	112.71654	8	f
+"Soto Ayam "Cak No" Lamongan Asli"	Jalan Dharmawangsa 61, Surabaya	-7.27587	112.75624	8	f
+Warung Soto Ayam Koya Bu Nur	Jl. Sudiro, Batu	-7.87136	112.52608	8	f
+Soto Mbok Jas	Jl. Imam Bonjol No.01, Malang Kabupaten	-8.18854	112.62550	8	f
+Warung Lontong Balap dan Soto Sunarseh	Jl. Panglima Sudirman No.200, Pasuruan Kota	-7.66184	112.89359	8	f
+Warung Pecel dan Soto Tamanan Bu Ais	Jl. Warujayeng - Kediri, Nganjuk	-7.71950	112.02425	8	f
+Soto Kikil Pak Sapiudin	Jalan Raya, Banyuwangi	-8.28913	113.98560	8	f
+Bubur Ayam dan Soto Lamongan Pak Jaino	Jl. Slogohimo - Purwantoro, Wonogiri	-7.82693	111.17944	8	f
+Soto Seger Pacitan Dewi Sri	Jl. Mertojoyo Sel. No.12, Malang Kota	-7.94719	112.60490	8	f
+Warung SOTO Cak Di	Jl. Bojonegoro - Jombang, Lamongan	-7.29126	112.21626	8	f
+Soto2000 Kranggan	Blitar	-8.07307	112.20798	8	f
+Soto Kikil Pakeh Putra	Jl. Moh. Husni Thamrin No.53, Gresik	-7.15780	112.65313	8	f
+Soto Babad Basar	Jl. Gerilya No.2, Jombang	-7.60375	112.23656	8	f
+Soto Tentrem	Jl. Baskoro II, Surakarta	-7.55411	110.86262	8	f
+Soto Sate Abah Arifin	Jl. Raya Kepadangan, Sidoarjo	-7.47954	112.64338	8	f
+Rumah Soto Banjar Belitung	Jl. Kalpataru No.110, Malang	-7.94846	112.62644	8	f
+Rujak Soto Bu Sugik	Jln. Fc. Forsa, RT.02/RW.03, Bangkalan	-7.16076	112.72266	8	f
+WM Soto Bening Mbak Sri	Jl. Hayam Wuruk No.45, Grobogan	-7.09529	110.91791	8	f
+soto madura cak Mat	Jl. Semampir Tengah I No.5, Surabaya	-7.30709	112.77884	8	f
+Soto Abas Kebraon	Jalan Griya Kebraon Selatan 9 1, Surabaya	-7.33090	112.69991	8	f
+"Warung Pojok "Soto Daging" HM. Bachri"	Jalan Bhayangkara 8, Mojokerto	-7.47173	112.43217	8	f
+Soto Pojok Kedungdoro	Jalan kedungdoro, Surabaya	-7.26951	112.72800	8	f
+Soto Lamongan Daging & Ayam Cak Bondet	Jalan Diponegoro, Blora	-7.15119	111.59177	8	f
+KEDAI SOYA Bakso Tumpeng & Soto Koya	Kediri Kabupaten	-7.82421	112.13414	8	f
+Soto Madura Pak Jai	Jalan Rambipuji, Jember	-8.27418	113.53706	8	f
+Soto Ayam Kampung Bu Utami	Jl. A. Yani No.28, Blitar	-8.08899	112.32141	8	f
+Soto Machfud	Jl. Raya Surabaya - Malang Jl. Raya Kasri No.KM. 46, Pasuruan	-7.65293	112.68731	8	f
+Soto Ayam Lamongan Cak Umam	Jl. Pasar Agrobis Semando Blok H, RT.4, Lamongan	-7.10048	112.19227	8	f
+Soto Daging Sapi GIMO	Jl. Letjend Panjaitan No.1, Sragen	-7.42823	111.01539	8	f
+Soto Semarang	Jalan A Yani 47, Sidoarjo	-7.45112	112.71798	8	f
+Soto Ayam Cak Lan	Jl. Gubeng Kertajaya I Raya No.3, Surabaya	-7.27697	112.75089	8	f
+Soto Ayam Glugoe	Jl. Drs. Moh. Hatta No.154, Batu	-7.90195	112.58012	8	f
+Soto Madura Tropicana	Jalan Sultan Agung 8, Sidoarjo	-7.44355	112.71727	8	f
+Soto Daging Blitar Bu Haji Dakri	Jalan Raya Tempeh, Lumajang	-8.20851	113.17234	8	f
+SOTO Madura IMAM Bonjol	Jalan Kendangsari 60, Surabaya	-7.26639	112.73613	8	f
+Special Soto & Pecel H. Joyo	Jalan Anjasmoro 10, Surabaya	-7.25864	112.73109	8	f
+Soto Abas Sigura-gura	Jalan Sigura Gura 30, Malang	-7.95736	112.61227	8	f
+Soto Dua Hati	Jl. Raya Babat - Jombang No.37, RW.17, Lamongan	-7.29452	112.21628	8	f
+Soto Ayam Pak Usup	Jalan Semeru 51, Surabaya	-7.26051	112.73861	8	f
+Soto Ayam Djarkawik	Jl. Mojopahit No.341, Mojokerto	-7.47762	112.43208	8	f
+Soto Lamongan Stasiun Rambipuji	Jl. Dharmawangsa No.12a, Jember	-8.20363	113.61393	8	f
+Kupang Soto Ayam	Jl. Raya Arjowinangun, Malang Kota	-8.03795	112.64090	8	f
+Soto Abas GKB	Jl. Kalimantan No.4, Gresik	-7.13685	112.61739	8	f
+Warung Soto Gunung	Jalan Bendungan Sigura Gura 9, Malang	-7.95795	112.61065	8	f
+Soto Pendopo	Jl. KH Hasyim Ashari No.64, RT.05/RW.01, Trenggalek	-8.04963	111.71193	8	f
+Soto Prawito	Jl. Kedungsari No.47, Surabaya	-7.26818	112.73495	8	f
+Soto Segeeer Solo	Jl. Basuki Rahmat No.290, Jember	-8.20979	113.69374	8	f
+Warung Soto Ayam Lamongan	Jl. Pemuda No.3, Blora	-7.14446	111.59692	8	f
+Kedai Soto Pahlawan & Aneka Masakan Jawa Prasmanan	Jl. Pahlawan No.46, Madiun	-7.62106	111.52065	8	f
+Soto Buthek Tulungagung	Jalan Anggrek 59, RT 4 RW 3 Dusun Tanjungsari, Tulungagung	-8.08518	111.92258	8	f
+Soto semarang Pak Tri	RT.3/RW.7, Pati	-6.75062	111.02812	8	f
+Soto Pak Sawal Lapangan Sroyo	Jl. Kasak, Karanganyar	-7.54117	110.89383	8	f
+"Soto Lamongan Asli Ayam Kampung " Cak Yasin""	Jalan Pahlawan 2, Mojokerto	-7.47301	112.43945	8	f
+Soto Yu Parmi Sor Ringin Pule	Kadipaten, Sor Ringin, Wonogiri	-7.78263	110.86907	8	f
+Soto Ayam Lamongan Pak No	Jl. Ngagel Jaya Barat No.30, Surabaya	-7.28910	112.75229	8	f
+Soto Abas Siwalankerto	Jl. Siwalankerto No.7, Surabaya	-7.33737	112.73053	8	f
+D'stasiun Soto Lamongan-stasiun Tulungagung	Surakarta Hotel, Jalan Pangeran Antasari 50, Tulungagung	-8.05805	111.90430	8	
+Soto Ayam Babon Lamongan	Jl. S. Supriadi No.39B, Malang Kota	-7.99072	112.62162	8	f
+Sartika Soto Ayam Lamongan	Jl. Brigjend Katamso No.27, Sidoarjo	-7.35105	112.73521	8	f
+Soto Ayam Sentanan Pak Salimin	Jalan KH. Ahmad Dahlan No.32 Sentanan, Mojokerto	-7.46836	112.43282	8	f
+Soto Rempah Pak Kidi	Jalan Karanganyar-Matesih, Kabupaten Karanganyar	-7.64931	111.04303	8	f
+Soto Tangkar Babe Joyo	Jalan Mayjen Sungkono 35a, Surabaya	-7.29249	112.72663	8	f
+Soto Borang	Jl. Jenderal Sudirman, Ponorogo	-7.87190	111.46325	8	f
+masjid sotok pademawu	Pademawu, Pamekasan	-7.17483	113.51775	8	m
+Soto Gondrong	Pujasera Pandurata, Jalan Penanggungan No.1 Stand 1, Pasuruan	-7.68250	112.63570	8	f
+Soto Nur	Jl. Mojopahit No.231C, Mojokerto	-7.47269	112.43213	8	f
+Soto Ayam Belakang Pasar Wage	Jalan Mayor Jenderal Di Panjaitan 64-34, Nganjuk	-7.60746	111.89923	8	f
+Soto Daging Lumayan Pak No	Jl. Pb. Sudirman No.37, Kediri Kabupaten	-7.76736	112.19235	8	f
+Rujak Soto Mbok Mbret	Depan Gedung Silva, Banyuwangi	-8.43344	114.22105	8	f
+Soto Sehat dr. H. Aris	Jl. Abdul Gani, Batu	-7.87773	112.52064	8	f
+Soto Ayam Lamongan Soetomo	Jl. Doktor Sutomo No.18, Malang Kota	-7.97110	112.63503	8	f
+Soto Ayam Lamongan	Jalan Brigjen Slamet Riyadi, Malang	-7.97200	112.62933	8	f
+Soto Borang - ꦱꦺꦴꦠꦺꦴꦧꦺꦴꦫꦁ	Jl. Niken Gandini, RT.02/RW.04, Ponorogo	-7.85341	111.50082	8	f
+Soto Mbah Jamin	Jenar Blora	-6.95000	111.41701	8	f
+Soto Pak Amir	Jalan Raya Tanjungsari, Malang	-7.91058	112.63113	8	f
+Soto Korpri	Jl. DR. Sutomo, Sukoharjo	-7.69349	110.85011	8	f
+Soto Ayam Semarang Pak No	Jl. Kenjeran No.360, Surabaya	-7.24706	112.77461	8	f
+Soto Ndeso Ayam Kampung Bu Wartinah	Jalan Dsn rejosari, RT.09/RW.02, Madiun	-7.58341	111.51768	8	f
+Soto Madura Wawan	Jl. Ahmad Yani No.217, Surabaya	-7.33462	112.73009	8	f
+Rumah Soto Banjar Belitung	Jalan Tapak Liman 1, Malang	-7.94794	112.62526	8	f
+Soto Ayam Keppo	Jl. Raya Pamekasan - Sumenep	-7.13374	113.56301	8	f
+Soto Daging H. Amin	Sedati, Jl. Raya Pabean No.32, Sidoarjo	-7.37142	112.76369	8	f
+Soto & Nasi Goreng Haji Karim	Jalan KH.Wachid Hasyim, Gresik	-7.15659	112.65614	7	f
+Soto Ayam Lamongan Suro Djoyo Putra	Jl. Kenanga No.7, Blitar	-8.10013	112.16486	7	f
+Soto Kudus	Jl. R.A Basuni, Mojokerto Kabupaten	-7.48405	112.42780	7	f
+Soto Mbah Jamin	Jenar Blora	-6.97487	111.41943	7	f
+Soto Ayam Pak Siyam	Jl. Arjuno No.152 A, Surabaya	-7.26802	112.72849	7	f
+Soto Dokk Pak Ambar	Jl. Prof. Moh. Yamin, Lumajang	-8.13330	113.22626	7	f
+Warung Soto Blembem Bu Siti	Ponorogo	-7.89154	111.39277	7	f
+Soto Ayam Kampung Condong Raos	Jalan Raya Dusun Gatak No.42, RT./RW/RW.01/01, Tulungagung	-8.06958	111.84883	7	f
+Soto Daging Pahlawan	Jalan Pahlawan, Jombang	-7.54466	112.23779	7	f
+Soto Ayam G Enak	Jl. Imam Bonjol No.12a, Sidoarjo	-7.36494	112.69572	7	f
+Soto Ayam Dahlok	Jalan Fatahillah 1, Jember	-8.17004	113.69946	7	f
+Warung Soto Dhok Bang Ali	Jl. Sunandar Priyo Sudarmo No.19, Malang Kota	-7.95544	112.64488	7	f
+Soto Daging Sapi S.Wardi .Ae	Sragen	-7.43332	110.99564	7	f
+Soto Ayam Cak Dji Jaya	Alun-alun Sidoarjo	-7.44686	112.71653	7	f
+Warung Soto Blitar Mbak Prih	Jl. Temuguru. No 58. Genteng. Banyuwangi	-8.36049	114.15941	7	f
+Soto Ayam Lamongan Akbar Kanigoro	Barat Pendopo Bupati Kanigoro, Blitar	-8.12867	112.21233	7	f
+Warung Soto Bu Sur, Durenan, Trenggalek, Jawa Timur	Trenggalek	-8.12182	111.80463	7	f
+Soto Betawi TA 66	Jl. Raya Tulus Ayu No.66, Malang Kabupaten	-8.01857	112.76281	7	f
+Soto Sulung Restaurant	Jalan Gatot Subroto, Ketapang, Banyuwangi	-8.14089	114.39880	7	f
+Soto Ayam Lamongan Cak Lambank	Jl. Raya Leces, RT. 07 RW. 04, Krajan I, Sumberkedawung, Kec	-7.84515	113.22821	7	f
+Soto Ayam Pak Sumali	Jl. Prof. Dr. Mustopo No.2, Kediri Kabupaten	-7.90204	111.98840	7	f
+Soto Madura Gubeng Pojok	Jalan Ahmad Yani 241, Surabaya	-7.27621	112.75619	7	f
+Soto Madura Tapak Siring	Jl. Residen Sudirman No.55 B, Surabaya	-7.26020	112.75382	7	f
+Soto Ayam Cak Soleh	Jl. Kombes Pol. Moh. Duryat, Surabaya	-7.26904	112.74075	7	f
+Soto Pak Idoh	Jl. Gayung Kebonsari No.1, RT.009/RW.02, Surabaya	-7.32922	112.72310	7	f
+Soto Ayam Stasiun	Depan Stasiun Tulungagung	-8.06310	111.90430	7	f
+Soto daging M Nur Hanifah wibiyanto	Jalan Wonorejo 3 50, Surabaya	-7.27157	112.73637	7	f
+Soto Ayam Cak Tono	Jl. Raya Mulyosari No.406, Surabaya	-7.27337	112.79752	7	f
+Soto Ayam Lamongan Cak Khotib	Dr.wahidin sudirohusodo, Gresik	-7.16804	112.59760	7	f
+Soto Ayam Lamongan Pak Rafael	Tuban	-7.02839	112.09779	7	f
+Soto Jaga Raga	Jl. Kalongan, Surabaya	-7.23914	112.73295	7	f
+Soto Kanigoro 3	Jl. Kusuma Bangsa 27 kanigoro blitar Barat kantor kankab	-8.12789	112.21173	7	f
+Soto Ayam Madura H Khaliq	Jl. Dharmawangsa No.47, Jember	-8.20312	113.61547	7	f
+Soto Sop Kepala Sapi Karanganyar	Jalan Brigjen Slamet Riadi Dompon Tegal Mulyo, Kecamatan Kar	-7.60194	110.95228	7	f
+"SOTO DAGING Madura" Mojopahit Sidoarjo	Jalan Mojopahit 1, Sidoarjo	-7.46071	112.71710	7	f
+Soto Ayam Super P.Djari	Jl. Diponegoro No.84, Batu	-7.87494	112.53064	7	f
+Soto Daging Pasar Kawak Mbak Iis	Madiun	-7.63112	111.51715	7	f
+Soto Kwali Nyoto Roso	Jalan Raya Solo - Ngawi Gerdu Pilangsari Ngrampal, Sragen	-7.40696	111.05373	7	f
+Bakso dan soto pak yono	Jl.Tanjung Manis No.44, Manisrejo, Kec. Taman, Kota Madiun, Kecamatan Taman	-7.64172	111.54392	7	f
+Soto Daging Sapi & Tumpang Pak Kaur Desa Bentak	Babadan RT 008, Kecamatan Sidoharjo	-7.44495	110.92947	7	f
+Soto Seger Hj. Soenarni	Jalan Solo - Sragen Km 10,5 Gedangan, RT.02, Karanganyar	-7.53270	110.89929	7	f
+Soto Han	Nangsri Lor, Nangsri, Kecamatan Kebakkramat, Kabupaten Karanganyar	-7.53768	110.90999	7	f
+Soto Ayam Cak Sali	Jalan Pemuda 41, Bojonegoro	-7.15335	111.89478	7	f
+Warung Soto Ayam & Lontong Kikil Ridhani	Jl.Raya Logawe - Rengel, Kecamatan Rengel	-7.07939	111.97913	7	f
+Soto Kambing Ngelo pak Sukir	Raya Tlogo Mas, Malang	-7.92369	112.59801	7	f
+Soto Dok Lamongan	Jl. Mayjen M.T. Haryono, Malang	-7.94332	112.61036	7	f
+Spesial Soto Boyolali Ssb Hj. Hesti	Jl. Raya Langsep No.4, Kecamatan Sukun	-7.97554	112.61214	7	f
+Soto Tangkar Babeh Oga	Jl. Mundu No.5, Kecamatan Klojen	-7.97432	112.61559	7	f
+Soto Ayam Wedok	Jl. Wilis, Kecamatan Klojen	-7.97249	112.62061	7	f
+soto sarangan malang	jalan sarangan 2A, malang	-7.96149	112.63592	7	f
+Soto Betawi Djayakarta	Jalan Brigjen BS Riyadi No. 80, Malang	-7.96427	112.62908	7	f
+Soto Banjar Umi	Jalan Sulfat Agung I 5, Malang	-7.95987	112.64985	7	f
+Bakso - Soto Bale Mandalika	Jl KH Wahab Hasbullah no 77 tambak beras Jombang, Kecamatan Jombang	-7.52271	112.23322	7	f
+Spesial Soto Boyolali (SSB) Hj. Hesti	Jalan Mojopahit 235, Mojokerto	-7.47342	112.43227	7	f
+Soto & Sop Ayam Khas Klaten	Jalan By Pass Mojokerto KM 50	-7.48642	112.45021	7	f
+Soto Ayam Keraton	Jalan Sudiro 24, Batu	-7.87162	112.52620	7	f
+Warung Soto Daging Sumber Rejeki	Jalan Raya Giripurno 6, Giripurno, Kec. Bumiaji, Kota Batu	-7.86404	112.55577	7	f
+Soto Madura Wawan	JHF3+85F, Utara, Sumengko, Kec. Wringinanom, Kabupaten Gresi, Kecamatan Wringinanom	-7.37667	112.55287	7	f
+Soto Ayam Djarkawik	Jl. Pahlawan No. 40, Mojokerto	-7.47889	112.43964	7	f
+Soto Cimplis 3	Depan Kantor Terpadu Pemda Sragen, RT.5/RW.14, Kebayan 1, Ba, Kecamatan Sragen	-7.42350	111.00793	7	f
+Soto Sandimin Sragen	Jalan Gatot Subroto 59, Sragen	-7.42494	111.01907	7	f
+Soto Daging "Cak Ali"	Jl.Raya Surodinawan, Mojokerto	-7.48900	112.42177	7	f
+Soto ayam cak wari	Krian, Sidoarjo	-7.41556	112.58271	7	f
+Soto Daging Sapi Pak Sawal	Jalan Raya Solo - Sragen (Lapangan Sroyo), Karanganyar	-7.54178	110.89342	7	f
+Soto Maknyus Pithoe Cafe	Jl. Raya Dander No.75, Nemon, Dander, Kec. Dander, Kabupaten	-7.23685	111.85606	7	f
+Soto Mie Bogor Pak Kadir	Jl. Panglima Sudirman Kav. no.12 A, Kecamatan Klojen	-7.97328	112.63789	7	f
+Soto Madura (Bintang Lima) Boldy	Jl. Gatot Subroto (Depan Alfamidi), Malang	-7.98621	112.63610	7	f
+Soto tangkar	Jl. Simpang Borobudur No.29, Mojolangu, Kec. Lowokwaru, Kota, Kecamatan Lowokwaru	-7.93819	112.63695	7	f
+Warung Soto Ayam Kwadungan	FGHJ+Q6W, Kwadungan, Kec. Kwadungan, Kabupaten Ngawi, Jawa T, Kecamatan Kwadungan	-7.52051	111.53065	7	f
+Soto Ayam Bawang	Jl. Candi Mendut No.40, Kecamatan Lowokwaru	-7.94274	112.63190	7	f
+Warung Soto Pak Topik	JLN raya gemolong-sragen Mbrumbung,karangasem,kec Tanon, kab, Kecamatan Tanon	-7.40128	110.89016	7	f
+Soto Ayam Budhe Kun	Jalan Danau Toba No.mor 18 Blok G1, Malang	-7.98008	112.65733	7	f
+Soto Ayam Pak Halim	Jalan Raya Cangkringmalang, Kecamatan Beji	-7.58968	112.74516	7	f
+Soto Cemara	Jl.Cemara, Pasuruan	-7.64491	112.91737	7	f
+Soto Blindungan	KH Haji Agus Salim, Kecamatan Bondowoso	-7.91119	113.82816	7	f
+Soto ayam mas warto	Suko legok, Sidoarjo	-7.37870	112.70407	7	f
+Soto Ayam Lamongan H. Tarim	40A Jalan Komisaris Besar Polisi M Duriat, Sidoarjo	-7.45157	112.71976	7	f
+Soto Ayam Lamongan Abah Miskun 02	Jl. Jenggolo 3 Pucang, Kecamatan Sidoarjo	-7.44182	112.72012	7	f
+Soto Ayam Cak Ali	Jl. Sultan Agung No.10, Gajah Timur, Magersari, Kec. Sidoarj, Kecamatan Sidoarjo	-7.44372	112.71737	7	f
+Special Soto Boyolali Hj.Hesti	Pagerwojo, Kecamatan Buduran	-7.44053	112.71184	7	f
+Soto Ayam Ambengan	Rest Area 754, Kecamatan Buduran	-7.42556	112.69444	7	f
+Soto Ayam Dji Jaya	Canteen Aiola, Kecamatan Buduran	-7.44249	112.70277	7	f
+Soto Ayam Lamongan Cak Har	Raya Menganti Karang Turi, Kecamatan Menganti	-7.29281	112.57513	7	f
+Depot Soto Banjar Achmad Jais	Jl. Raya Kupang Baru 42, Kecamatan Sukomanunggal	-7.27905	112.70245	7	f
+Soto Kudus Asli Taman Bojana	Jl. Darmo Permai Timur XIV No.14, Kecamatan Dukuhpakis	-7.28208	112.69655	7	f
+Warung Soto Bu Linda	Jalan Bukit Darmo Golf, Surabaya	-7.28777	112.69136	7	f
+Depot Soto Banjar	Jl. HR. Muhammad No. 237, Surabaya	-7.28637	112.70009	7	f
+Soto Bandung Alas Hejo	G-Walk RPG E-18 T, Kecamatan Lakarsantri	-7.29184	112.65443	7	f
+Soto Banjar Bang Ripat	Food Garden GWalk CitraLand, Lakarsantri, Surabaya	-7.29123	112.65463	7	f
+Soto Kudus "Langgeng Abadi"	International Village 1 Blok C1 no. 3, Kecamatan Sambikerep	-7.28990	112.64823	7	f
+Soto Ayam Lamongan Cak Har	Jl. Menganti Karangan, Surabaya	-7.31127	112.68346	7	f
+Spesial Soto Boyolali (SSB) Hj. Hesti Widodo	Jl. Gayungsari Barat X, Surabaya	-7.33767	112.71944	7	f
+Soto Ayam Lombok	Raya Dukuh Kupang 119, Surabaya	-7.28061	112.71539	7	f
+Soto Daging Cak Mat	Jl. Kencana Sari Barat IV, Kecamatan Dukuhpakis	-7.29907	112.71849	7	f
+Soto Ayam LAmongan "Cak Wandi"	Jalan Lamongrejo, LAmongan	-7.11764	112.41661	7	f
+Soto asih jaya lamongan	Jl. Panglima sudirman blok A-4, Lamongan	-7.11102	112.41282	7	f
+Soto Ayam & Rawon Cak Naim	Jl. Sumber Mulyo No.1, RW.17, Gundih, Kec. Bubutan, Surabaya, Kecamatan Bubutan	-7.24540	112.72673	7	f
+Soto Ayam Jombang Hj. Noer	Jl. Darmo Kali No. 50A, Surabaya	-7.29321	112.74134	7	f
+Soto Ayam Pak Lan	Jl. Dinoyo, Tegalsari	-7.28865	112.74530	7	f
+Depot Soto Banjar Pak Kumis	Jl. Ngagel Jaya Barat No. 26, surabaya	-7.28882	112.75208	7	f
+Soto Spesial Boyolali	Jl. Medokan Asri Timur IX No. 210, Kecamatan Rungkut	-7.32616	112.78816	7	f
+Soto Banjar Makmur	Jl Walikota Mustajab 23, Kecamatan Genteng	-7.26005	112.74454	7	f
+Soto Banjar Bu Henny	Jl. Undaan Wetan No.36, Surabaya	-7.25255	112.74316	7	f
+Soto Madura Wawan Premium	Jl. Dr. Ir. H. Soekarno No. 437, Surabaya	-7.31943	112.78111	7	f
+Kapulogo Soto Ayam Kampung	Jl Raya Bratang Binangun 61, Kecamatan Gubeng	-7.29558	112.75989	7	f
+Soto Lima Radja	Tunjungan plaza 2 Lt 5, Jl. Jenderal Basuki Rachmat No.8-12 , Kecamatan Tegalsari	-7.26195	112.73841	7	f
+Soto Ayam Pak Noer	jl. Raya ketintang, Surabaya	-7.30980	112.72878	7	f
+Warung Soto Kikil Bu Zaenab	Jalan Raya Ambeng Ambeng Watangrejo 2, Gresik	-7.16903	112.56715	7	f
+Soto Ayam Oyek	Jl. Jaksa Agung Suprapto No.42, Tlogobendung, Bedilan, Kec. , Kecamatan Gresik	-7.16157	112.65173	7	f
+Soto Betawi Bu Elly	Blok M No, Jl. Dr. Ir. H. Soekarno No.31 RK IV, Kecamatan Rungkut	-7.32885	112.78107	7	f
+Soto Daging Wawan	Jl. Nginden Semolo No. 46a, Kecamatan Sukolilo	-7.30005	112.76678	7	f
+Soto Ayam Cak Mat Taman Apsari	Jl. Joko Dolok, Surabaya	-7.26412	112.74274	7	f
+Posisi Coffee (Soto P.Dur)	Jl. Sumatra, Gresik	-7.15619	112.61288	7	f
+Depot Soto Banjar Achmad Jais Cabang Merr	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.33064	112.78087	7	f
+Soto ~:> Cak Naim	Jl.Raya Nginden 3 kav 8, Surabaya	-7.30034	112.76229	7	f
+Soto Cak Karim	Jln. Jaksa Agung Soeprapto, Kecamatan Gresik	-7.16194	112.65411	7	f
+Soto Madura & Sop Buntut Cak Choirul	Jl. Ir. H. Juanda, Sidoarjo	-7.38091	112.74604	7	f
+Sotobanjar.bangazhar	Jalan Pegirian 170, Surabaya	-7.23269	112.74331	7	f
+Soto Kokot Pak No / Bu Mut	Dusun krajaan 1, Kecamatan Besuk	-7.76175	113.47574	7	f
+Soto Madura Kak Radji	Jl. Undaan Wetan No. 90, Surabaya	-7.24886	112.74683	7	f
+Soto Kudus Mas Kliwon	Jl. Ahmad Yani, Surabaya	-7.33533	112.72941	7	f
+Soto Cak Priyo	Jalan Masjid 138, Surabaya	-7.32615	112.79927	7	f
+Soto Ayam "Pak Giyan" Gendingan	Jl. Raya Gendingan ,kedungwaru, tulungagung	-8.03339	111.91028	7	f
+Soto Daging Sami Mawon	Jl. Kelud, Blitar	-8.10023	112.16811	7	f
+Soto Ayam Babon Pak Mul	Jl. S. Supriyadi No.39F, Kecamatan Sukun	-7.99074	112.62161	7	f
+Soto Daging Bu Sulis	Ps. Besar,Jl. Pasar Besar No.1 A, Malang	-7.98760	112.63312	7	f
+Soto Cak Mat Jagalan	Jl. Nusakambangan, Malang	-7.98844	112.62951	7	f
+Soto Mbak Lia	Jalan Raya Sumberayu, Banyuwangi	-8.44307	114.31576	7	f
+Soto Lamongan Pak Bambang	Jalan Ki Hadjar Dewantara, Jebres	-7.55633	110.85094	7	f
+Soto Kare Bu Surati Khas Tawangmangu	Jalan Pringgosari Tawangmangu, Kecamatan Tawangmangu	-7.66298	111.11970	7	f
+Soto Seger Mbok Giyem	Jl. Lawu, Kabupaten Karanganyar	-7.59337	110.93983	7	f
+Soto Karang	Jalan Raya Solo - Karanganyar No. 428	-7.59348	110.94030	7	f
+Soto ayam kampung Bu Retno Tinap	Jl. Sudirman, Manisan, Tinap, Kec. Sukomoro, Kabupaten Maget, Kecamatan Sukomoro	-7.60969	111.40273	7	f
+Soto Ayam Ambengan Pak Sadi	San Antonio N1-5, Surabaya	-7.26570	112.80447	7	f
+Soto Banjar Acil Isum	Ruko San Antonio N1 - 8, Kecamatan Mulyorejo	-7.26577	112.80418	7	f
+Soto Tangkar Dan Sate Kuah Bang Jojo	Ruko San Diego MR1 No. 59, Kecamatan Mulyorejo	-7.26957	112.80637	7	f
+Soto Ayam Pak Kasturi	Jalan Karang Empat Besar 125, Surabaya	-7.25167	112.77334	7	f
+Warung Soto Mbah Ndung	RT 01/13 batu tengah, BATURETNO, Kecamatan Baturetno	-7.98151	110.93300	7	f
+Soto Dok	Jl. Mastrip, Kecamatan Pare	-7.77365	112.19582	7	f
+Soto Daging Sapi Kwali	Jl. Raya Mulyosari, Kecamatan Mulyorejo	-7.26293	112.79559	7	f
+Soto Ayam Ngasinan Jetis	Jl Gajahmada, Ngasinan Jetis, Kecamatan Jetis	-7.96110	111.46606	7	f
+Soto Ayam Lamongan Cak Harr	Jalan Letjen Sutoyo, Kediri	-7.82593	112.03175	7	f
+Soto Ndeso Rejosari "Mbak Wartinah"	Ds. Rejosari RT 9 RW 2, Madiun	-7.58331	111.51765	7	f
+Soto Banjar Bamega	Jl Cempaka IV no. 4, Kecamatan Patrang	-8.15534	113.68195	7	f
+Warung Soto Ayam Pak Hasyim	Jalan Jawa 42-30, Jember	-8.16990	113.71655	7	f
+Ayam Geprek & Soto Betawi MAMIMOY	Jl. Raya Solo - Tawangmangu Km.7 Triyagan, Kabupaten Sukoharjo	-7.57565	110.88847	7	f
+Soto Tengah Pasar	Pasar Kepanjen, Kecamatan Kepanjen	-8.12923	112.57108	7	f
+Soto Kreteg Bu Miati	jl. A Yani, Kecamatan Siman	-7.89419	111.49307	7	f
+Soto Ayam Cak Pardi	Jl. Slamet No. 23, Kecamatan Genteng	-7.25998	112.74970	7	f
+Warung SSb - Special Soto Boyolali	Jl Slamet 31, Kecamatan Genteng	-7.25945	112.74976	7	f
+Tahu Campur Soto Lamongan Pak Ali	Jl Sumatra, Kecamatan Sumbersari	-8.17437	113.70731	7	f
+Soto Mbah Kromo	Perhutani, Kecamatan Sumbersari	-8.18306	113.71551	7	f
+Soto Betawi	Jl. Mastrip, Kecamatan Sumbersari	-8.15834	113.71468	7	f
+Soto Rempah Bu Sri Mila	Jalan Kyai Haji Maskur, Surakarta	-7.56067	110.86050	7	f
+Soto Madura Cak Mat	Jalan Baratajaya 47, Surabaya	-7.29871	112.75879	7	f
+Soto Cak Har - Merr Surabaya	Jl. Soekarno MERR Surabaya	-7.29567	112.78116	7	f
+Soto Kebon 3000	Jalan Sragen-Batu Jamus	-7.45059	111.02416	7	f
+Soto Ayam Pak Erick	Jl. Ngagel Jaya Utara, Surabaya	-7.28919	112.76195	7	f
+Soto Ayam Khas Lamongan Kakek	Jl. Manukan Tengah, Surabaya	-7.26503	112.66319	7	f
+Soto Ayam Cak Pardi	Jl. KH Abdul Wahab Siamin No.6, Surabaya	-7.29356	112.70691	7	f
+Soto Daging Cak Toha	Jl. Pucang Jajar No.19, Surabaya	-7.28475	112.76011	7	f
+Soto Kwali Pandugo	Jln. Pandugo, Surabaya	-7.32205	112.78491	7	f
+Soto Ayam Legendaris Surabaya	Jl. Gubeng Jaya II No.31, RT.009/RW.02, Surabaya	-7.27156	112.75291	7	f
+Soto Madura Bang Ali	Ruko Jati Kepuh Indah, Jl. Mojopahit No.666 B, Sidoarjo	-7.46769	112.71613	7	f
+Soto Ayam Lamongan	Jl. Brigjend Slamet Riadi No.147 C, Malang Kota	-7.96384	112.62724	7	f
+Bakso Malang Soto	Jl. Patimura, Batu	-7.88371	112.53996	7	f
+Soto Tengah Sawah	Jl. Sasando No.99, Malang Kota	-7.91820	112.61154	7	f
+Soto Ayam Cak Warno	Pujasera Metropolis, Jl. Raya Tenggilis, Surabaya	-7.32028	112.76180	7	f
+Soto Lamongan	Jl. Trunojoyo No.51, Jember	-8.17543	113.70147	7	f
+Soto Ayam Lamongan Cak Lambank	Jl. Raya Leces, RT. 07 RW. 04, Krajan I, Sumberkedawung, Kec	-7.82486	113.22611	7	f
+Soto Kerbau Pak Di	Pasar Kliwon, Jl. Cempaka, Kudus	-6.80532	110.85222	7	f
+WR.Soto Ayam, Lamongan	Lamongan	-7.11910	112.45073	7	f
+Soto Ayam Lamongan Cak Diki	Jl. Sayyid Sulaiman, Jombang	-7.56654	112.34540	7	f
+Soto Pojok Maksri	Karanganyar	-7.49624	110.90244	7	f
+Soto Ayam Suroboyo Talunombo	Talun Ombo,Baturetno, Wonogiri	-7.95466	110.93136	7	f
+Soto Dog Al Amin	Jalan Raya Jati, Sidoarjo	-7.44586	112.69416	7	f
+Soto Kudus Mbah Geger	Madiun	-7.71276	111.53586	7	f
+Warung Bu Jasmine: Spesialis Soto & Gudangan-Cabuk	Jalan Sasuid Tubun 34, Wonogiri	-7.79664	110.91264	7	f
+Soto Ayam Barokah P. H. Niti	Jalan Brawijaya 30, Banyuwangi	-8.21790	114.35393	7	f
+Soto Kwali Daging Sapi Walikukun Ngawi	walikukun jl. walikukun ngrambe, Ngawi	-7.39605	111.22231	7	f
+Soto Daging Sapi Gentong Merah 2	Depan kantor Pegadaian Srengat(pusat), barat Puskesmas Sreng, Blitar	-8.06201	112.06307	7	f
+Soto Bangkalan	Griya Karya Sedati Permai 4, Sidoarjo	-7.37637	112.75954	7	f
+Warung Soto Pak Salim	Jalan A Yani 18, Banyuwangi	-8.21774	114.36938	7	f
+Depot Soto Daging pak masrap	Jl. Demuk, Tulungagung	-8.10509	112.01279	7	f
+Soto Kudus Cemara #3#	Jl. Sentani raya No.F3 1A, Malang Kota	-7.98000	112.66303	7	f
+Soto Ayam Lamongan Cak Nan	Jl. Kedung Cowek. 63, Jl. Kedung Cowek No.63, Surabaya	-7.24067	112.76956	7	f
+Soto Ayam Lamongan Cak Wahyu	Jalan Raya Maospati 98, Magetan	-7.64201	111.35436	7	f
+Warung Soto Ayam Cak Bani dan Sate Ayam Cak Mawi	Jalan Raya Kupang Baru, Surabaya	-7.27924	112.70250	7	f
+Soto Lamongan Pak Yo	Jl. Hayam Wuruk, Kediri Kota	-7.81479	112.01548	7	f
+Waroeng Soto Noroyono	Jl. Siswomiharjo No.63, Grobogan	-7.08718	110.91567	7	f
+Soto Ayam Lamongan Cak Tono	Jl. Kertajaya No.139, RT.000/RW.00, Surabaya	-7.27857	112.75894	7	f
+Soto ayam	Jl. Sunan Kalijogo No.74, Tuban	-6.89230	112.04273	7	f
+Soto Ayam Cak Har	Jalan Arif Rachman Hakim, Surabaya	-7.28967	112.78500	7	f
+Soto Ayam Hartono	Jl. Kranggan No.127, Surabaya	-7.25605	112.72829	7	f
+Soto Lamongan Cak Sol	jalan sunan kalijogo 82 tuban	-6.90057	112.04859	7	f
+Soto Lamongan Pak Nanang	Jalan Sunan Kalijogo 53A, Tuban	-6.89289	112.04485	7	f
+Soto Ayam Legendris Surabaya	Jl.Gubeng Jaya 2 no.31,\nSurabaya 60281\nIndonesia	-7.27283	112.74950	7	f
+Soto Ayam Babat H. Fauzi	Jl. Situbondo - Banyuwangi	-7.70672	114.00278	7	f
+Soto Ayam Kedung Doro Cak Nasim	Jl. Kedung Doro No.23-25, Surabaya	-7.25953	112.73289	7	f
+PT.warung soto ayam om ucil	Jalan Jombang 46	-7.54825	112.21634	7	f
+Soto Lamongan Bunda Hj Sugiarti	Cinderejo Rt 02 / Rw 02, Jatisari, Wonogiri	-7.83212	111.12592	7	f
+Klinik Gigi & Depot Sot	JL. Cemandi, RT. 007 RW. 02, Sidoarjo	-7.45180	112.71685	7	h
+Soto & Sate Banjar Pal-Satu	Jl. Kedung Doro No.117, Surabaya	-7.26217	112.73177	7	f
+Soto Lamongan	Jalan Letnan Jenderal S Parman, Ngawi	-7.41574	111.44140	7	f
+Soto Roso Seger	Jl. Solo - Sragen No.225, Kebayanan 1, Gerdu RT 19	-7.44908	110.97128	7	f
+Fauzi Soto Ayam Tamanan	Jl. Semeru No.197, Kediri Kota	-7.82791	111.99156	7	f
+Soto Sempu	Jalan Sempu, Malang Kota	-7.99421	112.62589	7	f
+Soto Ayam Jarkawik	Jalan Mojopahit, Mojokerto Kabupaten	-7.50885	112.53696	7	f
+Soto Daging Madura Haji Sukron Mahmud	Jl. Mojopahit No.555, Mojokerto	-7.48290	112.42814	7	f
+Soto Ayam Lamongan Bu Sukma	Jl. Bromo No.7, Batu	-7.86769	112.52573	7	f
+Soto Pom Talun	Lamongan	-7.09622	112.34064	7	f
+Soto Ayam Lamongan Cak Miskun	Jl. Raden Wijaya, Sidoarjo	-7.44742	112.71980	7	f
+Soto Seger Cak No	Rungkut menanggal, Surabaya	-7.33629	112.77570	7	f
+Soto Ayam Lamongan Pak Tasrip	Jl. Pogot No.74-76, Surabaya	-7.23276	112.76900	7	f
+Soto Ayam Giyem Disco	Gg. Madoyo, Pacitan	-8.19501	111.11903	7	f
+Soto Daging Blitar	Jl. Mawar No.58, Jember	-8.16186	113.70429	7	f
+Soto Kwali Oemah Sawah	Jl. Tegalmade, Sukoharjo	-7.60468	110.85387	7	f
+Soto Cemoro Pak Aan	Ruko Gudang Garam, Jl. Singosari No.12-16 Unit 2, Kediri Kota	-7.80913	112.01960	7	f
+Soto Cimplis Talang Rejo	Jl. Gatot Subroto No.120-89, Sragen	-7.42449	111.01953	7	f
+Soto Daging Pak Karman	Jl. Pahlawan No.11, Jombang	-7.54452	112.23782	7	f
+Soto Gentong Kedungwaru	Jl. MT Haryono No.21, Tulungagung	-8.05757	111.91666	7	f
+Soto Daging Sapi Pak Dul	Jl. Urip Sumoharjo No.20, Sragen	-7.42549	111.02210	7	f
+Soto Madura Rambipuji, Jl. Gajah Mada 226 Rambipuji Jember Jawa Timur	Jember	-8.20894	113.60474	7	f
+Soto Wawan Bojonegoro	Jl. MT. Haryono No.5, Bojonegoro	-7.16375	111.86877	7	f
+Soto Ayam Cak Uman	Jl. Jendral Sudirman Depan Stadion Surajaya Lamongan (Rest A	-7.11478	112.42857	7	f
+Soto Ayam CAK BOWO	Jl. RE. Martadinata, RT.02/RW.01, Bangkalan	-7.04339	112.72838	7	f
+Soto Pak Koya	Jl. Mayjend Sutoyo No.10, Probolinggo	-7.75908	113.41556	7	f
+Rujak Soto Bu No	Jl. Letnan Sulaiman Gg. VI, Banyuwangi	-8.23035	114.35944	7	f
+Soto Sarinah Kita	Kios Papahan, Jl. Jend. A. Yani No.1, RW.27, Karanganyar	-7.58856	110.92726	7	f
+Soto Ayam Pojok	Jalan Tidar 155, Surabaya	-7.25594	112.71774	7	f
+Soto Sarangan Malang	Jalan Sarangan 2, Malang Kota	-7.96331	112.63538	7	f
+MBAK SIEH soto ayam	jl. PG Merican, Kediri	-7.77988	111.99914	7	f
+Soto Ayam Branggahan Pak Doko	Jl. Erlangga, Kediri Kabupaten	-7.81211	112.05280	7	f
+Soto Ayam Pak Nanang	Jl. Basuki Rachmad No.21, Tuban	-6.90065	112.06531	7	f
+Soto Ayam Lamongan Cak Fendy	Jl raya Mastrip no 9 kebet Lamongan Jawa timur Jl raya Sugio	-7.12623	112.37622	7	f
+Soto Daging P.Samari	Jalan HOS Cokroaminoto, Kediri Kota	-7.82361	112.02398	7	f
+Soto Ayam SS jl cikaso	Jl. Kec, Malang Kota	-7.95762	112.64410	7	f
+Soto dan ayam goreng mbak ning	Donoharjo Wonogiri	-7.83265	110.92146	7	f
+"Soto Ayam "Pak Ali""	Jalan WR. Supratman, Probolinggo	-7.75089	113.22034	7	f
+Soto Ayam Pak Dul Pendowo	Jl. Raya Kemiri No.47, Sidoarjo	-7.44046	112.73196	7	f
+Warung Soto Daging Jombang Cak Lan	Jl. Panglima Sudirman No.106, RT.01/RW.01, Jombang	-7.53680	112.22458	7	f
+"Warung rujak soto "murah meriah""	Jalan Basuki rahmat, Banyuwangi	-8.19508	114.37581	7	f
+Soto Seger Sastro	Jalan Solo - Tawangmangu KM. 9, Sukoharjo	-7.58195	110.90554	7	f
+Soto Ayam Koya	Jl. Kombes Pol. Moh. Duryat No.B-1 2, Surabaya	-7.26857	112.74036	7	f
+Soto Ayam Kampung "FAUZI"	Jalan Dr Wahidin 38, Blitar	-8.09688	112.16850	7	f
+Soto Djawa Pak Sukir	Jl. Raya Tegalgondo No.105, Malang Kabupaten	-7.90738	112.58540	7	f
+Soto Podjok Citraland	Bukit Telaga Golf 17, Surabaya	-7.29851	112.65054	7	f
+Warung Soto pak Tukimin	Jl. Kalibrantas No.49, Blitar Kota	-8.09126	112.16468	7	f
+Soto Cak Dar	Bareng, Sidorejo, Krian, Sidoarjo	-7.38438	112.61256	7	f
+Soto Lamongan OOD	Jalan oro-oro dowo, Malang	-7.96795	112.62910	7	f
+Soto Pak Yono Sleko	Pasar Sleko, Madiun	-7.64545	111.51798	7	f
+Soto Gerabah Mas Rofiq	Wonogiri	-7.78044	110.89144	7	f
+Soto Abas Bungurasih	Jl. Letjen Sutoyo No.32, Sidoarjo	-7.35408	112.72390	7	f
+Soto Sandimin Sragen	Jalan Gatot Subroto 59, Sragen	-7.42534	111.00996	7	f
+Soto Ayam Joko Tarub	Ko Ps. Atom Thp V Lt.3 Blok BC 49 No.51, RT.000/RW.00, Surabaya	-7.24128	112.74389	6	f
+Soto Barokah P.H. Niti Banyuwangi	Jl. Sritanjung No.23, Banyuwangi	-8.20961	114.37458	6	f
+Soto Ayam and Nasi Goreng Jawa Pak Salam	Jl. Pucang Anom Tim. No.2, Surabaya	-7.28058	112.75566	6	f
+Soto Ayam H. Bakir	Jalan Kenjeran 276, Surabaya	-7.24563	112.76954	6	f
+Spesial Soto Ayam Kampung Pak Hasyim	Banyuwangi	-8.31444	114.28882	6	f
+Soto Ayam Soto Sapi Adi Gading	Jalan Ahmad Yani, Giriwono, Wonogiri	-7.80571	110.92175	6	f
+Soto Ayam Kemiri Pak Djumadi	Pati	-6.75219	111.04318	6	f
+Soto Madura Wawan	Rest Area Teras Dipa 678A	-7.53490	112.17571	6	f
+Soto Daging Sapi Mbak Rini	Jl. Gatot Subroto, Sragen	-7.42459	111.02240	6	f
+Soto Kikil Haji Manjung	no. gresik, Jalan Usman Sadar No.154	-7.15820	112.64813	6	f
+Rujak Soto Baluk Bu Islamiyah	Jl. Airlangga No.62, Banyuwangi	-8.22961	114.35685	6	f
+Soto Ayam Garuda	Soto Garuda, Jalan Dr Sutomo 165, Probolinggo	-7.74780	113.21793	6	f
+Warung Soto Daging Miroso	Jl. HOS. Cokroaminoto No.152, Kediri Kota	-7.82382	112.02493	6	f
+Soto Angkringan Asli Boyolali	Jalan Gajayana 21, Malang	-7.94895	112.60891	6	f
+Soto Ayam Asli Lamongan Cak Wan	Jalan Raya Sukomulyo 04, Gresik	-7.16800	112.64540	6	f
+Soto Iga Pecindilan	Jl. Pecindilan No.10, Surabaya	-7.24784	112.74732	6	f
+Soto Pangkru	Jalan Raya Talun Talun Talun Barat Stopan Talun Talun Rt 02 , Blitar	-8.09011	112.28801	6	f
+Warung Go-Go Soto Banjar & Nasi Kuning Samarinda	Jalan Raya Bukit Darmo 39, Surabaya	-7.28953	112.69860	6	f
+Warung Soto Ayam MAREM	Jlm Raya Kebonagung Km 6, Pacitan	-8.22460	111.15826	6	f
+Warung Soto Ayam MAREM	Jlm Raya Kebonagung Km 6, Pacitan	-8.22088	111.15785	6	f
+Soto Depot Kita Hj. Supini	Jl. Laras Liris No.98, Lamongan	-7.11320	112.41613	6	f
+Soto Gunung Mbak Har	Sukoharjo	-7.72839	110.86858	6	f
+Soto Ayam Cak Gianto	Jl.Raya Karangkuten, -+ 50mtr sebelah barat makam Mbah Ageng, Mojokerto Kabupaten	-7.60547	112.45811	6	f
+Soto Ayam Surabaya	Jl hassanudin, Banyuwangi	-8.36454	114.15805	6	f
+Soto Daging Madura	Jl. Krembangan Baru No.18, Surabaya	-7.23952	112.72877	6	f
+Soto Pulung Dowo Tumpang	Malang Kabupaten	-8.01752	112.73392	6	f
+Soto Ayam Kampung Warung Le Gent	Jl. Medokan Asri Tengah Blk. H - I No.11 RL, RW.5, Surabaya	-7.32631	112.78618	6	f
+Soto Kwali Roso Seger	Jl. Maospati - Solo, Sragen	-7.39467	111.06784	6	f
+Soto Beji Daging Sapi Bu Zain	Jl. Raya Tawangmangu, Karanganyar	-7.66457	111.12943	6	f
+Soto Ayam Lamongan	Jl. Kendalsari No.13, Malang Kabupaten	-7.89789	112.60068	6	f
+Kedai Soto Ayam Pak Jun	Jl. Semeru No.52A, Ponorogo	-7.85842	111.47419	6	f
+Soto Ayam Lamongan Cak Fendy	Jalan Mastrip 9, Lamongan	-7.11938	112.40047	6	f
+Soto & Bakso Lumayan Pak Mun	kidul stasiun Tulungagung	-8.06471	111.90454	6	f
+Soto Mojorayung Bu Marem	Jl. Raya Mojorayung, RT.23/RW.06, Madiun	-7.62901	111.56370	6	f
+Soto Ayam Kampung	Jl. Raya Pakis No.207, Malang Kabupaten	-7.96058	112.71828	6	f
+Soto Daging Pak Dilam	Jl. Raya Kebonsari Jarit, Lumajang	-8.20231	113.10809	6	f
+Soto Basket Splindid	Jl. Majapahit No.38, Malang Kota	-7.97924	112.63136	6	f
+Soto.lek Sonir	Jalan Gajah Mada, Ponorogo	-7.84804	111.42108	6	f
+Soto Ayam Cak Kuswanto	Jalan Sidotopo Wetan, Surabaya	-7.23466	112.75790	6	f
+Soto Asaka	Jalan Perak Timur 38, Surabaya	-7.23029	112.72971	6	f
+Soto ayam ngadih luwih kediri	Ngadihluwih, Kediri	-7.91031	111.98360	6	f
+Depot Soto PAK SAREH	Jl. Kedung Cowek kapas Madya Baru No.117, Surabaya	-7.23751	112.77074	6	f
+Soto Ayam Amin Jaya	Jl. Tidar No.91G, Surabaya	-7.25715	112.72562	6	f
+Soto Ayam Lamongan	Jl. Raya Sawojajar No.107, Malang Kota	-7.97610	112.65479	6	f
+Soto Cak chotib	Raya dr.wahidin sudirohusodo, Gresik	-7.16219	112.61565	6	f
+Soto Sewu Wonokarto	Jl. Gatot Subroto, Wonogiri	-7.79647	110.91517	6	f
+Soto Ayam Kampung Mbak Sendu	Jalan Sudirman 7, Blora	-6.97116	111.42545	6	f
+Soto ayam ngepos mbak prih	Jl. Soekarno Hatta No.88, Ponorogo	-7.87079	111.47011	6	f
+Bebek Goreng Harissa dan Soto Madura Wawan	Bangkalan	-7.06132	112.80132	6	f
+Soto Ayam Lamongan Pak Sholikin	Jl. Raya Surabaya - Malang, Sidoarjo	-7.54274	112.69904	6	f
+Soto Dok	Jalan Ampera, Jombang	-7.53776	112.23789	6	f
+Warung Soto Dok Mbah Saolan	Jl. Raya Kedungsari, Mojokerto Kabupaten	-7.56634	112.48855	6	f
+Nasi Goreng Soto Ayam Cak Sunu	Jl. Ahmad Yani No.77, Sidoarjo	-7.38923	112.72817	6	f
+Soto Ayam Lamongan Cak Man	Jalan Soekarno-Hatta, Malang Kota	-7.94596	112.61813	6	f
+Soto Pal Satu	Jalan Kedungdoro 111, Surabaya	-7.26453	112.73143	6	f
+LPI Tarbiyatul Athfal Sotabar	Pamekasan	-6.89867	113.53223	6	
+Soto Templek Mak Yak	Jl. Mastrip No.19, Madiun	-7.63292	111.53191	6	f
+Soto Pitik Babon	Jl. Jayeng Kusuma No.3, Tulungagung	-8.03251	111.91680	6	f
+Soto Madura Wawan	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.32567	112.78129	6	f
+Soto betawi Mang Odang	Jl. Ir. Soekarno No.31, Malang Kabupaten	-7.90961	112.57959	6	f
+Soto Kwali	Jalan Tiban, Wonogiri	-7.81277	110.93568	6	f
+Kampung Soto Branggahan	Branggahan - Ngadiluwih, Kediri	-7.90980	111.98294	6	f
+Kampung Soto Branggahan	Branggahan - Ngadiluwih, Kediri	-7.90433	111.98705	6	f
+Warung Soto Mak Yana	Jl. Raya Pakis Kembar No.5, Malang Kabupaten	-7.96605	112.72416	6	f
+"Soto Madura " Pak Min ""	Jalan Karang Empat Besar, Surabaya	-7.25051	112.76888	6	f
+Bakso Mie Ayam Soto Daging Pulung Mas	Jl. Raya Paron, RT.01/RW.01, Ngawi	-7.44138	111.38583	6	f
+Soto Daging Jadul	Jl. Saxophone No.24, Malang Kota	-7.92763	112.60670	6	f
+Soto Ayam Nusa Indah Pak Min	Toloengrejdo, Kediri	-7.76175	112.19167	6	f
+Soto Seger Joyoboyo	Jl. Joyoboyo No.33, Surabaya	-7.29873	112.73402	6	f
+Bintang Timur (Soto Kerbau, Nasi Pindang)	Pasar Kliwon, Kudus	-6.80482	110.85144	6	f
+Nasi Soto Daging Diva Food Cukir	Jombang	-7.61223	112.24407	6	f
+Soto Ayam Lamongan Pak Ran	Jl. Sriwijaya, Kediri	-7.82030	112.01891	6	f
+Soto Ayam Kampung Simpang Tiga	Simpang Tiga Jombang	-7.53810	112.24836	6	f
+Soto Kemiri Pak Cecep	Jl. Tunggul Wulung No.17, Pati	-6.74844	111.02762	6	f
+Soto Ayam Idola	Jl. Raya Tenggilis, Surabaya	-7.32054	112.75932	6	f
+Soto Ayam Kampung Berkah	Kediri	-7.91199	111.98298	6	f
+Soto Ayam Lamongan	Jl. Gajah Mada No.92, Jember	-8.17338	113.68948	6	f
+Soto Ayam Madura Rambipuji	Jl. Hayam Wuruk No.156, Jember	-8.18838	113.65581	6	f
+Corndog & Sotang Pwdd	Jalan Banyuono 4, Grobogan	-7.08797	110.91328	6	f
+Soto Ayam Benno	Jl. Kediri - Tulungagung No.13, Kediri Kabupaten	-7.90746	111.98532	6	f
+Soto Mbak Soeji	Sepandan, Sragen	-7.52290	111.01331	6	f
+Soto Daging Cak Doel (H. Ahmad Seki)	Bg Junction Pintu Keluar, Jalan Kranggan 55, Surabaya	-7.25599	112.73279	6	f
+Soto ayam Cak Soleh Madura PATUNG GAJAH	Jl. Raya Ponorogo - Madiun No.1	-7.65202	111.52139	6	f
+Tahu Campur & Soto Daging Lamongan Sari Rasa	Jl. Pb. Sudirman No.82, Kediri Kabupaten	-7.76601	112.18944	6	f
+Warung Soto Ayam Pak Trimo	Jl. Veteran No.2, Mojokerto Kota	-7.46246	112.43237	6	f
+Soto Cemoro 2	Jalan Soekarno Hatta, Kediri Kabupaten	-7.80802	112.04041	6	f
+Depot Soto Lamongan Asli Sharasa	Jl. Panglima Sudirman No.53, Lamongan	-7.11310	112.42133	6	f
+Soto Darmo	Banyuwangi	-8.29283	114.31107	6	f
+Soto Ayam Bok Ijo Cak Mik	Jalan Tamanan Terminal Baru, Kediri Kabupaten	-7.80808	112.03831	6	f
+Soto Daging Madura	Jl. Raya Darmo Permai Utara Jl. Mayjend. Jonosewojo No.01, Surabaya	-7.27807	112.68830	6	f
+Soto Sewu	Tawangmangu, Karanganyar	-7.66660	111.11390	6	f
+Soto Sewu	Tawangmangu, Karanganyar	-7.67112	111.10941	6	f
+Soto Sawunggaling	Jl. Raya Sawunggaling No., 161, Sidoarjo	-7.37186	112.67874	6	f
+Soto Ayam Cak Untung	Jl. Ketintang No.201, Surabaya	-7.31019	112.73323	6	f
+Soto Dook Daging Sapi Ambar Penjara	Jl. Jendral Ahmad Yani Utara stadion Semeru No.19, Lumajang	-8.11581	113.22952	6	f
+Soto Daging Sapi Gentong Merah	Jl. Raya Kediri - Blitar No.11	-8.06343	112.07000	6	f
+Soto Semarang	Jl. Raya Purwodadi - Blora No.km 3, Grobogan	-7.06966	110.93596	6	f
+Soto Simbok	Utara Pasar Jatipuro, Karanganyar	-7.75238	111.01695	6	f
+Soto Daging Madura Pak Selor	Jalan Raya Ngagel, Surabaya	-7.28133	112.74571	6	f
+"Soto Tamanan "Cak GM""	Jalan Semeru, Kediri Kota	-7.82840	111.98598	6	f
+Soto Kwali Bu Har	Jalan Raya Solo - Ngawi, Kebayan 2, Sragen	-7.39325	111.06894	6	f
+Soto Ayam Madura Cak Edi	SD Negeri 01 Winongo, Jalan Gajah Mada 26, Madiun	-7.62722	111.51215	6	f
+Warung Soto Daging Sapi Pak Man	Jalan Raya Solo-Sragen Km10,9 Kebak Kramat, Karanganyar	-7.53041	110.90054	6	f
+Tongseng kepala sapi dan soto Caping Gunung	Sukoharjo	-7.72312	110.86945	6	f
+Soto Madura H. Misken	Jalan Kalasan 16, Surabaya	-7.25923	112.75703	6	f
+Soto Cemoro 2	Jalan Soekarno Hatta, Kediri Kabupaten	-7.81028	112.04323	6	f
+Soto Ayam Mbah Dji Ngadiluwih Kediri	Ngadiluwih Kediri	-7.90146	111.98901	6	f
+Rawon & Soto Bu Wolo	Unnamed Road, pasar besar, Madiun	-7.63454	111.51920	6	f
+Soto Ayam Pak Kasidi	Jl. KH Hasyim Asyari No.16, Tulungagung	-8.05868	111.86488	6	f
+Kedai Soto Kendil Mbak Kinyul	Tempurejo	-7.89368	112.14011	6	f
+Soto Kanigoro	Jl. Kusuma Bangsa, RT.03/RW.03, Blitar	-8.12946	112.21601	6	f
+Soto Daging Lumayan Cak Ko	Jalan Jenderal Sudirman, Tulungagung	-8.06216	111.90732	6	f
+"Soto Ayam "Pak Ran""	Jalan Raya Lontar, Surabaya	-7.28553	112.66810	6	f
+Soto Ayam Lamongan	Jl. Raya Surabaya - Malang No.124-214, Sidoarjo	-7.39418	112.72767	6	f
+Soto Ayam Kampoeng Neng Fatim	Jl. A. Yani No.2, Pasuruan	-7.59750	112.77947	6	f
+Soto Ayam dan Ayam Goreng Bangkong	Jalan R M Said 10, Wonogiri	-7.81667	110.91701	6	f
+Soto Ayam dan Ayam Goreng Bangkong	Jalan R M Said 10, Wonogiri	-7.80359	110.91805	6	f
+Soto Tugu Matesih	Terminal Matesih, Karanganyar	-7.64540	111.04797	6	f
+Soto Ayam Sor Seri	Jl. Kelud, RT.1/RW.3, Blitar	-8.09753	112.16762	6	f
+Soto Ayam Lamongan	Jl. Tambangan No.17, Kediri Kabupaten	-7.89332	111.98312	6	f
+Soto Ayam Lamongan Cak Yud	Jl. Balongsari Tama Utara I, Surabaya	-7.26101	112.67775	6	f
+Soto Daging Pak Udin	Jalan Raya Kediri - Nganjuk RT. 01 RW. 11	-7.68499	111.92712	6	f
+Soto Ayam Pak Seno	Jatisrono, Wonogiri	-7.82611	111.11755	6	f
+Soto ayam cak Tres ( botoputih )	Jl. Pegirian No.176, Surabaya	-7.23247	112.74393	6	f
+Soto Ayam Joni	Jl. Kertajaya, Surabaya	-7.27781	112.75134	6	f
+Soto Langit	Randusari RT02/07,Doho,Girimarto, Wonogiri	-7.80329	111.04874	6	f
+Soto kreteg	desa sawuh, siman, Ponorogo	-7.89516	111.48933	6	f
+Soto Ayam America	Jl. Lkr. Tim. Kec. Candi, Sidoarjo	-7.48118	112.71738	6	f
+Soto Madura Golden Pojok	Jl. Sisingamangaraja No.5c, Surabaya	-7.22233	112.73609	6	f
+Soto Ayam Pak Hasim	Jalan Raya Rogojampi, Banyuwangi	-8.30905	114.29311	6	f
+Soto Dhok Lamongan	Jl. Raya Diponegoro No.17, Malang Kabupaten	-8.07862	112.63993	6	f
+Soto Ayam Lamongan Cak Endro	Ruko Stand, Jl. Pelabuhan Tj. Emas No.10, Malang Kota	-8.00427	112.59807	6	f
+Soto Madura Cak Kan	Jalan Mayor Sujadi 89, Tulungagung	-8.07443	111.91076	6	
+Soto Banjar	Jl. Semanggi Timur No.20 kavling 10, Malang	-7.94730	112.61945	6	f
+Soto Pak Kamto	Jl. RA. Kartini, Sragen	-7.43246	111.03340	6	f
+SOTO AYAM ALAS B4N9 Midun	Jalan Tinalan 3 65, Kediri	-7.82620	112.02785	6	f
+Soto Ayam Mas Yono	Jl. Untung Suropati No.22, Ngawi	-7.39281	111.44997	6	f
+Soto Daging Sekawan Jaya	Jl. Dr. Sutomo No.26, Tulungagung	-8.07227	111.89412	6	f
+Soto Daging Pasar Kawak Mbak Is-Kandhi	Jalan Kutai, Madiun	-7.62182	111.53478	6	f
+Soto Daging 213	Jl. Penjaringan Sari, Surabaya	-7.31945	112.78375	6	f
+Soto Basket	Jalan Pasar Besar, Malang	-7.98700	112.63509	6	f
+Soto Ayam Pak Yasin	Jalan HM. Winarto No.07, Kediri Kota	-7.82065	111.99059	6	f
+Soto Kemiri Pak Kribo	Jl. Kiai Saleh, Pati	-6.74914	111.03790	6	f
+Soto Ayam Umi Kulsum	Anggrek No.2, Surabaya	-7.26281	112.75209	6	f
+Soto Banjar Pak Kumis	Jl. Ngagel Jaya Barat No.26, Surabaya	-7.28883	112.75227	6	f
+Soto Ayam Lamongan	Jl. Lukman Hakim No.19B, Tuban	-6.90005	112.06008	6	f
+Soto Lamongan Pak Siran Samping Puskesmas Orooroombo	Jalan Diponegoro, Madiun	-7.62334	111.53352	6	f
+Soto ayam Lamongan cak fendy	Jalan lontar 3 no 10 rt 03 rw01, RT.03/RW.01, Surabaya	-7.28359	112.66837	6	f
+Soto Sulung	Jl. Imam Bonjol No.13, Madiun	-7.62540	111.54084	6	f
+Soto Ayam Ambengan Pak Sadi	Jl. Mayjen HR. Muhammad No.369, Surabaya	-7.28547	112.69572	6	f
+Soto Ayam Kampung - soto daging Dermojoyo	Jl. Dermojoyo No.12, Nganjuk	-7.61085	111.90025	6	f
+Soto Dok	Banyuwangi	-8.13402	114.39916	6	f
+Soto Ayam Lamongan Cak Di	Jalan MH Tamrin 48, Surabaya	-7.28239	112.73878	6	f
+SOTO AYAM Cak Kin	Jl. Ngagel Rejo Kidul No.4, RT.006/RW.02, Surabaya	-7.29678	112.74554	6	f
+Soto Bambu Runcing Mojoagung	Jl. Raya Mojoagung - Mojowarno, Jombang	-7.57000	112.33835	6	f
+Warung Soto Pencil	Wonogiri	-7.83564	110.91541	6	f
+Soto Kebakkramat	Jalan Raya Solo Sragen, Karanganyar	-7.53098	110.90015	6	f
+Depot Asih jaya Spesial Soto Lamongan	Sidoarjo	-7.43816	112.71852	6	f
+Soto Pak Markeso	Jl. Sumbing No.42, Malang Kota	-7.97643	112.62228	6	f
+Soto Girin	Jl. Sukowati, Sragen	-7.42599	111.02874	6	f
+Soto Ayam Kepanjen	Surabaya	-7.24096	112.73695	6	f
+Soto Ayam and Ayam Bakar Tamanan P. Juki	Jl. Semeru No.184, Kediri Kota	-7.82785	111.99164	6	f
+Soto Batok Jetak	Jalan Raya Solo-Sragen	-7.44270	110.97894	6	f
+Soto Kwali Pak Kopral	Jl.Gabugan-Gemolong KM, Sragen	-7.39840	110.89349	6	f
+Soto Ayam Pak Giso	Tulungagung	-8.06711	111.88738	6	f
+Soto Ayam Kampung Mbah Hadi	Jl. Sukowati No.326, Sragen	-7.42691	111.02529	6	f
+"Warung Bu Tjipto 2 "Spesial Ayam Pedas & Soto Ayam Bawang""	Jalan Dr. Sutomo 15, Probolinggo	-7.86934	113.24493	6	f
+Soto Ayam - G-Walk	Citralend, Surabaya	-7.28917	112.65524	6	f
+Warung Soto Ayam dan Daging	Porong, Jl. Raya Kesambi, Sidoarjo	-7.53049	112.67749	6	f
+Soto Giyo Girin Margo Asri Sragen	Jalan Ring Road plumbungan Sragen	-7.44329	111.03684	6	f
+Soto Madura H. Khaliq	Jalan Kertonegoro, Jenggawah	-8.29001	113.63193	6	f
+Soto Ayam Sidoyoso	Jalan Sidoyoso 1, Surabaya	-7.23900	112.75941	6	f
+Soto Esuk 3000	Jl.Rahayu No 001 Gondang Baru Gondang Sragen	-7.40657	111.11128	6	f
+Soto Ayam Cak Pir Kalpataru	Kalpataru, Malang	-7.94866	112.62306	6	f
+Soto Daging M. Said	Jl. Letjend S. Parman No.30, Malang Kota	-7.95348	112.63891	6	f
+KIOS ARI sotong petshop	Jalan Gresik Gadukan 117, Surabaya	-7.23273	112.71989	6	
+Soto daging gubeng pojok	Jl kusuma bangsa, Surabaya	-7.32028	112.78545	6	f
+Soto Ayam Jombang	Jalan Darmokali 50, Surabaya	-7.29489	112.74091	6	f
+Soto pucuk Mbah Amrin/Arifin	Jl. Raya Ps. Miru, RT.1/RW.3, Lamongan	-7.09700	112.26630	6	f
+Soto Lamongan pak Doel	Jalan pahlawan 50, Madiun	-7.62250	111.52032	6	f
+warung soto kikil kaldu kokot ibu adnan	Jl. DR. Wahidin No.5, Sumenep	-7.01012	113.86195	6	f
+Soto Ayam Pak Umar	No Jl. Dharmawangsa No.81A, RT.002/RW.04, Surabaya	-7.27735	112.75603	6	f
+Warung Soto Gayam	Perum Kopri Gayam, Sukoharjo	-7.69347	110.85019	6	f
+Soto Ayam Podo Trisno	Jalan Urip Sumoharjo, Pasuruan	-7.65355	112.69540	6	f
+Soto Bathok Siman	Jl. D.I Panjaitan No.138, Ponorogo	-7.87730	111.48946	6	f
+Warung Soto Ningrum	Jl. Sritanjung No.17, Banyuwangi	-8.20944	114.37453	6	f
+Soto Daging Lamongan Cak Ipul	Jl. R.A Basuni No.22, Mojokerto Kabupaten	-7.49973	112.42304	6	f
+Soto Madura Bengawan	Jalan Juwono 29, Surabaya	-7.29078	112.74194	6	f
+soto Kwali KERJO	Karanganyar	-7.53637	111.06123	5	f
+Soto Kabupaten	Jalan rajasa A3 - A7, Malang Kota	-8.02646	112.64249	5	f
+Soto Ayam Kampung Pak No	Jl. Tubanan Indah I indah 1 No.1, Surabaya	-7.27431	112.68406	5	f
+Soto ayam Lamongan cak Doel	Jl. Mauni, Kediri	-7.83040	112.04006	5	f
+Warung Soto Sarindi	Karanganyar	-7.56833	111.02598	5	f
+Soto Babat Iso Purel	Jl. Kolonel Marhadi No.12, Madiun	-7.62980	111.51556	5	f
+Soto Daging dan Buntut Madura	Jl. Tenggumung Wetan, Surabaya	-7.22481	112.75745	5	f
+Soto Cak Sidik	Jl. Tambaksari No.6B, Surabaya	-7.25439	112.75474	5	f
+Soto Ayam cak HAN	Jalan Tubanan Lama 1, Surabaya	-7.27421	112.68406	5	f
+Soto Ayam Ambengan Pak Sadi Asli	Jl. Pahlawan No.5, Sidoarjo	-7.44950	112.70731	5	f
+Soto Tulang Iga Indrapura	Sebelah Sekolah Ta'miriyah, Jl. Indrapura No.04, Surabaya	-7.24271	112.73450	5	f
+Warung Soto Obor Bu Amat	Jalan Kolonel Maryadi 60, Madiun	-7.62015	111.47452	5	f
+Soto Ayam Lombok	Jalan Raya Karanglo, Pasuruan	-7.78808	112.73993	5	f
+Soto Toronan	Jl. Niaga, Pamekasan	-7.16336	113.48571	5	f
+Soto Kudus Bu Jatmi	Jl. Jend. Sudirman No.Km. 2, Kudus	-6.80392	110.86532	5	f
+Soto Ayam Kampung Bu Lina	Krajan, Branggahan no 53, Kediri	-7.91279	111.98241	5	f
+Warung Soto Ayam Kampung Yummi	Jalan Raya Gadungan, Kediri	-7.78312	112.20766	5	f
+Soto Ayam Madura Patrang cab. Rambipuji	jln.slamet riadi-patrang, Jember	-8.13748	113.73518	5	f
+Soto Ayam Pak Qom (Bok Ijo-Terminal)	Kediri	-7.82163	111.98636	5	f
+Soto Ayam LA Ngoro	Jl. Supriadi No.52, Jombang	-7.69003	112.27228	5	f
+Soto Pak Sadi	Galaxy Mall Lantai 3 Foodcourt, Jl. Dharmahusada Indah Timur, Surabaya	-7.27536	112.78235	5	f
+Soto Babat Manteb	Jl. Raya Mojopurno No.22, Madiun	-7.65148	111.55102	5	f
+Soto Ayam Proliman	Jl. Diponegoro No.6b, Madiun Kota	-7.62401	111.53350	5	f
+Soto Ayam Jlumpang Pak Kartono	Jalan Raya Berbek, Nganjuk	-7.61341	111.87661	5	f
+Soto Ayam Kampung Pak Yunus	Jl. Semeru No.181, Lumajang	-8.13046	113.20539	5	f
+Soto Ayam Lamongan Bu Manan	Jl. Ahmad Yani, Batu	-7.87294	112.52293	5	f
+Soto Madura Tretan	Jl. Raya Mulyosari No.87, Surabaya	-7.26357	112.79575	5	f
+Soto Ayam Bu Guplik	Unnamed Road, Magetan	-7.75026	111.33095	5	f
+Soto Ayam Lamongan Tenggilis Kauman	Jl. Tenggilis Kauman No.27, Surabaya	-7.31817	112.75857	5	f
+Soto Ayam Kampung Pak Joyo	Jl. Kartini No.444, Sumenep	-7.00342	113.86365	5	f
+RM Pondok Rujak Soto Banyuwangi	Surabaya	-7.30178	112.73887	5	f
+Soto Areng, Sweger Asli Boyolali	Jalan Pahlawan 50, Madiun	-7.62912	111.51949	5	f
+Soto Areng, Sweger Asli Boyolali	Jalan Pahlawan 50, Madiun	-7.62594	111.52377	5	f
+Soto Ayam Ponadi	Jalan Dr. Sutomo No.66 RT.2/RW.3, Pacitan	-8.19355	111.10714	5	f
+Andini Soto 5000	Pacitan	-8.20962	111.08759	5	f
+Soto Ayam Darsono	Jl. Darsono, Batu	-7.87313	112.51821	5	f
+Soto Ayam Lombok	Jalan Raya Mondoroko 2, Malang Kabupaten	-7.90775	112.65911	5	f
+Asli Soto Sulung Cak Suit	Jalan Sulung Sekolahan 1, Surabaya	-7.24687	112.74070	5	f
+Depot Soto Banjar	Surabaya	-7.25307	112.73853	5	f
+Warung Soto Mbak Dar	Grobogan	-7.03133	110.96124	5	f
+Soto Gerbong	Jl. Letnan Jend. Donald Isac Panjaitan No.90b, RW.06, Bondowoso	-7.92377	113.82334	5	f
+Soto Ayam Kampung Bu Win	Jl. Raya Rungkut Kidul No.64, Surabaya	-7.33121	112.76872	5	f
+Soto Ayam Kampung Babon	Jl. Sido Rame No.1, Madiun	-7.60890	111.55369	5	f
+Soto Dok Lamongan	Jalan Terusan Kawi 2, Malang	-7.97472	112.61729	5	f
+Soto Ayam Pak Munir	Jl. Raya Ngadiluwih No.74, Kediri Kabupaten	-7.89407	111.99287	5	f
+Soto Ayam Lamongan Pak Jack	Jl. Sukosemolo No.156, Surabaya	-7.30088	112.77902	5	f
+Soto Ayam Kampung Pak Kar	Jl. Tentara Pelajar, Sragen	-7.42838	111.02295	5	f
+Soto Ayam Kampung Mbah San	Sumberwono-bangsal, Mojokerto Kabupaten	-7.51064	112.47593	5	f
+Soto Ayam Mbak Mar samping Gedung Juang	Jalan Doktor Sutomo, Nganjuk	-7.60313	111.89635	5	f
+Soto Langit	Randusari RT02/07,Doho,Girimarto, Wonogiri	-7.79190	111.07887	5	f
+Soto Madura Cak Roni	Depan stadion Gelora Delta, Sidoarjo	-7.44711	112.70495	5	f
+Soto Ayam Pak Gilang	Jl. Bratang Gede No.141, Surabaya	-7.29841	112.75502	5	f
+Soto Pak Yono Sleko	pujasera pasar sleko, Jl. Musi, Madiun	-7.63971	111.51805	5	f
+Soto Ayam Pak Bambang	pertigaan makam Jl. Kenjeran, Surabaya	-7.24270	112.75897	5	f
+Soto Ayam Cak Sam Suroboyo	Jalan Raya Pabean 6, Sidoarjo	-7.36761	112.76335	5	f
+Soto Ayam Kampung DPR	Jl. Raya Bunut Wetan No.749, Malang Kabupaten	-7.95431	112.70428	5	f
+Soto Ayam Barokah	Jl. Raya Boyolangu No.17, Tulungagung	-8.11388	111.89507	5	f
+Soto Padang Campur	Malang Kota	-7.94162	112.62295	5	f
+Soto Ayam Pak Tris	Jl. Semeru No.17, Ponorogo	-7.85843	111.47390	5	f
+Warung Soto Spesial Ayam Kampung	Jl. Raya Sarangan No.73, Magetan	-7.68335	111.24744	5	f
+Soto Ayam Kuno Pak Poer	Jalan Kedungdoro 100b, Surabaya	-7.26702	112.72957	5	f
+Soto Ayam Lamongan Pak Hadi	Jl. Patimura Stand No. 02, Pasuruan	-7.65027	112.69830	5	f
+Soto Ayam Lamongan	Jalan Raya Semampir 36, Surabaya	-7.30809	112.77853	5	f
+Soto Kopyok Pak Ngadi	Jalan Diponegoro Desa Kauman, Kecamatan Juwana, Pati	-6.71784	111.14617	5	f
+Soto jl.semeru	Jalan semeru, Madiun	-7.62856	111.51832	5	f
+Soto Ayam Doplangan	Tulungagung	-8.10491	112.02280	5	f
+Warung Soto Daging Kebonagung	Jalan Raya Kebon Sari, Malang	-8.02328	112.61774	5	f
+Soto Kemiri Pak Cecep	Pojokan Alun2, Pati	-6.75353	111.04063	5	f
+Soto Ayam Khas Lamongan Bu Etik	Jl. Mayjen Sukowati No.88, Magetan	-7.63355	111.32956	5	f
+Soto Cimplis	Jl. Ahmad Yani cantel wetan No.92, RW.15, Sragen	-7.41969	111.01876	5	f
+Soto Daging Sapi Kondang Rasa Mbah Man 354	Jl. Maospati - Solo, Sragen	-7.43238	110.99879	5	f
+Soto Daging Lamongan Pak Di	Jl. Taman Siswa No.63, Mojokerto	-7.46521	112.43898	5	f
+Soto Kuali Yu Sugi	Jalan Barata Jaya XVII 11, Surabaya	-7.30447	112.75693	5	f
+Soto Ayam Lamongan Bu Chamim	Jl. Raya Dukuh Kupang No.94, Surabaya	-7.28491	112.71545	5	f
+Soto Kambing	Malang Kabupaten	-7.91855	112.59023	5	f
+Soto Sekar Sawahan	Mojokerto Kabupaten	-7.49892	112.49833	5	f
+Soto Daging Pak Imam	Pertigaan Tepus, Kediri Kabupaten	-7.80629	112.03379	5	f
+Soto Ayam Kampung Pak Mamat	Jl. Sultan Agung II, Jember	-8.17040	113.69797	5	f
+Soto Mariyam	Jl. Zaenal Zakse No.14, Malang Kota	-7.98733	112.63634	5	f
+Soto Ayam CJDW Cak Nawir	Jl. Ciliwung, Surabaya	-7.29192	112.73827	5	f
+Soto Ayam Pak Jan	Jalan Raya Mantup, Lamongan	-7.17928	112.39473	5	f
+Soto Djoni	Gubeng kertajaya, Surabaya	-7.25694	112.76910	5	f
+Soto Sarinah	Lapangan Papahan, Karanganyar	-7.59434	110.93134	5	f
+Soto dan Mie Ayam Numani	Jl. Maospati - Solo, Karanganyar	-7.55858	110.88289	5	f
+Soto Daging Bell Dokkk	mojoagung, Jombang	-7.57017	112.34998	5	f
+Soto Ayam Cak Cholis	Jl. Wonorejo Permai I, Surabaya	-7.31270	112.78949	5	f
+Soto Daging Madura cak roset	Jl. Raya By pass Juanda No.4-23, Sidoarjo	-7.38148	112.76111	5	f
+Depot Soto Madura H. Dja'far	Jl. Rajawali, Sampang	-7.19737	113.24365	5	f
+Soto Louman	Jl. Raya Cinandang, RT.02/RW.05, Mojokerto Kabupaten	-7.33071	112.40499	5	f
+Soto Dhok Pak Di	Jl. Galang, Lamongan	-7.09716	112.26993	5	f
+Soto Patung Sapu	Jl. Manyar II, Wonogiri	-7.81463	110.92224	5	f
+Soto madura super	Jl. Raya kedung baruk , jl. Rungkut asri RL, Surabaya	-7.31085	112.77585	5	f
+Soto Daging Pak Haji Maksum	Jl. Ahmad Yani, Kediri Kota	-7.81486	112.03059	5	f
+Soto Lamongan Pakde Mansur	Jalan Mleto 35, Surabaya	-7.28210	112.77439	5	f
+Soto Ayam Kampung W.A. Rochmat	Jl. Tidar No.90, Jember	-8.17274	113.73001	5	f
+Soto Ayam Ambengan Pak Sadi Asli	Ruko Lotus Regency, Jl. Ketintang Baru Sel. I No.62 Blk D-19, Surabaya	-7.32481	112.72567	5	f
+Soto Bening Poktjan	Pondok Tjandra Indah, Jl. Taman Asri.Promenade 16, Sidoarjo	-7.34359	112.77402	5	f
+Soto Pak Rabil	Jl. Ketanen Penarukan No.65, Malang Kabupaten	-8.13604	112.57828	5	f
+Soto Madura Asli	Jalan Ijen, Surabaya	-7.25622	112.72720	5	f
+Rujak Soto Opak Mbok Marwiyah	Jalan Opak No. 01 RT : 004 / RW : 001, Banyuwangi	-8.20608	114.37135	5	f
+Cak Riban Soto Ayam	Jl. Genteng Besar No.21, Surabaya	-7.25912	112.74172	5	f
+Soto Ayam Kampung Barsholana Lamongan	Jl. Panglima Sudirman No.4, Malang Kabupaten	-8.11760	112.57489	5	f
+Soto Ayam THUK DUNK 2	Ponorogo	-7.98916	111.48911	5	f
+Soto Ayam Lamongan Pak Salam	Jl. Duyung No.56, Pasuruan	-7.60248	112.79578	5	f
+Soto Ayam Lamongan	Jl. Veteran, Blitar	-8.09968	112.16869	5	f
+Soto & Rawon Mbak Sut	Madiun	-7.63511	111.52612	5	f
+Soto Ayam Lamongan Pak Salam	Jl. Pucang Anom Tim. No.1A, Surabaya	-7.28125	112.75595	5	f
+Soto Daging Mbah Jilah	Jalan Cokroaminoto, Mojokerto	-7.46819	112.43484	5	f
+Soto Madura	Jalan Embong Malang 8, Surabaya	-7.28419	112.69076	5	f
+Soto Kemiri Bang Jody	Jl. Pemuda No.323, Pati	-6.75367	111.04865	5	f
+Soto kare mbak lusy	Depan bank Daerah, Karanganyar	-7.59505	110.94397	5	f
+Soto Ayam Shalawat	Jl. Pandegiling No.360, Surabaya	-7.27410	112.72739	5	f
+Soto Ayam Kampung Pak Leo "Niki Echo"	Jl. raya madigondo, Madiun	-7.62838	111.52483	5	f
+Waroeng Soto Mba Ruana	Karang Lor	-6.91113	112.16901	5	f
+Soto Daging Cak Mat	Jl. Raya Menganti Wiyung No.11, Surabaya	-7.31344	112.69160	5	f
+Soto Ayam Lamongan Cak Nardi	Blora	-7.15303	111.58286	5	f
+Soto Madura Pak Mad Lomaer	Jl. Pegirian No.262 a, Surabaya	-7.22703	112.74625	5	f
+Soto Ayam Cita Rasa	Jl. Banyu Urip No.300, Surabaya	-7.26920	112.71665	5	f
+Soto Gondrong Pandurata	Trawas, Pasuruan	-7.67051	112.63557	5	f
+Soto Daging Suroboyo Cak Sugeng R	Jl. Gajah Mada No.37, Jember	-8.17234	113.69346	5	f
+Dapur Soto Kemiri	Gg. 12, Pati	-6.74332	111.05278	5	f
+Soto Ayam Lamongan Asli	Mojokerto Kabupaten	-7.51293	112.55927	5	f
+Soto Daging Pak Mat (Kuburan Ngadisimo)	Jl. Selowarih No.15, Kediri	-7.81174	112.02382	5	f
+Soto Ayam P Anas	Jl. Lawu, Ponorogo	-7.85913	111.47266	5	f
+Warung Soto Sewu	Tasikmadu, Karanganyar	-7.57621	110.93446	5	f
+Warung SOTO CAK MINU sedep anget	Jalan Raya Singosari 21, Malang Kabupaten	-7.87450	112.67792	5	f
+Soto Ayam Lamongan Pak Usman	Jl. Kolonel Sugiono No.115, Sidoarjo	-7.35030	112.76138	5	f
+Soto Bekicot, Sate & Krengsengan 02	Kediri	-7.83150	112.03120	5	f
+Soto giyo girin	Jl. Ps. Bunder, Sragen	-7.42911	111.02040	5	f
+Soto Ayam Kemiri, Pati	Jl Kembang Yoso, Pati	-6.74930	111.05010	5	f
+Warung Soto Ayam Bang Joe	Jl. Raya Tawangargo No.188, Malang Kabupaten	-7.87061	112.56973	5	f
+Soto Daging Madura Pak Heri	Jl. Raya Mulyosari, Surabaya	-7.26202	112.79563	5	f
+Soto Betawi Djayakarta	Jl. Brigjend Slamet Riadi No.80, Malang Kota	-7.96836	112.62905	5	f
+Soto Daging Dalam Pasar Dungus	Jalan Raya Dungus, Madiun	-7.68513	111.60651	5	f
+Warung Soto	Jalan Gatot Subroto, Malang Kabupaten	-8.17655	112.68500	5	f
+Soto Cemoro 1	Dandangan, Kediri	-7.80265	112.02191	5	f
+Soto Bu Gentong Sragen	Jl. Raya Pilangsari, Sragen	-7.40260	111.05952	5	f
+Soto Ayam CJDW	Jl. Raya Darmo Baru Barat No.45, Surabaya	-7.28058	112.69758	5	f
+Soto Banjar Samarinda	Jl. Pisang Kipas No.31, RT.9/RW.4, Malang	-7.94255	112.61658	5	f
+Warung soto irung petruk	jl raya sidoharjo wonogiri	-7.81667	110.91701	5	f
+Soto Imam Bonjol	Surabaya	-7.28032	112.77317	5	f
+Warung Soto Ayam Oro-oro Dowo	Jl. Brigjend Slamet Riadi, Malang Kota	-7.96397	112.62731	5	f
+Soto Ayam Kenari	Ps. Benowo, Jalan Raya, Surabaya	-7.23487	112.61101	5	f
+Soto Beef Soup “Kondang Enak” Pak Mulyono	Jl. Raya Sragen - Solo	-7.47101	110.92909	5	f
+Soto Daging Jagalan	Surabaya	-7.24785	112.74293	5	f
+Soto Ayam H Syukri	Jalan Kalimantan 16, Jember	-8.31844	113.48112	5	f
+Soto Ayam Legowo	Jl. Raya Taman No.11, Sidoarjo	-7.35462	112.69614	5	f
+Soto Ayam Kampung Cak Sol	Jl. Zaenal Zakse I No.27, Malang Kota	-7.98909	112.63629	5	f
+Soto Keppo Depot SMU	Jl. Raya Sumenep, Pamekasan	-7.13488	113.56534	5	f
+Warung Soto Ayam Kampung H. Karim	AH2, Situbondo	-7.70834	113.97198	5	f
+Soto Pak H. Karim Gresik	Alon-Alon Gresik	-7.14602	112.61221	5	f
+Depot Soto Banjar	Jalan Kalijudan 25, Surabaya	-7.25467	112.78123	5	f
+Soto Daging H. Abidin	Jl. Raya Dukuh Kupang Barat Stand Kembang Kembang No.25, Surabaya	-7.28074	112.70892	5	f
+Soto Ayam Pak Panut 2	Jl. Arif Rahman Hakim No.127, Ponorogo	-7.84773	111.47533	5	f
+Soto Dok	Banyuwangi	-8.20964	114.37473	5	f
+Soto Daging Madura H. Nur	Jl. Grudo VII No.5B, Surabaya	-7.27766	112.73567	5	f
+Soto seger Boyolali & bakmi Jawa blangkon	Malang	-7.95791	112.60905	5	f
+Soto Ayam Lamongan Cak Katam	Jl. Taman Pinang Indah No.12 Blk A4, Sidoarjo	-7.45091	112.70458	5	f
+Soto Ayam Kampung Pak Leo "Niki Echo"	Jl. raya madigondo, Madiun	-7.66206	111.50381	5	f
+Soto Ayam Acong (Biting,Suko)	Biting, Jalan Raya, RT.10/RW.03, Sidoarjo	-7.44620	112.67854	5	f
+Soto Ayam and Pecel Kediri	Jalan Bendungan SiGura-Gura 30, Malang	-7.95776	112.60854	5	f
+Warung Soto Kanal	Magetan	-7.67390	111.48999	5	f
+Soto Ayam Pak Tarom	Jl. Merapi, RT.03/RW.01, Magetan	-7.65990	111.32658	5	f
+Soto ayam lamongan cak Kun	Mojokerto Kabupaten	-7.61705	112.49266	5	
+Soto Legendaris... pak Hasyim	Jl. Raya Rogojampi No.56, Banyuwangi	-8.30675	114.29431	5	f
+Rumah makan Soto bogor & masakan khas manado	Jl. Bhakti Husada I No.12, Surabaya	-7.26620	112.76418	5	f
+Soto Ayam Lamongan Cak San Jaya	Surabaya	-7.26378	112.74076	5	f
+Soto Ayam Pak Di	Jl. Jagalan No.118, Surabaya	-7.24806	112.74361	5	f
+Soto Haji Siti	Jl. Mastrip Sumbersari, Jember	-8.15986	113.71913	5	f
+Soto Ayam Cak Wid	Dharma husada indah selatan, Surabaya	-7.27760	112.78079	5	f
+Soto Daging Dhok Jamsari Recopentung	Jl. Joyoboyo No.85, Kediri Kota	-7.82201	112.01866	5	f
+Soto Ayam Lamongan	Perumahan, Jl. Karah Indah I Jl. Karah Indah VI, Surabaya	-7.31212	112.71999	5	f
+Soto Ayam Madura	Jl. Urip Sumoharjo No.490, Pasuruan	-7.65418	112.69528	5	f
+Kapulogo - Soto Ayam Kampung	Jl. Raya Sukomanunggal Jaya No.BB-37, Surabaya	-7.26895	112.69526	5	f
+Soto Ayam Kampung Pak Timan	Probolinggo	-7.76140	113.41397	5	f
+Soto Brobos Miraos	Kios Pasar Sleko Jl. Kapuas No.07, Madiun	-7.64033	111.51846	5	f
+Soto Gurit	Irian 34, Blitar	-8.10098	112.17059	5	f
+Soto Seger dan Ayam Kremes Pak Kimpul	Sragen	-7.43055	111.02885	5	f
+Soto Ayam Lamongan Cak Pendik	Sidoarjo	-7.36741	112.72951	5	f
+Soto Pojok	Gunung Kawi, Malang Kabupaten	-8.02568	112.49357	5	f
+Soto lombok	Sawahan, Malang	-8.03357	112.64137	5	f
+Warung Baarikle Soto Sulung	Jl. Ahmad Yani No.67, Blitar	-8.09970	112.17509	5	f
+Soto Dok	Jalan Raden Wijaya, Mojokerto	-7.48180	112.43711	5	f
+Soto Ayam Mala	No Jl. Genteng Besar No.54, Surabaya	-7.25887	112.74136	5	f
+Soto Ayam Kampung Cak Irwan	Jl. Kalasan No.30, Surabaya	-7.25814	112.75773	5	f
+Soto Obor Barokah	Jl. Marsma TNI Anumerta R. Iswahjudi No.241, Madiun	-7.61784	111.46697	5	f
+Soto Ayam Lamongan Cak Kan	Jalan Raya Prapen 11, Surabaya	-7.30770	112.76105	5	f
+Soto Ayam Khas Lamongan Cak Wijianto	Terminal Jl. Ahmad Yani No.26, Pasuruan	-7.65325	112.68828	5	f
+Soto Khas Lamongan Mas Fairuz	Jl. Tebon - Karangmojo No.41-42, Magetan	-7.56099	111.45440	5	f
+Soto Betawi Bang Ilham	Jl. Kombes Pol. Moh. Duryat No.39, Sidoarjo	-7.45150	112.72060	5	f
+Soto Kwali	Jl. Brawijaya No.47, Kediri Kabupaten	-7.75778	112.18427	5	f
+Soto Daging Cak Nur	Jl. Mojopahit No.115, Sidoarjo	-7.46444	112.71710	5	f
+Soto Ayam Abah Sulaiman	Jl. Gajah Mada, Surabaya	-7.30142	112.72188	5	f
+Soto Ayam Raja Rasa	Jalan Raya Tanjungsari.5 ,Pertigaan Darmo, Jl. Raya Satelit , Surabaya	-7.26253	112.69469	5	f
+Warung Soto Qu	Jalan Raya Solo-Tawangmangu, Karanganyar	-7.57554	110.88903	5	f
+Soto Sapi Kali Kotak	Sragen	-7.41393	111.02686	5	f
+Soto Pojok Dhoho	Jl.Dhoho, Kediri	-7.79723	112.01009	5	f
+Soto Ayam Pak Aceng	Jl. Raya Tulangan No.30, Sidoarjo	-7.47747	112.64838	5	f
+Soto GODRES cindelaras karanganyar	Karanganyar	-7.59237	110.93710	5	f
+Soto Ayam Pak Di	Mojokerto Kabupaten	-7.50408	112.42671	5	f
+Soto Madura 'TIDAR Pojok'	Jalan Tidar 116, Surabaya	-7.25692	112.71437	5	f
+Soto Ayam Lamongan Cak Kumis	Jl. Raya Dandong No.26, Blitar Kabupaten	-8.06389	112.07172	5	f
+warung budhe soto Blitar	raya Maospati GORANGGARENG, Magetan	-7.60043	111.44079	5	f
+Soto Ayam Lamongan Cak Fadil	RT.RW 06, Sidoarjo	-7.45879	112.70365	5	f
+SOTO AYAM LAMONGAN Pak Di	Jl. Karang Empat Besar No.102, Surabaya	-7.25158	112.77248	5	f
+Soto Ayam Kampung Pak To	Jl. Jend. A. Yani, Karanganyar	-7.58139	110.92896	5	f
+Soto Daging Sapi Hidayah Pak Parno	Sragen	-7.40425	111.11687	5	f
+Soto Daging Pak Udin	Jalan Raya Pace, Nganjuk	-7.69930	111.91609	5	f
+Soto Madura Dalima	Jl. Raya Tenggilis No.77, Surabaya	-7.32020	112.75426	5	f
+Soto Borang	Dekat Alon, Ponorogo	-7.86065	111.46204	5	f
+Soto Lamongan Cak Nur Gading Ponorogo	Jalan Raya Ponorogo-Trenggalek 21	-7.96020	111.50857	5	f
+Soto Ayam Lamongan Mitra	Jl. Brigjend Slamet Riadi No.43, Malang Kota	-7.97194	112.62856	5	f
+"Soto ayam lamongan "Abah Ngali""	Jalan Jaksa Agung Suprapto 72, Malang Kota	-7.96486	112.63495	5	f
+Warung Soto Ayam Lamongan	Jalan Raya Kedung Asem, Lamongan	-7.12366	112.47044	5	f
+Soto Daging Lamongan Cak Rony	Jl. Wijaya Kusuma No.55, Mojokerto Kabupaten	-7.49119	112.43154	5	f
+Soto Ayam Kampung Bululawang	Jalan Raya Sudimoro 7, Malang	-8.12659	112.67577	5	f
+Soto Ayam Lombok Kepanjen	RT.02/RW.02, Malang Kabupaten	-8.12057	112.59262	5	f
+Kedai Rujak Soto Bu Pinisri	Banyuwangi	-8.23390	114.16734	5	c
+Soto Ayam Pak Breng Undaan Wetan	Jl. Undaan Wetan No.1, Surabaya	-7.25510	112.74416	5	f
+Soto Banjar	Jl. Demak Selatan V No.39a, RT.006/RW.09, Surabaya	-7.25136	112.71943	5	f
+Soto Ayam Cak Antok Asli Lamongan	Jl. Manukan Tama No.354, Surabaya	-7.26472	112.66675	5	f
+Soto Ayam Rukun	Jl. Ketintang Baru III No.75, Surabaya	-7.31746	112.73016	5	f
+Soto Ayam Suroboyo Cak Hadi	Jl. Kapas Krampung No.74, Surabaya	-7.24901	112.75843	5	f
+Soto Ayam Lamongan Airlines Mbak Naning	Jl. Taman Simpang No.2, Surabaya	-7.26442	112.74676	5	f
+Soto Seger Mbok Inem	Jalan Hayam Wuruk, Kwarungan, Kalongan, Grobogan	-7.09698	110.91788	5	f
+Soto Ayam Lamongan	Jl. Balongsari Tama Selatan No.1 Blk 9A, Surabaya	-7.26408	112.67747	5	f
+Soto Ayam Ambengan Pak Sadi	Mall Jmp II Lt.3, Food court, Jl. Taman Jayengrono, Surabaya	-7.23332	112.73829	5	f
+Depot Soto Kabupaten	Jl. Zainul Arifin, Malang Kota	-7.98503	112.63370	5	f
+Soto Daging Al Amin Jombang	Jl. Jati Raya No.33, Sidoarjo	-7.44552	112.69353	5	f
+Soto Ayam Pak Mian Kebomas	Jl. Sunan Giri No.3, Gresik	-7.16611	112.63934	5	f
+Soto Banjar K'Ganangan	Jl. Griya Kebraon Selatan VI No.9A Blok H, Surabaya	-7.33082	112.69892	5	f
+Soto Ayam Kampung Pak Slamet	Jl. Cemara No.53, Pasuruan	-7.64598	112.91643	5	f
+Soto Ayam Lamongan Cak Kentung	Pacitan	-8.21469	111.09497	5	f
+Soto Ayam Lamongan Mbak Tika	jlr raya, Gresik	-7.04579	112.55611	5	f
+Soto Ayam	Jl. Pahlawan No.97, Sidoarjo	-7.45009	112.71150	5	f
+Soto Daging Sapi Soto Babat Bu´e Dewa	Ngawi	-7.48963	111.54926	5	f
+Soto Madura	Jalan Darmo Indah Timur, Blok SS 5, Surabaya	-7.26421	112.68546	5	f
+Soto Daging Surabaya	Jl. Babatan Pantai No.4, Surabaya	-7.25264	112.79243	5	f
+Warung Sate Kambing Muda Dan Soto Istiqomah	Warung Sate Kambing Muda Dan Soto Istiqomah, Ringinanom, Kar, Sragen	-7.52468	111.01812	5	f
+Soto Ayam Lamongan Cak Soli	Jl. Ngagel No.107, Surabaya	-7.29725	112.74200	5	f
+Soto Kwali Mas Mamo	Jl. Lawu, Karanganyar	-7.59200	110.93501	5	f
+Warung Soto YKS	Sumenep	-7.00076	113.87709	5	f
+Soto Ayam Banyuwangi	Jalan Raya, Sidoarjo	-7.46751	112.70277	5	f
+Soto Ayam Lamongan Lestari	Jl. Simpang Darmo Permai Utara No.16, Surabaya	-7.27643	112.68387	5	f
+Cak Doel Soto Ayam Kampung Khas Lamongan	Jl. Supriadi, RT.01/RW.02, Probolinggo	-7.75881	113.19579	5	f
+Soto Ayam Kampung Pak Wachid	National Rte 3 No.27-31, Blitar	-8.09297	112.17863	5	f
+Soto Gobyos	Ngledok Jl. Slamet Riyadi No.156, Sragen	-7.42234	111.02636	5	f
+Soto Babat Trowongan	Madiun	-7.70879	111.53600	5	f
+Soto Kwali Warung	Ponorogo	-7.97975	111.45821	5	f
+Soto Ayam Lamongan Tanjung	Jl. I.R. Rais No.559, Malang Kota	-7.98343	112.61538	5	f
+Soto Madura Aba Amin	Jl. Ngagel No.71, Surabaya	-7.28021	112.74634	5	f
+Soto Ayam Kampung Pak Kowir	Jl. Muh. Yamin, Cerbonan, RT.03/RW.1, Karanganyar	-7.59490	110.94956	5	f
+Soto Ayam Cak Tik Pusat	Blok MD No, Jl. Palem Timur No.120, Sidoarjo	-7.34012	112.77232	5	f
+Soto Daging Madura	Jl. Golf 1 Surabaya No.152	-7.30589	112.71242	5	f
+Warung Soto Ayam dan Ayam Penyet Budi Luhur	Pacitan	-8.18575	111.11560	5	f
+Soto Kwali Mas Agung	Ring Rd, Karanganyar	-7.60749	110.94067	5	f
+Soto Daging Depan POM Bagusan	Jl. Raya Bagusan Rt. 1 Rw. 3, Mojokerto Kabupaten	-7.45637	112.42545	5	f
+Kedai Soto Maryam	Jember	-8.18644	113.72990	5	f
+Soto Betawi 99	Jl. Raya Ponti, Sidoarjo	-7.44686	112.70744	5	f
+Depot Rizky Soto Ayam Nasi Goreng	Jl. Mandala V, Sidoarjo	-7.38055	112.74398	5	f
+Soto Daging Cak Wid	Jl. Raya Kedok, Malang Kabupaten	-8.14809	112.69405	5	f
+Soto Madura Wawan	Jalan HR Muhammad 123, Surabaya	-7.28393	112.69381	5	f
+Soto Rempah	Jl. Sigura - Gura No.15, Malang Kota	-7.95714	112.60596	5	f
+Soto Daging Sapi Madura Cak Suhdi	Jl. Raya Kendung, Surabaya	-7.25102	112.63511	5	f
+Soto Ayam Lamongan Pak Die	Jl. Sawo No.4, Sidoarjo	-7.39428	112.67354	5	f
+Soto Ayam Abas	Jalan Jetis Kulon I, Surabaya	-7.30800	112.72959	5	f

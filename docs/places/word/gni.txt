@@ -1,0 +1,9 @@
+MIE GNI Jember	Jl. Manyar Kertoarjo V No.73, Surabaya	-7.27930	112.76575	9	f
+Mie GNI Jember	Jl. WR Supratman No.4, Jember	-8.17582	113.70200	9	f
+Pangsit Mei GNI	G-Walk, Jl. Niaga Gapura No.14, Surabaya	-7.28962	112.65526	8	f
+GNI Kediri	Jalan Mayjen Sungkono 27, Kediri	-7.81249	112.01170	8	
+Depot Mie GNI Jember	Raya Panjang Jiwo Permai Kav AE, Surabaya	-7.31314	112.76627	7	f
+Gedung GNI Surabaya	Surabaya	-7.25077	112.73549	7	
+Gedung Gni Sumenep	Dr. Soetomo, Sumenep	-7.00818	113.86108	6	
+Mie GNI	Ruko, Taman Gapura Bar. Road J No.10 G Walk, Surabaya	-7.28962	112.65524	6	f
+Depot Mie GNI	Jalan Manyar Kertoarjo 48, Surabaya	-7.27927	112.76564	6	f

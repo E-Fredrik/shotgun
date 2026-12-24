@@ -1,0 +1,54 @@
+Hotel Ammi Cepu	Jl. Giyanti No.14, Blora	-7.13188	111.60423	9	
+Angkasa Cell	Jl. Sorogo, Blora	-7.13981	111.60117	9	
+Rumah Snack DONNA	Jl. Giyanti No.7, Blora	-7.12770	111.60397	9	f
+PT Atanas Prima Inspection	Jalan Giyanti no.1, Cepu, RT.01/RW.05, Blora	-7.13421	111.60390	9	
+Kedai Messcafe	Mamamia's Pizza, Jalan Pemuda 11, Blora	-7.13261	111.60478	9	c
+Coffee Rimba 39	Jl. Sono No.: 39, Blora	-7.13947	111.60580	9	c
+Heritage Trainz Loco Tour	Jl. Sorogo, Blora	-7.13822	111.60555	9	
+Puskesmas Ngroto	Jalan Giyanti 25, Blora	-7.12435	111.60806	9	h
+Kedai Pak Tile	Ngelo, RT.01/RW.05, Blora	-7.13815	111.60786	9	c
+Toko Sembako Jumakir	Jl. Giyanti No.26, Blora	-7.13884	111.60149	8	f
+Subur Fitness Center	Dusun Ngareng Desa Ngelo Perhutani Nomer 69, Blora	-7.13911	111.60487	8	
+EEC CEPU 2	Jalan Ronggolawe 4, Blora	-7.13262	111.60103	8	
+Bakso Bedjo	Jl. Kertapraja, RT.01/RW.02, Blora	-7.13015	111.60220	8	f
+Egg Roll Waluh Rendra Jaya	Jl. Giyanti, Blora	-7.13662	111.60296	8	f
+Awing salon	Jl. Giyanti No.03, RT.03/RW.1, Blora	-7.12836	111.60381	8	
+Mie Ayam Ngroto	Jl. Giyanti No.12, Blora	-7.12611	111.60483	8	f
+Pusat Pendidikan,pelatihan Minyak & Gas Bumi	Jl.Sorongo Kec.cepu, Blora	-7.13417	111.60388	8	
+SDN Ngelo 1	Ds. Ngelo RT 1/RW1, Kec. Cepu, Blora	-7.13787	111.60471	8	
+warkop mbak mur	Lorong 1, Blora	-7.13719	111.60268	8	c
+Pondok Pesantren Modern Fathul Majid	Bojonegoro	-7.13416	111.61206	7	
+Wisma Widya Patra III	Jalan Tarakan II, Mentul, Karangboyo, Cepu, Blora	-7.13716	111.60107	7	
+PT. Atanas prima indonesia	Blora	-7.13438	111.60391	7	
+Aeeko Kitchen	Jl. Giyanti, Blora	-7.12759	111.60403	7	f
+Isa Salon	Jalan Giyanti 02, Blora	-7.12803	111.60393	7	
+Ngelo Krajan, Cepu Oil City	Blora	-7.13692	111.60612	7	
+Kali Gagakan	Blora	-7.12774	111.60606	7	
+Dapor Sinok	Jalan Giyanti 22, Blora	-7.13092	111.60339	6	f
+Produksi Eggroll Waluh Ngudi Roso	Jl. Giyanti, Blora	-7.12774	111.60397	6	f
+Griya mustika sejahtera	Jl. Pepaya No.5 no.140, RT./RW/RW.05/06, Blora	-7.13305	111.60007	6	
+Ponpes Fathul Majid	Bojonegoro	-7.13413	111.61232	6	
+Pelabuhan Rasa Restaurant and Cafe	Blora	-7.13441	111.60413	6	c
+X-One Audio Cepu	Jalan Giyanti 1, Blora	-7.12803	111.60393	6	
+TK Tunas Rimba I Cepu	Ngareng No.23, Blora	-7.13938	111.60635	6	
+Lapangan Basket Bina Patra	Jl. Olah Raga No.1, Blora	-7.13827	111.60122	6	
+Laboratorium AKAMIGAS Cepu	Jl. Gajah Mada No. 38, Blora	-7.13486	111.60334	5	
+Rendrajaya	Jalan Giyanti 5, Blora	-7.13674	111.60297	5	f
+R Kitchen Resto and Catering	Gagakan No.03, Blora	-7.12513	111.60452	5	
+Puskesmas Kasiman	Bojonegoro	-7.13986	111.61234	5	h
+Rumah Makan Mak Wing Cepu	Jalan Gajah Mada 7, Blora	-7.13847	111.60187	5	f
+Josan Salon	Jl. Sorogo No.75, Blora	-7.13991	111.60169	5	
+Hantu rimba	Jalan Giyanti 33, Blora	-7.12421	111.61028	5	
+Dapur Berlian	Jl. Gianti Lrg. II No.74, Blora	-7.13722	111.60303	5	f
+MTS Al-Fatawi	Jl. Giyanti, Blora	-7.12832	111.60333	4	
+Lapangan Tenis Sorogo	Blora	-7.13930	111.60480	4	
+Atrindia Homestay	Blora	-7.13415	111.60410	4	
+Kantor Kelurahan Karangboyo	Jl. Kertapraja No.29, Blora	-7.13041	111.60281	4	
+Sate Blora Pak Mardi	Jalan Sorogo, Cepu, Blora	-7.13992	111.60168	4	f
+SD Negeri Ngaglik 1	Bojonegoro	-7.13493	111.61391	4	
+Antira Home Bakery Cepu	Jl. Mutiara II No.16, RT.03/RW.3, Blora	-7.13864	111.60358	3	f
+Dr Dharma Budi Patriadi Sp.A	Jl. Mutiara III No.29, Blora	-7.13895	111.60352	3	h
+Salon Rosa Cepu	Blora	-7.13032	111.60435	3	
+Musholla Baitus Shodiqiin	Jl. Giyanti No.12, Blora	-7.12623	111.60455	3	m
+Rental Mobil & Elf Cepu	Jl. Giyanti No.7, Blora	-7.12641	111.60449	3	
+Flits	JL Gianti, No. 13, Cepu, Blora	-7.12685	111.60443	3	

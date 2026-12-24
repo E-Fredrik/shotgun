@@ -1,0 +1,13 @@
+Engineering Service(LJP) room PT. Pertamina (Persero) TBBM Tuban Regio	Jl. Tanjung Awar-Awar Ds. Remen, Tuban	-6.77221	111.94911	9	
+TBB Minasari	Jalan Raya Pantai Prigi - Margomulyo RT. 2 RW. 1, Trenggalek	-8.28240	111.71791	8	
+TBBI Bringin Lawang	Jalan Ahmad Yani 106, Jember	-8.27347	113.64453	7	
+Tbbm Pertamina Cepu	Blora	-7.13823	111.59673	7	
+TBBM Madiun	Jalan Yos Sudarso 63, Madiun	-7.61430	111.52733	7	f
+TBBI Bringin Lawang	Jalan Ahmad Yani 106, Jember	-8.27777	113.64059	7	
+Tbbm Pertamina Cepu	Blora	-7.13978	111.59565	7	
+TBB Gajah Mada	Jl. Wilis No.53, Ponorogo	-7.86207	111.47231	6	
+PT Pertamina Patra Niaga TBBM Madiun	Jl. Yos Sudarso No.63, Madiun Kota	-7.61314	111.52732	6	
+Jembatan TBB	Java, Dusun Menden, Bojonegoro	-7.25170	111.48622	6	
+TBBM Tuban PT. PERTAMINA (Persero)	Jalan Tanjung Awar-awar Desa Tasikharjo Kecamatan Jenu, Tuban	-6.83831	112.00773	5	
+TBBM Tuban PT. PERTAMINA (Persero)	Jalan Tanjung Awar-awar Desa Tasikharjo Kecamatan Jenu, Tuban	-6.89520	112.06485	5	
+Ruang Rapat PT Pertamina TBBM Surabaya Group	Jalan Perak Barat 277, Surabaya	-7.21300	112.73380	5	

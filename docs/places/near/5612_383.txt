@@ -1,0 +1,4 @@
+Alfamart	Jalan Kawi 75, Jombang	-7.67920	112.24873	9	s
+Camelo Kopi	Unnamed Road, Jombang	-7.67204	112.25587	7	f
+Praktik Mandiri Akupuntur	dusun bakalan pulorejo ngoro jombang\n	-7.67862	112.24374	5	
+Farm Bebek Peking Cak Kur	Kwaringan Gajah Ngoro, Jombang	-7.66387	112.25097	3	

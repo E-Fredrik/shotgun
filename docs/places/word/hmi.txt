@@ -1,0 +1,20 @@
+Markas Besar HMI Cabang Malang	Sebrang Jalan Diatas Toko Singer, Malang Kota	-7.97455	112.62935	8	
+HMI Cabang Malang	Jalan Basuki Rahmat 111A, Malang	-7.97778	112.62801	8	
+Sekretariat Hmi Komisariat Tarbiyah Cab. Kudus	Jln. conge ngembal rejo Gg 12 No 6A, Bae, Kudua, Kecamatan Bae	-6.79102	110.87763	7	
+Hmi Komisariat Teknik Umm	Tirto Utomo Gg 10 No 06, Kecamatan Dau	-7.92715	112.59508	7	
+HMI Cabang Ponorogo	Jl. Rumpuk, Ponorogo	-7.86023	111.48314	7	
+Komisariat HMI Cakraningrat	Jalan Lafran Pane, Timur Sumber, Longkek, Kec. Galis, Kabupa, Kecamatan Galis	-7.11111	112.96561	7	
+HMI Komisariat Syariah Sunan Ampel	Jl. Jemur Wonosari Gg. Lebar No.7a, Surabaya	-7.31836	112.73769	7	
+HMI Komisariat KIP UMM	Jalan Raya Tlogomas 12, Malang	-7.92529	112.59599	7	
+HmI Komisariat Nusantara	Jl. Soejoso bengkingan Desa kalirejo kecamatan dringu, Probolinggo	-7.76516	113.24158	6	
+HMI Komisariat FKIP UNIRA	Jln.Panglegur, Pamekasan	-7.18070	113.47907	6	
+HMI Cabang Jember	Jl. Danau Toba No.17, Jember	-8.15624	113.71609	5	
+Hmi Fmipa Um	Jalan Tirtasari Raya 3 10, Malang	-8.01542	112.61787	5	
+HMI Cabang Bojonegoro	Gg. Mertoyudho I No.11 Sumbang Kec. Bojonegoro Kabupaten Boj	-7.15580	111.87858	5	
+LKMI HMI Cabang Surabaya	Jalan Nias 68, Surabaya	-7.27270	112.75114	5	
+Hmi Unira Malang	Jalan Raya Panglima Sudirman 47, Malang Kabupaten	-8.11897	112.57410	5	
+Hmi Fmipa Um	Jalan Raya Gadang 3, Malang	-8.00674	112.62891	5	
+Hmi Unira Malang	Jalan Panglima Sudirman 8, Malang Kabupaten	-8.13155	112.56935	5	
+HMI Cabang Subaraya	Jalan Sumatera 36, Surabaya	-7.26880	112.75014	5	
+HMI Komisariat Hukum UMM	Jl. Raya Dermo No.100, Malang Kabupaten	-7.92522	112.58713	5	
+HMI Cabang Malang	Jalan Jenderal Basuki Rahmat 101, Malang Kota	-7.97543	112.62939	5	

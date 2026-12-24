@@ -1,0 +1,13 @@
+TK Negeri Pembina	Jl. Pacitan - Trenggalek Dusun Mojo, RT.2/RW.5	-8.22067	111.31812	9	
+Duta Computer	Ruko Depan Pertigaan SMAN 1, Jl. Lorok - Pacitan	-8.23225	111.30963	8	
+Bandung Kulon	Dsn.Bandung Kulon_Ds.Pagerejo_Kec.Ngadirojo_Kab.Pacitan	-8.22304	111.30525	8	
+Sate Xennyobietanjungpuro	Jl raya Lorok Trenggalek, Kecamatan Ngadirojo	-8.22420	111.31548	7	f
+SMAN 1 Ngadirojo	Dusun Jangkrik Desa Hadiluwih Kecamatan Ngadirojo Kab Pacita	-8.23120	111.30791	6	
+Lapangan Desa Tanjungpuro	Pacitan	-8.22951	111.31311	6	
+Balai Pertemuan Desa Hadiluwih	Jl. Pacitan - Trenggalek	-8.23865	111.30807	5	
+Pantai Taman Sidomulyo	Pacitan	-8.23215	111.30976	5	
+SDN Hadiluwih	Pacitan	-8.23201	111.31020	5	
+SMK PGRI Ngadirojo	Pacitan	-8.22894	111.31293	5	
+Apotek Enggal Waras	Jalan, Pacitan	-8.22510	111.31490	4	h
+LPK Cakra Wiyatama	bandarangin, hadiluwih, ngadirojo, Pacitan	-8.23944	111.30414	4	
+Tiwul Instan DhinDhan	Pacitan	-8.23887	111.30402	3	

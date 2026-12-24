@@ -1,0 +1,135 @@
+Mbok Toles	Jl. Anggrek VII, Jombang	-7.53536	112.24812	9	f
+Gerbang Tol Sidoarjo	Jalan Pahlawan, Sidoarjo	-7.44615	112.69916	9	
+Toko Basmalah Rest Area Tol Gempol Pasuruan	Toll Road, Pasuruan	-7.65342	112.85378	9	f
+Gerbang Tol Menanggal	Jalan Kerto Menanggal, Sidoarjo	-7.34429	112.73452	9	
+Rest Area KM 753 B Ruas Tol Surabaya - Gempol	Rest Area KM 753 B, Jl Tol Surabaya - Gempol, Sidoarjo	-7.40044	112.69431	9	
+Warkop TOLE	Jl. Pattimura, Jombang	-7.55882	112.22567	9	c
+Soto Lamongan Podo Moro Tolok Tegal Gede	Jalan Karanganyar-Matesih, TOLOK, Kabupaten Karanganyar	-7.61423	110.97197	9	f
+Ngisor Tol	Jalan Gresik Gadukan, Surabaya	-7.23157	112.71577	9	
+Degan Ijo Dan Es Degan Bawah Tol	Jl. Simo Kalangan, Surabaya	-7.26826	112.71046	8	f
+Indomaret Joko Tole 2	Jl. Jokotole No.134, Pamekasan	-7.16198	113.49233	8	s
+Joko Tole Apotik	Jalan Dharmawangsa 26, Surabaya	-7.26990	112.75625	8	h
+Topi Toleransi Kopi Sby	Jl. Kapasan No.20, Surabaya	-7.24039	112.75204	8	c
+Warung kopi mbah Tollo	Jl. Semeru No.25, Lumajang	-8.13143	113.21370	8	c
+Gerbang Tol Bandar	Kertosono - Mojokerto Toll Rd, Jombang	-7.57946	112.13783	8	
+ZA3 tole speed	Jalan Tegal Mulyorejo Baru 131, Surabaya	-7.27452	112.79669	8	
+Warkop Tole	Jl. Dr. Soetomo No.101A, Surabaya	-7.28533	112.73116	8	c
+Kedai Super Toleran	New VBS C9/05, Malang Kabupaten	-7.92801	112.58588	8	c
+Proyek Jalan Tol Porong	Jalan Gempol, Pasuruan	-7.55509	112.70512	8	
+Gerbang Tol Penompo	Jl. Tol Mojokerto-Krian, Mlirip	-7.42904	112.45036	8	
+Tolonto Game Bojonegoro	Jl. Ade Irma Suryani No.43 A, Bojonegoro	-7.15483	111.87585	8	
+Gerbang Tol Probolinggo Timur	Leles, Probolinggo	-7.83429	113.23186	8	
+La Tolla PT	Jalan KH Mas Mansyur 105, Surabaya	-7.23069	112.74108	8	
+Joko Tole Warkop	Jl. Raya Pendem, Gresik	-7.35659	112.55383	8	c
+Rest Area Karangdagangan Tol Jombang	Jombang	-7.53557	112.17500	8	
+PT Mettler Toledo Indonesia - Surabaya Office	Ruko Central Business Park No. 1, MERR, Jalan Dokter Ir. Haj, Kota Surabaya	-7.30330	112.78117	8	
+Tolichris PT EMKL	Jalan Tuban I 12, Surabaya	-7.24098	112.72299	8	
+Tolpentol	Jl. Raya Tambakboyo, RT.03/RW.01, Lamongan	-7.13300	112.42753	8	f
+Tol Waru Gunung	Surabaya	-7.33966	112.67902	8	
+Tol Gresik - Surabaya	Resik Laundry, Jalan HOS Cokroaminoto 6, Bojonegoro	-6.89837	112.06696	8	
+Tol Gate Japanan Gempol	Tol Gate Kejapanan, Pasuruan	-7.55215	112.69118	8	
+Rest Area Gerbang Tol Kebomas	Jalan Tol Surabaya - Gresik	-7.16226	112.60138	8	
+SPBU COCO Rest Area Tol Gresik Km 725A	SPBU 51.611.41 Jl. Toll Surabaya - Mojokerto KM 725A Kel. Su	-7.37878	112.54523	8	g
+Gerbang Tol Dupak 3	Jl. Dupak Rukun No.104, RT.000/RW.00, Surabaya	-7.24656	112.70970	7	
+Rest Area Gerbang Tol Kebomas	Jalan Tol Surabaya - Gresik	-7.16230	112.59705	7	
+Rest Area Tol Soker Km 519 B Sragen	Rest Area Tol Solo-Ngawi Km 519 B Sragen	-7.48095	110.92071	7	f
+Rest Area KM-26 Tol Sidoarjo - Porong	Sidoarjo	-7.42620	112.69377	7	p
+Ponpes Hidayatul Mujtahiddin Tolpok Bangkalan	Ds. Tolpok, Binoh, Bangkalan	-7.01152	112.82409	7	
+Ponpes Hidayatul Mujtahiddin Tolpok Bangkalan	Ds. Tolpok, Binoh, Bangkalan	-7.01101	112.83276	7	
+Ponpes Hidayatul Mujtahiddin Tolpok Bangkalan	Ds. Tolpok, Binoh, Bangkalan	-7.01120	112.82449	7	
+Gerbang Tol Satelit	Jalan Mayjend. Sungkono, Surabaya	-7.28983	112.70216	7	
+Tol Surabaya-Gresik	Surabaya	-7.25424	112.71193	7	
+Gerbang Tol Tb Sumur	Surabaya	-7.34598	112.78609	7	
+Tol Satelit Arah Waru	Jl. Tol Satelit, Surabaya	-7.29019	112.70203	7	
+Gerbang Tol Sragen	Sragen	-7.43379	110.98240	7	f
+Gerbang Tol Sragen	Sragen	-7.43587	110.98694	7	f
+PT Jasamarga Pandaan Tol	Plaza Tol Pandaan, Pasuruan	-7.66582	112.70454	7	
+Gerbang Tol Driyorejo 1	Jl. Raya Tenaru No.520, Dusun Kelampok, Tenaru, Kec. Driyore, Kecamatan Driyorejo	-7.34853	112.63035	7	
+Warkop Tol Prambangan	Jalan Mayjen Sungkono 9, Gresik	-7.18888	112.62219	7	f
+Susu Jahe Merah (SJM) Exit Tol Leces	Jl Raya Leces, Probolinggo	-7.83261	113.22666	7	c
+Rest Area Tol KM 597	Magetan	-7.54399	111.50691	7	f
+Tol Suramadu Di Warung Kopi	Bangkalan	-7.12292	112.79333	7	c
+Jembatan Tol Mojokerto	Jalan By Pass Mojokerto, Mojokerto Kabupaten	-7.44185	112.45941	7	f
+Tol Laut Gilimanuk	Ketapang - Gilimanuk, Jembrana	-8.16271	114.43668	7	
+Jalan Tol Gresik - Manyar	Gresik, Surabaya	-7.16660	112.60268	7	
+Gerbang Tol Berbek 2	Tol Waru-Juanda, Surabaya	-7.34315	112.75237	7	
+Mata Air Tolinery	jln sememi, Surabaya	-7.24418	112.63869	7	
+Rest Area TIP 575A Ruas Tol Solo Ngawi	Ngawi	-7.40875	111.38162	7	
+Gerbang Tol Kejapanan 2	Pasuruan	-7.55243	112.69118	7	
+Kali Tolu	Margomulyo	-7.26376	111.46407	7	
+Cafe Pojok Bawah Tol	XE no, Jl. Dewi Sartika Utara V No.14A, Sidoarjo	-7.34516	112.73777	7	c
+Tol Suramadu Di Warung Kopi	Bangkalan	-7.12838	112.79082	7	c
+Gerbang Tol Waru Utama	Jalan Tol Surabaya-Gempol, Sidoarjo	-7.34720	112.71032	7	
+Kantor Ppk Tol Pasuruan - Probolinggo	Probolinggo	-7.77282	113.21303	7	
+Gerbang Tol Tandes Timur	Surabaya	-7.24031	112.68433	7	
+Rest Area Km792 Toll Pasuruan-Probolinggo	Pasuruan	-7.65394	112.85400	7	c
+Rest Area tol Waru-Gempol	Sidoarjo	-7.41863	112.69342	7	c
+Tol Manyar, Gresik, Jawa Timur	Gresik	-7.15726	112.64880	7	
+GBT (Giras Bawah Tol) KREMIL	Surabaya	-7.23919	112.71394	7	c
+Gerbang Tol Grati	jl.raya Grati, Pasuruan	-7.71390	112.99832	7	c
+Gerbang Tol Pandaan	Jalan Tol Pandaan, Pasuruan	-7.66604	112.70490	7	
+Tol Perak - Jalan Tol Panjang Surabaya	Surabaya	-7.22078	112.73136	7	
+Tol Suramadu Madura	Surabaya	-7.23361	112.77013	7	
+Toll Km 19	Sidoarjo	-7.36490	112.70428	7	
+Tol Sidoarjo	Sidoarjo	-7.44369	112.69768	7	h
+Tol Manyar, Gresik, Jawa Timur	Gresik	-7.15288	112.59944	7	
+Gerbang Tol Madiun	Bagi, Nglames/Madiun	-7.55182	111.55123	7	
+Gerbang Tol Gresik	Tol Surabaya-Gresik	-7.28483	112.70610	7	
+Tol Pocan - Juanda	Surabaya	-7.34358	112.77398	7	
+Gerbang Tol Rembang	PIER, Pasuruan Kabupaten	-7.63870	112.82709	7	
+Tol perak-kota satelit	Surabaya	-7.26446	112.70930	7	
+Pintu Tol Suramadu Sisi Madura	Bangkalan	-7.15813	112.78423	7	
+GERBANG Tol Gunung Sari 2	Jl. Raya Mastrip No.18, Surabaya	-7.31020	112.70801	6	
+Gerbang Tol Sidoarjo	Jl. Pahlawan, Sidoarjo	-7.44916	112.70390	6	
+Gerbang Tol Sidoarjo	Jl. Pahlawan, Sidoarjo	-7.44479	112.69717	6	
+Kavling Tunjungtirto 2 menit Underpass depan Exit Tol Singosari	Jalan Tunjungtirto, Malang Kabupaten	-7.91246	112.64141	6	
+Gerbang Tol Tambak Sumur 2	Sidoarjo	-7.34619	112.78381	6	
+Gerbang Tol Wonokromo	Gunung Sari, Surabaya	-7.30381	112.70419	6	
+Pujasera Pom Bensin Jalan Tol Sidoarjo-Waru	Jalan Tol Sidoarjo - Waru	-7.39077	112.69512	6	f
+Nisor Tol Buduran	Jalan Pasar, Sidoarjo	-7.43266	112.72112	6	
+Tol Kebonsari	Kebonsari, Surabaya	-7.32809	112.71469	6	
+Bakso Kikil Cak Osin Simo Gunung Barat Tol 2/71	Jalan Simo Gunung Barat Tol I 2, Surabaya	-7.27048	112.70853	6	f
+Kantor Proyek Relokasi Jalan Tol Porong	Plaza Tol Waru & Ramp, Sidoarjo	-7.34621	112.71165	6	
+Gerbang Tol Juanda - Exit Rungkut	Jalan Tol Juanda, Surabaya	-7.34263	112.76810	6	
+Pujasera (Tol surabaya KM 26)	Jalan Tol Surabaya-Gresik 26a	-7.42674	112.69421	6	f
+Pujasera (Tol surabaya KM 26)	Jalan Tol Surabaya-Gresik 26a	-7.38015	112.69785	6	f
+Rest area tol surabaya	Tol surabaya, Malang	-7.93982	112.62300	6	f
+Warung makan mas tolin	karangdowo, Kediri Kabupaten	-7.73046	112.08386	6	f
+Gerbang Tol Juanda - Exit Waru / Sidoarjo	Jalan Tol Juanda - Waru, Surabaya	-7.34394	112.74704	6	
+Jalan Tol Ngawi Kertosono	Putren Sukomoro, Nganjuk	-7.60339	112.09128	6	
+Exit Tol Malang	Malang Kota	-7.97657	112.67243	6	
+D'Tole Coffee	Jalan Ki Hajar Dewantoro, Banyuwangi	-8.31888	114.15089	6	c
+Gerbang Tol Romokalisari	Jl. Tol Romokalisari, Surabaya	-7.20201	112.64596	6	
+Tol Surabaya - Malang Km.9	Surabaya	-7.26426	112.70940	6	
+Gerbang Tol Mojokerto Barat	Pintu/Gerbang Mojokerto Barat	-7.45162	112.40638	6	
+Gerbang Tol Juanda	Tol Waru-Juanda, Sidoarjo	-7.34293	112.76148	6	
+Jual Tanah komersial Tepi Tol Tanah Kering	DESA SUMPUT ,DRIYOREJO,GRESIK	-7.30827	112.62875	6	
+Pom bensin rest area tol Waru	Tol Surabaya-Waru, Sidoarjo	-7.36267	112.70636	6	g
+PT Tolinco Megah Mekatrindo	Sentral Margomulyo Permai B-6, Surabaya	-7.25365	112.69248	6	
+Asta Joko Tole	lanjuk, Sumenep	-6.97451	113.91406	5	
+Rest Area Tol Cikampek	Tol cikampek-jakarta, Kudus	-6.77204	110.85419	5	
+Jalan Tol Mojokerto Kertosono	Pagerluyung Gedeg, Mojokerto	-7.45671	112.40331	5	
+Rumah dekat pintu tol bay pass	bay pas Krian, Sidoarjo	-7.41126	112.57739	5	
+Jembatan tol gunungsari	Gunungsari, Surabaya	-7.30584	112.72413	5	
+Tol Kebomas	Lamongan	-7.11318	112.42191	5	
+Km. 0 Tol Sby	Surabaya	-7.24390	112.69750	5	
+Spbu Exit Tol Gending	gerbang tol, Probolinggo	-7.79294	113.29853	5	g
+Jalan Tol Satelit - Pasar Turi	Surabaya	-7.28825	112.70653	5	
+gerbang tol dupak 1	tol, Surabaya	-7.23211	112.71864	5	h
+Toko D'Tol	Jembrana	-8.35235	114.54791	5	f
+RedDoorz near Exit Toll Gunungsari	Jalan Raya Mastrip 21, Surabaya	-7.34298	112.69402	5	
+Gerbang Tol Wilangan	Madiun	-7.55311	111.76534	5	
+Tol sby-gresik	Sidoarjo	-7.34798	112.71663	5	
+Warkop Korem Bawah Tol Waru	Jalan bawah Jembatan Tol Waru Juanda, Surabaya	-7.33159	112.68919	5	c
+Warkop Korem Bawah Tol Waru	Jalan bawah Jembatan Tol Waru Juanda, Surabaya	-7.32612	112.69023	5	c
+Ainul Syari-Tole	Jalan KH Hasan Genggong 131, Probolinggo Kota	-7.76684	113.22791	5	
+Ainul Syari-Tole	Jalan KH Hasan Genggong 131, Probolinggo Kota	-7.76091	113.23287	5	
+gerbang tol Dupak	Dupak, Gresik	-7.16750	112.64799	5	
+Tol Sby- Lamongan	Surabaya	-7.24281	112.72093	5	
+SPBU Tol KM 25	KM 25 Menuju Arah porong, Sidoarjo	-7.40429	112.69431	5	g
+SPBU Tol Waru - Malang	Sidoarjo	-7.43139	112.68460	5	g
+Gerbang Tol Sidoarjo	Jalan Pahlawan, Sidoarjo	-7.44180	112.69933	5	
+Pintu Masuk Tol Dupak	Surabaya	-7.24522	112.71497	5	
+Adhi Karya Proyek Toll Gempol PT	Jalan Hasan Munadi, Pasuruan	-7.58513	112.72237	5	
+Gerbang Tol Gunungsari	Jalan Gunungsari, Surabaya	-7.33162	112.70493	5	
+Gerbang Tol Gunungsari	Jalan Gunungsari, Surabaya	-7.27614	112.76514	5	

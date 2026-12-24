@@ -1,0 +1,28 @@
+puskesmas panekan	Jl. Raya Panekan No.08, Magetan	-7.61467	111.29577	9	
+Kampus 2 MAN 3 Magetan	Jl. Joso - Turi, RT.02/RW.01, Magetan	-7.61069	111.29919	9	
+SMK Muhammadiyah Panekan	Jl. Raya Panekan No.KM 06, Magetan	-7.61720	111.29821	9	
+Industri Wahana Odong	CV ILHAM INDUSTRI WAHANA, Jl. Raya Barat Sawahan No. 65, Ds.	-7.61613	111.29227	9	
+Ina Salon	Jalan Dusun Ngijon RT. 5 RW. 1 Ngijon, Magetan	-7.61401	111.28729	9	
+Warung Kebon	Jl. Lawu, Magetan	-7.61522	111.28745	9	c
+Bonsai Kang Run	Magetan	-7.60826	111.29552	8	
+Dapoer Ibu	Jl. Turi No.1, Magetan	-7.60659	111.29792	8	f
+Pasar Panekan	8f8d81b0bb9c4cc, Magetan	-7.61574	111.29667	8	f
+Dhira salon	kel, RT.04/RW.01, Magetan	-7.61509	111.29213	8	
+Tk Dharma Wanita 3 Turi	Jalan Raya Panekan 03, Magetan	-7.60660	111.29723	8	
+Kedai Bangsat Warung Kopi	Jalan Lawu 109, Magetan	-7.61524	111.29597	7	f
+Seblak Anugerah	jalan raya panekan	-7.61415	111.29597	7	f
+Kantor Kecamatan Panekan	Jl. Raya Panekan, Magetan	-7.61636	111.29684	7	
+Masjid Al-Ukhuwwah Panger	Magetan	-7.60854	111.28736	7	m
+Balai Desa Manjung	Magetan	-7.61944	111.28373	7	
+Kantor Desa Panekan	Magetan	-7.61527	111.29686	6	
+Polsek Panekan	Jl. Raya Panekan No.I, RT.05/RW.01, Magetan	-7.61529	111.29656	6	
+Kangtrisfarm	Magetan	-7.61743	111.29359	6	
+Kali Kulon	Jalan Lawu, Kelurahan Panekan, Magetan	-7.61702	111.29475	6	
+Kali Kulon	Jalan Lawu, Kelurahan Panekan, Magetan	-7.61684	111.29745	6	
+BPD Rejomulyo	Jalan Raya Panekan km.01, Magetan	-7.60993	111.28619	5	
+Warung Ayam Panggang Bu Murni	Magetan	-7.61524	111.28546	5	f
+Makam Eyang Martopuro	Magetan	-7.60883	111.28218	4	
+Pondok Kasyfu Al Mahjub	Magetan	-7.61374	111.28886	4	m
+Peternakan Kelinci Guo Er Rabbitry	Jl. Turi No.2, Magetan	-7.60118	111.29761	3	
+Tahu Mbok Nah Panekan	Jl. Lawu, Magetan	-7.61593	111.29153	3	f
+Daun Cell	Jl. Raya Panekan No.04, RT.06/RW.01, Magetan	-7.61389	111.29630	3	

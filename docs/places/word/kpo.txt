@@ -1,0 +1,5 @@
+BPR Nusamba Wlingi KPO	JL Raya Tangkil No. 9A Wlingi, Blitar	-8.08544	112.32840	8	a
+BPR Nusamba Rambipuji KPO	Jalan Airlangga 26, Jember	-8.21587	113.59606	7	a
+BPR Nusamba Brondong KPO	JL. Raya Brondong 77, Brondong, 69416, Lamongan	-6.87319	112.29252	6	a
+KPO MSI Jombang	Jalan Masjid 11, Jombang	-7.56881	112.34430	6	
+BPR Nusamba Genteng KPO	Jl. Kh. Hasyim Asyari, Banyuwangi	-8.35862	114.16021	5	a

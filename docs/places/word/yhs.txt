@@ -1,0 +1,5 @@
+YHS Cell	Jl. Raya Demuk-Kalangan, RT.001/RW.005, Tulungagung	-8.13465	112.01552	9	
+YHS Church	Jalan Tenaga Baru 4 No.6, Malang Kota	-7.94884	112.65074	9	m
+YHS Church	Jalan Basuki Rahmad 16, Surabaya	-7.26947	112.74026	9	m
+YHS Church cabang Lawang	Jalan Diponegoro, Malang Kabupaten	-7.83277	112.69375	7	m
+YHS Church	Jalan Basuki Rahmad 16, Surabaya	-7.26164	112.73827	6	m

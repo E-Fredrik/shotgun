@@ -1,0 +1,35 @@
+Durian Tok Krian	Perum. Prime Park Residence Blok C1 No.14, Sidoarjo	-7.44223	112.59725	9	f
+Musholla Baitus Shobirin	Ds. Jedongcangkring RT.14 RW.04 Prambon Sidoarjo	-7.45440	112.59068	9	m
+Istana Plastik	Perumahan Mutiara Citra Apsari 4, Sidoarjo	-7.44388	112.58146	9	
+Sumber Rizky Elektronik	Sidoarjo	-7.44551	112.58409	8	
+Rumah Onde Onde	Perumahan Mutiara Cipta Apsari Blok E No. 16, Simogirang - P, Sidoarjo	-7.44428	112.58348	8	f
+Warkop Sak Wontene	Unnamed Rd, Sidoarjo	-7.44546	112.58112	8	c
+Nasi Pecel Dan Tempe Penyet Pak Po Dan Bu Tum Sederhana	Dusun Simocoyo No. 26, Jl. Nasional 1, RW.1, Prambon	-7.44987	112.59045	8	f
+Prime park residence Blok B3	Prime park Residence, Blok B3 No.23, Sidoarjo	-7.44202	112.59483	8	
+SDN Bendotretek 1	Sidoarjo	-7.45692	112.58142	7	
+Masjid Baitul Mu'min	Perum Mutiara Citra Apsari X / 15 No.12A Blk H, Sidoarjo	-7.44543	112.58391	7	m
+Sanggar Reksoati	Perumahan Mutiara Citra Apsari 27, Sidoarjo	-7.44620	112.58628	7	m
+Paud Bumi Damai	Ds. Cangkringturi Rt.05 Rw.01, Kab. Sidoarjo	-7.45024	112.59066	7	
+Rimba Community	Simocoyo, Simogirang, Prambon, Sidoarjo, Kecamatan Prambon	-7.44968	112.58952	7	
+Klinik Umum Dan Rb Afifa	Sidoarjo	-7.44820	112.58339	7	h
+Kantor Kepala Desa Cangkring Turi	Jl. Raya Tlasih, Sidoarjo	-7.45419	112.58754	7	
+VinoTrans Java	Komplek Ruko Perum Prime Park Residence, Nomer No.16 Blok AA, Sidoarjo	-7.44216	112.59462	6	
+KB TK Alam Bunayya	Bandilan rt 001 rw 006, Desa, Sidoarjo	-7.44342	112.58614	6	
+SDN Cangkringturi	Sidoarjo	-7.44867	112.59244	6	
+Warkop Warnex	Mutiara Citra Apsari AB31, Sidoarjo	-7.44613	112.58603	6	c
+Bakso Mboknom	Sidoarjo	-7.45189	112.58566	5	f
+SDN Simogirang 2	Unnamed Road, Sidoarjo	-7.44978	112.58514	5	
+Mutiara Citra Apsari	Sidoarjo	-7.44523	112.58441	5	
+Warunge Andashop	RT.02/RW.01, Sidoarjo	-7.45193	112.58662	5	f
+Warkop argabastian	Warkop Arga Bastian, Sidoarjo	-7.44350	112.58658	5	c
+SDN Simogirang I	Desa Simogirang, Sidoarjo	-7.44288	112.58188	5	
+Sekolah Islam Almeira	Jalan Perum Graha Mitra Washita 27, Malang Kabupaten	-7.44500	112.58099	5	
+Nayfa Trans	Perum Griya Sampoerna Sejahtera C3 no.3, Sidoarjo	-7.44500	112.58099	5	
+Jual Genteng Beton Surabaya 0821 8614 8884	Jl. Raya Kedawung No 99, Ngijo, Kec. Karangploso, Kab. Malan, Malang Kabupaten	-7.44500	112.58099	5	
+Kharisma Undangan	Cangkring, RT.05/RW.01, Sidoarjo	-7.44888	112.59154	4	
+7 Koi Farm Center	Jl. Batas Wilayah Kec. Prambon, Sidoarjo	-7.45464	112.58320	4	f
+Warkop Meme Mak Yam	Jalan Terung Wetan, Sidoarjo	-7.45114	112.58788	4	c
+Musholla Baiturrahman	Gang I, Sidoarjo	-7.44551	112.58044	4	m
+Kantor Atoz Team	Sidoarjo	-7.45378	112.58554	4	
+SECSIPreneur - Pusat Nutrisi Otak & Keluarga	Perumahan Prime Park Residence 19, Sidoarjo	-7.44345	112.59724	3	f
+Berkah Sejahtera Teknik	Perumahan Prime Park Residence 8, Sidoarjo	-7.44298	112.59523	3	

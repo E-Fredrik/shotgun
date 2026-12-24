@@ -1,0 +1,5 @@
+RSNU Jombang	Jl. KH. Hasyim Asy'ari No.211, Jombang	-7.57871	112.23693	9	h
+RSNU Tuban Grab Pick up	Jl. Rsnu, Tuban	-6.88347	112.02200	9	h
+RSNU Permata Lumajang	Jalan Sungai Musi 9, Lumajang	-8.12267	113.23193	8	h
+RSNU Permata Lumajang	Jalan Sungai Musi 9, Lumajang	-8.13388	113.23013	8	h
+Klinik Rsnu Bina Jasmani	Jln. Banyuwangi Situbondo, Kecamatan Kapongan	-7.69208	114.05598	7	h

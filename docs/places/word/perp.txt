@@ -1,0 +1,248 @@
+Dinas Perpustakaan & Kearsipan Kabupaten Madiun	Jl. BALI 03 Kelurahan Krajan, Caruban	-7.54778	111.65491	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Ponorogo	Jl. Ir. H Juanda No.172, Ponorogo	-7.87110	111.48590	9	
+Dinas Kearsipan Dan Perpustakaan kota kediri	Jalan Diponegoro 1, Kediri	-7.81183	112.01466	9	
+Perpustakaan Daerah Gresik	Jalan Jaksa Agung Suprapto 20, Gresik	-7.16177	112.65356	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Blitar	Jalan Raya Srengat 9, Blitar	-8.08298	112.11935	9	
+Dinas Perpustakaan dan Kearsipan Prov. Jawa Timur	Jalan Menur Pumpungan 32, Surabaya	-7.28927	112.76817	9	
+Dinas Perpustakaan dan Kearsipan Kota Surabaya	Jl. Rungkut Asri Tengah No.5-7, Surabaya	-7.32776	112.77573	9	
+Perpustakaan Umum dan Arsip Kota Malang	Jalan Besar Ijen 30A, Malang	-7.97211	112.62215	9	
+Perpustakaan Desa Krejengan	Dandan, Krejengan, Probolinggo, Jawa Timur	-7.79396	113.40850	9	
+Perpustakaan IAIN Kediri	Jl. Jokoriyo, Kediri Kota	-7.84743	112.02736	9	
+Perpustakaan SMPN 10 Pasuruan	Jalan Jenderal Gatot Subroto 24, Pasuruan	-7.64752	112.88261	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Blora	Jl. Ahmad Yani, Blora	-6.96662	111.42394	9	
+Perpuseru Kabupaten Banyuwangi	Jalan Jaksa Agung Suprapto 43, Banyuwangi	-8.21667	114.36616	9	
+Perpustakaan Mini RMZ	Kramat RT/RW 01/01 Desa Pulokerto Kec.Kraton, Pasuruan	-7.61020	112.85967	9	
+Dinas Perpustakaan dan Kearsipan	Jl. Patimura No.1 A, Bojonegoro	-7.16081	111.87849	9	
+Perpustakaan Umum Suroboyo	Embong Kaliasin Genteng, Surabaya	-7.26362	112.74544	9	
+Perpustakaan Arsip dan Dokumentasi	Jl. KH Sajad No.02 A, Sumenep	-7.00980	113.85857	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Probolinggo	Jl. Imam Bonjol, Probolinggo	-7.76398	113.42191	9	
+Kantor Perpustakaan dan Arsip Kabupaten Lumajang	Jl. Alun-Alun Selatan No.1, Lumajang	-8.13550	113.22321	9	
+Perpustakaan Umum Kota Surabaya	Jalan Rungkut Tengah Gang V 7, Surabaya	-7.32776	112.77573	9	
+Dinas Perpustakaan dan Kearsipan Kota Madiun	Jl. H. Agus Salim No.39, Madiun	-7.63247	111.51736	9	
+Dinas Perpustakaan dan Kearsipan Kota Mojokerto	Jalan Raya Cinde 70a, Mojokerto	-7.48085	112.42396	9	
+Perpustakaan Daerah Tuban	Jl. Sunan Kalijogo No.10, Tuban	-6.89401	112.04726	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Situbondo	Para'aman, Jl. Kartini No.2A, Situbondo	-7.70780	114.00494	9	
+Perpustakaan SMP N 1 Wuryantoro	Jl. Raya No.1 Mlopoharjo, Wuryantoro, Wonogiri	-7.90464	110.86057	9	
+Perpustakaan Daerah	Jalan Letjend Panjaitan 49, Jember	-8.17872	113.70766	9	
+Perpustakaan FE UM	Jl. Semarang No.5, Malang Kota	-7.96159	112.61545	9	
+Perpustakaan Umum Kota Pasuruan	Jl. KH. M. Mansyur, Pasuruan	-7.67142	112.90420	9	
+Perpustakaan Miftahul Ulum Pitongkol	Jalan Masjid Al-Mukhlisin Pitongkol, Dusun Malenggur, Desa G, Sampang	-6.96589	113.29636	9	
+Perpustakaan Medayu Agung	JL. Medayu Selatan Gang IV, No. 42-44, Medokan Ayu, Rungkut, Surabaya	-7.33198	112.79839	9	
+Perpustakaan Proklamator Bung Karno	Jalan Kalasan 2, Blitar	-8.08777	112.18012	9	
+Perpustakaan Pusat UIN Maulana Malik Ibrahim Malang	Gedung Perpustakaan UIN Maulana Malik Ibrahim Malang, Jl. Ga	-7.95071	112.60770	9	
+Perpustakaan Umum Kota Probolinggo	Jl. Trunojoyo Alun-Alun Sebelah Timur No, Probolinggo	-7.74398	113.21683	9	
+Perpustakaan Rumah Pelangi	Jl. Kyai H. Syafiꞌi No.80, Gresik	-7.14596	112.60220	9	
+Perpustakaan Umum Kab. Tuban	Jalan Sunan Kalijogo 15, Tuban	-6.89156	112.04321	9	
+Perpustakaan Universitas Dinamika	Jl. Raya Kedung Baruk No.98, Surabaya	-7.31186	112.78239	9	
+Perpustakaan UIN Sunan Ampel Surabaya	jln ahmad yani, Surabaya	-7.32853	112.73158	9	
+Perpustakaan UIN Sunan Ampel Surabaya	jln ahmad yani, Surabaya	-7.32253	112.73413	9	
+Perpustakaan Cerdas Desa Bluru Kidul, Sidoarjo	Jalan Balai Desa 1, Sidoarjo	-7.42249	112.70525	9	
+Perpustakaan Umum Kota Surabaya	Jl. Gubernur Suryo No.15, Surabaya	-7.26365	112.74552	9	
+Perpustakaan IAIN Jember	Jalan Mataram 1, Jember	-8.19473	113.65762	9	
+Perpustakaan Ibrahimy	Jalan Khr Syamsul Arifin 1, Situbondo	-7.75745	114.26791	9	
+Perpustakaan Politeknik Penerbangan Surabaya	Surabaya	-7.26943	112.72976	9	
+Perpustakaan Tulungagung	Jalan R A Kartini 11, Tulungagung	-8.06425	111.90285	9	
+Perpustakaan Sidogiri	Sidogiri Islamic Boarding School, Jl. Raya Sidogiri - Warung, Pasuruan Kabupaten	-7.67054	112.83696	9	
+Kantor Dinas Perpustakaan dan Arsip Daerah	Caruban Sidoharjo Pacitan Sub-District	-8.19564	111.09840	9	
+Perpustakaan UWIKA	Jalan Sutorejo Prima Utara ii/1, Surabaya	-7.26054	112.79388	9	
+Perpustakaan MTsN Sewulan	Sewulan Wetan Sewulan Dagangan, Madiun Kabupaten	-7.70055	111.55225	9	
+Perpustakaan Publik Mastrip	Perdana Pare, Kediri Kabupaten	-7.76915	112.19555	9	
+Kantor Perpustakaan dan Arsip Kab. Rembang	Jalan Kapten Piere Tandean 9, Rembang	-6.72405	111.34808	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Pacitan	Jl. Jend. A. Yani No.76, Pacitan	-8.19557	111.09855	9	
+Perpustakaan dan Arsip Sidoarjo	Jalan Jaksa Agung Suprapto 5, Sidoarjo	-7.44825	112.71979	9	
+Perpustakaan Universitas Merdeka	JL. Terusan Halimun No.11B, Malang Kota	-7.97179	112.61068	9	
+Perpustakaan Desa Bukuku Guruku	Jl. Dewi Sartika, Sragen	-7.44763	111.03491	9	
+Dinas Perpustakaan dan Kearsipan Kab. Tulungagung	Jalan Ir Bung Tomo 4, Tulungagung	-8.05860	111.90787	9	
+Dinas Perpustakaan Arsip dan Dokumentasi	Jl. Ahmad Yani, Bondowoso	-7.91784	113.81962	9	
+Perpustakaan Bermata Hati	Jl. Raya Giripurno No.284, Batu	-7.86746	112.56248	9	
+Perpustakaan UPN Veteran JATIM	GEDUNG GIRI PUSTAKA UPNV JATIM LANTAI 2 - 4 Jl. Raya Rungkut, Surabaya	-7.33472	112.78814	9	
+Perpusdes TONDO MAOS	Tondowulan, Plandaan, Jombang	-7.42414	112.19614	9	
+Dinas Perpustakaan dan Kearsipan Kab. Tulungagung	Jalan Ir Bung Tomo 4, Tulungagung	-8.05982	111.90787	8	
+Perpus SD Birrul Walidain Muh. Sragen	Jl. Batanghari Sumengko, Sragen Tengah	-7.43012	111.03305	8	
+Dinas Perpustakaan dan Kearsipan Kabupaten Ngawi	Jl. Imam Bonjol No.2B, Ngawi	-7.40383	111.44329	8	
+Depo Arsip Dinas Perpustakaan dan Kearsipan	Jl. Pramuka, Pacitan	-8.21688	111.07944	8	
+Perpustakaan SMA Negeri 1 Sumber	Unnamed Road, Probolinggo	-7.94219	113.11450	8	
+Perpustakaan Mini Cak Ronny	Jl. Dukuh Bulak Banteng Sekolahan gg. 3 No.28A, Surabaya	-7.22169	112.76653	8	
+Perpustakaan Politeknik Negeri Jember	Jalan Mastrip 164, Jember	-8.16022	113.72349	8	
+Perpustakaan Daerah Rembang	Jalan Raya Pantura 83, Rembang	-6.70396	111.34078	8	
+Perpustakaan Umum Grati	Komplek Kecamatan Grati ) Jl. Raya Gempol no.11, Pasuruan	-7.71597	112.99725	8	
+Perpustakaan Medaliku SMKN Kudu	Jalan Raya, Jombang	-7.42887	112.28813	8	
+Perpustakaan Islamic Center	Jl. Raya Dukuh Kupang No.122-124, Surabaya	-7.28666	112.71411	8	
+Dinas Kearsipan dan Perpustakaan Kabupaten Sragen	Jl. Solo - Sragen No.80	-7.43041	111.00603	8	
+Kantor Arsip, PDE, dan Perpustakaan Pemerintah Kabupaten Jombang	Jalan Dokter Sutomo No.19, Jombang	-7.55348	112.23557	8	
+UPT Perpustakaan Universitas Trunojoyo Madura	Jl. Raya Telang, Bangkalan	-7.12928	112.72452	8	
+Perpustakaan Politeknik Penerbangan Surabaya	Surabaya	-7.33648	112.74290	8	
+Dinas Kearsipan dan Perpustakaan	Komplek Perkantoran Cangakan, Jl. Lawu No.83, Karanganyar	-7.59460	110.94215	8	
+Perpustakaan Koptik Santo Markus	Jalan Taman Gianyar II 32, Surabaya	-7.33576	112.78694	8	
+Perpustakaan Keliling Kota Malang	alun alun merdeka, Malang Kota	-7.98331	112.63068	8	
+Perpustakaan Unimas	Jl. Irian Jaya No.4, Gatul, Kranggan, Kec. Prajurit Kulon, K	-7.48384	112.42345	8	
+Perpustakaan SMK Negeri 4 Malang	Jalan Tanimbar 24, Malang Kota	-7.98893	112.62743	8	
+Ruang Koleksi Khusus I Perpustakaan Kampus B Universitas Airlangga	Jalan Airlangga, Surabaya	-7.31471	112.73782	8	
+Perpustakaan Kabupaten Sragen	Sragen	-7.40532	111.10926	8	
+Pembuat Bongpay Pak Ali: Perpaduan Tradisi dan Inovasi	Jl. Pemancar TVRI RT 02 / RW 08, Wonorejo, Lawang, Wonorejo,, Malang	-7.81646	112.66930	8	
+Perpustakaan SMA Negeri 1 Waru	Jalan Brantas Barito Tropodo, Sidoarjo	-7.35489	112.75729	8	
+Perpustakaan Universitas Kristen Petra	Jalan Siwalankerto 121-131,Siwalan Kerto,Winocolo, Surabaya	-7.33747	112.73978	8	
+Kantor Penyuluhan dan Pengamatan Potensi Perpajakan-Sumenep	Jalan Trunojoyo 135, Sumenep	-7.01427	113.85825	8	
+Perpustakaan Universitas Airlangga	Jalan Airlangga 4, Surabaya	-7.26478	112.75793	8	
+Perpus Library Cafe	Jl. Sulfat, Purwantoro, Kec. Blimbing, Kota Malang, Jawa Tim	-7.95876	112.64470	8	
+Perpustakaan Umum Kabupaten Jembrana	Dauhwaru Jembrana	-8.35974	114.63641	8	
+Perpustakaan IAIN Kudus	Ngembal Rejo Ngembalrejo Bae, Kudus	-6.79998	110.88003	8	
+Kantor Perpajakan	Ringinagung, Magetan	-7.65930	111.32208	8	
+PD Perpamsi Jawa Timur	Jl. Teuku Umar No.1-A, RT.005/RW.10, Surabaya	-7.27703	112.73827	8	
+Perpustakaan SDN Kertagena Laok 1 Kec. Kadur Kab. Pamekasan	Jl. Raya Desa Kertagena Laok, Pamekasan	-7.10491	113.61189	8	
+Perpustakaan FK UWKS	Jalan Dukuh Kupang Barat I 54, Surabaya	-7.28245	112.71056	8	
+Perpustakaan Umum Daerah Sumenep	Jl. Trunojoyo No.2A, Sumenep	-7.00971	113.85820	8	
+Perpustakaan Universitas Muria Kudus	Jl. Lkr. Utara No.17, Kudus	-6.78426	110.86546	8	
+Perpustakaan Fakultas Pertanian Universitas Brawijaya	Jalan Veteran, Malang Kota	-7.95591	112.61317	8	
+Dinas Perpustakaan dan Kearsipan Kabupaten Sumenep	Jl. KH Sajad No.02 A, Sumenep	-7.00986	113.85870	8	
+Perpustakaan Daerah Banyuwangi	Jalan Jaksa Agung Suprapto, Banyuwangi	-8.21643	114.36614	8	
+Perpustakaan Universitas Negeri Malang	Jl. Semarang No. 5, Jawa Timur 65145, Indonesia, Kota Malang	-7.98189	112.62653	8	
+Badan Perpustakaan dan Kearsipan Provinsi Jawa Timur	Jl. Menur Pumpungan No.32, Surabaya, East Java	-7.29748	112.76312	8	
+Perpustakaan Cahaya Gemaharjo	Jl. Raya Pacitan- Ponorogo KM. 47 Desa Gemaharjo Kecamatan T	-8.20000	111.11700	7	
+Perpustakaan Umum Lumajang	Jalan Alun-Alun Selatan 1, Lumajang	-8.13552	113.22311	7	
+Dinas Kearsipan dan Perpustakaan	Jl. KH Wahid Hasyim No.147, Sampang	-7.19041	113.24660	7	
+Kantor arsip&Perpusda Tulungagung	Jalan Ir Bung Tomo 4, Tulungagung	-8.06012	111.90876	7	
+Perpustakaan Daerah Kabupaten Nganjuk	Jalan Diponegoro Mangundikaran Mangun Dikaran Kec. Nganjuk	-7.60272	111.90475	7	
+Perpustakaan SMA Negeri 1 Pule	Jl, Trenggalek	-8.10298	111.57088	7	
+Perpus GatDa	Jalan Rajawali 16, Bojonegoro	-7.14620	111.89368	7	
+Perpustakaan STAIN Ponorogo	Jalan Pramuka Ronowijayan Kec. Ponorogo	-7.86351	111.49262	7	
+Dinas Kearsipan dan Perpustakaan Daerah Kabupaten Grobogan	Jl. Jend Sudirman No.39, Grobogan	-7.07864	110.91640	7	
+Perpustakaan Universitas Wiraraja	Jalan Raya Sumenep KM/40, Pamekasan	-7.14857	113.51105	7	
+Perpustakaan Kabupaten Bojonegoro	Jalan Pattimura 1A, Bojonegoro	-7.16084	111.87852	7	
+Perpustakaan Bahrun Amiq	Jalan Mayangkara 1, Lamongan	-7.18687	112.20746	7	
+Kantor Perpustakaan Arsip and Dokumentasi	Jalan Raya Jabon 190, Mojokerto	-7.48435	112.45591	7	
+Perpustakaan Smansa Cepu	Jalan Diponegoro 55, Blora	-7.14919	111.59230	7	
+Kantor Perpustakaan dan Arsip Kabupaten Pasuruan	Jl. Dr. Soetomo Nomor 101, Pasuruan	-7.60389	112.79572	7	
+Badan Arsip dan Perpustakaan Kota Surabaya	Jl. Dukuh Kupang Barat I / 1 b, Surabaya	-7.27983	112.71139	7	
+Biro Jasa STNK AJP | Perpanjangan pajak, mutasi lintas propinsi, dll	Jl.Manyar Sambongan No.81-B ☎ 24 jam wa 081233333112, Gubeng	-7.28094	112.75985	7	
+Perpustakaan Universitas Kristen Petra	Jalan Siwalankerto No. 121-131, Surabaya	-7.33904	112.73713	7	
+Perpustakaan ITS Surabaya	Kampus ITS Sukolilo, Surabaya	-7.28188	112.79533	7	
+Perpustakaan SMKN 1 Glagah Banyuwangi	Jl Kuntulan No 1, Banyuwangi, East Java	-8.21598	114.34425	7	
+Perpustakaan Proklamator Bung Karno	Jl. Kalasan No. 1, Blitar	-8.08522	112.17577	7	
+Perpustakaan Kampus B	Universitas Airlangga Kampus B, Surabaya	-7.27170	112.75875	7	
+CCPS Corner Perpustakaan Kampus A Universitas Airlangga	Jalan Profesor Doktor Mustopo, Surabaya	-7.26542	112.75693	7	
+Perpustakaan Universitas Wahidiyah	Jl. KH Wachid Hasyim, Kediri Kota	-7.82162	112.00620	7	
+Perpustakaan Kelurahan Pagesangan	Jl. Pagesangan III B No.8, Surabaya	-7.33409	112.70844	7	
+Perpustakaan Desa Gampingan	Jl. Raya Gampingan No.1126, Malang Kabupaten	-8.18686	112.54703	7	
+Perpustakaan Digital Universitas Negeri Malang	Jl. Surabaya No.6, Malang Kota	-7.96565	112.61776	7	
+Ruang Kahuripan, Perpustakaan Kampus C Unair	Universitas Airlangga, Surabaya	-7.26805	112.78469	7	
+Perpus Bank Indonesia	Taman Mayangkara, Surabaya	-7.29420	112.73875	7	
+Dinas Perpustakaan Daerah Kabupaten Lamongan	Jl. Jaksa Agung Suprapto No.65, Lamongan	-7.11104	112.40916	7	
+Perpustakaan LPPM	Universitas Sebelas Maret, Jalan Ir Sutami 36, Surakarta	-7.56241	110.85718	7	
+Perpustakaan Samudra Ilmu MI Muhammadiyah 1 Ujungpangkah	Jalan Sabilillah 2, Gresik	-6.91742	112.55795	7	
+Perpustakaan STKIP PGRI Sumenep	📍Jl Trunojoyo Gedungan Sumenep	-7.02526	113.85503	7	
+Perpus Umum Kabupaten Trenggalek	Jalan Soekarno Hatta, Trenggalek	-8.05306	111.70746	7	
+Perpustakaan SMK Negeri 1 Negara	Jembrana	-8.37227	114.62083	7	
+Perpusda Kab Probolinggo	Probolinggo	-7.76434	113.42209	7	
+Perpus Nasional Bung Karno Blitar	Blitar	-8.08509	112.17575	7	
+Perpustakaan dan Rumah Bermain Madani	Jl. Sumbersari Gg. 4 No.261C, Malang Kota	-7.95514	112.61037	7	
+Perpustakaan Pijar	Jalan Diponegoro 12, Blitar	-8.09665	112.17473	7	
+Perpustakaan Pusat Unisma	Jalan Mayjen Haryono No.193, Malang Kota	-7.93600	112.60675	7	
+Perpustakaan Gajayana	Jl. Gajayana, Malang Kota	-7.94345	112.61015	7	
+Perpustakaan UPH Surabaya	Jalan A. Yani, Surabaya	-7.34574	112.72849	7	
+Dinas Perpustakaan dan Kearsipan Kabupaten Bondowoso	Jalan Jenderal Ahmad Yani 33, Bondowoso	-7.91817	113.81940	7	
+Perpustakaan Pusat UM	Jalan Surabaya 6, Batu	-7.86112	112.50544	7	
+Perpus Umum Pamekasan	Pamekasan	-7.16099	113.48726	7	
+Perpustakaan Ubaya	Tenggilis Mejoyo, Surabaya	-7.32032	112.76814	7	
+Perpustakaan SMA Negeri 1 Panggul	Trenggalek	-8.21771	111.44663	7	
+Perpustakan Lautan Ilmu	Jalan Raya Sumber, RT.47/RW.10, Trenggalek	-8.26458	111.72346	7	
+Perpustakaan Cerdas Desa Bluru Kidul, Sidoarjo	Jalan Balai Desa 1, Sidoarjo	-7.44652	112.69576	7	
+Taman Ekspresi dan Perpustakaan	Jl. Genteng Kali No.67, Surabaya	-7.25730	112.74373	7	
+Perpus Hukot	Mergelo Pulorejo Prajurit Kulon, Mojokerto Kabupaten	-7.46737	112.41834	7	
+Perpustakaan Umum Kec. Kerek	Jalan Raya Sekar 136, Tuban	-6.89848	111.88496	7	
+Perpustakaan Umum Daerah Kota Batu	Jl. Kartini No.14, Batu	-7.87109	112.52521	7	
+Perpustakaan MTsN 3 Jembrana	jalan raya Negara gilimanuk, Jembrana	-8.34745	114.57578	7	
+Perpustakaan Universitas Muhammadiyah Gresik	Gresik	-7.15533	112.61527	7	
+Perpustakaan Cerdas Desa Bluru Kidul, Sidoarjo	Jalan Balai Desa 1, Sidoarjo	-7.45100	112.73752	7	
+Perpustakaan Retno Dumilah Kelurahan Manguharjo	Jalan Hayam Wuruk 62, Madiun	-7.63507	111.50966	7	
+Perpustakaan SMAN 14 Surabaya	Jalan Tenggilis Mejoyo Utara, Surabaya	-7.31495	112.76553	7	
+Perpustakaan Stkip Pgri Pacitan	Jalan Cut Nyak Dien 4A, Pacitan	-8.20410	111.09981	7	
+Perpustakaan Mastrip Kab. kediri	Jalan Gunung Kerinci 7A, Kediri Kabupaten	-7.75522	112.18221	7	
+Perpustakaan Bandiklat Pemprov Jatim	Balongsari Tama, Surabaya	-7.26781	112.67741	7	
+Perpustakaan Dbuku	Jl. Kenongo No.27, Magetan	-7.65508	111.33945	6	
+Perpustakaan Widya Mandala	Banjar Tengah, Jembrana	-8.37049	114.59496	6	
+Perpustakaan Al-Manhal	Perumahan Landungsari Asri Blok D No.77, Malang Kabupaten	-7.92396	112.59646	6	
+Perpustakaan Kampus 2 Universitas Muhammadiyah Sidoarjo	Jl. Raya Gelam No.250, Sidoarjo	-7.49161	112.71098	6	
+Perpustakaan Universitas PGRI Madiun	Jl. Letkol Suwarno lab terpadu unipma, Madiun	-7.63660	111.54227	6	
+Perpustakaan masjid lowayu	lowayu- dukun, Gresik	-6.97768	112.48360	6	
+Perpustakaan SMA Trimurti	Jalan Gubernur Suryo 3, Surabaya	-7.26309	112.74244	6	
+Perpustakaan Santo Yusup Karangpilang	Kebraon Gg 1/6, Surabaya	-7.33698	112.69843	6	
+Perpustakaan Umum Daerah Kabupaten Blora	Jl. A Yani Taman M Sarbini Blora	-6.96668	111.42435	6	
+Perpustakaan Kartini	Jl. Kartini No.73, Sidoarjo	-7.44965	112.72166	6	
+Perpustakaan SMA Negeri 1 Cepu	Jl. Diponegoro No.55, Blora	-7.15059	111.59290	6	
+GBKP Perp.Malang	Jl. Simpang Panji Suroso No.20, Malang Kota	-7.93306	112.65130	6	m
+Perpustakaan MAN 1 Mojokerto	Mojokerto Kabupaten	-7.50949	112.54018	6	
+Perpustakaan Assayyid Muhammad bin Alwi Al-Maliki Al-Hasani Dalwa	Jalan Raya Raci 51, Pasuruan	-7.60516	112.82610	6	
+Perpustakaan SMP Musasi	Jl. Samanhudi, Sidoarjo	-7.45960	112.72092	6	
+Perpustakaan Umum Mastrip Kediri	Jalan Diponegoro, Kediri	-7.81131	112.01093	6	
+Perpustakaan FIP Unesa	Kampus Lidah Wetan, Surabaya	-7.30155	112.67073	6	
+Perpustakaan Idaman	Jalan Raya Panjinawangkung, Trenggalek	-8.23549	111.45541	6	
+Perpus Bundita	Perumahan Panorama Suraresidence, Situbondo	-7.72225	114.00249	6	
+Perpus Bundita	Perumahan Panorama Suraresidence, Situbondo	-7.70680	114.01099	6	
+Perpustakaan UWIKA	Jalan Sutorejo Prima Utara II 1, Surabaya	-7.26054	112.79456	6	
+Perpustakaan Pelangi	Jl diponegoro no 75 desa Sambungmacan kec Sambungmacan, Sragen	-7.36691	111.11436	6	
+Perpustakaan Harapan Bangsa	Belung Buntaran rt3 rw 5 Kec. Poncokusumo, Malang	-8.02564	112.75549	6	
+"Perpustakaan "Melati""	Jalan Ngagel Timur iv/15, Surabaya	-7.28908	112.75140	6	
+Perpustakaan SMP Dharma Mulya	Jalan Raya Dukuh Kupang Barat 50, Surabaya	-7.27766	112.70929	6	
+Perpustakaan SMP Taruna Dra Zaulaeha	Jl. Raya Leces No.A3, Probolinggo Kabupaten	-7.85048	113.22965	6	
+Perpustakaan Pusat UMSIDA	Jl. Mojopahit No.496, Sidoarjo	-7.46707	112.71706	6	
+Perpustakaan UISI	Kompleks PT. Semen Indonesia (Persero) Tbk, Jl. Veteran, Gresik	-7.17122	112.64632	6	
+Perpustakaan Umum Pustaka Gerilya Indonesia	Jl. Dewi Kunti Gg. I No.16-A, Ponorogo	-7.87253	111.47363	6	
+Kantor Perpustakaan Arsip Dokumentasi	Jl. Halim Perdana Kusuma, Kediri Kota	-7.81166	112.01407	6	
+Perpustakaan Stikosa-AWS	Nginden Intan Timur I No.18, Surabaya	-7.30782	112.77219	6	
+Perpustakaan SMPN 2 Kandat	Kediri Kabupaten	-7.91601	112.04517	6	
+Lapangan Panahan Perpani	Tuban	-6.90295	112.04849	6	
+Perpustakaan Widya Mandala	Jalan Dinoyo 42, Surabaya	-7.28137	112.74476	6	
+Perpustakaan Cerdas Desa Jetis	Jl. Raya Jetis, Madiun	-7.70273	111.56715	5	
+Perpustakaan UM Jember	Gumuk Kerang Sumbersari, Jember	-8.17521	113.71706	5	
+Perpustakaan Umum Kabupaten Mojokerto	Jabon Mojoanyar, Mojokerto Kabupaten	-7.49664	112.46506	5	
+Perpusdes Widya Pustaka Jajag	Jalan Ahmad Yani 45, Banyuwangi	-8.43672	114.18111	5	
+Perpustakaan SMAN 1 Pacitan	Jalan Letjen Suprapto 53, Pacitan	-8.20310	111.09290	5	
+Perpustakaan Mutiara Ilmu	Sobowidoro Jl. Raya Trosobo No.2, RW.Sobowidoro, Sidoarjo	-7.37323	112.63987	5	
+Perpusdes Sumber Ilmu Loram Wetan	Jl Cipto Kusumo RT 04 RW 06 Desa Loram Wetan Kec. Jati Kab. 	-6.82306	110.85127	5	
+Badan Perpustakaan Dan Kearsipan Provinsi Jawa Timur	Surabaya	-7.30310	112.74864	5	
+UPT Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.29005	112.77908	5	
+Dinas Perpustakaan dan Kearsipan Kabupaten Pamekasan	Jl. Jokotole No.55, Pamekasan	-7.16092	113.48726	5	
+Perpustakaan Umum	Jl. A. Yani No.18, Probolinggo	-7.76192	113.41746	5	
+Perpus SD Birrul Walidain Muh. Sragen	Jl. Batanghari Sumengko, Sragen Tengah	-7.43252	111.00178	5	
+Kantor Perpustakaan, Arsip, dan Dokumentasi Kabupaten Jombang	Jalan Wachid Hasyim 137 / 142, Jombang	-7.54967	112.23589	5	
+Perpustakaan Daerah Tulungagung	Tulungagung	-8.07227	111.88525	5	
+Perpustakaan Asa	Banyuwangi	-8.36557	114.15767	5	
+Perpustakaan IAIN Madura	Pamekasan	-7.19788	113.47304	5	
+Dinas Perpustakaan dan Kearsipan Kota Batu	Jl. Panglima Sudirman, Batu	-7.86737	112.51485	5	
+Kantor Jasa Pelayanan Perpajakan	Jalan Ir Sutami 29, Kediri	-7.81372	112.03275	5	
+Perpustakaan Narotama	Surabaya	-7.28798	112.77644	5	
+Perpustakaan sidogiri	Sidogiri, Pasuruan	-7.66524	112.83270	5	
+Perpustakaan IAIN Tulungagung	Jalan IAIN Kudusan Plosokandang Kec. Kedungwaru, Tulungagung	-8.07835	111.92761	5	
+Perpustakaan SMP Negeri 2 Plupuh	Jl. Plupuh-Sangiran Km.5, Sragen	-7.45897	110.86588	5	
+Perpustakaan Hidayah	Jalan H Agus Salim No.8, Batu	-7.87867	112.52818	5	
+Dinas Perpustakaan dan Kearsipan Kabupaten Tulungagung	Jl. Urip Sumoharjo No.4, Tulungagung	-8.05985	111.90845	5	
+Perpustakaan Umum Bojonegoro	Jl. Panglima Polim Bojonegoro	-7.15073	111.87859	5	
+Perpustakaan daerah surabaya	Menur pumpungan, Surabaya	-7.30466	112.70483	5	
+perpustakaan STIKES Widyagama Husada	Jalan Taman Borobudur, Malang Kota	-7.93659	112.63360	5	
+Perpustakamar	RT/RW : No.04/03, Malang Kabupaten	-7.84415	112.46954	5	
+Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.28965	112.78483	5	
+Perpustakaan ITS	Kampus ITS Sukolilo, Surabaya	-7.28383	112.79211	5	
+Perpustakaan MA Al-Iman Ponorogo	Jl. Raya Ponorogo Madiun KM 6 Babadan Ponorogo	-7.80827	111.50658	5	
+Perpustakaan Daerah Menur	Jalan Menur Pumpungan, Surabaya	-7.28581	112.77200	5	
+Perpustakaan Daerah Magetan	Magetan	-7.65363	111.33427	5	
+Perpustakaan Bangkalan	Bangkalan	-7.03470	112.75056	5	
+Perpustakaan Universitas Ciputra	Universitas Ciputra, Surabaya	-7.27863	112.68337	5	
+Lapangan Panahan Perpani Pacitan	Jl. WR. Supratman, Pacitan	-8.21167	111.07939	5	
+UPA Perpustakaan Politeknik Elektronika Negeri Surabaya	Jalan Raya ITS, Surabaya	-7.27711	112.79005	5	
+Perpustakaan	Malang	-7.93964	112.63641	5	
+Perputakaan Kementerian Pertanian Balitbang Pertanian Balitkabi Malang	Jalan Kendalpayak 16, Malang	-7.98225	112.62624	5	
+Perpustakaan SMAN 1 Pulung	Jl. Jayengrono No. 36 Pulung, Ponorogo	-7.86961	111.56990	5	
+Perpustakaan SMP Negeri 5 Ponorogo	Jl. Dr. Sutomo No.50, Ponorogo	-7.86773	111.47179	5	
+UPT perpustakaan Universitas Jember	Jember	-8.14918	113.72119	5	
+Perpustakaan Desa Tambak Cemandi	Balai Desa Tambak Cemandi Jalan Tambak Cemandi No. 25 Desa G, Sidoarjo	-7.39336	112.80769	5	
+Perpustakaan Mayangkara	Jl. Bendungan Sutami No.2D, Malang Kota	-7.95716	112.61316	5	
+Perpustakaan Cerdas Mulia MIM 05 Palirangan	Jalan Masjid Nurul Iman 80, Lamongan	-7.30849	112.13120	5	
+Perpustakaan Universitas Ciputra	Universitas Ciputra, Surabaya	-7.28830	112.67619	5	
+Kantor Perpustakaan, Arsip dan Dokumentasi Kabupaten Trenggalek	Jalan Yos Sudarso 14, Trenggalek	-8.05371	111.70451	5	
+Perpustakaan SMADA Lamongan	Jl. Veteran No.1, Lamongan	-7.11518	112.42361	5	
+Perpustakaan 45 surabaya	Jl. Mulyorejo No.184, Surabaya	-7.26388	112.78535	5	
+Perpustakaan UNMUH ponorogo	Jalan Soekarno Hatta 84, Ponorogo	-7.86742	111.46970	5	
+Perpustakaan Setda Kabupaten Ngawi	Jalan Teuku Umar 12, Ngawi	-7.40185	111.44562	5	
+Perpustakaan CintaBaca Sidoarjo	Jl. Teuku Umar II No.31, Sidoarjo	-7.44803	112.71487	5	
+Perpustakaan Asri	Jl. Mawar No.31C, Malang Kota	-7.95722	112.63190	5	

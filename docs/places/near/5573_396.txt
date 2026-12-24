@@ -1,0 +1,101 @@
+MTsN 1 Ponorogo	Jl. Jendral Sudirman No. 24 A Jetis Ponorogo, Josari, PONORO	-7.92671	111.47072	9	
+Smpn 1 Jetis Ponorogo	Jalan Jenderal Sudirman 28a, Ponorogo	-7.92831	111.47134	9	
+Sdn 1 Josari-Jetis Ponorogo	Jalan Jenderal Sudirman 28, Ponorogo	-7.92859	111.47150	9	
+Makaroni Bulan Sabit Ponorogo	Jln. Pengkeran RT 02/RW 02 Dukuh 4 Desa Demangan, Kecamatan , Ponorogo	-7.92289	111.47858	9	f
+Warunkwowkwb_png	Jalan Jenderal Sudirman 75, Ponorogo	-7.92329	111.46879	9	c
+Jagoan Ahe	Jalan Menur 2, Ponorogo	-7.92652	111.47861	9	
+Pondok Jati Jeporo Demangan	Demangan, Siman, rt. 02 rw. 01, Ponorogo	-7.92710	111.47942	9	
+SD Negeri Turi	Turi Jetis Ponorogo	-7.92586	111.46858	9	
+Salon Rosana	Jl. Ki Ageng Kutu, RT.01/RW.01, Ponorogo	-7.93279	111.47685	9	
+SMA Muhammadiyah 3 Ponorogo	Jalan Jenderal Sudirman 72, Ponorogo	-7.93161	111.47472	9	
+Isaku Niki	Jalan S. Sukowati No.22, Ponorogo	-7.93591	111.47779	9	
+Salam Swalayan Jetis	Jl. Ki Ageng Kutu, RT.2/RW.2, Ponorogo	-7.93239	111.47686	9	f
+Angkringan Balindo	Jl. Ki Ageng Kutu, Ponorogo	-7.93020	111.47773	9	c
+Optik Surabaya	Jalan Jenderal Sudirman 65, Ponorogo	-7.92353	111.46892	9	
+Mitra Kencana Cell	Jalan Sukowati 18, Ponorogo	-7.93136	111.47733	8	
+Semangatcomputer	Jalan Jendral Sudirman No.321, Ponorogo	-7.92576	111.47041	8	
+Desa Gupolo	Jalan Sukowati 18, Ponorogo	-7.93123	111.47758	8	
+Kantor Desa Wonoketro	Jalan Jenderal Sudirman 381, Ponorogo	-7.92414	111.46951	8	
+Angkringan Surodeku 42	jln sukowati , jln raya ponorogo trenggalek timur pom jetis	-7.93740	111.47980	8	c
+Polsek Jetis	Jalan Jenderal Sudirman 2, Ponorogo	-7.93290	111.47655	8	
+Bank Mandiri	Jl. Suprapto Sukowati, Ponorogo	-7.93659	111.47945	8	a
+Warung Jangkung	Jl. Ponorogo - Trenggalek, RT.02/RW.01	-7.93225	111.47588	8	f
+Masjid Baiturrohman Setono	Ponorogo	-7.93051	111.47900	8	m
+Jago Juice Dan Es Teler	Jalan Raya Ponorogo-Trenggalek	-7.93411	111.47726	8	f
+X-TEN Shop Ekspres Jetis Ponorogo	Jl. Ustad Sabarudin No.19, RT.02/RW.01, Ponorogo	-7.92622	111.47297	8	
+mtsn1_ponorogo_jetis	Ponorogo	-7.92790	111.47163	8	
+CahayaHafidza & Brothers	Jalan Nakula 2, Ponorogo	-7.93553	111.47575	8	
+Balai Desa Demangan Siman Ponorogo	Balai Desa Demanga, Ponorogo	-7.92294	111.47913	8	
+Pasar Wage Jetis	Jalan Jendral Sudirman, Ponorogo	-7.93346	111.47614	8	f
+Indomaret Jetis	Jl. Jend Sudirman Rt 00 Rw 00, Wonokerto, Jetis, Ponorogo	-7.93248	111.47612	8	s
+Prapatan,,paSar,,jEtisss	Jl Ponorogo - Trenggalek	-7.93275	111.47642	8	f
+Panah Sakti Ponorogo	Jalan Ki Ageng Kutu 2, Ponorogo	-7.92634	111.47893	7	
+Aditama Farm	Jl. Jenderal Sudirman No.24, Ponorogo	-7.92718	111.47070	7	f
+Kali Pentung (vattendrag i Indonesien, Jawa Timur)	Ponorogo	-7.93361	111.46305	7	
+Angkringan 5758	Jetis, Kecamatan Jetis	-7.93246	111.47700	7	c
+HALTE DATA Cellular	Jl. Raya Jetis-Siman, No. 7A, Jetis, Ponorogo	-7.93211	111.47698	7	
+Lab. Komputer - Smpn 1 Jetis	Jetis, Kecamatan Jetis	-7.92859	111.47131	7	
+Nizam Tirta Wash Laundry Jetis Ponorogo	Jl. KH. Mohammad Naim, Ponorogo	-7.92521	111.47060	7	
+Musholla Hidayatulloh Ngotok Jintap Jetis	Jl. K. Jayaniman Jintap Jetis Ponorogo	-7.93315	111.47813	7	m
+Pasar hewan Jetis Ponorogo	Jetis, Ponorogo	-7.93071	111.47793	7	
+Aditama_Jetis	Jalan Jenderal Sudirman 24, Ponorogo	-7.92718	111.47070	7	f
+Kantor Pos Jetis	Jl. Ponorogo - Trenggalek	-7.93478	111.47776	7	
+Masjid Muhammadiyah Baitul Makmur Josari	Jalan Jendral Sudirman, Ponorogo	-7.92318	111.46905	7	m
+Kantor Camat Jetis	Ponorogo	-7.92733	111.47272	7	
+Toko Roti Bethesda	Jalan Jenderal Sudirman 81, Ponorogo	-7.92254	111.46848	7	f
+Koramil Jetis	Ponorogo	-7.92841	111.47224	7	
+Masjid Al-Akbar	Ponorogo	-7.92831	111.47266	7	m
+Puskesmas Jetis	Jalan Jendral Sudirman No.51, Jetis, Ponorogo	-7.93164	111.47502	7	
+PASAR SAPI	Jetis, Ponorogo	-7.93158	111.47620	7	
+Kua Jetis Ponorogo	Jetis, Ponorogo	-7.92806	111.47191	7	
+Desa Turi Jetis Ponorogo	Ponorogo	-7.92707	111.46670	7	
+Notaris PPAT Eka Apriyudi	Seberang Pasar Sapi, Jl. Raya Siman, Ponorogo	-7.93113	111.47745	7	
+Nam putra group	Jalan Jenderal Sudirman 78, Ponorogo	-7.92318	111.46873	6	f
+Banyumilistore	Jalan Raya Ponorogo-Trenggalek 4	-7.92583	111.47031	6	
+Eko Dealer Honda	Jalan Jenderal Sudirman 11, Ponorogo	-7.92616	111.47034	6	
+Angkringan masD	Jl. Kh. Ridwan Hadjir No.329, Ponorogo	-7.92669	111.47108	6	c
+Muhammadiyah Boarding School Jetis Ponorogo	Jl. Ponorogo - Trenggalek	-7.93131	111.47491	6	
+Berl cosmetic ponorogo	jl. harjo pranoto RT. 1 RW. 1 JOSARI JETIS PONOROGO	-7.93628	111.46069	6	
+Cv sarana jaya angkasa	jalan kayu gede no 1 jawa timur, Ponorogo	-7.93778	111.46293	6	
+Musholla Al Hidayah	Turi I, ds, Ponorogo	-7.92369	111.46810	6	m
+Garasi Soer Pring	Dusun Setono Desa Tegalsari Jetis Ponorogo	-7.93130	111.47941	6	
+SMK Jetis 1	Dusun, Ponorogo	-7.92985	111.47346	6	
+SMA Muhammadiyah 3 Ponorogo	Jalan Jenderal Sudirman 72, Ponorogo	-7.92225	111.46839	6	
+Kios Pupuk UD. TANI MULYA Ngasinan	Jalan Gajah Mada 6, Ponorogo	-7.93381	111.47639	6	
+Mertajaya Group	Jalan Gajah Mada 18, Ponorogo	-7.93398	111.47623	6	
+Tasty Crab Ponorogo	Desa, RT.01/RW.01, Ponorogo	-7.92542	111.46943	5	f
+MI Tahfidz & Sains AL-Manshur	Utara Jenang Mirah Ds. Josari Kec. Jetis, Ponorogo	-7.92863	111.47411	5	
+Desa Jetis	Desa Jetis Kecamatan Jetis, Ponorogo	-7.93125	111.47747	5	
+Utomo Tani	jl kh asngari josari jetis ponorogo	-7.92695	111.47121	5	
+Kantor Urusan Agama (KUA) Jetis	Ponorogo	-7.92321	111.46950	5	
+Putra Alam Nursery	Ponorogo	-7.92402	111.46819	5	f
+Lapangan Josari	Ponorogo	-7.92779	111.47105	5	
+May Salon	Jalan Raya Ponorogo-Trenggalek	-7.93599	111.47873	5	
+Warung Kopi Perempatan Jetis	Jetis, Ponorogo	-7.93341	111.47660	5	c
+RM Artomoro	Ponorogo	-7.92739	111.47291	5	f
+IPSI Kabupaten Ponorogo	Jalan Jenderal Sudirman 66, Ponorogo	-7.92358	111.46893	5	
+PKBM Karya Usaha Kecamatan Jetis	Jl. Jawa, Ponorogo	-7.92827	111.47562	5	
+BPR RASUNA Cabang Jetis	National Rte 3, Ponorogo	-7.92858	111.47243	5	a
+Dyva Transport	Tempel Turi Jetis, Ponorogo	-7.92934	111.47102	5	
+Darul Arqom	MI Ayam Jintap, Jalan Kyai Taptojani 1, Ponorogo	-7.93214	111.47885	4	m
+Stasiun Kereta Api	Ponorogo	-7.93382	111.47630	4	
+Bank Jatim Jetis	Jalan Raya Ponorogo - Trenggalek	-7.93475	111.47767	4	a
+Warung Bu Garem	Jl. Gajahmada No.03, Ponorogo	-7.93358	111.47656	4	f
+PO Harapan Jaya	Jalan S. Sukowati Wonoketro Jetis, Ponorogo	-7.93266	111.47610	4	
+Madin Miftahunnajah	Josari Jetis Ponorogo 63473	-7.92736	111.47386	4	
+Depot Sederhana Pak Miskan	National Rte 3, RT.02/RW.01, Ponorogo	-7.93267	111.47614	4	f
+Warkop 35	Jalan S Sukowati, Ponorogo	-7.92983	111.47811	4	c
+Bengkel Tiar Motor	Jl. Ponorogo - Trenggalek, RT.01/RW.01	-7.92822	111.47233	4	
+Nasi Lontong Tahu Bu Enog	Ponorogo	-7.93275	111.47619	4	f
+Sate Gule Kambing Sido Moro	Jl. S. Sukowati Desa Kutu Wetan Kec. Jetis, Ponorogo	-7.93335	111.47652	4	f
+Fitri's Sports	Ponorogo	-7.92684	111.46919	4	
+BFC	Jl. Nasional 3, Ponorogo	-7.92753	111.47169	3	f
+Warung Kopi Biru	Ponorogo	-7.92863	111.47820	3	c
+Bengkel Las karya esa	Jl. Jamkhasari, Ponorogo	-7.92233	111.47974	3	
+Black Garden	Siman, Ponorogo	-7.92374	111.47784	3	
+PAUD Merak. Kompleks Pendopo Kabupaten Ponorogo. Jl. Aloon-aloon utara	Jalan Aloon-aloon utara, Ponorogo	-7.92714	111.47269	3	
+dr. Freni Nawangwulan RT	Jl. Ponorogo - Trenggalek	-7.92627	111.47062	3	h
+endica canary	Jl. Sunan Kalijaga No.12, Ponorogo	-7.92669	111.46870	3	
+Warung Kopi Mbahmin	Ponorogo	-7.93477	111.47609	3	c
+DONNY 88	Jalan Ki Ageng Kutu 43, Ponorogo	-7.92604	111.47916	3	
+Kanalindonesia.com	Jalan Jenderal Sudirman 58, Ponorogo	-7.92379	111.46905	3	

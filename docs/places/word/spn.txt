@@ -1,0 +1,10 @@
+New spn alat pesta	Jalan Sunan Ampel 1, Malang	-7.96479	112.69399	8	
+PT.SPN	Kediri	-7.82831	112.01121	7	
+SPN (Sekolah Polisi Negara) mojokerto	Jalan Raya Bangsal, Mojokerto	-7.49837	112.49065	6	
+Poliklinik SPN Polda Jatim	Jalan Raya, Mojokerto Kabupaten	-7.49850	112.48770	6	h
+Sekolah polisi negara (SPN) mojokerto	Bangsal, Surabaya	-7.25760	112.66228	6	
+Poliklinik Spn Mojokerto	Mojokerto	-7.49864	112.48901	6	h
+Masjid SPN Mojokerto	Mojokerto	-7.49758	112.47914	5	
+Pura Bala Widya Mandira SPN Mojokerto	Jalan Raya Bangsal, Mojokerto Kabupaten	-7.49816	112.49129	5	
+Pura Bala Widya Mandira SPN Mojokerto	Jalan Raya Bangsal, Mojokerto Kabupaten	-7.49898	112.49922	5	
+SPNF SKB Pacitan	Jl. Candi Roro Jonggrang, Pacitan	-8.20853	111.08692	5	

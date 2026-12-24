@@ -1,0 +1,8 @@
+Toko Sariwood	Unnamed Road, Kabupaten Malang	-8.37451	112.68769	9	s
+Toko Jatisari	Jalan Raya Sitiarjo, RT./Rw/RW.11/02, Kabupaten Malang	-8.37483	112.68807	8	s
+Src Toko Ria	Jl.Raya Sitiarjo, Malang Kabupaten	-8.37705	112.68535	7	
+Kantor Desa Sitiarjo	Malang Kabupaten	-8.37551	112.68636	5	
+Pizza Hut	Jalan Bromo, Malang Kabupaten	-8.37308	112.68062	5	f
+Salon Miracle	Unnamed Road, Malang Kabupaten	-8.37979	112.68030	4	
+Dewa Ndaru Carter Mobil	Ds.sitiarjo rt 56/15 Dsn, Malang Kabupaten	-8.37527	112.68112	3	
+Warung Henggar Anugrah	Jl. Raya Sitiarjo, RT.09/RW.02, Malang Kabupaten	-8.37784	112.68475	3	f

@@ -1,0 +1,14 @@
+Lintangan Cafe Resto	Jl. Tumpang, Gubuk Klakah, Poncokusumo, Kab. Malang	-8.02884	112.82236	9	f
+Puspa Home Stay	Jalan Raya 2, Malang	-8.02176	112.83582	9	f
+MTs Darussaadah Gubugklakah	Jl. Raya Gubugklakah, Malang Kabupaten	-8.02393	112.83330	8	
+Ledok Amprong	Desa Gubuk Klakah Kecamatan Poncokusumo Kabupaten Malang, Malang Kabupaten	-8.02923	112.83061	8	
+Tubing Malang	Desa Wisata Gubuk Klakah Kecamatan Poncokusumo, Malang	-8.02505	112.82960	8	
+Instagunungbromo	Lintangan Cafe & Resto, Malang	-8.02890	112.82236	8	
+Homestay Bromo	Desa Wisata Gubuk Klakah Kecamatan Poncokusumo, Malang	-8.02165	112.83643	8	
+Griya Mahar Malang	Jl. Raya Gubugklakah No.283, Malang Kabupaten	-8.02045	112.83812	7	
+Coban Kembar	Desa Duwet Krajan Kecamatan Tumpang Kabupaten Malang	-8.02659	112.83782	7	
+Kali Supiturang		-8.03083	112.83167	7	
+Masjid	Jl Raya Gubugklakan, Malang Kabupaten	-8.02007	112.83885	6	m
+Tour Bromo Tengger	Malang	-8.02201	112.83585	5	
+Piknikbromo	Jl. Raya Gubugklakah No.22, Malang Kabupaten	-8.02442	112.83128	4	
+Tiket Bromo Id	JL.RAYA TUMPANG-GUBUKLAKAH, Malang Kabupaten	-8.02432	112.83141	3	

@@ -1,0 +1,10 @@
+RPA Taman Hati Universitas Katolik Widya Mandala Surabaya	Jl. Mojopahit No.4, Surabaya	-7.28067	112.74415	9	
+RPA Puri Pangan Sejati	jl raya medali no 28x. desa balongmojo kec puri, Mojokerto	-7.50671	112.43931	9	
+RPA Khayla (Pemotongan Ayam)	Jl. Goabar, RT.03 RW07, Lamongan	-6.86943	112.33323	8	f
+RPA Tour and Travel	Jl. Jagiran No.3, Surabaya	-7.25576	112.75869	7	
+RPA Gemilang Inti Sukses	Jl. Raya Cukir Gondek, Gondek, Mojowarno, Jombang	-7.62921	112.28936	7	
+RPA Sungi Wetan Pohjentrek Pasuruan	RPA KRATON, Sungi Wetan, Pasuruan, Jawa Timur	-7.64024	112.86308	7	
+RPA Lengkong	Nganjuk	-7.52425	112.09399	7	
+RPA Jatinom Blitar	Jatinom, Blitar	-8.13704	112.17492	6	f
+RPA Aziz Mubarok	Karanganyar	-7.67137	111.11185	6	f
+RPA Union Karkas	Sukoharjo	-7.74602	110.88176	6	

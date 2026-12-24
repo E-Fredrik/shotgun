@@ -1,0 +1,23 @@
+Ririn JladrenBakso	Dusun Mojogeneng, RT.02/RW.03, Mojokerto Kabupaten	-7.40034	112.45416	9	f
+SMK Negeri 1 Jetis	Jl. Raya Desa, Mojokerto Kabupaten	-7.40241	112.45332	9	
+Bendung regency	bendung jetis, Mojokerto	-7.40111	112.44392	9	
+SDN Bendung 2	Dsn. Bendung, Kec. Jetis, Mojokerto	-7.40110	112.44350	9	
+SDN Mojolebak	Dsn. Dadapan no. 187 Kec, Mojokerto Kabupaten	-7.40211	112.45806	9	
+Bukit Kayoe Putih	Area Hutan, Hutan, Kec. Jetis, Kupang, Mojokerto, Jawa Timur	-7.40332	112.45808	8	
+Angkringan Cak Mas	Jl. Raya Jetis - Wringinanom, Mojokerto Kabupaten	-7.40378	112.45970	8	c
+Toko Aira Putri	Jl. Diponegoro Dusun Pecuk No.Rt 25, Mojokerto Kabupaten	-7.41736	112.44920	8	f
+SDN Kupang 1	Jalan Raya, Waru Gn. Tengah, Kupang,Kec Jetis, Kabupaten Moj	-7.40332	112.45808	8	
+Warung Super OCL	Mojokerto Kabupaten	-7.40009	112.45367	7	
+SMK Negeri 1 Jetis	Jalan Raya Desa Mojolebak, Mojolebak, Mojokerto Kabupaten	-7.40398	112.45896	7	
+Smkn 1 Jetis	Jalan Raya Notulebaic, Mojokerto Kabupaten	-7.40255	112.45330	7	
+kopi gladak ngabar	Ngabar Jetis Mojokerto, Mojokerto Kabupaten	-7.41669	112.44425	5	m
+Toko Hj Sumarlik	Dusun Ketapang, Desa, Mojokerto Kabupaten	-7.41767	112.45673	5	f
+Omega Copy Center	Jalan Raya Belik, RT.05/RW.04, Bendung	-7.40116	112.44223	5	s
+Ririn_JladrenBakso	Mojogeneng Rt.02 Rw.03 Mojolebak, Jetis, Mojokerto	-7.40332	112.45808	5	f
+IRA honda mitra mojokerto	Dsn belik ds bendung kec jetis kab mojokerto	-7.40110	112.44350	5	
+SMKS Persada Jetis	jalan raya, Mojokerto Kabupaten	-7.40239	112.45186	4	
+R jati	Dsn Pecuk, RT.025/RW.009, Mojokerto Kabupaten	-7.41761	112.44951	4	f
+Kasmaji Pratama Supplytama	Jalan Raya Jetis Km 43, Bendung	-7.40855	112.44700	3	
+Sumber Mas. PT	JL. Raya Canggu, No. 1, Jetis, Mlirip, Bendung	-7.40851	112.44712	3	
+Hasil Karya CV	Ds Parengan, Jetis, N/a, Bendung	-7.40856	112.44695	3	
+Cahaya Hidup. PT	Jalan Raya Mlirip Km 45, Bendung	-7.40855	112.44701	3	

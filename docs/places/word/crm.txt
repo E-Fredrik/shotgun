@@ -1,0 +1,25 @@
+Bank BRI CRM - BRI Unit Bangah	Jl. Aryo Bebangah No.240B, Sidoarjo	-7.37003	112.71590	9	a
+Bank BRI CRM - Unit BRI Gunungsari Diponegoro	Jl. Gunungsari No.5, Surabaya	-7.30210	112.72661	9	a
+Bank BRI CRM - BRI Unit Wonoayu	Jl. Raya Wonoayu No.1, Sidoarjo	-7.43858	112.62614	9	a
+Bank BRI CRM	Jl. Raya Kesamben No.30, RT.04/RW.01, Blitar	-8.14639	112.36327	9	a
+Bank BRI CRM Unit Garum	Jl. Raya Garum No.40, RT.2/RW.01, Blitar	-8.07244	112.21851	9	a
+Bank BRI CRM Unit Kuwu	Jl. Surojenggolo No.33, Grobogan	-7.12080	111.12764	9	a
+Bank BRI CRM - Unit BRI Kabuh Jombang	Jl. Raya Babat - Jombang No.20	-7.39798	112.21584	8	a
+Bank BRI CRM - BRI Unit Pakisaji	Jl. Raya Pakisaji No.39, Malang Kabupaten	-8.06418	112.59963	8	a
+Bank BRI CRM - BRI Unit Gladag	Jl. Raya Srono, RT.1/RW.1, Banyuwangi	-8.32721	114.28249	8	a
+Bank BRI CRM Malang Unit Pandaan I	Jl. Patimura No.76, Pasuruan	-7.64976	112.69799	8	a
+Bank BRI CRM Kusumabangsa	Jl. Kusuma Bangsa No.122, Surabaya	-7.25109	112.74990	8	a
+Bank BRI CRM Sugio	Jl. Raya Sugio, RT.3/RW.05, Lamongan	-7.15841	112.28911	8	a
+Bank BRI CRM Unit Papar	Jl. Kediri Kertosono No.50 KOTA ADM, Kediri Kabupaten	-7.69972	112.07764	8	a
+Bank BRI CRM - Malang Unit Beji	Jl. Raya Gondanglegi No.8, Pasuruan Kabupaten	-7.57608	112.72985	8	a
+Bank BRI CRM	Jl. Pucang Sawit No.21, RT.4/RW.10, Surabaya	-7.28465	112.75436	8	a
+Bank BRI CRM	Jl. Randu Agung, Jember	-8.11865	113.39171	7	a
+Bank BRI CRM	Jalan Raya Pugeran 22, Mojokerto	-7.61197	112.48770	7	a
+Bank BRI CRM	Jalan Genteng Besar 26, Genteng, Surabaya, East Java	-7.25886	112.74215	7	a
+Bank BRI CRM	Jalan Sidotopo Lor 125, Surabaya	-7.22980	112.75183	7	a
+Bank BRI CRM BRI Unit Gapura	Jl. Raya Gapura, Sumenep	-6.99703	113.94811	7	a
+Bank BRI CRM - Unit BRI Bareng Jombang	Jalan Dokter Soetomo No.75, Jombang	-7.68313	112.30061	6	a
+Bank BRI CRM Unit Baluk	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.34773	114.57667	6	a
+Bank BRI CRM	Jl. Candi Lontar Kidul No.45, Surabaya	-7.26781	112.66613	6	a
+Bank BRI CRM	JL. Doktor Cipto Mangunkusumo No.13, Jombang	-7.54625	112.23663	5	a
+Bank BRI CRM - BRI Unit Keboan	Jl. Raya Gedek - Ploso, Jombang	-7.45005	112.32643	5	a

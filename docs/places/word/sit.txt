@@ -1,0 +1,610 @@
+Rumah Sakit Aisyiyah Siti Fatimah	Jl. Raya Kenongo No.14, RT.01/RW.01, Sidoarjo	-7.48574	112.65297	9	h
+SIT Al-Uswah Pamekasan	Jl. Lawangan Daya, Pamekasan	-7.15481	113.49434	9	
+Berkat Jaya Situbondo	Jalan Argopuro 49, Situbondo	-7.70846	114.01498	9	f
+Toko Laris Situbondo	Jalan Pangeran Diponegoro 52, Situbondo	-7.70657	113.98981	9	f
+Sitaya Character School	Jalan Kahuripan 12, Malang	-7.97676	112.63303	9	
+MTs Negeri 2 Situbondo	Jalan Raya Panarukan 1, Situbondo	-7.69205	113.93687	9	
+RS Muhammadiyah Siti Khodijah	Jl. Dr. Sutomo No.322, Kediri Kabupaten	-7.80532	112.09196	9	h
+SMK Negeri 1 Panji Situbondo	Jalan Gunung Arjuno 17, Situbondo	-7.70424	114.02235	9	
+KDS Dept. Store Situbondo	Jalan Ahmad Yani 183, Situbondo	-7.70497	114.00892	9	
+Fortuna Florist Situbondo	Utara Komplek Perum Kodim 0823 ( Eks Asrama 514 ) Kotakan Ke	-7.77123	113.99712	9	
+Rumah Sakit Islam Siti Aisyah	Jl. Mayjen Sungkono No.38, RW.40, Madiun	-7.63236	111.51252	9	h
+MTs Negeri 1 Situbondo	Jl. Semeru No.61, Situbondo	-7.70719	114.02067	9	
+Jaya Terang Situbondo	Jalan Irian Jaya 72, Situbondo	-7.70703	114.01041	9	
+Masjid Siti Aminah Al Askar	Jalan Raya Pajarakan, Probolinggo	-7.76774	113.37753	9	m
+Eiger Situbondo	Jalan P B Sudirman 71a, Situbondo	-7.70857	113.98364	9	
+Royal Swalayan Situbondo	Jl. Argopuro No.80, Situbondo	-7.71277	114.01494	9	
+Puskesmas Sitiarjo	Jl. Raya Sitiarjo No.11, Malang Kabupaten	-8.37311	112.67946	9	
+PLB Bina Wiyata Putra Situbondo	Jalan Muhammad Seruji 1A, Situbondo	-7.70957	114.00246	9	
+Pemkab Situbondo	Jalan Pb. Sudirman 1, Situbondo	-7.70689	114.00119	9	
+RS Elizabeth Situbondo	Jl. WR. Supratman No.2, Situbondo	-7.70768	113.99680	9	h
+Bank Mandiri Situbondo	Jl. Jend. Ahmad Yani No.102, Situbondo	-7.70500	114.00915	9	a
+Dinkes Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70935	113.99492	9	
+Siti Eyelash Probolinggo	Jalan Pattimura Gang Tajungan 7A, Probolinggo Kota	-7.74070	113.22200	9	
+Gedung PGRI Situbondo	jl. baluran, Situbondo	-7.72058	114.00057	9	
+BCA KCU Situbondo	Jl. Diponegoro No.68, Situbondo	-7.70902	114.00888	9	a
+Hotel Nirwana Situbondo	jl.raya No.145, Situbondo	-7.72359	113.60705	9	
+SDN Sitirejo Mbuwek	mbuwek, Jl. Raya Sitirejo, Malang Kabupaten	-8.01585	112.61543	9	
+RS Islam Siti Hajar	Jl. Raden Patah No.70 - 72, Sidoarjo	-7.45759	112.72185	9	h
+SAMSAT Situbondo	Jl. Gunung Arjuno, Situbondo	-7.70482	114.02219	9	
+Gadai Mas Situbondo	Hotel Ramayana, Jalan Sepudi 11, Situbondo	-7.70608	114.01164	9	
+Dinas Pendidikan dan Kebudayaan Kabupaten Situbondo	Jl. Madura No.55A, Situbondo	-7.71066	114.01218	9	
+Bapenda Situbondo	Jalan Pb Sudirman 18, Situbondo	-7.70853	113.99708	9	
+Klinik Pratama Sebelas Medika Situbondo	Jl. Wijaya Kusuma, Situbondo	-7.70360	114.00522	9	h
+Bengkel Mobil Sito Pati	Jl. P. Sudirman No.8, Gebyaran, Puri, Kec. Margorejo, PATI	-6.75806	111.01867	9	
+Lembah Sitirejo	Sitirejo Reco Wagir, Malang Kabupaten	-8.01719	112.60579	9	
+San Sui Hotel Mitra RedDoorz Situbondo	Jl. Raya Pasir Putih, Situbondo	-7.69238	113.88818	9	
+Konveksi situbondo	Jalan Wijaya Kusuma 15, Situbondo	-7.70231	114.00140	9	
+Dokter Gigi Bedah Mulut RSI Siti Aisyah Madiun	Jl. Mayjen Sungkono No.38, Madiun	-7.63239	111.51229	9	h
+RSIA Siti Fatimah	Jl. Letjens Suprapto No.55, Probolinggo	-7.76456	113.41253	9	h
+Pengadilan Negeri Situbondo	Jalan Panglima Besar Sudirman 97, Situbondo	-7.70756	113.99864	9	
+SIT Permata Kota Mojokerto	Jalan Tropodo 847A, Mojokerto	-7.48257	112.44656	9	
+Gpdi Tbk Sitiarjo	Jalan Raya Sumbermanjing Wetan 3, Malang	-8.38059	112.67220	9	m
+Kantor Pos Situbondo	Jl. Achmad Yani No.131, Situbondo	-7.70575	114.00542	9	
+Puskesmas Situbondo	Talkandang Timur Talkandang Situbondo	-7.69224	114.00752	9	
+Kantor Pemda Situbondo	Jalan WR Supratman 15A, Situbondo	-7.70705	113.99635	9	
+Dinas Pekerjaan Umum Dan Perumahan Permukiman Situbondo	Jalan Baluran 3, Situbondo	-7.72325	113.99917	9	
+PP. Wali Songo Situbondo	Jalan Basuki Rahmat 7, Situbondo	-7.70194	114.01791	9	
+BRI Situbondo	Jalan Iskandar Muda F25, Situbondo	-7.70617	114.00374	9	a
+SMK Negeri 2 Situbondo	Jl. Talkandang No.68315, Situbondo	-7.69051	114.01040	9	
+Dinas Perpustakaan dan Kearsipan Kabupaten Situbondo	Para'aman, Jl. Kartini No.2A, Situbondo	-7.70780	114.00494	9	
+Siti Khodijah Inpatient Clinic	Jl. Anjasmoro No.42, Blitar	-8.09485	112.16493	9	h
+MA Nurul Musthafa Dusun Blibis Kecamatan Panji Kabupaten Situbondo	Jalan Bukit Putih Dusun Blibis Desa Sliwung, Situbondo	-7.74509	114.02489	9	
+SMP Siti Aminah	blok CC, Jl. Gn. Sari Indah CC Blok CC, Surabaya	-7.31636	112.70573	9	
+DPRD Situbondo	Jl. Kenanga No.1, Situbondo	-7.70228	113.99621	9	
+Sitara Indian Cuisine	Jalan Hayam Wuruk 54, Surabaya	-7.30260	112.72543	9	f
+Ayam Bakar Sitinggil Kediri	JL HOS COKROAMINOTO Pasar Pahing KEDIRI	-7.82290	112.02173	9	f
+SDIT Bina Insan Situbondo	Kp. Patrol RT 02 RW 05 Tokelan Panji (Utara PKM Panji), Situbondo	-7.69294	114.00854	9	
+Rumah Makan Prasmanan Siti Delima Dita	Jl Ahmad Yani No 343 RT 23 RW 03 Desa Karangkates, Malang Kabupaten	-8.15919	112.45923	9	f
+GKJW Sitiarjo	Jalan Raya Sitiarjo, Malang Kabupaten	-8.37346	112.67886	9	m
+Sdk.fx.situbondo	Jalan Mawar 38, Situbondo	-7.70403	113.99754	9	
+Bank Mandiri Situbondo Besuki	Jl. Niaga No.65, Situbondo	-7.73403	113.69199	9	a
+Kantor Pertanahan Kabupaten Situbondo	Jl. Pb. Sudirman No.22 A, Situbondo	-7.70819	113.99860	9	
+Rumah Sakit Siti Khadijah	Jl. Anjasmoro No.42, Blitar	-8.09485	112.16493	9	h
+Kantor BPJS Kesehatan Kabupaten Situbondo	Situbondo	-7.69438	113.99516	9	
+Panti Asuhan Siti Hajar	Jl. Jonggrang II No.8A, Madiun	-7.60435	111.52853	9	
+Indomaret Klatakan Situbondo	Jalan Pasar, Situbondo	-7.70257	113.92139	9	s
+Warung Makan Mbak Siti Aziz Gacing	Jl. Ringroad Timur Ngawi No.24	-7.42648	111.45416	9	f
+Dinas Lingkungan Hidup Kabupaten Situbondo	Jalan Madura 17, Situbondo	-7.70472	114.01299	9	
+Griya Klepon Situbondo	Perum. Panorama Indah Blok G 14, Dusun Pareyaan, Situbondo	-7.72126	114.00196	9	c
+Bismar Ponsel Situbondo	BASUKI RAHMAT, Situbondo	-7.70608	114.00562	9	
+SMA 1 Situbondo	Jalan P B Sudirman 5A, Situbondo	-7.70919	113.99271	9	
+Balai Budidaya Air Payau (BBAP) Situbondo	Jalan Raya Pecaron, Situbondo	-7.68792	113.86223	9	
+Sekawan MOTOR Situbondo	Jalan Pemuda 108, Situbondo	-7.71116	114.01147	9	
+Warung Kopi Mama Siti	Jl. Danau Jonge, Malang Kota	-7.97281	112.66725	9	c
+HW Bakery Situbondo	Jl. Diponegoro No.82-84, Situbondo	-7.70924	114.00916	9	f
+SMK N 1 Kendit Situbondo	Jalan Arjokusumo 2, Situbondo	-7.72241	113.93701	9	
+Sitije Salon	Simbar II, Banyuwangi	-8.45134	114.22750	9	
+Pasar Panji situbondo	Pasar, Situbondo	-7.69880	114.02982	9	c
+seafood.situbondo	Jalan Merak 1, Situbondo	-7.71013	114.00456	9	f
+PP. Wali Songo Situbondo	Jalan Basuki Rahmat 7, Situbondo	-7.69998	114.01904	9	
+Situs Bung Karno Ndalem Pojok	Jalan Pojok 1, Kediri	-7.92536	112.08269	9	
+BTN Kankas Situbondo	Jalan Diponegoro 125, Situbondo	-7.70926	114.00961	9	a
+Gedung Serba Guna Kecamatan Besuki Kabupaten Situbondo	Situbondo	-7.73223	113.69697	9	
+Kantor Pelayanan Pajak Pratama Situbondo	Jl. Argopuro No.41, Situbondo	-7.70901	114.01510	9	
+Hotel Karisma Situbondo	Jl. Banyuwangi No.KM.3,7, Situbondo	-7.69294	114.04676	9	
+Warcofee sitimbul	Jl Raya Juanda Aloha Sebelah Barat Pintu Masuk Wisata Arum D, Sidoarjo	-7.37665	112.74050	9	c
+Apotek Cendrawasih Situbondo	Jl. Diponegoro No.20, Situbondo	-7.70786	114.00704	9	h
+Polres Situbondo	Jl. Pb. Sudirman No.30, Situbondo	-7.70833	113.99783	9	
+Siti Salon Spa	Jl Semboro, dsn Semboro Salakan Semboro lor Jember, utara je	-8.21166	113.44708	9	
+Batik Rengganis Situbondo	Jalan Raya Bungatan 6, Situbondo	-7.75431	113.80280	9	
+RM Sego Tewel Mbak Siti Kamto	Jl. Tambak Romomerang, Merang, Tambakromo, Pati	-6.88059	111.04467	9	f
+Sitangsu Cafe	Jl. Raya Punten No.1-3, Batu	-7.84135	112.52802	9	c
+Masjid Ummul Mukminin Siti Khodijah Ngandul	Ngandul rt.05, Ngandul, Sumberlawang, Sragen	-7.31377	110.86372	9	
+SMK Ibrahimy Panji Situbondo	Jalan Ijen 1, Situbondo	-7.70758	114.01373	9	
+Pondok Pesantren Darus Sholihin Situbondo-Jawa Timur	Jl.PP Sudirman Depan Kantor Pemda Situbondo	-7.70950	113.98975	9	
+SMK Daerah Situbondo	Jalan Basuki Rahmat 261, Situbondo	-7.69953	114.02475	9	
+SMPN 2 Situbondo	Jl. Bondowoso, Situbondo	-7.73666	114.01364	9	
+Rihlah Saidah Situbondo	Jalan Basuki Rahmat 2, Situbondo	-7.70245	114.01675	9	
+Kampung Kerapu Situbondo	Jalan Raya Klatakan, Kendit	-7.69671	113.89602	9	
+Kampung Kerapu Situbondo	Jalan Raya Klatakan, Kendit	-7.70014	113.90224	9	
+Wahana Express Agen Sumber Kolak Situbondo	Perumahan Panorama Indah, Situbondo	-7.69917	113.97022	9	
+POLSEK Mlandingan - Situbondo	Jl. Raya Pasir Putih, Situbondo	-7.73919	113.75964	9	
+Bank Danamon Situbondo	Jalan A Yani 171, Situbondo	-7.70521	114.00802	9	a
+Sit Al Ibroh	Jl. Masjid Patemon Gg. III, Pamekasan	-7.16975	113.48496	9	
+Situs Candi Terung	Unnamed Road, Sidoarjo	-7.39475	112.62026	9	
+Rumah Sakit Bersalin Siti Mariam	Jl. DR. Wahidin No.101, Malang Kabupaten	-7.84819	112.69646	9	h
+MIN 1 Situbondo	Jl. Bendung Bile No.1, RT.4/RW.11, Situbondo	-7.69688	114.01654	9	
+BPBAP Situbondo	Jalan Raya Wringin Anom 5A, Situbondo	-7.68468	113.87054	9	
+YDSF Situbondo ; Lembaga Amil Zakat dan Wakaf Nasional	Perum panji permai, blok E No.16, Situbondo	-7.70772	114.02074	9	
+Sekretariat Daerah Kabupaten Situbondo	Jl. Pb. Sudirman No.1, Situbondo	-7.70727	114.00179	9	
+SiTi Rejo snow wash	Jl. Tegalrejo - Maitan, Grobogan	-6.95715	111.10125	9	
+Rs. Siti Khadijah	Jalan Pahlawan 20, Sidoarjo	-7.34630	112.70084	9	h
+SIT Kudus Suzuki Mobil Plat H&K Terpercaya, Mas Damar 089527048262	Jl. Raya Pati - Kudus No.KM.3, Salam Kidul, Dersalam, Kec. B	-6.80438	110.86845	9	
+Biru Cafe Situbondo	Jl. Semeru, Situbondo	-7.70173	114.01953	9	c
+Warung becek Bu Siti	Selatan Pasar Singgahan, Tunggulrejo, Singgahan, Tuban	-7.00837	111.78624	9	f
+AHASS Jaya Terang Satu Situbondo	Jl. Irian Jaya No.17, Situbondo	-7.70607	114.01070	9	
+Apt Roxy Situbondo	Jalan Kenanga 30, Situbondo	-7.70241	113.99731	9	
+Sitopia Bakery	Jl. Mayjen HR. Muhammad No.26 Kavling 382, Surabaya	-7.28516	112.69714	9	f
+Sigit Computer - Situbondo	Jl. Cemp. No.18, Situbondo	-7.70918	113.99653	9	
+Situansan	Komplek Pergudangan dan Perkantoran ANGTROPOLIS, Jl. Margomu, Surabaya	-7.23538	112.68372	9	
+Situbondo Playstation & Rental Sepeda Listrik	Jalan Diponegoro No.1/1 Belakang HW bakery yg timur sungai, , Situbondo	-7.71074	114.00916	8	
+Kabupaten Situbondo	Situbondo	-7.69874	113.99963	8	
+Pegadaian Situbondo	Jl. Achmad Yani, Situbondo	-7.70589	114.00431	8	
+sitnurulislamkrembung	Jalan Pg Krembung 1, Sidoarjo	-7.50907	112.62302	8	
+Warung Makan Mbak Siti	Jl. KH. Agus Salim, Tuban	-6.89181	112.05766	8	f
+Daikin Situbondo	Jl. Raya Wringin Anom No.78, Situbondo	-7.70918	113.97555	8	
+SD Islam Siti Hajar	Jl. Slamet Riyadi No.10A, Madiun	-7.62532	111.53631	8	
+Siti Ginoek	Jl. Irian Jaya No.85, Sidoarjo	-7.42040	112.72698	8	
+Nasi Pecel Ponorogo Bu Siti	Jl. Musi, Surabaya	-7.28671	112.73353	8	f
+PLN UP3 Situbondo	Jl. Cemp. No.35, Situbondo	-7.71257	113.99709	8	
+Siti Soendari Bike Park	Unnamed Road, Krajan Dua, Burno, Senduro, Lumajang Regency, 	-8.05902	113.04028	8	
+Warung madura bu sita	Jalan Raya Dukuh Kupang Barat 4, Surabaya	-7.28733	112.70753	8	f
+KB-TK Siti Hajar	Jl. Saxophone No.25, Malang Kota	-7.92871	112.60754	8	
+Hanif Yamaha Situbondo	Jalan Basuki Rahmat 136, Situbondo	-7.70194	114.01849	8	
+SDN Sitimerto	Jl. Rahayu, Kediri Kabupaten	-7.77129	112.08602	8	
+Jamu Siti Ara	Jl. Imam Bonjol Bawah Gg. I Jl. Imam Bonjol No.16, Batu	-7.87827	112.53244	8	
+Masjid Siti Aminah	Permata Safira Regency lidah kulon, Surabaya	-7.30209	112.69002	8	m
+Pondok Miftahul Huda Pacitan - Situs Resmi	Jln.Cucak Rowo No.25 Dusun Mojo Desa Wiyoro Kecamatan Ngadir, Pacitan	-8.21990	111.32172	8	
+Tas Anyaman Nduk Siti	Jl. Kalipait, Banyuwangi	-8.54507	114.30578	8	
+Kedai Ngapak Lik Sitar	Jl. Raya Jelidro No.53, Surabaya	-7.26699	112.65937	8	f
+SD Negeri 1 Sitirejo	Jl. Sitirejo Temu No.1064, Malang Kabupaten	-8.02647	112.60720	8	
+Kantor Desa Sitirejo	Jalan Raya Temu, RT.002/RW.003, Malang Kabupaten	-8.02048	112.61101	8	
+Puskesmas Panji - Kabupaten Situbondo	Jl. Raya Mangaran No.02, Situbondo	-7.69439	114.03284	8	
+Rumah BUMN Situbondo	Jl. Sucipto No.2B, RW.02, Situbondo	-7.70551	114.00599	8	
+Alun-Alun Situbondo	Jalan Jenderal Ahmad Yani, Situbondo	-7.70680	114.00546	8	
+SIT BIC	Jl. Rajawali II No.84, Pasuruan	-7.66966	112.90015	8	
+Sitrans	Jl. Cipunegara No.11A, Surabaya	-7.29357	112.73190	8	
+Rumah Bersalin Siti Aisyah	Jl. Raya Panglima Sudirman No.65, Probolinggo	-7.75387	113.21634	8	
+Reza Suzuki SIT	Jalan halmahera, Blora	-6.97043	111.39587	8	
+TK Aisyiyah 4 Situbondo	Jl.Raya Bondowoso Rt.13 Rw.05 Kotakan Tengah Situbondo (6831	-7.73790	114.01287	8	
+Cabdin KP Situbondo	Jalan Ikan Paus 40, Probolinggo	-7.74008	113.21619	8	
+Apotek Sitiarjo	Jl. Ps, Malang Kabupaten	-8.37317	112.67844	8	
+Smkn 2 Situbondo	Jalan Sucipto 163, Situbondo	-7.69051	114.01040	8	
+Musollah Siti Hajarjl Srigadinglowokwaru Malang	Jl.srigading.lowokwaru, Malang	-7.95220	112.62217	8	
+SMAN 2 Situbondo	Jl. Anggrek No.1c, Situbondo	-7.70220	113.99551	8	
+SMP Negeri 1 Arjasa, kab. situbondo	h, Banyuwangi	-7.96065	114.39774	8	
+SIT Al-Mufidah	Desa Beton Menganti, Gresik	-7.27446	112.54535	8	
+Smk Al Hasyimy Ibrahimy Bantal Asembagus Situbondo	Jl Raya Bantal rt/rw: 006/002 Desa Bantal Asembagus, Situbondo	-7.80315	114.23894	8	
+Site Office Ruko WOW-Sawojajar Malang	Jl. Raya Sawojajar Blok NY-2 No.16-17, Malang Kota	-7.97732	112.65491	8	
+TK Siti Padmirah	Jl. Piere Tendean, Pacitan	-8.19051	111.09976	8	
+Mbokde Siti	Dusun Kedung Bendo Desa, Tulungagung	-8.09377	111.91103	8	f
+Masjid Ar Rahmah Situbondo	Jl.Wijaya Kusuma Gg.04, Situbondo	-7.70328	114.00322	8	
+Rumah Sakit Mata Situbondo	jl. PB. Sudirman No.05 RT2/RW2, Kelurahan Patokan, Situbondo	-7.70922	113.98978	8	h
+Rumah Makan Muslim Bu Siti	Jl. Katulampo, Jembrana	-8.36814	114.61989	8	f
+RA Siti Hajar	Jl. Mawar No.02, Madiun	-7.62220	111.53001	8	
+Basecamp PSTI Situbondo RM. PK. Eko Seafood	Jln Raya Wringin Anom, Situbondo	-7.70378	113.96033	8	f
+Rs.Siti Miriam Lawang	Jalan Dr Wahidin 101, Malang	-7.84832	112.69669	8	h
+An Namiroh Travelindo Cabang Resmi Situbondo	7XW6+8V7, Baratkebon, Wringinanom, Kec. Panarukan, Kabupaten	-7.64404	113.98927	8	
+Griya Siti Rumah Gamis Tuban	Perumahan Griya Jenggolo Permai 1, Tuban	-6.83302	111.99895	8	
+Masjid Siti Maryam	Jl. Cendrawasih No.46, Madiun Kota	-7.63795	111.51527	8	m
+Masjid Al-Jihad Situbondo	Jalan Basuki Rahmat 221, Situbondo	-7.69960	114.01482	8	m
+Nebula Situbondo	Jl. Argopuro No.6, Situbondo	-7.70453	114.01492	8	
+Sentra Abon Bu Siti	No Jl. Patmosusastro No.102A, Surabaya	-7.29139	112.72927	8	f
+Madek Phone (Service Hp Situbondo)	Jl. Basuki Rahmat Rt. 2 Rw. 7 Kec. Panji, Situbondo	-7.70169	114.01325	8	
+Pondok Pesantren Al Mutamakkin Sitiaji	TLAPAK SITIAJI SUKOSEWU BOJONEGORO	-7.27341	111.95290	8	
+Angkringan sito kopi	Jl. Jend. Ahmad Yani No.149, Ponorogo	-7.87788	111.46958	8	c
+Sompil Ayam Jawi Mbak Siti	Jl. R. A. KARTINI, Trenggalek	-8.05479	111.71279	8	f
+UP Dishub Situbondo	Jalan Semeru 12, Situbondo	-7.70798	114.01575	8	
+Kementerian Agama Kab. Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70986	113.99567	8	
+Kementerian Agama Kab. Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70966	113.98982	8	
+Warung Mak Siti	Jl. Kedung Asem No.27, Surabaya	-7.32038	112.77612	8	f
+Pasir Putih Situbondo	Bungatan, Situbondo	-7.71097	113.81197	8	
+SIT Insantama Tuban	Jl. Karang Indah Timur, Tuban	-6.90798	112.05144	8	
+Warung Nasi Bu Siti	Jl. Serma Dohir, RT.2/RW.1, Lumajang	-8.09246	113.08835	8	f
+Dinas Koperasi dan Usaha Mikro Kab. Situbondo	Jalan Sucipto 158, Situbondo	-7.69640	114.00898	8	
+Kedai Lontong Sayur Pecel Bu Siti	Jalan Kenanga, Jember	-8.16965	113.69455	8	f
+Villa Utama Residence Situbondo	Jl. Cermee, Semanggi, Klampokan, Kec. Panji, Kabupaten Situb	-7.70680	114.01099	8	
+An Namiroh Travelindo Cabang Resmi Situbondo	7XW6+8V7, Baratkebon, Wringinanom, Kec. Panarukan, Kabupaten	-7.71631	114.00020	8	
+DPMD Kab. Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70929	113.98936	8	
+DPMD Kab. Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70986	113.99567	8	
+Rumah Bekam Hijamah Care Situbondo	Jalan Basuki Rahmat 10, Situbondo	-7.69922	114.02267	8	h
+Agen NASA siti aisyah	Sidonganti Kutorejo Pandaan, Pasuruan	-7.65274	112.70753	8	
+Sitimbul Laundry	Jalan Letjen Surapto Gang 1, Tulungagung	-8.06675	111.91032	8	
+Masjid Siti Suci Nur Rohmah	Jl. Gajah Magersari Perum Magersari Permai No.61211, Sidoarjo	-7.44408	112.71254	8	m
+Ponpes Salafiyah Islam Dawuhan Situbondo	Jalan Sucipto 99, Situbondo	-7.69564	114.00784	8	
+Rujak Kambang Sitti	Lebak Utara, Bangkalan	-6.93843	112.83659	8	f
+Rumah Bekam Hijamah Care Situbondo	Jalan Basuki Rahmat 10, Situbondo	-7.69979	114.01826	8	h
+BKAD Kabupaten Situbondo	Jalan Raya Wringin Anom 1, Situbondo	-7.70929	113.98936	8	
+Camilan Grosir Situbondo	Jalan Basuki Rahmat 1, Situbondo	-7.69541	114.03773	8	
+SD Negeri 05 Sitiarjo	JL. Raya Sitiarjo No.2, RT.023/RW.05, Kabupaten Malang	-8.25110	112.69436	8	
+Warung Mbak Siti	Jl. Raya Gucialit, RT.06/RW.07, Lumajang	-8.03768	113.13306	8	c
+SMAN 1 Situbondo	Jalan P B Sudirman 5A, Situbondo	-7.70835	113.99422	8	
+TOKO ADIL Situbondo	Jalan Perumahan Panji Permai 17, Situbondo	-7.70436	114.02502	8	f
+TOKO ADIL Situbondo	Jalan Perumahan Panji Permai 17, Situbondo	-7.70088	114.03465	8	f
+Darmo Harapan Regency Site	Blk. RY Blok No.1, Surabaya	-7.26959	112.69045	8	
+VIAR MOTOR Situbondo	jln Pemuda, Situbondo	-7.71087	114.01165	8	
+Desa Sitimulyo Pati	Ds. Sitimulyo, Kecamatan Pucakwangi, Pati	-6.86837	111.21582	8	
+PSC 119 Kabupaten Situbondo	Jl. Pb. Sudirman No.14, Situbondo	-7.70915	113.99521	8	
+Ponpes Salafiyah Islam Dawuhan Situbondo	Jalan Sucipto 99, Situbondo	-7.70117	114.00459	8	
+Griya sehat purnama situbondo	Situbondo	-7.70643	114.01675	8	
+Sanggar Siti Nurbaya	Jalan Kutilang no.66 Rewwin, Jl. Kutilang No.66, Sidoarjo	-7.34772	112.75638	8	
+Dinas Pertanian Kab. Situbondo Jln Merak	Jln Merak, Situbondo	-7.70989	114.00130	8	
+RA Siti Masithoh Sendang	Kec. Sendang, Tulungagung	-7.94275	111.82858	8	
+Jengkoang Camp Site	Giripurno Bumiaji, Batu	-7.86641	112.52370	8	
+Pasar Burung Sabtoan Situbondo - Jalan Semeru Situbondo	Jl.semeru, Situbondo	-7.70660	114.01800	8	f
+Baluran Situbondo	Banyuputih - Situbondo	-7.70139	114.00401	8	
+Ayam Bakar Sitinggil Kediri	JL HOS COKROAMINOTO Pasar Pahing KEDIRI	-7.82128	112.02654	8	f
+De Sitinggil	Jl. De Sitinggil No. 01, Jember	-8.14810	113.71032	8	
+Inspektorat Kabupaten Situbondo	Plaosan Patokan Situbondo	-7.70837	114.00215	8	
+Bawaslu Situbondo	Jalan Madura 17, Situbondo	-7.70533	114.01255	8	
+RS Siti Khadijah Sepanjang	Sepanjang, Sidoarjo	-7.43855	112.68291	8	h
+Museum Balumbung Situbondo	Situbondo	-7.74995	114.21307	8	
+Dinas Perhubungan Kabupaten Situbondo	Situbondo	-7.70863	114.01713	8	
+SIT Mutiara Insan	Gg. 5 No.21, Blora	-7.14407	111.59114	8	
+Al cafe Situbondo	Jl. Anggrek No.126, Situbondo	-7.68943	113.99441	8	c
+Wisata Situbondo	Jalan Hasan Assegaf, Nomer: 711A, Dawuhan, Situbondo, Jawa T	-7.70616	114.00418	8	
+Studio Jalanan Situbondo	DUSUN KRAJAN DESA BENELAN LOR, Banyuwangi	-8.29036	114.28191	8	
+ROXY Supermarket Situbondo	Situbondo	-7.70174	114.01929	8	f
+Golkar Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70986	113.99567	8	
+Ristiyono Suzuki SIT Kudus	Kudus	-6.80425	110.86839	8	
+Situs Trowulan	Jombang	-7.48000	112.37000	8	
+BNI Situbondo	Jalan Argopuro, Situbondo	-7.70620	114.01506	8	a
+Warung siti	Jl. Raya Patemon No.68, Bangkalan	-7.07282	112.83649	8	s
+Ikan Bakar Barramundi Resto Pasir Putih Situbondo	Kendit	-7.69248	113.88939	8	f
+Percetakan Sitom Grafika	Jalan Kenanga 60, Sragen	-7.42811	111.01350	8	
+MAN 2 Situbondo	Jalan Argopuro Gang 5 No. 55, Mimbaan, Panji, Situbondo	-7.70731	114.01467	8	
+Aqiqah Situbondo Aqiqah Qolbu	Situbondo	-7.68912	114.03355	8	
+Stasiun Situbondo	Situbondo	-7.71400	113.99517	8	
+MIN 1 Situbondo	Jl. Bendung Bille No.01 Curah Jeru - Panji, Situbondo	-7.70504	114.00301	8	
+GraPARI Telkomsel SITUBONDO	Jl. Kenanga No.94, Situbondo	-7.70301	113.99963	8	
+SitiZhu accesorries id	sitizhu workshop, Mojokerto	-7.51570	112.46018	8	
+Gedung PKK Kabupaten Situbondo	Jl. Moh. Seruji, Situbondo	-7.70838	114.00120	8	
+GPIB Jemaat Surya Kasih Situbondo	Jalan Pb. Sudirman Plaosan Patokan Kec. Situbondo	-7.70828	113.99857	8	m
+Kecamatan Situbondo	Jalan WR Supratman 1, Situbondo	-7.70461	113.99850	8	
+Panti Asuhan Tahfidzul Qur'an Yayasan Siti Winafiah	Jalan Gayung Kebonsari VIII Gang Buntu 147, Surabaya	-7.32468	112.72379	8	
+Site Perbanas Surabaya	Nginden Semolo 34 36, Surabaya East Java	-7.29942	112.76459	8	
+SPBU Banyuwangi Situbondo TAC	Jl. Raya Situbondo KM 17, Ds. Bangsring, Kec. Wongsorejo, Ja	-8.06563	114.41853	8	g
+Golkar Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70959	113.98970	7	
+Sat Binmas Polres Situbondo	Jalan P B Sudirman 23, Situbondo	-7.70789	113.98277	7	
+PDAM Tirta Baluran Kab. Situbondo	Jalan P B Sudirman 2, Situbondo	-7.70718	113.98009	7	
+Lapangan Sitiarjo	Sitiarjo rw 02, Malang Kabupaten	-8.38015	112.68185	7	
+Warung Soto Blembem Bu Siti	Ponorogo	-7.89154	111.39277	7	f
+Sitondi Utama Sentosa	Jalan Letjen S Parman 108, Malang Kota	-7.95157	112.63887	7	
+Dusun.Galingan Desa.Sopet Jangkar Situbondo	jln Kayumas arjasa situbondo	-7.71371	113.96987	7	
+Fortuna Cafe - FRTN (Cafe / Coffee Shop Tengah Kota Situbondo + Ricebo	Jl. Wijaya Kusuma No.4, Situbondo	-7.70286	114.00020	7	c
+PT. BPR Tridana Kencana - Kantor Pusat Situbondo	Jalan Basuki Rahmat 235, Situbondo	-7.70186	114.01772	7	a
+Central Park Melati (complex site H-25)	Komplek Perum Griya Melati Indah, Central Park Melati (CPM), Blitar	-8.10774	112.16669	7	
+Warung Makan Bu Siti	Unnamed Road, Blitar	-8.05605	112.33209	7	f
+Ekspedisi Cabe "istighfar",panarukan,situbondo	Kilensari, Situbondo	-7.69848	113.93773	7	
+Warung Pojok Situbondo	Jalan Diponegoro 2, Situbondo	-7.70745	114.00677	7	f
+Bismar Ponsel Situbondo	Jus Lampu Merah, Jalan Basuki Rahmat 255, Situbondo	-7.70370	114.01282	7	
+Pondok Pesantren Tanjung Rejo Mangaran Situbondo	Mangaran, Situbondo	-7.65400	114.04332	7	m
+Kantor Advokat Pengacara Siti Maisaro dan Rekan	Magetan	-7.74180	111.34422	7	
+Dermaga panarukan Situbondo	Situbondo	-7.69839	113.93468	7	
+Radio SBI FM Situbondo	Jl. Tembus Baru No. 90 Sumberkolak, Situbondo	-7.72627	113.99883	7	
+Pasar Desa Sitiarjo	Timur pasar Sitiarjo Rt 23 Rw 05, Malang Kabupaten	-8.37286	112.67632	7	
+Pengujian Kendaraan Bermotor ( Uji Kir ) Situbondo	Jl. Basuki Rahmat No.126, Situbondo	-7.70327	114.01676	7	
+Gunung Sitatang	Wonogiri	-7.72056	111.15585	7	
+Pelabuhan Kalbut Situbondo	Situbondo	-7.62450	114.01297	7	
+Muhammadiyah Situbondo	Jalan Basuki Rahmat 221, Situbondo	-7.69960	114.01482	7	
+Rm Sariasih - Wonorejo Situbondo	Situbondo	-7.92504	114.38642	7	f
+Pondok Pesantren Tanjung Rejo Mangaran Situbondo	Mangaran, Situbondo	-7.66341	114.04156	7	m
+Kb Imanuel Situbondo	Jalan Anggrek 54, Situbondo	-7.69896	113.99561	7	
+Warung Makan "Enak Tenan" Bu Siti	Jalan Imam Bonjol 27, Mejayan	-7.54945	111.66079	7	f
+Chamid Suzuki SIT	Jalan Gajah Mada 10, Grobogan	-7.09405	110.90688	7	
+Sate Ayam Asli Madura Bu Siti	Jl. Diponegoro, Purwodadi	-7.10062	110.91306	7	f
+Sitio Laundry	Sadakan Pringanom Masaran, Kecamatan Masaran	-7.46672	110.92448	7	
+Toko Sumber Rejeki Bu Siti	Jalan Raya Beantas 121, Jombang	-7.45226	112.23779	7	f
+Sate Gule Tangunan Hj Siti Nur Khasanah	Jalan Raya Sambiroto 10, Mojokerto	-7.53390	112.46349	7	f
+Masjid Siti Walidah	Griya Ahmad Dahlan, Plumbungan, Kecamatan Karangmalang	-7.42986	111.03999	7	m
+Abl King Situbondo	Kp.Krajan RT.02 RW.05, Kecamatan Kapongan	-7.67361	114.06142	7	f
+AKADEMI KEBIDANAN SITI KHODIJAH	Jalan raya rame pilang, Wonoayu	-7.44637	112.66486	7	
+Notaris & Ppat Bastian Sitegar, S.h., M.kn	Ruko Plaza Graha Famili D-12A, Kel. Pradahkalikendal, Kecamatan Dukuhpakis	-7.29309	112.67677	7	
+Sitara Indian Cuisine Restaurant	Jl. Hayam Wuruk No. 54A, Wonokromo	-7.30116	112.72551	7	f
+Baby Sitter PT Anak Sejahtera	Jalan Krukah Selatan XII A 7, Surabaya	-7.29461	112.75292	7	
+Kantor Notaris SITARESMI PUSPADEWI SUBIANTO, SH	Jalan Kebonrojo nomor 2-CC, Surabaya	-7.24338	112.73891	7	
+SMK Negeri 1 Situbondo	Jln. Baluran No. 17 Kotakan - Situbondo	-7.73196	114.00879	7	
+Bank BRI Situbondo	Jl. Achmad Yani	-7.70503	113.99530	7	
+KPP Pratama Situbondo	Jalan Argopuro No. 41, Situbondo	-7.70921	114.01553	7	
+SPBU Situbondo	Jl PB Sudirman, Situbondo	-7.70868	113.98706	7	g
+Eiger Store Situbondo Kota	Jl. PB Sudirman Situbondo, Kecamatan Situbondo	-7.70689	114.00133	7	
+Bank BRI Situbondo Tlp(O8II342428)	Jl. Achmad Yani	-7.70915	114.00864	7	a
+ATR BPN Situbondo	Jalan Pb. Sudirman 22, Situbondo	-7.70819	113.99863	7	
+Labuan Resort Pasir Putih Situbondo	Jl Raya Situbondo, Kecamatan Bungatan	-7.68695	113.83460	7	
+SMK Bina Nusantara Situbondo	Jalan Raya Tribungan 13, Situbondo	-7.74020	113.76691	7	
+Oleh Oleh "Malang" Situbondo	Jl Basuki Rahmat, Situbondo	-7.70444	114.01075	7	f
+BRI Situbondo Cs_0811342428	Jl. Achmad Yani No.123, Situbondo	-7.68472	114.01418	7	
+FIF Group Cabang Situbondo	Jalan Wijaya Kusuma 68, Situbondo	-7.70374	114.00578	7	
+Sat Binmas Polres Situbondo	Jalan P B Sudirman 23, Situbondo	-7.70938	113.98963	7	
+Kelas 8B SMPN 1 Situbondo	Jalan Panglima Besar Sudirman No. 5, Situbondo	-7.68911	114.03199	7	
+BIZ PONSEL SITUBONDO Toko Handphone, Komputer, Laptop	Jalan Basuki Rahmat 153, Situbondo	-7.70373	114.01281	7	
+Warung Ikan Bakar Bu Siti, Pantai Watu Ulo	Kompleks Pasar Pantai Watu Ulo, Ambulu	-8.42444	113.56219	7	f
+Warung Nasi Pecel Bu Siti	Jalan Mas II 01, Kediri	-7.76440	112.17450	7	f
+Siti cafe magetan	Tawang Anom, Magetan	-7.64685	111.31714	7	c
+Rumah Hardjo Situn	tegalarum, Kecamatan bendo	-7.65831	111.48270	7	c
+Depot Lalapan Mbak Siti Kenanga	Jalan Kenanga, Jember	-8.16911	113.69429	7	f
+Freedom sablon kaos situbondo	Jalan Basuki Rahmat 40, Situbondo	-7.70338	114.01376	7	
+Kursus Komputer Situbondo	Jalan Raya 93, Situbondo	-7.76409	114.00063	7	
+RSIA Siti Aisyah Pamekasan	Jalan KH Amin Jakfar V/7, Pamekasan	-7.15460	113.47907	7	h
+Regency Site	Jalan Raya Satelit Selatan, Surabaya	-7.26889	112.68986	7	
+Apotek Kimia Farma Situbondo	Jl. Basuki Rahmat No.162B, Situbondo	-7.70344	114.01344	7	h
+Sitipol Polres Sumenep	Jalan Urip Sumoharjo 35, Sumenep	-7.01497	113.87032	7	
+Kejaksaan Negeri Situbondo	Jl. Basuki Rahmat No.1A, Situbondo	-7.70064	114.02136	7	
+GPdI Situbondo	Jalan Ahmad Yani 100, Situbondo	-7.70494	114.00888	7	m
+Klinik Siti Suaibah	Sidoarjo	-7.37348	112.59612	7	h
+Freedom sablon kaos situbondo	Jalan Basuki Rahmat 40, Situbondo	-7.70194	114.01791	7	
+Gereja Bathel Situbondo	Jalan Raya Wringin Anom, Situbondo	-7.70922	113.98740	7	m
+Desa Sumberejo Banyuputih Situbondo	Situbondo	-7.76001	114.26464	7	
+Pasir Putih Situbondo	Bungatan, Situbondo	-7.69764	113.82453	7	
+Situs Petirtaan Dewi Sri Simbatan, Magetan	Desa Simbatan, Kecamatan Nguntoronadi, Magetan	-7.68606	111.44257	7	
+Uptd Terminal Situbondo	Situbondo	-7.70687	114.01212	7	
+Pasir Putih, Situbondo, Jawa Timur	Situbondo	-7.72017	113.80423	7	
+Villa Saghara situbondo	Dsn. pesisir, bletok, bungatan, situbondo	-7.72842	113.79459	7	
+Villa Saghara situbondo	Dsn. pesisir, bletok, bungatan, situbondo	-7.69319	113.82880	7	
+Hotel RenggaNis,Situbondo	Situbondo	-7.69511	113.82770	7	
+Kampung Kerbau Situbondo	Jl Raya Tanjung Pecinan, Situbondo	-7.63304	114.03893	7	
+Villa Saghara situbondo	Dsn. pesisir, bletok, bungatan, situbondo	-7.72196	113.80160	7	
+Dermaga panarukan Situbondo	Situbondo	-7.70567	113.93674	7	
+Curah Jeru Barat Panji_Situbondo	Situbondo	-7.69716	114.01632	7	
+Basecamp SKC Situbondo	Perumahan Permata Green Hill B5-06 Situbondo	-7.64700	113.98385	7	
+Basecamp SKC Situbondo	Perumahan Permata Green Hill B5-06 Situbondo	-7.72233	113.99429	7	
+Lugundang,situbondo	Situbondo	-7.68467	113.99541	7	h
+White Beach, Situbondo, East Java	Situbondo	-7.69677	113.82404	7	
+Pantai Pasir Putih Situbondo - Jawa Timur	Situbondo	-7.69748	113.94062	7	
+DPC Partai Demokrat Kabupaten Situbondo	Jl. Sucipto No.106, Situbondo	-7.69455	114.00972	7	
+Gunung Argopuro Situbondo	Desa Baderan, Kecamatan Sumbermalang, Situbondo	-7.99849	113.61304	7	
+SIT Bina Mulia Kediri	jln Makam, Kediri Kabupaten	-7.90656	111.94650	7	
+Muhammadiyah Situbondo	Jalan Basuki Rahmat 221, Situbondo	-7.70166	114.01778	7	
+Vila Utama Raya Situbondo	Utama Raya, Situbondo	-7.72414	113.62037	7	
+RM Utama Raya Situbondo	Jl. Raya Probolinggo-Situbondo	-7.72429	113.62024	7	
+Jalan Anggrek 125 Situbondo	Situbondo	-7.69065	113.99402	7	
+MTs N 3 Situbondo	Jl. Raya Banyuwangi	-7.84781	114.15075	7	
+Pantai Kerapuh Situbondo	Situbondo	-7.68741	113.87602	7	
+STKIP PGRI Situbondo	Jalan Argopuro 7, Situbondo	-7.70431	114.01489	7	
+Office Site Brabowan, Desa Brabowan Kec. Gayam Kab. Bojonegoro	Bojonegoro	-7.16867	111.69376	7	
+Plafon Pvc Pati Sitirejo	Jalan Sitirejo 3, Pati	-6.87593	111.03876	7	
+Sithip Farm Lereng Kawi	Jln.Raya Ampelgading. Selorejo. Blitar	-8.13511	112.41672	7	
+Sitna Fashion	Kios Pasar Legi No. 02, Jl. Ps. Legi No.Desa, Magetan	-7.55959	111.45095	7	
+Rs Aisyiyah Siti Fatimah Jl Raya Kenongo Tulangan	Sidoarjo	-7.48572	112.65289	7	h
+KPU Kabupaten Situbondo	Situbondo	-7.71055	114.00690	7	
+Vila Utama Raya Situbondo	Utama Raya, Situbondo	-7.72224	113.62183	7	
+Perum Puri Pratama Situbondo	Jalan Baluran, Situbondo	-7.72217	113.99995	7	
+KUA Kec. Situbondo	Situbondo	-7.70758	114.01373	7	
+Klinik Pratama Rawat Inap Muhammadiyah Siti Fatimah	Jl. Jend A. Yani No.34A, Kediri Kabupaten	-7.76539	112.19642	7	
+Bappeda Situbondo	Plaosan Patokan Situbondo	-7.70863	114.00142	7	
+Roda Mas Motor Situbondo	Jalan Ahmad Yani 185, Situbondo	-7.70459	114.00940	7	
+LKP Smart Computer Situbondo	Jalan Gunung Arju 3, Situbondo	-7.70435	114.01978	7	
+Pondok Pesantren Salafiyah Syafiiyah Sukorejo Banyuputih Situbondo	Jalan Khr Syamsul Arifin 1, Situbondo	-7.74815	114.27518	7	
+Sithip Farm Lereng Kawi	Jln.Raya Ampelgading. Selorejo. Blitar	-8.14041	112.42663	7	
+Meubel bang hasyim situbondo	Situbondo	-7.69047	114.06483	7	
+Smas Siti Aminah Pekalongan Sampang	Bunga Manis Bistah Pakalongan Sampang	-7.07736	113.26755	7	
+Tomb of Siti Fatimah Binti Maimun	Jl. Raya Manyar, Gresik	-7.11998	112.59538	7	
+Siter Agrowisata dan Edukasi PG Purwodadi	Glodok, Karangrejo, Magetan	-7.57031	111.42358	7	
+Pangkalan GL situbondo	Jl. Argopuro, Situbondo	-7.71087	114.01513	7	
+Kantor Pemda Situbondo	Jalan Ahmad Yani 100, Situbondo	-7.70763	114.00546	7	
+Petilasan Jalan Tembus Sumberkolak Situbondo	Jalan Tembus Sumberkolak, Panarukan, Situbondo	-7.72537	114.00536	7	
+Pasar Baru Asembagus Situbondo	Situbondo	-7.74989	114.21586	7	
+Upt-Pk Situbondo	Situbondo	-7.70070	114.02031	7	
+Ds. Sitiarjo, Kec.Sumbermanjing Wetan, Kab.Malang	jl.sitiarjo no.68, Malang Kabupaten	-8.38248	112.68057	7	
+Office Site Brabowan, Desa Brabowan Kec. Gayam Kab. Bojonegoro	Bojonegoro	-7.15653	111.70017	7	
+Posko Tagana Kabupaten Situbondo	Situbondo, Krajan Patokan, Patokan, Situbondo, no 54	-7.69907	113.99564	7	
+Pantai Banongan Jangkar Situbondo	Asembagus	-7.72199	114.23077	7	
+Dukuh Bataan Kalimas Besuki Situbondo	Mushola Al-Barokah, Bataan, Kalimas, Probolinggo Kabupaten	-7.74402	113.69527	7	m
+Pom Bensin Situbondo	Probolinggo	-7.79085	113.28262	7	g
+UD. Siti Barokah	Grobogan	-7.07936	111.09578	7	
+Maqom Syekh Maulana Ishaq Pacaron Pasir Putih Situbondo	Situbondo	-7.68222	113.86771	7	
+Pusat Gerobak Angkringan Situbondo, WA 0813 2777 6519	Situbondo	-7.70322	114.01500	7	
+Mako Damkar Situbondo	Jalan Madura 17, Situbondo	-7.70493	114.01318	7	
+Masjid Nurul Anwar Curah Jeru Kec. Panji Kab.situbondo	Situbondo	-7.69614	114.01514	7	m
+Puncak Bukit Dieng, Sitûbondo	Situbondo	-7.72496	114.00526	7	
+Rumah Sakit Asembagus Situbondo	Asembagus Jawa Timur, Situbondo	-7.74980	114.22466	7	h
+Jl. Pelabuhan Kalbut Semiring Situbondo	Situbondo	-7.62895	114.02103	7	
+Jl. Pelabuhan Kalbut Semiring Situbondo	Situbondo	-7.70139	114.00401	7	
+Balai Desa Banyuputih , Kec.banyuputih , Situbondo - Jawa Timur	Asembagus	-7.76312	114.24089	7	
+Balai Desa Banyuputih , Kec.banyuputih , Situbondo - Jawa Timur	Asembagus	-7.76700	114.23520	7	
+Persada Land Situbondo	Patokan, Situbondo	-7.70198	114.00500	7	
+Panji Kidul Kec Panji Situbondo	Situbondo	-7.71055	114.03886	7	
+Sitirejo Temu, Wagir, Malang	Malang	-8.01838	112.61166	7	f
+Bloro barat Besuki situbondo	Rawan barat, Situbondo	-7.73775	113.68790	7	
+Plant Site SemenGresik Rembang	Desa Tegaldowo Kec. Gunem, Rembang	-6.86313	111.45912	7	
+Rest Area SPBU, Hotel & Villa Utama Raya Banyuglugur, Situbondo	Utama Raya, Situbondo	-7.72398	113.62050	7	
+Dinas Peternakan dan Kesehatan Hewan Kabupaten Situbondo	Jl. Pb. Sudirman No.77c, Situbondo	-7.70912	113.98643	7	
+Sokparse Asembagus Situbondo	Situbondo	-7.75057	114.23092	7	
+Yayasan Pendidikan Miftahul Ulum Jangkar Situbondo	Desa Jangkar Kec. Jangkar, Situbondo	-7.72891	114.20909	7	
+Korwil Pendidikan Kecamatan Situbondo	alamat, Jl. Wijaya Kusuma No.7, Situbondo	-7.70064	114.00490	6	
+MAN 1 Situbondo	Jalan Pulau G Demaas 8, Situbondo	-7.73659	113.71160	6	
+Distributor SR12 Herbal Skincare Situbondo	Jl.Olahraga,Utara RSUD Besuki Situbondo	-7.73276	113.70049	6	
+Toko Devi Situbondo	Perumahan Permata Arjuna Blok . Sadewa No.16, Situbondo	-7.70209	114.02798	6	
+Situansan.id	Jalan Kalianak Barat 73, Surabaya	-7.22930	112.70322	6	
+Warung Buku Situbondo	Perumahan Vila Bukit Asri No. H12, Sumber Kolak, Panarukan -	-7.70139	114.00401	6	
+Kecamatan Mlandingan Situbondo	Situbondo	-7.76184	113.78736	6	
+Pelabuhan Kalbut Situbondo	Situbondo	-7.62322	114.01920	6	
+PCNU Situbondo	Jl. Madura No.79, Situbondo	-7.70698	114.01269	6	
+Smkn 1 Situbondo	Situbondo	-7.73153	114.01158	6	
+J&T Express Situbondo	Jalan Kenanga 45, Situbondo	-7.70271	113.99850	6	
+SMP Negeri 3 Situbondo	Jalan Talkandang 3, Situbondo	-7.69186	114.00697	6	
+Sijile Beach Situbondo	Desa Sumberwaru, Kecamatan Banyuputih, Kabupaten Situbondo	-7.81985	114.31116	6	
+CV Anugerah situbondo	jl basuki rahmat, Situbondo	-7.70403	114.01195	6	
+Ayam goreng jakarta situbondo	Jl. Basuki Rahmat No.517, Situbondo	-7.70073	114.02206	6	f
+Sego Sambel Mbak Siti	Jl. Pagerwojo No.10, Sidoarjo	-7.44244	112.71412	6	f
+SD Negeri Sitirejo	Pati	-6.87389	111.03739	6	
+Laundry mbak siti	perum Kepuh asri blok J no.30 Kertosono nganjuk	-7.59940	112.09249	6	
+Balai Desa Kilensari, Panarukan, Situbondo	Situbondo	-7.69672	113.93884	6	
+YAFKAR Jangkar Situbondo	Masjid At Taqwa, Jl. Dahlia, Kp. Pasar Nangka RT/RW: 02/04, Situbondo	-7.72701	114.21827	6	
+BRI Cabang Situbondo	Jalan Jenderal Ahmad Yani, Situbondo	-7.70374	114.00578	6	a
+Rutan Situbondo	Jalan Jakfar 3, Situbondo	-7.70651	114.00630	6	
+stadion Gelora Moh Saleh Situbondo	Jalan Kenanga, Situbondo	-7.70401	113.95114	6	
+Ra Food Situbondo	ada Ikan Hias, Jl gunung arjuna, Mimbaan tengah Ke Utara SDN, Situbondo	-7.70301	114.02056	6	f
+SIT Permata Mulia	Mojokerto Kabupaten	-7.50135	112.43318	6	
+Mie Yami Yami Situbondo	Depan Bank Sampah gang ke Selatan, ada pertigaan belok kanan, Situbondo	-7.69487	113.99148	6	f
+Pendopo Kabupaten Situbondo	Jl. Kartini No.01, Situbondo	-7.70785	114.00562	6	
+CV Anugerah situbondo	jl basuki rahmat, Situbondo	-7.69321	114.04429	6	
+NDS Adira Finance Cabang Situbondo	Jalan Basuki Rahmat 129, Situbondo	-7.70378	114.01128	6	
+BLK Situbondo	Jalan Basuki Rahmat 357, Situbondo	-7.69998	114.02341	6	
+Warung Buku Situbondo	Perumahan Vila Bukit Asri No. H12, Sumber Kolak, Panarukan -	-7.71610	114.00008	6	
+pasar Lemah Duwur Dan Sitirejo	Malang	-8.02515	112.60600	6	f
+Wahana express situbondo	Jalan Anggrek 88, Situbondo	-7.69194	113.99444	6	
+Polsek Kendit Situbondo	Jl. Raya Pasir Putih, Situbondo	-7.73472	113.92891	6	
+Kantor Pemerintah Kabupaten Situbondo	Jalan P.B. Sudirman 1, Situbondo	-7.70735	114.00163	6	
+Situs Guo	Seketi, Balongbendo, Sidoarjo	-7.42223	112.56937	6	
+Situs Sumur Sakti	Dusun Beloh, Desa Beloh Rt/Rw 03/01 Kec. Trowulan Kab. Mojok	-7.56008	112.40417	6	
+Ymci Chapter Situbondo	Jalan Argopuro 101, Situbondo	-7.71087	114.01511	6	
+Baznas Situbondo	Jalan Pb Sudirman 18, Situbondo	-7.70890	113.99451	6	
+Sit Cafe	Jalan Wr. Supratman 102, Probolinggo Kota	-7.74760	113.22069	6	c
+SMK Daerah Situbondo	Jl. Basuki Rahmad No. 261 Situbondo	-7.70669	114.00533	6	
+Situs Sirah Keteng	Bedingin Sambit Ponorogo Jawa Timur	-7.98139	111.48934	6	
+Balai Veteran Situbondo	Situbondo	-7.70691	114.00391	6	
+Lapangan Sitirejo	Malang Kabupaten	-8.02321	112.60242	6	
+Sego Sambel Bu Sita	Jalan Abdul Rahman, Sidoarjo	-7.36730	112.76038	6	f
+Itsna CellShop Situbondo	Situbondo	-7.70198	114.00500	6	
+PC IPNU IPPNU Situbondo	Jl. Madura No.86, Situbondo	-7.70632	114.01264	6	
+SD Negeri Sitiaji Sukosewu	Kapas	-7.26945	111.94981	6	
+Kantor LP Maarif NU Situbondo	Jl. Madura No.79,RW.02, Situbondo	-7.70712	114.01276	6	
+Situs Patirtaan Ngawonggo	Jl. Rabidin, RT 04 - RW 03, Dusun, Malang Kabupaten	-8.07953	112.70451	6	
+Mlandingan - Situbondo	Situbondo	-7.70139	114.00401	6	
+Balai Desa Kilensari, Panarukan, Situbondo	Situbondo	-7.69659	113.93953	6	
+Kantor Pemda Situbondo	Jalan Ahmad Yani 100, Situbondo	-7.70518	114.00861	6	
+GOR Baluran Situbondo	Karangasem Patokan Situbondo	-7.70924	113.99557	6	
+Pondok Pesantren Nurul Abror Taman Sumbermalang Situbondo	Jalan Cempaka 2, Situbondo	-7.70893	113.99648	6	
+Lancar Jaya Motor Situbondo	Jln Sucipto-Olean, Tenggir Barat, Tenggir, Panji, Situbondo,	-7.70590	114.00526	6	
+Apotek Siti Farma	Jl Lidah Kulon No 116 Surabaya	-7.31352	112.65181	6	h
+Agen Nasa siti aisyah, sidonganti kutorejo pandaan	dukuh kutorejo pandaan, Pasuruan	-7.64916	112.70418	6	
+Kampung Nelayan Resort Situbondo	Jalan Raya Surabaya-Situbondo No.Km 189	-7.69642	113.93993	6	
+Dinas Penanaman Modal Pelayanan Terpadu Satu Pintu Kabupaten Situbondo	Jl. Pb. Sudirman Timur GOR Baluran No.20, RT.000/RW.000, Situbondo	-7.70874	113.99589	6	
+Masjid Siti Aisyah	Jalan Suromulang Dalam IV, Mergelo, Surodinawan, Mojokerto Kota	-7.48873	112.42046	6	m
+Pecel Bu Siti	Permata Jingga, Malang	-7.92170	112.62130	6	f
+Kantor Notaris dan PPAT Siti Muniroh	Jalan Hos Cokroaminoto 53, Kudus	-6.80785	110.85560	6	
+Polsek Kapongan RES Situbondo	Jl. Raya Situbondo - Banyuwangi No. 48 Kesambirampak Kaponga	-7.68898	114.05251	6	
+Rumah Sakit Bersalin Sitti Khodijah	Jalan Masjid 24, Blitar Kota	-8.09561	112.16458	6	h
+Polres Situbondo	DPR Kabupaten Situbondo, Jalan Kenanga 1	-7.70206	113.99628	6	
+Warung Mbak Siti Blijon	Jl. Makmur No.09, Sidoarjo	-7.38812	112.75084	6	f
+Besuki situbondo jawa timur	situbondo jawa timur	-7.70707	114.01205	6	
+Situbondo Plaza	Jl. Hasan Assegaf, No 711 A, Dawuhan, Situbondo	-7.70139	114.00401	6	
+SMK Islam Siti Khodijah Gulbung Pangarengan	Sampang	-7.21827	113.19803	6	
+Situs Sendang Agung ꦱꦶꦠꦸꦱ꧀ꦱꦼꦤ꧀ꦣꦁꦲꦒꦸꦁ	Dusun Jaretan, Urang Agung, Sidoarjo	-7.44077	112.66843	6	
+Uma Guesthouse & Cafe Situbondo	Jl. Pb. Sudirman No.10, Situbondo	-7.70912	113.99430	6	
+Situbondo Sports Centre	Jl. Tembus Baru, Situbondo	-7.72878	114.01089	6	
+Balai Perikanan Budidaya Air Payau Situbondo	Jl. Raya Pecaron, Kec. Panarukan, Situbondo	-7.68474	113.87078	6	
+Desa kandang situbondo	desa kandang situbondo	-7.70847	114.01736	6	
+SD Negeri Sitiaji Sukosewu	Kapas	-7.27016	111.94981	6	
+Arjuna Land - Sita	Jalan Kertanegara 5B, Malang	-7.89055	112.66772	6	
+RA/BA/TA Siti Khadijah	Jl. Makam No.30, Batu	-7.88965	112.54931	6	
+R&D Syngenta Indonesia Site Papar Kediri	Kediri Kabupaten	-7.70687	112.11456	6	
+Sewa Kamera Situbondo	Jl. Hisnul Muhaimin, Situbondo	-7.68658	114.02386	6	
+Law Office Janaek Situmeang & Partners	Komplek Plaza Segi 8, Jl. Pattimura No.1, Surabaya	-7.27579	112.69618	6	
+Rest Area Bang Asem Situbondo	Jalan probolinggo-situbondo	-7.69544	113.89544	6	
+Situs Biting	Kutoreneon, Sukodono, Lumajang	-8.09348	113.23477	6	
+Kabupaten Situbondo	Kabupaten Situbondo, Jawa Timur, Ngawi	-7.39754	111.38811	6	
+Sari Suzuki SIT	JL RAYA PATI - JUWANA KM 1 KALIDORO PATI SAMPING ADA SWALAYA	-6.75169	111.05344	6	
+PAC Sitqon Pakong	Pamekasan	-7.03940	113.55846	6	
+Masjid siti amari anas	Jl. Wonorejo Sel. IV No.142, Surabaya	-7.31541	112.79942	6	m
+Taman Makam Pahlawan Situbondo	Jalan Pemuda, Krajan Mimbaan, Mimbaan, Situbondo	-7.71287	114.01369	6	
+Desa kandang situbondo	desa kandang situbondo	-7.70590	114.00526	6	
+KPP Pratama Situbondo-Situbondo	Jalan Basuki Rahmat 235, Situbondo	-7.70204	114.01640	6	
+Warung makan situbondo	Jl. Raya Pasir Putih No.376, Situbondo	-7.73958	113.77002	6	f
+Situbondo Resto & Cafe	Jalan P B Sudirman 39, Situbondo	-7.70825	113.99689	6	c
+Dinas Kependudukan dan Pencatatan Sipil Kab. Situbondo	Jalan Sucipto 57, Situbondo	-7.70519	114.00645	6	
+ADIRA Finance Situbondo-Basuki Rahmat	Jalan Basuki Rahmat 126, Situbondo	-7.70348	114.01267	6	
+Siti Fatimah distributor NASA Surabaya	Surabaya	-7.23021	112.67793	6	
+Situbondo Resto & Cafe	Jalan P B Sudirman 39, Situbondo	-7.70911	113.99277	6	c
+Bidan Praktek Mandiri Siti Alfiyah	Jl. Tambak Dalam Baru II No.4, Surabaya	-7.24711	112.70850	6	h
+Warung Bunda Siti	Jl. K.H. Hasyim Ashari, RT.03/RW.03, Pasuruan	-7.66952	112.91934	5	f
+Paud Pkk Sitimerto	Jl. Melati, Kediri Kabupaten	-7.76612	112.08643	5	
+Masjid As Salam Kotakan Situbondo	Kotakan Tengah, Situbondo	-7.72484	114.01213	5	m
+Rumah Sakit Ibu dan Anak Sitti Aisyah	Jalan Pacar Keling 15, Surabaya	-7.25901	112.75658	5	h
+Sambel Pecel BU SITI Khas Kediri 0813 9133 8918	desa paron rt19 rw 07, Kediri Kabupaten	-7.80678	112.05469	5	
+Rumah Sakit Bersalin Siti Aminah	Jalan Semolowaru Utara I 16, Surabaya	-7.30175	112.77908	5	h
+Kopi Mas Situbondo	Situbondo	-7.68217	114.00282	5	c
+Bandeng Siti Sampurno Kota Malang	Jalan Silikat 63, Malang	-7.95821	112.64748	5	f
+Taman Kembang Kopi Situbondo	Kotakan, Situbondo	-7.72238	114.01269	5	c
+Warung Lontong Siti Kebon	Blora	-6.92058	111.36433	5	f
+Adira Finance Situbondo Bondowoso	Jalan Basuki Rahmat 126, Situbondo	-7.70348	114.01267	5	
+Tanah kavling modern Lembah sitirejo wagir Malang	jl. Raya Reco Sitirejo Wagir, Malang	-8.01719	112.60565	5	
+Situs Sekar petak Tambakromo cepu	Jl.cepu-randubaltung,Tambakromo, Blora	-7.15425	111.57883	5	
+Lapangan Syech Siti Jenar	RT.017/RW.002, Bojonegoro	-7.19398	111.97469	5	
+Majlis Arrasul Situbondo	Jl.Raya PB Sudirman Desa Wringin Anom Kec. Panarukan, Situbondo	-7.70114	113.95290	5	
+An Namiroh Travelindo Situbondo	UD Ababil Furniture, Jl. Raya Wringin Anom, Baratkebon, Wrin	-7.69657	113.94062	5	
+Warung Bagoes Banyuputih Situbondo	Jl.Raya Banyuwangi, Sukorejo, Situbondo Phone 087757787499 /	-7.70139	114.00401	5	c
+Situsmudahjebol	Jl Perintis perang kemerdekaan, Sukoharjo	-7.57951	110.90054	5	
+SMP Kristen Imanuel Situbondo	JL.Anggrek, Situbondo	-7.67915	113.99686	5	
+Situs Sekar petak Tambakromo cepu	Jl.cepu-randubaltung,Tambakromo, Blora	-7.15527	111.57458	5	
+Siti Inggil	Jalan Basuki Rahmat 106-128, Surabaya	-7.26779	112.74118	5	f
+IMCP Krian Site	Ds Sidomojo, Sidoarjo	-7.39482	112.59154	5	
+Sekretariat Daerah Kabupaten Situbondo	Jalan Pb. Sudirman 1, Situbondo	-7.70996	113.99245	5	
+Water Boom Situbondo	Langai Sumber Kolak Panarukan, Situbondo	-7.73082	114.00225	5	
+BPBD Kabupaten Situbondo	Jalan Cendrawasih 32, Situbondo	-7.71065	114.00726	5	
+Siti Hinggil Papuma	Jember	-8.43608	113.55307	5	
+Panti Asuhan Siti Masyithoh	Jalan Raya Mantup, Lamongan	-7.27130	112.35699	5	
+Wisma Rengganis Situbondo	Situbondo	-7.70681	113.99626	5	
+Situs Goa Suci	D. Wangun, Kec. Palang, Kab. Tuban	-6.89965	112.15926	5	
+Megadata Situbondo	Jalan Talkandang 3, Situbondo	-7.69304	114.00925	5	
+Bank BRI Unit Situbondo 2	Jl. Pb. Sudirman No.5, Situbondo	-7.70883	113.99350	5	a
+Ponpes nurul huda paowan panarukan situbondo	Ponpes nurul hudah paowan panarukan situbondo	-7.71631	114.00020	5	
+Gunung Argopuro, Situbondo Jawa Timur		-7.73827	113.75224	5	
+Ratih Stokist MSI Situbondo	Jalan Sucipto 10, Situbondo	-7.70590	114.00526	5	
+Ponpes nurul huda paowan panarukan situbondo	Ponpes nurul hudah paowan panarukan situbondo	-7.64404	113.98927	5	
+Yayasan Siti Hajar	Jalan Raden Patah 70, Sidoarjo	-7.45738	112.72310	5	
+Warung Pecel Nganjuk Bu Siti	desa Jl. Raya Segenggeng, Malang Kabupaten	-8.07742	112.62566	5	f
+Ma'had Aly Salafiyah Syafi'iyah Situbondo	Jl. KHR. Syamsul Arifin, Situbondo	-7.74301	114.27814	5	
+Trowulan Archaeological Site and Trowulan Museum	Jalan Mojopahit 13, Mojokerto	-7.45731	112.44476	5	
+Astra Daihatsu Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70855	113.99456	5	
+Astra Daihatsu Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70775	113.98196	5	
+Kabupaten Situbondo	JANGKAR, Situbondo	-7.74756	114.17677	5	
+Hotel Sido Muncul 1 Situbondo	Situbondo	-7.73356	113.72179	5	
+Opek AC, Situbondo Jawa Timur	Jl. Cempaka III Krajan Timur Belakang Kantor Desa Sumberkola, Situbondo	-7.71220	113.99680	5	
+Sitqon Sidoarjo	jln raya mojosantren, Sidoarjo	-7.39960	112.59235	5	
+Mie Ayam Mbak Siti Ponco	Tuban	-7.10518	111.86063	5	f
+LAZ Sidogiri Situbondo	Situbondo	-7.70395	114.00571	5	
+Marketing Adira Situbondo - Bondowoso	Jalan KH Wahid Hasyim 168, Bondowoso	-7.91321	113.83109	5	
+Situbodo	Ponok Pesantren Assalam Bindung Sumberanyar Banyuputih, Situbondo	-7.75799	114.29369	5	
+sitibarokah104	Jalan Gurah 1 5, Kediri Kabupaten	-7.81419	112.08853	5	
+Akademi Kebidanan Siti Khodijah Muhammadiyah Sepanjang	Sidoarjo	-7.45104	112.71176	5	
+Desa Sumberkolak, Panarukan, Situbondo	blok i-5, Situbondo	-7.72528	113.99330	5	
+Desa Sumberkolak, Panarukan, Situbondo	blok i-5, Situbondo	-7.71855	113.99105	5	
+PWK Kabupaten Situbondo	jl Tembus Baru Perum Villa blok B nomer 01 Sumberkolak Panar	-7.71855	113.99105	5	
+PWK Kabupaten Situbondo	jl Tembus Baru Perum Villa blok B nomer 01 Sumberkolak Panar	-7.70919	113.99271	5	
+Sitqon Pusat	Sampang	-7.13172	113.31991	5	m
+SMPN 2 Kendit Situbondo Jawa Timur Indonesia	Jl. Raya Kendit, Situbondo	-7.75122	113.92473	5	
+UPT PPD Situbondo Bapenda Prov Jatim	68322, Situbondo, Indonesia	-7.70556	114.02279	5	
+SMPN 6 Situbondo	Area Sawah Talkandang Situbondo	-7.67243	113.99976	5	
+Rumah Dinas Bupati Situbondo	Jl. Kartini No.19, Situbondo	-7.70878	114.00532	5	
+Bakso Lava Situbondo	Es Degan Pabrik Gula Panji Situbondo, Jalan Raya Asembagus 4	-7.69541	114.03770	5	f
+Sitimulyo lr.2A no 22	Sitimulyo, Lrg. 2A No.22, Blora	-7.14309	111.59090	5	
+Bok tengah prbtasan Kwadungan Gambang ngulon sitik enk bok	Jl. Ken Arok, Kediri Kabupaten	-7.79364	112.02391	5	
+Situs Desa Watu Jagul Selopanggung	Semen	-7.85166	111.92127	5	
+Kantor Desa Sitiarjo	Malang Kabupaten	-8.37551	112.68636	5	
+AKBID Ibrahimy Sukorejo Situbondo	Sukorejo, Situbondo	-7.75598	114.27393	5	
+Pura Situbondo	Perumahan Panorama, Situbondo	-7.72243	114.00124	5	
+TA Siti Khodijah Plososetro	Ds Plososetro, Pucuk	-7.08396	112.29018	5	
+Forum Anak Kabupaten Situbondo	Baf, Jalan P B Sudirman 8, Situbondo	-7.70967	113.98969	5	
+Pelabuhan jangkar situbondo	Situbondo	-7.69278	114.07515	5	
+Sitty Property	Jalan Danau Limboto Utara VIII L/6, Malang	-7.96798	112.66269	5	
+Sitinjau jurang ampel	Lumbangrejo, Pasuruan Kabupaten	-7.69622	112.63091	5	
+Sitinjau jurang ampel	Lumbangrejo, Pasuruan Kabupaten	-7.66643	112.69968	5	
+Lava situbondo	Situbondo	-7.70797	114.00797	5	f
+Arminareka Perdana Situbondo	Jl. Sucipto Situbondo	-7.70139	114.00401	5	
+Bkpsdm Situbondo	Situbondo	-7.69541	114.03770	5	
+Dealer Daihatsu Situbondo	Jl pb sudirma no 9 situbondo\n	-7.70892	113.99474	5	
+BAF Finance Situbondo	Baf, Jalan P B Sudirman 8, Situbondo	-7.70905	113.99422	5	
+SOLOS Situbondo	Jalan Diponegoro 85, Situbondo	-7.70887	114.00899	5	
+Pasar Hewan Situbondo	Situbondo	-7.71812	114.00357	5	
+Kwarcab Situbondo	Jl. WR. Supratman No.15, Situbondo	-7.70665	113.99623	5	
+Soto Haji Siti	Jl. Mastrip Sumbersari, Jember	-8.15986	113.71913	5	f
+Museum Purbakala Situs Pati ayam	Jl. Kancilan Terban Jekulo, Kudus	-6.80071	110.94441	5	
+Museum Purbakala Situs Pati ayam	Jl. Kancilan Terban Jekulo, Kudus	-6.80180	110.94078	5	
+NOTARIS SITI MUNDIROH, S.H., MHum, MKn	Perumahan Bluru Permai, Jl. Monginsidi Blok KAV.DPR, Sidoarjo	-7.44925	112.72726	5	
+Bidan Siti Zuliati	Jalan Taman Borobudur Utara 1, Malang Kota	-7.93748	112.63731	5	h
+Klinik dr. HJ siti Khotimah	Sedati, Sidoarjo	-7.37790	112.75869	5	h
+Siti Khodijah Hospital Sepanjang	Jl. Raya Bebekan, RT.02/RW.01, Sidoarjo	-7.34483	112.69888	5	h
+STKIP PGRI Situbondo	Jl. Argopuro, Situbondo	-7.71195	114.01765	5	
+SitiHomsatin	Situbondo	-7.68028	114.05769	5	
+Sitinjau jurang ampel	Lumbangrejo, Pasuruan Kabupaten	-7.70299	112.67506	5	
+Akademi Kebidanan Ibrahimy Situbondo	Situbondo	-7.71908	113.91611	5	
+Asia Wisata Situbondo	Situbondo	-7.70186	114.01772	5	
+Sith Konveksi	Gg. Pring Godan No.20, Nganjuk	-7.65457	111.93439	5	
+BPN Situbondo	Jalan Pb Sudirman, Situbondo	-7.70848	113.99730	5	
+Isbds Cipta Sejati Ranting Besuki Cab.Situbondo	Besuki situbondo	-7.74246	113.70043	5	
+Buket Besuki Situbondo	Jalan Mawar 18, Situbondo	-7.74139	113.70132	5	
+Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Situbondo	Jl. Panglima Besar Sudirman, Situbondo	-7.77427	113.99688	5	
+Siti Food&snack	jl dubei lestari \ndesa pangkat rejo kec lamongan kab lamong	-6.98095	112.29336	5	f
+Saung Cafe Situbondo	Jl. Raya Panarukan, Wringin Anom, Panarukan,Kabupaten Situbo	-7.70590	114.00526	5	c
+Yayasan Nurul Fath Cabang Situbondo	Jl. Gunung Arjuno No.38 B, Situbondo	-7.70424	114.02561	5	
+Jati sari situbondo	Jati sari, Situbondo	-7.73335	113.69215	5	
+Akademi Komunitas Negeri Situbondo	Jalan Gunung Arjuno 17, Situbondo	-7.70459	114.02209	5	
+Situbono	Jl. Situbondo - Banyuwangi	-7.70467	114.00893	5	
+Bank BRI Situbondo	Sebelum alun alun, Situbondo	-7.69764	114.00970	5	
+Akademi Kebidanan Ibrahimy Situbondo	Situbondo	-7.73420	113.92208	5	
+Arbei Sites	Jl. Kh. Ahmad Dahlan No.42, RT.04/RW.01, Mojokerto Kabupaten	-7.49816	112.47642	5	
+LDII Situbondo	Jalan Anggrek 10, Situbondo	-7.70071	113.99558	5	
+Bidan Ny Hj Siti Fatimah	Sidoarjo	-7.39651	112.61250	5	h
+Ning Siti Khurotin, M.Pd	Jalan Pesantren Ngalah 16, Pasuruan	-7.75729	112.73032	5	
+Slb Siti Hajar	Jl. Kapuas No.27B, Madiun Kota	-7.64147	111.52162	5	
+Bakwan Tengkleng Situbondo	Jalan Ahmad Yani 58, Situbondo	-7.70657	114.00298	5	f
+Sate Kambing Bu Siti Marijo	Jalan Raya Solo Sragen KM 8, Prampalan, Masaran,Sragen	-7.46266	110.94827	5	f
+Dokter Gigi Siti Nur Lestari	Jl. Kemendung Indah I Blok D-09, Sidoarjo	-7.37123	112.65046	5	h
+Rumah Sakit Bersalin Siti Fatimah	Jalan Letjen Suprapto 55, Probolinggo	-7.76250	113.41717	5	h
+RS. Siti khodijah	Jalan Pahlawan, Sidoarjo	-7.35548	112.75393	5	h
+Panti Asuhan Yatim Aisyiyah Siti Fatimah	Jalan AIS Nasution 10-B,Botoran,Tulungagung	-8.07283	111.91016	5	
+Rumah Sakit Bersalin Siti Fatimah	Jalan Jenderal A Yani 34, Kediri Kabupaten	-7.76642	112.19682	5	h
+Rumah Bersalin Siti Khadijah	Jalan HOS Cokroaminoto 248, Kudus	-6.80873	110.85465	5	h

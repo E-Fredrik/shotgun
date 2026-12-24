@@ -1,0 +1,56 @@
+BTPN KC Kertajaya	Jl. Kertajaya No.30, RT.002/RW.13, Surabaya	-7.27784	112.75156	9	a
+BTPN KCP Bangkalan	Jl. Trunojoyo No.1, Bangkalan	-7.02527	112.75140	9	a
+BTPN KCP Gresik	Jl. Dr. Soetomo No.118, Gresik	-7.16432	112.64126	9	a
+Bank BTPN KC Jember	Jl. Kalimantan, Jember	-8.16044	113.71376	9	a
+Bank BTPN KCP Tulung Agung	Nirwana Plaza, Jl. Supriadi No.69A, Tulungagung	-8.07326	111.90398	9	a
+Bank BTPN Syariah	Jl. Jaksa Agung Suprapto No.63, Malang Kota	-7.96703	112.63325	9	a
+BTPN Kota Kediri	Jalan Brigjen Katamso 34, Kediri	-7.82845	112.01181	9	a
+Angkringan Btp	Jl. S. Parman No.10, Madiun	-7.61905	111.53352	9	c
+BTPN KCP Bojonegoro	Jl. Teuku Umar No.113, Bojonegoro	-7.15267	111.88506	9	a
+BTPN KCP Bondowoso	Jl. Jend. A. Yani No.73, RT.05/RW.06, Bondowoso	-7.91996	113.81862	9	a
+BTP Surabaya	Jalan Sidosermo Indah 16, Surabaya	-7.30866	112.75776	8	
+Bank BTPN MUR	KCP Krian, Sidoarjo	-7.40921	112.58200	8	a
+BTPN KK Pare	Jl. WR Supratman No.2, Kediri Kabupaten	-7.77188	112.19321	8	a
+Bank BTPN KCP Jatirog... 8829786066	Jl. Raya Tim. No.120, Tuban	-6.88604	111.65882	8	a
+BTPN Syariah	Jl. Rm Said No.19, Kaliancar, Selogiri, Wonogiri	-7.79666	110.90654	8	a
+BTPN KCP. Ambulu	Jalan Raya Suyitman 99, Jember	-8.34383	113.60613	8	a
+BTP Residence Bekasi	Jalan Peterongan 14, Sidoarjo	-7.37752	112.69096	8	
+BTP Residence Bekasi	Jalan Peterongan 14, Sidoarjo	-7.38412	112.68909	8	
+BTPN KCP Pamekasan	Jl. Jend. Sudirman No.11, Pamekasan	-7.16180	113.48312	8	a
+BTPN KC Surabaya	Jl. Indrapura No.1 EFG, Surabaya	-7.24367	112.73592	8	a
+BANK BTPN indrapura	Jalan indrapura, Surabaya	-7.24380	112.73547	8	a
+Bank BTPN Kertajaya	Jl. Raya Kertajaya, Surabaya	-7.27788	112.75156	8	a
+Bank BTPN	KCP Situbondo	-7.72628	113.99889	8	a
+Bank Btpn	Jalan Wr. Supratman, Pati	-6.71236	111.14619	8	a
+Bank BTPN	Jalan Danau Toba Raya, Blok E6 / 24, Malang	-7.98025	112.65656	7	a
+BTPN KC Madiun	Jalan Salak 65, Madiun	-7.64310	111.52997	7	a
+Bank BTPN Blora	Jalan Kenanga 1, Blora	-6.97338	111.41360	7	a
+KFNO BTPN Syariah Surabaya	Jalan Dinoyo 21, Surabaya	-7.27924	112.74403	7	a
+Btpn KC Kediri	jl brigjen katamso No 32, Kediri	-7.83361	112.01140	7	a
+Bank BTPN	Jl. Panglima Besar Sudirman No.66, Ngawi	-7.40892	111.43787	7	a
+Kcs Btpn Syariah Surabaya	Jalan Dharma Husada Selatan, Surabaya	-7.26763	112.76939	7	a
+Btpn Syariah Blitar	Jl. Tanjung No.116, Blitar	-8.10182	112.15406	7	a
+BTPN KCP Ciliwung	Jl. Ciliwung No.9, Surabaya	-7.29244	112.73717	7	a
+Bank Btpn Morowufi	Morowudi, Gresik	-7.24879	112.56093	7	a
+BTPN KCP Teratai	Jl. Teratai No.11, Surabaya	-7.25505	112.75462	7	a
+Bank BTPN	Jl. Gatot Subroto No.55, Nganjuk	-7.59792	111.89868	6	a
+Bank BTPN	Jl. Alun-Alun Sel. No.7, Pasuruan	-7.64284	112.90699	6	a
+Bank BTPN Lamongan	Jl. Veteran No.64, Lamongan	-7.11897	112.42237	6	a
+BTPN KCP Mojokerto	Jl. Raden Wijaya No.68, Mojokerto	-7.48069	112.43250	6	a
+Bank BTPN	Jl. Tentara Genie Pelajar (TGP) No.23, Blitar	-8.10205	112.17078	6	a
+Bank BTPN	Jalan Jendral A. Yani, Onggoprayan No.111, Magetan	-7.65217	111.32352	6	a
+BTPN KCP Karanganyar	Jl. Lawu No.20, Karanganyar	-7.59279	110.93713	6	a
+Bank BTPN Lumajang	Jl. DR. Sutomo, Lumajang	-8.12849	113.22343	6	a
+Bank BTPN	Jalan Jenderal A. Yani 114, Banyuwangi	-8.22504	114.36636	6	a
+BTPN KCP Tanggul	Jember	-8.16400	113.45455	6	a
+Bank BTPN RFB Bukit Darmo Golf	Apartemen Puncak Bukit Golf, Tower B, Komplek Jl. Bukit Darm, Surabaya	-7.28697	112.67947	6	a
+BTPN KCP Probolinggo	Jl. Panglima Besar Sudirman, Probolinggo	-7.75384	113.21114	6	a
+Bank BTPN Jl. Raya Darmo	Jalan Raya Darmo, Surabaya	-7.27985	112.74101	6	
+Bank Btpn Purwodadi	Jalan Ahmad Yani 27, Grobogan	-7.07952	110.89606	5	
+Bank btpn sragen	Jalan Raya sukowati 317, Sragen	-7.43545	111.02283	5	a
+Bank btpn Cepu	Cepu, Bojonegoro	-7.14159	111.59628	5	a
+BTPN KCP Sepanjang	Jl. Kalijaten No. 68, Kel. Kalijaten, Kec. Taman, Sidoarjo	-7.35174	112.69138	5	a
+Bank BTPN Kc.Cepu	Blora	-7.13855	111.59130	5	a
+Bank BTPN KCP Manyar Kertoarjo	Jl. Manyar Kertoarjo No.19, RT.007/RW.11, Surabaya	-7.27964	112.76626	5	a
+BTPN KCP Besuki	Jalan Patimura Besuki 578, Situbondo	-7.73408	113.68936	5	a
+Bank BTPN KCP Pati	Jalan Panglima Sudirman 81, Pati	-6.75160	111.03233	5	a

@@ -1,0 +1,52 @@
+Warung Apung Rahmawati	Jl. Gubernur Sunandar Prijosoedarmo Jl. Bypass Krian No.89, Sidoarjo	-7.39917	112.57731	9	f
+Warung Apung Rahmawati	Jl. Veteran No.77, Bojonegoro	-7.16443	111.89677	9	f
+Warung Apung Rahmawati	Jalan Raya Simpang Kusuma Bangsa 9, Lamongan	-7.11375	112.40804	9	f
+Warung Apung Rahmawati Sedati	Jalan Raya Pabean 17, Sidoarjo	-7.37207	112.76360	9	f
+Warung Apung Krasan	Dawuhan Lor Sukodono (Sebelum Pasar) Lumajang, Jawa Timur	-8.10726	113.22019	9	f
+Warung Apung Rahmawati	Jl. Dr. Wahidin Sudirohusodo No.109, Gresik	-7.16397	112.63205	9	f
+Warung Apung Rahmawati	Jl. Sunandar Priyo Sudarmo No.20-22, Sidoarjo	-7.46127	112.71274	9	f
+Rumah Makan Pondok Apung Rogojampi	Jalan Krombong, Banyuwangi	-8.30134	114.32472	9	f
+Bale Apung Sidoarjo	Jl. Raya Gelam No.45, Sidoarjo	-7.48627	112.71201	9	f
+Warung Apung Mak Lika	Jl. Pantura, Situbondo	-7.70064	114.09822	9	f
+warung apung pelangi	Ngawi	-7.40961	111.56641	9	f
+Warung Apung Rahmawati Kenjeran	Jl. Wiratno No.53E, Surabaya	-7.24813	112.79261	9	f
+Warung Apung Rahmawati Tuban	Jl. Letda Sucipto, Tuban	-6.88804	112.03294	9	f
+Warung Apung MADAS	Pantai Ju' Korong, Jl. Raya Macajah No.KM.64, Bangkalan	-6.89442	113.11225	9	f
+Cafe Apung Rowo Klampok	Unnamed Road, Malang Kabupaten	-8.16353	112.51054	9	c
+Warung Apung Rahmawati	Jl. Lontar Baru No.109, Surabaya	-7.27715	112.65923	9	f
+Rumah Makan Bambu Apung CPS	Jl. Letjend Suprapto No.16, Ponorogo	-7.86841	111.49310	9	f
+Pasar Apung Nusantara	Jalan Raya Sultan Agung, Batu	-7.87865	112.51928	9	f
+Warung Apung Rahmawati	Jalan Rungkut Alang-Alang 167, Surabaya	-7.32236	112.77693	9	f
+Warung Apung Rahmawati	Jalan Lontar Baru 183, Surabaya	-7.29128	112.66190	9	f
+Pantai Kali Apus	Tambakasri, Sumbermanjing, Kabupaten Malang	-8.41635	112.74065	8	
+Kopi Apung Jetis	Jl. Raya Perempatan Jetis, Mojokerto Kabupaten	-7.40462	112.47335	8	c
+Warung Apung Pemandian Mina Sari	Jalan Pasirian	-8.19240	113.13732	8	f
+Lesehan Apung Artha Buana Asri	Jl. Melati No.14, RT.01/RW.04, Kediri Kabupaten	-7.72952	112.21761	8	f
+Warung Apung Rahmawati Mojokerto	Dsn. Genengan RT 02 W 14, Banjaragung, Kec. Puri, Mojokerto	-7.54474	112.45399	8	f
+Ayam Bakar Warung Apung	Jalan Dr. Wahidin Sudirohusodo, Perus Pesona Wahid 141, Gresik	-7.16369	112.63486	8	f
+Kali Apur (vattendrag i Indonesien, Jawa Timur, lat -7,56, long 112,77		-7.55500	112.76917	7	
+Warung Apung Rahmawati	Jalan KH Wahid Hasyim 23-25, Jombang	-7.54087	112.23783	7	f
+Apung Mbah Japar Waduk Pondok	Suruh, Waduk pondok, Ngawi	-7.41038	111.56499	7	
+Gubuk Apung Suramadu	japan Solo-Tawangmangu, Kecamatan Karanganyar	-7.60819	110.98453	7	f
+Rumah Makan Apung Kertosari	Kertosari, Kec. Banyuwangi, Kabupaten Banyuwangi	-8.23179	114.38187	7	f
+Pasar Apung Batu	Batu	-7.87877	112.51949	7	f
+Warung Apung (Lesehan Trisno)	Warungdowo, Pasuruan	-7.68180	112.88390	7	f
+Kali Apur (vattendrag i Indonesien, Jawa Timur, lat -7,42, long 111,30		-7.41889	111.30083	7	
+Warung apung sakinah boyolayar	Boyolayar, Sragen	-7.31702	110.86819	7	f
+Kopi Apung TMT | Kedai Kopi - Kedai Makan - Pemancingan harian	Jl. Jambangan, Surabaya	-7.31998	112.71461	7	c
+Resto Apung Seba	Sidoarjo	-7.52013	112.73753	7	f
+warung apung tiga putri	dari pacuan kuda kebarat, Sragen Kulon	-7.31887	110.87840	7	f
+Warung Lesehan Apung Sukabumi	Gg. Margorejo, RT.2/RW.3, Pasuruan	-7.60994	112.77068	6	f
+Warung Apung Rahmawati Mojokerto	Ra Basuni no 58, Mojokerto	-7.47519	112.43584	6	f
+Warung Apung Rahmawati Mojokerto	Ra Basuni no 58, Mojokerto	-7.50250	112.42205	6	f
+"Waroeng Apung "Dapur DK""	Jalan Pahlawan Kusuma Bangsa, Kediri Kabupaten	-7.75989	112.17836	6	c
+Warung Apung Rahmawati Jombang Fresh	Jalan KH Wahid Hasyim 23, Jombang	-7.55068	112.23611	6	f
+Warung Apung Rahmawati	Jalan Lontar Baru 183, Surabaya	-7.26975	112.74622	6	f
+Apuro	Batu	-7.87501	112.54158	5	f
+Warung Apung Rahmawati	Surabaya	-7.24186	112.73405	5	f
+Lesehan Apung Putri Complong	Jl. Raya Kejayan No.16, Pasuruan	-7.69947	112.87576	5	f
+Kandang Apung	Unnamed Road, Blitar Kabupaten	-7.98481	111.95581	5	
+DZ warung Apung	Jl No.1, RT.RW, Lumajang	-7.98560	113.26868	5	f
+Apus Indah	Grobogan	-7.16187	111.18482	5	
+Mesin Pelet Ikan Apung	Jalan Danau Jonge H4 E42, Malang	-7.97489	112.67010	5	
+Warung Apung Kendedes	Jl. Kendedes, Malang Kabupaten	-7.88216	112.66071	5	c

@@ -1,0 +1,9 @@
+EN Mart	Jalan Raya Sumbersuko RT.03/RW.06, Lumajang	-8.18546	113.18039	8	f
+UD Golden Star jaya	Jalan Raya Tempeh 1, Lumajang	-8.19018	113.18336	8	
+SPBU Pertamina Tempeh	Jl. Raya Sumbersuko, Lumajang	-8.18073	113.18182	7	g
+SMK Negeri 1 Tempeh	Jl. Airlangga No.Desa, Lumajang	-8.18215	113.18985	5	
+D'Teraz	Jl. Airlangga, Lumajang	-8.18097	113.18627	5	f
+Alumni SMP Negeri 1 Tempeh '88	Jl Raya Tempeh Lumajang Jawa Timur	-8.19018	113.18336	5	
+TK Al Hidayah	Jalan, Lumajang	-8.19246	113.19308	4	
+UPT Pendidikan Kecamatan Tempeh	Lumajang	-8.18396	113.18082	3	
+Top Gorengan	Jalan Pasirian, Lumajang	-8.18370	113.18089	3	c

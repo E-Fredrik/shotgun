@@ -1,0 +1,75 @@
+RSUD Asembagus	Jl. Raya Banyuwangi, Situbondo	-7.75054	114.23440	9	h
+Toko Amaliyah	Unnamed Road Jl. Seruni No.37, RT.03/RW.03, Situbondo	-7.75706	114.22082	9	s
+Toko T and R Department Store	Jalan Raya, Situbondo	-7.74971	114.22240	9	
+RS Umum Daerah Asembagus-ER	Jalan Raya Banyuwangi, Krajan, Wringinanom, Situbondo	-7.75097	114.23421	9	h
+Apotek Subur Jaya Farma	Jl. Raya Asembagus No.66, Situbondo	-7.74984	114.22260	9	h
+Masjid Miftahul Jannah	Banyuputih, Situbondo	-7.75156	114.23855	8	m
+Kantor Pos Asembagus	Jl. Raya Asembagus No.1, Situbondo	-7.74964	114.22115	8	
+Warteg Erde	Dp PG, Jl. Raya Asembagus No.503, Situbondo	-7.75021	114.22941	8	f
+Dhimast Tour and Travel	Jalan Raya, Situbondo	-7.75005	114.22604	8	
+Alfamart	Jalan Raya Asem Bagus, Rt. 02 Rw. 05, Situbondo	-7.74960	114.22121	8	s
+Dojo Karate Trengginas	Unnamed Road, Situbondo	-7.75841	114.22479	8	
+Barokah Park (penginapan)	Jl. Raya Asembagus, Krajan, Wringinanom, Asembagus, Kabupate	-7.75103	114.23451	8	
+Joen Motor	jl.raya SITUBONDO-BANYUWANGI no:392 ASEMBAGUS	-7.75027	114.23003	8	
+SD Negeri 01 Perante	JL. Seruni, Situbondo	-7.74944	114.22156	8	
+Madrasah Ibtidaiyah Negeri	Ds Mojosari, Situbondo	-7.74708	114.22089	8	
+Warung Pecel Bu Muryami	Jl. Raya Asembagus No.16, Situbondo	-7.75026	114.23026	8	f
+Piala Motor	Jl. Raya Asembagus No.66, Situbondo	-7.74984	114.22261	8	
+SD Negeri 06 Sumber Anyar	Curahtemu, Banyuputih, Krajan Timur, Situbondo	-7.74864	114.22034	8	
+Pondok Dapur Sodu	Jalan Seruni, Situbondo	-7.75676	114.22050	8	c
+SD Negeri 02 Jangkar	Krajan, Jangkar, Krajan Timur, Situbondo	-7.74863	114.22034	8	
+Sanubari Toko	Jalan Kp Tengah,Asembagus, ASEMBAGUS, Indonesia, Situbondo	-7.75084	114.22259	8	
+Kantor Kepala Desa Gudang	Jl. Raya Asembagus, Situbondo	-7.74991	114.22565	8	
+Hotel O New Asembagus 2	Jl.Raya Asembagus, Krajan, Wringinanom, Asembagus, Kabupaten	-7.75082	114.23437	8	
+Hotel O New Asembagus 3	Jl.Raya Asembagus, Krajan, Wringinanom, Asembagus, Kabupaten	-7.75252	114.23443	8	
+Rumah Makan Srikandi	Jl. Raya Asembagus No.33, Situbondo	-7.74996	114.22414	7	f
+Pt Alharier Indotama Group	Kecamatan Asembagus	-7.74654	114.22179	7	
+Kedai Titik Koma	asembagus, Kecamatan Asembagus	-7.75132	114.23566	7	c
+Bank Central Asia	Jalan Raya 98, Situbondo	-7.74986	114.22197	7	a
+Kedai Kopi.enn	Jl. Raya Asembagus, Desa Trigonco, Kec. Asembagus, Kab. Situ, Kecamatan Asembagus	-7.74980	114.22073	7	c
+PG Assembagoes	Jl. Raya Surabaya -Banyuwangi, Situbondo	-7.75007	114.23116	7	
+NJA Studio Foto & Video	Jalan Banongan 20, Situbondo	-7.74827	114.22885	7	
+Curah Macan (kanal)	Situbondo	-7.75417	114.22223	7	
+Ponpes salafiyah Syafi'iyah Baitul Musta'iddin	Gudang, Situbondo	-7.75063	114.23016	7	
+Bumdes Seruni Desa Perante	Jalan seruni, Situbondo	-7.75695	114.22025	7	
+Masjid Syuhada	Situbondo	-7.74727	114.22879	7	m
+Ponpes salafiyah Syafi'iyah Baitul Musta'iddin	Gudang, Situbondo	-7.74142	114.23698	7	
+SPBU Asembagus	Situbondo	-7.74965	114.22316	7	g
+PG Asembagus	Jl. Raya Banyuwangi Situbondo	-7.75051	114.23016	7	f
+Bank BRI UNIT Asembagus	Jl. Raya Asembagus No.121, Situbondo	-7.75014	114.22525	7	a
+Rumah Sakit Asembagus Situbondo	Asembagus Jawa Timur, Situbondo	-7.74980	114.22466	7	h
+SD Negeri 1 Gudang	Dusun Orong-Orong Desa Gudang Kecamatan Asembagus, Situbondo	-7.74336	114.22948	7	
+Sokparse Asembagus Situbondo	Situbondo	-7.75057	114.23092	7	
+Yanto mebel	Alamat:desa awar-awar, kecamatan asembagus, kabupaten situbo	-7.75981	114.22395	6	
+JOEN MOTOR	Jalan Raya 331, Situbondo	-7.75148	114.22083	6	
+DMS PRO Sound System	jln.banongan,asembagus,situbondo,jatim	-7.74092	114.23615	6	
+Kapel Katolik Santo Yosef	Situbondo	-7.75018	114.22698	6	m
+Warteg Buka	Situbondo	-7.75020	114.22942	6	f
+Warung Pecel Madiun	Jl. Raya Banyuputih, Situbondo	-7.75007	114.22623	6	f
+Rumah Makan Bareh Solok	Situbondo	-7.75003	114.22549	5	f
+Rajawali Motor	Situbondo	-7.74984	114.22167	5	
+Pusdik Latpur Rindam V/Brawijaya	Awar-awar, Situbondo	-7.75693	114.22474	5	
+PLN Rayon Asembagus	Jl. Raya Banyuputih, Situbondo	-7.75014	114.22672	5	
+MI Muhammadiyah	Situbondo	-7.75702	114.22132	5	
+Peem Pizza and Kopi	Trigonco, RT.01/RW.05, Situbondo	-7.75013	114.22607	5	f
+Pondok Pesantren Nurul Ulum	Jalan KH Bakri 21, Situbondo	-7.74756	114.22393	5	
+KB Pelangi Kasih	gudang, asembagus, Situbondo	-7.74990	114.22632	5	
+Yayasan Nuril Asror	Situbondo	-7.74811	114.22060	5	
+PLN Asembagus	Asembagus	-7.75511	114.22679	5	s
+Pondok Pesantren Salafiyah Syafiyah Ibrah	Jalan Seruni-Bantal, Asembagus, Trigonco Utara, Trigonco, Situbondo	-7.75322	114.22656	5	
+Pondok Pesantren Raudlatul Abidin	Jalan PDP. Banongan, Asembagus, Krajan Timur, Situbondo	-7.74797	114.22024	5	
+Asembagus Apotik	Jalan Raya 216, Situbondo	-7.74670	114.22658	5	h
+Masjid Mujahidin	perante, Situbondo	-7.75670	114.22002	5	m
+Sekolah Telkomnet	Kampung Timur, Rt. 002/02, Situbondo	-7.74694	114.22061	4	
+Bakso Kikil Pak Kirno	Jl. Raya Asembagus, Situbondo	-7.74973	114.22016	4	f
+Institut Agama Islam Ibrahimy	Jalan Banyuputih Sukorejo 1-2, Situbondo	-7.74948	114.22163	4	
+Ayam Bakar Rahayu	Situbondo	-7.74979	114.22066	4	f
+SDN 1 Gudang Asembagus	Jalan Raya, Situbondo	-7.74972	114.22276	4	
+Fatsa T-Shirt	Kampung Timur, RT.01/RW.01, Situbondo	-7.74867	114.22152	4	
+BCA KCP Asembagus	Jl. Raya Asembagus, RT.003/RW.004, Situbondo	-7.74986	114.22197	4	a
+Akademi Kebidanan Pondok Pesantren Sukorejo	Kp Sukorejo, Situbondo	-7.74807	114.22186	4	
+dr. Sindiana	Situbondo	-7.75009	114.22543	3	h
+KUD Dharma Bakti	Kampung Utara, Situbondo	-7.74669	114.22180	3	a
+Syarif Collection	Jl. Raya Asembagus, RT.01/RW.01, Situbondo	-7.74963	114.22051	3	
+Sabu. PT	Sidodadi, Pronojiwo, Situbondo	-7.74868	114.22029	3	f
+KPRI Kenangan	Kp Curahkalak Selatan, Situbondo	-7.74664	114.22693	3	

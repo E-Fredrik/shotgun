@@ -1,0 +1,711 @@
+Matahari	Malang Town Square Jalan Veteran Penanggungan Kec. Klojen	-7.95717	112.61814	9	
+Matahari	Sunrise Mall, Jl. Benteng Pancasila No.9, Mojokerto Kota	-7.47051	112.44335	9	
+Klinik Mata dr. Sjamsu	Arief Rahman Hakim No.40, Surabaya	-7.28999	112.77711	9	h
+Yamaha Mataram Sakti	Jalan Gatot Subroto 55, Blora	-6.97003	111.40705	9	
+Hotel Mataram Baru	Jl. Dr. Sutomo No.2, Madiun	-7.61987	111.52419	9	
+MATIQ Isy Karima	Jl. Solo Tawangmangu Km. 34 Karangpandan, Karanganyar	-7.62770	111.08722	9	
+Matahari	Komplek Pakuwon Perumahan Indah Kel. Lontar, Surabaya	-7.28918	112.67586	9	
+Pondok Pesantren Mathlabul Ulum Jambu	Jl. Raya Lenteng, Sumenep	-7.02483	113.79548	9	
+PP Matholi'ul Anwar	Jalan Raya Simo Sungelebak Karanggeneng, Lamongan	-7.03620	112.35123	9	
+Klinik Mata Jombang	Jl. KH. Hasyim Asy'ari No.99, Jombang	-7.56485	112.23618	9	h
+Formula Matic	Jl. Sumatra, Jember	-8.17372	113.70765	9	
+Matahari Department Store	Jl. Jati Raya No.1, Sidoarjo	-7.44564	112.69820	9	
+Klinik Mata Sampang	Jl. Jaksa Agung Suprapto, Pliyan, Tanggumong, Sampang	-7.17767	113.22910	9	h
+Apartment Puri Matahari	Komplek Ruko Surya Inti Permata, Jl. Mayjen HR. Muhammad No., Surabaya	-7.28425	112.68530	9	
+Matahari	Jalan Perintis Kemerdekaan 32, Madiun	-7.62559	111.51942	9	
+Kedai clean coffe matic	Jl karangrejo, Pasuruan	-7.73980	112.70679	9	c
+Matoh Guesthouse	Jl. Pd. Bambu No.3, Bojonegoro	-7.16521	111.89477	9	
+Warung Mataraman	Jalan Pramuka.2, Gg Ponorogo Jl. Pramuka No.123	-7.86368	111.48747	9	c
+Sahabat Utama Bengkel Mobil Matic	Jl. Imam Bonjol No.6 66131, Blitar	-8.09967	112.18246	9	
+Poliklinik Mata Undaan	Jalan Undaan Kulon 19, Surabaya	-7.25176	112.74452	9	h
+Rumah Sakit Mata Undaan Surabaya	Jalan Undaan Kulon 19, Surabaya	-7.25433	112.74364	9	h
+Yayasan Penyejuk Mata Hati	Jl. Gunung Anyar Jaya I No.D-9, Surabaya	-7.33817	112.79849	9	
+Matahari	Sego Njamoer Kaza City Mall, Jalan Kapas Krampung 45, Surabaya	-7.24845	112.75853	9	
+Aneka Motor Vespa Matic	Jl. Letjen S Parman No.50, Banyuwangi	-8.24007	114.35516	9	
+Matrix Laptop Service	Jl.Krukah timur gang VIII 8, Krukah Timur VIII No.8, Surabaya	-7.29746	112.75668	9	
+Matrix Jaya	Jl. Letjend Sutoyo Gg. Matrix No.19, Jember	-8.19155	113.71029	9	f
+Klinik Mata EDC Mojoagung	Jl. Raya Veteran No.437, Jombang	-7.56893	112.35642	9	h
+Mata Hati Coffe Shop	Jl. Ir. Soekarno Hatta No.16a, Tulungagung	-8.07111	111.88466	9	c
+Punden Mataraman Bandulan Malang	Jalan Bandulan 8, Malang	-7.98553	112.60828	9	
+Matjeo Korean Grill	Jl. RE. Martadinata No.127, Jombang	-7.54255	112.23286	9	f
+Pondok Pesantren Mathali'ul Anwar	Jl. Kartini Gg. VI No.05, Sumenep	-7.00324	113.86752	9	
+Mataram Sakti Purwodadi	Jalan M T Haryono 53, Grobogan	-7.07741	110.91562	9	
+Klinik Mata EDC Trenggalek	Jl. Setyabudi No.28 RT/RW 04/02, Trenggalek	-8.05504	111.70420	9	h
+Putri Maternity Hospital	Arief Rahman Hakim No.130, Surabaya	-7.28965	112.78281	9	h
+Matahari Department Store	Jl. Diponegoro No.1, Batu	-7.87848	112.53427	9	
+Pusat Servis Injeksi & Matic Madiun_SJM	Jl. Raya Kebonsari Timur Koramil, Madiun	-7.72120	111.51079	9	
+Pusat Servis Injeksi & Matic Madiun_SJM	Jl. Raya Kebonsari Timur Koramil, Madiun	-7.73350	111.48457	9	
+Klinik Mata EDC Magetan	Magetan	-7.65527	111.32580	9	h
+Griya Bulu Mata dan Perlengkapan Pengantin	Jalan Seruni 44, Batu	-7.87221	112.50710	9	
+Matra Urban Space	Ruko Landmark Kayoon, Kayoon St No.38 No.40, Surabaya	-7.26933	112.74715	9	
+Matahari Department Store	Jl. Agus Salim No.10-16, Malang Kota	-7.98396	112.63185	9	
+Fakultas Matematika dan Ilmu Pengetahuan Alam	Universitas Brawijaya, Jalan Veteran 10, Malang Kota	-7.95348	112.61255	9	
+Yamaha Mataram Sakti	Jl. Pemuda No.36, Blora	-7.14264	111.59504	9	
+Optik Matahari	Didalam matahari johar plaza, Jl. Diponegoro No.66, Jember	-8.17346	113.69771	9	
+Gereja Katolik St. Mateus	Jl. Letjen Sutoyo No.78, Kediri Kabupaten	-7.77527	112.19897	9	m
+Tunas Dwipa Matra Mojosari	Jl.Gajah mada Kec.Mojosari (Barat Stadion Gajah Mada), Mojokerto	-7.51837	112.55704	9	
+MA Matholi'ul Anwar	Jl. Raya Simo Sungelebak Karanggeneng Lamongan	-7.03539	112.35066	9	
+Matjeo Korean Grill	Jl. Trunojoyo No.36, Jember	-8.17522	113.70249	9	f
+PAM • MA Matholi'ul Anwar	MA Matholi'ul Anwar Simo Sungelebak Karanggeneng Lamongan Ja	-7.03783	112.34954	9	
+Pondok Pesantren Mathalia'ul Anwar	Jalan RA Kartini, Sumenep	-7.00388	113.86562	9	
+Matahari shop	Jl. Diponegoro No.03, Kediri Kota	-7.81178	112.01419	9	
+SD Negeri 03 Matesih	Jl. TP. Joko Songo, Karanganyar	-7.65049	111.04516	9	
+Klinik Mata Ayu Siwi	Jl. Veteran I No.16, Nganjuk	-7.60152	111.90864	9	h
+Klinik Mata SEC	Raya Jemur Sari No.108, Surabaya	-7.32185	112.74483	9	h
+Rumah Sakit Mata Fatma	Jl. Raya Kalijaten No.40, Sidoarjo	-7.35305	112.69137	9	h
+Klinik Mata EDC Warujayeng Nganjuk	Jalan Ahmad Yani Warujayeng Tanjunganom, Nganjuk	-7.61998	112.02023	9	h
+Putra Matahari Cell	Jalan Pb Sudirman 139, Jember	-8.16209	113.70786	9	
+Rumah Sakit Muji Rahayu Poli Mata	Jl. Raya Manukan Wetan No.68-68 A, Surabaya	-7.25730	112.67092	9	h
+Madrasah Diniyah Matholi'ul Anwar	maibit rengel tuban	-7.07372	111.98112	9	
+SP Mattress Specialist	Jl. Gemblongan No.63 B, Surabaya	-7.25322	112.73671	9	
+Klinik Mata Utama	Jalan Sumatra 27, Gresik	-7.15763	112.61705	9	h
+Masjid Ibrahim Al Mathrud	Jalan Mantingan-sine. 0 KM, desa sengon, kecamatan Mantingan	-7.36560	111.16055	9	m
+MTs Miftahul 'Ulum Matesih	Jatinglasem, Pablengan, Karanganyar	-7.64155	111.06500	9	
+Bunga Matahari Guest House & Hotel	Jalan Suropati 49, Batu	-7.87422	112.51950	9	
+Klinik Mata Tritya	Ruko Bratang Plaza, Jl. Barata Jaya No.59 Blok A3, Surabaya	-7.29894	112.75996	9	
+Matsabela	Jalan Ahmad Yani 43, Jombang	-7.68300	112.29552	9	
+Tahta Mataram Pusat Indonesia	Jalan Sawahan A/1, Karanganyar	-7.57125	110.89938	9	
+Klinik Mata Jombang	Klinik Mata Jombang Jl. KH. Hasyim Asy'ari 99 Plandi	-7.53820	112.23972	9	h
+SMK Matsna Karim	Jalan Utara Balai Desa, Jombang	-7.62513	112.25878	9	
+Smas Katolik Mater Dei	Jalan D I Panjaitan 62, Probolinggo Kota	-7.74530	113.20960	9	m
+Matahari Snack	Jalan Raya Pati - Purwodadi No.km.17	-6.88194	110.99306	9	f
+Depot Jaya Ni'mat	Jl. Diponegoro No.86, Tuban	-6.89405	112.04814	9	f
+Yamaha Mataram Sakti	Jalan Pemuda 295, Pati	-6.75373	111.04275	9	
+Panti Asuhan Matahari Terbit	Jalan Komisaris Besar Pol M Duryat 10, Surabaya	-7.26848	112.73878	9	
+Balai Kesehatan Mata Masyarakat	Jalan Gayung Kebonsari Timur 49, Surabaya	-7.32738	112.72602	9	h
+Matahari Dept Store Psr Besar	Pasar Besar, Malang Kota	-7.98687	112.63306	9	
+SMA Mataram Tempursari	Jl. Masjid No.05, Lumajang	-8.29202	112.97167	9	
+Mataram Sakti Madiun	Jl. Mastrip No.10, Madiun Kota	-7.63239	111.53265	9	
+Food Court MATOS	Jalan Veteran 2, Malang Kota	-7.95740	112.61884	9	f
+Masjid Mathlabul Huda	Jl. Kalijaran No.243, Surabaya	-7.28205	112.65160	9	m
+Pondok Pesantren Matsaratul Huda	Jl. Kangenan Gg. Pesantren Panempan Pamekasan	-7.16325	113.47250	9	
+Pondok Pesantren Matsaratul Huda	Jl. Kangenan Gg. Pesantren Panempan Pamekasan	-7.18249	113.48063	9	
+Jurusan Matematika ITS	Jalan Teknik Mesin, Surabaya	-7.28472	112.79469	9	
+Klinik Mata dr. Haryo	Jl. Ade Irma Suryani No.7, Bojonegoro	-7.15810	111.88107	9	h
+Ayam Goreng & Sop Daging Mat Alim	Jl. Ikan Tombro No.18, Malang Kota	-7.93350	112.62961	9	f
+Agung Motor Bengkel Mobil Matic Injeksi and Carwash	Jl. Ir. Soekarno No.21, Batu	-7.90403	112.56647	9	
+Yamaha Mataram Sakti	Jl. Raya Nganjuk - Madiun Km. 2 No. 9	-7.58481	111.87981	9	
+Bengkel AC Mataraman Ponorogo	Jalan Letjen S Parman 238, Ponorogo	-7.84835	111.46165	9	
+Ponpes Mathali'ul Anwar Putri	Jl. Meranggi No.17, Sumenep	-7.00574	113.86629	9	
+Matahari Department Store Sun City Madiun	Madiun	-7.62245	111.53633	9	
+Yamaha Mataram Sakti Ponorogo	Jalan Jendral a Yani 148, Ponorogo	-7.87810	111.47044	9	
+Sekretariat Tahta Mataram Gresik	Desa Suci RT.001 RW.002 Nomor 27, Gresik	-7.14507	112.60331	9	
+Matholibul Huda	Jl. Masjid Baiturrozzaq, Tuban	-6.83793	112.00169	9	
+Yamaha Mataram Sakti	Jl. Dr. Soetomo No.25, Rembang	-6.70721	111.34485	9	
+Matlamat Agung	Pertokoan kasablanca residence no 04-05 Jln Gunung Dieng Par, Situbondo	-7.71740	114.00084	9	
+Genius Service Matic dan Injeksi	Dkh jabung, RW.2, Ponorogo	-7.92395	111.48071	9	
+Sambel Wader & Botok Cak Mat	Jl. Pendopo Agung, RT.01/RW.02, Mojokerto Kabupaten	-7.55661	112.38213	9	f
+Matchbox Too	Jl. Opak No.45, Surabaya	-7.28599	112.73276	9	c
+Matahari Butik	Tunjungan Plaza 3, Jl. Jenderal Basuki Rachmat No.8-12 Lt 2, Surabaya	-7.26354	112.73920	9	
+Gebyar Matematika STKIP PGRI Pasuruan	Jalan Ki Hajar Dewantara 27, Pasuruan	-7.66892	112.90299	9	
+Gedung Jurusan Teknik Material dan Metalurgi	Jl. Teknik Industri, Surabaya	-7.28516	112.79729	9	
+Klinik Mata Pandaan	Jl. Raya Bypass Pandaan Lingkungan No.1, Pasuruan	-7.65971	112.69112	9	h
+Hypermart Matos	Lowokwaru, Malang	-7.95690	112.61869	9	f
+Rumah Makan Cak Mat	Deltasari Indah Blok Am 1, Sidoarjo	-7.36466	112.73597	9	f
+Pendidikan Matematika Unugiri	Jalan A Yani 10, Bojonegoro	-7.16817	111.89300	9	
+Matahari	Jalan Veteran 1, Gresik	-7.17200	112.65358	9	
+Warung Cak Mat	Terminal 5, Jl. Simpang Bengawan Solo, Gresik	-7.15925	112.61873	9	f
+Depo Material Bahan Bangunan AW. Sukses	Jl. Raya Padang No. 26 RT. 9 RW. 3 Desa Padang Kab. Lumajang	-8.09004	113.19489	9	
+Tempe Penyet Spesial Warung Dangdut Jagir - Cak Mat	Jalan Jagir Wonokromo 260, Surabaya	-7.30474	112.75497	9	f
+Klinik Mata Dr. Budi	Jl. Ronggosukowati 8 Samping Sumbangsih) dekat terminal lama, Pamekasan	-7.15350	113.48859	9	
+Pend. Matematika UNIPA Blitar	Jl. Kalimantan no. 111, Karangtengah, Sananwetan, Blitar	-8.11151	112.17854	9	
+Klinik Mata Netra Husada Wonogiri	Wonogiri	-7.81207	110.93897	9	h
+Optik Matahari	Jl. Pahlawan No.77, Jombang	-7.54525	112.24196	9	
+Depot Sate Kambing and Ayam H Matroji	Jalan Raya, Blitar	-8.14642	112.36467	9	f
+Yamaha Mataram Sakti Ngembal	Jl. Raya Kudus - Pati No.Km. 4	-6.80502	110.87868	9	
+Gs jaya acc matesih	Jalan Raya, Karanganyar	-7.65191	111.04581	9	
+Matahati Autism Clinic Center	Jalan HR. Mohammad Ruko Surya Inti Permata 2 Blok C.73-75, Surabaya	-7.28362	112.68690	9	
+Apotik Mata Kita	Jl. Perumahan Mojoroto Indah No.9 Blk E, Kediri Kota	-7.81003	112.00134	9	h
+Sekolah Alam Rumah Matahari	Klagen RT.02/RW.01, Sidoarjo	-7.41955	112.65916	9	
+PT. Matahari Sakti	Industri I, Jl. Margomulyo No.13 Blk A9, Surabaya	-7.23862	112.68616	9	
+MA Swasta Mathlabul Huda	Jl. Babakbawo No.128, Gresik	-6.99019	112.48640	9	
+American Giant Mattress	Jl. Bondowoso No.28AB, Malang Kota	-7.96724	112.61487	9	
+Bengkel Mobil Mardiono Surabaya,Spesalis Mesin,Understeel,Ac Mobil,Mat	Jl. Raya Mastrip No.62A, Surabaya	-7.33870	112.70023	9	
+Mataba Al-Kayyis	Jl. Cipemali Gg. X No.18, RT.03/RW.05, Blitar	-8.06055	112.17531	9	
+Gereja Katolik Mater Dei, Madiun	Jalan Auri A/11, Madiun	-7.63327	111.53979	9	m
+Indah Branded Matahari	jl.moh Hatta Dsn. tuwiri No.47, Mojokerto Kabupaten	-7.51121	112.56332	9	
+Yamaha Mataram Sakti Pos Gabus	Jl. Raya Pati-Gabus No.Km. 1	-6.82126	111.05301	9	
+Math Master	Jl. Yos Sudarso No.27, Kediri Kabupaten	-7.76078	112.19511	9	
+Enggarira Yamaha Mataram Sakti Danyang	Jalan Pangeran Diponegoro 96, Grobogan	-7.10553	110.91193	9	
+Bagus Peti Mati	Jl. Demak No.159, Surabaya	-7.24839	112.72064	9	
+Matrix Tour and Travel Services	Jl. Sumatera No.117, Surabaya	-7.27552	112.74514	9	
+Apotik Mataram Segar	Jalan Danau Toba Ruko Blok B No.16, Malang Kota	-7.98063	112.65625	9	h
+Serabi Matahari	Jl. Panglima Sudirman No.7C, Bojonegoro	-7.15225	111.88152	9	f
+PT Kediri Matahari Corn Mills	Jalan Raya Kediri-Kertosono	-7.73850	112.04269	9	
+Haryo Matahun Swimming Pool	Jl. Raya Dander No.34, Bojonegoro	-7.20601	111.86409	9	
+Three Mates Deli	Jalan Bukit Darmo Golf 27, Surabaya	-7.29231	112.69440	9	f
+Auditorium GPH Haryo Mataram	Jl. Ir. Sutami, Surakarta	-7.56001	110.85658	9	
+Matahari Department Store Bangkalan Plaza	Bangkalan Plaza, Jl. Halim Perdana Kusuma Lt. 2	-7.05087	112.74356	9	
+Apotek Mato	Jalan D. I. Panjaitan No.64, Grobogan	-7.08658	110.91971	9	h
+Mataram Sakti Juwana	JL. JUWANA-REMBANG KM.01, DS. TRIMULYO, SEBELAH POM BENSIN B, Pati	-6.71316	111.15871	9	
+Maju Jaya Building Material Store	Jalan Raya No.58, Banyuwangi	-8.43339	114.22749	9	
+Kredit Motor Baru Yamaha Mataram Sakti Nganjuk	Jalan Raya Nganjuk-Madiun km.2	-7.56868	111.84908	9	
+Grosir baju celana brand matahari	Jalan Miji Baru III 51, Mojokerto	-7.47345	112.43716	9	
+Toserba Matahari Ngawi	Jl. Panglima Besar Sudirman, Ngawi	-7.40949	111.44034	9	
+Sofa Bed Kasur Lipat Matras	Jl. Joyo Utomo Gg. IX No.523a, Malang Kota	-7.94177	112.60113	9	
+Matrix Lighting and Special Effect	Jl. Samadi No.3/26, Batu	-7.87020	112.51405	9	
+MRR Custom and Matic Garage	Jl. Raya Bungkal No.105, Surabaya	-7.27326	112.64968	9	
+yamaha mataram sakti	jl raya nganjuk-madiun km 2 no 09 guyangan kec bagor kab nga	-7.56762	111.84763	9	f
+Klinik Mata EDC	Jl. Mayor Sujadi No.101, Tulungagung	-8.07417	111.91029	9	h
+RS. Mata Undaan	Jalan Undaan Kulon 19, Surabaya	-7.31294	112.75236	9	
+coffee matters	Jl. IR. H. Juanda No.65, Jombang	-7.54753	112.23154	9	c
+Yamaha Mataram Sakti	Jl. Mastrip No.10, Madiun	-7.63251	111.53272	9	
+Ayam Geprek Sambal Matah	Jl. Kebalen Wetan No.88, Surabaya	-7.22628	112.73607	9	f
+Matahari Accessories	PGS Lantai 1 Blok D5 No 2 &, Gg. 3, Surabaya	-7.24618	112.73233	9	
+UPT Laboratorium Herbal Materia Medica Batu	Jl Lahor 87 Kota Batu Jawa Timur	-7.86698	112.52024	9	
+UPT Laboratorium Herbal Materia Medica Batu	Jl Lahor 87 Kota Batu Jawa Timur	-7.90372	112.49731	9	
+Labmilk Matesih	Ruko Depan Pasar No 13 Sebrang Putra Rahayu, Karanganyar	-7.64636	111.04764	9	c
+Warung Empat Mata	Jalan Letjen D I Panjaitan 131, Jember	-8.18178	113.73122	9	f
+PT. Sembilan Matahari Sakti (SEMMATSA)	Siwalan, RT.01/RW.09, Kudus	-6.75162	110.87300	9	
+Maju Home Material	Jalan HOS Cokroaminoto 36, Madiun	-7.63230	111.51936	9	
+Material Jaya	Jalan Raya Madiun-Ponorogo	-7.69761	111.53732	9	
+Abenk motor jombang injeksi & matic	Jl. Wanara 120 japanan mojowarno, Jombang	-7.59603	112.31685	9	
+Warung Empat Mata	Jalan Letjen Panjaitan 74, Jember	-8.17976	113.70959	9	f
+Yamaha Mataram Sakti Juwana	Jalan Raya Juwana-Tayu KM/1, Pati	-6.71322	111.16059	9	
+MATAN Banyuwangi	PP. Minhajuth Thullab, JL. KH. Abdul Mannan, KM. 02, Sumberb, Banyuwangi	-8.48858	114.33157	9	
+Poli Mata Utama Husada Jember	Jl. Manggar No.134, Tegalsari, Ambulu, Kabupaten Jember, Jaw	-8.33542	113.60023	9	
+Toserba Matahari	Jl. Panglima Sudirman No.80, RT.10/RW.03, Madiun	-7.54822	111.65276	9	
+Rental Mobil Kediri-Slg (Matic&Manual)	Jl. Teratai No.125, Kediri Kabupaten	-7.80863	112.06349	9	
+Lontong Balap Cak Mat	Jl. Raya Kandangan No.13, Surabaya	-7.25213	112.65146	9	f
+The Matrix Hair Design	Jl. Raya Manyar No.51B, Surabaya	-7.29168	112.76278	9	
+Puri Matahari	Jalan Rungkut Mejoyo Selatan III 4, Surabaya	-7.32250	112.76580	9	
+Bakmie Jawa Matahari Java	Jalan Raya Masaran KM/10, Sragen	-7.48186	110.94286	9	f
+Bakmie Jawa Matahari Java	Jalan Raya Masaran KM/10, Sragen	-7.46568	110.93491	9	f
+Mataram Komputer	Jl. Raya Badung, Mojokerto Kabupaten	-7.54584	112.47729	8	
+Gurami Bakar Lesehan Matoh	Jl. Geneng-Ngawi Desa, RT.01/RW.01	-7.45884	111.43259	8	f
+Smk Matsna Karim	JL. UTARA BALAI DESA BULUREJO RT.02 RW.01, Jombang	-7.61130	112.24731	8	
+Matahari Department Store	Jl. Ahmad Yani No.16, Surabaya	-7.30966	112.73487	8	
+Jurusan Matematika UNESA	Jalan Ketintang, Surabaya	-7.30916	112.72758	8	
+Tk Matahari Terbit Nur Siddiq Surabaya	Jalan Petemon 5 81, Surabaya	-7.26719	112.72096	8	
+Kopi Lain Hati Matos	Jl. Veteran No.2, Malang Kota	-7.95665	112.61881	8	c
+Yamaha Motor Mataram Nganjuk	Jalan Raya Nganjuk-Madiun 2	-7.56868	111.84908	8	
+Dealer yamaha mataram sakti	Jalan Juana km.3, Pati	-6.71898	111.13967	8	
+Instalasi Gawat Darurat RS Mata Masyarakat Jawa Timur	Jl. Ketintang Baru Sel. I No.1, Surabaya	-7.32554	112.72576	8	
+PT Mata Pelangi Chemindo	Jl. Margomulyo Indah No.B2 No. 41, Surabaya	-7.24758	112.67116	8	
+UPT Materia Medica Dinas Kesehatan Provinsi Jawa Timur	Jalan Lahor 87, Batu	-7.86713	112.52033	8	h
+MI Mathlaul Ulum	Jl. Gubernur Sunandar Prijosoedarmo, Sidoarjo	-7.39118	112.57748	8	
+Roti matahari	Jl. Soekarno Hatta, Pasuruan	-7.63686	112.90205	8	f
+Yamaha Tulungagung Mataram Sakti	Jalan Khr Abdul Fatah 110, Tulungagung	-8.05318	111.88741	8	
+Toko Matahari Mebel	Jalan Raya Purwantoro - Wonogiri KM 1, Bangsri, Purwantoro	-7.84663	111.26151	8	
+PP. Matholi'ul Ulum	Jl. Ikan Mungsing, Banyuwangi	-8.21807	114.37685	8	
+Rajawali Material	Margomulyo 46 Pergudangan Angtropolis Lama Blok A 2-4, Surabaya	-7.23550	112.68359	8	
+Klinik Mata Pasuruan	Jalan Raya Ngopak 61, Pasuruan	-7.69955	112.97601	8	h
+Matahari Putra Prima	Jalan Gajah Mada 120, Sidoarjo	-7.45621	112.71769	8	
+Grosir Baju dan Sepatu Branded Matahari Ramayana	Jl. Raya, Pasuruan	-7.66254	112.67033	8	
+Waroeng Matahari Java	Jl Raya Solo-Sragen, Kebayanan 3, Masaran, Kec. Masaran, (De	-7.48186	110.94286	8	f
+Matahari Department Store Johar Plaza Jember	Jalan Diponegoro 66, Jember	-8.17365	113.69756	8	s
+Tulip branded matahari	Jl. Teratai I No.10, Wonogiri	-7.81183	110.93370	8	
+AHASS Mulya Jaya Matesih	Jl. TP. Joko Songo, Karanganyar	-7.65021	111.04651	8	
+EQ-Math	Jl. Medokan Asri Bar. VIII No.M-20, Surabaya	-7.32771	112.79072	8	
+Yamaha Mataram Sakti Pamotan	Jl. Pamotan No.7, Rembang	-6.76366	111.48973	8	
+Bebek Galaxy Cak Mat	Jl. Pandegiling No.155B, RW.03, Surabaya	-7.27558	112.73310	8	f
+Ud. Maton Bengkel Motor	Jl. Magetan - Jogorogo, RT.3/RW.1, Ngawi	-7.56503	111.28836	8	
+Smk Matsaratul Huda Pamekasan	JL. KANGENAN GG. PESANTREN MATSARATUL HUDA PANEMPAN PAMEKASA	-7.18198	113.48084	8	
+Yamaha mataram sakti blitar	Jalan Bali 49, Blitar Kota	-8.11009	112.16904	8	
+Purbasari Lipstik Matte	Jl. Simping, Blitar	-8.08712	112.18168	8	
+Matahari Kaca Pati	Jl. Kawi I No.18, Pati	-6.73636	111.01238	8	
+TiRa Motor service injeksi Matic & non Matic	Jalan Surabaya 400m, Bojonegoro	-7.21863	111.56708	8	
+MI Mathali'ul Falah	Jl. Mangkudipuro, Pati	-6.70202	111.12128	8	
+Klinik Mata SMEC Malang	Jl. Sunandar Priyo Sudarmo No.55, Malang Kota	-7.95191	112.64613	8	h
+Aneka Sepatu dan Sandal Matahari BBM	Ruko Gajah Mada Jl. Gajah Mada No.Kav. 5, Ponorogo	-7.87171	111.47047	8	
+SMP Negeri 2 Matesih	Jalan Amd 1, Karanganyar	-7.62422	110.99760	8	
+Bengkel Garasi Matic Surabaya	Jalan Berbek II 42, Sidoarjo	-7.34773	112.76155	8	
+Bik Matira Rumah Makan	Jalan Trunojoyo 10, Malang Kota	-7.97746	112.63706	8	f
+Yamaha mataram sakti ponorogo	Jalan Jendral a Yani 148, Ponorogo	-7.86508	111.45168	8	
+MA Matsaratul Huda Dabuan	Jalan Sumber Raya 25, Pamekasan	-7.19448	113.48264	8	
+Rumah Sakit Mata Situbondo	jl. PB. Sudirman No.05 RT2/RW2, Kelurahan Patokan, Situbondo	-7.70922	113.98978	8	h
+Toko Matahari Spunbond - TAS PGS	Pusat Grosir Surabaya, Jl. Raya Dupak No.1 Lantai 1 Blok. H9	-7.24523	112.73065	8	
+Yamaha Mataram Sakti Magetan	JL MAYJEN SUKOWATI KM 2 MAGETAN	-7.63499	111.32935	8	
+Nayshifa branded matahari	jl raya Danyang-Pengkol, Grobogan	-7.10860	110.87688	8	
+Benih Cap Bunga Matahari	Jl. Zentana no 87 karaploso, Malang	-7.90007	112.59811	8	
+Nasi Goreng Cak Mat	Perumnas made, Lamongan	-7.12431	112.38895	8	f
+Toko Bangunan Graha Material	Jl. Argopuro No.148, Jember	-8.19734	113.61847	8	
+Pak Mat Sate	Jl. Diponegoro, Bojonegoro	-7.15161	111.60752	8	f
+Benih Cap Bunga Matahari	Jl. Zentana no 87 karaploso, Malang	-7.84602	112.60059	8	
+Toko Pancing Mata Pancing	Jl. Kaliporong No.74, Blitar	-8.09695	112.14828	8	
+Lumintu Cak Mat	Jl. MT. Haryono, Malang	-7.93916	112.60862	8	f
+Yamaha Mataram Sakti Madiun	Jalan Raya Madiun-Ponorogo	-7.67021	111.53110	8	s
+Sinar Matahari Toko	Jl. Pahlawan No.1, Sampang	-7.19282	113.25271	8	
+Fakultas Matematika Komputasi dan Sains Data	Kampus ITS Sukolilo, Surabaya	-7.28566	112.79430	8	
+Bakso Malang Pak Mat	Jl. Aditya Perumahan Bumi Sumekar, Sumenep	-7.01850	113.86446	8	f
+Pendidikan Matematika Unisla	Jalan Veteran 53a, Lamongan	-7.12252	112.42213	8	
+Klinik Mata EDC Warujayeng Nganjuk	Jalan Ahmad Yani Warujayeng Tanjunganom, Nganjuk	-7.63318	112.01785	8	h
+Yayasan Matahari Banyuwangi	Banyuwangi	-8.24332	114.37130	8	
+Vespa Matic Jawa Timur	Jalan Pucang Anom 25A, Surabaya	-7.28435	112.75471	8	
+Matahari Yudha Perkasa	Jl. Raya Dukuh Kupang No.206, Surabaya	-7.28834	112.71388	8	
+Ikan Bakar & Sari Laut Cak Mat Cabang 3	Jalan KH Syafi'i, Gresik	-7.14923	112.60194	8	f
+Tahu Campur Pak Mat Andri	Jl. Kalasan No.16, Surabaya	-7.25925	112.75705	8	f
+Matak Wareug	Jl. Raya Bromo, Probolinggo Kabupaten	-7.91260	113.03629	8	f
+Matador Jok Sidoarjo	Juanda Regency 24, Sidoarjo	-7.36919	112.76662	8	
+Matahati OPTICAL	Gresik	-7.34020	112.63075	8	
+Matesih Karanganyar	Matesih, Karanganyar	-7.65095	111.04640	8	
+Sumber Material	Jl. MH. Thamrin No.108, Bojonegoro	-7.14428	111.87610	8	
+Matahati Autism Clinic Center	Jalan Sukosemolo Ruko Araya Tahap 2, Jl. Galaxi Bumi Permai , Surabaya	-7.30228	112.78675	8	
+Garis Matahari. PT	Jl. Raya Darmo Permai II No.8, RT.000/RW.00, Surabaya	-7.27728	112.68921	8	
+Cak mat sate	Jl. Kedung Asem No.61, Surabaya	-7.31903	112.77602	8	f
+Pesona Mata Residence	Boro Tawangargo, Kec.Karangploso, Kab.Malang, Batu	-7.86167	112.56490	8	
+Matsuyama Kigata Indonesia	Jl. Rembang Industri III, Pasuruan	-7.62103	112.81342	8	
+PAUD Matahari	Jalan Motojoyo, Wunutsari, RT.12/RW.004, Malang Kabupaten	-7.91744	112.59476	8	
+Pesona Mata Residence	Malang Kabupaten	-7.86348	112.57736	8	
+Yamaha Mataram Sakti	Jl. Pemuda No.295, Pati	-6.75302	111.05042	8	
+Warung Kopi Cak Mat	Jl. Putat No.35, Sidoarjo	-7.50513	112.72562	8	c
+Matrix CCTV Specialist	Jl. Sumatera No.117, Surabaya	-7.27546	112.74513	8	
+ZL Material	Jl. Wonogiri - Jumapolo, Karanganyar	-7.75835	110.98099	8	
+Yamaha Mataram Sakti	Jl. Diponegoro No.96, Grobogan	-7.11422	110.91152	8	
+SMP Mathla'un Najah	Jalan Raya Guluk-Guluk, Sumenep	-7.05425	113.67194	8	
+Klinik Mata Utama Lamongan	Ruko Permata No.Kav.37, Lamongan	-7.11387	112.42540	8	h
+Rumah Makan Mata Setan	Jl. Ikan Mas, Banyuwangi	-8.21692	114.37574	8	f
+Vespa Matic Jember	Jl. Brawijaya No.68, Jember	-8.19072	113.64979	8	
+soto madura cak Mat	Jl. Semampir Tengah I No.5, Surabaya	-7.30709	112.77884	8	f
+Mathinks Media - Digital Marketing Agency Indonesia	Simo Gunung Kramat Barat 3A No.1, Putat Jaya, Sawahan, Surabaya	-7.32444	112.48631	8	
+Lembah Manah Mataram	Jalan Karang, Puntukrejo, Karanganyar	-7.63108	111.10622	8	
+Matuba	Jalan MT Haryo 11, Probolinggo	-7.75093	113.22289	8	
+Matador Jok Sidoarjo	perum Jaya Regency Sedati blok cd 24, Sidoarjo	-7.40369	112.77377	8	
+Jual Matras Badminton	Perum Pasar Wisata No.Ruko B1, Sidoarjo	-7.49890	112.69334	8	
+Yamaha Mataram Sakti	Jl. MT. Haryono No.52, Grobogan	-7.07738	110.91547	8	
+Aditya Matic Concept	Jl. H. Abdul Rahman, Sidoarjo	-7.37100	112.76140	8	
+SMK Katolik Mater Amabilis	Jl. Teratai No.2B, Surabaya	-7.25544	112.75527	8	
+Vespa Matic Jember	Jalan Brawijaya 67, Jember	-8.33955	113.64310	8	
+Ikan Bakar Mataram	Jalan Manyar Kertoarjo V 23, Surabaya	-7.27784	112.76566	8	f
+Pasar Matesih	Matesih, Karanganyar	-7.64603	111.04798	8	
+Angkringan Mata Angin Selatan	Jl. Dukuh Menanggal V-B No.28, Surabaya	-7.34399	112.72374	8	c
+Matahari Property	Jl. Taman Sukodono Indah Raya No.59, Sidoarjo	-7.41235	112.69287	8	
+Yamaha Mataram Tulungagung	Yamaha Mataram sakti Tulungagung	-8.05316	111.88743	8	
+Yamaha Mataram Tulungagung	Yamaha Mataram sakti Tulungagung	-8.05491	111.89206	8	
+Matahari Department Store	Lippo Plaza, Jember	-8.17381	113.68806	8	
+Warung Cak Mat	Jl. Soekarno Hatta, RT.1/RW.1, Pasuruan	-7.64438	112.70998	8	f
+Warung Matoh	Jl. Dewi Sartika No.19, Bojonegoro	-7.15104	111.88866	8	f
+Griya Sehat Materia Medica Batu	Jl. Lahor No.87, Batu	-7.86774	112.51869	8	
+Bilyan Mataram Sakti	Jalan Khr Abdul Fatah 110, Tulungagung	-8.05375	111.88979	8	
+UD Bagus Peti Mati	Jl. Rajawali No.49, Bojonegoro	-7.14719	111.89044	8	
+Matas Lamongan	Jalan Sumargo 1, Lamongan	-7.13117	112.41821	8	
+Matas Lamongan	Jalan Sumargo 1, Lamongan	-7.12867	112.41531	8	
+Mataram Sakti Prambatan	Jalan Jepara 420, Kudus	-6.83319	110.88622	8	
+Puri Matahari Rias Pengantin	Jl. Asem IV No.3 006, RT.006/RW.02, Surabaya	-7.25122	112.71313	8	
+Trawas Building Material Supplier	Ds. Trawas Kec. Trawas, Mojokerto	-7.66517	112.59955	8	
+Garuda Fiber (Toko) Material Fiber Optik	Jl. Taman Wisata Tropodo No.b 15, Sidoarjo	-7.36037	112.75842	8	
+UPT Laboratorium Herbal Materia Medica	Jl. Lahor No.87, Batu	-7.86763	112.51934	8	
+Matjeo Korean Grill	Jl. Soekarno Hatta No.150, Kediri Kabupaten	-7.80801	112.03307	8	f
+Piaggio vespa matic	Malang Kota	-7.95285	112.63870	8	
+Pukis Matahari Jember	Matahari Johar Plasa, Jl. Diponegoro, Jember	-8.17357	113.69765	8	
+MI Mathlabul Huda	Jl. Raya Babat Jombang Sendangrejo Ngimbang No.224, Lamongan	-7.12742	112.16323	8	
+Klinik Utama Mata JEC	Jl. Raya Darmo No.127, Surabaya	-7.29354	112.73931	8	h
+Masjid Al-Hidayah Tanggulangin (MATA)	Jl. Raya Surabaya - Malang, Sidoarjo	-7.50075	112.70930	8	m
+Cafe Materia - Merr Surabaya	Jl. Dr. Ir. H. Soekarno No.222, Surabaya	-7.32339	112.78074	8	c
+Sole Mate	Jl. Jadam Sari 1 No.558, RT.04/RW.05, Sidoarjo	-7.39668	112.71334	8	
+GPdI El Roi Sawahan, Matesih, Karanganyar, Jawa Tengah 57781	Karanganyar	-7.64705	111.04649	8	m
+Matahari Cellular	Nawangan	-8.01061	111.16306	8	
+Matahari Cellular	Nawangan	-8.03666	111.18291	8	
+Toko Matahari Textile	Jl. Pattimura No.117-119, Kediri Kota	-7.82090	112.01656	8	
+Servis Laptop Mati	alfamidi, Jl. Ketintang depan No.173, Surabaya	-7.30948	112.73125	8	
+Matsaratul Huda	JL: KANGENAN GG PESANTREN, Pamekasan	-7.16564	113.47620	8	
+Ponpes Al Matlab	Jl. Kamboja RT:01 RW:04 Ds. Jogomerto, Kec. Tanjunganom, Nganjuk	-7.61779	112.04263	8	
+SDIT MTA Matesih	Moyoretno Rt 01/07 Matesih, Karanganyar	-7.64391	111.04786	8	
+Jhon Matic 23 Shop	Jl. Balas Klumprik No.7A, Surabaya	-7.33348	112.69450	8	
+Matha Computer Hebat	Jl. Sultan Agung No.9C, Ponorogo	-7.87011	111.47496	8	
+RS Mata KMU	Jl. Raya No.181, Wahyu, Plosowahyu, Lamongan	-7.27071	112.35674	8	
+Pantai Bajul Mati	Desa Gajahrejo Kecamatan Gedangan Kabupaten Malang, Malang Kabupaten	-8.33427	112.65212	8	
+Hotel O Central Batu Near Jatim Park 3 Formerly Bunga Matahari Hotel	Jl. Suropati, Batu	-7.87494	112.52036	8	
+Matesih Karanganyar	Matesih, Karanganyar	-7.65212	111.07135	7	
+Matesih Karanganyar	Matesih, Karanganyar	-7.65841	111.04756	7	
+Kali Mati	Tanggulangin	-7.51994	112.76668	7	
+Mebel Matrix	Jl. MT Haryono Bago, Tulungagung	-8.07133	111.91631	7	
+Klinik Mata EDC Sepanjang	Ruko Sepanjang Town House, Jl. Raya Kalijaten, Sidoarjo	-7.35075	112.69202	7	h
+Puskesmas Matesih	Jl. TP. Joko Songo, Karanganyar	-7.64439	111.04798	7	
+Klinik Spesialis Mata Rkz	Jalan Kutai 39, Surabaya	-7.29169	112.73429	7	h
+Warung Lek Mat Nasgor	Jl. Taman Makam Pahlawan, Pati	-6.74655	111.02431	7	f
+MATAN Surabaya	Jalan Jemur Wonosar Gang Masjid 31, Surabaya	-7.32546	112.73369	7	
+Klinik Mata Kediri	Jl. Perumahan Mojoroto Indah No.mor 09 Blok E, Kediri Kota	-7.80972	112.00143	7	h
+Matahati Cafe Kediri	Jalan Ahmad Dahlan 24, Kediri Kota	-7.79499	112.00185	7	c
+PP. Mathla'un Najah Bragung	Sumenep	-7.03428	113.66732	7	
+Matematika Sakamoto Pucang Adi	Jl. Pucang Adi No.43, Surabaya	-7.28300	112.75373	7	
+Maternal Neonatal Emergency Rsud Sidoarjo	Jalan Raya Mojopahit, Sidoarjo	-7.46571	112.71622	7	h
+PP. Mathla'un Najah Bragung	Sumenep	-7.03597	113.66193	7	
+Rudy Cell Matahari	Jl. Diponegoro, Jember	-8.17355	113.69758	7	
+SDIT MTA Matesih	Jl. Karanganyar - Matesih	-7.64911	111.04359	7	
+Abadi Protesa Mata	Jalan Kutisari I 26, Surabaya	-7.33107	112.74513	7	h
+MatchBox Too	Jalan Jawa 33, Surabaya	-7.27308	112.74900	7	c
+Pt Matahari Sakti,, Gempol Pasuruan	Gempol Pasuruan, Sidoarjo	-7.56857	112.72185	7	
+Bakso 4 Mata	Jalan Dusun Glagahan, RT.01/RW.01, Nganjuk	-7.64439	111.88157	7	f
+Mataram Sakti Prambon	Jl. Raya Warujayeng Kediri No 48 Kurungrejo Gading Prambon, Kecamatan Prambon	-7.66406	112.01344	7	
+Yamaha Mataram Sakti Kediri	Jalan KH Ahmad Dahlan 146, Kediri	-7.67550	112.01559	7	
+Ponpes Matholiul Anwar	Jalan Masjid Al - Asyhar, Maibit, Rengel, Perbon, Kec. Tuban	-7.07377	111.98115	7	
+Malang Town Square (MATOS)	Jl. Veteran No. 2, Malang	-7.95699	112.61865	7	s
+Pawon Matah Kawi	Jl. Terusan Kawi No.5, Gading Kasri, Kec. Klojen, Kota Malan, Kecamatan Klojen	-7.97423	112.61619	7	c
+Terace Cafe (Matos)	Jl. Veteran, Malang	-7.94183	112.62701	7	
+Villa Matahari	Jl. Abdul Gani Atas, Batu	-7.88409	112.51894	7	
+Bakso Sarjana Cak Mat Cabang Krian	Ruko Megah Raya Asti, Sidoarjo	-7.39901	112.59292	7	f
+Spesialis Mata - Dr. H. Sugijanto,Sp.m	Jl. Ronggolawe No. 342, Tuban	-6.89434	112.05894	7	h
+Kos pak mat	Jalan raya candi III no.466c, Malang	-7.96209	112.60577	7	
+Toko Sepeda Listrik Matahari	Jalan Kol. Sunandar 11, Pati	-6.74879	111.02859	7	
+PGM (Pusat Grosir Matahari)	7.98601,112.63357, Malang	-7.98595	112.63317	7	
+Masjid Ibrahim Al Mathrud	Jalan Mantingan-sine. 0, Ngawi	-7.36663	111.18566	7	m
+Matjeo Korean Grill All You Can Eat	Jalan MGR Sugiyopranoto 3A, Kiduldalem, Kec. Klojen, Kota Ma	-7.98017	112.63116	7	f
+Air Mata Kucing	Jalan Diponegoro 3 Food Court Lt, Sisir, Kec. Batu, Kota Bat	-7.87856	112.53474	7	f
+Matalenta Trophy	Jalan Arumdalu Sidoarjo 17	-7.42408	112.68739	7	
+Material Handling Jawa Timur Pt. Denko Wahana Sakti Sidoarjo	komplek pergudangan dan industri Ragam Jemundo Blok A 5 , Si, Kecamatan Taman	-7.36671	112.68307	7	
+Jual Matras Badminton	Perum Pasar Wisata, Ruko B1, Kel. Kedensari, Kec. Tanggulang, Sidoarjo	-7.44625	112.71937	7	
+Matly Bake House	Jl. Raya Darmo Permai I no 24, Kecamatan Dukuhpakis	-7.28331	112.69450	7	c
+Orijicha Matcha	2 Jl Raya Lontar, Surabaya	-7.29022	112.67464	7	c
+Mathinks Media	Jl. Simo Gn. Kramat Barat Gg. 3 A No.1, RT.005/RW.14, Putat , Surabaya	-7.27327	112.71600	7	
+Soto Daging Cak Mat	Jl. Kencana Sari Barat IV, Kecamatan Dukuhpakis	-7.29907	112.71849	7	f
+Lion Parcel - Mattras Jaya Abadi	Ruko Darmo Galeria , Jl. Mayjend Sungkono No 75,Blok D/12, G, Surabaya	-7.29219	112.72395	7	
+Pondok Pesantren Mathali'ul Qur'an	Jl Paviliun Gg. Beringin Asri Tumenggungan Lamongan, Kecamatan Lamongan	-7.11730	112.40868	7	
+PT Matahari-Kuda Laut	Jl. Jakarta 54-DEF, Surabaya	-7.22140	112.73392	7	
+Warung Kopi Mat Sambat	Jalan Darmokali 23-I, RT.012/RW.04, Surabaya	-7.29573	112.74129	7	f
+Mighty Matcha	Jl Untung Suropati 79, Kecamatan Tegalsari	-7.28483	112.73627	7	c
+Vespa Matic Surabaya	Jalan Sulawesi 53, Surabaya	-7.27643	112.74786	7	
+Feel Matcha	Tunjungan Plaza 3 Lt 5 Unit 56, Kecamatan Tegalsari	-7.26322	112.73988	7	c
+MA Mathla'ul Anwar Sidorejo	Jalan Slamet 2, Sidoarjo	-7.36255	112.72131	7	
+Yayasan Mataseger	jl. Usman Sadar gang XVII no 15, Kecamatan Gresik	-7.16037	112.64800	7	
+Soto Ayam Cak Mat Taman Apsari	Jl. Joko Dolok, Surabaya	-7.26412	112.74274	7	f
+The Matcha Cafe	Raya Kupang Indah 21, Surabaya	-7.28128	112.70723	7	c
+Rumah sakit mata fatma	Jl Raya Kalijaten No 40, Sidoarjo	-7.32776	112.71130	7	h
+Vespa Matic Surabaya	Jalan Pucang Anom Timur 25, Surabaya	-7.28482	112.75582	7	
+Junia Mataram sakti	Jalan Khr Abdul Fatah 110, Tulungagung	-8.05375	111.88979	7	
+Klinik Mata Malang	Jl dr cipto no 3, Malang	-8.10346	112.00620	7	
+Soto Cak Mat Jagalan	Jl. Nusakambangan, Malang	-7.98844	112.62951	7	f
+Ndalem Mataram	Jl. K.H. Agus Salim No. 18, Kecamatan Banyuwangi	-8.22744	114.36150	7	
+Masjid Nurrochman Matesih	Matesih, Karanganyar	-7.64824	111.04788	7	m
+PT. Matahari MKM	Raya Gubeng no. 7, Surabaya	-7.26879	112.75082	7	
+Kamogawa Matcha	Pakuwon City - Beverly Shopping Arcade RL5-28, lantai 2, Surabaya	-7.26008	112.80982	7	c
+Bahry King Matic	kolpoh bulangan haji, Kecamatan Pegantenan	-7.05818	113.52512	7	
+Pondok Pesantren Mathali'ul Anwar	Jl. PB. Sudirman, Gununglincing Gunungsari, Kecamatan Umbulsari	-8.25497	113.42043	7	
+Bakmi Mattenan	ngijo, Jalan Magetan - Jogorogo, Ngawi	-7.55765	111.28809	7	f
+Matahari Gorden	Panglima Sudirman 5-7, Kediri	-7.82111	112.01186	7	
+PAUD Kb Matahari Gs	Jalan Sultan Aji, Kediri	-7.86386	112.02912	7	
+Toko Matahari	Jember	-8.17526	113.69626	7	
+Matahari	Johar Plaza, Jember	-8.17335	113.69760	7	
+Soto Madura Cak Mat	Jalan Baratajaya 47, Surabaya	-7.29871	112.75879	7	f
+PT.Matahari Jaya Internasional	Pasirian	-8.21373	113.09269	7	
+Toserba Putra Rahayu Matesih	923W+FXH, Jl. TP. Joko Songo, Krobokan, Matesih, Kec. Matesi	-7.64658	111.04736	7	
+Genius MaTh Olympiad	Jlj Raya Gesi - Sukodono KM 03, Siwalan RT 11 Blangu, Gesi, Sragen	-7.33548	111.00184	7	
+Mataram sakti ponorogo	Ponorogo	-7.83585	111.49438	7	
+Danau Matana, Sawojajar @Malang	JL. Danau Matana Malang	-7.97224	112.66055	7	
+Matahari Sabrang Furniture Electronic	jl mojogedang - jambangan km 1 barat sektor/pasar/kecamatan , Karanganyar	-7.56688	111.01527	7	
+Tukar Tambah HP Mati Ke HP Hidup	TUKAR TAMBAH HP MATI KE HP HIDUP, Situbondo	-7.75743	114.21637	7	
+Program Studi Pendidikan Matematika FKIP UNEJ	Jl. Kalimantan No.37, Jember	-8.16595	113.71516	7	
+SMA Katholik Mater Dei	Jalan Mayjen DI Panjaitan 62, Probolinggo	-7.74917	113.20892	7	
+SMPN 1 Matesih	Moyoretno, RT.04/RW.07, Karanganyar	-7.65201	111.04611	7	
+Matahari Department Store	Tunjungan Plaza 3, Jl. Basuki Rahmat No.8-12, Surabaya	-7.26361	112.73967	7	
+Trilliun Pt.matahari Putra Makmur	Pasuruan	-7.58092	112.73469	7	
+Mata Air Umbulan	Pasuruan	-7.75972	112.93417	7	
+KA Matarmaja	Malang	-7.97776	112.63725	7	
+Balai Desa Matesih	Balai Desa Matesih, Purwakarta	-7.65071	111.04642	7	
+Roti Sisir Matahari	Jalan Raya Soekarno Hatta 42, Pasuruan	-7.63284	112.88864	7	f
+Mata Air Sumbertaman	Malang Kabupaten	-8.17667	112.60139	7	
+Ayu Yamaha Mataram Sakti Seso	Jalan Raya Blora-Cepu KM4	-6.97148	111.45068	7	
+Mata Air Tolinery	jln sememi, Surabaya	-7.24418	112.63869	7	
+Mathematics Students Club - MSC	Jalan Kalimantan 37, Jember	-8.16350	113.71265	7	
+Tlogo Mati	Pacitan	-8.21333	110.96915	7	
+Jaya Mandiri - Match	Jalan Kalijudan Indah X 17, Surabaya	-7.26101	112.77858	7	
+Toko Matahari	Jl. Merdeka No.147, Blitar	-8.09891	112.16248	7	
+Kali Mati	Tulungagung	-7.97367	111.87237	7	
+Kripik Pisang Matahari Jember	Jalan Wilis Gg Satu Dusun Bedengan, Rt 02 Rw 01 Desa Tegalsa, Jember	-8.36376	113.59988	7	f
+Yamaha Mataram Sakti Magetan	Jl. Mayjen Sukowati, Magetan	-7.62771	111.32999	7	
+Bengkel matic sinyo project	Pasuruan	-7.64907	112.69611	7	
+Mata Air Kendedes	Malang	-7.88192	112.66066	7	
+Jalan Jumantono-Matesih KM 5_Tebuireng	Karanganyar	-7.66026	111.00852	7	
+AHASmart Sidoarjo - Bimbingan Menguasai Matematika	Jalan Perumahan Surya Regency D2/1, Sidoarjo	-7.40387	112.71751	7	
+Mitra Matras Mandiri	Jl. Raya Kemiri No.18A, Sidoarjo	-7.43880	112.73232	7	
+Pabrik Matras & Perlengkapan Fighter - 0822.5724.3337	Perumahan Graha Cemandi Residence A/7, Sidoarjo	-7.39792	112.79784	7	
+Posyandu Matahari Wunutsari	Dusun Wunutsari Tegalgondo Kecamatan Karangploso, Malang	-7.91684	112.59409	7	h
+Poli Mata RSUD Dr. Soetomo Surabaya	Surabaya	-7.26695	112.75684	7	h
+PT.Sumber Utara Material	Jl. Raya Pacet No.KM, RW.3, Area Sawah, Jatilangkung, Kec. M, Mojokerto Kabupaten	-7.54640	112.54398	7	
+Ferry Sales Yamaha Mataram	Jalan Raya Madiun-Ponorogo 37	-7.56868	111.84908	7	
+Matahari Lippo Plaza Jember	Jalan Gajah Mada 104, Jember	-8.17350	113.68792	7	
+Pasar Bajul Mati Galean	Banyuwangi	-7.94182	114.39285	7	
+Matona Salon	JL Tangkil Jl. Jaban No.36, Wonogiri	-7.89916	110.86423	7	
+Makam Gus Mat Bulang Komplek Makam KH. Makhfudz Tohir	Ketok, Tunggalpager, Mojosari, Mojokerto	-7.52281	112.57018	7	
+Yamaha Mataram Sakti	Jalan Ahmad Dahlan 138, Kediri	-7.79272	112.00072	7	
+Dipo Material	Jalan Wonosari Wetan Baru 12A, Surabaya	-7.21644	112.75407	7	
+MTs Matholiul Falah	Tuban	-7.13100	111.93266	7	
+Mata Gym	Jl. Raya Kebon Agung No.17, Sidoarjo	-7.41348	112.67523	7	
+Adita Material	Jl. BRIGJEND KATAMSO RT8/8 BADRAN BARU PAPAHAN, Karanganyar	-7.59169	110.92651	7	
+Kali Mati	Malang Kabupaten	-7.91223	112.66517	7	
+Andre Yamaha Mataram sakti	Desa Banaran kulon, Nganjuk	-7.55581	111.85741	7	
+Bakso Matahari	Jalan Ruko Tumapel Barat No.1, Malang Kabupaten	-7.89142	112.65818	7	f
+Pt Trimitra Matahari Mandiri tmm	Wonogiri	-7.79506	110.91280	7	
+Departemen Matematika, Fakultas Sains dan Teknologi, Universitas Airla	Kampus C, Mulyorejo, Surabaya	-7.26646	112.78304	7	
+Matahari Tunjungan Plaza	Surabaya	-7.25844	112.73846	7	s
+Dust Matahari Sidoarjo Town Square	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1	-7.44571	112.69814	7	
+Pengobatan Alternatif Matno	Dusun donganti RT 005, RW.001, Bojonegoro	-7.07914	112.09178	7	
+Kaca Mata Baca Klampis	Jalan Klampis Ngasem 115, Surabaya	-7.28421	112.77517	7	
+Matahari Tunjungan Plaza	Surabaya	-7.26665	112.74021	7	s
+Rumah Sakit Mata Puspa Dewi Saraswati	Wonogiri	-7.78801	111.24062	7	h
+Angkringan Matahari	Jl. Sukolilo Lor No.104, Surabaya	-7.24087	112.79807	7	c
+Mita jaya suplayer material	kemantren, Mojokerto	-7.45489	112.41500	7	
+Yoshinoya MATOS	Malang Town Square, Jl. Veteran No.2, Malang Kota	-7.95717	112.61874	7	f
+Matlis Sales Dealer Honda Sumenep	Jalan Trunojoyo 290, Sumenep	-7.02568	113.85484	7	
+PonPes Mathlabul Ulum Al-Falah	Jl. KH. Rasyad No 1 Panggulmlati-Kepanjen-Jember	-8.17709	113.69376	7	
+Masjid Baitul Matin	Jalan Letnan Jenderal MT Haryono, Ploso, Kecamatan Nganjuk	-7.61498	111.89630	7	m
+MSR Toko Material / Bangunan	Jl. Ogan No.58, Cangkring, Pelem, Pare, Kediri	-7.75952	112.17481	7	
+Dealer Motor YAMAHA MATARAM SAKTI	Blora	-7.05046	111.24081	7	
+Sanggar Lukis Matahari	Tulungagung	-8.05526	111.89379	7	
+Sumber Aer Mata Ibu	Makam Air Mata Buduran Arosbaya, Polongan	-6.94764	112.85570	7	
+Dr. Krido Spesialis Mata	Jl. Dr. Cipto, Bojonegoro	-7.15686	111.88589	7	h
+Pt Ferro Matrial Utama	Jasem. Ngoro, Mojokerto	-7.53028	112.60597	7	
+Putra Arya Building Material & Selular Shop	Desa Tegal Badeng Barat, Jembrana	-8.36960	114.58250	7	
+Masjid Al Mathlab, Jepun, Tegalrejo, Selopuro	Blitar	-8.12100	112.32072	7	m
+Matador Jok Mobil	Sidoarjo	-7.40949	112.77303	7	
+Matjeo Korean Grill TA	Jalan Mayor Sujadi 16, Tulungagung	-8.07745	111.93047	7	f
+KB RA Mathlabul Huda	Jl. Kalijaran No.194, RT.005/RW.005, Surabaya	-7.28194	112.65143	6	
+Lombok Plaza Hotel, Lombok Mataram(NTB)	Surabaya	-7.27042	112.69746	6	
+Buah Alpukat Dan Matoa	Jalan Raya Grabagan 96, Tuban	-7.02180	111.98849	6	f
+Honda Tunas Dwipa Matra	diwek, Jombang	-7.59859	112.23643	6	
+Sate Klopo Pak Mat	Jalan Patua, Surabaya	-7.25751	112.72598	6	f
+Indomaret Karanganyar Matesih	Jalan Brigjen Slamet Riyadi 22, Surakarta	-7.61026	110.97124	6	s
+Balai Desa Mategal	Jl. Raya Parang Sampung No.km 03, Magetan	-7.76029	111.34676	6	
+Bulan Matahari Cottage	Jl. Nuri, Dsn. Sawahan, Genteng Kulon, Banyuwangi	-8.36436	114.15234	6	
+Madin Mataul Anwar Desa Buloh	Blora	-7.11110	111.29132	6	
+Mat motor	Jalan Simorejo Sari B X 3, Surabaya	-7.25646	112.70703	6	
+Yamaha Mataram Sakti Ngadiluwih	Jl. Raya Kolak No.77A, Kediri Kabupaten	-7.86145	112.00256	6	
+Lembaga Pendidikan Matahari	Jalan Krembangan Buyut Buntu 17, Surabaya	-7.23776	112.73203	6	
+Perum Puri Matahari C/21	Perumahan Jl. Puri Matahari No.21 Blk C, Sampang	-7.20346	113.23405	6	
+Yamaha Mataram Sakti Juwana	Jalan Raya Juwana-Rembang 11, Pati	-6.71923	111.14561	6	
+Poli Mata RSU Haji	Jalan Manyar Kertoadi, Surabaya	-7.28316	112.77990	6	
+ROMAN Optik Kacamata - Rungkut Surabaya Periksa Mata Gratis	Komplek Ruko Kendalsari Selatan, Jl. kendal Sari Selatan Kav, Surabaya	-7.31632	112.78384	6	
+Dianing Craft Material	Jl. Masjid Timur No.456, Kediri	-7.83408	112.03852	6	f
+Sumber Mata Air Trembul	Singgahan	-6.99136	111.80252	6	
+Yayasan Duabelas Mata Air	Jl. Asparaga Gamping Tengah Dusun Gamping Kulon, RT.004/RW.0	-7.41532	112.59666	6	
+Puri Matahari Residence, Prestigious Residential Apartement	Jalan Dukuh Kupang Barat 31 14, Surabaya	-7.28494	112.70715	6	
+Warung Sate Pak Mat	Sidoarjo	-7.35665	112.75867	6	f
+Matrix Helm	Jalan Mauni 30, Kediri	-7.82831	112.03460	6	
+Klinik Mata Keluarga Tuban	Jalan Dr. Wahidin Sudirohusodo Latsari Kec. Tuban	-6.89774	112.04158	6	h
+PT Tata Matra Indonesia	Sandiego Parkway MP2/1 No.58, Pakuwon City, Surabaya	-7.26864	112.80461	6	
+Matul Fitness	Jalan Gubernur Suryo 20, Gresik	-7.15188	112.64889	6	
+Bengkel mobil matic & injeksi	gang 6, Tembarak, Kec. Kertosono, Kabupaten Nganjuk, Jawa Ti, Kediri	-7.61400	112.10741	6	
+Pendidikan Matematika-UNIROW Tuban	Jalan Manunggal 61, Tuban	-6.89793	112.07957	6	
+PT. Tiga Matahari Jaya	Jalan Mojopahit 16, Jember	-8.18779	113.66676	6	
+Toko Matematika UM	Jalan Semarang 5, Malang	-7.96039	112.61909	6	
+Game Fantasia Matahari Madiun	Madiun Plaza, Ponorogo	-7.83536	111.47025	6	
+Toko Matematika UM	Jalan Semarang 5, Malang	-7.96399	112.62021	6	
+Mataram Hotel	Jalan R A Kartini 42, Nganjuk	-7.60175	111.90572	6	
+Gurah Mata	jl. veteran, singgahan, pelem, pare, Kediri	-7.75241	112.17847	6	h
+Warung cak mat	Jl. Sersan Hartono, Mojokerto Kabupaten	-7.61692	112.47567	6	f
+MATTENAN	ngijo, Jl. Magetan - Jogorogo, Ngawi	-7.55765	111.28809	6	f
+Honda Tunas Dwipa Matra Jombang	Jombang	-7.59477	112.23660	6	
+Matahari Department Store	Plaza Surabaya, Jl. Pemuda No.31-33 Lt.4	-7.26542	112.74905	6	
+Ayam Panggang Mategal	Jl. Raya Parang Sampung, Magetan Regency	-7.77124	111.35032	6	f
+Warung Cak Mat 2	Jl. Kalimantan No.109, Gresik	-7.14254	112.61615	6	f
+Dr. Sri Sumandari Spesialis Mata	Jl. Letjend Sutoyo No.98, Ngawi	-7.41272	111.43909	6	h
+Mie Kudusan MATOS	Jalan Veteran 2, Malang	-7.95701	112.61726	6	f
+Gule Maryam Pak Mat	Jl. Nyamplungan Balokan, Surabaya	-7.22757	112.74561	6	f
+Enggarira Yamaha Mataram Sakti Danyang	Jalan Diponegoro 56, Grobogan	-7.09999	110.91305	6	
+Mattress Informa Gresik	Royal Plaza, Gresik	-7.16881	112.65823	6	
+Pabrik Produksi Matras - Alive Production's	Jalan Raya Aloha 10, Sidoarjo	-7.36896	112.72855	6	
+IMN Materials	Jalan KH Syafii 69, Gresik	-7.15393	112.59656	6	
+Grd Anugrah (griya Matic)	Jl. Raya Wonogiri-Ponorogo	-7.81095	110.95056	6	
+Ario Peti Mati	Jalan Dinoyo 94, Surabaya	-7.28494	112.74555	6	
+Agen Po.RAYA Matesih	Jl. TP. Joko Songo, Karanganyar	-7.65152	111.04585	6	
+Laboratorium Induk Kimia & Material TNI AL	Surabaya	-7.21740	112.74454	6	
+Mater Amabilis Library	Jalan Teratai 2b, Surabaya	-7.25505	112.75594	6	
+Matahari elektronik	Jl. Kiai Saleh No.23, Pati	-6.75145	111.03728	6	
+Yamaha Mataram madiun	Jalan Mastrip 10, Madiun Kota	-7.63216	111.53082	6	
+De MATA Museum Trick Eye 3D	Starbucks-Surabaya Town Square, Jalan Adityawarman 55	-7.29458	112.73058	6	
+Matahari Sepatu	Jl. Sukowati No.488, Sragen	-7.42660	111.02573	6	
+Matahari Bali Tours & Travel	Jalan Basuki Rahmat 129, Surabaya	-7.27191	112.74218	6	
+Wahyu Ganesya Matahari Plaza	Jalan Gajah Mada A1/9, Sidoarjo	-7.45721	112.71741	6	
+Kedai Matur Nuwun	Jl. Jumat No.78, Jember	-8.19587	113.65555	6	c
+Tlogo Mati	Pacitan	-8.22861	110.96473	6	
+Soto Tugu Matesih	Terminal Matesih, Karanganyar	-7.64540	111.04797	6	f
+Warung Mie Ayam Cak Mat Manukan Kasman	Jl. Manukan Kasman No.04, Surabaya	-7.25754	112.66789	6	f
+Depo Material	Griya Wage Asri 12A, Sidoarjo	-7.36511	112.71246	6	
+Smk Negeri Matesih	Jl. Karanganyar - Matesih	-7.64931	111.04394	6	
+Smk Negeri Matesih	Jl. Karanganyar - Matesih	-7.64151	111.04251	6	
+Magang ke Jepang LPK Matahari Terbit Solo Sukoharjo	Jl Calen 1 Gabusan, Sukoharjo	-7.72274	110.85281	6	
+Salma yamaha mataram sakti ponorogo	Jalan Ahmad Yani 124, Ponorogo	-7.87715	111.46684	6	
+Toko MSR Material Bangunan Kediri	Jl. Ogan 1 RT 02 RW 02 Pelem Pare, Kediri	-7.76692	112.19794	6	
+Ikan Bakar & Sari Laut Cak Mat	Ruko Bunderan GKB, Gresik	-7.15927	112.61875	6	f
+Klinik Khusus Mata Husada Medika	Jalan Pemuda II 60, Wonogiri	-7.81384	110.92695	6	h
+Villa Matahari Batu	Batu	-7.89337	112.53805	6	
+Ikan Bakar Mataram	Jalan Raya Prapen 65, Surabaya	-7.31155	112.75776	6	f
+Klinik Mata Malang	Jalan Dr Cipto 3, Malang Kota	-7.96761	112.63498	6	h
+Dua Mata Studios	Perumahan Villa Ijen, Jl. Kemuning No.23 Blok E, Banyuwangi	-8.21219	114.34184	6	
+Cak Mat Bangkalan Rumah Makan	Jalan Raya Aloha, Sidoarjo	-7.37299	112.72815	6	f
+Suplier material sport	Jl. Tenggilis Mejoyo Utara V No.21, Surabaya	-7.31889	112.76201	6	
+Branded Matahari Super Mura	Rembang	-6.71326	111.34557	6	
+PT. Matesu Gotty Abadi	Jl. Kig Raya Barat No.5 kav m 6, Gresik	-7.14479	112.62170	6	
+Pantai Bajul Mati, Sendang Biru Malang	Sumber Manjing, Mojokerto	-7.48113	112.43481	6	
+Kopkar PT.Gudang Garam Tbk Kediri MEKAR ( Mekar Swalayan ) Jln.Mataram	Desa Karangrejo, Kediri	-7.79850	112.02747	6	f
+Klinik Mata SMEC Kudus	Jl. Raya Kudus - Pati No.Km 5	-6.80522	110.88251	6	h
+Matahari plaza madiun	Jalan Pahlawan, Madiun, East Java, Indonesia, Kediri	-7.82012	112.02648	6	s
+PT Mataram Agung	Probolinggo	-7.80880	113.22736	6	
+Themboer Mattras	Trayang	-7.64646	112.07865	6	
+Klinik Mata Intan	Jl. Jenderal Ahmad Yani No.79, Banyuwangi	-8.22408	114.36713	6	h
+Matras Beladiri	Jl. Danau semayang 5 Sawojajar, Malang	-7.97714	112.66285	6	
+Rooftop Matos	Jalan Veteran, Batu	-7.88742	112.53583	6	s
+Bebek Ijo Cak Mat	Jalan Bukit Darmo Boulevard 8, Surabaya	-7.28242	112.68324	6	f
+PT. Dunia Usaha Material	Perum Krian Indah 4, Sidoarjo	-7.40422	112.59129	6	
+Fortune Mate Indonesia PT	Jalan Medokan Sawah 10, Surabaya	-7.33295	112.79266	6	
+Matade98sby Tour	Perumahan Jl. Trosobo Utama III No.B15, RT.20/RW.5, Sidoarjo	-7.37292	112.64529	6	
+Mata Air 7 Rupa	Pagak Crewek Kradenan, Grobogan	-7.15057	111.11294	6	
+Pengobatan Mata Glaukoma, Katarak, Retina ,Dll	Jalan Kalijudan Indah 9 7, Surabaya	-7.26116	112.77970	6	h
+Sumber Mata Air Krawak	Singgahan	-6.96389	111.80557	6	
+Warung Sate Gule Nikmat Cak Mat	Jl. Imam Bonjol No.24, Lumajang	-8.13281	113.21449	6	f
+Yamaha Mataram Sakti	Jl. Gajah Mada, Grobogan	-7.07844	111.08887	6	
+Dealer Resmi Yamaha Mataram Sakti Area Plat K-H	Indomaret, Depan, Jl. Raya Pati - Kudus No.km, RW.4, Krasak,	-6.80532	110.87547	6	
+Mataqu Alfurqan GKB	Jl. Palangkaraya I No.12, Gresik	-7.14401	112.61721	6	
+Matador Jok Mobil Sidoarjo	Jl. Mangkurejo No.18, Sidoarjo	-7.40532	112.76104	6	
+Dokter Mata Tuban	Jalan Sunan Kalijaga 43, Tuban	-6.89239	112.04345	6	
+Surabaya Advanced Lasik Centre RS Mata Undaan	Jalan Undaan Kulon 19, Surabaya	-7.25618	112.74139	6	
+Karaoke Keluarga Matoa	Blitar Kabupaten	-7.95909	111.98318	6	c
+Yamaha Mataram Sakti	Pati	-6.71361	111.16409	6	
+Yayasan Matahariku	VMH6+MJJ Gendir KARANGPRING Kec.Sukorambi Kabupaten Jember 6	-8.16741	113.68855	5	
+Maticclinic	Jember	-8.17643	113.69086	5	
+kampung pancar mata air	Desa Cowek, Purwodadi	-7.81069	112.74523	5	
+Matahari Seed	Malang	-7.90034	112.59791	5	
+PT. Daya Matahari Utama	Kertomenanggal III no. 3 Surabaya	-7.34132	112.73078	5	
+Yamaha Mataram Sakti Magetan	Jln. Mayjend. Sukowati , Milangasri , Tawanganom , Magetan	-7.68512	111.24991	5	
+Istana Tegal Besar mataram B2	Istana Tegal Besar Mataram B2, Jember	-8.19543	113.68193	5	
+Pendidikan Matematika Umpo	Jalan Budi Utomo 10, Ponorogo	-7.86534	111.49563	5	
+Air Terjun Niagara Matesih	Gondangrejo Plosorejo Matesih	-7.63165	111.03674	5	
+Matahari;Hypermart;Mokko Donut's	Kediri Town Square	-7.81486	112.01906	5	
+Kunci Matahari	Jl. Lb. Tim. Indah No.6, Surabaya	-7.24509	112.78191	5	s
+MataAir Radio	Jl. KH. Bisyri Mustofa No.61, Rembang	-6.70857	111.34586	5	
+BNI Matos	Malang	-7.93922	112.63631	5	a
+Prodi Pendidikan Matematika UNIRA	Jln Raya Panglegur KM 3,5 Pamekasan	-7.18150	113.47906	5	
+Vihara Sinar Budha Matreya	Jl. Susuit Tubun, Banyuwangi	-8.21095	114.37389	5	m
+Polsek Matesih	Jl. TP. Joko Songo, Dawung, Matesih, Karanganyar	-7.65101	111.04585	5	
+Nasi Bok Cab. Depan Matahari	Jalan Tenaga, Malang Kota	-7.94361	112.64301	5	f
+Mathabeangrosir.kediri	Jalan Sersan Suharmaji 16, Kediri	-7.84474	112.00748	5	
+Match Advertising	Jl. Lesti No.42 A, Surabaya	-7.29076	112.73006	5	
+Matahari hipermart	Kediri	-7.79671	112.00919	5	
+MatchBox Coffee and Friend	Jalan Sumatera 40, Surabaya	-7.27093	112.74782	5	c
+Matahati Creative Studio	Bengawan Solo 10, Blitar Kota	-8.09523	112.14548	5	
+Jual Perlengkapan Matras Beladiri - 0822.5724.3337	RUKO A7 Graha Cemandi Residence, Sidoarjo	-7.39175	112.79007	5	
+Warunge MasPra MATOH	Sidoarjo	-7.45341	112.71924	5	c
+Sumber Rejeki Material	Jl. Kompol Murlan No. 07 ketapanrame, KetapanrameTrawas, Kec, Mojokerto Kabupaten	-7.66290	112.61733	5	
+Yamaha Mataram Sakti Jateng	59381, Kudus, Indonesia	-6.83319	110.88622	5	
+Pizza hut Matahari Plaza simpang lima semarang	Grobogan	-7.10329	110.91814	5	f
+Indonesia Matsuya	Kawasan Pier, Rembang, Pasuruan, Pasuruan Kabupaten	-7.61834	112.81511	5	
+Mataram Paint PT	Jalan Dinoyo 11-19, Surabaya	-7.28445	112.74523	5	
+Lapangan Olahraga Matesih	Jl. Matesih - Tegalgede, Karanganyar	-7.64984	111.04408	5	
+Matahari Banyuwangi Servis	Banyuwangi	-8.46383	114.31496	5	
+Pondok Pesantren Matholi'ul Anwar	Rembang	-6.72446	111.52551	5	
+Masjid Al-Mathlabul Fithriyah	Jalan Wiroguno, RT. 02/RW. 05, Tuban	-6.89219	112.03008	5	m
+Solusi Rumah Holcim TB Mataram Agung Lumajang	Jalan Dieng 25, Lumajang	-8.10185	113.22086	5	
+Madrasah Ibtidaiyah Mathlabul Huda	Jalan Raya Jombang, Bojonegoro	-7.11340	112.16588	5	
+Matandi Motor Spare Part	Jl. Kedung Doro No.10a, Surabaya	-7.25906	112.73283	5	
+Matos 21	Jalan Veteran 2, Malang Kota	-7.95756	112.61741	5	
+PT Matmuda Anugerah Sukses BWI	Jl. Marditani No.93, Dusun Wadungdolah, Kaligondo, Kec. Gent, Banyuwangi	-8.36648	114.18938	5	
+Warung Ikan Bakar Pk.Matori	Jember	-8.38555	113.47639	5	f
+Matahari Departement Store Batu Malang	Jalan Diponegoro, Malang	-7.96934	112.63376	5	
+Ikan Bakar Pak Matori	Pancer, Jember	-8.36097	113.45593	5	f
+Serabi Matahari	Jalan Sunan Kalijogo 53A, Tuban	-6.89234	112.04301	5	f
+Sumber Rejeki Material	Jl. Kompol Murlan No. 07 ketapanrame, KetapanrameTrawas, Kec, Mojokerto Kabupaten	-7.66462	112.60093	5	
+Mie Ayam Cak Mat	Jl. Sunan Giri No.49, Gresik	-7.16812	112.63745	5	f
+Peco Peco Sushi MATOS	Malang Town Square, Lower Ground LS.02 - 01, Jl. Veteran No.	-7.95702	112.61822	5	f
+Klinik Mata KMU	Jalan Panglima Polim 49, Bojonegoro	-7.16273	111.87826	5	h
+Sekolah KB TK Matahari Terbit	Jl. Proklamasi No.46, Gresik	-7.16264	112.64561	5	
+Matahari Perusahaan Roti	Pasuruan	-7.63519	112.89676	5	
+Cv Matabiru Engineering	Jalan Perum Istana Mentari C2/56, Sidoarjo	-7.43786	112.68789	5	
+Matahari Perusahaan Roti	Pasuruan	-7.63676	112.90230	5	
+Klinik Mata Graha Mirza	Jl. Manyar Sambongan No.33, Surabaya	-7.28088	112.75782	5	
+Suplayer Material Bangunan, Penyedia Dump Truck Serta Alat Berat Jembe	Jalan Brigjen Katamso 45, Jember	-8.18703	113.75817	5	
+Sabrang wetan, matesih	sabrang wetan, matesih, karanganyar	-7.65212	111.07135	5	
+Martabak Manis Matori	jl manggar Desa Kesilir Kec Wuluhan Kab Jember	-8.34231	113.58202	5	f
+Sop Matahari Dapur Rumahan	Krapyak, RT.28/RW.9, Sragen	-7.42169	111.02957	5	f
+Toko Sarana Pertanian & Pakan Burung "mata"	Jl. Mawar/Lap. Gumuksari-Kalisat, Jember	-8.16317	113.70303	5	
+Mata Air Sentong	Jalan Sunan Bonang, Probolinggo	-7.78086	113.21756	5	
+Matahari Department Store Hartono Mall	Jl. Ir Soekarno Solo Baru, Karanganyar	-7.59545	110.95407	5	
+UD. Cahaya Toko Material Bangunan	Bondowoso	-8.00010	113.82575	5	
+Kediri Matahari Corn Mill PT	Jalan Kapten Tendean 3, Kediri	-7.83119	112.03098	5	
+Bali cafe matos malang	Malang	-7.87160	112.66438	5	c
+Mata Hati	malang	-7.97634	112.62899	5	c
+Depot Mater Dei	Jl. Jendral Panjaitan, RT.1/RW.12, Lumajang	-8.13460	113.22063	5	f
+New Matahari Cafe & Resto	Pesona Permata Gading 2 8, Sidoarjo	-7.45385	112.73764	5	c
+East Java Match Factory	Wika Winong, Jalan Gempol 99, Pasuruan	-7.55862	112.68682	5	
+Rezeki Josss Materialan	Jalan Raya Gadang 42F, Malang	-7.99623	112.63297	5	
+Matahari dental jember	Jember	-8.15791	113.44360	5	h
+KMCM - kediri matahari corn mills	Jalan Raya Kediri-Kertosono 5	-7.91430	112.12350	5	
+Soto Daging Cak Mat	Jl. Raya Menganti Wiyung No.11, Surabaya	-7.31344	112.69160	5	f
+Smec Malang Klinik Mat	Malang	-7.93946	112.64767	5	h
+Pasareyan Hargomulya Matesih	Karanganyar	-7.64983	111.05296	5	
+Soto Daging Pak Mat (Kuburan Ngadisimo)	Jl. Selowarih No.15, Kediri	-7.81174	112.02382	5	f
+Mulya Jaya Optikial Tempat Pelayanan Kaca Mata	Jalan A Yani 6, Trenggalek	-8.04011	111.70995	5	
+mataharimart.purwodadi	Jalan R Suprapto 129a, Grobogan	-7.09477	110.91344	5	f
+Lab Mineral & Material Maju	Jalan Semarang 5, Malang	-7.96175	112.61877	5	
+Matrixtrans rentcar	RT.03/RW.02, Karanganyar	-7.66956	111.16264	5	
+SMK Katolik MATER AMABILIS	Jalan Teratai, Surabaya	-7.32603	112.77670	5	
+Pp. Mathla'ul Amien Grujugan	Gapura	-7.00368	114.00938	5	
+Matos Karaoke Booth	Malang Town Square, Malang Kabupaten	-7.95388	112.59418	5	
+Smks Matholiul Anwar	PONDOK PESANTREN SEMBILANGAN - KRAMAT - BANGKALAN	-7.04880	112.70499	5	
+Matapena-Halilintar	Jl. Tembus Manggilnya , Mekarsari Tunggulsari Kedungwaru Tul	-8.06753	111.92578	5	
+Distributor Oli Motor Matic	Jalan Sawojajar 2 13, Malang	-7.96195	112.66732	5	
+Madrasah Ibtidaiyah Matholiul Falah	Ds Nambi,Manyar, SEDAYU, Indonesia, Gresik	-7.10896	112.59502	5	
+MATSUNAMI Computer	Jalan Setia Budi 36, Madiun	-7.63449	111.54269	5	
+Akbar Material	Jalan Medayu Utara 3b, Surabaya	-7.32045	112.79974	5	
+Mata Hati	malang	-7.98660	112.62257	5	c
+Vespa matic surabaya	Jalan Raya Jemursari 274, Surabaya	-7.32377	112.74023	5	
+PASIR Lumajang BM Matrial	Jalan Kalianyar 27, Malang	-7.85924	112.71159	5	f
+Ma Miftahul Ulum Matesih	Jati Nglasem pablengan, Karanganyar	-7.64313	111.06307	5	
+Yamaha Mataram Sakti Purwodadi	Purwodadi Grobogan	-7.03979	111.00948	5	
+Matahari Plaza Simpang Lima Semarang	Jalan KH Ahmad Dahlan, Grobogan	-7.09281	110.91686	5	s
+Matahari Law-Firm	Jalan Ketintang Baru 2A 14A, Surabaya	-7.26530	112.74300	5	
+Pantai Bajul Mati	Malang Kabupaten	-8.43166	112.63581	5	
+Okta Math	Jalan Ir H Juanda 8A, Ponorogo	-7.86666	111.48925	5	
+D'Mathadhewa Trans	Pati	-6.70381	111.12325	5	
+Matan Ngashor Jember	mayangan, Jember	-8.35739	113.39594	5	
+Exsport Matahari Madiun	Jalan Pahlawan 52, Madiun Kota	-7.62531	111.51984	5	s
+Matahari department store	Tunjungan Plaza, Surabaya	-7.28193	112.68426	5	
+Matras Beladiri	Jalan Danau Semayang 11 5, Malang	-7.97196	112.66428	5	
+MATAN Kota Malang	Jalan S Supriadi iv/19, Malang	-7.98315	112.62680	5	
+Ud Usman Material	Jl. Hayam Wuruk Desa No.21, Lumajang	-8.10477	113.23159	5	
+Raja Material Bangunan	peterongan jombang	-7.53837	112.27113	5	
+Raja Material Bangunan	peterongan jombang	-7.53739	112.25623	5	
+Pasoe matjan	Jalan Raya Panekan 05, Magetan	-7.62544	111.30408	5	
+Dealer Resmi - Yamaha Mataram Sakti Ngembal Kudus	Jalan Raya Kudus-Pati KM 7/53	-6.80233	110.94062	5	
+Big Giant Material (Big Giant Group)	Jl. simo Hilir VIII No.14, Surabaya	-7.27249	112.70536	5	
+Lalapan Lapar Mata	Jl. Dewandaru No.11A, Malang	-7.94871	112.62404	5	f
+Kantor Desa Matekan	Besuk-kidul	-7.79623	113.45580	5	
+Gkj Tawangmangu Pepantan Matesih	Karanganyar	-7.64712	111.04829	5	h
+Tunggul Wulung Material	jl raya trowulan no 77 rt/rw :06/01 trowulan mojokerto, Mojo	-7.55220	112.41109	5	
+Maturi Rental, Transport & Logistik	Jalan Santoso 5, Malang	-7.98177	112.67912	5	
+Matra Furniture	Jalan Letjen S Parman 73, Nganjuk	-7.60821	111.88757	5	
+Ruang Sidang SMF Mata RSUD Dr.Soetomo	Jalan Prof. Dr. Moestopo, Surabaya	-7.27044	112.75954	5	
+SMK Matsaratul Huda Pamekasan	Jl. Kangenan GG Pesantren Panempan, Pamekasan	-7.18090	113.48460	5	
+Gudang Material Murah Malang Raya	Jalan Raya Sumbersekar No. 81 A, Semanding, Sumbersekar, Dau, Malang	-7.92117	112.56742	5	
+Proyek Material Bangunan	Karang Widoro / Bukit Tidar, Malang	-7.94740	112.62612	5	
+Duren Pak Mat	warungdowo, Pasuruan	-7.68791	112.88683	5	f
+Mie Matahari	Jl. Yos Sudarso No.212, Kediri Kota	-7.82040	112.01137	5	f
+Lippo Matos	Jl. Veteran, Malang Kota	-7.95659	112.61895	5	s
+Sport Station Matahari Madiun	Madiun	-7.62416	111.52372	5	
+Matahari Plasa Jember	Jl.Diponegoro, Jember	-8.28531	113.38269	5	s
+WA 0878 3609 2333, Pusat Kursus Internet Matketing Sragen Solo	Rocket Internet Masaran, Jl. Raya Masaran Plupuh Km1, Masara	-7.46330	110.93018	5	
+Sinergi Property And Material	Dsn. Palulo, RT.2/RW.10, Ngrobyong, Jiwut, Kec. Nglegok, Kab, Blitar Kabupaten	-8.04807	112.21544	5	
+Matrix Net	Jalan Aryo Bebangah 168, Sidoarjo	-7.37001	112.72098	5	c
+Terminal Matesih	Karanganyar	-7.64555	111.04781	5	p
+Timezone Matos	Jalan Veteran, Sidoarjo	-7.35224	112.73242	5	
+Matahari Property Group	Raya Sukodono Indah No. 59, Sidoarjo	-7.38953	112.66618	5	
+Matthea Cellular	Jalan Surojenggolo 18, Grobogan	-7.12128	111.12682	5	
+Gudang II MATAHARI	Jalan Setyabudi, Madiun	-7.63279	111.53635	5	f
+mathedu_unipma	Jalan Setia Budi 85, Madiun	-7.63501	111.54517	5	
+D-Matrix Computer	Jl. Raya Suko, RT.1/RW.1, Sidoarjo	-7.44387	112.68270	5	
+Toyo Matsu PT	Jalan Raden Saleh 4, Surabaya	-7.25148	112.73465	5	
+Tanka Steak Matesih	Jalan Raya Matesih-Karanganyar	-7.64173	111.04880	5	f
+Matahati	Jl. Merak.F-10, Batu	-7.86823	112.52866	5	
+Bank BRI UNIT Matesih	Jl. TP. Joko Songo, Karanganyar	-7.65091	111.04559	5	a
+Dealer Resmi - Yamaha Mataram Sakti Ngembal Kudus	Jalan Raya Kudus-Pati KM 7/53	-6.80549	110.88531	5	
+MCR LRP Kompetisi Matematika Unesa	Kompleks ORMAWA FMIPA UNESA, Jl. Ketintang, Kecamatan Gayung, Surabaya	-7.31585	112.73359	5	
+Dokter Mata Dr. Sutrihardjo	Jl. Lurah Surodarmo No.10, Nganjuk	-7.60354	111.89327	5	h
+MATOH MBOIS ROTI Dan KUE	Jalan Kapas Madya 4H 25, Surabaya	-7.24042	112.76482	5	f
+Nasi Goreng Cak Mat (Pasar Senggol Melaya )	Jembrana	-8.27355	114.49722	5	f
+Balai Informasi Tanaman TOGA Materia Medica	Jalan Lahor, Batu	-7.87948	112.53327	5	
+Owner seblak matoh	Ds.Kumendung Rt 02 Rw 01, Rembang	-6.73742	111.38284	5	
+Kursus mengemudi matic	jl pasopati, Madiun	-7.65838	111.51562	5	
+Matrix Gym	Gresik	-7.05091	112.57601	5	
+Matahari Property Group	Jalan Raya Panjunan 35, Sidoarjo	-7.38605	112.67725	5	
+Sate Pak Mat Brak	perempatan brak, Jl. Johar, Banyuwangi	-8.18042	114.35666	5	f
+Pos Mataram Bandulan	Jl. Bandulan Gg. 8 No.9-15, Malang Kota	-7.98038	112.60725	5	
+The Matcha Kyoto Malang, Lowokwaru	Jl. Terusan Surabaya No.4, Malang Kota	-7.96427	112.61551	5	f
+East Java Match Factory	Ds Winong, Pasuruan	-7.59532	112.76392	5	
+ADA rent Car Matic	Lumba-Lumba Residence No.Kav.10, Malang Kota	-7.93107	112.63211	5	
+Matahari Mall	Kiduldalem Klojen, Malang	-7.98384	112.63171	5	s
+Bengkel Terdekat Rizqi Motor..Diesel-Injeksi-Matic-Korea-Jepang SPESIA	Wonogiri	-7.82773	111.22896	5	
+Matrix Game	Jl. Panglima Sudirman No.6, Malang Kabupaten	-8.16365	112.69386	5	
+Mts Mathlaul huda	Argosuko, Malang	-8.03293	112.71951	5	
+Lab Material Gedung B Lantai 2	Lab Material Gedung B Lantai 2 Physics Department FMIPA Univ, Surakarta	-7.55848	110.85796	5	
+Tunas Beton Material	jln,raya trowulan, Mojokerto	-7.53671	112.39397	5	
+Warung Cak Mat Ikan Bakar Dan Sari Laut	Jl. Kyai H. Syafiꞌi No.108, Gresik	-7.14934	112.60204	5	f
+Toko Matahari	Jalan Raya Ngasinan 95, Gresik	-7.23703	112.60416	5	s

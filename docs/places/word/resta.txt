@@ -1,0 +1,355 @@
+Al Hamra Restaurant	Jalan Jaksa Agung Suprapto 19, Surabaya	-7.25885	112.74609	9	f
+Guilin Restaurant	Jl. Musi No.34, Surabaya	-7.28679	112.73291	9	f
+Larazeta Middle East Restaurant & Gallery	Jalan Biliton 27, Surabaya	-7.27277	112.75013	9	f
+A&W Restaurants	Ground Floor Unit GF05 Jl. A. Yani No. 73, Surabaya	-7.31609	112.73598	9	f
+Mahameru Restaurant	Jl. Diponegoro No.152, Surabaya	-7.28094	112.73180	9	f
+Dialoogi Signature Restaurant	Jalan Bandung 40, Malang	-7.96023	112.62229	9	f
+Tang Palace Chinese Restaurant	Surabaya, Jalan Embong Malang 85	-7.25994	112.73505	9	f
+Indigo Restaurant	Jalan Tunjungan 65, Kec Genteng, SURABAYA	-7.26041	112.73962	9	
+Fusia Restaurant	Jalan Dr Soetomo 138, Surabaya	-7.28503	112.73157	9	f
+Semeru Cafe and Restaurant	Gg. Lembah Permai No.9-109, Jember	-8.17370	113.72160	9	f
+New Royal Restaurant	Jl. Manyar Kertoarjo No.39-41, Surabaya	-7.27979	112.76781	9	f
+Nishimura Restaurant	Jalan Mayjen Sungkono No.120, Pakis, Kecamatan Sawahan, Kota Surabaya	-7.28993	112.71647	9	f
+Imari Japanese Restaurant	JW Marriott Surabaya, No. 85-89, 60261, Jl. Embong Malang	-7.25952	112.73507	9	f
+Nur Pacific Restaurant	Jl. Raya Gubeng No.37, Surabaya	-7.27260	112.74802	9	f
+Gaoji Chuan Shao Restaurant	Ruko Graha Plaza Famili No. B31, Surabaya	-7.29244	112.67664	9	f
+New Hongkong Restaurant - Arif Rahman Hakim	Jl. Arif Rahman Hakim, Malang Kota	-7.98140	112.62913	9	f
+Bon Ami Restaurant	Jl. Dr. Soetomo No.94, Surabaya	-7.28333	112.73530	9	f
+Jamoo Restaurant	Jalan Mayjen Sungkono No.120, Pakis, Kecamatan Sawahan, Kota Surabaya	-7.28973	112.71622	9	f
+Casabanyu Restaurant & Bar	Jl. Yos Sudarso, Banyuwangi	-8.18327	114.38577	9	f
+Forum Restaurant	Jl. Margorejo Indah No.103 Blok D 101, Surabaya	-7.31769	112.75058	9	f
+Mentari Restaurant	Jl. Kolonel Sugiono No.17, Banyuwangi	-8.22588	114.37065	9	f
+Restaurant President	Jl. Dr. Wahidin No.1, Blitar	-8.09066	112.16992	9	f
+Magnolia Restaurant	Jalan Puncak Indah Lontar 2, Surabaya	-7.29053	112.67503	9	f
+Kemiri Restaurant	Jalan Kapas Krampung No.45, Tambakrejo, Simokerto, Kota Surabaya	-7.24759	112.75841	9	f
+Restaurant Pondok Kampoeng Nelayan	Jl. Singosari No.30, Kediri Kota	-7.80924	112.01933	9	f
+Ah Yat Abalone Forum Restaurant	Jl. Mayjen Sungkono No.101-103, Surabaya	-7.29183	112.71548	9	f
+Tristar Restaurant - Pasar Besar Wetan	Jl. Ps. Besar Wetan No.14, RW.16, Surabaya	-7.24740	112.74142	9	f
+Bima Restaurant	Jalan Genteng Kali 97, Surabaya	-7.25625	112.73859	9	f
+Pantai Restaurant	The Menjangan Jl Raya Gilimanuk Singaraja km.17 Desa Pejarak, Buleleng	-8.13336	114.55806	9	f
+Ebisu Japanese Restaurant Surabaya	Jl Raya Darmo 68 - 78, DR. Soetomo, Kota Surabaya	-7.28544	112.73904	9	f
+Baik Su Korean Restaurant	Komplek, Darmo Park 1, Jl. Mayor Jendral Sungkono No.4 Blok , Surabaya	-7.29019	112.71811	9	f
+Asih Jaya Restaurant Soto Lamongan	Jl. Panglima Sudirman No.84, Lamongan	-7.11334	112.42142	9	f
+Watudodol Hotel and Restaurant	Jl. Raya Situbondo No.Km 14, Banyuwangi	-8.09738	114.41212	9	f
+Melati Restaurant	Hotel Tugu Malang, Jalan Tugu 3, Malang Kota	-7.97733	112.63316	9	f
+Nan Yuan Restaurant	Jl. Tegalsari No.64-66, Surabaya	-7.26694	112.73573	9	f
+Keshini Restaurant Cafe	Jl. Cemara No.199, Blitar	-8.11114	112.15643	9	f
+Bon Ami Restaurant	Jl. Simpang Darmo Permai Sel. II No.1A 1D, Surabaya	-7.28092	112.68425	9	f
+Sky 36 Restaurant	Jl. Sumatera No.36, Surabaya	-7.26918	112.74973	9	f
+Wahyu Utama Restaurant	Jl. Raya Semarang - Tuban Jl. Raya Bulu	-6.75611	111.69296	9	f
+Agis Restaurant	Jalan Letnan Jenderal Sudirman 19, Surabaya	-7.33807	112.71497	9	f
+Gangnam Restaurant	Ruko Plaza Graha Famili Bl A/18-19, Surabaya	-7.29272	112.67653	9	f
+Gojumong Restaurant	Jalan Bukit Darmo Boulevard 2, Surabaya	-7.28243	112.68331	9	f
+Sea Monsters Restaurant	Jalan Jawa 32, Surabaya	-7.27375	112.74903	9	f
+Sariwangi Restaurant	Jl. Basuki Rahmat No.130, Banyuwangi	-8.19588	114.37585	9	f
+Nomu Malang - Modern Asian Restaurant	Jl. Pandan No.6, Malang Kota	-7.97391	112.61816	9	f
+Trimurti Restaurant Surabaya	Jl Raya Darmo No. 68 - 78, DR. Soetomo, Surabaya	-7.28544	112.73904	9	f
+Notosuman Restaurant	Jl. Raya Solo - Ngawi No.Km4	-7.40320	111.41346	9	f
+Tong Hai Restaurant & Ballroom	Jalan Abdul Wahab Siamin 2, Surabaya	-7.29234	112.70616	9	f
+Kapin Shark Fin & Authentic Chinese Restaurant	Jalan Pasar Besar 55C, Surabaya	-7.24750	112.73963	9	f
+Bowie Restaurant & Bar	Jl. Mayjen Sungkono No.87-89, Surabaya	-7.29229	112.71952	9	f
+Halim Restaurant	Samping EQUI furniture, Jl. Mayjen Sungkono Kel No.216, RT.0, Surabaya	-7.28699	112.70632	9	f
+Seabar Restaurant and Cafe	Jl. Walikota Mustajab No.7, RT.001/RW.05, Surabaya	-7.25976	112.74419	9	f
+KDS Cantonese Restaurant	Kota Araya, Jl. Araya Megah No.01, Malang Kota	-7.94026	112.66214	9	f
+New Pelabuhan Seafood and Chinese Food Restaurant	Jl. Raya Kendangsari No.67, Surabaya	-7.32253	112.74518	9	f
+Townhall Restaurant	Jl. Basuki Rahmat No.76, Surabaya	-7.26771	112.74120	9	f
+Fajar Chinese Restaurant	Tunjungan Plaza 2 Lt. 5 Unit No. PC 05/64-73, Jl. Basuki Rah, Surabaya	-7.26332	112.73978	9	f
+Nagano Japanese Restaurant at Vasa Hotel Surabaya	Vasa Hotel Surabaya, Jl. Mayjen HR. Muhammad No.31 5th Floor	-7.28661	112.69884	9	f
+Primarasa Restaurant	Jalan Raya Kupang Indah 1, Surabaya	-7.28192	112.70692	9	f
+Kayanna Restaurant	Jl. Dr. Soetomo No.50, RW.52, Surabaya	-7.28157	112.73912	9	f
+A&W Restaurant	Jl. Ahmad Yani No.288 GE, RW.10, Surabaya	-7.34565	112.72772	9	f
+Aloha Restaurant	Jl. Indragiri No.4b, Surabaya	-7.28674	112.73148	9	f
+Utama Raya Hotel, Restaurant, SPBU	Jalan Raya Banyuglugur, Situbondo	-7.72396	113.62078	9	
+Kantri Restaurant	Jl. Raya Singosari No.169, Malang Kabupaten	-7.90212	112.66168	9	f
+Bali Sunset Hotel and Restaurant	Rening, Jl. Sahadewa Jl. Pantai Selatan, Jembrana	-8.35176	114.54665	9	
+SaigonSan Restaurant	Kauman Klojen, Malang	-7.97694	112.63299	9	f
+Arumanis Restaurant	HOTEL BUMI SURABAYA, Jalan Jenderal Basuki Rakhmat 106	-7.27164	112.74075	9	f
+Ta Wan Restaurant	Jalan Embong Malang 7-21 Plaza Tunjungan IV Lt 5/20-21, Surabaya	-7.26168	112.73890	9	f
+Kayu Contemporary Japanese Restaurant	Gedung Srijaya, 5 Srijaya Jl. Mayjen Sungkono, Surabaya	-7.28735	112.70643	9	f
+BaleRia Restaurant	Jl Raya Bromo dsn2 jombok, Probolinggo	-7.91929	113.02673	9	f
+A&W Restaurant	Blok A5. 1, Food Promenade, Jl. I Gusti Ngurah Rai No.95 Jl., Surabaya	-7.33237	112.78533	9	f
+Taste Restaurant	Jl Basuki Rahmat No 94 96, Surabaya	-7.26916	112.74136	9	f
+Churien Restaurant	Jalan Raya Pasir Putih, Situbondo	-7.69770	113.82082	9	f
+Hari Hari Restaurant	Jl. Musi No.47, Surabaya	-7.28756	112.73194	9	f
+Grand Royal Restaurant	Level 1, Pakuwon Trade Centre, Jl. Mayjend. Jonosewojo No.2, Surabaya	-7.29101	112.67469	9	f
+LA Restaurant	Jl. Kusuma Negara No.03, Lamongan	-7.11606	112.40704	9	f
+Restaurant Bintang Benua Rasa	Situbondo	-7.72494	113.61851	9	f
+A&W Restaurants	Jalan Pemuda 33-37, Surabaya	-7.26509	112.74921	9	f
+Itik Emas Family Restaurant	Jalan Wuni 6, Madiun	-7.63288	111.52435	9	f
+Halim Restaurant	Jl. Kertajaya No.111-113, Surabaya	-7.27836	112.75754	9	f
+Kemarii! Traditional Modern Restaurant	Jl. Darmo Permai Selatan XVI, Surabaya	-7.28137	112.68945	9	f
+Crown Spa & Restaurant (Ex-Czar)	Transmart, Jl. Ngagel No.137 - 141 Lt. 3, Surabaya	-7.29104	112.74359	9	
+Wan Sho Chinese Restaurant	Regent's Park Hotel Malang, Jl. Jaksa Agung Suprapto No.12-1	-7.96971	112.63269	9	f
+Sinjay Duck Restaurant	Jl. Raya Perusahaan No.16, Malang Kabupaten	-7.91404	112.64772	9	f
+Kowloon Discotique and Restaurants	Plaza Surabaya, Lt. 5	-7.26496	112.74891	9	
+Ramayana Restaurant	Darmo Park II, Jl. Mayjen Sungkono, Surabaya	-7.29179	112.71725	9	f
+Kizahashi Restaurant	Jl. Basuki Rahmat No.106, Surabaya	-7.27138	112.74039	9	f
+A&W Restaurants	Lantai Dasar Blok A1 No. 1 Jl. Achmad Yani No. 16 - 18, Surabaya	-7.30897	112.73445	9	f
+Nikmat Restaurant	Jalan Jenderal Basuki Rachmad 57-59, Banyuwangi	-8.20323	114.37434	9	f
+Moi Village Restaurant	Jl. Mayjend. Jonosewojo No.78, Surabaya	-7.29378	112.67530	9	f
+Dragon King Restaurant	Jl. KH Ahmad Dahlan No.27 - 29, Malang Kota	-7.98468	112.63506	9	f
+Miraza Restaurant	Jl. Raya Kasri No.49, Pasuruan Kabupaten	-7.64912	112.68847	9	f
+de Bamboo Restaurant	Jl. Panglima Sudirman No.4, Batu	-7.86639	112.51109	9	f
+Javvana Restaurant	Jl.Raya Blora-Cepu No 15-16,jati rejo,komp.pertamina. karang	-7.14920	111.58984	9	f
+Lin's Garden Restaurant	Jl. R.A Kartini No.61, Surabaya	-7.27922	112.73660	9	f
+Royal Palace Chinese Restaurant	Jalan Mayjen HR M 49-55 Ruko Tmn Beverly 10-11, Surabaya	-7.28612	112.69913	9	f
+H&E Restaurant	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63918	111.51395	9	f
+Restaurant Padang Sederhana	Ruko Taman Gapura, Gwalk, Citra Raya D-1, Surabaya	-7.28610	112.65585	9	f
+Lan Hua Chinese Restaurant Surabaya	Jl Raya Darmo 68 - 78, DR. Soetomo, Kota Surabaya	-7.28544	112.73904	9	f
+Sosro Restaurant	Jalan HOS Cokroaminoto 81, Madiun Kota	-7.63486	111.51963	9	f
+Marlin Restaurant and Beach Club	Jl. Gatot Subroto No.km 6, Banyuwangi	-8.16100	114.39380	9	f
+Teratai Restaurant Savana	Jl. Letjen Sutoyo No.30-34, Malang Kota	-7.96247	112.63646	9	f
+Landbouw Restaurant	Ijen suites resort and convention malang, Nirwana Raya, Jl. 	-7.98093	112.61567	9	f
+Javvana Restaurant	Jalan Raya Blora-Cepu 69	-7.13663	111.58820	9	f
+Mitch & Elle Asian Fusion Restaurant	Spazio Tower, Jalan Lontar Indah 3, Surabaya	-7.29011	112.67709	9	f
+The Club House Restaurant. Lounge. Bar	Jl. Trunojoyo No.99, Batu	-7.86791	112.49898	9	f
+Moi Garden Hakka Chinese Restaurant	Jl. Manyar Kertoarjo V No.54, RT.003/RW.11, Surabaya	-7.27849	112.76557	9	f
+TaoHuaYuan Restaurant	Jl. Bukit Darmo Golf No.1N, Surabaya	-7.28821	112.70079	9	f
+Bon Ami Restaurant	Jalan Komisaris Besar Pol M Duryat 27, Surabaya	-7.26879	112.73866	9	f
+Ijen Restaurant	Jalan Banyuwangi	-8.25942	114.33761	9	f
+Bu Mamik Restaurant	Jalan Kalimantan 11, Blitar	-8.10097	112.18239	9	f
+Santan Restaurant	Jl. Rajawali No.9-11 Lt M, Surabaya	-7.23647	112.73674	9	f
+Kurnia Dewi Restaurant & Catering info WA 081231884638	Raya Tuban Babat Km1 pengkok widengan	-6.91711	112.08823	9	f
+Kowloon Restaurant Surabaya	Jl. Pemuda No. 31-37 Lt, Surabaya	-7.26514	112.74886	9	f
+Spice Restaurant by Oakwood	Oakwood Hotel & Residence Surabaya, Jl. Raya Kertajaya Indah	-7.28023	112.78144	9	f
+Tunggal Roso Restaurant and Fishing Pond	Jl. Raya Jumapolo-Karanganyar	-7.63651	110.94495	9	f
+Gembul Restaurant	Jl. KH. Ahmad Dahlan, RT.4/RW.12, Pacitan	-8.21902	111.09354	9	f
+Kapin Restaurant	Jalan Raya Kupang Baru 24, Surabaya	-7.27723	112.70463	9	f
+A&W Restaurants	Unit A4 Jl. Waru Surabaya No. 2, Sidoarjo	-7.36596	112.72829	9	f
+Huang Chinese Restaurant	Jl. Simpang Darmo Permai Utara No.31, Surabaya	-7.27784	112.68305	9	f
+Myoung Ga Traditional Korean Restaurant	Komplek Ruko Surya Inti Permata, Puri Matahari Jl. Mayjen HR, Surabaya	-7.28341	112.68581	9	f
+Sari Jaya Restaurant	Jl. Sultan Agung No.124, Jember	-8.17092	113.69709	9	f
+Fajar Chinese Restaurant	Legacy Foods Corporate Office, Jalan Adityawarman 52, Surabaya	-7.29402	112.73164	9	f
+AI Restaurant	Jl. Mertojoyo Sel. No.15, Malang Kota	-7.94692	112.60497	9	f
+Mutiara Restaurant	Jalan Manyar Kertoarjo VIII 10, Surabaya	-7.27851	112.76472	9	f
+Mekar Jaya Restaurant	Jl. Letjen R. Suprapto No.43, Pacitan	-8.20136	111.09325	9	f
+K&K Middle Eastern Restaurant	Jl. Kaca Piring, Probolinggo	-7.74797	113.20872	9	f
+Ratu Sari Padang Restaurant	Jl. Mayjen Sungkono No.105, Madiun Kota	-7.63878	111.51301	9	f
+Double Happiness Restaurant	Jalan Komisaris Besar Pol M Duryat 41, Surabaya	-7.26779	112.73717	9	
+A&W Restaurants	Lt. 3 Blok R0 No. 3A & Lt. 1 Blok H3 No. 3A, 5 Jl. Gembong N, Surabaya	-7.24109	112.74627	9	f
+Minak Jinggo Hotel & Restaurant	Jalan Untung Suropati 44, Surabaya	-7.28245	112.73499	9	
+Lan Hua Chinese Restaurant	Jl. Raden Panji Suroso No.7, Malang Kota	-7.94156	112.64851	9	f
+Fusia Restaurant	PTC Mall, Jl. Mayjend. Jonosewojo Lantai 1, Surabaya	-7.29056	112.67478	9	f
+Hortensia Restaurant	Jl. Abdul Gani Atas, Batu	-7.88222	112.51586	9	f
+7 Stars Restaurant	Jl. Tunjungan No.58, Surabaya	-7.25892	112.73840	8	f
+Grandpa Lee Restaurant	Jl. Jaksa Agung Suprapto No.37, Surabaya	-7.25699	112.74639	8	f
+Sari Agung Restaurant and Canton	Jl. Dhoho No.204, Kediri Kota	-7.82015	112.01208	8	f
+May Star Restaurant	Ruko Pakuwon Square Blok AK.2 No. 17-18, Jalan Mayjend Yono , Surabaya	-7.29566	112.67525	8	f
+Lodji Coffee Shop and Restaurant	Jl. Merdeka Selatan No.3, Malang Kota	-7.98379	112.62977	8	f
+Yoshinoya Japanese Restaurant	Jl. Pahlawan, Madiun	-7.62671	111.52019	8	f
+Sea View Restaurant	jl. wr supratman, Pacitan	-8.20668	111.09350	8	f
+Dermaga Seafood Restaurant	Jalan Raya Sukomanunggal Jaya II/ D1-D2, Surabaya	-7.26948	112.69461	8	f
+Primarasa Restaurant	Jalan Manyar Kertoarjo 78, Surabaya	-7.28015	112.76855	8	f
+Fajar Chinese Restaurant	Jl. Manyar Kertoarjo V No.45 - 47, Surabaya	-7.27852	112.76588	8	f
+Lestari Pecel Restaurant	Jl. Dinoyo Tangsi I No.2, Surabaya	-7.28309	112.74388	8	f
+Sea View Restaurant	Jalan Pramuka Kawasan Wisata Parai Beach Resort Telengria, Pacitan	-8.21985	111.08032	8	f
+Crystal Jade Restaurant	Lenmarc Mall Level Ground Unit A/1, Surabaya	-7.28634	112.68015	8	f
+Bu Wayan Javanese Restaurant	Jl. Simpang Mega Mendung, Malang Kota	-7.96873	112.60670	8	f
+Sari Ratu Restaurant Padang - Karanglo	Jl. Pengayoman No.117, Malang Kabupaten	-7.91975	112.65356	8	f
+Embun Pagi Restaurant	Jl. Ir. Sutami No.118, Surakarta	-7.56483	110.85591	8	f
+New Hongkong Restaurant II	Jalan Simpang Panji Suroso 89, Malang	-7.93520	112.64937	8	f
+Lime Restaurant	Four Points by Sheraton Surabaya, Tunjungan Plaza, Jl. Embon	-7.26125	112.73888	8	f
+Puri Garden Restaurant Plaza	Jalan Boulevard Raya Bl DF/12-12, Surabaya	-7.26472	112.74829	8	f
+MKR Restaurant	Jl. KH Mas Mansyur No.144B, Surabaya	-7.23110	112.74097	8	f
+Bu Joyo Restaurant	Jl. Gajah Mada No.27, Rembang	-6.70085	111.32402	8	f
+Misong Korean Restaurant	Jl. Mayjend. Jonosewojo No.2, Babatan, Kec. Wiyung, Kota SBY, Surabaya	-7.29011	112.67430	8	f
+Halim Restaurant Wedding	Jalan Mayjen Sungkono 216, Surabaya	-7.28971	112.71201	8	
+Suma Restaurant	Buleleng	-8.15005	114.60906	8	f
+Kartini Restaurant	Jl. Plaza Boulevard Jl. Pemuda No.31-37, Surabaya	-7.26342	112.74839	8	f
+Sea Monsters Seafood Restaurant	Jl. Darmokali No.20, Surabaya	-7.28963	112.74239	8	f
+Nishiki Japanese Restaurant	Garden Palace Hotel, Jalan Taman Simpang Pahlawan 11, Surabaya	-7.26274	112.74644	8	f
+RestArt Colony Cafe and Vapestore	Jl. Lurah Surodarmo No.42, Nganjuk	-7.60263	111.89078	8	f
+One Place Restaurant and Café	Jl. Panglima Sudirman No.1, Gresik	-7.16248	112.65511	8	c
+Jellyfish Restaurant	Tanjung Kodok Beach Resort, Lamongan	-6.86531	112.35748	8	f
+Tamperan View Restaurant	Jalan Pelabuhan 1, Pacitan	-8.22394	111.07417	8	f
+Wok Restaurant	Wtc Surabaya, Jalan Pemuda 27	-7.27358	112.74856	8	f
+Mbok Mus Rujak Soto Restaurant	Jl. Raya Jember No.28Dusun, Banyuwangi	-8.24677	114.34931	8	f
+Kava Restaurant	Jl. Mayjen Sungkono No.178, Surabaya	-7.28893	112.71072	8	
+Solo Satay Restaurant	Jl. Jember-Banyuwangi	-8.40113	114.26487	8	f
+Merr Kayu Manis Restaurant	Jl. Dr. Ir. H. Soekarno No.418, Surabaya	-7.32084	112.78075	8	f
+Watudodol Hotel & Restaurant	Jalan Raya Situbondo KM17, Banyuwangi	-8.06599	114.41280	8	
+Griya Parfume Resta	Jalan Desa Balerejo, RT.08/RW.01, Madiun	-7.72064	111.50667	8	
+KDS Cantonese Restaurant (KDS Ballroom) @Araya	Jalan Araya Megah No.01 Pandanwangi-Blimbing, Kota Araya, Malang	-7.93988	112.65745	8	f
+Hotel & Restaurant Basra	Jl. Basuki Rachmad No.120, Tuban	-6.89880	112.05943	8	
+Shijima Restaurant	Spazio Terrace unit 9, Surabaya	-7.28852	112.67816	8	f
+Eaton Bakery and Restaurant	Jalan Raya Arjuno 84, Surabaya	-7.26344	112.72633	8	f
+Dragon King Restaurant	Jalan Raya Langsep 10, Malang	-7.97573	112.61250	8	f
+Casa Bocca Italian Restaurant	Jl. Raya Kupang Indah No.29B, Surabaya	-7.27988	112.70750	8	f
+Trimurti Restaurant Malang	Jl. Raden Panji Suroso No.7, Malang Kota	-7.94177	112.64845	8	f
+Semar Mesem Restaurant	Jl. KH. Wahid Hasyim No.24, Banyuwangi	-8.21627	114.37126	8	f
+Meatball Kabul and Chicken Noodle Restaurant	Jl. Simo Rejo Sari B No.30, Surabaya	-7.25619	112.70691	8	f
+Capital Restaurant and Lounge	Lenmarc mall, Surabaya	-7.28613	112.68048	8	f
+Golden Restaurant	Jl. Hayam Wuruk No.121 - 125, Kediri Kota	-7.81516	112.01886	8	f
+KURNIA Restaurant	Jl. Jend. A. Yani No.49-51, Pasuruan	-7.63458	112.89375	8	f
+Grand Ocean International Seafood Restaurant	Jalan H R Muhammad 36, Surabaya	-7.28480	112.69463	8	f
+Chef Table Restaurant	Jalan Dharmahusada Indah Timur 35-37, Surabaya	-7.27615	112.78210	8	f
+Rempah Indonesian Restaurant	Jalan Kedungturi 5 47, Surabaya	-7.26705	112.73351	8	f
+Delicious Restaurant and Ballroom	Jl. Hayam Wuruk No.25-27, Kediri Kota	-7.81483	112.01619	8	f
+Gema Restaurant & Societiet	Jalan Musi 32, Surabaya	-7.28666	112.73299	8	f
+Paiton Driving Range&Restaurant	Jalan Raya Paiton, Probolinggo	-7.71799	113.53715	8	
+A&W Restaurant	TAMANSARI PAPILIO, Jl. Ahmad Yani Lantai Komersial 1 No. 1, , Surabaya	-7.33130	112.73002	8	f
+Grafika Restaurant	Jl. Situbondo - Banyuwangi	-8.10200	114.40990	8	f
+Tong Tong Japanese Restaurant	Apartement Beverly, Surabaya	-7.27867	112.69475	8	f
+Grand Camplong Restaurant Hotel and Karaoke	Jalan Raya Taddan KM4, Sampang	-7.21423	113.27259	8	
+Kirkos Bar and Restaurant	Jalan Mayjen Sungkono Ciputra World Unit 4 Lt 4, Surabaya	-7.29293	112.71962	7	f
+Singapore Restaurant	Jl. Gajah Mada No.8, Bojonegoro	-7.16563	111.88898	7	f
+Soto Sulung Restaurant	Jalan Gatot Subroto, Ketapang, Banyuwangi	-8.14089	114.39880	7	f
+Puritama Restaurant	Jl. Raya Pasir Putih, Situbondo	-7.72006	113.80421	7	f
+Ah Yat Abalone Forum Restaurant	Jalan A. Yani, Jl. Riverside Blk. C No.1, Malang Kota	-7.92535	112.64416	7	f
+Happy Garden Restaurant	Jalan Simpang Dukuh 38-40, Surabaya	-7.26048	112.74150	7	f
+Ibis Restaurant, Bar and Bakery	Jalan Basuki Rahmat 94, Surabaya	-7.26953	112.74110	7	f
+Yakitori Restaurant	Jl. Ahmad Yani No.73, Surabaya	-7.30902	112.73425	7	f
+Restaurant Bangkalan	at Terminal 1, Sidoarjo	-7.37461	112.79474	7	f
+ANIOS - Middle Eastern Restaurant	Jl. Ahmad Yani No.119, Surabaya	-7.32427	112.73309	7	f
+Rembangan Hotel and Restaurant	Jalan Rembangan 65, Jember	-8.07842	113.69069	7	
+Doric Restaurant	Jl. Pahlawan Trip No.A8, Oro-oro Dowo, Kec. Klojen, Kota Mal, Kecamatan Klojen	-7.96741	112.62147	7	f
+Souk Restaurant & Bar	Jl. Jakarta 34 Malang, Kecamatan Klojen	-7.96327	112.62209	7	f
+sTreaTs Restaurant	ibis Styles Malang	-7.95247	112.63849	7	f
+Malabar Restaurant	Amarta Hills Hotel & Resort, Lt. 1, Batu	-7.88884	112.51422	7	f
+Kutaraja Restaurant	The Singhasari Resort, Batu	-7.89462	112.54992	7	f
+Nikmat Lezat Restaurant	Jalan Gatot Subroto 94-96, Malang	-7.98644	112.63570	7	f
+Singapore Restaurant & Coffee Shop	Jalan Gajah Mada 8, Bojonegoro	-7.16603	111.88954	7	f
+Welirang International Restaurant	Jl. Putuk Truno 208, Prigen	-7.68613	112.63455	7	f
+Cleopatra Restaurant	Jalan DR Cipto No. 17, Malang, Klojen	-7.96820	112.63512	7	f
+Restaurant Bangkalan Haji Tohir	Terminal 1, Sidoarjo	-7.37434	112.79301	7	f
+Sukhothai Thai Restaurant AJBS	Jalan Raya Sukomanunggal Jaya 2a, Sukomanunggal, Surabaya, E	-7.26942	112.69461	7	f
+Arun Thai Restaurant	Jl Raya Sukomanunggal Jaya 2A, Kecamatan Sukomanunggal	-7.26943	112.69459	7	f
+Kapin Cantonese Restaurant	Jalan Raya Kupang Baru 12, Surabaya	-7.27725	112.70506	7	f
+Lareia Restaurant	Jalan Raya Lontar 5, Lontar, Sambikerep, Surabaya, East Java	-7.28882	112.67562	7	f
+Syaam Lebanese Restaurant	Jalan Raya Unesa, Kecamatan Lakarsantri, Surabaya	-7.29876	112.67455	7	f
+Sitara Indian Cuisine Restaurant	Jl. Hayam Wuruk No. 54A, Wonokromo	-7.30116	112.72551	7	f
+Sarkies Seafood Restaurant	Jalan Tunjungan 65, Surabaya, Indonesia 60275	-7.28448	112.73244	7	f
+Oryza Restaurant	The Alana Hotel, Surabaya	-7.31880	112.73174	7	f
+Chin Chin Restaurant & Bar	Jl. Bangka No.22, Gubeng, Kecamatan Gubeng	-7.27271	112.74986	7	f
+Adam Chinese Food Restaurant	Manyar Kertoarjo, Surabaya	-7.27895	112.76511	7	f
+Saga Japanese Restaurant	Galaxy Mall, Mulyorejo	-7.27652	112.78082	7	f
+Tangerine Restaurant	Meritus Hotel Surabaya	-7.26768	112.74155	7	f
+Restaurant Hai Nan	Jl. Pahlawan No. 91A-93B, Bubutan	-7.24761	112.73853	7	f
+VIBE Restaurant	Jalan Kejawanputih Mutiara I, Tambak	-7.27906	112.80687	7	f
+Ming Court Chinese Restaurant	Jl Yos Sudarso 11, Surabaya	-7.26397	112.74664	7	f
+Kartika Sari Restaurant	Bundaran Tol Gempol Pasuruan	-7.56588	112.71507	7	f
+Lung Yuan Chinese Restaurant	Sheraton Surabaya Hotel & Towers, Lt. M	-7.26248	112.73833	7	f
+Paparisa Restaurant	Mercure Surabaya Manyar	-7.27927	112.76582	7	f
+Pavilion Restaurant at JW Marriott Surabaya	Jalan Embong Malang 85, Surabaya	-7.25947	112.73505	7	f
+Hay Nan Restaurant	Jl Pahlawan 73, Bubutan	-7.24833	112.73814	7	f
+Coriander Restaurant - Premier Inn Surabaya Juanda	Jln. Raya Juanda No.73, Surabaya	-7.38093	112.74530	7	f
+Bima Restaurant	Soho Darmo Hill, Kecamatan Dukuhpakis	-7.29329	112.71345	7	f
+Jun Njan Seafood Restaurant	Tunjungan Plaza 5, Lt. 5, Surabaya	-7.26141	112.73943	7	f
+Saga Japanese Restaurant	Jln mayjen sungkono darmo park II, Surabaya	-7.29167	112.71319	7	f
+Sangrila Restaurant	Jl. Dr. Sutomo No. 203, Probolinggo	-7.74554	113.21873	7	f
+Gifu Japanese Restaurant	Jl Kertajaya Indah Timur IX no 33, Kecamatan Mulyorejo	-7.27846	112.78367	7	f
+Batu Ampar Bungalows And Banana Leaf Restaurant	Jalan Raya Mimpi Batu Ampar, Gerokgak	-8.13710	114.57246	7	
+Ramen1 Japanese Restaurant	Kediri Mall, Kecamatan Kota	-7.81589	112.01872	7	f
+Mang Engking Restaurant	jalan gubeng masjid, Kecamatan Tambaksari	-7.26737	112.75224	7	f
+Canting Restaurant	Hotel Dafam Pacific Caesar Surabaya, Lt. 2	-7.25891	112.78268	7	f
+Zam Zam Restaurant	Jl. Raya Solo - Tawangmangu, Kecamatan Karangpandan	-7.62582	111.08601	7	f
+The Osing Bamboo Resort & Restaurant	Kec, Jl. Perkebunan Kalibendo No.Km. 5 No. 9, Dusun Wonosari	-8.19116	114.30319	7	f
+Fujiyama Sushi Restaurant	Perumahan Argopuro No.Ab 14, Kaliwates, Jember Regency, East	-8.17788	113.67209	7	f
+FUKKURA RESTAURANT & CAFE by Menul Kitchen	Jalan Kaliwaron 312B, Mojo, Gubeng, Surabaya, East Java	-7.26435	112.77621	7	f
+Lekker Restaurant	Aston Jember Hotel	-8.18144	113.68705	7	f
+Padang Surya Minang Restaurant	Jalan Raya Sragen - Solo 6, Karanganyar	-7.56682	110.87534	7	f
+Restaurant Gajah Mada	Jl. PB. Sudirman No. 46, Lumajang	-8.13198	113.22405	7	f
+Sunset Beach Restaurant	80853 Indonesia Banyuwedang, Buleleng	-8.13848	114.56945	7	f
+Amor Restaurant and Cafe	Jl. Raya Sedati Gede No.12, Sidoarjo	-7.37324	112.76336	7	f
+Hotel & Restaurant Camplong -Pantai Camplong	Raya Camplong 157, Sampang	-7.21678	113.31757	7	
+Restaurant SPBU 54.671.38	Jalan Raya Grati, Pasuruan	-7.71515	113.03223	7	f
+ASELA Sea View Restaurant	Jalan Slabayan Jati, Sampang	-7.21656	113.37621	7	f
+La Costa Cafe & Restaurant	Jalan Mt Haryono 54, Banyuwangi	-8.21845	114.37447	7	f
+Tiger Cave Restaurant	Jl. Taman Safari II, Pasuruan	-7.75890	112.66409	7	f
+New Sari Utama Restaurant	Jl. Hayam Wuruk No.173-175, Jember	-8.18916	113.65585	7	f
+New Fajar Restaurant	Jalan Jenderal Basuki Rahmat 8- 12, Surabaya	-7.26333	112.74062	7	f
+Olala Cafe & Restaurant	Jl. Raya Poncol - Wonogiri, Desa Genilangit, Magetan	-7.71190	111.24100	7	f
+Porong Indah Restaurant	Pertokoan Ruko, Jl. Kedung Doro No.36, Surabaya	-7.26281	112.73126	7	f
+Istana Baru Restaurant	Jalan Pahlawan 4, Tulungagung	-8.04414	111.91048	7	f
+Han palace cantonese restaurant and Ballroom	Surabaya	-7.27154	112.72231	7	f
+New Hongkong Restaurant II	Jl. Raden Panji Suroso No.89, Malang Kota	-7.93490	112.64961	7	
+Canting Restaurant	Atria Hotel, Lobby, Malang Kota	-7.94925	112.63892	7	f
+Asia Hotel and Restaurant	Jalan Tembaan 55, Surabaya	-7.24711	112.73582	7	
+Saga Japanese Restaurant	Pertokoan Darmo Park 2, Jl. Mayjen Sungkono No.7 Blok V, Surabaya	-7.29203	112.71690	7	f
+Endezke Restarea	Jalan M. Yamin 16, Tuban	-6.90558	112.06750	7	c
+Azaria Hall & Restaurant	Jalan Mayjend Sungkono 99, Malang	-8.01746	112.64346	7	f
+Lestari restarea	Jln dokter sutomo,bareng, Jombang	-7.68385	112.29947	7	f
+Restaurant dan Hotel Rajawali Pacitan	Jalan Pramuka 55, Pacitan	-8.21633	111.07932	7	
+Restaurant ikan Goreng Cianjur dan Raya Cafe	Sidoarjo	-7.41114	112.56689	7	c
+Double Happiness International Restaurant	Jl. Kedungsari No.41, Surabaya	-7.26780	112.73718	7	f
+Tampaksiring Restaurant Malang	Jalan Bendungan Sigura Gura Barat 36, Malang	-7.96003	112.60526	7	f
+D'Jang Gem Korean Restaurant	Jl. Mayjen Sungkono No.208 A, Surabaya	-7.28763	112.70702	7	f
+Mr. Sull Restaurant	Jl. Sigura - Gura No.32a, Malang Kota	-7.95780	112.60809	7	f
+New Royal Restaurant	Pakuwon Trade Center, Jalan Puncak Indah Lontar 2, Surabaya	-7.29065	112.67455	7	f
+Bima Restaurant	Jalan Mayjen Sungkono 212, Surabaya	-7.28725	112.70660	6	f
+Bon Ami Restaurant - Dharmahusada	Jl. Raya Dharma Husada Indah No.104 Blok AA19, Surabaya	-7.27707	112.77232	6	f
+Iwake Restaurant	Jalan Jenderal Basuki Rachmad 8-12 Plaza Tunjungan III Lt 5 , Surabaya	-7.26519	112.74151	6	f
+Delisia Restaurant	Jalan Raya Tenggilis 20, Surabaya	-7.32021	112.76215	6	f
+Mitch & Elle Restaurant	Jalan Mayjend Jonosewojo 3, Surabaya	-7.28533	112.68108	6	f
+Taman Salero restaurant	Jl. Wijaya Kusuma No.60, Jember	-8.16304	113.70557	6	f
+ElizabethJames Restaurant	Jalan Bukit Darmo Boulevard 2, Surabaya	-7.28222	112.68333	6	f
+Phoenix Restaurant	G-Walk, Surabaya	-7.28932	112.65523	6	f
+A&W Restaurants	Unit PE-UG 02-06 Jl. Basuki Rakhmat 8-12 A, Surabaya	-7.26367	112.74075	6	f
+Restaurant Sindoro	Ruko SegitigaEmas kav.6 (selatan lampu merah, Lumajang	-8.20826	113.17382	6	f
+A&W Restaurants	Lt. GL Unit A7-A12 Jl. Bubutan No 1-7, Surabaya	-7.25535	112.73380	6	f
+The Belanga Restaurant	Jiwa Jawa Bromo 2nd fl, Probolinggo Kabupaten	-7.91632	112.98531	6	f
+Wijaya Wisata Restaurant & Karaoke	Jatilengger Poluan, Blitar	-8.06679	112.10738	6	f
+Aamdani Restaurant	Jalan Raya Yos Sudarso, Banyuwangi	-8.18717	114.37981	6	f
+Ta Wan Restaurant	Jalan Pemuda. 33-37, Surabaya	-7.26498	112.74863	6	f
+Accoord Restaurant	Jalan Dokter Wahidin No.4, Ngawi	-7.39336	111.44751	6	f
+Hammerhead restaurant (Wagyu Burger and Smoked Brisket)	Jl. Arjuno No.3, Malang Kota	-7.97927	112.62646	6	f
+kaili restaurant	Jl. Pahlawan No.54, Madiun	-7.62827	111.51951	6	f
+Edamame Japanese Restaurant	Jalan Walikota Mustajab, Surabaya	-7.26175	112.74986	6	f
+Restaurant	Jl. KH Agus Salim No.73-75, Tulungagung	-8.06045	111.90212	6	f
+FAMOUS BATU Restaurant	Jalan Ahmad Yani 7, Batu	-7.87099	112.52381	6	f
+New Royal Restaurant	Kertaya Indah Timur, Surabaya	-7.29450	112.76769	6	f
+Top Ten Restaurant	Jalan Jenderal Basuki Rachmad 8-12 Plaza Tunjungan I Lt 7, Surabaya	-7.26361	112.74042	6	f
+Sekarwangi Restaurant	Hotel Santika Jemursari, Surabaya	-7.31345	112.75645	6	f
+Botanika Restaurant	Jalan Kertajaya Indah 306, Surabaya	-7.28042	112.78424	6	f
+Hongkong Garden Restaurant	Lenmarc Mall, Jalan Mayjen Yono Suwoyo 2, Surabaya	-7.28646	112.68025	6	f
+Graha Terrace Restaurant	Jl. Raya Golf Graha Famili, Surabaya	-7.29579	112.68528	6	f
+Surati Restaurant	Jl. Sayu Wiwit No.10, Banyuwangi	-8.20943	114.37603	6	f
+Ougi Japanese Restaurant	Jl. Raya Darmo Permai Selatan No.18 Blok A, Surabaya	-7.28031	112.68410	6	f
+Pelabuhan Rasa Restaurant and Cafe	Blora	-7.13441	111.60413	6	c
+Grand Ocean International Seafood Restaurant	Surabaya	-7.28572	112.69894	6	f
+Pappa Roby Restaurant	Surabaya	-7.26157	112.65755	6	f
+Myong Ga Restaurant	Surabaya	-7.26963	112.77344	6	f
+ALHAMRA Restaurant - Jaksa Agung Suprapto	Jl. Jaksa Agung Suprapto No.19, Surabaya	-7.25887	112.74622	6	f
+DOAN Restaurant Malang	Jalan Kapten Pierre Tendean 8C, Malang	-7.98679	112.62875	6	f
+Restaurant Kalimas	Jl. Raya Tretes No.2-12, Pasuruan	-7.69302	112.62861	6	f
+AHOA Restaurant	Jl. Darmo Permai Timur II No.49, Surabaya	-7.28460	112.69767	6	f
+Sekartaji Restaurant	Jl. Bukit Berbunga No.297, Batu	-7.84183	112.52776	6	f
+Big Beat Mama's Restaurant and Cafe	Jl. Teuku Umar No.14, Sragen	-7.43336	111.02607	5	f
+Bentoya Japanese Restaurant PTC	Surabaya	-7.27708	112.72764	5	f
+Elim Restaurant	Jl. Samudra No.37, Surabaya	-7.23939	112.74317	5	f
+qendi restaurant taman pinang sidoarjo	Sidoarjo	-7.47947	112.73151	5	f
+Fast Food Restaurant	Surabaya	-7.29809	112.75120	5	f
+Nusantara Restaurant	The Balava Hotel, Jalan Kolonel Sugiono 6, Malang Kota	-7.99412	112.63434	5	f
+Agung Restaurant	Jl. Agus Salim No.2, Malang Kota	-7.98530	112.63187	5	f
+Bima Restaurant	Jalan Jemursari VIII 104, Surabaya	-7.32139	112.74033	5	f
+Li restaurant	Jalan R Panji Suroso 99, Malang Kota	-7.93797	112.64983	5	f
+Tunjungan Imperial Restaurant	Jalan Tunjungan 102-104, Surabaya	-7.25904	112.73865	5	f
+JM Restaurant	Jalan Raya Kalianget 37, Situbondo	-7.70139	114.00401	5	f
+Churien Restaurant	Jalan Raya Pasir Putih KM 170, Situbondo	-7.71700	113.80688	5	f
+Bale Karisa Restaurant	Jl. Merapi No.12, Blitar	-8.09630	112.16638	5	f
+Aloha Restaurant & Ballroom	Dr. Iwan Djuanda Sp.Ogk, Jalan Kusuma Bangsa 52, Surabaya	-7.27043	112.73528	5	f
+Baik Su Korean Restaurant	Jalan Mayjen Sungkono 4, Surabaya	-7.26777	112.73502	5	f
+Hotel Lingkar & Restaurant	Ketapang, Banyuwangi	-8.17278	114.38613	5	
+Expose Bar & Restaurant	Jalan Gajah Mada, Jember	-8.18311	113.68398	5	
+Lotus Garden Hotel & Restaurant	Kediri, Rejotangan	-8.15621	112.02335	5	
+Double happiness international restaurant	Apartemen Trillium Jalan Pemuda, Surabaya	-7.26614	112.74866	5	f
+Hanna Restaurant	Jalan Jemursari 67, Surabaya	-7.32507	112.74026	5	f
+Diva Family Karaoke & Restaurant	Jl. Panglima Besar Sudirman, Ngawi	-7.40967	111.44002	5	
+New Hongkong Restaurant II	Jalan Simpang Panji Suroso 89, Malang	-7.93290	112.65173	5	f
+Marinda Restaurant	Pasuruan	-7.70027	112.86544	5	f
+Restaurant mutiara	Manyar kertoarjo, Surabaya	-7.30488	112.79774	5	f
+Pandanwangi Restaurant	The 1o1 Malang Oj, Jalan Dr Cipto 11, Malang Kota	-7.96828	112.63524	5	f
+Bu Tjipto Restaurant	Jl. Kapten Suwandak No.63, Lumajang	-8.13732	113.22281	5	f
+Bambooden Restaurant	Jalan P Diponegoro 219, Surabaya	-7.27880	112.72952	5	f
+Hot Hot Cool Restaurant - HHC Rest	Kraksaan, Probolinggo	-7.75000	113.44748	5	f
+Hot Hot Cool Restaurant - HHC Rest	Kraksaan, Probolinggo	-7.75163	113.42661	5	f
+Dermaga Seafood Restaurant	Jalan Manyar Kertoardjo 35, Surabaya	-7.27945	112.76325	5	f
+Bon Ami Restaurant	Malang	-7.97408	112.62972	5	f
+Slamet Restaurant	Jl. Piere Tendean No.89, Banyuwangi	-8.21599	114.37531	5	f
+Andris Restaurant	Jalan Dampo Awang 6, Rembang	-6.70490	111.33704	5	f
+A and W Restaurant	Jalan Pahlawan Mall Suncity, Sidoarjo	-7.44967	112.70924	5	f
+Barelo Restaurant	Jl. Veteran No.8 A, Malang Kota	-7.95551	112.61865	5	f
+New Santhauw Restauran	Jalan Raya Gubeng 64, Surabaya	-7.27180	112.74924	5	f
+Restaurant Padang Sederhana	Ruko San Diego MR 1-18 Jl Kalisari MR 1-18, Surabaya	-7.26979	112.80581	5	f
+Yoschi's Restaurant	Jl. Raya Bromo No.KM. 02, Probolinggo	-7.92120	112.99983	5	f
+Ryoshi Japanese Restaurant	Jalan Jenderal Basuki Rachmat 8-12, Surabaya	-7.26784	112.74138	5	f

@@ -1,0 +1,76 @@
+HDPROPERTY	Jl. Ngablak Rejo Kelurahan, RT.4/RW.3, Gresik	-7.25687	112.60177	9	
+PT Yuli Kurnia Bakery	Jl. Makam Islam. Pakal Lapangan No 2, Surabaya	-7.24045	112.61568	9	f
+Sekolah Menengah Atas Al-Azhar	Jalan Pesarehan Beji No.1, Surabaya	-7.24195	112.61199	9	
+Bakso Iga Ambyar	Jl. Pakal Barat 2 No.39, Surabaya	-7.24216	112.61440	9	f
+TK Plus Nurul Afkar	Jalan Pakal Timur Baru, Surabaya	-7.24416	112.61746	9	
+AA Tailor	Jalan Raya Pakal 67, Surabaya	-7.24172	112.60860	8	
+Mahayani Studio	Jl. Pakal Barat Lap. IIA No.1, Surabaya	-7.24041	112.61454	8	s
+Ngablakrejo City	Gresik	-7.25630	112.60009	8	
+Nafa Flanel	Jl. Pakal Mangga Jaya No.1e, Surabaya	-7.24167	112.61726	8	
+toko plastik daimah ubs	Jl. Pakal Timur III, Surabaya	-7.24300	112.61586	8	
+Leha Salon	Jl. Rejosari, Surabaya	-7.24125	112.60796	8	
+Ds. Dua Saudara	Dekat, Jl. Pakal Madya Jaya No.4, Surabaya	-7.24512	112.61781	8	
+Faristo Tour and Travel	Jl. Pakal Tim. II No.5, Surabaya	-7.24287	112.61616	8	
+Toko Cahaya Collection	Jl. Raya Pakal Madya Barat No.80, Surabaya	-7.24385	112.61389	8	
+warkop cak jae	No Jalan Pakal Madhya No.46, Surabaya	-7.24412	112.61555	8	c
+Jawara Steel Surabaya	Gg. Apel Jl. Rejosari No.1, Surabaya	-7.24034	112.60719	8	
+QJ Motor CSK East Java	Jalan Dinoyo 21, Surabaya	-7.24158	112.61488	8	
+Alfamart	Jalan Pakal Madya Jaya 5, Surabaya	-7.24529	112.61760	7	s
+W-Tiga Sembilan	Jl Beji 39 RT 02 RW 04 pakal surabaya	-7.24295	112.61224	7	c
+Jaya Perkasa Steelindo	Jalan Raya Beji 88, Surabaya	-7.24218	112.60912	7	
+QJMOTOR Surabaya	Ruko Northwest Boulevard NV 09/018, Surabaya	-7.25145	112.61453	7	
+PT.Indo abadi sari makmur	Dsn Ngablak Ds Gempolkurung, Surabaya	-7.25054	112.60032	7	
+Gudang Yamaha Benowo-Gresik	Surabaya	-7.24903	112.60039	7	
+Wisata Qolbi	Graha Wisata Qolbi, Jalan Pakal Barat I 9, Surabaya	-7.24178	112.60864	7	
+Asrama Polisi Pelabuhan Tanjung Perak	Jl. Rejosari Baru, Surabaya	-7.24089	112.61124	7	
+Ajisai Idn	Jalan Rejosari Gang I 92, Surabaya	-7.24130	112.60983	7	
+Pt. Beststone Rubber Indonesia	Jalan Kepatihan Industri, Gresik	-7.24697	112.60083	7	s
+Pusat Literatur Kristen Momentum	Reformed Millenium Center Indonesia (depan Aula John Calvin), Jakarta	-7.25145	112.61639	7	
+Masjid Besar Baiturrohim	Jl. Pakal AMD, Surabaya	-7.24323	112.61558	6	m
+Travel Umroh Surabaya	Jalan Rejosari Baru I 3, Surabaya	-7.24062	112.61028	6	
+Pakal madya jaya	Jl. Pakal Madya Jaya V No.25, Surabaya	-7.24691	112.61949	6	
+Sagha Oil Store	Pakal Timur Asri 2/C no. 5 Pakal, Surabaya	-7.24398	112.61763	6	
+Sablon Kaos Suroboyo	Jl. Raya Beji Surabaya No.44	-7.24305	112.61195	6	
+PT. Gunung Agung Sentosa	Jl. Kepatihan Industri No.1 No 78, Gresik	-7.24398	112.60156	6	
+Lucky Star Plastics	Gresik	-7.24545	112.60117	6	
+My Cafe	Jalan Jurang Kuping 03, Surabaya	-7.24509	112.61761	6	f
+Aspol KP3 / Asrama Polisi KPPP	Jl. Rejosari Baru, Surabaya	-7.24133	112.61146	6	
+Cv Gala Diesel Perkasa	Jl. Pakal Madya Asri No.A4, Surabaya	-7.24561	112.61743	6	
+Jurang Kopi	Jl. Jurang Kuping, Surabaya	-7.24031	112.60808	6	c
+Waduk Jurangkuping	Surabaya	-7.24638	112.60333	5	
+Perumahan Green Menganti Dan River Park	hulaan, Surabaya	-7.24394	112.60287	5	
+omah_cokelat_nayfit	Jalan Rejosari Indah 24, Surabaya	-7.24011	112.61219	5	f
+PT Komando Satu Kosong Dua	Ruko Northwest Boulevard Blok NV10/10, Surabaya	-7.25248	112.61728	5	
+Freya Brow | Sulam Alis Surabaya	Northwest Boulevard NV9 Jl. CitraLand Utara No.32, Surabaya	-7.25310	112.61793	5	
+Pakal Madya Asri	Jalan Pakal Madya Jaya, Surabaya	-7.24424	112.61705	5	
+Kecamatan Kelurahan Pakal	Jl. Pakal AMD, Surabaya	-7.24236	112.61546	5	
+Toko Hamdallah	Jalan Pakal Barat I 5, Surabaya	-7.24170	112.61504	5	
+NAV Dr. Soetomo	Jalan Dr. Soetomo, Surabaya	-7.24302	112.61298	5	
+Kentang Mustofa Mama Freya	Jalan Pakal Barat II 39, Surabaya	-7.24164	112.61407	5	f
+Raya kepatihan Benowo ,Gresik	Jalan raya kepatihan benowo,gresik, Surabaya	-7.24075	112.60223	5	
+Asmaya Hotel	Jalan Raya Beji 73, Surabaya	-7.24177	112.60876	5	
+Rumah Kavling Beji PDAM	Surabaya	-7.24574	112.60990	5	
+Radjaampat	Jalan Pakal Timur I 40, Surabaya	-7.24420	112.61720	5	
+Tarantulashotokai	Jalan Rejosari Indah 9, Surabaya	-7.24038	112.61189	5	
+Seblak Bandung Kak Ross	Jl. Raya Pakal Madya Barat No.74, Surabaya	-7.24396	112.61408	5	c
+Mie Hot Asmara	Jl. Rejosari No.14, Surabaya	-7.24158	112.60811	5	f
+Badut Shizukha Entertainment	jl kav banyu urip gg5 RT05/RW05 GEMPOL KURUNG MENGGANTI, Gresik	-7.25852	112.60601	4	
+Kaset Lalu	Jl. Pakal Sumberan Baru Gg. 2A No.17, Surabaya	-7.24140	112.61897	4	
+Bakso Penasaran	Jl. Rejosari No.14, Surabaya	-7.24121	112.60793	4	f
+Nur elektro	Beji Rahayu 6 RT.2/RW.4 no 11c, Surabaya	-7.24407	112.61180	4	
+PT Atlantic Ocean Paint	Jl. Kepatihan Industri No.1 No. 6, Gresik	-7.24310	112.60138	4	
+TK Al Hikmah	JL. Rejosari Raya, RT 004/03, Benowo, Benowo, Surabaya	-7.24233	112.60963	4	
+FLUFFY PUWFY Pet Shop, Hotel & Grooming Surabaya	Ruko Northwest NV 11-8, Surabaya	-7.25293	112.61732	4	
+Waca Printing Surabaya	Jl. Pakal Barat Lap. II No.7, RT.4/RW.3, Surabaya	-7.24085	112.61471	4	
+CV. Mulia Jaya Box	Jalan Kepatihan Industri I/111, Gempolkurung, Menganti, Gresik	-7.24912	112.60056	4	
+Nasi bebek cak zainul	Surabaya	-7.24094	112.61594	4	f
+PT makmur lintas benua	Jl. Raya Pakal Surabaya No.11	-7.24001	112.61995	4	
+Tiga Roda Spareparts	Jalan Pakal Madya Jaya 1, Surabaya	-7.24604	112.61996	4	
+Opeck Nduudh	Jalan Pakal Sumberan 10, Surabaya	-7.24198	112.61961	3	
+Kepatihan Industri I no. 80	Jl. Kepatihan Industri, Gresik	-7.24866	112.60051	3	
+Lycan Sports	Perumahan Northwest Hl 73, Surabaya	-7.25186	112.61642	3	
+Pakal Timur Asri II - D1	Blok D No.1, Pakal Timur Asri II, Surabaya	-7.24428	112.61788	3	
+Ina Cookies Surabaya Barat	Jl. Raya Pakal Madya Barat No.74, Pakal, Kec. Pakal, Surabaya	-7.24420	112.61478	3	f
+Pisang Keju Lezat	Jl. Rejosari No.47, Surabaya	-7.24189	112.60896	3	f
+55 Toko	Jalan Raya Benowo 76, Surabaya	-7.24200	112.60850	3	s
+Pt Kayu Rajin	Jl. Kepatihan Industri, RT 08 / RW 02, Guntung, Kepatihan, K	-7.24308	112.60171	3	h

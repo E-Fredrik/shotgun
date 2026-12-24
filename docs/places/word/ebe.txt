@@ -1,0 +1,25 @@
+GPIB Jemaat Eben Haezer	Jl. Taman Bintoro No.6, Surabaya	-7.28591	112.73676	9	m
+GSJA Eben Haezer	Jl. Ambengan No.2, Surabaya	-7.25598	112.74519	9	m
+Ebece Digital Print	Tellang Kamal, Bangkalan	-7.12540	112.71906	9	
+GPdI Ebenhaezer Suwaru	Jl. Ahmad Yani No.68, RT./RW:03/RW.01, Malang Kabupaten	-8.21123	112.60950	9	m
+GSJPDI Eben Haezer	Jl. Kartini No.4, Mojokerto Kota	-7.46540	112.43154	9	m
+EbesQu Kofie and Eatery	Jl. Ciliwung I No.2, Malang Kota	-7.95235	112.64104	9	c
+Ebece Komputer	Simpang 3, Jl. Raya Telang, Bangkalan	-7.12538	112.72037	8	
+GPIB Eben Haezer Blitar	Jl. JEND. Sudirman No.20, Blitar	-8.09918	112.17192	8	m
+Omah Ebes	Jalan KH Ahmad Dahlan 14, Jombang	-7.55374	112.23245	8	c
+Eben Haezar Learning Center	Lebak Jaya III No.57, Surabaya	-7.24326	112.77837	8	
+Warkop REJO (EBES)	Jl. Medokan Semampir AWS No.17, Surabaya	-7.30910	112.77462	8	c
+Villa Ebenheazer	Unnamed Road, Batu	-7.78497	112.53099	7	
+Gkpr Ebenheazer Sidoarjo	Jalan Perumahan Puri Indah 24H, Sidoarjo	-7.44820	112.68356	7	
+Ebe_jember	kedungsuko aseman bangsalsari jember	-8.20128	113.53315	7	
+GPdI Ebenhaezer Dukuh Pakis	Jl. Dukuh Pakis V No.6, Surabaya	-7.28873	112.71322	7	m
+GKIN Ebenhaezer Selorejo	Jalan Raya, Blitar	-8.13445	112.41203	7	m
+GPIB EBED Malang	Jl. Patimura No.10, Malang Kota	-7.97305	112.63380	6	m
+Warung rawon ebes	Jl. Tidar No.136, Jember	-8.17128	113.72874	6	f
+GPdI Ebenhaezer Sambi Arum	belakang belakang SMA 11, Jl. Sambi Arum, Surabaya	-7.26536	112.66096	6	m
+HAMUR EBES Koffe House	Jl. Malino No.15a, Malang Kota	-7.96574	112.61238	6	c
+Villa Ebenhaezer Tretes	Gg. 1A, Pasuruan	-7.69178	112.63641	6	
+Eben Batu Alam	Mojokerto	-7.48495	112.43993	5	
+GPdI Eben Haezer	Jl. Raden Saleh No.35, Ponorogo	-7.86754	111.46404	5	m
+Pastori Gereja Eben Haezar	Jalan Monginsidi 4, Surabaya	-7.27891	112.73264	5	
+GPdI Eben Haezer	Jl. Lettu Suwolo No.27, Bojonegoro	-7.14595	111.89875	5	m

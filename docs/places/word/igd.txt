@@ -1,0 +1,29 @@
+Igd Rsi Nyai Ageng Pinatih	Jl. KH. Abdul Karim No.76 - 78, Gresik	-7.15672	112.65221	9	h
+IGD RSUD Waluyo Jati Kraksaan	Jalan Dr Sutomo 1, Probolinggo Kabupaten	-7.76163	113.43783	9	h
+IGD RSUD Bangil	Pasuruan	-7.60427	112.81915	9	h
+IGD RS Universitas Brawijaya	Jl. Soekarno Hatta, Malang	-7.94180	112.62204	9	h
+IGD RS Widodo Ngawi	Jl. Yos Sudarso, RT.8/RW.3, Ngawi	-7.40626	111.44426	9	
+IGD RSUD Sidoarjo	Jalan Mojopahit 667, Sidoarjo	-7.46606	112.71661	9	h
+IGD RSIA Refa Husada	Jl. Mayjen Sungkono No.9, Malang Kota	-8.03569	112.64260	9	h
+IGD RSJD dr. ARIF ZAINUDDIN	Jalan Ki Hajar Dewantara 80, Surakarta	-7.55705	110.86313	8	
+IGD RSUD Cepu	Jl. RSU No.50, Blora	-7.15118	111.58583	8	
+Igd Rs Bokor Turen	Jl. Ahmad Yani No.91, Malang Kota	-7.93795	112.64388	8	
+IGD	Jl. Jetis Baru Lebar No.7, RT.013/RW.04, Surabaya	-7.30765	112.73425	8	h
+Di Igd Dr Sutomo	Surabaya	-7.26847	112.75690	8	h
+IGD 24 Jam Puskesmas Karangpelem	Sragen	-7.52251	111.01155	8	
+IGD RSD Dr. Haryoto	Jalan ahmad yani, Lumajang	-8.12199	113.22753	7	h
+IGD RSUD Sukoharjo	Jalan Dr.Muwardi, Sukoharjo	-7.68340	110.85041	7	
+IGD RSUD Karanganyar	Jalan Laksda Jl. Yos Sudarso, Karanganyar	-7.59104	110.94846	7	h
+Rsud Sidoarjo Igd Lantai 2	Sidoarjo	-7.46609	112.71637	7	
+IGD RS Arsy	Lamongan	-6.86876	112.32558	7	h
+IGD Rumah Sakit Muhammadiyah	Jalan Jaksa Agung Suprapto 76, Lamongan	-7.10952	112.40424	7	h
+IGD Trauma Center Rumah Sakit Umum	Jalan DR. Wahidin Sudirohusodo Sidorejo Kec. Tuban	-6.89973	112.04697	7	h
+IGD RSAL Surabaya	Jalan Gadung 1, Surabaya	-7.30805	112.73646	7	h
+IGD Rumah Sakit Umum Haji	Jl. Manyar Kertoadi No.1, Surabaya	-7.28332	112.77969	6	h
+IGD RSUD Pacitan	Jalan A. Yani 51, Pacitan	-8.19647	111.10061	6	h
+IGD RSI A Yani	Jl. Ahmad Yani No.2-4, Surabaya	-7.30644	112.73511	6	h
+Igd Umm Hospital	Jl. Raya Tlogomas No.45, Malang Kota	-7.92653	112.60159	5	h
+IGD Mayapada Hospital Surabaya	Sidoarjo	-7.40168	112.80193	5	h
+IGD RS Bhayangkara Kediri	Jalan Kampung Duryat 7, Kediri	-7.81318	112.01788	5	
+IGD RS Bhayangkara Kediri	Jalan Kampung Duryat 7, Kediri	-7.81647	112.01360	5	
+IGD RS Bhayangkara Wahyu Tutuko	Jl. Panglima Sudirman No.160, Bojonegoro	-7.15168	111.87379	5	h

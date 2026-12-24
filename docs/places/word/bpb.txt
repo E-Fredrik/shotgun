@@ -1,0 +1,43 @@
+BPBD Kota Kediri	Jl. Brigjend Pol. IBH Pranoto No.113, Kediri	-7.83307	112.04744	9	
+BPBD Kabupaten Nganjuk	Jl. Panglima Sudirman No.280, Nganjuk	-7.60079	111.92106	9	
+BPBD Kota Malang	Jl. Mayjen Sungkono No.63, Malang Kota	-8.01563	112.64362	9	
+BPBD Kabupaten Karanganyar	jln Brigjen Slamet Riyadi No.0 Bibis, Jungke, Karanganyar	-7.60136	110.95655	9	
+BPBD Tulungagung	Jl. Mastrib No. 24 Ds. Beji Kec. Boyolangu, Tulungagung	-8.07788	111.90710	9	
+Disaster Learning Center BPBD Kab. Pacitan	Jalan Dewi Sartika 19, Pacitan	-8.20046	111.08402	9	
+Pusdalops BPBD Kudus	Gg. 1 Kav. 1 Mlati Norowito Kec. Kota Kudus	-6.80789	110.86085	9	
+BPBD Kota Surabaya	Jl. Jemursari Tim. II No.2, Surabaya	-7.32418	112.74265	9	
+Bpbd Karanganyar	Tegalgede Karanganyar	-7.60136	110.95655	9	
+BPBD Gresik	Jl. Dr. Wahidin Sudirohusodo No.133, Gresik	-7.16337	112.62901	9	
+BPBD Kabupaten Sragen	Jl. Veteran No.23, Sragen	-7.43116	111.02415	9	
+BPBD Trenggalek	Jl. Kanjeng Jimat No.191-A, Trenggalek	-8.04709	111.72787	9	
+BPBAP Situbondo	Jalan Raya Wringin Anom 5A, Situbondo	-7.68468	113.87054	9	
+BPBD Bojonegoro	Jl. Ahmad Yani No.6, Bojonegoro	-7.16911	111.89351	9	
+BPBD Kabupaten Blitar	Jalan Bromo 3, Blitar Kabupaten	-8.07863	112.32580	9	
+BPBD Kota Probolinggo	BPBD KOTA PROBOLINGGO Kedopok, Kec.Kedopok,Kota Probolinggo, Probolinggo Kota	-7.78158	113.20943	9	
+BPBD Kabupaten Lamongan	Jl. Veteran No.45, Lamongan	-7.12112	112.42242	9	
+Badan Penanggulangan Bencana Daerah (Bpbd) - Kabupaten Gresik	Jalan Dr. Wahidin S. H, Gresik	-7.16690	112.60464	9	
+BPBD Kabupaten Jembrana	Dauhwaru Jembrana	-8.35442	114.63551	8	
+Pusdalops-PB BPBD Kab. Ngawi	Jalan Basuki Rahmat 1, Ngawi	-7.40676	111.45068	8	
+Poslap Timur (Tumpang) Bpbd	Jalan Pahlawan 289, Malang Kabupaten	-8.01591	112.75772	8	
+Kantor Bpbd Lumajang	Lumajang	-8.12399	113.23055	8	
+Bpbd Blora	Kantor BPBD KAB BLORA	-6.97267	111.45844	8	
+BPBD Kab. Magetan	Dusun Carat Bulukerto Magetan	-7.66023	111.33820	8	
+pusdalops.bpbd_grobogan	Jalan Dr Sutomo 6, Grobogan	-7.09763	110.91663	7	
+BPBD Kabupaten Kudus	Jl. PG Rendeng, Kudus	-6.80769	110.86097	7	
+Bpbd Kab. Malang	Jalan Trunojoyo 8, Malang	-8.14760	112.57322	7	
+Pusdalops BPBD Kota Pasuruan	Pasuruan	-7.67167	112.90384	7	
+PIB BPBD Provinsi Jawa Timur	A. Yani 156, Surabaya	-7.32952	112.73067	7	
+BPBD Kab. Bangkalan	Jalan Trunojoyo Bangkalan	-7.02739	112.75458	7	
+BPBD Bondowoso	Jalan Mastrip 237, Bondowoso	-7.94425	113.81207	7	
+BPBD Kabupaten Tuban	Jl. DR. Wahidin Sudirohusodo No.57, Tuban	-6.89564	112.03952	7	
+BPBD Kab. Probolinggo	Probolinggo	-7.75445	113.19558	7	
+Bpbh Fh Unej	Fakultas Hukum Universitas Jember	-8.19491	113.72189	7	
+BPBD Wonogiri	Jl. Jend. Sudirman No.503, Wonogiri	-7.83123	110.92096	6	
+Posko SAR BPBD Kab. Pati	Jalan Raya Sukolilo KM3, Pati	-6.76227	111.01355	6	
+BPBD Kabupaten Jember	Jalan Danau Toba 16, Jember	-8.15535	113.71729	6	
+BPBD Pamekasan	Jl. Jokotole No.143, Pamekasan	-7.16144	113.49580	6	
+Gudang BPBD Tuban Haieles	Tuban	-6.89524	112.03856	5	
+BPBD Kabupaten Situbondo	Jalan Cendrawasih 32, Situbondo	-7.71065	114.00726	5	
+Bpbd Kabupaten Pati	Jalan Raya 3, Pati	-6.74823	111.06078	5	
+Bpbd Kabupaten Pati	Jalan Raya 3, Pati	-6.75969	111.01735	5	
+BPBD Kota Madiun	Jl. Raya Ponorogo - Madiun No.45	-7.65636	111.52546	5	

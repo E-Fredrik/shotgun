@@ -1,0 +1,29 @@
+Prima Computer	Jalan Abadi 53, Blitar	-8.02967	112.18472	9	
+asawines babyshop	Jl. Raya Dayu, RT.03/RW.08, Blitar	-8.03127	112.18200	9	
+SDIT Wildan Mukholladun Kemloko	Jl. Abadi, Blitar	-8.03134	112.19649	9	
+Toko Bangunan Barokah Makmur	Jl. Raya Bangsri, Blitar	-8.03505	112.18167	9	
+Venyta Salon	Jl. Raya Bangsri, RT.03/RW.08, Blitar	-8.03122	112.18192	9	
+Warung Bu Martumi	Jl. Raya Dayu, Blitar	-8.02574	112.18508	8	f
+koipark_blitar	desa kemloko, Blitar	-8.03216	112.18971	8	
+Depot Bu Rini	Jl. Raya Dayu, Blitar	-8.02880	112.18307	8	f
+Tirto Mulyo Oleh-Oleh khas Blitar	Desa Wisata Kemloko . Desa Kemloko RT 03 RW 05 Kecamatan NGL, Blitar Kabupaten	-8.02468	112.19290	8	f
+Kabupaten Blitar	Blitar	-8.03520	112.18582	8	
+Toko Makmur Kemloko Nglegok	Kemloko, Nglegok, Jawa Timur, Indonesia, Penataran	-8.02205	112.19881	8	
+Masjid - Baabussalaam	Blitar	-8.02995	112.19445	7	m
+Tuku Kopi	Blitar	-8.03886	112.19283	7	c
+Kantor Desa Dayu	Blitar	-8.02984	112.18118	6	
+Pasar Ngentak	Jalan Raya, Blitar	-8.03036	112.18253	6	f
+Lapangan Desa Kemloko	Blitar	-8.03079	112.19447	6	
+Azbil Home	8f8d85146414844, Blitar Kabupaten	-8.03063	112.19551	5	f
+Bank BRI Dayu	Jl. Raya Dayu, Blitar	-8.02946	112.18265	5	a
+Bakso Seroja Indah	Jl. Raya Pasar Ngentak Jl. Raya Dayu, RT.04/RW.08, Blitar	-8.02850	112.18326	5	f
+Roso Tunggal	kemloko , nglegok , blitar	-8.03713	112.18825	5	
+Barokah Makmur Building Supply Store	Blitar	-8.03479	112.18167	5	
+Master Koi	MASTER KOI FARM, Blitar	-8.02910	112.19041	5	f
+Agen Wallpaper Blitar	Blitar	-8.03893	112.19058	5	
+RA Perwanida Kemloko	Blitar	-8.02144	112.19749	5	
+Sansoku Koi Centre	Blitar	-8.03216	112.18974	4	f
+"Ayam Pedes "Martumi""	Jalan Raya Dayu - Blitar	-8.03667	112.18891	4	f
+Mushola Al Irsyad Kuwut	Blitar	-8.03256	112.19847	3	m
+Sate Ayam & Sate Kambing Pak Pri	Jl. Raya Bangsri, RT.01/RW.06, Blitar	-8.03989	112.18238	3	f
+Anugrah	Blitar	-8.02983	112.18349	3	

@@ -1,0 +1,291 @@
+Bank BNI	Jl. Trunojoyo No.61, Sumenep	-7.01609	113.85841	9	a
+Bank Bni Mojokerto	Jalan Mojopahit, Mojokerto	-7.47410	112.43182	9	a
+BNI Kantor Cabang Pembantu Genteng	Jl. Gajah Mada No.191, Banyuwangi	-8.36359	114.14954	9	a
+BNI KK Gondanglegi	Jl. Hayam Wuruk No.6, Malang Kabupaten	-8.17582	112.63804	9	a
+Bank BNI Bangkalan	Jl. Soekarno Hatta, Bangkalan	-7.05151	112.73255	9	a
+BNI 46 Regional Office Surabaya	Jl. Ahmad Yani, Surabaya	-7.34433	112.72822	9	a
+BNI KC Bojonegoro	Jl. Panglima Sudirman No.17, Bojonegoro	-7.15231	111.88076	9	a
+BNI KCP Porong	Jl. Bhayangkari No.674, Sidoarjo	-7.53943	112.68216	9	a
+ATM BNI SPBU Plered Masaran	Jalan Raya Masaran, Jetak, Sidoharjo, Sragen	-7.47760	110.92621	9	a
+BNI	Jl. Jenderal Basuki Rahmat No.75-77, Malang Kota	-7.97685	112.62914	9	a
+Bank BNI	Jalan Veteran 142, Gresik	-7.17314	112.65282	9	a
+ATM BNI KCU Surabaya	Jl. Gubernur Suryo No.36, Surabaya	-7.26435	112.74503	9	a
+Bank BNI KCP Batu	Jalan Dewi Sartika, Temas, Kec. Batu	-7.88447	112.52967	9	a
+BNI KCP Kenjeran	Jl. Raya Mulyosari No.128A, Surabaya	-7.26404	112.79554	9	a
+ATM BNI Tanjung Bumi	Jl. Raya Tanjungbumi, Bangkalan	-6.89155	113.08465	9	a
+Bank BNI Syariah Malang	Jalan Jaksa Agung Suprapto 48, Malang Kota	-7.96964	112.63241	9	a
+BNI 46	Jl. Dr. Sutomo No.87, Madiun	-7.63036	111.52357	9	a
+BNI Dampit	Jl. Semeru Sel. No.5, Malang Kabupaten	-8.21405	112.75409	9	a
+BNI Kedungdoro	Jl. Kedung Doro No.81-87, Surabaya	-7.26101	112.73236	9	a
+Bank BNI KCU Tulungagung	Jl. Panglima Sudirman No.43, Tulungagung	-8.06061	111.90754	9	a
+BNI	Jl. Perak Timur No.490, Surabaya	-7.20505	112.73415	9	a
+BNI KK Gadang	Jl. Raya Gadang No.39, Malang Kota	-8.01913	112.62817	9	a
+BNI Pati	Jl. Jenderal Sudirman No.55, Pati	-6.75011	111.02965	9	a
+Bank Bni Pahlawan	Jl. Pahlawan No.44, Madiun	-7.62711	111.51978	9	a
+BNI Darmo	Jl. Urip Sumoharjo No.55, Surabaya	-7.27645	112.74168	9	a
+BNI Digital Hub	Jalan Basuki Rahmad 7, Malang	-7.98074	112.63033	9	
+Bni Kupang Jaya	Jl. Kupang Jaya, Surabaya	-7.27581	112.70569	9	a
+BNI Lumajang	Jl. Alun-Alun Timur No.14, Lumajang	-8.13462	113.22591	9	a
+Bank BNI	Jl. Brigjen Katamso No.46, Banyuwangi	-8.22766	114.36929	9	a
+Bank BNI KCP Mojosari	Jalan Hayam Wuruk, Rw. III, Wonokusumo, Mojokerto Kabupaten	-7.52067	112.56517	9	a
+BNI Kantor Cabang Pembantu Babat	Jl. Raya Babat No.264, Lamongan	-7.10530	112.16582	9	a
+BNI Syariah	BNI, Jl. Dharmawangsa No.115A, Surabaya	-7.27974	112.75600	9	a
+Bank Bni Manyar	Jl. Raya Sukomulyo, Gresik	-7.13492	112.61517	9	a
+BNI Jemur Andayani	Ko. Permata Jemur Andayani Blok No., Ko. Permata Jemur Anday, Surabaya	-7.32944	112.74149	9	a
+ATM BNI	Jalan Sultan Agung, Kota Pasuruan	-7.66240	112.90047	9	s
+BNI Graha Pangeran	Jl. Ahmad Yani No.286, Surabaya	-7.34435	112.72846	9	a
+BNI KK Jetis	Jl. Raya Jetis, Mojokerto Kabupaten	-7.40610	112.47335	9	a
+BNI Branch Ngawi	Jl. Imam Bonjol No.2, Ngawi	-7.40402	111.44328	9	a
+Bank BNI 46 KCP Muncar	Jl. Raya Muncar No.6, Banyuwangi	-8.43440	114.33611	9	a
+BNI Bank	Jl. PB.Sudirman No.25, Jember	-8.16386	113.45444	9	a
+Bni	Jalan Airlangga 4, Surabaya	-7.27081	112.75735	9	a
+ATM BNI SPBU Sulfat	Jl. Sawojajar II, Malang Kota	-7.96633	112.66078	9	a
+BNI Wonogiri	Jl. Jend. Sudirman No.75, Wonogiri	-7.81834	110.92298	9	a
+ATM BNI KK Baliwerti	Jl. Baliwerti No.33, Surabaya	-7.25254	112.73576	9	a
+Bank Bni Merr New	Jl. Dr. Ir. H. Soekarno No.104, Surabaya	-7.32160	112.78070	9	a
+BNI Kartini Gresik	Jl. R.A. Kartini, Gresik	-7.17328	112.63674	9	a
+ITS BNI	Kampus Institut Teknologi Sepuluh Nopember, Jl. Keputih, Surabaya	-7.28382	112.79356	8	a
+ATM BNI SPBU Bejen Karanganyar	Jalan Lawu, Gayamdompo, Karanganyar	-7.60298	110.97085	8	a
+BNI Kantor Cabang Blitar	Jl. Kenanga No.9, Blitar	-8.10046	112.16492	8	a
+Bank BNI Rungkut	Jl. Raya Kalirungkut, Surabaya	-7.32019	112.77045	8	a
+BNI Wlingi	Jl. Bromo No.3, Blitar Kabupaten	-8.07866	112.32590	8	a
+BNI Syariah KCP Mikro Kepanjen	Jl. Ahmad Yani, Malang Kabupaten	-8.12969	112.57025	8	a
+ATM BNI Indomart Dayang	Jl. Diponegoro No.85, Grobogan	-7.11260	110.91138	8	a
+BNI 46 KCP Rembang	Jl. Pemuda No.51, Rembang	-6.72504	111.34910	8	a
+BNI Kantor Kas Sutojayan	Jl. Raya Utara Lodoyo, Blitar	-8.16439	112.21767	8	a
+Bank BNI Syariah	Jalan Veteran 16, Malang	-7.95660	112.61645	8	a
+ATM BNI SPBU Dagen Palur Kra	Jl. Raya Palur Tw.Mangu No.Km.1, Karanganyar	-7.57282	110.88266	8	a
+BNI KCP Pare	Jl. Pahlawan Kusuma Bangsa No.5, Kediri Kabupaten	-7.76123	112.17957	8	a
+BNI KCP Kalitidu	Jl. Raya Bojonegoro-Cepu Km 14.5 No. 143, Kec. Kalitidu	-7.13068	111.76850	8	a
+ATM BNI	Jl. Raya Panglima Sudirman No.240, Probolinggo	-7.75796	113.22667	8	a
+BNI Syariah KCPS Rajawali	Jalan Rajawali 16, Surabaya	-7.23473	112.73365	8	a
+BNI Pasuruan	Jl. Balaikota No.21, Pasuruan	-7.64242	112.91160	8	a
+BNI Purwodadi	Grobogan	-7.09637	110.91353	8	a
+Kantor Kas BNI Gudang Garam	Jl. Tunggul Wulung No.26, Kediri Kabupaten	-7.79878	112.02848	8	a
+ATM BNI Karaban	Jalan Raya Pati Kayen, Karaban, Gabus	-6.84103	111.01060	8	a
+ATM BNI	Jl. Jayeng Kusuma No.71, Tulungagung	-8.02567	111.92047	8	a
+BNI SKM Sidoarjo	Jl. Hang Tuah No.20-22, Sidoarjo	-7.45453	112.71937	8	a
+BNI Finance Gresik	Ruko Kartini Megah, Jl. Kartini, Gresik	-7.16841	112.64777	8	
+BNI KCP Kauman Ngoro Jombang	Jl. Bupati Ismail No.38, Jombang	-7.69176	112.26914	8	a
+Taman hutan kota bNI	Jl. Cancer, Mojokerto Kabupaten	-7.46724	112.41848	8	a
+BNI Syariah Capem Sidoarjo	Jalan Gajah Mada, Sidoarjo	-7.45291	112.71416	8	a
+ATM BNI CDM KCU Blitar	Jl. Kenanga, Blitar	-8.10019	112.16490	8	a
+ATM BNI	Jl. Raya Warungdowo Barat No.11, Pasuruan	-7.69025	112.88139	8	a
+BNI Kantor Kas Sukun	Jl. S. Supriadi No.53 C, Malang Kota	-8.00144	112.61800	8	a
+ATM BNI SPBU Rejoagung	Jl. Pahlawan, Tulungagung	-8.04038	111.91281	8	a
+Bni	Jalan Ra Kartini 68, Gresik	-7.16622	112.63927	8	
+BNI Syariah KCP Madiun	Jalan Panglima Sudirman 64, Madiun	-7.63116	111.52557	8	
+BNI KK Baureno	Jl. Baureno-Bojonegoro No.9	-7.12877	112.09800	8	a
+Bank Bni PT	Jalan Hang Tuah, Sidokumpul, Kec. Sidoarjo	-7.45203	112.71882	8	a
+Bni	KLN Gunung Anyar Boulevard 1, Surabaya	-7.33190	112.78490	8	a
+BNI GRIYA Surabaya	Jalan Gubernur Suryo 36, Surabaya	-7.26458	112.74483	8	
+BNI Cabang Tuban	Tuban, Indonesia	-6.89960	112.06081	8	a
+BNI	Jl. KH. Wahid Hasyim No.94, Jombang	-7.54585	112.23722	8	a
+Bank Bni Kalisat	Unnamed Road, Jember	-8.13044	113.81437	8	a
+Bank BNI Bondowoso	Jl. Ahmad Yani No.26, Bondowoso	-7.91547	113.81971	8	a
+BNI KC Probolinggo	Jl. Suroyo No.6, Probolinggo	-7.75207	113.21495	8	a
+BNI Situbondo	Jalan Argopuro, Situbondo	-7.70620	114.01506	8	a
+Bank Bni Paiton	Probolinggo	-7.71601	113.51979	8	a
+ATM BNI KLN Lamongan	Jl. Jaksa Agung Suprapto, Lamongan	-7.11223	112.41698	8	a
+Bank BNI Probolinggo	Jalan Suroyo 5, Probolinggo Kota	-7.74943	113.21506	8	a
+BNI Cepu	Jl. Pemuda No.76, Blora	-7.13952	111.59185	8	a
+Bank Bni Krian	Jl. Imam Bonjol, Sidoarjo	-7.41141	112.57394	7	a
+Bank BNI Cabang Baturetno	Jl. Raya Solo - Pacitan, Wonogiri	-7.98067	110.93381	7	a
+Bni KCP Rmi	Jalan Bratang Binangun, Surabaya	-7.29551	112.76003	7	a
+BNI Sragen	Jl. Sukowati RT 1 No.171, Sragen	-7.42892	111.01280	7	a
+BNI 46 Pamekasan	Jalan Kabupaten 63, Pamekasan	-7.15859	113.47585	7	
+Bank Bni Ploso	Jl. Raya Ploso - Babat, Jombang	-7.44405	112.22472	7	a
+Bank BNI Cabang Gresik	Jl. Veteran No.142, Gresik	-7.17191	112.65309	7	a
+Bank BNI cabang Madiun	Jl. Dr. Sutomo No.87, Kejuron, Kec. Taman, Kota Madiun, Jawa	-7.63033	111.52373	7	a
+BNI Kantor Kas Warujayeng	Jalan A. Yani, Nganjuk	-7.63243	112.01779	7	a
+BNI KK Sumberrejo	Jalan Raya Bojonegoro-Surabaya (Jalan Nasional Rute 20) km 1, Sumberrejo	-7.18093	112.00385	7	a
+Bank BNI KCU Kediri l Whatshapp 0816868673	Jalan Brawijaya No. 1, Kediri	-7.63519	112.30119	7	a
+Bank BNI KC Jombang l Whatshapp 0816868673	Jl. KH. Wachid Hasyim No. 94, Jombang	-7.54569	112.23722	7	a
+Kantor Kas BNI Brangkal	Jalan Raya Brangkal, Mojokerto	-7.52831	112.41093	7	a
+BNI KC Kertosono l Whatshapp 0816868673	Jl. A Yani, Kertosono	-7.59520	112.10634	7	a
+Bank BNI jalan surabaya cabang Univ Negeri Malang	Jalan surabaya, Malang	-7.96559	112.61794	7	
+Bank BNI KC Cepu l Whatshapp 0816868673	JL. Pemuda No.76, Cepu	-7.13962	111.59179	7	
+BNI Pasar Tanjung Anyar l Whatshapp 0816868673	Jl. Residen Pamuji No. 26, Mojokerto	-7.46624	112.43735	7	a
+Bni sragen	Jl raya sukowati 171, Sragen	-7.42794	111.01726	7	a
+Bank BNI KCU Tuban l Whatshapp 0816868673	Jl. Basuki Rahmat No. 87, Tuban	-6.89966	112.06079	7	a
+BNI KCP Pandaan	Jalan Raya Kasri 49, Pasuruan	-7.64980	112.68871	7	a
+BNI Cabang Pasuruan	Jl Balaikota No 21, Pasuruan	-7.64273	112.91434	7	
+Bank BNI KCU Sidoarjo l Whatshapp 0816868673	Jl. Jenggolo No. 47-51, Sidoarjo	-7.44276	112.71979	7	a
+BNI KCP Sepanjang l Whatshapp 0816868673	Ruko town house Sepanjang Kalijaten, Taman, Sidoarjo	-7.34061	112.70781	7	a
+BNI KC Lamongan l Whatshapp 0816868673	Jl. Jaksa Agung Suprapto, Lamongan	-7.10288	112.36856	7	a
+BNI Life Insurance	Jl. Raya Darmo No. 54-56, Surabaya	-7.29029	112.73865	7	a
+BNI	KCP Gubeng, Surabaya	-7.27523	112.74703	7	a
+BNI	KCP Undaan, Surabaya	-7.25165	112.74457	7	a
+BNI	KCP Lidah Wetan, Surabaya	-7.30696	112.66434	7	a
+BNI	KCP UPN, Surabaya	-7.33240	112.78976	7	a
+Bank BNI 46	Jl A Yani No 46, Bondowoso	-7.91645	113.82056	7	a
+BNI cab. Petrokimia Gresik	Jl. Jend. A. Yani, Gresik	-7.15863	112.64836	7	a
+Bni46 SKK Graha Pangeran	Jl. A. Yani 286, Surabaya	-7.34452	112.72836	7	
+BNI KC Graha Pangeran l Whatshapp 0816868673	Jl. Jend. Ahmad Yani No. 288, Surabaya	-7.34447	112.72860	7	a
+BNI KCP Klampis l Whatshapp 0816868673	Jl. Klampis Jaya No. 126 Klampis Ngasem, Surabaya	-7.28425	112.77288	7	a
+BNI KCP Plasa Marina l Whatshapp 0816868673	Jl. Margorejo Indah No. 97-99, Surabaya	-7.31639	112.74852	7	a
+BNI 46 Pucang Anom l Whatshapp 0816868673	Pucang Anom, Surabaya	-7.28223	112.75602	7	a
+ATM BNI Indomaret Diponegoro	Jalan Diponegoro 209, Surabaya	-7.28004	112.73055	7	a
+BNI 46 KC BONDOWOSO l Whatshapp 0816868673	Jalan A. Yani 26, Bondowoso	-7.91598	113.82017	7	
+BNI 46 Blitar	Jl Kenanga, Blitar	-8.10056	112.16497	7	a
+BNI KC Sumenep l WhatsApp 0816868693	Jl. Trunojoyo No. 61, Sumenep	-8.08119	113.77900	7	a
+BNI Kantor Kas PALUR	Jalan Raya Palur, Karanganyar	-7.56595	110.86713	7	a
+Bank BNI KCP Rambipuji	Jalan Gajah Mada 15, Jember	-8.20462	113.61147	7	a
+Bank Bni Tanjung Bumi	Jl. Raya Tanjungbumi, Bangkalan	-6.89152	113.08467	7	a
+BNI of Trenggalek	Jl. Panglima Sudirman No.165, Trenggalek	-8.05749	111.70786	7	a
+BNI KCP Caruban	Jl. P. Sudirman No. 179, Caruban, Pandean, Mejayan	-7.54836	111.65754	7	a
+ATM BNI SPBU HR Muhammad	Jl. Mayjen HR. Muhammad No.113, Surabaya	-7.28443	112.69116	7	a
+Atm Bni Jl.panglima Sudirman Pasuruan	Jl. Panglima Sudirman, Pasuruan	-7.64873	112.90195	7	a
+Bank BNI Cab.JL.kartini Gresik	JL RA KARTINI, Gresik	-7.16735	112.64136	7	a
+Bank BNI KCP Rogojampi	Jl. Raya Rogojampi No.6A 6B, Banyuwangi	-8.30360	114.29703	7	a
+Bank Bni Kediri	Jl. Hayam Wuruk, Kediri Kota	-7.81462	112.01287	7	a
+Bank Bni Jajag	Banyuwangi	-8.43767	114.18326	7	a
+BNI Cabang sidoarjo	Jalan Jenggolo 47, Sidoarjo	-7.44275	112.71993	7	a
+BNI KCP Negara	Jl. Sudirman No.20, Jembrana	-8.35763	114.62870	7	a
+BNI Cabang Kepanjen	Jl. Panglima Sudirman No.40, Malang Kabupaten	-8.11716	112.57498	7	a
+BNI Wilayah Surabaya	Jalan Jend.Ahmad Yani 286, Surabaya	-7.33637	112.73100	7	a
+BNI Bank Bangil	Jalan Dokter Soetomo, Pasuruan	-7.60144	112.79032	7	a
+Bank Bni Karanganyar	Karanganyar	-7.59385	110.94150	7	a
+BNI Securities Galeri Investasi Malang	Jalan Simpang Langsep 16, Malang	-7.97683	112.61210	7	
+Bank Bni Jekulo	Jl. Raya Kudus - Pati No.159	-6.80620	110.91692	7	a
+BNI KCU Gresik	Jalan Veteran 142, Gresik	-7.17213	112.65329	7	a
+BNI Bank KCP Pacitan	Jalan Panglima Sudirman, Pacitan	-8.19571	111.09912	7	a
+ATM BNI SPBU Warujayeng	Nganjuk	-7.63814	112.01661	7	a
+BNI HR Muhammad	Jl. Mayjen HR. Muhammad No.94A, Surabaya	-7.28406	112.69209	7	a
+Bank Bni Candi	Jl. Sunandar Priyo Sudarmo, Sidoarjo	-7.46840	112.71317	7	a
+Bank Bni Sun City	Jl. Pahlawan, Sidoarjo	-7.44960	112.71181	7	a
+BNI 46 Kelurahan Diponegoro	Jalan Raya Diponegoro 174, Surabaya	-7.27942	112.73082	7	a
+BNI Syariah Pati	Jl. Jenderal Sudirman No.82, Pati Kidul	-6.75197	111.03465	7	a
+BNI Cabang Probolinggo	Jalan Suroyo, Probolinggo	-7.75229	113.21481	7	a
+BANK BNI Tbk	Jalan Panglima Sudirman, Pacitan	-8.18100	111.11800	7	a
+BANK BNI Tbk	Jalan Panglima Sudirman, Pacitan	-8.19571	111.09912	7	a
+Bank BNI KCP Magetan	Jl. Jend. Sudirman No.32, Magetan	-7.65432	111.33103	7	a
+BNI	Jl. Sudirman Pare, Kediri	-7.76485	112.18675	7	
+Bank BNI ATM Gallery	Jalan PB. Sudirman 9, Jember	-8.16785	113.70226	7	a
+BNI Bungah	Jl. Raya Bungah No.1B, Gresik	-7.05152	112.57590	7	a
+Bni Sumenep	Jalan Trunojoyo, Labangseng, Kolor, Kotasumenep	-7.02050	113.86652	7	
+Bank Bni Banterang	Banyuwangi	-8.21009	114.37747	7	a
+BNI Diponegoro	Jl. Diponegoro No.38, Surabaya	-7.29044	112.73659	7	a
+BNI KCP Brondong	Lamongan	-6.87343	112.29337	7	a
+Bank Bni Manukan	Komplek Ruko Niaga Tama, Jl. Manukan Tama Blok 44 R, Surabaya	-7.26511	112.66692	6	a
+BNI KK Jajag	Jl. YOS Sudarso No.36, Banyuwangi	-8.43807	114.18370	6	a
+ATM BNI	Jl. Demak Timur VII, Surabaya	-7.24845	112.72115	6	a
+Bank Bni Ruko Gateway	Ruko Gateway, Jl. Raya Pepelegi Waru, Sidoarjo	-7.36771	112.72783	6	a
+BNI Purwosari	Jl. Raya Purwosari, Pasuruan	-7.77447	112.74440	6	a
+BNI 46 Darmo	Jalan Raya Darmo, Surabaya	-7.29358	112.73936	6	a
+ATM BNI Drive Thru	Jalan Kertajaya, Surabaya	-7.27935	112.78059	6	
+Bni Syariah Capem Banyuwangi	Jalan PB Sudirman, Banyuwangi	-8.21471	114.37036	6	a
+Bank Bni Unema Malang	Jl. Surabaya Dalam, Malang Kota	-7.96556	112.61793	6	a
+Bank BNI 46 Menganti	Jl. Raya Menganti Sidomulyo, RT.01/RW.01, Gresik	-7.29414	112.59145	6	a
+Bank Bni Brangkal	Jl. Raya Brangkal, Mojokerto Kabupaten	-7.52821	112.41081	6	a
+BNI Wiyung	Jl. Raya Menganti No.26 Blok A, Surabaya	-7.31396	112.69837	6	a
+BNI Pasar Besar	Jl. Pasar Besar No.151, Malang Kota	-7.98682	112.63528	6	a
+Bank Bni Bandung Tulungagung	Tulungagung	-8.16700	111.78403	6	a
+BNi cabang Universitas Muhammadiyah Malang	Universitas Muhammadiyah Malang, Malang Kota	-7.95868	112.61250	6	a
+Bank Bni Pandaan	Jl. Raya Kasri No.49, Pasuruan Kabupaten	-7.64978	112.68871	6	a
+BNI Ketapang	Jl. Raya Ketapang - Sampang	-6.89577	113.28242	6	a
+Bank BNI Kanwil Surabaya_007	Surabaya	-7.34420	112.72873	6	a
+BNI Mega Galaxy	Ruko Mega Galaxy, Surabaya	-7.28408	112.78032	6	
+BNI Blora	Jl. Ahmad Yani No.15, Blora	-6.96902	111.42248	6	a
+BNI KCP Klampis	Jl. Klampis Jaya No.126 Ruko Klampis Megah, Surabaya	-7.28530	112.77610	6	a
+Bank BNI Kertosono	Jl. Ahmad Yani, Nganjuk	-7.59524	112.10621	6	a
+Bank Bni Basuki Rahmat	Jl. Basuki Rahmat No.85, Surabaya	-7.26861	112.74160	6	a
+BNI Cabang Sampang	Sampang	-7.18934	113.24375	6	a
+BNI Life KPM Banyuwangi Kota	BNI Life Banyuwangi, Tukangkayu	-8.22883	114.36914	6	
+ATM BNI	Jl. Kapas Krampung No.71D, Surabaya	-7.24957	112.76256	6	a
+BNI KCP Sepanjang	Sidoarjo	-7.35068	112.69178	6	a
+BNI Syariah	Jalan Raya Hayam Wuruk 91-21, Kediri	-7.81553	112.01833	6	a
+BNI KCP Sukolilo	Jl. Raya Purwodadi - Pati No.KM 27	-6.93430	110.91638	6	a
+BNI KC Tuban	Jl. Basuki Rachmad No.87, Tuban	-6.89953	112.06094	6	a
+ATM BNI Darmo Indah	Blok SS No, Jl. Darmo Indah Tim. No.25, Surabaya	-7.26409	112.68571	6	a
+Bank Bni Unair Surabaya	Jl. Airlangga No.4-6, Surabaya	-7.27085	112.75980	6	a
+Bank Bni Pakuwon Town Square	Pakuwon Town Square, JL. Ciliwung No.48, RW.49, Surabaya	-7.27703	112.80542	6	a
+BNI Kapasan	Jl. Kapasan No.167, Surabaya	-7.23920	112.74677	6	a
+BNI Batu	Jl. Dewi Sartika Atas, Batu	-7.88294	112.53007	6	a
+Bank Bni Dolopo	Jl. Raya Ponorogo - Madiun	-7.75230	111.52721	6	a
+BNI 46 Sumoroto	Jalan Raya Solo Sumoroto	-7.76533	111.55956	6	a
+BNI Bale Harjo	Pacitan	-8.19576	111.10944	6	a
+Bank BNI Ketintang	Jl. Ketintang No.73, Surabaya	-7.30874	112.72726	6	a
+Bank BNI Syariah. PT	Jalan Mojopahit 428-430, Mojokerto	-7.47324	112.43239	6	a
+Bni	Jalan Alun-Alun Timur, Lumajang	-8.16389	113.19212	6	a
+ATM BNI Link	Jl. Raya Blimbing, RT.06/RW.01, Jombang	-7.64086	112.23197	6	a
+Bank BNI Capem Jembatan Merah Surabaya	Jl Jembatan Merah, Surabaya	-7.23477	112.73312	6	a
+Bank BNI Capem Jembatan Merah Surabaya	Jl Jembatan Merah, Surabaya	-7.23764	112.73776	6	a
+ATM BNI SPBU Jl. Raya Lontar	Jl. Raya Lontar, Surabaya	-7.28447	112.67603	6	a
+ATM BNI SPBU Simo	Surabaya	-7.26620	112.70657	6	a
+Bank Bni Gabus	Pati	-6.83014	111.05427	6	a
+BANK BNI Prenduan	JL Raya Prenduan, Sumenep	-7.10926	113.67276	6	a
+BANK BNI Prenduan	JL Raya Prenduan, Sumenep	-7.11063	113.66545	6	a
+BNI KCP Urip Sumoharjo	Jalan Raya Gubeng 55, Surabaya	-7.27503	112.74605	6	a
+Bank Bni Rambipuji	Jl. Gajah Mada No.15, Jember	-8.20472	113.61155	6	a
+BNI Cabang Mojoagung	Jalan Raya Mojoagung, Gambiran Selatan, Gambiran, Jombang	-7.57027	112.34032	6	a
+Bank BNI Rembang	Jalan Kartini 1, Rembang	-6.70520	111.34200	6	a
+BNI syariah kc mikro tanjung	Jalan Gajah Mada, Jember	-8.17722	113.68231	6	a
+BNI Jemursari	Raya Jemursari, Surabaya	-7.32747	112.77686	6	a
+BNI Mayjen. Sungkono	Komp. Darmo Park I, Jl. Mayjen Sungkono No.4 Blk V, Surabaya	-7.29144	112.71848	6	a
+BNI	Mojokerto Kabupaten	-7.55299	112.61694	6	a
+BNI Cabang Singosari	Jalan Raya Singosari, Malang Kabupaten	-7.89094	112.66779	5	
+BNI Batu	Jalan Dewi Sartika, Batu	-7.86125	112.50548	5	
+Bank Bni Cerme	Jl. Raya Cerme Lor No.32, Gresik	-7.22751	112.56806	5	a
+BNI Syariah KCP Pasuruan	Jalan Panglima Sudirman 32, Pasuruan Kota	-7.65014	112.90109	5	a
+BNI Matos	Malang	-7.93922	112.63631	5	a
+BNI Lawang	Jl. Ruko Lawang View No.1-2, Malang Kabupaten	-7.83843	112.69756	5	a
+BNI Nginden	Jl. Raya Nginden No.88, Surabaya	-7.30495	112.76188	5	a
+BNI KCU Kediri	Jl. Brawijaya No.17, Kediri Kota	-7.81443	112.01321	5	a
+BNI Kampus UNS	Jl. Ir Sutami No.36-A, Surakarta	-7.56041	110.85513	5	a
+Bank Bni Pamekasan	Jl. Kabupaten No.63, Pamekasan	-7.15845	113.47584	5	a
+BNI Pasar Turi	Jl. Pasar Turi, Surabaya	-7.24636	112.73486	5	a
+ATM BNI Kupang Jaya	Jalan Kupang Jaya 1, Surabaya	-7.27467	112.70336	5	a
+Bank BNI Syariah KCP Banyuwangi	Banyuwangi	-8.22444	114.37155	5	a
+Bank Bni Urip Sumohardjo	Jl. Raya Gubeng No.55, Surabaya	-7.27518	112.74671	5	a
+Bank BNI Blimbing	Jl. Ahmad Yani No.123, Malang Kota	-7.93553	112.64506	5	a
+Bank BNI Syariah. PT	Jalan S Supriyadi 41, Tulungagung	-8.07331	111.90454	5	a
+BNI Kantor Kas Pasar Atum	Pasar atum mall, Blok BA No.105 Lantai 2, Surabaya	-7.24253	112.74513	5	a
+Bank Bni Brawijaya	Jl. Veteran No.16, Malang Kota	-7.95565	112.61558	5	a
+BNI Unair Kampus B	Unair Kampus B, Surabaya	-7.27086	112.75999	5	
+BNI Emerald Darmo	Raya Darmo, Surabaya	-7.26506	112.75058	5	a
+BNI NGUNUT	Jl. Raya I, Tulungagung	-8.10317	112.00863	5	a
+Bank BNI Cabang UB	Jalan Veteran, Malang Kota	-7.95389	112.61159	5	
+Bank BNI	Bratang Binangun, Surabaya	-7.31517	112.76703	5	a
+Agen bni 46 mulyanto	Puri, Mojokerto, Indonesia	-7.52054	112.46075	5	
+BNI cabang gedangan	Jalan A Yani 75, Sidoarjo	-7.38194	112.71484	5	a
+BNI Dharmahusada	Surabaya	-7.32041	112.71516	5	a
+BNI Balung	Jl. Ambulu, Jember	-8.27846	113.53748	5	a
+BNI 46 Tulungagung	Tulungagung	-8.05503	111.90761	5	
+Bni	Jalan Margorejo 60, Surabaya	-7.31673	112.73717	5	a
+Atm BNI sukowati Sragen	Jl.raya sukowati sragen	-7.42934	111.02695	5	a
+BNI cab. Pucang	Jalan Pucang anom timur, Surabaya	-7.28502	112.75599	5	a
+BNI 46 Karanganyar	Jalan Lawu, Karanganyar	-7.59705	110.94965	5	a
+Bank BNI SuHat Malang	Jl. Soekarno Hatta, Malang	-7.98301	112.61440	5	a
+BNI Besuki	Jl. Raya Pasir Putih, Situbondo	-7.73527	113.68813	5	a
+BNI	Jl. Ahmad Yani, Nganjuk	-7.60564	111.90047	5	a
+BNI Tanjung Perak	Jalan Perak Timur 490, Surabaya	-7.26979	112.70903	5	a
+BNI Tanjung Perak	Jalan Perak Timur 490, Surabaya	-7.22127	112.73273	5	a
+BNI Pasirian	Jl. Raya Pasirian No.178, Lumajang	-8.21334	113.11351	5	a
+BNI cabang Banterang	Jalan Banterang, Banyuwangi	-8.20988	114.37754	5	
+Bank BNI 46	Karanganyar	-7.56582	110.86629	5	a
+Bank BNI Ruko Klampis	Surabaya	-7.30566	112.77586	5	a
+ATM BNI	Jalan Raya Selecta, Tulungrejo, Kecamatan Batu	-7.83922	112.52796	5	a
+Bni	Jalan Soekarno Hatta 74, Ponorogo	-7.86809	111.47020	5	
+Bank BNI Cabang Jemursari	Jalan Jemursari 90, Surabaya	-7.32948	112.74686	5	
+Bank Bni Palur	Jl. Raya Palur, Karanganyar	-7.56570	110.86703	5	a
+Bank Bni Unitomo	Jl. Nginden Semolo, Surabaya	-7.29953	112.76587	5	a
+BNI Srengat	Jl. Raya Dandong, Blitar	-8.06352	112.07009	5	a
+BNI 46 Madiun	Madiun	-7.63865	111.54388	5	
+Bank BNI Cabang Krian	Krian, Sidoarjo	-7.43915	112.61855	5	
+Bank BNI Cabang Jemursari	Jalan Jemursari 90, Surabaya	-7.32381	112.74200	5	
+Bank Bni Sutojayan	Jl. Raya Utara Lodoyo, Blitar	-8.16442	112.21767	5	a
+ATM BNI Capem Juwana	Pati	-6.71947	111.14610	5	a
+Bank Bni Sukodono	Jl. Raya Sukodono, Sidoarjo	-7.41122	112.67319	5	a
+ATM BNI KLN Pasar Besar	Malang Kota	-7.98682	112.63531	5	a
+Bni	KLN Dharmahusada, Surabaya	-7.26609	112.76688	5	a
+Bank BNI	Jalan Jokotole 24, Pamekasan	-7.16076	113.48743	5	a
+Bank BNI Babat	Jalan Raya Babat Lamongan, Gedu, Banaran	-7.10516	112.16586	5	
+BNI Syariah	Jalan Panglima Sudirman 93, Gresik	-7.16891	112.65458	5	a
+ATM BNI Sampoerna Kunir	Lumajang	-8.22157	113.22063	5	a
+Bank Bni Magetan	Jl. Jend. Sudirman No.38, Magetan	-7.65391	111.33090	5	a
+BNI Graha pangeran surabaya	Jalan ahmad yani, Malang Kabupaten	-8.11461	112.57603	5	
+BNI Sepanjang Town House	ruko town house, Sidoarjo	-7.35187	112.69260	5	
+Bank BNI Cabang nganjuk	Jalan Ayani, Nganjuk	-7.66003	111.87164	5	a
+ATM BNI UM	Jl. Semarang No.5, Malang Kota	-7.96557	112.61792	5	a
+ATM BNI	Jl. Gatot Subroto No.124, Kediri Kota	-7.78146	112.00048	5	a

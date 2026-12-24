@@ -1,0 +1,47 @@
+Masjid Ar-Rahman	Jl. Majapahit No.17, Ngawi	-7.52450	111.24826	9	m
+SDN Jogorogo II	Kec.Jogorogo Kab.Ngawi, Ngrambe	-7.52646	111.24646	9	
+Julya Putri Salon Spa	Jl. Majapahit No.25, Ngawi	-7.52081	111.25331	9	
+waroeng dieng	Jl. Majapahit, Ngawi	-7.52252	111.25137	9	f
+Salon Pelangi jogorogo	Jl. Majapahit, RT.01/RW.01, Ngawi	-7.52323	111.25013	8	
+Bakso Pak No	Jl. Majapahit, RT.05/RW.01, Ngawi	-7.52321	111.25021	8	f
+Wahyu Bakery	Jl. Majapahit, RT.02/RW.01, Ngawi	-7.52066	111.25326	8	f
+Warunge gam	Jl. Raya Jogorogo, Ngawi	-7.52143	111.25220	8	c
+Warung Mbak Ayu	Kios pasar Jogorogo, Jl. Majapahit, Ngawi	-7.52195	111.25195	8	f
+Anugrah Baru	Jl. Majapahit No.30 RW 01 RT 01, Ngawi	-7.52472	111.24836	8	
+Reganbarber	Sebelah kantor pos, Jalan Raya, Jawa	-7.52582	111.24690	8	
+Warunk Venus 108	Jl. Panglima Sudirman, Ngawi	-7.52456	111.25721	7	c
+Toko Mas Arjuno - Jogorogo	Jl. Jogorogo - Paron, Kecamatan Jogorogo	-7.52082	111.25304	7	
+Radiva Collection	Jalan Majapahit 5, Ngawi	-7.52088	111.25317	7	
+Kedai SHA'FOODS	Jalan Majapahit, Ngawi	-7.52082	111.25295	7	f
+Nabb Clinic	Jln Majapahit, Jogorogo- Ngawi	-7.52143	111.25236	7	
+Kali Kedung	Ngawi	-7.53468	111.25275	7	
+Jogorogo, Ngawi, Jawa Timur	Kecamatan Jogorogo, Kabupaten Ngawi	-7.52366	111.24868	7	
+Kali Bantar	Jawa	-7.53934	111.24090	7	
+Indomaret Jogorogo	Jl. Raya Jogorogo - Kendal, Ngawi	-7.52262	111.25052	7	s
+Masjid Nur Annisa	Jl. Ngrambe - Jogorogo, Jawa	-7.52515	111.24600	6	m
+Gatel	Ngawi	-7.53334	111.25701	6	
+Dealer Mpm Jogorogo	jogorogo ngawi	-7.52085	111.25340	5	
+Kirana kedas beauty	Jln.raya Kendal-jogorogo Ngawi	-7.52552	111.25925	5	
+Angkringan NDEZO	Jl. Majapahit, Ngawi	-7.52263	111.25089	5	c
+didhot_speed_shop	Jalan raya paron jogorogo selatan stasiun ngawi	-7.52555	111.25903	5	
+Bank Mandiri	Jalan Raya Ngawi - Caruban, Legundi 1	-7.52054	111.25353	5	a
+Anggoro Motor	Ngawi	-7.52026	111.25380	4	
+Salsa freshfruits	Pasar, Ngawi	-7.52168	111.25182	4	s
+Indoguna Aluminium	Jl. Majapahit, RT.01/RW.01, Ngawi	-7.52481	111.24835	4	
+Kantor Desa Brubuh	Jawa	-7.53780	111.25133	4	
+Bengkel SMR Top Jaya	Jl. Raya Kletekan, Jawa	-7.53117	111.24345	4	
+Bank BRI UNIT Jogorogo	Jl. Raya Jogorogo - Kendal, Ngawi	-7.52195	111.25276	4	a
+Masjid Baitur Rohman	Jalan Desa Gatak, Ngawi	-7.53626	111.24866	4	
+Alexanet	Jalan Majapahit RT. 1 RW. 2 Sambungan, Ngawi	-7.52086	111.25291	4	c
+Masjid Al Qoir	Desa Sambungan, Kecamatan Jogorogo, Ngawi	-7.53673	111.24862	4	m
+Lesehan Mey Mey 2	Genggong, Jawa	-7.52586	111.24714	4	f
+SAMSAT Jogorogo	Ngawi	-7.52060	111.25353	4	
+Kantor Perhutani BKPH Lawu Utara	Jl. Majapahit No.RT.02 RT.05, Ngawi	-7.52124	111.25243	3	
+Langgar Tengah	RT.01/RW.02, Ngawi	-7.53116	111.24916	3	m
+Zacky Salon	Jalan Majapahit RT.01/RW.01, Ngawi	-7.52410	111.24915	3	
+Toko Utama Jaya Elektronik	Jl. Raya Jogorogo-Ngawi	-7.52086	111.25298	3	
+Radjaphonecell	Ngawi	-7.52003	111.25432	3	
+Mabruk Phone Cellular & Herbal Alami	Ngawi	-7.52041	111.25414	3	
+Apotek Jogorogo	Jl. Ahmad Yani, Ngawi	-7.52042	111.25359	3	h
+KUD Sumber Rejeki	Jalan Jogorogo, Ngawi	-7.52166	111.25194	3	
+cerita sederhana	Jalan Jogorogo 9, Ngawi	-7.52203	111.25185	3	

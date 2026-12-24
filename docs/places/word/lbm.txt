@@ -1,0 +1,4 @@
+LBM PCNU Bawean	Jl. Raya Kebunagung Lebak, Gresik	-6.93912	112.53423	8	
+LBM PCNU Kota Surabaya	Surabaya	-7.25570	112.73433	5	
+LBM PPHT_petuk	Pondok Pesantren Hidayatut Thullab Petuk Semen Kediri	-7.83402	111.95164	5	
+LBM PPHT_petuk	Pondok Pesantren Hidayatut Thullab Petuk Semen Kediri	-7.83315	111.94766	5	

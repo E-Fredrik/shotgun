@@ -1,0 +1,7 @@
+GMB Group Interior	Dsn gebangsiwil, RT.07/RW.3, Nganjuk	-7.55357	112.05540	8	
+Kali Jaan	Nganjuk	-7.54556	112.04306	7	
+Desa Jeruk Wangi, Nganjuk	Nganjuk	-7.54130	112.05112	7	
+Toko Wasimah	8f8d8560076d306, Nganjuk	-7.55315	112.05556	5	s
+Warung Senggol	semker, Nganjuk	-7.54736	112.05920	4	c
+Busro Kafe	Jl. Semar, RT.01/RW.03, Nganjuk	-7.54989	112.05476	4	c
+Caffe 3saudara	Nganjuk	-7.54967	112.05323	3	c

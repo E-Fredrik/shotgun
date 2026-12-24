@@ -1,0 +1,16 @@
+Klinik Pratama Sinta	Larangan Badung, Pamekasan	-7.11203	113.48380	9	h
+Pasar Blumbungan	Jl. Pamekasan - Pakong	-7.11932	113.49895	9	f
+Pondok Pesantren Ummul Quro Assuyuty	PP Ummul Quro Selatan, Selatan, Pamekasan	-7.11559	113.49603	8	
+MA Ummul Quro Putri	Jl. Ponpes Putri Ummul Quro, Pamekasan	-7.11119	113.49909	8	
+Ethica Pamekasan	Jl. Pamekasan - Pakong	-7.11976	113.49876	8	
+Masjid As-Syafiiyah	VFWH+3X, Tacempah, Plakpak, Kec. Pegantenan, Kabupaten Pamek, Kecamatan Pegantenan	-7.10515	113.48001	7	
+Blumbungan City	Pamekasan	-7.11367	113.49581	7	
+Yayasan Al Djufri	Ds Aeng Penay Desa Blumbungan Kec. Larangan, Pamekasan	-7.11818	113.49906	6	
+Madrasah Diniyah Miftahul Qulub BLB	Garuk Blumbungan, Pamekasan	-7.11818	113.49906	6	
+SD Negeri Blumbungan II	Pamekasan	-7.11852	113.49986	6	
+Yumee Mart	Pamekasan	-7.11595	113.49670	6	f
+Apotek Syamil Khan Farma	Tomang Mate Blumbungan Larangan, Pamekasan	-7.11965	113.49915	6	h
+Wisata Toron Samalem	toron samalem.blumbungan.larangan.pamekasan.madura	-7.11713	113.49915	5	
+Kedai Candu	Dsn. Panjurang No.Des, Pamekasan	-7.11358	113.48606	4	c
+Simposium Center	Jl. raya pasar, Pamekasan	-7.11815	113.49905	4	c
+Keday Lepcellep	Pamekasan	-7.10456	113.49868	3	c

@@ -1,0 +1,7 @@
+SDN Jarak 3 Wonosalam	sungkul jarak, Jombang	-7.74289	112.37738	8	
+Lereng Gunung Anjasmoro	Jombang	-7.75026	112.37353	8	
+Madrasah Aliyah Anjasmoro	Jombang	-7.75064	112.37247	6	
+DoRa Mart Wonosalam	Jl. Gembongsari Galengdowo, Jombang	-7.75302	112.37429	5	
+Kantor Desa Jarak	Jl. Pangeran Jimat No.01, Jombang	-7.74024	112.36857	5	
+Pdt. Andreas Hapsoro	Unnamed Rd, Jombang	-7.74224	112.36766	4	m
+Kedai Kopi Luak Tretes Indah	Jl. Batalyon Merak No.DS, Kediri Kabupaten	-7.75819	112.36057	4	c

@@ -1,0 +1,11 @@
+Waroeng D'Poer	Jl. Raya Semboro, Jember	-8.22833	113.43693	9	f
+Balai Desa Sidorejo	Jalan Diponegoro 3, Jember	-8.22205	113.42644	9	
+Savana Outbound	Jl. Sultan Hasanudin, Jember	-8.23936	113.42963	8	
+SDN 1 Umbulrejo	Jl. Raya Semboro No.45, Jember	-8.22211	113.43889	8	
+Resto Azkiya	Jl. Thamrin, Jember	-8.23309	113.43103	8	f
+Masjid Jami' Baitunnaim	Jl. Raya Semboro, Jember	-8.22222	113.43871	8	m
+balai desa umbulrejo	Jember	-8.22217	113.43896	6	
+Masjid Al Iklas Gadingrejo	Jl. Raya Semboro, Jember	-8.23361	113.43542	6	m
+Bengkel Mobil Gaguk Mandiri	Gadingrejo, Umbulsari, Jember, Jawa Timur	-8.23595	113.43491	6	
+Madrasah Diniyyah Manba'ul Hikmah Pulo Tempeh Lumajang	Jl a Yani 132 Umbulsari Pulo tempeh, Jember	-8.23231	113.43587	5	
+pom mini gadingrejo	Jl. Raya Semboro, Jember	-8.23994	113.43510	4	g

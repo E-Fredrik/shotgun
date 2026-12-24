@@ -1,0 +1,32 @@
+Puskesmas Kendal	Jalan Raya Kendal-Jogorogo, Ngawi	-7.56346	111.28849	9	
+SMP Negeri 1 Kendal	Jalan Raya Kendal 1, Ngawi	-7.56274	111.28848	9	
+Kantor Kepala Desa Kendal	Jl. Raya Jogorogo - Kendal No.54, Ngawi	-7.56315	111.28857	9	
+Koperasi Simpan Pinjam SAE	Jl. Raya Simo-Glodok-Tular, Ngawi	-7.56824	111.28886	9	a
+Windy's Salon	Ngawi	-7.56157	111.28864	8	
+Ud. Maton Bengkel Motor	Jl. Magetan - Jogorogo, RT.3/RW.1, Ngawi	-7.56503	111.28836	8	
+Ratu Elektronik	Jalan Blimbing Raya Kendal, Jl. Nasional 1, RW.1, Ngawi	-7.56582	111.28802	8	
+Toko Alhamdulillah	Jl. Kendal-Geneng, RT.1/RW.1, Ngawi	-7.56663	111.29037	8	s
+Toko Intan	Jl. Raya Jogorogo - Kendal, RT.4/RW.1, Ngawi	-7.56535	111.28825	8	
+Pasar Kendal	Kendal, Ngawi	-7.56519	111.28868	8	
+Lapangan Merdeka Kendal	Jalan Randusongo	-7.56686	111.29195	7	
+Pasar Kendal	Kendal, Ngawi	-7.56691	111.29465	7	
+BRI Kendal Cs_0811342428	Jl. Raya Soekarno-Hatta, Kendal	-7.56188	111.28873	7	a
+Toko Mas Legowo - Kendal	Jl. Kendal - Jogorogo, Kecamatan Kendal	-7.56456	111.28853	7	
+Sumber Depok	Jalan Raya Kendal 1, Ngawi	-7.56746	111.29066	7	
+SMAN 1 Kendal	JL. RAYA NGAWI - KENDAL KM.32, Jogorogo	-7.57317	111.29289	7	
+Masjid Jami' Al Ittihaad Wonorejo Kendal	Jalan Raya Kendal	-7.57395	111.28806	6	m
+Pawon Mbah Ndeso	RT.08/RW.01, Ngawi	-7.56714	111.28769	6	f
+JFC #Chickenation kendal ngawi	Jl. Raya Kendal - Jogorogo, Pucanganom, Kendal, Kec. Kendal,	-7.56262	111.28864	6	f
+Masjid Besar Darussalam	Kendal Ngawi	-7.56729	111.29165	6	m
+Pasar Hewan Kendal	Ngawi	-7.56929	111.28915	5	
+Pucanganom	Jalan, Jawa	-7.56718	111.29552	5	f
+Rm Do'a Amak	Ngawi	-7.56626	111.28905	5	f
+Kantor Pos Kendal Ngawi	Jl. Raya Jogorogo - Kendal, Ngawi	-7.56864	111.28898	4	
+Kentoescell	Jalan Raya Kendal, Pucanganom, Jogorogo, Ngawi	-7.56299	111.28861	4	
+Pt. Bank Perekonomian Rakyat	Ngawi	-7.56150	111.28872	4	a
+Musholla Nurul Iman	Jawa	-7.56755	111.29274	4	m
+KUD Karya Mulia	Ds Pucang Anom, Banjarejo	-7.57939	111.29227	3	
+Konveksi Al Nur	Jalan Dusun Wonorejo, RT.06/RW.05, Jawa	-7.57559	111.29025	3	
+Praktek Dokter Umum, Dokter agus siswanto	desa sidorejo dusun wonorejo, 05/05, Jawa	-7.57765	111.28868	3	h
+Mbah war dukun bayek	Jawa	-7.57730	111.29122	3	
+Rumah Pintar ABC AHE Kendal	Ngawi	-7.56765	111.28838	3	

@@ -1,0 +1,24 @@
+SMA Negeri 1 Singgahan	Jl. Raya Mulyoagung No.1122, Tuban	-6.96224	111.78656	9	
+SMA Negeri 1 Singgahan	Jln. Raya Mulyoagung No. 1122 Singgahan, Tuban	-6.97220	111.78658	9	
+UOBF Puskesmas Singgahan	Jl. Panglima Sudirman, Tuban	-6.97226	111.78522	9	
+Masjid Mulyoagung Singgahan	Tuban	-6.97310	111.78720	9	
+SMK Negeri 1 Singgahan	Jalan Panglima Sudirman 100, Tuban	-6.97200	111.78590	8	
+Bengkel Sam Jaya	Jl.Panglima Sudirman Ds.Tingkis Kec.Singgahan Kab.Tuban Prof	-6.97968	111.78823	8	
+Tingkis "Batu Van Tuban"	Sisi Timur Air Terjun Nglirip (seberang jembatan), Desa Ting, Tuban	-6.97228	111.79277	8	
+Makam Syaikh Abdul Jabar Nglirip	Nglirip, Desa Mulyoagung, Tuban	-6.96795	111.79333	8	
+Uptd Puskesmas Singgahan	Raya Mulyoagung, Tuban	-6.97247	111.78514	8	
+Pabrik Sepatu Safety Ozero	Jalan Panglima Sudirman 102, Tuban	-6.97200	111.78590	7	
+Pendopo Kantor Kecamatan Singgahan	Tuban	-6.97259	111.78571	7	
+Pasar Jojogan	Tuban	-6.97212	111.78638	7	
+Balai Desa Tingkis	Balai Desa Tingkis Singgahan Tuban	-6.97485	111.79362	7	
+SMP Negeri 1 Singgahan	Jl. Panglima Sudirman No.99, Tuban	-6.97076	111.78002	6	
+Ngelirip Waterfall	Tuban	-6.96359	111.78629	6	
+MTs Islamiyah Mulyoagung	Tuban	-6.97366	111.78670	6	
+Masjid Al-Mubarok	Jl. Basuki Rahmat, Tuban	-6.96331	111.78422	5	m
+Padepokan PBMP	Desa Mulyoagung, Tuban	-6.97369	111.78717	5	
+TK Muslimat NU 28	Mulyoagung, Tuban	-6.97332	111.78664	5	
+TPQ Al-Ikhlas Ngemplak Mulyoagung	Tuban	-6.96684	111.78732	4	
+Warung Mbak Ana Lohgung	Unnamed Road, Singgahan	-6.96536	111.79897	4	c
+Warung Yuyun	Jl. Panglima Sudirman No.73, Tuban	-6.97156	111.78333	4	f
+Warung Sate Madura Pak Man	Tuban	-6.97264	111.78706	3	f
+Tingkis Batu Van Tuban	Tuban	-6.96919	111.79401	3	

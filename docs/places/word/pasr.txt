@@ -1,0 +1,47 @@
+SMP Negeri 2 Pasrujambe	Jalan Lapangan Kebonan Kertosari Pasrujambe, Lumajang	-8.12546	113.08953	9	
+Puskesmas Pasrujambe	Jl. Rangga No. 23 Kecamatan Pasrujambe, Lumajang	-8.11903	113.05898	9	h
+Wahyucell pasrepan pasuruan	jl raya bromo pasrepan pasuruan	-7.78263	112.86600	9	
+Pasar Pasrujambe	8f8da34d16ca41c, Lumajang	-8.11878	113.05870	9	f
+Madrasah Aliyah Al Hikmah Pasrujambe	Jalan Masjid 1, Lumajang	-8.10689	113.08279	9	
+Pasrujambe, Lumajang, Jawa Timur, Indonesia	Lumajang	-8.11731	113.07301	9	
+Pasrujambe, Lumajang, Jawa Timur, Indonesia	Lumajang	-8.11891	113.05905	9	
+Polsek Pasrepan	Jl. Raya Bromo, Pasuruan	-7.77255	112.87862	9	
+Mega Studio Pasrepan	Jl. Raya Bromo Rejosalam, RT.1/RW.1, Pasuruan Kabupaten	-7.75630	112.88180	9	
+Waroeng Kembang Pasrepan	KAMPUNG CEMPAKA RW.13, Pasuruan	-7.77656	112.87859	9	c
+SMA Utama Widya Pasraman Ganesha Parwati	Jl. Raya Grajagan No.62, Banyuwangi	-8.50820	114.22054	9	
+SD Negeri Pasrujambe 01	JL.Semaru No.138, Lumajang	-8.11784	113.05576	8	
+Bank BRI Unit Pasrujambe	Unnamed Road, Lumajang	-8.11961	113.06010	8	a
+SMP Negeri 1 Pasrujambe	Lumajang	-8.11290	113.04356	8	
+Pratama Widya Pasraman Widya Werdi Guna	dusun pangkung dedari, desa melaya, kecamatan melaya,kabupat, Jembrana	-8.30817	114.51893	8	
+Pratama Widya Pasraman Widya Werdi Guna	dusun pangkung dedari, desa melaya, kecamatan melaya,kabupat, Jembrana	-8.26323	114.48869	8	
+Balai Desa Pasrujambe	Desa Pasrujambe Kecamatan Pasrujambe, Lumajang	-8.13333	113.21700	8	
+Masjid Besar Sabilil Muttaqin Pasrepan Pasuruan	Jalan Raya Bromo (Ranggeh-Wonokiti), Pasuruan	-7.73652	112.89202	8	
+Pasrepan Pasrujambe Lumajang Jawa Timur Indonesia	Lumadjang	-8.12482	113.06395	7	
+pasrepan cell	Jl. Raya Pohgedang No.39, RT.023/RW.009, Pasuruan	-7.77296	112.87796	7	
+SD Negeri Pasrujambe 02	Jalan Sumberejo Munde 11, Lumajang	-8.23869	113.28094	7	
+Jambekumbu, pasrujambe	jambekumbu, pasrujambe, Lumajang	-8.09216	113.07069	7	
+Jln. Gus Dur, Desa Tambakrejo Kec. Pasrepan	Jalan. Gus Dur Desa Tambakrejo Kec. Pasrepan, Pasuruan	-7.75111	112.90315	7	
+Paud Kartini Dusun Pasrepan Desa Pasrujambe	Jl.Gula Kelapa, Dusun Pasrepan, Desa Pasrujambe, Lumajang	-8.11744	113.07307	7	
+Sawahan suco pasrujambe	Dusun Suco Desa/Kec.Pasrujambe, Lumajang	-8.13333	113.21700	7	
+SMPN 1 Pasrepan	Pasuruan	-7.74875	112.89326	7	
+Kantor Kecamatan Pasrujambe	Jalan Pagowa, Lumajang	-8.12911	113.09646	7	
+Tulungrejo Pasrujambe	Dusun Tulungrejo Desa/Kec.Pasrujambe, Lumajang	-8.13333	113.21700	7	
+Suco Pasrujambe	Dusun Suco Desa Pasrujambe Kecamatan Pasrujambe, Lumajang	-8.11659	113.06550	7	
+Jambekumbu, pasrujambe	jambekumbu, pasrujambe, Lumajang	-8.10832	113.08743	7	
+Pasar Pasrepan	Kantor Desa Mangguan, Jl. Raya Bromo, Pasuruan	-7.77365	112.87852	7	s
+Pijeng kec.pasrepan kab.pasuruan	Pasuruan	-7.77293	112.87841	6	
+Pasraman Sapto Argo	Dusun Rungin Sari Pesanggaran Banyuwangi, Pasanggaran	-8.58382	114.10883	6	
+Puskesmas Pasrepan	Jl. Raya Bromo No.4, Pasuruan Kabupaten	-7.77170	112.87879	6	
+MTS Sunan Giri Pasrujambe	JL. NGAMBON JAMBEKUMBU, Senduro	-8.10741	113.08254	6	
+SMP Tahfidz Al Maliki Pasrepan Pasuruan	Jl Raya Bromo Pasrepan, Pasuruan	-7.81327	112.84319	5	
+SDN Pasrujambe 02	Lumajang	-8.10382	113.04629	5	
+Pasrujambe	Candipuro	-8.11710	113.07304	5	
+Pertelon Pasrepan Pinggire Masjid Nurul Iman Desa Pasrujambe	Jl.Gula Kelapa, Dusun Pasrepan, Desa Pasrujambe, Lumajang	-8.11761	113.07298	5	
+Masjid Besar Pasrepan	Pasuruan	-7.77136	112.87858	5	m
+Polsek Pasrujambe	Lumajang	-8.11515	113.04632	5	
+Bank Jatim KK Pasrepan	Pasuruan	-7.77287	112.87827	5	a
+pasrepan pasuruan	kamp cempakaria, Pasuruan	-7.77477	112.87830	5	
+Global Coffee Jabon Pasrujambe	Jl.Irul Kerdel Pasrujambe, Lumajang	-8.11098	113.03178	5	c
+Lembaga Amil Zakat Nasional: Kantor Layanan Lazismu Pasrujambe	Pasropan, Pasrujambe, Lumajang	-8.08684	112.99902	5	
+IASAB Alumni Alfalah Betean Pasrepan	Betean jogorepuh pasrepan pasuruan	-7.73420	112.90202	5	
+Pasar Pasrujambe	Jl. Semeru, Pasrujambe, Lumajang	-8.11740	113.07310	5	

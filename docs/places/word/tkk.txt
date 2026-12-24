@@ -1,0 +1,17 @@
+TKK Santa Maria	Jl. Yos Sudarso No.42, Lumajang	-8.13470	113.22144	9	
+warkop tkk lamongan	Jl. Sumargo No.43a, Lamongan	-7.12945	112.41811	9	c
+Tkk Taman Rini	Jalan Kepanjen 4, Surabaya	-7.24196	112.73610	8	
+TKK Santa Maria Regina	Tengah No.1 3, RW.5, Surabaya	-7.33482	112.77010	8	
+TKK Santo Yusuf III	Jl. Simpang Borobudur No.1, Malang Kota	-7.93882	112.63999	8	
+Tkk Santa Maria - Banyuwangi	Jalan Jaksa Agung Suprapto 84, Banyuwangi	-8.21650	114.36093	8	
+PG TKK Santa Katarina	Jalan Mojopahit 38, Surabaya	-7.28212	112.74147	7	
+Tkk Siswa Rini	Jalan Kartini 28, Jember	-8.17192	113.70022	7	
+TKK DON BOSCO surabaya	Jalan Tidar 115a, Surabaya	-7.25686	112.72450	7	
+TKK Santa Clara	JL. Ngagel Madya No. 1, Surabaya	-7.28833	112.76016	7	
+TKK Kristus Raja II	Jalan Wisma Permai Tengah 1, Surabaya	-7.27484	112.78955	7	
+TKK Santa Maria	Jalan Raya Darmo, Surabaya	-7.28427	112.74033	7	
+Warkop tkk	Jl. Embong Sawo, Surabaya	-7.26671	112.74207	6	
+TKK Santa Maria Wlingi	Jalan Mastrip 5, Blitar	-8.06169	112.33511	5	
+TKK Santo Fransiskus Asisi	Jl. Tawang Argo No.07, Malang Kabupaten	-7.83587	112.69319	5	
+TKK Santa Maria, Raya Darmo	Raya darmo, Surabaya	-7.31061	112.75270	5	
+TKK Santa Maria II	Jalan Telomoyo, Malang	-7.97294	112.61968	5	

@@ -1,0 +1,19 @@
+SDN 1 Temuguruh	Jl. Sultan Agung, Sempu, Banyuwangi, Jawa Timur	-8.46713	114.17522	9	
+Toko Bangunan Tunas Jaya	Banyuwangi	-8.46194	114.16553	9	
+RS Gladiool Medika	Jalan Sultan Agung 76, Banyuwangi	-8.46450	114.17073	9	h
+Putra Jaya Ban & Velg	Jl. Sultan Agung, Banyuwangi	-8.46795	114.17933	9	
+Apotek Bangorejo	Jl. Purwodadi, Banyuwangi	-8.46756	114.17978	8	h
+Global Optilens Jaya Kacamata	Jl. Sultan Agung, Banyuwangi	-8.46771	114.17795	8	
+Klinik Gladiool Medika	Jl. Sultan Agung No.76, Banyuwangi	-8.46460	114.17064	7	h
+Dam Sere	Sere, Banyuwangi	-8.46138	114.16649	7	
+Lapangan Bangorejo - Sere	Lapangan Sere, Bogor	-8.46107	114.16702	7	
+Kantor Desa Bangorejo	Jl. Sultan Agung No.93, Banyuwangi	-8.46519	114.17160	6	
+Temuguruh motor speed - TMS	Jalan Aruji Kartawinata 18, Banyuwangi	-8.46713	114.17522	6	
+Toko Rohmat - ALIPI	Timur Dam BangoSere, Banyuwangi	-8.46526	114.16083	5	
+PTD Exploitasi Pengairan Bangorejo	Banyuwangi	-8.46151	114.16768	5	
+BAKSO DEWA Bangosere	Jalan Sultan Agung 40, Banyuwangi	-8.46713	114.17522	5	f
+Kopi Banyuwangi	Dsn Kedungrejo, Ds Sambimulyo Kec Bangorejo, Banyuwangi	-8.47431	114.16056	5	c
+Mentari Jaya Transport	Banyuwangi	-8.46771	114.17796	5	
+Makam Umum Desa Bangorejo	Banyuwangi	-8.46401	114.17388	5	
+Masjid Subulul Huda	Banyuwangi	-8.46606	114.17289	4	m
+Pondok Pesantren Salafiyah Syafiiyyah	Banyuwangi	-8.46600	114.16555	4	

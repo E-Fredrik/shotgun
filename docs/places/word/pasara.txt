@@ -1,0 +1,6 @@
+Pasarame	Level 5, Tunjungan Plaza 6, Jl. Embong Malang No.32-36, Surabaya	-7.26225	112.73797	9	f
+Barata Pasaraya	Jl. Barata Jaya XIX, Surabaya	-7.30049	112.75941	9	f
+Pasarame	Pakuwon City Mall, Mulyorejo	-7.27486	112.80589	7	f
+Banyuurip Pasaraya Toko-Surabaya	Jalan Banyu Urip 176, Surabaya	-7.27047	112.72153	6	
+Sri Ratu Pasaraya	Jalan Pahlawan 55, Madiun Kota	-7.62365	111.52036	6	s
+SriRatu Pasaraya Kediri	Jalan Hayam Wuruk	-7.96443	111.93250	5	s

@@ -1,0 +1,56 @@
+SPBU Kebon Agung Probolinggo	Jl. Raya Kebonagung, Probolinggo	-7.74838	113.44851	9	g
+Kedai terminalbambu kraksaan	jln raya sumberlele, Probolinggo	-7.75291	113.44517	9	c
+Kantor Desa Asembakor	Jl. Kraksaan No.125, Probolinggo	-7.74261	113.45444	9	
+Happy cafe and resto	Jl Pangsud no 277, Probolinggo	-7.74892	113.44865	9	c
+Alfamart Green Garden Sumberlele	Jl. Raya Kraksaan No.B8-B9-B10, Probolinggo	-7.75295	113.44489	9	s
+SMK Al-Khairiyah	Jl. Raya Panglima Sudirman, Probolinggo	-7.75330	113.44533	8	
+Biro Perjalanan Wisata Cahaya Ilahi	Jl. Sahara Kebonagung Kota Kraksaan, Perumahan Kraksaan Land	-7.74892	113.44865	8	
+rayan regancy	Kraksaan, Jalan Panglima Sudirman 55B, Probolinggo Kabupaten	-7.74976	113.44599	8	
+Ifa Beauty	Ruko Green Garden, Probolinggo	-7.75345	113.44447	8	
+Biro Perjalanan Wisata Cahaya Ilahi	Jl. Sahara Kebonagung Kota Kraksaan, Perumahan Kraksaan Land	-7.74984	113.44089	8	
+Sandang Mami	Jl. Raya Panglima Sudirman No.12, Probolinggo	-7.74724	113.44969	8	c
+Pesantren Darul Lughah Wal Karomah	Probolinggo	-7.74892	113.44865	8	
+Kota Baru Kraksaan	Kraksaan, Probolinggo Kabupaten	-7.74658	113.44901	8	
+viar probolinggo AMHJ	jln pB sudirman no 24G, Probolinggo	-7.75326	113.44440	7	
+Tb. Prima Baja	Jalan Panglima Sudirman, Probolinggo Kabupaten	-7.75465	113.44149	7	s
+Sebatas Cafe	Jalan Pesantren Kraksaan Wetan 2, Probolinggo	-7.74892	113.44865	7	c
+Wisma Pengadengan Sejahtera	Probolinggo	-7.74472	113.45007	7	
+Perum Istana Asba	Probolinggo	-7.74463	113.45406	7	
+Haera	jln abdulrahmanwahid timur kantor jne sidomukti kraksaan pro	-7.74892	113.44865	7	
+SL Park, Kraksaan	Probolinggo	-7.75262	113.44566	7	
+Wisma Pengadengan Sejahtera - wps	Kraksaan	-7.74229	113.45547	7	
+Hotel Saragi	Jl. Pantura No.2, Probolinggo	-7.75008	113.44754	7	
+Kopi Metro	Jalan Raya Sumber 3, Probolinggo Kabupaten	-7.74946	113.44575	7	c
+Perum Griya Palm Rahmani	Jl. Raya Panglima Sudirman, Probolinggo	-7.74645	113.45016	7	
+Toko Sumber Cakrawala	Probolinggo	-7.74709	113.44971	7	
+Nibras House pajarakan	Jln.condong 715 ketompen Pajarakan Probolinggo Jawa timur	-7.74892	113.44865	7	
+PONPES ZAINUL HASAN _ Genggong	aula pusat pondok pesantren zainul hasan genggong, Probolinggo Kota	-7.74892	113.44865	7	
+Lesehan Bagas Jaya	Probolinggo	-7.74491	113.45171	7	f
+Pondok Pesantren Al Khairiyah	Probolinggo	-7.75275	113.44535	6	
+Sdit Permata Kraksaan Probolinggo	Jalan Raya Kebon Agung 2, Probolinggo Kabupaten	-7.74892	113.44865	6	
+Perum Raya Regency	Probolinggo	-7.74983	113.44594	6	
+MI Sirojul Hasan Sentul	Jl. Sekar Sari Dusun Janti Rt 06 RW 02 Desa Sentul Kec. Gadi	-7.74892	113.44865	6	
+PP. Syekh Abdul Qodir Al-Jailani	Probolinggo	-7.74892	113.44865	6	
+Kelurahan KebonAgung	Jalan Panglim Sudirman, Probolinggo	-7.75368	113.44160	6	
+GBIS Anugerah Kraksaan	Jalan KH Abdurrahman Wahid 4, Probolinggo Kota	-7.74869	113.44872	6	m
+Fakultas Tarbiyah	kraksaan, Probolinggo	-7.74892	113.44865	6	
+Istana Asba Residence	Jalan Panglima Sudirman, Probolinggo	-7.74378	113.45315	6	
+Dwarna Kaos	Pandean, Probolinggo	-7.74892	113.44865	6	
+Cuci Salju Arjuna	Ruko Green Garden Kraksaan, Probolinggo Kabupaten	-7.75367	113.44331	5	
+Raudhatul Hasaniyah 1 Genggong	Probolinggo	-7.74892	113.44865	5	
+Warteg Bu Wiwik	Jl. Pantura No.2, Probolinggo	-7.75038	113.44739	5	f
+PAUD Aminah Mukri	Jalan Raya Situbondo KM 125 Kraksaan, Probolinggo	-7.75418	113.44185	5	
+Rapidcomp	Jl. Dr. Saleh, Probolinggo	-7.75934	113.44058	5	
+Probowangi Fishing	Kraksaan, Probolinggo, Indonesia	-7.74892	113.44865	5	
+Pesantren Nurul Anwar	Jalan Jabung Sisir, Probolinggo	-7.74031	113.45786	5	
+Masjid at-Taqwa Dusun Krajan Desa Asembakor Kraksaan	Probolinggo	-7.74704	113.45529	5	m
+Hot Hot Cool Restaurant - HHC Rest	Kraksaan, Probolinggo	-7.75000	113.44748	5	f
+Nine Adventure and Technology	Perum. WPS Blok S-3, Probolinggo	-7.74261	113.44858	4	
+Royal Auto Car Wash	Jl. Pantura No.99, Probolinggo	-7.75470	113.44168	4	
+Holistic Zone Oriental Klinik Akupunktur	Jalan Panglima Sudirman B/9, Probolinggo Kabupaten	-7.74582	113.45028	4	
+Maritza Fashion	Jalan Raya Sumber 3, Probolinggo Kabupaten	-7.75065	113.44568	4	
+Bagian perekonomian dan pembangunan kota probolinggo	Jalan Panglima Sudirman 19, Probolinggo	-7.75326	113.44440	4	
+Koperasi Unit Desa Subur	JL Jambangan, Besuk, Probolinggo	-7.74976	113.44781	3	a
+Kaindi Beautycare	Jalan Raya Kebon Agung 2, Probolinggo Kabupaten	-7.74892	113.44865	3	
+Sahabat Pelajar Digital	Wisma Pengadengan Sejahtera 5 Blok Y-17, Probolinggo	-7.74598	113.45041	3	
+DJONE_Studio	Jalan Panglima Sudirman C/3, Probolinggo	-7.74497	113.45052	3	

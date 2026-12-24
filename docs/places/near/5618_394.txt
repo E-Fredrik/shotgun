@@ -1,0 +1,46 @@
+Alfamart	Jl. Bend. Selorejo, RT.004/RW.002, Malang Kabupaten	-7.88262	112.36455	9	s
+Omah Bakoel Kopi	Desa Plumbang, RT.07/RW.01, Malang Kabupaten	-7.88210	112.36031	9	c
+Indomaret Raya Ngantru	Jalan Raya Ngantru, Malang Kabupaten	-7.89671	112.36438	9	s
+Bengkel Las zhafira Teknik	Jalan Teratai 1, Malang	-7.88160	112.36698	9	
+Warung Lesehan Sumber Rejeki	Jl. Bend. Selorejo, RT.33/RW.05, Malang Kabupaten	-7.88497	112.36871	9	f
+Angkringan Wahid	Jalan Taman Wisata Selorejo, RT.04/RW.02, Malang Kabupaten	-7.88230	112.36416	9	c
+Rizky Laundry 1 & Ellys Olshop	Jalan Raya Mulyorejo 30, Malang	-7.88508	112.37511	9	
+Alfamart	Jl. Raya Desa, Malang Kabupaten	-7.89617	112.36303	9	s
+Hikari Del Cafe	Jl. Raya Banturejo, Malang Kabupaten	-7.88260	112.36356	9	c
+Toko 88	Jl. Raya Banturejo, Malang Kabupaten	-7.88666	112.36195	8	
+Nia salon	Jl. Bend. Selorejo, Malang Kabupaten	-7.88491	112.36833	8	
+Nirva Printing	Bayanan Desa Ngantru Ngantang Malang	-7.89510	112.36359	8	
+Ngantang Alumunium	Jl. Bend. Selorejo, Malang Kabupaten	-7.88521	112.37489	8	
+Toko Hidayah	Jl. Raya Banjarejo No.12, Malang Kabupaten	-7.88934	112.37591	8	
+The Ling Cymbidium Orchid	Jl. Bend. Selorejo, RT.30/RW.03, Malang Kabupaten	-7.88180	112.37984	8	
+Mr.X Laju Banjarejo	Laju Banjarejo Rt.12 Rw.02, Malang Kabupaten	-7.89218	112.37614	8	
+Hijau Cell & Coffee	Jl. Bend. Selorejo No.30, Malang Kabupaten	-7.88317	112.37771	8	c
+Kali Konta (vattendrag i Indonesien)	Malang Kabupaten	-7.88333	112.37251	7	
+chatme_official_ngt	Jalan Raya Ngantru 27, Tulungagung	-7.89652	112.36455	7	f
+Fyga Baby Shop	Jl. Raya Ngantru Depan Indomaret, Malang Kabupaten	-7.89702	112.36527	7	
+Kali Bentah	Malang Kabupaten	-7.89389	112.37251	7	
+Lapangan Desa Ngantru	Malang Kabupaten	-7.89553	112.36437	6	
+Garay Frozen Food	Mlagi, Jl. Bend. Selorejo, RT.030/RW.003, Kabupaten Malang	-7.88441	112.37543	6	f
+Kantor MWC NU Ngantang	Ds Banturejo, Malang Kabupaten	-7.88274	112.36458	6	
+New Monz-Cell	Malang Kabupaten	-7.89730	112.36575	6	
+Pasar Laju	Malang Kabupaten	-7.89004	112.37605	6	f
+TPQ Hidayatul Mubtadiin	RT.28/RW.004, Malang Kabupaten	-7.89612	112.36546	5	
+sADe produksi	Dsn panggung sari rt 17 rw 04 desa Baturetno, Malang Kabupaten	-7.89494	112.36410	5	
+Bengkel LAS D PRO Lajo	Jl Lajo No.2, RT.05/RW.01, Malang Kabupaten	-7.89124	112.37630	5	
+Trio-Net Cafe Internet Ngantang	JL.RAYA BANTUREJO RT.04 RW.02 NGANTANG MALANG, Malang Kabupaten	-7.88098	112.36113	5	c
+Trio-Net Cafe Internet Ngantang	JL.RAYA BANTUREJO RT.04 RW.02 NGANTANG MALANG, Malang Kabupaten	-7.88349	112.36556	5	c
+Kecantikan	Jalan Raya Ngantru Dusun Kenteng RT 1 RW 1 Desa Ngantru Kec 	-7.89769	112.36630	5	
+Masjid al-Hadad	Malang Kabupaten	-7.89525	112.36412	5	m
+TPQ HM 2	Malang Kabupaten	-7.89671	112.36166	5	
+Kali Babeh	Malang Kabupaten	-7.89325	112.37213	5	
+SDN 01 Banturejo	Banu Banturejo, Malang Kabupaten	-7.88714	112.36201	4	
+Villa Layar Selorejo Mitra Reddoorz	Jl. Raya Banturejo No.Raya, Malang Kabupaten	-7.88172	112.36229	4	
+Bakso Alami	Jl. Raya Sidodadi, RT.16/RW.3, Malang Kabupaten	-7.89738	112.36138	4	f
+Pondok Pesantren Kalamullah	Malang Kabupaten	-7.89630	112.36343	4	m
+Java Media	Jalan Raya Selorejo, RT.04/RW.02, Malang Kabupaten	-7.88244	112.36357	4	
+Wiyasa Farm	Jl. Bendungan Selorejo Sromo RT/RW 002/001, Malang Kabupaten	-7.88112	112.36523	4	
+SDN Ngantru 02	Malang Kabupaten	-7.89838	112.36371	4	
+Pos Penampungan Susu	Malang Kabupaten	-7.88645	112.36219	4	
+Dokter gigi Gommay	Jl. Bend. Selorejo, Malang Kabupaten	-7.88257	112.36475	3	h
+AHASS Parokan Motor	Malang Kabupaten	-7.89942	112.36773	3	
+Sultan House Of Manten	Jl. Mawar, RT.23/RW.04, Malang Kabupaten	-7.89460	112.36247	3	

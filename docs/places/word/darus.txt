@@ -1,0 +1,522 @@
+AHASS Darus Motor	Jl. Raya Kraton No.13, Pasuruan	-7.63089	112.88138	9	
+MI Darussalam 1	Jl. Menado No.1, Banyuwangi	-8.17246	114.35823	9	
+SMKS Darussalam Torjun	jl. bumi darussalam kec. torjun, Sampang	-7.15879	113.20559	9	
+SMP Darussalamah Krian	Jl. Kyai Mojo No.10, Sidoarjo	-7.41452	112.58339	9	
+SMK Darussalam	Jl. Sambirono Wetan RT 08 RW 02, Sidoarjo	-7.38328	112.64633	9	
+MA Swasta Darus Sholah	Jl. Moh. Yamin No.25, Jember	-8.19301	113.68620	9	
+TKM NU 23 YPI Darussalam	Jalan Diponegoro 4, Surabaya	-7.22794	112.56895	9	
+Masjid Darussalam Sekapuk	Jalan Raya Sekapuk, Gresik	-6.95514	112.50408	9	m
+Pondok Pesantren Modern Darussalam Lawang	Jl. Anjasmoro, Malang Kabupaten	-7.82282	112.68916	9	
+SMA Plus Darussalam Lawang	Jl. Anjasmoro IIIC No.7, Malang Kabupaten	-7.82171	112.69035	9	
+Pondok Pesantren Darussalam Tegalrejo Dalwo Prambontergayang	Jln. Dusun Dalwo 001/014 Ds. Prambontergayang Kec. Soko Kab.	-7.07967	111.92361	9	
+Raudlatul Athfal Madrasah Ibtidaiyah Darussalam	Lembaga Pendidikan Ma'arif, Jl. Pertamanan No.7, Malang Kabupaten	-7.90770	112.61954	9	
+Madjid Jami Darussalam	Jalan Raya, Malang Kabupaten	-8.15806	112.59692	9	m
+Masjid Darussalam	jalan sekar jagad kelurahan cokromenggalan, Ponorogo	-7.85833	111.47417	9	
+Potoan Daja Pondok Pesantren Puncak Darussalam	Ponpes Puncak Darussalam, Pamekasan	-7.07518	113.47264	9	
+SMAN Darussholah	Jl. Aruji Karta Winata Krajan No.39, Banyuwangi	-8.31533	114.23187	9	
+Masjid Agung Darussalam Bojonegoro	Jl. Hasyim Asyari, Bojonegoro	-7.14949	111.87910	9	m
+Darus Syakiriin Mosque	Jl. Bugis, Malang Kabupaten	-7.95245	112.68156	9	m
+Great Mosque Darussalam Kedamean	Jl. Raya Kedamean, Gresik	-7.32446	112.56599	9	m
+SMP Darussalam Kepanjen	Jl. Diponegoro No.93, Malang Kabupaten	-8.09499	112.58518	9	
+Masjid darussalam bunut wetan	Bunut wetan, Malang	-7.94938	112.69424	9	m
+Panti Asuhan Darussaadah Al-Hayat	Gg. Perintis No.15/423, RT.:02/RW.:04, Sidoarjo	-7.39357	112.71191	9	
+MTs Darussalam Al Fathony	Tambak KM 1. Taman Sacca, Jl. Raya Kendit, Situbondo	-7.75172	113.92416	9	
+Rumah Sakit Islam Darus Syifa	No Jl. Raya Benowo No.5, Surabaya	-7.23552	112.61262	9	h
+Mahad Tahfizhul Quran Darussajidin	RT.02/RW.08, Karanganyar	-7.57488	110.98396	9	
+Masjid Darussalam	Jalan Raya Sidorejo No.93 Krian, Sidoarjo	-7.38611	112.60947	9	m
+SMP Plus Darus Sholah	Jl. Moh. Yamin No.117 A, Jember	-8.19387	113.68593	9	
+Pondok Pesantren Darussaadah Lirboyo	Jl. KH. Abd Karim No.8, Kediri Kota	-7.81926	111.99805	9	
+MTS/MA Darus Shibyan	Jember	-8.27280	113.49785	9	
+Pondok Darussalam Gunung Anyar	Jalan Gunung Anyar Lor 48, Surabaya	-7.33372	112.78085	9	
+Masjid Darussalam Griya Krian	Perum Griya Krian Residence, Sidoarjo	-7.42884	112.58093	9	
+Ppai Darussalam	Jalan Raya Babatan, Malang	-8.03771	112.63526	9	
+Masjid Jami Darussalam	Jl. Panglima Sudirman, Trenggalek	-8.21643	111.45277	9	m
+Masjid darussalam	Jl.masjid darussalam Banyoning dajah geger bangkalan madura	-6.96637	112.94936	9	
+Pondok Darusalam Mekar Agung	Ds Pucang Anom, Madiun	-7.74605	111.49471	9	
+Ponpes Darussalam Dongko	Jalan Raya Dongko 1, Trenggalek	-8.18946	111.57185	9	
+Ypp Darussalam Al-Faisholiyah	JL. RAYA, Sampang	-6.94296	113.27998	9	
+Islamic Center Darussalam	Jl. Diponegoro No.37, Madiun Kabupaten	-7.54215	111.66158	9	m
+SMK Plus Darussalam Bangsalsari	Jl Proyek UPCA Tisnogambar Bangsalsari, Jember	-8.20140	113.56074	9	
+Masjid Darussalam	Jl. Sanan Gg. III, Malang Kota	-7.96107	112.64375	9	m
+Masjid Darussalam	Jl. Kidemang Singomenggolo, Sidoarjo	-7.42735	112.73481	9	m
+Masjid Darussalam	Jl. Diponegoro, Banyuwangi	-8.39026	114.19125	9	m
+Masjid Darussalam Dsn Pencolds Sambongrejo	dsn pencol ds sambongrejo, Semanding	-6.97723	112.06344	9	
+Universitas Darussalam Gontor Putri	Unnamed Road, Ngawi	-7.37099	111.17477	9	
+Yasyfin Darussalam	Ds. Gontor, Kec. Mlarak, Kab. Ponorogo, Jawa Timur	-7.92019	111.50272	9	h
+Pondok Pesantren Al-Hikmah Darussalam	JL. KH. Abdurrahman Tepa'nah Barat Desa Durjan Kec. Kokop, Bangkalan	-7.03428	113.12363	9	
+SMP Negeri 1 Jambesari Darus Sholah	Jl. Raya Tamanan, Bondowoso	-7.97958	113.82770	9	
+SMAN Darussholah Singojuruh arsip	Jalan Raya Gendoh 36, Banyuwangi	-8.29062	114.24934	9	
+Masjid Darussalam	Jalan Nusantara, Belakang KPU, Blora	-6.97142	111.40998	9	m
+Masjid darussalam kedungpalung	Jalan Padang Asri 15, Mojokerto	-7.58893	112.44001	9	
+Masjid Darussalam Muhammadiyah	Jl. Raden Wijaya No.19, Lamongan	-7.09432	112.32234	9	m
+SMA Mancengan Darussalam	Jl. Masjid Roudlotul Jannah, Bangkalan	-7.19345	112.95706	9	
+SMP IT Darussalam Tanon	Jl. Tanon - Mondokan - Sukodono Buduran, Sragen	-7.37466	110.91844	9	
+Masjid jami' darussalam Pepelegi	Jl. Jatisari Besar No.1, Sidoarjo	-7.36331	112.71675	9	m
+Masjid Darussalam Sumber Bungur Duko Rubaru	Sumber Bungur Duko Rubaru Sumenep	-6.95368	113.73051	9	m
+MTsS Darussalam	Ngentrong, Campurdarat, Tulungagung	-8.20838	111.82888	9	
+Ponpes Darussalam Blokagung	Banyuwangi	-8.44937	114.09872	9	
+SMP YPI Darussalam 2 CERME	Jl. Raya Morowudi, Gresik	-7.25312	112.55218	9	
+Masjid Darussalam Pamaroh	Dsn. Pancoran - Ds. Pamaroh - Kec. Kadur, Pamekasan	-7.10296	113.51799	9	m
+Pondok Pesantren Darussalam Keputih Surabaya	Jalan Arif Rahman Hakim 09, Surabaya	-7.29018	112.79663	9	
+Masjid Darussalam Jetak Paciran	Jl. Terangmojo Gg.2 Rt.2 Rw.2 Dsn.Jetak, Lamongan	-6.87224	112.34915	9	m
+Darush Sholihin Nganjuk	Jalan Basuki Rahmat 202, Nganjuk	-7.62630	112.02744	9	
+Masjid Darussalam	JL. KH AFIFIE PO BOX 10 KAJARHARJO KALIBARU KAB. BANYUWAGI, Banyuwangi	-8.29872	114.01265	9	m
+Universitas Darussalam - UNIDA Gontor	Siman, Ponorogo	-7.90225	111.49205	9	
+Masjid Jami' Darussalam	Jl. Raya Cerme Kidul No.151, Gresik	-7.22985	112.56638	9	m
+MTs Darussalam Ngoro	Jl. Semeru No.02, Jombang	-7.69180	112.26824	9	
+Pon-Pes Darussalam Muda Grobogan	Jln.Kapten Rusdiyat Dsn.Tuwung Ds.Suru Kec.Geyer Kab.Groboga	-7.22090	110.90456	9	
+Ponpes. Darussalam Cagakwali		-7.51566	112.49709	9	
+Masjid Darussalam	Jl. Raya Pagesangan No.12-A, RT.005/RW.03, Surabaya	-7.33622	112.70581	9	m
+SD YPI Darussalam Cerme	Gg. Ps. No.Gg, Gresik	-7.22755	112.56688	9	
+Masjid Darussalam	Jl. Gading No.22, Malang Kota	-7.97254	112.61562	9	m
+Al Falah Darussalam Tropodo	Jalan Anggrek 1, Sidoarjo	-7.35519	112.76206	9	
+Masjid Darussalam Parang Agung	Parang Agung, Kediri Kabupaten	-7.85677	112.26630	9	m
+Masjid Besar Darussalam	Jl. Hasan Ahmad, Blitar	-8.14311	112.33626	9	m
+MI Darussalam Jogosatru	Jalan Raya Klagen 123, Sidoarjo	-7.41908	112.66396	9	
+Pondok Pesantren Darus Sholihin Situbondo-Jawa Timur	Jl.PP Sudirman Depan Kantor Pemda Situbondo	-7.70950	113.98975	9	
+SMP Puncak DARUS SALAM	Potoan Daya, Palengaan, Pamekasan	-7.05643	113.40968	9	
+Masjid Darussalam	Jl. Tamban Duwet, Tulungagung	-8.17121	111.83286	9	m
+MTs. Darussalam Sruni	Jl. K. Khusnan No.04, Jember	-8.30029	113.63416	9	
+Masjid Jami' Darussalam	Jl. Tosaren I, Kediri Kota	-7.83159	112.02957	9	m
+SMK Darus Sholawat	Jl. Kresna Dsn Klubuk Ds Kedungrejo Kec Pilangkenceng Kab Ma	-7.52616	111.64456	9	
+Klinik Pratama Darus Salam Medika	Jl. Danyang - Kuwu No.KM 1, Grobogan	-7.11312	110.92476	9	
+Masjid Darussalam Berbek	Jl. Berbek III Gg. Masjid No.12, RT.3/RW.4, Sidoarjo	-7.34456	112.76431	9	m
+MTS Darussalam Kademangan	Jl. Banteng Blorok No.5, Blitar	-8.14660	112.14555	9	
+PP Darussalam	Jl. Raya Dalwo, Tuban	-7.07985	111.92377	9	
+Darussalam 2 OMBEN	Jalan Masjid Nurul Iman 8, Sampang	-7.11846	113.32901	9	
+Pondok Pesantren Darussalam Blokagung	Jl. PP. Darussalam Blokagung Karangdoro Tegalsari Banyuwangi	-8.45056	114.10195	9	
+Masjid Darusy Syifa	Jl. Nanas, Jember	-8.15219	113.71502	9	m
+Wisma Darussalam Gontor	Pondok Modern Darussalam Gontor, Ponorogo	-7.92353	111.49905	9	
+Masjid Darush Sholihin	Jl. Suropati, Batu	-7.87315	112.51223	9	m
+SMA Darussalam	Jalan KH Ahmad Dahlan 1, Lamongan	-6.95893	112.35461	9	
+Kavling Darus Sakinah	watu pokak, blimbing - Paciran, Lamongan	-6.88423	112.29702	9	
+Masjid Darus Sholihin	Jalan Janti Bar. 58, Malang	-8.00141	112.62172	9	m
+Masjid Darussalam	Jl. Basuki Rachmad, Tuban	-6.90049	112.06456	9	m
+TK Islam Terpadu Darussalam	Sidorejo Pagelaran Gondanglegi Malang Jawa Timur	-8.22671	112.63631	9	
+Masjid Darussalam	Padangan Pagu, Pagu, Kediri Kabupaten	-7.76564	112.08366	9	m
+Masjid Darussalam Babatan Jati	Jl. Babatan Raya, Sidoarjo	-7.44195	112.69276	9	m
+MI Darussalam Brenggolo	Jl. Kauman No.74, Kediri Kabupaten	-7.85101	112.13204	9	
+Pondok Pesantren Darussalam	Tegalsari, Wringinpitu, Mojowarno, Jombang	-7.58823	112.32346	9	
+Masjid Darusy Syifa	Jl. Dr. Sutomo No.18, Ponorogo	-7.86893	111.47150	9	m
+Masjid Darussalam	Kompleks I, Jl. Ayodya Raya, Grobogan	-7.07641	110.88510	9	m
+Pesantren Darussholihin Campurdarat	Jalan Kanigoro 4, Tulungagung	-8.15623	111.87570	9	
+Masjid Jami Darussalam	Jl. Letkol Slamet Wardoyo No.18, Lumajang	-8.13770	113.20935	9	m
+MTs Darussalam Krempyang	Jalan KH. Whid Hasyim Krempyang Tanjunganom Nganjuk Jawa Tim	-7.63518	112.02219	9	
+Pondok Pesantren Darussalam	Trenggalek	-8.07454	111.69596	9	
+masjid darussalam kalirejo	Unnamed Road, Pasuruan	-7.69845	112.74436	9	m
+PP. Darussalam Banyoneng Dajah	Jalan Masjid Darussalam Darussalam Dsn. Tlagah Ds. Banyoneng, Bangkalan	-6.96732	112.95006	9	
+Yayasan-Masjid Darussalam Sumberkima	Sumberkima, RT. 02 / RW. 03, Gerokgak, Sumberkima, Kec. Gero	-8.14041	114.60168	9	m
+Masjid Darus Salam	Jalan Raya Tawangargo, Ngudi, Tawangargo, Malang	-7.98253	112.60262	9	m
+Masjid Besar Darussalam	Jl. Raya Tlogo, Blitar	-8.12989	112.21788	9	m
+SMP Islam Darussa’adah Poncokusumo	Jl. Raya Gubugklakah, Malang Kabupaten	-8.01499	112.84895	9	
+Masjid Jami’ Darussalam	Jalan Bali 227, Blitar	-8.11006	112.16895	9	m
+Ponpes Darussalam Al Akhyar	Jl. Tengah No.RT RW 01, Kudus	-6.75337	110.86638	8	
+Masjid Darussalam	Jl.Mawar, RT.02/RW.03, Lamongan	-7.11922	112.23655	8	m
+Darus Sholihin	Jl. Selat Bengkalis, Malang Kota	-7.98361	112.65768	8	m
+Pesantren Darussholihin Campurdarat	Jalan Kanigoro 4, Tulungagung	-8.15904	111.87173	8	
+Madrasah Ibtidaiyah Swasta Darussalam	Jl. Sanan Bawah No.64, Malang Kota	-7.96183	112.64559	8	
+Mi Darussalam Bagorwetan	Jln.bagor wetan,Sukomoro,nganjuk	-7.59080	111.93127	8	
+Ponpes Darus Salam Timur Rompeng	NASIONAL21, Bangkalan	-7.12211	112.98647	8	
+smp plus darussalam	Jl. Melati No.141, Kediri	-7.86243	112.06576	8	
+Darussalam University Hotel	Ponorogo	-7.90341	111.49055	8	
+MTs Darussaadah Gubugklakah	Jl. Raya Gubugklakah, Malang Kabupaten	-8.02393	112.83330	8	
+Yayasan Pendidikan Islam Darussholihin	Jl. Masjid Al Falah No. 60 Kauman, Surabaya	-7.23515	112.61145	8	
+MA Darussalam Deru	Jl.Raya Puk No.231 Deru, Sumberejo, Bojonegoro	-7.20361	112.00117	8	
+Masjid Darussalam Garum Blitar	Blitar	-8.07322	112.21188	8	m
+TK MI Darussalam	Gg. Perintis Utama III Jl. Dukuh Bulak Banteng Blok A No.24,, Surabaya	-7.21685	112.76827	8	
+SD Ypi Darussalam	Jalan Perwira, Gresik	-7.21319	112.56183	8	
+SMK Islam Darussalam	Pondok Pesantren Darussalam, Sumenep	-7.04447	113.73370	8	
+MI Darussalam	Jalan Semarang, Sidoarjo	-7.38312	112.64627	8	
+SMA Unggulan BPPT Darussholah	Jalan Kacapiring 23, Jember	-8.16675	113.68786	8	
+Masjid Jami' Darussalam	Jl. Tambak Madu II No.59, Surabaya	-7.24665	112.75542	8	m
+RA Darussalam Global	Taman Candiloka F3 No, Sidoarjo	-7.49716	112.71825	8	
+MTs Darussalam Getung	Dusun Getung, DesaTawangrejo, Kec. Turi, Lamongan	-7.07397	112.39135	8	
+Pondok Modern Darussalam Gontor Putri	Dsn, Mangunsari, Kediri Kabupaten	-7.75073	112.25849	8	
+Masjid Darus Salam	Jalan Wonojoyo, Gurah, Sumbercangkring, Kediri Kabupaten	-7.81297	112.11349	8	m
+Pondok pesantren Darussalam 2	Jl. Kolam Lama No.31, Pasuruan	-7.56675	112.66417	8	
+Masjid Darussalam	Ruko Center Poin, Jl. Raya Lebo, Sidoarjo	-7.44580	112.67556	8	m
+Ahsana Darus Sakinah Tuban Tahap I	Gg. Asem 1, Tuban	-6.89962	112.03465	8	
+Kampus Institut Agama Islam Darussalam Banyuwangi	Blokagung, Tegalsari, Banyuwangi	-8.45056	114.10195	8	
+Toko Buku Darussagaf	Jl. Panggung No.136, RT.005/RW.10, Surabaya	-7.23314	112.74054	8	
+MTs Darussalam Pengambengan	dusun kelapa balian No.desa, Pengambengan	-8.38306	114.57726	8	
+Masjid An-Nur Darussalam Teguhjajar	Jl. Sambirejo - Sambi No.71, Sragen	-7.43114	111.03434	8	m
+Pptq Darus Salam Mojogedang	Karanganyar	-7.57290	111.01467	8	
+Masjid Darussalam Sumberarum Tegalasri	Sumberarum Tegalasri Kec. Wlingi, Semen	-8.02184	112.35884	8	m
+Darussholeh Nglaren	Jl. Yani Gg.Nglaren Ds. Rengel, Tuban	-7.07777	111.98070	8	
+Darussalam Sumbersari المعهد الاسلامى دار السلام سومبر سارى القادرى	Sumbersari Kepung Kediri	-7.76834	112.23952	8	
+Musholla Darussalam	Jalan Bratang I F 1, Surabaya	-7.27105	111.95794	8	m
+KB/RA Darussalam Kids	KRATON RT:14 RW:03, Sidoarjo	-7.40908	112.56810	8	
+MTs. Darussalam	Jl. Mawar No.47, Jember	-8.16376	113.70253	8	
+Pesantren Tahfidz Darussalam Babadan	jl. pesarean\n, Ponorogo	-7.81849	111.46967	8	
+Pondok Pesantren Darussalam Wali Songo	Sumberejo, RT.020/RW.008, Ngawi	-7.42784	111.60596	8	
+MI Darussalam Pakunden	Jl. Kaliporong No.163, Blitar	-8.09802	112.15278	8	
+Masjid Darussalam	Jalan Raya Kedungpeluk, Sidoarjo	-7.48039	112.73538	8	m
+MTs Darussalam Kras	Jalan Raya, Blitar Kabupaten	-7.94723	111.96304	8	
+Pondok Pesantren Darus Saadah	Jalan Renes Wirowongso 27-28, Jember	-8.12481	113.66489	8	
+Masjid Darussalam	Pancot, Kalisoro, Karanganyar	-7.67004	111.08477	8	m
+Smp Plus Darussalam Lawang Malang	Jl.anjasmoro Lawang Malang	-7.83726	112.69962	8	
+Pondok Pesantren Darussalam Blokagung	Jl. PP. Darussalam Blokagung Karangdoro Tegalsari Banyuwangi	-8.44368	114.10133	8	
+Masjid Darussalam Mojomulyo	Jl. pasar manyuk Mojomulyo Puger, Jember	-8.36074	113.45622	8	
+SD Darussalam	Jalan Pesapen Barat V 10, Surabaya	-7.23154	112.73325	8	
+TPQ-Madin Darussalamah	Jalan Argomulyo 2 No.2, RW.17, Malang Kabupaten	-8.05002	112.70838	8	
+MD Darussalam Batukessel	Ds. Bandang Laok, Bangkalan	-6.94065	113.06158	8	
+Masjid Darusyafaah	Ds. Kliling Rt:003/003 Kel. Kunden Kec. Wirosari, Purwodadi,, Grobogan	-7.08269	111.08221	8	m
+Madrasah Ibtidaiyah Darussalam	Jalan Krempyang,Tanjunganom, WARUJAYENG, Indonesia, Nganjuk	-7.62134	112.02089	8	
+Masjid Darus Su'ada Az Zahro	Unnamed Road, Magetan	-7.59195	111.31442	8	m
+Madrasah Ibtidaiyah Darussalam 01	Jalan Flamboyan 26, Jember	-8.29482	113.48653	8	
+Masjid Darussalaam Markas Trangkil	Magetan	-7.58873	111.39449	8	m
+Masjid Darussalam	Jl. Masjid Darussalam Jukoan, RT.15/RW.3, Probolinggo	-7.81744	113.49075	8	m
+Masjid Darus Salam	Jalan Sawunggaling 7, Sidoarjo	-7.47874	112.65017	8	m
+Masjid Darussalam Kaligentong	Desa Kaligentong Rt02/Rw01, Tulungagung	-8.22882	111.97849	8	
+Yayasan Darussalam Harapan Ummat - YDHU	Saringembat, Kec. Singgahan, Tuban	-7.02742	111.78532	8	
+MA Darussalam	Jl. Kapten Pierre Tendean No.10, Jombang	-7.55463	112.22086	8	
+Pondok Pesantren Putri Darussaadah	Jl. Al Hidayah, Ponorogo	-7.96190	111.45982	8	
+Pondok Pesantren Darussalam	Desa SumberGayam, Trenggalek	-8.10670	111.82394	8	
+Kampus Institut Agama Islam Darussalam Banyuwangi	Blokagung, Tegalsari, Banyuwangi	-8.44368	114.10133	8	
+Pondok Pesantren Darussalam	Buduran, Kalikobok, Tanon, Sragen	-7.38392	110.91297	8	
+Yayasan Pondok Pesantren Darussalam Tegalrejo	yayasan pondok pesantren darussalam tegalrejo, Pasuruan	-7.70244	112.83442	8	
+KB YPI Darussalam Cerme	Jalan Diponegoro 11, Gresik	-7.25646	112.51749	8	
+Pondok Darusalam Mekar Agung	Ds Pucang Anom, Madiun	-7.75271	111.51236	8	
+Darussalam Computer Center	Jalan Gontor, Ponorogo	-7.99327	111.51110	8	
+Rumah Tahfidz Darussalam	Jalan KH Agus Salim 165, Banyuwangi	-8.00946	114.42171	8	
+Masjid Darussalam-Bantur	Malang Kabupaten	-8.31350	112.58105	8	m
+Masjid Jami' Darussalam Dsn. Kandangan Ds. Kepuh Kembeng Peterongan Jo	kandangan kepuh kembeng, Jombang	-7.54465	112.25426	8	m
+SMP Darush Sholihin	Jalan Suropati VIII 116, Batu	-7.87329	112.51231	8	
+Roti Dan Kue Bu DARUS	Jl. Tirtomoyo Kahyangan Rt 4 rw 1, Wonogiri	-7.95756	111.06902	8	f
+PON PES DARUSSALAM, Jajar	Pondok Pesantren Darussalam RT 002 RW 001 Dusun Jajar Desa S, Trenggalek	-8.10858	111.81860	8	
+SMP YPI Darussalam 1 Cerme	Jl. Raya Cerme Lor No.3, Gresik	-7.22838	112.56781	8	
+Pondok Pesantren Darussalam Panunggalan	Ponpes Darussalam Jeding Panunggalan, Grobogan	-7.12850	111.06628	8	
+Darussalam Gontor Stadium	Gontor 1, Ponorogo	-7.92074	111.49994	8	
+Pondok Pesantren Putri Darussalam	Jalan Kapt P Tendean XII/10, Jombang	-7.55497	112.22057	8	
+PPTQ Darussalam Sulaimaniyah Putri	Jl. Anjasmoro, RT.02/RW.05, Malang Kabupaten	-7.82167	112.69259	8	
+Pondok Pesantren Darussalam Klaseman	klaseman gending probolinggo	-7.75000	113.21700	8	
+Masjid Darussalam	JL. Soekarno - Hatta, Taman, Madiun	-7.64891	111.51942	8	m
+Darussa'adah Al-Islami	Desa Gubugklakah Kecamatan Poncokusumo Kabupaten Malang, Malang Kabupaten	-7.97778	112.62801	8	
+Madrasah Ibtidaiyah Darussalam	Jl. Urip Sumoharja No.22, Sumenep	-7.01556	113.87156	8	
+Darussalam Dungmas Bojonegoro	Jalan KH Mansyur 114, Bojonegoro	-7.23193	112.03209	8	
+Masjid Darussalam	Jalan Soekarno Hatta, Lumajang	-8.08691	113.23740	8	m
+PonPes Tahfidh Darus Salam	Jalan Tanjungrejo 1, Kudus	-6.78522	110.91174	8	
+PPI Darussalam Jember	Jember	-8.16390	113.70251	8	
+Masjid Darussalam	Dusun Kaliboyo, Banyuwangi	-8.46296	114.24408	8	m
+SD Islam Darussalam	Jalan Panglima Sudirman VII 8, Tulungagung	-8.06283	111.90703	8	
+Yayasan Darussunnah Al Khoirot	Sampang	-6.95934	113.23085	8	
+Perumahan Pondok Darussalam	JL. Kini Balu, Bilaporah Socah, Bangkalan	-7.05087	112.73316	8	
+Yayasan Pondok Pesantren Darussalam Tegalrejo	yayasan pondok pesantren darussalam tegalrejo, Pasuruan	-7.69597	112.87454	8	
+SMA Mancengan Darussalam	Mancengan Langpanggang Modung Bangkalan	-7.19477	112.96391	8	
+Sidomukti Darussalam	ds ternyang rt 22/rw06 kec. sumberpucung kab. malang jawa ti	-7.98589	112.67139	8	
+Masjid Darussalam Gayungsari	Jl. Gayungsari Tim. No.33, Surabaya	-7.33864	112.72349	8	m
+MI Darussalamah Bejirejo	Jl. Wahid Hasim No.124, RT.23/RW.11, Malang Kabupaten	-7.78835	112.31428	8	
+Ponpes Darussalam	Dusun Kedungklanting, Desa Kedungmegarih, Kec. Kembangbahu, Lamongan	-7.17420	112.32642	8	
+Pp.darussalam Bandil Gedangan Campurdarat Tulungagung	Tulungagung	-8.20392	111.82315	8	
+Masjid Jami' Pondok Modern Darussalam Gontor	Gontor Putra, Ponorogo Sub-District	-7.92816	111.49805	8	m
+Perumahan Darus Sakinah Residence Mojokerto	Sooko, Mojokerto	-7.49069	112.42879	8	
+Masjid Jami' Darussalam Sukobubuk	Margorejo	-6.74787	110.94877	7	m
+Pondok Modern Darussalam Gontor Putri	Jl. Raya Solo - Ngawi	-7.37293	111.17509	7	
+Ponpes Darus Saadah	Bareng Polo, RT.01 RW02, Kudus	-6.79930	110.90773	7	
+Pondok Modern Darussalam Gontor	Putra I, Ponorogo	-7.92875	111.49897	7	
+Darussalam Regency	srowo sidayu, Gresik	-6.99406	112.56400	7	
+Masjid Darussalam - Tegalgondo (دار السلام)	Jalan, Malang Kabupaten	-7.91652	112.59339	7	m
+Gedung Satelit Pondok Modern Darussalam Gontor	Unnamed Road, Gontor, RW.1, Ponorogo	-7.93052	111.49973	7	
+Masjid Darussalam Genting Mer	Malang	-7.94178	112.58177	7	
+Masjid Darussalam	Jl. Raya Slamet, Malang Kabupaten	-7.99950	112.72886	7	m
+Pondok Pesantren Darussalam Syafa'at Kunduran Blora	Jalan Bakah, Kunduran	-7.07533	111.23802	7	
+Masjid Darussalam Pnp	Jalan Derkuku Selatan, Malang	-7.99084	112.61498	7	m
+Masjid Darussalam Genting Mer	Malang	-7.97619	112.62930	7	
+MTs NU Darussalam	Grobogan	-7.08340	111.06577	7	
+Masjid Darussalam Gamol,Langenharjo, Plemahan Kediri	Kediri	-7.75235	112.16425	7	m
+TPQ Darus Syafi'i	Jalan Menyanggong 43, Sidoarjo	-7.35918	112.68859	7	
+Smk Nu Darussalam Srono	jl.sohan 50, Banyuwangi	-8.30643	114.29452	7	
+SMK Darussalam	Jl. PP Darussalam Blokagung, Banyuwangi	-8.44944	114.09907	7	
+Masjid Al Firman Darussalam	Pati	-6.72419	111.22785	7	m
+Masjid Darussalam PTPN	Jember	-8.20513	113.58307	7	m
+Tpq Darussalam	Blokagung Karangdoro Tegalsari, Banyuwangi	-8.45635	114.14945	7	
+Masjid Darussalam	blimbing lamongan	-6.87535	112.29765	7	m
+Masjid Darussalam Jogan Tambahmulyo	Dk. Jogan Ds. Tambahmulyo Kec. Gabus, Pati	-6.82063	111.05274	7	
+Masjid Darussalam	Desa rt.07 porong, Sidoarjo	-7.53220	112.67765	7	m
+Pondok Pesantren Darusshollah	Jalan Krajan Gumirih, Singojuruh, Banyuwangi	-8.31560	114.23164	7	
+SMK Plus Darus Salam Kediri	Jalan Melati 157, Kediri	-7.76650	112.18826	7	
+MTs Darussalam Krempyang	Jalan KH Whid Hasyim Krempyang Tanjunganom Nganjuk Jawa Timu	-7.62920	112.03037	7	
+Yayasan Darussalam Almusthofa	Dsn. Tegalsari Ds. Kayen Kec. Bandarkedungmulyo Kab. Jombang, Kecamatan Bandarkedungmulyo	-7.58943	112.13795	7	
+Masjid Darussalam	Sukorejo, Kecamatan Ngronggot	-7.66276	112.05409	7	m
+Mis Darussalam Ydhu	Desa Saringembat, Kecamatan Singgahan	-7.02859	111.78387	7	
+Masjid darussalam	Jl. Sanan 3, Malang	-7.96631	112.63908	7	m
+Griya Bekam Darussalam	Dusun Rukem RT 14 RW 05 Desa Bayem, Kecamatan Kasembon	-7.79979	112.31338	7	
+Pesantren Almada - Al Makkiyyah Darussalam	Tegalsari, RT.7/RW.3, Wringinpitu Mojowarno Jombang	-7.58855	112.32313	7	
+SD Plus Darussalam	Jalan Barat Jalan PG. Soedhono 9, Ngawi	-7.49590	111.41755	7	
+Masjid Darush Sholihin	Jln. Suropati no.139, Batu	-7.88407	112.53976	7	m
+MI Darussalam	Jalan Raya Kedunggalar Dang Darussalam Kec. Kedunggalar Kab.	-7.41627	111.31197	7	
+Ponpes. Darussalam Cagak Wali	ngastemi, Kabupaten Mojokerto	-7.51744	112.49705	7	
+Langgar Darussalam Dungus	Raya Dungus no.411 sukodono sidoarjo, Kecamatan Sukodono	-7.39399	112.67384	7	m
+Panti Asuhan Yatim Piatu "DARUSSALAM"	Tegal Mulyorejo Baru 70-71, Surabaya	-7.27553	112.79192	7	
+Pos PAUD Terpadu Iqro Darussalam	Jalan Gunung Anyar Lor 46, Surabaya	-7.33342	112.78085	7	
+MIS Darussalam	Jalan Katimoho 10, Gresik	-7.30762	112.55209	7	
+smk ypi darussalam 2 cerme	Jl. Pasar Cerme Lor No.12 Cerme Gresik	-7.22795	112.56691	7	
+SMA YPI Darussalam Cerme	Cerme, Gresik	-7.22610	112.56026	7	
+Darus Sholihin Pondok Pesantren	Jalan Makam Roudhotul Jannah, Jember	-8.37270	113.47310	7	
+Smk Darussalam Jajar	Jalan Raya Sumbergayam, Trenggalek	-8.10645	111.81868	7	
+Mesjid Darusalam	Jl derkuku, Malang	-7.98974	112.61550	7	m
+Ponpes Darussalam Rejoagung Kh Ahmad Masyhuri	rejoagung srono banyuwangi jatim, Kecamatan Srono	-8.38098	114.30650	7	
+SMK NU DARUSSALAM Srono Banyuwangi	Jalan Sohan No.50 Desa Rejoagung, Kec. Srono, Kab. Banyuwang	-8.37935	114.30513	7	
+Darus Syukria	rt 12 RW 02 Kopen Gonggang Poncol, Kecamatan Poncol	-7.72586	111.23045	7	m
+Miqi.Darussalam.Pamekasan	Jalan KH Hasan Sinhaji 81, Pamekasan	-7.16561	113.47511	7	
+Darussalam Institute of Islamic Studies	Siman, Ponorogo	-7.90256	111.49148	7	
+Madrasah Ibtidaiyah Swasta Darussalam	Jalan Tambak Madu II 55, Surabaya	-7.24666	112.75544	7	
+Pp Darussalam, Tosaren Kota Kediri	Kelurahan Tosaren, Kec. Pesantren Kota Kediri, Kecamatan Pesantren	-7.83131	112.03001	7	
+Yayasan Darussalam Simokerto	Jalan Tambak Madu II 55, Surabaya	-7.24662	112.75550	7	m
+Masjid Darussalam	Jalan Trenggalek-Tulungagung	-8.09324	111.72797	7	m
+Darussakinah Regency	Gresik	-7.15178	112.61640	7	
+Darussa'adah regency GKB	Gresik	-7.15352	112.61623	7	
+Masjid Jami' Darussalam - Saringembat	Jl.RA. Kartini, Saringembat, Tuban	-7.02742	111.78532	7	m
+Masjid Darussalam Jatikerto	Raya Jatikerto, Malang	-8.12825	112.55215	7	m
+Pondok Pesantren Darussalam	Desa SumberGayam, Trenggalek	-8.10259	111.81782	7	
+Mushola Darusalasalam	Jalan Penanggungan 7, Kediri Kota	-7.76944	112.20195	7	m
+Yayasan Muslimat Darussalam Kb Dan Ra	Jl.kandangan Rejosari Rejoagung Ngoro Jombang	-7.71456	112.27622	7	
+Masjid Darussalam	Jl. Raya Ngaresrejo, Sidoarjo	-7.39185	112.61668	7	m
+Masjid Darussalam PT Semen Indonesia	Jl. Veteran No.100, Gresik	-7.17629	112.65037	7	m
+Pondok Pesantren Darusshollah	Jalan Krajan Gumirih, Singojuruh	-8.29773	114.19244	7	
+Panti Asuhan Darussalam	Jl. Rogonoto No.48, Malang Kabupaten	-7.89361	112.67104	7	
+Masjid Darussalam Wonoda	Blitar	-8.04044	111.98829	7	
+Darussalam Sudimoroharjo	Ds Sudimoroharjo,Wilangan, Nganjuk	-7.65213	111.78452	7	
+Masjid Darussalam	Jl. Nikel No.8B, Malang Kota	-7.95490	112.64769	7	m
+Masjid Darusalam	Mojomulyo, Jember	-8.34979	113.43839	7	m
+Masjid Besar Darussalam Kedunggalar	Jl. Raya Kedunggalar, Ngawi	-7.41619	111.31210	7	m
+Masjid Darussalam	Unnamed Road, Kediri Kabupaten	-7.71342	112.19842	7	m
+Masjid Darussalam	Jl. Gubeng Kertajaya VIIA No.11, Surabaya	-7.27554	112.75506	7	m
+Masjid Darussalam Luntas	Lamongan	-7.06124	112.43336	7	m
+Masjid Darussalam	Jl. Ngaglik IVB No.195, Malang Kota	-7.98677	112.62149	7	m
+Pondok Pesantren al-Qur'an Darussalam	Malang Kabupaten	-8.01783	112.73740	7	m
+TK Darussalam, kraksaan	Probolinggo	-7.75673	113.42491	7	m
+SMP Darussalam Durenan	Trenggalek	-8.11881	111.81229	7	
+Darussunnah Icc	Sambungmacan	-7.36189	111.13110	7	
+Masjid Darussalam Puri Lestari	Sidoarjo	-7.45569	112.68263	7	m
+Masjid Jami' Darussalam Pogar	Masjid Jami' Darussalam, Jl. Ki Hajar Dewantoro No.5, RT./ R, Kediri Kabupaten	-7.73959	112.18992	7	m
+Masjid Darussalam	Pati	-6.94502	110.91749	7	m
+RA Darussalam Jogosatru	Jalan Raya, Sidoarjo	-7.39802	112.63147	7	
+Masjid Jami' Darussalam	Dk, Kudus	-6.73149	110.86492	7	m
+Markaz Darussunnah Al Islamy - Sragen	Sragen	-7.42038	111.01222	7	
+Masjid Darussalam Gemekan	Jl Ry Gemekan Sooko Mojokerto, Mojokerto Kabupaten	-7.53149	112.40911	7	m
+Masjid Darussalam Ketintang	Jalan Ketintang Baru Selatan V, Surabaya	-7.32087	112.72626	7	m
+Masjid Jami' Darussalam	Jl. Sekarsari Sukomulyo Manyar, Gresik	-7.13946	112.61443	7	m
+Pondok Pesantren Darussalam Billapora Timur	Sumenep	-7.04468	113.73361	7	
+Masjid Agung Darussalam	Jl. Raya Gemekan No.63, Mojokerto Kabupaten	-7.52972	112.40942	7	m
+Yayasan Pendidikan dan Penelitian Darussalam	Gresik	-7.30933	112.55453	7	
+Madin Darus Salam	Jl. Semambung No. 4, Pasuruan	-7.70970	112.99991	7	
+Yayasan Darus Syifa	Jalan Raya Benowo 5, Surabaya	-7.23553	112.60800	7	h
+Masjid Darussalam Kendangsari	Surabaya	-7.32624	112.75035	7	
+Masjid Darussalam	Jl. Jagir Sidoresmo VII No.19, RT.003/RW.01, Surabaya	-7.30406	112.75009	7	m
+Ponpes Darussalam Gontor Putri 3 Ngawi	jl raya ngawi mantingan	-7.37054	111.17713	7	
+Ponpes Darussalam Puncak	Sumber urip, Banyuwangi	-8.45163	114.09338	7	
+Masjid Arraudloh Pp Darussalam Sumbertimur	Sumbertimur Rt9 Rw5 Hadipolo Jekulo, Kudus	-6.80343	110.89248	7	
+Masjid Darussalam Kalianak Timur	Surabaya	-7.23590	112.70860	7	
+Masjid Darussalam Kalianak Timur	Surabaya	-7.23135	112.71118	7	
+Darussalam Karangtengah	Brumbung karangtengah, Kediri Kabupaten	-7.75236	112.23669	7	
+Darussalam Puncak	Banyuwangi	-8.44834	114.09572	7	
+Darussalam Puncak	Banyuwangi	-8.45150	114.09347	7	
+Masjid Darussalam Sumur Brumbung	Nganjuk	-7.68631	112.06126	7	
+MTs Darus Sholichin	Jl Gg. III B No.34, Malang Kota	-7.99366	112.63554	7	
+Pondok Pesantren Darus Syabab Mojoagung	Jl. Mbah Sayyid Sulaiman, Dsn. Rejoslamet, Desa Mancilan, Ke, Jombang	-7.56408	112.34583	7	
+Masjid Darussalam Lider	Banyuwangi	-8.22918	114.13409	7	m
+Pondok Pesantren Darussalam Kedungklanting, Kembangbahu, Lamongan	Lamongan	-7.18136	112.32430	7	
+Pondok Pesantren Darussalam Kalibaru	Banyuwangi	-8.28361	113.97478	7	
+SMK Maarif Darus Sholihin	DS. SUMURSONGO RT.01 RW.01 KARAS, MAGETAN	-7.54672	111.39864	7	
+Yayasan Darussalam	Jalan Raya Warungdowo, Pasuruan Kabupaten 67171, Indonesia	-7.68669	112.88141	7	
+Masjid Jami Darussalam	Wijaya, Jl. Brigjen Abdul Manan, Malang Kabupaten	-7.85260	112.48647	7	m
+PPTQ Darussyafa'ah	Unnamed Road, Banyuwangi	-8.52808	114.11544	7	
+Masjid Jami Darussalam	Rocket Cell, Jl. Raya Jatikerto No.172, Malang Kabupaten	-8.13308	112.54303	7	m
+Masjid Darussalam	Blitar	-8.00073	112.10529	7	m
+Darussalam University	Ds. Demangan Kec. Siman Jawa Timur, Ponorogo	-7.90237	111.49156	7	
+Darussalam Umroh & Hajj Tour	Pondok Pesantren Darussalam, Jalan Bangsa No 81E Ds Jatiguwi, Malang	-8.15752	112.49557	7	
+Darussalam Mosque	Jl.kudus-gembong Km 1 Kandangmas Dawe Kudus	-6.73835	110.91090	7	m
+Masjid DARUSSALAM Gondekan,Jabon,Jombang,Jawa Timur,Indonesia,Ndonyo	Jombang	-7.56826	112.21033	7	m
+Yayasan Darussalam Plosorejo	Jalan Lengkong 13, Nganjuk	-7.58787	112.09267	7	
+Remas Masjid Darus Salam Al Pacinan	Pacinan-Togu, Batang-Batang Daya, Batang-Batang, Sumenep	-7.01667	113.86700	7	m
+Masjid Darussalam LTMNU	Jl. Merdeka, Lumajang	-8.09366	113.14362	7	m
+SMP Islam Darussalam Surabaya	Jalan Tambak Madu II 59, Surabaya	-7.24657	112.75536	7	
+Pondok Pesantren Putri Darus Salam Al Khoziny	Jl. Kh. Khamdani No.25, RT.06/RW.02, Sidoarjo	-7.42852	112.72476	7	
+KB RA Darussalam	Leran Wetan Palang, Tuban	-6.92271	112.15367	7	
+Yayasan Pondok Pesantren Darussalam Blokagung Banyuwangi	Jalan Pondok Pesantren Darussalam Blokagung Banyuwangi	-8.44368	114.10133	7	
+Masjid Darussuban	Jl. Masjid, Ponorogo	-7.93141	111.48299	7	m
+Pondok Pesantren Darussholihin Campurdarat Tulungagung	Tulungagung	-8.16342	111.85973	7	
+Yayasan Darussalam Bulak Banteng Kidul	Jl. Banteng Kidul IV No.7, RT.001/RW.04, Surabaya	-7.22132	112.75950	6	
+Universitas Darussalam Gontor	Siman, Ponorogo	-7.88167	111.49239	6	
+Masjid Jami' Darussalam	Jl. Raya Modong No.2, Sidoarjo	-7.45838	112.64888	6	m
+TK Muslimat Darussalam	Tuban	-7.02849	111.78399	6	
+Masjid Jami Darus Salam	Setro Menganti, Gresik	-7.29042	112.61288	6	m
+Masjid Darus Sholihin	Jember	-8.25919	113.56582	6	m
+Masjid Darussalam	No Gg. VIII No.32A, Kediri Kota	-7.82975	112.00103	6	m
+Masjid Darus Salam	JL. Desa. Sedayu, Arjosari, Pacitan	-8.13120	111.12341	6	m
+Masjid Jami' Darussalam Tawangsari	Mojokerto Kabupaten	-7.51652	112.38223	6	m
+Masjid Al-Islah Darussalam	Jalan Jatisari Monowuku, Gresik	-7.32262	112.48505	6	m
+Angkring Tpq Darussalam	Banyuwangi	-8.44881	114.09999	6	
+SMK Kesehatan Darussalam	Jl. Raya Modong No.5, Sidoarjo	-7.46279	112.64931	6	
+Balai Penyuluh KB Jambesari Darus Sholah	Jl. Kh Abdurrahman No.1, Bondowoso	-7.98211	113.84180	6	
+SMAS Darussyahid	Rw. III Rong Tengah Sampang	-7.19595	113.25192	6	
+Masjid Darussalam Pelem Pare kabupaten kediri	Kediri	-7.76038	112.17365	6	m
+MI Darussalam Kolomayan	Blitar	-8.05660	112.04328	6	
+Masjid Darussholikhin	Jl. Ponorogo - Solo	-7.86685	111.39922	6	m
+RA Darussalam Jatiguwi	RT.13/RW.3, Malang Kabupaten	-8.15871	112.49389	6	
+Sekretariat Remas-Majelis Darussalam Airlangga	Jl. Gubeng Kertajaya VII Raya No.44, RT.005/RW.04, Surabaya	-7.27551	112.75515	6	m
+Pondok Pesantren Darus Saadah	Malang	-8.05494	112.81316	6	
+Yayasan Darussalam	Sekretariat : Jln. Simpang Wijaya Kusuma I Perum Bedali Inda, Malang	-7.95238	112.63305	6	m
+Madrasah Diniyah Darussalam Brau Lodan Kulon	jalan 3 KM Lodan-Sedan, Rembang	-6.77169	111.58073	6	
+Masjid Darus Tsanawi	Trenggalek	-8.28904	111.69949	6	m
+Pondok Pesantren Darussalam Tegaljoyo	Gresik	-7.04643	112.56466	6	
+Pesantren Darussa Adah	Malang	-8.01849	112.64896	6	
+Pondok Pesantren Darussalam Syafa'at	Kedungbulus, Sragen	-7.34968	111.13734	6	
+TPQ Darussalam	Jl. Pendowo No.34, Jombang	-7.56854	112.30775	6	m
+Pesantren Mancengan Darussalam	Bangkalan	-7.19318	112.95721	6	
+Masjid Darus Salam Bendo	Malang	-8.07385	112.59371	6	m
+Madrasah Mulazamah Ula Darussunnah	Jl. Raya Timur.Km.16, RT.Dusun Sumberagung/RW.017/000, Sragen	-7.36222	111.13062	6	
+Hadlonah Darussalam	Joresan, Ponorogo	-7.93021	111.51354	6	
+Masjid Darus Salam	Lamongan	-7.19383	112.42046	6	m
+Panti Asuhan Yatim Piatu Darussalam	Jalan Tegal Mulyorejo Baru 70-71, Surabaya	-7.27640	112.78950	6	
+SMK Plus Darussalam Bangsalsari	Jl. Jatisari, Jember	-8.20050	113.56564	6	
+Ponpes Darus Salam	Desa tegal pasir kecamatan jambesari, Bondowoso	-7.97145	113.84315	6	
+Orphanage Foundation Darush Shibyan	Jember	-8.25382	113.34718	6	
+MA Darus Salam	Jl. Raya Bermi-Gembong KM 03, Pati	-6.73584	110.93729	6	
+Masjid Darussalam	Jl. Pucang Adi I No.1 no 2, Surabaya	-7.28216	112.75519	6	m
+Masjid Darussalam, Badang	Badang, Jombang	-7.68643	112.25896	6	m
+Pondok Pesantren Darussalam Tanon	Jalan Tanon - Mondokan Buduran, Sragen	-7.37446	110.91800	6	
+Masjid Darussalam	RT 14 RW 06 Widoro Gandusari Trenggalek	-8.11798	111.71626	6	m
+Masjid Darussalam Tegalsari	Wringinpitu, Jombang	-7.58864	112.32336	6	m
+Masjid Darussalam Banyuurip Ngantru	Tulungagung	-7.99639	111.92646	6	m
+Masjid Darussalam	Lamongan	-7.15244	112.35011	6	m
+Pon-Pes Darussholihin	Jalan Benowo III 1, Surabaya	-7.23530	112.61095	6	
+Masjid Jami' Darussalam Waung Sonoageng	Nganjuk	-7.68190	112.01900	6	m
+Masjid Darussalam Kendangsari	Gg. Lebar No.17, Surabaya	-7.32806	112.74889	6	m
+Ra Darussalam pacet	Jalan RA Kartini, Mojokerto Kabupaten	-7.66565	112.54008	6	
+Masjid Darussalam	Bangoan, Kedungwaru, Bangoan, Tulungagung	-8.04403	111.93730	6	m
+Masjid Darussalam	Malang Kabupaten	-8.14680	112.72289	6	m
+Masjid Jami Darussalam	Gunungsari Sumbergondo, Banyuwangi	-8.28221	114.09995	6	m
+Tk Darussalam	Jalan Gunung Tugel 400, Probolinggo Kabupaten	-7.73647	113.09828	6	
+Pondok Pesantren Darus Sa'Adah	Jl. Jangkungan I, Surabaya	-7.30516	112.76289	6	
+Ma Darussalam Al-Faisholiyah	Jalan Raya Bunten Barat Ketapang, Sampang	-6.92259	113.27435	6	
+Masjid Darussalam	Blitar	-8.01548	112.02857	6	m
+Masjid Besar Darussalam	Kendal Ngawi	-7.56729	111.29165	6	m
+Ponpes Darussholihin	benowo, Surabaya	-7.23395	112.60660	6	m
+Majelis Yatim Darussalam Jatiguwi Malang	Dusun Krajan RT 13 RW 01, Desa Jatiguwi, Kec. Sumber Pucung,	-8.17179	112.52577	6	
+Madrasah Diniyah Darus Salam	Tegal Pasir, Tamanan, Bondowoso	-7.91052	113.82151	6	
+Masjid DARUSSALAM ngampon hadipolo	Jl. Ngampon, Kudus	-6.78034	110.89922	6	m
+TK Muslimat Darussalam Sidodadi	Sidoarjo	-7.38458	112.64660	6	
+Media Darus Saadah	batas desa patapan , torjun, Sampang	-7.15499	113.21538	6	
+PP. Darus Sholah	Jalan Moh Yamin 25, Jember	-8.19324	113.68587	6	
+MTs Modern Darussalam	kenanga, Nganjuk	-7.62398	112.05399	5	
+Puncak DARUS SALAM	Palengaan, Pamekasan	-7.05643	113.40968	5	
+Masjid Darussalam	Sukoharjo	-7.62266	110.94720	5	m
+Polsek Jambesari Darus Sholah	Jalan KH Abdul Urrahman Wahid 1, Bondowoso	-7.98622	113.82529	5	
+Masjid Darussalam	Banjarejo, Lamongan	-7.01144	112.46127	5	m
+Pesantren Darus Syifa'	Wonogiri	-7.80131	111.15694	5	
+Masjid Darussalam	Ngawi	-7.46061	111.34752	5	m
+Sma Puncak Darussalam	JL. PUNCAK DARUSSALAM DESA POTOAN DAYA, Palengaan	-7.07820	113.47323	5	
+Smks Darussalam Blokagung	JL. PONPES DARUSSALAM BLOKAGUNG, Banyuwangi	-8.45000	114.09261	5	
+Bimbingan Belajar Darussalam	Pati	-6.74511	111.02235	5	
+Masjid Darus Salam	Jalan Raden Abdul Jabbar, Sampang	-7.13594	113.29865	5	m
+Pondok Pesantren Darussalam	Jl. Manikam No.22, Sumenep	-7.00829	113.85827	5	
+Masjid Darus Sa'adah	Jalan Veteran Jaya, Gresik	-7.17360	112.65213	5	m
+Masjid Jami Darussalam Babat Kulon	Babat Agung, Lamongan	-7.09047	112.46111	5	m
+Masjid Darussalam	Jalan Ngatik 173, Malang Kabupaten	-7.89547	112.68840	5	m
+Pondok Pesantren Daruss Holeh	Jl. Ahmad Yani No.49, Tuban	-7.06305	112.00947	5	
+Sidomukti Darussalam	jln sumbertemas No.0001, RT.22/06, Malang Kabupaten	-8.17169	112.52071	5	
+Masjid Darussalam Gondekan	Dusun Gondekan,Desa Jabon,Kecamatan Jombang	-7.55940	112.23325	5	
+MTs Darussalam Taman	Jalan Bringin Wetan 7, Sidoarjo	-7.36483	112.66676	5	
+Yayasan Darussunnah Blora	Sekretariat: JL. Bima, No. 40 (RT: 02/RW: 02) Bangkle, Blora	-7.08632	111.42052	5	
+Masjid Darussalam	Jalan Kauman, Bangsal, Mojokerto, Kauman, Mojokerto Kabupaten	-7.56637	112.48463	5	m
+TPQ Darus Salam	Unnamed Road, Lamongan	-6.91182	112.42233	5	
+Mushola DARUSSALAM bersinar	Malang Kabupaten	-8.15883	112.67753	5	m
+TPQ Darussalam	Banyuwangi	-8.28545	114.08586	5	
+Masjid Darussalam	Trenggalek	-8.14987	111.68598	5	m
+Masjid Jamik Darus Salam	Bangkalan	-7.10971	112.80726	5	m
+Masjid Darus Salam	Surabaya	-7.23873	112.60828	5	m
+Masjid Darus Salam	Tegalrejo, Sabrang, Jember	-8.17220	113.70024	5	m
+Masjid Jami Darussalam	Komplek Pamulang Indah, Blok D Unit 13, Jalan Tulip, Gresik	-7.25079	112.56076	5	m
+SMP Darussalam Burneh	Burneh, Bangkalan	-7.06172	112.78747	5	
+darussalam warurejo kejapanan	Pasuruan	-7.55487	112.69032	5	m
+Pondok Pesantren Darussalam	Buduran, Tanon, Sragen, Indonesia	-7.42750	111.01712	5	
+P.P. Salafiyah Syafi'iyah Darussalam Saobi	Pulau Saobi, Sumenep	-7.01220	113.86575	5	
+Masjid Darussalam	Unnamed Road, Banyuwangi	-8.31881	114.27980	5	m
+Majelis Yatim Darussalam Jatiguwi Malang	Dusun Krajan RT 13 RW 01, Desa Jatiguwi, Kec. Sumber Pucung,	-8.15834	112.49218	5	
+Masjid Affandi Darussalam	Kediri Kabupaten	-7.75124	112.20668	5	m
+Masjid Darussalam Jegles Begadung Nganjuk	Nganjuk	-7.57678	111.90414	5	m
+Mushola Darussholihin	Pundungroto Gontor-Ponorogo Jln. Jakarta 05. Rt:1 Rw:2	-7.92838	111.49693	5	m
+Masjid Darussalam	Tambak Suruh, Puri, Sawo, Puri, Mojokerto Kabupaten	-7.53569	112.44182	5	m
+MI Darussalam	Gondekan Jabon, Jombang	-7.56833	112.21038	5	
+Masjid Blitar Darussalam	Blitar	-8.10704	112.14803	5	m
+Musholla Darussalam	Wonosari Lor Baru VII No.18, Surabaya	-7.21804	112.75360	5	m
+Pesantren Darussalam Sumbersari	Kediri Kabupaten	-7.76915	112.23853	5	
+Ponpes al-Amin Darussalam Mojowuku	Jalan Raya Sidoraharjo, Gresik	-7.32662	112.48680	5	
+MTs DARUSSALAM AL-FAISHOLIYAH	Jln. Raya Ketapang, Sampang	-6.90497	113.19872	5	
+Ponpes Darussa'adah	Glenmore	-8.27482	114.09365	5	
+Masjid Darussalam	Jalan Tentara Pelajar, Tegalrejo, RT.02 / RW.05, Sukoharjo	-7.63655	110.89104	5	m
+SMP Darussalam Baureno	Baureno, Bojonegoro	-7.13136	112.10524	5	
+Graha Darussalam Undaan	Turen Kel., Turen, Malang, Indonesia, Malang Kabupaten	-8.16474	112.69328	5	
+SMP Islam Darussalam Mojogedang	Karanganyar	-7.57332	111.00433	5	
+Masjid Darus Sholihin	desa, Rembang	-6.74141	111.36842	5	m
+Masjid Darussalam Klurak	Klurak, Sumbersuko, Bulusari	-7.60270	112.68166	5	m
+Perumahan Griya Darussalam No. C8, Madiun	Jl. Banjar Arum No.C5, Madiun	-7.65270	111.53159	5	
+Pondok Modern Darussalam Gontor Putra	Madusari, Siman, Ponorogo	-7.90677	111.46043	5	
+MA Darussalam Ketandan	ketandan dagangan, Madiun	-7.75285	111.57237	5	
+Masjid Darussalam Plantungan	Blora	-6.89621	111.46822	5	m
+Masjid Darussalam	Jalan Tenggumung Karya Lor VII, Indonesia, Surabaya	-7.22160	112.75536	5	m
+Masjid Darussalam	rt 02, Mojokerto Kabupaten	-7.49403	112.47083	5	m
+PPTQ Ribath Darusshohihain	Jl. Daendles-Sarang No.3, Rembang	-6.74036	111.67408	5	
+Pondok Pesantren Darus Sholihin, JL. Raya Bromo	Probolinggo, Jalan Raya Bromo, Lumbang, Indonesia	-7.75622	113.17783	5	
+P.P Darussa'adah (PPDS)	Jangkungan 1 no. 9, Surabaya	-7.32456	112.65767	5	
+Mussolla Darussalam	Pasuruan	-7.63928	112.78012	5	m
+MTs Darussalam	Dusun randurancang desa, Randuharjo	-7.54629	112.58752	5	
+Santri Darussalam Blokagung	Jl. Pondok Pesantren Darussalam Blokagung, Banyuwangi	-8.44881	114.09769	5	
+Masjid Darussalam	Jl. Mas Wagio, Banyuwangi	-8.22032	114.30789	5	m
+Pondok Pesantren Darussalam Gontor 1 Ponorogo	Ponorogo	-7.86404	111.48399	5	
+Pondok Pesantren Darussalam	Ds Samping, Mojokerto Kabupaten	-7.50804	112.49473	5	
+Musholla Darussalam Ampel Sawahan Surabaya	jalan Ampel Sawahan, Surabaya	-7.26898	112.72125	5	
+Smk Darus Salam Soko	Dalwo RT 1 RW 14 prambontergayang, Tuban	-7.08784	111.92200	5	
+Perumahan Griya Darussalam	Kediri	-7.82075	112.04403	5	
+Masjid Darussalam Lamongan Arjasa	Situbondo	-7.73705	114.15018	5	m
+Masjid Tujuh Darussalam	Jalan, Malang Kabupaten	-8.09488	112.58498	5	m
+TK Darussalam	Jalan Kedung Anyar VIII, Surabaya	-7.26641	112.72523	5	
+MTs Darussalam Ngentrong	ngentrong campurdarat, Tulungagung	-8.20517	111.82005	5	
+MTs Darussalam Ngentrong	ngentrong campurdarat, Tulungagung	-8.17291	111.84734	5	
+Santri Darussalam Blokagung	Jl. Pondok Pesantren Darussalam Blokagung, Banyuwangi	-8.44368	114.10133	5	
+Masjid darussalam kedung palung	Jalan Raya Jatirejo 15, Mojokerto	-7.60420	112.43324	5	m
+MA Darussalam Sengon	Jombang	-7.56149	112.21529	5	
+Masjid Jami Darussalam	Banyuwangi	-8.29950	114.05246	5	m
+SMP Islam Darussalam	Bondowoso	-7.81717	113.75698	5	
+Musola Darusalam	Lamongan	-7.20992	112.21404	5	m
+Pondok Pesantren Darussalam	Jl. Pesantren, Dusun Kedung, RT.58/RW.09, Batu	-7.86434	112.55582	5	
+Masjid Darussalam	Dk, Bojonegoro	-7.29540	111.90211	5	m
+Masjid Darussalam	Jalan, Gresik	-6.90861	112.50998	5	m
+PP. Al-Hikmah Darussalam	Tepa'nah Barat, Bangkalan	-7.03436	113.12342	5	
+Masjid Darussalam	Jalan Danau Beratan 37, Jembrana	-8.36499	114.61806	5	m
+Yayasan Darussalam Ghozali Huda	mojorejo, Jl. Kolursari, Pasuruan	-7.61861	112.76526	5	
+Masjid Darusalam	Kantor Desa, Jember	-8.33976	113.37420	5	m
+LKSA Darulaitam Darussalam	Blokagung 02/03, Banyuwangi	-8.44536	114.10073	5	
+BPPM Pondok Modern Darussalam Gontor	Ponorogo	-7.92816	111.49871	5	
+SMA Puncak Darus Salam	POTO`AN DAYA, Pamekasan	-7.07955	113.47813	5	
+PPTQ Darussalam	Jalan Taman Safari II 39, Pasuruan Kabupaten	-7.73208	112.69061	5	
+Masjid Darussalam	Sidoarjo	-7.53746	112.73487	5	m
+MTs Unggulan Darussalam	Sumberagung, Banyuwangi	-8.38105	114.30631	5	
+Masjid Darusalam	Jl. Raya Kedamean, Gresik	-7.30920	112.56503	5	m
+masjid darus salam	Modung	-7.17675	113.01824	5	m
+Pondok Pesantren Darussalam	Sampang	-7.18728	113.23827	5	
+Pondok Pesantren Darussalam	Sampang	-7.18811	113.23878	5	
+Ponpes Darussalam Kejapanan	Pasuruan	-7.60850	112.68793	5	
+Masjid Jami Darussalam	Jl. Wr. Supratman No.21, Blitar Kota	-8.08965	112.17557	5	m
+Masjid Jami Darussalam	Banyuwangi	-8.55727	114.29071	5	m
+Masjid Darussalam Candi Jaya	Jalan Raya Candi 15, Sidoarjo	-7.47805	112.70816	5	m
+Pondok Pesantren Darussalam Lereng Kelud	Kepung	-7.82812	112.28085	5	
+Masjid Darussalam	Jombang	-7.68444	112.25460	5	m
+Masjid Darussalam	Karanganyar	-7.72378	111.04143	5	m
+Musholla Darussalam	Gg. V No.24, Surabaya	-7.27349	112.71474	5	m
+Masjid Jami Darussalam	Blora	-7.18880	111.44505	5	m
+Mas Darussalam	JL.KH.SHOLEH. NO.114 DS.KEDUNGREJO KEC.SUMBERREJO KAB.BOJONE	-7.22255	112.02615	5	
+Mushola Darussalam	RT. 03 RW.02, Blitar	-8.12416	112.18559	5	m
+Play Group Dan TK Darus Sholah	Jember	-8.19297	113.68597	5	
+Mima Darussalam Glundengan	Sumberjo, Jl. Kartini II No.47, Jember	-8.28764	113.57427	5	
+TK TPA Darussalam	Jl. Bogowonto No.130, Blitar	-8.09536	112.14111	5	
+TBM Darussalam	Jl. Raya Bakalan No.47, Malang Kabupaten	-8.11129	112.66131	5	
+Musholla Darussalam	Trucuk	-7.11085	111.79962	5	m
+Masjid Darussalam	Jejel	-7.33482	112.17496	5	m
+MI Darussalam	Jl. Penanggungan No.267, Jombang	-7.68441	112.25430	5	
+MTs Darussalam	Banyuwangi	-8.46961	114.33077	5	
+Masjid Jami Darussalam Wadeng	Gresik	-6.96890	112.51335	5	m
+Masjid Jami Darussalam	Jl. Raya Situbondo No.120, Banyuwangi	-8.03321	114.41764	5	m
+MI Darussalam Sugihwaras	Jl. H. Nur No.9, Sidoarjo	-7.48038	112.70837	5	

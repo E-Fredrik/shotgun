@@ -1,0 +1,190 @@
+GPIB Jemaat Eben Haezer	Jl. Taman Bintoro No.6, Surabaya	-7.28591	112.73676	9	m
+GKT Jemaat Nazareth	Jl. Penghela No.42, Surabaya	-7.24825	112.73391	9	m
+GKJW Jemaat Surabaya	Jalan Prof Dr Mustopo 25, Surabaya	-7.26490	112.75573	9	m
+Gereja Bethel Indonesia Jemaat Tidar Blessing	Jl. Tidar No.77, Surabaya	-7.25720	112.72786	9	m
+GBI Jemaat Pacuan Kuda	Jalan Pacuan Kuda 6, Surabaya	-7.25964	112.71691	9	m
+GPIB Jemaat Maranatha	Jl. Yos Sudarso No.2-4, Surabaya	-7.26102	112.74621	9	m
+GKRI Jemaat Ekklesia Surabaya	Jalan Ngaglik 15, Surabaya	-7.24939	112.75119	9	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Ngagel	Ngagel Jaya Selatan St No.168, Surabaya	-7.29385	112.75972	9	m
+Gereja Sidang Jemaat Allah Air Hidup	Jl. Cendrawasih No.21, Madiun	-7.63570	111.51567	9	m
+GPIB Jemaat Bethesda	Jl. Untung Surapati No.29, Sidoarjo	-7.44742	112.72080	9	m
+GKJW Jemaat Rejoagung	Jl. Kapuas No.43 Desa Rejoagung, Jember	-8.19915	113.41904	9	m
+GBI Jemaat Sion Bangil	Jl. Bandeng No.465, Pasuruan	-7.59680	112.77970	9	m
+GPIB Jemaat Sejahtera	Jl. Kutisari Dalam No.2, Surabaya	-7.32970	112.74789	9	m
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Kebonagung	Jl. Magersari Utara No.27, Malang Kabupaten	-8.02320	112.61551	9	m
+GKJW Jemaat Blitar	Sumatera 57, Blitar	-8.10280	112.17374	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Jambangan	Jl. Jambangan III No.24, RT.003/RW.01, Surabaya	-7.31753	112.71292	9	m
+Gki Pos Jemaat Wiyunagn	Jalan Raya Wiyung, Indonesia, Surabaya	-7.31381	112.69756	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Manukan	Jl. Manukan Indah XI No.29-31, Surabaya	-7.26745	112.66422	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Darmo	Jalan Diponegoro 24, Surabaya	-7.29283	112.73776	9	m
+GKT Jemaat Sidoarjo	Pondok Mutiara Blok F, Sidoarjo	-7.44717	112.69601	9	m
+GKJW Jemaat Turen	Jl. Panglima Sudirman No.200 A, Malang Kabupaten	-8.16437	112.69358	9	m
+GKJW Jemaat Nganjuk	Jl. Diponegoro No.71a, Nganjuk	-7.60437	111.90453	9	m
+"Gereja Pantekosta Pusat Surabaya "Jemaat Ponorogo""	Jalan Abimanyu 62, Ponorogo	-7.87301	111.46512	9	m
+GPdI Jemaat Ngunut	Jl. Blitar Komplek EX.PG Kunir No.1, Tulungagung	-8.10458	112.02464	9	m
+GKJW Jemaat Sambirejo	Jl. Gereja No.45, Kediri Kabupaten	-7.76958	112.13815	9	m
+Gereja Toraja Jemaat Surabaya	Green Garden Regency Jl. Jambangan Baru Selatan No.8, Surabaya	-7.31956	112.71757	9	m
+GKJW Jemaat Lamongan	Jl. Dokter Wahidin Sudiro Husodo No.165, Lamongan	-7.11907	112.42148	9	m
+GPDI Jemaat Cornelius	Jl. Gading II No.12-16, Surabaya	-7.24370	112.77000	9	m
+GKJW Jemaat Sukorame	Jl. Penompo, Mojokerto Kabupaten	-7.43920	112.45134	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Kediri	Jl. Diponegoro No.15, Kediri Kota	-7.81171	112.01389	9	m
+GKJW Jemaat Malang	Gg. VI, Malang Kota	-7.98306	112.62592	9	m
+GPIB Jemaat Sinai Surabaya	Jl. Albatros, Komp. TNI-AU Jl. Raya Simo Gunung No.5a, Surabaya	-7.27445	112.71105	9	m
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Pare	Jl. Gajahmada No.10, Kediri Kabupaten	-7.76173	112.19935	9	m
+Gereja Jemaat Kristus Indonesia Bukit Zion	Jalan Manyar Kartika Timur 2-6, Surabaya	-7.29325	112.76644	9	m
+GKJW Jemaat Wiyung	Jl. Raya Menganti Wiyung No.42-44, Surabaya	-7.31362	112.69562	9	m
+Gereja Advent Jemaat Dieng Malang	Malang Kota	-7.97091	112.60330	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Sukolilo	Jl. Semolo Waru, Surabaya	-7.30402	112.78783	9	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Simomulyo	Jl. Simo Mulyo No.9, Surabaya	-7.26428	112.71222	9	m
+GPIB Jemaat Pelangi Kasih	Jl. Argopuro, Malang Kabupaten	-7.83760	112.69732	9	m
+Gereja Bethany Indonesia Jemaat Filadelfia	Jl. Sawunggaling No.113, Bojonegoro	-7.14513	111.89329	9	m
+Gereja Indepen Pen. Jemaat Juwana	Jl. Bendar No.1, Pati	-6.71579	111.14960	9	m
+GKJW Jemaat Donomulyo	Jl. Raya Donomulyo No.10, Malang Kabupaten	-8.28628	112.42698	9	m
+GKJW Jemaat Ponorogo	Jl. Argopuro No.17, Ponorogo	-7.86720	111.47324	9	m
+GIA Jemaat Juwana	Jl. Bendar No.1, Pati	-6.71579	111.14960	8	m
+GKJW Jemaat Gresik ꦒ꧀ꦏ꧀ꦗꦮ꧀ꦗꦼꦩꦲꦠ꧀ꦒꦉꦱꦶꦏ꧀꧉	No Jl. Panglima Sudirman No.127, Gresik	-7.16871	112.65434	8	m
+GKJW Jemaat Tulangbawang	Jalan Tulang Bawang 16, Malang Kota	-7.96085	112.63914	8	m
+GPIB Jemaat Efrata	Jl. Ngagel Mulyo I No.4 6, RW.6, Surabaya	-7.29663	112.74724	8	m
+GKKAI Jemaat Tenggilis Mejoyo	Jl. Raya Tenggilis Mejoyo No.87, Surabaya	-7.31567	112.76504	8	m
+Gereja Pantekosta di Indonesia Jemaat Filadelfia	Jalan Raya, Malang Kabupaten	-7.88998	112.66881	8	m
+GKJW Jemaat Sindurejo	Jl. Raya Kunjang, Kediri Kabupaten	-7.93665	112.13259	8	m
+GKJTU Jemaat Bojonegoro	Jl. Teuku Umar No.68, Bojonegoro	-7.15233	111.88682	8	m
+Gpps Jemaat Shalom	Jl. Trunojoyo Gg. I, Pamekasan	-7.16591	113.48235	8	m
+GKJW Jemaat Pasuruan Pepanthan Tejowangi	Jl. Pegadaian No.16, Pasuruan	-7.77869	112.72393	8	m
+GPdI Jemaat Bethany Kebon	Jl. Raya Solo, Ngawi	-7.39971	111.39526	8	m
+GBI Jemaat Galilea	Jalan Dukuh Kupang 27/10, Surabaya	-7.28225	112.71299	8	m
+Bengkel Body Repair Pak Jemani	Jl. Let. Jen S. Parman No.182, Ponorogo	-7.84887	111.47005	8	
+Makam Jemaat GITJ Kayuapu	Jl. Gondangmanis, Ngelo, Karangbener, Bae, Kabupaten Kudus, 	-6.78721	110.86617	8	
+Makam Jemaat GITJ Kayuapu	Jl. Gondangmanis, Ngelo, Karangbener, Bae, Kabupaten Kudus, 	-6.78083	110.87711	8	
+GPIB Jemaat BENOWO SURABAYA	Griya Benowo Indah No.3 Blok R, RW.7, Surabaya	-7.24072	112.63041	8	m
+Gereja Sidang Jemaat Kristus - Hall Darmo Permai	Jl. Raya Darmo Permai Selatan, Surabaya	-7.27890	112.68266	8	m
+Gereja Sidang Jemaat Allah Satelit Betlehem	Jl. Rangkah I No.98, RT.007/RW.07, Surabaya	-7.24398	112.76157	8	m
+Gereja Masehi Advent Hari Ketujuh (GMAHK) Jemaat Dukuh Kupang	Jl. Dukuh Kupang Barat I No.174, Surabaya	-7.28324	112.71008	8	m
+Gereja Toraja Jemaat Sidoarjo	Arhanud Gedangan Sidoarjo	-7.39744	112.72527	8	m
+GBI Jemaat Kasih	Jalan Kalijudan 4, Surabaya	-7.25617	112.78004	8	
+GBI Jemaat Raja Damai	Jl. Ploso Baru No.97-99, Surabaya	-7.25682	112.77116	8	m
+GKPB Jemaat Mandira Asih	Jalan Raya Pengambengan Negara Bali, Jembrana	-8.37652	114.59890	8	m
+Gereja Eleos Indonesia Jemaat Malang	Jalan Tumapel 8A, Malang Kota	-8.00485	112.57493	8	
+GBI Jemaat Rasuli	Jl. Kalijudan No.63, Surabaya	-7.25910	112.77530	8	m
+GKJW Jemaat Mojosarirejo	Jl. Perum Griya Kencana, Gresik	-7.34121	112.58752	8	m
+GKJW Jemaat Waru	Jl. Raya Waru No.37, Sidoarjo	-7.36154	112.72965	8	m
+GPIB Jemaat Bukit Harapan	Jl. Senoputro No.34, RT.001/RW.01, Surabaya	-7.33867	112.69691	8	m
+GKJW Jemaat Karangpilang	Jl. Ksatria No.36, Surabaya	-7.34002	112.69514	8	m
+GMAHK Jemaat Jember	Jl. Kerta Negara No.21, Jember	-8.17878	113.68810	8	m
+GKSI Jemaat Syalom	RUKO Blk. A, Jl. Manukan Tama No.9, Surabaya	-7.26308	112.66783	8	
+GPIB Jemaat Surya Kasih Situbondo	Jalan Pb. Sudirman Plaosan Patokan Kec. Situbondo	-7.70828	113.99857	8	m
+GKJW Jemaat Wonoasri	Jl. Gereja, Kediri	-7.74439	111.96996	7	m
+GPIB Jemaat Bhaskara	Asri Jl. Bhaskara Sari No.47 010, RT.010/RW.02, Surabaya	-7.26698	112.79926	7	m
+GPdI Jemaat Makedonia - Kalangbret	Jl. Kawi No.31a, Tulungagung	-8.04939	111.86774	7	m
+GBI Jemaat Raja Damai	Jalan Ploso Baru 95, Surabaya	-7.24033	112.76208	7	m
+GPPS Jemaat Anugrah	Jalan Sutorejo Prima Selatan I 57, Surabaya	-7.26512	112.79536	7	m
+Gereja Eleos Indonesia Jemaat Surabaya	Jl. Kutisari Indah Utara II, Surabaya	-7.33722	112.75090	7	m
+Gereja Sidang Jemaat Kristus	Jalan P Diponegoro 27, Malang	-7.96950	112.63399	7	m
+GKJW Jemaat Bangkalan	Jl. Raya Telang, Bangkalan	-7.12947	112.71352	7	m
+GKJW Jemaat Mojoagung	Jl. Raya Veteran No.373, Jombang	-7.57002	112.34929	7	m
+GSKI Rehobot Surabaya Jemaat Sukomanunggal	Jalan Kupang Jaya I 29, Surabaya	-7.27595	112.70358	7	m
+GKJW Jemaat Tulungrejo	Batu	-7.81905	112.52730	7	m
+GKJW JEMAAT JOMBANG	Jl. Adityawarman No. 54 Jombang	-7.54993	112.23830	7	m
+GPPS Jemaat "Mahanaim"	Darmo Indah Selatan DD-8, Surabaya	-7.26207	112.68240	7	m
+GBI Jemaat Kasih	Villa Kalijudan Indah B-4, Surabaya	-7.26399	112.77518	7	m
+Gereja Sidang jemaat Kristus :GSJK	Jalan Sumatera 9, Jember	-8.17757	113.70499	7	
+GPIB Jemaat Immanuel Bondowoso	Jl. Letnan Sudiono No.18-22, Bondowoso	-7.91631	113.82238	7	m
+GKJW Jemaat Wonorejo Bantur	Jalan Gereja Wonorejo, Surabaya	-8.31734	112.57367	7	m
+GKJW Jemaat Pacitan	Jl. Kolonel Sugiono, Pacitan	-8.18850	111.06621	7	m
+GKJW Jemaat Pacitan	Jl. Kolonel Sugiono, Pacitan	-8.18943	111.10217	7	m
+GKJW Jemaat Kedungkandang	Jl. Ki Ageng Gribig, Malang Kota	-7.99222	112.64816	7	m
+Gpdi Jemaat Senduro	Lumajang	-8.09420	113.08739	7	m
+Pepanthan Kampung Anyar | GKJW Jemaat Blitar	dusun, Blitar	-7.96195	112.23387	7	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Gempol	Jl. Raya Bandulan No.84, Pasuruan Kabupaten	-7.56035	112.69359	7	m
+GKJW Jemaat Segaran	Ds Sempu, Dsn, Ngancar	-7.94209	112.22098	7	m
+GPdI Jemaat Rehoboth	Jombang	-7.56785	112.35492	7	m
+GPdI Jemaat Kepanjen	Jl. Effendi No.48, Malang Kabupaten	-8.13038	112.57169	7	m
+GPdI JEMAAT SEJAHTERA	Jl. Kandangan, Jombang	-7.70356	112.27461	7	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Banyuwangi	Jl. Letkol Istiqlah No.52-54, Banyuwangi	-8.20792	114.36593	7	m
+Gkjw Jemaat Wates Mojokerto	Jalan Prajurit Kulon 1, Mojokerto	-7.45480	112.45262	7	m
+GPdI Jemaat Victory Songgon	Jl. Ahmad Yani, Banyuwangi	-8.23791	114.20721	7	m
+Gereja Pantekosta di Indonesia Jemaat Ekklesia	Jalan Tambak Asri 187, Surabaya	-7.23604	112.71230	7	m
+Gereja Kristen Protestan Bali Jemaat Agape	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.17553	114.43694	7	m
+Jemaat Terusan Surabaya	Jln Terusan Surabaya, Malang	-7.95972	112.61537	7	m
+GPPS Jemaat Bibis Surabaya	Jl. Karet No.22, Surabaya	-7.24100	112.73923	7	m
+Jemaat GPM Suli	Jalan Raya Suli Tial, Grobogan	-7.14875	111.00816	7	m
+GSJA Sola Gratia Kedawung (Gereja Sidang Jemaat Allah)	Jl. PG. Kedawaung gg 17 No.199, RT.06/RW.02, Pasuruan Kabupaten	-7.70419	112.97472	6	m
+Gereja Kristen Jemaat Purwodadi	Jalan RA Kartini No.11, Grobogan	-7.08426	110.91721	6	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Sidoarjo	Jl. Kombes Pol. Moh. Duryat No.66, Sidoarjo	-7.45227	112.72206	6	m
+GKJW Gereja Kristen Jawi Wetan Jemaat Probolinggo	Jl. Dr Cipto Mangunkusumo 1 Sukabumi Mayangan Kota Proboling, Probolinggo Kota	-7.74446	113.21201	6	m
+GKJW Jemaat Dinoyo	Jl. MT. Haryono No.Xa - 39, Malang Kota	-7.94073	112.60698	6	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Suwaru	Jalan Gereja GKJW No.119, RT.6/RW.2, Malang Kabupaten	-8.21384	112.60862	6	m
+GKJW Jemaat Purwoharjo	Pare	-7.80836	112.16015	6	
+GPPS Jemaat Tengger	Jl. Tengger Raya IVA No.2, Surabaya	-7.25855	112.65542	6	m
+GMAHK Jemaat Taman Gethsemane	Jl. Brigjend Katamso No.257, Sidoarjo	-7.34965	112.74146	6	m
+Gereja MAHK Jemaat Gracia Karangrejo	Jl. Grabahan - Barat No.116, Magetan	-7.55983	111.43085	6	m
+Jemari Refleksi plaza araya malang	Jemari refleksi plaza araya malang	-7.92665	112.65031	6	
+GPdI Jemaat Kalos Wonogiri	Jl. Kepodang 1 No.8, Wonogiri	-7.82084	110.92322	6	m
+Gsjpdi Jemaat Bersyeba Pacet	Mojokerto Kabupaten	-7.66747	112.53596	6	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Tropodo	Jl. Tropodo Jaya, Sidoarjo	-7.35821	112.76324	6	m
+Gereja Sidang Jemaat Allah	Pasuruan	-7.63800	112.90475	6	m
+GKJW Jemaat Jombang	Jl. Adityawarman No.54, Jombang	-7.55647	112.23644	6	m
+GKJW Jemaat Tunjungsekar	Jalan Piranha Atas 137, Malang	-7.92970	112.63670	6	
+GKJW Jemaat Tunglur	Jl. Sultan Hasanuddin No.RT.01, RT.01/RW.06, Kediri Kabupaten	-7.71753	112.19543	6	m
+GKJW Jemaat Sidorejo	Jalan M. T. Haryono, Pare	-7.81413	112.15789	6	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Gadang	Gg. 7A No.01, Malang Kota	-8.00998	112.62967	6	m
+GKJW Jemaat Wonorejo	Jl. Jelun No.169, Situbondo	-7.92476	114.40063	6	m
+GKJW Jemaat Tulungagung	Tulungagung	-8.07216	111.90752	6	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Mojokerto ꦒꦼꦫꦺꦗꦏꦿꦶꦱ꧀ꦠꦼꦤ꧀ꦗꦮꦶꦮꦺꦠ	Jl. Piere Tendean No.35, Mojokerto	-7.47060	112.43302	6	m
+GKJW Jemaat Sidomulyo	GKJW Sidomulyo, Dsn. Sidomulyo, Jember	-8.38728	113.55699	6	m
+GKJW Jemaat Bondowoso	Jalan Jendral A, Yani, Bondowoso	-7.92178	113.81918	6	m
+GKJW Jemaat Wlingi	Jl. Urip Sumoharjo No.16, Blitar Kabupaten	-8.08584	112.32143	6	m
+Gereja Kristen Jawi Wetan Jemaat Bojonegoro	Jalan KS Tubun 15, Bojonegoro	-7.15421	111.88802	6	m
+Jemaat Sejahtera	Jl. Buya Hamka No.10, Jombang	-7.53912	112.23579	6	m
+GKJW Jemaat Tambakasri	Kabupaten Malang	-8.36228	112.77290	6	m
+GPPS Jemaat Sepanjang	Jl. Raya Ketegan No.30, Sidoarjo	-7.34582	112.70159	6	m
+Gereja Allah Baik Jemaat Kasih	Tawangsari Permai No.A-17, Sidoarjo	-7.35764	112.67193	6	m
+GKJW Jemaat Lamongan	Lamongan	-7.08913	112.40816	6	m
+Gereja Lokal di Kediri (Gereja Sidang Jemaat Kristus)	Kediri	-7.82410	112.02907	6	m
+GKJW Jemaat Pasuruan	Jl. Letjen Suprapto No.22, Pasuruan	-7.64127	112.91442	6	m
+Gereja Kristen Jawi Wetan Jemaat Wiyung	Jalan Raya Menganti Wiyung 42-44, Surabaya	-7.30735	112.66902	6	m
+Gereja Kristen Jawi Wetan Jemaat Wiyung	Jalan Raya Menganti Wiyung 42-44, Surabaya	-7.31303	112.68733	6	m
+Gereja Bethel Indonesia Jemaat Karang Menjangan	Jalan Karang Menjangan 3 124B, Surabaya	-7.27427	112.76231	5	m
+Jemaat Filadelfia Krisak	Jalan Raya Solo-Wonogiri 1	-7.76002	110.88107	5	m
+Greja Kristen Jawi Wetan (GKJW) Jemaat Sukun	Jl. Janti Bar, Malang Kota	-8.00067	112.62138	5	m
+GKJW Jemaat Sugihwaras	Ngancar	-7.92699	112.22305	5	m
+GKJW Jemaat Kediri Pepanthan Nglangu	Semen	-7.83861	111.93463	5	m
+GKJW Jemaat Tulungagung	Jepun, Kecamatan Tulungagung	-8.07196	111.91406	5	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Tanjung Perak	Jl. Tanjung Sadari No.80, RT.001/RW.07, Surabaya	-7.22378	112.72651	5	m
+GMAHK Jemaat Probolinggo	Jl. Raya Panglima Sudirman No.17, Probolinggo	-7.75363	113.21319	5	m
+Gereja MAHK Jemaat Mahanaim Tulungagung	Tulungagung	-8.05765	111.90929	5	m
+Gereja Sidang Jemaat Kristus - Hall Arjuno	Jl. Arjuno No.56, Surabaya	-7.26169	112.72638	5	m
+Gereja Bethel Indonesia Jemaat Syalom	Jalan Kolonel Sugiono 7, Probolinggo	-7.75201	113.21559	5	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Purwoasri	Jl. Purwoasri - Kertosono No.48, Kediri Kabupaten	-7.64726	112.09885	5	m
+GKI Bakal Jemaat Citraland	Jalan Taman Gapura 12, Surabaya	-7.27907	112.68477	5	m
+GPPS Anugrah Jemaat Kebraon	Jl. Griya Kebraon Tengah L No.5, Surabaya	-7.33015	112.69971	5	m
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Peniwen	Malang Kabupaten	-8.10943	112.47283	5	m
+GKJW Jemaat Jatiroto	Jl. Raya Randuagung, Lumajang	-8.11914	113.36177	5	m
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Trenggalek	Jalan Wolter Monginsidi 1, Trenggalek	-8.04826	111.71017	5	m
+GKPB Jemaat Sion Melaya	Jembrana	-8.29260	114.50974	5	m
+GKJW Jemaat Sidoreno	Kencong, Jember	-8.27525	113.40054	5	m
+GKJW Jemaat Segaran	Dlanggu, Mojokerto	-7.56630	112.47201	5	m
+Gereja Sidang Jemaat Allah Air Hidup	Jalan Kalimosodo 8, Madiun	-7.62406	111.49725	5	m
+Gereja Jemaat Karangploso	Jalan Kertanegara 11, Malang	-7.97747	112.63546	5	m
+GKJW Jemaat Purwodadi	Purwodadi, Banyuwangi	-8.46449	114.18079	5	m
+GKJW Jemaat Ranurejo	Situbondo	-7.76061	114.29434	5	m
+Gereja Sidang Jemaat Allah	Jalan Raya Mondoroko, Desa Banjararum, Malang	-7.90608	112.65920	5	m
+GKJW Jemaat Wonosalam	Jl. Arjuno No.69, Jombang	-7.70029	112.36661	5	m
+GKJW Jemaat Cangkring	Lamongan	-7.31948	112.12910	5	m
+GPPS Jemaat Maranata Tambakboyo	Jl. Raya Tambakboyo, Tuban	-6.80331	111.84223	5	m
+Gereja Isa Almasih Jemaat Tegalrejo	Jalan, Grobogan	-6.95922	111.10262	5	m
+Gereja Sidang Jemaat Allah	Pasuruan	-7.64283	112.89789	5	m
+GKJW Jemaat Bangoan	Tulungagung	-8.04622	111.94091	5	m
+Gereja GPdI jemaat sulamit Sedayu Turen Malang	Jl. Serma Joyotimin No.53, Malang Kabupaten	-8.17897	112.68613	5	m
+GKJW Jemaat Sobrah	Kabupaten Malang	-8.36530	112.76675	5	m
+Balai Sidang Jemaat Kristus DI Kediri	Jalan Letjen Suprapto 3 2, Kediri	-7.82296	112.02819	5	m
+GKJW Jemaat Peniwen Pepanthan Tunggorono	GKJW Tapak, Blitar	-8.02552	112.44967	5	m
+Majelis Jemaat Gereja Anugrah	Jalan Mayjend Bambang Yuwono 42, Sidoarjo	-7.43254	112.46696	5	
+GBI Jemaat Misi Rasuli	Jl. Asem Raya No.23, Surabaya	-7.25184	112.71368	5	m
+Gereja BNKP Jemaat Surabaya	Jalan Simogunung Kramat Barat I/12, Surabaya	-7.27188	112.71484	5	m
+Gereja Eleos Jemaat Salem	Jl. Malenggang No.24, Malang Kota	-7.96371	112.60370	5	m
+GKJW Jemaat Segaran	Wates - Kediri 64174, Kediri Kabupaten	-7.92830	112.10909	5	m
+GKJW Jemaat Ngunut	Tulungagung	-8.10578	112.00764	5	m
+Gereja Pantekosta di Indonesia Jemaat Anugrah Dampit	Jl. Semeru Sel, Malang Kabupaten	-8.21149	112.74881	5	m
+Gereja Kristus Tuhan Jemaat II	Jalan Kalimantan 48, Malang Kota	-7.99119	112.62499	5	m
+GPdI Jemaat Girang	Jl. Semeru No.1, RT.11/RW.05, Sidoarjo	-7.42280	112.52609	5	m

@@ -1,0 +1,21 @@
+SMAN 1 Kejayan	Jl. soekarno-hatta, Pasuruan	-7.70353	112.87364	9	
+Perum Grand Kencana Kejayan	Sidorejo,sladi Kejayan Kab.pasuruan	-7.71114	112.87194	8	
+Kantor Sekretariat PPDI Kabupaten Pasuruan	Jl. Raya Pasuruan No.KM9 RT.02, RT.02/RW.01	-7.70012	112.86549	8	
+Ngglethek Cafe Official	Jalan Sidorejo, Pasuruan	-7.70542	112.87312	8	f
+PT. Nestle Indonesia	Jalan Raya Malang No.Km. 9 5, Pasuruan	-7.70555	112.86069	7	
+Makmur Jaya Sembako	Sladi Kemparan, Sladi, Kec. Kejayan, Pasuruan	-7.70015	112.87112	7	f
+SMA Negeri 1 Kejayan	Jalan Kabupaten, Lawang, Pasuruan	-7.70332	112.87366	7	
+Pp Tegalrejo	Jalan Dusun, RT.04/RW.01, Pasuruan	-7.71211	112.86663	6	m
+PT. Gema Ista Raya	Jl. Tembero No.17, Pasuruan	-7.70350	112.86270	6	
+Warung Kopi Bla Bla Bla	Pasuruan	-7.70007	112.87498	6	c
+Kolam pancing putri complong	kejayan, Pasuruan	-7.70802	112.87151	6	
+RA & MI Intibahul Ulum	ketangirejo, kejayan, Pasuruan	-7.71596	112.87987	5	
+SMP Negeri 1 Kejayan	Jl. Raya Tanggulangin No.11, Pasuruan	-7.70244	112.86219	5	
+Rumah Makan Marinda	Jl. Raya Kejayan No.9, Pasuruan	-7.70015	112.86694	5	f
+POLSEK Kejayan	Pasuruan	-7.70012	112.87280	5	
+Karet ban kursi sofa	Perum pondok mentari Blok L/04, Pasuruan	-7.70249	112.87566	5	
+Marinda Restaurant	Pasuruan	-7.70027	112.86544	5	f
+Ruko BUMDES Tanggulangin	Pasuruan	-7.70433	112.86131	4	
+mushola almubarok	Jl. Raya Tanggulangin, Pasuruan	-7.70009	112.87479	4	m
+Pondok Mentari	Pasuruan	-7.70201	112.87619	4	
+Warung H. Rochman	Jalan Dusun Temborejo, RT.01/RW.03, Pasuruan	-7.70551	112.86066	4	f

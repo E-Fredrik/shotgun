@@ -1,0 +1,15 @@
+SMP Negeri 1 Gayam	Jalan Rajekwesi 1, Bojonegoro	-7.17338	111.71793	9	
+SMA Islam Nurul Ulum Gayam	Jl. Raya Gayam No.160, Bojonegoro	-7.17561	111.71584	8	
+BMT NU NGASEM Cabang Gayam	Jl. Raya Gayam No.01, Bojonegoro	-7.17230	111.71579	8	a
+Desa Ringintunggal Kec Gayam	Jl. Raya Gayam KM.4 Desa Ringintunggal, Bojonegoro	-7.17048	111.71572	8	
+UD Lestari	Jl. Raya Gayam RT.24 RW.06 Katur, Bojonegoro	-7.17269	111.71577	8	
+Warung ucup	Gayam	-7.16097	111.70378	7	c
+Puskesmas Gayam	Jalan Raya Gayam	-7.17340	111.71600	7	
+Yayasan Kyai Ghufron	Rt 14 Rw 07 Begadon Gayam, Kecamatan Ngasem	-7.16113	111.70403	7	
+Kali Singkil (vattendrag)		-7.17806	111.70528	7	
+LK Farm Bojonegoro	Desa Tanggungan Kecamatan Ngraho, Bojonegoro	-7.17603	111.71253	7	
+Polsek Gayam	Bojonegoro	-7.17710	111.71559	5	
+Toko Ratna	Brabowan, RT.08/RW.02, Gayam	-7.17812	111.70076	4	
+UD Fajar 2	Bojonegoro	-7.16582	111.71687	3	
+TPQ Al Hidayah Begadon	Begadon, Punggur	-7.16052	111.70387	3	
+Ezy teaMLo	8f8d811b5a32c61	-7.17994	111.70343	3	s

@@ -1,0 +1,496 @@
+Aston Gresik Hotel & Conference Center	Jl. Sumatra No.1-5, Gresik	-7.15761	112.61613	9	
+Aston Madiun Hotel & Conference Center	Jl. Mayjen Sungkono No.41, Madiun Kota	-7.63911	111.51395	9	
+Aston Jember Hotel & Conference Center	Jl. Sentot Prawirodirdjo No.88, Jember	-8.18141	113.68708	9	
+Palm Park Hotel & Convention	Jl. Kapas Krampung No.45, Surabaya	-7.24757	112.75832	9	
+HARRIS Hotel & Conventions Bundaran Satelit	Jl. Mayjen HR. Muhammad No.2A, Surabaya	-7.28635	112.70270	9	
+Aston Banyuwangi Hotel and Conference Center	Jl. Brawijaya, Banyuwangi	-8.21990	114.35297	9	
+Aston Sidoarjo City Hotel & Conference Center	Jl. Kahuripan Raya No.14, Sidoarjo	-7.43505	112.69441	9	
+HARRIS Hotel & Conventions Malang	Ahmad Yani Utara, Jl. Riverside Blk. C No.1, Malang Kota	-7.92591	112.64469	9	
+The Aliante Hotel and Convention Center	Jalan Aries Munandar 41, Malang	-7.98150	112.63481	9	
+Jawa Dwipa Heritage Resort and Convention	Jl. Raya Solo - Tawangmangu No.KM. 34, Karanganyar	-7.63784	111.10316	9	
+HARRIS Hotel and Conventions Gubeng - Surabaya	Jl. Bangka No.08-18, Surabaya	-7.27263	112.74920	9	
+Royal Tretes View Hotel and Convention	JL. Gajahmada No.6-7, Pasuruan	-7.70127	112.63609	9	
+Sekawan Coffee Concept	Jl. Niaga Gapura No.1, Surabaya	-7.28246	112.65791	9	f
+Confera Social Eatery	Jalan Puri Widya Kencana 3, Surabaya	-7.29256	112.65472	9	f
+Ijen Suites Resort & Convention	Jl. Ijen Nirwana Raya Blok A No. 16, Malang Kota	-7.98082	112.61553	9	
+Dewarna Hotel and Convention	Jl. Veteran No.55, Bojonegoro	-7.16198	111.89755	9	
+PP. Miftahul Ulum Al-Islamy Congaban	Jalan KH Ahmad Dahlan 374, Bangkalan	-7.20999	113.02664	9	
+Jambuluwuk Convention Hall and Resort	Jl. Trunojoyo No.99, Batu	-7.86763	112.49935	9	
+The Singhasari Resort and Convention Batu	Jl. Ir. Soekarno No.120, Batu	-7.89372	112.54976	9	
+SNF Consulting	Sinarmas Land Plaza, Jl. Pemuda No.70 Lt. 9#916, Surabaya	-7.26524	112.74720	9	
+EECC Effective English Conversation Course	Jl. Flamboyan No.109, Kediri Kabupaten	-7.75831	112.19112	9	
+Airlangga Convention Center	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.26454	112.78393	9	
+Aston Mojokerto Hotel and Conference Center	Jl. Totok Kerot No.51, Mojokerto Kabupaten	-7.49721	112.44040	9	
+Barn Meeting and Convention	Jl. KHR Abdul Fattah, Tulungagung	-8.05412	111.89470	9	f
+Communicate Equip Connect	Jalan Satelit Utara 6 2, Surabaya	-7.27670	112.69409	9	
+PT Atlantic Container Line	Ruko Grand Sungkono, Jl Raya Jl. Dukuh Kupang Barat I No.49E, Surabaya	-7.28743	112.70921	9	
+Wahana Graha Container	No.10a pojok, Jl. Tambak Osowilangun, Surabaya	-7.21602	112.65689	9	
+Confera Social Eatery	Jalan Puri Widya Kencana 3, Surabaya	-7.29215	112.65305	9	f
+Consina Store Jember	Jalan Jendral Ahmad Yani No.22, Jember	-8.17252	113.70335	9	
+SAK Connect	Jalan Ahmad Jais 34, Surabaya	-7.25448	112.73809	9	
+Mirabell Hotel and Convention Hall	Jl. Panglima Sudirman No.39A, Malang Kabupaten	-8.11469	112.57541	9	
+Confit Resto	Jalan Kartini 69, Surabaya	-7.27926	112.73632	9	f
+Bac Buz Auto Concept	Perumahan, Jl. Jetis Karya Jalan Jetis Tama No.49, Mojokerto Kabupaten	-7.42251	112.46976	9	
+PT Premier Consult Indonesia	Tunjungan Plaza 6, Pakuwon Tower Jl. Embong Malang No.21-31 , Surabaya	-7.26104	112.73837	9	
+Zam Zam Hotel and Convention	Jl. Abdul Gani Atas, Batu	-7.88409	112.51768	9	
+PT Lisa Concrete Indonesia	Jl. Kupang Jaya No.1 E, Surabaya	-7.27537	112.70454	9	
+Savana Hotel & Convention	Jl. Letjen Sutoyo No.30-34, Malang Kota	-7.96247	112.63627	9	
+Kayu Contemporary Japanese Restaurant	Gedung Srijaya, 5 Srijaya Jl. Mayjen Sungkono, Surabaya	-7.28735	112.70643	9	f
+The Atjeh Connection	Jl. Arjuno No.15, RT.004/RW.07, Surabaya	-7.25852	112.72737	9	f
+Consina Ngagel	Ngagel Jaya Selatan St No.163-165, Surabaya	-7.29353	112.76024	9	
+Convention Hall Sun City Mall	SunCity Mall, Lt. 3, Sidoarjo	-7.44940	112.71108	9	
+Container Cafe Laki Laki	Jl. Pelita No.9, Bondowoso	-7.92827	113.82207	9	c
+Tunjungan Plaza Convention Hall	Tunjungan Plaza, Jl. Basuki Rahmat No.107, Surabaya	-7.26320	112.73954	9	
+Conato Bakery	Jalan Gajah Mada Jember Kidul Kaliwates Kb. Kidul Jember Kid	-8.17249	113.69304	9	f
+Edy Convention Center	Jl. Basuki Rahmat No.93-105, Surabaya	-7.26963	112.74175	9	
+KURNIA Convention Hall	Jl. Ir. Soekarno, kel. Beran, kec. Ngawi, Jawa Timur 63216, 	-7.42580	111.43394	9	
+De Wahyu Hotel and Convention	Jl. Panglima Sudirman No.85, Batu	-7.86834	112.51675	9	
+Concordia Premier Lounge	Bukit Golf Internasional 2, Surabaya	-7.38323	112.77642	9	
+K&F Concept Authorized Shop	Regency One Bandulan G4, Lt.2, Malang Kabupaten	-7.97861	112.59795	9	
+Mabes Convention Center	Jalan Kapten Mulyadi 17, Karanganyar	-7.59578	110.93626	9	
+Conwood Malang	Jl. Istana Dieng Utara I No.7, Malang Kota	-7.97589	112.60152	9	
+Honshu Air Conditioner	Angtropolis Margomulyo 46, Jalan Margomulyo, Surabaya	-7.23556	112.68330	9	
+Satukata Exhibition Contractor	Komp. Ruko Pattimura Indah, Jl. Patimura kavling 19, Malang Kota	-7.97382	112.63551	9	
+The Alana Hotel & Convention Center Malang	Jl. Ahmad Yani No.12, Malang Kota	-7.94386	112.64171	9	
+Connect Automation Indonesia	Rungkut Industri III/37, Surabaya	-7.33580	112.76004	9	
+Dch Racing Concept	Jl. Raya Kedundung, Sampang	-7.11684	113.32103	9	
+Concerto Surabaya	Jl. Sukosemolo No.12, Surabaya	-7.30107	112.78030	9	
+Sate Kambing Congap Kayumas	Congapan Kayumas, Desa Lamongan, Kec. Arjasa, Situbondo	-7.73551	114.14774	9	f
+Royal Hotel & Convention Tretes	Jalan Gajah Mada 10, Pasuruan	-7.64464	112.89873	9	
+Counter HP and Accessories Constity Cellular	Jl. Purwantoro - Bulukerto, Wonogiri	-7.84473	111.26201	9	
+Gladiol Convention Hall	Jl. Imam Bonjol No.1a, Sidoarjo	-7.40484	112.67498	9	
+Green Hill Hotel and Conventional Center	Jalan Raya Rembangan 99, Jember	-8.12909	113.72543	9	
+Royal Thai Consulate	Jl. Perak Timur No.56, Surabaya	-7.22926	112.73008	9	
+Central Console Games	Jl. Slamet Riyadi Ruko Jaya Grand No.10, Madiun	-7.62684	111.53791	9	
+Sego Contong Bltar	Jalan Tanjung 1, Blitar	-8.09631	112.14014	9	f
+Media Congkop Pakes	Jl. Pakes Timur, Pakes, Panaan, Palengaan, Kabupaten Pamekas	-7.15811	113.47556	9	
+Pyramid Event Contractor	Jalan Kemlaten Baru 16, Surabaya	-7.32788	112.70522	9	
+Concerto Malang - Bengkel Audio dan Peredam Mobil	Jl. Ciliwung No.57a, Malang Kota	-7.95406	112.64404	9	
+Kedai Conel UNS	No Jl. Kartika No.8, Surakarta	-7.55184	110.86315	9	f
+PT. Karunia Mandiri Consultant	Jalan Kedung Asem 47, Surabaya	-7.31867	112.77603	9	
+Streetrock Concept Store	Kelurahan Urangagung RT 01 RW 01 No. 27, Sidoarjo	-7.43043	112.66721	9	
+Distributor Coolbox, Keranjang dan Container Plastik CV Arkha Bangun S	oma pesona buduran, Jl. Raya Perum Blk. G No.1 No.2, Sidoarjo	-7.42581	112.69616	9	
+Mitra Bayu Air Conditioning	Jl. Ir. Soekarno Hatta, RT.1/RW.2, Tulungagung	-8.06359	111.87156	9	
+Nurosoft Consulting | Software House Surabaya | Odoo Partner Indonesia	Jln. Margorejo Indah XV Blok C 814, Surabaya	-7.31620	112.74633	9	
+Consina Kawi	Kawi St No.39-A1, Malang Kota	-7.97734	112.62258	9	
+conecone95	Jl. Brawijaya No.137 Mangunrejo, Tulungrejo, Pare, Kediri	-7.75565	112.17921	9	f
+Jember Pest Control	Perum Ataya Residence - Mumtazah. 05, Jl. Kasuari No.22, Jember	-8.15199	113.68256	9	
+Container Kebab	SPBU Sooko, Mojokerto Kabupaten	-7.48345	112.42788	9	f
+Percetakan Connect Printing	Jl. SDN No.35 A, Sidoarjo	-7.39882	112.70769	9	
+Angkringan Cak Cono Pkbgk	Jalan Rungkut Menanggal Harapan 15, Surabaya	-7.33517	112.77604	9	c
+Meta Power Consultant	Jl. Kijogotoyo RT.7/RW.2, Sidoarjo	-7.39414	112.78401	9	
+MMP Consulting	Jl. Perkutut Jl. Perum UNS V Palur No.B5, Karanganyar	-7.55118	110.87851	9	
+Consina Dharmahusada	Jalan Dharmahusada 2 69, Surabaya	-7.26581	112.76165	9	s
+BK3S Convention Center	Jalan Raya Kendangsari 10, Surabaya	-7.32911	112.74805	9	
+Converse	Jalan Dr Ir Haji Soekarno 178, Surabaya	-7.27616	112.78181	9	
+Conato Bakery and Cafe	Jalan Raya, Banyuwangi	-8.30416	114.29657	9	f
+Beta Construction Surabaya	Jl. H. Syukur VI Kavling Blok A, RT.02/RW.16, Sidoarjo	-7.37355	112.74951	9	
+Convention & Exhibition Hall TP 3 Lt. 6	Jalan Basuki Rachmad, Surabaya	-7.26307	112.73895	9	
+Bimbel Congruent	Perumnas No.8 Blok J, Nganjuk	-7.62844	111.89555	9	
+Bengkel las fauzan construction	ds kedung mentawar.,jl raya kabuh sukorame, Lamongan	-7.35211	112.16141	9	
+Play Box Container	Jalan Industri 132, Sidoarjo	-7.41867	112.70744	9	
+Balai Desa Condro	Jalan Raya Condro 56, Lumajang	-8.22585	113.13136	9	
+Condro - Pasirian	Jalan Raya No. 56 Condro - Pasirian, Lumajang	-8.22374	113.14154	9	
+Bengkel las fauzan construction	ds kedung mentawar.,jl raya kabuh sukorame, Lamongan	-7.35165	112.15867	9	
+U.S. Consulate General Surabaya	Jalan Raya Bungkal 2, Surabaya	-7.27460	112.65321	9	
+PT. Tectonia Grandis Contractor	Jl. Gayungsari Tim. X No.2, Surabaya	-7.33782	112.72255	9	
+syandana construction	Jalan Pisang Kipas 35A, Malang	-7.94234	112.61633	9	
+Concrete Batu	Jl. Semeru, Batu	-7.83374	112.52180	9	c
+PT Global Contromation Indonesia	Jl. Raya Dupak No.135-137, Surabaya	-7.24509	112.72372	9	
+Inter-Continental Optic	Jalan S Wiryopranoto 2, Malang	-7.98470	112.63083	9	
+Convo Coffee	Jl. Jayabaya No.14, Jombang	-7.54683	112.23745	9	c
+Concordia Bluesky Premium Lounge	Terminal 2, Sidoarjo	-7.38304	112.77462	9	
+PT. Majoin Coness Indonesia	Jl. Teluk Cendrawasih No.1 65126, Malang Kota	-7.92784	112.64978	9	
+Conductorjasa Suryapersada, PT	Jalan Rungkut Industri 3 iv/18, Surabaya	-7.33353	112.75526	8	
+PT. Assa Printing & Converting	Jl. Adi Kurnia No.91A, Malang Kabupaten	-8.13247	112.58337	8	
+K-conk Nasi Goreng	Jl. R.E. Martadinata No.45, Malang Kota	-7.98916	112.63499	8	f
+Diro Karya Construction	Jalan Simpati II 19, Malang	-7.88622	112.67413	8	
+Phase Delta Control. PT	Jalan Rungkut Industri Raya 21, Surabaya	-7.31243	112.77109	8	
+Mobile Connection Surabaya	WTC SBY, Jl. Plaza Boulevard, Surabaya	-7.26278	112.74810	8	
+Howard Consultant	Jl. Raya Wonorejo, Ruko Regency One, Kav - 2, Surabaya	-7.31155	112.79437	8	
+GKB Convex	Karanggondang Yosowilangun Manyar, Gresik	-7.14972	112.61333	8	
+JASA IBU Air Conditioner	Jl. Kusuma Admaja no.04 Sidoarjo Pacitan	-8.19586	111.10686	8	
+Converting line E pt.Trias sentosa.Tbk	Keboharan krian, Sidoarjo	-7.41197	112.57777	8	
+A.F Kaplale and Associates Advocates and Legal Consultants	Sidoarjo	-7.44700	112.71895	8	
+Hnf Concept	Jl. Untung Suropati No.75, Surabaya	-7.28472	112.73616	8	
+Momentum Coffee Lab and Consultant	Jl. Kav. DPR IV No.15, Sidoarjo	-7.43900	112.71078	8	c
+CV Wahana Graha Container	Jalan Tambak Osowilangun 10, Surabaya	-7.21814	112.65318	8	
+Q-International Consulting	Jalan Ketintang Baru VII/3, Surabaya	-7.32258	112.72482	8	
+Sdn Condong I	Jl. Raya Condong, Probolinggo	-7.86735	113.37601	8	
+Bakso Condong Raos Pak Lan	Jl. Raya Kedungsoko, RT 02/RW04, Tuban	-7.08469	112.13329	8	f
+PCD Concept	Jl. Raya Jemursari No.49, Surabaya	-7.32371	112.74045	8	
+Rantara Design Consultant Pasuruan	Jl. Hangtuah No.124, Pasuruan	-7.63033	112.90836	8	
+PT. Tukadmas General Contractors	JL Raya Jemur Sari, No. 76 Blok C9, Jemur Wonosari, Winocolo, Surabaya	-7.32334	112.74310	8	
+Central Container Consulindo	Jalan Jakarta Barat 1, Surabaya	-7.22232	112.73430	8	
+CV. JR Construction	Jalan Syekh Jumadil Kubro 9, Mojokerto Kabupaten	-7.57117	112.38081	8	
+Go Connect	Graha Bukopin, Jl. Panglima Sudirman No.10-18, RT.000/RW.00, Surabaya	-7.26576	112.74490	8	
+EVO Concept Modification Center	Jl. Manggis, RT.03/RW.11, Magetan	-7.65545	111.32393	8	
+Rias Manten Condro Mustiko	Jl. Teuku Umar Gg. Kerinci No.34, Ngawi	-7.40087	111.44214	8	
+Taman Contong	Kepanjen Malang	-8.13262	112.57259	8	
+HD & Associates Advocates-Tax Lawyer-Consultant	Perumahan Kahuripan Nirwana 1, Sidoarjo	-7.43552	112.69228	8	
+Concept Autosound	Jl. Anjasmoro No.26, Malang Kota	-7.96668	112.62834	8	
+CONWAY. Coffee space by Bukit Delight	Jl. Joyo Agung No.1, Malang Kota	-7.93887	112.59032	8	f
+Continentals House of Beans	Jl. Raya Sumbersekar No.89, Batu	-7.91775	112.56742	8	c
+ConcepTalk	Bumi Pratama Asri No.B6, Surabaya	-7.34308	112.79975	8	
+Sekolah Dasar Negeri 2 Conto	Dalisemar, RT.5/RW.6, Wonogiri	-7.75946	111.20020	8	
+Idea Concept	Jl. Raden Patah No.17, Pasuruan	-7.64454	112.89732	8	
+Mandiri Duta Contractor	Jl. Nginden Intan Sel. No.49-E, Surabaya	-7.30758	112.76923	8	
+Lion Parcel Consolidator Malang	Jl. Merbabu No.11A, Malang Kota	-7.96879	112.62558	8	
+The Singhasari Convention Hall	The Singhasari Resort, Jalan Raya Beji 120, Batu	-7.89410	112.54923	8	
+Connect Media Network	Jalan Ngagel Jaya Tengah VI 7, Surabaya	-7.29045	112.75297	8	
+Bagaskara Prima Consultant	Jl. Purubaya I No.19, Magetan	-7.63542	111.32825	8	
+Warung Giras Container	Jl. Raya Kediri - Pare No.50, Kediri Kabupaten	-7.81120	112.08028	8	c
+Conato Cafe & Bakery	Jl. Diponegoro, Bondowoso	-7.91132	113.82107	8	c
+JPC Training and Consultancy	Jl. Candi Mendut Bar. VI-E No.9, Malang	-7.94006	112.62769	8	
+ConfiDental Suhat - Klinik Gigi & Dokter Gigi Malang	Jalan Soekarno Hatta No.44, Mojolangu, Kecamatan Lowokwaru, Kota Malang	-7.94356	112.62058	8	
+ConfiDental Alumunium - Klinik Gigi & Dokter Gigi Malang	Jalan Aluminium No.9, Purwantoro, Kecamatan Blimbing, Kota Malang	-7.95364	112.64645	8	
+ConfiDental Sigura-gura - Klinik Gigi & Dokter Gigi Malang	Jalan Sigura - Gura, Sumbersari, Kecamatan Sukun, Kota Malang	-7.95680	112.60582	8	h
+Confidental W.R. Supratman - Klinik Gigi dan Dokter Gigi Malang	Jalan Wage Rudolf Supratman No.Kav.6, Rampal Celaket, Kecama, Kota Malang	-7.96620	112.63749	8	h
+ConfiDental Madiun - Klinik Gigi & Dokter Gigi Madiun	Jalan Panglima Sudirman No.73, Kejuron, Kecamatan Taman, Kota Madiun	-7.63112	111.52429	8	
+Sales Consultant Jeep Indonesia - Surabaya	Jalan Raya Jemursari No 339 Surabaya	-7.31027	112.75803	8	
+PT.Environeer (Connect Automation) - Conveyor Surabaya	Jalan Rungkut Industri III No.37, Kota Surabaya	-7.33569	112.76003	8	
+ConfiDental Sukun - Klinik Gigi & Dokter Gigi Malang	Jl S. Supriadi, Sukun, Kecamatan Sukun, Kota Malang	-8.00129	112.61795	8	h
+ConfiDental Kepanjen - Klinik Gigi & Dokter Gigi Malang	Jalan Kawi No.37, Banurejo, Kepanjen, Kecamatan Kepanjen, Kabupaten Malang	-8.13192	112.56887	8	
+LSJ Container - Ekspedisi Container Surabaya	Jalan Brigjen Katamso 6, Sidoarjo	-7.35031	112.75370	8	
+People Development Consulting	Jl. Raya Nginden No.3 Kav.10, Surabaya	-7.30010	112.76225	8	
+Pt. Conbloc Indotama Surya	Jalan Raya Surabaya Malang Km 65, Pasuruan	-7.80883	112.73445	8	
+INSIS Consulting	Graha Bumiputera, Jl. Raya Darmo No.155-159 8th floor suite , Surabaya	-7.29765	112.73928	8	
+CV. Adisatya It Consultant	Jalan Pamenang IV Perumahan Katang A6, Kediri Kabupaten	-7.80399	112.04411	8	
+Aditya Matic Concept	Jl. H. Abdul Rahman, Sidoarjo	-7.37100	112.76140	8	
+Indo.container	Jalan Industri 132, Sidoarjo	-7.41927	112.70881	8	
+Mansyaul Ulum Congkop	Pamekasan	-7.07492	113.44984	8	
+Confetti Ice Cream	Jl. Galunggung No.58K, Malang Kota	-7.96781	112.61361	8	f
+Javanesia Concept	Ruko Dumillah park, Jl. Slamet Riyadi no 5-6, Madiun Kota	-7.62758	111.53834	8	
+Wellner Consulting Surabaya	Pakuwon Center, Jl. Embong Malang No.1, RT.Lt. 23/RW.5, Surabaya	-7.26180	112.73928	8	
+Conter Paseseh Cellular	Jl, Bangkalan	-6.89152	113.08458	8	
+Cv.Murni Abadi Container	JL. Segoro Madu Kebomas, Gresik	-7.18647	112.64239	8	
+Maju Kawan Technindo - MK-Tech Fabrikasi Trolley, Tangki, Conveyor	Jalan Rambutan III 8, Sidoarjo	-7.37212	112.78167	8	
+Concordia Lounge	Jl. Raya Ir. H.Juanda, Sidoarjo	-7.37477	112.79533	8	
+Nasi Kuning Contong Bu Digdo	Jalan Kusuma Bangsa 52, Jombang	-7.54686	112.22939	8	f
+Aura Statistics Consultant	Jalan Manggar 50 C-1, Malang Kota	-7.95382	112.63033	8	
+Consol Indonesia	Jalan Wadung Asri 46, Sidoarjo	-7.34670	112.76791	8	
+Pasar Condong	Jl. Raya Condong No.56, Probolinggo	-7.87067	113.37698	8	f
+Concrete Batu	Jl Semeru, Batu	-7.86922	112.52791	8	f
+Tk Desa Conto	jl.setumpang km1, nglarangan, Wonogiri	-7.75518	111.20466	8	
+Gemini Steel Construction	Jl. Raya Darmo Permai Tim. No.8, Surabaya	-7.28556	112.70197	8	
+Condro Wulan Hostel	Jl. Band. Palmerah No.L 37 B, Malang Kota	-7.99433	112.68008	8	
+Convention Hall Arif Rahman Hakim Surabaya	Jalan Arief Rahman Hakim 131, Surabaya	-7.28862	112.78359	8	
+PT JTM General Contractor	Jalan Graha Permata Indah 28, Jember	-8.19772	113.72010	8	
+Connie Petshop Madiun	Madiun	-7.62016	111.54839	8	
+Ajay Construction	Jl. Slamet Riyadi, Rembang	-6.73482	111.34496	8	
+Sekolah Silat Condrogeni	Kates Pacewetan Pace, Nganjuk	-7.67266	111.94714	8	
+Conato Bakery	Jl. Basuki Rahmat, Situbondo	-7.70411	114.01093	8	f
+Bagus Convection Lamongan	Desa sedayulawas, Kecamatan Brondong, Kabupaten Lamongan, Pr	-6.88229	112.26698	8	
+Conpanna Kaffe	Jalan Ikan Kakap Gang I 17, Malang	-7.92942	112.62936	8	c
+Connect Printing	Jl sdn no 35, Sidoarjo	-7.44733	112.71661	8	
+Conato Cafe Bakery	Depan Roxy Mall, Jl. Jenderal Ahmad Yani No.21-23, Banyuwangi	-8.21747	114.36954	8	f
+Convention Hall SLG	Jl. Raya Tugurejo, Kediri Kabupaten	-7.81633	112.06068	8	
+Kantor Moch. Taufiq Hidayah & Patners Lawfirm - Advocate & Legal Consu	Jalan Dandang Gendis 94, Kediri	-7.81815	112.04424	8	
+Capital O 887 Green Hill Hotel And Convention Center	Jl. Raya Rembangan No.99, Area Sawah/Kulon, Baratan, Patrang	-8.12898	113.72541	8	
+OYO Homes 91095 Desa Wisata Conto	Bulukerto, Wonogiri, Jawa Tengah, Indonesia, Wonogiri	-7.75496	111.20462	8	
+Bumi Contractor	Jalan Bendo Niten 65, Sidoarjo	-7.37817	112.65092	7	
+Converse	OLYMPIC GARDEN MALANG, Kawi St No.24 LT 1 UNIT 44-45	-7.97654	112.62375	7	
+English Conversation Class in Sidoarjo	Jalan Trunojoyo 27, Sidoarjo	-7.44802	112.72324	7	
+Conato Bakery & Cafe	Seberang SMA Muhammadiyah 3, Jl. Gajah Mada No.129, Banyuwangi	-8.36345	114.15244	7	f
+Container Kebab Baba Rafi Tropodo	Jl. Raya Tropodo No.36, Sidoarjo	-7.36525	112.76391	7	f
+Sentra Wisata Kuliner Convention Hall	Arief Rahman Hakim No.131, Surabaya	-7.28943	112.78348	7	f
+Pergudangan St Pasarturi_office Container Surabaya	Surabaya	-7.24683	112.73076	7	
+Soto Ayam Kampung Condong Raos	Jalan Raya Dusun Gatak No.42, RT./RW/RW.01/01, Tulungagung	-8.06958	111.84883	7	f
+Condominium Graha Family - Regency Pool	Graha Family, Surabaya	-7.30943	112.69645	7	
+New Sari Utama Convention Hall	Jember	-8.18873	113.65597	7	
+Bumi Contractor	Jl. Bendo no 62 rt 2 rw 1 Bringinbendo, taman, Sidoarjo, Jaw	-7.37291	112.65047	7	
+Conato Cafe	Toko Jember, Jalan Letjen Suprapto 108	-8.17584	113.68513	7	c
+Bengkel YZR Concept	Jalan Sunan Giri 168, Gresik	-7.17065	112.63169	7	
+Conter Mandiri Cellx Moropelang	Jln Raya Moropelang, Lamongan	-7.09956	112.24418	7	
+Converse	Jl. Jenderal Basuki Rachmat No.8-12, Surabaya	-7.26344	112.74026	7	
+Conecworld Center	Jalan Ratna 14, Surabaya	-7.29095	112.74464	7	
+Dewi Sartika Convection	Jalan Dewi Sartika, Batu	-7.86970	112.52197	7	
+Concordia Blue Sky Premium Lounge	Jalan Raya Bandara Juanda 3, Sidoarjo	-7.34512	112.73967	7	
+Islamic Education Consultant	Jalan Dusun Krajan 4, Lumajang	-8.13447	113.25439	7	
+Contact X-tra Kursus Mengemudi	Perum taman gading No.bb 13, Jember	-8.19999	113.70509	7	
+Food Court Ringin Contong	Ringin contong, Jombang	-7.53934	112.23824	7	f
+Cv Widi Prakarsa Consulting	Jl. Raya Solo-Tawangmangu No.Km. 12, Karanganyar	-7.58748	110.92086	7	
+Condominium Graha Family - Regency Pool	Graha Family, Surabaya	-7.31249	112.69899	7	
+Adr Consulting Branch Office	Mojomulyo, Gg. 6, Kebayan 5, Sragen Kulon, Kec. Sragen, Kabu, Kecamatan Sragen	-7.43254	111.00970	7	
+Rantara Design Consultant Malang	Jl. Alpukat No.5, Semanding, Sumbersekar, Kec. Dau, Kabupate, Kecamatan Dau	-7.92227	112.57577	7	
+Adr Consulting	Jl. Raya Tlogomas No. 49, Tlogomas, Kec. Lowokwaru, Kota Mal, Kecamatan Lowokwaru	-7.93065	112.60291	7	
+Pest Control	Jalan I.R. Rais 50, RT.05/RW.04, Malang	-7.98352	112.62345	7	
+Ijen Suites Resort & Convention Malang	Jl. Ijen Nirwana Raya Blok A No. 16, Malang	-7.97243	112.62391	7	
+Consina The Outdoor Lifestyle	Jalan Mayjen Panjaitan No. 64B, Malang	-7.96021	112.62550	7	
+Sagara Interior Concept	001/001 dusun bedis desa Tawangrejo kecamatan Ngrambe Kabupa	-7.51662	111.19640	7	
+Jambuluwuk Batu Village Resort & Convention Hall	Jalan Trunojoyo 99, Batu	-7.86278	112.49231	7	
+PT Surya Rengo Containers	Jalan Raya By Pass Krian, Krian, Sidoarjo	-7.39853	112.58031	7	
+BRI UNIT CONDONG CATUR	Jl candi gebang no 215 karangasem, Yogyakarta	-7.52192	111.63589	7	a
+N.n Firdaus & Partners (Advocate And Legal Consultant) 0896-9999-9454 	JL.JARAK NO.25, JARAK KULON, JOMBANG	-7.59322	112.28088	7	
+CONEXIO LAW OFFICE	Perum Joyogrand Blok M 155, Kecamatan Lowokwaru	-7.94326	112.59544	7	
+Rdc Reborn Contractor	Graha Golf VI no 10, Kecamatan Pakis	-7.94592	112.67248	7	
+Randi Cones Indonesia	Jalan Sumberwaras 31A, Lawang, Malang	-7.84580	112.70427	7	
+Chery Car's Consultant	Jalan Jenggolo 7, Sidoarjo	-7.44057	112.72028	7	
+Warung Babi By Confit	Ruko Palma Galeria RB 5 No. 31, Kecamatan Benowo	-7.26173	112.63428	7	f
+Concessionaire Tirta Prima Rasa	Jl. Simopomahan No. 37P, Surabaya	-7.26607	112.70618	7	
+Converse	Pakuwon Mall Lt.1, Kecamatan Dukuhpakis	-7.28886	112.67577	7	
+Supermal Surabaya Convention Center	Pakuwon Mall, Surabaya	-7.29058	112.67458	7	
+ETW Carpet Consultan	PTC LG B5 no 15, Surabaya	-7.29083	112.67402	7	s
+Surabaya Convention Center	Jalan Mayjend. Jonosewojo 2, Surabaya	-7.29097	112.67379	7	
+Consulate of the United States of America	Jl. Citra Raya Niaga No. 2, Surabaya	-7.28372	112.64821	7	
+Indonesian Bistro by Confit	Jl. Boulevard Family Selatan, Wiyung	-7.29967	112.67673	7	f
+MC Vendor Concept - Jasa Konstruksi & Spesialis Aluminium	Kebraon I Gang Kali No. 71b, Karangpilang, surabaya	-7.33960	112.69981	7	
+Apollo Air Conditioner	Jl. Mayjend Sungkono Blok A4 No. 97, Surabaya	-7.29160	112.71619	7	
+Kedai Cemara Condong	Tengger Rejo Mulyo V, Kecamatan Benowo	-7.25602	112.65469	7	c
+consina surabaya	Ngagel Jaya Selatan 158, Surabaya	-7.25564	112.65652	7	
+Honshu Air Conditioner	Jalan Margomulyo 14, Surabaya	-7.24720	112.68153	7	
+Bengkel Anugerah Motor Racing Concept	Jalan Alun Alun Bangunsari Selatan 29, Surabaya	-7.23987	112.71694	7	
+Krengsengan Kepala Kambing Pak Wi Condongroso	Jalan Alun Alun Bangunsari Selatan 29, Surabaya	-7.23987	112.71684	7	f
+Artha raya consult	Ruko Raya Jemursari Kav.203 Blok D-01, Surabaya	-7.27321	112.73801	7	
+PT. Conductorjasa Suryapersada	Jl. Rungkut Industri IV/18, Surabaya	-7.28713	112.73923	7	
+Convention Hall	Jl. Arief Rahman Hakim No. 131-133, Surabaya	-7.28897	112.78381	7	
+Convention & Exhibition	Grand City, Surabaya	-7.26277	112.75079	7	
+Chalidana Group (Real Estate Contractor & Developer)	Jl. Raya Wiyung 101, Surabaya	-7.31364	112.70329	7	
+Spektra Business and Consultant	Jalan Kutisari IV 36, Surabaya	-7.33029	112.74374	7	
+PT Masaji Tatanan Container Depot Greges Jaya	Jalan Greges Jaya III No.2-4-6, Surabaya	-7.22513	112.69331	7	
+Cv Mulya Abadi Container	kalianak 66 E-1, Kecamatan Asem Rowo	-7.22218	112.70036	7	
+Daya Kobelco Construction Machinery Indonesia PT	Jalan Berbek Industri I 25, Surabaya	-7.33436	112.75120	7	
+Gg Printing Cong Alim	Jl. Sutarjo, Condong, Kecamatan Gading	-7.88297	113.37900	7	
+Kantor Lurah Alun-Alun Contong	Jl. Bubutan V No. 19, Surabaya	-7.25047	112.73734	7	
+SSO Conservatory	Manyar Rejo 1 No. 4, Surabaya	-7.29428	112.76408	7	
+Cipta Graha Consultant	Jl.Panglima Sudirman VI/134, Tulungagung	-8.05729	111.90954	7	
+Sego Contong	Jln.Tanjung 1,2,3, Blitar	-8.10242	112.15558	7	f
+Conato Cafe & Resto	Jl. Gajah Mada, Banyuwangi	-8.36361	114.15072	7	c
+Kedai Conel	Jl. Kabut, Surakarta	-7.55225	110.85729	7	f
+Great Wall - China Education Consultant	Kacapiring 16, Surabaya	-7.25964	112.75169	7	
+Convention Hall Letkol Dr. Rm Soebandi	Cangkring, Kecamatan Patrang	-8.15184	113.71195	7	
+Conato Cafe	Roxy Mall, Banyuwangi	-8.21819	114.36948	7	c
+Madina convention,hotel utami,surabaya	Sidoarjo	-7.38269	112.74567	7	
+Lost Control Tattoo	Jl. H. Winarto No.17-10, Kediri Kota	-7.82026	111.98858	7	
+Tycon Contractor and Property Consultant	Wa O&l2lllOO74O, Jl. Gayungsari I No.81, Surabaya	-7.33350	112.72074	7	
+Pelabuhan Container International Berlian Surabaya	Berlian Surabaya	-7.20648	112.72662	7	
+Biro Psikologi Ariva Consulta	Jl. H. Syukur V Gg. Mawar No.5, RT.25/RW.11, Sidoarjo	-7.37152	112.75091	7	h
+Ecological Observation and Wetlands Conservation - Ecoton	Gresik	-7.40064	112.52815	7	
+Conato Bakery	Gerdu Sempusari Kaliwates, Jember	-8.18414	113.66352	7	f
+Penghela,Bubutan, alun - alun contong	jl.penghela barat, Surabaya	-7.24934	112.73705	7	
+Kali Condrogeni		-7.85861	111.71805	7	
+contlo_id	Jalan Coklat 1, Malang	-7.94543	112.62058	7	c
+ANM Screenprinting and convection	jl.tengku umar ds.kayen kidul kec.kayen kidul kab.kediri. pa, Kediri Kabupaten	-7.75818	112.11780	7	
+Conato Cafe	Suncity Plaza, Jalan Pahlawan 51, Sidoarjo	-7.45490	112.72559	7	c
+Nature Conservation Forum Putri Menjangan	Pejarakan, geroggak, Buleleng, Bali	-8.13129	114.56483	7	
+cv.wahyu jaya contractor-supplier-manufacturing	Tambakan-gandusari-blitar	-8.05647	112.30254	7	
+Marketing Consultant - Papandayan Cargo	Jalan Pasar Wisata 1, Sidoarjo	-7.37252	112.76551	7	
+AGS Jaya Steel Construction Engineering	JL. Halim Perdana Kusuma Km 3,5, Ponorogo	-7.86633	111.52297	7	
+SIBEC Convention Hall	ITC Mega Grosir, Jl. Gembong No.20-30, Surabaya	-7.24222	112.74680	7	
+Dam Condong	Wonogiri	-7.81639	111.02139	7	
+Convention Hall TP 3 lantai 6	Tunjungan Plaza Lt.6, Surabaya	-7.26291	112.73914	7	
+EF Sinergy Consultant	Ruko Ketintang Residence, Jl. Ketintang Madya Cempaka No.3, Surabaya	-7.31995	112.71987	7	
+Foxel Consultant	Jl. Raya Semampir No.47a, Surabaya	-7.30698	112.77853	7	
+Spazio Condominium and Office Building	Lingkar Dalam Barat, Surabaya	-7.29472	112.68047	7	
+Spazio Condominium and Office Building	Lingkar Dalam Barat, Surabaya	-7.31225	112.65110	7	
+Yogaatma Consulting Psychology Sidoarjo	Jalan Desa Kepuh Kemiri 19, Sidoarjo	-7.47063	112.64783	7	h
+Spazio Condominium and Office Building	Lingkar Dalam Barat, Surabaya	-7.28919	112.67741	7	
+Grand City Convex, Surabaya	Surabaya	-7.26279	112.75082	7	
+Bengkel YZR Concept	Jalan Sunan Giri 152, Gresik	-7.16706	112.63783	7	
+Convention Hall PGRI Kabupaten Lamongan	Jalan Veteran 9a, Lamongan	-7.11660	112.42298	7	
+GRC Concept	Jombang	-7.57392	112.35163	7	
+Bakso Krikilan - Condong Raos	Krikilan, Banyuwangi	-8.30072	114.02890	7	f
+Brongkal Congkok Street	Malang Kabupaten	-8.18572	112.60867	7	
+Insumo Kediri Convention Center	Jl. Urip Sumoharjo No.90, Kediri Kota	-7.83147	112.00943	7	
+Rumah Busana Elok Convection	Jalan Raya Perak-Jombang 1	-7.57875	112.14767	7	
+Kay Container Surabaya	Jalan Kalianak Barat 60, Surabaya	-7.22942	112.70452	7	
+Gedung Continuing Program Development	Jalan Unesa IDB, Surabaya	-7.30216	112.67317	7	
+Harris hotel&convention malang	Sidoarjo	-7.39975	112.72379	7	
+Apotik Confi D	Jalan Teratai 38, Jombang	-7.53881	112.24398	7	h
+ERND Consulting	Perum Griya Shanta, Jl. Soekarno Hatta Blk. E No.315, Malang Kota	-7.94108	112.62405	7	
+Effective English Conversation Course	Jalan Flamboyan 109, Kediri Kabupaten	-7.75915	112.19484	7	
+continentals.id	Jl. Raya Sumbersekar No.89, Banjartengah, Sumbersekar, Kec. 	-7.93010	112.54932	7	c
+Mbah and Nyai Condrodipo	Jl. Mayjend Sungkono, Gresik	-7.16955	112.61748	7	
+Yayasan Tempursari Conservation Center-TCC	jalan tandean, no.3, RT/RW 03/01, dusun tempurjo, desa tempu	-8.28760	112.97517	6	
+Karunia Consultant	Tanjung Sari Baru, Gg. VIII HH No.32, Surabaya	-7.26639	112.69514	6	
+Hyundai Consultant Surabaya	Jl. Sulawesi No.33-37, Gubeng, Kec. Gubeng, Surabaya, Jawa T	-7.27617	112.74679	6	
+Kuliner Conan 1	Jl. Jawa No.6, Sidoarjo	-7.41898	112.72725	6	c
+Angkringan Contong	Jl. Raya Surabaya - Malang, Pasuruan	-7.69985	112.83532	6	c
+Surabaya convention hall	Jalan Arif Rahman Hakim, Surabaya	-7.28636	112.78082	6	
+Continuing Education Centre - Universitas Kristen Petra	Entrance Hall Petra Christian University, Gedung EH, Jl. Siw, Surabaya	-7.33892	112.73656	6	
+Bukit Zaitun Convention Hall	Jalan Indragiri 5, Batu	-7.86475	112.50941	6	
+Focus Trading Contractor, CV	Jalan Beringin 15, Surabaya	-7.25820	112.64711	6	
+Edlink & Connex International Education Consultancy	Jalan RA Kartini 39, Surabaya	-7.27921	112.73573	6	
+Amanah Consulindo Retail	Karang Malang 6, Sragen	-7.43746	111.02232	6	f
+Amanah Consulindo Retail	Karang Malang 6, Sragen	-7.44914	111.03111	6	f
+Yayasan Tempursari Conservation Center-TCC	jalan tandean, no.3, RT/RW 03/01, dusun tempurjo, desa tempu	-8.28545	112.97353	6	
+Sinar Jaya Abadi Surabaya Bangunan Teknik Supplier, Retail dan Consult	Jalan Iris 4, Surabaya	-7.25307	112.74841	6	
+Pondok Pesantren Raudlatul Falihin Congaban	desa congaban, Bangkalan	-7.13446	113.01455	6	
+Teknik Karya Bersama Pest Termite Control	RT.005/RW.001, Klutuk, Kramat Jegu, Kec. Taman, Kabupaten Si	-7.38495	112.63416	6	
+𝓒𝓞𝓝𝓣𝓔𝓝𝓣 𝓗𝓘𝓑𝓤𝓡𝓐𝓝 𝓢𝓞𝓤𝓝𝓓	Kediri	-7.74407	112.21073	6	
+HSC Net - PT High Speed Connection Network	Jl. Garuda 11 Lingkungan, Grobogan	-7.08138	110.88922	6	
+Convention Hall Universitas Narotama Surabaya	Jalan Arif Rahman Hakim, Surabaya	-7.28779	112.77650	6	
+Astoria Convention Hall	Jl. Empunala No.347, Mojokerto Kota	-7.46499	112.45094	6	
+Cahaya Mandiri Construction	Desa Jeli Kecamatan Karangrejo Kabupaten Tulungagung	-7.97142	111.91878	6	
+Bebek BALIBAR Prasmanan Alun-alun Contong-Kraton-Pasuruan	Jalan Raya Alun-Alun, Pasuruan	-7.69972	112.83364	6	f
+(JTCC) Jatim Transportation Control Center	Jalan Ahmad Yani 268, Surabaya	-7.34594	112.72742	6	
+(JTCC) Jatim Transportation Control Center	Jalan Ahmad Yani 268, Surabaya	-7.33451	112.73053	6	
+Contrast	Jalan Simo Sidomulyo VII/51, Surabaya	-7.26102	112.71371	6	
+Consulate General of People's Republic of China	Jl. Mayjen Sungkono No.105, Surabaya	-7.29108	112.71495	6	
+Confi-D Aesthetic Clinic	Jalan Raya Darmo 54, Surabaya	-7.29571	112.73945	6	
+The Congregation of the Evangelical Christian Church Archipelago Narwa	Jl. Selat Karimata No.01 E7, Malang Kota	-7.97980	112.65958	6	m
+Conquera Psikologi	Jalan Simo Gunung 20, Surabaya	-7.27042	112.71268	6	
+Dietindo Consulting & Catering	Kimia Farma, Jl. Bromo No.1, Malang Kota	-7.97884	112.62535	6	
+Dava Design and Construction	Jalan Sulawesi I No.11 GKB, Gresik	-7.15150	112.61504	6	
+Conk's Speed	Jl. Kyai Parseh Jaya No.65, Malang Kota	-8.01471	112.63510	6	
+Gitech Consultant - PT DNA Mitra Teknik	Jalan Gubeng Kertajaya I C 19, Surabaya	-7.27564	112.75120	6	
+Mambaul ulum lll congkak	Bira Timur Kel., Sokobanah, Sampang, Indonesia	-6.88848	113.40990	6	
+Contact: 0813-3568-0602, Harga Kambing Aqiqah Nganjuk	Jalan Baron 1, Nganjuk	-7.60560	112.05779	6	
+Contact: 0813-3568-0602, Harga Kambing Aqiqah Nganjuk	Jalan Baron 1, Nganjuk	-7.60649	112.06623	6	
+Depo Container Cdc 2, Surabaya	Jalan Tanjung Mas 112, Perak Barat, Krembangan, Surabaya	-7.22004	112.71954	6	
+CL Consulting	Ruko Surya Inti Permata, Jl. Jemur Andayani No.75 76, Surabaya	-7.33054	112.74110	6	
+DENDROBIUM Convention Hall	Kusuma Agrowisata Hotel, Batu	-7.88329	112.51580	6	
+LTI Container - Ekspedisi Surabaya	Jalan Tanjung Batu 21k, Surabaya	-7.22098	112.72652	6	
+Jember Putra Indonesia Condromowo	Sukorejo, Jember	-8.18355	113.72916	6	
+Tim contruksi	Jl. Raya Tubanan Lama I Gg. Melati, Surabaya	-7.27244	112.68070	6	
+Omah Bonsai Cong San Penjing	jl Raya tandonsentul Lumbang Probolinggo Jatim	-7.81752	113.07233	6	
+Enciety Business Consult	Jl. Manyar Tirtoyoso Utara V No.5 – 7, Surabaya	-7.28395	112.77227	6	
+Roastery by continentals	Jalan Joyo Sari 14, Malang	-7.94203	112.60030	6	c
+Amarta Hills Project Condotel	Jl. Abdul Gani Atas, Batu	-7.88926	112.51416	6	
+CV Panjang Sepasang Construction	Jalan Kaliurang 20, Jember	-8.17029	113.73300	6	
+XC-Contagion, SMAN 1 Pamekasan	Jalan Pramuka 2, Pamekasan	-7.15750	113.48270	6	
+Spot Specialist Outbound Training & Consulting	Rungkut Mejoyo Utara VI Blok AD No.28, Surabaya	-7.31794	112.76511	6	
+Confi-D Aesthetic Clinic	Jl. Raya Darmo 54-56, Ruko Darmo Square B-20, Surabaya : Jl.	-7.28438	112.74018	6	
+Concrete Batu	Jl. Semeru, Dusun Kungkuk, Desa Punten, Batu	-7.83776	112.52692	6	c
+Supermall Surabaya Convention Center, PTC	Matahari, Jalan Puncak Indah Lontar 2, Surabaya	-7.28743	112.76601	6	s
+Convention Hall Bali Barat National Park	Gilimanuk, Jembrana	-8.18870	114.44051	6	
+Honorary Consul of India (Konsul Kehormatan India)	Adhiwangsa Apartment B30, Tower, Jl. Bukit Darmo Boulevard, Surabaya	-7.28539	112.68153	6	
+STEV Mobile Connection SBY & SDA	jl cemengkalang no 87c\n, Surabaya	-7.26358	112.74783	6	
+SPOT (Specialist Consulting & Training)	Jalan Rungkut Mapan Utara 24, Surabaya	-7.33158	112.77673	6	
+Congregatio Missionis Kongregasi Misi	Jl. Kepanjen No.9, Surabaya	-7.24167	112.73625	6	
+PT. Conbloc Indonesia Persada	Gedung Sentra Niaga Utama, Jl. Raya Made, Surabaya	-7.29230	112.63538	6	
+PT. Wijaya Kusuma Contractor	Jalan Ngagel Jaya Selatan I 14, Surabaya	-7.29264	112.75517	6	
+Gedung Convention Hall ex UPB	Jalan Arif Rahman Hakim, Surabaya	-7.28911	112.78466	6	
+Honorary Consulate of San Marino in Surabaya - Indonesia	Jalan Mayjend Jonosewojo 3, Surabaya	-7.28539	112.68153	6	
+Barata convention Hall	Tulungagung	-8.06182	111.89911	6	
+The Randezvous Convention Center	Jalan Raya Sukomanunggal, Surabaya	-7.27521	112.69821	6	
+Surabaya Construction Equipment	Jalan Perumahan Park Blok K1 41D/14, Sidoarjo	-7.44783	112.75382	6	
+Tritunggal Cipta Consultindo (TCC)	Jalan Simpang Bunga Hopi 2, Malang	-7.96113	112.65028	6	
+DS Consulting	Jalan Simpang D Tamur 1, Malang	-7.97103	112.66476	6	
+Connectpedia	G Walk 1, Surabaya	-7.29050	112.65497	6	
+Prajnawisesa Consultant	Jalan R Panji Suroso 15, Malang	-7.97778	112.62801	6	
+Auto show plaza tunjungan convention hall	Surabaya	-7.27002	112.72999	6	
+Energy Engineering and Environmental Conditioning Laboratory	Jalan Teknik Komputer 1 204, Surabaya	-7.28372	112.79646	6	
+Convention Hall TP Lt.6 Surabaya	Jalan Basuki Rahmat, Surabaya	-7.26333	112.74055	6	
+The Sterling Condominium Bali	Jalan Diponegoro 196, Surabaya	-7.28084	112.73112	6	
+MTs. MU Congkop Nagasari	Sampang	-7.05446	113.39426	6	
+The Next Pathway Indonesia - Overseas Education Consultancy	Jl. Manyar Kertoarjo V No.24-26, Surabaya	-7.27772	112.76566	6	
+Convention Royal Hall Citra Harmoni (GOR Toya)	Citra Harmoni, Sidoarjo	-7.37757	112.64345	6	
+Agrie Conservation	Perumahan Gresik Kota Baru, Jl. Serutu No.2	-7.15707	112.61537	6	
+Dyandra Convention	Jalan Basuki Rahmat 93, Surabaya	-7.27387	112.74345	6	
+Law Firm & Legal Consultants Imam Hidayat & Partners	Jalan Ahmad Yani Utara 34, Malang	-7.92704	112.64986	6	
+Radhika Consulting & Personal Development	Rafalia Residence E-2 Lawang, Kab. Malang	-7.82262	112.68488	6	h
+RUMAH BASMALAH, Architech & Contractor	Dusun Ngerco Jalan Raya Indomaret No.65, RT.02/RW.02, Jombang	-7.46192	112.34258	5	
+Ascent Premiere Hotel & Convention Malang	Jalan Kolonel Sugiono 6, Malang	-8.01049	112.62965	5	
+The Sterling Condominium Bali	Jalan Diponegoro 196, Surabaya	-7.27781	112.72929	5	
+Contact: 0813-3568-0602, Harga Kambing Aqiqah Nganjuk	Jalan Baron 1, Nganjuk	-7.60449	112.04459	5	
+PT. Nitama - Hot Dip Galvanizing and Construction Industry	Jl. Tawang Suko, Madiun	-7.60764	111.54349	5	
+Lounge & Food Container	Jalan D I Panjaitan 1, Lumajang	-8.13513	113.21906	5	
+Genzius Consultant	Jalan Basuki Rahmat 45, Surabaya	-7.27170	112.74178	5	
+Wahana Cipta Concretindo PT	Jalan Rungkut Mapan Utara 5, Surabaya	-7.33183	112.77789	5	
+Wahana Cipta Concretindo PT	Jalan Rungkut Mapan Utara 5, Surabaya	-7.32964	112.78459	5	
+Patra Jasa Convention Hotel Semarang	Jl.Sisingamangaraja Semarang, Surakarta	-7.56320	110.85323	5	
+Master Control Room KOMPASTV Surabaya	Jalan Raya Dukuh Kupang Barat 109, Surabaya	-7.28559	112.70827	5	
+Daya Kobelco Construction Machinery Indonesia PT	Jalan Rungkut Industri 3 9, Surabaya	-7.33516	112.75771	5	
+Radhika Consulting & Personal Development	Jalan Pilang 3, Malang Kabupaten	-7.88068	112.70067	5	h
+Contrast Noblast II	Jl. Mawar Gang Buntu, Jember	-8.16154	113.70516	5	
+CV. KARYA BAJA Contractor	Jalan poros utama no. 28 Desa Sendangharjo, Lamongan	-6.91809	112.24364	5	
+Warung Sego Contong	Jl. Tanjung No.1, Blitar	-8.10238	112.15578	5	f
+Contempo Offset Printing	Jl. Wonorejo IV No.121, Surabaya	-7.27098	112.73021	5	
+PH concept	RACING, Malang Kabupaten	-7.90435	112.62288	5	
+Greenhill Hotel and Convention Center	Jalan Rembangan 72, Jember	-8.08493	113.69025	5	
+Hiroxy Custom Concept	Jalan Masangan Wetan 4, Sidoarjo	-7.39163	112.69643	5	
+CV. Conceal Mandiri Utama	Jl PARAS NO 99 RT 001 RW 001 SIRNOBOYO, BENJENG, Gresik	-7.24600	112.50027	5	
+Consulate General of Japan in Surabaya	Jl. Sumatera No.93, Surabaya	-7.27244	112.74647	5	
+Sinergia Consultant	Ruko Food Arcade CG 3 No 5, Jl. Raya Lidah Wetan, Surabaya	-7.29147	112.65483	5	
+Koperasi Utama Bhakti Consultan	Jalan Wahid Hasyim 62, Jember	-8.17829	113.69832	5	
+Pusat Rombong Booth Container Malang - 0813.3270.0097	Jalan Mertojoyo Barat 7, Malang	-7.95983	112.62360	5	f
+Convention Exebition Grand City	Jl. Ketabang Kali, Surabaya	-7.32023	112.73596	5	
+Balai Rukyatul Hilal Condrodipo	Condrodipo, Gresik	-7.17336	112.60918	5	
+Ibeza Consulting	Graha Pena, Jl. Ahmad Yani No.88 Lt.15-03, Surabaya	-7.34757	112.72674	5	
+Depot Hongkong Mie Congsim	Pasar Modern Puncak Darmo Permai, Jl. Raya Darmo Permai III , Surabaya	-7.27734	112.69126	5	f
+Astoria Convention Hall	Jl.Mpu Nala, Sidoarjo	-7.42000	112.49182	5	
+Warkop Erwin Controlbc	Unnamed Road, Gresik	-6.87638	112.44847	5	c
+Container Kebab by Baba Rafi	SPBU Pertamina 54.601.100, Jl. Ngagel No.185, Surabaya	-7.29662	112.74221	5	f
+Kodikal convention hall	Bumimoro, Surabaya	-7.22664	112.72077	5	
+Bakso Sumo Cong Hendra	Jalan Basuki Rahmat 104, Situbondo	-7.70235	114.01634	5	f
+Conquera Edukasi	Jalan Simo Gunung Baru Jaya 12, Surabaya	-7.27380	112.71342	5	
+Airlangga convention center	Kampus c unair, Surabaya	-7.27903	112.77178	5	
+Pp Nagasari Congkop	Robatal	-7.05654	113.38815	5	
+Vasa Condotel	Mayjend HR. Muhammad No. 31, Surabaya	-7.28333	112.68784	5	
+Container Kebab Turki Baba Rafi	Jl. Dharmahusada No.16, Surabaya	-7.26604	112.76188	5	f
+The Avenue 88 Consign	Jalan Bintoro 29A, Surabaya	-7.28599	112.73798	5	
+Sales Consultan Dipo Mitsubishi Madiun	Madiun	-7.61067	111.53452	5	
+Rey Concept	Jalan Manggar 133A, Jember	-8.15992	113.69305	5	
+GKJW Tumpuk Congregation	dsn tumpuk, Tulungagung	-8.22336	111.78880	5	m
+Wood Concept Indonesia	Apartmen Puncak Permai A133 jl. Darmo permai III, Surabaya	-7.21183	112.73339	5	
+Conato Cafe & Bakery	Jalan Basuki Rahmat, Bondowoso	-7.77845	114.01201	5	c
+FTRC. Family Tech Racing Concept	Jalan Raya Sumberpasir, Malang	-7.97296	112.73544	5	
+Grand Batu Emerald Condotel	Panderman Hills, Batu	-7.87000	112.52801	5	
+Atria Hotel & Conference Malang	Malang	-7.95383	112.63882	5	
+Makam Adipati Condro Negoro	Jl. Taman Makam Pahlawan, Pati	-6.74605	111.02470	5	
+Condido Agro PT	Km 3 Jalan Raya Nongkojajar Desa Wonosari Kecamatan Tutur Pa, Gondang Wetan	-7.87409	112.80711	5	
+Abadi Hotel & Convention Center, JAMBI	Jalan Gatot Subroto 92, Pasuruan	-7.69364	112.63484	5	
+Puri Indah Convention Hall	Jl Pemuda Rembang	-6.71799	111.34943	5	
+STEEL METAL COnstructions	jln Daeng Bilal No:36 Jember	-8.17547	113.68852	5	
+Mbok Tari Condong Pedas	Jalan Urip Sumoharjo, Sragen	-7.42647	111.02493	5	f
+Honshu Air Conditioner	Jalan Margomulyo 14, Surabaya	-7.25062	112.68526	5	
+Dyandra Convention	Jalan Basuki Rahmat 93, Surabaya	-7.26925	112.74166	5	
+Fikri Teknik Air Conditiner	Surabaya	-7.25690	112.71705	5	
+EXIDEA creative concept & production	Jalan Desa Kepuh Kemiri 3, Sidoarjo	-7.44943	112.64183	5	
+Kantor Desa Condong	Condong	-7.87595	113.38512	5	
+N.N Firdaus & Partners - Advocate & Legal Consultant	Jombang	-7.55954	112.23425	5	
+Edotel Orchid hotel and conversation hall	Jalan Ki Mangunsarkoro Gang VIII 9, Tulungagung	-8.08607	111.90192	5	
+Ubico Accounting and Consulting	Jl. Kerto Asri No.39, Malang Kota	-7.94703	112.61009	5	
+Rama Construction	Jalan Jiwan 7, Madiun	-7.62607	111.49059	5	
+Omah Fogging Distributor Alat Fogging dan Perlengkapan Pest Control	jl kemuning B bligo candi sidoarjo	-7.47499	112.72218	5	
+Pasar Condong	Ponorogo	-7.90208	111.40736	5	f
+KB Congkrong	Jalan Raya Mastrip 4, Bondowoso	-7.97117	113.79858	5	
+Rajawali Convention Hall, Hotel Pati	Jl. Sudirman Pati	-6.72523	111.14570	5	
+Cv abdurrahman steel contractor	Deles Gg. III No.3/ 8, Surabaya	-7.28987	112.78209	5	
+Shribijak Consulting	Jalan Raya Solo-Tawangmangu 7, Karanganyar	-7.58940	110.92559	5	
+Conato Cafe	Cgv Roxy Square, Jalan Hayam Wuruk 50, Jember	-8.21547	113.85018	5	f
+JNE Ekpress Conter Badegan	Jl, Ponorogo-Solo, Depan Koramil	-7.87344	111.33282	5	
+Campred Consept	Banyuwangi	-8.35951	114.24712	5	
+Convention Hall TP 3 lt.6	Jalan Basuki Rachmat, Surabaya	-7.31631	112.73775	5	
+PT ADI RAYA Construction	Jl. Raya Sembayat KM 16, Gresik	-7.07750	112.57301	5	
+Ponpes-Al Jannatu Condro MOWO	Desa Giri mulyo kecamatan Jogo Rogo, Ngawi	-7.40000	111.43301	5	
+Al Maarief Engineering & Construction	Jl. Sedayu IV. 22 - 24 Surabaya Jawa Timur Jl. Walet III , G	-7.23574	112.72319	5	
+Condro Technik Metal & wood Art	Jalan Slamet Riyadi 168, Jember	-8.18025	113.67892	5	
+Barokah JAYA Container	Jl. Balas Klumprik, Balas Klumprik, Kec. Wiyung, Kota SBY, J, Surabaya	-7.32701	112.69074	5	
+Al-Maarief.Eng.Const	Jalan Sedayu IV 22, Surabaya	-7.23574	112.72301	5	
+Sempol.K-Conk	Tulungagung	-8.05928	111.91251	5	f
+TPP Container Surabaya	Jalan Romokalisari Gang V 30, Surabaya	-7.19907	112.64738	5	
+Es Cream Contong	Jl. Wadung Asri Dalam WARU - SIDOARJO	-7.34312	112.76805	5	f
+Jambuluwuk Batu Resort & Convention Hall	Kota Batu	-7.86747	112.49213	5	
+Latansa Convection and Distro	Ponorogo	-7.90641	111.45907	5	
+Concrete Technology Indonesia	Jalan Wadung Asri 46, Sidoarjo	-7.34670	112.76791	5	
+PT Continental Cargo Carrier Indotrans	Jl. Perak Bar. No.159, Surabaya	-7.22403	112.73182	5	
+d+sign architectural consultant	Graha Natura 2, Surabaya	-7.28044	112.66383	5	
+Juragan Container	Jalan Veteran 5, Sukoharjo	-7.60422	110.87154	5	
+One Convection	Jalan Dusun Beton 7, Lamongan	-7.09721	112.25532	5	
+TSI - Prigen Conservation Breeding Ark	Pasuruan	-7.71598	112.65807	5	
+Wahana Graha Container CV	Jalan Tambak Osowilangun 10a, Surabaya	-7.22532	112.65923	5	
+New Concept tambaksari (225)	Jalan Ploso II 16, Surabaya	-7.25173	112.76579	5	
+T Kuo Concept	Jl. Sumber Karya No.24, Madiun Kota	-7.64006	111.53321	5	
+Modern Trust Advertising & Contractor	Jl. Sono Indah Tanjung, Sidokerto, Buduran. Sidoarjo - Jawa 	-7.43062	112.71618	5	
+Aston Denpasar Hotel and Convention Centre	Gatot Subroto Barat Gatsu, Batu	-7.87177	112.52646	5	
+Saung Makaryo Praktisi Konsultan Mochamad Suluh Consulting Banyuwangi	Jalan Perumahan Pesat Gatra 52, Banyuwangi	-8.22967	114.34653	5	
+Familiy Hi-Tech Concept	Kavling Masjid Bugis, Malang Kabupaten	-7.95337	112.68150	5	
+GITS Consulting	Jalan Jemursari 22, Surabaya	-7.32585	112.73769	5	
+Ubhinus International Conference	Jalan Raya Tidar 100, Malang	-7.96598	112.60796	5	
+Berlian International Container Yard	Dermaga Berlian Tanjung Perak, Surabaya	-7.20946	112.72527	5	
+VIS Consulting ID	Jalan Kertajaya 72, Surabaya	-7.26470	112.74299	5	
+Kantor Desa Conto	Wonogiri	-7.75514	111.20451	5	
+Musholla Kampung Contong	Jl. Wilis Gg. I, Batu	-7.87232	112.52793	5	m
+Puguh Waluyo Motor Consultant	Jalan Adi Sucipto 5, Tulungagung	-8.05679	111.90224	5	
+Ferrano Consulting	Jalan Sutorejo Prima VIII 12, Surabaya	-7.26004	112.79395	5	
+Savana Hotel & Convention	Jl. Letjen Sutoyo, Malang	-8.00815	112.76025	5	
+Arifputra Contruction	jl raya. ds abar abir. kec bungah, Gresik	-7.02844	112.56920	5	
+Can Con Mart	Jl. Jend. Sudirman No.32, Banyuwangi	-8.21223	114.37189	5	s
+Grand city mal & convex	Surabaya	-7.25009	112.65587	5	
+Airlangga Convention Centre	(Kampus C UNAIR) Jl. Mulyorejo, Surabaya	-7.28111	112.73417	5	
+Sinergi Consulting	Jalan Candi Waringin Lawang 4, Malang Kota	-7.94282	112.63785	5	
+Kuraku Conservation Center	Jalan Raya Arjuna 10, Surabaya	-7.26236	112.72688	5	
+CV. Conesta Utama	Jl. Kebraon II No.103C, Surabaya	-7.33458	112.69758	5	
+Surya Kenchana Construction	Jl. C.Trowulan No.51, Malang	-7.94082	112.63681	5	

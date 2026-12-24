@@ -1,0 +1,12 @@
+PDS Cell	Jl. Airlangga No.96, Mojokerto Kabupaten	-7.52092	112.55731	9	
+PDSI JATIM	Jl A yani, Ruko Taman lumpang No 2A, Desa belahantengah, Mojokerto Kabupaten	-7.52669	112.52597	9	
+Kantor Pusat Pdsi	Jl Ayani No 03 RT/RW 20/11, Belahan tengah, Kecamatan Mojosari	-7.52785	112.53400	7	
+Pasar Dagang Sepeda PDS Mojosari	Jalan Naga, Mojokerto Kabupaten	-7.52508	112.56117	7	f
+Warung PDS Blitar	Blitar	-8.04601	112.30836	7	f
+PDS Cafe	RT.05/RW.02, Blitar Kabupaten	-7.97402	111.99395	7	c
+PDS Putra Dadi Sejahtera	Bendungan Dawungan Masaran, Sragen	-7.48373	110.96742	7	
+PDS Malang	Jalan Karya Barat 21, Malang	-7.95485	112.63982	6	
+PT.PDS Cabang	JL RAYA DOLOPO -MADIUN	-7.76214	111.52693	6	
+P3MI Prima Duta Sejati (PDS) - Pasuruan	Jl. Raya Tanjung No.52-54, Pasuruan	-7.55295	112.69532	6	
+Ruang Meeting PDS Pusat	Jalan Raya Tanjung 15, Pasuruan	-7.57958	112.71033	5	
+Warkop Pds Srikaton	Kediri Kabupaten	-7.97871	112.01743	5	c

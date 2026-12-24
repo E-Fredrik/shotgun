@@ -1,0 +1,18 @@
+Warung Nasi Karak H. Munir	Jl. Anggrek, Situbondo	-7.70172	113.99568	8	f
+Nasi Karak Bu Sam	PLN, Pareyaan Selatan, Situbondo	-7.71358	113.99709	8	f
+Nasi Karak Buk Om	Jl. Raya Pelabuhan No.Gg 01, RT.01/RW.01, Situbondo	-7.69468	113.93728	8	f
+Warung Karak Mektek	Jl. Nusa Indah, Sidoarjo	-7.49700	112.62696	8	c
+Karak agung	desa, RT.4/RW.4, Sukoharjo	-7.58712	110.88946	8	s
+Minu Karakter Bojonegoro	Ds. Sukorejo, Kecamatan Bojonegoro	-7.16286	111.88863	7	
+Sate Karak Ampel	ampel lonceng, Surabaya	-7.23029	112.74099	7	f
+KB-RA Karakter Luhur Bangsa	Jl. Slamet Riadi No.90, Malang Kabupaten	-7.83321	112.69212	7	
+Karpet Karakter	Jalan Penataran Tawangsari 1, Blitar	-8.05801	112.22276	6	
+Bantal MOBIL Karakter Custom	Blitar	-8.08046	112.33474	6	
+Pabrik Karpet Kasur Karakter Sby	Jalan Urip Sumoharjo 95, Surabaya	-7.27652	112.74134	6	
+HELM ANAK Karakter	Jalan Dukuh Menanggal III 23, Surabaya	-7.34324	112.72619	5	
+Pembuat TAMAN Lampion Garden dan Lampion Karakter	Jalan Muhammad Rasyid 9B, Malang	-7.98489	112.59663	5	
+Konveksi Karpet Karakter Kasur Boneka Gamis Hijab Syar'i	Laskar Srikandi Convection, Blitar	-8.10050	112.16299	5	
+Tamifaid Tart Karakter	Jalan Klampis Semalang I 12, Surabaya	-7.29029	112.77248	5	f
+Karakter Bakpao Surabaya	Jalan Puri Lidah Kulon Indah 1, Surabaya	-7.30467	112.65255	5	f
+Karak ecko	Jl. Agung Timur VIII rt02, RW.29, Surakarta	-7.54794	110.85619	5	f
+Coklat Karakter Sidoarjo	Perum TNI AL Blok M2 no, RW.7, Sidoarjo	-7.48881	112.69945	5	f

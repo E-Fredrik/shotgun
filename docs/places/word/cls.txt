@@ -1,0 +1,4 @@
+GOR CLS Knights	Jalan Kertajaya Indah Timur I 1, Surabaya	-7.27585	112.77470	8	
+Starbucks Philips CLS	Putat Gede, Surabaya	-7.28443	112.70555	7	c
+GOR CLS Dharmahusada	Jl. Dharma Husada Utara II No.18-B, Surabaya	-7.26572	112.77348	7	
+CLS Knights	GOR Kertajaya, Kertajaya Indah Timur I No.1, Surabaya	-7.27825	112.77909	5	

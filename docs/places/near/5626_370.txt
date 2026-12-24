@@ -1,0 +1,85 @@
+WKS Pool Cafe Resto	Jl. Kalimas Indah No.Desa, Gresik	-7.40373	112.53125	9	c
+Kolam Renang and Cafe Gubuk Wringin	Jl. Raya Wringinanom No.77, Gresik	-7.40037	112.52975	9	c
+Cinta Cell	Jl. Mayjen Bambang Yuwono, RT.4/RW.2, Sidoarjo	-7.41058	112.52538	9	
+Klinik Medika Utama	Jl. Mayjen Bambang Yuwono No.37, Sidoarjo	-7.41477	112.52033	9	h
+Warung Adji	Jl. Mayjen Bambang Yuwono, RT.05/RW.01, Sidoarjo	-7.41109	112.53435	9	f
+Muhammadiyah Elementary School	Dsn. Kandangasin, Ds. Wringinanom, Kec. Wringinano, Gresik	-7.40177	112.53631	9	
+Pasar Surungan	Jl. Pasar surungan, Penambangan Pinggiran, Sidoarjo	-7.40484	112.53075	9	f
+Es Degan Gado-Gado Mbak Dini	Jl Raya Bakalan Bakalan, Sidoarjo	-7.40996	112.53183	9	f
+Warkop BOB	Jl. Raya Balongbendo Bakalan, RT.02/RW.01, Sidoarjo	-7.41028	112.53234	9	c
+Warkop lumpang koffiee	Unnamed Road, Sidoarjo	-7.40900	112.52505	9	c
+Masjid SMPN 1 Balongbendo	Jalan Mayjen Bambang Yuwono, Sidoarjo	-7.41082	112.52541	9	m
+LS Fotocopy & Boutique	Jalan Dusun Swaluh Selatan, RT.18/RW.03, Sidoarjo	-7.41654	112.53944	9	
+SMK A Yani Balongbendo	Jl. Mayjen Bambang Yuwono, Penambangan Balongbendo, Sidoarjo	-7.40932	112.53153	9	
+SDN Penambangan	Jl. Pisang No.01, RT.12/RW.03, Sidoarjo	-7.40898	112.53057	8	
+SMP Negeri 1 Balongbendo	Jl. Mayjen Bambang Yuwono, Sidoarjo	-7.41006	112.52614	8	
+SMP R. Rahmat	Jl. Raya Balongbendo, Bakalan Wringinpitu Balongbendo, Sidoarjo	-7.41195	112.53641	8	
+SMA Putra Bangsa	JL. RAYA PENAMBANGAN, Sidoarjo	-7.40929	112.53145	8	
+TK aisyiyah Bustanul Athfal 39	Gresik	-7.40045	112.53471	8	
+Masjid Ihya Us Sunnah	Suwaluh, Balong Bendo, Sidoarjo	-7.41820	112.53956	8	m
+Brawijaya Motor	JL RAYA BAKALAN 165, Wringinpitu, Balong Bendo, SIDOARJO	-7.41132	112.53568	8	
+Warung Kopi Cak Sur	Desa, RT.2/RW.1, Sidoarjo	-7.41295	112.52647	8	c
+Mie Ayam Meriah	Jalan Kyai Ismail, RT.01/RW.01, Sidoarjo	-7.41133	112.53719	8	f
+RAP Handicraft	Jalan Raya Balongbendo 10, Sidoarjo	-7.41250	112.53790	8	
+Kantor Kecamatan Balong Bendo	Jl. Raya Balongbendo, Sidoarjo	-7.40960	112.52800	8	
+Warkop Arjuna	Jl. Mayjen Bambang Yuwono, Sidoarjo	-7.41092	112.53522	8	c
+Sanggar Pramuka SMPN 1 Balongbendo	Jalan Mayjen Bambang Yuwono, Sidoarjo	-7.41152	112.52745	8	
+P.T CORIN Mulia Gemilang	Sidoarjo	-7.41636	112.52919	8	
+Pos Lantas BAKALAN	Perempatan Trafic Light Balongbendo, Sidoarjo	-7.40966	112.53040	8	
+Kantor Kecamatan Wringinanom	Wringinanom, Gresik	-7.40212	112.52997	8	
+Pusdiklatda Argasonya Jatim	Sidoarjo	-7.40966	112.52828	8	
+Distributor NASA Balongbendo	Ds. wonokupang RT 03 RW 02 Balongbendo, Sidoarjo	-7.41224	112.52520	7	
+Krian - Sidoarjo City	Sidoarjo	-7.41118	112.53001	7	
+Balai Desa Penambangan	Penambangan Balongbendo, Sidoarjo	-7.40723	112.53104	7	
+Sma Raden Rahmat	Jl. Raya Balongbendo, Bakalan Wringinpitu Balongbendo,Bakala, Kecamatan BalongBendo	-7.41237	112.53574	7	
+Kebun Coklat	Desa Penambangan, Sidoarjo	-7.41673	112.53297	7	c
+Smks Kosgoro 1 Balongbendo	Jalan Mayjen Bambang Yuwono, Sidoarjo	-7.41240	112.53790	7	
+𝘽𝙀𝙍𝙆𝘼𝙃 𝙎𝙐𝙉𝘼𝙏 𝙈𝙊𝘿𝙀𝙍𝙉 𝘽𝘼𝙇𝙊𝙉𝙂𝘽𝙀𝙉𝘿𝙊	Penambangan RT. 17 RW. 04 Balongbendo, Kecamatan BalongBendo	-7.40875	112.52480	7	
+Berkah Sunat Modern	Plumpang 17/04, Kecamatan BalongBendo	-7.40874	112.52486	7	
+WKS Swimming Pool	Jalan Pasar surungan Penambangan, RT.09/RW.02, Sidoarjo	-7.40364	112.53130	7	
+Pinggir Kali Balong Bendo	Jalan Raya Mojokerto Surabaya, Sidoarjo	-7.41007	112.53123	7	
+Alfamart Bakalan	Sidoarjo	-7.41208	112.53679	7	s
+Ecological Observation and Wetlands Conservation - Ecoton	Gresik	-7.40064	112.52815	7	
+Tahu SJ	mayjen bambang yuwono, Sidoarjo	-7.40990	112.52544	7	
+Spbu 54.612.65 wonokupang balongbendo SDA	Jl. Gubenur Soenandar PS, Sidoarjo	-7.41700	112.52170	7	g
+Spbu 54.612.65 wonokupang balongbendo SDA	Jl. Gubenur Soenandar PS, Sidoarjo	-7.41404	112.52003	7	g
+PTC (PaSar Tingkat Trade Center) KriAn	Sidoarjo	-7.41701	112.52174	7	s
+CV.Sentosa Abadi Steel	Jalan Penambangan 5, Sidoarjo	-7.40639	112.53439	7	
+Wonokupang Rt04 Rw02 Balongbendo, Sidoarjo, Jawa Timur	Jalan Raya Balongbendo 10, Sidoarjo	-7.41168	112.52470	7	
+Aneka Kencana Plastindo	Jalan Raya Tarik, Sidoarjo	-7.41700	112.52794	7	
+Ribath Ibadurrohman	RT.09/RW.02, Gresik	-7.40197	112.53233	6	
+PT Santoso Jawi Abadi	Sidoarjo	-7.41421	112.52779	6	
+Masjid Agung Purboyo	Ds. Suwaluh, Balongbendo, Sidoarjo	-7.41173	112.53699	6	m
+Toya Indo Manunggal, PT	Jalan Raya Bohar 9, Sidoarjo	-7.41479	112.52955	6	
+Cv. Mitra Utama	Jalan Raya Tarik, Sidoarjo	-7.41597	112.53024	6	
+Balai Desa Wonokupang	RT.01/RW.01, Sidoarjo	-7.41299	112.52084	6	
+Masjid Miftahul Jannah	Jl. Mayjen Bambang Yuwono No.1968, Sidoarjo	-7.41012	112.52537	6	m
+Percetakan Rico	Jl. Dsn Penambangan 61A, Taman, Sidoarjo	-7.40639	112.53439	5	
+SMK Kosgoro 1 Balongbendo	Jl. Mayjen Bambang Yuwono No.Ds, Sidoarjo	-7.41078	112.53587	5	
+Kedai Safa	wringinpitu, RT.03/RW.02, Sidoarjo	-7.41651	112.53756	5	c
+Rest Area Balong Bendo	Jalan Mayor Jenderal Bambang Yuwono, Sidoarjo	-7.41564	112.53884	5	
+Griya Ummi Toserba	Penambangan Kel., Balong Bendo, Sidoarjo, Indonesia	-7.40639	112.53439	5	
+Pengacara Sidoarjo 0821-3965-8551	Jalan Raya Balongbendo 10, Sidoarjo	-7.41227	112.52427	5	
+Pom Bensin Balongbendo	Balongbendo, Sidoarjo	-7.41354	112.52336	5	g
+Griya Ummi Toserba	Penambangan Kel., Balong Bendo, Sidoarjo, Indonesia	-7.40608	112.53273	5	
+Bedugul	Jalan Pancasari - Baturiti, Sidoarjo	-7.40974	112.53580	5	
+Pisang Keju Mbak Yuneh	RT.02/RW.rt 03, Sidoarjo	-7.40888	112.53419	5	f
+Pengacara Sidoarjo 0821-3965-8551	Jalan Raya Balongbendo 10, Sidoarjo	-7.41250	112.53790	5	
+Renjana Realm Society	Jalan Penambangan 1, Sidoarjo	-7.40583	112.53214	5	f
+Kiara Sendal	Jl. Raya Madiun - Surabaya, Sidoarjo	-7.40888	112.52859	4	
+Dapur Lestari	Bakalan Wringin Pitu 09/01, Sidoarjo	-7.41215	112.53365	4	f
+Masjid Baitul Izzah	Jalan Penambangan, Sidoarjo	-7.41150	112.53764	4	m
+Omah Coffe	Jl. Raya Balongbendo, RT.13/RW.06, Sidoarjo	-7.40923	112.53122	4	c
+RCA Sport	Sidoarjo	-7.41133	112.52080	4	
+PT. Indonesia Cellular Concrete	Jalan Raya, Sidoarjo	-7.41184	112.53001	4	
+Arsy loundry & toko	Rt15, RW.03, Sidoarjo	-7.40766	112.52905	4	
+Oblek Neker	8f8d85495b32a63, Sidoarjo	-7.40817	112.52658	4	s
+Rumah Makan Padang Jaso Bundo	Jl. Mayjen Bambang Yuwono No.15, Sidoarjo	-7.41271	112.53936	4	f
+Warung Ijo Virgi	Sidoarjo	-7.41407	112.52573	3	c
+Bank BRI	Jl. Raya Balongbendo No.151, Sidoarjo	-7.41154	112.53638	3	a
+KUD Jalan Dara	Jl. Raya Balongbendo, Sidoarjo	-7.41210	112.53745	3	a
+MJL Cakra	Jl. Balongbendo - Tarik No.51, Sidoarjo	-7.41537	112.52796	3	
+Bengkel Bubut Slamet Bersaudara	Sidoarjo	-7.40617	112.53304	3	
+Singgah Sawah	Jl. Penambangan, RT.12/RW.03, Sidoarjo	-7.40930	112.53274	3	c
+Penginapan Kos Krian	Jl. Plumpang No.1, Sidoarjo	-7.40719	112.52782	3	
+Angkringan gundul	Jl. Raya Balongbendo No.184, Sidoarjo	-7.41216	112.53773	3	c

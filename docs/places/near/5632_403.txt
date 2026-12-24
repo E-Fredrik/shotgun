@@ -1,0 +1,151 @@
+Depot Moro Joyo	Jl. Suropati Raya No.21, RT.15/RW.05, Malang Kabupaten	-8.07763	112.64265	9	f
+SDN Jambearjo 01 Tajinan	Jalan Kepala Desa No. 117 Desa Jambearjo, Malang Kabupaten	-8.07895	112.65878	9	
+Masjid Besar Sabilit Taqwa	Jl. Raya Bululawang No.499, Malang Kabupaten	-8.07721	112.64046	9	m
+Polsek Bululawang	Jl. Raya Diponegoro No.15, Malang Kabupaten	-8.07836	112.64012	9	
+Alfamart	Jl. Raya Bululawang, Malang Kabupaten	-8.06869	112.64005	9	s
+Kedai Leluhur	Jl. Raya Bululawang, Bululawang, Jalan Sidodadi No.7, Malang Kabupaten	-8.07325	112.64124	9	f
+Madrasah Diniyah Rahmataini	Jalan Raya Tajinan 12, Malang	-8.06654	112.65543	9	
+Depan SMAN 1 Bululawang	Jalan Raya Bululawang 1, Malang	-8.07198	112.64211	9	
+Warung Pedes Tangkilsari	Jalan Raya Bendo 33, Malang Kabupaten	-8.06228	112.65890	9	c
+Maktie Coffee Ketan Milk	Jalan Sidomulyo 3 1, Malang Kabupaten	-8.07562	112.64117	9	c
+Masjid Zaadut Taqwa	Jl. Raya Bendo Tajinan No.5, Malang Kabupaten	-8.07280	112.65208	9	m
+Jlb Bululawang	Jalan Raya Bululawang, Malang	-8.07135	112.64195	9	
+SDN Bululawang 01	Jalan Raya Suropati 5, Malang Kabupaten	-8.07857	112.64602	9	
+Rahayu Bakery	Demano Jaya, Bululawang, Kec. Bululawang, Malang	-8.07248	112.64159	9	f
+GKJW Bululawang	Jalan Raya 254, Malang Kabupaten	-8.07439	112.64079	9	m
+Smk Nu Bululawang Malang	jalan raya bululawang malang, Malang Kabupaten	-8.07552	112.64082	9	
+Apotek R3 Farma 2	Jl. Suropati Raya No.115b, Malang Kabupaten	-8.07881	112.64628	9	h
+ASYIFA.Adv	Jl. Suropati Raya No.175, Malang Kabupaten	-8.07921	112.64765	9	
+KUA Kecamatan Bululawang	Jl. Diponegoro I, Malang Kabupaten	-8.07832	112.64115	9	
+Alona Leather	Jalan Raya Suropati 15, Malang	-8.07779	112.64272	9	
+Wahana Express Bululawang	Jl. Suropati Raya No.255, Malang Kabupaten	-8.07974	112.64947	8	
+Excel Printing & Graphics	Jalan Sidomukti 1 18, Malang	-8.07115	112.64121	8	
+Warung Sate Gule Cak Sutris	Jl. Mayjen Sungkono, Malang Kabupaten	-8.06319	112.64252	8	f
+SMP NU Bululawang	SMP dan SMK NU, Malang Kabupaten	-8.07430	112.64138	8	
+SDN Sempalwadak	Jl. Mayjen Sungkono, Malang Kabupaten	-8.06524	112.64245	8	
+Motor Honda Malang	Jalan Raya Bululawang 1, Malang Kabupaten	-8.07129	112.64156	8	
+JLB Printing	Jalan Sidomukti 1 18, Malang	-8.07129	112.64179	8	
+Burger Elsya	Jl. Raya Bululawang No.184, Malang Kabupaten	-8.07575	112.64062	8	f
+Roemah Djaja	Jl. Suropati Raya No.1, Malang Kabupaten	-8.07836	112.64160	8	c
+ilcmalang	Jalan Raya Pandaan 67, Malang	-8.06382	112.64246	8	
+Toko Bang Ben	Jl. St. No.3, Malang Kabupaten	-8.07640	112.64114	8	s
+Pasar Bululawang	Jalan Stasiun, Malang Kabupaten	-8.07661	112.64130	8	f
+Depo Arsip Kabupaten Malang	Malang Kabupaten	-8.07669	112.64066	8	
+Omah Tools	Jl. Suropati IB No.6, RT.12/RW.04, Malang Kabupaten	-8.07987	112.64129	8	
+Yamaha sip bululawang	Jalan Raya Bululawang 12, Malang Kabupaten	-8.07585	112.64095	8	
+Boon Coffee	Jl. Raya Sempalwadak No.1, Malang Kabupaten	-8.06751	112.64202	8	c
+Alfamart	Jl. Diponegoro III No.17, Malang Kabupaten	-8.07234	112.64156	8	s
+Ayam Cetol (Ayam Geprek, Ayam Bakar, Chiken wings)	Jl. Raya Sempalwadak No.9, Malang Kabupaten	-8.07089	112.64158	8	f
+TK Negeri Pembina Bululawang	Jl. Suropati Raya, Malang Kabupaten	-8.07775	112.64083	8	
+Ayam Lodho Lezat Bu Wisulah	Perum Jambearjo Regency, Blok G1, Malang Kabupaten	-8.07775	112.65760	8	f
+Toko Mesin Jawa Timur	Jl. Pahlawan 2, Malang Kabupaten	-8.07874	112.65205	8	
+Warung COD Bululawang	Jl. Raya sidodadi No.154, Malang Kabupaten	-8.07412	112.64108	8	f
+Warung Isis	Jl. Suropati I No.39, Malang Kabupaten	-8.07842	112.64149	8	c
+Farco Grosir Kulit	Jl. Raya Bendo Tajinan, Malang Kabupaten	-8.07702	112.65094	8	
+Arista Sekawan Motor	Jl. Raya Bululawang, Malang Kabupaten	-8.07092	112.64140	8	
+Bumi Reload	Jl. Suropati III, Malang Kabupaten	-8.07812	112.64364	8	
+Kedai Omah Komis	Jl. Suropati IB No.06, Malang Kabupaten	-8.07991	112.64127	8	f
+Preisindo	Perumahan Bululawang Permai Blok C no 9, Malang Kabupaten	-8.07783	112.64791	8	
+Balai Desa Bululawang	Malang	-8.07769	112.64471	8	
+CV. Rizky Jaya Preisindo	Perumahan Bululawang Permai 9, Malang	-8.07837	112.64468	8	
+Perum Jambearjo Residence	Jl.Raya Karangrejo Ds. Jambearjo Tajinan, Malang Kabupaten	-8.07177	112.65331	8	
+Perum Jambearjo Residence	Jl.Raya Karangrejo Ds. Jambearjo Tajinan, Malang Kabupaten	-8.07857	112.65731	8	
+Kantor Camat Bulu Lawang	Jl. Raya Suropati, Malang Kabupaten	-8.07719	112.64120	7	
+Pt. Nayabana	Jl. Suropati Raya, Malang Kabupaten	-8.07759	112.64548	7	
+Nofalindo Agrobis	jl.makmut no.43 Rt. 17 Rw. 05 Bululawang Malang	-8.07690	112.64218	7	
+Nonic	Jl. Raya Bululawang No.50, Malang Kabupaten	-8.07302	112.64144	7	
+Gunung Gelap	Malang Kabupaten	-8.06639	112.65862	7	
+SIP Yamaha Bululawang	Jalan Diponegoro 38, Malang	-8.07876	112.64088	7	
+Java Barbershop	Jalan Raya Bululawang 7, Malang	-8.07749	112.64225	7	
+Sherpa bike & hobby shop	26 Kurnia Rd, Malang	-8.07425	112.64127	7	
+Mobil Car Care	Jl Bululawang No 58 Timur Pln, Kabupaten Malang	-8.06943	112.64044	7	
+DONO sekawan HONDA	Jalan Raya Bululawang 1, Malang	-8.07129	112.64156	7	
+Ok Print	Jalan Mayjen Sungkono 31, Malang	-8.06968	112.64190	7	
+Dewi Khalisa Skincare AGEN RESMI Beauty Glow buring malang	Makeup Skincare Malang, Jalan Kolonel Sugiono 3B, Malang Kota	-8.06369	112.65777	7	
+Kantor Desa Bululawang	Jalan Raya Suropati 69, Malang Kabupaten	-8.07812	112.64463	7	
+Little Bee Baby Spa	Jl. Bumi Bululawang Permai, Malang Kabupaten	-8.07671	112.64780	7	
+Pom bensin bululawang,SHERIN,OLIE MART	Malang Kabupaten	-8.06908	112.64032	7	
+Hidrolik mobil & alat otomotif	Jl. Raya Tambakrejo 45 (kolam renang kalimeri), Bululawang, Malang	-8.07831	112.64449	7	
+Panti Pijat Kebugaran Disabilitas	Jl. Diponegoro I, RT.7/RW.6, Malang Kabupaten	-8.07874	112.64082	7	
+HOKI teh tarik	Jl. Raya Tangkilsari, Malang Kabupaten	-8.06096	112.65469	7	
+Kayu Manis Catering	Jalan Raya Bendo 20, Malang	-8.06344	112.65768	7	
+Slamet Yamaha	Jalan Diponegoro 38, Malang Kabupaten	-8.07756	112.64050	7	
+Puskesmas Bululawang	Jl. St. No.11-13, Malang Kabupaten	-8.07664	112.64165	7	h
+Pecel Warok	Jalan Sidomulyo 3 1, Malang	-8.07703	112.64011	7	f
+MINU Bululawang	Jalan Raya Suropati 63, Malang	-8.07790	112.64444	7	
+MINU Bululawang	Jalan Raya Suropati 63, Malang	-8.07762	112.64239	6	
+Kantok Ponbankum Tangkilsari	Jl. Raya Tangkilsari No.48, Malang Kabupaten	-8.06218	112.65872	6	
+Kedai Nakamurah Bululawang	Jalan Raya Suropati 98, Malang	-8.07855	112.64491	6	f
+HONDA NSS bululawang	Jalan Raya Bululawang 10, Malang Kabupaten	-8.07595	112.64095	6	
+Toko Sumber Makmur	Jl. Raya Bululawang No.216, Malang Kabupaten	-8.07657	112.64052	6	f
+optik_jayaprima	Jalan Mayjen Sungkono 33, Malang	-8.06798	112.64188	6	h
+Kantor Lurah Tangkil Sari	Malang Kabupaten	-8.06263	112.65834	6	
+PLN Bululawang	Jl. Raya Bululawang No.13, Malang Kabupaten	-8.06912	112.64019	6	
+Dewi Salon	Jl. Raya Bendo Tajinan, Malang Kabupaten	-8.07672	112.65310	6	
+BDI Smaneb	JL Raya Bululawang, Malang Kabupaten	-8.07208	112.64272	6	
+Jambearjo Indah regency A6	Jl. Pahlawan 2, Malang Kabupaten	-8.07909	112.65800	6	
+Warung Ijo Mbok Il	Malang Kabupaten	-8.07653	112.65112	6	f
+SINUS STEEL "Distributor Besi & Galvalum"	jl raya bululawang, kecamatan bululawang, kabupaten malang, , Malang Kabupaten	-8.07616	112.64066	6	
+JNE Bululawang	Jl. Suropati Raya No.149, Malang Kabupaten	-8.07897	112.64696	6	
+Fee Salon	Perumahan Bululawang Permai, Jl. Suropati Raya, Malang Kabupaten	-8.07895	112.64854	6	
+Warung basmalah	Jl. Raya Diponegoro No.7, Malang Kabupaten	-8.07791	112.64023	6	f
+Musholla Baiturrohman	Malang Kabupaten	-8.06182	112.65901	6	m
+MWC NU Bululawang	Malang	-8.07831	112.64449	5	
+Kurnia cellular	Jalan Kurnia 29, Malang	-8.07366	112.64170	5	
+Tubi Caffe	Jl. Raya Wandanpuro, Malang Kabupaten	-8.07587	112.64089	5	c
+DAVA DELER NSS Bululawang	Jalan Raya Bululawang 10, Malang Kabupaten	-8.07595	112.64095	5	
+D'Krez Snack	Jl. Raya Kurnia No.Rt 03, Malang Kabupaten	-8.07275	112.64185	5	f
+PLN Upj Bululawang	Malang	-8.07177	112.64203	5	
+Pemerintah Kabupaten Malang Kecamatan Bululawang	Jalan Raya Bululawang, Malang Kabupaten	-8.07571	112.64091	5	
+SMA Negeri 1 Bululawang	Jl. Raya Bululawang No.17, Malang Kabupaten	-8.07190	112.64185	5	
+Balai Desa Sempal Wadak	Malang	-8.06380	112.64241	5	
+786 Kamayangan Online Shop	Jalan Raya Suropati 228, Malang	-8.07950	112.64936	5	
+Kantor Pos Bululawang	Jl. H. Ilyas No.5, Malang Kabupaten	-8.07561	112.64095	5	
+Neurie Laundry	Jl. Raya Wandanpuro, Malang Kabupaten	-8.07603	112.64064	5	
+sempalwadak garage	Jln selamet no 149 rt 07 sempalwadak bululawang, Malang	-8.06272	112.64267	5	
+Reven Leather Malang	Jalan Pahlawan 80, Malang Kabupaten	-8.07997	112.65004	5	
+Karpet rasfur malang, kipas ac, sepatu, baju dll	Perumahan Graha Swarna 3, Malang	-8.07773	112.64034	5	
+Tamma Computer	Malang	-8.06994	112.64176	5	
+Jelajah Malang #bangcharrel	Jalan Mayjen Sungkono 8, Malang	-8.07083	112.64182	5	
+J&T Express Bululawang	Jl. Suropati Raya No.246 B, Malang Kabupaten	-8.07940	112.64770	5	
+Klinik Punokawan Malang	Jalan Sidodadi 3, Malang	-8.07397	112.64001	5	
+Stadion Bululawang	Jl. Raya Kurnia, Malang Kabupaten	-8.07535	112.64095	5	
+Family barokah bordir	Ruko jl koramil bululawang (blk pos polisi), Malang	-8.07837	112.64468	5	
+Deta Swalayan	Jalan Suropati 1 Kalving 1A, Malang Kabupaten	-8.07774	112.64148	5	f
+Nibras HOUSE Bululawang	Jalan Raya Bululawang 244, Malang Kabupaten	-8.07433	112.64101	5	
+Neurie Sablon Dan Laundry	Jalan Raya Bululawang, Malang Kabupaten	-8.07626	112.64062	5	
+Lepen Park	Perumahan Bululawang Permai No.29 Blok I, Malang Kabupaten	-8.07790	112.64890	5	
+Pro Public Malang Raya	Jalan Raya Kurnia 48, Malang	-8.07313	112.64153	5	
+Balai Penyuluh KB Kecamatan Bululawang	Jl. Diponegoro I, Malang Kabupaten	-8.07829	112.64098	5	
+Roemah Jahit Nindah	Jalan Sidodadi 3, Malang Kabupaten	-8.07188	112.64075	5	
+Starlines Adventure	Jl. Raya Tangkilsari No.221, Malang Kabupaten	-8.06065	112.65515	5	
+Grooming Kucing Panggilan Malang	Jl. Suropati Raya, Malang Kabupaten	-8.07872	112.64681	5	
+Kings Barbershop	Jl. Raya Bululawang Blk. E No.64, Malang Kabupaten	-8.07668	112.64066	4	
+msglow_bululawang_malang	Jalan Raya Bululawang 1, Malang	-8.07129	112.64156	4	
+Apotek Semesta Group 53	Malang Kabupaten	-8.07612	112.64078	4	h
+Warung Sederhana	Malang Kabupaten	-8.07580	112.64071	4	f
+DEALER HONDA NSS Bululawang	Jl. Raya Wandanpuro No.218, Malang Kabupaten	-8.07665	112.64049	4	
+Ihsan Fanani	Jalan Kantoran Desa 12, Malang	-8.07929	112.64716	4	
+Warung Soto 99	Jl. St. No.3-8, Malang Kabupaten	-8.07646	112.64108	4	f
+Ell's Wedding Galery 1	Jl. Pahlawan Raya No.33B, Malang Kabupaten	-8.07814	112.65047	4	
+Masjid Al-Ismailiyah	Jl. Mayjen Sungkono No.49, Malang Kabupaten	-8.06269	112.64259	4	m
+KSU ARN Artha Mandiri Bululawang	No Jl. Raya Kurnia No.34, 65171, Malang Kabupaten	-8.07380	112.64132	4	
+Bank Armindo	Jl. Raya Bululawang No.14, Malang Kabupaten	-8.07593	112.64079	4	a
+Gereja Kristen Jawi Wetan	Jl. Raya Wandanpuro Jl. Raya Sidodadi No.254, Malang Kabupaten	-8.07436	112.64100	4	m
+Warung N.U	Jl. Raya Bululawang, RT.1/RW.1, Malang Kabupaten	-8.07806	112.64001	4	f
+TK Bunda Siti Fatimah	Jalan Koramil 1, Malang Kabupaten	-8.06865	112.64204	4	
+Heri Ban	Jalan Raya Koramil Nomor 15, Bululawang, Malang Kabupaten	-8.07020	112.64168	4	
+Warung Rujak	Malang Kabupaten	-8.07080	112.64098	3	f
+Nomichusink Tattoo Studio	Jl. Baru Jambearjo No.22, Malang Kabupaten	-8.07628	112.65154	3	
+Jaket Fander	Jl. Raya Bululawang No.13, Malang Kabupaten	-8.06997	112.64032	3	
+Warkop Mbah-Man	Gg. Makmur No.08, RT.16/RW.05, Malang Kabupaten	-8.07688	112.64198	3	c
+DeadMonkeySquad	Jalan Kurnia 56, Malang Kabupaten	-8.07286	112.64159	3	
+Koramil 0818/18 Bululawang	Jl. Mayjen Sungkono No.20, Malang Kabupaten	-8.07063	112.64169	3	
+Koperasi klanceng	perum Jl. Bumi Bululawang Permai No.10 blok N, Malang Kabupaten	-8.07854	112.64912	3	a
+D.Jamadakti Art	Prum, Jl. Jambearjo Residence No.blok C5, Malang Kabupaten	-8.07168	112.65325	3	
+Soto Ayam Kampung Koramil Bululawang	RBM, Jl. Raya Bululawang no 7, Malang Kabupaten	-8.07109	112.64137	3	f
+Pizza Manalagi	Jl. Suropati Raya No.37, Malang Kabupaten	-8.07784	112.64317	3	f
+Hondamalang Bagus	BULULAWANG, Malang Kabupaten	-8.07780	112.64008	3	
+Kerajinan Kulit Ecoprint Bululawang	Jl. Suropati Raya, Malang Kabupaten	-8.07856	112.64535	3	
+Dapur Mak Mina	Perumahan Bululawang Permai Blok H no.24, Malang Kabupaten	-8.07787	112.64821	3	
+Eling Aksesoris	Perumahan Jl. Jambearjo Residence No.B11, Malang Kabupaten	-8.07170	112.65321	3	

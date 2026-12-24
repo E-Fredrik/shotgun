@@ -1,0 +1,24 @@
+GMAHK Rampal	Gang Hamid Rusdi 1 201, Malang	-7.97037	112.64349	9	m
+GMAHK Diponegoro	Jl. Jagir Sidomukti Lebar No.6, Surabaya	-7.30325	112.74741	9	m
+GMAHK Mojokerto	Perum Gatoel, Jl. Karimun Jawa No.4, Mojokerto Kabupaten	-7.48668	112.43425	9	m
+GMAHK Dieng	Jalan Raya Dieng 8, Malang	-7.97322	112.61523	9	
+GMAHK Tanjung Anom	SMP Negeri 4 Surabaya, Jalan Tanjung Anom 12	-7.25738	112.73647	9	m
+GMAHK SLA Purwodadi	Jalan Raya 32, Pasuruan	-7.80115	112.73500	9	m
+Gereja Masehi Advent Hari Ketujuh (GMAHK) Jemaat Dukuh Kupang	Jl. Dukuh Kupang Barat I No.174, Surabaya	-7.28324	112.71008	8	m
+GMAHK Jemaat Jember	Jl. Kerta Negara No.21, Jember	-8.17878	113.68810	8	m
+GMAHK Magetan	Jalan Ahmad Yani 102, Magetan	-7.65143	111.32255	7	m
+Gmahk Dhi	Jalan Dharma Husada Indah Utara 319, Surabaya	-7.26820	112.77927	7	m
+Gmahk Dhi	Jalan Dharma Husada Indah Utara 319, Surabaya	-7.26832	112.78043	7	m
+Perumahan Griya Mulya Awang-Awang (Gma)	Perumahan Griya Mulya Awang-Awang (GMA) RT 09/ RW 01 Dsn. aw, Kecamatan Mojosari	-7.53518	112.54977	7	
+GMAHK Dieng	Jl. Lembah Dieng No. 4, Malang	-7.97094	112.60335	7	m
+GMAHK Anjasmoro	Jalan Anjasmoro No. 12, Surabaya	-7.27540	112.77750	7	m
+GMAHK Sepanjang	Jalan Senoputro No.10, RT.001/RW.01, Karang Pilang, Surabaya	-7.32742	112.70206	7	m
+History Gmaps		-6.90033	111.52592	7	
+Gereja Advent-GMAHK Pare	Jl. Kerinci No.7, Kediri Kabupaten	-7.76940	112.19563	6	m
+GMAHK Jemaat Taman Gethsemane	Jl. Brigjend Katamso No.257, Sidoarjo	-7.34965	112.74146	6	m
+GMAHK SLA Purwodadi	Jalan Raya 32, Pasuruan	-7.82213	112.70662	6	m
+Gmahk madiun	Jl. Dr. Sutomo No.32, Madiun Kota	-7.62271	111.52406	6	m
+GMAHK Gresik	Jalan Raden Ajeng Kartini, Gresik	-7.16788	112.65245	6	m
+GMAHK Jemaat Probolinggo	Jl. Raya Panglima Sudirman No.17, Probolinggo	-7.75363	113.21319	5	m
+GMAHK Gresik	Raya Gresik Jl. Kartini No.60, RT.01/RW.05	-7.17017	112.65146	5	m
+Balai Pertemuan GMAHK Turen	Des, Gg. 6, RT.02/RW.08, Malang Kabupaten	-8.19626	112.70202	5	m

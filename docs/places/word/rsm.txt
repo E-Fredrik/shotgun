@@ -1,0 +1,9 @@
+Unit Rawat Inap RSM Ahmad Dahlan	Jl. Gatot Subroto No.84, Kediri Kota	-7.78946	112.00032	9	h
+Layanan Medis RSM Lamongan	Jalan Jaksa Agung Suprapto 76, Lamongan	-7.10902	112.40417	9	h
+Perum RSM Lamongan	Jl. Kusuma Bangsa Gg. Paviliun I No.13, Lamongan	-7.11569	112.41245	8	
+RSMG	Gresik	-7.15081	112.65514	8	h
+RSMNU Muna Anggita Bojonegoro	Jalan A Yani 10, Bojonegoro	-7.16788	111.89252	8	
+Rsm Ahmad Dahlan	Kediri	-7.79899	112.00002	8	h
+rsmatapasuruan	Jl. Raya Ngopak, Dusun Kerawan, Kedawung Wetan, Kec. Grati, 	-7.70130	112.98204	7	
+Masjid Asy Syifa' Rsml	Lamongan	-7.10868	112.40423	6	m
+Ud Rsm abadi	Surabaya	-7.22786	112.77200	5	

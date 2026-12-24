@@ -1,0 +1,22 @@
+C'Bezt Fried Chicken	Timur BCA, Bondowoso	-7.91311	113.83141	9	f
+Bezkem Beer and Whatever	Ruko San Antonio, Jl. Kalisari Utara I No.72 N1-70, Surabaya	-7.26548	112.80495	9	
+C'Bezt Fried Chicken	Jalan Rambipuji 135, Jember	-8.26254	113.54505	9	f
+C'Bezt Fried Chicken	Jl. Juanda No.99, Banyuwangi	-8.44324	114.18346	9	f
+C'Bezt Fried Chicken	Jl. Gajah Mada, Lumajang	-8.11749	113.22688	9	f
+Bezzmart Ponsel	Jl. Raya Mulyosari No.88, Surabaya	-7.26299	112.79541	9	
+C'Bezt Fried Chicken Genteng	Jalan KH Wahid Hasyim 107, Banyuwangi	-8.35650	114.14617	9	f
+C'bezt TegalBesar Jember	Jl. M Yamin Tegalbesar Jember	-8.19643	113.68632	8	f
+C'Bezt Fried Chicken Wuluhan	Jl. Pahlawan No.118, Jember	-8.33646	113.55007	8	f
+C Bezt Sidoarjo	Jalan KH Mukmin 53, Sidoarjo	-7.45830	112.71630	8	f
+C'Bezt Fried Chicken Ambulu	Jl. Kota Blater, Jember	-8.34839	113.60916	7	f
+C'Bezt FC Madiun	Jalan Auri 3, Madiun	-7.63070	111.54010	7	f
+C'Bezt Fried Chicken	Jalan Raya Ponokawan 7, Sidoarjo	-7.41144	112.56593	6	f
+C'Bezt Gading Fajar	Jl. Raya Gading Fajar 2 No.11A Blk D-2, Sidoarjo	-7.46493	112.70230	6	f
+C'Bezt Fried Chicken	Sempolan, Jalan PB sudirman No.154, Jember	-8.18254	113.87080	6	f
+Bez Phone Clinic	Jl. Pacitan - Trenggalek Ruko Terminal Lorok	-8.21974	111.31881	6	
+C'Bezt_Friedchicken	Jl. WR Supratman, Pasuruan	-7.66969	112.69841	5	f
+Smks Bezab	JL. K. ZAINAL ABIDIN JANTEH KWANYAR, Bangkalan	-7.14310	112.87711	5	
+Bezmax Care & Protection	Jalan Raya Kebonsari 225, Malang	-8.01183	112.75711	5	
+Smks Bezab	JL. K. ZAINAL ABIDIN JANTEH KWANYAR, Bangkalan	-7.15868	112.85508	5	
+C'bezt Friedchicken Blitar	Jalan Ahmad Yani 39, Blitar	-8.09952	112.17342	5	f
+C'Bezt Pasirian	Jalan Pasirian 214, Lumajang	-8.21231	113.11389	5	f

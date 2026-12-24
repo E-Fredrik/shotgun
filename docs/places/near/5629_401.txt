@@ -1,0 +1,21 @@
+Bidan DEWI	Jalan Perumahan Permata Asri 7, Malang	-8.02317	112.59994	9	
+SDN Mendalanwangi 01	Jl. Raya Mendalanwangi No.85, Malang Kabupaten	-8.03062	112.59809	9	
+RA Bustanul Ulum	Jl. Kasikon No.11, Malang Kabupaten	-8.03383	112.58308	8	
+Zulia Salon	Jl. Raya Mendalanwangi No.1, Malang Kabupaten	-8.02923	112.59997	8	
+Gracia Mart	Perum Grand Kencana Malang, A3 no 18 & 19. Pohbener, Malang Kabupaten	-8.02651	112.58765	8	s
+Vinderu Dimsum	Jalan Raya Wagir 15, Malang	-8.02235	112.59946	7	f
+Perum cakrawala malang	Jalan Kasikon,Wadung,Pakisaji, Malang	-8.03313	112.58170	7	
+MIN Malang 2	Jln. Kemantren gg II, Kota Malang	-8.02175	112.59948	7	
+PesonaMandalawangi	Darungan, Mendalanwangi, Wagir, Malang	-8.03592	112.59624	7	
+Toko Batak Elektronik	Jalan Raya 3, Malang	-8.02216	112.59911	7	
+Kali Wadung (periodiskt vattendrag i Indonesien, lat -8,04, long 112,5	Malang Kabupaten	-8.03694	112.59389	7	
+Perum Sarimadu Permai	Malang	-8.02225	112.59974	7	
+Agen Nasa malang	mendalan wangi, Malang	-8.03592	112.59625	7	
+Rumah Murah New Ruby Land	Santren, Mendalanwangi, Wagir, Malang	-8.03153	112.59824	6	
+Florist orchid	Kec.Dinoyo Kota.Malang Prov.JawaTimur	-8.02591	112.59202	6	
+Video Perumahan	Malang Kabupaten	-8.03975	112.59194	6	
+DAC machinery	Perumahan Sitirejo 2, Malang	-8.02185	112.59921	6	
+Cakrawala malang	Jl.kasikon kec.wadung.kab.malang, Malang Kabupaten	-8.03313	112.58170	5	
+Rumah Subsidi Malang. Ruby Land	Santren, Mendalanwangi, Kec. Wagir, Malang, Jawa Timur 65158	-8.03592	112.59624	5	
+fe_salon	Jalan Raya Wagir 1, Malang	-8.02212	112.59904	4	
+Makam Muslim Mendalan Wangi Wagir	Jalan Raya, Malang Kabupaten	-8.03244	112.59786	4	

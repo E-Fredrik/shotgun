@@ -1,0 +1,7 @@
+SDN Jolotundo 1	Jalan Raya Tugu Desa Jolotundo, Mojokerto	-7.38669	112.42966	9	
+SMP Islam Sabilurrosyad	Jalan Raya Mojorejo, Mojokerto	-7.39997	112.42044	9	
+Alfamart	Jl. RA Kartini, Mojokerto Kabupaten	-7.39979	112.42055	8	s
+Wisata Bukit Kayoe Putih		-7.38964	112.43169	8	
+Toko Uchie	Jl. Raya Tugu, Mojokerto Kabupaten	-7.39988	112.42075	8	
+Wisata Bukit Kayoe Putih		-7.39221	112.43175	8	
+Bendo	Jolotundo	-7.38969	112.42384	3	

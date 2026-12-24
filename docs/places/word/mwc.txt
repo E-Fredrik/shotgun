@@ -1,0 +1,101 @@
+MWCNU Bubutan	Jalan Gundih II 19, Surabaya	-7.24847	112.72688	9	
+MWCNU Pragaan	Pakamban, Pragaan, Sumenep	-7.11177	113.64544	9	
+MWCNU Pragaan	Pakamban, Pragaan, Sumenep	-7.11047	113.66649	9	
+MWC NU Kota Sumenep	Jalan Jati Emas 2, Sumenep	-7.01690	113.86388	9	
+Kantor Mwc Nu Sreseh	Unnamed Road, Sampang	-7.21510	113.08302	9	
+Kantor MWC NU Banyuputih	Jl. Situbondo - Banyuwangi No.mor 1	-7.76013	114.26460	9	
+Kantor MWC NU Purwodadi	Jalan bumi lapangan indah, Pasuruan	-7.80206	112.73212	8	
+Kantor MWC NU	Jl. Raya Wates - Kediri, Kediri Kabupaten	-7.88630	112.09695	8	
+MWC NU Mojosari	Jl. A. Yani No.140, Pekukuhan	-7.51805	112.52695	8	
+Kantor MWC NU Siliragung	Unnamed Road, Banyuwangi	-8.54991	114.10941	8	
+Kantor MWC NU Jogoroto	Jl. Jogoroto - Peterongan, Jombang	-7.57192	112.27520	8	
+Kantor MWC NU Singosari	Jl. Masjid, Malang Kabupaten	-7.89326	112.66609	8	
+Kantor MWCNU Kokop	JL. Somber Sempor, Bangkalan	-6.95040	113.03308	8	
+MWC NU Mojoagung	Jalan Sayid Sulaiman 153B, Jombang	-7.55823	112.33588	8	
+Graha Nusantara Mwc Nu Buduran	Jalan Raya Wadungasih, Sidoarjo	-7.42055	112.73354	8	
+Gedung MWC NU Candi	Jl. Raya Candi No.16, Sidoarjo	-7.48004	112.71363	8	
+Kantor MWC NU Kandat	Jl. Raya Kediri - Blitar RT.01/RW.01, Kediri Kabupaten	-7.90048	112.03432	8	
+MWC NU kec kunjang	Jalan Brigjen Katamso 71, Kediri	-7.65691	112.16251	8	
+Lesbumi MWC NU Plosoklaten	44VV+HCM, Legosari, Ploso Kidul, Kec. Plosoklaten, Kabupaten	-7.81637	112.06136	8	
+MWC NU kec kunjang	Jl.bigjen Katamso No.71 kunjang, Kediri	-7.64898	112.17896	8	
+MWC NU Garum	Komplek perguruan Ma'arif NU, Blitar	-8.07195	112.21848	8	
+Lakpesdam MWC NU Ketapang	Timur Pasar Lempong, Bunten Barat, Ketapang, Sampang	-6.94124	113.27646	8	
+Kantor MWC NU Sarirejo Lamongan	Kantor MWCNU Kecamatan Sarirejo Jl. Raya Dermolemahbang, Lamongan	-7.18971	112.44907	8	
+Gedung MWC NU Sukolilo	Pati	-6.90872	110.96000	7	
+Kantor Mwc Nu Kec.candipuro	Jln.Dusun Karang Bendo Dsn.Bulak Manggis Rt.004 Rw.003 Desa , Lumajang	-8.18972	113.06776	7	
+Kantor MWC NU Sumbergempol	Desa Sumberdadi, Tulungagung	-8.08310	111.95008	7	
+MWC NU Ngantru	Desa Srikaton, Tulungagung	-8.03757	111.95444	7	
+Gedung MWC NU Waru	Jln Kolonel Sugiono Dusun Panjunan Desa Kepuhkiriman Waru Si	-7.35127	112.75458	7	
+Nu Care - Lazisnu Mwcnu Kalidawir	MWCNU KALIDAWIR TULUNGAGUNG	-8.17757	111.98331	7	
+MWCNU Kec. Madiun	Ds Tulungrejo, Madiun	-7.58152	111.58665	7	m
+Kantor Mwc Nu Jenu	Jl. Jenu Merakurak, Kecamatan Jenu	-6.83607	112.00375	7	
+Kantor Mwc Nu Senori	JL. PAWIRO SADIR LERAN SENORI TUBAN, Kecamatan Senori	-7.02420	111.71439	7	
+MWC NU Mojosari	Jalan Ahmad Yani 64, Mojokerto	-7.51573	112.52719	7	m
+Kantor Mwc Prigen, Wilo Ketanireng	Wilo, Kecamatan Prigen	-7.68331	112.67165	7	
+MWCNU Prigen	Jl. Raya Wilo, RT 03/RW 07, Lumangsih, Ds. Ketanireng, Kabupaten Pasuruan	-7.68330	112.67157	7	
+Gedung MWCNU Beji	RODOWO BEJI, Kecamatan Beji	-7.60345	112.75501	7	
+Gedung Mwcnu Balongpanggang Gresik	Jl. Raya Balongpanggang Gresik, Kecamatan Balongpanggang	-7.26677	112.45690	7	
+Kantor MWC NU Sidayu	Jl Pahlawan, Gresik	-6.99590	112.56390	7	
+Aula Mwcnu Rejotangan	JL. Raya Panjerejo Rejotangan, Kecamatan Rejotangan	-8.12964	112.06911	7	
+Kantor Mwc Nu Talun	Jalan Kelud no 9, Kecamatan Talun	-8.08919	112.28925	7	
+Mwc Nu Taman	Surabaya	-7.34485	112.69317	7	
+Mwcnu Tikung	Jl. Raya Mantup Ds. Guminingrejo, Lamongan	-7.16639	112.40377	7	
+MWCNU PARE	Jalan Gajah Mada 88, Kediri Kabupaten	-7.76296	112.20466	7	
+MWC NU Margomulyo	Bojonegoro	-7.34511	111.51206	7	
+Kantor MWC NU Wonokromo - Surabaya	Surabaya	-7.30062	112.73823	7	
+Kantor MWC-NU Mojowarno	Jombang	-7.60204	112.31211	7	
+MWC NU Kota Sumenep	Jalan Jati Emas 2, Sumenep	-7.00738	113.85854	7	
+Kantor MWC NU Prambon	Nganjuk	-7.72110	112.02415	7	
+Kantor MWC NU Turen	Jl Stadion barat, Malang Kabupaten	-8.17128	112.69277	7	
+MWC NU Kesamben	Mojokerto Kabupaten	-7.45863	112.34937	7	
+MWC-NU Krian	Jl. Imam Bonjol No.52, Sidoarjo	-7.41100	112.57741	7	
+MWCNU Wonokromo	Jl. Stasiun Wonokromo, Surabaya	-7.30295	112.73827	7	
+Kantor Mwc Mojo	Jalan Mojo Kab Jediri, Kediri	-7.89260	111.96664	7	
+Kantor MWC NU Pesanggaran	Banyuwangi	-8.56380	114.06136	7	
+MWC NU Balen	Jln. PUK Balen Bojonegoro	-7.19661	111.95885	7	
+Kantor MWCNU Driyorejo	Jl. Petiken Driyorejo, Gresik	-7.33944	112.63014	7	
+Kantor MWC NU Ngunut	Jl. Gentengan Barat No.23, Tulungagung	-8.10864	112.01077	6	
+Graha MWCNU Baureno	Jl. Babat - Bojonegoro No.292	-7.12444	112.10172	6	
+Lazisnu MWCNU Sugio	Jalan Raya Sugio 368, Lamongan	-7.14750	112.31676	6	
+NU Care _ Lazisnu MWC Ngronggot	Jln. Masjid Al Hasan Desa Ngronggot Kecamatan Ngronggot Kabu	-7.67598	112.05554	6	
+MWC NU Kenduruan	Jl. Blora Kenduruan Tuban	-6.90559	111.64323	6	
+Kantor MWC NU Sawahan	Nganjuk	-7.69630	111.79745	6	
+lazisnu MWC NU Berbek	Nganjuk	-7.62630	111.87526	6	
+MWCNU Slahung	Jl. Raya Bungkal No. 135, Dukuh Setono, RT 02/RW 01, Desa Tr	-8.00852	111.43220	6	
+MWCNU Buduran	Jalan Raya Wadungasih, Sidoarjo	-7.42024	112.73193	6	
+MWC NU Kecamatan Lamongan	Jl. Merpati No.54, Lamongan	-7.11658	112.42067	6	
+MWCNU Kecamatan Bungkal	Jalan Kapuas 51, Ponorogo	-8.00921	111.45319	6	
+Kantor MWC NU Campurdarat	Dusun Blumbang Desa Campurdarat, Tulungagung	-8.16686	111.85278	6	
+Gedung MWC NU Kayen	Jl. Raya Purwodadi - Pati	-6.88051	110.99364	6	m
+MWC NU Kecamatan Nguter	Jln raya solo-wonogiri, Sukoharjo	-7.74536	110.87679	6	
+Mwc Nu Karangploso	Jl. Panglima Sudirman No.77, Malang Kabupaten	-7.89590	112.59282	6	m
+Lazisnu Mwcnu Puger	Jl. Daeng Bilak Desa Puger wetan Kec. Puger Kab. Jember	-8.36083	113.49284	6	
+LDNU MWC Mojoagung	Jombang	-7.56291	112.34042	6	
+Kantor Mwcnu Kecamatan Jenu	Tuban	-6.83613	112.00357	6	
+Kantor MWC NU Ngantang	Ds Banturejo, Malang Kabupaten	-7.88274	112.36458	6	
+Gedung MWC NU Wirosari	Jl. Wirosari-Kuwu Desa Kalireja Kec. Wirosari, Grobogan	-7.09237	111.09823	6	
+Graha NU Kantor Bersama MWCNU dan Banom NU Modung III	Jl. Bujuk, Bangkalan	-7.13012	112.91887	6	
+Kantor MWCNU Galis	Jl. KH.Hosni No.5, Pamekasan	-7.15045	113.55145	6	
+MWC NU Bululawang	Malang	-8.07831	112.64449	5	
+Kantor MWCNU Kecamatan Jatirejo	Jl. Raya Sumengko No.50, Mojokerto Kabupaten	-7.58670	112.41699	5	
+Kantor MWC NU Sambit	jln pergiwati 01 kambangrejo BEDINGIN, Ponorogo	-7.98834	111.49573	5	
+Kantor MWCNU Banyakan	Jl. Panglima Besar Sudirman, Kediri Kabupaten	-7.77515	111.97087	5	
+MWC NU Kesamben Blitar	Sembung Pagergunung Kesamben, Blitar	-8.13705	112.38567	5	
+MWC NU Kecamataan Widang	Jalan Raya Widang 5, Tuban	-7.02822	112.14542	5	
+RSI Mubarrot (MWC-NU)	Jl. Raya Bungah Dukun 63, Gresik	-7.09477	112.58961	5	h
+Kantor Mwc Nu Maduran	Lamongan	-7.00570	112.28087	5	
+UPZIS MWC NU Dander	jl.Kh Moh Rosyid, Bojonegoro	-7.19510	111.86825	5	
+MWC NU Lowokwaru	Jl. Candi Panggung No.58, Malang Kota	-7.93666	112.61944	5	
+MWC.NU Kec Binangun	Binangun Blitar	-8.20425	112.36227	5	
+Kantor MWC NU Sidogiri	Jl. Raya Sidogiri, RT.3/RW.2Ngemprit, Pasuruan	-7.66732	112.83871	5	
+MWC NU Kecamatan Mejobo	Jl. Suryo Kusumo, Kudus	-6.82966	110.90068	5	
+Majelis Wakil Cabang Nahdlatul Ulama'- MWCNU Diwek	Jalan Raya Diwek, Jombang	-7.59932	112.23624	5	
+Kantor MWC NU Plumpang	Jalan Raya, Tuban	-7.02996	112.09514	5	m
+Kantor MWC NU Tarik	Sidoarjo	-7.45095	112.51957	5	
+Mwc-Nu Purwosari Pasuruan	Purwosari, Pasuruan	-7.75590	112.73301	5	
+MWC NU Kalitidu	JL.bojonegoro-cepu	-7.13254	111.76543	5	
+Mwc Nu Guluk Guluk	Jl. Pondok Pesantren Annuqayah, Sumenep	-7.06343	113.67381	5	
+Kantor MWCNU Papar	Kediri Kabupaten	-7.69817	112.09041	5	
+Kantor MWC NU Pandaan	Jl. Urip Sumoharjo Jl. Pesantren No.297, Pasuruan	-7.65320	112.69563	5	
+Mwc Nu Jekulo	Jalan Siliwangi 99, Kudus	-6.81222	110.92312	5	
+Kantor MWC NU TAROKAN	Kediri Kabupaten	-7.72277	111.94252	5	

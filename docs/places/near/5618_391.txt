@@ -1,0 +1,31 @@
+Warung Mama	Depan masjid Sumbergondo, Banyuwangi	-7.83394	112.37211	9	f
+Indomaret Raya Malang-Kediri	Jl. Raya Jombok No.36, RT.04/RW.02, Malang Kabupaten	-7.82304	112.36981	9	s
+Z'K Omah Laundry	Jl. Trunojoyo, RT.05/RW.02, Malang Kabupaten	-7.83454	112.36925	9	
+Toko Pertanian Sejati	Jl. Raya Jombok, RT.05/RW.02, Malang Kabupaten	-7.83504	112.36958	9	s
+GKJW Jombok	Jl. Raya Jombok, Malang Kabupaten	-7.82271	112.37032	9	m
+Toko Bu Sanik	Jl. Raya Jombok, Malang Kabupaten	-7.82329	112.36980	8	s
+Tiara Jamur	Jl. Raya Jombok No.22, Malang Kabupaten	-7.83448	112.36933	8	
+Lesehan Sumber Dandang	Jl. Raya Jombok No.5, Malang Kabupaten	-7.83759	112.37032	8	f
+MPS Ngantang	Jl. Raya Jombok No.23, Malang Kabupaten	-7.83931	112.37132	8	f
+DAPUR & CILOK Naurel	jalan raya jombok, Malang Kabupaten	-7.83587	112.36942	8	f
+Rumah Durian Simon	Jalan Raya, Kabupaten Malang	-7.82019	112.36688	8	f
+SMP PGRI 02 Ngantang	Malang Kabupaten	-7.83007	112.36949	7	
+Jl Trunojoyo Watukidul Waturejo Ngantang	Jl Trunojoyo Watukidul Waturejo Ngantang, Malang Kabupaten	-7.83553	112.36740	7	
+Kali Glagar	Malang Kabupaten	-7.83667	112.37167	7	
+Kali Kuwajangan	Malang Kabupaten	-7.82939	112.37174	7	
+SD Negeri 2 Waturejo	Malang Kabupaten	-7.82996	112.36957	7	
+Sumbergondo Ngantang	Malang Kabupaten	-7.83144	112.37169	7	
+Desa Wisata Waturejo	DEWI Desa Wisata Waturejo, Malang Kabupaten	-7.83342	112.36922	6	
+Pasar wisata ngantang	Ngantang, Malang Kabupaten	-7.82323	112.36971	6	
+KABUL Bird Farm	jln Raya Banturejo Ngantang, Malang Kabupaten	-7.83959	112.37141	6	
+Desa Wisata Waturejo	DEWI Desa Wisata Waturejo, Ngantang	-7.83520	112.36794	6	
+Cafe HWI	Jl. Raya Jombok, RT.11/RW.02, Malang Kabupaten	-7.82210	112.36952	5	c
+KUD Ngantang. PT	Jalan Raya Mulyorejo, Malang Kabupaten	-7.83575	112.36918	5	
+Rumah PAMS	Jl. Raya Jombok No.30, RT.04/RW.02, Malang Kabupaten	-7.82282	112.36961	5	h
+Pendopo Kecamatan Ngantang	Jalan Sumberagung, Malang Kabupaten	-7.82086	112.36815	5	
+SyifaPlastik	Pasar dan Telon Ngantang	-7.83711	112.36730	5	
+Smks Pgri Kasembon	JL. RAYA KEC.KASEMBON, Malang Kabupaten	-7.82440	112.37051	5	
+Pratama Laundry	Malang Kabupaten	-7.82766	112.36999	5	
+Air Terjun Grojogan sewu	Malang Kabupaten	-7.83202	112.36896	5	
+Toko Alat Listrik Daya Bintang	Malang Kabupaten	-7.83488	112.36956	4	
+Neoo beauty salon	Jl. Trunojoyo No.57, RT.06/RW.02, Kabupaten Malang	-7.83540	112.36644	4	

@@ -1,0 +1,98 @@
+Lombok Idjo Madiun	Jl. Kalimantan No.36, Madiun	-7.62654	111.52090	9	f
+Bakso Lompongan Cak Ja'iz	Jl. Dokter Wahidin Sudiro Husodo No.101, Lamongan	-7.11889	112.41887	9	f
+LOMO Carwash Kutisari	Jl. Kutisari Sel. No.111, Surabaya	-7.33597	112.74364	9	
+RSIA Lombok Dua Dua Surabaya	Jl. Flores No.12, Surabaya	-7.27859	112.74893	9	h
+LOMO Carwash Wiyung	Jl. Raya Wiyung No.45, Surabaya	-7.30998	112.67738	9	
+Soto Ayam Lombok	Jalan Lombok 1, Malang	-7.98658	112.62629	9	f
+Cwi Mie & Bakso Lombok	Jl. Kapten Ibnu No.57/39A, Batu	-7.87435	112.52493	9	f
+Angkringan Kapok Lombok	G-Walk, Jl. Niaga Gapura, Surabaya	-7.28696	112.65587	9	f
+RSIA Lombok Dua Dua Lontar Surabaya	Jalan Raya Lontar 109, Surabaya	-7.28449	112.66956	9	h
+Soto Ayam Lombok	Jl. Raya Tlogomas No.50, Malang Kota	-7.93092	112.60283	9	f
+Ayam Goreng Gringging Lombok	Ruko Gateway, Blk. A Jl. Raya Waru No.11, Sidoarjo	-7.36893	112.72867	9	f
+Lombok Idjo	Jalan Raya Menur 42, Surabaya	-7.27866	112.76197	9	f
+Rumah Makan Lombok Abang	Jl. Ngawi Padangan, Bojonegoro	-7.17979	111.60204	9	f
+PT. Lombok Gandaria	Jalan Raya Jaten No.KM. 7, Karanganyar	-7.57245	110.88637	9	f
+Gubuk Lombok	Jl. Arief Rahman Hakim Gg. 2, Malang Kota	-7.97995	112.62794	9	c
+LOMO Carwash Katamso	Jalan Brigjen Katamso 12, Sidoarjo	-7.35007	112.75665	9	
+Ponpes Miftahul Ulum Lombok Kulon	Lombok Kulon - Wonosari, Bondowoso	-7.94427	113.89986	9	
+Rumah Sakit Bersalin Lombok Dua Dua	Jalan Lombok 22, Surabaya	-7.27859	112.74722	9	h
+Soto Ayam Lombok	Jl. Drs. Moh. Hatta No.103, Batu	-7.90119	112.58660	9	f
+RS Lombok 22 Group	Jalan Raya Lontar 109, Surabaya	-7.28447	112.66958	9	
+RS Lombok 22 Group	Jalan Raya Kuwukan 105, Surabaya	-7.27344	112.66006	9	
+Warung Makan Penyet SAMBEL LOMBOK GEDE	Jl. Raya Geyer Purwodadi No.16, Grobogan	-7.20982	110.90244	9	f
+Poli Gigi RS Lombok Dua Dua	Jl. Flores No.12, Surabaya	-7.27851	112.74904	9	h
+Bintang Lombok Ekspedisi	JL Semut Indah A-1860161, Surabaya	-7.24379	112.74313	9	
+Warung Loman	Jl. Budi Utomo, Ponorogo	-7.86485	111.49597	9	c
+KAPOX Lombok	wonorejo kencong, Jember	-8.29025	113.38953	9	f
+Soto Ayam Lombok	Jalan Parangtritis 1, Malang Kota	-7.96039	112.63110	8	f
+Praktek Jantung dan Pembuluh Darah Lombok 25	Jalan Lombok 25, Surabaya	-7.27823	112.74731	8	h
+Mee Lombok	Jl. Lesanpuro 1e no 16c, RT.05/RW.03, Malang Kota	-7.98228	112.66010	8	f
+Lombok Surabaya Transport PT	Jalan Karet 59, Surabaya	-7.23814	112.73883	8	
+Rumah Makan Bu Yomo Lombok Ijo	Jl. Wonogiri - Pacitan	-7.92149	110.95010	8	f
+"Nasi Kucing "ANGKRINGAN" Kapok Lombok"	Ruko G-Walk CitraRaya, Surabaya	-7.28695	112.65579	8	f
+Warung Lombok Ijo	Pondok Jati BE-16, Sidoarjo	-7.44051	112.70351	8	f
+Kedai 48 Ayam Goreng Lombok Ijo	Jl. Agus Salim, Batu	-7.88223	112.52970	8	f
+Lombok Anugrah	Komplek Ruko Pengampon Square, Jl. Semut Baru Blok A No.8, Surabaya	-7.24467	112.74364	8	
+Lombok Idjo Pati	Jalan Pemuda 237, Pati	-6.75339	111.04234	8	f
+Sinar Sakti Lombok. CV	Komplek Pertokoan Semut Indah, Jl. Semut Kali No.11-12 Blok , Surabaya	-7.24541	112.74343	8	
+Lombok Idjo Kediri	Jalan Patiunus 16 RT.1/RW.2, Kediri	-7.81864	112.01807	8	f
+Warung Kapok Lombok	Jalan Benteng Pancasila 27, Mojokerto Kota	-7.47154	112.44646	8	f
+Lomo carwash sukomanunggal	Jalan Suko Manunggal V 47, Surabaya	-7.26643	112.69624	8	
+RM Sari Rasa Lombok Ijo	Jalan Batu Jamus, Kwadungan, Kerjo, Sragen	-7.53584	111.04903	8	f
+RM Lombok Ijo	Jalan Panglima Sudirman, Lamongan	-7.11663	112.43935	7	f
+Gunung Lompang	Banyuwangi	-8.47751	114.05000	7	
+Sego Lombok Mbah Buyut	Malang	-7.95142	112.62082	7	f
+Sego Lombok Mbah Buyut	Malang	-7.95493	112.62646	7	f
+Cwimie & Bakso Lombok Batu Promo	Jalan Kapten Ibnu 59, Batu	-7.87426	112.52557	7	f
+RSB Lombok Dua Dua	Jl. Raya Lontar No. 109, Surabaya	-7.28449	112.66956	7	h
+Soto Ayam Lombok	Raya Dukuh Kupang 119, Surabaya	-7.28061	112.71539	7	f
+Lomax PT	Jalan Perak, Surabaya	-7.21539	112.73224	7	
+Warung Lombok Raya	Jalan Ahmad Yani, Mangunharjo, Kec. Mayangan, Kota Proboling	-7.74452	113.21059	7	f
+Lombok Idjo Surabaya	Jalan Bogen II 40, RT.004\u002FRW.04, Ploso, Tambaksari, Sur	-7.25057	112.76067	7	f
+Ayam Goreng Gringging Lombok	Jalan Letjen Suprapto 12, Sidoarjo	-7.35662	112.76518	7	f
+Lombok Uleg	Lawang	-7.89293	112.70325	7	f
+Kali Lom	Lamongan	-7.04666	112.41862	7	
+Gunung Lombok	Nganjuk	-7.83334	111.78584	7	
+Panggung Lombok Wetan Candipuro	Dsn.panggung Lombok Wetan-kec.candipuro, Lumajang	-8.20234	113.07596	7	
+Pantai Lombeng Sumenep	Pamekasan	-7.15817	113.47906	7	
+Warung Lombok Pakiskembar	Malang Kabupaten	-7.96536	112.72345	7	f
+Puncak Gunung Rinjani-Lombok	Lombok	-7.26778	112.72755	7	
+Pantai Lombeng Sumenep	Pamekasan	-7.14284	113.53129	7	
+Pulo lombok	Jalan Gedung Nasional Indonesia, Surabaya 60174, Indonesia	-7.25075	112.73554	7	c
+Sego Lodeh Lombok Ijo	Jalan Ahmad Yani 96, Banyuwangi	-8.43782	114.18089	7	f
+Pantai Lombang Sumenep Madura	Surabaya	-7.29414	112.70992	7	
+Pantai Senggigi-Lombok	Surabaya	-7.29211	112.73357	7	
+Lombok Plaza Hotel, Lombok Mataram(NTB)	Surabaya	-7.27042	112.69746	6	
+Mie Kapok Lombok	Jalan Mutiara 5 15, Gresik	-7.33630	112.63766	6	f
+Bandar Udara Praya Lombok Timur	Lombok NTB, Surabaya	-7.25937	112.79790	6	
+Ayam bakar Lombok abang	pasinan Kec. Baurno Bojonegoro jatim	-7.21033	112.13242	6	f
+Depot 15 Lombok Ijo	Jl. Sumatra No.9A, Magetan	-7.65240	111.32809	6	f
+Ayam bakar Lombok abang	pasinan Kec. Baurno Bojonegoro jatim	-7.13390	112.09115	6	f
+Rumah Makan Lombok Ijo	Jalan Sumatera 9a, Magetan	-7.65240	111.32809	6	f
+Nuansa Lombok	Mojokerto Kabupaten	-7.51112	112.41772	6	f
+Kontraktor Tuban Loman Civil Architect	Jl. Cemoro Sewu No 20 Lantai 2 Sukolilo, Tuban	-6.89985	112.07562	6	
+Ayam Goreng Lombok Ijo Cafe & Resto	Grobogan	-7.10033	110.91282	6	f
+Lomba Foto Kebun Teh Wonosari Lawang	Lawang - Malang	-7.83454	112.69733	5	
+PPI Selat Bali-Selat Lombok	Jln. Gatot Subroto, Perum Wiradata Beach B 10, RT. 006 / RW., Banyuwangi	-8.16362	114.39014	5	
+Soto Ayam Lombok	Jalan Raya Karanglo, Pasuruan	-7.78808	112.73993	5	f
+Balong Lombok	Puri, Mojokerto	-7.51841	112.44304	5	
+Soto Ayam Lombok	Jalan Raya Mondoroko 2, Malang Kabupaten	-7.90775	112.65911	5	f
+Warung Jangan Lombok Mbah Adi	Jl. Veteran 78, Ds. Dukuh, Kec. Ngadiluwih, Kab. Kediri, Kediri Kabupaten	-7.90232	112.01076	5	c
+Darul Ulum Sumber Lompang	jalan dusun pancor ambender, Pamekasan	-7.16315	113.48161	5	
+Toko Loma Casila	Malang Kabupaten	-8.04144	112.77113	5	
+Omah Lombok	Jalan Yos Sudarso 36, Ngawi	-7.40967	111.44357	5	f
+Band Intr Lombok Raya	Praya, Sidoarjo	-7.37574	112.79474	5	
+Pantai Wisata Lombang	PT Scm Team Sumenep, Jalan Gunung Sari 7, Surabaya	-7.37366	112.79288	5	
+Desa Lombok wetan	jl. Pecalongan no. 1 desa lombok wetan, Bondowoso	-7.91667	113.81699	5	
+Honda CV Lombok Mas Motor	Jl. Raya Panglima Sudirman No.180, Probolinggo	-7.76123	113.41844	5	
+Soto Madura Pak Mad Lomaer	Jl. Pegirian No.262 a, Surabaya	-7.22703	112.74625	5	f
+Kayana trans jawa bali lombok	jln.seroja, Banyuwangi	-8.29913	114.31694	5	
+RM Lombok Hijau Lamongan	Jalan Raya Deket 56, Lamongan	-7.11887	112.45116	5	f
+Kampoeng Lombok	lampu merah, Jl. Raya Tebo Sel, Jombang	-7.58397	112.23647	5	f
+Warung Kapok Lombok	Jalan Kapasan, Surabaya	-7.22795	112.74027	5	f
+Soto lombok	Sawahan, Malang	-8.03357	112.64137	5	f
+Lombok Express PT	Jalan Siaga 11, Surabaya	-7.24161	112.74289	5	
+Balong Lombok	Puri, Mojokerto	-7.47220	112.43401	5	
+Lombok Dua Dua Baby Spa	Jalan Flores 12, Surabaya	-7.27836	112.74931	5	
+Soto Ayam Lombok Kepanjen	RT.02/RW.02, Malang Kabupaten	-8.12057	112.59262	5	f
+Wm. Sayur Lombok Ijo	Wonogiri	-7.83140	110.91962	5	f

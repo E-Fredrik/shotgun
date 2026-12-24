@@ -1,0 +1,44 @@
+Gedung PGRI Situbondo	jl. baluran, Situbondo	-7.72058	114.00057	9	
+MTs Sarji Ar-Rasyid	Jalan Sucipto 4, Situbondo	-7.73429	114.01382	9	
+Griya Klepon Situbondo	Perum. Panorama Indah Blok G 14, Dusun Pareyaan, Situbondo	-7.72126	114.00196	9	c
+Villa Bukit Panorama Indah	Jalan Situbondo - Bondowoso	-7.72158	114.00187	9	
+SMPN 2 Situbondo	Jl. Bondowoso, Situbondo	-7.73666	114.01364	9	
+SMP INTEGRAL Luqman Al Hakim	Pareyaan Utara, Situbondo	-7.72064	114.00539	9	
+Perumahan Panorama	Perum panorama blok T16 Rt 01 05, Situbondo	-7.72308	114.00237	9	
+Dapur Me Time	Jl. Tembus Baru, Situbondo	-7.72443	114.00684	8	f
+TK Aisyiyah 4 Situbondo	Jl.Raya Bondowoso Rt.13 Rw.05 Kotakan Tengah Situbondo (6831	-7.73790	114.01287	8	
+Bakoel Mbako	Jalan Rahayu, Situbondo	-7.72601	114.01298	8	
+SD Integral Luqman Al Hakim	Jl. Tembus Baru, Situbondo	-7.72031	114.00510	8	
+Rumah Fadhail	Perum Panorama Indah blok H15, Desa, Situbondo	-7.72190	114.00188	8	
+Metime Kafe	Jl. Tembus Baru, Situbondo	-7.72446	114.00692	8	f
+Desa Alasmalang	Jl. Raya alasmalang no. 508, Situbondo	-7.72202	114.01453	8	
+SMK Negeri 1 Situbondo	Jln. Baluran No. 17 Kotakan - Situbondo	-7.73196	114.00879	7	
+Omah Ketan Dan Susu	jl tembus baru, Panarukan	-7.72371	114.00618	7	c
+Perumahan Watu Lungguh	Situbondo	-7.72120	114.01127	7	
+Dam Langai	Situbondo, Situbondo Regency, East Java, Indonesia	-7.73519	114.00432	7	
+Garasi Ahor Kenteng	Ahor Kenteng, Langai, Sumber Kolak, Kec. Panarukan, Kabupate	-7.72214	114.00117	7	
+Perumahan Bukit Sema	Jalan Bukit Putih, Situbondo	-7.72490	114.01799	7	
+Panorama Indah	Situbondo	-7.72290	114.00361	7	
+Petilasan Jalan Tembus Sumberkolak Situbondo	Jalan Tembus Sumberkolak, Panarukan, Situbondo	-7.72537	114.00536	7	
+Puncak Bukit Dieng, Sitûbondo	Situbondo	-7.72496	114.00526	7	
+Smkn 1 Situbondo	Situbondo	-7.73153	114.01158	6	
+Perpus Bundita	Perumahan Panorama Suraresidence, Situbondo	-7.72225	114.00249	6	
+Lesehan Bukit	Jl.veteran Sinjai (Ceppie), Situbondo	-7.72379	114.00617	6	c
+Situbondo Sports Centre	Jl. Tembus Baru, Situbondo	-7.72878	114.01089	6	
+Kampus 2 Unars	Situbondo	-7.72638	114.00092	6	
+Pura Jagatnata	Perumahan Panorama Situbondo	-7.72230	114.00122	6	m
+Rumah Perum Istana Mutiara No F9	Jl. Istana Mutiara, Situbondo	-7.72555	114.00574	5	
+Masjid As Salam Kotakan Situbondo	Kotakan Tengah, Situbondo	-7.72484	114.01213	5	m
+Taman Kembang Kopi Situbondo	Kotakan, Situbondo	-7.72238	114.01269	5	c
+Water Boom Situbondo	Langai Sumber Kolak Panarukan, Situbondo	-7.73082	114.00225	5	
+Pura Situbondo	Perumahan Panorama, Situbondo	-7.72243	114.00124	5	
+Rumah makan malang	Situbondo	-7.73925	114.01051	5	f
+BR Coffee and Cafe	Situbondo	-7.72449	114.00690	5	c
+Wirvet Dokter Hewan	Perum Istana Mutiara No.i 39, Situbondo	-7.72509	114.00475	4	
+PT Chantik Mebel Industri	Jl. Bukit Putih No.19, Situbondo	-7.72295	114.01712	4	
+Toko Karangan Bunga Fortuna Florist	Jl. Raya Situbondo	-7.72445	114.01192	4	
+Panorama indah BLOK DD2	Perum panorama indah Blok DD 2 Parean, Situbondo	-7.72267	114.00320	4	
+Kantor E-Jek	Perum Panorama Indah, Pareyaan Utara, Situbondo	-7.72230	114.00324	3	
+SMPN 4 Panji	Situbondo	-7.72145	114.01804	3	
+TK NU Al Hidayah Perum Panorama Indah	Perum Panorama Indah, Pareyaan Utara, Situbondo	-7.72250	114.00336	3	
+Daihatsu	Situbondo	-7.72576	114.00970	3	

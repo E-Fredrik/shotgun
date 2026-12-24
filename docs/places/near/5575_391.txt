@@ -1,0 +1,48 @@
+VOC Audio	Unnamed Road, Ponorogo	-7.83117	111.51264	9	
+Eka Management	Jalan Raden Fatah 11, Ponorogo	-7.83892	111.50079	9	
+Paket B Ponorogo	Jl. Seloaji, RT.04/RW.02, Ponorogo	-7.83530	111.50130	9	
+Campus II IAIN Ponorogo	Jl. Puspita Jaya, Ponorogo	-7.82211	111.50948	9	
+MI Ma'arif Ngrupit	Jl. Seloaji No.57, Ponorogo	-7.83540	111.50144	9	
+Tezindo Cell	Jl. Puspita Jaya, RT.06/RW.01, Ponorogo	-7.83428	111.50660	9	s
+Pondok Pesantren NURUL AKBAR	Ponorogo	-7.82539	111.50420	9	
+Angkringan 99	Jl. Puspita Jaya, Ponorogo	-7.83923	111.50542	8	c
+Tono Farm Ponorogo	Jl. Gunungsari, RT.02/RW.02, Ponorogo	-7.82902	111.51183	8	
+Mandala Waroeng	Jl. Serayu, Ponorogo	-7.83178	111.50821	8	c
+Sendang sumber lanang gondoloyo	surodiningrat,setono, Ponorogo	-7.83679	111.50979	8	
+Warung Pecel Pojok Sewelut	Jl. Raya Jenangan, Ponorogo	-7.83676	111.50620	8	f
+Buru Service Center	Jl ry jenangan desa plalangan kecamatan jenangan, Ponorogo	-7.83244	111.51756	8	
+TK Plus Wahidiyah	Jl. Kamboja No.24, Ponorogo	-7.83367	111.50228	8	
+SDN 1 Ngrupit	Jalan Puspita Jaya Utara 19, Ponorogo	-7.83088	111.50774	8	
+Warung Lumintu Iwak Kali	Jl. Niken Gandini, Ponorogo	-7.83887	111.50552	8	f
+PKBM Asy- Syarwani	Jl.seloaji, Ponorogo	-7.83618	111.50143	8	
+Toko pakan Ternak Rian	Jl. Puspita Jaya, RT.03/RW.01, Ponorogo	-7.83506	111.50651	8	s
+SDN 3 Babadan	Jl. Sido Makmur No.88, Ponorogo	-7.82550	111.50256	8	
+Femcut Barbershop	Jl. Niken Gandini, Ponorogo	-7.83842	111.50573	8	
+Madona Salon	Jl. Gunungsari No.82, Ponorogo	-7.82982	111.51049	8	
+Griya Sewelut Indah	Jl. Niken Gandini, Ponorogo	-7.83589	111.50620	7	
+Java Trans Utama	Jalan Raya Ponorogo Ngebel	-7.83172	111.51883	7	
+Rumah Pergerakan PMII Rayon Wengker	Jl. Kamboja, Ponorogo	-7.83319	111.50168	7	
+Bengkel Alfian MOTOR ponorogo	Jl.raden patah ,cekok babadan,ponorogo	-7.82303	111.50005	7	
+Institut Agama Islam Negeri Ponorogo	Jalan Puspita Jaya Utara, Ponorogo	-7.82209	111.50922	7	
+Rumah Sunat Gontor	Jl. Sido Mulyo No.10, RT.01/RW.02, Ponorogo	-7.82201	111.50439	7	h
+Pt Eka Management Ponorogo	Ponorogo	-7.83937	111.50539	7	
+Cafe Gudang Borang	Jl.Raya Jenangan, Plalangan, Ponorogo	-7.83144	111.51914	6	c
+Bakso Bakar KenArok Malang	Jl. Raya Jenangan timur lapangan barat Telkom selatan Jalan, Ponorogo	-7.83362	111.51443	6	f
+Ndalem Kerto	Unnamed Road, Ponorogo	-7.82890	111.51186	6	
+Kantor Kepala Desa Plalangan	Jl. Raya Jenangan No.51, Ponorogo	-7.83265	111.51715	6	
+Wisata Kuliner Ponorogo	Ponorogo	-7.83204	111.50705	6	f
+Lpk Bmc Korea	Jalan Raya Jenangan 37, Ponorogo	-7.83329	111.51447	5	
+UnitFotocopy	jln Raya Jenangan depan balaidesa jimbe, Ponorogo	-7.83078	111.51955	5	
+Bakso Suko Suko	jl niken gandini, sewelut, plalangan, jenangan, Ponorogo	-7.83856	111.50562	5	
+Penjahit Sendang	Jln sendang 2 trisono babadan ponorogo 63491	-7.82303	111.50005	5	
+Tsaqiifa Kurmaa	Jalan Niken Gandhini, Ponorogo	-7.83887	111.50551	5	
+Fakultas Ekonomi dan Bisnis Islam IAIN Ponorogo	Jl. Puspita Jaya, Ponorogo	-7.82352	111.51176	5	
+Toko Alat Hadroh Ar-Rohmah	Jalan Raya Babadan 23, Ponorogo	-7.82551	111.50364	5	
+UD. Purnama Kayu	Jalan Raya Jenangan 50m, Ponorogo	-7.83275	111.51710	5	
+Ayam Panggang Mak Sarti	Jln. Pos Barat Km.1 Melikan Ngimput Rt.15 Rw.02 Purwosari Ba, Ponorogo	-7.82303	111.50005	5	f
+Kinar Jaya MOTOR	JALAN SELOAJI/GAMBIRANOM NO.17 NGRUPIT, Ponorogo	-7.83519	111.50185	5	
+Pon Pes Buq Gentan	Ponorogo	-7.83430	111.50706	4	
+CAHAYA Copy & Print Centre	Jl. Puspita Jaya No.37, Ponorogo	-7.83298	111.50706	4	
+Warung Kopi Kentheng	Ponorogo	-7.83843	111.51993	4	c
+SMP Ma'arif 5 Ponorogo	Jl. Seloaji No.25, Ponorogo	-7.83531	111.50192	3	
+Mutia Gorden	Sewelut, Ponorogo	-7.83767	111.50594	3	

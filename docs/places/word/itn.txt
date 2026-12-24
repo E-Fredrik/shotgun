@@ -1,0 +1,21 @@
+ITNA House	Jalan Raya Kludan No.18, RT.02/RW.02, Kludan, Kabupaten Sidoarjo	-7.49958	112.69810	9	
+Kampus 2 ITN Malang	Jl. Raya Karanglo Km.2, Malang	-7.97344	112.62997	8	
+Kantor Pusat ITN Malang	Jl. Sigura - Gura No.2, Malang Kota	-7.95778	112.61224	8	
+Townhouse Oak Malang near ITN Malang formerly Fariz Hotel Singosari	Apotek Wahyu Jaya, Jalan Perusahaan, Kepuh, Ngijo, Kabupaten	-7.91102	112.63589	8	
+HMTL ITN Malang	Malang Kota	-7.95821	112.61242	7	
+Itn 2 Tasikmadu Malang	Malang	-7.91590	112.62868	7	
+MI ITN	JL.Moroseneng No.25 Desa. Nguwok Kec. Modo, Lamongan	-7.13465	112.16292	7	
+Teknik Informatika - ITN Malang	Jalan Raya Karanglo 2, Malang	-7.91450	112.65513	7	
+Teknik Informatika - ITN Malang	Jalan Raya Karanglo 2, Malang	-7.91672	112.63386	6	
+Teknik Geoinformatika ITN Malang	Jalan Bendungan Sigura Gura 2, Malang	-7.95824	112.61214	6	
+Lab. Beton ITN	Jl. Bendungan Sigura-gura, Malang	-7.95698	112.61479	6	
+Teknik Geoinformatika ITN Malang	Jalan Bendungan Sigura Gura 2, Malang	-7.95766	112.60689	6	
+Gereja Katolik Santo Thomas Aquinas ITN 2 Malang	Unnamed Road, Malang Kota	-7.91785	112.63387	5	m
+Gedung arsitektur lt 4 ITN malang	Jalan Bendungan Sigura Gura 2, Malang Kota	-7.95823	112.61222	5	
+Gedung Planologi ITN Malang	Malang	-7.95823	112.61222	5	
+Lapangan ITN	Jalan Bendungan Sigura-Gura, Malang Kota	-7.95813	112.61129	5	
+Aula itn malang	Jalan Sigura Gura 2, Malang Kota	-7.95706	112.64144	5	
+Nasi Uduk Cak Heri Itn 2	KARANGPLOSO, Malang	-7.91134	112.63724	5	f
+Nasi Uduk Cak Heri Itn 2	KARANGPLOSO, Malang	-7.97670	112.62473	5	f
+Format ITN Malang	Jalan Bendungan Sigura Gura 2, Malang	-7.95810	112.61034	5	
+Teknik Kimia ITN Malang	Jalan Bendungan Sigura Gura 2, Malang Kota	-7.95564	112.60757	5	

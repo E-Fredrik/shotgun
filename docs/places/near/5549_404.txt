@@ -1,0 +1,28 @@
+PASCO cafe	pacitan	-8.09286	110.98740	9	f
+Alfamart	Jl. Solo-Pacitan Dsn. Druju Rt. 02	-8.09260	110.98766	9	s
+Pasar Donorojo	Jl. Pacitan Donorojo	-8.09020	110.98668	9	
+Polsek Donorojo	Jl. Pacitan Donorojo	-8.08637	110.98087	9	
+Puskesmas Donorojo	Jl. Kalak-Punung, Pacitan	-8.09236	110.98388	9	
+Lapangan Donorojo	Druju,Donorojo, Pacitan	-8.09320	110.98708	9	
+Angkringan Terminator	Jl. Raya Solo - Pacitan	-8.08910	110.98465	8	f
+Omah BaLam	Pacitan	-8.09093	110.98816	8	
+Pondok GUPPY	Jl. Raya Solo - Pacitan, RT.02/RW.01	-8.09256	110.98787	8	
+Ghani Cell	Jalan Pacitan	-8.09166	110.98758	8	
+Siswa Motor	Jalan Ahmad Yani 17, Pacitan	-8.09272	110.98753	8	
+SMPN 1 Donorojo - Sekolah Adiwiyata	Jalan Taruna Nomor 17, Donorojo, Pacitan Jawa Timur	-8.09891	110.99277	8	
+SMK PGRI Donorojo	Jalan, Pacitan	-8.09017	110.98437	8	
+Kantor Desa Belah	Jalan Raya Donorojo 18, Pacitan	-8.08883	110.98446	8	
+Tk Tunas Muda Donorojo	Pacitan	-8.09515	110.98867	7	
+Arum Online Store Pacitan	RT 01 RW 10, Kecamatan Donorojo	-8.09957	110.99974	7	
+Masjid Nurul Huda Donorojo	Pacitan	-8.09345	110.98678	7	
+Bank BRI Unit Donorojo Pacitan	Jl. Raya Solo - Pacitan No.RT.01/01	-8.09503	110.98876	7	a
+Kantor Kecamatan Donorojo	Pacitan	-8.09271	110.98650	7	
+Toko Mas Sinar Jaya	Jalan Raya Donorojo, Pacitan	-8.08933	110.98537	6	s
+Sub Terminal Donorojo	Pacitan	-8.08911	110.98422	6	
+WM Barokah Mulia	Jl. Raya Solo - Pacitan Krajan, RT.01/RW.04	-8.09612	110.98805	6	f
+Toko Ana	Pacitan	-8.09322	110.98944	5	
+KSP Bhina Raharja	Jl. Raya Solo - Pacitan	-8.09224	110.98782	5	a
+Koramil 0801/11 Donorojo	Jl. Senopati No.3 Asrama Koramil 11 Donorojo, Pacitan	-8.09440	110.98748	5	
+Hadi motor punung	alamat pasar donorojo, kecamatan Donorojo kab Pacitan Jawa t	-8.09068	110.98717	5	
+Warung Makan Scater	Pacitan	-8.09201	110.98759	5	f
+Bank BRI Unit Donorojo	Jl. Pacitan Donorojo No.45	-8.09376	110.98811	4	a

@@ -1,0 +1,36 @@
+SMP SMA Alma'hadul Islami YAPI	Jl. Raya Pandaan - Bangil, Pasuruan	-7.61508	112.75334	9	
+Perumahan Green Eleven	Jl. Raya Pandaan - Bangil No.Km. 06, Kenepgunungan, Kenep, K	-7.61481	112.75449	9	
+Perum Batumas Griya Mukti	BGM, Gg. Perumahan, RT.05/RW.07, Pasuruan	-7.60281	112.75304	9	
+Mico Cell	Jl. Bengok Utara, Pasuruan	-7.60406	112.75694	9	
+Sunat Ceria Pak Bojez	Pasuruan	-7.61807	112.74949	9	h
+Warkop Kembang Tebu	Jl. Raya Pandaan - Bangil, Pasuruan	-7.61513	112.75402	9	c
+pesona_green_eleven	Jalan Raya Bangil-Pandaan KM/2, Pasuruan	-7.61501	112.75340	8	
+pesona_green_eleven	Jalan Raya Bangil-Pandaan KM/2, Pasuruan	-7.61800	112.75051	8	
+MI Sunan Gunung Jati Beji	Jl. Bengok, Pasuruan Kabupaten	-7.60339	112.75539	8	
+Giras Pojok Lapangan	Jl. Raya Pandaan - Bangil, RT.3/RW.1, Pasuruan	-7.61787	112.74838	8	c
+Gedung MWCNU Beji	RODOWO BEJI, Kecamatan Beji	-7.60345	112.75501	7	
+Kantor Yarc Pasuruan	sumur gemuling,Beji, Kecamatan Beji	-7.61913	112.75909	7	
+Ami Lesehan Barokah	Jl. Gragal No.34, Pasuruan	-7.60487	112.75899	7	f
+Mts. MA'arif Bengok-Beji	Pasuruan	-7.60329	112.75530	7	
+BPM Riefha	Bidan Rifa Banyulegi, RT./RW/RW.10/03, Pasuruan	-7.60238	112.74139	7	h
+Bangil Indah Permai	Bangil, Pasuruan Kabupaten, Indonesia	-7.61755	112.75757	7	
+Goa Cina Beach South Malang	Pasuruan	-7.60587	112.75869	7	
+Bps Riefha Banyu Legi_beji	Banyu Legi_beji, Gununggangsir	-7.60255	112.74121	7	h
+MURRY Toko Mainan Anak	Jl. Yonkav 8 Rodowo Kec Beji, Pasuruan	-7.60162	112.75381	7	
+Pilang Bangu Beji	Beji, Pasuruan	-7.61020	112.74545	7	
+Perum Batumas Griya Mukti Beji Bangil	Pasuruan	-7.60211	112.75137	7	
+Hansnack	pesona green eleven C3-14, Pasuruan	-7.61475	112.75829	6	f
+Rumah Dijual Pandaan	Jalan Raya Bangil-Pandaan KM/2, Pasuruan	-7.61501	112.75340	5	
+Cavalry Battalion 8th Infantry Division 2 KOSTRAD	Jalan Raya, Pasuruan	-7.60014	112.75934	5	
+Mie Kering Mimora	Jl.Wicaksono Dusun Talun, Gunung Gangsir, Pasuruan	-7.60331	112.74158	5	f
+Cluster Panderman Bangil	Jalan Raya Bangil-Pandaan KM/2, Pasuruan	-7.61461	112.75539	5	
+Kantor Desa Kenep	Pasuruan	-7.61822	112.74872	5	
+makam banyulegi	Pasuruan	-7.60144	112.74033	5	
+Camry Z Land	Jl Raya Pandaan Bangil, Pasuruan	-7.61481	112.75449	5	
+Markas AJS Sound System	Jl. Yonkav No.11, Pasuruan	-7.60540	112.75974	4	
+Ayam Goreng Barokah	Jalan Sidowayah - Beji, Pasuruan	-7.60460	112.75923	4	f
+greeneleven_official	Jalan Raya Bangil-Pandaan KM/2, Pasuruan	-7.61501	112.75340	4	
+Breeding Murai Batu Ring Nada	Dusun, RT.Orokwali Rt03/RW.01, Pasuruan	-7.61477	112.74661	4	
+Dragon Print	Jl. Raya Pandaan - Bangil No.34, Pasuruan	-7.61810	112.74883	4	
+Omah e NSW	Jl. Pilangsari, Pasuruan	-7.60138	112.74850	3	
+Shahaq Kebab	Jalan Raya Bangil-Pandaan KM/2, Pasuruan	-7.61518	112.75344	3	

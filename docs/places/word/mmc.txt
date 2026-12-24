@@ -1,0 +1,10 @@
+MMC Computer Blitar	National Rte 3, Blitar	-8.08289	112.25213	9	
+Cuci Laundry MMC Banyu Biru	Jalan nongkojajar no. 25 Dusun putuk barat, Jl. Nongkojajar , Pasuruan	-7.81345	112.74668	9	
+Klinik MMC Lamongan	Jl. Sunan Drajat No.14, Lamongan	-7.12280	112.41515	9	
+MMC Ajung	Jl. Otista, Jember	-8.20477	113.65520	8	
+MMC CELL Srengat	Jl.raya dandong srengat, Blitar	-8.06397	112.07171	8	s
+Malang Medina City (MMC)	Jl. Raya Langlang, Malang Kabupaten	-7.89323	112.63078	8	
+MMC MEDIA	Jalan Pulau Nias 9, Jembrana	-8.36191	114.63351	7	
+MMC Hospital	Jalan Sunan Drajad 20, Lamongan	-7.12222	112.41541	6	h
+MMC CELL	Jalan Wijaya Kusuma 25, Jembrana	-8.35318	114.62257	6	
+MMC_Jreng AC MobiL	Jalan KH Syafii 72, Gresik	-7.15399	112.59711	6	

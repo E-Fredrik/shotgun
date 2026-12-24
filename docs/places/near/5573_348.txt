@@ -1,0 +1,66 @@
+SMK Negeri 1 Jepon	Jl. Jatirogo No.Km 1, Blora	-6.96894	111.47805	9	
+Toko Bahan Kue 57	Jl. Turirejo No.6, RT.07/RW.01, Blora	-6.97624	111.47964	9	f
+Indomaret jepon	Jl. Nasional Blora - Cepu No.250A	-6.97463	111.47965	9	s
+Andalan Barbershop	Jl Raya Jepon no 86, Blora	-6.97250	111.46358	9	
+Loe Tian Bio	Jl. Gereja No.37, Blora	-6.97313	111.47823	9	m
+Puskesmas Jepon	jalan jepon-jatirogo km 1 jepon, Blora	-6.96905	111.47887	9	
+Ud Agung Jati Jepon Blora	Jalan Raya Blora-Cepu 8	-6.97424	111.47861	9	
+MTsN Blora Kab. Blora	Jalan Turirejo KM 0.5, Blora	-6.97978	111.47968	9	
+SMK Negeri 1 Jepon	Jl. Jatirogo Km 1, Jepon	-6.97396	111.47736	9	
+Yayasan Dadi Lan Genahe Tali Kasih	Jalan Raya Nasional Blora Cepu km 7, Jepon	-6.97441	111.47681	9	h
+Apotek Jepon	Jalan Raya 39, Blora	-6.97416	111.47736	9	h
+Joogreen Gallery & Coffeee	Jalan Raya Jepon 26, Blora	-6.97432	111.47762	9	c
+Qyunenphone	Jl. Turirejo, RT.7/RW.2, Blora	-6.97779	111.47935	9	
+Sormeh Coffee & Billiard	Jl. Jatirogo No.16, Blora	-6.96921	111.47810	8	f
+Bengkel Vespa DDND Technology	Jl. Nasional Blora - Cepu	-6.97384	111.47479	8	
+Warung Makan Ndeso Kidangan	Jl. Nasional Blora - Cepu, RT.06/RW.07	-6.97310	111.46880	8	f
+Cilukba Babyshop Blora	Jl. Jatirogo No.24, Blora	-6.96986	111.47893	8	
+SDN 1 Geneng	Tanjung, RT. 02, RW. 02, Geneng, Jepon, Blora	-6.96429	111.46886	8	
+SDN 3 Jepen	Jl. Turirejo No.49, Blora	-6.97560	111.47742	8	
+Mulia Phone	Jl. Turirejo No.6, Blora	-6.97597	111.47962	8	
+Salwa Jepun	Jl. Kapuas No.813, Blora	-6.97405	111.47666	8	
+Dinas Pertanian dan Ketahanan Pangan Kab. Blora	Blora	-6.97194	111.46140	7	
+Noyo Gimbal View	Bangsri, Kec Jepon Kab Blora	-6.97418	111.47720	7	
+Sdn 1 Jiken	Jalan Raya Klagen 12, Blora	-6.97277	111.46371	7	
+Sman1Jepon	Jalan Raya Blora-Cepu 9	-6.97432	111.47762	7	
+Agen Bus Dan Travel Edi Jepon	Stasiun Jepon, Kecamatan Jepon	-6.97434	111.47774	7	
+Tabitha Gym Blora	Jalan Raya Turirejo Blora	-6.97513	111.47979	7	
+Fathan Corporation Jepon	Jalan Jatirogo 3, Blora	-6.97117	111.47842	7	
+SLB Negeri Jepon	SLB Negeri, Blora	-6.97555	111.47789	7	
+Puncak Pencu Bogorejo	Blora	-6.97355	111.47900	7	
+Prapatan Jepon	Blora	-6.97457	111.47956	7	
+Puncak Pencu Bogorejo	Blora	-6.97442	111.47555	7	
+CK Bandana	Jalan Raya Blora-Cepu KM4	-6.97429	111.47649	7	
+Dhanypulsa Jepon	Jln. Raya Blora-Cepu Km. 07 Jepon	-6.97449	111.47803	7	
+Polsek Jepon	Jl. Nasional Blora - Cepu No.Km. 7	-6.97402	111.47700	6	
+Sate Kambing P. Karmani	Jl. Nasional Blora - Cepu	-6.97395	111.47485	6	f
+Mall Pelayanan Publik Blora	Blora	-6.97220	111.46102	6	
+Fast sablon blora	Jalan Raya Blora-Cepu KM4	-6.97392	111.47584	6	
+Bayu Sehat Mandiri Banjarnegara	banjarnegara, Blora	-6.97432	111.47762	6	h
+Gereja Isa Almasih Jepon	Blora	-6.97789	111.47800	5	m
+Masjid Miftahul Jannah	Blora	-6.97127	111.47491	5	m
+Masjid Al Ma'sum	Blora	-6.97923	111.46221	5	m
+Seblak Bloom Jepon	Jl. Nasional Blora - Cepu No.Km. 7, Jepon, blora, Jawa Tenga	-6.97350	111.47227	5	
+Seblak Bloom Jepon	Jalan Raya Blora-Cepu 7	-6.97480	111.47572	5	
+Bakso Putra Solo	Jl jatirogo pertokoan no 1, Blora	-6.97397	111.47737	5	f
+Warung Kopi Pak Sarji	Ds Geneng Dkh Kemloko Rt 02 Rw 03, Jepon	-6.96863	111.47697	5	c
+RA MuslimatBogorejo	Jalan Jatirogo KM/12, Blora	-6.97396	111.47736	5	
+Lapangan Voli Ngelobener	jepon, Blora	-6.97055	111.46218	5	
+Putra Bakery	Kidangan Jepon, Blora	-6.97585	111.47076	5	f
+PT Mitra Sehati Sekata	Blora	-6.97897	111.47862	5	
+W.R Salsabil Jepon	Blora	-6.97445	111.47816	4	f
+Skuy Coffe	Jl. Turirejo No.8, Blora	-6.97622	111.47981	4	c
+Lintang Cell	Blora	-6.97640	111.47957	4	
+Jembatan Kidangan	jembatan, Blora	-6.97324	111.46926	4	
+Traffic Light Stasiun Jepon	Jl. Nasional Blora - Cepu	-6.97419	111.47740	4	
+TK ABA 1	Blora	-6.97477	111.47756	4	
+Anugerah Travel Blora Surabaya	Jl. Nasional Blora - Cepu	-6.97442	111.47790	4	
+Panji motor	Blora	-6.97314	111.46787	4	
+Sehati Blora	Jl. Nasional Blora - Cepu No.Km 07, RT.02/RW.02	-6.97436	111.47920	3	a
+SD Negeri 5 Jepon	ngelobener RT:05/08, Blora	-6.97264	111.46567	3	
+Adhit_Autopart	Depan Alfamart, Jl. Nasional Blora - Cepu No.Km. 5	-6.97369	111.47272	3	
+Arda Nursery	Brumbung, RT 02 / RW 01, Jepon, Blora	-6.97542	111.46791	3	
+Nanta Servis Elektronik	Blora	-6.97037	111.46113	3	
+Anaknegeri Productions	Jl. Nasional Blora - Cepu	-6.97414	111.47659	3	c
+Viper Store	Jalan raya Blora-Cepu kidangan jepon blora	-6.97374	111.47311	3	
+Inti Motor	Psr Mayestik Los 9-10, Blora	-6.97332	111.46985	3	

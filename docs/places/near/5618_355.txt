@@ -1,0 +1,43 @@
+SPBU Sukoanyar	Jalan Raya Lamongan-Babat 1	-7.10253	112.36858	9	g
+Pasar Kruwul	Pasar Kruwul, JL Raya Babat - Lamongan, No. 22, Sukoanyar, T	-7.10173	112.36694	9	f
+Rumah Sakit Bedah Mitra Sehat Lamongan	JL RAYA LAMONGAN BABAT KM 5 DS KARANGLANGIT - LAMONGAN	-7.10268	112.37204	9	h
+MI As-Syafiiyah Kruwul	Jl. Raya No.12, Lamongan	-7.10198	112.36814	9	
+Madtsaba - sekolahkombo	Kemlagilor, Turi, Lamongan (62252)	-7.10028	112.36009	9	
+Croewoel Coffee	jl. raya Sukoanyar, depan pasar Kruwul Kecamatan Turi, Lamongan	-7.10094	112.36319	8	c
+MIS Mamba'ul Ulum Galang	Galang Sukoanyar Turi, Lamongan	-7.10072	112.36284	8	
+Masjid Tuyuh Pangkatrejo	Lamongan	-7.11085	112.37396	8	m
+SMP Negeri 1 Turi	Jl. Raya Turi No.164, Lamongan	-7.10099	112.37313	8	
+warkop cofi diyas	Jl. Raya No.RT. 01, RT.01/RW.01, Lamongan	-7.10323	112.37315	8	c
+Pasar pahing	Jalan raya sukoanyar turi lamongan	-7.10184	112.36607	8	s
+Hotel Arut	Jalan Raya Lamongan-Babat Km 5 Sukoanyar	-7.10231	112.36837	8	
+Coffee Break 99	Jalan Jaksa Agung Suprapto RT.06/RW.06, Lamongan	-7.10218	112.36904	8	c
+ILS production	kruwul rt.04,rw.01 - sukoanyar - turi, Lamongan	-7.10180	112.36762	8	
+RS Bedah Mitra Sehat	Jl. Raya Lamongan Babat No.Km. 5	-7.10273	112.37200	8	h
+Kedai Nos Vies Coffee	Jl. Raya Turi No.mor 160, Lamongan	-7.10091	112.37283	8	c
+Mebel Jaya Mulya	Jl. Raya Karanglangit, RT.3/RW.1, Lamongan	-7.10255	112.37259	8	
+SPS Bunga Flamboyan	Dusun Kruwul RT 003 RW 001 Desa Sukoanyar, Lamongan	-7.10186	112.36752	8	
+Toko Wallpaper Achsams Interior	Lamongan	-7.10545	112.37001	8	
+BNI KC Lamongan l Whatshapp 0816868673	Jl. Jaksa Agung Suprapto, Lamongan	-7.10288	112.36856	7	a
+Mie Rebus Kruwul	Jl. Surabayan, Lamongan	-7.10185	112.36763	7	f
+Masjid Besar	Lamongan	-7.10198	112.36817	7	
+Spbu 54.622.07	Karanglangit, Lamongan	-7.10411	112.37939	7	g
+Kwarcab Lamongan	Jl. Raya Karanglangit No. 05 Lamongan	-7.10380	112.37805	7	
+Galang Sukoanyar	Lamongan	-7.10031	112.36328	7	
+Pom Bensin Turi	Lamongan	-7.10240	112.36852	7	
+UC Phone	Jl. Raya Karanglangit, RT.3/RW.1, Lamongan	-7.10176	112.37259	7	
+Kedai Kopi Arbas	Jalan Raya, RT.1/RW.Rawa 3, Lamongan	-7.10286	112.37235	7	c
+Wings Surya Lamongan	Lamongan	-7.10328	112.37536	7	f
+Loss Inggris	Jl. Puri Kencana Alam No.Rt 05, RT.05/RW.03, Lamongan	-7.10858	112.37242	6	
+Bank BRI	Jl. Raya Karanglangit No.50, Lamongan	-7.10240	112.37257	6	a
+SDN Karanglangit	Karanglangit, Lamongan	-7.10468	112.37239	6	
+Agen Tiket Blangit	Jalan Jaksa Agung Suprapto 2, Lamongan	-7.10262	112.37053	6	
+Desa Balun	Balun, Kecamatan Turi, Lamongan	-7.10028	112.36009	5	
+Lebah CK	Turi, Lamongan, Indonesia	-7.10028	112.36009	5	
+Flowersdowry	Lamongan	-7.11070	112.37624	5	
+Warung Kopi Selir Cak Rori	Jl. Raya Gresik - Babat, RT.02/RW.01, Lamongan	-7.10326	112.37253	4	c
+Warung Selera Anda Bpk Sayuti	Jalan Raya Lamongan-Babat	-7.10297	112.37302	4	f
+Bibitikan.id	Lamongan	-7.10296	112.37267	4	f
+Warung Latar Omah	Gg. Dukuhan, Lamongan	-7.11190	112.37964	4	
+Nugraha Printing	RT.02/RW.02, Lamongan	-7.10322	112.36998	4	
+JPL 308 Karanglangit	Lamongan	-7.10325	112.37287	3	
+Aba Cofie	Jl. Raya Karanglangit, RT.3/RW.1, Lamongan	-7.10262	112.37253	3	c

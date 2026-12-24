@@ -1,0 +1,5 @@
+NCS SUB	Jalan Kalibokor Selatan 164, Surabaya	-7.28758	112.75976	9	
+NCS Kudus	Jl. Cut Nyak Din No.114, Kudus	-6.81649	110.85803	8	
+NCS Printing and Sablon	Jl. Jogoroto - Peterongan, RT.02/RW.04, Jombang	-7.55278	112.28165	8	
+Ncs Kediri	Jalan Penanggungan 114, Kediri	-7.82649	111.99670	6	
+NCSA	Ruko Villa Bukit Mas, Jl. KH Abdul Wahab Siamin Surabaya RB-	-7.29827	112.70720	5	

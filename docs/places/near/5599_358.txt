@@ -1,0 +1,52 @@
+Gress Frozen Food	Jl. Sumur Agung, RT.3/RW.2, Bojonegoro	-7.17662	111.99784	9	f
+Kantor Pos Sumberrejo	Jalan Raya Sumberrejo 119, Bojonegoro	-7.17824	111.99805	9	
+Jakarta Ponsel	Jalan Raya sumuragung No 151, Bojonegoro	-7.17846	111.99713	9	
+Indomaret Sumberejo 2	Jl. Sumur Agung, Bojonegoro	-7.17760	111.99851	9	s
+Ayam Geprek Sai Sumberejo	Jl. Raya PUK, Bojonegoro	-7.17796	111.99745	9	f
+Azolla Frozen Food Bojonegoro	Jl. Raya Kanor No. 428 Sumuragung - Sumberrejo, Bojonegoro	-7.17798	111.99765	9	f
+Giras 71	Jl. Sumur Agung No.125, Bojonegoro	-7.17620	111.99792	8	c
+Masjid At-Taqwa	Bojonegoro	-7.17812	111.99985	8	m
+Giants Motor	Sumuragung, Bojonegoro	-7.17372	111.99902	8	
+Diva Salon	JlRW 02. ds. Sumuragung kec. Sumberrejo, Jl. Badug, RT.03/RW, Bojonegoro	-7.17748	111.99754	8	
+Toko Rahma	Jl. Sumur Agung No.125, Bojonegoro	-7.17735	111.99757	8	f
+Evi Honda SPI	Jl.Sumuragung 231 Sumberrejo Bojonegoro (Depan Koramil Sumbe	-7.17910	111.99578	8	
+Warkop Ferguso	Jl. Babat - Caruban No.112, Bojonegoro	-7.17763	111.99844	7	c
+Rcr Dwi Mekar Jaya	Bojonegoro	-7.17902	111.99081	7	
+Planet Ban Jalan Raya Sumberrejo	Jl. Sumberrejo No 204 Rt.004 Rw.002,Kec. Sumberrejo Kabupate, Kabupaten Bojonegoro	-7.17734	111.99990	7	
+OPK 3 SUMBERREJO	Jl. Nasional 20, Badug, Sumuragung, Kec. Sumberejo, Kecamatan Sumberejo	-7.17788	111.99866	7	
+BRI KCP Sumberrejo	Jalan Raya Sumberrejo 126 (Jalan Nasional Rute 20), Desa Sum	-7.17807	111.99816	7	
+Warkop 21	Badug sumuragung, Bojonegoro	-7.17883	111.99630	7	f
+Smk Negeri Sumberrejo	Jalan Raya Kedungbondo, Kecamatan Balen	-7.17843	111.98965	7	
+PCM Sumberrejo	Komplek Masjid At Taqwa Perguruan Muhammadiyah Sumberrejo, Bojonegoro	-7.17403	111.99773	7	
+Nusantara Mart Sumberjo	Bojonegoro	-7.17165	111.99979	7	
+Bank BRI KCP Sumberejo	Jl. Raya No.126, Bojonegoro	-7.17782	111.99850	7	a
+LCD HP Sumberrejo	Belakang RSUD Sumberrejo, Badug, Sumuragung, Bojonegoro	-7.17370	111.99902	6	
+Smk Mada Sumberrejo	Komplek Masjid AtTaqwa Sumberrejo, Kecamatan Sumberrejo, Bojonegoro	-7.17403	111.99773	6	
+Rian Honda SPI Bojonegoro - TUBAN	Jalan Raya Puk 231, Bojonegoro	-7.17863	111.99628	6	
+Lumora Foto Studio	Desa Sumuragung Dusun Badug RT.9/3, Bojonegoro	-7.17435	111.99890	6	
+Masjid Wali Songo	Sumuragung, Sumberejo, Bojonegoro	-7.17170	111.99986	6	m
+Bengkel Oeloeng	Sumberrejo, Bojonegoro	-7.17828	111.99707	6	
+Arjuna Collection Sumuragung	Jl. Sumur Agung, RT.9/RW.3, Bojonegoro	-7.17128	111.99976	6	
+Robith Hardware	Jl. Nasional 20, Bojonegoro	-7.17771	111.99880	6	
+AIM Graph Bojonegoro	Bojonegoro	-7.17861	111.99660	6	
+Raja Plafon PVC	Jl.Raya Sumuragung Kec. Sumberrejo, Bojonegoro	-7.17520	111.99856	6	s
+Rumah Ipus Foto Studio	Jalan Raya Kanor-Sumberrejo 9, Bojonegoro	-7.17577	111.99815	6	
+CV Surya Perdana Indah	Jl.Raya Sumuragung No.231, Bojonegoro	-7.17944	111.99549	6	
+POJOK Express	Jalan Raya Banjar Agung 231, Tuban	-7.17213	111.99908	6	h
+Gress Food Kuliner	Jalan Raya Kanor 93, Bojonegoro	-7.17379	111.99847	5	f
+Klinik Mitra Keluarga Sumberrejo	Bojonegoro	-7.17612	111.99670	5	h
+Huda Honda	jl.raya sumuragung 231, sumberrejo, Bojonegoro	-7.16621	111.99735	5	
+Jitu Widjaya	Bojonegoro	-7.17372	111.99902	5	
+STTM AR Fachruddin	Gedung LTS, Jl. Raya PUK, Bojonegoro	-7.17576	111.99807	5	
+MTs AI Attanwir Talun	Bojonegoro	-7.17935	111.99511	5	
+Musholla Babussalam	Bojonegoro	-7.16676	111.99131	4	m
+KOPI JIWO	Jl. Sumur Agung, Bojonegoro	-7.17796	111.99740	4	c
+Indomarco Prismatama PT	Jalan Raya Sumberejo 556, Bojonegoro	-7.17805	111.99695	4	s
+Rocket Chicken Sumberejo New	Jl. Sumur Agung No.138, Bojonegoro	-7.17489	111.99868	4	f
+TK ABA I Sumberrejo	Jl. Raya PUK No.147, Bojonegoro	-7.17844	111.99976	4	
+Teras Kopi Sumberrejo	Jl. Raya Sumberrejo No.236, Bojonegoro	-7.17991	111.99457	4	c
+Toko Sepeda	Jl. Sumur Agung, Bojonegoro	-7.17727	111.99932	3	
+Koramil 0813-09 Sumberejo	Jl. Raya Sumberrejo, Bojonegoro	-7.17928	111.99534	3	
+Mushola As Syuhada	Bojonegoro	-7.16103	111.98104	3	m
+Teras Kopi and Teras Omah	Jl. Sumur Agung, Bojonegoro	-7.17260	111.99949	3	c
+Mitra Usaha	Jalan Raya Sumber Rejo 126, Bojonegoro	-7.17568	111.99143	3	

@@ -1,0 +1,12 @@
+SD N 3 Monggot	Jalan Raya Solo, Grobogan	-7.24083	110.90440	9	
+Mushola SMPN 2 Geyer	Jl. Solo - Purwodadi, Grobogan	-7.24445	110.90266	7	m
+Pom Bensin AKR Monggot	Jalan Solo - Purwodadi Monggot Kec. Geyer, Grobogan	-7.24252	110.90391	7	g
+Hutan Monggot	Grobogan	-7.24542	110.90330	6	
+Lapangan Sepak Bola Monggot	Jalan Raya Solo, Grobogan	-7.24323	110.90354	6	
+Hutan KedungOmbo Juworo		-7.25384	110.90273	5	
+Kantor Desa Monggot	Grobogan	-7.24199	110.90395	5	
+Winata Craft	RT.02/RW.06, Grobogan	-7.24409	110.90582	5	
+TPK Monggot	Monggot, Grobogan	-7.24360	110.90128	5	
+Rest Area Perhutani	Jl. Solo - Purwodadi, Grobogan	-7.25008	110.90227	4	f
+Balai Desa Monggot	Grobogan	-7.24222	110.90379	4	
+RenryNet	Monggot RT01/07, Grobogan	-7.24495	110.90447	3	

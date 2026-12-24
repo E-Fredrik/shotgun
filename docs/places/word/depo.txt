@@ -1,0 +1,1350 @@
+Depot Restu Surabaya	Jalan Dukuh Kupang I 25, Surabaya	-7.28433	112.71495	9	f
+Depot Bakwan Erna	Jalan Letkol Sumarjo. 109 Magersari, Mojokerto	-7.46624	112.43542	9	f
+Depo Griyo Langgeng Supermarket	Jl. Letkol Slamet Wardoyo No.17, Lumajang	-8.13504	113.21189	9	
+Depo Pagerwojo Wallpaper	Jl. Basuki Rahmat No.200, Lamongan	-7.11948	112.40536	9	
+Depo Bangunan	Jalan Ahmad Yani 41-43, Sidoarjo	-7.38703	112.72672	9	
+Depot Ayam Goreng Kalasan	Jl. Basuki Rahmat, Situbondo	-7.70156	114.01855	9	f
+Depot dan Kopi Amanah	Jl. Merbabu No.34, Ponorogo	-7.85985	111.47123	9	c
+Depot Flamboyant	Jl. Panglima Sudirman No.84, Batu	-7.86861	112.51957	9	f
+Depot JOJO	Jalan Diponegoro, Bondowoso	-7.91101	113.82050	9	f
+Depot Rosa	Jl. Dukuh Kupang Timur XVIII No.43, Surabaya	-7.28668	112.71802	9	f
+Depot Moro Joyo	Jl. Suropati Raya No.21, RT.15/RW.05, Malang Kabupaten	-8.07763	112.64265	9	f
+Depot Air Minum Isi Ulang SAHA	Jl. Irawan No.16, RT./03/RW.03, Ponorogo	-7.87494	111.46638	9	f
+Depot Mie Sawahan	Jalan Julius Usman 20, Malang	-7.98629	112.62736	9	f
+Depot Ampel	Jl. Walikota Mustajab No.33B, Surabaya	-7.26013	112.74496	9	f
+Depot Bu Indra	Jl. Dharmahusada No.154, Surabaya	-7.26777	112.77083	9	f
+Depo Mapan Jaya	Jl. Letjend Suprapto No.101, Ponorogo	-7.85719	111.49306	9	
+Depot Mak Ay Spesial Soto Banjar	Jalan Raya Kupang Jaya 1b, Surabaya	-7.27580	112.70553	9	f
+Depot Anda Fit	Jl. Simpang Darmo Permai Selatan III No.70, Surabaya	-7.28138	112.68362	9	f
+Depot Santai	Jl. Brigjend Slamet Riadi No.110, Malang Kota	-7.96678	112.62894	9	f
+Depot Rawon dan Sop Buntut D&C 19 Depot & Cafe	Jl. Pahlawan No.19, Probolinggo	-7.75485	113.21095	9	f
+Depot Bu Rudy Anjasmoro	Jl. Anjasmoro No.45, Surabaya	-7.25852	112.72884	9	f
+Depot Nasi Campur Pojok Tambak Bayan	Jalan Pasar Besar Wetan 7, Surabaya	-7.24776	112.74162	9	f
+Depot Bamara	Jl. Raya Purwodadi No.82, Surabaya	-7.23797	112.72224	9	f
+Depo Air Minum Suka Cita	Jl. Ps. Plumbon, Sukoharjo	-7.59663	110.85388	9	
+Depo Indah Karya Bangunan Banyuwangi	Jl. Letjen S Parman No.122, Banyuwangi	-8.24396	114.35177	9	
+Depot Wijaya	Jl. Ir. Anwari No.7, Surabaya	-7.27909	112.73185	9	f
+Depot Anda	Jl. Bhayangkara No.26, Mojokerto	-7.47196	112.43459	9	f
+Depot Soto Banjar Achmad Jais	Jl. Achmad Jais No.6, RT.001/RW.02, Surabaya	-7.25546	112.74235	9	f
+Depot Hongkong (Pusat)	Jl. Kedung Doro No.36-46, Ruko Megah Indah, Blk. B No.31, Surabaya	-7.26147	112.73154	9	f
+Depo Barokah Mulya	Jl. Raya Mantup No.Km.25, Lamongan	-7.32161	112.35889	9	
+Depot Ny Kim	Jalan Jemursari Selatan IV 20, Surabaya	-7.32669	112.74027	9	f
+Depot Kurnia Ria Ning Sul	Jl. Trunojoyo No.48, Malang Kota	-7.97522	112.63684	9	f
+Depot Mie Gang Djangkrik	Jalan Mayjen Sungkono 176-178 Ruko Grand Sungkono I Bl A/7, Surabaya	-7.28860	112.70911	9	f
+Depot Kwan Mie Keriting and Kwetiau Medan	Ruko San Diego MR1 No.3 - Pakuwon City, Jl. Kalisari Permai , Surabaya	-7.26992	112.80532	9	f
+Depot Coto Makassar Amalia	A12 gebang tunggul, Jl. Teratai, Jember	-8.17103	113.67863	9	f
+Depo Wijaya Perkasa	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.85, Lumajang	-8.10363	113.22657	9	s
+Depot Hok Lay	Jalan KH Ahmad Dahlan 10, Malang Kota	-7.98453	112.63427	9	f
+Depot Pak D Ketintang	Jalan Ketintang 16, Surabaya	-7.30812	112.72491	9	f
+Depo air isi ulang Lestari	Jalan Sumber Karya 8, Madiun	-7.64038	111.53448	9	f
+Depot Slamet	Jl. Raya Wiguna Tengah No.54, Surabaya	-7.33529	112.79995	9	f
+Depot Madiun Prasmanan	Hillda Regency Jl. Jambangan Indah IV No.28, Surabaya	-7.31805	112.71418	9	f
+Depot Anda fit	Jl. Walikota Mustajab No.74, Surabaya	-7.26097	112.74687	9	f
+Depot Sari Rasa	Jl. Jaksa Agung Suprapto No.81, RW.3, Malang Kota	-7.96547	112.63423	9	f
+Depot Mie Atom	Jl. Agus Salim No.6, Malang Kota	-7.98376	112.63154	9	f
+Depot Tanjung Api Malang	Jl. Panggung No.5, Malang Kota	-7.96505	112.62612	9	f
+Depot Mie Kocok	Jalan Pucang Jajar 23, Surabaya	-7.28518	112.76006	9	f
+Depot Flamboyan	Jl. Lawu No.17, Malang Kota	-7.97083	112.62332	9	f
+Depot Blitar	Situbondo	-7.72510	113.61328	9	f
+Depot Langgeng	Tuban	-6.89917	112.07983	9	f
+Depot MIMI	Jl. Darmo Baru Barat XI No.7, Surabaya	-7.27651	112.69944	9	f
+Depo Air UNGU Anjasmoro	Jalan Anjasmoro No.39 U, Surabaya	-7.25858	112.72915	9	
+Depot Semeru	Jl. Semeru No.46, Malang Kota	-7.97437	112.62539	9	f
+Depot Titin Ayam Lodho	Kayen Kidul	-7.73525	112.04861	9	f
+Toko Anda Pusat Oleh Oleh Magetan dan Depot Jamu	Jl. Bhayangkara No.5, Magetan	-7.68581	111.41721	9	f
+Depot Kentongan 19	Jalan Ade Irma Suryani 19, Malang	-7.98453	112.62750	9	f
+Depo plafon pvc jatim	Jalan Jelidro 37, Surabaya	-7.26690	112.66219	9	
+Depot HTS	Jl. DR. Wahidin No.123, Malang Kabupaten	-7.85027	112.69547	9	f
+Depot Oink-Oink	Jalan Raya Kupang Indah 17, Surabaya	-7.27819	112.70390	9	c
+Depot Anda Bypass Mojokerto	Jl. By Pass Mojokerto No.KM 50	-7.48692	112.44940	9	f
+Depot Janur Kuning	Jl. Letjend S. Parman No.60 N 23, Malang Kota	-7.95052	112.63956	9	f
+Depot Widari	Kawi St No.33, Malang Kota	-7.97535	112.61954	9	f
+Depot Scorpio	Jl. Rungkut Mapan Barat V No.bd 1, Surabaya	-7.33313	112.77461	9	f
+Klinik Ngudi Waras Depok	Depok , Toroh, Grobogan	-7.14347	110.90334	9	
+Depo Air Isi Ulang Sumber Mitra	Jl. Kempreng, RT.29/RW.04, Sidoarjo	-7.36477	112.65498	9	
+Depot Pangsit Mie Bromo Pojok	Jl. Patimura No.53, Malang Kota	-7.97347	112.63584	9	f
+Depot Mie Ayam H2	Jl. Danau Bratan Raya No.H2/E58, Malang Kota	-7.97809	112.66641	9	f
+Depot Umi Azizah	Jl. Gunung Jati, Malang Kabupaten	-8.21382	112.75633	9	f
+Depot Gang Djangkrik	Jl. Manyar Kertoarjo No.104, Surabaya	-7.28069	112.77054	9	f
+Depo Atmajaya Magetan	Jalan Raya Panekan, Magetan	-7.64460	111.31518	9	
+Depot Wilis	Jl. Panglima Sudirman No.41, Kediri Kota	-7.82234	112.01157	9	f
+Depot Sari	Jalan Karet 112, Surabaya	-7.23697	112.73870	9	f
+Depot Yong's Graha	Ruko Plaza Graha Family 26, Surabaya	-7.29323	112.67719	9	f
+Depot Estu Jaya	Ruko Grand Parimas, Jl. Panglima Sudirman No.13 Blk D, Pasuruan	-7.64812	112.90215	9	f
+Depot Aon	Jalan Darmo Permai Selatan V 22, Surabaya	-7.28233	112.69189	9	f
+Depot Slamet	Jl. Dharmahusada No.6B, Surabaya	-7.26608	112.75639	9	f
+Depot Ikana	Jalan Galunggung 25, Malang Kota	-7.97038	112.61343	9	f
+Depo Arsip Daerah Kabupaten Blora	Jl. Gor, Blora	-6.96504	111.42150	9	
+Depot Anda	Jl. Panglima Sudirman No.8, Trenggalek	-8.05093	111.70887	9	f
+Depot Nasi Campur Tambak Bayan	Jalan Nilam Barat 10, Surabaya	-7.37476	112.79512	9	f
+Depot Hongkong	Ruko Palm Square, Jl. Raya Taman Asri No.47 Kav. TF, Sidoarjo	-7.34328	112.77200	9	f
+Depo Bangunan Cokro Home	Jl. Hos Cokroaminoto No.20, Pacitan	-8.19279	111.10047	9	
+Depot Penanjung 37	Jl. Teluk Penanjung No.37, Surabaya	-7.21340	112.72667	9	f
+Depot Gudeg Bu Har	Jl. Ps. Besar Wetan No.3A, Surabaya	-7.24779	112.74179	9	f
+Depot Jepun Bali	Jl. Makam Peneleh No.30, Surabaya	-7.25243	112.74198	9	f
+Depot Gudeg Putri Bu Har	Jl. Tidar 93 W, Surabaya	-7.25709	112.72443	9	f
+PERTAMINA Depot LPG Tg.Perak	Jalan Nilam Barat 37, Surabaya	-7.20384	112.71986	9	f
+Depot Soto Banjar Achmad Jais	Jl. Raya Langsep No.7a, Malang Kota	-7.97565	112.61285	9	f
+Depot Diponegoro Blitar	Jl. Diponegoro No.3, Blitar	-8.09921	112.17450	9	f
+Depot Setia Wingko 77 ELOK Babat	Jalan Raya No 95 Depan Kantor Pegadaian Babat, Lamongan	-7.10232	112.16611	9	f
+Depot Margo Nyaman	Jl. Pasar Kembang No.117, RT.001/RW.09, Surabaya	-7.27334	112.72742	9	f
+Depot Titin Khas Trenggalek	PERTAMINA, Jalan Empu Nala 408, Mojokerto	-7.49669	112.44078	9	f
+Depot BMW Makasar	Jalan Raya Mulyosari 42, Surabaya	-7.26042	112.79533	9	f
+Depot Lumintu Dinoyo	Jalan Kayoon 33, Surabaya	-7.27142	112.74507	9	f
+Depot Jaya Ni'mat	Jl. Diponegoro No.86, Tuban	-6.89405	112.04814	9	f
+Bakso dan Mie Ayam Depot Bejo	Jl. Bulak Banteng Lrg. 4, Surabaya	-7.21310	112.76385	9	f
+Depot Sari Rasa	Jl. DR. Wahidin No.61, Malang Kabupaten	-7.84494	112.69771	9	f
+Depot Bebek Bunalby	Jl. Kaca Piring No.35, Jember	-8.16674	113.68726	9	f
+Depot Aris	Jl. Raya Kupang Indah, Surabaya	-7.27730	112.70818	9	f
+Depot Sabat Jaya	Raya Kendang Sari, Surabaya	-7.32703	112.74474	9	f
+Depot Mie dan Lemper Special 168	Jl. Walikota Mustajab No.52, Surabaya	-7.26020	112.74464	9	f
+Depot Terasa Nikmat & Nasgor Tiarbah	Jalan Gubeng Kertajaya 9 22, Surabaya	-7.27643	112.75572	9	
+Depot Kaldu Al Ghazali	Jl. Diponegoro No.34, Sampang	-7.20924	113.25487	9	f
+Depot H.Wachid Hasyim	Jalan Jemur Sari 17, Surabaya	-7.32730	112.73326	9	f
+Soehartono Depo Bangunan Elektrik Pati	Jl. Jenderal Sudirman No.110, Pati	-6.75246	111.03612	9	
+Depot Dahlia Rujak Soto	Jl. Ngagel Jaya Barat No.5, Surabaya	-7.28789	112.75251	9	f
+Depot Karimun Jawa	Jl. Karimun Jawa No.25 - 27 Kav. 7, Surabaya	-7.27328	112.74627	9	f
+Depot Bandeng and Legen Pak Rasyid	Gg. XIII No.5, Gresik	-7.17852	112.65087	9	f
+Sdn 2 Depok	Jalan Raya Solo 7, Grobogan	-7.14908	110.90189	9	
+Djabes Depo Fortuna Raya. PT	Jalan Basuki Rahmat 87, Surabaya	-7.26892	112.74175	9	
+Depot Se'i Aroma	Jl. Raya Darmo Permai I No.68, Surabaya	-7.28183	112.69611	9	f
+Depot Mie Anglo Pak Tofik	Jl. Menur No.51, Ponorogo	-7.86589	111.48286	9	f
+Depot Bu Rudy Gresik	Jl. Dr. Wahidin Sudirohusodo No.138, Gresik	-7.16254	112.63168	9	f
+Depot Abadi	Jl. Raya Randuagung No.21, Malang Kabupaten	-7.86201	112.68536	9	f
+Depot Pangsit Mie Babat Kembang Jepun	Jl. Raya Dukuh Kupang No.106, Surabaya	-7.28553	112.71517	9	f
+Depot Kampung Kelapa	Jl. Untung Suropati No.5, Kediri Kota	-7.81516	112.01082	9	f
+Grosir Botol Plastik dan Botol Minuman Depo Plast and Pack	Jl. Yulius Usman No.7, Malang Kota	-7.98644	112.62778	9	
+Depot Ai Doho	Jl. Doho No.9, Surabaya	-7.28193	112.74397	9	f
+Depot Abadi	Jl. Bronggalan No.42, Surabaya	-7.25543	112.76537	9	f
+Depot Gudeg Bu Harnik	Jl. Dharmahusada No.112, Surabaya	-7.26668	112.76806	9	f
+Depot Bakso Margo Joyo Wonogiri	Jl. Adil Makmur Krajan, RT.8/RW.2, Madiun	-7.75493	111.52280	9	f
+Depot Wijaya | The Best Chinese Food & Indonesia Food (PORSI JUMBO 💯 H	Jl. Ahmad Yani No.125, Batu	-7.87309	112.52293	9	f
+Depot Geng Gemes	San Antonio Cluster 26, Surabaya	-7.26549	112.80506	9	f
+Depot Kanton	Jl. Guntur No.21, Malang Kota	-7.96805	112.62664	9	f
+Depot Cinta	G-Walk, Jl. Niaga Gapura Blok B No.10, Surabaya	-7.28762	112.65572	9	f
+Depot Nasi Pecel	Jalan HOS Cokroaminoto 99, Madiun Kota	-7.63515	111.51967	9	f
+Bebek Kanwa 24 Depot Sari Rasa	Jl. Kanwa No.24, Surabaya	-7.28472	112.73055	9	f
+Depot Mariyani	Jl. Raya Gapura No.1, Sumenep	-7.00099	113.87617	9	f
+Depot Pandan Wangi	Jl. Trunojoyo No.86, Pamekasan	-7.16456	113.48169	9	f
+Depot Rawon Malang MM	Jalan Kayoon 46, Surabaya	-7.26939	112.74622	9	f
+Depot Fiona	Jalan Raya Tenggilis 56, Surabaya	-7.32034	112.75183	9	f
+Depot Royal	Jl. HOS. Cokro Aminoto No.22, Mojokerto	-7.46832	112.43642	9	f
+Depot Ayam Panggang sampung mas joko	Ponorogo	-7.80193	111.36392	9	f
+Depot Pahlawan	Jl. Pahlawan No.8, Surabaya	-7.25121	112.73683	9	f
+Depot Cak Win	Jl. Gubeng Kertajaya XIII E No.33, RT.06/RW.06, Surabaya	-7.27715	112.76137	9	f
+Depot Sumber Sari	Jl. Kertajaya Indah Timur XVI No.2 Blok P 245, Surabaya	-7.27830	112.78664	9	f
+Depot Rama	Jl. Raya Durenan, RT.10/RW.5, Trenggalek	-8.09605	111.75288	9	f
+Depot Kamera	Jalan Dharmahusada Indah Barat Blok Aa 104, Surabaya	-7.27680	112.77238	9	
+Depot Mie Rejeki	Jalan Syamanhudi 51, Jember	-8.17279	113.69576	9	f
+Depot Mbangah	Jl. Aryo Bebangah No.66, Sidoarjo	-7.37060	112.72256	9	f
+Depot Rasa Sayang	Jl. Tidar No.86, Surabaya	-7.25709	112.72837	9	f
+Depot Sari Wangi Ii	Raya Bringkang, Gresik	-7.29648	112.56406	9	f
+Depot Mie Krisna	Jalan Ronggowarsito 68, Kediri Kota	-7.81249	112.01170	9	f
+Depo Bangunan	Jl. Raya Karanglo No.69, Malang Kabupaten	-7.91271	112.65486	9	
+Altis Depo Air Minum	Jalan Kyai Haji Kholil 34, Gresik	-7.15228	112.65757	9	f
+"Depot Mie "Pak Yin""	Jalan Halim Perdanakusuma 26, Kediri Kota	-7.82249	112.02191	9	f
+Depot Wong Madiun	Jalan Rungkut Madya 193, Surabaya	-7.33178	112.78636	9	f
+Depot KIKI prasmanan	Jl. Kesatriyan No.41, Surabaya	-7.29706	112.72401	9	f
+Depot Krawu Ampel Lonceng	Jl. KH Mas Mansyur No.164, Surabaya	-7.23046	112.74091	9	f
+Depot Hidayah	Jl. HOS Cokroaminoto No.4, Gresik	-7.15422	112.65619	9	f
+DepotNikmat_Jln Cempaka JOMBANG jawa timur	Jombang	-7.53651	112.24967	9	f
+Depot Anin	Surabaya	-7.25015	112.79306	9	f
+Depot Bu Mus	Jalan Bronggalan 11/ 44, Surabaya	-7.25553	112.76727	9	f
+Depot Oriental	Jl. Kyai Muksin No.19, Lumajang	-8.13160	113.22003	9	f
+Depot Bu Mar	Jl. Raya Menganti No.452, Surabaya	-7.31222	112.68976	9	f
+Depot 88	Jalan Esberg W1/1, Malang Kota	-7.94358	112.63138	9	f
+Depo Air Minum ASM Airsehatmineral & Kangen Water Darmo Indah Barat	Blok LL-01, Jl. Raya Darmo Indah Bar, Surabaya	-7.26378	112.68180	9	
+Depot Nasi Campur Pak Salim	Jalan Raya Mulyosari 115, Surabaya	-7.26554	112.79607	9	f
+Depot Mbak Bohay	Jl. Pd. Benowo Indah No.40, Surabaya	-7.23911	112.62959	9	f
+Depo Kutus Kutus Jatisrono Wonogiri	Jln. Pasar Sapi Jatisari Jatisrono Wonogiri	-7.82711	111.12862	9	h
+Depot Bu IMA	Jl. Karang Empat Besar No.37, RT.001/RW.07, Surabaya	-7.25085	112.77003	9	f
+Depot Nasi Campur Pojok Tambak Bayan	Ruko Klampis Square, Jl. Klampis Jaya 021, Surabaya	-7.28627	112.77603	9	f
+Depot 35 Cak San	Jalan Jemursari, Surabaya	-7.32700	112.73483	9	f
+Depot Singaraja	Jalan Peneleh 132, Surabaya	-7.24967	112.74329	9	f
+Depot Indah	Jalan Purwosari - Gempol 191, Pasuruan	-7.67447	112.70396	9	f
+Depot Ganefo	Jalan Pacuan Kuda, Petemon, Kec. Sawahan, Surabaya	-7.25620	112.71831	9	f
+Depot 21	Jl. Brigjend Slamet Riadi No.94A, Malang Kota	-7.96751	112.62894	9	f
+Depot Susu KUD Ganesha Batu	Jalan Sudiro Alun-Alun Batu	-7.87111	112.52612	9	c
+Depot Sudi Mampir	Jl. Raya Prigen No.2, Pasuruan	-7.68097	112.63984	9	f
+Depot Rejosari	no.101 (komplek ruko Stasiun gedangan, Jl. A. Yani, Sidoarjo	-7.38921	112.72817	9	f
+Depot Sempulur	Jl. Kh Agus Salim No.63, RT.11/RW.04, Trenggalek	-8.05273	111.71355	9	f
+Depot RETNO 1, Sentul, Blitar	Jalan Ir Soekarno 37, Blitar	-8.08963	112.17348	9	f
+Depo Kutus Kutus Jatisrono Wonogiri	Jln. Pasar Sapi Jatisari Jatisrono Wonogiri	-7.82616	111.12350	9	h
+Depot Tip Top	Jalan Manyar Kertoarjo V 38, Surabaya	-7.27826	112.76562	9	f
+Depo Material Bahan Bangunan AW. Sukses	Jl. Raya Padang No. 26 RT. 9 RW. 3 Desa Padang Kab. Lumajang	-8.09004	113.19489	9	
+Depot Murah	Jl. Raya Jemursari No.5A, Surabaya	-7.32703	112.73482	9	f
+Depot Pecel Sukun	Jl. S. Supriadi No.100, Malang Kota	-7.99523	112.62007	9	f
+Depot Mie Pemuda	Jl. Empunala No.281, Mojokerto Kota	-7.46638	112.44843	9	f
+Depo Galvalum	Jalan Lingkar Timur K/11, Sidoarjo	-7.47324	112.73553	9	
+Depot Anugerah	Jalan Petemon Sidomulyo III/ 20, Surabaya	-7.25798	112.71613	9	f
+Depot Kee Tjie	Jalan Zainul Arifin 35, Malang Kota	-7.98338	112.63441	9	f
+Depot Sari	Ruko Darmo Park II, Bl IV/5, Jalan Mayjend. Sungkono, Surabaya	-7.29155	112.71622	9	f
+Depot Mila	Jalan Raya, Sidoarjo	-7.41122	112.57030	9	f
+Depot Bakso Bu Muk	Jl. Raya Tawangsari No.8, Mojokerto Kabupaten	-7.49992	112.50616	9	f
+Depot Mekarsari	Jl. Pucang Sewu No.11, Surabaya	-7.28429	112.75088	9	f
+Depot Ridho	Gg.Depot Ridho, Jl. Banterang Baru, RT.03/RW.02, Banyuwangi	-8.20954	114.37725	9	f
+Depot Giri Jaya Jombang	Jl. Gus Dur No.139, Jombang	-7.53852	112.24489	9	f
+Depot Maksih	Jl. Jaksa Agung Suprapto No.26, Ponorogo	-7.86988	111.46541	9	f
+Depot Merak dan Agen ROKOK SEHAT TENTREM SAMPANG	Jl. Merak, Sampang	-7.18853	113.24274	9	f
+Depot Bu Intan	Jl. Raya Surabaya, Nganjuk	-7.56836	111.84880	9	f
+Depot Kawi	Ruko Pondok Jati Blok bf nO.1, Jl. Perum Pd. Jati No.01, Sidoarjo	-7.43961	112.70350	9	f
+Depo Air Minum Adinda Jaya	Jl. Merak No.13, Situbondo	-7.70953	114.00087	9	f
+Depot Sate Kambing and Ayam H Matroji	Jalan Raya, Blitar	-8.14642	112.36467	9	f
+Depot Lontong Mie Yppi Ptc	Pakuwon Mall, Surabaya	-7.28692	112.67467	9	f
+Depo Air Minum Biru Semeru	Jl. Semeru No.23, Mojokerto Kota	-7.45880	112.44836	9	
+Depot Special Rawon	Jl. Warujayeng - Kediri, RT.01/RW.10, Nganjuk	-7.69031	112.01846	9	f
+Alfamart Depok Toroh	Jl Ry Pwdd-Solo No.170, Grobogan	-7.14806	110.90215	9	s
+Depot Anugrah Bayeman	Jl. Raya Babat - Bojonegoro No.528	-7.12100	112.14819	9	f
+Depot Samsin	Jl. Brigjend Slamet Riadi No.45 / 8, Malang Kota	-7.97138	112.62856	9	f
+Depo part	Jalan Teuku Umar 58, Jember	-8.19112	113.69456	9	
+Balai Desa Depok	Jl. Solo - Purwodadi No.61, Grobogan	-7.13895	110.90552	9	
+Depot Supo Cafe and Resto	Jl. Arumdalu No.54, Batu	-7.86225	112.49651	9	f
+Depot Prima Rasa	Raya Mojokerto Pacet, Mojokerto Kabupaten	-7.56259	112.48220	9	f
+Depot Bintang	Jl. Basuki Rahmat No.3, Situbondo	-7.70166	114.01910	9	f
+Depot Air Minum Aqualif	Jl. Rembes Pakah RT02 RW01, Tuban	-6.91076	112.13467	9	
+Depot Alip Sambogunung	Jl. Sumur Bengawan Lasem Sidayu No.40, Gresik	-6.98758	112.50113	9	f
+Depot mie Chinesse Food dan Sea Food	Jalan Raya Bebekan Sepanjang, Sidoarjo	-7.34560	112.69980	9	f
+Depot Pak Bas	Jl. Mleto No.33B, Surabaya	-7.28154	112.77201	9	f
+Depot Mie 55 & Padigiling	Jl. Gayungan PTT No.16, Surabaya	-7.33579	112.72877	9	f
+Shun Jaya Putra Depot	Jalan Semeru 21, Batu	-7.86936	112.52767	9	f
+Depot Gado-Gado Dupa	No Jl. Dukuh Pakis I No.5, Surabaya	-7.29570	112.71210	9	f
+Depot Gang Djangkrik Kawi Atas Malang	Jalan Kawi Atas No.26 Gading Kasri, Malang Kota	-7.97530	112.61931	9	f
+Depot Humairah	sentra ikan bulak, Jl. Cumpat lantai 2, Surabaya	-7.22526	112.78716	9	f
+Depot Nyaman	Jl. Raya Dukuh Kupang No.82, Surabaya	-7.28420	112.71561	9	f
+Depot Ayam Goreng Kalasan	Jl. Diponegoro No.163, Batu	-7.87786	112.53318	9	f
+Depot Halimah	Jl. Raya Banyuglugur, Situbondo	-7.73787	113.66862	9	f
+Platinum Gym Depok Toroh	Jl. Solo - Purwodadi, Grobogan	-7.13585	110.90648	9	
+Depot Bakso Trowongan P. Simo	Jl. Raya Ponorogo, RT.04/RW.02, Madiun	-7.70840	111.53610	9	f
+Depot Tahu Campur Bu Betty	Pasar Atum Mall , L2, 2066B , JL. Bungunan Besar 45 , 60161 	-7.24232	112.74459	9	f
+Hartono Depo Bangunan	Jl. Pemuda No.62B, Rembang	-6.71563	111.34435	9	
+Depot maknyus	jln. Pahlawan Gg IV Desa Ketanon, Kec. Kedungwaru Tulungagun	-8.04520	111.91058	9	f
+Depot Sultan Jaya	Jl. Raya Pamekasan - Sumenep	-7.13689	113.57677	9	f
+DEPO KUTUS KUTUS Jember	Kec. Kaliwates Kel. Jember Kidul	-8.18243	113.68996	9	h
+Depot Rujak Cingur Mbak Tini	Gg. XI No.32, Malang Kota	-7.97426	112.65360	9	f
+SD Negeri 2 Depok Toroh	Jl. Solo - Purwodadi No.KM 7 No 173, Grobogan	-7.14836	110.90174	9	
+Depot Semangat Tinemu	Jl. Tambak Asri No.290, Surabaya	-7.24073	112.71508	9	f
+Depot Mantaap	Universitas Pembangunan Nasional, Jalan Rungkut Madya No. 24, Surabaya	-7.33275	112.79147	9	f
+Depot Mayar Djaya	Jalan Kenjeran ruko komplek auri, RW.05, Surabaya	-7.25257	112.79483	9	f
+Depot Maninjau	Jl. Maninjau Raya No.91, Malang Kota	-7.97431	112.65787	9	f
+Depot Mie 55	Jalan By Pass Mojokerto 53	-7.48956	112.44788	9	f
+Depot Slamet	Jl. Raya Tenggilis No.133e, Surabaya	-7.32014	112.75969	9	f
+Depot Cahaya	Jl. Raya Payaman, Lamongan	-6.91577	112.34499	9	f
+Depot Rara	Jalan, Rungkut Asri Barat No.18, Surabaya	-7.33100	112.78852	9	f
+Depot Kanton	Jalan Retawu 6, Malang	-7.97112	112.62071	9	f
+Depot Anugerah Chinese Food	Jl. Diponegoro No.112, Batu	-7.87534	112.53079	9	f
+Depot Soto Talang	Jl. Nasional 21, Pamekasan	-7.12658	113.59711	9	f
+"Depot Nasi "Barokah""	Jalan Raden Wijaya 24, Mojokerto	-7.48179	112.43811	9	f
+Depot Welly	Jl. Kartini No.56A, Sidoarjo	-7.44953	112.72149	9	f
+Depot Victory	Jl. Semolowaru No.56, Surabaya	-7.30039	112.77478	9	f
+Depot Thembox	Jl. Siwalankerto No.112, Surabaya	-7.33952	112.73466	9	f
+Depot Lezat	Jl. Raya Sedati Gede No.1, Sidoarjo	-7.37515	112.76323	9	f
+Depot Mawar	Jl. Letjen Sutoyo No.38, Kediri Kabupaten	-7.77363	112.19720	9	f
+Depot Mentari	Jl. Ngagel Madya No.2 B, Surabaya	-7.28779	112.75998	9	f
+Depot Bunda	Jl. Jaksa Agung Suprapto, Sidoarjo	-7.44841	112.71959	9	f
+Depot Soto Banjar Cik Moy	Jl. Nginden Intan Raya No.1 E, Surabaya	-7.30692	112.76826	9	f
+Depot Makan Bu Sumini	Selatan Pasar Talok, Sembung, Karangjati, Ngawi	-7.48790	111.59705	9	f
+Depot Den Bagus	Jl. Kombes Pol. Moh. Duryat, Sidoarjo	-7.45086	112.71867	9	f
+Depo Tirta Herang	Jl. Pakis No.70-C, RT.003/RW.04, Surabaya	-7.28903	112.72715	9	
+Depot Mini	Jl. Jend. Sudirman No.169, Banyuwangi	-8.20774	114.37328	9	f
+Depot 88	60145, Jl. Kapasan No.100, Surabaya	-7.23940	112.74846	9	f
+Depot Mie Makassar	Jl. Sutorejo Prima Utara I No.76, Surabaya	-7.26144	112.79505	9	f
+Depot Surya 2	Jl. Raya Bagor, RT.8/RW.4, Nganjuk	-7.56837	111.84831	9	f
+Depot maknyus	jln. Pahlawan Gg IV Desa Ketanon, Kec. Kedungwaru Tulungagun	-8.05917	111.91451	9	f
+Depot Murah Meriah Pak Sugeng	Jl. Petemon Kali No.53, Surabaya	-7.26429	112.72450	9	f
+Depot Jamu Pring Kuning	Jl. Raya Bangilan No.28, Tuban	-6.96193	111.71465	9	h
+Depot Ahong	Jl Raya Taman Asri , Ruko Palem Square TF 15, Sidoarjo	-7.34287	112.77056	9	f
+Depot Bu Indra	Jl. Simpang Darmo Permai Selatan IX No.2, Surabaya	-7.27856	112.68192	9	f
+Depot Solo Batik	Jl. Kenongosari, RT.2/RW.2, Sidoarjo	-7.36529	112.72186	9	f
+Depot Sri Rejeki	Jl. Raya Pelem No.83, Tulungagung	-8.14377	111.88804	9	f
+Depot Kawanua	Jl.Untung Suropati Utara No.Kav 08, Malang Kota	-7.98060	112.64052	9	f
+Depot Gudheg Plus	Jalan Gondo Wardoyo 20, Nganjuk	-7.60418	111.90211	9	f
+Depo Second	Jl. Dupak Baru III No.62, Surabaya	-7.24194	112.72158	9	
+Depot Roemah Hijau	Jl. Manyar Jaya Praja IV, Surabaya	-7.29581	112.77083	9	f
+Depot Bu Rudy Dharmahusada	Jalan Dharma Husada 144, Surabaya	-7.26751	112.77016	9	
+Depot Es Segar	Jl. Dr. Sutomo No.116, Madiun	-7.63031	111.52324	9	f
+Depot 77	Jalan Danau Bratan Blok. H1 / Q33, Malang	-7.97830	112.66708	9	f
+Depo Air Minum Biru Pondok Jati	Nikita, Pondok Jati Blok BQ 12 Depan Salon, Sidoarjo	-7.44080	112.70227	9	
+Depo Hero	Jl. Ir. Soekarno Hatta No.9, Tulungagung	-8.07027	111.88395	9	
+Depot Semampir	Jl. Semampir Gg. III No.15, Kediri Kota	-7.80514	112.00943	9	f
+Depot Bu Leny (Non Halal)	Jl. WR. Supratman No.56, Probolinggo	-7.75045	113.22034	9	f
+Angkringan Depo	Jl. Mojopahit, Rembang	-6.70948	111.34412	9	c
+Depo Air Minum Bio Mineral "Bismillah"	Jalan KH Ahmad Dahlan 2, Malang	-7.98450	112.63406	9	
+Depot Goyang Lidah	Jl. Borobudur Ruko I No.45, Malang Kota	-7.94089	112.63987	9	f
+Depot Utami	Jalan Urip Sumoharjo 156, Kediri	-7.83466	112.00928	9	f
+Depot Sari Rasa	Jl. Semeru Sel. No.182, Malang Kabupaten	-8.21115	112.74786	9	f
+Pagoda Depot Vegetarian	Jalan Undaan Wetan 66, Surabaya	-7.25122	112.74564	9	f
+Depot Jamu Barokah	Unnamed Road, Bangkalan	-6.88663	113.02838	9	s
+Depot Sari Rasa	Depot Sari Rasa, Jl. Tegalsari No.4, Banyuwangi	-8.36745	114.14170	9	f
+Depot Siho	Jl. Kemuning No.05, Blitar	-8.10860	112.16415	9	f
+Depot Mie Panorama Kesamben	Jl. Raya Wlingi-Karangkates No.125, Blitar	-8.14580	112.36715	9	f
+Depot Cak Wan	Jalan Rungkut Puskesmas 145, Surabaya	-7.32246	112.77551	9	f
+Depot Kayla	Jl. Kapas Madya II No.2 no.11, Surabaya	-7.23737	112.76978	9	c
+Depot Pojok Tambak Bayan	Juanda International Airport, Jalan Ir. H. Juanda, Sidoarjo	-7.36757	112.72831	9	f
+Depot Nasi Campur Pojok Tambak Bayan	Jl. Raya Darmo Permai I No.86M 86N, Surabaya	-7.28403	112.69334	9	f
+Depot Bu Rudy	Pasar Atom Mail Lt. 4 No. 25, Bongkaran, Pabean Cantian, Surabaya	-7.24095	112.74485	9	f
+Depot Jamu Herbal	Jalan Dusun Mangunrejo, RT.05/RW.01, Kediri Kabupaten	-7.86318	112.10697	9	s
+Depot Bu Bowo	Jalan Kutisari Selatan I 12, Surabaya	-7.33701	112.74768	9	f
+Depo Ar Razzaq Water	Jalan Ki Ageng Mirah Setono No. 1, Kebon, Kadipaten, Kec. Ba, Ponorogo	-7.83585	111.49438	9	f
+New Terminal Chinese Food and Depot NC	Pd. Tjandra Indah, Jl. Raya Taman Asri No.D 32, Sidoarjo	-7.34462	112.77686	9	f
+Depot Sari Asih	AH2, Situbondo	-7.70796	113.97804	9	f
+Depot Pantai losari mkm	Jl. Basuki Rahmad blkg No.29D, Probolinggo	-7.74690	113.22862	9	f
+Depot Bu Indra	Jl. Dr. Sutomo No.83, Nganjuk	-7.58697	112.10306	9	f
+Depot Lesehan Campoes "Isnen"	Jalan Klampis Harapan I 7, Surabaya	-7.29527	112.77975	9	f
+Depot Suramadu	Jalan Demak 304, Surabaya	-7.25185	112.71975	9	f
+Depot Kalimantan	Jalan A. Yani Lumajang	-8.12286	113.22794	9	f
+Depo Bangunan Jember	Tanrise City Jember, Jl. Hayam Wuruk No.151, RW.6	-8.18844	113.66038	9	
+Depot Titin Ayam Lodho	Jl. Raya By Pass No.51, Mojokerto Kabupaten	-7.49646	112.44060	9	f
+Depot Mahakam	Blitar	-8.13807	112.30415	9	f
+depot es Seger-seger	Jalan Raya Kepadangan 349, Sidoarjo	-7.47498	112.65163	9	
+Depot Bu Mila	Jalan Pondok Benowo Indah Blok AW No. 15, Surabaya	-7.23382	112.62767	9	f
+Kamush Library Depot	Kertajaya Indah Timur XV/16 P132, Surabaya	-7.27884	112.78773	9	
+Depo Arsip Kota Blitar	Jl. Ciliwung No.128, Blitar	-8.07702	112.17249	9	
+Depot Soto Banjar "Selera Kita"	Jalan Manyar Kertoarjo 35, Surabaya	-7.27919	112.76878	9	f
+Depot Mie AE Surabaya	Jl. Raya Bangkingan No.04, Surabaya	-7.33099	112.68687	9	f
+Depot Jamu Seger	Jl. Diponegoro No.39, Jember	-8.27717	113.37337	9	f
+Depot Mas Brow	Jalan Kartini 38, Sidoarjo	-7.44701	112.72204	9	f
+Depot Remaja Injoko	Jalan Kebonsari, Surabaya	-7.32966	112.73058	9	f
+depot utama	Jl raya babat jombang km13 ds, Lamongan	-7.22234	112.17802	9	f
+Depot Jezora	Jl. H. Sunandar IX, Sidoarjo	-7.46640	112.71327	9	
+Depot Yu Sri Adem Ayem	Jl. Ir. Soekarno, Ngawi	-7.42713	111.43637	8	f
+Depot Isi Ulang Air Minum Galon Dewi Kemuning & Toko Kelontong	Jl. Agung Timur 7, Ngemplak, Rt02, RW.29, Surakarta	-7.54779	110.85509	8	
+Depot Ikan Bakar	Jl. Ikan Kerapu, Probolinggo	-7.74114	113.21842	8	f
+Depot Mamaku Ayam Goreng dan Nasi Timbel	Jl. Terusan Sultan Agung No.11, Batu	-7.87815	112.51977	8	f
+Depot Langgeng	Jl. KH Mukmin No.67, Sidoarjo	-7.45975	112.71423	8	f
+Depot Kartika	Jl. Setia Budi No.97, Madiun	-7.63276	111.53315	8	f
+Depot Gedoeng Woloe	Jalan Soekarno Hatta 58, Pasuruan	-7.63835	112.91242	8	f
+Dempo 19 Bakwan Depot	Jalan Manyar Kertoarjo 45, Surabaya	-7.27759	112.76566	8	f
+Depot Anugrah	Jl. Dr. Wahidin Sudirohusodo No.744 C, Gresik	-7.16839	112.59288	8	f
+Depot Jawa	Jl. Ganding - Guluk-Guluk, Sumenep	-7.04364	113.68967	8	f
+Depot Murah Meriah	Jalan Pandegiling 360, Surabaya	-7.27404	112.72738	8	f
+Depot Anyar Jaya	Jl. Arjuna No.07, Kediri Kabupaten	-7.77086	112.19578	8	f
+Depot Prasmanan 99 UB	Jalan MT Haryono 72, Malang Kota	-7.94896	112.61475	8	f
+Depot Sate Cak Kin Dawamurrahmad	Jl. Menanggal V No.37, Surabaya	-7.33917	112.72540	8	f
+Depot Bening	Jl. Mastrip No.3, Jombang	-7.53273	112.25178	8	f
+Depot Trifena	Jl. Raya Ijen No.138-140, Mojokerto Kota	-7.45370	112.45271	8	f
+Depot Lesehan Dewi Kunthi	Jl. Basuki Rahmat, Pacitan	-8.19468	111.10976	8	f
+Depot Gudeg Bu Harnik	Jl. Raya Bukit Darmo No.1H, Surabaya	-7.28850	112.70056	8	f
+Depo Isi Ulang Air Mineral Sumber Makmur	Jl. Kelurahan, RT.01/RW.03, Jombang	-7.55901	112.28304	8	
+Depot Rizky	Jl. Desa Lebaksari, RT.5/RW.3, Pasuruan	-7.69183	112.81679	8	f
+Depot Suka Ramai 大家乐	Royal Residence 18, Surabaya	-7.31687	112.67870	8	f
+Depot Banyubiru	Jl. Raya Pantai Cupel, Jembrana	-8.34974	114.57401	8	f
+Depo Air Minum Fresh	Jl. Segaluh Indah No.13, Malang Kabupaten	-8.21400	112.74760	8	
+Depot Bakso Irma	Jl. Raya Mastrip No.3C, Surabaya	-7.31332	112.70967	8	f
+Depot Pak Muslih	Jl. Arif Rahman Hakim Gresik No.116	-7.16351	112.64589	8	f
+Depot Sate Gule Mbah Loso	Jl. Semen, RT.02/RW.04, Ngawi	-7.47722	111.34387	8	f
+Depot Kelapa MAS ANDY	Pasar Jamu Nguter Kios 56, Sukoharjo	-7.74490	110.87810	8	
+Depo Arsip Dinas Perpustakaan dan Kearsipan	Jl. Pramuka, Pacitan	-8.21688	111.07944	8	
+Depot Asih Jaya	Jl. KH. Hasyim Asyari, Bojonegoro	-7.12564	112.14298	8	f
+Depot Niki Echo	Jalan Musi 8, Madiun Kota	-7.63955	111.51871	8	f
+Depot Rodal Mawar	Jl. Setiabudi No.17 Blk C, Sidoarjo	-7.41113	112.58308	8	f
+Depot Le Nyaman Bebek Madura	I/35 Kav. 7 Malang City,, Jl. Cengger Ayam, Malang Kota	-7.94450	112.62835	8	f
+Depot Sari Rasa	Jalan Raya Kasembon, Mangir, Sukosari Rt.03/Rw.05 Kasembon, Malang Kabupaten	-7.77000	112.29205	8	f
+Depo Air Anugerah	Jl. Seruji, Banyuwangi	-8.29348	113.98577	8	s
+Depot Kaldu Kikil Hikmah	Jl. Campaka - Rubaru, Pamekasan	-7.03608	113.54703	8	f
+Depot Lumayan Pak Ndut	Jl. Raya Lontar No.211, Surabaya	-7.28343	112.66541	8	f
+Depot BERES Bakso & Mie ayam enak tenan	Jl. Raya Daendles No.184, Lamongan	-6.87589	112.38123	8	f
+Depot Asih	Jalan Raya Desa Purwodadi, Kecamatan Barat, Magetan	-7.59354	111.42686	8	f
+Depot Jamu dan Herbal Abumanto	Jalan Pasar Sapi, Wonogiri	-7.82879	111.12736	8	f
+Orange Warung Depot Cafe	Jl. Jaksa Agung Suprapto No.46, Banyuwangi	-8.21611	114.36717	8	c
+Depot Rasa Nikmat	No Jl. Wonokusumo Wetan I No.12, Surabaya	-7.22307	112.75233	8	f
+Depot Kurnia	8f8d844b11a8858, Pamekasan	-7.13239	113.55844	8	f
+Depot Pangsit Mie Pak Raden	Jl. Putro Agung Kulon No.119, Surabaya	-7.24653	112.76877	8	f
+Mahkota Depot	Jl. Ngagel Jaya Tengah No.54-56, Surabaya	-7.29175	112.75803	8	f
+Depot Kremes Kenanga	Jl. Kenanga No.32, RT.05/RW.03, Sidoarjo	-7.38964	112.72157	8	f
+Depo Mebel Twin Victory	Hayam wuruk 40 (Timur Kawedana, Kanan Jalan, Paling Selatan), Blitar	-8.07860	112.33175	8	
+Depot Nasi Goreng Tresno	Jl. Karangan No.1, Surabaya	-7.29437	112.72468	8	f
+Depot Kadir	Jl. Dr.Sutomo No.209, Probolinggo	-7.74494	113.21833	8	f
+Depot Restu	Dukun, Jl. Raya Mojopetung, Gresik	-6.97537	112.45747	8	f
+Depot Hijau Bu Nganten	Jl. Simo Magersari No.30, Surabaya	-7.26805	112.71363	8	f
+Depot Jamu Kinasih	Jl. Kb. Agung No.258, Malang Kabupaten	-7.89744	112.67425	8	
+Depot Cak Sam	Jl. Karah No.9A, RT.07/RW.08, Surabaya	-7.30911	112.72025	8	f
+Depot Makan Ngawulo Roso	Jl. Raya Sragen - Solo No.km 7, Karanganyar	-7.55973	110.88226	8	f
+Depot Grace	Jl. Karang Empat Besar No.85, Surabaya	-7.25130	112.77187	8	f
+Depot Cwie Mie Moniq	Perumahan Bumi Citra Fajar, Sidokare, Jl. Sekawan Elok Raya , Sidoarjo	-7.45674	112.72913	8	f
+Depot Jula Juli	Parkir GOR Bulu Tangkis Sudirman, Jl. Sukarno Hatta No.8, Surabaya	-7.27802	112.78040	8	f
+Depot Karunia Jaya	Jl. Argo Pegat R 02/02, Blitar	-8.04067	112.09784	8	f
+PT. Depo Global Indonesia	Kompleks Ruko Klampis, Jl. Klampis Jaya No.39B, Surabaya	-7.28313	112.77603	8	
+Depot Nasi Punel Setia Budi	Jl. Gajah Mada No.7, Pasuruan Kabupaten	-7.59882	112.77946	8	f
+Depot 29	Jl. Raya Randuagung No.83, Malang Kabupaten	-7.86603	112.68220	8	f
+Depot Swike Mak Alay	Kediri Kota	-7.82544	112.01070	8	f
+Depot Mungil THR	Jl. Bubutan No.117, Surabaya	-7.24770	112.73664	8	f
+Depot ARTOMORO	Jl. Pelita Tama No.32, Madiun	-7.62209	111.53762	8	f
+Depo Isi Ulang Oase	Jl. Sepat Lidah Kulon No.248, Surabaya	-7.30539	112.65024	8	
+Depot Prasmanan Rahayu	Jl. Raya Kebonsari RT. 1 RW. 1 Pasar Kliwon, Madiun	-7.72045	111.50698	8	f
+Depot Sehati	Jl. Pasir Putih, RT.01/RW.06, Gresik	-6.89277	112.46612	8	f
+Depot Pak Gimin	Jl. Raya Pagerwojo, RT.54/RW.13, Blitar	-8.12190	112.38448	8	f
+Depot Pagi Spesial Rawon	Jl. Raya Asrikaton No.10, Malang Kabupaten	-7.95293	112.69042	8	f
+Depot Shanghai	Pujasera Anugerah, Jl. Simpang Borobudur No.29, Malang Kota	-7.93826	112.63719	8	f
+Depot Rujak Pojok	Jalan Pajajaran 25, Malang Kota	-7.97564	112.63650	8	f
+Depot Selecta	Jalan Raya Tenggilis 122, Surabaya	-7.32065	112.75815	8	c
+Depot Bu IMA	Jl. Genteng Bandar Gg. I, Surabaya	-7.25954	112.74244	8	f
+Depot Pak D Betro	Gedangan, Jalan Raya Ketajen, Ketajen, Sidoarjo	-7.38696	112.73885	8	f
+Depot Mie Ayam 65	Jl Jl. Sono Indah V No.15 A, Surabaya	-7.27803	112.69888	8	f
+Depot Barokah	Jl. Raya Jabung - Mlarak, RT.01/RW.01, Ponorogo	-7.91958	111.49644	8	f
+Depot Arifin	Jl. Gembong Sawah I No.10, Surabaya	-7.24111	112.75104	8	f
+Depot Karmen 29	Jl. Karang Menjangan No.29, Surabaya	-7.26772	112.76097	8	f
+Depo Isi Ulang Air Minum Az-Zahra	Unnamed Road, Pamekasan	-7.06211	113.43063	8	
+Depot Sari Boga	Jl. Raya Kediri - Blitar No.10	-8.07962	112.12064	8	f
+Depot Ayam Kremes Rieski	Jl. Kedung Tarukan No.88, Surabaya	-7.26187	112.76134	8	f
+Depo Galvalum Sidoarjo	Klurak, Sidoarjo Regency, East Java	-7.48118	112.72430	8	
+Depo Mesin UKM	Jl. KH. Moh. Rowi, Malang Kota	-7.99308	112.65478	8	
+Depot Raos Sego Lawar Ayam Betutu	JL Letjen S Parman, No 96, Sumber Sari, Jember	-8.18368	113.72064	8	f
+Depot Sate Kotik	Jl. Marsda Iswahyudi, Pacitan	-8.21031	111.08632	8	f
+Depot Santong Cwie Kiauw Mie Asli	Pasar Atom Thp 1, Lt 1, No. 1180B-1181B, Surabaya	-7.24131	112.74454	8	
+Depot bu Ning	Jl. Raya Kedamean No.92, Gresik	-7.32810	112.56624	8	f
+Depo Kutus Kutus Genteng Banyuwangi	Jalan KH Hasyim Asyari 100, Banyuwangi	-8.35969	114.16002	8	
+Es Campur Depo	Jl. Raya Pleret No.8, Pasuruan	-7.67425	112.88821	8	f
+Depot Arifah	wates Utara No.27, Gresik	-7.26982	112.44305	8	f
+Mayangkoro Depot and Catering	Jl. Mayangkoro No.12, Bojonegoro	-7.14637	111.88691	8	
+Depot AKAS	Jl. Raya Maduran, RT.04/RW.03, Lamongan	-6.98181	112.28860	8	f
+Depot Citra Rasa	Jalan kusuma bangsa no 116-118 kampung seni THR, Surabaya	-7.25256	112.75124	8	f
+Depot Kali Jodo	Jl. Desa Bulu Jowo No.136 KM.45, Depan Polsek, Tuban	-6.76909	111.71667	8	f
+Depot Berkah	Jl. Bulak Cumpat Tim. No.6, Surabaya	-7.23299	112.77768	8	f
+Depot Jempol	Jl. Letjen Suprapto No.75, Bondowoso	-7.91916	113.82145	8	f
+Depot Ayra	Jl. Raya Kejapanan, Pasuruan	-7.56682	112.68958	8	f
+Depot Air Minum Sumber Barokah	Jl. Berat Tengah, Jl. Nasional 1, RW.2, Beratkulon	-7.42661	112.37397	8	
+Depot BU MIRZA	Jl. Awikoen Madya Mulya No.79, Gresik	-7.18121	112.64541	8	f
+Depot Sundari Mie Ayam dan Bakwan	Jalan Jaksa Agung Suprapto 91, Gresik	-7.16111	112.64733	8	f
+Pecel Blitar Depot Sampurna	Jl. Situbondo - Banyuwangi	-7.78158	114.29947	8	f
+Depot Nasi Punel Bebek Lalapan	jl dr soetomo sukun, Pasuruan	-7.65542	112.68145	8	f
+Depo Air Minum Hydro	Jl. KH. Abd Karim No.7, RT.05/RW.07, Kediri Kota	-7.81962	111.99804	8	
+Depot Selamat Sukses Ngagel Jaya Barat	Jl. Ngagel Jaya Barat No.24, RT.002/RW.06, Surabaya	-7.28872	112.75227	8	f
+Depot New RJ	Jalan Nasional III RT. 03/RW.03, Tulungagung	-8.12185	112.07985	8	f
+Depot Cemara	Jalan Raya Karang Andong, Gresik	-7.34582	112.56805	8	f
+Depot Mie Rosella	Pasar Atom, Jl. Bunguran No.45 Lantai 1, Surabaya	-7.24202	112.74368	8	f
+Depot Kensiwi	Jl. Raya Podorejo, RT.01/RW.02, Tulungagung	-8.11274	111.95253	8	f
+Depot Jempol Jaya	Jalan A Yani Karangnongko Sukodono, Sidoarjo	-7.40783	112.67296	8	f
+Vegetarian Sehat Depot	Jalan Pasar Besar Wetan 3, Surabaya	-7.24779	112.74162	8	f
+Depot Bu Sulami	Jl. Veteran No.103, Gresik	-7.17707	112.65125	8	f
+Depot Melati	Ruko Surodinawan, Jl. Surodinawan 6 P, Mojokerto	-7.48072	112.42462	8	f
+Pangkalan Degan Depo Mitra	Jl. Letjend Panjaitan No.Ringinanom, Sragen	-7.42701	111.01539	8	f
+Depot Cak Firman	Jl. Margorejo No.1, Surabaya	-7.31349	112.73510	8	f
+Depot BM	Jl. Raya Pakong, Pamekasan	-7.03385	113.54733	8	f
+Depot Lintang Jaya	Jl. Ahmad Yani No.21, Surabaya	-7.33422	112.73026	8	f
+Depot Soto Pak Latip	Jl. Raya Tunggangri No.29, Tulungagung	-8.14897	111.96304	8	f
+Depot Atoom	Jalan Bali, Kejuron, Madiun	-7.63037	111.52494	8	f
+Depot Gang Djangkrik	Ruko SBC - Sukarno Hatta Bisnis Center 4B, Malang Kota	-7.94329	112.61987	8	f
+Depot Sari Rasa	Jalan Lawu, Blitar	-8.09856	112.16279	8	f
+Depot LaRiz	Jl. Ampel Wirai II No.1, RT.002/RW.003, Surabaya	-7.22984	112.74369	8	f
+Depot Tjantik Bu Jujuk Sutrisno	Jl. Balas Klumprik No.105A, Surabaya	-7.33186	112.69036	8	f
+Depot Ayam Lodho Bu Sofik	Jl. Erlangga No.116, Kediri Kabupaten	-7.81082	112.04848	8	f
+Depot Banyuwangi	JL Ki S. Mangunsarkoro No.8, Bondowoso	-7.91709	113.82871	8	f
+Depot Pelangi	Jl. Ahmad Yani No.288 FF-06, Surabaya	-7.34512	112.72708	8	f
+Depot Asri Vegan	Jalan Ikan Paus II 2, Malang Kota	-7.93653	112.63779	8	f
+Depot Cik We	Jl. Indragiri No.8A, Surabaya	-7.28599	112.73159	8	f
+Depot Utomo Ayam Bakar	Jl. Dhoho No.22, Tulungagung	-8.12684	112.08475	8	f
+Depo Air Isi Ulang Vidini	Jl. Moch. Sruji No.43, Jember	-8.15572	113.71236	8	
+Depot Java	Jl. Raya Dalegan, Gresik	-6.89519	112.46537	8	f
+Depot Mie Mulya Mukti	Jl. Patmosusastro No.6B, Surabaya	-7.28579	112.73010	8	f
+Depot Pak Di	Pogot Jaya VII No.8A, Surabaya	-7.23597	112.76584	8	f
+Depot Ayam Goreng Muji Lestari	Jl. Sulung Sekolahan No.1A, Surabaya	-7.24688	112.74082	8	f
+Depot Mr. Empuk	Jalan Ngagel Jaya Tengah 74, Surabaya	-7.29183	112.75882	8	f
+Depot Bunga WIJAYA	Jalan Ahmad Yani, Desa, RT.08/RW.03, Magetan	-7.58908	111.42706	8	
+Depo Air Minum Tirta Agung	Jalan Desa, RT.19/RW.07, Trenggalek	-8.06345	111.68666	8	
+Depot Murah Meriah	Jl. Gajah Mada, Bojonegoro	-7.16059	111.88238	8	f
+Depot Budi Rahayu	Pasar Jl. Panglima Sudirman No.21 Blk A, Malang Kabupaten	-8.16586	112.69218	8	f
+Depot Kenaren	Jl. Pancasila, Blitar	-8.04637	112.30004	8	f
+Depot 17	Jl. Laksamana Martadinata No.17, Malang Kota	-7.98843	112.63527	8	f
+Depot Bu Jay	Jl. Raya ngasinan Gang 3, Jl. Raya Kepatihan No.42, RT.3/RW., Gresik	-7.23635	112.60302	8	f
+Depot Soto Daging Putra Madura	Jl. Raya Wonocolo No.38, Sidoarjo	-7.34464	112.69347	8	f
+Gang Depot	Jl. Jokotole Gg. V No.39, Pamekasan	-7.16262	113.48861	8	f
+Depot Surya	Indonesia no 15E, Jl. Yos Sudarso, Nganjuk	-7.60674	111.90224	8	f
+Depot Ayam Jamur MY Sunari	Jl. Raya Merak, Sidoarjo	-7.34659	112.74773	8	f
+Depo Airra Tira	Gg. I Kelpelem, Ngawi	-7.39465	111.45193	8	
+Depot Pak D Sedati Sidoarjo	Sidoarjo	-7.38174	112.76225	8	f
+Depot Nasi Pecel Mirasa Bu Wo	Jalan Letjend. S. Parman, Madiun	-7.62310	111.53318	8	f
+Depot Ria (Pangsit Mie Dan Bakwan Ria)	Jalan Raya Geluran No 17 Taman, Sidoarjo	-7.35726	112.69121	8	f
+Depot Sate Cempe Leces	Jl. Raya Leces No.123, Probolinggo	-7.83326	113.22670	8	f
+Depot Nusa Indah	Jl. Raya Karang Asem No.4, Surabaya	-7.25489	112.76571	8	f
+Depo 2 JPT	Jl. Teluk Kumai Timur No.58-8, Surabaya	-7.22064	112.73399	8	
+Depot Jamu Ratih Sehat	Jl. Tawang Bhakti No.5, Madiun	-7.60829	111.54247	8	
+Depot Purnama	Jl. Raya Dukuh Kupang No.59, Surabaya	-7.28295	112.71627	8	f
+Depot Nasi Bebek Goreng Gadung Bu Ulfa	Jl. Bendul Merisi Gg. Besar Timur Jl. Bendul Merisi No.28, R, Surabaya	-7.30609	112.74016	8	f
+Depot Bakmi Jaya Wijaya	Jl. Sukowati, Sragen	-7.42166	111.03411	8	f
+Sate Sri Asih Depot	Jl. Raya Domas No.45, Gresik	-7.28523	112.56379	8	f
+Depot Nasi Babat Bu Ucik	Jl Raya Menganti, Gresik	-7.29389	112.58397	8	f
+Depot Bu Rini	Jl. Raya Dayu, Blitar	-8.02880	112.18307	8	f
+Pak H Doel Depot	Jalan Kyai Haji Samanhudi 191, Gresik	-7.15173	112.65405	8	f
+Warkop Racing dan Depo air isi ulang Tirto Altha Joyo	Jl. Raya Trosobo No.17, Sidoarjo	-7.37894	112.62711	8	c
+Depot Ratu	Jl. Klampis Ngasem Jl. Klampis Ngasem Gg. Masjid No.1A, Surabaya	-7.28595	112.77522	8	f
+Depot e Pak Ali	Jl. KH Wachid Hasyim No.58, Kediri Kota	-7.81636	112.00561	8	f
+Depo Air Minum Azalia	Jalan Melati No. 3 RT 02 RW 07 Sempar Utara - Blega, Bangkalan	-7.12382	113.06747	8	
+Dimsum E Manan Depot JOJO	Jalan RE Martadinata 16, Bondowoso	-7.91494	113.82469	8	f
+Depo Arsip Kabupaten Malang	Malang Kabupaten	-8.07669	112.64066	8	
+Depot Miroso Gudeg Solo Pak Didik	Jl. Wuni No.32 A, Madiun	-7.63275	111.52232	8	f
+Depot Es Talun	Jalan Arif Rahman Hakim 2, Malang	-7.98072	112.62754	8	f
+depo rahayu	Jl. Kalianak Barat No.116, Surabaya	-7.22666	112.69248	8	
+Depot Sate H. Anshori Bungah	Jalan Raya Bungah 16, Gresik	-7.05319	112.57609	8	f
+Depot Nikmat	Jl. Raya Mondoroko No.9, Malang Kabupaten	-7.90655	112.65975	8	f
+Depot mini	Jl. Demuk No.113-103, Tulungagung	-8.11415	112.01364	8	f
+Rm.lesehan Berkah Illahi & Depot Legen Syifa'	Desa Hendrosari,Menganti, Gresik	-7.25152	112.58398	8	f
+Depot LEZAT	Pondok Citra Eksekutif Rk-22, Surabaya	-7.31281	112.79420	8	f
+Depot Coto Makassar	Jalan Letjen Panjaitan 43, Jember	-8.17816	113.70601	8	f
+Depot Harmonis Vegetarian Murni	Jalan Kapasan 194, Surabaya	-7.23848	112.74628	8	f
+Depo Air Minum Al-Muttaqin	Jl. Kalimosodo No.54A, Madiun	-7.65503	111.51931	8	
+Depot Bu Wito	Jalan Kayon 20, Surabaya	-7.27229	112.74743	8	f
+Depot Harta Jaya	Jl. Raya Suramadu No.88, Bangkalan	-7.09207	112.79615	8	f
+Cahaya Depot	Jalan Panglima Besar Sudirman 46, Mojokerto	-7.46834	112.43504	8	f
+Depot Ponorogo	Jl. Coral Nongko No.6, Sidoarjo	-7.40967	112.67293	8	f
+Depot Gado-gado & Es BuahMbak Endah	Jl. Raya Kediri - Blitar No.192	-8.06050	112.05759	8	f
+"Gado-Gado Kilisuci "Depot Kilisuci""	Jalan Kili Suci 27, Kediri	-7.82357	112.01839	8	f
+Depo Plafon PVC BATU	Museum Angkut, Jalan Sultan Agung 10 B Sisir kec. Batu, Deka	-7.87989	112.52776	8	
+Depot H. Amin	Jalan Akasia 15, Kediri	-7.83536	112.04855	8	f
+Depot Steak	Jalan Pramuka 26, Ponorogo	-7.86426	111.47669	8	f
+Depot Pitu Pitu	Pujasera kuliner, Jl. Taman Sulfat, Malang Kota	-7.96074	112.65056	8	f
+Depot Lamongan	Jl. Sumatera No.33, Madiun Kota	-7.62153	111.52333	8	f
+Depo Air Minum Isi Ulang Hq	Unnamed Road, Magetan	-7.74857	111.30569	8	f
+Depot Gili	Jl. Diponegoro No.16, Banyuwangi	-8.36651	114.14686	8	f
+Depot Gracia	Jl. Ngagel Jaya Utara, Surabaya	-7.28898	112.75274	8	f
+Depot Bakso Rahayu	Jalan Rsu 26, Blora	-7.14812	111.59264	8	f
+Depo Water One	Jalan Madukara Raya No.perumahan, Pati	-6.76090	111.01250	8	f
+Depot Uwais	Jl. Dr. Setia Budi, Sumenep	-7.01267	113.86190	8	f
+Depot Pondok Bambu	Jalan Minggiran, Kediri Kabupaten	-7.73280	112.05128	8	f
+Depot Bu TITIK	Jl. Raya Maospati - Ngawi No.60, RT.08/RW.03, Magetan	-7.58936	111.42616	8	f
+Depot Kemayoran	Jalan Kapten Kyai Ilyas 8, Lumajang	-8.13290	113.22210	8	f
+Depot Marinda	Jl. Raya Bromo No.1, Probolinggo	-7.76740	113.17307	8	f
+New Depot Slamet	Perum Gading Fajar 2 10, Sidoarjo	-7.46411	112.70320	8	f
+Depot Beola	Jl. Tugu Gg. III No.4a, Jombang	-7.54349	112.23422	8	f
+Depot Setia	Pasar Besar Kota Madiun Kios No. 3-4 B, Jl. Panglima Sudirma	-7.63104	111.52175	8	f
+Depot Es Ijo	Jl. Banteng Blorok No.127, Blitar	-8.15054	112.15467	8	f
+Depot Mie Ibukota Pak Jo	Jl. Letjen S.Parman No.131, Jember	-8.18478	113.72414	8	f
+Aira Water Depo Karanganyar	Jl. Kapten Mulyadi No.17, Karanganyar	-7.59708	110.93895	8	f
+Depot Makan Tiga Cahaya UNS Solo	jl Ki Hajar dewantara, Surakarta	-7.55455	110.85942	8	f
+Depot Sedap Melati	Jl. Melati No.11, Surabaya	-7.26040	112.75070	8	f
+Depot Amanah	Jl. Raya Kasembon No.169, Malang Kabupaten	-7.77800	112.30719	8	f
+Depot Ny. Candra	Jalan Deltasari Indah, Blok AM 42, Sidoarjo	-7.36448	112.73294	8	f
+Depot Ayam Goreng Gimbal	Jalan Dharmawangsa 62, Jember	-8.19923	113.62738	8	f
+Depot Mbak SIH. Chinese Food	Jalan Sidomukti 43, Sidoarjo	-7.40683	112.57713	8	f
+Depot Serry	San antonio shopping street, Jl. Kalisari Utara I Blok N1 No, Surabaya	-7.26511	112.80708	8	f
+Depot Cipta Rasa	JL Raya Terusan, Terusan, Gedeg, Mojokerto Kota	-7.47330	112.45808	8	f
+DEPO ISI ULANG AIR MINUM "QUAFIT + OZONE" isi ulang air sehat mengandu	Jalan Semeru No.40, RT.01, Babadan, Kecamatan Wlingi, Kabupaten Blitar	-8.05713	112.33396	8	
+Desa Depok Pe	Depok Pelas, Udanawu	-8.00448	111.97620	8	
+Depot Es & Rujak Mbok Bo	Jl. Joyoboyo No.31, Kediri Kota	-7.81801	112.01949	8	f
+Depote	Jl. Bukit Berbunga No.14, Batu	-7.86082	112.52689	8	f
+Depot Tahu Telor Cah Ndeso	Jalan Terusan Surabaya, Malang Kota	-7.96396	112.61418	8	f
+Depot Jamu Ampel	Jl. Wonokusumo No.154, Surabaya	-7.22454	112.75625	8	s
+Depot Mie_Qu 1 Bojonegoro	Bojonegoro	-7.15122	111.90118	8	f
+Depot Pecel Madiun P Khudori	Jalan Raya Sedati 20, Sidoarjo	-7.37350	112.76328	8	f
+Depot Ayam Goreng AON	Jl. Ahmad Yani No.61, Jember	-8.17335	113.70422	8	f
+Depot Kartika Rasa	Jalan Dukuh Kupang XXIX 1, Surabaya	-7.28456	112.71524	8	f
+Ngasem Depok	Grobogan	-7.15766	110.90514	8	
+Depo Kaca Film Super Black	Jl. Raya Wiyung No.67, Surabaya	-7.31320	112.70343	8	
+Depot Rasa Surabaya	Jalan Raya Sambikerep 102, Surabaya	-7.27480	112.65372	8	f
+Depot Mawar Saron	Jl. Raya Tlogomas No.93 a, RT.5/RW.6, Malang	-7.93279	112.60304	8	f
+Pertamina Depot Madiun	Jalan Yos Sudarso 63, Madiun Kota	-7.61444	111.52480	8	g
+Depot Nasi Pecel Mbak Yayuk	Jl. S. Parman No.46, Madiun	-7.62306	111.53310	8	f
+Depot Nyonya Yap Bu Eva	Ruko, Jl. Graha Gununganyar Tambak No.17, Surabaya	-7.33480	112.81068	8	f
+Depot Sate Gule Tangunan	Jl. Raya Sambiroto No.95, Mojokerto Kabupaten	-7.52647	112.46320	8	f
+Bak Cang Depot 63	Jl. Kusuma Bangsa No.63-E, Surabaya	-7.25086	112.74965	8	f
+Depot Pak Sumeh	RT.1/RW.1, Mojokerto Kabupaten	-7.56639	112.49715	8	f
+Depot Berkat Pangsit Mie Ujung Pandang	Jalan Raya Kupang Indah 33, Surabaya	-7.27965	112.70802	8	f
+Depot Asri Bu Saeroen	Jl. Dr. Cipto No.6, Malang Kota	-7.96738	112.63383	8	f
+Depot Sate and Gule Tenang Pak Slamet	Jl. Letjen Sutoyo No.71, Kediri Kabupaten	-7.77406	112.19791	8	f
+Depo Ikan Sidoarjo	Jl Lingkar Timur, Sidoarjo	-7.45588	112.73739	8	f
+Depot Padjajaran	Jalan Pejajaran 7, Madiun	-7.61438	111.51943	8	f
+Depot Kita Petra	Jalan Siwalankerto 150, Surabaya	-7.33842	112.73766	8	f
+Depot Joyo Home Made	Jalan Rungkut Mejoyo Utara IV ix/30, Surabaya	-7.31957	112.76394	8	f
+Depot Kayutangan	Jl. Kahuripan No.18, Malang Kota	-7.97638	112.63033	8	f
+Depot Pecel Madiun	Jl. Jendral Sudirman, Sumenep	-7.00683	113.86203	8	f
+Depot Eco	Jl. Wr. Supratman No.144, Blitar	-8.09084	112.18077	8	f
+Depot Maem Hidayah	Jl. Raya Niyama, RT.06/RW.01, Tulungagung	-8.19406	111.78721	8	f
+Depot 3 Bintang	Jl. Panglima Sudirman No.H-25 H-25, Malang Kota	-7.97576	112.63845	8	f
+depot sukaria	Jl. Semeru No.20, Blitar	-8.06671	112.32922	8	f
+Depot Sate 88	Jl. Veteran No.A30, Lamongan	-7.11606	112.42285	8	f
+Depot Mbak Lia	depan kantor taspen, Jl. Riau No.3, Jember	-8.16974	113.72192	8	f
+Depot Permai Masakan Jawa	Jl. Raya Darmo Permai II No.56 Kav.11, Surabaya	-7.28084	112.68481	8	f
+Depot Air Mimun Ferry Fresh Water & Ferry Jaya Tirta	Jl. Kencong Lumajang, Jember	-8.26223	113.34928	8	
+Ayam Betutu Khas Bali Depot	Jalan Kedungsari 47, Surabaya	-7.26697	112.73274	8	f
+Depot Pelangi	JMP Plaza 2 Lantai 3 Food Corner, Surabaya	-7.23471	112.73833	8	f
+Depot Rita	Jl. Genteng Kali No.41, RT.003/RW.11, Surabaya	-7.25664	112.74306	8	
+UPT Depo Peralatan	Jl. Raya Sumorame No.43, Sidoarjo	-7.49455	112.71037	8	
+Depot Slamet	Jalan Mayjend Sungkono 52, 0355, Tulungagung	-8.06226	111.89415	8	f
+Depot Mie 55	Jl. Raya Ponti, Sidoarjo	-7.44611	112.70442	8	f
+Depot Sari Agung Gede	Banyuwangi	-8.27619	113.96671	8	f
+depotgangdjangkrikofficial	Surabaya	-7.28870	112.70923	8	
+Depot Happy	Jl. Laksda Adi Sucipto, Malang Kota	-7.94104	112.64304	8	f
+Depot Sop Duren Kamondan	Jl. Kenanga, RT.3/RW.4, Blitar	-8.05098	112.06503	8	c
+Depot Maju Sumenep	Jalan Panglima Sudirman, Kepanjin, Kotasumenep	-7.01388	113.86125	8	f
+Depot Mbak i'in	Pertigaan Jalan Manunggal Selatan, Tuban	-6.91383	112.08277	8	f
+Depot Prima ( WONGKIE )	Jl. Dr. Sumodiqdo, Lumajang	-8.12946	113.22541	8	f
+Depot Titin Tongas	Jl. Tongas No.36, Probolinggo	-7.72491	113.09421	8	f
+Depot maju 57 Wonosari kidul	Jl. Wonosari Kidul No.141, Surabaya	-7.29331	112.72565	8	f
+Depot Mitra	Jl. Piere Tendean No.21, Banyuwangi	-8.21562	114.37631	8	f
+Depot Sarimina	Jalan Raya Buleleng - Gilimanuk	-8.14182	114.61187	8	f
+CAKRA Depot & Cafe	jombang, Jember	-8.25761	113.34145	8	c
+Depot 2R	Jl. Lamongrejo No.95, Lamongan	-7.11452	112.41709	8	f
+Depot Ibu Mashudah	Jl. Raya Babat - Bojonegoro No.249	-7.11956	112.14974	8	f
+Depot 333 Chinese Food - Halal	Jember	-8.18011	113.68076	8	f
+Depot Mie P. Nonong	Jl. DR. Setiabudi No.149, Kediri Kota	-7.81982	112.01054	8	f
+Depo Pager Wojo	Jalan Basuki Rahmad, Sukorejo, Kec. Lamongan	-7.11997	112.40907	8	
+Taman Depo	Dadapan Sumberejo Ngasem, Kediri Kabupaten	-7.81021	112.06090	8	
+Bank BRI UNIT Depok	Jl. Solo - Purwodadi No.7, Grobogan	-7.14351	110.90295	8	a
+Depot bakso endang	Pasar DTC- Wonokromo, Surabaya	-7.34528	112.72488	7	f
+Depot Nasi Pecel Mekar Sari	Jl. HOS. Cokroaminoto No.25, Bojonegoro	-7.17127	111.86761	7	f
+Depot Anda	Jalan Gatot 64, Surabaya	-7.23919	112.73238	7	f
+Depot Fumantang	Jl. Raya Darmo Permai I No.49, Surabaya	-7.28171	112.69591	7	f
+Depo Syafi	Jalan Raya Medokan Sawah, Surabaya	-7.33009	112.79501	7	s
+Depot Sate dan Gule Tenang	Jl. Raya Kediri - Plosoklaten No.99, Kediri Kabupaten	-7.81056	112.04843	7	f
+Roi Depo Air	Jl. Sersan Kko Harun No.18, Kediri Kota	-7.80987	112.02241	7	
+Depo Meratus Tambak Langon	Tambak Langon Surabaya	-7.23127	112.67202	7	
+Depo Aroma Malang	Jl. Yulius Usman No.7A, Malang Kota	-7.98647	112.62785	7	
+Pusat Rakit Depo Air Minum - CV SULIN GROUP	Lumajang Tailor, Jalan Mahakam 93	-8.14731	113.23930	7	a
+Gunung Depok	Lumajang	-8.17333	113.01973	7	
+Depot WD	Jl. Genteng Besar, Surabaya	-7.25869	112.74039	7	f
+Depot "anda" Uceng 2 Kanigoro	Jln. Kusuma Bangsa ( Depan PolSek Kanigoro ), Blitar	-8.13036	112.21884	7	f
+DEPO PELNI Logistics	Jalan Sarwajala 10, Surabaya	-7.22301	112.73858	7	
+Depo Mister Tukang	Jl. Sumedang No.150, Malang Kabupaten	-8.13463	112.56734	7	
+Depot Si Doel	Bojonegoro	-7.17277	111.65861	7	f
+Depot JN	No. 6, Jalan Jemursari Timur Blok JN, Surabaya	-7.32699	112.74344	7	f
+Depot Indah Jaya	Jl. Trunojoyo No.2-5, Malang Kota	-7.97865	112.63715	7	f
+Kali Depok (vattendrag i Indonesien, Jawa Timur)	Ponorogo	-7.97278	111.50417	7	
+Depot Bening Stasiun Probolinggo	Jl. KH. Mas Mansyur No.48, Probolinggo	-7.74282	113.21820	7	f
+Depot Air Minum Isi Ulang Satria	Jl. Tawi Karangjati Pandaan No.143, Pasuruan	-7.66438	112.69956	7	
+Sari Rasa Depot	Jalan Dharmawangsa 63, Surabaya	-7.27274	112.75655	7	f
+Depot Rawon Rambi	Jalan Mawar 58a, Jember	-8.16477	113.70219	7	f
+Desa Depok Pe	Depok Pelas, Udanawu	-8.00570	111.97589	7	
+Depo Kereta Blitar	Jalan Mastrip 2, Blitar	-8.10199	112.16320	7	
+Depot Gito	Jl. Wonorejo II No.130, RW.04, Surabaya	-7.26747	112.72999	7	f
+Depo Samas	Jalan Kalimas Baru 54, Surabaya	-7.21933	112.73647	7	
+Depot Gang Djangkrik	Jalan Borobudur, Malang	-7.94044	112.63857	7	f
+Depot Citra Rasa	Jl. Diponegoro No.24, Madiun Kota	-7.62397	111.53216	7	f
+Maniora Depo	Jl. Bali No. 321, Blitar	-8.11322	112.17728	7	
+Depot Ratu Sambal	Jl. Kolonel Sugiono No.30, Banyuwangi	-8.22346	114.37215	7	f
+Depot Bu Hj. Sulastri Kare Kambing dan Sapi	Jl. Ngaglik No.43, Surabaya	-7.24902	112.75285	7	f
+Depot Sarimina	Jalan Raya Buleleng - Gilimanuk	-8.14308	114.61786	7	f
+Depot Air Minum / Isi Ulang Rahel	Jalan Anggrek 26a, Madiun	-7.61947	111.52715	7	
+Depot Surya Hj Aliyah	Jl. Raya Sumorame No.8, Sidoarjo	-7.49401	112.71089	7	f
+Depo SPIL JAPFA-SBY	Jalan Laksamana M Nasir 17, Surabaya	-7.21852	112.72783	7	
+Depot Tip Top Special Nasi Timbel	Jalan Puncak Indah Lontar 2, Surabaya	-7.28959	112.67557	7	f
+Depot Tugu Ijo Sukosari	Jalan Raya Danyang RT. 1 RW. 1 Bangunsari, Ponorogo	-7.80308	111.46019	7	f
+Depot SopoNyono	Jalan Ahmad Yani, Jember	-8.16988	113.70377	7	f
+Depot Gloria	Hercules 7B, Kecamatan Kartoharjo	-7.63350	111.53973	7	f
+Depot Bu Anis	Surabaya Sukomoro, Kecamatan Sukomoro	-7.60244	111.94414	7	f
+Depot Bunda Prasmanan	Jl. Raya Kerek No.88, Dusun Sumbermulyo, Margomulyo, Kec. Ke, Kecamatan Kerek	-6.88856	111.88818	7	f
+Depot Goyang Lidah	Bukit Cemara Tidar, Malang	-7.95462	112.59225	7	f
+Depot Mie Sahadja	Jl. Sigura Gura V / 23, Kecamatan Lowokwaru	-7.95689	112.60873	7	f
+Bakmi Chāo Guò Depot	Jalan Mundu 40, Bareng, Klojen, Malang City, East Java	-7.97407	112.61353	7	f
+Depot Hermon 2	Jalan Mundu 2, Malang	-7.97408	112.61572	7	f
+Depot Kanton	Jl. Brigjen Slamet Riyadi No. 75, Malang	-7.97026	112.62864	7	f
+Depot 74	Jl. Brigjen Slamet Riyadi No. 74, Malang	-7.96456	112.62756	7	f
+Depot Pilihan Rakyat	Jl. Ciliwung no. 55 G, Kecamatan Blimbing	-7.95388	112.64401	7	f
+Depot Malang Kuliner	Jl. Tumenggung Suryo 143C	-7.95812	112.64345	7	f
+Depot Sate Gule Browijoyo	Jl. Brawijaya 290 B, Mojokerto	-7.47606	112.42888	7	f
+Depot Seafood Bu Yudi	Jalan Petinggi, Sisir, Batu, Batu City, East Java	-7.87402	112.52917	7	f
+Depot Mila	Jl. Raya Kemangsen, Krian	-7.41397	112.56917	7	f
+Depot Jepun	Simpang Tambora, Sukun	-7.96837	112.61182	7	f
+Depot 88 Baru	Puncak Mandala, Kecamatan Sukun	-7.96673	112.61063	7	f
+Depot Kalysta	QVC5+3JRJl. Raya, Ngraseh, Dander, Kec. Dander, Kabupaten Bo, Kecamatan Dander	-7.22981	111.85905	7	f
+Depot Gaiding - Swikee Mantab	Jalan Hayam Wuruk 78, Bojonegoro	-7.14710	111.88596	7	f
+Depot Gloria	Jl. Imam Bonjol, Sidoarjo	-7.41140	112.57695	7	f
+Depot Kayutangan	Jln. Basuki Rahmad 6C-10, Malang	-7.97699	112.63432	7	
+Depot Tdm	Raya Tidar, Kecamatan Sukun	-7.96488	112.60348	7	f
+Depot Naga Kembar - Spesial Mangut	Jl. Cokroaminoto gg IV / 04, Kecamatan Klojen	-7.97253	112.63612	7	f
+Depot Tahu Lontong	Jalan Lukman Hakim No. 7, Tuban	-6.90007	112.05994	7	f
+Depo Air Segar Biru	06/01 bongkot, Kecamatan Peterongan	-7.51062	112.28690	7	s
+Depot Siokee Siobak "59"	jalan gatot subroto 11d, Malang	-7.98389	112.63702	7	f
+Depot Anugerah	Jl. Candi Bajang Ratu II No. 2, Malang	-7.94455	112.63871	7	f
+Depotfavourite	Jalan Panglima Sudirman 3, Batu	-7.86999	112.52180	7	f
+Sate Hotplate-Depot Makmur	Jalan A Yani 42, Pasuruan	-7.65452	112.68852	7	f
+Depot Gedoeng Woloe	Jl. Soekarno Hatta No. 58, Pasuruan	-7.63742	112.90279	7	f
+Depot 3S	Jalan Sarirogo 18, Sari Rogo, Kec. Sidoarjo, Kabupaten Sidoa	-7.42673	112.68121	7	f
+Depot Al Khasanah	Jalan Taman Pd. Jati, Sidoarjo	-7.36915	112.69504	7	f
+Depot Indo Bakso Pak Yanto	Jl. Ki surya jati utara RT.20/07 kedungturi taman, Sidoarjo	-7.36881	112.69624	7	f
+Depot Saraswati	Jl. Raya Juanda no 9, Sidoarjo	-7.38025	112.73731	7	f
+Depot Bu'c	Jl. Raya Balongpanggang No 37, Kabupaten Gresik, Jawa Timur.	-7.26758	112.44868	7	f
+Depot Oma Lieke (Masakan Khas Manado)	Taman Puspa Raya Square, Kecamatan Sambikerep, Surabaya	-7.27653	112.64481	7	f
+Depot Barokah	CitraLand Fresh Market Food Court, Kecamatan Sambikerep, Surabaya	-7.27597	112.64555	7	f
+Depot New Karimun	CitraLand Fresh Market Food Court, Sambikerep, Surabaya	-7.27580	112.64548	7	f
+Depot Devi Gudeg Jogja	CitraLand Market Food Court, Kecamatan Sambikerep, Surabaya	-7.27585	112.64545	7	f
+Depot Ny. Rita	Jl. Raya Sukomanunggal Jaya BB-31, Kecamatan Sukomanunggal	-7.26889	112.69437	7	f
+Depot Pak Qomar	Jl. Raya Lontar No. 46, Surabaya	-7.28196	112.65915	7	f
+Depot Berkat Pangsit Mie Ujung Pandang	Jl. Raya Kupang Indah depan 33, Kecamatan Dukuhpakis	-7.27786	112.70412	7	f
+Depot Soto Banjar Achmad Jais	Jl. Raya Kupang Baru 42, Kecamatan Sukomanunggal	-7.27905	112.70245	7	f
+Depot 3m Makassar	Jl. Raya Darmo Permai 1/60, Surabaya	-7.28201	112.69592	7	f
+Depot Rujak Cik Hwa	Jl. Darmo Permai Selatan I Kav. 68, Surabaya	-7.28350	112.69308	7	f
+Depot Soto Banjar	Jl. HR. Muhammad No. 237, Surabaya	-7.28637	112.70009	7	f
+Depot Bu Yuni	G Walk, Kecamatan Sambikerep	-7.28847	112.65549	7	f
+Depot 88 Abie	Ruko Taman Gapura F-5 (G-Walk), Surabaya	-7.28835	112.65537	7	f
+Depot Karimun Jawa	Jl. Sentra Taman Gapura No.15, Lontar, Kec. Sambikerep, Sura, Kecamatan Sambikerep	-7.28584	112.65524	7	f
+DJAWARASA by Depot Sari	Ruko Taman Gapura, Citraland Blok C no. 17, G-WALK, Lontar, 	-7.28661	112.65560	7	f
+Depot Manado Oma Lieke	Ruko G Walk W2/23, Kecamatan Sambikerep, Surabaya	-7.28510	112.65639	7	f
+Depot Djogja	CitraLand, Kecamatan Lakarsantri, Surabaya	-7.29882	112.66010	7	f
+Depot Yogya	Jl. Dukuh Kupang XXV No.33, Dukuh Kupang, Kec. Dukuhpakis, Surabaya	-7.28036	112.71018	7	f
+Kangen Water Surabaya Pusat (Depo Kangen Water)	Jalan Muria No 6 (Tidar), Surabaya	-7.26056	112.71821	7	f
+Depot Dindon Chinese Food	Jl. Kanwa 9, Kecamatan Wonokromo	-7.28468	112.73103	7	f
+Depot Tepak Temen	Jalan Kalimantan, Manyar	-7.14253	112.61457	7	f
+Depot Ketje	North West Boulevard NV-5 No. 33, Surabaya 60195, Kecamatan Pakal	-7.25414	112.62302	7	f
+Depot Nikmad	Ruko CL-1 No. 20, Green Hill CitraLand Utara, Kecamatan Benowo	-7.25921	112.63274	7	f
+Depot Pitulas	Ruko Palma Grandia RG-1 No.5, Kecamatan Benowo	-7.25480	112.63181	7	f
+PT Pertamina (Persero), LPG & Gas Products Reg.V, Depot LPG Tanjung Pe	Nilam Barat 37, Surabaya	-7.21644	112.73293	7	
+Depo Galvalum	Jalan Kalisosok No.37, Pabean Cantian	-7.23255	112.73425	7	
+Depo Bangunan	Jl Rajawali, Kecamatan Krembangan	-7.23584	112.73222	7	
+Depot TIDAR LIMA	Jalan Tidar No.16B, Surabaya	-7.25789	112.73241	7	f
+Depot Gloria	Jl. Tidar, Kecamatan Sawahan	-7.25814	112.73257	7	f
+Depot Rawon MM Malang	Jl. Kartini, Tegalsari	-7.27969	112.73911	7	f
+Depot Kartika Sari Penyetan	Foodcurt taman bungkul, Surabaya	-7.29147	112.74078	7	f
+Depot Restu	Jl. Barata Jaya (Bratang Jaya) 20, Gubeng	-7.29892	112.75719	7	f
+Depot Celebes	Ngagel Jaya Selatan, Surabaya	-7.29313	112.75310	7	f
+Depot Soto Banjar Pak Kumis	Jl. Ngagel Jaya Barat No. 26, surabaya	-7.28882	112.75208	7	f
+Depot Mak Ay	Taman Asri Ruko Palm Square TF-12, Kecamatan Waru	-7.34350	112.77048	7	f
+Depot Kwetiau Medan Shan-Shan	Jl. Rungkut Asri RL 2E No. 22, Surabaya	-7.32554	112.77519	7	f
+Depot Serri	Jl. Rungkut Asri RL III/9, Surabaya	-7.32519	112.77573	7	f
+Depo Bangunan	baruk, Kecamatan Rungkut	-7.31055	112.77522	7	
+Depot Gudeg BU HAR	Jalan Dharmahusada, Surabaya	-7.27204	112.78078	7	f
+Depot Acu Aling	Dapuan Bendungan 3 No 1, Surabaya	-7.22928	112.73520	7	f
+Depot Vegetarian Surabaya	Jalan Jalan Genteng Sayangan 3, RT.003\u002FRW.07, Genteng, 	-7.25681	112.74117	7	f
+Depot Tanjung Api	Jalan Walikota Mustajab, Kecamatan Genteng	-7.26005	112.74522	7	f
+Depot Tip - Top	Pasar Atum, Tahap II Lt. 2, Surabaya	-7.24145	112.74455	7	f
+Kitty Depot	Jalan Bunguran 45, Surabaya	-7.24151	112.74413	7	f
+Depot Kurnia	Pasar Atum Mal Lt.4, Surabaya	-7.24250	112.74368	7	f
+Depot Nasi Madura Bu Fera 2	Jalan Jimerto 14\u002F1, Ketabang, Kec. Genteng, Surabaya	-7.25838	112.74875	7	f
+Depot63	Kusuma Bangsa 63E, Surabaya	-7.25157	112.74944	7	f
+Depot Scorpio	Delta Sari Indah AR-10, Sidoarjo	-7.35983	112.73746	7	f
+Depot Suka Ramai	Royal Residence B2 - 18, Kecamatan Wiyung	-7.31407	112.67928	7	f
+Depot Sari Rasa	Jl. Kutisari Indah Utara IX No. 18, Surabaya	-7.34020	112.75052	7	f
+Depot Angsa	Jalan Jetis Baru 1 no.49, Wonokromo	-7.30779	112.72953	7	f
+Depot Slamet	Jl. Kedungdoro 65, Surabaya	-7.26579	112.72991	7	f
+Depot 3.6.9 Shanghai Dumpling & Noodle	Jl. Raya Jemur Sari No. 101, Surabaya	-7.32127	112.74487	7	f
+PT Masaji Tatanan Container Depot Greges Jaya	Jalan Greges Jaya III No.2-4-6, Surabaya	-7.22513	112.69331	7	
+Depot Mie 55 & RM.Kartikasari	Jl.Menanggal No.6, Surabaya	-7.33909	112.72732	7	f
+Depot Rawon Malang MM	Jl. R.A. Kartini No. 139, Kecamatan Tegalsari	-7.27859	112.73199	7	f
+Depot Mie Pangsit Tenda Biru	Jl. Kayun No. 18, Surabaya	-7.27106	112.74585	7	f
+Depot Lezat	Jl. Jaksa Agung Suprapto No. 49, Surabaya	-7.25550	112.74677	7	f
+Depot Anifah	Jl. Gubernur Suryo, Gresik	-7.15271	112.65054	7	f
+Depot Pak Awi	Jl. Manyar Rejo III No. 51, Surabaya	-7.29851	112.76739	7	f
+Depot Mustika Rasa	Jl Gubeng Kertajaya IX no 46, Kecamatan Gubeng	-7.27562	112.75739	7	f
+Depot Soto Banjar Achmad Jais Cabang Merr	Jl. Dr. Ir. H. Soekarno, Surabaya	-7.33064	112.78087	7	f
+Depot Rawon bu Ary	Jl. Kutisari Utara No.47, Kutisari, Kec. Tenggilis Mejoyo, S, Kecamatan Tenggilis Mejoyo	-7.33320	112.74825	7	f
+Depot 3.6.9 Shanghai Dumpling & Noodle	Jl. Manyar Kertoarjo V No. 16, Surabaya	-7.27767	112.76579	7	f
+Depot Bu Rudy Kupang Indah	Dukuh Kupang, Kecamatan Dukuhpakis	-7.28240	112.70692	7	f
+Depot Nasi Empal Undaan	Jl. Klimbungan 4 no 27, Kecamatan Genteng	-7.24876	112.74554	7	f
+Depot Sate Cempe Leces	123 Jalan Raya Leces Krepangan Selatan, Kerpangan, Kec. Lece, Probolinggo	-7.75430	113.21590	7	f
+Depot Al Mutlik	Jl. KH. Mas Mansyur No. 94, Surabaya	-7.23255	112.74087	7	f
+Depot Margo Nyaman	Jl. Pasar Kembang, Surabaya	-7.34605	112.73972	7	f
+Depot Wong Madiun	Jalan Wiguna Tengah I 27, Surabaya	-7.33477	112.79981	7	f
+Depot Dupa	Jl.dukuh pakis 1/5, Surabaya	-7.28795	112.70944	7	f
+Depot Mierah	Kendangsari II 40 YKP, Surabaya	-7.32655	112.74424	7	f
+Depot Jaya	Jalan Pemuda 27, Surabaya	-7.26301	112.74784	7	f
+Depot Bu Leny (LN)	Jl. WR. Supratman No. 56, Probolinggo	-7.75055	113.22034	7	f
+Depot Juang 45	Pasar Tunjungan, Kecamatan Genteng	-7.26036	112.73914	7	f
+Depot Mie GNI Jember	Raya Panjang Jiwo Permai Kav AE, Surabaya	-7.31314	112.76627	7	f
+Depot Bu Puji	Jalan Medokan Asri Barat 18, Surabaya	-7.32949	112.79065	7	f
+Depot SATE Kambing H.Moch Roji. Kesamben Blitar	Jl.Raya Kesamben, BLitar	-8.14621	112.36439	7	f
+Depot Barokah	Jl Raya Tempeh, Kecamatan Tempeh	-8.20491	113.17497	7	f
+Depot Semeru	Jalan Semeru 27, Malang	-8.23449	112.87849	7	f
+Depot Barokah	Jalan Wahidin Sudirohusodo 14, Tulungagung	-8.05548	111.91798	7	f
+Depot Mbak Mi	jl. Pangeran diponegoro, tulungagung	-8.07327	111.90721	7	f
+Depot Sedap	Jl. DR. Wahidin, Blitar	-8.09841	112.16858	7	f
+Depot Anda	Jl. Laks. Martadinata, Malang	-7.98856	112.63506	7	f
+Depo pasir SARI BUMI	nguneng, puhpelem, wonogiri	-7.77322	111.27607	7	
+Depot Jamu Abumanto	Jalan Purwantoro Bulukerto 19, Wonogiri	-7.84518	111.26192	7	
+Depot Gringsing	Jl. Mayjend Sutoyo No 70, Kecamatan Ponorogo	-7.84842	111.48078	7	f
+Depot Sate Ayam Yanto	Jl. Pilang Sari No. 55, Ponorogo	-7.86859	111.47117	7	f
+Depot mie "Mitra" depan Gikie Kediri	Jl. Monginsidi 31, Kediri	-7.81419	112.00853	7	f
+Depot Mitra	Jl. Monginsidi 29-31, Kediri	-7.80345	112.09486	7	f
+Depot Kue Bu Cicik	Jalan Tapak Siring No. 30, Surabaya	-7.26354	112.75333	7	f
+Depot Madiun Masakan Khas "Bu Rudy"	Jl. Dharma Husada No. 140, Surabaya	-7.26717	112.76986	7	f
+Depot Singaraja Pak Gede	Ruko San Antonio N1 No. 182, Kalisari, Kec. Mulyorejo, Surab, Kecamatan Mulyorejo	-7.26542	112.80479	7	f
+Biru Depo Air Minum - Mulyosari	Raya mulyosari, Surabaya	-7.27104	112.79700	7	
+Depot Hongkong	Ruko San Diego, Jl. Kalisari Permai I no 77, Kecamatan Mulyorejo	-7.26932	112.80717	7	f
+Depot GOLDEN YEN	Jl. Raya Babatan Pantai No. 23, Surabaya	-7.25363	112.79260	7	f
+Depot “Lezat“	Jl. Kapas Krampung No. 107, Surabaya	-7.25057	112.76569	7	f
+Depot Babi Guling	Jalan Karang Empat Besar 3, Ploso, Tambaksari, Surabaya, Eas	-7.25026	112.76866	7	f
+Depot Imanuel Chinese Food	Jalan Karang Empat I 19, Ploso, Kec. Tambaksari, Surabaya	-7.24995	112.76890	7	f
+Depot King CinCau	Jalan Lebo Agung II 50, Surabaya	-7.24857	112.77502	7	f
+Depot Sate Mufakat	Jl. Hasyim Ashari 25, Sampang	-7.10542	113.31995	7	f
+Depot Asia	Jl. Dr. Sutomo, Banyuwangi	-8.21536	114.37091	7	f
+Depot Akur	Jl. Trunojoyo, Madiun	-7.64128	111.51792	7	f
+Depot Titin Khas Trenggalek	Jl Raya Banyuwangi Situbondo, Kecamatan Kalipuro	-8.11547	114.40109	7	f
+Depot Mie Ayam Wonogiri	Jalan Diponegoro, Magetan	-7.56950	111.42036	7	f
+Depot Lalapan Mbak Siti Kenanga	Jalan Kenanga, Jember	-8.16911	113.69429	7	f
+Depot Ria	Gg. 6 No.15, Tembaan, Kepatihan, Kec. Kaliwates, Kabupaten J	-8.17266	113.69705	7	f
+Depot Mie Pangsit Karimata	Jl. Karimata 9A, Jember	-8.18167	113.71677	7	f
+Depot Jawa Timur	Jl. Gatot Subroto no.10, Jember	-8.17306	113.70305	7	f
+Depot tiga	Jalan Kejawan Lor 1 Stand 14, Kedung Cowek, Kec. Bulak, Surabaya	-7.22542	112.78693	7	f
+Depot Jasmine	Belakang smasa, Kecamatan Sumbersari	-8.17856	113.70856	7	f
+Depot Kurnia, Ponteh	Jl. Raya Sumenep, Pamekasan	-7.13479	113.56213	7	f
+Depot Anda	Jl. Gatot Subroto 31, Jember	-8.17281	113.70069	7	f
+Depot "BAMBS"	Jl.Raya Pasar Legi 217 (Depan Pasar Barat), Kabupaten Magetan	-7.56259	111.44915	7	f
+Depot KiTA	JL.Kalimantan No.13, Blitar	-8.10086	112.17437	7	f
+Depot Slamet	Jalan Prambanan No. 1A, Surabaya	-7.25916	112.75610	7	f
+Depot Asih	Jalan Gajah Mada 234, Kaliwates, Kec. Kaliwates, Kabupaten J	-8.18161	113.67310	7	f
+Depot Anda	Jl. KH Sidiq, Jember	-8.17958	113.69344	7	f
+Depo Bangunan Raja	Jalan Rajawali 53G, Surabaya	-7.23537	112.73524	7	
+Depot Tepak Temen	Jl. Kalimantan No.25-27, Gresik	-7.13727	112.61705	7	f
+Depot Ijo Royo-Royo	Jl. Sudarno No.34, Batu	-7.87361	112.52050	7	f
+DEPOK Selatan	Grobogan	-7.14648	110.90241	7	
+Depot Oen	Jl. Kartini No.34, Sidoarjo	-7.44734	112.72209	7	f
+Depo Oli Pertamina Pasarturi Surabaya	Surabaya	-7.24607	112.72955	7	c
+Depo Arsip Kabupaten Probolinggo	Jalan Raya Dringu 81, Probolinggo Kabupaten	-7.76327	113.24043	7	
+Depot Madinah	No.1c, Jl. KH Mas Mansyur No.1, Surabaya	-7.23011	112.74029	7	f
+Depot Ayam Goreng Bu Rita	Jl. Panglima Sudirman No.107, Bangkalan	-7.02511	112.74959	7	f
+Gudang Aqua Depo Kediri	Jl, Mauni, Kediri	-7.82976	112.03835	7	
+Depot Subur	Jl. Waspada No.12, Surabaya	-7.24026	112.74425	7	f
+"Depot "Bu Sri""	Utara Polsek Plosoklaten, Kediri Kabupaten	-7.86160	112.15434	7	f
+Depot Anda	No Jl. Raya Gempol - Malang No.25, Pasuruan	-7.74881	112.73064	7	f
+Dicx Depo Tempursari	Jl.Pertiwi 15 Tempursari, Lumajang	-8.28536	112.97739	7	
+Depot Jamu Ramuan Arab Arrohmany	Pasar Tambin, Bangkalan	-7.10253	112.83089	7	h
+Depot Madiun Bu Rudy	Jalan Kupang Indah I 7, Surabaya	-7.28218	112.70694	7	f
+Depot Samsin	Jalan Brigjen Slamet Riadi 45 / 8, Malang	-7.96591	112.62811	7	f
+Depo Bebek	Jl. Raya Jelidro Bar. No.104, Surabaya	-7.26678	112.65629	7	f
+Depo Air Isi Ulang AbiAril	Jl. Rokan No.4, Surabaya	-7.29355	112.73386	7	
+Depot Wong Madiun	Jalan Rungkut Madya 193, Surabaya	-7.33311	112.77953	7	f
+Depot Selera	Jember	-8.20130	113.53305	7	f
+Puri Rasa Depot	Jalan Brigjen Katamso 132, Sidoarjo	-7.34924	112.74342	7	f
+Depot Rasatama Ngadiluwih	Kediri Kabupaten	-7.90279	111.98849	7	f
+PT. Unirama Duta Niaga - Depo Probolinggo	Probolinggo	-7.75022	113.19391	7	
+Depot Koin	Pakuwon City, San Antonio Shopping Street, N1-115, Surabaya	-7.26534	112.80602	7	f
+Depot Singaraja	Jalan Peneleh 132, Surabaya	-7.24972	112.74111	7	f
+Depo Emtycon Greges Jaya 2	Jalan Greges 2, Surabaya	-7.22766	112.68063	7	
+SS Special Chilli Sauce Depot	Jl. Raya Sengkaling No.150, Malang Kabupaten	-7.91710	112.58858	7	f
+Depo Surabaya Sejahtera. PT	Jalan Ikan Lumba-Lumba, Surabaya	-7.22618	112.72482	7	
+Depo Bata	Jalan Bumi Tegal Besar 10, Jember	-8.20255	113.68549	7	
+Depo Bogasari Probolinggo	Probolinggo	-7.78181	113.17319	7	f
+Depot Sate Gule Sroyo	Jl. Raya Dlanggu, RT.02/RW.01, Mojokerto Kabupaten	-7.56909	112.48403	7	f
+Depot 55 Terminal Bayuangga	Jl. Bromo Probolinggo	-7.76597	113.17426	7	f
+Depot Nasi Campur Pak Salim	Jalan Raya Mulyosari 115, Surabaya	-7.26230	112.80153	7	f
+Depot Seni Kirun Bagi Madiun	Madiun	-7.55028	111.54404	7	
+Bina Sarana Depo Bahari PT	Jalan Tambak Dalam Baru I 24, Surabaya	-7.24722	112.70776	7	
+Depot Mie Apong Sampurna	Jl. Kaca Piring No.35, Jember	-8.16673	113.68730	7	f
+Depot Pecel Madiun Bu Rusli 2	Jl.Raden Wijaya Mojosari, Mojokerto	-7.51868	112.55995	7	f
+Depot Soto Daging pak masrap	Jl. Demuk, Tulungagung	-8.10509	112.01279	7	f
+Depot SIANTAR	Jl. Raya Mulyosari No.94, Surabaya	-7.26313	112.79546	7	f
+Depot Ayam & Bebek Goreng Sawentar	Blitar	-8.11748	112.22255	7	f
+Depot Santo Yusup	Jl. Simpang Borobudur No.1A, Malang Kota	-7.93998	112.63853	7	f
+Cui Mie 87 Depot MasJo, Araya	Jalan Lingkar Blimbing Indah 1, Malang	-7.93700	112.66165	7	f
+Depot Bakwan Bogo	Jl. Tanjung Torawitan No.19, Surabaya	-7.22300	112.73059	7	f
+Depot Gai Sin	Jl. Soekarno - Hatta No.49, Jombang	-7.53737	112.25683	7	f
+Bina Sarana Depo Bahari PT	Jalan Tambak Madya Gang I 24, Surabaya	-7.25278	112.70229	7	
+Bina Sarana Depo Bahari PT	Jalan Tambak Dalam Baru I 24, Surabaya	-7.22734	112.66982	7	
+Depot Lakmar	Jl. Raya Surabaya - Malang No.12, Pasuruan	-7.77340	112.74484	7	f
+Depot Sate Ratna	Jl. Raya Tenggilis No.77, Surabaya	-7.32014	112.75425	7	f
+Sumber Depok	Jalan Raya Kendal 1, Ngawi	-7.56746	111.29066	7	
+Depo Tanto	Jl. Tj. Tembaga No.11, Surabaya	-7.22136	112.72247	7	
+Depot Pakde Agus	Wonogiri	-7.84449	111.25922	7	
+Depot Prasmanan Bu Sulis	Jl. Raya Selopuro, RT.4/RW.4, Blitar	-8.13828	112.30460	7	f
+Depo Isi Ulang SAE	Jl. Raya Meri No.485, Mojokerto	-7.47475	112.44788	7	a
+Depot Air Minum Hermon, Sragen	Jalan KH Agus Salim 7, Sragen	-7.43278	111.03281	7	
+Depot Putri Pertama	Jl. Panglima Sudirman, RT.2/RW.9, Jombang	-7.59241	112.12733	7	f
+Depot Mitra Rasa•Pak Man•Gading	Jl. Raya Gading Prambon, Sidoarjo	-7.47739	112.57185	7	f
+Depot Bismi Citra Rasa	Jl. Kutisari Utara VII No.38, Surabaya	-7.33366	112.74265	7	f
+Depot Wijaya	Bangkalan	-7.08786	112.88347	7	f
+Depot Nasi Campur Pojok Tambak Bayan	Jl. Rungkut Asri Tengah No.22B, Surabaya	-7.32943	112.77535	7	f
+Depot Mira	Jl. Raya Simpang Tiga No.100, Bedahan, Babat, Lamongan	-7.10068	112.17722	7	f
+Depot Gentong Mas	Jl. Mayjen Yono Suwoyo No.8A, Surabaya	-7.28200	112.68358	7	f
+Depot Natalia	Jl. Udayana No.61c, Jembrana	-8.35426	114.60764	7	f
+Depot Oriental	Jalan Sukowati 15, Ngawi	-7.40595	111.45210	7	f
+Klinik Gigi & Depot Sot	JL. Cemandi, RT. 007 RW. 02, Sidoarjo	-7.45180	112.71685	7	h
+Depot Rahayu Blauran	Ps. Blauran Baru, Lt Bawah LB 109, Surabaya	-7.25670	112.73332	7	f
+Depot Janur Kuning	Jl. Raya Surabaya - Malang No.16, Malang Kabupaten	-7.82926	112.69778	7	f
+Depot Jamu Rukaini	Sumenep	-7.04682	113.65675	7	
+DEPOT AIR MINUM Kinannti	Plupuh	-7.43573	110.88786	7	
+Depot Mahkota	Jalan A Yani 140, Malang Kota	-7.92440	112.63739	7	
+Pertamina Unit Pemasaran V Depot Kediri	Jl. Sultan Agung No.52, Kediri Kota	-7.82571	112.01492	7	
+Depot Berkat	Jl. Panjunan 2 No.178, Sidoarjo	-7.45901	112.71871	7	f
+Depot Lumintu	Jl. Tuban - Babat, Gesing	-6.96148	112.10147	7	f
+Depo Blp	Surabaya	-7.22165	112.74204	7	
+Depo Meratus,Jl. Tanjung Tembaga 5-7, Surabaya	Surabaya	-7.22005	112.72390	7	
+Depot Sari Asih	Jl. Sucipto, Situbondo	-7.70526	114.00617	7	f
+Depot Indah	Jl. Kesatriyan No.5, Surabaya	-7.30067	112.72871	7	f
+Depot Barokah Cab. Mbah Riman Kediri	Jalan Candi Trowulan 70, Malang Kota	-7.94124	112.63780	7	f
+Depo Remaja	Jl. Musi No.10, Madiun Kota	-7.63951	111.51849	7	
+Depot Podomoro	Jl. Kemuning No.16, Pamekasan	-7.16199	113.48449	7	f
+Depot Mahkota	Jalan A Yani 140, Malang Kota	-7.93171	112.64703	7	
+Depot Tidar Indah	Jl. Raya Dukuh Kupang No.133, Surabaya	-7.28644	112.71495	7	f
+Depot Pak Mei	Jalan Gayungsari Barat 10 17, Surabaya	-7.33759	112.71923	7	f
+Depot Mantap	Jalan Krukah Utara 26, Surabaya	-7.29297	112.75166	7	f
+Depo Pasir Selena Depa jaya sejahtera	Jalan Gembong-Pati 4	-6.74502	111.01526	7	
+Depot Sampurna	Jl. Tidar No.93L, Surabaya	-7.25718	112.72470	7	f
+Depot Sri Rejeki	Jl. Kedung Doro No.55, Surabaya	-7.26009	112.73261	7	f
+Depot Teratai Dan Kripik Singkong Teratai	Banyuwangi	-8.43816	114.18157	7	
+Depo Lokomotif Sidotopo	Jalan Sidotopo Lor 2, Surabaya	-7.23480	112.75581	7	
+Depo Pasir Selena Depa jaya sejahtera	Jalan Gembong-Pati 4	-6.73601	111.02009	7	
+Depot Bakso Planet	Jl. Ahmad Yani No.43, Ponorogo	-7.86788	111.40902	7	f
+Depo Meratus Prapat Kurung	Jl. Prapat Kurung, Surabaya	-7.21131	112.72669	7	
+Depot Marem	Plasa Gempol No.1-3 Jalan Raya Gempol Kel.Gempol Kec.Gempol, Pasuruan	-7.54891	112.69831	7	f
+Depo Sutorejo	Jl. Kalisari Timur, Surabaya	-7.25840	112.79475	7	
+Depot Andela	Jl. Rinjani No.56, Banyuwangi	-8.20109	114.37239	7	f
+Depot 369	Jl. Raya Jemursari No.101, Surabaya	-7.32124	112.74480	7	f
+Depo Air Minum Isi Ulang Lowra Lowry	Kawedanan	-7.69118	111.39962	7	
+Depot Palem - Natalia	Jalan Ahmad Yani 61, Jembrana	-8.35408	114.60831	7	f
+Depot Bu Mus	Jl. Pacar Keling No.11A, Surabaya	-7.25897	112.75625	7	f
+Depo Air Tirta Barokah	Madiun	-7.62469	111.54527	7	f
+Toko ANDA jajanan oleh2, aneka roti & depot Jamu	Jl.Bhayangkara 05 Gorang-gareng, Magetan (bedak pasar lama G, Malang Kabupaten	-8.15053	112.71345	7	f
+Sate Kambing Depot Mekar Sari Kalibokor, Surabaya	Jl. Pucang Sewu, Surabaya	-7.28425	112.75097	7	f
+Depot Gajah Mada	Sidoarjo	-7.45859	112.71754	7	f
+Depot Pojok	Jl. Jagir Wonokromo No.41, Surabaya	-7.30044	112.73827	7	f
+Depo Jaya	Jl. Panglima Sudirman No.155, Tuban	-6.89232	112.06110	7	
+Depo Sangkar RADJA Tulungagung	Tulungagung	-8.02599	111.92231	7	
+Depot Surya Jaya	Jl. Pemuda Timur No.98, Bojonegoro	-7.15263	111.89275	7	f
+Pasar Ngandon Depok	Grobogan	-7.14178	110.90453	7	
+Depot "Cak Kiis"	Jalan Kalasan 20, Surabaya	-7.25822	112.75759	7	f
+Depot Swike Ing Bojonegoro	Jl. Citraland Surabaya	-7.28855	112.65528	7	f
+Depot Teratai Dan Kripik Singkong Teratai	Banyuwangi	-8.38584	114.14548	7	
+Depot 29	Jalan Kemuning, Madiun	-7.62426	111.52551	7	f
+Depot Bubur Sukses	Jalan Pattimura 104, Kudus	-6.83083	110.85342	7	f
+Depot Anda	Jalan komodor Yos Sudarso 12, Pasuruan	-7.64040	112.91055	7	f
+Depot Asih Rawon SHEN Asli	Jl. Veteran No.17, Pasuruan	-7.64639	112.91655	7	f
+RM. Depot Tujuh, Mas Mansyur	Surabaya	-7.23234	112.74103	7	f
+Depo Arsip Kabupaten Probolinggo	Jalan Imam Bonjol 1, Probolinggo	-7.74786	113.21617	7	
+Depot sate gule	jl kiageng kutu depan pasar siman, Ponorogo	-7.87772	111.49253	7	f
+Depot Family	Blok UU No.1, Jl. Darmo Harapan Indah IV Blk. UU No.1, Surabaya	-7.26492	112.68423	7	f
+Depot Rawon Rambi	Jalan Mawar 58a, Jember	-8.16079	113.70506	7	f
+Depo genteng	JL MAYJEND SUNGKONO, Malang	-8.00570	112.64391	7	
+Depo Mentari No.68 Jlan Kalianak	Surabaya	-7.22776	112.70189	7	
+Depot Restu	JL. Panglima Besar Sudirman RT 003/RW004 Karangasem, Situbondo	-7.70870	113.98494	7	f
+Depot Devi Gudeg Yogya	Jl. Manukan Lor IV No.N No 15-17, Surabaya	-7.26017	112.66444	7	f
+Depot Songoyudan	Jalan Songoyudan 4, 20, Surabaya	-7.23531	112.74162	7	f
+Depo Cleo Jemursari	Jl. Raya Prapen No.10A, Surabaya	-7.31280	112.75612	7	
+Depot Sate & Gule Kambing Pak Eko	Puncu	-7.85582	112.24231	6	f
+DEPO Pertanian L.A Gallery	Jalan Mayor Damar 32, Malang Kabupaten	-8.16731	112.70982	6	
+Depot Sate Gule Bu Anna	Jl. Raya Ponorogo-Geger, RT.17/RW.3, Madiun	-7.75326	111.52728	6	f
+Depot Bu Tiek (Gado-Gado & Rujak Petis)	Jl. Pacar No.47, Ponorogo	-7.87242	111.47916	6	f
+Depot Delta Rasa	Jalan Perum Bluru Permai 12, Sidoarjo	-7.45068	112.73246	6	f
+Depot Restu	Jalan Mayjen Sungkono 243, Surabaya	-7.28638	112.71111	6	f
+Depot Jamu Bu Is	Jalan Griging Kidul 4, Kediri	-7.74473	111.95898	6	h
+Depot susu sapi segar	Jalan Simo Kalangan Baru 3, Surabaya	-7.26569	112.71214	6	
+Depot Sate Gule Abah Muchsin	Jl. Raya Ketegan, Sidoarjo	-7.34758	112.70186	6	f
+Depot Wijaya Demak Sate & Gule Kambing	Jl. Demak No.311, Surabaya	-7.23955	112.72045	6	f
+Depot Cipta Rasa Sidokare	Jl. Kutuk Barat Jl. Pd. Sidokare Indah No.294, Sidoarjo	-7.45892	112.70898	6	f
+Depot YS Bedjo Untung	Jl. Raya Porong No.55, Sidoarjo	-7.54250	112.69916	6	f
+Depo Air Isi Ulang Jeordy Tirta	Jl. Pasopati No.80, Madiun	-7.65804	111.51161	6	
+Gudang Garam Depo Mojokerto	Jl. Totok Kerot No.800, Mojokerto Kabupaten	-7.50751	112.43173	6	
+Depot Chi-Ki Bu Liem	Jalan Gubeng Kertajaya No.7c No. 20, Airlangga, Gubeng, Surabaya	-7.27641	112.75568	6	f
+Depot Mini Jaya	Ps. Blauran Baru, Jl. Kranggan Blk Lb No.61-63, Surabaya	-7.25685	112.73354	6	f
+Depot Mie Pak Plonto	Jalan Urip Sumoharjo, Ponorogo	-7.86502	111.46189	6	f
+Depot Tiga Rasa	Jalan Embong Kemiri 46, Surabaya	-7.26982	112.74644	6	f
+Depot Sandra	Ps. Surya Ps. Balongsari, Jl. Balongsari Tama IV, Surabaya	-7.25959	112.67832	6	f
+Depot Seruni	Jl. Gajah Mada No.68D, Mojokerto	-7.46509	112.43940	6	f
+Depot Gapuro	Jl. Malik Ibrahim No.39, Gresik	-7.16043	112.65665	6	f
+Rumah Makan Depot Yusri Beran	Jalan Ahmad Yani 461, Ngawi	-7.42489	111.44123	6	f
+Depot Simpang Tiga	Trenggalek	-8.04542	111.65568	6	f
+Depot Firdaus	Jl. Raya Sukomulyo No.9, Gresik	-7.13773	112.61916	6	f
+Depot Bu'Ne	Villa Sentra Raya 1, Surabaya	-7.28789	112.65054	6	f
+Depot J & J Jaya	Jl. Bubutan No.121 - 125, Surabaya	-7.24637	112.73701	6	f
+Depot Mirasa	Jl. Sultan Agung Gg. 3 No.47, Jember	-8.16934	113.69963	6	f
+Depot chinnesse food KUMALA	Jl. Raya Bebekan No.28, Sidoarjo	-7.34560	112.69981	6	f
+Depot Enna	Jalan Raya Sukosari, Malang Kabupaten	-7.77292	112.29688	6	f
+Depot Jimmy 88 Chinese Food Moslem	Raya Pasar Jl. Ahmad Yani No.14, Surabaya	-7.33503	112.72953	6	f
+Depot Chair	Jalan Raya Blumbungan, Pamekasan	-7.12090	113.49865	6	f
+Soto Depot Kita Hj. Supini	Jl. Laras Liris No.98, Lamongan	-7.11320	112.41613	6	f
+Depot Lima Satu	Ruko GL Square, Jl. Kedawung No.A9, RW.02, Malang Kota	-7.95273	112.63808	6	f
+Depo Lokomotif SBI KRD Surabaya Pasarturi	Jl. Lamongan No.1, Surabaya	-7.25074	112.72857	6	
+Depot Moro Seneng Cepitan	Jl. Willis, Blitar	-8.09702	112.16125	6	f
+Depot Finda	Jl. Kertorejo No.3, Malang Kota	-7.95020	112.60909	6	f
+Depot Lezat	Jl. Kendalsari Selatan PCE Rk 22, Surabaya	-7.31425	112.78415	6	f
+Depot Rujak Cingur Mentawai	Jl. Mentawai No.56, Malang Kota	-7.99125	112.62701	6	f
+Depot Mbak Puji	Jln raya madiun - pnorogo	-7.79029	111.51802	6	f
+Depot Probolinggo Asri	Jalan Tongas 39, Probolinggo Kabupaten	-7.72491	113.09352	6	f
+Depo Bangunan	Graha Asri Sukodono Blok E No. 2, Kel. Pekarungan, Kec. Suko, Sidoarjo	-7.40940	112.67100	6	
+Sewatama Depo Gresik	Jl. Mayjend Sungkono Gg. XIV No.3A, Gresik	-7.18756	112.63120	6	
+Depot Sari Asri	Terminal, Situbondo	-7.73417	113.69250	6	f
+Depot Soto PAK SAREH	Jl. Kedung Cowek kapas Madya Baru No.117, Surabaya	-7.23751	112.77074	6	f
+Depot Lumayan Jaya - G Walk Citraland	Jl. Niaga Gapura No.7 Blk i no 6, Surabaya	-7.28942	112.65499	6	f
+Depot kaldu pakong	Jl. Segara No.depan, Pamekasan	-7.16117	113.47728	6	f
+Depot Chinese Food Sukodono	Sidoarjo	-7.41580	112.67416	6	f
+Depo Air Sehat A1KO	Jl. Taman Permata Indah No.AB-20, Pasuruan	-7.59239	112.77007	6	
+Depot Kikil Hj Rosida	Situbondo	-7.68534	113.99153	6	f
+Depot Kenes	Jl. Raya Sudimoro No.46, Malang Kabupaten	-8.12784	112.67648	6	f
+Depot Sari Jaya	Jalan Medokan Ayu, Surabaya	-7.33324	112.79239	6	f
+Depot Sudi Mampir	Jalan Raya, Sampang	-6.89383	113.28893	6	f
+DEPO KUTUS KUTUS Jember	Kec. Kaliwates Kel. Jember Kidul	-8.16890	113.70200	6	h
+Depot Bu Arifin	Gg. V No.7, Surabaya	-7.33428	112.76910	6	f
+Depot Restu Makmur	Jl. Raya Pantai Prigi, RT.8/RW.2, Trenggalek	-8.28675	111.72382	6	f
+Depot Bang Faisol	Jl. Alun -Alun Bangunsari Utara No.10, RT.007/RW.04, Surabaya	-7.23880	112.71808	6	f
+Depour Mak Novie	Jl. Pelabuhan No.52, Samaudin, Jangkar, Situbondo	-7.72498	114.20956	6	f
+Depot Sate Mufakat	Jl. K.H. Hasyim Ashari No.25, Sampang	-7.19377	113.25108	6	f
+Depot Pring Ireng	National Rte 3, RT.10/RW.5, Trenggalek	-8.09638	111.75362	6	f
+Depot Nasi Campur Pojok Tambak Bayan	Jl. Niaga Gapura No.I 5, Surabaya	-7.28939	112.65511	6	f
+Es Bajigur Depot	Jl. Cokroaminoto No.77, Madiun	-7.63423	111.51958	6	f
+Depot Gentong Mas	Jl. Manyar Kertoarjo No.57, Surabaya	-7.28002	112.76903	6	f
+Depot Ayam Goreng Jakarta	Jalan Tidar, Surabaya	-7.25932	112.73438	6	f
+Depot Lorek Sate dan Gule Kambing	Jl. Ponorogo - Trenggalek, RT.4/RW.2	-7.95728	111.49396	6	f
+Depot Pangsit Mie Tjwan Fei	Jalan Raya Darmo Indah 8, Surabaya	-7.26385	112.68243	6	f
+Depot & Lesehan Mapan	Jalan Panglima Sudirman 1, Nganjuk	-7.60129	112.09675	6	f
+Depot Mie Pak Temon	Kediri Kota	-7.80926	112.01964	6	f
+Depo Ijo	Jl. Urip Sumoharjo No.147, Ponorogo	-7.86499	111.46857	6	f
+Depot Dua Bersaudara Seafood	Jl. Raya Tuban No.111, Lamongan	-6.86936	112.36452	6	f
+Depot Mitro Mie Pak Potro	Jl. Raya Mojoagung No.221, Jombang	-7.57047	112.34389	6	f
+Depot Arafat - H. Sholeh	Jl. Raya Pahlawan, Sidomulyo, Sidayu Kota, Gresik	-6.99233	112.56396	6	f
+Depo	PT. Unilever Indonesia, Surabaya	-7.29580	112.74058	6	
+Sate Gule Depot	Jl. Raya Tumpang No.2, Malang Kabupaten	-8.00705	112.76083	6	f
+Depot Sate Slamet	Blitar	-7.98470	112.13338	6	f
+Depot Mie Gendut	Jl. Diponegoro No.97, Pasuruan	-7.64821	112.90576	6	f
+Depot Munir S - 12 Bungurasih	Jl. Letjend Sutoyo Terminal Purabaya Bungurasih Blok S - 12, Sidoarjo	-7.27320	112.74673	6	f
+"Depot Nasi Goreng "MAWUT""	Jalan Panglima Sudirman 57, Lamongan	-7.11165	112.41324	6	f
+Depot Ayam Bakar Trunojoyo	Jl. Trunojoyo No.57, Ponorogo	-7.86500	111.45821	6	f
+Depo Container Cdc 2, Surabaya	Jalan Tanjung Mas 112, Perak Barat, Krembangan, Surabaya	-7.22004	112.71954	6	
+Depot 15 Lombok Ijo	Jl. Sumatra No.9A, Magetan	-7.65240	111.32809	6	f
+Depot Joglo Ijo	Jl. Jatisari Besar I, Sidoarjo	-7.35974	112.71803	6	f
+Depot AW22	jalan deltasari indah, Sidoarjo	-7.36213	112.73754	6	f
+depo dkm	Jl. Dumar Industri No.18, Surabaya	-7.24218	112.68737	6	
+Depot Cak TO	Jl. Pregolan Bunder No.25, RT.002/RW.02, Surabaya	-7.26748	112.73795	6	f
+Depot Monginsidi	Ringinanom Gg. I Jl. Monginsidi No.16, Kediri Kota	-7.81863	112.01151	6	f
+Depot Soto Lamongan Asli Sharasa	Jl. Panglima Sudirman No.53, Lamongan	-7.11310	112.42133	6	f
+Depot Restu	Jl. Imam Bonjol No.8, Sidoarjo	-7.41142	112.57525	6	f
+Depot Rica Rica Mentok Bu Win Dasun	Jl. Raya Sampung No.53, Ponorogo	-7.83255	111.38968	6	f
+Depot Mie GNI	Jalan Manyar Kertoarjo 48, Surabaya	-7.27927	112.76564	6	f
+Depo Air Minum Biru	Jalan KNG Brotonegoro, Kav 2-3, Gresik	-7.14788	112.61600	6	f
+Depot Langgeng Barokah	Jalan Kalibutuh 15, Surabaya	-7.25567	112.72555	6	f
+Depot Tahu Telor	Jl. Aloon-Aloon Utara No.2, Madiun	-7.62828	111.51583	6	f
+Depot Pangsit Mie	Jalan Raya Darmo Indah 4, Surabaya	-7.26059	112.68481	6	f
+Depot Bakmie H. Moch. Martono	Jalan Raya Sedati Gede 68, Sidoarjo	-7.37544	112.76292	6	f
+Depot Mie 55	Jalan Brigjen Katamso, Sidoarjo	-7.35102	112.73245	6	f
+Depot Bams	Magetan	-7.55913	111.45066	6	f
+Depot Mie Rudy	Rest Area, Jl. Surabaya Sukomoro No.1, Nganjuk	-7.60227	111.94388	6	f
+Studio Merpatifm 96,90 Mhz Depok	Depok panggul trenggalek	-8.19077	111.45328	6	
+Depot 68	Jln Sunandar Priyo Sudarmo RK B No 6, Sidoarjo	-7.46829	112.71315	6	f
+Depot susu sapi Ganesha , Alun-alun Batu , Malang	Surabaya	-7.24975	112.73089	6	
+Depo Lokomotif Cepu	GANG DEPO, Blora	-7.15586	111.58797	6	
+Depot Es Sudi Mampir	Jl. Diponegoro No.15, Pamekasan	-7.15966	113.48138	6	c
+Depot Sederhana	Bangkalan	-6.93965	112.83510	6	f
+Depot Bu Aris	Jalan Raya Trosobo, Sidoarjo	-7.37564	112.64246	6	f
+Depot 51	Jalan Letnan Jenderal S Parman, Malang	-7.95195	112.63885	6	f
+Studio Merpatifm 96,90 Mhz Depok	Depok panggul trenggalek	-8.25000	111.45000	6	
+Depot Ikan Laut Dan Tawar Bakar Barokah Bunda	Jalan Veteran 137, Blitar	-8.10697	112.16778	6	f
+Depot Podo Seneng	Jl. Kyai Tamin, Malang Kota	-7.98927	112.63474	6	f
+Depot Mie Remaja	Jl. Gayungan PTT No.15, Surabaya	-7.33598	112.72884	6	f
+Depot Sate H. Amin	Jl. Teuku Umar No.43, Bojonegoro	-7.15266	111.88847	6	f
+Depot Jamu Sarang Gizi Tiga	Jalan Raya Solo-Ngawi, Pungkruk, Jl. Sidoharjo - Tanon No.16, Sragen	-7.43590	110.98705	6	f
+Depot mie tenda biru	Jl. Simpang Darmo Permai Selatan III No.64, Surabaya	-7.28138	112.68327	6	f
+Depot Sumatra	Pasar Senggol No, Jl. Arif Rahman Hakim Gresik No.122	-7.16517	112.64823	6	f
+Depot Kabul Bakso & Mie Ayam Kampung	Surabaya	-7.25118	112.72989	6	f
+DEPOT Mey mey	Citraland Fresh Market, Jl. Kalijaran No.34 Blk S, Surabaya	-7.27570	112.64532	6	f
+Depot Putri Kembar	Jl. Ikan Piranha Atas No.107, Malang Kota	-7.93331	112.64085	6	f
+Depot Anda	Jl. Rambipuji No.61, Jember	-8.27320	113.53738	6	f
+Depot Bu Marem	Jl. Wilis No.05, Nganjuk	-7.66061	111.86250	6	f
+Depot Zuka Zuka	Perumahan Gunungsari Indah Blok K7, Surabaya	-7.31737	112.70484	6	f
+Depot Gubeng	Jl. Raya Gubeng No.50, Surabaya	-7.27210	112.74791	6	f
+Depo Material	Griya Wage Asri 12A, Sidoarjo	-7.36511	112.71246	6	
+Depot 077	Jl. Patmosusastro No.40b, Surabaya	-7.28741	112.72974	6	f
+JaSem®Stores_DepoCheers&TravelAgent(JayaSempurna,U.D)	Jalan Keputran 44, Surabaya	-7.27647	112.74300	6	f
+Depot Restu	Jl. Sumatra No.24, Magetan	-7.65253	111.32677	6	f
+Depot Indo Bakso Pak Yanto	Jl. Ki Suryojati Utara No.82, Sidoarjo	-7.36097	112.69750	6	f
+Depot Bu Yanti	Jl. Gajah Mada No.63, Bojonegoro	-7.16372	111.88645	6	f
+Depot Citra Rasa Putra	Jalan Kutai 1B, Madiun	-7.63112	111.51932	6	f
+Depot Moro Kerso	Jl. KH Agus Salim No.31a, Tulungagung	-8.06004	111.90655	6	f
+Depot Petojo	Jalan Kidal 1, Surabaya	-7.26368	112.75378	6	f
+Depot Cak Jum	Jl. Kutisari Sel. XV No.95, Surabaya	-7.33832	112.74340	6	f
+Depot Sate Gule Bang Elias	Jalan Arief Margono 28, Malang Kota	-7.98560	112.62421	6	f
+Gili Bakwan Depot	JL. Bunguran 45 Psr Atoom Thp 3 St 1102-T, Surabaya, 60161	-7.24173	112.74367	6	f
+Depot Sate Gule Tangunan Hj. Ulfah	Jl. Raya Tangunan No.214, Mojokerto Kabupaten	-7.54730	112.46551	6	f
+Depo Air Minum Pujasera	Jalan Veteran 57, Kediri Kabupaten	-7.74874	112.18007	6	
+Depot Slamet	Jl. Kedung Doro No.65, Surabaya	-7.26040	112.73244	6	f
+Depot Gado Gado Barokah Stasiun	Jl. Wijaya Kusuma, Jember	-8.16625	113.70238	6	f
+Depot Terang	Jl. Airlangga No.23, Mojokerto Kabupaten	-7.51683	112.55783	6	f
+Depo Air Isi ulang RO - Dalton	Trenggalek	-8.04806	111.66932	6	
+Depot Mak Moer	Taman Gapura 14, Surabaya	-7.27320	112.74673	6	f
+Depot Sumber Rejeki dpn stasiun Bojonegoro	Bojonegoro	-7.16409	111.88667	6	f
+Depo Tanto II	Jl. Tj. Emas No.1, Surabaya	-7.22049	112.72210	6	
+Depot Mie Ayam Radja Cak Bambang	Gedang, Sidoarjo	-7.53594	112.69372	6	f
+Depot Mini Prasmanan	Jl. Dukuh Kupang Timur XIII No.50A, Surabaya	-7.28367	112.71657	6	f
+Depot Mie & Nasi Goreng Mbah Man	Jalan Stasiun 26, Kediri	-7.81694	112.01396	6	f
+Depot Sinchan	Jl. DR. Soetomo Pandaan - Tretes, Pasuruan	-7.65681	112.67873	6	f
+Depote Mbak Mi	Jl. Pangeran Diponegoro No.9, Tulungagung	-8.07231	111.90173	6	f
+Depot & Catering Cobain	National Rte 3 No.94, Tulungagung	-8.10366	112.00975	6	
+Suppliyer Terpal Kolam Ikan Bulat Depok	Jalan Masjid 12, Bojonegoro	-7.16288	111.88387	6	
+Depot Gurame Sks	jl. raya semboro no. 122, Jember	-8.21386	113.44620	6	f
+Depot Mie Agung Muslim	Jl. Ahmad Yani No.225, Surabaya	-7.33520	112.72994	6	f
+Depot Mie Jawa Sukomoro	Jl. Panglima Sudirman, Nganjuk	-7.60221	111.94495	6	f
+Depot Air Minum Isi Ulang Adit Tirta	Jl. Bendung Pondok Desa, RT.01/RW.04, Jawa	-7.43768	111.55497	6	s
+PT Depo Jangkar Pasifik	Jl. Tj. Tembaga No.12, Surabaya	-7.22066	112.72111	6	
+Depot PKL Mega Galaxy	Ruko Mega Galaxy 14A No.20, Jl. Sukarno Hatta No.19, Surabaya	-7.28230	112.78036	6	f
+Depot Ny. Candra	Jl. Delta Sari Indah No.H/06, Sidoarjo	-7.36485	112.73722	6	f
+Depot Jamu Lucky Jaya	jl.hasanudin latukan, Lamongan	-7.02227	112.32609	6	f
+Depo FKG UNAIR	jalan profesor doktor mustopo, Surabaya	-7.26422	112.75769	6	
+Depot Asih jaya Spesial Soto Lamongan	Sidoarjo	-7.43816	112.71852	6	f
+Depo Air Isi Ulang Segar Alami	Malang Kabupaten	-8.14690	112.55978	6	
+Margo City Mall Depok	Sidoarjo	-7.37530	112.79324	6	s
+Depok Utara	RT.08/RW.01, Grobogan	-7.14479	110.90277	6	
+Depot Wijen	Jalan Trunojoyo, Malang	-7.97677	112.63681	6	
+Depot Tenang Sate dan Gule	Jalan R. A. Kartini, Kediri Kabupaten	-7.71252	112.12970	6	f
+Cik An - Depot Sate Babi	Jalan Pecindilan 22, Surabaya	-7.24705	112.74709	6	f
+Depot Hongkong Mie Ujung Pandang	Surabaya	-7.26439	112.73064	6	
+Depo Air Minum Biru	Jalan Klampis Semolo Timur 72, Surabaya	-7.29930	112.77975	6	s
+Depot dan Lesehan Hj Sri Kalam	Jl. Raya Tanah Merah No.23, Bangkalan	-7.08811	112.88441	6	f
+Depot and Lesehan Tompo	Jl. Raya Mulyorejo No.1945, Malang Kabupaten	-7.86833	112.37728	6	f
+Depot Sate Kambing Dan Gule Elias	Jl. Arif Margono No.28a, Malang Kota	-7.98529	112.62448	6	f
+Depot SGP	Jl. Siwalankerto Permai I No.16 Blok A, Surabaya	-7.34128	112.74057	6	f
+Depo Keramik Hijau - Toko Keramik Toko Bangunan Jual Keramik Pati	Jalan Pati Tayu KM 12	-6.71128	111.05688	6	
+Depot Ikan Bakar Mbak Atun	Wisata Bendungan Lahor Karangkates, Blitar	-8.14297	112.45171	6	f
+Depot 389	Jl. Kyai H. Hasyim Ashari, Lamongan	-7.11913	112.41500	6	f
+Depot Gele	Jalan Raya Soekarno Hatta (Komp. BCA Lama) Blok B-3, Bangila, Pasuruan	-7.64050	112.91195	6	f
+Depot Anda	Jalan JenderalGatot SubrOtto IV 17, Jember	-8.17272	113.70186	6	f
+Depot Blenger - Chinese Food Super	Jl. Jaksa Agung Suprapto, Mangkujayan, Ponorogo	-7.86503	111.45778	6	f
+PT. Padma Tirta Wisesa - Depo Sidoarjo	Jalan Raya Taman Pinang 86, Sidoarjo	-7.45636	112.70354	6	
+Depot Bebek Tiga Putri	Jl. Jemur Ngawinan No.34, Surabaya	-7.32761	112.73357	6	f
+Depot REHANA	Banyuwangi	-8.14492	114.39886	6	f
+Depo Air Minum Zetta	Jalan Lumba Lumba 10, Jember	-8.18442	113.65762	6	
+Depot Cendrawasih	Jl. Kartini No.32, Mojokerto Kota	-7.46552	112.43037	6	f
+Depot Sejati Lestari	Jl. Raya Gajah, Lamongan	-7.11851	112.44825	6	f
+Depot Nasi Empal	Jalan Undaan Kulon 113, Surabaya	-7.24907	112.75046	6	f
+Depot Makan Bu Su'ud	Jl. P. Sudirman Mejuwet', Bojonegoro	-7.16299	112.04498	6	f
+Depot Cak Rio	Jl. Genteng Besar No.40, Surabaya	-7.25747	112.74120	6	f
+Depot Mie Ayam Bakso Soejoyo	Sragen	-7.42355	110.96775	6	f
+Depot Makan	jalan raya Madiun gorang Gareng (depan puskesmas pembantu (P	-7.66326	111.50253	6	f
+Depot Hongkong	Kompleks Pertokoan Ruko Delta Permai, Surabaya	-7.30980	112.76801	6	f
+Depot Moro Wareg	Madiun	-7.71971	111.50411	6	f
+Depot Kurnia	Jalan Candi Sewu 4, Malang Kota	-7.93894	112.63395	6	f
+Depot Mie Rudy	Rest Area 1, Nganjuk	-7.60114	111.93926	6	f
+Depot Mas H. Andi	Gang Pemenang 1 No.30, Kediri Kabupaten	-7.80847	112.04466	6	f
+Depot Mardhatillah	Wringin pasar, Depan indomaret, Bondowoso	-7.81866	113.75812	6	f
+Depot Tembakau Lumintu	\n\nXCRV+JG7, Domas, Nambak, Kec. Bungkal, Kabupaten Ponorog	-7.98455	111.47215	6	f
+Cik An - Depot Sate Babi	Jalan Pecindilan 22, Surabaya	-7.24696	112.74780	6	f
+Depot jamu JAMPIROGO	Blitar	-8.05161	112.10594	6	c
+Produsen Mie Basah & Depot Mie Ayam RATU Cabang Wage	Grand Royal Regency No.A1-06, Sidoarjo	-7.37735	112.70685	6	f
+Depot Nyonya	Pasuruan	-7.57097	112.70014	6	f
+Depot Kanton	Jalan Buring 25, Malang Kota	-7.97253	112.62868	6	f
+Depot Srikandi	Jalan Raya Ngawi-Solo, Gemarang, Watualang	-7.40288	111.40627	5	f
+Depot Cak Pan	Jl. Kedungsari, Surabaya	-7.26785	112.73637	5	f
+Depot Ayam Goreng Laris	Jl. Gatot Subroto No.31, Jember	-8.17278	113.70065	5	f
+DePoint Communication	Jl. Rungkut Mejoyo Selatan V No.18, Surabaya	-7.32316	112.76270	5	
+Yasmine Depot	Jalan Raya Tidar H1, Malang	-7.96642	112.60932	5	f
+Depot AcuAling	Gang Dapuan Bendungan III 1, Surabaya	-7.22958	112.73555	5	
+Depot Bakso Pak Dukut	Jl. Suropati No.34, Malang Kota	-7.97354	112.63451	5	f
+Depot Mie Pangsit Sejahtera	Jl. Raya Tenggilis No.95, Surabaya	-7.32055	112.76102	5	f
+Depot Purnama Katering Ngawi	Ngawi	-7.40060	111.45018	5	f
+Depot Ramona 2	Jl. Gajah Mada, Lumajang	-8.11378	113.22836	5	f
+Depo SPIL - Tambak Langon	Jl. Tambak Langon Indah No.11, Surabaya	-7.23041	112.67334	5	
+Depot 99	Jalan Jenderal Ahmad Yani 23, Jember	-8.16466	113.70274	5	f
+Depot kaldu Al-Ghozali sampang	Jalan Diponegoro 34, Sumenep	-7.00658	113.85828	5	f
+Depot sate ayam cak jhontor	depan pasar hewan / sai, Jl. Raya Kediri - Nganjuk, Kediri Kabupaten	-7.74580	111.96607	5	f
+Depot degan Ria	Jl. Demuk No.47, Tulungagung	-8.11643	112.01388	5	
+Depot Ayam Goreng Talangsari	Jl. KH Shiddiq No.127, Jember	-8.17732	113.69369	5	f
+Depo Air Minum Isi Ulang Fata Tirta	Trenggalek	-8.09551	111.74203	5	
+Depot Mekar Sore	Jalan Semeru, Madiun	-7.62861	111.51825	5	f
+Depot Tunggal (Bravo)	area Foodcourt Bravo Supermarket, Jl. Pemuda Timur No.37, Bojonegoro	-7.15309	111.89479	5	f
+Depot Pujasera Semanggi	Jalan Soekarno Hatta, Malang	-7.94663	112.61752	5	f
+Depot Air Isi Ulang Al-Aham	Jl. Kh Masyhadi No.2, Gresik	-6.99059	112.56597	5	f
+Peking Duck Depot Aming	Kediri	-7.80725	112.00877	5	f
+Depot Anugerah Spesial Sop Buntut	Jalan Raya, Probolinggo	-7.84663	113.22930	5	f
+Depot NIKMAT Jombang	Jombang	-7.53641	112.36099	5	f
+Depot Ayau	Jl. Raya Kendalrejo, RT.002/RW.006, Blitar	-8.08223	112.25043	5	f
+Depot Chinese Food Tanjung Anom	Blauran 3 No.4, Surabaya	-7.25692	112.73516	5	f
+Depot Wisma Raya	Jl. Raya Wisma Tropodo No.20, Sidoarjo	-7.35582	112.75893	5	f
+Bares. Depot	Jalan Raya Trosobo 15, Sidoarjo	-7.37457	112.63762	5	f
+Depot Kita	No.15, Jalan Raya Wisma Tropodo blok-Y, Sidoarjo	-7.35649	112.76385	5	f
+Depot Jamu Prima ABA	Jl. Rowo Mulya No.7, Banyuwangi	-8.14906	114.39953	5	c
+Suppliyer Terpal Kolam Ikan Bulat Depok	Jalan Masjid 12, Bojonegoro	-7.19207	111.92329	5	
+Depot Soto Banjar	Surabaya	-7.25307	112.73853	5	f
+MSC Depot Surabaya	Jalan Margomulyo 44, Surabaya	-7.23774	112.68552	5	
+Depot 31	Jl. Kalianyar No.mor 31, Surabaya	-7.24882	112.74840	5	f
+Depot Melati	Jl. Raya Madigondo, RT.03/RW.01, Magetan	-7.65034	111.50976	5	f
+Depot Bu Anis Sop Buntut Dan Sop Iga	Nganjuk	-7.60239	111.94346	5	f
+Depot Pak Min	Jl. Raya Goranggareng-Lembeyan, Magetan	-7.75703	111.40395	5	f
+Depot Sate Madura	Jalan Kertonegoro, Jember	-8.29498	113.62757	5	f
+Depot Gang Djangkrik	Jalan Mayjend. Sungkono 176-178, Surabaya	-7.29121	112.71769	5	f
+Depot Idola	Jl. Kendalsari No.4, Malang Kota	-7.94724	112.62534	5	f
+Depot Mie Ori	Jl. Pepaya, RT.71/RW.19, Kediri Kabupaten	-7.76608	112.20532	5	f
+Depot Harapan	Jl. Gajah Mada No.51, Batu	-7.87046	112.52522	5	f
+Depot Kasiyan	Jalan Doktor Sutomo 110, Madiun	-7.63015	111.52323	5	f
+Depot Dinar	Jalan Brawijaya, Indonesia, Malang	-7.98271	112.62993	5	f
+Depot Barokah (Wisata Waduk Selorejo)	Jln.Raya Selorejo Ngantang, Malang	-7.95494	112.63464	5	
+Depo Air Minum Biru Putat Jaya Sekolahan	Jl. Putat Jaya Sekolahan No.184-74, Surabaya	-7.27500	112.72048	5	
+Depot Bakmi Pak Giyo	Delopo, Madiun	-7.75841	111.52726	5	f
+Depot JengLi	Blitar Kabupaten	-7.98980	111.95905	5	f
+Depot Bu Bagio	Situbondo	-7.71127	114.01186	5	f
+Sate Babi Depot Bali	Jalan Dharma Wangsa 150, Surabaya	-7.27769	112.75600	5	f
+Depo Air Minum Rahmat Tirta	Katerban, Ngawi	-7.46584	111.22198	5	
+Depot MUNCUL	Jalan Raya Leces, Probolinggo	-7.81179	113.22563	5	f
+Depot Al Hamro	Sampang	-6.89760	113.13878	5	f
+Mbah Joyo Depok Timur	Grobogan	-7.14542	110.90500	5	
+Depot Putra Jezora	Perumahan Taman Jenggala Jl. Ir. H. Juanda No.08, Sidoarjo	-7.46607	112.71404	5	f
+Depot Dr. Sutomo	Jl. DR. Sutomo Gg. II A No.81, Gresik	-7.16145	112.64584	5	f
+Depot Kuncung	Jl. Gajah Mada No.44 rt16, RW.06, Sidoarjo	-7.36072	112.70377	5	f
+Depot Titis	Lamongan	-7.26773	112.35812	5	f
+Depot Sri Rejeki-Chinesse Food	Kedung Doro, Surabaya	-7.27587	112.73331	5	f
+Depot Slamet	Jalan Dharma Husada 6B, Surabaya	-7.26991	112.77853	5	f
+Depot Eko	Jl. Ahmad Yani No.19, Jember	-8.34760	113.60632	5	f
+Depot KARATE Bu Bakri	Jl. Jambu Raya, Bangkalan	-7.15535	112.71756	5	f
+Depot Djogja	Citraland Fresh Market, Jalan Kali Jaran S - 10, Surabaya	-7.27563	112.64568	5	f
+Depot Sedep Marem	Jl. RA. Kartini No.6, Jombang	-7.55497	112.23588	5	f
+Depo Pakan	Unnamed Road Selatan, Jawa	-7.92881	111.97701	5	
+Depot Lumintu	Gg. Ikhlas No.3-6, Tuban	-6.90189	112.06257	5	f
+Depot Vapor	Jalan Minak Koncar 19, Lumajang	-8.13627	113.21901	5	
+Depot Mie Ayam Pak Jhon	Jl. Sedayu No.19, Surabaya	-7.23534	112.72237	5	f
+Depot Hongkong Mie Congsim	Pasar Modern Puncak Darmo Permai, Jl. Raya Darmo Permai III , Surabaya	-7.27734	112.69126	5	f
+Depot Hongkong	Ruko pondok tjandra indah, Surabaya	-7.28371	112.77193	5	f
+Depot Cak Asmo	Perumahan Ruko Delta Fortuna 4, Sidoarjo	-7.30989	112.76740	5	f
+Depot Cita Rasa	Jalan Kedungdoro 68, Surabaya	-7.26467	112.73087	5	f
+Depot Sederhana Cak To	Jalan A Yani 47, Sidoarjo	-7.45067	112.71857	5	f
+Depo Indoeskrim Surabaya Sidoarjo Jombang	Bubur Ayam Jempolan Dsn. Sono Ds. Sidokerto Kec. Buduran, Sidoarjo	-7.42931	112.71309	5	
+Depot Remaja	Jl. Tambak Rejo Jl. Dupak Rukun No.37 Lt 1 Blok V Nomor, Surabaya	-7.24806	112.75854	5	f
+Tabungan Berjangka-Deposito Syariah-Deposito Berjangka-Tabungan Deposi	Jalan Raya 73, Malang	-7.95468	112.63332	5	
+Depot indah	Jalan Udayana, Jembrana	-8.35715	114.62341	5	f
+Depot Papi Fong	Jalan Citra Pinus Sambikerep 7, Surabaya	-7.27378	112.64098	5	f
+Cheff depot kitty	Jalan Jelidro 50, Surabaya	-7.26690	112.66219	5	f
+Disiko Jaya Depot	Jalan Trunojoyo 14, Malang	-7.97694	112.63702	5	f
+Depot Fajar	Jl. Patiunus, Kediri Kota	-7.81594	112.01843	5	f
+Depot Sate Om Bandi	warujayeng, Nganjuk	-7.64632	112.01434	5	f
+Depot Mie Mbak Eni	Jl. Imam Bonjol No.14, Lumajang	-8.13233	113.21455	5	f
+Depot Kusuma	Jl. Kyai Tamin No.28, Malang Kota	-7.98785	112.63123	5	f
+Depo Air Minum Fresh Moya	Jl. Sukorejo - Winong, Trenggalek	-8.03659	111.64949	5	
+Depot Soto Madura H. Dja'far	Jl. Rajawali, Sampang	-7.19737	113.24365	5	f
+Saudara Depot	Jalan Pucang Kerep 31, Surabaya	-7.23536	112.74117	5	f
+Depot Sulawesi	Jl. Perak Timur No.16, Surabaya	-7.23153	112.72887	5	f
+Depot Raja Tirta	Jl.muharto, Malang	-7.99029	112.64014	5	
+Depot Gresik	Jl. Raya Embong Baru No.27, Gresik	-7.06522	112.57583	5	f
+Depot Pak Kasin	Jl. Raya Lontar No.262, Surabaya	-7.28290	112.66269	5	f
+DEPOT MINI	Jl. Ki Ageng Gribig No.30, RT.01/RW.01, Malang Kota	-7.97353	112.67279	5	f
+Depot Mie Ayam Solo Pak Jo	Jalan Pemuda, Bojonegoro	-7.15335	111.89775	5	f
+Depot Ny. Tju	Jalan PB Sudirman, Banyuwangi	-8.43770	114.18241	5	f
+Depot 33	Jl. Dr. Wahidin Sudirohusodo, Gresik	-7.16679	112.60802	5	f
+Depot Sari Rasa	Jl. Diponegoro Paraaman Selata, Jl. Diponegoro Paraaman Sela, Situbondo	-7.70889	114.00894	5	f
+Depo Air Minum Tirta Sakura	Jl. Raya Juwana - Rembang, Pati	-6.71215	111.18389	5	
+Depot Sate Pak Brewok	Ruko Taman Gapura G Walk Citraland, E-11 Jl. Niaga Gapura No, Surabaya	-7.28754	112.65553	5	f
+Depot Echo39 Lumajang	Gajah Mada 9, Lumajang	-8.11443	113.22875	5	c
+Depot Echo39 Lumajang	Gajah Mada 9, Lumajang	-8.11940	113.22604	5	c
+Depot Langgeng	Jalan KH Mukmin, Sidoarjo	-7.40968	112.72115	5	f
+Depot Nyaman	Jl. Pasar Wisata Juanda Blok C No. 11, Sidoarjo	-7.37196	112.76392	5	f
+Depot Mie	Jl. Brigjend Pol. IBH Pranoto No.77, Kediri	-7.83240	112.04527	5	f
+Depot Mie Joglo	Ruko Sentra Niaga, Jl. Pd. Jati Pondokjati No.29 Blok AJ, Sidoarjo	-7.44193	112.70313	5	f
+Depot Jamu Seduh dan Herbal Mergosono	Jl. Kol. Sugiono Gg. 9B/82 Kel, RT.03/RW.01, Malang Kota	-7.99562	112.63524	5	f
+Ayam Goreng Kalasan Depot	Jalan Teuku Umar 21, Tulungagung	-8.06396	111.89824	5	f
+Depot 88 chinese food	Esberg W1-7, Malang	-7.96036	112.59917	5	
+Depot 73	Ruko Panglima Sudirman 44, Probolinggo	-7.75594	113.21728	5	
+Depot 73	Ruko Panglima Sudirman 44, Probolinggo	-7.75989	113.23008	5	
+Depot Madona	Jl. Raya Kedunglurah, Trenggalek	-8.10812	111.76572	5	f
+Depot Mater Dei	Jl. Jendral Panjaitan, RT.1/RW.12, Lumajang	-8.13460	113.22063	5	f
+Depot Nikmat	Jombang	-7.53800	112.26388	5	f
+Depot Kampung Tengah Mahkota Rasa	No Jl. Yos Sudarso No.6, Magetan	-7.65281	111.32918	5	f
+Depot Surya	Jl. Raya Batu Mulia No.14a/11, Gresik	-7.33529	112.64323	5	f
+Depot Bejo	Jalan Dharma Husada 36, Surabaya	-7.26661	112.76694	5	f
+Depot WS 7	Jl. Karya Tim. Wonosari No.7, Malang Kota	-7.94945	112.64203	5	f
+Depot Djogja	Jalan Citra Pinus Sambikerep 6, Surabaya	-7.27278	112.74657	5	f
+Depot Melati (Sentra PKL Indrapura)	Jl. Indrapura Raya No.1 Sentra PKL, Surabaya	-7.24384	112.73664	5	f
+Depot Afeda	Jalan Muria 8, Madiun	-7.62353	111.52341	5	f
+Depot Asmuni	Jalan Raya trowulan, Mojokerto Kabupaten	-7.53419	112.39791	5	f
+Depot Karunia	Jl. Raya Menganti No.35, Surabaya	-7.31290	112.70815	5	f
+Depot Pak Salim	Sampang	-7.20695	113.25220	5	f
+Depot Air Minum Qualala	Banyuwangi	-8.31344	114.05119	5	
+Depo Spil Prapat	Jl. Prapat Kurung Selatan No.148, Surabaya	-7.20942	112.73165	5	
+Depot5bintang	Jalan Nyai Ageng Pinatih 2, Gresik	-7.15404	112.65794	5	f
+Depot Trio M	Jl. Bratang Gede V No.55, Surabaya	-7.29969	112.75210	5	f
+Depot Mutiara Rujak Cingur Sidoarjo	Jl. Perum Pondok Mutiara No.6 Blok AA, Sidoarjo	-7.44681	112.69611	5	f
+Depot Pecel Bu Yati	Jalan Dharmahusada 48, Surabaya	-7.26635	112.76665	5	f
+Ayam Goreng Pemuda Depot	Jalan Arief Rachman Hakim 8, Ponorogo	-7.84351	111.47876	5	f
+Depot Mini Budi Djaya	Jl. Raya Ijen No.73, Mojokerto Kota	-7.45487	112.45081	5	f
+Depot Titin Khas Trenggalek	Jl. Pare Kandangan, Kediri	-7.82343	112.03097	5	f
+Coto Makasar Depot	Jalan Kalimas Baru 12, Surabaya	-7.21363	112.73412	5	f
+Depot Sederhana	Jalan Kakak Tua Samarinda, Malang Kabupaten	-7.83721	112.69781	5	
+Depot Riang	Jl. Kendung No.85, Surabaya	-7.25317	112.63503	5	f
+Depot Bebek & Ayam Kremes Galonan	Rembang	-6.73280	111.35450	5	f
+Depot Bakso Mie Ayam Mbak Kesi	Jl. Kendal Geneng, RT.06/RW.02, Jawa	-7.53614	111.36402	5	f
+Depot Jamu Yoyo	Jalan Gubernur Suryo, Magetan	-7.62774	111.37514	5	s
+Depot Ajai Kembang Jepun Porsi Jumbo	Ruko Taman Gapura, C- blok no.3, Jl. Niaga Gapura No.3, Surabaya	-7.28830	112.65559	5	f
+Depot GITO Surabaya	Jalan Kedung Doro, Surabaya	-7.26418	112.73965	5	f
+Depot Kediri Bu Sri	Jl. Raya Manyar No.24, Gresik	-7.12425	112.60723	5	f
+Depo banyu langit	Jl Alfalah Sugiharjo tuban	-6.89536	112.01859	5	
+Depot Hanafi	Jl. Ciliwung No.1, Jember	-8.16968	113.70385	5	f
+Depot ayam goreng Bu Kadir	Ambulu, Jember	-8.33536	113.60493	5	f
+Ngaglik Depot	Jalan Ngaglik 67-69, Surabaya	-7.24916	112.75227	5	f
+Depot andini ayam kremes wiyung	Jalan Raya Menganti 1, Surabaya	-7.31251	112.70708	5	
+depoteta	Jalan Pondok Rosan 52, Surabaya	-7.31508	112.68586	5	f
+Depo Temas	Surabaya	-7.22600	112.72339	5	
+Depot Karunia	Jalan Raya Kalanganyar, Surabaya	-7.39897	112.79963	5	f
+Bakso Jumbo Depot Sugik	jl. Raya Bungkal, Surabaya	-7.28327	112.66405	5	f
+Depot Bakso 99	Jalan balaikambang, Pamekasan	-7.16163	113.48363	5	f
+DEPO Bumi Wijaya Indorail (BWI)	Surabaya	-7.22156	112.73498	5	
+Depo NCL	Jl. Indrapura No.104, Surabaya	-7.22436	112.73676	5	
+Depot Bandung	Jalan Diponegoro, Pamekasan	-7.15963	113.48090	5	f
+Depot H.Romli	Jalan Kedungdoro 233, Surabaya	-7.26715	112.72966	5	f
+Soto Keppo Depot SMU	Jl. Raya Sumenep, Pamekasan	-7.13488	113.56534	5	f
+Depo air minum isi ulang NUR WATER	Jalan Gadang 7, Malang	-8.01794	112.62952	5	
+Depo Tanto Romokalisari	Jl. Tambak Osowilangun No.135, Gresik	-7.19891	112.64840	5	
+Depot Sederhana	Jl. Dr. Wahidin No.17, Blitar	-8.09801	112.16888	5	f
+Depot Soto Banjar	Jalan Kalijudan 25, Surabaya	-7.25467	112.78123	5	f
+Depot Ridho Prasmanan	Jalan Raya Baureno, Lamongan	-7.11457	112.15486	5	f
+Depot Semanggi Suroboyo	Jl. Bhayangkara No.19, Mojokerto	-7.47175	112.43256	5	f
+Depot Sumber Rejeki	Jalan Ngagel Jaya Selatan, Surabaya	-7.29520	112.76122	5	f
+Depot Jamu Herbal Mbah Pur	Jl. Raya Sawoo - Sriti, RT.03/RW.02, Ponorogo	-7.98306	111.58289	5	s
+Depot Pecel Madiun	Jalan Kamboja, Pamekasan	-7.16084	113.49209	5	f
+Depot Fajar	Jalan Bendungan Gedung Ombo, Malang Kota	-7.95906	112.61141	5	f
+Depot Pak Trisno	Jalan Bhayangkari 429, Sidoarjo	-7.54016	112.69136	5	f
+Depot Rizqi Kedungpring	Jalan Basuki Rahmad 19, Lamongan	-7.18221	112.19724	5	f
+Depot Maju Roso Bu War	Jl. Lettu Suwolo No.61, Bojonegoro	-7.14950	111.89926	5	f
+Depot Rawon Pak Pono	Jl. Kahuripan, RT.14/RW.5, Sidoarjo	-7.46534	112.71707	5	f
+Depot HTS (Pusat Oleh-Oleh)	JL.Raya Pandaan, Surabaya	-7.33958	112.73044	5	
+Depot Gubeng Pojok	Jl.gubeng pojok, Sidoarjo	-7.39190	112.76791	5	f
+Depot Aloha Asan	Jalan Raya Darmo Indah 4, Surabaya	-7.26372	112.68130	5	f
+Depot Aloha Asan	Jalan Raya Darmo Indah 4, Surabaya	-7.26266	112.68690	5	f
+Depot Putri Cahyani	Sentra Ikan Bulak, Jl. Cumpat No.1 Stand No. 14, Surabaya	-7.22517	112.78676	5	f
+Depot Bakso Kumis	Jl. Ronggolawe No.57, Blora	-7.15031	111.58768	5	f
+Depot Gl	Jalan Raya Singosari 149, Malang Kabupaten	-7.89851	112.66418	5	f
+Sindoro Depot	Surabaya	-7.25726	112.73259	5	f
+Fresh Depo Air Minum Isi Ulang	Jember	-8.40044	113.73277	5	
+Depot Bu Elly	Jalan Lamongrejo, Indonesia, Lamongan	-7.11698	112.41700	5	f
+Depot Jamu Seduh & Herbal Original	Jl. Kol. Sugiono 9B/20, Malang	-7.99562	112.63524	5	c
+Depot Wijaya	Jl. Raya Meri No.362, Mojokerto	-7.48163	112.44646	5	f
+Depot Kudus Baru	Jalan HOS Cokroaminoto 140, Kudus	-6.80565	110.85612	5	f
+Depot Basko Kuah Pedas Kepanjen	Malang Kabupaten	-8.13288	112.57243	5	f
+Depot Afeda	Jalan Muria 8, Madiun	-7.62901	111.51555	5	f
+Depot Mie Safari	Jl. KH Achmad Dahlan, Jember	-8.17721	113.70078	5	f
+Depot 55	Jalan Letjen Sutoyo 55, Kediri Kota	-7.82497	112.02921	5	f
+Depot Jangkrik	Jalan Raya Jemursari 101A, Surabaya	-7.32118	112.74480	5	f
+Depot Citra Legenda	Jl. Gundih, Surabaya	-7.24729	112.72911	5	f
+Depot Sederhana I	Jl. Raya Surabaya - Malang No.44, Sidoarjo	-7.47816	112.71407	5	f
+Depot Bali Lais	Jl. I Gusti Ngurah Rai No.A1/5, Surabaya	-7.33276	112.78584	5	f
+Depot Maju Lancar Idhut	Alun-Alun Pacitan	-8.19343	111.10243	5	f
+Depot Mama	Jl. Raya Panglima Sudirman No.247, Probolinggo	-7.76142	113.41384	5	f
+Depot Nasi Goreng Putra Pak Gundul	Jl. Surya Utama, Surakarta	-7.55457	110.85500	5	f
+Depot Pecel & Nasi Campur Barata Jaya	Surabaya	-7.30114	112.75958	5	f
+Depot Gito	Kedungdoro, Surabaya	-7.24494	112.77836	5	f
+Depot teratai	Banyuwangi	-8.21189	114.37573	5	f
+Depot Mugi Lestari Sate	Jalan Dr Saharjo Campurejo, Kediri	-7.82766	111.98540	5	f
+Depot Sate BIBIT	Jalan raya pasirian, Lumajang	-8.21632	113.11356	5	f
+Rahayu Depot Jamu dan Parfum	Tulungagung	-8.05183	111.88829	5	h
+Depot Surabaya	Jl. Rajawali No.86, Bojonegoro	-7.14774	111.88778	5	f
+Depot 55	Jalan Letjen Sutoyo 55, Kediri Kota	-7.82910	112.02487	5	f
+Depot Bakso Goyang Lidah	Jl. Raya Kajang, RT.01/RW.02, Madiun Kabupaten	-7.54882	111.54298	5	f
+Depot Mastrip	Jalan Mastrip, Nganjuk	-7.60258	111.91132	5	f
+X-Metrik Depo Surabaya	Jalan Simo Kalangan I 6K, Surabaya	-7.26767	112.70503	5	
+Depot Ayam Goreng Kremes	Mimbaan Tengah Mimbaan Panji, Situbondo	-7.70070	114.02209	5	f
+Depot Nasi Bakar TUNA Hosana	Jalan Kyai Mojo 39, Jember	-8.18292	113.68457	5	f
+Depot Citra Mirasa	Jl. A. Yani No.21, Magetan	-7.65401	111.32731	5	f
+Depot Anugerah	Raya Cemengkalang (Sebelah Puskesmas Urang Agung), Jl. Ring 	-7.44284	112.68793	5	f
+Depot Setiabudi Masakan Padang	kantor Dinas Sosial (Dinsos, INJOKO, Sebelah kanan, Jl. Gayu, Surabaya	-7.32959	112.72805	5	f
+Depot Flamboyan	Gesing	-6.98065	112.11297	5	f
+Lumayan Depot	Jalan Jatipelem 10, Jombang	-7.58215	112.21320	5	f
+Depot Sate Kambing	Jl. Ahmad Yani, Sidoarjo	-7.39329	112.72778	5	f
+depot MELATI	Jl. Jend. A. Yani No.20, Pasuruan	-7.63275	112.88742	5	f
+Depot Air Minum Biru	Surabaya	-7.31622	112.76702	5	f
+depot ORLIN	Malang Kota	-7.98285	112.63576	5	f
+Depo Air Minum Zero	Sidoarjo	-7.44526	112.62640	5	
+Depot Miroso Sarangan	Jl. Raya Telaga Sarangan No.171, Magetan	-7.67475	111.22221	5	f
+Depot Dian Jaya Seafood	Jl. Kedung Doro No.161, Surabaya	-7.26474	112.73079	5	f
+Depot Madura	Pasuruan	-7.54928	112.69808	5	f
+Depot Selecta	Jalan Raya Tenggilis 122, Surabaya	-7.32037	112.75846	5	c
+Depot Pring Ijo	Jalan Jemursari, Surabaya	-7.31620	112.75269	5	f
+Depot sakinah	Raya pleret, Pasuruan	-7.68272	112.88245	5	f
+Depot Avi	Level UG, Pakuwon Trade Centre, Jl. Mayjend. Jonosewojo No.2, Surabaya	-7.29111	112.67378	5	f
+Depot Murah Pak Paidi	Jl. Ketintang Timur PTT Gg. V No.27, Surabaya	-7.31147	112.72988	5	f
+Depot Bakso Setia Rasa	Jl. Raya Daendles, Lamongan	-6.90046	112.17049	5	f
+Brantas Depot	Jalan Brantas 22, Malang	-7.98022	112.63634	5	f
+Depot Murni	Jl. Anoman No.60, Ponorogo	-7.87629	111.46448	5	f
+Depot Soto Kabupaten	Jl. Zainul Arifin, Malang Kota	-7.98503	112.63370	5	f
+Depot Sederhana RMU	Jl. Rungkut Mejoyo Utara III AG No.28, Surabaya	-7.31929	112.76586	5	f
+Depot Mie Borobudur	Jl. Candi Brahu No.04, Malang Kota	-7.94116	112.63447	5	f
+Depot Aulia	Villa Jasmine I 3, Sidoarjo	-7.44269	112.67324	5	f
+Mandiri Agen Depot Degan Bella	Simpang 4 wungurejo, RT.08/RW.05, Lumajang	-8.20069	113.33542	5	f
+Depot H.Wachid Hasyim	Jalan Jemur Sari No 17, Surabaya	-7.31517	112.75391	5	f
+Depot Sumatra GKB	Sub Terminal, Jl. Sumatra No.01, Gresik	-7.15898	112.61911	5	f
+Depot Zhang	Jl. Griya Kebraon Sel. No.FA 03, Surabaya	-7.33224	112.70111	5	f
+Depot Mantab	Jalan Marina Emas Barat V 9, Surabaya	-7.29266	112.80286	5	f
+Depot Saraswati	Jl. Gatot Subroto, Jembrana	-8.36022	114.62107	5	f
+Depot Tandes Indah	JL. Tandes Raya, Tandes Kidul, Sukomanunggal, Surabaya	-7.25922	112.68610	5	f
+Depot Sekar sari	Raya empunala, Mojokerto	-7.46632	112.43984	5	f
+Depot Pak Ali Bakso Asli	Jl. S. Parman No.48, Madiun Kota	-7.62325	111.53321	5	f
+Depot Laris	Jalan Trunojoyo, Pakelan, Kec. Kota Kediri	-7.81135	112.01060	5	f
+Depot King Jaya	Jl. Yos Sudarso No.44, Sidoarjo	-7.44869	112.73222	5	f
+Depot Ayam Panggang Ibu Hj. Suminah	Desa, RT.08/RW.1, Gresik	-7.24226	112.58163	5	f
+Depot Harmoni	Jalan Dokter Wahidin Sudiro Husodo 26, Pasuruan	-7.65761	112.90335	5	f
+Depot Mbak Yati	Jalan Panglima Sudirman, Lamongan	-7.11464	112.42943	5	f
+Depot Sopongiro	Pamekasan	-7.13221	113.55824	5	f
+Depot Bakso Setia Rasa 2	Jalan Raya Tuban-GresikRT No.03, RT.03/RW.02	-6.90232	112.13476	5	f
+Depot Rizky Soto Ayam Nasi Goreng	Jl. Mandala V, Sidoarjo	-7.38055	112.74398	5	f
+Depot Mas dimas	Arief Rahman Hakim No.90, Surabaya	-7.29013	112.79885	5	f
+Depot Jamu Elshaday	Jl. Raya Ponorogo - Madiun No.27	-7.65877	111.52728	5	h
+Depot Nasi Krawu Mbak Ila	Raya Jl. Balikpapan I No.B, Gresik	-7.14440	112.61597	5	f
+Depot Timur	Jl. Imam Bonjol No.8, Bondowoso	-7.91574	113.83017	5	f
+Depot Mie Ayam & Bakso Gajah Mungkur Galaxy	Jl. Kemiri No.36, Madiun	-7.63754	111.52348	5	f

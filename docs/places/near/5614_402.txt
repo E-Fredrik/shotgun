@@ -1,0 +1,49 @@
+Harmani Bike	Jl. Pancasila Jl. Desa Sukosewu No.5, Blitar	-8.04564	112.28961	9	
+Pondok Pesantren Dahlan Ikhsan	Jalan Pancasila 5, Blitar	-8.04461	112.29322	9	
+Warung Lesehan Pak Sabar	Toko Lapangan, Jl. Pancasila No.20, Blitar	-8.04617	112.29883	9	f
+Adel Buah Sukosewu	Jl. Pancasila, RT.01/RW.03, Blitar	-8.04568	112.29626	9	f
+Giza Fashion	Jl. Kelud, RT.2/RW.7, Blitar	-8.05715	112.29776	9	
+Qqmart Sukosewu	Jln. Raya Sukosewu Kec Gandusari Kab. Blitar	-8.04554	112.29044	9	
+Warung Bambu Barokah	Dsn. Sukorejo RT1/RW5, Tambakan, Kec. Gandusari, Kabupaten B	-8.05705	112.29495	9	f
+Kantor Desa Sukosewu	Jl. Pancasila No.1, Blitar	-8.04513	112.29346	9	
+Kantor Pusat PT Asa Jaya	Jl. Pancasila No.2, Blitar	-8.04550	112.29137	9	
+Toko Mayora Electronic	Jl. Pemuda No.01, Blitar	-8.05423	112.29790	9	
+Omah Tas Naula	Nadya shop, Pindah ke Jl. Pemuda No.15, Blitar	-8.05008	112.29915	8	
+Bakso Langgeng	Jl. Pancasila, RT.5/RW.1, Blitar	-8.04592	112.29790	8	f
+Pondok Sanan	keadaan Pondok PEsantren APIS, Blitar	-8.05074	112.28750	8	
+Agus Motor	Jl. Patimura No.6, Blitar	-8.04622	112.28693	8	
+Alterra Travel	Jl. Desa Kotes, RT./RW/RW.04/01, Blitar	-8.05546	112.28596	8	
+Leandri Hijab	Jl. Desa Sukosewu, Blitar	-8.04054	112.29332	8	
+Warung Muda	Jl. Pemuda No.8, Blitar	-8.05193	112.29841	8	f
+Taman Kanak-Kanak Al Hidayah Sukosewu 03	Jl. Pancasila No.2, Blitar	-8.04605	112.29782	8	
+Candi Kotes	Sukosewu Gandusari, Blitar	-8.05055	112.28805	8	m
+Lapangan Sukosewu	Blitar	-8.04634	112.29901	8	
+desawisata.semen	Blitar	-8.04541	112.29570	8	
+Starjava Reborn	Kios Lapangan, Jl. Pancasila No.18, Blitar	-8.04618	112.29882	7	
+Yamaha Gandusari	jln. pancasila barat pasar tugu sukosewu, Gandusari, Blitar	-8.04183	112.29018	7	
+NOVITA SOUND SYSTEM	Sukosewu, Gandusari, Blitar	-8.04695	112.28840	7	
+Masjid Baitul A'la	Jalan Pancasila, Blitar	-8.04461	112.29328	7	m
+Ruang Direktur RSU. Ngudi waluyo - Wlingi	Jl. Dr. Sucipto, Wlingi, Blitar	-8.04513	112.29790	7	h
+Shephone	Jalan pancasila lapangan sukosewu gandusari, Blitar Kabupaten	-8.04624	112.29883	7	
+Bengkel Bubut Dwi Karya Blitar	Desa Tambakan Rt03 Rw06 Kec Gandusari Kab Blitar Jawa Timur	-8.05834	112.29889	7	
+Sukosewu, Gandusari, Kab. Blitar	Blitar	-8.04571	112.29659	7	
+Tk Al Hidayah 01 Kendalrejo	Jalan Raya Kendalrejo, Blitar	-8.05013	112.29813	7	
+Warung Gorengan Jalan Irian Tambakan	Tambakan Gandusari, Blitar Kabupaten	-8.05451	112.29857	7	f
+Anifa Dekorasi	Jl. Pancasila, RT.01/RW.08, Blitar	-8.05135	112.28775	6	
+TK Dharma Wanita	Blitar	-8.05857	112.29984	6	
+Mumu Celluler	Jl. Pancasila No.2, Blitar	-8.04601	112.29782	6	
+Toko Emas Putra Berlian	Jl. Desa Sukosewu, Blitar	-8.04469	112.29243	6	
+Masjid Baitul A'la (LDII)	Jl. Pancasila, Blitar	-8.04461	112.29328	6	m
+Pasar TUGU	Blitar	-8.04452	112.29236	5	f
+Kandang sapi mburi omah	Jl. Nggares, Blitar	-8.04222	112.28777	5	
+Hijabina	Ruko depan lapangan Sukosewu-Gandusari, Blitar Kabupaten	-8.05000	112.30000	5	
+Tugu Sapi	Jl. Pangersari, Blitar	-8.04479	112.28351	5	
+Kantor Kepala Desa Kotes	KOTES, Blitar Kabupaten	-8.05556	112.28449	5	
+Bengkel Mobil Anam Motor	Blitar	-8.04956	112.29893	5	
+Warung Bakso & Mie Ayam Moro Lego	Jl. Kelud, RT.02/RW.07, Blitar	-8.05785	112.29786	5	f
+KUD Sukosewu	Blitar	-8.04575	112.28948	4	a
+Salon Putri Beauty	Jl. Desa Kotes, RT.03/RW.02, Blitar	-8.05553	112.28861	4	
+Dapoer Wijaya 01	Jl. Pancasila, Blitar	-8.04526	112.28623	3	f
+Bara Koi House	Ds sukoseru Kec. gandusari, Blitar	-8.04106	112.29293	3	f
+Samudro Koi	Jl. Permadi RT 01 RW 08, Blitar	-8.04398	112.29337	3	
+Warung Rujak dan Gorengan Mbak Minuk	Blitar	-8.05454	112.29861	3	c

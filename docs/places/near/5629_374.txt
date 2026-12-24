@@ -1,0 +1,34 @@
+Alas Prambon outbound sidoarjo	GH7P+FG, Ngingas, Simpang, Kec. Prambon, Kabupaten Sidoarjo,	-7.48640	112.58633	9	
+Outbound ALAS Prambon Sidoarjo	Jalan Desa Jedong Cangkring 3, Sidoarjo	-7.48678	112.58618	9	
+SDN Bulang	Jalan Yos Sudarso, Sidoarjo	-7.48927	112.59682	9	
+Pesantren Al Mujahadah Bulang	Jalan Yos Sudarso Bulang Prambon Sidoarjo	-7.48927	112.59643	9	m
+Masjid Al-Mujahadah	Jl. Bulang No.18, Sidoarjo	-7.48934	112.59668	8	m
+Klinik Umum Bersalin Yostavan	Jl. Wirobiting, Sidoarjo	-7.48110	112.58369	8	h
+Toko Sepatu Indra Surya II	toko sepatu, Sidoarjo	-7.48361	112.58984	8	
+Klinik Kurnia Medika, Mbulang -Prambon	Sidoarjo	-7.48991	112.59968	7	
+Warkop KPK Ck Rojak	Jalan Bendil, RT.04/RW.01, Sidoarjo	-7.48075	112.59904	7	f
+Bimbel Chocho	Dusun Tangunan, RT.01/RW.04, Sidoarjo	-7.48819	112.59841	7	
+Indomaret	Jalan raya simpang, Sidoarjo	-7.48393	112.58943	7	s
+Outbound ALAS Prambon Sidoarjo	Dusun Ngingas, Simpang, Kec. Prambon, Sidoarjo	-7.48438	112.58943	7	
+Kamsia Boba Dokter Ida	Jalan Raya Prambon km.4, Sidoarjo	-7.48588	112.59232	6	c
+desa simpang, prambon	Desa Simpang Kecamatan Prambon, Sidoarjo	-7.48060	112.59348	6	
+Cv.Tocang Transs	jln raya temu prambon, Sidoarjo	-7.48413	112.58807	6	
+desa simpang, prambon	Desa Simpang Kecamatan Prambon, Sidoarjo	-7.48362	112.59237	6	
+SMP Negeri 1 Prambon	Sidoarjo	-7.49127	112.59464	6	
+SMPN 1 prambon	wirobiting, prambon, Sidoarjo	-7.48216	112.58149	6	
+Masjid Jami Al-Falah	Kedungmungal	-7.49765	112.58945	6	m
+Perumahan prambon Indah Regency	Prambon, Sidoarjo	-7.48458	112.58952	5	
+SDN Kedungmungal	Kedungmungal	-7.49745	112.58850	5	
+CV.semoga barokah surabaya	ds.bulang dsn lajuk kec prambon kab sidoarjo	-7.49390	112.59901	5	
+Seger Plastik	Sidoarjo	-7.48997	112.59583	4	
+Balai Desa Simpang	Jalan Raya Simpang, Simpang, Prambon, Sidoarjo	-7.48530	112.59191	4	
+Nyoman Furniture	Kedungmungal	-7.49610	112.58554	4	
+Warung wempi	RT.03/RW.03, Sidoarjo	-7.49012	112.59638	4	c
+Warkop Ceper	Sidoarjo	-7.48620	112.59144	4	c
+Klinik Umum Dr. Susilo	dsn.kates RT.02, RT.02/RW.01, Sidoarjo	-7.48049	112.58744	4	
+Sate Komo Mbak Anik	Sidoarjo	-7.48600	112.59281	4	f
+Warkop Soci	Sidoarjo	-7.49222	112.59064	3	c
+Pejangkungan Pojok Kulon	Sidoarjo	-7.48054	112.59014	3	
+Kenangan Manis	Sidoarjo	-7.48982	112.59651	3	
+MASA Audio System	Dsn.Tempel, RT.1/RW.3, Kedungmungal	-7.49945	112.59460	3	
+Rezeky BIBIT	Prambon, Sidoarjo	-7.48458	112.58952	3	

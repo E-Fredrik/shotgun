@@ -1,0 +1,20 @@
+PPHT Ngrumpeng	Dsn. Ngrumpeng RT 06 / RW 03 Ds. Putatsari Kec. Grobogan	-7.02867	110.95776	9	
+PPHT Ngrumpeng	Dsn. Ngrumpeng RT 06 / RW 03 Ds. Putatsari Kec. Grobogan	-7.00368	111.00002	9	
+PPHM Genuksuran	Dsn. Tumenggungan 08/03 Ds, Genuksuran, Grobogan	-7.10837	110.88892	9	
+PPHM Al-Haadi	Jl. Raya Kunjang, Kediri Kabupaten	-7.92897	112.13320	9	
+PPHM Genuksuran	Dsn. Tumenggungan 08/03 Ds, Genuksuran, Grobogan	-7.10802	110.89130	9	
+PPHM Asrama Sunan Pandan Aran Ngunut	Jl. Gentengan Barat, Tulungagung	-8.10847	112.01155	9	
+Auditorium PPHM Asrama Sunan Giri Ngunut	Jalan Brantas II 18, Tulungagung	-8.10067	112.01476	9	
+PPHM Asrama Putra Sunan Gunung Jati	Jl. Raya I No.299, Tulungagung	-8.09935	112.00523	8	
+PPHM Ngunut	Jalan Raya 2 39, Tulungagung	-8.10183	112.00616	8	
+PPHM Simo	Desa Simo Kecamatan Kedungwaru, Tulungagung	-8.03350	111.90154	8	
+PPHM Sobo Guno Mangunsuman Ponorogo	Jalan Pramuka 50, Ponorogo	-7.86295	111.48682	7	
+PPHM Amtsilati Kediri	Jln Imam bonjol no 271,sumber waru, sukorejo, gurah, Kediri,	-7.81423	112.02959	7	
+Ijazah Kubro PPHT	Jl.Bagrug Dsn.Petuk Ds.Puhrubuh Kec.Semen Kediri Jatim	-7.82880	111.97845	6	
+Yayasan Al-Qodir PPHM	Nganjuk	-7.63740	112.08005	5	
+Masjid PPHM	Jember	-8.34850	113.54208	5	m
+PPHQ Kampung Inggris	Dsn Gebang, RT.01/RW.02, Gebang, Langenharjo, Kec. Plemahan,, Kediri Kabupaten	-7.74764	112.17056	5	
+LBM PPHT_petuk	Pondok Pesantren Hidayatut Thullab Petuk Semen Kediri	-7.83402	111.95164	5	
+LBM PPHT_petuk	Pondok Pesantren Hidayatut Thullab Petuk Semen Kediri	-7.83315	111.94766	5	
+PPHM Karangan	Jalan Dusun Kapangan, Gresik	-7.21763	112.55190	5	m
+SMK Astranawa PPHM	Jember	-8.39659	113.59431	5	

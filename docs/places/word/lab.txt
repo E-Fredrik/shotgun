@@ -1,0 +1,696 @@
+Laboratorium Klinik Utama Kedungdoro	Jl. Kedungsari No.84-A, Surabaya	-7.26572	112.73080	9	
+Laboratorium Pramita Madiun	Jalan Pahlawan 60, Madiun	-7.62989	111.51942	9	
+Monopole Coffee Lab	Jl. Raya Darmo Permai I No.38, Surabaya	-7.28279	112.69489	9	c
+Pramita lab	Jalan Adityawarman 73, Surabaya	-7.29328	112.73004	9	
+Fortuna Lab Bangkalan	Jl. KH Moh. Kholil No. 93, Bangkalan	-7.03738	112.74162	9	
+Laboratorium Safari	Jl. Ahmad Yani No.10, Bondowoso	-7.91420	113.82068	9	
+SMP Labschool Unesa 1	Jl. Kawung No.9, Surabaya	-7.23523	112.72987	9	
+Laboratorium Klinik Parahita Diagnostic Center	Jl. Dharmawangsa No.66, Surabaya	-7.27135	112.75629	9	
+SMK Labschool UNESA 1	Jl. Teratai No.4, Surabaya	-7.25556	112.75592	9	
+Laboratorium Hidrodinamika	Jalan hidrodinamika, Surabaya	-7.28034	112.79910	9	
+Labcoffee Eatery	Jl. Tirto Taruno No.11, Malang Kabupaten	-7.92977	112.59193	9	c
+Laboratorium Klinik Pramita	No. 128 Kav 354, Jl. Mayjen HR. Muhammad, Surabaya	-7.28304	112.68886	9	
+Future Coffee Lab	Jl. Bratang Gede III F No.23, Surabaya	-7.30014	112.75421	9	c
+Prima Lab Surabaya	Jalan Undaan Kulon 37, Surabaya	-7.25322	112.74408	9	h
+Laboratorium Gleneagles Surabaya	Jalan Taman AIS Nasution 5, Surabaya	-7.26739	112.74512	9	
+SD Muhammadiyah 1 Candi Labschool UMSIDA	Jl. Sidodadi No.1983, Sidoarjo	-7.45908	112.68649	9	
+Kebun Anggrek dan Laboratorium Kultur Jaringan ''DD Orchid Nursery''	Jalan Martorejo RT.03 RW.03 KEL.Dadaprejo KEC.Junrejo, Batu	-7.90941	112.57561	9	
+Laboratorium Klinik Prodia	Jl. RA Kartini No.18, Kediri Kota	-7.81245	112.01244	9	
+Labkesda Kabupaten Mojokerto	Jalan Raya Jabon, Mojokerto Kabupaten 61364, Indonesia	-7.47148	112.48418	9	
+Laboratorium PMCKU Pati	Jl. Diponegoro No.30, Pati	-6.74828	111.03198	9	
+Pattimura Laboratorium Klinik	Jl. Patimura No.17, Malang Kota	-7.97253	112.63356	9	
+Laboratorium Klinik Pramita	Jl. Ngagel Jaya No.71-73, Surabaya	-7.29180	112.75579	9	
+Laboratorium Kesehatan Daerah	Jl. Bendul Merisi No. 126, Surabaya	-7.30604	112.74557	9	
+Pramita Lab	Jalan Jemur Andayani 67, Surabaya	-7.32895	112.74267	9	
+Labkesling Probolinggo	Jalan Soekarno Hatta 271, Probolinggo	-7.75428	113.19989	9	
+Sucofindo Analytical and Testing Laboratories	Jl. Ahmad Yani No.315, Surabaya	-7.34244	112.72987	9	
+Labaratirium Klinik Safari	Jalan Ahmad Yani, Badean, Kec. Bondowoso	-7.92084	113.81788	9	h
+SIMA Lab	Jl. Gajah Mada No.199, Jember	-8.17827	113.68013	9	
+Xrista Skin Lab	Jl. Merbabu No.37, RW.3, Malang Kota	-7.96650	112.62550	9	
+Laboratorium Klinik Mitra Husada	Jl. Pahlawan No.10 F, Mojokerto	-7.47682	112.43956	9	
+Steak Lab	Jalan Dr Ir Haji Soekarno 208, Surabaya	-7.29122	112.78024	9	f
+Laboratory Facilities Medika	Jl. Panglima Sudirman No.43, Madiun Kota	-7.63163	111.52597	9	
+Labore Coffee Eatery	Jl. Soekarno Hatta No.25, Malang Kota	-7.93918	112.63065	9	c
+UPT Laboratorium Lingkungan Badan Lingkungan Hidup Kab. Mojokerto	Jalan Pemuda 55b, Mojokerto Kabupaten	-7.51377	112.55901	9	
+Pacar Laboratorium Medis	Jalan Pacar 7, Surabaya	-7.25721	112.74779	9	
+Labas Jaya Helm	Jl. Let. Jend. Mt. Haryono No.86, Ponorogo	-7.85927	111.46077	9	
+Laboratorium Kesehatan Masyarakat Veteriner Pati	Jl. Tunggul Wulung No.103, Pati	-6.74821	111.02760	9	
+Laborat Klinik New Kartika	Jalan Panglima Sudirman 79, Blitar	-8.08624	112.31789	9	h
+Laboratorium Pengelolaan Keuangan Daerah	Jalan Sikatan 10, Surabaya	-7.23876	112.73483	9	
+Naresha Skin Labs	Jl. Gayungsari Bar. XI No.1, Surabaya	-7.33784	112.71916	9	
+Klinik and Laboratorium BMCI	Jl. Batu Permata, Malang	-7.93349	112.60327	9	h
+Rustic Lab Perfumery by Atelier	Jl. Gajah Mada Blok E1, Bojonegoro	-7.16123	111.88311	9	
+PT Ifars Pharmaceutical Laboratories	Jl. Raya Sragen - Solo No.KM. 14.9, Karanganyar	-7.50061	110.91696	9	
+Klinik Laboratorium Kimia	Jl. Dharmawangsa No.24, RT.004/RW.01, Surabaya	-7.26955	112.75627	9	
+BSH Labs Service HP & Accessories HP	Jl. Diponegoro No.52b, Batu	-7.87294	112.52876	9	
+Laboratorium Medis Perdana	Jl. Alun-Alun Utara No.1, Lumajang	-8.13448	113.22568	9	
+Lab Senior Hotel	Jl. Veteran No.17, Malang Kota	-7.95634	112.61467	9	
+Fortuna Lab	Jl. Panglima Sudirman No.137, Bojonegoro	-7.15182	111.87513	9	
+Usu Coffee Lab	Jl. Jendral Ahmad Yani, Lumajang	-8.11701	113.22934	9	c
+SK Coffee Lab	Jl. Pahlawan Kusuma Bangsa No.39b, Kediri Kota	-7.81646	112.02510	9	c
+SLB Autis Laboratorium UM	Jl. Surabaya No.6, Malang Kota	-7.96481	112.61768	9	
+"Laboratorium Klinik "Arya Husada Medika""	Jalan Raya Sukolegok 2, Sidoarjo	-7.37158	112.69485	9	h
+Labkesda Kab.Lumajang	Jalan Sunandar Priyo Sudarmo 125, Lumajang	-8.10355	113.22601	9	
+Laboratorium Klinik Tanjung	Jl. Airlangga No.128, Mojokerto Kabupaten	-7.52278	112.55697	9	
+PT Novell Pharmaceutical Labs	Jl. Balas Klumprik No.118, Surabaya	-7.33144	112.69035	9	
+Laboratorium Klinik Wijaya Kusuma	Jl. Raya Sumenep-Pamekasan	-7.11026	113.66560	9	
+Gadget Store Lab Persada	Jalan Wijaya Kusuma 11, Lumajang	-8.14407	113.22178	9	
+No Label Distro & Gemstone	Jalan Lebak Rejo II 3, Surabaya	-7.24024	112.78097	9	
+The Barber Lab	Jl. Bhakti No.75, Kudus	-6.80247	110.85345	9	
+Monopole Coffee Lab	Jl. Boulevard Famili Utara, Surabaya	-7.29674	112.68002	9	c
+Gili Labak Adventure	Jl. Raya Pelabuhan, Sumenep	-7.05683	113.94314	9	
+PT Sutera Mas Label Perkasa	Jl. Sidomulyo No.1, RT.015/RW.005, Sidoarjo	-7.42372	112.72535	9	
+Labore Black	Jalan Raya Langsep 16, Malang Kota	-7.97686	112.61207	9	c
+Laboratorium Klinik Ciliwung	Jalan Ciliwung 8, Malang	-7.95324	112.64212	9	
+Intibios Lab Klinik and Farmasi Surabaya	Jl. Kombes Pol. Moh. Duryat No.2, Surabaya	-7.26857	112.74033	9	
+Pramita Lab	Jalan Raya Mulyosari 50, Surabaya	-7.26864	112.79623	9	
+Laboratorium Klinik Brata Medika	Jl. Pb. Sudirman No.16, Kediri Kabupaten	-7.76548	112.18752	9	
+Lab Citra Medika	Bakalan Kulon RT.01 RW.02 Sidoharjo, Wonogiri	-7.82362	111.06556	9	h
+SMPN 1 Labang	Jalan Samudra 5, Bangkalan	-7.14910	112.77425	9	
+Labkesda Pati	Jl. P. Sudirman No.5, Pati	-6.75527	111.02148	9	
+Kantor Layanan LAZISMU Labruk: Lembaga Amil Zakat Nasional	Jl. Letkol Slamet Wardoyo 103 Labruk Lor, Lumajang	-8.13972	113.20896	9	
+Labas Gitar Malang	Jl. Candi 3A Gang Nakula No.410, Malang Kota	-7.96244	112.60761	9	
+Laboratorium Klinik Utama Jenggolo	Jalan Jenggolo 58, Sidoarjo	-7.43858	112.72107	9	
+Lab Klinik Safirah	Jalan Basuki Rahmat 160, Situbondo	-7.70372	114.01344	9	
+Lab klinik dan rontgen erba husada	Jalan Ahmad Yani 370, Pasuruan	-7.65460	112.68855	9	h
+Laboratorium Klinik Dr. Susanto	Jl. Dr. Susanto No.33 A, Pati	-6.74669	111.04144	9	
+Lab Persada Group	Jl. Wijaya Kusuma No.11, Lumajang	-8.14396	113.22171	9	
+Laboratorium Krisna Medika	Jalan Ngurah Rai, Jembrana	-8.36089	114.63151	9	h
+Laboratorium Terpadu B2P2TOOT	Jalan Raya Lawu 11, Karanganyar	-7.66314	111.13438	9	
+Parkiran Penyebrangan Labuan Lalang Pulau Menjangan	Labuan Lalang Teluk Terima, Buleleng	-8.14361	114.53979	9	
+Laboratorium Klinik Prodia	Jl. Jenderal Ahmad Yani No.58, Wonogiri	-7.80472	110.91779	9	
+Laboratorium Klinik Ciliwung Malang	Jalan Ciliwung 10, Malang	-7.95271	112.64095	9	h
+Laboratorium Klinik Biotest	Jl. Bukit Darmo Boulevard No.B-2 No. 26-27, Surabaya	-7.28743	112.67911	9	
+Pramika Clinical Laboratory and Radiology	Jalan Mayjend Sutoyo No.10, Ponorogo	-7.84873	111.47512	9	
+Labellution Nganjuk	Jl. Citarum II No.36, Nganjuk	-7.58764	111.90263	9	
+Laboratorium Citra	Jalan Mawar, Situbondo	-7.70695	113.99940	9	h
+Upt lab keswan disnak prov jatim di Tuban	Jalan Majapahit 100, Ngawi	-6.90520	112.05746	9	
+SIMA Lab	Jl. Tangkuban Perahu No.14, Malang Kota	-7.97661	112.62551	9	
+Manis Lab	Dukuh Kupang Tim. VII No.45, RT.006/RW.08, Surabaya	-7.28254	112.71983	9	f
+Barokah Dental Laboratory	Jalan KH Agus Salim 91, Kediri	-7.82750	111.99957	9	
+Laboratorium Bea Cukai Surabaya	Jalan Perak Barat 494B, Surabaya	-7.20330	112.73391	9	
+Laboratorium Bea Cukai Surabaya	Jalan Perak Barat 494B, Surabaya	-7.21002	112.73456	9	
+Pp.nurus Sholah Batu Labang	Dusun Batu Labang Desa Akkor, Pamekasan	-7.11837	113.46853	9	
+T-14 Guitar Lab	maju, RT.5/rw2/RW.no.14, Sidoarjo	-7.47062	112.70934	9	
+Dwita Laboratory	Jalan Panglima Sudirman 26, Trenggalek	-8.05234	111.70866	9	h
+Lab Persada Pasirian	Jl. Raya Pasirian, Lumajang	-8.21741	113.11451	9	
+FX Labs Coffee & Eatery	Jalan Ahmad Yani 121, Blitar	-8.10008	112.17970	9	f
+Lab Persada	Masjid Al-Istiqomah, Jl. Raya Mayjend Sukartiyo No.Depan, Lumajang	-8.23433	113.31123	9	
+Samudra Dental Lab	Jl. Ketintang No.175, Surabaya	-7.30974	112.73141	9	
+Lab Art Aromatique Perfume	Jl. Panglima Sudirman No.78, Madiun	-7.63107	111.52350	9	
+Lab to AKN Pacitan	Jalan Walanda Maramis 4, Pacitan	-8.20225	111.08575	9	
+Toko Laba-Laba	Rahmat, Jl. Basuki Rahmat No.84, Tulungagung	-8.06367	111.90282	9	
+Laboratorium Klinik Sukses	Jl. Thamrin Lawang View No.Ruko 7, Malang Kabupaten	-7.83797	112.69744	9	
+Laboratorium Klinik As Salam	Jl. Kusuma Bangsa No.18b, Blitar	-8.12958	112.21679	9	
+Djatayu Labs Ponorogo	Jalan Jaksa Agung Suprapto 20, Ponorogo	-7.86986	111.46467	9	
+Laboratorium Klinik Prodia	Jalan Merbabu 10, Malang	-7.96961	112.62593	9	
+Galeri Sticker N Label	Perum Mastrip 22, Jember	-8.16965	113.71545	9	
+UPT Laboratorium Herbal Materia Medica Batu	Jl Lahor 87 Kota Batu Jawa Timur	-7.86698	112.52024	9	
+UPT Laboratorium Herbal Materia Medica Batu	Jl Lahor 87 Kota Batu Jawa Timur	-7.90372	112.49731	9	
+Label Baju Surabaya Murah	0878-3886-5009 (Puji) Mulyorejo, Surabaya	-7.26846	112.79052	9	
+Labmilk Matesih	Ruko Depan Pasar No 13 Sebrang Putra Rahayu, Karanganyar	-7.64636	111.04764	9	c
+Laboratorium & Klinik Delta Moya	Jalan Delta Sari Indah 19, Sidoarjo	-7.36468	112.73343	9	h
+Time Lab	Pakuwon Mall, Jl. Mayjend. Jonosewojo No.115 Lt LG, Surabaya	-7.29005	112.67520	9	
+Pramita Lab	Jalan Mulyosari 50-52 Blok PEE 14-15, Surabaya	-7.26066	112.79535	9	
+Laboratorium Sarana Medika	Jl. D. I. Panjaitan No.14, Grobogan	-7.08249	110.91933	9	
+Laboratorium Pandaan Dinas Pertanian	Jl. Raya Lebaksari No.25, Pasuruan	-7.67819	112.70519	9	
+Lab Agribisnis dan Pemasaran STPP Malang	Jalan Dr Cipto 140, Malang	-7.96948	112.63663	9	
+Laber Clothing	Jl. Lakarsantri Gg. Bend. No.1, Surabaya	-7.30245	112.63038	9	
+Laboratorium Klinik Promedika	Jalan Raya Gayam 159, Bojonegoro	-7.15349	111.77682	8	
+Toko Pertanian Labha Tani	kedung waru 1 No.rt 15, Kabupaten Malang	-8.21352	112.39299	8	f
+UPTD Laboratorium Kesehatan Kabupaten Sragen	Nglangon, Jl. Ahmad Yani, RT.002/RW.002, Sragen	-7.41770	111.01792	8	
+Labinda Cafe Angkringan	Jl. Singoludro No.9, Madiun	-7.54772	111.67303	8	f
+Laboratorium Parasitologi FKUB	Jalan Veteran, Malang Kota	-7.95462	112.61274	8	
+Duta Jaya Labware	Jalan Merjosari 2, Malang	-7.93900	112.60284	8	h
+Lab. Klinik Pratama NU Wijaya Kusuma	Jl. Diponegoro No.27, Jember	-8.27676	113.37299	8	
+Lab Fortuna Pasuruan	Ruko Grand Parimas, Jl. Panglima Sudirman No.A2, Pasuruan Kota	-7.64875	112.90195	8	
+Pasar Baru Labang	Jalan Samudera, Bangkalan	-7.13893	112.77364	8	f
+Agung Jaya Laban	Laban Kulon Gg. I Grogol Gg. I, RT.13/RW.1, Gresik	-7.30206	112.62105	8	
+SMP Laboratorium UM	Jalan Simpang Bogor 12a, Malang	-7.96149	112.61980	8	
+Laboratorium Kesehatan Daerah Kabupaten Lumajang	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.125, Lumajang	-8.10359	113.22450	8	
+SMK Negeri 1 Labang	Labang	-7.13130	112.77374	8	
+Lanius Labs	Jl. Dr. Ir. H. Soekarno No.487, Surabaya	-7.32198	112.78125	8	
+SMP Labschool UNESA	Jl. Raya Kampus Unesa, Surabaya	-7.31227	112.72604	8	
+Label Kaos Woven	0878-3886-4995 (Bu Zumrotul) - Jl lumba lumba, Pasuruan	-7.59246	112.78787	8	
+Laboratorium Klinik Prodia	Jalan Bogowonto 14, Surabaya	-7.28907	112.73304	8	h
+Warkop Kampoeng Labar	Jl. Bluru Kidul No.86, Sidoarjo	-7.44985	112.73456	8	c
+Laboratorium Medis Amanah	Jl. Slamet Riyadi No.4, Pacitan	-8.19646	111.10126	8	
+Permata Dental Laboratorium Gigi	Jl. Kopral Soetomo No.288, Jember	-8.31927	113.61089	8	h
+Deltomed Laboratories	RT.Nangger Rt5/RW.5, Wonogiri	-7.76291	110.88642	8	
+Momentum Coffee Lab and Consultant	Jl. Kav. DPR IV No.15, Sidoarjo	-7.43900	112.71078	8	c
+UPT. Labkesda Ngawi	Jl. Ronggowarsito No.109, Ngawi	-7.39371	111.44475	8	
+MelVal Labskin	Jl. Raya Darmo Permai II No.3A, Surabaya	-7.27756	112.68951	8	
+Lab.SMPN 1 Senduro	Jl. PB Sudirman 120 senduro, Lumajang	-8.21391	113.19548	8	
+Laboratorium & Klinik R.A Basoeni 104	Jl. R.A Basoeni 104 Sooko, Mojokerto	-7.49069	112.42879	8	h
+Warung Rica Zolebho Labi - Labi	Kenteng Ngadirojo Kidul,Ngadirojo Wonogiri Jawa Tengah	-7.81361	110.99353	8	c
+Gudang Farmasi Laboratorium Kesehatan Daerah Magetan	Jl. Tripandita No.19, Magetan	-7.64066	111.33459	8	
+MelVal Labskin Malang	Jl. Guntur No.29, Malang Kota	-7.96822	112.62747	8	
+RA Al Islamiyah Labang	Jl.masjid Al Muttaqien, Bangkalan	-7.15824	112.79494	8	
+SMP Labschool UNESA	Jl. Citra raya UNESA RD, Surabaya	-7.29836	112.66935	8	
+Masakan Padang Ampera Labuhan Raso	Jl. Urip Sumoharjo No.16, Surabaya	-7.27393	112.74193	8	f
+Labkesda Kabupaten Mojokerto	Jalan Raya Jabon, Mojokerto Kabupaten 61364, Indonesia	-7.49733	112.45917	8	
+Label Baju Anak	0878-3886-5004 (Bu Okvi) - Jalan Trunojoyo, Malang	-7.97639	112.63326	8	
+Lab. Komp. SMA 1 Ngawen	Jl. Raya Blora-Purwodadi, Trembulrejo	-7.02559	111.29185	8	
+UPT Laboratorium Kesehatan	Jl. DI. Panjaitan No.8, Pacitan	-8.19747	111.10342	8	
+PT NPC Laboratorium Indonesia	Karah Tama Asri I No.36, Surabaya	-7.31326	112.71965	8	
+Galeri Sticker N Label	Perum Mastrip 22, Jember	-8.16670	113.72369	8	
+TJ Coffee Lab	Rumah dinas No.3 PG, Jl. Panglima Sudirman No.1, Jombang	-7.53698	112.22891	8	c
+SMP Lubbul Labib	Desa Kedungsari Kec. Maron, Probolinggo	-7.83034	113.32603	8	
+Labiza Advertising	Jalan Barata Jaya IV 20-22, Surabaya	-7.30049	112.75552	8	
+Labogi	Jalan munif, Batu	-7.87171	112.52744	8	c
+Laboratorium Ilmu Pemerintahan	Jalan Raya Tlogomas 315, Malang	-7.92556	112.60091	8	
+Lab. Prodia Jl Jakarta Malang	Jalan Jakarta 60, Malang	-7.96532	112.61996	8	
+UPT Integrated Laboratory UNS	A Kentingan, Universitas Negeri Sebelas Market, Jl. Ir. Suta, Surakarta	-7.55912	110.85758	8	
+Berno Farm Laboratories	Jalan Jenderal Gatot Subroto 68, Sidoarjo	-7.47036	112.71346	8	
+Laboratory Senior High School UM	Jl. Bromo No.16, Malang Kota	-7.97693	112.62652	8	
+SMP Laboratorium UM Kota Blitar	Jl. Ir. Soekarno, Blitar	-8.09438	112.17210	8	
+Adiguna Label Indonesia	Jl. Tambak Osowilangun No.61 Blok D-15, Komplek Pergudangan , Surabaya	-7.22457	112.65465	8	
+Laboratorium UPT Dinas Kesehatan	Jl. Trunojoyo VIa No.8, Sumenep	-7.01651	113.85810	8	
+Laboratorium Medis Apotek Dwika	Jl. Raya Kepadangan No.51, Sidoarjo	-7.48003	112.64401	8	
+Laboratorium Kesehatan Dinas Kesehatan Karanganyar	Jl. Yos Sudarso, Karanganyar	-7.59029	110.94946	8	
+Laboratory High School	Jalan Bromo 16, Malang Kota	-7.97715	112.62665	8	
+Pom Labruk Kidul	kebonsari sumbersuko, Lumajang	-8.15365	113.19875	8	f
+Lab. Pusat Halal Center Unisma	Jalan M T Haryono 193, Malang	-7.93568	112.60697	8	
+Laboratorium Klinik Global	Jalan Tumenggung Suryo 21F, Malang	-7.96002	112.64197	8	
+Toko Alkes Laboratorium Gresik	Jl Bhirma IV HF No 5 Kota Baru Driyorejo, Gresik	-7.33765	112.64790	8	h
+KUD Sido Makmur Labruk Kidul	Jalan Pasirian 10, Lumajang	-8.13119	113.21630	8	
+FASTLab Labolatorium Surabaya	Jalan Raya Bypass Juanda 19, Sidoarjo	-7.37518	112.75776	8	
+Rumah Sejarah "Laboratorium Jurusan Pendidikan Sejarah"	Jl. Ketintang,Kelurahan Ketintang,Kecamatan Gayungan, Kota S	-7.30841	112.73078	8	
+Lab. Bahasa Indonesia SMAN 7 SURABAYA	Jalan Ngaglik 27, Surabaya	-7.24802	112.75301	8	
+Laboratorium Klinik Optima Tulungagung	Jalan Sultan Agung 11, Tulungagung	-8.05202	111.90427	8	
+Lab . Patologi FKH unair	Jalan . Mulyo rejo, Surabaya	-7.22712	112.76269	8	
+SMA Laboratorium Universitas Negeri Malang	Jalan Bromo 16, Malang	-7.97395	112.62733	8	
+Laboratorium Terapan Fapet	Laboratorium Terpadu dan Halal Center, Gedung Abdullah bin A, Malang	-7.93566	112.60734	8	
+PT. Labkes Prima	I Blok C2 No, Jl.Perum Jl. Gading Fajar No.06, Sidoarjo	-7.43023	112.72428	8	
+Laboratorium Seger	Jl. KH. Wahid Hasyim No.24, RT./RW/RW.005/002, Jombang	-7.53996	112.23742	8	
+Kantor Pusat Laboratorium Klinik Pramita	Jl. Ngagel Tama Tengah IV No.1, Surabaya	-7.29108	112.75660	8	h
+Gli lab (Gems lab)	Jl. Tambak Pring Barat Raya No.26, RT.07/RW.08, Surabaya	-7.25081	112.70078	8	
+Labarkit	Jl. Salak II No.15A, Madiun	-7.64136	111.52448	8	f
+FnD Labels	Jl. Raya Bangkingan No.330, Surabaya	-7.32376	112.65166	8	
+Laboratorium Klinik Sam Husada	Jl. Trunojoyo No.58-60, Kediri Kota	-7.81826	112.01219	8	
+Laboratorium Klinik Tanjung	Jl. Raya Kasri No.448, Pasuruan	-7.65346	112.68685	8	
+Label Baju Woven	0878-3886-4997 (Bu Latifiyah) - Jl Raden Patah, Jombang	-7.54410	112.23972	8	
+Lab pemasaran, live streming studio & Digital Agency	Jl Wedoro PP, Jl pelikan Blok Z 12 NO 5, sidoarjo	-7.34572	112.74754	8	
+Laboratorium East Area	Kepulungan Satu no, Pasuruan	-7.61504	112.68597	8	
+Laboratorium Kewirausahaan FEB UB	Jl. Universitas Brawijaya, Ketawanggede, Kec. Lowokwari, Malang	-8.03747	112.57726	8	
+Sekolah Lanjutan Tingkat Pertama Negeri 1 Pucang Laban	Jalan Raya Sarang Angin, Kaligentong	-8.22861	111.98524	8	
+AGK Labs	Dk.kapuran Dsn, Jombang	-7.72009	112.27947	8	
+Laboratorium Klinik Usada	Jalan Jeruk 117, Sidoarjo	-7.37053	112.71321	8	h
+Gitronik Labs	Jalan Keputih 2 16a, Surabaya	-7.28838	112.79932	8	
+Coil No Label	Jalan Permata Hijau 1, Kediri Kota	-7.83798	112.03114	8	
+Kosaku Coffee Lab	Jl. Manyar Kertoarjo IV No.8, Surabaya	-7.27841	112.76495	8	c
+Trident Laboratorium Gigi	Jl. Moch. Juki, Malang Kota	-7.98713	112.59812	8	h
+Label Baju Murah Surabaya	085231361659 (Bu Alfi) Jln. Simo Kalangan - Kel. Simomulyo, Surabaya	-7.26712	112.70875	8	
+SDN Labuhan 2	Sampang	-7.22260	113.07649	8	
+Label Baju yang Bagus	0878-3886-5004 (Bu Okvi) - Jalan Jayakatwang, Kediri Kabupaten	-7.79391	112.03574	8	
+Lab.akselerasi	Jln Surodinawan Gradsite, Mojokerto	-7.48598	112.42161	8	
+UPT Laboratorium Herbal Materia Medica	Jl. Lahor No.87, Batu	-7.86763	112.51934	8	
+Sora Lab - Cuci Sepatu & Reparasi Sidoarjo	Jl. Raya Kludan No.33, Sidoarjo	-7.50111	112.70486	8	
+Laboratorium Klinik CITO Surabaya	kawasan MERR, Ruko Wisma Kedung Asem Indah Jl. Dr. Ir. H. So, Surabaya	-7.32150	112.78085	8	
+Pesan Label Baju Online	0878-3886-5009 (Bu Puji) - Jl. Anjasmoro, Blitar	-8.09488	112.16364	8	
+Lab Komputer SMAN 19 Surabaya	Jl. Kedung Cowek No.390, Surabaya	-7.22115	112.77747	8	
+Desa Labuhan Kecamatan Sreseh Kabupaten Sampang	Jl. Raya Labuhan - Sreseh, Sampang	-7.22301	113.07790	8	
+Labschool FKIP Universitas Jember	Jember	-8.15068	113.71371	8	
+PT. Surya Dermato Medica Lab	Jl. Rungkut Industri III No.31, Surabaya	-7.33571	112.75708	8	
+CTM Laboratory	Jl. Benteng Pancasila No.9, Mojokerto Kota	-7.47170	112.44350	8	c
+Laboratorium Klinik Kartika II	Jl. Mastrip No.25, Blitar Kabupaten	-8.06192	112.06408	8	
+Label Baju Area Surabaya	Label Baju Surabaya Inilabel, Jalan Ploso VI 8	-7.39515	112.77467	8	
+Laboratorium Surya Medika	Jl. Pahlawan, Rembang	-6.70911	111.35859	8	
+Laboratorium Perikanan Air Tawar Universitas Brawijaya	Jalan Sumber Pasir, Malang Kabupaten	-7.97076	112.74915	8	
+Laboratorium Klinik Wlingi	Jl. Panglima Sudirman No.54, Blitar Kabupaten	-8.08553	112.31484	8	
+Laboratorium RSUD Sidoarjo	Jl. Raya Surabaya - Malang No.272, Sidoarjo	-7.46589	112.71625	8	
+Laboratorium Komputer SMAN 1 Lawang	Malang Kabupaten	-7.84160	112.70031	8	
+Distributor Alat Laboratorium dan Reagen	Jalan Jatisari 15, Sidoarjo	-7.36092	112.71730	8	h
+Halte Labruk	Jl. Balai, Lumajang	-8.15543	113.20068	8	
+Ptrus Coffee Lab and Store	Pondok Mutiara 5, Sidoarjo	-7.44806	112.69637	8	s
+SMA Labschool UNESA	Jl. Citra Raya Unesa, Surabaya	-7.30006	112.66458	8	
+Labaffa Fruitsalad	Jl. Raden Wijaya Perum Pendopo Kencana No.A16, Probolinggo	-7.75688	113.23273	8	c
+Label Baju Blitar	0878-3886-5004 (Bu Okvi) - Jalan Merdeka, Blitar	-8.09953	112.16393	8	
+Ptrus Coffee Lab	Perumahan Pondok Mutiara 7, Sidoarjo	-7.45353	112.70000	7	c
+Label Woven Gresik	0878-3886-5004 (Bu Okvi) - Jl. Kapten Darmo Sugondo, Gresik	-7.17365	112.66032	7	
+Laboratorium Kesehatan Kota Blitar	Jl. Ciliwung No.180, Blitar	-8.07733	112.17237	7	
+Jasa Label Baju Gresik	0878-3886-5004 (Bu Okvi) - Jalan, Sindujaya, Gresik	-7.15097	112.65253	7	
+Label Baju Jombang	0878-3886-5004 (Bu Okvi) - Jalan Adityawarman, Jombang	-7.55111	112.23705	7	
+Shafea The Label	Gg. III No.9A, Surabaya	-7.21750	112.77512	7	
+Wisata Gili Labak - Laut Biru Express	jl. gersik putih timur kalianget timur, Sumenep	-7.01667	113.86700	7	
+Laboratorium Klinik Probest	Jl. Dr. Sutomo No.41, Tuban	-6.89215	112.05185	7	
+Label Baju Jombang	0878-3886-4997 (Bu Latifiyah) Jl. KH. Romli Kec. Peterongan 	-7.53726	112.23938	7	
+Laboratorium Klinik "ultra Medica" Jln Batoro Katong. Ponorogo	Jalan Batoro Katong, Ponorogo	-7.85658	111.48659	7	h
+Buat Label Baju Gresik	082336512700 (Bu Okvi) Jln. Arif Rahman Hakim Jawa Timur Kel	-7.16394	112.64794	7	
+Laboratorium Klinik Parahita Diagnostic Center Banyuwangi	Jl. Basuki Rahmat No.154-156, Banyuwangi	-8.19467	114.37624	7	
+Laboratorium Klinik Bakti Analisa	Jl. Joyoboyo No.50, RT.06/RW.01, Surabaya	-7.29909	112.73154	7	
+Smkn 1 Labang	jL.raya Labang	-7.13076	112.77395	7	
+SMA Labschool UNESA	JL. CITRARAYA UNESA RD LIDAH WETAN, Surabaya	-7.29836	112.67146	7	
+Puskesmas labruk Kidul	Jl. Raya Labruk Kidul, Lumajang	-8.15163	113.20038	7	h
+Busy Hands Lab | Nail Project	Jl. Untung Suropati No.84, Surabaya	-7.28539	112.73606	7	
+Fortuna Lab Indonesia	Jl. Empunala No.56, Mojokerto Kota	-7.46661	112.44237	7	
+Label Baju Bordir Surabaya	0878-3886-5004 (Bu Okvi) Label Baju Bordir Surabaya, Sidoarjo	-7.48060	112.73586	7	
+Laboratorium Klinik Isaki	Jl. Kutisari Sel. No.36, Surabaya	-7.33599	112.74679	7	
+Air Minum Dalam Kemasan Labini		-6.89650	113.39156	7	
+Laboratorium Ultra Medica	Jl. Sultan Agung No.20, Sidoarjo	-7.44444	112.71715	7	
+Labkesda Bondowowoso	Bondowoso	-7.93066	113.81843	7	
+TK Labschool IKIP PGRI Jember	Jl. Jawa, Jember	-8.16985	113.71682	7	
+Procure Lab	Jl. Simpang Wilis Indah No.1D, Malang Kota	-7.97099	112.61636	7	
+Laboratorium Klinik Sejahtera	Jl. Dokter Wahidin Sudiro Husodo No.166, Pasuruan	-7.66108	112.90122	7	
+The Lab Cafe	Jalan Pemuda 5A, Bojonegoro	-7.15138	111.90009	7	c
+Toko Tirta Labuhan	DESA LABUHAN, Kecamatan Brondong	-6.88408	112.20531	7	
+Private Tech Labs	Jalan Bendungan Sigura-Gura V no. 30, Malang	-7.95604	112.60928	7	
+Labh Bulan Bintang Malang Raya	Jalan Sukarno Hatta DR09A, Kecamatan Lowokwaru	-7.94159	112.62302	7	
+Laboratorium Klinik HR Barokah	Jalan Ahmad Yani 6, Jombang	-7.68397	112.29957	7	h
+Rodgronn Coffee & Lab	Jl. Adityawarman No. 3 (Basement), Kepanjen, Jombang	-7.54527	112.24014	7	c
+Rumah Makan Padang Satandan Labek	Jalan Wijaya Kusuma 36, Mojokerto	-7.49149	112.43176	7	f
+Laboratorium Klinik SIMA	Jl. Tangkuban Perahu No. 14, Malang	-7.97673	112.62544	7	
+Prodia Lab	Jl. Jakarta, Kecamatan Klojen	-7.96459	112.61986	7	
+Laboratorium Klinik Pramita	Jl Adityawarman 73 -75, Surabaya	-7.55763	112.27464	7	
+Laboratorium RSUD Sidoarjo Barat	Jalan Bibis Bunder, Sidoarjo	-7.40733	112.58535	7	
+Lab Nai	Lab Nai, PT New Asia Internasional, Kecamatan Jabon	-7.54685	112.77901	7	
+Laboratorium Klinik Sejahtera	Jl. DR. Wahidin Sudiro Husodo No.166, Pasuruan	-7.66874	112.90330	7	
+Laboratorium Klinik Prodia	Jl. Pahlawan No. 12A, Sidoarjo	-7.44985	112.70863	7	
+Dough Lab	Pakuwon Mall, Kecamatan Sambikerep	-7.28855	112.67632	7	f
+The Crafter’s Lab	Pakuwon Trade Center, Surabaya	-7.29087	112.67433	7	
+Nocs Coffee Lab	Ruko Panji Makmur, Jl Panjang Jiwo 46 - 48 Blok B5, Kecamatan Tenggilis Mejoyo	-7.30798	112.76643	7	c
+Labolatorium Klinik Gubeng tabita	Jl Kusuma Bangsa no 27, Surabaya	-7.25196	112.74921	7	
+At Koffie Lab	Palm Beach FL2 No.20, Surabaya	-7.27395	112.81408	7	c
+Ro Coffee Lab	Jl. Raya Manyar 51, Kecamatan Sukolilo	-7.29182	112.76298	7	c
+Laboratorium Benih SMK PP Negeri 1 Tegalampel Bondowoso	Jalan Gunung Purnama, Bondowoso	-7.89145	113.82935	7	
+Laboratorium Klinik Nadia	Jalan Sukodadi 363, Probolinggo	-7.71549	113.51638	7	
+Laboratorium Parahita Gresik	Jl. Panglima Sudirman 92, Gresik	-7.16764	112.65411	7	
+Labuan Resort Pasir Putih Situbondo	Jl Raya Situbondo, Kecamatan Bungatan	-7.68695	113.83460	7	
+Pt Laban Raya Samodra	Jl. Dumar Industri Blk. H No.14-15, Greges, Kec. Asem Rowo, , Kecamatan Asem Rowo	-7.24891	112.69814	7	
+Laboratorium Instalasi Tenaga Listrik SMK Ahmad Yani	Gg. STM A. Yani 19, Probolinggo	-7.77062	113.21378	7	
+Source Lab Indonesia PT	Jalan Klampis Semolo Timur I No.AB-31, Semolowaru, Sukolilo,	-7.29600	112.77978	7	
+Lab Bisnis Indonesia PT	Jalan Mirah 1 7, Gresik	-7.14794	112.59785	7	
+Laboratorium Klinik Utama Kedungdoro	Jl. Kedungdoro no. 169-171Surabaya	-7.26266	112.73594	7	
+MI Nurul Islam Labruk Kidul	LABRUK KIDUL, LUMAJANG	-8.15035	113.20117	7	
+Mabruk Mart (MI Labruk Kidul)	LABRUK KIDUL, LUMAJANG	-8.15024	113.20099	7	
+Lab Persada Computer	Jl. Wijaya Kusuma No.11, Ditotrunan, Kec. Lumajang, Kabupate	-8.14410	113.22169	7	
+ORIGIN Coffee Lab	Jalan Jenderal Sudirman, Ponorogo	-7.87140	111.46677	7	c
+Laboratorium Klinik SIMA	Jalan Pahlawan Kusuma Bangsa 45, Kediri	-7.81691	112.02543	7	
+At Koffie Lab	Beverly Shopping Arcade, Surabaya	-7.26061	112.80969	7	c
+Ayam geprek labansari	Jalan Labansari 44, Surabaya	-7.25696	112.79224	7	f
+BULMA Lab	Gang Bulma Jl. KH. Dimyathi, Mormakam, Sukolilo Bar., Kec. L	-7.15730	112.79526	7	
+Lab. Komputer - Smpn 1 Jetis	Jetis, Kecamatan Jetis	-7.92859	111.47131	7	
+Labkesda Jember	dr. Soebandi, Kecamatan Patrang	-8.15596	113.70258	7	
+Label Woven Jombang	WA 0858-5009-3543 Jalan Kenanga, Candi Mulyo, Jombang	-7.53819	112.24658	7	
+Laboratorium Klinik Larissa	Jl. Rungkut Asri XII No.15, Surabaya	-7.32590	112.77573	7	
+Laboratorium Klinik Populer	Jl. Manukan Tama No.171, Surabaya	-7.26615	112.66672	7	
+Tempat Pembuatan Label Baju di Banyuwangi Terlengkap	0878-3886-4993 (Bu Alfi) Jln. Ilyas, Kapten, Banyuwangi	-8.21017	114.37173	7	
+Pusat Cetak Label Baju di Lamongan Bagus Terpercaya	0878-3886-4995 (Bu Zumrotul) - Jalan Veteran, Lamongan	-7.12080	112.42255	7	
+Labmilk CEPU	Jalan Diponegoro 61, Blora	-7.14282	111.59711	7	c
+Label Baju Lumajang	0878-3886-5009 (Bu Puji) - Jalan Bengawan Solo, Lumajang	-8.13585	113.23134	7	
+Laboratorium Klinik Sam Husada Nganjuk	Jl. Veteran No.35-37, Nganjuk	-7.60364	111.90730	7	
+Laboratorium Klinik Kencana	Ruko Puri Kencana, Jl. DR. Wahidin No.Kav 1-2, Malang Kabupaten	-7.84947	112.69550	7	
+Taman Labirin Coban Rondo	Jl. Coban Rondo No.RT. 30, Malang Kabupaten	-7.86825	112.48517	7	
+Label Baju Madiun	0878-3886-5009 (Bu Puji) - Jln. Agus Salim, Madiun	-7.63843	111.51779	7	
+Faaz Dental Laboratory	kav 11, Perumahan Regency One mojo, Jl. Mojo Kidul No.111, Surabaya	-7.26886	112.76874	7	h
+Laboratorium Kimia Farma	Jl. Pandegiling No.37, Surabaya	-7.27759	112.74094	7	h
+Label Baju Jombang	0878-3886-4997 (Bu Latifiyah) Jl. KH. Romli Kec. Peterongan 	-7.54732	112.26450	7	
+Klinik dan Laboratorium Waluyojati	Jalan Residen Sudirman 16, Surabaya	-7.25917	112.75398	7	h
+Kantor Unit Laboratorium STKIP PGRI Nganjuk	Jl. A.R. Saleh No.21, Nganjuk	-7.59920	111.89553	7	
+Tk Dharma Wanita Labruk Kidul	jalan Kyai Amir, No. 81 RT/RW. 13/03, Lumajang	-8.13333	113.21700	7	
+Kantor Camat Pucang Laban	Tulungagung	-8.26202	112.01642	7	
+Rustic Lab Perfumery by Atelier	Jl Gajah Mada Blok E1 Seberang Indomaret Masjid Assalam, Bojonegoro	-7.16813	111.89547	7	
+SIMA Lab	Jl. Ciliwung No.51, Malang Kota	-7.95386	112.64360	7	
+Cetak Label Kediri	0878-3886-5009 (Bu Puji) - Jalan, KH Ahmad Dahlan, Kediri	-7.80048	112.00253	7	
+Oud Soemênêp , Labhang Mêsêm - Paleis Poort	Sumenep	-7.00863	113.86292	7	
+PT Natura Laboratoria Prima	Jl. Stadion No.26, Pasuruan	-7.64639	112.69352	7	
+Laboratorium Karantina Pertanian Surabaya	Jl. Letjen Suprapto No.67, Sidoarjo	-7.35429	112.76615	7	
+Label Woven Surabaya	0878-3886-5009 (Bu Puji) - Jl. Jagalan, Surabaya	-7.24768	112.74474	7	
+Farza.lab	Kauman Kidul Rt 02 Rw 03, Tulungagung	-8.06135	111.86747	7	
+ROTUS LAB	Perumahan Sukorejo Indah III, Jl. Murai KK-18, Dusun Katang,	-7.82731	111.98262	7	
+Photonics Engineering Lab. ITS Surabaya	Jalan Puri Sukolilo Utara 2 102, Surabaya	-7.28323	112.79550	7	
+Laboratorium Klinik Utama Kedungdoro	Kertajaya, 60282, Jl. Kertajaya No.157, Surabaya	-7.27876	112.75997	7	
+Woven Label Kediri	0878-3886-5004 (Bu Okvi) - Jln. KH Wahid Hasyim, Kediri	-7.82029	112.00616	7	
+Jasa Cetak Label Baju di Jember Lengkap dan Murah	0878-3886-5004 (Bu Okvi) - Jln. Diponegoro, Jember	-8.17310	113.69913	7	
+Kurnia Dental Laboratory	Jalan Mojo Kidul 1 111, Surabaya	-7.26550	112.76606	7	
+Kurnia Dental Laboratory	kav 11, Perumahan Regency One mojo, Jl. Mojo Kidul No.111, Surabaya	-7.26886	112.76878	7	h
+Laboratorium Klinik Budi Sehat	Jl. HOS. Cokroaminoto, Sragen	-7.42561	111.03256	7	
+Buat Label Baju Gresik	0878-3886-5004 (Okvi) Driyorejo, Sidomukti, Gresik	-7.18129	112.62771	7	
+Sablon Label Baju Kediri	0878-3886-5009 (Bu Puji) - Jl Anjasmoro, Kediri	-7.80219	111.99541	7	
+Label Baju Sidoarjo	0878- 3886-4995 (Bu Zumrotul) - Jalan Pahlawan, Sidoarjo	-7.44894	112.71529	7	
+Laboratorium Klinik ASA	Jl. Jenggolo No.58 A, Sidoarjo	-7.44132	112.71973	7	h
+Laboratorium Klinik Utama Jenggolo	Jalan Yos Sudarso 9, Sidoarjo	-7.44436	112.72053	7	
+Label Baju Jember	0878-3886-5009 (Bu Puji) - Jalan KH. Shidiq, Jember	-8.17870	113.69241	7	
+Laboratorium Klinik Cahaya Medika	Jl. Lurah Surodarmo No.31, Nganjuk	-7.60312	111.89175	7	
+Laboratorium Klinik Safirah	Jl. Tongkol No.44, Pasuruan Kabupaten	-7.60222	112.79346	7	
+Label Woven Murah Surabaya	0878-3886-5004 (Bu Okvi) - Jalan, Maspati, Surabaya	-7.24831	112.73531	7	
+Elysium Labs	Citraland, Surabaya	-7.25816	112.62416	7	
+Laboratorium Klinik Krian Kota	Jalan Dr Setiabudi 19, Sidoarjo	-7.40888	112.58437	7	h
+Upt Laboratorium Terpadu Uns	Jalan Ir Sutami 36A, Surakarta	-7.56340	110.85586	7	
+Label Baju Di Kediri	0878-3886-4993 (Bu Alfi) - JLN. WAHID HASYIM, Kediri	-7.81707	112.00617	7	
+Lab.Fortuna	Jalan Trunojoyo 29, Sumenep	-7.02232	113.85611	7	
+Lab.Fortuna	Jalan Trunojoyo 29, Sumenep	-7.01081	113.85914	7	
+Laboratorium Pemrograman Sistem Informasi ITS	Kampus SI ITS, Surabaya	-7.27832	112.79202	7	
+Label Hijab Malang	CALL/WA 0858-5009-3543 Jln. Trunojoyo Jawa Timur - Kec. Kloj, Malang	-7.97697	112.63356	7	
+SD Negeri Labruk Kidul	Jl. Raya Labruk Kidul No.283, Lumajang	-8.14732	113.20319	7	
+Klinik Laboratorium Kusuma	Jalan Raya Petungrejo-Goranggareng, Magetan	-7.69687	111.42695	7	h
+Derizel Labs	Nganjuk	-7.75360	112.00703	7	
+Laboratorium Klinik Tanjung	Jalan Raya Porong, Pasuruan	-7.55027	112.69645	7	h
+Buat Label Woven Surabaya	Buat Label Woven Surabaya, Karang Rejo Timur, Wonokromo, Sur	-7.30469	112.73241	7	
+Laboratorium Electric Drive Poltera	Jalan Raya Camplong km.4, Sampang	-7.21573	113.27261	7	
+smartphone_labpersada	Lumajang	-8.12202	113.22527	7	
+PT Labbaika Cipta Imani	Jalan Masjid 542, Bojonegoro	-7.12344	112.09667	7	
+GanZh Guitar Lab	Jalan Perumahan Mojoronto Indah 33, Kediri Kota	-8.09400	112.17088	7	c
+Laboratorium Klinik Patra Medika	Jl. Surabaya No.56, Blora	-7.14915	111.59477	7	
+Laboratorium Lingkungan Tulungagung	Jalan Sultan Agung III 7, Tulungagung	-8.04915	111.90445	7	
+Label Hangtag Baju	0878-3886-5009 (Bu Puji) - Jl Diponegoro, Kediri	-7.81339	112.01360	7	
+Laboratorium Terintegrasi Uinsa	Surabaya	-7.32178	112.73424	7	
+Laboratorium Infokom UMM	Jl. Karyawiguna No.336, Malang Kabupaten	-7.92120	112.59890	7	
+Label Baju Desain	0878-3886-5004 (Bu Okvi) - Jalan Johar, Surabaya	-7.24718	112.73953	7	
+Kali Labang		-7.89278	113.69028	7	
+Bikin Label Produk	0878-3886-4997 (Bu Latifiyah) - Jl Aris Munandar, Malang	-7.98245	112.63639	7	
+Cetak Label Kertas	0878-3886-4997 (Bu Latifiyah) - Jl Kapasan, Surabaya	-7.24068	112.75302	7	
+Giras Rowo Labruk	Lumajang	-8.15075	113.20782	7	c
+laboratoriumklinikdrhabib	Jln.Raya Prajekan, Seraten I, Komplek pertokoan, Prajekan ki	-7.80075	113.97749	7	h
+Sayap-Jendela arts laboratory	Jalan Kapten Ramli 252, Bojonegoro	-7.14404	111.87704	7	
+Lab Klinik Ima	Jalan Bhayangkara 6, Ponorogo	-7.87072	111.46727	7	
+Laboratorium Rampal Diagnostika	Jalan WR Supratman 1, Malang	-7.96478	112.63512	7	
+Label Woven Malang	0878-3886-4993 (Bu Alfi) - Jl Trunojoyo, Malang	-7.97644	112.63360	7	
+Lab Mikrobiology klinik GdC lantai5	Surabaya	-7.26765	112.75743	7	h
+Lab. Diagnostik Teknik Elektromedik Poltekkes Surabaya	Jl. Pucang Jajar Timur No.10, Surabaya	-7.28512	112.76099	7	
+Label Baju Laundry	0878-3886-4993 (Bu Alfi) - Jln Mahakam, Blitar	-8.08897	112.15495	7	
+Dus Kemasan dan Label Produk	Jalan Desa Sekardangan 14F, Sidoarjo	-7.26265	112.74256	7	
+Cetak Label Baju Malang	0878-3886-5009 (Bu Puji) - Jln. Narotama, Malang	-7.97722	112.63770	7	
+Laboratorium Klinik Analisa Abadi	Jl. DR. Wahidin Sudirohusodo No.93, Tuban	-6.89761	112.04112	7	
+Hangtag Label di Malang	0878-3886-4997 (Bu Latifiyah) Jl. Digul Bunulrejo Kec. Blimb	-7.96709	112.64706	7	
+Label Baju Murah Tulungagung	Jl. Jend. A. Yani Timur, Tulungagung	-8.06459	111.90118	7	
+Masjid Baru Al Quba' Labuhan	Unnamed Road, Lamongan	-6.88221	112.20724	7	m
+Laboratorium Klinik HR Barokah	Jl. A. Yani No.84, Jombang	-7.68296	112.29549	7	
+Label Baju Katun	0878-3886-5009 (Bu Puji) - Jalan Anjasmoro, Kediri	-7.81046	111.99470	7	
+Label Baju Kediri	0878-3886-5010 (Bu Lestari) - Jalan Kawi, Kediri	-7.81038	112.00249	7	
+Sentra Medika Surabaya - Klinik, Laboratory, Apotik	Jalan Raya Tenggilis, Surabaya	-7.32017	112.75993	7	h
+Label Baju Murah Kediri	085231361659 (Bu Alfi) Jln. Diponegoro Kel/Ds. Kec. Kediri K	-7.81247	112.01157	7	
+Cetak Label Malang	0878-3886-4993 (Bu Alfi) - Jl Suropati, Malang	-7.97695	112.63351	7	
+Alat Laboratorium dan Alat Pertanian	Jalan Danau Matana 4, Malang	-7.97688	112.65569	7	
+Alat Laboratorium dan Alat Pertanian	Jalan Danau Matana 4, Malang	-7.97223	112.65993	7	
+Buat Label Baju Surabaya	082336512700 (Bu Okvi) Jl. Ketupa Ketabang, Kec. Genteng, Ko	-7.25640	112.74475	7	
+Smpn 2 Labang	Bangkalan	-7.15375	112.80980	7	
+Laboratorium Kesehatan Daerah Dinas Kesehatan Kabupaten Rembang	Jalan Raden Saleh 3, Rembang	-6.70612	111.33987	7	
+Puskesmas Pembantu Laban	Jalan Raya Laban, Gresik	-7.30139	112.61754	7	h
+Label Baju Kediri	082336512700 (Bu Okvi) Jl. Kyai Doko, Doko, Ngasem, Kediri, 	-7.81086	112.04028	7	
+Label Tag Kaos	0878-3886-4993 (Bu Alfi) - Jl Kawi, Kediri	-7.81015	112.00166	7	
+Cofilem Café and Film Lab	Jl. Kedungsari No.117A, Surabaya	-7.26647	112.73164	6	c
+Laboratorium Klinik Raya	Jl. Raya Wlingi-Karangkates Jl raya No.8, Blitar	-8.14477	112.37003	6	
+Cetak Label Baju Jombang	0878-3886-4997 (Bu Latifiyah) - Jln. Cut Nyak Dien, Jombang	-7.54135	112.23119	6	
+Kedai Kopi Ketan Labama	Jl. Raya Sengkaling No.159, Malang Kabupaten	-7.91552	112.58672	6	c
+Laboratorium Sistem Manufaktur	Fakultas Teknologi Informasi ITS, Lt. 1, Surabaya	-7.27815	112.79218	6	
+Pesan Label Baju Lamongan	0878-3886-5010 (Lestari) Deket Wetan, Kecamatan Deket, Kabup	-7.11798	112.44553	6	
+PAUD Lab School	Jl. Lintasan, Kediri Kota	-7.80695	112.00397	6	
+UPT Laboratorium Kesehatan Daerah	Jl. Dr. Wahidin Sudirohusodo No.702, Gresik	-7.16655	112.60721	6	
+Label Baju Murah Sidoarjo	0878-3886-5010 (Bu Lestari) - Jln, Pahlawan, Sidoarjo	-7.45090	112.71338	6	
+Laboratorium Eksplorasi Menggung	Jl. Giyanti, Kec. Cepu, Kab. Blora-Jawa Tengah	-7.13682	111.59968	6	
+PT. Novell Pharmaceutical Laboratories, manyar kartika	Jalan Manyar Kartika I 16, Surabaya	-7.29047	112.76637	6	
+Laboratorium Virologi BBPPTP Surabaya	Jalan Raya Mojoagung 52, Jombang	-7.56773	112.33159	6	
+Label Baju Hijab	0878-3886-5010 (Bu Lestari) - Jalan Veteran, Surabaya	-7.23902	112.73656	6	
+Label Baju Terdekat	0878-3886-5010 (Bu Lestari) - Jln. Dhoho, Kediri	-7.81911	112.01150	6	
+Label Baju Murah Gresik	0878-3886-5009 (Puji) Tlogopatut, Kecamatan Gresik, Kabupate	-7.17270	112.63657	6	
+Lab ICT SMA Negeri 1 Jember	Jember	-8.17821	113.70725	6	
+Laboratorium Informatika dan Komputer Teknik Elektro Universitas Brawi	Jalan Mt Haryono 167, Malang Kota	-7.95113	112.61259	6	
+Label Woven Surabaya	CALL/WA 0858-5009-3543 Jln. Dinoyo Kel. Keputran Kec. Tegals, Surabaya	-7.28572	112.74535	6	
+Cetak Label Baju	0878-3886-5004 (Bu Okvi) - Jalan Jagalan, Surabaya	-7.24847	112.74467	6	
+Laboratorium Sumber Waras	Jl. Seruni No.17, Blitar Kota	-8.09959	112.16741	6	h
+Label Nama Baju Anak	0878-3886-5004 (Bu Okvi) - Jl. Aris Munandar, Malang	-7.98461	112.63328	6	
+Label Baju Printing	0878-3886-5009 (Bu Puji) - Jl, Mastrib, Madiun	-7.62995	111.52254	6	
+Pesan Label Baju Gresik	0878-3886-5010 (Lestari) Pulopancikan, Kecamatan Gresik, Kab	-7.16393	112.65867	6	
+Label Baju Woven di Kudus	0878-3886-5004 (Bu Okvi) Jl. Sentot Prawirodirjo Kec. Jati K	-6.83338	110.85886	6	
+Laboratorium Klinik Populer	Jl. Bendul Merisi No.12, Surabaya	-7.30610	112.73932	6	
+Label Kain Woven	0878-3886-4997 (Bu Latifiyah), Surabaya	-7.24607	112.72993	6	
+SDN Sukolilo Barat 2 Labang	Jl. Raya SekarBungoh, Bangkalan	-7.15957	112.78289	6	
+SD Negeri 2 Labanasem	Dusun Kawang Desa Labanasem, Banyuwangi	-8.27462	114.31876	6	
+SD Negeri 2 Labanasem	Dusun Kawang Desa Labanasem, Banyuwangi	-8.29708	114.30681	6	
+Hangtag Label Baju	0878-3886-4995 (Bu Zumrotul) Jl. Tidar Tembok Dukuh Kec. Bub	-7.25708	112.72936	6	
+Cetak Label Baju Surabaya	0878-3886-5010 (Bu Lestari) - Jalan Kenjeran, Surabaya	-7.24212	112.75470	6	
+Pura Jagad Dumadi Laban	Gg. Pura, Gresik	-7.29991	112.61867	6	m
+Laboratorium Teknik Informatika UMM	Jalan Raya Tlogomas 246, Malang	-7.92139	112.59942	6	
+Berdaya Labs	Bnn Kota Surabaya, Jalan Gayungsari I 89	-7.32647	112.73566	6	
+Laboratorium Metrologi Industri Teknik Mesin Universitas Brawijaya	Studio Homeband Universitas Brawijaya, Jalan Mt Haryono 161, Malang	-7.95017	112.61298	6	
+Label Baju Keren	0878-3886-4995 (Bu Zumrotul) Jl. Empunala Mergelo, Balongsar	-7.46578	112.43964	6	
+Label Baju Keren	0878-3886-4995 (Bu Zumrotul) Jl. Empunala Mergelo, Balongsar	-7.46653	112.44057	6	
+La Moras Laboratorium	Jalan Niaga 36, Pamekasan	-7.16325	113.48464	6	h
+Label Woven Jombang	0878-3886-4993 (Bu Alfi) - Jl Teuku Umar, Jombang	-7.54405	112.23251	6	
+Laboratorium Medis Ar Rahman	Jl. Imam Bonjol No.17, Blitar	-8.09846	112.18264	6	
+Label Baju Daerah Gresik	WA 0858-5009-3543 Wadak Kidul, Duduk Sampeyan, Gresik	-7.12343	112.52473	6	
+Laboratorium Prosenda Baru Jember	Jl. Letjend Suprapto No.72, Jember	-8.18210	113.70326	6	
+Label Baju Sulam	085231361659 (Bu Alfi) Jln. Jagalan, Surabaya	-7.24379	112.74461	6	
+Rudi Dental Laboratory ( Rdl ) Bojonegoro	Bojonegoro	-7.21586	111.93587	6	
+Laboratorium Klinik Jenggolo (Klinik Utama)	Jl. IR. H. Juanda No.14, Jombang	-7.54849	112.23510	6	
+Pesan Label Baju Gresik	0878-3886-5010 (Lestari) Pulopancikan, Kecamatan Gresik, Kab	-7.16676	112.65582	6	
+Label Woven Ponorogo	0878-3886-4997 (Bu Latifiyah) - Jl Gajah Mada, Ponorogo	-7.87136	111.47237	6	
+Label Kaos Sidoarjo	0878-3886-5004 (Bu Okvi) - Jalan Yos Sudarso, Sidoarjo	-7.44600	112.71962	6	
+Jual Label Akrilik Bagus	0878-3886-5009 (Bu Puji) Jl. Kresno Dusun Kebonagung, Kebona	-7.65243	111.32961	6	
+Caya Laboratorium Klinik	Jalan Ir Soekarno 28, Surabaya	-7.30456	112.78107	6	
+Label Hijab di Malang	CALL/WA 0858-5009-3543 Jln. Basuki Rachmat Jawa Timur Kec. K, Malang	-7.96922	112.62395	6	
+Label Woven Malang	0878-3886-5009 (Puji) Tumapel, Ngatik, Ranggawuni, Singosari	-7.89378	112.65884	6	
+Laboratorium Terpadu Universitas PGRI Madiun	Madiun	-7.63660	111.54224	6	
+Nu_care lazisnu Labuhan Sreseh	Sampang	-7.21470	113.09045	6	
+Label Baju Blitar	CALL/WA 0858-5009-3543 Jln. Lawu Kel. Kauman Kec. Kepanjen K, Blitar	-8.09677	112.16296	6	
+Label Baju Kediri	0878-3886-4997 (Bu Latifiyah) Jl. Letnan Jenderal Sutoyo Ban	-7.77344	112.19707	6	
+Laboratorium Terpadu	Jl. Pucang Jajar Tengah, Surabaya	-7.28389	112.76147	6	
+Label Kaos Mojokerto	0878-3886-5010 (Bu Lestari) - Jaln. Pemuda, Mojokerto	-7.46264	112.43542	6	
+Pusat Cetak Label Baju di Pasuruan Murah dan Lengkap	0878- 3886-4995 (Bu Zumrotul) - Jalan Hayam Wuruk, Pasuruan	-7.64646	112.90334	6	
+Label Baju Woven di Kudus	0878-3886-5004 (Bu Okvi) Jl. Sentot Prawirodirjo Kec. Jati K	-6.83197	110.85571	6	
+BJA Alat Lab	Jalan Wonorejo Permai Timur VI 6, Surabaya	-7.31728	112.79565	6	
+Label Woven Terdekat	0878-3886-5009 (Bu Puji) - Jln. Diponegoro, Kediri	-7.81128	112.01091	6	
+Alat Laboratorium Buring, Alat Lab Bagus, Alat Laboratorium Asli	Jl Danau Limboto Barat Dalam 2 Blok A 4 C 15 Sawojajar Malan	-7.96792	112.65974	6	
+Busy Hands Lab | Nail Project	Jl. Sulawesi No.7, Gresik	-7.15203	112.61555	6	
+Laboratorium RSJD Dr Az Surakarta	Jl. Ki Hajar Dewantara No.80, Surakarta	-7.55633	110.86281	6	
+Lab. Mekanika Tanah Teknik Sipil Univ. Brawijaya	Jalan M.T. Haryono, Malang Kota	-7.94927	112.61359	6	
+Pembuat Label Baju Surabaya	082336512700 (Bu Okvi) Jl. Embong Malang Kedungdoro, Kec. Te, Surabaya	-7.26127	112.73903	6	
+Lab Kimia SMAN 1 Gresik	Jalan Arief Rahman Hakim 01, Gresik	-7.15890	112.64169	6	
+Label Baju Satin	0878-3886-5009 (Bu Puji) - Jl Wakhid Hasyim, Kediri	-7.82342	112.00629	6	
+Label Baju Tulungagung	CALL/WA 0858-5009-3543 Jln. Veteran, Jawa Timur Kec. Mojorot, Kediri	-7.81305	112.00140	6	
+Laboratorium Medis Patra Medica	Jl. Cokroaminoto No.42, Rembang	-6.70790	111.35243	6	
+Klinik Umum dan Laboratorium Medis Citra Gading Medika	Jalan Brigadir Jenderal Katamso, Kavling A 408-409-411, Sura, Sidoarjo	-7.34976	112.74039	6	h
+Laboratorium Induk Kimia & Material TNI AL	Surabaya	-7.21740	112.74454	6	
+Jasa Cetak Label Baju di Sidoarjo Murah Terlengkap	0878-3886-4997 (Bu Latifiyah) - Jl KH Mimbar, Jombang	-7.53498	112.23473	6	
+UD laba laba	Ampel, Jember	-8.35186	113.54739	6	
+Label Nama Baju Sekolah	0878-3886-5010 (Bu Lestari) - Jl Jawa, Jember	-8.16906	113.71295	6	
+Nama Label Baju Muslim	085231361659 (Bu Alfi) Jln. Rajawali, Sidoarjo	-7.39924	112.73003	6	
+Laboratorium Ergonomi PPNS	Unnamed Road, Surabaya	-7.27895	112.79495	6	
+Laboratorium Klinik Prodia	Jalan Undaan Wetan 46, Surabaya	-7.25354	112.74480	6	
+Lab Skill FK Unisma	MT Haryono, Malang	-7.93694	112.61340	6	
+Label Kaos Kaki	0878-3886-5010 (Bu Lestari) - Jalan. Jendral Basuki Rahmat, Sidoarjo	-7.41052	112.58056	6	
+Label Baju Kertas	0878-3886-4993 (Bu Alfi) Jl. Sindujoyo Kebungson Kec. Gresik	-7.15276	112.65134	6	
+Label Satin Printing Surabaya	0878-3886-5004 (Bu Okvi) - Jln. Dupak, Surabaya	-7.24607	112.72993	6	
+Satin Label Woven	0878-3886-4997 (Bu Latifiyah) - Jl Semut Baru, Surabaya	-7.24508	112.74483	6	
+Lapangan Labang Baru	Bangkalan	-7.14284	112.78282	6	
+Label Baju Bangil	0878-3886-5009 (Bu Puji) - Jl. Kolursari, Pasuruan	-7.60511	112.78320	6	
+LAB DIAGNOSTOC & RADIOLOGI RAUD dr. SOETOMO SURABAYA	Jalan Dharmawangsa, Surabaya	-7.26759	112.75723	6	h
+Label Baju Murah Kudus	0878-3886-4993 (Bu Alfi) - Jl Pramuka, Kudus	-6.81205	110.85042	6	
+Label Merk Baju Kediri	0878-3886-5004 (Bu Okvi) - Jl Wakhid Hasyim, Kediri	-7.82563	112.00586	6	
+Pusat Label Baju di Mojokerto Murah Berkualitas	0878-3886-5010 (Bu Lestari) - Jaln, Brawijaya, Mojokerto	-7.46340	112.43300	6	
+Pembuatan Label Baju Jombang	0878-3886-5010 (Bu Lestari) - Jl Wakhid Hasyim, Jombang	-7.54152	112.23739	6	
+Laboratorium Klinik Panglima Sudirman	Malang	-7.96584	112.63947	6	h
+Jual Label Kaos	0878-3886-5010 (Bu Lestari) - Jln. Veteran, Pasuruan	-7.64498	112.91383	6	
+Cetak Label Satin	0878-3886-4997 (Bu Latifiyah) - Jl Surya, Sukoharjo	-7.60599	110.87810	6	
+Labadikit Store	Jl. Pandan, Kediri Kabupaten	-7.73058	112.20148	6	
+Ellc Label	Jalan Pandan Wangi 10, Jombang	-7.55310	112.25007	6	s
+Label Baju Sidoarjo	082336512700 (Bu Okvi) Jl. Raya Siwalanpanji Siwalanpanji, K	-7.43728	112.72342	6	
+GBT Ora et Labora	Jl. Nias No.8, Surabaya	-7.26850	112.75165	6	m
+Label Baju di Sragen Murah	0878-3886-5010 (Bu Lestari) Jl. Sukowati Kabupaten Sragen Ja	-7.42409	111.03026	6	
+Ortho Lab Solution	No., Jl. Walikota Mustajab No.59C, Surabaya	-7.26014	112.74564	6	h
+Label Baju Bayi	0878-3886-5010 (Bu Lestari) - Jalan Kapas Krampung, Surabaya	-7.24612	112.76014	6	
+Tempat Bikin Label Baju di Malang Murah Lengkap Terpercaya	0878-3886-4993 (Bu Alfi) - Jaln, Majapahit, Malang	-7.97738	112.63010	6	
+Label Bahan Satin	0878-3886-4993 (Bu Alfi) - Jl Mastrib, Blitar	-8.10189	112.16638	6	
+Label Woven di Nganjuk	0823-3651-2700 ( Bu Okvi ) Jl. Teuku Umar Kec. Nganjuk Kabup	-7.61410	111.89901	6	
+Tempat Cetak Label Baju di Ngawi Murah Terlengkap	0878-3886-5009 (Bu Puji) - Jaln, Brawijaya, Ngawi	-7.40886	111.44229	6	
+Label Baju Mojokerto	CALL/WA 0858-5009-3543 Kedundung, Mojokerto	-7.46367	112.45602	6	
+Kantor Kecamatan Labang	Bangkalan	-7.15740	112.80297	6	
+UPT Laboratoratorium Dinas Kesehatan Kabupaten Wonogiri	Wonogiri	-7.80534	110.92062	6	h
+Lab. Beton ITN	Jl. Bendungan Sigura-gura, Malang	-7.95698	112.61479	6	
+LIMO LABEL	Jalan Siwalankerto 25, Surabaya	-7.33520	112.73338	6	
+Lab Komputer TC 4 Jurusan Teknik Informatika	Jalan Kalirungkut, Surabaya	-7.32325	112.76815	6	
+Label Nama di Baju Pramuka	085231361659 (Bu Alfi) Jln. Mastrip, Madiun	-7.63222	111.52891	6	
+Cafe Labogi Reborn	Jalan Cempaka 5, Batu	-7.87324	112.50981	6	c
+Laboratorium Klinik Sam Husada	JL Pangeran Diponegoro No.3, Nganjuk	-7.59814	112.10561	6	
+Percetakan Label Baju di Surabaya	0878-3886-5004 (Bu Okvi) - Jl Bubutan, Surabaya	-7.25066	112.73598	6	
+Label Baju Untuk Laundry	0878-3886-5010 (Bu Lestari) - Jl Gajahmada, Purwodadi, Grobogan	-7.09688	110.91144	6	
+Label Baju di Surabaya	0878-3886-4997 (Bu Latifiyah) - Jalan Rajawali, Surabaya	-7.23828	112.73435	6	
+Label Baju Art Paper	0878-3886-5009 (Bu Puji) Jl. Praban Wetan II Alun-alun Conto, Surabaya	-7.25575	112.73464	6	
+Cetak Label Baju Murah Sidoarjo	0878-3886-5009 (Bu Puji) - Jln. Trunojoyo, Sidoarjo	-7.44822	112.72041	6	
+Buat Label Baju Murah di Malang	085231361659 (Bu Alfi) Jln. Sudirman, Panglima, -Kel. Klojen, Malang	-7.97678	112.63650	6	
+Jasa Cetak Label Baju di Tulungagung Murah Terpercaya	0878-3886-5010 (Bu Lestari) - Jl. K. H. Wahid Hasyim, Tulungagung	-8.06432	111.89941	6	
+Pt. National Label	Ruko Panji Makmur 12, Surabaya	-7.30909	112.76611	6	
+Label Merk Baju Tulungagung	0878-3886-5009 (Bu Puji) - Jl. Pahlawan, Tulungagung	-8.05123	111.90829	6	
+Tempat Cetak Label Baju di Pati Bagus Terlengkap	0878-3886-5009 (Bu Puji) - Jln. Rogowongso, Pati	-6.75421	111.04134	6	
+Pendidikan Guru dan Taman Kanak-Kanak Lab UM	Jl. Magelang No.2, RW.3, Malang Kota	-7.96344	112.62093	6	
+Label Baju Untuk Laundry	0878-3886-5010 (Bu Lestari) - Jl Gajahmada, Purwodadi, Grobogan	-7.08107	110.98376	6	
+cipta d.lab	Jalan Pandegiling 3, Surabaya	-7.27989	112.74318	6	h
+Label Ukuran Baju S M L	0878-3886-5004 (Bu Okvi) - Jl Indrapura, Surabaya	-7.24220	112.73389	6	
+Balai Desa Labruk Kidul	National Rte 3, Lumajang	-8.15010	113.20109	6	
+Mini Dental Laboratorium	Jalan Gubeng Timur Blok SGO No.4H, Surabaya	-7.26598	112.75591	6	
+Lab pro medika	Jalan Raya, Bojonegoro	-7.12901	111.76302	6	
+UGD Puskesmas Labeng	Jl. Raya Sukolilo Barat No.140, Bangkalan	-7.15816	112.78869	6	
+Label Merk Malang Singosari Malang	0878-3886-4993 (Bu Alfi) - Jl Indraprasta, Malang	-7.97541	112.65002	6	
+Energy Engineering and Environmental Conditioning Laboratory	Jalan Teknik Komputer 1 204, Surabaya	-7.28372	112.79646	6	
+Label Baju Sablon	0878-3886-4993 (Bu Alfi) - Jln, Yos Sudarso, Nganjuk	-7.60670	111.90171	6	
+Balai Besar Laboratorium Kesehatan	Karangmenjangan 18, Surabaya	-7.27004	112.75990	6	
+Lab Konversi Energi Teknik Mesin UTM	Jalan Raya Telang, Perumahan Telang Inda, Kecamatan Kamal, B	-7.12656	112.72194	6	
+Label Baju Gresik	0878-3886-5010 (Bu Lestari) - Jalan RE Martadinata, Gresik	-7.15137	112.65503	6	
+Label Woven Tulungagung	0878-3886-4993 (Bu Alfi) - Jl Diponegoro, Tulungagung	-8.06692	111.90171	6	
+Label Kertas untuk Baju Tulungagung	0878-3886-5010 (Bu Lestari) Jl. Teuku Umar Kauman Kec. Tulun	-8.06428	111.90041	5	
+Cetak Label Baju Harga	0878-3886-5010 (Bu Lestari) - Jln. Veteran, Blitar	-8.10089	112.16862	5	
+Laboratorium Klinik Dialisa	JL. Jemur Andayani 50 Blok D/33-35, Jemur Wonosari, Winocolo, Surabaya	-7.32995	112.74133	5	
+Lab. Konstruksi dan Kekuatan Teknik Perkapalan ITS	Surabaya	-7.28072	112.78961	5	
+Label Baju Jombang	0858-5009-3543 (WA) Sumbermulyo, Kecamatan Jogoroto, Kabupat	-7.56096	112.27443	5	
+Labuanbajoku	jl. kunir, rado, Madiun	-7.60955	111.51379	5	
+Natura Laboratoria Prima PT	Jalan Stadion 26, Pasuruan	-7.64682	112.89986	5	
+Pasar Rebuen Labang	Bangkalan	-7.14109	112.77396	5	f
+Laboratorium Klinik Persada	Jl. Bali No.63, Madiun	-7.62775	111.52525	5	
+Label Woven Jeans	0878-3886-4995 (Bu Zumrotul) - Jl Kedungsari, Surabaya	-7.26827	112.73500	5	
+Scream Audio Labs Studio Records	Jl. Penjawi, Pati	-6.74277	111.03906	5	
+Bordir Label Banyuwangi	0878-3886-4993 (B. Alfi) Bordir Banyuwangi	-8.21802	114.35403	5	
+Sumber Wandhe Coffee Lab	Dsn Sumber Rt 08, Rw 13, Ds Wonosalam, Kec Wonosalam, Jombang	-7.70620	112.37286	5	f
+Label Kertas di Kediri	0823-3651-2700 ( Bu Okvi ) Jl. Himalaya Kec. Mojoroto Kota K	-7.81223	111.99636	5	
+Hang Tag Label Baju	0878-3886-4993 (Bu Alfi) - Jl Veteran, Blitar	-8.10095	112.16866	5	
+Label Pada Baju	0878-3886-4995 (Bu Zumrotul) - Jln. Indraprasta, Malang	-7.97666	112.64725	5	
+Label Untuk Kaos Distro	0878-3886-4997 (Bu Latifiyah) - Jl Kahuripan, Malang	-7.97775	112.63371	5	
+Field Lab FK UNS	Jalan Ir Sutami 36A, Surakarta	-7.55812	110.85143	5	
+Label Baju Sidoarjo	CALL/WA 0858-5009-3543 Jl. Pahlawan Sidoarjo	-7.44885	112.70324	5	
+Jasa Pembuatan Label Baju Malang	0878-3886-5010 (Bu Lestari) - Jln. Trunojoyo, Malang	-7.97725	112.63371	5	
+Label Tag Baju	0878-3886-5010 (Bu Lestari) - Jl. Pattimura, Malang	-7.97438	112.63488	5	
+Gili labak surganya madura	Talango-Sumenep-Madura	-7.01667	113.86700	5	
+Desa Ekowisata Labuhan - Mitra Binaan Pertamina Hulu Energi WMO	Desa Labuhan Kecamatan Sepulu, Bangkalan	-6.88527	112.99353	5	
+Label Baju Gantung	0878-3886-4993 (Bu Alfi) Jl. Kedung Anyar Wetan Kedungdoro K, Surabaya	-7.26583	112.73187	5	
+DEV Komputer Labs	Jalan Selomangleng 46B, Kediri	-7.80990	111.97764	5	
+Satin Woven Label Maker	0878-3886-5004 (Bu Okvi) - Jalan Panglima Sudirman, Madiun	-7.63063	111.51969	5	
+Label Baju Jember	CALL/WA 0858-5009-3543 Jln. Fatahillah Jember	-8.10145	113.73244	5	
+Usman Laboratorium Gigi	JL. Raya Buncitan, No. 16, Sedati, Sidoarjo	-7.39548	112.77605	5	h
+Laboratorium AKAMIGAS Cepu	Jl. Gajah Mada No. 38, Blora	-7.13486	111.60334	5	
+Pusat Cetak Label Baju di Bojonegoro Murah Terlengkap	0878-3886-4993 (Bu Alfi) - \tJl. Teuku Umar, Bojonegoro	-7.15342	111.88885	5	
+Cafe Dawet Labu	Jalan Malang, Kediri Kabupaten	-7.75721	112.28482	5	c
+Laboratorium Konversi Energi Listrik	Teknik Elektro, Jalan, Surabaya	-7.28501	112.79591	5	
+Lab Kesmavet FKH UNAIR	Kampus C Mulyorejo, Surabaya	-7.27004	112.78769	5	
+Lokasi Pembuatan Label Baju di Lamongan Murah	0878-3886-5009 (Bu Puji) - Jalan, Andansari, Lamongan	-7.12157	112.41567	5	
+Label Baju Murah Madiun	0823-3651-2700 (Bu Okvi) Jl. Mangga Kejuron Kec. Taman Kota 	-7.63332	111.52005	5	
+Cetak Label Katun	0823-3651-2700 (Bu Okvi) Jl. Purba Nyalaran, Blumbungan Lara	-7.16524	113.48215	5	
+Bordir Label Merk	0878-3886-4995 (B. Zumrotul) Bordir Merk Baju, Malang	-8.04563	112.58241	5	
+Gili labak surganya madura	Talango-Sumenep-Madura	-7.00879	113.86088	5	
+Laboratorium Klinik Bharmalab	Pamekasan	-7.01337	113.55610	5	h
+Label Bordir Surabaya	0878-3886-4993 (B. Zumrotul) Bordir Surabaya Timur	-7.27925	112.75970	5	
+Print Label Baju Murah	0878-3886-5010 (Bu Lestari) - Jl. Barito, Nganjuk	-7.59658	111.90485	5	
+Pembuatan Label Kaos	0878-3886-5004 (Bu Okvi) - Jl Gajah Mada, Madiun	-7.61074	111.51737	5	
+Label Baju Harga	0878-3886-4997 (Bu Latifiyah) Jl. Dapuan Baru, Kec. Pabean C	-7.22857	112.73094	5	
+Masjid Syaichona Labang Baru	Bangkalan	-7.14337	112.78243	5	m
+Laboratorium Klinik Persada	Jl. KH. Wahid Hasyim No.63/65, Jombang	-7.54356	112.23728	5	
+Pantai gili labak	Kalianget, Sumenep	-7.05288	113.94077	5	
+Laboratorium Biomedik	Gedung Biomedik Fakultas Kedokteran, Lt. 1, Malang Kota	-7.95367	112.61324	5	
+Label Kerah Kaos	0878-3886-5010 (Bu Lestari) - Jalan. Kedungsari, Surabaya	-7.26699	112.73299	5	
+Label Satin Banyuwangi	0878-3886-5004 (Bu Okvi) - Jalan Kapten Ilyas, Banyuwangi	-8.21030	114.37143	5	
+Laboratorium Mitra Utama	Jalan Dokter Sutomo No.80, Jombang	-7.55270	112.23199	5	
+SD Laboratorium UN PGRI Kediri	Jl. Lintasan no 7 Mojoroto Kota Kediri	-7.81699	112.00565	5	
+Kentong Labuhan Brondong Lamongan	Dusun Kentong Desa Labuhan, Tuban	-6.92222	112.14883	5	
+Labinkimat	Jalan Balang, Surabaya	-7.21794	112.74442	5	
+Label Hijab Sidoarjo	CALL/WA 0858-5009-3543 Jln. Yos Sudarso, Sidoarjo	-7.44475	112.72046	5	
+Lab PK Rsud Sampang	Jalan Rajawali 10, Sampang	-7.19687	113.24408	5	h
+Label Pada Pakaian	0878-3886-4997 (Bu Latifiyah) - Jl Kyai Mojo, Sidoarjo	-7.41498	112.58278	5	
+Laboratorium Klinik Nadia	Jalan Sukodadi 363, Probolinggo	-7.71859	113.50907	5	
+Lab Multimedia SMA Hangtuah 2 Sidoarjo	Sidoarjo	-7.36802	112.73505	5	
+Adiguna Label Indonesia	Jalan Tambak Osowilangun 61, Surabaya	-7.21626	112.65413	5	
+Label Bahan Akrilik	0878-3886-5004 (Bu Okvi) Jl. Supriadi Bago Kec. Tulungagung 	-8.07334	111.90640	5	
+Remaja Masjid Jami' Sabilul Huda Laban Kulon	Jalan Raya Laban 3, Gresik	-7.30181	112.62013	5	m
+LABA 07	Jalan Danau Toba 16, Malang	-7.98089	112.65559	5	
+Laban Permai	Laban, Mojolaban, Sukoharjo	-7.59438	110.90836	5	
+Label Bordir Malang	0878-3886-4995 (B. Zumrotul) Bordir Komputer Malang Kota	-8.05923	112.59338	5	
+Jasa Pembuatan Label Baju di Surabaya	0878-3886-4993 (Bu Alfi) - Jl Indrapura, Surabaya	-7.24358	112.73306	5	
+UNO Label Stiker dan Gelang Pasien	Amerta Residence B/1, Surabaya	-7.31281	112.79620	5	
+Laboratorium Klinik Darsono	Jl. Darsono No.1A, Batu	-7.87361	112.51991	5	
+Bisma Labs	Jalan Sambong Dukuh 10, Jombang	-7.53004	112.23898	5	
+Panti Asuhan Ora Et Labora	Jalan Wonorejo Permai Selatan IX, Blok CC 105, Surabaya	-7.31675	112.79436	5	
+Lab multimedia smkn11 surabaya	Siwalan kerto , surabaya	-7.33890	112.74593	5	
+Bordir Label Kediri	0878-3886-4993 (B. Alfi) Bordir Kediri	-7.86338	111.95068	5	
+Label Hang Tag	082336512700 (Bu Okvi) Jl. Kranggan Bubutan, Kec. Bubutan, K, Surabaya	-7.25607	112.72851	5	
+Konsultasi Gizi Online - Laboratorium Gizi	Jl. Bendul Merisi No. 126, Surabaya	-7.30615	112.74625	5	
+Pulau gili labak	Kombang, Sumenep	-7.03463	113.89333	5	
+Bikin Label Baju di Malang	082336512700 (Bu Okvi) Jl. Saptorenggo Boro Bugis, Saptoreng	-7.95741	112.68454	5	
+Syahid Dental Laboratorium	Banyuwangi	-8.44028	114.18568	5	h
+Label Bordir Bahan Woven	0878-3886-4993 (B. Alfi) Bordir Woven Surabaya, Sidoarjo	-7.39515	112.61535	5	
+Laboratorium Pendidikan Agama - LPA UM	Graha Rektorat UM, Jalan Semarang 5, Malang Kota	-7.96265	112.61895	5	
+Laboratorium Klinik permata	Bebekan Taman, Sidoarjo	-7.35047	112.70200	5	h
+Microwave, Antenna & Propagation Lab at ITS	Kampus ITS Sukolilo, Surabaya	-7.29233	112.80180	5	
+Laboratorium Parasitologi Veteriner	Kampus C Unair, Surabaya	-7.27013	112.79168	5	
+Woven Label Custom	0878-3886-5009 (Bu Puji) - Jl. Mastrib, Madiun	-7.63273	111.52986	5	
+Laboratorium Prasejarah Gunung Sewu	Jalan Raya Pacitan-Solo, Punung	-8.12723	111.00219	5	h
+Label Baju Murah dan Cepat	0878-3886-5010 (Bu Lestari) - Jln. Veteran, Lamongan	-7.11842	112.42320	5	
+Laboratorium Klinik permata	Bebekan Taman, Sidoarjo	-7.34538	112.69891	5	h
+Labkesda Kabupaten Kediri.Official	Jalan Pamenang 1, Kediri	-7.80717	112.04307	5	
+Integrated Science Olympiad Laboratory Building	Jl. Bandung No.07, Malang Kota	-7.96054	112.62183	5	
+Label Baju Eceran	0878-3886-4997 (Bu Latifiyah) Jl. Bubutan Kota Surabaya Jawa	-7.25233	112.73624	5	
+Bikin Label Tag Baju	0878-3886-4997 (Bu Latifiyah) - Jl Tambak Bayan Tengah, Surabaya	-7.24860	112.73987	5	
+Woven Label Tag	0878-3886-4997 (Bu Latifiyah) - Jl Maspati, Surabaya	-7.24800	112.73556	5	
+Klinik Safira Laboratorium	Jalan Kyai Mojo Ruko Mandiri Residence Bl A-2/2, Sidoarjo	-7.42140	112.58457	5	
+Prospek Laboratorium Medis	Jalan Karang Tembok 84, Surabaya	-7.22433	112.74809	5	
+Laboratorium Kimia	SMAK St Louis Surabaya	-7.26702	112.69285	5	
+Laboratorium Bakteriologi dan Mikologi FKH Unair	Kampus C Mulyorejo, Surabaya	-7.27018	112.78783	5	
+Susu Kambing Etawa LABN GOAT	Gang 8A 18A, Surabaya	-7.30934	112.75361	5	
+Lab Mineral & Material Maju	Jalan Semarang 5, Malang	-7.96175	112.61877	5	
+HALOTUKANG Lab	Jl. Trembesi No.1, Blitar	-8.12270	112.15074	5	
+Laboratorium Hematologi	Jalan Karang Menjangan 18A, Surabaya	-7.26948	112.76060	5	
+Jasa Cetak Label Baju di Tuban Murah dan Lengkap	0878-3886-4993 (Bu Alfi) - Jalan Pahlawan, Tuban	-6.90802	112.07289	5	
+Label Baju Jombang	0858-5009-3543 (WA) Sumbermulyo, Kecamatan Jogoroto, Kabupat	-7.55080	112.25221	5	
+Laboratorium Klinik Nadia	Jalan Sukodadi 363, Probolinggo	-7.72103	113.49438	5	
+Buat Label Akrilik	0878-3886-5004 (Bu Okvi) Jl. Sultan Agung Kutorejo Kec. Kert	-7.58530	112.11317	5	
+Lab. Komputer Smk Farmasi Surabaya	Jalan Kapasari 3, Surabaya	-7.24797	112.75050	5	
+Laboratorium RS Delta Surya	Jalan Pahlawan 9, Sidoarjo	-7.45663	112.70952	5	h
+Smk Laboratorium Uniba	Banyuwangi	-8.22119	114.37047	5	
+Laboratorium Klinik Promedis	Ds Joho Lor RT 1 RW 5, Bangsri	-7.83863	111.23309	5	
+Star Dental Laboratory	Jalan Dukuh Setro I a, Surabaya	-7.23691	112.77452	5	h
+Hydrodinamic Laboratory	Surabaya	-7.28579	112.79446	5	
+Bikin Label Kain	0878-3886-4997 (Bu Latifiyah) - Jl. Diponegoro, Kediri	-7.81160	112.01252	5	
+Star Dental Laboratory	Jalan Dukuh Setro I a, Surabaya	-7.24061	112.77328	5	h
+Label Baju Kediri	Jln. Yos Sudarso Jawa Timur - Kec. Kediri Kota - KEDIRI\t	-7.81353	112.00879	5	
+O2 Laboratorium	Jalan Raya Kembiritan, Dsn Temurejo, Desa Kembiritan, Banyuwangi	-8.36414	114.19569	5	h
+Jauhar Store - LABEL MURAH	dsn termas rt/rw 01/17 kebonduren ponggok blitar	-8.06963	112.15943	5	
+Laboratorium BK, Universitas Kanjuruhan Malang	Jalan Kolonel Slamet Supriyadi, Malang Kota	-8.00210	112.61483	5	
+Lab Jaringan dan Troubleshooting Teknik Informatika	Jl. Raya Panglegur No.Km 3,5, Pamekasan	-7.19202	113.47710	5	
+Lab Medis Gajah Mada	Jl. Gajah Mada No.15, Mojokerto Kabupaten	-7.51527	112.55722	5	
+Label Nama Untuk Baju	0878-3886-5004 (Bu Okvi) - Jalan Semeru, Kediri	-7.82801	111.99274	5	
+ARKP Banner and Sticker Label	Dsn Pupus Rt04/Rw04, Blitar	-8.00149	112.11133	5	
+Cetak Label Surabaya	0878-3886-5009 (Bu Puji) - Jalan Kapasan, Surabaya	-7.24098	112.74746	5	
+Agen Labella Surabaya	Jalan Hang Tuah 8 2, Surabaya	-7.22262	112.74355	5	
+Flasher Lab	Jl. Brawijaya No.90, Kediri Kabupaten	-7.75956	112.19044	5	
+Laboratorium Rekayasa Akustik dan Fisika Bangunan Teknik Fisika ITS	Jalan Teknik Industri Gedung E Teknik Fisika ITS, Surabaya	-7.26896	112.75858	5	
+English Laboratory Centre	Prambanan 17, Blitar Kota	-8.09012	112.17966	5	
+Wisata Pulau Gili Labak Madura	Jalan Raya Tandes 135, Surabaya	-7.26078	112.69131	5	
+Taman Labirin Kota Wisata Batu	Coban Rondo, Batu	-7.90266	112.58115	5	
+Label Woven Logo	0878-3886-5010 (Bu Lestari) - Jalan. Dirgahayu, Pamekasan	-7.15497	113.47246	5	
+Lab Komputer life.and.learn	Jalan Raya Kedung Baruk 98, Surabaya	-7.31246	112.77554	5	
+Laboratorium Beton dan Bahan Bangunan	Jalan Taman Alumni ITS, Surabaya	-7.28079	112.79328	5	
+Lab Komputer life.and.learn	Jalan Raya Kedung Baruk 98, Surabaya	-7.30980	112.77319	5	
+Label Baju Unik	0878-3886-4993 (Bu Alfi) - Jl Aris Munandar, Malang	-7.98239	112.63605	5	
+Xchain Labs	Jalan Laksamana Muda Adi Sucipto 232, Malang	-7.94608	112.65250	5	
+Laboratorium Struktur	Department of Civil Engineering ITS, Surabaya	-7.28039	112.79292	5	
+Laboratorium Forensik Surabaya	Surabaya	-7.32467	112.72523	5	h
+Perumahan Labu Regency	Malang	-8.01456	112.63313	5	
+Api Kecil Lab	Jl. Pagesangan II No.4, Surabaya	-7.33253	112.70945	5	
+Cetak Label yang Murah	0878-3886-5004 (Bu Okvi) - Jln. Aris Munandar, Malang	-7.98193	112.63457	5	
+Buat Label Baju di Malang	082336512700 (Bu Okvi) Jl. Satria Bar. Balearjosari Kec. Bli	-7.92146	112.64690	5	
+Label Pada Kaos	0878-3886-5004 (Bu Okvi) - Jalan Jagiran, Surabaya	-7.25742	112.75735	5	
+Pesan Label Baju Malang	0878-3886-5010 (Bu Lestari), Malang	-7.97462	112.63492	5	
+Jasa Pembuatan Label Baju di Surabaya	082336512700 (Bu Okvi) Jl. Raya Karang Asem, Kec. Tambaksari	-7.25369	112.76673	5	
+Dinas Peternakan "Upt. Lab. Keswan"	Jalan Ledak Dowo, Malang Kabupaten	-7.95390	112.72791	5	
+Supplier Susu Kambing Etawa Jawa Timur LABN GOAT 0895335640042	Jalan Krukah Utara 16, Surabaya	-7.29373	112.75346	5	
+Laboratorium Patologi Anatomi Kessima Medika	Jalan Sumba 11, Malang	-7.98795	112.62487	5	h
+Label Bordir Baju	0878-3886-4995 (B. Zumrotul) Bordir Baju, Bordir Baju Koko, Sidoarjo	-7.40605	112.55494	5	
+Cetak Label Tafeta	0878-3886-5009 (Bu Puji) Jl. Basuki Rahmad Mangunharjo Kec. 	-7.74714	113.22923	5	
+Irma Laboratorium	Jalan Ais Nasution 6, Probolinggo	-7.75268	113.21128	5	
+Laboratorium Klinik GREDIA	Jalan Panglima Sudirman 22, Gresik	-7.16415	112.65487	5	
+GILI LABAK	gili labak kombang, Sumenep	-7.20484	114.04616	5	
+Laboratorium Pusat UNS	Universitas Sebelas Maret, Jalan Ir Sutami 36, Surakarta	-7.55808	110.85409	5	
+Lab. Beton Teknik Sipil	ITS, Surabaya	-7.28205	112.79155	5	
+Aesthetic dental laboratory	Jl. Raya Jarot Jl. Dusun Wotgalih, Mojokerto Kabupaten	-7.33172	112.41724	5	h
+Lab Mikrobiologi RS dr. Moewardi	Lantai 2 RS dr. Moewardi, Surakarta	-7.56055	110.85070	5	h
+Prolog Coffee Lab	Wira Bhakti Lumajang Sports Arena, Jl. Wr. Supratman Stand N	-8.12812	113.21835	5	c
+Decision Support System Laboratory	Jalan ITS Raya, Surabaya	-7.27832	112.79217	5	
+Distributor Alat Laboratorium Murah	Ruko sebelah laundry, Ruko Mutiara Residence No.3, Sidoarjo	-7.41455	112.67852	5	
+Universal Clinical Laboratory	Pondok Chandra Indah, Jl. Blimbing Tengah I Blok A No.5, Sidoarjo	-7.34375	112.76873	5	
+Laboratorium kimia SMAK St. Louis 1	Jalan Polisi Istimewa 7, Surabaya	-7.28043	112.74366	5	
+Lab bakteriologi Analis kesehatan	Jalan Karang Menjangan 18A, Surabaya	-7.26934	112.76291	5	
+Lab Material Gedung B Lantai 2	Lab Material Gedung B Lantai 2 Physics Department FMIPA Univ, Surakarta	-7.55848	110.85796	5	
+Lab Komputer Universitas Trunojoyo	Kamal, Bangkalan	-7.12673	112.72303	5	
+Screenprinting Lab	Kediri Kabupaten	-7.70437	112.21196	5	
+Laboratorium Experimental Farm UMM	Jl. Karyawiguna No.90, Malang Kabupaten	-7.91837	112.59501	5	
+Laboratorium Klinik Wijaya Kusuma	Mengelo, Jl. Wijaya Kusuma No.9, Mojokerto Kabupaten	-7.49076	112.43006	5	
+Wawan Dental Lab	Jalan Jojoran I I/54, Surabaya	-7.27269	112.76678	5	h
+Pharmacore Laboratories	Jalan Nginden Intan Timur II 59 Kompl Puri Niaga Bl C-2/27, Surabaya	-7.30673	112.76892	5	h
+PROSA DENTA - WODENTA DENTAL LAB drg. Kurnia Ayu Lestari, Sp.Pros Dokt	Jaya Harmoni, Jl. Kesatrian No.2 Blok JH 10, RT.48/RW.4, Sidoarjo	-7.42329	112.70676	5	h

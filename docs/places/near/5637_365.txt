@@ -1,0 +1,1483 @@
+Shell	Jalan Margorejo Indah, Surabaya	-7.31713	112.75061	9	g
+bp	327 Jalan Margorejo Indah, Surabaya	-7.31787	112.74335	9	g
+Cleo Business Hotel	Jl. Raya Jemursari No.157, Surabaya	-7.31937	112.74796	9	
+Luminor Hotel	Jl. Raya Jemursari No.206-208, Surabaya	-7.31723	112.75258	9	
+Super Indo Jemur Sari Surabaya	Jl. Raya Jemursari Utara I No.170, Surabaya	-7.31953	112.74882	9	f
+Yello Hotel Jemursari	Jl. Raya Jemursari No.176, Surabaya	-7.31940	112.74941	9	
+Sekolah Dasar Katolik R.A. Kartini	Jl. Jagir Sidomukti Lebar No.21, Surabaya	-7.30354	112.74755	9	
+Burger King	Jl. Raya Jemursari No.260, Surabaya	-7.31310	112.75668	9	f
+Amaris Hotel Margorejo Surabaya	Jl. Margorejo Indah No.114-115 No.114-115, Surabaya	-7.31726	112.74939	9	
+KPP Pratama Surabaya Wonocolo	Jl. Jagir Wonokromo No.104, Surabaya	-7.30267	112.74582	9	
+Hotel Zest Surabaya	Jalan Raya Prapen 266, Surabaya	-7.31188	112.75764	9	
+Domino's Pizza	Jl. Raya Jemursari, Surabaya	-7.31277	112.75687	9	f
+Aston Inn Jemursari Surabaya	Jalan Sidosermo II 70A, Surabaya	-7.31147	112.74969	9	
+The City Square	Jl. Margorejo Indah No.105, Surabaya	-7.31704	112.74997	9	
+The Queen Rumah Pesta	Jalan Sidosermo Indah 36, Surabaya	-7.30817	112.75612	9	
+Tritani Agri Jaya	Jl. Bendul Merisi Utara I No.7, Surabaya	-7.30694	112.74580	9	
+Togamas	Jalan Margorejo Indah 112, Surabaya	-7.31803	112.74078	9	
+Kopisae Margorejo	Jl. Margorejo Indah No.A-134, Surabaya	-7.31842	112.74409	9	c
+KING GYM	Jl. Tenggilis Utara IV No.5, Surabaya	-7.31747	112.75377	9	
+McDonald's	Jl. Raya Margorejo Indah No. 97-99, Surabaya	-7.31626	112.74821	9	f
+Klinik Cantik Barata Jaya	Jalan Barata Jaya XII 38, Surabaya	-7.30047	112.75800	9	
+KPP Pratama Surabaya Rungkut	Jl. Jagir Wonokromo Kel No.104, Surabaya	-7.30264	112.74616	9	
+Bimba AIUEO Barata Jaya	Jl. Barata Jaya XV No.37- 39, Surabaya	-7.30374	112.75846	9	
+Angkringan Mak Joss	Jl. Bendul Merisi No.38, RT.001/RW.07, Surabaya	-7.30606	112.74057	9	f
+Masjid Al Mukmin	Jalan Bendul Merisi Selatan X/2, Surabaya	-7.30931	112.74680	9	m
+Dinas Pendidikan Kota Surabaya	Jalan Jagir Wonokromo 356, Surabaya	-7.30626	112.75847	9	
+D'with Asem Cafe	Jalan Sidosermo Pondok I 370, Surabaya	-7.31213	112.75021	9	c
+Warung Bu Kris Tenggilis	Jl. Tenggilis Utara No.1, Surabaya	-7.31794	112.75222	9	f
+Forum Restaurant	Jl. Margorejo Indah No.103 Blok D 101, Surabaya	-7.31769	112.75058	9	f
+Loris Dentalcare	Jalan Sidosermo 6 10f, Surabaya	-7.31366	112.75153	9	h
+GKA Agape	Margorejo Indah I B 103, Surabaya	-7.31631	112.74390	9	m
+SMK PGRI 13 Surabaya	Jl. Sidosermo Pd. IV E No.2, Surabaya	-7.30881	112.75150	9	
+Masjid Al Azis	Jalan Tenggilis Utara 1, 4, Surabaya	-7.31677	112.75345	9	m
+KPP Pratama Surabaya Mulyorejo	Jl. Jagir Wonokromo No.100, Surabaya	-7.30250	112.74566	9	
+Klaska Residence	Jl. Jagir Wonokromo No.100, Surabaya	-7.30299	112.74363	9	
+One Stop Hydroponics	Jl. Bendul Merisi Utara I No.22a, Surabaya	-7.30678	112.74557	9	
+Satpol PP Propinsi Jawa Timur	Jalan Jagir Wonokromo 352, Surabaya	-7.30583	112.75819	9	
+Future Coffee Lab	Jl. Bratang Gede III F No.23, Surabaya	-7.30014	112.75421	9	c
+Kunokini Cafe and Resto	Jl. Raya Prapen No.69, Surabaya	-7.31146	112.75800	9	c
+GMAHK Diponegoro	Jl. Jagir Sidomukti Lebar No.6, Surabaya	-7.30325	112.74741	9	m
+Indental Clinic Surabaya	Jalan Barata Jaya 19 54A, Surabaya	-7.30334	112.75890	9	h
+Toyota Auto2000 Jemursari	Jl. Raya Jemursari No.215, Surabaya	-7.31516	112.75394	9	
+Marind Esthetic	Blk. B Jl. Margorejo Indah Utara No.315, Surabaya	-7.31327	112.74286	9	
+Pecel Bu Kus	Jl. Barata Jaya XX No.110, Surabaya	-7.30490	112.75928	9	f
+Delapan Raya	Jl. Raya Prapen No.333, Surabaya	-7.31009	112.75826	9	
+Peco Peco Sushi	Jl. Margorejo Indah No.37, Surabaya	-7.31786	112.74246	9	f
+Masjid Hidayatullah	Jl. Ubi 8 No.7, RT.006/RW.05, Surabaya	-7.30532	112.74175	9	m
+Satubasa Communication	Jl. Prapen Indah I No.18 Blk A, Surabaya	-7.31305	112.75742	9	
+RedDoorz near Plaza Marina	Jl. Sidosermo Indah II No.9, Surabaya	-7.30936	112.75729	9	
+Tirta Medical Centre	Jl. Raya Jemursari, Surabaya	-7.31024	112.75821	9	
+eFCe Co	Jl. Sidosermo Airdas No.A-8, Surabaya	-7.31507	112.75053	9	c
+Bintang plafon PVC Surabaya	Jalan Jagir Wonokromo 258, Surabaya	-7.30477	112.75491	9	
+Arvian	Ruko Margo Raya, Jl. Margorejo Indah No.115, Surabaya	-7.31739	112.75142	9	f
+Klinik Cita Sehat	Jl. Sidosermo II No.321, Surabaya	-7.30900	112.75011	9	
+Dapur Cokelat	Jl. Raya Jemursari No.317, Surabaya	-7.31114	112.75751	9	f
+Kost Lapak Tantri	Jl. Bratang Gede VI E No.21, Surabaya	-7.30168	112.75227	9	
+Yoshinoya - Jemursari	Jl. Raya Jemursari No.262, Surabaya	-7.31299	112.75671	9	f
+Kantor Camat Tenggilis Mejoyo	Jl. Prapen Indah Blok E No.1, Surabaya	-7.31396	112.75700	9	
+Pizza Hut Delivery Indonesia	Jalan Raya Prapen 248, Surabaya	-7.31377	112.75610	9	f
+SMA Negeri 16 Surabaya	Jalan Raya Prapen, Surabaya	-7.30996	112.75983	9	
+Laboratorium Kesehatan Daerah	Jl. Bendul Merisi No. 126, Surabaya	-7.30604	112.74557	9	
+Honda jemursari surabaya	Jalan Jemursari 213, Surabaya	-7.31728	112.75166	9	
+Pondok Pesantren Islam At-Tauhid	Jalan Sidosermo Dalam 37, Surabaya	-7.30560	112.75162	9	
+IQOS Partner Excelso Jemursari	Jl. Raya Jemursari No.246, Surabaya	-7.31427	112.75558	9	c
+Dinas Kesehatan Kota Surabaya	Jl. Raya Jemursari No.197, Surabaya	-7.31707	112.75170	9	
+Dealer Motoplex	Jl. Raya Jemursari No.270, Surabaya	-7.31166	112.75765	9	
+Cafe & Mart Point	Lantai Dasar, Plasa Marina, Jl. Margorejo Indah No.97-99, Surabaya	-7.31566	112.74906	9	c
+Toko Slamet	Jl. Bendul Merisi No.117, Surabaya	-7.30581	112.74479	9	
+XL Axiata Tbk	Jalan Margorejo Indah XX 97, Surabaya	-7.31675	112.74730	9	
+Masjid Ummul Mu'minin Surabaya	Jalan Barata Jaya 8, Surabaya	-7.30092	112.75819	9	m
+MI Plus Mutiara ISLAM Surabaya	Jalan Tenggilis Raya 23, Surabaya	-7.31878	112.74899	9	
+Masjid AN - NUR	Jl. Bendul Merisi Permai No.1A Blk H, Surabaya	-7.31016	112.74796	9	m
+"Warung "waru Doyong""	Jalan Tenggilis TImur Dalam, Surabaya	-7.31865	112.75555	9	f
+CV. Aneka Usaha (Percetakan Map Raport/ Map Ijazah)	Jalan Bendul Merisi Besar Timur No.93, Bendul Merisi, Kecama, Kota Surabaya	-7.30783	112.74288	9	
+Rumah BinBun	Bararata jaya, Jalan Barata Jaya II No.23, Baratajaya, Guben, Kota Surabaya	-7.30014	112.75621	9	
+Wingstop Jemursari	Jl. Raya Jemursari No.260, Prapen, Kec. Tenggilis Mejoyo, Kota Surabaya	-7.31277	112.75707	9	f
+STP Satya Widya Surabaya	Jl. Bendul Merisi Utara VIII No.23, Surabaya	-7.30843	112.74839	9	
+Metropolis B	Metropolis Apartment, Jl. Raya Tenggilis No.127, Surabaya	-7.32000	112.75873	9	
+Jeep Surabaya Sales	Jl. Raya Jemursari No.340, Surabaya	-7.30918	112.75880	9	
+Sermo Cafe	Jalan Sidosermo Pondok I 155, Surabaya	-7.31347	112.75282	9	c
+3C Cafe	A513, Jl. Margorejo Indah, Surabaya	-7.31778	112.74583	9	c
+Balai Standardisasi dan Pelayanan Jasa Industri Surabaya	Jalan Jagir Wonokromo 360, Surabaya	-7.30652	112.75967	9	
+Wisata Rasa	Jalan Jemursari 164, Surabaya	-7.31988	112.74854	9	c
+Nada Musika	Jalan Bendul Merisi Airdas 65, Surabaya	-7.31324	112.74757	9	
+PT Samafitro	Jemur Wonosari Jl. Raya Jemursari No.313, Surabaya	-7.31137	112.75732	9	
+Masjid Baiturrahman	Jl. Sidosermo Indah III No.13, Surabaya	-7.30982	112.75654	9	m
+Mapan Suroboyo	Jalan Baratajaya XIX 51, Surabaya	-7.30204	112.75893	9	f
+First Shop Tactical and Outdoor Sports	Jalan Raya Margorejo Indah No.115M/16, Surabaya	-7.31734	112.75154	9	
+Big Store	Jalan Raya Margorejo Indah 97, Surabaya	-7.31637	112.74822	9	
+PT. Kebon Agung	Jalan Raya Margorejo Indah 131, Surabaya	-7.31776	112.74216	9	
+Cahaya Mulia Motor	Jalan Barata Jaya XIX 36, Surabaya	-7.30170	112.75919	9	
+@ GKI Merisi Indah	Jalan Taman Bendul Merisi Selatan 14, Surabaya	-7.31191	112.74496	9	m
+Excelso Express	Jalan Raya Margorejo Indah XVII 2-4, Surabaya	-7.31651	112.74871	9	c
+The Capital Hotel Surabaya	Jl. Raya Jemursari No.258, Surabaya	-7.31330	112.75656	9	
+Solid Motor	Jl. Barata Jaya XIX No.81, RT.009/RW.03, Surabaya	-7.30380	112.75919	9	
+Omah Ndeso	Jalan Raya Margorejo Indah XVII 2-4, Surabaya	-7.31636	112.74881	9	f
+Papaya Supermarket	Jalan Raya Margorejo Indah 146, Surabaya	-7.31853	112.74513	9	f
+Masjid Agung Ali Akbar (Ndresmo Ndalem)	Jl. Sidosermo Dalam Gg. II No.27, Surabaya	-7.30607	112.75111	9	m
+PJB Guest House Surabaya	Jalan Raya Jemur Sari 185, Surabaya	-7.31825	112.75010	9	
+Pangsit mie TJ	Jl. Bendul Merisi Selatan I Kel No.76, Surabaya	-7.31067	112.74606	9	f
+Bedrock Hotel	Jl. Margorejo Indah No.105, Surabaya	-7.31695	112.74996	9	
+Foodcourt Plasa Marina Lantai 1	Jalan Margorejo 98, Surabaya	-7.31627	112.74889	9	f
+Arfa Computer	Plaza Marina, Jl. Margorejo Indah No.97 99 Lt 2 Blok B1 B2, Surabaya	-7.31583	112.74883	9	
+Indomaret Bendul Merisi	Bendul Merisi No.140, Surabaya	-7.31192	112.74642	9	s
+GAB El Shaddai Surabaya	Jalan Margorejo 101, Surabaya	-7.31725	112.75054	9	m
+Dinas Pendidikan Kota Surabaya	Jalan Jagir Wonokromo 356, Surabaya	-7.30376	112.74667	9	
+Warung Angkringan Ertoku	Jl. Bendul Merisi Utara VIII No.Kelurahan, Surabaya	-7.30767	112.74479	9	c
+Daeng Dalle	Jl. Raya Jemursari No.252 A, Surabaya	-7.31384	112.75597	9	f
+Kedai Kayu Bakar	Jalan Jagir Wonokromo 290, Surabaya	-7.30507	112.75618	9	f
+Safwa Cafe and Shisha	Jl. Sidosermo Airdas No.A-13, Surabaya	-7.31516	112.75121	9	c
+MG Surabaya	Jl. Raya Jemursari No.175, Surabaya	-7.31871	112.74919	9	
+Boulangerie Komugi	Papaya Fresh Gallery 1st Floor, Jalan Raya Margorejo Indah, Surabaya	-7.31823	112.74477	9	f
+Handayani Garden Indo-Thai Since 1993	Jalan Jemursari 35, Surabaya	-7.31386	112.75552	9	f
+Konveksi Surabaya Vido Garment	Jl. Sidosermo IV Gg. III No. 37, Surabaya	-7.30833	112.75515	9	
+Tim Rent a Car	Jl. Sidosermo Airdas III No.D69, Surabaya	-7.31455	112.75156	9	
+Monolith Car Body Repair	Jl. Sidosermo II No.58, Surabaya	-7.31105	112.74964	9	
+Buddhayana Dharmawira Centre	Jalan Raya Prapen 44, Surabaya	-7.31329	112.75581	9	
+Erafone	Jl. Margorejo Indah No.97-99 Lt 2, Surabaya	-7.31625	112.74861	9	
+Surapita Unitrans PT	Jalan Raya Jemursari 156, Surabaya	-7.31577	112.75407	9	
+Kopi Jono	Jl. Sidosermo II Airdas No.9, Surabaya	-7.31375	112.74917	9	c
+Bebek Palupi	Jalan Barata Jaya XX 110, Surabaya	-7.30491	112.75919	9	f
+Badan Penanaman Modal Provinsi Jawa Timur	Jalan Rajawali 6-8, Surabaya	-7.30626	112.75775	9	
+Patuna Tour and Travel	Margorejo Indah VIII No.B-724, Surabaya	-7.31587	112.74290	9	
+Authorized Dealer Toyota Surabaya	Jalan Raya Jemursari 216, Surabaya	-7.31662	112.75327	9	
+Pangsit Mie UP Pak Tatung	Jl. Barata Jaya XIX No.85, RT.009/RW.03, Surabaya	-7.30400	112.75911	9	f
+Purwacaraka Music Studio	Jl. Margorejo Indah XIV No.717, Surabaya	-7.31610	112.74516	9	
+DPC Partai Demokrat	Jl. Tenggilis Utara VI KELURAHAN No.MOR 2, Surabaya	-7.31734	112.75475	9	
+Bon Ami Bakery	Jl. Raya Jemursari No.163, Surabaya	-7.31920	112.74844	9	f
+UMT TRANS Surabaya	Jalan Bentul II 1a, Surabaya	-7.30572	112.74242	9	
+Warung Tempe Penyet Mbak Noer	Jl. Jagir Wonokromo No.120, Surabaya	-7.30320	112.74905	9	f
+RamenQu - Perumahan Sidosermo Indah	Perumahan Sidosermo Indah Jl. Sidosermo Indah No.35, Surabaya	-7.30864	112.75578	9	f
+Vape on Hq Prapen Jemursari	Jalan Raya Prapen 4, Surabaya	-7.31256	112.75632	9	
+Western Union	Jl Raya Margorejo No 115J, Margorejo Wonocolo, Surabaya	-7.31675	112.74951	9	
+Kantor Kecamatan Wonocolo Surabaya	Jalan Jemursari II 33, Surabaya	-7.31832	112.74215	9	
+The Origin Coffee and Dine	Jl. Raya Jemursari No.157, Surabaya	-7.31940	112.74803	9	c
+Cero Jaya Mobil	Jl. Barata Jaya XIX No.63, Surabaya	-7.30294	112.75941	9	
+JuraganBendera	Jl. Bendul Merisi Sel. Airdas No.34, Surabaya	-7.31317	112.74578	9	
+Global Teleshop	Jalan Raya Margorejo Indah 97/99, Surabaya	-7.31655	112.74889	9	
+Sekolah Inovatif Jagir	Jalan Jagir Sido Mukti IV 5, Surabaya	-7.30466	112.74920	9	
+EJJI Coffee District	Jl. Margorejo Indah No.146, Surabaya	-7.31875	112.74490	9	c
+Media Hati	Ruko Mangga Dua, Blok A7/01, 100, Jl. Jagir Wonokromo No.100, Surabaya	-7.30346	112.74429	9	
+H.O.M.E Guesthouse	Jl. Sidosermo Indah II No.9, Surabaya	-7.30925	112.75740	9	
+Kanwil DJP Jawa Timur I	Jl. Jagir Wonokromo No.100-104 Lt 6 & 8, Surabaya	-7.30269	112.74609	9	
+Tong Tji	Plaza Marina, Jl. Margorejo Indah No.97 - 99 Lt 1, Surabaya	-7.31610	112.74867	9	c
+Tempe Penyet Spesial Warung Dangdut Jagir - Cak Mat	Jalan Jagir Wonokromo 260, Surabaya	-7.30474	112.75497	9	f
+Wizzmie Jemursari	Jl. Raya Jemursari No.319, Surabaya	-7.31101	112.75752	9	f
+Tristar Culinary Institute	Akademi Pariwisata Majapahit, Jl. Raya Jemursari No.244, Surabaya	-7.31456	112.75530	9	
+Hok Siong Rice Noodle	Jl. Margorejo Indah No.304 D, Surabaya	-7.31786	112.74251	9	f
+Puskesmas Sidosermo	Jl. Sidosermo Gg. Damri No.51, Surabaya	-7.30721	112.75571	9	h
+FORD BAIC Surabaya	Jl. Raya Jemursari No.340, Surabaya	-7.30940	112.75881	9	
+GSG Perintis BenMer	Jl. Bendul Merisi Besar No.51, Surabaya	-7.31030	112.74404	9	
+Pempek Ny. Kamto	Jl. Raya Jemursari No.252F, Surabaya	-7.31367	112.75612	9	f
+XL Centre	Plaza Marina, Surabaya	-7.31644	112.74863	9	
+Solaria	Solaria Plaza Marina, Jl. Margorejo Indah Lt Dasar, Surabaya	-7.31648	112.74847	9	f
+Home Guesthouse Surabaya	Jalan Sidosermo Indah II 11, Surabaya	-7.30899	112.75707	9	
+SDN Tenggilis Mejoyo 1 Surabaya	Jalan Tenggilis Utara 1, Surabaya	-7.31586	112.75457	9	
+Ikan Bakar Keputih	Jalan Barata Jaya 19 99, Surabaya	-7.30477	112.75909	9	f
+ReFIT Gym Jemursari	Jl. Raya Jemursari No.327, Surabaya	-7.31036	112.75789	9	
+Hartech Surabaya	Surabaya	-7.31832	112.74504	9	
+CV. Andika Jaya Trophy	Jl. Bendul Merisi No.124, Surabaya	-7.30596	112.74577	9	
+Percetakan Satria Mandiri	Jalan Margorejo Tangsi VI 10, Surabaya	-7.31355	112.74112	9	
+Pasar Grosir Wonokromo	Jalan Jagir Sido Mukti V 44, Surabaya	-7.30546	112.74809	9	f
+Toko Snack Tristar	Blk. N - O Jl. Bendul Merisi No.139, RT.008/RW.03, Surabaya	-7.30586	112.74680	9	s
+Happy motor surabaya	Jalan Barata Jaya 4 96, Surabaya	-7.30073	112.75687	9	
+Surabaya Hobby	Jl. Barata Jaya XIX No.57B, Surabaya	-7.30240	112.75935	9	
+Rak Besi Mitra Rak Surabaya	Jl. Tenggilis Tengah No.1 L3, Surabaya	-7.31983	112.74981	9	
+GKI SW Jatim	Jalan Taman Bendul Merisi Selatan 18, Surabaya	-7.31180	112.74564	9	
+Nurosoft Consulting | Software House Surabaya | Odoo Partner Indonesia	Jln. Margorejo Indah XV Blok C 814, Surabaya	-7.31620	112.74633	9	
+Bengkel Las Karya Family	Jl. Tenggilis Lama II No.34, Surabaya	-7.31731	112.75746	9	
+NIS INDONESIA STUDY PARTNER agent kampus luar negeri	Jl. Prapen Indah No.J 18, Surabaya	-7.31597	112.75752	9	
+YNA Law Firm SBY	Jl. Basuki Rahmat No.123, Embong Kaliasin, (Plaza BRI), Surabaya	-7.31589	112.75437	9	
+Inzaghi Gigantara Solusindo	Jl. Bendul Merisi Sel. Airdas No.25, Surabaya	-7.31286	112.74520	9	
+Tirta Restu Ayunda PT	Jalan Sidosermo Airdas PDK V Bl A/21, Surabaya	-7.30791	112.75097	9	
+Nissan Jemursari	Jalan Jemursari 337, Surabaya	-7.30971	112.75844	9	
+PT Indoka Putra Mandiri	Jl. Bendul Merisi Utara No.19, Surabaya	-7.30654	112.74831	9	
+Difasc Surabaya	Jalan Barata Jaya XIX 57a, Surabaya	-7.30250	112.75935	9	
+Prisma Profesional	Komplek Mangga Dua No.A7/12 16, Surabaya	-7.30395	112.74471	9	
+Kantor Hukum AEP & Co	Jl. Barata Jaya XII No.32, Surabaya	-7.30265	112.75835	9	
+Perumahan Bendul Merisi Selatan	Jalan Bendul Merisi Airdas iv/64, Surabaya	-7.31097	112.74636	9	
+Las Vegas Mobile Store Plasa Marina Lt.2 No.241	Jl. Margorejo Indah Utara No.97-99, Surabaya	-7.31599	112.74863	9	
+Savoy Coffee	Jl. Tenggilis Utara No.14, Surabaya	-7.31809	112.75271	9	c
+PT. Lingkar Mutu Indonesia	Jl. Barata Jaya XI No.27, Surabaya	-7.30164	112.75846	9	
+Gundarrs Shop 6391	Jl. Jagir Sidomukti 1 No.26, Surabaya	-7.30347	112.74725	9	
+SMP Budi Sejati	Jalan Jagir Sidoresmo VI 112, Surabaya	-7.30347	112.74899	9	
+Pring Ijo Pujasera	Jl. Raya Jemursari No.207, Surabaya	-7.31632	112.75269	9	f
+ATM BCA KCP Prapen	Jl. Raya Prapen, Surabaya	-7.31168	112.75704	9	a
+Es Pisang Ijo Pusat Rasa	Jalan Margorejo Indah, Surabaya	-7.31739	112.74673	9	f
+Performa Optima Komputindo (Graha Smart IT)	Jalan Sidosermo Airdas No.Kav A9, Sidosermo, Kecamatan Wonoc, Kota Surabaya	-7.31516	112.75053	9	
+Mabes Kopi dan Tk.Rizki Jaya	Jl. Jagir Wonokromo No.252, Surabaya	-7.30465	112.75459	9	c
+PT Kokek	Jl. Prapen Indah, Surabaya	-7.31570	112.75694	9	
+Master Tas Surabaya	Jl. Jagir Sidomukti IV No.48, Kel, Surabaya	-7.30491	112.74775	9	
+Warkop Ambon	Jalan tenggilis kauman kulone metropolis pas, Surabaya	-7.31998	112.75781	9	c
+Pt.Pertamina Persero	Jalan Jagir Sidosermo IV 88, Surabaya	-7.30487	112.75368	9	
+Bank Mandiri	Jl. Jagir Wonokromo No.88, Surabaya	-7.30222	112.74158	9	a
+Majapahit Tourism Academy	Jl. Raya Jemursari No.244, Surabaya	-7.31466	112.75535	9	
+Iwak Bakar Kali Jagir	Jalan Jagir Wonokromo 290, Surabaya	-7.30510	112.75623	9	f
+TK RA Kartini	Jalan Jagir Sidomukti 5 42, Surabaya	-7.30493	112.74585	9	
+Mobeng Jemursari	Jl. Raya Jemursari No.190, Surabaya	-7.31866	112.75046	9	
+Hoka Hoka Bento	Jalan Margorejo Indah 97-99, Surabaya	-7.31661	112.74872	9	f
+Nawwis Wedding Ring	Metropolis Apartment, Jl. Raya Tenggilis No.127 Ruko MSA-105, Surabaya	-7.32000	112.75888	9	
+gripzmobil	Jalan Barata Jaya XVII 121, Surabaya	-7.30399	112.75581	9	
+Masjid Nurul Iman	Jl. Bendul Merisi Sel. Airdas No.68, Surabaya	-7.31389	112.74844	9	m
+New Look Dental Care	Jl. Sidosermo Airdas No.10 A, Surabaya	-7.31523	112.75244	9	h
+PT Oriental Abadi Indonesia	Kompleks Pertokoan Jemur Raya Block C10~C11, Jl. Raya Jemurs, Surabaya	-7.31655	112.75203	9	
+Soto Madura Wawan H Sholeh	Jalan Raya Prapen 92, Surabaya	-7.31358	112.75565	9	f
+Sholikin Jaya Trans	Bratang Lapangan Masuk Gang No.64 belakang, Surabaya	-7.30122	112.74847	9	
+Sinarmas land surabaya klaska residence apartmen	Jalan Jagir Sido Mukti I 2, Surabaya	-7.30235	112.74528	9	
+Warkop Putut	Jl. BarataJaya XII A No.9, RT.003/RW.04, Surabaya	-7.30219	112.75555	9	c
+Madu Tawon Surabaya	Jl. Jagir Sidomukti VI No.30A, Surabaya	-7.30553	112.74705	9	f
+Warkop Podomoro	Jl. Sidosermo I No.14, Surabaya	-7.30684	112.74976	9	c
+TK Wijaya	Yayasan Pendidikan Wijaya, Jl. Bendul Merisi No.59 nomer A, Surabaya	-7.30584	112.74043	9	
+Dealer Nissan Surabaya	Surabaya	-7.30984	112.75857	9	
+STMJ Sidosermo Indah	Jalan Raya Sidosermo Indah, Surabaya	-7.30758	112.75550	9	f
+Mayong Computer	Jl. Jagir Wonokromo No.232, Surabaya	-7.30447	112.75390	9	
+Barata Pasaraya	Jl. Barata Jaya XIX, Surabaya	-7.30049	112.75941	9	f
+RS. Mata Undaan	Jalan Undaan Kulon 19, Surabaya	-7.31294	112.75236	9	
+Millenia Furniture	Jl. Sidosermo II No.76, Surabaya	-7.31196	112.74968	9	
+Bikin Pisau Plong	Jl. Bratang Gede VI G No.26 a, Surabaya	-7.30268	112.75212	9	
+Gool Futsal Surabaya	Jalan Jagir Wonokromo 100, Surabaya	-7.30504	112.75436	9	
+Digiplus Apple Plaza Marina	Plasa Marina, Jl. Margorejo Indah Utara No.97-99 Lt 3, Surabaya	-7.31599	112.74863	9	
+Amaris Hotel Margorejo Surabaya	Jalan Margorejo Indah 115H, Surabaya	-7.31809	112.74079	9	
+Klinik Ki Cakra Bara	Jalan Jagir Sidomukti 9 3, Surabaya	-7.30297	112.74783	9	
+Anemone Bratang	Jl. Bratang Gede VI B No.23, Surabaya	-7.30037	112.75223	9	
+Darwis Triadi School of Photography Surabaya Pages	Jalan Bendul Merisi Airdas 36, Surabaya	-7.31322	112.74567	9	
+Zuma Rent A Car	Jalan Barata Jaya VII 2, Surabaya	-7.30023	112.75731	9	
+Kedai 7heaven	Jl. Sidosermo II No.359, Surabaya	-7.31218	112.74977	9	f
+Amaris Hotel Margorejo Surabaya	Jalan Margorejo Indah 115H, Surabaya	-7.31655	112.74402	9	
+Smart Digital Advertising	Jl. Saronojiwo I No.24, Surabaya	-7.31100	112.75959	9	
+zonakacamata.com	Jalan Sidosermo II Blok I 3, Surabaya	-7.31332	112.74950	9	
+Warung Tempe Penyet Mbak Nur	Jalan Jagir Sidoresmo VI 120, Surabaya	-7.30521	112.75497	9	f
+signumfertilityclinic	Jl. Mayjen Prof. Dr. Moestopo No.31-35, Pacar Keling, Kec. T, Surabaya	-7.30136	112.75703	9	
+Getaway Tours Indonesia	Jalan Bendul Merisi Utara VIII no.23, Kompleks STP Satya Wid, Surabaya	-7.30812	112.74843	9	
+Lazisnu Wonocolo	Jl. Bendul Merisi IX No.7, Surabaya	-7.30692	112.74955	9	
+Rumah Kue Pika	Jl. Barata Jaya XII No.10 009, RT.009/RW.06, Surabaya	-7.30244	112.75759	9	f
+Good Guys Barbershop	Jalan Jemursari 327, Surabaya	-7.31920	112.74837	9	
+Azza Pet Shop	Jagir Sidomukti VI-E No.8, Surabaya	-7.30490	112.74912	8	
+AB COMP	Plasa Marina, Lt2 Blok K2, Surabaya	-7.31563	112.74890	8	
+panorama copy center	Jl. Raya Jemursari No.222, Surabaya	-7.31634	112.75312	8	
+Masjid At Taqwa	Jalan Sidosermo IV/1, Surabaya	-7.30502	112.74976	8	m
+Tupai Art and Souvenir Centre	Ruko Mangga Dua B1 No.8, Jl. Jagir Wonokromo, Surabaya	-7.30215	112.74471	8	
+Gulai Kepala Ikan Pak Untung	Foodcourt Plasa Marina Lantai 1, Surabaya	-7.31620	112.74883	8	f
+Polsek Wonocolo	Jalan Raya Jemur Sari, Sidosermo, Surabaya	-7.31579	112.75296	8	
+Megastar Marina	Jalan Sidosermo II Blok J 2, Surabaya	-7.31340	112.74879	8	
+Derma Esthetic Center	Jalan Margorejo Indah 115, Surabaya	-7.31740	112.75079	8	
+Kopi Setengah Serious	Jl. Barata Jaya IX No.18, Surabaya	-7.30122	112.75724	8	c
+Auto 2000 Jemursari	Jalan Jemursari 215, Surabaya	-7.31458	112.75459	8	
+Dealer Utama Viar Surabaya - Kawitan Jaya	Jl. Barata Jaya XIX No.58, Surabaya	-7.30265	112.75913	8	
+Aqiqoh Fawwaz Surabaya	Jl. Jagir Sidomukti Lebar No.20, Surabaya	-7.30423	112.74718	8	
+Infonika Parasa. PT	Surabaya	-7.31512	112.75095	8	
+Anugrah Plastik	Jalan Gembili Raya 18, Surabaya	-7.30696	112.74130	8	
+Honda Jemursari	Jalan Jemursari 213, Surabaya	-7.31626	112.75191	8	
+Saributik Surabaya	Jl. Ubi VI No.16, RT.004/RW.05, Surabaya	-7.30460	112.74126	8	
+Tanggal Tua	Jalan Raya Prapen, Surabaya	-7.31463	112.75464	8	f
+PT Personel Alih Daya Persada Surabaya	Jl. Sidosermo Airdas RUKO SOHO 6-7, Surabaya	-7.31510	112.75258	8	
+Dp3ak Jatim	Jalan Jagir Wonokromo 358, Surabaya	-7.30572	112.75841	8	
+Sentra Mobil	Jalan Barata Jaya 19, 75, Surabaya	-7.30181	112.75918	8	
+BTP Surabaya	Jalan Sidosermo Indah 16, Surabaya	-7.30866	112.75776	8	
+Kredit HP Surabaya	Jalan Margorejo 97, Surabaya	-7.31633	112.74891	8	
+Pawonkoe	Jl. Bendul Merisi Airdas No.2, Surabaya	-7.31275	112.74361	8	
+Warkop Seneng	Jl. Kyai Abdullah No.23, Surabaya	-7.31370	112.75401	8	c
+Kulineria Bu Melly	Jalan Sidosermo 2 109, Surabaya	-7.31401	112.74960	8	f
+Skut Cafe	Jl. Sidosermo II Airdas No.11, Surabaya	-7.31379	112.74918	8	c
+Masjid Jami Makkah	Jl. Bendul Merisi Tengah No.52, Surabaya	-7.30816	112.74488	8	m
+Kustom Garment | Konveksi Satuan Surabaya - Mulai 1 PCS	Jl. Sidosermo IV Gg. III No. 37, Sidosermo, Wonocolo, Surabaya	-7.30832	112.75516	8	
+Setia Classic Decoration	Jl. Sidosermo Indah No.8 No. 50 A, Surabaya	-7.31098	112.75518	8	
+motoplexsby	Jalan Raya Jemursari 274, Surabaya	-7.31625	112.75359	8	
+Agen Kelapa Muda Rizqiana	Jl. Tenggilis Kauman No.9, Surabaya	-7.31980	112.75808	8	f
+Rdc Milagros Surabaya	No9-10, Ruko Mangga Dua, Jl. Jagir- Wonokromo No.100 Center , Surabaya	-7.30445	112.74423	8	
+Goerih Pujasera	Jalan Raya Margorejo Indah 134, Surabaya	-7.31842	112.74413	8	c
+Fish Grill Mr. Sucrit	Jl. Sidosermo II Airdas No.5 - 7, Surabaya	-7.31377	112.74899	8	f
+Kraton Dapur Jawa	Jalan Margorejo 97, Surabaya	-7.31632	112.74867	8	f
+SDN Sidosermo I/427	Jalan Sidosermo Pondok I 7, Surabaya	-7.31281	112.74931	8	
+Lion Parcel	Jl. Jagir Sidomukti III No.47, RT.003/RW.03, Surabaya	-7.30436	112.74815	8	
+Royal Eatery	unit OPEN CAFE, Metropolis Apartment, Ruko Jl. Raya Tenggili, Surabaya	-7.31995	112.75880	8	f
+Toko Nova Jaya	Jl. Bratang Gede VI H No.130-A, Surabaya	-7.30342	112.75339	8	
+Al-Fatah Education Center	sidosermo, Surabaya	-7.30893	112.75781	8	
+Indomaret Plus	Blok, Jl. Sidosermo II Blok F No.109, Surabaya	-7.31396	112.74962	8	s
+Soto Ayam Pak Joko	Jl. Bendul Merisi Raya No.30, Surabaya	-7.30597	112.74030	8	f
+Oppo Store	Plaza Marina Lt.3 T1 A3, Jl. Margorejo Indah No.97-99, Surabaya	-7.31641	112.74865	8	
+Arvian Tiga Putra Official Store	Jalan Margorejo Indah XIV 601, Surabaya	-7.31544	112.74558	8	f
+PT Smart Wikan Profesional	Ruko Mangga Dua, Jl. Jagir Wonokromo No.100 Blk B2-7, Surabaya	-7.30260	112.74463	8	
+Warkop Cangkir Jagir	Jl. Jagir Sidoresmo VI No.29, Surabaya	-7.30425	112.75138	8	c
+Yayasan Tiara Putra Jatim	Jl. Bendul Merisi Selatan V No.40, Surabaya	-7.31202	112.74685	8	
+Martabak Sumo	Jl. Raya Jemursari No.196D, Surabaya	-7.31773	112.75191	8	f
+Bengkel MJ Motor	Jl. Bendul Merisi Gg. Besar Timur No.57, Surabaya	-7.30930	112.74198	8	
+Panti Siwi	Jl. Bendul Merisi No.101, Surabaya	-7.30580	112.74355	8	
+Warung Bu luluk	Jl. Tenggilis Kauman No.19, Surabaya	-7.31925	112.75822	8	f
+Airlan Money Changer	Plasa Marina, Surabaya	-7.31641	112.74863	8	
+SMK Negeri 6 SBY	jl.margorejo, Surabaya	-7.31637	112.74123	8	
+Teras Rayu by Rayu Manis	Jl. Sidosermo Indah No.23, Surabaya	-7.30876	112.75649	8	f
+Fana Cake	Jl. Sidosermo IV No.33, Surabaya	-7.30907	112.75397	8	f
+Orange Cafe Prapen	Jalan Raya Prapen 22, Surabaya	-7.30886	112.75916	8	c
+Pangsit Mie Ayam Jakarta HEFAN	Jalan Margorejo Indah XIV 601, Surabaya	-7.31779	112.74653	8	f
+Kb Ra Al-Kautsar	Jl. Bratang Gede 3H No.29, Surabaya	-7.30101	112.75497	8	
+Falasifa Kids Academy	Jl. Bendul Merisi No.134 C, Surabaya	-7.30604	112.74752	8	
+Marina Apartment Lobby Tower 1	Margorejo, Surabaya	-7.31499	112.74841	8	
+BlauPunkt Office Surabaya	Jl. Raya Jemursari No.203, Surabaya	-7.31667	112.75179	8	
+Mr. Boss Barbershop	Jl. Tenggilis Kauman No.29, Surabaya	-7.31940	112.75819	8	
+Shinju Nihongo Gakkou Surabaya	Jalan Bratang Gede 3B, Surabaya	-7.30096	112.75342	8	
+Speed Indo Pratama	Jalan Tenggilis Tgh I/28, Surabaya	-7.31896	112.75271	8	
+Panti Asuhan Adinda	Jl. Sidosermo IV Jl. Sidosermo Puskesmas No.55 C, Surabaya	-7.30743	112.75533	8	
+Von Fortune Kennel	Jl. Margorejo Indah Utara No.314 blok B, Surabaya	-7.31321	112.74261	8	
+PT Armada Gahari Putera	Jl. Bratang Gede VI E No.30, Surabaya	-7.30186	112.75250	8	
+Warkop Pojok Kampung	Jl. Bendul Merisi IX, Surabaya	-7.30683	112.74899	8	c
+SCUTO Surabaya Barata	Jalan Barata Jaya XIX 32, Surabaya	-7.30179	112.75917	8	
+Warkop RF	Jl. Sidosermo V No.53, RT.02/RW.05, Surabaya	-7.30739	112.75239	8	c
+IB Kreatif Center	Jl. Bendul Merisi Sel. Airdas No.64, Surabaya	-7.31360	112.74773	8	
+Ayam Geprek CHEEZY	Jl. Bendul Merisi No.130, Surabaya	-7.30601	112.74709	8	f
+BWS Bike Workshop	Jl. Bendul Merisi No.42, Surabaya	-7.30600	112.74078	8	
+Kargo Frozen Food	Jl. Sidosermo VI No.31, Surabaya	-7.30975	112.75275	8	f
+Gustika Computer	Jl. Margorejo Indah Utara No.97-99, Surabaya	-7.31598	112.74864	8	
+Sila House	Jl. Tenggilis Timur Dalam No.44, Surabaya	-7.31892	112.75687	8	
+Bagus Creative Project	Jl. Bendul Merisi Indah No.20, Surabaya	-7.30703	112.74467	8	
+Kedai Kopi Kakak	Jl. Sidosermo Airdas No.A24, Surabaya	-7.31549	112.75271	8	c
+Bengkel SCS Autosport	Ruko Mangga Dua Blok AA2/02, 100, Surabaya	-7.30439	112.74471	8	
+Labiza Advertising	Jalan Barata Jaya IV 20-22, Surabaya	-7.30049	112.75552	8	
+Summerz Cafe	Jalan Prapen, Surabaya	-7.31465	112.75468	8	c
+Gemilang Car Care	Jalan Raya Prapen 27, Surabaya	-7.31021	112.75903	8	
+Warkop CB	No Jl. Margorejo Tangsi I, Surabaya	-7.31542	112.74067	8	c
+Barata Aquatic	Jl. Barata Jaya I No.57, Surabaya	-7.30096	112.75534	8	
+Smb Cargo Trans	Jalan Abdul Wahab Siamin rm/1, Surabaya	-7.30034	112.75290	8	
+GoBAR	Jl. Sidosermo Gg. Damri No.12, Surabaya	-7.30677	112.75556	8	f
+STIKes Hang Tuah Surabaya	RS. TNI AL Dr. Ramelan, Jl. Gadung No.1, Surabaya	-7.31040	112.74018	8	
+Agenda Resto and Cafe	Jl. Bendul Merisi Tengah No.81, Surabaya	-7.30879	112.74706	8	f
+Surabaya - Informasi RS Mahkota & Regency Malaysia	Jalan Barata Jaya XIX 31C, Surabaya	-7.30093	112.75948	8	h
+Clipan Finance	Jl. Tenggilis Bar. I, Surabaya	-7.31988	112.74924	8	
+SD Khairunnas	Jl. Bendul Merisi Tengah No.1/87, Surabaya	-7.30891	112.74763	8	
+CV. Sumber Rezeki - Konveksi Kaos & Seragam Murah	Jalan Bendul Merisi Selatan IV 79, Surabaya	-7.31136	112.74463	8	
+Nasi Krawu al-fiena	Jl. Sidosermo III No.3, Surabaya	-7.30652	112.75073	8	f
+Mie Ayam Kabar Pagi	Jalan Jemursari 19, Surabaya	-7.31836	112.74963	8	f
+PT Tata Indah Pratama	Jl. Barata Jaya XIX No.31, RT.009/RW.03, Surabaya	-7.30097	112.75951	8	
+Es Degan Violetta	Jl. Tenggilis Kauman No.21A, Surabaya	-7.31877	112.75834	8	c
+Fresh Foodies Jamur Enoki Surabaya	Jl. Bratang Satu IH No.19, Surabaya	-7.30034	112.74837	8	
+Angkringan CakJoe	Jl. Tenggilis Lama IV No.16, Surabaya	-7.31699	112.75952	8	c
+Harris Mobil	Jl. Barata Jaya XIX No.43, Surabaya	-7.30170	112.75945	8	
+Sumber Jaya Sakti	Jl. Sidosermo Indah VI No.2, Surabaya	-7.31108	112.75665	8	
+Kue Lumpur Enaque	Jl. Bendul Merisi Indah No.49, Surabaya	-7.30841	112.74449	8	f
+PT Distribusi Air Santri	Jl. Soponyono No.21, Surabaya	-7.31234	112.75499	8	
+BakullanteeSurabaya	Jagir Kel., Wonokromo, Surabaya, Indonesia	-7.30216	112.74561	8	
+barbek	Jl. Sidosermo IV Gg. I No.5, Surabaya	-7.30697	112.75442	8	
+Projects Development Center	Tenggilis Tengah 1.48 (Blok Q-10, Surabaya	-7.31941	112.75135	8	
+QueenPlasaMarina	Jl Raya Margorejo 97-99 Plasa Marina 2nd Floor Blok H-328, Surabaya	-7.31634	112.74848	8	
+Zojirushi	Papaya Fresh Gallery Raya, Jl. Margorejo Indah No.60-68, Surabaya	-7.31861	112.74500	8	
+Kedai Guci	Jl. Jemursari II No.74, Surabaya	-7.31983	112.74177	8	c
+Penerbit Jagaddhita	Jalan Bendul Merisi 36, Surabaya	-7.30615	112.74043	8	
+Flow cell	Jl. Tenggilis Kauman No.18, Surabaya	-7.31926	112.75830	8	
+Depot Nasi Bebek Goreng Gadung Bu Ulfa	Jl. Bendul Merisi Gg. Besar Timur Jl. Bendul Merisi No.28, R, Surabaya	-7.30609	112.74016	8	f
+Toko Salma Aqilla	Jl. Jemursari II No.74, Surabaya	-7.31985	112.74165	8	
+Habiba Vespa Jemursari	Jalan Raya Jemursari 274, Surabaya	-7.31168	112.75770	8	
+Warkop Biru Mak Tun	Jl. Bendul Merisi IX No.40, Surabaya	-7.30837	112.74915	8	c
+Bengkel Mobil Surabaya	Jalan Raya Kendangsari 21, Surabaya	-7.30170	112.75948	8	
+Cintha's Salon	Jl. Sidosermo II No.90, Surabaya	-7.31364	112.74944	8	
+Raja Juice	Jl. Bratang Gede VI A No.7, RT.003/RW.11, Surabaya	-7.30061	112.75119	8	f
+Pujasera Mas Bro	Jalan Raya Prapen 33, Surabaya	-7.31028	112.75893	8	f
+Prakasa Rent Car	Jl. Sidosermo VI No.308, Surabaya	-7.30938	112.75278	8	
+Masjid Al Amin	Jl. Sidosermo PDK II No.1a, Surabaya	-7.31236	112.75150	8	m
+Prasidha Inti Jaya. PT	Jl. Margorejo Indah No.Blok A/114, Surabaya	-7.31740	112.74124	8	
+Mahkota Dunia Print	Jl. Sidosermo Indah VI No.16, Surabaya	-7.31091	112.75612	8	
+Bratang Lapangan Sby	Jalan Bratang Lapangan, Surabaya	-7.30197	112.74789	8	
+Berkah Telur	Jl. Bendul Merisi Selatan IV NO. 79 depan no 86, Surabaya	-7.31127	112.74462	8	
+Kelurahan Bendul Merisi	Bendul merisi permai, Surabaya	-7.30953	112.74558	8	
+Raja Pisang Keju Arjuna	Jl. Bendul Merisi No.133, Surabaya	-7.30582	112.74650	8	f
+Warung ning ucrit	Jl. Jagir Wonokromo No.286, Surabaya	-7.30501	112.75602	8	f
+Teras Kahveh	Jl. Sidosermo Pd. I No.297, Surabaya	-7.31309	112.75081	8	c
+Baic Das Surabaya : Zulmy	Jl. Raya Jemursari No.339, Surabaya	-7.30923	112.75885	8	
+Ahli Tukang Kunci Mulyatim	Jl. Barata Jaya XVII No.106, Surabaya	-7.30487	112.75877	8	
+Tiara Handicraft	Jalan Sidosermo Indah II 5, Surabaya	-7.30951	112.75745	8	
+Laras Salon	Jl. Bentul VIII No.60B, Surabaya	-7.30499	112.74434	8	
+Markaz Aqiqah	Gg. IV No.2, Surabaya	-7.30578	112.74893	8	f
+Raja Accu Toko Aki Surabaya 24jam	Samping DEPOT MURAH MERIAH, No.122B, Jl. Jagir Wonokromo, Surabaya	-7.30321	112.74922	8	
+Falah Snack	Jl. Sidosermo I No.11, Surabaya	-7.30676	112.74934	8	
+Mutiara Print Syifa Offset	Jalan Tenggilis Mulya 88, Surabaya	-7.31902	112.75883	8	
+Pondok Pesantren Yanabi'ul Ulum Walhikam	Jalan Jagir Sidoresmo 7 2, Surabaya	-7.30426	112.74973	8	
+Indobismar-Surabaya	Jalan Bendul Merisi Airdas 59, Surabaya	-7.31286	112.74505	8	
+Jelantah Balap Surabaya	Gg. Besar Sel. No.57, Surabaya	-7.31224	112.74059	8	
+Graha Narana	Jalan Sidosermo Indah 19, Surabaya	-7.30880	112.75674	8	
+healthybeef_surabaya	Jalan Margorejo Masjid 48a, Surabaya	-7.31639	112.74073	8	f
+Ruko Mangga Dua Center	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	8	
+Jvape Prapen Iqos Partner Store	Jl. Raya Prapen No.252A, Surabaya	-7.31370	112.75608	8	
+Tammy Pet Shop	Jl. Margorejo Indah No.115 No. 1, Surabaya	-7.31729	112.75085	8	
+Zyllo Cell	Jl. Sidosermo IV No.29, Surabaya	-7.30838	112.75398	8	
+Warung penyetan & pecel Ponorogo ss1	Jl. Jagir Wonokromo, Surabaya	-7.30276	112.74760	8	f
+NAT toko kelontong	Jl. Margorejo No.139, Surabaya	-7.31501	112.74010	8	
+Lontong mie AMINI	Jl. Bratang Gede I No.66, RT.009/RW.06, Surabaya	-7.30152	112.74914	8	f
+Kantin Menk-Dee	Jl. Sidosermo II No.339, Surabaya	-7.31089	112.74998	8	f
+Alle Mandiri	Jalan Sidosermo 2 131, Surabaya	-7.31378	112.75042	8	
+Venus Gadget Store	Jl. Barata Jaya XIX No.57a, Surabaya	-7.30233	112.75936	8	
+Aneka Hidangan Nikmat Rasa	Jalan Jemursari 172, Surabaya	-7.31942	112.74935	8	f
+Planet Ban Bendul Merisi Wonokromo	Jl. Bendul Merisi No.131, Surabaya	-7.30586	112.74640	8	
+Erdy Service	Jl. Raya Jemursari No.194, Surabaya	-7.31849	112.75072	8	
+Satya Motoplex	Jalan Raya Jemursari 274, Surabaya	-7.31625	112.75359	8	
+Griyo Kasur Allena	Jalan Sidosermo II 6, Surabaya	-7.30734	112.75010	8	
+Godwins Preschool	Jalan Prapen 46, Surabaya	-7.31764	112.75187	8	
+Narana Group	Jl. Sidosermo Indah Gg. III No. 37, Sidosermo, Wonocolo, Surabaya	-7.30832	112.75516	8	
+Sales Consultant Jeep Indonesia - Surabaya	Jalan Raya Jemursari No 339 Surabaya	-7.31027	112.75803	8	
+Uno Sablon	Jl. Sidosermo Indah Gg. III No. 37, Sidosermo, Wonocolo, Surabaya	-7.30832	112.75516	8	
+Madani Konveksi Surabaya	Jl. Sidosermo IV Gg. III No. 37	-7.30831	112.75517	8	
+Official DAS Jeep Indonesia – Surabaya	Raya Jemursari 339-341, Surabaya	-7.30924	112.75893	8	
+Mainrope Indonesia | Rope Access Services	Bendul Merisi Selatan I No 59, Surabaya	-7.31058	112.74557	8	
+Jasa Digital Marketing | Digital360	Bendul Merisi 4/37, Bendul Merisi, Wonocolo, Surabaya	-7.30703	112.74440	8	
+Jasa Digital Marketing Surabaya | Jasa Digital Marketing Priorads	Blk. B No.30, Surabaya	-7.30840	112.74393	8	
+PT. Synnex Metrodata Indonesia - Surabaya	Komplek Ruko Mangga Dua Blok AA01 no 14-18, Jl Jagir Wonokro, Kota Surabaya	-7.30422	112.74486	8	
+Tukang Renov	Jl. Sidosermo Indah Gg. III No. 37, Sidosermo, Wonocolo, Surabaya	-7.30832	112.75516	8	
+HV Clothing	Jl. Kyai Toha No.15a, Surabaya	-7.31465	112.75400	8	
+HP Store-in-Store CV Mitra Surya Plaza Marina	Plasa Marina, No 11, LT 2, E1& E3, Blk C, Jl. Margorejo Inda, Surabaya	-7.31633	112.74614	8	
+Kawasaki Surabaya	Jl. Raya Jemursari No.154, Surabaya	-7.31981	112.74840	8	
+Annisa Unicars surabaya	Jl. Barata Jaya XIX No.44 - 46, Surabaya	-7.30187	112.75922	8	
+Masjid Nurul Huda	Jalan Jagir Sidoresmo 6 4, Surabaya	-7.30459	112.75229	8	m
+Xiaomi Store	Plaza Marina Jalan Margorejo Indah.97-99 LT 01 B15-B16, Surabaya	-7.31622	112.74895	8	
+Warung Nasi Mak Yem	V, Bendul Merisi Jaya Gg. Iv, Surabaya	-7.30969	112.74413	8	f
+Sabindo	Plaza Marina Lantai 2 Blok H-302, Jl. Margorejo Indah No.97-, Surabaya	-7.31640	112.74860	8	
+Asco Daihatsu	Jalan Raya Jemur Sari 186, Surabaya	-7.31894	112.75018	8	
+Everyday Tours	60244, Jl. Bendul Merisi No.132a, Surabaya	-7.30596	112.74730	8	
+Indigo Space Surabaya	Jalan Bendul Merisi Selatan 23, Surabaya	-7.31228	112.74219	8	
+SMK Mahardhika Surabaya	Jalan Barata Jaya XII 1, Surabaya	-7.30269	112.75723	8	
+Jago Techno Bendul Merisi	Jl. Bendul Merisi No.148, Surabaya	-7.30597	112.74832	8	
+Alfamidi	Jl. Sidosermo II No.94, Surabaya	-7.31392	112.74937	8	s
+Diorama Creative Agency	Jl. Barata Jaya IV No.34, Surabaya	-7.30075	112.75696	8	
+Btw Academy Surabaya	Jl. Sidosermo II No.106f, Surabaya	-7.31440	112.74951	8	
+Istana Motor	Jl. Barata Jaya XIX No.21 009, RT.009/RW.03, Surabaya	-7.30023	112.75961	8	
+Satria Jaya Car	Jl. Barata Jaya XIX No.14, RT.009/RW.05, Surabaya	-7.30016	112.75945	8	
+Natanetwork	Jalan Prapen Indah F No. 2 Kel, Surabaya	-7.31499	112.75670	8	
+Kantor Marketing Operation Region V Surabaya	Jalan Jagir Sidoresmo VI 88, Surabaya	-7.30487	112.75368	8	
+Bengkel SIP Surabaya	Jalan Kendang Sari Tegah I 28, Surabaya	-7.31916	112.75108	8	
+AL IKHLAS Polsek Wonocolo Mosque	Jalan Jemursari Selatan, Surabaya	-7.31594	112.75301	8	m
+Lion Parcel - Berkah Bersama 2	Jl. Tenggilis Kauman No.7, Surabaya	-7.31991	112.75797	8	
+Quantum Hrm Internasional	Jalan Sidosermo V 10, Surabaya	-7.30831	112.75787	8	h
+Pendekar Perfume Refill Surabaya	Jl. Sidosermo II No.37, Surabaya	-7.30726	112.75026	8	
+Jajan Jjang Korean Food	Jl. Barata Jaya IV No.73A, Surabaya	-7.30358	112.75693	8	f
+Bellin Bakery	Jl. Sidosermo Airdas A No.12, Surabaya	-7.31534	112.75101	8	f
+Victory Marina	Mr Diy Plasa Marina, Jalan Margorejo 97, Surabaya	-7.31657	112.74989	8	
+Kamatuna Surabaya	Kamatuna Kedai Rahang Tuna Bakar GW, Surabaya	-7.31575	112.75315	8	f
+Toko Listrik Sinar Rizky 2	Jalan Bendul Merisi Gang Makam 9, Surabaya	-7.30800	112.74352	8	
+Doyanseafoodsby	Jalan Jagir Sidoresmo 6 12, Surabaya	-7.30378	112.75027	8	
+Pisangku Surabaya	Jl. Tenggilis Kauman No.33, Surabaya	-7.31749	112.75861	8	f
+Mitra Mandiri CV	Jalan Simo Hilir X Bl 5-H/9, Surabaya	-7.31397	112.75761	8	
+Jeep Jawa Timur	Dealer JEEP Resmi Jawa Timur, Jl. Raya Jemursari No.339, Surabaya	-7.31033	112.75813	8	
+Dapoer Sinom Mak Yom	Gg. III Jl. Sidosermo IV No.31, Surabaya	-7.30836	112.75486	8	f
+Bank Centratama Nasional	JL. Jagir Wonokromo, No. 100, Kompleks Pertokoan Mangga Dua , Surabaya	-7.30325	112.74879	8	a
+Bank Central Asia	Jalan Bubutan 1-7, Surabaya	-7.30350	112.74591	8	a
+Music Studio 29 Tenggilis	Jl. Tenggilis Kauman II No.29, Surabaya	-7.31879	112.75992	8	
+Al Thalib Syariah Prapen Indah	Jl. Prapen Indah No.J-18, Surabaya	-7.31598	112.75753	8	
+Masjid Baitul Mahfudh	Jl. Jagir Sidoresmo VI No.106, RW.01, Surabaya	-7.30506	112.75452	8	m
+Kost Tin	belakang, Gg. Besar Sel. No.24, Surabaya	-7.31214	112.74043	8	
+21 Express	Jl. Barata Jaya XIX No.42, Surabaya	-7.30179	112.75924	8	
+Caelum Coffee	Mangga Dua, Jalan Jagir Wonokromo 100, Surabaya	-7.30304	112.74416	8	
+Techno Sign Indonesia	Jalan Raya Tenaru 17, Gresik	-7.30880	112.75881	8	s
+Guk Guk Pet Shop	Jalan Barata Jaya XIII 22, Surabaya	-7.30299	112.75808	8	
+Players' Pool and Lounge	Jalan Raya Margorejo Indah Blok A-134, Surabaya	-7.31815	112.74403	8	
+Five Seasons Tour and Travel	Jl. Barata Jaya XV, Surabaya	-7.30365	112.75805	8	
+Pasar Tradisional Mangga Dua	Jalan Jagir Wonokromo, Surabaya	-7.30283	112.74255	8	
+Bendul merisi besar timur	Jalan Bendul Merisi Besar 77, Surabaya	-7.31149	112.74168	8	
+Makam Islam Kelurahan Prapen	Jl. Kyai Abdullah No.29, Surabaya	-7.31341	112.75377	8	
+Rumah Dinas Wakil Gubernur Jawa Timur	Margorejo Indah, Surabaya	-7.31371	112.74487	8	
+Sinarmasland surabaya apartmen klaska residence	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	8	
+Cozynest Tenggilis	Jalan Tenggilis Tengah III. 30, Blk. R No.15, Surabaya	-7.31954	112.75365	8	
+Selempang Surabaya	Jl. Perintis V No.7a, Surabaya	-7.30192	112.74992	8	
+Das Bengkel Indonesia	Jl. Jagir Wonokromo No.300, Surabaya	-7.30517	112.75661	8	
+Aura Jaya Cartridge	Jl. Jagir Sidomukti IV No.48, Surabaya	-7.30492	112.74776	8	
+Jos Gandos	087855549771, Jl. Margorejo Indah Utara No.97-99, Blk A10-11, Surabaya	-7.31635	112.74858	8	
+Ahrar Barbershop	Gg. III No.8, Surabaya	-7.30855	112.75464	8	
+Gool Futsal Mangga Dua	Jalan Jagir Wonokromo 100, Surabaya	-7.30285	112.74478	8	
+Generate Style	Jl. Jagir Wonokromo No.222, Surabaya	-7.30436	112.75344	8	
+Cv Roda Sinar Mulia	Jl. Barata Jaya XIX No.77, Surabaya	-7.30353	112.75932	8	
+Masjid Wal'ashri	Jl. Jagir Wonokromo, Surabaya	-7.30289	112.74143	8	m
+HSM Trans ( sewa mobil surabaya )	Jl. Sidosermo Indah VIII No.2A, Surabaya	-7.30877	112.75523	8	
+Pigeon Promotions	Jalan Margorejo Indah VIII 30 Bl B-726, Surabaya	-7.31524	112.74267	8	
+Surabaya International Institute of Business & Technology	Jalan Arif Rahman Hakim 21, Surabaya	-7.30944	112.74722	8	
+Dinas Pendidikan Provinsi Jawa Timur Jln Jagir Sidoresmo Surabaya	Jalan Jagir Sidoresmo 6 5, Surabaya	-7.30380	112.75034	8	
+Premier Fotocopy	Jalan Sidosermo Indah III 11, Surabaya	-7.30886	112.75739	8	
+Sari Cake	Jalan Tenggilis Mejoyo Selatan I/3, Surabaya	-7.31447	112.75596	8	f
+Toko Tembakau Surabaya	Jalan Jagir Sidoresmo 6 18, Surabaya	-7.30334	112.74860	8	c
+Masjid An Nuur	Jl. Prapen Indah II No.12, Surabaya	-7.31339	112.75789	8	m
+Pelayanan Pemuridan Shamgar	Jalan Bendul Merisi Selatan III 85, Surabaya	-7.31100	112.74560	8	
+Pertamina Jagir Wonokromo	Jl.Jagir Wonokromo, Surabaya	-7.30227	112.74181	8	
+Kamayangan CV	Jalan Jemursari XIX E-27, Surabaya	-7.31947	112.74456	8	
+Bendul Merisi IN Action	Jalan Bendul Merisi Besar 35, Surabaya	-7.31080	112.74380	8	
+Mushola Al-Munawwarah	Jl. Bratang Gede III G No.19-21, Surabaya	-7.30052	112.75460	8	m
+Honda Surabaya	Astra Surabaya, Jl. H.R. Muhammad 2	-7.31764	112.75114	8	
+Masjid Al-Ikhlas	Jl. Sidosermo Pd. VI No.2, Surabaya	-7.30977	112.75199	8	m
+IMS Production Service	Apartment Puncak Marina, Tower 2, Surabaya	-7.31531	112.74837	8	
+Camelia Branded Kids and Baby Shop	Jalan Jagir Sidoresmo Gg 8 No.79, Surabaya	-7.30561	112.75401	8	
+Dexa Arfindo Pratama	Jl. Raya Jemursari, Surabaya	-7.31029	112.75811	8	
+Ponpes Putri Hikmatun Najiyah	Surabaya	-7.30695	112.75218	8	
+Wuling Arista Jemursari	Jalan Raya Jemursari 1, Surabaya	-7.31839	112.74966	8	
+Studio Prapen	Jl. Prapen Indah, Surabaya	-7.31427	112.75736	8	
+Bank CIMB Niaga	KCP Jemursari, Surabaya	-7.31921	112.74825	8	a
+Mercedes Key Programmer	Jalan Tenggilis Utara V 11, Surabaya	-7.31760	112.75513	8	
+RickyInd.Toyota	Surabaya	-7.31541	112.75378	8	
+Pertamina Jagir Wonokromo	Jl.Jagir Wonokromo, Surabaya	-7.30353	112.75014	8	
+Mangga Alpukat Suroboyo	Surabaya	-7.30438	112.75085	8	
+AO Collection	Jl. Barata Jaya XVIII No.117, Surabaya	-7.30393	112.75859	8	
+OPPO Service Centre Marina	Surabaya	-7.31398	112.74837	8	
+Tabarak Frozen	Jl. Sidosermo Pd. IV No.350, Surabaya	-7.31005	112.75056	8	f
+GBI Glow Fellowship Centre Surabaya	Jalan Barata Jaya 25, Surabaya	-7.30243	112.75597	8	m
+Hotel O Graha Marina	Jl. Sidosermo II, Surabaya	-7.31124	112.74920	8	
+Hertz	Jl. Sidosermo II No.70, Sidosermo, Surabaya	-7.31157	112.74972	8	
+OYO Living 2093 Kyla Residence	Jl. Sidosermo PDK III A, Surabaya	-7.31095	112.75052	8	
+SPBU COCO Surabaya Jemursari	Jl. Raya Jemursari No.113-123, Jemur Wonosari, Kec. Wonocolo	-7.31998	112.74656	8	g
+Super Indo	Jl. Jagir Wonokromo, Kel. Jagir, Kec. Wonokromo, Surabaya, J	-7.30253	112.74365	8	f
+Dispendik Sby	jl jagir wonokromo, Surabaya	-7.30641	112.75852	7	
+GBT Kalam Hidup	Jl. Bratang Gede VI D No.40, Surabaya	-7.30140	112.75298	7	m
+Masjid Al-Ikhlash	Jl. Gadung No.59, Surabaya	-7.30807	112.74093	7	m
+Masjid Sholahuddin KPP DJP Jatim I	Jl. Jagir Wonokromo No.104, Surabaya	-7.30269	112.74590	7	m
+Bring In Coffee and Eatery	Jl. Sidosermo Indah No.5, Surabaya	-7.30896	112.75793	7	c
+Toko 8 II - Margorejo	Margorejo, Surabaya	-7.31716	112.74920	7	f
+Peace Cell Marina	Jalan Margorejo Indah 97-99, Surabaya	-7.31763	112.75063	7	
+Zeada Cell Plasa Marina	Surabaya	-7.31593	112.74754	7	
+Masjid Al Ukhuwah	Jl. Bendul Merisi Utara V No.15, Surabaya	-7.30716	112.74701	7	m
+tokovelg_surabaya_barata	Jalan Barata Jaya XIX 35, Surabaya	-7.30124	112.75931	7	
+Graha Marina RedPartner near Plaza Marina	Jalan Sidosermo 2 76, Surabaya	-7.31187	112.74964	7	
+TokoLighting	Jl. Raya Prapen No.276, Surabaya	-7.31108	112.75815	7	
+Hermosa aesthetic clinic	Jalan Sidosermo 2 78, Surabaya	-7.31367	112.75167	7	h
+Surya Asesoris	Jl. Bratang Gede VI H No.108, Surabaya	-7.30321	112.75257	7	
+Tukang kunci/ratno masterkeyy immobilizer 081330555496	Surabaya	-7.31797	112.75784	7	
+Ryu Cookies	Jl. Ubi 3 No.11, Surabaya	-7.30386	112.74012	7	f
+Pondok Pesantren Al Wasilah	Jl. Sidosermo IV, Surabaya	-7.30682	112.75402	7	
+Tzu Chi Surabaya	Jl. Jagir Wonokromo No.100, Surabaya	-7.30465	112.74385	7	
+Putra Bangsa Abdinusa	Jl. Raya Jemursari No.183, Surabaya	-7.31832	112.74975	7	
+Warung Mapan	Jl. Barata Jaya XIX No.51, Surabaya	-7.30204	112.75940	7	f
+Limajari Reflexology	Jl. Raya Jemursari No.234B, Surabaya	-7.31506	112.75500	7	
+Griyapulihasih	Jalan Raya Tenggilis Mejoyo 12, Surabaya	-7.31935	112.75993	7	h
+Showroom Honda Surabaya	Jalan Raya Jemursari 186, Surabaya	-7.31567	112.75348	7	
+Bendul merisi besar timur	Jalan Bendul Merisi Besar 77, Surabaya	-7.30758	112.74291	7	
+Warkop Songo Group	Jalan Raya Prapen 27, Surabaya	-7.31021	112.75903	7	c
+Showroom Honda Surabaya	Jalan Raya Jemursari 186, Surabaya	-7.31846	112.74995	7	
+Bratang Perintis 6 Surabaya	Jalan Perintis V 2, Surabaya	-7.30253	112.75015	7	
+GPT Logos	Jl. Prapen Indah Timur s No.6, Surabaya	-7.31608	112.75981	7	m
+Omah Santai	Jl. Jagir Sidomukti VI No.38, Surabaya	-7.30529	112.74619	7	c
+Peace Cell Plasa Marina	Jl. Margorejo Indah No.97-99, Surabaya	-7.31613	112.74860	7	
+Mangga Alpukat Suroboyo	Surabaya	-7.30589	112.75594	7	
+Hortensia Villa resort	taman ndayu, Surabaya	-7.30747	112.75381	7	
+PT. Tridjaya Kartika	Jl. Margorejo Indah, Surabaya	-7.31773	112.74027	7	
+EZPC Servis Laptop Surabaya	Jl. Masjid No.15A, Surabaya	-7.31256	112.75384	7	
+Cetak Kalender	Jl. Barata Jaya XVII No.12, Surabaya	-7.30429	112.75642	7	
+ASSA Rent Surabaya	Jl. Raya Prapen No.63, Surabaya	-7.31083	112.75846	7	
+Vlookup coffee	Jl. Sidosermo III No.358 A, Surabaya	-7.31122	112.75030	7	c
+Koarmada II	Perak Barat, Morokrembangan, Surabaya	-7.31099	112.74635	7	
+Joss Gandos Computer Plasa Marina	Jalan Margorejo 97, Surabaya	-7.31616	112.74873	7	
+Waduk Baratajaya, Gubeng Surabaya	Surabaya	-7.30206	112.75570	7	
+Hana Computer	Plasa marina Lantai 2 Blok A4-6, Surabaya	-7.31635	112.74847	7	
+Poliklinik Pertamina	Jalan raya jagir, Surabaya	-7.30337	112.74182	7	
+SMP Kyai Hasyim	Jl. Tenggilis Kauman No.28, Surabaya	-7.31810	112.75864	7	
+Pondok Pesantren Al Badar	Jalan Sidoresmo Dalam X/35,Bendul Merisi,Winocolo, Surabaya	-7.30844	112.74977	7	
+Toko lestari jaya	jl.jabon porong sidoarjo, Surabaya	-7.30054	112.74944	7	
+ummul mu'minin	Jalan Barata Jaya 8, Surabaya	-7.30096	112.75668	7	m
+Mespro Digital Printing	Jalan Barata Jaya IX 22, Surabaya	-7.30135	112.75731	7	
+Lion Parcel - Barata Jaya	Jalan Barata Jaya Vii No 2, Kel. Barata Jaya, Kec. Gubeng,Ba, Surabaya	-7.30023	112.75723	7	
+Auto 33 Car Body Repair (Pak Ali)	Jl. Trenggilis Lama II/33, Surabaya	-7.31759	112.75860	7	
+Kikil Sapi Kauman	Jalan Tenggilis Kauman 25, Surabaya	-7.31849	112.75844	7	f
+Studio 29 Surabaya	Jl.Tenggilis Kauman II No.29, Surabaya	-7.31877	112.75991	7	
+Bolala Chocolate	Jl.Tenggilis Kauman II No.29, Surabaya	-7.31871	112.75994	7	f
+WING STOP	No.260 Jalan Raya Jemursari, Kecamatan Tenggilis Mejoyo	-7.31277	112.75707	7	f
+MME Surabaya	Prapen Indah A no.3, Surabaya	-7.31285	112.75721	7	
+Foom Store Jemursari	Jl. Raya Prapen No 4,Kec. Tenggilis Mejoyo, Surabaya	-7.31247	112.75624	7	
+PHD (Pizza Hut Delivery)	Jl. Prapen Raya No. 252B, Surabaya	-7.31371	112.75600	7	f
+Hotel Santika Jemursari	Jalan Jemursari No. 258, Surabaya	-7.31343	112.75652	7	
+Ugo's Canteen	Jl. Prapen Indah J-5, Kecamatan Tenggilis Mejoyo	-7.31516	112.75597	7	c
+Vape On Jemursari Surabaya	Jalan Prapen Indah 4, Surabaya	-7.31877	112.75774	7	
+WSDK Surabaya	Jl. Tenggilis Utara No. 37, Surabaya	-7.31800	112.75520	7	
+DearAstrid Story Sharing Space | Psikolog Surabaya Timur	Metropolis Apartment, Ruko, Jl. Raya Tenggilis No.127 MSA-11	-7.31813	112.75542	7	h
+Kelurahan Tenggilis Mejoyo	Tenggilis Mejoyo BB/1, Surabaya	-7.31887	112.75426	7	
+Gemilang Car Care	Jl. Raya Prapen 27, Surabaya	-7.31512	112.75410	7	
+Apotek Indo Medika	Jl. Raya Prapen no. 27, Surabaya	-7.31461	112.75494	7	h
+Amway Indonesia	Jl. Raya Jemursari 248, Surabaya	-7.31433	112.75568	7	h
+Excelso Sub Jemursari	Jl. Raya Jemursari, Kecamatan Tenggilis Mejoyo	-7.31436	112.75577	7	c
+TRAC Astra Rent A Car Surabaya	Jl. Jemursari 224 - 228, Surabaya	-7.31631	112.75355	7	
+Loris Beauty Clinic	Jalan Sidosermo Airdas I 56, Surabaya	-7.31511	112.75259	7	
+Cafe Garage 23	Jalan Sidosermo V 23, Surabaya	-7.31540	112.75258	7	f
+JNE jemursari	Raya jemursari 207, Surabaya	-7.31599	112.75299	7	
+Kita + Kita FOOD STUDIO	Raya Jemursari 220, Surabaya	-7.31664	112.75301	7	f
+Havanna Family Reflexology	Jemursari, Kecamatan Wonocolo	-7.31641	112.75243	7	
+Hermosa Aesthetic	Jalan Sidosermo Airdas 2 64, Surabaya	-7.31426	112.75269	7	
+Shredit Training Facility	Jl. Sidosermo Airdas V No. 1, Prapen	-7.31411	112.75036	7	
+Graha Performa Smart City Surabaya	Jalan Sidosermo Airdas Raya Kav. A9, Kecamatan Wonocolo	-7.31511	112.75047	7	
+Dystopia	Ruko Margo Raya, Jl Margorejo Indah 115C, Kecamatan Wonocolo	-7.31729	112.75092	7	c
+BRI	KCP Margorejo, Surabaya	-7.31776	112.75066	7	a
+NCC (Nokia Care Center)	Jemursari No. 216, Surabaya	-7.31776	112.75232	7	
+SPBU Pertamina	Jl. Tenggilis Utara, Surabaya	-7.31768	112.75224	7	g
+Rock n Sugar Resto	Luminor Hotel, Surabaya	-7.31721	112.75254	7	f
+Rock N Sugar Coffee & Bistro	Luminor Hotel Jl.Raya Jemursari 206 - 208, Kecamatan Tenggilis Mejoyo	-7.31739	112.75252	7	c
+Cek Promo Daihatsu	Jalan Jemursari 194, Surabaya	-7.31895	112.75027	7	
+Toko Trubus Agrisarana	Jl. Tenggilis Tengah 1 Blok K/26, Surabaya	-7.31993	112.74918	7	
+LasDong	Jalan Raya Jemursari 183, Surabaya	-7.31846	112.74950	7	
+Seribu Rempah	Raya Margorejo Indah No 105, Surabaya	-7.31727	112.75000	7	f
+Sonic Billiards	Jalan Margorejo 97, Surabaya	-7.31577	112.74954	7	f
+Klinik An-Nur	Jl. Sidosermo PDK II Kav. 370, Surabaya	-7.31218	112.75010	7	
+Klaska Residence (Marketing Office & Show Unit)	Jl. Jagir Wonokromo 100, Surabaya	-7.30211	112.74493	7	
+Sppg Bendul Merisi Sidosermo	Jl Bendul Merisi Selatan Airdas II, Kecamatan Wonocolo	-7.31341	112.74853	7	
+Kolam Renang Plasa Marina	Jl. Margorejo Indah No. 97-99, surabaya	-7.31561	112.74809	7	
+HK Sayur Mangga Dua	Jalan Jagir Wonokromo 98, Surabaya	-7.30436	112.74434	7	f
+Samsung Service Center	Plaza Marina Lt 3, Surabaya	-7.31646	112.74854	7	
+Dunkin'	Plasa Marina, Lt. 1, Surabaya	-7.31644	112.74856	7	f
+GoodFellas	Margorejo Indah, Surabaya	-7.31865	112.74490	7	
+SPBU Pertamina 54.601.111	Jl. Raya Margorejo Indah No. 70, Surabaya	-7.31841	112.74540	7	g
+Az.co	Raya Margorejo Indah A 146, Kecamatan Wonocolo	-7.31854	112.74513	7	
+Budi Motor	sidosermo 1 no 8, Kecamatan Wonocolo	-7.30675	112.74883	7	
+Toko Kopi Tuku	Jl. Margorejo Indah No. A134, Kecamatan Wonocolo	-7.31848	112.74416	7	c
+Dream Tech	Plasa Marina, Surabaya	-7.31638	112.74869	7	
+Lapis Kukus Pahlawan Jagir	Jalan Jagir Wonokromo 100, Jagir, Kec. Wonokromo, Surabaya	-7.30285	112.74789	7	f
+Agen Topping Bakso Aci Dan Seblak	Masuk samping Indomaret mentok ke belakang, Jl. Sidosermo II, Kecamatan Wonocolo	-7.30717	112.74953	7	
+Kantor Kas KMS Bank Jatim	Jl. Jimerto 25-27, Surabaya	-7.30981	112.75041	7	
+Kelurahan sidosermo	Sidosermo PDK IV, Surabaya	-7.31084	112.75081	7	
+jasa digital marketing jakarta - priorads	Blk. B No.30, Bendul Merisi, Kec. Wonocolo, Surabaya, Jawa T	-7.30990	112.74886	7	
+Presisitektur Karya Utama	Sidosermo PDK IV-C no.121, Surabaya	-7.31000	112.75186	7	
+Chatime	Jalan Margorejo, Jemur Wonosari	-7.31775	112.74354	7	c
+Kopi Kenangan	Jl. Margorejo Indah No. 237, Surabaya	-7.31793	112.74342	7	c
+hotel dynasty	kalibokor selatan 144, surabaya	-7.30085	112.75815	7	
+Morojoyo 99	Jalan Bendul Merisi 128, Surabaya	-7.30597	112.74564	7	f
+VOGUE orthodontic center and cosmetic dentistry clinic	Baratajaya 19 no 54	-7.30226	112.75907	7	h
+Rumah Ice Cream	Jl. Barata Jaya XI no. 45, Gubeng	-7.30234	112.75845	7	f
+Merdeka Aluminium	Baratajaya XVII/49, Surabaya	-7.30439	112.75796	7	
+DeMandailing Cafe n Eatery MERR	Jl. Dr. Ir. H. Soekarno No.414, Kecamatan Mulyorejo	-7.30914	112.75707	7	c
+RDS Motosport	Jagirwonokromo 290, Surabaya	-7.30506	112.75602	7	
+HP Store-in-Store Top Laptop Plaza Marina	LT 2/B10, Jl. Margorejo Indah No 97, Plasa Marina,Sidosermo, Surabaya	-7.31611	112.74606	7	
+Water Fun	Plaza Marina, Surabaya	-7.31585	112.74837	7	
+Mr. Sumo	Raya Margorejo Indah, Wonocolo	-7.31775	112.74026	7	f
+HP Store-in-Store Bismar Plaza Marina	Jl. Margorejo Indah Utara No 97 & 99, Plasa Marina,Blok A10 , Kota Surabaya	-7.31611	112.74606	7	
+Sidosermo Indah	Jl. Sidosermo Indah, Surabaya	-7.31038	112.75546	7	
+PrimaCiptaKomunikasi	Jl. Taman Bendul Merisi Selatan No 22, Surabaya	-7.31158	112.74532	7	
+Direction Cell	Jalan Margorejo Indah 97-99, Sidosermo, Kec. Wonocolo, Surabaya	-7.31578	112.74862	7	
+Sarvatra Coffee	Jagir Sidoresmo 7/103, Surabaya	-7.30384	112.75047	7	f
+Bank Danamon Margorejo Indah	Jl. Margorejo Indah No.90, Surabaya	-7.30560	112.75623	7	
+Kampung Kecil	Jl. Raya Jemursari no.155, Kecamatan Tenggilis Mejoyo	-7.31946	112.74764	7	f
+RM. Padang Ampera Surya	Jl. Barata Jaya, Gubeng	-7.30497	112.75963	7	f
+Nooma	Jl Raya Prapen 40, Kecamatan Wonocolo	-7.31160	112.75706	7	c
+Bebek Sambel Korek	Jl. Raya Tenggilis No. 45, Kecamatan Tenggilis Mejoyo	-7.31997	112.75179	7	f
+Pegasus Accessories	Plasa Marina, Lt. 3, Surabaya	-7.31616	112.74895	7	
+Bank BRI bendul merisi Cs_0811342428	Jl. Raya Bendul Merisi, Surabaya	-7.30604	112.74481	7	a
+D'Coffee Cup	Jl Raya Prapen 335, Kecamatan Tenggilis Mejoyo	-7.30995	112.75835	7	c
+TPQ Al-Faizin	Jalan Bendul Merisi Gg. I Selatan, Surabaya	-7.31017	112.74116	7	
+Autocar 77	Jalan Barata Jaya 59, Surabaya	-7.30245	112.75935	7	
+Tunas Rent Surabaya Branch	Jalan Sidosermo II 70, Surabaya	-7.31157	112.74972	7	
+PT. Amalia Multi Sarana	JL. Sidosermo Indah X/3, Surabaya	-7.30832	112.75381	7	
+BNI KCP Plasa Marina l Whatshapp 0816868673	Jl. Margorejo Indah No. 97-99, Surabaya	-7.31639	112.74852	7	a
+Bola Mas Bilyard	Jalan Jagir Wonokromo 100 Ruko Mangga Dua Bl A-7/14-15-16, Surabaya	-7.30198	112.74424	7	
+GraPARI Telkomsel	Plaza Marina Lt. 1, Surabaya	-7.31637	112.74872	7	
+Omega Accounting	Jalan Jagir Wonokromo 98, Surabaya	-7.31194	112.75709	7	
+Naryadelta Prarthana PT	Jalan Jagir Wonokromo 100 Kompl Pert Mal Mangga Dua Bl A/9-1	-7.30195	112.74343	7	
+Seblak Jakarta Asko Surabaya	jalan bendul merisi, Surabaya	-7.30599	112.74479	7	c
+Derashma Kebab	sidosermo 4 gang pondok no. 55a, Kecamatan Wonocolo	-7.30608	112.75275	7	f
+BCA KCP Mangga Dua l Whatshapp 0817168934	Jl. Jagir Wonokromo, Surabaya	-7.30383	112.74938	7	
+Bara Digital Printing	Jl. Raya Jagir Wonokromo 300, Surabaya	-7.30518	112.75637	7	
+Hokben	Royal Plaza Surabaya Lantai G Blok A1/17,Jl. Ahmad Yani No 1, Kota Surabaya	-7.31138	112.74239	7	f
+Majelis Talim Al Munawwarah	Jalan Bratang Gede III G 17, Surabaya	-7.30060	112.75451	7	m
+Bandar Sambel Cak Ali	bendul merisi jaya selatan no 5, Kecamatan Wonocolo	-7.30868	112.74445	7	f
+Warkop Jawol	Jalan Pulo Wonokromo Wetan II 40, RT.002/RW.04, Surabaya	-7.30263	112.74065	7	f
+Nasi Goreng Pak Dar Bendul Merisi	Jalan Bendul Merisi, Wonokromo	-7.30602	112.74124	7	f
+SKY Digital Surabaya	Jalan Tenggilis Tengah I 12, Surabaya	-7.31974	112.75166	7	
+Triple S Neighborhood	Jl. Jemursari Raya No. 325, Panjang Jiwo	-7.31057	112.75813	7	f
+Megi Ice Cream	Jalan Tenggilis Tengah I 26, Surabaya	-7.31944	112.75024	7	f
+House of WOK	Foodcourt Plasa Marina Lantai 1, Surabaya	-7.31619	112.74883	7	f
+iSolution Apple Support & Community	Jalan Margorejo Indah 95 - 97, Surabaya	-7.31669	112.74881	7	
+Ic3	Jalan Bendul Merisi Jaya V 6, Surabaya	-7.30820	112.74296	7	
+Panti Asuhan Budi Kencana	Jl. Baratajaya VII No.7, Surabaya	-7.30256	112.75827	7	
+Grosir Spunbond Surabaya	Jalan Bendul Merisi Jaya Gg. Lebar 6, Surabaya	-7.30814	112.74295	7	
+Sentra Digital Learning Centre & Community	Jl. Raya Margorejo 103 A Surabaya	-7.31666	112.74965	7	
+Hokben	Jl. Margorejo Indah No 97/99, Sidosermo, Surabaya	-7.31595	112.74894	7	f
+Lion Parcel - Barata Jaya 14	Jl. Barata Jaya 14, No 97,Baratajaya, Surabaya	-7.30459	112.75919	7	
+Binary Komputer	Jalan Margorejo Indah 97-99 Surabaya Plaza Marina Lt.2 Blok 	-7.31634	112.74847	7	
+Game Republic - Plaza Marina	Margorejo Indah, Surabaya	-7.31639	112.74852	7	
+Pondok Pesantren Masjid Wadlihatul Imaroh	Jalan Bendul Merisi Besar Timur 103, Surabaya	-7.31123	112.74167	7	m
+BCA KCP Prapen WhatsApp:083160899555	Raya Prapen 38, Surabaya	-7.31176	112.75684	7	a
+Bakso Gun	Plasa Marina, Lt. 1, Surabaya	-7.31646	112.74853	7	f
+Tunas Rentcar	Jl.sidosermo II no.70, Surabaya	-7.30646	112.75073	7	
+Johnny Andrean	Plaza Marina, Surabaya	-7.31653	112.74896	7	
+Pelangi Surabaya Advertising CV	Jalan Bendul Merisi Gg Besar Selatan 13, Surabaya	-7.30914	112.74150	7	
+Jiakopi ATAS	Jl Raya Jemursari 151, Kecamatan Wonocolo	-7.31945	112.74737	7	f
+Bank Central Asia	Plasa Marina, Lt.1 Blok D.05-06, Surabaya	-7.31620	112.74873	7	a
+Red Loop	Jl. Baratajaya XX No. 97, Surabaya	-7.30497	112.75963	7	c
+GBT Laras - Imbang	Jalan Undaan Wetan 12, Surabaya	-7.31588	112.74439	7	
+PT. Pilar Dua Perkasa	Jalan Sidosermo II 65, Surabaya	-7.31525	112.75252	7	
+Tumpengs surabaya	Jalan Tenggilis Utara 61, Surabaya	-7.31790	112.75330	7	
+TK Islam Al - Azhar 15 Surabaya	Surabaya	-7.30946	112.74632	7	
+Prima Stationery	Jalan Raya Prapen 152, Surabaya	-7.31557	112.75423	7	
+SD Muhammadiyah 7	Surabaya	-7.30470	112.74902	7	
+Prisma Salon & Spa	Kompl Jemursari Regency Bl A/18, Surabaya	-7.31419	112.75436	7	
+Broadway Barbershop Margorejo	Jl. Margorejo Indah No.D205E, Surabaya	-7.31700	112.74972	7	
+Erha Clinic Surabaya Jemursari	Jl. Raya Jemursari No.329 331A, Surabaya	-7.31035	112.75803	7	
+Warkop Kedai Kopi Rakyat	Jalan Sidosermo 2 76, Surabaya	-7.31175	112.74955	7	c
+Taman Jagir	Jl. Raya Jagir, Surabaya	-7.30235	112.74528	7	
+Lewiatan Surabaya Photocopy	Jl. Kintamani 120, Surabaya	-7.30583	112.74780	7	
+Azhar Komputer	MI Store Plasa Marina, Jalan Raya Margorejo Indah 99, Surabaya	-7.31534	112.74117	7	
+nanas.co.id	Ruko Raya Jemursari blok C. 20, Jl. Raya Jemursari No.203, R, Surabaya	-7.31657	112.75172	7	
+Pondok Pesantren Attaqqawiyah	Jalan Sidosermo 5 22, Surabaya	-7.30683	112.75364	7	
+dr. Vina Widiyana	Perum Kendangsari YKP Blok C No. 14, Jl. Jemursari C, Surabaya	-7.31830	112.74887	7	h
+Artland Property	Jalan Bendul Merisi 56, Surabaya	-7.30578	112.74116	7	
+TPA Baitul Mahfuudh	Jalan Jagir Sidoresmo VI 108, Surabaya	-7.30496	112.75410	7	
+Homeschooling Kak Seto	Jl. Sidosermo Airdas No.Kav A7, Surabaya	-7.31502	112.75037	7	
+Honda Surabaya Jawa Timur	Jalan Jemursari 213, Surabaya	-7.31462	112.75457	7	
+Indogps Tracker	Komplek Mangga Dua Center, Jl. Jagir Wonokromo No.100, Surabaya	-7.30386	112.74451	7	
+Hamba Tours	Jl. Sidosermo Pd. I No.297, Surabaya	-7.31312	112.75079	7	
+Komplek Ponpes Ndresmo Dalem	Surabaya	-7.30590	112.75161	7	
+Guest House Ramelan Surabaya	Surabaya	-7.30878	112.74085	7	
+Fanny Toys	Blk, G Jl. Sidosermo II No.2, Surabaya	-7.31266	112.74950	7	
+TB. Restu Ibu	Jalan Gembili Raya 34, Surabaya	-7.30785	112.74088	7	
+Bendul Jaya Gg Makam	Surabaya	-7.30838	112.74422	7	
+real DG 南柏 (株）real plus1	南柏中央3-5, Surabaya	-7.30615	112.74043	7	
+Daihatsu astra balikpapan	Jalan Jenderal Sudirman 57, Balikpapan	-7.31944	112.74998	7	
+Al-Azhar Syifa Budi	Jl. Sidosermo PDK III No.209, Surabaya	-7.31183	112.75270	7	
+PT Indo Bismar	Surabaya	-7.31326	112.74731	7	
+Royal Variasi Mobil	Jalan Tenggilis Lama II II/33, Surabaya	-7.31743	112.75867	7	
+Berkat Sejahtera Mobil 2	Jl. Barata Jaya XIX No.69, Surabaya	-7.30319	112.75920	7	
+REGENCY KudA dUA	Surabaya	-7.30474	112.74516	7	
+Real X cafe,JemurSari	Surabaya	-7.31965	112.74879	7	c
+Lapangan Futsal Bendul Merisi	Bendul Merisi Utara VIII, Surabaya	-7.30303	112.74844	7	
+Balai Rw X Bendul Merisi Selatan,surabaya Jawa Timur	Jalan Bendul Merisi Selatan X, Surabaya	-7.31096	112.74709	7	
+Gajah Pesing Corporation	Jalan Bratang Gede V 1, Surabaya	-7.30229	112.74910	7	
+Masjid Jami' Al Awwabin	Jl. Tenggilis Kauman No.19, Surabaya	-7.31903	112.75806	7	m
+RM Padang Sederhana Papaya Margorejo	Jl. Margorejo Indah Blok A No. 146, Surabaya	-7.31856	112.74501	7	f
+Kanaya Thai Dessert	Jl. Raya Prapen No.35, Surabaya	-7.31392	112.75584	7	f
+PT. Indo Farma Global	Jalan Margorejo 16, Surabaya	-7.31855	112.74478	7	h
+Toko besi RESTU IBU	Jl. Jagir Wonokromo No.110.A, Surabaya	-7.30301	112.74835	7	
+Lembaga Psikologi Media Hati	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	7	h
+Colorsfm	Jalan Bendul Merisi Airdas 56, Surabaya	-7.31328	112.74631	7	
+Mobil88 Jemursari Jual Beli Mobil Bekas Astra Punya	Jalan Raya Jemursari 222, Surabaya	-7.31630	112.75352	7	
+Yayasan Bina Karya Tiara	Jalan Sidosermo Indah II 5, Surabaya	-7.30889	112.75887	7	
+Nindya Karya, PT	Jalan Tenggilis Tengah 4, Surabaya	-7.31945	112.75085	7	
+Kali Boma	Surabaya	-7.30388	112.75444	7	
+Bendul Merisi Gg 09 Buntar	Bendul Merisi Gg 09 Buntar, Surabaya	-7.30841	112.74920	7	
+Lapangan Futsal Bendul Merisi	Bendul Merisi Utara VIII, Surabaya	-7.30808	112.74703	7	
+KPP Madya Surabaya	Jalan Jagir Sidoresmo VI 104, Surabaya	-7.30504	112.75436	7	
+Gadai BPKB Motor & Mobil	Surabaya	-7.31922	112.74947	7	
+Indomaret	Jalan Bendul Merisi 4-6, Surabaya	-7.30682	112.74384	7	s
+PT. Primaflor Multi Teknik	Surabaya	-7.31696	112.75532	7	
+Puskesmas Magepanda	Jln Raya Magepanda, Dusun Rategulu, Desa Magepanda, Surabaya	-7.30191	112.75012	7	
+Ikan Bakar Cianjur - Jemursari	Jalan Jemursari, Surabaya	-7.31881	112.74996	7	f
+Prapen Indah Tenggilis Mejoyo Surabaya	Surabaya	-7.31507	112.75944	7	
+Dealer Mobil Honda Surabaya	Jl. Raya Jemursari No.232, Surabaya	-7.31573	112.75418	7	
+Galeri Indosat Plaza Marina	Surabaya	-7.31639	112.74844	7	f
+Jasa Importir China Surabaya	Jalan Barata Jaya XVIII 15, Surabaya	-7.30442	112.75909	7	
+Pasar Lukisan	Jalan Tenggilis Utara 7, Surabaya	-7.31806	112.75277	7	
+Masjid Darussalam	Jl. Jagir Sidoresmo VII No.19, RT.003/RW.01, Surabaya	-7.30406	112.75009	7	m
+Banyu Biru Kahurangi	Jalan Bendul Merisi Selatan VI 6, Surabaya	-7.31245	112.74789	7	
+TB. Restu Ibu	Jalan Jagir Sidoresmo VI 110a, Surabaya	-7.30301	112.74835	7	
+Warung Ikan Bakar Belawang	Jalan Jagir Wonokromo 244, Surabaya	-7.30463	112.75443	7	f
+Priorads Digital	Jalan Bendul Merisi 60, Surabaya	-7.30590	112.74792	7	
+Kantor Pajak Sby	Surabaya	-7.30399	112.74518	7	
+Margorejo Auto Speed	Jalan Sidosermo II 109, Surabaya	-7.31398	112.74959	7	
+Expect Print Surabaya	Surabaya	-7.31769	112.75867	7	
+Ray White Jemursari	Jl. Raya Jemursari No.317, Surabaya	-7.31114	112.75755	7	
+Kota Surabaya Jatim Indonesia	Surabaya	-7.30286	112.74464	7	
+Kantor Pajak Sby	Surabaya	-7.30030	112.74454	7	
+Kebab Turki Baba Rafi - SPBU Jagir	Jl. Jagir Wonokromo No.297-C, RW.01, Surabaya	-7.30606	112.75996	7	f
+Joglo Surabaya	Jl. Bendul Merisi Utara VIII No.5, Surabaya	-7.30806	112.74790	7	
+Alifood Prapen Surabaya	Jalan Kyai Abdullah 1, Surabaya	-7.31373	112.75459	7	f
+Bakso Cak Bogang	Jl. Bendul Merisi Indah No.5, Surabaya	-7.30849	112.74450	7	f
+GT Pro Shop	Jl. Tenggilis Utara No.26, Surabaya	-7.31810	112.75317	7	
+Penyetan Mbak Nur	Jl. Jagir Wonokromo No.39, Surabaya	-7.30319	112.74904	7	f
+The RideShop TVS	Jalan Barata Jaya XIX 93, Surabaya	-7.30457	112.75909	7	
+Tenggilis, Surabaya, Jatim	Surabaya	-7.31813	112.75269	7	
+Apartemen Puncak Marina	Jalan Margorejo Indah 19 26, Surabaya	-7.31547	112.74800	7	
+SDN Baratajaya	Jalan Barata Jaya 8 43, Surabaya	-7.30068	112.75772	7	
+Exelco Marina plaza	Surabaya	-7.31653	112.74896	7	
+Netherlands International Studies	Jalan Prapen Indah 12, Surabaya	-7.31657	112.75462	7	
+Az Zawawiyah Travel Umroh dan Haji Jatim	Jalan Jagir Sidoresmo 6 7, Surabaya	-7.30431	112.75050	7	
+Pt. Kelola Jas Artha Surabaya	Jl. Sidosermo II No.80, Surabaya	-7.31222	112.74938	7	
+CV Duta Perkasa	Jl. Margorejo Indah XVII, Bl. C No.510A, Surabaya	-7.31549	112.74778	7	
+@pondok pesantren AN-NAJIYAH. Sidosermo	Jalan Sidosermo 3 2, Surabaya	-7.30680	112.75245	7	
+Ayooklik.com	Surabaya	-7.31523	112.75060	7	
+Goal futsal mangga dua. Jagir Wonokromo	Ruko Mangga Dua, Surabaya	-7.30285	112.74478	7	
+Ulundanu Beratan, Bedugul,bali	Surabaya	-7.30248	112.75002	7	
+Personalhorror	Surabaya	-7.30984	112.75352	7	
+Bank Jatim	Kcp Pjtki, Surabaya	-7.30605	112.75918	7	a
+Dealer Honda Surabaya	Jalan Jemursari 213, Surabaya	-7.31540	112.75332	7	
+Cuci Mobil dan Motor G23	Jalan Sidosermo Airdas IV 14, Surabaya	-7.31366	112.75172	7	
+Rumah Sehat Orbit	Blok B No.922, Jl. Margorejo Indah Utara, Surabaya	-7.31325	112.74381	7	a
+Vosco Coffee Surabaya	Jalan Sidosermo Indah 5, Surabaya	-7.30891	112.75790	7	c
+Masjid Almagfiroh	Surabaya	-7.30222	112.74916	7	
+Depo Cleo Jemursari	Jl. Raya Prapen No.10A, Surabaya	-7.31280	112.75612	7	
+Play Scoots	Jl. Sidosermo PDK III No.Kav 200, Surabaya	-7.31160	112.75147	7	
+Blum Indonesia	Jalan Jemur Sari Raya 46, Surabaya	-7.31409	112.75603	7	
+Jalan Raya jagir	Jalan Jagir Wonokromo 300, Surabaya	-7.30512	112.75638	6	
+Tengkleng Boyo	Jalan Jemursari 91, Surabaya	-7.31483	112.75433	6	f
+RS Delta Surya -- Sidoarjo	Bakso Konco e Dimas, Jalan Sidosermo V 2, Surabaya	-7.31849	112.75541	6	h
+Masjid Al Istiqomah	t, Surabaya	-7.30716	112.74908	6	m
+FST UNAIR Kampus C Surabaya, Jawa Timur	Mulyorejo, Surabaya	-7.30199	112.75867	6	
+Masjid Bahrul Ulum	Jl. Jagir Sidomukti Lebar, Surabaya	-7.30455	112.74702	6	m
+Bratang Gede l Tangkis	Jalan Bratang Gede VI B G/15, Surabaya	-7.30226	112.74876	6	
+Warkop Smile	Blk. N - O Jl. Tenggilis Kauman II No.2, Surabaya	-7.31863	112.75842	6	c
+farhana hana	Jalan Bratang Gede VI G 6, Surabaya	-7.30242	112.75124	6	
+IKPI Cabang Surabaya	Ruko Mangga Dua, Jl. Jagir Wonokromo No.98 B2-10, Surabaya	-7.30247	112.74462	6	
+Warkop D'Mas	Jl. Sidosermo I No.14, Surabaya	-7.30686	112.74978	6	c
+Radjawali Motor	Jalan Barata Jaya XIX 71, Surabaya	-7.30283	112.75928	6	
+SAC Repair Shop	G-Maspion, Jalan Ahmad Yani 73, Surabaya	-7.31502	112.74117	6	
+Sablon Surabaya	Jalan Barata Jaya 19 62, Surabaya	-7.30331	112.75674	6	
+Coffee Nyengat	Jalan Jagir Sido Mukti IV 48, Surabaya	-7.30495	112.74783	6	c
+Tenggilis Kauman No.13	Jl. Tenggilis Kauman No.13, Surabaya	-7.31882	112.75847	6	
+SMK Puruhita Surabaya	Jl. Jagir Wonokromo No.112, Surabaya	-7.30342	112.74909	6	
+Doctor Erwin Manaf Orthopaedic Clinic	Jl. Bendul Merisi Indah No.5, Surabaya	-7.30715	112.74478	6	h
+Warung Penyetan & Pecel Ponorogo	Jl. Jagir Wonokromo No.298, Surabaya	-7.30519	112.75643	6	f
+Pemadam kebakaran surabaya	Bendul Merisi Utara, Surabaya	-7.30645	112.74687	6	
+Alfamidi	Sidosermo, Wonocolo Surabaya	-7.30839	112.75616	6	s
+Masjid Al Ikhlas	Polsek Wonocolo, Surabaya	-7.31595	112.75301	6	m
+Apotek Raharjo	Jalan Bendul Merisi 80, Surabaya	-7.30610	112.74304	6	h
+Harris Mobil Service Center	Jalan Jemursari 21, Surabaya	-7.31863	112.74924	6	
+Sd An-Najiyah Surabaya	Jl. Sidosermo IV No.7, Surabaya	-7.30659	112.75425	6	
+Aryani Galery	Jalan Raya Prapen 8, Surabaya	-7.31284	112.75611	6	s
+Auto Haus	Jalan Jemursari, Surabaya	-7.31248	112.75639	6	
+Rumah Dinas SBM Pertamina	Jemur Sari XVI No.7, Surabaya	-7.31900	112.74329	6	
+GBI Diaspora Sejahtera	no 10, Taman Prapen Indah Blok C no 6-7 atau, Surabaya	-7.31419	112.75914	6	m
+Motto Curah Surabaya - Jatim - Intim	Jalan Jagir Sido Mukti IV 2, Surabaya	-7.30343	112.74424	6	
+Florens Spa	Jalan Barata Jaya XIX/94, Surabaya	-7.30478	112.75897	6	
+Meera Laser Indonesia	Jalan Raya Tenaru 17, Gresik	-7.30880	112.75881	6	s
+Kopi Walik Surabaya	Jalan Barata Jaya XIX 95, Surabaya	-7.30467	112.75909	6	c
+Bimbel Rajin Sidosermo	Jl. Sidosermo II No.2 Blok D, Surabaya	-7.30824	112.74987	6	
+New Crystal Gym	Jalan Soponyono 21, Surabaya	-7.31265	112.75512	6	
+Yayasan Panti Asuhan Ar-Rochim	Jalan Bendul Merisi Besar, Surabaya	-7.31164	112.74372	6	
+RA Hidayatullah	Jl. Ubi 8, Surabaya	-7.30544	112.74204	6	
+STIBA Satya Widya	Jl. Bendul Merisi Utara VIII No.23, Surabaya	-7.30847	112.74837	6	
+Masjid Al-Istiqomah Prapen Panjangjiwo	Jl. Kyai Toha No.10, Surabaya	-7.31321	112.75369	6	m
+PT Kanigara Jaya Raya	Jalan Sidosermo Indah X 5, Surabaya	-7.30896	112.75767	6	
+Islamic Entrepreneur University	Jalan Tenggilis Raya 23, Surabaya	-7.31878	112.74899	6	
+Ravindo Mooring Winch	Jl. Tenggilis Utara V No.1, Surabaya	-7.31762	112.75474	6	
+Alfamart Bendul Merisi Sby	Jalan Bendul Merisi 113, Surabaya	-7.30586	112.74455	6	
+Sekolah Minggu BDC Surabaya	Jalan Raya Prapen 44, Surabaya	-7.31329	112.75581	6	
+Pptq Shohihuddin	Gg. XI No.37, Surabaya	-7.31079	112.75496	6	
+Sanggar Rias AN NISAA skill of beauty Surabaya	Jl. Ubi IV No.1, Surabaya	-7.30557	112.74001	6	
+Margorejo indah	Jl. Margorejo Indah No.802 707-708, Surabaya	-7.31729	112.74790	6	f
+Konveksi Surabaya - ekosemut-ART	Jalan Bratang Gede VI D / 44A, Surabaya	-7.30126	112.75304	6	
+Pertamina Patra Niaga Jatimbalinus	Jalan Jagir Sidoresmo 7 88B, Surabaya	-7.30442	112.75111	6	
+CV Javanese Indonesia	Jalan Jagir Sido Mukti V vi/40, Surabaya	-7.30935	112.74857	6	
+Sasana Boga Sonokembang Catering	Jl. Bendul Merisi Utara No.42, Surabaya	-7.30681	112.74873	6	
+PT. Intraco Penta	Jalan Raya Jemursari 171, Surabaya	-7.31917	112.74873	6	
+Spesial Ikan Asap	Surabaya	-7.30536	112.75700	6	f
+Jemursari X No. U11, Komplek Pertamina	Surabaya	-7.31871	112.74073	6	
+Seven	Plasa Marina Lantai 3 Blok. H. 522, Jl. Margorejo Indah No.9, Surabaya	-7.31647	112.74876	6	
+Sarvatra Coffee	Jalan Jagir Sidoresmo 6 7, Surabaya	-7.30551	112.75517	6	c
+PT Spektra Megah Semesta	Jl. Tenggilis Utara I No.37, Surabaya	-7.31636	112.75445	6	
+Jl. Sidosermo Airdas II Blok H No. 165	Jl. Sidosermo Airdas II No.67, Surabaya	-7.31394	112.75206	6	
+GSPDI Filadelfia Jagir	Jl. Jagir Sidomukti III No.44 B, RT.003/RW.03, Surabaya	-7.30483	112.74813	6	m
+Masjid Al Musthofa	Jl. Tenggilis Lama IV No.1, Surabaya	-7.31754	112.75883	6	m
+SFG Furniture	Jalan Tenggilis Lama 4 36, Surabaya	-7.31447	112.75664	6	
+Makam Islam Bratang Gede	Jl. Bratang Perintis Raya No.2A, Surabaya	-7.30015	112.75068	6	
+Indobara Bahana PT	Jalan Jagir Wonokromo 100 Pert Mangga Dua Bl AA-2/16-17, Surabaya	-7.30251	112.74610	6	
+Ra At-Tauhid	Jl. Sidosermo Dalam Gg. II, Surabaya	-7.30508	112.75088	6	
+Warung Kopi 136	Jl. Jagir Wonokromo No.136, Surabaya	-7.30341	112.74987	6	c
+Puskesmas Pembantu Bendul Merisi	Surabaya	-7.30561	112.74511	6	h
+Happy Puppy Plasa Marina Lantai 3	Mr Diy Plasa Marina, Jalan Margorejo 97, Surabaya	-7.31627	112.74866	6	
+OK Office	Jl. Margorejo Tangsi VI No.10, Surabaya	-7.31360	112.74113	6	
+Cyber One	Jalan Raya Margorejo Indah 97-99 Plaza Marina Los II Bl H/27, Surabaya	-7.31705	112.74886	6	
+Prapenkopi	Jalan Jemursari 6, Surabaya	-7.31319	112.75594	6	
+PC Master Computer	No.100 Blok A6, Ruko Mangga Dua, Jl. Jagir Wonokromo No.6, Surabaya	-7.30331	112.74473	6	
+Heri Daihatsu Surabaya	Jalan Jemursari 197, Surabaya	-7.31704	112.75153	6	
+Rajawali Timur Pancing	Jalan Prapen Indah 4, Surabaya	-7.31657	112.75462	6	
+PRIME Interactions	Jl. Taman Bendul Merisi Sel. No.22, Surabaya	-7.31175	112.74533	6	
+Bengkel Gatra Berkah Utama	Jalan Bendul Merisi Utara Tengah 46, Surabaya	-7.30609	112.74107	6	
+Toserba Yassir Surabaya	Jalan Sidosermo VI 15, Surabaya	-7.30800	112.75380	6	f
+Toserba Yassir Surabaya	Jalan Sidosermo VI 15, Surabaya	-7.31180	112.74953	6	f
+Tirta Ayu Spa	Jl. Tenggilis Utara No.24, Surabaya	-7.31812	112.75304	6	
+Baratajaya XVIII surabaya	Baratajaya XVIII, Surabaya	-7.30110	112.75908	6	
+Gallerygrafis.ID	Jalan Tegal Mulyorejo Baru 116a, Surabaya	-7.30023	112.75273	6	
+TK Dahlia	Jagir Sidoresmo 7 No.48, Surabaya	-7.30491	112.75237	6	
+Dokter Dewi Arofah. Spog	Jalan Sidosermo Indah, Surabaya	-7.30782	112.75880	6	h
+HMTC Surabaya	Mangga Dua Surabaya, Jl. Jagir Wonokromo	-7.30434	112.74488	6	
+Playgroup & TK Falasifa	Jalan Bendul Merisi 134, Surabaya	-7.30623	112.74745	6	
+Sekarwangi Restaurant	Hotel Santika Jemursari, Surabaya	-7.31345	112.75645	6	f
+Ikan Bakar Mataram	Jalan Raya Prapen 65, Surabaya	-7.31155	112.75776	6	f
+Bakso Prasmanan	Mangga Dua Square Wonokromo, Surabaya	-7.30305	112.74372	6	f
+Toyota Surabaya Jemursari	Jalan Raya Jemursari 218, Surabaya	-7.31636	112.75379	6	
+Kampus STIS SBI Surabaya	Jalan Tenggilis Raya 23, Surabaya	-7.31878	112.74899	6	
+Kama Kids Daycare	Jl. Raya Jemursari No.327, Surabaya	-7.31037	112.75787	6	
+Karya Nusantara	Jalan Margorejo Indah 136, Surabaya	-7.31855	112.74448	6	
+kantor om nur	Jl. Raya Jemursari No.203, Surabaya	-7.31659	112.75185	6	
+gwm. mentari	jl Jemursari 213 surabaya	-7.31906	112.74139	6	
+KAF Aesthetic Clinic	Jalan Margorejo Indah XII C/303, Surabaya	-7.31498	112.74586	6	
+Azhar Computer	Plasa Marina, Jl. Margorejo Indah, Surabaya	-7.31631	112.74850	6	
+PT Brilian Konsultan Raya Indonesia	Jalan Jemursari 203, Surabaya	-7.31686	112.75166	6	
+Kopi Janji Jiwa	Jl. Barata Jaya 19 No 52B Surabaya	-7.30226	112.75919	6	c
+Kantor Dispendik Provinsi Jawa Timur	Jalan Jagir Sidoresmo V, Surabaya	-7.30593	112.75684	6	
+Roti Bakar Royal	Jalan Tenggilis Kauman IV 15, Surabaya	-7.31775	112.75880	6	
+Auditorium Akademi Gizi Surabaya	Akademi Gizi Surabaya, Jalan Bendul Merisi 126	-7.30753	112.74204	6	
+Gereja Bala Keselamatan Korps 3 Surabaya	Jl. Bendul Merisi Utara IV, Surabaya	-7.30684	112.74670	6	m
+Fakultas Ilmu Pendidikan	Universitas Negeri Surabaya	-7.30170	112.74612	6	
+SMP Suryo Nugroho	Jl. Bendul Merisi No.156, Surabaya	-7.30683	112.74854	6	
+Shin-Osaka Station	Surabaya	-7.30702	112.74829	6	
+Cahaya Utama PT	Mangga Dua, Jalan Jagir Wonokromo 100, Surabaya	-7.30320	112.74875	6	
+VapeOn HQ Jemursari	Surabaya	-7.31967	112.74772	6	
+AIP Prisma	Jalan Margorejo Indah XIV 601, Surabaya	-7.31744	112.74385	6	
+Clorismen	Bratang Lapangan No.64, Surabaya	-7.30125	112.74844	6	
+WA: 0811.3227.1377 Distributor Jawa Timur Obat Propolis Pro A Premium	Jalan Sidosermo V 8, Surabaya	-7.30795	112.75365	6	
+Eksklusif Rumah Cibubur 081230001704	Jalan Bendul Merisi 60, Surabaya	-7.30989	112.74890	6	
+Eksklusif Rumah Cibubur 081230001704	Jalan Bendul Merisi 60, Surabaya	-7.30590	112.74792	6	
+Pasar Jagir sidomukti	Jl. Jagir Sidomukti Lebar, Surabaya	-7.30539	112.74576	6	s
+Smas Anajiyah	Jalan Sidosermo V iv/7, Surabaya	-7.30659	112.75425	6	
+Smas Anajiyah	Jalan Sidosermo V iv/7, Surabaya	-7.30736	112.75072	6	
+Charis Suzuki Diponegoro	Jalan Sidosermo II 70, Surabaya	-7.31151	112.74969	6	
+Azita Tour & Travel	Jalan Barata Jaya III 79, Surabaya	-7.30243	112.75639	6	
+MIE JOGJA Morolego	Surabaya	-7.30933	112.75676	6	f
+Melodia Jemursari	Jalan Jemursari, Surabaya	-7.31694	112.75484	6	
+java_expedisi	Surabaya	-7.31058	112.75053	6	
+Sidosermo PDK III	Sidosermo, Surabaya	-7.31171	112.75237	6	
+HokBen Plasa Marina	Jl. Margorejo Indah No.97-99, Surabaya	-7.31615	112.74905	6	f
+Pusat Lampu Solar Cell Murah	Jalan Sidosermo II 70, Surabaya	-7.31120	112.74986	6	
+Klinik An-Nur 24 Jam	Jalan Sidosermo P Dan K II, Kavling 370, Surabaya	-7.31206	112.75107	6	h
+Masjid Mustofa	Jalan Tenggilis Kauman 17, Surabaya	-7.31941	112.75812	6	m
+Studio Konspirasi.Cok	Jl. Bratang Gede VI E No.2, Surabaya	-7.30153	112.75121	6	
+Swimming Pool d'Season	Tenggilis Utara, Surabaya	-7.31879	112.75426	6	
+IRD RSU Dr.Soetomo Sby	Surabaya	-7.31615	112.75867	6	h
+Monochrome Coffie	Jalan Tenggilis Utara II 80, Surabaya	-7.31712	112.75394	6	c
+Dinkeskot Surabaya	Jalan Jemursari 197, Surabaya	-7.31464	112.75452	6	
+Perumahan Pertamina Jemursari No. M5	M5, Komplek Perumahan, JemurSari XII, Surabaya	-7.31920	112.74082	6	
+Homeschooling Bintang Surabaya	Jalan Sidosermo Airdas II 7, Surabaya	-7.31476	112.75230	6	
+SN reklame #6 303	Jalan Bendul Merisi 120, Surabaya	-7.30603	112.74509	6	
+Playgroup & TK Falasifa	Jalan Bendul Merisi 134, Surabaya	-7.30627	112.74259	6	
+Sekolah inklusi Benih Insani	Jl. Perintis V Jl. Bratang Gede I No.45, Surabaya	-7.30224	112.75053	6	
+Sidosermo PDK	Jl. Sidosermo Pd. I No.306, Surabaya	-7.31329	112.75206	6	
+Dutikon Sejahtera	Jalan Margorejo Indah 94, Surabaya	-7.31837	112.74397	6	
+Indomaret Bendul Merisi	Jl. Jagir Wonokromo, Surabaya	-7.30598	112.74798	6	s
+Dealer Chery Surabaya - Asco Jemursari	Jalan Raya Jemursari 186, Surabaya	-7.31896	112.75027	6	
+Sport Station, Tunjungan Plaza	Surabaya	-7.31889	112.75305	6	
+Bengkel Nggilis Jaya	Jl. Tenggilis Kauman No.7, Surabaya	-7.31996	112.75801	6	
+Global Gadget	Jalan Raya Margorejo Indah 97, Surabaya	-7.31623	112.74896	6	
+Pangsit Mie Ayam Jakarta Bu Sri, Parkir Motor Plasa Marina	Food Court Parkir Plaza Marina, Jl. Sidosermo II, Surabaya	-7.31458	112.74882	6	f
+Lapangan Segitiga	Jalan Tenggilis Utara 7, Surabaya	-7.31921	112.75695	6	
+Derma Esthetic Center	Jalan Margorejo Indah I 115G/9, Surabaya	-7.31651	112.74387	6	
+Sidosermo II	Jl. Sidosermo II No.88, RW.1, Surabaya	-7.31341	112.74945	6	f
+Pangsit Mie Makassar	Jalan Barata Jaya XVII 121, Surabaya	-7.30414	112.75645	6	f
+Dealer Honda Mobil Jms	Jl. Raya Jemursari No.213, Surabaya	-7.31522	112.75310	6	
+Basecamp coffee	margorejo depan giant, Surabaya	-7.31773	112.74027	6	c
+Dinkeskot Surabaya	Jalan Jemursari 197, Surabaya	-7.31772	112.75232	6	
+kopijanjijiwa.sbybendulmerisi	Jalan Bendul Merisi Airdas 42, Surabaya	-7.31329	112.74631	6	c
+Sewa alat Outdoor Sewa tenda camping Doyan Adventure	Jalan Sidosermo II 45, Surabaya	-7.31118	112.75015	6	
+Taman Perumahan Prapen Indah	Surabaya	-7.31364	112.75916	6	
+Angkringan Lambosta	Jl. Jemursari XVIII No.41, Surabaya	-7.31996	112.74612	6	c
+bumi.info surabaya	The Royal Crown Palace, No. RD-10, Sidoarjo	-7.31245	112.75925	6	
+Brownies Ketan Hitam Item Manis Suroboyo	Jl. Bratang Satu IH No.28, RT.011/RW.06, Surabaya	-7.30038	112.74809	6	f
+warkop toger	Surabaya	-7.30287	112.74055	6	c
+Pidi Digital	Jalan Prapen 15, Surabaya	-7.31299	112.75600	6	
+Optik Seis	Jalan Raya Margorejo Indah 97-99 Plaza Marina Lt 1 Bl D/1-3, Surabaya	-7.31706	112.74886	6	
+Dealer Honda Promo	Jl. Raya Prapen Jl. Sidosermo Indah No.214, Surabaya	-7.31480	112.75437	6	
+Apotek Kimia Farma Estheva Jemursari	Jl. Raya Jemursari No.203, Surabaya	-7.31667	112.75232	6	h
+Masjid Al-Kautsar	Jl. Bratang Gede 3H, Surabaya	-7.30118	112.75485	5	m
+Ink Star Com Plasa Marina	Mr Diy Plasa Marina, Jalan Margorejo 97, Surabaya	-7.31633	112.74891	5	
+Kpid Prov Jawa Timur	Jl. Margorejo Indah Utara, Surabaya	-7.31380	112.74538	5	
+UPTD BPS Surabaya I	Jalan Jemursari ii/33, Surabaya	-7.31541	112.75278	5	
+OSIS Madrasah Aliyah Negeri Surabaya '10	Jalan Bendul Merisi Airdas ix/20, Surabaya	-7.31242	112.74672	5	
+Panti Asuhan Yatim Puteri Aisyiyah	Jl. Barata Jaya XIX No.72, Surabaya	-7.30342	112.75900	5	
+Carrefour Express	Jalan Panjang Jiwo 52, Surabaya	-7.30946	112.75950	5	f
+K-Link Surabaya WA 082260759590	Jalan Raya Jemursari 37, Surabaya	-7.31671	112.75327	5	
+Kelompok Bermain Dewi Sartika	Jl. Jagir Sidomukti IV No.26, Surabaya	-7.30462	112.74673	5	
+Aga Primajaya Cetak	Jalan Jagir Sidoresmo 6 7, Surabaya	-7.30544	112.75398	5	
+Rava Transindo	Jl. Raya Saronojiwo No.29, Surabaya	-7.31232	112.75939	5	
+Pitlane Big Bike	Jalan Barata Jaya XIX 90, Surabaya	-7.30458	112.75883	5	
+Margorejo Indah Realestat	Jalan Margorejo Indah XVII 2-4 Kondominium Puncak Marina Bl , Surabaya	-7.31691	112.74856	5	
+Fakultas Ilmu Budaya Universitas Airlangga	Surabaya	-7.30101	112.74898	5	
+Inzaghi Gigantara Solusindo	Jalan Sidosermo II, Surabaya	-7.30815	112.75002	5	
+Lenmarc Mall + Adhiwangsa Apartment Towers	Bukit Darmo Boulevard, Surabaya	-7.31504	112.74869	5	s
+Toyota Surabaya Sabrina	Jalan Raya Jemursari 216, Surabaya	-7.31662	112.75327	5	
+Badan Perpustakaan Dan Kearsipan Provinsi Jawa Timur	Surabaya	-7.30310	112.74864	5	
+Soto Ayam Lamongan Tenggilis Kauman	Jl. Tenggilis Kauman No.27, Surabaya	-7.31817	112.75857	5	f
+BCA KCP Mangga Dua	Jl. Jagir Wonokromo 100, Pertokoan Mangga Dua Blok B-6.1, Surabaya	-7.30307	112.74387	5	a
+Marina Padel Surabaya	Jalan Margorejo Indah Utara 122, Surabaya	-7.31311	112.74319	5	
+ETOS Management Transportation Airlines	Jalan Soponyono 23, Surabaya	-7.31220	112.75610	5	
+Teknologi Pangan UPN "Veteran" Jawa Timur	Jl. Raya Rungkut Madya Surabaya 60294, Indonesia (031) 879 3	-7.31761	112.75096	5	
+Syafiie Nasional Utama	Jl. Bendul Merisi Utara No.34-36, Surabaya	-7.30664	112.74778	5	
+RA Baiturrahman	Jalan Jagir Sidosermo I 3, Surabaya	-7.30458	112.75233	5	
+Belle Ballet School	Jalan Margorejo Indah, Surabaya	-7.31582	112.74509	5	
+Family dental care	Jalan Margorejo, Surabaya	-7.31862	112.74478	5	h
+Tunas Rentcar	Jalan Sidosermo II 70, Surabaya	-7.31156	112.74956	5	
+Sanggar Carano - Rias Pengantin Minang di Surabaya	Jl Prapen Indah, Surabaya	-7.31277	112.75765	5	
+Shelter Ngagel	Ngagel, Surabaya	-7.30262	112.74770	5	
+UPT Pelayanan Penempatan & Perlindungan TKI Surabaya	Jalan Jagir Sido Mukti II 358, Surabaya	-7.30353	112.74690	5	
+Alfamart - Barata Jaya XIX	Jl. Barata Jaya XIX No.90, Surabaya	-7.30440	112.75881	5	s
+Cahaya Group	Jalan Sidosermo Pdk III a 156, Surabaya	-7.31067	112.75165	5	
+Yayasan Aurica	Jalan Margorejo Indah III 409, Surabaya	-7.31420	112.74382	5	
+Daun Pandan Bakery	Jalan Raya Margorejo Indah 60, Surabaya	-7.31714	112.74792	5	c
+Graha Kebon Agung	Jalan Raya Margorejo Indah A/131-132, Surabaya	-7.31837	112.74330	5	
+Indogroup GPS	ruko mangga dua blok A8 no 8, Jalan Jagir wonokromo 100, Surabaya	-7.30276	112.74741	5	
+Solaria Plaza Marina	Surabaya	-7.31412	112.74017	5	f
+Daihatsu Surabaya	Jalan Raya Jemursari 186, Surabaya	-7.31900	112.75024	5	
+Omegasoft	Kompleks, Ruko Mangga Dua, 60243 Jl. Jagir Wonokromo No.98 B, Surabaya	-7.30347	112.74438	5	
+Kampus UHT RSAL	Jalan Gadung, Surabaya	-7.30843	112.74051	5	
+KoolKost	Margorejo Tangsi IV No.12, Surabaya	-7.31466	112.74031	5	
+Bengkel TATA	Jalan Kendang Sari Blok C 17, Surabaya	-7.31803	112.74950	5	
+WULAN Auto2000 WARU JATIM	Jalan Raya Waru 13, Sidoarjo	-7.31934	112.74927	5	
+Blues Guitar Shop	Jalan Sidosermo I 5, Surabaya	-7.30882	112.75204	5	
+Apotek Apollo	Jl. Sidosermo II Airdas Blok F No.104 A, Surabaya	-7.31461	112.74944	5	h
+Baliwong Indonesia. PT	Jalan Sidosermo V vi/23, Surabaya	-7.30449	112.75282	5	
+Baliwong Indonesia. PT	Jalan Sidosermo V vi/23, Surabaya	-7.30896	112.75285	5	
+King Autocar Expert	Jalan Jagir Sido Mukti V 9, Surabaya	-7.30280	112.74741	5	
+Steak Moen Moen	Royal Plaza, Jln. Akhmad Yani 16-18, Surabaya	-7.30692	112.75375	5	f
+PT. Syafi'ie Nasional Utama	Jalan Bendul Merisi Utara V 34, Surabaya	-7.30674	112.74804	5	
+Bela Diri Remaja Masjid	Jalan Bendul Merisi 48, Surabaya	-7.30608	112.74117	5	
+Pop city karaoke	Surabaya	-7.31838	112.75006	5	
+Promo Valentine	Jalan Margorejo Indah IX 31, Surabaya	-7.31509	112.74648	5	
+Murti Indah Sentosa PT	Jalan Jemursari 178, Surabaya	-7.31906	112.74967	5	
+Murti Indah Sentosa PT	Jalan Prapen 178, Surabaya	-7.31384	112.75165	5	
+Samsung Service Center Plaza Marina	Plaza Marina, Jl. Margorejo Indah Utara No.99, Surabaya	-7.31648	112.74866	5	
+Pondok Pesantren Islam At-Tauhid Ndresmo Ndalem Surabaya	Ndresmo Ndalem 37, Surabaya	-7.30282	112.74782	5	
+LSP SMK Negeri 6 Surabaya	Jl. Margorejo No.76, Surabaya	-7.31679	112.74162	5	
+Bakso Solo 57	Jalan Prapen 8, Surabaya	-7.31767	112.75183	5	f
+Pernah Dekat Kopitiam	Jalan Karang Menur IV 5, Surabaya	-7.30193	112.75678	5	c
+Ronald Home's Gurami Fish	Jl. Sidosermo Airdas III No.67 Blk DNo, Surabaya	-7.31482	112.75154	5	f
+Motasa Indonesia PT	Jalan Jagir Wonokromo 100 Pert Mangga Dua Bl B-7/10-11,Jagir, Surabaya	-7.30311	112.74866	5	f
+mi_alkarimsby	Jalan Bendul Merisi Selatan IV 75, Surabaya	-7.31181	112.74364	5	
+Atm Bri Rmi	Bratang Raya, Surabaya	-7.30257	112.75983	5	a
+Soto Kuali Yu Sugi	Jalan Barata Jaya XVII 11, Surabaya	-7.30447	112.75693	5	f
+BOYS TOYS hobies,aksesoris n' sparepart mobil	Jalan Raya Wonokromo 84, Surabaya	-7.30152	112.74243	5	
+Lucky Law Firm	Jl. Sidosermo Indah XI No.30, Surabaya	-7.30762	112.75825	5	
+Panti Asuhan Kristen	Jalan Margorejo Indah IX/B-514, Surabaya	-7.31509	112.74377	5	
+Yayasan Tarakanita	Jalan Bendul Merisi 11, Surabaya	-7.31167	112.74855	5	
+Danau Unesa Lidah	Lidah wetan, Surabaya	-7.30254	112.74647	5	
+Dealer Toyota Surabaya dan Jawa Timur	Jalan Raya Jemursari 216, Surabaya	-7.31473	112.75448	5	
+im.partner	Jalan Sidosermo II 17, Surabaya	-7.30884	112.74971	5	
+ITC Auto Multi Finance PT	Jalan Bratang Binangun 6 45, Surabaya	-7.30090	112.75320	5	
+Sdn Margorejo Iv / 406	Jalan Bendul Merisi 82, Surabaya	-7.31050	112.74373	5	
+Eyang Sablon Surabaya	Jl. Bendul Merisi Permai No.S/20, Surabaya	-7.31047	112.74654	5	
+Sinar Surya	Jalan Sidosermo IV Gang 3 2, Surabaya	-7.30704	112.75508	5	
+Sekolah Masak	Jalan Jemursari 244, Surabaya	-7.31462	112.75539	5	
+Vermount Headquarter	Jl. Tenggilis Utara II No.70, Surabaya	-7.31688	112.75436	5	
+Masjid Qomaruddin	Surabaya	-7.31863	112.75054	5	m
+Bendul merisi jaya	Bendul Merisi Jaya Selatan Jl. Bendul Merisi Gg. III No.10, , Surabaya	-7.30642	112.74355	5	c
+Jual Winch Mooring Jangkar Tongkang	Jalan Tenggilis Utara V 1, Surabaya	-7.31754	112.75475	5	
+Sdn Margorejo Iv / 406	Jalan Bendul Merisi 82, Surabaya	-7.30608	112.74310	5	
+Auto Service	Surabaya	-7.31449	112.75468	5	s
+Jual Bumbu Sambal Rujak Buah Manis Pedas Cak Mimin Surabaya Harga Prod	Jalan Bratang Gede VI D 33, Surabaya	-7.30117	112.75275	5	f
+Olive Salon & Rias	Jalan Bendul Merisi Utara, Surabaya	-7.30670	112.74973	5	
+Kopi Inspirasi	Jalan Prapen 24, Surabaya	-7.31345	112.75420	5	
+Aluminium composite panel	Jalan Prapen Indah V 9, Surabaya	-7.31224	112.75869	5	
+Gramedia, Tunjungan Plaza Lt.4	Jalan Embong Malang, Surabaya	-7.30101	112.74896	5	
+Konsultasi Gizi Online - Laboratorium Gizi	Jl. Bendul Merisi No. 126, Surabaya	-7.30615	112.74625	5	
+Success Mobil	Jalan Barata Jaya XIX 50, Surabaya	-7.30215	112.75912	5	
+Stadion Goll Futsal	Jalan Raya Jagir Wonokromo, Surabaya	-7.30262	112.74499	5	
+Cv sarana surya asih	Jalan Mojo Kidul Blok G 1, Surabaya	-7.30944	112.74722	5	
+SMA MAHARDHIKA - Surabaya	Jl. Barata jaya XII/1, Surabaya	-7.30175	112.75616	5	
+Baso aci Bapper Surabaya	Jalan Bendul Merisi Utara 9, Surabaya	-7.30688	112.74950	5	
+Samudra Suroboyo Snack	Surabaya	-7.31709	112.75001	5	f
+Hyundai Surabaya Adam	Jl. Ahmad Yani No. 101, Dusun Sruni, Sruni, Kec. Gedangan, K	-7.31819	112.74979	5	
+Pintu Air Jagir	Jl. Jagir Wonokromo No.74, Surabaya	-7.30077	112.74124	5	
+PT. Global Sarana Sukses	Jalan Raya Margorejo Indah 131, Surabaya	-7.31826	112.74339	5	
+SMA AN-NAJIYAH (alumni)	sidosermo, Surabaya	-7.31106	112.75655	5	
+Dealer Mobil Daihatsu	Jl. Raya Jemursari No. 186, Kendang Sari, Kec. Tenggilis Mej, Surabaya	-7.31819	112.74979	5	
+Masjid Jami Baitul Muttaqiin	Jl. Bratang Gede VI G No.64A, Surabaya	-7.30310	112.75384	5	m
+Kantor Hukum Cipta Law Firm	Surabaya	-7.31292	112.75208	5	
+Pondok Pesantren Hayzuhur	Jl. Jagir Sidoresmo II No.45, Surabaya	-7.30534	112.75150	5	
+Ruko Teratai Indah Permai	Jl. Bendul Merisi Utara No.11, Surabaya	-7.30669	112.74493	5	s
+Pondok Pesantren Tafsir Hadis SHOHIHUDDIN 2	Jl. Masjid Gg. III No.1D, Surabaya	-7.31170	112.75365	5	
+Warung Mami	Maspion Square Margorejo, Surabaya	-7.31736	112.75023	5	f
+Bratang Gede VI	Jl. Bratang Gede VI I No.157-37, Surabaya	-7.30291	112.75161	5	
+Kunir Asam Manis Bu Rochani	Jalan Barata Jaya II 11, Surabaya	-7.30190	112.75610	5	f
+PANEL Lantai Falcon	Jalan Bratang Gede 6B, Surabaya	-7.30095	112.75343	5	
+Indomarine PT	Jalan Sarono Jiwo 9, Surabaya	-7.31237	112.75834	5	
+PT Swarna Javadwipa Utama	Jl. Sidosermo PDK III A No.156, Surabaya	-7.31065	112.75166	5	
+Omega Accounting	Ruko Mangga Dua, Jalan Jagir Wonokromo 100, Surabaya	-7.30276	112.74524	5	
+Anggrek Residence Prapen-Surabaya	jl saronojiwo, Surabaya	-7.31234	112.75858	5	
+Bratang Indah Toko	Jalan Bratang Gede VI 3, Surabaya	-7.30080	112.75117	5	
+HomeyFood	Jalan Masjid 29, Surabaya	-7.31283	112.75374	5	f
+JJ Promotion In House Production Communication and Strategy	Jalan Raya Jemur Sari 203, Surabaya	-7.31713	112.75224	5	
+Koolkost near RSAL Surabaya	Jalan Margorejo Tangsi IV 12, Surabaya	-7.31472	112.74028	5	
+Susu Kambing Etawa LABN GOAT	Gang 8A 18A, Surabaya	-7.30934	112.75361	5	
+D'Oeleg Indonesia	Jalan Raya Jemursari 167, Surabaya	-7.31930	112.74839	5	f
+Bakso Pak Jan	Jl. Sidosermo I No.14, Surabaya	-7.30682	112.74979	5	f
+Bidan yayuk ismail	Jl. Jagir SidoResmo VIII No.45, Surabaya	-7.30527	112.75259	5	h
+Komunitas kopi surabaya	Jalan Jagir Wonokromo 288, Surabaya	-7.30557	112.75779	5	c
+PT Saga Jaya Instrumen	Jalan Jagir Sidoresmo VI 69, Surabaya	-7.30462	112.75333	5	
+CV Karya Nasional	Jalan Margorejo Indah III 715, Surabaya	-7.31536	112.74543	5	
+Jaya Mandiri Fire	Jalan Sidosermo III 25, Surabaya	-7.30591	112.74979	5	
+18 wacker	RUKO ROYAL CROWN RD 08, SIDOARJO, Surabaya	-7.30235	112.74528	5	
+Henry Phang Kutus Kutus	Jalan Tenggilis Utara III 4, Surabaya	-7.31603	112.75594	5	
+Bank BRI Krukah	Jalan Bratang Gede, Surabaya	-7.30150	112.74741	5	a
+Hartomo Mechanical Training Centre	Jalan Jagir Sidosermo VII 89, Surabaya	-7.30209	112.74348	5	
+Surya Pancamitra. PT	Jl. Margorejo Indah XIV No.607, 60238 Blok C, Surabaya	-7.31554	112.74584	5	
+Margorejo Indah Blok C 402	Jl. Margorejo Indah Utara Blok C No.402, Surabaya	-7.31458	112.74499	5	
+HM Sampoerna Head Office, Rungkut Industri	Surabaya	-7.30169	112.74104	5	
+Warkop Giras	Jalan, Jl. Sidosermo II kav 333, Surabaya	-7.30845	112.75021	5	c
+My Dentist Clinic	Jalan Raya Prapen 25, Surabaya	-7.31270	112.75700	5	h
+Alanza Student Company	Jalan Jemursari 59, Surabaya	-7.31485	112.75430	5	
+Pesantren Mahasiswa an Nur	Surabaya	-7.31966	112.74165	5	
+Gor Surya Prima	Jl. Masjid No.15, Surabaya	-7.31273	112.75390	5	
+Gudang Shohibur	Jl. Barata Jaya XVII No.5, Surabaya	-7.30434	112.75655	5	
+Karangmenjangan III	Jalan Karangmenjangan, Surabaya	-7.31989	112.75800	5	h
+Boma Bisma Indra PT Persero	Surabaya	-7.30663	112.75072	5	
+Tanggal Tua	Jalan Raya Prapen, Surabaya	-7.31270	112.75700	5	f
+Asuransi Takaful Keluarga Indonesia	Jalan Jemursari 103, Surabaya	-7.31486	112.75433	5	
+Bintang Jaya Express	Jalan Brigjen Katamso 22, Sidoarjo	-7.30576	112.74247	5	f
+UD. Lancar Jaya	Jl. Jagir Wonokromo No.352, Surabaya	-7.30575	112.75870	5	
+Central Production	Jalan Tenggilis Utara II 17, Surabaya	-7.31599	112.75562	5	
+Bubur Ayam Bandung Pajajaran	Jalan Bendul Merisi Surabaya	-7.30622	112.74388	5	f
+TKK Santa Maria, Raya Darmo	Raya darmo, Surabaya	-7.31061	112.75270	5	
+UD. Bangnur	Jalan Bendul Merisi Utara 8 24, Surabaya	-7.30785	112.74590	5	f
+Bakso Indrajaya Cak Asep	Jl. Bendul Merisi No.150 D, Surabaya	-7.30621	112.74863	5	f
+DAS Surabaya Service	Jalan Raya Jemursari 351, Surabaya	-7.30919	112.75887	5	
+payment point Bank Jatim kec. Tenggilis	Prapen Indah I, Surabaya	-7.31395	112.75731	5	
+smadhika_81	jl BarataJaya XII/I Surabaya	-7.30244	112.75787	5	
+BPR Syariah Karya Mugi Sentosa	Jalan Margorejo Indah 70D, Surabaya	-7.31836	112.74239	5	
+Garuda Souvenir	Jl. Sidosermo VI No.67, Surabaya	-7.31154	112.75258	5	
+Nexx Print	Jalan Sarono Jiwo 27, Surabaya	-7.31236	112.75932	5	
+KB/TK Putra Indonesia	Surabaya	-7.30260	112.75684	5	
+Pakan Burung Surya Tata Fiva	Jl. Kyai Abdullah No.19, Surabaya	-7.31360	112.75417	5	
+Restoran Assalam	Jalan Margorejo, Surabaya	-7.31770	112.75069	5	f
+TK Islam Plus Hidayatulloh	Jl. Ubi 8 No.2, Surabaya	-7.30498	112.74200	5	
+Kenn store official	Jalan Tenggilis Utara 1 10, Surabaya	-7.31918	112.75838	5	
+Jl. Bendul Merisi Utara VII	Jl. Bendul Merisi Utara VII, Surabaya	-7.30752	112.74786	5	
+Kraton Resto	Plasa Marina, Jl. Margorejo Indah No.97-99 FC Lantai Dasar, Surabaya	-7.31632	112.74867	5	f
+Masjid Pesona Indah Baitul Islah	java V No.15, Surabaya	-7.30977	112.74198	5	m
+Fano FORD Surabaya	Jalan Jemursari 337, Surabaya	-7.30971	112.75838	5	
+Panti Asuhan MAHBUBIYAH	Jalan Bentul I 6, Surabaya	-7.30469	112.74087	5	
+Mie Ayam Pangsit La Tansa	Jalan Bendul Merisi Utara 23, Surabaya	-7.30721	112.74934	5	f
+Manna Tours and Travel	Jl. Margorejo Indah II, Surabaya	-7.31750	112.74075	5	
+Persewaan Alat-Alat Pesta kurnia	Jalan Bendul Merisi Besar Timur 36, Surabaya	-7.30929	112.74432	5	
+MI Baiturrahman Jagir	Jagir Sidoresmo III NO 2-4, Surabaya	-7.30698	112.75368	5	
+PT Graha Mitra Abadi	Surabaya	-7.30274	112.74419	5	
+Apartemen Surabaya	Klaska Residence, Jalan Jagir Wonokromo 100, Surabaya	-7.30279	112.74487	5	
+Star Ac Mobil	Surabaya	-7.31066	112.74817	5	
+EDSA Uinsa SBY	Uinsa Mart, Jalan Ahmad Yani 117, Surabaya	-7.30750	112.75690	5	
+Ira Dharmawati	Jl. Tenggilis Utara II No.64, Surabaya	-7.31669	112.75455	5	h
+Vespasatyamotoplexsurabaya	Jalan Jemursari 270, Surabaya	-7.31225	112.75719	5	
+TAC Surabaya	Jalan Embong Trengguli No.26, Surabaya	-7.30485	112.75990	5	
+Global Kartu Indonesia	Jalan Jagir Wonokromo 100, Jagir, Surabaya	-7.30216	112.74457	5	
+Depot Pecel & Nasi Campur Barata Jaya	Surabaya	-7.30114	112.75958	5	f
+Ladang Lima	Jalan Tenggilis Tengah 29, Surabaya	-7.31974	112.75166	5	f
+UPT Pelayanan Penempatan & Perlindungan TKI Surabaya	Jalan Jagir Wonokromo 358, Surabaya	-7.30649	112.75925	5	
+Jasa Pembuatan Pagar Kanopi	Jalan Sidosermo IV 1, Surabaya	-7.30677	112.75417	5	
+Mushola Al Istiqomah	Jl. Tenggilis Lama II No.73, Surabaya	-7.31836	112.75744	5	m
+Patisserie School Surabaya & Semarang	Jl. Raya Jemursari 244, Surabaya	-7.31909	112.74969	5	
+Inimedia Kreatif	Jalan Margorejo Tangsi vi/10, Surabaya	-7.31417	112.74033	5	
+Ayu Cell	Surabaya	-7.31375	112.74902	5	
+Dua prima catering	Jalan Bendul Merisi 105B, Surabaya	-7.30607	112.74126	5	
+PO Damri	Blk. N - O Jagir Sidoresmo 7 No.167, Surabaya	-7.30606	112.75642	5	
+Donat MB	no 68, Surabaya	-7.30594	112.74257	5	f
+Barata Jaya	Barata Jaya XIV, Surabaya	-7.30316	112.75717	5	
+Distributor Deary Castle Surabaya	Jalan Jagir Sidoresmo 6 28, Surabaya	-7.30403	112.74628	5	
+Perumahan	Jl. Barata Jaya IV No.34, Surabaya	-7.30075	112.75696	5	
+Sapta Mulya Bakery	Jl. Tenggilis Utara I, Surabaya	-7.31567	112.75524	5	f
+PDAM IPAM ngagel 2	Jalan ngagel tirto, Surabaya	-7.30012	112.74139	5	
+Kaos Apik	Jl. Barata Jaya III No.84, Surabaya	-7.30367	112.75603	5	
+Sewa Mobil Surabaya YES Rentcar	Jalan Sarono Jiwo I 39, Surabaya	-7.31245	112.75925	5	
+Hisana Surabaya Bendul Merisi	Jl. Bendul Merisi Surabaya	-7.30588	112.74207	5	f
+Rezayo Technology	Jalan Raya Margorejo Indah 18, Surabaya	-7.31646	112.75069	5	
+Tiramisuka	Jalan Barata Jaya XI 9, Surabaya	-7.30111	112.75858	5	f
+Auliya Music Studio	Jalan Bendul Merisi Airdas 38, Surabaya	-7.31285	112.74429	5	
+Pondok Pesantren Al Haqiqi Al Falahi	Jl. Sidosermo Dalam Gg. II No.40, Surabaya	-7.30655	112.75067	5	
+Bakso Lancar Jaya	Jl. Bratang Gede VI E No.1, Surabaya	-7.30142	112.75140	5	f
+Kkgpai Tenggilis Mejoyo 2	Jalan Sarono Jiwo I 1, Surabaya	-7.31213	112.75809	5	
+Warung Resep omahan	Samping bengkel mobil 88, Jl. Barata Jaya XIX No.32, Surabaya	-7.30118	112.75924	5	f
+ISU Surabaya	Jalan Margorejo Masjid 23D, Surabaya	-7.31638	112.74049	5	
+Pinggir Kali jagir	Pingir kali jagir, Surabaya	-7.30437	112.75208	5	
+PT Citra Mandiri Cipta	Jl. Bratang Gede III G No.2, Surabaya	-7.30058	112.75370	5	
+Masjid Baitul Ilmi SMKN 6 Surabaya	Jl. Margorejo No.76, Surabaya	-7.31656	112.74104	5	m
+Depot Pring Ijo	Jalan Jemursari, Surabaya	-7.31620	112.75269	5	f
+Bakso Fakhri	Jl. Jagir Wonokromo, Surabaya	-7.30339	112.74995	5	f
+Ruang Vespa Surabaya	Jalan Raya Jemursari 260, Surabaya	-7.31344	112.75671	5	
+Ponpes Yanabi'Ul 'Ulum Wal Hikam	Jalan Jagir Sidoresmo 7 2, Surabaya	-7.30426	112.74973	5	
+CV. Buana Sejahtera	Jl. Tenggilis Tim. II No.61, Surabaya	-7.31921	112.75715	5	
+Yayasan PPAY Adinda	Jalan Sidosermo 2 D 17, Surabaya	-7.30654	112.74937	5	
+Yayasan PPAY Adinda	Jalan Sidosermo 2 D 17, Surabaya	-7.31085	112.75279	5	
+BRODO Footwear	Jalan Jemursari II 2, Surabaya	-7.32000	112.74310	5	
+Mitra Megah Mandiri CV	Jalan Prapen Indah II Bl B/1, Surabaya	-7.31534	112.75700	5	
+Klenteng Eng An Kiong Malang	Jalan RE.Martadinata, Surabaya	-7.30609	112.74979	5	
+Bagi Kopi Signature Margorejo	Jl. Margorejo Indah No.511, Surabaya	-7.31797	112.74538	5	c
+Bekam Al Dawa Surabaya I 0857 3292 9900	Jalan Bratang Gede VI F 16, Surabaya	-7.30233	112.75053	5	
+Althalib business tour & travel	Jalan Prapen Indah J/18, Surabaya	-7.31632	112.75765	5	c
+Sehat Makan Buah	Jalan Bendul Merisi Permai 9, Surabaya	-7.31066	112.74817	5	f
+ATM Bank Central Asia	Jalan Sidosermo 2 35, Surabaya	-7.30919	112.74995	5	a
+JNE Jemursari Surabaya	Jl. Raya Prapen No.67A, Surabaya	-7.31397	112.75523	5	
+AKLI DPC Surabaya	Jl. Barata Jaya XX, Surabaya	-7.30251	112.75990	5	
+Ppt Ananda	Jl. Sidosermo PDK III No.68, Surabaya	-7.31164	112.75266	5	
+Kedai Bu Tut	Jl. Tenggilis Kauman II No.4B, Surabaya	-7.31871	112.75765	5	f
+Angkringan ALFADIR	Jl. Jagir Wonokromo No.162, Surabaya	-7.30369	112.75102	5	c
+PT. Cahaya Utama	Jl. Jagir Wonokromo, Surabaya	-7.30334	112.74457	5	
+Apotik Trijaya Abadi	Jl. Barata Jaya XIX No.48A, Surabaya	-7.30199	112.75919	5	h
+Depot H.Wachid Hasyim	Jalan Jemur Sari No 17, Surabaya	-7.31517	112.75391	5	f
+Prapen Indah Offset Printing	Jalan Sarono Jiwo I 47, Surabaya	-7.31224	112.75889	5	
+Foodteco PT	Jalan Raya Margorejo Indah Bl D-205/A-3, Surabaya	-7.31836	112.74330	5	
+Savira Guest House	Surabaya	-7.31421	112.74390	5	
+Citra Pamerindo Abadi	Jalan Bendul merisi Selatan IV 18, Surabaya	-7.31128	112.74433	5	
+JP Software	No.10, Jl. Tenggilis Kauman No.1, Surabaya	-7.31926	112.75871	5	
+Kartinian MAN Surabaya	Jalan Bendul Merisi Airdas ix/20, Surabaya	-7.30955	112.74565	5	
+Mushola SMAN 10	I, Jl. Raya Jemursari No.39, Surabaya	-7.31993	112.74014	5	m
+Warkop Cendana	Jl. Bendul Merisi Utara No.134 D, Surabaya	-7.30649	112.74745	5	c
+Je Clinic Aesthetic Paris	Dealer Mobil Honda, Jl. Sidosermo Airdas 10C Belakang, Jl. R, Surabaya	-7.31513	112.75077	5	
+Wahana Visi Indonesia	Jl. Margorejo Indah XI No.335 Blk C, Surabaya	-7.31466	112.74571	4	
+Rumah Totok	Jalan Argo Buro 62, Surabaya	-7.30520	112.75924	4	h
+Nn Variasi Mobil	Jl. Bendul Merisi Jaya Gg. Makam No.19, Surabaya	-7.30803	112.74357	4	
+Premier Laundry	Jalan Margorejo Indah No.70 Margorejo Wonocolo, Surabaya	-7.31836	112.74532	4	
+Centra Droid	Plasa Marina Lt. 3 No. 560, Surabaya	-7.31612	112.74872	4	
+BPJS Kesehatan	Jl. Raya Jemursari No.234, Surabaya	-7.31525	112.75470	4	
+Warung Aura	Food Court Parkir Plaza Marina, Jl. Sidosermo II, Surabaya	-7.31611	112.74873	4	f
+komp. Sidosermo indah	Jl.sidosermo indah II, Surabaya	-7.30920	112.75721	4	
+New Pujasera Nikmat Rasa	Jalan Raya Prapen, Surabaya	-7.31671	112.75327	4	f
+Softex Indonesia PT	Pergudangan Safe n Lock, Surabaya	-7.30512	112.74575	4	
+Mandiri Desain	Jalan Sidosermo Pdk VA 43, Surabaya	-7.31168	112.75313	4	
+ananghonda	Jalan Jemursari 213, Surabaya	-7.31460	112.75459	4	
+Ruslan salon	Ruslan Salon, Surabaya	-7.30523	112.75723	4	
+Cafe Xperia	Jalan Raya Margorejo Indah 97, Surabaya	-7.31627	112.74841	4	c
+PT. Mazta Farma	Mangga Dua Surabaya, Jl. Jagir Wonokromo	-7.30485	112.74464	4	
+TK Tunas Mekar Jagir	Jl. Pulo Wonokromo Wetan I No.No, RT.5RT.001/RW.04, Surabaya	-7.30137	112.74031	4	
+Morris Garages Surabaya	Jalan Jemursari 175, Surabaya	-7.31474	112.75443	4	
+Moladin Surabaya	Jalan Barata Jaya XIX 84, Surabaya	-7.30429	112.75884	4	
+Bengkel Las Maju Jaya	Jl. Tenggilis Lama II No.47, Surabaya	-7.31733	112.75814	4	
+Autumn Flower	Jl. Prapen Indah No.F-12a, Surabaya	-7.31408	112.75755	4	
+Social Investment Indonesia	Jl. Bendul Merisi Sel. Airdas No.18 A, Surabaya	-7.31288	112.74462	4	
+Eden Properti	Mangga Dua Surabaya, Jl. Jagir Wonokromo	-7.30250	112.74467	4	
+Warkop LASIS	Jl. Sidosermo II Airdas No.11, Surabaya	-7.31381	112.74917	4	c
+Gula Kebon Agung	Jalan Raya Margorejo Indah 131, Surabaya	-7.31829	112.74351	4	
+Mufid Sinarmas Land	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30361	112.74440	4	
+Mufid Sinarmas Land	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	4	
+Imasco PT	Jalan Margorejo Indah Bl B/107, Surabaya	-7.31571	112.74438	4	
+Retro Homecook	Jl. Sidosermo Indah X No.9, Surabaya	-7.30826	112.75827	4	f
+Appleprojectphoto	Jalan Barata Jaya IV 36, Surabaya	-7.30076	112.75693	4	
+Centradata	Jl. Barata Jaya XX No.5, Surabaya	-7.30139	112.75994	4	
+F2 Cellular	Plaza Marina Lantai Blok H-246, Jl. Margorejo Indah No.97-99, Surabaya	-7.31632	112.74859	4	
+TK Sakti Mesiri	Jalan Bendul Merisi 35, Surabaya	-7.30836	112.74576	4	
+BCA KCP Plasa Marina	Plasa Marina, Lt.1 Blok D.05 - 06, Surabaya	-7.31620	112.74873	4	a
+Bubur Ayam Pak Kumis	Jalan Burangrang, Surabaya	-7.31618	112.74909	4	f
+Biyung Catering Service	Jl. Bendul Merisi Sel. Airdas No.36, Surabaya	-7.31239	112.74754	4	
+Taman Kanak-Kanak Bina Putra	Jalan Taman Bendul Merisi Selatan 9, Surabaya	-7.31160	112.74510	4	
+Borneo Jaya Sakti	Jl. Tenggilis Timur Dalam No.26, Surabaya	-7.31878	112.75599	4	
+Citratrack	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	4	
+Point Coffee	Blk. F No.109, Surabaya	-7.31400	112.74954	4	c
+Koperasi Mitra Perdana Jawa Timur	Jalan Barata Jaya 19/73, Surabaya	-7.30355	112.75894	4	
+Podo moro	Jalan Ubi 3 33, Surabaya	-7.30385	112.74039	4	f
+Sharp Electronics Indonesia PT	Jalan Raya Prapen, Surabaya	-7.31493	112.75822	4	
+Kedai Nonyas	Jalan Raya Jemursari 211, Surabaya	-7.31579	112.75311	4	f
+ES Autolighting Surabaya	Jalan Bendul Merisi Jaya Gang VI 17, Surabaya	-7.30990	112.74307	4	
+Ganesha Operation Prapen	Jl. Raya Jemursari No.270, Surabaya	-7.31162	112.75773	4	
+CV. Arindra Production Surabaya	Jl. Bendul Merisi Selatan III No.102, Surabaya	-7.31078	112.74479	4	
+Soto Cak San	Jalan Tenggilis Lama II, Surabaya	-7.31704	112.75738	4	f
+Gedung Lama MAN Surabaya	Jl. Bendul Merisi Selatan IX No.16, Surabaya	-7.31248	112.74651	4	
+Taman Kanak-Kanak Bina Putra	Jalan Taman Bendul Merisi Selatan 9, Surabaya	-7.30874	112.74796	4	
+Distributor Turbin Ventilator	Jalan Sidosermo Indah VIII 42, Surabaya	-7.30961	112.75523	4	
+Taman Bacaan RW XI Kelurahan Jagir	Jl. Bentul I No.11, Surabaya	-7.30521	112.74207	4	
+Umkm Tenggilis Mejoyo Surabaya	Jalan Prapen Indah 1, Surabaya	-7.31397	112.75755	4	
+Antar Surya Jaya PT	Jalan Raya Margorejo Indah D/108, Surabaya	-7.31782	112.74261	4	
+KJA CV Synergy Akuntan Konsulindo	Jl. Tenggilis Utara VI No.35, Surabaya	-7.31732	112.75642	4	
+Nara Dental Space	Barata Jaya No. 41, Surabaya	-7.30075	112.75674	4	
+Bank BRI KCP Margorejo	Jl. Margorejo Indah No.115 E, Surabaya	-7.31742	112.75107	4	a
+Suyitno Agency	Jalan Margorejo III-E 53, Surabaya	-7.31507	112.74052	4	
+hyundai mobil Indonesia	Jalan Raya Prapen 303, Surabaya	-7.31144	112.75735	4	
+AHASS Honda, Jagir Wonokromo	Jalan Ubi VII 6, Surabaya	-7.30550	112.74149	4	
+Yusi Sinarmasland	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	4	
+Toko Trubus Tenggilis	Jl. Tenggilis Tengah I No.26 Blk K, Surabaya	-7.31984	112.74941	4	
+Pelangi Bakery	Jl. Bratang Gede VI E No.25, Surabaya	-7.30174	112.75253	4	f
+Gereja Huria Kristen Batak Protestan	Jalan Wonosari Besar 1, Surabaya	-7.31019	112.74254	4	m
+PT Amalia Multi Sarana	Jl. Sidosermo Indah X No.3, Surabaya	-7.30835	112.75864	4	
+Eleven	Jl. Barata Jaya XVII No.21, Surabaya	-7.30443	112.75731	4	
+Genma Kitchen	Sebelah GBI Diaspora Pondok Daud, Jl. Taman Prapen Indah No., Surabaya	-7.31411	112.75916	4	
+Farah Toys and Fancy	Jl. Gembili Raya No.62, Surabaya	-7.30598	112.74218	4	
+Global Profex Synergy	Jl. Sidosermo Indah VIII No.23, Surabaya	-7.30994	112.75542	4	
+Pasar Tenggilis	Tenggilis Tengah I, Surabaya	-7.31852	112.75186	4	f
+Depot Bakso Agung	Jl. Jagir Sidomukti VI No.11, Surabaya	-7.30387	112.74941	4	f
+RS Audio	Jl. Tenggilis Tengah III No.21A Blk Q, Surabaya	-7.31936	112.75288	4	
+Sinar Terang	Jl. Barata Jaya XIX, Surabaya	-7.30224	112.75918	4	
+Dakota cargo	Jalan Jagir Sidoresmo 6 80A, Surabaya	-7.30316	112.74229	4	
+Cafe Rollaas	Jalan Margorejo Indah, Surabaya	-7.31832	112.74508	4	f
+Musholla Waqaf Roudhatul Jannah	Jl. Bendul Merisi Gg. IV No.22, Surabaya	-7.30701	112.74405	4	m
+1001malam.com	Jalan Raya Prapen 325, Surabaya	-7.31480	112.75516	4	
+Next Advertising	Jalan Sidosermo Indah V 43, Surabaya	-7.30893	112.75781	4	
+Samsung Mobile Plasa Marina	Jalan Margorejo, Surabaya	-7.30298	112.74612	4	
+Papa Ron's Pizza - Margorejo	Jl. Margorejo Indah Blok A No.146, Surabaya	-7.31847	112.74515	4	f
+DIVA WO Surabaya	Jalan Gembili Raya 5, Surabaya	-7.30634	112.74170	4	
+Eratex Djaja Ltd Tbk., PT	Jalan Raya Margorejo Indah 4, Surabaya	-7.31775	112.74689	4	
+Niki CV	Jalan Sidosermo PDK I A Kav 368, Surabaya	-7.30826	112.75125	4	
+Labiza Digital Printing	Jalan Barata Jaya VIII 7, Surabaya	-7.30038	112.75742	4	
+Kost Putra 2b	Jl. Raya Prapen No.2, Surabaya	-7.31376	112.75537	4	
+1001 Malam Tour	Jl. Raya Jemursari No.240, Surabaya	-7.31469	112.75507	4	
+Mbah Cokro	Jalan Raya Prapen 22, Surabaya	-7.31690	112.75314	4	c
+Waroong Ronggoo	Jl. Bendul Merisi No.56, Surabaya	-7.30595	112.74208	4	c
+Cahaya Intan Motor	Jl. Barata Jaya XIX No.80, Surabaya	-7.30386	112.75900	4	
+PT. Intidaya Dinamika Sejati	Jl. Sidosermo Indah I No.11, Surabaya	-7.30958	112.75802	4	
+"Bakso Indrajaya "Cak Asep""	Jalan Sido Mukti III 12, Surabaya	-7.30359	112.74596	4	f
+Adya Graha PT	Jalan Raya Margorejo Indah Bl A/509, Surabaya	-7.31692	112.74762	4	
+Askes PT Persero	Jalan Raya Jemursari 234, Surabaya	-7.31526	112.75449	4	
+Custom Fighter Surabaya	Jl. Bendul Merisi Utara No.17A, Surabaya	-7.30615	112.74533	4	
+Sanggar AN NISAA	Jalan Ubi IV 1, Surabaya	-7.30559	112.74001	4	
+Anjani Spa	Ruko Apartment Metropolis, Jalan Raya Tenggilis 127, Surabaya	-7.31928	112.75867	4	
+Diknas pendidikan kota surabaya	Jalan Jagir Sidomukti 2 35, Surabaya	-7.30454	112.74867	4	
+PRIMA DETAILING Poles mobil dan motor panggilan	Jl. Tenggilis Kauman II No.6c, Surabaya	-7.31888	112.75926	4	
+Salon Clasic	Jl. Bendul Merisi No.130, Surabaya	-7.30602	112.74707	4	
+Artha Raya Consultant - Konsultan Pajak, Kepabeanan & Perizinan Suraba	Ruko Raya Jemursari Jalan Raya Jemursari Kav 203 Blok D No.0, Surabaya	-7.31613	112.75207	4	
+Bless Garage Custom	Jl. Raya Jemursari Folding gate putih No.238, Surabaya	-7.31495	112.75520	4	
+Dr. Linda Sundari	Jl. Margorejo Indah XI No.C-343, Surabaya	-7.31442	112.74470	4	h
+Arsenal Indonesia Supporter	Gool Futsal, JL. Jagir Wonokromo, No.100, Komplek Mangga Dua, Surabaya	-7.30311	112.74844	4	s
+Waroeng Cahaya	Gg. III Jl. Sidosermo V, Surabaya	-7.30845	112.75489	4	f
+Ponpes Islam At-Tauhid	Jalan Sidosermo V 37, Surabaya	-7.30642	112.75218	4	
+Perpustakaan FK UHT	Komplek RSAL, Surabaya	-7.30938	112.74088	4	
+Nusa Outdoor	Jalan Sarono Jiwo I 43, Surabaya	-7.31081	112.75941	4	
+Bolen Pisang	Jalan Sidosermo 3 1, Surabaya	-7.30632	112.75059	4	f
+Aula	SMK Negeri 6, Surabaya	-7.31626	112.74179	4	
+Mama Ayam Goreng Renyah	Jalan Raya Margorejo Indah 97-99, Surabaya	-7.31705	112.74885	4	f
+Bakso Mbah Fajar	Jalan Jaya Gang Makam, Surabaya	-7.30804	112.74358	4	f
+RJ. Engineering	Jl. Tenggilis Utara No.27, Surabaya	-7.31808	112.75372	4	
+Warung RTRW	Jl. Tenggilis Tim. II No.45, Surabaya	-7.31918	112.75623	4	
+Mahakaam Jaya Sejahtera	Jalan Margorejo Indah II, Blok.A 315, Surabaya	-7.31646	112.74243	4	
+Mandiri sticker	Tenggilis Utara X, Surabaya	-7.31669	112.75745	4	
+Cipta Surya Wahana PT	Jalan Sidosermo Airdas Kav A-1, Surabaya	-7.31501	112.74952	4	
+Snack Wow	Jalan Bendul Merisi Utara 3BD, Surabaya	-7.30946	112.74419	4	
+Yayasan Pendidikan Budi Pekerti	Jalan, Surabaya	-7.30311	112.74902	4	
+Griya Mandiri	Sidosermo Indah, Surabaya	-7.30993	112.75700	4	
+Centralindo Surabaya Plaza	Jalan Pemuda, Surabaya	-7.30079	112.75436	4	
+Bebek Petemon Bu Yani - Bendul Merisi	Jl. Bendul Merisi No.42, Surabaya	-7.30596	112.74080	4	f
+Warkop Angkasa	Jl. Jagir Wonokromo No.224, Surabaya	-7.30445	112.75360	4	c
+Pabrik Alat Fitness	Jalan Stasiun Wonokromo 9, Surabaya	-7.30137	112.74207	4	
+Permata bank Marina	Plaza marina, Surabaya	-7.31648	112.74847	4	a
+Berin Computer	Jl. Margorejo Indah Plasa Marina, Surabaya	-7.31710	112.74821	4	
+Oxcy Advertising	No. 105-107, Gedung The City Square, Jl. Margorejo Indah Tow, Surabaya	-7.31713	112.74990	4	
+Dr Zulkarnain Rahman	Bendul Merisi Jaya Selatan, Surabaya	-7.30595	112.74546	4	h
+Commonwealth Bank	Jalan Jemursari, Surabaya	-7.31733	112.75140	4	a
+Masuya. PT	Jalan Raya Margorejo Indah A/138-146,Margorejo,Winocolo, Surabaya	-7.31791	112.74539	4	f
+Pasar Tengkulak Wonokromo	Jalan Jenderal Ahmad Yani 45, Surabaya	-7.30224	112.74068	4	f
+Al Malika Shop	Gg. III No.25, Surabaya	-7.30828	112.75449	4	
+Taman Permai Indah	Jalan Margorejo Indah XVII 2-4 Apartemen Puncak Marina Lt 2, Surabaya	-7.31717	112.74181	4	
+Bahtera	Jl. Margorejo Indah XI block c342, Surabaya	-7.31447	112.74491	4	
+Wisata payung	Surabaya	-7.30640	112.74874	4	
+EJA - Empowerment and Justice Action	Jalan Barata Jaya XVI 32, Surabaya	-7.30471	112.75814	4	
+Alfa Omega	Jl. Barata Jaya XVIII No.63, Surabaya	-7.30192	112.75884	4	
+CV Putra Kelud Rizqi Motor	Jl. Soponyono No.29, Surabaya	-7.31225	112.75434	4	
+Nun Jamianto	Jalan Sidosermo II 315, Surabaya	-7.30827	112.75024	4	
+Cafe slimin	Jalan Margorejo Indah 97-99, Surabaya	-7.31657	112.74854	4	f
+Firman Jaya CV	Jalan Raya Prapen 39, Surabaya	-7.31008	112.75816	4	
+Wish Boyke Surabaya	Jalan Ubi IV 29, Surabaya	-7.30423	112.74033	4	
+Gereja Allah Baik Kerajaan Allah	Jalan Raya Margorejo Indah, VII-A/203, Surabaya	-7.31795	112.74454	4	m
+Bendul Merisi Permai H/4	Jl. Bendul Merisi Permai No.4 Blk H, Surabaya	-7.31038	112.74818	4	
+Kingtama Motor	Jalan Bharata Jaya XIX 29, Surabaya	-7.30158	112.75919	4	
+Lontong Balap Bu Mahmudah	Gg. III Jalan Sidoresmo 5 No.10, Surabaya	-7.30845	112.75472	4	f
+Test Food Office Sonokembang	Jalan Bendul Merisi Utara 42, Surabaya	-7.30808	112.74869	3	f
+TK Aisyiyah Bustanul Athfal 3	Jalan Barata Jaya VII/17, Surabaya	-7.30028	112.75806	3	
+JeepIdn	Jalan Jemursari 337, Surabaya	-7.30971	112.75838	3	
+DJ Vape Store	Jl. Jagir Sidomukti Lebar No.36, Surabaya	-7.30515	112.74689	3	
+Barata Knalpot	Jl. Barata Jaya XVII No.51, Surabaya	-7.30502	112.75980	3	
+MMC Plaza Marina	Plaza Marina, Jl. Margorejo Indah No.97-99 Lt. 2 Blok.E-7, Surabaya	-7.31644	112.74861	3	
+Lapangan Basket PENS-ITS	Jalan Bratang Lapangan 4, Surabaya	-7.30083	112.74825	3	
+Toko Barokah	Jalan Barata Jaya III 103, Surabaya	-7.30005	112.75648	3	
+Aura foto	Jalan Kyai Abdullah 25A, Surabaya	-7.31349	112.75404	3	
+Margorejo indah Xl	Jl. Margorejo Indah XI No.408, Surabaya	-7.31441	112.74602	3	
+Sidosermo Pdk Va 32	Jl. Sidosermo PDK V-A No.32, Surabaya	-7.30810	112.75095	3	
+Sekretariat HTCI Pengda Jatim	Jl. Bendul Merisi Selatan I No.12, Surabaya	-7.31097	112.74827	3	
+Depot mie ayam tidar	Jalan tidar, Surabaya	-7.30382	112.74156	3	f
+Candra Jaya Komputer	Jl. Jagir Sidoresmo VI No.124, Surabaya	-7.30523	112.75515	3	
+marcello car detailing	Jl. Barata Jaya XVIII No.105, Surabaya	-7.30354	112.75864	3	
+Sate Halim	Jalan Prapen 256, Surabaya	-7.31382	112.75613	3	f
+Gado Gado Ngagel	Jalan Ngagel Jaya Tengah, Surabaya	-7.30494	112.75951	3	f
+Mitra Mandiri Husada. PT	Jalan Jagir Sido Mukti V 24, Surabaya	-7.30293	112.74580	3	
+PT. Alvindo	C No. 601, Jl. Margorejo Indah XIV, Surabaya	-7.31549	112.74551	3	
+PT Aesha	Jl. Tenggilis Timur III No.22, Surabaya	-7.31972	112.75500	3	
+Bendul Merisi Permai Blok D no 3	Surabaya	-7.30936	112.74760	3	
+FIT HUB - Jemursari	Jl. Raya Jemursari No.234, A No.Kav. 15, Surabaya	-7.31511	112.75497	3	
+Ottoban Surabaya Barata - Toko Velg Ban Mobil Surabaya	Jl. Barata Jaya XIX No.34, Surabaya	-7.30113	112.75934	3	
+Senja printing	Jl. Sidosermo III No.3, Surabaya	-7.30668	112.75236	3	
+Makam al imam As-Sayyid ali asghor bin Ali akbar basyaiban	Surabaya	-7.30612	112.75471	3	m
+Engineering Services Region III	Asset Management Mor V, Jalan Jagir Wonokromo 88, Surabaya	-7.30205	112.74178	3	
+Libra Rent Car	Sidosermo PDK IV B No.24-133, Surabaya	-7.31028	112.75120	3	
+Cinta Rasa	Jalan Prapen Mas Bl AE/20, Surabaya	-7.31300	112.75577	3	f
+Synergy Auto Part	Jalan Jagir 100 Mangga 2 POT Blok C 80-81, Surabaya	-7.30301	112.74849	3	
+Fit Hub Surabaya Sidoarjo Gresik	Jalan Raya Jemursari 234, Surabaya	-7.31543	112.75471	3	
+rolasbreak	Jalan Bratang Jaya 21, Surabaya	-7.30022	112.75916	3	f
+Kurnia Jaya UD	Jalan Bendul Merisi Besar Selatan Gg Buntu 12, Surabaya	-7.31070	112.74738	3	
+Red Velvet STUDIO	Jl. Barata Jaya II No.32, RT.001/RW.04, Surabaya	-7.30073	112.75591	3	
+Kost Ibu Diah	Jl. Sidosermo III No.358 A, Surabaya	-7.31121	112.75024	3	
+TK Aisyiyah 9	Jl. Jagir Sidomukti IV No.76 010, RT.010/RW.03, Surabaya	-7.30513	112.74868	3	
+Haeuwon.id	Jalan Perintis III 8, Surabaya	-7.30126	112.75018	3	
+Martabak NOER M	Jl. Bendul Merisi Gg. IV No.21 A, Surabaya	-7.30718	112.74448	3	f
+Viewport Design	JL. RAYA TENGGILIS.127 METROPOLIS SHOP MS A-217, Surabaya	-7.31997	112.75881	3	
+Margorejo Indah B-426	No.B-426, Jl. Margorejo Indah XI, Surabaya	-7.31406	112.74343	3	
+Home Printing	Jalan Nginden Kota I 3, Surabaya	-7.30418	112.75961	3	
+Jasa Pembukuan	Pertokoan Mangga Dua, Komp. Mangga Dua, Jl. Jagir Wonokromo , Surabaya	-7.30411	112.74418	3	
+Custom Plat Nomor Premium SN Reklame 4333	Jalan Bendul Merisi 120, Surabaya	-7.30603	112.74509	3	
+Dulcis Desserts	Shop G2, Jl. Raya Jemursari No.327 Shop G2, Surabaya	-7.31052	112.75800	3	f
+Monolith Painting	Jalan Sidosermo V 2, Surabaya	-7.30982	112.75498	3	
+Warung Mbak Ika	Jl. Sidosermo II No.38, Surabaya	-7.31031	112.74986	3	f
+Perumahan Tenggilis Tengah	R-7, Jl. Tenggilis Tengah III No.14, Surabaya	-7.31955	112.75340	3	
+Duta Pertiwi. PT Tbk	Jalan Jagir Wonokromo 100, Surabaya	-7.30220	112.74422	3	
+Penyetan Neng Rucha	Jl. Raya Prapen Jl. Raya Jemursari No.25, Surabaya	-7.31438	112.75469	3	f
+Specialist Fire Protection System - PT. Jaya Putra Multiguna	Jalan Jagir Wonokromo B/8, Surabaya	-7.30370	112.74400	3	
+CV Pelangi Surabaya Advertising	Gg. Besar Sel. No.13 A, Surabaya	-7.31228	112.74242	3	
+Rumah KEKE	Jalan Barata Jaya XX 81, Surabaya	-7.30430	112.75958	3	
+Dedy Bengkel	Jl. Barata Jaya XV No.26 006, RT.006/RW.06, Surabaya	-7.30383	112.75807	3	
+Daya Makmur	Jalan Bendul Merisi Selatan V 40, Surabaya	-7.31135	112.74448	3	
+Rumah Liliput	Jl. Sidosermo II D No.4, Surabaya	-7.30827	112.74984	3	
+Jual Beli Mobil Bekas Terpercaya Murah Berkualitas Surabaya | TM CARS	Jl. Barata Jaya XIX No.79, RT.003/RW.03, Surabaya	-7.30371	112.75918	3	
+Dwidaya Adiperkasa CV	Jalan Tenggilis Timur II/9, Surabaya	-7.31903	112.75482	3	
+Ayam Goreng H. Mustofa	Jl. Sidosermo IV No.33, RT./RW/RW.08/03, Surabaya	-7.30907	112.75402	3	f
+Indo Gps	Jalan Jagir Wonokromo 100, Surabaya	-7.30204	112.74406	3	
+PT Surindo Teguh Gemilang	Jl. Margorejo Indah No.A-114, Surabaya	-7.31783	112.74088	3	
+Janur Kuning Homestay	Jalan Sidosermo PDK IV 139-140, Surabaya	-7.30665	112.74879	3	
+Kantin Pojok Mega	Mangga Dua, Jl. Jagir Wonokromo Blok A 10 No. 1, Surabaya	-7.30477	112.74421	3	f
+Kantin Prisma	Ruko Mangga Dua, Jl. Jagir Wonokromo, Surabaya	-7.30366	112.74445	3	f
+Anak Kolong CV	Jalan Jagir Wonokromo 210, Surabaya	-7.30446	112.75457	3	
+Koperasi Purna Mandiri	Jalan Sidosermo Indah 14, Surabaya	-7.30895	112.75703	3	
+Jasmin Motor Surabaya	Jl. Raya Prapen Jl. Raya Jemursari No.25, Surabaya	-7.31444	112.75471	3	
+Sifana family reflexology	Metropolis Apartment, Jl. Raya Tenggilis No.127 MSB-103, Surabaya	-7.31999	112.75875	3	
+Lepas Asco Jemursari	Jl. Raya Jemursari No.186, Surabaya	-7.31879	112.75011	3	
+Artinic Consultant	Jl. Sidosermo Airdas, Surabaya	-7.31513	112.75143	3	
+Dipi Catering Surabaya	Jl. Margorejo No.III Blok B/701, Surabaya	-7.31636	112.74249	3	
+Vivo Plasa Marina	Jalan Margorejo Indah II 226, Surabaya	-7.31767	112.74146	3	
+SM Audio	Jl. Sidosermo Airdas No.16, Surabaya	-7.31528	112.75163	3	
+Artinic.Consulting	Jalan Sidosermo 2 78, Surabaya	-7.31179	112.74960	3	
+Eka Karya CV	Jalan Sidosermo IV 70, Surabaya	-7.30888	112.75392	3	
+Spbu 54.602.57	Jl. Raya Jemursari No.194, Surabaya	-7.31809	112.75142	3	g
+apture photography	Surabaya	-7.30066	112.75931	3	
+PT Ekma-89 Communications	Jalan Margorejo Indah XX 28, Surabaya	-7.31660	112.75131	3	
+Gifky Cell	Plasa Marina 2nd Floor Blok H/ 270, Surabaya	-7.31659	112.74879	3	
+Arum Q Racing	Jalan Bendul Merisi Utara 36, Surabaya	-7.30790	112.74622	3	
+Aqiqah Surabaya	Jl. Ubi 3 No.53, Surabaya	-7.30422	112.74161	3	
+Sego Ndog Ubaya	Jalan Tenggilis Utara V 23, Surabaya	-7.31763	112.75562	3	
+MST Plastik	JL. Jagir Wonokromo, No. 100, Jagir, Wonokromo, Pertokoan Ma, Surabaya	-7.30203	112.74416	3	
+HP Store-in-Store Mega Star Electronics Plaza Marina	Plaza Marina, Jl. Margorejo Indah No 97 & 99, Lantai 2, Blok, Surabaya	-7.31576	112.74855	3	
+Bank ICB Bumiputera. PT	Jalan Raya Jemur Sari Ktr. Cabang Pembantu Jemursari 252, Surabaya	-7.31137	112.75692	3	a
+Tps Tenggilis Utara	Jl. Tenggilis Utara III, Surabaya	-7.31816	112.75416	3	
+Madrasah Tsanawiyah At Tauhid	Jalan Sidosermo Dalam II 37, Surabaya	-7.30944	112.74801	3	
+Drew's Kitchen	Jl. Barata Jaya II No.25, Surabaya	-7.30019	112.75616	3	f
+Hilton Photo and Video	Jl. Barata Jaya XIX No.48, Surabaya	-7.30204	112.75919	3	
+PT Gunung Berkat Teknik Abadi	Jl. Bendul Merisi Selatan IV No.26, Surabaya	-7.31152	112.74731	3	
+Food Quadrat	Margorejo Tangsi IV No.29, Surabaya	-7.31481	112.74109	3	f
+Floraya	perumahan floraya, Jl. Margorejo Indah, Surabaya	-7.31885	112.74658	3	
+Bengkel Mas Mol	Jl. Gembili Raya No.5, Surabaya	-7.30610	112.74165	3	
+Classico SPC Flooring	Ruko Mangga Dua, Komp pertokoan Mangga dua blok A 06 no 02, , Surabaya	-7.30313	112.74456	3	
+Putera Anugerah Motor	Jl. Barata Jaya XIX No.26, RT.009/RW.05, Surabaya	-7.30092	112.75935	3	
+Anaranta Surya Sehati	Jalan Sidosermo I 10, Surabaya	-7.30395	112.74988	3	
+Cattleya Pole Studio - Pole Dance Studio in Surabaya	Jalan Prapen Indah 10, Surabaya	-7.31280	112.75864	3	
+Pondok UMB	Jl. Sidosermo Pd. IV E No.64, Surabaya	-7.30894	112.75120	3	
+Chimney Official	Margorejo Indah IX, Surabaya	-7.31514	112.74338	3	f
+Sriwedari Indonesian and Chinese Restaurant	Jalan Tenggilis 99, Surabaya	-7.31826	112.75446	3	f
+Bright Cafe Pertamina	Jl. Jagir Wonokromo No.88, Surabaya	-7.30144	112.74242	3	c
+Aghili	Jalan Masjid 44E, Surabaya	-7.31542	112.75362	3	
+Asrama Perempuan Prisma Profesional	Jalan Jagir Wonokromo 100 Kompleks Mangga Dua, Blok A7 No. 1, Surabaya	-7.30403	112.74430	3	f
+Bank Syariah Mandiri	Jalan Raya Margorejo Indah 92, Surabaya	-7.31765	112.74188	3	a
+Sarana Remaja Mandiri	Jalan Sidosermo XIV 44, Surabaya	-7.30844	112.75779	3	
+Tteobokki Rabokki	Jalan Barata Jaya IV 2, Surabaya	-7.30325	112.75690	3	f
+BNI Life Insurance. PT	Jalan Barata Jaya XX 75, Surabaya	-7.30170	112.75987	3	
+Komunitas Kaya Sejati	Jl. Barata Jaya XIX No.50, Surabaya	-7.30214	112.75908	3	
+Wisata Alam Adventure Tour Surabaya	Jalan Bendul Merisi 81, Surabaya	-7.30576	112.74155	3	
+Abdul Fatah teknik	Jl. Bratang Gede I No.74, RT.010/RW.06, Surabaya	-7.30189	112.74888	3	
+Dealer Motor TVS Surabaya	Jalan Barata Jaya XIX 93, Surabaya	-7.30457	112.75911	3	
+Discover Travel Service	Jalan Jagir Wonokromo 98-100 Pert Mangga Dua Bl B-9/5, Surabaya	-7.30303	112.74820	3	
+JLB2 Property	Jalan Jemursari 76, Surabaya	-7.31905	112.75008	3	
+Nasi Goreng Pak Dar	Jl. Bendul Merisi No.46, Surabaya	-7.30600	112.74066	3	f
+Elang Logistics	Ruko Mangga Dua, Blok 10.7, Jl. Jagir Wonokromo No.98, Surabaya	-7.30259	112.74437	3	
+Warung Lies	Surabaya	-7.31216	112.74104	3	f
+Pondok Pesantren Sabilun Najah	Gg. IV No.42, Surabaya	-7.30593	112.75166	3	
+Nyam Nyam Kuliner Que	Jl. Soponyono I No.4c, Surabaya	-7.31281	112.75475	3	f
+Studio Nada Musica	Jalan Prapen 237, Surabaya	-7.31478	112.75607	3	
+Kawira. PT	Pertokoan Mangga Dua Blok A-9/2, JL Jagir Wonokromo 100, Sur	-7.30207	112.74420	3	
+Fandi Kedai Busana	Jalan Jagir Sidoresmo VI/14, Surabaya	-7.30459	112.75248	3	
+Dentic	Jl. Sidosermo II No.18, Surabaya	-7.30819	112.75012	3	h
+Dealer Resmi FORD - DAS Surabaya	Jl. Raya Jemursari No.339, Surabaya	-7.30934	112.75883	3	
+Yudi Plafon Gypsum	Bendul Merisi Jaya Gg. Iv, Surabaya	-7.30737	112.74446	3	
+Yayasan Latifatul Qolbi	Jl. Tenggilis Lama IV No.2, Surabaya	-7.31737	112.75796	3	
+Anure Films Photo Video	Jalan Prapen Indah I A-19, Surabaya	-7.31591	112.75771	3	
+Alvindo CV	Jalan Margorejo Indah XIV C-603, Surabaya	-7.31773	112.74253	3	f
+KAAF TOUR - Umroh & Hajj Travel	Gd OTOPIA, Jl. Barata Jaya XIX No.89 Lt 2, Surabaya	-7.30418	112.75919	3	
+Vlane Bakehouse	Jl. Bendul Merisi Utara IV No.8, Surabaya	-7.30727	112.74665	3	f
+AFA phone service hp (SPESIALIS IPHONE & ANDROID)	Jl. Jagir Sidoresmo XII No.27, Surabaya	-7.30530	112.74923	3	
+Didik Box Panel Listrik Surabaya	Tenggilis Lama IV A No.5, Surabaya	-7.31743	112.75979	3	
+Bratachem PT	Jalan Margorejo Indah 28, Surabaya	-7.31803	112.74039	3	
+O-renz Pool	Jalan Wonorejo, Surabaya	-7.31196	112.75683	3	
+Herbalindo99	Jalan Sarono Jiwo II 10, Surabaya	-7.31201	112.75880	3	
+Selangkah Maju PT	Jalan Jagir Sidomukti 6 40, Surabaya	-7.30401	112.74766	3	
+UD. Suhana	Jl. Jagir Wonokromo No.102 A 13, Surabaya	-7.30264	112.74706	3	
+PT Catalyst Solusi Integrasi	Jl. SaronoJiwo II No.19, Surabaya	-7.31194	112.75986	3	
+Beesafe Indonesia	Jl. Prapen Indah, Surabaya	-7.31571	112.75694	3	
+AdaLaundry	Jl. Tenggilis Tengah III No.12, Surabaya	-7.31950	112.75243	3	
+Masa Depan yang Cerah	Jalan Bendul Merisi Besar 93, Surabaya	-7.31245	112.74343	3	
+Bratang Tangkis No 2	Jl. Bratang Gede 1 Tangkis No.2, Surabaya	-7.30198	112.74747	3	
+Internet Murah Surabaya Sidoarjo Gresik	Jalan Margorejo 97, Surabaya	-7.31704	112.74986	3	
+Jasa Amanah Terpercaya	Jalan Jagir Wonokromo 88, Surabaya	-7.30152	112.74239	3	
+Safira Computer	Jalan Bendul Merisi Airdas 59, Surabaya	-7.31326	112.74731	3	
+pawon araz sby	Jalan Barata Jaya II 61, Surabaya	-7.30163	112.75545	3	f
+Toko Sembako BAROKAH DUA PUTRA	Ruko Mangga Dua, Jl. Jagir Wonokromo No.100, Surabaya	-7.30296	112.74791	3	f
+Bi Cell	Plasa Marina 2nd Floor Blok H 311, Surabaya	-7.31648	112.74854	3	
+ELF BE dancer STUDIO	Jalan Tenggilis Lama II 4b, Surabaya	-7.31679	112.75764	3	
+Pattiserie François Bistro Cafe	Grand City Surabaya, Jalan Walikota Mustajab 1	-7.31486	112.75745	3	c
+Biara Suster	Jalan Bendul Merisi 11, Surabaya	-7.30585	112.74036	3	
+OTOPIA Surabaya - Nano Ceramic Coating & Detailing | PPF | Kaca Film |	Jl. Barata Jaya XIX No.89, Surabaya	-7.30421	112.75917	3	
+ATMA Photo & Video	Jl. Sidosermo Indah X No.25, Surabaya	-7.30826	112.75750	3	
+Yayasan Pekabaran Injil Shamgar	Jl. Bendul Merisi Selatan III No.87, Surabaya	-7.31099	112.74560	3	
+Prakarsa Lintas Usaha	Jalan Taman Prapen Indah, Kendangsari, Tenggilis Mejoyo, Bl , Surabaya	-7.31363	112.75844	3	
+Ofero Bratang Surabaya	Jl. Bratang Gede No.75, Ngagelrejo, Kec. Wonokromo, Surabaya	-7.30216	112.75459	3	
+COKmotor88	Jalan Barata Jaya XIX 59, Surabaya	-7.30271	112.75932	3	
+Abumar Arabian Food	Jagir Sidoresmo VIII No 43 Wonokromo Surabaya	-7.30482	112.74374	3	
+Sales Counter	Jalan Jemursari 337, Surabaya	-7.30971	112.75838	3	
+Bekam Sunnah Sidoresmo	Jalan Jagir Sidoresmo 6 43, Surabaya	-7.30383	112.75059	3	h
+Official SD Adinda Surabaya	Jalan Sidosermo Puskesmas 51, Surabaya	-7.30747	112.75510	3	
+Black Art Bonsai	Jl. Raya Prapen No.92, Surabaya	-7.31349	112.75568	3	
+Ririenolshop	Jl. Ubi IV No.29, Surabaya	-7.30416	112.74033	3	
+Indo Medika Apotik	Jalan Raya Prapen 25, Surabaya	-7.30928	112.75944	3	h
+Digdaya	Jalan Sidosermo Pondok I 300, Surabaya	-7.31291	112.74991	3	
+Diar Patria Properindo	Jl. Bendul Merisi Permai No.Blok M/21, Surabaya	-7.30600	112.74123	3	
+House of DAEJU	Jalan Barata Jaya XIX 25, Surabaya	-7.30062	112.75964	3	
+Media Usaha Jaya	Jl. Bratang Perintis Raya No.69, RT.011/RW.05, Surabaya	-7.30220	112.75024	3	
+Ima Jatim. CV	Jalan Prapen 40, Surabaya	-7.31312	112.75590	3	
+Jual Pulsa Modal Rp.10.000 cukup 1 HP	Jalan Jagir Sido Mukti V 26, Surabaya	-7.30486	112.74683	3	

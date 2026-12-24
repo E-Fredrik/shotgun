@@ -1,0 +1,43 @@
+UGD Griya Husada Lalung	Ngaliyan RT 05 RW 01 Lalung Karanganyar, Sukoharjo	-7.61500	110.94760	9	h
+UGD RSUD Blambangan	Banyuwangi	-8.20825	114.36613	9	
+Puskesmas UGD Rawat Inap Sambit	Tamansari Sambit, Ponorogo	-7.96068	111.52065	9	h
+UGD Puskesmas Wringinanom	Jl. Raya Wringinanom, Gresik	-7.39854	112.53006	9	h
+UGD Puskesmas Wongsorejo	Jl. Raya Situbondo No.4, Banyuwangi	-7.98906	114.40224	9	
+UGD Puskesmas 1 Melaya	Jalan Raya Melaya-Gilimanuk, Jembrana	-8.27381	114.49757	9	
+UGD Kunir	Jl. PB Sudirman No.58, Lumajang	-8.21963	113.22466	9	h
+UGD Puskesmas Kedunggalar	Jalan Pulorejo, Ngawi	-7.41651	111.31207	9	h
+UGD Kalidawir 24 Jam	Unnamed Road, Tulungagung	-8.18151	111.97676	8	h
+UGD Klinik Merah Putih	Jl. Ronggowarsito No.98A, Ngawi	-7.39446	111.44451	8	
+Warung UGD	Jl. Tanjangrono, RT.03/RW.03, Mojokerto Kabupaten	-7.52016	112.61407	8	c
+UGD, Puskesmas Alun alun Gresik	Jl. Pahlawan No.7, Gresik	-7.15840	112.65522	8	
+UGD RSU Negara, Jembrana	Jembrana	-8.35479	114.62183	8	h
+Unit Ugd Trauma Center Puskesmas Kebakramat 1	Jalan Kebangkitan Nasional 16, Surakarta	-7.52450	110.90549	8	h
+UGD Unej Medical Center	Jalan Kalimantan, Krajan Timur, Sumbersari, Kec. Sumbersari, Jember	-8.16208	113.71416	8	
+Ugd Peskesmas Bajulmati	Bajulmati, Banyuwangi	-7.93847	114.39047	7	
+UGDRS Saiful Anwar	Jalan Jaksa Agung Suprapto 2, Malang	-8.00039	112.63403	7	
+Toko UGD	NGAGLIK 5, Kecamatan Genteng	-7.25029	112.75143	7	f
+UGD puskesmas Paleran	jl.semboro no.187 paleran, Jember	-8.22802	113.49097	7	
+Lobby UGD RS Muhammadiyah Gresik	Jalan KH Kholil 88, Gresik	-7.15077	112.65491	7	h
+Ugd Rawat Inap Puskesmas Sempu	Banyuwangi	-8.31255	114.14749	7	h
+Puskesmas Sumberagung (UGD BUKA 24 JAM)	Sumberagung, Magetan	-7.67977	111.29006	7	
+UGD Diesel		-8.13437	111.68381	7	f
+UGD pukesmas alon alon	Gresik	-7.15845	112.65533	7	f
+UGD Rawat Inap Puskesmas Mojolaban	Jl. Pramuka No.54, Sukoharjo	-7.60367	110.86573	7	h
+UGD Rumah Sakit Sampang	Jalan Rajawali 10, Sampang	-7.19760	113.24352	6	h
+UGD RS Mitra Keluarga	Satelit Indah, Surabaya	-7.26688	112.69133	6	
+UGD Rumah Sakit Islam 2	Jalan Jemursari 51, Surabaya	-7.32729	112.73299	6	h
+Ugd Rssa	Jalan Jaksa Agung Suprapto, Malang Kota	-7.97123	112.63123	6	
+Klinik dr. Burhanudin Slahung UGD 24 jam	Jl. Jawa, Ponorogo	-8.03820	111.41471	6	
+UGD Puskesmas Metatu	Jl. Raya Metatu No.36, Gresik	-7.22125	112.49937	6	
+UGD Cell Service Hp & Tablet	Jl. Raya Kesamben, Kesamben, Jombang (Depan Polsek Kesamben 	-7.46855	112.33652	6	
+UGD rumah sakit premier	Nginden Intan Barat Blok B, Surabaya	-7.30412	112.76745	6	
+UGD Puskesmas Labeng	Jl. Raya Sukolilo Barat No.140, Bangkalan	-7.15816	112.78869	6	
+UGD dan Puskesmas Wonosari	Jl. Raya Bumirejo No.85, Malang Kabupaten	-8.06288	112.50459	6	
+UGD RS PETRO Kimia	Jalan Jenderal Ahmad Yani, Gresik	-7.16380	112.63477	6	
+UGD Siloam Hospital	Jalan Raya Laban 88, Gresik	-7.28062	112.56850	5	h
+UGD RS.Bhayangkara	Kediri	-7.81376	112.01049	5	
+UGD RSUD Sidoarjo	Surabaya	-7.31256	112.73807	5	h
+UGD RSUD Pamekasan	Pamekasan	-7.18214	113.47880	5	h
+UGD Williambooth	Jl. Diponegoro, Surabaya	-7.30268	112.66374	5	h
+UGD RSI AISYIYAH Malang	Jalan Sulawesi 18, Malang Kota	-7.98704	112.63357	5	h
+UGD Services	Jl. Jetis Kulon VI No.10, Surabaya	-7.30809	112.73183	5	

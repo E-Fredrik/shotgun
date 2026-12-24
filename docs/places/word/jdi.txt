@@ -1,0 +1,7 @@
+JDIH Kabupaten Banyuwangi	Jalan Jenderal Ahmad Yani 100, Banyuwangi	-8.22314	114.36636	9	
+JDIH KPU Bondowoso	Jalan Mastrip Km 03 Kembang - Bondowoso	-7.94106	113.80762	9	
+JDIH KPU Kota Kediri	Jalan Jaksa Agung Suprapto 32, Kediri	-7.80547	112.00471	8	
+Jdih Kpu Batu	Jalan Sultan Agung 16, Batu	-7.88134	112.52914	8	
+Jdih Kpu Batu	Jalan Sultan Agung 16, Batu	-7.87908	112.52441	8	
+JDIH KPU Kabupaten Pamekasan	Pamekasan	-7.15817	113.47434	8	
+JDIH KPU Sumenep	Sumenep	-7.00180	113.84628	5	

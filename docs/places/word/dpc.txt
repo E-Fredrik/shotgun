@@ -1,0 +1,99 @@
+DPC PKB Kabupaten Lumajang	Jl. Kapten Suwandak No.140, Lumajang	-8.13835	113.22651	9	
+DPC PERADI Surabaya	Jalan Dukuh Kupang Barat XXX 68, Surabaya	-7.28623	112.70796	9	
+DPC PKB Sumenep	Jl. Imam Bonjol No.35, Sumenep	-7.00049	113.86646	9	
+DPC PDI Perjuangan Kota Surabaya	Jalan Kapuas 66, Surabaya	-7.28885	112.73598	9	
+DPC PKB Jombang	Jalan Laksda Adi Sucipto 63, Jombang	-7.53572	112.22141	9	
+DPC PERADI Madiun	Ruko PGM, Jl. Serayu Timur No.Blok - B7, Madiun	-7.64864	111.53049	9	
+DPC Partai Demokrat	Jl. Tenggilis Utara VI KELURAHAN No.MOR 2, Surabaya	-7.31734	112.75475	9	
+DPC Organda TUBAN JATIM	Jalan Panglima Sudirman 314B, Tuban	-6.88887	112.05513	9	
+DPC Organda TUBAN JATIM	Jalan Panglima Sudirman 314B, Tuban	-6.89281	112.06197	9	
+Kantor DPC Gerindra	Jl. Banjaran 1 No.110, Kediri Kota	-7.81940	112.02415	9	
+Dpc Pepabri Kabupaten Jember	Jl. Bengawan Solo No.23, Jember	-8.16798	113.71027	9	
+DPC PDI Perjuangan Pati	Jl. Ki Juru Mertani, Pati	-6.75410	111.05330	9	
+Kantor DPC PDIP Kota Probolinggo	Jl. Brantas, Probolinggo	-7.75657	113.19297	9	
+DPC PKB Gresik	Gg. ⅩⅣ No.3, Gresik	-7.16838	112.64680	9	
+Dpc Pdi Perjuangan Kab.Ngawi	Jl. Raden Ajeng Kartini No.20, Ngawi	-7.40700	111.44200	9	
+Kantor DPC PPP Kabupaten Kudus	Jl. Mejobo No.9, Kudus	-6.81493	110.86175	9	
+DPC Partai Gerindra	Jl. Setaman No.15, Malang Kota	-7.95375	112.63330	9	
+Kantor DPC PKB Kota Surabaya	Jl. Ketintang Madya No.153-155, Surabaya	-7.31937	112.72209	9	
+Kantor DPC PDI Perjuangan Sidoarjo	Jl. Jati Sel. IV No.10, Sidoarjo	-7.44584	112.69161	9	
+DPC PPP Kota Pasuruan	Jl. Dokter Wahidin Sudiro Husodo No.188, Pasuruan	-7.66226	112.90086	9	
+DPC PDI Perjuangan Kabupaten Sidoarjo	Jalan Jati Selatan IV 16, Sidoarjo	-7.44343	112.69418	8	
+DPC PKB Kab Malang	Jl. Jenderal Jl. Panglima Sudirman No.77, Malang Kabupaten	-8.11205	112.57652	8	
+DPC Partai Gerindra Kabupaten Lumajang	Jl. Sultan Hasanudin No.6, Lumajang	-8.12337	113.22816	8	
+DPC Partai Gerindra Kabupaten Pamekasan	Jl. KH. Amin Jakfar, Pamekasan	-7.15575	113.47945	8	
+DPC PKB Kab.Banyuwangi	Jl. Letjen S Parman No.9, Banyuwangi	-8.24684	114.34912	8	
+DPC PPP Kabupaten Magetan	RT.01/RW.01, Magetan	-7.55442	111.44707	8	
+DPC PSI Ujungpangkah	Jl. Letjend S. Parman No.23, RT.2/RW.3, Gresik	-6.95384	112.50555	8	
+DPC PDI Perjuangan Kota Pasuruan	Kantor BPBD, Jl. KH. Mansyur Selatan No.3, Pasuruan	-7.67279	112.90310	8	
+DPC PDI Perjuangan Kota Malang	Jl. Raden Panji Suroso No.5c, Malang Kota	-7.93162	112.65038	8	
+DPC PKB Trenggalek	Jl. Veteran No.29, Trenggalek	-8.05431	111.70618	8	
+DPC Asosiasi Kontraktor Listrik dan Mekanikal Indonesia	Jl. Anggrek No.4, Jombang	-7.53366	112.24642	8	
+DPC PERADI Malang Raya	RUKO GRIYASHANTA EKSEKUTIF MP-44, Blok MP-44, Malang	-7.94226	112.62119	8	
+DPC PDI Perjuangan Kab. Banyuwangi	Jalan Jaksa Agung Suprapto 46, Banyuwangi	-8.21595	114.36566	7	
+DPC Partai Demokrat Pati	Jl. DR. Wahidin No.24, Pati	-6.74963	111.04134	7	
+DPC PKB Kabupaten Pasuruan - Graha Ad Dakhil	Jalan Raya Bendungan 2, Pasuruan Kabupaten	-7.62518	112.85728	7	
+DPC PDI Perjuangan Kabupaten Sragen	Sragen	-7.42341	111.03529	7	
+DPC PPP kota mojokerto	Jalan Hasyim Ashari 1, Mojokerto	-7.46347	112.43109	7	
+Dpc Gann Jombang	Jl. H. Abas Ibarahim Jajar, Kepuh Kembeng Peterongan Jombang, Kecamatan Peterongan	-7.53535	112.25835	7	
+DPC PDI Perjuangan Kabupaten Tuban	Jalan Teuku Umar 25, Tuban	-6.88334	112.04608	7	
+DPC PKB Kabupaten Pasuruan	Jalan Raya Bendungan 2, Pasuruan	-7.62514	112.86359	7	
+Kantor Madas Dpc Pamekasan	jl purba no 98 barurambat kota pamekasan, Kecamatan Pamekasan	-7.16564	113.48483	7	
+DPC Peradi Bojonegoro	Pertokoan Gajah Mada Indah Blok C 6 Jalan Gajah Mada Bojoneg	-7.16834	112.02778	7	
+Dpc Peradi Malang Rba	Jalan Kawi 29, Malang	-7.97800	112.62345	7	
+DPC PDI Perjuangan Kabupaten Jember	Jalan Supriyadi 54, Jember	-8.13527	113.73743	7	
+Dpc Golkar Ngawi	Jalan Yos Sudarso 34, Ngawi	-7.40973	111.44317	7	
+DPC Partai Demokrat Kabupaten Situbondo	Jl. Sucipto No.106, Situbondo	-7.69455	114.00972	7	
+DPC PBB Kota Blitar	Jalan Cilincing 3, Blitar Kota	-8.08031	112.16559	7	
+Kantor DPC PKB Kota Malang	Jl. Ketapang No.2, Malang Kota	-7.98893	112.62726	7	
+DPC PDI Perjuangan Kabupaten Lumajang	Jl. Soekarno Hatta No.117, Lumajang	-8.09813	113.23421	7	
+DPC Partai Gerindra Jember	Jalan Nusantara C/7, Jember	-8.18319	113.67870	7	
+DPC Tulungagung	Jalan Panglima Sudirman 8, Tulungagung	-8.05731	111.90619	7	
+DPC Pergerakan Sarinah Kota Probolinggo	Gubernur Suryo I 5, Probolinggo	-7.76024	113.20676	7	
+DPC "Dengok Pasar Cilik"	Dengok, Lamongan	-6.87406	112.30527	7	
+DPC Organda Tanjung Perak Surabaya	Jalan Prapat Kurung Selatan 5, Surabaya	-7.21094	112.73367	7	
+Kantor DPC PERADI	Jl. Basuki Rahmat No.38, Trenggalek	-8.05319	111.70689	7	
+DPC Partai Gerindra	Jl. Veteran No.60, Trenggalek	-8.05416	111.70490	7	
+Kantor DPC PPP Kab. Bangkalan	Jalan HOS Cokroaminoto 68a, Bangkalan	-7.02853	112.74292	7	
+DPC PPP kota mojokerto	Jalan Hasyim Asyari 4, Mojokerto	-7.46309	112.43340	7	
+DPC Tulungagung	Jalan Panglima Sudirman 8, Tulungagung	-8.06262	111.91353	7	
+Kantor DPC PKB Tulungagung	Jl. Letjend Suprapto No.112, Tulungagung	-8.06461	111.91515	6	
+Kantor DPC PPP Pamekasan	Jl. Bonorogo No.92, Pamekasan	-7.15752	113.49373	6	
+DPC GMNI Malang	Jalan Megan Sekolahan 25, Malang Kota	-7.98478	112.61449	6	
+DPC PPP Kab. Sidoarjo	Jalan Lingkar Timur 1, Sidoarjo	-7.45372	112.73866	6	
+DPC PERADI Kediri Raya	Griya Intan,Blok C. 01, Kediri Kota	-7.77733	111.99919	6	
+Kantor DPC PPP Jember	Jember	-8.17123	113.68750	6	
+DPC PDI Perjuangan Kabupaten Trenggalek	Jl. Mayjen Sungkono No.31, Trenggalek	-8.05626	111.69974	6	
+Kantor DPC PDI Perjuangan	Lamongan	-7.11408	112.40368	6	
+DPC PPP Kabupaten Ngawi	Jl. M.H. Thamrin No.11, Ngawi	-7.40433	111.44189	6	
+Kantor Dpc Pdi Perjuangan Kabupaten Kediri	Jl. Raya Kediri - Pare Simpang Lima Gumul No.1, Kediri Kabupaten	-7.81626	112.06702	6	
+PT. HM Sampoerna - DPC Office Banyuwangi	Jl. Banyuwangi - Jember KM. 15	-8.29467	114.30772	6	
+DPC PPP Surabaya	Jalan Adityawarman 87a, Surabaya	-7.29292	112.72926	6	
+SPPI III DPC Tanjung Perak	Jalan Tanjung Perak Barat 610, Surabaya	-7.19705	112.73180	6	
+DPC PPP Rembang	Jl. Rembang - Blora	-6.73047	111.35247	6	
+Kantor Dpc Pdi	Jalan Gajah Mada, Grobogan	-7.07575	110.88666	6	
+DPC Akmelindo Kab. Wonogiri	Jl. Ir. Sutami 2 No.23 , Rt.01 Rw.12, Keduringan, Giripurwo, Wonogiri	-7.81968	110.92456	6	
+Kantor Dpc Pdi	Banyuwangi	-8.21631	114.36739	6	
+Kantor DPC PDI Perjuangan Kota Kediri	Jl. Teuku Umar No.83, Kediri Kota	-7.81279	112.02311	6	
+Dpc Projo Kabupaten Probolinggo	Perum Griya Permai Blok A-13 Sidodadi, Probolinggo Kabupaten	-7.71672	113.49995	6	
+DPC PKB Jember	Jl. Danau Toba No.87, Jember	-8.15798	113.71458	5	
+IPPMI DPC Kabupaten Pasuruan	Purwosari Regency 2, Pasuruan	-7.59964	112.78315	5	
+JPKP Nasional DPC	Jl. HOS Cokroaminoto No.99, Bondowoso	-7.92157	113.83182	5	
+DPC Partai Gerindra Kabupaten Lamongan	Jl. Mastrip No.103, Lamongan	-7.12199	112.39170	5	
+Dpc Pdi Perjuangan Kabupaten Ponorogo	Ponorogo	-7.86268	111.50026	5	
+DPC PPP Jombang	Jl. Brigjen Katamso No.4, Jombang	-7.54554	112.23044	5	
+DPC PPP Bojonegoro	Jl. Panglima Polim No.61, Bojonegoro	-7.16719	111.87688	5	
+DPC PKB Pamekasan	Jl. Raya Panglegur, Pamekasan	-7.19944	113.47169	5	
+DPC Partai Demokrat Sragen	Jalan Ade Irma Suryani Nasution, Sragen	-7.42498	111.02366	5	
+DPC Gayungan Partai Perindo - Surabaya	Jalan Jemur Gayungan I 70, Surabaya	-7.32609	112.72861	5	
+DPC Gayungan Partai Perindo - Surabaya	Jl. Jemur Gayungan I/70, Surabaya	-7.30797	112.72382	5	
+DPC PCTA Indonesia Kabupaten Jombang	Jalan Mastrip 37, Jombang	-7.53271	112.26002	5	
+DPC PSI kecamatan Jati Kudus	59381, Kudus, Indonesia	-6.83319	110.88622	5	
+DPC Partai Gerindra Gresik	Jl. Sumatra Terminal GKB No. 1 Randuagung Kec. Kebomas, Gresik	-7.16915	112.58988	5	
+Kantor DPC PKB Bojonegoro	Jalan Basuki Rahmat, Bojonegoro	-7.16624	111.89014	5	
+DPC GMNI Pamekasan	jln raya teja timur pamekasan	-7.16442	113.44894	5	
+DPC PDIP Kabupaten Rembang	Jl. Rembang - Blora	-6.73414	111.35428	5	
+DPC PKB Kota Pasuruan	Pasuruan	-7.66272	112.90450	5	
+AKLI DPC Surabaya	Jl. Barata Jaya XX, Surabaya	-7.30251	112.75990	5	
+DPC PPP Kabupaten Madiun	RT.009/RW.003, Madiun	-7.58603	111.48411	5	
+Dpc Partai Gerindra	Sragen	-7.43147	111.00250	5	

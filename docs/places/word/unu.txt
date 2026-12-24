@@ -1,0 +1,17 @@
+Pendidikan Matematika Unugiri	Jalan A Yani 10, Bojonegoro	-7.16817	111.89300	9	
+UNUSA Kampus A	Jalan SMEA 57, Surabaya	-7.30442	112.73381	9	
+PIAUD Unugiri Bojonegoro	Jl. A. Yani 10 Bojonegoro 62115	-7.16800	111.89211	9	
+Prodi Statistika Unugiri Bojonegoro	Jl. Ahmad Yani, Bojonegoro	-7.16794	111.89262	9	
+UNUSA Campus B	Jl. Raya Jemursari No.57, Surabaya	-7.32296	112.73889	9	
+LPPM Unugiri	Jalan A Yani 10, Bojonegoro	-7.16800	111.89211	8	
+BSA Unugiri	Jalan Ahmad Yani 10, Bojonegoro	-7.16795	111.89227	8	
+Gis Bei Unusa	Surabaya	-7.32172	112.73977	8	
+Hukum Ekonomi Syariah Unugiri Bojonegoro	Jalan Ahmad Yani 10, Bojonegoro	-7.16815	111.89230	7	
+PBI Unugiri Bojonegoro	Bojonegoro	-7.15510	111.88400	7	f
+Sistem Komputer UNU Sunan Giri Bojonegoro	Jalan A Yani 10, Bojonegoro	-7.16761	111.89137	7	
+hmphes_unusunangiri	Jalan Ahmad Yani 10, Bojonegoro	-7.16800	111.89211	6	
+Himtik Unugiri Bojonegoro	Sukorejo, Bojonegoro	-7.16382	111.89067	5	
+pmb_unusida	Jalan Raya Lingkar Timur 1, Sidoarjo	-7.46695	112.73389	5	
+pmb_unusida	Jalan Raya Lingkar Timur 1, Sidoarjo	-7.45724	112.73695	5	
+HMP PGSD UNU Blitar	Jalan Masjid 22, Blitar	-8.09518	112.16492	5	
+PIAUD UNU Blitar	Jalan Masjid 22, Blitar Kota	-8.09501	112.16496	5	

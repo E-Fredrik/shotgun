@@ -1,0 +1,26 @@
+Cakra Frozen Food	Jl. Cokro Sukoanyar RT: 05, RW : 01, Malang Kabupaten	-7.98219	112.75412	9	f
+SD Islam Al Faqih Sukoanyar	Jl. Baran Sukoanyar No.27, Malang Kabupaten	-7.98808	112.74032	9	
+Millenium Cafe	Jl. Raya Jeru, RT.06/RW.06, Malang Kabupaten	-7.98731	112.75983	9	c
+Pp.baitul Mukhlasin	dekat Pondok Pesantren Baitul Mukhlasin, Jalan Desa Cokro, P	-7.98361	112.74893	8	
+Toko Rizky	Jl. Raya Jeru, RT.04/RW.06, Malang Kabupaten	-7.98590	112.75829	8	f
+Sekolah Menengah Pertama Negeri 1 Wajak	Jalan Raya Sukoanyar 504, Malang Kabupaten	-7.98170	112.75147	8	
+Gamma Grape Experience	Jl. Raya Sukoanyar, Cokro, Pakis, Malang Kabupaten	-7.98304	112.75397	7	
+Majelis Dzikir Segoro Qolbu	Mbaran Sukoanyar, Kecamatan Pakis	-7.98809	112.74274	7	m
+Rumah Baca Pertiwi	dusun nongkosongo, RT.25/RW.07, Malang Kabupaten	-7.99364	112.75220	6	
+bimbinganbelajarmalang	Jalan Raya Sumberingin 156, Malang Kabupaten	-7.99862	112.75204	6	
+Sumberingin Swimming Pool	Jalan, Malang Kabupaten	-7.99857	112.74500	6	
+CV. Asia Mandiri Malang	Jalan Raya Sumberingin 156, Malang	-7.99861	112.75204	6	
+Pemandian Sumberingin	Jl. Sumberingin, Malang Kabupaten	-7.99847	112.74493	5	
+Masjid Al Ihsan Baran	RT./rw/RW.04/06, Malang Kabupaten	-7.98457	112.74114	5	m
+legendahomemade_frozenfood	Jalan Cokro 2, Malang	-7.98107	112.75078	5	f
+Panti Asuhan Asy-Syarif Pakis	Malang Kabupaten	-7.98008	112.74552	5	
+Yayasan Pendidikan Omahsinau Manlook	Nongkosongo, Malang Kabupaten	-7.99282	112.75050	5	
+Sobat Snack and Craft	Jl. Dr. Sutomo, RT.9/RW.3, Malang Kabupaten	-7.98986	112.75958	5	f
+Fanni Salon	Jalan Sukoanyar Jl. Cokro Ruko Kav-3, Malang Kabupaten	-7.98506	112.75674	4	
+Embung Wringinsongo	Malang Kabupaten	-7.99466	112.74545	4	
+Cokro Car Wash	Jl. Raya Jeru No.183, Malang Kabupaten	-7.98311	112.75377	4	
+NS Beauty	Sukoanyar cokro gang sekolahan MI, Malang Kabupaten	-7.98157	112.74992	4	
+MIS Wahid Hasyim Pakis	Jl. Raya No. 01, Kel.Sukoanyar, Kec. Pakis, Malang Kabupaten	-7.98108	112.75061	4	
+Opang Pangkas Rambut	Jl. Raya Sukoanyar, RT.02/RW.02, Malang Kabupaten	-7.98234	112.75247	3	
+Sunaba Presto	Jalan Raya, Malang Kabupaten	-7.98438	112.75994	3	f
+Gubuk Arjuna	Baran, RT.5/RW.6, Malang Kabupaten	-7.98363	112.74165	3	

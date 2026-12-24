@@ -1,0 +1,5 @@
+Mie Jontor	Jalan Sidorejo - Ketuwan, Kecamatan Kedungtuban	-7.21080	111.51167	7	f
+PAUD Darma Pertiwi Wado	Unnamed Road, Blora	-7.20022	111.50096	5	
+Apotek Wado Husada	Blora	-7.20051	111.50446	5	h
+Masjid Al Huda	Jalan Jimbung, Kedung Tuban, Kemantren, Blora	-7.20522	111.50979	5	m
+BRI Unit Sidorejo	hub_cs_0821_83815507, Blora	-7.21225	111.51381	4	a

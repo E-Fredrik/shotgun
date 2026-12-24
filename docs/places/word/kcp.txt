@@ -1,0 +1,527 @@
+BCA Syariah KCP ULS Taman Pondok Indah Surabaya	Ruko Taman Pd. Indah, Blk. A No.16, Surabaya	-7.31400	112.69891	9	a
+Bank UOB KCP Coklat	Jl. Coklat No. 12 - 14, Surabaya	-7.23989	112.74016	9	a
+Bank Mandiri KCP Jembrana	Jl. Ngurah Rai No.77-79, Jembrana	-8.36059	114.62742	9	a
+Permata Bank KCP Majapahit Mojokerto	Jl. Majapahit No. 59, RT 02/RW 02, GCMJ+9RM Sentanan, Magers, Mojokerto	-7.46651	112.43204	9	
+BCA Syariah KCP Malang	Jl. Zainul Arifin No.78, Malang Kota	-7.98464	112.63366	9	a
+BCA KCP Krian	Jl. Kauman No.25, Sidoarjo	-7.41121	112.57599	9	a
+BCA KCP Kusumabangsa	Jl. Kusuma Bangsa No.35, Surabaya	-7.25401	112.74983	9	a
+BCA KCP Pandaan	Jl. RA. Kartini No.2, Pasuruan	-7.65619	112.69626	9	a
+Bank Mandiri KCP Tuban	Jl. Basuki Rachmad No.75, Tuban	-6.89973	112.06207	9	a
+Bank BRI KCP Batu	Jalan panglima sudirman 19, Batu	-7.86989	112.52300	9	a
+BCA KCP Kepanjen	Jl. Jend. Yani Jl.Pahlawan No.99, Malang Kabupaten	-8.12692	112.57130	9	a
+BCA KCP Sragen	Jl. Sukowati No.185, Sragen	-7.42820	111.01668	9	a
+BCA KCP Kertajaya Indah	Jl. Manyar Kertoarjo No.95, Surabaya	-7.28015	112.77198	9	a
+BCA KCP Trenggalek	Jl. Panglima Sudirman No.27, Trenggalek	-8.05216	111.70885	9	a
+BCA KCP Singosari	Jl. Raya Singosari No.91 A, Malang Kabupaten	-7.89035	112.66821	9	a
+BCA Syariah KCP ULS Kapas Krampung	Jl. Kapas Krampung No.126-126 A-B, Surabaya	-7.24954	112.76092	9	a
+BCA KCP Mojosari	Jl. Hayam Wuruk No.17, Mojokerto Kabupaten	-7.51844	112.55891	9	a
+Permata Bank KCP Kartini Gresik	Jalan RA Kartini No. 236, Kab. Gresik	-7.16762	112.64425	9	a
+BCA KCP Kas Sudirman	Jl. Jend. Sudirman No.85/87, Banyuwangi	-8.21216	114.37185	9	a
+BNI KCP Porong	Jl. Bhayangkari No.674, Sidoarjo	-7.53943	112.68216	9	a
+Bank Jatim KCP Rajawali	Jl. Rajawali No.12, Surabaya	-7.23586	112.73625	9	a
+ATM UOB - UOB KCP Perak Timur	Ruko Tanjung Perak, Jl. Perak Timur No. 42, Kel. Perak Timur, Surabaya	-7.23012	112.72971	9	a
+Bank UOB KCP Raden Saleh	Jl. Raden Saleh No. 8-A, Kel. Bubutan, Kec. Bubutan, Surabaya	-7.25104	112.73454	9	a
+ATM UOB - UOB KCP Kapas Krampung	Jl. Kapas Krampung 55 B, Surabaya	-7.24919	112.76113	9	h
+BCA KCP Bondowoso	Jl. KH. Wahid Hasyim No.63, Bondowoso	-7.91284	113.82987	9	a
+Mandiri Taspen KCP Negara	Jl. Ngurah Rai No.117B, Jembrana	-8.36066	114.63014	9	a
+BCA KCP Wonogiri	Jl. Jend. Sudirman No.233, Wonogiri	-7.81818	110.92280	9	a
+BCA KCP Tidar	Jl. Tidar No.109, Surabaya	-7.25692	112.72283	9	a
+KCP BRI Bawangan Ploso	Jl. Raya Ploso - Babat, Jombang	-7.44574	112.22480	9	a
+Bank Jatim KCP Kerek	Jl. Raya Kerek - Montong, Tuban	-6.89731	111.88533	9	a
+BTN KCP Negara	Jalan Gusti Jl. Ngurah Rai, Jembrana	-8.36078	114.63195	9	a
+Bank BNI KCP Batu	Jalan Dewi Sartika, Temas, Kec. Batu	-7.88447	112.52967	9	a
+BCA KCP Tumpang	Jl. Raya Tumpang No.1, Malang Kabupaten	-8.00774	112.76040	9	a
+BCA KCP Joyoboyo	Jl. Joyoboyo No.34, Kediri Kota	-7.81959	112.01903	9	a
+BCA KCP Kyai Tamin	Jl. Kyai Tamin No.110, Malang Kota	-7.98914	112.63428	9	a
+BCA KCP Ambulu	Jl. Manggar No.11, Jember	-8.34756	113.60520	9	a
+BNI KCP Kenjeran	Jl. Raya Mulyosari No.128A, Surabaya	-7.26404	112.79554	9	a
+BCA KCP Sampang	Jl. KH Wahid Hasyim No.17, Sampang	-7.18779	113.24176	9	a
+BCA KCP Bojonegoro	Jl. Mastrip No.72, Bojonegoro	-7.14808	111.87600	9	a
+BCA KCP Pucang Anom	Jl. Pucang Anom Tim. No.18, Surabaya	-7.28227	112.75568	9	a
+Bank Mandiri KCP Gubeng	Jalan Kalimantan 10, Surabaya	-7.27123	112.74957	9	a
+Bank UOB KCP Mojokerto	Jl. Mojopahit 55-57, Mojokerto	-7.46648	112.43200	9	a
+Bank Mandiri KCP Madiun Sudirman	Jl. Panglima Sudirman No.42a, Madiun	-7.63105	111.52339	9	a
+BCA KCP Trunojoyo	Jl. Trunojoyo No.145, Jember	-8.17543	113.69526	9	a
+Bank BTN KCP Mulyosari	Jl. Raya Mulyosari No.82 82A, Surabaya	-7.26282	112.79543	9	a
+Bank BTN KCP Ponorogo	Jalan Soekarno Hatta, Banyudono, Kec. Ponorogo	-7.85819	111.46886	9	a
+Bank Mandiri KCP Sultan Agung	Jl. Sultan Agung No.82, Jember	-8.17026	113.69828	9	a
+BCA KCP Lumajang	Jl. Panglima Besar Sudirman No.27, Lumajang	-8.13172	113.22321	9	a
+Bank BCA Kcp Bangil	Komp. Psr. Ry. Untung Suropati Stad, Jl. Nusantara No.Blok A, Pasuruan Kabupaten	-7.59898	112.78524	9	a
+BCA KCP Rungkut Mapan	Raya Rungkut Mapan / Yakaya, Jl. Rungkut Mapan Utara No.09 B, Surabaya	-7.33158	112.77420	9	a
+BTPN KCP Bangkalan	Jl. Trunojoyo No.1, Bangkalan	-7.02527	112.75140	9	a
+BRI KCP Panjerejo	Jl. Raya Demuk-Kalangan, Tulungagung	-8.13205	112.01511	9	a
+Permata Bank KCP Ahmad Yani Sidoarjo	Jl. Ahmad Yani No. 43 C, Kab. Sidoarjo	-7.44945	112.71848	9	
+BTN KCP Wonogiri	Jl. Jend. Sudirman No.148, Wonogiri	-7.82323	110.92155	9	a
+BCA KCP Juwana	Kompleks Pertokoan Plaza Juwana, Jl. P. Sudirman No.16 No. 1, Pati	-6.71944	111.14590	9	a
+BCA KCP Tanggul	Jl. PB.Sudirman No.40, Jember	-8.16234	113.44929	9	a
+Permata Bank KCP Slompretan Surabaya	Jalan Slompretan No. 38-40, QP5R+W7X, Bongkaran, Kec. Pabean	-7.24015	112.74074	9	a
+Bank Jatim KCP Kertosono	JL. S Jl. Supriadi No.29, Nganjuk	-7.59180	112.10755	9	a
+BCA KCP A. Yani	Jl. Jenderal Ahmad Yani No.208, Surabaya	-7.33431	112.72964	9	a
+BTPN KCP Gresik	Jl. Dr. Soetomo No.118, Gresik	-7.16432	112.64126	9	a
+Bank Mandiri KCP Surabaya Tembok Dukuh	Jl. Tembok Dukuh No.64, Surabaya	-7.25527	112.72398	9	a
+BTN KCP Pamekasan	Jl. Stadion No.53, Pamekasan	-7.15879	113.48708	9	a
+Bank Syariah Indonesia KCP Malang Pasar Besar	Jl. Pasar Besar No.138, RT.004/RW.003, Malang Kota	-7.98697	112.63528	9	a
+Bank BTPN KCP Tulung Agung	Nirwana Plaza, Jl. Supriadi No.69A, Tulungagung	-8.07326	111.90398	9	a
+BCA KCP Klampis	Ruko Sinar Galaxi, Jl. Klampis Jaya No.92-94, Surabaya	-7.28421	112.77646	9	a
+Bank BNI KCP Mojosari	Jalan Hayam Wuruk, Rw. III, Wonokusumo, Mojokerto Kabupaten	-7.52067	112.56517	9	a
+BCA KCP Kas Sawojajar	Ruko WOW, Sawojajar Mas No.52/53 Blok A, Malang Kota	-7.98041	112.65432	9	a
+BCA KCP Pakuwon City	Pakuwon Town Square Blok AA2/3, Jl. Kejawan Putih Tambak, Surabaya	-7.27711	112.80477	9	a
+Bank BJB KCP Sidoarjo	Jalan Pahlawan 15, Sidoarjo	-7.38416	112.72868	9	a
+BCA KCP Mojopahit	Jl. Mojopahit No.222, Mojokerto	-7.46909	112.43184	9	a
+BCA KCP Galunggung	Jl. Galunggung No.65 11 dan 65/A1, Malang Kota	-7.96740	112.61342	9	a
+BCA KCP Kas Graha Niaga	Komplek Ruko Graha Niaga, Jl. Brigjend Katamso No.19 Blk C-7, Sidoarjo	-7.35000	112.75261	9	a
+BTN KCP Tulungagung	Panglima Sudirman Trade Center, Komplek Pertokoan Jl. Hasanu, Tulungagung	-8.05599	111.90655	9	a
+BCA KCP Lawang	Jl. Thamrin No.8, Malang Kabupaten	-7.83510	112.69681	9	a
+BCA KCP Pasar Kliwon	Jl. Jend. Sudirman Jl. Ps. Kliwon No.128, Kudus	-6.80393	110.85501	9	a
+BCA KCP Makro Pepelegi	Kompleks Makro, Permai Blok R, Jl. Pepelegi Indah Jl. Pd. Ma, Sidoarjo	-7.36905	112.72594	9	a
+Bank Mandiri KCP Surabaya Lidah Wetan	No.139 A, Jl. Raya Lidah Wetan, Surabaya	-7.30689	112.66449	9	a
+Bank Mandiri KCP Rembang	Jl. Pemuda No.42, Rembang	-6.71432	111.34346	9	a
+BCA KCP Cepu	Jl. Diponegoro No.14, Blora	-7.14387	111.59313	9	a
+BCA KCP Rembang	Jl. Pemuda No.3 C, Rembang	-6.71122	111.34186	9	a
+BCA KCP Semarang	Jl. Semarang No.14 blok B, Surabaya	-7.24916	112.73177	9	a
+BCA KCP Genteng	Genteng - Temuguruh No.119, Banyuwangi	-8.36353	114.14966	9	a
+BRISyariah KCP Mojoagung	Jalan Raya gambiran 140, Jombang	-7.56975	112.33711	9	
+Bank Jatim KCP Sedayu	No Jl. Raya Pahlawan No.3, Gresik	-6.99292	112.56398	9	a
+Permata Bank KCP Merdeka Blitar	Jl. Merdeka No. 165, Kepanjen Kidul, Kota Blitar	-8.09884	112.16184	9	a
+ATM BCA KCP Prapen	Jl. Raya Prapen, Surabaya	-7.31168	112.75704	9	a
+BCA KCP Tunjungan	Jl. Tunjungan No.36, Surabaya	-7.25800	112.73798	9	a
+BCA KCP Citraland	Citraland, Gateway Junction, Jl. Ruko No.1&2 Blok TL06, Surabaya	-7.29460	112.65460	9	a
+Bank Jatim KCP Benowo	Jl. Raya Sememi Jaya No.1, Surabaya	-7.24709	112.63766	9	a
+Bank BRI KCP Dhoho	Jl. Brawijaya No.40 Blk A 1-2, Kediri Kota	-7.81363	112.00967	9	a
+BCA KCP Juanda	Komplek Surya Permata Inti, Jl. Raya By pass Juanda B1-2, Sidoarjo	-7.38162	112.75390	9	a
+Bank Mandiri KCP Pati Karaban	KM 10 No, Jl. Pati-Kayen No.19A	-6.84173	111.01019	9	a
+Bank Jatim KCP Bangil	Jl. Patimura No.442, Pasuruan Kabupaten	-7.59707	112.77644	9	a
+Bank BNI 46 KCP Muncar	Jl. Raya Muncar No.6, Banyuwangi	-8.43440	114.33611	9	a
+BCA KCP Kas Pondok Mutiara	Komplek Komp. Ruko Pd. Mutiara, Sidoarjo	-7.44862	112.70244	9	a
+BCA KCP Pamekasan	Jl. Jokotole No.4, Pamekasan	-7.16078	113.48409	9	a
+Bank Jatim KCP Panggul	Jl. Panji Nawangkung, Trenggalek	-8.24708	111.45410	9	a
+BCA KCP Caruban	Jl. Raya No.173, Madiun	-7.54826	111.65814	9	a
+Bank BRI KCP Malang Martadinata	Jl. Laksamana Martadinata No.80, Malang Kota	-7.99073	112.63372	9	a
+BCA KCP Kedungdoro	Jl. Kedung Doro No.118, Surabaya	-7.26787	112.72919	9	a
+BCA KCP Kas Pakuwon Trade Center	Terrace, Jl. Pakuwon Trade Center Jl. Puncak Indah Lontar II, Surabaya	-7.29123	112.67459	9	a
+BCA KCP Kas Kencong	Jl. Diponegoro No.54, RT.01/RW.02, Jember	-8.27716	113.37348	9	a
+KCP Bank BCA Kenjeran	Jl. Kenjeran, Surabaya	-7.25747	112.79449	9	a
+BCA KCP Ngunut	Jl. Raya Ngunut I No.100, Tulungagung	-8.10379	112.00842	9	a
+BCA KCP Ponorogo	Rk. Gajah Mada, Jl. Gajah Mada No.12, Ponorogo	-7.87171	111.47076	9	a
+BCA KCP Magetan	Jl. A. Yani No.25 B, Magetan	-7.65397	111.32711	9	a
+Permata Bank KCP Bojonegoro Untung Suropati	Jl. Untung Suropati No.25, Bojonegoro	-7.15913	111.88027	9	a
+BCA KCP Kas Citra Harmoni	Jl. Citra Harmoni No.Kav 30 Blok. RKG, Sidoarjo	-7.37244	112.64993	9	a
+BCA KCP Sukun	Jl. S. Supriadi No.65, Malang Kota	-7.99248	112.62094	9	a
+Bank BRI KCP Unit Solokuro	Jalan Raya, Lamongan	-6.91663	112.34970	9	a
+BTPN KCP Bojonegoro	Jl. Teuku Umar No.113, Bojonegoro	-7.15267	111.88506	9	a
+Bank KB Indonesia - KCP Lamongan	Ruko ltc No.A32, Lamongan	-7.11417	112.40806	9	a
+Bank Mandiri KCP Bangkalan	Bangkalan	-7.04267	112.73809	9	a
+Bank Jatim KCP Balung	Jl. Ambulu, Jember	-8.27810	113.53671	9	a
+BCA KCP Wates	Jl. Raya Tawang No.212, Kediri Kabupaten	-7.92219	112.12666	9	a
+BTPN KCP Bondowoso	Jl. Jend. A. Yani No.73, RT.05/RW.06, Bondowoso	-7.91996	113.81862	9	a
+PT Bank Mandiri (Persero), Tbk - KCP Gresik Menganti	Jl. Sidowungu 06, Gresik	-7.29980	112.61303	8	a
+BCA KCP Kas Turen	Raya P Sudirman No.A15, Malang Kabupaten	-8.16865	112.69110	8	a
+Bank Jatim KCP Maospati	Jl. Marsma TNI Anumerta R. Iswahjudi No.4, Magetan	-7.59972	111.43815	8	a
+Panin Bank KCP Rembang	Jl. Dr. Wahidin, Rembang	-6.70656	111.34028	8	a
+Bank Muamalat KCP Kediri Tulungagung	Ruko Panglima Sudirman, Jl. Hasanudin No.2 Blok C, Tulungagung	-8.05599	111.90578	8	a
+Bank Jatim KCP Dringu	Jalan Raya, Probolinggo	-7.76907	113.24906	8	a
+Bank Jateng KCP RSU Wonogiri	Jl. Jenderal Ahmad Yani No.40, Wonogiri	-7.80449	110.91558	8	a
+BCA KCP Sumberpucung	Jl. Jend. Sudirman No.183, Malang Kabupaten	-8.15636	112.47842	8	a
+BTN KCP Jombang	Jl. KH. Wahid Hasyim No.79, Jombang	-7.54850	112.23652	8	a
+BCA KCP Kraksaan	Jl. Raya Panglima Sudirman No.99 B, Probolinggo	-7.76102	113.41779	8	a
+BCA KCP Blimbing	Jl. Ahmad Yani No.183, Malang Kota	-7.93836	112.64362	8	a
+Bank Syariah Indonesia KCP Tulungagung Sudirman	Jl. Panglima Sudirman No.94, Tulungagung	-8.06226	111.90728	8	a
+BCA KCP Muliosari	Jl. Raya Mulyosari No.56 364 A Blok Z, Surabaya	-7.27097	112.79675	8	a
+Atm Bsi Kcp Surabaya Klampis	Jl. Klampis Jaya No.10A, Surabaya	-7.28806	112.77577	8	a
+Bank Mandiri KCP Kediri Gringging	Jl. Raya Wonoasri, Kediri Kabupaten	-7.74636	111.96700	8	a
+BNI Syariah KCP Mikro Kepanjen	Jl. Ahmad Yani, Malang Kabupaten	-8.12969	112.57025	8	a
+BCA KCP Margorejo	Jl. Margorejo Indah No.16, Surabaya	-7.31686	112.73631	8	a
+BNI 46 KCP Rembang	Jl. Pemuda No.51, Rembang	-6.72504	111.34910	8	a
+KCP Genteng Kali	Jl. Genteng Besar No.26, Surabaya	-7.25885	112.74215	8	a
+Bank BRI KCP Kertosono	Jl. Panglima Sudirman No.87, Nganjuk	-7.60090	112.09822	8	a
+Mandiri KCP Genteng	Jl. Gajah Mada No.253, Banyuwangi	-8.36435	114.14684	8	a
+BNI KCP Pare	Jl. Pahlawan Kusuma Bangsa No.5, Kediri Kabupaten	-7.76123	112.17957	8	a
+BNI KCP Kalitidu	Jl. Raya Bojonegoro-Cepu Km 14.5 No. 143, Kec. Kalitidu	-7.13068	111.76850	8	a
+BNI Syariah KCPS Rajawali	Jalan Rajawali 16, Surabaya	-7.23473	112.73365	8	a
+Bank BTPN KCP Jatirog... 8829786066	Jl. Raya Tim. No.120, Tuban	-6.88604	111.65882	8	a
+Bank BCA KCP Sungkono	No.4-6, Komp. Darmo Park I Jl. Mayjen Sungkono, Surabaya	-7.29117	112.71726	8	a
+KCP BRI Mojokerto Kota	Jl. Bhayangkara No.103, Mojokerto	-7.47186	112.43873	8	a
+BTPN KCP. Ambulu	Jalan Raya Suyitman 99, Jember	-8.34383	113.60613	8	a
+BTN KCP Kamal	Jl. Jend. A. Yani, Bangkalan	-7.12530	112.71935	8	a
+Bank Jateng KCP Kota Purwodadi	Jl. A. Yani No.298, Grobogan	-7.07821	110.89130	8	a
+BCA Syariah KCP Banyuwangi	Jl. Jend. Sudirman No.85 - 87, Banyuwangi	-8.21213	114.37169	8	a
+BTPN KCP Pamekasan	Jl. Jend. Sudirman No.11, Pamekasan	-7.16180	113.48312	8	a
+Bank Jatim KCP Kademangan	Jl. Raya Trisula No.14, Blitar Kabupaten	-8.14479	112.14445	8	a
+BNI KCP Kauman Ngoro Jombang	Jl. Bupati Ismail No.38, Jombang	-7.69176	112.26914	8	a
+BRI KCP Rampal	Jalan Sudirman Kav. 10-11, 71, Malang Kota	-7.98379	112.62176	8	a
+Bri Syariah Kcp Genteng	Jl. KH. Wahid Hasyim No.11, Banyuwangi	-8.36401	114.14628	8	a
+BCA KCP kertajaya	Jalan Raya Kertajaya 35, Surabaya	-7.27750	112.75258	8	a
+Bank BCA KCP Sumenep	Jl. Trunojoyo No.146, Sumenep	-7.01449	113.85822	8	a
+BCA KCP Kertopaten	Jl. Pegirian No.114, RT.007/RW.10, Surabaya	-7.23526	112.74347	8	a
+Bank Jatim KCP Mojosari	Jl. Airlangga, Mojokerto Kabupaten	-7.52220	112.55690	8	a
+KCP3 TAM Tanjunganom	Pule, Tanjunganom, Kec. Tanjunganom, Kab. Nganjuk	-7.63318	112.01782	8	a
+Permata Bank KCP Sudirman Pasuruan	Jl. Panglima Sudirman No. 34 E, Kota Pasuruan	-7.65462	112.89835	8	a
+ATM UOB - UOB KCP Sidoarjo	Jl. Jend. Achmad Yani 40 J, Sidoarjo	-7.45100	112.71766	8	
+ATM UOB - UOB KCP Mayjen. Sungkono	Komp. Darmo Park I Blok III-A No. 7-8, Jl. Mayjend. Sungkono	-7.29087	112.71761	8	
+Permata Bank KCP Raya Darmo Surabaya	Jl. Raya Darmo No. 73, Keputran, Tegalsari, Kota Surabaya	-7.28589	112.73978	8	a
+Bank UOB KCP Rungkut	Jl. Rungkut Kidul Industri No. 62, Surabaya	-7.33079	112.76575	8	a
+Permata Bank KCP MERR Surabaya	Ruko Icon 21, Jalan Dr. Ir. Soekarno (MERR II C) Kavling S-0	-7.29071	112.78065	8	a
+Bank UOB KCP Kedungdoro	Jl. Kedungdoro 155 D, Surabaya	-7.26436	112.73092	8	
+Bank UOB KCP Gresik	Jl. Usman Sadar No. 84, Gresik	-7.15623	112.64922	8	
+Permata Bank KCP WR Supratman Tulungagung	Jalan WR Supratman No. 107, WWV2+H3C Kenayan, Tulungagung Re, Kab. Tulung Agung	-8.05880	111.90000	8	a
+ATM UOB - UOB KCP Sutan Syahrir	Jl. Sutan Syahrir No. 51, Kel. Sukoharjo, Kec. Klojen, Malang	-7.98688	112.63068	8	a
+ATM UOB - UOB KCP Palur	Jl. Raya Palur No. 59, Palur, Karanganyar, Solo, Surakarta	-7.56625	110.86390	8	a
+Permata Bank KCP Palur Karanganyar	Jalan Palur No. 37, RT 05, RW 02, CVM8+PG4 Ngringo, Kab. Kar	-7.56577	110.86633	8	
+Permata Bank KCP A. Yani Kepanjen	Jl. A. Yani No. 80A, RT 06/RW 02, VHC9+2V5 Kepanjen, Kab. Malang	-8.12997	112.56973	8	a
+Permata Bank KCP Pesona Intan Banyuwangi	Ruko Pesona Intan 2, Panglima Besar Sudirman No.4, Penganjur, Kab. Banyuwangi	-8.21532	114.36533	8	
+Permata Bank KCP Sutorejo Surabaya	Jalan Raya Mulyosari Blok PFF No. 76, Kota Surabaya	-7.26896	112.79622	8	a
+BNI Syariah KCP Madiun	Jalan Panglima Sudirman 64, Madiun	-7.63116	111.52557	8	
+BCA KCP Ploso	Pasar Daerah Ploso, Jl. Raya Ploso - Babat No.30, Jombang	-7.45285	112.22674	8	a
+Mandiri KCP Surabaya Rengel	Ruko Rengel Indah 9-10 Jalan Raya Rengel, Kec. Rengel, Tuban	-7.06893	111.99182	8	a
+Bank Raya KCP Sidoarjo	Jl. H Sunandar P Sudarmo, Kel. Larangan, Kec. Candi, Ruko Ta	-7.46743	112.71326	8	a
+BCA KCP Kas Delta Plaza	Plaza Surabaya, Jl. Pemuda No.33/37	-7.26511	112.74903	8	a
+Bank BTN KCP Syariah Probolinggo	Ruko Grand Soetta, Jl. Soekarno - Hatta No.Kav 1, RW.2, Probolinggo	-7.75337	113.20966	8	a
+ATM Batara KCP Mojokerto	JL. Majapahit, No. 130 - 134, Blok. 1 - 2, Mojokerto Kota	-7.46758	112.43245	8	a
+BCA KCP Benowo	Komplek, Jl. Gading Mutiara Permai Jl. Raya Kepatihan Blok A, Gresik	-7.23713	112.60440	8	a
+Bank Mandiri KCP Kediri Pemuda	Jl. Pemuda No.20, Kediri Kota	-7.81321	112.02022	8	a
+BSI KCP Mojokerto Gajah Mada	Jl. Gajah Mada No.60, Mojokerto Kota	-7.46420	112.43939	8	a
+Bank Mandiri KCP Banyuwangi	Jalan Doktor Wahidin Sudiro Husodo No.2, Banyuwangi	-8.21333	114.37594	8	a
+Bank BRI KCP Wlingi	Jl. Bromo No.5, Blitar	-8.07834	112.32618	8	a
+BCA KCP Balung	Jl. Ambulu No.32, Jember	-8.27788	113.53596	8	a
+Bank BRI KCP lamongan	Jalan Basuki Rahmat 84, Lamongan	-7.11994	112.40952	8	a
+Bank Mandiri KCP Pamekasan	Jl. Jokotole No.115, Pamekasan	-7.16145	113.49073	8	a
+BCA KCP Wlingi	Jl. Urip Sumoharjo No.45, Blitar Kabupaten	-8.08476	112.32196	7	a
+Panin Bank KCP Krian	Jl. Imam Bonjol, Sidoarjo	-7.41116	112.57648	7	a
+BCA KCP Pakuwon Square	Jl. Mayjen Yono Soewoyo No.5 AK 2, RW.6, Surabaya	-7.29492	112.67535	7	a
+Mandiri ATM KCP Probolinggo Kraksaan	Jl. Raya Panglima Sudirman, Probolinggo	-7.76045	113.42446	7	a
+BCA KCP Gunungsari	Jl. Gunungsari No.5-7 blok G, Surabaya	-7.30644	112.72334	7	a
+BTN KCP Ngawi	Jl. Yos Sudarso No.59, Ngawi	-7.40859	111.44353	7	a
+Bank Mandiri KCP Surabaya Kembang Jepun	Jalan Kembang Jepun 168-170, Surabaya	-7.23687	112.73892	7	a
+KB Bukopin KCP Lumajang	Jl. Panglima Besar Sudirman No.27, Lumajang	-8.13201	113.22289	7	a
+Bni KCP Rmi	Jalan Bratang Binangun, Surabaya	-7.29551	112.76003	7	a
+Bank Jatim KCP Lidah Kulon	Jl. Raya Lidah Wetan, Surabaya	-7.30598	112.66060	7	a
+Bank Jatim KCP Ngadiluwih	Jl. Raya Ngadiluwih, Kediri Kabupaten	-7.89035	111.99517	7	a
+Bank Muamalat KCP Surabaya Jombang	Jl. Presiden KH. Abdurrahman Wahid No.18 A, Jombang	-7.53854	112.24438	7	a
+Bank Mandiri KCP Surabaya Pasar Turi	Pusat Grosir Surabaya, Lt. 1, Blok B-3 No. 5-10, Jl. Dupak N	-7.24670	112.73268	7	a
+Kcp Bpjs Ketenagakerjaan Pati	Pati	-6.74503	111.04176	7	
+Mandiri ATM KCP Surabaya Tunjungan Plaza	Jl. Basuki Rahmat No.2, Surabaya	-7.26257	112.74052	7	a
+BCA KCP Besuki	Jl. Raya Besuki No. 13, Kec. Besuki, Kab. Situbondo 68356, B	-7.73537	113.68738	7	a
+BRI KCP Sumberrejo	Jalan Raya Sumberrejo 126 (Jalan Nasional Rute 20), Desa Sum	-7.17807	111.99816	7	
+Bank Syariah Indonesia KCP Lamongan Babat	Jalan Raya 219, Lamongan	-7.10244	112.16982	7	a
+Bank Syariah Mandiri KCP Babat WhatsApp:083161811440	Jl Raya Jombang Babat, Lamongan	-7.10879	112.16054	7	a
+BRI KCP Babat Cs_0811342428	Jl Raya Babat No 227, Lamongan	-7.10913	112.16459	7	a
+Bank Mandiri Kcp Kudus Undaan WhatsApp:083161811440	Jl raya undaan kudus	-6.85377	110.86517	7	a
+Bank BRI KCP Junrejo	Jl. Mojorejo, Batu, Jawa Timur	-7.91974	112.59353	7	a
+BCA KCP Kas Universitas Brawijaya	Jl. Veteran, Gedung Kuliah Bersama Universitas Brawijaya, Malang	-7.95184	112.61278	7	a
+BRI KCP Turen	Jl. Panglima Sudirman No. 4, Malang	-7.96305	112.63898	7	a
+BTN KCP - Jombang | O83187065050	Jl. KH. Wahid Hasyim No.79, Jombang	-7.54351	112.24242	7	a
+BCA KCP Ngoro WhatsApp:087878229292	Jln. industri No. 3, Moxer	-7.55940	112.62231	7	a
+BCA KCP Kertosono WhatsApp:087878229292	Jl. Am Yani No. 114, Nganjuk	-7.59889	112.10615	7	a
+Bank Syariah Mandiri KCP Sragen	Jl. Raya sukowati no.110 sragen	-7.42876	111.01329	7	
+BANK BTN KCP PATI Cs_083187065050	Jalan P. Sudirman No. 88, Pati	-6.75212	111.03436	7	
+Bank Mandiri KCP Pati WhatsApp:083161811440	Pati	-6.75098	111.03068	7	a
+KCP BRI Basuki Rahmat, Malang	Jalan Basuki Rahmat No. 22.C, Malang	-7.97905	112.62975	7	a
+BCA KCP Kas Pujon	Jl. Brigjen Abdul Manan, No 34, Malang	-7.84402	112.47085	7	a
+BCA KCP Kas Graha Niaga Citra	Ruko Graha Niaga Citra No 3/4,Jl. Raya Tambak Kemeraan, Kabupaten Sidoarjo	-7.40765	112.58434	7	a
+Bank Syariah Mandiri KCP MOJOSARI WhatsApp:083161811440	Jl.BRAWIJAYA no 27, MOJOSAaRI	-7.52042	112.56529	7	a
+Bank Syariah Mandiri KCP Mojokerto	Jl.Gajah Mada No 60, Mojokerto	-7.46674	112.43933	7	a
+BRI KCP SINGOSARI Cs_0811342428	JLN Raya Singosari No 8, Malang	-7.91255	112.64231	7	a
+Bank BRI KCP RSSA WhatsApp 085691102639	Jl. Jaksa Agung Suprapto, Malang	-7.97228	112.63187	7	a
+Bank BRI KCP Galunggung Cs_0811342428	Jalan Galunggung No. 58-I, Malang	-7.96775	112.61372	7	a
+BCA KCP Kas Cempaka Mas	Jl. Sukarno Hatta, No C/5, Jombang	-7.53694	112.25140	7	a
+Mandiri KCP Jombang Cs_0811342019	jl. Merdeka no.67, jombang	-7.54097	112.24364	7	a
+Mandiri KCP Bojonegoro - Tlp_083177746888	Jl. Teuku Umar No.47 B, Kadipaten, Kec. Bojonegoro, Kabupaten Bojonegoro	-7.25291	111.77198	7	a
+Bank BTN KCP Pati Cs_083187065050	jl. Panglima Sudirman No. 88, Pati	-6.74640	111.03642	7	a
+BRI KCP CEWENG 0811342428	☎️0811342428,Mojosongo, Jombang	-7.57155	112.23618	7	
+BCA KCP Kas Jayanegara	Jl. Jayanegara No 30 C, Mojokerto	-7.48662	112.43974	7	a
+BCA KCP Ngawi WhatsApp:087878229292	Jl. Sultan Agung 52, Ngawi	-7.39708	111.44683	7	
+BCA KCP Kas Karangploso	Jl. Panglima Sudirman Kav. 4, No 14, Malang	-7.89368	112.59491	7	a
+KCP BRI Pasar Besar Cs_O811342428	☎️0811342428 jl. pasar besar, malang	-7.98587	112.63071	7	a
+BRI KCP Rampal	Jl Patimura, Malang	-7.95668	112.67786	7	a
+BNI KCP Pandaan	Jalan Raya Kasri 49, Pasuruan	-7.64980	112.68871	7	a
+Bank BCA KCP Porong WhatsApp:087878229292	Jalan Porong Raya	-7.52821	112.70104	7	a
+BTN KCP Pasuruan - Cs_083187065050	Jl. Panglima Sudirman No.14, Pasuruan	-7.64972	112.90100	7	a
+BCA KCP Margomulyo l Whatshapp 0817168934	Jl. Margomulyo No. 9 Blok AA 11-12, Balongsari, Surabaya	-7.64598	112.89469	7	a
+Bank BRI KCP Banyuputih l Whatshapp 08174800330	Jl. Raya Banyuwangi, Situbondo	-7.78156	114.29855	7	a
+BCA KCP Kas Pagerwojo	Perumahan Ruko Bina Karya Sentosa, Jl Raya Pagerwojo Unit 2, Sidoarjo	-7.44168	112.71353	7	a
+Darmawisata Indonesia Tour & Travel - KCP. Sidoarjo	Jalan Diponegoro Nomor 91 A-B, Sidoarjo	-7.45264	112.71511	7	
+BCA KCP Sun City WhatsApp:087878229292	Jalan Pahlawan No. 1, Sidoarjo	-7.45280	112.71108	7	a
+BRI KCP Sidoarjo Kota Cs_0811342428	Jl. Mojopahit No.11, Sidoarjo	-7.44948	112.70898	7	
+BCA KCP Kas Bukit Palma	Ruko Palma Galeria II RA 3/01, Jl. Alas Malang Bukit Palma, Surabaya	-7.26191	112.63598	7	a
+BCA KCP Kas Manukan Tama	Jl. Manukan Tama, 45 M/3, Kota Surabaya	-7.26635	112.66665	7	a
+BRI KCP Manukan Tama	Jl. Manukan Tama, Surabaya	-7.26414	112.66730	7	a
+BRI Syariah - KCP HR Muhammad Cs_085134080129	Jl. Bukit Darmo Boulevard 2 B, Surabaya	-7.28118	112.68440	7	a
+BCA KCP Kas G Walk	Ruko Taman Gapura B/7, Surabaya	-7.28735	112.65579	7	a
+BCA KCP Kas Menganti	Jl. Menganti Sidowungu, Kabupaten Gresik	-7.29639	112.60107	7	a
+KCP BRI Unit Wiyung Cs_0811342428	Raya Wiyung, Surabaya	-7.31154	112.68707	7	a
+Bank Mandiri KCP Surabaya Wiyung WhatsApp:083161811440	Jalan Raya Menganti, Surabaya	-7.30799	112.68898	7	a
+BCA KCP Kas Kebraon	Jl. Griya Kebraon Selatan Blok GC 01,Kel Kebraon, Kota Surabaya	-7.33280	112.70117	7	a
+BNI KCP Sepanjang l Whatshapp 0816868673	Ruko town house Sepanjang Kalijaten, Taman, Sidoarjo	-7.34061	112.70781	7	a
+BCA KCP Kas Dukuh Kupang	Jl. Dukuh Kupang, No 67, Surabaya	-7.28333	112.71629	7	a
+BTN KCP Surabaya Bukit Darmo Cs_083187065050	Jl. Mayjen HR. Muhammad No.399, Surabaya	-7.29187	112.71693	7	a
+Office Bank BRI Kcp Sepanjang	Jl Wonocolo no 58 Sepanjang, Sepanjang, sidoarjo	-7.28953	112.73405	7	
+Bank Mandiri KCP. Sby Diponegoro	Jl. Diponegoro No. 153, Surabaya	-7.28316	112.73230	7	a
+Bank Mandiri Cs_0811342019 KCP Lamongan	Lamongan Plaza (Jl. Panglima Sudirman)	-7.11399	112.41988	7	a
+Bank BRI Kcp Kota Lamongan Cs_O811342428	Jl. Basuki Rahmat, Lamongan	-7.11493	112.40787	7	
+Bank Mandiri KCP Lamongan WhatsApp:083161811440	Sidokumpul, Lamongan	-7.11400	112.40804	7	
+BCA KCP Tandes l WhatsApp 0818450909	Jalan Manukan Kulon, Surabaya	-7.25718	112.67008	7	a
+BCA KCP Tandes WhatsApp:08174921095	Jl Raya Manukan Wetan, Surabaya	-7.24966	112.67202	7	a
+BCA KCP Perak Barat WhatsApp:087878229292	Jl. Perak Barat no.267, Surabaya	-7.21490	112.73332	7	
+Bank BRI KCP. Baba'an	Jln. Kebalen, Surabaya	-7.22967	112.73258	7	a
+BCA KCP Kas Pusat Grosir Surabaya	Pusat Grosir Surabaya, Blok B/3, No 16/17	-7.24636	112.73307	7	a
+bank panin kcp ngagel	Jl. Ngagel 179-183 K 1-2, Surabaya	-7.29668	112.74198	7	a
+Bank Mandiri Kcp Rungkut Madya WhatsApp:083161811440	Jl. Rungkut Madya, Surabaya	-7.27928	112.74192	7	a
+Bank Mandiri KCP Surabaya Darmo Raya WhatsApp:083161811440	Jl. Raya Darmo 41, Surabaya, East Java	-7.28000	112.74264	7	a
+BCA KCP Pasar Kembang l Whatshapp 0817168934	Pasar Kembang, Surabaya	-7.29385	112.75452	7	a
+BCA KCP Pucang l WhatsApp 0817168934	Pucang Anom, Surabaya	-7.29825	112.75337	7	a
+BCA KCP Pondok Candra	Raya Pondok Candra, Surabaya	-7.34440	112.77300	7	
+Mandiri KCP Bratang Binangun WhatsApp:083161811440	Ngagel Jaya Selatan, Surabaya	-7.27508	112.78536	7	a
+BCA KCP Pabean l Whatshapp 0817168934	Jl. Kalimati Kulon 23-25, Surabaya	-7.23653	112.74024	7	a
+BCA KCP Slompretan l Whatshapp 08170127914	Jl. Slompretan No. 43, Surabaya	-7.24095	112.73980	7	a
+Bank Internasional Indonesia KCP Pasar ATum	Pasar Atum Mall 2nd Floor Stand BA 08-09, Jalan Stasiun Kota, Surabaya	-7.24236	112.74442	7	a
+Bank Mandiri Syariah KCP. Wonocolo WhatsApp:083161811440	Jl. Margorejo Indah, Surabaya	-7.36410	112.71989	7	
+BCA KCP Kas Galaxy Bumi Permai	Jl. Sukosemolo, Blok J/1/03, No 136, Surabaya	-7.30194	112.78519	7	a
+BRI Kcp.Taman Pondok Indah	Taman Pondok Indah, Jakarta Selatan	-7.31368	112.69948	7	
+Bank Sinarmas KCP Kembang Jepun	Jln. Kembang Jepun 86, Surabaya	-7.23775	112.74403	7	a
+BCA KCP Rich Palace l Whatshapp 0817168934	Ruko Rich Palace Blok R/26, Dukuh Pakis, Kec. Dukuhpakis, Surabaya	-7.28972	112.71062	7	a
+Bank Mandiri KCP Bratang Binangun	Jalan Bratang Binangun, Ruko RMI, Surabaya	-7.29635	112.75992	7	a
+Bank Danamon ( kcp Kedungdoro )	Jl. Kedungdoro, Surabaya	-7.26305	112.73114	7	a
+bank mandiri kcp wiyung WhatsApp:083161811440	Ruko Taman Pondok Indah Wiyung, Surabaya	-7.31473	112.69958	7	a
+Bank Syariah Mandiri KCP Surabaya Klampis WhatsApp:083161811440	Jl. Klampis Jaya 10A Blok B1, Surabaya	-7.28138	112.76918	7	a
+BCA KCP Pabean l WhatsApp 0818450909	Kalimati Kulon 23-25, Surabaya	-7.31138	112.76345	7	a
+BCA KCP Rungkut Megah Raya WhatsApp:083826394555	Jl. Raya Kalirungkut No. 5, Surabaya	-7.31248	112.76981	7	a
+BCA KCP Kas Kutisari	Jl. Kutisari Selatan No 120, Kota Surabaya	-7.33584	112.74277	7	a
+BCA KCP Kas Rungkut Madya	Komplek Ruko Rungkut Madya No 207, Kota Surabaya	-7.33168	112.78718	7	a
+BCA KCP BG Junction	BG Junction, Ground Level, Surabaya	-7.25584	112.73385	7	a
+BNI KCP Klampis l Whatshapp 0816868673	Jl. Klampis Jaya No. 126 Klampis Ngasem, Surabaya	-7.28425	112.77288	7	a
+BCA KCP Kas Arif Rahman Hakim	Jl. AR Hakim, No 14C, Surabaya	-7.28995	112.77500	7	a
+BRI KCP Baliwerti Cs_0811342428	Jl.Pahlawan, Surabaya	-7.25189	112.73693	7	a
+BCA KCP Kas KH. Mansyur	Jl. Sultan Iskandar Muda No 12/14A Lokal No 4, Kota Surabaya	-7.22529	112.74465	7	a
+BNI KCP Plasa Marina l Whatshapp 0816868673	Jl. Margorejo Indah No. 97-99, Surabaya	-7.31639	112.74852	7	a
+BTN Syariah KCPS Surabaya Bukit Darmo Cs_083166524601	Jl. Bukit Darmo Boulevard No.10B, Surabaya	-7.26328	112.72208	7	
+Bank BCA KCP Manyar WhatsApp:087878229292	Ngagel Jaya Selatan RMI D14-15, Surabaya	-7.29145	112.75876	7	a
+BCA KCP Delta Plaza l WhatsApp 0817168934	Plaza Surabaya Lt. 1 No. 6-7, Jl. Pemuda No. 33-37	-7.26478	112.74803	7	a
+BCA KCP Mangga Dua l Whatshapp 0817168934	Jl. Jagir Wonokromo, Surabaya	-7.30383	112.74938	7	
+BCA KCP Tembaan WhatsApp:087878229292	Jl. Tembaan No. 17B, Surabaya	-7.24644	112.74106	7	a
+Bank BCA KCP Jagalan l Whatshapp 0818450909	Surabaya	-7.24807	112.74252	7	a
+Bank BRI KCP semolowaru 0811342428	Semolowaru, Surabaya	-7.30102	112.77925	7	a
+Bank Niaga KCP Rungkut Madya	Rungkut Madya, Surabaya	-7.33134	112.78086	7	a
+BCA KCP TROPODO WhatsApp:083160899555	Jl. Raya Tropodo, Ruko Sentra Tropodo Blok A 17, Sidoarjo	-7.36007	112.76288	7	a
+BCA KCP ITC Surabaya l WhatsApp 0817168934	Jl. Gembong No. 20-30 Ground Floor Blok	-7.24229	112.74678	7	a
+KCP BRI Pucang Hub_WhatsApp_(0853)_7222_5558	Jl. Pucang anom timur. No 25 B, Kertajaya, Kec. Gubeng, Sura	-7.28464	112.75611	7	a
+BCA KCP Prapen WhatsApp:083160899555	Raya Prapen 38, Surabaya	-7.31176	112.75684	7	a
+BCA KCP M. Duryat l Whatshapp 08161137903	Jl. Kombes Pol. M. Duryat No. 5-6 Blok A, Surabaya	-7.26832	112.73864	7	a
+Bsm Kcp Probolinggo	Jalan Soekarno Hatta 7, Probolinggo	-7.75362	113.21017	7	a
+BRI KCP Turen Cs_0811342428	Jl. Panglima Sudirman No. 4, Malang	-8.16281	112.69363	7	a
+BCA KCP Wlingi WhatsApp:087878229292	Jalan Urip Sumoharjo, Blitar	-8.09216	112.29311	7	
+Bank BTN KCP Jember - 083187065050	Jl. Ahmad Yani, Kp. Using, Kepatihan, Jember	-8.05589	113.83521	7	a
+BCA KCP Kediri l Whatshapp 0817168934	Jl. Brawijaya No.8, Pocanan, Kec. Kota Kediri	-7.81022	112.01279	7	a
+Bank Mandiri KCP Kediri Joyoboyo WhatsApp:083161811440	Jalan Pemuda, Kediri	-7.81323	112.02025	7	a
+BCA KCP Kas Central Park Muliosari	Jl. Raya Muliosari, Blok AB/03, Surabaya	-7.26694	112.79610	7	a
+BCA KCP Kas Tanjung Bumi	Jl. Raya Paseseh, Bangkalan	-6.89086	113.07775	7	a
+Bank Syariah Indonesia KCP Kediri Pare Lawu	Jalan Bromo 2, Blitar	-8.07886	112.32606	7	a
+Bank BCA KCP Palur l Whatshapp 0817168934	Jl. Raya Palur KM 5, Karanganyar	-7.56546	110.86155	7	a
+BCA KCP Rogojampi	Jl Raya Rogojampi 101-103, Rogojampi - Banyuwangi	-8.30869	114.29327	7	a
+Bank BTN KCP Banyuwangi - 083187065050	Jl. Brawijaya. B1-B2 Sobo, Banyuwangi	-8.20393	114.37597	7	
+Kcp Pt. Resdiktek Karya Persada	Jalan Raya Jember KM. 13, Kecamatan Kabat	-8.29437	114.30566	7	
+BCA KCP Kas Kalimantan	Jl. Kalimantan No 68, Kabupaten Jember	-8.16588	113.71179	7	a
+Bank BNI KCP Rambipuji	Jalan Gajah Mada 15, Jember	-8.20462	113.61147	7	a
+Bank BRI KCP unit Wlingi Cs_0811342428	Wlingi	-8.08802	112.33678	7	a
+BCA KCP Palur I Whatshapp 08161137903	Jl. Palur, Karanganyar	-7.55790	110.86609	7	a
+BCA Kcp Agus Salim l Telpon 083177746888	Jalan Kyai H. Agus Salim, Madiun	-7.63517	111.51743	7	a
+BCA KCP Kapasari l Whatshapp 0817168934	Jalan kapasari, Surabaya	-7.24202	112.75769	7	a
+BRI KCP Unit Dharmahusada l 0811342428	Jl. Dharmahusada, Surabaya	-7.26552	112.76356	7	a
+BCA KCP Kas Kapas Krampung	Jl. Kapas Krampung, No 70, Surabaya	-7.24861	112.75861	7	a
+BCA KCP Muncar WhatsApp:087878229292	Jl Raya Stoplas, Muncar banyuwangi	-8.20909	114.37371	7	a
+BNI KCP Caruban	Jl. P. Sudirman No. 179, Caruban, Pandean, Mejayan	-7.54836	111.65754	7	a
+Bank Jatim KCP Rungkut	Jl. Raya Kalirungkut No.10 10, Surabaya	-7.31209	112.76932	7	a
+Bank Jatim KCP Genteng	Jl. Diponegoro No.8, Banyuwangi	-8.36634	114.14712	7	a
+Bank BNI KCP Rogojampi	Jl. Raya Rogojampi No.6A 6B, Banyuwangi	-8.30360	114.29703	7	a
+Bank Mandiri KCP Kediri Pare	Jl. Pb. Sudirman No.25, Kediri Kabupaten	-7.76651	112.19019	7	a
+BCA KCP Biliton	Jl. Kalimantan No.14, Surabaya	-7.27160	112.75016	7	a
+Bank Jatim KCP Pagu	Jl. Raya Pagu, Pagu, Kediri Kabupaten	-7.76539	112.08788	7	a
+Bank Mandiri KCP Ambulu	Jl. Manggar, Jember	-8.34746	113.60468	7	a
+Bank Jatim KCP Puger	Jl. Mayor Adi Dharma, Jember	-8.37015	113.47416	7	a
+BNI KCP Negara	Jl. Sudirman No.20, Jembrana	-8.35763	114.62870	7	a
+Bank Mandiri KCP Jombang Mojoagung	Jl. Raya Mojoagung No.145, RT.02/RW.02, Jombang	-7.57031	112.34755	7	a
+Bank Mandiri KCP Pati Batangan	Jalan Raya Batangan-Jaken, Pati	-6.73641	111.23083	7	a
+Bank Jatim KCP Rengel	Desa bulurejo,kec Rengel, Tuban	-7.05880	112.01003	7	a
+Bank Mandiri KCP Sumenep	Jl. Trunojoyo No.214, Sumenep	-7.01683	113.85771	7	a
+BRI KCP Sepanjang	Jl. Raya Wonocolo No.58, Sidoarjo	-7.34477	112.69713	7	a
+Panin Bank KCP Jombang	Jl. KH. Wahid Hasyim No.195, Jombang	-7.55538	112.23540	7	a
+Bank Mandiri KCP G-Walk Citra Raya	Surabaya	-7.28477	112.65678	7	
+KCP BRI Gajayana	Sumbersari Jawa Timur, Indonesia, Malang	-7.95270	112.60972	7	a
+BTN KCP Mayjen Sungkono	Ruko Darmo Park 1, Jl. Mayjen Sungkono No.5 Blk 4A, Surabaya	-7.29134	112.71803	7	a
+Bank Mandiri KCP Palur	Jl. Raya Palur No.32, Karanganyar	-7.56765	110.87447	7	a
+BNI Bank KCP Pacitan	Jalan Panglima Sudirman, Pacitan	-8.19571	111.09912	7	a
+Bank Syariah Indonesia KCP Sidoarjo Waru Juanda	Komplek Ruko Juanda Bussiness Centre, Jl. Raya Bandara Juand, Sidoarjo	-7.37352	112.73011	7	a
+BCA KCP Margomulyo	Jl. Margomulyo No. 9 Blok AA 11-12, Surabaya	-7.25209	112.68158	7	a
+PT Panin Bank KCP Banyuwangi	Jl. Jenderal Ahmad Yani No.50b, Banyuwangi	-8.21852	114.36910	7	a
+BCA KCP Baliwerti	119-121 Kav. 37-38, Jl. Baliwerti, Surabaya	-7.25181	112.73550	7	a
+Bank Jatim KCP Pandaan	Kompleks Ruko Central Niaga, Jl. Raya Kasri, Pasuruan	-7.64972	112.68874	7	a
+Bank Negara Indonesia KCP Kutisari	Ruko Surya Inti Permata, Jl. Jemur Andayani No.50, Surabaya	-7.32948	112.74139	7	a
+Bank BNI KCP Magetan	Jl. Jend. Sudirman No.32, Magetan	-7.65432	111.33103	7	a
+Bank Jatim KCP Somoroto	Jl. Diponegoro, Ponorogo	-7.86679	111.40842	7	a
+Bank Mandiri KCP Madiun Mayjen Sungkono	Jl. Mayjen Sungkono No.147, Madiun	-7.63905	111.51505	7	a
+BTPN KCP Ciliwung	Jl. Ciliwung No.9, Surabaya	-7.29244	112.73717	7	a
+Bank BRI KCP Sumberejo	Jl. Raya No.126, Bojonegoro	-7.17782	111.99850	7	a
+BTPN KCP Teratai	Jl. Teratai No.11, Surabaya	-7.25505	112.75462	7	a
+BCA KCP Dampit	Jl. Semeru Sel. No.32, Malang Kabupaten	-8.21315	112.75241	7	a
+BCA KCP Perak Timur	A dan, Gedung Pelindo Place Unit G2, Jl. Perak Timur No.478 , Surabaya	-7.20644	112.73433	7	a
+BCA Syariah KCP Pasuruan	Pasuruan	-7.64004	112.91189	7	a
+Bank Jatim KCP Prambon	No Jl. Raya Prambon No.120, Sidoarjo	-7.47104	112.56190	7	a
+Bank BRI KCP Sidoarjo Kota	Indograha Business Centre, Ruko, Jl. Pahlawan No.13, Sidoarjo	-7.44975	112.70876	7	a
+BRI KCP Pule	Jl. Raya Pule, Trenggalek	-8.12119	111.56281	7	a
+BNI KCP Brondong	Lamongan	-6.87343	112.29337	7	a
+BTN KCP Genteng	Ruko Diponegoro, Jl. Diponegoro Blok A3, Banyuwangi	-8.36479	114.14716	6	a
+BTN KCP Bojonegoro	Jalan Gajah Mada, Bojonegoro	-7.16283	111.88511	6	a
+Bank Jatim KCP Puspa Agro	Jl. Raya Sawunggaling, Sidoarjo	-7.37058	112.68385	6	a
+Mandiri ATM KCP Surabaya Kupang Jaya	Jl. Kupang Jaya A I No. 43 Simomulyo, Surabaya	-7.27550	112.70551	6	a
+Bank Jatim KCP Mrican	Jl. Sersan Bahrun, Kediri Kota	-7.77853	111.99614	6	a
+BRI KCP Menur	Jl. Raya Menur No.2 C, Surabaya	-7.27506	112.76229	6	a
+BCA KCP Kawi	Kawi St No.36, Malang Kota	-7.97536	112.61989	6	a
+BCA KCP Muncar	Jl. Brawijaya 79, Banyuwangi	-8.43696	114.33313	6	a
+Bank Syariah Indonesia KCP Surabaya MERR	Ruko Business Park, Jl. Dr. Ir. H. Soekarno No.6, Surabaya	-7.30366	112.78114	6	
+BSN KCP Madiun	Jl. Cokroaminoto No.93, Madiun	-7.63514	111.51968	6	a
+Panin Bank KCP Ar.Hakim	Jalan Arif Rahman Hakim 55, Surabaya	-7.28990	112.79894	6	
+Bank Mandiri KCP Pesanggaran	Jl. Suprobo No.22 -23, RT.04/RW.001, Banyuwangi	-8.56469	114.09824	6	a
+BCA KCP Rajawali	Jl. Rajawali 53 G, Surabaya	-7.23519	112.73331	6	a
+Bank BRI KCP Pondok Candra	Ruko Wadungasri Permai B-22, Sidoarjo	-7.34502	112.76812	6	a
+Bank BTN KCP Karanganyar	Jl. Lawu, Karanganyar	-7.59194	110.93550	6	a
+BRI KCP Gubeng	Jalan Karimun Jawa 27, Surabaya	-7.27331	112.74612	6	
+BTN KCP Pasuruan	Jl. Panglima Sudirman No.14 A, Pasuruan	-7.64895	112.90183	6	a
+BTPN KCP Mojokerto	Jl. Raden Wijaya No.68, Mojokerto	-7.48069	112.43250	6	a
+Bank Mandiri KCP Manukan	Jl. Manukan Tama No.A3, RW.42, Surabaya	-7.26180	112.66750	6	a
+Bank BRI KCP Ngunut	Jl. Raya I No.229, Tulungagung	-8.10253	112.00899	6	a
+Bank BRI KCP Pucang	Jl. Pucang Anom Tim. No.25 B, Surabaya	-7.28477	112.75591	6	a
+BCA Bank KCP Turen	Jl. Panglima Sudirman No.85, Malang Kabupaten	-8.16732	112.69123	6	a
+Bank BJB KCP Gateway	Ruko Gateway, Jl. Raya Waru Blk. B No.9, Sidoarjo	-7.36827	112.72872	6	a
+BTPN KCP Karanganyar	Jl. Lawu No.20, Karanganyar	-7.59279	110.93713	6	a
+BRI Syariah KCP Bangkalan	NASIONAL21, Bangkalan	-7.02709	112.75466	6	a
+Bank Syariah Indonesia KCP Surabaya Klampis	Jl. Klampis Jaya No.10A, Surabaya	-7.28804	112.77569	6	a
+Bank Jatim KCP Purwosari	Jl. Raya Purwosari, Pasuruan	-7.77011	112.74465	6	a
+Bank Jatim KCP Rejoso	Nganjuk	-7.52556	111.90609	6	a
+Bank Mandiri KCP Ngawi	Ngawi	-7.39494	111.44438	6	a
+Bank Panin KCP Palur	Jl. Raya Palur, Karanganyar	-7.56607	110.86563	6	a
+Bri Kcp Jmp	JMP, Surabaya	-7.23417	112.73762	6	a
+Bank Mandiri KCP Sidoarjo Sedati	Jl. Raya Tropodo No.24-26, Sidoarjo	-7.36509	112.76409	6	a
+Bank Jatim KCP Ploso	Jl. Bojonegoro-Jombang No.224	-7.44425	112.22472	6	a
+Bank Jatim KCP Ngunut	Jl. Adil No.1, Tulungagung	-8.10236	112.00858	6	a
+BNI KCP Klampis	Jl. Klampis Jaya No.126 Ruko Klampis Megah, Surabaya	-7.28530	112.77610	6	a
+BRI Unit Menanggal KCP Jemursari	Jl. Menanggal V No.15, RT.002/RW.002, Surabaya	-7.33941	112.72639	6	a
+Panin Bank KCP Batu	Jl. Dewi Sartika No.5, Batu	-7.88298	112.52991	6	a
+BNI KCP Sepanjang	Sidoarjo	-7.35068	112.69178	6	a
+BCA KCP Ngoro	Ruko Ngoro Industri Persada Jl. Raya Blok A3, Mojokerto Kabupaten	-7.55229	112.61759	6	a
+BNI KCP Sukolilo	Jl. Raya Purwodadi - Pati No.KM 27	-6.93430	110.91638	6	a
+Bank BRI KCP Sudirman	Jl. Panglima Besar Sudirman No.55, Lumajang	-8.13064	113.22370	6	a
+BTN KCP Sumenep	Jl. Trunojoyo No.140, Sumenep	-7.01496	113.85857	6	a
+Bank Jatim KCP Dolopo	Jl. Raya Ponorogo, Madiun	-7.75434	111.52721	6	a
+Bank Syariah Indonesia KCP Krian Sidoarjo	Jl. Imam Bonjol No.108, Sidoarjo	-7.41080	112.57791	6	a
+Bank Jatim Syariah KCP Probolinggo	No.464, 67216, Jl. Raya Panglima Sudirman No.462, Probolinggo	-7.76096	113.23282	6	a
+BTN KCP Mojosari	Mojokerto Kabupaten	-7.51453	112.55579	6	a
+Bank Mandiri KCP Jombang Peterongan	Jl. Brawijaya No.80, Jombang	-7.53912	112.27702	6	a
+Bank Mega KCP Pasar Atum	Jalan Stasiun Kota 24C/ 8-9, Surabaya	-7.24226	112.74385	6	a
+BCA KCP Deltasari	Blok AN-01 & AN-02, Komplek, Jl. Delta Sari Indah, Sidoarjo	-7.36458	112.73375	6	a
+Permata Bank KCP Pesona Intan Banyuwangi	Ruko Pesona Intan 2, Jl. Panglima Besar Sudirman No.4, Banyuwangi	-8.21427	114.37083	6	a
+Bank Mandiri KCP Surabaya Mas Mansyur	Jl. KH Mas Mansyur No.128-140, Surabaya	-7.23133	112.74104	6	a
+Panin Bank KCP Madiun	KCP Madiun, Jl. S. Parman No.64	-7.62377	111.53299	6	a
+Bank Muamalat Indonesia KCP Karanganyar	Jl. Lawu No.356, Karanganyar	-7.59503	110.94485	6	a
+Bank Syariah Indonesia KCP Magetan	Jl. MT Haryono No.5, Magetan	-7.64789	111.32845	6	a
+BCA KCP Kalisat	Jl. Diponegoro No.112, Jember	-8.12935	113.80920	6	a
+Bank bukopin KCP Mikro Lumajang	Jalan Panglima Besar Sudirman 20, Lumajang	-8.13431	113.22543	6	a
+Bank bukopin KCP Mikro Lumajang	Jalan Panglima Besar Sudirman 20, Lumajang	-8.12700	113.22412	6	a
+Bank Jatim KCP Pasirian	Jl. Raya Pasirian No.01, Lumajang	-8.21261	113.11383	6	a
+BTPN KCP Tanggul	Jember	-8.16400	113.45455	6	a
+BCA KCP Warujayeng	Jl. Basuki Rahmad No.26, Nganjuk	-7.62595	112.02068	6	a
+BRI KCP Talun	Jl. Raya Talun No.21, Blitar	-8.09014	112.28784	6	a
+BTN KCP Nganjuk	Jl. Ahmad Yani No.340, Nganjuk	-7.61290	111.89864	6	a
+Bsi Kcp Ponorogo Soetta	Jl. Soekarno Hatta No.216, Ponorogo	-7.86024	111.46938	6	a
+Bri Kcp Mayjen Sungkono	Jalan Mayjen Sungkono 149, Surabaya	-7.28948	112.71001	6	a
+Bsi Kcp Lamongan Babat	Jl. Raya Babat No.158, Lamongan	-7.10131	112.16824	6	a
+Bank BRI KCP Kesamben	Jl. Raya Wlingi-Karangkates No.10, Blitar	-8.14607	112.36205	6	a
+Bank Niaga KCP Rungkut Madya	Rungkut Madya, Surabaya	-7.32005	112.78069	6	a
+Bank BCA KCP Krembangan	Jl. Krembangan Barat No.26 D, Surabaya	-7.24023	112.73392	6	a
+BTPN KCP Probolinggo	Jl. Panglima Besar Sudirman, Probolinggo	-7.75384	113.21114	6	a
+Bsi Kcp Jember Tanggul	Jl. PB.Sudirman No.25, Jember	-8.16409	113.45445	6	a
+BNI KCP Urip Sumoharjo	Jalan Raya Gubeng 55, Surabaya	-7.27503	112.74605	6	a
+Bank BRI KCP Tlogo Mas	Jl. Raya Tlogomas, Malang Kabupaten	-7.92175	112.59562	6	a
+Bank Mandiri KCP Cepu	Jl. Diponegoro No.7, Blora	-7.14250	111.59426	6	a
+BCA KCP Pasirian	Jl. Raya No.113, Lumajang	-8.21390	113.11359	6	a
+Bank Syariah Indonesia KCP Batu Malang	Jl. Diponegoro No.8, Batu	-7.87110	112.52763	6	a
+Bank Mandiri KCP Jember Umbulsari	Jl. Ahmad Yani No.41, Jember	-8.26011	113.44643	6	a
+Bca Kcp. Kapas Krampung Surabaya	Surabaya	-7.30973	112.73044	5	
+Bank Mandiri KCP Mastrip	Jl. Mastrip, Bojonegoro	-7.14828	111.87567	5	a
+BNI Syariah KCP Pasuruan	Jalan Panglima Sudirman 32, Pasuruan Kota	-7.65014	112.90109	5	a
+BSI KCP Purwodadi Suprapto	Jl. R.Suprapto No.90, Grobogan	-7.09279	110.91377	5	a
+Bank Mandiri KCP NGAWI	Jl. Sultan Agung No.87, Ngawi	-7.39812	111.44684	5	a
+BRI KCP Ambulu	Jl. Manggar No.34, Jember	-8.34722	113.60429	5	a
+Bank BTN KCP Bubutan	Jl. Bubutan No.20 C Kav. J. 16-22, Surabaya	-7.25497	112.73429	5	a
+BCA KCP Mangga Dua	Jl. Jagir Wonokromo 100, Pertokoan Mangga Dua Blok B-6.1, Surabaya	-7.30307	112.74387	5	a
+Bank Syariah Indonesia KCP Sidoarjo Ahmad Yani	Jl. Ahmad Yani No.41, Sidoarjo	-7.44886	112.71854	5	a
+Bank Mandiri KCP Kertosono	Jl. Ahmad Yani No.64, Nganjuk	-7.59623	112.10581	5	a
+Maybank KCP. Jembatan Merah	Jl. Veteran, Surabaya	-7.23749	112.74079	5	a
+Bank BCA KCP Purwosari	Jl. Raya Purwosari No.36, Pasuruan	-7.77316	112.74510	5	a
+Bank Muamalat KCP Malang Lumajang	Jl. Panglima Besar Sudirman No.157, Lumajang	-8.12883	113.22475	5	a
+Bank Mandiri KCP Sumbermanjing	Jl. Raya Sumbermanjing Wetan No.3a, Malang Kabupaten	-8.26367	112.69155	5	a
+Bank Mandiri KCP Kradenan	Jl. Honggokusuman No.122, RT.002/RW.003, Grobogan	-7.12472	111.12955	5	a
+BCA KCP Lamongan	Jl. Lamongrejo No.87, Lamongan	-7.11495	112.41704	5	a
+Bank Jatim KCP Kedungadem	Jl. Gajah Mada No.1, Bojonegoro	-7.30040	112.04670	5	a
+Bank Mandiri KCP Sidoarjo Sepanjang	Jl. Raya Ngelom No.32, Sidoarjo	-7.34825	112.69135	5	a
+Bank Jatim KCP Leces	Jl. Raya Leces No.96, Probolinggo Kabupaten	-7.84676	113.22945	5	a
+BCA KCP Gondanglegi	Jl. Gajahmada No.36 A, Malang Kabupaten	-8.17598	112.63503	5	a
+BRI KCP Ngunut	Jl. Raya Ngunut II No.78, Tulungagung	-8.10357	112.00862	5	a
+Bank BRI Syariah KCP Ploso	Jalan Rejoagung 38, Jombang	-7.45958	112.22508	5	a
+Bank Jatim KCP Kencong	Jl. Diponegoro, Jember	-8.27853	113.37498	5	a
+BRI KCP Kalidawir	Jalan Raya, Tulungagung	-8.17416	111.96856	5	a
+Bank Mandiri KCP Menanggal Surabaya	Jl. Menanggal, Sidoarjo	-7.34158	112.71982	5	
+Bank BNI Syariah KCP Banyuwangi	Banyuwangi	-8.22444	114.37155	5	a
+Bank Mandiri KCP Palur	Jl. Raya Palur No.50 B, RT.01/RW.3, Karanganyar	-7.56616	110.86752	5	a
+Bank Jatim KCP Bancar	Jl. Raya Bulu, Tuban	-6.77002	111.71831	5	a
+Bank Panin KCP Pucang Anom	Jalan Pucang Anom Timur, Surabaya	-7.32117	112.77455	5	a
+Bank Mandiri, KCP Surabaya Indrapura	Surabaya	-7.26762	112.72037	5	a
+Bank BRI KCP Muncar	Banyuwangi	-8.43666	114.33298	5	a
+Bank Jatim KCP Glenmore	Jalan Raya Glenmore, Banyuwangi	-8.31415	114.05258	5	a
+BCA KCP Graha Pena	Gedung Graha Pena, Jl. Ahmad Yani No.88, Surabaya	-7.32099	112.73256	5	a
+BCA KCP Pare	Jl PB Sudirman, Kediri	-7.76842	112.19555	5	
+BCA KCP Kapasan	Jl. Kapasan No.155, Surabaya	-7.23935	112.74726	5	a
+Bank Jatim KCP Widang	Lamongan	-7.09574	112.17402	5	a
+Bank Mandiri KCP Sragen Masaran	Jl. Raya Sragen - Solo No.4508, RT.28/RW.09	-7.46993	110.93090	5	a
+BCA KCP Joyoboyo	Kediri	-7.81749	112.02246	5	a
+Panin Bank KCP Magetan	Jl. A. Yani No.14, Magetan	-7.65384	111.32738	5	a
+BTN KCP Probolinggo	Jl. Soekarno - Hatta Ruko No.249 Blk D-E, Probolinggo	-7.75410	113.19519	5	a
+Bank Jatim KCP Sugio	Jl. Raya Sugio - Baturono, Lamongan	-7.15802	112.29005	5	a
+BPJS Ketenagakerjaan KCP Blora Ahmad Yani	Jalan Jenderal A Yani 2, Blora	-6.97032	111.42142	5	
+Bank Bukopin KCP RMI	Jalan Bratang Binangun, Surabaya	-7.29627	112.76008	5	
+Bank Jatim KCP Srengat	Jalan Raya Mastrip, Srengat II, Blitar	-8.06233	112.06474	5	a
+BCA KCP Ngagel Jaya Selatan	Ngagel Jaya Selatan St No.25, Surabaya	-7.29248	112.75069	5	a
+Panin Bank KCP Pati	Komplek Ruko Plaza Puri, Jl. Kol. Sunandar No.16-17 Blk A, Pati	-6.74907	111.02885	5	a
+Bank BRI KCP Driyorejo	Jl. Raya Driyorejo No.180, Gresik	-7.36623	112.61445	5	a
+ATM Maybank KCP Gresik	Jl. Veteran. 1, Plaza Matahari No.A3-4, Gresik	-7.17183	112.65356	5	a
+BSN KCP Sragen	Jl. Sukowati No.460, Sragen	-7.42288	111.03307	5	a
+BTN KCP Babatan Wiyung	Jl. Raya Menganti No.11 Kav. 4, Surabaya	-7.31025	112.67865	5	a
+BCA KCP Ngunut ™	Jalan Raya I 95, Tulungagung	-8.09997	112.00449	5	
+BRI KCP Rogojampi	Banyuwangi	-8.30851	114.29297	5	a
+Bank BRI KCP Darmo Satelit	Satelit Town Square, Jl. Raya Sukomanunggal Jaya A.23, Surabaya	-7.27269	112.69836	5	a
+Kcp Bank Mandiri Jajag	Jl. Yos Sudarso, Banyuwangi	-8.42352	114.17101	5	a
+Bank Jatim KCP Karanggeneng	Jl. Raya Karanggeneng, Lamongan	-6.98906	112.37295	5	a
+BTPN KCP Sepanjang	Jl. Kalijaten No. 68, Kel. Kalijaten, Kec. Taman, Sidoarjo	-7.35174	112.69138	5	a
+Bank Mandiri KCP Surabaya Tanjung Perak	Jl. Perak Timur, Surabaya	-7.20815	112.73454	5	a
+Bank BTPN KCP Manyar Kertoarjo	Jl. Manyar Kertoarjo No.19, RT.007/RW.11, Surabaya	-7.27964	112.76626	5	a
+Panin Bank KCP Kenjeran	Jl. Putro Agung, Surabaya	-7.32638	112.71487	5	
+BCA KCP Ngagel Jaya Selatan	Jl. Ngagel jaya selatan, Surabaya	-7.29207	112.72951	5	a
+BTN KCP Jemursari	Jl. Raya Jemursari No.76 Blk B, Surabaya	-7.32295	112.74272	5	a
+BTN KCP Pati	Jl. Jenderal Sudirman No.88, Pati	-6.75206	111.03499	5	a
+Bri KCP Pakuwon	Jalan Bukit Darmo Boulevard, Surabaya	-7.28526	112.67343	5	a
+Bank BRI KCP Banyuputih	Situbondo	-7.77247	114.28012	5	a
+Bank Jatim KCP Rambipuji	Jl. Gajah Mada, Jember	-8.20457	113.61199	5	a
+Bri Kcp Mayjen Sungkono	Ruko Rich Palace R1/2, Surabaya	-7.28965	112.71033	5	
+Bpjs Ketenagakerjaan Kcp Kepanjen	Malang	-8.13769	112.57215	5	
+Bank BRI KCP Pare	Jalan Pahlawan Kusuma Bangsa 2a, Kediri	-7.76156	112.17960	5	
+Bsi Kcp Surabaya Benowo	Jalan Raya Benowo 40, Surabaya	-7.22892	112.74532	5	
+BTN KCP Sukun	Jl. Kebonsari No.10A, Malang Kabupaten	-8.01889	112.61977	5	a
+BTPN KCP Besuki	Jalan Patimura Besuki 578, Situbondo	-7.73408	113.68936	5	a
+Bank Jatim KCP Tulangan	Jl. Raya Kenongo No.23, Sidoarjo	-7.48222	112.64898	5	a
+Bank BTPN KCP Pati	Jalan Panglima Sudirman 81, Pati	-6.75160	111.03233	5	a
+Bank Jatim KCP Mojoagung	Jl. Raya Mojoagung No.221, Jombang	-7.57044	112.34406	5	a
+Bank BRI KCP Kandangan	Jl. Jombang, Kediri Kabupaten	-7.75703	112.28454	5	a
+Bank Mega KCP Pati	Jl. Jenderal Sudirman RT No.87 7, RW.Rt2, Pati	-6.75181	111.03467	5	a
+BRI KCP SULFAT Terusan Sulfat	Jalan Terusan Sulfat RUKO Ters Sulfat, Malang Kota	-7.97107	112.63493	5	a
+BCA KCP Pondok Chandra	Pd. Candra, Komp. Pertokoan Jl. Palem Timur No.TC 09, Sidoarjo	-7.34246	112.76891	5	a
+BCA KCP Kertosono	Jl. Ahmad Yani No.114, Nganjuk	-7.59310	112.10705	5	a
+Bank Jatim KCP Ringinrejo	Jl. Raya Sambi No.80, Kediri Kabupaten	-7.98557	112.03500	5	a
+BTN KCP Bondowoso	Jl. Ahmad Yani, Bondowoso	-7.91453	113.82055	5	a

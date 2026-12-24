@@ -1,0 +1,7 @@
+SMP Negeri 1 Tongas	Jl. Raya Bayeman No.12, Probolinggo	-7.73638	113.12244	7	
+Kali Rongorong	Probolinggo	-7.73958	113.12284	7	
+Kali Bayeman	Jawa	-7.72302	113.12737	6	
+Lapangan Bayeman	Probolinggo	-7.73655	113.12196	6	
+Bromo Indah	Jalan Raya Bayeman KM 10, Probolinggo	-7.73870	113.12890	5	
+Kebun Percobaan Anggur Banjarsari	Jalan Soekarno Hatta, Probolinggo	-7.73999	113.13627	5	
+SPPBE Sumber Gas Inti Utama	Unnamed Rd, Probolinggo	-7.73784	113.12671	4	g

@@ -1,0 +1,374 @@
+Gatherinc Bistro and Bakery	Jl. Telaga Raya No.11 No.A2, Surabaya	-7.27814	112.64549	9	f
+Auto Motor Spesialis	Jl. Raya Sambikerep No.106, Surabaya	-7.27789	112.65899	9	
+Ahass Hardjo Motor	Jl. Alas Malang No.14, Surabaya	-7.26091	112.64421	9	
+Gka Gracia Citra Raya	Jl. Taman Puspa Raya No.D1 no 1, Surabaya	-7.27607	112.64640	9	m
+Bengkel Nissan Auto Motor	Jl. Raya Sambikerep No.106B, Surabaya	-7.27787	112.65897	9	
+Apotek Sambikerep	Jalan Sambikerep 23f, Surabaya	-7.27754	112.65202	9	h
+OZONE Coin Laundry	Perumahan Citra Land 8, Surabaya	-7.27471	112.64301	9	
+AjM speed	Dk.Bungkal Gg. III No.92, Surabaya	-7.27406	112.65367	9	
+Java Bliss Family Spa & Reflexology	Ruko North Junction, Jl. Taman Puspa Raya RB 28, Surabaya	-7.27873	112.64607	9	
+Fortunate Coffee Corner	Fortunate Corner, Taman Puspa Raya No.B 19, Surabaya	-7.27599	112.64450	9	c
+Little Djoglo	Jl. Raya Tengger Kandangan No.129, Surabaya	-7.26230	112.65768	9	c
+Masjid Ar Roudloh	Jalan Alasmalang Bringin Surabaya	-7.26287	112.64006	9	m
+Kampuh Welding Indonesia	Jl. Raya Sawo Jl. Sawo VI Gg. Masjid, Surabaya	-7.26679	112.64718	9	
+Linni's Patisserie	north junction RA27, Jl. Taman Puspa Raya Jl. Citraland Sura	-7.27887	112.64565	9	f
+Masjid Bustanul Ulum Bungkal	Jl. Raya Bungkal No.35, Surabaya	-7.27376	112.65237	9	m
+Morodadi Jaya - Accessories & Fitting Furniture	Jalan Griya Citra Asri 1, Surabaya	-7.26061	112.64586	9	
+Eurofins Angler Biochemlab	Jl. Raya Sawo No.17-19, Surabaya	-7.26452	112.64677	9	
+Calipto Drink & Eat	Taman Puspa Raya 25, Surabaya	-7.27899	112.64581	9	c
+Pilates Station Surabaya	Ruko Taman Puspa Raya, Sidoarjo	-7.27725	112.64406	9	
+SCS Lively	Jl. Alam Sambi Tirta Barat III/2 Blok C3B-1 Perumahan Alam G, Surabaya	-7.27231	112.65509	9	
+Sdn Sambikerep 2	Jl. Raya Jelidro, Surabaya	-7.26588	112.65633	9	
+SMK Unggulan Terpadu	Jl. Dukuh Jelidro Kav. No.5, Surabaya	-7.26867	112.65961	9	
+Wisma Tengger	Bumi Tengger Sejahtera, Surabaya	-7.26079	112.65663	9	
+Karbs Bakehouse & Eatery	Ruko North Junction Blok RB. 11, Surabaya	-7.27943	112.64616	9	f
+PT. Angler BioChemLab	Jalan Raya Sawo 17, Surabaya	-7.26468	112.64675	9	
+BJ Gadget	Jl. Sambi Arum Blok 54D No.59, Surabaya	-7.26333	112.65968	9	
+Pecel Bu Mun	Citraland Fresh Market, Jl. Kalijaran No. 03, Surabaya	-7.27583	112.64574	9	f
+Orenji Music School Citraland	Jl. Taman Puspa Raya, Sambikerep, Kota SBY, Jawa Timur 60217, Surabaya	-7.27963	112.64614	9	
+Adni Islamic Montessori School	Taman Puspa Raya 51, Surabaya	-7.27781	112.64378	9	
+Tiptop Proshop	Ruko Sentra A-14-16 Citraland, Jl. Taman Puspa Raya, Surabaya	-7.27695	112.64500	9	
+Perumahan Graha Mitra Asri	Jl. Graha Mitra Asri No.30, Surabaya	-7.26517	112.65516	9	
+Kantor Badan Pertanahan Surabaya	Jl. Taman Puspa Raya No.10 Blok D, Surabaya	-7.27563	112.64706	9	
+Indah Pelangi Nusantara	Jalan Alas Malang 99, Surabaya	-7.26216	112.64301	9	
+arlindo.metal	Jalan Dupak 65, Surabaya	-7.27070	112.64474	9	
+Toko Bangunan Anugerah Citraland	Ruko Taman Puspa Raya Blok D No. 17, Surabaya	-7.27627	112.64604	9	
+Rumah Sunat Surabaya	Ruko West Point 25H, Surabaya	-7.26826	112.65566	9	
+Ucup Cell	NO SURABAYA, Jl. Bringin Indah I C	-7.26112	112.64722	9	s
+OYO	2 H2, Surabaya	-7.27974	112.64791	9	
+Sibolang Computer	Jl. Jugrug Rejosari No.30, Surabaya	-7.26224	112.65553	9	
+Lupi Motor	Jl. Dukuh Kapasan I No.3, Surabaya	-7.26890	112.65531	9	
+Wijaya Farma Skin Care	Ruko North Junction Taman Puspa Raya, Citraland, Surya Taman, Surabaya	-7.27907	112.64564	9	
+TB. Mega Hardware	Jl. Raya Kuwukan No.62, Surabaya	-7.27591	112.65960	9	
+Kantor Kelurahan Sambikerep	Jl. Raya Sambikerep No.121, Surabaya	-7.27425	112.65374	9	
+Warung Apung Rahmawati	Jl. Lontar Baru No.109, Surabaya	-7.27715	112.65923	9	f
+Pasar segar Citraland	Taman Puspa Raya, Surabaya	-7.27580	112.64560	9	
+KB-TK Panca Galih	Jl. Sambikerep Gg. III No.25, Surabaya	-7.27940	112.65714	9	
+Marshal Brew Coffee	Jl. Raya Kuwukan No.70a, Surabaya	-7.27485	112.65980	9	c
+U.S. Consulate General Surabaya	Jalan Raya Bungkal 2, Surabaya	-7.27460	112.65321	9	
+MRR Custom and Matic Garage	Jl. Raya Bungkal No.105, Surabaya	-7.27326	112.64968	9	
+Warkop Degan Lapangan	Jl. Alas Malang No.70, Surabaya	-7.26181	112.64343	9	c
+Toko Ibu Salamun	Jl. Raya Bringin Indah No.69, Surabaya	-7.26193	112.65031	9	s
+TK Aisyiyah Bustanul Athfal 51	Jl. Raya Jelidro Bar. No.45, Surabaya	-7.26702	112.65988	9	
+Masjid Al-Muttaqin	Jl. Raya Ngemplak No.30, RT.02/RW.05, Surabaya	-7.27173	112.64404	9	m
+Semanggi Speed shop	Jalan Raya Sawo 2, Surabaya	-7.26151	112.64690	9	
+TK Kartika Bahari	Jalan Raya Beringin 6,Bringin,Lakarsantri, Surabaya	-7.26017	112.64722	9	
+Graha Natura	Graha Natura, Surabaya	-7.27956	112.65859	9	
+Kampung Semanggi	Gang Sawo IV 28, Surabaya	-7.26597	112.64633	9	f
+Bumbu Giling Ibu Silvia	Fresh Market Nomor K-53 Citraland, Jl. Taman Puspa Raya, Surabaya	-7.27643	112.64546	9	f
+Surabaya Cambridge School	Perumahan Alam Galaxy Jalan Alam Sambi Tirta Barat III/2 Blo, Surabaya	-7.27234	112.65508	9	
+Persada Record	Jl. Sambikerep Gg. V No.8, RT.03/RW.IV, Surabaya	-7.27768	112.65659	8	
+Cluster Oakwood Park CitraLand Surabaya	Sambikerep, Surabaya City, East Java 60217	-7.27703	112.65179	8	
+Warung Kopi Telaga Cinta	Jl. Jugrug Rejosari No.69, Surabaya	-7.26540	112.65494	8	c
+Masjid Nurul Muhibbin	Jalan Sambikerep Surabaya, Indonesia	-7.27713	112.65874	8	m
+Best One	Ruko Citra Griya Asri Blok RC I 3, Jalan Alas malang, Bringi, Surabaya	-7.26104	112.64701	8	
+Prapatan Barbershop	Jl. Raya Bringin Indah No.1, Surabaya	-7.26116	112.64706	8	
+Warkop 45	Jl. Raya Sambikerep No.80, Surabaya	-7.27982	112.65450	8	c
+Cacak Vape Store	Jl. Raya Ngemplak No.18, Surabaya	-7.27099	112.64252	8	
+Kedai Ngapak Lik Sitar	Jl. Raya Jelidro No.53, Surabaya	-7.26699	112.65937	8	f
+Pasar Modern Citraland	Jl. Taman Puspa Raya S 08, Surabaya	-7.27566	112.64573	8	f
+Erfe Kitchen	Citraland Fresh Market, Jl. Taman Puspa Raya, Surabaya	-7.27554	112.64555	8	f
+Masjid At Taqwa	Jl. Dukuh Kapasan, RW.02, Surabaya	-7.26913	112.65347	8	m
+Toko Plastik NURFARIDA	Jl. Dukuh Kapasan II, RT.4/RW.2, Surabaya	-7.26991	112.65495	8	
+Pawon Padmi	Jl. Sambiroto III No.7, Surabaya	-7.26989	112.65742	8	f
+Karomah Bakery	Jl. Raya Bringin No.7, Surabaya	-7.26063	112.64699	8	f
+Pangsit Mie Jakarta Pojok Beringin	Jl. Raya Bringin No.1, Surabaya	-7.26105	112.64569	8	f
+Moonk Cartil & Cafe	Jalan Raya Bungkal 102, Surabaya	-7.27353	112.64983	8	c
+Daycare Bee Creative	Jl. Raya Bungkal No.90, Surabaya	-7.27374	112.65054	8	
+Warkop Siboy	Jl. Raya Bumi Tengger, Surabaya	-7.26083	112.65464	8	c
+Hope Barbershop Surabaya	Jalan Bukit Tengger 6, Surabaya	-7.26144	112.65379	8	
+Zackirayah Hijab	Jl. Raya Bringin No.02, Surabaya	-7.26097	112.64747	8	
+Warung bu Tin	Jl. Raya Jelidro, Surabaya	-7.26685	112.65932	8	f
+Praktek Dokter Barokah	Jalan Raya Sawo 5, Surabaya	-7.26402	112.64677	8	h
+Kopi Hitam Tanpa Ampas	Perumahan Citra Land 3, Surabaya	-7.27478	112.64375	8	c
+Raku Hobby Shop	Ruko North Junction, RB-03, Surabaya	-7.27972	112.64619	8	
+Depot Rasa Surabaya	Jalan Raya Sambikerep 102, Surabaya	-7.27480	112.65372	8	f
+Tanah Kavling Jelidro Surabaya barat	Warkop Sebelah, Jalan Raya Jelidro 2, Surabaya	-7.26644	112.65665	8	
+SCP Express	Jalan Griya Citra Asri 1, Surabaya	-7.26091	112.64594	8	
+Harmonistreecafe	Jalan Alas Malang 31, Surabaya	-7.26315	112.64088	8	c
+Semanggi Restoran	Jl. Raya Sawo No.38, Surabaya	-7.26572	112.64606	8	f
+Xplora World Ahc	Jl. Alam Hijau No.E3 no.1, Surabaya	-7.27737	112.64275	8	
+Bengkel cak Darto	Jl. Alas Malang No.4, Surabaya	-7.26101	112.64568	8	
+Warung Bu Agus, Khas Surabaya	Jalan Tengger Kandangan XXII 2, Surabaya	-7.26147	112.65836	8	f
+Dita Junior Motor	Jl. Raya Jelidro Bar. No.81, Surabaya	-7.26637	112.65718	8	
+Latier Dermatology & Aesthetic	Taman Puspa Raya 17, Surabaya	-7.27567	112.64867	8	h
+Png Printing	Jl. Made AMD No.88, RT.04/RW.03, Surabaya	-7.27899	112.64023	8	
+Pt. Indah Logistik Cargo Surabaya	Jl. Alas Malang No.31, Surabaya	-7.26356	112.64146	8	
+The Republic of Svarga	Ruko North Junction, RA 19, Surabaya	-7.27911	112.64569	8	
+V skincare beauty	Jalan Beringin Indah No.32 Blok A, Surabaya	-7.26155	112.64919	8	
+Koffiku Surabaya	Greenwood E-9 / 6, Jl. Taman Hijau Made II, CitraLand, Kel, Surabaya	-7.27811	112.64153	8	c
+Kkado Chicken	Taman Puspa Raya 16, Surabaya	-7.27572	112.64857	8	f
+Luce Packaging	Jl. Raya Sawo No.39, Surabaya	-7.26605	112.64626	8	
+Stresso Flores Robusta	OAKWOOD PARK OW7/2, Jl. Citraland Surabaya	-7.27447	112.64916	8	c
+Almeers beauty	Griya Citra Asri, ruko no 15 kc 1, Surabaya	-7.26062	112.64594	8	
+Degrees Celcius Teknik	Jl. Raya Sambikerep Jl. Sambikerep Gg. III No.25, Surabaya	-7.27931	112.65684	8	
+Distributor Pemanas Air Wika	Surabaya	-7.27601	112.65300	8	
+Graha Mitra Asri	Jl. Graha Mitra Asri No.K-34, Surabaya	-7.26356	112.65729	8	
+Toko Mentari	Jl. Raya Jelidro Bar. No.114, Surabaya	-7.26617	112.65687	8	
+Kuenak Bakery	Blk. D, C15, Surabaya	-7.27519	112.64559	8	f
+Yayasan Al-Huda Surabaya	Surabaya	-7.26825	112.65553	8	
+Citraland Fresh Market	Jl. Taman Puspa Raya No.B12, Surabaya	-7.27582	112.64552	8	
+Masjid Al-Huda	Perumahan Perhutani, Jl. Sambirogo I No.1 Blk O, Surabaya	-7.26764	112.65633	7	m
+Masjid Al Amin Jl Tengger Kandangan Xvii/1	Jalan Tengger Kandangan XVII 1, Surabaya	-7.26133	112.65804	7	
+Bakso Sugik	Jl. Raya Bungkal No.21, Surabaya	-7.27398	112.65279	7	f
+Bebek Telaga	Telaga Utama, Surabaya	-7.27978	112.64568	7	f
+Ichihana	Taman Puspa Raya | Ruko North Junction RB 7, Citraland, Surabaya	-7.27957	112.64619	7	f
+Ricco Chocolatier	Ruko North Junction RB 21, Sambikerep	-7.27901	112.64610	7	c
+Ruko North Junction	RUKO North Junction,Citraland, Surabaya	-7.27899	112.64605	7	
+Second Bite	RB-12 Jalan Taman Puspa Raya, Surabaya	-7.27930	112.64608	7	c
+Tao Cha	Ruko North Junction RB15, Kecamatan Sambikerep, Surabaya	-7.27928	112.64610	7	c
+Donat Bahagia	Taman Puspa Raya Sambi Kerep, Surabaya, Kecamatan Sambikerep	-7.27923	112.64616	7	f
+Binh Binh	Ruko North Junction RA 18, Kecamatan Sambikerep	-7.27926	112.64561	7	f
+Kkado	Ruko North Junction Blok RA 16, Kawasan Citraland, Surabaya, Kecamatan Sambikerep	-7.27932	112.64564	7	f
+Ion Coin Laundry	Ruko North Junction RA-09, Citraland, Surabaya	-7.27932	112.64564	7	
+Lion Parcel - Tpr	Jl. Taman Puspa Raya Ruko North Junction Blok Rb-28,Kel. Sam, Surabaya	-7.27892	112.64607	7	
+Ing Vegetarian	Perum.Alam Hijau E4 Citraland 65, Made, Sambikerep, Surabaya	-7.27814	112.64220	7	f
+Loulabites	Ruko North Junction RB 05, Surabaya	-7.27792	112.64582	7	f
+Saat Seduh Coffee	A2-11 Jalan Telaga Puspa Raya, Surabaya	-7.27789	112.64538	7	c
+Kedai Makan Bangga	Ruko Taman Puspa Raya B16-17, Surabaya	-7.27619	112.64452	7	f
+Depot Oma Lieke (Masakan Khas Manado)	Taman Puspa Raya Square, Kecamatan Sambikerep, Surabaya	-7.27653	112.64481	7	f
+Nasi Campur Pelangi	Ruko Taman Puspa Raya B9, CitraLand, Kecamatan Sambikerep, Surabaya	-7.27672	112.64452	7	f
+Yong Luck Day & Night	Jalan Taman Puspa Raya, Surabaya	-7.27647	112.64616	7	f
+Ama Taiwanese Noodle	Taman Puspa Raya D No.15, Citraraya	-7.27612	112.64613	7	f
+Bak Kee Pastry	Taman Puspa Raya No D-6, Surabaya	-7.27629	112.64608	7	f
+CitraLand Market Food Court	Taman Puspa Raya (TPR) Blok D, Surabaya	-7.27595	112.64545	7	f
+Depot Barokah	CitraLand Fresh Market Food Court, Kecamatan Sambikerep, Surabaya	-7.27597	112.64555	7	f
+Depot New Karimun	CitraLand Fresh Market Food Court, Sambikerep, Surabaya	-7.27580	112.64548	7	f
+Bakwan Surabaya Cab. Citraland	Citraland Fresh Open Market, Sambikerep	-7.27579	112.64544	7	f
+Depot Devi Gudeg Jogja	CitraLand Market Food Court, Kecamatan Sambikerep, Surabaya	-7.27585	112.64545	7	f
+Chester's Bistro	Taman Puspa Raya D10, Kecamatan Sambikerep, Surabaya	-7.27593	112.64606	7	f
+Kantor Pertanahan Kota Surabaya 1	Taman puspa raya blok D no. 10 kompleks citra raya, Surabaya	-7.27550	112.64698	7	
+Dapoer Finfir	Taman Puspa Raya 15, Surabaya	-7.27558	112.64540	7	f
+Pecel Tumpang Bu Yati	CitraLand Fresh Market Food Court, Kecamatan Sambikerep, Surabaya	-7.27563	112.64564	7	f
+Semanggi Dempo Pasar Citraland	Citraland Fresh Open Market - Taman Puspa Raya, Sambikerep	-7.27563	112.64490	7	f
+光明 KWONG BING since 1950	Ruko Sentra TPR Blok C-3, Kecamatan Sambikerep	-7.27539	112.64478	7	f
+Rawon AFF Pandaan CitraLand	PJFV+RRW, Taman Puspa Utara Sambikerep, Made, Kec. Sambikere, Kecamatan Sambikerep	-7.27539	112.64458	7	f
+Lion Parcel - Woodland Sambikerep	Jl. Woodland 11 No.6/11-12,Made, Kota Sby	-7.27481	112.64333	7	
+Mitralab Buana PT	Jalan Kutisari 16, Surabaya	-7.26073	112.64436	7	
+LSP PERKAPALAN	l. Raya Bringin No.146, Bringin, Kec. Sambikerep, Surabaya, 	-7.26155	112.64676	7	
+Angkrukane Ghentoe	Jalan Jelidro 110, Surabaya	-7.26611	112.65656	7	f
+DR Manalu Jelidro Tama	Jl. Jelidro Tama, Surabaya	-7.26759	112.66000	7	h
+Teras Kopi 38	Jl. Dukuh Kapasan I No. 38, Sambikerep, Kecamatan Sambikerep	-7.26777	112.65554	7	c
+SMA Negeri 11 Surabaya	Perumnas Tandes 1, Surabaya	-7.26454	112.65762	7	
+Intan Yovie Ms Glow	sambi arum lor VIII blok 54E no 22, Kecamatan Sambikerep	-7.26389	112.65893	7	
+Cafe Kolega	Jl. Manukan Adi 12F No.99, Tandes	-7.26240	112.65975	7	c
+Lebih Tahu	Jl. Raya Bringin Indah No.36, RT.03/RW.01, Surabaya	-7.26158	112.64960	7	
+SMP Katolik Stella Maris	Tembaan 17-22, Surabaya	-7.26031	112.65910	7	
+Aura kitchin	Jalan Manukan Mukti 10, Manukan Kulon, Kec. Tandes, Surabaya	-7.26132	112.65940	7	c
+Planet Ban Wisma Tengger Kandangan Surabaya	Jl. Wisma Tengger 19/1A, Rt 02, Rw 02,Kec. Benowo, Kota Surabaya	-7.26137	112.65588	7	
+Oakwood Park Swimming Pool	Oakwood Park Cluster, Kecamatan Sambikerep	-7.27418	112.65070	7	
+Aquamarine Citraland EW 5 / 90N	Jl. Taman Puspa Raya Aquamarine EW 5 No.90 N, Sambikerep, Surabaya	-7.27514	112.65017	7	
+Surabaya Mini Soccer	IG : @MuhammadRezaFibrian, Kecamatan Sambikerep	-7.27554	112.65974	7	
+Mobil Car Care	Raya Sambikerep, No 106/B,Lontar, Kota Surabaya	-7.27818	112.65913	7	
+Alam Galaxy	Jl. Raya Bungkal No.35, Surabaya	-7.27394	112.65962	7	
+Fix You Bone Setting	Ruko North Junction RB-28 Citraland, Jl. Taman Puspa Raya, Surabaya	-7.27873	112.64600	7	
+Pastelprull Surabaya	Jl. Wisma Tengger XXI No.28, Surabaya	-7.26268	112.65677	7	c
+Peristera Christian School	Taman Puspa Raya 1, Surabaya	-7.27796	112.64484	7	
+Calipto Eatery	Perumahan Citra Land 28, Surabaya	-7.27660	112.65163	7	c
+Depo Bebek	Jl. Raya Jelidro Bar. No.104, Surabaya	-7.26678	112.65629	7	f
+Bungkal City	dk.bungkal surabaya	-7.27367	112.65306	7	
+Bungkal City	dk.bungkal surabaya	-7.27530	112.65313	7	
+PT Terminal Petikemas Surabaya	Jalan Tanjung Mutiara 1, Surabaya	-7.27111	112.64519	7	
+FiT+GYM	Jl. Raya Bukit Tengger Ruko Tengger Pelangi No.6 Blk. K, Surabaya	-7.26070	112.65416	7	
+Alfamart Dukuh Bungkal Sby	Jalan Raya Bungkal 23, Surabaya	-7.27605	112.65302	7	
+Yayasan Cinta Kasih Ibu Teresa	Jl. Raya Bringin No.5, Surabaya	-7.26072	112.64697	7	
+Masjid Nurul Muhibbin	Jl. Raya Sambikerep, RT.08/RW.04, Surabaya	-7.27999	112.65516	7	m
+Taman Puspa Raya, Citraland	Kalijaran, Surabaya	-7.27673	112.64568	7	
+SMP Negeri 20 Surabaya	Jl. Dukuh Kapasan I, Sambikerep, Surabaya	-7.26926	112.65434	7	
+Taman Tengger Kandangan	Jalan Tengger Kandangan X 17, Surabaya	-7.26214	112.65800	7	
+Bakso Langgeng	Jl. Tengger Raya No.9, Surabaya	-7.26042	112.65318	7	f
+Home, Alam Hijau CitraLand	Surabaya	-7.27595	112.64212	7	
+Dk BungkaL	Jalan Raya Bungkal 124, Surabaya	-7.27318	112.65136	7	f
+Wisma Tengger XII	Jl. Wisma Tengger XII, Surabaya	-7.26065	112.65736	7	
+Nasi Uduk Jakarta Pak yono	Jalan Raya Jelidro 53, Surabaya	-7.26663	112.65652	7	f
+Sate Ayam Bukit Tengger	Gg. 2, Surabaya	-7.26130	112.65397	7	f
+Alas Malang, Benowo Surabaya	Jalan Alas Malang 23, Surabaya	-7.26236	112.64285	7	c
+Perumahan Sambikerep Indah	Jl. Raya Sambikerep Indah, Surabaya	-7.26800	112.65703	7	
+Kantor Kecamatan Sambikerep	Surabaya	-7.26050	112.65179	7	
+Eastwood EW6-12	Eastwood EW6 No.12, Surabaya	-7.27757	112.64926	7	
+Perum Alam Galaxy	Jalan Manukan Tengah 1, Surabaya	-7.27158	112.65924	7	
+Tunas Sawo	Jl. Raya Sawo No.7, Surabaya	-7.26413	112.64679	6	
+Antares Fitness & Aerobic	Jl. Raya Kuwukan No.70-72, Surabaya	-7.27458	112.65991	6	
+Bringin Niaga	Jl. Raya Bringin Indah No.11, Surabaya	-7.26113	112.64763	6	
+Tengger kandangan timur III	Jl. Tengger Kandangan Timur III No.07, Surabaya	-7.26040	112.65897	6	
+Baraccung	Jl. Manukan Mukti, Surabaya	-7.26128	112.65894	6	f
+Lembaga Pendidikan IRIT	Jalan Sambirogo IV R-17, Surabaya	-7.27010	112.65791	6	
+Kantor Kecamatan Sambikereb	Jalan Raya Sambikerep 2, Surabaya	-7.26584	112.65517	6	
+DG Tour and Travel	Jl. Taman Puspa Raya No.B7 no.31, Surabaya	-7.27857	112.64665	6	
+Aira Almira Kids Wear	Jl. Raya Ngemplak No.32, Surabaya	-7.27072	112.64393	6	
+Bukit Tengger Regency	Jl. Raya Bumi Tengger No.36, Surabaya	-7.26143	112.65534	6	
+Sdn Kandangan 3 Surabaya	Jalan Wisma Tengger XXI 1, Surabaya	-7.26229	112.65694	6	
+Sato cuci mobil dan motor	Jl. Raya Ngemplak, Made Utara, Surabaya	-7.27057	112.64117	6	
+Alfamart Jelidro Sby	Jalan Raya Jelidro 69, Surabaya	-7.26669	112.65903	6	
+Suweneng Family Reflexology	Jalan Telaga Utama T/2, Surabaya	-7.27637	112.64561	6	
+Ravatar Store	Jl. Sambirogo No.K-21, Surabaya	-7.26865	112.65666	6	
+J&R Furniture	Jl. Sambikerep Gg. V No.54, Surabaya	-7.27681	112.65351	6	
+Praktek UMUM Dokter NIKO	Jalan Wisma Tengger I 29, Surabaya	-7.26228	112.65633	6	h
+Indomaret kuwukan surabaya	Jl. Raya Kuwukan, Surabaya	-7.27944	112.65843	6	s
+rumah syila jelidro	Dukuh Jelidro Kav. I gang melati No.8b kav. belakang, RT.7/R, Surabaya	-7.26442	112.65776	6	
+99 Ranch Market	Jalan Basuki Rahmat, Surabaya	-7.26548	112.65073	6	c
+SMPN 20 Surabaya	Jalan Dukuh Kapasan II 1, Surabaya	-7.26957	112.65491	6	
+Bumi Wana Lestari	Jl. Raya Jelidro Bar, Surabaya	-7.26830	112.65569	6	
+Praktek Umum Dokter Niko	Jl. Wisma Tengger XIX No.29, Surabaya	-7.26150	112.65598	6	h
+Camilan Barokah	Jalan Raya, Surabaya	-7.27569	112.65298	6	f
+Tiara Sayur	Jl. Raya Sambikerep No.1, Surabaya	-7.27925	112.65854	6	f
+Sultan Ayam Dan Bebek Goreng	Jl. Alas Malang - Ruko Palma Galeria RA 3-09, Surabaya	-7.26070	112.64471	6	c
+Sakurabakery	Jl. Tengger Kandangan XVII No.32, RT.01/RW.05, Surabaya	-7.26098	112.65821	6	f
+Prana Futsal	Jl. Raya Bukit Tengger No.7, Surabaya	-7.26055	112.65464	6	
+Green Semanggi Mangrove	Jl.Raya Semanggi - club house, Surabaya	-7.26588	112.64619	6	
+Warung Ijo Pak Juari Bakso Tulang Rusuk	Jl. Raya Bungkal No.14, Surabaya	-7.27803	112.65188	6	f
+DEPOT Mey mey	Citraland Fresh Market, Jl. Kalijaran No.34 Blk S, Surabaya	-7.27570	112.64532	6	f
+Ayam bakar Jarwo	Jalan Raya Beringin Indah 70, Surabaya	-7.26190	112.65060	6	f
+MTs Unggulan Girilaya	Jl. Dukuh Jelidro Kav. No.5, Surabaya	-7.26868	112.65963	6	
+Pos Bangkum Kelurahan Sambikerep	Jl. Raya Sambikerep No.121, Surabaya	-7.27436	112.65388	6	
+Nasi uduk jakarta	Jalan Raya Sambikerep 60, Surabaya	-7.27838	112.65869	6	f
+Axell Indonesia	Taman Puspa Raya 15, Surabaya	-7.27743	112.64664	6	
+Ergene Lube Chemical Paint	Taman Puspa Raya Jl. Citraland Surabaya No.A6/19	-7.27778	112.64340	6	
+Masjid Al-Muslim	Jalan Tengger Raya 1, Surabaya	-7.26132	112.65726	6	m
+Housaku Sushi & Bento	Ruko North Junction, Jl. Taman Puspa Raya RA No. 21, Surabaya	-7.27905	112.64569	6	f
+Pappa Roby Restaurant	Surabaya	-7.26157	112.65755	6	f
+Yayasan Lembaga Pengembangan Masyarakat(Ylpm)	Jalan Raya Ngemplak 4, Surabaya	-7.27174	112.64522	6	
+Warung Satria	Jl. Raya Bringin No.2, Surabaya	-7.26104	112.64690	6	f
+Grand East Wood	Grand Eastwood, Jl. Citra Pinus Selatan Sambikerep, Surabaya	-7.27921	112.64946	6	
+Angsle Ronde Ronde Gunung Kawi	Taman Gapura 2, Surabaya	-7.26380	112.65898	6	f
+Fortuna Cahaya Abadi	Taman Golf D/1, Surabaya	-7.27796	112.64460	6	
+Nam Heong Indonesia	Pakuwon Mall Level G, Surabaya	-7.27537	112.64341	6	f
+Warkop Ndeso	Jl. Raya Bringin Indah No.54, Surabaya	-7.26150	112.65008	6	c
+Barakka Land	Jl. Raya Bringin No.21, Surabaya	-7.26219	112.64690	5	
+SMPN 20 Surabaya	Jalan Kapasan 1, Surabaya	-7.26966	112.65311	5	
+Cv lancar terus	Jalan Sambikerep 136, Surabaya	-7.27998	112.64509	5	
+SDN sambikerep 5	Surabaya	-7.27487	112.65359	5	
+Pramana Baja	Gang Sumur 39, Surabaya	-7.27395	112.65162	5	
+Taman Puspa Raya	Surabaya	-7.27703	112.64729	5	
+Rumah Idaman Surabaya	Perumahan Citra Land B/5, Surabaya	-7.27635	112.64764	5	
+MIE ABLEH	Jalan Sambiroto 22, Surabaya	-7.26966	112.65665	5	f
+Grand Bukit Tengger	Surabaya	-7.26475	112.65502	5	
+Masjid Al-Furqan	Surabaya	-7.27901	112.65778	5	m
+Food court Legian, Bali	Bali PT, Jalan Margomulyo Indah 3, Surabaya	-7.26844	112.65668	5	f
+Rumah Menganti Raya	Gresik	-7.27113	112.65577	5	
+Frustsinked tattoo surabaya	Jalan Dukuh 60, Surabaya	-7.27099	112.65417	5	
+Masjid Bustanul Uluma	Jalan Raya Bungkal, Indonesia, Surabaya	-7.27634	112.65244	5	m
+North Junction	Surabaya	-7.27936	112.64569	5	
+Perumahan perhitani	Jl. Sambiroto IV C Blok C No.11, Surabaya	-7.26967	112.65765	5	
+Depot Djogja	Citraland Fresh Market, Jalan Kali Jaran S - 10, Surabaya	-7.27563	112.64568	5	f
+The Colins	Jl. Raya Kuwukan No.52, Surabaya	-7.27631	112.65945	5	
+Cungkring Pitstop	Jl. Wisma Tengger XII No.35, Surabaya	-7.26097	112.65741	5	
+Assanatama Karya Mandiri PT	Jalan Raya Sawo 122, Surabaya	-7.26538	112.64632	5	
+Depot Papi Fong	Jalan Citra Pinus Sambikerep 7, Surabaya	-7.27378	112.64098	5	f
+Quinn Cake	Jl. Raya Sambikerep Gang IV No.69, RT.03/RW.04, Surabaya	-7.27839	112.65607	5	f
+Sanggar CIKAL Surabaya	Jalan Sambirogo 4, Surabaya	-7.27668	112.65020	5	
+Yukigori Japanese Shave Ice	Taman Puspa Raya 18, Surabaya	-7.27871	112.64481	5	f
+Abg Elektronik	Surabaya	-7.26578	112.65604	5	
+Sambelan Pawon Echo	Jl. Raya Bringin Indah No.2a, Surabaya	-7.26104	112.64735	5	f
+VDX Sport Indonesia	Alam Hijau F1/7, Surabaya	-7.27582	112.64236	5	
+Ayam Kampung Suroboyo	Jalan Raya Ngemplak 4, Surabaya	-7.27133	112.64449	5	f
+Masjid Istiqomah Jelidro	Jl. Raya Jelidro No.72, RT.7/RW.1, Surabaya	-7.26683	112.65926	5	m
+Warkop Giras Gertik	Jl. Tengger Raya, Surabaya	-7.26064	112.64710	5	c
+Baby Smile School	Taman Puspa Raya 20, Surabaya	-7.27729	112.64533	5	
+Maos Motocare	Jalan Dukuh Kapasan 3 11A, Surabaya	-7.26875	112.65449	5	
+A&W Ciputra World	Jalan Mayor Jenderal Sungkono, Surabaya	-7.27698	112.64607	5	f
+Kopi Jimi RB 10	Jl. Taman Puspa Raya No.21, Surabaya	-7.27945	112.64578	5	c
+Nasi Kulit Kita	Woodland WL 15 no 31 Citraland, Surabaya	-7.27371	112.64147	5	f
+PT. Agam Tungga Jaya	Jalan Lontar Baru 3, Surabaya	-7.27789	112.65966	5	
+Smpk karitas 2	Jl. Raya Jelidro No.17, Surabaya	-7.26642	112.65916	5	
+Kantor Jasa Akuntan YF Halan	Perumahan Sawo Bukit Lestari Jl. Sawo Gg. V No.6, Surabaya	-7.26556	112.64800	5	
+Agennasatrosobo	Jalan Perum Graha Mitra Asri Blok K 7, Surabaya	-7.26342	112.65714	5	
+Loan Market North Citraland Surabaya	Taman Puspa Raya,Ciputra, Sidoarjo	-7.27557	112.64825	5	a
+Akodhyat & Partners	Taman Mansion MP3/17 Perumahan Citraland, Surabaya	-7.27916	112.64240	5	
+Gor Jelidro	jalan Jl. Raya Jelidro No.78E, Surabaya	-7.26594	112.65922	5	
+Ifa Cakes	Jl. Graha Mitra Asri No.K-25, Surabaya	-7.26435	112.65712	5	f
+Panti Asuhan Muhammadiyah At-Taqwa Putra	Jl. Raya Bringin Indah No.72 B Jl. Raya Bringin Indah No.72 , Surabaya	-7.26181	112.65086	5	
+San888	None, Surabaya	-7.27564	112.64880	5	f
+Harapan Abadi Surabaya	Jalan Raya Darmo Permai II 5, Surabaya	-7.26036	112.65693	5	
+Bringin Indah III B No.6	Jl. Bringin Indah III B No.6, Surabaya	-7.26054	112.64790	5	
+Why Drone - Jasa Drone Aerial Surabaya	Jl. Sambikerep Gg. Apel No.1 Blk B2, Surabaya	-7.27770	112.65383	5	
+Bakso and Mie Ayam Lancar Jaya	Jl. Raya Bringin Indah No.10, Surabaya	-7.26111	112.64804	5	f
+Ashter Collection	Jl. Raya Jelidro Bar. No.80, Surabaya	-7.26667	112.65898	5	
+Pangsit mie Ayam Jakarta	Jl. Raya Tengger Kandangan, Surabaya	-7.26306	112.65738	5	f
+AgenPos Bringin	Jl. Raya Bringin No.10, Surabaya	-7.26038	112.64722	5	
+Rabbani Rumah Hijab	Jalan Raya Bungkal 96, Surabaya	-7.27364	112.65031	5	
+Cakil Sablon	Jl. Jugrug Rejosari Gg. 2 No.1, Surabaya	-7.26322	112.65553	5	
+Yogalife	Perumahan Citra Land 28, Surabaya	-7.27814	112.64922	5	
+caksu konstruksi	Jl. Sambikerep Gg. III No.66, Surabaya	-7.27884	112.65552	5	
+Lontar	Surabaya	-7.27426	112.65351	5	
+Time Zone Surabaya Plaza	Jalan Pemuda, Surabaya	-7.27614	112.65992	4	c
+Semanggi sawo mandiri	Jl. Raya Sawo No.42, RT.01/RW.02, Surabaya	-7.26625	112.64629	4	f
+FIT Gym and Mixed Martial Arts	Ruko Taman Puspa Raya, Citraland, Surabaya	-7.27676	112.64600	4	
+Cafe La Bambu	Jl. Jugrug Rejosari No.70, Surabaya	-7.26529	112.65509	4	c
+Salon Titin	Jl. Sambiroto No.46 Blok N, Surabaya	-7.26719	112.65715	4	
+Bakso Solo & Mie Ayam Bringin	Jl. Raya Bringin No.7A, Surabaya	-7.26074	112.64702	4	f
+Rillah Cafe and Juicy	Surabaya	-7.26279	112.64668	4	c
+Tan's Interior Design & Furniture	Sambikerep Lakasantri, Surabaya	-7.27992	112.65164	4	
+Makam Islam	Jl. Raya Ngemplak, Surabaya	-7.27168	112.64733	4	
+Depot Tante Noni	Citraland Fresh Market, Jalan Kali Jaran Jalan Raya, Surabaya	-7.27555	112.64570	4	f
+Narti Sambikerep	Jalan Sambi Kerep IV 4, Surabaya	-7.27914	112.65810	4	
+Frasa Agency	Perumahan Citra Land 26, Surabaya	-7.27570	112.64112	4	
+Pt.bejo Mulyo Abadi	Jl. Alas Malang No.17, Surabaya	-7.26338	112.64199	4	
+Filadelvia Beauty Treatment	Taman Puspa Raya 9, Surabaya	-7.27532	112.64350	4	
+Mars Music Studio	no. Benowo, Jalan Raya Jl. Raya Bukit Tengger No.1, Surabaya	-7.26105	112.65477	4	
+Maemie Sub	Dukuh jelidro barat lapangan kavling blok A no 7 RT/RW : 06/, Surabaya	-7.26595	112.65857	4	f
+Teras Kopi	Jl. Dukuh Kapasan I No.38, Surabaya	-7.26768	112.65560	4	c
+P&C Koin Laundry	70, Surabaya	-7.27275	112.65399	4	
+Panti Asuhan as Salam	Jalan Raya Jelidro 2, Surabaya	-7.27670	112.65917	4	
+Kantin PT Tjakrindo Mas	Jalan Raya Kepatihan 168, Surabaya	-7.27670	112.65155	4	f
+Potong Rambut Boy'z	Jl. Raya Bringin No.4, Surabaya	-7.26076	112.64706	4	
+Bakso Jumbo Raja	Jl. Raya Sambikerep No.112, Surabaya	-7.26756	112.65562	4	f
+Lituhayu	Jalan Sambirogo IV R/6, Surabaya	-7.26852	112.65715	4	
+Panti Asuhan as Salam	Jalan Raya Jelidro 2, Surabaya	-7.26557	112.65549	4	
+Uc_hoteltourismbusiness	CitraLand CBD Boulevard,Made, Kec. Sambikerep, Surabaya	-7.27860	112.64475	4	
+Pecel Pincuk Tien Khas Madiun	Citralaeinland fresh market jl. Kalijaran Block S No. 48, Surabaya	-7.27589	112.64536	4	f
+Hero Multi Sentosa PT	Jalan Alas malang 11, Surabaya	-7.26217	112.64304	4	
+Ajiiib	Jl. Raya Sambikerep No.4, Surabaya	-7.27820	112.65878	4	f
+UD Lan Jaya	Jl sambiroto gang kavling blok N 42 i Jl sambiroto gang kavl, Surabaya	-7.26720	112.65686	4	
+Soto Ayam '99	Jl. Raya Sawo Jl. Sawo Gg. IV No.36, RT.04/RW.02, Surabaya	-7.26526	112.64702	4	f
+Gor Badminton Jugruk Rejosari	arjug, Surabaya	-7.26395	112.65538	4	
+Anshell Plastic and Packaging	Ruko Kingstown, JL. Citra Raya, Blok KK No. 02, Surabaya	-7.27979	112.64387	4	
+Dokter FH. Manalu	Jl. Jelidro Tama No.1, Surabaya	-7.26747	112.65842	4	h
+Toko Delta	Pasar Mayestik, Lantai Dasar Los O-AKS Blok C Unit 57-58, Ja, Surabaya	-7.26043	112.65889	4	
+Vakum Kasur Surabaya	Ruko, Taman Puspa Raya Citraland No.B3, Surabaya	-7.27684	112.64461	4	
+Gantangan ARBC	Jl. Raya Ngemplak, Surabaya	-7.27079	112.64548	4	
+Valentina Henny XMNC	Ruko Mezzanine 8, Surabaya	-7.27799	112.64469	4	
+SLB B-C Santi Mulia	JL. Kav. Jugrug Baru No.3-4, Surabaya	-7.26175	112.65466	4	
+Murai Batu Basudewo	Jl. Raya Sawo Gang II No.13, RT.5/RW.2, Surabaya	-7.26464	112.64647	4	
+Dofu Auto Cleaner	Jl, Dukuh Jelidro Kav. II Gg. Makam No.54, Surabaya	-7.26905	112.65974	4	
+Dapur Anugerah	Jalan Raya Sawo 19, Surabaya	-7.27065	112.64558	4	f
+Surabaya Kereta Kencana	Jl. Raya Tengger Kandangan No.88, Surabaya	-7.26144	112.65764	4	
+Bak Kee Pecinan	Taman Puspa Raya 6, Surabaya	-7.27861	112.64112	4	f
+Go Glamorous Indonesia	Jalan Sambikerep 22, Surabaya	-7.27757	112.65202	4	
+Toko Arsa	Jalan Sambi Arum 33, Surabaya	-7.26392	112.65984	4	f
+Warung Kopi Giras 99	Sambi Kerep, Surabaya	-7.26585	112.65794	4	c
+Teras kopi	Jl. Bringin Indah VII No.26, Surabaya	-7.26174	112.64932	3	c
+Warung kopi rio	Jl. Sawo VI Gg. Masjid No.29, Surabaya	-7.26671	112.64732	3	f
+New Sheila Collection	Jl. Raya Bungkal No.114, Surabaya	-7.27215	112.65425	3	
+Bidan Rahma Zuliani	Jl. Sambiroto II No.22, Surabaya	-7.27014	112.65738	3	h
+Jualan kambing	Jalan Jugrug Rejosari 62, Surabaya	-7.26342	112.65559	3	
+TK Putra Putri Indonesia	Jalan Raya Ngemplak 17, Surabaya	-7.27095	112.64359	3	
+Gendoel Surabaya	Jl. Raya Sambikerep No.RT.07, RT.RW.04/RW.4, Surabaya	-7.27937	112.65269	3	
+Warkop Pakde	Jl. Dukuh Kapasan I No.38, Surabaya	-7.26768	112.65553	3	c
+Afin Ray White	ray white citraland, Surabaya	-7.27688	112.64458	3	
+Food Tech UC	Surabaya	-7.27751	112.64661	3	
+RedBoxx	Jalan Sambikerep, Surabaya	-7.27982	112.65463	3	f
+Warung Makan Mbak Wati	Jl. Raya Bumi Tengger, Surabaya	-7.26101	112.65471	3	f
+Arias bakery Kue basah & kering, hantaran nikah, brownies, kue nampan,	Jl sambiarum lor I no.68 blok 54b, 34, Surabaya	-7.26433	112.65923	3	f
+Lahiran Moments	Citraland Northwest NA 05-55, Surabaya	-7.27461	112.64127	3	
+Supplier Kawat	Gg. Sumur No.50c, Surabaya	-7.27338	112.65142	3	
+Jl.sambiroto blok e no 21	Jl. Sambiroto, Surabaya	-7.26954	112.65668	3	
+edutrips.id	Jalan Raya Bringin 8a, Surabaya	-7.26017	112.64722	3	
+Ud. Tunggal Jaya	Jl. Raya Sawo No.1 A, Surabaya	-7.26140	112.64699	3	
+MusiChords Surabaya	Kingstown 7, Surabaya	-7.27993	112.64449	3	
+bringin indah	Jl. Bringin Indah III B No.3A, Surabaya	-7.26162	112.64767	3	
+Juragan LED Surabaya	Jalan Raya Bungkal 49, Surabaya	-7.27401	112.65202	3	
+Restoration Living	Blk. D, C8, Surabaya	-7.27681	112.64635	3	
+Woodland	Woodland-Citraland, WL 7 No.22, Surabaya	-7.27443	112.64282	3	
+Bu Sri Toko	Jalan Randusari Pos II 354, Surabaya	-7.26138	112.65620	3	
+Logofiliate	CitraLand CBD Boulevard, Made, Kec. Sambikerep, Surabaya	-7.27860	112.64475	3	
+PT. Arrohman Tour & Travel Distributor Tiket Jatim	Jl. Dukuh Kapasan III No.31, Surabaya	-7.26824	112.65396	3	
+Susilo Motor	Taman Puspa Raya Jl. Citraland Surabaya No.3 Blok D3	-7.27473	112.64597	3	
+Food Court	Citra Land, Surabaya	-7.27562	112.64566	3	f
+Pakan Indonesia	Jl. Raya Suroboyo, Mojokerto KM 19 Bringin Wetan, Surabaya	-7.26105	112.64702	3	
+Miss Cimory Wiyung	perumahan pratama, Surabaya	-7.27620	112.64619	3	
+Semanggi Suroboyo	Jl. Raya Sawo No.40, Surabaya	-7.26609	112.64631	3	f
+Putri Sukma Xmnc	Taman Puspa Raya 8, Surabaya	-7.27720	112.64455	3	
+S&H Bird Farm	Jalan Gang Sawo V 1A/12, Surabaya	-7.26578	112.64696	3	
+Tiptop Page	Taman Puspa Raya 16, Surabaya	-7.27572	112.64857	3	
+Adnan bracket	Jalan Sambikerep 6, Surabaya	-7.27521	112.65298	3	

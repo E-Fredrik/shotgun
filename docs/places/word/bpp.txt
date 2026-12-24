@@ -1,0 +1,42 @@
+BPPKAD Kabupaten Blora	Jl. Gatot Subroto No.111, Blora	-6.96918	111.39995	9	
+BPPKAD Kota Probolinggo	Jalan Panglima Sudirman 19, Probolinggo	-7.75328	113.21436	9	
+SMA Unggulan BPPT Al Fattah	JL. PONPES AL-FATTAH SIMAN, Lamongan	-7.11667	112.41701	9	
+SMA Unggulan BPPT Al Fattah	Siman Sekaran, Lamongan	-7.04612	112.28728	9	
+BPP Kebonsari Kecamatan Kebonsari	Jl. Husni Thamrin, Madiun	-7.72063	111.50771	9	
+BPPKA Kota Mojokerto	Jl. Letkol Sumarjo No.62, Mojokerto Kota	-7.46265	112.43499	9	
+SMA Darul Ulum 2 BPPT	Pondok Pesantren Darul Ulum, Jombang	-7.54570	112.27226	9	
+BPP Jogoroto	Jarak Kulon Jogo Roto, Jombang	-7.59951	112.29064	9	
+BPP Sempu	Jl. Raya Kalisetail, Banyuwangi	-8.33850	114.14901	9	
+BPPMNU Darul Hikmah Prasung	Jl. Mbah Sholeh, RT.04/RW.02, Sidoarjo	-7.42553	112.74178	9	
+SMA Unggulan Haf-sa Zainul Hasan BPPT Genggong	Padjarakan, Genggong, Probolinggo	-7.76612	113.38129	9	
+BPP Kecamatan Siliragung	Unnamed Road, Banyuwangi	-8.55494	114.11172	8	
+SMA Unggulan BPPT Darussholah	Jalan Kacapiring 23, Jember	-8.16675	113.68786	8	
+BPPKAD Kota Kediri	Jl. Pahlawan Kusuma Bangsa No.97, Kediri Kota	-7.81653	112.02663	8	
+Balai Penyuluhan Pertanian (BPP) Kecamatan Kanigoro	Jl. Melati No.68, Blitar Kabupaten	-8.14276	112.22276	8	
+BPP Tambakromo	Jalan Raya Gabus-Tambakromo 49, Pati	-6.85188	111.05013	8	
+Bpppakb Tulungagung	Jalan Pahlawan 3 2, Tulungagung	-8.05147	111.90932	8	
+PAUD BPPI Cokroaminoto	Jalan Muria 12, Kediri Kabupaten	-7.76607	112.19559	8	
+Badan Pendapatan Pengelolaan Keuangan dan Aset Daerah BPPKAD	Jl. RA. Kartini No.2, Tuban	-6.89742	112.06453	8	
+Bpp Kec Pare	Jalan Gatot Subroto 2, Kediri	-7.76949	112.16917	8	
+BPP Kec Pati	Jalan Syeh Jangkung, Pati	-6.75661	111.03016	7	
+Auditorium BPPP Banyuwangi	Jl. Raya Situbondo, Desa No No.Km. 17, Banyuwangi	-8.07253	114.42194	7	
+BPPKAD Kabupaten Grobogan	Jalan S.Parman No.23 Lantai 1 dan 2 Purwodadi, Grobogan	-7.08271	110.91801	7	
+Bpp Kecamatan Jati	Jalan Jati - Jegong, Kecamatan Jati	-7.20604	111.28989	7	
+Sma Darul Ulum 1 Unggulan Bppt Jombang	Pp. Darul Ulum, Jombang	-7.51827	112.28072	7	
+Bppkb Prov. Jatim	Jl. Ngagel Jaya Tengah 102, Surabaya	-7.29188	112.76100	7	
+BPP Kecamatan Tambakromo	Jl. Gabus-Tambakromo, Pati	-6.87336	111.04585	7	
+Kantor BPPKAD Kabupaten Gresik	Gresik	-7.16993	112.60049	7	
+Bpp Kec.pagak Kab. Malang Jatim	Pagak Kec. Pagak Kab. Malang Jatim	-8.14624	112.55981	7	
+Bpphlhk	Jalan Raya Juanda 99, Sidoarjo	-7.38207	112.75799	7	
+Kantor BPP	Jl. Raya Perusahaan No.19, Malang Kabupaten	-7.91478	112.64979	6	
+BPP Palur	Jl. Raya Solo-Tawangmangu, Sukoharjo	-7.57272	110.88090	6	
+BPP Demung	Situbondo	-7.73266	113.71187	6	
+BPP Rembang	Rembang	-6.71984	111.34664	6	
+BPPKAD Kabupaten Rembang	Jl. Diponegoro No.90, Rembang	-6.70597	111.35046	6	
+Bppmhkp Surabaya I	Jalan Raya Ir H Juanda 80, Sidoarjo	-7.38056	112.74591	5	
+Bpp genteng	Jalan Hasanuddin 101, Banyuwangi	-8.36493	114.16281	5	
+BPP Kecamtan Bulu	Jln Raya Rembang-Blora .Desa Bulu Kec Bulu 59255	-6.85997	111.40765	5	
+BPP Kecamatan Sukorejo	Jl. Matoa Raya Glatik Timur No.2, Pasuruan	-7.71654	112.72179	5	
+BPP Sumber	Rembang	-6.79774	111.25601	5	
+BPPM Pondok Modern Darussalam Gontor	Ponorogo	-7.92816	111.49871	5	
+BPP Kecamatan Gampengrejo	Jl. Kediri Kertosono No.KM.6, RW.No.42, Kediri Kabupaten	-7.76409	112.02750	5	

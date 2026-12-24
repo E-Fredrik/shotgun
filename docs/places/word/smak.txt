@@ -1,0 +1,25 @@
+SMAK St. Hendrikus	Arief Rahman Hakim No.40-44, Surabaya	-7.29001	112.77785	9	
+SMAK St Albertus	Jalan Talang 1, Malang	-7.96875	112.61984	9	
+SMAK Stella Maris	Jl. Indrapura No.32, Surabaya	-7.24001	112.73197	9	
+SMAK Kolese Santo Yusup	Jl. Simpang Borobudur No.1, Malang Kota	-7.93903	112.63854	9	
+SMAK MR Supra	Jl. Panglima Sudirman No.64, Pasuruan	-7.65300	112.89935	9	
+SMAK Seminari Garum	Jl. Merdeka Timur No.4, RW.6, Blitar	-8.07459	112.22611	9	
+SMAK Frateran	Jl. Jembatan Merah, Surabaya	-7.24097	112.73753	9	
+SMAK Yos Sudarso Batu	Jalan Panglima Sudirman 63, Batu	-7.86861	112.51785	9	
+SMAK St. Augustinus Kediri	Jl. Veteran No.3, Kediri Kota	-7.81124	112.00171	9	
+SMAK Hikmah Mandala	Jl. Jaksa Agung Suprapto No.74, Banyuwangi	-8.21630	114.36121	9	
+SMAK Mgr. Soegijapranata	Jalan Diponegoro 63, Lumajang	-8.13350	113.22877	9	
+Ruang Tengah Asrama Putra SMAK Kolese Santo Yusup	Jalan Simpang Borobudur 1, Malang Kota	-7.93832	112.63889	8	
+SMAK Untung Suropati	Jl. Untung Suropati No. 33, Sidoarjo	-7.44702	112.72150	7	
+SMAK St Louis 1 Surabaya	Jl. Polisi Istimewa No. 7, Surabaya	-7.28068	112.74353	7	
+Ikatan Alumni (IKA) SMAK St. Louis 1	Jl. Polisi Istimewa No.7, Surabaya	-7.28054	112.74324	7	
+Smak Gloria1	Jalan Raya Sukomanunggal Jaya 25a, Surabaya	-7.27061	112.69527	7	
+SMAK Lamaholot Witihama	witihama,adonara flores timur	-7.97078	112.60467	7	
+Smak Gloria1	Jalan Raya Sukomanunggal Jaya 25a, Surabaya	-7.27598	112.70383	6	
+Smakuska	jln. K. H Dewantata 175, Sidoarjo	-7.41616	112.59177	6	
+smakkosayu.id	Jl. Simpang Borobudur No. 1 Malang	-7.93993	112.63853	6	
+Smak Diponegoro Blitar	Tx Blitar, Hasanudin 18	-8.09902	112.14188	5	
+Yayasan & SMAKr. Pandhega Jaya	LCC building, Sidoarjo	-7.32953	112.74355	5	
+Lapangan Belakang SMAK Kosayu	Jalan Simpang Borobudur 1, Malang Kota	-7.93800	112.63945	5	
+Auditorium SMAK Petra 1	Ruko Plasa Graha Family, Surabaya	-7.29161	112.67725	5	
+Laboratorium kimia SMAK St. Louis 1	Jalan Polisi Istimewa 7, Surabaya	-7.28043	112.74366	5	

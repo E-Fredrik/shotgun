@@ -1,0 +1,5 @@
+WBS "Warung Belut Sehat"	Jalan Raya Kanor 1, Bojonegoro	-7.09170	112.02097	9	h
+Wbs wheel	Jalan Wiyung 6, Surabaya	-7.31391	112.69955	9	
+Warkop WBS	Sobontoro, Tulungagung	-8.08159	111.89033	8	c
+WBS "Warung Belut Sehat"	Jalan Kano 12, Bojonegoro	-7.09681	112.02975	6	h
+Penyetan Ndower WBS	Surabaya	-7.25383	112.70424	6	f

@@ -1,0 +1,25 @@
+SMKN 1 Sepulu	Jl. Raya Sepulu No.89 A, Bangkalan	-6.89696	112.96062	9	
+Sdn Sepulu 2	Bangkalan	-6.89182	112.96412	9	
+Toko jaya diri	Jl. Sepulu-Geger, Bangkalan	-6.89844	112.96583	8	f
+Klinik Utama Warda Sepulu Bangkalan	Bangkalan	-6.89749	112.96529	8	
+Asrol Ulum	Jl. Masjid Al_ittihad Klapayan, Bangkalan	-6.89732	112.96880	8	
+Apotek Gaisyah Pratama	Jl. Samudra No.37, Bangkalan	-6.88993	112.96030	8	
+Sepulu City	Bangkalan	-6.88747	112.96365	8	
+Rafa Celluler	Jl. Raya Asem Jajar Ahatan Sepulu Pasar Ke Selatan 20 Meter, Bangkalan	-6.89793	112.96582	7	
+Pasar Sepulu	Jalan Raya Sepulu, Bangkalan	-6.89732	112.96561	7	f
+Masjid Riadhul Abidin Prancak Sepulu	Prancak, Bangkalan	-6.88923	112.96509	7	m
+Pantai Pelabuhan Sepuluh	pancak, Bangkalan	-6.88976	112.96049	7	
+Pasar Asem Jajar Sepuluh Bangkalan Madura	Sepuluh Bangkalan Madura	-6.89750	112.96687	7	
+Langgar Dzawil Albab Ligiliyan Sepulu	Bangkalan	-6.89025	112.96119	7	m
+Pasar Sore Sepulu	Jl Raya Pasar Sore Candi Sepulu Bangkalan	-6.88974	112.96243	6	
+Mardlotillah Sepulu	Bangkalan	-6.89301	112.96075	6	
+Bank BRI UNIT Sepulu	Asem Jajar VI No.15, Bangkalan	-6.89757	112.96457	6	a
+Pentol Tahu TRJ	Cafee.TRJ.Kembangsari, Bangkalan	-6.89733	112.96878	6	
+Madin Almiftah Al Islamiyah	Prancak Sepuluh Bangkalan Jawa Timur	-6.88801	112.96455	6	
+Masjid Al-Ikhlas	Bangkalan	-6.89256	112.96255	6	m
+Warung Kopi Neng Ma	Bangkalan	-6.89121	112.96413	5	c
+Rujak Petis Sepulu	Ds Candih, Bangkalan	-6.89677	112.96128	5	f
+Iksan Madura	Bangkalan	-6.89702	112.96197	5	
+New Purnama Cell	Bangkalan	-6.88973	112.96159	4	
+Indomaret Sepulu	Jalan Raya, Bangkalan	-6.89758	112.96429	4	s
+BPM Hj.Musdalifah Niwar	Bangkalan	-6.89803	112.96635	4	h

@@ -1,0 +1,11 @@
+Puskesmas Silo II	Pertelon, Jalan Silo Sanen No.72, Jember	-8.23180	113.85070	9	
+MMU B-39	karangharjo, silo, Jember	-8.23997	113.84389	9	
+SMP Al-Miftah Silo	Jl. Simpang Tiga, Jember	-8.23639	113.84681	9	
+Wr. Sate Ayam P. TIK	Jl. Simpang Tiga, Jember	-8.23640	113.84771	8	f
+Bakso Rosak Silo	Jl. Simpang Tiga Partelon, Jember	-8.22917	113.85254	8	f
+Panti Persalinan Nuris Silo	Jl. KH. Rofiaddin No.01, Jember	-8.22744	113.85267	7	
+MIS Nurul Islam	Jalan KH Rofiaddin 2, Jember	-8.22695	113.85268	7	
+Kali Kebonlangsep	Jember	-8.22758	113.85120	7	
+Kali Manggung	Jember	-8.22719	113.85232	7	
+Pabrik Tahu Kaconk Primus	8f8da20e21aead6, Jember	-8.22075	113.85785	6	s
+Barong Cell Jaya	Jl. Simpang Tiga, Jember	-8.22609	113.85248	4	s

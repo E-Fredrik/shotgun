@@ -1,0 +1,656 @@
+Pizza Hut	Jl. Jenderal Ahmad Yani No.86, Banyuwangi	-8.22205	114.36772	9	f
+Apotek SATU Farma	Jl. Kepiting No.7D, Banyuwangi	-8.23440	114.36338	9	h
+Kedaton House Syariah	Jl. Kolonel Sugiono No.17, Banyuwangi	-8.22597	114.37063	9	
+Surya Kopitiam	Jalan Mendut 1, Banyuwangi	-8.22048	114.36318	9	c
+Mentari Restaurant	Jl. Kolonel Sugiono No.17, Banyuwangi	-8.22588	114.37065	9	f
+Museum Blambangan	Jl. Jenderal Ahmad Yani No.78, Banyuwangi	-8.22093	114.36816	9	
+Dinas Pendidikan Kabupaten Banyuwangi	Jl. K.H. Agus Salim No.5, Banyuwangi	-8.22862	114.36137	9	
+Sentracom Banyuwangi	Jl. K.H. Agus Salim No.22, Banyuwangi	-8.22768	114.36034	9	
+Indomaret	Jalan Jenderal A Yani, Banyuwangi	-8.22096	114.36806	9	s
+Jolie Beauty Center	Jl. Mendut No.61, Banyuwangi	-8.22174	114.36540	9	
+Indomaret	Jalan KH Agus Salim, Banyuwangi	-8.22835	114.36140	9	s
+Toko Madu Kopi	Perum, Jl. Taman Sutri Indah No.D-10, Banyuwangi	-8.23941	114.36379	9	c
+Toko Kopi Sumber Rejeki	Jl. Kolonel Sugiono No.21, Banyuwangi	-8.22564	114.37102	9	c
+Banyuwangi Homestay	Jalan Ikan Wijinongko, Perum Harapan Indah Blok A10, Banyuwangi	-8.23612	114.36920	9	
+Galeria Studio	Perum Puri Kertosari Asri Blok A3, Banyuwangi	-8.22885	114.37306	9	
+Masjid KH Ahmad Dahlan	Jalan Adi Sucipto 54, Banyuwangi	-8.22810	114.36479	9	m
+UD Kurniya Car Wash	Jl. Kepiting No.62, Banyuwangi	-8.23444	114.36357	9	
+Rawon Bik Ati	Jl. A. Yani, Banyuwangi	-8.22432	114.36703	9	f
+House Of Coffee	Jl. Brigjen Katamso No.24, Banyuwangi	-8.22715	114.36868	9	c
+Kulino House	Jl. Kapten Waroka No.08, Banyuwangi	-8.22442	114.37013	9	f
+Warung Mama Alo	Gg. I No.8, Banyuwangi	-8.23380	114.36491	9	f
+Backpacker Kawah Ijen	Jl. K.H. Agus Salim No.3A, Banyuwangi	-8.22968	114.36261	9	
+Masjid Imanulloh	Jl. Mendut Gg. 14, Banyuwangi	-8.22422	114.36260	9	m
+Baron Ndut's Steaks and Burgers	Jl. K.H. Agus Salim No.20a, Banyuwangi	-8.22794	114.36051	9	f
+Yasaka Fried Chicken	Jl. Jenderal Ahmad Yani No.89, Banyuwangi	-8.22462	114.36691	9	f
+Kopi Padis	Jalan Mendut Gang 9 5, Banyuwangi	-8.22463	114.36452	9	f
+Pengadilan Negeri Banyuwangi	Jalan Laksamana Muda Adi Sucipto 26, Banyuwangi	-8.22866	114.36435	9	
+Vionata Supermarket	Jl. Jenderal Ahmad Yani No.37A, Banyuwangi	-8.22075	114.36873	9	f
+KPP Pratama Banyuwangi	Jl. Adi Sucipto 27, Tukangkayu, Kec. Banyuwangi	-8.22915	114.36492	9	
+Yaope Cafe and Resto	Jl. Letjen Sutoyo No.21, Banyuwangi	-8.22105	114.37144	9	f
+Pasar Daerah Karang Rejo	Jl. Ikan Wader Pari, Banyuwangi	-8.22232	114.37592	9	s
+Laptop Banyuwangi DD Tech Computer	Jl. Adi Sucipto No.8, Banyuwangi	-8.22759	114.36531	9	
+Baznas Banyuwangi	Jl. Jenderal Ahmad Yani No.108, Banyuwangi	-8.22496	114.36660	9	
+Tahu jenggirat tangi,tahu Walek,Oleh-oleh khas Banyuwangi	Jalan Adi Sucipto 53, Banyuwangi	-8.23209	114.36205	9	f
+TMP Banyuwangi	banyuwangi	-8.22337	114.36777	9	
+Toko Happy	Jl. Letjen Sutoyo No.22, Banyuwangi	-8.22141	114.37208	9	s
+Waroeng Palembang	Jl. Terusan Borobudur No.9, Banyuwangi	-8.22155	114.36207	9	f
+NRP Property BWX	Jalan Al Hilal 10, Banyuwangi	-8.22922	114.36080	9	
+Titan's Greenhouse Homestay	Jl. Ikan Jrabangan No.2A, RT.Lingkungan Setendo/RW.003/005, Banyuwangi	-8.23117	114.36403	9	
+Warung WAPO	Jalan Al Hilal No.10, Banyuwangi	-8.22913	114.36052	9	c
+pasha cell	Jl. KH Abdul Wahid, Banyuwangi	-8.22544	114.37373	9	
+Moengkopi Jiwa Tajir	Jl. Borobudur Gg. XI No.02, Banyuwangi	-8.22040	114.36710	9	c
+Pusat Batik Banyuwangi	jl. tukang kayu no. 96b, Banyuwangi	-8.23120	114.36910	9	
+R-Sma-Bi Negeri 2 Genteng	Jl. Pandan - Kembiritan - Genteng - Banyuwangi	-8.22618	114.36445	9	
+Dimsum Bosque Banyuwangi	Jalan Kepiting 39, Banyuwangi	-8.23360	114.36434	9	f
+Kezia Facial Spot	Jl. Kepiting Ruko kepiting No.5, Banyuwangi	-8.23239	114.36546	9	
+TKM Khodijah 30 Banyuwangi	Jalan Kol Sugiono Gg Warudoyong, Banyuwangi	-8.22434	114.37202	9	
+Jaran Goyang Resto	Jalan Kolonel Sugiono 91, Banyuwangi	-8.22580	114.37047	9	f
+STMIK PGRI Banyuwangi	Jl. Jenderal Ahmad Yani No.80, Banyuwangi	-8.22139	114.36774	9	
+Singosari Guest House	Jl. Singosari, Banyuwangi	-8.22663	114.36211	9	
+Disbudpar Banyuwangi	Jalan A Yani 15, Banyuwangi	-8.22093	114.36818	9	
+Fat Cafe Banyuwangi	Jl. Kepiting No.50, Banyuwangi	-8.23529	114.36282	9	c
+Green Mom and Baby Spa	perum CPI2/ 29, Banyuwangi	-8.23170	114.37374	9	h
+Warung Mbok Sul	Jl. Brigjen Katamso No.6, Banyuwangi	-8.22688	114.36786	9	f
+Osing Deles Cafe & Resto	Jl. K.H. Agus Salim No.12A, Banyuwangi	-8.22851	114.36172	9	f
+oxz barbershop	Jl. Airlangga No.4, Banyuwangi	-8.23292	114.36040	9	
+Optik Bimasakti	Jl. Adi Sucipto No.7, Banyuwangi	-8.22778	114.36560	9	
+Masjid Al Hilal	Jalan Trunojoyo 46, Banyuwangi	-8.22897	114.36011	9	m
+SD Negeri Model	Jl. Ikan Wijinongko No.23, Banyuwangi	-8.23619	114.36914	9	
+Nasi Tempong Gang V	Jl. Ikan Lele Gg. V, Banyuwangi	-8.23054	114.36555	9	f
+AMETHYST	Jl. Kepiting No.100, Banyuwangi	-8.23292	114.36478	9	c
+Ramayana	Jalan adi sucipto, Banyuwangi	-8.22872	114.36433	9	
+JDIH Kabupaten Banyuwangi	Jalan Jenderal Ahmad Yani 100, Banyuwangi	-8.22314	114.36636	9	
+Nasi Tempong Mbok Nah	Jl. Kolonel Sugiono No.16, Banyuwangi	-8.22415	114.37184	9	f
+Lesehan Setia Kawan Banyuwangi	Jalan Adi Sucipto 48, Banyuwangi	-8.23152	114.36216	9	
+Ervina Salon	Jl. Kol. Sugiono, Banyuwangi	-8.22627	114.37079	9	
+CIMA SAKTI	Banyuwangi	-8.22772	114.36551	9	
+Roti Bakar Super Premium	Jl. Adi Sucipto No.36, Banyuwangi	-8.22978	114.36380	9	f
+Kedai Ichiee Suki & Dimsum	Jalan Mendut 67, Banyuwangi	-8.22201	114.36532	9	f
+Klinik Bunda	Banyuwangi	-8.22773	114.36559	9	h
+Ahli Kunci Immobilizer Banyuwangi	Jl. Penataran, Banyuwangi	-8.22006	114.36857	9	
+KPP Pratama Banyuwangi	Jalan Adi Sucipto 26, Banyuwangi	-8.22974	114.36433	9	
+Fakultas Hukum	Jalan Adi Sucipto 26, Banyuwangi	-8.22978	114.36385	9	
+Bebek Songkem Taretan	Jl. Borobudur No.17, Banyuwangi	-8.22229	114.36469	9	f
+Bank BNI	Jl. Brigjen Katamso No.46, Banyuwangi	-8.22766	114.36929	9	a
+Puskesmas Kertosari	Jalan Ikan Hiu, Banyuwangi	-8.22640	114.37473	9	
+Pawon Lontong	Jl. Mendut Gg. 5 No.9, RT.1/RW.01, Banyuwangi	-8.22055	114.36300	9	f
+SD Negeri 2 Tukang Kayu	Jl. Kolonel Sugiono No.51, Banyuwangi	-8.22315	114.37203	9	
+GRIYA ASRI - Kost Putra & Guest House	Jalan Sawo Indah 9, Banyuwangi	-8.22578	114.36703	9	
+MPM Insurance Banyuwangi	Jalan S Parman 1, Banyuwangi	-8.22323	114.37704	9	
+Pizzamini	Perum griya pesona, Karangrejo, blok k07.Rt002.Rw003, Banyuwangi	-8.22324	114.37984	9	f
+Masjid Baitul Mustaqim	Jl. Kolonel Sugiono No.57, Banyuwangi	-8.22205	114.37263	9	m
+Lauk Pauk Amanah	Unnamed Road, Banyuwangi	-8.22788	114.37579	9	
+PAWON ROSO Cafe n Resto	Jl. Ikan Wijinongko Perum Sobo Water spring blok D13-14 Sobo	-8.23668	114.36605	9	f
+Jolie Salon	Jalan Mendut Taman Baru Kec. Banyuwangi	-8.22202	114.36526	9	
+SDN 1 Kertosari	Jl. Ikan Hiu Kertosari, Banyuwangi	-8.22595	114.37444	9	
+Surya Kuliner	Jalan Ahmad Yani 104, Banyuwangi	-8.22460	114.36655	9	f
+Griya Asri Furniture	Jl. Kepiting No.57, Banyuwangi	-8.23538	114.36240	9	
+Rumah Makan Pawone Wong Osing	Jl. Brigjen Katamso No.4b, Banyuwangi	-8.22686	114.36744	9	c
+Cakrawala Optik	Jln Ikan Tongkol, Citra Pesona Indah I Blok Citra No.29, Banyuwangi	-8.23099	114.37337	9	
+Yamaha SIP Sobo Banyuwangi	Jl. Adi Sucipto No.98, Banyuwangi	-8.23332	114.36048	9	
+Glory Cetak Foto	Gedung Galeria Studio, Jl. Ikan Tongkol No.Perum Lantai 1, Banyuwangi	-8.22876	114.37308	9	
+MAN 1 Banyuwangi	Jl. Ikan Tengiri No.02, Banyuwangi	-8.23273	114.36269	9	
+Exhale Store	Jl. Kolonel Sugiono No.18, Banyuwangi	-8.22536	114.37118	9	
+Kedai Mama Agam	Perum Puri Kertosari Asri Blok H3, Jl. Ikan Tongkol, RT.05/R, Banyuwangi	-8.22888	114.37457	9	f
+SLTP 4 Banyuwangi	Jalan Borobudur 4, Banyuwangi	-8.22229	114.36517	9	
+Masjid Darul Arqom	Jl. Penataran, Banyuwangi	-8.22029	114.36633	9	m
+MoCa Mobile Cafe	Jl. Letnan Sanyoto No.2A, Banyuwangi	-8.22323	114.36790	9	c
+Universitas 17 Agustus 1945	Jalan Laksda Jl. Adi Sucipto, Banyuwangi	-8.22971	114.36364	9	
+NFC Collection Toko Aksesoris Banyuwangi	Jl. Brigjen Katamso No.31, Banyuwangi	-8.22731	114.36954	9	
+Smart Computer BWI	Jalan K.H. Agus Salim No.08 Sobo, Banyuwangi	-8.22961	114.36248	9	
+RedDoorz Syariah	Jl. Adi Sucipto No.7, Banyuwangi	-8.22774	114.36549	9	
+Eston House	Komplek Permata Indah, Jl. Kepiting, Banyuwangi	-8.23403	114.36311	9	
+Dispendik Banyuwangi	Jalan K H Agus Salim 5, Banyuwangi	-8.22909	114.36117	9	
+Vitali Cell	Jalan Kolonel Sugiono 99, Banyuwangi	-8.22585	114.37093	9	
+Warung Ijo	Jl. Brigjen Katamso, Banyuwangi	-8.22705	114.36800	9	f
+Bappeda Banyuwangi	Jalan Jenderal Ahmad Yani, Banyuwangi Regency	-8.22312	114.36617	9	
+Vitali Cellular Shop	Jalan Ahmad Yani 106, Banyuwangi	-8.22482	114.36694	9	
+Cosmo Salon	Jl. Adi Sucipto, Banyuwangi	-8.23283	114.36121	9	
+Kantor Kelurahan Kertosari	Jl. Ikan Hiu No.17, Banyuwangi	-8.22618	114.37359	9	
+Warung Rawon Pandawa	Jl. K.H. Abdul Wahid No.54, Banyuwangi	-8.22595	114.37367	9	c
+Tiki Banyuwangi	Jalan Kepiting 11, Banyuwangi	-8.23296	114.36259	9	
+Kantor Bupati Banyuwangi	Jalan Jenderal Ahmad Yani 100, Banyuwangi	-8.22119	114.36816	9	
+Lkbh Untag 1945	Jl. Adi Sucipto No.26, Banyuwangi	-8.22953	114.36372	9	
+Optik Didik	Villa Mutiara Hijau, Blok D31, Banyuwangi	-8.22500	114.37762	8	
+Dhemen Studio	Jalan Ahmad Yani 106, Banyuwangi	-8.22139	114.36777	8	
+Angkringan MieMoen	Jl. Kolonel Sugiono No.42, Banyuwangi	-8.22259	114.37254	8	c
+Kedai Bang Acing	Jalan Adi Sucipto 74, Banyuwangi	-8.23071	114.36230	8	f
+MINAK Coffee Roastery	Jl. Lemahbang Lor, Krajan, Lemahbang Dewo, Banyuwangi	-8.22444	114.37136	8	c
+cece Daihatsu Banyuwangi 2	Jalan S Parman 1, Banyuwangi	-8.22323	114.37704	8	
+PAUD Inklusif Cerdas	Jl. Kolonel Sugiono No.15, Banyuwangi	-8.22630	114.37064	8	
+Kedai Kopi Handy	Jl. Letjen Sutoyo No.11, Banyuwangi	-8.22079	114.37066	8	c
+Pengadilan Negeri Banyuwangi	Jalan Laksamana Muda Adi Sucipto 26, Banyuwangi	-8.23222	114.36082	8	
+Rumah Jajan Raya	Jl. Brigjen Katamso Timur DPR No.21B, Banyuwangi	-8.22702	114.36824	8	f
+Carbos Indonesia	Indah Raya, Jl. Kepiting Blok C4, Banyuwangi	-8.23100	114.36749	8	
+JNE Banyuwangi	Jl. Kepiting, Banyuwangi	-8.23452	114.36324	8	
+karuniafresh	Jalan K H Agus Salim 18x, Banyuwangi	-8.22759	114.36028	8	f
+Calciopoli Cafe and Working Spaces	Jl. Kepiting No.42, Banyuwangi	-8.23306	114.36465	8	c
+Delakon	JL. Borobudur, No. 4, Taman Baru, Banyuwangi	-8.22258	114.36707	8	c
+Batu Alam Banyuwangi	adimas, Sobo sebelah selatan perum, Banyuwangi	-8.23882	114.37218	8	
+Universitas PGRI Banyuwangi	Jalan Ikan Tongkol, Banyuwangi	-8.22768	114.37216	8	
+Persroom Pemda Banyuwangi	Jl. Borobudur No.2, Banyuwangi	-8.22271	114.36722	8	
+ant barbershop	Jl. Adi Sucipto No.71, Banyuwangi	-8.23246	114.36159	8	
+Ijen Homestay	Jl. Mataram No.39, Banyuwangi	-8.22464	114.36192	8	
+Staykopi	Banyuwangi Kuliner	-8.22746	114.36261	8	c
+Lion Parcel Banyuwangi Sobo	Jalan Kepiting 14, Banyuwangi	-8.23657	114.36064	8	
+GenArt Advertising Digital Printing	Jl. Kepiting, Banyuwangi	-8.23275	114.36496	8	
+Aqiqah Banyuwangi Qolbu Aqiqah	Jl. Ikan Tongkol, RT.01/RW.01, Banyuwangi	-8.22728	114.37553	8	f
+Rumah Makan Soekses Soelalu	Jl. Borobudur No.26, Banyuwangi	-8.22242	114.36541	8	f
+Kantor Pelayanan Perbendaharaan Negara Banyuwangi	Jalan Jend. A. Yani No.120, Banyuwangi	-8.22629	114.36594	8	
+Grand Harvest Resort & Villas Banyuwangi	Dusun Krajan, Tamansari, Kec. Licin, Kabupaten Banyuwangi, J	-8.22780	114.36040	8	
+Kantor Damri Banyuwangi	Banyuwangi	-8.22201	114.36833	8	
+Pondok Ayam Bakar Selera	Jalan Ahmad Yani 106, Banyuwangi	-8.22274	114.36753	8	f
+RheRhe Baby Collection	Ruko Kepiting Indah Raya, Jl. Kepiting Blok B4, Banyuwangi	-8.23073	114.36716	8	s
+SD Negeri Tamanbaru	Jl. Majapahit No.74, Banyuwangi	-8.22653	114.36050	8	
+Kantor PCNU Banyuwangi	Jl. Jenderal Ahmad Yani No.59, Banyuwangi	-8.22236	114.36799	8	
+SMPN 1 Banyuwangi	Jl. Jenderal Ahmad Yani No.74, Banyuwangi	-8.22062	114.36839	8	
+Warung Karep kulo	Perumahan Sobo Indah Permai, blok K-2, Banyuwangi	-8.23772	114.36991	8	c
+PT Sekarwangi Graha Buana	Jl. Letjen Sutoyo No.21, Banyuwangi	-8.22114	114.37167	8	
+Warung Kartika	Jl. Adi Sucipto, Banyuwangi	-8.23387	114.36021	8	f
+Pulau Merah Banyuwangi	Sutri Garden Regency Block C 7-8, Sobo, Banyuwangi, Jawa Tim	-8.23962	114.36417	8	
+ACLAK Entertaintment	jln sawo indah blok buah naga (rumah paling timur) tukang ka	-8.22938	114.36938	8	
+Kirana Sushi Banyuwangi	belakang seafood, Jl. Kepiting, Banyuwangi	-8.23272	114.36559	8	f
+Kedai Maskub	Jalan Brigjen Katamso 21, Banyuwangi	-8.22698	114.36864	8	c
+Nainai_id	Jalan Laksamana Muda Adi Sucipto 26, Banyuwangi	-8.23031	114.36362	8	
+RM. Pecel Ayu	Jalan Adi Sucipto 54, Banyuwangi	-8.23163	114.36207	8	f
+Syla.co Coffeeshop	Jl. Kepiting No.35, Banyuwangi	-8.23009	114.36750	8	c
+Kepiting Indah Raya	Jalan Kepiting, Banyuwangi	-8.23110	114.36651	8	
+Saly Beauty Studio	Jl. Kolonel Sugiono, Banyuwangi	-8.22473	114.37142	8	
+Chicken one	Jl. Mataram No.39, Banyuwangi	-8.22465	114.36192	8	f
+Asean Olie Sparepart	Jl. Kepiting, Banyuwangi	-8.23474	114.36321	8	
+Tjiebon	Jl. Majapahit No.37B, Banyuwangi	-8.22798	114.36266	8	c
+Geprek Podomoro	Jl. Letjen Sutoyo, Banyuwangi	-8.22090	114.37095	8	f
+Warung Keluarga	Jl. Ikan Lele Gg. V No.3, Banyuwangi	-8.23092	114.36517	8	f
+Warung Sego Cawuk Mifta	Dulur isun kedai selatan A12a, Dilangkahi Jl. Kepiting, Banyuwangi	-8.22906	114.36903	8	f
+BPC GAPENSI Kab. Banyuwangi	Jalan Kolonel Sugiono 47, Banyuwangi	-8.22416	114.37160	8	
+Salad Buah Bu Erna	Perum Adi Mas, Banyuwangi	-8.23827	114.37233	8	c
+Resto Kaisar Banyuwangi	Banyuwangi	-8.23356	114.36449	8	f
+Naumy Kids	Jl. Kolonel Sugiono, Banyuwangi	-8.22557	114.37106	8	
+Rujak Bakso Bintang	Jl. Ikan Lemuru I, Banyuwangi	-8.23044	114.36623	8	f
+Dulur Isun	pujasera dulur isun, Jl. Kepiting, Banyuwangi	-8.22882	114.36891	8	f
+Cherish Nail Studio	Jl. Kepiting Gg. Codot No.6, Banyuwangi	-8.23242	114.36430	8	
+Sekarwangi CV	Jalan Letjen Sutoyo 21, Banyuwangi	-8.22038	114.37099	8	
+Rumah Wardhani	JL. Borobudur pertokoan kav7, Banyuwangi	-8.22232	114.36562	8	
+Betta Joe	Jl. Pajajaran No.69, RW.02, Banyuwangi	-8.22417	114.36223	8	
+RS Bunda	Jalan Laksamana Muda Adi Sucipto, Banyuwangi	-8.22777	114.36536	8	h
+PT Taman Surga Tours and Travel	Banyuwangi	-8.22270	114.36725	8	
+Toko Yuana	Jl. Kepiting No.26j, Banyuwangi	-8.23076	114.36689	8	
+Geprek Budozz	Jalan Letnan Sulaiman 1, Banyuwangi	-8.23131	114.36160	8	f
+Noire Studio	Jl. Kepiting, Banyuwangi	-8.23604	114.36186	8	
+Sailing International	Jalan Kepiting 25, Banyuwangi	-8.23591	114.36153	8	
+Singgih	Jalan Kepiting, Banyuwangi	-8.23274	114.36496	8	
+Planet Ban Kepiting Sobo	Jl. Kepiting No.5A, RT.03/RW.03, Banyuwangi	-8.23422	114.36378	8	
+Gado Gado H Badirin	Jl. Ikan Arwana No.15kel, RT.04, Banyuwangi	-8.22647	114.37820	8	f
+Rental Mobil Banyuwangi | THIRTEEN Tour & Transport	Jalan Letnan Sulaiman No.38, Jalan Letnan Sulaiman No.38, So, Kabupaten Banyuwangi	-8.23181	114.36068	8	
+Western Union	Jl Jend A Yani No 12, Banyuwangi	-8.22311	114.36745	8	
+PT. Media Solusi Informasi	Jalan Ikan Wader Pari No.726, Kecamatan Banyuwangi, Kabupaten Banyuwangi	-8.22426	114.37553	8	
+Canindotrans	sobo indah permai blok, Banyuwangi	-8.23656	114.36990	8	
+Sate Jamur Mbah Gabut	Jl. Ikan Tongkol No.7, Banyuwangi	-8.22761	114.37038	8	f
+Techno Center	Jl. Kepiting Ruko Permata Indah No.7, Banyuwangi	-8.23407	114.36367	8	
+Kepompong Corner	Dsn. Pancoran, Ketapang, Banyuwangi	-8.22780	114.36040	8	
+Banyuwangi Digital Creativindo	Jalan Badung 2, Banyuwangi	-8.22443	114.36119	8	
+Momo cell banyuwangi	Jalan Kolonel Sugiono 98, Banyuwangi	-8.22250	114.37269	8	
+D&A Cafe	Jl. Kepiting No.60, Banyuwangi	-8.22956	114.36797	8	c
+Warung Mbak Us	Jl. Mataram, Banyuwangi	-8.22504	114.36190	8	f
+Yhushop official	Griya sobo asri 2 No.blok d10, Banyuwangi	-8.23677	114.37162	8	
+Syifa Amanah Tour & Travel	Jalan Adi Sucipto 92, Banyuwangi	-8.23246	114.36098	8	
+Ester Salon	Jl. Letjen Sutoyo No.32, Banyuwangi	-8.22161	114.37234	8	
+Seafood Ompleh	Jl. Kepiting No.42, Banyuwangi	-8.23307	114.36462	8	f
+aficha butik n spa	Jl. Kolonel Sugiono No.40, Banyuwangi	-8.22272	114.37247	8	
+Pempek Arta	Jl. Kolonel Sugiono No.37, Banyuwangi	-8.22479	114.37141	8	f
+BAKUL Banyuwangi	Jalan Kolonel Sugiono 17, Banyuwangi	-8.22238	114.37245	8	f
+Pengadilan Agama Banyuwangi	Jalan Jenderal Ahmad Yani 106, Banyuwangi	-8.22149	114.36745	8	
+Widdy Cell	Jalan Laksda Adi Sucipto 15, Banyuwangi	-8.22867	114.36538	8	
+Aqiqah NH Banyuwangi	Jalan Ikan Pesut 37, Banyuwangi	-8.23498	114.36597	8	
+Travel Umroh Kubah Hijau	Jalan Adi Sucipto 129, Banyuwangi	-8.23039	114.36275	8	
+Xie Xie Boba	Jl. Jenderal Ahmad Yani No.82, Banyuwangi	-8.22197	114.36784	8	c
+Wendi Audiomobil Kepiting	jalan kepiting gang permata blkng kantor OTO summit, Banyuwangi	-8.23747	114.36185	8	
+M45 Herbal Center	Jl. Mendut No.61, Banyuwangi	-8.22177	114.36539	8	h
+PT. Teman Jalan Nusantara	Jl. Bima Lingkungan No.1, Banyuwangi	-8.22568	114.36211	8	
+Sekretariat DPRD Kabupaten Banyuwangi	Jalan Adi, Banyuwangi	-8.22730	114.36613	8	
+Dpmptsp Banyuwangi	Jalan Jenderal Ahmad Yani 57, Banyuwangi	-8.22244	114.36790	8	
+Bunda Ima Mitra Solution	Jl. Ikan Hiu Gg. Pesona No.32, RT.4/RW.1, Banyuwangi	-8.22650	114.37414	8	
+Amels Hijab	Jl. Kolonel Sugiono No.7, Banyuwangi	-8.22688	114.37020	8	
+Homestay Nurbani	Jl. Mendut Gg. 13 No.3A, Banyuwangi	-8.22332	114.36485	8	
+RS Bunda	Jalan Laksamana Muda Adi Sucipto, Banyuwangi	-8.22796	114.36572	8	h
+OYO 522 Majapahit Homestay Syariah	Jl. Majapahit No.30, Banyuwangi	-8.22767	114.36242	8	
+GoPrint Digital Printing and Advertising	Jl. Adi Sucipto No.115, Banyuwangi	-8.23385	114.36031	8	
+Tour Banyuwangi	Jalan KH Agus Salim 3, Banyuwangi	-8.22980	114.36252	8	
+Bag.Organisasi PEMKAB Banyuwangi	Jalan Jenderal Ahmad Yani 100, Banyuwangi	-8.22321	114.36622	8	
+Perumahan Sobo Indah Permai	Perum sobo indah permai A6, Banyuwangi	-8.23632	114.36997	8	
+Potrekoneng Silver Banyuwangi	Jalan Letnan Sutoyo 2a, Banyuwangi	-8.22322	114.36797	8	
+dKoko Kedai Kopi and Eatery	Jl. Brigjen Katamso No.3, Banyuwangi	-8.22655	114.36694	8	f
+Toko rahayu	Blk. A Jl. Ikan Tongkol No.1-4, RT.03/RW.1, Banyuwangi	-8.23283	114.37451	8	
+Sherly Pusat Oleh-Oleh Khas Banyuwangi	Jalan Borobudur 6, Banyuwangi	-8.22166	114.36643	8	
+Alfamart	Jalan Kolonel Sugiono 29, Banyuwangi	-8.22488	114.37070	8	s
+Bestmate Pomade	Jl. Airlangga No.4, Banyuwangi	-8.23299	114.36040	8	
+Saiki Sports Arena	Jl. Letjen Sutoyo No.1, Banyuwangi	-8.22037	114.36920	8	
+WOI Klinik Gigi dan Mulut	Jl. Jenderal Ahmad Yani No.71, Banyuwangi	-8.22304	114.36755	8	h
+Andimart 99	Jl. Ikan Hiu No.36, Banyuwangi	-8.22623	114.37315	8	f
+Niaga Sejati Tehnik	Jalan Kapten Sutaji 14, Banyuwangi	-8.22470	114.36777	7	
+Gallery Pets Shop Banyuwangi	Jl. Kolonel Sugiono, Ruko Stendo Megah, No, Banyuwangi	-8.22395	114.37183	7	s
+Awang Honda	Jalan Letjen S Parman 33, Banyuwangi	-8.22323	114.37704	7	
+Bank Mayapada Tbk	Jl. Adi Sucipto No.23A, Banyuwangi	-8.22844	114.36508	7	a
+Perumahan Puri Kertosari Asri Banyuwangi Kota	Jl. Ikan Tongkol, Kertosari, Banyuwangi	-8.22909	114.37347	7	
+Tes STIFIn Banyuwangi	Jalan Kepiting 04, Banyuwangi	-8.23364	114.36404	7	h
+Pusat Pendidikan Citra Pesona Indah	Perum. CPI 3, Blk. C No.32, Banyuwangi	-8.23049	114.37241	7	
+SANET Boutique	GARDEN SUTRY REGENCY BLOK C7-8 SOBO BANYUWANGI	-8.23481	114.36316	7	
+Universitas Gajayana Malang	Jalan Adi Sucipto 54, Banyuwangi	-8.22841	114.36494	7	
+SANET Boutique	GARDEN SUTRY REGENCY BLOK C7-8 SOBO BANYUWANGI	-8.23940	114.36335	7	
+Praktek dr.Naufal Baras, SpA	Jalan Kolonel Sugiono 22, Banyuwangi	-8.22369	114.37206	7	h
+Cafe Teras Omah	Jl. K.H. Agus Salim belakang kampus untag No.40, RT.03/RW.02, Banyuwangi	-8.22918	114.36262	7	c
+Depot Ratu Sambal	Jl. Kolonel Sugiono No.30, Banyuwangi	-8.22346	114.37215	7	f
+Kantor Kelurahan Tukang Kayu	No Jl. Letkol I Gusti Ngurah Rai No.18, Banyuwangi	-8.22048	114.37330	7	
+Goprint Digital Printing	Jl Adi Sucipto 115 Sobo, Kecamatan Banyuwangi	-8.23381	114.36028	7	
+D'Kings Barbershop and Cafe	Jalan Adi Sucipto 92, Banyuwangi	-8.23338	114.36037	7	
+Sego Mas AL	Jl. Macan Putih no. 27 Tamanbaru, Banyuwangi	-8.22305	114.36053	7	f
+KPU Banyuwangi	Jalan Agus Salim 19, Banyuwangi	-8.22824	114.36089	7	
+Ndalem Mataram	Jl. K.H. Agus Salim No. 18, Kecamatan Banyuwangi	-8.22744	114.36150	7	
+Wita Resto	Jl. Adi Sucipto No. 27, Kecamatan Banyuwangi	-8.22868	114.36501	7	f
+DYS Onderdil Motor Bekas	Jalan Kepiting 8, Banyuwangi	-8.22846	114.36897	7	
+Aston Sistem banyuwangi	Jl. Brigjen Katamso No.21, Banyuwangi	-8.22704	114.36851	7	
+Ayam Gepuk Bunda Olif	Jalan Brigjen Katamso, Banyuwangi	-8.22727	114.36861	7	f
+Oyo 1566:El Reyshi Family Residence Syariah	Jl. Kapten Sutaji No.27, Kecamatan Banyuwangi	-8.22483	114.36935	7	
+Tutup	Jalan Ikan Arwana, Kertosari, Kec. Banyuwangi, Kabupaten Ban	-8.22675	114.37533	7	c
+Momo Cell	Jalan Kolonel Sugiono 98, Banyuwangi	-8.22585	114.37089	7	
+Perumahan Puri Kertosari Asri	Jl. Ikan Tongkol, Banyuwangi	-8.23162	114.37296	7	
+Kantin Untag	Jl. Adi Sucipto, Banyuwangi	-8.22953	114.36327	7	f
+WarkopKoqGitu	Jl. Agus Salim No 10, Banyuwangi	-8.22952	114.36227	7	c
+Soup Kaki Kambing H. PARDI Grogol	Jalan Gajah Mada 8, Banyuwangi	-8.23028	114.36366	7	f
+Banyuwangi Computer Center	JL. KH Agus Salim, Kecamatan Banyuwangi	-8.23012	114.36317	7	
+Umarasa Cafe & Resto	Jl. Adi Sucipto 44 Sobo, Kecamatan Banyuwangi	-8.23049	114.36292	7	f
+Warung Kepiting	Jl Kepitinv, Banyuwangi	-8.23143	114.36594	7	f
+Amanah Edu Centre	Jalan Kepiting 19, Banyuwangi	-8.23199	114.36562	7	
+Kedai Gelang Alit	Jalan Kepiting, Tukangkayu, Kec. Banyuwangi, Kabupaten Banyu	-8.23183	114.36609	7	f
+Ponpes Tahfidz Darul Ihya	jl. sawo indah link stendo rt.2 rw.6 kelurahan tukangkayu, Kecamatan Banyuwangi	-8.23144	114.36903	7	
+Ijen blue fire	Jalan Ikan Tengiri 10, Sobo, Kec. Banyuwangi, Kabupaten Bany	-8.23327	114.36335	7	
+Thalia Guesthouse	Jl. KEPITING No.5 ( SEBELAH SMK PGRI 1 BANYUWANGI)	-8.23462	114.36311	7	
+Lion Parcel - Pt Raissa Gassania Ashmaylca Indonesia Konsolidator	Jl.Kepiting No 54, RT003/RW003,Kel. Sobo, Lingkungan Wonosar, Kabupaten Banyuwangi	-8.23503	114.36294	7	
+Iki Kantor Dudu' Omah	Jl Ikan Wijinongko no 27, Kecamatan Banyuwangi	-8.23553	114.36970	7	
+CV. Vision Technology Multimedia	Perum Gedong Blok D 5, Banyuwangi	-8.23733	114.37540	7	
+Into East Java	Robiu bedbrekfast, sobo kartika blok QF 14, Banyuwangi	-8.23806	114.36761	7	
+Rencek Slowbar & Eatery	Jl. Ikan Layur No.29, Sobo, Kec. Banyuwangi, Kabupaten Banyu, Kecamatan Banyuwangi	-8.23940	114.36017	7	c
+Thebruda Creative Space & Coffee	JL. Ikan Sulir Blok H.1 , Perum Sutri, Sobo, Kecamatan Banyuwangi	-8.23971	114.36087	7	c
+Western Union	Jalan Jenderal Ahmad Yani 12, Banyuwangi	-8.22125	114.36868	7	
+Rpm_juice	jl letjend sutoyo no 8 penganjuran, Kecamatan Banyuwangi	-8.22064	114.37009	7	f
+Piring Lidi	Jalan Ikan Arwana 15, Banyuwangi	-8.22242	114.37807	7	
+Smj By Mbok Judes	Jl. Mendut, Kecamatan Banyuwangi	-8.22022	114.36315	7	f
+Perum. Citra Pesona Indah 2	Banyuwangi	-8.23136	114.37360	7	
+morisuki_grillsuki_banyuwangi	jl mataram, Banyuwangi	-8.22681	114.36127	7	f
+DYS Second Part Shop	Jl. Kepiting No.8, Banyuwangi	-8.22864	114.36880	7	
+Kedai Katrok	Jl. Kolonel Sugiono No.1-19, Banyuwangi	-8.22647	114.37055	7	c
+SMAN 1 Banyuwangi	Jl. Ikan Tongkol, Banyuwangi	-8.22852	114.37125	7	
+Jasa Bekam dan pijat syaraf bwi	Jln ikan wijinongko perumahan SOBO-WATER-SPRING-D19 Depan'Mu	-8.23587	114.36919	7	
+Kiephoto	Jl. Ikan Kembang Waru, Banyuwangi	-8.22089	114.37759	7	
+Pondok Wina	Jalan Jenderal Basuki Rahmat 65, Banyuwangi	-8.22193	114.36530	7	f
+Mocenk Cafe	timur Scudetto futsal, Jl. Letjen Sutoyo No.16, Banyuwangi	-8.22069	114.37012	7	f
+Bank Mandiri Taspen	Banyuwangi	-8.23344	114.36032	7	a
+Griya Sobo Asri - Banyuwangi	Banyuwangi	-8.23651	114.37112	7	
+Radys Wooden Gallery	Jl. Ikan Wijinongko No.18, Banyuwangi	-8.23412	114.36436	7	c
+PT Garba Property Management	Jl. Ikan Hiu No.1, Banyuwangi	-8.22582	114.37112	7	
+Gawe Undangan Banyuwangi	Jl. Ikan Tongkol Blk. A No.02, Banyuwangi	-8.22881	114.37302	7	
+TPQ Amanah Islamic Care	Ruang Belakang, Jl. Kepiting No.19, Banyuwangi	-8.23204	114.36591	7	
+Intan Optik	Jl. A. Yani, Banyuwangi	-8.22407	114.36713	7	
+BRI Unit Tawangalun	Jl. Majapahit No.1, Banyuwangi	-8.22944	114.36416	7	a
+Kost Fafa	Gg. III No.5, Banyuwangi	-8.23417	114.36511	7	
+Mr.John Barbershop	Banyuwangi	-8.22424	114.36494	7	
+Mr Amar Center	Jl. Ikan Tongkol, Timur Lap. IKIP, Kertosari - Banyuwangi	-8.22909	114.37347	7	
+TPU Setro Penganten	Jl. Mayor Supono, Banyuwangi	-8.22122	114.37019	7	
+Kantor Kecamatan Banyuwangi	Jl. Jend. Ahmad Yani No.101, Banyuwangi	-8.22630	114.36655	7	
+Karangrejo Market	Jl. Ikan Wader Pari, Karangrejo, Kec. Banyuwangi, Kabupaten 	-8.22360	114.37579	7	f
+BPKAD Kabupaten Banyuwangi	Jl. Adi Sucipto No.28, Banyuwangi	-8.22902	114.36411	7	
+Pondok Pesantren Darun Najah	Banyuwangi	-8.22187	114.36868	7	
+Gedung Korpri	Jalan A. Yani, Banyuwangi	-8.22607	114.36688	7	
+Son Offset - Percetakan Offset Banyuwangi	Banyuwangi	-8.22378	114.36017	7	
+Jual Bibit Gaharu & Cendana India	Jalan Ikan Koi 7, Banyuwangi	-8.23707	114.36102	7	f
+Dkings Barbershop Cafe & Eatery	Jl. Adi Sucipto No.96, Banyuwangi	-8.23337	114.36034	7	
+Hairgumz Barbershop	Jl. Adi Sucipto No.143, Banyuwangi	-8.23593	114.36159	7	
+Perum Villa Mutiara Hijau	Banyuwangi	-8.22441	114.37767	7	
+Toko Sembako	Jl. Kepiting Blok Anggrek, Banyuwangi	-8.22971	114.36806	7	f
+DRW Skincare Indonesia The best aesthetic Sliming & Beauty Centre	Sobo Banyuwangi Jatim	-8.22909	114.37347	7	
+Waroeng Tjengkaroek	Jalan Trunojoyo, Banyuwangi	-8.22815	114.36022	7	c
+Info Telkomsel Banyuwangi	Jalan Kolonel Sugiono 49, Banyuwangi	-8.22456	114.37153	7	
+Platinum Fitness Center	Jl. Kepiting No.50, Banyuwangi	-8.23516	114.36271	7	
+ponpes al-anwari	Banyuwangi	-8.22534	114.37254	7	
+Badan Kepegawaian Daerah Kabupaten Banyuwangi	Jl. K.H. Agus Salim No.20A, Banyuwangi	-8.22776	114.36060	7	
+Butik Farly Fashion	RUKO AGUS SALIM NO 1A Taman Baru, Banyuwangi	-8.23004	114.36316	7	
+SMPK Santo Yusup Banyuwangi	Banyuwangi	-8.23051	114.37157	7	
+GBT Bethesda WTC	Jl. Ikan Wader Pari No.6, Banyuwangi	-8.22078	114.37601	7	m
+Dj’S Kitchen Banyuwangi	Jl. Kepiting, Banyuwangi	-8.23519	114.36302	7	c
+Robiu Homestay	WA, Jl. Jenderal Ahmad Yani No.k26, Banyuwangi	-8.22281	114.36784	7	
+Disperindag Kab Banyuwangi	Jalan Jenderal Ahmad Yani 96, Banyuwangi	-8.22549	114.36669	7	
+DRW Skincare Indonesia The best aesthetic Sliming & Beauty Centre	Sobo Banyuwangi Jatim	-8.23556	114.36832	7	
+Sego Mbok Judes	Jl. Mendut Gg. 5 No.9, RT.1/RW.01, Banyuwangi	-8.22022	114.36312	7	f
+Kombonge Bebek Kobong	Jl. Ikan Tengiri No.7b, Banyuwangi	-8.23351	114.36375	7	f
+Masjid Sobo	Banyuwangi	-8.23379	114.36112	7	m
+GJA Trans	Jalan Candi Jawi 1, Banyuwangi	-8.22530	114.36620	6	
+Naga Bulan	Jl. MT Haryono, Banyuwangi	-8.22145	114.37309	6	
+Perum. Villa Mutiara Hijau E/14	perum villa mutiara hijau, Jl. Ikan Arwana Blok E29, Banyuwangi	-8.22511	114.37666	6	
+Masjid Al Hafidz	Perumahan Sobo Indah Permai, Banyuwangi	-8.23785	114.37003	6	m
+boonsikkoreanfood	Jalan Pajajaran 40, Banyuwangi	-8.22075	114.36304	6	f
+SFR Garage	Jl. Trunojoyo Gg. Kepundan Sari RT04/RW01 Kebalenan Banyuwan	-8.22750	114.36018	6	
+Guest House Inara	Jl. Ikan Tengiri No.10, Banyuwangi	-8.23323	114.36329	6	
+Perumahan Villa Kertosari Regency blok C.9	Banyuwangi	-8.23332	114.37506	6	
+TK Islam Rahmatullah	Jl. Mataram No.9, Banyuwangi	-8.22587	114.36146	6	
+Aula Sayu Wiwit Banyuwangi	Ahmad Yani, Banyuwangi	-8.22388	114.36739	6	
+Warung Pawon Nusantara	Jl. Letjen Sutoyo, Banyuwangi	-8.22075	114.37051	6	f
+Aryabhisma Homestay	Jalan Kepiting 32, Banyuwangi	-8.23292	114.36502	6	
+Uji Kir Banyuwangi	Banyuwangi	-8.22974	114.36175	6	
+Kopi Kenangan - Ruko Ahmad Yani Banyuwangi	Jl. Jenderal Ahmad Yani No.73, Banyuwangi	-8.22309	114.36759	6	c
+Profesional Service Laptop Banyuwangi	Jalan K H Agus Salim 7, Banyuwangi	-8.22902	114.36233	6	
+Rahayu Beauty Spa	Jl. Kepiting, Banyuwangi	-8.23405	114.36391	6	
+Aslamy	Jl. Kolonel Sugiono, Banyuwangi	-8.22599	114.37083	6	
+Butik Dian Sister	Jl. Kolonel Sugiono, Banyuwangi	-8.22415	114.37183	6	
+Perum Adi Mas Sobo Regency	Banyuwangi	-8.23045	114.37418	6	
+Spot On D'Green Homestay	Jl. Kepiting No.8, Banyuwangi	-8.22902	114.36865	6	
+Angkringan Bang Jo	Jl. Kepiting, Banyuwangi	-8.23352	114.36440	6	f
+Ermaclodi Babyshop	Jl. Kolonel Sugiono No.15, Banyuwangi	-8.22622	114.37059	6	
+Bebek Goreng Haji Slamet	Jl. Kepiting, Banyuwangi	-8.23530	114.36248	6	f
+Nibras Banyuwangi	Perumahan Graha Tirta Alam, Banyuwangi	-8.23783	114.36335	6	
+Toko MGS	Banyuwangi	-8.22308	114.37231	6	
+Banyuwangi Resto	Jalan Adi Sucipto 27, Banyuwangi	-8.22911	114.36498	6	f
+Gedung Pamer	Jalan Jenderal Ahmad Yani 96, Banyuwangi	-8.22476	114.36686	6	
+Momo Accesories Banyuwangi	Jl. Adi Sucipto No.29A, Banyuwangi	-8.22952	114.36449	6	
+Masjid Babus Salam	Jl. Borobudur, Banyuwangi	-8.22246	114.36612	6	m
+Kedai gesit juara	Jl. Ikan Koi, Banyuwangi	-8.23613	114.36047	6	f
+Pt. Cmmi Umroh Haji	Jalan Raya Banyuwangi 6	-8.23486	114.36299	6	
+Bengkel Mobil Rohim	Jl. Kepiting, Banyuwangi	-8.23063	114.36697	6	
+Islamic Center Baiturrahman	Tukangkayu Banyuwangi Sub-District	-8.22148	114.36832	6	
+MIN 1 Banyuwangi	Jl. Ikan Wijinongko No.17, Banyuwangi	-8.23422	114.36445	6	
+BNI Life KPM Banyuwangi Kota	BNI Life Banyuwangi, Tukangkayu	-8.22883	114.36914	6	
+Warung Pak Yok	Jl. Ikan Hiu, Banyuwangi	-8.22581	114.37099	6	f
+GKI Banyuwangi	Jalan Jenderal Ahmad Yani 46, Banyuwangi	-8.23579	114.36971	6	
+Gudang sembako banyuwangi	Jl. Raya Srono Rogojampi, Sobo, Kec. Banyuwangi, Kabupaten B	-8.23167	114.36208	6	
+Kantor DPD Partai Golkar Banyuwangi	Jl. Laksda Adi Sucipto, Banyuwangi	-8.23260	114.36110	6	
+Bank Danamon Banyuwangi	Jalan Jenderal Ahmad Yani, Banyuwangi, Banyuwangi, East Java	-8.22233	114.36810	6	a
+boonsikkoreanfood	Jalan Pajajaran 40, Banyuwangi	-8.22331	114.36243	6	f
+Bank BTPN	Jalan Jenderal A. Yani 114, Banyuwangi	-8.22504	114.36636	6	a
+CAHAYA Daycare	Unnamed Road, Banyuwangi	-8.22533	114.36407	6	
+Puspita Homestay	Jl. Ikan Lele, Jl. Kapten Sutadji Gg. 3 belakang ramayana No, Banyuwangi	-8.23077	114.36487	6	
+Sobo Water Spring Housing	Sobo, Kecamatan Banyuwangi	-8.23568	114.36670	6	
+Tabuhan Inn	Jl. Sawo Indah, Banyuwangi	-8.22899	114.36947	6	
+Gado gado DLLAJ	Jl. Jenderal Ahmad Yani, Banyuwangi	-8.22238	114.36770	6	f
+TPQ/TPA Al Ikhlas	Banyuwangi	-8.23305	114.37508	6	m
+Kimmychan'SaLon	jl ikan bedul, Banyuwangi	-8.22164	114.37678	6	
+Optik Internasional Banyuwangi 1	Jalan, Jl. Jenderal Ahmad Yani, Banyuwangi	-8.22486	114.36687	6	
+Asuransi Jasindo	Jalan Adi Sucipto 101 RT.02 RW.03, Banyuwangi	-8.23325	114.36084	6	
+SMP Unggulan al-Anwari	Banyuwangi	-8.22996	114.37901	6	
+MA. NURUL Khoiroh	Kabupaten Banyuwangi	-8.22812	114.36082	6	
+PPPM Untag Banyuwangi	Jalan Adi Sucipto 26, Banyuwangi	-8.22964	114.36360	6	
+PPA. ABWA	Jalan Ikan Wader Pari 4, Banyuwangi	-8.22078	114.37608	6	
+Bengkel Ikhsan	Jalan Perumahan Sobo Indah Permai 1, Banyuwangi	-8.23683	114.37022	6	
+Banyuwangi Legal Center	JL Ikan Arwana Gang-1 RT.001 RW.001 Lingk Kramat, Kelurahan 	-8.22843	114.37582	6	
+Gelora FPOK IKIP PGRI Banyuwangi	Jl. Dr. Soetomo, Banyuwangi	-8.22896	114.37416	6	
+M45 center	Jalan Mendut 51, Banyuwangi	-8.22091	114.36559	6	
+Pizza Hut Indonesia (Official)	Jalan A Yani 15, Banyuwangi	-8.22781	114.36321	6	f
+PT. MAV Entertainment Media Inspirasi Sahabat Nusantara Televisi	Jalan Ikan Wader Pari 38, Banyuwangi	-8.22766	114.37048	6	
+Klinik Mata Intan	Jl. Jenderal Ahmad Yani No.79, Banyuwangi	-8.22408	114.36713	6	h
+Smk 1 PGRI Banyuwangi Jurusan TKR	Jl. Kepiting Sobo Banyuwangi	-8.23299	114.36483	6	
+Griya Mahkota	Jl. Ikan Wader Pari, Banyuwangi	-8.22311	114.37592	6	
+Aqiqah Nurul Hayat	Jalan Kolonel Sugiono 49, Ruko Stendo 1, Banyuwangi	-8.22462	114.37154	6	
+Hardy's Mall	Jalan Adi Sucipto 50, Banyuwangi	-8.23013	114.36389	6	s
+Cheng Hoo Car Management Banyuwangi	Jalan Kepiting 35, Banyuwangi	-8.23361	114.36446	6	
+Kantor Notaris dan PPAT Sedah Ayu Emma	Jl. Adi Sucipto No.22, Banyuwangi	-8.22852	114.36472	6	
+Pawon ISUN	Jalan Mendut 1, Banyuwangi	-8.22462	114.36440	6	
+Millo, Lummy, & Familly	Banyuwangi	-8.23361	114.36446	6	c
+Sewa Kamera Termurah Banyuwangi - Studio Jalanan	Es Teler Wednesday Kertosari, Jalan Kolonel Sugiono 28, Banyuwangi	-8.22749	114.36972	6	
+Ena Ena	Banyuwangi	-8.23035	114.36333	6	f
+Lrppn Bi Dpd Banyuwangi Panti Rehabilitasi Penyalahgunaan Narkotika	Jalan Kepiting, Banyuwangi	-8.23196	114.36571	6	h
+Buah Hati Bunda	Jalan Kolonel Sugiono 15, Banyuwangi	-8.22366	114.37188	6	
+Baarkid's Resto	Jl. Borobudur No.17, Banyuwangi	-8.22231	114.36461	6	f
+Mendut Sport Center (Swimming Pool) Banyuwangi	Banyuwangi	-8.22323	114.36434	6	
+Yay. Asa Insan Karomah	Jalan Borobudur 1, Banyuwangi	-8.22231	114.36526	6	
+Asrul Sky Garden	Jl. Ikan Cumi-Cumi, Banyuwangi	-8.23495	114.36034	6	
+UPT LLAJ Banyuwangi	Jl. Adi Sucipto No.46, Banyuwangi	-8.23074	114.36272	6	
+Warung keisha	Jalan Kepiting, Banyuwangi	-8.22903	114.36901	6	f
+Cosmo Salon	Jl. K.H. Agus Salim No.4a, Banyuwangi	-8.22955	114.36263	6	
+EAT TIME	Jalan Ikan Lele 29, Banyuwangi	-8.23013	114.36602	6	f
+Oemah Ice Cream	Jalan Blambangan 2, Banyuwangi	-8.22480	114.36060	6	f
+Bidan F. Hidayati	Jl. Ikan Pesut No.33, Banyuwangi	-8.23432	114.36210	6	h
+Masjid Darul Falah Karangrejo	Banyuwangi	-8.22492	114.37766	6	m
+Toko Batu Nisan	Jl. Letjen Sutoyo No.09, Banyuwangi	-8.22076	114.37054	6	
+Amazing Banyuwangi Tours	Jalan Ikan Bandeng 32, Banyuwangi	-8.23026	114.36594	6	
+RM Bajak Laut	Jalan Jenderal Ahmad Yani 65, Banyuwangi	-8.22287	114.36772	6	f
+Reneo cafe banyuwangi	Banyuwangi	-8.22523	114.36185	5	c
+Tk Sd Petra, Banyuwangi	Jalan Letjen Sutoyo 38, Banyuwangi	-8.23057	114.37112	5	
+Taman Sayu Wiwit	Jalan Jenderal Ahmad Yani Tukangkayu Kec. Banyuwangi	-8.22385	114.36728	5	
+Distributor Wedang Uwuh Banyuwangi	Jalan Jenderal Ahmad Yani 100, Banyuwangi	-8.22576	114.36620	5	f
+Dinas Kebudayaan dan Pariwisata	Jalan Pulau Mendanau 2, Banyuwangi	-8.22094	114.36774	5	
+Cheng Hoo Car Management Banyuwangi	Jalan Kepiting 35, Banyuwangi	-8.23001	114.36739	5	
+Dinas Koperasi Dan UMKM	Jalan Adi Sucipto, Banyuwangi	-8.22162	114.37344	5	
+Apotek Saelendra	Jl. Letjen Sutoyo No.21, Banyuwangi	-8.22109	114.37148	5	h
+Mendut Regency (Sport Center)	Banyuwangi	-8.22293	114.36012	5	
+Xo Suki Bwi	Jalan Jenderal Ahmad Yani 27, Banyuwangi	-8.22246	114.36755	5	f
+LPBAI Banyuwangi	Jalan Adi Sucipto 48, Banyuwangi	-8.23217	114.36137	5	
+Warung Biru Cabang 3	Banyuwangi	-8.22908	114.36942	5	f
+Agen sepeda listrik uwinfly Kec. Muncar Banyuwangi WA : 0882-0099-4865	Jalan Pajajaran 45, Banyuwangi	-8.22485	114.36172	5	
+Ayam Bakar Om Ayid	Jl. K.H. Agus Salim, Banyuwangi	-8.22886	114.36198	5	f
+Badan Pelayanan Perijinan Terpadu Kab. Banyuwangi	Jalan Jenderal A. Yani, Banyuwangi	-8.22229	114.36820	5	
+Juragan Karya Digital Teknologi	Jalan Perumahan Sobo Indah Permai 6, Banyuwangi	-8.23825	114.37157	5	
+abs_honey.murni	jalan mendut gang IX, Banyuwangi	-8.22114	114.36416	5	f
+PAPO Gym	Jalan Kalasan 21, Banyuwangi	-8.22872	114.37406	5	
+Surya Copy Center	Jl. Jenderal Ahmad Yani No.104, Banyuwangi	-8.22461	114.36678	5	
+Al-Anwari Bahsul Masa'il	Jalan KH Abdul Wahid 25, Banyuwangi	-8.22455	114.37149	5	
+Tk Sd Petra, Banyuwangi	Jalan Letjen Sutoyo 38, Banyuwangi	-8.22226	114.37145	5	
+Roxy Supermaket	Jalan Jenderal A Yani 21,Penganjuran,Banyuwangi	-8.22365	114.36686	5	f
+PT Pilar Wisata Indonesia	Jl. Majapahit No.57, Banyuwangi	-8.22719	114.36155	5	
+Banyuwangi Trans Java	Perumahan Villa Mutiara Hijau Blok D 43, karangrejo, Banyuwangi	-8.22631	114.37740	5	
+Bank BNI Syariah KCP Banyuwangi	Banyuwangi	-8.22444	114.37155	5	a
+Kaafah Games	Jalan Pajajaran 45, Banyuwangi	-8.22485	114.36172	5	
+Koperasi Pegawai Negeri Cita Suraya	Jl. Kolonel Sugiono No.45, Banyuwangi	-8.22428	114.37162	5	
+Martabak DPR	Jalan Brigjen Katamso 04, Banyuwangi	-8.22700	114.36800	5	
+Seisapikubanyuwangi	Jalan Kepiting, Banyuwangi	-8.23068	114.36693	5	f
+Sutri Garden Regency	Jl. Taman Sutri Indah No.E-1, Banyuwangi	-8.23933	114.36380	5	
+Multi Education Center	JL. Ahmad Yani, No. 07, Perliman, Banyuwangi	-8.22124	114.36868	5	
+Nasi Padang	Banyuwangi Depan Kantor PDAM	-8.22773	114.36520	5	f
+Meyshop Beauty Care	Jl Ikan Wijinongko Perum Adi Mas Sobo Permai, Banyuwangi	-8.23526	114.36617	5	
+Es Degan Durian	Jalan Letjen.Sutoyo, Banyuwangi	-8.22202	114.37294	5	f
+89 Music	Jl. Brigjen Katamso Gg. Kyai Asmuni, Banyuwangi	-8.22549	114.36868	5	
+Pondok Pesantren Abk Kha Dahlan Banyuwangi	Jalan Singosari 3b, Banyuwangi	-8.22646	114.36301	5	
+Pijat syaraf bekam fasdu ruqyah Kretek badan	Perumahan harapan indah, Jl. Ikan Wijinongko No.blok C16, Banyuwangi	-8.23738	114.37257	5	
+Toko Sembako Nh3	Banyuwangi	-8.23317	114.36060	5	f
+Masjid Pemda Banyuwangi	Banyuwangi	-8.22272	114.36665	5	m
+Hore Kopi dan Apresiasi	Jl. Letnan Sanyoto No.8, Banyuwangi	-8.22366	114.36897	5	c
+Dina Laundry & Dry Clean Service	Jalan Ikan Lele 29, Banyuwangi	-8.23051	114.36584	5	
+NadShop Banyuwangi	Perum Griya Sobo Asri 2 Blok E7, Banyuwangi	-8.23651	114.37112	5	
+Penginapan Homestay Calliandra	Jl. Mendut Gg. IX No.26, Banyuwangi	-8.22102	114.36404	5	
+Kost Katamso	Jl. Brigjen Katamso No.04, Banyuwangi	-8.22699	114.36785	5	f
+Untag banyuwangi	Banyuwangi	-8.22382	114.36389	5	
+Kedai Kopi Belanda	Jl. Pajajaran, Banyuwangi	-8.22207	114.36272	5	c
+Dancha	Jl. Kapten Sutaji No.22, Banyuwangi	-8.22427	114.36806	5	c
+Harvey's Optical	Jalan Ikan Arwana C/10, Banyuwangi	-8.23158	114.37395	5	h
+Badan Wakaf Indonesia Kab Banyuwangi	Jalan Ahmad Yani 106, Banyuwangi	-8.22164	114.36793	5	
+YPLP Dasmen PGRI Jawa Timur BPH. Kab. Banyuwangi	Jl. Jenderal Ahmad Yani No.84, Banyuwangi	-8.22164	114.36793	5	
+Foto Foto Studio	Jl. KOL. Sugiyono Komp. Pertokoan Kertosari No.10, Banyuwangi	-8.22528	114.37143	5	
+OJS UNIBA	Jl. Ikan Tongkol No.22, Banyuwangi	-8.22865	114.37217	5	
+Rph Karangrejo	Jalan Ikan Wader Pari, Banyuwangi	-8.22091	114.37605	5	f
+Smk Laboratorium Uniba	Banyuwangi	-8.22119	114.37047	5	
+Rumah Sehat WELAS ASIH	Perum. Sobo Permai Blok E1, Jalan Ikan Wijinongko, Sobo, Banyuwangi	-8.23655	114.37016	5	h
+Borobudur Gallery and Salon	Jl. Borobudur No.10a, Banyuwangi	-8.22247	114.36627	5	
+Shafa Salon	Tukangkayu Banyuwangi Sub-District	-8.23533	114.36961	5	
+Banyuwangi Traveler	Jalan Ikan Tongkol 7, Banyuwangi	-8.23099	114.37917	5	
+Perum Sutri E.9	Jl. Ikan Grayakan, Banyuwangi	-8.23853	114.36070	5	
+Apotek Citra Indonesia	Jl. A. Yani, Banyuwangi	-8.22046	114.36860	5	h
+Bank Rakyat Indonesia	Jalan Laksda Adi Sucipto, Banyuwangi	-8.23121	114.36090	5	a
+Hall Mendut Regency	Jalan Pajajaran, Banyuwangi	-8.22159	114.36230	5	
+Khazanah Herbal	Jalan Adi Sucipto 92, Banyuwangi	-8.23322	114.36073	5	
+Dinas Pemberdayaan Perempuan D	Jalan Brigjen Katamso, Banyuwangi	-8.22690	114.36729	5	
+Grey House Homestay	Perumahan Borobudur Regency, Banyuwangi	-8.22227	114.36507	5	
+SHS Barbershop	Jl. Kolonel Sugiono No.23, Banyuwangi	-8.22532	114.37103	5	
+UD Banyusegoro	Banyuwangi	-8.22488	114.36501	5	
+Amanah Handy Craft	Perum Kertosari Land No.Blok A30, Banyuwangi	-8.22992	114.37840	5	
+Masjid Darul Guffron	Banyuwangi	-8.23002	114.37971	5	m
+Warung Bebek Kobong Banyuwangi	Jl. Brigjen Katamso, Banyuwangi	-8.22682	114.36723	5	f
+Blambangan College	Jl. Ikan Wijinongko, Perum Griya Wiyata L-B53, Tukangkayu, Banyuwangi	-8.23560	114.36826	5	
+DIA Aesthetic Banyuwangi	Jl. Kolonel Sugiono No.39, Banyuwangi	-8.22292	114.37237	5	
+Yayasan Komunikasi Pemuda Remaja Masjid Indonesia	RT 02 RW 02 Lingk Krajan Kelurahan Kertosari Banyuwangi	-8.23045	114.37418	5	
+Ayam Goreng Kremes Cak Dhi	Jalan K H Agus Salim 4a, Banyuwangi	-8.22871	114.36214	5	f
+Masjid At Taawuun	Jl. Majapahit, Banyuwangi	-8.22879	114.36320	5	m
+Surya Computer Banyuwangi	Jalan Ahmad Yani 106, Banyuwangi	-8.22411	114.36675	5	
+Wia Orchid	perum sobo indah permai, Blk. G, Banyuwangi	-8.23792	114.37054	5	f
+Exhale Apparel Tm	Jalan Kolonel Sugiono 18, Banyuwangi	-8.22695	114.37038	5	
+Kue_balok_omabanyuwangi	jl. brigjen katamso ( barat Bank BNI, timur kantor DPR), Banyuwangi	-8.22700	114.36800	5	f
+Wisma Raga Satria	Banyuwangi	-8.22390	114.36791	5	
+Percetakan Sakila	Jl. Kolonel Sugiono, Banyuwangi	-8.22422	114.37182	5	
+Parahyangan Gorden	Banyuwangi	-8.22842	114.36527	5	
+Indomart A.Yani	Jl. Jend. A. Yani, Banyuwangi	-8.22508	114.36639	5	
+Ijenseries Trip	Jalan Mt Haryono 17, Banyuwangi	-8.22014	114.37373	5	
+Homestay Lidiya	Jalan Kepiting, Gg. Codot 02, Banyuwangi	-8.23247	114.36480	5	
+Erto's Skincare Original	Toko Mgs, Jalan Kolonel Sugiono 36, Banyuwangi	-8.22294	114.37245	5	
+Perumahan Griya Sobo Asri 1	Banyuwangi	-8.23619	114.36983	5	
+RADEN Barbershop	Banyuwangi	-8.22948	114.36255	5	
+RedshopBanyuwangi	Jalan K H Agus Salim 1a, Banyuwangi	-8.22983	114.36282	5	
+Toko Mlijo	Banyuwangi	-8.23258	114.36145	5	f
+Radio Fajar FM Banyuwangi	Banyuwangi	-8.23156	114.36626	5	
+Clumben Apparel	Jalan Ikan Wijinongko 11, Banyuwangi	-8.23500	114.36498	5	
+MI Tarbiyatus Sibyan Karangrejo	Dsn. Karangrejo Rt.02 Rw.02, Ds.Karangrejo , Kec.Cluring, Banyuwangi	-8.22089	114.37637	5	
+PizzaQue Banyuwangi	Jl. Kepiting, Ruko Rich Palace II No. A, Banyuwangi	-8.22921	114.36852	5	f
+Pondok Pesantren Adz Dzikra	Jl. Udang Windu No.35, Banyuwangi	-8.22997	114.36708	5	
+Pt. Untaka Jun Laros Group Banyuwangi	perum kortosari land rt2 rw 2blok B 12, Banyuwangi	-8.23354	114.36102	5	
+Toko Buah AAW Fresh Fruit	Jln. Ikan Wader Pari, Perum Griya Mahkota Karangrejo Banyuwa	-8.22403	114.37588	5	f
+Fihardi buah Banyuwangi	Jalan Mayor Supono 1, Banyuwangi	-8.22241	114.36961	5	
+Ayam gephux	Jalan Mendut 35, Banyuwangi	-8.22068	114.36449	5	f
+Kedai Mami	Jalan Ikan Tongkol 1, Banyuwangi	-8.22909	114.37347	5	c
+Langit Banyuwangi Tour & Adventure	Jalan Letnan Sulaiman 2, Banyuwangi	-8.23160	114.36066	5	
+Rumah Makan Lazis	Jalan Brigjen Katamso 21, Banyuwangi	-8.22477	114.36692	5	f
+Sukamade Beach	Banyuwangi	-8.22306	114.36810	5	
+Kenzhi Hostel	Banyuwangi	-8.23232	114.36597	5	
+Untag	Jalan Adi Sucipto, Banyuwangi	-8.22975	114.36329	5	
+New Asipra Guest House	Jl. Mataram No.45, Banyuwangi	-8.22495	114.36178	5	
+Es Pertigaan	Jalan Kolonel Sugiyono, Banyuwangi	-8.22170	114.37298	5	f
+Sae Coffee	Jalan Kepiting 32, Banyuwangi	-8.23361	114.36446	5	c
+Donatillo	Banyuwangi	-8.22859	114.37409	5	c
+Perum Griya Wiyata	Banyuwangi	-8.23435	114.36823	5	
+warung ayam bakar Enggal laris	Jl. Brigjen Katamso No.28, Banyuwangi	-8.22728	114.36858	5	f
+RM Bebek & Ayam Bumbu Ijo	Jl. Kepiting No.8, Banyuwangi	-8.22864	114.36875	5	f
+Gedong Kertosari Resident	Perumahan Gedong Kertosari resident blok E1 Kav 2, Blk. B No, Banyuwangi	-8.23737	114.37512	5	
+Warung Morinawa	Jalan A. Yani 100, Banyuwangi	-8.22260	114.36810	5	f
+Ndoro Ayu Catering	Jl. Udang Windu 3 No.5B, RT.002/RW.004, Banyuwangi	-8.22731	114.36582	4	f
+Monggo Event Organizer	Jl. Singosari No.15, Banyuwangi	-8.22793	114.36509	4	
+Ranah Minang Padang	Jl. Adi Sucipto No.45, Banyuwangi	-8.23063	114.36332	4	f
+Hotel Srikandi Banyuwangi	Jl. Adi Sucipto No.5, Banyuwangi	-8.22767	114.36558	4	
+Kharomah Las	Jl. Kepiting, Banyuwangi	-8.23417	114.36378	4	
+Sons Barbershop	Jl. Ikan Tengiri, Banyuwangi	-8.23282	114.36295	4	
+Pangkas Rambut INDAH	Karangrejo Banyuwangi	-8.22270	114.36959	4	
+Tamulang Co-Working Space and Cafe	Banyuwangi	-8.22490	114.36093	4	c
+Dkriuk Fried Chicken Banyuwangi & Widya Catering	Jl. Brigjen Katamso No.29, Banyuwangi	-8.22738	114.36937	4	f
+FIF Group Cabang Banyuwangi	Jl. Jenderal Ahmad Yani No.61, Banyuwangi	-8.22243	114.36795	4	
+Mie Ayam & Bakso Saestu	Jl. Letjen Sutoyo, Banyuwangi	-8.22093	114.37077	4	f
+Ananda Tour and Travel	Perum persada regency No.blok B3, Banyuwangi	-8.22359	114.37486	4	
+Nasi Tempong Mbok	Jalan Kolonel Sugiono 16, Banyuwangi	-8.22697	114.37036	4	
+Desy Education	Jalan Adi Sucipto 92, Banyuwangi	-8.23219	114.36136	4	
+K3P0 - kedai pojok	Jalan Letnan Sulaiman 35, Banyuwangi	-8.23138	114.36089	4	
+Dinas Koperasi dan UMKM Kabupaten Banyuwangi	Jl. Adi Sucipto No.76, Banyuwangi	-8.23236	114.36126	4	
+P2k uniba	Jalan Ikan Tongkol 22, Banyuwangi	-8.22720	114.37230	4	
+Kantor Pemerintah Kabupaten Banyuwangi	Jl. Jenderal Ahmad Yani, Banyuwangi	-8.22328	114.36613	4	
+ERHA Skin Banyuwangi	Jl. Jenderal Ahmad Yani No.96, Banyuwangi	-8.22258	114.36757	4	
+Id.Computer3	Jalan Ikan Putihan 2, Banyuwangi	-8.22463	114.37158	4	
+BTPN KCP Banyuwangi	Jl. Jenderal Ahmad Yani, Banyuwangi	-8.22576	114.36626	4	a
+AIL	Desa Badean, Banyuwangi	-8.23206	114.36445	4	
+OMAH OSING glutera	Jalan Kopral Talab 27, Banyuwangi	-8.22366	114.36996	4	
+Mak Isun Banyuwangi	Jalan Ahmad Yani 37, Banyuwangi	-8.22294	114.36703	4	f
+Jati Classic Homestay	jl. Ikan Wijinongko (+/- 100m barat SD Model Banyuwangi)	-8.23538	114.36806	4	
+Bank Commonwealth. PT	Jalan Letnan Jenderal Sutoyo 22ARt. 001/01, Banyuwangi	-8.22026	114.36985	4	a
+Dapur Raya	Jl. Kepiting No.25, RT.04/RW.RT.04, Banyuwangi	-8.23608	114.36167	4	f
+AIL	Desa Badean, Banyuwangi	-8.22765	114.36527	4	
+Nasi Tempong Mbok Kanti	Jl. Kolonel Sugiono No.17-19, Banyuwangi	-8.22343	114.37315	4	f
+Malang banyuwangi surabaya	majapahit, Banyuwangi	-8.22763	114.36224	4	
+Piring Lidi	Jl. Ikan Arwana No.15 B, Banyuwangi	-8.22695	114.37795	4	
+Kantor Pengurus Cabang Nahdlatul Ulama	Jl. Jenderal Ahmad Yani No.59, Banyuwangi	-8.22231	114.36792	4	
+Perumahan Persada Regency	Jl. Ikan Wader Pari, Banyuwangi	-8.22347	114.37486	4	
+Narsis Photobooth Banyuwangi	Gedung Galeria Studio, Jl. Ikan Tongkol No.Blok A3 Lantai 1, Banyuwangi	-8.22882	114.37305	4	
+Sewa Koper Banyuwangi	Jalan Ikan Pesut 3, Banyuwangi	-8.23451	114.36498	4	
+Aussie Osseng Homestay	Jalan Pajajaran Gang 4 12A, Banyuwangi	-8.22171	114.36279	4	
+Puskesmas Songgon	Jalan Jenderal A Yani 65, Banyuwangi	-8.22088	114.36816	4	h
+Garden River View	Jl. Ikan Koi No.18, Banyuwangi	-8.23543	114.36012	4	
+Lapangan Sepak Bola Universitas PGRI Banyuwangi	Jalan Ikan Tongkol, Banyuwangi	-8.22956	114.37371	4	
+AHASS Hasanda Motor	Jl. Kolonel Sugiono, Banyuwangi	-8.22664	114.37053	4	
+D'Cheesyta	Jl. Adi Sucipto No.96, Banyuwangi	-8.23329	114.36047	4	f
+Martabak Terang Bulan Bee	Jl. Letjen Sutoyo, Banyuwangi	-8.22013	114.36858	4	f
+Waroeng Pasar Anyar	Banyuwangi	-8.22064	114.36980	4	f
+Warung Nasi Goreng Cak Dedy	Jl. Mataram, Banyuwangi	-8.22486	114.36196	4	f
+Rumah Makan Bukit Tinggi	Jl. Laksda Jl. Adi Sucipto No.50, Banyuwangi	-8.23108	114.36258	4	f
+Abbasy Creasi	Jl. Letjen Sutoyo No.4, Banyuwangi	-8.22040	114.36905	4	
+Laundry Al Khanza	Perum Puri Kertosari Asri F9 Kertosari, Banyuwangi	-8.22835	114.37380	4	
+City tour banyuwangi	Jalan Mendut Gang 9 7, Banyuwangi	-8.22141	114.36507	4	
+Syshop Banyuwangi	Jl. Ikan Kembang Waru, Banyuwangi	-8.22139	114.37874	4	f
+Udang Windu 40	Jalan Ikan Bandeng, Banyuwangi	-8.22985	114.36657	4	
+Anemone Banyuwangì	Jalan Kolonel Sugiono 49, Banyuwangi	-8.22358	114.37264	4	
+Pohon Mangga Cityland Rancamanyar	Blk. Mangga No.10, Banyuwangi	-8.22983	114.36930	4	
+Persada Regency Blok A3	Jl. Ikan Wader Pari, Banyuwangi	-8.22346	114.37448	4	
+SOP Ayam Klaten PARMIN	Jalan Laksamana Muda Adi Sucipto 61, Banyuwangi	-8.23244	114.36174	4	f
+Brata Pos Banyuwangi	Jalan KH Abdul Wahid 40, Banyuwangi	-8.22592	114.37367	4	
+Rumah Oleh-oleh EFIRA	Jalan Ikan Tongkol 22, Banyuwangi	-8.22909	114.37347	4	
+Kaafah Trans	Jl. Singosari No.30, Banyuwangi	-8.22667	114.36255	4	
+Ijen Bakery	Jl. Letjen Sutoyo, Banyuwangi	-8.22092	114.37080	4	f
+Rezky Motor	Jl. Adi Sucipto No.79, Banyuwangi	-8.23240	114.36162	4	
+Snacos	Jl. Jenderal Ahmad Yani No.89, Banyuwangi	-8.22466	114.36689	4	f
+The Antique Homestay	Jalan Ikan Tongkol 5B, Banyuwangi	-8.22909	114.37347	4	
+Ijen Lava	Jalan Blambangan 2, Banyuwangi	-8.22480	114.36060	4	
+gandrungpesonawisata	Jalan Ikan Banyar 15, Banyuwangi	-8.22094	114.37486	4	
+kopi rakyat	Jl. Kolonel Sugiono, Banyuwangi	-8.22723	114.36998	4	f
+Sewa Mobil Banyuwangi	Perum Villa Blk. A No.6, Banyuwangi	-8.23292	114.37476	4	
+Kedayweb.Com DIGITAL MARKETING BANYUWANGI	Jl. Kapten Waroka No.08, Banyuwangi	-8.22410	114.37026	3	
+Cari Kopi	Jl. Letjen Sutoyo, Banyuwangi	-8.22121	114.37171	3	c
+Soto Surabaya	Jl. Jenderal Ahmad Yani No.45-53, Banyuwangi	-8.22165	114.36811	3	f
+Kedayweb IT and Multimedia Agency	Jl. Kapten Waroka No.08, Banyuwangi	-8.22442	114.37014	3	
+Zikra Service and Parts Laptop	Unnamed Road, Banyuwangi	-8.23043	114.37054	3	
+Thirteen Holidays	Jalan Letnan Sulaiman 38 RT.02/RW.02, Banyuwangi	-8.23184	114.36069	3	
+Mushollah An-Nuur	Adimas Sobo Regency, Banyuwangi	-8.23871	114.37477	3	m
+TK Negeri Model	Jalan Ikan Wijinongko No. 18 Tukangkayu, Banyuwangi	-8.23673	114.36940	3	
+Infopmbuntag	Jalan Adi Sucipto 26, Banyuwangi	-8.22866	114.36436	3	
+Kedai Pasco Isun	Jalan Ikan Tongkol 1, Banyuwangi	-8.22991	114.37083	3	c
+Singosari 7 Kos	Unnamed Road, Banyuwangi	-8.22727	114.36233	3	
+Dante's Cafe	Banyuwangi	-8.22374	114.36491	3	c
+Gedung B Fakultas Bahasa dan Seni Universitas PGRI Banyuwangi	Bumi Kertosari, Banyuwangi	-8.22568	114.37238	3	
+Warung Sego Bungkus Pak Nik	Banyuwangi	-8.23626	114.36034	3	f
+The Bruda Creative Event Services Company	Perum Sutri, Jl. Ikan Sulir No.01 Blok H, Banyuwangi	-8.23975	114.36079	3	c
+Taman Pendidikan Al-Qur'an Ar-Rohman	Jalan Kyai Haji Agus Salim 146 Rt. 008 Rw. 002, Banyuwangi	-8.22789	114.36118	3	
+TM Facial Glow Banyuwangi	Jl. Kepiting No.7D, Banyuwangi	-8.23436	114.36333	3	
+SR21 Pusat Fotocopy	Jl. K.H. Agus Salim No.4, Banyuwangi	-8.22961	114.36248	3	
+TCTC	Jl. Jenderal Ahmad Yani No.112, Banyuwangi	-8.22570	114.36631	3	
+Q Master	Jalan Pajajaran Gang II 3, Banyuwangi	-8.22321	114.36203	3	f
+Nina's Cafe	Jl. Letjen Sutoyo No.22b, Banyuwangi	-8.22133	114.37183	3	f
+Yamaha Indah Motor Sobo	Jalan Adi Sucipto Sobo Kec. Banyuwangi	-8.23309	114.36044	3	
+Papa's	Jalan Jenderal Ahmad Yani 66, Banyuwangi	-8.22067	114.36832	3	f
+Osing Tea	Jalan Letnan Sutoyo 2a, Banyuwangi	-8.22321	114.36795	3	
+Qta Loundry	Jl. Kolonel Sugiono, Banyuwangi	-8.22498	114.37139	3	
+Wulan Salon	Jl. Ikan Kembang Waru No.12, Banyuwangi	-8.22082	114.37743	3	
+Yoi Cafe	Unnamed Road, Banyuwangi	-8.23060	114.37355	3	c
+Asia	Jl. Kolonel Sugiono No.22 A, Banyuwangi	-8.22372	114.37202	3	
+NU Online Banyuwangi	Jl. Jenderal Ahmad Yani No.59, Banyuwangi	-8.22234	114.36795	3	
+PT Radio Lirik Fajar Swara	Jl. Kepiting No.100, Banyuwangi	-8.23297	114.36472	3	
+Kampung Desain Indonesia	Perum. Griya Pesona Karangrejo Blok K.15, Banyuwangi	-8.22320	114.37962	3	
+Depan Pemda Kab Bwi	Depan pemda kab banyuwangi	-8.22223	114.36784	3	
+Bakso Solo Dn Mie Ayam	Jl. Kol. Sugiyono, Banyuwangi	-8.22493	114.37119	3	f
+Happy Bubble Tea	Jl. Kepiting, Banyuwangi	-8.23182	114.36591	3	c
+Doktor Djohar Anwar	Jl. A. Yani, Banyuwangi	-8.22193	114.36804	3	h
+Harvey's House	Blok C No.10, Banyuwangi	-8.22875	114.37769	3	c
+iconnect banyuwangi	Tukangkayu, Jl. Kolonel Sugiono No.20, Banyuwangi	-8.22381	114.37186	3	
+Es Degan VIS FM	Jalan MT Haryono, Karangrejo, Kec. Banyuwangi	-8.22413	114.37193	3	f
+Bengkel Ryun Motor	Jl. Letkol I Gusti Ngurah Rai No.18, Banyuwangi	-8.22016	114.37338	3	
+nuansapiknik_banyuwangi	Jln. Ikan tongkol, Banyuwangi	-8.22874	114.37234	3	
+Szez Garage Banyuwangi	Jl Borobudur Nomor 23, Tamanbaru, Banyuwangi	-8.22120	114.36414	3	
+Majelis Zikir Banyuwangi	Banyuwangi	-8.23026	114.37006	3	m
+89 Premium Laundry and Shoe Care	Kecamatan Banyuwangi, Banyuwangi, 68418, Indonesia, Jl. Ikan	-8.23213	114.36234	3	
+Pemuda Muhammadiyah Banyuwangi	Jalan Adi Sucipto 16, Banyuwangi	-8.23103	114.36227	3	
+iConnect Service iPhone Murah Banyuwangi	Jalan Kolonel Sugiono 20, Banyuwangi	-8.22381	114.37186	3	
+Cuci Salju Maskub	Jl. Brigjen Katamso No.21, Banyuwangi	-8.22713	114.36850	3	
+Bengkel Mobil Surya Lestari	Banyuwangi	-8.22546	114.37545	3	
+Star Laundry Express	Jl. Kepiting No.32, Banyuwangi	-8.23195	114.36565	3	
+Shiritori Cafe	Jalan Adi Sucipto, Banyuwangi	-8.23008	114.36349	3	c
+Esa Printing	Jl. Ikan Wader Pari Kel No.I No. 44, RT.04/RW.01, Banyuwangi	-8.22040	114.37592	3	
+Pamor Catering Banyuwangi	perum griya mahkota, Jl. Ikan Wader Pari, Banyuwangi	-8.22312	114.37603	3	
+3 Seconds Clothing Store	Jalan Adi Sucipto, Banyuwangi	-8.23698	114.36945	3	
+Bunga Anggrek UD	Jalan Letjen Suprapto 66, Banyuwangi	-8.23572	114.36017	3	f
+Biar Sehat & Cantik	Jalan Pajajaran 2, Banyuwangi	-8.22487	114.36271	3	
+Sagara Rentcar	Kantor Utama ) | Garasi Didepan SEGARA Food & Coffee, Jl. Ik, Banyuwangi	-8.22899	114.37479	3	
+kost kail	Jl. Ikan Tengiri Gg. I, Banyuwangi	-8.23200	114.36428	3	
+Kuekita99 Banyuwangi	Jalan Mendut 33, Banyuwangi	-8.22050	114.36417	3	
+BSC Computer dan Service	pos, kode, Jl. Borobudur No.18c, Banyuwangi	-8.22114	114.36645	3	
+Muham	Jalan Letnan Sutoyo 9, Banyuwangi	-8.22359	114.36893	3	
+Arfi	Jalan Kepiting, Banyuwangi	-8.22719	114.36903	3	
+Kos Rafael stone	Kos Rafael Stone, Jl. Kepiting No.88, Banyuwangi	-8.23251	114.36544	3	
+Pengacara Banyuwangi Unggul Pramudinata	Jl. Ikan tongkol 2, Perum Citra Pesona Indah 3 No.16, Banyuwangi	-8.22756	114.37026	3	
+Homestay Menspul 27	Banyuwangi	-8.22136	114.36380	3	

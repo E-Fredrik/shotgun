@@ -1,0 +1,52 @@
+TPU Keputih	Jalan Keputih, Surabaya	-7.30428	112.80145	9	
+Tpu Sarean Sine	Krajan Wetan, Sine, Kec. Sine, Kabupaten Ngawi, Jawa Timur, Kecamatan Sine	-7.51146	111.15623	7	
+TPU Samaan Malang	Jl. Sendang Biru, Malang Kota	-7.95960	112.63068	7	
+TPU Kembang Kuning	Jl. Kembang Kuning No.1, Surabaya	-7.28209	112.72784	7	
+TPU Setro Penganten	Jl. Mayor Supono, Banyuwangi	-8.22122	114.37019	7	
+Tpu Putat Jaya	Surabaya	-7.27576	112.73121	7	
+Tpu Sumber Pakem Maesan Bondowoso	Jalan Sukowono	-8.04788	113.80087	6	
+TPU Babat Jerawat	Jalan Raya Sememi, Surabaya	-7.24886	112.63766	6	
+TPU Ngipik	Tulungagung	-8.13947	112.04588	6	
+TPU Kelurahan Mojoroto	Kediri Kota	-7.80125	111.99860	6	
+TPU Dusun Kedung Jati Desa Rejoso	Blitar	-8.20277	112.33037	6	
+TPU-BJ	Blok AA2 No.22, Graha Citra Utama Benowo, Surabaya	-7.24789	112.63184	6	
+TPU Balean	Malang Kota	-7.95396	112.63630	6	
+Tpu Bakon	Wonogiri	-8.07312	110.85528	5	
+TPU Muslim Singotrunan	Jl. Rinjani, Banyuwangi	-8.20149	114.37217	5	
+TPU Sabrang	Jember	-8.37417	113.60800	5	
+TPU lingkar timur	Sidoarjo	-7.47265	112.73959	5	
+TPU Cungkup	Surakarta	-7.55169	110.86415	5	
+TPU Kebonsari	Jl. Kebonsari VII No.38, Surabaya	-7.33054	112.71310	5	
+TPU Bulusan Lor	Dsn. Bulusan, Ds. Bulu, Kec. Semen, Kediri Kota	-7.84061	112.00550	5	
+TPU Kepatihan	Jl. Panglima Sudirman Gg. V No.11a, Tulungagung	-8.05867	111.90980	5	
+TPU Asri Maloyo	Wonogiri	-7.98220	110.93062	5	
+TPU Bulusan Lor	Dsn. Bulusan, Ds. Bulu, Kec. Semen, Kediri Kota	-7.84214	112.00569	5	
+TPU Krekof	Ngawi	-7.41451	111.30854	5	
+TPU Mahbang Lasem	Jl. Japerejo, Rembang	-6.71363	111.44765	5	
+TPU Sukorejo	Wonogiri	-7.75781	110.89696	5	
+TPU Desa Paleran	Jember	-8.23000	113.49717	5	
+TPU Pongkalan	Blitar	-8.23570	112.16469	5	
+TPU Krajan	Grobogan	-7.03464	110.95341	5	
+TPU Babat Jerawat	Jl. Raya Sememi No.9, Surabaya	-7.24646	112.63151	5	
+TPU Taman Arum	Ponorogo	-7.86928	111.46526	5	
+TPU Polehan	Malang	-7.98974	112.64489	5	
+TPU Ngembak	Grobogan	-7.09399	110.87872	5	
+Tpu Desa Cluring	Banyuwangi	-8.43227	114.21745	5	
+TPU Karangdoro	Kediri Kota	-7.84748	111.99931	5	
+TPU Sasonoloyo	Unnamed Road, Wonogiri	-7.81600	110.94055	5	
+TPU Kaliurang	Jalan kaliurang, Malang Kota	-7.95584	112.62886	5	
+TPU Asta	Jl. Asta Bharat, Pamekasan	-7.15619	113.47675	5	
+Tpu Asem Jajar	Jalan Asem Jaya X, Surabaya	-7.25086	112.71738	5	
+TPU Sekarpuro	Malang Kabupaten	-7.97151	112.67387	5	
+TPU Bandar Lor	Jalan KH Wachid Hasyim, Kediri	-7.81826	112.00596	5	
+TPU Kemiri	Jalan Sritanjung, Banyuwangi	-8.29907	114.21586	5	
+TPU Makam Islam Tembok Gede	Jalan Karang Tembok - Bubutan, Surabaya	-7.22510	112.74736	5	
+TPU Wadung Pal	Jalan Raya Glenmore, Banyuwangi	-8.32909	114.09702	5	
+TPU Klegen	Gg. V, Madiun	-7.62602	111.53235	5	
+TPU PEPEN	Jl. Raya Pepen, Malang Kabupaten	-8.08574	112.58839	5	
+TPU Waru	Wonogiri	-7.83279	111.19398	5	
+TPU Bonglondo	Blitar	-8.03817	112.29662	5	
+TPU jajar, kepuh kembeng	Jl. H. Abas Ibrahim No.63, Jombang	-7.53339	112.25961	5	m
+TPU Ds. Bulupasar	Kediri Kabupaten	-7.79309	112.07124	5	
+TPU Maron Tanjungsari	Wonogiri	-7.81783	111.14343	5	
+TPU Jagalan	Pamekasan	-7.16663	113.48540	5	

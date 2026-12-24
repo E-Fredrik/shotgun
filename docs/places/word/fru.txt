@@ -1,0 +1,60 @@
+Queen Fruits Jember	Jl. Perumahan Gn. Batu blok d24, Jember	-8.17689	113.71213	9	f
+Frut-O Gelato	Ruko San Diego MR1-9, Surabaya	-7.26985	112.80544	9	f
+Terminal Fruits Juice	Jl. Raya Pakuniran 2 No.RT.3, Probolinggo	-7.72052	113.50886	9	f
+Frutopia	Jl. Junggo No.10, Malang Kota	-7.96157	112.63406	9	f
+Omah Uwoh Fruit and Juice Bar	Jl. Mh. Thamrin Gg. Kepodang No.18, Pati	-6.75701	111.04422	9	c
+Jaya Makmur Fruit	Jl. Raya Purut Lumbang, Probolinggo	-7.80874	113.08408	9	f
+D'winkel fruit salad & smoothie	jl ahmad yani caruban	-7.53447	111.64965	9	f
+Fruto Gelato	Transmart, Lt. G, Surabaya	-7.32063	112.77020	8	f
+Fruts Cafe	Jalan Ngagel Madya 26, Surabaya	-7.28209	112.74725	8	c
+Rohmadi Fruitkultura	Jalan Solo-Sragen 1	-7.46553	110.93497	8	
+Ling Ling Fruit Bar	Jalan Simpang Coklat 8, Malang Kota	-7.94470	112.62007	8	f
+JUS fruitbar SOP FRUIT SALAD	Jl. Danau Ranau No.26, Malang Kota	-7.97684	112.65946	8	c
+Moochi Fresh Fruit and Dessert	Jl. Balai Desa Jati No.3, Sidoarjo	-7.44504	112.69461	8	c
+Snowy Fruithouse	Jalan Bendungan Kedung Ombo 5, Malang Kota	-7.95958	112.61170	8	f
+Wenfi Fruits	Jl. Nasional III, RT.4/RW.2, Trenggalek	-8.05580	111.70118	8	f
+Satria Fruit	Jalan Raya, Trenggalek	-8.15284	111.68639	8	
+Sanhok Fruit	Dsn. Krajan No.29, RT.003/RW.001, Tulungagung	-8.14891	111.96296	8	f
+Fruity Juice	Jl. Dusun Singgihan, RT.20/RW.4, Trenggalek	-8.30435	111.56424	8	c
+Abizar Frozen Food and Fruit	Bringin bendo rt 07 rw 02 no 03, Sidoarjo	-7.37535	112.65623	8	f
+Gudang Buah RK Fruits	RT.003/RW.001, Lumajang	-8.18876	113.25208	8	f
+Toko Buah Sanjaya Fruits	Jl. Mastrip, Probolinggo	-7.77966	113.21265	8	f
+Hastag Fruit Bar	Jalan Ciliwung, Blitar	-8.08552	112.16899	8	f
+Papaya's Fruit and Vegetables	Jalan Darmo Permai Selatan V 3, Surabaya	-7.28323	112.69283	8	f
+Frumio	Jl. Kertanegara Barat No.II, Malang Kabupaten	-7.88631	112.66180	8	
+Tidar Fruit Rujak	Jl. Puncak Mandala No.51, Malang Kota	-7.96503	112.60410	8	f
+Omiyaan Fruit Store	Jl. K.H. Hasyim Ashari No.7, Malang Kota	-7.98206	112.62720	8	f
+Selecta Fruit	Jl. Panglima Sudirman No.29, Batu	-7.86969	112.52206	8	f
+D'Winkel Fruit Salad and Smoothie	Jl. Ahmad Yani No.71, Caruban	-7.54324	111.65819	8	f
+BuahAgia Fruit Store	Jl. Rajawali No.72, Sidoarjo	-7.39270	112.76337	8	f
+Labaffa Fruitsalad	Jl. Raden Wijaya Perum Pendopo Kencana No.A16, Probolinggo	-7.75688	113.23273	8	c
+Lokal Ndeso Fruits	Jalan Cempaka 2, Lumajang	-8.14544	113.23164	7	
+Agrista Fruit's Oleh Oleh Kota Wisata Batu Jawa timur	Jl.Kopral Kasdi No.02 Bumiaji, Batu	-7.86448	112.54537	7	
+Lici Fruit & Juice Bar	Jl. Welirang 20 A, Malang	-7.97342	112.62585	7	f
+Naina Fruitbar	Jalan Agus Salim 18, Batu	-7.87203	112.52757	7	f
+44 Fruits Jember	Dusun Lumbung Desa Rowosari Kecamatan Sumberjambe Jember	-8.07496	113.92342	7	
+Syifa Fruits N Foodies	Jalan Raya Muncar 131, Banyuwangi	-8.43532	114.33521	7	f
+Baba Frutas	Jalan Bangka VI 5, Tegal Boto Lor, Sumbersari, Jember Regenc	-8.16995	113.71993	7	f
+Arka Fruit and Frozen Food	Sidoarjo	-7.41133	112.59573	7	f
+Agrista Fruit's Oleh Oleh Kota Wisata Batu Jawa timur	Jl.Kopral Kasdi No.02 Bumiaji, Batu	-7.85186	112.53625	7	
+Gudang Mangga RK fruit Pasuruan-Jawa Timur	Sudimulyo,Nguling,Pasuruan	-7.70633	113.04987	7	c
+Banyuwangi Central Dragon Fruit - BC'd Fruit	Jln. KH Marzuki 24, Glagahagung, Purwoharjo, Banyuwangi	-8.51158	114.26093	6	
+Momoyo Manukan Ice Cream, Fruit Tea, Coffee	Jl. Manukan Tama No.123, Surabaya	-7.26281	112.66774	6	f
+EchoManiez FruitStore	Nganjuk	-7.57402	111.87927	6	s
+391 Homemade Fruit Pie	Jl. Nanas No.4 no 391, RT.002/RW.02, Surabaya	-7.25183	112.75361	6	
+AZA FRUIT	giriharjo puhpelem, Wonogiri	-7.78896	111.26958	6	f
+Gula Cair Fruktosa Partai Industri dan Grosir	Surabaya	-7.33123	112.67859	5	f
+Fruit City	Madiun	-7.62279	111.53616	5	
+Tiga Dara Fresh Fruit	Jalan Mawar Kuning 25, Batu	-7.84522	112.52566	5	f
+Buah Naga Banyuwangi Dragon Fruits	Jatiluhur Glagahagung Purwoharjo Banyuwangi	-8.53927	114.24381	5	f
+Fruit Juice DST	Jl. Raya Satelit Indah No.16B, Surabaya	-7.26325	112.69485	5	f
+Tutti Frutti Ice Cream	Jalan Ngagel Jaya Utara 66, Surabaya	-7.28926	112.75738	5	f
+Frustsinked tattoo surabaya	Jalan Dukuh 60, Surabaya	-7.27099	112.65417	5	
+KedaiQu Istana Fruits Juice	Rembang	-6.80088	111.37653	5	c
+Atha fruits	jl.raya wates pare.gg carik'an./utara pom bensin wates masuk, Kediri	-7.88773	112.06165	5	f
+Salad Fresh Fruit ShaiShah	Jl. Seger Waras RT/RW, 007/01, Dan./Ds. Ngembeh, Kec. Dlangg, Mojokerto Kabupaten	-7.56543	112.49129	5	f
+Buah Naga Banyuwangi Dragon Fruits	Jatiluhur Glagahagung Purwoharjo Banyuwangi	-8.53457	114.27321	5	f
+Toko Buah AAW Fresh Fruit	Jln. Ikan Wader Pari, Perum Griya Mahkota Karangrejo Banyuwa	-8.22403	114.37588	5	f
+FRUIT SALAD Surabaya FSS	Galaxy Mall, Surabaya	-7.27623	112.78145	5	f
+FRUIT SALAD Surabaya FSS	Galaxy mall 1, Jalan Dharmahusada Indah Timur 35, Surabaya	-7.26762	112.80360	5	f
+FRUIT SALAD Surabaya FSS	Galaxy Mall, Surabaya	-7.26968	112.78440	5	f

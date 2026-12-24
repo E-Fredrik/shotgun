@@ -1,0 +1,11 @@
+SMP Negeri 7 Pamekasan	Jalan Raya Galis 1, Pamekasan	-7.15797	113.53851	9	
+SMP Al-Muniri	Jl. Raya Sumenep, Pamekasan	-7.14205	113.53632	8	
+Fajar Computindo	Dusun Lobuk Desa Kec. Kab, Pamekasan	-7.15881	113.52029	8	
+Kantor Kecamatan Galis Kabupaten Pamekasan	Jalan Raya Konang 1, Pamekasan	-7.15789	113.53252	7	
+Pantai Lombeng Sumenep	Pamekasan	-7.14284	113.53129	7	
+Kantor Kecamatan Galis Kabupaten Pamekasan	Jalan Raya Galis 1, Pamekasan	-7.15797	113.53851	6	
+Sma Al Hamidy	Jalan Raya Konang 13, Pamekasan	-7.15793	113.53436	6	
+MD Trans	Jalan Raya Konang 1, Pamekasan	-7.15789	113.53252	5	
+SMA Negeri Galis	Jalan Raya Konang, Pamekasan	-7.15942	113.52330	5	
+SMA Negeri 1 Galis Pamekasan	Jalan Raya Konang Galis Pamekasan	-7.15851	113.53129	5	
+D'Rujak Bu Siti	Pamekasan	-7.15988	113.53601	3	f

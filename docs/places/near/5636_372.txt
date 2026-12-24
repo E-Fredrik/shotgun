@@ -1,0 +1,815 @@
+Super Indo	Jl. Jenggolo No.27 - 29, Sidoarjo	-7.44071	112.72024	9	f
+Toko Medalem	Ruko Palm Royal A6, Jl. Raden Patah No.48-50, Sidoarjo	-7.45708	112.72049	9	f
+Lembaga Pendidikan Islam Sari Bumi	Jalan Raya, Jalan Lingkar Timur No.KM. 6, Sidoarjo	-7.44997	112.73790	9	
+Gereja Katolik Santa Maria Annuntiata Sidoarjo	Jalan Wolter Monginsidi 13, Sidoarjo	-7.44763	112.72463	9	m
+Kopili Coffee	Jl. Malik Ibrahim No.16, Sidoarjo	-7.45456	112.72147	9	c
+SD Muhammadiyah 1 Sidoarjo	Jl. Raden Patah No.91F, Sidoarjo	-7.45686	112.72279	9	
+Rumah Terapi Sidoarjo	Perumahan Bluru Permai, Blok AL-11, Jl. Singosari, Dusun Blu	-7.45248	112.73423	9	h
+The Rooster Coffee Company	Jl. Yos Sudarso No.21, Sidoarjo	-7.44468	112.72159	9	c
+Alfamart - SPBU Jenggolo	Jl. Raya Surabaya - Malang No.19, Sidoarjo	-7.44135	112.72041	9	s
+Intermedia Komputer	Jl. Kartini No.23, Sidoarjo	-7.44657	112.72247	9	
+Salina Hotel Syariah	Jalan Yos Sudarso 37, Sidoarjo	-7.44493	112.72237	9	
+SMPN 5 Sidoarjo	Jl. Untung Surapati No.24, Sidoarjo	-7.44778	112.72150	9	
+Indah Bordir	Jalan Kom L Yos Sudarso 7, Sidoarjo	-7.44459	112.72169	9	
+GPdI Elohim Sidoarjo	Jl. Komisaris Besar Polisi Mohammad Duryat no 56, Sidokumpul	-7.45176	112.72074	9	m
+Universitas Nahdlatul Ulama Sidoarjo	Jl. Monginsidi No.A23, Sidoarjo	-7.44920	112.72640	9	
+Chiaro Hotel Syariah	Jl. Trunojoyo No.17, Sidoarjo	-7.44786	112.72290	9	
+SMK Plus Sabilur Rosyad	masuk, Jl. Hang Tuah Gg. Pulo No.22, Sidoarjo	-7.45465	112.72031	9	
+Gki Sidoarjo	Jl. Trunojoyo No.39A, Sidoarjo	-7.44809	112.72378	9	m
+Permata Sunnah Sidoarjo	jl. raya rangkah kidul, Sidoarjo	-7.45754	112.73454	9	
+SMA Kristen Petra 4	Jl. Monginsidi No.100, Sidoarjo	-7.45051	112.72318	9	
+Urang Ae Store	Perum Bluru Permai Jl. Cakalang No.21 Blok FD, Sidoarjo	-7.45150	112.72945	9	
+RS Islam Siti Hajar	Jl. Raden Patah No.70 - 72, Sidoarjo	-7.45759	112.72185	9	h
+Elkapitano	Jl. Trunojoyo, Sidoarjo	-7.44789	112.72324	9	
+Alfamart	Jl. Kombes Pol. Moh. Duryat Kel No.31, Sidoarjo	-7.45131	112.72031	9	s
+Samsung Experience Store	Jl. Jenggolo No.27-28, Sidoarjo	-7.44073	112.72025	9	
+GPIB Jemaat Bethesda	Jl. Untung Surapati No.29, Sidoarjo	-7.44742	112.72080	9	m
+Fittara Coffee	Jl. Bukit Kismadani XIII No.47, Sidoarjo	-7.44434	112.72667	9	c
+Kumon Bumi Citra Fajar	Perumahan, Jl. Raya Bumi Citra Fajar Jl. Sekawan Wangi Ⅱ No., Sidoarjo	-7.45819	112.72903	9	
+Kue Lumpur Bu Lilik	Jalan Hang Tuah No.45 RT.16 / RW.07, Sidomukti, Sidoarjo	-7.45340	112.72021	9	f
+Billiard Lingtim Sidoarjo	Jalan Lingkar Timur 24, Sidoarjo	-7.45245	112.73791	9	
+Front One Inn Sidoarjo	Jalan Trunojoyo 41, Sidoarjo	-7.44798	112.72355	9	
+Bengkel Kartini	jalan kartini no.20A sidoarjo	-7.44651	112.72216	9	
+Apotek Jasem	Jl. Samanhudi No.85, Sidoarjo	-7.45960	112.72192	9	h
+Kantor Urusan Haji KEMENAG Sidoarjo	Jl. Monginsidi, Sidoarjo	-7.44702	112.72543	9	
+Polres Sidoarjo	Jalan Komisaris Besar Polisi M Duryat 45, Sidoarjo	-7.45092	112.72167	9	
+LP3I College Sidoarjo	Jl. Raden Patah No.111, Sidoarjo	-7.45729	112.72386	9	
+Bakso Lawang - Kedai Malakha	Jalan Kombespol M Duryat No 52, Sidoarjo	-7.45161	112.72036	9	f
+Masjid Al Kautsar Sidoarjo	Jalan Yos Sudarso Gang 5 1, Sidoarjo	-7.44573	112.72350	9	m
+MGM Bosco Logistics	Jalan Lingkar Timur 5 No.KM 5 Blk F, Sidoarjo	-7.45771	112.73899	9	
+Anton Game And Cafe 92	No Jl. Sekawan Raya Tengah No.92, Sidoarjo	-7.45797	112.72960	9	c
+Grade 1 of Muhida	Jalan Raden Patah 91F, Sidoarjo	-7.45682	112.72272	9	
+Kantor Perusahaan Gas Negara Area Sidoarjo	Jalan Jaksa Agung Suprapto 17, Sidoarjo	-7.44849	112.72097	9	
+SMK PGRI 2 Sidoarjo	Jl. Jenggolo III No.61, Sidoarjo	-7.44232	112.72208	9	
+Pusat Durian	Jl. Bukit Kismadani IV No.56, Sidoarjo	-7.44280	112.72338	9	f
+Masjid Al Kholil Abu Tauhid	Jl. W. Monginsidi Kav.DPR A-1 No-8 Sidoklumpuk Seberang Gedu, Sidoarjo	-7.44891	112.72632	9	m
+Kartini 22	Jl. Kartini No.22, Sidoarjo	-7.44664	112.72218	9	h
+Di RS Jasem sidoarjo	Sidoarjo	-7.45925	112.72212	9	h
+CV Java Mandiri Sukses	PERUM, Jl. Bukit Kismadani Jl. Bukit Kismadani VIII No.200, , Sidoarjo	-7.44230	112.72501	9	
+Bakso Hidayah	Jl. Bluru Kidul, RT.1/RW.7, Sidoarjo	-7.44639	112.73068	9	f
+Dokter Gigi Spesialis Sidoarjo | Denthaus Dental Care	Jl. Kartini No.50A, Sidoarjo	-7.44920	112.72155	9	h
+Panel lantai aac sidoarjo	Grand Rose Regency C 45 Kemiri, Sidoarjo	-7.44583	112.73089	9	
+Toko Essa	Serujo Gg. Gajah No.1, Sidoarjo	-7.45403	112.72449	9	s
+Legong Bali	Jl. Jenggolo No.23, Sidoarjo	-7.44022	112.72028	9	f
+MI Ma'arif NU Pucang	Jalan Jenggolo 53, Sidoarjo	-7.44046	112.72058	9	
+Gamoji Barber Blukid	Jl Bluru Kidul, Sidoarjo	-7.44899	112.73302	9	
+Jersey Printing Sidoarjo	Jl. Kartini No.45A, Sidoarjo	-7.44837	112.72201	9	
+Taqwa Travel Jatim	Jl. Malik Ibrahim, Sidoarjo	-7.45517	112.72125	9	
+Sd Pasar Ikan Sidoarjo	Jl. Ps. Ikan No.15, Sidoarjo	-7.45306	112.72134	9	
+Unit Pidum Polresta Sidoarjo	Unnamed Road, Sidoarjo	-7.45163	112.72216	9	
+RSAB Yasem Sidoarjo	Jalan Samanhudi 85, Sidoarjo	-7.45947	112.72038	9	h
+Jb Institute	Perum.pondok Buana A.15 Bluru Kidul Sidoarjo	-7.44621	112.73616	9	
+Sidoarjo Laptop	Perumahan Kemiri Indah No.1 Blk C6, RT.17/RW.5, Sidoarjo	-7.44274	112.72831	9	
+Dzith's Chess Club	Jl. Masjid Perumahan Bluru Permai No.23 Blok W, Sidoarjo	-7.45108	112.73219	9	
+Untung Suropati Catholic Private High School	Jl. Untung Surapati No.33, Sidoarjo	-7.44753	112.72150	9	
+SMK Plus Nahdlatul Ulama Sidoarjo	Jalan Wolter Monginsidi, Kav. DPR-BI, Sidoarjo	-7.44773	112.72384	9	
+Dinsos Prov Jatim UPT. PSA Balita Sidoarjo	Jalan Monginsidi 25, Sidoarjo	-7.44902	112.72428	9	
+CV. Inara Jaya Auto	Ruko Pesona Permata Gading 1, Jalan Lingkar Timur No.17 Blok, Sidoarjo	-7.45159	112.73820	9	
+Astra Daihatsu Sidoarjo	Jl. Jenggolo E No.44D, Sidoarjo	-7.44028	112.72004	9	
+Nirwana koi Sidoarjo	Hias Stand, Jl. Ps. Ikan No.4, Sidoarjo	-7.45381	112.72131	9	
+Bir Ali Coffee & Eatery	Jalan Sekawan Nyaman 3 51, Sidoarjo	-7.45873	112.73190	9	c
+Paulina Soesri Art Gallery	Jl. Bluru Permai Blok. J No.08 ( delapan, Sidoarjo	-7.45062	112.73151	9	
+Terang Bulan Mini Lumer Sidoarjo	Jl. Bluru Permai Jl. Singosari Blok AL 11, Sidoarjo	-7.45243	112.73420	9	f
+SMA PGRI 5 Sidoarjo	Jl. Jenggolo III No.57 A, Sidoarjo	-7.44301	112.72141	9	
+ATK Murah Sidoarjo	Jl. Kartini No.64, Sidoarjo	-7.45009	112.72135	9	
+Griya Ayu Clarista Beauty Skin Care	Jalan Kartini 11, Sidoarjo	-7.44575	112.72268	9	
+Klinik Kecantikan Lalita	Jl. Monginsidi No.76, Sidoarjo	-7.44957	112.72366	9	
+MTsN sidoarjo	jalan stadion, Sidoarjo	-7.44040	112.72954	9	
+Kedai Kastari	Jl. Kartini No.11b, Sidoarjo	-7.44588	112.72268	9	c
+Klinik Al Akbar	Perumahan Bluru Permai Jalan Monginsidi Blok B1 No.DPR, Sidoarjo	-7.44955	112.72758	9	h
+Kedai Mbak Nisa	Jl. Yos Sudarso No.6, Sidoarjo	-7.44455	112.72018	9	f
+Rocket Chicken - Kartini	Jl. Kartini No.67, Sidoarjo	-7.44947	112.72168	9	f
+Gubuk Pramuka	Jl. Bukit Kismadani VIII No.197a, Sidoarjo	-7.44207	112.72506	9	
+Dr. HJ. HANNY M KARTOSEN, Sp.M	Jalan Kartini 27, Sidoarjo	-7.44721	112.72246	9	h
+Depot Welly	Jl. Kartini No.56A, Sidoarjo	-7.44953	112.72149	9	f
+Optik Gayuh	Jl. Jenggolo III No.145 B, Sidoarjo	-7.44182	112.72108	9	
+Rajawali Motor	Jl. Samanhudi No.102, Sidoarjo	-7.45984	112.72295	9	
+Sofakoe	Jl. Bluru Kidul No.L-16, Sidoarjo	-7.44999	112.73072	9	
+Bengkel Vespa Nita Motor	Jl. Yos Sudarso No.42, Sidoarjo	-7.44491	112.72176	9	
+Klinik Hewan Drh. Firda Vet House Sidoarjo	Jalan Raden Patah 60, Sidoarjo	-7.45728	112.72079	9	
+PAP Tyre & Service Sidoarjo	Jalan Kartini 50ABC, Sidoarjo	-7.44903	112.72165	9	
+Pojok Kampung Outdoor	Jalan Sono Indah 3, Sidoarjo	-7.44656	112.72348	9	
+Unit Lantas Polsek Sidoarjo Kota	Jl. Kartini, Sidoarjo	-7.45150	112.72172	9	
+Supermarket Bahan Bangunan, Arga Bangun Ideal	Jalan Sekawan Raya 1, Sidoarjo	-7.45749	112.72565	9	
+Primagama Kartini	Jalan Kartini 28, Sidoarjo	-7.44818	112.72363	9	
+Warkop 78	Jl. Simping, RT.01/RW.07, Sidoarjo	-7.44675	112.73072	9	c
+SMP PGRI 16 Sidoarjo	Jalan R Patah 91, Sidoarjo	-7.45691	112.72237	9	
+KBIH & Umroh Al-Amanah	Jl. Monginsidi No.4, Sidoarjo	-7.44623	112.72476	9	
+CV. Arini Jaya Persada	Jalan Panglima Hidayat 12, Sidoarjo	-7.45901	112.72337	9	
+Bakso Benhil Bluru Sidoarjo	Jalan Monginsidi, kavling DPR, Pujasera pintu masuk BLUKID R, Sidoarjo	-7.44962	112.72829	9	f
+GOR Bola Basket Tri Dharma	Jl. Hang Tuah No.32, Sidoarjo	-7.45359	112.72057	9	
+Bodosflorist Toko Bunga	Jl. Bluru Permai No.1 blok cu, Sidoarjo	-7.45502	112.73161	9	
+MAS Aliyah Nu Sidoarjo	Jalan Raden Patah 78,Pucanganom,Sidoarjo	-7.45676	112.72021	9	
+SM Vapestore Indonesia	Jl. Monginsidi No.28, Sidoarjo	-7.44727	112.72440	9	
+Gado Gado Monginsidi	Jl. Monginsidi No.54, Sidoarjo	-7.44842	112.72406	9	f
+Dinas Koperasi dan Usaha Mikro	Jl. Jaksa Agung Suprapto Raya Suprapto No.9, Sidoarjo	-7.44844	112.72051	9	
+Tri Colour Salon and Wedding Package	Jalan Jenggolo II 76, Sidoarjo	-7.44058	112.72533	9	
+Tri Colour Salon and Wedding Package	Jalan Jenggolo II 76, Sidoarjo	-7.44299	112.72124	9	
+Docen Petshop	Jalan Bluru Permai 5, Sidoarjo	-7.44923	112.72913	9	
+Kantor Kelurahan Sidoklumpuk	Jl. Kartini No.47, Sidoarjo	-7.44851	112.72197	9	
+On Point Carspa	Jl. Sekawan Nyaman VI No.58, Sidoarjo	-7.45957	112.73341	9	
+Natasha Skin Clinic Center Sidoarjo	Jalan Jagung Suprapto 4, Sidoarjo	-7.44847	112.72009	9	
+Kiki Martabak Terangbulan	Jl. Bluru Kidul No.78, Sidoarjo	-7.44720	112.72897	9	f
+Depot Mas Brow	Jalan Kartini 38, Sidoarjo	-7.44701	112.72204	9	f
+Niki Coin Laundry	Jl. Raya Kemiri No.77, Sidoarjo	-7.44286	112.73069	9	
+Empat Kaki Interior	Jalan Bukit Kismadani 22, Sidoarjo	-7.44267	112.72839	9	
+Warkop Gaul Kemiri	Jl. Raya Kemiri, RT.5/RW.2, Sidoarjo	-7.44085	112.73199	9	c
+Griya Ban Motor	Jl. Bluru Kidul No.72, Sidoarjo	-7.44958	112.73314	8	
+Cahaya Teknik Geomembrane Kincir	Pesona Permata Gading 2 Jalan Lingkar Timur blok M34, Sidoarjo	-7.44770	112.73877	8	
+Mart Design	Jl. Sekawan Sejuk Raya No.B-15, Sidoarjo	-7.45662	112.73082	8	
+Sekawan Cosmetics	Jalan Lingkar Timur No.183, Sidoarjo	-7.45486	112.73724	8	
+Van Java	Jalan Raya Kemiri 10, Sidoarjo	-7.44080	112.73138	8	
+Warkop Ciprut	Jl. Kartini No.1, RT.1/RW.1, Sidoarjo	-7.44523	112.72269	8	c
+BB Fish Shop	Jl. Ps. Ikan No.38-39, Sidoarjo	-7.45370	112.72115	8	f
+Bengkel Komputer	Jl. Kartini No.25, Sidoarjo	-7.44660	112.72240	8	
+Dewe Makmur Sejahtera	Komp. Perkantotan Blukid Square, Jl. Bluru Kidul No.5, Sidoarjo	-7.44807	112.72981	8	
+Bunko petshop	Jl. Malik Ibrahim Gg. III No.12, Sidoarjo	-7.45577	112.72199	8	
+Angga BYD Terbaiik	Jalan Pahlawan 15, Sidoarjo	-7.44247	112.72108	8	
+Nasi Goreng Loss Doll	Jl. Bluru Kidul, Sidoarjo	-7.44758	112.72962	8	f
+Warkop Jayandaru	Jl. Raya Kemiri No.110, Sidoarjo	-7.44143	112.73106	8	c
+Kartini Hotel - Jln Kartini - Sidoarjo	Jalan R. A. Kartini, Sidoarjo, Indonesia	-7.45033	112.72123	8	
+PT GORIP NANDA GUNA ( Workshop 99 )	Jalan Lingkar Timur, Sidoarjo	-7.44028	112.73485	8	
+Nasi Campur Pelipur Laper	Jl. Raya Kemiri No.100, Sidoarjo	-7.44224	112.73083	8	f
+Klinik Pratama Urkes Polresta Sidoarjo	Jl. Kombes Pol. Moh. Duryat No.45, Sidoarjo	-7.45218	112.72190	8	
+Depot Cwie Mie Moniq	Perumahan Bumi Citra Fajar, Sidokare, Jl. Sekawan Elok Raya , Sidoarjo	-7.45674	112.72913	8	f
+Warkop Kampoeng Labar	Jl. Bluru Kidul No.86, Sidoarjo	-7.44985	112.73456	8	c
+Megmor Cafe	Jl. Kartini No.75, Sidoarjo	-7.44977	112.72184	8	c
+MAN.Sidoarjo	Jalan Raya Stadion 2, Sidoarjo	-7.44377	112.72034	8	
+MTs NU Sidoarjo	Jl. Raden Patah No.78, Sidoarjo	-7.45749	112.72343	8	
+Skinvest	Jl. Kartini No.28, Sidoarjo	-7.44703	112.72210	8	
+SDN Bulusidokare	Jl. Panglima Hidayat No.8, Sidoarjo	-7.45915	112.72334	8	
+Pujasera D'Teraz	Pujasera D'Teraz 22, Jl. Untung Surapati, RT.7/RW.3, Sidoarjo	-7.44774	112.72144	8	f
+DareGood Coffee	Jalan Sekawan Utara Raya 26, Sidoarjo	-7.45611	112.72897	8	c
+Mall Pelayanan Publik Kabupaten Sidoarjo	Jalan Lingkar Timur No.888, Sidoarjo	-7.45380	112.73838	8	
+Obonk Steak & Ribs	Jalan Untung Suropati 39, Sidoarjo	-7.44752	112.72199	8	f
+STEDA Coffee Roaster	Pergudangan SiRIE Blok Q2, Lingkar Timur, Kab. Sidoarjo, Jaw	-7.44563	112.73586	8	
+Optik Nice	Jl. Yos Sudarso No.83, Sidoarjo	-7.44575	112.72499	8	
+Nasi Pecel Tumpang	Perumahan Bluru Permai Jalan Bluru Permai Blok G, Sidoarjo	-7.45004	112.73009	8	f
+Yayasan Pendidikan Mutiara Hati	Jalan Bluru Kidul 22, Sidoarjo	-7.44808	112.73112	8	
+TK Aisyiyah Bustanul Athfal 1	Jalan Raden Patah 77, Sidoarjo	-7.45698	112.72099	8	
+Global Harian Game	SMKN 1, Jl. Monginsidi No.A7, Sidoarjo	-7.45337	112.72330	8	
+Haji Umroh Samira Travel Sidoarjo-Surabaya	Kemiri Indah 10, Sidoarjo	-7.44228	112.72842	8	
+Musholla As Saadah	Jalan Bluru Kidul, Indonesia, Sidoarjo	-7.44967	112.73467	8	m
+Bening's Clinic	Jl. Jenggolo No.27, Sidoarjo	-7.44042	112.72035	8	
+Bara Chicken	Jl. Bluru Kidul No.11, Sidoarjo	-7.44585	112.72563	8	f
+Astro Mobil Monginsidi	Jalan Monginsidi 63, Sidoarjo	-7.45173	112.72286	8	
+Ayam Bakar Pak D - Kartini	Jl. Untung Surapati No.39, Sidoarjo	-7.44767	112.72198	8	f
+Lavatte Coffee	Jl. Bluru Kidul No.8, Sidoarjo	-7.44619	112.72558	8	c
+Warung Kopi Pixxel	Jl. Yos Sudarso No.65, Sidoarjo	-7.44529	112.72379	8	c
+Apotek Cahaya Kemiri	Jl. Raya Kemiri No.59, Sidoarjo	-7.44373	112.73071	8	h
+Alfamart	Jl. Yos Sudarso Kel No.83, Sidoarjo	-7.44571	112.72501	8	s
+PG TK Cendekia 2	Jl. Samanhudi No.68, Sidoarjo	-7.45975	112.72136	8	
+Warkop Kopi Ijo	Jl. Samanhudi No.72, Sidoarjo	-7.45970	112.72153	8	c
+Omah Fogging Toko alat fogging Murah terlengkap	Sidoarjo Jawa Timur	-7.44892	112.72310	8	
+PCNU LP Maarif NU Sidoarjo	Jl. Monginsidi Kav. DPRD, Sidoarjo	-7.44936	112.72751	8	
+Smk Negeri 1 Sidoarjo	Jl. Monginsidi, Sidoarjo	-7.45224	112.72350	8	
+Sanggar Pramuka Kabupaten Sidoarjo	Jl. Yos Sudarso, Sidoarjo	-7.44454	112.72233	8	
+Hexa Integra Mandiri IT Workshop	Kompleks Balai RW Jl. Bukit Kismadani No.13, Sidoarjo	-7.44276	112.72401	8	
+Disperindag kab. Sidoarjo	Sidoarjo	-7.44834	112.72057	8	
+Perumahan Bluru Permai	Perum Bluru Permai I No.25, Sidoarjo	-7.44942	112.73162	8	f
+Alfamart	Jalan Raya Bluru Kidul, Dusun Bluru Kidul, Bluru Kidul, Kec.	-7.45000	112.73577	8	s
+Pusat Produk UMKM Sidoarjo	Jalan Jaksa Agung Suprapto 9, Sidoarjo	-7.44836	112.72015	8	
+STEDA Coffee Roaster	Pergudangan SiRIE Blok Q2, Lingkar Timur, Kab. Sidoarjo, Jaw	-7.45010	112.72150	8	
+R3 Motor Variasi	Jl. Panglima Hidayat No.25 A, Sidoarjo	-7.45879	112.72361	8	
+Azqiara Klinik Cantik Muslimah	Jl. Jenggolo, B C No.44, Sidoarjo	-7.44021	112.72000	8	
+Kenongo Batik	Jl. Kartini, Sidoarjo	-7.44635	112.72223	8	
+Spotted Project	Jalan Kartini 46, Sidoarjo	-7.44842	112.72186	8	
+Delta Insan Cita	Jl. Sekawan Elok Raya Jl. Raya Bumi Citra Fajar No.B4/45, Sidoarjo	-7.45653	112.72935	8	
+Pule-3 Traditional Health Centre	Jalan Monginsidi 76, Sidoarjo	-7.44730	112.72438	8	
+Skin 101 Dermatology and Aesthetic Clinic	Jalan Monginsidi No.63 Sidoklumpuk Sidoklumpuk, Sidoarjo	-7.45187	112.72278	8	
+Kedai Alanostra	Jalan Kartini 38, Sidoarjo	-7.44840	112.72186	8	c
+Sekretariat Dpd Kai Jatim	Jalan Raya Blurukidul 58, Sidoarjo	-7.44691	112.72738	8	
+Opleh Cell Sparepart HP	Jl. Kartini No.89a, Sidoarjo	-7.45181	112.72097	8	
+Dyni salon	Jl. Yos Sudarso No.60, Sidoarjo	-7.44937	112.73357	8	
+Lapangan Perumh Pondok Buana SDA	Pondok Buana, Sidoarjo	-7.44593	112.73238	8	
+Omah Yoss	Jl. Yos Sudarso No.84A, Sidoarjo	-7.44551	112.72381	8	c
+Van Java Fried Chicken	Jl. Bluru Kidul No.41, Sidoarjo	-7.44653	112.72677	8	f
+Alumni Sman 01 Sidoarjo	Jalan Jenggolo II 1, Sidoarjo	-7.44019	112.72227	8	
+LBB L.I.F	Lembaga Bimbingan Belajar Delta, Jalan Jenggolo III 36, Sidoarjo	-7.44882	112.72986	8	
+Titas IT Solution 2	Jl. Panglima Hidayat No.49-A, Sidoarjo	-7.45979	112.72326	8	
+Satlantas Polresta Sidoarjo	Jl. Kartini No.88, Sidoarjo	-7.45074	112.72151	8	
+Blukid Residence 3 Sidoarjo	Bluru Sidoarjo	-7.45333	112.73341	8	
+Yayasan Aqsho Sidoarjo	Perumahan Bumi Citra 29, Sidoarjo	-7.45783	112.73067	8	
+Syiar Aqiqah Sidoarjo	Jalan Rungkut Kidul V 9, Surabaya	-7.44590	112.72518	8	
+Western Union	Jl Jenggolo No 55B, Sidoarjo	-7.44271	112.72146	8	
+Sego Sambel Woossh	Jl. Monginsidi No.1 Kav. DPR A2, Sidoarjo	-7.44908	112.72674	8	f
+Satpol PP Kab Sidoarjo	Jalan Kombes Pol M. Duryat 62, Sidoarjo	-7.45224	112.72128	8	
+Maju Mapan Business Center	Jl. Bluru Kidul, Sidoarjo	-7.44752	112.72973	8	
+Fander Moto Sport	Jl. Simping No.14, Sidoarjo	-7.44779	112.73154	8	
+UD Cipta Kreasi Nusa	Jl. Bukit Kismadani XI, Sidoarjo	-7.44293	112.72617	8	
+Kedai Holic	Jl. Samanhudi No.62, Sidoarjo	-7.45964	112.72099	8	c
+Klinik Al Akbar	Jalan Monginsidi Blok B1, Sidoarjo	-7.44656	112.72488	8	h
+Kopi Lain Hati Kartini Sidoarjo	Jalan Kartini 38a, Sidoarjo	-7.44757	112.72202	8	c
+SMA Cendekia	Jl. Raya Lingkar Timur, Rangkah Kidul, Sidoarjo	-7.45992	112.73592	8	
+Vicky Motor	Jalan Bluru Kidul 19, Sidoarjo	-7.44797	112.73000	8	
+Warkop Deso 59	Jl. Kartini No.40, Sidoarjo	-7.44825	112.72215	8	c
+MI An-Nur	Jl. Raya Kemiri No.63, Sidoarjo	-7.44046	112.73191	8	
+Sego Akhir Bulan Sidoarjo	Jl. Trunojoyo No.17, Sidoarjo	-7.44770	112.72291	8	f
+Aer Teh Indonesia	Jl. Kartini No.64, Sidoarjo	-7.45001	112.72137	8	f
+Panti Asuhan Al Kahfi Kemiri Sidoarjo	Jalan Raya Kemiri 110, Sidoarjo	-7.44328	112.72738	8	
+Air Omasae	Jl Windu, Blurukidul, Sidoarjo	-7.44828	112.73477	8	
+Kedai BrenG	BCF, Jl. Sekawan Wangi Ⅱ No.B/12 A, Sidoarjo	-7.45925	112.72892	8	f
+CV.Gemilang Cahaya Semesta	Perum Heavenland Park , Golden Gate T-22 , Jalan Lingkar Tim, Sidoarjo	-7.45245	112.73791	8	
+Pilar Outdoor Sidoarjo	Jalan Bluru Kidul 88, Sidoarjo	-7.44991	112.73119	8	
+Kopi Racek	jl. Monginsidi kav. DPR Blok A 1/3, Sidoarjo	-7.44859	112.72537	8	c
+Pondok Assalaam	Jalan Sekawan Nyaman 4 35, Sidoarjo	-7.45800	112.73140	8	
+Depo Ikan Sidoarjo	Jl Lingkar Timur, Sidoarjo	-7.45588	112.73739	8	f
+Yakin UD	Jalan Lingkar Timur Gebang, Sidoarjo	-7.45749	112.73661	8	
+UD. Chismi Zumaroh	Jl. Jenggolo III No.55, Sidoarjo	-7.44306	112.72137	8	
+House Of Cireng Ina	Perum Bluru Permai Blok JA-1 No 01, Jl. Bluru Kidul, Sidoarjo	-7.44897	112.72963	8	f
+Toko Pak Ali	Jl. Raya Kemiri No.30, Sidoarjo	-7.44007	112.73177	8	
+Masjid Al-Ikhlas	Perum Bluru Permai No 1, Jl. Masjid, Sidoarjo	-7.45021	112.72985	8	m
+Pg & Tk The Fun Indonesia	Jalan Yos Sudarso 42, Sidoarjo	-7.44672	112.72691	8	
+PT Megacahaya Malindo	Jl. Rangkah Lor No.3, Sidoarjo	-7.45428	112.73578	8	
+Toko Kosmetik Kusuma	Jalan Raden Patah 48-50, Sidoarjo	-7.45709	112.72258	8	
+Kilat AC Toko	Jl. Bluru Kidul No.103, 61251, Sidoarjo	-7.44681	112.72794	8	
+Savana Kopi Pasir Sidoarjo	no 9A, Jl. Monginsidi Perumahan Graha Regency, Sidoarjo	-7.45280	112.72331	8	c
+Kedai 7 Boelan	Jl. Malik Ibrahim No.15, Sidoarjo	-7.45523	112.72155	8	c
+Zhafira tour and travel	Jalan Pesona Permata Gading I 1, Sidoarjo	-7.45355	112.73669	8	
+Lisse de Mande	Jalan Bluru Permai 14, Sidoarjo	-7.44960	112.72868	8	f
+Gazebo jamur	Jalan Perumahan Bluru Permai 10F, Sidoarjo	-7.45095	112.73145	8	c
+SP Digital Printing	Jalan Raya Stadion 21, Sidoarjo	-7.44080	112.73138	8	
+Mega Finance Sidoarjo	Jalan Monginsidi 88, Sidoarjo	-7.44996	112.72337	8	a
+Emmanuel	Jl. Trunojoyo No.22, Sidoarjo	-7.44824	112.72384	8	
+Logistik RajaRatu	Jl Raya Kemiri. 73 Ruko B Kelurahan Kemiri, Sidoarjo	-7.44307	112.73066	8	
+Kantor Badan Pertanahan Nasional	Jalan Jaksa Agung Suprapto 7, Sidoarjo	-7.44834	112.72012	8	
+Galaxy Property	Jl. Monginsidi No.35, Sidoarjo	-7.44988	112.72364	8	
+Mirev’s Cafè	Jl. Untung Surapati No.8 A, Sidoarjo	-7.44751	112.72014	8	f
+Olive Salad	Jl. Mbah Dondong, Sidoarjo	-7.44484	112.72698	8	f
+Mesin batako I mesin cetak batako I percetakan batako	Jalan Lingkar Timur 2, Sidoarjo	-7.44903	112.73747	8	
+SD Negeri Bulu Sidokare	Jalan Panglima Hidayat 6, Sidoarjo	-7.45908	112.72337	8	
+Black Fish Store	Sidomukti I, Sidoarjo	-7.45368	112.72087	8	f
+BMH Sidoarjo	Jl. Lingkar Timur, Sidoarjo	-7.44161	112.73467	8	
+SDK Untung Suropati I	Jalan Monginsidi 31, Sidoarjo	-7.44749	112.72432	8	f
+Konveksi sidoarjo	Jalan Raya Wates 7, Sidoarjo	-7.45365	112.72264	8	
+Mells Shop Indonesia	Jl. Sekawan Nyaman IV No.D7, Sidoarjo	-7.45760	112.73209	8	
+Tivoli Sport Club	Jalan Sekawan Raya 1, Sidoarjo	-7.45815	112.72781	8	
+Kedai Pempek Sriwijaya	Jl. Panglima Hidayat No.39, Sidoarjo	-7.45954	112.72340	8	f
+Akademi Keperawatan Kerta Cendekia Sidoarjo	Jalan Lingkar Timur, Rangkah Kidul, Sidoarjo, East Java Province	-7.45282	112.73821	8	
+English Conversation Class in Sidoarjo	Jalan Trunojoyo 27, Sidoarjo	-7.44802	112.72324	7	
+Zeger Indonesia	Jalan Kemiri Indah 7, Sidoarjo	-7.44237	112.72845	7	c
+Tia's Bakery	Perumahan, Jl. Raya Bumi Citra Fajar Jl. Sekawan Utara Raya , Sidoarjo	-7.45616	112.72861	7	f
+Angkringan Podo Mampir	Jalan Desa Tropodo 7, Sidoarjo	-7.44537	112.72617	7	f
+Sepatu 68	Jl. Raden Patah No.56-58, Sidoarjo	-7.45708	112.72063	7	
+Bromo Ijen Tumpak Sewu Tour	Perumahan Bluru Permai Jl. Ikan Dorang 4 Blk. R14, Sidoarjo	-7.45062	112.73179	7	
+Masjid Nurul Anwar	Bumi Citra Fajar, Sidoarjo	-7.45770	112.73048	7	m
+Central Medical	Jl. Untung Surapati No.35B, Sidoarjo	-7.44764	112.72174	7	h
+SMP Yos Sudarso Sidoarjo	Jl. Monginsidi No.1, RW.Sidoklumpuk, Sidoarjo	-7.44616	112.72501	7	
+STMJ Cowboy	Raya Jl. Bluru Kidul No.47, Sidoarjo	-7.44659	112.72697	7	c
+Geprek Semangat	Jalan Pulo Seloko 60a, Sidoarjo	-7.45713	112.72047	7	f
+Masjid Nurul Ghina	Jl. Samanhudi No.85a, Sidoarjo	-7.45964	112.72311	7	m
+Lazellshop Store	Gg. Jawa, Sidoarjo	-7.45975	112.72385	7	
+Masjid Rodlotul Ikhsan	Sidoarjo	-7.45782	112.72009	7	m
+Sego Rames Darjo	Gg PDAM, Sidoarjo	-7.45824	112.72173	7	f
+Garuda Baja Teknik	Jalan Lingkar Timur KM 5.5, Sidoarjo	-7.44728	112.73676	7	
+SPBU Pertamina 54.612.36	Jl. Jenggolo No.58 A, Sidoarjo	-7.44125	112.72019	7	g
+Ruang VIP Meeting Room Maju Mapan Murah hanya 250 ribu	Jalan Sidoarjo 5	-7.44529	112.72604	7	f
+Perumahan belvara	jl lingkar timur, bluru, sidoarjo	-7.44726	112.73675	7	
+Pesona Permata Gading 1	pesona permata gading F, Sidoarjo	-7.45285	112.73675	7	m
+Pasar Lelang Bandeng Lingkar Timur Sidoarjo	Jln.Lingkar Timur Rangka Sidoarjo	-7.45644	112.73774	7	
+Cak bakri sablon	ds.wedoroklurak jl.lingkartimur kec.candi sidoarjo	-7.44726	112.73675	7	
+Pijet Tusuk Jari H. Ali Mustofa	Jl. Bluru Kidul No.99, Sidoarjo	-7.45007	112.73581	7	
+Kantor Hukum Anthonius Adhi Soedibyo & Partners	Jalan Sekawan Elok Raya 99, Sidoarjo	-7.45794	112.72902	7	
+Tridharma Basketball Court	Sebelah Klenteng, Sidoarjo	-7.45375	112.72043	7	
+Toyota Asri Motor	Jl. Jenggolo No. 52, Sidoarjo	-7.44078	112.72002	7	
+Chery Car's Consultant	Jalan Jenggolo 7, Sidoarjo	-7.44057	112.72028	7	
+SMART Auto Care "Car Wash"	Jln. Jenggolo 33, Sidoarjo	-7.44106	112.72021	7	
+Agung Jaya Agen Brilink	Jenggolo 2 no 31 RT05 RW02, Kecamatan Sidoarjo	-7.44034	112.72227	7	f
+RA al Ahmad	Jalan Yos Sudarso, Sidoarjo	-7.44558	112.72469	7	
+Apotek Morinda	Jln. Yos Sudarso No 73A, Sidoarjo	-7.44559	112.72394	7	
+Toko Kirana Sari	Jalan Bukit Kismadani selatan no 71 Bluru Kidul, Kecamatan Sidoarjo	-7.44355	112.72343	7	s
+Delta Sari Agung	Jl. A. Yani No.5 Sidoarjo	-7.44221	112.72421	7	
+Bakso Urat Cak Kan	Jl. Kartini, Kecamatan Sidoarjo	-7.44553	112.72244	7	f
+Osis Spenmada	Jalan Untung Suropati 24, Sidoarjo	-7.44778	112.72260	7	
+English Academy Sidoarjo	Jalan Trunojoyo 27, Sidoarjo	-7.44768	112.72250	7	
+Frittella House of Pancake	Jl. Kartini No. 35, Sidoarjo	-7.44725	112.72234	7	c
+Koat Coffee	Jl. Kartini, Kecamatan Sidoarjo	-7.44597	112.72218	7	c
+Cukur Mbois Babershop	Jl. Kartini 38-D (Alanostra Coffee), Kecamatan Sidoarjo	-7.44680	112.72206	7	
+SMAK Untung Suropati	Jl. Untung Suropati No. 33, Sidoarjo	-7.44702	112.72150	7	
+Kedai Sedjiwa	32 Jalan RA. Kartini, Sidoarjo	-7.44727	112.72204	7	f
+Bu Farida WARUNGKU	Jalan Kartini 37, Sidoarjo	-7.44765	112.72198	7	f
+"Kartini Jaya" Cuci Motor & Ganti Oli	Jalan Raya Kartini, Sidoarjo	-7.44868	112.72211	7	
+Gulo Jowo Cafe & Lounge	Jalan RA. Kartini No. 63, Sidoarjo	-7.44924	112.72190	7	f
+Sego Bebek Abiboor	Jalan trunojoyo no.10c, Kecamatan Sidoarjo	-7.44817	112.72311	7	f
+Badut dan dekorasi Sidoarjo	Jalan Truno Joyo 2 3, Sidoarjo	-7.44885	112.72308	7	
+PT. Radana Finance	Jln. Monginsidi No 82, Sidoarjo	-7.44956	112.72353	7	
+Kantor Notaris/PPAT Saiful Munir, SH	Jl. Monginsidi 36, Sidoarjo Sub-Distrcit	-7.44652	112.72446	7	
+Warung Bebek Pak Montok	Jalan Monginsidi 3, Sidoarjo	-7.44849	112.72520	7	f
+Roleplay Games	Jamboan Indah RT 14/03 Pucang Anom Sidoarjo, Kecamatan Sidoarjo	-7.45389	112.72462	7	c
+Bakso	Jalan Raden Patah 48, Pucanganom, Sidoarjo, Sidoarjo Regency	-7.45451	112.72498	7	f
+Ahass Satrya Delta Perkasa (05655)	Jl. Gajah Mada no. 68, Sidoarjo	-7.45749	112.72456	7	
+Citra Prima Rasa	Jl. Raden Patah 35, Sidoarjo	-7.45783	112.72118	7	f
+Rumah Budaya Sidoarjo	Jl. Malik Ibrahim No.39, Pucanganom, Kec. Sidoarjo, Kabupate, Kecamatan Sidoarjo	-7.45633	112.72125	7	
+Sop Janda Suroboyo Kartini Sidorjo	Jl Kartini Ruko No 70B Sidoarjo	-7.45090	112.72100	7	f
+Foto Primamax	Depot 52, Jl. Kartini No.70e, Sidoklumpuk, Sidokumpul, Kec. , Kecamatan Sidoarjo	-7.45107	112.72104	7	
+Laoban Kopitiam Sidoarjo	Jl. Kartini 70 G-H, Kecamatan Sidoarjo	-7.45118	112.72109	7	f
+Rama motor	Jl. Thamrin 21-27, Sidoarjo	-7.45240	112.72052	7	
+Kue Lumpur Muda-Mudi	Jl. Hang Tuah No. 45, Sidoarjo	-7.45341	112.72020	7	f
+Harum Cafe	Jl. Raden Patah No. 60, Sidoarjo	-7.45719	112.72079	7	c
+Supplier Lapangan Padel	Ruko Pasar Wisata No.15 Blok C, Tanggulangin, Kedensari, Sid	-7.44659	112.72027	7	
+Mie Pajeng	Jalan Jenggolo 2, Sidoarjo	-7.44377	112.72034	7	f
+Soto Ayam Lamongan Abah Miskun 02	Jl. Jenggolo 3 Pucang, Kecamatan Sidoarjo	-7.44182	112.72012	7	f
+SMP Muhammadiyah 1 Sidoarjo	Jl. Kyai Haji Samanhudi 81, Sidoarjo	-7.45949	112.72142	7	
+Warung Omahan Bu Hanny	Bluru Kidul, Kecamatan Sidoarjo	-7.44965	112.73483	7	f
+Lion Parcel - Lingkar Timur	Jl. Bluru Kidul No 96,Kabupaten, Sidoarjo	-7.45007	112.73521	7	
+Garasi Sinar Surya Trans	sidoarjo, Kecamatan Sidoarjo	-7.45726	112.73694	7	
+Kantor Kementrian Agama Kab. Sidoarjo	Jl. Monginsidi No. 3, Surabaya	-7.45309	112.73152	7	
+Indomaret	Bumi Citra Fajar, Sidoarjo	-7.45808	112.72859	7	s
+Daihatsu Karunia Motor	Jl. Sulawesi 47, Surabaya	-7.45347	112.72844	7	
+Cak Gendut Arek Malang	Blurukidul, Kecamatan Sidoarjo	-7.44675	112.72730	7	f
+Bluru Permai JE-14	Bluru Permai JE-14, Kecamatan Sidoarjo	-7.44983	112.72884	7	
+Homecat Petshop Dan Dokter Hewan	Bluru Permai Blok L27 Sidoarjo, Kabupaten Sidoarjo	-7.45020	112.73132	7	
+Sepatu sandal FENCLIV	Jalan Raya Blurukidul 31, Sidoarjo	-7.44840	112.73189	7	
+Pentol kabul dan lingling thai tea	Jalan Yos Sudarso 42, Bluru Kidul, Kec. Sidoarjo, Kabupaten 	-7.44841	112.73158	7	f
+Teras Sendja Plant	Jl. Bluru Kidul No. 118 RT.01 / RW.04, Kecamatan Sidoarjo	-7.44701	112.73029	7	
+Muramen Sidoarjo	Jalan Bluru Kidul 8, Kec. Sidoarjo, Kabupaten Sidoarjo	-7.44779	112.73034	7	f
+Sego Babat "Mbak Ris"	Bluru Kidul, Kecamatan Sidoarjo	-7.44782	112.73038	7	f
+Alfamidi	Jl. Raya Bluru Kidul, Sidoarjo	-7.44781	112.72998	7	s
+Planet Ban Jalan Bluru Kidul	Jl. Bluru Kidul 14 Rt 01 Rw 07,Kel Bluru Kidul, Kabupaten Sidoarjo	-7.44507	112.73114	7	
+Pondok Pesantren Seni As-Salim	Jl Raya Kemiri RT.02 RW.01, Sidoarjo Sub-Distrcit	-7.44321	112.73055	7	
+Panti Asuhan Al Kahfi Kemiri Sidoarjo	Jalan Raya Kemiri 110, Sidoarjo	-7.44175	112.73096	7	
+Perumahan Kemiri Indah - Sidoarjo	Perumahan Kemiri Indah - Surabaya, Sidoarjo	-7.44411	112.72765	7	
+Warung Nasi Bu Uji	Jalan Raya, Sidoarjo	-7.44069	112.73199	7	f
+Bebek Goreng Cab Purnama	Jl. Raya Kemiri No.63, Kemiri, Kec. Sidoarjo, Kabupaten Sido, Kecamatan Sidoarjo	-7.44068	112.73183	7	f
+Depot Oen	Jl. Kartini No.34, Sidoarjo	-7.44734	112.72209	7	f
+PT Mitra Sinergi Sukses Jenggolo Sidoarjo	Jalan Jenggolo 3, Sidoarjo	-7.44037	112.72022	7	
+Dolomiti Ice Cream and Resto	Jl. Monginsidi No.21, Sidoarjo	-7.44808	112.72431	7	c
+Harum Catering	Jl. Raden Patah No.6061213, Sidoarjo	-7.45713	112.72097	7	
+karang.ayam sidoarjo	Jalan Bluru Permai 13, Sidoarjo	-7.45352	112.73367	7	f
+Rumah Sakit Umum Jasem	Jalan KH Samanhudi 81, Sidoarjo	-7.45917	112.72186	7	h
+Bebek Ndower Bu Ely	bluru kidul sebelum jembatan, Sidoarjo	-7.44677	112.73043	7	f
+Perum Griya Jenggolo	Perum Griya Jenggolo, Sidoarjo	-7.44127	112.72574	7	
+Kopontren Sabilur Rosyad Sidoarjo	Sidoarjo	-7.45356	112.72018	7	
+Emmh Snack	Jalan Sekawan Nyaman 4 29, Sidoarjo	-7.45853	112.73104	7	f
+Karanggayam Pelabuhan	Sidoarjo	-7.45370	112.72220	7	
+Aa' Raffi Fried Chicken	Jl. Sekardangan Indah No.52 Blok A, RT.019/RW.006, Sidoarjo	-7.45981	112.72243	7	f
+Barokah 2 Print	Jalan Rangkah Lor 6, Sidoarjo	-7.45069	112.73695	7	
+Sidoarjo kotaku	Sidoarjo	-7.45936	112.72375	7	
+Lamur Isuk	Jl. Stadion No.49, RT.4/RW.2, Sidoarjo	-7.44072	112.73126	7	f
+Indomaret	Jalan Lingkar Timur, Sidoarjo	-7.45095	112.73862	7	s
+Conato Cafe	Suncity Plaza, Jalan Pahlawan 51, Sidoarjo	-7.45490	112.72559	7	c
+Sanjaya Putra	jln.lingkar timur pergudangan safe and lock, Sidoarjo	-7.44787	112.73903	7	
+Shop and Drive	Jalan Jenggolo 10, Sidoarjo	-7.44266	112.72015	7	
+Cv. Aneka Usaha	Pesona Permata Gading II 21, Sidoarjo	-7.44759	112.73836	7	a
+Aa Raffi Samanhudi	Jalan Samanhudi 90, Sidoarjo	-7.45981	112.72243	7	f
+Kepiting Geol	Perum Blukit Residence 2, Sidoarjo	-7.45104	112.72807	7	f
+PT NAI Marketing	Sidoarjo	-7.44529	112.72604	7	
+Vaela Club	Ruko, Jl. Trust Residence No.12, Bluru Kidul, Sidoarjo	-7.45261	112.73618	7	
+SMPN 3 Sidoarjo	Jl. Raden Patah No.95, Sidoarjo	-7.45714	112.72309	7	
+Perum Bumi Citra Fajar Sidoarjo	Sidoarjo	-7.45356	112.72906	7	
+M2 alumunium	Jalan Raya Kletek 172, Sidoarjo	-7.44746	112.72234	7	
+Kangen Water Eco Sidoarjo Kota	Kemiri Indah No.16 blok C11, Sidoarjo	-7.44347	112.72891	7	
+Pilar Soccer Academy Sidoarjo	Jl.Jawa no 1 Rangkah Kidul Sidoarjo	-7.45954	112.73399	7	
+Laboratorium Klinik Utama Jenggolo	Jalan Yos Sudarso 9, Sidoarjo	-7.44436	112.72053	7	
+Perumahan Pesona Permata Gading 2	Jalan Lingkar Timur, Sidoarjo	-7.44897	112.73881	7	
+Sanjaya Putra	jln.lingkar timur pergudangan safe and lock, Sidoarjo	-7.44563	112.73586	7	
+Umroh Barokah MTZ	Ponpes Nurul Huda Al Manshurin Lingkungan Kresek RT 002 RW 0, Kediri Kota	-7.44060	112.73199	7	
+Delta Balsa	Serujo Gg. Gajah No.3, RT.8/RW.2, Sidoarjo	-7.45685	112.72385	7	
+Departemen Agama, Sidoarjo	Sidoarjo	-7.44631	112.72495	7	
+Om Pongki Badut	Jalan Truno Joyo 2 3, Sidoarjo	-7.44877	112.72050	7	
+Rangkah Bluru Kidul Sidoarjo	Sidoarjo	-7.45341	112.73690	7	
+SDN Kemiri	Jalan Raya Stadion 21, Sidoarjo	-7.44000	112.73019	7	
+Bumi Citra Fajar	Jl. Bumi Citra Fajar, Sidoarjo	-7.45796	112.72944	7	
+SDN Pucang 5	Jl. Jenggolo III No.65, Sidoarjo	-7.44271	112.72164	7	
+Multibeauty Sidoarjo	Perum Bluru Permai 16, Sidoarjo	-7.45031	112.73151	7	
+Str Trans - Sarika Tour & Rent Transportation	Ruko Pesona Permata Gading, Blk. D No.21, Sidoarjo	-7.45183	112.73808	7	
+pt.ssi sidoarjo	jl. lingkar timur banjarsari, Sidoarjo	-7.44726	112.73675	7	
+Madjid Al Kautsar	Jln Yos Sudarso GG04, RT.01 RW01/RW.NO 61, Sidoarjo	-7.44480	112.72215	7	m
+SMKN 1 Sidoarjo	Jl. Monginsidi, Sidoarjo	-7.45211	112.72349	7	
+Surya Akupunktur dan Laserpunktur	Perumahan Bluru Permai Blok JE No.2, Sidoarjo	-7.44966	112.72878	7	
+Lion Superindo Sidoarjp	Sidoarjo	-7.44067	112.72031	7	
+Stokis MCI Dina R Sidoarjo	Jl. Bluru Kidul No.7, Sidoarjo	-7.44597	112.72533	7	
+Mie PAJENG Cak No	Open Lapak Jl. Jenggolo II (Depan kantor Kantor, Sidoarjo	-7.44045	112.72174	7	f
+Rumah Bidan Lakhmy	Jalan Monginsidi 3, Sidoarjo	-7.44985	112.72229	7	
+Kantor Pertanahan Kab. Sidoarjo	Jalan Monginsidi 106, Sidoarjo	-7.44662	112.72511	7	
+Bluru Permai BE-7	No.8 Blok BE, Jl. Masjid Perumahan Bluru Permai, Sidoarjo	-7.45237	112.73189	7	
+Kodim Sidoarjo	Jalan Lingkar Timur No.3, Sidoarjo	-7.44146	112.73560	7	
+Dinas Perindustrian dan Perdagangan	Jl. Jaksa Agung Suprapto No.9, Sidoarjo	-7.44847	112.72059	7	
+Masjid Al-Ikhlas	Jl. Pd. Buana Blk. C No.3, Sidoarjo	-7.44626	112.73553	7	m
+Sidoarjo , Bulu Sidokare	Sidoarjo	-7.45927	112.72343	7	
+CK Bandana	KOSONG TIGA SATU ADVENTURE STORE, Jl RA Kartini No 1 A Sidok, Sidoarjo	-7.44536	112.72265	7	
+Sirie Sidoarjo Rangkah Industrial Estate	Rangkah Kidul, Sidoarjo	-7.45733	112.73921	7	
+KPPN Sidoarjo	Jalan Monginsidi, Sidoarjo	-7.45356	112.72221	7	
+Perpustakaan Cerdas Desa Bluru Kidul, Sidoarjo	Jalan Balai Desa 1, Sidoarjo	-7.45100	112.73752	7	
+Dungpeluk.tambak Tujuh	Sidoarjo	-7.45047	112.73965	7	
+Jamboan City	Sidoarjo	-7.45437	112.72502	7	
+Jl Bukit Kismadani VIII	Jl. Bukit Kismadani VIII No.212C, Sidoarjo	-7.44252	112.72507	7	
+Gedung SCC Pelayanan Publik Sidoarjo	Lingkar Timur Buduran, Sidoarjo	-7.45351	112.73877	7	
+Estrella Indonesia Taekwondo Club	Jalan Kemiri Indah Barat 1 3, Sidoarjo	-7.44409	112.72729	7	
+Warkop E	Jl. Monginsidi No.49A, Sidoarjo	-7.44848	112.72530	7	c
+Kemiri Indah	Jalan Raya Kemiri, Sidoarjo	-7.44421	112.72939	7	
+Dr. Sunaryadi Setiawan	Jalan monginsidi, Sidoarjo	-7.44728	112.72462	7	h
+Soto Ayam Pak Dul Pendowo	Jl. Raya Kemiri No.47, Sidoarjo	-7.44046	112.73196	7	f
+Jenggolo Diagnostic Centre	Jalan Yos Sudarso, Sidoarjo	-7.44432	112.72055	7	
+Gedung Serbaguna Rohmatul Ummah	Perumahan Bluru Permai, Jl. Monginsidi No.DPR, Sidoarjo	-7.44914	112.72623	7	
+Aqsho Indonesia	Jalan Sekawan Sejuk Raya 15, Sidoarjo	-7.45783	112.73067	7	
+Tas Hewan Karmiati	Jalan Perum Mutiara Citra Graha 30, Sidoarjo	-7.44583	112.73089	6	
+Pasar ikan hias sidoarjo	Jalan Pasar Ikan 3, Sidoarjo	-7.45282	112.72140	6	
+KPPN Sidoarjo	Sidoarjo	-7.45026	112.72327	6	
+JB Institute	Pondok Jati 15, Sidoarjo	-7.45101	112.73753	6	
+Depot Delta Rasa	Jalan Perum Bluru Permai 12, Sidoarjo	-7.45068	112.73246	6	f
+Lingkar Timur Electric	Jalan Sidoarjo	-7.44537	112.72630	6	f
+REMAS Al-Ikhlas	Masjid Al-Ikhlas Perumahan Bluru Permai, Sidoarjo	-7.44601	112.73080	6	m
+Bubur Ayam Bang Uded	Jl. Kartini, Sidoarjo	-7.44745	112.72217	6	f
+Showroom Nizam Motor	Jalan Sekawan Molek 1 2, Sidoarjo	-7.45510	112.72887	6	
+SMP Kristen Petra 4	Jalan Monginsidi 100, Sidoarjo	-7.44687	112.72041	6	
+G'reja Kristen Jawi Wetan (GKJW) Jemaat Sidoarjo	Jl. Kombes Pol. Moh. Duryat No.66, Sidoarjo	-7.45227	112.72206	6	m
+Warung Lesehan Ikan Bakar Pendowo	Jl. Raya Kemiri 6/2 No.58, Sidoarjo	-7.44032	112.73198	6	f
+Dr. Rudy Wartono sp.kk	Jl. Yos Sudarso No.82, Sidoarjo	-7.44552	112.72368	6	h
+Kedai Ampel Arabian Taste	Jalan Raden Patah 36, Sidoarjo	-7.44740	112.72187	6	c
+TK Aisyiyah Bustanul Athfal 3	Jl. Kelurahan, Sidoarjo	-7.45992	112.72446	6	
+Butik Faradisa	Jl. Bluru Kidul No.71, RT.2/RW.2, Sidoarjo	-7.44683	112.72810	6	
+Sky Mortar	Pergudangan Central Industrial Park, Waringin Jalan Lingkar , Sidoarjo	-7.44563	112.73586	6	
+Sky Mortar	Pergudangan Central Industrial Park, Waringin Jalan Lingkar , Sidoarjo	-7.44320	112.73582	6	
+SMK Diponegoro Sidoarjo	Jalan Raden Patah No.78, Bulusidokare, Sidoarjo	-7.45766	112.72351	6	
+Klenteng Tjong Hok Kiong	Jl. Hang Tuah No.32, Sidoarjo	-7.45362	112.72025	6	m
+Kedai Bangga Sidoarjo	Jalan Monginsidi 142, Sidoarjo	-7.45305	112.72209	6	c
+Universal Hospitality Training Center	Jl. Jenggolo No.27, Sidoarjo	-7.44041	112.72025	6	
+After Limit	Jalan Untung Suropati 6d, Sidoarjo	-7.44720	112.72012	6	
+BeNgkel Candi Anugrah	Jalan Sekawan Utara Raya 3a, Sidoarjo	-7.45740	112.72778	6	
+Onde-onde Pisang Goreng Mbak Bawon	Jalan Bluru Permai 1, Sidoarjo	-7.44677	112.72691	6	
+Hartono Motor	Jalan Samanhudi 2, Sidoarjo	-7.45982	112.72072	6	
+Cendekia Senior High School	Sidoarjo	-7.44726	112.73675	6	
+DPC PPP Kab. Sidoarjo	Jalan Lingkar Timur 1, Sidoarjo	-7.45372	112.73866	6	
+Masjid Al Huda	Jl. Jenggolo, Sidoarjo	-7.44171	112.72124	6	m
+Perpustakaan Kartini	Jl. Kartini No.73, Sidoarjo	-7.44965	112.72166	6	
+Gerobak Angkringan di Sidoarjo Wa 0856 0197 6497	Jl. Rangkah Lor No.01, Dusun Rangkah Lor, Bluru Kidul, Kec. 	-7.45507	112.72111	6	
+Nurul Huda Great Mosque	Jl. Raya Kemiri No.80, Sidoarjo	-7.44081	112.73170	6	m
+PT. Sumber Jaya Jishiduo	Jalan Rangkah Lor 1, Sidoarjo	-7.45195	112.73643	6	
+Dr. H. Dian Samudra	Jl. Jaksa Agung Suprapto No.32, Sidoarjo	-7.44892	112.72137	6	h
+ESL Express Sidoarjo- Jl. Samanhudi 77	Jalan Samanhudi 77, Sidoarjo	-7.45954	112.72036	6	
+Konveksi Grosir Seragam PDH Pria Wanita	Jalan Jenggolo 2, Sidoarjo	-7.44077	112.72015	6	
+Mainrope Indonesia	banjarmukti residence i nomor 27 pandean banjarkemantren bud	-7.44846	112.72464	6	
+A&W city of tomorrow	Jalan A. Yani, Sidoarjo	-7.45380	112.73039	6	f
+Kursus Mengemudi Trisno	Jl. Untung Surapati No.8A, Sidoarjo	-7.44736	112.72001	6	
+petshopsidoarjo	Jalan Bluru Permai 5, Sidoarjo	-7.44949	112.72910	6	
+Sport Center Muhida	Sidoarjo	-7.45582	112.72251	6	
+After Limit Beauty	Jl. Trunojoyo No.27, Sidoarjo	-7.44802	112.72327	6	
+Kursus Mengemudi Mahir	Perumahan Bluru Permai Blk. K - L No.26, Sidoarjo	-7.45024	112.73143	6	
+Warkop Pojok	Jl. Trunojoyo No.25, Sidoarjo	-7.44832	112.72408	6	c
+Perpustakaan SMP Musasi	Jl. Samanhudi, Sidoarjo	-7.45960	112.72092	6	
+Billagio Skin Center	Jalan Wolter Monginsidi, Sidoarjo	-7.44881	112.73076	6	
+Titas Comp	Jalan Panglima Hidayat 49, Sidoarjo	-7.45755	112.72385	6	
+Juragan Sembako	JL.Malik Ibrahim Karanggayam Pelabuhan - Pucanganom, Sidoarjo	-7.45455	112.72148	6	
+Jual Rak Minimarket	Pergudangan Safe n Lock Blok V-1 No.3257-3258, Sidoarjo	-7.44041	112.73517	6	
+De jong kafe	Jl. Jaksa Agung Suprapto No.20, Sidoarjo	-7.44862	112.72033	6	c
+SMP Negeri 6 Sidoarjo	Jl. Rangkah Lor No.01, Sidoarjo	-7.45163	112.73655	6	
+Gepekris Sidoarjo	Jl. Jenggolo III No.133, Sidoarjo	-7.44139	112.72064	6	m
+Warkop Ben Padang	Ben padang perum palazzo park rangkah kidul sidoarjo	-7.45556	112.73277	6	f
+Apotek Hardian Pharma	Jalan Pondok 10/1, Sidoarjo	-7.44471	112.72903	6	h
+Primagama BCF	Jalan Sekawan Nyaman 4 26, Sidoarjo	-7.45899	112.73085	6	
+Cetak Gesit	Jl. Monginsidi No.90, Sidoarjo	-7.45012	112.72333	6	
+PG TK TPA Pelangi Nusa	Jl. Trunojoyo No.10, Sidoarjo	-7.44811	112.72306	6	
+Masjid Nurul Anwar | Bumi Citra Fajar Sidoarjo	Jl. Raya Bumi Citra Fajar No.1, Sidoarjo	-7.45733	112.72492	6	m
+Argent Parc S-5	Jl. Monginsidi, Sidoarjo	-7.45009	112.72703	6	
+Cafe Karepmu	Sidoarjo	-7.44782	112.72990	6	c
+KEREN laundry	Jalan Monginsidi 16, Sidoarjo	-7.44837	112.72417	6	
+Lapangan Sepak Bola Kelurahan Pucang	Jl. Jenggolo III No.158, Sidoarjo	-7.44129	112.72163	6	
+AOC Sidoarjo	Jalan Monginsidi 29, Sidoarjo	-7.44994	112.72369	6	
+Inspektorat Kabupaten Sidoarjo	Jl. Untung Surapati No.10, Sidoarjo	-7.44750	112.72033	6	
+Al Multazam Sidoarjo-Mojokerto	Jalan Malik Ibrahim 24c, Sidoarjo	-7.45542	112.72131	6	
+Syiar Suwur Travel Haji dan Umrah	Jl. Simping 46, Blurukidul, Sidoarjo	-7.44895	112.73450	6	
+Bank BRI Syariah	Jalan Jenggolo 84, Sidoarjo	-7.45509	112.72005	6	a
+Harmoni Bumi Frozen Food	Jalan Blok E3 14, Sidoarjo	-7.45503	112.72784	6	f
+Warung Mbak Sih	Jl. Kartini No.74, Sidoarjo	-7.44896	112.72188	6	f
+Sanmariann	Jalan Mongonsidi 14, Sidoarjo	-7.44779	112.72492	6	m
+Perumahan Pesona Permata Gading	No.9 Lutfi Haris, Pesona Permata Gading 2 No.1 blok G, Sidoarjo	-7.45315	112.73724	6	
+SMP Plus Sabilur Rosyad	Jl. Hang Tuah Gg. Pulo, Sidoarjo	-7.45533	112.72052	6	
+Rihlah Fadillah Travelindo	Jalan Malik Ibrahim 24, Sidoarjo	-7.45570	112.72109	6	
+Taman anggun sejahtera 5	Jalan Sidoarjo	-7.44537	112.72630	6	
+Kantor Desa Bluru Kidul	Jl. Balai Desa No.1, Sidoarjo	-7.44892	112.73262	6	
+Food Court Tunjungan Plaza Lt 5	Jalan Basuki Rahmat, Sidoarjo	-7.44790	112.72287	6	
+The Latar Cafe Arena	Jalan Kartini 9, Sidoarjo	-7.44565	112.72139	6	c
+Rj Sosis Bakar	Jl. Ps. Ikan, Sidoarjo	-7.45378	112.72148	6	f
+Pondok Ikan Bakar Sidoarjo	Jalan Pasar Ikan 3, Sidoarjo	-7.45350	112.72105	6	f
+Cetak Label Baju Murah Sidoarjo	0878-3886-5009 (Bu Puji) - Jln. Trunojoyo, Sidoarjo	-7.44822	112.72041	6	
+Perum Dolog Blok G-85	Perum. Dolog, Jl. Jenggolo II Blk. G No.85, Sidoarjo	-7.44213	112.72321	6	
+Polri Daerah Jawa Timur Resort Sidoarjo	Jalan Pahlawan 76, Sidoarjo	-7.45135	112.72160	6	
+Masjid Nurul Ghina	Jalan Panglima Hidayat, Sidoarjo	-7.45815	112.72851	6	m
+Bakpao ChachaPao	Perumahan Kemiri Indah No.5 Blok B10, Sidoarjo	-7.44454	112.72955	6	f
+Arjuna leather gift and souvenir	Jalan Sekawan Elok Raya 55, Sidoarjo	-7.45706	112.72855	6	
+Bhakti Abadi	Jalan Monginsidi 104, Sidoarjo	-7.44636	112.72478	6	a
+Dr. DUCK Bebek Goreng	A2, No. 8, Sidoarjo	-7.44932	112.72742	6	f
+TIF Universitas Nahdlatul Ulama Sidoarjo	Jl. Lingkar Luar, Rangkah Kidul, Kec. Sidoarjo, Kabupaten Si	-7.45556	112.73277	6	
+Kementrian Keuangan	Jalan Wolter Monginsidi 98C, Sidoarjo	-7.44662	112.72505	6	
+ACT Sidoarjo	Jl. Kartini No.70b, Sidoarjo	-7.45084	112.72117	6	
+RINGKERS BLURU (Cuci Sepatu & Reparasi)	Jl. Masjid Perumahan Bluru Permai No.13 Blk JD, Sidoarjo	-7.44958	112.72877	6	
+Seven Up Lounge Rooftop	Sidoarjo	-7.44960	112.72868	6	
+PPG 1 Blok M-2	Jl. Pesona Permata Gading, Sidoarjo	-7.45260	112.73810	6	
+David KanGen Water Bluru Permai Sidoarjo	Jalan Perum Bluru Permai 18, Sidoarjo	-7.45271	112.73347	6	
+Instalasi Basah	Jl. Malik Ibrahim No.36, Sidoarjo	-7.45566	112.72120	6	h
+PGN cabang sidoarjo	No Jl. Jaksa Agung Suprapto No.24, Sidoarjo	-7.44868	112.72107	6	
+Optik pelangi sidoarjo	Jl. Bluru Kidul No.28, Sidoarjo	-7.44659	112.72649	6	
+Inggil Nugroho Wasih	Jl. Monginsidi No.64, Sidoarjo	-7.44891	112.72391	6	
+Bakso Citra OJO LALI Cak Sol	Jl. Jenggolo III No.139, Sidoarjo	-7.44182	112.72004	6	f
+Wisma PKPRI	Wisma PKPRI, Jl. Kombes Pol. Moh. Duryat No.27, Sidoarjo	-7.45119	112.72020	6	
+Sekolah Widya Wiyata	Jl. Sekawan Ayu. 9-17, Perum Jl. Raya Bumi Citra Fajar No.17, Sidoarjo	-7.45932	112.72708	6	
+Seger Waras Aquatic Life	Jl. Pasar Ikan, Gabahan, Sidokumpul, Kec. Sidoarjo	-7.45389	112.72096	6	
+Bubur Ayam Bang Asep	Jl. Kartini No.48A, Sidoarjo	-7.44881	112.72172	6	f
+Karangan bunga sidoarjo queena florist	bluru kidul kec sidoarjo	-7.44577	112.72681	6	
+Warung Mbak Tri	Jl. Trunojoyo, Sidoarjo	-7.44804	112.72271	6	f
+TOKO Elektronik Karunia	PEHKULON-PAPAR-KEDIRI, Sidoarjo	-7.44676	112.72444	6	
+Badan Pertanahan Nasional	Jalan Jaksa Agung Suprapto 7, Sidoarjo	-7.44834	112.72012	6	
+Blukid 2 Residence Bluru Sidoarjo	Bluru Sidoarjo	-7.45316	112.73491	6	
+Mr Montir Watu Tulis Sidoarjo	Jalan Untung Suropati 28, Sidoarjo	-7.44787	112.72259	5	
+Pondok Pesantren Al-Kahfi	PP. Al-Kahfi, Pasar no. sidoarjo, Jl. Melati	-7.44574	112.72536	5	
+Bisnis Ukm Sidoarjo-Surabaya	Jalan Perum Heaven Land Park 16, Sidoarjo	-7.45597	112.72334	5	
+Maklon kosmetik	Jalan Lingkar Timur KM 5.5, Sidoarjo	-7.44726	112.73675	5	
+CORNER Futsal Center	Bluru Kidul, Sidoarjo	-7.44727	112.72866	5	
+Prima Rak Minimarket	Jalan Rangkah Lor 1, Sidoarjo	-7.45184	112.73553	5	
+Merpati Catering	Jl. Sekawan Elok Raya No.52A, Sidoarjo	-7.45593	112.72955	5	
+warung graha penta	perum graha penta Blk. AG No.1, Sidoarjo	-7.44967	112.73460	5	f
+Mayar Coffee Sidoarjo	Jl. Jenggolo ll, No. 1, Dusun Tegal Gn., Bluru Kidul, Kec. S	-7.44915	112.72378	5	c
+averis rentcar sidoarjo	Jalan Sekawan Molek 1 8, Sidoarjo	-7.45456	112.72653	5	
+Griya Leksono Ayu	Jl. Ps. Ikan No.1, Sidoarjo	-7.45335	112.72056	5	
+Ahass Sukma Motor	Jalan Mongonsidi 6, Sidoarjo	-7.45044	112.72340	5	
+Albatroz Cloth	Jalan Bluru Permai 5, Sidoarjo	-7.44949	112.72910	5	
+RAYA Catering Sidoarjo	Bluru Permai - Sidoarjo	-7.44973	112.73064	5	
+Masjid BCF	Sidoarjo	-7.45390	112.73122	5	m
+SDN sidokelumpuk	jl.moginsidi, Sidoarjo	-7.45316	112.73039	5	
+Nasi Pecel Bu Gun	Jalan Perum Bluru Permai 12, Sidoarjo	-7.45165	112.73220	5	f
+Ahass Sukma Motor	Jalan Mongonsidi 6, Sidoarjo	-7.44837	112.72417	5	
+Pasar Bunga Splendid Malang	Jl. Splendid Malang, Sidoarjo	-7.45428	112.72325	5	
+sektor komputer	Sidoarjo	-7.44492	112.72545	5	
+sm_barbershop_sda	Jalan Mongonsidi 14, Sidoarjo	-7.44892	112.72375	5	
+Seven Soy	Jalan Yos Sudarso Gang 5 3a, Sidoarjo	-7.44520	112.72177	5	f
+Mahkota Decor	Jl. Ps. Ikan, Sidoarjo	-7.45332	112.72044	5	
+CK Bandana	PILAR OUTDOOR & SAFETY EQUIPMENT Perumahan Bluru Permai Kavl, Sidoarjo	-7.44884	112.72621	5	
+TPI Sidoarjo	Sidoarjo	-7.45649	112.73772	5	
+Cafe Manise	Perumahan, Jl. Bluru Permai No.7, Sidoarjo	-7.44998	112.72964	5	c
+Mandala Cahaya Sentosa	Pergudangan Safe n Lock Blok i 1596-1598, Sidoarjo	-7.44563	112.73586	5	
+Permata Kwangsan Residence Sedati	Sapphire Residence Sidoarjo	-7.45334	112.73570	5	
+Kurir Sidoarjo	Jl. Simping No.46a, Sidoarjo	-7.44893	112.73448	5	
+YaPisang	Jalan Truno Joyo 2 3, Sidoarjo	-7.44860	112.72317	5	f
+Spesialis Pulsa	Jalan Raya Kemiri 49, Sidoarjo	-7.44072	112.73209	5	
+Blukid Residence 3	sidoarjo	-7.45630	112.73429	5	
+LBB Bes	Jalan Rungkut Lor RL I C/22, Sidoarjo	-7.44417	112.72086	5	
+Label Hijab Sidoarjo	CALL/WA 0858-5009-3543 Jln. Yos Sudarso, Sidoarjo	-7.44475	112.72046	5	
+Pt Sama Rokhma Indonesia	Jl. Panglima Hidayat, Sidoarjo	-7.45823	112.72356	5	
+Makam Islam Desa Bluru Kidul	Sidoarjo	-7.44460	112.72536	5	
+Masjid AL Hijrah	Sidoarjo	-7.45248	112.73208	5	m
+GLOW Salon Sidoarjo	Jalan Kartini 89, Sidoarjo	-7.45195	112.72101	5	
+Persewaan Alat Pesta Tenda Suwur : Wedding Organizer, Dekorasi	Jl. Simping 46, Blurukidul Sidoarjo	-7.44894	112.73453	5	
+Kantor Notaris dan PPAT Sukarini	Jalan Jenggolo 92, Sidoarjo	-7.44022	112.72105	5	
+Agen Sekawan Kosmetik	Jalan Lingkar Timur 183, Sidoarjo	-7.45492	112.73721	5	
+SSC Sidoarjo	Jl. Trunojoyo No.33, Sidoarjo	-7.44809	112.72351	5	
+Brighton Platinum	Jl. Monginsidi No.90, Sidoarjo	-7.45016	112.72333	5	
+Kelurahan Kemiri	JL Kemiri Stadion Jenggolo, Sidoarjo	-7.44117	112.73250	5	
+Mushola al Hidayah	Sidoarjo	-7.44862	112.73425	5	m
+Yayasan Siti Hajar	Jalan Raden Patah 70, Sidoarjo	-7.45738	112.72310	5	
+PP Amanatul Ummah, Pacet	Kembangbelor, Sidoarjo	-7.45985	112.72585	5	
+AnekaVespa	Jalan Sekawan Utara Raya 10, Sidoarjo	-7.45706	112.72807	5	
+New D'shisha Sidoarjo	Jalan Mongonsidi 14, Sidoarjo	-7.44837	112.72417	5	f
+Delta Sari Sidoarjo, Honda Dialer & Service	Sidoarjo	-7.44496	112.72083	5	
+Pujasera Baitur Rahmah Sejahtera	Kavling DPR, Jl. Monginsidi No.16, Sidoarjo	-7.44949	112.72833	5	
+Yayasan Kasih Anugrah Besar	Ruko Blukid Square, Jl. Bluru Kidul No.5-7, Sidoarjo	-7.44755	112.72955	5	
+Laris Manis Motor	Perum Bumi Citra Fajar (BCF) Jl. Sekawan Molek 2J No.9, Sidoarjo	-7.45545	112.73006	5	
+Warung jaya	no. sidoarjo, Jl. Trunojoyo No.33	-7.45406	112.72543	5	f
+Ina Cookies Sidoarjo	Perumahan Bumi Citra Fajar, Jl. Sekawan Molek Raya IV 2f No., Sidoarjo	-7.45515	112.72788	5	f
+Jonathan Modes & Tailor	RT.06 Rw08, Sidoarjo	-7.44504	112.72827	5	
+New Matahari Cafe & Resto	Pesona Permata Gading 2 8, Sidoarjo	-7.45385	112.73764	5	c
+Najwa Fire Wings	Perumahan, Jl. Raya Bumi Citra Fajar Jl. Sekawan Nyaman V No, Sidoarjo	-7.45959	112.73152	5	f
+KA Komuter Sby Kota-Sidoarjo	Sidoarjo	-7.44097	112.72803	5	
+Tk Al Ikhlas	Jl. Bluru Permai, Sidoarjo	-7.45216	112.72995	5	
+Mie Ayam & Es Kacang Hijau Jasem	Sidoarjo	-7.45965	112.72292	5	f
+Wisma Noegroho	Jalan Jenggolo II 41, Sidoarjo	-7.44042	112.72404	5	
+Wedang HIK	Jl. Bluru Kidul No.30, Sidoarjo	-7.44661	112.72672	5	c
+Dina bakul mci	Jalan Raya Sukodono 16, Sidoarjo	-7.44829	112.73154	5	
+Baksone Kung	Perum, Jl. Bluru Permai Blk. HO No.08, RT.011/RW.011, Sidoarjo	-7.45425	112.73385	5	c
+Wisma Kartini	Jalan R. A. Kartini 68, Sidoarjo, Kabupaten Sidoarjo	-7.44898	112.72163	5	
+Indomaret Raden Patah	Jl. Raden Patah No.79, Sidoarjo	-7.45692	112.72060	5	s
+Perum Trust Residence	Sidoarjo	-7.45200	112.73531	5	
+Bengkel AutoBase	Jalan Raya Sidoklumpuk, Sidoarjo	-7.45262	112.72736	5	
+Kedaicoffeecups	Jalan Kartini 78, Sidoarjo	-7.44842	112.72186	5	c
+Toko Ikan Hias Dan Perlengkapan Aquarium Irish Aquarium	Perum Bluru Permai 16, Sidoarjo	-7.44973	112.73064	5	
+Kretek Sidoarjo	Pondok Mutiara BK No.19, Banjarbendo, Kec. Sidoarjo, Kabupat	-7.44730	112.72052	5	
+kecamatan_gedangan_sidoarjo	Sidoarjo	-7.45385	112.73869	5	
+kargo_luarnegeri	Bluru Kidul Sidoarjo, Jawa Timur	-7.45101	112.73753	5	
+Havenland park official	Jalan Lingkar Timur, Sidoarjo	-7.44041	112.73517	5	
+Es Batu Cristal + Beras Kencur Sinom	Jalan Jenggolo II 37, Sidoarjo	-7.44077	112.72015	5	
+Masjid Al Ikhlas	Jl. Sekawan Sejuk Raya No.14, Sidoarjo	-7.45651	112.73106	5	m
+Raudhatul Athfal, Play Group, Taman Pengasuhan Anak Dakwatul Hasanah	Jalan Perum Bluru Permai 20, Sidoarjo	-7.45175	112.73304	5	
+Inara Jaya Auto	Jalan Lingkar Timur, Sidoarjo	-7.44728	112.73676	5	
+Smart Kids English Course	Perum. Sidokare Indah, Sidoarjo	-7.45998	112.72413	5	
+YADI JAYA Gorden	Sidoarjo	-7.45034	112.72326	5	
+Atik Sanggar Senam	Jalan Panglima Hidayat 25, Sidoarjo	-7.45909	112.72353	5	h
+Green World	Jalan Bluru Permai N4 M/15, Sidoarjo	-7.45025	112.73154	5	
+GP Mobil	Jl. Malik Ibrahim No.2, Sidoarjo	-7.45393	112.72169	5	
+TK Aisyiyah Bustanul Athfal	Jl. Bukit Kismadani XIII, Sidoarjo	-7.44229	112.72697	5	
+031 Coffee Basecamp	Jalan Kartini 1A, Sidoarjo	-7.44842	112.72186	5	c
+Yadi Jaya Gorden dan Achiken Chrispy	Jl.monginsidi GG. 2 no.15 RT 09 RW 03 sidoklumpuk 61218 Sido	-7.44928	112.72318	5	
+Sekawan_Nyaman_C/8	Jl. Sekawan Nyaman IV No.c8, Sidoarjo	-7.45961	112.73115	5	
+Dwi Ayu Apotik	Jalan Bluru Kidul 7, Sidoarjo	-7.44726	112.72890	5	h
+Dr. Duck	Perumahan Permai, Jl. Bluru Permai No.01 Blok X, Sidoarjo	-7.45065	112.73247	5	f
+Studio Yoga Hamil Sidoarjo	jln. monginsidi gang 3 no. 24, Sidoarjo	-7.44846	112.72464	5	
+SDN sidokelumpuk	jl.moginsidi, Sidoarjo	-7.44889	112.72586	5	
+Pasar Kuliner Sidoarjo	Sidoarjo	-7.45885	112.72364	5	f
+Pregnant Mom Yoga Studio	Jl. Monginsidi Gg. III No.24, Sidoarjo	-7.44987	112.72226	5	
+Dharma Wanita Persatuan Kantor Kementrian Agama	Jalan Monginsidi 3, Sidoarjo	-7.44890	112.72374	5	
+Kedai BaMbu 45	Jalan Kartini 101, Sidoarjo	-7.45042	112.72139	5	c
+pmb_unusida	Jalan Raya Lingkar Timur 1, Sidoarjo	-7.45724	112.73695	5	
+Sdn.Sidoklumpuk.Sda	JLN.MONGINSIDI, Sidoarjo	-7.44636	112.72478	5	
+Warung Barongan ( Pojokan Ngisor Pring )	Jl. Raya Bluru Tembus Perum Bluru, Sidoarjo	-7.45331	112.73093	5	c
+BCF	Sidoarjo	-7.45758	112.72404	5	
+NOTARIS SITI MUNDIROH, S.H., MHum, MKn	Perumahan Bluru Permai, Jl. Monginsidi Blok KAV.DPR, Sidoarjo	-7.44925	112.72726	5	
+Laurent Indonesia	Jalan Lingkar Timur 183, Sidoarjo	-7.45492	112.73721	5	
+Talenta Music Course	Jalan Kartini 4, Sidoarjo	-7.44540	112.72252	5	
+Binamuda Kwarcab Sidoarjo	Sidoarjo, Jawa Timur, Indonesia	-7.44425	112.72227	5	
+Soto Betawi Bang Ilham	Jl. Kombes Pol. Moh. Duryat No.39, Sidoarjo	-7.45150	112.72060	5	f
+Ikan $ Ayam Bakar "Bu Gatot"	Kafe Teras 818 depan Blukid Residence Bluru Kidul, Sidoarjo	-7.44915	112.72378	5	f
+SD Negeri Sidoklumpuk	Jalan Monginsidi 23, Sidoarjo	-7.44871	112.72363	5	
+Nasi Arab Sidoarjo	Sidoarjo	-7.44259	112.72867	5	f
+Lembaga Aswaja NU Center Sidoarjo	Jalan Mongonsidi 6, Sidoarjo	-7.44917	112.72630	5	
+FASmart Official Store	Jl. Malik Ibrahim Pucang Anom III No.02, Sidoarjo	-7.45573	112.72164	5	
+Ben Sehat Sejahtera	Sidoarjo	-7.45125	112.72996	5	h
+Qopi Indonesia	Sidoarjo	-7.44371	112.72865	5	c
+PT. South East	Central Industrial Park (CIP) Blok Sigma 8 Jalan Lingkar Tim	-7.44563	112.73586	5	
+D Arsitek	Kemiri Indah C6/1, Sidoarjo	-7.44359	112.72878	5	
+D Arsitek	Kemiri Indah C6/1, Sidoarjo	-7.44073	112.73206	5	
+Jasa Renovasi Amanah Sidoarjo by dj3.kontraktor	Jalan Siwalapanji 1, Sidoarjo	-7.44269	112.72848	5	
+Ganesha Operation Jasem	Jalan Samanhudi 56, Sidoarjo	-7.45958	112.72012	5	
+Smk PGRI 2 Sidoarjo	Jalan Jenggolo 56, Sidoarjo	-7.44077	112.72015	5	
+Bidan Hj Tinik Susilowati	RT.2/RW.3, Sidoarjo	-7.44732	112.73000	5	h
+Rumah Jahit Evi	Jl. Kidul Kali No.22, RT.01/RW.03, Sidoarjo	-7.44631	112.72918	5	
+Graha Regency	Jl. Monginsidi No.69, Sidoarjo	-7.45258	112.72284	5	
+Pondok Nirwana Guest House	Jl. Yos Sudarso No.28, Sidoarjo	-7.44483	112.72129	5	
+Arkana	Jalan Monginsidi 45, Sidoarjo	-7.45044	112.72343	5	c
+Dr. Ni Nyoman Karmawati	Jl. Kartini No.95, Sidoarjo	-7.45237	112.72091	5	h
+Warkop AGC 92	Jl. Sekawan Elok Raya Jl. Raya Bumi Citra Fajar No.32 B5, Sidoarjo	-7.45673	112.72905	5	c
+Depot King Jaya	Jl. Yos Sudarso No.44, Sidoarjo	-7.44869	112.73222	5	f
+Ikan Bakar Kartini	Jl. Yos Sudarso No.60, Sidoarjo	-7.44511	112.72256	5	f
+Rudi Borg 7	Sidoarjo	-7.45626	112.73779	5	f
+Madina Build	Jl. Telaga, Kemiri, Kec. Sidoarjo	-7.45660	112.73061	5	
+Pasar Rijal Makmur	Jalan, Sidoarjo	-7.44537	112.73130	5	
+Lisa salon beauty spa	Jalan Raden Patah 48, Sidoarjo	-7.45713	112.72047	4	
+Bakso Jawa	Perumahan Bluru Permai Blok AE No 08 Jalan Ikan Hias 2, Sidoarjo	-7.45169	112.73000	4	f
+SDN Bluru Kidul 1	Jl. Yos Sudarso No.11, Sidoarjo	-7.44773	112.73051	4	
+C4	Jalan Monginsidi 1, Sidoarjo	-7.44849	112.72504	4	c
+Jasa Paten Merek	Pergudangan Central Industrial Park, Blok Alpha no. 31, Sido	-7.44320	112.73582	4	
+Pecel Gudeg “NGUDI ROSO”	Perumahan Bluru Permai, Jalan Monginsidi Kav. DPR No. 7, Sidoarjo	-7.44873	112.72603	4	f
+Musholla Darul Iman	Perumahan Bluru Permai Block BN No. 1, Sidoarjo	-7.45297	112.73315	4	m
+Cukur Mbois Babershop	Jalan Kartini 38, Sidoarjo	-7.44842	112.72186	4	
+Sanggar Senam MD Laksmi Dance	Perumahan bluru permai Jl. Cakalang II blok FB 18, Sidoarjo	-7.45200	112.73081	4	
+Masjid As Sa'adah Bluru Kidul	Jl. Bluru Kidul, Sidoarjo	-7.44744	112.72993	4	m
+Pabrik Jam Dinding Promosi, WA/Telp : 0895-2669-3546	Jalan Trunojoyo 27, Sidoarjo	-7.44798	112.72319	4	
+Rumah Sehat Sidoarjo	Jalan Perumahan Bluru Permai 10F, Sidoarjo	-7.44937	112.72937	4	
+Koperasi Primkoppol	JL. RA Kartini, 45, Sidoarjo, 61218	-7.44728	112.72236	4	
+Rose Trans	Sidoarjo	-7.45505	112.72292	4	
+Pengrajin Tas Promosi	Jl. Trunojoyo Blk. C No.27, Sidoarjo	-7.44807	112.72318	4	
+PG-TK Islam Setya Darma	Perumahan Bluru Permai Blok JE No.08, Jl. Bluru Permai, Sidoarjo	-7.44986	112.72929	4	
+Mapolresta Sidoarjo	Sidoarjo	-7.45086	112.72135	4	
+Lyly Salon and Spa	Jl. Bluru Kidul No.50, Sidoarjo	-7.44673	112.72710	4	
+SD Lely	Jalan Jaksa Agung R Suprapto 15, Sidoarjo	-7.44880	112.72081	4	
+MI Miftahul Ulum	Jalan Masjid Kraton, Krian, Sidoarjo, Indonesia	-7.44135	112.73296	4	
+Koperasi Depag	Jalan Monginsidi 3, Sidoarjo	-7.44892	112.72375	4	
+Sumber Hidup	Jalan KH. Samanhudi No 54 Kebonsari, Bluru Sidokare, Sidoarj	-7.45958	112.72038	4	s
+Jersey Custom Sidoarjo	Jl. Kartini No.45B, Sidoarjo	-7.44842	112.72198	4	
+Panti Asuhan Mahadul Aitam	Jalan H Samanhudi II/38, Sidoarjo	-7.45956	112.72157	4	
+Kedai Plataran	Jl. Monginsidi No.124, Sidoarjo	-7.45153	112.72258	4	c
+Raaf_Store	Perum Bluru Permai 8, Sidoarjo	-7.44994	112.72961	4	
+Warkop 44	Pasar No, Jl. Bluru Kidul No.32, Sidoarjo	-7.44665	112.72676	4	c
+PT Perusahaan Gas Negara Tbk. Area Sidoarjo	Jl. Jaksa Agung Suprapto No.17, Sidoarjo	-7.44863	112.72107	4	
+Perumahan Bumi Citra Fajar jalan sekawan sejuk c16 sejuk A no 28	Jl. Sekawan Sejuk Raya No.28 blok D, Sidoarjo	-7.45772	112.73085	4	
+Bumi Citra Fajar, Sekawan Sejuk A 3	Jl. Sekawan Tim. Raya No.A-1, Sidoarjo	-7.45792	112.73085	4	
+Ramsay hospital	Nginden Intan Barat, Sidoarjo	-7.44603	112.72073	4	h
+Sat Reskrim	Jalan Kombes. Pol. M. Duryat 45, Sidoarjo	-7.44296	112.72180	4	
+Toko jamu ibu	no. sidoarjo, Jl. Bulu Sidokare No.8	-7.45996	112.72375	4	s
+Nasi Bebek Cabang Purnama ( Asli )	Jalan Lingkar Timur Jl. Dusun Rangkah Lor No.888, Sidoarjo	-7.45474	112.73759	4	f
+Jasa Geolistrik dan Perencanaan Teknik	Jalan Bukit Kismadani 207, Sidoarjo	-7.44300	112.72688	4	
+Merdeka Roti	Jalan Untung Suropati 21, Sidoarjo	-7.44722	112.72043	4	f
+TK Dharma Wanita Persatuan Bluru Kidul	Jl. Balai Desa No.1, Sidoarjo	-7.44893	112.73267	4	
+Musholla Nurul Huda	Sidoarjo	-7.45387	112.72492	4	m
+dr. Yunannto Yosediputra	Jl. Yos Sudarso No.75, Sidoarjo	-7.44559	112.72434	4	h
+Yayasan Al Iskan Sidoarjo	Jl. Malik Ibrahim No.24, Sidoarjo	-7.45510	112.72121	4	
+Bebek Hitam by Kim Soo	Perumahan Bluru Permai Blok FP-12, Bluru Kidul, Kecamatan Si	-7.45404	112.73004	4	f
+Indoarsip Buanasentosa	Jalan Lingkar Timur, Km.2 No.86, Sidoarjo	-7.45991	112.73593	4	
+Sumber Baru Toko	Jalan Raden Patah 60, Sidoarjo	-7.45703	112.72245	4	
+Servis Laptop Sidoarjo	Jalan Ikan Dorang 5 18P, Sidoarjo	-7.44927	112.73120	4	
+Tali Rumpon	Jl.bluru kidul RT 02 RW 08 sidoarjo	-7.44604	112.72916	4	
+The God Brother	Jalan Kartini 39, Sidoarjo	-7.44842	112.72186	4	f
+Do-Lord Barbershop	Sidoarjo	-7.44869	112.73232	4	
+CV. Mitra Usaha Mandiri	Bumi Citra Fajar, Jl. Raden Patah, Sidoarjo	-7.45838	112.72926	4	
+Bitter Sweet Coffee Shop and Resto	Jalan R. A. Kartini 50ABC, Sidoarjo	-7.45220	112.72339	4	c
+Ruko Pesona Permata Gading	Jalan Lingkar Timur No.h32, Sidoarjo	-7.45240	112.73801	4	
+Sonic futsal	Jalan Rangkah kidul, Sidoarjo	-7.45894	112.73371	4	
+Labbaika Travel	Pesona Permata Gading 2, Sidoarjo	-7.44963	112.73982	4	
+Masjid Al Furqon	Jl. Jenggolo II No.19, Sidoarjo	-7.44227	112.72280	4	m
+Bubur Tim Ayam Ngkong	Perumahan Bumi Citra Fajar Jalan Sekawan Elok 2 Blok B4 No.4, Sidoarjo	-7.45658	112.72925	4	f
+Jala Lautan Mulia	Safe 'n Lock Blok E15.21, Sidoarjo	-7.45870	112.73000	4	
+Qhuick Chicken Siduarjo	Jalan Raden Patah 58, Sidoarjo	-7.45838	112.72938	4	f
+Seblak Gobyos Sidoarjo	Blok C-27, Jl. Jenggolo II, Sidoarjo	-7.44100	112.72317	4	f
+Delapan Lima	Jalan R Patah 95, Sidoarjo	-7.45782	112.72227	4	
+Astra Waru Pusat Isuzu	Jalan Komisaris Besar Polisi M Duryat 17, Sidoarjo	-7.45128	112.72060	4	
+Warung Kopi Enak Murah	Desa Bluru kidul, RT.01/RW.04, Sidoarjo	-7.44694	112.73025	4	c
+Angkringan Lanang Teloe	Jl. Kartini No.50, Sidoarjo	-7.44895	112.72173	4	c
+Dewe Properti	RUKO BLUKID SQUARE BLOK C-5 Bluru Kidul, Sidoarjo	-7.44761	112.72968	4	f
+Pilar Outdoor Store	Jalan Monginsidi 15, Sidoarjo	-7.44991	112.72816	4	
+Rame-Rame Masakan Padang	Perum Bcf, Jl. Sekawan Regensi, Sidoarjo	-7.45870	112.72739	4	f
+BunnyCakes	Jalan Jenggolo 2 101, Sidoarjo	-7.44055	112.72469	4	f
+Samira Travel	Serujo Gg. Gajah No.21, RT.08/RW.02, Sidoarjo	-7.45603	112.72399	4	
+Warung Pojok	Jalan, Sidoarjo	-7.44555	112.73107	4	f
+Angkringan B2	Angkringan B2, Jalan Lingkar Timur, Sidoarjo	-7.45814	112.73061	4	c
+Vapor Pro Sidoarjo	Perumahan Graha Regency B-18, Sidoklumpuk, Sidoarjo	-7.45349	112.72285	4	
+Mutiara Cinta Hati School	Komplek PD Mutiara Eksekutif, Blok C 1-11, Sidoarjo	-7.45186	112.72802	4	
+Kedai Kopi Trunojoyo	Jl. Trunojoyo No.18, Sidoarjo	-7.44825	112.72369	4	c
+Dea Pastry	Puri Indah, C-17, Sidoarjo	-7.44982	112.73054	4	f
+Bahana Genta Viktory PT	Jalan Berbek Industri V 9, Sidoarjo	-7.45634	112.72278	4	c
+Dapur Papa HEND	Jl. Jenggolo II Perum Pucang Permai No.D.20, RT.29/RW.02, Sidoarjo	-7.44186	112.72301	4	
+Jasa Daftar Merek	Central Industrial Park Blok Alpha-31, Sidoarjo	-7.44320	112.73582	4	
+CV. Media Ilmu	JL. Bluru Kidul Jl. Bluru Permai No.BF-07, RT.01/RW.11, Sidoarjo	-7.45254	112.73212	4	
+Karya Agung	Jalan Raya Kemiri 31, Sidoarjo	-7.44005	112.73019	4	
+Tahu Tek Telur Cak Wi	Jl. Melati Desa, RT.01/RW.01, Sidoarjo	-7.44527	112.72611	4	f
+PMB Akper Kerta Cendekia	Lingkar Timur Rangkah Kidul, Sidoarjo	-7.45846	112.73650	4	
+Recilio Patisserie	Gg.ponpes nurulvmuslimin, karang gayam 02, Sidoarjo	-7.45488	112.72372	4	f
+artisanteacoffee	Jalan Bluru Permai 1, Sidoarjo	-7.44590	112.72917	4	
+Radana Finance PT	Jalan Monginsidi 82, Sidoarjo	-7.45041	112.72337	3	
+Pisana Pisang Goreng	Pesona Permata Gading 2 8, Sidoarjo	-7.44759	112.73836	3	f
+Jepang Motor UD	JL. Jenggolo I, 6-7, Sidoarjo, 61219	-7.44217	112.72054	3	
+Thalia Music Store	Jalan Bluru Kidul 8, Sidoarjo	-7.44617	112.72546	3	
+PAUD TK Kemala Bhayangkari	Jl. Kombespol Moh. Duriyat No.51 B, Sidoarjo	-7.45208	112.72211	3	
+DELTA Salon	Jalan Kartini 46, Sidoarjo	-7.44858	112.72176	3	
+Privat Internet Marketing SEO dan Bisnis Online, WA/Telp : 0895-2669-3	Jalan Trunojoyo 27, Sidoarjo	-7.44798	112.72319	3	
+Property Hot	Jl. Monginsidi, Sidoarjo	-7.44882	112.72559	3	
+Lontong Balap & Lontong Mie	Sidoarjo	-7.44796	112.72251	3	f
+TK Islam	Jl. Raden Patah No.42, Sidoarjo	-7.45730	112.72247	3	
+Uruzin.id	Jalan Monginsidi 16, Sidoarjo	-7.44960	112.72842	3	
+Toko Fira	Jalan, Sidoarjo	-7.44712	112.72858	3	
+PT Symmex Medical Indonesia	Kawasan Industri SiRIE Blok D6-D7, Jalan Lingkar Timur No.KM, Sidoarjo	-7.45579	112.73903	3	
+Tiens	Jl. Kartini No.3, Sidoarjo	-7.44515	112.72268	3	s
+Cak Bas	Blk. D No.14, Sidoarjo	-7.45413	112.73247	3	c
+Indomart Raden Patah	Jl.Raden Patah, Sidoarjo	-7.45693	112.72051	3	
+Kursus Bahasa Inggris	Jl. Kartini No.45B, Sidoarjo	-7.44847	112.72212	3	
+KSP Udara	JL Serojo Gg Gajah 5, Sidoarjo, 61217	-7.44350	112.72768	3	a
+unihome.id	Pergudangan Safe n Lock Block B1 no.1681 - Sidoarjo	-7.44563	112.73586	3	
+Kedai Delta Biru	Jl. Kartini No.74C, Sidoarjo	-7.45236	112.72057	3	f
+Warung Mbak Sih	Jl. Kartini No.74, Sidoarjo	-7.45242	112.72063	3	f
+Inyong Syndicate	Markas Inyong, Sidoarjo	-7.45010	112.72374	3	
+"Pijat Refleksi "Danisa""	Pesona Permata Gading 2 8, Sidoarjo	-7.44765	112.73921	3	
+Rohmatul Ummah	Jl. Monginsidi Sidoklumpuk, Sidoarjo	-7.44930	112.72368	3	
+Sempoa SIP Kartini	Jl. Kartini No.70i, Sidoarjo	-7.45116	112.72088	3	
+Sego Sambel Djoyo	Jl.Raya Bluru No18 RT03 Rw01, Kel, Sidoarjo	-7.44632	112.72607	3	f
+Pabrik Rak Indonesia	Jalan Lingkar Timur 1, Sidoarjo	-7.44494	112.73621	3	
+Kedai Madang Bu Nanik	Perum Blk. D No.02, Sidoarjo	-7.44915	112.72975	3	f
+May Garage	Jalan Jenggolo II 52, Sidoarjo	-7.44026	112.72427	3	
+Samudera Aquarium	Jl. Ps. Ikan No.18, Sidoarjo	-7.45282	112.72137	3	
+Ruang Tamu	Jalan Yos Sudarso, Sidoarjo	-7.44467	112.72095	3	
+Kedai Djengsrie	Jl. Monginsidi No.142, Sidoarjo	-7.45308	112.72208	3	c
+WA085161260002-Mesin Fogging Bekas dan Baru	Perumahan Bluru Kidul 58, Sidoarjo	-7.44960	112.72868	3	
+PT. Sidoarjo Digital Marketing	Jl. Bluru Kidul, Sidoarjo	-7.44756	112.72973	3	
+Sari Bumi Raya. UD	Jalan Raya Bluru Kidul 93, Sidoarjo	-7.44858	112.73177	3	
+Warung Mie simpang Empat Jasem	Simpang Empat Jasem, Sidoarjo	-7.45996	112.72324	3	c
+Bluru Permai Blok DA-18	Jl. Bluru Permai, Sidoarjo	-7.45103	112.73057	3	
+Compok Indah Lestari PT	Jalan Jenggolo 48, Sidoarjo	-7.44062	112.72042	3	
+Softball stadium	Sidoarjo	-7.44601	112.72804	3	
+Waroeng Mulas	Komplek Ruko Blukid Square A-1, Sidoarjo	-7.44720	112.72945	3	f
+Kedai Abahku	Sidoarjo	-7.44792	112.73006	3	c
+CV. Putra Daerah	Jalan Raden Patah 60, Sidoarjo	-7.45695	112.72197	3	
+Geoatlas Indonesia. PT	Jl. Yos Sudarso No.6, Sidoarjo	-7.44446	112.72019	3	
+Kangen Water	Sidoarjo	-7.44553	112.72487	3	
+Rawis Coffee	Jalan Kartini 1, Sidoarjo	-7.44842	112.72186	3	c
+Handy Sandy	Jalan Lingkar Timur 12, Sidoarjo	-7.45201	112.73621	3	
+Rengginang Beti Sileti	Perumahan Bluru Permai BA10, Sidoarjo	-7.45141	112.73201	3	f
+Angkringan Angsleronde	Jl. Trunojoyo No.12, Sidoarjo	-7.44817	112.72327	3	c
+Mama Needs Coffee Kitchen and Bar	Jl. Trunojoyo No.7, Sidoarjo	-7.44783	112.72247	3	c
+Bintang Mas. CV	Jalan Sekawan Regency C9, Sidoarjo	-7.45785	112.72917	3	
+Kiki Jaya Warnet	Jalan Untung Suropati 37, Sidoarjo	-7.44724	112.72037	3	
+ICLear.Sidoarjo	Ruko Graha Anggrek Mas C2, di Jl. Ponti Pagerwojo, Sidoarjo	-7.45321	112.72985	3	
+Bebek cab. Purnama	50Pucang Anom Jl. Raden Patah No.48, Sidoarjo	-7.45703	112.72000	3	f
+Diah Olshop	Jl. Yos Sudarso VI No.04, Sidoarjo	-7.44499	112.72501	3	
+Grup Syiar	Rumah Suwur, Sidoarjo	-7.44890	112.73449	3	
+Sumber Hidup | Magetan	Ds. Mojopurno RT 05/ 04, Ke. Ngariboyo, Sidoarjo	-7.45942	112.72150	3	
+Kedai Dapur Eno	Perum BCF, No.2A-15, Jl. Sekawan Molek Ⅰ, Sidoarjo	-7.45575	112.72856	3	f
+JPS Custom Apparel	Jl. Kartini No.38A, Sidoarjo	-7.44823	112.72182	3	
+Ruang Tamu Sidoarjo	Jl. Malik Ibrahim No.40, Sidoarjo	-7.45587	112.72116	3	c
+Positive Community Indonesia	Jl. Kartini No.74, Sidoarjo	-7.45222	112.72173	3	
+Watanabe Ramen & Udon Sidoarjo	Jl. Untung Surapati No.37, Sidoarjo	-7.44765	112.72195	3	f
+Pecel Kediri	Jalan Sekawan Elok Raya, Sidoarjo	-7.45930	112.73013	3	f
+Warkop'e Abah	Jl. Untung Surapati No.36, Sidoarjo	-7.44768	112.72182	3	c
+Kedai Ayam Rempah	jl Sekawan Timur Raya blok SS A5, Jl. Raya Bumi Citra Fajar, Sidoarjo	-7.45785	112.73103	3	f
+Ainie Indonesia	Jalan Lingkar Timur 183, Sidoarjo	-7.45492	112.73721	3	
+Devinda Advertising	Jl. Kemiri Indah Bar. No.35, Sidoarjo	-7.44411	112.72710	3	
+Seafood Abah Sholeh	Jalan Gajah Mada, Sidoarjo	-7.45270	112.72295	3	f
+Bai Wedding and Salon	Jl. Bluru Permai, Sidoarjo	-7.45017	112.73255	3	
+Bakso Barokah Cak Ri	Jl Raden Paku Gedangan, Sidoarjo	-7.44760	112.72990	3	f
+Enny Salon	JL Raden Patah, 91-D, Sidoarjo, 61217	-7.45746	112.72205	3	
+Nusantara Aqiqah Sidoarjo	Jl. Yos Sudarso No.83 KAV 8, Sidoarjo	-7.44547	112.72505	3	f
+Tiang Api	Ruko Pesona Permata Gading, Jalan Lingkar Timur H No.15, Sidoarjo	-7.45341	112.73756	3	
+Vexsaku	Kemiri Indah 10, Sidoarjo	-7.44286	112.72858	3	
+Gudang Segar	Jalan Kartini 88, Sidoarjo	-7.45118	112.72164	3	
+Blukid Residence	Unnamed Road, Sidoarjo	-7.45133	112.72851	3	
+Wifi.com Komputer	perumahan bluru permai blok FQ-28, Sidoarjo	-7.45428	112.73035	3	
+Shantos Romeo	Jalan Bluru Kidul 183, Sidoarjo	-7.45048	112.73244	3	
+Masakan Padang DJ Minang Raya	Jl. Raya Kemiri No.128, Sidoarjo	-7.44098	112.73119	3	f
+indraa	Jalan Trunojoyo 21, Sidoarjo	-7.44829	112.72377	3	f
+indraa	Jalan Trunojoyo 21, Sidoarjo	-7.44889	112.72586	3	f
+Dulce De Cakes Bakery & Coffee	Jl. Bluru Kidul No.3, Sidoarjo	-7.45035	112.73069	3	f
+Dokter Hewan Little Paws Pet Care	Perum, Ruko Jl. Trust Residence No.3 / 2H, Sidoarjo	-7.45281	112.73614	3	
+kost Wisma Noegroho Sidoarjo	Jalan Jenggolo 41, Sidoarjo	-7.44031	112.72028	3	
+Aneka Usaha Sidoarjo Perseroda	Jalan Untung Suropati 31, Sidoarjo	-7.44767	112.72163	3	
+Samudra Sinergi Pangan	Perum Breeze Residence, Sidoarjo	-7.45182	112.73524	3	
+Kanopos Indonesia	Jalan Perumahan Bluru Permai 10F, Sidoarjo	-7.45230	112.72958	3	
+Joem wangi angkringan	Jalan Kartini 38a, Sidoarjo	-7.44833	112.72183	3	c
+Optik Anugrah	Jl.Raya Bluru, Sidoarjo	-7.44824	112.73133	3	
+Twinty Bags ( tas grosir wanita )	Pesona Permata Gading 2, Sidoarjo	-7.44851	112.73896	3	
+Kedai Duren 3D	Perum BCF Sekawan Elok Raya A1 No, Jl. Sekawan Elok Raya No., Sidoarjo	-7.45729	112.72823	3	f
+Aw Giant margorejo	Jalan ahmad yani, Sidoarjo	-7.45575	112.72227	3	f

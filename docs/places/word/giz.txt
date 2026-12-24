@@ -1,0 +1,24 @@
+Warung Gizi Sukowono	Jalan Kalisan, RT.01/RW.02, Jember	-8.08363	113.82568	9	f
+Giza Fashion	Jl. Kelud, RT.2/RW.7, Blitar	-8.05715	112.29776	9	
+Istana Gizi	Dusun Ngasem, RT.16/RW.08, Sugihwaras	-7.31608	111.95773	8	f
+Mie Ayam Gizi Post	Jl. DR. Sutomo No.7, Bojonegoro	-7.15808	111.87949	8	f
+Gizelle Beauty Care	Jl. Green Hills, Trenggalek	-8.08875	111.70000	8	
+Kedai Gizi	Jl. Terusan Grisimai, Ponorogo	-7.86494	111.49767	8	f
+Industri Kripik Gizi Food	Jl. Raya Sidomulyo No.55, Batu	-7.84555	112.52792	8	f
+KRPL Kebun Gizi Serpis	Jalan Wonocolo Pabrik Kulit 1, Surabaya	-7.31991	112.73463	8	
+Super Gizi Sea Food	Jl. Adityawarman No. 57, Surabaya	-7.29385	112.73062	7	f
+Gizpark	Kebun Binatang Surabaya, Kecamatan Wonokromo	-7.29448	112.73595	7	
+Seafood Super Gizi	Rungkut, Surabaya	-7.33163	112.77988	7	f
+Stasiun Gizi Spesial	Jalan Soekarno Hatta, Malang Kota	-7.94326	112.62080	7	c
+STMJ Blimbing Full GIZI	Jalan A. Yani 75, Malang	-7.93892	112.64317	7	
+Super Gizi Maijend Sungkono	Mayjen Sungkono, Surabaya	-7.29193	112.72332	7	f
+Terminal Gizi Bang Yusuf	Jalan Danau Limboto Timur 1, Malang	-7.96680	112.65993	7	f
+Poli Gizi Rumah Sakit Haji Surabaya	Jalan manyar kertoadi, Surabaya	-7.28378	112.78078	6	
+Depot Jamu Sarang Gizi Tiga	Jalan Raya Solo-Ngawi, Pungkruk, Jl. Sidoharjo - Tanon No.16, Sragen	-7.43590	110.98705	6	f
+Auditorium Akademi Gizi Surabaya	Akademi Gizi Surabaya, Jalan Bendul Merisi 126	-7.30753	112.74204	6	
+Emperan Gizi STMJ SUHAT PAKDI	Jl. Soekarno Hatta, Malang Kota	-7.94269	112.62163	6	c
+Terminal Gizi STMJ	Jl. Ahmad Yani No.249 A, Surabaya	-7.33823	112.72947	6	c
+Gizi Laut	Jalan Anggrek 17, Situbondo	-7.70043	113.99426	6	
+Puskesmas Kenjeran Poli Gizi	Surabaya	-7.24107	112.79420	5	h
+Konsultasi Gizi Online - Laboratorium Gizi	Jl. Bendul Merisi No. 126, Surabaya	-7.30615	112.74625	5	
+Terminal Gizi 212	Jl. Palduding Palengaan, Pamekasan	-7.09737	113.47009	5	c

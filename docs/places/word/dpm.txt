@@ -1,0 +1,28 @@
+DPMD Kab. Malang	Jalan Merdeka Barat 3, Malang	-7.98271	112.63171	9	
+DPM dan PTSP	Jl. Tunjungan No.1 Lantai 3, Surabaya	-7.25662	112.73766	9	
+DPMPTSP Kabupaten Pacitan	Jalan Jenderal Gatot Subroto 79, Pacitan	-8.20330	111.09904	9	
+Dpmptsp Lumajangkab	Jalan Veteran 72, Lumajang	-8.11864	113.22341	9	
+DPM-U Universitas Islam Malang	Jalan M T Haryono 193, Malang	-7.93684	112.60641	9	
+Dpmptsp Kota Pasuruan	Jalan Pahlawan 26b, Pasuruan	-7.64659	112.90914	9	
+Dpmptsp Kabupaten Mojokerto	Jalan R A Basuni 12, Mojokerto	-7.50337	112.42181	9	
+DPMPTSP Kabupaten Magetan	Jl. Pahlawan No.5, Magetan	-7.65420	111.33417	9	
+Dpmptsp Ponorogo	Jalan Alun Alun Utara 6, Ponorogo	-7.86965	111.46234	9	
+Dpmptsp Kota Kediri	Jalan Basuki Rahmat 15, Kediri	-7.81260	112.01371	8	
+DPM UNIBA Madura	Jalan Raya Lenteng 10, Sumenep	-7.01155	113.82790	8	
+DPMPTSP Kota Madiun	Madiun	-7.65258	111.53054	8	
+DPM PTSP Provinsi Jawa Timur	Jalan Johar 17, Surabaya	-7.24563	112.74133	8	
+DPMPTSP Kota Madiun	Madiun	-7.63655	111.53220	8	
+DPMD Kab. Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70929	113.98936	8	
+DPMD Kab. Situbondo	Jalan Pb Sudirman 12, Situbondo	-7.70986	113.99567	8	
+Dpmptsp Banyuwangi	Jalan Jenderal Ahmad Yani 57, Banyuwangi	-8.22244	114.36790	8	
+Dpmptsp Kabupaten Mojokerto	Jalan R A Basuni 12, Mojokerto	-7.50424	112.42082	7	
+DPM dr. Nunuk S.M. Sp.P(K) ALVEOLI GONDANGLEGI	Jl. Diponegoro No.43, Malang Kabupaten	-8.17610	112.63460	7	h
+DPMPTSP Karanganyar	Jl. Lawu No.40, Karanganyar	-7.59835	110.95168	7	
+Dpmptsp Gresik	Jalan Dr Wahidin Sudirohusodo 245, Gresik	-7.17087	112.59966	6	
+DPMPTSP Kabupaten Pati	Pati	-6.75263	111.03957	6	
+dpmptsp.kab.nganjuk	Nganjuk	-7.61181	111.90572	6	
+Dpmptsp Kab. Grobogan	Grobogan	-7.09819	110.91524	6	
+DPM PTSP Jawa Timur	Jalan Pahlawan 116, Surabaya	-7.24458	112.73869	6	
+Dpmdnganjuk	Jalan Raya Nganjuk-Madiun 3	-7.56790	111.84802	5	
+Basecamp DpM	Jl. Ahmad Yani, Jember	-8.17628	113.70498	5	
+Dpm Stain Kudus	Jl. Conge No.51, Ngembalrejo, Bae, Kabupaten Kudus, Jawa Ten	-6.80156	110.87968	5	

@@ -1,0 +1,33 @@
+SPBU Pertamina	Jl. Raya Ponorogo - Madiun No.KM. 7	-7.68247	111.53524	9	g
+Material Jaya	Jalan Raya Madiun-Ponorogo	-7.69761	111.53732	9	
+CV. Industri Kreatif	Jalan Raya Madiun-Ponorogo 10, Madiun Kabupaten	-7.68530	111.53572	8	
+SD Negeri Pagotan 02	Jl. Kartini No.344, Madiun Kabupaten	-7.69595	111.53944	8	
+Masjid Al Scadew	Jalan Raya Madiun-Ponorogo	-7.69695	111.53733	8	m
+SAE Daging Sapi Segar	pasar pagotan, Madiun	-7.69931	111.53709	7	f
+Guzel Space	Jln raya Pagotan, Jl. Raya Ponorogo Ruko selatan Koramil, Ke, Kecamatan Geger	-7.69980	111.53696	7	
+Bengkel Las Sejahtera Madiun	Jl. Raya Madiun Ponorogo Utara SPBU Ds. Sangen	-7.68905	111.53762	7	
+POM Bensin Slambur, Madiun-Ponorogo	Madiun	-7.68268	111.53513	7	g
+INDAH CARGO umbul madiun	Jalan Raya Ponorogo 98, Madiun	-7.68679	111.53682	7	
+PT Selomix	WA ADMIN: O&2I5OOO3I7, Madiun	-7.69325	111.53752	7	
+Gagak Rimang	Jalan Raya Madiun-Ponorogo 10	-7.69338	111.53756	6	
+Meubel Jati Endah	Jl Raya Madiun Ponorogo Km 12, ds Slambur, kc Geger, Madiun 	-7.69338	111.53756	6	
+Desa Jogodayuh Madiun	Jl. Raya Jogodayuh No 122 Kec. Geger, Madiun	-7.69450	111.52797	6	
+Sate Gule Pak Jumali	Jl. Raya Ponorogo - Madiun, RT.01/RW.01	-7.68928	111.53770	6	f
+Wandi Spooring	Madiun	-7.69723	111.53748	6	
+Utama Mini Market	Jalan Raya Ponorogo-Madiun, Delopo, Uteran	-7.70000	111.53674	5	s
+Lotus Oil & Ac Mobil	Jl raya madiun ponorogo km 12 ds slambur geger madiun jatim	-7.69338	111.53756	5	
+Bengkel Mesin Usaha Madiun	jl raya Madiun ponorogo utara SPBU desa sangen kecamatan geg, Madiun Kabupaten	-7.68331	111.53573	5	
+Mushola Al Mukhlisin Fikrul Akbar	Madiun	-7.68566	111.53619	5	m
+Indomarco Prismatama PT	Jalan Raya Ponorogo 5, Madiun	-7.68182	111.53586	5	s
+Kali Catur Perus	Jalan Raya Ponorogo 12, Madiun	-7.69944	111.53642	4	
+PG(Pabrik Gula) Pagotan	Pagotan, Madiun	-7.68305	111.53493	4	
+Angkringan Supe	Jl. Raya Ponorogo - Madiun, RT.12/RW.1	-7.69672	111.53753	4	c
+KUD Dolopo	Jalan Raya Ponorogo 1159, Madiun	-7.69299	111.53672	4	
+Farida Cake	Jl. Wonoasri No.41, Madiun	-7.68322	111.53713	4	
+Soto Guyangan	Madiun	-7.69595	111.53735	3	f
+Gereja Sidang Pantekosta Indonesia	Jalan Raya Ponorogo 314, Uteran, Madiun	-7.69974	111.53672	3	m
+Warung Pak So	ba'an, Madiun	-7.69158	111.53815	3	c
+Nurusy-Syifa Center	Jalan Raya Ponorogo KM 6, Madiun	-7.68995	111.53742	3	
+Apotik Milir Indah	Jalan Raya Ponorogo 40, Madiun	-7.68503	111.53600	3	h
+Masjid Nurul Iman	Bendungan Srangen, RT 12, Geger, Madiun	-7.68545	111.53634	3	m
+Pendowo PT Radio	Jalan Raya Ponorogo 130, Madiun	-7.69689	111.53714	3	

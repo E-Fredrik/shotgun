@@ -1,0 +1,18 @@
+PHC Surabaya Hospital	Jl. Prapat Kurung Selatan No.1, Surabaya	-7.20964	112.73619	9	h
+PHC Rampal Celaket	Jl. Simpang Jl. Kasembon No.5, Malang Kota	-7.96433	112.63163	9	
+PHC Sport Mojokerto	Jl. Bhayangkara No.30, Mojokerto	-7.47210	112.43710	9	
+UPTD PHC-Adan	Jl. Raya Kediri - Pare No.242, Kediri Kabupaten	-7.77935	112.12410	9	
+Cafe Pisang RS PHC	Surabaya	-7.20983	112.73557	9	c
+Klinik PHC Tanjung Perak Surabaya	Jalan Perak Barat 239, Surabaya	-7.21657	112.73278	8	h
+PHC Gladak Pakem	Jl. Wolter Monginsidi No.25, Jember	-8.21022	113.69572	8	
+PHC Neuroscience Center	Jalan Prapat Kurung Selatan 1, Surabaya	-7.20988	112.73606	8	h
+Rumah Sakit Umum PHC	Jalan Griyo Kebraon Selatan Bl FA/37, Surabaya	-7.32774	112.69595	7	h
+RS PHC Perak Surabaya	Perak Timur, Sidoarjo	-7.37528	112.73601	6	h
+Graha PHC-Ruby 8	Prapat Kurung, Surabaya	-7.20931	112.73370	5	h
+Klinik PHC	Jalan Kebraon Gg 5, Surabaya	-7.33273	112.70128	5	h
+Masjid Asy-Syifa PHC	Jalan Prapat Kurung Selatan 1, Surabaya	-7.20985	112.73617	5	
+RS PHC Kebraon Sby	Surabaya	-7.32776	112.68795	5	h
+Cafe Pisang RS PHC	Surabaya	-7.22158	112.72556	5	c
+Lapangan Bola PHC Prapat Kurung	Jalan Perak Timur, Surabaya	-7.20920	112.73478	5	
+PHC UPTD Randulawang	Blora	-7.18941	111.32413	5	
+Irna EMERALD PHC	RS PHC Surabaya	-7.20919	112.73610	5	h

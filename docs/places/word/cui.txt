@@ -1,0 +1,45 @@
+Xiang Fu Hai Cuisine	Vasa Hotel Surabaya, Jl. Mayjen HR. Muhammad No.31	-7.28613	112.69931	9	f
+Cam Ta Vietnamese Cuisine	Jl. Raya Darmo Permai Selatan no. 18, Ruko A06, Surabaya	-7.28028	112.68411	9	f
+Hot Cui Mie	Jl. Kawi Atas No.43 Ruko Blok A-B, Malang Kota	-7.97493	112.61774	9	f
+Hot Cui Mie S Parman l Since 2000	Kompleks, Jl. Letjend S. Parman No.56, Malang Kota	-7.95132	112.63943	9	f
+Yun Garden Chinese Cuisine	Jl. Bangka No.12, Surabaya	-7.27257	112.74910	9	f
+Sitara Indian Cuisine	Jalan Hayam Wuruk 54, Surabaya	-7.30260	112.72543	9	f
+Eateria by Branche Authentic Asian Cuisine	Jl. Cherry, Kompleks Jl. Bukit Panderman Hill No.10, Batu	-7.89102	112.52324	9	f
+Cui Kebab Turki	Jl. Siberut No.3, Ponorogo	-7.86776	111.46956	9	f
+Seigo Japanese Cuisine	Jalan Manyar Kertoarjo 91, Surabaya	-7.28010	112.77168	9	f
+X.O Cuisine	Jalan Kusuma Bangsa 37, Surabaya	-7.26199	112.75060	9	f
+Campfire Outdoor Cuisine	Jl. Ir. Soekarno No.300, Batu	-7.90337	112.56380	9	f
+Lemoon Vegetarian Cuisine	Jl. Raya Darmo Permai Utara No.66, Surabaya	-7.27580	112.68443	9	f
+Hot Cui Mie	Mall Olympic Garden Jalan Kawi Atas, Malang	-7.97693	112.62384	8	f
+Momoshi Cuisine Cafe	Jl. Letda Sucipto No.101, Tuban	-6.88963	112.03555	8	f
+Cuimie legend	Jl. Rajawali No.7, Malang Kota	-7.99101	112.61983	8	f
+The Cornelia's Authentic Family Cuisine	Jl. Wisma Permai Tengah I Blok EE No.46, Surabaya	-7.27426	112.78608	8	f
+Pangsit Cui Mie 87	Jl. Lkr. Blimbing Indah No.1, Malang Kota	-7.93708	112.66167	8	f
+Myeongdong Cuisine	Jl. Pajajaran Jl. Taman Sari No.12, Sragen	-7.43432	111.02729	8	f
+Kwang Tung Cuisiine	EAST VILLAGE, Jl. Raya Kertajaya Indah No.168 - 174, Surabaya	-7.28009	112.78825	8	f
+Nyonya Peranakan Cuisine	Jalan Mayjen Yono Suwoyo 2, Surabaya	-7.28851	112.67654	7	f
+Putu Sari Balinesse Cuissine	Wilis, Kecamatan Klojen	-7.97268	112.62041	7	f
+Fushimi Japanese Cuisine	jl arumdalu, Kecamatan Batu	-7.86468	112.49888	7	f
+Deka Cuisine	Omah Tanjung Residence B1, Kecamatan Singosari	-7.91740	112.66911	7	f
+Phoenix Chinese Cuisine Dimsum & Lamian	Puri Widya Kencana K-7/14, CitraLand, Kecamatan Lakarsantri	-7.29383	112.65427	7	f
+Gili Asian Cuisine	Jl. Niaga Gapura No.20, RT.- 1, Lontar, Kec. Sambikerep, Sur, Kecamatan Sambikerep	-7.28501	112.65639	7	f
+Loving Life Vegetarian Cuisine	Jalan Bintang Diponggo No 872, Kecamatan Sawahan, Surabaya	-7.28800	112.71955	7	f
+Bima Darmo Hill (Chinese Cuisine)	DARMO HILL - Apartemen Darmo Hill (Ground Floor) Jl. Pakis A, Kecamatan Dukuhpakis	-7.29320	112.71362	7	f
+Sitara Indian Cuisine Restaurant	Jl. Hayam Wuruk No. 54A, Wonokromo	-7.30116	112.72551	7	f
+Fortune Cuisine & Dimsum	Jalan Pregolan 1-3-5, Tegalsari, Kec. Tegalsari, Surabaya	-7.26664	112.74044	7	f
+Gachi Korean Cuisine	Jl Raya Kertajaya Indah 55, Kecamatan Mulyorejo	-7.28020	112.77704	7	f
+Bima Chinese Cuisine	Jalan Manyar Kertoarjo Raya V, Surabaya	-7.27784	112.76580	7	f
+Assalam Malay and Indian Cuisine	Jl. Pucang Anom Timur No. 21A, Surabaya	-7.28341	112.75608	7	f
+Seblak Kulon Cuiri	Jalan Wilis 12, Tulungagung	-8.04905	111.86714	7	f
+K Sushi Japanese Fusion Cuisine	Jalan Dharmahusada No.160E, Gubeng	-7.26806	112.77110	7	f
+Fuk Cuisine	Jalan Mulyosari Tengah V 10, Kalisari, Mulyorejo, Surabaya, 	-7.26408	112.79608	7	f
+Cui Mie Malang	Jln Teuku Umar, Ngawi	-7.40161	111.44190	7	f
+Hennessey Cuisine	Jalan Panglima Sudirman 22, Madiun	-7.63155	111.52695	7	f
+Cui Mie 87 Depot MasJo, Araya	Jalan Lingkar Blimbing Indah 1, Malang	-7.93700	112.66165	7	f
+Pappa Jack Asian Cuisine Pakuwon Mall Surabaya	Surabaya	-7.28861	112.67627	7	f
+Cui Mie Pak Agus	Jalan Ciliwung, Jember	-8.16920	113.70378	6	f
+X.O Cuisine	Level 5th #18, Tunjungan Plaza 6, Jl. Embong Malang No.32-36, Surabaya	-7.26204	112.73847	6	f
+San Liu Jiu Cuisine	Jalan Mayjen Sungkono Pert Darmo Park II Blok VI/26-27, Surabaya	-7.28978	112.71243	6	f
+Ronin japanese cuisine	Jalan Raya Tenggilis 137C, Surabaya	-7.32021	112.76025	5	f
+Pangsit Cuimi Ayam P. Edi	Jombang	-7.55811	112.24568	5	f
+Hot cui mie ruko s.parman malang	Jalan S Parman 56, Probolinggo Kota	-7.45427	112.68342	5	f

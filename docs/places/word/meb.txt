@@ -1,0 +1,487 @@
+Mebel Karya Lestari	Jl. S. Parman, Ngawi	-7.41478	111.43949	9	
+Mebel Jati Utama	Jl. Totok Kerot No.108, Mojokerto Kabupaten	-7.54104	112.38977	9	
+Mebel Kita	Jalan Raya Pulorejo 114 (atas, Mojokerto Kota	-7.46488	112.42475	9	
+Mebel Karya Indah 2	Jalan Raya Kedamean 22, Gresik	-7.32263	112.56613	9	
+Anugerah Indah Mebel	Jl. Jokotole No.23, Bangkalan	-7.03000	112.75385	9	
+Toko Lestari Mebel dan Elektronik	Dsn mendikil, Jl. Kuwu - Galeh, Grobogan	-7.12764	111.12329	9	
+Sinar Hokky Elektronik Mebel dan Teknik	Jl. A. Yani, Jember	-8.36811	113.47256	9	
+Mebel Bangkit	Jl. Mojopahit No.74, Sidoarjo	-7.46243	112.71716	9	
+Rizky Mebel	Jl. Raya Tandes Lor No.147, Surabaya	-7.26058	112.69074	9	
+Jati Mulya Mebel 4	Jalan Agus Salim 125, Batu	-7.87827	112.52786	9	
+UD. Mebel Mandiri	Jalan Gemblongan 11, Surabaya	-7.25520	112.73679	9	
+Toko Mebel Surabaya	Jalan Raya Sukowati 200, Kebayan 3, Sragen	-7.42816	111.01874	9	
+Mebel Surya Mandiri	Jalan Gebang Raya 72, Sidoarjo	-7.46804	112.72697	9	
+Mebel Melati Furniture	Jl. Kapten Piere Tendean No.5-7, Malang Kota	-7.98674	112.62915	9	
+Glorya MEBEL & Elektronik	Jl. Raya Talun selatan Puskesmas Talun, Blitar Kabupaten	-8.09050	112.27741	9	
+Soember Heroe Mebel	Jalan Raya Pakisaji 163, Malang	-8.07151	112.59569	9	
+UD Cakra Buana Mebel Kayu Jati	No. 17 B, Jl. Pemuda Timur No.17, Bojonegoro	-7.15333	111.90015	9	
+Mebel laris kraksan	Jalan Juanda 6, Probolinggo Kabupaten	-7.76121	113.41919	9	
+Aditya Mebel	Jl. Nusantara No.20A, Blora	-6.97353	111.41082	9	
+Mebel Murah Banyuwangi	Jl. Gumuk Kantong No.1, Banyuwangi	-8.41707	114.33772	9	
+Mebelindo Furniture	Jalan Basuki Rahmad 75, Tuban	-6.89981	112.06210	9	
+Toko Bunda mebel	Ds kedondong, RT.6/RW.2, Sidoarjo	-7.48169	112.67683	9	
+Mebel Virgo	Jl. Sunandar Priyo Sudarmo No.56, Malang Kota	-7.95774	112.64366	9	
+Fortuna Aiko mebel	Jalan, Karanganyar	-7.71930	111.08283	9	
+Mebel dua poetra	jl semeru selatan, Malang	-8.21259	112.75104	9	
+Annisa Mebel	Jalan Raya Kedung Rukem Benjeng Gresik	-7.26439	112.48543	9	
+Grajen Farm Mebel	Jalan Gatot Subroto rt 03 RW 01 kelurahan krapyakrejo kecama, Pasuruan	-7.64543	112.88130	9	
+Surabaya Mebel	Jalan Raya Sukowati 988,Sragen Wetan,Sragen	-7.42209	111.03331	9	
+Adinda Mebel	Jl. Raya Tlasih Jl. Tlasih, RT.4/RW.2, Mojokerto Kabupaten	-7.59592	112.45409	9	
+Al Raja Mebel	Jl. Pemuda No.24, Tuban	-6.89483	112.06200	9	
+Grajen Farm Mebel	Gatot Subroto 1, Pasuruan	-7.63288	112.87891	9	
+Mebel Karya Indah	Jl. Gatot Subroto, Pasuruan	-7.63829	112.87963	9	
+Toko Mebel Asia	Jl. Aryo Bebangah No.70, Sidoarjo	-7.37061	112.72238	9	
+Restu Abadi Mebel	Jl. Raya Prapatan Hulaan Jl. Raya Hulaan, Gresik	-7.27742	112.58412	9	
+Mebel Ragil	Jl. Kemuningsari No.08, Jember	-8.27904	113.53861	9	
+Mebel DINA Pare	Jl. WR Supratman No.35, Kediri Kabupaten	-7.77061	112.19636	9	
+Mebel Abadi Spesialis Kayu Jati dan Ulin	Jl. Raya Ngijo Karangploso, Malang Kabupaten	-7.90652	112.61393	9	
+Fatmajati - Mebel Jati Blora	Jalan Raya Blora-Cepu 8	-6.97481	111.48119	9	
+Mebel Agam Jaya	Jl. Raya Pasuruan	-7.76923	112.74771	9	
+Mebel Abadi Malang	Jl.raya ngijo karangploso kabupaten Malang	-7.90598	112.60987	9	
+Mebel Rohman Ponorogo	Jl. Urip Sumoharjo No.93, Ponorogo	-7.86484	111.46610	9	
+Mebel Tapel Kuda	Jl. Puk Kauman, RT.02/RW.01, Bojonegoro	-7.18145	111.99994	9	
+Sariwangi Mebel	Jl. Sudirman No.82, Jembrana	-8.35786	114.63290	9	
+Mebel Surya Abadi	Jl. Pertamanan Utara No.1B, Malang Kabupaten	-7.90828	112.61906	9	
+Celine MULIA mebel	Jl. Karimata No.3, Jember	-8.18119	113.71536	9	
+UD. Widjaya MEBEL	Kp. KRAJAN BARAT RT 02 RW 01 DESA PANJI LOR, KECAMATAN PANJI	-7.70707	114.01204	9	
+Mebel Melati Indah	Jl. Letjend S. Parman No.116, Malang Kota	-7.94509	112.64091	9	
+Mebel Kukuh Galeh Jati Brongkos	Gg. Krisna, Blitar	-8.13283	112.35210	9	
+Mebel Kurnia Abadi - Furniture Kediri	Jalan KH. Abdul Karim no. 9, Kediri	-7.81952	111.99684	9	
+Mebel Rony Jati	Jalan Jenderal Ahmad Yani 1, Nganjuk	-7.63983	112.04639	9	
+Mebel UD JATI Makmur	Yos Sudarso, Jombang	-7.59829	112.31559	9	
+Mebel Al Mubarok	Jl. Raya Talang Suko, RT.02/RW.05, Malang Kabupaten	-8.13851	112.68472	9	
+Mebel Usaha Remaja Gurah	Jl Seruji 31 Gurah, Kediri Kabupaten	-7.80964	112.08761	9	
+sahabat.mebel.tla	Jalan Diponegoro 26, Tulungagung	-8.07197	111.90191	9	
+Mebel UD Laju Gumilang	Jl. Raya Domas, Gresik	-7.27635	112.56599	9	
+Mebel Rosita Indah Blitar	Jalan Mastrip 48, Blitar Kabupaten	-8.06093	112.06088	9	
+Mebel Rosita Indah Blitar	Jalan Raya 49, Blitar Kabupaten	-8.06250	112.06654	9	
+UD. Kembar Jaya Mebel	Jl. Trisula No.128, Blitar	-8.21775	112.03093	9	
+UD. Anugrah Jati Mebel	Jalan Renyep No. 22, RT.02/RW.01, Ponorogo	-7.92611	111.50293	9	
+Mebel Anggita Jaya	Jl. Niken Gandini No.72, Ponorogo	-7.85599	111.49838	9	
+Mebel Anugrah	Jalan Raya Menganti-Laban, Surabaya	-7.30245	112.62695	9	
+Morni Aksesoris Mebel	63515, Pacitan, Indonesia	-8.21437	111.10162	9	
+Kayu Mebel Massindoseas	Jalan Manunggal Jati 10, Sidoarjo	-7.39186	112.62334	9	
+UD. Sumber Baru Mebel	Dsn. Kembangsore, Jl. Desa, RT.2/RW.Rawa 2, Sidoarjo	-7.39799	112.60526	9	
+Surya Mebel	Jalan Brigjend. Katamso, Grobogan	-7.08061	110.91212	9	
+Mebel Ari Ponorogo	Jalan Urip Sumoharjo 87, Ponorogo	-7.86485	111.46687	9	
+Mebel Irian	Jl. Kh. Wachid Hasyim No.123, Pasuruan	-7.64453	112.90461	9	
+Klaster Mebel Ukir Gemilang	Jl. Raya Panglima Sudirman, Probolinggo	-7.74102	113.13594	9	
+Toko Springbed Banyuwangi ( Moeng Jaya Mebel )	Jl. Stasiun Prejengan, Banyuwangi	-8.30593	114.29301	9	
+Toko Mebel Ristiana	Sapen Tanggan Gesi, Sragen	-7.32907	111.00723	9	
+Mebel Modern	Jl. Kupang Jaya No.123A-B, Surabaya	-7.27492	112.70179	9	
+Mebel Kurnia Pare-Kediri	Jl. Muria No.25, Kediri Kabupaten	-7.76631	112.19550	9	
+Mebel Ayu Jati	Jl. Pasopati No.8, Madiun	-7.65822	111.51686	9	
+Mebel Sumber Baru	Pasar Baru, Jl. WR. Supratman Blok B No. 6, Probolinggo	-7.75416	113.21987	9	
+𝗧𝗢𝗞𝗢 𝗠𝗘𝗕𝗘𝗟 𝗠𝗢𝗥𝗢𝗗𝗔𝗗𝗜	Dekat Khitan Modern Bojonegoro	-7.11685	112.06346	9	
+Mebel Nasional	Jl. Gajah Mada No.126, Sidoarjo	-7.45783	112.71748	9	
+Tukang Mebel (Kitchen Set, Interior & Furniture)	Jl. Ikan Gurami, Malang	-7.92680	112.62552	9	
+Kiat Mebel	Jl. Raya Selorejo no 82 gayam selatan Desa, Jombang	-7.59348	112.31882	9	
+Mebel Utama Jaya	Jalan Desa Kauman, Tulungagung	-8.06557	111.87154	9	
+Adib Mebel dan Furniture	Pertigaan Tambakrejo Garotan, Malang Kabupaten	-8.14802	112.76154	9	
+Anik Jaya Mebel Malang	Jl. turen kemulan, Malang Kabupaten	-8.21560	112.64310	9	
+Toko Mebel Mulya	Jl. Raya Besowo, Kediri Kabupaten	-7.81946	112.30234	9	
+Megah Mebel	Jl. Jati Raya No.26, Sidoarjo	-7.44538	112.69373	9	
+Mebel Arjuna	Jl. Jend. Gatot Subroto No.80, Jember	-8.17205	113.69835	9	
+Mebel Gunung Wilis	Unnamed Road, Semen	-7.84656	111.90476	9	
+Toko Mebel Sido Dadi	Pranan, Polokarto, Sukoharjo Regency, Central Java, Indonesi	-7.63472	110.91187	9	
+Nuansa Elektronik dan Mebel	Jalan KH Agus Salim.51B Baleharjo Kecamatan Pacitan RT 01/03	-8.20031	111.10931	9	
+Mebel Istana Jember	Jalan P B Sudirman 26, Jember	-8.15869	113.44527	9	
+Mebel Suryadana	Jl. Dahlia No. 33, Kalipan, Sutojayan, Blitar	-8.17230	112.21984	9	
+Berkah Jaya Mebel & Furniture	RT./rw/RW.002/001, Blitar	-8.18258	112.25721	9	
+Mebel Garuda Buana	Sunan Kalijaga, Lamongan	-7.11842	112.41039	9	
+Toko Mebel AA	Jl. Raya Sugio No.56, Lamongan	-7.15800	112.29027	9	
+Bima Sakti Mebel	Jalan Raya Ngantru, Tulungagung	-7.98794	111.94070	9	
+Duta Karya Mebel	Jl. Ambulu, Jember	-8.34059	113.56307	9	
+Mitra Mebel Blitar	Jl. Soekarno Hatta, Blitar	-8.05722	112.08748	9	
+Mitra Agung Mebel	Jl. Semeru No.103, Blitar	-8.09680	112.16194	9	
+GO Distrindo Mebel	Gang A 65, Kediri	-7.82065	112.00986	9	
+Cokro mebel	Mbabatan sumberkecek, RT.02/RW.10, Blitar	-8.00335	112.21321	9	
+Saxophone mebel	Jalan Saxophone 7, Malang	-7.92836	112.60714	9	
+Mebel Aroma	Jl. Raya Bakalan No.65171, RT.01/RW.03, Malang Kabupaten	-8.10997	112.65797	9	
+Mebel Rukun Jaya	ds. mangunrejo kec. ngadiluwih, Kediri	-7.86654	112.01607	9	
+Langgeng Mebel	Ds Kepuhrejo Nganru 165, Tulungagung	-7.98386	111.94331	9	
+Mebel Sukowati	Jl. Raya Gudo, RT.03/RW.02, Jombang	-7.63122	112.20572	9	
+Mebel Alex Febri	Jl. Raya Desa Morang, Madiun	-7.67995	111.70434	9	
+Duta Furniture Mebel	Curahtakir, Jl. Basuki Rahmad, Jember	-8.36136	113.74216	9	
+Timbul Jaya Mebel	Jl. Urip Sumoharjo No.168, Kediri Kota	-7.83499	112.00925	9	
+fokus.mebel.elektronik	Jalan Basuki Rahmat 24, Tulungagung	-8.06142	111.90292	9	
+Kawasan industri mebel mojowarno mojoagung	tegal sari wringinpitu mojowarno, Jombang	-7.59556	112.32877	9	
+Mebel Lestari Ngawi	Jalan Ahmad Yani 55, Ngawi	-7.41107	111.44348	9	
+Mebel Trenggalek Jawa Timur	Durenan, Trenggalek	-8.09863	111.81951	9	
+Kawasan industri mebel mojowarno mojoagung	tegal sari wringinpitu mojowarno, Jombang	-7.59829	112.31559	8	
+Expose Mebel	Mall BG Junction Lantai L1 Furniture Center, Jl. Bubutan No., Surabaya	-7.25583	112.73356	8	
+Mebel Putra Mandiri furniture	Jalan Airlangga 1, Jember	-8.23126	113.58038	8	
+Rahayu mebel	Jl. Kertajaya No.62 a, Surabaya	-7.27800	112.75272	8	
+Mebel BudiDoyo Nirwana Plaza	Jl. Supriadi No.41, Tulungagung	-8.07335	111.90492	8	
+Mebel Karya Jaya Jombang	Jalan Kemuning 73, Jombang	-7.53386	112.23946	8	
+Mebel Sejahtera		-7.93900	113.78933	8	
+HARI mebel	Jalan Raya Cerme 52, Gresik	-7.22756	112.56801	8	
+Mebel sumber cahaya mebel	Jalan Raya Trisula, Blitar	-8.14319	112.14474	8	
+Rizqulloh mebel	jalan pakel lor, Trenggalek	-8.02429	111.70693	8	
+Mebel Jati Limo	Jl. Raya Plumpang Compreng, Tuban	-7.02948	112.13573	8	
+Mebel Kembang Jepun	Jl. I. Gusti Ngurah Rai Gg. 8 No.42, Tulungagung	-8.07150	111.91004	8	
+Istana Mebel	Jl. Raya Wonocolo, Sidoarjo	-7.34441	112.69459	8	
+Citra Mebel Gemblongan	Jl. Gemblongan No.71A, Surabaya	-7.25269	112.73669	8	
+Mebel Jati Unggul Ngunut	Jalan Demuk 8, Tulungagung	-8.10815	112.01289	8	
+Mebel Anggoro	Jl. Raya Sambi, RT.01/RW.03, Kediri Kabupaten	-7.99191	112.03728	8	
+Ud. Kusuma Mebel	RT.04/RW.01 Krajan, Desa, Pacitan	-7.99851	111.18948	8	
+Depo Mebel Twin Victory	Hayam wuruk 40 (Timur Kawedana, Kanan Jalan, Paling Selatan), Blitar	-8.07860	112.33175	8	
+Ud. Mebel Gemilang Jaya	Jl. Mayjen Sungkono No.34C, Malang Kota	-8.00276	112.64449	8	
+Jaya Murni Mebel	Jalan Sisingamangaraja 52-54, Sidoarjo	-7.45414	112.71572	8	
+Mulya Jati Mebel dan Tekhnik	Jalan Sidoharjo Jl. Jatimerto, RT.01/RW.04, Wonogiri	-7.81825	111.03239	8	
+Mebel Sejahtera		-7.94564	113.77874	8	
+Toko Matahari Mebel	Jalan Raya Purwantoro - Wonogiri KM 1, Bangsri, Purwantoro	-7.84663	111.26151	8	
+Al Abror Mebel	Jl. Dalangan, Sragen	-7.48099	110.89293	8	
+Mebel Suher	Jl. Gatot Subroto No.27 kel, Pasuruan	-7.65321	112.88757	8	
+Flamboyan mebel	Jl. Raya Kebon Agung No.438, Sidoarjo	-7.41898	112.67331	8	
+Mebel Jaya Makmur	Jl. Urip Sumoharjo No.313, Lamongan	-7.08754	112.33326	8	
+Mebel Indah	Jalan Abdul Manan Wijaya, Malang Kabupaten	-7.84046	112.46130	8	
+Mebel 79	Jl. Manggar No.72, Jember	-8.34677	113.60235	8	
+Sentral Mebel	Jl. Joyoboyo No.63, Kediri Kota	-7.82090	112.01893	8	
+UD Sukses Sejati Mebel	Jalan Ki Ageng Mirah 43, Ponorogo	-7.85126	111.49976	8	
+Mebel Tunggal Jaya Abadi	Kasin Rt.13 Rw.03, Malang Kabupaten	-8.19113	112.65358	8	
+Mebel Kota Baru 3	Jl. Kusuma Bangsa, Blitar	-8.13019	112.21832	8	
+Mebel Faisol	Jl. Urip Sumoharjo No.68, Pasuruan	-7.65344	112.88797	8	
+Mebel Anugerah	Jl. Ngadiluwih Wates Jl. Raya Gondang, Kediri	-7.90697	112.05280	8	
+Devan mebel	Jalan Pulau Mas 3, Malang	-7.90356	112.62392	8	
+Cahaya Mebel	Jl. Jaksa Agung Suprapto No.57, Pasuruan Kabupaten	-7.60164	112.79016	8	
+Mebel Salma Jaya	Jl. Beringin No.41, Blitar Kabupaten	-8.06930	112.21736	8	
+Al Faruq Mebel	Jl. Masalembu Jl. Raya Sawahan No.16, Blitar	-8.12119	112.16447	8	
+Mebel Baru Palur	Jl. Raya Palur No.259, Sukoharjo	-7.56838	110.87175	8	
+Mebel Anda	Jl. Raya Ploso No.9, RT.07/RW.3, Gresik	-7.26706	112.45612	8	
+Mebel Wulandari	Jl. Gatot Subroto No.2, Pasuruan	-7.65104	112.88474	8	
+UD Syarifudin Indah Mebel Gunung Jati	Bukir, Jl. Urip Sumoharjo, Pasuruan	-7.65360	112.88807	8	
+Toko Mebel Dilla	Jl. Letjend Suprapto Sukowati No.119, Ponorogo	-7.84445	111.46836	8	
+Suroto Mebel	Jl. KH Hasyim Asyari No.32, Tulungagung	-8.05126	111.86715	8	
+Jaya Karya Mebel	Jl. Rm. Said, Karanganyar	-7.60833	110.96935	8	
+Zikri mebel lamongan	Jl. Basuki Rahmat No.24, Lamongan	-7.12111	112.40903	8	
+Eka Elektronik Dan Mebel	Jalan Raya, RT.5/RW.2, Malang Kabupaten	-8.29290	112.42532	8	
+Jati Utama II Mebel	Jalan Wonoasri 23, Madiun Kota	-7.62647	111.54458	8	
+Mebel Samsuri	Jl. Urip Sumoharjo, Ponorogo	-7.86506	111.46574	8	
+Jayandaru Mebel	Jl. Simp.Piranha Atas No.33d, Malang Kota	-7.93183	112.63647	8	
+Wito Mebel	Jl. Mergan Lori, Malang Kota	-7.98699	112.61597	8	
+Mebel Sofa Jati Pati	Jl. K. H. Wahid Hasyim No.13, Pati	-6.75514	111.03703	8	
+Mebel Krisna Indah	Jl. Raya Dandong No.7c, Blitar	-8.06403	112.07278	8	
+mebel barokah	Jl. Sunan Kalijaga, Malang Kabupaten	-8.12861	112.61433	8	
+Mebel bagusan, springbed, kasur	Jalan Pemuda 1, Mojokerto	-7.52278	112.55678	8	
+Mebel Sumberjati	Jalan Mahakam No.33&46, Gg. Klapan, Lumajang	-8.14082	113.23315	8	
+Mebel Duo Anisaa	Jalan Diponegoro, Malang	-7.83313	112.69673	8	
+Dewi Mebel	Jalan Akordion 154, Malang	-7.93085	112.61407	8	
+Mebel Madani	Jl. Asahan, Malang Kota	-7.96045	112.63761	8	
+Mebel Shonia	Jl. Raya Kediri - Pare No.21, Kediri Kabupaten	-7.78841	112.11505	8	
+Toko Mebel Dan Etalase Pratama	Jl. Raya Kerep, RT.01/RW.01, Kediri Kabupaten	-7.71065	111.96830	8	
+Setia Budi Mebel	Jl. DR. Setiabudi No.19, Kediri Kota	-7.81854	112.01093	8	
+Sumber Mebel PT	Jalan Jenderal Basuki Rachmad 24,Kampungdalem,Tulungagung	-8.06384	111.90272	8	
+Mebel jati indah	Jl. Cisadane No.26, RT.2 rw7, Blitar	-8.08740	112.16328	8	
+Mebel Sri Mulya	Jl. KH Hasyim Asyari No.149, Tulungagung	-8.05215	111.86706	8	
+Toko Nusantara Mebel	Jl. Barito No.9, Blitar Kota	-8.09322	112.16138	8	
+Mebel Mas Agung	Jl. KH Ahmad Dahlan No.26, Malang Kota	-7.98477	112.63492	8	
+mebel sumber jati	Jl. Terusan Wisnu Wardana, Malang Kota	-7.96762	112.66396	8	
+Ammar Mebel	Jl. Danau Batur No.10, Jembrana	-8.37081	114.61378	8	
+Toko mebel ekonomi	Jalan Raya Teuku Umar 18e, Bangkalan	-7.04023	112.74052	8	
+Toko MebeL BHINEKA	Jl. Rajawali No.56, Sidoarjo	-7.39246	112.76254	8	
+Karunia Mebel	Jalan Gemblongan 45, Surabaya	-7.25402	112.73707	8	
+Toko Sejahtera Abadi Mebel	Jl. Setia Budi No.10, Madiun Kota	-7.63518	111.54634	8	
+Asri Mebel Kitchen Set	Jl. Raya Sawahan, Karanganyar	-7.57288	110.90541	8	
+Mebel Fadillah	Jl. Brantas, Jombang	-7.56203	112.36499	8	
+Kharisma mebel	Jalan Slamet Riyadi 63, Lumajang	-8.12818	113.21539	8	
+Mebel Sumber Jati	Jl. Warujayeng - Nganjuk No.RT02 / RW.02	-7.65746	111.95979	8	
+Faziero Mebel	Jl. Raya Dampit-Lumajang, RT.2/RW.2	-8.18578	113.06979	8	
+Mebel Pelita Malang	Jl. Raya Jetis No.85, Malang Kabupaten	-7.91825	112.58981	8	
+Toko Mebel Hasil Sejati	Jl. Urip Sumoharjo No.70, Ponorogo	-7.86513	111.46626	8	
+Terang Mebel Ketapang	Sebelah Timur Pasar Sapi, Sampang	-6.89569	113.27652	8	
+Monaco Mebel	Jl. Basuki Rachmad No.61, Tuban	-6.89988	112.06245	8	
+Indo Jaya Mebel	Jl. Raya Panglima Sudirman Ruko No.5, Probolinggo	-7.76101	113.23293	8	
+Jembatan Emas Mebel	Jalan Lebak Jaya Utr Iv A/1, Surabaya	-7.23821	112.77964	8	
+Karunia Mebel	Jalan Raya Bligo 52, Sidoarjo	-7.48245	112.71578	8	
+Mebel Akur Jaya	Jl. Bulu Sidokare No.568A, Sidoarjo	-7.46052	112.72522	8	
+Toko Mebel 3 Sekawan Licin	Jl. Raya Lijen No.32, Banyuwangi	-8.19210	114.26587	8	
+Mebel Anugerah Jaya	Jl Kedundung Randu Gede selatan Graha Poppy, Mojokerto	-7.42749	112.37401	8	
+Mebel Anugerah Jaya	Jl Kedundung Randu Gede selatan Graha Poppy, Mojokerto	-7.45822	112.44836	8	
+Central Mebel Wonogiri	Klemut, RT.01/RW.07, Wonogiri	-7.80540	110.95705	8	
+Gianni Mebel Surabaya	Jalan Bukit Darmo Boulevard 10d, Surabaya	-7.28277	112.68300	8	
+Mebel Karya Mandiri	Unnamed Road, Tulungagung	-8.14286	111.86164	8	f
+Mebel Yudi Purnomo	Jl. Ikan Tombro Gg. Trabasan No.19, Malang	-7.92508	112.63338	8	
+Prima Jaya Mebel	Jl. Letjen S Parman No.35, Banyuwangi	-8.23956	114.35596	8	
+Pusat Mebel UD Budi Lestari	Jalan Raya Danyang 79, Ponorogo	-7.79497	111.45125	8	
+Mebel SKK	Jl. Ikan Piranha No.39, Malang Kota	-7.93540	112.64294	8	
+Toko Mebel Sono	Jl. Kertanegara No.3 103, Malang Kabupaten	-7.89030	112.66766	8	
+Andini Mebel	Jl. Cempaka No.55, Jember	-8.15560	113.68237	8	
+Toko Mebel Barokah	Jl. Raya Kalirungkut No.138, Surabaya	-7.32041	112.76956	8	
+Mebel Mbach Jenggot	Jalan Raya, Kudus	-6.73640	110.91351	8	
+Pacific Mebel	Jl. Brigjend Slamet Riadi No.13, Malang Kota	-7.97329	112.62878	8	
+Mebel Berlian	Jl. Segaluh Indah No.07, Malang Kabupaten	-8.21401	112.74660	8	
+Terang Mebel Ketapang	Sebelah Timur Pasar Sapi, Sampang	-6.91123	113.31206	8	
+Aneka Mebel	Jalan Joyoboyo 75, Kediri	-7.82042	112.01865	8	
+Cahaya Indah Mebel	Semarang St No.107, Surabaya	-7.24782	112.73286	8	
+Produsen Rumah dan mebel dari bahan Kayu jati	sengonwetan, Grobogan	-7.12500	111.18184	8	
+Citra mebel sidoarjo	citra mebel sidoarjo, kadelesan	-7.46971	112.70731	8	
+Toko kasur dan mebel Asri	Ds Karangtalun Kec Kalidawir, Tulungagung	-8.18803	111.97127	8	
+Mebel Nur Djaya	Jl. Raya Sawojajar No.8A, Malang Kota	-7.97890	112.65423	8	
+Mebel Sanjaya Pare	Ruko de Villa, Jl. Dr. Sutomo, Kediri Kabupaten	-7.76328	112.17051	8	
+Kartika Mebel	Jl. Gajah Mada No.20, Sidoarjo	-7.45251	112.71754	8	
+Mebel Almari Kota Malang	Jl. Raya Cemorokandang, Malang Kota	-7.97455	112.67311	8	
+Prima Mebel	Jl. Blimbing Indah Selatan IX No.157, Malang Kota	-7.94177	112.65459	8	
+Aneka Mebel	Jl. Tanjung No.104, Blitar	-8.10164	112.15267	8	
+Toko Mebel Sinar Baru	Jalan Garuda 42, Sidoarjo	-7.38880	112.76057	8	
+Mebel Sinar Mutiara	Jalan Letjend Suprapto, Kebonsari, Jember	-8.18191	113.70325	8	
+Hartono Mebel	Jl. Raya Krian No.167, Sidoarjo	-7.40319	112.58695	8	
+Kharisma Mebel	Kharisma meubel Jl. Raya Pati - Tayu, Gatelan, Sukoharjo, Ke	-6.79674	111.05270	8	
+Agung Mebel	Jl. Gatot Subroto No.35, Jembrana	-8.35997	114.62057	8	
+Mebel Purnama Jaya	Jl. Merdeka No.76, Jombang	-7.63808	112.30093	8	
+Asia Mega Mebel	Jalan Manukan Tama Bl 12-H/17, Surabaya	-7.26007	112.66767	8	
+Fathoni mebel Jepara	Surabaya	-7.33752	112.70538	8	
+Toko Mebel Karunia Sejahtera	Jalan Kapas Krampung 62, Surabaya	-7.24858	112.75789	8	
+Sari Indah Mebel	Jalan Gemblongan 33, Surabaya	-7.25390	112.73695	8	
+Servis dan pemesanan aneka furniture Mebel Anugrah	Mojokerto Kabupaten	-7.52286	112.55060	8	
+Kharisma Mebel	Kharisma meubel Jl. Raya Pati - Tayu, Gatelan, Sukoharjo, Ke	-6.76928	111.03642	8	
+Hik Massaty Mebel Cafe Jowo	Jl. Ahmad Yani rt 8/rw 8, Karanganyar	-7.58679	110.92773	8	c
+Mandiri Swakarya Mebel	Perumahan Wisma Tropodo AD/12, Jl. Aster, Sidoarjo	-7.35646	112.75964	8	
+Mebel Sahabi	Stand BUMDES, Jl. KH. Ahmad Dahlan No.18, Sidoarjo	-7.45607	112.67330	8	
+Mebel Quick	Jl. Balaikota No.14, Pasuruan	-7.64295	112.91096	8	
+Sumber Mebel Slorok	RT.002/RW.002, Blitar	-8.04615	112.24564	8	
+Permata Mebel	Jalan Veteran 143, Gresik	-7.17843	112.64998	8	
+Serbaguna Mebel	Jalan Sidoarjo 141	-7.42624	112.58929	8	
+Mebel Rifky Jaya lamongan	Jln Pucuk - Suroboyo\nTimur Balaidesa Jirapan Masaran Sragen, Sragen Kulon	-7.50979	110.98296	8	
+Mebel Jati Jepara	Jalan Muria 21, Kediri	-7.76632	112.19553	8	
+Fitri Mebel	Dukuh Setro Rawasan II No.7, Surabaya	-7.23640	112.77599	8	
+Jaya Mebel Kayu	Jalan Balas Klumprik, Surabaya	-7.33075	112.68451	8	
+Barokah Mebel	Jalan Bumi Indah 58, Surabaya	-7.26279	112.67336	8	
+Budi Jaya Mebel	Jl. Letjend Suprapto No.29, Kediri Kota	-7.82215	112.02764	8	
+Mebel blora	sindu jati mandiri, Blora	-7.21477	111.38971	8	
+Mebel Jaya Mulya	Jl. Raya Karanglangit, RT.3/RW.1, Lamongan	-7.10255	112.37259	8	
+Mebel Lukman	Jl. Tapaksiring No.21, Malang Kota	-7.96299	112.62852	8	
+KING AKOR Raja mebel Sragen	Sragen	-7.43333	111.03300	8	
+Suwondo mebel kayu jati	jln ngenul km 2, Ngesong	-7.01425	112.00295	8	
+Van Mebel Blitar	RT.1/RW.1, Pulerejo, Sukorejo, Kec. Sutojayan, Kabupaten Bli	-8.17505	112.23373	8	
+Sampurno Jati Mebel Miru	Jalan Madegondo 9, Lamongan	-7.06431	112.27453	8	
+Mebel Marsedes	Jalan Raya Gondang, Tulungagung	-8.06299	111.85293	8	
+Mebel Bojonegoro	Jalan Letda Mustajab 1, Bojonegoro	-7.16174	111.88409	7	
+mebelmegah.sda	Jalan Jati Raya No. 26, Sidoarjo	-7.37737	112.70802	7	
+Mebel Jepara Furniture	Jl. Raya Penataran, Blitar	-8.05753	112.20300	7	
+Muji Jaya Elektronik and Mebel	Jl. Raya Wringinanom No.34, Gresik	-7.39546	112.53001	7	
+Anugrah Mebel	Jalan Mojosulur, Mojokerto Kabupaten	-7.52262	112.54668	7	
+Mebel anak jepara	Jl. Ds.Tanjung Kalang Ngronggot Nganjuk	-7.71546	112.03914	7	
+MEBEL DENY	Jl. Raya Sukodono, Sidoarjo	-7.40241	112.67285	7	
+Mebel Candra	Jalan HOS Cokroaminoto 57, Kediri	-7.82260	112.02065	7	
+Hokky Galery Furniture Blora,mebel Kayu Jati TPK Blora Pilihan	Blora	-6.97897	111.43423	7	
+Mebel Matrix	Jl. MT Haryono Bago, Tulungagung	-8.07133	111.91631	7	
+Dhoni Elektronik Mebel	Jl. Adil Makmur Krajan, RT.8/RW.2, Madiun	-7.75488	111.52312	7	
+Indra Mebel Pare-Kediri	Jalan Pjka 20C, Kediri	-7.82755	112.01154	7	
+UD. Sari Agung Mebel official	Jalan Laksda Adi Sucipto 61, Jombang	-7.55000	112.23299	7	
+Mebel Joko Santoso Group	jl.sukoharjo-songgorunggi Utara lampu merah\nKepuh,Nguter su	-7.73210	110.91492	7	
+Lintang al fatih mebel ponorogo	jalan randu alas \ndemangan rt02rw02 karanglo kidul, Ponorogo	-7.86508	111.45168	7	
+Arkha Mebel Lodoyo	RT 3 RW 4 Jingglong Sutojayan, Blitar	-8.16345	112.24126	7	
+Mebel Cell	Jl. Pramuka Jl. Sunan Drajat No.02, Tuban	-6.89670	112.04649	7	s
+RONI MEBEL		-8.25934	113.55570	7	
+Mebel Sofa Murah Sidoarjo | Toko Mebel Anugrah Jaya	Jl. Gajah Mada No.205, Sidoarjo	-7.45970	112.71767	7	
+Ardana Djaja Mebel	Ds. Maron Dsn Kampung Tengah RT 03 RW 08 Kec. Kademangan	-8.18435	112.04048	7	
+Rins mebel	Jalan Wilis timur smpn 2, Nganjuk	-7.61158	111.91592	7	
+Mebel Putra Jaya	Jalan Letjen S Parman, Nganjuk	-7.60833	111.88757	7	
+Putra Mebel	Jalan Suryo Kusumo, Kudus	-6.82649	110.87480	7	
+Mebel H. Mualim	Jl. Tileng Tatsewu, Kecamatan Grobogan	-7.03800	110.95110	7	
+Mebel Sejati	Jalan Raya Sukowati 190, Sragen	-7.42810	111.01846	7	
+Sentral Mebel	Jalan KH Agus Salim 17, Malang	-7.98448	112.63376	7	
+Toko Elektronik Murah 62 Furniture Mebel	Jalan Raya Mojoagung 191, Jombang	-7.57050	112.34570	7	
+Griya Sofa Lestari Mebel & Elektronik	Jalan Ahmad Yani 54, Ngawi	-7.41111	111.44344	7	
+Kusuma Mebel	Jalan Kedondong 8, Sidoarjo	-7.47845	112.67663	7	
+Mebel Mulyo	No 1b, Ruko Taman Pondokjati Blok A, Sidoarjo	-7.36591	112.69568	7	
+Jasa Mebel & Furniture Pintu Rohmat Surabaya	Jalan Raya Taruna 44, Sidoarjo	-7.36941	112.71230	7	
+Mebel Atika	Jalan Ir Anwari 24, Sidoarjo	-7.34630	112.69771	7	
+Furnimart Mebelindo Sakti PT	Jalan Raya Kepatihan Ruko Gading Mutiara Permai Bl AC/ 1-3, Gresik	-7.23737	112.60416	7	
+Mebel Kertajaya Raya	Kertajaya Raya 11, Surabaya	-7.27705	112.75096	7	
+Mebel Djaja Abadi	Jl.Gemblongan 52-54A, Surabaya	-7.25208	112.73814	7	
+Mebel Jaya Makmur 2	Jalan Urip Sumoharjo 1, Lamongan	-7.09395	112.33089	7	
+Surabaya Mebel	Jln. Gemblongan 55A, Surabaya	-7.25343	112.73705	7	
+Apollo Mebel	Jalan Kapten Kyai Ilyas 6, Lumajang	-8.13045	113.22397	7	
+Mebel Gajah Mada	Jalan Gajah Mada 8, Jember	-8.20447	113.61174	7	
+Mulyosari Mebel	Raya Mulyosari 238	-7.26718	112.79633	7	
+Attalah mebel	Blitar	-8.19497	112.05010	7	
+mebelmegah.sda	Jalan Raya Jati 26, Sidoarjo	-7.44552	112.69382	7	
+Mebel Dusun Beru	Grobogan	-7.17955	111.22520	7	
+Manunggal mebel	Jalan Raya Danyang 29, Grobogan	-7.10901	110.91186	7	
+Aditya mebel	dsn.sumber asri rt.02/04 ds jeblog, Blitar	-8.12295	112.25674	7	
+mebel online soloraya	sabrang pojok mojogedang karanganyar	-7.56681	111.01534	7	
+Mebel Putra Jaya	Jl. Letjen S. Parman, RT.01/RW.06, Nganjuk	-7.60278	111.88852	7	
+Mebel Randu Agung	Jl. Kalibrantas No.62, Blitar	-8.09042	112.16204	7	
+Mebel Cendana	Jl.Sumberyudho Desa Cendono kecamatan Purwosari kab Pasuruan	-7.76154	112.73693	7	
+Mebel Panji Laras	Jl. Dewi Sartika, Batu	-7.88196	112.53564	7	
+Toko Mebel Anugrah	Surabaya	-7.24877	112.75941	7	
+Mebel Murah malang	Jalan Raya Suwaru 6, Malang Kabupaten	-8.20759	112.61201	7	
+Sahabat Mebel Tulungagung	Jl. Pangeran Diponegoro No.26, Tulungagung	-8.07192	111.90173	7	
+Mebel Cendana	Jl.Dusun Sumberyudho, RT.6/RW.2, Pasuruan	-7.75581	112.69298	7	
+Ilham Mebel	Jalan Purwodadi Semarang 20, Grobogan	-7.07463	110.88531	7	
+Mebel H. Hadi Ridwan Polotan	Probolinggo	-7.81945	113.22123	7	
+Mebel 72	kantor pos, Jl. Bupati Ismail No.72, Jombang	-7.69209	112.27077	7	
+Warung MEBEL	Ds. Dsn. Wringinpitu RT08/03 Kec. Mojwarno, Jombang	-7.59488	112.32912	7	
+Mebel UD Maju Jaya	Jl. Raya Pertigaan Nyorondung, Ds Basanah - Tanah merah - Ba	-7.03250	112.74400	7	
+sahabat.mebel.tla	Jalan Diponegoro 26, Tulungagung	-8.06962	111.90163	7	
+Mebel Angkasa	Pekulo, srono, Banyuwangi	-8.36657	114.23151	7	
+Mebel Sinar Terang Aluminium	Unnamed Road, Tuban	-7.09499	112.14397	7	
+Maha arka mebel	jl laras liris gang kali wungu tumengungan lamongan	-7.11644	112.41441	7	
+Azzara jaya mebel	Malang	-8.26591	112.42541	7	
+Toko Mebel Wijaya	jl raya no 122 Gudo Jombang	-7.55000	112.23299	7	
+Mebel Bang Hasyim	Jl. Bondowoso - Jember Candijati	-8.10730	113.75503	7	
+Maha arka mebel	jl laras liris gang kali wungu tumengungan lamongan	-7.11797	112.41608	7	
+mebel murah malang	Jl. Raya Arjowinangun No.26 f, Malang Kota	-8.03762	112.63762	7	
+Putra Mebel Solo	Mipitan, RT.02/RW.36, Surakarta	-7.54715	110.85912	7	
+Grosir Mebel Jombang	Jalan Gus Dur 24, Jombang	-7.54379	112.21775	7	
+Ud.mebel mandiri express	ANDIK FURNITURE, Blitar Kabupaten	-8.18958	112.27852	7	
+Landung mebel	Wonorejo RT 11, Kedawung, Sragen	-7.47930	111.00875	7	
+Mitra Mebel & Furniture	Jl. Pb. Sudirman No.4, Kediri Kabupaten	-7.76826	112.19508	7	
+JATI NIAGA mebel	Dusun Sukorame 1, Blitar	-8.18237	112.30592	7	
+Jaya Abadi Mebel	cakraningrat, Blitar	-8.17612	112.21755	7	
+MEBEL WETA	Keboncandi Gondang Wetan Pasuruan	-7.64077	112.90669	6	
+Difa Sejahtera Mebel	Perum Saptoraya 12, Malang Kabupaten	-7.93720	112.69457	6	
+Ilham Mebel	Jalan Purwodadi Semarang 20, Grobogan	-7.08333	110.89999	6	
+UD. Aldi Mandiri Mebel	Jalan Raya, Gresik	-6.98801	112.50232	6	
+DPJ Mebel Surabaya Group	Jl. Demak No.114-116, Surabaya	-7.25195	112.72070	6	
+Mebel Al Mubarok	Jalan Janti 20, Jombang	-7.55845	112.29464	6	
+Mebel Ngabenrejo	Grobogan	-7.03780	110.92567	6	
+Berkah jaya mebel	Sutojayan, Blitar, Indonesia	-8.18003	112.23615	6	
+Hanggara Loso Mebel "Mulyo Joyo"	Putatsari Rt 03 Rw 03 Kec. Grobogan	-7.02502	110.95634	6	
+UD Mebel Bang Makruf	Desa Ngilo Ilo, Kecamatan Slahung Kabupaten Ponorogo	-7.86492	111.46671	6	
+Mebel Wijaya Malang	PANDAN LANDUNG MALANG	-7.97170	112.58459	6	
+Galleryan Mebel	Jl. Damaran, Blora	-6.97196	111.48345	6	
+Furnimart Mebelindo Sakti PT	Jalan Raya Kepatihan Ruko Gading Mutiara Permai Bl AC/ 1-3, Gresik	-7.23626	112.60725	6	
+Mebel Agung Blitar	Jln.Penataran Kec.Nglegok, Blitar	-8.01568	112.21246	6	
+Dhoni Mebel	Jl raya Ketawang dolopo madiun	-7.75288	111.51318	6	
+Toko mebel Istana Dhaha	Jln Raya Kediri - kertosono km 5, Kediri Kabupaten	-7.76317	112.02844	6	
+Cahaya Furnitur-085799004412JasaJual Pembuatan Furniture Mebel Jati Di	pati	-6.75218	111.02522	6	
+Mebel bung tomo talang	Jalan Taman Safari II 4, Pasuruan	-7.74335	112.67595	6	
+Karya Jati mebel ukir jepara	Jalan Rimba Darma 6, Madiun	-7.62493	111.53094	6	
+Ud Putra Indah Mebel	Tuban	-7.03267	111.99424	6	
+Mebel Orlando	dusun Krajan desa maron rt 01 rw 04 kec. kademangan ( Mebel , Blitar	-8.19768	112.04887	6	
+Surya Mebel	Jalan Brigjend. Katamso, Grobogan	-7.08062	110.91251	6	
+Lancar Jaya Mebel	RT.02/RW.03, Nganjuk	-7.70757	112.03792	6	
+MJA Interior and Mebel HPL	Jl. Kalipait, Banyuwangi	-8.53767	114.28607	6	
+UD Jaya Giri Mebel	RT./Rw/RW.002, Blitar	-8.17143	112.30501	6	
+UD. Riska Jaya Mebel	Sumenep	-6.97519	113.79469	6	
+Suji mebel	jalan lokasi	-8.22053	112.04926	6	
+Yanto mebel	Alamat:desa awar-awar, kecamatan asembagus, kabupaten situbo	-7.75981	114.22395	6	
+Mebel Surya Mandiri	Jalan Raya Jati 70, Sidoarjo	-7.46570	112.71925	6	
+ALdi Furniture/Mebel	Jl.Gatutkaca Gondanglegi , Kec.Sutojayan , Kab.Blitar , Jawa	-8.17818	112.21529	6	
+Karya Jati mebel ukir jepara	Jln. Rimba dharma no 8, Madiun	-7.62352	111.52357	6	
+UD Mebel Barokah Jati	Jalan Raya, Gresik	-6.96368	112.38281	6	
+UD Gebang Mebel	Jl. Dusun, RT.02/RW.02, Jombang	-7.62730	112.25492	6	
+SUS Mebel Jati Super	Blitar	-8.18617	112.29807	6	
+Ega putra mebel	jingglong, Blitar	-8.18976	112.21677	6	
+Unggul Batako & Mebel	Jalan Raya Jenangan 2, Ponorogo	-7.80376	111.33134	6	
+Sariwangi Mebel	Jalan P B Sudirman 55, Jembrana	-8.35889	114.63895	6	
+Mebel Makmur Barokah	Jalan Pucang Sewu III, Surabaya	-7.28462	112.75080	6	
+Jaya Giri Mebel	Blitar	-8.18081	112.30006	6	
+Mebel Rizki Pratama	Perum Cluster Segaran Indah Gg. Mangir Kav 07, Malang Kabupaten	-8.03150	112.62435	6	
+Persaudaraan jati mebel	Gandu Kel., Bagor, Nganjuk, Indonesia	-7.59310	111.87775	6	
+Mebel Arjuna	Jalan Raya Tondano 21, Malang	-7.97122	112.66106	6	
+GO Distrindo Mebel official	Fullerton Place Citraland, Surabaya	-7.29963	112.64535	6	
+UD. Riza Jaya Mebel	Jl. Yos Sudarso, RT.3/RW.7, Jombang	-7.59605	112.31694	6	
+mekar sari furnitur mebel & elektronik	dsn. Banjardowo RT 04 RW 05 sembungharjo \nkec Pulo kulon ka	-7.07128	110.88148	6	
+Rumah Kayu Tua & Mebel Tua Jawa Timur	Jalan Jabal Nur 53, Malang	-8.03817	112.66499	6	
+Mebel putranur Metatu Benjeng Gresik tlfon wa 085100720497	MTs Negeri Gresik, Jalan Raya Metatu 31	-7.22090	112.49741	6	
+Permata Mebel Bedali	ds bedali kec ngancar kab kediri jawatimur, Kediri Kabupaten	-7.96666	112.13251	6	
+Endah Jati Mebel Ponorogo	Mlancar gegeran sukorejo, Ponorogo	-7.80942	111.40636	6	
+Mebel Aneka Jaya	Jl. Soekarno Hatta No.69, Kediri Kabupaten	-7.80655	112.03529	6	
+Toko RAHAYU Mebel	Jl. Pajajaran No.23, Madiun	-7.61386	111.51756	6	
+Toko Mebel Wonodadi	Jl Raya Gambar Wonodadi ( Barat Puskesmas Wonodadi ), Blitar	-8.04997	112.00784	6	
+MebelOke	Jalan Wonorejo 35, Surabaya	-7.27261	112.66386	6	
+Mebelindo Furniture	Jalan Sunan Drajat, Lamongan 62264, Indonesia	-6.88236	112.38737	6	
+Mebel Kalingga decorasi	Jalan Gatot Subroto 1, Pasuruan	-7.63891	112.87984	6	
+Quality Mebel	No. 1-7 BG Junction Upper Ground Unit UG-B42-B45, B47, JL. B, Surabaya	-7.25544	112.73389	6	
+Toko Mebel Sido Dadi	Pranan, Polokarto, Sukoharjo Regency, Central Java, Indonesi	-7.62734	110.86948	6	
+Agus Mebel Furniture	Kalidawir	-8.17180	111.95457	6	
+Mebel mas narmo	Darungan, Doko	-8.05729	112.37569	6	
+Mebel Mangaran Jember	Jember	-8.23256	113.63280	6	
+Outlet Sprei Mebel Broto	JL raya No.112-114, Jombang	-7.62840	112.18887	6	
+Jatimulya mebel	Unnameb rood, Bangkalan	-6.94379	112.90344	5	
+Mebel Mulia Kebonsari	Jalan Letjen Suprapto 50, Jember	-8.18032	113.70287	5	
+Workshop Wijaya Sejati Mebel	Jl. Nasional Blora - Cepu No.km 10	-6.98437	111.49855	5	
+Mebel SL Furniture Interior Design	Jember	-8.31365	113.60493	5	
+Mebel Makmur	Jl. Jawa No.398, Situbondo	-7.72912	113.68986	5	
+Anugerah Mebel	Jalan Urip Sumoharjo 95, Ponorogo	-7.86521	111.46692	5	
+Permata Mebel	Jl. Panjaitan, Jember	-8.17825	113.70617	5	
+Mebel Murah Blitar	Jalan Raya 11, Blitar Kabupaten	-8.06208	112.06435	5	
+Sonagi Art and Mebel	Ds. Arumanis Wung Wung Rt. 03/01, Pati	-6.80159	111.22250	5	
+Mandiri Jaya Mebel	Ds, Tulungagung	-8.18265	112.02795	5	
+Langgeng Mebel	Ds Kepuhrejo Nganru 165, Tulungagung	-7.99134	111.93849	5	
+Mebel UD Kartika JAYA	Kediri Kabupaten	-7.81436	112.29814	5	
+Anugrah Mebel Singosari	Dsn Kreweh, RT.18/RW.05, Malang Kabupaten	-7.86019	112.64096	5	
+Madinah Mebel	Jalan Panglima Sudirman 29, Bojonegoro	-7.15169	111.88070	5	
+Mebel Berkah	Jl. Hayam Wuruk, Jember	-8.18576	113.66357	5	
+Aladin Mebel	Perumahan Bumi Mulyo Permai No.12a blok B1, Sidoarjo	-7.48908	112.69311	5	
+Ars Mebel	Jl. Raya Sragen - Balong, RT.01rw/RW.02, Karanganyar	-7.53760	111.11740	5	
+Mebel indah	jl solo sragen km 10 sroyo jaten karanganyar	-7.56652	110.87522	5	
+Anindha MEBEL	jalan raya kepak morang, Madiun	-7.67302	111.70319	5	
+Zidni Barokah Mebel	Jl. Karang Asem RT.005 RW.010 Desa Badas Kec. Badas Kab Kedi	-7.73070	112.20104	5	
+mebelsadinberkahmadiun	desa morang RT 10 RW 05 kecamatan kare kabupaten madiun	-7.67159	111.70305	5	
+Mebel Jati Premium Malang	Jalan KH Amir RT5 RW7 Ngembal Wajak, Malang	-8.12775	112.72547	5	
+Lestari MEBEL	desa maron kec.kademangan, Blitar	-8.14718	112.14281	5	
+Margono mebel	Megulong sumber, Rembang	-6.75183	111.34409	5	
+Plaza Mebel	Jl. Kertajaya No.6, Surabaya	-7.27752	112.75066	5	
+Sumber Rejeki mebel	Kalidawir Kel., Kalidawir, Tulungagung, Indonesia	-8.17757	111.98331	5	
+Mebel Cilacap	No. 58 Dsn.Kroyo, RT./RW/RW.002/003, Tulungagung	-8.17877	111.78618	5	
+Mebel UD. KIROM JAYA	Jl. Teratai, Loji, Banyuwangi	-8.20957	114.34820	5	
+Daffa Putra Jati Mebel	Jalan Desa Kemasan 1, Sukoharjo	-7.66089	110.88329	5	
+Anugerah Mebel	Jl. Gemblongan No.65, Surabaya	-7.25308	112.73666	5	
+Ryan Mebel	Jl. Kali Porong, Pakunden, Blitar	-8.09720	112.14938	5	
+Surabaya Mebel	BG Junction, Jl. Bubutan Lt 1, Surabaya	-7.25443	112.73344	5	
+Mebel Arois 1 Sumende	Jl. Taman Utara Jl. Ir. Anwari No.87, Sidoarjo	-7.34649	112.69765	5	
+Pratama mebel Furniture	biru kedungupit sragen	-7.37117	111.01806	5	
+Anugerah Mebel Singosari	Ds Gunungrejo, dsn Kreweh RT 18/RW 05 Singosari, Malang	-7.84513	112.61214	5	
+Mebel Lestari	Jl. Raya Ngawi - Caruban, RT.01/RW.01	-7.46315	111.60740	5	
+Mebel cak kasiadi	Bulu-bulusari, Pasuruan	-7.58161	112.67950	5	
+Azka Jaya Mebel	Suruhwadang	-8.20092	112.10632	5	
+Warna Mebel	Jl.Gatot Subroto (Depan SPBU Sedayu), Malang Kabupaten	-8.17250	112.68401	5	
+Mebel Tombro	Jalan Ikan Tombro 7c, Malang	-7.92608	112.63396	5	
+Susana Mebel	tasikmadu, watulimo, Trenggalek	-8.05000	111.71700	5	
+Mebel Sujak Al-Baroqah	Jalan Gubernur Suryo 6, Probolinggo	-7.75960	113.20662	5	
+Erha Mebel Jepara	Jl. Semarang 105 Surabaya, East Java, INDONESIA. - Jl. Semar	-7.25210	112.72902	5	
+Say Mebel	Jl. Arief Rahman Hakim, Jombang	-7.53762	112.25410	5	
+Puspita Mebel Kunduran	Blora	-7.05091	111.23193	5	
+MEBEL Sarinoto	mebel sarinoto, Sidoarjo	-7.47990	112.64828	5	
+Toko Mebel Kudus Jaya	Blora	-7.05008	111.24371	5	
+Toko Sumber Lancar Barokah Mebel	Komplek Mebel, Pasar Pahing, Jl. Cendana, Kediri Kota	-7.82353	112.02208	5	
+Sasa Mebel & Elektronik	Wates, Blitar	-8.10000	112.14999	5	
+Kiki Jaya Elektronik & Mebel	Jalan Raya Pati Kudus 88	-6.80978	110.92265	5	
+Yugik Mebel	Unnamed Road, Blitar	-8.23911	112.03622	5	
+Masrone mebel	Sukorejo Kel., Sutojayan, Blitar Kabupaten, Indonesia, Lodoyo	-8.17404	112.24445	5	
+UD Cahaya MEBEL	RT 05, RW 01, nduren ganden Masaran, munjungan	-8.30230	111.55322	5	
+Wiraswasta mebel jati murni	bogem grogol diwek jombang	-7.60367	112.25644	5	
+Mebel Barokah	DESA MARON KEC.KADEMANGAN kab.BLITAR	-8.14718	112.14281	5	
+Pabrik Mebel Minimalis	Perumahan Graha Kembangan Asri, Jl. Merak II Blok G22, Gresik	-7.15667	112.61203	5	
+Mebel Berkah Jaya	Kebon Jl. Nyiur No.02, Blitar	-8.20014	112.24015	5	
+Hasan Mebel Pasuruan	jl gelonggong, Pasuruan	-7.63091	112.86867	5	
+Mebel Berlian Jaya Minimalis Furniture Jepara	Wisma Sidojangkung Indah 26, Gresik	-7.27824	112.57449	5	
+Mebel abadi jaya furniture	Lumajang	-8.12312	113.21658	5	
+Mebel jati minimalis	Jalan Sultan Agung 73, Pasuruan	-7.66254	112.90417	5	
+D'Rama Mebel	Dsn. Jengglung RT.03/RW.01, Ds. Jengglungharjo, Kec. Tanggun, Tulungagung	-8.27752	111.90884	5	
+Hazis mebel	Jl. Solo-Karang Anyar/Jalan Solo-Tawang Mangu No.7, Sukoharjo	-7.57182	110.87962	5	
+Permata Mebel malang	Permata Regency 1, Malang Kabupaten	-7.89700	112.60773	5	
+Krisnajaya mebel	ganggang malang tanggulangin, Sidoarjo	-7.48642	112.81226	5	
+Mutiara Jati Mebel	Grobogan	-7.03567	110.95367	5	
+Mebel abadi jaya furniture	Lumajang	-8.15360	113.21868	5	
+Mebel Galih Jaya Mandiri	jln.klampok rt:01 rw:05 kec.singosari kab.malang maps:meubel, Malang Kabupaten	-7.89255	112.66692	5	
+Mebel Lokal	Ds. Pekalongan Rt 06/04 Batealit Jepara, Sukoharjo	-7.58333	110.89999	5	
+Mebel Hidayah	Jalan Raya Solo-Ngawi KM 21 ( Depan Pasar Sidolaju)	-7.38353	111.26904	5	
+Mebel Hidayah	Jalan Raya Solo-Ngawi KM 21 ( Depan Pasar Sidolaju)	-7.37452	111.22169	5	
+Mebel Mustika	Jl. Agus Salim No.100, Batu	-7.88135	112.52959	5	
+Putra putri mebel	Ngrejo Kel., Tanggung Gunung, Tulungagung, Indonesia, Campurdarat	-8.26056	111.87254	5	
+Putra Jaya Mebel	Malang Kota	-7.97956	112.68382	5	
+UD.DIVA PUTRA jaya mebel	ds dukoh kidul kec ngasem, Bojonegoro	-7.23702	111.76327	5	
+UD Mebel Mulia	Jalan Raya Kanor-Sumberrejo	-7.15464	112.00394	5	
+Warna Mebel	Jl.Gatot Subroto (Depan SPBU Sedayu), Malang Kabupaten	-8.12253	112.67223	5	
+Billion JAYA Mebel	Jln Singajaya Bendosewu Talun, Blitar	-8.12103	112.27168	5	
+Kashimura Mebel Sragen	Jalan Raya Grompol, Sragen	-7.49223	110.92627	5	
+Mebel Amergi Sae	Jalan Raya Mantup 6, Lamongan	-7.18029	112.39391	5	
+mebel indah	Jl. Sumber Cendana Ketetang, Bangkalan	-7.15962	112.85519	5	
+Mutiara Jaya mebel	Jombang	-7.59745	112.32872	5	
+Nur Mandiri Mebel	Jl. Margomulyo\n, Blitar	-8.18384	112.25934	5	
+Sanoedin Servis Mebel	Sumberjo, RT.02/RW.02, Banyuwangi	-8.28820	114.11447	5	
+Putra Jati Mebel	trisula, Blitar Kabupaten	-8.26932	112.37061	5	
+Gaprang Mebel	Desa Gaprang, Gang Gajah Makmur RT.3/RW.4, Sananwetan, Blitar	-8.11446	112.18946	5	
+Elvino Mebel	Jl. Tidar Sukorejo, Blitar	-8.17149	112.23347	5	
+Pusat Mebel Murah Tabanan Bali	Jalan Pulau Bawean 27, Tabanan	-8.17818	112.21529	5	
+Aura Shop And Mebel	Hudi, Gondoroso, Blitar	-8.02230	112.32732	5	f
+UD. Mebel buana indah	utara No.001/006, Jombang	-7.58875	112.32216	5	
+Berkah Barokah Mebel Termurah Ngawi	Jl. Ahmad Yani Dekat Perempatan Kartonyono Ngawi, Jawa Timur	-7.41805	111.44198	5	
+Sari Agung Mebel	Jombang, Indonesia	-7.54379	112.21775	5	
+Mebel Heny	Jl. Kalijudan No.127, Surabaya	-7.25711	112.77861	5	

@@ -1,0 +1,33 @@
+Daffa Store3	Jalan P B Sudirman 19, Mojokerto	-7.40199	112.42735	9	f
+Toko Elektronik " Sido Jodo Elektro"	Jalan P B Sudirman 45H, Mojokerto	-7.40260	112.42751	9	
+AYORI GYM	Jalan P B Sudirman 45, Mojokerto	-7.40260	112.42751	9	
+Iin Sanggar Rias	Jl. Raya Ngabar, RT.02/RW.01, Mojokerto Kabupaten	-7.41924	112.43102	9	
+KUA Jetis	Jalan Pb Sudirman, Mojokerto	-7.40260	112.42751	8	
+Shava Grosir Hijab	Jl. Raya Tugu No.RT. 5, RT.5/RW.4, Mojokerto Kabupaten	-7.40004	112.42259	8	
+Kantor Kecamatan Jetis	Jl. Pb Sudirman No.78, Mojokerto Kabupaten	-7.40311	112.42777	8	
+MA DARUL ULUM Ngabar	Ngabar Jetis, Mojokerto Kabupaten	-7.41561	112.43085	7	
+Toko Jamu Jago	Jl. Raya Tugu No. 122 Waru, Gunung Lor, Kupang, Kec. Jetis, 	-7.40005	112.42683	7	f
+Kali Kedungsoro	Mojokerto Kabupaten	-7.41000	112.43666	7	
+Pondok Pesantren Al Maghfiroh	Ds Ngabar Jetis, Gedek, N/a, Mojokerto	-7.41941	112.43127	7	
+Pondok Pesantren Al Maghfiroh	Ds Ngabar Jetis, Gedek, N/a, Mojokerto	-7.41762	112.43993	7	
+Aneka Kue Basah	Dsn. Ngabar Ds. Ngabar Kec. Jetis Kab. Mojokerto, Mojokerto Kabupaten	-7.41992	112.43147	7	
+Puskesmas Kupang Jetis Mojokerto	Kupang Jetis Mojokerto, Mojokerto Kabupaten	-7.40257	112.42783	7	h
+POLSEK Jetis - Mojokerto Kota	Jl. Raya Kupang, Mojokerto Kabupaten	-7.40370	112.42794	6	
+Cafe Sahabat CS	Desa, Ngabar	-7.41846	112.43448	6	c
+Bayu Barbershop	dsn. pasinan kulon RT 01,RW 05 ds. kupang kec. jetis \nKab. 	-7.40014	112.42909	6	
+Warkop Setia 27	jl.Raya Ngabar Ngabar, Jetis, Mojokerto	-7.41938	112.43449	6	c
+MPM Motor Mojokerto	Jl.Raya Warugunung, Kupang, Jetis Mojokerto, Mojokerto Kabupaten	-7.41500	112.43066	6	
+Warung Lodeh Wates	Jl. Raya Kupang No.72, Mojokerto Kabupaten	-7.41515	112.43075	6	f
+Lima Otoparts	Jalan P B Sudirman 72, Mojokerto	-7.40662	112.42857	5	
+Mojohills	Desa Banjarsari - Jetis, Mojokerto	-7.41753	112.43137	5	
+Warung Sate Ceria	Jl. Raya Kupang No.26, Mojokerto Kabupaten	-7.40258	112.42757	5	f
+Bakso Warung Ungu Ngabar	ngabar, Mojokerto	-7.41755	112.43137	5	f
+SRC Toko Bening	Mojokerto Kabupaten	-7.40022	112.42593	5	
+Warles Gladax Gabriel	Jl. Raya Warugunung Lor RT/RW 001/003 Kupang Jetis, Mojokerto Kabupaten	-7.41499	112.43066	5	
+Pawon Ayu	Sebelah SDN No.Gang, RT.04 Rw01, Mojokerto Kabupaten	-7.41966	112.43288	5	
+Pasinan wetan	Kupang	-7.40223	112.43586	5	
+MTS. Bahrul Ulum	Jalan P B Sudirman 17, Mojokerto	-7.40265	112.42753	5	
+Pasar Kupang	Mojokerto Kabupaten	-7.40158	112.42741	4	
+Warung Lesehan New Gladax Gabriel	Jl. Raya Kupang RT. 1 RW. 3, Mojokerto Kabupaten	-7.40607	112.42834	4	f
+Universal Broadband	Jalan Raya Kupang Jaya, Kav.9-1, Mojokerto Kabupaten	-7.40159	112.42733	4	
+BNI Mojokerto	Jalan Raya Ijen 67, Mojokerto Kabupaten	-7.41939	112.42379	4	a

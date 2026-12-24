@@ -1,0 +1,82 @@
+Apotek Karunia Dadi (Pharmacy)	Jl. Randupitu-Gunung Gangsir No.62, Pasuruan	-7.58256	112.72485	9	h
+Phawoun Cell	Jl. Majapahit, RT.05/RW.03, Blitar	-8.07723	112.21806	9	
+Sumber Waras Putera Pharmacy	Jl. Seruni No.14, Blitar	-8.09968	112.16730	9	h
+Phay Snack Ponorogo	Jalan Raya Jenangan - Kesugihan, Ponorogo	-7.82936	111.58520	9	
+PT Ifars Pharmaceutical Laboratories	Jl. Raya Sragen - Solo No.KM. 14.9, Karanganyar	-7.50061	110.91696	9	
+Kimia Farma Pharmacy	Jalan Dr Wahidin 3, Pasuruan Kota	-7.65981	112.90229	9	h
+Megah Terang Pharmacy	shop 1 cosmopolis apartemen, Arief Rahman Hakim No.147, Surabaya	-7.28963	112.78589	9	h
+PT Novell Pharmaceutical Labs	Jl. Balas Klumprik No.118, Surabaya	-7.33144	112.69035	9	
+Apotik dan Klinik Hutama Pharma	Jl. Gajah Mada No.35, Sidoarjo	-7.45326	112.71761	9	
+Fitrah Pharmacies Medika	Jl. Borobudur No.47C, Malang Kota	-7.93877	112.63409	9	h
+PT Pharos Indonesia Cab. Surabaya	Jalan Manyar Kartika VII, Surabaya	-7.29051	112.76656	9	h
+Pharas cosmetic	Jl. Simo Kwagean No.74 C, Surabaya	-7.26691	112.71712	9	
+Alat Peraga Kedokteran Kebidanan, Boneka Phantom Manikin Anatomi Manus	Jalan Muhammad Rasyid 9, Malang	-7.98521	112.59711	9	h
+Phase Delta Control. PT	Jalan Rungkut Industri Raya 21, Surabaya	-7.31243	112.77109	8	
+Pharmacies Bhirawa Anoraga	Jl. Usman Sadar No.78, Gresik	-7.15583	112.64944	8	h
+PhaShark Innovators	Jalan Tenggilis Mulya 44, Surabaya	-7.32315	112.75606	8	
+Puspa Wijaya Pharmacy	Jl. Panglima Sudirman No.259, Madiun	-7.63041	111.51830	8	h
+Sari pharmacy Medika	Jl. Ahmad Yani No.14, Malang Kota	-7.94356	112.64163	8	h
+Afifarma Pharmaceutical Industries	Jl. Mauni No.8, Kediri Kota	-7.82649	112.03777	8	
+Stage Pharmacies Farma	Jalan Ahmad Yani 2, Nganjuk	-7.59923	112.10468	8	h
+Fajar Pharmacy	Jalan Panjaitan No.40, Probolinggo Kota	-7.75119	113.20981	8	h
+Pharmacies Medika Farma	Jl. Kartini No.6, Wonogiri	-7.81838	110.92374	8	h
+Pharmacy Kasih Bunda	Jl. Raya Pati-Gabus	-6.83096	111.05414	8	h
+Bhakti Persada Saudara Pharma	Jl. Pucang Sewu No.17, Surabaya	-7.28447	112.75099	8	
+Pharmacy Wijaya Kusuma	Jl. Brawijaya No.59, Kediri Kota	-7.81363	112.00979	8	h
+Phap Coffee Shop	Depan SD 1, Rembang	-6.76034	111.48956	8	
+Unimach Pharma Abadi	Graha Anggrek Mas Regency 49, Sidoarjo	-7.43934	112.70525	8	
+Warkop Phanol	Jl. Raya Selorejo, RT.1/RW.2, Tulungagung	-8.13890	111.99684	8	c
+PT. Novapharin Pharmaceutical Industries	Jl. Raya Kepatihan No.112, Gresik	-7.24083	112.59560	8	
+Phaidjo Angkringan 87	Jl. KH. Mustain No.34, Tuban	-6.89776	112.06387	8	f
+Hõ Trợ Tlêu Dùng Đại Phát	Jalan Soponyono 120, Pati	-6.74914	111.04301	8	c
+PT Bernofarm Pharmaceutical Company	Jl. Gatot Subroto No.68, Sidoarjo	-7.41026	112.72483	7	
+PT MERAPI UTAMA PHARMA	Jl TANJUNG RAYA N0 42, MADIUN	-7.63958	111.54742	7	
+Pt. Megah Medika Pharma	JL. S. PARMAN NO 08, Kecamatan Kartoharjo	-7.62191	111.53423	7	
+PT. Guardian Pharmatama Malang	Jl. Hamid Rusdi No. 95, Malang	-7.96929	112.64302	7	
+PT. MEIJI Pharmaceutical Industries	jl.mojoparon 1, pasuruan	-7.61226	112.80119	7	
+PT Merapi Utama Pharma	Jl. Darmo Kali No.32, Surabayaa	-7.29185	112.74090	7	
+Apotek Nam Pharma	Jalan Janti Selatan 100, Malang	-8.00711	112.62548	7	h
+Kimia Farma Pharmacy, Ltd	Jl. Letjen Suprapto 76, Jember	-8.18226	113.70304	7	h
+PIM Pharmaceuticals	Jalan Kahuripan Raya 25, Sidoarjo	-7.43989	112.69611	7	h
+PT Anugerah Pharmindo Lestari	Jl. Berbek Industri I No.1A, Sidoarjo	-7.33753	112.75529	7	
+First Medi Pharma PT	Jalan Raya Sumorame 41, Sidoarjo	-7.49290	112.71062	7	
+Satoria Pharma	Jalan Raya 25, Pasuruan Kabupaten	-7.31181	112.79218	7	h
+PHAD Kopi	Halaman Belakang Ayam Goreng Nelongso, Jl. Raya Tropodo No.2, Sidoarjo	-7.36515	112.76410	7	c
+pt graha pharma	Jl. Grompol - Jambangan, Karanganyar	-7.50062	110.95201	7	
+PT. Arminareka Pharmasia Pratama	Ds.Kepanjen, Pace, Nganjuk, Loceret	-7.63630	111.93450	7	
+Makam Buyut Mbah Phang	Jl.Jaksa Agung Suprapto Gg.VI F, Gresik	-7.15918	112.65305	7	
+Dewani pharmacy	karaban, Pati	-6.83738	111.01229	7	h
+Pharmacies Medika Farma	Jl. Raya Kalitidu No.110, Bojonegoro	-7.12915	111.76381	6	h
+Asiasejahtera Perdana Pharmaceutical PT	Jalan Rungkut Industri II 25, Surabaya	-7.32442	112.75694	6	h
+PT Hisamitsu Pharma Indonesia	Jl. HR. Moch. Mangundiprojo, Buduran, Sidoarjo	-7.41561	112.72503	6	
+PT. Novell Pharmaceutical Laboratories, manyar kartika	Jalan Manyar Kartika I 16, Surabaya	-7.29047	112.76637	6	
+Bromo Pharmacy	Jalan Raya Bromo 102, Probolinggo	-7.77359	113.17041	6	
+Asiasejahtera Perdana Pharmaceutical PT	Jalan Rungkut Industri II 25, Surabaya	-7.32480	112.76078	6	h
+Merapi Utama Pharma PT	Jalan Raya Waru 1APergudangan Nila Alam Gudang 10, Sidoarjo	-7.36586	112.72991	6	h
+PT. Pharmindo Rimpang Kokoh	Jl. Taman Kendangsari No.10, Surabaya	-7.32795	112.74598	6	
+Vita Phainom Intellegensia	Jl Raya Gesi - Sukodono KM 03, Siwalan RT 11, Sragen	-7.32792	110.97967	6	
+Pt. Indo Nautilus Pharma	Jalan Raya Porong, Sidoarjo	-7.50697	112.70861	6	h
+RPHU PT. Phalosari Unggul Jaya	Jalan Desa Mojokrapak 4, Jombang	-7.51083	112.23380	6	f
+Pim Pharmaceutical, PT	Jalan Raya Bogem 21, Pasuruan	-7.66078	112.67045	6	h
+Apotek Hardian Pharma	Jalan Pondok 10/1, Sidoarjo	-7.44471	112.72903	6	h
+Infion Pharmaceutical Company	Pasuruan	-7.65032	112.68829	6	
+PT. Merapi Utama Pharma	Jl. Karya Bar. No.5, Malang Kota	-7.95402	112.63963	6	h
+K-24 Pharmacy	Jl. Kutisari Sel. No.130, Surabaya	-7.33586	112.74247	6	h
+Apotek Hardian Pharma	Jalan Pondok 10/1, Sidoarjo	-7.44307	112.69937	6	h
+PT Coronet Crown Pharmaceutical	Jalan Raya Taman Km. 15 SURABAYA, Sidoarjo	-7.35139	112.70736	6	
+PT. Emjebe Pharma	Jl. Raya babatan No.Km 04, Pasuruan	-7.74788	112.76495	5	
+PT Phalosari Unggul Jaya	Jombang	-7.51041	112.22634	5	
+Henry Phang Kutus Kutus	Jalan Tenggilis Utara III 4, Surabaya	-7.31919	112.76223	5	
+Adang Farma pharmacy	Jl. Raya Durenan - Bandung, Tulungagung	-8.17094	111.78297	5	h
+Ben Sehat Pharmacy Shop	Jl. KH. Wahid Hasyim No.80, Jombang	-7.54384	112.23711	5	h
+Pharmacy Faculty of Ubaya	Jalan Tenggilis Mejoyo, Surabaya	-7.32163	112.76770	5	
+Sumber Waras Pharmacy	Jl. RA. Kartini No.20, Pasuruan	-7.65603	112.69594	5	h
+Meiji Indonesia Pharmaceutical Industries. PT	Jalan Mojoparon 1, Pasuruan	-7.62095	112.81179	5	h
+Mushola phagoda	DUSUN PURWOREJO	-8.55685	114.33929	5	m
+Hisamitsu Pharma Indonesia PT	Jl HR Muh Mangundiprojo, Sidoarjo	-7.46035	112.71748	5	h
+Henry Phang Kutus Kutus	Jalan Tenggilis Utara III 4, Surabaya	-7.31603	112.75594	5	
+Hapeel Pharmindo. PT	Jalan Bukit Dieng, Malang	-7.97300	112.60130	5	h
+Anugerah Pharmindo Lestari	Jl. Letjen Sutoyo No.138, Jember	-8.19458	113.72015	5	
+PT. Otto Pharmaceutical Industri	Jl. Raya Kendangsari Industri No.16, Surabaya	-7.32913	112.74844	5	h
+PT Anugerah Pharmindo Lestari	Jl. Rungkut Industri III No.18, Surabaya	-7.33308	112.75096	5	
+Pharmacore Laboratories	Jalan Nginden Intan Timur II 59 Kompl Puri Niaga Bl C-2/27, Surabaya	-7.30673	112.76892	5	h

@@ -1,0 +1,49 @@
+Kantor Desa Pesanggaran	Jalan Jaksa Agung Suprapto 74, Banyuwangi	-8.57410	114.09773	9	
+Puskesmas Pesanggaran	Jl. Ahmad Kusnan No.15, Banyuwangi	-8.56474	114.09955	9	
+Pasar Pesanggaran	Jl. Suprobo, Banyuwangi	-8.56442	114.09925	9	
+All Time Pesanggaran	Jl. Sukomade, Banyuwangi	-8.56151	114.09914	9	c
+Griya Pesanggaran Asri	Dusun Ringinmulyo, Pesanggaran, Banyuwangi	-8.56307	114.09344	9	
+Toko Tri Jaya	Jl. Suprobo No.49, Banyuwangi	-8.56477	114.09633	9	
+Pura Tirtha Purwa Bhuana	Jl. Raya Pantai Lampon, Banyuwangi	-8.57250	114.09825	9	m
+Cuci Mobil Mbolong	Jalan Sukomade, Pesanggaran, Banyuwangi	-8.56193	114.09788	8	
+Warung Mbak Lulut	Jl. Sukomade, Banyuwangi	-8.56156	114.09676	8	f
+Ahass Primadana Motor	Jl. Suprobo, Banyuwangi	-8.56466	114.09662	8	
+Rio Putra Ponsel	Jl. Suprobo, Banyuwangi	-8.56415	114.09987	8	
+Ponpes Al Islami	Sumbermulyo, Banyuwangi	-8.56374	114.08912	8	
+Deler Honda SJMS III Pesanggaran	Jl. Suprobo No.53, Banyuwangi	-8.56476	114.09441	8	
+Genson Caffe	Jl. Sukomade, Banyuwangi	-8.56327	114.09271	8	c
+SNC Sang Naga Cafe	Kantor, Banyuwangi	-8.57416	114.09733	8	c
+Lapangan Persip Pesanggaran	Banyuwangi	-8.56210	114.09972	8	
+SD Negeri 2 Pesanggaran	Jl. Suprapto Ds. Pesanggaran, Kec. Pesanggaran, Kab. Banyuwa	-8.56445	114.09952	8	
+Nirwana cafe resto dan karaoke keluarga	Jl. Jembatan Talang Lama, Banyuwangi	-8.56476	114.09822	8	c
+Pantai pulau merah ( RED ISLAND )	Sumber Agung, Banyuwangi	-8.56349	114.09253	8	
+Balai Desa Pesanggaran	Jl. Soeprapto No.74, Banyuwangi	-8.57412	114.09796	7	
+TK surya kusuma	jl sukamade, Banyuwangi	-8.56436	114.08684	7	
+SMP NU Al Islami Sumbermulyo	Banyuwangi	-8.56373	114.08907	7	
+Koramil 0825/11 Pesanggaran	Banyuwangi	-8.56518	114.08891	7	
+Balai Desa Sumbermulyo	Jalan Raya Sumber Mulyo, Banyuwangi	-8.56483	114.08859	7	
+Puskeswan Pesanggaran	Dusun Ringinagung Desa Pesanggaran, Banyuwangi	-8.57438	114.08534	7	h
+Bank Mandiri KCP Pesanggaran	Jl. Suprobo No.22 -23, RT.04/RW.001, Banyuwangi	-8.56469	114.09824	6	a
+New Cafe Resto Mom	Pesanggaran, Banyuwangi	-8.56449	114.09383	6	c
+Pesona Java Ijen Homestay	Dusun Krajan, Tamansari, Licin, Banyuwangi	-8.57418	114.09818	6	
+Bakso Solo Pak Sabar	Jl. Suprobo No.3, Banyuwangi	-8.56494	114.09606	6	f
+Queen babyshop	jl. ahmad kusnan no. 63 depan puskesmas pesanggaran, Banyuwangi	-8.56450	114.09949	6	
+Minimarket Suprobo FSJG	Jl. Suprobo No.58, Banyuwangi	-8.56459	114.09573	6	s
+Cafe mom pesanggaran	Jalan Suprobo 49, Banyuwangi	-8.56479	114.09618	6	
+Rumah Cantik	Jl. Suprobo, Banyuwangi	-8.56451	114.09342	6	
+SMK PGRI Pesanggaran	Banyuwangi	-8.56594	114.09953	6	
+Ahass SJMS 17795	Jl. Suprobo No.53, Banyuwangi	-8.56489	114.09433	6	
+Sedhapur	Banyuwangi	-8.56476	114.09129	5	f
+Java Turtle Lodge - Meru Betiri	jl.sukamade no 100 dusun krajan sarongan-pesanggaran, Banyuwangi	-8.57417	114.09656	5	
+Toko Grosir Sumber Baru	Pasar, Banyuwangi	-8.56390	114.09973	5	f
+Elsajad Store	Banyuwangi	-8.57339	114.09798	5	
+SDN 3 Pesanggaran	Ringinmulyo	-8.57377	114.08463	4	
+Muebel Frea Almunium	depan balai, Jl. Soeprapto, Banyuwangi	-8.57378	114.09817	4	
+Perempatan 76 Pesanggaran	Banyuwangi	-8.56496	114.09920	4	
+Central Motor	Banyuwangi	-8.56521	114.09921	4	
+Markas Kendil	Jalan Sukomade, Banyuwangi	-8.56428	114.08594	4	c
+Warung Bang Zay	Banyuwangi	-8.56450	114.09403	4	f
+Barbershop 76	Banyuwangi	-8.56496	114.09993	4	
+UD Mulyo Tani	Unnamed Road, Banyuwangi	-8.56416	114.08746	3	
+Salon Esta	Banyuwangi	-8.56639	114.09859	3	
+GKJW Jemaat Pesanggaran	Banyuwangi	-8.56747	114.09811	3	m

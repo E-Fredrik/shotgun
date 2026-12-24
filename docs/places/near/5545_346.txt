@@ -1,0 +1,44 @@
+Alfamart Sukolilo	Jl. Bongbongan Raya No.Km 2, Pati	-6.93775	110.91489	9	s
+Optik Yukawi	Jl. Kayen - Sukolilo, Pati	-6.93827	110.91525	9	
+MIS Sultan Agung 01	JL.Pati -Purwodadi Km 27.Sukolilo	-6.93690	110.91469	9	
+Gulden Petshop	Jl. Sunan Prowoto, Pati	-6.93967	110.91195	9	
+SD Negeri Kedung Winong	Jalan Raya Sukolilo, Pati	-6.93834	110.90038	9	
+Bank Jateng	Jalan Raya Sukolilo, Pati	-6.93088	110.91805	9	a
+SMP Muhammadiyah 3 Sukolilo	Jl.KH Ahmad Dahlan No.5, Pati	-6.93699	110.91682	8	
+Kedai Join	Jl. Raya Purwodadi - Pati No.km. 27	-6.93920	110.91488	8	c
+El-Han Cell	Tambang sari, RT.06/RW.04, Pati	-6.93660	110.90999	8	
+FTC Auto Car Wash	Jl. Purwodadi - Sukolilo - Pati No.Km. 27	-6.92968	110.91978	8	
+Masjid Besar Baitul Yaqin Sukolilo-Pati	jl pati Purwodadi Km 27 sukolilo	-6.93913	110.91615	8	
+Masjid Besar Baitul Yaqin Sukolilo-Pati	jl pati Purwodadi Km 27 sukolilo	-6.93713	110.91425	8	
+Masjid Baitul Yaqin	Jl. Purwodadi - Sukolilo - Pati KM.27	-6.93671	110.91481	8	m
+Gedung Haji Sukolilo	Jalan Raya Sukolilo, Pati	-6.93693	110.91479	7	
+Pasar KUD sukolilo pati	Pasar paguyuban KUD, Pati	-6.93865	110.91474	7	f
+Toko Emas Kuda Sukolilo	Jl. Raya Purwodadi - Pati	-6.93864	110.91422	7	
+Pasar Sukolilo	Pati	-6.93864	110.91476	7	f
+Desa Bombong Sukolilo	Pati	-6.92134	110.91325	7	
+Balai Penyuluhan Pertanian Kecamatan Sukolilo	Jalan Sunan Prawoto no 1b, Pati	-6.93818	110.90353	6	
+Balaidesa Wotan	Krajan Wotan Sukolilo, Pati	-6.92217	110.90863	6	
+BNI KCP Sukolilo	Jl. Raya Purwodadi - Pati No.KM 27	-6.93430	110.91638	6	a
+MTs Sultan Agung Sukolilo Pati	Pati	-6.93774	110.91286	6	
+KUA Kecamatan Sukolilo I	Jl. Raya Purwodadi - Pati	-6.93659	110.91576	6	
+SD Negeri Kedung Winong	Jalan Raya Sukolilo, Pati	-6.93820	110.90298	6	
+Kantor Kecamatan Sukolilo	Jl. Raya Purwodadi - Pati No.KM 27	-6.93090	110.91811	5	
+AMR Group	Jl. Sunan Prowoto, Pati	-6.93988	110.91394	5	f
+Bengkel Motor Kedono-Kedini Wer-Wer	Pati	-6.93014	110.90092	5	
+Mamita's Snack House	Jangkang, Desa Wotan, Kecamatan Sukolilo, Pati Jawa Tengah	-6.92101	110.90804	5	f
+Cemplock Batik Sukolilo	Utara Pertigaan Sukolilo Dukuh, Pati	-6.93951	110.91463	4	
+Bank BRI Sukolilo	Jl. Purwodadi - Sukolilo - Pati	-6.93808	110.91473	4	a
+Bengkel Las Dan Cat Dewi Sri Putra	Ngawen, RT.2/RW.2, Pati	-6.93397	110.91689	4	
+Bintang Motor	Jalan Sunan Prawoto, Pati	-6.93893	110.91431	4	
+Zam Salon	Pati	-6.93898	110.91449	4	
+Bengkel Mobil Lek Dikin	Pati	-6.93229	110.91822	4	
+Warung Sate Kambing Ibu Sri Lestari	Jl. Purwodadi - Sukolilo - Pati	-6.93240	110.91711	4	f
+Bengkel Pak Rosdi	Unnamed Road, Pati	-6.92924	110.90099	4	
+Hfc Sukolilo	jl km 0.5 Indonesia 59172, Pati	-6.93961	110.91219	4	f
+Pondok Dahar BuSur	Pati	-6.93775	110.91486	4	f
+Violita kosmetik	Jl. Sukolilo, Pati	-6.93824	110.91699	4	
+Indah Bersemi	Bowong Sukolili Pati	-6.93314	110.91569	3	
+SD Negeri 02 Wotan	SDN 2 Wotan, Pati	-6.92410	110.90684	3	
+Indomaret Sukolilo	Jl. Raya Pati Sukolilo Km. 26 Kel. Sukolilo	-6.93501	110.91614	3	s
+Fast Food Restaurant	Pati	-6.93675	110.91508	3	f
+Aleyza Bakery	Ds wotan dk jangkang Rt.01 Rw 01 gang mbah bayek, Pati	-6.92548	110.90793	3	f

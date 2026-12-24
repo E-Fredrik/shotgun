@@ -1,0 +1,23 @@
+BNN Surabaya	Jl. Ngagel Madya V No.22, Surabaya	-7.29110	112.75937	9	
+Kantor BNN Kab.kediri	Jalan Raya, Kediri Kabupaten	-7.77993	112.12286	9	
+BNNK Tuban	Jalan Ronggolawe 35, Tuban	-6.89456	112.05855	9	
+Bnnp Jawa Timur	Jl. Raya Sukomanunggal, Surabaya	-7.26501	112.69775	9	
+BNN Provinsi Jawa Timur	Jalan Ngagel Madya V 22, Surabaya	-7.29372	112.75952	9	
+BNN Kabupaten Sidoarjo	Sidoarjo	-7.45474	112.70670	9	
+BNN Kabupaten Tulungagung	Jalan Sultan Agung III 7, Tulungagung	-8.04926	111.90482	8	
+Kantor BNN Kabupaten Malang	Jl. Raya Pakisaji No.166, Malang Kabupaten	-8.06737	112.59787	8	
+BNN Kota Kediri	Kediri Kota	-7.80948	111.97522	8	
+BNNK Trenggalek	Trenggalek	-8.05514	111.71169	8	
+BNN Kabupaten Gresik	Gresik	-7.15791	112.65543	8	
+BNN Kota Malang	Jl. Mayjen Sungkono No.55, Malang Kota	-8.00921	112.64391	7	
+BNN Kabupaten Sidoarjo	Jalan Perum Taman Pinang, Blok AA8, Nomor 1A, Kecamatan Sido	-7.45074	112.70502	7	
+BNN Prov.Jatim	Surabaya	-7.26561	112.69778	7	
+Warmindo Bnn	Jl. Hamid Rusdi, Bunulrejo, Kec. Blimbing, Kota Malang, Jawa, Kecamatan Blimbing	-7.96780	112.63998	7	c
+BNN Kabupaten Malang	Jalan Raya Genengan 166, Malang	-8.05546	112.60368	7	
+BNN Kota Batu	Jl. Sutan Hasan Halim, Batu	-7.87120	112.53558	7	
+Kantor BNN Kab.Blitar	Jl. Kota Baru, Blitar	-8.12811	112.22005	6	
+BNN Kabupaten Pasuruan	Jl. Panglima Sudirman No.23, Pasuruan	-7.64837	112.90273	6	
+BNN Kabupaten Sumenep	Jalan Seludang 05, Sumenep	-7.01318	113.86341	6	
+BNNK Tulungagung	Jl. Sultan Agung No.1A, Tulungagung	-8.04925	111.90488	5	
+BNN Kabupaten Gresik	Jalan Basuki Rahmat 9, Gresik	-7.15429	112.65682	5	
+BNN Kabupaten Lumajang	Jalan Jenderal Gatot Subroto 107, Lumajang	-8.10899	113.22023	5	

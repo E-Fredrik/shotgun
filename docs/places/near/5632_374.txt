@@ -1,0 +1,131 @@
+Rumah Sakit Aisyiyah Siti Fatimah	Jl. Raya Kenongo No.14, RT.01/RW.01, Sidoarjo	-7.48574	112.65297	9	h
+Pasar Baru Tulangan	Jalan Raya Tulangan 1, Sidoarjo	-7.48105	112.64716	9	f
+Nusantara Keramik Sda	Jl. Raya Kepadangan No 180, Sidoarjo (depan masjid, sebelah 	-7.48099	112.64610	9	
+Madrasah Progresif Bumi Shalawat	Dsn. Karangploso, Ds. Gelang, Kecamatan Tulangan, Sidoarjo	-7.49961	112.65217	9	
+MI Progresif Bumi Shalawat	Jalan Rajawali 24, Sidoarjo	-7.48604	112.64713	9	
+Cicy Cell	Ganting Kenongo Tulangan, Sidoarjo	-7.49029	112.64607	9	
+SMA Persatuan Tulangan	Jl. Raya Kepadangan No.36, Sidoarjo	-7.48007	112.64390	9	
+Kantor Pos Cabang Luar Kota - Tulangan	Jalan Kenongo, Sidoarjo	-7.48389	112.65120	9	
+butikabi	Gang 3A, Jl. Griya Flamboyan, Sidoarjo	-7.48194	112.64454	9	
+SMP Muhammadiyah 5 Tulangan	Jl. Raya Kenongo, Tulangan, Sidoarjo	-7.49612	112.65570	9	
+Khalim Helmets	Jalan Raya, RT.6/RW.2, Sidoarjo	-7.48151	112.64700	9	
+Berkah Herbal Sidoarjo	Kedurus, Kepatihan, Kec. Tulangan, Sidoarjo	-7.48747	112.65955	9	
+Pom Mini	Jl. Raya Tulangan No.13, Sidoarjo	-7.48046	112.64773	9	g
+Bengkel Mobil D'jas Tech	Jalan Kenongo, Sidoarjo	-7.48866	112.65423	9	
+Masjid Al-Hidayah	Jl. AMD No.18, Sidoarjo	-7.49543	112.65160	9	m
+SMP Muhammadiyah 5	Jalan Raya Kenongo 25, Sidoarjo	-7.48098	112.64803	9	
+Nasi Goreng Ortega	Jl. Raya Kepadangan No.83-99, Sidoarjo	-7.48001	112.64395	9	f
+SD Tahfidh Al-Quran	Jl. Raya Kenongo No.1 01, Sidoarjo	-7.48708	112.65342	9	
+Warkop Landung	Jl. Raya Kenongo No.RT. 2, RT.2/RW.1, Sidoarjo	-7.48494	112.65250	9	c
+Toko KPRI Bina Sejahtera	Jl. Raya Kepadangan, RT.05/RW.15, Sidoarjo	-7.48060	112.64487	9	s
+PAUD Sabitul Azmi	Jl. Raya Kenongo No.22, Sidoarjo	-7.48233	112.64915	8	
+ATM Mandiri SDA CB MMUTULANGAN	Jl. Raya Kenongo, Sidoarjo	-7.48174	112.64796	8	a
+Warung Botok	Jl. Raya Kepadangan No.142, Sidoarjo	-7.48009	112.64358	8	f
+Nisfu Tulangan	Jl. Raya Kenongo No.03, Sidoarjo	-7.48079	112.64715	8	
+Royyan Collection	Jl. Raya Kenongo No.43B, Sidoarjo	-7.48305	112.65043	8	
+Warkop Tumhiho	Jl. Gajah Mada, RT.03/RW.03, Sidoarjo	-7.48632	112.65639	8	c
+Apotek Fia Farma	Jl. Raya Kenongo, RT.03/RW.01, Sidoarjo	-7.48418	112.65138	8	h
+Bakso Bunda	Jalan Raya, Sidoarjo	-7.48033	112.64767	8	f
+PT. BPR Mitra Majujaya Mandiri	Jl. Raya Kenongo No.54, Sidoarjo	-7.48180	112.64825	8	a
+Klinik Medis Ar-Rohmah	Jl. Raya Kepadangan No.5, Sidoarjo	-7.48092	112.64600	8	h
+Masakan Padang Itra	Jl. Raya Kenongo No.14, Sidoarjo	-7.48160	112.64767	8	f
+EGAO Japanese and English Center	Unnamed Road, Sidoarjo	-7.49526	112.65925	8	
+Cosmic Coffee	Cosmic Coffee, Ngemplak, Kepatihan, Kec. Tulangan, Sidoarjo	-7.49334	112.65942	8	c
+Laboratorium Medis Apotek Dwika	Jl. Raya Kepadangan No.51, Sidoarjo	-7.48003	112.64401	8	
+Mr LUCKY FITNES	Jl. Raya Kenongo No.6, Sidoarjo	-7.49095	112.65630	8	
+Grand Tulangan	Gelang Kel., Tulangan, Sidoarjo, Indonesia	-7.49890	112.65238	8	
+SDN 1 Tulangan	Jl. K.H.Saman Hudi No.43, Sidoarjo	-7.48075	112.64915	8	
+ASR Coffee	Jl. Raya Kepadangan No.142, Sidoarjo	-7.48024	112.64317	8	c
+PO Hasyim Ashary	Jl. Rajawali No.5, Sidoarjo	-7.48395	112.64802	8	
+Cv. Sentosa Teknik Engineering	Jalan Desa Tlasah 100, Sidoarjo	-7.49461	112.64748	8	
+Klinik Aminah	Kepatihan Tulangan Sidoarjo	-7.49112	112.65771	8	h
+Toko Bintang Baru	Jl. Raya Kenongo No.25, Sidoarjo	-7.48220	112.64857	8	
+Teknovo	Jl. Tunjungan No. 1 Koridor Co-Working, Surabaya	-7.48723	112.64701	8	
+SMPN 1 Tulangan	Jl. Manunggal Amd, RT.03/RW.01, Sidoarjo	-7.49151	112.65415	8	
+Waroeng Iwak Takasimurah	Sidoarjo	-7.49340	112.65994	8	f
+SMK PGRI 1 Porong	Jalan Kenongo Gedang Porong, Sidoarjo	-7.48974	112.65482	8	
+Warung Rempah Jaya	Jl. Raya Kepadangan No.146, Sidoarjo	-7.48010	112.64442	8	f
+Jmp cellular	Jl. Raya Kenongo No.1, RT.01/RW.01, Sidoarjo	-7.48676	112.65367	8	
+Naff Garment Sidoarjo	Jalan Kenongo 2, Sidoarjo	-7.48772	112.65363	8	
+Afiah Apotik	Jalan Tulangan 75, Sidoarjo	-7.48002	112.64777	8	h
+Arike Hijab	Jl. Raya Kepadangan, RW.4, Sidoarjo	-7.48111	112.64665	8	
+Alfamart	Jl. Raya Kenongo, RT.01/RW.02, Sidoarjo	-7.48263	112.64984	7	s
+Masjid At Taqwa	Jl. Raya Kenongo, Sidoarjo	-7.48430	112.65203	7	m
+Griya Flamboyan Kepadangan	Jl. Raya Kepadangan No.71, Sidoarjo	-7.48061	112.64501	7	
+Black Asesoris sidoarjo	Desa kepatihan Rt 004 RW 003 No 15, Sidoarjo	-7.49014	112.65817	7	
+Western Union	Jalan Raya Kenongo Rt 2 1, Sidoarjo	-7.48468	112.65188	7	a
+BRI Unit Tulangan l TLP/WA 08174800330	Kepadangan - Tulangan, Sidoarjo	-7.48057	112.64463	7	a
+Toko Mas Wahyu Ganesya	Jalan Raya Kepadangan 40, Sidoarjo	-7.48090	112.64567	7	
+Gemilang Konstruksi	Perum Graha Indraprasta G2/21, Sidoarjo	-7.48060	112.65469	7	
+SD Muhammadiyah 8	Jl. Raya Kenongo No.8, RT.08/RW.03, Sidoarjo	-7.48388	112.65185	7	
+Batik Sari Kenongo	Jl. Raya Kenongo No.5 RT. 001, Sidoarjo	-7.48656	112.65363	7	
+Green Kenongo Regency Tulangan	Jalan Raya Kenongo Tulangan, Sidoarjo	-7.48825	112.65382	7	
+Puskesmas Kepadangan	Jl. Raya Kepadangan No.100, Sidoarjo	-7.48082	112.64538	7	
+Mabest Cafee	Tulangan, Sidoarjo	-7.48750	112.65360	7	c
+Rs Aisyiyah Siti Fatimah Jl Raya Kenongo Tulangan	Sidoarjo	-7.48572	112.65289	7	h
+Pondok Tahfid Al-Qur'an An-Nafi'iyah	Sidoarjo	-7.48716	112.65358	7	
+Kenongo Tulangaan Sidoarjo	Sidoarjo	-7.48286	112.64980	7	
+Nirwana Coffee	Jalan Raya, RT.01/RW.02, Sidoarjo	-7.48510	112.65279	7	c
+Tulangan regency	Jalan Raya Tulangan 1, Sidoarjo	-7.48105	112.64716	7	
+Putra Sekawan Sofa	Sidoarjo	-7.48855	112.65800	7	
+SPBU Tulangan 54.612.41	Raya Kepadangan, Sidoarjo	-7.48503	112.65314	6	g
+BRI Unit Krembung	Jalan Raya Tulangan 1, Sidoarjo	-7.48105	112.64716	6	
+SLB Aisyiyah Tulangan	Jl. Raya Kenongo, RT.004/RW.002, Sidoarjo	-7.48280	112.64897	6	
+Balai Desa Gelang	Gelang Tulangan, Sidoarjo	-7.49587	112.65273	6	
+MPM Honda Sidoarjo	Jl. Raya Kepadangan, Sidoarjo	-7.48041	112.64718	6	
+R & A birds farm	jln raya Ngemplak Tulangan, Sidoarjo	-7.49219	112.65886	6	
+Surya Pratama Teknik	Jalan Gelang 61, Sidoarjo	-7.49593	112.65289	6	
+Smk Sumber Ilmu	Jl. Raya Kemantren Kec. Tulangan, Sidoarjo	-7.48560	112.65721	6	
+SMP Hasjim Asjari	Jl. Raya Kepadangan No.36, Sidoarjo	-7.48011	112.64394	6	
+Kamsahaeyo Korean Food	Jalan Rajawali 9b, Sidoarjo	-7.48306	112.64767	6	f
+Masjid Nurul Hidayah	Jl. Raya Kepadangan No.342, Sidoarjo	-7.48116	112.64615	5	
+SMK Persatuan 2 Tulangan	Jalan Raya Kepadangan 36, Sidoarjo	-7.48727	112.64114	5	
+Melati Vape Tulangan	jl. Raya Kenongo, Sidoarjo	-7.48084	112.64706	5	
+Makam Islam Desa Kepatihan	Jalan Desa, Sidoarjo	-7.48640	112.65988	5	
+Toko Sandal Bu Endang	Jl. Raya Kepadangan, Sidoarjo	-7.48115	112.64655	5	
+Warung Lesehan Bu Mardiyah	Jl.Raya Ngemplak Kepatihan Tulangan Sidoarjo Jatim	-7.49270	112.65940	5	f
+Optik RaMa	jl.manunggal amd dsa. Gelang_Tulangan, Sidoarjo	-7.49076	112.65472	5	h
+CV Tulangan Aviary	Jl. Raya Kenongo No.6, Sidoarjo	-7.49085	112.65620	5	
+Roti bakar Aisyah	Jalan Kenongo 7, Sidoarjo	-7.48245	112.64920	5	s
+Pabrik Tas Sidoarjo	Desa Tulangan RT/RW 01/04, Sidoarjo	-7.48034	112.64983	5	
+CV. Multi Usaha Mandiri	RT.4/RW.1, Sidoarjo	-7.49591	112.64903	5	
+Agen Ayla Breast Care Asli Nasa, 0857.8277.1113 HP/WA	Jalan Mayjen D I Panjaitan 7, Sidoarjo	-7.48478	112.65804	5	
+Panti Asuhan Al-Habibah	V, Jl. Rajawali, Sidoarjo	-7.48828	112.64841	5	
+Nibras House Tulangan Sidoarjo	Jl. Griya Flamboyan No.Gang 3A, RT.15/RW.05, Sidoarjo	-7.48221	112.64510	5	
+Eni PT. Nasa Tulangan Sda	jln amd gelang, Sidoarjo	-7.49506	112.64944	5	
+KORAMIL 0816/05 Tulangan	Jl. Raya Kepadangan No.66, Sidoarjo	-7.48034	112.64429	5	
+Hawaytour&travel	Jalan Amd 34, Sidoarjo	-7.49518	112.64912	5	
+Klinik Mutiara Sakinah 75	Sidoarjo	-7.48476	112.65233	5	h
+Bank Jatim KCP Tulangan	Jl. Raya Kenongo No.23, Sidoarjo	-7.48222	112.64898	5	a
+UD Asa Jaya	Sidoarjo	-7.48243	112.64586	5	
+Bakso Solo Gajah Mungkur Pak Gimin	Jalan Raya, RT.13/RW.05, Sidoarjo	-7.48088	112.64558	5	f
+Ojan Caffe 87	Jalan Raya, RT.02/RW.01, Sidoarjo	-7.48429	112.65187	5	c
+FNR Juice	Jl. Raya Kenongo No.2, Sidoarjo	-7.48810	112.65423	4	f
+Ayam Panggang Misadi	Jl. Gajah Mada, RT.02/RW.2, Sidoarjo	-7.48670	112.65698	4	f
+Bank Mandiri Sidoarjo Tulangan	Jl. Raya Kenongo No.RT. 02/01, Sidoarjo	-7.48174	112.64796	4	a
+El-Nara Farm	Griya Flamboyan Gang 6-A Pojok, Akses Lewat Gang Samping Bar, Sidoarjo	-7.48282	112.64529	4	
+Pos Ketan Sambel 46	Jl. Kepadangan No.RT. 03 RT. 01, Sidoarjo	-7.48326	112.64220	4	f
+Salon Upik	Jl. Raya Kepadangan, RT.12/RW.04, Sidoarjo	-7.48026	112.64696	4	
+Masjid At-Taubah	Jl. K.H.Saman Hudi No.32, Sidoarjo	-7.48316	112.65450	4	m
+Laboratorium Klinik RS Aisyiyah Siti Fatimah	Jalan Raya Kenongo No . 14, Sidoarjo	-7.48151	112.64768	4	
+Razor Lengkung untuk Barber Salon & Pangkas / Curved Razor	Jalan KH Saman Hudi 1, Sidoarjo	-7.48021	112.64777	4	
+Aira boutique Sidoarjo	Jl. Rajawali, Desa Kenongo Rt.8 Rw.3 Gang.3 Timur Kec.Tulang, Sidoarjo	-7.48568	112.64774	4	
+Wahyu Redjo - Tulangan 23	Jl. Raya Kepadangan, Sidoarjo	-7.48100	112.64707	4	
+Bank BRI	Jl. Raya Kepadangan, Sidoarjo	-7.48051	112.64468	4	a
+Indah Roemah Hydroponik	Jalan Rajawali 9 B No.6 RT.15/RW.05 Ganting, Sidoarjo	-7.49129	112.64674	4	
+Garasi Bus PO Duta Pratama	Sidoarjo	-7.49264	112.65934	3	
+Angkringan Wayang Kulit Kenongo	Jl. Raya Kenongo, Sidoarjo	-7.48435	112.65172	3	c
+agen bantal kasur tulangan	Jalan Gajah, Sidoarjo	-7.48710	112.65777	3	
+Nasi Sambal Balado	Jl. K.H.Saman Hudi No.19, Sidoarjo	-7.48097	112.64878	3	f
+Curved Razor For Barbers & Hair Salons	Jl kh saman hudi kedurus, RT.1/RW.4, Sidoarjo	-7.48411	112.65361	3	
+Warung Kopi	Jl. Raya Kepadangan, Sidoarjo	-7.48096	112.64576	3	c
+Warkop WTS	Jl. sawah bringin, Sidoarjo	-7.49677	112.65515	3	c
+KUD Suka Maju	Ds Kenongo, Sidoarjo	-7.48859	112.65470	3	
+Kupang Lontong Lontong Balap	Sidoarjo	-7.48329	112.64252	3	f
+Curved Razor for Barber's and Salon's	Kh Saman Hudi Kedurus 1/4 Kepatihan Tulangan, Sidoarjo	-7.48077	112.64874	3	
+Griya Aqilah	Jl. K.H.Saman Hudi No.90, Sidoarjo	-7.48351	112.65275	3	
+May kitchen Tulangan	Sidoarjo	-7.49131	112.65976	3	f
+Bank Perkreditan Rakyat Surasari Hutama	Jalan Raya Kepandangan 39, Sidoarjo	-7.48031	112.64421	3	a
+Ragam Prima Packindo	Jl. Raya Ngemplak, Sidoarjo	-7.49280	112.65932	3	
+Mitra Buah	Sidoarjo	-7.48107	112.64637	3	f
+Istana Sepatu Toko	Jalan Raya Kepadangan 11, Sidoarjo	-7.48107	112.64590	3	

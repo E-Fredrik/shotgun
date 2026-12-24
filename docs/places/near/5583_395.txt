@@ -1,0 +1,21 @@
+Sdn 5 Jurug	Jalan Raya Sooko-Pudak, Ponorogo	-7.90942	111.67303	9	
+Drain-Net	Jl. Sooko - Jurug Dsn. Dalangan, RT.01/RW.01, Ponorogo	-7.90854	111.67174	9	
+Gereja Katolik Santo Hilarius Klepu - Ponorogo	Ponorogo	-7.90992	111.66158	9	
+TK Tunas Harapan	Ponorogo	-7.91265	111.67026	9	
+Desa Wisata Jurug	Desa Jurug, Kecamatan Sooko, Ponorogo	-7.90202	111.67814	8	
+MTs Assalam kecamatan Sooko kabupaten Ponorogo	Jl.Suru Sooko No. 1, kecamatan Sooko, Ponorogo	-7.91241	111.67081	8	
+Sombro,Sooko,Ponorogo	Sombro Sooko, Ponorogo	-7.91253	111.66881	8	
+POLSEK Sooko - Ponorogo	Jl. Raya Sooko No.28, Ponorogo	-7.91240	111.66894	8	
+Masjid Baitus Salaam	Ponorogo	-7.91009	111.66058	8	m
+Puskesmas Sooko Ponorogo	Jl. Raya Sooko No.38, Ponorogo	-7.91245	111.66943	7	
+Kali Sombro		-7.90139	111.67139	7	
+Rumah sunat Ahsan	Jalan Raya Ponorogo-Trenggalek 54	-7.91394	111.66953	6	
+SMPN 1 Sooko	Jalan Raya, Ponorogo	-7.90701	111.67239	6	
+Air Terjun Pletuk Ponorogo	Pulung	-7.90119	111.67532	5	
+klepu_2	Dukuh Sambi Desa Klepu Kec. Sooko, Ponorogo	-7.90942	111.67303	5	
+Porang umbi emas nusantara	Desa Bedoho rt 03 rw 01, Ponorogo	-7.90992	111.66158	5	
+Bunda Karina Store	Ponorogo	-7.90942	111.67303	5	m
+TK Dwp Sooko	Ponorogo	-7.90997	111.66135	5	
+Madu Tawon	rt/rw 03/06 sawahan, setumbal, jurug, sooko, Ponorogo	-7.90151	111.67736	5	
+Warkop & Sego Babad Lalapan Omah Mburi	Ponorogo	-7.91321	111.66838	4	c
+Aghauni Collection	Jl. Raya Jurug, Ponorogo	-7.90886	111.67236	4	

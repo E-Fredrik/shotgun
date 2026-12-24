@@ -1,0 +1,133 @@
+Sdn Babat Jerawat 1	Jalan Raya Babat Jerawat 1, Surabaya	-7.23999	112.62514	9	
+Mau Kenyang Frozen Food	Griya Benowo Indah Blok N-11, Surabaya	-7.23891	112.63129	9	f
+DeDoHo	Griya Benowo Indah M 15, RT 7, RW 13, Kelurahan Babat Jerawa, Kota Surabaya	-7.23881	112.63158	9	
+Arjuno Trans	Babat Jerawat	-7.23152	112.62702	9	
+MIS H. Achmad Ali	Jl. Sememi Kidul No.4, Surabaya	-7.23770	112.63721	9	
+Olakino Kafe	Ruko Pakal Regency, Jl. Raya Babat Jerawat No.142 A-04, Surabaya	-7.23932	112.62283	9	c
+Depot Mbak Bohay	Jl. Pd. Benowo Indah No.40, Surabaya	-7.23911	112.62959	9	f
+Mega Selang	GRIYA BENOWO INDAH BLOK N1, Surabaya	-7.23931	112.63124	9	
+sumber bahagia jaya	the green tamansari, Jl. Palem Sememi Raya No.46A No.B 32, Surabaya	-7.23723	112.63598	9	
+Warung Pecel Bu Soegiati	Pondok Benowo Indah blok FP-1, RT.04/RW.10, Surabaya	-7.23584	112.63280	9	f
+Anova Garage RC	Perumahan Jl. Pd. Benowo Indah No.16 Blok FK, Surabaya	-7.23921	112.62582	9	s
+XP Solution Surabaya	Pondok Benowo Indah Blok N, No. 9, Surabaya	-7.23723	112.62986	9	
+Jimmy Salon & Spa	Jalan Pondok Benowo Indah 2, Surabaya	-7.23778	112.62995	9	
+Masjid Al Hijrah	Jl. Palem Sememi Raya No.F29, Surabaya	-7.23601	112.63628	9	m
+Perumahan Oasis Utara	Jl. Oasis Sememi Utara III No.32, Surabaya	-7.23917	112.63763	9	
+Palm Oasis	Palm Oasis Sememi Utara, Sememi, Benowo, Surabaya	-7.23982	112.63747	9	
+Goolive	Pondok Benowo Indah, Blk. OO No.30, Surabaya	-7.23560	112.62747	9	
+Salon Lia PBI	Pondok Benowo Indah Blok FE No. 11, Surabaya	-7.23818	112.62433	9	
+Indomaret	Perumahan Pondok Benowo Indah, Surabaya	-7.23702	112.62849	9	s
+Sanggar Senam Rey Bella	Blok UU Jl. Pd. Benowo Indah No.6, Surabaya	-7.23739	112.62750	9	
+Depot Bu Mila	Jalan Pondok Benowo Indah Blok AW No. 15, Surabaya	-7.23382	112.62767	9	f
+Kumon Griya Benowo Indah	Perumahan Griya Benowo Indah, Jl. Mangga No.21, Surabaya	-7.23921	112.63175	8	
+Bengkel Motor Turis STR	Jl. Pd. Benowo Indah Blok AB No.3, Surabaya	-7.23904	112.62745	8	
+Gelora Bung Tomo	Jl. Jawar Surabaya, Pakal	-7.22321	112.62275	8	
+Wonosalam City Park	Surabaya	-7.23551	112.62737	8	
+SD Al Kautsar	Pondok Benowo Indah, Blk. OO No.33-35, Surabaya	-7.23593	112.62751	8	
+Bimbel Teman Pelajar Surabaya	Jl. Pd. Benowo Indah No.03 Blk DR, Surabaya	-7.23572	112.63062	8	
+Lizsha Salon	Pondok Benowo Indah CH 6, Babat Jerawat	-7.23169	112.62595	8	
+RW 07 Pondok Benowo Indah	Pondok Benowo Indah, Kel. Babat Jerawat, Kec. Pakal, Surabaya	-7.23707	112.62868	8	
+SMP Assa'adah Surabaya	Surabaya	-7.23751	112.63745	8	
+RH Burger and Kebab	Pondok Benowo Indah Y, RT.8/RW.8, Surabaya	-7.23589	112.62890	8	f
+Nikmat Aqiqah Catering	Jl. Pd. Benowo Indah Blk. OO No.30, Surabaya	-7.23553	112.62740	8	
+PPT Alif Islami	Unnamed Road, Surabaya	-7.23718	112.63246	8	
+RTH Hutan Kota Sidorejo Pakal Surabaya	Jalan Sidorejo 3, Surabaya	-7.23867	112.62238	8	
+Yusi Salon and Collection	Jl. Pd. Benowo Indah Blk. NN No.15B, Surabaya	-7.23553	112.62860	8	
+RW 07 Pondok Benowo Indah	Pondok Benowo Indah, Kel. Babat Jerawat, Kec. Pakal, Surabaya	-7.23755	112.62385	8	
+Sam Creative	Jl. Raya Pakal Surabaya No.65	-7.23809	112.62048	8	
+Aneka pompa air&jasa servis	Surabaya	-7.23613	112.62663	8	
+Rabbani Catering	Perumahan Western Village A2/19, Sememi, Benowo, Surabaya	-7.23641	112.63489	8	f
+Manna Collection	Jl. Pd. Benowo Indah Blok L No.2, Surabaya	-7.23772	112.63000	8	
+Rossa Collection	Jl. Pd. Benowo Indah No.6, Surabaya	-7.23735	112.63029	7	
+D'Laundry	Griya Benowo Indah Blok B / 09 , Pakal, Surabaya	-7.23914	112.63002	7	
+Balai Garuda Rt4-Rw09 PBI Bajer Pakal	Pondok Benowo Indah blok AR-AS, Surabaya	-7.23594	112.62708	7	
+YP Imam Syafi'i Surabaya	Surabaya	-7.23455	112.63111	7	
+Pakal Regency	Pakal Regency, Surabaya	-7.23865	112.62283	7	
+SD Negeri Pakal 2	Jalan Sidorejo I, Surabaya	-7.23806	112.62230	7	
+Lion Parcel - Pd. Benowo Indah	Jl. Pd. Benowo Indah Blok Tt No.6,Babat Jerawat, Surabaya	-7.23744	112.62779	7	
+Elwin bejo used car 2	Jalan Western Village masuk B5/12, Surabaya	-7.23790	112.63362	7	
+Masjid Darul Muttaqin Western Village	Western Village blok C1, Kecamatan Pakal	-7.23829	112.63470	7	m
+The Green Tamansari Surabaya	Jalan Palem Sememi Barat VI 32, Surabaya	-7.23649	112.63613	7	
+Panti Asuhan Yakarim Surabaya	Pondok Benowo Indah I 6, Surabaya	-7.23470	112.62513	7	
+Tk.sinar Surya	Pondok Benowo Indah I 11, Surabaya	-7.23519	112.62909	7	
+Masjid Arafat Dreaming Land	Dreaming Land D 2 Rd No.2, Surabaya	-7.23656	112.63366	7	m
+Makam Mbah Achmad Ali	Jalan Sememi Gang VI, Surabaya	-7.23848	112.63862	7	
+Alfamidi	Jalan Raya Pakal 02, Surabaya	-7.23781	112.62029	7	f
+Pondok Benowo Indah	Jalan Pondok Benowo Indah ci/19, Surabaya	-7.23627	112.62778	7	
+Pondok Benowo Indah	Pondok Benowo Indah 1 15, Surabaya	-7.23789	112.62489	7	
+Western village	Benowo, Surabaya	-7.23834	112.63400	7	
+PBI benowo	Jalan Raya Benowo, Surabaya	-7.23553	112.62767	7	c
+Perum.Griya Benowo Indah (GBI) Surabaya	Surabaya	-7.23938	112.63283	7	
+Masjid At Tauhid	Jl. Pd. Benowo Indah, Surabaya	-7.23681	112.62669	6	m
+Sangkar Burung Ryo RN	Jalan Sidorejo I 15A, Surabaya	-7.23762	112.62134	6	
+Indie Music & Distro	Jalan Pondok Benowo Indah 7, Surabaya	-7.23563	112.63081	6	
+Nugraha Interior	Jalan Pondok Benowo Indah 07, Surabaya	-7.23891	112.62961	6	
+PT Master Artha Kharisma	Surabaya	-7.23939	112.62088	6	
+Dreaming Land Street Art	Perum Taman Dreaming Land Benowo Surabaya	-7.23635	112.63286	6	
+GKI Bajem Benowo	Jl. Pd. Benowo Indah Blk. OO No.1, Surabaya	-7.23595	112.62764	6	m
+Yayasan Hotline Surabaya	Pondok Benowo Indah I 26, Surabaya	-7.23295	112.62794	6	
+Griya Benowo Indah	Jl. Griya Benowo Indah I Blk. A No.22, Surabaya	-7.23908	112.62996	6	
+Masjid Al-Ghofur	Jl. Pd. Benowo Indah, Surabaya	-7.23586	112.62938	6	m
+B3 Pizza	Western Village, blok c6 /20, Surabaya	-7.23944	112.63416	6	f
+PT. Terus Jaya Abadi	Jl. Raya Babat Jerawat 44(8), Kec. Pakal, Surabaya	-7.23929	112.62288	6	
+Tasya Salon PBI	Jl. Pd. Benowo Indah No.A6/9, Surabaya	-7.23276	112.62513	6	
+Ningrat	Jalan Mawar 3, Surabaya	-7.23603	112.63118	6	
+Kopi Lanang	Raya Pakal Jl. Pd. Benowo Indah, Surabaya	-7.23998	112.62919	6	c
+Pergudangan Pakal Indah	Jl. Raya Pakal Surabaya No.16	-7.23880	112.62106	6	
+Ravyan Konveksi dan Medis	Pondok Benowo Indah I 9, Surabaya	-7.23726	112.62981	6	h
+Panti Asuhan Baitul Yatim	Jl. Pd. Benowo Indah No.33, Surabaya	-7.23945	112.62941	6	
+DOJO Tarantula PBI Shotokai	Jl. Pd. Benowo Indah, Surabaya	-7.23646	112.63087	6	
+Kharisma Rubber	Jalan Raya Pakal 11, Surabaya	-7.23990	112.62009	6	
+Cakramedia52	Surabaya	-7.23603	112.63659	5	
+GBT (Gelora Bung Tomo) Surabaya	West Surabaya	-7.22308	112.62194	5	
+Green Deahan	Pondok benowo indah, Jl. Pd. Benowo Indah Blok. UU No. 6A, Surabaya	-7.23742	112.62744	5	
+Advokat Surabaya	Jl. Western Village Blk. A4 No.1, Surabaya	-7.23550	112.63423	5	
+Perum Korps Cacat Veteran Republik Indonesia	Perum Korps Cacat Veteran RI, Surabaya	-7.23963	112.62354	5	
+APP Apotek	Jl. Pondok Benowo Indah A/3, Surabaya	-7.23946	112.62920	5	h
+Klinik Keperawatan Benowo	Jl. Pd. Benowo Indah No.mor 7 Blok A, Surabaya	-7.23912	112.62936	5	
+Sinar Surya Cutterindo	JL. Raya Pakal, No. 16 Bl A/12, Pakal, Benowo, Surabaya	-7.23892	112.62109	5	
+Griya benowo indah blok F no 6	Griya benowo indah Blk. F No.6, Surabaya	-7.23831	112.63031	5	f
+Jaya Toko	Surabaya	-7.23762	112.63000	5	f
+Warung Sate Domas,Gresik	Surabaya	-7.23640	112.63590	5	f
+Warung Kopi Kekean	Jl. Western Village No.A5/4, Surabaya	-7.23764	112.63344	5	c
+AA Tailor	Jalan Raya Pakal 67, Surabaya	-7.23815	112.62041	5	
+IAI Surabaya	IAI SURABAYA	-7.23755	112.62385	5	
+Perumahan Pondok Benowo Indah	Benowo, Surabaya	-7.23832	112.62699	5	
+Universitas Wijaya Putra	Jl. Raya Benowo, Surabaya	-7.23955	112.62332	5	
+Nay's Coffee	Jalan Bukit Pakal III 12, Surabaya	-7.23791	112.62635	5	c
+Sirkuit Gelora Bung Tomo	Pakal	-7.22750	112.62180	5	
+Glory Laundry & Drycleaning Surabaya	pondok benowo indah, Surabaya	-7.23755	112.62385	5	
+Cleanfog Auto Care	Western Residence C/0, Surabaya	-7.23921	112.63241	5	
+Yayasan yatim piatu "Nur Ihsan"	Pondok Benowo Indah I 1, Surabaya	-7.23836	112.63107	5	
+Pondok Pesantren Baitul Arqom	Jalan Pakal Sumberan 23, Surabaya	-7.23961	112.62186	5	
+Ponpes al Hufadz	Surabaya	-7.23516	112.63168	5	
+Perumahan Dreaming Land	Dreaming Land, Surabaya	-7.23845	112.63266	5	
+Super Sangkar	Jl. Mulyomukti No.Kel No.11, Surabaya	-7.23939	112.62308	5	
+Pusat Amplop Lebaran	Jalan Pondok Benowo Indah Blok GM No.4, Surabaya	-7.23378	112.62946	5	
+TK Kuncup Bunga	Jl. Pd. Benowo Indah Blok K-1, Surabaya	-7.23815	112.62980	5	
+Bimbel Mentari Surabaya	Jalan Pondok Benowo Indah 23, Surabaya	-7.23572	112.63062	5	
+Bimbel Mentari Surabaya	Jalan Pondok Benowo Indah 23, Surabaya	-7.23588	112.63194	5	
+Depot Bu. Mus	Ruko Jalan Kembar, Jl. Pd. Benowo Indah, Surabaya	-7.23850	112.62984	4	f
+Jepp Kopi	Jalan Pondok Benowo Indah Blok BM No. 4, Surabaya	-7.23322	112.62759	4	c
+Omah Terapi Kopi - Jus Nutrisi - Jamu	Jl. Western Village No.A6/8, Surabaya	-7.23591	112.63429	4	f
+Bebek Goreng Patung Singa	Jl. Pd. Benowo Indah, Surabaya	-7.23636	112.62487	4	f
+PT Tema Energi Indonesia	Jl. Raya Pakal Surabaya Pergudangan Pakal Indah No.16	-7.23904	112.62112	4	
+Warkop DH	Pondok Benowo Indah I 6, Surabaya	-7.23740	112.62615	4	c
+Dwi Rimba Agung PT	Jalan Sememi Jaya 7, Surabaya	-7.23885	112.62188	4	
+Pondok Benowo Indah Blok AG-12	Jl. Pd. Benowo Indah No.12 Blok AG, Surabaya	-7.23820	112.62675	4	
+ATM Bank Central Asia	Pondok Benowo Indah I 9, Surabaya	-7.23509	112.62768	4	a
+Denpoo Mandiri Indonesia	Jalan Pondok Benowo Indah Blok RR/15, Surabaya	-7.23499	112.62688	4	
+Pondok Benowo Indah Blok S-07	Blok V 08, Jl. Pd. Benowo Indah No.V, RW.2, Surabaya	-7.23758	112.62402	4	
+Madrasah Ibtidaiyah Haji Hasyim	Jalan Babat Jerawat, Surabaya	-7.23995	112.62421	4	
+Karya Brothers Nusa Mesindo	Jalan Tambak Osowilangun Bl B/16, Surabaya	-7.23205	112.63003	3	
+Western Village B/11	Jl. Pd. Benowo Indah Jl. Western Village No.B4/11, Surabaya	-7.23707	112.63489	3	
+Pusoran	Pondok Benowo Indah FD 15, Surabaya	-7.23727	112.62491	3	
+Sisisatu	Jl. Pd. Benowo Indah No.a3-31, Surabaya	-7.23523	112.62486	3	
+Dundhee Yuwono	Surabaya	-7.23755	112.62385	3	
+Toko Pet Shop BrotherSF	Jl. Pd. Benowo Indah No.02 Blok D, Surabaya	-7.23790	112.62876	3	
+Ndog Asin H and N	Perumahan Jl. Dreaming Land No.28 Blk D4, Surabaya	-7.23577	112.63387	3	
+Indro indro	Pondok Benowo Indah I 11, Surabaya	-7.23562	112.63081	3	
+Lisiandi Hasil Laut	Jl. Sidorejo No.06, RT.2/RW.01, Surabaya	-7.23804	112.62180	3	f
+Parama Solutions	Jl. Palem Sememi Timur I No.10, Sememi, Kec. Benowo, Surabay	-7.23832	112.63577	3	
+Greenday Kids	Northwest Boulevard NV2 No.10, Surabaya	-7.23947	112.63167	3	
+PT Fashion Barkah Saputra	Jl. Palem Sememi Timur I No.10, Surabaya	-7.23944	112.63649	3	

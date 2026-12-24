@@ -1,0 +1,7 @@
+SMKN 1 Bendo Magetan	Jl. Raya Bendo, Magetan	-7.64571	111.42666	9	
+N3 Wedding Magetan	Desa Carikan RT. 11 RW 04, Kecamatan Bendo	-7.64524	111.43496	7	
+Bank Arthaya	Jl. Raya Bendo, Magetan	-7.64192	111.42793	6	a
+Masjid Desa Carikan	Magetan	-7.64160	111.43430	5	m
+PAUD Terpadu As Salam	Magetan	-7.64514	111.43282	5	
+Zarifah Snack	Jl. Mangga, RT.15/RW.06, Magetan	-7.64458	111.43037	4	
+Bimbel Al Hikmah	Jl. Mangga, Magetan	-7.64392	111.42915	3	

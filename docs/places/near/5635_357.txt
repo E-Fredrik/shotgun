@@ -1,0 +1,50 @@
+Mustika Motor Kamal	Jl. Trunojoyo No.9, Bangkalan	-7.15719	112.71797	9	
+SMP Darul Hidayah	Jl. Simpang 3 Dusun Ra’as, Geger, Bangkalan	-7.15460	112.71999	9	
+SDN Banyuajuh 3 Kamal	Jalan Manggis 14, Surabaya	-7.15760	112.71784	9	
+SDN Banyuajuh 3 Kamal	Jalan Manggis 14, Surabaya	-7.15466	112.71778	9	
+MIN 1 Bangkalan	Jl. Trunojoyo No.5, Bangkalan	-7.15925	112.71877	9	
+Toko kenzie cell	Jl. Trunojoyo No.13, Bangkalan	-7.15578	112.71733	9	
+Nadia Bakery	Jl. Trunojoyo No.30A, Bangkalan	-7.15764	112.71796	9	f
+Bank Jatim	Jl. Trunojoyo Desa, Bangkalan	-7.15692	112.71763	9	a
+Rumah Makan Moro Kangen	Jl. Raya Kamal, Bangkalan	-7.15809	112.71816	8	f
+Toko Buku Pustaka Fillah	Jalan Trunojoyo 51, Bangkalan	-7.15937	112.71873	8	
+Toko Adiva Cell	Jl. Trunojoyo No.20, Bangkalan	-7.15798	112.71812	8	
+Stasiun kopi kamal	Jl. Trunojoyo No.19, Bangkalan	-7.15789	112.71808	8	c
+Mie Endes Kamal	Jl. Trunojoyo No.31, Bangkalan	-7.15437	112.71693	8	f
+Ayam Bakar Rengsolo	Jl. Trunojoyo, Bangkalan	-7.15311	112.71635	8	f
+Waroeng Lalapan CJDW	Jl. Trunojoyo No.39, Bangkalan	-7.15254	112.71612	8	f
+Yasmin Mimi	Jl. Mangga Raya No.32, Bangkalan	-7.15418	112.71869	8	
+Bikru Zamzam Wisata	Jalan Raya Kamal, Gili Anyar, Kamal, Bangkalan	-7.14371	112.71348	8	
+Pelabuhan Timur	Kamal, Surabaya	-7.15569	112.71899	8	
+Dawam Parfum	Jl. Trunojoyo, Bangkalan	-7.15612	112.71746	8	
+Perumahan Cendana I	Jl. Trunojoyo, Bangkalan	-7.15385	112.71658	7	
+Gsc Universitas Trunojoyo Bangkalan Madura	Telang, Kamal, Bangkalan	-7.15418	112.71607	7	
+Masjid Al Ikhsan	Jalan P Trunojoyo, Bangkalan	-7.15667	112.71809	7	m
+RSIA Aslamy	Jalan Jambu Raya Perumnas Desa Perumahan Kamal Banyu Ajuh Ka, Bangkalan	-7.15760	112.71784	7	h
+Freeze Tech Servis AC	Perumahan Cendana 1, Blok F8 Garasi/Gudang, Bangkalan	-7.15421	112.71578	7	
+Yasmin Cat House	Jalan Mangga Raya 32, Bangkalan	-7.15419	112.71877	6	
+Kharisma Fokus Bangkalan	Tengginah, Kamal, Kec. Kamal, Kabupaten Bangkalan, Jawa Timu	-7.15314	112.71639	6	
+Perumnas Kamal	Jl. Salak VIII, Bangkalan	-7.15542	112.71764	6	
+Perumahan Gili Anyar 2000	Bangkalan	-7.15530	112.70891	6	
+Tahu Tek Depan Pom Bensin Kamal	Jl. Trunojoyo, Bangkalan	-7.15689	112.71769	5	f
+Ahli Tusuk Jarum	Jalan Nangka VIII 8, Bangkalan	-7.15703	112.71775	5	h
+Depot KARATE Bu Bakri	Jl. Jambu Raya, Bangkalan	-7.15535	112.71756	5	f
+Agricultural Training Center - ATC	Fakultas Pertanian Universitas Trunojoyo Madura, Bangkalan	-7.15673	112.71772	5	
+Aji Motor	Jl. Trunojoyo, Bangkalan	-7.15288	112.71635	5	
+Bravo	Bangkalan	-7.15543	112.71774	5	
+CK Cigarskruie	Jalan Mangga Raya 32, Bangkalan	-7.15416	112.71880	5	
+Zahra Studio	Jl. Jambu Raya No.65, Bangkalan	-7.15636	112.71972	5	
+Masjid Al-Ihsan	Jl. Trunojoyo No.61, Bangkalan	-7.15466	112.71667	5	m
+Slb Pgri Kamal	Jalan Jambu Raya 2, Bangkalan	-7.15566	112.71812	5	
+CAPO Corner	Pertokoan Niaga Kamal Blok B No.19, Sebelah utara SPBU (POM , Bangkalan	-7.15612	112.71773	4	c
+Mie Ayam Bakso Solo Pak Gendut	Jln. Trunojoyo Kecamatan Kamal, Bangkalan	-7.15262	112.71627	4	f
+SD Negeri Gili Barat	Jalan Raya Tajungan 10, Bangkalan	-7.15252	112.71140	4	
+Statoskop	Perumnas Jl. Mangga Raya No.1, Bangkalan	-7.15513	112.71819	4	
+D'Dengklek's Motorcycle Wash	Jl. Jambu Raya No.57, Bangkalan	-7.15618	112.71927	4	
+Pln Kamal	Gili Anyar, Kamal, Bangkalan	-7.14950	112.71476	3	
+Dokter Fadhori	Jl. Jambu Raya, Perumnas, Desa, Bangkalan	-7.15537	112.71770	3	h
+Praktek dr. Fadhori	Jl. Jambu Raya No.7-11, Bangkalan	-7.15531	112.71757	3	h
+Sosis Bakar Aisyah	Jalan Mangga III 19, Bangkalan	-7.15479	112.71917	3	f
+Jl. Jambu raya no. 35 perumnas kamal	Jl. Jambu Raya No.35, Bangkalan	-7.15566	112.71846	3	
+Arini Apotik	Jl. Trunojoyo No.48, Bangkalan	-7.15499	112.71701	3	h
+Sate Merah	Jalan Manggis 9, Bangkalan	-7.15472	112.71787	3	f

@@ -1,0 +1,39 @@
+Republik Dendy Cafe	Hutan, Mojoroto, Kediri, Jawa Timur	-7.81300	111.97067	9	c
+Fakultas Teknik Sipil Universitas Kadiri	Jalan Selomangleng 1, Kediri	-7.80945	111.97485	9	
+Nur Terpal	Jl. Selomangleng No.122 Boro, RT.012/RW.02, Kediri Kota	-7.81007	111.97717	9	
+Warkop Protelon	Jl. Selomangleng No.42, Kediri Kota	-7.80998	111.97838	8	c
+Toko Koko	Jl. Selomangleng No.41, Kediri Kota	-7.80988	111.97733	8	s
+Elsgaa Copy	Jalan Lingkar Maskumambang 1, Kediri	-7.80257	111.97984	8	
+Universitas Kadiri	Jalan Selomangleng 1, Kediri	-7.80934	111.97461	8	
+BNN Kota Kediri	Kediri Kota	-7.80948	111.97522	8	
+Pura Penataran Agung Kilisuci	Jl. Selomangleng No.1, Kediri Kota	-7.80763	111.97468	8	m
+Bukit Goaselomanggleng	Pojok	-7.80889	111.96889	8	
+Bukit Klotok		-7.81936	111.96674	8	
+Gunung Maskumambang	Pojok Mojoroto, Kediri Kota	-7.80612	111.97638	8	
+Politeknik Negeri Malang PSDKU Kediri	Jl.Lingkar Maskumambang, Kediri	-7.80464	111.97511	7	
+Politeknik Kediri Kampus 2	Kediri Kota	-7.80227	111.97995	7	
+Kali Tretes (periodiskt vattendrag i Indonesien, Jawa Timur, lat -7,82	Kediri Kota	-7.81667	111.97501	7	
+Penangkaran Rusa Brigif	Kediri Kota	-7.80273	111.97726	7	
+Fakultas Ilmu Kesehatan	Jl. Selomangleng No.1, Kediri Kota	-7.80945	111.97447	7	
+Kampus Unik Kediri	Kediri	-7.80939	111.97472	7	
+Kawasan Gua Selomangkleng	Kediri	-7.80885	111.97523	7	
+Universitas Kediri	Kediri	-7.80965	111.97547	7	
+Puncak Maskumambang Kediri	Kediri Kota	-7.80993	111.97456	6	
+Jagal Suket Kediri	kota kediri	-7.80371	111.97736	6	f
+Garasi ARASY Transport	Jalan Pajajaran 25, Kediri Kota	-7.81376	111.97717	6	
+Job Placement Center Universitas Kadiri	Jalan Selomangleng 1, Kediri	-7.80934	111.97461	6	
+Makam Klotok	Klotok, Kediri	-7.81936	111.97678	6	
+Pon Pes Dzikrul Ghofilin	Jl.Tembus Lb . tupang, Kediri	-7.81633	111.97507	5	
+DEV Komputer Labs	Jalan Selomangleng 46B, Kediri	-7.80990	111.97764	5	
+Padepokan Mayangkoro Original	Kediri	-7.81428	111.97510	5	s
+Goa Selomangleng	Jalan Mastrip 1, Kediri Kota	-7.80543	111.97986	5	
+sirkuit motocross klotok, kediri	Kediri	-7.80575	111.97345	5	
+Krematorium	Kediri Kota	-7.81774	111.97721	5	
+Selomangkeng Cave Swimming Pool	Pojok	-7.80797	111.97246	5	
+Kantor ( Disbudaparpora ) Bidang Pariwisata Kota Kediri	Jl. Lingkar Maskumambang, Kediri Kota	-7.80759	111.97412	4	
+Taman Bermain Gunung Klotok	Kediri Kota	-7.81001	111.97388	4	
+Fakultas Ekonomi	Jl. Selomangleng No.1, Kediri Kota	-7.80926	111.97434	4	
+SG bata ringan	Jalan Lingkar Maskumambang 1, Kediri	-7.80464	111.97511	4	
+Harmonara Interior Studio	Kota Kediri, Jawa Timur	-7.80403	111.97810	3	
+Rumah Kost Unik	Kediri Kota	-7.80973	111.97678	3	
+Pawonomah	Perum Wilis Indah 2 Blok J.14, Kediri Kota	-7.81794	111.97990	3	

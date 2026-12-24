@@ -1,0 +1,114 @@
+SMA Negeri 1 Mejayan	Jl. Panglima Sudirman No.82, Madiun	-7.54816	111.65237	9	
+Indomaret Tenggilis Mejoyo	Jl. Raya Tenggilis Mejoyo No.14, Surabaya	-7.31455	112.76517	9	s
+SMAN 2 Mejayan	Jl. Panglima Sudirman No.58, Madiun	-7.54858	111.66801	9	
+Kantor Camat Tenggilis Mejoyo	Jl. Prapen Indah Blok E No.1, Surabaya	-7.31396	112.75700	9	
+Masjid Besar Al Mawa Mejobo	Jl. Mejobo Kidul, Kudus	-6.82981	110.89109	9	m
+Puskesmas Mejuwet	Jalan Dr. Soetomo No.206, Bojonegoro	-7.16337	112.04279	9	
+Malibu Seluler Mejobo	Jl. Suryo Kusumo No.538 RT 01/03, Kudus	-6.82943	110.89221	9	
+SMPN 4 Mejayan	Jl. Pisang No.100, Madiun	-7.58059	111.67729	9	
+SMA Negeri 2 Mejayan	Jalan Panglima Sudirman 58, Madiun	-7.54836	111.66817	9	
+Polsek Mejobo	Jl. Lingkar Timur, Kudus	-6.83938	110.87589	9	
+Smp 1 Mejobo Kudus	Jalan Budi Utomo 205, Kudus	-6.82377	110.86790	9	
+SDN Tenggilis Mejoyo 1 Surabaya	Jalan Tenggilis Utara 1, Surabaya	-7.31586	112.75457	9	
+SD Negeri 3 Mejobo	Jl. Suryo Kusumo No. 715, RT.6/RW.3, Mejobo, Kudus	-6.82953	110.89598	9	
+SMP Negeri 2 Mejayan	Jalan Sudirman 143, Caruban	-7.54786	111.65495	9	
+SMP Negeri 2 Mejayan	Jalan Sudirman 143, Caruban	-7.54993	111.67777	9	
+Smpn 2 Mejobo	Jalan Suryo Kusumo, Kudus	-6.82957	110.89696	9	
+Tugu Identitas SMAN 1 Mejobo	Jl. Budi Utomo, Kudus	-6.83231	110.86626	9	
+SD Negeri 02 Mejobo	Jalan Suryo Kusumo 715, Kudus	-6.82780	110.88854	9	
+SMA Negeri 1 Mejayan	Jalan Panglima Sudirman 142, Madiun	-7.63071	111.52126	9	
+Smk Pgri 1 Mejobo Kudus	Jl. Jend. Sudirman Golantepus Mejobo, Jati, Golantepus, Kec., Kudus	-6.80800	110.89021	8	
+GKKAI Jemaat Tenggilis Mejoyo	Jl. Raya Tenggilis Mejoyo No.87, Surabaya	-7.31567	112.76504	8	m
+Palang Mejayan	Jl. Panglima Sudirman No.79 A, Madiun	-7.54959	111.66640	8	
+SMP Negeri 2 Mejobo	Jalan Raya Mejoba, Kudus	-6.81277	110.85651	8	
+SD Negeri Blabakan Mejayan	Jalan Blabakan, Madiun	-7.54810	111.67603	8	
+Yayasan Nurul Yasin Mejob	Jl. Mejobo Kidul, Kudus	-6.83193	110.89266	8	
+SD Negeri Mejoyolosari	Dusun Mejoyolosari, Gudo, Krembangan	-7.60723	112.18778	8	
+SDN Mejoyo	Jalan Bima No.66, Mojokerto Kabupaten	-7.49472	112.52022	8	
+Meja Digital Printing	Jl. Maluku, Blitar	-8.12695	112.17413	8	
+Teh Desa Indonesia - Tenggilis Mejoyo	Jl. Kutisari Utara No.16, Surabaya	-7.33053	112.74882	8	c
+KB Mentari Mejayan	Jl. Ciliwung Jl. Pereng No.3, Madiun	-7.54593	111.66875	8	
+Produsen Meja Kursi Sekolah	Perum Pasar Wisata Ruko Blok C no. 15, Sidoarjo	-7.49947	112.69268	8	
+Gudang Meja Lipat Malang	Jl. Sudimoro No.22, RT.4/RW.6, Malang	-7.93669	112.62883	8	
+SMP Negeri 3 Mejayan	Jl. Ahmad Yani No.134, Madiun	-7.53424	111.64964	8	
+Kedai kopi Meja Kayu	Jl. Drs. Moh. Hatta, Jombang	-7.56809	112.34972	8	c
+Meja Lipat Al Fatih	Jalan Perumahan Surya Asri F 16, Lumajang	-8.07072	113.23183	8	
+Meja Lipat Al Fatih	Griyo Wonorojo Indah 11, Lumajang	-8.07726	113.23685	8	
+Meja Kursi Sekolah - CV Puncak Gede	Perumahan Bulan Terang Utama Blok Kiri, Blk. KR 25 No.2, Malang Kota	-7.98675	112.67361	8	
+Meja Lipat Al Fatih	Griyo Wonorojo Indah 11, Lumajang	-8.07678	113.24429	8	
+UPT Pendidikan Kecamatan Mejobo	Jalan Surya Kusuma, RT. 3/RW 7, Kudus	-6.82728	110.88228	8	
+SD 3 Mejobo Kudus	Jalan Suryo Kusumo 715, Kudus	-6.82762	110.88821	7	
+Rungkut Mejoyo Utara AG 19	Jl. Rungkut Mejoyo Utara No.AG 19, Surabaya	-7.31915	112.76611	7	
+Puskesmas Mejobo	Jl. Raya Kesambi No.Raya, Kudus	-6.82984	110.89965	7	
+Gunung Mejo	Lumajang	-7.92389	113.23222	7	
+@ Pasar Brayung-Mejobo	pasar brayung mejobo, Kudus	-6.83012	110.89849	7	f
+Bumdesma Mejayan Asti Lkd	Jalan Flamboyan No. 05, Kecamatan Mejayan	-7.54692	111.65771	7	
+Warkop Wakso Mejerat Pungging	Unnamed Road, Mojokerto	-7.52812	112.57863	7	f
+The mejiku	Ruko palm square city TF 21, Sidoarjo	-7.28145	112.68458	7	f
+Dunia Meja Kursi	10th, WISATA BLOK MAS C7-27, Surabaya	-7.33387	112.66344	7	
+SPX Express Tenggilis Mejoyo	16 Jalan Raya Tenggilis Mejoyo, Kecamatan Rungkut	-7.31516	112.76488	7	
+Lion Parcel - Tenggilis Mejoyo Sub	Jl. Raya Tenggilis Mejoyo Ka-8, Surabaya	-7.31725	112.76401	7	
+Viva Apotek Rungkut Mejoyo	Jl. Raya Rungkut Mejoyo No. 32, Kecamatan Rungkut	-7.32063	112.76534	7	h
+Kelurahan Tenggilis Mejoyo	Tenggilis Mejoyo BB/1, Surabaya	-7.31887	112.75426	7	
+Kendangsari Gg.iii No.85 Rt/Rw:003/003 Tenggilis Mejoyo Surabaya	Kendangsari Gg.III No.85 Surabaya, Kecamatan Tenggilis Mejoyo	-7.32395	112.74789	7	
+Mejuwet Sumberjo	mejuwet sumberjo bojonegoro	-7.16100	112.04954	7	
+Kantor Kelurahan Tenggilis Mejoyo	Jl. Tenggilis Mejoyo Utara III, Surabaya	-7.31916	112.76164	7	
+Kantorpos Mejobo	Kudus	-6.82861	110.88945	7	
+Kali Mejoyo	Surabaya	-7.31111	112.77056	7	
+Perumahan Rungkut Mejoyo Selatan	Jl. Rungkut Mejoyo Selatan, Surabaya	-7.32069	112.76492	7	
+Balai Desa Mejayan	Caruban	-7.54849	111.66721	7	
+Lapangan Rungkut Mejoyo Utara	Rungkut Mejoyo Utara, Surabaya	-7.31587	112.76570	7	
+Rawa Akbar Temulus Mejobo Kudus	Temulus, Kudus	-6.84801	110.89516	7	f
+Wates Kebonagung Mejayan Caruban	Jalan Wates 3, Madiun Kabupaten	-7.57620	111.67702	7	
+SMK Bhakti Mejayan	Jalan Kol Marhadi 31, Caruban	-7.54440	111.66795	7	
+Desa kebonagung 02 Dukuh Godang Kec Mejayan Kab Madiun	Desa kebonagung 02 Kec Mejayan Kab Madiun, Madiun Kabupaten	-7.59732	111.68822	7	
+Prapen Indah Tenggilis Mejoyo Surabaya	Surabaya	-7.31507	112.75944	7	
+Rungkut Mejoyo Utara AF 09	Jalan Tenggilis Mejoyo Utara V No. 19 Blok AF 09, Surabaya	-7.31854	112.76481	7	
+Kali Mejayan	Madiun	-7.54222	111.66584	7	
+Alamat Desa Jepang. Kec Mejobo	Kudus	-6.83031	110.86996	7	
+Mejoyo City Gudo Jombang	Gudo	-7.60677	112.18650	7	
+Indomaret Mejobo	Jl. Kudus Pati KM 5 RT 01 / RW 01, Golantepus	-6.82917	110.89108	7	s
+Ds.mejoyo Bangsal Mojokerto	Ds.Mejoyo Bangsal Mojokerto, Mojokerto Kabupaten	-7.49521	112.51974	7	
+Mejayan Nagari	Madiun	-7.62819	111.51771	7	
+Warung Mejoyo	Jl. Raya Kalirungkut No.55, Surabaya	-7.31910	112.76935	6	f
+Puskesmas Mejayan	Jl. Panglima Sudirman No.52, Madiun Kabupaten	-7.54877	111.66985	6	h
+Pesona Wisata Alam Gunung Mejid	Pandak Balong Ponorogo	-7.87112	111.46135	6	
+Taman Kota Mejayan	Caruban Krajan Kec. Mejayan	-7.54838	111.65504	6	
+Wong Godang Kebonagung 02 Kec Mejayan Kab Madiun	Desa kebonagung Mejayan Caruban	-7.59732	111.68822	6	
+Godang Kebonagung 02 Kec Mejayan Kab Madiun	Desa kebonagung Mejayan Caruban, Madiun	-7.57976	111.59100	6	
+Yayasan Nurul Yasin-NUYA Mejobo Kudus	jln sengon pogog RT 08 RW 04 Mejobo Kudus	-6.82772	110.88342	6	
+Smkn 1 Mejayan	Madiun	-7.64499	111.53065	6	
+Kolam Renang SMK Model PGRI 1 Mejayan	Madiun	-7.54350	111.66711	6	
+Kantor Desa Mejobo	Jalan Suryo Kusumo, Kudus	-6.82895	110.88975	6	
+SDN Mejuwet 1 Bojonegoro	Jalan Panglima Sudirman 156, Bojonegoro	-7.16374	112.04288	6	
+Balai RW 06 Tenggilis Mejoyo	Jl. Tenggilis Mulya No.81, Surabaya	-7.32244	112.75755	6	
+Tenggilis Mejoyo Selatan VIII no. 31	Selatan VII No.A21, Surabaya	-7.32340	112.75842	6	
+Lotus Meja Kursi Cafe	Jl. Darmo Permai Utara I No.22-20, Surabaya	-7.27685	112.68751	6	
+Saka Bhayangkara Polsek Mejayan	Madiun	-7.54489	111.65803	6	
+Ponpes Nurul Furqon Mejobo	Jalan Suryo Kusumo, Kudus	-6.82989	110.89700	6	f
+SDN Mejayan 01	Jl. Panglima Sudirman No.109, Madiun Kabupaten	-7.54874	111.66150	6	
+Bank BRI Unit Mejoyo	Jl. Rungkut Asri Utara VI, Surabaya	-7.32306	112.77571	5	a
+Bank BRI UNIT Mejayan	Jl. Ahmad Yani No.57, Madiun	-7.54537	111.65752	5	a
+Griya Mejayan Asri	Pesona Griya Mejayan AA02, Caruban	-7.54034	111.67039	5	
+Mejayan Jawa Timur Indonesia	Desa kebonagung 02 Kec Mejayan Caruban kab Madiun 63153	-7.62908	111.69296	5	
+Giuseppe Mejayan Stadium	Ds. Ngringinrejo RT.03/RW. 01, Bojonegoro	-7.16392	111.86855	5	
+GUPDI Rungkut Mejoyo Selatan	Surabaya	-7.33201	112.79961	5	m
+Puskesmas Mejayan	Jalan Panglima Sudirman, Madiun	-7.54858	111.67438	5	h
+Meja lipat Rejoagung	Jalan Pahlawan 5, Tulungagung	-8.04251	111.91560	5	
+SD N Kebonagung 02 Kec Mejayan Kab Madiun	Kebonagung Kec Mejayan Kab Madiun	-7.58546	111.67989	5	
+SMK PGRI 1 Mejayan	Jl. Kolonel Marhadi No.25, Madiun Kabupaten	-7.54586	111.66766	5	
+Polsek Mejayan	Jalan Jenderal Achmad Yani, Caruban	-7.53850	111.65540	5	
+Toko Pertanian Mejobo Kudus	Rt 3 Rw 2, Jalan Suryo Kusumo 337, Kudus	-6.82783	110.88716	5	
+Kec. Mejayan	Madiun	-7.54575	111.65585	5	
+Warung Mejoyo	Jalan Raya Kalirungkut 55, Surabaya	-7.32881	112.75021	5	f
+GUPDI Rungkut Mejoyo	Jl. Rungkut Mejoyo Selatan VI No.51, Surabaya	-7.32359	112.76415	5	m
+MWC NU Kecamatan Mejobo	Jl. Suryo Kusumo, Kudus	-6.82966	110.90068	5	
+Masjid Mejerok	Lamongan	-7.06495	112.21564	5	
+Hulwa Meja Kursi Sekolah	Jalan Juwet Utara Depan Puskesmas Porong, Sidoarjo	-7.53865	112.69347	5	
+Rungkut Mejoyo Utara VIII blok AB 24	Jl. Rungkut Mejoyo Utara VIII Blok AB No.24, Surabaya	-7.31696	112.76517	5	
+Makam Islam Boto Putih Tenggilis Mejoyo	Jl. Raya Tenggilis Mejoyo, Surabaya	-7.31552	112.76463	5	
+Dunia Meja Kursi	10th, WISATA BLOK MAS C7-27, Surabaya	-7.31518	112.66366	5	
+SMK Negeri 1 Mejayan	Jalan Imam Bonjol 9, Madiun Kabupaten	-7.55255	111.66029	5	
+Kkgpai Tenggilis Mejoyo 2	Jalan Sarono Jiwo I 1, Surabaya	-7.31213	112.75809	5	
+Kebun Blimbing Dsn Mejayan Ds Ngringin rejo Kec. Kalitidu Kab Bojonego	Dsn Mejayan, Ds Ngringin 0rejo Kec Kalitidu	-7.20364	111.82659	5	
+TK Al Amin Jepang Mejobo	Kudus	-6.82564	110.86655	5	

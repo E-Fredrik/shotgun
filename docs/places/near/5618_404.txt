@@ -1,0 +1,14 @@
+Kantor Pos Doko	Jl. Abdul Salam No.6, Blitar	-8.08435	112.37143	9	
+Siomay Batagor Kriwil	Jl. Abdul Salam Depan Kantor Camat No.10, Blitar	-8.08490	112.36987	8	f
+Dsn Ngadirejo	Dsn. Ngadirejo, Ds. Genengan, Kec. Doko, Kab. Blitar	-8.09316	112.37106	8	
+Aldy Rabbitry	Jalan Abdul Salam 24, Blitar Kabupaten	-8.08575	112.37541	8	
+Masjid Al-Falah Desa Genengan	Dsn. Genengan RT 1 RW 1 Desa Genengan Kec. Doko, Kecamatan Doko	-8.08871	112.36172	7	m
+Mbah Shodik	Genengan RT 2 RW 1 Kec. Doko, Kecamatan Doko	-8.08935	112.36105	7	
+Durian Ros	Genengan RT 2 RW 1 Kec. Doko, Kecamatan Doko	-8.08914	112.36092	7	f
+Kali Brangan		-8.09861	112.37389	7	
+Gedung Bersama KPRI Doko	Blitar	-8.08666	112.36189	6	
+Wahyu Fotocopy	8f8d8588a98c842, Blitar Kabupaten	-8.08475	112.37106	5	s
+Desa Doko		-8.09373	112.36988	5	
+TK Al Hidayah	Blitar	-8.08912	112.36125	4	
+Puskesmas Doko	Jl. Abdul Salam No.7, Blitar Kabupaten	-8.08199	112.37276	4	h
+Bank BRI UNIT Doko	Dsn Sebeng, RT.002/RW.001, Blitar	-8.08648	112.36279	4	a

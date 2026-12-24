@@ -1,0 +1,20 @@
+Samudramart	Jalan Sampangan 7, Banyuwangi	-8.43500	114.34028	9	f
+Pos TNI Angkatan Laut Muncar	Jl. Suparman, Banyuwangi	-8.43608	114.34019	8	
+Petis Arba	Jl. Sampangan, Banyuwangi	-8.43726	114.34000	8	
+Kali Tembokrejo	Banyuwangi	-8.42694	114.34000	7	
+Mi Miftahul Ulum Sampangan Muncar	Sampangan Kedungrejo muncar	-8.43746	114.34036	7	
+PT. Sumber Yala Samudera	Jalan Sampangan,19, Muncar	-8.43707	114.34003	7	
+Pasar Ikan Segar Brak Kalimoro	Jl.brak Jl. Raya Muncar, Banyuwangi	-8.43254	114.34066	7	
+Sari Laut Jaya Food Products	Banyuwangi	-8.43920	114.34670	7	f
+Pt. Blambangan Foodpackers Indonesia	Jalan Sampangan 1, Banyuwangi	-8.43526	114.34028	7	f
+Pantai Satelit Muncar	Banyuwangi	-8.42393	114.34023	7	
+Banyuwangi Muncar Sampangan	Jl. Sampangan, RT.2/RW.3, Banyuwangi	-8.43964	114.34134	6	
+Mi Miftahul Ulum Sampangan Muncar	Sampangan Kedungrejo muncar, Banyuwangi	-8.43986	114.34032	6	
+Minimarket samudra	Jalan Sampangan 7, Banyuwangi	-8.43498	114.34029	6	f
+Pelabuhan Perikanan Pantai Muncar Banyuwangi	Pantai Muncar, Banyuwangi	-8.43858	114.34700	6	
+Firs_transportasi	Kec, Jl. Pelabuhan Muncar Gg Villa, RT./Rw/RW.003/001, Banyuwangi	-8.43875	114.34062	5	
+Musholla Baital Mau'ah	Jalan Sampangan, Banyuwangi	-8.43968	114.34178	5	m
+Batik Banyuwangi	Jalan Sampangan 42, Banyuwangi	-8.43564	114.34023	5	
+Tempat Pelelangan Ikan Muncar	Banyuwangi	-8.43375	114.34036	5	
+UD Sinar Bahari	Jl. Sampangan No.9B, Banyuwangi	-8.43492	114.34025	5	
+Willy Cafe	Gg. Cumi-Cumi Jl. Sampangan, Banyuwangi	-8.43937	114.34125	3	c

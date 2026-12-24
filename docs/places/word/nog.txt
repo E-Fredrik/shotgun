@@ -1,0 +1,33 @@
+SPBU COCO Lumajang Nogosari	jalan raya nogosari kecamatan rowokangkung kabupaten lumajan	-8.18510	113.29002	9	g
+Pasar Nogosari	Jl. Raya Nogosari No.33, RW.02, Lumajang	-8.18938	113.29169	9	s
+Puskesmas Nogosari	Unnamed Rd, Jember	-8.25997	113.56963	9	
+Resto Rodjo Nogo	Siliragung, Banyuwangi	-8.56520	114.10706	9	f
+Resto Rodjo Nogo	Siliragung, Banyuwangi	-8.55495	114.11951	9	f
+Warkop Nogleng	Jl. Bojonegoro-Jombang No.97	-7.39866	112.21587	8	c
+Rodjo Nogo Resto	Jalan Sukorjo, Dsn. Seloagung, Ds. Siliragung, Kec. Siliragu	-8.56518	114.10703	8	f
+Rodjo Nogo Resto	Jalan Sukorjo, Dsn. Seloagung, Ds. Siliragung, Kec. Siliragu	-8.56394	114.13159	8	f
+Warkop Cak Nogleng	Jl. I Gusti Ngurah Rai No.8, Trenggalek	-8.04795	111.71001	8	f
+SD Negeri Nogosari	Jalan Kulak, Rt. 001/12, Pasuruan	-7.65029	112.70573	8	
+TKIT Ar-Rahmah Nogosari	Jl. Mayjen Sukartiyo, Lumajang	-8.20046	113.29594	8	
+Toko Emas Nogo Niki Sami	Jl. Raya Tebon No.212, Magetan	-7.56058	111.45132	8	
+Pojok Cafe Nogosari Lumajang Jawa timur	Lumajang	-8.19129	113.28860	8	f
+SD Negeri 09 Nogosari	Jalan Gumuk Limo Gosari, Rt. 22/04, Jember	-8.23795	113.60782	8	
+Lapangan Pasar Nogosari	Nogosari, Lumajang	-8.18905	113.29263	8	
+Balai Desa Nogosari Lumajsng	Nogosari Rowokangkung, Lumajang	-8.19190	113.29318	8	
+Cekdam Nogosromo	Jatibanteng	-7.78370	113.69350	8	
+Gunung Nogo	Pasuruan	-7.76556	112.65276	7	
+Gunung Nogkojisin	Madiun	-7.48500	111.76695	7	
+SD Negeri Nogosari 02	Nogosari, Rambipuji	-8.26500	113.58071	7	
+Masjid Nurun Ni'mah Kyai Abdul Hamid Nogosari	Pakel, Nogosari, Kec. Sukosari, Kabupaten Bondowoso, Jawa Ti, Kecamatan Sukosari	-7.92237	113.96680	7	m
+KIM Nogosari	jalan soekertjo, Lumajang	-8.19232	113.29314	6	
+Po.nogo Wijoyo	Jl. Ahmad Yani No.120, Nganjuk	-7.60730	111.89993	6	
+Griya Nogosari Indah No. 8	Jl. Griya Nogosari Indah, Pasuruan	-7.64087	112.71579	6	
+Nogogeni ITS Team	Departemen Teknik Mesin Industri, ITS, Surabaya	-7.27842	112.79171	6	
+Ponpes Al-Mukhtar Nogosari Curahdami	jl. KH Husain No. 01 Nogosari Curahdami Sukorambi, Jember	-8.10659	113.65070	6	
+SD Islam Al-Bahruddin Nogosari-Rowokangkung	Jl. Mayjen Soekartijo-Nogosari-Rowokangkung, Lumajang	-8.20353	113.33082	6	
+SD Islam Al-Bahruddin Nogosari-Rowokangkung	Jl. Mayjen Soekartijo-Nogosari-Rowokangkung, Lumajang	-8.18536	113.28974	5	
+Ma'arif Nogosari	Pasuruan	-7.64410	112.69920	5	
+NOG Resto Jember	Jember, Indonesia	-8.19675	113.63451	5	f
+Angkringan sultan 3 Nogosari kec.rowokangkung	Jalan Sukartiyo, Lumajang	-8.19062	113.29212	5	f
+Bakso Nogiri	Jl. Semarang - Surakarta	-7.56392	110.85308	5	f
+Balai Desa Nogojatisari	Candisari	-7.29854	112.28843	5	

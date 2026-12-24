@@ -1,0 +1,762 @@
+Oakwood Hotel & Residence Surabaya	Jl. Raya Kertajaya Indah No.79, Surabaya	-7.28007	112.78136	9	
+Hotel Victoria Boutique Residence	Jl. Ciujung No.7, Malang Kota	-7.95461	112.64053	9	
+Java Paragon Hotel and Residences	Jalan Mayjen Sungkono 101, Surabaya	-7.29176	112.71542	9	
+Cakra Resident Hotel	Jl. Kawi No.1, Malang Kabupaten	-8.17598	112.68346	9	
+Gki Residen Sudirman	Jalan Residen Sudirman 14, Surabaya	-7.25682	112.75383	9	
+New Green Hill Residence	Jl. New Green Hill Residence 2/CC-15, Surabaya	-7.34312	112.79348	9	
+City Residence Kutai 32	Jl. Kutai No.32, Surabaya	-7.29155	112.73409	9	
+Nite and Day Residence Pavilion Permata Surabaya	Abdul Wahid Siamin 251 B Apartmen Pavilion Permata Tower 2 U, Surabaya	-7.29201	112.70560	9	
+Raka Residence Syariah	Jl. Slamet Cokro No.35, Banyuwangi	-8.47627	114.22684	9	
+OYO 1306 Kraton Mas Family Residence	Jl. Letjend MT. Haryono No.57, Pacitan	-8.20063	111.09367	9	
+The Peak Residence	Jalan Basuki Rahmat 8, Surabaya	-7.26157	112.73966	9	
+Klaska Residence	Jl. Jagir Wonokromo No.100, Surabaya	-7.30299	112.74363	9	
+Spring Residence	Perumahan Spring Residence, Ruko A No 5-6, Kelurahan Kalipec, Sidoarjo	-7.47907	112.74857	9	
+Kosayu Residence	Jalan Rungkut Mejoyo Utara IV No.12, AG No.6, Surabaya	-7.31892	112.76456	9	
+Parahyangan Residence	Jl. Temuguruh, Banyuwangi	-8.32559	114.18996	9	
+Permata Kwangsan Residence	Tambak, Sidoarjo	-7.41088	112.77196	9	
+Mutiara Kunir Residence	Perum Mutiara Residence A/3, Malang	-8.21608	113.22266	9	
+D'widjie Residence	Jl. Hasanudin, Madiun	-7.73617	111.52724	9	
+Adyna Residence C-06	Adyna ResidenceJl, Jl. Renang BLOK CC 06, Malang Kota	-7.92172	112.61605	9	
+OYO 1194 Villa Bukit Panderman Residence	Jl. Leci Blok HH 1019, Batu	-7.89269	112.51295	9	
+Audah Syariah Residence	Jl. Cisadane No.15-D, Surabaya	-7.29313	112.73375	9	
+OYO 91743 Choirul Residence	440 Semambung, Gedangan, Sidoarjo, Jawa Timur, 61623, Indone	-7.37880	112.74417	9	
+Gresik Residence	No, Jl. Mayjend Sungkono, Gresik	-7.17426	112.62589	9	
+Tirtomadu Residence	Madura 8, Blitar	-8.10443	112.18192	9	
+Rahayu Residence Syariah	Jl. Raya Kediri - Pare No.61, Kediri Kabupaten	-7.81482	112.07076	9	
+Rabbani Residence	Unnamed Road, Jember	-8.20791	113.68911	9	
+LG Residence	Jl. Dukuh Kupang XXVI No.42 No. 40 A, Surabaya	-7.28444	112.71288	9	
+Natura Residences	Jl. Stadion No.3, Sidoarjo	-7.43786	112.72442	9	
+Adyna Residence	ADYNA RESIDENCE, Jl. Pangestu, Telasih, Kepuharjo, Kec. Kara	-7.91925	112.61722	9	
+SBY Residence	Jl. Tj. Sari No.2, Surabaya	-7.26081	112.69269	9	
+Rembangan Hill Residence blok Y nomor 26	Jl. Rembangan Hill No.8 Residsnce Blok G, Jember	-8.13752	113.73270	9	
+Springville Residence	Jl. Raya Kedung Asem No.7, Surabaya	-7.32146	112.77391	9	
+Myrra Residence	Jl. Vinolia I, Malang	-7.93619	112.61054	9	
+Athara Residence Kota Batu	Jl. Alternatif Batu-Malang	-7.88208	112.55106	9	
+Woodville Residence	Cluster Ebony Blok B2-09, Jl. Wood Ville Residence, Sidoarjo	-7.41503	112.74790	9	
+Perum Gaza Residence	Dusun Kenari RT. 002 RW. 007 Desa Sidopekso, Probolinggo	-7.74963	113.42743	9	
+D Premier Park Residence	Jl. Sunan Giri, Malang Kabupaten	-8.12610	112.58929	9	
+Villa B8 Mutiara Residence	Jl. Indragiri II, Batu	-7.86257	112.51126	9	
+J22 Residences	Jl. Jawa No.22, Surabaya	-7.27367	112.74831	9	
+Gki Residen Sudirman	Jalan Residen Sudirman 14, Surabaya	-7.25622	112.75227	9	
+Pesona Arjuna Residence	Jl. Mondoroko Sel, Malang Kabupaten	-7.90735	112.65540	9	
+Woodville Residence D3 - 24	Jl. Wood Ville No.24 Residence Blok D3, Sidoarjo	-7.41998	112.74745	9	
+Perum Bhayangkara Residence	Jl. Nasional Blora - Cepu	-6.99112	111.50277	9	
+OYO 1351 Tanggulasi Resto and Residence Syariah	Jl. Raya Telaga, RT.07/RW.01, Magetan	-7.67754	111.22363	9	
+Midtown Residence	Jalan Ngagel 125, Surabaya	-7.28908	112.74535	9	
+Manali Hill Residence	Jl. Sunimbar No.1A, Dawuhan, Jawa Timur, Kec. Karang Ploso, 	-7.91419	112.60117	9	
+Tirtasani Residence D-14	Jalan Raya Solo-Karanganyar, Tawangmangu, Jaten	-7.58739	110.91676	9	
+Grand Lawang Residence	jalan anjasmoro turirejo lawang, Malang	-7.82233	112.68662	9	
+Cluster Bromo, Grand Bromo Residence, Kota Probolinggo	Jalan Prof Dr Hamka 34, Probolinggo	-7.78065	113.16921	9	
+OYO 2376 Tiara Residence Syariah	Jl. Simpang Imam Bonjol Atas No.1, Batu	-7.88089	112.52795	9	
+Lofagym - Rabbani Residence | Gym Khusus Wanita | Gym Khusus Muslimah	D13 Rabbani Residence, Jember	-8.20818	113.68941	9	
+PERUMAHAN KAWEDANAN RESIDENCE	8C6C+343, Jalan Pancasila, Kawedanan, Kecamatan Kawedanan, Kabupaten Magetan	-7.68991	111.42014	9	
+Grand Madinah Premium Residence	jalan kantil Dadapan Sumberejo Ngasem Kediri	-7.81209	112.06774	9	
+Bumi Kurnia Residence	Walikukun, Widodaren, Ngawi	-7.40673	111.22462	9	
+Southlake Residence F5-08	@Sidoarjo	-7.37804	112.81654	9	
+Jardin Smart Residence	Jl. Simpang Borobudur Utara Gg. 4 No.50, Malang	-7.93741	112.64040	9	
+Perum TATA Residence	Desa Banjaran Kec Driyorejo, Gresik	-7.36025	112.57209	9	
+Royal Janti Residence	Jl. Simpang Janti Barat I No.C-24, Malang Kota	-7.99944	112.62112	9	
+Resik Laundry	Jl. Kartini No.108-98, Sumenep	-7.00446	113.86658	9	
+Orchid Residence - Madiun	Jalan Ponorogo-Madiun 12	-7.63190	111.52699	9	
+Hasanah View Residence	Jl. Srikaya, Lumajang	-8.10426	113.24039	9	
+Perumahan Blue Sapphire Residence	Jalan Raya, Malang Kabupaten	-7.92435	112.56822	9	
+Royal Residence Cluster Oakwood	Cluster Oakwood, Royal Residence, Jl. Raya Menganti No.479 B, Surabaya	-7.31078	112.67918	9	
+Skyville Residence	Jalan Damarsi, Sidoarjo	-7.42215	112.76601	9	
+Grand Wastana Residence	Perum Grand Wastana Residence, Tuban	-6.84603	112.01351	9	
+Graha Agung Residence	Jalan Joyo Grand 146, Malang Kota	-7.94334	112.59352	9	
+Resik Car Wash	Jl. Panjaitan No.111 A, Jember	-8.17999	113.71117	9	
+Osaka Residence	Jalan Mt Haryono 9, Malang	-7.94097	112.60818	9	
+Medang Residence	Desa Sendangharjo, Barat Perempatan Pasar Medang, Blora	-6.91286	111.43915	9	
+Orchid Residence - Madiun	Jalan Ponorogo-Madiun 12	-7.67553	111.53029	9	
+Bukit Podang Residence	Bukit Podang Residence\n0822-3324-1777\nhttps://maps.app.goo, Kediri	-7.82269	111.92645	9	
+Sanjaya Residence Lamongan	Jl. Raya Mantup-Balongpanggang, Dusun Jelag, Kab. Lamongan	-7.32652	112.36089	9	
+Resik Auto Care	Jl. Pattimura No.5, Kudus	-6.81280	110.85368	9	
+Green Living Residence	Green living residence C6, Jl. Satsui Tubun No.7 Blok M, Malang Kota	-8.02205	112.62611	9	
+Pilar Bengawan Residence	Jalan Raya Palur 14, Sukoharjo	-7.57975	110.87959	9	
+GKI Wiyung Royal Residence	Surabaya	-7.31707	112.67619	9	m
+Villa Dieng Residence	Villa Dieng Residence, Blok E/6, Malang Kota	-7.97614	112.60507	9	
+Zian Istana Residence	Jl. Tribuana Tungga Dewi No.5, Mojokerto Kabupaten	-7.51266	112.54209	9	
+Perumahan Grand Residence Panti	Jl. Hasanudin, Panti, Jember	-8.24003	113.43259	9	
+Resika.studio	Resika Photo\nJl. Samadi No.8 Rt.01 /Rw.02 Dsn. Kliran Desa 	-7.84529	112.53291	9	
+The Galaxy Residences	Jl. Dharmahusada Indah II, Surabaya	-7.27582	112.77926	9	
+Adhiwangsa Golf Residence Apartment	Jalan Bukit Darmo Boulevard, Surabaya	-7.28531	112.68185	9	
+Singhasari Residence	Klampok, Singosari, Malang Kabupaten	-7.88202	112.63800	9	
+De Cassablanca Residence	Jl. Halim Perdana Kusuma, Malang Kota	-7.98670	112.68088	9	
+Mandiri Residence	Kyai Mojo, Sidoarjo	-7.41083	112.57860	9	
+Perum Permata Kwangsan Residence	wagir baru . Kwangsan, Sidoarjo	-7.40082	112.80325	9	
+GBI Rock Royal Residence	Jl. Raya Wiyung No.19, Surabaya	-7.31158	112.68038	9	m
+Sinarmas land surabaya klaska residence apartmen	Jalan Jagir Sido Mukti I 2, Surabaya	-7.30235	112.74528	9	
+Cerme Square Residence	Jl. Raya Embong Kerang No.8, Gresik	-7.22613	112.55251	9	
+Solo Urbana Residence	Jl. Mojo, Surakarta	-7.54669	110.86044	9	
+MALYA Residence Malang	Jalan Raya Griya Permata Alam 11, Malang Kabupaten	-7.89019	112.60600	9	
+Pusaka Saroja Residence	Jl. Seroja, Madiun	-7.65108	111.54672	9	
+Mojoroto Premier Residence	Jalan Bunga 5, Kediri	-7.79146	111.99852	9	
+The Hasanah Residence 4	Jl. Raya Dorogowok Klampokarum, Kunir, Lumajang	-8.18109	113.21840	9	
+Perumahan Bukit Puncak Wangi Islamic Residence	Ds.Pucak wangi Babat-Lamongan	-7.12464	112.17371	9	
+Masjid Hidajati Sugiat Natura Residences	Jl. Natura Residences, Sidoarjo	-7.43300	112.72685	9	m
+Kav 24 Azzahra Residence	Jl. Akordion, Malang Kota	-7.92662	112.61615	9	
+Toyomarto Indah Residence	Malang Kabupaten	-7.86252	112.65881	9	
+Queenerra Residence	Jl. Permata Utara, Gresik	-7.17147	112.60238	9	
+Perum Watugaluh Residence	Jl. Watugaluh, Nanggalan, Watugaluh, Kec. Diwek, Jombang	-7.60012	112.21194	9	
+Nilaya Resort and Residences	Jl. Raya Oro-Oro Ombo, Batu	-7.89017	112.53441	9	
+Graha Tobo Residence	Desa Tobo Kec. Merakurak, Tuban	-6.84471	111.93129	9	
+Perum Watugaluh Residence	Jl. Watugaluh, Nanggalan, Watugaluh, Kec. Diwek, Jombang	-7.61078	112.24018	9	
+Pandan Arum Residence Tuban	Desa Beji Kecamatan Jenu, Tuban	-6.82643	111.98788	9	
+Resika.photo	Resika Photo\nJl. Samadi No.8 Rt.01 /Rw.02 Dsn. Kliran Desa , Batu	-7.84454	112.53619	9	
+Adyna Residence	Tasikmadu, Malang	-7.92168	112.63065	9	
+Crown Residence by Amega	Tambak oso, Surabaya	-7.34643	112.79974	9	
+Sabella Praya Residence	Jl. Mayjen Sungkono, Malang Kota	-8.02161	112.64296	9	
+Griya sambak residence	Sambak, Grobogan	-7.10122	110.90522	8	
+Green Ambassador Residence	Green Ambassador Residence, Jl. Singgapur No.6 Blk A, Surabaya	-7.23305	112.60887	8	
+Gilang Residential - Babat	Jl. Sunan Kali Jogo, Lamongan	-7.10722	112.16841	8	
+Indomaret | Pacar Keling - Surabaya | Residen Sudirman	Jl. Residen Sudirman No.9, RT.007/RW.05, Surabaya	-7.25701	112.75422	8	s
+One East Penthouse & Residences	Jalan Raya Kertajaya Indah 79, Surabaya	-7.28035	112.77947	8	
+The Shafa Residence	Jl. Panderman, Desa Oro-oro Ombo, Kec. Batu, Kota Batu	-7.89642	112.52094	8	
+Greenland Residence	LABAN KULON, MENGANTI, Surabaya	-7.30273	112.62875	8	
+Greenland Residence	LABAN KULON, MENGANTI, Surabaya	-7.30229	112.62527	8	
+Hotbottles Alam Dieng Residence	Alam Dieng Residence 1, Malang	-7.97548	112.60773	8	
+Perum TATA Residence	Desa Banjaran Kec Driyorejo, Gresik	-7.35440	112.57902	8	
+Kediri Family Residence	Jl. Bangsore, Kediri Kabupaten	-7.78849	112.04193	8	
+Mountain View Residence & Villa Syariah	Jl, UMK, Gondang Manis, Bae, Kudus	-6.78073	110.86840	8	
+Diamond Park Residence	Raya Juanda, Sidoarjo	-7.38575	112.75223	8	
+Atrani Residences C8	Jl. Raya Sidorahayu Blk. C No.8, Malang Kabupaten	-8.00357	112.59725	8	
+The Grand Zamzam Residence Boulevard Cluster	jalan bengawan solo lumajang	-8.13755	113.23454	8	
+Permata Sekarsari Residence Malang	KANTOR PERMATA SEKARSARI RESIDENCE Tlogowaru, Kec. Kedungkan	-8.03516	112.66077	8	
+OYO 90891 Parang Kusumo Residence	Jl. Parang Kusumo No.16, Surabaya	-7.23995	112.72953	8	
+Taman Laguna Residence Banyuwangi	Banyuwangi	-8.18717	114.37885	8	
+Kertanegara Green Residence	Jl. Morotanjek, Malang Kabupaten	-7.90200	112.66014	8	
+Gardenville Residence	Jombang	-7.52880	112.26498	8	
+Chrysant Premiere Residence	Riverside, F9 no, 5 Jl. Jend. Ahmad Yani Utara No.6, Malang Kota	-7.92135	112.64334	8	
+Atlantis Hill Premium Residence	Jalan Dusun Princi 3, Malang Kabupaten	-7.93262	112.58845	8	
+Semeru Residence Syariah	Jalan Semeru, Ponjen Lor, Jember	-8.17594	113.72227	8	
+Resik Cuci Salju	Jalan Kalisat Arjasa Gumuksari, Jember	-8.12390	113.77985	8	
+Swan Menganti Park Residence	swan mennganti park, blok i No.08, Gresik	-7.26001	112.58620	8	
+Juanda Land Residence	Jl. Raya Mojosarirejo, Perum Sumput Asri, Sumput, Kec. Driyo	-7.29526	112.81351	8	
+MILENIAL RESIDENCE 1one	Jalan Raya Sidoharjo - Gabugan, Sragen	-7.41994	110.96501	8	
+Royal Residence	Royal Residence 20, Surabaya	-7.32199	112.66805	8	
+Royal Residence	Royal Residence, Surabaya	-7.32234	112.67590	8	
+Perumahan Sun Flower Residence	Sidoarjo	-7.43610	112.73347	8	
+Premium Residence Tunggul Wulung	jln arkodion ,Tunggulwulung, Kec. Lowokwaru, Kota Malang, Ja	-7.92632	112.61687	8	
+Baratan Residence	Perumahan Baratan Residence jalan semangka patrang Jember	-8.13300	113.72652	8	
+Lawang Park Residence	Lawang, Malang, Indonesia, Malang Kabupaten	-7.83453	112.69730	8	
+Perum Kalila Residen	Jalan Ikan Tombro Barat 20, Malang	-7.92212	112.63436	8	
+Grand Sentul Residence	Blitar	-8.08040	112.17785	8	
+Grand Sentul Residence	Blitar	-8.10110	112.17081	8	
+BTP Residence Bekasi	Jalan Peterongan 14, Sidoarjo	-7.37752	112.69096	8	
+BTP Residence Bekasi	Jalan Peterongan 14, Sidoarjo	-7.38412	112.68909	8	
+Bunder Asri Residence	Jl. Bunder Asri Residence, Gresik	-7.17443	112.60515	8	
+Pengrajin Gamelan Haryanto Resi Laras	Jalan Derpoyudo Munggur Karanganyar	-7.59838	110.98250	8	
+Ivy School Royal Residence	Royal Residence B5 no 111, Surabaya	-7.31700	112.67539	8	
+Arumba Hill Residence	Hill Residence, Jl. Arumba, Malang Kota	-7.92829	112.61271	8	
+Wang Residence SK 11-02	Wang Residence SK 11 No. 02, Sidoarjo	-7.40824	112.68438	8	
+Zian Istana Residence	Mojokerto Kabupaten	-7.51674	112.55003	8	
+D' Jagad Group villa and Residence natural living	Jalan oro-oro ombo, Batu	-7.87000	112.52801	8	
+MYRRA Residence	Jl Bunga Vinolia Lowokwaru, Malang	-7.93512	112.61291	8	
+Apartemen Amega Crown Residence	Tambak Sumur, Sidoarjo	-7.34488	112.77817	8	
+D' Jagad Group villa and Residence natural living	Jalan oro-oro ombo, Batu	-7.90238	112.52930	8	
+Perumahan Grand Karang Polo Residence	Perum Grand Karang Polo Regency, Situbondo	-7.69185	113.99487	8	
+Sulfat Erfina Residence	Jl. Sulfat Erfina No.3, Malang Kota	-7.97097	112.65182	8	
+Office Blok E Ijen Nirwana Residence	Jalan Tapak Doro 2, Malang	-7.98139	112.61956	8	
+Perumahan Grand Karangpolo Residence, Blok Rose 1	Jl. Anggrek, Situbondo	-7.69218	113.99574	8	
+Naomy Residence Sengkaling	Jl Depan Dau, Malang	-7.92487	112.57188	8	
+Sidomukti Residence-Kraksaan	Jalan Mayjen D I Panjaitan 5, Probolinggo Kabupaten	-7.76260	113.42149	8	
+Wisata Goa Resi	Goa Resi Bulukerto, Wonogiri	-7.75020	111.20892	8	
+Wisata Goa Resi	Goa Resi Bulukerto, Wonogiri	-7.78937	111.26855	8	
+Resikan Club	Jl. Palem Garden No.A-10, RT.01/RW.02, Sidoarjo	-7.45312	112.70638	8	
+Graha Permata Residence	Graha permata residence, Malang	-7.91384	112.65952	8	
+Grand Asrikaton Residence	Ds. Boro Bamban, Asrikaton, Pakis, Kabupaten Malang	-7.96337	112.68217	8	
+ADARA Boutique Villas & Residence	Perumahan Ikip Tegalgondo Asri 5, Malang Kabupaten	-7.90962	112.58723	8	
+Twin Tower Hotel and Residence	Jl. Kalisari III No.2, Surabaya	-7.25120	112.74836	8	
+Grand Masyhur Residence	Jalan Ikan Kakap, Malang	-7.92781	112.62870	8	
+Callista Residence Sidoarjo	Karang Tanjung, kec. Candi Kab. Sidoarjo 61271	-7.48288	112.68903	8	
+Graha Permata Residence	Jl. Krajan Barat, Malang Kabupaten	-7.95600	112.71925	8	
+Pesona Mata Residence	Boro Tawangargo, Kec.Karangploso, Kab.Malang, Batu	-7.86167	112.56490	8	
+Pesona Mata Residence	Malang Kabupaten	-7.86348	112.57736	8	
+Villa Utama Residence Situbondo	Jl. Cermee, Semanggi, Klampokan, Kec. Panji, Kabupaten Situb	-7.70680	114.01099	8	
+Wisata Goa Resi	Goa Resi Bulukerto, Wonogiri	-7.78600	111.22834	8	
+Blukid Residence 3 Sidoarjo	Bluru Sidoarjo	-7.45333	112.73341	8	
+Mahveen Family Residence	Ruko Permata Jingga, Jl. Puncak Borobudur No.11, RW.No 10, Malang Kota	-7.93365	112.61910	8	
+Citra Kayane Residence	l. Angkawijaya, Bunton, Sidorahayu, Kec. Wagir, Malang	-8.00275	112.59798	8	
+SPOT ON 2271 Nabila O Family Residence	Jl. Raden Tumenggung Suryo No.25, Bunulrejo, Kec. Blimbing, 	-7.96503	112.63962	8	
+OYO 1454 111 Residence	Jl. Diponegoro No.86, Batu, Jawa Timur, Batu	-7.87601	112.53151	8	
+OYO 1288 Kepayon Family Residence	No. 2, Jl. Cengger Ayam I, Malang	-7.94761	112.63197	8	
+OYO 3219 Kristian Residence	Manukan Dalam No.12, Manukan Kulon, Tandes, Surabaya	-7.26290	112.66947	8	
+OYO 998 La'ana Residence Syariah	S 21, Jl. Babatan Pratama XVI, Surabaya	-7.31847	112.68523	8	
+OYO 1985 F7 Residence	No.7, Jl. Siwalankerto VIII, Surabaya	-7.34205	112.73615	8	
+Oakwood Hotel & Residence Surabaya	Jl Raya Kertajaya Indah No 79, Surabaya	-7.28051	112.77449	8	
+SPOT ON 1842 Cevilla Bnb Residence Syariah	No. 1, Jl. Brawijaya, Banyuwangi	-8.22712	114.34967	8	
+The Araya Malang - Premium Residence	Jalan Blimbing Indah Megah 1, Malang	-7.71099	111.79688	8	
+Grand Bromo Residence	Jl. Prof. Dr. Hamka, Probolinggo	-7.78081	113.16916	8	
+Emran Residence	Bodin, Mojowuku, Kec. Kedamean, Gresik	-7.32355	112.49780	8	
+Perumahan Royal Avilla Residence Pasuruan	Jl. Majapahit, Bugul Kidul, Pasuruan	-7.65778	112.91402	8	
+Green Jayanegara Residence	Jalan Grogol Gede Ds. Gebang Malang Kec. Mojoanyar, Mojokerto	-7.48265	112.44028	8	
+Citi 9 Resident Sukorejo	Jl. Raya Malang - Surabaya No.99ab\nSuwayuwo\nSukorejo, Pasu	-7.69284	112.71277	8	
+Seha Residence Kamal Madura	Jl. Raya-Telang Kamal, Madura	-7.11109	112.71268	8	
+Alfamart Valencia Residence	Ruko Valencia Residace Aa Block, Sidoarjo	-7.39901	112.74555	8	s
+Perumahan De' Tanjung Raya Residence Paiton	Jl. Raya Paiton Kabupaten Probolinggo - Situbondo	-7.71796	113.50123	8	
+Tentrem Residence Wonogiri	Selogiri, Wonogiri	-7.78549	110.89503	8	
+Capella Residance	Capella Residence, Blok CA7 No.26, Gresik	-7.24037	112.58715	8	
+Assalam Residence Mlg	Jl. Raya Bakalan Bululawang, Malang	-8.11782	112.65404	8	
+Dontogo Royal Residence	Royal Cityloft unit 0205, Jl. Royal Residence, Surabaya	-7.32169	112.67650	8	f
+Swan Menganti Park Residence	swan mennganti park, blok i No.08, Gresik	-7.25931	112.58165	8	
+Shafira Residence	Jl. Kartini Gg. H. Badri, Kediri Kabupaten	-7.80950	112.03915	8	
+Perumahan Pesona Elia Residence Wirosari	jalan raya Purwodadi Wirosari, Grobogan	-7.08792	111.05431	8	
+Perumahan Syariah Ataya Residence	Jl Kasuari Gebang Jember	-8.15067	113.67995	8	
+OYO 2295 Daffi Family Residence	Blok O1 No. 5 dan 6, Jl. Raya Blimbing Indah, Malang Kota	-7.94128	112.65742	8	
+Hasanah Residence Syariah	Jalan Ikan Gurame 3, Malang	-7.92556	112.62315	8	
+Permata Sekarsari Residence	Jl. Sekar Sari No.2, Malang Kota	-8.03790	112.65122	8	
+Safaluna Residence Pasuruan	Lokasi Belakang Pengadilan Agama atau depan kantor, Jl. Kris, Pasuruan	-7.60415	112.79450	8	
+The Cordoba 2 Residence	Jl. Asalia, Oro - Oro Ombo, Batu	-7.90277	112.53214	8	
+Villa Blueberry Residence	Jl. Villa Blueberry, Batu	-7.90813	112.56910	8	
+Royal Residence	Royal Residence 20, Surabaya	-7.32349	112.67383	8	
+Teluk Bayur Utama Residence	Jl. W.R supratman C3/12 Malang	-7.96554	112.63670	8	
+Akhtara Residence	Jl. Dawarblandong - kedamean, Mojokerto Kabupaten	-7.32605	112.47234	8	
+D'pardie residence	Ngasinan Etan No.RT.26, Sragen	-7.47258	110.95684	8	
+Green Banjarejo Residence Rembang Ngadiluwih Kediri	Kediri Kabupaten	-7.88993	111.99525	8	
+Perum Dau Residence	Dau Residence, Krajan Blok B14, Malang Kabupaten	-7.92211	112.56479	8	
+Perumahan Grand Permata Residance	Perum Grand Permata Resistance, Blok B No.13, Kediri Kabupaten	-7.91817	111.98215	8	
+Grand Khalifa Residence	Malang Kabupaten	-8.13898	112.58173	8	
+Zam Zam Residence	Jl. Dukuh Baran, Malang Kota	-8.01789	112.66782	8	
+RASHIVA Residence	Jl. KH. Malik, Malang	-8.00646	112.66421	8	
+Sinarmasland surabaya apartmen klaska residence	Jalan Jagir Sidosermo IV 100, Surabaya	-7.30498	112.75417	8	
+Grand Zamzam Residence Lamongan	Jln Mastrip - Kebet, Lamongan	-7.12146	112.39188	8	
+Dau Garden Residence	dau garden, Malang Kabupaten	-7.92508	112.57066	8	
+Kantor Pemasaran Argowilis Residence	Jl. Argowilis, Kediri Kabupaten	-7.82992	111.96813	8	
+Perumahan Palm Park Residence	Jalan Bonorogo Taman Lawangan Daya Pademawu, Pamekasan	-7.15683	113.49005	8	
+Ulil Marketing Grand Purwodadi Residence	Pasuruan	-7.76544	112.74010	8	
+Prime park residence Blok B3	Prime park Residence, Blok B3 No.23, Sidoarjo	-7.44202	112.59483	8	
+Darmo Graha Residence	Jalan Raya Lontar 65c, Surabaya	-7.28493	112.67226	8	
+Sentosa Buduran Residence	Jl. Prasung, kepuhsari, Buduran Sidoarjo	-7.40850	112.76260	8	
+Sentosa Buduran Residence	Jl. Prasung, kepuhsari, Buduran Sidoarjo	-7.42644	112.75014	8	
+Dewe Residence Grati	Desa Ranuklindungan, kecamatan Grati, Pasuruan	-7.71976	113.01009	8	
+Athara Residence	Sekretariat Senkom Mitra Polri Kota Batu, Jalan Dewi Sartika	-7.88325	112.52962	8	
+Graha Meiji Residence	Mojokopek, Mojoparon, Rembang, Pasuruan, Jawa Timur	-7.61390	112.80531	8	
+Singhamerta Residence	Jl Singhamerta Raya, Malang Kota	-7.99449	112.58443	8	
+Pandanwangi Utama Residence G1B	Malang Kota	-7.95553	112.65931	8	
+Spot On 2325 Singgalang Residence Syariah	Jl. Singgalang No.6, Malang Kota	-7.96904	112.60972	8	
+Club House Green Hills Residence	Jl. Bukit Palem Raya no 9,Ngijo Karang Ploso, Malang	-7.90091	112.60621	8	
+Perumahan Taman Berlian Residence	Sidoarjo	-7.41704	112.69034	8	
+Banyuwangi Residence	Jl. Raya Jember KM. 7, Dadapan, Kabat, Banyuwangi	-8.24890	114.34470	8	
+Mulia Residence Kalikepiting	Kalikepiting, Surabaya	-7.26346	112.77719	8	
+Shafa Mutiara Residence	Jalan Embong Turi, Genengan, Pakisaji, Malang	-8.05239	112.60515	8	
+San Cefila Residence	Jalan Teuku Umar 82, Jember	-8.19142	113.69646	8	
+Calysta Indah Residence	Jl. Veteran, singopuran	-7.73876	110.89999	8	
+The Omah Venus Residence	Jalan Venus 32, Malang	-7.93376	112.60661	8	
+Taman Jivva Residence Sidoarjo	Surabaya	-7.27324	112.74844	8	
+Perum Jambearjo Residence	Jl.Raya Karangrejo Ds. Jambearjo Tajinan, Malang Kabupaten	-8.07177	112.65331	8	
+Perum Jambearjo Residence	Jl.Raya Karangrejo Ds. Jambearjo Tajinan, Malang Kabupaten	-8.07857	112.65731	8	
+Graha park residence	Jl.Soekarno Hatta Sukodono - Lumajang	-8.09419	113.23554	8	
+Graha Subali Residence	Jl. Merdeka, Jombang	-7.64413	112.29541	8	
+Perumahan Darus Sakinah Residence Mojokerto	Sooko, Mojokerto	-7.49069	112.42879	8	
+Mutiara Residence Tawangsari	Jl. Mataram Gg. Masjid, Kediri Kabupaten	-7.79765	112.02063	8	
+Hotel O Aulia Residence	Jalan Bhayangkara II, Perumahan Kartika Bayangkara, Ngotet L	-6.72016	111.36538	8	
+Hotel O Wonoayu Residence Syariah	Popoh, Wonoayu, Sidoarjo	-7.43859	112.61661	8	
+Hotel O Embun Pagi Syariah Residence	Jl. Bendungan Sempor, Malang	-7.95989	112.61252	8	
+Collection O Noura Family Residence Merjosari	The Panorama Residence, RW 11 Kelurahan Merjosari Kecamatan 	-7.93767	112.58305	8	
+Hotel O Cozy Residence Syariah	Jl. Candi Mendut Sel. V No.16, Tulusrejo, Kec. Lowokwaru, Ko	-7.94532	112.63487	8	
+Hotel O 111 Residence	Jl. Diponegoro No.86, Batu, Jawa Timur, Batu	-7.87619	112.53178	8	
+OYO 2663 Jombang Permai Syariah Residence	Jalan Nanas N-1, Jombang, Jawa Timur, Jombang	-7.54293	112.24643	8	
+Hotel O Safira Family Residence Syariah	Jl. Raya Randuagung, Malang	-7.87212	112.67910	8	
+OYO 91035 De Ritz Residence	Jalan Kalijudan Taruna I, RW 03, Kalijudan, Mulyorejo, Surab	-7.28588	112.61808	8	
+OYO Flagship 90890 Bratang Gede Residence	PQ23+8F8, Jl. Bratang Gede III B No.4, RT.007/RW.07, Ngagelr	-7.29621	112.75456	8	
+Hotel O Raffa Residence Syariah	Jalan Kedung Baruk, RW 04, Kedung Baruk, Rungkut, Surabaya, 	-7.31062	112.77659	8	
+OYO 3033 Pandawa Residence Syariah	Gg. 14A 5-29, Injen Barat, Tlogobendung, Gresik	-7.16701	112.64761	8	
+Hotel O Surabaya near Universitas Airlangga formerly Kertajaya Residen	Jalan Kertajaya VI A, RW 04, Kertajaya, Gubeng, Surabaya, Ja	-7.27858	112.75633	8	
+Hotel O near Ciputra World Surabaya formerly Darmo Residence	Jalan Darmo Permai Timur I, RW 01, Sono Kwijenan, Sukomanung	-7.28457	112.69600	8	
+Dancenter Darmo Residence	Jalan Darmo Permai Timur I, Surabaya	-7.28509	112.69788	8	
+OYO 91194 Manyar Residence Syariah	Jalan Manyar Kartika VI No.8, RW 07, Menur Pumpungan, Sukoli	-7.29123	112.76589	8	
+OYO Living 2093 Kyla Residence	Jl. Sidosermo PDK III A, Surabaya	-7.31095	112.75052	8	
+Dancenter Kertajaya Residence	Klinik Kita Kertajaya, Jalan Kertajaya, RW 04, Kertajaya, Gu	-7.27873	112.75716	8	
+OYO 485 Marcello Residence	Jl. Siwalankerto VIII Blok F, Surabaya	-7.34200	112.73608	8	
+Capital O 1176 J3 Residence Syariah	Jl. Melati, Gg. Buntu No.176A, Kb. Kidul, Jember Kidul, Kali	-8.17254	113.68937	8	
+Hotel O Banyu Asem Residence	Jalan Cemara, Beran, Tamansari, Sumberejo, Banyuwangi, Jawa 	-8.23181	114.34499	8	
+Hotel O Family Residence Syariah	Jl. KH. Ahmad Dahlan, Kediri	-7.79895	112.00230	8	
+OYO 90199 JEC Residence Syariah	Jl. Dahlia No.19, Mangunrejo, Tulungrejo, Kec. Pare, Kediri	-7.75564	112.18539	8	
+Hotel O Az Zahra Residence Syariah	Jl. Bulak Banteng Lor I, Surabaya	-7.21047	112.76805	8	
+SPOT ON 2022 Darman Family Residence Syariah	Jl. Mawar Perumahan GARUDA REGENCY No12. Kel. Boyolangu. kec	-8.20624	114.35100	8	
+Hotel O Asti Residence 1	Jl. Oro-Oro I, Surabaya	-7.25655	112.76077	8	
+Jazeera Residence	Jl. Nurul Muttaqin, Malang Kota	-8.03721	112.66180	7	
+Via Familia Royal Residence	Menganti, Gresik	-7.26183	112.56731	7	
+Pakuwon Indah Golf Residence	Jl.Pakuwon Indah lontar, Surabaya	-7.29641	112.66936	7	
+The Sukolilo Residences	Sukolilo Dian Regency 2, Surabaya	-7.28968	112.81345	7	
+Cinta Alam Residence	Jalan Langsep 78, Batu	-7.90120	112.59171	7	
+Cahaya Residence Lumajang	Jl. Hos Cokroaminoto, Gg. Listrikan, Kanigaran, Lumajang	-8.13021	113.20930	7	
+Green Kertosono Residence Nganjuk	pelem kertosono, Nganjuk	-7.59941	112.09155	7	
+Niscala Residence	desa tunggulsari kecamatan kedungwaru, Tulungagung	-8.06753	111.92578	7	
+Crown City Residence	Sidomulyo, Gresik	-7.28529	112.58478	7	
+Pakuwon Indah Golf Residence	Jl.Pakuwon Indah lontar, Surabaya	-7.29171	112.65667	7	
+The 100 Residence	Reddoorz at Raya Gubeng, Jalan Sumatera 92A, Surabaya	-7.27611	112.74611	7	
+The Residence	Jalan Raya Bojonegoro - Cepu Km. 17	-7.12890	111.74334	7	
+Perumahan Sentosa Buduran Resident	Jalan Prasung, kepuhsari, Buduran Sidoarjo	-7.42960	112.74882	7	
+Grand Pasinan Residence	Mojokerto Kabupaten	-7.49192	112.45958	7	
+Grahatama Residence	Ds. Balekambang Blabak, Kec. Pesantren, Kediri	-7.86053	112.03555	7	
+Banjar Mukti RESIDENCE	Jalan Pandean, Sidoarjo	-7.41558	112.71067	7	
+Suncity Residence Sidoarjo	61211, Sidoarjo, Indonesia	-7.44541	112.71114	7	
+Perumahan Istana Kaliwates Residence	Jalan Lumba Lumba 17, Jember	-8.18630	113.65871	7	
+Andika Bugih Residence	Jl Masjid Nurul Yaqin, Bugih, Pamekasan	-7.15545	113.45811	7	
+Banyuwangi Residence	Jl. Raya Jember KM. 7, Dadapan, Kabat, Banyuwangi	-8.21421	114.36768	7	
+D'Arya Residence	Kepuharjo Kel., Karangploso, Malang, Indonesia	-7.90273	112.62482	7	
+Debanna Premier Residence	Jalan Raya Griya permata Alam desa Ngijo, Malang	-7.89707	112.60838	7	
+Patra Garden Residence	Patra Garden, Malang Kabupaten	-7.91550	112.61504	7	
+Green Mansion Residence P-6	Jl. Green Mansion Residence No.P-6, Sidoarjo	-7.35845	112.75062	7	
+Pesona Batu Residence	Jln. Gondorejo, Batu	-7.89306	112.54053	7	
+Perumahan Rengganis Residence 2	Jember	-8.15838	113.74011	7	
+Cahaya Suci Residence	Dahan Rejo, Gresik	-7.16261	112.59149	7	
+Sultan Cordoba Residence	Ngenep, Kec. Karang Ploso, Kabupaten Malang, Jawa Timur, Malang Kabupaten	-7.89942	112.62637	7	
+Mentari Residence	Jl. Arif Rahman Hakim No.110, Ponorogo	-7.84532	111.47680	7	
+Naomy Residence	l. Depan, Krajan, Sumbersekar, Kec. Dau, Malang	-7.92048	112.56441	7	
+Perumahan Ranggeh Residence	Jl. The Ranggeh Residence No.B 15, Pasuruan	-7.69542	112.89825	7	
+GRAND SOKA Residence	Jalan Notoyudo Kel. Kraton Kec. Maospati, Magetan	-7.60156	111.44434	7	
+D’Pardie Residence	D’Pardie Residence, Sragen	-7.42820	111.01599	7	
+One Icon Residence	Plaza Tunjungan III, Jl. Jenderal Basuki Rachmat No.2-12, Surabaya	-7.26101	112.73845	7	
+Perumahan Karangrejo Residence	Perumahan Karangrejo Residence, blok F2, Banyuwangi	-8.21939	114.37549	7	
+Greenhills Residence Malang	Jl. Bukit Palem Raya No.9, Ngijo, Karangploso, Malang, Jawa 	-7.90374	112.60703	7	
+Kantor Pemasaran Green Park Residence	Jln Telaga Indah Ganting, Sidoarjo	-7.39476	112.70591	7	
+Anvaya Park Residencee	jl Saedang Branggahan, Ngadiluwih, Kediri	-7.90435	111.98705	7	
+Griya Samadhi Resi Aloysius	Celaket, Mojokerto Kabupaten	-7.67705	112.56845	7	
+Agus Salim Residence	Jalan Kh. Agus Salim, Taman Baru, Kecamatan Banyuwangi	-8.22644	114.35837	7	
+Dewari Mentaraman Residence	Ds Talok, Kec Turen, Kab Malang	-8.18527	112.69954	7	
+MYRRA Residence	Jalan Bunga Vinolia Lowokwaru, Malang	-7.91933	112.61703	7	
+Java Residence Krian	java residence krian, Kecamatan Krian	-7.40354	112.59817	7	
+Lion Parcel - Java Residence	Perumahan Java Residence Ruko No. 01, Kabupaten Sidoarjo	-7.40336	112.59792	7	
+Mayangan Asri Residence	Desa. Mayangan, Kecamatan. Jogoroto, Kabupaten. Jombang, Kecamatan Jogoroto	-7.58159	112.26984	7	
+Nilaya Resort & Residences	Jalan Raya Oro-oro Ombo, Kota Wisata Batu	-7.89081	112.53632	7	
+PUSAKA ESTATE LUXURIOUS RESIDENCE	ngawi	-7.43626	111.44358	7	
+Ammar Residence Pasuruan	Karangjati anyar, Kecamatan Wonorejo	-7.74023	112.77943	7	
+Bank BTN Ruko Citra City Cs_083187065050 Resident Sarirogo	Jln . Sarirogo . Sidoarjo	-7.42152	112.68920	7	a
+Royal Residence Via Familia	Sidomulyo, Hulaan, Kec. Menganti, Kabupaten Gresik, Jawa Tim, Kecamatan Menganti	-7.28680	112.57964	7	
+Grand Residence	Jl. Darmo Harapan 1, Surabaya	-7.27163	112.68918	7	
+Midtown Residence	Jl. Raya Ngagel 123, Surabaya	-7.28885	112.74555	7	
+Surya Citra Residence	Tropodo Waru, Sidoarjo	-7.36312	112.75347	7	
+Klaska Residence (Marketing Office & Show Unit)	Jl. Jagir Wonokromo 100, Surabaya	-7.30211	112.74493	7	
+Marketing Gallery Gresik Modern Residence	Jl. Raya K.H Syafi'i No 68, Kabupaten Gresik	-7.15481	112.59482	7	
+Lion Parcel - Springville Residence	Ruko Springville Residence,Blok AA/18, Kali, Kota Surabaya	-7.32115	112.77393	7	
+One East Residence	Jl. Kertajaya Indah No. 79, Surabaya	-7.28016	112.78101	7	
+Green Atlantis Residence	Jalan Sukoraharjo, Kepanjen	-8.12510	112.58852	7	
+Masjid Abdillah Rabbani Residence	Pakem, Kecamatan Kaliwates	-8.20904	113.68948	7	m
+Buring Residence	Cemorokandang District, Malang	-7.98781	112.67822	7	
+Oyo 1566:El Reyshi Family Residence Syariah	Jl. Kapten Sutaji No.27, Kecamatan Banyuwangi	-8.22483	114.36935	7	
+Pak Onny Grand Madinah Residence Kav C-6	Perum Grand Madinah Residence Kav C-6 Kediri, Kecamatan Ngasem	-7.81161	112.06757	7	
+Himawan Residence Karanganyar	ngablak, karangmojo, Kecamatan Tasikmadu	-7.55973	110.90810	7	
+Residen Sudirman 68	Jalan Residen Sudirman No. 68, Surabaya	-7.26208	112.75298	7	
+Kediri Premier Residence	Jl. Sawah Besar, Kel. Ngronggo, Kecamatan Kota	-7.84535	112.01717	7	
+Grand Madinah Residence SLG	Grand Madinah Residence Kawasan SLG, Kediri	-7.81187	112.06769	7	
+Gama residence Pasuruan	jln raya warung dowo,kec, Pohjentrek, Pasuruan Jawa Timur	-7.68671	112.88367	7	
+Citra City Residence	Jl. Sarirogo, Sidoarjo	-7.42608	112.68139	7	
+Residence Juanda, Surabaya	Southlake, Prestige Living@Juanda, Jl. Banjar Kemuning. deka, Sidoarjo	-7.26671	112.73254	7	
+Perum permata banyuwangi residential	jl.Yos Sudarso, Banyuwangi	-8.40683	114.16493	7	
+Perumahan Mutiara ResidenceBlok F12	Batu	-7.86244	112.51207	7	
+Perumahan Zahra Residence	Jl. Raya Betet - Bawang, Kediri	-7.84746	112.03439	7	
+Info Savana Soko Residence	Jl. Raya Simo, Kec. Soko, Tuban	-7.12701	111.93320	7	
+Royal Residence Cluster Greenwich	Surabaya	-7.32247	112.66706	7	
+Permata Kwangsan Residence	Kwangsan Kel., Sedati, Sidoarjo, Indonesia	-7.39796	112.76266	7	
+Kebon Agung Residence	Kebon Agung, Jember	-8.15398	113.67178	7	
+Malang Bhayangkara Residence	malang bhayangkara residence, Malang Kabupaten	-8.09688	112.57236	7	
+Srikaton Residence,kaligunting	Ds,kaligunting,mejayan,madiun	-7.55242	111.69273	7	
+Perum Mentari Resident	Jln Arif Rahman Hakim, Ponorogo	-7.84507	111.47749	7	
+Grand Westan Residence	Legundi, Gresik	-7.36587	112.62647	7	
+Wirogunan Residence	Jl. sastrosurotoko (+/- 500 m ke arah selatan dari RSUD Soed, Pasuruan	-7.70254	112.99796	7	
+GREEN PARK Residence	Jalan Raya Gedangan, Sidoarjo	-7.39295	112.72771	7	
+Plandi Bersinar Residence	Jalan Sulawesi 28, Jombang	-7.56421	112.24117	7	
+Royal Orchid Residence	Jl. Ascocentrum No.22, Madiun	-7.65139	111.51376	7	
+Kanwa Residence	Jl. Kanwa No.18, Surabaya	-7.28452	112.73078	7	
+Perum Dewe Residence Grati	Dsn. Krikilan, Gratitunon, Kec. Grati, Pasuruan	-7.72323	112.99760	7	
+Andika Panglegur Residence	Desa Panglegur, Kec Tlanakan, Pamekasan	-7.18733	113.47757	7	
+Platinum Residence Juanda	Platinum Residence, Sidoarjo	-7.39927	112.77436	7	
+Allnex Resins	Jl. Raya Rungkut Industri II No.47, Surabaya	-7.32711	112.76404	7	
+Pos Permata Residence Ploso Geneng Jombang	Ploso Geneng, Jombang	-7.51994	112.22849	7	
+Prambanan Residence CF12	Jl. Prambanan Lidah Kulon XV, Surabaya	-7.31217	112.66168	7	
+Prambanan Residence CD-9	Jl. Prambanan Residence, Surabaya	-7.31189	112.66104	7	
+Emran Residence	Bodin, Mojowuku, Kec. Kedamean, Gresik	-7.32626	112.49434	7	
+samaview residence	Jalan Wonokoyo 55, Malang	-8.01887	112.65239	7	
+Puncak Arjuna Residence	Jalan Pegadaian 87 Purwosari, Pasuruan	-7.77076	112.74770	7	
+Perum Bhayangkara Residence	malang bhayangkara residence	-8.09709	112.57272	7	
+DeDaun Residence	Atletik, Malang	-7.91580	112.62447	7	
+Cendrawasih Green Residence Laila	Jl. Cendrawasih Gg. Coklat, Jember	-8.15607	113.69614	7	
+Bali Ndeso Residence	Karanganyar	-7.59550	110.95467	7	
+perumahan landoh Landoh Residence	desa landoh kecamatan sulang, Rembang	-6.76590	111.36874	7	
+Hari Nastiti Residence	Perumahan Cahaya Permata, Blok III No.6, Kediri	-7.84569	112.03521	7	
+Andika Bugih Residence	Jl Masjid Nurul Yaqin, Bugih, Pamekasan	-7.15358	113.46917	7	
+sengkaling raya residence	Jalan Sidomakmur 80, Malang	-7.92043	112.58142	7	
+Graha Sejahtera Residence	GRAHA SEJAHTERA RESIDENCE, Malang Kabupaten	-7.93626	112.59423	7	
+Soedirman Park Residence	Jalan Panglima Sudirman, Pati	-6.76131	111.01463	7	
+Grand Saphire Residence	Jl. Grand Sapphire Residence, Blok C, No. 18, Ponorogo	-7.85341	111.42146	7	
+Perum Sengkaling Raya Residence	Jl. Sidomakmur No.82, Malang Kabupaten	-7.92051	112.58163	7	
+Harmony Residence 21	Harmony Residence Kav.21, Pandanwangi, Malang Kota	-7.95461	112.66238	7	
+Grandtawang Residence Magetan	Tawanganom, Magetan, Jawa Timur, Indonesia	-7.62889	111.32762	7	
+Perum Akhtara Residence	Jl. Akhtara Residence, Malang Kota	-7.91891	112.62977	7	
+Sarmada ketintang residence no 11	Sarmada ketintang residence, Jl. Ketintang Brt. l No.11, Surabaya	-7.31212	112.72167	7	
+Grezz Residence	Sidoarjo	-7.40657	112.70609	7	
+Luxury Penthouse The Peak Residence	The Peak Residence, Tunjangan Plaza 5, Jl. Embong Malang No., Surabaya	-7.26136	112.73946	7	
+Cahaya Suci Residence	Jl. Kyai H. Syafiꞌi, Gresik	-7.15643	112.59295	7	
+Akhtara Residence Mojokerto	Mojokerto	-7.34254	112.47643	7	
+Palm Asri Residence	Palm Asri Residence, Pasuruan	-7.64035	112.87803	7	
+Natura Residence Kebontemu	Unnamed Road, Jombang	-7.52779	112.26543	7	
+Villa Bukit Panderman Residende by OYO Rooms	Batu	-7.89314	112.51305	7	
+Perum Mutiara Resident Anggaswanggi	Sidoarjo	-7.41450	112.67706	7	
+Perumahan Defarda Resident 4 Juanda	Jalan Desa Dukuh Tengah, Sidoarjo	-7.42321	112.74187	7	
+Surya Nusantara Residence -SNR"	Hulaan Kel., Menganti, Gresik, Indonesia	-7.28370	112.59367	7	
+Singhasari Residence	Jl. Untung Suropati, Kertobanyon, Madiun	-7.68286	111.50282	7	
+Perumahan Ciera Residence	Sidoarjo	-7.43600	112.57349	7	
+Ahsana Syafila Residence	Jl. Mangunkarso no.48 Toyoresmi, Ngasem, Kediri	-7.78676	112.05360	7	
+Eastern Park Residence	Raya Sukolilo Mulia, Surabaya	-7.25291	112.79549	7	
+City Side Residences	Jl. City Side Residence, Malang Kabupaten	-8.03187	112.62663	7	
+Royal City Residence blok Sandiego D3	RMPerumahan, Jl. Royal City Residence Blk. D No.3 blok Sandi, Jember	-8.19372	113.67979	7	
+Prambanan Residence , Kamadeva BG5	Jl. Prambanan Residence, Surabaya	-7.31058	112.66071	7	
+Kendalrejo Premier Residence	Blitar	-8.08142	112.25029	7	
+Citra Padova Residence	Bulusidokare, Sidoarjo	-7.46080	112.72553	7	
+Mandiri Residence	Blk. B7, Sidoarjo	-7.42065	112.59262	7	
+Muria utama residence 3 Pati	Muktisari,mukhtiharjo,pati	-6.73600	111.00744	7	
+Prambanan Residence, Kamadeva BD-2A	Kamadeva BD-2A, Jl. Prambanan Residence, Surabaya	-7.31093	112.66161	7	
+Bumi Maron Indah Resident,Maron Genteng	Banyuwangi	-8.34652	114.14723	7	
+Grand Nirwana Residence	Jalan Raya Pasar Cerme Lor, Gresik	-7.22642	112.56509	7	
+Perumahan Pasuruan II Safana Residence	No.12Krampyangan, Jl. Patiunus, Krampyangan, Kec. Bugul Kidu	-7.66185	112.91061	7	
+Sunset View Residence	Terusan Citra Garden Buring, Malang	-8.01113	112.65524	7	
+Ijen Nirwana Residence	Jl. Ijen Nirwana Residence, Malang Kota	-7.97840	112.61800	7	
+Siwalankerto Residence	Jl. Siwalankerto VIII No.C 18, Surabaya	-7.34174	112.73632	7	
+Perumahan Berlian Residence	Jalan Griya Sejahtera 57, Sidoarjo	-7.38592	112.71281	7	
+Spectacular 3BR Apartment at The Peak Residence	Surabaya	-7.26162	112.73975	7	
+Kademangan Utama Residence	Kademangan Bondowoso	-7.91892	113.83737	7	
+Kantor Pemasaran Fajar Residence	Jl. Raya Paron No.2, Ngawi	-7.43166	111.40224	7	
+Perum Subsidi Cordoba Residence Probolinggo	Jalan Raya Gending Pajarakan . Desa Randupitu kecamatan gend	-7.79192	113.32094	7	
+de banna residence A3 no. 9	KARANG PLOSO, Malang	-7.89706	112.60917	7	
+Rembangan Hill Residence	Perumahan Rembangan Hill Residence, Jember	-8.12905	113.72559	7	
+Skypark Residence Lawang	Malang Kabupaten	-7.83404	112.71252	7	
+Graha Cemandi Residence J.19	Jalan Dukuh Jelindro Kavling 5, Surabaya	-7.39507	112.79819	7	
+Prambanan Residence	Jl. Taman Prambanan Lidah Kulon II No.20, Surabaya	-7.31282	112.66031	7	
+Perumahan De Naila Residence	Jl. Bandut - Drancang, Menganti Gresik	-7.26542	112.59171	7	
+Griya Dadapan Indah Residence	Jl. Raya Jember, Banyuwangi	-8.25905	114.33847	7	
+Delima Residence	Jl. Raya Oro-Oro Ombo, Batu	-7.88786	112.53180	7	
+Gili Asri Residence, Kamal Bangkalan	Jalan Kalianget, Bangkalan	-7.13412	112.71597	7	
+Perumahan Kwanyar Residence	Jalan Raya Kwanyar Barat, Bangkalan 69163, Indonesia	-7.15957	112.78289	7	
+Perum. Emerald Resident Kedanyang	Gresik	-7.18180	112.61597	7	f
+The Queen Residence	Perum the queen residence F59,RT/RW 001/001,DS, Gresik	-7.22695	112.54492	7	
+Taman Jivva Magersari Residence	Jl magersari gg lll sidoarjo	-7.44269	112.71279	7	
+Perumahan Rezan'na Residence	Jl.Kweni Sukodono Sidoarjo	-7.41193	112.68089	7	
+Cordoba Residence	Jl. Raya Gending Pajarakan, Desa Ranndupitu, Kecamatan Gendi, Probolinggo Kabupaten	-7.32119	112.71457	6	
+Perumahan Kriya Maha Residence	Jl. Cakraninggrat, Ponorogo	-7.86638	111.45223	6	
+Hani D'Arya Residence Karangploso	Jl. Kubung dusun mojosari desa ngenep kec. Karangploso kab. , Malang Kabupaten	-7.87035	112.60213	6	
+Grand Royal Residence Official	Jl. Tameng, Malang Kabupaten	-7.91443	112.61581	6	
+Perumahan Kwanyar Residence	Jalan Raya Kwanyar Barat, Bangkalan 69163, Indonesia	-7.15763	112.80966	6	
+GAMA Residence	jln raya warung dowo,kec, Pohjentrek, Pasuruan Jawa Timur, K	-7.67672	112.88657	6	
+Stone Valley Residence	Tidu, Kec.Pohjentrek, Kab.Pasuruan	-7.67672	112.88657	6	
+Argo Residence Wonogiri	Purwosari, Kec. Wonogiri, Kabupaten Wonogiri, Jawa Tengah	-7.82589	110.92316	6	
+The AYYA Residence	https://maps.app.goo.gl/9cXQjrd3pPjXoPuy9, Pati	-6.73461	111.01556	6	
+Bimura Residence	Paiton Kel., Paiton, Probolinggo Kabupaten, Indonesia	-7.72538	113.50892	6	
+Rumah Assalam residence	Jalan Raya Bringkang, Gresik	-7.28472	112.56387	6	
+River Prawn Residence	Jl. Kaliurang, Jember	-8.16350	113.72727	6	
+Taman bunga residence	taman bunga residence gor jayabaya kediri barat pos satpol p	-7.83687	112.00060	6	
+Aqso Residence	Jl Halim Perdanakusuma, Bangkalan	-7.04855	112.74455	6	
+Citra Residence	Hayam wuruk, Malang	-8.10859	112.63596	6	
+Aya Sophia Residence By PodoRukun Grup	Batu	-7.90970	112.56779	6	
+The Sultan Residence	Malang Kabupaten	-7.92190	112.57108	6	
+HS Residence	Jl.Kertosono-Tulungagung No.19	-8.07920	111.92699	6	
+Bella Residence	Desa Tanjungrejo, Kec. Wirosari, Grobogan	-7.07097	110.92255	6	
+Griya Permata Residence	Griya Permata Residence,Dusun Sumberasri, Desa Jeblok, Kecam, Blitar	-8.10372	112.25834	6	
+De Banna Residence	Jl. Griya Permata Alam, Malang Kabupaten	-7.89694	112.60847	6	
+Perumahan Kencana Makmur Residence	Lamongan	-7.12730	112.40790	6	
+Grand Residence Gadingan	Jl. Alternatif Palur Mojolaban, Sukoharjo	-7.57733	110.85574	6	
+Merkurius Residence Tulangan Sidoarjo	DS. GROGOL TULANGAN, Sidoarjo	-7.46376	112.65981	6	
+Perumahan Green Park Residence II No.E3/21	Perumahan Green Park Residence II No.E3/21, Sidoarjo	-7.39427	112.70840	6	
+Prambanan Residence Surabaya	Jalan Prambanan Residence 33, Surabaya	-7.30855	112.66286	6	
+D'Arya Residence	Jalan kubung No.1, RT.02/RW.06, Malang Kabupaten	-7.89635	112.62145	6	
+King's View Residence	Jalan Raya Oro Oro Ombo, Batu	-7.88450	112.52924	6	
+Perumahan Rejosari Residence	Jombang	-7.54379	112.21775	6	
+Java Residence Krian	Jalan, Sidoarjo	-7.39949	112.60713	6	
+Parkvie Residence	Jalan Smu VI 6, Kediri	-7.85530	112.02740	6	
+Green Garden Residence	Jalan Raya Panekan 8, Magetan	-7.51809	111.25739	6	
+Gresik Modern Residence - GMR	Jalan Raya Peganden 68, Gresik	-7.12579	112.59869	6	
+Swan Menganti Park Residence	Driyorejo, Gresik	-7.27310	112.58469	6	
+Griya Anugerah Residence	Bangkalan	-7.03962	112.72590	6	
+Mandiri Residence F 25	Perum Mandiri Residence blok F 25, Gresik	-7.17718	112.63182	6	
+Puri Matahari Residence, Prestigious Residential Apartement	Jalan Dukuh Kupang Barat 31 14, Surabaya	-7.28494	112.70715	6	
+Graha Mulia Residence	Perumahan Graha Mulia, Jl. Kiyai Yusuf, Jl. Kiyai Yusuf, Malang Kota	-7.92284	112.62509	6	
+Perum Green Tegal Residence	Jalan Dokter Sutomo 22, Jember	-8.17725	113.69559	6	
+Grand Royal Residence	Jl. Raya Kepuh, Ngijo Karangploso, Malang	-7.90874	112.61796	6	
+Mojopahit residence	Jember	-8.18887	113.66914	6	
+Grand Hilton Residence	Jl. Porong, RT.03/RW.01, Probolinggo	-7.77564	113.19949	6	
+Callista Residence Sidoarjo	karangtanjung candi, Sidoarjo	-7.48584	112.69630	6	
+Callista Residence Sidoarjo	karangtanjung candi, Sidoarjo	-7.48702	112.69981	6	
+Permata Permadani Residence	Jalan Raya Tegal gondo kecamatan Junrejo Batu, Malang	-7.91527	112.59211	6	
+Alam Mutiara 2 Residence - Caruban	Desa Singgahan Kecamatan Pulung Kabupaten Ponorogo, Madiun	-7.54931	111.68066	6	
+Watugaluh Residence	Watugaluh, Kec. Diwek. Jombang	-7.59253	112.20393	6	
+Rumah Royal Paka Residence	Jalan Royal Paka 1, Surabaya	-7.33438	112.79433	6	
+Grand Wastana Residence Tuban	Kedung Pandan Jabon Sidoarjo	-7.56899	112.76791	6	
+Benelan Residence	Jl. Benelan Lor, Kabat, Banyuwangi	-8.29079	114.28191	6	
+Surya Citra Residence K-1	Sidoarjo	-7.36266	112.75270	6	
+Kantor Pemasaran Bumi Kurnia Residence Walikukun	Jl. Bumi Kurnia Residence, Ngawi	-7.40770	111.22619	6	
+ICONIC Residence Malang	Jalan Raya Sengkaling 70B, Malang	-7.91865	112.59142	6	
+ICONIC Residence Malang	Jalan Raya Sengkaling 76, Malang	-7.91511	112.58625	6	
+Ambrossia Residence	Sidoarjo	-7.36317	112.77819	6	
+Naomy Residence	Jalan Raya Sumbersekar Dau, Malang Kabupaten 65151, Indonesi	-7.93214	112.54392	6	
+Zeline Residence 5	Laban Mojolaban, Sukoharjo	-7.60280	110.86414	6	
+MI Muhammadiyah Resik	Lamongan	-7.31972	112.27422	6	
+Bakalan Residence 2	Jalan Raya Bakalan 1, Malang	-8.10779	112.65633	6	
+Star Residence	Jalan Kesamben 5, Jombang	-7.45931	112.39301	6	
+Perumahan Shafia Residence	Sumberdono, Jl. Lingkungan I, Kediri Kabupaten	-7.77283	112.19146	6	
+The Cemandi Residence	Jl. Tambak Cemandi, Sidoarjo	-7.39596	112.80782	6	
+OYO 1978 Central City Family Residence	tembok dukuh no 52, Jl. Tembok Dukuh No.52, Surabaya	-7.25535	112.72449	6	
+Dawu Permai Residence	Jalan Diponegoro 33, Ngawi	-7.44429	111.42493	6	
+Rumah Subsidi Sanur Residence	jotosanur, Lamongan	-7.19815	112.41270	6	
+Perum Spring Residence Candi	Perum Spring Residence, Desa Kalipecabean, Candi, Sidoarjo	-7.48885	112.74343	6	
+Keraton Residence	Jalan ikan kakap\n, Jember	-8.13836	113.67123	6	
+Zhafira Residence Vila	Jl. Imam bonjol atas, Batu	-7.88173	112.52565	6	
+de Cassablanca Residence B6/07	Jl. Halim Perdana Kusuma, Malang Kota	-7.98545	112.67591	6	
+Kailash Residence, Bangkalan-Madura	Jl.Raya Sukolilo Timur, Desa Tebul Kecamatan Kwanyar, Bangkalan	-7.16426	112.84657	6	
+Taman Berlian Residen	Sidoarjo	-7.41276	112.69457	6	
+OYO 91035 De Ritz Residence	Jl. Kalijudan No.125, Surabaya	-7.25722	112.77835	6	
+The Grand Tulip Residence	Karang Sari, Lumajang	-8.13333	113.21700	6	
+Villa Green Hills Residence B-14	Jl. Bukit Flamboyan II No.11, Malang Kabupaten	-7.90195	112.60740	6	
+QUEEN PARK Residence	pertukangan, Sidoarjo	-7.40977	112.58321	6	
+Perum Spring Residence Candi	Perum Spring Residence, Desa Kalipecabean, Candi, Sidoarjo	-7.48394	112.74419	6	
+Grand hill residence	jl kalisari wonokoyo kec. kedungkandang, Malang	-8.02164	112.64780	6	
+The QUEEN Residence CERME	Raya dungus cerme gresik	-7.23272	112.53919	6	
+Najwa Residence	Jl.sanan Ngasem, jalibar Kepanjen Malang	-8.13263	112.57172	6	
+Kantor pemasaran perumahan New Alam Mojosari Residence	Mojokerto Kabupaten	-7.56041	112.53675	6	
+Perum City Side Residence	Perum cityside residence, Blk. R Jl. Lowokdoro No.1, Malang Kabupaten	-8.02975	112.62312	6	
+The Grand Tulip Residence	Karang Sari, Lumajang	-8.11846	113.21279	6	
+Naomy Residence Malang	Jalan Raya Sengkaling, Malang Kabupaten	-7.91509	112.58640	6	
+Permata Kwangsan Residence - New Cluster F3	Permata Kwangsan Residence, Kwangsan, Sedati, Sidoarjo	-7.40406	112.76139	6	
+Griya Asri Residence	Cemorokandang Kota Malang	-7.94043	112.66489	6	
+Perumahan Cordoba Residence	Jalan Hasanuddin 153, Batu	-7.90857	112.55241	6	
+Grand Lawang Residence	Turi, Turirejo, Kec. Lawang, Kabupaten Malang, Jawa Timur, Malang Kabupaten	-7.83140	112.70869	6	
+Ciera Residence Krian Prambon Sidoarjo	pertukangan Watutulis Prambon, Sidoarjo	-7.43574	112.57217	6	
+Harmoni Residence	Ds. Sumbergirang Kec. Puri Kab. Mojokerto	-7.51843	112.46053	6	
+Citra Residence	Jl. Hayam Wuruk, Malang Kabupaten	-8.10607	112.61221	6	
+Resik Carwash	Jl. Palang Merah Dsn, Jl. Erlangga No. Ds, RT 01/RW 09, tina	-7.81594	112.02129	6	
+Banyuwangi Residence	Banyuwangi	-8.26392	114.33743	6	
+Troya Batu Residence	Jl. Cemara Kipas No.97, Batu	-7.85064	112.52579	6	
+Perumahan Grand Victory Residance Bangil	Pasuruan	-7.60948	112.76391	6	
+Perum. Mars Residence	Mars Regency, Gresik	-7.28018	112.58091	6	
+Bisela Residence	Perumahan Bisela 3 No.12, Ngawi	-7.40095	111.46338	6	
+Blue Sapphire Residence	Jl. Sumbersekar Dau, Malang	-7.92048	112.56441	6	
+Maharaja Residence C9	Jl. Akordion, Malang Kota	-7.92266	112.61889	6	
+Perumahan Grand Mumtaz Residence	Perumahan Grand Mumtaz Blok A 01, Malang Kota	-8.00641	112.64659	6	
+Bhayangkara Residence Blora	Jalan Raya Blora-Cepu	-6.98052	111.49673	6	
+Perum Assalam Residence	surabaya, Gresik	-7.29336	112.55643	6	
+Cahaya Permai Residence	Karang Dagangan, Jombang	-7.59022	112.12186	6	
+perumahan bunga residence blok b30	perumahan bunga residence, Banyuwangi	-8.23013	114.35053	6	
+Tugu Residence	Jalan Ijen 11, Malang	-7.97747	112.62051	6	
+Perumahan Mutiara Citra Residence	Perumahan Mutiara Citra Residence Blok G No 08, Lamongan	-7.12274	112.19066	6	
+Green Kertosono Residence	Nganjuk	-7.60031	112.10342	6	
+Grand Semanggi Residence	Grand Semanggi Residence, Surabaya	-7.30347	112.80817	6	
+Dira Antirogo Residance	Jalan Tapak Siring Dusun Kloncing Selatan Desa Patemon Jalan, Jember	-8.13571	113.74775	6	
+Green Garden Residence	Jember	-8.19171	113.67612	6	
+Perum The Lotus residence blok M	Perum The Lotus Residence, Gresik	-7.38084	112.55196	6	
+Graha Swarna Residence Blok B-3	Jln.Ikan Kakap, Malang	-7.92746	112.63003	6	
+Perumahan Sentosa Taman Residence	Ki Suryo Jati Utara, Kedungturi, Taman, Sidoarjo	-7.35968	112.70061	6	
+Palm Residence B11	Jl. Bibis Karah, Surabaya	-7.31428	112.71534	6	
+Palm Residence B37	Palm Residence Jl. Bibis Karah Sawah 1 No.B.37, Surabaya	-7.31454	112.71563	6	
+Permata royal residence	kalianyar kapas, Bojonegoro	-7.17345	111.89879	6	
+Perumahan GREEN MAHARDIKA RESIDENCE 2 Rendole	GREEN MAHARDIKA RESIDENCE, Pati	-6.73787	111.00992	6	
+Ngawi Indah Residence	Jl. Dregusan Dsn Ngadirejo Ds Watualang Ngawi	-7.40282	111.40567	6	
+Lawang Park Residence 2	Malang Kabupaten	-8.01895	112.61887	6	
+Andika Residence Pamekasan	Jalan Masjid Nurul Yaqin, Nyalabuh Laok Pamekasan	-7.16065	113.48167	6	
+Andika Residence Pamekasan	Jalan Masjid Nurul Yaqin, Nyalabuh Laok Pamekasan	-7.14363	113.48483	6	
+Perumahan Gending Residence	jl raya sebaung desa gending kecamatan gending, Probolinggo	-7.79691	113.31050	6	
+Spring Residence, Developed By : Jasamarga Properti	Ruko Millenium Green Puspa Asri R2-06, Candi, Sidoarjo	-7.48896	112.74045	6	
+Paradina Residence	Jl. Solo - Bekonang, Wirun, Mojolaban, Sukoharjo	-7.61326	110.87124	6	
+Perumahan Citra Asri Residence	Perum citra asri residence klosod, Malang	-7.86491	112.71236	6	
+Perumahan Amerta Residence	Malang Kabupaten	-7.94984	112.68303	6	
+Kost Palem Residence Pondok Tjandra	Pd. Tjandra Indah, Jl. Palem Utara II No.08, Sidoarjo	-7.33983	112.77235	6	
+Graha A'shafa Residence	jl. Patiunus, Krampayangan, Bugul Kidul, Kota Pasuruan, Jawa	-7.66185	112.91061	6	
+Skypark Residence Hunian Bernuansa Alam	JL DOROWATI BARAT, MULYOARJO LAWANG, JAWA TIMUR, Malang Kabupaten	-7.83094	112.69727	6	
+Perum Djati Khayangan Residence blok C1	Perumahan Djati Khayangan, Banyuwangi	-8.18751	114.35731	6	
+Iconic Private Residence	Jl. Raya Waru Indah No.53, Sidoarjo	-7.34536	112.75308	6	
+Banjarmukti Residence	Jalan De Java Village, Sidoarjo	-7.40850	112.76260	6	
+Palm Leran Residence	Jalan KH Nawawi, Gresik	-7.12756	112.59116	6	
+Palm Residence	Perum Palm leran No.18 Blok B, Gresik	-7.12698	112.59083	6	
+Istana Asba Residence	Jalan Panglima Sudirman, Probolinggo	-7.74378	113.45315	6	
+Royal Juanda Residence No. A5	Jl. Royal Juanda Residence No.a5, Sidoarjo	-7.40342	112.77425	6	
+Perumahan Subsidi Citra Residence Malang	Jl. Hayam Wuruk No. 30, Dusun Krajan, Desa Sukonolo, Kecamat, Malang	-8.19524	112.67918	6	
+Resik Sae Shoes	Jl. Brawijaya No.84, Mojokerto Kota	-7.46729	112.42961	6	
+Surya Residence Jayaland	Cluster Sapphire, Sidoarjo	-7.42190	112.75690	6	
+68 Residence	Jl. Kutisari Sel. No.68, Surabaya	-7.33589	112.74516	6	
+Pesona Sekar Giri Residence	Jln Dewi Sekardadu Ngargosari Kebomas, Gresik	-7.17700	112.63570	6	
+Assalam Residence	Gresik	-7.29519	112.55791	6	
+Batu Hill Residence	Jl. Panderman, Oro-Oro Ombo. Kec. Batu	-7.89441	112.53062	6	
+Pilar pitoe residence	ds mangunrejo kecamatan ngadiluwih kediri	-7.86654	112.01607	6	
+The Damar Gilang KA Residence	Jl. Sunan Drajad Gilang KA, RT.03/RW.11, Lamongan	-7.10569	112.17091	6	
+Gresik Modern Residence	Raya K.H. Syafi'i, Dahanrejo, Suci, Kec. Manyar, Kabupaten G	-7.14489	112.60225	6	
+Perum Suam Residence Blok N.3	Jl. Suam Raya No.3, Mojokerto Kota	-7.46395	112.46477	6	
+Citra City Residence	Jl. Citra City Residence No.B4/16, Sidoarjo	-7.42736	112.68491	6	
+Perumahan Kunduran Residence	Blora	-7.05340	111.23943	6	
+Kemuning_residence_trawas	trawas, Mojokerto	-7.66482	112.59114	6	
+Bengawan Residence	Wonogiri	-7.80759	110.94086	6	
+Athara Residence Malang	Merjosari, Lowokwaru, Malang City, East Java 65144, Indonesi	-7.94299	112.60142	6	
+Cek Resi & Ongkos Kirim	Jalan Dr Susanto 55, Pati	-6.74651	111.04134	6	
+Cluster Arumba Residence kota Malang	Jalan Soekarno Hatta I, Malang	-7.94025	112.63075	6	
+Villa Navy Residence	Jalan Bunga Edelweis 7, Malang	-7.95191	112.62585	6	
+Villa Navy Residence	Jl. Raya Heliconia No.26, Malang Kabupaten	-7.83480	112.67947	6	
+OYO 3350 Cozy Residence	Hotel near Mpu Purwa Museum 1, 16, Hotel near, Jl. Candi Men, Malang Kota	-7.94539	112.63486	6	
+Resika Rengginang Singkong khas Gunung Kawi	Dapoer KAK ROSS / RESIKA, Malang	-8.07555	112.50002	6	f
+Perumahan Subsidi Anggun Residence	perumahan anggun residence, Pasuruan	-7.66959	112.84293	6	
+CS Akhtara Residence Kedamean	Dawarblandong, Mojokerto	-7.36066	112.42112	6	
+Assalam Residence	Ruko Assalam Residence No 1 & 2 desa bringkang kec. Menganti	-7.29226	112.55305	6	
+Blukid 2 Residence Bluru Sidoarjo	Bluru Sidoarjo	-7.45316	112.73491	6	
+Sapphire Residence 5E No.24	Blok 5E No, Jl. Sapphire Residence No.24, Sidoarjo	-7.42607	112.75522	5	
+Amaryllis Residence	Perum. Griya Edelweis No.A12, Joho, Mojolaban, Sukoharjo, Ja	-7.58744	110.88031	5	
+Sulfat Rivera Residence	Jl. Sulfat Rivera Residence No.34, Malang Kota	-7.96464	112.65413	5	
+Amarta Bangsal Residence Mojokerto	Jalan Raya Pendowo 11A, Mojokerto	-7.50090	112.51241	5	
+Perumahan Nirwana Residence	Ngasem, Kediri	-7.81210	112.05215	5	
+Metro Residence	Jl. Bandulan, Jl. Bandulan Gg. 8 Metro Residence No.H-8, Malang Kota	-7.97872	112.60865	5	
+Java Residence Cluster 5 Sukodono Sidoarjo	Masangan Wetan, Sidoarjo	-7.39549	112.69511	5	
+Perumahan D'Widjie Residen Madiun	Jl. H. Agus Salim, Slambur, Geger, Madiun, Jawa Timur	-7.54495	111.66187	5	
+Gardenview residence	Jalan Semeru, Jombang	-7.53244	112.19492	5	
+Cengger Ayam Residence	Jl. Cengger Ayam Dalam III No.6, Malang Kota	-7.94666	112.63030	5	
+Mutiara Residence	Jl. Raya Tebo Sel, Malang	-7.99589	112.60360	5	
+Green City Residence	Green City resident, Blk. A Jl. Kalianyar Selatan No.17, Malang Kabupaten	-7.85740	112.69560	5	
+Valencia Residence	Valencia Residence AA4 No.7, Sidoarjo	-7.39797	112.74535	5	
+Ardenville Residence	Surabaya	-7.33922	112.80185	5	
+Telaga Asri Residence subsidi	tambak asri, tajinan, Malang	-8.05687	112.63071	5	
+Mutiara Pare Residence	Jl. Puncak Jaya Jl. Slamet No.17, Kediri Kabupaten	-7.77077	112.19290	5	
+Atlantis Icon Premium Residence by Podorukun Group	Jl Oma Campus, Malang Kabupaten	-7.92803	112.58179	5	
+Sarilaut Residen Sudirman	Jl. Residen Sudirman No.2-17, Surabaya	-7.25761	112.75421	5	f
+Java Residence Krian	Junwangi, Sidoarjo	-7.41502	112.51163	5	
+Green Hills Residence	Jl. Raya Branjangan Ds. Bagag Kec. Jiwan, Madiun	-7.62327	111.48752	5	
+Ahana Residence	Jl. Ketapang No.01, Sidoarjo	-7.37591	112.70079	5	
+Homeview Residence Indonesia	Randuasri Rd, 66191, Tepas, Kesamben, Blitar	-8.05923	112.40249	5	
+Attara Residence	Merjosari, Lowokwaru, Malang City, East Java 65144, Indonesi	-7.93918	112.63103	5	
+The Eleva Residence	Jl. Raya Dungus, Madiun	-7.64899	111.55241	5	
+Natura Residence	Natura Residence Kebontemu, Jombang	-7.53347	112.22202	5	
+GREEN Mansion Residence	Jalan Taman Asri 2, Sidoarjo	-7.34422	112.77415	5	
+Kolam renang Perumahan The Milenium residence	Jl. Erlangga, Pasuruan	-7.64852	112.89799	5	
+Green living residence E-16	Blk. Eidelweis No.16, Malang Kota	-8.02035	112.62560	5	
+Athalya Residence	Jalan Klengkeng, Pulungdowo	-8.01985	112.74670	5	
+Queen Residance Blok C-1	Bangkalan	-7.04159	112.73648	5	
+Wijaya Royal Residence	Wijaya Royal Residence, Jl. Lkr. Utara Umk No.km.1 No.Utara, Kudus	-6.77552	110.86535	5	
+The Diamond Residence	jalan raya bocek krajan karangploso, Malang	-7.88207	112.59232	5	
+Bukit Podang Residence	bukitpodangresidence, Kediri	-7.83315	111.94766	5	
+Surya Residence	Surya Residence 5, Sidoarjo	-7.42483	112.75841	5	
+Addyna Residence	Jalan Akordion Utara 4, Malang	-7.92423	112.61777	5	
+Limboto Residence	Jalan Terusan Danau Kerinci 2C, Malang	-7.97488	112.66180	5	
+Gasek Tidar Residence	Jalan Candi VI, Malang	-7.95456	112.59642	5	
+Bukit Podang Residence	bukitpodangresidence, Kediri	-7.83402	111.95164	5	
+The Emerald Premium Residence Sidoarjo	Sukodono, Sidoarjo	-7.39455	112.67369	5	
+De Banna Residence	Jl. Griya Permata Alam, Malang Kabupaten	-7.89580	112.60998	5	
+Pesona Trunojoyo Residence	Jalan Raya Telang 58, Bangkalan	-7.12558	112.71957	5	
+GKI Wiyung Royal Residence	Jl. Royal Residence, Surabaya	-7.32374	112.67145	5	m
+Mandiri Residence	jalan kyai mojo, Sidoarjo	-7.41899	112.58363	5	
+Bukit Sekar Anom Residence	MENGANTI, Gresik	-7.29429	112.58531	5	
+Les Mengaji Surya Residence Sidoarjo	Surya Residence 14, Sidoarjo	-7.42519	112.75829	5	
+Ampeldento Residence	Jl. Raya Ampeldento No.27, Malang Kabupaten	-7.97104	112.68565	5	
+Puri Raya Residence	Malang Kabupaten	-7.95624	112.71194	5	
+Graha Prima Residence	Perum MCG L6/1 Bligo Candi, Sidoarjo	-7.47362	112.72531	5	
+Perumahan Ketintang Residence	Ketintang Madya Cempaka, Surabaya	-7.32569	112.71578	5	
+Perum Grand Purwodadi Residence	Desa semut, Sidoarjo	-7.45008	112.63795	5	
+Citra City Residence Sidoarjo	Jalan Raya Sarirogo, Sidoarjo	-7.43028	112.68115	5	
+Ijen Nirwana Residence Green Palm G2-5	Jl. Ijen Nirwana Residence, Malang Kota	-7.97967	112.61707	5	
+NOOR Residence	Jl Dieng Atas, Karangwidoro, Malang	-7.95450	112.57771	5	
+Bukit Podang Residence	bukitpodangresidence, Kediri	-7.81699	112.00565	5	
+The Green Diamond Residence	Jl. Ps. Gadang, Malang Kota	-8.02214	112.62899	5	
+D'Dermo Residence	dermo kota kediri, Kediri Kota	-7.80583	112.01328	5	
+Perum Grand Semanggi Residence F39	Perum Grand Semanggi Residence No.F39, Surabaya	-7.30517	112.80746	5	
+Permata Kwangsan Residence Sedati	Sapphire Residence Sidoarjo	-7.45334	112.73570	5	
+Perumahan Mangli Residence	Jember	-8.18034	113.65253	5	
+Blukid Residence 3	sidoarjo	-7.45389	112.71999	5	
+Blukid Residence 3	sidoarjo	-7.45630	112.73429	5	
+MITRA Wonokoyo Residence	Jl.Wonokoyo Menganti Gresik	-7.30090	112.58759	5	
+Alam Nirwana Residence Jogging Track	JL. Bend. Sigura-Gura Barat, Malang	-7.95513	112.60867	5	
+Saskia Manali Hill Residence	Perumahan Ikip Tegalgondo Asri 1, Malang	-7.88708	112.61106	5	
+Annora Resto & Residence	Selokambang, Sentul, Sumbersuko, Lumajang,Regency,East Java 	-8.13994	113.22382	5	f
+DELIMA Residences Park	Jl. Raya Delima, Sidoarjo	-7.35385	112.78310	5	
+Citra Ikan Nila Residen	Jalan Ikan Belida, Malang Kota	-7.93027	112.63922	5	
+Perumahan Subsidi Cemara Sae Residance	mejobo, Kudus	-6.84051	110.87151	5	
+S Premium Residence	Jl. Veteran Kemerdekaan (Depan SMPN 2 Mojolaban) Demakan, Sukoharjo	-7.59593	110.87776	5	
+Bayleaf Natural Residence	Jl. Raya Prapatan Hulaan, Gresik	-7.28078	112.58347	5	
+Apartemen Graha Residen	Jalan Darmo Harapan II 1, Surabaya	-7.27190	112.68999	5	
+Sentosa Buduran Residence	Jalan Buduran 8, Sidoarjo	-7.42396	112.72260	5	
+Sky Residence Batu 1 Malang	Jalan Pangeran Sudirman 60, Batu	-7.86537	112.51511	5	
+Sky Residence Batu 1 Malang	Jalan Pangeran Sudirman 60, Batu	-7.86942	112.52212	5	
+Perumahan Marga Ayu Residence 082331708711	Jalan KH Hasyim Asyari, Banyuwangi	-8.34182	114.16719	5	
+Graha Tugu Mas Residence	Pasuruan	-7.60845	112.68793	5	
+Sunset View Residence	Jl KH Malik Dalam, Malang	-8.00815	112.64481	5	
+OYO 179 68 Residence	Surabaya	-7.33594	112.74528	5	
+Resik Mandiri Sidoarjo	Jalan SDN Kavling Gang Basimin B/30, Sidoarjo	-7.39320	112.71175	5	
+De Alamuda Residence	De Alamuda Residence, Blok EE 2, Surabaya	-7.33239	112.68221	5	
+Perumahan Residence	Jalan Yos Sudarso 53, Probolinggo	-7.75929	113.23878	5	
+Akarsana Residence	Akarsana Residence, Gg. 7, Mojokerto Kabupaten	-7.44544	112.43311	5	
+City Side Residence - Perumahan	Jl. Segaran - Lowokdoro, Malang	-8.02517	112.62746	5	
+Amanah Residence	Jl. A. Yani No.58, Malang Kabupaten	-8.11385	112.56863	5	
+Punden Begawan Resi Bawono	Malang	-7.92687	112.60273	5	
+Brosur Perumahan Surabaya Akhtara Residence	Jalan kedamean Dawarblandong,madureso kec.dawar blandong kab	-7.33095	112.42014	5	
+Anggrek Residence Prapen-Surabaya	jl saronojiwo, Surabaya	-7.31234	112.75858	5	
+Mutiara Jingga Residence	Mutiara Jingga Residence, Jl. Poh Payung, RT.07/RW.04, Malang	-7.92114	112.61884	5	
+Harmony Residence Block C No. 12	Jl. Harmony Residence, Mojokerto Kota	-7.46272	112.42621	5	
+Harmony Residence C13	Jl. Harmony Residence, Mojokerto Kota	-7.46270	112.42605	5	
+Perum emran residence	desa slempit kedamean, Gresik	-7.32233	112.50980	5	
+Perum Trust Residence	Sidoarjo	-7.45200	112.73531	5	
+Green Mountain Residence	Jalan Betas Kepulungan, Pasuruan Kabupaten 67155, Indonesia	-7.61682	112.68997	5	
+Cendrawasih Green Residence Jember Official	Jl. Cendrawasih, Jember	-8.26647	113.35638	5	
+Batu Top View Residence	Batu	-7.88745	112.55653	5	
+Perumahan Subsidi Argo Residence Wonogiri	Jl. Kyai Mojo, Wonogiri	-7.80225	110.95023	5	
+Mojoduwur Residence	Jl.sumberboto No.196 Mojoduwur Mojowarno, Jombang	-7.63356	112.29425	5	
+Al Fatih Residence	malang	-7.97634	112.62899	5	
+Sriya Residence	Jl. Bae-Besito, Kudus	-6.77140	110.86766	5	
+Barito Green Residence Tahap 1	Jl. Barito IV, Mangundikaran, Nganjuk	-7.59557	111.90463	5	
+The Courtyard Residence	Jl. Ngablak Rejo, Kel. Kepatihan, Kec. Menganti, Kab. Gresik	-7.25193	112.59969	5	
+Kost Putra Ararya Residence	Jl. Jebres Tengah No.86, RT.01/RW.24, Surakarta	-7.55208	110.85264	5	
+Grand Fadhilah Residence	Gg 1 Desa Tumapel Kec. Gelanggu, Depan Musholla, Mojokerto	-7.51729	112.47611	5	
+Kings View Residence	jalan tvri batu malang	-7.89763	112.51510	5	
+Himaya Residence Tuban	Jl. Soekarno Hatta No. 99, RT 01/RW 3, Tuban	-6.87630	112.01990	5	
+Piranha Residence B8	Jl. Piranha Residence No.B8, Malang Kota	-7.93026	112.63651	5	
+Resident	Gambiran _yosomulyo_sidotentrem, Banyuwangi	-8.40775	114.16521	5	
+Kedung Lumbu Residence	Wonogiri	-7.93481	110.86208	5	
+Grand Permata Residence	Combang Pojoksari Sukomoro, Magetan	-7.62169	111.38335	5	
+03 Village Residence	Jalan Raya Panderman oro oro ombo, Batu	-7.89973	112.52724	5	
+Banyuwangi Residence	Jalan Letjen S. Parman, Banyuwangi	-8.25940	114.33668	5	
+Kavling & Villa Residence Roudloh Mahdi	Jalan Ngoro 1, Mojokerto Kabupaten	-7.55633	112.62660	5	
+Perumahan The Vista Residence	Kepuhanyar	-7.47122	112.48605	5	
+Prambanan Residence D.A 8	Jl. Taman Prambanan Lidah Kulon II, Surabaya	-7.31343	112.66092	5	
+Royal Residence Kensington	Surabaya	-7.31384	112.67963	5	
+Jumana Residence	jalan raya krembung, Sidoarjo	-7.51015	112.62598	5	
+Sulfat Inside Residence	Jalan Taman Sulfat 31 22, Malang	-7.96529	112.64941	5	
+Perumahan Kediri Family Residence	Jalan Raya Bangsore Nambaan Ngasem, Kediri	-7.91623	111.94885	5	
+The Kapuk Residence	Jalan Suwowiyo, Pasuruan	-7.68096	112.70647	5	
+Perumahan Sukodadi residence Wagir	sukodadi wagir, Malang Kabupaten	-7.99730	112.55952	5	
+Royal Arois Villa & Residence	1 Menit Polres Batu	-7.90506	112.52689	5	
+Sains Residence Culture	Surakarta	-7.55099	110.86652	5	
+Perum Alam Dieng Residence c5	Jl. Alam Dieng Residence No.5 Blok C, Malang Kota	-7.97668	112.60789	5	
+Graha Blambangan Residence	Jalan Teratai, Dusun Watu Ulo, Rejosari, Kec. Banyuwangi	-8.21165	114.34695	5	
+Sempu Mulia Residence Kav.28	Malang Kabupaten	-7.92704	112.56561	5	s
+Aryaduta Residences The. PT	Jalan Ahmad Yani 288, Surabaya	-7.34809	112.72900	5	
+Baytii Residence	Kediri	-7.92735	112.03188	5	
+Atha, Menteng Residence C3/2	Perum Menteng Residence No.C3/2, Sidoarjo	-7.38227	112.58821	5	
+The VIP Residence Mojokerto	Jalan Puri Lidah Kulon Indah 7, Surabaya	-7.30467	112.65255	5	
+Grand Juanda 2 Residence	Grand Juanda 2 Residence, Jl. Bani Ustman A/12, Sidoarjo	-7.40451	112.77403	5	
+Perumahan Wijaya Utama Residence	Gemolong, Sragen	-7.39864	110.85197	5	
+Khayangan Residence	jl halim perdana kusuma, Bangkalan	-7.04855	112.74455	5	
+Green Pasadena Residence	Jl. Halim Perdana Kusuma, Ponorogo	-7.87065	111.49502	5	
+Citra Graha Residance	Malang Kabupaten	-8.06867	112.62489	5	
+Perumahan Simo Gunung Residence	Jl. Simo Gn. Bar. Tol I No.30, Surabaya	-7.26989	112.70744	5	
+perum sudirman park residence	perum sudirman park residence, blok O no.2, Pati	-6.76350	111.01460	5	
+Omah Tanjung Residence	Jl. Tanjung, Malang Kabupaten	-7.91719	112.66911	5	
+Perumahan permata sidayu residence	Perum Permata Sidayu Residance, Jl. Cendana II Belakang Pusk, Gresik	-7.00343	112.56249	5	
+Graha cemandi residence B6	Jl. Graha Cemandi Residence No.D2, Sidoarjo	-7.39642	112.79807	5	
+The 8 Residence Malang	Suhat-Tasikmadu, Malang	-7.92168	112.63065	5	
+Satria Residence	kelurahan jepun, Tulungagung	-8.07418	111.91057	5	
+Puri Karangmulyo Residence	Jl. Pahlawan Baru Selatan, Sukomulyo, Lamongan	-7.12610	112.40835	5	
+Green Hill Residence	Perumahan Greenhills Residence, Jl. Bukit Palem Raya No.9, Malang Kabupaten	-7.90055	112.60687	5	
+Perumahan Argo Wilis Residence	semen, Kediri	-7.84366	111.99857	5	
+Puri Karangmulyo Residence	Jl. Puri Karangmulyo, Lamongan	-7.12543	112.40020	5	
+Panorama_residence	Jl.kh Ghozali pakis kembar malang	-7.97057	112.73183	5	
+Archapadha Residence	Malang	-7.92522	112.64161	5	
+Archapadha Residence	Jl. Cakalang, Malang Kota	-7.92555	112.63827	5	
+khayra residence	jl.hasanudin jeru tumpang, Malang	-7.99421	112.76144	5	
+Puri panjalu residence	ds sumbercangkring gurah kediri, Kediri Kabupaten	-7.81674	112.10577	5	
+Perumahan Subsidi Landoh Residence - Sulang	jalan nasional Blora-Rembang	-6.76135	111.36803	5	
+Perum Pesona Sari Residence F-1	Pesona sari Residence Blok F-1, Sidoarjo	-7.48854	112.72030	5	
+Perumahan Amaryllis Residence	Sukoharjo	-7.59060	110.92705	5	
+Dewe Residence Beji, Pasuruan, Jawa Timur	Beji, Pasuruan	-7.59175	112.75253	5	
+Perumahan Pesona Residence	Mojokerto Kabupaten	-7.47530	112.54074	5	
+Graha Mulia Residence	Jalan Malang	-7.95983	112.62360	5	
+Perum Queen Residence	Bangkalan	-7.04131	112.73627	5	
+Perumahan Baratan Residence	Jl. Semangka No.37, Jember	-8.13158	113.72614	5	
+Omah Tanjung Residence	Tanjung, Tanjung Karanglo Malang, Malang Kabupaten	-7.91731	112.66518	5	
+Musholla Perumahan Bunga Residence	Jl. Raya Darkun No.9, Gresik	-7.28986	112.58562	5	
+Green Denanyar Residence 3	Jl. Semeru, Jombang	-7.53652	112.21365	5	
+Perumahan Brawijaya Residence	Banyuwangi	-8.22684	114.34991	5	
+Rahayu Residence Syariah Kediri	Jalan Raya Kediri-Kertosono 61	-7.78137	112.01337	5	
+Gedong Kertosari Resident	Perumahan Gedong Kertosari resident blok E1 Kav 2, Blk. B No, Banyuwangi	-8.23737	114.37512	5	
+Green mansion residence B8	Jl. Green Mansion Residence, Sidoarjo	-7.36274	112.74976	5	
+Green Mansion Residence D22	Jl. Green Mansion Residence, Sidoarjo	-7.36221	112.74984	5	

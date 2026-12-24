@@ -1,0 +1,39 @@
+PCNU Jember	Jalan Imam Bonjol 41, Jember	-8.18671	113.67580	9	
+Kantor PCNU Sumenep	Jl. Trunojoyo No.295, Sumenep	-7.02887	113.85336	9	
+PCNU Gresik	Jl. Dr. Wahidin Sudirohusodo No.756, Gresik	-7.16788	112.59428	9	
+Kantor PCNU	Jl. Patimura Gang II No.9, Tulungagung	-8.07318	111.88851	9	
+Kantor PCNU Magetan	Jl. MT Haryono Permai IX No.09, Magetan	-7.64846	111.32584	9	
+PCNU Tuban	Jalan Diponegoro 17, Tuban	-6.88866	112.05173	9	
+RMI PCNU Babat	Jalan Raya Lamongan-Babat 9	-7.09822	112.25622	9	
+Kantor PCNU Kota Blitar	Jl. Cisadane, Blitar	-8.08796	112.16383	9	
+PCNU Kota Pasuruan	Jl. Untung Suropati No.16, Pasuruan	-7.66317	112.89531	9	
+PCNU Lumajang	Jl. Alun-Alun Timur, Lumajang	-8.13632	113.22525	9	
+Kantor PCNU Kabupaten Pasuruan	Jl. Raya Warungdowo No.24, Pasuruan	-7.68334	112.88251	9	
+Kantor PCNU Kabupaten Malang	Jl. Raya Karangpandan No.99, Malang Kabupaten	-8.08346	112.58959	9	
+PCNU Karanganyar	Jl. Jend. Gatot Subroto, Karanganyar	-7.59311	110.96491	9	
+Kantor PCNU Kabupaten Mojokerto	Jl. R.A Basuni Kepindon Gg. 1 No.9, Mojokerto Kabupaten	-7.50256	112.42262	8	
+Kantor PCNU Banyuwangi	Jl. Jenderal Ahmad Yani No.59, Banyuwangi	-8.22236	114.36799	8	
+Masjid PCNU	Jl. R.A Basuni, Mojokerto Kabupaten	-7.50275	112.42231	8	m
+PCNU LP Maarif NU Sidoarjo	Jl. Monginsidi Kav. DPRD, Sidoarjo	-7.44936	112.72751	8	
+Lakpesdam PCNU Kota Kediri	Jalan Sriwijaya 80, Kediri Kota	-7.81996	112.01633	8	
+LBM PCNU Bawean	Jl. Raya Kebunagung Lebak, Gresik	-6.93912	112.53423	8	
+PCNU Kota Probolinggo	Jl. Bengawan Solo No.01, Probolinggo	-7.78252	113.21178	7	
+Kantor PCNU Surabaya	Jl. Bubutan Gg. VI No.2, Surabaya	-7.25020	112.73715	7	
+PCNU Bangkalan	Jl. K.H.Hasyim Asyari No.30, Bangkalan	-7.02744	112.74184	7	
+Kantor PCNU Ngawi	Jl. Ir. Soekarno No.100, RingRoad Barat, Beran, Kec. Ngawi, , Kecamatan Ngawi	-7.42569	111.42763	7	
+Graha Pcnu Bangil	Jl. Raya Pandaan-Bangil Km 5 Area Sawah/Kebun Baujeng, Kecamatan Beji	-7.62329	112.74393	7	
+Pcnu Lamongan	Jl. Kyai Amin No.9, Lamongan, Sidokumpul, Kec. Lamongan, Kab, Kecamatan Lamongan	-7.11786	112.41737	7	
+Kantor PCNU Kab. Kediri	Jalan Imam Bonjol 38, Kediri	-7.81277	112.02511	7	
+Pcnukabupatenmalang	Jalan Raya Genengan 106, Malang Kabupaten	-8.07594	112.59280	7	
+PCNU Pamekasan	Jalan R Abdul Azis 95, Pamekasan	-7.16769	113.47885	7	
+Rusunawa PCNU Bojonegoro	Jalan Ahmad Yani 12, Bojonegoro	-7.16720	111.89176	7	
+Kantor PCNU Kab. Sragen	Jl. Citandui No.4, Sragen	-7.42713	111.02655	7	
+Kantor Pcnu Sampang	Sampang	-7.21008	113.25620	7	
+Gedung PCNU Sidoarjo	Jl. Erlangga, Sidoarjo	-7.46134	112.71326	6	
+PCNU Situbondo	Jl. Madura No.79, Situbondo	-7.70698	114.01269	6	
+PCNU Bangkalan	Jalan KH Ahmad Marzuki 14, Bangkalan	-7.02436	112.74535	6	
+PCNU Kabupaten Malang	Jl. Raya Pepen Pakisaji Malang \n, Malang Kabupaten	-8.02343	112.61768	6	
+Kantor PCNU Kab Nganjuk	Nganjuk	-7.60293	111.95924	6	
+NU Care-Lazisnu PCNU Kencong	Jalan Wijaya Kusuma 38, Jember	-8.27161	113.36958	5	
+LK PCNU Sumenep	Kabupaten Sumenep	-7.01357	113.86488	5	
+LBM PCNU Kota Surabaya	Surabaya	-7.25570	112.73433	5	

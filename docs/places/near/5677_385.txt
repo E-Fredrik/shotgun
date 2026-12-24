@@ -1,0 +1,21 @@
+Masjid An Nur PLTU Paiton	Jalan Raya Bugis 91	-7.71508	113.55962	9	m
+Indomaret Binor	Jl. Raya Surabaya-Situbondo, Probolinggo	-7.71691	113.55665	9	s
+Warung Sarinah	Jalan Raya, Probolinggo	-7.71951	113.55146	8	f
+Hotel Rifaraz Syariah	Probolinggo	-7.71944	113.55034	8	
+Hotel O Rumah Kos Arafah Syariah	Probolinggo, Jawa Timur, Indonesia, Probolinggo	-7.71831	113.55385	8	
+Cafe D'bamboe Pareho	Jl. Raya Surabaya-Situbondo KM 140, Kecamatan Paiton	-7.71399	113.55827	7	c
+Kali Bhiner	Probolinggo	-7.71292	113.55367	7	
+Paiton Windu Perdana PT	Ds Sumberrejo Tambak, Paiton, Paiton, Probolinggo Kabupaten	-7.71838	113.54354	6	
+Paiton	Jalan Raya Paiton, Probolinggo	-7.71866	113.54015	6	
+Wilayah Zaid Bin Tsabit - K - Putri	Jl. KH. Zaini Mun'im Kompleks PP. Nurul Jadid Paiton Proboli	-7.71894	113.54356	6	
+Kebun Bumbu Sehat	Dusun Pesisir Sumberanyar Paiton, Probolinggo	-7.71793	113.55526	6	
+Warung Pak Cip	Jalan Raya, Probolinggo	-7.71955	113.54907	6	f
+Distributor Agen Sosis	Probolinggo	-7.71783	113.55491	5	f
+pantai binor	Probolinggo	-7.71364	113.55839	5	
+Rm Lestari	Probolinggo	-7.71691	113.55679	5	f
+RM Handayani	Paiton, Probolinggo	-7.71852	113.54358	5	f
+BEM Ma'had Aly Nurul Qadim	Paiton	-7.71783	113.55491	5	
+Kedai Nafizah	Probolinggo	-7.71943	113.54991	4	c
+Gorengan B.Ris	Probolinggo	-7.71712	113.55625	4	f
+Rm Paiton Raya	Probolinggo	-7.71902	113.54388	4	f
+Warung Tenda Biru Binor	Probolinggo	-7.71619	113.55867	3	f

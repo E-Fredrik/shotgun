@@ -1,0 +1,5 @@
+Opa Noddle Bar	Blitar, Kecamatan Lowokwaru	-7.96547	112.61967	7	f
+NOD Hottang10	Perum GGMUV 09, Kelurahan Kalipuro, Kecamatan Kalipuro, Kabu	-8.21474	114.37354	7	f
+Noddoctrinestore	jl. arif margono IV/4, Malang Kabupaten	-7.89350	112.66212	5	
+NodDoctrine id	Jalan Arief Margono iv/4, Malang	-7.98323	112.63048	5	
+NodDoctrine id	Jl. Arif margono IV/4, Malang	-7.98458	112.62498	5	

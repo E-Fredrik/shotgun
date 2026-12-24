@@ -1,0 +1,550 @@
+Masjid Mujahidin	Jalan Perak Barat 275, Surabaya	-7.21399	112.73321	9	m
+Pelindo Place Office Tower	Jalan Perak Barat 494B, Surabaya	-7.20597	112.73450	9	
+PHC Surabaya Hospital	Jl. Prapat Kurung Selatan No.1, Surabaya	-7.20964	112.73619	9	h
+Masjid Nur Syamsiah	Jl. Teluk Kumai Barat No.103, RT.002/RW.02, Surabaya	-7.21728	112.73351	9	m
+PT Pelindo Terminal Petikemas	Jl. Perak Timur No.478, Surabaya	-7.20632	112.73438	9	
+STIDKI Ar-Rahmah	Kampus STIDKI Ar-Rahmah, Jl. Tlk. Buli I No.3-5-7, Surabaya	-7.21957	112.73196	9	
+PT. Ben Santosa	Jl. Nilam Barat Baru No.20, RT.002/RW.10, Surabaya	-7.20731	112.72150	9	
+Cahaya Cargo Express	Jalan Kalimas Baru 60, Surabaya	-7.21574	112.73624	9	
+Pelindo Marine	Pelindo Place Office Tower, Jalan Perak Timur 478, Surabaya	-7.20925	112.72620	9	
+Bea Cukai Tanjung Perak	Jalan Perak Barat 494B, Surabaya	-7.20397	112.73401	9	
+PT. Bama Bumi Sentosa	Jl. Perak Bar. No.225-227, Surabaya	-7.21747	112.73263	9	
+Yayasan Barunawati Biru Surabaya	Jalan Laksamana M Nasir 10A, Surabaya	-7.21287	112.72437	9	
+PT. Aurel Duta Sarana	Jl. Teluk Penanjung No.9, Surabaya	-7.21573	112.72821	9	
+PT Berkah Industri Mesin Angkat	Jl. Perak Timur No.428, Surabaya	-7.20471	112.73403	9	
+Dopusbektim	Jl. Pati Unus, Surabaya	-7.20911	112.73804	9	
+Samudera Indonesia Shipping Services	Jl. Perak Timur No.400, Surabaya	-7.20764	112.73447	9	
+PT Makna Logistik Internasional	Perak Barat nomor. 231, Surabaya	-7.21599	112.73293	9	
+Depot Penanjung 37	Jl. Teluk Penanjung No.37, Surabaya	-7.21340	112.72667	9	f
+Al Aziziah Tour and Travel	Jl. Perak Timur No.292B 002, RT.002/RW.03, Surabaya	-7.21446	112.73362	9	
+Kantor Camat Pabean Cantikan	Jalan Teluk Sampit, Surabaya	-7.21667	112.72929	9	
+Alfamidi Perak Barat 2	Jl. Perak Bar. No.219, Surabaya	-7.21802	112.73261	9	s
+Kebuli Abuya Perak	Jln.Perak Timur No. 230.Rt.001/003, Surabaya	-7.21831	112.73309	9	f
+SDN Perak Utara III	Surabaya	-7.21350	112.72976	9	
+Pangkalan Utama TNI AL V	Jalan Laksamana M Nasir 56, Surabaya	-7.21281	112.72556	9	
+PT Dumas Tanjung Perak Shipyard	Jalan Nilam, Surabaya	-7.20804	112.72174	9	
+SMI Cargo Surabaya	Jl. Teluk Kumai Timur No.21-23, Surabaya	-7.21667	112.73334	9	
+Panin Bank	Jl. Perak Timur No.240, Surabaya	-7.21765	112.73306	9	a
+BNI	Jl. Perak Timur No.490, Surabaya	-7.20505	112.73415	9	a
+Sop konro Perak	Jalan Perak Utara 6, Surabaya	-7.20002	112.73349	9	f
+SMP Mujahidin Surabaya	Jl. Perak Bar. No.275 003, RT.003/RW.03, Surabaya	-7.21398	112.73308	9	
+Masjid Al Muhajirin	Jl. Teluk Bone Baru No.11, RT.008/RW.04, Surabaya	-7.21676	112.73033	9	m
+Pujasera Taman Kalianget	Jl. Kalianget No.2-7, Surabaya	-7.20853	112.73509	9	f
+PT Global Interinti Industry	Jl. Tj. Tembaga No.8, Surabaya	-7.21902	112.72329	9	
+PPTQ Kaha Sulaimaniyah	Jl. Teluk Kumai Barat No.101, RT.002/RW.02, Surabaya	-7.21738	112.73346	9	
+Yayasan Hang Tuah Daerah Surabaya	Jalan Laksamana M Nasir 46, Surabaya	-7.21542	112.72567	9	
+PT Pelindo Energi Logistik	Jalan Prapat Kurung Utara 58, Surabaya	-7.21022	112.72536	9	
+FIFI House of yoga	Jl. Teluk Kumai Barat No.83, Surabaya	-7.21870	112.73333	9	
+Dit Polair Polda jatim	JL Intan No 1 Surabaya	-7.20835	112.73112	9	
+Radio Swara Perak Jaya	No Jl. Tlk. Aru Utara No.68, Surabaya	-7.21421	112.73254	9	
+Edu Fair Yayasan Hang Tuah Cabang Surabaya	Jalan Laksda M Nasir 52A, Surabaya	-7.21535	112.72557	9	
+Atma Trans Ekspedisi	Jl. Perak Timur, Surabaya	-7.20234	112.73383	9	
+Circle Cell	Jl. Tlk. Nibung No.01, Surabaya	-7.21629	112.73219	9	
+Mitra Intertrans Forwarding PT	Jalan Tanjung Pura 5, Surabaya	-7.21968	112.72209	9	
+Rota Salon and Academy	Jalan Bukit Darmo Golf 8, Surabaya	-7.21183	112.73338	9	
+BCA cab. Tanjung Perak	Jl. Perak Barat, Surabaya	-7.21476	112.73313	9	a
+Panca Mandiri Cargo	Ruko kav.14 No, Jl. Kalimas Baru No.56, Surabaya	-7.21789	112.73679	9	
+PT. Jangkar Pacific	Jl. Kalianget No.100, Surabaya	-7.20163	112.73428	9	
+PT Lagoliling Lintas Samudera	Jl. Perak Timur No.240, Surabaya	-7.21709	112.73321	9	
+Kedai Karaeng	Jalan Kalimas Baru 3 5, Surabaya	-7.21279	112.73602	9	c
+Tabitha Express. PT	Jalan Tanjung Perak Timur 512 G-1, Surabaya	-7.20657	112.73452	9	
+SMKS KAL 2 Surabaya	Jl. Teluk Sampit No.2B, Surabaya	-7.21717	112.72916	9	
+Laboratorium Bea Cukai Surabaya	Jalan Perak Barat 494B, Surabaya	-7.20330	112.73391	9	
+Laboratorium Bea Cukai Surabaya	Jalan Perak Barat 494B, Surabaya	-7.21002	112.73456	9	
+Songoyudan UD	Jalan Tl Kumai Timur 58-60, Surabaya	-7.21653	112.73446	9	f
+Cafe Pisang RS PHC	Surabaya	-7.20983	112.73557	9	c
+Koperasi Pegawai PT Pelindo Marine Service Tiga Laut	Sebelah Gate, Jl. Prapat Kurung Utara Terminal Nilam Timur N, Surabaya	-7.21002	112.72629	9	
+Tanjung Atas. PT	Jalan Laksamana M Nasir 1, Surabaya	-7.21595	112.72610	9	
+PT Dok dan Perkapalan Surabaya	Jl. Perak Bar. No.433-435, Surabaya	-7.20179	112.73009	9	
+Daerah Basis Angkatan Laut (DBAL)	Hang Tuah, Surabaya	-7.20870	112.73795	9	
+Pelabuhan Tanjung Perak Surabaya	Jalan Perak Timur 620, Surabaya	-7.21183	112.73338	8	
+Cv. Golden Road	Jalan Kalianget 126, Surabaya	-7.20143	112.73421	8	
+Pelabuhan Tanjung Perak Surabaya	Jalan Perak Timur 620, Surabaya	-7.21963	112.73306	8	
+SD Al Istiqomah	Gg. Lebar Barat No.12, Surabaya	-7.21258	112.73592	8	
+Polsek Kp3 tanjung perak	Tanjung perak, Surabaya	-7.20934	112.73541	8	
+tamankanakkanakmujahidin	Jalan Teluk Aru Utara 103, Surabaya	-7.21452	112.73232	8	
+Bgr Logistik Indonesia	Jl. Teluk Kumai Barat No.104, RT.003/RW.02, Surabaya	-7.21550	112.73412	8	
+Pelindo Marine	Pelindo Place Office Tower, Jalan Perak Timur 478, Surabaya	-7.21022	112.72536	8	
+Kantor Wilayah DJBC Jawa Timur I	Jalan Perak Timur 498, Surabaya	-7.20409	112.73450	8	
+Lapangan basket vicky	Jalan Teluk Bayur 54, Surabaya	-7.21666	112.73078	8	
+Seblak Katineung Kang Eja	Jl. Teluk Aru Tengah No.37, Surabaya	-7.21664	112.73205	8	f
+Indomaret	Jl. Perak Bar. No.249, Surabaya	-7.21581	112.73293	8	s
+Layar Sentosa Shipping Corporation	Jl. Perak Timur No.524, Surabaya	-7.20066	112.73324	8	
+Perak Surabaya	Surabaya	-7.21831	112.73186	8	
+PT Gemilang Libra Logistic	Kavling A3, Jl. Kalianget No.10-12 Lantai 3, Surabaya	-7.20463	112.73489	8	
+GPIB Bahtera Hayat	Jl. Laksda M. Natsir, Surabaya	-7.21799	112.72848	8	m
+Dhamma Trans International Freight	Jl. Kalimas Baru No.56 no. blok 8, Surabaya	-7.21792	112.73688	8	
+Pt Anugerah Selamat Sejahtera Cargo	KALIANGET, Jl. Kalianget No.10-12 Kav A9, Surabaya	-7.20471	112.73495	8	
+Bintang Upaya Samudera	Jalan Tj Perak Timur 494,Perak Utara,Pabean Cantikan, Surabaya	-7.20567	112.73411	8	
+Pt. Samudera Kencana Raya	Jl. Kalimas Baru No.99, Surabaya	-7.21245	112.73642	8	
+ATM BII Perak Timur Surabaya	Jalan Perlis Selatan, Perak Tim, Surabaya	-7.21138	112.73431	8	a
+PT Panca Pilar Tangguh	Jl. Kalianget No.100, Surabaya	-7.20163	112.73422	8	
+Gudang ACSA	Jl. Jakarta Barat No.1b, Surabaya	-7.21879	112.73557	8	
+Warkop Alazka	Jl. Kalimas Baru Stand No. 08, Surabaya	-7.20027	112.73448	8	c
+Irma’s Cakery	Jalan Teluk Aru 1 4, Surabaya	-7.21761	112.73186	8	f
+BMC Logistics	Jalan Prapat Kurung Utara 58, Surabaya	-7.21022	112.72536	8	
+PT. Japfa Comfeed Indonesia	Jl. Nilam Barat No.5, RW.9, Surabaya	-7.21104	112.72289	8	
+Tresnamuda Sejati PT	Jalan Perak Timur 210, Surabaya	-7.21960	112.73292	8	
+pelnisurya	Jalan Nilam Barat 39, Surabaya	-7.20828	112.72189	8	
+Warkop Ulun	Jl. Tlk. Aru III No.14, Surabaya	-7.21641	112.73145	8	c
+Nusantara Multi Agro PT	Jalan Perak Timur 228, Surabaya	-7.21930	112.73312	8	
+Masjid Baitut Taqwa Bea Cukai Perak	Jalan Perak Timur 498, Surabaya	-7.20327	112.73389	8	m
+Benua Biru Nusa PT	Jalan Perak Timur 512 Bl E/9, Surabaya	-7.21812	112.73312	8	
+Tehnik Sejati Bengkel	Jalan Kalimas Baru 75, Surabaya	-7.21559	112.73652	8	
+DLN Surabaya	Jalan Perak Barat 201, Surabaya	-7.21920	112.73241	8	
+Sentral Elektra Marindo	Jl. Teluk Buli No.6, Surabaya	-7.21962	112.73154	8	
+Warung IDA	Jl. Kalimas Baru No.101-111, Surabaya	-7.20277	112.73504	8	c
+Dermaga coffee	Jl. Kalimas Baru No.95, Surabaya	-7.20679	112.73565	8	c
+PT. Transporindo Agung Sejahtera Surabaya	Jalan Margomulyo 44, Surabaya	-7.20271	112.73367	8	
+Mie Ayam Arseto	VIII No.34-B, Jl. Tlk. Nibung, Surabaya	-7.21337	112.73279	8	f
+Salon Gaul	Jl. Tlk. Nibung Bar. VII, Surabaya	-7.21307	112.73040	8	
+Kaluku Surya Utama	Jl. Teluk Weda No.5, RT.001/RW.04, Surabaya	-7.21889	112.73148	8	
+Rinaldy Yusuf Trans	Jalan Kalimas Baru 60, Surabaya	-7.21808	112.73756	8	
+Intim Bangun Persada PT	Jalan Kalianget 96-96, Surabaya	-7.20261	112.73453	8	
+Klinik PHC Tanjung Perak Surabaya	Jalan Perak Barat 239, Surabaya	-7.21657	112.73278	8	h
+CV Langgeng Jaya Ekspres	Jl. Kalimas Baru j No.56, Surabaya	-7.21801	112.73680	8	
+Setia Pallungo PT	Jl. Kalimas Baru No.60E, Surabaya	-7.21142	112.73623	8	
+Pelabuhan Berlian (BJTI)	Jalan Perak Barat 379, Surabaya	-7.20855	112.73383	8	
+Warung AD 1	Jl. Kalimas Baru 2 Gg. Timur No.49, Surabaya	-7.21219	112.73350	8	c
+Putra Perkasa Inti Mulia	Jalan Kalimas Baru 20, Surabaya	-7.21170	112.73629	8	
+Maersk Sealand Indonesia	Jalan Tanjung Perak Timur 484, Surabaya	-7.20354	112.73428	8	
+Lantamal V	Jalan Laksda Muhammad Nazir 16, Surabaya	-7.21247	112.72534	8	
+Jl. Teluk aru selatan	teluk aru utara, Surabaya	-7.21522	112.73228	8	
+Terminal BBM Surabaya Group	Jalan Perak Barat 277, Surabaya	-7.21251	112.73342	8	
+Ekspedisi Surabaya Murah | Papandayan Cargo	Jalan Perak Timur No 294, Perak Utara, Pabean Cantian, Surabaya	-7.21426	112.73383	8	
+Trapessium Productions	Jalan Tl Tomini 46, Surabaya	-7.21656	112.72756	8	
+Balai Besar Karantina Tumbuhan	Jalan Prapat Kurung Utara 6, Surabaya	-7.20884	112.73306	8	
+Lintas Laut Sumatra Line	Jl. Tlk. Betung I No.1, Surabaya	-7.21541	112.72963	8	
+Bina Hasrat Murni PT	Jalan Kalimas Baru 60, Surabaya	-7.21068	112.73678	8	
+Astarika Stuwarindo	Jl. Perak Timur No.260, Surabaya	-7.21638	112.73325	8	
+PT.Dharma Lautan Utama Cab.Perak	Jalan Perak Timur 512, Surabaya	-7.20295	112.73374	8	
+RedDoorz near Tanjung Perak	Jalan Perak Timur 404, Surabaya	-7.20674	112.73454	8	
+Mandala Surya Timur. CV	Jl. Kalimas Baru 2 Gg. Lebar No.18-B, RT.001/RW.09, Surabaya	-7.21141	112.73512	8	
+Berkat Sejati PT	Jalan Kalimas Baru 52, Surabaya	-7.20563	112.73605	8	
+Bintang Laut Timur PT	Jl. Laksda Moh. Nazir No.1760177, Surabaya	-7.21629	112.72633	8	
+Safirtex	9b, Jl. Teluk Kumai Barat No.113, Surabaya	-7.21553	112.73389	8	
+Stasiun Kalimas	Surabaya	-7.21975	112.73508	8	
+Sparkling	Jalan Teluk Sampit 49, Surabaya	-7.21585	112.72756	8	
+Taruna Kusan Exploisive PT Pelayaran	Jalan Jakarta 51, Surabaya	-7.21255	112.73100	8	
+PT Pelindo Daya Sejahtera	Jalan Perak Timur 480, Surabaya	-7.20432	112.73422	8	
+Bakso urat sebelah TK mujahidin	Jalan Teluk Aru Utara 103, Surabaya	-7.21421	112.73260	8	
+Fanda Computerized Embroidery	Jalan Perak, Surabaya	-7.21520	112.73284	8	
+Roli Trans PT	Jalan Perak Timur 144, Surabaya	-7.21178	112.73449	8	
+MG kitchen	Jl. Teluk Aru Tengah No.24, Surabaya	-7.21638	112.73222	8	f
+Pelabuhan zamrud,perak,surabaya	Tanjung perak, Surabaya	-7.20229	112.73360	8	
+Masjid Ar Rahmah	Jl. Tlk. Buli I No.3 5, RW.7, Surabaya	-7.21934	112.73161	8	m
+Taruna Kusan PT Pelayaran	JL. Perak Timur, 512 Blok E/11, Surabaya	-7.21482	112.73324	8	
+Lavender Dance Group	Jalan Tmn Mutiara C-3/103, Surabaya	-7.21742	112.72315	8	
+Griya Kos Amurang	Jl. Tlk. Amurang No.17, Surabaya	-7.21776	112.73133	8	
+Badr Tour & Travel	Jl. Tlk. Buli I No.8, Surabaya	-7.21919	112.73173	8	
+AO-21 Persewaan Alat Pesta	Jalan Perak, Surabaya	-7.21678	112.73250	8	
+Wisata jembatan suramadu	Jalan Perak Timur 396, Surabaya	-7.21021	112.73446	8	
+Hidup Bersama PT	Jalan Kalimas Baru 60, Surabaya	-7.20300	112.73541	8	
+Sego Babat Perak	Jl. Tlk. Nibung Timur VI No.17, Surabaya	-7.21414	112.73183	8	f
+PHC Neuroscience Center	Jalan Prapat Kurung Selatan 1, Surabaya	-7.20988	112.73606	8	h
+Nilam Port Of Tanjung Perak Surabaya	Surabaya	-7.20729	112.72446	8	
+Smas Mujahidin	Surabaya	-7.21421	112.73260	8	
+Pelabuhan Tanjung Perak	Jalan Kalianget 1, Surabaya	-7.20352	112.73473	8	
+Kalimas baru II Timur	Kalimas Baru, Surabaya	-7.21136	112.73579	8	
+Citra Dewi Maju PT	Jalan Perak Timur 518, Surabaya	-7.21963	112.73313	8	
+Bebek dan Ayam Goreng Pak Ndut	Jl. Perak Timur No.288, RT.002/RW.03, Surabaya	-7.21473	112.73360	8	f
+KFC	Jl. Prapat Kurung Selatan, Tj. Perak (Surabaya) - Benoa No.1	-7.20938	112.73567	8	f
+Prapat Kurung Shelter	Jalan Perak Timur, Surabaya	-7.20974	112.73483	7	
+Kantor Kesehatan Pelabuhan Kelas I Surabaya	Jalan Perak Timur 514, Surabaya	-7.20464	112.73402	7	h
+Pt. Dock Najatim Surabaya	Surabaya	-7.20536	112.72016	7	
+Teluk Amurang Selatan No 6	Jl. Tlk. Amurang No.6, Surabaya	-7.21954	112.73201	7	
+West Nilam Port, Tg Perak - Surabaya	Surabaya	-7.20660	112.72354	7	
+Depo Samas	Jalan Kalimas Baru 54, Surabaya	-7.21933	112.73647	7	
+BJTI Port	Pelindo Place Office Tower, Jl. Perak Timur No.478 18th Floo, Surabaya	-7.20643	112.73437	7	
+Galangan PT PELNI SURYA	Surabaya	-7.20517	112.72005	7	
+Depo SPIL JAPFA-SBY	Jalan Laksamana M Nasir 17, Surabaya	-7.21852	112.72783	7	
+Bank mandiri perak timur WhatsApp:083161811440	Jl.perak timur, Surabaya,East Java	-7.20392	112.72097	7	
+PT. Japfa Comfeed Indonesia Tbk	Jl. Nilam Barat No. 5-9, Surabaya	-7.20841	112.72220	7	
+Gama Intisamudera PT	Jalan Laksda M Nazir 12, Surabaya	-7.21099	112.72340	7	
+PT. Terminal Petikemas Surabaya	Jl. Tanjung Mutiara No.1, Surabaya	-7.21738	112.72139	7	
+PT. Trigita Logistic Indonesia	Jl. Perak Timur No. 300, Surabaya	-7.21516	112.72454	7	
+Lion Parcel - Laksda M Natsir	Jl. Laksda M. Nazir No.29 Blok G-28,Kel. Perak Barat, Surabaya	-7.21504	112.72459	7	
+pt sandi bahari nusantara	Jl.laksda.m.natsir 29 C3, Surabaya	-7.21535	112.72504	7	
+Pt.atlantik Trans Logistik Sulawesi	Jl.Teluk Bayur Samping Alfamart Komp.LANTAMAL V, Kecamatan Pabean Cantikan	-7.21158	112.72523	7	
+Beda Wedding Card	Perum Semolowaru Elok BL R/12-A, Surabaya	-7.21561	112.72688	7	
+Otoritas Pelabuhan Tanjung Perak	Jl. Tanjung Perak Timur No.396, Surabaya	-7.21611	112.72760	7	
+Lomax PT	Jalan Perak, Surabaya	-7.21539	112.73224	7	
+Ruang Penindakan P2 Bea Cukai Tanjung Perak	Jln. Tanjung Perak Timur 498, Surabaya	-7.20425	112.73428	7	
+PT. Central Asia Balai Lelang	Perak Timur 512 Blok F3-F4, Surabaya	-7.20397	112.73392	7	
+Jaya Sakti Trans PT	Jalan Kalianget 110, Surabaya	-7.20367	112.73442	7	
+Teguh Abadi Nusantara PT	Jalan Kalianget 122, Surabaya	-7.20334	112.73480	7	
+Tia Sentosa PT Emkl	Jalan Perak Timur 236-238, Surabaya	-7.21081	112.73471	7	
+Bank BRI Perak Barat Cs_0811342428	Jl.Perak Barat , Perak Utara, Surabaya,East Java	-7.20950	112.73381	7	
+PBK Tanjung Perak	Jalan Perak Barat 355, Surabaya	-7.20992	112.73383	7	
+BRI KC Tanjung Perak l Whatshapp 081717430530	Jl. Perak Barat No. 357-375, Surabaya	-7.20980	112.73386	7	a
+Pelindo Creative Hub	Jl. Teluk Aru Utara No. 44, Kecamatan Pabean Cantikan	-7.21546	112.73241	7	
+PT Pertamina (Persero), LPG & Gas Products Reg.V, Depot LPG Tanjung Pe	Nilam Barat 37, Surabaya	-7.21644	112.73293	7	
+Rujak Manis	Jl perak barat (Bank BCA), Surabaya	-7.21493	112.73305	7	f
+SPBU Pertamina	Jalan Perak Barat, Surabaya	-7.21537	112.73324	7	g
+BCA KCP Perak Barat WhatsApp:087878229292	Jl. Perak Barat no.267, Surabaya	-7.21490	112.73332	7	
+Bank Jatim	KC Perak, Surabaya	-7.21638	112.73330	7	a
+Pertamina Trans Kontinental	Jl Perak Timur, Surabaya	-7.21645	112.73343	7	
+Citra Surya Sempurna PT EMKL	Jalan Perak Timur 10, Surabaya	-7.21558	112.73361	7	
+Pt. Dadi Tsari Logistic	Jl. Perak Timur 292 C, Kecamatan Pabean Cantikan	-7.21441	112.73373	7	
+PT Jayantara Setia Sejahtera	Teluk Kumai Barat 124, Surabaya	-7.21651	112.73396	7	
+Nasi bebek bang kadir	Jl.Perak Barat 193A, Surabaya	-7.21982	112.73228	7	f
+Artagraha PT	Jalan Perak Timur 512 Bl C/3, Surabaya	-7.21991	112.73293	7	
+Nusa Tenggara PT Pelayaran	Jalan Perak Timur 18, Surabaya	-7.21898	112.73311	7	
+PT Pertamina Tongkang Cab. Surabaya	Jl. Perak Timur No.260, Surabaya	-7.21652	112.73281	7	
+PT Samudera Shipping Services	Perak Barat 217 B, Surabaya	-7.21804	112.73282	7	
+Warung Prasmanan Ny. INDRA	Jl. Perak Barat No. 219, Surabaya	-7.21668	112.73226	7	f
+STIAMAK Barunawati	Jl. Perak Barat No. 173, Surabaya	-7.21668	112.73226	7	
+KUA Pabean Cantikan	Jl. Teluk Sampit 2-A Surabaya	-7.21962	112.73005	7	
+Panca Mandiri Cargo (PAMA Cargo)	Jalan Kalimas Baru 56, Surabaya	-7.21547	112.73508	7	
+Karya Simpati Adi Nusantara PT	Jalan Kalimas Baru 140-144, Surabaya	-7.21066	112.73630	7	
+Nurul Toko	Jalan Kalimas Baru II Timur 58, Surabaya	-7.21148	112.73608	7	
+Bon Appetit Surabaya	The Greenlake Citraland, Surabaya	-7.21696	112.73689	7	f
+Latimojong Sejati PT	Jalan Kalimas Baru 56 Kav 3, Surabaya	-7.21828	112.73642	7	
+Kelantan Peti Kemas PT	Jalan Kalimas Baru 26, Surabaya	-7.21396	112.73639	7	
+Regynet Surabaya	Jalan kalimas baru II Gang Timur Nomer 97, Surabaya	-7.21120	112.73634	7	c
+Masjid Baitul Hakam	Jalan Kalimas Baru 121, Surabaya	-7.21227	112.73709	7	m
+Mosaco PT Pelayaran Rakyat	Jalan Kalimas Baru 60, Surabaya	-7.20361	112.73569	7	
+Yayasan Lembaga Digdaya Indonesia	Jl. Teluk Kumai Timur No.135, Surabaya	-7.21353	112.73463	7	
+Pelabuhan Container International Berlian Surabaya	Berlian Surabaya	-7.20648	112.72662	7	
+PT.Tambangan Raya ( dock niLam barat )	Surabaya	-7.20336	112.72031	7	
+Teluk Amurang	tg perak, Surabaya	-7.21796	112.73145	7	
+Patra Niaga Pertamina Perak	Jl. Perak Barat, Surabaya	-7.21196	112.73352	7	f
+Port of Berlian Barat,surabaya	Surabaya	-7.20814	112.72709	7	
+Sop konro Perak	Jalan Perak Utara 6, Surabaya	-7.21293	112.73654	7	f
+PT.Tambangan Raya ( dock niLam barat )	Surabaya	-7.20865	112.72118	7	
+Kantor Otoritas Pelabuhan Tanjung Perak Surabaya	Jalan Perak Timur 396, Surabaya	-7.20863	112.73463	7	
+Pelindo Regional 3	Jalan Tanjung Perak Barat 610, Surabaya	-7.21628	112.73347	7	
+Jetty Benoa Kade	Jl. Prapat Kurung Selatan No.12 000, RT.000/RW.00, Surabaya	-7.20956	112.72977	7	
+Teluk Nibung Barat	Jl. Tlk. Nibung Barat No.11, Surabaya	-7.21438	112.73016	7	
+Teluk Nibung Timur 4	teluk nibung barat tanjung perak, Surabaya	-7.21501	112.73079	7	
+Hotel Surabaya	Jalan Perak Timur 404, Surabaya	-7.20677	112.73458	7	
+Pelabuhan Kalimas Pos 4	pelabuhan kalimas pos4 km idola kita, Surabaya	-7.20698	112.73615	7	
+Dinkes Lantamal V	Jalan Patiunus, Surabaya	-7.21128	112.73798	7	
+Diskes Kodaeral V	Jl. Pati Unus No.52, Surabaya	-7.21122	112.73830	7	
+Tanaya Logistics	Jl. Tj. Tembaga (Depo Meratus), Perak Barat, Kec. Krembangan, Surabaya	-7.21969	112.72428	7	
+Drg. S. Pertiwi - TEA Dental	Jalan Teluk Buli 10, Surabaya	-7.21927	112.73125	7	h
+Satlinlamil Surabaya	Surabaya	-7.21598	112.73337	7	
+Sekolah Dasar Negeri Perak Utara III- 60	Jalan Teluk Betung 64, Surabaya	-7.21374	112.72962	7	
+Grosir Sarung Wadimor	Jl. Kalimas Baru II Timur No.34, RT./RW/RW.07/09, Surabaya	-7.21154	112.73612	7	
+Anugrah Persada	Jl Lakasantri Surabaya	-7.21183	112.73339	7	
+Perak Timur 512	Jalan Perak Barat 512BIH/8, Surabaya	-7.21309	112.73331	7	
+Terminal Mirah Pelabuhan Tanjung Perak	Perak Port, Surabaya	-7.21361	112.73270	7	
+PT. Bali Age Surabaya	Jalan Kalimas Baru 111, Surabaya	-7.20187	112.73483	7	
+PT Salim Ivomas Pratama (Bimoli Surabaya)	Jalan Tanjung Raja 2 6, Surabaya	-7.21773	112.72527	7	
+Depo Meratus Prapat Kurung	Jl. Prapat Kurung, Surabaya	-7.21131	112.72669	7	
+PT Primatama Energi Nusantara	Jl. Perak Timur No.512 Blk K1-K7, Surabaya	-7.20162	112.73364	7	
+Kolam Renang Jala Tirta	Surabaya	-7.21094	112.73933	7	
+Kali Anget Tanjung Perak	Surabaya	-7.20418	112.73472	7	
+Masjid Nurul Jannah	Jalan Teluk-aru IV, Surabaya	-7.21739	112.73156	7	m
+DPC Organda Tanjung Perak Surabaya	Jalan Prapat Kurung Selatan 5, Surabaya	-7.21094	112.73367	7	
+PT Indo Traktor Utama	Jl. Perak Timur No.356, Surabaya	-7.21104	112.73435	7	
+Terminal Mirah Tanjung Perak Surabaya	jl prapat kurung tjg perak sby, Surabaya	-7.20090	112.73415	7	
+Pelabuhan Mirah(Perak),Surabaya	Surabaya	-7.20797	112.73453	7	
+Seduluran Nilam Port Terminal Indonesia-NPTI	Jalan Nilam Timur, Surabaya	-7.20549	112.72233	7	
+Pt.Indocement Tunggal Prakarsa.tbk	Jalan Nilam Barat 2, Surabaya	-7.20811	112.72387	7	
+BCA KCP Perak Timur	A dan, Gedung Pelindo Place Unit G2, Jl. Perak Timur No.478 , Surabaya	-7.20644	112.73433	7	a
+Warkop tombo kangen	Jl. Tlk. Amurang No.16, Surabaya	-7.21754	112.73100	7	c
+Prabowo BC Automotif	Jalan Jepara 1, Surabaya	-7.21183	112.73338	7	
+Bjti - Terminal Berlian	Jln Raya Perak, Surabaya	-7.20895	112.72774	7	
+Balai Besar Karantina Hewan Tanjung Perak	Jalan Kalimas Baru 88, Surabaya	-7.21146	112.73706	7	
+Pelabuhan perak	Surabaya	-7.21606	112.73257	7	
+Rotowijayan , Kraton Yogyakarta	Surabaya	-7.21416	112.73302	7	
+Nilam Port, Tj. Perak	Surabaya	-7.21014	112.72439	7	
+PT Pelindo Energi Logistik Pel	Jalan Prapat Kurung Utara, Surabaya	-7.20948	112.72951	7	
+Kantor Pos Surabaya Tanjung Perak	Jl. Perak Bar, Surabaya	-7.21086	112.73381	7	
+PT. Anugrah Indria Mandiri	Jalan Perak Timur 540A, Surabaya	-7.21770	112.73309	6	
+Anugerah Trans Lines	JL. Laksda M Nazir, No.29 Blok G-19, Surabaya	-7.21608	112.72571	6	
+Indotruck Utama PT	Ged Caltex Pacific Indonesia Lt 1, Surabaya	-7.21090	112.73700	6	
+Dermaga Nilam Timur	Surabaya	-7.20543	112.72208	6	
+Terminal Mirah Pelabuhan Tanjung Perak	Perak Port, Surabaya	-7.20825	112.73195	6	
+Terminal peti kemas nilam	Jalan Nilam timur, Surabaya	-7.21381	112.72460	6	
+Perikanan Nusantara	Jl. Nilam Barat No.16, Surabaya	-7.20815	112.72166	6	
+Kapal LCT	Jl. Teluk Penanjung No.9, Surabaya	-7.21573	112.72820	6	
+Alfamart - Teluk Aru	Jl. Teluk Aru Tengah Kel No.22, Surabaya	-7.21654	112.73213	6	s
+BCA cab. Tanjung Perak	Jl. Perak Barat, Surabaya	-7.21952	112.72876	6	a
+PT Gama Intisamudera	Jl. Laksda Moh. Nazir No.12, RW.A60177, Surabaya	-7.21897	112.73029	6	
+Kampus Stidki Arrahmah	Jalan Teluk Weda, Surabaya	-7.21941	112.73172	6	
+Teluk Aru Utara Asrama	Jl. Tlk. Aru Utara, Surabaya	-7.21449	112.73242	6	
+WBA Speed Reading	Jalan Teluk Nibung Barat 5, Surabaya	-7.21589	112.73038	6	
+Mitra Intertrans Forwading	Jalan Tj Tembaga 5-7, Surabaya	-7.21968	112.72209	6	
+GPIN Mahanaim	Jl. Tel Bone Sel No.12, RT.007/RW.05, Surabaya	-7.21955	112.73073	6	m
+Baitul Maal Ar rahmah	Jl. Tlk. Buli I No.8, Surabaya	-7.21921	112.73154	6	
+Pertamina Instalasi Surabaya	Jalan Perak Barat 277, Surabaya	-7.21314	112.73324	6	
+Mitra Shafira Umroh Haji	Jalan Jakarta 9, Surabaya	-7.21183	112.73338	6	
+RSAL Dr. Oepomo	Jalan Laksamana Madya M Nasir, Surabaya	-7.21225	112.72501	6	h
+Koperasi Pegawai Pelabuhan Indonesia	Jalan Perak Barat 308, Surabaya	-7.21406	112.73386	6	
+KUA Pabean Cantikan	Jalan Teluk Sampit 2, Surabaya	-7.21660	112.72871	6	
+Bebek Bang Kadir	Jl. Perak Bar. No.197, Surabaya	-7.21934	112.73243	6	f
+Sinar Harapan Transindo	Jl. Teluk Kumai Timur No.8-12, Surabaya	-7.21774	112.73427	6	
+Alfir Wisata Utama	Jl. Teluk Kumai Barat No.131, RT.002/RW.02, Surabaya	-7.21408	112.73415	6	
+DEAN Cafe" (TPS) Bawah Tanah \m/	Jalan Tanjung Mutiara 1, Surabaya	-7.21132	112.72161	6	c
+Bank Central Asia	Jalan Perak Timur 246, Surabaya	-7.21564	112.73358	6	a
+Pelabuhan Tradisional Kalimas	Jalan Kalimas Baru, Surabaya	-7.21039	112.73709	6	
+SeaLink	Jl. Perak Timur No.206, Surabaya	-7.21981	112.73287	6	
+Perumahan Syariáh	Jalan Teluk Nibung Barat iv/4, Surabaya	-7.21472	112.73090	6	
+Putra Guna Jaya Mulia PT	Jalan Laksamana Madya M. Nazir, Surabaya	-7.21263	112.72446	6	
+Pacific Hotel	Jl. Perak Timur No.404, Surabaya	-7.20680	112.73447	6	
+Mahawangsa	Jalan Laksda M Nasir 29, Surabaya	-7.21497	112.72481	6	
+Jangkar AdvenTure	Jalan Kalimas Baru 60, Surabaya	-7.21813	112.73647	6	
+PT. Daisy Permata Samudra	Perkantoran Tanjung Priok Indah Permai JL. Laksda M. Nasir, , Surabaya	-7.21481	112.72477	6	
+Apotek K-24	Jl. Tlk. Nibung No.8, Surabaya	-7.21619	112.73179	6	h
+SNL Surabaya	Jalan Teluk Weda 16a, Surabaya	-7.21899	112.73162	6	
+Hotel Pacific	Jalan Perak Timur NO 404, Surabaya	-7.21368	112.73270	6	
+Tekad Maju	Jalan Kalimas Baru 19-C,Perak Timur,Pabean Cantikan, Surabaya	-7.21038	112.73649	6	
+Terminal Nilam	Jalan Nilam Barat, Surabaya	-7.20975	112.72292	6	
+LTR Express	Jl. Kalimas Baru No.56j, Surabaya	-7.21825	112.73685	6	
+PT Trans Global Logistic	Jl. Tlk. Amurang Selatan 14, Surabaya	-7.21869	112.73211	6	
+Kantor beacukai	Jalan Perak Barat 263, Surabaya	-7.21831	112.73193	6	
+PT Pal Dry Dock	Surabaya	-7.20405	112.73988	6	
+Sanur Wisata. Wisata murah bukan murahan	Ketandan Punden no 2, Surabaya	-7.21183	112.73338	6	
+IPC Logistic Service Surabaya	Organda Tanjung Perak, Jalan Perak Barat 325, Surabaya	-7.21097	112.73370	6	
+Warung Pojok	Jl. Perak Timur No.352 B, Surabaya	-7.21166	112.73418	6	f
+Total Energi Gemilang	Jalan Teluk Penanjung 39, Surabaya	-7.21321	112.72652	6	
+Masjid Muhajjirin	Surabaya	-7.20912	112.72382	6	m
+CV Ramadhan Trans Ekspedisi Angkutan Laut Kapal Cepat Roro Sby-Kaliman	Jalan Kalimas Baru 53, Surabaya	-7.20524	112.73553	5	
+Lantamal Armatim	Surabaya	-7.20167	112.73550	5	
+Laritta Bakery Shop	Jalan Perak Barat 38, Surabaya	-7.21647	112.73293	5	f
+ALWI JAYA transport	surabaya	-7.20662	112.73611	5	
+Tempat Pemeriksaan Imigrasi Tanjung Perak	Jl. Kalimas Baru No.97 A, Surabaya	-7.20547	112.73555	5	
+Asm Cargo	Tanjung Perak, Surabaya	-7.20297	112.73334	5	
+Graha PHC-Ruby 8	Prapat Kurung, Surabaya	-7.20931	112.73370	5	h
+PT. Trigita Logistic Indonesia	Jl. Perak Timur No.300, Surabaya	-7.21388	112.73377	5	
+Pelabuhan Terminal Peti Kemas (Tps)	Jalan Tanjung Mutiara, Surabaya	-7.21714	112.72282	5	
+Km.Permata indah	Jl. Kalimas Baru, Surabaya	-7.20030	112.73547	5	
+Kindergarten Mujahidin 1	Jl. Tlk. Aru Utara No.103, Surabaya	-7.21438	112.73217	5	
+Masjid Asy-Syifa PHC	Jalan Prapat Kurung Selatan 1, Surabaya	-7.20985	112.73617	5	
+Taman Teluk Bayur	Jalan Teluk Bayur, Surabaya	-7.21495	112.72843	5	
+Dermaga Kalimas	Jalan Kalimas Baru III, Surabaya	-7.21157	112.73757	5	
+CV. Atlantic Media Transport	Jl. Perak Timur No.512 Blk M-6, Surabaya	-7.20137	112.73354	5	
+Quality Hotel Singapore	Balestier Road, Surabaya	-7.21431	112.72842	5	
+andalan lintas samudra	Jl. Prapat Kurung Utara No.21, Surabaya	-7.21182	112.72626	5	
+ashaivfindonesia	Jalan Prapat Kurung Selatan 1, Surabaya	-7.20985	112.73617	5	
+Anchor area bouy 10 port of surabaya	Anchor area bouy 10 port of surabaya	-7.21007	112.72099	5	p
+Anugrah Santosa Hajj & Umra Travel Surabaya	Jalan Perak Barat 229, Surabaya	-7.21735	112.73263	5	
+Dermaga Mirah(M.V. ALKEN PESAT)	Tanjung perak, Surabaya	-7.20662	112.73446	5	
+Yayasan Masjid Mujahidin	Surabaya	-7.21653	112.73249	5	
+Balai Pengobatan Satlinlamil	Jalan Perak Barat, Surabaya	-7.21471	112.73309	5	h
+Metro Female 88,5 Surabaya	Jalan Perak Utara 20B, Surabaya	-7.21126	112.73540	5	
+Service M.cuci Dan Ac Surabaya	Jalan Teluk Nibung Barat 23a, Surabaya	-7.21416	112.73093	5	
+Bogasari Flour Mills Surabaya	Jalan Nilam Barat 16, Surabaya	-7.20683	112.72115	5	f
+Lapangan Bola PHC Prapat Kurung	Jalan Perak Timur, Surabaya	-7.20920	112.73478	5	
+ALWI JAYA transport	surabaya	-7.20826	112.73639	5	
+Surabaya Automotive Center	Jalan Teluk Nibung Barat 3, Surabaya	-7.21451	112.73085	5	
+Aroma makasar sup konro	Jalan Perak Timur 544, Surabaya	-7.20071	112.73328	5	f
+Toko Indomarine Internusa	Jalan Teluk Kumai Timur 83, Surabaya	-7.21634	112.73421	5	
+Nurul Toko	Jalan Kalimas Baru 2 33A, Surabaya	-7.21915	112.73640	5	
+Masjid Nur Ukhuwah Islamiyah	Surabaya	-7.21342	112.73631	5	m
+Grand Jaya Express	Jalan Kalianget No. 76, Tanjung Perak, Pabean Cantian, Surabaya	-7.20219	112.73444	5	
+"Gereja GPIB "BAHTERA RAKYAT""	Jalan Teluk Tomini, Tanjung Perak, Surabaya	-7.21806	112.72877	5	m
+Masjid At Taubah	Jalan Tanjung Mutiara 1, Surabaya	-7.21231	112.72023	5	m
+Yulis Cargo	Jalan Teluk Weda 5, Surabaya	-7.21869	112.73112	5	
+Halte Perak Timur	Jl. Perak Timur, Surabaya	-7.21382	112.73389	5	
+Gate Terminal Nilam Timur	Surabaya	-7.20904	112.72766	5	
+Cv.amir jaya marine	Jalan Teluk Kumai Barat 3, Surabaya	-7.21311	112.73415	5	
+Wood Concept Indonesia	Apartmen Puncak Permai A133 jl. Darmo permai III, Surabaya	-7.21183	112.73339	5	
+Polair Polda Jatim	Pelabuhan Tj. Perak, Surabaya	-7.20816	112.73013	5	
+Citra Mandiri Sejati	Jl. Kalimas Baru No.90, Surabaya	-7.21383	112.73608	5	
+Depo Spil Prapat	Jl. Prapat Kurung Selatan No.148, Surabaya	-7.20942	112.73165	5	
+Surya Anugerah Automotive Service	Jl. Tlk. Nibung Barat Gg. IV No.22, RT.004/RW.07, Surabaya	-7.21468	112.73014	5	
+Teru Tri Tunggal PT	Jalan Laksda M Nazir 29 Perk Tj Priok Indah Permai Bl E/7, Surabaya	-7.21498	112.72553	5	
+CV. Berkat Abadi	Jalan Pandugo Gang II 8, Surabaya	-7.21834	112.73669	5	
+Coto Makasar Depot	Jalan Kalimas Baru 12, Surabaya	-7.21363	112.73412	5	f
+SD Barunawati	Jalan Perak, Surabaya	-7.20972	112.73009	5	
+PT. Sinma Line	Jl. Perak Bar. No.245, Surabaya	-7.21605	112.73291	5	
+SMA Negeri 8 Surabaya	Jalan Kemantan Kebalai, Surabaya	-7.21463	112.73330	5	
+Dwi Tunggal Buana	Jalan Tanjung Perak Timur 542, Surabaya	-7.20018	112.73343	5	
+PT. Gerbang Samudra Sarana	Surabaya	-7.21365	112.73392	5	
+Thoharoh Laundry	Gang Lebar 3, Surabaya	-7.21094	112.73508	5	
+Alfi Ilfa	Jl. Perak Bar. No.3292310 No.211, T. 031, Surabaya	-7.21856	112.73254	5	
+Bank Mandiri KCP Surabaya Tanjung Perak	Jl. Perak Timur, Surabaya	-7.20815	112.73454	5	a
+Group: Karang Taruna Desa Tewasen	D, Surabaya	-7.21799	112.73183	5	
+PT. Rajawali Berlian	Jl. Kalianget No.134, Surabaya	-7.20057	112.73407	5	
+Gudang Kalimas	Jl. Kalimas Baru, Surabaya	-7.21047	112.73653	5	
+BGR Express Surabaya	Jalan Teluk Kumai Barat 104, Surabaya	-7.21550	112.73412	5	
+Unit Supplier Air Tawar	Jl. Perak Timur No.294, Surabaya	-7.21424	112.73370	5	
+Bank Danamon	Jalan Perak Barat 261, Surabaya	-7.21490	112.73294	5	a
+Rm. Bambu Kuning	Jl. Teluk Penanjung No.24, Surabaya	-7.21339	112.72686	5	f
+Irna EMERALD PHC	RS PHC Surabaya	-7.20919	112.73610	5	h
+Service AC Mobil-Iwan	Surabaya	-7.21183	112.73339	5	
+Bama Logistics	Jalan Perak Barat 225, Surabaya	-7.21751	112.73261	5	
+Klappertaart	Jalan Teluk Tomini 21, Surabaya	-7.21469	112.72618	5	f
+Hsn Group	Jalan Laksamana M Nasir, Surabaya	-7.21498	112.72498	5	
+CV. Dua Saudara Majeng Joyo	No. 518H, Jl. Perak Timur, Surabaya	-7.20083	112.73364	5	
+Kodaeral V	Jalan Laksda Muhammad Nazir 38, Surabaya	-7.21675	112.72569	5	
+Mako Lantamal V	Jl. Laksda Moh. Nazir No.56, Surabaya	-7.21297	112.72545	5	
+Ive Wedding Salon	Jalan Raya Tenggilis Mejoyo 4, Surabaya	-7.21183	112.73338	5	
+Ancala Logistic	Jalan Perak Barat 512BIH/8, Surabaya	-7.21309	112.73331	5	
+AKR Corporindo	Jl. Prapat Kurung Selatan Tanjung Perak No.48, Surabaya	-7.21071	112.72774	5	
+Terapi Surabaya	Jalan Teluk Buli 1, Surabaya	-7.21832	112.73096	5	h
+Asia Scaffolding	Jalan perak barat no 241, pabean cantian Perak barat 241, sa, Surabaya	-7.21625	112.73281	5	
+Dd kuker n healthy dring	Jalan Kalimas Baru III 43A, Surabaya	-7.21995	112.73626	5	f
+PT. CJ korea express Indonesia - Surabaya	Jalan Perak Barat 215, Surabaya	-7.21844	112.73251	5	
+ATT Logistics Surabaya	Jalan Perak Barat 512BIH/8, Surabaya	-7.21309	112.73331	5	
+Dermaga II pelabuhan penyebrangan ujung	Tanjung perak, Surabaya	-7.20608	112.73241	5	
+Arta Prima Cargo (APC)	Surabaya	-7.20085	112.73540	5	
+RESTU JAYA Logistics	Jalan Teluk Nibung 28, Surabaya	-7.21616	112.73080	5	
+ANJ Logistics	No.29 blok F16, Jl. Laksda Moh. Nazir No.29, Surabaya	-7.21506	112.72474	5	
+Stasiun Meteorologi Maritim Perak II Surabaya	Jl. Kalimas Baru No.97B, Surabaya	-7.20525	112.73543	5	
+Pt. Surya Segara	Jalan Perak Barat 231, Surabaya	-7.21826	112.73309	5	
+Kedai Kopi & Mie Adellyp	Jalan Teluk Kumai Barat 117, Surabaya	-7.21590	112.73376	5	f
+Central Asia Balai Lelang PT	Jalan Perak Utara 4, Surabaya	-7.21257	112.73599	5	
+Powerbank	Jalan Mulyosari Prima D5/5, Surabaya	-7.21183	112.73339	5	
+Dermaga Berlian Timur	Jalan Berlian, Surabaya	-7.20779	112.72808	5	
+Berlian International Container Yard	Dermaga Berlian Tanjung Perak, Surabaya	-7.20946	112.72527	5	
+Kue Kering Ina Cookies Surabaya	Jalan Teluk Tomini 34, Surabaya	-7.21506	112.72659	5	f
+Mirah Jetty	Kantor Syahbandar Utama Tanjung Perak, Jalan Kalimas Baru 19, Surabaya	-7.21082	112.73384	5	
+Ruang Rapat PT Pertamina TBBM Surabaya Group	Jalan Perak Barat 277, Surabaya	-7.21300	112.73380	5	
+PT Dian Furtuna Akbar	Jl. Perak Timur No.512 Blk H5, Surabaya	-7.20192	112.73354	5	
+Tia Sentosa. PT	Jl. Perak Timur No.236, Surabaya	-7.21803	112.73302	5	
+PT ATT (Andalan Total Transport)	Jl. Perak Timur No.512 Blk D5 no, Surabaya	-7.20193	112.73350	5	
+PT Power Turbo Charger	Jl. Perak Bar. No.237, Surabaya	-7.21686	112.73281	5	
+Usaha Era Pratama Nusantara PT	Jalan Prapat Kurung Utr 48, Surabaya	-7.21059	112.72898	5	
+BKI (Persero)	Jalan Kalianget 14, Surabaya	-7.20450	112.73515	5	
+Sunan Group	Jl. Perak Bar. No.205, Surabaya	-7.21891	112.73241	5	
+Museum TNI AL	Jalan Laksda Muhammad Nazir 16, Surabaya	-7.21192	112.72440	5	
+Jogging Track Taman Gubeng	Jalan Biliton, Surabaya	-7.21906	112.73485	5	
+BIIS Corp	Jl. Teluk Kumai Barat No.113/16, Surabaya	-7.21516	112.73390	5	
+PT Salim Ivomas Pratama	Jl. Tj. Tembaga No.2-6, Surabaya	-7.21692	112.72562	5	
+Kade Trans Bandara PT	Jalan Perak, Surabaya	-7.21596	112.73305	5	
+International Air/Sea Freight Forwarder PT. KAMARAYA LOGISTIK INDONESI	Jl. Perak Timur No.292, Surabaya	-7.21439	112.73380	4	
+CNI Inter-Island Cargo	Jl. Kalimas Baru I No.7A, Surabaya	-7.21998	112.73640	4	
+Gereja Protestan Injili Nusantara	Surabaya	-7.21961	112.73074	4	m
+RM Sabena	Jl. Perak Bar. No.347, Surabaya	-7.21014	112.73399	4	f
+Finasa Car Wash	Jl. Perak Timur No.252, Surabaya	-7.21705	112.73310	4	
+ATM BRI	Jl. Perak Bar. No.249, Surabaya	-7.21574	112.73296	4	a
+PT. Antar Benua Cahaya	Jl. Kalianget No.118, Surabaya	-7.20112	112.73405	4	
+PT. Baktera Elang Perak Indonesia	Jl. Kalianget Jl. Tj. Perak No.124, Surabaya	-7.20086	112.73413	4	
+Masjid At-Taufiq	Kalimas baru posV, Surabaya	-7.21847	112.73738	4	m
+Pelindo III PPSA PT	Jalan Perak Timur 620, Surabaya	-7.21963	112.73306	4	
+PT Pradana Grasindo Travel Umroh dan Haji Khusus Surabaya	Jl. Teluk Kumai Timur No.137, Surabaya	-7.21323	112.73476	4	
+Gereja Kristen Protestan	Jalan Teluk Bone 2, Surabaya	-7.21689	112.73065	4	m
+Arrahmah Mart Surabaya	Jalan Teluk Buli 1, Surabaya	-7.21966	112.73129	4	
+Dermaga Harapan Jaya	JL Laksda M Nazir No. 29 Perkantoran Tj Priok Indah Permai B, Surabaya	-7.21766	112.72704	4	
+Depo Kelantan Peti Kemas	Jl. Kalimas Baru III, Surabaya	-7.21694	112.73665	4	
+Persebaya Sampek Kiamat	Jalan Teluk Kumai Utara 19, Surabaya	-7.21291	112.73475	4	
+Warkop Albireo	Jl. Tlk. Nibung BaratNo No.12 A, RT.01/RW.07, Surabaya	-7.21618	112.73103	4	c
+Warkop Tepi Laut	Jl. Tlk. Nibung No.4, Surabaya	-7.21621	112.73257	4	c
+PT Nisa Tirta Sari	Jl. Laksda Moh. Nazir No.29 Blk F-2, Surabaya	-7.21455	112.72462	4	
+Terminal Peti Kemas Depo Japfa	Jalan Laksda M. Nasir, Surabaya	-7.21916	112.72775	4	
+Surya Timur Lain PT	Jalan Laksda M Nasir 29, Surabaya	-7.21868	112.72659	4	
+Pt Jaya Sakti Sejati	Jl. Kalianget No.110, Surabaya	-7.20118	112.73425	4	
+Hersindo Anugerah Multitrans PT	Jalan Laksda Muhammad Nazir 16, Surabaya	-7.21192	112.72440	4	
+K3 First Aid Clinic - Pt. Phc	Jalan Perak Barat 239, Surabaya	-7.21657	112.73277	4	
+Aqeela Home Stay	Jl. Teluk Kumai Barat No.52, Surabaya	-7.21805	112.73360	4	
+"Rumah Makan "Ba'Asap""	Jalan Perak Barat 265, Surabaya	-7.21749	112.73265	4	f
+Mie Ayam Pak Rasit	Jl. Tlk. Betung, Surabaya	-7.21367	112.73327	4	f
+Depo BJTI (TANTO 4)	Jl. Teluk Kumai Timur, Surabaya	-7.21992	112.73432	4	
+Total Prima Indonesia	Jl. Kalianget No.100, Surabaya	-7.20317	112.73430	4	
+PT. PHC	Jalan Prapat Kurung Selatan 1, Surabaya	-7.20867	112.73598	4	
+Cv. Jasa Niaga Mandiri	Jl. Kalimas Baru No.56 Kav.14, Surabaya	-7.21793	112.73676	4	
+Mentari Sejati Perkasa PT	Jalan Perak, Surabaya	-7.21723	112.73256	4	
+Rias Panggilan Surabaya - by Alin Make Up Artist	Jl. Kalimas Baru 2 Gg. Timur No.69, RT.10/RW.09, Surabaya	-7.21126	112.73615	4	
+Klinik Idris P. Siregar Diskes Koarmada II	Jl. Pati Unus, Surabaya	-7.20601	112.73837	4	h
+Tambal Ban Tubeless dan Tip Top	Jl. Perak Timur No.204, RT.001/RW.03, Surabaya	-7.21990	112.73286	4	
+Primagama English Perak	Jalan Perak Utara 42, Surabaya	-7.21231	112.73576	4	
+Dakai Impex PT	Jl. Teluk Kumai Timur No.64-66, Surabaya	-7.21629	112.73440	4	
+SuperMaxKlin	Jl. Perak Timur No.204, Surabaya	-7.21993	112.73283	4	
+Apotek Kilometer	Jl. Tlk. Nibung No.9, Surabaya	-7.21628	112.73169	4	h
+Buana Motor Yamaha	Jalan Perak Barat 209, Surabaya	-7.21433	112.73281	4	
+TK Surabaya	Jalan Teluk Nibung Barat 1, Surabaya	-7.21401	112.73009	4	
+Alumni SMA Advent (YPMHK) Jl. Tidar 21 Surabaya	Jalan Tidar 21, Surabaya	-7.21183	112.73338	4	
+Kantor kesehatan pelabuhan	Jalan perak timur, Surabaya	-7.20116	112.73360	4	
+Ar-Rahmah Catering dan Aqiqah	Jl. Tlk. Buli I No.8, Surabaya	-7.21926	112.73170	4	
+Artha mandiri	Jalan Kalianget 160, Surabaya	-7.20075	112.73370	4	
+Martabak & Terang Bulan NEW BANDUNG	Jl. Tlk. Nibung Pasar Kilometer, Surabaya	-7.21636	112.73187	4	f
+TK Melati	Jl. Tlk. Aru Utara No.46, RT.001/RW.08, Surabaya	-7.21529	112.73235	4	
+Pertamina TBBM Surabaya Group Lt 2 Keuangan PT	Jalan Perak Barat, Surabaya	-7.21903	112.73596	4	
+PT Pelayaran Samasagung Tunggalperkasa	Jl. Kalimas Baru No.71, Surabaya	-7.21829	112.73653	4	
+Kantor Kesehatan Pelabuhan Kelas I Surabaya	Jalan Tanjung Perak Timur, Surabaya	-7.21134	112.73453	4	
+Kantin ibu mutiha	pos 3 belok kanan gudang 144, Jl. Kalimas Baru, Surabaya	-7.21086	112.73654	4	c
+Surya Timur Perkasa PT	Jalan Kalimas Baru 160, Surabaya	-7.21066	112.73591	4	
+Buana Motor Yamaha	Jalan Perak Barat 209, Surabaya	-7.21870	112.73250	4	
+Pt. Mihrab Nabawy Wisata	Jl. Teluk Kumai Barat, Surabaya	-7.21737	112.73370	4	
+Jaffa Comfeed Indonesia PT	Jalan Laksda Muhammad Nazir 17, Surabaya	-7.21781	112.72720	4	
+Cafe Ratu	Jl. Teluk Nibung Timur 4 No. 50 C, RT.04/RW.Rw, Surabaya	-7.21504	112.73235	4	c
+Otto Architect	Jalan Teluk Aru V 25, Surabaya	-7.21966	112.73129	4	
+Soto Daging Madura Lomaer Cak Li	Jl. Kalianget, Surabaya	-7.20849	112.73512	4	f
+Andika PT	Jl. Kalimas Baru A Blok A No.97, RT.000/RW.00, Surabaya	-7.20570	112.73561	4	f
+Lautan Berlian Nusantara PT	Jalan Laksda Muhammad Nazir 29, Surabaya	-7.21531	112.72459	4	
+Lautan Berlian Nusantara PT	Jalan Laksda Muhammad Nazir 29, Surabaya	-7.21653	112.72598	4	
+Jl.Teluk Nibung no20 RT009 , RW04 , Surabaya 60165	Jalan Teluk Nibung 20, Surabaya	-7.21613	112.73174	4	
+Lintas Asia. CV	Jl. Tlk. Nibung Timur VIII No.10, Surabaya	-7.21331	112.73150	4	
+Cuci Motor Cakrawala	Jl. Kalimas Baru 2 Gg. Lebar No.O5 A, Surabaya	-7.21297	112.73615	4	
+Pasar Bama	Jl. Kalimas Baru II Gg. III No.49-B, RT.003/RW.09, Surabaya	-7.21263	112.73554	4	
+Sate Dan Gule Cak Li	Jl. Perak Bar. D No.275, Surabaya	-7.21366	112.73333	4	f
+Sindo Expedisi PT	Jalan Kalimas Baru 3 84, Surabaya	-7.21311	112.73608	4	
+PT. Sawahpulo Binatama	Jl. Teluk Amurang II No.18 B, Surabaya	-7.21813	112.73228	4	
+Pertamina Tj. Perak	Tj. Perak, Surabaya	-7.21339	112.73329	4	f
+Bengkel Resmi Yamaha Perak	Jalan Perak Barat 209, Surabaya	-7.21869	112.73241	4	
+Sumber Darmawati Penginapan	Jl. Kalimas Baru No.70-A, Surabaya	-7.21165	112.73635	4	
+Hartini PT Pelabuhan Rakyat	Jl. Kalimas Baru No.60, Surabaya	-7.20096	112.73538	4	
+Expedisi Kaliintan	Jl. Kalimas Baru No.8 A, Surabaya	-7.21954	112.73637	4	
+Warung Dori	Jl. Tlk. Lampung No.1, Surabaya	-7.21236	112.73354	4	c
+Central Trade Logistics	Surabaya	-7.20967	112.73170	3	
+Badan Meteorologi, Klimatologi, dan Geofisika	Jalan Kalimas Baru 97B, Surabaya	-7.20527	112.73532	3	
+Harindra Surya Sempurna	JL Perak Timur No. 512 Perkantoran Tanjung Priok Indah Perma, Surabaya	-7.20294	112.73420	3	
+Tony Bakso Solo	Jl. Tlk. Nibung No.101, Surabaya	-7.21362	112.73262	3	f
+Ekspedisi Hartawan Sarana Cargo PT	Jl. Kalianget No.10-12 Blk A28, Surabaya	-7.20569	112.73505	3	
+Artagraha PT	Jalan Perak Barat 512BIH/8, Surabaya	-7.21309	112.73331	3	
+Koperasi TKBM Usaha Karya	Jalan Kalimas Baru 107, Surabaya	-7.21458	112.73650	3	
+Surabaya	Jl. Teluk Weda No.5 A, RT.001/RW.04, Surabaya	-7.21886	112.73135	3	f
+Bumi Nusantara	Jalan Teluk Aru Utara I 46, Surabaya	-7.21501	112.73228	3	
+Ticketing Sales Trigana Air Surabaya	Cipta Segara Internasional. PT, Jalan Tanjung Sadari 7, Surabaya	-7.21804	112.72085	3	
+Sego Sambel Cak Muh	Pasar Kilometer - Tanjung Perak, Surabaya	-7.21645	112.73260	3	f
+SDN Perak Utara 1 no 58	Jalan Teluk Aru Utara, Surabaya	-7.21588	112.73215	3	
+China Shipping Container Lines	Perak Timur, Surabaya	-7.21524	112.73351	3	
+Papua Indah PT EMKL	Jalan Kalianget 10, Surabaya	-7.20372	112.73479	3	
+Alvin Jaya International Freight	Jalan Tl Kumai Timur 21-23,Perak Utara,Pabean Cantikan, Surabaya	-7.21570	112.73435	3	
+Lyla Garment	Jl. Tlk. Amurang Selatan No.4, Surabaya	-7.21956	112.73198	3	
+Toko Abrilla	Jl. Tlk. Bayur No.54, Surabaya	-7.21450	112.72824	3	
+Surabaya Bahari Logistindo	No. 29 B, Jl. Laksda Moh. Nazir No.1, Surabaya	-7.21150	112.72392	3	
+Surya Pangan Indonusa	Jalan Tl Kumai Timur 12-18, Surabaya	-7.21266	112.73096	3	f
+Sego Njamoer Rs PHC	Jl. Prapat Kurung Selatan, Surabaya	-7.20950	112.73615	3	f
+Jayantara Setia Sejahtera	Jl. Teluk Kumai Barat No.124, Surabaya	-7.21475	112.73415	3	
+Toko Mahameru	Jalan Kalimas Baru Surabaya, Indonesia	-7.20630	112.73561	3	s
+Altic One Indonesia. PT	Jl. Perak Timur No.512 blok d1-d2, Surabaya	-7.20268	112.73386	3	
+Samsung Servise	Jalan Perak Timur, Surabaya	-7.21113	112.73415	3	
+Warung Mak TKBM	Jl. Kalimas Baru No.107, Surabaya	-7.20240	112.73489	3	c
+Gading Murni Perak Timur	Jalan Margorejo Indah A-208/19, Surabaya	-7.20025	112.73363	3	
+Karantina Pertanian Tg. Perak	Jalan Prapat Kurung, Surabaya	-7.21633	112.73299	3	
+Awards Shipping Agency Indonesia	Jl. Teluk Kumai Barat No.109, RT.002/RW.02, Surabaya	-7.21655	112.73367	3	
+Beringin Jaya Expedisi	Jalan Kalimas Baru 146, Surabaya	-7.20400	112.73553	3	
+Bocah petualang Indonesia	Jalan Teluk Nibung Timur IV 43, Surabaya	-7.21499	112.73141	3	
+Ikatan Perusahaan Kapal dan Sarana Lepas Pantai Industri	Jl. Nilam Barat No.24-26, Surabaya	-7.20614	112.72086	3	
+Samudra Jaya Transport	Jalan Perak Timur 524, Surabaya	-7.21647	112.73315	3	
+Pancuran Baru UD	Jl. Tlk. Betung I No.7, RT.006/RW.05, Surabaya	-7.21502	112.72934	3	
+Mitra Rakyat Jawa Timur	Jalan Kalimas Baru 29 Blok C-12, Surabaya	-7.21091	112.73695	3	
+PT Timur Mila Utama	Jl. Perak Timur No.512 Blok G3-G4, RT.002/RW.03, Surabaya	-7.20231	112.73366	3	
+Teller BRI perak	Jalan Prapat kurung selatan, Surabaya	-7.20941	112.73172	3	
+Majlis Taklim At Taqwa	Jalan Teluk Bayur 35, Surabaya	-7.21443	112.72829	3	
+Antar Lintas Samudera PT	Jalan Kalianget 10, Surabaya	-7.20483	112.73489	3	
+Sumber Karya Jaya PT	Jalan Kalianget 8, Surabaya	-7.20594	112.73518	3	
+Mitra Kreasidharma	JL. Laksda M. Nazir, No. 29, Blok G 20, Tanjung perak, Surab	-7.21602	112.72605	3	
+On Artama Harbour III, dermaga Surabaya Veem	Jalan Perak Barat, Surabaya	-7.20164	112.73540	3	c
+Bengkel Remos	Jl. Perak Timur Blok B-7 No.512, RT.002/RW.03, Surabaya	-7.20196	112.73351	3	
+Lima Utama Karya PT	Jalan Laksda Muhammad Nazir 16, Surabaya	-7.21538	112.72601	3	
+KINDA Frozen Food	009 Asrama tingkat Asrama Susun, Jl. Tlk. Aru Utara No.15, R, Surabaya	-7.21474	112.73179	3	f
+Thendean Putra Mandiri	JL Laksda M Nazir, Km. 29 Blok G/6, Perak Utara, Pabean Cant, Surabaya	-7.21402	112.72463	3	
+Toko Sejati	Jalan Kalimas Baru 10, Surabaya	-7.21987	112.73631	3	
+Seblak kichi prasmanan	Jl. Kalimas Baru I No.71 A, RT.06/RW.01, Surabaya	-7.21880	112.73584	3	f
+Mitra Rajasa PT Tbk	Jalan Tanjung Priok 11, Surabaya	-7.21098	112.72347	3	
+ubetetotallogistics	Jalan Teluk Kumai Barat 113, Surabaya	-7.21338	112.73428	3	
+Novo Kargo Express. PT	JL. Laksamana Madya M Nasir, No. 29, Perkantoran Tanjung Pri, Surabaya	-7.21836	112.72658	3	
+Dream Catchers Event Designer	Jalan Perak Barat 203, Surabaya	-7.21792	112.73260	3	
+Arkanjaya Lestari Abadi	Jalan Kalimas Baru 64, Surabaya	-7.21715	112.73712	3	
+Trans World Freigth PT	Jalan Laksda Muhammad Nazir 29, Surabaya	-7.21363	112.72218	3	
+Andalas Lintas Timur	Jalan Tl Kumai, Surabaya	-7.20976	112.72998	3	
+Banggai Sentral Shrimp	Jalan Perak Timur 30, Surabaya	-7.21746	112.73333	3	
+Klinik Otak dan Nyeri Tulang Belakang	Jl. Prapat Kurung Selatan No.1, Surabaya	-7.20976	112.73569	3	h
+Aspirasi Luhur. PT	Jl. Prapat Kurung Selatan No.8-A, RT.002/RW.10, Surabaya	-7.20996	112.72978	3	
+Bandar Inti Intan Internasional	Jalan Kalianget 122, Surabaya	-7.20411	112.73461	3	
+DPC Gerindra Surabaya	Jl. Teluk Tomini No.9A, RT.002/RW.05, Surabaya	-7.21753	112.72826	3	
+PT. Dlu Ferry Official	Jalan Perak Timur 312, Surabaya	-7.21289	112.73396	3	
+Ami Catering	Jl. Teluk Kumai Timur No.51, Surabaya	-7.21575	112.73428	3	
+Ilham Elektronik	Jalan Tl Aru Utr 66, Surabaya	-7.21810	112.73186	3	
+Bocah Cantik Ayu	KCP Perak Barat, Surabaya	-7.21491	112.73316	3	a
+Ghalaya APL	Teluk Kumai Barat, Surabaya	-7.21540	112.73421	3	
+Humer brown	jl perak timur no 12, Surabaya	-7.21433	112.73376	3	
+Ekspedisi Murah Kalimantan	Jalan Kalianget 36, Surabaya	-7.20144	112.73421	3	
+Asuransi Umum VIDEI. PT	Jalan Perak Timur 266, Surabaya	-7.21549	112.73336	3	
+Komenkzz Racing Speed	Jl. Tlk. Nibung Barat I No.14 A, Surabaya	-7.21584	112.73003	3	

@@ -1,0 +1,804 @@
+Dealer Utama Viar - Tekad Motor	Jl. Kapasari No.6, Surabaya	-7.24835	112.75070	9	
+AC Mobil dan AC Ruang (Restu Solo Teknik)	Karanganyar	-7.53630	110.89591	9	
+Institut Teknologi Adhi Tama Surabaya	Jalan Arif Rahman Hakim 100, Surabaya	-7.29032	112.77934	9	
+Departemen Teknik Sipil	Jl. Taman Alumni, Gedung Teknik Sipil, Kampus ITS, Kel. Kepu, Surabaya	-7.28052	112.79294	9	
+SMK Negeri 1 Tekung	Jl. Raya Tukum No.45, Lumajang	-8.15827	113.25478	9	
+AK Tekstil	Jl. Ki Hajar Dewantara, Surakarta	-7.55643	110.85172	9	
+Institut Teknologi	Mojosari Ngepeh Loceret, Nganjuk	-7.66944	111.88911	9	
+Hutama Jaya Teknik	Jl. Ahmad Yani Barat No.110, RT.03/RW.2, Tulungagung	-8.06626	111.90020	9	
+CV. Giri Teknik	Jalan Sunan Giri Vi 05, Gresik	-7.16606	112.63934	9	
+Cv Metha Jaya Teknik	Pergudangan Central Industrial Park Sigma 7, Sidoarjo	-7.39859	112.73492	9	
+Fakultas Teknik	Jl. Presiden KH. Abdurrahman Wahid No.29 A, Jombang	-7.53963	112.24805	9	
+Akademi Teknik Alat Berat Indonesia	Jalan La Sucipto 336a, Malang	-7.94881	112.65854	9	
+Tekindo Motor	Jalan Bypass pandaan no 69 Kab. Pasuruan	-7.65994	112.69156	9	
+Sinar Hokky Elektronik Mebel dan Teknik	Jl. A. Yani, Jember	-8.36811	113.47256	9	
+PT Kapasari Teknik Utama	Jl. Kapasari No.79, Surabaya	-7.24384	112.75164	9	
+Tekno Sains Academy	Sepuluh Nopember Institute of Technology, Gedung Research Ce, Surabaya	-7.28134	112.79723	9	
+Institut Teknologi dan Kesehatan Malang Widya Cipta Husada	Jalan Jenderal Sudirman, Malang Kabupaten	-8.11131	112.57627	9	
+Galeri Riset & Inovasi Teknologi (GRIT)	Gedung Pusat Riset ITS, Jl. Raya ITS Lantai L, Kampus, Surabaya	-7.28126	112.79731	9	
+PT Surabaya Teknika Cipta Konsultan	Jl. Garuda No.28, Sidoarjo	-7.38677	112.76093	9	
+Kopi Teko	Banyuwangi	-8.30258	114.29547	9	c
+Fakultas Teknik Universitas Surabaya	Jl. Tenggilis Mejoyo, Surabaya	-7.32206	112.76775	9	
+Institut Teknologi Nasional Malang	Kampus 1, Malang Kota	-7.95811	112.61190	9	
+Teknik Lingkungan Unipar	Jalan Jawa 10, Jember	-8.16931	113.71269	9	
+Cv Mitra jaya teknik jual mesin	Jalan Satria Barat 476, Malang	-7.92197	112.64529	9	
+PT. Dika Teknik Madiun	Jalan Raya Madiun - Surabaya Km.9, Kembangan, Garon Balerejo	-7.55614	111.56660	9	
+Fakultas Teknik UNESA	Kampus Ketintang, Surabaya	-7.31695	112.72552	9	
+Fakultas Teknik Sipil Universitas Kadiri	Jalan Selomangleng 1, Kediri	-7.80945	111.97485	9	
+Cv. Safari Teknik Sukses	Jalan Sragen-Balong 9	-7.50450	111.08991	9	
+Teknik Informatika Universitas Muhammadiyah Malang	Jalan Raya Tlogomas 246, Malang Kabupaten	-7.92144	112.59924	9	
+Tekoku Setyo Budi	Jl. Setya Budi No.86A, Bojonegoro	-7.15278	111.87618	9	c
+Institut Teknologi dan Bisnis Muhammadiyah Grobogan	Jl. Gajah Mada Gg. Nyai Walidah No.4, Grobogan	-7.09195	110.90527	9	
+CAFE TEKO Pazkul Kahuripan Sidoarjo	Jalan Raya Taman Pinang Indah 50A, Sidoarjo	-7.45721	112.70364	9	c
+Akademi Teknik dan Keselamatan Penerbangan Surabaya	Jl. Jemur Andayani I No.73, Surabaya	-7.33385	112.73608	9	
+Toko Teknik 96	Jalan Prof Moh Yamin 10, Malang	-7.98892	112.63222	9	
+TANGS Toko Bangunan & Alat Teknik	Jl. Kartini No.41 - 45, Gresik	-7.16651	112.64000	9	
+Galaksi Teknik	Jalan Gunung Gangsir 34, Pasuruan Kabupaten	-7.62889	112.70535	9	
+Warung Teko Beji	Jl. Gajahbendo No.56, Pasuruan Kabupaten	-7.59779	112.76503	9	f
+Institut Teknologi dan Bisnis Ahmad Dahlan	Jl. KH. Ahmad Dahlan No.41, Lamongan	-7.12299	112.41809	9	
+Asa Teknik	Sukorejo RT 26A RW 09 kroyo karangmalang, Sragen	-7.43814	111.02889	9	
+Teknik Elektro ITS	Jalan Teknik Kimia, Surabaya	-7.28507	112.79609	9	
+Teknologi Rumah Impian	Jl. Mojopahit No.375 Blk H, Mojokerto	-7.47908	112.43217	9	
+Sekolah Tinggi Teknik Surabaya	Jalan Ngagel Jaya Tengah 72, Surabaya	-7.29141	112.75853	9	
+Sentana Teknologi	Jalan Haji Samanhudi 16, Pacitan	-8.19412	111.09941	9	
+Pangkah Teknik	Jl. Pendidikan No.14, Gresik	-6.91305	112.53255	9	
+Damai Sejahtera Teknik	Jalan Semarang No.58i, Bubutan, Bubutan, Kota Surabaya	-7.25284	112.72881	9	
+Bengkel Truk Dodoh Jaya Teknik	Jl. Sidorono, Sidoarjo	-7.38043	112.60725	9	
+LBB Teknos Genius	Jl. Imam Bonjol No.36, Nganjuk	-7.61324	111.90595	9	
+SD Islam Sains dan Teknologi Al Albani	Jl. Matesih Tawangmanu No.KM. 1, Karanganyar	-7.65266	111.04762	9	
+Cipta Mandiri Teknik	Dsn.dermo rt.04 rw.011 Ds.gununggangsir, Pasuruan	-7.59035	112.73447	9	
+Untung Teknik Surabaya	Jalan Ngagel Wasana III 85, Surabaya	-7.29254	112.76199	9	
+Gedung A1 Fakultas Teknik UNESA	Kampus Ketintang, Surabaya	-7.31698	112.72662	9	
+Hydro Teknik Sidoarjo	Dekat, Jl. Tawang Sari Bar. Dekat makam No.19, Sidoarjo	-7.35174	112.66976	9	
+Teknogamer Indonesia	Jl. MT Haryono No.04, Banyuwangi	-8.21783	114.37479	9	
+Pusat Teknologi Informasi Universitas Hang Tuah	Jalan Arif Rahman Hakim No.150, Keputih, Sukolilo, Kota Surabaya	-7.29319	112.79250	9	
+Danish Jaya Teknik	Jl. Raya Candi VI A No.19, Malang Kota	-7.95458	112.60221	9	
+Nanda Teknik Banyuwangi	Teh Poci Sukowidi, Jalan Argopuro 21, Banyuwangi	-8.21133	114.37067	9	
+Bengkel Sumber Berkah teknik	Jalan Raya Bringkang 8, Gresik	-7.29190	112.56403	9	
+Cv Metha Jaya Teknik	Pergudangan Central Industrial Park Sigma 7, Sidoarjo	-7.35283	112.77075	9	
+Cahaya Teknik	Jl. Barito No.99, Nganjuk	-7.59348	111.90459	9	
+Anggi Teknik	No, Jl. Raya Kemantren No.6, Sidoarjo	-7.46877	112.64859	9	
+Bima Metal Teknik	Jl. Ngagel Kebonsari II No.36, Surabaya	-7.29694	112.74385	9	
+Benz teknik ngadisimo kediri	Jalan Ngadisimo Utara 2 38, Kediri	-7.80930	112.02521	9	
+Rumah Kita Teknologi	Jl. Menanggal III No.19, Surabaya	-7.34039	112.72571	9	
+Karya Teknik IT	Jl. Kp. Malang Utara I Gg 7 No.4a, Surabaya	-7.27009	112.73618	9	
+SMK Teknik PAL Surabaya	Jl. Ujung, Surabaya (Komplek PT PAL Indonesia)	-7.20605	112.74410	9	
+Departemen Teknik Geomatika	Gedung Teknik Geomatika, Kampus ITS, Keputih, Sukolilo, Surabaya	-7.27997	112.79481	9	
+Bengkel Las zhafira Teknik	Jalan Teratai 1, Malang	-7.88160	112.36698	9	
+Teknik Informatika ITS	Surabaya	-7.27978	112.79723	9	
+UD. Humi Jaya Teknik	Jl. Bhaskara Selatan D No.22, Surabaya	-7.26901	112.79837	9	
+Tekad Jaya Motor	Jalan Raya 2, Malang	-8.03468	112.74056	9	
+Tekad Jaya Motor	Jalan Raya 2, Malang	-8.03064	112.73434	9	
+PT Aneka Pompa Teknik Perkasa	Semarang St No.74, Surabaya	-7.25215	112.72905	9	
+Cv. Putra Jaya Teknik Gresik	Jalan Topaz 8 23, Gresik	-7.15420	112.61513	9	
+Workshop PT. Hikari Teknologi Indonesia	Jl. Raya Sukomulyo No.KM. 23, Gresik	-7.13653	112.61806	9	
+Gedung Jurusan Teknik Material dan Metalurgi	Jl. Teknik Industri, Surabaya	-7.28516	112.79729	9	
+Bengkel Las Varia Teknik	Jl. Surorejo No. 371 RT. 18 RW. 04 Desa Sobontoro Kecamatan , Bojonegoro	-7.15000	111.86700	9	
+Sekolah Tinggi Teknologi Ronggolawe	Jl. Kampus Ronggolawe No.1 Mentul, Indah, Blora	-7.12900	111.59007	9	
+Tekno Body Repair	Jl. Raya Waru No.82, Sidoarjo	-7.35616	112.72903	9	
+PT Buana Prakarsa Karya Teknologi	Pergudangan Platinum Garden no A3, Siwalan Panji, Jl. Lingka, Sidoarjo	-7.43270	112.73619	9	
+MJ Mitrajasa Teknik	Slungkep\nKayen\nKabupaten Pati, Jawa Tengah 59171	-6.90482	110.98723	9	
+Departemen Teknik Instrumentasi	Gedung A Kampus ITS, Surabaya	-7.27835	112.79209	9	
+Teknik Biomedik - ITS	Kampus ITS Keputih Sukolilo, Surabaya	-7.29233	112.80180	9	
+Ipong Teknik	Jl. Borobudur No.128, Blitar	-8.08359	112.17728	9	
+Indora Teknik	Jl. Ir. Juanda, Sidoarjo	-7.41334	112.75917	9	s
+Teknik Kimia	Universitas Brawijaya, Jalan Veteran 10, Malang Kota	-7.95028	112.61195	9	
+Tahu Tek Ndublek	Jl. Rungkut Madya No.171, Surabaya	-7.33169	112.78487	9	f
+MTs Al-Kholafiyah Tekung	JL RAYA TEKUNG, Lumajang	-8.17915	113.28633	9	
+Harapan Abadi Tekstil Indonesia	Jl. Raya Surabaya - Pandaan Km 41, Pasuruan	-7.61420	112.68618	9	
+MTs Nurul Ittihad Tukum Tekung	Jl Raya Tukum Krajan, Lumajang	-8.15299	113.24688	9	
+Gedung H5 Fakultas Teknik UM	Jalan Semarang 5, Malang Kota	-7.96245	112.61795	9	
+Toko Kain ABC Tekstil	Jl. Gajah Mada No.30, Bojonegoro	-7.16525	111.88818	9	
+Tahu tek panggang cak mad	Jl. Kyai H. Syafiꞌi No.94D, Gresik	-7.14727	112.60221	9	f
+PT. Kusuma Teknik Persada	Jl. Margorejo Indah No.18, Surabaya	-7.31692	112.73657	9	
+Fakultas Teknik Sipil dan Perencanaan ITS	Rektorat ITS, Surabaya	-7.28069	112.79347	9	
+Toko Sparepart AC Samudera Teknik	Jl. Raya Bogo No.7, Kediri Kabupaten	-7.71251	112.12969	9	
+Fakultas Teknik Sipil dan Perencanaan	UPN “Veteran”, Surabaya	-7.33353	112.78748	9	
+Delta teknik	Jalan Tawangsari 2, Sidoarjo	-7.35148	112.68169	9	
+Omyah Tahu Tek Ngulek	Jl. Kalilo No.65, RT.2/RW.4, Banyuwangi	-8.20692	114.36770	9	f
+SERVICE AC Diva teknik	Jl. KHR Abdul Fattah gang SPBU No.2, Tulungagung	-8.05192	111.88683	9	
+Anugerah Tekniktama CV	Jalan Brigadir Jendral Katamso 26A, Raya Berbek - Waru, Sidoarjo	-7.34961	112.76393	9	
+Toko Teknik dan Bangunan Fajar Alam Blitar	Jalan Cemara 267, Blitar Kota	-8.11485	112.15508	9	
+Sifa Teknik	Jl. Raya Manyar No.KM 12, Gresik	-7.09207	112.58499	9	
+Unit Pelaksana Teknis Bina Marga	Jl. Borobudur No.8, Malang	-7.93987	112.63805	9	
+Sumber Baru Teknik	Gersikan II No.31B, Surabaya	-7.25680	112.76431	9	
+Tahu Tek Sekardangan	Jalan Sekardangan, Sidoarjo	-7.46461	112.72474	9	f
+Teknik Elektro Uniska	Jalan Sersan Suharmaji 38, Kediri	-7.85064	112.00288	9	
+Arudam Kana Teknik	Jl. Manyar, Ngawi	-7.42003	111.44057	9	
+Tekmakom	Jl. Tanggulangin Asri No.23, Sidoarjo	-7.50739	112.71265	9	
+warkop tekir	Jl. Kampar, Blitar	-8.08470	112.15435	9	c
+Saudara teknik - mesin press batako paving	Jalan Bulak Setro Indah 2 55, Surabaya	-7.23236	112.78550	9	
+Departemen Teknik Sistem dan Industri	Campus ITS 60111, Jl. ITS Raya, Surabaya	-7.28379	112.79739	9	
+Surya Teknik Elektronik	Jalan Desa Tegalrejo 1, Grobogan	-6.95947	111.10080	9	
+Tekopi	Jl. Panglima Sudirman No.37, Batu	-7.86944	112.52152	9	c
+Bengkel Las & Konstruksi Varia Teknik	Kediri Kabupaten	-7.63306	112.13102	9	
+Piramida Teknik Jaya	Jl. Raya Tropodo No.92, Sidoarjo	-7.36278	112.76423	9	
+Teknik Elektro Uniska	Jalan Sersan Suharmaji 38, Kediri	-7.84500	112.00620	9	
+Teknik Utama	Kawasan industri, Jl. Raya Krikilan KM,28, RT.07/RW.03, Gresik	-7.38090	112.58221	9	
+Teknik Tadakara Sumber Karya	Kompleks Industri PT.Suri Mulia Permai Jl. Margomulyo 44, Jl, Surabaya	-7.23481	112.68962	9	
+Bengkel Las Jaya Mandiri Teknik	RT.05/RW.02, Blora	-6.95970	111.48136	9	
+Cv Warkop Teknik	Jalan Puri Surya Jaya 9, Sidoarjo	-7.38831	112.73245	9	
+Istana Teknik LED	Ds.Sidorejo Pepe, Rowokangkung, Lumajang	-8.21101	113.32822	9	
+Fokusindo Mitra Teknik	Jalan Raya Geluran 36, Sidoarjo	-7.34042	112.71426	9	
+Hd computer surabaya (CV HD GLOBAL TEKNIK)	Jl.A.Yani 73 MASPION SQUARE Lantai dasar blok E 18-20, Surabaya	-7.31515	112.73611	9	
+TEKNOMEDIA Advertising	Jl. Laksda Adi Sucipto No.384, Malang Kota	-7.94917	112.66025	9	
+Pt. Ikhlas Mulia Teknik Nusantara	Jl. Rukun, Bojonegoro	-7.14799	111.87303	9	
+Sekolah Tinggi Teknik (Stt) Raden Wijaya	Jl. Benteng Pancasila No.242, Mojokerto Kota	-7.46766	112.44758	9	
+Cahaya Teknik Nusantara Surabaya	Jalan Raya Sukolegok 10, Sidoarjo	-7.37845	112.70033	9	
+Teknik Pemesinan Smk Veteran 1 Sukoharjo	Jalan Calen 1 Gabusan, Sukoharjo	-7.72274	110.85281	9	
+J-Teknik	Jl. Manggar No.47, Jember	-8.34723	113.60385	9	
+Rukun Jaya Teknik	Jl. Kolonel Sugiono No.107 - 109, Malang Kota	-7.99791	112.63251	9	
+PT. Beone Suksestama Teknologi	Jalan Surodinawan Grand Site 6, Mojokerto	-7.48887	112.41610	9	
+Departemen Kimia FMIPA Institut Teknologi Sepuluh Nopember	Kampus ITS Sukolilo, Surabaya	-7.28387	112.79497	9	
+Ratna Teknik Servis Dinamo	Jl. Ngingas Selatan No.08, Sidoarjo	-7.35673	112.74094	9	
+Duta Teknik Abadi	Jalan Raden Saleh 17b, Surabaya	-7.25135	112.73410	9	
+Teknos Indonesia	Jln. Usaha Tani, Ds. Mojodadi, Kec. Kemlagi, Mojokerto	-7.39773	112.38634	9	
+Cahaya Teknik Nusantara	Sidoarjo	-7.37484	112.69418	9	
+Dinas Sosial Unit Pelaksana Teknis Rehabilitasi Sosial Bina Karya Wani	Jl. Semeru No.292, Kediri Kota	-7.82822	111.98602	9	a
+Araf Teknik AC	Jl. Wolter Monginsidi, Jember	-8.21218	113.70742	9	
+PT Berlian Cahaya Teknologi	Jl. Kenjeran No.151, Surabaya	-7.24355	112.76302	9	
+PT. Putera Jaya Teknik	Jl. Tentara Genie Pelajar, Bojonegoro	-7.13951	111.89792	9	
+Karya Teknik	Jl. Penghela No.27 B, Surabaya	-7.24885	112.73546	9	
+Toko Tekstil Nelly	Jalan Pasar Besar 124, Malang	-7.98557	112.63319	9	
+Teknik Transportasi Laut	Jl. Teknik Kimia, Surabaya	-7.28206	112.79855	9	
+PT Bina Abadi Teknik	Jalan Arjuno 2, Gresik	-7.16621	112.65775	9	
+Bengkel Las Meizi Jaya Teknik	karang wetan No.RT8, Sragen	-7.37077	110.99439	9	
+Tekolate	Jl. G.Wilis No.38, Blora	-6.96429	111.41699	8	c
+Teknik Informatika Universitas Muhammadiyah Malang	Jalan Raya Tlogomas 246, Malang Kabupaten	-7.92864	112.60303	8	
+Ruang Sidang Departemen Teknik Perkapalan FTK	Gedung W, Jalan Teknik Kimia ITS, Surabaya	-7.28305	112.79604	8	
+Cahaya Teknik Geomembrane Kincir	Pesona Permata Gading 2 Jalan Lingkar Timur blok M34, Sidoarjo	-7.44770	112.73877	8	
+Bengkel ac mobil sumber teknik slogohimo 081393323889	koripan slogohimo wonogiri 57694	-7.82697	111.17997	8	
+Dapur Teknik	Jalan Sunandar Priyo Sudarmo 4, Malang	-7.95519	112.64471	8	
+UPT Teknologi Informasi Politeknik Negeri Jember	Jl. Mastrip No.164, Jember	-8.16043	113.72374	8	
+Fakultas Teknik Unitri	Jalan Telagawarna, Malang	-7.96113	112.65026	8	
+Reko Joyo Teknik	Jl. Tegal Rame No.Rt04/12, Blitar	-8.12054	112.23777	8	
+Samijoyo Motor & Teknik	Jl. Taman Suci No.19, Malang Kabupaten	-8.22570	112.59517	8	
+Cahaya Teknik Nusantara	Sidoarjo	-7.37175	112.69651	8	
+Teknik Kimia Universitas Katolik Widya Mandala Surabaya	jl Kalijudan no.37, Surabaya	-7.25485	112.78300	8	
+D'Tekape Coffee	Soto Ayam Lamongan Cak Har, Surabaya	-7.29568	112.78125	8	c
+Mulya Jati Mebel dan Tekhnik	Jalan Sidoharjo Jl. Jatimerto, RT.01/RW.04, Wonogiri	-7.81825	111.03239	8	
+Bintang Terang Teknik	Jl. Dukuh Kupang Timur XIV No.1, Surabaya	-7.28495	112.72003	8	
+bengkel_salam_teknik	Jalan Simo Pomahan Baru Barat 17, Surabaya	-7.26094	112.70636	8	
+Utama Jaya Teknik	no.1 (dekat Bundaran Aloha). Gedangan, Jl. Raya Waru, Sidoarjo	-7.37036	112.72885	8	
+Wiyasa Teknologi Nusantara PT	Jalan Imam Bonjol 120, Surabaya	-7.28431	112.73666	8	
+Fakultas Teknik dan Ilmu Kelautan	Arief Rahman Hakim No.150, Surabaya	-7.29442	112.79310	8	
+Peredam Suara - Global Sarana Teknik	Jalan Ketintang Madya 7, Surabaya	-7.40033	112.67621	8	
+Karya Studio Teknologi Digital	Jl. Diponegoro No.61, Banyuwangi	-8.37190	114.14544	8	
+Teknik Informatika Universitas Muhammadiyah Malang	Jalan Raya Tlogomas 246, Malang Kabupaten	-7.92143	112.59583	8	
+CV Tiga Putra Teknik Bengkel Las	Jl. Yos Sudarso No.117, Banyuwangi	-8.18088	114.38201	8	
+Warung 58 Teksu	Jl. Latsari VI, Tuban	-6.88790	112.04732	8	c
+PT. Cendana Teknika Utama	Jl. Sukarno Hatta, Ruko Permata Griyashanta NR. 24 - 25, Moj, Malang Kota	-7.94216	112.62267	8	
+Sumber Teknik Gresik	Kembangan Regency 11, Gresik	-7.14780	112.63542	8	
+Tahu Tek Cak Jon	Jl. Kartini No.286, Gresik	-7.16650	112.64160	8	f
+KIA TEKNIK - Service Mesin Cuci, AC, Kulkas, Water Heater, Pompa Air, 	Jl. H. Ali Nasrudin No.46, RT.07/RW.02, Malang Kota	-7.98882	112.64944	8	
+Tahu Tek 45	Jl. Wadung Asri I No.45, Sidoarjo	-7.34270	112.76582	8	f
+Fakultas Teknik UTM	Universitas Trunojoyo Madura, Bangkalan	-7.12840	112.72320	8	
+Jurusan Teknik Sipil	Kampus ITS Sukolilo, Surabaya	-7.28062	112.79324	8	
+Jaya Abadi Teknik	Jl. Sunandar Priyo Sudarmo No.3B, Malang Kota	-7.95503	112.64488	8	
+Institut Teknologi Telkom Surabaya	Jalan Ketintang 156, Surabaya	-7.31085	112.72918	8	
+Institut Sains Teknologi Kesehatan Insan Cendekia Husada Bojonegoro	Jalan Dokter Wahidin No.68A, Bojonegoro	-7.15343	111.88426	8	
+Jurusan Teknik Elektro - Universitas Kristen Petra	Jalan Siwalankerto 121, Surabaya	-7.33949	112.73824	8	
+Ruang Dosen Teknik Informatika	Raya 60298, Jl. Tenggilis Mejoyo, Surabaya	-7.32289	112.76782	8	
+CV. Syafaat Teknik	Jalan K H Wahab Hasbullah 131, Jombang	-7.51840	112.23357	8	
+Fajar Baru Teknik	Jl. Honggokusuman, Grobogan	-7.15156	111.15269	8	
+Institut Teknologi Kesehatan Malang Widya Cipta Husada	Jalan Jenderal Sudirman, Lemah Duwur, Dilem, Kec. Kepanjen, , Malang Kabupaten	-8.11637	112.57513	8	
+Sumber Rejeki Teknik	Jl. Raya Suyitman No.197, Jember	-8.33714	113.60759	8	
+Sinar Inti Teknologi	Jalan Manyar Jaya I 32, Surabaya	-7.29715	112.76867	8	
+Tahu Tek Moker 70	Jl. Klp. Manis No.30, Madiun	-7.64264	111.54143	8	f
+CV. Syafaat Teknik	Jalan K H Wahab Hasbullah 131, Jombang	-7.49384	112.23183	8	
+Tahu Tekek Telur	Jl. Riau No.30, Jember	-8.16846	113.72297	8	f
+Jayaraya Teknik	Jl. Kutisari Utara I No.34, Surabaya	-7.33229	112.74706	8	
+Hery Teknik AC	Jl. Pb. Sudirman No.71, Situbondo	-7.70839	113.98345	8	
+Warung Madura Tahu Tek Mertex	Jl. By Pass Mojokerto, RT.4/RW.2, Mojokerto Kabupaten	-7.45171	112.45974	8	f
+Program Studi Teknik Informatika Universitas Surabaya	Jalan Raya Rungkut Mapan 2, Surabaya	-7.32289	112.76782	8	
+Warkop Pak Tekek	dusun padanarum No.rt 06 05, Nganjuk	-7.59869	112.06915	8	c
+Institut Teknologi Pembangunan Surabaya	Jalan Balongsari Praja V 1, Surabaya	-7.26620	112.67690	8	
+Sarana Teknik	Jalan Letda Sucipto 06, Tuban	-6.88625	112.02911	8	
+SD Negeri Tekung	Jl. Raya Tekung No.147, Lumajang	-8.17753	113.28481	8	
+Anugerah Jaya Teknik	Ds.Kebonagung, RT.12/RW.04, Sidoarjo	-7.41943	112.67318	8	
+CV. Teki Jaya	Unnamed Road, Sidoarjo	-7.55849	112.72365	8	s
+Sumedang Teknik	Jl. Sumedang No.6, Malang Kabupaten	-8.13394	112.56800	8	
+Yarso Teknik	Jalan Panglima Sudirman No.118, Baturetno, Tuban	-6.89593	112.07169	8	
+PT TEKA P & T INTERNATIONAL Cabang Surabaya	Jalan Raya Cangkir 8, Gresik	-7.36015	112.62766	8	
+Victory Teknik	Jalan Lukman Hakim 25, Tuban	-6.90003	112.05989	8	
+Fajar Teknik	No.26, Jl. Dukuh No.26, Surabaya	-7.23770	112.74424	8	
+warung kopi wonge teko	Jl. Mahkota, Lamongan	-7.00067	112.39742	8	c
+Cafe Teko	Jl. Raya Menanggal No.36, Surabaya	-7.34236	112.72408	8	c
+Niaga Karya Teknik	Jl. Gatot Subroto No.115, Blora	-6.96928	111.39880	8	
+Abimanyu Teknik	jl.Rajawali RT.02 RW.01 Ds.Punggul, Gedangan, Sidoarjo	-7.84512	112.28478	8	
+Cv. Sentosa Teknik Engineering	Jalan Desa Tlasah 100, Sidoarjo	-7.49461	112.64748	8	
+Tahu tek tek dungus	depan koramil kota, Jl. Sukowati No.22, Ngawi	-7.40576	111.45090	8	f
+Bengkel Tekad Jaya Motor	Jl. Raya Kedok No.10, Malang Kabupaten	-8.15027	112.69505	8	
+PT Maju Jaya Teknindo	Jl Kartini KM 4 Rt 03/1, Bulak Asri, Pelemgadung, Karang Mal, Sragen	-7.45564	111.00607	8	
+Teknologi Industri Pertanian - UISI	Komplek PT. Semen Indonesia (Persero) Tbk. - Jl. Veteran, Gresik	-7.17427	112.65186	8	
+Teknologi Industri Pertanian - UISI	Komplek PT. Semen Indonesia (Persero) Tbk. - Jl. Veteran, Gresik	-7.15389	112.65601	8	
+Ceret Teko	Unnamed Road, Grobogan	-7.09548	110.91793	8	c
+Sarana Teknik Utomo	Masjid Al-abror LDII, Gg. Sumber Rukun No.RT19/RW 6, Gresik	-7.30338	112.62318	8	
+warung teko	Jl. Panjaitan, Madiun	-7.54548	111.65253	8	c
+Jombang Motor Teknik	Jalan Ki Hajar Dewantara 126, Jember	-7.53693	112.23322	8	
+Warkop Tekek	Jl. Balai Desa, Mojokerto Kabupaten	-7.60108	112.44193	8	c
+Nh Karya Teknik Bengkel	JL. Letjen S. Parman Gang 6 A, No. 12, Waru, Sidoarjo	-7.35131	112.76879	8	
+Toko Mitra Jaya Hardware-MJ Teknik III	Jl. Kapten Tendean No.151, Kediri Kota	-7.84947	112.02995	8	
+Warkop Tekung	Dusun Centong Desa, RT.2/RW.1, Sidoarjo	-7.45856	112.55713	8	c
+Bengkel Las dan Bubut Saudara Teknik	Jl. Sumatra No.165, Blitar	-8.10893	112.17216	8	
+Tahu Tek Jalanan	Ruko Jl. Lukman Hakim No.05-06, Tuban	-6.89943	112.06019	8	f
+PT. Dwika Sarana Teknik	Jl. Margorejo No.107F, RT.002/RW.004, Surabaya	-7.31441	112.73844	8	
+Fakultas Teknik, Universitas Jember	Jalan Kalimantan, Jember	-8.16211	113.72108	8	
+Tata Busana Fakultas Teknik UM	Jl. Ambarawa No.17 B, Malang Kota	-7.96145	112.61787	8	
+PT. Sarana Teknik Surabaya	Jalan Raya Tropodo 115, Sidoarjo	-7.36462	112.76408	8	
+Teko Absen	Jalan Semangka 1, Jember	-8.13540	113.72346	8	
+P-Sink Tekno	Jl. D.I. Panjaitan, Nganjuk	-7.60950	111.89879	8	
+CV Bama Rekayasa Teknik	Perumahan Putri Juanda 5, Sidoarjo	-7.39967	112.76506	8	
+PT Maju Jaya Teknindo	Jl Kartini KM 4 Rt 03/1, Bulak Asri, Pelemgadung, Karang Mal, Sragen	-7.43115	111.05150	8	
+Tahu Tek 16	Jl. Jemur Wonosari Gg. Lebar No.16, Surabaya	-7.31853	112.73759	8	f
+Benglas Makmur Azka Teknik	Jalan Ahmad Yani Kertosari - Pakusari, Jember	-8.18390	113.76665	8	
+Mandiri Teknik	Jl. Alap Alap, RT.09/RW.03, Kediri Kabupaten	-7.91351	112.12967	8	
+Teknovo	Jl. Tunjungan No. 1 Koridor Co-Working, Surabaya	-7.48723	112.64701	8	
+CV. Berkah Teknik, Bengkel Aluminium	Perum Taman Permata Indah blok B No. 43, TPI, Pagak, Beji	-7.59187	112.77114	8	
+Teknisi Komputer Freelance	Jalan Raya Putat Kidul Gondanglegi, Malang	-8.17323	112.64670	8	
+Sentana Teknologi	Jl Rokan Kiri No 14 Bowongan, Kecamatan Pacitan, Kabupaten Pacitan	-8.19983	111.11730	8	
+Tahu Tek Pak Min	Jl. Halmahera VII Blk. J, Jombang	-7.55878	112.23528	8	f
+PT Beone Suksestama Teknologi	Jl. Kebonsari V, Surabaya	-7.33017	112.71290	8	
+SD Negeri 02 Tekung	Jalan Tekung Kyai Mukti, Lumajang	-8.13528	113.27773	8	
+Percetakan Teknos	Mojokerto Kabupaten	-7.39703	112.38369	8	
+Toko Mandiri Teknik - TMT	TOKO MANDIRI TEKNIK \nRuko Firdaus B13, Jl. Raya Sumobito Jl	-7.56471	112.34068	8	
+SD Negeri 01 Tekung	Jalan Tekung Raya, Lumajang	-8.15085	113.24509	8	
+PT. Total Mitra Teknologi	Jalan Sufelir 10, Malang	-7.95037	112.63289	8	
+Eddy Teknik	Semolowaru Utara I No.31, Surabaya	-7.29854	112.77361	8	
+Divisi Teknologi	PT. PAL Indonesia, Surabaya	-7.20607	112.74203	8	
+Fakultas Kesehatan Sains dan Teknologi Universitas Triatma Mulya	Jalan Danau Batur, Kelurahan Lelateng, Jembrana	-8.36774	114.61652	8	
+Teknik Fisika	Surabaya	-7.28367	112.79603	8	
+Teknik Lingkungan	Surabaya	-7.27995	112.79221	8	
+Institut Teknologi Kesehatan Cendekia Utama Kudus	Jalan Lingkar Kudus-Pati KM.5 Desa Jepang, Kecamatan Mejobo,	-6.82982	110.87554	8	
+Dimensi Teknik CV	Jalan Palem Utr II/ME-7, Sidoarjo	-7.34320	112.77103	8	
+Barokah Teknik II	𝐉𝐋.𝐑𝐚𝐲𝐚 𝐆𝐚𝐦𝐩𝐢𝐧𝐠𝐚𝐧 𝐖𝐨𝐧𝐨𝐤𝐞𝐫𝐭𝐨 𝐁𝐚𝐧𝐭𝐮𝐫, Malang	-8.23507	112.59164	8	
+Mi Tek Tek Lor RSU	Jl. Trikora, Grobogan	-7.08307	110.91960	8	f
+Teknik Mesin UMK Kudus	Kudus	-6.78483	110.86581	8	
+Cahaya Teknik H. Basirri	Jalan Mojosulur 89, Mojokerto Kabupaten	-7.53038	112.54169	8	
+Teko.late	Jl. Dr. Soetomo, Tempelan, Kec. Blora	-6.96939	111.41392	8	c
+Balai Teknik Sanitasi	Jalan Wiyung 160, Surabaya	-7.31410	112.69781	8	
+PT Nas Teknologi Indonesia	Jl. Grand Indraprasta No.16 Blok E3, Sidoarjo	-7.43884	112.57570	8	
+Teknik Industri UMG	Jl. Sumatera No.101, Gresik	-7.16116	112.61586	8	
+Sinar Teknik Bengkel	Jalan Lettu Suyitno, Mulyoagung, Bojonegoro	-7.15477	111.88139	8	
+Tahu Tek Heru Gek	Jl. KH. Wahid Hasyim, Sumenep	-7.01198	113.85556	8	f
+Prodi Teknik Industri UKDC	Jl. Dr. Ir. H. Soekarno No.201, Surabaya	-7.29155	112.78128	8	
+Mitra Usaha Teknik	Jl. Raya Kemantren Wetan No.91, Mojokerto Kabupaten	-7.45579	112.42239	8	
+PT Omega Teknik Indonesia	Jalan Raya Laban 88, Gresik	-7.30171	112.61891	8	
+Departemen Teknik Geofisika ITS	Kampus ITS Sukolilo, Surabaya	-7.29005	112.77908	8	
+Rukun Jaya Tekstil	Jl. Pucang Sawit No.17, Surabaya	-7.28443	112.75426	8	
+Duta Bina Teknik CV	Jalan Panglima Sudirman 8, Gresik	-7.16903	112.65400	8	
+CAFE TEKO steak & coffee sidoarjo	Jl. Kav. DPR IV No.16, Sidoarjo	-7.43956	112.71177	8	f
+Baja Teknik Rekatama PT	Jalan Margomulyo Indah Bl C-2, Surabaya	-7.24952	112.68037	8	
+Solusi Teknik Indonesia	Tritan Taman C/15, Sidoarjo	-7.36468	112.68163	8	
+Bhakti Kreasi Teknologi	Jl. Jambangan Tama A No.8, Surabaya	-7.32358	112.71367	8	
+Tekwan & Pempek AYUK	Jalan Danau Tondano Dalam 4 A/3, Malang	-7.97035	112.65925	8	f
+Saudara Teknik	Jalan Semarang 47, Surabaya	-7.25090	112.72910	8	
+Degrees Celcius Teknik	Jl. Raya Sambikerep Jl. Sambikerep Gg. III No.25, Surabaya	-7.27931	112.65684	8	
+Hs Jaya Teknik	Utara Pom Pertamina Binangun Blitar, Jl.Raya	-8.22684	112.33646	8	
+Teknik Informatika Universitas Trunojoyo	Jalan Raya Telang 2, Bangkalan	-7.12430	112.71320	8	
+Teknik Mesin ITS	Jalan Teknik Industri, Keputih, Sukolilo, Surabaya	-7.28244	112.75584	8	
+Teko Tuku	Jl. Brigjend Katamso No.42, Sidoarjo	-7.35046	112.75567	8	
+Teknik Listrik Industri	Jalan Raya Camplong km.4, Sampang	-7.21309	113.33221	8	
+Teknik Listrik Industri	Jalan Raya Camplong km.4, Sampang	-7.21705	113.27085	8	
+Prodi Teknik Sipil UNS	Jl. Kampus UNS, Surakarta	-7.56138	110.85383	8	
+Teknik Telekomunikasi - Polinema	Jalan Soekarno Hatta 9, Malang	-7.94348	112.62070	8	
+Ruang Sidang Jurusan Teknik Sipil ITS	Kampus ITS Sukolilo, Surabaya	-7.27961	112.79023	8	
+Zulfi Teknik Servis	Dusun Krajan, RT.44/RW.5, Batu	-7.86389	112.55871	8	
+PT TEKA P & T INTERNATIONAL Cabang Surabaya	Jalan Raya Cangkir 8, Gresik	-7.35850	112.63374	8	
+Madrasah Aliah Teknologi Informasi Berlian	Kutorejo, Mojokerto	-7.52197	112.55819	8	
+Yoel Tricitra Teknik PT	Pergudangan Tanrise South Gate Bl B/5, Sidoarjo	-7.38611	112.74540	8	
+Teko.late	Jl. Dr. Soetomo, Tempelan, Kec. Blora	-6.96781	111.42188	8	c
+Aneka Jasa Teknik Gresik	Jl. Raya Dungus Cerme KM 3 Cerme, Gresik	-7.22499	112.54745	8	
+Wijaya tekhnik	Jalan Merdeka 38, Jombang	-7.53852	112.24387	8	
+PT. Cahaya Agro Teknik	Jl. Candipuro No.7A, RT.02/RW.10, Surabaya	-7.25832	112.75846	8	
+Teknik Elektro UMM	Jalan Raya Tlogomas 246, Malang Kabupaten	-7.92126	112.59943	8	
+Waroeng "Teko"	Jalan Balowerti 2 (Barat RSIA Melinda) Kediri	-7.80971	112.01240	8	
+Fakultas Teknik Unesa	Ketintang, Surabaya	-7.30992	112.72942	8	
+Teknik Mesin Unmer Malang	Jalan Taman Agung 42, Malang	-7.96891	112.61014	8	
+Garuda Teknik	Jl.Raya Surabaya - Malang no.281, Pasuruan	-7.70228	112.71196	8	
+Gedung Kuliah Teknik Mesin	Universitas Muhammadiyah Malang 90, Malang Kabupaten	-7.92228	112.59752	8	
+PT. Surabaya Multi Teknik	Jalan Wonokusumo Kidul 12, Surabaya	-7.22536	112.75253	8	
+Institut Teknologi Sepuluh Nopember	Kampus ITS Keputih, Sukolilo, Surabaya	-7.24326	112.74139	8	
+Madrasah Aliah Teknologi Informasi Berlian	Kutorejo, Mojokerto	-7.54787	112.53588	7	
+Futaba Teknik	Jl. Raya Sumbersuko KM 5, Lumajang	-8.13333	113.21700	7	
+Reza Teknik	Jalan Simolawang II 9, Surabaya	-7.23470	112.75085	7	
+Agus Jaya Teknik	Ds, Jl. Boreh Bangle No.03, Tuban	-6.87307	111.97027	7	
+Teknik Perkapalan UHT Surabaya	Surabaya	-7.29331	112.79251	7	
+Running teks LANCAR JAYA madiun	Timbul jaya plasa stan LANCAR JAYA, Jl. Pahlawan No.46-48 Lt, Madiun	-7.62733	111.51947	7	
+Fakultas Teknik Universitas Madura	Unnamed Road, 69371, Jl. Raya Panglegur No.Km 3,5, Pamekasan	-7.19198	113.47710	7	
+Saudara Teknik	Jalan Bulak Kenjeran 1, Surabaya	-7.24873	112.79070	7	
+CV Karya Teknik Nusantara	Jl. Raya Boboh No.66, Gresik	-7.24879	112.57355	7	
+Garuda Teknik	Jalan Raya Glagasari 320, Pasuruan	-7.71506	112.71594	7	
+Duta Teknologi Kreatif	Jl. Raya By pass Juanda No.19, Sidoarjo	-7.37518	112.75780	7	
+Garuda Baja Teknik	Jalan Lingkar Timur KM 5.5, Sidoarjo	-7.44728	112.73676	7	
+Institut Sains Terapan Dan Teknologi Surabaya	Jalan Ngagel Jaya Tengah 73-77, Surabaya	-7.29127	112.75372	7	
+Teknik Geomatika	Jl. Semolowaru No.84, Surabaya	-7.29926	112.76556	7	
+Tekno Jaya Las	Dusun.gempolowo desa.jatirejo rt 06 rw 02, Jawa	-7.44233	111.50677	7	
+Lesha Jaya Teknologi	jln.patimura, Tulungagung	-8.11966	111.90602	7	
+Khuntul Jaya Teknik	Jln curahjati jatirejo glagahagung banyuwangi, RT.02 rw08	-8.52760	114.24815	7	
+Puskesmas Kecamatan Tekung	Jl. Raya Tekung, Lumajang	-8.17524	113.28228	7	
+Gunung Tekes	Gondang	-7.42223	111.78889	7	
+Sekolah Tinggi Teknik Atlas Nusantara	Jl. Teluk Pacitan No.14, Malang Kota	-7.93285	112.66113	7	
+Kali Tekil (vattendrag i Indonesien, lat -7,93, long 110,94)		-7.93333	110.93778	7	
+Media Teknik	Gang 2, Sragen	-7.43623	111.02702	7	
+Ac Mobil Anugrah Teknik Madiun	Jalan Raya Madiun-Surabaya, Ds Garon	-7.55677	111.55692	7	
+Teknisi Cctv Solo	perumahan baiti jannaty, Kecamatan Jaten	-7.53612	110.87314	7	
+Asa Teknik Bengkel	Sukorejo RT 26A RW 09 Kroyo Karangmalang Sragen, Kecamatan Karangmalang	-7.43743	111.02785	7	
+Print Digital Tekhno.com	Jl Nasional 1, Plaosan, Kec. Babat, Kabupaten Lamongan, Jawa, Kecamatan Babat	-7.10039	112.18691	7	
+Putra Teknik Motor Blora	Jln.Raya Blora-Randublatung Km.3, Kecamatan Blora	-6.99893	111.41003	7	
+BISA NEGO, WA 0813-1858-5085, Teknisi Service Spektrofotometer Melayan	Blora	-6.96645	111.41850	7	
+NK.Teknik	Jalan Gatot Subroto 115, Blora	-6.96943	111.39925	7	
+BISA NEGO, WA 0813-1858-5085, Teknisi Service Turbidimeter Melayani Re	Rembang, Rembangan	-6.70373	111.34334	7	
+Aula Teknik UMM	Jl. Raya Tlogomas no. 246, Malang	-7.92111	112.59928	7	
+Tahu Tek Pak Latief Kawi	Jl. Kawi 25, Kecamatan Klojen	-7.97528	112.61929	7	f
+Harapan Jaya Abadi Teknik Indonesia	Jalan Tenaga Baru 3 18, Malang	-7.94603	112.64806	7	
+Tahu Tek Istimewah	Jalan Raya Meri 285, Mojokerto	-7.48250	112.44631	7	f
+TEKNIK KARYA BERSAMA PEST TERMITE	JJCP+MMQ, Klutuk, Kramat Jegu, Kec. Taman, Kabupaten Sidoarj, Kecamatan Taman	-7.37833	112.63681	7	
+BISA NEGO, WA 0813-1858-5085, Teknisi Service Turbidimeter Melayani Sr	Sragen	-7.42517	111.02196	7	
+Global Usaha Teknologi	Sidomukti RT 5 RW 2, Sidoarjo	-7.40796	112.57613	7	
+Tekat Tani	Jalan Raya Selorejo gayam selatan mojowarno jombang	-7.60535	112.30775	7	
+PT. Ramagloria Sakti Tekstil Industri	Jl. Embong Trengguli No. 22, Surabaya	-7.42488	112.49982	7	
+PT Sembilan Tekindo Perkasa	Simpang Sulfat Utara 9, malang	-7.96236	112.65476	7	
+Tahu Tek Taman Siswa	Jl.Taman Siswa, Mojokerto	-7.46539	112.43839	7	f
+Tekwan Bang Aji	Villa Bukit Tidar, Malang	-7.94415	112.58260	7	f
+Hmi Komisariat Teknik Umm	Tirto Utomo Gg 10 No 06, Kecamatan Dau	-7.92715	112.59508	7	
+Balai Pengkajian Teknologi Pertanian (BPTP), Malang	Jalan Raya Karangploso, Malang	-7.87963	112.58257	7	
+Pt. Azvi Multi Teknologi (Aznet)	Jl. Pahlawan Sunaryo, Tudan, Kemiri Sewu, Kec. Pandaan, Pasu, Kecamatan Pandaan	-7.63559	112.71996	7	
+P.T. Paberik Tekstil Kasrie	Jl. A. Yani	-7.63536	112.68877	7	
+Santoso jaya teknik	Jl Raya Tanjungsari 697, Situbondo	-7.66231	114.05070	7	
+Tahu Tek OKE Sidokepung	Sidokepung, Sidoarjo	-7.41868	112.70740	7	f
+Tahu Tek Pink Jaka Genuk	Jalan Doubleway Sebelah Barat - Taman Pondok Jati, Taman - Sidoarjo	-7.36684	112.69523	7	f
+Tahu Tek Cak Ir Kosong Driver	JL SEKAWAN AYU BCF, Kecamatan Sidoarjo	-7.46126	112.72691	7	f
+Cafe Teko Steak & Coffee	Jl. HR. Muhammad, Kecamatan Sukomanunggal	-7.28539	112.69492	7	f
+Tahu Tek GKB	Jl. Kalimantan, Gresik	-7.14823	112.61445	7	f
+PT. BANIQL TEKNOLOGI INDONESIA	Jl. Kig Raya Barat Kav. F16C-D, Randuagung, Kebomas, Gresik	-7.15223	112.62128	7	
+Toko Teknik UPS	Jalan Mayjen Sungkono 5, Gresik	-7.19091	112.64040	7	
+Fakultas Teknologi Pertanian Unika WM Surabaya	Jl. Dinoyo 42-44, Surabaya	-7.28093	112.74223	7	
+Fakultas Teknologi Elektro Its	Gedung B, C, dan AJ Institut Teknologi Sepuluh Nopember Sura	-7.28525	112.79627	7	
+CV. Karya Usaha Aneka Teknik	Jl. Raden Saleh No. 15, Surabaya	-7.24860	112.73502	7	
+Institut Teknologi Sepuluh Nopember	Sukolilo, Surabaya	-7.28135	112.79738	7	
+Surya Jaya teknik	Jalan Bangkingan 1, Surabaya	-7.32469	112.65858	7	
+Mulia Teknik Surya Bahagia PT	Jalan Jagalan 88, Surabaya	-7.24788	112.74555	7	
+Kuliner Tahu Tek Ora Penak	Jalan Gayungsari Tim. 35, Surabaya	-7.33865	112.72384	7	f
+Institut Teknologi Sepuluh Nopember (ITS)	Kampus ITS Sukolilo, Surabaya	-7.27751	112.79320	7	
+Abadi Jaya Teknik	Jl. Ir. H. Soekarno, Kecamatan Gunung Anyar	-7.33207	112.78134	7	
+Pt. Bumi Inti Teknologi	Jl raya silindri 12H, J40-41, Kecamatan Driyorejo	-7.32896	112.63786	7	
+Pt Kreasi Industri Tekstil (Kindtex)	Jl Raya Sukapura No Km 8 Sak Sak kel Sepuhgembol, Kecamatan Wonomerto	-7.82340	113.15159	7	
+Ruang Rapat Teknik Sipil Universitas Kristen Petra	Jl Siwalankerto no 121-131, Surabaya	-7.25715	112.73678	7	
+Jayadi Teknik UD	Jalan Raden Saleh 52 Pert Raden Saleh Permai Kav 26, Surabaya	-7.26424	112.74559	7	
+Alfa Jaya Teknik	Jalan Ngagel Rejo Kidul 83, Surabaya	-7.29723	112.74765	7	
+Pelatihan Teknisi HP Jawara	Perumahan Griya Candramas 18, Sidoarjo	-7.40049	112.77328	7	
+Bengkel Las Dan Plafon Pvc "Dc Jaya Teknik"	Jalan Kavling Teratai RT. 02 RW. 10 Keboireng Ngerong, Kecamatan Gempol	-7.59964	112.69630	7	
+Surya Teknik	Jl. Raya Kendangsari Industri No.20, Kendangsari, Kec. Tengg, Kecamatan Tenggilis Mejoyo	-7.32916	112.74802	7	
+Tiara Java Teknika PT	Jalan Jenderal Sudirman 1, Blitar	-8.04639	112.10136	7	
+Institut Teknologi dan Bisnis Muhammadiyah Bali	Jalan Danau Kalimutu 53, Jembrana	-8.36356	114.62180	7	
+Mesin Pengemas Arjuna Teknik	jl raya nguter solo - wonogiri, ngambil ambil, dusun I Ngute, Kecamatan Nguter	-7.75125	110.88550	7	
+Service Tv Lcd Led Bengawan Teknik	Dukuh rt6 rw4 Desa Kaling, Kecamatan Tasikmadu	-7.54794	110.91862	7	
+Teknik Alat Berat	Jalan Prof Dr Mustopo 167, Surabaya	-7.26525	112.76913	7	
+Fakultas Sains dan Teknologi (FST)	Universitas Airlangga Kampus C, Surabaya	-7.26603	112.78378	7	
+Tekno Virtual	Jl. Bronggalan Sawah V No.26, Surabaya	-7.25764	112.76861	7	
+CV Manshurin Teknik	Randu Barat I No 31, Kecamatan Kenjeran	-7.22752	112.76260	7	
+PT. ASTERIX INOVASI TEKNOLOGI	jalan gudang PG ngadirejo ke timur RT01 RW02 dusun Karanglo , Kecamatan Ngadiluwih	-7.92852	111.98231	7	
+Nextuna Teknologi	Jl. Ken Arok Dsn. Tegalwero RT 01/RW 01, Banyuwangi	-8.31585	114.32127	7	
+rapi teknik	jl cokroaminoto 21, madiun	-7.63633	111.51756	7	
+CV. RI TEKNIK	Jl. Raya Ketapang - Sampang, Sumber Bhakti, samping masjid b, Kecamatan Ketapang	-6.89944	113.28104	7	
+Garuda Teknik	Jl. Pemuda No. 27-31, Surabaya	-7.26255	112.74953	7	
+Spesial Tahu Tek Mak Sulas	JL.MERAK PURING SLAWU, Kecamatan Patrang	-8.15498	113.69244	7	f
+Toko Rio Jaya Teknik	Jl. Raung No.48, Kediri	-7.82907	111.99585	7	
+Cv.Subur Jaya Teknik Service Ac Surabaya Sidoarjo	Jl.Wagir Indah No : 63 Rt/Rw:12/06 Kwangsan-Sedati-Sidoarjo\	-7.40850	112.76260	7	
+Program Studi Teknik Listrik - Polinema	Jalan Soekarno Hatta 9, Malang	-7.93961	112.63176	7	
+Inti Teknika Solusi	Sidoarjo	-7.39750	112.71312	7	
+Sekretariat Teknik Mesin Universitas Negeri Surabaya	Gedung A7 Lt. 2 Fakultas Teknik, Surabaya	-7.31714	112.72672	7	
+Semar Jaya Teknik	Tenggilis lama II, Surabaya	-7.31209	112.76762	7	
+CV Mandiri Teknik	Jalan Tanah Merah Sayur V 4, Surabaya	-7.22877	112.77071	7	
+Surya Teknik Abadi	Jalan Bumi Indah 1, Surabaya	-7.40447	112.77315	7	
+Program Studi Teknik Listrik - Polinema	Jalan Soekarno Hatta 9, Malang	-7.93942	112.63103	7	
+Teka Teki World	Sengkaling, Malang	-7.91202	112.58050	7	
+Teknik Industri Universitas Bhinneka PGRI Tulungagung	66218, Tulungagung, Indonesia	-8.07196	111.91406	7	
+Warung Tekno Nusantara	jl.pantai blimbingsari, dusun krajan, blimbingsari, rogojamp, Banyuwangi	-8.31493	114.33742	7	c
+Bengkel equaco teknik	RT.5/RW.2, Pasuruan	-7.58722	112.78176	7	
+Persada Teknik, jl raya Kletek-Menyanggong	Jl raya kletek-menyanggong, Sidoarjo	-7.35800	112.68932	7	
+Slg Teknik	Ade Irma Suryani 33, Tulungagung	-8.06126	111.89548	7	
+Departemen Teknik Perkapalan	ITS Surabaya	-7.28256	112.79649	7	
+Fakultas Kedokteran dan Kesehatan Institut Teknologi Sepuluh November	gedung fakultas kedokteran dan kesehatan, kampus its lantai , Surabaya	-7.28062	112.79540	7	
+Mesindo Teknik Malang	Jl. Perum Bukit Cemara Tidar No.C1 14, Malang Kabupaten	-7.95265	112.59178	7	
+Abakura Teknik	Dusun Payak Desa Purwoasri Kec Sukosewu, Bojonegoro	-7.26463	111.97941	7	
+Institut Teknologi Kesehatan Cendekia Utama Kudus	Jalan Lingkar Kudus KM5	-6.82218	110.87606	7	
+Java Teknik Indonesia	Sidoarjo	-7.38957	112.74194	7	
+Fakultas Sains Teknologi dan Analisis IIK BW	Jl. KH Wachid Hasyim No.65, Kediri Kota	-7.81750	112.00593	7	
+Indo Teknik Nganjuk	jalan bengawan solo, Nganjuk	-7.59403	111.93187	7	
+Kursus Teknisi HP Taruna	Jl. Wonorejo III No.35, Surabaya	-7.27090	112.73321	7	
+CV Udy Teknik	Jalan Diponegoro Jl. Balung Kulon No.15, Jember	-8.29291	113.52894	7	
+Jurusan Teknik perkapalan	ITS Surabaya	-7.28199	112.79655	7	
+RS. Tanggul Tekoan	Jember	-8.15439	113.43608	7	h
+CV. Naruto Teknik	Jl. Kumis Kucing, Banyuwangi	-8.20406	114.34794	7	
+BeOne Suksestama Teknologi Surabaya	Surabaya	-7.32579	112.71054	7	
+Benkel Kreatif Gedung Jurusan Teknik Mesin Polinema	Jl. Terusan Kembang Turi, Malang	-7.94332	112.61345	7	
+Program Studi Pascasarjana - Departemen Teknik Sistem Dan Industri	Kampus ITS Sukolilo, Surabaya	-7.29233	112.80180	7	
+Teknik Mesin Umsida	Sidoarjo	-7.48712	112.71192	7	
+Servis ac jombang jaya teknik	Jl. Kol. H. Ismail No.Gg.04, RT.03/RW.01, Mancar Timur, Manc	-7.53940	112.27854	7	
+Teknik Mesin dan Manufaktur Ubaya	Universitas Kartini Surabaya, Jalan Raya Nginden 5	-7.31839	112.76711	7	
+UD Tani Jaya Teknik	kandangsapi.desa kedungbetik.kecamatan kesamben, Jombang	-7.48265	112.29182	7	
+Tekad Tani	Jl. Raya Brayublandong, Dusun Kecamatan	-7.35034	112.46017	7	
+Teknologi Hasil Pertanian FTP Universitas Brawijaya	Malang	-7.95280	112.61519	7	
+Tekad Jaya Ac	Jl. Raya Jenangan, Ponorogo	-7.82120	111.54875	7	
+Curah Tekong		-7.94056	114.13027	7	
+Bengkel Citra Mandiri Teknik	Ngawi	-7.42648	111.51743	7	
+Program Studi Sarjana Teknobiomedik Fakultas Sains dan Teknologi Unive	Kampus C, Mulyorejo, Surabaya	-7.26646	112.78304	7	
+PT Infoglobal Teknologi Semesta	Jl. Sriwijaya No.36, Surabaya	-7.27975	112.74197	7	
+TEKO - Teras Kopi	Jl. Semeru No.102, Jember	-8.17625	113.72321	7	c
+Fakultas Sains dan Teknologi	Jl. Gajayana No.50, Malang Kota	-7.95081	112.60685	7	
+Fakultas Sains Dan Teknologi Universitas Airlangga	Surabaya	-7.34002	112.77874	7	
+PT. Primaflor Multi Teknik	Surabaya	-7.31696	112.75532	7	
+Jaya Mulya Teknik	Des, Jl. Brigjend Katamso IV No.120, Sidoarjo	-7.35531	112.73625	7	
+Balai Teknik Perkeretaapian	Jl. Medokan Asri Barat Blok H No.4, Surabaya	-7.32950	112.78912	7	
+AR Teknik	Jl.Abdilah I Tirtomoyo Pakis, Malang	-7.95059	112.67780	7	
+Curah Tekoabu		-7.80639	114.30445	7	
+PT. Indotama Niaga Teknik	Surabaya	-7.27312	112.74265	7	
+Toko Wilis Teknik	Jalan Widas 40, Nganjuk	-7.57821	111.90495	7	
+Java Teknik Indonesia	Sidoarjo	-7.38853	112.73750	7	
+Departemen Matematika, Fakultas Sains dan Teknologi, Universitas Airla	Kampus C, Mulyorejo, Surabaya	-7.26646	112.78304	7	
+Berkah Abadi teknik	Kediri Kabupaten	-7.96412	112.07183	7	
+Mixitech Graha Teknik	Surabaya	-7.33383	112.73599	7	
+Bengkel Teknik Bubut Surabaya	Jl. Lebak Arum VI No.40, Surabaya	-7.25105	112.77869	7	
+Distributor Resmi Biolo WSC PT.WOO TEKH Indonesia	Jalan Diponegoro 12, Batu	-7.87450	112.53029	7	
+PT Antamas Tekad Makmur	Jalan Mayjen Sungkono 13, Gresik	-7.19164	112.63261	7	
+Official Teknik Elektro UNESA	Gedung A5, Jurusan Teknik Elektro, Fakultas Teknik Unesa, Ka, Surabaya	-7.28788	112.79293	7	
+D'Teknik	Unnamed Road, Plosogeneng, Kec. Jombang, Kabupaten Jombang, 	-7.51903	112.21691	7	
+Derren Teknik Aircond	Sukoharjo	-7.59728	110.85361	7	
+Teknisi Elektronik Lumajang	Jl. Raya Senduro, Lumajang	-8.11453	113.12363	7	
+Lab. Diagnostik Teknik Elektromedik Poltekkes Surabaya	Jl. Pucang Jajar Timur No.10, Surabaya	-7.28512	112.76099	7	
+Gedung Teknik	Jember	-8.15801	113.72350	7	
+Fakultas teknik sipil unmer malang	Jl. Terusan Dieng No.48-62, Malang Kota	-7.97270	112.60896	7	
+Daiichi Teknik	Surabaya	-7.26097	112.76340	7	
+D'Teknik	Unnamed Road, Plosogeneng, Kec. Jombang, Kabupaten Jombang, 	-7.55940	112.23325	7	
+Fakultas Teknobiologi Universitas Surabaya	Jl. Tenggilis Mejoyo, Surabaya	-7.32142	112.76714	7	
+Wijaya Teknik Store	Dsn. Slumbung, Ds.Kec. Padas, Kab. Ngawi	-7.43647	111.53527	7	
+UK Petra - Seminar Nasional Teknik Mesin 10	Jalan Siwalankerto Timur I 121, Surabaya	-7.33673	112.73118	7	
+CV Sumber Berkah Teknik	RT.07/RW.04, Gresik	-7.28861	112.56232	7	
+Teknik Bisnis Sepeda Motor	Jalan KH Ahmad Dahlan 34, Malang Kabupaten	-8.13086	112.57613	7	
+UD. Surya Teknik	Jl. Kalimati Wetan No.36, Surabaya	-7.23643	112.74239	7	
+Duta Jaya Teknik	Ds Padaran Kec. Rembang Kab. Rembang	-6.71709	111.39323	7	
+Toko Bali Teknik	Jalan Bali 278, Blitar	-8.11355	112.17773	7	
+Cv anugerah teknik abadi	Jalan Wonorejo III 120, Surabaya	-7.27011	112.73220	7	
+Cv anugerah teknik abadi	Jalan Wonorejo III 120, Surabaya	-7.26747	112.72980	7	
+Arema teknik jkt ponorogo	jl kamukten rt01/02 karangan balong ponorogo jawa timur	-7.96175	111.44006	7	
+Arema teknik jkt ponorogo	jl kamukten rt01/02 karangan balong ponorogo jawa timur	-7.94757	111.45238	7	
+Teknik Informatika - ITN Malang	Jalan Raya Karanglo 2, Malang	-7.91450	112.65513	7	
+berdikari teknik ac	kronggen brati, Grobogan	-7.02785	110.90396	6	
+PT. Agung Nagasaki Teknik	Jalan Raden Saleh 5b, Surabaya	-7.25158	112.73489	6	
+Kapten Teknik	Unnamed Road Banggle, RT.03/RW.01, Kediri Kabupaten	-7.90429	111.97085	6	
+Teknik Industri Unirow Tuban	Jalan Manunggal 61, Tuban	-6.90689	112.08096	6	
+Pulaga Tekhnik - Spesialis AC Mobil	Jalan Raya Tuban-Semarang 3/1	-6.78987	111.92709	6	
+Pulaga Tekhnik - Spesialis AC Mobil	Jalan Raya Tuban-Semarang 3/1	-6.80270	111.93644	6	
+Pascasarjana Fakultas Teknik	Fakultas Ilmu Administrasi Universitas Brawijaya Gedung B, J, Malang Kota	-7.94830	112.61350	6	
+CV. MARGA JAYA Teknik	Jalan Pasar Lama 3, Pati	-6.71775	111.14239	6	
+"Fakultas Teknologi Industri UPN "Veteran" Jatim"	Jalan Rungkut Madya, Surabaya	-7.33441	112.78872	6	
+Arsy Vision Teknik	Malang Kabupaten	-7.99567	112.69205	6	
+Diamond Teknik AC - Probolinggo	Jalan WR. Supratman 3, Probolinggo	-7.75009	113.21978	6	
+PMB Fakultas Teknik Univ. Widyagama	Jalan Taman Borobudur 3, Malang	-7.93958	112.63580	6	
+Teko Teh Indonesia	Jalan Kepanjen 1, Grobogan	-7.12243	111.12833	6	c
+PT Anbira Permata Teknologi	Jl. Borobudur Agung Barat IX, Royal Borobudur Residence Blok, Malang Kota	-7.93250	112.63228	6	
+Gedung A8 Fakultas Teknik Unesa	Jl. Ketintang Baru No.89-A, Surabaya	-7.31753	112.72629	6	
+S1 Teknik Informatika Umaha	Jalan Raya Ngelom 30, Sidoarjo	-7.34804	112.68643	6	
+Laboratorium Informatika dan Komputer Teknik Elektro Universitas Brawi	Jalan Mt Haryono 167, Malang Kota	-7.95113	112.61259	6	
+Sinar Jaya Abadi Surabaya Bangunan Teknik Supplier, Retail dan Consult	Jalan Iris 4, Surabaya	-7.25307	112.74841	6	
+Sentra Teknik	Jl. Raya Trawas - Mojosari, Joho, Sekargadung, Kec. Pungging, Mojokerto Kabupaten	-7.50522	112.55772	6	
+Fakultas Teknobiologi Ubaya	Jln. raya kalirungkut, Surabaya	-7.32037	112.76275	6	
+Teknologi Pemeliharaan Pesawat Udara	Jalan Soekarno Hatta 9, Malang	-7.94348	112.62070	6	
+Tahu Tek ORI	Jl. Gayung Kebonsari No.133, Surabaya	-7.32913	112.72526	6	f
+Teknik Karya Bersama Pest Termite Control	RT.005/RW.001, Klutuk, Kramat Jegu, Kec. Taman, Kabupaten Si	-7.38495	112.63416	6	
+Teknik Omasae	Jalan Awikoen Madya 5, Gresik	-7.17928	112.64568	6	
+SMP Teknologi Informasi Al-Hidayah	Dsn.Rejeni, Mojokerto	-7.54905	112.53723	6	
+Teknisi Listrik Makassar	Surabaya	-7.31483	112.78098	6	
+CV. Anugerah Teknik Abadi	Jalan Simo Sidomulyo VII 50A, Surabaya	-7.26086	112.71436	6	
+SMK Teknologi Baitul Mu'minin	Jalan Ahmad Yani 1, Jember	-8.18598	113.51546	6	
+Mitra Teknik Kitchen Stenless	Jalan Raya Sumber Rejo 142, Surabaya	-7.22397	112.60342	6	
+Laboratorium Teknik Informatika UMM	Jalan Raya Tlogomas 246, Malang	-7.92139	112.59942	6	
+Peralatan las teknik surabaya	Jalan Jemursari 183, Surabaya	-7.32414	112.73962	6	
+Laboratorium Metrologi Industri Teknik Mesin Universitas Brawijaya	Studio Homeband Universitas Brawijaya, Jalan Mt Haryono 161, Malang	-7.95017	112.61298	6	
+Fakultas Teknik UNS	Jl. Ir. Sutami No.36 A, Surakarta	-7.56187	110.85390	6	
+Delta Teknik Persada	Jl Kh Mansyur Ledok Wetan, Bojonegoro	-7.14598	111.87811	6	
+SMK Tekstil Pandaan	Jl. Rambutan No.2, Pasuruan	-7.65383	112.70232	6	
+Podo Moro Teknik	Manyarsari RT 2 RW 4, Gunungsari, Dawarblandong, Mojokerto	-7.36034	112.41209	6	
+Service Kulkas AC dan Lain-lain Probolinggo - Global Teknik	Jl. Raya Tanjungrejo, Probolinggo	-7.72700	113.07530	6	
+PT Asean Teknologi Macindo	Pertokoan RMI, Jl. Ngagel Jaya Sel. No.14 blok l, Surabaya	-7.29680	112.76076	6	
+Sekolah Tinggi Teknologi Nurul Jadid	Agribisnis Nurul Jadid, Jalan Paiton 1, Probolinggo Kabupaten	-7.71129	113.49672	6	
+Mitra Abadi Teknologi	Jalan Laksamana Muda Adi Sucipto 383, Malang	-7.94819	112.65788	6	
+HETRI JAYA Teknik	Jalan Danau Paniai Utara 7, Malang	-7.97292	112.66525	6	
+Jaya Prima Teknik	Jalan Penghela 1, Surabaya	-7.24929	112.73669	6	
+Teknik Informatika Universitas Muhammadiyah Ponorogo	Ponorogo	-7.87711	111.49187	6	
+Bengkel Bubut Wahyu Teknik	Jl. Dharma Rakyat IV No.10, Surabaya	-7.25358	112.75702	6	
+Padepokan sholawat tekko dewe dewe	Jl. K.H. Ach. Marzuki No.22, Bangkalan	-7.02592	112.74365	6	
+Artomoro Multi Teknik	Jalan Mayjen Sungkono No.143, Ruko Darmo Galeria Center Blok, Surabaya	-7.29298	112.72361	6	
+Balai Teknik Air Minum	Wiyung, Surabaya	-7.31471	112.69447	6	
+Prodi Teknik Informatika UMK	Kudus	-6.78483	110.86593	6	
+Jaya sena teknik	Malang	-7.94137	112.75201	6	
+PT. Delta Merlin Dunia Tekstil 2	Karanganyar	-7.50804	110.91514	6	
+RicherLink Teknologi Indonesia	NWL Blok NK 05-28, Surabaya	-7.26463	112.80135	6	
+CV. Wahyu Mandiri Teknik	Jl. Raya Wates, Sidoarjo	-7.49754	112.68887	6	
+CV.Airlangga Jaya Teknik	Jalan Ratu Ayu 71, Sidoarjo	-7.36630	112.71426	6	
+Sekolah Tinggi Teknik Pati	Pati	-6.71128	111.05733	6	
+Diploma Teknik Sipil ITS Surabaya	Jalan Menur 85B, Surabaya	-7.28825	112.76794	6	
+RAM NU 07 Assyafi'iyah Tekung	RT.16/RW.05, Lumajang	-8.17714	113.28718	6	
+Gitech Consultant - PT DNA Mitra Teknik	Jalan Gubeng Kertajaya I C 19, Surabaya	-7.27564	112.75120	6	
+CV Maheswari Teknik Jaya	Makam Islam Dusun Beciro, Jl. Sidopurno No.RT 06, RT.06/RW.0, Sidoarjo	-7.41717	112.70039	6	
+Fakultas Teknik Universitas Wahidiyah	Ponpes Kedunglo, Jalan KH Wachid Hasyim, Mojoroto, Kediri Kota	-7.82651	112.00805	6	
+Amanah Teknik Konsulindo	Jalan Karah Indah II 24, Surabaya	-7.31454	112.71984	6	
+Prodi Teknik Informatika UMK	Kudus	-6.80523	110.88281	6	
+Nur teknik pasuruan	jl. surabaya-malang km.41 Damean Kepulungan Gempol, Pasuruan	-7.61959	112.68612	6	
+Fakutas Magister Teknik SipiL UNTAG	Jalan Semolowaru 45, Surabaya	-7.29800	112.76700	6	
+Bakso & Mie Ayam Teko	Jalan Honggokusuman 38, Grobogan	-7.18914	111.10693	6	f
+Lab. Mekanika Tanah Teknik Sipil Univ. Brawijaya	Jalan M.T. Haryono, Malang Kota	-7.94927	112.61359	6	
+Alat teknik Ponorogo	Jl. Barito No.3, RT.3/RW.2, Ponorogo	-7.85282	111.49603	6	
+Spesialis Sumur Bor , Surya Teknik Spesialis	Jalan Solo-Sragen 11	-7.46560	110.89856	6	
+Sumo Jaya Teknik Malang	Jl. Lembayung No.79a, Malang Kota	-8.00424	112.63448	6	
+Sumo Jaya Teknik-workshop	Jalan Lembayung 80, Malang	-8.00385	112.63553	6	
+Teknik Industri Umaha	Jl. Raya Ngelom Megare, Sidoarjo	-7.34935	112.68880	6	
+Cv Utama Karya Teknik	Jalan Tenggumung Karya Lebar 1, Surabaya	-7.22423	112.75574	6	
+PT Angkasa Mulya Teknik	Jl. Kedung Doro No.157, Surabaya	-7.26460	112.73092	6	
+TAHU TEK MBAH SMAR 2 Madiun	Jalan Taman Asri 10, Madiun	-7.66658	111.87593	6	f
+PT. Eleska Hakit » Jasa Sertifikasi Tenaga Teknik Pembangkit Listrik	Surabaya	-7.26213	112.77649	6	
+Teknik Informatika - ITN Malang	Jalan Raya Karanglo 2, Malang	-7.91672	112.63386	6	
+Universal Multi Teknik	Gg. X Jl. Patimura No.18, Malang Kota	-7.97273	112.63575	6	
+Surabaya Jaya Teknik	Jalan Gunung Anyar Jaya I 82, Surabaya	-7.33793	112.79774	6	
+Teknik Industri Maritim UNIBA Madura	Jalan Raya Lenteng 10, Sumenep	-7.01156	113.82787	6	
+PT. Mulia Teknologi Utama	Jalan Delta Sari Indah 27, Sidoarjo	-7.36463	112.73454	6	
+Gedung B Fakultas Teknologi Pertanian	Jl. Veteran, Malang Kota	-7.95337	112.61501	6	
+Teknik Industri Unhasy Tebuireng jombang	Jalan Irian Jaya 55, Jombang	-7.60824	112.23885	6	
+Putra Teknik	Jalan KH Hasyim Asyari, Banyuwangi	-8.35996	114.15987	6	
+Surya Pratama Teknik	Jalan Gelang 61, Sidoarjo	-7.49593	112.65289	6	
+Jurusan Teknik Mesin	Jl. Taman Agung No.1, Malang Kota	-7.96966	112.60985	6	
+Samijoyo Motor & Teknik	Jln. Taman Suci - barat pasar wonokerto - Bantur - Malang 65, Malang Kabupaten	-8.23857	112.60175	6	
+Tekad Jaya. UD	Jalan Kedung Doro 92, Surabaya	-7.26568	112.73029	6	
+Berkah Teknik Pendingin	BELAKANG KECAMATAN NGULING,FENDIK AC, Pasuruan	-7.71640	113.06693	6	
+Mitra Jaya Teknik	Jalan Bulak Banteng Baru 1, Surabaya	-7.21616	112.76286	6	
+Fakultas Teknik Sipil dan Perencanaan	Kampus ITS Sukolilo, Surabaya	-7.28995	112.77895	6	
+Fakultas Teknik Universitas Tribhuwana Tunggadewi	Universitas Tribhuwana Tunggadewi, Malang	-7.93273	112.60023	6	
+Service AC area Nganjuk Kediri dan Jombang sumber makmur teknik	Nganjuk	-7.63549	112.09634	6	
+Pabrik Tekstile Kasrie. PT	Jalan Slompretan 26, Surabaya	-7.24056	112.74083	6	
+Setya Teknik Aircond	Jl. Akim Kayat GG 7E No.5, Gresik	-7.15925	112.64884	6	
+PT. Dlopo Jaya Teknik	Jl. Joyoboyo Gg. Dahlia, Kediri Kabupaten	-7.79906	112.03770	6	
+Saluran Tekung	Lumajang	-8.20001	113.29527	6	
+Teknik Informatika	Jalan Gajayana 50, Malang	-7.95314	112.60736	6	
+Perdana Teknik	Jl. Dhoho No.39, Kediri Kota	-7.81563	112.01381	6	
+Museum Teknoform	Kedung Baruk VI 98, Surabaya	-7.31243	112.77557	6	
+Denka Teknik - Servis AC Jombang	Jalan Bali 41b, Jombang	-7.56195	112.23244	6	
+Teknik Elektro STTS	Jl. Ngagel Jaya Tengah No.73-77, Surabaya	-7.29161	112.75903	6	
+Berkah Rizqi Teknik	Desa Pelem watu\n, Gresik	-7.27576	112.58173	6	
+SAE Teknik Jombang	Jl. Raya arimbi .Dsn. Mutersari Ds. Ngrimbi kec. Bareng, Jombang	-7.64671	112.32491	6	
+Apotek Tekong	Jl. Diponegoro No.115, Jember	-8.27514	113.37080	6	h
+Gedung 4 Fakultas Teknik UNS	Kampus, Surakarta	-7.56146	110.85358	6	
+Teknik Geoinformatika ITN Malang	Jalan Bendungan Sigura Gura 2, Malang	-7.95824	112.61214	6	
+Teko'o Community Cafe	Jalan Bungur 37, Malang	-7.95136	112.63146	6	c
+Jaya Teknik Ac	Jl. Raya Rungkut Tengah No.52, Surabaya	-7.33335	112.76858	6	
+Galaxy Teknik	Jalan Sidopekso 16, Banyuwangi	-8.20891	114.37392	6	
+cahaya_teknik_nusantara	Jalan Taman Aloha 4 3, Sidoarjo	-7.36983	112.70332	6	
+Service Ac Pradana Teknik	Dsn.Bendil, RT.21/RW.09, Trenggalek	-8.10411	111.73030	6	
+Kantor Desa Tekung	Jl. Raya Tukum, Lumajang	-8.17701	113.28378	6	
+Teknik Geoinformatika ITN Malang	Jalan Bendungan Sigura Gura 2, Malang	-7.95766	112.60689	6	
+Lab Komputer TC 4 Jurusan Teknik Informatika	Jalan Kalirungkut, Surabaya	-7.32325	112.76815	6	
+Teknik Komputer UMLA	Jl. Plalangan No.KM, RW.02, Wahyu, Plosowahyu, Kec. Lamongan	-7.12469	112.42281	6	
+Bengkel Las Royal Teknik Ledok Kulon Bojonegoro	Jalan Letda Suradji 188, Bojonegoro	-7.14242	111.87199	6	
+CV Sahabat Teknik Nusantara	Jalan Sidodadi, Sidoarjo	-7.38441	112.64172	6	
+Berkah Rizqi Teknik	Desa Pelem watu\n, Gresik	-7.26652	112.58578	6	
+Cv.Gunojoyo Teknik	Blitar	-8.12068	112.20323	6	
+Bengkel Ratno Duta Teknik 99	Kediri Kabupaten	-7.72846	112.21873	6	
+Filantropis Teknologi Indonesia	Jalan Terusan Batubara 5, Malang	-7.94750	112.65417	6	
+Pt. Kasana Teknindo Gemilang - Surabaya	Jl. Raya By pass Juanda, RT.20/RW.06, Sidoarjo	-7.38089	112.74660	6	
+PT. Teknika Indo Maritim	Griya Taman Sari 6, Sidoarjo	-7.36670	112.77497	6	
+TEKO Teras Kodim Sumenep	Jl. Kesatrian sebelah barat Kodim, Sumenep	-7.00905	113.85966	6	f
+Sarana Teknik Wiratama PT	Jalan Ngagel Jaya Utara 87, Surabaya	-7.28930	112.75742	6	
+Tekil Sembukan Sidoharjo	Tekil Sembukan Sidoharjo, Wonogiri	-7.89235	111.04716	6	
+Fakultas Teknik Universitas Muhammadiyah Malang	Jalan Raya Tlogomas 246, Malang Kabupaten	-7.92136	112.59731	6	
+UD.Fajar Jaya Teknik Mesin	Jalan Hasyim Ashari 24, Jombang	-7.55942	112.23502	6	
+Tekad Maju	Jalan Kalimas Baru 19-C,Perak Timur,Pabean Cantikan, Surabaya	-7.21038	112.73649	6	
+Teknik Industri UPN "Veteran" Jatim	Jl. Raya Rungkut Madya Gunung Anyar Surabaya	-7.27412	112.74668	6	
+Teknik Industri UPN "Veteran" Jatim	Jl. Raya Rungkut Madya Gunung Anyar Surabaya	-7.33120	112.77386	6	
+Prodi Teknik Informatika UMK	Kudus	-6.78457	110.86442	6	
+Alat Teknik Kita	Ruko RMI, Jl. Ngagel Jaya Selatan No.24 Blk F, Surabaya	-7.29487	112.76112	6	
+Cat Aksritex Cat Tekstil Berkualitas	Jalan Raya Klagen 27, Sidoarjo	-7.40060	112.59109	6	
+Niaga Sejati Teknik Pendingin Banyuwangi	Jalan Sidopekso 15, Banyuwangi	-8.20675	114.37524	6	a
+Andal Teknik	Jl. Sukowati No.457, Sragen	-7.42018	111.03616	6	
+Service Lift & Maintenance Lift - Adi Teknik Multi	Jalan Raya Waru 55A, Sidoarjo	-7.35827	112.68182	6	
+Auditorium Jurusan Teknik Industri ITS	Departemen Teknik Industri FTI ITS, Surabaya	-7.28352	112.79746	6	
+Integra Teknologi Solusi	Jalan Medokan Asri Tengah II 16, Surabaya	-7.32641	112.79269	6	
+Bengkel Bubut RESTU JAYA Teknik	JL raya Kepuhrejo - Ngantru - TULUNGAGUNG	-8.06444	111.98473	6	
+Teknik Solution	workshop.babatan rt10.rw03 panjunan sukodono, Sidoarjo	-7.38429	112.67590	6	
+Star jaya teknik servis ac ruang dan ac mobil	Surakarta	-7.55091	110.85492	6	
+Aries Teknik Pasuruan	Jalan Hangtuah Gang 13A No. 11-15, Ngemplakrejo, Purworejo P, Pasuruan	-7.63327	112.91399	6	
+Han Teknik Bengkel	Jalan Petemon Timur 1, Surabaya	-7.26830	112.72327	6	
+Teknik Industri Unhasy Tebuireng jombang	Jalan Irian Jaya 55, Jombang	-7.53387	112.23167	6	
+Unit Pelaksana Teknis Llaj Malang	Jalan Mondoroko, Malang	-7.91500	112.65567	6	
+PT. Naufal Teknologi Indonesia	Dusun Sumberlanas Barat, Rt/Rw 002/018, Desa Harjomulyo, Kec, Jember	-8.26257	113.81488	6	
+Teknik Informatika	Jalan Gajayana 50, Malang	-7.94624	112.60898	6	
+PT Imersa Solusi Teknologi	Jalan Baron 1, Nganjuk	-7.60560	112.05779	6	
+CV. Anugerah Bintang Jaya Teknik	Jalan Sultan Iskandar Muda 36, Surabaya	-7.22545	112.74249	6	
+UD.Fajar Jaya Teknik Mesin	Jalan Hasyim Ashari 24, Jombang	-7.56028	112.23647	6	
+Lab Konversi Energi Teknik Mesin UTM	Jalan Raya Telang, Perumahan Telang Inda, Kecamatan Kamal, B	-7.12656	112.72194	6	
+Delta Abadi Teknik	weduni deket Lamongan, Indonesia	-7.10826	112.39818	6	
+Fakultas Teknologi Pertanian Universitas Jember	Kpri Universitas Jember, Jalan Kalimantan 27	-8.16271	113.71910	6	
+Bengkel Jaya Teknik Las	Blitar	-8.11667	112.21700	6	
+"Warung "Teko""	Jalan Gajahbendo 56, Pasuruan	-7.59823	112.77859	6	f
+CV. KARYA USAHA Teknik	Jalan Wonorejo III 44, Surabaya	-7.27064	112.73325	6	
+Warkop TEKO	Tanon (timur HUKO), Tulungagung	-8.03912	111.91187	6	c
+CV. Vony jaya teknik	Jl. Raya Sukodono, RT.03/RW.01, Sawo, Sukodono, Kec. Sukodon	-7.39427	112.67377	6	
+Anugerah Jaya Teknik	Semarang St, Surabaya	-7.24982	112.73159	5	
+Xeno Persada Teknologi	Jl. Tenggilis Mejoyo Sel. XI No.4, Surabaya	-7.32237	112.75854	5	
+Lab. Konstruksi dan Kekuatan Teknik Perkapalan ITS	Surabaya	-7.28072	112.78961	5	
+CV Inovasi Mesin Tekindo	Jalan Argomulyo 20, Malang	-7.98505	112.62414	5	
+Alden Teknik Kediri	Jl. Halmahera No.20, RT.02/RW.12, Kediri Kabupaten	-7.78751	112.19507	5	
+PUTRA Teknik	Jalan Jendral a Yani 137, Ponorogo	-7.91235	111.47002	5	
+Gedung B Teknik Elektro Universitas Brawijaya	Jl. MIPA Brawijaya, Malang Kota	-7.95098	112.61253	5	
+Tahu Tek Depan Pom Bensin Kamal	Jl. Trunojoyo, Bangkalan	-7.15689	112.71769	5	f
+Plasa teknik perkapalan ITS	Jalan Teknik kimia ITS, Surabaya	-7.28186	112.79593	5	
+Kursus Teknisi Laptop Di Indonesia	Jalan Pamenang 2, Kediri Kabupaten	-7.77181	112.08720	5	
+Teknik Elektronika Industri (ELIND)	jl. kuntulan, Banyuwangi	-8.21974	114.34858	5	
+Digral Teknik (Mesin Cacah Rumput Murah, Mesin Pertanian Peternakan, C	RT.01/RW.01, Gresik	-7.32593	112.57519	5	
+Information Systems Department, Institut Teknologi Sepuluh Nopember	Jl.Raya ITS Surabaya	-7.27842	112.79213	5	
+Teknik Mekatronika Poltekom	Graha Tlogowaru 4, Malang	-8.03971	112.66515	5	
+Teknik Informatika UWP	Jalan Raya Benowo 1, Surabaya	-7.23498	112.61120	5	
+Teknik Informatika UWP	Jalan Nuri Raya 1, Surabaya	-7.25487	112.64709	5	
+Fakultas Teknik UNMUH Ponorogo	Ponorogo	-7.84685	111.52415	5	
+Lembaga Teknologi Mahasiswa Islam Surabaya	Jalan Nginden 6 84, Surabaya	-7.30205	112.76781	5	
+Alfatih Indo Teknologi	Jln KH Maskur No.27, Blitar	-8.08312	112.02245	5	
+Bengkel Las Besi Stainless Berkah Jaya Teknik	Jalan Perumahan Pesat Gatra 52, Banyuwangi	-8.23020	114.34684	5	
+Mading Biru Fakultas Teknik	Jalan M T Haryono, Malang Kota	-7.94926	112.61338	5	
+Mitra Jaya Teknik	Jalan Bulak Banteng Baru 1, Surabaya	-7.21622	112.76425	5	
+Sumber Teknik Indonesia	Jalan Dupak Timur 2 65, Surabaya	-7.24521	112.72804	5	
+Teknologi Pangan UPN "Veteran" Jawa Timur	Jl. Raya Rungkut Madya Surabaya 60294, Indonesia (031) 879 3	-7.31761	112.75096	5	
+Gedung Teknik Indosat Sby	Jalan Kayoon, Surabaya	-7.27139	112.74518	5	
+Rektorat Institut Teknologi Sepuluh Nopember	Jalan Taman Teknologi, Surabaya	-7.33318	112.77673	5	
+Departemen Teknik Kimia Industri	Surabaya	-7.27888	112.79239	5	
+Juragan Karya Digital Teknologi	Jalan Perumahan Sobo Indah Permai 6, Banyuwangi	-8.23825	114.37157	5	
+Jayatama Teknik	Jl. Palem 1 / TC-32, Pertokoan Pondok Candra Indah, Surabaya	-7.34017	112.76793	5	
+Total Teknik	Jl. H. Agus Salim No.67, Madiun	-7.63387	111.51730	5	
+Teknik Kendaraan Ringan - Otomotif SMK MIGAS CEPU	Mentul Indah, Blora	-7.15000	111.58299	5	
+PT. Uniagri Prima Teknindo	Jalan Wolter Monginsidi 26, Jember	-8.21010	113.71489	5	
+Teknisi kacafilem	Blitar	-8.14210	112.15739	5	
+Galeri Digral Teknik	Ds. Ngepung, RT.01/RW.01, Kec. Kedamean, Gresik	-7.32808	112.57430	5	f
+Teknik Elektro Universitas Surabaya	Jl. Tenggilis Mejoyo, Surabaya	-7.32246	112.76774	5	
+PT Tiga Sahabat Teknik	JL RAYA BRAWIJAYA No.805 RT03, RW.08, Blitar	-8.23284	112.18123	5	
+Surya Teknik Weldshop	Bojonegoro	-7.14822	111.87460	5	
+Adi Teknik Surabaya	Jalan Jemur Andayani 50, Surabaya	-7.33296	112.74047	5	
+Adi Teknik Surabaya	Jalan Jemur Andayani 50, Surabaya	-7.32865	112.74116	5	
+Institut Teknologi dan Bisnis	Jalan Diponegoro 67, Sampang	-7.20940	113.25658	5	
+Stasiun Tekaran	Wonogiri	-7.77673	110.89401	5	
+CV Bhuztan Teknik Sandhika	Jl. Ketintang Baru II No.KAV 7, Surabaya	-7.31423	112.72977	5	
+Fakultas Teknik Universitas Jember	Bondowoso	-8.00772	113.78143	5	
+PT Biro Teknik Sinar Baru	Jl. Kutisari No.26, Surabaya	-7.32955	112.74424	5	
+Mandiri Teknik	Kedung Rawan, Sidoarjo	-7.53323	112.64617	5	
+UPT Pendidikan Kecamatan Tekung	Jl. Lumajang - Jember No.22	-8.16228	113.26154	5	
+Kalam Teknik Elektro ITS	Elektro ITS | Sukolilo Surabaya | Jawa Timur | Indonesia	-7.29233	112.80178	5	
+Buana Jaya Teknik	Jalan Delima 4, Sidoarjo	-7.36785	112.70573	5	
+Teknik Elektro Links	Jalan Laksda Adi Sucipto 18, Malang	-7.94474	112.65102	5	
+Elisha Tekstil	Jl. Kapi Minda No.21 10A No, Keduyo, Mangliawan, Kec. Pakis,, Malang Kabupaten	-7.96374	112.66389	5	
+Atma Karya Teknik	Mojokerto Kabupaten	-7.52331	112.55747	5	
+Jaya Abadi Teknik	Malang	-8.01124	112.63248	5	
+Andaro Teknik	Jalan Sunandar Priyo Sudarmo 76, Malang	-7.95658	112.64447	5	
+Sekolah Tinggi Teknologi Cahaya Surya	Jalan Kyai Mojo 23, Kediri Kota	-7.81916	112.01112	5	
+GAJAH MADA TEKNIK Specialist Mesin Las	Jl. Manukan Tama, Surabaya	-7.26234	112.66718	5	
+Plaza Teknik Kimia ITS	Jalan Teknik Kimia, Surabaya	-7.28180	112.79417	5	
+Kawulo Teks	Jl. Tanjung Bungah, RT15A RW06, Bungah, Gresik	-7.05524	112.56936	5	
+Fakultas Sains dan Teknologi UYR Rembang	Jl. Raya Rembang–Pamotan KM 04 Rembang, Jawa Tengah	-6.76375	111.48744	5	
+Teknisi Komputer area mojokerto dan sekitarnya	Perum Graha Bhinneka Fortuna Blok D-20, Ngingas, Ngastemi, B	-7.51662	112.49718	5	
+Surya Teknik Abadi	Sidoarjo	-7.45456	112.70937	5	
+Teknik UNS	Jl. Ir. Juanda, Surakarta	-7.56042	110.85543	5	
+Teknik Metalindo Pratama	Jalan Raya Cangkir 97, Gresik	-7.34889	112.61369	5	
+Teknik Sipil UNEJ	Jember	-8.15795	113.70242	5	
+PT Ohtomi Teknologi Indonesia	Sidoarjo	-7.35737	112.77129	5	
+Balai Besar Teknik Kesehatan Lingkungan dan Pemberantasan Penyakit Men	Jalan Sidoluhur 12, Surabaya	-7.24151	112.73203	5	
+Mandiri Jaya Teknik	Kediri	-7.98952	112.08861	5	
+Surya alam teknik	Gresik	-7.37295	112.58958	5	
+Sekolah Tinggi Teknik Malang	Jalan Soekarno Hatta 19, Malang	-7.85484	112.67909	5	
+Teknisi Elektronik	Jalan Simo Pomahan V 5/41, Surabaya	-7.26729	112.70608	5	
+Bengkel Las Raja Wali Emas Teknik Surabaya	Jl. Gadel Timur ll No. 19B, RT. 09 / RW. 06, Karangpoh, Tand, Surabaya	-7.26909	112.67796	5	
+Gedung Teknik Informatika ITS	Surabaya	-7.29196	112.71282	5	
+Teknik Geodesi	Jl. Bend. Tangga No.4, Malang Kota	-7.95846	112.61199	5	
+Teknik Listrik Smkn 5 Surabaya	Jalan Prof Dr Mustopo 169, Surabaya	-7.26659	112.76910	5	
+Institut Teknologi Pembangunan Surabaya	Surabaya	-7.27562	112.71168	5	
+PT. Mitra Data Teknik	Jalan Kejawan Putih Tambak 68, Surabaya	-7.27814	112.80233	5	
+Magister Teknik Industri UK Petra	Jalan Siwalankerto 121, Surabaya	-7.33882	112.73271	5	
+Teko	HR muhammad, Surabaya	-7.28247	112.68630	5	f
+Unit Pelaksana Teknis Dinas	Jalan Penawangan-Sedadi 12, Grobogan	-7.01667	110.91701	5	
+Tekiro Kediri	Jalan Kili Suci 74, Kediri	-7.82842	112.01720	5	
+Tempat Magang Teknik Informatika	Taman Bandara Regency 4, Malang	-7.94660	112.72079	5	
+Teknologi Industri Pertanian UWKS	Jl Dukuh Kupang XXV, Surabaya	-7.28370	112.71314	5	
+UD Fajar Jaya Teknik	Jl. KH. Hasyim Asyari I No.25, Jombang	-7.55878	112.23373	5	
+Linda teknik	Jl. Raya Talang Agung No.85, Malang Kabupaten	-8.12815	112.55230	5	
+Setia Sentosa Teknik	Jalan Mojo Kidul, Surabaya	-7.26416	112.76428	5	
+Teko	HR muhammad, Surabaya	-7.28339	112.68890	5	f
+Tahu tek mbh Randu	Jl. Randu No.45, Surabaya	-7.22722	112.76336	5	f
+Teknik Industri Unira	Jalan Raya Panglegur 5, Pamekasan	-7.19202	113.47710	5	
+Agung Teknik UD	Surabaya	-7.32550	112.73729	5	
+Institut Teknologi Nasional Malang	Jalan Bendungan Sigura Gura 2, Malang	-7.95745	112.60706	5	
+Toko Surya Teknik	Jalan Kendang Sari Industri 28, Surabaya	-7.32637	112.75401	5	
+Asem Gedhe Teknik	JL Asem Gedhe Sidorejo,Wungu,Madiun	-7.66193	111.53693	5	
+Bengkel Las Kurnia Teknik	Besuki sidomekar kec semboro, Jember	-8.22523	113.46649	5	
+Surabaya teknik abadi	SURABAYA	-7.26075	112.68877	5	
+Sumber Teknik Gresik	Jln. R.E. Martadinata ( depan pelabuhan Jasatama), Gresik	-7.14737	112.65332	5	
+Khadijah Teknik	Jl. Panglima Sudirman No.89, Malang Kabupaten	-8.11073	112.57674	5	
+Teknik Metalindo Pratama	Jalan Raya Bambe 4, Gresik	-7.36051	112.64291	5	
+Kursus Autocad dan Sketchup Gambar Teknik Bangunan Siap Kerja	Jalan Ki Ageng Gribig H/1, Malang	-7.98466	112.65826	5	
+Serba Ada Teknik - Jember	Jalan Wijaya Kusuma 46, Jember	-8.16570	113.70296	5	
+Gedung A7 Fakultas Teknik Mesin UNESA	Ketintang, Sidoarjo	-7.36404	112.73991	5	
+Ramagloria Sakti Tekstil Industri	Jl. Embong Trengguli No.22, Surabaya	-7.26494	112.74384	5	
+Institut Teknologi dan Bisnis Nazhatut Thullab Al-Muafa Sampang	Jalan Diponegoro 56, Sampang	-7.20940	113.25658	5	
+Fikri Teknik Air Conditiner	Surabaya	-7.25690	112.71705	5	
+Indo Permata Teknik	Surabaya	-7.25562	112.76465	5	
+CV Jaya Rizky Teknik	Jalan Uka III 45, Surabaya	-7.25103	112.63544	5	
+Lab Jaringan dan Troubleshooting Teknik Informatika	Jl. Raya Panglegur No.Km 3,5, Pamekasan	-7.19202	113.47710	5	
+Warkop TEKO	Tanon (timur HUKO), Tulungagung	-8.06667	111.89999	5	c
+Pt.Java Fortuna Teknik	Jalan Kedung Kinter 7 11, Surabaya	-7.26433	112.73389	5	
+Gedung B Teknik Elektro Universitas Brawijaya	Jalan Mayjend Haryono 167, Malang	-7.94547	112.61237	5	
+Teko Menanggal	Jalan Cipta Menanggal VI 36, Surabaya	-7.34094	112.72057	5	
+Tahu Telur / Tahu Tek Bu Farida	Ruko taman gapura blok F - 6, Surabaya	-7.28835	112.65522	5	f
+PT Multi Teknologi Sejahtra	Jalan Keputran 67, Surabaya	-7.27657	112.74333	5	
+Hero Tekstil	Jl. Kutisari Utara III No.13, Surabaya	-7.33335	112.74757	5	
+Masjid Alumni Fakultas Teknik Universitas Sebelas Maret	Jalan Ir Sutami 36, Surakarta	-7.56402	110.85571	5	
+PT Irianto Jaya Teknik pabrik pisau rotary traktor cap GAJAH	Jl. Bandulan No.93, Malang Kota	-7.98314	112.60681	5	
+Edi Jaya Teknik	Jalan Setro Baru Gg10 No. 50, Surabaya	-7.24781	112.77174	5	
+Garuda Teknik	Jalan Pemuda No 27-31 WTC Lantai 2 R 214-, Jalan Raya Malang	-7.26296	112.74786	5	
+TEKO TERUS	PERUM GRAND KAUMAN ASRI jl.kauman asri (setelah polsek pakal, Surabaya	-7.23541	112.60993	5	f
+UD. Menara Teknik	Jl. Ponorogo - Trenggalek No.km 7	-8.04578	111.65444	5	
+PT. Darma Teknik Industri	Jl. Teuku Umar Prsl No. 221 RT.011 RW.002 Kaliboto Lor – Jat	-8.13824	113.22707	5	
+Citra Silk Tekstiles	Jalan Syarif al Qodri 35, Malang	-8.00260	112.61585	5	
+Akademi Teknik dan Keselamatan Penerbangan Surabaya	Surabaya	-7.21303	112.77795	5	
+Bengkel Las Aisyah Teknik Stell	Jl. Ngagel Tama No.45, Surabaya	-7.29066	112.75788	5	
+Laboratorium Rekayasa Akustik dan Fisika Bangunan Teknik Fisika ITS	Jalan Teknik Industri Gedung E Teknik Fisika ITS, Surabaya	-7.26896	112.75858	5	
+Sinar Jaya Teknik	Pelemwatu Kel., Menganti, Gresik, Indonesia	-7.27576	112.58173	5	
+As Jaya Teknik	Jl Suronoto Gg 3 no 54 Batangsaren kec. Kauman, Tulungagung	-8.05260	111.88351	5	
+Teknologi Pangan UPN "Veteran" Jatim	Jalan Raya Rungkut Madya, Gunung Anyar, Surabaya	-7.33258	112.79000	5	
+Tahu Tek Cak Sodiq	Jl. Wijaya Kusuma No.86, Sidoarjo	-7.46457	112.72473	5	f
+Arena Teknik Pompa	Jalan Mayjen Yono Suwoyo 2, Surabaya	-7.28540	112.68132	5	
+Nagasaki Teknik	Jalan Raden Saleh 5b, Surabaya	-7.25100	112.73312	5	
+D'Garage Teknik	dsn.karanganyar Rt.01 Rw.04 ds.Gemboangan Kec.ponggok, Blitar	-8.06722	112.11146	5	
+Jasa Geolistrik Sondir Boring - PT Geo Inti Teknologi	Perumahan Tas 48, Sidoarjo	-7.46952	112.64973	5	
+Multi teknika servis kulkas ac mesin cuci	Trenggalek	-8.05391	111.71717	5	
+Pujangga Teknik	Malang Kabupaten	-8.28823	112.40059	5	
+Oetra Teknik	RT.01/RW.01, Pasuruan	-7.62527	112.71082	5	
+Fakultas Teknik	Jalan Slamet Riyadi, Indonesia, Jember	-8.14955	113.72060	5	
+Teknik Listrik SMK N 1 Cerme Gresik	Desa Cerme Kidul Kecamatan Cerme, Gresik	-7.20400	112.57394	5	
+Dimensi Teknik Toko	Jalan Usman Sadar 27, Gresik	-7.15390	112.65059	5	
+Arena Teknik Pompa	Jl. Mayjend Yono Suwoyo No.2 G, Pradahkendal, Kec. Dukuhpaki	-7.28629	112.68044	5	
+Mandiri Jaya Teknik	Kediri	-7.97852	112.03278	5	
+Tekada Villa	Jl. Raya Songgoriti No.28A, Batu	-7.86631	112.49413	5	
+Titin Indah Teknik	Jalan Tawangsari 2, Sidoarjo	-7.34962	112.68085	5	
+Fakultas Teknik Industri UPN Jawa Timur	Rungkut Madya, Surabaya	-7.32896	112.78297	5	
+Hash Rekayasa Teknologi	Jl. Bantaran Barat III No.28, Malang Kota	-7.94830	112.63313	5	
+PT Waru Teknikatama's Lover	Perumahan Unimas Garden 18, Sidoarjo	-7.36251	112.72530	5	
+Tahu Tek GKB	GKB, Jl. Jawa No.58, Gresik	-7.15134	112.61450	5	f
+Jaya Teknik	Jalan Rajawali 4, Surabaya	-7.33398	112.76900	5	
+Balai Teknik Perkeretaapian Wilayah Jawa Bagian Timur	Surabaya	-7.29025	112.73290	5	
+Fakultas Teknologi Pertanian	Ketawanggede, Jl. Veteran, Malang Kota	-7.95238	112.61490	5	
+PT. Adika Atmaja Teknik	Kebraon Asri 24, Surabaya	-7.24235	112.73502	5	
+PT. DES Teknologi Informasi Kota Madiun - Internet / Software	Jalan Sambirejo 1, Madiun	-7.62353	111.52341	5	
+Proditing Tempat Magang Mahasiswa Teknik Informatika di Probolinggo	Jalan Raya Sebaung, Krajan 2/6, Sebaung, Gending, Probolinggo	-7.81338	113.31713	5	
+inovasi teknik	rt 09 rw 02 desa betekkec/kab.madiun	-7.62775	111.51759	5	
+Sekolah Tinggi Teknik Pomosda	Nganjuk	-7.61771	111.87926	5	
+Gondrong Teknik	Jalan Trunojoyo, Songgokerto, Kec. Batu	-7.86595	112.50526	5	
+Kanopi, Pagar Rumah, Konstruksi Atap, Harmonika " Bengkel Las Bina Tek	Dsn.Ngampel Rt.8/Rw.6, Ds.Joho, Kec.Kalidawir, Tulungagung	-8.17606	111.94592	5	
+Teknologi Industri Pertanian UNIDA Gontor	Jln. Raya Siman KM 6 Siman, Ponorogo	-7.87112	111.46135	5	
+Masjid Teknik	Kentingan, Surakarta	-7.56164	110.85374	5	m
+Smks Teknologi Pertanian Qodiriyah Sulaimaniyah Singosari	Kreweh-Gunungrejo-Singosari, Malang Kabupaten	-7.86660	112.63519	5	
+Tahu tek cak zudi moro	Gresik	-7.25105	112.56061	5	f
+bengkel setia jaya teknik	jln ploso v tambak Sari surabaya	-7.25111	112.76282	5	
+Dermaga Teknik Banyuwangi	Jl. Raya Banyuwangi Situbondo, Lkr. Kp. Baru, Bulusan, Kec. 	-8.14586	114.40095	5	
+Irianto Jaya Teknik	Malang	-7.98314	112.60681	5	
+Teknik Kimia ITN Malang	Jalan Bendungan Sigura Gura 2, Malang Kota	-7.95564	112.60757	5	
+Teknika Perkakas	Jalan Bukit Palma 11, Surabaya	-7.25216	112.63300	5	
+Lab. Beton Teknik Sipil	ITS, Surabaya	-7.28205	112.79155	5	
+Mandiri teknik	Jl. Abdul Rahman Saleh No.6A, Trenggalek	-8.04653	111.71407	5	
+UD. Naga teknik	Jl. Pesucen, Banyuwangi	-8.16791	114.33191	5	
+Program Studi Teknik Arsitektur UIN Malang	Jalan Gajayana 50, Malang Kota	-7.95093	112.60705	5	
+PT Mitra Usaha Perkasa Teknik	Jl. Raya Siwalanpanji No.34, Sidoarjo	-7.43328	112.73147	5	
+Gedung A5 Fakultas Teknik Universitas Negeri Surabaya	Jalan Ketintang, Surabaya	-7.31614	112.72685	5	
+UD Kencana Sakti Teknik	Pertokoan Raden Saleh Permai, Jl. Raden Saleh No.29 Kav. 3, Surabaya	-7.25100	112.73327	5	
+Sinar Berkah Teknik	Jalan S. SUKOWATI, Ponorogo	-7.94155	111.48360	5	
+Solo Teknik Arya Putra Spesialis Servis AC Mobil	Jalan Raya Solo - Tawangmangu KM 9.5, Karanganyar	-7.57855	110.90328	5	
+Fakultas Teknik Sipil and Perencanaan	Dukuh menanggal, Surabaya	-7.34412	112.72253	5	
+Dita Teknik UD	Jalan Kalibutuh 71, Surabaya	-7.25552	112.72347	5	
+Tahu Tek&Tahu Telor 02	Jalan Raya Tenggulunan, Sidoarjo	-7.46859	112.70793	5	f
+Tahu Tek Pak Gendut	Jl. Pd. Jati, Sidoarjo	-7.44744	112.70223	5	f
+PT. Harapan Jaya Abadi Teknik	Jl. Tenaga Baru 3 No.15, Malang Kota	-7.94706	112.65028	5	
+CV. Empat Jaya (TOKO ALAT TEKNIK)	Jl. Raya Dupak No.152 A, Surabaya	-7.24492	112.72341	5	

@@ -1,0 +1,62 @@
+Fakultas Kedokteran UNAIR	Jalan Mayjen Prof. Dr. Moestopo 47, Surabaya	-7.26540	112.75809	9	
+Fakultas Kedokteran Gedung A Universitas Sebelas Maret	Jalan Kolonel Sutarto, Surakarta	-7.55803	110.85950	9	
+Fakultas Kedokteran Hewan UNAIR	Universitas Airlangga Kampus C, Surabaya	-7.26994	112.78753	9	
+Puskesmas Kedopok	Jl. Mastrip No.18, Probolinggo	-7.78515	113.21182	9	
+Fisioterapi Malang Kedota	Jl. Raya Permata Jingga Blk. Klp. No.29, Malang Kota	-7.92746	112.61842	9	
+SD N Kedoyo III	Jl. Raya Kedoyo Desa Kedoyo Kecamatan Sendang, Tulungagung	-7.95574	111.84216	9	
+Fakultas Kedokteran Unida Gontor	Jl. Raya Siman, Dusun I, Demangan, Kec. Siman, Kabupaten Pon	-7.86386	111.48853	9	
+Fakultas Kedokteran	Jl. Kalisari I, Surabaya	-7.27012	112.81176	9	
+DivaMart Swalayan Jl. Raya Kedondong Bagor	Jalan Raya Kedondong, Nganjuk	-7.58773	111.88390	9	
+Fakultas Kedokteran UPN Veteran Jawa Timur	Jl. Rungkut Madya No.191, Surabaya	-7.33417	112.78972	9	
+SDN Kedondong I	Jl. Kedondong Indah, Sidoarjo	-7.47882	112.67358	9	
+F. Kedokteran UNS (Universitas Sebelas Maret)	Jalan Ir Sutami 36A, Surakarta	-7.55803	110.85950	9	
+Kedokteran UIN Malang	Jl. Locari, Malang	-7.95708	112.63059	9	
+Alat Peraga Kedokteran Kebidanan, Boneka Phantom Manikin Anatomi Manus	Jalan Muhammad Rasyid 9, Malang	-7.98521	112.59711	9	h
+Fakultas Kedokteran Hewan	Jalan Pasar Dukuh Kupang, Surabaya	-7.28184	112.71102	9	h
+Gedung Pusat Pendidikan Fakultas Kedokteran UB	Jalan Veteran, Malang	-7.91686	112.58471	8	
+SD Negeri Kedondong No. 67	Jalan Jendral Gatot Subroto, Nganjuk	-7.58497	111.88060	8	
+Fakultas Kedokteran UWKS	Jalan Dukuh Kupang I 54, Surabaya	-7.28254	112.71581	8	
+Fakultas Kedokteran Gigi FKG UM Surabaya	Jl. Raya Sutorejo No.59, Surabaya	-7.26073	112.78851	8	
+Fakultas Kedokteran	Universitas Sebelas Maret, Surakarta	-7.55699	110.85471	8	
+Warkop Kedol	Unnamed Road, Mojokerto Kabupaten	-7.60270	112.58721	8	c
+Galeri Kedoyo	Desa Kedoyo, Kecamatan Sendang, Tulungagung	-7.97377	111.82461	8	
+Fakultas Kedokteran UMM	Jalan Bendungan Sutami 188, Malang	-7.96092	112.61235	8	
+Fakultas Kedokteran UMM	Jalan Bendungan Sutami 188, Malang	-7.95007	112.55763	8	
+SD Negeri Kedondong	Jl. Kedondong, Pasuruan	-7.65653	112.91588	8	
+Fisioterapi Malang - Kedota Physiotherapy - Omnes	Jalan Blok G 29, Malang	-7.93217	112.61436	8	h
+RTHKP - Kedopok - Kota Probolinggo	Kecamatan Kedopok, Probolinggo	-7.79210	113.21111	7	
+Kali Kedong (vattendrag)	Jombang	-7.66833	112.27972	7	
+Mie Kedondong Soerabaja 1977	Jl. Raya Tenggilis No. 126a, Surabaya	-7.32018	112.75863	7	f
+Mie Kedondong	Jalan Kedondong Lor I No. 7C, Surabaya	-7.26985	112.73972	7	f
+Fakultas Kedokteran Gigi	Universitas Airlangga Kampus A, Surabaya	-7.26505	112.75773	7	
+Kedondong Indah, Mojokerto	Mojokerto	-7.45897	112.45525	7	f
+Gor Kedopok	Jalan Mastrip, Probolinggo	-7.78534	113.21236	7	
+Fakultas Kedokteran dan Kesehatan Institut Teknologi Sepuluh November	gedung fakultas kedokteran dan kesehatan, kampus its lantai , Surabaya	-7.28062	112.79540	7	
+Masjid Rahmi Fakultas Kedokteran UNS	Kampus Kentingan Fakultas Kedokteran UNS, Surakarta	-7.55858	110.85959	7	m
+Fakultas Kedokteran	Universitas Islam Malang	-7.93730	112.60719	7	
+Fakultas Kedokteran Universitas Surabaya	Jl. Raya Kalirungkut, Surabaya	-7.31950	112.76851	7	
+Masjid Nurul Huda Kedondong Kidul 1 Sby	Jl. Kedondong Kidul 1 No.35-N, RT.007/RW.06, Surabaya	-7.27364	112.73884	7	m
+Kali Kedondong	Gresik	-7.36778	112.58527	7	
+Fakultas Kedokteran Universitas Airlangga, Kampus A	Jalan Airlangga 4, Surabaya	-7.27072	112.75720	7	
+Instalasi Kedokteran Forensik Rsud Sidoarjo	Jalan Mojopahit 667, Sidoarjo	-7.46521	112.71571	7	
+Kelurahan Kedondong,Nganjuk	Nganjuk	-7.58677	111.88356	7	
+Kedondong Lor IV	Jl. Kedondong Lor IV No.36, Surabaya	-7.27065	112.73938	7	
+Lapangan Desa Kedok - Turen	Malang Kabupaten	-8.15442	112.69425	7	
+Ds. Nglungge City Kedoyo Sendang Tulungagung	Jln.wisata Goa Carang Bang, Pagerwojo	-7.98251	111.82873	7	f
+Kedok Ombo Pecalukan	Pasuruan	-7.68574	112.64231	6	
+Mie Kedondong	Jalan Kutai, Surabaya	-7.29380	112.73206	6	f
+Kantor Desa Kedok	Jl. Raya Kedok No.10, Malang Kabupaten	-8.15122	112.69503	6	
+Ruang Kuliah Kedokteran Forensik & Medikolegal	Jalan Karang Menjangan, Surabaya	-7.27024	112.76058	5	
+Kantor Desa Kedondong	Jalan Iman Bonjol, Sidoarjo	-7.47769	112.67023	5	
+Fakultas Kedokteran	Jl. Kalimantan Kampus Bumi Tegal Boto No.37, Jember	-8.16123	113.71848	5	
+Bengkel Motor Kedono-Kedini Wer-Wer	Pati	-6.93014	110.90092	5	
+Komplek Pergudangan Kedondong	Nganjuk	-7.58768	111.88541	5	
+Uwk Kedokteran	Jl. Dukuh Kupang XX No.54, Surabaya	-7.28258	112.71107	5	
+Fk. Kedokteran Univ. Sebelas Maret	Surakarta	-7.55799	110.85803	5	h
+Auditorium Graha BIP-IPTEKDOK Fakultas Kedokteran UNAIR	Jalan Prof. Dr. Moestopo, Surabaya	-7.24955	112.78687	5	
+Klinik Spesialis Kedokteran Gigi Anak RSGM Universitas Airlangga	Jl. Prof. DR. Moestopo, Surabaya	-7.26558	112.75734	5	h
+Kantor Kecamatan Kedopok	Mastrip, Probolinggo	-7.75905	113.21305	5	
+SD Negeri Kedondong No. 67	Jalan Jendral Gatot Subroto, Nganjuk	-7.58746	111.88467	5	
+Kedonglo	Jalan Seruni, Asembagus	-7.84157	114.21365	5	c
+Mie Kedondong	Jl. Citralan, Surabaya	-7.28874	112.65522	5	f
+Kantin Fakultas Kedokteran UNISMA	Jalan MT Haryono 193, Malang Kota	-7.94390	112.61134	5	f

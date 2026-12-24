@@ -1,0 +1,875 @@
+Emran Barbershop Kalangbret	Lawu Rd No.2, Tulungagung	-8.05421	111.86552	9	
+18 Gentleman Barbershop	Jl. Bungur No.59b, Malang Kota	-7.95232	112.63170	9	
+The Hadi's Barbershop	Depan RS Emma, Jl. Raya Ijen No.108C, Mojokerto Kota	-7.45444	112.45151	9	
+Bongos Barbershop	Jl. Jaksa Agung Suprapto No.110, Gresik	-7.16088	112.64741	9	
+Kenzo barbershop	Jl. Sukarno Hatta No.81, Trenggalek	-8.06879	111.70657	9	
+Luckside Barbershop	Jl. Melati, Lamongan	-6.88012	112.27198	9	
+Demen Savage Barber and Cafe	Jl. Anggrek No.104, Banyuwangi	-8.20223	114.33640	9	
+VIRGO barbershop	Jl. KH. Wachid Hasyim No.09, Trenggalek	-8.04996	111.70773	9	
+Lackone Barbershop	Jl. Panderman No.10, Batu	-7.87095	112.52823	9	
+Goodboy Barbershop Cleaning Shoes and Bag	Jalan Gajah Mada 42, Ponorogo	-7.87159	111.47371	9	
+Keluncum Barbershop	Jl. Dukuh Kupang XXV No.42, Surabaya	-7.28361	112.71298	9	
+Barbershop Decutz Wiyung	Jalan Wiyung 48, Surabaya	-7.31339	112.70181	9	
+Joe Barbershop	Jl. Piere Tendean No. 25 (depan RSU dr Koesnadi, Bondowoso	-7.91950	113.81537	9	
+Gayageum Korean Barbeque	Jl. Puncak Esberg VE 2 No.5, Malang Kabupaten	-7.96043	112.59813	9	f
+Merah Putih Barbershop Tidar	Depan Pangkalan Angkot, Jalan Himalaya VE 4 Jl. Raya Tidar N, Malang Kota	-7.95938	112.59911	9	
+De Yudh's Barbershop	Jl. Dr. Sutomo No.19, Banyuwangi	-8.21480	114.37160	9	
+The Gentleman Barbershop Borobudur	Jl. Borobudur No.86, Malang	-7.93877	112.63364	9	
+Tifoso barbershop dan Cuci sepatu	Jl. Raya Masangan Wetan - Sukodono No.522, Sidoarjo	-7.39530	112.71300	9	
+Godwill Barbershop	Jl. Ahmad Yani No.55, Kediri Kota	-7.81528	112.03028	9	
+Recky Joe Salon and Barber	Jl. Sri Katon No.9, Madiun	-7.61667	111.53147	9	
+Pullman Executive Barbershop	Jl. Jaksa Agung Suprapto No.1, Malang Kota	-7.97377	112.62972	9	
+The Shift Barber Shop	Jl. Brawijaya No.08, Kediri Kabupaten	-7.75505	112.17807	9	
+Prima Barbershop	Jalan Kemuning 55, Jombang	-7.53200	112.23977	9	
+Y , A " Barbershop	Jalan Raya Ponorogo-Pacitan	-7.94595	111.44245	9	
+Bifa's Barbershop	Jl. Raden Prayitno No.291, Malang Kabupaten	-8.14103	112.58412	9	
+Courteous Barbershop	ruko depan TMP, Jl. Pahlawan Kusuma Bangsa, Kediri Kota	-7.81780	112.02769	9	
+MACHO Barbershop Pati	Jl. Dr. Susanto No.33, Pati	-6.74642	111.04148	9	
+Pangkas Rambut Barbershop REN	Jl. Lakarsantri, Gresik	-7.30269	112.62974	9	
+Oedin's Barbershop	Jl. Veteran No.195, Blitar	-8.10837	112.16715	9	
+Coolio Barber Academy	Jalan Gubeng Kertajaya VII 6, Surabaya	-7.27412	112.75583	9	
+Relix Barbershop	Jl. Suromenggolo, Ponorogo	-7.87055	111.47814	9	
+Paldo Barbershop Babat #1	Jl. Raya Babat - Bojonegoro No.284, Lamongan	-7.10114	112.17179	9	
+eL Salon And Barbershop	Jl. Bondowoso No.41, Malang Kota	-7.96737	112.61399	9	
+Napoleon Barbershop	Jalan Brotonegoro Barat 20, Gresik	-7.14765	112.60246	9	
+The Original Barbershop	Raya Tenggilis 127, Metropolis Apartment Msa 102, Surabaya	-7.32017	112.75864	9	
+Defaros Barbershop	Jl. Bandar Ngalim No.16, Kediri Kota	-7.82707	112.00655	9	
+BarberBoy Barbershop	Jalan Raya Lidah Wetan 28, Surabaya	-7.30608	112.66772	9	
+Starsbox Barbershop Malang	Starsbox Barbershop Malang	-7.92864	112.60303	9	
+Indiecut Barbershop	Jl. Ir. H Juanda No.182, Ponorogo	-7.87098	111.48717	9	
+Barix Barbershop	Jl. Slamet Riyadi, RT.05/RW.07, Rembang	-6.72043	111.34299	9	
+The Gentleman Barbershop	Jl. Raya Mulyosari No.141, Surabaya	-7.26867	112.79652	9	
+Ecordis Barbershop	Jl. Raya Panglima Sudirman No.533, Semampir, Probolinggo	-7.76176	113.41611	9	
+Tjoekoer Bawah Pohon Barbershop	Jl. Raya Menganti Karangan No.6A, Surabaya	-7.31129	112.68730	9	p
+John Sea Barbershop and Vapestore	Jl. Griya Kebraon Sel. No.Komplek, Surabaya	-7.33325	112.70135	9	
+Ganteng Barbershop	Jl. Jakarta No.2, Surabaya	-7.22232	112.73750	9	
+Vintage Barbershop Kediri	Jalan KH Agus Salim 51, Kediri Kota	-7.83012	112.00266	9	
+Brilyand Warkop & Barber	Jalan Rungkut Alang-Alang 69, Surabaya	-7.32258	112.77345	9	
+Calcio Barbershop Malang	jalan mayjen wiyono no 1 Malang perempatan	-7.97784	112.64375	9	
+Hello Barbershop	badranasri, Jl. Lawu No.372, Karanganyar	-7.59530	110.94585	9	
+Handsome Barbershop jbr	Jl. Trunojoyo No.1 no 66, Jember	-8.17587	113.70341	9	
+Mr.cut barbershop	Jl. Veteran No.66, Kediri Kota	-7.81131	111.99245	9	
+NKRI Barbershop	Jl. Bader No.27, Pasuruan Kabupaten	-7.58857	112.78991	9	
+Scinu Barber shop	Jl. Mandala V No.1, RT.016/RW.004, Sidoarjo	-7.38026	112.74413	9	
+aftercut barbershop	Dukoh, Jirapan, Kec. Masaran, Kabupaten Sragen, Jawa Tengah 	-7.47527	110.94199	9	
+Warrior Barbershop	Jl. Batoro Katong No.226, Ponorogo	-7.85639	111.49034	9	
+Brocode Barbershop Blitar	Jl. DR. Sutomo No.10, Blitar Kota	-8.09937	112.17852	9	
+Andalan Barbershop	Jl Raya Jepon no 86, Blora	-6.97250	111.46358	9	
+barbergosono	Jalan Kolonel Sugiono 82, Malang	-8.00142	112.63103	9	
+Broadway Barbershop	Jl. Kencanasari Barat, Surabaya	-7.29273	112.71838	9	
+Goodfellas barbermalang	Jalan Retawu 4, Malang Kota	-7.97105	112.62092	9	
+Oldtown Barbershop	Jalan Dharma Husada 108C, Surabaya	-7.27014	112.78037	9	
+Gantengz Barbershop	Jl. Raya Gadang No.1A No. 06, Malang Kota	-8.00480	112.63031	9	
+Idola Barbershop	Jl. Koblen Kidul, Surabaya	-7.25370	112.73146	9	
+Okiss barber squad	Jalan Raya Mojoagung 14, Jombang	-7.56947	112.35548	9	
+Mbois Barber	Ruko Graha Family Loop Blok D-19, Surabaya	-7.29339	112.67672	9	
+Dzeko Barbershop	Jl. Pd. Maritim Lama Selatan, Surabaya	-7.33018	112.68967	9	
+Secondhand Barbershop	Jl. Dr. Sutomo VIII No.81, Tulungagung	-8.07058	111.89729	9	
+Uncle BE Barbershop	Jl. Basuki Rachmad No.187, Tuban	-6.89699	112.05296	9	
+Elcapitano Barber & Cafe	Jalan Untung Suropati 6, Sidoarjo	-7.44741	112.71995	9	c
+Cutsby Barbershop	Jl. Ngagel Tim. No.23, Surabaya	-7.28871	112.75036	9	
+Hendra Barbershop	Jl. Bulak Banteng Madya VIII No.33, Surabaya	-7.21881	112.76080	9	
+Dako's Barber Shop	Jl. Raya Slempit No.78, Gresik	-7.32416	112.51086	9	
+Barbershop 86	Jl. Gayung Kebonsari Timur No.47, Surabaya	-7.32579	112.72628	9	
+Barber College Surabaya	Tunjungan Plaza, Jl. Jenderal Basuki Rachmat No.8-12 1 lanta, Surabaya	-7.26368	112.74072	9	
+Dr. Barbershop	Ruko Mitos Blok. C No. 01, Jl. Penanggungan, Kediri Kota	-7.82028	111.99854	9	
+Lynx barbershop	Jl. Kh. Zainuddin No.89, Banyuwangi	-8.31185	114.29523	9	
+El Barbershop UNS Solo	Jl. Kartika Timur SD Ngoresan No.93, Surakarta	-7.55440	110.86046	9	
+Londo'S Barbershop	Jl. Vega, Blitar	-8.13868	112.13344	9	
+Elegant Barbershop	Jl. Kalibrantas No.107, Blitar Kota	-8.09048	112.16193	9	
+Shaka Barbershop	Jl. Slamet Riyadi No.105, Sragen	-7.42265	111.02194	9	
+Gas Barber Shop	Jl. Waturenggong No.3, Jembrana	-8.35974	114.64326	9	
+kenz barber shop	karangjuwet, Donowarih karangploso, Malang	-7.88831	112.59075	9	
+Barber Inc	Pertigaan Di depan PDS, Jl. Tanggul-Kencong, Jember	-8.27292	113.36884	9	
+Asfa Barbershop Pamotan	Jl. Jatirogo, Rembang	-6.76247	111.48944	9	
+Polk and Polly Barbershop	Gresik Kota Baru (GKB, Jl. Sulawesi No 7	-7.15199	112.61554	9	
+rikmoku barbershop	Jl. Letjen Suprapto No.22g, Sidoarjo	-7.35574	112.76562	9	
+Gamoen Barbershop - barbershop banyuwangi	DEPAN MASJID AL IKHLAS, Jl. Ikan Mas No.44, Banyuwangi	-8.21789	114.37801	9	
+Morven Barber Dharmawangsa	Jl. Dharmawangsa No.138 D, Surabaya	-7.27658	112.75584	9	
+Tiara barbershop	Jalan Kusuma Bangsa 86, Lamongan	-7.11399	112.41009	9	
+The Gentleman Barbershop Deltasar	Jl. Delta Sari Indah AQ-07, Sidoarjo	-7.36465	112.73273	9	
+HM Barbershop	Hm Barbershop, Jalan Raya Menganti 99, Gresik	-7.29481	112.59532	9	
+Emran Barbershop Plosokandang	Jl. Mayor Sujadi, RT.01/RW.01, Tulungagung	-8.07855	111.92577	9	
+Aura Salon and Barber	Jl. Gajah Mada No.81, Banyuwangi	-8.36391	114.14802	9	
+Sakera Barbershop and Salon	Jl. KH. Moh. Kholil No.71, Bangkalan	-7.03446	112.74376	9	
+Holycuts Barber Shop	Circa Cafe, Jl. Penjawi, Pati	-6.74641	111.03858	9	
+Galbe Barber Shop	Jl. Tidar No.19, Jember	-8.16926	113.72604	9	
+Bandhawa Barbershop & Rental PlayStation Glenmore	Jalan Raya Jember 58, Banyuwangi	-8.31352	114.05134	9	
+Pion Barbar	jln. pohwates - kedungadem\nkomplek pasar nggampeng, Bojonegoro	-7.23040	112.04297	9	
+Heaven salon & barber	Jl. Raya Patok, Desa Sidorejo No.RT 03, Blitar	-7.98326	112.13368	9	
+Manhattan barbeshop	Ruko Citra Harmoni blok TB12\nTrosobo, sidoarjo-jatim	-7.37602	112.64346	9	
+The Roots Barbershop	Jalan Pandan 1A, Surabaya	-7.25880	112.75037	9	
+Gentlemen Barbershop	Jl. Gatot Subroto No.26, Jember	-8.17276	113.70226	9	
+Coolio Barbershop	Blk. N - O Jl. Raya Manyar No.50, Surabaya	-7.29215	112.76241	9	
+Richdjoe Barbershops Suhat	Jl. Bunga Coklat No.1, Malang	-7.94471	112.61955	9	
+Captain Barbershop	Jalan Mulyosari Utara AA/10, Surabaya	-7.26601	112.79611	9	
+Paw's Barbercafe	Jl. Dhoho No.32, Tulungagung	-8.12498	112.08472	9	c
+CB Barbershop	Jl. A. Yani, Mojokerto Kabupaten	-7.53140	112.54575	9	
+HD barber&salon	Ngawi	-7.51946	111.25500	9	
+Ms Cukur Barbershop	Kios ngasirah, Jl. Jend. Sudirman No.1, Kudus	-6.80358	110.85798	9	
+EMBGT Barbershop	Jl. Gatot Subroto, Jembrana	-8.35880	114.62102	9	
+Newstyle Barbershop Bojonegoro	Ruko newstyle hairstudio, Jl. Letda Suraji, RT.04/RW.01, Bojonegoro	-7.14341	111.87468	9	
+Amiin Barbershop	Jl. HOS. Cokroaminoto No.23, Nganjuk	-7.60244	111.89933	9	
+Cakra barbershop ( ꦕꦏꦿꦧꦂꦧꦺꦂꦱ꧀ꦲꦺꦴꦥ꧀ )	Jl. Erlangga No.17B, Kediri Kabupaten	-7.80973	112.04531	9	
+Mahardika Barbershop	Sumberoto, Donomulyo, MALANG	-8.25384	112.38745	9	
+Reyvan Barber Shop	Jl. Ngantru - Srengat, RT.02/RW.01, Tulungagung	-8.04213	111.96024	9	
+de Pablo Barber	Jl. Petemon Kali No.39, Surabaya	-7.26356	112.72457	9	
+MenLand Barbershop	Jl. Raya Sawojajar Gg. 17 No.36B, Malang Kota	-7.97075	112.65688	9	
+Barbershop KDM Pandaan	Jl. Ahmad Yani, Pasuruan	-7.65500	112.68938	9	
+Barber As Barber As	DS.Tirem Kec.Brati Kab.Grobogan	-7.02664	110.89410	9	
+Coolio Barbershop Unesa	Raya No.B3 Unesa, Surabaya	-7.29830	112.67287	9	
+Tjoekoer Bawah Pohon Barbershop Jemursari	Jl. Raya Jemursari No.15C, Surabaya	-7.32609	112.73618	9	
+Shiru Barbershop	Jl. Lontar Lidah Kulon, Surabaya	-7.30274	112.66232	9	
+oxz barbershop	Jl. Airlangga No.4, Banyuwangi	-8.23292	114.36040	9	
+Gamoji Barber Blukid	Jl Bluru Kidul, Sidoarjo	-7.44899	112.73302	9	
+Joe PTC Barber and Beauty	Gg. X No.49 a, Surabaya	-7.30700	112.67126	9	
+Rosewood Barbecue	Jalan Suko Manunggal Jaya I 2, Surabaya	-7.27017	112.69929	9	f
+Mr.LUX Barbershop Sukolegok	Jl. Raya Sukolegok, RT.10/RW.04, Sidoarjo	-7.37847	112.70043	9	
+Jenderal Barbershop	Jl. Mastrip No.77, Jember	-8.16608	113.72498	9	
+Storemen Barbershop Cabang 1	Jl. Jambu Raya, Kediri Kabupaten	-7.74567	111.96575	9	
+EWBF Barbershop	Jl. Jaksa Agung Suprapto No.13, Tulungagung	-8.06385	111.90206	9	
+The Barber Lab	Jl. Bhakti No.75, Kudus	-6.80247	110.85345	9	
+Brotherhoods Cafe & BarberShop	Jln. Basuki Rahmat, Situbondo	-7.70016	114.02341	9	
+Good Barber Shop & Salon	Jl. DI Pandjaitan No.17, Kediri	-7.83031	112.03125	9	
+Ndasmu Barbershop	Jl. Pekayon No.61, Mojokerto	-7.48371	112.43140	9	
+Fians barbershop	Jl. Raya Pendem, Pendem, Plaosan, Kec. Wonoayu, Kabupaten Si	-7.47448	112.72057	9	
+Arya Barbershop Cepu	Jl. Pemuda No.34, Blora	-7.14283	111.59522	9	
+Dash Bearleen Barbershop	Jl. Mayjend Sungkono No.122, Jombang	-7.54876	112.21782	9	
+The Gentleman Barbershop	Ruko, Jl. Taman Dieng Jl. Terusan Dieng No.2G, Malang Kota	-7.97352	112.61322	9	
+Nisa Barbershop	Jl. Gajah Mada, Lumajang	-8.11444	113.22825	9	
+Da-Hee Barbershop	Jalan Raya Sawojajar 96, Malang	-7.97609	112.65480	9	
+Azkha Barber Shop & Kursus Mengemudi Lancar	Jalan Sangglut, Pasuruan	-7.58185	112.68845	9	
+Still Barbershop	Jl. Kapten Mulyadi, Padangan, Jungke, Kec. Karanganyar, Kab.	-7.59813	110.94641	9	
+BARBUS Digital Printing	mojosari puger, Jember	-8.35927	113.45384	9	
+Oppa Barber & Coffee	Jalan KH Ahmad Dahlan 18, Jombang	-7.55480	112.23219	9	
+Rise Of Barber - Premiun Barbershop	Slamet Riyadi, Rembang	-6.73222	111.34681	9	
+Hansamu Barbershop	jalan Pemuda desa Kabongan kidul dukuh rumbut malang, Rembang	-6.72579	111.34963	9	
+Arek Barbershop	Pekayon I No.02, Mojokerto	-7.48114	112.43201	9	
+Merah Putih Barbershop	Jl. Ir. Soekarno Hatta No.16-A, Tulungagung	-8.07109	111.88462	9	
+Rio Barbershop	Jl. Laksamana Yos Sudarso Perumahan Pokoh Baru ( Barat RSUD 	-7.59304	110.93911	9	
+Captain Barbershop Klampis	Jl. Klampis Jaya No.31 A, Surabaya	-7.28447	112.77625	9	
+Rafansa barbershop	Jl. Letjen S.Parman No.60, Jember	-8.18372	113.72049	9	
+Arfa Barbershop Jaten	Jl. Raya Solo-Tawangmangu, Sukoharjo	-7.57512	110.88708	9	
+Orex Barbershop	Jl. Raya Rengel No.690-692, Tuban	-7.06142	112.00600	9	
+Barbar Chinese Food Super	Jalan Veteran 137, Blitar Kota	-8.10558	112.16769	9	f
+Goodfellas Barbershop	Jalan Soekarno Hatta Ruko Griya Shanta Eksekutif, Blok MP-57, Malang	-7.94198	112.62171	9	
+SAE barbershop	Jln.KH.R.moh rosyid Panggang, Ngumpak Dalem, Kec. Dander, Ka	-7.19330	111.86427	9	
+Nikron barbershop	Jalan Sersan Kko Harun 12, Kediri	-7.77297	111.98524	9	
+Kingsman Barbers	Jl. Pramuka timur kolam renang, Ponorogo	-7.86396	111.48135	9	
+Clasico Barbershop Embong Malang	Jl. Embong Malang No.70a, RT.001/RW.02, Surabaya	-7.25940	112.73554	9	
+SAE barbershop	Jln.KH.R.moh rosyid Panggang, Ngumpak Dalem, Kec. Dander, Ka	-7.19449	111.86463	9	
+Ndasmu Barbershop	Jl. Bandulan No.18, Malang Kota	-7.98361	112.61019	9	
+MANZONE Barbershop	Sunrise Mall Lantai 2 No. 29A, Mojokerto Kota	-7.47064	112.44367	9	
+Flatleft Barber Parlor	Jl. Dr. Sahardjo No.8, Kediri Kota	-7.81186	111.99101	9	
+Filza Style Barbershop	Jl. Prof. Dr. KH Fathurrahman Kafrawi No.25, Tuban	-6.87969	111.99153	9	
+Marvelous Barbershop Wiyung	Jl. Raya Menganti Karangan No.22, Surabaya	-7.31112	112.68552	9	
+Prapatan Barbershop	Jl. Pajang No.2, Malang Kabupaten	-8.21369	112.75322	9	
+Waroeng Suki & Barbeque	Jalan Anjasmoro 85, Blitar Kota	-8.09468	112.16483	9	f
+Ananda Barbershop	Jln.tebo selatan, Malang	-7.99036	112.60346	9	
+Sindikat Barbershop	Jl. Krukah Utara No.166, Surabaya	-7.29350	112.75271	9	
+Turen Barbershop & SB Barberschool	Jl. Stadion Barat No.55, Malang Kabupaten	-8.17019	112.69041	9	
+Funtastic Barbershop	Jl. Sumatra No.58, Jember	-8.17536	113.70700	9	
+Oublex Barbershop	Jl. Jeruk No.82, Sidoarjo	-7.37196	112.71259	9	
+Fame Barber Training Center	Jl. Borobudur Agung No.27, Malang Kota	-7.93506	112.63232	9	
+Goodhair barbershop	Jl. RA. Kartini No.148, Sragen	-7.43256	111.03539	9	
+Plat K Barbershop Pati	Jl. K. H. Wahid Hasyim No.8, Pati	-6.75534	111.03729	9	
+Mas Beck Barbershop	jl kantor kepala desa Kerjo Lor, Ngadirojo, Kabupaten Wonogi	-7.81740	110.99609	9	
+Mas Beck Barbershop	jl kantor kepala desa Kerjo Lor, Ngadirojo, Kabupaten Wonogi	-7.81667	110.91701	9	
+Mr Brown Barbershop	Rembang	-6.70659	111.34815	9	
+Karisma Barbershop	Sumatra Rd, Jember	-8.17545	113.70700	9	
+Eighty Two Barbershop	Jalan Soekarno Hatta Indah II 32, Malang	-7.93889	112.62827	9	
+D n' F Barbershop	Jalan Raya Ponorogo 27, Madiun	-7.70151	111.53678	9	
+Blogy Barber & Brew	Jl. Klampis Jaya No.15B, Surabaya	-7.28688	112.77563	9	
+Barbers Mas Bro and Coffee	Jl. Todanan - Tegalrejo, Blora	-6.94189	111.17707	9	c
+Barbar garage	Jl. Tambak Wedi Barat No.710, Surabaya	-7.20948	112.77118	9	
+Brothercut Barbershop Kalijaga	Jl. Sunan Kalijogo No.15, Tuban	-6.89431	112.04731	9	
+Nino Barber Shop	Jl. Banyuwangi-Jember	-8.32185	114.25063	9	
+Proppercut Barber and Shop	Satu area dengan KOTEH, Jl. Mayjend Sungkono Gg. 9 No.21, Tulungagung	-8.06700	111.88803	9	
+Prestige Barbershop	Jl. Wijaya Kusuma No.36D, Situbondo	-7.70319	114.00261	9	
+ganteng barbershop	Jl. Sunan Kalijaga, Pati	-6.74034	111.04154	9	
+Fafa Barbershop	Jl. Jend. Sudirman Golantepus Mejobo, Kudus	-6.82610	110.89242	9	
+Tuan Kazam Barber House	Jl. Dako No.30, Malang Kota	-7.96262	112.60268	9	
+Barbershopkdm Malang	Jalan Tambaksari 32b, Malang Kota	-7.94360	112.60403	9	
+Abror Barbershop/ Potong Rambut	Janti Kel., Jogo Roto, Jombang, Indonesia	-7.54890	112.29350	9	
+Ronggolawe Barbershop	Tuban	-6.88162	111.65312	9	
+Cool Cuts Barbershop and Salon	Jl. Kaliwaron No.36, Surabaya	-7.26320	112.76638	9	
+Miracle Barbershop	Jl. RA. Kartini, Sragen	-7.43185	111.02526	9	
+Beku Barbershop	Jl Ekapraya 2 No.23, RT.01/RW.001, Kudus	-6.80564	110.85918	9	
+Jagongan Jail Cafe & Barbershop	Jl. Asahan No.6, Malang Kota	-7.96002	112.63789	9	c
+Scissor & Rhoom Barber Shop	Jl. Raya Kalisetail, Banyuwangi	-8.31176	114.14661	9	
+Ar'S Barbershop 2	Selatan Lampu Merah, Utara Jolly Bakery, Jl. Raya Giritontro, Wonogiri	-7.98323	110.93406	9	
+DLARD Barbershop	Jl. Mandala No.625b, Sidoarjo	-7.37911	112.75037	9	
+Bellmont barbershop & class	Jl. Super Semar, Kediri Kota	-7.84450	112.02599	9	
+GAGEGO Barbershop	Pati	-6.75565	111.04379	9	
+Elegance Barbershop	Jl. Kalisari Utara I No.121 N1, Surabaya	-7.26529	112.80620	9	
+De' Cutz Barber Shop	Jl. Bawean No.37, Surabaya	-7.27770	112.74806	9	
+panriki barbershop	jl Raya Pamekasan Sumenep pasar keppo ponteh madura	-7.13261	113.55058	9	
+BARBAR Chinese Food Super	Jalan RE Martadinata 44, Jombang	-7.54068	112.23280	9	f
+Dejavu barbershop	Jl. Jaksa Agung Suprapto, Trenggalek	-8.04638	111.70991	9	
+HF Barbershop	Jl. Garuda No.107, Sidoarjo	-7.39039	112.76029	9	
+MVR Barbershop	Jl. Ponorogo - Solo	-7.86713	111.39764	9	
+Mister Barber and Coffee	Jl. Penjawi No.47, Pati	-6.74474	111.03861	9	
+Ateam Barbershop	Jalan Telaga Bodas 2, Jember	-8.27333	113.36475	9	
+barbershopkdm	Barbershop Kdm-Ho, Jalan Pandaan 7, Pasuruan Kabupaten	-7.64885	112.68574	9	
+Majesty Premium Barbershop	Jl. Jati No.55, Blitar	-8.10478	112.15172	9	
+Haba Barbershop	Jalan Raya Medokan Sawah 16, Surabaya	-7.33298	112.79310	9	
+Silver Barbershop	Jl. Jumantono - Genengan, Karanganyar	-7.65552	110.99756	9	
+Everyman Barbershop	Jl. Diponegoro No.103, Sidoarjo	-7.45665	112.71429	9	
+Sideway Barbershop	Jalan Brawijaya 72, Kediri	-7.75689	112.18259	9	
+Harley Barbershop	Jl. Sisingamangaraja, Sidoarjo	-7.45417	112.71615	9	
+Pampam La Barberia	Jl. Segara No.179, Pamekasan	-7.16545	113.47694	9	
+Blues Barbershop and Beverage	Jl. Sumatra No.176, Blitar	-8.10909	112.17202	9	
+Kamajaya barbershop	Jl. MT. Haryono No.90, Trenggalek	-8.24871	111.44518	9	
+Jeks Barbershop Madiun	Jl. H. Agus Salim No.160, Madiun	-7.63810	111.51738	9	
+Barbalnet Khodhox Ghowank	Jl. Gunung Jati No.49, Malang Kabupaten	-8.21424	112.75700	9	
+Modern 2 Mini Barbershop	PASAR INDUK AMONG TANI KOTA BATU (A Blok 7 lantai 2 nomer 76	-7.88297	112.53379	9	
+Win's Barbershop	Keringan, Jl. Barito No.33, Nganjuk	-7.59696	111.90460	9	
+Oemah Tjoekoer Barbershop	Jl. Panglima Sudirman No.40, Blitar Kabupaten	-8.08599	112.31583	9	
+Mr. Mbois Barbershop Kenjeran	Jl. Kapas Gading Madya I No.21, Surabaya	-7.23912	112.77224	9	
+Twentysix barbershop	Jl. Raya Sedati Ps., Ngetep, Sedati, Kec. Ngoro, Mojokerto, , Mojokerto Kabupaten	-7.56204	112.63840	9	
+Mr. BROW Barbershop	Jalan Raya Kamulan 04, Trenggalek	-8.09754	111.82111	9	
+Kang Mbois Barbershop	Jl. Raya Bagusan, Mojokerto Kabupaten	-7.45644	112.42588	9	
+C'Menk Baen Barbershop	Dsn kedung baru, Banyuwangi	-8.34085	114.31245	9	
+Elia Barber and Beauty Salon	Perumahan Pepelegi Indah 22, Sidoarjo	-7.36793	112.72266	9	
+WEB Barbershop	Jl. Lemah Putro GG 5 No.3, Sidoarjo	-7.45396	112.71480	9	
+Markezo Barbershop	Jl. Diponegoro No.18, Batu	-7.87203	112.52785	9	
+Mbois Barber Jember	Jl. KH Shiddiq No.106, Jember	-8.18163	113.69171	9	
+Putra Barber Shop	Jalan Kuniran, Pati	-6.73295	111.16496	9	
+Bunga Melur II Barbershop	Jl. Raya Ketawang, Madiun	-7.75256	111.51231	9	
+Vandho barbershop	warung rujak makju, Jl. Jemb, Malang Kabupaten	-8.14800	112.55914	9	
+Arjuna BARBERSHOP	Jl. Jaya Katwang No.275, RT.33/RW.04, Kediri Kabupaten	-7.79498	112.03893	9	
+Pesona Barber Pantura	Jl. Raya Daendles, RT.07/RW.01, Lamongan	-6.86819	112.33130	9	
+Hertian's Store and Barber	Jl. Letnan Jendral Sunandar Priyo Sudarmo No.147, Lumajang	-8.10264	113.22249	9	
+Cinta Salon and Barber Shop	Jl. Raya Ketawang No.2, RT.5/RW.RW, Madiun	-7.75387	111.51817	9	
+Lustre Barbershop - Rajawali	Jl. Rajawali, Sidoarjo	-7.39961	112.74486	9	
+Good Guys Barbershop	Jalan Jemursari 327, Surabaya	-7.31920	112.74837	9	
+Exsa Barbershop	Depan toko wijaya, Selatan hotel shinta 1, Jl. Semeru, Nganjuk	-7.58745	112.10946	9	
+Real Barbershop	Jl. Kapas Krampung No.250 i, Surabaya	-7.25103	112.76720	9	
+Gareng Barber & Salon	Jl. Suroyudo No.mor 36, Malang Kabupaten	-8.06725	112.70116	8	
+Mr Cukur Barbershop	Jl. Halimun No.20a, Surabaya	-7.25627	112.73231	8	
+Neverland Barbershop	Jl. Diponegoro No.79a, Blora	-7.15332	111.59169	8	
+Barbershop	Malang Kabupaten	-8.09856	112.73563	8	
+Bliss Barber	Jl. Ratna, Jembrana	-8.35557	114.62305	8	
+Tobacco BarberShop	Jl.Jawa. Komplek Ruko Java Square No.18, Jember	-8.16904	113.71169	8	
+Barberrock	67119, Jl. Untung Suropati No.16, Pasuruan	-7.66370	112.89596	8	
+Barbercut Studio	Jl. S. Parman No.21 D, Madiun	-7.61979	111.53368	8	
+The Jokers Barbershop	Jl. Stadion Lama No.1, Tulungagung	-8.04265	111.90768	8	
+Mini Barbershop	Jalan Raya Domas 01, Gresik	-7.27438	112.56641	8	
+MR. Klemis barbershop	Jalan Raya Krembung 1, Sidoarjo	-7.50101	112.61613	8	
+Impreso barbershop	Jl. Jati Raya No.18, Sidoarjo	-7.44566	112.69424	8	
+Master Sirah Barbershop	Jl, Jl. Gn. Sari Indah Blk. K No.2, Surabaya	-7.31686	112.70492	8	
+No Fals Barbershop	Jl. KH Agus Salim Gg. 1 No.23A, Tulungagung	-8.05746	111.90444	8	
+Homecut Barbershop	ruko kavling, Jl. Joyo Suryo No.1, Malang Kota	-7.94123	112.60147	8	
+Homme Hair Barbershop	Jl. Tenes No.10, Malang Kota	-7.97452	112.62372	8	
+UNCLE HO Barbershop	Jl, Jl. Lb. Rejo II No.59C, Surabaya	-7.24079	112.78085	8	
+The Barber Blues	Jl. Cipta Menanggal III No.15, Surabaya	-7.34181	112.72286	8	
+Seniman Barbershop	Jl. Rungkut Madya No.29, Surabaya	-7.33223	112.78906	8	
+Barber Shop - Styling Room	Jl. Mertojoyo Selatan Gg. III, Malang Kota	-7.94613	112.60565	8	
+Vintage Barbershop Kediri	Jalan KH Agus Salim 51, Kediri Kota	-7.81667	112.01701	8	
+Schutz .Frk Barbershop	Depan) SD Muhammadiyah 1, Jl. Kawi No.12, Malang Kota	-7.98029	112.62679	8	
+Coolio Barbershop Malang - SR	Jalan Slamet Riyadi 46A, Malang	-7.96571	112.64075	8	
+Mbois Barbershop	jl sultan agung sragen dok, sragen wetan	-7.42357	111.03039	8	
+Radjabix Barbershop and Hairstyling	RADJABIX BARBERSHOP&HAIRSTYELING Banaran, Jl. Stasiun, Nganjuk	-7.59089	112.10121	8	
+Yellow Beauty Salon and Barber Shop	Jl. Lawu Timur No.116, Rt001 / Rw001, Karanganyar	-7.60539	110.97465	8	
+Griyo cukur barbershop	Jl. Ronggolawe, Blora	-7.15125	111.58685	8	
+Metro Barbershop	Jl. Yos Sudarso Gg. 1 No.36, Ponorogo	-7.88173	111.46134	8	
+Babe Barbershop	Jl. Raya Saimbang No.297, Sidoarjo	-7.41877	112.67334	8	
+Osing salon & barber	jln.bumisari no.001 (Songgon plantaran), Banyuwangi	-8.22136	114.19615	8	
+Barberbox Jember	Jalan Sultan Agung 27, Jember	-8.16947	113.69965	8	
+Othentic barber	Jl. Jaksa Agung Suprapto No.11, Nganjuk	-7.60056	111.89914	8	
+Loca Barbershop	Jl. Simpang Sumatra No.9, Blitar	-8.10280	112.16917	8	
+Prapatan Barbershop	Jl. Raya Bringin Indah No.1, Surabaya	-7.26116	112.64706	8	
+Barber gosono mergosono	Jl. Kolonel Sugiono No.82, Malang Kota	-8.00137	112.63112	8	
+Riyadi Hairstyle Salon and Barbershop	Jl. Nginden II No.82, Surabaya	-7.30150	112.76676	8	
+Corner Barbershop	Jl. Kalimas Baru No.15, Surabaya	-7.22321	112.73605	8	
+Brother Barbershop	Jl. Pare Kandangan, RT.07/RW.02, Kediri Kabupaten	-7.76838	112.26173	8	
+Kumara VIP Barbershop	Jl. Sulfat komplek ruko boulevard No.kav. 7, Malang Kota	-7.96235	112.65379	8	
+ant barbershop	Jl. Adi Sucipto No.71, Banyuwangi	-8.23246	114.36159	8	
+Restu Ibu Barbershop Hairstudio	Jl. Raya Dukuh Kupang No.120, Surabaya	-7.28613	112.71489	8	
+Cut Seventeen Barbershop	Jl. Jimerto No.14-I, Surabaya	-7.25836	112.74878	8	
+Barbershop abadi	Jalan Bungurasih 19, Sidoarjo	-7.35350	112.72116	8	
+Big Boss Barbershop Lumajang	Jl. Kapten Pierre Tendean No.27, Lumajang	-8.12791	113.22275	8	
+NEXT barbershop	Gg. IX, Malang Kabupaten	-7.92662	112.59576	8	
+Cukuran Barbershop	Kios Pasar Rejotangan, Jl. Raya Tlogo - Serut No.46, Tulungagung	-8.12116	112.08315	8	
+Human Barbershop	Jl. Ir. Soekarno No.435, Blitar Kota	-8.06622	112.19016	8	
+Barbershop aladdin	Jl. WR. Supratman, Pacitan	-8.21310	111.08134	8	
+Sugar Barbershop	Jl. Raya Modong No.27, Sidoarjo	-7.45547	112.64902	8	
+Urban Barbershop 2	Jalan Balun Kesehatan gg. V no. 3 Cepu, Blora	-7.15062	111.58720	8	
+Old Station Barbershop	Jl.Stasiun gubeng, Surabaya	-7.26565	112.75179	8	
+Sammy Barbershop Salon	Jl. Raya Pradah Indah No.mor 60B, Surabaya	-7.28345	112.67874	8	
+Resto Barbar Chinese Food Super	Jl. Letjend Suprapto No.35, Jember	-8.18048	113.70370	8	f
+Ferdy's Barbershop	Jalan Indragiri 9, Malang Kota	-7.96081	112.64132	8	
+Raicuts Barbershop	Jl. Mastrip Gg. 6 No.226, Kediri Kabupaten	-7.82990	112.13234	8	
+Morven Barbershop	Jl. Raya Mastrip No.178, Surabaya	-7.31215	112.70999	8	
+Ak Barbershop	Jl. Soewoko No.1, Lamongan	-7.11912	112.41940	8	
+DFortune Barber	Jalan Raya Srono No.utara, Banyuwangi	-8.39743	114.27018	8	
+Dandy barber & salon lounge	Jalan Ahmad Yani 286, Surabaya	-7.34410	112.72804	8	
+Style N Fresh Barbershop	Jalan KH Wahid Hasyim 96, Kediri Kota	-7.81960	112.00571	8	
+Jhon87 Barbershop	Pertokoan Kantor Pos Kepanjen, Malang Kabupaten	-8.13121	112.56741	8	
+Mr. Boss Barbershop	Jl. Tenggilis Kauman No.29, Surabaya	-7.31940	112.75819	8	
+Thefortuna.barberstudio	Jalan Griya Babatan Mukti VI 19, Surabaya	-7.30801	112.67428	8	
+The Boots Barbershop	Jl. Brigjend Katamso No.16, Sidoarjo	-7.35101	112.73595	8	
+Radja Barbershop Hairstudio	Jl. Ngurah Rai No.129, Jembrana	-8.36086	114.63302	8	
+Trendy Barbershop	Jalan raya Jl. Karang Menjangan No.109, Surabaya	-7.27194	112.76118	8	
+Ibiza Barbershop	Jl. Kb. Agung No.16, Surabaya	-7.31011	112.71912	8	
+Fourluck Barbershop and Salon	Jl. Joyo Tambaksari No.33, Malang Kota	-7.94432	112.60584	8	
+BarberKuy Negara	Jl. Mangga No.10, Jembrana	-8.36540	114.61963	8	
+Popai Barbershop	Jl. Jaksa Agung Suprapto, Banyuwangi	-8.21548	114.35621	8	
+Elok Barbershop	Gg. Macanan 2, Pasuruan	-7.65695	112.69234	8	
+ROY Barbershop	Ngawi	-7.47167	111.20972	8	
+Hans Barbershop	Barber Center Pasar, Pasuruan	-7.66208	112.89496	8	
+Master Sirah Barbershop	Jl. Simowau No.8, Sidoarjo	-7.33666	112.70558	8	
+Warkop barber	Jl. Jolotundo Baru No.6, RT.000/RW.00, Surabaya	-7.25851	112.76161	8	c
+cukuraku barbershop	Jl. Raya Medokan Sawah No.4, RW.Rt. 2, Surabaya	-7.33302	112.79232	8	
+Barbarshop Krian	depan kopi, Sidodadi, RT.020/RW.008, Sidoarjo	-7.41152	112.57175	8	
+Skyline barbershop	Jl. A. Yani No.44, Blitar	-8.08939	112.32215	8	
+Capitalist Barbershop	Jl. Arjuna, Pasuruan	-7.77178	112.73734	8	
+Fancy Barber Shop	Jalan Kawi Atas 25, Malang Kota	-7.97527	112.61910	8	
+The Roots Barbershop	Jl. Panglima Sudirman No.1, Gresik	-7.16225	112.65517	8	
+Bosca Barber	Jalan Joyoboyo 52, Sidoarjo	-7.35671	112.72018	8	
+Bobby Barbershop	Jl. Veteran No.33A, Lamongan	-7.11747	112.42272	8	
+Coolmade Barbershop	Tanon	-7.38776	110.91547	8	
+Slickboy barbershop & cuci sepatu	Jl. Ponorogo - Trenggalek	-7.95811	111.49364	8	
+Astro Barbershop	Jl. Margomulyo No.2, RT.2/RW.1, Blitar	-8.18419	112.26024	8	
+Hansamu barbershop	Jl.pemuda dukuh.rumbut malang kulon dalan, Rembang	-6.72179	111.34763	8	
+Hero Barbershop	Jl. Muharto, Malang Kota	-7.99162	112.64240	8	
+Danesh Barbershop	Jl. Raya Ijen No.134A, Mojokerto Kota	-7.45377	112.45262	8	
+Cutboss Barbershop	Jl. Raya Kludan No.26, RT.04/RW.2, Sidoarjo	-7.49975	112.70142	8	
+Ibiza Barbershop	Jl. Kp. Malang Tengah I No.11, Surabaya	-7.27101	112.73521	8	
+BWX barbershop	Jl. Raya Grajagan, Banyuwangi	-8.48200	114.22357	8	
+Mini Barbershop	Jl. Raya Cerme Lor, Gresik	-7.22702	112.56807	8	
+Immortal Barbershop	Jl. Lingkar Selatan, Rembang	-6.73268	111.35495	8	
+Groom Barber Shop Kampung Inggris	Jalan Brawijaya 140, Kediri Kabupaten	-7.75900	112.18757	8	
+Barber Shop Kaisar	Jalan Raya, Bangkalan	-6.94412	112.83172	8	
+Mask Barber Shop	Jl. Imam Ghazali No.31, Sampang	-7.19478	113.24341	8	
+Legend Barbershop	Jl. Bhayangkara No.9 A, Blora	-6.96622	111.42984	8	
+NM Barbershop	Jl. Pakah Rembes, RT.02/RW.01, Tuban	-6.91100	112.13483	8	
+Cahaya Barbershop	Jl. Mauni No.67, Kediri	-7.82918	112.03712	8	
+A.W Barbershop	Jl. Pacar Kembang No.49, Surabaya	-7.26105	112.76033	8	
+Kemoon barbershop	Jl. Dahlia, Jombang	-7.53119	112.25154	8	
+Tom's Barbershop Sidoarjo	Jalan Pahlawan 200, Sidoarjo	-7.36311	112.66682	8	
+Barber Cerita	Jl. Jend. Sudirman No.20, RT.02/RW.02, Rembang	-6.70498	111.34961	8	
+Windi Barbershop	Jl. Brigjen Katamso, Kediri Kota	-7.82718	112.01098	8	
+Barbershop Rebel	Jl. Gandusari-Trenggalek, RT.20/RW.06	-8.08197	111.69421	8	
+Barbershop Academy Madiun	Jalan Imam Bonjol 20, Madiun	-7.62521	111.54141	8	
+Barokah Barber Shop	Jl. Basuki Rahmat No.33, Situbondo	-7.70107	114.02082	8	
+Pablo Barbershop	Jl. Raya Candi No.220, Sidoarjo	-7.47686	112.71442	8	
+Barbershop Denjava	Jl. Robert W Monginsidi No.70-64, Banyuwangi	-8.21831	114.37312	8	
+barbek	Jl. Sidosermo IV Gg. I No.5, Surabaya	-7.30697	112.75442	8	
+Billionaire Barbershop	Jl. Yos Sudarso No.77, Kediri Kabupaten	-7.75991	112.19165	8	
+good Father Barbershop	Jl. Imam Bonjol, Blitar	-8.08633	112.32104	8	
+Hope Barbershop Surabaya	Jalan Bukit Tengger 6, Surabaya	-7.26144	112.65379	8	
+Son Barbershop	Jl. Jend. Gatot Subroto, Karanganyar	-7.57651	110.93499	8	
+Blankon Barbershop	Jalan Gus Dur 66, Jombang	-7.53832	112.24142	8	
+The Ours Barbershop	No 50 A GKB, Jl. Amuntai, Gresik	-7.14395	112.61322	8	
+Barberboss Coffe&barbershop	Jalan Letnan Jenderal Sutoyo 91, Kediri	-7.82583	112.03072	8	
+Mbois Klampis Barbershop	Jl. Klampis Jaya No.25J, Surabaya	-7.28553	112.77592	8	
+Paris Street Barbershop	PERUM. GRAHA CANDI, depan gerbang utama BLOK A.10, Pasuruan	-7.66824	112.91035	8	
+HAN Barbershop	Jl. Perintis Kemerdekaan No.141, Kediri Kota	-7.84062	112.01704	8	
+Rellys Tattoo and Barber Shop	Jl. Sumatra No.136, Jember	-8.16881	113.71094	8	
+ARK Barbershop	Jl. Bupati Ismail, Jombang	-7.68892	112.26300	8	
+Yaen sae barbershop	Jalan Raya Kudusan, RT.03/RW.03, Tulungagung	-8.07293	111.92587	8	
+Littlechop Barbershop	Jalan Brawijaya 19, Kediri	-7.81421	112.01234	8	
+Mr. Day's Barber Shop	Jl. Semeru, Lumajang	-8.13193	113.19434	8	
+Barbel Malang Sport	Jl. Bandulan 8 K2 No.4, RT.02/RW.06, Malang Kota	-7.98042	112.60770	8	
+Ndasmu Barbershop	Jl. Letjend Suprapto No.4, Probolinggo Kota	-7.75492	113.22088	8	
+Dinimi Barbershop	Jl. Veteran No.32, Kediri Kota	-7.81113	112.00052	8	
+Barber Shop Dargon	Jl. Gondang Tani Utara Selatan No.RT25, Sragen	-7.39919	111.11354	8	
+Dukesman Barbershop	Jl. Gubeng Kertajaya VII Raya No.49A, Surabaya	-7.27447	112.75513	8	
+Redwood Barber Shop	Jl. Ketintang Brt. No.1, Surabaya	-7.30886	112.72124	8	
+FJ Barbershop	Jl. Gotong Royong No.97, Lamongan	-7.10416	112.17069	8	
+SS barbershop	Jl. Jember No.30, Banyuwangi	-8.27577	113.96824	8	
+Tirta Barbershop	Ruko Desa Ngariboyo No. 03 Jalan Raya Magetan-Parang, Desa	-7.68210	111.33903	8	
+Tjoekoer Bawah Pohon Barbershop Embong Cerme (Yoikona Cafe 2.0)	Jl. Embong Cerme No.3, Surabaya	-7.26978	112.74435	8	
+Badra Barbershop	Jl. Moh. Duryat No.10, Ngawi	-7.40182	111.43384	8	
+D'Sigma Barbershop	Jalan Sidodadi 2, Sidoarjo	-7.46061	112.68710	8	
+Barber Gankz (Barbershop Kampung Inggris)	Jl. Aster No.06, Kediri Kabupaten	-7.75616	112.18610	8	
+Maut Barbeshop	Jl. Pramuka, Tuban	-6.89517	112.04774	8	
+Barbecue78	Jalan Ketabang Kali 45, Surabaya	-7.26166	112.74717	8	f
+Ozy BarberShop	Jl. Soekarno Hatta, Bangkalan	-7.04312	112.73803	8	
+The barber indonesia	Jalan Pondok Sidokare Asri 12, Sidoarjo	-7.46263	112.70480	8	
+Dsp Barbershop	Jl. Supriyadi No.50, Bondowoso	-7.91862	113.83355	8	
+Barberman academy Parahiangan Jembrana Bali	jln p Jawa Dauhwaru jembrana Bali	-8.36310	114.62582	8	
+R. San Barbershop	Jl. Jend. Ahmad Yani No.70, Ponorogo	-7.87779	111.46492	8	
+Radja Pangkas Barbershop	Jalan Raya Mulyosari 27, Surabaya	-7.26163	112.79617	8	
+CUKOR BRO Barbershop	Kudus	-6.81503	110.85558	8	
+Zakaria's Barberhome	Jl. Manggar No.60, Blitar	-8.10019	112.15430	8	
+Barbys Bakery and CAFE	Jalan Tunjungan 3, Surabaya	-7.27293	112.74630	8	c
+Barbys Bakery and CAFE	Jalan Tunjungan 3, Surabaya	-7.25672	112.73807	8	c
+Alief Barber Shop	Jl. Plemahan Besar No.59, Surabaya	-7.26424	112.73650	8	
+Boy Barbershop	Jl. Raya Parang, RT.27/RW.08, Magetan Regency	-7.72243	111.35590	8	
+IMC Barbershop	Jl. Soekarno Hatta No.28, Kediri Kabupaten	-7.80770	112.03929	8	c
+Broadway Barbershop	Jl. Soekarno Hatta No.66, Malang	-7.93799	112.62548	8	
+UP The Barbershop	Jl. Monginsidi No.15, Magetan	-7.65613	111.31682	8	
+Klimistyle Barbershop	B, Banyuwangi	-8.34827	114.14629	8	
+Master Cukur Barbershop	Tamanan, Tulungagung	-8.06792	111.90423	8	
+Sentani barbershop	Raya E3 G20, Jl. Terusan Danau Sentani, Malang Kota	-7.97818	112.66383	8	
+Last king barbershop malang	Jl. Trs.Candi Mendut No.kav 7, Malang Kota	-7.94076	112.62754	8	
+Kamal Barbershop	Perum Citra Sentosa 24, Sidoarjo	-7.46041	112.68630	8	
+D'Cukur Barbershop	Jl. Hasanudin Gg. VI, Batu	-7.87183	112.51253	8	
+kenz barber shop	karangjuwet, Donowarih karangploso, Malang	-7.90557	112.61118	8	
+Mlipis Barber	Jl. Kartini, Ponorogo	-7.86405	111.41019	8	
+Barbershop CSDW	Jl. Gatot Subroto No.253, Blora	-6.96830	111.39091	8	
+Pompis Barber	Jl. MH.Tamrin No.153-171, Banyuwangi	-8.20275	114.36426	8	
+The jungle barber	jln jubel paras kembang belor, Mojokerto	-7.65554	112.55907	8	
+Wong Lanang Barbershop	JL. Pangeran Diponegoro No. 33 Timur Alun - Alun Kota Pacita	-8.19488	111.10400	8	
+ZD Barbershop	Ponorogo	-7.85621	111.49310	8	
+Misterjhon Barbershop	Jl. Sumber Boto, Jombang	-7.64284	112.32268	8	
+The ARYA Barbershop	Jl. Kapten Pierre Tendean, Jombang	-7.54648	112.22340	8	
+Mbah Man Barber Shop	Jl. Mastrip, RT., 03/RW.02, Tulungagung	-8.08007	111.90740	8	
+Barbour Drink	Jl. Raya Sutorejo No.102, RT.003/RW.06, Surabaya	-7.26142	112.78926	8	c
+Barbershop	Ps. Sinar Baru, Surabaya	-7.32317	112.78075	8	
+Dony BarberShop	Jl. Raya Solo - Tawangmangu Jl. Gedangan, Karanganyar	-7.62649	111.08829	8	
+Ndasmu Barbershop Pusat	Jl. KH. Nawawi No.39, Mojokerto	-7.46944	112.43753	8	
+Ampro Salon and Barbershop	Jl. Raya Denpasar - Gilimanuk Timur Spbu Tuwed, Tukadaya, Me, Jembrana	-8.32550	114.54178	8	
+Riz-Q Barber Shop & Salon	Jl. Supriadi No.66, Tulungagung	-8.07311	111.90253	8	
+Double Six Barbershop	Jl. Raya Tidar No.6, Malang Kota	-7.96681	112.61239	8	
+Pointbright barbershop	Jalan Diponegoro 79, Pasuruan	-7.59943	112.78207	8	
+Barber art Merakyat	Jl. H. Nur Rois No.15a, Malang Kabupaten	-7.93972	112.67678	8	
+Mafioso Barbershop&co	Jalan Brotonegoro Barat 136, Gresik	-7.14759	112.61096	8	
+Bosshead Barbershop	Gubeng Kertajaya XI No.20, Surabaya	-7.27791	112.75937	8	
+Barberzone barbershop Genteng	Jl diponegoro genteng, Banyuwangi	-8.38698	114.18353	8	
+kie barbershop	Jl. Pelita Tama No.45, Madiun Kota	-7.62228	111.53781	8	
+Mr. One Barbershop	Jalan Joyoboyo 34, Surabaya	-7.29870	112.73251	8	
+PND Barbershop	Jembrana	-8.31737	114.56094	8	
+OneBro Barbershop	Jl. Mulyorejo No.30, Surabaya	-7.26449	112.77791	8	
+Iki Barbershop	Jl. Simpang Gajayana No.64, Malang Kota	-7.94707	112.60615	8	
+D&A Barbershop	Jl. Terminal No.6, Pati	-6.75708	111.04840	8	
+Androk Barbershop & Cafe	Jl. Pesantren, RT.06/RW.08, Malang Kabupaten	-8.17098	112.69521	8	
+Seblak Barbar Jember	Jl. Ikan Paus Gg. II No.1, RW.011, Jember	-8.18561	113.66241	8	f
+Ibiza Barbershop ( jetis kulon )	Jl. Jetis Kulon No.79, Surabaya	-7.30671	112.72981	8	
+Varo Barbershop	Depan Balai Desa Besowo, Desa Besowo, Kediri Kabupaten	-7.81848	112.30329	8	
+I'M Barbershop	Jl. H. Agus Salim, Madiun	-7.54481	111.66196	8	
+Arshaka Barbershop	Jalan Dokter Wahidin Sudirohusodo, Jombang	-7.55117	112.22341	8	
+Femcut Barbershop	Jl. Niken Gandini, Ponorogo	-7.83842	111.50573	8	
+Asoka Barbershop	Jl. Joyoboyo, Blitar	-8.08405	112.32912	8	
+Ahrar Barbershop	Gg. III No.8, Surabaya	-7.30855	112.75464	8	
+Joeragan Barber Kedungadem	Joeragan barber dpn pukesmas kedungdem, Bojonegoro	-7.30295	112.04659	8	
+Hype Barbershop	Jl. Doro Putih No.10, Kediri Kabupaten	-7.82734	112.05000	8	
+Markaz Barbadozz	Jalan Argopuro 1, Kudus	-6.80026	110.90598	8	
+Gent's Barber Shop	Ruko, Jl. Babatan Pantai Jl. Kenjeran No.598, Surabaya	-7.25244	112.79264	8	
+Fatih BarberShop	Malang Kabupaten	-8.15742	112.67036	8	
+Barbies Laundry	Jl. Pakis Argosari No.41, Surabaya	-7.29264	112.71231	8	
+St Barbershop	Jalan Raya Ponorogo 77	-7.81424	111.50297	8	
+Delta Barber Shop	Jl. Anyelir No.24, Kediri Kabupaten	-7.75578	112.18310	8	
+Dr Barbershop	Jl. Halim Perdana Kusuma No.76, Kediri Kota	-7.82025	112.02218	8	
+SORS Barber	Ruko Bintoro, Jl. Ketampon No.Kav B-18, Surabaya	-7.28642	112.73695	8	
+Barbies	Jl. Hayam Wuruk No.13, Grobogan	-7.08741	110.91771	8	
+JHON Barbershop	Jalan Letjend Suprapto Perumahan Garden Family Ruko No, 05, 	-7.85798	111.49307	8	
+D'OR Barbershop	Jl. Gersikan No.1, Surabaya	-7.25421	112.76158	8	
+Asfa Barber Shop	Jl. KH.Ma'shoem, Rembang	-6.70014	111.44736	8	
+Patriot barbershop	jln.kutusari utara.no:46 B, Surabaya	-7.33291	112.74843	7	
+Salon & Barbershop 85	Jl. Mayjend Sungkono No.85, Tulungagung	-8.06361	111.89561	7	
+cukor_bro_barbershop_kds	CUKOR BRO BARBERSHOP & BARBERSCHOOL mlati kidul gg nyai dasi, Kudus	-6.81307	110.85019	7	
+Raja Cukur Barbershop	Jl. Candi Panggung Bar. No.171, Malang Kota	-7.93372	112.61427	7	
+Grandmacho Barbershop Pokoh	Jalan Diponegoro, Wonogiri	-7.81207	110.94038	7	
+Father N Sons Barbershop - Spesialis Cukur Rambut Rapih Kota Madiun	Jl. Salak No.74, Madiun	-7.64114	111.52416	7	
+Kursus Barbershop Magetan	panekan, Magetan	-7.60886	111.32240	7	
+Mr.Boss Barber Shop	Jalan Raya Darmo 95b, Surabaya	-7.28893	112.73936	7	
+Fellow Barbershop Growong Ki	Jalan Juana 3, Pati	-6.70766	111.13901	7	
+Tjoekoer Bawah Pohon Barbershop Pasuruan	Jl. Panglima Sudirman No.84, Pasuruan	-7.65565	112.89744	7	
+Captain's Barbershop	Jl. Melati No.20, Malang Kota	-7.95529	112.63171	7	
+J_funk Barbershop	Ds. Pinggirsari, Kec. Ngantru. Kab. Tulungagung	-8.06667	111.89999	7	
+mrlux.barbershop	Jalan Sukolegok 2, Sidoarjo	-7.37964	112.69450	7	
+Mr. Barber Surabaya	Jl. Siwalankerto Timur No.mor 214, Surabaya	-7.33732	112.73987	7	
+Barbershop Master Sirah	Jalan Petemon Barat 43, Surabaya	-7.26812	112.72208	7	
+Barberto	Jalan Kaliurang 8, Sleman	-7.38463	111.31560	7	
+Hellost Barbershop	Jl. Madukoro No.260, Malang Kabupaten	-7.83234	112.70055	7	
+Macho Barbershop Sembungin	Jalan, Sembungin	-6.79683	111.75237	7	
+Pahlawan Barbershop and Course	Jl pahlawan, Pati	-6.74639	111.02408	7	
+Seventy Razors Barber Shop	Jalan M T Haryono X 3, Malang	-7.94160	112.60910	7	
+Afindar Barbershop		-7.60619	112.16277	7	
+Newman barbershop	Waterplace residence, Tokan Waterplace B-25, Surabaya	-7.29245	112.67273	7	
+Merah Putih Barbershop Tulungagung	Jl.Pattimura, Tulungagung	-8.09251	111.88557	7	
+On Point Barbershop	Jl. Gajah Mada No.124, Lumajang	-8.11319	113.22842	7	
+WR Man Barber Shop	Imam bonjol Jalan Raya, Malang Kabupaten	-7.94776	112.74676	7	
+The Rocketman Barbershop	Jalan Dr Ir Haji Soekarno 28, Surabaya	-7.32917	112.78110	7	
+Barberboss Malang	Jl. Simpang Ijen Blok A No.4, Malang Kota	-7.96336	112.62368	7	
+Alfi Barber Shop	Pandantoyo, Kertosono	-7.58854	112.09392	7	
+Zero Barbershop	Jalan Kusuma Bangsa 64, Jombang	-7.54783	112.22869	7	
+Junior Barbershop (Sumberlawang)	Jalan Sumberlawang - kedung ombo km.01, Kecamatan Sumberlawang	-7.32855	110.85984	7	
+Barbershop Lek Enthong	bulu rt 23, Sambirejo	-7.49105	111.11987	7	
+Barbershop Spotcut	Gempol, Sambirejo, Kabupaten Sragen, Kecamatan Sambirejo	-7.49581	111.08601	7	
+66 BARBERSHOP	11 Jalan Pemuda Timur, Kecamatan Bojonegoro	-7.15318	111.89703	7	
+Ben Mooro The Barbershop	Jl. Cisedane RT. 16 RW. 05 Mejayan, Kabupaten Madiun	-7.54443	111.66903	7	
+Rise of Barber	Jalan Slamet Riyadi, RW.RT5 RW7, Rembang	-6.72049	111.34302	7	
+Coolio Barbershop	Jl. Soekarno Hatta, Kecamatan Lowokwaru	-7.94631	112.61794	7	
+Vorman Barbershop	Jalan Gajayana IV 6, Malang	-7.94746	112.60899	7	
+Baihu Tattoo and Barbershop	Jalan Raya Langsep 57, Malang	-7.98234	112.61467	7	
+Garage Barbershop	Jl Ki Ageng Manis, Kecamatan Kepung	-7.78789	112.24641	7	
+Mojo Barbershop	Jl. Sumber Boto, RT.01/RW.01, Kecamatan Mojowarno	-7.64304	112.32252	7	
+Sabian Barber Soccer 14 Mojokerto	Jl. R.A Basuni No.25Kepindan, Dalmon Selatan, Japan, Kecamatan Sooko	-7.50020	112.42294	7	
+INOT Barbershop	Jalan Raya Ngijo 280, Malang	-7.90019	112.60316	7	
+Cheng’s Barbershop	Teguh Jajar Rt08/02, Sragen	-7.42680	111.03551	7	
+Barbershop KDM Malang	Jalan Tambaksari 32, Malang	-7.94430	112.60603	7	
+STARCUT BARBER.CO	Dsn. Kesiman RT. 001 RW. 001 Ds. Kesiman, Kec. Trawas, Kabup	-7.66303	112.60268	7	
+Reborn Barbershop Kudus	Wergu Wetan, Kudus	-6.81593	110.85281	7	
+One Barbermen	jl gading mangu perak, Kecamatan Perak	-7.57207	112.16064	7	
+Barbershop Assalam	Jalan Joyo Suryo 615, Malang	-7.94071	112.60159	7	
+Gen Bagoes Barbershop	Jalan HOS. Cokroaminoto, Sragen	-7.42646	111.03275	7	
+Barbershop Malang & Barber Panggilan - Plontos	Jl. Candi Mendut No.48, Mojolangu, Kec. Lowokwaru, Malang	-7.94199	112.63020	7	
+Cukurmbois Barbershop Modong	jl raya modong, depan masjid modong. tulangan. sidoarjo, Kecamatan Tulangan	-7.45840	112.64908	7	
+König Barbershop & Toasty Bread	Jl. Danau Bratan E1-I No.12A, Malang	-7.97677	112.66317	7	
+Don Barbershop	Perum Citra Sentosa 24, Sidoarjo	-7.46122	112.68982	7	
+Allure Barbershop	Jalan Raya Sumput 2, Sidoarjo	-7.44015	112.68319	7	
+06Swan Cafe And Barbershop	Jl. Kav. DPR IV, Nggrekmas, Pagerwojo, Kec. Buduran, Kabupat, Kecamatan Buduran	-7.43980	112.71291	7	c
+Tom's Barbershop GOR	Jalan Pahlawan 200, Sidoarjo	-7.44927	112.70757	7	
+Potong Rambut Hm Barbershop	Jl. Raya Menganti Sidomulyo No.20, Kecamatan Menganti	-7.29408	112.59215	7	
+Charmingman Barbershop	Vila Taman Telaga TJ1 / 35E, Citraland, Jeruk	-7.29575	112.65434	7	
+Sahabat Kita Coffeshop & Barbershop	Dukuh Kupang Timur X no.31, Kecamatan Sawahan	-7.28297	112.71897	7	
+dr barbershop	jl. andansari 119B, lamongan	-7.11513	112.41367	7	
+Barbarossa	Jalan Bawean 37, Ngagel, Wonokromo, Surabaya, East Java	-7.27760	112.74809	7	f
+Alexo Barber Shop	Jl. Karang Menjangan, Surabaya	-7.27549	112.76286	7	
+Zona Barbershop Surabaya	Jalan Kapasari 1, Surabaya	-7.24815	112.75034	7	
+Bosshead Barbershop	Jalan Gubeng Kertajaya XI Raya No. 7, Surabaya	-7.27621	112.75713	7	
+Thefortuna.barberstudio	Jalan Raya Babatan Pratama 19, Surabaya	-7.31364	112.68662	7	
+De Pablo's Barbershop	Jl Petemon Kali no 39, Kecamatan Sawahan	-7.26354	112.72470	7	
+Hm Barbershop 2	Jl. Raya Wisma Lidah Kulon Z-27, Kecamatan Lakarsantri	-7.31392	112.65195	7	
+Racer Cuts Barbershop	Jl. Raya Permata Suci No.39a, Suci, Kec. Manyar, Kabupaten G	-7.14982	112.59737	7	
+Manhood Barber	Jln. siwalankerto - frontage A.yani, Wonocolo	-7.33726	112.72944	7	
+B_u Barbershop 2	Jl. Gerilya, Kecamatan Gading	-7.87315	113.37782	7	
+Mr. Abbey Barbershop	Jalan Embong Terusan Betiring, Gresik	-7.17698	112.58532	7	
+Barbecue 78	Jalan Babatan UNESA 21, Babatan, Wiyung, Surabaya, East Java	-7.30628	112.67439	7	f
+Tjokoeran The Barbershop	jl kendangsari gg sdinpres, Kecamatan Tenggilis Mejoyo	-7.32311	112.75146	7	
+David Barber Shop	Kutisari Selatan IV no 3, Kecamatan Tenggilis Mejoyo	-7.33496	112.74451	7	
+Rav Barbershop	Jln. Sumatera No. 25A, Kecamatan Kebomas	-7.15691	112.61552	7	
+Republik Barbershop (Banyuanyar)	Jl. Raya Tegal Siwalan, Dusun Krajan, Liprak Kulon, Kec. Ban	-7.85927	113.30138	7	
+B_u Barbershop 1	Jl. Astasura, Kecamatan Gading	-7.87027	113.37383	7	
+Middle East Barber Shop	Jalan Malik Ibrahim 36, Gresik	-7.15924	112.65661	7	
+Alayka Barbershop	Jl. Walanda Maramis ,Barak, Sidoharjo, Kec. Pacitan, Kabupat, Kecamatan Pacitan	-8.20093	111.08689	7	
+Ominan barber shop	Jl.Veteran, Pacitan	-8.19189	111.10488	7	
+Atim Wunguan Barberman	masuk gang depan rumah tingkat, timur haedarnet, Kecamatan Kencong	-8.27324	113.35674	7	
+Van Dhanu Barbershop	Jalan Raya Kidangbang, Wajak, Malang, Jawa Timur, Indonesia	-8.09854	112.73544	7	
+Java Barbershop	Jalan Raya Bululawang 7, Malang	-8.07749	112.64225	7	
+David Barbershop	Sumber Pakem, Kecamatan Maesan	-8.04419	113.79790	7	
+D'Kings Barbershop and Cafe	Jalan Adi Sucipto 92, Banyuwangi	-8.23338	114.36037	7	
+The AL's Barbershop	Jatisari, Wongoiri	-7.82737	111.12507	7	
+Barbercof Kediri	Jalan Jenderal Gatot Subroto, Kediri	-7.78154	112.00050	7	
+Chopshop.24 Barbershop	Jalan Medang Kamulan 24, Balowerti, Kota, Kediri Regency, Ea	-7.80563	112.01289	7	
+Muhib Barbershop	desa sumber cangkring kec gurah, Kecamatan Gurah	-7.82175	112.10268	7	
+Ratops Barbeshop Pare	Brawijaya, Kecamatan Pare	-7.75524	112.17876	7	
+Banyumili88 Barbershop	dukuh jatisari rt04/rw01, desa mranggen, kec polokarto, kab , Kecamatan Polokarto	-7.63161	110.89942	7	
+Mvds.kra Barbershop	temu ireng,tegal gede,kecamatan karanganyar,kabupaten karang	-7.60449	110.97092	7	
+A. M Barbershop	JL KAPT MULYADI, Kecamatan Karanganyar	-7.59454	110.93268	7	
+Atlas Barbershop	PUNDAK, JATI, JATEN, KARANGANYAR	-7.59382	110.92517	7	
+Heart Barbershop	Jl. Nusama, Puntukrejo, Ngringo, Kec. Jaten, Kabupaten Karan, Kecamatan Jaten	-7.55526	110.87653	7	
+Big Brother Barber Shop	Ruko San Diego Pakuwon City, Kecamatan Mulyorejo	-7.26984	112.80589	7	
+D'al Salon&Barbershop	Etan Pasar Betal blok A no.02 Link.Pucung Kel.Kedungrejo, Kecamatan Nguntoronadi	-7.92219	110.95287	7	
+Mekarya Barbershop Palur	Jl. Solo-tawangmangu km 06, pasar sibedil, Dagen, Kec. Jaten	-7.56817	110.87362	7	
+Mekarya barbershop Jaten	Jl. Solo-tawangmangu km 06, pasar sibedil, Dagen, Kec. Jaten	-7.57102	110.87877	7	
+Barby's	Grand City, Lt. 4, Surabaya	-7.26299	112.75027	7	f
+Mas JUN BARBERSHOP	mBulu, Karanganyar	-7.57642	110.89715	7	
+Boy's Barbershop Part 2	Jl.Kauman Mangli Jember, Kecamatan Kaliwates	-8.19289	113.65083	7	
+Brocode Gentlemen's Barbershop	Jl. Dr Sutomo No. 10, Blitar	-8.09951	112.17855	7	
+Slacker Barbershop	Jalan Ciliwung 103, Blitar	-8.08550	112.16898	7	
+Bud Barbershop	Jalan Tentara Pelajar, Sukoharjo	-7.67705	110.85313	7	
+KALINGGA barbershop&barberschool	Jalan Kapten Tendean 112, Kediri	-7.84612	112.03024	7	
+Barbecue 78	Dharmahusada 172, Mojo	-7.26851	112.77216	7	f
+RICH BARBERSHOP	Jl.Pandowo Rt03 Rw01 Jeru - Turen, Kecamatan Turen	-8.16349	112.68720	7	
+Bazza Barbershop	Jalan Uteran-Goranggareng, Magetan	-7.70573	111.44276	7	
+Mir@cle Barbershop	Jalan Jenderal Ahmad Yani 104, Sragen	-7.41412	111.01575	7	
+Tjoekoer Bawah Pohon Barbershop Pakuwon City	Jalan Kalisari Dharma 1, Surabaya	-7.26109	112.80431	7	
+Meet the Barber	Perumahan Pratama, Jl. Raya Babatan Pratama No.7 Blk A, Surabaya	-7.31249	112.68687	7	
+Fians Barbershop & Kursus Lancar	Jalan Balai Desa Ganting 1, Sidoarjo	-7.43146	112.67654	7	
+Fians Barbershop & Kursus Lancar	Jalan Balai Desa Ganting 1, Sidoarjo	-7.39775	112.70969	7	
+Broadway Barbershop Margorejo	Jl. Margorejo Indah No.D205E, Surabaya	-7.31700	112.74972	7	
+The Barbershop by Relaxing	73 Kav. 1, No Jl. MT. Haryono, Malang Kota	-7.94626	112.61232	7	
+GoodFellas Barbershop	Jl. Raya Sukomanunggal Jaya No.2K, Surabaya	-7.26937	112.69404	7	
+Juragan Barbershop	Jalan Garuda 17, Sidoarjo	-7.34486	112.75166	7	
+Kurniawan Barbershop	Jl. Lisman No.8, Bojonegoro	-7.14238	111.90208	7	
+Anugrah Barbershop	Jl. Kenjeran No.428, Surabaya	-7.24825	112.77861	7	
+Ronz Creative Barber and Salon	Jl. Stadion Barat No.28, Malang Kabupaten	-8.17073	112.69116	7	
+Barbershop Ben Bagus - Jl. Embong Malang 78 H, Surabaya	Jalan Embong Malang 78H, Surabaya	-7.25928	112.73534	7	
+Sadimo Barber Shop	Jalan Mastrip No.69 Ruko Elphasindo, Jember	-8.15946	113.71821	7	
+Richdjoe Barbershops.sby	Jalan Nginden Semolo 101, Surabaya	-7.30029	112.77168	7	
+BarbarikaLand Rembang	Jl. Slamet Riyadi Gang Klampis Kelurahan Sumberjo, Rembang	-6.71720	111.34232	7	
+Reyvan Barbershop Tulungagung	Panjerejo, Tulungagung	-8.13557	112.01608	7	
+Camelot Barbershop	Jalan Siwalankerto Timur 185, Surabaya	-7.33719	112.73959	7	
+Prosperous Barber Shop	Jl. Gajayana, Malang	-7.94498	112.60821	7	
+Rm Barbar	Jalan Veteran 139, Blitar	-8.10549	112.16771	7	f
+Pitstop Barbershop	Jl. Dr. Cipto No.107, Bojonegoro	-7.15705	111.88657	7	
+Ken BarberShop	Jombang	-7.55071	112.25397	7	
+Barbergank Barbershop	Tulungagung	-8.05031	111.86768	7	
+The Roots Barbershop	Jl. Soekarno Hatta No.Soekarno Hatta Business Center Kav 10 , Malang	-7.94307	112.62031	7	
+Varo Barbershop	Depan Balai Desa Besowo, Desa Besowo, Kediri Kabupaten	-7.85275	112.30019	7	
+Kings Salon and Barber	Jl. Raya Karang Nongko Sukodono No.1981, Sidoarjo	-7.40806	112.67281	7	
+Pribumi Barber Tattoo	Jl. Raya Tebo Sel., RT.05/RW.02, Malang Kota	-7.99413	112.60188	7	
+Mr.John Barbershop	Banyuwangi	-8.22424	114.36494	7	
+Rumah Cukur Rra_dhen Barberbr0w Tulungagung	Ds Sumberjo Kulon,Tulungagung	-8.10394	111.99218	7	
+Brotherhoods Cafe & BarberShop	Jln. Basuki Rahmat, Situbondo	-7.70194	114.01791	7	
+Kitchen Barbershop	Jl. Gubernur Suryo No.34, Jombang	-7.55531	112.22710	7	
+O'Kiss Barbershop	Ruko Firdaus No.B14, Jombang	-7.56461	112.34079	7	
+Big Brother Barber Shop	Jalan Embong Malang 10, Surabaya	-7.26050	112.73827	7	
+K3rn Barbershop	Jl. Hos Cokroaminoto No.55, Kudus	-6.80789	110.85554	7	
+Djaya Barbershop	Stand pasar Yosowilangun (pertigaan lampu merah Jombang, Lumajang	-8.23325	113.31084	7	
+Dyan's Barbershop	Galeh-kuwu km.01, Grobogan	-7.25144	111.08819	7	
+the ganteng barbershop	Jl. Mangkurejo No.37, RT.10/RW.5, Sidoarjo	-7.40626	112.76077	7	
+Big Brother Barbershop	Jl. Komp. Pakuwon City, Surabaya	-7.27713	112.80552	7	
+Boston Barbershop	Jalan KH Hasyim Ashari 19b, Malang	-7.98306	112.62679	7	
+GoodFellas Barbershop	Ruko Graha Family Blok B No. 8, Surabaya	-7.29204	112.67657	7	
+Dkings Barbershop Cafe & Eatery	Jl. Adi Sucipto No.96, Banyuwangi	-8.23337	114.36034	7	
+D Flaneur Barbershop and Cafe	Jalan Karimata 80, Jember	-8.17364	113.71976	7	
+Hairgumz Barbershop	Jl. Adi Sucipto No.143, Banyuwangi	-8.23593	114.36159	7	
+Vhan Barber	RT., 01/RW., 02, Gresik	-6.98929	112.50537	7	
+Barbershop Dharmawan Family	Jl. K.H. Hasyim Ashari No.19B, Malang Kota	-7.98316	112.62672	7	
+Ngagel Jaya Barber Shop-Surabaya	Surabaya	-7.29196	112.74773	7	
+The Magic Barber Shop	Jl. Keputih Tegal No.20d, Surabaya	-7.29056	112.80041	7	
+Sewa Lift Barang Barbender Sulawesi Utara	Jalan Tlogomas 26, Malang Kota	-7.92759	112.60274	7	
+Sewa Lift Barang Barbender Sulawesi Utara	Jalan Tlogomas 9, Malang Kota	-7.93368	112.60455	7	
+Cupit urang barber	Genteng, Banyuwangi, Indonesia	-8.36648	114.18938	7	
+Masthrey Barbershop 1	Sukoharjo	-7.57679	110.88103	7	
+Jack Barbership	Desa Gebangmalang RT.04/RW.01, Mojokerto Kabupaten	-7.48518	112.46474	7	
+Majesty Barber	Jalan Gatot Subroto 16, Jembrana	-8.36033	114.62163	7	
+Marvelous Barbershop	Jl. Raya Tropodo No.56, Sidoarjo	-7.36396	112.76415	7	
+Harves Barbershop	Jl. Rajawali No.54, Sidoarjo	-7.39246	112.76245	7	
+Shandy Barbershop	Jalan Bamban 26, Malang	-7.95583	112.68535	7	
+Arneting barbershop	Jalan KH Wahid Hasyim 1, Banyuwangi	-8.21530	114.37328	7	
+Ndasmu Barbershop	Jl. Hos Cokroaminoto, Probolinggo	-7.75834	113.21461	7	
+Littlechop Barbershop	Jalan Brawijaya 18, Kediri Kabupaten	-7.75885	112.18697	7	
+Kepuh Barbershop	Jl. Kebonsari No.2, RT.04 rw02, Malang Kota	-8.01805	112.61993	7	
+Larisso Barbershop	Jl. Raya Kecipik RT12 RW04 Masangan Kulon, Sukodono, Sidoarjo	-7.39112	112.69146	7	
+Barbero Barbershop	Pakuwon Trade Center LG, Jl. Pakuwon Indah No.02-03, Surabaya	-7.29012	112.67429	7	
+Coolman Barbershop	Jl. Raya Tlogomas No.30, Malang	-7.93217	112.60291	7	
+Raja Cukur Barbershop	Jalan Soekarno Hatta 369, Ponorogo	-7.86977	111.47002	7	
+K'BOY Barbershop	Jl. Brigjend Pol Imam Bahri Kios Wisma Asri No. 25 B Kel Pes	-7.83427	112.05048	6	
+Rahma Salon & Barber Shop	Tulungagung	-7.99740	111.82317	6	
+Oi Barbershop	Jl. Pahlawan No.38, Jombang	-7.54472	112.23934	6	
+Tu7uh Barber Shop	Jalan Menganti Karangan 64, Surabaya	-7.31063	112.68268	6	
+Fatih BarberShop	Malang Kabupaten	-8.17365	112.68102	6	
+Lee Massage and Barber	Jalan Sawo 10 Perum. Magersari Indah, Mojokerto	-7.46636	112.45988	6	
+Elegance_barbershopsby	Ruko san antonio n1 - 121 pakuwon city, Surabaya	-7.25529	112.78252	6	
+Barbershop veadolorosa	Jalan Merdeka 115, Jombang	-7.63857	112.29620	6	
+Barbershop and Salon Prada	Jl. Manyar Rejo No.5, RT.005/RW.05, Surabaya	-7.29358	112.76293	6	
+Masbhul barbershop	Ponorogo	-7.95244	111.46976	6	
+Golden Barbershop Kudus	Jalan Pattimura 99c, Kudus	-6.81944	110.85175	6	
+Football Barbershop	Jl. Mayjen Sungkono No.180, Surabaya	-7.28854	112.70872	6	
+Flux Cut Barbershop	Gresik	-6.91165	112.53466	6	
+Vano salon & barbershop	Jember	-8.25977	113.48203	6	
+Clasico Barber Shop	Jl. Karah Indah II No.18 Blk H, RT.003/RW.10, Surabaya	-7.31367	112.71786	6	
+Playboy Joe Barbershop	pasar tingkat mimbaan baru, Situbondo	-7.70716	114.01228	6	
+Barberaja.png	Jalan Menur 2, Ponorogo	-7.86665	111.47585	6	
+HOMESICK Barbershop	Jl raya pati-gabus km 1.deretan ruko Semampir (depan toko ja	-6.76072	111.05003	6	
+Paris 2 Barbershop	Jl. Raya Babat No.270, Lamongan	-7.10125	112.17117	6	
+Trilogy Barbershop	Jl. Raya Moh. Yamin No.251, Sidoarjo	-7.41259	112.57963	6	
+D'Barbershop	Jl. Kamboja, RT.01/RW.02, Kediri Kabupaten	-7.79995	112.10029	6	
+Tonggengz Barbershop	Jl. Bolodewo Jl. Genteng No.km 2, Banyuwangi	-8.31023	114.27023	6	
+Elok Barber Shop	Jl. Sedap malam, petungasri, Pasuruan	-7.65444	112.68861	6	
+Barber King	Jalan Tenggilis Mejoyo Blok C 4, Surabaya	-7.31745	112.76335	6	
+Capitol Barbershop	Citraland G-Walk Galeria CG2 No.6, Jl. Raya Lidah Wetan, Surabaya	-7.29117	112.65493	6	
+tjokoeran the barbershop	jl kendangsari gg sdinpres, Surabaya	-7.32371	112.74535	6	
+Darp Barbershop and Coffee Bar	Sasak perot, Banyuwangi	-8.21427	114.34511	6	
+Rottenroots Barber	Jalan Plawa 36, Jembrana	-8.34753	114.61966	6	
+Joe Barber Shop	Mimbaan Barat Mimbaan Panji, Situbondo	-7.70546	114.01102	6	
+Detail BARBER Shop	Jl. Raya Boboh No.98 A, Gresik	-7.25006	112.56139	6	
+DenBagoes barbershop	JL Kartini tanggul, Jember	-8.16293	113.45616	6	
+NOMS Barbershop	Timur Kantor Kabupaten Wonogiri	-7.81667	110.91701	6	
+Tommy Barber Shop & Kiddy	Sebelah masjid Al Amin, Lamongan	-7.09897	112.24979	6	
+Indigo Barbershop	Jl. Raya Pasar, Malang Kabupaten	-8.12860	112.48945	6	
+Glamour Salon and Barbershop	Jl. Krukah Selatan No.98A, Surabaya	-7.29515	112.75272	6	
+What's good barbershop	Bondowoso	-7.83615	113.94925	6	
+Twins Barbershop	Jl. Raya Solo - Ngawi No.178, Sragen	-7.43007	111.00781	6	
+JM King Barbershop and Salon	tegalmulyo, Karanganyar	-7.60077	110.94866	6	
+R-Barbershop	Sidoarjo	-7.47057	112.70741	6	
+Bayu Barbershop	dsn. pasinan kulon RT 01,RW 05 ds. kupang kec. jetis \nKab. 	-7.40014	112.42909	6	
+Waroong Cukur Barbershop	Jl. Gubeng Masjid No.47, Surabaya	-7.26706	112.75282	6	
+Inkoppol Barbershop	https://goo.gl/search/INKOPOL+BARBERSHOP+Jl.+Penjaringan+Sar, Surabaya	-7.32094	112.82323	6	
+AVW Salon & Barber HAIR & MakeUp Expert Centre	AVW SALON & BARBER HAIR & MAKEUP EXPERT CENTRE , Jl. Yos Sud	-7.58505	112.32482	6	
+hairgoods.barbershop	KFC Karangwaru Futsal Centre, Jalan Dr Sutomo VIII 82, Tulungagung	-8.07058	111.89731	6	
+Red Barbell Gym	Jalan Dewi Sartika Atas Sisir Kec. Batu	-7.88275	112.52650	6	
+Bwx Barbershop	Banyuwangi	-8.47519	114.22548	6	
+Ace Barbershop	Perum permata tasikmadu Jalan Loncat Indah ruko kav. 3, Malang	-7.92152	112.61896	6	
+Goodfellas Barbershop Klampis	Ruko, Arief Rahman Hakim No.51, Surabaya	-7.28942	112.77592	6	
+NA Barbershop	Jl. Manukan Dalam No.21k/30, Surabaya	-7.26077	112.66737	6	
+Mistermax Barbershop Jombang	Jalan Brigjen Katamso 22, Jombang	-7.54489	112.22778	6	
+Family Barbershop	Jl. RA Kartini, Pasuruan	-7.64066	112.91096	6	
+One Style Barbers	Jl. Panglima Sudirman No.1c, Gresik	-7.16248	112.65510	6	
+Ryan_Barbershop	Jalan Basuki Rahmat 12, Banyuwangi	-8.20539	114.37389	6	
+D'Klimiz Custom Barber Shop and Spiritual Totok Syaraf	Rejoagung Kecamatan Kedungwaru jalan pahlawan gang 3 nomer 3, Tulungagung	-8.04450	111.91506	6	
+Barbershop Andre	Kunjang	-7.66819	112.18519	6	
+The Pritz Barbershop	Jalan Raya Ponorogo-Trenggalek	-8.04523	111.65520	6	
+Mendhut Barbershop Jumantono	Depan SMP N 1 Jumantono Kakum, Genengan, Jumantono, Karanganyar	-7.66581	111.01125	6	
+Yoseph Salon & Barbershop	@ Classy House, Jl. Bend. Sigura-Gura Barat No.4, Malang Kota	-7.95571	112.60649	6	
+Bintang barbershop	Jatisari.sedayu.jumantono, Karanganyar	-7.67174	110.94942	6	
+Keclex Barbershop	Jl. Masaran - Gawan No.RT.25, Sragen	-7.42346	110.93901	6	
+Maxima Barbershop	Jl. Perum Jenggolo Asri, Sidoarjo	-7.43898	112.70950	6	
+Goodfellas Barbershop Dan Hairlab	Surabaya	-7.31068	112.67934	6	
+Y & E Barber Shop	Jl. Raya Kemantren, Malang Kabupaten	-7.94143	112.75222	6	
+Barber TUANApoloz	Jl. Cendrawasih No.36, Jembrana	-8.35244	114.62853	6	
+Smith Barbershop Surabaya	Surabaya	-7.27025	112.80519	6	
+BritClass Barbershop	Jl. Raya Dukuh Kupang Dukuh No.47, Surabaya	-7.28213	112.71652	6	
+Big Brother Barber Shop	Jl. Pucang Anom No.8, Surabaya	-7.28442	112.75198	6	
+Pa'O Barbeshop	Jalan Raya No.64, Malang Kabupaten	-8.10236	112.54710	6	
+Elzio barber shop	Pati	-6.86929	110.99841	6	
+Javas Barbershop	Ruko Jl. Bhayangkara No.10, Sragen	-7.43110	111.02557	6	
+Victorio Barbershop	Jl. Bhayangkari, RT.9/RW.3, Sidoarjo	-7.53976	112.68856	6	
+Cukurmbois Barbershop	Sidoarjo	-7.45708	112.67879	6	
+Nandy Barbershop	Grobogan	-7.10077	110.91293	6	
+Arfa Barbershop	Jalan Rungkut Industri Raya 17, Surabaya	-7.33014	112.75845	6	
+Arfa Barbershop	Jalan Rungkut Industri Raya 17, Surabaya	-7.33078	112.76776	6	
+Arya Barbershop Blora	Jl. Pemuda No.30, Blora	-6.97017	111.41750	6	
+Jongkatan Klimis Barbehome	Karanganyar	-7.66278	111.11497	6	
+Regan Barbershop	Pasuruan	-7.57289	112.72582	6	
+Murphys Barbershop	Pepelegi Indah, Jalan Tangkuban Perahu 67, Sidoarjo	-7.36728	112.72585	6	
+Coolcuts Barbershop Iklan	Jalan Kaliwaron 36, Surabaya	-7.26344	112.76779	6	
+Downtown's Barbershop	Jl. Griya Kebraon Sel. Blok B No.12, Surabaya	-7.33234	112.70094	6	
+D'mas Barbershop	Jl. Gatot Subroto No.65, Pacitan	-8.20268	111.09991	6	
+Seventy Razors BarberShop	Ruko Dinoyo Tanah Agung Square Kav.3, Malang Kota	-7.94559	112.61215	6	
+Richdjoe Barbershops	Jl. Sigura - Gura No.2 Kavling 4, Malang Kota	-7.95808	112.61135	6	
+Galaxy Barbershop	Jatirogo	-6.85640	111.66058	6	
+arief barbershop	Banyuwangi	-8.34612	114.32866	6	
+dr.tjoekoer barbershop	Jl. Raya Cepu - Bojonegoro	-7.17318	111.65847	6	
+Alexo Barbershop	Jalan Pucang Anom Timur 1, Surabaya	-7.28113	112.75603	6	
+Nylempit Barbershop	Jl. Flamboyan Atas No.31, Batu	-7.87020	112.50415	6	
+Barbar Chinese Food	Jl. Ngagel Rejo No.41, Surabaya	-7.29601	112.74579	6	f
+Aza Barbershop	Jalan Raya Lijen, Banyuwangi	-8.21695	114.31576	6	
+Janoko Barbershop	Jalan P. Sudirman, Rembang	-6.70536	111.35591	6	
+Millennial Barbershop	Jl. Raya Blora-Cepu km.09 Tempel ,Jepon	-6.97233	111.45747	6	
+Millennial Barbershop	Jl. Raya Blora-Cepu km.09 Tempel ,Jepon	-6.96712	111.41285	6	
+Star Barbershop	Jalan Manukan Tama A3/17, Surabaya	-7.26063	112.66695	6	
+Sheo barbershop	Ds.Sumberejo kulon, Ngunut-Tulungagung	-8.11179	111.99139	6	
+S K Y Barbershop	Jl. Dr. Susanto No.102, Pati	-6.74148	111.04213	6	
+Gentlemans barber shop	Jalan Mayjend Panjaitan 172, Malang	-7.95288	112.61885	6	
+Ulink Barber	jl.kaliba'an mandaran, Jember	-8.37234	113.47572	6	
+Nagoya Barbershop	Jl. Candi Panggung No.73, Malang	-7.93769	112.62106	6	
+Tonys Barbershop Malang	Jalan Candi Panggung 45B, Malang	-7.93712	112.61999	6	
+Vincenzo Barbershop	Jalan Soekarno Hatta 28, Malang	-7.94503	112.61932	6	
+Lacker Barbershop	Jl. Pare Baru No.. 317, RT.01/RW06/RW.6, Kediri Kabupaten	-7.75877	112.27941	6	
+The Specialist Barber Shop	Tulungagung	-8.06797	111.84164	6	
+Holist Barbershop	Tulungagung	-8.08182	111.90281	6	
+Ateam Barbershop	Jalan Telaga Bodas 2, Jember	-8.27570	113.37156	6	
+barbershopkdm	Barbershopkdm, Pasuruan Kabupaten	-7.66155	112.69817	6	
+Barbershop Academy Kediri	Pare, Kediri. Jawa Timur	-7.79969	112.17715	6	
+COOLIO BARBERSHOP Petra	Jalan Siwalankerto 21, Surabaya	-7.33758	112.73125	6	
+BarbarikaLand	Jl. Slamet Riyadi Gg. Klampis, Desa Sumberjo, Kecamatan Remb	-6.70460	111.33321	6	
+Ademaro salon & barber	Surabaya	-7.26309	112.73132	6	
+J2 Barbershop	jL.Raya batu pacitan timur SDN7 baturetno, Wonogiri	-7.81667	110.91701	6	
+Pangeran Barbershop	Jl. Raya Jetis No.92, Mojokerto Kabupaten	-7.42827	112.46129	6	
+Depan Cermin Barbershop	Malang Kota	-8.03658	112.65404	6	
+Mr. Cukur Barbershop	Lippo Plaza Sidoarjo	-7.44636	112.69902	6	
+Nasa Barbershop	Gg. 1 No.30, Surabaya	-7.26815	112.66338	6	
+Lustre Barbershop 2	Jl. Jenggala Blok D2, Sidoarjo	-7.38821	112.73140	6	
+Libas Barbershop	Malang Kabupaten	-8.18000	112.42461	6	
+Kemod Barbershop	Jl. Raya Ngelom Megare No.698, Sidoarjo	-7.35086	112.68612	6	
+Captain Barbershop G-walk	Taman Gapura K8 G-walk, Citraland, Surabaya	-7.29029	112.65509	6	
+Barber Cafe	Lumajang	-8.28955	112.97274	5	
+Premiumcut.Barbershop Surabaya	Jalan Raya Darmo Permai III, Surabaya	-7.27810	112.69254	5	
+Sideway Barbershop	Jalan Brawijaya 72, Kediri	-7.75888	112.18711	5	
+Swiss Barbershop	Jalan Raya Tropodo 58, Sidoarjo	-7.36481	112.76413	5	
+Andi Barbershop Ngantru	Jl. Raya Pati-Gabus	-6.77892	111.05532	5	
+A Be Salon and Barbershop	Jl. Letkol Suwarno No.14, Madiun	-7.64005	111.53708	5	
+Emozhe Barbershop	Bangkalan	-6.93847	112.83740	5	
+Sejati Barber Shop	Jl. Halim Perdana Kusuma No.5, Bangkalan	-7.04981	112.74067	5	
+Barberkick	Jl. Kalimantan No.26, Blitar	-8.10192	112.18178	5	
+Don Juan Barbershop	Jl. Brigjend Sutran, RT.1/RW.1, Trenggalek	-8.06070	111.70964	5	
+Arjuna Barbershop	Jalan KH Ahmad Dahlan 9 14, Mojokerto	-7.46823	112.43430	5	
+Shafril Haircut Professional Salon and Barbershop	Pasuruan	-7.70347	112.71236	5	
+Sobers Barbershop	Jl. Terusan Surabaya, Malang Kota	-7.96403	112.61444	5	
+The Roots Barbershop HR	Jalan Mayjen Hr Muhammad 116, Surabaya	-7.28355	112.68985	5	
+Red District Barbershop	Jalan Babatan 19, Surabaya	-7.30773	112.67431	5	
+MosaLaki Barbershop	Jln. Pisang Candi Barat, Kota Malang	-7.97575	112.60844	5	
+Bengkel Barbara Speed	Jl. Ngampelsari No.4, RT.001/RW.003, Sidoarjo	-7.49344	112.71681	5	
+Sheo barbershop	Tulungagung	-8.10722	111.99592	5	
+Andrian's Hair Studio & Barbershop	Jl raya ngepeh Karangploso, Malang	-7.90342	112.60662	5	
+IMC Barbershop gerai 2	Jl. Ahmad Dahlan No.72a, Kediri Kota	-7.80039	112.00200	5	
+sm_barbershop_sda	Jalan Mongonsidi 14, Sidoarjo	-7.44892	112.72375	5	
+Praktis Barbershop	Jalan Rungkut Mananggal, Surabaya	-7.33763	112.76848	5	
+Barry Newcore Barbershop	Sumenep	-7.16536	114.33128	5	
+Rijal's Barbershop and Angkringan Papakiya	Jl. Pemuda, Tuban	-7.08662	112.17036	5	
+Flint Barbershop & Rendezvous	Jalan H R Muhammad 43a, Surabaya	-7.28682	112.70185	5	
+Angger Barbershop	Pati	-6.87354	110.99654	5	
+Barberkick Barbershop	Jalan Melati 26, Blitar Kota	-8.10295	112.15994	5	
+Barberkick Barbershop	Jalan Melati 26, Blitar Kota	-8.09020	112.18507	5	
+Plat K barbershop 2.0	Jalan Winong- Jakenan km 2, Winong, Pati	-6.80612	111.10197	5	
+Macho Barbershop	Jl. Raya Solo-Tawangmangu, Sukoharjo	-7.57594	110.88931	5	
+Razor Barbershop	Tunjungan Plaza 3 Lantai UG No. 2, Jl. Basuki Rahmat No. 8-1, Surabaya	-7.26340	112.74033	5	
+Tripleseven Barbershop	Jetak, Jalan Raya Jetak No.6, Pasuruan	-7.67225	112.70312	5	
+Grooming Barber	Badegan Kel., Badegan, Ponorogo, Indonesia	-7.87217	111.32830	5	
+Barix Barbershop	Pati	-6.70731	111.13838	5	
+Razor Barber Shop	Galaxy Mall, Jl. Dharmahusada Indah Timur No.35-37 L3, 365, Surabaya	-7.27303	112.78194	5	
+Jeavline Barbershop	Jl raya Ngampel sblm lampu merah Ngampel arah ke Nganjuk moj, Kediri	-7.78924	111.99632	5	
+Sobat barbershop profesional	Surabaya	-7.24165	112.77940	5	
+Barbershop 99	Jalan Panglima Polim, Bojonegoro	-7.16001	111.87892	5	
+Coolio Barbershop	Jl. Jakarta No.58, Malang Kota	-7.96522	112.62011	5	
+Groom sanchez barbershop	Jl. Kh wahid hasyim, Banyuwangi	-8.44327	114.19444	5	
+Sevenhead Barbershop	Jember	-8.17446	113.71896	5	
+potong rambut barbershop cukur mbois	Padi talangsuko turen, Malang	-8.14118	112.68708	5	
+Fatty Way Barbecue	Jalan Raya Darmo Harapan 20, Surabaya	-7.27121	112.68684	5	f
+Master Barbershop	Jalan Kartini 1, Grobogan	-7.07804	111.09325	5	
+Arjuna Barbershop Pati	Jalan Syeh Jangkung, Pati	-6.75790	111.03724	5	
+House of Barber-By Mr Stylish	Jalan Melati 26, Blitar Kota	-8.10421	112.16631	5	
+Gresikhardcore Barbershop&co	Jalan Jawa Asri 11, Gresik	-7.15022	112.61359	5	
+One Way Barbershop Merr	Jalan Dr Ir Haji Soekarno, Surabaya	-7.32827	112.78118	5	
+Tridente barbershop	Jl. Ranugrati No.66, Malang Kota	-7.98044	112.65273	5	
+Babe barbershop	Grobogan	-7.16892	111.22169	5	
+Jawa barbershop	Jalan Pemuda 37, Kediri	-7.80648	112.10477	5	
+Retro Barbershop	Tulungagung	-8.10421	112.00818	5	
+Razor Barbershop	Matthea Coffee Galaxy Mall, Jalan Dr Ir Haji Soekarno 35, Surabaya	-7.27473	112.78239	5	
+Hair Custom BARBERSHOP	Jl. Mergan Lori, Malang Kota	-7.98694	112.61601	5	
+Barbershop WONG TELU	Jalan Kopral Sutomo 148, Jember	-8.32723	113.60867	5	
+Barber Fendy	Desa pondokkelor, kec.paiton, Probolinggo	-7.72538	113.50892	5	
+Rebel Barbershop	Jl. Sekar Sari No.101, Gresik	-7.13740	112.61626	5	
+Ndasmu Barbershop Brawijaya	Jl. Brawijaya No.75 C, Mojokerto Kabupaten	-7.52081	112.56634	5	
+86 Barbershop Pare Kediri	Jalan Pb Sudirman 29, Kediri	-7.82438	112.01189	5	
+Pranata Citra Barber plus	Jalan Jaksa Agung Suprapto 4, Gresik	-7.16224	112.65440	5	
+Classic barbershop	Jl.raya puspo, Pasuruan	-7.82805	112.86858	5	
+musafir_barbershop_indonesia	Jl.PB SUDIRMAN SUMBERBARU - JEMBER	-8.15702	113.88779	5	
+Capitol Barber&Coffee	Surabaya	-7.28273	112.68858	5	c
+Lynford Barbershop	Graha Loop Bazar 15, Surabaya	-7.29277	112.67667	5	
+Mamoes Barbershop	Jl. Winong-Pucakwangi, RT.01/RW.01, Pati	-6.83840	111.13080	5	
+Barber Igun	Jl. Rungkut Alang-Alang No.41, Surabaya	-7.32270	112.77280	5	
+Wilson's Barber Shop	Jl. Raya Mulyosari No.65B, Surabaya	-7.26221	112.79572	5	
+Arjuna barbershop	Kediri Kabupaten	-7.65575	112.15886	5	
+Um_Barbershop	Jalan Ngagel Jaya Tengah 93, Surabaya	-7.29146	112.76073	5	
+Silent Barbershop	Mojokerto Kabupaten	-7.49651	112.46723	5	
+SHS Barbershop	Jl. Kolonel Sugiono No.23, Banyuwangi	-8.22532	114.37103	5	
+Mr. Barber	ruko Sandiego, Jl. Kalisari Permai I No.25 mr1/15, Surabaya	-7.26974	112.80575	5	
+London Barbershop	Jl. Sari Mulya No.41, Madiun	-7.61509	111.54026	5	
+Cukurmbois barbershop sidodadi	Sidoarjo	-7.38441	112.64172	5	
+The Oliver Barbershop	Pakuwon Trade Center Lantai LG No. A2 -08, Jalan Puncak Inda, Surabaya	-7.29084	112.67339	5	
+Zibond Barbershop	Jl. Sucipto No.09, RW.02, Situbondo	-7.70538	114.00599	5	
+Shine Barbershop	Jl. Kyai Haji Wahid Hasyim No.54, Tulungagung	-8.06523	111.89690	5	
+Santos barbershop	Jalan Raya Kediri-Kertosono 59	-7.76558	112.02795	5	
+CHICONINOS BARBERshop dan BAKSO OBROKOWOK	Jl. Raya By pass Juanda, Sidoarjo	-7.37611	112.75745	5	
+Amore Salon & Barber Studio	KB 24, Jalan Raya, Surabaya	-7.31691	112.76406	5	
+Moedji saras barbershop	Jl. Surya No.59a, Kediri Kabupaten	-7.98138	112.03191	5	
+Open Cut Barbershop	Jl. MT Haryono, Tulungagung	-8.07139	111.91453	5	
+Kings Handsome Barbershop	Jalan Gajah Mada 22, Jember	-8.20105	113.44907	5	
+Bigboss Barbershop Malang	Jalan Pisang Kipas 35A, Malang	-7.94234	112.61633	5	
+Babe barbershop	Jl. Desa Jamsaren Gg. 1, Kediri Kota	-7.82118	112.01904	5	
+Baratan barbershop	Jl. Supriadi, RT.009/RW.009, Jember	-8.13597	113.73591	5	
+Yasse Barbershop	Jl. Dr. Wahidin Sudirohusodo No.74, Gresik	-7.16498	112.63722	5	
+Pak Cukur Barbershop	Jln Rasemun No.34, Batu	-7.91061	112.53748	5	
+EFFORT barbershop	Jl. Brawijaya, Kediri Kabupaten	-7.75575	112.17955	5	
+RADEN Barbershop	Banyuwangi	-8.22948	114.36255	5	
+Msglowformen Barber and store Nganjuk	Jalan a.yani no 348 Nganjuk Selatan cafe Barello	-7.61106	111.89906	5	
+R-Cut Barbershop	Jl. Plemahan Besar No.64, Surabaya	-7.26479	112.73635	5	
+Patas Barbershop	Jalan Dukuh Kupang Barat 16 32, Surabaya	-7.28121	112.70968	5	
+Gundulmu Barbershop	Jl. Panglima Polim No.38, Bojonegoro	-7.16123	111.87846	5	
+De Lakie Barber Shop	Jl. Gubernur Suryo No.12, Probolinggo Kota	-7.75912	113.20541	5	
+Moon Saloon And Barber	Madiun	-7.63573	111.51060	5	
+Barby's Bakery BG Junction	Surabaya	-7.26172	112.72005	5	f
+The Santoso "store and barbershop"	jln A yani Beru-wlingi, Blitar	-8.10000	112.14999	5	
+Baxter Barbershop Indonesia	Jalan Bondowoso 43, Malang	-7.96743	112.61425	5	
+LOGOS Barber & caffeshop	ling.kuwung no 12, Mojokerto	-7.48486	112.44653	5	
+Sarwopeni Barbershop	Sukoharjo	-7.61374	110.89181	5	
+Rudii_Barbershop	Jln. Raya Solo-Purwodadi, Depok Selatan, Kecamatan Toroh, Ka	-7.16083	110.90334	5	
+Mont Barber	Jl. Toyorejo No.38, Blitar	-8.07651	112.19082	5	
+AgungWibowo Barbershop	Karanganyar	-7.53169	110.89935	5	
+Good Barbershop	Jl. Pahlawan No.50, Madiun	-7.62271	111.52032	5	
+Alvin Style Barbershop	Jl. Soewoko Jl. Jetis Indah, Lamongan	-7.11934	112.41930	5	
+Well Barbershop	Sragen	-7.42570	111.02350	5	
+Acas Barbershop	Jl. Rembu Lor, Mojokerto Kabupaten	-7.40924	112.39002	5	
+Infinity Barbershop	Jl. Pradah Kalikendal II No.39, Surabaya	-7.28605	112.68973	5	
+Mr. Cukur Barber Shop	Jl. Pepelegi Indah No.1 Blk C, Sidoarjo	-7.36808	112.72385	5	
+Grizzly Barbershop	Jl. I. Gusti Ngurah Rai Gg. 8 No.75, Tulungagung	-8.07247	111.91403	5	
+Ghoe Barbershop	Tegalsari	-7.08118	112.18784	5	
+Roces barbershop	Jalan Bugis 22, Malang	-7.95229	112.68423	5	
+Admiral Morven Barber & Co	Ruko Mezzanine No, Jl. Nginden Semolo No.38, Surabaya	-7.30007	112.76596	5	
+YNS Barbershop & Cafe	Malang Kabupaten	-8.26243	112.69916	5	c
+Faris The Barbershop	Jl. Bangsal-Mojoanyar, Mojokerto Kabupaten	-7.49710	112.48106	5	
+Yanshen barbershop	Jl. Gatot Subroto No.95, Pacitan	-8.20552	111.09510	5	
+Alex Barber Shop	Jl. Dr. Sutomo No.23, Jember	-8.17737	113.69579	5	
+Goods Barbershop	Jl. Gatot Subroto No.67, Blora	-6.96997	111.40610	5	
+Dimas Barber Shop	Unnamed Road, Jember	-8.24075	113.56863	5	
+Jack Barbershop	Depan Polsek, ruko stadion brawijaya, Jl. Pahlawan Kusuma Ba, Kediri Kota	-7.81803	112.02843	5	
+Icank Barbershop	Bondowoso	-7.77817	113.99992	5	

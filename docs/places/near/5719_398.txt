@@ -1,0 +1,12 @@
+MI Binayatul Ilmi Sumberanyar	Dsn. Parse RT. 03 RW. 01 Desa Sumberanyar Kecamatan Wongsore, Banyuwangi	-7.96486	114.39648	9	
+SMP Negeri 1 Arjasa, kab. situbondo	h, Banyuwangi	-7.96065	114.39774	8	
+Rumah Makan Sari Asih	Banyuwangi	-7.97894	114.39638	7	f
+Kppbc Tipe B Banyuwangi-Banyuwangi	Jalan Raya Situbondo 32, Banyuwangi	-7.97217	114.39537	6	
+Kantor Desa Alasrejo	Jalan Raya Situbondo, Banyuwangi	-7.97833	114.39655	6	
+masjid baiturrahman alasrejo	Banyuwangi	-7.97056	114.39407	5	m
+Gandrung Stmj Jazhila	dusun curah user desa sumber anyar \n, Banyuwangi	-7.96486	114.39648	5	c
+Arip Diesel	Jalan Raya Situbondo 68453, Banyuwangi	-7.96701	114.39475	5	
+Oto.com Banyuwangi	Jalan Raya Situbondo 5, Banyuwangi	-7.97019	114.39404	5	
+Bengkel Yudha Motor	Dusun Alasmang, Banyuwangi	-7.96680	114.39445	5	
+Pabrik Kapuk Restu Dahlia	Jl. Situbondo - Banyuwangi No.211	-7.96854	114.39407	5	
+Bidan Utari Ni Made Suateri	Jl. Situbondo - Banyuwangi No.211	-7.96418	114.39664	3	h

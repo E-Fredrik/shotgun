@@ -1,0 +1,6 @@
+SMT Bojonegoro	Jl. Raya Sukowati, Bojonegoro	-7.17600	111.90678	7	
+Poliklinik Smtb	Jalan Ngagel Jaya Indah I, Surabaya	-7.28888	112.76061	7	h
+Gereja SMTB Ngangel Surabaya	Surabaya	-7.27715	112.76453	7	m
+Samoto Smt-Power Surabaya	Jalan Panglima Sudirman 93, Surabaya	-7.27231	112.74295	5	
+Lapangan SMT	Bojonegoro	-7.17692	111.90630	5	
+Masjid SMT	Bojonegoro	-7.17600	111.90629	5	m

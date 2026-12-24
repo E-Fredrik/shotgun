@@ -1,0 +1,188 @@
+Markas kafe Resto Hall	Jalan Tgp 11, Blitar	-8.10203	112.16968	9	
+Osten Kaffie	Jalan Dr Subandi 97, Jember	-8.16192	113.45062	9	c
+Kafe Bromo	Sheraton-Surabaya Hotel & Towers, Jalan Embong Malang 25	-7.26313	112.73817	9	f
+Kafe Betawi Tp 4 Surabaya	Tunjungan Plasa, Surabaya	-7.26284	112.73911	9	c
+Sini Aja Kafetaria	Jl. Kapasari No.66, Surabaya	-7.24422	112.75173	9	f
+Kafe Golekan	Jl. B. Kecilung No.28, Malang Kota	-7.95523	112.62663	9	f
+Kafe Angkringan Serambi Bedoyo	Lingkungan Utara DAM Sungkur Dusun Bantar Lor Kali, RT.002/R, Ponorogo	-7.87771	111.37617	9	c
+Kafe 27	Jl. Sumatera No.77, Surabaya	-7.27155	112.74725	9	c
+Rumah Kafe Jember	Jl. PB Sudirman No.97, Jember	-8.16100	113.70837	9	c
+Obubble Warkop Semi Kafe	Jl. Petemon Bar. No.26, RT.01/RW.12, Surabaya	-7.26823	112.72298	9	c
+Kafetien 88	Blok AA No. 06, Jl. Raya Mulyosari, Surabaya	-7.26613	112.79623	9	c
+Jiwonggo Warung and Kafe Keluarga	Jl. Setaman No.38, Malang Kota	-7.95460	112.63341	9	f
+Kafe Seblang Banyuwangi	Jl. Prabuloro Bakungan, Banyuwangi	-8.21714	114.34829	9	c
+Olakino Kafe	Ruko Pakal Regency, Jl. Raya Babat Jerawat No.142 A-04, Surabaya	-7.23932	112.62283	9	c
+Kafe and Resto 86	Jl. Raya Selopuro No.144, Blitar	-8.13718	112.30235	9	c
+Kotask Kaffee Co	Jl. Raya Langsep No.2B, Malang Kota	-7.97557	112.61240	9	c
+Saung Kafe Warna Warni Pelangi	Jl. Lempung Mulyo No.9, Surabaya	-7.26397	112.67419	9	f
+Kafe Marlia	Tunjungan Plaza 2, Jl. Basuki Rahmat No.8-12 1st floor, Surabaya	-7.26332	112.74030	9	f
+Kafaby FARM	Jalan Masjid 7, Blitar Kabupaten	-8.05621	112.20197	9	
+Mitra Kaffah Tour and Travel	Jl. Raya Sidodadi Ruko Pasar Kutukan, Garum, RT.01/RW.05, Blitar	-8.03922	112.24686	9	
+Golden Kafetaria	Jl. Hayam Wuruk No.121- 125, Kediri Kota	-7.81528	112.01894	9	c
+Kafe Rumah Bunga	Dusun Sawiran, Gerbo, Pasuruan	-7.85529	112.78848	9	c
+Kafe DKenyoet	Jl. Empat Lima, Jember	-8.11925	113.38834	9	c
+Abell Kafe	Jl. Raya Telang No.1, Bangkalan	-7.12523	112.71777	9	c
+Kafe Tebing	Jl. Mujahir, Jember	-8.16239	113.66138	9	c
+Kafe Pendalungan	Jl. Lumba-Lumba 4, Jember	-8.18073	113.65671	9	c
+Qualivee Kedai & Kafe	Jln. KH. Ach. Dahlan No.170a, Pasuruan	-7.67059	112.88942	9	c
+Kafe Betawi	Jalan Puncak Indah Lontar, Surabaya	-7.28894	112.67604	9	f
+Kafe 3 beruang	Perum Sutri Indah Block A9 sutri kelurahan Sobo kecamatan ba	-8.24028	114.36259	9	c
+Kudo Kafe Batu	Jalan Imam Bonjol Atas 55, Batu	-7.88174	112.52467	9	f
+Oi Kafe	Jl. Ketintang Madya No.187, Surabaya	-7.32221	112.72157	9	c
+Loket Kafa	Jl. Buyut Sudriyo, RT 004, RW 006, Rejoso, Ngumpul, Jogoroto, Jombang	-7.55605	112.27477	9	
+Warung dan Kafe Indorasa	Jl. Ponorogo - Trenggalek	-7.98488	111.57478	9	c
+Kafe 27	Jalan Jemursari 155/157, Surabaya	-7.32017	112.74802	9	c
+Bukit sanggaran:kafe & bumi perkemahan	Dalegan Kel., Panceng, Gresik, Indonesia	-6.90604	112.48358	9	
+Dikanteen Kafe	Jl. Sunan Ampel No.181, Pasuruan	-7.65549	112.91091	9	c
+Argopuro Adventure & Kafe	Jl. Pemandian No.1, Jember	-8.15267	113.45358	9	c
+kafe NDelik	Jl. Gondangmanis, Kudus	-6.78351	110.86590	9	c
+Kafe Box	Jl. Dieng No.15, Malang Kota	-7.97359	112.61454	9	c
+Niki Kafe 45	Jl. Gubernur Suryo, RT.03/RW.02, Nganjuk	-7.60358	111.89687	9	c
+Masjid Al Kaff Gebang Jember	Jember	-8.18424	113.68198	9	m
+Kafe Dimensi Rembang	Sumbermukti indah, Jl. Slamet Riyadi No.5, Rembang	-6.72349	111.34348	9	c
+Ikiora Kafe	Jl. Basuki Rachmad No.54, Tuban	-6.89975	112.06281	8	c
+Kafe 27 Plaza Surabaya	Parkir Timur, Plaza Surabaya, Jl. Pemuda	-7.26515	112.74924	8	c
+Gluck Kaffee & Backerei	Jalan Pakis Tirtosari, Surabaya	-7.28981	112.72466	8	c
+Kedai Kaffein	Jl. Empunala, RT.01/RW.02, Mojokerto Kota	-7.46617	112.44906	8	c
+Kafe 88 T.Agung kidul perempatan tamanan	Jalan Ki Mangunsarkoro 2, Tulungagung	-8.07739	111.90273	8	c
+Kafe TBS	Jl. Trunojoyo No.29, Bojonegoro	-7.14708	111.88177	8	c
+Gartenhutte Kaffee und Aussicht	Dsn Jaten Jl. Tamiajeng, Mojokerto Kabupaten	-7.65555	112.59341	8	c
+Klinik Pratama Al-Kaff Medika	Jalan, Jember	-8.33385	113.52444	8	h
+Dieko Kafe	Jl. Raya Karangrejo, Blitar	-8.01580	112.26395	8	c
+Kafe Kata Kata	WTC TS 5-6, Jl. Pemuda No.27-31, Surabaya	-7.26322	112.74788	8	c
+Kafe Randu Kembar	Sidomulyo, Krian, Jrebeng, Krian, Sidoarjo	-7.38868	112.57771	8	c
+Kafe Majapahit	Jl. Abdul Rahman No.13, Batu	-7.87237	112.52189	8	c
+Kafe Kolong	Jl. Mastrip, Jember	-8.15735	113.71250	8	c
+Ketkof Kafe	Jalan Ketintang Selatan 1 85, Surabaya	-7.31606	112.72102	8	c
+kafe Paku Payung	Unnamed Road, Lamongan	-6.91651	112.35003	8	c
+Kafe Kpk	Jalan Dupak Magersari No.14, Surabaya	-7.24510	112.73265	8	c
+IPB Rembang Kafe Kost dan Cuci Salju	Jl. Yos Sudarso No.17, Rembang	-6.70876	111.33535	8	c
+Kafe Bunga Tanjung	Jl. Bunga Tj. No.14a, Malang	-7.95253	112.62624	8	f
+Yoman Kafe	Portal UNESA, Lidah Wetan Gg. VII, Surabaya	-7.30312	112.66981	8	c
+Kafe Tombo Luwe	Jl. Raya Gresik - Babat No.317, Lamongan	-7.10929	112.40350	8	c
+Cangkir Kafe LIKMINPAN	Jl. Kh Agus Salim, Jember	-8.27880	113.36665	8	c
+Kaf's Dorayaki	Jalan Gajayana 14, Malang Kota	-7.94773	112.60893	8	f
+Kafe Shitu	Jl perumahan Jl. Puri Indah, Batu	-7.89222	112.54382	8	c
+LS.Kafe	Royal Residence 21, Surabaya	-7.31701	112.67603	8	c
+New Click Cafe & Boutique | Kafe Mojokerto	Jl. Citra Surodinawan Estate No.22, Mojokerto Kota	-7.48907	112.41884	8	c
+Kafe Kids	Jl. Dorowati Timur, Malang Kabupaten	-7.83152	112.70889	8	c
+Kafe GUNOZ	Jl. Ngagel No.152, Surabaya	-7.29256	112.74256	8	c
+Kafe Rie	Jalan Kalpataru 41-43, Malang Kota	-7.95010	112.62944	8	c
+TEXAS kafe dan karaoke	Grobogan	-7.06910	110.88318	8	c
+Gluck Kaffee and Eatery	Jalan Pakis Tirtosari 884, Surabaya	-7.29002	112.72020	8	f
+Kafe Story	Jalan A R Hakim 93, Surabaya	-7.28947	112.77774	8	c
+Kene Kafe	Jl. Sutawijaya, Banyuwangi	-8.23971	114.34938	8	c
+Kaf.cafe.mlg	Jalan Letjen M T Haryono 110, Malang Kota	-7.94735	112.61336	8	c
+Kafe rafting Bayem	jl giling rt01rw01 dsbayem kec Kasembon kab malang jawatimor, Malang Kabupaten	-7.85412	112.33205	8	c
+Kafe rafting Bayem	jl giling rt01rw01 dsbayem kec Kasembon kab malang jawatimor, Malang Kabupaten	-7.80568	112.31756	8	c
+Kafa farm	jl. Sumber Payung, Dusun Panggung Dajah, Desa Bataal Timur R, Sumenep	-7.05660	113.69411	8	
+Kafa farm	jl. Sumber Payung, Dusun Panggung Dajah, Desa Bataal Timur R, Sumenep	-7.04916	113.69247	8	
+Kaffah Fashion and Aksesoris	Rumah ke 4 kiri, Pepelegi Indah, Blk. C jalan pagar hitam No, Sidoarjo	-7.36846	112.72368	8	
+Warkop Kafi	Jl. Semeru, RT.3/RW.5, Jombang	-7.53626	112.21233	8	c
+Planet Ban Pemuda Kaffa Tonjung	Jl. Pemuda Kaffa No.18 Blk I, Bangkalan	-7.02996	112.75952	8	
+Kafe rafting Bayem	jl giling rt01rw01 dsbayem kec Kasembon kab malang jawatimor, Malang Kabupaten	-7.80297	112.31232	8	c
+Omah Kafe Kudus UpQis	Jalan Raya Besuki, Situbondo	-7.73384	113.69390	8	c
+Wdank Kaffe	Jl. KH. Mansyur, Pasuruan	-7.67807	112.89985	8	c
+Kafabi Lampu Ponorogo Group	Jalan Pangeran Irorejo Krajan Patihan Kidul Kec. Siman, Ponorogo	-7.87720	111.49263	8	
+Metime Kafe	Jl. Tembus Baru, Situbondo	-7.72446	114.00692	8	f
+Kafelinux	Jalan Bratang Binangun 59, Surabaya	-7.29729	112.75723	8	
+KAF Coffee Malang	Jalan Mt Haryono 131A, Malang Kota	-7.94954	112.61443	8	f
+Kafana Toko Online Buku dan Kitab	Jl. Taman Sari No.125, Kediri Kabupaten	-7.83699	111.97654	8	
+KAPO Kafe Pojok	Jalan Niaga Gapura Gwalk Citraland FG-08, Lontar, Sambikerep, Surabaya	-7.28993	112.65491	8	c
+Kafe 27 Kartini	Jalan Kartini 152, Surabaya	-7.27845	112.73165	8	c
+Conpanna Kaffe	Jalan Ikan Kakap Gang I 17, Malang	-7.92942	112.62936	8	c
+Kafe Redjo	Pasuruan	-7.91969	112.88498	8	c
+Payung Bambu Kafe	Jalan Malang	-8.04979	112.46471	8	c
+Kaffa Adv - Cetak Kupon, Neonbox, Papan Nama, Huruf Timbul Akrilic	Jl. Tawangsari No.01, RT.06/RW.01, Sidoarjo	-7.35098	112.67871	7	
+ini.kafei	Jl. Arjuna, RT.03/RW.01, Pati	-6.83716	111.01355	7	c
+Ndoro Bei Resto Kafe Tuban	Jalan Dr.Sutomo, Tuban	-6.89279	112.05353	7	f
+Kafein Coffee house	Banyuwangi	-8.47198	114.22928	7	c
+Kafe Ngarepe Marsiyah	Blitar	-8.14897	112.18226	7	c
+Kafe Ngarepe Marsiyah	Blitar	-8.15878	112.17997	7	c
+KAFINA Transport by kayun	RT.01/RW.15, Jember	-8.37229	113.60374	7	
+Makam Ki Ageng Kafiluddin Dan KH. Munawwar Kholil	Menduran, Kecamatan Brati	-7.07799	110.90974	7	m
+Kafe Teras	Jalan Kalitidu-Ngasem, Kecamatan Ngasem	-7.18719	111.75925	7	c
+Karoeng Kafe	Rest Area 575A, Kecamatan Paron	-7.40882	111.38129	7	c
+Kafe Dorlin	jl.pawiyatan surabaya, Kecamatan Bubutan	-7.25224	112.73228	7	c
+Blumetea Kaffee & Art	43 Jalan WR. Supratman, Kecamatan Tegalsari	-7.28035	112.73614	7	c
+J.Kafe - Kamfried Chicken	Jl. Ngagel Tama selatan IV No. 25, Kota Surabaya	-7.29281	112.75684	7	f
+Kafetien 88	Jl. Jagalan No. 88, Surabaya	-7.24813	112.74400	7	c
+Kafé Bromo	Jalan Embong Malang 25-31, Surabaya	-7.26268	112.74911	7	f
+Mi-Zo Kafe	Kedungsari 63, Kecamatan Tegalsari	-7.26756	112.73366	7	c
+Kafe Warta	Jalan Ronggosukowati 13, Pamekasan	-7.15283	113.48770	7	f
+Kafe Empat Sore	Jl. Sriwijaya No.43, Kecamatan Sumbersari	-8.18921	113.72144	7	c
+Kafelangit	Jalan Gajah Mada 233, Jember	-8.17934	113.67799	7	f
+Kafaby FARM	Jalan Masjid 7, Blitar Kabupaten	-8.03333	112.20000	7	
+Sobo Kafe	Kulon Jl. Agus Salim Gg. Serang, Jember	-8.18740	113.69114	7	c
+Kafi Kreatif	Jl. Tambak Rejo No.43, RT.01/RW.01, Sidoarjo	-7.35230	112.77221	7	
+JR Kaffe	Jl. Raya Sebaung, Probolinggo	-7.81388	113.31670	7	c
+KaF Fried Chicken Pati	Desa Bumimulyo (Mujil), Jalan Raya Juwana - Rembang, KM. 7, , Pati	-6.71044	111.20139	7	f
+Kafe Jj Tulungagung	Jalan Teuku Umar 19, Tulungagung	-8.06489	111.89845	7	c
+Kafe Kopi Darat Jember	Jl. Wolter Monginsidi No.221, Langsepan, Kranjingan, Kec. Su	-8.20796	113.72498	7	c
+Kafe Tepi Jalan	Jalan HOS Cokroaminoto 73A, Banyuwangi	-8.21341	114.35088	7	c
+Kafe Blandong	Lorong belakang SMA 1, Blora	-6.96506	111.41582	7	c
+Percetakan/Sablon Kafabiru group	Lamongan	-7.17541	112.32799	7	
+Kafe Semilir Angin 2	Jalan KH Hasyim Asyari 4, Malang Kabupaten	-8.18020	112.60594	7	c
+Warkop K.p.k Kafe Pinggir Kali	Jln Pinggir Kali Ngrowo Kutoanyar, Tulungagung	-8.06539	111.88812	7	c
+Kafe Kopi Darat Jember	Jalan Wolter Monginsidi 137, Jember	-8.21189	113.70850	7	c
+Kafe Ortho Kopi	Jl. Patimura No.3 kav ll, Malang Kota	-7.97176	112.63322	7	c
+Warkit Kafe	Jl. Depan, Semanding, Sumbersekar, RT2/RW3. Kec. Dau, Malang	-7.92058	112.59429	7	c
+Kafe	Jl. Bandung, Malang Kota	-7.96184	112.62361	7	
+Kaffee Ruhe	Jalan Lempung Baru 5, Surabaya	-7.26347	112.67146	7	c
+Pom Bensin Kertosono Lengkap Kafe & Resto	Nganjuk	-7.60553	112.07876	7	c
+Kafe Warna Warni	Jalan Pangeran Diponegoro 133, Pati	-6.74879	111.04108	7	c
+Dira Kafe Kraton Kencong	Kraton Kencong, Jember	-8.26402	113.35718	7	c
+Kafe Ikan Bakar Khas Sulawesi	Jalan Jembatan Merah, Surabaya	-7.23791	112.73769	6	f
+Kafebox	Mal Olympic Garden, GF, Malang Kabupaten	-7.93801	112.71188	6	c
+UMKM Kafe Ubi	Unnamed Road, Batu	-7.86835	112.55225	6	c
+Pt. Kaffah Mulia Sejahtera	Jl. Syeh Jangkung Pati No.33	-6.75762	111.03620	6	
+WARIL Kafe	Ambunten Tengah, Sumenep Madura	-6.88825	113.72089	6	c
+Kafe Pote	Jalan Raya Pasir Putih 07, Situbondo	-7.71733	113.80708	6	c
+Kafe basa-basi	Rembang	-6.70601	111.36517	6	c
+Kafe Giri	Jalan Ki Mangunsarkoro 888, Bondowoso	-7.92898	113.82430	6	c
+Kafe Banaran Batu Jamus	Batu Jamus, Karanganyar	-7.53189	111.03516	6	c
+Warung Kaffe	Jl. Joyoboyo 3 No.26, Kediri Kabupaten	-7.80460	112.03816	6	c
+Pisa Kafe	Jalan Bukit Darmo Boulevard 6, Surabaya	-7.28172	112.68383	6	f
+Kaffah Pro - Muslim Super App	Jalan Nginden II 126, Surabaya	-7.30182	112.76868	6	
+Iki Rek Kafe	Kayoon St No.16-18, Surabaya	-7.26874	112.74849	6	c
+Kafei Station Kopitiam	Jalan Jambu 1, Madiun	-7.63173	111.52258	6	f
+De jong kafe	Jl. Jaksa Agung Suprapto No.20, Sidoarjo	-7.44862	112.72033	6	c
+Kafe 27	Jalan Jenderal Sudirman, Banyuwangi	-8.21109	114.37247	6	c
+Plato Kafe dan Studio Musik	Jalan Sumatera 112, Blitar	-8.10864	112.17212	6	c
+Kafe Ochan Perdana	Bengawan Solo 145, Blitar	-8.08600	112.14958	6	f
+KAF Aesthetic Clinic	Jalan Margorejo Indah XII C/303, Surabaya	-7.31498	112.74586	6	
+Glory kafe	Jalan raya kemantren rt 09 rw 01 dusun putuk rejo kemantren , Malang Kabupaten	-7.94234	112.75127	6	c
+Kafe Cak Jenggot	Jalan Masjid Al Akbar Timur 9, Surabaya	-7.33503	112.71589	6	c
+Kafe Grissee	Jalan Sumatera Terminal 5GKB, Gresik	-7.15922	112.61907	6	c
+Kafe Restu Wong Tuo	Telon Sendang - Paciran - Lamongan	-6.86997	112.34708	6	f
+Bengkel Kafilah Motor	dusun tegalsari jabon mojoanyar mojokerto	-7.49588	112.45959	5	
+Kafe Madhafa	Jl. Simo Mulyo No.33, Surabaya	-7.26538	112.71188	5	c
+Analia Kafa	Jalan Raya, Gresik	-7.34729	112.62952	5	f
+BNR Kafe	Jember	-8.34719	113.60364	5	c
+Kafe 27 WTC Surabaya	Jl. Plaza Boulevard, Surabaya	-7.26302	112.74786	5	c
+Kafe Becak	Jl. Raya Kalisetail, Banyuwangi	-8.31410	114.14793	5	c
+Sinaw kafe	Jalan Kendangsari 41, Surabaya	-7.32222	112.74767	5	c
+Kafe Angkringan 007	Jl. Suparjan Mangun Wijaya No.44, Kediri Kota	-7.80224	111.99802	5	c
+Kafetaria RSAL	Surabaya	-7.30598	112.73650	5	f
+Surabaya Kafe	Jalan Tidar 65, Surabaya	-7.25746	112.72952	5	c
+Surabaya Kafe	Jalan Tidar 65, Surabaya	-7.25756	112.73097	5	c
+Kafina Fish	Jalan Surowono, RT.2/RW.19, Kediri Kabupaten	-7.74587	112.20847	5	
+Kafil	Jl. Raya Tandes Lor, Surabaya	-7.25896	112.68128	5	c
+Kafe Nova	Sragen Kulon	-7.42213	111.04166	5	c
+Kafe Kebunku	Jl. Raya Tim. No.12, Tuban	-6.89501	111.67026	5	c
+Kafe galuh	Gg. III, Malang Kabupaten	-7.90616	112.69987	5	c
+TOKO Kaffah	Jalan Syeh Jangkung 33, Pati	-6.75755	111.03587	5	
+Apotek kaffah farma - Slempit	Slempit, Gresik	-7.32443	112.51450	5	h
+Kafe Unyil	Jember	-8.16470	113.45206	5	c
+JJ kafe	Jombang	-7.52624	112.23293	5	c
+Kaff Cell Service Centre	Jalan Raya Durenan 1, Trenggalek	-8.11015	111.81895	5	
+Kafe Surabaya Juanda Airport	Juanda Airport, Surabaya	-7.29134	112.71533	5	c
+Kafe Trip 91	Jl. Dewi Sartika No.44, Bojonegoro	-7.15101	111.88691	5	c
+Kafe Surabaya Juanda Airport	Juanda Airport, Surabaya	-7.29270	112.71929	5	c
+Kafe Kopi Tumplek Dolog	Dolog, Grobogan	-7.19381	111.10647	5	c
+Kafe pedia	Desa katerungan, Sidoarjo	-7.40282	112.59505	5	c
+Kafebox Coffee	Jalan Veteran 8, Malang	-7.95625	112.61816	5	c
+Mbalelo Kaffe	Blora	-6.96682	111.36776	5	c
+Kafe Kawok	Jl. Kendalsari Gg. I No.38, Surabaya	-7.31203	112.78700	5	c
+Kafanal Cafe	Jalan Masjid Genukwatu RT.01/RW.02, Jombang	-7.70428	112.24849	5	c
+Kafe 001	Jl. Panglima Sudirman No.111, Madiun	-7.63102	111.52235	5	c

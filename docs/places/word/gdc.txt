@@ -1,0 +1,6 @@
+GDC Chicken	Jalan KH Wahid Hasyim 172, Jombang	-7.54671	112.23634	9	f
+GDC RSU Dr. Soetomo	Jl. Dharmawangsa, Surabaya	-7.26770	112.75721	9	h
+GDC Chicken	Jl. KH. Wahid Hasyim No.172 A, Jombang	-7.54210	112.23763	7	f
+Lab Mikrobiology klinik GdC lantai5	Surabaya	-7.26765	112.75743	7	h
+GDC Mobile	Jalan Abdul Wahab Siamin 19, Surabaya	-7.29289	112.70719	6	
+Klinik Gigi GDC Sragen - Dokter Gigi Sragen	Jl. Sukowati No.110, Kebayan 1, Sragen Kulon, Kec. Sragen, K	-7.42936	111.01089	5	h

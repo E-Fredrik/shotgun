@@ -1,0 +1,48 @@
+Wiwid Salon Cepu	Perumahan Graha Sentosa Jl. Seruni Blok C2 No. 6 Tambakromo, Cepu	-7.14230	111.55270	9	
+Rumah Makan Wiwik,dampit Pamotan	Malang	-8.19568	112.73022	9	f
+Toko Kue Mbak Wiwik	Jl. Gajayana No.660, Malang Kota	-7.94470	112.60961	9	f
+Wiwik Warung Makan	Jalan Raden Ajeng Kartini 8, Sumenep	-7.00370	113.86476	9	f
+Sate Tahu Bu Wiwik	Jl. Mangga No.82, Ponorogo	-7.85211	111.46671	9	f
+Bengkel Mobil Wiwin Mardiono	Jl. Rajawali No.82 B, Surabaya	-7.23426	112.73084	9	
+Warung Bu Wiwin	Jl. Madura, Jember	-8.27410	113.54565	9	f
+Warung Lengkap Bu Wiwin	Jl. Brawijaya No.199, Mojokerto	-7.47896	112.42876	9	f
+Warung Nasi Pecel Bu Wiwik	Jl. Pacuan Kuda No.24, Surabaya	-7.25844	112.71719	8	f
+Warung Makan Jeng Wiwin	Jl. Cokroaminoto No.38, Kediri Kabupaten	-7.75799	112.19823	8	f
+Toko Sandal Mbak Wiwik	Jl. Berbek-Pace, RT.02/RW.10, Nganjuk	-7.66967	111.90362	8	
+Soto Daging Sapi Mbak Wiwik	Jl. Manggar No.1, Jember	-8.34202	113.58451	8	f
+Warung Ayam Bakar Bu Wiwik	Jl. Basuki Rahmat No.117A, Jember	-8.20024	113.69932	8	f
+Wiwik Salon & Rias	Nunjem, Jl. Diponegoro, RT.02/RW.01, Kediri Kabupaten	-7.87604	112.11267	8	
+Warung Bu Wiwik	Jl. Kaca Piring No.97, Jember	-8.16584	113.68478	8	f
+Sendratari Arjuna Wiwaha	Jl. H. Sutan Hasan Halim, Batu	-7.87183	112.53686	8	
+Warung Pojok Mbak Wiwik	Jl. Kelurahan Pagak, Pasuruan	-7.59380	112.76614	8	f
+Wawan Wiwid	Jl. Ki Juru Mertani, Pati	-6.75522	111.05341	8	s
+Toko Sembako Mbak Wiwin	Jl. Kalilo No.44, Banyuwangi	-8.20740	114.36887	8	s
+Warkop Bu Wiwik	Jl. Arif Rahman No.111, Gresik	-7.16375	112.64622	8	c
+Wiwin sekawan motor	Jalan Galunggung 47, Malang	-7.96851	112.61340	8	
+RIO_Weddings-by Wiwidyuan	Jalan Panglima Sudirman 104, Trenggalek	-8.05339	111.70811	7	
+Dr. Ketut Rai Wiwa, SpOG	Jalan Komodor Laksamana Yos Sudarso 3, Jembrana	-8.35833	114.62290	7	h
+Warung Bolo Dewe Mbak Wiwik	Tempuran, Kecamatan Dolopo	-7.74651	111.52615	7	f
+Nasi Krawu Bu Wiwik	Jl. Moh. Husni Thamrin No.62, Gresik	-7.15765	112.65280	7	f
+Drh Wiwik Idayanti Fauna Pet	Jalan Jayanegara 10, Jombang	-7.54931	112.23798	7	
+Wiwitan Cokelat	Deltasari Indah Blok H 87, Sidoarjo	-7.36459	112.73256	7	c
+Warteg Bu Wiwik	Kic Kraksaan It Center, Jalan Panglima Sudirman 41, Probolinggo Kabupaten	-7.76013	113.42339	7	f
+Patung Arjuna Wiwaha Cepu	Blora	-7.14910	111.59041	7	
+Sanggar Sayu Wiwit Aliyan	Banyuwangi	-8.34257	114.27000	7	
+Aula Sayu Wiwit Banyuwangi	Ahmad Yani, Banyuwangi	-8.22388	114.36739	6	
+Wiwitan Cokelat	Deltasari Indah Blok H 87, Sidoarjo	-7.36499	112.73746	6	c
+Sari Salon wiwik	Jl. Branjangan No.1 rt 04, RT.4/RW.04, Malang Kabupaten	-8.19948	112.69439	6	
+Wiwied Jasa Rias Pengantin, Dekorasi, Resepsi Pernikahan Surabaya	Jalan Simo Sidomulyo IV 11, Surabaya	-7.25781	112.71574	6	
+T1 Bandara Sayu Wiwit Banyuwangi	Bandara Blimbingsari, Banyuwangi	-8.31175	114.34322	6	
+Toko Sembako Mbak Wiwin	Unnamed Road, Nogo, Karang Waluh, Kec. Sampung, Kabupaten Po	-7.87229	111.34940	6	f
+Wiwin Beauty Miracle Salon	Kutorejo Central Sragen Sragen	-7.42134	111.01961	6	
+Warung Bu Wiwik-Purworejo	Jl. Raya Purworejo, RT.3/RW.2, Tulungagung	-8.10445	111.96997	6	f
+Taman Sayu Wiwit	Jalan Jenderal Ahmad Yani Tukangkayu Kec. Banyuwangi	-8.22385	114.36728	5	
+Warteg Bu Wiwik	Jl. Pantura No.2, Probolinggo	-7.75038	113.44739	5	f
+Salon wiwik	Unnamed Road, Pati	-6.71181	111.14048	5	
+Nasi Bebek Mbak Wiwik	Jl. Kandangan Jaya No.58, Surabaya	-7.25147	112.65112	5	f
+Wiwin Salon	Banyu Urip Wetan V No.58, RT.006/RW.04, Surabaya	-7.27975	112.72493	5	
+Wiwik ling	jl raya bypas mojokerto km 45	-7.50645	112.43256	5	
+Karmintoro Wiwin Panjunan	Pati	-6.76277	111.04833	5	
+Wiwid Beauty MUA and Florist	Kel No.RT. 01, RT.01/RW.TW. 03, Blitar	-8.07991	112.20152	5	
+Rumah Makan Mpok Wiwik	Wonogiri	-7.83049	111.07742	5	f
+Arjuna Wiwaha Monument	Jl. Ronggolawe, Blora	-7.14893	111.59060	5	

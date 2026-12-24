@@ -1,0 +1,39 @@
+Pendaftaran Mahasiswa Baru STKIP PGRI Pacitan	Jl. Cut Nyak Dien No.4A, Pacitan	-8.20612	111.10103	9	
+STKIP PGRI	Jalan Ukel 39, Ponorogo	-7.85864	111.48251	9	
+STKIP BIM	Jl. Raya Menganti, Surabaya	-7.31389	112.70080	9	
+STKIP Modern Ngawi	Jl. Ir. Soekarno Ring Road Barat No.09, Ngawi	-7.41192	111.41772	9	
+Stkip PGN	Jalan Soekarno Hatta 52 Wr 01, Bangkalan	-7.04409	112.73705	9	
+STKIP Muhammadiyah Lumajang	Jl. Brantas No.7, Lumajang	-8.13185	113.23160	9	
+STKIP PGRI Lumajang	Jl. Pisang Gajih No.2, Lumajang	-8.11460	113.22921	9	
+STKIP-PGRI Sampang	Jl. Raya Torjun No.122, Sampang	-7.16850	113.21654	9	
+STKIP PGRI Jombang	Jalan Pattimura III 20, Jombang	-7.55614	112.22385	9	
+STKIP Muhammadiyah Blora	Jl. Nasional Blora - Cepu No.km-4	-6.97113	111.45078	9	
+Gebyar Matematika STKIP PGRI Pasuruan	Jalan Ki Hajar Dewantara 27, Pasuruan	-7.66892	112.90299	9	
+STKIP Widya Yuwana	JALAN MGR SOEGIJOPRANATA, Madiun	-7.65263	111.52731	9	
+STK Asri Kusuma "Universitas Negeri Malang"	Jalan Semarang 5, Malang	-7.96414	112.61843	9	
+Asrama Kampus Stkip - Pgri Sampang	Jalan Raya. Torjun Indah, No. 122, Sampang	-7.16182	113.20603	8	
+STKIP PGRI Trenggalek	Jl. Supriadi, Trenggalek	-8.03578	111.71008	8	
+STKIP PGRI Sumenep	Jl. Trunojoyo, Sumenep	-7.03659	113.84938	8	
+STKIP Al-Hikmah	Jl. Kebonsari Elveka Ⅴ, Surabaya	-7.32465	112.72026	8	
+STKIP BIM Kampus Benowo di UWP	Jalan Raya Sememi 1, Surabaya	-7.24220	112.63625	8	
+STK Sedulur Tunggal Kopi (STK HRMUHAMMAD)	Jl. Mayjen HR. Muhammad No.246, Surabaya	-7.28596	112.69814	8	c
+STK Sedulur Tunggal Kopi (STK PUTROGEDE)	Jl. Putra Agung Wetan No.2, RT.001/RW.07, Surabaya	-7.25111	112.76804	8	c
+PGRI STKIP Bangkalan	Jl. Soekarno Hatta No.52, Bangkalan	-7.05085	112.73294	8	
+English Department, STKIP Al Hikmah Surabaya	Jl. Kebonsari Elveka v, Kebonsari, Jambangan, Surabaya, East Java	-7.32627	112.71667	8	
+STKW surabaya (Sekolah Tinggi Kesenian Wilwatikta)	Surabaya	-7.22831	112.72941	7	
+Kantor Unit Laboratorium STKIP PGRI Nganjuk	Jl. A.R. Saleh No.21, Nganjuk	-7.59920	111.89553	7	
+PGRI STKIP Sidoarjo	Jl. Raya Kemiri, Sidoarjo	-7.43490	112.72861	7	
+Perpustakaan STKIP PGRI Sumenep	📍Jl Trunojoyo Gedungan Sumenep	-7.02526	113.85503	7	
+Stkip Pgri Tulungagung	Tulungagung	-8.07742	111.92252	7	
+STKIP PGRI Situbondo	Jalan Argopuro 7, Situbondo	-7.70431	114.01489	7	
+Auditorium STKIP PGRI Tulungagung	Tulungagung	-8.07721	111.92109	7	
+Perpustakaan Stkip Pgri Pacitan	Jalan Cut Nyak Dien 4A, Pacitan	-8.20410	111.09981	7	
+STKIP PGRI	Jalan Kalimantan 49, Blitar	-8.11046	112.17910	6	
+Stkip PGRI	Jalan Sunan Giri 35, Lamongan	-7.11675	112.40832	6	
+STK Sedulur Tunggal Kopi (STK PASARKEMBANG)	Jl. Kupang Krajan VII No.12A, RT.004/RW.04, Surabaya	-7.27351	112.72681	6	c
+Pgpaud STKIP BIM	Jl Menganti Kramat No 133 Wiyung Surabaya	-7.31183	112.68877	6	
+Suratmajan Bumi Stk	Magetan	-7.60461	111.44886	5	
+English Education Department STKIP Al-Hikmah Surabaya	Jl. Kebonsari Elveka Ⅴ, Kebonsari, Kec. Jambangan, Kota SBY,, Surabaya	-7.32487	112.71772	5	
+STK Sedulur Tunggal Kopi	Jl. Brigjend Katamso No.36, Sidoarjo	-7.34966	112.74976	5	c
+STKIP PGRI Situbondo	Jl. Argopuro, Situbondo	-7.71195	114.01765	5	
+Stkip Pgri Sumenep	Jalan Gapura 25, Sumenep	-7.00100	113.87296	5	

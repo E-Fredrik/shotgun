@@ -1,0 +1,403 @@
+SMAN 1 Pulung Ponorogo	Jalan Djajengrono no. 36, Segropyak, Pulung Merdiko, Pulung, Madiun	-7.62381	111.52717	9	
+Smanti Magetan	Jl. Raya Maospati Magetan No 999	-7.59588	111.42535	9	
+SMAN Grambe	walikukun, Ngawi	-7.46197	111.21526	9	
+SMAN 1 Kedamean	Jalan Raya Slempit No.2, Slempit, Slempit, Kecamatan Kedamea, Kabupaten Gresik	-7.32498	112.51298	9	
+SMAN 1 Srengat	Jl. Merdeka Bagelenan Srengat, Gresik	-7.33945	112.64034	9	
+SMAN Tamanan	Jl. Sukowono No.108, Bondowoso	-8.01941	113.82503	9	
+SMAN 1 Purwoasri	Jln. Pahlawan Desa Ketawang Kecamatan Purwoasri, Kediri	-7.66509	112.11900	9	
+sman.arjasa.jember	Jalan Sultan Agung 64, Jember	-8.17001	113.69855	9	
+SMAN 1 Purwodadi	Jl. R.Suprapto No.82, Grobogan	-7.09192	110.91416	9	
+SMAN 1 Sambungmacan	Jalan Raya Timur KM 15, Sambung Macan, Banaran, Sragen	-7.36459	111.12888	9	
+SMAN 1 Kertosono	Jalan Panglima Sudirman Kertosono, Nganjuk	-7.64012	112.00921	9	
+SMAN 2 Pasuruan	Jl. Panglima Sudirman No.163, Pasuruan	-7.66091	112.89463	9	
+SMAN 4 Madiun	Jl. Serayu No.80, Madiun Kota	-7.64736	111.52544	9	
+SPACE 9 SMAN 1 Probolinggo	Jalan Sukarno Hatta 99, Probolinggo	-7.75452	113.19617	9	
+SMAN 2 Lumajang	Jalan HOS Cokroaminoto 159, Lumajang	-8.12692	113.21861	9	
+SMAN 2 Mejayan	Jl. Panglima Sudirman No.58, Madiun	-7.54858	111.66801	9	
+SMAN Darussholah	Jl. Aruji Karta Winata Krajan No.39, Banyuwangi	-8.31533	114.23187	9	
+SMAN 1 Gedangan	Jl. Raya Sedati No.KM 2, Sidoarjo	-7.38783	112.74153	9	
+SMAN 21 Surabaya	Jalan Argopuro 11, Surabaya	-7.26004	112.72974	9	
+SMAN 1 Negara	Jalan Jenderal Sudirman 155, Jembrana	-8.36080	114.63979	9	
+SMAN 1 Jatirogo	Jalan Raya No.20, Tuban	-6.86944	111.65502	9	
+SMAN 1 Pule Offcial	Jalan Desa Jombok 3, Trenggalek	-8.10290	111.57111	9	
+SMAN 1 Kudus	Jl. Pramuka No.41, Kudus	-6.81164	110.85149	9	
+SMAN 1 Jakenan	Jl. Jakenan Winong, Pati	-6.75898	111.14234	9	
+SMAN 1 Bluluk	Jalan Raya Sukorame Bluluk, Lamongan	-7.35609	112.16349	9	
+SMAN 1 Campurdarat	Jl. Raya Popoh, Tulungagung	-8.20538	111.82518	9	
+SMAN Model Terpadu Bojonegoro	Jl. Raya sukowati No. 00 Kapas, Bojonegoro	-7.17600	111.90691	9	
+SMAN10 Surabaya	Sman10 Surabaya, Jalan Jemursari 28	-7.32046	112.74097	9	
+SMAN 1 Tunjungan	Jl. Gatot Subroto, Blora	-6.96649	111.38261	9	
+SMAN 11 Surabaya	Perumnas Tandes 1, Surabaya	-7.26214	112.66084	9	
+Sman 4 Kediri	Jalan S Suharmaji ix/52, Kediri	-7.85399	112.00697	9	
+SMAN 1 Cluring	Benculuk, Banyuwangi	-8.43680	114.22334	9	
+Sman 4 Blitar	Jalan Melati 49, Blitar Kota	-8.10533	112.16348	9	
+Paskibra SMAN Kalisat	Jalan KH Dewantara 29, Jember	-8.16890	113.70200	9	
+SMAN 1 Dolopo (SMANDO)	Jl. Suluk Dolopo, Madiun	-7.77719	111.56891	9	
+SMAN 1 Karangpandan	Jalan Blora, Karanganyar	-7.61365	111.06483	9	
+SMAN 1 Kencong	Jl. R.A. Kartini No.8, Jember	-8.29084	113.39075	9	
+SMAN 1 Kalitidu	Jl. Raya Ngasem 458 Kalitidu-Bojonegoro	-7.13920	111.76477	9	
+SMAN 1 Magetan	Jalan Munginsidi 24, Magetan	-7.65537	111.31644	9	
+SMAN 1 Ngronggot	tanjungkalang, ngronggot, Nganjuk	-7.67748	112.06164	9	
+SMAN 1 kesamben	Jalan Bromo Desa Kesamben, Kabupaten Blitar, Jawa Timur, Ind	-8.14390	112.36559	9	
+Sman 2 Batu	JL. HASANUDIN JUNREJO, Batu	-7.90610	112.55399	9	
+Sman 2 Blora	Jalan Raya Rembang 4, Blora	-6.94685	111.43092	9	
+BK SMAN 1 Ngimbang	Jl. Raya Kecamatan Ngimbang, Lamongan	-7.28722	112.21742	9	
+Sman Pilangkenceng	Jalan Raya Pilang Kenceng 1, Madiun Kabupaten	-7.53040	111.66000	9	
+Sman 1 Tugu	JL. LAPANGAN BARAT NGLONGSOR, Trenggalek	-8.04884	111.65785	9	
+SMAN 1 Mojokerto	Jl. Irian Jaya No.01, Mojokerto	-7.48441	112.43509	9	
+SMAN Darussholah Singojuruh arsip	Jalan Raya Gendoh 36, Banyuwangi	-8.29062	114.24934	9	
+SMAN 1 Cerme	Jl. Pasar Cerme Lor No.176 Ngabetan, Gresik	-7.22646	112.55726	9	
+SMAN 1 Sampung	Jl. Raya Sampung No.34A, Ponorogo	-7.80339	111.36435	9	
+SMAN Senduro	Jalan Panglima Sudirman 110, Lumajang	-8.10216	113.10388	9	
+SMAN 1 Karas	Jalan Raya Karas - Temenggungan, Magetan	-7.57711	111.40594	9	
+SMAN 1 Jogorogo	Jl. Raya Jogorogo-Ngawi	-7.47827	111.34015	9	
+SMAN 1 Tambakboyo	Jl. Raya Semarang - Tuban No.50	-6.80029	111.86365	9	
+Depan SMAN 1 Bululawang	Jalan Raya Bululawang 1, Malang	-8.07198	112.64211	9	
+SMAN 1 Parang	Jl. Raya No.27, Magetan	-7.74976	111.34541	9	
+SMAN Plandaan	Jl. Raya Bangsri No.38, Jombang	-7.46686	112.18552	9	
+SMAN 1 Prajekan	Jl. Raya Situbondo, Bondowoso	-7.79911	113.97808	9	
+SMAN 1 Ngrayun	Jl. Jenderal Sudirman, Desa Selur, Kec. Ngrayun, Ponorogo	-7.90600	111.46289	9	
+SMAN 1 Kertosono	SMAKER, Jl. Panglima Sudirman No.10, Nganjuk	-7.60146	112.09583	9	
+SMAN 1 Sekaran	JL.TELAGA No.07, Lamongan	-7.06479	112.27750	9	
+SMAN Kerjo	JL. SUMBEREJO, Karanganyar	-7.53159	111.05967	9	
+Sman 1 Lumajang	Jalan A Yani 51, Lumajang	-8.11243	113.23000	9	
+SMAN 1 Tulungagung	Jl. Fatahilah, Tulungagung	-8.05953	111.88439	9	
+SMAN 1 Dringu Kabupaten Probolinggo	Jl.Yossudarso, Pabean Dringu, Probolinggo	-7.75687	113.23732	9	
+SMAN 1 Srengat	Jl. Raya Bagelenan, Krajan, Bagelenan, Kec. Srengat, Kabupat	-8.06610	112.08526	9	
+SMAN 1 Gabus	Jl. Punden, Grobogan	-7.17298	111.20249	9	
+OSIS SMAN 1 Ngadirojo	Jln.Raya Lorok-Trenggalek Dsn Jangkrik,Ds.Hadiluwih, Pacitan	-8.20000	111.11700	9	
+SMAN 6 Kediri	Jl. Ngasinan No.52, Kediri Kota	-7.85206	112.02255	9	
+SMAN 1 Pamekasan	JL. Pramuka No. 2, Pamekasan	-7.18675	113.47752	9	
+SMAN 4 Probolinggo	Jl. Slamet Riyadi, Probolinggo	-7.76510	113.20265	9	
+Sman 1 Paiton	JL. PAKUNIRAN PAITON, Probolinggo	-7.72130	113.50890	9	
+SMAN 1 Saradan	JL RAYA SARADAN	-7.55321	111.69952	9	
+Sman 1 Kasiman	Jalan Ronggolawe 69, Bojonegoro	-7.11125	111.62378	9	
+SMAN 3 Jombang	Jalan Dr Sutomo 36C, Jombang	-7.55214	112.26067	9	
+sman1dampit	Jalan Gunung Jati 1138 Dampit, Malang	-8.20953	112.76588	9	
+SMAN 1 Tiris	DS. RANUAGUNG, Probolinggo	-7.96912	113.39714	9	
+SMAN 1 Tumpang	Jalan Kamboja 10, Malang Kabupaten	-8.00072	112.76385	9	
+Sman 2 Karangan	JL PALEM RAJA 1, Trenggalek	-8.08137	111.65796	9	
+SMAN 1 SUMBERPUCUNG(smaloka)	jl.nusa mentaraman jatiguwi, sumberpucung, Malang	-8.13608	112.57658	9	
+Sman 1 Panji	Jalan Argopuro 1, Situbondo	-7.70341	114.01495	9	
+SMAN 1 Geger	Jl. Raya Uteran No. 634, Sumberejo, Geger, Madiun	-7.72781	111.53259	9	
+SMAN 1 Pulokulon	Jl. Ki Ageng Selo, Grobogan	-7.11753	110.99869	9	
+SMANDA Malang	Jalan Martadinata 80, Malang	-7.99150	112.63400	9	
+SMAN 2 Ngawi	Jalan Ahmad Yani 7, Ngawi	-7.44179	111.43846	9	
+SMAN 1 Wirosari	Jalan Raya Tuko 144, Grobogan	-7.07987	111.07533	9	
+SMAN 3 Ponorogo	Jl. Laks. Yos Sudarso Gg. III No.1, Ponorogo	-7.88245	111.46010	9	
+SMAN 1 Tambakrejo	JL. RAYA TAJI NGAMBON, Bojonegoro	-7.26795	111.61590	9	
+SMAN 1 Patianrowo	Jalan Raya PG Lestari Desa Pecuk Kecamatan Patianrowo, Nganjuk	-7.57939	112.11089	9	
+SMAN 1 Tenggarang	Jl. Raya Situbondo, Bondowoso	-7.91160	113.84806	9	
+SMAN 2 Pamekasan	Jl. Jokotole No.234, Pamekasan	-7.16261	113.49676	9	
+Tugu Identitas SMAN 1 Mejobo	Jl. Budi Utomo, Kudus	-6.83231	110.86626	9	
+SMAN 1 Ngraho Bojonegoro	JL. RAYA NGRAHO NO. 60 NGRAHO, Sumberarum, Kec. Ngraho, Kab.	-7.23901	111.54318	9	
+SMAN Bandarkedungmulyo	Jalan Raya Bandarkedungmulyo, Jombang	-7.58930	112.13161	9	
+Sman 1 Kauman Png	Jl. Kartini, Ponorogo	-7.86382	111.40943	9	
+SMAN 1 Tangen	Jl. Raya Ganefo, Sragen	-7.33598	111.04929	9	
+Sman 1 Bantaran	Jl. Raya Tempuran No.139, Probolinggo	-7.84429	113.17866	9	
+SMAN 1 Kademangan	Jl. Kresna No.29, Blitar	-8.14811	112.14594	9	
+SMAN 3 Nganjuk	Jl. Bengawan Solo No.109, Nganjuk	-7.58183	111.90362	9	
+SMAN 1 Kejayan	Jl. soekarno-hatta, Pasuruan	-7.70353	112.87364	9	
+SMAN 1 Kota Mojokerto	Jln. Raya Pulorejo, Dawarblandong, Mojokerto	-7.47220	112.43401	9	
+SMAN 4 Suko Sidoarjo	Jl. Raya Suko, Sidoarjo	-7.44683	112.68531	9	
+Sman 1 Pesanggaran	Jalan Pesanggrahan 56, Banyuwangi	-8.55663	114.10213	9	
+Xii Ipa 6 Sman 4 Jember	Jl. Hayam Wuruk No.145, Jember	-8.18713	113.66036	9	
+''SMAN 2 BATU "Audams Amartya''''	jl.hasanudin junrejo batu	-7.86989	112.51003	9	
+Sman 1 Ngrayun	JL. JENDRAL SUDIRMAN, Ngrayun	-8.09367	111.47224	9	
+SKI SMAN 1 Kediri	Jalan Veteran 1, Kediri	-7.81125	112.00282	9	
+SMAN 1 Garum	Jalan Raya, Blitar	-8.07959	112.24013	9	
+SMAN 1 Waru basketball venue	Brantas - barito wisma tropodo, Sidoarjo	-7.35503	112.75849	9	
+Sman I Krembung	Jl. Raya Kecamatan No.2 Krembung, Sidoarjo	-7.51192	112.63972	9	
+SMAN 1 Bancar	Jalan Raya 113, Tuban	-6.78844	111.78436	9	
+Sman 1 Kedungwaru	Jalan Dr Wahidin Sudirohusodo 40, Tulungagung	-8.05569	111.90984	9	
+Sman 1 Dongko	Jalan Raya Dongko 99, Trenggalek	-8.18103	111.57889	8	
+SMAN 1 BOYOLANGU smile	Jl. Ki Mangunsarkoro, Beji, Boyolangu, Tulungagung	-8.05215	111.88945	8	
+Smanrog	Jalan Ali Sakti 2, Banyuwangi	-8.30330	114.29021	8	
+Aula SMAN 2 Bondowoso	Jalan Letjen Suprapto Dabasah Kec. Bondowoso	-7.92215	113.81957	8	
+SMAN 1 Kauman Tulungagung	Jalan Ir Soekarno Hatta 67, Tulungagung	-8.06235	111.86961	8	
+SMAN 2 Ponorogo	Jl. Pacar No.24, Ponorogo	-7.87274	111.47881	8	
+Sman 1 Jatiroto	JL. DESA ROJOPOLO - JATIROTO, Lumajang	-8.13460	113.32629	8	
+SMAN 1 Pesanggaran	Jl. Pesanggaran No. 50, Banyuwangi	-8.20000	114.35001	8	
+SMAN 1 Tanjunganom	Jl. P. Sudirman No. 84, Tanjunganom, Nganjuk	-7.63994	112.00753	8	
+Xi-1 Sman 1 Madiun	Jl. Mastrip No.40, Madiun Kota	-7.63290	111.53125	8	
+Sman 1 Sidoharjo	Jalan Kebonagung-Sidoharjo, Wonogiri	-7.87270	111.04839	8	
+SMAN 2 Bojonegoro	Jalan HOS Cokroaminoto 9, Bojonegoro	-7.16840	111.86880	8	
+SMAN 1 Tegalombo	JL. BULUSARI No.01 Gemaharjo, Pacitan	-8.03798	111.35315	8	
+Mie Ramen Smansa	Unnamed Road, Sragen	-7.42272	111.03835	8	f
+sman kerek	Jalan Raya Kerek - Montong, No 168, Desa Jarorejo, Kecamatan	-6.90349	111.88457	8	
+sman kerek	Jalan Raya Kerek - Montong, No 168, Desa Jarorejo, Kecamatan	-6.89884	111.88528	8	
+Sman 1 Sampung	JL. RAYA SAMPUNG, Ponorogo	-7.80810	111.36729	8	
+sman kerek	Jalan Raya Kerek - Montong, No 168, Desa Jarorejo, Kecamatan	-6.90093	111.88724	8	
+Sman 2 Cepu	Jalan Bojonegoro - Blora	-7.15890	111.55051	8	
+SMAN 2 Sragen	Jl. Anggrek No.34, Sragen	-7.42114	111.01118	8	
+SMAN 1 Glagah Banyuwangi	Jalan Melati 1, Banyuwangi	-8.20487	114.37582	8	
+LKP Smanti	Jalan Raya Maospati - Magetan 999	-7.59487	111.42683	8	
+SMAN 1 Bluto	jl raya bluto km 14 bluto, Sumenep	-7.11854	113.80213	8	
+SMAN 1 Maospati	Magetan	-7.59518	111.42530	8	
+Sman 2 Negara	JLN. MAYOR SUGIANYAR CIVIC CENTRE, Jembrana	-8.35310	114.63499	8	
+SMAN 07 Malang	Jalan Cengger Ayam 1, Malang	-7.94495	112.62892	8	
+SMAN 4 Bojonegoro	Jl. AKBPM Soeroko No.30, Bojonegoro	-7.14983	111.88281	8	
+Sman 1 Pakong	Jalan Sumber Raya 25, Pamekasan	-7.03137	113.54813	8	
+Sman 1 Rengel	JL. RAYA BANJARAGUNG RENGEL, Semanding	-7.02620	112.02699	8	
+Lapangan Basket SMANIKA	Jalan Gubernur Soenandar P.S, Sidoarjo	-7.44455	112.64262	8	
+SMAN 2 Situbondo	Jl. Anggrek No.1c, Situbondo	-7.70220	113.99551	8	
+Sman 1 Badegan	Jalan Ageng Serang 2, Ponorogo	-7.89094	111.34036	8	
+SMAN 1 Mojosari	Jalan Pemuda 55, Mojokerto	-7.50878	112.56127	8	
+SMAN 1 Barat Magetan	Jl. Ps. Legi No.145, Magetan	-7.55306	111.45346	8	
+SMAN 9 Malang	Jl. Puncak Borobudur No.1, Malang Kota	-7.93592	112.62523	8	
+SMAN 2 Kota Blitar	Blitar	-8.04823	112.21185	8	
+Sman 1 Gondanglegi	gondanglegi, Malang Kabupaten	-8.13750	112.64410	8	
+SMAN 1 Jekulo	Jl. Raya Kudus - Pati No.Km.10, RW.No.34	-6.80561	110.92618	8	
+Gita Patria Sman 4 Pamekasan	Jalan Pintu Gerbang 39, Pamekasan	-7.15501	113.47485	8	
+SMAN 93 Jakarta Timur	Raya Bogor, Gresik	-7.01367	112.50000	8	
+SMAN 1 Balong-Ponorogo	Jalan Kemajuan 8, Ponorogo	-7.96026	111.44359	8	
+SMAN 2 Kota Blitar	Blitar	-8.09847	112.18697	8	
+SMANSA news	Jalan Pemuda 55, Mojokerto	-7.51377	112.55901	8	
+Lab. Bahasa Indonesia SMAN 7 SURABAYA	Jalan Ngaglik 27, Surabaya	-7.24802	112.75301	8	
+Warung Pojokan Smanteg	Jl. Wijaya Kusuma No.1, Banyuwangi	-8.49576	114.28138	8	c
+Kantin SMAN 1 Malang	Jalan Tugu 1, Malang Kota	-7.98856	112.62682	8	f
+Sman 4 Kediri	Jalan S Suharmaji ix/52, Kediri	-7.83419	112.01030	8	
+12IPA4 SMAN 1 Gambiran	Jalan Raya Sriwijaya, Banyuwangi	-8.44047	114.17908	8	
+Upt Smanor Jatim	Sidoarjo	-7.43856	112.70272	8	
+Alumni Sman 01 Sidoarjo	Jalan Jenggolo II 1, Sidoarjo	-7.44019	112.72227	8	
+SORA SMAN 2 Kediri	Jalan Veteran 7, Kediri Kota	-7.81108	111.99380	8	
+Sman 1	Jalan pahlawan, Tuban	-6.90146	112.06881	8	
+Sman Olah Raga Sidoarjo	JL. DESA PAGER WOJO SIDOARJO	-7.43880	112.70300	8	
+SMAN 1 Driyorejo	Sman 1, Gresik	-7.35369	112.62619	8	
+Sman 1 Pademawu	JL. RAYA MANDALA, Pamekasan	-7.18960	113.52319	8	
+SMAN 1 Geger Kab. Madiun Jawa Timur	Madiun	-7.71503	111.53536	8	
+Sman Glenmore	JL. RS BHAKTI HUSADA, Banyuwangi	-8.29490	114.03059	8	
+SMAN 1 Geger Kab. Madiun Jawa Timur	Madiun	-7.70688	111.53631	8	
+SMANTAB	Bangkalan	-7.03250	112.74400	8	
+SMAN 1 Dawarblandong	Jl.Raya john Djarot Subiantoro, Mojokerto Kabupaten	-7.33144	112.42150	8	
+SMAN 1 BOYOLANGU smile	Jl. Ki Mangunsarkoro, Beji, Boyolangu, Tulungagung	-8.10230	111.89680	8	
+Smantan Nganjuk Jawa Timur	Nganjuk	-7.63930	112.01069	8	
+Sman Tulakan	DESA BUNGUR, KECAMATAN TULAKAN, KABUPATEN PACITAN, PROPINSI 	-8.17055	111.27991	8	
+SMAN 1 Situbondo	Jalan P B Sudirman 5A, Situbondo	-7.70835	113.99422	8	
+SMAN 1 Sukomoro Nganjuk	Desa Sumengko Sukomoro, Nganjuk	-7.62151	111.93549	8	
+ROHIS SMAN 1 Blora	Jalan Tentara Pelajar 21, Blora	-6.96540	111.41550	8	
+Warga Bahasa SMAN 21	Jalan Argopuro 11, Surabaya	-7.26047	112.72981	8	
+SMAN 4 Pasuruan	Jalan Hasanuddin 76, Pasuruan	-7.63973	112.90020	8	
+SMAN 1 Sragen	Jalan Perintis Kemerdekaan 16, Sragen	-7.42641	111.03349	8	
+SMAN 1 Trenggalek	Jalan Soekarno Hatta 13, Trenggalek	-8.05923	111.70843	8	
+Be Green SMAN 1 Pandaan	Jln. Dr. Sutomo Pandaan , Pasuruan	-7.66145	112.69834	8	
+SMAN 1 Wungu Madiun	JL. RAYA KARE NO 156, Madiun	-7.69032	111.62868	8	
+Lab Komputer SMAN 19 Surabaya	Jl. Kedung Cowek No.390, Surabaya	-7.22115	112.77747	8	
+Sman 1 Pare	Kediri	-7.76324	112.18348	8	
+Sman 1 Ngantang	Jalan Raya Mulyorejo 253, Malang Kabupaten	-7.87842	112.37993	8	
+PKS SMAN 1 Jombang	Jalan Raa Soeroadiningrat 8, Jombang	-7.55583	112.23363	8	
+Sman 1 Wuryantoro	Wonogiri	-7.89463	110.86463	8	
+Sman 1 Plosoklaten	DS.KAWEDUSAN PLOSOKLATEN, Kediri Kabupaten	-7.83160	112.12170	8	
+Laboratorium Komputer SMAN 1 Lawang	Malang Kabupaten	-7.84160	112.70031	8	
+SMAN 1 Talun,Bitar	JL RAYA KAWERON TALUN, Blitar	-8.08237	112.30482	8	
+Sman 1 Melaya	Melaya, Jembrana	-8.28130	114.49839	8	
+SMAN 1 Grati	Sumberanyar, Pasuruan	-7.71355	113.01886	8	
+SMAN 1 Ngronggot	tanjungkalang, ngronggot, Nganjuk	-7.71264	112.03458	8	
+SMAN 1 Gondang	Jl. Nganjuk - Gondang, RT.2/RW.2	-7.52550	111.94501	8	
+Sman 1 Geger	Jalan raya madiun ponorogo	-7.71330	111.52280	8	
+SMAN 2 Kediri	Jalan Veteran 7, Kediri	-7.81053	111.99884	8	
+SMAN 2 Sumenep	Jl. KH. Wahid Hasyim III/11, Kolor Sumenep, Jl. DORANG No.3	-7.01394	113.85603	7	
+SMANSA SaMpAnG	Sampang	-7.18474	113.23794	7	
+SMAN 1 Kwadungan	Ngawi	-7.50575	111.50268	7	
+SMAN 1 Wongsorejo	JLN. RAYA SITUBONDO, Banyuwangi	-8.03543	114.41667	7	
+SMAN 1 Sumberrejo	Jl. Raya Sumberrejo No.131, Bojonegoro	-7.17301	112.01902	7	
+SMAN 3 Madiun	Jalan Ring Road Barat, Madiun	-7.60670	111.51550	7	
+SMAN 3 Pasuruan	Jl. Simpang Slamet Riyadi No.144, Pasuruan	-7.64877	112.88708	7	
+OSIS SMAN Mojoagung	Jombang	-7.57339	112.33195	7	
+Sman 1 Genteng	Jalan KH Wahid Hasyim 20, Banyuwangi	-8.36393	114.14636	7	
+SMAN 3 Kediri	Jl. Mauni No.88, Kediri	-7.83199	112.04415	7	
+SMADABAYA (SMAN 2 Surabaya)	Jalan Wijaya Kusuma 48, Surabaya	-7.25712	112.74936	7	
+SMAN 1 Wringinanom	Jl. Raya Sembung, Kecamatan Wringinanom, Kabupaten Gresik	-7.39140	112.52772	7	
+Sman 1 Asembagus	JL. AWAR - AWAR NO. 999, Situbondo	-7.76569	114.22471	7	
+SMAN1Suboh	Jalan Pawiyatan, Situbondo	-7.73170	113.72700	7	
+OSIS Smaneka	Jalan Raya Sambi-Kediri 71	-7.93540	112.03078	7	
+SMAN 1 Ngunut	Jalan Raya Sumberingin Kidul Ngunut, Tulungagung	-8.13126	112.00523	7	
+X-2 SMAN 1 Menganti	Jl. Raya Boteng, RT.10/RW.04, Gresik	-7.27072	112.56512	7	
+Sman 1 Sidoarjo	Jalan Jenggolo 1B, Sidoarjo	-7.43516	112.72164	7	
+SMAN Plus Sukowono	Jl. Sumberkalong, Jember	-8.08405	113.82301	7	
+SMAN 1 Grogol	Jl. Raya Gringging No.16, Kediri Kabupaten	-7.75042	111.97017	7	
+SMAN 1 Puri Mojokerto	Jl. Jayanegara No.2, Mojokerto Kabupaten	-7.48265	112.43969	7	
+SMAN 1 Gondang Mojokerto	Jl. Raya Pugeran No.61, Mojokerto Kabupaten	-7.61213	112.48253	7	
+Sman 4 Malang	Jalan Tugu, Malang	-7.97679	112.63474	7	
+Baskara Sman 1 Ngawi	Jalan Ahmad Yani 45, Ngawi	-7.41960	111.44189	7	
+SMAN 1 Karangan	Jl. Ponorogo - Trenggalek No.Km03	-8.05579	111.68786	7	
+SMAN I Gending	Jl. Raya Sebaung, RT.2/RW.6, Probolinggo	-7.81431	113.31768	7	
+SMAN 1 Kwanyar	Jl. Dlemer No.31, Bangkalan	-7.15347	112.86293	7	
+SMAN 1 Gondang	Jalan Raya, Bojonegoro	-7.40446	111.87085	7	
+Sman1Jepon	Jalan Raya Blora-Cepu 9	-6.97432	111.47762	7	
+OSIS SMAN 1 Pagak	Jalan Kahuripan 4, Malang	-7.97665	112.63303	7	
+SMAN 1 KUTOREJO	Jl. Lapangan no. 2, Kutorejo, Mojokerto	-7.56820	112.50879	7	
+SMAN 1 Ngantang	Jl. Raya Mulyorejo, Ngantang	-7.87637	112.38872	7	
+SMAN 1 Krembung	Jalan Raya Kecamatan No. 2, Sidoarjo	-7.51208	112.62526	7	
+SMAN 1 Papar	Jl. Raya Janti 382 Papar, Kediri	-7.71416	112.07037	7	
+Perpustakaan Smansa Cepu	Jalan Diponegoro 55, Blora	-7.14919	111.59230	7	
+SMAN 1 Pandaan	Jalan Dr. Sutomo, Pasuruan	-7.65416	112.68280	7	
+SMAN 1 Tosari	Jl. Masjid Besar Al-Mujahidin No. 7 Tosari, Kecamatan Tosari	-7.89030	112.89996	7	
+Ruang Seni SMAN 1 Waru	JL. Brantas Barito, Sidoarjo	-7.35489	112.75823	7	
+SMAN 1 Gresik	Jl. Arif Rahman Hakim No. 1, Gresik	-7.16844	112.65328	7	
+SMAN 1 Trenggalek	jalan Soekarno - Hatta 13, Trenggalek	-8.06582	111.70642	7	
+Masjid Al-Munawwar SMAN 1 Kepanjen	Jl. Ahmad Yani no 48, Kepanjen	-8.12453	112.57201	7	m
+SMAN 1 Nguter	Nguter, Sukoharjo	-7.74427	110.88095	7	
+PMR Wira SMAN 1 Kediri	Jalan Veteran 1, Kediri	-7.81125	112.00282	7	
+SMAN 2 Pare	Jl. Pahlawan kusuma bangsa no.28, Pare	-7.75863	112.17645	7	
+SMAN 3 MAGETAN	Jl.raya sarangan, Magetan	-7.65415	111.29920	7	
+SMAN 5 Taruna Brawijaya	Jalan Selomangleng 2, Kediri	-7.80998	111.98006	7	
+SMAN 1 Dolopo Madiun	Jalan Suluk, Madiun	-7.78318	111.58463	7	
+SMAN 1 Bangkalan	JL.Pemuda Kaffa 10 Bangkalan	-7.03019	112.75819	7	
+Angkatan '09 SMAN 1 JIWAN	Jalan dandang gendisTeguhan, Madiun	-7.59833	111.48010	7	
+SMAN 1 Jember	Jl. Letjen Panjaitan No. 55, Jember	-8.17846	113.70741	7	
+SMAN 1 Sumenep	Jalan Payudan Timur, Sumenep	-7.02064	113.87605	7	
+Sman 1 Bluto	Jl Raya Bluto Km.14 Bluto Sumenep, Kecamatan Bluto	-7.11388	113.80418	7	
+OSIS Smaneka	Jalan Raya Pule 71, Kediri	-7.87590	112.04569	7	
+SMAN 1 Blitar	Jl.Ahmad Yani 112, Blitar	-8.09982	112.17404	7	
+SMAN 4 Surabaya	Jl. Mayjen Prof. Dr Moestopo No. 4, Surabaya	-7.26546	112.75527	7	
+Sman 1 Slahung	Jl. Raya Bungkal No.24, Ponorogo	-8.00654	111.42279	7	
+SMAN 1 Sukomoro	Ds. Kedungguwo	-7.62237	111.37466	7	
+Sman 22 Surabaya	Surabaya	-7.28528	112.73784	7	
+SMAN 1 Puncu	Plosoklaten, Kediri Kabupaten	-7.84001	112.26161	7	
+SMAN 1 Banyuwangi	Jl. Ikan Tongkol, Banyuwangi	-8.22852	114.37125	7	
+SMAN 1 Sukodadi	Jl. Pandu No.32, Lamongan	-7.10208	112.32214	7	
+SMAN 1 Porong	Jalan Bhayangkari 12, Sidoarjo	-7.53867	112.68949	7	
+SMAN 1 Sutojayan	Jl. Diponegoro No.103, RW.1, Blitar	-8.16807	112.20552	7	
+Paskibra SMAN 2 Kediri	Jalan Veteran 7, Kediri	-7.81108	111.99380	7	
+SMAN 1 Bubulan	Jalan Raya Bubulan 135, Bojonegoro	-7.32844	111.81365	7	
+Bakso Smanip	Jalan SMA Negeri Porong RT.09/RW.03, Sidoarjo	-7.53684	112.69060	7	f
+SMAN 1 Suboh	Jl. Buduan Raya No.1, Situbondo	-7.73120	113.72710	7	
+Smansaka Safer School	Tulungagung	-8.06397	111.86950	7	
+SMAN 1 Blitar	Jalan Ahmad Yani 90, Blitar	-8.12041	112.15395	7	
+SMAN 3 Bojonegoro	Jl. Monginsidi No.09, Bojonegoro	-7.16413	111.88385	7	
+Smandara Pemuteran Official	Buleleng	-8.14810	114.64499	7	
+Sman 1 Kandat	Kediri Kabupaten	-7.89959	112.03349	7	
+Sman 3 Jember	Jalan Basuki Rahmat 26, Jember	-8.19374	113.70071	7	
+Xii Ipa 1 Sman 1 Kampak	SDN 2, SDN 2 Bendoagung, Trenggalek	-8.17540	111.66349	7	
+SMAN 1 Slogohimo	Jl. Slogohimo - Purwantoro No.KM. 1, Wonogiri	-7.82737	111.18660	7	
+SMAN 2 Jombang	Jalan Dokter Wahidin Sudirohusodo No.1, Jombang	-7.55176	112.22695	7	
+GEClub SMANEMA	SMA Negeri Mojoagung, Jalan Janti 18, Jombang	-7.57335	112.33132	7	
+Sacrifice Smansa	Jalan WR Supratman 2, Tuban	-6.89485	112.06663	7	
+Sman 1 Ngraho	Jalan Raya Kalitidu 144, Bojonegoro	-7.22633	111.55786	7	
+Sman Jumapolo	JL. JURUG NO : 1, Karanganyar	-7.70484	111.00778	7	
+SMAN 1 Kandangan	Jl. Hayam Wuruk No.96, Kandangan	-7.74614	112.27720	7	
+SMAN 1 Kendal	JL. RAYA NGAWI - KENDAL KM.32, Jogorogo	-7.57317	111.29289	7	
+Perpustakaan SMAN 14 Surabaya	Jalan Tenggilis Mejoyo Utara, Surabaya	-7.31495	112.76553	7	
+Sman 1 Pagak	Jl. Kahuripan No.4, Malang Kabupaten	-8.29925	112.49382	7	
+OSIS Smaneta	Sman 1 Tumpang, Jalan Kamboja 10, Malang	-8.00046	112.76373	7	
+SMAN 1 Kauman	Jalan Ir Soekarno Hatta 47, Tulungagung	-8.07212	111.88892	7	
+SMAN 1 Berbek	Nganjuk	-7.66349	111.85826	7	
+Sman 1 Bae Kudus	JL. JEND. SUDIRMAN KM 04, Kudus	-6.80450	110.87431	7	
+Kader Adiwiyata SMAN 2 Probolinggo	Jalan Ki Hajar Dewantara 1, Probolinggo	-7.76536	113.19991	7	
+SMAN 1 Sukodono	Jalan Raya Sukodono km.01, Sragen	-7.32730	110.95736	7	
+Sman 1 Munjungan	JL. TERUSAN SOLODIPO, Trenggalek	-8.30150	111.56950	6	
+SMAN 1 Soko	Jalan, Soko	-7.11540	111.93242	6	
+OSIS SMAN 3 Surabaya	MEMET SASTROWIRYO KOMPLEK TNI-AL, Surabaya	-7.24273	112.79050	6	
+Sman 2 Tanggul	Jember	-8.16870	113.45161	6	
+SMAN 1 Jogorogo	JL. RAYA JOGOROGO, Ngawi	-7.51593	111.26307	6	
+Sman Klakah	JL. RAYA KLAKAH, Lumajang	-7.98152	113.25002	6	
+SMAN 1 Tarik	Jl. Raya Janti, Sidoarjo	-7.43357	112.52318	6	
+OSIS SMAN 3 Surabaya	MEMET SASTROWIRYO KOMPLEK TNI-AL, Surabaya	-7.24234	112.79026	6	
+Paskibra SMAN 2 Nganjuk	Jalan Anjuk Ladang 9, Nganjuk	-7.61997	111.89814	6	
+SMAN 1 Kedunggalar	Jl. Raya Solo KM.12, Ngawi	-7.39158	111.35874	6	
+SMAN 1 Sugihwaras	jl sugihwaras panemon, Bojonegoro	-7.30556	111.97334	6	
+Aula INSCADA (International School of Smanda)	Mojokerto	-7.45831	112.44492	6	
+SMAN 1 Ngoro	Jl. Candi Jolotundo I, Kutogirang	-7.56986	112.59041	6	
+Sman 2 Genteng	JL.PANDAN KEMBIRITAN, Banyuwangi	-8.36836	114.19553	6	
+SMAN 1 Randublatung	Jl. Blora No.37	-7.18640	111.39709	6	
+SMAN 4 Tuban	Jl. Mondokan No.1, Tuban	-6.87683	112.02419	6	
+SMAN 8 Surabaya	Jalan Sultan Iskandar Muda 42, Surabaya	-7.22428	112.74222	6	
+SMAN 1 Gondang Bojonegoro	Jl. Raya Betek, Gondang, Bojonegoro	-7.42130	111.88570	6	
+SMAN 1 Kapongan	Jl. Banyuwangi, Situbondo	-7.69002	114.08897	6	
+SMAN 2 Jombang	Jalan Dr. Wahidin Sudirohusodo, Jombang	-7.54404	112.21746	6	
+Pramuka SMAN 1 tulungagung	Jl. Fatahilah, Tulungagung	-8.05167	111.86296	6	
+SMAN 8 Kediri	Jl. Pahlawan Kusuma Bangsa No.77, Kediri Kota	-7.81667	112.02798	6	
+Sman 3 Bangkalan	JL. RE. MARTA DINATA 54, Bangkalan	-7.04873	112.73096	6	
+XII IPS 1 SMAN 1 Jember	Jalan Letjen Panjaitan 55, Jember	-8.18030	113.71159	6	
+SMAN 1 Sine	Jalan Raya Sine-Ngrambe, No. 01, Ngawi	-7.50835	111.16776	6	
+Masjid Roudhotul Ulum SMAN 1 Gresik	SMA Negeri 1, Surabaya	-7.26496	112.74825	6	m
+Lab Kimia SMAN 1 Gresik	Jalan Arief Rahman Hakim 01, Gresik	-7.15890	112.64169	6	
+SMAN 1 Wringinanom	Jl. Raya Sembung, Gresik	-7.37624	112.52678	6	
+SMAN 3 Blitar	Jalan Bengawan Solo, Blitar	-8.09199	112.14806	6	
+SMAN 1 Ngadirojo	Dusun Jangkrik Desa Hadiluwih Kecamatan Ngadirojo Kab Pacita	-8.23120	111.30791	6	
+PIK-R Smansagres	Jalan Arif Rahman Hakim 1, Gresik	-7.16682	112.64928	6	
+Sman 1 Dukun	Gresik	-6.97695	112.45798	6	
+SMAN 1 Pakel	Tulungagung	-8.16915	111.82803	6	
+Sman 1 Bantur	JL. RAYA REJOSARI BANTUR, Malang Kabupaten	-8.27540	112.59930	6	
+BDI Smaneb	JL Raya Bululawang, Malang Kabupaten	-8.07208	112.64272	6	
+Sman 1 Purwantoro	Slayur, Wonogiri	-7.84910	111.27460	6	
+Scout SMAN 2 Sidoarjo	Sidoarjo	-7.45600	112.70370	6	
+XC-Contagion, SMAN 1 Pamekasan	Jalan Pramuka 2, Pamekasan	-7.15750	113.48270	6	
+SMAN 1 Kalianget	Jl. By Pass, Sumenep	-7.03535	113.90486	6	
+SMAN Mojogedang	Karanganyar	-7.51477	110.96825	6	
+SMAN 1 Pesanggaran Banyuwangi	Banyuwangi	-8.52955	114.11070	6	
+Sman Srono	Jl. Raya Wonosobo, Banyuwangi	-8.37160	114.29150	6	
+SMAN 1 Tapen	Jl. Raya Tapen 7, Bondowoso	-7.87399	113.91438	6	
+sman 1 jetis ponorogo	jl sukowati kutuwetan jetis, Ponorogo	-7.94540	111.48608	6	
+SMANUGA	Jalan Johar 2b, Gresik	-7.20829	112.47562	6	
+SMAN Karangpandan	Jalan Blora Karangpandan Karanganyar	-7.60777	111.07635	6	
+Smanti Education Festival	Jalan Sultan Agung 7, Malang	-7.97561	112.63537	6	
+Sman 1 Kepohbaru	Jalan Hayam Wuruk 50, Bojonegoro	-7.33020	112.00851	6	
+Sman 1 Sambit	JL. PONOROGO - TRENGGALEK, Sambit	-7.98200	111.53519	6	
+SMANA	Jalan Candradimuka 42, Jember	-8.34022	113.56561	6	
+SMANA	Jalan Candradimuka 42, Jember	-8.34661	113.60401	6	
+Sekolah Robot Smansaba	Jl. A.yani no 554B Baureno, Bojonegoro, 62192	-7.12906	112.12556	6	
+SMAN 1 Babadan	Jl. Perikanan No.63, Ponorogo	-7.81607	111.49687	6	
+SMAN 1 SRONO, Banyuwangi Sekolah Adiwiyata	Jalan Wonosobo 1, Banyuwangi	-8.37704	114.28571	5	
+Sman 2 Sampang	Sampang	-7.20959	113.23433	5	
+Sman 3 Sampang	Jalan Diponegoro 50, Sampang	-7.20879	113.25359	5	
+Sampoerna Academy SMAN 10 Malang	Jalan Ranu Grati 1, Malang	-7.98012	112.65189	5	
+SMAN 3 Jombang	Sman 3 Jombang, Jalan Dr Sutomo 11	-7.54702	112.23157	5	
+Perpustakaan SMAN 1 Pacitan	Jalan Letjen Suprapto 53, Pacitan	-8.20310	111.09290	5	
+Sman 1 Wonoayu	Jalan Raya Pagerngumbuk, Sidoarjo	-7.43040	112.61729	5	
+SMAN 4 Bangkalan	Jalan Pertahanan 4, Bangkalan	-7.01533	112.76041	5	
+SMANA	Jalan Candradimuka 42, Jember	-8.35000	113.60001	5	
+SMAN 2 Ngadirojo	DESA WONOKARTO	-8.14600	111.35237	5	
+Sman 1 Ngrayun	JL. JENDRAL SUDIRMAN, Ngrayun	-8.08720	111.45959	5	
+Sman 2 Trenggalek	Gg. Siwalan No.B/6, Trenggalek	-8.07173	111.71574	5	
+Masjid As Safir SMAN 1 Karanganyar	SMA Negeri 1, Karanganyar	-7.60338	110.95106	5	m
+English Club - SMAN 1 Baturetno	Jalan Raya Baturetno 5, Wonogiri	-7.98319	110.93431	5	
+Groove SHS (SMAN 11 SBY)	jl. Perumnas Tandes, Manukan Surabaya	-7.26486	112.66299	5	
+SMAN 4 Bangkalan	Jl. Pertahanan No.4, Bangkalan	-7.02111	112.76388	5	
+Sman 1 Gresik	Jl. Arief Rahman Hakim, Surabaya	-7.31519	112.79421	5	
+Selor'sman Garage	jl sidomoro ngadilangkung, Malang Kabupaten	-8.12923	112.57046	5	
+Sman 1 Dampit	sedayu, turen, Malang	-8.21490	112.75471	5	
+Sman 3 Wonogiri	Jalan Ki Mangunsarkoro 70, Wonogiri	-7.82620	110.91631	5	
+Tugu SMAN1	SMAN1 Surabaya	-7.25687	112.74891	5	
+Masjid SMAN 1	Jalan Agus Salim 70, Batu	-7.87835	112.52059	5	m
+Masjid SMAN 1	Jalan Agus Salim 70, Batu	-7.87461	112.52818	5	m
+Sman 1 Plupuh	JL. SAMBIREJO. PLUPUH	-7.42234	110.89121	5	
+Sman 1 Plupuh	JL. SAMBIREJO. PLUPUH	-7.43870	110.90771	5	
+SMAN 1 Kwadungan	Jalan Raya Ngawi-Kwadungan KM/15	-7.50121	111.50384	5	
+Sman 1 Sambit	JL. PONOROGO - TRENGGALEK, Sambit	-7.96468	111.53669	5	
+SMAN 1 Gedangan-Sidoarjo	Jalan Raya Betro KM/2, Sidoarjo	-7.28952	112.73869	5	
+SMAN 4 Probolinggo	JL. Slamet Riyadi Kanigaran, Probolinggo	-7.76637	113.20686	5	
+Sman 1 Sumbermanjing	JL.TAMBAKASRI, Malang Kabupaten	-8.09380	112.73319	5	
+SMAN 1 Kembangbahu	Desa Pelang Kec. Kembangbahu, Lamongan	-7.23054	112.37655	5	
+SMAN 1 Kepanjen	Jl. Ahmad Yani No.48, Malang Kabupaten	-8.12467	112.57236	5	
+Sman 1 Lumbang	DESA PANDITAN KEC.LUMBANG KAB.PASURUAN, Cukurgondang	-7.81097	113.00831	5	
+Masjid Al - Furqon SMAN 1 Maospati	Maospati, Magetan	-7.59671	111.42668	5	
+Ikatan Alumni SMAN 6 Surabaya	Jalan Gubernur Suryo 11, Surabaya	-7.26341	112.74443	5	
+Paskibra SMAN 1 PASIRIAN	Jl.Raya Condro .333,Pasirian-Lumajang	-8.22374	113.14154	5	
+Sman 1 Lumbang	DESA PANDITAN KEC.LUMBANG KAB.PASURUAN, Cukurgondang	-7.86080	112.98071	5	
+OSIS SMAN 1 Menganti	Jl. Raya Boteng, Gresik	-7.27436	112.56641	5	
+SMAN 3 Mojokerto	Jl. ijen, Mojokerto	-7.45144	112.45917	5	
+SMAN 1 Sumenep	Jl. Payudan Timur No.1, Sumenep	-7.01810	113.87547	5	
+Sman 2 Pati	Pati	-6.73401	111.03239	5	
+Sman 2 Pati	Pati	-6.75125	111.03866	5	
+Galang Tangkas SMAN 1 Lamongan	Jalan Veteran 41, Lamongan	-7.11900	112.42271	5	
+SMAN 1 Batangan	Pati	-6.70928	111.21474	5	
+Mavissa Smansa	Jalan Perintis Kemerdekaan 16, Sragen	-7.42237	111.03760	5	
+Mavissa Smansa	Jalan Perintis Kemerdekaan 16, Sragen	-7.42641	111.03349	5	
+SMAN 1 Batangan	Pati	-6.71081	111.20741	5	
+Sman 1 Waru Pamekasan	Waru, Pamekasan	-7.01338	113.55610	5	
+Perpustakaan SMAN 1 Pulung	Jl. Jayengrono No. 36 Pulung, Ponorogo	-7.86961	111.56990	5	
+Lapangan SMAN 13 surabaya	Surabaya	-7.30654	112.66817	5	
+SMAN 9 Surabaya	Jalan Wijaya Kusuma, Surabaya	-7.25647	112.75084	5	
+Sman 1 Balen	Bojonegoro	-7.24917	111.93211	5	
+Smaneskam Trenggalek	Trenggalek	-8.05939	111.70773	5	
+Takmir Masjid Ar-Royyan SMAN 1 Srono	Bertempat di SMAN 1 Srono, Banyuwangi	-8.37213	114.28439	5	
+Palang Merah Remaja SMAN 3 Kota Blitar	Jl bengawan solo, Blitar	-8.08590	112.14948	5	
+SMAN 5 Pamekasan	Jln. Kowel Jaya No.1 Pamekasan	-7.16644	113.47929	5	
+SMAN 1 Grabagan	Jl. Ps. Wage No.1, Tuban	-7.01276	111.98337	5	
+Masjid Al Banaan SMAN 9 Malang	Jl. Puncak Borobudur No.5, Malang	-7.93644	112.62582	5	m
+Mpk Smanivda	Jl. Raya Suko, Sidoarjo, Jawa Timur	-7.45249	112.68092	5	
+Mushola SMAN 10	I, Jl. Raya Jemursari No.39, Surabaya	-7.31993	112.74014	5	m
+Sman 5 Tuban	JL. RAYA BEKTIHARJO SEMANDING, Tuban	-6.93483	112.05659	5	
+Sman 5 Tuban	JL. RAYA BEKTIHARJO SEMANDING, Tuban	-6.95970	112.05881	5	

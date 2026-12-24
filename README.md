@@ -16,7 +16,7 @@ The name is the front passenger seat: the one who handles the map and the music.
 
 ## What it does
 
-- **Map and turns.** Search, pick a route, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
+- **Map and turns.** Search, pick a route, add stops, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
 - **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
 - **Spotify.** Cover, play, pause, skip, shuffle and your playlists. Needs Spotify Premium.
 - **Handy on the road.** Nearby fuel, parking, food and toilets, the next two turns when they are close together, share your arrival time, find your parked car.
@@ -28,10 +28,14 @@ The name is the front passenger seat: the one who handles the map and the music.
 | | Web | iPhone app |
 | --- | --- | --- |
 | Install | Open the link, then Share, Add to Home Screen | Build with Xcode |
-| Map and routes | OpenStreetMap, no live traffic | Apple Maps with traffic |
+| Map | OpenStreetMap | Apple Maps |
+| Search | 309,000 places in East Java, OpenStreetMap elsewhere | Apple Maps |
+| Live traffic | With a free TomTom key, or one tap to Google Maps | Built in, travel times count traffic |
 | Voice while another app is open | No | Yes |
 
 The web version lives in `docs/`. It has no server and no tracking. Places you save, phone numbers and the Spotify login stay in the browser on your phone. The map, search and route services (OpenFreeMap, Photon, OSRM) see the places you look up.
+
+The East Java places come from [Overture Maps](https://overturemaps.org) (CDLA Permissive 2.0 and Apache 2.0). `tools/build_places.py` builds them. Change `BOX` in it to cover another area.
 
 ## Install the iPhone app
 

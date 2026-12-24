@@ -1,0 +1,16 @@
+Hotel GKP-RI Jawa Timur	Jalan Pasar Besar 38, Surabaya	-7.24705	112.73993	9	
+GKPB Masa Depan Cerah	Jl. Raya Putat Gede Selatan No.2, Surabaya	-7.29070	112.69763	9	m
+GKPB MDC Krian	Citra harmoni, Surabaya	-7.26511	112.75645	8	m
+GKPB MDC Malang	Jalan Halmahera 15, Malang	-7.99560	112.62756	8	m
+GKPB Jemaat Mandira Asih	Jalan Raya Pengambengan Negara Bali, Jembrana	-8.37652	114.59890	8	m
+Gkpr Ebenheazer Sidoarjo	Jalan Perumahan Puri Indah 24H, Sidoarjo	-7.44820	112.68356	7	
+GKPII Rehobot Juanda	Wismasari Jl. Merpati II / 17, Juanda, Sidoarjo	-7.46513	112.71408	7	m
+GKPB MDC Manukan	Ruko Niaga, Jl. Manukan Tama, Surabaya	-7.26298	112.66853	7	m
+GKPI Hosea Surabaya	Gang 14 5, Sidoarjo	-7.35079	112.72234	7	m
+Gkpb Mdc Jombang	Jl. Buya Hamka No.34, Jombang	-7.53897	112.23474	7	m
+GKPB Mutiara Kasih	Jalan Raya Singaraja-Gilimanuk, Buleleng	-8.14529	114.62214	7	m
+GKPB Siloam Pangkung Tanah	Pangkung Tanah	-8.25460	114.51089	6	m
+GKPB Masa Depan Cerah Sidoarjo	Ruko Sentral, Jl. Jenggolo No.C9-11, Sidoarjo	-7.43881	112.72107	5	m
+Greja GKPB Pniel Blimbingsari	Jalan Sutomo	-8.24657	114.51587	5	m
+GKPB Jemaat Sion Melaya	Jembrana	-8.29260	114.50974	5	m
+GKPI Brastagi	Jalan Merdeka, Jombang	-7.53853	112.24386	5	m

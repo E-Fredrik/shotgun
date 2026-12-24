@@ -1,0 +1,37 @@
+Sego Pecel Mbah Girah	Jl. Raya Kajang, Madiun Kabupaten	-7.54880	111.54324	9	f
+Garasi AlMabrurBS	Bagi, Madiun	-7.55955	111.54262	9	
+Pasar Kajang	Jl. Raya Kajang No.2, Madiun Kabupaten	-7.54665	111.54261	9	f
+Warung Kopi Pojok Dumpil	Jl. Raya Tiron, Madiun	-7.55720	111.55183	9	c
+SD Negeri Sawahan	Jl. Raya Kajang No.2, Madiun	-7.54704	111.54225	9	
+Jne Desa Bagi	Jl. Raya Poros, Madiun	-7.55913	111.54272	8	
+Masjid Baitul Muttaqin	Sawahan, Sawahan, Madiun	-7.54900	111.54333	8	m
+Sate Gule Mbah Sumo	Jalan Raya Kajang RT.02/RW.01, Madiun	-7.54747	111.54252	8	f
+Aa Jaya Motor	Jalan Raya Madiun Surabaya KM 59, Madiun Kabupaten	-7.55648	111.55965	8	
+OYO 92007 Mutiara Serayu Syariah	C-4 Madiun, Jawa Timur, Indonesia Alun Alun Madiun Madiun	-7.54662	111.55106	8	
+Kolam Renang Tirto Tegal Joyo	Ds Klumpit Kec Sawahan Madiun, Madiun Kabupaten	-7.54124	111.54334	7	
+Pertigaan Dumpel	Madiun	-7.55719	111.55106	7	
+Rawon Ndeso Bu Mien Garon	Gg. Anggrek Jalan Garon Raya No.desa, Madiun	-7.55930	111.55482	7	f
+Ac Mobil Anugrah Teknik Madiun	Jalan Raya Madiun-Surabaya, Ds Garon	-7.55677	111.55692	7	
+Depot Seni Kirun Bagi Madiun	Madiun	-7.55028	111.54404	7	
+Gerbang Tol Madiun	Bagi, Nglames/Madiun	-7.55182	111.55123	7	
+CV. Prima Tani Madiun	Jalan Raya Candi 44, Madiun	-7.55495	111.54671	7	
+MandaNaya Gallery	Jl. Dusun Candi No.RT 23/004, Madiun	-7.55192	111.54412	6	
+Waroeng Coffee Palapa + Billiards	Jl.poros Bagi,Nglames, Madiun	-7.55595	111.54888	6	c
+Minarto	Jl. Raya Sidomulyo rt 05 rw 02 kecamatan Sawahan kab Madiun	-7.54908	111.54301	5	
+Polsek Sawahan	Jl. Raya Kajang, Madiun Kabupaten	-7.54990	111.54427	5	
+Sibolang Trans Madiun	Sibolang Trans Madiun - Rental Mobil Madiun, Jl. Palembang R	-7.55692	111.55325	5	
+Kantor Kecamatan Sawahan	Madiun	-7.54931	111.54601	5	
+Puskesmas Sawahan	Madiun	-7.54886	111.54388	5	
+Angkringan Athaya Dumpil	Madiun	-7.55469	111.54601	5	c
+Warung Makan Cak Bastian	Madiun	-7.55285	111.54454	5	f
+Depot Bakso Goyang Lidah	Jl. Raya Kajang, RT.01/RW.02, Madiun Kabupaten	-7.54882	111.54298	5	f
+Masjid Jami' Caruban	Panglima Sudirman, Madiun	-7.55398	111.55577	5	m
+Masjid Ath Thoyyibiyyah	Madiun	-7.54486	111.54355	4	m
+Warung POS 8	Jalan Kramat RT8, RW.2, Madiun	-7.54411	111.54295	4	c
+Kedai Makan Mbak Titik	Jl. Raya Kajang, Madiun Kabupaten	-7.54793	111.54220	4	f
+Musholla Darussalam	Madiun	-7.54420	111.54333	3	m
+RM Lapau Padang 'Parmato Bundo'	Jalan Kalimantan	-7.54237	111.54469	3	f
+Warung Rujak Mbak iit	Mantren-Ds. Bagi 28/05, Madiun	-7.54506	111.54715	3	f
+Istana Koi Madiun	Madiun	-7.55925	111.54246	3	
+Polindes Garon	Madiun	-7.55646	111.55870	3	h
+B’Kenz Collection 18	Jalan Raya Candi 44, Madiun	-7.55504	111.54736	3	

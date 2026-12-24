@@ -1,0 +1,39 @@
+Pasar Karangjati	Jalan Ngawi-Solo Timur Nyami Kedungmiri Sambirejo Mantingan	-7.45950	111.60851	9	f
+Jaya Sentosa	Jl. Raya Ngawi - Caruban	-7.45499	111.60103	9	s
+Masjid Besar Nurul Iman	Jl. Karangjati, Ngawi	-7.45677	111.60494	9	m
+Aneka Oli	Jl. Raya Ngawi - Caruban No.16 RW.1	-7.45913	111.60879	8	
+Pawon Ndeso Bu Endang	Jl. Raya Ngawi - Caruban Desa No.39	-7.45782	111.60701	8	f
+Angkringan Bang Toyib	Jl. Raya Cinde Amoh, Ngawi	-7.45916	111.61053	8	c
+Puskesmas Karangjati	Jl. Raya Ngawi - Caruban No.3	-7.45716	111.60513	8	
+Valdestha Photo Studio	Jl. Raya Ngawi - Caruban Desa No.09	-7.45747	111.60600	7	
+Warung Giras Doreng Karangjati	Warung Giras Doreng Karangjati jln kantil, Ngawi	-7.45656	111.60822	7	c
+Bank Bri	Jl. Ngawi-Solo Timur Nyami Kedungmiri Sambirejo Mantingan	-7.45844	111.60775	7	a
+Tobacco Warehouse Sampoerna. Karangjati	Ngawi	-7.45780	111.60983	7	f
+Rosalia Indah-Karangjati	Jalan Raya Ngawi-Caruban	-7.45815	111.60755	7	
+Kua Kecamatan Karangjati	Jl. Raya No.28, Ngawi	-7.45661	111.60509	6	
+Warung Pojok Mbak Sum	Jl. Caruban - Ngawi	-7.45831	111.60757	6	f
+MPS Karangjati	Jalan Caruban - Ngawi km 15	-7.45484	111.60086	6	
+Sdit al Imam Asy-Syafi'i Legundi	Ngawi	-7.45622	111.61716	6	
+Ruang Meeting MPS Karangjati	Jalan Caruban - Ngawi km 15	-7.45337	111.60133	6	
+Perhutani TPK Karangjati	Jl. Raya Ngawi - Caruban	-7.45835	111.60825	5	
+POLSEK Karangjati - Ngawi	Karangjati, Ngawi	-7.45659	111.60452	5	
+Klinik Defifa	Jl. Raya Ngawi - Caruban No.1, RT.2/RW.3	-7.45968	111.60867	5	
+Bakso Pak Paimo	Ngawi	-7.45785	111.60910	5	f
+Kantor Desa Legundi	Ngawi	-7.45802	111.60902	5	
+Makam Cinde Amoh	Ngawi	-7.45900	111.61571	5	
+Toko Elektro ANUGRAH	Jl. Raya Ngawi - Caruban No.17	-7.45822	111.60750	5	
+Nasi Pecel Bu Tanti	Jl. Raya Ngawi - Caruban, RT.3/RW.1	-7.45780	111.60690	4	f
+Handyka Andar Kalanover	RT.008/RW.002, Ngawi	-7.45435	111.60085	4	
+TK Asy Syafa'ah Karangjati	Ngawi	-7.45629	111.60394	4	
+Queen salon	Jl. Melati Desa No.29, Ngawi	-7.45494	111.60731	4	
+Omah Gapux	Jl. Raya Ngawi - Caruban	-7.45829	111.60825	4	c
+Nasi goreng rasmi	Ngawi	-7.45843	111.60886	4	f
+#Mabespanggang5758	Jl. Kantil, Ngawi	-7.45688	111.60843	4	f
+Dewi Murni UD	Jalan Br Petang Ubung Km 5, Ngawi	-7.45293	111.60137	4	f
+Angkringan Kangsi	Ngawi	-7.45894	111.60935	4	c
+SDN Legundi 1	Ngawi	-7.45886	111.61478	4	
+Yoshi Motor	Kios Pasar Karangjati No. 29, Ngawi	-7.45801	111.60706	4	
+SDN Karangjati 1	Ngawi	-7.45587	111.60320	3	
+Bengkel Cat Mobil Menara	Ngawi	-7.45259	111.60252	3	
+Angkringan Mas Aris	Ngawi	-7.45789	111.60683	3	c
+Salon Elya	Jl, RT.2/RW.Rawa 1, Ngawi	-7.45786	111.60924	3	

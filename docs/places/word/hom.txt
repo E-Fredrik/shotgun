@@ -1,0 +1,945 @@
+Cemara's Homestay	Jl. Raya Oro-Oro Ombo No.429, Batu	-7.89595	112.53385	9	
+Dinnar Homestay Gayungan Syariah RedPartner	Jl. Gayung Kebonsari VIII No.20, Surabaya	-7.32778	112.72371	9	
+De Malang Sweet Homestay Syariah	Unnamed Road Jl. Soekarno Hatta No.327 Blok E, Malang Kota	-7.94208	112.62341	9	
+Banyu Homestay	Jl. Raya Lijen No.348-350, Banyuwangi	-8.21862	114.30999	9	
+JC Homestay Jember	Jl. Sunan Drajat No.31, Jember	-8.18244	113.68935	9	
+Hoki Homestay Syariah	Jl. Dharmawangsa No.32, Surabaya	-7.27008	112.75632	9	
+Nikimura Home Market	Jl. Erlangga No.184, Kediri Kabupaten	-7.81219	112.05320	9	
+Panorama Homestay	Jalan Kali Selogiri, Kalipuro, Banyuwangi	-8.11221	114.40304	9	
+Istana Petani Homestay	Jl. Raya Bromo No.KM 31, Probolinggo	-7.90557	113.04009	9	
+Kampoong Homestay Malang	Sebelah Musholla Nurul Ikhsan, Gg. 1 No.273, Malang Kota	-7.98247	112.62316	9	
+MM homestay	Jalan Raya Barat 2, Magetan	-7.59853	111.43446	9	
+Nat Nat Homestay	Jl. Raung No.2, Malang Kota	-7.96343	112.62624	9	
+Adela Homestay	Jl. Raya Kebonsari No.354, Malang Kabupaten	-8.01255	112.75649	9	
+HOM Premiere GKB Gresik	Jalan Kalimantan 12, Gresik	-7.13872	112.61704	9	
+Jeru Homestay	Situbondo	-7.69279	114.02652	9	
+Hary's Homestay	Jalan Raya Bromo KM5, Probolinggo	-7.76196	113.17471	9	
+Made Taro - Menjangan Homestay	Desa Pejarakan, Buleleng	-8.13680	114.57790	9	
+Inspirasi Schools at The Jivana Homes — Sidoarjo	The Jivana Homes, Jl. Raya Tebel, Sidoarjo	-7.40189	112.72393	9	
+Homestay Wonotoro Asri Gunung Bromo / BALQIS GROUP BROMO	Jl. Raya Bromo, Probolinggo Kabupaten	-7.91547	112.98545	9	
+OYO 475 Kartika Syariah Homestay	No. 29, Jl. Gayungsari XI, Surabaya	-7.33271	112.72057	9	
+Bluefire Homestay Banyuwangi	Jalan Progo 8, Banyuwangi	-8.20769	114.37257	9	
+Augustina Home	Jl. Merbabu No.11, Malang Kota	-7.96901	112.62549	9	
+Homework Sablon Kaos	Jl. Panggul-Dongko, Trenggalek	-8.24169	111.46502	9	
+Tree Homestay Mitra RedDoorz	Jl. Bend. Sigura-Gura Barat No.32, Malang Kota	-7.96085	112.60489	9	
+Shisyashop Homedecor & Boutique	Jalan Ikan Dorang Besar 16, Gresik	-7.16309	112.64887	9	
+Mojokerto Classic Homestay	Jl. Jayanegara No.59, Mojokerto Kabupaten	-7.48873	112.43994	9	
+Elite Homestay	Jl. Veteran No.188, Bojonegoro	-7.16500	111.89676	9	
+D'Home Caffe and Art Space	Jl. Brawijaya No.6, Mojokerto Kabupaten	-7.51971	112.56377	9	c
+Simpang Homestay & Kozz	Jl. Simpang Borobudur No.41, Malang Kota	-7.93717	112.63760	9	
+Rupan Homestay, Resto & Cafe	Lingk. Pancoran, Kel. Banjarsari, Banyuwangi	-8.21818	114.32781	9	
+Yuda Menjangan Homestay	Jalan Seririt-Gilimanuk, Pejarakan Village, Buleleng	-8.14084	114.58026	9	
+Dekaka Homestay	Jl. Raya Jatikerto No.292, Malang Kabupaten	-8.13498	112.53996	9	
+O3 Homestay	Jl. Gondorejo No.900, Batu	-7.89351	112.53652	9	
+Kedung Ombo Homestay	Jl. Bendungan Kedung Ombo No.3, Malang Kota	-7.95913	112.61181	9	
+Villa Samara Homestay	Jalan grojogan sèwu beji, RT.04/RW.08, Karanganyar	-7.66408	111.12938	9	
+Thalia Homestay	Jalan Prambanan 25, Banyuwangi	-8.21864	114.36453	9	
+Banyuwangi Homestay	Jalan Ikan Wijinongko, Perum Harapan Indah Blok A10, Banyuwangi	-8.23612	114.36920	9	
+Warung Dhe Hom penghela pojok Surabaya	jl.Penghela (pertigaan jl.penghela barat-jl.bubutan jalur la	-7.24915	112.73703	9	f
+elite homestay	Jl. Veteran No.41c, Tuban	-6.89991	112.06496	9	
+Doho Homestay	Jl.Doho No.8, Jember	-8.18127	113.70951	9	
+ZIO Homestay Syariah	Jl. Gayung Kebonsari Timur No.27, Surabaya	-7.32723	112.72604	9	
+Arabica Homestay	Jl. Kawah Ijen, Bondowoso	-7.99921	114.15072	9	
+Wijaya Home Center	Jl. Kedung Cowek No.19, Surabaya	-7.24345	112.76885	9	
+Bata Merah Homestay	Jl. Gembrung No.98, Banyuwangi	-8.21757	114.34638	9	
+Javenir Home Hotel & Resto	Jl. Balekambang, Karanganyar	-7.66320	111.13367	9	
+Millennium Home Center	Jl. Letjen S.Parman No.91, Jember	-8.18287	113.71954	9	
+Sepuluh Enam Homestay	Jl. Raya Tenggilis No.106, Surabaya	-7.32053	112.75655	9	
+Kertanegara Homestay	Jl. Kerta Negara, Jember	-8.17719	113.68845	9	
+Nugraha Homestay	Jalan Kedung Pengkol VI 5, Surabaya	-7.26347	112.76466	9	
+Carica Homestay	Jalan Kertajaya Indah 115, Surabaya	-7.27779	112.78186	9	
+Wukir Mas Homestay	Jl. Wukir No.7, Batu	-7.87892	112.53642	9	
+Homestay Suyoso	Jalan Suyoso 45, Probolinggo	-7.74979	113.21252	9	
+Cars Home	Jl. Raya Menganti Karangan No.62, Babatan, Kec. Wiyung, Surabaya	-7.31065	112.68287	9	
+Adventure Homestay Meru Betiri	Jl. Poncomoyo, Banyuwangi	-8.53482	113.98274	9	
+Joyo Homestay Syariah	Jl. Joyo Taman Rejo No.770A, Malang Kota	-7.94129	112.59966	9	
+Pasir Putih Homestay	Pacitan	-8.23617	110.97308	9	
+Homestay Griya Banaran	Jalan Banaran 142, Kediri	-7.83229	112.03938	9	
+Hotel O near City of Tomorrow Mall formerly Vandhela Homestay	33062, Blok B. 9, Jl. Manunggal Kebonsari, Kebonsari Kec. Ja, Surabaya	-7.32811	112.71587	9	
+Bondowoso Ijen Bamboo Homestay	Jl. Kolonel Sugiono No.26, Bondowoso	-7.91583	113.83096	9	
+Homestay Lereng Bromo	Jl. Ringgit, Probolinggo	-7.92268	112.99967	9	
+Bluefire Homestay Syariah	Jl. Progo No.8, Banyuwangi	-8.20783	114.37283	9	
+Homestay Rumah Kita	Jl. Yos Sudarso No.12, Lumajang	-8.13398	113.22211	9	
+Sritanjung Homestay	Jalan Stasiun Karangasem NO 2, Banyuwangi	-8.22331	114.34106	9	
+Login Homestay	Jl. Kapuas No.95, Madiun	-7.64071	111.51822	9	
+Graha Ara Homestay Syariah	Kedung Pengkol Gg. III No.6, Surabaya	-7.26551	112.76410	9	
+Fan Family Homestay	Jl. Raya Bromo No.67254, Probolinggo	-7.92142	112.96523	9	
+Titan's Greenhouse Homestay	Jl. Ikan Jrabangan No.2A, RT.Lingkungan Setendo/RW.003/005, Banyuwangi	-8.23117	114.36403	9	
+Homestay Babussalam Rungkut RedPartner	Medokan Ayu, Jl. Rungkut Madya No.191, Surabaya	-7.33170	112.78633	9	
+Mango Homestay	Jl. Klampis Harapan II No.1, Surabaya	-7.29253	112.77986	9	
+Home Accu Bangil	Jalan Dokter Soetomo No.2, Pasuruan	-7.60195	112.79116	9	
+Cemara Homestay Tosari	Jalan Dusun Tlogosari, Desa, RT.1/RW.4, Pasuruan	-7.88497	112.90149	9	
+Depo Bangunan Cokro Home	Jl. Hos Cokroaminoto No.20, Pacitan	-8.19279	111.10047	9	
+Homestay / Villa Tengger Asri 7 Gunung Bromo	Jalan Raya Bromo, Wonotoro, Wonotoro, Kecamatan Sukapura, Kabupaten Probolinggo	-7.91579	112.98593	9	
+Homeschooling HSPG Kediri	Jl. Hasanudin No.08, Kediri Kota	-7.81216	112.01727	9	
+Bago Home Decor	Jl. Letkol I.G. Ngurah Rai Gg. II, Tulungagung	-8.07078	111.90688	9	
+Ratu Boarding House and Homestay	Jl. Bogor No.44, Malang Kota	-7.95807	112.62344	9	
+Gakesya Homestay	Jl. Gayung Kebonsari No.8, RT.001/RW.05, Surabaya	-7.32597	112.72249	9	
+Home Studio Kuwung Studio	Perum Taman Argopuro Indah Blok C29, Banyuwangi	-8.18536	114.37209	9	
+Dannu's Homestay	Jl. MH.Tamrin No.185, Banyuwangi	-8.20263	114.36360	9	
+Hotel O Wisma Air Mancur Homestay Syariah	Jl. Sadewa No.128, Ledoksari, Tumpang, Kec. Tumpang, Kabupat	-8.00755	112.75967	9	
+Gardena Homestay	Jl. Raya Kertajaya Indah No.113 Blk P, Surabaya	-7.27925	112.78892	9	
+Langgeng Home Center	Jl. Tidar No.36, RT.003/RW.07, Surabaya	-7.25756	112.73122	9	
+CV Bares Home	Jl. Diponegoro No.16, Banyuwangi	-8.36573	114.14694	9	
+Vandhela Homestay Syariah Mitra RedDoorz	Surabaya	-7.32815	112.71587	9	
+Tree Homestay - Malang	Jalan Terusan Sigura Gura 32, Malang	-7.96081	112.60494	9	
+Misran Homestay	Jl. Argopuro XVII No.15, Probolinggo	-7.75957	113.17339	9	
+Taman Menjangan homestay	Jl. Cemp, Buleleng	-8.14349	114.57938	9	
+Ndalem Kilen Homestay	Jl. Mayjend Panjaitan No.137, Malang Kota	-7.95430	112.62006	9	
+Utama Home	Jl. Sumatra No.120a, Jember	-8.17043	113.71052	9	
+Teluk Biru Homestay	Jalan Timur Jl. Pasaranyar No.Km. 1, Banyuwangi	-8.47330	114.34231	9	
+Trion Homestay	Jl. Kuntulan No.149 Lt 1, Banyuwangi	-8.21632	114.34469	9	
+Homestay Kinasih	Jl. Pantai Klayar, Pacitan	-8.22409	110.94810	9	
+Edelweiss Homestay	Jl. Letjend S. Parman No.3A, Malang Kota	-7.95484	112.63839	9	
+Hotel O Sobat Ijen Traveller Homestay	Mojopanggung, Banyuwangi, Jawa Timur, 68417, Indonesia, Bany	-8.22134	114.34155	9	
+Blessing's Homestay Kediri	Jalan Untung Suropati 44, Kediri	-7.81597	112.01321	9	
+Mangga Tiga Homestay	Jl. Bawean No.20, Banyuwangi	-8.19293	114.37923	9	
+Apartment Educity By Rava Home	Jalan Kalisari Dharma III 3, Surabaya	-7.27256	112.80770	9	
+Green Homestay Lumajang	Jl. Soekarno Hatta, Lumajang	-8.08565	113.23784	9	
+MM Homestay	Jl. Raya Solo No.27, Magetan	-7.60095	111.44270	9	
+Jacatra Homestay	Jl. Jakarta No.62, Malang Kota	-7.96556	112.61991	9	
+Padi Homestay Malang	Price IDR 350.000,-/Night, Jl. Sumber Beling Tim. No.A.6, Malang	-7.91254	112.60411	9	
+Bengkel Mobil Mardiono Home Service Trosobo | Spesialis Servis Berkala	Jl. Perum Beringin Indah No.D - 19, Sidoarjo	-7.37025	112.65118	9	
+Homestay Nala	Jalan Empu Nala 295, Mojokerto	-7.46592	112.44896	9	
+Homeland Cafe and Eatery	Probolinggo	-7.75388	113.19497	9	c
+Anggun Homestay Syariah	Penanjan, Jl. Pramuka, RT.002/RW.001, Lamongan	-6.86938	112.35397	9	
+Clover Homestay	Jl. Mawar Merah No.8, Probolinggo Kota	-7.75172	113.20586	9	
+Mayang Sari Homestay	No. 215, Jl. Leci, Batu	-7.89422	112.52786	9	
+Homeschooling SD Allami Jember	Jl Sriwijaya, Jember	-8.18646	113.72118	9	
+GARAGE AUTO JAYA Bengkel Mobil Injeksi (Melayani panggilan HOME SERVIC	PERUM Griya villa derma blok EE 06, RT.24/RW.8, Sidoarjo	-7.38205	112.65167	9	
+Khania Homestay	Jl. Raya Oro-Oro Ombo No.20, Batu	-7.89277	112.53313	9	
+Nitha Homestay Near Train station	Jalan Stasiun Karangasem, Banyuwangi	-8.22277	114.34121	9	
+Bromo Sunrise Homestay	Jalan Raya Sukapura Triwung Kidul, Probolinggo	-7.77916	113.16835	9	
+Embun Pagi Homestay Family	Jl. Kenanga No.80, Batu	-7.89353	112.53085	9	
+Harmonie Syariah Homestay	Jl. Raya Tlogomas No.18, Malang	-7.92534	112.60065	9	
+Tiara Homestay	Jalan Seririt - Gilimanuk, Pemuteran, Gerokgak, Buleleng	-8.14270	114.64883	9	
+Maharani Homestay	Jl. Tarumanegara No.5, RT.04/RW.04, Banyuwangi	-8.22567	114.35853	9	
+Didu's Homestay Bed&Bfast	Dusun watu ulo desa rejosari, Banyuwangi	-8.22838	114.33955	9	
+Nikimura Home Market	Jl. Tanjung No.119, Blitar	-8.10070	112.14899	9	
+Buring Homestay	Jl. Buring No.53, Malang Kota	-7.96948	112.62418	9	
+Homeschooling Pena Surabaya	Ruang 109, Graha Pena - Gedung Utama, Jl. Ahmad Yani No.88 L, Surabaya	-7.32027	112.73153	9	
+Penginapan Pantai Klayar -Kinasih Homestay	PANTAI KLAYAR, Pacitan	-8.22434	110.94788	9	
+Cimol Home	Jl. Pantura 29A RT 01 - RW 01 Blimbing, Paciran, Lamongan	-6.87445	112.30107	9	
+Red Beach Homestay	Jl. Raya Pelabuhan Pancer, Banyuwangi	-8.59367	114.02876	9	
+Banjaran Home Fashion	Jl. Dr. Sutomo 14th, Kediri Kota	-7.81973	112.02024	9	
+Homeland Grosir	Jalan Jenderal Urip Sumoharjo, Madiun	-7.62794	111.50761	9	
+Viva Homey Laundry Kiloan	Jl. Petemon IV No.75, Surabaya	-7.26634	112.72042	9	
+Homeschooling Melati Indonesia	Jl. Iman Bonjol No.52, RT.02/RW.01, Sidoarjo	-7.48456	112.61610	9	
+Toedjoeh Enam Homestay Syariah	Jl. Gayungsari Barat No.76, Surabaya	-7.33378	112.71958	9	
+Home Guesthouse Surabaya	Jalan Sidosermo Indah II 11, Surabaya	-7.30899	112.75707	9	
+Cemara Homestay	Tosari, Pasuruan	-7.88451	112.90479	9	
+Bluefire Homestay Syariah - Deluxe Twin Room	Banyuwangi	-8.20769	114.37257	9	
+Homeschooling Pena	Jalan Ketintang Baru 3, Surabaya	-7.31844	112.73000	9	
+Banana Homestay	Jalan Tidar 71, Banyuwangi	-8.20097	114.36938	9	
+Nitha Homestay - Deluxe Room	Banyuwangi	-8.22282	114.34127	9	
+Una Home Buns	Jl. Nusa Indah No.29, Malang Kota	-7.95257	112.62946	9	f
+Sunshine Clothing & Sticker Home	Gg. Gotong Royong, Kediri Kabupaten	-7.79742	112.02015	9	
+Homestay Mum Bromo	Pasuruan	-7.88334	112.90157	9	
+Ayudia Homestay	JL ST II LKR BARU KAMPUNG BULUSAN KEL KETAPANG KEC KALIPURO , Banyuwangi	-8.14053	114.39825	9	
+Welaran Homestay	Jl. Musi No.46, Banyuwangi	-8.21432	114.36810	9	
+Homestay Simpang Tujuh	Jl. Ronggolawe No.48, Blora	-7.14941	111.58901	9	
+MARUICHI home & Kawai Showroom	Jl. Sumatera No.40, Surabaya	-7.26930	112.74915	9	
+Olivia Homestay	Jl. St. II, Banyuwangi	-8.14046	114.39843	9	
+HOME konveksi malang	Jl. Mayjend Panjaitan No.89, Malang Kota	-7.95638	112.62196	9	
+De'Vita Homestay	Jl. Villa Bukit Tidar No.266 Blok A4, Malang Kota	-7.94245	112.58266	9	
+OYO 90829 Sahara Homestay Syariah	Mertajasah, Bangkalan, Jawa Timur, 69116, Indonesia, Surabay	-7.04171	112.72041	9	
+Homely koffee	Jl. Ahmad Dahlan No.82, Kediri Kota	-7.79943	112.00216	9	c
+Heaven Cafe and Homestay	Jl. Merik No.18 - 19, Tuban	-6.90305	112.05398	9	
+Farel Homestay	Jl. Kawah Ijen Dsn.tanahlos No.RT.2/RW.01, Banyuwangi	-8.17077	114.24968	9	
+Mie & Dimsum Homie	Jl. Merpati No.7, Batu	-7.90307	112.53816	9	f
+Ijen Miners Homestay	Dusun Kebon Dadap, RT.03/RW.04, Banyuwangi	-8.16695	114.23872	9	
+Fortuna Homestay	Jalan Panderman 271, Batu	-7.89442	112.53162	9	
+OYO Homestay Bougenville	Jalan Sumargo, Gg. Bougenville No.26, Lamongan	-7.12821	112.41931	9	
+Home Computer Cepu 2	Jalan Diponegoro, Blora	-7.15179	111.59179	9	
+Wijaya Homestay	Jl. Suropati No.171 A, Batu	-7.87318	112.51044	9	
+Carrelione Homestay Kota Batu	Jalan Imam Bonjol 3, Batu	-7.87945	112.53420	9	
+Homestay Erlangga Djoyo	Ds. Biting RT.04 RW.07 Desa Seloliman, Trawas,Mojokerto, Mojokerto Kabupaten	-7.59949	112.58403	9	
+Caramel Home Library and Kitchen	Jl. Pondok Jati Blok AK No. 15, Sidoarjo	-7.44488	112.70245	9	c
+Homeschooling HSPG	Jl Mojopahit, Ruko esplanade 7, Jember	-8.18691	113.66671	9	
+Hompimpa Gateway Baby Shop	Ruko Gateway D12-D19, Jalan Waru, Sidoarjo	-7.36814	112.72808	9	
+Homepartner	Pertokoan Manyar Megah Indah Plasa Blok A No 27, Surabaya	-7.29408	112.76003	9	
+Homestay Lembah Permata	Unnamed Road, Batu	-7.84283	112.53112	9	
+Homedia	Jalan Kertoraharjo 14, Madiun	-7.75688	111.52573	9	
+Borobudur Homestay Banyuwangi	Jl. Terusan Borobudur , Taman Baru Kec.Banyuwangi Kab. Banyu	-8.22126	114.35931	9	
+Homestay Ariyan Tretes Prigen	Jalan Pecalukan 10, Pasuruan	-7.69238	112.63969	9	
+Home industri Es Puter Intisari	Jl. Simo Gn. IA No.3, RT.001/RW.01, Surabaya	-7.27220	112.71361	9	f
+Hanna Homestay	Jalan Letjen S. Parman, Gg Manggis, Banyuwangi	-8.24027	114.35432	9	
+De'Lungguh Homestay	Perum Taman Permata Indah, Banyuwangi	-8.25855	114.33475	9	
+M-Suite Homestay	Jl. Aries Munandar No.23, Malang Kota	-7.98140	112.63375	9	
+Indah Nusantara Homestay	Jl. Ternate 68413 No.22 2, RT.03/RW.03, Banyuwangi	-8.19465	114.37736	9	
+Villa/homestay Murah Kota Wisata Batu Malang	Jl.Patimura Kota Batu Malang	-7.90899	112.55962	9	
+INNI Homestay	Malang Kota	-7.94135	112.66035	9	
+Rose Homestay	Jl. Tunggul Ametung No.135, Banyuwangi	-8.23278	114.35558	9	
+Saung Lanang Home Stay	Ngawi	-7.53801	111.18358	9	
+Citarum Homestay Malang	Jl. ITN2 Tasikmadu, Malang Kabupaten	-7.91464	112.63426	9	
+Zio homestay	Jalan Gayung Kebonsari 19, Surabaya	-7.32859	112.71848	9	
+Kanalan Homestay	Jl. Ternate No.16, Banyuwangi	-8.19500	114.37690	9	
+Talitha Homes	Selatan SMKN 1, Jl. Raden Prayitno No.472, RT.05/RW.01, Malang Kabupaten	-8.14357	112.58365	9	
+Dhea Homestay Kamaran	Jl. Panderman, Batu	-7.89423	112.53258	9	
+MY HOME Design	Jl. KH Shiddiq No.90, Jember	-8.17972	113.69237	9	
+Maju Home Material	Jalan HOS Cokroaminoto 36, Madiun	-7.63230	111.51936	9	
+Biznet Home	Asuransi Jiwa Mega Life. PT - Surabaya, Jalan Sumatera 120	-7.27544	112.74494	9	
+Homestay Syariah Mandiri Kota Batu	Jalan Kenanga 73, Batu	-7.89324	112.53199	9	
+Hanamira Homemade Bakery	Jl. Raya Pandean No.29B, Blitar	-8.09036	112.32343	9	f
+home bucketsby	Jl. Simo Sidomulyo VIIA No.21, Surabaya	-7.26135	112.71548	9	
+Homejastip	Jalan Jemursari III 25, Surabaya	-7.32094	112.74030	9	
+D'Maktab Homestay and Cafe	Jl. Nusa Indah Atas No.2, Malang	-7.95097	112.62662	9	
+SPOT ON 90664 Adem Ayem Homestay	Jl Kenanga no 66 kel. oro-oro ombo kec batu, Batu , Batu	-7.89229	112.53315	9	
+BG Wood Furniture & Home Finishing	Jl. Perikanan, RT.003/RW.001, Ponorogo	-7.81582	111.49355	9	
+Dahlia Homestay	Jl. Dahlia I No.4, Malang Kabupaten	-7.91306	112.58459	9	
+Puspa Home Stay	Jalan Raya 2, Malang	-8.02176	112.83582	9	f
+Toscana Home Store	Jl. Pakuwon Indah Jl. Mayjend. Jonosewojo No.18 Blok AK1, Surabaya	-7.29246	112.67564	9	
+Novi Homestay	Jl. Panderman Desa No.03, Batu	-7.89418	112.53301	8	
+Dua Putri Homestay Syariah Kota Batu	Perumahan Bukit Alam B/16, Pasuruan Kabupaten	-7.87471	112.52386	8	
+Astin Home Living	Jl. Jaksa Agung Suprapto No.66, Ponorogo	-7.86977	111.46732	8	
+Hjanies Welaran Homestay	Jalan Musi 46, RT 2/RW 2, Banyuwangi	-8.21658	114.36816	8	
+Ragil Roti Home Industri	Jalan W R Supratman 57, Blitar Kota	-8.08977	112.17740	8	f
+Homecut Barbershop	ruko kavling, Jl. Joyo Suryo No.1, Malang Kota	-7.94123	112.60147	8	
+Homme Hair Barbershop	Jl. Tenes No.10, Malang Kota	-7.97452	112.62372	8	
+Sekar Tanjung Homestay	lapangan wisata candi, Karanganyar	-7.59472	111.14939	8	
+Homestay Ganeta	Jl. Mandala IV No.451, Sidoarjo	-7.37805	112.74599	8	
+Kayo Homestay Tosari	Pasuruan	-7.88321	112.90153	8	
+Warung Mantep Home Resto & Coffee	Jl. Urip Sumoharjo No.10, Jombang	-7.54434	112.23609	8	f
+My Home Studio	Jl. Darmo Harapan IX No.EB 27, Surabaya	-7.27186	112.68555	8	
+Homestay Bu Nanik Bromo	Jl. Ringgit, RT.01/RW.01, Probolinggo	-7.92277	112.99984	8	
+Syafa homestay	perum mondokan santoso blok A2 10-11, Tuban	-6.88379	112.02355	8	
+Galeria Home Decorat	Jl. Jenar No.27, Ponorogo	-7.88056	111.47261	8	
+Ariska Room's Homestay	Jl. Lingkungan, Jombang	-7.55115	112.25233	8	
+Omah GAJAYANA Homestay	Jalan Gajayana 567, Malang Kota	-7.94524	112.60971	8	
+Homestay Danis	Jl. Tvri Desa No.604, Batu	-7.89623	112.52779	8	
+Flamboyan Homestay	Jl. Tvri No.27B, RT.1/RW.3, Batu	-7.89569	112.53248	8	
+Kopen Homestay	Jl. Basuki Rahmat No.22, Bojonegoro	-7.16189	111.89134	8	
+Homestay Sakinah	Jl. Gondorejo No.892, Batu	-7.89362	112.53613	8	
+Hompimpa Baby Shop & Supermarket	Jl. Raya Satelit Indah, Surabaya	-7.26818	112.69337	8	
+Asri Home Stay	Jl. Tumenggung Suryo No.137, Malang Kota	-7.95879	112.64317	8	
+MSB Home Angkringan	Jl. Jendral Sudirman No. 11, Nawangan, Pacitan	-7.99811	111.18541	8	c
+Hotel O Holy HomestayNearWisata Kopi Desa Tamansari	Jl. Raya Lijen, Desa Licin, Kel. Krajan, Kec. Tamansari, Kab	-8.19287	114.26733	8	
+Homestay Kota Batu	Jalan Tvri 607, Batu	-7.89642	112.52794	8	
+Today's Homestay	Jl. Raya Bromo No.KM. 5, Probolinggo	-7.76201	113.17489	8	
+Tumpaksewu Homestay	Krajan Sidomulyo, Lumajang	-8.22936	112.92941	8	
+Ijen Homestay	Jl. Mataram No.39, Banyuwangi	-8.22464	114.36192	8	
+Sunshine Family Homestay	Jalan Kundi 71, Sidoarjo	-7.35170	112.76813	8	
+Imanuel Homeschooling Surabaya	Babatan Pratama XXIX Blok PP 50, Blok PP, RT.005/RW.08, Surabaya	-7.31924	112.68182	8	
+Berubetto Homebaked	Jl. Kelud, Blitar	-8.09880	112.16739	8	f
+Kost Permata Pinang and Homestay	Jl. Lurah Surodarmo III No.5A, Nganjuk	-7.60351	111.89023	8	
+HomeSpa Jambangan	Jl. Jambangan - Grompol No.Km, Sragen	-7.52401	110.99940	8	h
+Smile Home Shopping	Business Center, Ruko Soekarno Hatta, Jl. Soekarno Hatta No., Malang	-7.94294	112.62053	8	
+Ijen Homestay	Jalan Raya Lijen 35, Banyuwangi	-8.20028	114.27206	8	
+Innaroti Homemade	Jl. Manunggal Kebonsari No.6A, Surabaya	-7.32825	112.71730	8	f
+Vhung Homestay	Jl. Abdul Gani Atas Jl. Abdul Gani Gg. IV, RT.04/RW.14, Batu	-7.88134	112.51913	8	
+Homesantren	Perum Babatan Indah A 10 No. 12, Surabaya	-7.31145	112.67519	8	
+Lestari Homestay	Jalan Dusun, RT.01/RW.07, Pacitan	-8.23589	110.97179	8	
+Thomas More Homeschooling	Ruko San Diego Main Street, Pakuwon City 11 MR I/7, Surabaya	-7.26993	112.80541	8	
+Homestay Kopian Syariah	Jl. Argopuro XI No.41, Probolinggo	-7.75740	113.17372	8	
+Menjangan Homestay	Banyuwedang, Pejarakan - West Bali National Park, Buleleng	-8.15232	114.57700	8	
+Sunjiwani Homestay	Jalan Raya Pemuteran, Buleleng	-8.14379	114.64813	8	
+Style50 Homestay	Jl. Setail No.50, Surabaya	-7.29314	112.73662	8	
+Mahkota group-villa dan homestay kota batu	Jalan Tvri 4, Batu	-7.89671	112.52784	8	
+Home Industri Batik Gajahmada	Jl. K.H. Hasan Mimbar, Tulungagung	-8.04101	111.90269	8	
+Home Petshop Ponorogo	RMB 5, Jl. Mentari Residence Jl. Arif Rahman Hakim, Ponorogo	-7.84531	111.47691	8	
+Alpukat Homestay	Jalan Alpukat 25, Batu	-7.90362	112.52718	8	
+Almeira Homestay Syariah	Jl. Pegirian No.228, Surabaya	-7.23062	112.74544	8	
+Lintang Jagad Home	Sragen	-7.51036	111.02240	8	
+Alice's Homestay Syariah	Jl. Citarum No.10, Jember	-8.16888	113.70457	8	
+D'em Home Kediri	12b, Jl. Inspeksi Brantas Dermaga No.12A, Kediri Kota	-7.80823	112.00651	8	
+Vaovio Syariah Homestay	Griya Permata Gedangan.26, Jl. Utama No.N-1, Sidoarjo	-7.38777	112.71423	8	
+Home Stay Sudirman Cluster	Jl. Urip Sumoharjo No.89a, Tulungagung	-8.05912	111.91309	8	
+Ijen Stars Homestay	Karangasem, Jl. Rejosari, Banyuwangi	-8.22419	114.34064	8	
+Kahan Homestay	Jl. Tvri No.2, Batu	-7.89484	112.53310	8	
+Home Industry Mie dan Kulit Pangsit Anis	Jl. Wonorejo Timur, Pasuruan	-7.71868	112.80492	8	f
+Rizky Homestay Bromo	Jalan Raya Bromo 4, Probolinggo	-7.87587	113.05660	8	
+Lusy Homestay & Guest House	jl raya bromo km 31 rt 002 rw 001 dusun tambak desa sapikere	-7.91103	113.03771	8	
+Sweet Home Furniture	Jl. Gemblongan No.28, Surabaya	-7.25498	112.73694	8	
+Homestay Deddy Cemorolawang	Jl. Gunung Bromo RT.5/RW.4 Dusun, Probolinggo	-7.92213	112.96608	8	
+Sewa Villa Homestay di Batu Malang	jl.tvri oro-oro ombo, Batu	-7.88774	112.53128	8	
+Betah Homestay	Djati Khayangan Residence Blok G31-32, Banyuwangi	-8.18648	114.35700	8	
+Ijen Bondowoso homestay	Jl Diponegoro Gg1/19 Kotakulon, Bondowoso	-7.91154	113.82083	8	
+Rumah Tidar Home Stay	Jl. Tidar Perumahan tidar view No.a3, Jember	-8.16822	113.72557	8	
+Art Doorz Homestay Istana Gandrung	Banyuwangi	-8.25842	114.33675	8	
+Latansa Homestay	Jalan Situbondo Ketapang, Banyuwangi	-8.12449	114.39694	8	
+Queen Alexandria Home Boutique	Jl. Sumber Bening, 100 meter timur UPTD Puskesmas Kembiritan, Banyuwangi	-8.35664	114.16071	8	
+Daniel home industri	Perumahan Brawijaya Residence Blok A8 Kebalenan, Banyuwangi	-8.23474	114.35680	8	
+Zwilling Homemade Bakery	Jl. Raya Putat Gede Jl. Raya Darmo Permai II No.18, Surabaya	-7.27818	112.68809	8	f
+HOMVIC Interior	Jl. Sultan Agung No.5a, Malang Kabupaten	-8.13165	112.56949	8	
+Bintang Fashion Home	Jl. Krajan 3, RT.4/RW.5, Kudus	-6.80734	110.86671	8	
+Henny Executive Homestay	Jl. Dukuh Kupang Xxix No.71, Surabaya	-7.28392	112.71182	8	
+Beres Homeservice	jl. wr.supratmn tembokrejo, Banyuwangi	-8.41873	114.32072	8	
+Sixth Senses HOME STORE	Gg. IV No.57, Malang Kota	-7.98340	112.61927	8	
+Chika Fashion Trenggalek Home Tailor	Jalan Supriadi 16, Trenggalek	-8.03736	111.71085	8	
+Homestay Eni Rosidah	Besek Hargomulyo Ngrambe, Ngawi	-7.54630	111.20908	8	
+Susi Homestay by Susi Living	Jl Nitijayin 29, Batu	-7.84750	112.53036	8	
+Thalia Homestay & Ijen Bromo Tour	Banyuwangi	-8.21873	114.36451	8	
+Homestay Noil Sadewa	Jl. Dworowati No.112, Malang Kabupaten	-8.00731	112.75951	8	
+Angkringan Hompimpa	Jl. Jawa No.24, Jember	-8.16951	113.71505	8	c
+Villa/homestay Murah Kota Wisata Batu Malang	Jl.Patimura Kota Batu Malang	-7.88093	112.53396	8	
+Homestay Kurnia	WISATA BESUKI, Kediri Kabupaten	-7.86293	111.85648	8	
+Daniel home industri	Perumahan Brawijaya Residence Blok A8 Kebalenan, Banyuwangi	-8.23016	114.35353	8	
+dinoyo homestay syariah	Jl Dinoyo Permai No.A1, Malang Kota	-7.93955	112.60855	8	
+Mojokerto Classic Homestay	Jalan Jayanegara 59, Mojokerto Kabupaten	-7.49125	112.44617	8	
+Juda Homestay	Jl. Rejosari No.34A, Banyuwangi	-8.22127	114.33548	8	
+Jebbing Homemade	Gang Plampitan 11 4, Surabaya	-7.25530	112.74090	8	f
+Rambpage Home Recording	wiyung gg pasar no 153, Surabaya	-7.31517	112.69363	8	
+Second home-Prima Mega Presisi, PT	Jalan Raya Sukolegok 10, Sidoarjo	-7.37516	112.69741	8	
+Surya Bersama Homemart	Jl. Teuku Umar No.54A, Bojonegoro	-7.15234	111.88737	8	f
+Tentrem Homestay	Jalan Setiabudi 7, Pati	-6.75380	111.04058	8	
+Santai homestay tretes	Gg. IV No.13, Pasuruan	-7.69373	112.63853	8	
+Paxel Home Kediri	Jl. Kyai Mojo No.11, Kediri Kota	-7.81910	112.01144	8	
+Hagia Sabriya Homedecor	Jl. Mawar Merah, Batu	-7.84231	112.52699	8	
+Focus Home Studio	Jl. Raya Jatibanteng, Situbondo	-7.76018	113.68641	8	
+Mahad ATTAQI - Homeschooling SD Islam	Jl. Nginden Jaya II No.10, Surabaya	-7.30255	112.76866	8	
+Hennoyustian Homestay	Jl. Pramuka, RT.02/RW.01, Lamongan	-6.86934	112.35358	8	
+Glo Home Spa	Jl. Sultan Agung No.80, Blitar	-8.09867	112.17677	8	
+OYO Life 90786 De Campus Homestay Syariah	Kav 11 Pr de Campus Inside kav 11 Rt 0 Rw 0 Tunjungtirto, Ma	-7.92522	112.61666	8	
+Homestay / Villa Tengger Asri 2 Gunung Bromo	Jalan Raya Bromo No.87, Ngadisari, Sukapura, Probolinggo	-7.91712	112.97964	8	
+Homestay / Villa Tengger Asri 5 Gunung Bromo	Jalan Raya Bromo, Jetak, Sukapura, Probolinggo	-7.91655	112.98991	8	
+Penginapan / Homestay ANGEL Gunung Bromo / BALQIS GROUP BROMO	Jalan Ringgit, Ponjol, Wonokerto, Sukapura, Probolinggo	-7.92076	112.99851	8	
+OYO Life 93300 Homestay Puri Anggrek Syariah - Wage	WageJl. Anggrek terusan, Sidoarjo Regency	-7.36798	112.71209	8	
+OYO Life 91727 Luxury Homestay Sidoarjo	B 34 Komplek Ruko Gateway, Jalan Raya Pepelegi, Waru, Gedang	-7.36764	112.72814	8	
+OYO 1354 Ace Homestay	No. 30, Jl. Keputih Tegal Tim. II, Surabaya	-7.29117	112.80182	8	
+OYO Life 93979 Gubeng Homestay Syariah	VIIIA no 9, Gudeg Bu Toegijo, Nomor 46, Surabaya	-7.24808	112.74987	8	
+OYO 93161 Nurul Hikmah Homestay Syariah & Sport Center	Semampir, Sidoarjo Regency	-7.37316	112.76528	8	
+OYO 90838 Pojok Lor Homestay	60236 Jalan Dukuh Kupang Utara, RW 01, Dukuh Kupang, Dukuh P	-7.27733	112.71072	8	
+OYO 91747 Gamping Homestay Syariah	No. 9 Jl. Gamping No. 09 Rt5/Rw3 Kel. Pongangan Kec. Manyar,	-7.13828	112.60817	8	
+OYO 93643 Hidayah Homestay Syariah	Sidokerto, Sidoarjo Regency	-7.42838	112.71040	8	
+SPOT ON 90797 Sukun Syariah Homestay	65184 Bandungrejosari, Malang, Jawa Timur, 65148, Indonesia 	-8.01359	112.61916	8	
+OYO 91773 Ab Homestay	68413 RW 2 Kramat Kertosari, Banyuwangi, Jawa Timur, 68411, 	-8.20371	114.37330	8	
+Prima Home Stay	Jl. Kedung Doro No.74-76 Blk A12, Surabaya	-7.26528	112.72993	8	
+Macroscope Indonesia HQ (Home of Goodsigma Sportwear & Macroscope Grou	Jl. Bantaran 1 No.45, Malang Kota	-7.94984	112.63610	8	
+Irene homemade baking	Jl. Manukan Lor IV No.4, Surabaya	-7.25934	112.66359	8	f
+Awam Homestore 2	Jl. Raya Gembong Babat -Lamongan	-7.10183	112.22411	8	f
+Giri Asih Childrens Home	jalan Raya Denpasar Gilimanuk km 14 Melaya, Jembrana, Bali	-8.18905	114.44086	8	
+Homestay Puri Panderman	Jl. Kenanga No.136, Batu	-7.89371	112.52995	8	
+Eighteen Music Home Recording Studio	Jalan Perum Tambakasri No28 RT08 RW02, Malang Kabupaten	-8.06309	112.63277	8	
+Alpukat Homestay	Jalan Alpukat 25, Batu	-7.89884	112.52900	8	
+ZigmaRie Homeset & Fashion	Jl. Ikan Cumi-Cumi No.7-A, Malang Kota	-7.93025	112.63389	8	
+Malang City Boulevard Homestay	Jalan Raya Dieng 15, Malang Kota	-7.97362	112.61434	8	
+Nayla Home Shop	Jl. Sembodro, Pati	-6.76463	111.04159	8	
+Home Computer Sidoarjo	blok E No, Perum Jl. Pd. Jati No.8, Sidoarjo	-7.44605	112.70113	8	
+Petungsewu Homestay	Jl. Desa Petungsewu - Kenongo RT 11 / RW 03 No. 10, Gantasan, Kabupaten Malang	-8.00780	112.54748	8	
+Alvys Home Shopping	Jalan Raya Bypass Mojokerto	-7.52086	112.41599	8	s
+Allayyah Hijab Homeshop	Dusun Krajan 13/6, Sidoarjo	-7.45662	112.70087	8	
+Home Lounge	Jl. Diponegoro I No.15, Nganjuk	-7.60011	111.90550	8	c
+Jazzi Homestay	Tosari, Pasuruan	-7.88410	112.89949	8	
+D'Java Homestay	Dr. Wahidin, Tulungagung	-8.05603	111.91781	8	
+Homestay Sidoarjo	Perumahan Graha Kota C/2, Sidoarjo	-7.44854	112.70650	8	
+Gayungan Homestay	Jl. Gayungan I No.32, Surabaya	-7.33759	112.72591	8	
+Home Beauty	Jl. Rajasanegara I, RT.1/RW.4, Mojokerto Kabupaten	-7.49036	112.43986	8	
+D'Sil Home Made	Jl. Sawojajar Gg. 19 No.61d, Malang Kota	-7.96720	112.65736	8	s
+At Home Laundry	No Jl. Siwalankerto Sel, Surabaya	-7.33995	112.73717	8	
+Sekar Gambir Homestay	Jl. Indragiri Gang Vi Sumberejo, Batu	-7.85456	112.51392	8	
+Depot Joyo Home Made	Jalan Rungkut Mejoyo Utara IV ix/30, Surabaya	-7.31957	112.76394	8	f
+Home Hydrofarm Hidroponik	Jl. Karang Asri No.26, Ponorogo	-7.79428	111.63935	8	
+rumah dinas bapak homestay	Jl. Sasana Sari No.9, RT.015/RW.005, Madiun	-7.61873	111.53752	8	
+Homestay Ana Tengger	Dusun Cemara Lawang, Probolinggo Kabupaten	-7.92094	112.96569	8	
+Petungsewu Resto & Homestay	Desa Petungsewu, Wagir, Malang	-7.99764	112.53932	8	
+Edsa Home Distro	Jl. Kesambi, Kudus	-6.83677	110.90195	8	
+Homestay Bromo	Desa Wisata Gubuk Klakah Kecamatan Poncokusumo, Malang	-8.02165	112.83643	8	
+Sekolah Rumah Homey Purwodadi	Jl. Dr. Sutomo Gg. Ganesha I No.28, RT.011/RW.008, Grobogan	-7.09703	110.91605	8	
+Ayka home music	Perum Pucang Indah, Jl. Bendungan Sutami No.11, Sidoarjo	-7.43803	112.71910	8	
+Agus Hidden Homestay	Krajan, RT.05/RW.,02, Banyuwangi	-8.20482	114.26986	8	
+Homefresh Klampis	Jl. Deles I No.5, Surabaya	-7.29012	112.78072	8	f
+D'Store Home	Jln. Pertanian Ds. Sekaran Rt. 06 Rw. 02 Lamongan	-7.02381	112.28070	8	
+Handyman Smart Home HQ	Jl. Bubutan No.127-135, Surabaya	-7.24599	112.73685	8	
+Jual Boneka Home Industri	Jalan Kolonel Sugiyono Gang 1B No. 7 RT003 / RW006, Mergoson, Malang Kota	-8.00221	112.63232	8	
+Homestay Muthia	Jl. Panderman No.9, RT.02/RW.0rw 05, Batu	-7.89420	112.53262	8	
+Flory's Homestay	MM, Sutorejo Timur II No.17, RT.010/RW.08, Surabaya	-7.26928	112.78990	8	
+Adara Homestay	Gg. kemuning besar, Banyuwangi	-8.23334	114.35108	8	
+Ling Homestay	Jl TVRI Oro Oro Ombo, Batu	-7.89601	112.53298	8	
+Tombro Homestay Syariah	Jalan Ikan Tombro 48, Malang	-7.92529	112.63377	8	
+Home Solusindo	Jl. Ade Irma Suryani, Malang Kota	-7.98503	112.63007	8	
+HomeStay & Kos Malang	Jalan Bendungan Sigura Gura 7, Malang	-7.95910	112.60546	8	
+Homestay platar ombo	Pantai klayar, Pacitan	-8.13358	110.95004	8	
+Belvana's Home	Jl. Sumber Agung, RT.02/RW.01, Gresik	-6.91701	112.55480	8	
+Homirast Hidden Cafe	Jalan Borobudur Agung Barat III 15a, Malang	-7.93460	112.63066	8	c
+Homeschooling Primagama Madiun	Perumahan Jl. Damai Mulya No.25 Blok M, Madiun	-7.61170	111.54704	8	
+Homestay Bromo	Desa Wisata Gubuk Klakah Kecamatan Poncokusumo, Malang	-8.03272	112.80854	8	
+Sendiko home	Jalan Ahmad Yani 143, Magetan	-7.65206	111.32205	8	f
+Griyonur Syariah Homestay	Jalan Dukuh Kupang 30 Nomor: 45-47, Surabaya	-7.28459	112.71246	8	
+Providence Homestay	Pertokoan Darmo Park, Blk. F, Jl. Mayjen Sungkono No.6, RW.1, Surabaya	-7.29256	112.71695	8	
+Zandiqay Homeshop	Jl. RW. Monginsidi Gg. Melon No.14, Pasuruan	-7.65583	112.89368	8	f
+Dan Homy	Jl. A. Yani No.202, Nganjuk	-7.63845	112.01611	8	
+SPOT ON 2425 Salina Homestay Syariah	Jalan Yos Sudarso NO. 37, Surabaya	-7.26364	112.74596	8	
+Homestay Nurbani	Jl. Mendut Gg. 13 No.3A, Banyuwangi	-8.22332	114.36485	8	
+OYO 522 Majapahit Homestay Syariah	Jl. Majapahit No.30, Banyuwangi	-8.22767	114.36242	8	
+Mayora United Home ( Center Sukun )	Jl. Sukun Pd. Indah Raya No.2, RT.01/RW.07, Malang Kota	-7.99880	112.60966	8	
+Pusat Informasi Sewa Villa/homestay Kota Batu	Jalan Panderman 15, Batu	-7.89424	112.53246	8	
+Home Animal Kediri	No.30 A, Jl. RA Kartini, Kediri Kabupaten	-7.80892	112.04030	8	
+Rumah Kita Home Stay	Jalan Srikoyo 21, Jember	-8.14848	113.71610	8	
+Jasa Interior Exterior Art Home Kediri-Karang Taruna Tirtoudan Kediri	Jalan Tirtoudan Raya 30, Kediri Kota	-7.83186	112.01820	8	
+Jasmin Homestay	Jl. Jaksa Agung Suprapto, Banyuwangi	-8.21624	114.36846	8	
+Kampung Lewung homestay	Pesucen Rt 002, Licin	-8.18609	114.24070	8	
+Lila Homeware	tegalsari, RT.5/RW.16, Sragen	-7.42338	111.01305	8	
+Home Coffee Roaster Kedai Kopi Testimoni	Jl. Dukuh Kupang Timur XVI No.33, Surabaya	-7.28579	112.71864	8	f
+Homestay Dete	Jl. Panderman No.16, Batu	-7.89407	112.53254	8	
+Miloce gorden surabaya & home decor	Jl. Kutai No.40 A, Surabaya	-7.29350	112.73229	8	
+Homestay Gafisa	Jl. Perum Bukit Songgoriti No.12, Batu	-7.86168	112.49859	8	
+The Local Menjangan Homestay	Jalan Melati Pejarakan, Buleleng	-8.14278	114.58032	8	
+Emerald Home Decor and Cafe	Jl Raya Siman Jetis, Selatan BRi Brahu, Siman, Ponorogo	-7.87889	111.49171	8	f
+Homestay - Omah Ijo Trawas	Jl. Airlangga , Kesiman - Trawas, Mojokerto	-7.65355	112.60764	8	
+Pacitan's Pranoto Home Studio , Teleng Ria 1	Teleng Ria 1. Pacitan Beach	-8.21810	111.08392	8	
+Sentosa Homestay	Jalan Kencana Sari Barat 3 11, Surabaya	-7.29296	112.71703	8	
+Menjangan View Homestay	Jl. Jalak Putih, Pejarakan	-8.15494	114.57920	8	
+Bromo Surya Indah Homestay	Pasuruan Kabupaten	-7.89265	112.91098	8	
+Edelweiss Homestay Ambulu	Jl. Ahmad Yani, Jember	-8.35116	113.61533	8	
+Dwi Tunggal Home	Jalan Jenderal Urip Sumoharjo 83, Purworejo	-7.65865	112.88950	8	
+Gayatri Homestay	Jalan Danau Ranau A/1, Malang	-7.97491	112.66035	8	
+Laichi Homecafe	Jl. Yudistira, Cepoko, Bendowulung, Sanankulon, Blitar	-8.10913	112.17213	8	c
+Winna Homedress	Jalan Jatisari Permai 10, Sidoarjo	-7.36229	112.72029	8	
+Hompila Baby Shop	Jl. Buring No.1A, Malang Kota	-7.97305	112.62838	8	
+Galuh Homestay	Jalan Kenanga 21, Batu	-7.89339	112.53220	8	
+Homestay teluk pangpang	Jl. Pasaranyar No.9, Dusun Kabatmantren, Wringin Putih, Munc, Banyuwangi	-8.47874	114.33435	8	
+Almira Homestay	Perumahan Karangrejo Residence Jl. Ikan Sadar No.8 Block G, Banyuwangi	-8.21937	114.37537	8	
+Homestay Bukit Kasap Permai	Pacitan	-8.23833	110.98009	8	
+Kos VIP Anggrek 22 Homestay	Jl. Anggrek No.22, Kediri Kabupaten	-7.75948	112.18643	8	
+Golden Hommart	Ruko Dalem Nirwana B2-04 Rembang ( Depan RSUD rembang )	-6.70867	111.35864	8	
+Kahyuna Homestay	Jl. Raya Bromo, RT.01/RW.01, Probolinggo	-7.89949	113.04448	8	
+Summerfield Homestay and Cafe	Unnamed Road, Pacitan	-8.23488	110.97260	8	
+Ricy Pesisir Ngalurombo Homestay	Jalan Dusun, RT.02/RW.06, Pacitan	-8.23660	110.97402	8	
+Istia's Home	Jln Mulia Jaya Panjang, RT.01/RW.01, Kudus	-6.78999	110.85045	8	
+OYO 1439 Gang Guest Homestay Syariah	Jl. Sunan Giri, Tuban	-6.89707	112.04590	8	
+OYO Life 92647 Edelweis Homestay	Asrama Haji 4, Sidorejo, Tuban, Jawa Timur, Tuban	-6.90010	112.04013	8	
+Dancenter Symphony Homestay Tlogomas	No.18 Jalan Raya Tlogomas, Malang	-7.92364	112.59795	8	
+Hotel O Sybilla Cafe & Homestay	Jl. Perusahaan Raya No.16. RT.02/RW.08. Losawi. Tanjungtirto	-7.91072	112.63618	8	
+OYO Life 3387 Nakula Homestay Syariah	Jl. Nakula, Tuban	-6.90405	112.04534	8	
+Dancenter Singgah Sini Homestay Syariah	Purwodadi, Kota Malang, Lowokwaru, Jawa, Indonesia, Malang	-7.93340	112.64728	8	
+OYO 90749 Ameswari Homestay Syariah	Jl. Raya Tlekung No. RT.3 RW.6, Junrejo, Batu, Jawa Timur, I	-7.91214	112.53809	8	
+Hotel O Kristin Homestay	Jl. Dokter Susanto, Pati	-6.74664	111.04142	8	
+Hotel O Bumi Tenang Homestay	Waru, Rembang, Jawa Tengah, Jawa, Indonesia, Rembang	-6.71557	111.32362	8	
+Dancenter Cafe & Homestay Kolam Pancing Abah	Jl. Raya Perusahaan, Gg. V, Losawi, Tunjungtirto, Malang, Ma	-7.91331	112.63646	8	
+Hotel O Symphony Homestay Tlogomas	Jl. Raya Tlogomas, Malang	-7.92526	112.60078	8	
+Hotel O Harwin Homestay	Sidomulyo, Batu, Jawa Timur, 65314, Indonesia, Batu	-7.86445	112.53919	8	
+Hotel O Surya Indah Homestay Syariah	Kaligoro, Mojokerto, Jawa Timur, Indonesia, Mojokerto	-7.52251	112.51376	8	
+Hotel O Nurul Homestay Syariah	Tanjungan, Gresik, Jawa Timur, 61257, Indonesia, Gresik	-7.36817	112.58873	8	
+Hotel O Happy Homestay Syariah	Perumahan Permata Bandara Kav. A, Asrikaton, Kec. Pakis, Mal	-7.93514	112.70059	8	
+Hotel O Kencana Homestay Syariah Near Masjid AL-BAROKAH Kanyuran	Kanyoran, Tawang Rejo, Pandaan, Pasuruan, Jawa Timur, Jawa, 	-7.64661	112.68345	8	
+Dancenter Wunut Homestay Syariah	Wunut, Porong, Sidoarjo, Jawa Timur, Jawa, 61272, Indonesia,	-7.51803	112.69354	8	
+Dancenter Tutus Homestay Syariah	Blandongan, Kec. Bugul Kidul, Kota Pasuruan, Jawa Timur 6712	-7.66125	112.92878	8	
+OYO 95293 Citra Homestay Syariah	Jatirejo, Pasuruan, Jawa Timur, Jawa, Indonesia, Pasuruan	-7.66065	112.98306	8	
+OYO 90604 Menara Sakti Syariah Homestay	Jalan Mastrip, Jrebeng Kulon, Probolinggo, Jawa Timur, 67237	-7.78492	113.21196	8	
+Hotel O Homestay Bu Sun SyariahNearTaman Rekreasi & Pemandian Taman Su	Jl. Kavling Sukodono Blok K No 17, Kec. Sukodono, Kabupaten 	-7.40202	112.67493	8	
+Hotel O Legok Homestay Syariah	Jl. Raya Suko Legok No.14, Dusun Legok, Suko, Kec. Sukodono,	-7.37642	112.69186	8	
+Hotel O Hidayah Homestay Syariah	Sidokerto, Buduran, Sidoarjo, Jawa Timur, Jawa, 61219, Indon	-7.43678	112.70996	8	
+Hotel O Triple N Homestay	Jl. Kh. Khamdani III No.27, Siwalan Panji, Siwalanpanji, Kec	-7.42939	112.72828	8	
+Hotel O Karman's Sari 1 Homestay Syariah	Dsn. Rayung 09/03, Boro, Bulurejo, Kec. Benjeng, Kabupaten G	-7.26082	112.49908	8	
+Dancenter Karman's Sari Homestay Syariah	Dsn. Rayung 09/03, Boro, Bulurejo, Kec. Benjeng, Kabupaten G	-7.26111	112.49961	8	
+Hotel O Homestay Kedamean	Jalan Raya Kedamean, Kedamean, Gresik, Jawa Timur, Jawa, Ind	-7.32693	112.56635	8	
+Hotel O Damia Homestay Syariah	Jalan Dukuh Menanggal I, RW 07, Dukuh Menanggal, Gayungan, S	-7.34146	112.71808	8	
+Hotel O near UNISLA formerly Homestay Bougenville	Tambakrigadung, Lamongan, Jawa Timur, Indonesia, Lamongan	-7.12816	112.41933	8	
+SPOT ON 90586 Hagawa Syariah Homestay	Jl Sunan Kalijogo gg manggis no 25 Lamongan, Lamongan	-7.11921	112.40948	8	
+Hotel O MUMU HOMESTAYNearCarnival Park Surabaya	C26Jl. Siwalankerto VIII No.C-26, Dukuh Menanggal, Kec. Gayu	-7.34104	112.73576	8	
+Hotel O Charisma Homestay	Jalan Tenggilis Mejoyo, Surabaya	-7.32095	112.75107	8	
+OYO 93107 Homestay H Syarif Syariah – Bandar Gresik	Jl. Kh. Kholil Gg. 2 No.31, Pekelingan, Kec. Gresik, Kabupat	-7.15155	112.65669	8	
+OYO 94899 Homestay Syariah Near UPN	Jalan Medayu Sentosa, RW 01, Medokan Ayu, Rungkut, Surabaya,	-7.32982	112.79948	8	
+Hotel O Lina Homestay Syariah	Jl. H. Syukur III Sedati Gede, Sedati Sidoarjo 61253, Sidoar	-7.37615	112.75662	8	
+OYO 91558 Y 5417 Homestay Syariah	Jalan Raya Darmo Baru Barat, RW 01, Sono Kwijenan, Sukomanun	-7.27976	112.69689	8	
+Dancenter Homestay Arjuna Near Taman Safari Prigen	Taman Safari, Jatiarjo, Pasuruan, Jawa Timur, Jawa, Indonesi	-7.75137	112.66591	8	
+OYO 93448 Padang Pasir Homestay	Jl. Siwalankerto VIII blok D3 - 4, Dukuh Menanggal, Kec. Gay	-7.34153	112.73686	8	
+OYO 93108 Homestay H Syarif Syariah – RA Kartini	Jln. RA Kartini Gg. XVIII No.17 Kabupaten Gresik, Jawa Timur	-7.16648	112.64555	8	
+OYO Life 92310 Banyu Homestay	Real Estate Wisma Waru Indah, Wedoro, Waru, Sidoarjo, Jawa T	-7.35027	112.75544	8	
+Hotel O Homestay Sehat	Jl. Raya Kedamean No.20, Area Sawah/Kebun, Kedamean, Kec. Ke	-7.31615	112.56569	8	
+Hotel O Ita Homestay Syariah	Jalan Raya Sidoarjo 14, Sukodono, Sidoarjo, Jawa Timur, Indo	-7.39467	112.67379	8	
+Hotel O Nurul Hikmah Homestay Syariah & Sport Center	Jl. Ngemplak Barongan No.7, Semampir Timur, Semampir, Kabupa	-7.37233	112.77612	8	
+Hotel O Sederhana Homestay	Magersari, Sidoarjo, Jawa Timur, Jawa, 61200, Indonesia, Sid	-7.44379	112.70773	8	
+Hotel O Homestay Puri Indah SyariahNearBandara Internasional Juanda	Jl. Hikmat No.35C, RT.6/RW.3, Kepuh, Betro, Kec. Sedati, Kab	-7.38637	112.75950	8	
+Homestay Violina Syariah	Jl. Brigjend Katamso, Kedungrejo, Waru, Sidoarjo	-7.35042	112.73254	8	
+Hotel O Sunlo Cozy Home Family Homestay Syariah	Jl. Wiyung Indah XIV Block ii no.16, Wiyung, Kec. Wiyung, Ko	-7.31696	112.69873	8	
+Hotel O Regina Homestay Syariah	Jl. Siwalankerto Permai I Blok C no 11 Siwalankerto, Wonocol	-7.34135	112.74020	8	
+Hotel O Homestay Vicky 2 Syariah	Sedati Gede, Sedati, Sidoarjo, Jawa Timur, Indonesia, Sidoar	-7.37611	112.76196	8	
+SPOT ON 93144 Homestay H. Syarif Syariah - Bandar Gresik 2	Jl. Kh. Kholil No.46 A, Pekelingan, Kebungson, Kec. Gresik, 	-7.15188	112.65715	8	
+Hotel O Victory Homestay Syariah	Jl. Kertomenanggal VIII No.14, RT.002/RW.09, Dukuh Menanggal	-7.34505	112.72971	8	
+OYO 93623 Assalam Homestay Syariah	Jalan Menanggal I, RW 03, Menanggal, Gayungan, Surabaya, Jaw	-7.34092	112.72486	8	
+OYO 91773 Ab Homestay	RW 2 Kramat Kertosari, Banyuwangi, Jawa Timur, 68411, Indone	-8.23113	114.38782	8	
+Hotel O Sobat Ijen HomestayNearSungai Prengsengan	Jl. Tanjung No. 82, Dusun Lugonto Kota Rogojampi, Banyuwangi	-8.31322	114.29253	8	
+Hotel O Homiko	Jl. Jend. Gatot Subroto, Pacitan	-8.19616	111.10610	8	
+OYO 95235 Griya Manisa Homestay Syariah	Tanjungsari, Sukonolo, Kabupaten Malang, Jawa, Indonesia, Ma	-8.11294	112.61555	8	
+OYO 437 Hnr Homestay Syariah	Puncak Buring Indah Blok E3, Malang	-8.01096	112.64967	8	
+Hotel O Sukun Syariah Homestay	Bandungrejosari, Malang, Jawa Timur, 65148, Indonesia, Malan	-8.00918	112.62038	8	
+OYO 92387 Ratu Homestay Syariah	Jl. K.H. Agus Salim No.75 Banyuwangi, Banyuwangi	-8.22476	114.35696	8	
+Hotel O Griya Kencana Homestay	Jl. Doho No.15, Taman Baru, Banyuwangi Sub-District, Banyuwa	-8.22390	114.35893	8	
+OYO 90442 Almeira Homestay Syariah Sub	Pegirian, Simolawang, Simokerto, Surabaya	-7.22549	112.75320	8	
+Hotel O Jamil Homestay Syariah	Jalan Dhramahusada Indah Utara XIV, RW 03, Mulyorejo, Suraba	-7.26760	112.77989	8	
+SPOT ON 92699 Irish Irish Homestay	Tamansari, Banyuwangi, Jawa Timur, Indonesia, Banyuwangi	-8.19422	114.25767	8	
+Hotel O Gang Songo Syariah HomestayNearWisata Osing	Rumah kos Gang Songo, RT 2 RW 4, Dusun Krajan, Desa Rogojamp	-8.31016	114.29559	8	
+Hotel O Coconut Island Homestay & ResortNearPantai Pulau Merah	Dusun Pancer, Banyuwangi, Jawa Timur, Indonesia, Banyuwangi	-8.60493	114.02612	8	
+Hotel O Homestay Srikandi Pulau Merah BeachNearPantai Pancer	Desa Pancer, Dusun Pancer, Banyuwangi, Jawa Timur, Indonesia	-8.59122	114.02221	8	
+Hotel O Koh Wat Homestay Syariah	Lebak Arum IV No.71 - 72, RT.006/RW.14, Kalijudan, Kec. Muly	-7.25076	112.78198	8	
+Hotel O Raya Permai Homestay Syariah	Jalan Wahid Hasyim, Pamekasan, Jawa Timur, 69323, Indonesia,	-7.15649	113.48977	8	
+Hotel O Homestay Antara	Gilimanuk, Bali, 82253, Indonesia, Bali	-8.16792	114.43948	8	
+OYO Life 91323 Omah Victoria Homestay & Culinary	Wonogiri, Jawa Tengah, 57612, Indonesia, Wonogiri	-7.85302	110.91528	8	
+Hotel O Abang Homestay Syariah	Jl. Dharmawangsa III, RW.01, Airlangga, Kec. Gubeng, Surabay	-7.26944	112.75603	8	
+OYO Life 2508 Alba Suites Homestay Syariah	Jl. Panglima Sudirman gang 8 no 3 Kepatihan. Kec. Tulungagun	-8.06300	111.90788	8	
+OYO 95309 Ijen Homestay	Jalan Raya Lijen 35 Licin, Banyuwangi, Banyuwangi	-8.19355	114.26711	8	
+SPOT ON 93681 Qodri Homestay Syariah	Jalan Dharmawangsa III, RW 01, Airlangga, Gubeng, Surabaya, 	-7.26940	112.75600	8	
+Hotel O Sakinah Homestay Bromo Syariah Near Rest Area Wringinanom	Kunci Utara, Wringinanom, Kabupaten Malang, Jawa Timur, Jawa	-8.02904	112.80608	8	
+OYO Homes 91095 Desa Wisata Conto	Bulukerto, Wonogiri, Jawa Tengah, Indonesia, Wonogiri	-7.75496	111.20462	8	
+Homeschooling Raudlatul Jannah	Blok D No. 13, Jl. Jatisari Permai I, Sidoarjo	-7.36243	112.71877	7	
+AP Home Supermarket	Jl. Raya Ngantru No.189, Tulungagung	-8.00046	111.93427	7	
+Kreativa Homeschooling	Jl. Delima, RT.04/RW.02, Blitar	-8.12204	112.20238	7	
+Home Plus	8f8d8589e565888, Blitar	-8.04309	112.41846	7	f
+Homemadeari Delicious Food	Jl. WR Supratman Lingk. Satria No.12, Jembrana	-8.35924	114.62926	7	f
+Homestore Garin	Lingkungan Kidul Gempeng, Klanan, RT.4, RT.4/RW.2, Ponorogo	-7.98310	111.53673	7	
+Homestay Amsterdam	Kayana Regency A1, Jl. Ir. Soekarno, Batu	-7.90426	112.56460	7	
+My Home Karang Wedoro	Lamongan	-7.06087	112.36671	7	
+Mini's Homestay	Jl. Markisa No.5, Malang Kota	-7.97894	112.61244	7	
+Home Laptop	Jl. Trunojoyo No.55, Malang Kabupaten	-8.17470	112.63184	7	
+Sinta Homestay	Jl. Kenanga No.142, Batu	-7.89370	112.52972	7	
+saide.id homestore	Perumahan Puri Asri no 41, Jl. Ir Sutami No.RT.3, Wonogiri	-7.82036	110.92783	7	
+Griya Raggea Home Stay	Jalan Taman Borobudur 6-8, Malang Kota	-7.93809	112.63487	7	
+Ijen Maning Cafe and Homestay	Dsn Pesucen Ds Kluncing Licin, Banyuwangi	-8.18217	114.23884	7	f
+Homepartner	Jalan Manyar 26, Surabaya	-7.27309	112.74722	7	
+Homestay-malang	oro oro ombo, Batu	-7.90506	112.52689	7	
+Hadi homestay kawah ijen	jl.seliro sumberwatu Tamansari Licin Banyuwangi jawa timur	-8.11741	114.24303	7	
+AP Home Ngunut	Jalan Raya 2 66, Tulungagung	-8.10417	112.00935	7	
+Momithia Beautycare and Home Treatment	Sendangbiru, RT.22/RW.04, Malang Kabupaten	-8.43375	112.67927	7	
+Homestay Malang Batu	Royal Arois Villa & Residence, Jalan Bhayangkara Blok C-2, Batu	-7.90721	112.55183	7	
+Amin Jaya Boarding House & Home Stay	Jl. Trunojoyo No.46, Kediri Kota	-7.81693	112.01014	7	
+Malabar 17 Family Home	Jl. Malabar Kelurahan No.17, Malang Kota	-7.96904	112.62653	7	
+Homestay Kota Batu Malang	Jalan Raya Oro Oro Ombo 10, Batu	-7.89377	112.53261	7	
+Golden Hommart	Ruko Dalem Nirwana B2-04 Rembang ( Depan RSUD rembang )	-6.70000	111.33299	7	
+Maulana homestay	Jl. Raya Ledug No.19, Pasuruan	-7.70026	112.63825	7	
+EFATA Homestay Malang	Jl. Taman Borobudur Kencana No.7, Malang	-7.93821	112.63387	7	
+Home IT	Jl. Kalpataru No.126, Malang Kota	-7.94779	112.62521	7	
+Arga Homestay	Jalan Kenanga 140, Batu	-7.89586	112.53391	7	
+Tio Home Shop	Jl. Raya Kenongo, Sidoarjo	-7.53758	112.67900	7	
+Homestay Andari	Perum Jl. Puri Indah No.12 Blok G1, Batu	-7.89218	112.54295	7	
+Dikky Home Service Bengkel Spesialis Nissan Datsun	Gg Tengku Umar \nDS. KUNINGAN KEC KANIGORO, Blitar	-8.11429	112.18198	7	
+Home industri genteng wringinanom ponorogo bergaransi	wringinanom sambit ponorogo	-7.98958	111.48944	7	
+Palmyra Homestay	Jl. Jaksa Agung Suprapto III No.1, Malang Kota	-7.96594	112.63462	7	
+Kopikuin Bromo Homestay	Probolinggo	-7.89908	113.04433	7	
+Homestay Podomoro	Jalan Pramuka RT. 02 RW. 01, Dusun Penanjan, Lamongan	-6.87073	112.35317	7	
+Homestay Bunga Kopi 8	Jl. B. Kopi No.8, Malang Kota	-7.94471	112.62106	7	
+Panderman Homestay	Jalan Suropati 126, Batu	-7.87270	112.51289	7	
+diimah.homestay	kalipang sarang, Rembang	-6.71986	111.64973	7	
+Palm Homestay	Jl. Trunojoyo Gg. I, Pamekasan	-7.16604	113.48253	7	
+Homestay kunang bromo	Jl. Raya Bromo, RT.05/RW.03, Probolinggo	-7.92101	112.96555	7	
+Nazifa homestay	Jl. Dewi Sartika III No.51 Blok H atas, RT.9/RW.10, Batu	-7.88675	112.53408	7	
+Larasati Klayar Homestay	Jalan Pantai Klayar, Kalak	-8.21234	110.94302	7	
+Nurya Homestay	Jl. Panderman No.36, Batu	-7.89422	112.53182	7	
+Savoy Homann Bidakara Hotel	Jl. Asia Afrika 112, Bandung	-7.97193	112.62090	7	
+Redberry Home Cafe	muria 40, Malang	-7.96868	112.62820	7	c
+Homesweet Home	JL.A.R.Hakim 2, no: 1233 Malang, Kecamatan Klojen	-7.98049	112.62785	7	
+Adisa Homestay Near Rumah Sakit Saiful Anwar Malang	Jalan J a Suprapto II 247, Malang	-7.96558	112.63206	7	
+Gano Tahu Homebase	Gang Paving Jl.P.Diponegoro Betro Barat RT03 RW04 Ds. Betro , Mojokerto	-7.45359	112.33696	7	
+Inn Family Homestay	Jalan Hasanudin Gg. IV 24, Pesanggrahan, Kec. Batu, Kota Bat	-7.87157	112.51200	7	
+Carrelione Homestay	Jl simpang imam bonjol atas no 3, Kecamatan Batu	-7.88084	112.52785	7	
+Hisaa Homestay	Jl Sarimun, Kecamatan Junrejo	-7.89579	112.54694	7	
+Homuwash	Jl. Cokroaminoto No.34c, Kecamatan Klojen	-7.97255	112.63650	7	
+Darmo Homestay	Jl. Panderman No. 250, Batu	-7.89405	112.53230	7	
+Artsitekku Home Design	Jalan Terusan Sulfat 41, Malang	-7.96613	112.65927	7	
+Supplier Vinyl Homogeneous Medis - PT Pilar Mas Jaya	Komplek Bulan Terang Utama Blok KR25 Kav 20, Kelurahan Madyo, Malang	-7.98664	112.67359	7	
+shaista home	jl budi utomo rt 3 rw 5, Suwayuwo, Kec. Sukorejo, Pasuruan, Kecamatan Sukorejo	-7.68470	112.70957	7	
+Home Laundry	Perum Kraton Indah Blok E2 No 65 RT 1/ RW 4 Kelurahan karang, Gadingrejo	-7.63373	112.88297	7	
+HOME ACCU	Jl. Pemuda no.80, Pasuruan	-7.64363	112.88156	7	
+HOME LAUNDRY	Perum Karya Bakti Kencana Asri Blok I No.10, Gentong, Kec. G, Kecamatan Gadingrejo	-7.64614	112.89113	7	
+Homemart	Perumahan Kahuripan Nirwana 6, Sidoarjo	-7.43607	112.69397	7	s
+Herisons’s Homestay	Jl Mustang No 60, Sidoarjo	-7.45017	112.70643	7	
+Homecat Petshop Dan Dokter Hewan	Bluru Permai Blok L27 Sidoarjo, Kabupaten Sidoarjo	-7.45020	112.73132	7	
+Hompimpa Gateway	Ruko Gateway D12-19, Kec. Gedangan, Kel, Sidoarjo	-7.36912	112.72780	7	
+Upid Home Studio Recording	Balongpanggang, Kecamatan Balongpanggang	-7.26672	112.44830	7	
+Bakso Hompimpa	villa bukit mas, surabaya	-7.28988	112.70280	7	f
+ACE Home Center	Supermal Pakuwon Indah, Lt. LG & GF, Surabaya	-7.29024	112.67496	7	
+Rumah Produksi Homemade By Senja	Jalan Merapi No. 24, Kecamatan Driyorejo	-7.34783	112.66242	7	f
+Ace Home Center	Supermall Pakuwon Indah, Lt, LG & GF, Surabaya	-7.29278	112.71900	7	
+Monalisa Homestay	Jalan Kutai 67, Surabaya	-7.29299	112.73299	7	
+Homer Coffee	Jl. Opak No.60, Darmo, Kec. Wonokromo, Surabaya, Kecamatan Wonokromo	-7.28556	112.73295	7	c
+Kaikai Homefood	Jl. Panglima Sudirman No.40a, Kecamatan Sukodadi	-7.09347	112.32571	7	c
+ACE Home Center	East Coast Center, Lt. 3, Surabaya	-7.27678	112.80602	7	
+Dhanesvara Holistic Unique Homestay	Jl. Jemursari Timur No. 15, Surabaya	-7.32801	112.74349	7	
+Smile Home Shopping	Pertokoan Rich Palace R-35, Jl. Mayjend. Sungkono No.139, Surabaya	-7.28963	112.71058	7	
+DNA Home Treatment	Wonorejo Selatan I kav 117 no. 5A Rungkut, Surabaya	-7.32063	112.79747	7	
+Homedoki Surabaya	Jalan Kalianak 55, Surabaya	-7.22946	112.69138	7	
+Al Homsi Shawarma	Jln Dr Ir Sukarno 220, Kecamatan Sukolilo, Surabaya	-7.29569	112.78139	7	f
+Nisah's Home	Jalan Gubeng Kertajaya VI B No. 3, Surabaya	-7.27918	112.75458	7	
+Slay Bake Home	Jl Kertajaya Indah Timur XII no 14, Kecamatan Mulyorejo	-7.27740	112.78271	7	f
+Surabaya Homestay Golden Rose Juanda	Jalan H Syukur VII Blok A7, Sidoarjo	-7.37396	112.75667	7	
+Attafhariz's Home	Jl.Sucipto Gg.10 Rt.02 Rw.02 Krajan, Dawuhan, Situbondo, Kecamatan Situbondo	-7.70269	114.00591	7	
+Ijen Bondowoso Homestay	Jalan Diponegoro 19, Bondowoso	-7.91001	113.81690	7	
+Villa Iga Nara By Ningky Homestay	Jl. Pantai Mutiara No.Rt37, RW.06, Area Hutan, Tasikmadu, Kecamatan Watulimo	-8.31853	111.74493	7	
+Prapto Home Stay	Pantai Watukarung, Pacitan	-8.23673	110.97459	7	
+Doho Homestay	Jalan Doho No. 8, Kelurahan Jember Lor	-8.18332	113.70810	7	
+Lejel Home Shopping Jember	Gerdu, Sempusari, Kaliwates, Jember Regency, East Java	-8.18412	113.66216	7	c
+HD Home Decor	Jalan Raya Gadang 238, Malang	-8.01533	112.62843	7	
+Oren's Home	Jl. Dukuh Baran, Kabupaten Malang	-7.98799	112.73663	7	
+Toga Gadget Celluler and Smart Home Store	Jalan Gajah Mada 112, Lumajang	-8.11383	113.22815	7	
+Urbanview Trunojoyo homestay	Jalan Tunggul Ametung Gang I, Kecamatan Banyuwangi	-8.22925	114.35909	7	
+Catimor Homestay	Sempol, Bondowoso	-7.98846	114.16994	7	
+Wahyu Mongkrang Resto & Homestay	Jl Lawu Tlogodringo RT 2/7, Gondosuli, Kecamatan Tawangmangu	-7.66587	111.18104	7	f
+Destara Home	Jl. Pembangunan III No. 95 Perum Dosen UNS Jati, Kecamatan Jaten	-7.58756	110.91293	7	
+Suharno home	Dompyonh, Karanganyar	-7.58720	111.05575	7	f
+Chriska home	Karangpandan, Karanganyar	-7.59669	111.06652	7	
+Homestay Kalijudan	Villa Kalijudan Indah J-21, Surabaya	-7.25496	112.78386	7	
+Chicken Home Kepanjen	Sebelah bank madiri, Jl. Ahmad Yani No 10, Ardirejo, Kepanje	-8.12616	112.57159	7	f
+Home Legacy	Jl. Lebak Timur 3C No.30, Kecamatan Tambaksari	-7.24794	112.78432	7	
+Home Stay Al Wasilah	temboro karas magetan, Kecamatan Karas	-7.58793	111.39816	7	
+Homie Ramen & Rice Bowl	Jalan Pattimura 68, Setono Pande, Kota, Kota Kediri, East Ja	-7.82117	112.01406	7	f
+Homestay Gogoniti "Mbah Ikun"	Gunung Gogoniti, Kecamatan Kesamben	-8.06992	112.40495	7	
+Kalawelang Home Gallery	Griya Bhayangkara 9B, Sidoarjo	-7.37685	112.69038	7	
+Griya Gayatri Homestay	Karanganyar	-7.66897	111.14342	7	
+Sedulur homestay	Jl. Raya Bromo, RT.03/RW.02, Probolinggo	-7.92169	112.96565	7	
+Harmony Homestay & CAFE	Sidoarjo	-7.39940	112.79247	7	c
+Azkia Homecare	jalan pelemwatu rt07 rw 04, Gresik	-7.27717	112.58250	7	
+Sewa Villa Dan Homestay Di Bromo / Balqis GROUP BROMO	Jl. Raya Bromo Desa Wonotoro - Ngadisari - sukapura, Probolinggo	-7.90823	112.99722	7	
+Mardiono Home Service	Jalan Perum Beringin Indah No. D - 19, Bringin Kulon Bringin	-7.37348	112.65601	7	
+Mahesa Homestay	Jl. Mawar No.4C, Kediri Kabupaten	-7.75720	112.18478	7	
+Harmony Homestay & CAFE	Sidoarjo	-7.37363	112.75655	7	c
+DNA Digital Recording Home Studio	Jalan Jembawan 3 4L, Malang	-7.96626	112.66282	7	
+kemayoran budidayan Home	Kemayoran Budidayan 1/28, Surabaya	-7.24192	112.72896	7	
+Homeschooling Kak Seto	Jl. Sidosermo Airdas No.Kav A7, Surabaya	-7.31502	112.75037	7	
+Homestay Walet	Tompokersan Lumajang Sub-District	-8.12027	113.21680	7	
+Javana Homestay	Jl. Band. Palmerah No.21, Malang Kota	-7.99347	112.68019	7	
+Homestay Harmony Syariah RedPartner Near Juanda T2	Sidoarjo	-7.37363	112.75655	7	
+Dikky Home Service Bengkel Spesialis Nissan Datsun	Gg Tengku Umar \nDS. KUNINGAN KEC KANIGORO, Blitar	-8.12525	112.21682	7	
+Hotel Hom Premiere by Horison GKB Gresik	Jalan Sumatra 16, Gresik	-7.15590	112.61552	7	
+Cubiespot Home - CubieHome	Jalan Wahidin Sudiro Husodo, Kelurahan Petamanan, Kec. Purwo, Pasuruan	-7.66058	112.90174	7	
+Villa Kebon Homestay	Dusun dukuh Desa Glagah Kecamatan Glagah Kabupaten Banyuwang	-8.21208	114.31236	7	
+Great Star Premium Homestay	Jl. Sulfat No.236, Malang Kota	-7.96227	112.65321	7	
+Cuci Karpet Express Pagak & Home Cleaning	Jalan Hamid Rusdi 2, Malang Kabupaten	-8.22361	112.52802	7	
+Teluk Biru Homestay	Wringinputih Muncar, Banyuwangi	-8.49181	114.33664	7	
+Forest Ranger Homestay	Jl. Pandean, Desa Wonorejo, Kec. Banyuputih, Situbondo	-7.92242	114.39104	7	
+Twins Baby Spa Homecare	Dkh. Krajan RT, Ponorogo	-7.84836	111.41384	7	
+Banyuwangi Baru Homestay	Jalan Gatot Subroto 7, Banyuwangi	-8.14574	114.40041	7	
+Baratan Sweet Home	Jl. Srikoyo, Jember	-8.13780	113.72233	7	
+Homestay Papyrus	Jalan Sindoro 5, Banyuwangi	-8.19777	114.37425	7	
+Bara Abadi Home Builder	Griya dau inside blok F-17, Malang Kabupaten	-7.91714	112.56120	7	
+Adara Homestay	Gg. kemuning besar, Banyuwangi	-8.21203	114.34729	7	
+Gara Menjangan Homestay	Buleleng	-8.14590	114.60274	7	
+Peno Homestay	Jl. Samarinda, Banyuwangi	-8.15332	114.33712	7	
+My Home Graha Balearjosari Kota Malang	Kel.Balearjosari Kec.Blimbing, Malang	-7.92257	112.65186	7	
+BED Room ♒ HOme Sweet Home DiRgantara PerMai	Jalan Danau Toba, Malang	-7.98129	112.65465	7	g
+Perumahan Homestay Ratimaya Village	Perumahan Ratimaya Village, Batu	-7.86221	112.50576	7	
+Rumaket Family Homestay Kemuning	Kedungringin, RT.04/RW.02, Karanganyar	-7.60259	111.12330	7	
+Home Accu Pasuruan	Jl.Kh Abdul Chamid Jl. KH. Abdul Khamid Gg. 12 No.10, Pasuruan	-7.64498	112.90241	7	
+Advokat Adi Supriyanto, SH. Home's	Dusun Nganjir Rt.03/Rw.07, Desa Sindurejo, Kecamatan Toroh, Grobogan	-7.16788	110.89070	7	
+KeaNola Home Store	Perumahan Taman Anggrek 7, Malang	-7.95654	112.62660	7	
+Rosetta Villa and Homestay	Simp. Flamboyan II blok i8, Batu	-7.86592	112.50217	7	
+Casa Bromo Homestay	dusun kertoanom, RT.01/RW.02, Pasuruan	-7.88460	112.90017	7	
+DDesuji HomeStay Kota Batu Malang	Jl. Indragiri Gang VI Sumberejo Kota Batu	-7.85513	112.51357	7	
+Surabaya Homey	Jalan Kutisari IV 21, Surabaya	-7.33002	112.74230	7	
+XL Home Surabaya	Jalan Pemuda 60, Surabaya	-7.26497	112.74657	7	
+Homestay K10 Syariah	Jalan Bunga Hopi 14, Malang	-7.94500	112.62103	7	
+Homestay Gloria	Jalan Mliwis 34, Madiun	-7.64160	111.51532	7	
+Home Living & Electronics	Grobogan	-7.12630	111.04923	7	
+Kedai HoMy	Kp2kp Mojosari, Jalan Gajah Mada 5, Mojokerto Kabupaten	-7.51463	112.55932	7	f
+ASKARA Home Stay	Karanganyar	-7.56920	110.87399	7	
+Salsabila Ijen Crater Homestay	Licin	-8.11741	114.24303	7	
+Larissa Homestay Sumenep	Jalan KH Mansyur 31, Sumenep	-7.00957	113.86893	7	
+PKBM Homeschooling Primagama Malang	Jl. Candi Mendut Bar. No.C-17, Malang	-7.93892	112.62682	7	
+Homestay Ceto Indah	jl. Candi Cetho,RT02/RW01,Gumeng,Jenawi,Karanganyar,Jawa Ten	-7.01278	112.57500	7	
+Ahsana Blimbing Homestay	Jalan Laksda Adisucipto, Gg. XXII B Ahsana Blimbing Regency , Malang Kota	-7.95072	112.65502	7	
+Sumber Kejayan Mayang - home	Jalan Banyuwangi 46, Jember	-8.18043	113.81924	7	
+Home, Alam Hijau CitraLand	Surabaya	-7.27595	112.64212	7	
+Perumahan Wisma Indah Blitar (Home)	Kepanjen Lor, Kepanjen Kidul, Blitar	-8.09377	112.17151	7	
+Ascare Homestay	Perumahan Bernady Land, Cluster Magnolia No.D-7, Jember	-8.15001	113.69550	7	
+Homestay Surabaya	Jalan Simo Gunung Barat 10, Surabaya	-7.27315	112.71751	7	
+Watashi Catering & Homestay	Perum Kaliurang Green Garden QQ5, Kel. Tegalgede, Kec. Sumbe	-8.15962	113.73005	7	
+The Sun The Trees and The Sea Family Homestay	watukarung, Pacitan	-8.24725	111.04432	7	
+Homestay Kalijudan	Villa Kalijudan Indah J-21, Surabaya	-7.26010	112.77990	7	
+Home Industri Mop Pel	Karangrejo-purwosari, Pasuruan	-7.74202	112.70362	7	
+homelora.id	Trenggalek	-8.05335	111.70354	7	f
+Grosir Sprei Homemade Sidoarjo	Anggaswangi Kel., Sukodono, Sidoarjo, Indonesia	-7.41670	112.68436	7	
+Omah Ulfah Homestay Banyuwangi	Perumahan Gardenia Estate No.41, Banyuwangi	-8.23998	114.35748	7	
+Robiu Homestay	WA, Jl. Jenderal Ahmad Yani No.k26, Banyuwangi	-8.22281	114.36784	7	
+Bali Gecko Homestay	Jalan Seririt, Gilimanuk, Buleleng	-8.14333	114.64812	7	
+Homestay/Villa adam gunung bromo	Probolinggo	-7.92455	113.01800	7	
+Home Property	Desa Sumber Kembar Rt 13 Rw 04, Kecamatan Binangun, Blitar	-8.17683	112.21796	7	
+Home Stay Stail 50	Jalan Setail 50, Surabaya	-7.29306	112.73640	7	
+Zidni Elektronik Rumah atau Zidni Home & Living	Jalan Kedondong 86, Blitar Kabupaten	-8.01579	112.38393	7	
+Family Homestay	Jl. Raya Bromo, Probolinggo	-7.92051	113.02422	7	
+Karya Bhakti Regency Home Of Sultan	Perum Karya Bakti Regency, Gentong, Kec. Gadingrejo, Kota Pa, Pasuruan Kota	-7.64610	112.89362	7	
+Berkah Ns HomeStay	Jalan Leci 114, Batu	-7.89287	112.51289	7	
+gooddeal.homestay	Jl. Raya Srau, Desa Candi, Kec Pringkuku, Pacitan	-8.24992	110.99989	7	
+Berkah Ns HomeStay	Jalan Leci 114, Batu	-7.87000	112.52801	7	
+Homestay/Kos Ekslusive Kutai 38	Jalan Kutai 38, Surabaya	-7.29188	112.73367	7	
+Home Stay TBA Tattoo	Jl. Marga Bakti No.13B, Madiun Kota	-7.64109	111.53053	7	
+Family Homestay Jl Raya Bromo Wonokerto Sukapura Probolinggo	Family Homestay JL Raya Bromo Desa Wonokerto Sukapura Probol	-7.92054	113.02419	7	
+Wisma Harmony - Home Stay	Kudus	-6.80548	110.86080	7	
+Mungil Homestay	Jalan Dharmawangsa 38, Banyuwangi	-8.23234	114.35339	7	
+Home Pizza Kudus	Jalan Jekulo 4, Kudus	-6.80639	110.88902	6	f
+Kia Beauty Home Care	Jl. Manunggal I, Pandean, Ngoro, Jombang	-7.68968	112.26690	6	
+Ijen Kusuma Homestay	Perumahan Kusuma Resort No. G-01,, Samping barat Kec. Glagah, Banyuwangi	-8.21849	114.31117	6	
+Khansa Home Beauty	Jl. Raya Kenongo No.234, Sidoarjo	-7.49397	112.66196	6	
+XL Home Tuban	Jalan Dr Wahidin Sudirohusodo 29, Tuban	-6.89820	112.04350	6	
+nameera baby spa tuban - homecare	Jalan Masjid al Falah 72, Tuban	-6.89681	112.03992	6	h
+Nia Home Beauty	Jalan KH Malik Dalam 9, Malang	-8.00420	112.64787	6	
+Gayungsari Homestay	Jalan Gayungsari Timur 5 31, Surabaya	-7.33590	112.71820	6	
+HomeStay di Pare Kediri	Jalan Brawijaya 98, Kediri	-7.75769	112.18399	6	
+MOLAS Homestay	Pemuteran, Buleleng	-8.15801	114.63988	6	
+Homelux.id	PT. Indal Aluminium Industry Tbk Maspion Unit I, ds Sawotrat	-7.37528	112.79440	6	
+Namira Homestay	Jalan Raya Wringin Anom RT 10 RW 03 Kunci, Poncokusumo, Malang Kabupaten	-8.03257	112.80834	6	
+PAUD Hompimpa	Ds. Segodobancang Rt.005 Rw.001 Kec. Tarik, Sidoarjo	-7.46045	112.51786	6	
+Aryabhisma Homestay	Jalan Kepiting 32, Banyuwangi	-8.23292	114.36502	6	
+Rivera Homestay	Jl. Ciliwung No.78, Surabaya	-7.29503	112.73357	6	
+HOMESICK Barbershop	Jl raya pati-gabus km 1.deretan ruko Semampir (depan toko ja	-6.76072	111.05003	6	
+Krisan Homestay	Jl. Mojorejo-Junurejo-Batu-Malang-Jawa Timur	-7.97778	112.62801	6	
+Villa batu homestay	Jalan Alpukat 25, Batu	-7.89990	112.52946	6	
+Homestay Husna & Ichang	Dusun Karang Jati Desa Darungan Kecamatan Tanggul, Jember	-8.15842	113.48380	6	c
+Krisan Homestay	Jl. Mojorejo-Junurejo-Batu-Malang-Jawa Timur	-7.97609	112.62671	6	
+Zayura homestay	Jl. Markisa No.5, Malang Kota	-7.97894	112.61244	6	
+ardhana homestay	Jl. Kenanga No.190, Batu	-7.89391	112.52824	6	
+Homestay Yanties Syariah Batu Malang 085100659700	Perumahan Golden Park Regency B3 Dadaprejo Junrejo, Batu	-7.88322	112.67853	6	
+Rumah Kami Homestay	Jalan Kapten Sutaji 14, Banyuwangi	-8.44136	114.17873	6	
+Goldenpark Homestay Syariah	Jl. Golden Park Residence Jl. Martorejo No.B8, Batu	-7.90940	112.57180	6	
+Guesthouse and Homestay de Vita	Villa Bukit Tidar Blok A4 No 266, Malang Kota	-7.94240	112.58269	6	
+Larissa Home Stay & Cafe	Jalan KH Mansur 41, Sumenep	-7.00554	113.86818	6	c
+Spot On D'Green Homestay	Jl. Kepiting No.8, Banyuwangi	-8.22902	114.36865	6	
+Home Interior Forniture Banyuwangi	Jl. Juanda jajag, kecamatan gambiran, Banyuwangi	-8.43941	114.18662	6	
+Vilix Homestay	Jalan Tvri 3, Batu	-7.89617	112.52952	6	
+The Chillhill Homestay	Jalan Kerapu Milak, Pacitan	-8.23590	110.97063	6	
+Vila Homestay Ngadem Ayem Kemuning	Jl. Karangpandan-Ngargoyoso, Karanganyar	-7.59758	111.12282	6	
+Werdiningsih Home Stay	JL. Wisata, Kediri Kabupaten	-7.83485	111.94819	6	
+Taman Indah Suhat Homestay Syariah	Jl. Candi Panggung Bar. Perum. Taman Indah Soekarno Hatta No, Malang	-7.93514	112.61742	6	
+Homeschooling HSPG Surabaya	Jl. Menanggal Utara No.30, Surabaya	-7.34068	112.71896	6	
+Margareth Homestay	Jalan Singolodro No.7, Madiun	-7.54796	111.67294	6	
+Home game blitar	Jalan Ciliwung 250, Blitar Kota	-8.07279	112.17406	6	
+Safa Kost and Homestay	Jalan Danau Tondano Raya blok F4 no. A14, Malang Kota	-7.96931	112.66093	6	
+Mama Homestay Room	Jl. Panderman Kel No.16A, Batu	-7.89432	112.53098	6	
+Bintang Mulia Homeschooling	Jalan Mayor Kusmanto 4, Kudus	-6.80210	110.85638	6	
+Pesona Java Ijen Homestay	Dusun Krajan, Tamansari, Licin, Banyuwangi	-8.57418	114.09818	6	
+Niezar Homestay	Jl. Juanda No.99, Lumajang	-8.12615	113.23112	6	
+Bakungan Homestay	Jl. Gembrung No.Gang 3, Banyuwangi	-8.21639	114.34579	6	
+GarryBromo Vacation Home	Jalan Raya Bromo, Sapikerep, Probolinggo Kabupaten	-7.90272	113.04161	6	
+UMKM Home Service	Jalan Mojopahit 1, Jember	-8.18541	113.66743	6	f
+Homestay and Cafe Keluarga Rama	Jalan Besuki, RT.01/RW.01, Mojo	-7.86406	111.85339	6	
+SJ Homestay	Jl. Letjend Sutoyo No.79C, Jember	-8.19203	113.71001	6	
+Mango Tree Homestay and Ijen Tour	Jl. MH.Tamrin No.115, Banyuwangi	-8.20484	114.36867	6	
+Bunga Cengkeh Homestay	Jl. Cengkeh No.45, RW.02, Malang	-7.94611	112.62174	6	
+Brighton Home	Jl. Dharmahusada No.172, Surabaya	-7.26846	112.77226	6	
+Krisan HomeDecor	Jalan Emerald IV 5, Gresik	-7.15020	112.59499	6	
+Lancar Homestay Syariah	Jl. Alpukat No.21, Batu	-7.89714	112.53093	6	
+The Irish Garden Homestay	Perum, Jl. The Irish Garden Jl. Raya Karanglo No.K22, Malang Kabupaten	-7.91746	112.64702	6	
+Ariesta Homestay	Malang Kabupaten	-8.43017	112.67838	6	
+Executive Inn Homestay	Simpang, Jl. Darmo Permai Timur II No.2, Surabaya	-7.28480	112.70012	6	
+Godong Homestay	Jl. Mendut Regency Blok I No.1, Banyuwangi	-8.21971	114.35961	6	
+R3 Brawijaya Homestay	Jl. Angklung Caruk No.3, Banyuwangi	-8.21822	114.35343	6	
+Bella Vista Premium Homestay	Ketapang, Banyuwangi	-8.10626	114.40668	6	
+Jamilah homestay	Jl. Band. Palmerah No.21, Malang Kota	-7.99387	112.68026	6	
+Jivana Homes Blok F	Kertajaya Raya Mebel, Jalan Kertajaya 3, Surabaya	-7.40214	112.72129	6	
+Bingsari Homestay, Pool & Villa	Jl. Nusa Indah No.2A, Jembrana	-8.23743	114.51796	6	
+Hansa Homestay	Pacitan	-8.19828	111.08972	6	
+Wulansari Home Stay	Jl. Gondorejo No.157, Batu	-7.89400	112.53488	6	
+Subur Jaya home	Situbondo	-7.75095	114.20284	6	
+Jembrana Bali Homestay	Jalan Air Kuning, Jembrana	-8.40252	114.64667	6	
+Larissa Home Stay & Cafe	Jalan KH Mansur 41, Sumenep	-7.00922	113.86967	6	c
+the pine homes	jl sampurna barat, Malang	-7.98290	112.68748	6	
+Dikasih Homestay Syariah	Jl Pantai Serang No.7, Blitar	-8.32983	112.22349	6	
+XL Home Tuban	Jl. Dr Wahidin Sudirohusodo no 29, Tuban	-6.89646	112.07475	6	
+Livia homestay	Jalan Raya Bromo 2, Probolinggo	-7.93953	113.07046	6	
+Hadi's Homestay	Jl. Raya Bromo, RT.02/RW.02, Probolinggo	-7.75575	113.17749	6	
+Home Stay & Coffe Shop Pandansari	Dsn.Sumberagung Rt.01/Rw.07 Ds.Sumberbulu Songgon, Banyuwangi	-8.21459	114.17265	6	c
+Home Stay & Coffe Shop Pandansari	Dsn.Sumberagung Rt.01/Rw.07 Ds.Sumberbulu Songgon, Banyuwangi	-8.22686	114.17998	6	c
+Gardena Homestay Surabaya	Jalan Raya Kertajaya Indah P-113, Surabaya	-7.28089	112.77876	6	
+Diva Bromo Homestay	Jl. Raya Bromo, RT.08/RW.3, Probolinggo	-7.91870	113.02766	6	
+Villa Homesate II	Karanganyar	-7.66399	111.13462	6	
+Zaka Home Stay	Jalan Ir H Djuanda, Lumajang	-8.12787	113.22968	6	
+Puspita Homestay	Jl. Ikan Lele, Jl. Kapten Sutadji Gg. 3 belakang ramayana No, Banyuwangi	-8.23077	114.36487	6	
+Homestay Di Batu Malang	Jl kenanga Desa Oro Oro Ombo, Batu	-7.89973	112.52724	6	
+Rosella Homestay	Jalan Kawasan Wisata Ijen 4, Bondowoso	-7.94669	113.96632	6	
+Millennium Home Center	Jalan Letjen M T Haryono 88, Jember	-8.18651	113.73335	6	s
+Afsheen Home Mandiri	ds kaliombo dusun sukorejo RT.13/RW.07, Purwosari	-7.23931	111.68604	6	
+HomestaySyariah Grahadi	Jalan Danau Sentani II 8, Malang	-7.97844	112.66437	6	
+Homestay Anggun Bromo	Jl. Ringgit, Gg. Kmpung Qur'an, Wonokerto, Sukapura, Probolinggo	-7.92455	113.01800	6	
+Homestay Kamidjan Sendang Tulungagung	Ds. Sendang, Kec. Sendang (dekat pasar Sendang / belakang ge, Tulungagung	-7.95574	111.84216	6	
+Hometex-Textil	jl kertosono, Gresik	-6.98714	112.52570	6	
+Homestay Andari Batu Malang	Jalan Perumahan Puri Indah H3/05, Batu	-7.89329	112.54314	6	
+Edy's HomeStay Watukarung	Watukarung, Pringkuku, Pacitan Regency, East Java	-8.20000	111.11700	6	
+Jakarta 32 Homestay Syariah	Jl. Jakarta No.32, Malang Kota	-7.96319	112.62231	6	
+Home Pintu Garasi	Jalan Tinalan III Timur No.29, Kediri Kota	-7.82872	112.02935	6	
+Pinehill Holiday Home	Bukit Pinus Songgoriti, Batu	-7.85835	112.49953	6	
+Executive Homestay	Jl. Dukuh Kupang Xxix No.69, RW.71, Surabaya	-7.28394	112.71193	6	
+Kost Madiun " Astoria Home Stay "	Jalan Ki Ageng Selo 17, Madiun	-7.63189	111.54636	6	
+Livia homestay	Jalan Raya Bromo 2, Probolinggo	-7.88651	113.04939	6	
+Cozy Homestay	Jl. Jemursari Tim, Surabaya	-7.32635	112.74331	6	
+Homestay Omah Asri Pujon Gussari	Jalan Rajek Wesi, Malang Kabupaten	-7.85319	112.48750	6	
+home kirana property	Situbondo	-7.71622	114.05568	6	
+Khalifa Homestay	Jalan Raya Wringin Anom RT 09 RW 03 Kunci, Malang Kabupaten	-8.03114	112.80002	6	
+Punakawan Homestay	Jl. Gondorejo No.05, RT.01/RW.05, Batu	-7.89409	112.53349	6	
+Yanties Homestay Syariah Batu 4 Kamar	Jalan Perumahan Martabe Agency B3, Batu	-7.90941	112.57561	6	
+Ijen expedition homestay	Banyuwangi	-8.10552	114.23538	6	
+Tata Surya Homestay Syariah	Jalan Tata Surya 2 8, Malang	-7.93477	112.60815	6	
+Homestay Savana Sukapura	Jalan Raya Bromo, Sukapura	-7.92680	113.01131	6	
+Home Ratu kelapa Madiun	Home Ratu Kelapa, Madiun	-7.75745	111.54065	6	
+Home industri Batik Baraka	Dusun No.1, RT.08/RW.02, Sragen	-7.45011	110.90202	6	
+Glamoure Home	Jalan Sayid Sulaiman 9, Jombang	-7.55323	112.34303	6	
+391 Homemade Fruit Pie	Jl. Nanas No.4 no 391, RT.002/RW.02, Surabaya	-7.25183	112.75361	6	
+Adhining homestay Batu	65311, Batu, Indonesia	-7.88732	112.53358	6	
+Palmview Homestay	Jl. Nusa Indah Atas No.64b, Malang	-7.95125	112.62698	6	
+Abas Homestay	Jalan Mangga No. 18 Dusun Gondorejo, Oro-Oro Ombo, Kecamatan	-7.89296	112.53878	6	
+Hadi's Homestay	Jalan Raya Bromo-Ketapang, Probolinggo	-7.75176	113.17043	6	
+Twins Family homestay	Jalan Akordion de Green Pavilion D/5, Malang	-7.92450	112.61522	6	
+Adhining homestay Batu	65311, Batu, Indonesia	-7.88160	112.51643	6	
+Sales VAZZA HOME JAYALAND	Jl. Pahlawan, Sidoarjo	-7.42306	112.76629	6	
+Cahyo Homestay	Taman Nasional, Ngadisari, Sukapura, Probolinggo	-7.92530	112.96640	6	
+Homeschooling Bintang Surabaya	Jalan Sidosermo Airdas II 7, Surabaya	-7.31476	112.75230	6	
+Kartika Salon and Home Beauty	Jalan Ngaglik Gang 4B Nomor 4, Sukun, Malang Kota	-7.98578	112.62039	6	
+Kf Home Care Sebelas Medika	Jl. Bung Tomo No.5, Surabaya	-7.29048	112.74670	6	h
+Homestay Yanties	Jl. Martorejo Perum. Golden Park Regency, B3, Batu	-7.90927	112.57159	6	
+Home Laundry Pati Official	Jalan Pratomo 38, Pati	-6.74092	111.02223	6	
+Tirta Bali Homestay	jl. Raya Seririt-Gilimanuk, Desa Pemuteran, Kec. Gerokgak, K	-8.14559	114.64983	6	
+Yayasan Mutiara Kasih Terapis & Home Scholling	Jalan Pulo Seloko, Sidoarjo	-7.42597	112.70448	6	
+Palm View Homestay Malang	Jalan Nusa Indah 64, Malang	-7.95088	112.62582	6	
+Studio 462 Homedecor	Jalan Mayor Kusmanto 426, Kudus	-6.79482	110.85801	6	
+Kost dan Homestay Griya Yohanes	Tirtonadi 23, Blitar	-8.10000	112.14999	6	
+Hadi Homestay	Dusun sumberwatu, RT.01/RW.02, Banyuwangi	-8.17378	114.24682	6	
+Intan Bromo Homestay	Jl. Bromo Tosari No.1, Pasuruan	-7.85861	112.89655	6	
+Homestay Kartika, Jl. Gayungsari Xi/29 Sby	Jalan Gayungsari V xi/29, Surabaya	-7.33273	112.72069	6	
+Xin Hua Home Cooking Kelenteng	Jl. R.E. Martadinata, Malang Kota	-7.98773	112.63560	6	f
+Velozip Homestay	Perum, Jl. Gayung Kebonsari I Jl. Gayung Kebonsari VIII No.3, Surabaya	-7.32687	112.72387	6	
+M3-Cell Home	Jalan Kh. Hasyim Asyari, Banyuwangi	-8.35705	114.16084	6	
+Rental mobil dan home stay atau kos kos san	Jalan Mangga 17, Gresik	-7.12156	112.60207	6	
+Sbn Homestay	Amerthasari,Watukebo, Banyuwangi	-8.34203	114.34412	6	
+Widz Homes	Dusun Blaring RT. 7 / RW. 3, Trenggalek	-8.12336	111.81790	5	s
+Villa kota batu - villa homemada	Jalan Raya Mojorejo 3, Batu	-7.90574	112.56923	5	
+De Lungguh Family Homestay	Perum Taman Permata Indah, Banyuwangi	-8.25845	114.33486	5	
+Grandis Home	Jl. Yudhistira Raya 632 RT 02 RW 04, Desa Kasiman, Kasiman, Bojonegoro	-7.09847	111.61766	5	
+SPOT ON 92799 Tanjung Indah Homestay Syariah	Jalan Seroja, Malang Kota	-7.98190	112.61530	5	
+Zayn Villa Homestay Syariah	jln sutan hasan halim, Sisir, Batu, Indonesia	-7.87089	112.53526	5	
+Zayn Villa Homestay Syariah	jln sutan hasan halim, Sisir, Batu, Indonesia	-7.88160	112.51643	5	
+Homestay sulis	Jalan raya oro-oro ombo, Batu	-7.89591	112.53391	5	
+Aulia homestay	Jalan Andan Wangi 62b, Lamongan	-7.12450	112.41686	5	
+Hans Marvel Home Decoration	Jl. Baliwerti No.119, Surabaya	-7.25201	112.73607	5	
+Kedai Homestay / Homestay di Banyuwangi	Dsn Kedungrejo Dsa Sambimulyo Kec Bangorejo Kab Banyuwangi	-8.20000	114.35001	5	
+Anugrah Jaya Homestay	Jalan Teleng Ria 1, RT.3/RW.12, Pacitan	-8.21831	111.08777	5	
+Jembrana Bali Homestay	Jalan Air Kuning, Jembrana	-8.40304	114.64252	5	
+Homeview Residence Indonesia	Randuasri Rd, 66191, Tepas, Kesamben, Blitar	-8.05923	112.40249	5	
+Gunung Ijen Homestay	Banyuwangi	-8.22270	114.35303	5	
+Natural Home Stay Pulau Merah	Jalan Pelabuhan Pancer, Banyuwangi	-8.59437	114.02945	5	
+Homestay Keluarga Batu Malang	Homestay Yanties Syariah Malang Batu	-7.90941	112.57561	5	
+Azbil Home	8f8d85146414844, Blitar Kabupaten	-8.03063	112.19551	5	f
+Mie Home enyrose	RT 02 RW 01 Dusun Sendang Sesa Sendang Kec Sendang, Tulungagung	-7.95574	111.84216	5	f
+Home Cleaning Service Kediri	jl.hasyim ashari ,bulu, Kediri	-7.84437	112.00396	5	
+Home Salon Trenggalek	Home salon trenggalek	-8.04589	111.70847	5	
+Villa batu homestay	Jalan Alpukat 25, Batu	-7.90362	112.52718	5	
+Homestay Cahaya BulanBintang	Batu	-7.89474	112.53275	5	
+Jasa Sewa Homestay KOta Batu IRA	jalan.raya oro-oro ombo, Batu	-7.87000	112.52801	5	
+Anugrah Bromo Homestay	Desa Kertanom, Pasuruan	-7.88214	112.89635	5	
+Villa homemada	permata garden regency, Jl. Raya Mojorejo No.8, Batu	-7.89697	112.56174	5	
+Baiti Jannati Home Living	Basarudin, Jl. Masjid Basyaruddin, RT.21/RW.05, Kediri Kabupaten	-7.84280	112.09089	5	
+RapsTattoo HomeStudio	Jln.Sragen-Masaran , Dekat Perempatan Lampu merah Nguwer	-7.46687	110.93472	5	
+Kiki homestay	Gg. I No.1, RT.2/RW.03, Batu	-7.89617	112.53271	5	
+Home Industry Panci	Jalan Raya Kesambi 6, Sidoarjo	-7.53598	112.67854	5	
+Homestay Bu Kris Cepu	Jl. Pramuka No.8, Blora	-7.15240	111.58047	5	
+DotNet fiber home	pojokrejo kesamben jombang	-7.46345	112.35043	5	
+Pandya homestay dan hartop bromo	Jalan Raya Bromo, Pasuruan	-7.88404	112.90049	5	
+Furnishine. Home	Jalan HOS Cokroaminoto 1, Pasuruan	-7.65740	112.93037	5	
+Homestay famili	Jl kenongo Dahlia, Batu	-7.89336	112.53210	5	
+Printee Home	Jl. KH. Abu Manshur No.02, RT./RW/RW.05/02, Tulungagung	-8.05242	111.89745	5	
+Ashoka Homestay Kota Batu	Jalan Kenanga 15, Batu	-7.90113	112.53544	5	
+Home Industri Loyang Sidoarjo	Jalan Raya Gelam 35, Sidoarjo	-7.48397	112.71259	5	
+Delia_home	Jalan Kahuripan 3, Jember	-8.17632	113.68851	5	
+Syahila homestay	Jl anggrek, Batu	-7.89326	112.58025	5	
+Home Industri Loyang Sidoarjo	Jalan Raya Gelam 35, Sidoarjo	-7.48984	112.71603	5	
+Delia_home	Jalan Kahuripan 3, Jember	-8.18485	113.70422	5	
+Metronome Resto - Cafe and Homestay supported by Goeboeg Dau	Jl. Depan, Krajan, Sumbersekar, Dau, Kab. Malang	-7.94304	112.57353	5	
+Rey homestay 2	Perum PURI INDAH Beji F2 No 22, Batu	-7.89412	112.54346	5	
+Taman Puri Siarma Homestay	Jalan Jatiluhur no. 18 B, Kota Negara, Jembrana	-8.23451	114.51979	5	
+Tengger Homestay	Jl. Bromo No.01, Pasuruan Kabupaten	-7.89166	112.91136	5	
+Barokah Homestay	Jl. Panderman No.23, Batu	-7.89425	112.53215	5	
+D'Corner Homestay	Besuk cukit, RT.7/RW.12, Lumajang	-8.23285	112.92780	5	
+Home Stay	Jln raya prigen tretes, Pasuruan	-7.68315	112.63560	5	
+Den's Homestay dekat BNS	Perumahan dekat BNS,PREDATOR PARK,JATIM PARK, Batu	-7.87000	112.52801	5	
+Home industri Sepatu mojokerto	Jalan Raya Jatirejo 3, Mojokerto	-7.60237	112.41687	5	
+Homestay Villa Batu Malang	Jl gondorejo desa oro oro ombo kota batu	-7.87000	112.52801	5	
+Home Laundry Express and Kos	Jl. Pratomo No.38, Pati	-6.74092	111.02223	5	
+Homestay Villa Paradiso Pacet-Mojokerto	Jalan Raya Pacet 80, Mojokerto Kabupaten	-7.64039	112.53529	5	
+Ronald Home's Gurami Fish	Jl. Sidosermo Airdas III No.67 Blk DNo, Surabaya	-7.31482	112.75154	5	f
+VILLA IGA NARA by Ningky Homestay	Jl. Pantai Mutiara No.Rt37, RW.06, Area Hutan, Tasikmadu, Ke	-8.23851	111.70731	5	
+Kepayang Home North West	north west boulevard NV3 / 23, Surabaya	-7.23541	112.60993	5	c
+Sunset View Homestay	Mojokerto	-7.51080	112.42838	5	
+Rialto Home Solution	Jalan Baliwerti 119, Surabaya	-7.25211	112.73574	5	
+Mantri HOME CARE	Dsn.Dungpung, RT:016 RW: 006, Ds.Cendono, Kec.Kandat, Kediri	-7.96495	112.02652	5	h
+Mantri HOME CARE	Dsn.Dungpung, RT:016 RW: 006, Ds.Cendono, Kec.Kandat, Kediri	-7.92624	112.01514	5	h
+Home Stay Malang Kota	Jalan Candi Mendut Barat VI 12, Malang	-7.94061	112.62897	5	
+Klinik Hewan Homie Vet Care	Wtc Surabaya, Jalan Pemuda 27	-7.27358	112.74856	5	
+Pelangi Homestay	Jalan Panderman 270, Batu	-7.89408	112.53217	5	
+Homestay Teguh	Jl.Raya Bromo Desa Cemara Lawang, Kec.Sukapura, Probolinggo	-7.92210	112.96482	5	
+Homestay Teguh	Jl.Raya Bromo Desa Cemara Lawang, Kec.Sukapura, Probolinggo	-7.88882	113.04787	5	
+Rutaba Plus Homeschooling Al Adn	Jl. Titan III Blk. DD No.12, Malang Kota	-7.95457	112.65121	5	
+El Zha Home Spa	Jl. Ikan Tombro No.23, Banyuwangi	-8.21965	114.37795	5	h
+Ijen Nirwana Homestay Syariah	Ijen Nirwana Jl. Baliem no C1 14, Malang Kota	-7.97911	112.61810	5	
+Thomas More Homeschooling	Jl. Raya Darmo Permai III, Surabaya	-7.27772	112.69186	5	
+Hari indah birdfarm home	Gg. 1 No.2, Blitar	-8.10201	112.14845	5	
+Zama Homewear	Malang	-7.92849	112.60686	5	
+Buana Homestay	Jalan Pandean, Situbondo	-7.92233	114.39226	5	
+Homestay nakula	Nakula 9, Tuban	-6.90179	112.04662	5	
+Nadiva Home	Jalan Delima 2, Kediri	-7.76687	112.27943	5	
+Mento Home	Jl. Raya Mento, Wonogiri	-7.75759	110.95539	5	
+Astungkara Homestay	jl.Raya Bromo, Cemorolawang, Ngadisari, kec. Sukapura, Kabup, Probolinggo Kabupaten	-7.92820	112.95387	5	
+Homestay IMRON	Gang Kalibutuh Timur Langgar, Surabaya	-7.25624	112.72446	5	
+Caption Home Bravo Tulungagung	Jl. Mayor Sujadi No.9, Tulungagung	-8.07626	111.91697	5	
+Homestay Kamaran Dekat BNS	jl.leci 22 oro oro ombo, Batu	-7.90095	112.53500	5	
+Homestaay batu murah-putra	jln. raya oro-oro ombo, Batu	-7.87000	112.52801	5	
+Home Gallery Furniture	Surabaya	-7.27358	112.74856	5	
+Penginapan Homestay Calliandra	Jl. Mendut Gg. IX No.26, Banyuwangi	-8.22102	114.36404	5	
+Sunset View Homestay	Mojokerto	-7.50458	112.42159	5	
+HomeyFood	Jalan Masjid 29, Surabaya	-7.31283	112.75374	5	f
+IDA SHOP home decore	ds ngoran Rt 3 Rw 4 kec nglegok kab blitar	-8.02321	112.17947	5	
+Doremi home music course Ponorogo	Ponorogo	-7.82855	111.49373	5	
+Alika Zahra Homestay	Jl. Tvri, RT.3 RW3/RW.NO 459, Batu	-7.89615	112.52995	5	
+Home Laundry Pati	Pati	-6.73022	111.03271	5	
+My Home Studio	Jl. Babatan Pantai XII No.5, Surabaya	-7.25507	112.79276	5	
+Bromo Hill Homestay	Gg. XVII, Probolinggo Kabupaten	-7.91689	112.97931	5	
+Sunrise Homestay	Jl. Anyelir No.20A, Kediri Kabupaten	-7.75606	112.18381	5	
+Mima Frozy Ice Cream Homemade	Jl. Mirah No.20, Gresik	-7.14839	112.59822	5	f
+Second Home for Kids	Jl. Danau Limboto Timur Dalam I No.C4 Blok A5, Malang Kota	-7.96980	112.66238	5	
+Argoraung Syariah Homestay	Jl. Raya, Bondowoso	-8.00673	113.82664	5	
+Nugraha homestay surabaya	Jalan Kedung Pengkol Wetan 5, Surabaya	-7.26347	112.76466	5	
+Pertiwibali homestay	Dnd Point Villas, Jembrana	-8.26607	114.55727	5	
+Homestay Nova	Jl. Pantai Klayar, Pacitan	-8.22103	110.94428	5	
+Omah Djember Homestay	Jl. Letjend Suprapto II No.50, Jember	-8.17943	113.70236	5	
+Homestay Maria	Kabupaten Malang	-7.98375	112.90636	5	
+Sulfat Homestay Syariah	Jalan Simpang Warinoi Kav. 3, Malang	-7.97297	112.65237	5	
+Omah Wetan Homestay	jl. Jember no 45, Banyuwangi	-8.36518	114.14332	5	
+Indah Jaya Homestay	Jl. Wilis Gang Magersari Sekolahan No.6, Pasuruan	-7.70099	112.63182	5	
+Homestay Kamaran Blessing	Jalan Kenanga 186, Batu	-7.89393	112.52839	5	
+Bromo Hadi Homestay Tosari	Jalan Gomoto Sari, RT.04/RW.04, Pasuruan	-7.87908	112.90058	5	
+Grey House Homestay	Perumahan Borobudur Regency, Banyuwangi	-8.22227	114.36507	5	
+Klinik Hewan Homie Vet Care	Wtc Surabaya, Jalan Pemuda 27	-7.26322	112.74791	5	
+Homecare Service Sidoarjo	Perum Taman Sukoasri No.mor 64 Blk DD, RT.27/RW.07, Sidoarjo	-7.37509	112.69330	5	
+Barokah Homeshop	Tlanakan Indah 2, Pamekasan	-7.19636	113.46951	5	
+BumBoni Ricebowl, Taichan, Homemade Frozen Food & Kremesan Ayam	Griya Shanta H No.234, Malang	-7.93688	112.62252	5	f
+Ani Homestay	Jl. Panderman No.3, Malang Kota	-7.97479	112.61969	5	
+Dims Home Studio	Jl. Candi Lempung Gg. II No.6, Surabaya	-7.27057	112.66915	5	
+UNIC home Interior	Jl. Rungkut Industri Kidul No.29b, Surabaya	-7.33107	112.76637	5	
+Home Inggil	Jalan Kali Brantas 55, Blitar	-8.09129	112.16438	5	
+Homstay BISS Klayar Pinggir Pantai	Pachitan	-8.22853	110.96027	5	
+Homestay Diponegoro	Jl. Diponegoro No.05, Probolinggo Kota	-7.74928	113.21037	5	
+Omah Lawe Homestay	Rt 07 rw 01 des.Tanggaran kec.Pule kab.Trenggalek	-8.02429	111.70693	5	
+Tegar Homestay	Banyuwangi	-8.19061	114.36019	5	
+Homestay Lidiya	Jalan Kepiting, Gg. Codot 02, Banyuwangi	-8.23247	114.36480	5	
+Next Pro Digital Video Production Home Banjarejo-gabus	Grobogan	-7.10756	111.19987	5	
+Makngopi cafe & homestay	Jalan Kapten Ilyas 53, Banyuwangi	-8.20934	114.36983	5	c
+Vlilla Rania Homestay	Gang Batu 2	-7.87000	112.52801	5	
+Parapuan Home spa	Ruko cbd grand deltasari B03, Sidoarjo	-7.36202	112.73775	5	
+Home Malang	Gg 7 no 9 RT 5 RW 1 Mergosono, Malang	-7.99428	112.63349	5	
+Home interior Furniture design Trenggalek	Trenggalek Jawa Timur	-8.11484	111.65488	5	
+Educational home for kids	Jalan Raya Ketawang 17, Malang	-8.14281	112.64371	5	
+Malang Exclusive Homestay	Jalan Villa Puncak Tidar 12, Malang	-7.95755	112.58745	5	
+Arjuna Homestay	Jalan TVRI 599, Batu	-7.89676	112.52914	5	
+Home Printing	Kedungwungu, kp 9, tegaldlimo, Banyuwangi	-8.54995	114.33211	5	
+Villa kamaran/home stay pacet	pacet,padusan, Mojokerto Kabupaten	-7.68364	112.54372	5	
+Putri Bulan Homestay	Jl. Bukit Berbunga No.10 & 12, Batu	-7.86142	112.52705	5	
+Mengayu Home Treatment & Salon	Jl. Basuki Rahmad Perumahan Muktisari Q No.7, Jember	-8.20376	113.70209	5	
+Yuelan Pentol Homemade	Jalan Surya Harmoni 26, Sidoarjo	-7.33787	112.77361	5	f
+Riyanda Home stay	Jl. Setono No.54, Kediri Kota	-7.81198	112.02890	5	
+Bottle HOME	Jago Inggris, Jalan Dahlia 2, Kediri	-7.81393	112.01130	5	
+Caldera Park Homestay	Malang	-7.96735	112.61659	5	
+Shalom Homestay Blimbingsari Village	Ds. Blimbingsari, Negara	-8.24309	114.50867	5	
+Villa Dan Homestay Batu Mlg	Batu malang	-7.86893	112.51972	5	
+Home Stay Bintang	Jl. Ngareng No.3, Blora	-7.14282	111.59679	5	
+Mecca Rent Car Motors and Homestay	Lumajang	-8.12650	113.22597	5	
+Home Care Medifarma	Jalan Rungkut Harapan 31, Surabaya	-7.32307	112.77924	5	h
+Zahra Homedekor	Jl. Perumahan Griya Klumprit Asri No.kav 107, Sukoharjo	-7.60743	110.88876	5	
+City Home Regency	Jl. Keputih Tegal Timur, Surabaya	-7.29312	112.81007	5	
+Home AC & Variasi	Jl. Gatot Subroto No.KM 2, RW.5, Blora	-6.96805	111.39025	5	
+Home Gallery	Pakuwon Trade Center Lantai LG Stand Promo Indah Lontar No 2, Surabaya	-7.28965	112.67433	5	
+Rekesan my home	Pasuruan	-7.68869	112.63322	5	
+Ronowijayan homestay	Ponorogo	-7.85994	111.49219	5	
+KAMI Homestay	Jl. Gatot Subroto, Gg. Sayuwiwit, Desa Ketapang, Kecamatan K, Banyuwangi	-8.12767	114.39798	5	
+Janick's Home Stay / Kost	Jalan Lumbung Hidup 13, Madiun	-7.60871	111.50983	5	
+AR Home Plant	Jl Al quddus Gg. III No.Rt.01/02, Pati	-6.74614	111.03293	5	
+Satifa Homestay	Jl. Kuwung, Mojokerto	-7.48826	112.44589	5	
+Budi Homestay	Jalan Raya Bromo, Probolinggo Kabupaten	-7.92143	112.96374	5	
+Yogi Homestay	Jl. Kenanga No.5, Batu	-7.89329	112.53263	5	
+Syafiqa Homestay	Perumahan Nadia Residence, Jl. Ir. Soekarno No.B9, Batu	-7.90565	112.57054	5	
+Papadaan Homestay	Karangmloko Jalan Sekar No.3, Malang Kabupaten	-7.91371	112.57787	5	
+Dewa Karaoke and Homestay	Kabupaten Malang	-8.17103	112.46580	5	

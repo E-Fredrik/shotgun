@@ -1,0 +1,12 @@
+Cafe Temboro	dusun temboro,desa domas trowulan mojokerto	-7.54420	112.40579	8	c
+Warkop HQ	Jl. Lengkong, Mojokerto Kabupaten	-7.54265	112.40979	8	c
+Toko Bangunan UD.FAJAR	Jl Raya lengkong RT 01 RW 01 Jatirejo, Mojokerto Kabupaten	-7.54194	112.40982	8	
+Masjid baiturrohman	Temborong, Domas, Mojokerto Kabupaten	-7.54984	112.40871	8	m
+Pengadilan Agama Mojokerto	Jalan Raya Prajurit Kulon No. 17, Mojokerto	-7.55387	112.41946	7	
+ARIES SALON Trowulan	jalan raya Domas trowulan, Mojokerto	-7.55222	112.41251	6	
+Bajangratu Temple	Mojokerto Kabupaten	-7.54390	112.41090	6	
+JASA PRES Anatomi sandal	Domas.Trowulan.mojokerto	-7.55222	112.41251	5	
+PT Humpus Ceria	jl raya trowulan no 77 rt/rw :06/01 trowulan mojokerto 61362	-7.55220	112.41109	5	
+Tunggul Wulung Material	jl raya trowulan no 77 rt/rw :06/01 trowulan mojokerto, Mojo	-7.55220	112.41109	5	
+Lontong Kupang Cak Pendik	Jl. Raya Domas No.223	-7.55575	112.41350	4	f
+UD Rizki Mubarok	Jl. Brumbung, Mojokerto Kabupaten	-7.54664	112.41582	3	

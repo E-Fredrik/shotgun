@@ -1,0 +1,86 @@
+IAI Ngawi	Jalan Ir Soekarno 99, Ngawi	-7.42133	111.42456	9	
+Pascasarjana IAIN Madura	Unnamed Road, Pamekasan	-7.19742	113.47289	9	
+IAINU Tuban	Jalan Manunggal 10, Tuban	-6.90017	112.07905	9	
+Fakultas Syariah IAIN Kudus	Jl. Conge Ngembalrejo, Kudus	-6.80189	110.88089	9	
+IAI Nazhatut Thullab Sampang	Jalan Diponegoro 11, Sampang	-7.21044	113.26051	9	
+Iai Sunan Giri Trenggalek	Jl. Ki Mangun Sarkoro No.17 B, Trenggalek	-8.05163	111.71804	9	
+Perpustakaan IAIN Kediri	Jl. Jokoriyo, Kediri Kota	-7.84743	112.02736	9	
+IAI Badrus Sholeh	Jalan Raya 86, Kediri	-7.63282	112.13136	9	
+Pascasarjana IAIN Ponorogo	Jl. Pramuka No.156, Ponorogo	-7.86350	111.49181	9	
+Gedung Pascasarjana IAIN Kudus	Jl. Gondangmanis No.2, Kudus	-6.80198	110.87955	9	
+IAI Wilayah jawa Timur	Jalan Ngagel 143, Surabaya	-7.29184	112.74310	9	
+IAI Khozinatul Ulum	Jl. Mr. Iskandar No.42, Blora	-6.97576	111.41221	9	
+Campus II IAIN Ponorogo	Jl. Puspita Jaya, Ponorogo	-7.82211	111.50948	9	
+IAIN Tulungagung	Jalan Mayor Sujadi 46, Tulungagung	-8.07823	111.92464	9	
+Fakultas Tarbiyah IAIN Kudus	Jl. Conge Ngembal Rejo, Kudus	-6.80006	110.88019	9	
+Perpustakaan IAIN Jember	Jalan Mataram 1, Jember	-8.19473	113.65762	9	
+Fakultas Tarbiyah IAIN Kediri	Jl. Jokoriyo No.3, Kediri Kota	-7.84677	112.02616	9	
+Pascasarjana IAI Al Khoziny Sidoarjo	Jl. KH. Hamdani, Siwalanpanji, Buduran, Sidoarjo	-7.43023	112.72863	9	
+Himaprodi KPI IAI TABAH	Kranji paciran, Lamongan	-6.87542	112.37986	9	
+IAI Sunan Kalijogo Malang	Jl. Keramat No.Desa, Malang Kabupaten	-7.95180	112.74796	8	
+Fakultas Ushuluddin IAI-BAFA Tambakberas Jombang	Apotek Tambakberas, Jalan KH Abd Wahab Hasbulloh 182, Jombang	-7.52170	112.23411	8	
+Gedung Rektorat IAIN Kediri	Ngronggo Kediri City Sub-District, Kediri Kota	-7.84685	112.02486	8	
+IAI At-Tahdzib	jln Ngoro-Kandangan km.03 dusun Grenggeng desa Rejoagung Kec, Jombang	-7.45626	112.22523	8	
+Fakultas Ushuluddin IAI-BAFA Tambakberas Jombang	Apotek Tambakberas, Jalan KH Abd Wahab Hasbulloh 182, Jombang	-7.55000	112.23299	8	
+IAI TABAH	Jl. Deandles No. 1 Kranji Paciran, Lamongan	-6.87436	112.30479	8	
+IAI TABAH	Jl. Deandles No. 1 Kranji Paciran, Lamongan	-6.89516	112.34225	8	
+IAI Al-Qolam Malang	Jalan Raya Putat Lor, Malang Kabupaten	-8.09840	112.63160	8	
+Dema Fakultas Ushuluddin IAIN Kudus	Jalan Kampus Umk 51, Kudus	-6.79542	110.87840	8	
+Grha Akuntan Jatim IAI	Jl. Krukah Utara No.64, Surabaya	-7.29357	112.75279	8	
+IAI Wilayah Jawa Timur	Jalan Krukah Utara 64, Surabaya	-7.29357	112.75279	8	
+Perpustakaan IAIN Kudus	Ngembal Rejo Ngembalrejo Bae, Kudus	-6.79998	110.88003	8	
+IAI Pangeran Diponegoro	Jalan Wilis, Kelurahan Kramat, Nganjuk	-7.61122	111.91857	8	
+IAIN Ponorogo	Jalan Pramuka 156, Ponorogo	-7.86337	111.49219	8	
+IAIN Ponorogo	Jl. Puspita Jaya, Krajan, Pintu, Kec. Jenangan, Kabupaten Po	-7.82242	111.54359	7	
+Institut Agama Islam -Iai ypbwi Surabaya	Jalan Wedoro PP 19, Sidoarjo	-7.34444	112.74747	7	
+Fakultas Tarbiyah IAIN Madura	Pamekasan	-7.18993	113.47582	7	
+IAIM Lumajang	Jl. Raya Banyuputih kidul, Lumajang	-8.12426	113.32658	7	
+IAI Badrus Sholeh	Jl. Raya Purwoasri no 86, Kabupaten Kediri	-7.64348	112.10031	7	
+Sekretariat PK PMII IAIMU	Bapao, Kacok, Kecamatan Palengaan	-7.07389	113.44879	7	
+Pascasarjana IAIN Kediri	Jalan Sunan Ampel 7, Kediri	-7.84784	112.02667	7	
+Tadris Kimia IAIN Tulungagung	Jalan Mayor Sujadi 46, Tulungagung	-8.07871	111.92684	7	
+Dema Febi Iain Kudus	Jalan Lingkar Ngembal 68, Kudus	-6.84362	110.85701	7	
+Pascasarjana IAIN Kudus	Jalan Conge Ngembalrejo, Kudus	-6.79906	110.87949	7	
+Dema Febi Iain Kudus	Jalan Lingkar Ngembal 68, Kudus	-6.81520	110.87833	7	
+Akademik IAIN Kediri	Jalan Sunan Ampel II 13, Kediri	-7.84460	112.02530	7	
+Fakultas Dakwah dan Komunikasi Islam IAI Syarifuddin Lumajang	Lumajang	-8.07869	113.24451	7	
+Gedung Green SA IAIN Juanda	Jalan Raya Juanda 88, Sidoarjo	-7.37956	112.75381	7	
+Fakultas Hukum Islam IAIN PONOROGO	Jalan Pramuka 156, Ponorogo	-7.86298	111.49239	7	
+IAI AL-Khoziny	Jalan KH Khamdani 2 1, Sidoarjo	-7.43009	112.72884	6	
+Fakultas Ekonomi dan Bisnis Islam IAIQ Gresik	Jalan Raya Bungah No. 01, Bungah Gresik 61152	-7.03793	112.53374	6	
+PKPT IAI Syarifuddin	Lumajang	-8.07744	113.24491	6	
+Gedung A IAIN Ponorogo	Jalan Pramuka 156, Ponorogo	-7.86298	111.49252	6	
+Perbankan Syariah IAIN Madura	Jalan Raya Panglegur 8, Pamekasan	-7.19371	113.47376	6	
+Perbankan Syariah IAIN Madura	Jl. Raya Panglegur Km. 4 Pamekasan	-7.18070	113.47907	6	
+LKBH Fakultas Syariah IAIN Ponorogo	Jalan Pramuka 156, Ponorogo	-7.86298	111.49239	6	
+Sekretariat BEM/DEMA IAI Al-Khairat	Jl. Raya Palengaan No.2, Pamekasan	-7.09912	113.47398	6	
+HMPS KPI IAIN Madura	Jalan Raya Panglegur 8, Pamekasan	-7.18993	113.47582	6	
+Fakultas Ushuluddin IAIN Kudus	Jl. Gondangmanis No.51, Kudus	-6.80092	110.88072	6	
+HMPS KPI IAIN Madura	Jalan Raya Panglegur 8, Pamekasan	-7.19371	113.47376	6	
+Fakdakom IAIN Kudus	Kudus	-6.80055	110.87865	6	
+Psikologi Islam IAIN Kediri	Jl. Sunan Ampel No.7, Kediri Kota	-7.84494	112.02514	6	
+HMPS TBI IAIN Madura	Jalan Raya Tlanakan 1, Pamekasan	-7.18150	113.47906	6	
+Fakultas Ekonomi dan Bisnis Islam - IAIT	Jalan Desa Ngoro km.3, Jombang	-7.72485	112.27693	6	
+IAIMU Pamekasan	Jl. Raya Palengaan, Pamekasan	-7.10418	113.47571	6	
+BEM Fakultas Syari'ah IAI Tribakti	Kediri	-7.81667	112.00558	6	
+Perbankan Syariah IAIN Madura	Jl. Raya Panglegur Km. 4 Pamekasan	-7.16667	113.46700	6	
+Kominfo Pramuka IAIN Tulungagung	Jalan Mayor Sujadi 46, Tulungagung	-8.07871	111.92684	6	
+PMII Komisariat IAIN Jember	Jalan Mataram 1, Jember	-8.19573	113.65481	5	
+HMJ MPI IAIN Ponorogo	Jalan Pramuka 156, Ponorogo	-7.86337	111.49219	5	
+LPM Platinum IAI Al-Qolam	Putat Lor, Malang	-8.17389	112.63100	5	
+Masjid IAIN Surabaya	Surabaya	-7.32532	112.73304	5	m
+PMII Komisariat IAIN Jember	Jalan Mataram 1, Jember	-8.19475	113.65632	5	
+Prodi Manajemen Pendidikan Islam IAI Hasan Jufri Bawean	Jl. Raya Kebunagung Lebak Sangkapura, Gresik	-6.93912	112.53423	5	
+PGMI IAI Ibrahimy Banyuwangi	Jalan KH Hasyim Asyari 8, Banyuwangi	-8.24943	114.17305	5	
+LP. PAUD IAIN sunan ampel surabaya	Jalan Jenderal Ahmad Yani 117, Surabaya	-7.32685	112.73103	5	
+Perpustakaan IAIN Madura	Pamekasan	-7.19788	113.47304	5	
+Perpustakaan IAIN Tulungagung	Jalan IAIN Kudusan Plosokandang Kec. Kedungwaru, Tulungagung	-8.07835	111.92761	5	
+IAI Surabaya	IAI SURABAYA	-7.23755	112.62385	5	
+Fraternity of Bidikmisi Students of IAIN Madura	Jln. Perum Graha Kencana Blok MM 07, Pamekasan	-7.18150	113.47906	5	
+Dema Iain Kudus	Jl. Conge Ngembalrejo PO BOX 51 Bae, Kudus	-6.80055	110.87865	5	
+Fakultas Ekonomi dan Bisnis Islam IAIN Ponorogo	Jl. Puspita Jaya, Ponorogo	-7.82352	111.51176	5	
+Arloka "Angkringan Lor Kampus" IAIN Kudus	ankringan arloka, Kudus	-6.80055	110.87865	5	f
+Bem Iai Dalwa	Jalan Raya Raci 51, Pasuruan Kabupaten	-7.60532	112.82507	5	
+Kampus IAINU Tuban	Jl. Manunggal No.46, Tuban	-6.90022	112.07779	5	
+Mapala Palmstar IAIN Jember	Jl. Jumat, Mangli, Kaliwates, Jember	-8.19280	113.64465	5	
+Kantor Dema IAI Syarifuddin Lumajang	Jln Kampus IAI Syarifuddin Wonorejo, Lumajang	-8.07871	113.24450	5	

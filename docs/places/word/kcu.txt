@@ -1,0 +1,52 @@
+BCA KCU Madiun	Jl. Jend. Sudirman No.79-81, Madiun	-7.63135	111.52384	9	a
+BCA KCU HR Muhammad	Jl. Mayjen HR. Muhammad No.17, Surabaya	-7.28655	112.70042	9	a
+BCA KCU Jember	Jl. Gajah Mada No.14-18, Jember	-8.17194	113.69432	9	a
+Bank UOB KCU Banyuwangi	Jalan Jendral Sudirman No.16, Kel. Penganjuran, Kecamatan Ba, Kabupaten Banyuwangi	-8.21450	114.37106	9	a
+BCA KCU Tuban	Jl. Panglima Sudirman No.35, Tuban	-6.89616	112.07158	9	a
+BCA KCU Rungkut	Jl. Raya Kendangsari Industri No.2, Surabaya	-7.32908	112.75017	9	a
+Bank UOB KCU Malang	Jl. Basuki Rahmat No. 63, Malang	-7.97766	112.62881	9	a
+BCA KCU Situbondo	Jl. Diponegoro No.68, Situbondo	-7.70902	114.00888	9	a
+BCA KCU Darmo	Jl. Raya Darmo No.5, Surabaya	-7.27834	112.74142	9	a
+Bca Kcu Galaxy	Jl. Dr. Ir. H. Soekarno No.37-39, Surabaya	-7.28448	112.78137	9	a
+Bank UOB KCU Jombang	Jl. Merdeka No. 133, Jombang	-7.53870	112.23965	9	
+BCA KCU Sidoarjo	Jl. Ahmad Yani No.39 A, Sidoarjo	-7.44906	112.71864	9	a
+ATM BNI KCU Surabaya	Jl. Gubernur Suryo No.36, Surabaya	-7.26435	112.74503	9	a
+BCA KCU Pasuruan	Jl. Soekarno Hatta No.33, Pasuruan	-7.63682	112.90343	9	a
+BCA KCU Kediri	Jl. Brawijaya No.8, Kediri Kota	-7.81399	112.01300	9	a
+Bank BNI KCU Tulungagung	Jl. Panglima Sudirman No.43, Tulungagung	-8.06061	111.90754	9	a
+BCA KCU Mojokerto	Jl. HOS. Cokro Aminoto No.5, Mojokerto	-7.46809	112.43584	9	a
+BCA KCU Purwodadi	Jl. MT. Haryono No.2, Grobogan	-7.08283	110.91489	9	a
+BCA KCU Veteran	Jl. Veteran No.18-24, Surabaya	-7.24122	112.73795	9	a
+BCA KCU Indrapura	Jl. Indrapura No.35, Surabaya	-7.23775	112.73095	9	a
+BCA KCU Probolinggo	Jl. Suroyo No.28, Probolinggo	-7.75023	113.21501	9	a
+BCA KCU Jombang	Jl. KH. Wahid Hasyim No.20, Jombang	-7.53918	112.23794	8	a
+BCA KCU Gresik	Jl. Kartini No.98 B-100, Gresik	-7.16935	112.64946	8	a
+Bank Jatim KCU Sumenep	Jl. Trunojoyo No.8, Sumenep	-7.01311	113.85881	8	a
+Panin Bank KCU Bojonegoro	Jl. Untung Suropati No.28, Bojonegoro	-7.15849	111.87980	8	a
+ATM BNI CDM KCU Blitar	Jl. Kenanga, Blitar	-8.10019	112.16490	8	a
+ATM UOB - UOB KCU Jember	Jl. Gajah Mada No. 68, Jember	-8.17242	113.69194	8	a
+Bank pundi kcu malang	Jalan Jenderal Basuki Rahmat 73, Malang Kota	-7.97609	112.62953	7	a
+Bank NTT KCU Surabaya	Jalan Panglima Sudirman 74, Surabaya	-7.27250	112.74256	7	a
+BCA KCU Madiun l Tlp;083177746888	Jl. Jend. Sudirman No.79-81, Kejuron, Kec. Taman, Madiun	-7.63380	111.54149	7	a
+BCA KCU Bojonegoro - Tlp_083177746888	Jl. Mastrip No.72, Ledok Kulon Tiga, Ledok Wetan, Kec. Bojon, Kabupaten Bojonegoro	-7.62375	111.79306	7	a
+Bank BNI KCU Kediri l Whatshapp 0816868673	Jalan Brawijaya No. 1, Kediri	-7.63519	112.30119	7	a
+Bank BNI KCU Tuban l Whatshapp 0816868673	Jl. Basuki Rahmat No. 87, Tuban	-6.89966	112.06079	7	a
+bca kcu pasuruan	Soekarno Hatta No 1, Jawa Timur	-7.67191	112.88554	7	
+Bank BNI KCU Sidoarjo l Whatshapp 0816868673	Jl. Jenggolo No. 47-51, Sidoarjo	-7.44276	112.71979	7	a
+BCA Prioritas KCU Diponegoro WhatsApp:083119711119	Jl. DR. Sutomo 118-122	-7.29018	112.73478	7	a
+Bank BCA KCU Galaxy l Whatshapp 0817168934	Jl. Sukarno Hatta No.37-39, Klampis Ngasem, Kec. Sukolilo, Surabaya	-7.28426	112.74583	7	a
+Bank Pundi KCU Kediri	Jl. Brawijaya No. 29, Kediri	-7.81416	112.01175	7	
+BCA KCU Blitar, Tlpn. Wa 0817-0127-572	Jln. Cepaka No. 17, Blitar	-8.10318	112.15793	7	a
+Bank Panin KCU Jember	Jalan Sultan Agung 64, Jember	-8.17047	113.69804	7	a
+Bank Danamon KCU Jember	Jl. Melati 2 No.63, Jember	-8.17291	113.69003	7	a
+BNI KCU Gresik	Jalan Veteran 142, Gresik	-7.17213	112.65329	7	a
+Kcunk Motor	Jalan Raya Bandung-Prigi Desa Nglampir Kec. Bandung\n, Tulungagung	-8.19208	111.73181	7	
+Kcunk Motor	Jl raya bandung prigi, Tulungagung, Indonesia, 623333	-8.17121	111.78014	7	
+Panin Bank KCU Malang	Jl. Sultan Agung No.14, Malang Kota	-7.97773	112.63561	6	a
+Bank Bukopin KCU Probolinggo	Jl. Soekarno - Hatta No.58, Probolinggo	-7.75347	113.20679	6	a
+BNI KCU Kediri	Jl. Brawijaya No.17, Kediri Kota	-7.81443	112.01321	5	a
+BCA KCU Rungkut	Jl. Raya Rungkut, Surabaya	-7.32047	112.77412	5	
+Bank BRI Kcu Brumbung	Kediri Kabupaten	-7.80857	112.29856	5	a
+Kcunk Motor Group	Jl. Raya Bandung Prigi, Sripit, Tulungrejo, Kec. Bandung, Tulungagung	-8.17301	111.75240	5	
+BCA KCU Dharmahusada Indah	Dharmahusada Indah, Surabaya	-7.28939	112.78065	5	a
+Ribath Rindubaitullah Hajj & Umroh Kcu Sragen	Karanglo, RT 14B, Sragen	-7.49766	110.99576	5	

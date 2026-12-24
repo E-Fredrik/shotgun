@@ -1,0 +1,13 @@
+MIN 1 Lamongan	Jl. Pramuka No.1, Lamongan	-7.17234	112.22265	9	
+Liquid cafe	Jl. Ahmad Yani, Lamongan	-7.16921	112.22020	9	c
+Warung Sruput Coffee	Jalan Raya Sugio - Kedungpring RT. 01 RW. 05, Dsn. Sidokumpu, Lamongan	-7.16893	112.23605	8	c
+Smk Nu 2 Kedungpring	Jl. Pramuka No.3, Lamongan	-7.17226	112.22197	8	
+MTs Swasta SA Ar-Rohman	JL. Pramuka, No. 3, Blawirejo, Kedungpring, Lamongan	-7.17245	112.22183	8	
+Kali Nglebur		-7.16139	112.23806	7	
+Pasar Legi	Jl. Raya Pasar Baru Sidomlagean, Lamongan	-7.16919	112.23174	7	f
+Zee_oto	jl. sidomlangean rt.002 rw.006kedungpring, Lamongan	-7.16903	112.23524	7	
+Polsek Kedung Pring	Jalan Raya Kedungpring, Lamongan	-7.16983	112.22671	6	
+Ponpes Baiturrohman Albalawi	Jalan Pramuka 3, Lamongan	-7.17207	112.22192	6	
+Desa Sidomlangean	Jalan KH Ahmad Dahlan 31, Lamongan	-7.16731	112.23460	6	
+Samsond Audio Rental	Desa Sidomlangean, Lamongan	-7.16920	112.23154	4	
+Warung Mawar	Lamongan	-7.17310	112.22038	3	f

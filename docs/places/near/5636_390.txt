@@ -1,0 +1,61 @@
+Waroeng Daoen	RT.03/RW.06, Pasuruan	-7.81264	112.72672	9	f
+Warung Mbak Sri	Jl. Raya Surabaya - Malang No.02, Pasuruan	-7.80319	112.73356	9	f
+Sekolah Lanjutan Advent Purwodadi	Raya Purwodadi, Purwodadi, Pasuruan	-7.81012	112.72285	9	
+Warkop Haree	Jalan Semut Purwodadi, Pasuruan	-7.80612	112.73621	9	c
+Kantor Camat Purwodadi	Pasuruan	-7.81013	112.72563	9	
+Kedai Kopi Manalagi	Jl. Raya Nongkojajar No.36, Pasuruan	-7.80297	112.73513	9	c
+Warung Bu Tari	Jl. Raya Nongkojajar No.30, Pasuruan	-7.80396	112.73640	9	f
+Toko Grosir Sumilir	Jalan Raya Purwosari, Pasuruan Kabupaten	-7.80269	112.73399	9	f
+Mie Ayam Bakso Arek Wonogiri	Jl. Raya Nongkojajar No.22, Pasuruan	-7.80378	112.73589	9	f
+GMAHK SLA Purwodadi	Jalan Raya 32, Pasuruan	-7.80115	112.73500	9	m
+Kolam Pemancingan Pak Leman	Depan Bank BRI Cabang, Jalan Raya Nongkojajar Berhadapan Den, Pasuruan	-7.80477	112.73715	9	
+Surya Wijaya Digital Printing & Advertising	Jl. Raya Nongkojajar No.31A, RT.04/RW.02, Pasuruan	-7.80398	112.73645	9	
+Alfamart	Jl. Raya Nongkojajar, Pasuruan	-7.80432	112.73682	8	s
+RA Darul Ulum Purwodadi	Jl. Sido Semi No.09, Pasuruan	-7.80310	112.73756	8	
+Kantor MWC NU Purwodadi	Jalan bumi lapangan indah, Pasuruan	-7.80206	112.73212	8	
+Kantor Kebun Raya Purwodadi LIPI	Jalan Raya Surabaya Malang Km65, Malang Kabupaten	-7.81033	112.72746	8	
+Warung Sate Madura Pak Leh	Jl. Raya Surabaya - Malang No.21, Pasuruan	-7.80221	112.73431	8	f
+Thian Cell	Jl. Raya Nongkojajar No.22, Pasuruan	-7.80377	112.73598	8	
+Tomad Cell Servis HP	Jl. Sido Mukti, Pasuruan	-7.80306	112.73705	8	
+Polsek Purwodadi	Jl. Raya Surabaya - Malang No.21, Pasuruan	-7.80236	112.73372	8	
+SD Negeri 01 Gerbo	Dusun Tengah, Pasuruan	-7.80351	112.72719	8	
+Pt. Conbloc Indotama Surya	Jalan Raya Surabaya Malang Km 65, Pasuruan	-7.80883	112.73445	8	
+Nursery Sido Semi	Jl.sidomulyo Dsn.karang Rejo No.26, Pasuruan	-7.80713	112.73965	8	
+UOBF Puskesmas Purwodadi	Jl. Lkr. AMD, Pasuruan	-7.80770	112.73107	8	
+puncak gunung Arjuna	Pasuruan	-7.80253	112.73412	7	
+Apotek Purwodadi Farma	Jalan Raya Nongkojajar No 32 Krajan, Kecamatan Purwodadi	-7.80284	112.73525	7	h
+Kampung Keripik Tempe	Pasuruan	-7.80630	112.73814	7	f
+Kantor Desa Parerejo	pertigaan blimbing Karajan, Pasuruan	-7.80371	112.72240	7	
+KUD Dadi Jaya	Jl. Lkr. AMD No.19, Pasuruan	-7.80685	112.72997	7	a
+Wisata Kebun Raya Purwodadi	Jalan Raya Purwosari, Pasuruan	-7.80838	112.72791	7	
+Kali Popohan	Pasuruan	-7.81798	112.73267	7	
+Masjid Al Hidayah	Jl. Raya Surabaya - Malang, Pasuruan	-7.81321	112.72046	7	m
+Kua Kec Purwodadi	Pasuruan	-7.80107	112.73460	7	
+Salsabila Edupark	5PJ9+564, Krajan, Lawang, Kec. Purwodadi, Pasuruan, Jawa Tim	-7.80692	112.72964	7	f
+Kali Tlogo (vattendrag i Indonesien, Jawa Timur, lat -7,80, long 112,7	Pasuruan	-7.80380	112.73254	7	
+Apotek Purwodadi Farma	Pasuruan	-7.80689	112.73792	6	h
+Malang anggun sejahtera	Jalan Perumahan Malang Anggun Sejahtera, Malang Kabupaten	-7.81829	112.72961	6	
+HF Cake,Bakery,&Catering	jl.Ngaglik Parerejo, Malang Kabupaten	-7.81132	112.72298	6	f
+GGP Hosana Purwodadi	Pasuruan	-7.80079	112.73428	6	m
+PT. Delta Surya Textile	Dusun Jatisari.1 Purwodadi Purwosari, Pasuruan	-7.80858	112.73233	6	
+PT Delta Hitech Twisting	Jl. Lkr. AMD, Pasuruan	-7.80840	112.73196	6	
+griya roti novels bakery cabang gerbo	gerbo lorkali, Pasuruan	-7.80692	112.72964	6	f
+Healing Way Medical Missionary Training School	Jalan Raya Bugis 102, Malang	-7.81082	112.72411	5	
+Pasar Desa Parerejo	Pasuruan	-7.80243	112.73335	5	f
+SDN Purwodadi 2	Purwodadi, Pasuruan Kabupaten	-7.80815	112.72134	5	
+MTs Darul Ulum Purwodadi	Pasuruan	-7.80166	112.73613	5	
+KUA Purwodadi	Pasuruan	-7.80729	112.73550	5	
+Haikal cell	Dsn.banjiran Utara,ds.lebakrejo,kec.purwodadi,kab.pasuruan	-7.80692	112.72964	5	
+Purwodadi, Pasuruan, Jawa Timur	Pasuruan	-7.80417	112.73397	5	
+Balai Desa Parerejo	pertigaan blimbing Karajan, Pasuruan	-7.80353	112.72236	5	
+Masjid baiturrohim	Gondanglegi, Purwodadi, Pasuruan	-7.80369	112.72689	5	m
+Warung Makan Mak Tianah	No.mor 6, Jl. Raya Nongkojajar, Pasuruan	-7.80609	112.73800	4	f
+Rumah Cantik Ratu	Pasuruan	-7.80856	112.72939	4	
+Dapoer sopies	Pasuruan	-7.80259	112.72664	4	f
+Klinik Ban Jatisari Tambal Ban Tubles dan Tip Top	Pasuruan	-7.80569	112.73123	4	
+Pos Polisi Lantas Purwodadi	Jl. Raya Surabaya - Malang No.12, Pasuruan	-7.81252	112.72100	3	
+Koperasi Wanita Kartika Candra	Jalan Raya Pandaan-Bangil, KM. 2, Malang Kabupaten	-7.81042	112.72060	3	
+AFTA Photo Copy	Pasuruan	-7.80723	112.73032	3	
+Healing Way Indonesia	Malang	-7.81021	112.72365	3	
+Pandhawa Berkah Abadi	Sidosemi, Jln, RT.02/RW.05, Pasuruan	-7.80945	112.72906	3	
+Oase Bibit	Bakalan Lor, Gajahrejo, Kec. Purwodadi, Pasuruan, Jawa Timur	-7.80925	112.73544	3	

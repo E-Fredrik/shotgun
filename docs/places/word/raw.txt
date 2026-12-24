@@ -1,0 +1,339 @@
+Unit Rawat Inap RSM Ahmad Dahlan	Jl. Gatot Subroto No.84, Kediri Kota	-7.78946	112.00032	9	h
+Klinik Pratama Rawat Inap dr. Vitis	Jl. Jawa No.262, Kediri Kabupaten	-7.75124	111.95956	9	
+Depot Rawon dan Sop Buntut D&C 19 Depot & Cafe	Jl. Pahlawan No.19, Probolinggo	-7.75485	113.21095	9	f
+Klinik Pratama Rawat Jalan Salsabila Medika	Jl. Penanggungan No.87, Kediri Kota	-7.82700	111.99681	9	
+Rawon Gajah Mada Joss	Jl. Gajah Mada, Sidoarjo	-7.45730	112.71761	9	f
+Rawon Kampung	Jl. Raya Darmo Permai I No.5b, Surabaya	-7.28388	112.69309	9	f
+Klinik Pratama Rawat Inap Sahabat Keluarga	nganjuk-madiun (depan pasar sapi), Jl. Raya Kedondong	-7.58597	111.88141	9	
+Rawon Bik Ati	Jl. A. Yani, Banyuwangi	-8.22432	114.36703	9	f
+Klinik Rawat Inap BUDHI ASIH Turen	Jalan Tendean 3, Malang Kabupaten	-8.16409	112.69476	9	h
+Rawon Rosobo	Jalan Raya Mojoagung No.191, Mojoagung, Jombang	-7.56962	112.34565	9	f
+Klinik Rawat Inap Karunia	Jl. Rajawali, Bojonegoro	-7.17605	112.00298	9	h
+RAW Aquaddict	depan gudang unilever, Jl. Pajajaran, Jember	-8.18020	113.70889	9	
+Rawon Nguling	Jl. Raya Kendangsari Industri No.41b, Surabaya	-7.32921	112.74622	9	f
+Klinik Pratama Rawat Jalan Medika Keluarga	Jl. Raya Ngadiluwih No.19, Kediri Kabupaten	-7.89236	111.99397	9	
+Rawon Buntut & Sop Buntut Arum Dalu 2	Jl. Raya Sedati Gede No.24, Sidoarjo	-7.38069	112.76242	9	f
+Klinik Rawat Inap Elisa	Jalan Danau Toba E/5, Malang	-7.98011	112.65849	9	h
+Rawon Nguling	Jl. Zainul Arifin No.62, Malang Kota	-7.98394	112.63402	9	f
+Klinik Rawat Inap Basmalah Medika	DSN NGIPIK RT 14 RW 02 DESA KANIGORO KAB. MALANG, Malang Kabupaten	-8.18396	112.59142	9	h
+Rawon Gajah Mada Surabaya	Ruko Grand A Yani 151 Kav 1-3 Jl Frontage, Jl. Ahmad Yani Jl, Surabaya	-7.32780	112.73207	9	f
+Rawon Sakinah	Jalan Kartini 89, Pasuruan	-7.64136	112.90901	9	f
+Rawon Bu Katun	Jl. Ade Irma Suryani No.13, Lumajang	-8.12865	113.22713	9	f
+Rawon C. Saimbo Pasinan	Pasinan Lemahputih Rt12/03, Gresik	-7.38762	112.57233	9	f
+Rawon Tessy	Jl. Trunojoyo, Malang Kota	-7.98009	112.63720	9	f
+Rawon and Soto Bu Netty	Jl. Raya Sragen - Solo	-7.46887	110.93288	9	f
+Klinik Rawat Inap & Rumah Bersalin Amelia	No Jl. Kertorejo No.1, Sidoarjo	-7.39090	112.71304	9	h
+Pecel Rawon Bok Legi	Jalan Gajah Mada, Sidoarjo	-7.45458	112.71759	9	f
+Rawon Sakinah	Jl. Raya Pleret No.25, Pasuruan	-7.67597	112.88696	9	f
+Kedai Rawit Solo	Palur Plaza, Jl. Raya Sragen - Solo Jl. Banaran, Karanganyar	-7.56760	110.87399	9	f
+Rawon Mundu	Jl. Mundu No.10 A, Malang Kota	-7.97405	112.61498	9	f
+Rawon Nguling	Jl. Rajawali No.110, Surabaya	-7.23269	112.72907	9	f
+Warung Rawon Jetak	Jalan Raya Pandaan 6, Pasuruan	-7.67241	112.70347	9	f
+Klinik Rahman Rahim II Rawat Inap	Jl. Trosobo Utama I No.7, Sidoarjo	-7.37204	112.64581	9	h
+Rawon Brintik Miniasih	Jl. Diponegoro IIA No.1, Malang Kota	-7.97054	112.63338	9	f
+Klinik Pratama Rawat Inap Endang Widayat	Jl. Kenongosari No.30a, Sidoarjo	-7.36414	112.72235	9	h
+Rawon Pak Pangat	Lotus Regency, Jl. Ketintang Baru Sel. I No.15, Surabaya	-7.32474	112.72540	9	f
+Depot Rawon Malang MM	Jalan Kayoon 46, Surabaya	-7.26939	112.74622	9	f
+Klinik Rawat Inap Puspa Arundaya Anwar Medika	Jl. Raya Wringinanom No.1, RT.01/RW.01, Gresik	-7.39627	112.52734	9	h
+Rawon Klakah	Jl. Nasional 25, Lumajang	-8.01311	113.24128	9	f
+Rawon Daplang	Jalan Raya Pacet - Trawas, Mojokerto Kabupaten	-7.66586	112.57803	9	f
+Klinik Rawat Inap Muhammadiyah	Jl. Jend. Sudirman No.203, Malang Kabupaten	-8.15646	112.47701	9	h
+Rawon Empal Bu Ndik	Jl. KH. Usman No.20, Mojokerto Kota	-7.48964	112.42283	9	f
+Rawon Greget	Kapasan Dalam Gg. III No.2, Surabaya	-7.24048	112.74876	9	f
+Rawon Sederhana	Jl. WR Supratman No.16, Pasuruan	-7.64316	112.90949	9	f
+Puskesmas UGD Rawat Inap Sambit	Tamansari Sambit, Ponorogo	-7.96068	111.52065	9	h
+Klinik Pratama Rawat Inap Mitra 39	Jl. Raya Diwek No.22, Jombang	-7.59344	112.23710	9	h
+Warung Rawon Bu Mus Pasar Kedungkandang	Jl. Muharto Tim. No.11, Malang Kota	-7.99348	112.64655	9	f
+Klinik Rawat Inap dr. M. Suherman	Jl. Karimata No.49, Jember	-8.17562	113.71762	9	h
+Warung H.Mufid (Rawon Balungan Benowo)	Jl. Raya Benowo No.89, Surabaya	-7.23586	112.60820	9	f
+Kedai Nasi Rawit	Perumahan Wisma Jl. Pandugo Baru XX No.8, Surabaya	-7.31857	112.78848	9	
+Penyetan Rawit Ijo	Jalan Dewi Sartika 33, Sragen	-7.44520	111.02280	9	f
+Warung Bu Sri Rawon dan Nasi Pecel	Jl. Basuki Rahmad No.23, Nganjuk	-7.62587	112.02267	9	f
+Depot Special Rawon	Jl. Warujayeng - Kediri, RT.01/RW.10, Nganjuk	-7.69031	112.01846	9	f
+Rawon pecel BU LIS	Jl. Kapten Kasihin No.25, Tulungagung	-8.05598	111.90294	9	f
+Klinik Utama Rawat Jalan Pelangi Husada	Jl. Jend. A. Yani No.110, Pacitan	-8.19569	111.09519	9	h
+Klinik Pratama Rawat Inap Annisa	Jl. Yos Sudarso no. 326 Pabean, Kec. Dringu, Probolinggo	-7.75647	113.23698	9	h
+Warunk Ratu rawit	Jl. Hayam Wuruk No.1, Malang Kabupaten	-8.17052	112.63963	9	f
+Rumah Rawung Cafe	Jalan Desa, RT.16/RW.3, Lumajang	-8.17762	113.18059	9	c
+Rawon Djenggot	Jl. Simpang Kawi No.1, Malang Kota	-7.97521	112.61797	9	f
+Cabe Rawit	Jalan Gubeng Pojok 1, Surabaya	-7.26224	112.75063	9	f
+Warung Rawon Pak Di	Jalan Gubernur Suryo 60, Gresik	-7.15082	112.64565	9	f
+Warung Pondok Rawon	Jl. Raya Babat - Sukorame, RT.02/RW.02, Lamongan	-7.27084	112.13395	9	f
+Warung Nasi Soto Gule Rawon	Jl. Yulius Usman No.38, Malang Kota	-7.98584	112.62644	9	f
+Klinik Rawat Inap Al-Bashiroh	Jl. S.Suparman No.14, RT.03/RW.08, Malang Kabupaten	-8.17356	112.67480	9	h
+Pujasera Rawon Klenger	Jl. Arief Rahman Hakim No.65, Gresik	-7.16553	112.64867	9	f
+Rawon Pak Pangat	Ruko Perumahan Graha Tirta Raya I - 40, Waru, Surabaya	-7.30182	112.73766	9	f
+Pecel & Rawon Glintung	Apotek Glintung Farma, Jalan Letjen S Parman 70, Malang Kota	-7.94675	112.64041	9	f
+Pangsit Ceker Bu Rawan	Jl. Tambak Segaran Wetan No.1, RT.008/RW.08, Surabaya	-7.24877	112.75964	9	f
+Warung Nasi Rawon Mbok Damon	Jalan KH. Hasyim Ashari No.2, Pasuruan	-7.67299	112.92054	9	f
+Warung Rawon Pandawa	Jl. K.H. Abdul Wahid No.54, Banyuwangi	-8.22595	114.37367	9	c
+Pura Candi Rawi	Jl. Hayam Wuruk, Jembrana	-8.36081	114.64299	9	m
+Rawon AFF	Jl. Pahlawan Sunaryo No.20, Pasuruan	-7.65359	112.69783	9	f
+WW Rawon Kepala	Jl. Raya Kediri - Blitar, RT.3/RW.3	-8.06676	112.10795	9	f
+Warung Rawon Bu Supiani	Jl. Gempol - Mojokerto No.86, Mojokerto Kabupaten	-7.56499	112.65163	9	f
+"Rawon & sate manis "MAMEK""	Jalan Tumenggung Suryo 2, Malang Kota	-7.96691	112.63876	8	f
+Rawon Malaikat Potre Koneng	Jl. Danau Limboto, Malang Kota	-7.97023	112.66224	8	f
+Klinik Rawat Inap NU Madinah Pujon	Jl. Brigjend Abd Manan Wijaya No.39, Malang Kabupaten	-7.84149	112.46456	8	h
+Kantor PU Irigasi dan Rawa	Jl. Raya Menur No.123, Surabaya	-7.28574	112.76321	8	
+Rawon Blimbing Wuluh	Jl. Semampir 1 RT.17 RW.02 No.177 Dusun Semampir 1, Kediri Kota	-7.80395	112.01085	8	f
+Rawon SEGER Hj. Etik	Ruko W.R. Supratman Jl. W.R. Supratman C2 Kav 8, Malang Kota	-7.96646	112.63785	8	f
+Puskesmas Muncar _ Rawat Inap	Jalan Patung Raya 12, Banyuwangi	-8.43442	114.33656	8	h
+Instalasi Rawat Darurat	RSUD dr. Iskak, Tulungagung	-8.05409	111.91803	8	
+Rawon Pesona	Jalan Raya Lumajang - Probolinggo	-7.97300	113.25179	8	f
+Rumah Makan Rawon Nguling	Jalan Ds. Kepulungan, Pasuruan	-7.57900	112.73195	8	f
+RM Rawon Sinto	Dringu Probolinggo	-7.77202	113.25516	8	f
+Mitra Rawat Luka	Jalan Raya Pasar Jetis 13, Mojokerto	-7.40587	112.48428	8	h
+Rawon Cak UNTUNG	Jl. Pahlawan, Mojokerto Kabupaten	-7.52619	112.56007	8	f
+Depot Pagi Spesial Rawon	Jl. Raya Asrikaton No.10, Malang Kabupaten	-7.95293	112.69042	8	f
+Warung Rawon Jenggot	Jl. Sidotopo Wetan Baru 5A No.16, Surabaya	-7.23047	112.76043	8	f
+Nasi Soto Ayam Dan Rawon Ngarep Omah	Jl. Perintis Kemerdekaan No.31, RT.007/RW.002, Madiun	-7.62528	111.52183	8	f
+Rawon Setan Rungkut	Pasar SOPONYONO, Surabaya	-7.32289	112.77286	8	f
+Rawon Madura Sedarum Nguling	Jl. Raya Panglima Sudirman No.17, Pasuruan	-7.71750	113.06723	8	f
+Warung Nasi Rawon Pojok Barokah	Jl. Seneporejo No.30, Banyuwangi	-8.51107	114.17289	8	f
+Rawon Blitar	Jl. Tenis No.04, Probolinggo Kabupaten	-7.75968	113.41515	8	f
+Pecel & Rawon KebonRojo (Bu Nan)	Jl. Wisynu Wardhana IV No.7E, Jombang	-7.55399	112.24024	8	f
+Warung Lek Amin Rawon Ireng	Jl. Komud ABD. Saleh, Malang Kabupaten	-7.93921	112.69678	8	f
+Rawon Bu Tutut	Jl. Setiaki, Blitar	-8.14435	112.14489	8	f
+Klinik Rawat Inap Rizky	Taman Pondok Jati, Sidoarjo	-7.35828	112.70013	8	h
+Sate Ayam Rawon Pak Di	Jalan Raya Ki Mangun Sarkoro RT. 08 RW. 01, Maron, Boyolangu, Tulungagung	-8.12174	111.89387	8	f
+Bumbu Rawit	Jl. Letkol Suwarno, Madiun	-7.63547	111.54061	8	c
+Rawon Balungan Bu Kades	Jalan Raya Jemursari 154, Surabaya	-7.32043	112.74731	8	f
+Rawon Bu Soepinah	Jl. Pasar Kembang No.85, Surabaya	-7.27213	112.72794	8	f
+Warung Pecel, Rawon, Ketan sambel mojoagung	Jl. Raya Mojoagung No.196, Jombang	-7.57037	112.34103	8	f
+Rawon Nasi Goreng Sego Sambel Mas Bray	Jl. C. Sari Utara No.98A, Malang	-7.94056	112.63244	8	f
+Pecel dan Rawon Tenda Biru	No Jl. Raya Menganti Babatan No.23, Surabaya	-7.30962	112.67771	8	f
+klinikultima_rawatinap	Jl.Raya Pati-Tayu Km.11.5 Trangkil Pati Jawa Tengah	-6.75000	111.01701	8	h
+Rawon Dengkul Mutiara	Jl. Perum Pondok Mutiara No.11 Blok Y, Sidoarjo	-7.45085	112.69730	8	f
+Rawon Sukorejo	Jalan Surengrono, Jl. Raya Sukorejo Jl. Krajan, RT.02/RW.02, Pasuruan	-7.72732	112.72293	8	f
+Warung RAWON bu Ifa	Jl. Raya Genengan No.288, Malang Kabupaten	-8.05828	112.60238	8	f
+Warung Rawon Sekawan	Jl. Raya Dringu No.44, Probolinggo	-7.76565	113.24205	8	f
+Pusat Rawat Luka Sragen	Perum Puro asri 1,blok A5 no 5, RT.37/RW.10, Sragen	-7.44904	111.02309	8	
+Rawon Tulang H Nawi	Jl. Gubernur Suryo No.14, Gresik	-7.15218	112.64939	8	f
+Rm.rawon Bidadari	Jl.erlangga Kediri, Kediri Kabupaten	-7.81048	112.04824	8	f
+Rawon Pak Pangat	Jl. Delta Niaga Utara No.9, Sidoarjo	-7.35869	112.74603	8	f
+Rawon Jember Kedai Omah Kulon	Jalan Letj. Suprapto Gg. 9 No.02, Jember	-8.18714	113.70346	8	f
+Rawon Bismo	Jalan Mayor Bismo, Kediri	-7.80343	112.00845	8	f
+Warung Rawon Taman Pahlawan	jl. pemuda 141 Barat Taman Makam Pahlawan Situbondo	-7.71260	114.01364	8	f
+Warung Soto dan Rawon Kiroman	Jl. Yulius Usman No.52, Malang Kota	-7.98571	112.62595	8	f
+Rawon Setan Ibu Sup	Jalan Embong Malang, Surabaya	-7.25966	112.73637	8	f
+Rawon Rampal	Jl. Panglima Sudirman No.71A, Malang Kota	-7.97427	112.63845	8	f
+Warung Rawon Bu Tris	Jl. Raya Pekukuhan No.10, Mojokerto Kabupaten	-7.50569	112.52861	8	f
+Rawon warung asem doyong	Jalan mayangkoro, Bojonegoro	-7.14780	111.88728	8	
+Warung Joyo Spesial Rawon & Krengsengan	Jl. Embong Malang No.40a, Surabaya	-7.26006	112.73720	8	f
+Rawon Pak Mul	Jl. Diponegoro No.49, Situbondo	-7.70803	114.00754	8	f
+Rawon SENENG	Jl. Mayjen Sungkono No.82, Madiun Kota	-7.63548	111.51212	8	f
+Rawon Leces Bu Rima	Jl. Raya Leces No.63, Probolinggo Kabupaten	-7.84237	113.22837	8	f
+Warung Nasi Pecel Dan Rawon Bu Jum	Jl. Raya Madiun - Nganjuk, RT.06/RW.04	-7.57554	111.86523	8	f
+Klinik Habiba Rawat Inap 24 Jam	Jl. Raya Ngawi - Caruban	-7.47944	111.60066	8	h
+Admisi Rawat Inap RSUD Dr. Soetomo	Jl. Mayjen Sungkono Jl. Prof. DR. Moestopo No.6-8, Surabaya	-7.26778	112.75710	8	h
+Rawon Wak Talip	jalan no Jl. Pg Krembung No.22, Sidoarjo	-7.50899	112.62245	8	f
+Warung NASI RAWON	Jl. Lintas Timur, Lumajang	-8.12960	113.24606	8	f
+Klinik Pratama Rawat Inap Al-Ishlah	Desa Sendangagung, Lamongan	-6.89584	112.34142	8	
+Warung Rawon, Rames dan Pecel Bu Dewi	Jl. Muharto Tim. No.10, Malang Kota	-7.99346	112.64649	8	f
+Rawon Menjeng	Jl. Raya Sumorame No.70, RT.02/RW.09, Sidoarjo	-7.49273	112.71114	8	f
+Klinik Pratama Rawat Inap YPPI 1945	Jl. Raya Babat No.175, Lamongan	-7.10125	112.16946	8	
+Klinik Rawat Inap Nusantara	Malang Kota	-7.98412	112.63274	8	h
+Rawon khas Nganjuk	Jl. Diponegoro No.40, Nganjuk	-7.59960	111.90448	8	f
+Klinik Rawat Inap Siaga Medika	Sidoarjo	-7.51935	112.68075	8	h
+Warung Pecel dan Rawon Setan H Lutfi	Jl. Ahmad Yani, Jember	-8.17801	113.70465	8	f
+Rawon Empal Bu Enny	Jl. Kedung Cowek No.61, Surabaya	-7.24102	112.76945	8	f
+Klinik Rawat Inap dan Rumah Bersalin Mitra Keluarga Medika	Marga Kencana, Gresik	-7.32433	112.63499	8	h
+Rawon Pak Pangat	Pasar Wisata Juanda, Sidoarjo	-7.37231	112.76468	8	f
+Rawon Rasa	Jl. Raya Dukuh Kupang No.28, Surabaya	-7.28136	112.71656	8	f
+Klinik Rawat Inap Dan Rumah Bersalin Amelia	Keboan Anom, Sidoarjo	-7.39065	112.71314	8	h
+Markas Republik Rawit	Jl. Flamboyan, Lumajang	-8.20675	113.17749	8	
+Rawon Pak Waras	Jl. Mastrip Anggrek I No.1, Sidoarjo	-7.34195	112.69524	8	f
+Klinik rawat inap az-zahra	Jl. Ahmad Yani. Desa Sidomlangean Kec.Kedungpring, Lamongan	-7.19474	112.19057	8	h
+Rawon Socah Tempo Doeloe	Jl. Jend. A. Yani, Bangkalan	-7.09246	112.70665	8	f
+Toko Ibu Rawan	Bulak Rukem Timur II-J No.21 A, Surabaya	-7.23305	112.77621	8	
+Rawi Filter	Jalan Gadel Sari Praja I 7, Surabaya	-7.26725	112.67525	8	a
+Damar Rawat Luka Center	Jl. Trubus Indah No.10, Gresik	-7.04957	112.56417	8	
+Sego Pecel & Rawon Bu Yuli	Jl. Dukuh Menanggal Sel. No.8, Surabaya	-7.34339	112.72489	8	f
+Sari Rawon Probolinggo	Jalan Soekarno Hatta, Probolinggo	-7.75112	113.17233	8	f
+Rawon Setan	Jl. Raden Intan No.3, Malang Kota	-7.93298	112.65931	8	f
+Klinik Rawat Inap RATNA	Jl. Jombang No.106, Kandangan, Kediri Kabupaten	-7.75088	112.28075	8	
+Rumah Nasi Goreng & Rawon Denkoel	Jalan Prajurit Kulon 6, Mojokerto	-7.47999	112.42275	8	c
+Pangsit Mie Rawon Ncek Gundul	Jalan Soekarno-Hatta 93, Pasuruan	-7.63803	112.91259	8	f
+Klinik Rawat Jalan Rampal	Jalan Panglima Sudirman 9, Malang Kota	-7.97435	112.63814	8	h
+Rawon Bening Mbah Rining	Jl. Raya Kemlagi No.56, Mojokerto Kabupaten	-7.39679	112.37593	8	f
+Klinik Rawat Inap Nusantara	Malang	-8.13474	112.57574	8	h
+Rawon Klenteng	Jombang	-7.56920	112.34526	8	f
+Klinik Pratama Rawat Inap Jofiefa Medika Masaran Sragen	Dsn.Bendungan RT.01 Ds.Dawungan Kec.Masaran, Sragen	-7.49018	110.97064	8	h
+Rumah Rawon	Jalan Letjen Panjaitan 22, Madiun	-7.65184	111.52950	8	f
+Klinik Rawat Inap Intan Husada	Jl. Raya Jatirogo - Bojonegoro Gg. Intan No. 3, Lumutan RT 0, Tuban	-6.89930	111.67405	8	h
+Rawa Gelapan	Tulungagung	-8.12416	111.86584	7	
+Rawa Tamanindah	Bondowoso	-7.99166	113.87306	7	
+Gunung Rawung	Kota Batu	-7.78194	112.50890	7	
+Rawon sarangan	Jl. Sarangan, Malang Kota	-7.95948	112.63173	7	f
+Klinik Rawat Inap Mitra Husada Magetan	Tanjungsepreh Kel., Maospati, Magetan, Indonesia	-7.59060	111.40977	7	h
+Warung Malam Nasi Pecel & Rawon Ngaglik	Jalan S Supriadi 10, Malang	-7.98764	112.62275	7	f
+Rawon Rambi	Jl. Gajah Mada No.128, Jember	-8.20700	113.60760	7	f
+Depot Rawon Rambi	Jalan Mawar 58a, Jember	-8.16477	113.70219	7	f
+"Klinik Rawat Inap " Nurani ""	Jalan Raya Saimbang 39, Sidoarjo	-7.41899	112.67329	7	h
+Rawon Trawas	Jalan Raya Sukosari, Mojokerto Kabupaten	-7.64702	112.57937	7	
+Rawat Inap Medika Insani	Wonogiri	-7.84961	111.26873	7	
+Instalasi Rawat Inap Puskesmas Sale	Jalan Raya Jatirogo, Rembang	-6.86052	111.60196	7	h
+Rawon Ndeso Bu Mien Garon	Gg. Anggrek Jalan Garon Raya No.desa, Madiun	-7.55930	111.55482	7	f
+Rawon Tessy	Kawi Atas 50, Kecamatan Klojen	-7.97474	112.61850	7	f
+Nasi Pecel & Rawon Yu Gembrot Madiun	Rest Area Km 726B, Gresik	-7.37632	112.55276	7	f
+Klinik Utama Rawat Inap PKU Muhammadiyah	Dusun Mancilan Kauman Mojoagung, Jombang	-7.56809	112.34516	7	h
+Sugeng Rawuh	Gakunggung, Kecamatan Sukun	-7.96847	112.61263	7	f
+Warung Rawon dan Rujak	Jalan Semeru, Malang	-7.97632	112.62829	7	f
+Rawon Bang Pray	Jl. Wilis, Kecamatan Klojen	-7.97259	112.62051	7	f
+Rawon Nguling	Rest Area KM 26, Sidoarjo	-7.42591	112.69394	7	f
+Rawon AFF Pandaan CitraLand	PJFV+RRW, Taman Puspa Utara Sambikerep, Made, Kec. Sambikere, Kecamatan Sambikerep	-7.27539	112.64458	7	f
+Rawon Gusti	Ruko Citraland Surabaya, Jl. Taman Internasional No.A6, Samb, Kecamatan Sambikerep	-7.28556	112.65245	7	f
+Shijima Raw	Pakuwon Mall, Surabaya	-7.28821	112.67661	7	f
+Soto Ayam & Rawon Cak Naim	Jl. Sumber Mulyo No.1, RW.17, Gundih, Kec. Bubutan, Surabaya, Kecamatan Bubutan	-7.24540	112.72673	7	f
+Depot Rawon MM Malang	Jl. Kartini, Tegalsari	-7.27969	112.73911	7	f
+Rawon Abah Pangat	Jl Baliwerti 20, Kecamatan Bubutan	-7.25538	112.73512	7	f
+Warung Rawon H. Suparan	Jl. Raya Lidah Wetan No. 41, Surabaya	-7.30603	112.66156	7	f
+Rawon Mojopahit - H. Moch. Basuni	Jl. Mojopahit No. 1, Sidoarjo	-7.46330	112.71712	7	f
+Depot Rawon Malang MM	Jl. R.A. Kartini No. 139, Kecamatan Tegalsari	-7.27859	112.73199	7	f
+Rawon Pajajaran Srikandi	Jl. Kedungdoro No. 22A, Kecamatan Sawahan	-7.25980	112.73199	7	f
+Unit Rawat Jalan Rsal	gadung, Wonokromo	-7.30803	112.73750	7	
+Rawon Malang "MMM"	JL. Embong Kemiri, Ruko Taman Kayun 46-E, Surabaya	-7.27016	112.74675	7	f
+Depot Rawon bu Ary	Jl. Kutisari Utara No.47, Kutisari, Kec. Tenggilis Mejoyo, S, Kecamatan Tenggilis Mejoyo	-7.33320	112.74825	7	f
+Apotek Unit Rawat Jalan RSAL Dr. Ramelan	Jl. Gadung No. 1, Surabaya	-7.30856	112.73793	7	h
+Rumah Makan Rawon Nguling	Jalan Raya Tambakrejo No. 75, Probolinggo	-7.71813	113.08172	7	f
+MMMUNIR CARE (Spesialis Rawat Luka, Khitan dan Hipnoterapi)	lingkungan Sukorejo rt03 rw01 kec Sutojayan kabupaten BLITAR, Kecamatan Sutojayan	-8.17258	112.23371	7	
+Warung Nasi Pecel Dan Rawon Buwiwik Lampukuning, Tanggulkulon	JALAN PB SUDIRMAN NO.125, RT002/RW003, KRAJAN, DESA TANGGULK, Jember	-8.15891	113.44582	7	f
+Tahu Campur dan Rawon Telon - Wagir	Jalan Parangargo No. 47, Malang	-8.00644	112.58865	7	f
+Warung Rawon Gragal	Jalan Brawijaya, Kediri	-7.81448	112.01159	7	f
+Klinik Rawat Inap Sam Medika	Tulungagung	-8.19407	111.97181	7	h
+Klinik Rawat Inap Solo Peduli	Gendingan, Jl. Petir, RT.01/RW.14, Surakarta	-7.56189	110.85052	7	
+Klinik Pratama Rawat Inap Harapan Baru	dsn. Panderejo No.002/009, Karanganyar	-7.64969	111.04851	7	h
+Klinik Rawat Inap Pratama Surya Medika	Jalan Raya Lamongan-Mantup, desa Pelang , Kembangbahu, Lamon	-7.11417	112.42518	7	h
+Klinik Rawat Inap Dr Aliya	Sumber, RT.03/RW.01, Blitar	-8.04130	112.24316	7	h
+Klinik Rawat Inap Ampel Sehat	Jember	-8.34958	113.54239	7	h
+Kedung Rawe Jaya	Jalan Raya Sugio, Lamongan	-7.14750	112.24272	7	
+Klinik Utama Rawat Jalan Estining	Jl. Kh. Wachid Hasyim No.137, Pasuruan	-7.64547	112.90414	7	
+Klining Rawat Inap Prima Husada	Torongrejo Junrejo, Batu	-7.88465	112.55305	7	h
+Klinik rawat inap asy syifa warukulon	Jl. Raya Gresik - Babat No.45, Lamongan	-7.09637	112.27969	7	h
+Ugd Rawat Inap Puskesmas Sempu	Banyuwangi	-8.31255	114.14749	7	h
+Rawon Mbah R1	Jalan Mauni 42, Kediri	-7.82866	112.03538	7	f
+Rawon dan Pecel Arum Dhalu	Jalan Rungkut Asri Utara, Surabaya	-7.32297	112.77238	7	f
+Rawon Sinto	Jalan Raya Dringu 34, Probolinggo	-7.76204	113.23560	7	f
+Rawa Akbar Temulus Mejobo Kudus	Temulus, Kudus	-6.84801	110.89516	7	f
+Klinik Rawat Inap Shita Medical Clinic	Jalan Joyo Agung 3, Malang Kota	-7.93970	112.59318	7	
+Ar Rawiyah-Yasar	Kabupaten Sumenep	-7.01667	113.86700	7	
+Pecel Rawon Mbak Jujuk	Gajahmada Pertigaan Ex-Plaza, Sidoarjo	-7.45148	112.71790	7	f
+Rawon Ngelom	Jl. Raya Ngelom No.366, Sidoarjo	-7.34588	112.69170	7	f
+UPT Puskesmas Tumpang (Rawat Jalan)	Jl. Setiawan No.227, Malang Kabupaten	-8.00827	112.76131	7	h
+Klinik Pratama Rawat Inap Muhammadiyah Siti Fatimah	Jl. Jend A. Yani No.34A, Kediri Kabupaten	-7.76539	112.19642	7	
+Rawon PAK DI Sejak 1955	Jl. Gubernur Suryo No.31, Gresik	-7.15077	112.64568	7	f
+Danau Rawa Pening	Jalan Danau Rawa Pening Dalam 2 H6D, Malang	-7.97685	112.66858	7	
+Gedung Rawat Inap RS Astrini	Pancuran Kaliancar Selogiri, Wonogiri	-7.79286	110.90801	7	h
+Gunung Rawa	Pati	-6.74254	111.01762	7	
+Nasi Pecel dan Rawon Blitar	Jl. Raya Kalijaten, Sidoarjo	-7.35104	112.69158	7	f
+UGD Rawat Inap Puskesmas Mojolaban	Jl. Pramuka No.54, Sukoharjo	-7.60367	110.86573	7	h
+Klinik Pratama Rawat Inap Warno Husada	Jl. Jakenan Winong, Pati	-6.79444	111.10412	7	
+R.M. Rawon Nguling•Raya Tambakrejo,Tongas-Probolinggo	Nguling, Probolinggo	-7.71801	113.08179	7	f
+Rawon Lundug	Jl. Terusan Kesatrian, Malang Kota	-7.97761	112.64332	7	f
+Klinik Rawat Inap Sahara	Pasuruan	-7.67140	112.88389	7	
+Klinik Pratama Rawat Jalan Satria Medika	Jalan Sidoharjo 2, Wonogiri	-7.82291	111.06469	7	h
+Depot Asih Rawon SHEN Asli	Jl. Veteran No.17, Pasuruan	-7.64639	112.91655	7	f
+Depot Rawon Rambi	Jalan Mawar 58a, Jember	-8.16079	113.70506	7	f
+Klinik Rawat Inap Permata Gading Watu	Gresik	-7.27520	112.55578	7	h
+Sugeng rawuh cloth	Gg marhaban, desa gondang legi, prambon, Nganjuk	-7.75496	112.01273	7	
+Wahana Dukuh Setro Rawasan	Jl. Dukuh Setro Rawasan No.6, Surabaya	-7.23384	112.77784	7	
+De Rawon	Jl. Jend. Sudirman VII Perum. Taman Jenggala No.21, Sidoarjo	-7.46901	112.71442	7	f
+Klinik Pratama Rawat Inap Dokterku	Jl. Perumahan Taman Gading No.7 Blk A6, Jember	-8.20099	113.70033	6	
+Warung Rawon Madura Hj. Sri	Jl. Raya Tanah Merah, Bangkalan	-7.08812	112.88437	6	f
+Klinik Rawat Inap Global Sarana Medika	gunung jati, Malang Kabupaten	-8.21567	112.75626	6	
+"Gado-Gado & Nasi Rawon "Ibu Zaini""	Jalan Residen Pamuji 27, Mojokerto	-7.46554	112.43624	6	f
+Warung rawon ebes	Jl. Tidar No.136, Jember	-8.17128	113.72874	6	f
+Rawon Nguling	Jalan Kutai 34, Surabaya	-7.29450	112.73119	6	f
+Nasi Rawon & Nasi Pecel	jl. Raya Wendit, Malang	-7.95170	112.67252	6	f
+Warung Rawon Pecel Bu Yayuk	Malang Kota	-7.97866	112.66152	6	f
+Warung Rawon Lumintu	Dsn. Karasan RT 02/RW 02, Ds. Waruktengah, Kec. Pangkur, Kab	-7.48451	111.52087	6	
+Rawon & Pecel Jawara	Pasar Tambakboyo, Tuban	-6.79294	111.89848	6	f
+Rawon & Pecel Jawara	Pasar Tambakboyo, Tuban	-6.80295	111.84537	6	f
+Warung Rawon Subedo	Jl. Simo Magersari No.34, Surabaya	-7.26814	112.71347	6	f
+"Warung Ijo "Rawon Simo""	Jalan Banyu Urip depan Pasar Simo Gunung, Surabaya	-7.26834	112.71364	6	f
+Sop Buntut Dan Rawon Buntut Arum Dalu	Jl. Raya Pabean Jl. Raya Sedati Agung No.71, Sidoarjo	-7.38035	112.76212	6	f
+Klinik Rawat Inap Driyorejo RSPG	Legundi Km 05, Gresik	-7.38403	112.57575	6	h
+Sugeng Rawuh	Jalan Raya Pacing Mojokerto, Mojokerto Kabupaten	-7.49730	112.47878	6	f
+Pecel Kriuk Dan Rawon Bu Lili	Pinggir Kali, Jl. Raya Darmo Harapan, Surabaya	-7.26498	112.68764	6	f
+Klinik Rawat Inap Mugi Saras	Jl. Bolowono No.88, Kediri Kabupaten	-7.70514	112.12477	6	h
+Rawon Pas Miagan	Jalan Raya Veteran / Jalan Raya Mojoagung No. 421, Jombang	-7.56982	112.35439	6	f
+Rawa Bir	Banyuwangi	-8.62333	114.15222	6	
+Rumah Khitan dan Rawat Luka Ganesha	Perum Kembangan regency Blk. B No.30, Gresik	-7.17699	112.61053	6	h
+Rawa Bening	Tulungagung	-8.19167	111.82138	6	
+Klinik Rawat Inap Pratama NU Talok	Malang Kabupaten	-8.19248	112.69394	6	h
+Warung Kuning Rawon Abah Jin	Jl. Raya Bulu Agung, Pasuruan	-7.74175	112.72838	6	f
+Klinik Rawat Inap Kusuma Husada	Jl. Raya Bendorejo, Malang Kabupaten	-7.86499	112.37793	6	h
+Klinik Rawat Inap Adi Rahayu	Jalan Raya, Ngawi	-7.50986	111.51322	6	h
+Rawon & Soto Bu Wolo	Unnamed Road, pasar besar, Madiun	-7.63454	111.51920	6	f
+Pecel Rawon Pojok Jethaan	kauman, Tulungagung	-8.06009	111.86459	6	f
+Klinik Rawat Inap Sultan Sahid Jaya	Jl. Randupitu-Gunung Gangsir No.62, Pasuruan	-7.58055	112.72561	6	h
+Rawon Ikhlas Bu Darmo	Jl. Mt. Haryono No.102, Probolinggo	-7.74621	113.22361	6	f
+Rawon Setan Sidoarjo	Jalan Gajah Mada, Sidoarjo	-7.45485	112.71611	6	f
+Rumah Makan Pecel Rawon Ayu	Banyuwangi	-8.22620	114.38422	6	f
+Rawon Nguling	jl.Taman Surya Agung, Sidoarjo	-7.35120	112.72414	6	f
+Tahu Campur & Rawon Medayu	Dasyi Jaya Motor, Jl. Raya Pandugo No.44, Surabaya	-7.32208	112.78454	6	f
+Rawon Abah Pangat	Jl. Raya Sedati Gede, Sidoarjo	-7.37194	112.76382	6	f
+Rawon rahayu	Sumber pucung, Malang Kabupaten	-8.15619	112.47782	6	f
+Rawon Ayam 25	Jalan Slamet Wardoyo 12, Lumajang	-8.13486	113.21290	6	f
+Pecel Rawon Lodeh Buk Karmiyati Anggur	Jl. Anggur, Malang Kota	-7.98092	112.61330	6	f
+Warung Bu Mar Nasi Campur Krengsengan Rawon	Jl. Wiratno No.21 A, Surabaya	-7.25026	112.79259	6	f
+Rawon Ndeso Bu Mien Garon	Jl.Garon Raya, Madiun	-7.60916	111.52872	6	f
+Instalasi rawat jalan RSIM SUMBERREJO	Jl. Nasional 20, Bojonegoro	-7.17592	112.00471	6	h
+Poli Rawat Jalan RSUD Dr H Koesnadi	Jl. Khairil Anwar No.175b, Bondowoso	-7.91806	113.81446	6	h
+Gudang Fitri Rawit	Jalan Banyuwangi, Jember	-8.18874	113.88342	6	
+Rumah Makan Rawon Nguling	Ruko G Walk A5, CitraLand, Surabaya	-7.28636	112.65601	6	f
+Rawon Sawunggaling	Jl. Banurejo depan stasiun No.47, Malang Kabupaten	-8.13213	112.57310	5	f
+Warung Makan Rawon Pak Brengos	Jl. Pemuda, Rembang	-6.71107	111.34184	5	f
+Warung Rawon Pak Min	Dusun Pakel, Malang Kabupaten	-8.15664	112.47923	5	f
+Bangsal bobo 2 ruang rawat anak	Rsud Dr. Soetomo Surabaya	-7.26694	112.75925	5	h
+Klinik Rawat Inap Cakra Husada	Jalan Turen 28, Malang Kabupaten	-8.17627	112.68423	5	h
+Setro rawasan	Jl. Dukuh Setro Rawasan VI No.6A, Surabaya	-7.23623	112.77609	5	
+Wisata Rawa Indah Almour	Area Sawah/Kebun Alassumur Pujer	-7.97728	113.88879	5	
+Warung Nasi Pecel dan Rawon Khas Madiun Terminal Krian	Krian, Sidoarjo	-7.41159	112.58312	5	f
+Rawon Suwir & Pecel Blitar	Jalan Raya Taruna, Sidoarjo	-7.36859	112.70965	5	f
+Rawon Nguling, Pasuruan	Jl. Raya Nguling, Pasuruan - Jawa Timur	-7.71562	113.04733	5	f
+Wisata Rawa Indah Almour	Area Sawah/Kebun Alassumur Pujer	-7.99163	113.87314	5	
+Klinik Rawat Inap Pratama Ibu Hawa	jalan, Kediri Kabupaten	-7.94015	111.95018	5	h
+Rawon Rosobo	Alun-Alun Mojoagung, Kediri	-7.81026	112.00880	5	f
+Dukuh Setro Rawasan	Dukuh Setro Rawasan VII/14, Surabaya	-7.23668	112.77633	5	
+Rawon Sakinah	Jalan RA Kartini 80, Pasuruan	-7.60906	112.80274	5	f
+Rawa Tirta	Jl. Rawa Tirta, Probolinggo Kabupaten	-7.83810	113.23692	5	f
+Rawon Saminah	Food Fest, Jl. Balaikota No.31 Stand No.6, Pasuruan	-7.64321	112.91100	5	f
+Rawon Murni Sambal Ijo	Jalan Nongko Jajar, Pasuruan	-7.89580	112.82133	5	f
+Ruang Rawat Inap Wijayakusuma RS. dr. Soedono	Madiun, Jalan Pahlawan 38	-7.62608	111.52430	5	h
+Warung Cabe Rawit	Jl. Perintis Kemerdekaan No.113, Kediri Kota	-7.84000	112.01578	5	f
+Nasi Pecel & Rawon Ning Tina	Jl. KH Ahmad Dahlan No.52, RT.03/RW.01, Sidoarjo	-7.50432	112.71386	5	f
+Klinik Rawat Jalan	Malang Kabupaten	-7.96057	112.72201	5	h
+Rawon Mojopahit	Jl. Mojopahit No.5, Sidoarjo	-7.46022	112.71764	5	f
+Rawi	Kejayan	-7.76452	112.79720	5	
+Rawon Iga Barokah Mojosari	Mojokerto	-7.53070	112.54321	5	f
+D'Rawoeng Resto and Cafe	Malang Town Square	-7.95676	112.61858	5	c
+Warung Soponyono - Rawon	Jl. KH Mukmin No.75, Sidoarjo	-7.45974	112.71387	5	f
+Soto & Rawon Mbak Sut	Madiun	-7.63511	111.52612	5	f
+Rawis Sangkar Jati Surabaya	Jalan Ikan Mungsing IX 30, Surabaya	-7.22846	112.72531	5	
+WA 0823 1009 1041 Alamat Jual Black Jam Original Raw Online di Surabay	Jalan Ngagel Jaya Selatan 41, Surabaya	-7.29298	112.75208	5	
+Angkringan Sugeng Rawuh	Jl. Raya Lontar No.212, Surabaya	-7.28329	112.66424	5	c
+Rawon Tessy	Jalan Truno Joyo, Malang Kabupaten	-7.85593	112.48571	5	f
+Nasi Pecel Rawon Bu City	Jl. Dharmawangsa No.51, Surabaya	-7.27516	112.75625	5	f
+Pecel Ponorogo & Rawon Bu Pardi Djojo	Nginden kota Gg. Bengkok I, Surabaya	-7.29849	112.76031	5	f
+RAWAT LUKA Madiun	Jalan Tuntang 1, Madiun	-7.64812	111.52078	5	h
+Depot Rawon Pak Pono	Jl. Kahuripan, RT.14/RW.5, Sidoarjo	-7.46534	112.71707	5	f
+Madu Randu JK Raw Honey	Jl kenongo dusun kolak selatan desa wonorejo kec ngadiluwih, Kediri	-7.86865	112.00122	5	
+Warung Nasi Rawon Mbak Ten	Jl. Borobudur No.34, Malang Kota	-7.94082	112.64032	5	f
+Makam Islam Rawa 05	Jl. Brigjend Katamso, Sidoarjo	-7.35101	112.73563	5	
+Rawon Iga Barokah Mojosari	Mojokerto	-7.52281	112.55678	5	f
+Tulus Care Center - Tcc - Pusat Rawat Luka & Sunat Tidak Sakit Blitar	Blitar	-8.08273	112.33578	5	h
+Klinik Rawat Inap Mitra Bunda	Jl. A. Yani No.51, Malang Kabupaten	-8.19792	112.73102	5	
+Instalasi Rawat Darurat	RSUD dr. Iskak, Tulungagung	-8.04889	111.93102	5	
+Cafe Cabe Rawit	Jl. Janti Bar, Malang Kota	-8.00274	112.62567	5	c
+Pondok Rawat Luka, Khitan Modern & Bersalin Bidan	Pengalangan, Gresik	-7.27744	112.62711	5	h
+Warung Nasi Rawon Bu Lurah	Jl. Ps. Baru Porong, Sidoarjo	-7.53985	112.69754	5	f
+Rawon Amanah	Jl. St. Barat No.66, Pasuruan	-7.63824	112.91015	5	f
+Rawa Indah	Jl. Gambangrejo, RT.04/RW.05, Kudus	-6.84623	110.86816	5	f
+RM Rawon Sinto	Dringu Probolinggo	-7.76667	113.24130	5	f
+Spesial pecel,Rawon ,campur	Jl. Manukan Tama, Surabaya	-7.26838	112.66578	5	f
+Rawon Bu Ida	Jl. Soekarno Hatta No.73, Pasuruan	-7.63947	112.91054	5	f
+Warung Nasi Rawon Bu Solikah	desa, RT.23/RW.06, Sidoarjo	-7.46387	112.70721	5	f
+Warung Rawon Taawun	Nguling, Pasuruan	-7.70245	112.98586	5	f
+Rawon Lepek	Jl. Ketapang Sel. No.5F, Blora	-7.14522	111.59684	5	f
+Bakso Rawit	Mojokerto Kabupaten	-7.68292	112.54194	5	f

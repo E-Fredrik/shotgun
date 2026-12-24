@@ -1,0 +1,418 @@
+KFC Sidoarjo	Surabaya - Gempol Toll Rd No.KM. 26, Sidoarjo	-7.42572	112.69336	9	f
+Aston Sidoarjo City Hotel & Conference Center	Jl. Kahuripan Raya No.14, Sidoarjo	-7.43505	112.69441	9	
+Starbucks	Jl. Tol Surabaya Gempol Km 26 Surabaya, Jawa Timur, Sidoarjo	-7.42614	112.69338	9	c
+Pawon Undangan	Ds. Sidokepung, RT.30/RW.07, Sidoarjo	-7.42568	112.69517	9	
+HMS motor injeksi sidoarjo	Jl. Sarirogo, Sidoarjo	-7.43262	112.68136	9	
+Bebek Kahuripan	Ruko Boulevard, Jl. Kahuripan Raya No.27, Sidoarjo	-7.43979	112.69564	9	f
+Heritage of Handayani	Kahuripan Raya Kav 27A, Jati, Sidoarjo	-7.43446	112.69448	9	f
+ITICM Sidoarjo	Sidoarjo	-7.43028	112.68115	9	
+Wedangan Joglo Sumput	Depan Lapangan Bola, Jl. Balai 08, RW.03, Sidoarjo	-7.43415	112.68761	9	f
+Indomaret Rest Area	Surabaya - Gempol Toll Rd, Sidoarjo	-7.42653	112.69437	9	c
+Perumahan CitraGarden Sidoarjo	Perumahan Citra Garden, Veranda E1 No.01, Sidoarjo	-7.43730	112.69855	9	
+Warmindo Mie Betari	Jalan Raya Ental Sewu 10, Sidoarjo	-7.43576	112.69958	9	f
+Insan Cendekia Mandiri Boarding School	Jl. Sarirogo, Sukodono, Sidoarjo	-7.43052	112.68270	9	
+Orphanage NURUL FATH	Perumahan Oma Pesona Buduran Blok I1 No.1, Sidoarjo	-7.42692	112.69746	9	
+Masjid Baitul Makmur	PERUM CITRA CITY RESIDENCE SARIROGO, AREA FASUM BLOK AB, Jl., Sidoarjo	-7.42690	112.68353	9	m
+PT Pelangi Artha Anugrah	Central Business Kahuripan Nirwana Monroe No. 26, Jl. Kahuri, Sidoarjo	-7.43299	112.69296	9	
+STMJ Majun	Jalan Raya Jl. Sarirogo No.8, Sidoarjo	-7.42624	112.68127	9	c
+ASKA Peraga Sidoarjo	Jalan Raya Anggaswangi 11, Sidoarjo	-7.42183	112.68330	9	
+Toko Daging Cak AMA	Jalan Sarirogo, Ruko Citra City Residence Blok R-21, Sidoarjo	-7.42639	112.68148	9	f
+Apotek Medbox	Kahuripan Nirwana Village Ruko Monroe No.53, Sidoarjo	-7.43229	112.69269	9	h
+LBB Bina Siswa -Sidoarjo	Jalan Perum Istana Mentari E1/36, Sidoarjo	-7.43944	112.68623	9	
+SMP Negeri 2 Buduran	Jl. Mlaten Jl. Raya Sido Kepung No.2, RT.24/RW.06, Sidoarjo	-7.42379	112.69763	9	
+Soto Madura Wawan	Rest Area Km 754, Sidoarjo	-7.42644	112.69434	9	f
+Warnawarni Petshop	Ruko Oma Pesona No.A1/15, Sidoarjo	-7.42392	112.69868	9	
+Komunitas Informatika Sekolah ICM	Jalan Raya Sarirogo 1, Sidoarjo	-7.43050	112.68183	9	
+Prospero Apartemen1sidoarjo Taman sari Wika gedung	jl.kahuripan nirwana sidoarjo	-7.43906	112.69376	9	
+Graha Alqur'aniyah	Graha Al-Qur'aniyah Sidoarjo, Perum Perum Magersari Permai A	-7.43862	112.69827	9	
+Nuansa Bahari Asri Tour and Travel	Jl. Cemeng Bakalan No.66, Sidoarjo	-7.43914	112.68240	9	
+Alfamart	Jalan Raya Sarirogo, Ruko Citra City Residence, Sari Rogo, K	-7.43560	112.68262	9	s
+Tamansari Prospero Apartment	Jl. Kahuripan Raya No.KAV. 25, Sidoarjo	-7.43308	112.69401	9	
+Circle K	Surabaya - Gempol Toll Rd No.26, Sidoarjo	-7.42594	112.69437	9	s
+Sanggar Senam Gendhis	Jalan Perum Oma Pesona 4, Sidoarjo	-7.42626	112.69629	9	
+Desa Sumput	jl.Balai desa no:230, Sidoarjo	-7.43480	112.68388	9	
+SMK YPM 8 Sidoarjo	Jalan Raya Sarirogo 481, Sidoarjo	-7.42340	112.68018	9	
+Kopakopi Sarirogo	Jl. Sarirogo, RT.21/RW.5, Sidoarjo	-7.42484	112.68131	9	c
+Taman Puspa Anggaswangi i2/16	Jl. Taman Puspa Anggaswangi, Sidoarjo	-7.42064	112.68930	9	
+Taman Puspa Anggaswangi Sukodono	Perum Taman Puspa Anggaswangi Sukodono, Sidoarjo	-7.42283	112.68737	9	
+Masjid Al-Barokah Wahyu	Jl. Wahyu Taman Sarirogo, Sidoarjo	-7.42996	112.68533	9	m
+Pondok Jati	Perumahan Pondok Jati Blok CG 01, Sidoarjo	-7.43884	112.69868	9	
+SMP YPM 7 Sarirogo	SMP YPM 7, Jl. Sarirogo, Sidoarjo	-7.42330	112.68114	9	
+Allure Hidupmu	Malang	-7.43933	112.68266	9	
+TPQ Nurul Fath	Perumahan Oma Pesona No.07 Blok H2, Sidoarjo	-7.42648	112.69827	9	
+Mie Sultan Sidoarjo	Jl. Sarirogo No.26, Sidoarjo	-7.42728	112.68143	9	f
+Mitra Samira Travel Sidoarjo	Jl. Istana Mentari Regency No.33 Blk B5, Sidoarjo	-7.43975	112.68694	9	
+Distributor Coolbox, Keranjang dan Container Plastik CV Arkha Bangun S	oma pesona buduran, Jl. Raya Perum Blk. G No.1 No.2, Sidoarjo	-7.42581	112.69616	9	
+Gloriosa Beauty Salon	Pondok Nirwana Anggaswangi Cluster Gloriosa Blok G-39, Sidoarjo	-7.42068	112.68356	9	
+Kedai D'Pom	Jl. Sarirogo No.1, RT.20/RW.5, Sidoarjo	-7.42904	112.68114	9	c
+Hadi & Yuriza Associates	cluster fiorenza, Jl. Citra Garden No.19 blok F, Sidoarjo	-7.43091	112.69457	9	
+Masjid Al Hidayah	Jalan Oma Pesona Blk. EIII No.32, Sidoarjo	-7.42499	112.69628	9	m
+GRAND SALT Village Sidoarjo	Sari Rogo Kel., Sidoarjo, Indonesia	-7.42872	112.68033	9	
+Rumah Khitan Sarirogo	Perum Taman Puspa No.1 Blok D1, RT.21/RW.05, Sidoarjo	-7.42607	112.68412	9	
+GBI Abdiel Sidoarjo	Ruko Monroe Grove, perumahan kahuripan ruko monroe, Sidoarjo	-7.43107	112.69228	9	m
+Raya Service Center	Perum, Jl. Kahuripan Nirwana Blok AA VII No.2, Sidoarjo	-7.43954	112.69276	9	
+Surabaya Patata	Rest Area KM 25, Sidoarjo	-7.42566	112.69438	9	f
+Dompet Al-Qur'an Indonesia	Citra City Residence 28, Sidoarjo	-7.42673	112.68478	9	
+Soerabaja Cafe	Outlet Lv Rest Area K, Jalan Tol Surabaya Gempol 26, Sidoarjo	-7.42585	112.69383	9	c
+AKA Trans	Jl. Raya Entalsewu No.13, Sidoarjo	-7.43549	112.69981	9	
+Hiromi Aesthetic Clinic	Jalan Kahuripan Raya 14, Sidoarjo	-7.43502	112.69424	9	
+Klinik Pratama DKT 02	Jalan Raya Sumput Sumput Kec. Sidoarjo	-7.43421	112.68196	9	h
+Undangan Murah Sidoarjo	Jl. Raya Luwung Sarirogo No.9, Sidoarjo	-7.42283	112.68103	9	
+Stainim Sidoarjo	Jalan Raya Sarirogo 1, Sidoarjo	-7.43051	112.68188	9	
+Soto Kudus Pak No	Jl. Raya Entalsewu, Sidoarjo	-7.43783	112.69976	9	f
+Kedai Kwek Kwek duckland	Jalan Raya Sarirogo 9, Sidoarjo	-7.42613	112.68127	9	f
+Meow Meow Cats Health Care	27 no 29, Perum Kahuripan Nirwana Blk. CA, Sidoarjo	-7.43557	112.68633	9	
+Warung bakso tulang iga	Jalan Buduran RK/8, Sidoarjo	-7.43719	112.69726	9	f
+GRAND SALT Village Sidoarjo	jalan sarirogo sidoarjo	-7.43028	112.68115	9	
+Temen Santuyy Sidoarjo	Ruko Boulevard, Jl. Kahuripan Raya No.29, Sidoarjo	-7.43969	112.69553	9	
+Warkop Petal	Jll. Dusun Mlaten, Buduran Sidoarjo	-7.42759	112.69864	8	c
+Angkringan NADZAR	Jl. Sarirogo No.9, Sidoarjo	-7.42613	112.68128	8	c
+Agen Snack Alfa	Jalan Perum Kahuripan Nirwana 11, Sidoarjo	-7.43539	112.69197	8	f
+Zalfa Bouquet Sidoarjo	Jl. Arumdalu Sidoarjo, RT.11/RW..06	-7.42359	112.68711	8	
+Distro gallery Trendshop sidoarjo	Ruko Oma pesona buduran No.A17-18, Sidoarjo	-7.42393	112.69871	8	
+Yakin Safety	Jl. Kahuripan Raya No.53, Sidoarjo	-7.43895	112.69545	8	
+Masjid Sukri Adenan	Wijaya Sentosa.PT, Desa, Sidoarjo	-7.42201	112.69858	8	m
+Bike Burger Citra Garden	Sidoarjo	-7.43261	112.69595	8	f
+Putra Wijaya Tours Rental Car Sidoarjo	Jalan Kweni 2, Sidoarjo	-7.42138	112.68382	8	
+Warkop Yuk Lah	Jl. Putra Bangsa, Sidoarjo	-7.42256	112.68616	8	c
+Kampoeng Kopi	Jalan Raya, RT.8/RW.3, Sidoarjo	-7.43460	112.68494	8	c
+Gita Orlin Boutique	Perumahan Citra Garden Blok B.5-6, Sidoarjo	-7.43718	112.69894	8	
+Yarzuku Optik	Perum Kahuripan Nirwana Ca raya no 11, Sidoarjo	-7.43422	112.68925	8	s
+Ruang Kopi Sidoarjo	Ruko Boulevard, Jl. Kahuripan Nirwana Jl. Babatan Raya No.36, Sidoarjo	-7.43935	112.69551	8	c
+HD & Associates Advocates-Tax Lawyer-Consultant	Perumahan Kahuripan Nirwana 1, Sidoarjo	-7.43552	112.69228	8	
+Mge Elektronik Sukodono	Jalan Raya Anggaswangi 1, Sidoarjo	-7.42298	112.68649	8	
+Warkop Kimcil	Jl. Raya Sumput No.16, Sidoarjo	-7.43983	112.68318	8	c
+Otomotif offroad 4x4	Jalan Kahuripan Raya 3, Sidoarjo	-7.43125	112.68995	8	
+M'bakul Sugarglider	WTC e Mall Lantai 5 R.5023, whatapp. 0811 3545 511 - 0877 03, Sidoarjo	-7.43704	112.69074	8	
+Apartemen prospero sidoarjo	Perumahan Kahuripan Nirwana, Sidoarjo	-7.43539	112.69197	8	
+Agfa Kuliner	Perumahan Kahuripan Nirwana 16, Sidoarjo	-7.43341	112.69212	8	f
+Demotif Studio	Perumahan Citra Garden D8 No.20, Sidoarjo	-7.43105	112.69572	8	
+PT. Panca Pilar Hutama	Perumahan Jl. Kahuripan Nirwana Village No.1 Blok BA2, Sidoarjo	-7.43694	112.69263	8	
+Sewa Laptop Sidoarjo - CV Putra Wijaya	Jalan Raya Anggaswangi 11, Sidoarjo	-7.42020	112.68400	8	
+Dk Autowork Engine Performance	Jl. Putra Bangsa, Sidoarjo	-7.42163	112.68488	8	
+Konveksi Sidoarjo Vido Garment	Kahuripan Nirwana Monroe no 26, Jalan Kahuripan Raya, sidoarjo	-7.43281	112.69292	8	
+Paskul	Kahuripan nirwana, Sidoarjo	-7.43934	112.69623	8	c
+kaoskaoz	Jalan Perum Kahuripan Nirwana 25, Sidoarjo	-7.43621	112.69450	8	
+WatasA (Wahyu Taman Sarirogo)	Sidoarjo	-7.43158	112.68496	8	
+Tamansari Prospero Apartemen	Jalan Kahuripan Raya 25, Sidoarjo	-7.43953	112.69592	8	
+Apartemen prospero tamansari kahuripan	Sidoarjo	-7.43505	112.69109	8	
+MINU Sumput Sidoarjo	Jalan Kahuripan Raya 3, Sidoarjo	-7.43125	112.68995	8	
+Zaluna Collection	Jalan Raya Luwung No. 04, Sarirogo, Sidoarjo	-7.42277	112.68096	8	
+Apartemen prospero tamansari kahuripan	Sidoarjo	-7.43221	112.69156	8	
+Sarirogo Motor	Taman Puspa Sarirogo A1 No. 4, Sidoarjo	-7.42541	112.68252	8	
+Toko Sprei Sidoarjo	Perumahan COMFEED Blok A-2Entalsewu RT. 10 RW. 03, Sidoarjo	-7.43184	112.69880	8	
+Kawulo Gusti	Oma Pesona Buduran No.G2/20, Sidoarjo	-7.42651	112.69675	8	s
+Apotek Kimia Farma Kahuripan	Jalan Kahuripan Raya 14, Sidoarjo	-7.43881	112.69530	8	h
+Dr. Gloss Detailing	Ruko Citra City, Jl. Sarirogo No.30 Blok R, Sidoarjo	-7.42679	112.68147	8	
+RS Siti Khadijah Sepanjang	Sepanjang, Sidoarjo	-7.43855	112.68291	8	h
+Pink Gallery	Perum. Wahyu Taman Sarirogo blok X no 11, Sidoarjo	-7.43189	112.68378	8	
+Perum Citra Oma Pesona Buduran	Jalan Raya Sido Kepung, Sidoarjo	-7.42538	112.69742	8	
+Bakso Sapi Ceria	Jalan Raya Jade Ville 2, Sidoarjo	-7.42944	112.69904	8	f
+Masjid Fauzie Al Muttaqy	Jl. Perum Kahuripan Nirwana Village Blok CA Raya No. 13, Sidoarjo	-7.43392	112.68929	8	m
+Toko Kaos Polos Jaler Store	Kahuripan Nirwana Blok C Raya No.78, Sidoarjo	-7.43690	112.68587	8	
+Allia Tour Sidoarjo	Jalan Taman Aloha 3 10, Sidoarjo	-7.42353	112.68732	8	
+DjokoBirdfarm Cunsultan Breeding	Jalan Wahyu Taman Sarirogo 4, Sidoarjo	-7.43183	112.68204	8	
+SPBU Pertamina Pasti Pas	Outlet Lv Rest Area K, Jalan Tol Surabaya Gempol 26, Sidoarjo	-7.42630	112.69374	7	g
+Warkop Ww Sarirogo	Warkop WW Sarirogo, Sidoarjo	-7.42591	112.68118	7	c
+Rumah Aqiqah Mandiri	Jalan Raya Sarirogo 1, Sidoarjo	-7.43017	112.68143	7	
+Rest Area KM-26 Tol Sidoarjo - Porong	Sidoarjo	-7.42620	112.69377	7	p
+Kaca film Sidoarjo/Surabaya	Jalan Arumdalu Sidoarjo 16	-7.42438	112.68750	7	
+Royal Gaming Sarirogo	Citra City Residence 20, Sidoarjo	-7.42638	112.68152	7	
+K Broo Family Karaoke	Grof Jl. Kahuripan Nirwana No.1, Sidoarjo	-7.43464	112.69417	7	
+Bebek Omah Sri	Ruko Boulevard, Jl. Kahuripan Raya No.25, Sidoarjo	-7.43983	112.69569	7	f
+Whulyan Dressmaker	Perumahan Taman Puspa Anggaswara O1/8, Sidoarjo	-7.42006	112.68903	7	
+Surya jajan pasar Sidoarjo	Desa Cemeng bakalan RT 11 rw2 Sidoarjo	-7.43900	112.68240	7	
+Buku Yasin Murah	Jalan Asoka 3 11, Sidoarjo	-7.42859	112.69833	7	
+Cafe changkru01	Perumahan Kahuripan Nirwana 16, Sidoarjo	-7.43142	112.68996	7	c
+Es Teh Istimewa Kajaba Sumput	Jalan Raya Sumput RT. 3 RW. 2 no. 90, Kecamatan Sidoarjo	-7.43764	112.68288	7	c
+Bengkel Tiara	Jalan Sarirogo, Kecamatan Sidoarjo	-7.43586	112.68263	7	
+Muara Bagus Pratama	Jalan Perum Istana Mentari 22, Sidoarjo	-7.43941	112.68803	7	
+FAY Cafe & Kitchen	Istana Mentari B2 no 11, Cemeng Kalang, Sidoarjo	-7.43976	112.68866	7	c
+Klinik Hewan Kukiko	Jl. Kahuripan Nirwana Village No.CA 22/12, Kecamatan Sidoarjo	-7.43563	112.68800	7	
+Masjid Al Chusnaini Kahuripan Nirwana	Jalan Kahuripan Nirwana CA Raya, Kecamatan Sidoarjo	-7.43555	112.68737	7	m
+Beautiff Clinic	Perumahan Kahuripan Nirwana 39, Sidoarjo	-7.43173	112.68903	7	
+Matalenta Trophy	Jalan Arumdalu Sidoarjo 17	-7.42408	112.68739	7	
+Griya Bekam Sunnah "Syifa Al-'Aliel Sidoarjo (Khusus Wanita)	Citra City Residence B3/7, Sarirogo, Kecamatan Sidoarjo	-7.42685	112.68433	7	
+Es Legen Buah Siwalan Asli Tuban	Jalan Sarirogo 26, Sari Rogo, Sidoarjo, Sidoarjo Regency, Ea	-7.42717	112.68143	7	
+Depot 3S	Jalan Sarirogo 18, Sari Rogo, Kec. Sidoarjo, Kabupaten Sidoa	-7.42673	112.68121	7	f
+Warkop Ida Fanny	Jl. Sarirogo, Sidoarjo	-7.42635	112.68119	7	c
+Kedai Bang Roy	Jalan Raya Sarirogo 26, Sidoarjo	-7.42588	112.68120	7	f
+Njajan Ketan	Jl Sarirogo No 1, Sidoarjo	-7.42871	112.68044	7	f
+Ah Jus Si	Kav 4A, Sidoarjo	-7.43027	112.68114	7	f
+Sekolah Tinggi Agama Islam An Najah Indonesia Mandiri	Jalan Raya Sarirogo 1, Sidoarjo	-7.43105	112.68140	7	
+Masjid Nurul Hidayah Sarirogo	Jl. Sarirogo No.16A, Sari Rogo, Kec. Sidoarjo, Kabupaten Sid, Kecamatan Sidoarjo	-7.43304	112.68134	7	m
+Warungkoe	Jalan Taman Puspa Anggaswangi, Sidoarjo	-7.42303	112.68765	7	f
+Bank BTN Ruko Citra City Cs_083187065050 Resident Sarirogo	Jln . Sarirogo . Sidoarjo	-7.42152	112.68920	7	a
+Aicom Service	Jalan Surowongso RT.01/RW.04, Karangbong, Kec. Gedangan, Kab, Kecamatan Gedangan	-7.42324	112.69988	7	
+Bakmi Jogja Gending Sari	Jl. Citra Garden No. 28 Blok RK 27, Sidoarjo	-7.43224	112.69607	7	f
+Hokben	Jl. Tol Surabaya Gempol No KM 754, Ngepung, Sidokepung, Kabupaten Sidoarjo	-7.42526	112.69408	7	f
+Soto Ayam Ambengan	Rest Area 754, Kecamatan Buduran	-7.42556	112.69444	7	f
+Pizza Hut	Rest Area, Kecamatan Buduran	-7.42623	112.69440	7	f
+Kedai Ciamso Rest Area	754 Jalan Raya Pantura, Sidoarjo	-7.42611	112.69427	7	f
+Rawon Nguling	Rest Area KM 26, Sidoarjo	-7.42591	112.69394	7	f
+Indomaret	Rest Area KM 26, Sidoarjo	-7.42621	112.69386	7	s
+SPBU Pertamina 54.612.45	Rest Area KM 26, Sidoarjo	-7.42630	112.69374	7	g
+Fore	Rest Area KM 26 (Tol Surabaya - Sidoarjo), Kecamatan Buduran	-7.42583	112.69347	7	c
+Kopi Kenangan	Rest Area 754, Kecamatan Buduran	-7.42586	112.69341	7	c
+Alfamart	Rest Area KM 26, Sidoarjo	-7.42599	112.69332	7	s
+Levi's Store	Rest Area KM 754A, Sidoarjo	-7.42526	112.69347	7	
+Restoran Sederhana Masakan Padang	Rest Area KM 26, Sidoarjo	-7.42573	112.69362	7	f
+RM Padang Simpang Raya Sidoarjo	Rest Area KM 754A, Sidoarjo	-7.42578	112.69370	7	f
+A&W Rest Area KM 754	Jalan Raya Pantura No. 754A, Sidoarjo	-7.42522	112.69360	7	f
+ARAH Coffee Kahuripan	Ruko Kahuripan Avenue 39, Kedayon, Sumput, Sidoarjo, Sidoarj	-7.42848	112.69162	7	c
+Yohanes Profesional Wedding and Salon	Perumahan Citra Garden Blok D3-10, Sidoarjo	-7.43189	112.69498	7	
+Al Fattah GIBS Sidoarjo	Gesing, Banjarsari, Kec. Buduran, Kabupaten Sidoarjo	-7.43312	112.69415	7	
+Haniku Kahuripan	Entalsewu, Kec. Buduran, Kabupaten Sidoarjo	-7.43433	112.69448	7	f
+Joss Diesel	Kahuripan Raya, Kecamatan Buduran	-7.43545	112.69508	7	
+Homemart	Perumahan Kahuripan Nirwana 6, Sidoarjo	-7.43607	112.69397	7	s
+Perumahan Kahuripan Nirwana	Jl. Raya Jati, Sidoarjo	-7.43586	112.69099	7	
+English Booster Sidoarjo	English Booster Sidoarjo, Blk. CA VII No.52, Sumput, Kec. Si, Kecamatan Sidoarjo	-7.43675	112.69157	7	
+Rumah Makan Padang Salero Basamo	Jalan Raya Jati No. 46, Sidoarjo, Jawa Timur	-7.43964	112.69149	7	f
+Nasi Madura Boss-Q57	Citra Garden, Kecamatan Sidoarjo	-7.43991	112.69566	7	f
+Apartemen Sidoarjo	Jalan Kahuripan Raya 25, Sidoarjo	-7.43953	112.69592	7	
+Bank BTN Surabaya | Cs_083187065050	Jl. Pemuda No.50, Surabaya	-7.43901	112.69600	7	a
+Golden Horse Warrior, Office	Citra Garden, Sidoarjo	-7.43526	112.69731	7	
+Gardenia Cluster Perumahan Taman Puspa Anggaswangi	Jalan Perumahan Taman Puspa E1/6, Sidoarjo	-7.42025	112.68681	7	
+Citra City Residence	Jl. Sarirogo, Sidoarjo	-7.42608	112.68139	7	
+PIM Pharmaceuticals	Jalan Kahuripan Raya 25, Sidoarjo	-7.43989	112.69611	7	h
+Nirwana Gardenia Food's	The Gardenia Kahuripan Nirwana, Sidoarjo	-7.43902	112.69379	7	
+Tiny Meracles Sidoarjo	Perumahan Jl. Kahuripan Nirwana Village No.3 Blok BA2, Sidoarjo	-7.43702	112.69278	7	h
+Dunkin Donuts - Rest Area KM754	Surabaya - Gempol Toll Rd, Sidoarjo	-7.42608	112.69442	7	c
+Cafe changkru01	Perumahan Kahuripan Nirwana 16, Sidoarjo	-7.43802	112.69386	7	c
+Bebek Bangkalan	61219, Sidoarjo, Indonesia	-7.43891	112.68401	7	f
+Aster Garden, Ciputra Garden	Sidoarjo	-7.43104	112.69479	7	
+Janu Inhouse kahuripan Nirwana	Jalan Kahuripan Raya 7, Sidoarjo	-7.43992	112.69601	7	
+Masjid Al-Ikhlas CitraGarden Sidoarjo	Masjid Al-Ikhlas, Perumahan Citra Garden, Sidoarjo	-7.43217	112.69807	7	
+Masjid Al-Ikhlas CitraGarden Sidoarjo	Masjid Al-Ikhlas, Perumahan Citra Garden, Sidoarjo	-7.43418	112.69492	7	
+Taman Bumi Anggaswangi	Perumahan Jl. Taman Puspa Anggaswangi No.1 A1 no, Sidoarjo	-7.42342	112.68753	7	
+Yohanes Salon	Perum Citra Garden D3-10, Cluster Aster Sidoarjo	-7.43246	112.69613	7	
+Lavado3 - Thời Trang Cao Cấp VNXK	Jalan Raya Sarirogo 1, Sidoarjo	-7.43028	112.68115	7	
+Nikkimura	Perum Oma Pesona Buduran Blok C1 No.10, Sidoarjo	-7.42477	112.69778	7	f
+Bintang Karya Usaha	Perum Candi Mas Regency 42B, Sidoarjo	-7.42172	112.69738	7	
+Prospero Coffee Sidoarjo	Jalan Kahuripan Raya 25, Sidoarjo	-7.43953	112.69592	7	c
+Servis Laptop Sidoarjo Jaya Indah Komputer	Jalan Raya Sarirogo 19, Sidoarjo	-7.43284	112.68140	7	
+Masjid Nurul Furqon	Perumahan Kahuripan Nirwana Village, Sidoarjo	-7.43836	112.69098	7	m
+Sun Safira Regency	Jalan Sidokepung Buduran, Sidoarjo	-7.42202	112.69835	7	
+Pekalen Rafting Probolinggo	Jalan Jade Ville F1/1, Sidoarjo	-7.42912	112.69904	7	
+Kolam Renang Istana Mentari	Sidoarjo	-7.43994	112.68884	7	
+YOMART Minimarket	Jalan Tol Surabaya - Gempol, Sidoarjo	-7.42579	112.69439	7	s
+Ola Fit Club	CLUB HOUSE CITRA GARDEN SIDOARJO	-7.43531	112.69765	7	
+Rumah Dp Murah Di Sidoarjo	61219, Sidoarjo, Indonesia	-7.43891	112.68401	7	
+Kahuripan Nirwana A33	Kahuripan Nirwana, Sidoarjo	-7.43877	112.69204	7	
+Mega Cargo Indonesia Cabang Surabaya	Jalan Kahuripan 61, Sidoarjo	-7.43160	112.69080	7	
+Rumah ikan gabus sidoarjo	Jalan Kahuripan Nirwana Village CB5/1, Sidoarjo	-7.43349	112.68945	6	
+Pondok Nirwana Anggaswangi Cluster Amaryllis	anggaswangi, Sidoarjo	-7.42074	112.68332	6	
+Masjid Roudhotul Jannah	Jalan Raya Sumput 327, Sumput, Kec. Sidoarjo, Kabupaten Sido	-7.43753	112.68307	6	m
+AZ Autoworks Car Wash and Salon	Jl. Kahuripan Nirwana, Sidoarjo	-7.43817	112.69345	6	
+Widya Music	Perumahan Pondok Jati, Blk, Blk, Blk. Z No.8, Sidoarjo	-7.43875	112.69859	6	
+Om Baharuddin Bike's	Citra city residence Sarirogo blok D8-12A, Sidoarjo	-7.42724	112.68682	6	
+Balai Desa Sumput	Sidoarjo	-7.43464	112.68528	6	
+Pesantren Penghafal Qur'an Sidoarjo	Jalan Perumahan Pondok Jati 3, Sidoarjo	-7.43880	112.69772	6	
+Toko Wijaya 2	Sidoarjo	-7.42089	112.68698	6	
+BS Toys	Gang Anggrek 31, Sidoarjo	-7.43326	112.69811	6	
+Masjid Raya Nurul Huda	Jl. Sarirogo No.101, Sidoarjo	-7.42295	112.68048	6	m
+Up 2 U Coffee And Eatery	Sidoarjo	-7.42674	112.68145	6	c
+Excelso	Rest Area KM 754, Surabaya - Gempol Toll Rd No.26, Sidoarjo	-7.42594	112.69334	6	c
+Maskod24Coffee	Jl. Sarirogo No.99B, Sidoarjo	-7.42353	112.68130	6	c
+Sangkal Putung Haji Saderi	Jl. Raya Sumput, RT.11/RW.03, Sidoarjo	-7.43452	112.68214	6	
+Securetech toko cctv , pabx, GPS tracker, mikrotik, internet	Griyo asri, kav10, Sidoarjo	-7.42447	112.68029	6	
+Lembaga Amil Zakat Dompet Alquran Indonesia	Ruko Citra City Blok R28, Sidoarjo	-7.42677	112.68147	6	
+C.V Jembatan Timbang Surabaya	Jalan Perum Kahuripan Nirwana 2, Sidoarjo	-7.43719	112.69254	6	
+Kampus Kemandirian Yatim Mandiri	Jalan Raya Sarjrogo, Sidoarjo	-7.43102	112.68108	6	
+Bakso Beranak Bu Mul Kedayon Sukodono	Jl. Arumdalu Sidoarjo, RT.12/RW.4	-7.43243	112.68808	6	f
+Car Wash Kahuripan	Perumahan Kahuripan Nirwana, Cluster The Gardin B-Raya No.12, Sidoarjo	-7.43737	112.69199	6	
+Bakso Jumbo	Jalan Luwung Rt. 6 Rw. 1, Luwung, Sarirogo, Sidoarjo	-7.42229	112.68114	6	f
+Bintang Holiday	Perum Citra Surya Mas B9, Jumputrejo, Sukodono, Sidoarjo	-7.42093	112.69483	6	
+Mitra pentol mbok sugik	Jalan Arumdalu Sidoarjo 1	-7.42353	112.68732	6	
+Pelindung kaca rumah hotel apartemen ruko	Jalan Taman Aloha V D3/11A, Sidoarjo	-7.42647	112.68719	6	
+Konveksi Tas Koper Umroh	Jalan Raya Suko 7, Sidoarjo	-7.43788	112.68830	6	
+Perumahan Citra Garden Greenhill GH7/26	Perumahan Citra Garden, Green Hill GH Jl. Mlaten No.3/25, Sidoarjo	-7.42989	112.69675	6	
+Warkopmeriah	Bumi Suko Indah 18, Sidoarjo	-7.42445	112.68742	6	f
+Tanah kavling sidoarjo	Ruko Sentra Niaga 3, Sidoarjo	-7.43801	112.69994	6	
+Lapangan Sumput	Sidoarjo	-7.43459	112.68668	6	
+Top Ink Tattoo Surabaya	Jl. Frontage achmad yani no.9, siwalankerto, Sidoarjo	-7.42375	112.69289	6	
+Gendhis Cake	Perum Citra Surya Mas Blok G No.20, Sidoarjo	-7.42166	112.69482	6	f
+SDN Sarirogo Sidoarjo	Jalan Raya Sarirogo 1, Sidoarjo	-7.43017	112.68143	6	
+RUMAH BAKSO - Wah Wah "	Ruko Sentra Niaga 3, Sidoarjo	-7.43801	112.69994	6	f
+PT Utama Padma Qualiti	Ruko Citra City Residence, Jl. Sarirogo No.12 Blok R, Sidoarjo	-7.42583	112.68150	6	
+Sunshine Shiatsu	Jl. Kahuripan Nirwana Jl. Babatan Raya No.26, Sidoarjo	-7.43973	112.69565	6	
+Kahuripan Nirwana Village blok CA X no. 1	Jl. Kahuripan Nirwana Village blok CA X no. 1, Sidoarjo	-7.43472	112.68961	6	
+PT Maxima Marketing Services Indonesia	Jl. Kahuripan Raya, Sidoarjo	-7.43908	112.69536	6	
+Servis shock motor	Jalan Desa Entalsewu 29, Sidoarjo	-7.43696	112.68935	6	
+Jossdiesel	Jalan Kahuripan Raya 31, Sidoarjo	-7.43965	112.69546	6	
+Pujasera (Tol surabaya KM 26)	Jalan Tol Surabaya-Gresik 26a	-7.42674	112.69421	6	f
+Indomaret Kahuripan Nirwana	Jl. Kahuripan Raya No.56, Sidoarjo	-7.43894	112.69537	6	s
+kahuripan nirwana village CB5 28	Jl. Kahuripan Nirwana Village No.CB5 28, Sidoarjo	-7.43352	112.69025	6	
+Perencana Keuangan Early Finance	Citra City Residence A3/1, Sidoarjo	-7.42650	112.68273	6	
+Citra Garden Sidoarjo	Blk. GH9 - GH11 No.7, Sidoarjo	-7.42902	112.69691	6	
+nusantarajeep	Jalan Kahuripan Raya 7, Sidoarjo	-7.43778	112.69585	6	
+Boronglo Store	RUKO MONROE GROVE NO 71, Jl. Kahuripan Nirwana, Sidoarjo	-7.43135	112.69242	6	
+CV Indekslink Indonesia	Perum Kahuripan Blok CA 27 29, Sidoarjo	-7.43561	112.68626	6	
+Lbb Frans	perumahan istana mentari b 4 no 22, Sidoarjo	-7.43973	112.68755	6	
+Warkop Hbs	Sidoarjo	-7.43383	112.68211	6	c
+CV FITRAH Cemerlang	Perum Istana Mentari, Blok C-3/No.6, Jl. Raya Cemengkalang, 	-7.43792	112.68855	6	
+Cv glorindo sukses makmur	Jalan Perum Kahuripan Nirwana 1, Sidoarjo	-7.43642	112.69373	6	
+PT Bintang Terang Karya Inovasi	Taman puspa anggaswangi D1 No.1, RT.02/RW.07, Sidoarjo	-7.42184	112.68768	6	
+Klinik DKT II	Jl. Raya Sumput, Sarirogo, Sidoarjo	-7.43476	112.68200	6	h
+Warkop Bung Yono	Perum Citra Sentosa 24, Sidoarjo	-7.43751	112.69962	6	c
+Perum Kahuripan Nirwana Village	Cluster Gardenia, Jl. Kahuripan Nirwana Village Blok A Raya , Sidoarjo	-7.43873	112.69302	6	f
+Citra City Residence	Jl. Citra City Residence No.B4/16, Sidoarjo	-7.42736	112.68491	6	
+Panji koi sidoarjo	Blk. D No.1, Sidoarjo	-7.42116	112.69414	6	f
+Khamsaa Smile Clinic	Jalan Perum Istana Mentari E3/19, Sidoarjo	-7.43897	112.68533	6	h
+Grand Salt Village	Jl. Sarirogo No.33, Sidoarjo	-7.42449	112.68146	6	
+PT Mutiara Masyhur Sejahtera	Jl. Kahuripan Raya No.7, Sidoarjo	-7.43668	112.69522	6	
+Bakso dan Cwie Mie Kawi	Perumahan Pondok Jati, Sidoarjo	-7.42728	112.69939	6	f
+Citra Garden Citraland	Sidoarjo	-7.43238	112.69666	5	
+Distributor AMDK Santri Lantabur Sidoarjo	Jalan Arumdalu Sidoarjo 1	-7.42353	112.68732	5	
+Kopi Paste Sari Rogo	Sidoarjo	-7.42748	112.68154	5	c
+Taman Puspa Sarirogo	Sidoarjo	-7.42643	112.68578	5	
+Istana Mentari C3/35	Istana Mentari, Sidoarjo	-7.43804	112.68754	5	
+Produsen & Pabrik Kantong Mayat PT. FMC Sidoarjo	Jalan Raya Suko 7, Sidoarjo	-7.43796	112.68855	5	
+Perum Wahyu Taman Sarirogo Blok AM-14	Perumahan Jl. Wahyu Taman Sarirogo, Sidoarjo	-7.43068	112.68502	5	
+Bakpao Telo Pandaan	Pandaan, Sidoarjo	-7.42647	112.69347	5	f
+Kyōkai Japanese All You Can Eat	Jl. Kav. DPR IV No.12, Nggrekmas, Pagerwojo, Kec. Buduran, Sidoarjo	-7.42220	112.69939	5	f
+perumahan galaxy bumi permai	arif rahman hakim, Sidoarjo	-7.43763	112.69033	5	
+Citra City Residence Sidoarjo	Jalan Raya Sarirogo, Sidoarjo	-7.43028	112.68115	5	
+Jne Sarirogo	Sidoarjo	-7.43281	112.68140	5	
+Indomarine Electrical	Citra Omah Pesona Buduran Blok E1 No 06, Sidoarjo	-7.42561	112.69749	5	
+MKI	Jalan Arumdalu Sidoarjo 3	-7.42363	112.68735	5	f
+Masjid nurul hidayah	sarirogo, Sidoarjo	-7.42872	112.68033	5	m
+Konveksi APD Baju Hazmat	Jalan Perum Istana Mentari 4, Sidoarjo	-7.43865	112.68797	5	
+Klapa Dream Club	Perum Istana Mentari A1-1, Sidoarjo	-7.43997	112.68882	5	
+Cv Matabiru Engineering	Jalan Perum Istana Mentari C2/56, Sidoarjo	-7.43786	112.68789	5	
+MINU Sumput Sidoarjo	Jl. Raya Sumput No.02, Sidoarjo	-7.43829	112.68287	5	
+MTS Swasta Ypm 2 Sidoarjo	Jalan Raya Sarjrogo, Sidoarjo	-7.42310	112.68124	5	
+PG RA Nurul Yaqin	pondok jati, Sidoarjo	-7.43312	112.69415	5	
+Pt Tensan Indonesia	Jl. Kahuripan Raya Kav. 16 Jati, Sidoarjo	-7.43065	112.69276	5	
+Siensu Pro	Oma Pesona A1/18, Sidoarjo	-7.42412	112.69879	5	
+Kantor Balai Desa Sarirogo	Desa Sarirogo, Sidoarjo	-7.42104	112.68044	5	
+Waterpark Citra Garden	Citra Garden, Sidoarjo	-7.43770	112.69858	5	
+Kangen Water Jatim	Jalan Gatot Kaca B5/31, Sidoarjo	-7.43992	112.68710	5	
+Perum Wahyu Taman Sarirogo	Jl. Wahyu Taman Sarirogo Blk. a-w No.15, Sidoarjo	-7.43103	112.68459	5	
+Pt Naufal Pratama Abadi	Blk AM 19, Sidoarjo	-7.42995	112.68536	5	
+Rumah Pintar Ibnu Sina	Jalan Sun Safira 1 A3/3, Sidoarjo	-7.42303	112.69807	5	
+Kuliner Jenggolo	Sidoarjo	-7.43313	112.68974	5	c
+Momentic Photography	Perumahan Kahuripan Nirwana CA-10 No.23, RT.12/RW.7, Sidoarjo	-7.43454	112.68899	5	
+Sate Sapi Sarirogo	Sidoarjo	-7.42679	112.68105	5	f
+SPBU Tol Waru - Malang	Sidoarjo	-7.43139	112.68460	5	g
+Cafe KPK	Perum. Citra Surya Mas Sukodono-Jumputrejo, Sidoarjo	-7.42278	112.69408	5	c
+Warkop Radja (Basecamp Rnb Sidoarjo)	Ruko Oma Pesona Blok A1 No.12-13, Sidoarjo	-7.42397	112.69852	5	c
+Jual Rombong Angkringan,Mie ayam,Bakso COD Sidoarjo,WA 0895 7127 18000	Sidoarjo	-7.43553	112.69965	5	
+Griyo Asri Sarirogo	Griyo Asri Sarirogo, Sidoarjo	-7.42426	112.68121	5	
+Fassnah Persewaan dan Penjualan Perlengkapan Event Sidoarjo - Surabaya	Fassnah Jasa Penyedia Perlengkapan Event, Sidoarjo	-7.43823	112.68400	5	
+Kahuripan Nirwana	Unnamed Road, Sidoarjo	-7.43914	112.69247	5	f
+Citronoyo Travel Juanda	Sidoarjo	-7.43989	112.69733	5	
+Marto Motor ( Cuci Salju )	Jl Raya Sarirogo Anggaswangi, Sidoarjo	-7.42366	112.68122	5	
+Pondok Pesantren Darul Falah 30	Jalan Anggaswangi, Sidoarjo	-7.42383	112.69322	5	
+Kantor "CV. Tata Astana"	Sidoarjo	-7.42605	112.68140	5	
+dabu-dabu Tondano	Jalan Citra Garden 31, Sidoarjo	-7.43109	112.69469	5	f
+LAPTOPSAE | Service Laptop & Komputer Sidoarjo	RT.27 Rw07, Sidoarjo	-7.42223	112.69595	5	
+Kahuripan Terrace	kahuripan nirwana village, Sidoarjo	-7.43711	112.69573	5	
+perumahan	Perumahan Kahuripan Nirwana AA5 No.32, Sidoarjo	-7.43908	112.69278	5	
+lbb_edu	Kavling Silir Silir B-17, Dukuhtengah, Kec. Buduran, Sidoarjo	-7.43312	112.69415	5	
+Kedai Mietoss	No 8, Jl. Kahuripan Nirwana Blk. CA No.21 no 8, Sidoarjo	-7.43528	112.68753	5	f
+Musholla Al Kautsar Jade Ville	Jl. Raya Jade Ville Blok D, Sidoarjo	-7.42809	112.69916	5	m
+Digoda coffee pazkul	jl.raya kahuripan nirwana, Sidoarjo	-7.43685	112.69351	5	f
+Villa SKY BATU B5 KOTA BATU Malang	Sidoarjo	-7.43376	112.69943	5	
+Jayasaka kontraktor	Jalan Arumdalu Sidoarjo 1	-7.42353	112.68732	5	
+Bunderan Apollo Playground	Sidoarjo	-7.43187	112.69490	5	
+Kahuripan Nirwana	Sidoarjo	-7.43488	112.69119	5	
+Agen Herbal HPAI Sidoarjo	Jalan Raya Sarirogo 26, Sidoarjo	-7.42724	112.68146	5	f
+Rumah murah sidoarjo	Perumahan Kahuripan Nirwana 21, Sidoarjo	-7.43358	112.69228	5	
+New fortuna furniture sidoarjo	Sidoarjo	-7.43989	112.69733	5	
+Skymars Digital	PERUMAHAN KAHURIPAN NIRWANA BLOK. BA 6 NO. 17, Sidoarjo	-7.43690	112.69413	5	
+Lumere	Perum Jl. Citra Garden No.D2-54, Sidoarjo	-7.43159	112.69584	5	f
+Perum Citra Surya Mas A1 /12A	Perum Citra Surya Mas, Sidoarjo	-7.42004	112.69492	5	
+Sate Taichan Dapur Sate Mama	Perumahan Kahuripan Nirwana Blok AB V No 7, Sidoarjo	-7.43980	112.69018	5	f
+KB-TKIT Nurul Fikri. Graha Asri Sukodono	Graha Asri Sukodono, Sidoarjo	-7.42275	112.68876	5	
+FOC Ministries Sidoarjo	Perumahan Citra City jl. Sarirogo Blok B2 nomer 20, Sidoarjo	-7.42673	112.68496	5	
+Aqually Family Spa & Reflexology	Ruko mora, Jl. Kahuripan Nirwana no.108, Sidoarjo	-7.43336	112.69329	4	
+Bakti Karya CCTV	Perumahan Istana Mentari, Blok A3-11, Sidoarjo	-7.43832	112.68915	4	
+Efrata Trans	JL. Taman Puspa, No. 03 Rt.003/007, Anggaswangi, Sukodono, B, Sidoarjo	-7.42260	112.68733	4	
+Warkop dangdut	Unnamed Road, Sidoarjo	-7.43694	112.69925	4	c
+Lapangan Tenis Pondok Jati III	Pondok Jati III, Sidoarjo	-7.43904	112.69902	4	
+Baja Galvalum 77	Jl. Sarirogo No.38, Sidoarjo	-7.42439	112.68133	4	
+Rumi Kontraktor	Jl. Citra Garden No.B1 No.18, Sidoarjo	-7.43668	112.69865	4	
+Warung Ungu Mbak Dian	kahuripan nirwana village B.raya 35, Sidoarjo	-7.43636	112.69203	4	f
+Pazkul - Pazar kuliner	kahuripan nirwana, Sidoarjo	-7.43764	112.69586	4	c
+Pacific Gurami	Jl. Raya Sido Kepung, RT.30/RW.07, Sidoarjo	-7.42510	112.69535	4	
+Panti Asuhan Roudlotul Banat Mabarrot YPM	Jl. Sarirogo No.481, Sidoarjo	-7.42309	112.68044	4	
+Anantavirya Hijab Collection	entalsewu sidoarjo	-7.43197	112.69557	4	
+Bengkel Las Fajar Sidoarjo	Unnamed Road, Sidoarjo	-7.43565	112.68414	4	
+"Griya Bekam Sunnah "Syifa Al-'Aliel Sidoarjo"	Citra City Residence B3/7, Sidoarjo	-7.42682	112.68436	4	
+NH Store	Oma Pesona Buduran No.J2/34, RT.39/RW.07, Sidoarjo	-7.42707	112.69592	4	
+Mentari Frozen Food	Jalan Raya Cemengkalang 11, Sidoarjo	-7.43833	112.68639	4	f
+Mentari Frozen Food	Jalan Raya Cemengkalang 11, Sidoarjo	-7.43510	112.69104	4	f
+Popcloth Design	Jl. Raya Jade Ville No.14 Blk G1, Sidoarjo	-7.42994	112.69907	4	
+Waroeng Kopi Solar	Sidokepung, Buduran, Sidoarjo	-7.42686	112.69386	4	f
+Kopikiae	Desa Sumput RT 07 RW 03 No.208, Sidoarjo	-7.43514	112.68423	4	c
+PT Mahaka Improcare Indonesia	Perumahan istana mentari blok B2/17, Sidoarjo	-7.43937	112.68872	4	
+Samjaya Manunggal Abadi	Jalan Sumput, Sidoarjo	-7.43415	112.68164	4	
+Alfamart	Jalan raya desa sukodono, Sidoarjo	-7.43115	112.68106	4	s
+ladybydiana	Istana Residence 5, Sidoarjo	-7.43810	112.68841	4	
+SundayPack	Jalan Perum Istana Mentari 31, Sidoarjo	-7.43966	112.68646	4	
+Kodam Cafe	Jalan Raya Sarirogo, Sidoarjo	-7.43587	112.68209	4	c
+Salad Buah Mae	Sidoarjo	-7.43545	112.69286	4	f
+Dani Kristiawan	Jalan Kahuripan Raya 7, Sidoarjo	-7.43790	112.69135	4	
+Ahmad Yasak Sangkal Putung	Sidoarjo	-7.43564	112.68508	4	
+Adek Baby Shop	Ruko Citra City Sarirogo, Sidoarjo	-7.43324	112.68730	4	s
+Be Coffee Pazkul	Komplek Pazkul Kahuripan Nirwana Jalan Kahuripan Nirwana Ent, Sidoarjo	-7.43761	112.69581	4	c
+sundaypack.kemasan	Jalan Perum Istana Mentari 31, Sidoarjo	-7.43927	112.68707	4	
+Nusantara Jeep	ruko avenue no 2, Sidoarjo	-7.42984	112.69218	4	
+Water Solution	Jalan Putra Bangsa 8, Sidoarjo	-7.42301	112.68649	4	
+Saika Restaurant Nusantara	Kahuripan Regency, Blk. CA Raya No.99, Sidoarjo	-7.43806	112.69072	4	f
+CV Tama Anugerah Perkasa	Kahuripan Nirwana Manroe Grove No. 19, Sidoarjo	-7.43429	112.69373	4	
+Wie Kids	Jl. Kahuripan Nirwana No.17 Blok BB-V, Sidoarjo	-7.43530	112.69391	4	
+mahyfishandfrozen	Jalan Putra Bangsa 8, Sidoarjo	-7.42260	112.68346	4	
+Warkop Buk Pank	Jl. Darus Salam, Sidoarjo	-7.42071	112.68109	4	c
+"Warung Kopi "Must Bro" Kahuripan"	Perumahan Kahuripan Nirwana, Sidoarjo	-7.43859	112.69646	3	c
+Ittiba Tour and Travel Umroh Haji	Perumahan Kahuripan Nirwana 17, Sidoarjo	-7.43330	112.69064	3	
+erna_propertysda	Jalan Kahuripan Raya 7, Sidoarjo	-7.43667	112.69498	3	
+Kala Dimsum	Jl. Kahuripan Nirwana, Sidoarjo	-7.43808	112.69382	3	f
+Noir Beauté Salon Sidoarjo	Jl. Kahuripan Nirwana No.32, Sidoarjo	-7.43952	112.69543	3	
+Warkop Pojok Cak Man	Jalan Embong Malang, Sidoarjo	-7.43804	112.69493	3	c
+Futsal and Basket	Sidoarjo	-7.43302	112.69598	3	
+Bunda Baby Store	Oma, Jl. Ruko Jl. Raya Pesona A1, RW.3, Sidoarjo	-7.42388	112.69820	3	
+Muslimah cantik	Jalan Citra Surya Mas B/12, Sidoarjo	-7.42068	112.69443	3	
+Lazib Arsitek Sidoarjo	Sidoarjo	-7.42967	112.69931	3	
+GM Auto Sidoarjo 2	Perumahan Kahuripan Nirwana 31, Sidoarjo	-7.43178	112.68932	3	
+Threesha Home Beauty	Kahuripan nirwana AA1 No.8, Sidoarjo	-7.43906	112.69453	3	
+Marketing Executive Kahuripan Nirwana	Jl. Kahuripan Raya No.Kav 9-11, Sidoarjo	-7.43644	112.69498	3	
+Jual Buku Ishihara Buta Warna	CV. FITRAH CEMERLANG, Perum Istana Mentari, C-3/No.6, Jl. Ra	-7.43793	112.68853	3	
+Budi Utomo Motor	Sidoarjo	-7.43373	112.68217	3	
+Aneka Inmas Sarana PT	Jalan Raya Sumput 1, Sidoarjo	-7.43438	112.68416	3	
+Eray Collection	Sidoarjo	-7.43862	112.68825	3	
+Bangkit Jaya	JL. Belimbing, Iv/8 Pci Rt.003/004, 61256, Sidoarjo	-7.42123	112.69463	3	f
+modis.sablon	Sidoarjo	-7.43603	112.68398	3	
+Freaboutiqe	Oma Pesona, Jl. Raya Perum No.08 Blok D1, Sidoarjo	-7.42461	112.69765	3	
+Perumahan Watasa	Jl. Sarirogo, Sidoarjo	-7.43147	112.68127	3	
+Manda Store	Perumahan Kahuripan Nirwana Village Blok CA-9 No. 1 61228, Sidoarjo	-7.43716	112.69028	3	
+Star Fried Chicken and Resto	Jalan Cemeng Kalang, Indonesia, Sidoarjo	-7.43789	112.69339	3	f
+Sebelas derajat coffee	Ruko Monroe grove no.70, Kahuripan nirwana, Sidoarjo	-7.43144	112.69238	3	f
+Js apparel (custom jersey and sportswear production)	Perum oma pesona No.2 blok h1, Sidoarjo	-7.42612	112.69781	3	
+Queenara Makeup Wedding Service	Perumahan Kahuripan Nirwana 27, Sidoarjo	-7.43317	112.69257	3	
+Grosir Sarung Celana	Wahyu Taman Sarirogo AN - 10, Sumput, Sidoarjo, Jl. Wahyu Ta	-7.43125	112.68650	3	
+Bara Frozen	Jl. Dsn Sumput RT 009 RW 003 Masuk Gang Pos Ronda RT 009, Sidoarjo	-7.43444	112.68313	3	f
+PT. Excel Properti Manajemen	Ruko Boulevard, Jl. Kahuripan Raya No.1, Sidoarjo	-7.43913	112.69601	3	
+Racking System dan Office Furniture Merk Lion	Ruko Kahuripan Boulevard, Blok RB. KAV 18-19 Kahuripan Nirwa, Sidoarjo	-7.43654	112.69505	3	
+PT. Helmigs Prima Sejahtera	Sidoarjo	-7.43285	112.69390	3	
+property rumah	Jalan Raya Anggaswangi 11, Sidoarjo	-7.42305	112.68661	3	
+Mujahidin Djou	Jalan Perumahan Oma Pesona 1, Sidoarjo	-7.42684	112.69798	3	
+Padepokan Pager Wojo	Jalan Dusun Jabon 2, Sidoarjo	-7.43528	112.69810	3	
+Tanah Rumah Murah Sidoarjo Gresik Mojokerto	Jalan Raya Pesona A/8, Sidoarjo	-7.42385	112.69804	3	
+Dina Kumala Dewi	Jalan Perum Oma Pesona 7, Sidoarjo	-7.42718	112.69827	3	
+Ikan bakar luwung	Luwung, Sidoarjo	-7.42157	112.69485	3	f
+Lazisicm	Jl. Sarirogo No.1, Sidoarjo	-7.43045	112.68273	3	
+Rw07Sumput	Jalan Desa Sumput 7, Sidoarjo	-7.43725	112.68974	3	f
+Tamago Pet	RW:04 Jl. Citra Garden, Sidoarjo	-7.43552	112.69887	3	
+twinsmart.sbyonlineshop	Perumahan Taman Puspa Anggaswara 6, Sidoarjo	-7.42646	112.68719	3	
+Bumi Joyo	Jl. Sarirogo No.10, Sidoarjo	-7.43241	112.68124	3	
+orangbaik.id	Citra City Residence 28, Sidoarjo	-7.42724	112.68146	3	
+Blended Foods	Jl. Kahuripan Nirwana, Sidoarjo	-7.43666	112.69405	3	f
+Luzy	citra garden cluster lakeside LA01/29, Sidoarjo	-7.43551	112.69791	3	
+Depot Lucky	Jalan Perum Kahuripan Nirwana 25, Sidoarjo	-7.43770	112.69294	3	f
+Mie Bebek nDoweh	Istana Mentari E2-22, Sidoarjo	-7.43874	112.68487	3	f
+Pabrik Trophy	Jalan Perum Istana Mentari B3/12, Sidoarjo	-7.43922	112.68716	3	
+AZORIA DENTAL | Dokter Gigi Kahuripan Nirwana Sidoarjo	Perumahan Kahuripan Nirwana 28, Sidoarjo	-7.43369	112.69244	3	
+Shiner Garage	Perum Citra Garden Blok E No. 27, Sidoarjo	-7.43724	112.69762	3	
+Berjaya Sukses Makmur	JL. Palem Timur Pondok Candra Indah Md -100, Sidoarjo	-7.42003	112.69463	3	

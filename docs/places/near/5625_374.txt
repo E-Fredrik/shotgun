@@ -1,0 +1,30 @@
+Yuni Sekawan Motor	Jl. Raya Tawangsari, RT.04/RW.01, Norangon, Ngrowo, Kec. Ban	-7.49993	112.50733	9	
+Depot Bakso Bu Muk	Jl. Raya Tawangsari No.8, Mojokerto Kabupaten	-7.49992	112.50616	9	f
+TBK Nasya Tart	jl.raya Tawangsari Bangsal, Mojokerto	-7.49975	112.50648	9	f
+Toko Khusnul	Jl. Raya Pasar Sawahan, Glonggongan, Sumbertebu, Bangsal, Mojokerto	-7.49930	112.50292	9	s
+Laundry Karpet Mojokerto	Jl. Raya Tawangsari No.18, Mojokerto Kabupaten	-7.49972	112.50370	9	
+Sakinah Swalayan	Jl. Raya Sawahan No.64, Mojokerto Kabupaten	-7.49912	112.50008	9	f
+Foodpedia Bangsal	Jl. Raya Sawahan, Mojokerto Kabupaten	-7.49941	112.50181	9	f
+Warkop AK27	Jl. Raya Tawangsari, Mojokerto Kabupaten	-7.49946	112.50349	8	c
+PUSAT Kuliner Mojokerto	Jalan Raya Tawangsari 2, Mojokerto Kabupaten	-7.49889	112.50340	8	f
+Evan D'Caffe	Jl. Raya Tawangsari No.8, Mojokerto Kabupaten	-7.49964	112.50517	8	c
+Toko Bujay	Dusun Tawangsari, RT.06/RW.02, Mojokerto Kabupaten	-7.49902	112.50551	8	
+Pengerajin Ring Monel	Mojokerto Kabupaten	-7.49277	112.50826	8	
+KUA Bangsal	Jl. Raya Tawangsari No.12, Mojokerto Kabupaten	-7.49965	112.50306	8	
+Pendopo Balai Desa Pekuwon Bangsal Mojokerto	Desa Pekuwon Bangsal, Mojokerto	-7.49278	112.50826	7	
+Yons Motor Service	Jl. Raya Sawahan, Sidomulyo, Kec. Bangsal, Kabupaten Mojoker, Kecamatan Bangsal	-7.49928	112.50211	7	
+Delaundry & Caffe	Jl. Raya Tawangsari No.18, Sumbertebu, Kec. Bangsal, Mojoker, Kecamatan Bangsal	-7.49970	112.50371	7	
+Mobil™ Car Care	Pendowo,Ngrowo, Mojokerto	-7.49932	112.50410	7	
+Ds.mejoyo Bangsal Mojokerto	Ds.Mejoyo Bangsal Mojokerto, Mojokerto Kabupaten	-7.49521	112.51974	7	
+Bakso Pentol Haji Gundul	Dusun Tawangsari, RT.06 / RW.02, Desa Ngrowo, Kec. Bangsal, Mojokerto	-7.49990	112.50668	6	f
+Bakso Pentol Haji Gundul	Jalan Raya Tawangsari 2, Mojokerto	-7.49889	112.50340	6	f
+SMA Negeri 1 Bangsal	Bangsal, Mojokerto	-7.49968	112.50378	5	
+Apotek Isyvina	Mojokerto	-7.49934	112.50227	5	h
+Madrah Production	Desa Pekuwon, RT.9/RW.5, Mojokerto Kabupaten	-7.48634	112.51019	5	
+GBI Kasih Karunia	Mojokerto Kabupaten	-7.49209	112.50798	5	m
+Al-Amin	Mojokerto Kabupaten	-7.49918	112.50562	5	m
+Ayo Piknik	Jalan Lapangan 56, Mojokerto	-7.49994	112.50725	5	
+Warkop and Susu Seger	Jl Raya Bangsal Rt. 6 Rw. 2 Dusun Tawang Sari Desa, Mojokerto Kabupaten	-7.49957	112.50500	5	c
+Pesantren Darul Qoror	mushola darur qoror, gayam,rt. 15t, RW.02, Mojokerto Kabupaten	-7.48974	112.50085	5	m
+Depot Roso Lego	Jl. Raya Tawangsari No.20, Mojokerto Kabupaten	-7.49966	112.50385	4	f
+Kedai Lontong Kikil Mbak Yunis	RT.5/RW.5, Mojokerto Kabupaten	-7.49395	112.51102	3	f

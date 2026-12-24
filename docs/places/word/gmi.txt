@@ -1,0 +1,12 @@
+GMII Filadelfia Surabaya	Jl. Kinibalu No.2, Surabaya	-7.26117	112.72470	9	m
+Gmist Ikhtus Surabaya	Jalan Ikan Gurame III 56, Surabaya	-7.22508	112.72818	8	m
+GMII Kalongan Surabaya	Jalan Kalongan 2, Surabaya	-7.23914	112.73363	7	
+GMIT Hosana SBY	Jalan Raya Panjang Jiwo Permai 1C, Surabaya	-7.31005	112.76826	7	m
+Gedung Pujian GMII Tesalonika	Batu	-7.86972	112.51284	7	m
+GMIT Imanuel Baumata	Jl. RAYA TAEBENU, Surabaya	-7.32526	112.71304	7	
+GMII Tesalonika	Jalan Trunojoyo 3, Batu	-7.86381	112.50553	7	m
+Gmist Mesias	Jl. Candi Lontar Wetan Gg. VI No.18, Surabaya	-7.26625	112.66925	6	m
+Perum Gmi B3-3	Perumahan Graha Mutiara Indah Perum gmi B3 No.3, Gresik	-7.34815	112.59174	6	
+GMII Antiokhia Surabaya	Kencana Sari Timur XII No.3, Surabaya	-7.29790	112.72046	6	m
+Gminie Ice Cream	Jl. Gemini No.9 B, Surabaya	-7.25311	112.77412	5	f
+GMII Pancaran Kasih	Bojonegoro	-7.29139	111.95501	5	m

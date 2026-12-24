@@ -1,0 +1,10 @@
+SMP Negeri 1 Tragah	Jl. Raya Tragah Karang Leman Tragah, Bangkalan	-7.09742	112.82353	9	
+Puskesmas TRAGAH	Jl. Raya Tragah Bangkalan No.30	-7.09915	112.82580	9	
+PPI Al-Izzah Tragal	Jombang	-7.54290	112.34629	9	
+Warung Sate Umi Tragih	Jalan Raya Sawah Tengah Robatal	-7.00752	113.27036	8	f
+Warkop Cak Jenggot Tragal	dusun Tragal RT 03 RW 04 Kedungpapar kec.Sumobito Jombang, Kecamatan Sumobito	-7.54064	112.34501	7	c
+Masjid Al-Isti'anah Wat-Takwa Tragih	Dusun Derbing, Desa Tragih, Kec. Robatal, Kab. Sampang, Kecamatan Robatal	-7.00181	113.25526	7	m
+Kantor Camat Tragah	Jalan Ketetang, Bangkalan	-7.10227	112.83054	7	
+Tragkil Temboro	Masjid Trangkil, Pati	-7.58862	111.38927	7	
+Masjid Tragal	Dusun Tragal Desa Kab, Jombang	-7.54169	112.34698	6	m
+Puskesmas Tragah	Jalan Ketetang, Bangkalan	-7.08875	112.82204	5	h

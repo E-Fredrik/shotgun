@@ -1,0 +1,11 @@
+SerGraf Computer Cepu	Bungur, RT.03/RW.01, Blora	-7.21032	111.54453	9	
+Toko dan Warkop Ihza Putra	Sumberarum, RT. 01/02, Ngraho	-7.21809	111.54424	9	f
+Toko Moro Tresno	Jalan Rampak Putuk, RT.02/RW.02, Blora	-7.20058	111.55214	8	s
+Kantor Kepala Desa Gadon	Gadon,Cepu,Blora	-7.20978	111.54562	7	
+Indo Kidswear	Ngloram RT 02 RW 02, Kecamatan Cepu	-7.20173	111.55187	7	
+Indo Express Tirta & Gas	Ngloram RT 02 RW 02, Kecamatan Cepu	-7.20162	111.55190	7	s
+Pring Sewu Bojonegoro	Dusun Merbong,Payaman,Kec.Ngraho, Kabupaten Bojonegoro, Kecamatan Ngraho	-7.20612	111.55827	7	
+Minin Service Elektronik	Dsn.merbong Ds.payaman Kc.ngraho, Bojonegoro	-7.20688	111.55656	7	
+Kracakan Watu Gong Cepu	Jl. Lap. Terbang, Blora	-7.20264	111.55265	7	
+Masjid Miftahul Jannah	Blora	-7.20069	111.55222	5	m
+Masjid Arrahyan	Blora	-7.20442	111.55875	4	m

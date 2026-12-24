@@ -1,0 +1,14 @@
+unesa ketintang fmipa	Jl. Margorejo III E No.41, Surabaya	-7.31507	112.72550	9	
+Gedung C3 Lantai 2 FMIPA Universitas Negeri Surabaya	Jalan Ketintang, Surabaya	-7.31528	112.72579	9	
+FMIPA Universitas Brawijaya	Jalan Veteran, Malang Kota	-7.95394	112.61211	9	
+Departemen Kimia FMIPA Institut Teknologi Sepuluh Nopember	Kampus ITS Sukolilo, Surabaya	-7.28387	112.79497	9	
+FMIPA, Universitas Negeri Surabaya	Surabaya	-7.31470	112.72547	8	
+Masjid FMIPA UNS	Surakarta	-7.55856	110.85842	7	m
+Aula FMIPA UNS	Jalan Ir sutami 36, Surakarta	-7.55937	110.85831	7	
+Fisika Fmipa Uns	Ruang Adminstrasi Lantai 2 Gedung B FMIPA UNS, Jl. Ir Sutami, Surakarta	-7.55839	110.85795	6	
+Informatika FMIPA UNS	Jalan Insinyur Sutami 36, Surakarta	-7.55876	110.85858	6	
+Himatika Fmipa Uns	Jalan Ir Sutami 36A, Surakarta	-7.56391	110.85596	5	
+Fakultas FMIPA(fisika) unesa	Ketintang, Surabaya	-7.31993	112.73164	5	
+Hmi Fmipa Um	Jalan Tirtasari Raya 3 10, Malang	-8.01542	112.61787	5	
+Hmi Fmipa Um	Jalan Raya Gadang 3, Malang	-8.00674	112.62891	5	
+Jurusan Fisika FMIPA UM	Jl. Simpang Bogor No.19, Malang Kota	-7.96055	112.61893	5	

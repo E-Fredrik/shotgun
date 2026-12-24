@@ -1,0 +1,8 @@
+Desa Pengkolrejo		-6.96042	111.32638	7	
+Warung Klontong Nyahmul	Blora	-6.97948	111.32208	6	
+Balai Desa Wantilgung	Desa Wantilgung ngawen Blora	-6.97518	111.32215	5	
+GM Alfim Swalayan	Jalan Nusantara, Blora	-6.97019	111.33776	5	
+Gaskind Coffee Shop	Sendang Mulyo, ngawen Blora	-6.97807	111.33872	5	c
+SD Wantilgung	Blora	-6.97642	111.32305	5	
+Masjid Walisongo	Blora	-6.97701	111.33694	5	m
+Warung Metro	Blora	-6.97929	111.32267	4	f

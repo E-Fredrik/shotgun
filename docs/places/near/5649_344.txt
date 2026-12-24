@@ -1,0 +1,8 @@
+SRC Maloseink	Jl. Taman Mangrove Labuhan 755275, Bangkalan	-6.89354	112.98347	9	s
+Warung Nya	Jalan Raya, Bangkalan	-6.89391	112.98746	8	f
+Warung Jodoh Roti Canai	Jl. Taman Mangrove Labuhan, Bangkalan	-6.89350	112.98351	8	f
+Pantai Pelabuhan Sepuluh	pancak, Bangkalan	-6.89033	112.98913	7	
+Smas Islam Ykhs	Jalan Raya Labuhan 21, Bangkalan	-6.88651	112.99274	7	
+Desa Ekowisata Labuhan - Mitra Binaan Pertamina Hulu Energi WMO	Desa Labuhan Kecamatan Sepulu, Bangkalan	-6.88527	112.99353	5	
+Distro Aurelia	Bangkalan	-6.89272	112.99184	5	
+Toko Sumber Jaya	Unnamed Road, Bangkalan	-6.88754	112.98501	4	f

@@ -1,0 +1,4 @@
+SMP Negeri 2 Jatirogo	Jalan Raya Timur 12, Kebonharjo	-6.85907	111.64234	8	
+Bakso Alfina	Jl. Jatirogo	-6.84967	111.65929	7	f
+Warkop Anik	RT.2/RW.3, Jatirogo	-6.85206	111.65331	3	c
+SDN ketodan	Jatirogo	-6.85141	111.64284	3	

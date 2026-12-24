@@ -1,0 +1,15 @@
+SDLHNgawi	Jalan Panjaitan 20, Ngawi	-7.41244	111.43372	9	
+SdLaboratorium Unesa	Kampus Unesa ketintang, Surabaya	-7.31141	112.72603	9	
+SDLB Dharma Asih	Jl. Mayjen Sutoyo No.56, Probolinggo	-7.75934	113.41645	9	
+SDLB Luar Biasa Akw Kumara II	Jl. Kalibokor Timur No.165, Surabaya	-7.28710	112.76126	9	
+SDLB Pasuruan	Jalan Erlangga 31, Pasuruan Kota	-7.64624	112.89729	9	
+SDLB-B Karya Mulia 1	Jl. Ahmad Yani No.6-8, Surabaya	-7.30724	112.73455	9	
+Sdlb Negeri Keleyan	Jalan Raya Keleyan, Bangkalan	-7.04527	112.73623	9	
+SDLB A Negeri Banyuwangi	Jl. Wijaya Kusuma, Banyuwangi	-8.21178	114.35025	9	
+SDLB Negeri Batokan	Jl. Wonosari, Bojonegoro	-7.12480	111.65195	9	
+SDLB Negeri Balongsari	Jalan Raya, Jombang	-7.51935	112.17649	7	
+SDLB Nasional Lawang	Jalan Dokter Cipto 21, Malang	-7.85691	112.68492	7	
+Sdlb Negeri Keleyan	Jalan Raya Keleyan, Bangkalan	-7.07525	112.71800	7	
+SDLB Negeri Karangrejo	Jalan Dungus- Manis, Madiun	-7.66308	111.57643	7	
+SDLB Kemala Bhayangkari I	Jalan HOS. Cokroaminoto 7, Trenggalek	-8.05074	111.71169	6	
+Sdlb Negeri Lamongan	Lamongan	-7.11914	112.42358	6	

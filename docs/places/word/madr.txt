@@ -1,0 +1,573 @@
+Madrasah Aliyah Hidayatus Sholihin	Jl. Raya Turus No.228, Kediri Kabupaten	-7.82863	112.08524	9	
+Sekolah Alam Madrasah Ibtidaiyah Bilingual Al Ikhlas	Jl. Gondomono No.2, Malang Kabupaten	-8.17335	112.55240	9	
+Madrasah Ibtidaiyah At-Taqwa	Jl. Imam Bonjol No.16, Bondowoso	-7.91270	113.82054	9	
+Madrasah Aliyah Blora	Jl. Gatot Subroto No.Km, RW.4, Blora	-6.96704	111.38137	9	
+Madrasah Tsanawiyah Negeri Turi Panekan	Jalan Raya Panekan 1, Magetan	-7.62835	111.30558	9	
+Madrasah Ibtidaiyah Al-Samiun	JL RAYA GONDANG NGLUYU, Nganjuk	-7.47511	111.95744	9	
+Madrasah Aliyah Bilingual	Jl. Raya Junwangi, Sidoarjo	-7.40212	112.60452	9	
+Madrasah Aliyah Negeri 4 Madiun	Jl. H. Agus Salim No.6B, Madiun	-7.54722	111.66158	9	
+Madrasah Diniyah Hidayatul Islam	Jalan Duwek Buter, Sampang	-6.89889	113.13913	9	
+Raudlatul Athfal Madrasah Ibtidaiyah Darussalam	Lembaga Pendidikan Ma'arif, Jl. Pertamanan No.7, Malang Kabupaten	-7.90770	112.61954	9	
+Madrasah Aliyah Al-Ishlah	Sendangagung Paciran Lamongan	-6.89806	112.34687	9	
+Madrasah Pembangunan Lamongan	Jl. Lamongrejo No.58-60, Lamongan	-7.11840	112.41682	9	
+Madrasah Aliyah Al Khoirot	Malang	-8.16349	112.60141	9	
+Madrasah Aliyah Al-Ishlah	Sendangagung Paciran Lamongan	-6.90166	112.34586	9	
+Madrasah Ibtidaiyah Al Muhtadi	Sendangagung Paciran, Lamongan	-6.89941	112.34325	9	
+Madrasah Puteri Al-Ghozaliyyah	Desa No.RT. 001, RT.001/RW.01, Rembang	-6.74061	111.67181	9	
+Madrasah Miftahul Ulum 01	Jalan Laok Gunung Tlogosari 7, Bondowoso	-7.97378	113.91821	9	
+Madrasah Miftahul Huda	Jl. Raya Pucangan - Montong, Tuban	-6.94630	111.89717	9	
+Madrasah Ibtidaiyah Al Hidayah	Jl. Panglima Polim No.100, Bojonegoro	-7.17303	111.87455	9	
+Madrasah Aliyah Negeri 1 Sragen PRIMA	Jalan Irian 5, Sragen	-7.41139	111.03693	9	
+Madrasah Diniyah Raudlatul Ulum Bungur Tanah Merah Dajah	Jln Bungur Tanah Merah Dajah, Bangkalan	-7.08696	112.88188	9	
+Madrasah Unggulan Nurul Huda Temayang	Jl. Pahlawan no.270 Ds. Temayang, Kec. Temayang, Kab. Bojone	-7.33407	111.91454	9	
+Madrasah Diniyah Al Kautsar	Sumbersari, Srono, Banyuwangi	-8.36916	114.21183	9	
+Madrasah Progresif Bumi Shalawat	Dsn. Karangploso, Ds. Gelang, Kecamatan Tulangan, Sidoarjo	-7.49961	112.65217	9	
+Madrasah Diniyah Matholi'ul Anwar	maibit rengel tuban	-7.07372	111.98112	9	
+Madrasah Aliyah Al Hikmah Pasrujambe	Jalan Masjid 1, Lumajang	-8.10689	113.08279	9	
+Madrasah Diniyah Islamiyah MIFTAHUL ULUM BENTENG	Jalan Benteng Dalemi 24C, Surabaya	-7.22441	112.73969	9	
+Madrasah Aliyah Negeri 2 Kota Madiun	Jl. Sumber Karya No.5, Madiun	-7.64056	111.53419	9	
+Madrasah QITA	Jl. Joyo Agung II No.1, Malang Kota	-7.93817	112.59085	9	
+Madrasah Miftahul Ulum Billapora Barat	Billapora Barat, Ganding	-7.03335	113.64990	9	
+Madrasah Inovatif	Jl. Sumber Keling No.11, Pasuruan	-7.74255	112.70176	9	
+Madrasah Diniyah Rahmataini	Tambak Asri RT.04 RW.02 Tajinan Malang Jawa Timur, Malang Kabupaten	-8.05686	112.63068	9	
+Madrasah Tsanawiyah Negeri 1	Jl. Bandung No.7, Malang Kota	-7.96110	112.62254	9	
+Madrasah Diniyah Sendang Gede	RT. 03 RW. 02, Dusun Mojorejo, Desa Mojorejo, Kecamatan Kedu	-7.26886	112.07386	9	
+Madrasah Tsanawiyah Ma'arif NU Al-Mubarok	Jalan Haji Sulton 79, Lumajang	-8.15132	113.20569	9	
+Madrasah Al Hamidyah	Jalan Sidorame Baru 25, Surabaya	-7.22830	112.74793	9	
+Madrasah Aliyah Maarif Batu	Jl. Mangga Rt 01 Rw XI Gondorejo Oro-OroOmbo No, RT.01/RW.2, Batu	-7.89372	112.53659	9	
+Madrasah Aliyah Negeri Malang 2	Jalan Pattimura 25, Batu	-7.88115	112.53724	9	
+Madrasah Tsanawiyah Salafiyah Masa'i Putra PIP Tremas Pacitan	Jl. Patrem No. 21, Pacitan	-8.10109	111.15865	9	
+Madrasah Diniyah Rahmataini	Jalan Raya Tajinan 12, Malang	-8.06654	112.65543	9	
+Madrasah Aliyah Al Hayatul Islamiyah	Jl. KH. Malik Dalam No.01, RT.01/RW.04, Malang Kota	-7.99517	112.65081	9	
+Madrasah Diniyah Daruttaibin	Jalan Sukomakmur 19, Tulungagung	-8.16049	111.85770	9	
+Madrasah Tahfidzhil Quran Al Anshor	Jalan Masjid 4, Malang Kabupaten	-7.95768	112.00740	9	
+Madrid Coffee Shop	Jl. Jend. Ahmad Yani Utara No.176, Purwodadi, Kec. Blimbing, Kota Malang	-7.93215	112.64736	9	c
+PP Sabilun Najah Madrasah Miftahul Ulum 01	Wonorejo 23, Pasuruan	-7.69186	112.81754	9	
+Madrasah Tsanawiyah Miftahulhuda	Jalan Mayor Damar 32, Malang Kabupaten	-8.16730	112.70979	9	
+Madrasah Sunniyah Salafiyah Pasuruan	Jl. Kh. Wachid Hasyim Gg. 7, Pasuruan	-7.64134	112.90483	9	
+Madrasah Nurul Ihsan	Desa Karang Nangger, Sampang	-7.12266	113.31734	9	
+Madrasah Aliyah Az-Zain	Dsn, Jatisari, Jatipunggur, Kec. Lengkong, Nganjuk	-7.51879	112.06705	9	
+Madrasah Aliyah Darul Arifin Ponorogo	Jalan Nyai Jl. Ageng Serang No.14, Ponorogo	-7.86716	111.44833	9	
+Madrasah Aliyah Az-Zain	Dsn, Jatisari, Jatipunggur, Kec. Lengkong, Nganjuk	-7.49593	112.04866	9	
+Madrasah Diniyah Al-Karim	Dusun Nglakar RT.03 / RW.05 Desa Kembangan Kecamatan Sukomor, Magetan	-7.60185	111.39621	9	
+Madrasah Ibtidaiyah PPI Bintang Sembilan	Jl. Madrasah No.22, Lamongan	-7.10326	112.16821	9	
+Madrasah Ibtidaiyah NU Tarbiyatul Islam	Jl. Pattimura No.99, Kudus	-6.82344	110.85123	9	
+Madrasah Miftahul Ulum	Jl. Raya Warungdowo Timur, Pasuruan	-7.68740	112.88642	9	
+Madrasah Diniyyah Yanabi'ul Falah	Jl. Jend. Sudirman No.208, Kudus	-6.80869	110.87305	9	
+Madrasah Ibtidaiyah Ar-Roudhoh	Jalan Slamet Riyadi, Jember	-8.14268	113.72758	9	
+Madrasah Ghozaliyyah Syafi'iyyah	Jl. Daendles - Serang, Desa Karangmangu, Sarang, Rembang	-6.74088	111.67247	9	
+Madrasah Aliyah Negeri 2 Kota Malang	Jl. Bandung No.7, Malang Kota	-7.96100	112.62215	9	
+Madrasah Aliyah Darul Hidayah	Jl. Samudera No 01 Desa Tirtoyudo Kec. Tirtoyudo Kabupaten M	-8.24740	112.81738	9	
+Madrasah Ibtidaiyah Nahdlatul Wathan Licin	Jl. Raya Licin No.30 B, Banyuwangi	-8.19258	114.26694	9	
+Madrasah Ibtidaiyah Swasta NU Putri	Jl. Yulius Usman No.14 B, Malang Kota	-7.98603	112.62800	9	
+Madrasah Miftahul Ulum 01	Jebung Kudul RT 02 RW 01 Tlogosari, Bondowoso	-7.99790	113.93391	9	
+Madrasah Ibtidaiyah Miftahul Ulum	Jl. Dorowati No.01, Batu	-7.87116	112.53056	9	
+Madrasah Ibtidaiyah Islamiyah Glenmore	Jl. Al Hamid, Banyuwangi	-8.30000	114.05190	9	
+Madrasah Aliyah Bahrul Ulum	Pd. Pesantren Bahrul Ulum, Pintu Gerbang, Jombang	-7.51837	112.23352	9	
+Madrasah Tsanawiyah KHM-Sa'id	Jl. Babatan No.30, Malang Kota	-8.03783	112.63539	9	
+Madrasah Ibtidaiyah Miftahul Ulum	Gg. IX No.42, RT.6/RW.XI, Surabaya	-7.23515	112.73993	9	
+Madrasah Tsanawiyah Negeri Sidoarjo	Jalan Stadion 150, Sidoarjo	-7.43845	112.72588	9	
+Madrasah Miftahul Ulum 01	Jalan Tlogosari 3, Bondowoso	-7.96935	113.92033	9	
+Madrasah Ibtidaiyah Roudlatut Tholibin	Jalan Jepang Pakis, Kudus	-6.82740	110.86158	9	
+Madrasah Aliyah Swasta Terpadu Al Falah	JL. Desa Wonoanti, Gandusari, Trenggalek	-8.12041	111.69152	9	
+Tpq Madrasah Diniyah Baiturrahman Demuk Pucanglaban	Jalan Raya, Tulungagung	-8.18946	112.01758	9	
+Madrasah Ibtidaiyah Miftahus Shibyan	Jl. Masjid No.08, Malang Kabupaten	-8.27263	112.57355	9	
+Madrasah Nurul Ihsan	Desa Karang Nangger, Sampang	-7.15199	113.29237	9	
+Madrasah Aliyah Negeri 1 Gresik	Jalan Raya Bungah 46, Gresik	-7.05225	112.57059	9	
+Madrasah Ibtidaiyah Salafiyah	Jalan Ketapang, Sidoarjo	-7.37328	112.70224	9	
+Madrasah Tsanawiyah Sunan Ampel	Jalan Tenggumung Wetan 1, Surabaya	-7.22493	112.75797	9	
+Madrasah Darul Ulum	Pasuruan	-7.66577	112.89342	9	
+Madrasah Ibtidaiyah Mustafidin Cepoko	Jalan Raya Wlingi-Kesamben, Blitar	-8.11356	112.33698	9	
+Madrasah Tsanawiyah Negeri 5 Ngawi	Jalan Raya Paron 48, Ngawi	-7.40531	111.44318	9	
+Madrasah Ibtidaiyah Bahrul Ulum	Surabaya	-7.31278	112.69376	9	
+Madrasah Tsanawiyah Negeri 1 Paron	Jln.Raya Pron No. 01 Kec. Paron,Kab. Ngawi	-7.43336	111.39948	9	
+Madrasah Diniyah Nurul Hasan	Dusun Klagen RT 01 RW 02 No. 15 Desa Maguwan, Ponorogo	-7.97813	111.52113	9	
+Madrasah Ibtidaiyah Nahdlatul Athfal	Jalan Bulak Jaya III 39, Surabaya	-7.21381	112.75601	9	
+Madrasah Aliyah Al Qodiri	Komplek Pondok Pesantren Al Qodiri, Jl. Manggar No.139 A, Jember	-8.15798	113.69215	9	
+Madrasah Ibtidaiyah Kenongomulyo	Jalan Uteran Gorangareng, Magetan	-7.71074	111.46403	9	
+Madrasah Ibtidaiyah Umar Zahid	Jl. Embong Miring No.82, Jombang	-7.57804	112.14983	9	
+Madrasah RA Tarbiyatul Islamiyah	Gresik	-7.34448	112.59463	9	
+Pondok Pesantren dan Madrasah Diniyah Putra Putri Bustanul Ulum	jl.Sultan Agung No.15, Ngawi	-7.51672	111.25636	9	
+Madrasah Ibtidaiyah Irsyadusy Syubban	JL. KH. Ahmad Desa No.527, JL. KH. Ahmad Desa No.527, Bojonegoro	-7.15832	111.61929	9	
+Madrasah Ghayatul Anwar	Banuaju Barat, Sumenep	-6.97822	114.01861	8	
+Madrasah Tsanawiyah Al-Miftah	Jalan Waringin 75, Jember	-8.04418	113.36652	8	
+Madrasah Tanwirul Afkar	Jalan Bilaporah Timur Socah, Bangkalan	-7.07537	112.74596	8	
+Madrasah Syar'iyah MF	Jl.Masjid besar Baiturrahman Ds.Beji Kec.Jenu, Tuban	-6.89431	112.04922	8	
+Madrasah Ibtidaiyah Swasta Zainul Yasin	Gg. Bayusari 5 No.231 Kelurahan, Probolinggo	-7.77340	113.22716	8	
+Madrasah Aliyah Terpadu Sunan Ampel	Jl. Jakgung. Suprapto No.14, Jombang	-7.55381	112.23345	8	
+Madrasah Aliyah Nurul Hidayah	Jalan Masjid Baiturrohman, Krian, Sidoarjo	-7.40066	112.58967	8	
+Madrasah Diniyyah Qur.aniyyah Far'iyyatul Falah Jenggrik	Jenggrik Rt 06B jenggrik, kedawung, Sragen	-7.49494	111.01105	8	
+Madrasah Tsanawiyah Negeri Geneng	Geneng Kendali Randu Songo Geneng Karang Asem II Geneng Ngaw	-7.48710	111.41663	8	
+Madrasah Ibtidaiyah Swasta Darussalam	Jl. Sanan Bawah No.64, Malang Kota	-7.96183	112.64559	8	
+Madrasah Ibtidaiyah Assalam	JL. Diponegoro, Lr. 2.17B, Cepu, Blora	-7.15983	111.56488	8	
+Madrasah Tsanawiyah Negeri Bangsal	Jalan Pendidikan, Gampang, Sumbertebu, Mojokerto Kabupaten	-7.50697	112.49509	8	
+Madrasah Aliyah Al Rosyid Bojonegoro	Jalan KH R Muhammad Rosyid 28, Bojonegoro	-7.18377	111.86543	8	
+Madrasah Aliyah Almaarif	Jl. Ronggolawe No.07, Malang Kabupaten	-7.89062	112.66584	8	
+Madrassah Ibtidaiyah Al-Huda	Ds Banyuarang,Ngoro, NGORO JOMBANG, Indonesia	-7.67544	112.26168	8	
+Madrasah Ibtidaiyah Himmatul Ulya	Jalan Tlasih, Tulangan, Sidoarjo	-7.47306	112.62182	8	
+Madrasah Aliyah Al Masyhur	Jalan Bakalan 1,Bakalan,Bugul Kidul, Pasuruan Kota	-7.67241	112.92182	8	
+Madrasah Tsanawiyah Ibadurrahman	Jl. S. Supriadi No.80 B, Malang Kota	-7.99905	112.61845	8	
+Madrasah Tsanawiyah Masyithah	Jl. KH Shiddiq No.41, Jember	-8.17615	113.69388	8	
+Madrasah Ibtidaiyah	JL. Timur Pasar, 68466, Banyuwangi	-8.31123	114.05424	8	
+Madrasah Darul Ulum	Dsn Pd Wuluh, Probolinggo	-7.84736	113.22134	8	
+Madrasah Ibtidaiyah Dempelan	Jalan Dempelan, Madiun	-7.61783	111.57540	8	
+Madrasah Miftahul Ulum Masangan	Dusun Masangan Parasrejo Pohjentrek Pasuruan	-7.66637	112.87729	8	
+Madrasah Aliyah Al Rosyid Bojonegoro	JL KHR. MOH ROSYID NO. 28, Bojonegoro	-7.17476	111.86684	8	
+Madrasah Tsanawiyah Bahrul Ulum	Jalan KH Hasyim Asyari 17, Tambak/empang ??	-6.89930	112.54810	8	
+Madrasah Aliyah Sunan Ampel	Jl.Bangsal, BD. Mandarsari, Desa Sumberkima, Kec. Gerokgak, 	-8.14324	114.59944	8	
+Madrasah Ibtidaiyah Tri Shakti	Jl. Raya Tandes Lor No.3, Surabaya	-7.25998	112.68868	8	
+Madrasah Ibtidaiyah Darul Huda	Jl. Sekarputih No.488, Mojokerto Kota	-7.46250	112.46410	8	
+Madrasah Aliyah Nurul Qarnain	Jalan Imam Sukarto Balet Baru, Jember	-8.07059	113.83109	8	
+Madrasah Ibtidaiyah Sulaimaniyah	Jalan Masjid Kauman 60, Jombang	-7.53271	112.34470	8	
+Mushola and Madrasah Sabilul Huda	Jl. Raya Penarukan, Malang Kabupaten	-8.13071	112.58347	8	m
+Madrasah Bertaraf Internasional Amanatul Ummah	Jalan Tirtawening 2, Mojokerto	-7.65261	112.55943	8	
+Madrasah Ibtidaiyah Muhammadiyah Sudung	Rt. 007 Rw. 006, Wado Kedung Tuban, Blora	-7.19703	111.47588	8	
+Madrasah Ibtidaiyah Madinul Ulum	Jalan Sukomakmur 73, Tulungagung	-8.15961	111.85837	8	
+Madrasah Ibtidaiyah Taufiqul Hidayah	Jalan Randu Bango 60, Mojokerto Kabupaten	-7.50463	112.54266	8	
+Madrasah Aliyah Sunan Gunung Jati	Jl. Joyoboyo Timur No.161, Kediri Kabupaten	-7.81272	112.09762	8	
+Madrasah Ibtidaiyah Nurul Ulum	Bulu, Sugihwaras	-7.31336	111.97315	8	
+Madrasah Aliyah Fatwa Alim	Jl. Jeruk No.12, Madiun	-7.49918	111.69539	8	
+Tpq & Madrasah Diniyah Arbabul Ulum	TPQ MADIN ARBABUL ULUM, Tuban	-7.09663	111.96406	8	
+Madrasah Ibtidaiyah Swasta Syafi'iyah	Jalan Klenang Lor, Probolinggo	-7.83835	113.32715	8	
+Madrasah As Sunnah An Nabawiyah	Jl. Kapuas No.20, Blitar	-8.08839	112.16142	8	
+Madrasah Tsanawiyah Irsyadut Thulab	Kedaton, RT. 02 RW. 04, Pulorejo, Purwodadi, Area Sawah, Pul, Grobogan	-7.06437	110.86418	8	
+Madrasah Ibtidaiyah	Jalan Bagbogo, Malang Kabupaten	-8.16324	112.69366	8	
+MA Madrasatul Qur'an Tebuireng	Jalan Irian Jaya 47, Jombang	-7.60647	112.23902	8	
+Madrasah Ibtidaiyah Roudlotun Nasiin Pucungsari	Jalan Irian,Garum, PANATARAN, Indonesia, Blitar	-8.10078	112.16998	8	
+Madrasah Aliyah Muhammadiyah 1 Jember	Jl. Kota Blater No.Km. 3, Jember	-8.36189	113.63027	8	
+Madrasah Ibtidaiyah Al Hidayah YPSM	Jl. Anyelir No.56, Kediri Kabupaten	-7.75469	112.18060	8	
+Madrasah Aliyah Annajah	JL. RAYA PP. AN-NAJAH I KARDULUK, Sumenep	-7.10869	113.70654	8	
+Madrasah NU Al Munawwaroh	Jalan Kudus-Colo KM.12	-6.71262	110.88206	8	
+Tpq & Madrasah Diniyah Arbabul Ulum	TPQ MADIN ARBABUL ULUM, Tuban	-7.08882	111.95750	8	
+Madrasah Ibtidaiyah Nurul Hidayah	Jalan Pogot I 15-19, Surabaya	-7.23551	112.78617	8	
+Madrasah Ibtidaiyah Sunan Kalijogo Pisang Candi	Jl. Pisang Candi Barat No.39, Malang Kota	-7.97611	112.60943	8	
+Madrasah Ibtidaiyah Mambaul Maarif	Jalan Imam Bonjol 77, Jombang	-7.53652	112.22083	8	
+Madrasah Ibtidaiyah Roudlotul Mubtadi'in	Kebonangung, Sumber Agung, Dander	-7.21186	111.82445	8	
+Madrasah Ibtidaiyah Muhammadiyah 3	Jalan Penatarsewu, Sidoarjo	-7.51818	112.74242	8	
+Madrasah Ibtidaiyah Tarbiyatut Tholibin	Jln. Raya Sembung-Gudo, Gg. Masjid No.7, Jombang	-7.58498	112.17111	8	
+Madrasah Ibtidaiyah Raudlatul Jannah	Krajan, RT.04/RW.01, Probolinggo	-7.85803	113.33530	8	
+Madrasah Tsanawiyah Negeri Probolinggo	Jalan Perumahan Kentangan Citarum IV 28, Probolinggo Kota	-7.75600	113.19543	8	
+Madrasah Tsanawiyah Negeri Sidorejo Wungu	Jalan Lawu 14, Madiun Kabupaten	-7.66266	111.53511	8	
+Madrasah Ibtidaiyah Roudlotuth Tholibin	JL. Rajawali, RT. 06 RW. 02, Sumberayu, Muncar, Banyuwangi	-8.44794	114.31053	8	
+Madrasah Aliyah Raudlatul Ulum	Jalan Karang Anyar, Lebak, Pejagan, Kec. Bangkalan	-7.02566	112.74972	8	
+Madrasah Aliyah Mashudiyah	Jalan Sunan Giri XVIII F/8,Wilayah Kec Kebomas Lainnya, Gresik	-7.16953	112.63481	8	
+Madrasah Ibtidaiyah Roudlotut Tholibin	Jl. Brawijaya No.13, RT.13/RW.03, Malang Kabupaten	-7.93792	112.55772	8	
+Madrasah Ibtidaiyah Nurul Islam	Jalan Alun-Alun Barat 2, Lumajang	-8.13512	113.22374	8	
+Madrasah Ibtidaiyah Al Falah	Karangsono, Dander, Bojonegoro	-7.23554	111.83003	8	
+Madrasah Aliyah Swasta Tanwirul Qulub	Jl. Babat - Bojonegoro No.305	-7.12448	112.10170	8	
+Madrasah Ibtidaiyah Raudlatul Ulum Putra	Jl. Raya Ganjaran No.2, Malang Kabupaten	-8.13943	112.61422	8	
+Madrasah Ibtidaiyah Manbail Futuh	JL. Masjid Besar Baiturahman, Jenu, Rawasan	-6.79301	111.96426	8	
+Madrasah Daarul Ulum Pati	Tamansari Sani 03/03, Pati	-6.72482	111.01739	8	
+Madrasah Aliyah Maarif	Jalan Raya Bakung, Udanawu, Tapan, Bakung, Blitar	-8.02010	112.03922	8	
+Madrasah Tsanawiyah YPM 1 Wonoayu	Jalan Raya Wonoayu, Jimbaran Kulon, Sidoarjo	-7.44039	112.63208	8	
+Madrasah Syar'iyah MF	Jl.Masjid besar Baiturrahman Ds.Beji Kec.Jenu, Tuban	-6.83052	112.00423	8	
+Madrasah Tsanawiyah Negeri Darul Hikmah	Jalan Raya Ngrambe Ngrambe Walikukun Betali Babadan Ngawi	-7.49990	111.21653	8	
+Madrasah Ibtidaiyah Swasta Tarbiyatul Islamiyah	Jl. Sukapura No.45, Probolinggo Kota	-7.77497	113.17050	8	
+Madrasah Ibtidaiyah Sunan Kalijogo Mergan	Jl. Mergan Raya No.56, Malang Kota	-7.98412	112.61300	8	
+Madrasah Diniyah Al Kautsar	JL. Lawu Gang IV, Nologaten, Ponorogo	-7.86777	111.46600	8	
+Yayasan Madrasah Aliyah Sumber Bungur	Jalan Raya Pakong, Pamekasan	-7.03975	113.55476	8	
+Madrasah Ibtidaiyah Negeri	Ds Mojosari, Situbondo	-7.74708	114.22089	8	
+Madrasah Diniyah Al-Muniib	Jl. Soneta No.7, RT.66/RW.14, Malang Kabupaten	-8.03890	112.61536	8	
+Madrasah Tsanawiyah Swasta Raudlatul Falah	Glagas, Tembelangan, Sampang	-7.18900	113.25174	8	
+Madrasah Diniyah Ula Al Hikmatul Islamiyah	JL. Adi Podai No.36, Situbondo	-7.73666	113.68898	8	
+Yayasan Madrasah Aliyah Kanjeng Sepuh	Jalan Pemuda 75, Gresik	-6.98657	112.55511	8	
+Madrasah Aliyah Putri Miftahul Ulum	JL. Kebun Baru, Pamekasan	-7.16221	113.48296	8	
+Madrasah Ibtidaiyah Nasrul Ulum	Jl. Raya Bocek, Malang Kabupaten	-7.89570	112.60128	8	
+Madrasah Tsanawiyah Al Hayatul Islamiyah	Jln.Kh.malik dalam, Malang	-8.00826	112.64503	8	
+Madrasah Ibtidaiyah Al Asyhar	Jalan Kanoman Utr S Legowo, Bungah, Bedanten	-7.01054	112.59893	8	
+Madrasah Ibtidaiyah Tarbiyatus Saadah	JL. Masjid Jami, Bejan, Siwalan, Panceng, Gresik	-7.15924	112.65865	8	
+Madrasah Ibtidaiyah Miftahurrohman	Ds Pundut Terate,Benjeng, CERME, Indonesia, Gresik	-7.24316	112.49567	8	
+Madrasah Ibtidaiyah Nurul Fatah	Jalan Seruji 37, Banyuwangi	-8.28933	113.98098	8	
+Madrasah Ibtidaiyah Swasta Salafiyah	Jl. Raya Pajarakan No.100, Probolinggo	-7.76819	113.38541	8	
+Madrasah Ibtidaiyah Mabadi Khoiril Umah Keputran	Jalan Keputran V/25, Surabaya	-7.27588	112.74297	8	
+Madrasah Ibtidaiyah Miftahul Huda	Jalan Tambak Agung Tmr,Ambunten, AMBUNTEN, Indonesia, Sumenep	-6.90308	113.75185	8	
+Madrasah Ibtidaiyah Imam Bonjol	Jalan Letjen S Parman X 20, Jember	-8.18213	113.71701	8	
+Madrasah Aliyah Tanwirul Qulub Sungelebak	Sungelebak, Lamongan	-7.03186	112.35130	8	
+Madrasah Aliyah Bustanul Ulum	Jl. Raya Wringin Agung Krajan II, Jember	-8.25362	113.38509	8	
+Madrasah Tsanawiyah Walisongo	JL. P Diponegoro, No. 57-A RT. 005 RW. 08, Ngarus, 59112, Pati	-6.74870	111.04028	8	
+Madrasah Aliyah Hasyim Asy'ari	Jalan Jogoroto, Jombang	-7.59272	112.27333	8	
+Madrasah Aliyah Nidzhomiyah	Jl. Darmo Sugondo No.75, Jombang	-7.46091	112.22182	8	
+Madrasah Ibtidaiyah Salafiyah	Jl. Raya Balen No.180, Bojonegoro	-7.18984	111.96966	8	
+Madrasah Ibtidaiyah Negeri Arjasa	Jalan Rengganis,Arjasa, ARJASA, Indonesia, Jember	-8.10222	113.73788	8	
+Madrasah Aliyah Negeri	Jalan Raya Putat Lor, Malang Kabupaten	-8.16600	112.61678	8	
+Madrasah Tsanawiyah Nurul Jadid	Jalan Lingkungan Morogan Gg 3, Mojokerto Kota	-7.48836	112.42026	8	
+Madrasah Ibtidaiyah Swasta Miftahul Falah	Tonggur, Galis, Bangkalan	-7.10924	112.95795	8	
+Madrasah Tsanawiyah Brawijaya	Jalan Sekar Putih 621, Mojokerto Kota	-7.46124	112.45597	8	
+Madrasah Tsanawiyah Al-Basyariyah	JL. Basyariyah, No. 04, Lengkong, Sukorejo, Ponorogo	-7.84070	111.44250	8	
+Madrasah Ibtidaiyah Mambaul Jadid	Jalan Urek Urek, Gondanglegi, Malang Kabupaten	-8.13840	112.65681	8	
+Madrasah Aliyah Hamid Rusydi	Jl. Mayjen Sungkono No.22, Malang Kota	-8.00383	112.64404	8	
+Madrasatul Qur'an Al-Maftuh		-7.60047	112.20031	8	
+Yayasan Madrasah DARUL ULUM	Jl. Yayasan Darul Ulum Dsn. Angsanah I Ds. Lenteng Barat Kec	-7.01667	113.86700	8	
+Madrasah Ibtidaiyah Nahdlatul Ulama	Jalan PB Sudirman Raya 374, Kraksaan, Probolinggo	-7.75700	113.20955	8	
+Madrasah Raudlotul Islam	Jl. Raya Kedungdung, Sampang	-7.08680	113.25539	8	
+Madrasah Ibtidaiyah Negeri Lengkong Sukorejo	Desa Lengkong Sukorejo, Sukorejo, Ponorogo	-7.87223	111.40089	8	
+Madrasah "Nurul Hidayah" Sambirobyong Sumbergempol Tulungagung	Jl. Makam no.1 Dsn. Pedan, Ds. Sambirobyong, Kec. Sumbergemp, Tulungagung	-8.08391	111.95499	8	
+Madrasah Aliyah Hasyim Ashari	Jalan Bangsri 162, Sepanjang, Sepanjang, Malang Kabupaten	-8.17729	112.68723	8	
+Madrasah Ibtidaiyah Muhammadiyah 1 Gambiran	JL. Gembolo, RT. 006/03, Gambiran, Banyuwangi	-8.42447	114.23495	8	
+Madrasah Muallimin Muallimat 6 Tahun BU Tambakberas	Jl. Tanjung Tambakberas, Jombang	-7.52049	112.23846	8	
+Madrasah Ibtidaiyah Fathul Ulum	Jl. Kerinci No.16, Madiun	-7.66856	111.54469	8	
+Madrasah Ibtidaiyah Maarif Nu Hidayatul Mubtadiin	Mojokerto, Jalan Masjid An Nawawi, Jatirejo, Indonesia	-7.47209	112.43392	8	
+Madrasah Ibtidaiyah Al - Fattah Kota Malang	Jl. Candi Telaga Wangi No.39, Malang Kota	-7.94603	112.63680	8	
+Madrasah Ibtidaiyah Swasta Hidayatul Mubtadiin	Jalan Raya Wedi, Bojonegoro	-7.19880	111.89232	8	
+Madrasah Ibtidaiyah Negeri	Sroyo Jaten,, Jaten, Karanganyar	-7.53929	110.88526	8	
+Madrasah Aliyah Sunan Ampel	Jl. Kaki Proyo, Bojonegoro	-7.20043	111.88958	8	
+Madrasah Ibtidaiyah Miftahul Huda	Jalan Ketawang 50, Malang Kabupaten	-8.16772	112.61771	8	
+Madrasah Ibtidaiyah Nahdlotus Shibyan	Gelang Road, Gelang, Madiun	-7.77583	111.52458	8	
+Madrasah Tsanawiyah Al-Ma'Arif 02 Singosari	Jalan Raya Singosari 55, Malang	-7.89229	112.66643	8	
+Madrasah Diniyah Al Amin	JL. Sriti, No. 15b Rt. 26 Rw. 7, Mangunharjo, Madiun	-7.63700	111.51402	8	
+Madrasah Aliyah Keagamaan Nahdlatul Ulama	Jalan Ciliwung 52, Blitar Kabupaten	-8.07288	112.16647	8	
+Madrasah Ibtidaiyah Darussalam	Jalan Krempyang,Tanjunganom, WARUJAYENG, Indonesia, Nganjuk	-7.62134	112.02089	8	
+Madrasah Ibtidaiyah Darussalam 01	Jalan Flamboyan 26, Jember	-8.29482	113.48653	8	
+Madrasah Tsanawiyah Ahmad Dahlan	Jalan Raya Sumoroto, Kauman, Somoroto, Ponorogo	-7.86442	111.40588	8	
+Madrasah Ibtidaiyah Nurul Iman	Jalan Asem No. 10, RT. 7 RW. 10, Gandong, Bringin, Ngawi	-7.41180	111.43831	8	
+Madrasah Aliyah Swasta YPI Turen	Jl. Panglima Sudirman No.181, Malang Kabupaten	-8.17044	112.68933	8	
+Madrasah Tsanawiyah Negeri	Jalan Turirejo, Blora	-6.97459	111.48930	8	
+Madrasah Aliyah Trisula	Jl. Cempaka No.30, Blitar	-8.10246	112.15701	8	
+Madrasah Ibtidaiyah Islam Pucangro	Jalan Raya Pucangro, Lamongan	-7.04283	112.34845	8	
+Madrasah Ibtidaiyah Raden Fatah	Jalan Ngaglik IV B/627, Malang	-7.98657	112.60675	8	
+Madrasah Muallimin Muallimat 6 Tahun BU Tambakberas	Jl. Tanjung Tambakberas, Jombang	-7.52020	112.23417	8	
+Madrasah Aliyah Wahid Hasyim	Jalan KH Fadhol 970, Probolinggo	-7.78208	113.18552	8	
+Yayasan Madrasah Ibtidaiyah Ngatup	Ds Ngatup, Kediri Kabupaten	-7.81210	112.11327	8	
+Madrasah Diniyah Nurul Ulum Rogomulyo	Rogomulyo, Pati	-6.86869	110.99863	8	
+Yayasan Madrasah DARUL ULUM	Jl. Yayasan Darul Ulum Dsn. Angsanah I Ds. Lenteng Barat Kec	-7.03181	113.75306	8	
+Madrasah Tsanawiyah Bahrul Ulum Ngebel	Jalan Nglingi 25, Pupus	-7.80126	111.65408	8	
+Madrasah Diniyah Tarbiyatus Sibyan Serambi Winongan Pasuruan	Serambi Winongan Kidul Winongan Pasuruan Jawa Timur	-7.72787	112.95159	8	
+Madrasah Ibtidaiyah Negeri Sumbersari	Jl. Mahoni No.57, Jember	-8.18349	113.66750	8	
+Madrasah Ibtidaiyah Mifta Ulum	Jalan Kalianyar,Buring,Kedungkandang, BURING, Indonesia, Malang	-8.00063	112.65280	8	
+Madrasah Ibtidaiyah Nurul Islam	Jalan Juwet 30, Lumajang	-8.07783	113.23653	8	
+Madrasah Ibtidaiyah Muhammadiyah Slogo	Karang Tanjung, Rt. 14, Slogo Tanon, Sragen	-7.39581	110.90073	8	
+Madrasah Ibtidaiyah Negeri Cangkringan	Jalan Pace Wetan, Nganjuk	-7.68766	111.92833	8	
+Madrasah Ibtidaiyah Fathus Salafi	Jalan Ajung, Jember	-8.12059	113.85037	8	
+Madrasah Ibtidaiyah Guppi Hadiwarno	Taman, RT. 02 RW. 10, Ngadirojo, Pacitan	-8.23091	111.29651	8	
+Madrasah Miftahul Ulum Al Ghazali Paterongan	Jln. Galis paterongan, Bangkalan	-7.12250	112.97900	8	
+Madrasah Ibtidaiyah Islam Gading Selopuro	Dsn Gading,Wlingi, WLINGI, Indonesia, Blitar	-8.08127	112.32425	8	
+Madrasah Ibtidaiyah Al Khoiriyah	Jalan Ahmad Yani Kepuharjo Kec. Lumajang	-8.11650	113.22903	8	
+Madrasah Bahrul Ulum	Kalampok Panaguan Proppo Pamekasan	-7.12191	113.39483	8	
+Madrasah Tsanawiyah Raden Patah	Jl. Wuluhan No.114, Jember	-8.31216	113.48848	8	
+Madrasah At-Taufiqiyah II	Jln.sumber Sempor dupok kokop Bangkalan	-6.94791	113.05051	8	
+Madrasah At-Taufiqiyah II	Jln.sumber Sempor dupok kokop Bangkalan	-6.98473	113.06832	8	
+Madrasah Ibtidaiyah Nurul Ulum	Jalan Gadungan 36, Tumpang, Malang Kabupaten	-8.06897	112.75396	8	
+Madrasah Ibtidaiyah Tarate	Jalan Kyai Haji Usmuni Tarate, Sumenep	-7.00200	113.86430	8	
+Madrasah Ibtidaiyah Toriqun Najah	Dsn Sukosari Derek,Banjarsari,Glagah, BANYUWANGI, Indonesia	-8.21739	114.30958	8	
+Madrasah Ibtidaiyah Lecari	Ds Lecari, Pasuruan	-7.70096	112.72921	8	
+Madrasah Diniyah "Fathun Nur"	Desa Mori RT 001 RW 001, Bojonegoro	-7.13486	111.84595	8	
+Madrasah Ibtidaiyah Nuzulul Ulum	JL. Ranggawuni No.16, Malang Kabupaten	-8.08916	112.70360	8	
+Madrasah Miftahul Ulum Al Ghazali Paterongan	Jln. Galis paterongan, Bangkalan	-7.12285	112.97377	8	
+Warkop Madrid	Jl. Kampus UMK, Kudus	-6.79231	110.86568	8	c
+Madrasah Diniyah Sabiilul Muhsiniin	Jl. Sumber Sekar, Malang Kabupaten	-7.84609	112.70018	8	
+Madrasah Tsanawiyah Al Faqihiyah	Jalan Dusun Babat, Pasuruan	-7.61463	112.70618	8	
+Madrasah Ibtidaiyah Swasta Roudlotul Huda	Jalan Wedoro Klurak 1, Sidoarjo	-7.46825	112.71799	8	
+Madrasah Roudlotul Hidayah	Kwanyar	-7.11857	112.77161	8	
+Madrasah Tsanawiyah Maarif Putra Putri	Jalan Lamongrejo 58-60, Lamongan	-7.11931	112.41630	8	
+Madrasah Aliyah Miftahul Amal Jiken	Jiworejo, Jiken, Blora	-6.97840	111.50822	8	
+Madrasah Aliyah Nadlatul Ulama	Jalan Kyai Mojo 15, Malang Kabupaten	-8.18404	112.64146	8	
+Madrasah Islamiyah Paloh	(Desa Weru Komplek (Kecamatan Paciran, Kabupaten Lamongan, J	-6.87653	112.44910	8	
+Madrasah Aliyah Ar Rohman	JL. Sulang Sumber, Km 4, 5, Bulu, Rembang	-6.83612	111.33891	8	
+Madrasah Ibtidaiyah GUPPI Hargantoro	Hargantoro, Tirtomoyo, Wonogiri	-7.94658	111.06779	8	
+Madrasah Ibtidaiyah Hidayatul Mutaalimin	Jalan Raya Syayid Mahmud,Dlangu, DLANGGU, Indonesia, Mojokerto Kabupaten	-7.53569	112.43978	8	
+Madrasah Tsanawiyah Negeri Termas	Dsn Babakan Termas, Nganjuk	-7.61641	112.03253	8	
+Yayasan Madrasah Tsanawiyah Imam Syafii	Jalan Babat Jerawat, Surabaya	-7.24074	112.62675	8	
+Madrasah Aliyah Unggulan	DS. SURUHAN LOR, Tulungagung	-8.15821	111.78584	8	
+Madrasah Aliyah Swasta Ar Rowiyah	JL. Kyai Haji Mbah Rowi, Mancengan, Modung, Bangkalan	-7.16435	112.96533	8	
+Madrasah Ibtidaiyah Al Huda	JL. KH Wachid Hasyim No.66, Pacitan	-8.20777	111.10167	8	
+Madrasah Diniyah "Fathun Nur"	Desa Mori RT 001 RW 001, Bojonegoro	-7.15283	111.84445	8	
+Madrasah Tarbiyatul Mubtadiin Berbeluk	Bangkalan	-6.96058	112.86077	8	
+Madrasah Aliyah Negeri Dolopo	Jalan Ponorogo Km 17,7, Delopo, Uteran, Madiun	-7.71095	111.53557	8	
+Madrasah Aliyah Negeri Panekan	Jalan Panekan, Turi - Panekan, Magetan	-7.59932	111.30291	8	
+Madrasah Aliyah Nurul Jadid Sejati	Pondok Pesantren Nurul Jadid Sejati, Jalan Kendal - Geneng, Ngawi	-7.54422	111.36314	8	
+Madrasah Ibtidaiyah Thoriqul Mubtadin	Jalan Raya Kramat, Bangkalan	-7.03062	112.74492	8	
+Madrasah Salafiyah Safiiyah	JL. Krajan Watukebo No.RT 002/02, Banyuwangi	-8.00374	114.40369	8	
+Madrasah Aliyah Negeri Kraton	Areng-Areng Barat, Kraton, Pasuruan	-7.67518	112.84649	8	
+Madrasah Tsanawiyah Nurul Quran	Jl.Ir Juanda No.41, Probolinggo	-7.75501	113.20799	8	
+Madrasah Aliyah An Nur 3	Jalan P Diponegoro IV 262, Malang Kabupaten	-8.17657	112.63676	8	
+Madrasah Ibtidaiyah Roudlotul Ulum	Jalan Abdul Rochim, Gresik	-7.09310	112.58794	8	
+Madrasah Aliyah Aswaja Ngunut	Jl. Raya Pulosari, Tulungagung	-8.09556	111.99203	8	
+Madrasah Ibtidaiyah Miftakhul Huda Nafidah	Jalan Raya Kenep, Beji, Pasuruan	-7.59205	112.75469	8	
+Madrasah Aliyah Maarif Nadahtul Ulama	Jalan Sunan Giri Gg Sunan Giri 13, Blok E/ 26, Gresik	-7.17172	112.63470	8	
+Madrasah Hidayatul Mubtadi'ien Jeding Junrejo	Jalan Hasanudin RT 03 RW 08 Dusun Jeding Desa Junrejo Kota B	-7.90556	112.55442	8	
+Madrasah Diniyah Mafatihul Huda	Bangsongan - Sukoanyar - Mojo, Kediri	-7.87364	111.97466	8	
+Madrasah Tsanawiyah Negeri Bagor	Bagor Kulon Bagor Santren Ngumpul Kec. Nganjuk	-7.58814	111.84704	8	
+Madrasah Ibtidaiyah Fathimiyah	Jalan Malik Ibrahim 19, Gresik	-7.15961	112.65648	8	
+Madrasah Ibtidaiyah Nurul Ulum	Jalan Sari Kemuning	-8.06720	113.08257	8	
+Madrasah Ibtidaiyah NU 35	Desa Langaor, Jombang	-7.53599	112.23831	8	
+Madrasah Diniyah Nailul Munaa	Kaligunting, Majeyan, Bulurejo, Kaligunting, Madiun Kabupaten	-7.55662	111.69066	8	
+Madrasah Mu'allimin NU Malang	Jalan Kolonel Sugiono 10, Malang Kota	-7.99974	112.63132	8	
+Madrasah Ibtidaiyah Raudlatus Shibyan	Jalan Plampang,Paiton, PAITON, Indonesia, Probolinggo	-7.72354	113.49275	8	
+Madrasah Ibtidaiyah Az Zainiyah	Jalan Karanganyar, Probolinggo	-7.71436	113.49344	8	
+Madrasah Tsanawiyah Negeri 2	Jalan Citra Raya 27, Surabaya	-7.30016	112.66516	8	
+Madrasah Ibtidaiyah Darul Falah	JL. Gombolirang, Kabat, Banyuwangi	-8.27342	114.32179	8	
+Madrasah Ibtidaiyah Islamiyah Babadan	Desa Babadan Kec Paron Kab Ngawi	-7.48551	111.32201	8	
+Madrasah Ibtidaiyah Miftahul Huda	JL. Raya Sidodadi, Banyuwangi	-8.00375	114.40369	8	
+Madrasah Aliyah KHM Said	Jalan Babatan 30, Surabaya	-7.30933	112.68006	8	
+Madrasah Ibtidaiyah Salifiyah Kholibiyah	Jalan Masjid 7, Tuban	-7.03700	112.11922	8	
+Madrasah Aliyah Al Muslihun	Jalan Ngrawan, Tulungagung	-8.08120	111.90250	8	
+Madrasah Ilmu Al-Qur'an	Jl. Anggrek, RT.001/RW.012, Jombang	-7.51397	112.23273	8	
+Madrasah Al-Ikhlas Batokaban	Bangkalan	-7.02506	113.01012	8	
+Madrasah Tsanawiyah Kanjeng Sepuh	Jalan Kanjeng Sepuh 2, Gresik	-6.98484	112.57442	8	
+Madrasah Ibtidaiyah Walisongo	Ds Sawohan,Buduran, GEDANGAN, Indonesia	-7.45252	112.78432	8	
+Madrasah Aliyah Nurul Fatah	Dusun Tenggir Tengah, Jl. WR. Supratman No.47, Situbondo	-7.70594	113.99636	8	
+Madrasah Tsanawiyah Nu Terate	Jalan Kyai Haji Abdul Karim 60, Gresik	-7.15324	112.65280	8	
+Madrasah Tsanawiyah Darut Taqwa	Jalan Glatik, Watesnegoro, Ngoro, Kecapangan, Ngoro, Ngoro I, Mojokerto Kabupaten	-7.55388	112.62282	8	
+Madrasah Ibtidaiyah Al-Hilal	Jalan HOS Cokroaminoto Gg Musholla,Tompokkersan,Lumajang, LU	-8.12130	113.20375	8	
+Madrasah Ibtidaiyah Al Hikmah	Jalan Karang Anyar, Malang	-8.05495	112.81329	8	
+Madrasah Aliyah Al Hikmah	JL. Paras Tembok, RT 001/02, 68465, Banyuwangi	-8.36378	114.14824	8	
+Madrasah Ibtidaiyah Negeri	Jalan Syah Bandar I/254, Pasuruan	-7.63711	112.92002	8	
+Madrasah Diniyyah Al Hidayatul Hasanah	Sragen	-7.36547	110.92690	8	
+Madrasah Tsanawiyah Negeri Bibrik	Jalan Dandang Gendis, Kediri Kabupaten	-7.81798	112.04368	8	
+Madrasah Ibtidaiyah Al Hidayah	Jl. Otto Iskandardinata No.177, Jember	-8.19305	113.65252	8	
+Madrasah Ibtidaiyah Darussalam	Jl. Urip Sumoharja No.22, Sumenep	-7.01556	113.87156	8	
+Madrasah Ibtidaiyah Darul Quran	Jalan Muharto V 130, Malang	-7.99197	112.64297	8	
+Madrasah Ibtidaiyah Raudlatul Muta'allimin	Jalan P Diponegoro 4, Blitar Kabupaten	-8.09684	112.08133	8	
+Madrasah Almaruf	Jalan Pahlawan VI/25,Gapuro Sukolilo,Gresik	-7.15874	112.65516	8	
+Madrasah Ibtidaiyah Swasta Muhammadiyah	JL. Raya Dolopo, No. 838, Delopo, Madiun	-7.78744	111.53419	8	
+Madrasah Tsanawiya Al-Muhtadun	Jl. Brantas No.112, Batu	-7.86591	112.52609	8	
+Madrasah Tsanawiyah Al Hidayah	Dusun Pagotan, Jombang	-7.53989	112.27792	8	
+Madrasah Ibtidaiyah An Nuqayah	Jl. Manikam No.22, Sumenep	-7.00888	113.85838	8	
+Madrasah Ibtidaiyah Swasta Darul Ulum	Jl. Trunojoyo No.126, Sumenep	-7.00951	113.85823	8	
+Madrasah Tsanawiyah Raudlatus Shibyan	Jalan Dewi Sartika 252, Kudus	-6.78273	110.86732	8	
+Madrasah Aliyah Negeri 6	Jalan Kepuhdoko, Tembelang, Jombang	-7.45609	112.22787	8	
+Madrasah Tsanawiyah Al Anwar	Jalan Paculgowang, Jombang	-7.52943	112.19716	8	
+Madrasah Tsanawiyah Al Huda Sukorejo	Jalan Ringin Telu, Banyuwangi	-8.58928	114.08354	8	
+Madrasah Ibtidaiyah Mifthahul'ulum	Ds Temon 2,Mojoagung, MOJOAGUNG, Indonesia, Jombang	-7.56722	112.34075	8	
+Madrasah Ibtidaiyah Muhammadiyah	Jalan Singa,Tegalgede,Karang Anyar, KARANGANYARSURAKARTA, In	-7.60060	110.95984	8	
+Madrasah Aliah Teknologi Informasi Berlian	Kutorejo, Mojokerto	-7.52197	112.55819	8	
+Madrasah Nashirul Ummah Mundri	Mundri Sidodadi Bangilan Tuban	-6.94125	111.70633	8	
+Madrasah Nashirul Ummah Mundri	Mundri Sidodadi Bangilan Tuban	-6.95756	111.71124	8	
+Madrasah Raudlatul Ulum Batuguris	Dsn. batuguris tanah merah laok tanah merah, Bangkalan	-7.10993	112.88483	8	
+Pondok Pesantren Madrasatul Quran Lilbanat Mashum Aly	Seblak, Jl. Dusun Prayan, RT.01/RW.01, Jombang	-7.60536	112.23450	8	
+Madrasah Tsanawiyah Bahrul Ulum Kemlagilor	RT.01/RW.02, Lamongan	-7.05639	112.39182	8	
+Madrasah Ibtidaiyah NU Sunan Giri	Jalan Melati, Malang Kota	-7.95473	112.63146	8	
+Madrasah Aliyah Negeri Sidoarjo	Jalan Jenggolo 2, Sidoarjo	-7.44039	112.71995	8	
+Madrasah Aliah Teknologi Informasi Berlian	Kutorejo, Mojokerto	-7.54787	112.53588	7	
+Madrasah Islamiyah Salafiyah Al-Hasan	Ngasinan Rt. 06 Rw. 06 Des. Kedungpanji Kec. Lembeyan, Magetan	-7.75622	111.38443	7	
+Pondok Pesantren Al-Chamdani dan Madrasah Diniyah	Jalan Masjid, Jombang	-7.56172	112.27424	7	
+Madrasah Diniyah Al-Ikhlas	Jl. Muria No.42, Ponorogo	-7.86456	111.47417	7	
+Madrasah Ibtidaiyah Al-Abror 1 Blumbungan	Ds. Blumbungan, Pamekasan	-7.12241	113.58479	7	
+Madrasah Aliyah Negeri	Jalan RM Said, Wonogiri	-7.79876	110.90696	7	
+Madrasah Diniyyah Salafiyyah Bulak	Wonogiri	-7.77143	111.08497	7	
+Madrasah Diniyah Al Kautsar Genengan mbah Kasirah	Genengan RT.02/01 Nglaos Jatinom Kanigoro, Blitar	-8.12880	112.17801	7	
+Madrasah Aliyah Khairudin	Jalan Morcoyo 1, Malang Kabupaten	-8.16721	112.61926	7	
+Madrasah Diniyah Assamaniyah	Bajingjowo Sarang, Rembang	-6.74059	111.67181	7	
+Madrasah Aliyah Khozinatul Ulum Blora	Jl. Mr. Iskandar XII/02 Blora	-6.97370	111.41215	7	
+Gedung Madrasah Diniyah Almujahidin	Genilangit Poncol Magetan	-7.71309	111.23789	7	
+Madrasah Aliyah Khozinatul Ulum Blora	Jl. Mr. Iskandar XII/02 Blora	-6.98250	111.41051	7	
+Madrasah Aliyah Kejuruan Al-Amanah	Jalan Wonogiri-Ponorogo KM/28	-7.81667	110.91701	7	
+Madrasah Diniyah Al-Falaahurrohman	kalangan, nglebak, Kecamatan Gemolong	-7.37471	110.85945	7	
+Madrasah Ibtidaiyah Swasta Khoitiyah	Jalan Masjid Adz Dzakirin 127, Bojonegoro	-7.19936	111.95773	7	
+Madrasah Ibtidaiyah Islamiyah	Jalan H. Thohir 513-514, Bojonegoro	-7.23649	112.03721	7	
+Madrasah Ibtidaiyah Hidayatussubban	Jalan Raya Todanan - Japah, Km. 03, Blora	-6.93684	111.21009	7	
+Madrasah Ibtidaiyah Makrifatul Ilmi Bengkulu Selatan	Jalan Merapi Gunung Ayu Kota Manna, Bengkulu Selatan	-7.97109	112.62514	7	
+Kampus 2 Madrasah Muallimin-Muallimat Tambakberas	Jl. Peteng an Tambakberas, Kecamatan Jombang	-7.51931	112.23849	7	
+Madrasah Tsanawiyah NU Miftahul Ulum	Jalan Taman Safari II 39, Pasuruan	-7.69699	112.62791	7	
+Madrasah Aliyah Tebuireng	Jalan Irian Jaya Cukir 10, Jombang	-7.60868	112.23770	7	
+Madrasah Tsanawiyah Modern Sunan Ampel	Dusun Juwet, Sidoarjo	-7.46441	112.58857	7	
+Madrasah Ibtidaiyah Swasta Sunan Kalijogo	Jalan Raya Wonoayu, Sidoarjo	-7.44253	112.64396	7	
+Madrasah Al Ikhlash Nglaran	Dsn. Nglaran Rt 01 Rw 04 Giriharjo, Kecamatan Ngrambe	-7.53775	111.22311	7	
+Madrasah Aliyah Swasta Rahmat Said	Bongkot, Jombang	-7.51858	112.28043	7	
+Madrasah At Taqwa Setono	Dsn Setono Ds Setono, Kecamatan Ngrambe	-7.52761	111.22997	7	
+Madrasah Diniyah Miftahul Ulum	RT 31 RW 09, Kecamatan Pujer	-7.96711	113.86031	7	
+Madrasah Aliyah Swasta Jabal Noer	Jalan Mangga 78, Sidoarjo	-7.37000	112.70918	7	
+Madrasah Aliyah Negeri (MAN) Sidoarjo	Jl. Jenggolo No. 2, Sidoarjo	-7.43743	112.72331	7	
+Madrasah Ibtidaiyah Miftahul Huda	Jalan Raya Gadel Timur 1, Surabaya	-7.26972	112.67615	7	
+Madrasah Aliyah Swasta Ar Rosyid	Jalan Raya Lontar 100, Surabaya	-7.28413	112.66875	7	
+Madrasah Aliyah Ma'arif 20 Tarbiyatul Huda	Jalan Raden Fatah, Lamongan	-7.12479	112.41248	7	
+Madrasah Ibtidaiyah Ma'arif Nu Taman Jaya	Jalan Greges Tim. 2-4-6, Surabaya	-7.22934	112.68729	7	
+Madrasah Ibtidaiyah Putra Muslim	Jalan Sindujoyo VI 28, Gresik	-7.15120	112.65211	7	
+PONDOK PESANTREN MADRASATU QURA'N DARUL ASMA'	135 Jalan Medayu Utara XXX, Surabaya	-7.32072	112.80736	7	
+Madrasah Aliyah Swasta Assaadah	Jalan Teuku Umar 13, Lamongan	-7.19049	112.46489	7	
+Madrasah Tsanawiyah Unggulan Tunas Bangsa	Jalan Citarum 57, Probolinggo	-7.75912	113.19468	7	
+Madrasah Aliyah Sunan Drajat Sugio Lamongan	Jalan Raya Sugio - Lamongan 397	-7.15660	112.29556	7	
+Madrasah Tsanawiyah Negeri Bangkalan	Jalan Soekarno - Hatta, Bangkalan	-7.04491	112.73960	7	
+Madrasah Aliyah Swasta Al-Imarah	Jalan Situbondo - Banyuwangi	-7.93154	114.38599	7	
+Madrasah Ibtidaiyah Mambaul Ulum	Jalan Dupak Rukun Barat 2, Surabaya	-7.25268	112.70885	7	
+Madrasah Ibtidaiyah Syekh Abdul Qodir Aljailani	Ds. Jogosari 10, Probolinggo	-7.76827	113.42865	7	
+Madrasah Aliyah Plus Khairuddin	Jalan Murcoyo 1, Malang	-8.16988	112.62061	7	
+Madrasah Ibtidaiyah Swasta Yapendawa	Jalan Dawung, RT.13 / RT. 07, Trenggalek	-8.08201	111.75001	7	
+Madrasah Ibtidaiyah Hasyim Asy'ari	Jalan Ahmad Yani, RT. 02 RW. 09, Lingkungan Sembon, Kanigoro, Blitar	-8.11863	112.20270	7	
+Madrasah Ibtidaiyah Swasta Nahdlatul Ulama	Jalan Panglima Sudirman 23, Malang	-8.11002	112.57723	7	
+Madrasah Ibtidaiyah Ma'Arif Mayak	Jalan Sekar Harum 2, Ponorogo	-7.87013	111.48872	7	
+MRI. Madrasah Raudhatul Islam	Lenteng Moktesareh Kedungdung, Sampang	-7.08686	113.25572	7	
+Lantai Ii Kantor Pusat Madrasiyah	jl. Pp Banyuanyar, Kecamatan Palengaan	-7.08637	113.46802	7	
+Madrasah Ibtidaiyah Darul Falah	Jalan Grogol, Padang Baru, Pesucen, Banyuwangi	-8.15756	114.30140	7	
+Madrasah Ibtidaiyah Swasta Darussalam	Jalan Tambak Madu II 55, Surabaya	-7.24666	112.75544	7	
+Madrasah Faidhon Nujum	dusun karang aor taman sareh, Sampang, Jawa Tim	-7.14786	113.28294	7	
+Madrasah Ibtidaiyah Swasta Al Mustofa	Jalan Tambak Deres IV 6-10, Surabaya	-7.23959	112.79533	7	
+Madrasah Ibtidaiyah Muslimat Nu	Jalan Bulak Banteng Wetan VIII 28, Surabaya	-7.22066	112.76303	7	
+Madrasah Aliyah Hidayatullah Cupel	Jl. Raya Pantai Cupel Banjarkembang No.59, Jembrana	-8.36705	114.57013	7	
+Madrasah Diniyah Al Ma'Unah	Kediri, Dusun Sumberagung, Krecek, Badas, Indonesia, Kediri Kabupaten	-7.72785	112.21423	7	
+Madrasah Aliyah Almukmin	Jl. Tulakan-Tegalombo Km08 RT.08/RW.06 Karanggede, Kasihan, 	-8.12381	111.27576	7	
+Madrasah Ibtida'iyah Ma'arif Candi	Jalan Chandi Sayang 2, Sidoarjo	-7.47922	112.71520	7	
+LPI Madrasah Baiturrohman Kelbung Barat	Kelbung Barat, Galis, Bangkalan	-7.07030	113.01720	7	
+LPI Madrasah Baiturrohman Kelbung Barat	Kelbung Barat, Galis, Bangkalan	-7.12099	112.98006	7	
+Madrasah Aliyah Diniyah - MAD PP Karangdurin	Tlambah Karangpenang Sampang	-7.03511	113.37399	7	
+Madrasatul Qur'an Darul FurqonPenataban-Giri-Banyuwangi	Jalan Mawar 16, Banyuwangi	-8.20000	114.35001	7	
+Madrasah Aliyah Nahdlatul Ulama-MANU Lekok	Jalan Kabupaten 72, Pasuruan Kabupaten	-7.67038	113.02721	7	
+Madrasah Al Ikhlas	Ma'had Al Ikhlas, Jl. Mbah Citro, Sidoarjo	-7.42168	112.72914	7	
+TPQ & Madrasah diniyah Yasuka	Gg. Taruna Gg. VII No.43a, Malang Kota	-7.95074	112.66169	7	
+Madrasah Aliyah MHI Bangsalsari	Jember	-8.20865	113.53630	7	
+Madrasah Diniyah Wal-Quran Roudlotul Ulum Malang	Jalan Arif Rahman Hakim 828, Malang	-7.98090	112.62805	7	
+Kolam Renang Batik Madrim	Jalan Raya Cepu, Bojonegoro	-7.13083	111.78728	7	
+Madrasah Aliyah Al-Ikhlas	bondowoso	-7.91667	113.81699	7	
+Madrasah Al Sirojuddin Batu Kessel Bandsel	Jln KH Sirojuddin longkak Ds Bandang Laok Kokop bkl madura j, Bangkalan	-6.95891	113.06042	7	
+Madrasah Ibtidaiyah / Sekolah Dasar Noor Musholla	Jl. Bogen II No.49-51, Surabaya	-7.25027	112.76038	7	
+Madrasah Ibtidaiyah Al-Quran	Jl. Ronggowuni No.1A, Malang Kabupaten	-7.88890	112.66245	7	
+Madrasah Aliyah Rahmatullah	Jalan PGA No.17 A, Bojonegoro	-7.12815	112.12923	7	
+Madrasah Mualimin Mualimat Bahrul Ulum	Jl. Merpati No.27, Jombang	-7.51887	112.23890	7	
+Madrasah Tsanawiyah Negeri 8 Ngawi	jln raya Ngrambe - sine Km 02, Ngawi	-7.48077	111.20933	7	
+Madrasatul Qur'an Darul FurqonPenataban-Giri-Banyuwangi	Jl. Mawar No 16 Penataban Giri, Banyuwangi	-8.20484	114.35667	7	
+Madrasah Aliyah Negeri Ngrambe	Jalan Raya Ngrambe KM/3, Ngawi	-7.48077	111.20933	7	
+Madrasah Ibtidaiyah Hidayatus Shibyan Karangasem	Jalan Sedan 65, Rembang	-6.70913	111.57323	7	
+Madrasah Diniyah Nurul Jadid	Jalan Paiton 1, Probolinggo	-7.72538	113.50892	7	
+Madrasah Ibtidaiyah- MI Babul Huda	Jln. Carangwulung, Jombang	-7.69164	112.38808	7	
+Madrasah Ibtidaiyah Roudlotul Jannah Tandes Surabaya	Jalan Wonorejo Gang II 33, Surabaya	-7.26863	112.66420	7	
+Madrasah Diniyah Infarul Ghoyyi Bangle	Bangle Tanon, Sragen	-7.36808	110.92889	7	
+Madrasah Aliyah Ashri	Jalan KH Siddiq 82, Jember	-8.17730	113.69337	6	
+Madrasah Aliyah Unggulan Tulangan	Jalan Raya Tlasih 7, Sidoarjo	-7.47056	112.62317	6	
+Madrasah Tsanawiyah An-Nadwah	Kalianget, Situbondo	-7.72620	113.64215	6	
+Madrasah Aliyah Tarbiyatus Salafiyah	Jalan Hangtuah 7, Pasuruan	-7.62871	112.90792	6	
+Madrasah Diniyah Nurul huda	Bangkalan	-7.10384	112.86542	6	
+Madrasah Ibtidaiyah Islamiyah Rejomulyo	Jalan Widimulya 6, Madiun Kota	-7.61981	111.53803	6	
+Madrasah Diniyah Al Hidayah	Jl. Brigjend Slamet Riadi Jl. Brigien Slamet Riadi Gg. 1 No., Malang Kota	-7.97277	112.62933	6	
+Madrasah Diniyah Sabilillah	Jl. Raya Tubanan Lama I No.10, Surabaya	-7.27326	112.68336	6	
+Madrasah Diniyah Al-Islamiyah Tegalsari	Dukuh Jinontro, Ponorogo	-7.93474	111.48409	6	
+Madrasah Huffadz Al-Qur'an - MHQ NURIS	Jalan Pangandaran 48, Jember	-8.14388	113.73495	6	
+Madrasah Diniyah Darussalam Brau Lodan Kulon	jalan 3 KM Lodan-Sedan, Rembang	-6.77169	111.58073	6	
+Madrasah ASHRI Jember	Jl. KH Shiddiq, Jember	-8.17891	113.69276	6	
+Madrasah Diniyah Al-Ichsan Official	Jalan Thamrin No.21 Kebonsari Balung Jember	-8.28377	113.53780	6	
+Madrasah Ibtidaiyah (MI) Darul Ulum Tambakoso	Sidoarjo	-7.34786	112.80354	6	
+Madrasah Sirojul Huda	Pati	-6.87608	110.96732	6	
+Madrasah Diniyah Ihya' Ulumiddin	Jl. Kyai H. Zubair No.95, Gresik	-7.16070	112.65808	6	
+Madrosatul Qur'an Qudsiyyah Tanjung	Tanjung sari glundengan wuluhan, Jember	-8.28954	113.55399	6	
+Madrasah Aliyah Annuriyyah	Jl. Dharmawangsa No.86, Jember	-8.20011	113.62397	6	
+TPQ & Madrasah Diniyah Almubarok	Karanglegi RT 01 RW 06,Tangkil,Sragen	-7.39381	111.01595	6	
+Madrasah Diniyah Ali Adam	Jl. Nanas No.3, Ponorogo	-7.95643	111.51051	6	
+Madrasah Al Ghozali	Tulungagung	-8.13996	112.01955	6	
+Madrasah Mulazamah Ula Darussunnah	Jl. Raya Timur.Km.16, RT.Dusun Sumberagung/RW.017/000, Sragen	-7.36222	111.13062	6	
+Madrasah Assyafi'iyyah Pakis, Rembang	Pakis Sale Rembang	-6.72093	111.36961	6	
+Wisata Bukit Mas 1 Cluster Madrid	Block D1, Surabaya	-7.30786	112.66946	6	
+Madrasah Diniyah Baiturrohman Balesari	Jl. Manggis Balesari, Ngajum	-8.03283	112.52290	6	
+Madrasah Diniyah Miftahul Qulub BLB	Garuk Blumbungan, Pamekasan	-7.11818	113.49906	6	
+Madrasah Diniyah Takmiliyah Al-Islamiyah	Jl. Raya Galis, Pamekasan	-7.14375	113.55088	6	
+Madrasah Nurul Ummah	Dusun Talang Laok Rt/Rw 03/01 Desa Talang Kecamatan Saronggi, Sumenep	-7.07255	113.78537	6	
+Madrasah tarbiyatul athfal	jakan parseh socah bangkalan	-7.07351	112.71899	6	
+Madrasah Ibtidaiyah Idhotun Nasyi'in	Jalan Raya Made 3, Lamongan	-7.12010	112.39555	6	
+Madrasah Diniyah Mamba'Unnur	Jl. KH Wahid Hasyim No.1977, Malang Kabupaten	-8.10415	112.63160	6	
+Madrasah Al Hikmah	jln. dr. soetomo, Nganjuk	-7.66297	111.89201	6	
+Madrasah Ibtidaiyah Miftahul Huda	JL. Sukolilo, No. 132, Jiwan, 63161, Madiun	-7.62794	111.48168	6	
+Madrasah Miftahul Ulum Al-Ismailiyah	Taman, Sambiyan, Konang, Bangkalan	-7.04955	113.10336	6	
+Madrasah Diniyah Assaifiyah Syafiiyah	Jl. Raya Tamberu No.1, Pamekasan	-6.89764	113.49761	6	
+Madrasah Ibtidaiyah Nuruzh Zholam	Dusun Banaran, RT 18 RW 09, Krandegan, Gandusari, Trenggalek	-8.11818	111.74579	6	
+Madrasah Diniyah Suryalaya	Jl. Seludang No.2A, Sumenep	-7.02003	113.86251	6	
+Madrasah Diniyah Pondok Tremas	Tremas, Arjosari, Pacitan	-8.12349	111.16880	6	
+Madrasah Diniyah "Miftahul hidayah"	Pamekasan	-7.03940	113.55846	6	
+Madrasah Diniyah Al Fatihiyah Surabaya	Jalan Sombo 49, Surabaya	-7.23313	112.74728	6	
+Madrasah Development Center Jawa Timur	Jl. Raya Juanda II, Sidoarjo	-7.38086	112.74118	6	
+Masjid Ali Madra'i	Tuban	-7.08406	112.11849	6	m
+Madrasah Ibtidaiyah Swasta Sholbiyah	Bojonegoro	-7.12490	112.04288	6	
+Madrasah Ibtidaiyah Islamiyah Wringinagung	Jalan Perkutut 12, Jember	-8.19353	113.40241	6	
+Madrasah Aliyah (MA) Bustanul Arifin	Gresik	-7.28429	112.56194	6	
+Madrasah Diniyah Ittihatul Muballighin	Jl. Simpang Tlk. Bayur No.43, Malang Kabupaten	-7.94409	112.66505	6	
+Madrasah Ibtidaiyah Nurul Ikhlas	Sidoarjo	-7.35817	112.77370	6	
+Madrasah Aliyah Anjasmoro	Jombang	-7.75064	112.37247	6	
+Madrasah Aliyah An-Nur	Jl. KH. Muntaha Kembang Jeruk Banyuates, Sampang	-6.89762	113.15971	6	
+Madrasah Aliyah Nurul Jadid (MANJ)	PP. Nurul Jadid Karanganyar Paiton, Probolinggo	-7.71068	113.49648	6	
+Madrasah Diniyah Darus Salam	Tegal Pasir, Tamanan, Bondowoso	-7.91052	113.82151	6	
+Madrasah Aliyah Islamiyah Malo	Bojonegoro	-7.10509	111.72641	6	
+Madrasah Ibtidaiyah Nurul Hidayah	Jalan Made Selatan, Gresik	-7.27990	112.63074	6	m
+Madrasah Tsanawiyah Negeri Kesamben	Jalan Carangrejo, Jombang	-7.49886	112.33858	6	
+Madrasah Aliyah Tebuireng	Jalan Irian Jaya Cukir 10, Jombang	-7.59562	112.23623	6	
+Madrasah Aliyah Swasta Al Amiriyah	Bojonegoro	-7.31323	111.91953	6	
+Madrasah Diniyah Al Munawarah	Nglongsor, RT. 01/01, Tugu, Krajan, Dermosari, Trenggalek	-8.02491	111.62135	6	
+Madrasah ibtidaiyah Miftahul ulum RI lanasan complong	PTPN XII GUNUNG GAMBIR, Jember	-8.16944	113.71683	6	
+Madrasah Ibtidaiyah Islamiyah Kedung Jambu	Kedung Jambu, Paron, Ngawi	-7.43835	111.35439	6	
+Yayasan Madrasah Aliyah Ittaqu	Jalan Menanggal IV 31, Surabaya	-7.34042	112.72447	5	
+Madrasah Salafiyyah La Tahzan	Tulungagung	-8.07622	111.84640	5	
+OSIS Madrasah Aliyah Negeri Surabaya '10	Jalan Bendul Merisi Airdas ix/20, Surabaya	-7.31242	112.74672	5	
+Madrasah Diniyah Nurul Hikmah	Jalan Kemuning, Pamekasan	-7.16207	113.48393	5	
+Madrasah Miftahul Ulum a45 Rebono	Rebono, Pasuruan	-7.71978	112.80029	5	
+Madrasah Miftahul Ulum Sungiwetan	sungiwetan pohjentrek pasuruan	-7.66254	112.87074	5	
+Madrasah Aliyah Al-Ittihad Poncokusumo Malang	Jalan Raya Belung 1, Malang	-8.03630	112.76868	5	
+Madrasah Ibtidaiyah Nurul Ikhlas	Sidoarjo	-7.36127	112.76385	5	
+Madrasah Tarmub	Jalan Manggar 43, Blitar	-8.10064	112.15527	5	
+Madrasah Diniyah Infarul Ghoyyi Bangle	Bangle Tanon, Sragen	-7.36527	110.93163	5	
+Yayasan Madrasah Ibnu Achmad	Dsn Karang Brt, Banyuates, Ketapang Pamekasan	-6.90563	113.16453	5	
+Madrasah Ibtidaiyah Miftahul Huda Centong 01	Blitar Kabupaten	-8.10796	112.23030	5	
+Madrasah Aliyah Ibrahimy	Dusun Trebungan Krajan, Pesisir, Mlandingan Kulon, Situbondo	-7.76277	113.79115	5	
+Madrasah Aliyah Ibrahimy	Dusun Trebungan Krajan, Pesisir, Mlandingan Kulon, Situbondo	-7.73928	113.76812	5	
+Madrasah Ibtidaiyah Bustanul Ulum	Salam, Notorejo, Tulungagung	-8.08128	111.81814	5	
+Madrasah Ibtidaiyah Mathlabul Huda	Jalan Raya Jombang, Bojonegoro	-7.11340	112.16588	5	
+Madrasah Miftahul Ulum A-37 Cobanjoyo Ranting Pondok pesantren Sidogir	Jl. Bujuk Astrojoyo Kelobuk Wetan Cobanjoyo Kejayan Pasuruan	-7.69175	112.87225	5	
+Madrasah Aliyah Nurul Jadid Kadur	Sakadduk Barat, Bungbaruh, Kadur, Pamekasan	-7.08801	113.51783	5	
+Madrasah Diniyah Nurul Huda	JL. Bogowonto, No. 59, Pakunden, Sukorejo, Blitar Kota	-8.09573	112.14194	5	
+Seksi Pendidikan Madrasah Kota Kediri	Jl. Mayor Bismo, Kediri	-7.80179	112.00911	5	
+Madrasah NuruL Iman	Jl.Pesantren Kec.Gondanglegi, Malang	-8.16295	112.65714	5	
+Madrasah Aliyah Unggulan Hidayatul Arifin	jln.imam rejo, Sidoarjo	-7.44259	112.66344	5	
+Madrasyah Aliya Badrul Arifin - MABA	situbondo	-7.71296	114.09354	5	
+Madrasah Ibtidaiyah Miftahul Ulum	Blitar	-8.13231	112.17960	5	
+Madrasah Manbaul Huda Pamotan	Jalan Raya Jatirogo, Rembang	-6.76375	111.48744	5	
+Madrasah Diniyyah Al-Ikhlas Bahrul 'Ulum	JL. KH. Abdul Wahab Hasbulloh Gg III Tambakberas Timur, Jombang	-7.52135	112.23647	5	
+Madrasah Diniyah Tsamrotul Ulum Tambung	Pamekasan	-7.14963	113.50940	5	
+Madrasah Diniyyah Al-Ikhlas Bahrul 'Ulum	JL. KH. Abdul Wahab Hasbulloh Gg III Tambakberas Timur, Jombang	-7.55000	112.23299	5	
+Madrasah Miftahul Qulub	Bangkalan	-7.15616	112.89155	5	
+Madrasah Diniyah - Madin Nurul Huda	RT.001/RW.003, Tugu, Ngromo, Nawangan, Pacitan, Jawa Timur	-7.98971	111.18314	5	
+Madrasah Ash-Shiddiqi	Jl. Masjid Baiturrahman 45/06 Sukosari, Rejoyoso, Bantur, Malang	-8.26335	112.56181	5	
+Madrasah Ibtidaiyah Darul Barokah	Jalan Jatipurwo 4 16, Surabaya	-7.22267	112.74817	5	
+Madrah Production	Desa Pekuwon, RT.9/RW.5, Mojokerto Kabupaten	-7.48634	112.51019	5	
+Madrasah Diniyah Nurul Islam	Desa Sumberurip, Pronojiwo, Oro-oro Ombo	-8.21235	112.98384	5	
+Madrasah Ash-Shiddiqi	Jl. Masjid Baiturrahman 45/06 Sukosari, Rejoyoso, Bantur, Malang	-8.22643	112.59766	5	
+Madrasah Al-Islam	Jalan Diponegoro 45, Malang	-7.83294	112.69524	5	
+Ma Tsa HI (Madrasah Tsanawiyah Haji Ilyas)	Kasiyan PUGER, Jember	-8.32008	113.46307	5	
+Madrasah Ibtidaiyah Miftahul Qulub	Lamongan	-6.99448	112.40382	5	
+Madrasah Diniyah Al Muhajirin	Jl. Anjasmoro Gang Pengadilan, Malang Kabupaten	-7.82510	112.69363	5	
+Madrosatul Quran	Gg. Basuki Rahmat, Bojonegoro	-7.33977	111.91076	5	
+Madrasah Aliyah Negeri 2 Probolinggo	Jl Raya Karanggeger Kecamatan Pajarakan Kabupaten Probolingg, Probolinggo Kabupaten	-7.77069	113.36997	5	
+Madrasah Diniyah Tanwirul Ma'arif Takerharjo	Desa Takerharjo, Lamongan	-6.95033	112.40134	5	
+Madrasah Ibtidaiyah Swasta Tasywirul Afkar	Dukun	-6.99557	112.45215	5	
+Madrasah Ra Muslimat Nu 070 Puhlimo	Jl. Jawa, RT.01/RW.02, Ponorogo	-7.95272	111.48105	5	
+Madrasah Ibtidaiyah Muhammadiyah 2 Cendoro	Jalan Raya Cendoro, Ngimbang	-6.94470	112.15502	5	
+Madrasah Ibtidaiyah Matholiul Falah	Ds Nambi,Manyar, SEDAYU, Indonesia, Gresik	-7.10896	112.59502	5	
+Madrasah Miftahul Ulum	Sampang	-7.09065	113.25143	5	
+Madrasah Diniyah Annuroniyah Desa Kerep	Desa Kerep Kec. Sulang, Rembang	-6.70000	111.33299	5	
+Masjid Dan Madrasah Diniyah Janteh Tengah	Bangkalan	-7.14690	112.87124	5	m
+Madrasah RA Dewi Sartika	Jalan Sumber Agung, Sumberagung, Rejo Tangan, Tertek, Kec. T	-8.06809	111.89431	5	
+Madrasah Miftahul Ulum	Jalan Kua Kedupok, Probolinggo	-7.77189	113.20230	5	
+Madrasah Ibtidaiyah Islamiyah	Jalan Masjid, Jatisari, Jatipunggur, Lengkong, Nganjuk, Indo	-7.59893	111.91075	5	
+Madrasah Ibtidaiyah Muhammadiyah 23	Surabaya	-7.25011	112.67439	5	
+Madrasah Ibtidaiyah Nurul Islam	JL. Bataal Barat, Sumenep	-7.08808	113.65624	5	
+Madrasah Miftahul Ulum	Jalan Kua Kedupok, Probolinggo	-7.77956	113.22177	5	
+Madrasah Ibtidaiyah Islamiyah	Ds Sirno,Ngoro, NGORO INDUSTRI, Indonesia, Mojokerto	-7.55926	112.63206	5	
+Yayasan lembaga madrasah Diniyah Nurul Ikhsan	Jalan Pronojiwo 11, Lumajang	-8.21231	112.94112	5	
+Madrasah Ibtidaiyah Pembangunan	RT.01/RW.07, Nganjuk	-7.74325	112.01679	5	
+Madrasah Diniyah Assaut Taqwa	Jalan Raya Gaprang 2, Blitar Kabupaten	-8.11855	112.20279	5	
+Madrasah Ibtidaiyah Al Mukhlashin Tanjungan	Ds Medokan Ayu, Surabaya	-7.26527	112.74253	5	
+Madrasah Diniyah Tahfidzul Qur'an As-Syarifah	Kedungreo 02/01 Sambimulyo Bangorejo, Banyuwangi	-8.21960	114.36652	5	
+Madrasah Diniyyah Manba'ul Hikmah Pulo Tempeh Lumajang	Jl a Yani 132 Umbulsari Pulo tempeh, Jember	-8.23231	113.43587	5	
+TPQ Madrasah Raudlatul Uqul	Bangkalan	-6.94451	113.00426	5	
+Madrasah Attaufiqiah II	jln. KH.jumat Sumber Sempor dupok Bangkalan	-7.03424	112.74374	5	
+P.p Dampul Timur Madrasah Miftahur Rohman	Jl.raya ketapang barat, Sampang	-6.89549	113.28056	5	
+Madrasah Diniyah Darul Aitam	Jalan Kyai Haji Mas Mansyur 24, Mojokerto Kota	-7.46649	112.45029	5	m
+Madrasah Diniyah Asy Syakur	Bareng, Ngasem	-7.20016	111.76281	5	
+Madrasah Aliyah Swasta Roudlotul Hikmah	Jalan Raya Banjarsari Cerme Beturing Danau/Waduk Gresik	-7.17760	112.58150	5	
+Madrasah Ibtidaiyah Tahsinul Akhlaq	Surabaya	-7.25649	112.79176	5	
+Madrasah Aliyah Swasta Bustanul Arifin	JL. Kyai Haji Moh Fahri, Km. 08, Luk Guluk, Kokop, Bangkalan	-6.98248	113.04617	5	
+Madrasah Diniyah Tarbiyah Ibtidaiyah Dipokerti	JL. Manggis, No. 24, Coper, Jetis, Ponorogo	-7.93849	111.48122	5	
+Madrasah Diniyyah Ar-Rohmah Sunggun	335 km, Blora	-7.23330	111.43301	5	
+Madrasah Ibtidaiyah Miftahul Huda	Jigang, RT/RW. 02/III, Pakisaji, Kalidawir, Tulungagung	-8.17322	111.94608	5	
+Makam Patih Batik Madrim	Krajan, RT.09/RW.01, Sukolilo	-6.93690	110.89509	5	
+Madrasah Aliyah Negeri 2 Probolinggo	Jl Raya Karanggeger Kecamatan Pajarakan Kabupaten Probolingg	-7.77335	113.36203	5	
+Madrasah Ibtidaiyah Mamba'ul Hikam	Tulungagung	-8.05292	111.91319	5	
+Madrasah Ibtidaiyah Mamba'ul Hikam	Tulungagung	-8.05431	111.89163	5	
+Madrasah Ibtidaiyah Mambaul Ulum	Jember	-8.24053	113.82896	5	
+Madrasah Aliyah MA'arif Sukorejo	Pasuruan	-7.72165	112.72172	5	
+Madrasah Mu'allimin Hasyim Asy'ari	Jombang	-7.60816	112.23729	5	
+Madrasah Diniyah Thoriqun Naja	Jl. Randu Gede, Blitar	-8.12412	112.24967	5	
+Madrasah Tsanawiyah Swasta Sirojul Ulum	JL. Seputih, No. 1, Tegal Waru, Jember	-8.20619	113.69018	5	
+Madrasah Ibtidaiyah Swasta Hidayatul Ummah	Jalan Raya Balong Panggang 169, Gresik	-7.26848	112.44347	5	
+Madrasah Ibtidaiyah Maarif	Singosaren, Jenangan, Ponorogo	-7.85988	111.50699	5	
+Madrasah Raudlatul Ulum Sentol	Bangkalan	-6.90454	113.05025	5	
+Madrasah Ibtidaiyah Islamiyah Sambongrejo	Dk, Bojonegoro	-7.20292	112.03732	5	
+Madrasah Ibtidaiyah Ainul Huda	Jalan Suruh, Nganjuk	-7.72175	112.05087	5	
+Madrasah Islamiyah Plososetro	Plososetro	-7.08368	112.29008	5	
+Taman Pendidikan Al Quran dan Madrasah Diniyah Tarbiyatul Quran	Jalan Dr.Sutomo 160, Probolinggo	-7.75360	113.21693	5	
+Madrasah Ibtidaiyah Tarbiyatul Athfal	Unnamed Road, Parengan	-7.11034	111.88393	5	
+Madrasah Ibtidaiyah Tarbiyatul Islamiyah	JL. Singget Mendenrejo, Kradenan, Blora	-7.24209	111.43961	5	

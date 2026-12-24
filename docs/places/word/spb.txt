@@ -1,0 +1,811 @@
+SPBU Pertamina 5461314	JL.Raya Ngetrep No. 1, Ngetrep, Mojokerto Kabupaten	-7.54629	112.62015	9	g
+SPBU BagoR NgaNjuK	Kerep Kidul, Guyangan, Nganjuk	-7.58227	111.87498	9	c
+Alfamart - SPBU Jenggolo	Jl. Raya Surabaya - Malang No.19, Sidoarjo	-7.44135	112.72041	9	s
+SPBU COCO Lumajang Nogosari	jalan raya nogosari kecamatan rowokangkung kabupaten lumajan	-8.18510	113.29002	9	g
+SPBU Banyuwangi Rogojampi TAC	Jl. Raya Sawahan No.36, Dusun Sidomulyo, Gitik, Kec. Kabat, 	-8.30278	114.29732	9	g
+SPBU Kebon Agung Probolinggo	Jl. Raya Kebonagung, Probolinggo	-7.74838	113.44851	9	g
+SPBU COCO Jember Kenanga	Jl. Kenanga No.83, Ledok, Jember Kidul, Kec. Kaliwates, Kabu	-8.16877	113.69305	9	g
+SPBU Kesamben	Jl. Raya Kesamben, Blitar	-8.14306	112.37315	9	g
+Alfamart SPBU Pepen	Jl. Kenanga, RT.005/RW.001, Malang Kabupaten	-8.08742	112.58803	9	s
+SPBU Sukoanyar	Jalan Raya Lamongan-Babat 1	-7.10253	112.36858	9	g
+SPBKB AKR Tongas	Jl. Raya Panglima Sudirman No.55, Probolinggo	-7.72066	113.08730	9	g
+Spbu 54.614.12	Jl. Raya Tembelang, Jombang	-7.48090	112.23203	9	g
+SPBU Pertamina Tlogotirto	Tanjungsari Tlogotirto Gabus, Grobogan	-7.17463	111.20979	9	g
+SPBU Pertamina Cengkal	Jlpurwoharjo-Mojopuro-Woryantoro Jati Mlopoharjo Wuryantoro, Wonogiri	-7.90340	110.85275	9	g
+SPBU Pertamina	Jl. Mayor Sujadi No.146, Tulungagung	-8.07383	111.91008	9	g
+SPBU Pertamina Cemeng Kalang	Jl. Raya Cemeng Kalang Cemeng Kalang Kecamatan Sidoarjo Jati	-7.44443	112.69165	9	g
+SPBU Lalung	Ngaliyan Lalung Karanganyar	-7.61181	110.94800	9	g
+Utama Raya Hotel, Restaurant, SPBU	Jalan Raya Banyuglugur, Situbondo	-7.72396	113.62078	9	
+SPBU Pertamina	Jl. Kenjeran No.99, Surabaya	-7.24185	112.75732	9	g
+ATM BNI SPBU Plered Masaran	Jalan Raya Masaran, Jetak, Sidoharjo, Sragen	-7.47760	110.92621	9	a
+SPBU Pertamina Podorejo	Jalan, Tulungagung	-8.11591	111.95252	9	g
+SPBU 54.661.08 Kenari	Jl. Kenari No.9, Blitar	-8.11397	112.16440	9	g
+SPBU Ngadirojo	Wonogiri	-7.81560	110.98238	9	g
+SPBKB AKR Grati	Jl. Raya Grati No.9, Pasuruan	-7.70610	112.99316	9	g
+SPBU Rembangkepuh Ngadiluwih	Jl. Kertosono - Tulungagung No.39, Kediri Kabupaten	-7.87149	112.00047	9	g
+SPBU Pertamina 44.593.10 Payaman	Jl. Lingkar Timur, Kudus	-6.83983	110.87435	9	g
+SPBU Pertamina By Pass Suramadu	Morkepek Timur Morkepek Labang, Bangkalan	-7.12843	112.79110	9	g
+SPBU Pertamina	Jl. Letjend. Mt. Haryono No.23A, Kediri Kota	-7.82931	112.01818	9	g
+SPBU Pertamina 54.611.15	Jl. Veteran No.168a, Gresik	-7.18778	112.64693	9	g
+SPBU Pertamina	Jl. Citraraya Boulevard Em-Tx 1, Surabaya	-7.30049	112.66220	9	g
+SPBU Pertamina	Jl. Raya Ponorogo - Madiun No.KM. 7	-7.68247	111.53524	9	g
+SPBU Pertamina Sambeng	Jl. Wonosari-Sambeng No.35, Bojonegoro	-7.14137	111.62173	9	g
+Spbu 54.622.03	Jl. Raya Pucuk, Lamongan	-7.09503	112.29121	9	g
+SPBU Pertamina Plosokandang	Jl. Mayor Sujadi No.12, Tulungagung	-8.07961	111.93154	9	g
+SPBU Bektiharjo	Jl. Raya Bektiharjo, Tuban	-6.93585	112.05563	9	g
+Spbu	Jalan Soekarno - Hatta 28, Probolinggo	-7.75354	113.20118	9	g
+SPBU Malang Penanggungan TAC	JL Bandung Penanggungan, kec klojen, kota Malang, Jawa timur	-7.96196	112.62404	9	g
+SPBU BP-AKR Citraland Surabaya	Jl Emerald Mansion Citraland, Lidah Kulon, Lakarsantri, Surabaya	-7.29762	112.65836	9	g
+SPBU Pertamina	Jl. Malang No.16, Kediri Kabupaten	-7.76302	112.28807	9	g
+SPBU Khusus Pesatir	Jl. Raung, Kediri Kota	-7.83236	111.99492	9	g
+Spbu 54.632.05 Padas Ngawi	pb sudirman, Ngawi	-7.43794	111.53706	9	g
+SPBU Pertamina Balong Sari	Jl. Raya Bibis No.28, Surabaya	-7.25886	112.67941	9	g
+SPBU Pertamina 54.602.62	Jl. Raya Menganti No.250, Surabaya	-7.31347	112.69849	9	g
+SPBU Raya Lontar	Jalan Raya Lontar 123, Surabaya	-7.28569	112.67776	9	g
+Spbu Panggul	Jalan Raya Panggul Slorok Nglebeng Dongko	-8.25108	111.46009	9	g
+Spbu 54.614.11	Jl. Brigjend. Kertarto, Jombang	-7.53016	112.23571	9	g
+Spbu 54.614.06	Jalan Soekarno Hatta 4, Jombang	-7.53790	112.25014	9	g
+Spbu Kedungsuko Nganjuk	Gempol Cablek Kedungsoko Sukomoro, Nganjuk	-7.60410	111.97629	9	g
+SPBU Pertamina	Jl. Soekarno Hatta No.2, Malang	-7.93772	112.62747	9	g
+Spbu	Jl. Semampir Gg. V, Kediri Kota	-7.80026	112.00992	9	g
+SPBU Pertamina Ngagel	Jl. Ngagel Jl. Ngagel Rejo Kidul No.185, Surabaya	-7.29675	112.74241	9	g
+Alfamart SPBU Klaling	Jl. Raya Kudus - Pati	-6.80265	110.93024	9	s
+SPBU Pertamina Jatisrono	Mojosari, Sambirejo, Wonogiri	-7.82959	111.16079	9	g
+Spbu 54.612.32	Jl. Totok Kerot No.1018, Sidoarjo	-7.42972	112.47368	9	g
+Spbu Sulang	Kaliombo Sulang, Rembang	-6.79413	111.37172	9	
+SPBU Pertamina Ngrowo	Jl. Raya Pendowo No.429, Mojokerto Kabupaten	-7.50157	112.51598	9	g
+SPBU COCO Surabaya Soetomo	SPBU COCO JL. DR. SOETOMO NO 87-89 SURABAYA	-7.28482	112.73405	9	g
+SPBU Pertamina 54.601.79	Kayoon St No.48, Surabaya	-7.26983	112.74638	9	g
+SPBU Pertamina	Jalan Raya Pasar Jetis, Mojokerto Kabupaten	-7.40574	112.48020	9	g
+Spbu 54.653.09	Jl. Diponegoro, Batu	-7.87538	112.53114	9	g
+SPBU Geyer	Geyer Ledokdawan Geyer, Grobogan	-7.20953	110.90221	9	g
+Spbu Manunggal	Jl. Manunggal, Tuban	-6.90342	112.08017	9	g
+SPBU Pertamina	Jalan Ciliwung Purwantoro Blimbing, Malang Kota	-7.95238	112.63929	9	g
+SPBU Sawentar	Jl. Irian No.25, Blitar	-8.12689	112.24075	9	g
+Indomaret SPBU Nginden Semolo	Jl. Nginden Semolo No.80, RT.000/RW.00, Surabaya	-7.30049	112.76947	9	s
+SPBU 54.612.38 Janti, Waru, Sda	Jalan Brigjen Katamso 67, Sidoarjo	-7.35025	112.74065	9	g
+SPBU Pertamina 54.612.48	Rest Area KM 25, Gresik	-7.41774	112.69391	9	g
+Nitrogen SPBU Banjar Arum	Jl. Raya Karanglo No.17 D Ruko Mondokoro Selatan, Malang Kabupaten	-7.91039	112.65791	9	g
+SPBU Plesungan	Jl. Ring Road No.Utara, Karanganyar	-7.54090	110.86219	9	g
+SPBU COCO Surabaya Pasar Turi	Jalan Dupak No 15 kelurahan Gundih kecamatan bubutan kotamad	-7.24545	112.72948	9	g
+SPBU Ambengan	Jl. Ambengan No.16, RT.006/RW.08, Surabaya	-7.25610	112.74660	9	g
+SPBU COCO Surabaya Ketintang	Jl. Ketintang Madya No.53, Ketintang, Kec. Gayungan, Surabay	-7.31127	112.72410	9	g
+SPBU Pertamina 54.602.63	Jl. Mayjen HR. Muhammad No.113, Surabaya	-7.28544	112.69759	9	g
+SPBU Pertamina	Jalan Stasiun Kota 62, Surabaya	-7.24261	112.73973	9	g
+SPBU Pertamina 54.632.08	Jalan Ngawi-Solo Timur Nyami Kedungmiri Sambirejo	-7.36435	111.14949	9	g
+SPBU Siliragung	Jl. Bhayangkara, Banyuwangi	-8.56403	114.10894	9	g
+SPBU Lumajang Klakah TAC	Jl probolinggo - wonorejo, klakah kec klakah, kab lumajang 6	-8.01516	113.24012	9	g
+SPBU Waru	Sidoarjo	-7.36511	112.72890	9	
+SPBU COCO Surabaya Taman Sidoarjo	Jl. Raya Taman Km 16, No 24-26 Taman Sidoarjo, Kec. Taman, K	-7.35596	112.69390	9	g
+SPBU Pertamina	Jl. Raya Kediri, Kediri Kabupaten	-7.97721	112.03146	9	g
+SPBU Malasan Probolinggo	Jl.Raya malasan,probolinggo	-7.89904	113.25121	9	
+SPBU Pertamina	Jalan Mojosari Trawas Km 4, Mojokerto Kabupaten	-7.53013	112.56181	9	g
+Spbu Kalijaten	Jalan Karah Tama 17, Surabaya	-7.35243	112.69160	9	g
+SPBU Pertamina	Jl. Mayjen Sungkono No.47, Surabaya	-7.29190	112.72334	9	g
+SPBU Pertamina Sawotratap	Jl. Raya By pass Juanda, Sidoarjo	-7.38162	112.75047	9	g
+SPBU Yosomulyo	Jl. Yosomulyo, Banyuwangi	-8.40755	114.16496	9	g
+SPBU Pertamina Apollo	Jl. Raya Surabaya - Malang No.16, Pasuruan	-7.58268	112.69115	9	g
+SPBU Pertamina 44.591.19 Ngebruk	Jl. Sudirman Sel, Pati	-6.71613	111.15497	9	g
+SPBU Tanjungsari	Jl. Kalibrantas Tanjungsari, Blitar	-8.08879	112.15508	9	g
+SPBU Dharmahusada	Jalan Darma Husada, Surabaya	-7.26678	112.76811	9	g
+SPBU Hadi Mulyo Raya	Jl. Solo - Purwodadi, Sragen	-7.32740	110.86941	9	g
+SPBU mbrakan kertosono	jl.raya kertosono, Jombang	-7.59067	112.13190	9	
+SPBU Plumpang 53.623.24 - Tuban	Plumpang Jawa Timur Indonesia, Tuban	-7.02890	112.09568	9	
+SPBU Pasti Pas Pertamina Madusari Dengok	Jl. Ponorogo - Pacitan No.9	-7.90475	111.46165	9	g
+SPBU PT Dua Bintang Jaya	Jalan Raya BUMIANYAR, Bangkalan	-6.89215	113.09246	9	g
+SPBU Sumbergempol	Jalan Raya Blitar - Tulungagung	-8.08320	111.94978	9	g
+SPBU Pertamina	Jl. Bubutan No.72-76, Surabaya	-7.25251	112.73520	9	g
+Spbu PT.asa jaya group	Jalan Lingga Raya 1, Blitar	-8.08993	112.28690	9	g
+Nitrogen SPBU Panji	Jl. Basuki Rahmat No.12, Situbondo	-7.70291	114.01639	9	g
+SPBU Pertamina	JL. Raya Blitar-Malang, Km 40	-8.13507	112.41665	9	g
+SPBU Brondong 54.622.01	Jalan Raya Brondong, Lamongan	-6.87174	112.28247	9	g
+SPBU Desa Truwolu Ngaringan Grobogan	Sumenrejo Truwolu Ngaringan, Grobogan	-7.09037	111.13553	9	g
+SPBU Pertamina	Jalan Ambengan 16, Surabaya	-7.24929	112.68173	9	g
+SPBU Pertamina Sendangrejo	Jl. Raya Sendangrejo-Jatirogo, Bojonegoro	-7.12486	111.87261	9	g
+SPBU Pertamina Balen	JL.Raya Balen - Bojonegoro	-7.19364	111.95638	9	g
+SPBU 5468134 Wuluh	Jl. Pahlawan No.236, Jember	-8.32024	113.54626	9	g
+SPBU Pertamina Pasti Pas	Jalan Raya Tropodo 9, Sidoarjo	-7.41767	112.69402	9	g
+SPBU Pertamina 44.581.09 Kradenan	Grobogan	-7.15130	111.15294	9	g
+SPBU Pucang	Jl. Mayjen Sungkono No.11-13, Sidoarjo	-7.44278	112.71781	9	g
+Spbu Mayahan	Jl. Raya purwodadi Blora, Grobogan	-7.07786	110.97408	9	g
+SPBU Pertamina 54.601.121 - Pahlawan	Jl. Pahlawan No.35, Surabaya	-7.24981	112.73739	9	g
+SPBU Pertamina Pandugo	Jl. Raya Pandugo No.84, Surabaya	-7.32191	112.78535	9	g
+ATM BNI SPBU Sulfat	Jl. Sawojajar II, Malang Kota	-7.96633	112.66078	9	a
+SPBU Galis	NASIONAL21, Bangkalan	-7.12604	112.99043	9	g
+SPBU Pertamina Wates Kedunggalar	Jl. Raya Solo, Ngawi	-7.39542	111.36761	9	g
+SPBU Pertamina Jetak	Jl. MT. Haryono, Bojonegoro	-7.16354	111.86924	9	g
+SPBU Pertamina 51.601.77	Jalan Diponegoro 87, Surabaya	-7.28463	112.73386	9	g
+SPBU Mayangkara Grup	Unnamed Road, Kediri Kabupaten	-7.91418	112.12965	9	g
+SPBU Pertamina	Jl. Jend. Ahmad Yani No.177A, Ponorogo	-7.87821	111.47142	9	g
+Roti O - SPBU Ngagel	Jl. Ngagel No.185, Surabaya	-7.29721	112.74254	9	f
+SPBU Pertamina	Jl. Raya Singosari No.182, Malang Kabupaten	-7.90287	112.66126	9	g
+Spbu 54.651.78	Jl. Raya Tlogomas, Malang	-7.92097	112.59515	9	g
+SPBU Pertamina Joyo	Jl. Diponegoro, Madiun	-7.62418	111.53449	9	g
+SPBU Pertamina Tambakboyo	Jl. Raya Socorejo, Glondonggede	-6.79765	111.87711	9	g
+SPBU Besuki	Jalan Raya Kalianget, Situbondo	-7.73548	113.67863	9	g
+Spbu Sentul	Jalan Semeru 1999, Lumajang	-8.14558	113.16059	9	g
+SPBU Pertamina	Jalan Pandanarum-Jateombo, Mojokerto Kabupaten	-7.61129	112.53130	9	g
+SPBU Kayen	Jalan Raya Sukolilo 17, Pati	-6.88292	110.99250	9	g
+SPBU Pertamina	Jl. Surabaya Sukomoro, Nganjuk	-7.60206	111.93832	9	g
+SPBU Raci Bangil	Pasuruan	-7.60947	112.83570	8	
+SPBU Pertamina Jambangan Paron	Jalan Raya, Ngawi	-7.44609	111.37867	8	g
+SPBU Pertamina	Jl. Arya Wiraraja, Sumenep	-7.02865	113.85684	8	g
+SPBU Caruban	Jl. Panglima Sudirman, Madiun	-7.54926	111.66700	8	g
+SPBU Keleyan	Jl. Raya Keleyan, Bangkalan	-7.06998	112.72079	8	g
+ATM BNI SPBU Bejen Karanganyar	Jalan Lawu, Gayamdompo, Karanganyar	-7.60298	110.97085	8	a
+SPBU Kalisat	Jl. Diponegoro No.110, Jember	-8.13301	113.80701	8	g
+SPBU Pertamina 54.641.08 Maron	Jl. Raya Kediri - Nganjuk, Kediri Kabupaten	-7.77413	111.98701	8	g
+SPBU Pertamina	Jl. Raya Gresik - Babat No.37, Lamongan	-7.09605	112.34113	8	g
+SPBU Pertamina Sedan	Jalan Jatirogo, Sedan	-6.77982	111.55476	8	g
+SPBU Pertamina Pinggirsari	Jalan Raya Pinggirsari, Tulungagung	-8.03221	111.94684	8	g
+Indomaret Spbu Raya Gilang Km 20 (Tvzq)	8f8d80942d6360a, Sidoarjo	-7.36642	112.66098	8	s
+SPBU Sambit	Jalan Raya Ponorogo-Trenggalek	-7.96322	111.52495	8	f
+SPBU Pertamina 54.673.16	Lumajang	-8.21607	113.20627	8	g
+SPBU Pertamina	Jl. Raya Pati - Tayu	-6.73254	111.04726	8	g
+SPBU Pemuda	Sidowayah Lor Sidowayah Rembang	-6.72284	111.34833	8	g
+SPBU Probolinggo	Pasuruan	-7.71528	113.04418	8	g
+SPBU Plaosan	Jalan Raya Sarangan Plaosan II Plaosan Kec. Plaosan, Magetan	-7.67522	111.25628	8	g
+SPBU Pertamina	Jl. Gatot Subroto No.48, Jombang	-7.55409	112.24122	8	g
+Spbu 54.64134	Erlangga, Kediri	-7.81415	112.05662	8	g
+SPBU 54.661.20 Bendo Ponggok	Jalan Raya Kediri - Blitar, Bendo, Sukorejo	-8.08288	112.12122	8	g
+SPBU Agung Bence	Jalan Raya Garum, Blitar	-8.07648	112.22908	8	g
+SPBU Pertamina 54.691.01	Karang Gayam, Bangkalan	-7.12005	113.07455	8	g
+Mini Mart SPBU Tropodo	SPBU 54.612.55, Jl. Raya Tropodo, Sidoarjo	-7.36486	112.76339	8	f
+Spbu kebonsari	Jalan Kebonsari, Surabaya	-7.32783	112.71089	8	g
+SPBU Jetak	Jalan Nasional Rute 20, Bojonegoro	-7.15607	111.87195	8	g
+SPBU Pertamina	Jl. Raya Gempol - Malang No.444, Malang Kabupaten	-7.82006	112.70988	8	g
+Veneta System Ahmad Yani Surabaya, (Area SPBU)	Jl. Ahmad Yani No.204, Surabaya	-7.33392	112.72935	8	
+SPBU Bolet	Jl. Takeran - Nguntoronadi, Magetan	-7.70334	111.47029	8	g
+SPBU Pertamina 54.601.03	Jl. Kapas Krampung No.99, Surabaya	-7.25016	112.76469	8	g
+Spbu 54-63305 Maospati	Jalan Raya Maospati-Ngawi, Magetan	-7.59550	111.42693	8	f
+SPBU Pertamina Kembangbahu	Jl. Raya Sugio - Lamongan No.Km 14	-7.22463	112.37086	8	g
+SPBU Pertamina	Jalan Raya Situbondo, Banyuwangi	-8.06560	114.41858	8	g
+Spbu Randuagung Lawang	Jalan Raya Singosari, Malang	-7.86289	112.68487	8	g
+SPBU Malang Yulius Usman	Jl. Sulawesi, Malang Kota	-7.98621	112.62674	8	g
+SPBU Pertamina SKI Dodikjur	Jl. Mayjen.M.Wiyono, Malang Kota	-7.97808	112.64548	8	g
+SPBU Pertamina	Jl. Ahmad Yani No.26, Jember	-8.17360	113.70393	8	g
+SPBU Blabak	Jalan Raya Jegles, Kediri	-7.85690	112.03687	8	g
+SPBU Pertamina 54.684.12 Setail	Curahketangi Timur, Jl. Raya Jember-Banyuwangi	-8.35597	114.12791	8	g
+ATM BNI SPBU Dagen Palur Kra	Jl. Raya Palur Tw.Mangu No.Km.1, Karanganyar	-7.57282	110.88266	8	a
+SPBU Pertamina Karangrejo	Jl. Raya Karangrejo No.3, Tulungagung	-8.00888	111.90456	8	g
+SPBU cepu	Balun Sawahan Lorong 5, Blora	-7.15405	111.58152	8	g
+Mini Market SPBU Rosalia Indah	"Jalan Lingkar Utr,Wilayah Kec Jaten Lainnya,Jaten, SOLO, In, Karanganyar	-7.54651	110.88251	8	s
+SPBU Ploso	Ploso Baru, Surabaya	-7.25650	112.77095	8	g
+Spbu 54.64115	Kwagean Krenceng Kepung Kediri	-7.78381	112.21585	8	g
+SPBU Tongas	Jalan Raya tongas, Probolinggo	-7.76758	113.21474	8	g
+SPBU Bringkang	Jalan Raya Bringkang, Gresik	-7.29574	112.56414	8	g
+SPBE PT Anak Gresik Transpor Kencana	Jl. Raya Mantup No.KM. 15, Lamongan	-7.19440	112.38424	8	
+SPBU Pertamina 54.671.27	Jl. Raya Warungdowo Timur No.233, Pasuruan	-7.68876	112.89000	8	g
+SPBU Purwosari	Jalan Raya Pupurwosari 31, Purwosari, Purwosari Pasuruan	-7.76423	112.75011	8	g
+Spbu 44.575.07	Jl. Wonogiri - Sukoharjo	-7.71354	110.86108	8	g
+SPBU Pertamina	Jl. Raya Merakurak - Tuban	-6.88205	112.00482	8	g
+SPBU Kab. Jombang	Jawa Timur, Jombang	-7.54736	112.29112	8	
+Mushola SPBU	Jl. Kapi Woro, Malang Kota	-7.96619	112.66084	8	m
+SPBU Ngemplak	Grobogan	-7.17147	110.90115	8	g
+Spbu 54.651.71	Malang Kabupaten	-8.19764	112.72816	8	g
+SPBU Mayangan	Jalan Raya Belanak 9, Probolinggo	-7.74731	113.22449	8	g
+SPBU Pertamina	Jl. Semeru No.43, Lumajang	-8.13553	113.19138	8	g
+SPBU Selorejo	Jl. Raya Kacangan, Tulungagung	-8.13819	111.99658	8	g
+SPBU Pungging	Jl. Raya Ngijingan, Mojokerto Kabupaten	-7.52610	112.58699	8	g
+SPBU Pertamina	Jalan Biliton 40, Surabaya	-7.27627	112.74918	8	g
+Spbu_ 54-63107	Jln. Raya Ring Road Barat, Winongo, Madiun	-7.61842	111.51308	8	
+SPBU 4458302 Sambong	Jl. Nasional Blora - Cepu	-7.11244	111.56855	8	g
+SPBU Pucang Sawit	Jl. Ir. Juanda No.189b, Surakarta	-7.56946	110.85215	8	g
+Spbu 54-65101	Jl. Raya Genengan, Pakisaji, Malang	-8.04480	112.60810	8	g
+SPBU Selopuro	Jalan Raya Gading 1, Blitar Kabupaten	-8.15199	112.30389	8	g
+SPBU Pertamina	Jl. Raden Panji Suroso No.12, Malang Kota	-7.94190	112.64922	8	g
+SPBU Pertamina	Jl. Raya Krikilan No.436, Gresik	-7.38150	112.58002	8	g
+SPBU Pertamina	No Jl. Raya Jetis No.208, Mojokerto Kabupaten	-7.42497	112.46426	8	g
+Spbu bantur	Bantur, Malang Kabupaten	-8.28875	112.59009	8	g
+SPBU 4459317 Terban	Jln. Raya Kudus Pati Ds. Terban Kec.Jekulo Kudus	-6.74584	111.04153	8	g
+SPBU Perak Barat	Tanjung Perak Barat, Surabaya	-7.22305	112.73170	8	g
+SPBU Pertamina	Jalan Raya 16, Kediri Kabupaten	-7.93107	112.13200	8	g
+SPBU Pertamina 54.614.19	Jl. Basuki Rachmad Tunggorono Jombang	-7.56162	112.20464	8	g
+SPBU gajahmada, Mojokerto	Gajahmada, Mojokerto	-7.47182	112.43943	8	g
+Spbu Pakisaji	Pakisaji, Malang Kabupaten	-8.06200	112.60096	8	g
+SPBU Pertamina Loloan Timur	Jl. Ngurah Rai No.44, Jembrana	-8.36088	114.62974	8	g
+SPBU Balerejo, caruban	Caruban, Madiun	-7.54942	111.63788	8	g
+SPBU Pertamina	Jalan Raya Wonosari, Mojokerto Kabupaten	-7.56196	112.63898	8	g
+ATM BNI SPBU Rejoagung	Jl. Pahlawan, Tulungagung	-8.04038	111.91281	8	a
+Spbu Meri,mojokerto	Jalan By Pass Mojokerto	-7.48744	112.44906	8	p
+Alfamart - SPBU Ngagel	Jl. Ngagel No.185, Surabaya	-7.29637	112.74283	8	s
+SPBU 54.641.50 Kunjang	Kediri Kabupaten	-7.65430	112.15778	8	g
+Cuci Mobil SPBU Janti	Jalan Brigjen Katamso 57, Sidoarjo	-7.35044	112.74052	8	
+Spbu Lamongan	Jalan Banyuwangi Krajan Lamongan Kec. Arjasa, Situbondo	-7.72648	114.13312	8	g
+SPBU Pertamina	Jl. Raya Sambirobyong, Kediri	-7.75664	112.09904	8	g
+SPBU Pertamina	Gresik	-7.18253	112.61399	8	g
+Spbu 44 577 03	Jalan Raya Wonogiri-Solo, Kebakkramat	-7.50105	110.91654	8	g
+SPBU Selopuro	Jalan Raya Selopuro 19, Blitar Kabupaten	-8.13050	112.28754	8	g
+SPBU Sambit	Jalan Raya Ponorogo-Trenggalek	-7.96411	111.53091	8	f
+Spbu Saradan	raya saradan, Madiun Kabupaten	-7.54643	111.75760	8	
+Spbu Saradan	raya saradan, Madiun Kabupaten	-7.56074	111.77864	8	
+SPBU Pertamina	Jl. Magersari - Ngareskidul No.87, Mojokerto Kabupaten	-7.45663	112.42526	8	g
+SPBU Pertamina	Tuban	-6.82973	111.99608	8	g
+SPBU Singosari	Malang	-7.91283	112.64163	8	g
+SPBU Pulorejo jl. Jend Sudirman Purwodadi	Jalan A Yani 20, Grobogan	-7.07455	110.88536	8	
+Spbkb Akr Manyar - Gresik	Jalan Raya Sembayat, Gresik	-7.08218	112.57230	8	g
+Spbu Banyuanyar	Jalan Raya Taddan, Sampang	-7.21205	113.26445	8	g
+Alfamart SPBU Sentul	Spbu, Jl. Lkr. AMD, Pasuruan Kabupaten	-7.82019	112.70979	8	s
+Spbu Tunjungan Sragen	Jl. RAYA NGAWI SOLO, Sragen	-7.38495	111.08792	8	g
+SPBU Pertamina	Jl. Raya Raci - Bangil, Pasuruan	-7.60959	112.83566	8	g
+SPBU Pertamina	Jl. Kertosono - Tulungagung, Kediri Kabupaten	-7.75380	112.03237	8	g
+SPBU Pertamina Kedayunan	Dusun Babakan Kedayunan Kabat, Banyuwangi	-8.26170	114.33217	8	g
+SPBU Pertamina Wadeng	Jl. Raya Daendles No.27, Gresik	-6.96268	112.51266	8	g
+SPBU Ketapang	Jalan Raya Ketapang, Banyuwangi	-8.11454	114.40094	8	g
+SPBU Pertamina	Mojo, Kediri	-7.89958	111.96281	8	g
+Spbu 54.601.100	Ngagel, Surabaya	-7.29659	112.74261	8	g
+SPBU Pertamina Sedayu	Jl. Raya Gatot Subroto No.1, Malang Kabupaten	-8.18194	112.69324	8	g
+SPBU Getasrejo-Purwodadi	Jalan Blora, Grobogan	-7.07066	110.91747	8	g
+SPBU Pakunden	Jl. Letjend. Mt. Haryono, Blitar	-8.09853	112.14536	8	g
+Cafe SPBU AKAS-Probolinggo	Pom Banjarsari, Probolinggo	-7.74245	113.13956	8	c
+Spbu Tangen Sragen	Tangen, Sragen	-7.33350	111.05811	8	g
+SPBU/POM Bensin Jenggawah	Jalan Ahmad Yani, Jember	-8.27752	113.64069	8	g
+SPBU Pertamina 54.612.11 Aloha	Jl. Raya Aloha No.1, Sidoarjo	-7.37208	112.72865	8	g
+SPBU Indrakila-Semarang,Sby	Jalan Indrakila 1A, Surabaya	-7.26046	112.75447	8	f
+SPBU Pertamina Pahlawan	Jl. Pahlawan No.39A, Sidoarjo	-7.44934	112.70866	8	g
+Spbu Podang	Jalan Raya Jatirogo, Tuban	-6.96609	111.76201	8	g
+SPBU Brumbung	Jalan RM Said, Wonogiri	-7.79660	110.90599	8	g
+SPBU Pertamina 54.612.46	Jl. Raya Trosobo, Sidoarjo	-7.37139	112.64786	8	g
+SPBU Pertamina 54.673.02	Jl. Gatot Subroto No.3, Lumajang	-8.11615	113.21845	8	g
+SPBU Pertamina Trojalu	Ds. Trojalu, Kec. Baureno, Bojonegoro	-7.12894	112.12128	8	g
+SPBU Pertamina Waru	Jalan Raya Pamotan, Rembang	-6.77076	111.56634	8	g
+Spbu 54 634 02	Jl. Trunojoyo No.157, Ponorogo	-7.86520	111.45068	8	g
+SPBU Sumbersari 5482214	Jalan Raya Denpasar 54, Jembrana	-8.27772	114.50034	8	g
+SPBU 54 661 19 Selorejo,Blitar	selorejo blitar	-8.13511	112.41672	8	
+Spbu Wates Tanggulangin	Wates Tanggulangin, Sidoarjo	-7.49766	112.68852	8	g
+Spbu Ngantru.lingkar Pati	Lingkar Pati	-6.76884	111.05338	8	g
+SPBU 54.661.29 Bacem	Jalan Jenderal Sudirman, Ponggok	-8.01090	112.11474	8	g
+SPBU Pertamina Pedaringan	Komp. Pedaringan, Jl. Ki Hajar Dewantara, Surakarta	-7.55640	110.85088	8	g
+SPBU Pertamina Panjunan Kalitidu	Jl. Nasional No.20, Bojonegoro	-7.13011	111.77888	8	g
+Toilet SPBU Grati Pasuruan	Pasuruan, Probolinggo	-7.71513	113.03222	8	g
+SPBU Pertamina 54.632.03 Margomulyo Ngawi	Jl. PB. Sudirman No.15, Ngawi	-7.40846	111.43777	8	g
+SPBU Pertamina Gading	Jl. Raya Prambon - Kediri, Nganjuk	-7.66799	112.01418	8	g
+Indomaret Point SPBU Terban	Jl. Raya Kudus - Pati No.Km	-6.79734	110.95132	8	s
+SPBU Pertamina Kepulungan	Jl. Ngerong-Gempol, Pasuruan	-7.61197	112.68719	8	g
+SPBU Pertamina Lingkar Timur	Jalan Lingkar Timur, Sidoarjo	-7.48014	112.72937	8	g
+SPBU Pertamina Berbek	Jl. Berbek Industri III, Sidoarjo	-7.34277	112.75494	8	g
+SPBU Purwoasri	Purwoasri, Purwosari	-7.65352	112.09262	8	
+spbu ds sidorejo bungah gresik	ds sidorejo bungah gresik	-7.04361	112.54253	8	g
+SPBU 54.621.05 Padangan - Bojonegoro	Jalan Surabaya 20, Bojonegoro	-7.16230	111.63683	8	
+SPBU Pertamina Panjang Jiwo	Jl. Panjang Jiwo No.54, Surabaya	-7.30858	112.76803	8	g
+Kebab Turki Baba Rafi - SPBU Aloha	SPBU Pertamina 54, Jl. Raya Aloha No.1 612, RW.11, Sidoarjo	-7.37229	112.72889	8	f
+SPBU Sidayu, Gresik	Gresik	-6.96247	112.51239	8	
+SPBU Pertamina Kaliombo	Jalan Urip Sumoharjo, Kediri Kota	-7.82892	112.01028	8	g
+SPBU Talangagung Barat (POM Kodok Ngorek)	jl. Raya Talangagung, Malang	-8.12902	112.54918	8	
+STAN MINUMAN ELZEE SPBU Mlilir	JALAN RAYA PONOROGO- MADIUN	-7.79017	111.51737	8	f
+SPBU COCO Solo Ngawi Km 519 B	TIP.Ruas Toll Trans Jawa Km.519B Sragen	-7.48116	110.92013	8	g
+SPBU COCO Rest Area Ngawi Km 575 B	Jl. Tol Trans Jawa KM 575 B Ds. Ngale, Kec. Paron, Kab. Ngaw	-7.40997	111.38040	8	g
+SPBU COCO Rest Area Ngawi Km 575 A	Jl. Tol Trans Jawa KM 575 A Ds. Ngale, Kec. Paron, Kab. Ngaw	-7.41001	111.38209	8	g
+SPBU Lamongan Babat TAC	Jl.Lamong Rejo.Sambeng.KAB.Lamongan Jawa Timur .62284	-7.31473	112.21788	8	g
+SPBU COCO Ngawi Kertosono Km 626 A	Jl. Tol Trans Jawa KM 626 A, Ds. Pajaran, Kec. Saradan, Kab 	-7.54763	111.75816	8	g
+SPBU COCO Ngawi Kertosono Km 626 B	Jl. Tol Trans Jawa KM 626 B, Ds. Pajaran, Kec. Saradan, Kab 	-7.54728	111.75669	8	g
+SPBU COCO Malang Langsep	Jl Raya Langsep Malang	-7.98292	112.61453	8	g
+SPBU BP-AKR Batu Malang	Jl IR Sukarno No 110 Kel. Beji, Kec. Junrejo, Kota Batu, Mal, Kota Malang	-7.89516	112.55186	8	g
+SPBU COCO Rest Area Tol Gresik Km 725A	SPBU 51.611.41 Jl. Toll Surabaya - Mojokerto KM 725A Kel. Su	-7.37878	112.54523	8	g
+SPBU COCO Jombang Mojoagung	Jl. Raya Jogoloyo, Tejo Utara, Tejo, Kec. Mojoagung, Kabupat	-7.55996	112.31502	8	g
+SPBU BP-AKR Perusahaan Raya	Jalan Raya Perusahaan, Kelurahan Tunjungtirto, Kecamatan Sin	-7.91352	112.64526	8	g
+SPBU Mojokerto Jabon TAC	Jl. Raya Jabon, Jokodayo, Gayaman, Kec. Mojoanyar, Kabupaten	-7.49257	112.44999	8	g
+SPBU Grobogan Suprapto TAC	Jl. R.Suprapto No.141- 143, Kwarungan, Kalongan, Kec. Purwod	-7.09653	110.91306	8	g
+SPBU COCO Surabaya Krian Sidoarjo	Jl. Raya By Pass Krian km.04 Sidoarjo Kec. Krian Kab. Sidoar	-7.39885	112.57626	8	g
+SPBU Malang Raden Intan TAC	Jl. Raden Intan No 4 Kel Arjosari Kec. Blimbing Kota Malang	-7.93330	112.65858	8	g
+SPBU Pasuruan Wonorejo TAC	JL Raya kluwut Sambisirah, Kec. Wonorejo, Kab. Pasuruan, Jaw	-7.71415	112.80919	8	g
+SPBU COCO Probolinggo Leces	Jl. Raya Nasional Lumajang No 25, Desa Clarak, Kec.Leces, Ka	-7.82977	113.22677	8	g
+SPBU Probolinggo Curahsawo TAC	Jl. Raya Panglima Sudirman area sawah curahsawo kec. Gending	-7.79029	113.28266	8	g
+SPBU BP-AKR Rest Area KM 833B	Rest Area Km 833b Tol Pasuruan-Probolinggo Aum Kerep, Pohsan, Kabupaten Probolinggo	-7.80945	113.17175	8	g
+SPBU Probolinggo Mastrip TAC	Jl. Mastrip kav.50-51 Jrebeng wetan kec. kedopok Probolinggo	-7.77803	113.21251	8	g
+SPBU BP-AKR Rest Area KM 819A	Rest Area KM 819A Tol Pasuruan-Probolinggo, Pilang Kacir, Ta, Kota Surabaya	-7.74816	113.07119	8	g
+SPBU Probolinggo Semampir TAC	JlRaya Semampir kel.Semampir kec. kraksaan kab.Probolinggo 6	-7.76196	113.40005	8	g
+SPBU Probolinggo Randu Merak TAC	Jl. Raya randu merak dusun krajan karanganyar kec. paiton ka	-7.72444	113.48868	8	g
+SPBU Sidoarjo Kletek TAC	Jl Raya Kletek no. 200 Taman Sidoarjo	-7.35930	112.68465	8	g
+SPBU COCO Surabaya Mastrip	Jl. Mastrip Kebraon 310-312, Karang Pilang, Surabaya	-7.33500	112.70393	8	g
+SPBU Surabaya Anjasmoro TAC	Jl Anjasmoro No 54 Sawahan Surabaya	-7.25792	112.72761	8	g
+SPBU Sidoarjo Wadungsari TAC	JL Raya Wadung Asri No.49, Kec. Waru, Kab. Sidoarjo, Prov. J	-7.34609	112.76821	8	g
+SPBU Surabaya Bubutan TAC	Jl. Bubutan No.72- 76, Alun-alun Contong, Kec Bubutan, Kota 	-7.25247	112.73522	8	g
+SPBU COCO Surabaya Pakuwon City	Komplek Pakuwon City KAV MU 1 No 17	-7.27838	112.80775	8	g
+SPBU Sidoarjo Brigjend Katamso TAC	JL Brigjen Katamso No. 57 - 61, Mekar Raya Binangun, Janti, 	-7.35026	112.74064	8	g
+SPBU Surabaya Diponegoro TAC	Jl. Diponegoro 221-223 Kel. Darmo Kec. Wonokromo Surabaya Ja	-7.27896	112.72959	8	g
+SPBU Sidoarjo SP Sudarmo TAC	Jl raya Sunandar Priyo Sudarmo Sidokare Sidoarjo	-7.46610	112.71284	8	g
+SPBU BP-AKR HR Muhammad	Jl. Mayjen HR. Muhammad No. 88 & Jl. Darmo Permai I/1-3, Pra, Kota Surabaya	-7.28412	112.69278	8	g
+SPBU BP-AKR Pemuda	Jl. Pemuda No. 72 RT 001 RW 003 Kelurahan Embong Kaliasin, K	-7.26553	112.74724	8	g
+SPBU COCO Surabaya Jemursari	Jl. Raya Jemursari No.113-123, Jemur Wonosari, Kec. Wonocolo	-7.31998	112.74656	8	g
+SPBU COCO Surabaya Juanda	Jl. Raya Ir. H. Juanda No. 90 Sidoarjo	-7.38060	112.74926	8	g
+SPBU Jember Soekarno Hatta TAC	Jl.Soekarno Hatta No 45 Bagorejo Gumukmas Jember	-8.30727	113.43870	8	g
+SPBU COCO Banyuwangi Gatot Subroto	jl. Gatot Subroto no 72 Ketapang Banyuwangi	-8.13704	114.39944	8	g
+SPBU Banyuwangi Bomo TAC	Jl. Raya Bomo, Dusun Kedumen, Bomo, Kec. Rogojampi, Kabupate	-8.35956	114.34270	8	g
+SPBU Banyuwangi Kalipahit TAC	JL. Raya Kalipahit, Ds. Glagahagung, Kec. Purwoharjo, Banyuw	-8.51218	114.25426	8	g
+SPBU Banyuwangi Yos Sudarso TAC	Jl. Yos Sudarso, Ds.Klatak Kec. Kalipuro, Kab. Banyuwangi, J	-8.17083	114.38668	8	g
+SPBU Banyuwangi Situbondo TAC	Jl. Raya Situbondo KM 17, Ds. Bangsring, Kec. Wongsorejo, Ja	-8.06563	114.41853	8	g
+SPBU Lumajang Wonorejo TAC	Jl raya wonorejo, wonorejo kec kedungjajang kab lumajang 673	-8.07980	113.24133	8	g
+SPBU COCO Kediri Saharjo	Jl. Dr. Sahardjo no 137, Campurejo, Kec. Mojoroto, Kabupaten	-7.81946	111.98801	8	g
+SPBU Solo Tasikmadu KSO	Jl. Raya Solo-Tawangmangu Km. 12 Papahan Tasikmadu Kab.Karan	-7.58728	110.92019	8	g
+SPBU Pertamina 54.681.04	National Rte 3 No.229, Jember	-8.17871	113.67942	7	g
+SPBU Pertamina Pasti Pas	Outlet Lv Rest Area K, Jalan Tol Surabaya Gempol 26, Sidoarjo	-7.42630	112.69374	7	g
+SPBU Pertamina	Jl. Dr. Wahidin Sudirohusodo, Gresik	-7.16317	112.63322	7	g
+Spbu 54.822.13	Jl. Jendral Sudirman, Jembrana	-8.35713	114.63075	7	g
+SPBU Talangagung Barat (POM Kodok Ngorek)	jl. Raya Talangagung, Malang	-8.12912	112.54954	7	
+SPBU Pertamina 54.612.60	Jl. Dr. Wahidin, Sidoarjo	-7.46065	112.72314	7	g
+SPBU Sedarum-Nguling	sedarum, Pasuruan	-7.71567	113.04497	7	g
+SPBU Pertamina 54.671.37	Jl. Raya Gemekan, Pasuruan	-7.65756	112.68891	7	g
+SPBU Pertamina Pacing	Jalan Raya, Mojokerto Kabupaten	-7.49770	112.47970	7	g
+SPBU Pertamina 5466230 Terminal Tulungagung	Jl. Yos Sudarso, Tulungagung	-8.07314	111.89588	7	g
+spbu klaseman	Jalan Raya, Probolinggo	-7.78798	113.33823	7	g
+SPBU Pertamina Nguwok	Jl. Raya Babat - Sukorame, Lamongan	-7.14196	112.16383	7	g
+SPBU Biro	Jalan Raya Kepung, Kediri Kabupaten	-7.80765	112.24221	7	g
+SPBU Tlogosari Tirtoyudo	Tirtoyudo, Malang Kabupaten	-8.22819	112.83802	7	g
+SPBU Pertamina 54.601.109 Nginden	Jl. Raya Nginden No.14-16, Surabaya	-7.29995	112.76182	7	g
+Spbu 5482214 Sumbersari	Jalan Raya Gilimanuk - Negara, Jembrana	-8.25087	114.47888	7	
+SPBU Bajang	Selewut Bajang Mlarak, Ponorogo	-7.90766	111.48595	7	g
+SPBU Arjuna	Jl.Bromo, Surabaya	-7.26305	112.72623	7	g
+SPBU Rejotangan	Tulungagung	-8.11816	112.08723	7	g
+Afif Motor Press/stell Velg Banyu Tengah Timur Spbu Panceng-gresik	Banyu tengah rt:1 rw:1 timur spbu panceng-gresik	-7.15389	112.65601	7	
+SPBU Pertamina 54.622.10 Kemantren	Jalan Raya Daendels, Lamongan	-6.87942	112.42425	7	g
+SPBU Pertamina	Jalan Raya, Jember	-8.20165	113.54420	7	g
+SPBU Caruban	SPBU Caruban	-7.53879	111.65612	7	g
+SPBU Buduran	Jalan Raya Buduran 117, Sidoarjo	-7.41389	112.72525	7	g
+SPBU Pertamina	Jl. Yos Sudarso, Jombang	-7.60285	112.31174	7	g
+SPBU Pertamina	Jl. Raya By Pass, Mojokerto Kabupaten	-7.45544	112.45940	7	g
+SPBU Pertamina 54.612.36	Jl. Jenggolo No.58 A, Sidoarjo	-7.44125	112.72019	7	g
+SPBU 44.577.01 Papahan Tasikmadu	Jalan Solo Tawangmangu KM 103, Karanganyar	-7.58905	110.92548	7	
+SPBU Pertamina	Jl. Raya Solo, Ngawi	-7.39624	111.33905	7	g
+SPBU Nailan	Jalan Raya Pacitan - Ponorogo, Kecamatan Ponorogo	-7.98355	111.42724	7	g
+SPBU Pertamina 54.611.28	Jl. Masangan, Gresik	-7.04336	112.54260	7	g
+Rest area spbu 44053	Jl lingkar timur kudus	-6.81438	110.87968	7	g
+SPBU Nglangon Sragen	Sragen	-7.41304	111.01656	7	
+SPBU Pertamina Sugio	Jalan Raya, Lamongan	-7.15550	112.29850	7	g
+Spbu 54 631 04	Jalan Yos Sudarso, Madiun	-7.59313	111.53762	7	g
+SPBU Pertamina 54.614.23 Kabuh	Jalan Raya Jombang	-7.39425	112.21532	7	g
+SPBU songgoriti	Jl. Raya Songgoriti, Batu	-7.86455	112.50208	7	
+Spbu Lawawang Malang	Malang	-7.86268	112.68436	7	
+SPBU Demangan	Jl. Soekarno-Hatta, Madiun	-7.65523	111.52386	7	g
+SPBU Pertamina 54.644.15	Jl. Raya Madiun-Surabaya, Nganjuk	-7.56440	111.84084	7	g
+SPBU Pertamina	Rest Area KM 519 A, Kecamatan Masaran	-7.47970	110.91940	7	g
+SPBU 51.631.25	FQ25+W7R, Pepe, Pajaran, Kec. Saradan, Kabupaten Madiun, Kecamatan Saradan	-7.54773	111.75834	7	g
+SPBU Ngaben Rejo	Demangan Ngabenrejo Grobogan	-7.03963	110.91945	7	g
+SPBU 54.653.35	Jl. Panglima Sudirman, Batu	-7.86843	112.51862	7	g
+SPBU bp Batu Malang	Jalan IR Sukarno 110, Batu	-7.89452	112.55254	7	g
+SPBU Pertamina 53.61.140	Rest Area Km 726B, Gresik	-7.37624	112.55232	7	g
+Spbu Ngrame	Jalan Raya Krian Ngrame, Mojokerto	-7.49591	112.56325	7	f
+SPBU Pertamina 54.651.22	Jl. Yulius Usman No. 27, malang, east java	-7.98624	112.62675	7	g
+SPBU 54.651.56 Ngantang	Jl. Raya Mulyorejo Ngantang Kab. Malang, Ngantang, Kab. Malang	-7.87173	112.37720	7	g
+SPBU Pertamina 54.613.06	Jl. Bhayangkara No. 48, Mojokerto	-7.47239	112.43950	7	g
+SPBU Pertamina 54.632.15	Jalan Raya Ngawi - Caruban KM 12	-7.43780	111.53715	7	g
+SPBU Mondoroko	Jl. Mondoroko, Malang, east java	-7.90296	112.66135	7	g
+SPBU Kletek 5461256	Jl. Raya kletek, Sidoarjo	-7.35995	112.67832	7	g
+SPBU Shell Diponegoro	Jl.raya diponegoro 40 - 42, Sidoarjo	-7.45215	112.71532	7	g
+SPBU Pertamina 54.612.45	Rest Area KM 26, Sidoarjo	-7.42630	112.69374	7	g
+SPBU Shell	Jl. Raya Waru No. 1, Sidoarjo	-7.36979	112.72885	7	g
+SPBU 54601108	Jl. Mastrip, Surabaya	-7.33496	112.70402	7	g
+SPBU Pertamina Pasti Pas	Jalan Joyoboyo 53, Surabaya	-7.29895	112.73392	7	
+SPBU 5461118 Kemangi Bungah	Jl. Raya Bungah, Gresik	-7.01262	112.56815	7	g
+SPBU Pertamina	Jalan Perak Barat, Surabaya	-7.21537	112.73324	7	g
+SPBU Pertamina 51.601.66	Jl. Dupak No. 15, Surabaya	-7.24559	112.72960	7	g
+SPBU Pertamina 54.601.81	Jl. Dinoyo No. 125, Surabaya	-7.28627	112.74545	7	g
+SPBU Pertamina Pasti Pas	Jalan Wadung Asri 49, Sidoarjo	-7.32649	112.77200	7	g
+SPBU Arief RH	Jalan Arief Rahman Hakim, Surabaya	-7.29007	112.78437	7	g
+SPBU Pertamina 54.601.110	Jl. Pecindilan No. 50, Surabaya	-7.24536	112.74786	7	g
+SPBU Pertamina	Jl. Tenggilis Utara, Surabaya	-7.31768	112.75224	7	g
+SPBU Pertamina 51.612.66	Jl. Ir. H. Juanda No. 90, Sidoarjo	-7.38106	112.74960	7	g
+SPBU Pertamina 54.602.60	Jl. Gunung Anyar Baru No. 17, Surabaya	-7.33366	112.79391	7	g
+SPBU Pertamina 54.602.69	Jl. Klampis Jaya No. 23, Surabaya	-7.28663	112.77601	7	g
+SPBU Pertamina 54.612.02	Jl. Raya Pabean, Sidoarjo	-7.36920	112.76352	7	g
+SPBU Pertamina 54.602.59	Jl. Mayjend. Sungkono No. 147, Surabaya	-7.28966	112.71057	7	g
+Spbu Pertamina 51.601.118	Komp. Pakuwon City (Laguna), Mulyorejo	-7.27838	112.80788	7	g
+SPBU Situbondo	Jl PB Sudirman, Situbondo	-7.70868	113.98706	7	g
+SPBU 54.611.05	Jl. Raya Sukomulyo, Manyar	-7.13478	112.61486	7	g
+SPBU PomTi	Sedati	-7.38093	112.76143	7	g
+SPBU Pertamina 54.601.111	Jl. Raya Margorejo Indah No. 70, Surabaya	-7.31841	112.74540	7	g
+SPBU 54.601.16	Simo Pomahan I No. 23, Surabaya	-7.26583	112.70644	7	g
+Kopi Kenangan - SPBU Gresik	Jl. Veteran 2 Injen Timur, Gresik	-7.17244	112.65324	7	c
+Spbu Shell Merr	Ir H Soekarno 289, Kecamatan Rungkut	-7.31270	112.78120	7	g
+SPBU Pertamina 54.602.39	Jl. Manyar Kertoarjo No. 116, Surabaya	-7.28071	112.77164	7	g
+SPBU Pertamina 54.671.12	Jl. Raya Gongdanglegi No. 15, Pasuruan	-7.57239	112.72634	7	g
+SPBU 54.601.99	Jl. Rungkut Mapan Utara No. 30-32, Surabaya	-7.33401	112.77367	7	g
+SPBU Pertamina 54.601.102	Jl. Nginden Semolo No. 80, Surabaya	-7.29552	112.77200	7	g
+Spbu Shell Pemuda	Jl. Pemuda, Kecamatan Genteng	-7.26583	112.74837	7	g
+SPBU Pertamina 54.601.104	Jl. Ambengan No. 16, Surabaya	-7.25610	112.74635	7	g
+alfamart SPBU LIDAH KULON	jl. raya lidah kulon, surabaya	-7.30652	112.65848	7	
+SPBU Pertamina 51.601.65	Jl. Raya Jemursari No. 113-123, Surabaya	-7.32002	112.74667	7	g
+SPBU Pertamina	Utama Raya, Situbondo	-7.72413	113.62025	7	g
+Spbu 54.683.13 Landangan-Kapongan	Jl. Raya Banyuwangi Landangan - Kapongan	-7.68767	114.08324	7	g
+SPBU Pertamina 54.601.93	Jl. Ngagel Jaya Utara No. 91, Surabaya	-7.28892	112.75816	7	g
+SPBU 54.681.25	Jl A. Yani jember	-8.17368	113.70381	7	g
+SPBU 54.631.03	Jl Soekarno-Hatta, Madiun	-7.72952	111.53193	7	
+SPBU 44.576.03	Jl. Wonogiri-Ponorogo, Sidoharjo	-7.82713	111.04993	7	g
+SPBU Pertamina 54.673.13 Syirkah Amanah	Lumajang	-8.13943	113.20853	7	g
+SPBU Pertamina 54.631.10	Jl. Muneng, Madiun	-7.56087	111.77868	7	g
+SPBU Pertamina 54.602.50	Jl. Raya Mastrip No.237, Surabaya	-7.33893	112.69967	7	g
+SPBU Pertamina Sumberagung Plumpang	AH2, Plumpang	-6.99104	112.11948	7	g
+ATM BNI SPBU HR Muhammad	Jl. Mayjen HR. Muhammad No.113, Surabaya	-7.28443	112.69116	7	a
+SPBU 5460121 Jl Margomulyo 1 Surabaya	Margomulyo, Surabaya	-7.25774	112.68110	7	
+SPBU Diponegoro	Jalan P Diponegoro 54, Madiun Kota	-7.62410	111.53497	7	g
+SPBU Pertamina	Jl. Raya Dringu, Probolinggo	-7.77184	113.25581	7	g
+Spbu 54.612.44	Jl. Pahlawan No.139, Sidoarjo	-7.44950	112.70882	7	g
+Spbu 54-82207	Tuwed, Jembrana	-8.32505	114.54083	7	g
+Shell SPBU	Jalan Mayjen Sungkono 20, Surabaya	-7.26108	112.70945	7	g
+SPBU JL. semarang Surabaya	Jalan Semarang 94, Surabaya	-7.25111	112.72958	7	
+Spbu 54.622.07	Karanglangit, Lamongan	-7.10411	112.37939	7	g
+Spbu Jl.raya Durenan Trengagalek	SPBU DURENAN TRENGGALEK	-8.12045	111.80670	7	
+SPBU Pertamina Wulung Randublatung	JL. Raya Randublatung , Pilang , Randublatung , Blora , Jawa	-7.19240	111.40146	7	g
+SPBU Suko Semolo	Jalan Suko Semolo, Surabaya	-7.30110	112.78130	7	g
+Spbu 54.681.03 kencong	Jl. Kartini, Jember	-8.28635	113.38391	7	g
+SPBU Balongpanggang Gresik	Jln Raya Ploso Kalipadang Benjeng, Gresik	-7.26677	112.45681	7	
+SPBU M Ini	Outlet Lv Rest Area K, Jalan Tol Surabaya Gempol 26, Sidoarjo	-7.37767	112.69577	7	g
+SPBU 54.651.45 Gondanglegi Kulon Malang Jawa Timur	Jl. Trunojoyo, Malang Kabupaten	-8.17196	112.62538	7	g
+Spbu 54.671.08	Jl. Soekarno Hatta No.110, Pasuruan	-7.63681	112.90102	7	g
+SPBU Pertamina 54.621.15	Bojonegoro	-7.31612	111.90093	7	g
+Restaurant SPBU 54.671.38	Jalan Raya Grati, Pasuruan	-7.71515	113.03223	7	f
+Roti O SPBU Tropodo	Jl. Raya Tropodo No.36, Sidoarjo	-7.36507	112.76419	7	f
+SPBU Pertamina 54.693.07	Jl. Raya Larangan Tokol, Pamekasan	-7.20436	113.46870	7	g
+SPBKB AKR Babat	Lamongan	-7.10028	112.23288	7	g
+SPBU 44 572 22 Pal Daplang	Jalan Raya Timur, Sragen	-7.39743	111.06509	7	g
+SPBU Penataban Giri	Jalan Gajah Mada 28, Banyuwangi	-8.20836	114.35674	7	
+SPBU Pertamina Gunungsari	Jl. Gn. Sari II, Surabaya	-7.30667	112.72294	7	g
+SPBU KBD Driyorejo	Gresik	-7.33107	112.63255	7	
+Spbu 5460173	Jalan Raya Pakal, Surabaya	-7.23700	112.61848	7	g
+SPBU Pertamina	Jl. Trunojoyo No.1, Malang Kota	-7.98063	112.63740	7	g
+SPBU Pertamina	Jl. Kyai Haji Wahab Hasbullah, Jombang	-7.52142	112.23304	7	g
+SPBU Kaliampo	Jalan Nasional 1 Ds wangunrejo RT.05 RW.01, Pati	-6.78960	110.97762	7	g
+SPBU CLURING (Banyuwangi)	Banyuwangi	-8.43242	114.20751	7	
+SPBU Ngembal Rejo Lingkar Selatan Kudus	Kudus	-6.81453	110.87946	7	
+SPBU Pertamina 54.612.06	Jl. Sumorame, Sidoarjo	-7.49939	112.71000	7	g
+SPBU Pertamina 54.623.07 Sukolilo Bancar	Jalan Raya Bulu Tuban	-6.75775	111.69568	7	g
+Pompa Angin Nitrogen SPBU 54.61127 Roomo, Manyar-Gresik	Green Nitrogen di SPBU 54.61127 Roomo, Manyar-Gresik	-7.13429	112.61491	7	
+SPBU Pertamina	Jalan Jenderal Gatot Subroto, Banyuwangi	-8.15216	114.39641	7	g
+SPBU Ngantang [ Kabupaten Malang ]	Malang Kabupaten	-7.87178	112.37718	7	
+SPBU	Probolinggo	-7.89897	113.25139	7	
+SPBU 4457211 Bantar Pelemgadung	Jl. Kartini, Sragen	-7.43096	111.05241	7	g
+SPBU	Sukorejo, Banyuputih, Situbondo	-7.75936	114.26355	7	g
+Spbu Ngimbang Lamongan	Raya Ploso - Babat, Lamongan	-7.29167	112.21627	7	
+Spbu Dirgantara	Jalan Danau Toba, Malang	-7.98146	112.65424	7	g
+SPBU Pertamina Tanjungan	Rembang	-6.71199	111.63676	7	g
+Spbu 54.651.74	Jl. Dr. Wahidin, Lawang, Malang	-7.85050	112.69446	7	g
+Spbu Akr Saradan	Saradan	-7.55294	111.70251	7	t
+SPBU Pertamina 54.634.04	Jl. Arif Rahman Hakim, Ponorogo	-7.84068	111.48074	7	g
+SPBG PGN	Jl. Ratna No.3, Surabaya	-7.29070	112.74429	7	g
+SPBU 54.684.22 JAJAG Banyuwangi	Jl.JAJAG - BANGOREJO, Banyuwangi	-8.48082	114.14888	7	g
+SPBU Pertamina	Blitar	-8.05941	112.05367	7	g
+Spbu Bakalan Bululawang	Malang Kabupaten	-8.10403	112.65343	7	
+SPBU Jekulo_Kudus	Kudus	-6.80258	110.93018	7	
+Spbu 54-63113	Madiun Kabupaten	-7.55425	111.59501	7	g
+SPBU Pertamina	Jl. Raya Pasirian, Lumajang	-8.22172	113.12008	7	g
+SPBU Pertamina 54.614.01	Jl. Raya Bandar Kedung Mulyo, Jombang	-7.59675	112.11858	7	g
+SPBU Ngraho, Kedungtuban	Blora	-7.16591	111.50410	7	
+SPBU Pandan Arum Lamongan	Lamongan	-7.12284	112.47012	7	
+SPBU Bagor-Wilangan	Jln. Surabaya - Madiun, Desa Bagor Kulon, Kecamatan Bagor, Nganjuk	-7.56465	111.84103	7	g
+SPBU Jatirogo	Tuban	-6.89382	111.66788	7	g
+SPBU Nguntoronadi	Jalan Wonogiri Pacitan	-7.90078	110.95943	7	g
+SPBU Pertamina Pasti Pas	Jalan Raya Banjar Sugihan 1-2, Surabaya	-7.25534	112.66251	7	g
+Spbu Dawarblandong	Spbu 54.613.41 Dawarblandong, Mojokerto Kabupaten	-7.33536	112.42516	7	g
+SPBU Pasti Pas Pertamina	Jalan MT. Haryono, Ponorogo	-7.85623	111.45995	7	g
+SPBU Karanglo Malang	Malang	-7.92065	112.65268	7	
+SPBU Kanigoro	Blitar	-8.13655	112.21047	7	g
+SPBU Candi - Loceret Nganjuk	Nganjuk	-7.63953	111.89410	7	
+SPBU Pertamina 54.631.07	Jl. Ring Road Barat, Madiun	-7.61077	111.50951	7	g
+SPBU Pertamina 44.591.16 Gajahmati	Jalan Kyai Pupus 33, Pati	-6.75831	111.04581	7	g
+SPBU Pertamina	Jl. Mayjend Sungkono, Gresik	-7.18649	112.62098	7	g
+SPBU Pertamina 54.613.22 Dlanggu	Pekingan, Mojokerto Kabupaten	-7.57201	112.48467	7	g
+Spbu 54.62304 Boncong - Bancar	Jl.Tuban-Semarang Km.41 DESA BONCONG, KECAMATAN BA, Bancar	-6.77447	111.74936	7	g
+SPBE Pertamina jember	Jalan Kenanga 83, Jember	-8.16901	113.69276	7	
+SPBU Pertamina Tempeh	Jl. Raya Sumbersuko, Lumajang	-8.18073	113.18182	7	g
+Spbu 54.635.05	Jl. Raya Solo - Punung, Pacitan	-8.13721	111.01344	7	g
+SPBU Pertamina	Jl. Raya Sukodono No.2, Sidoarjo	-7.40290	112.67263	7	g
+SPBKB AKR	Jl. Raya Widang, Tuban	-7.08435	112.17037	7	g
+SPBU Arjosari	Pacitan	-8.12463	111.14761	7	
+SPBU 4457704 Karangpandan	DS Domplang KEC Karangpandan , Doplang , Karangpandan , Kara	-7.61546	111.05614	7	g
+SPBU Jetis Ngaringan	Grobogan	-7.04920	111.20653	7	
+SPBU Pertamina	Maospati, Magetan	-7.59540	111.42699	7	g
+SPBU Japanan Mojowarno Jombang	Jombang	-7.63127	112.32340	7	
+SPBU Margomulyo	Jalan Margomulyo, Kota Surabaya	-7.24567	112.68279	7	g
+SPBU Pertamina	Jalan Mastrip Kebraon Kec. Karang Pilang, Surabaya	-7.33497	112.70391	7	g
+Musholla SPBU Pilangsari	Sragen	-7.40747	111.05296	7	m
+SPBU Blimbingan	Mojokerto	-7.51308	112.42603	7	g
+Spbu By Pass Jampirogo	Mojokerto	-7.51331	112.42467	7	
+Spbu 54.611.32	Jl. Raya Bungah No.KM 35, Gresik	-7.03948	112.57278	7	g
+SPBU 54.651.52 Jln Raya Beji Kota Batu Malang Jawa Timur	Jl. Raya Beji, Batu	-7.89725	112.55574	7	g
+SPBU Pertamina 44.581.19	Jl. R.Suprapto No.141- 143, Grobogan	-7.09654	110.91315	7	g
+SPBU Gajah Papahan 44.577.01	Jl.Solo-Tawangmangu km.11,5, Karanganyar	-7.58743	110.92033	7	
+SPBU Pertamina Lebo	Jl. Raya Lebo, Sidoarjo	-7.44974	112.67423	7	g
+SPBU Pertamina 54.651.48 Kasembon	Jl. Raya Kasembon, Malang Kabupaten	-7.78187	112.31041	7	g
+Hotel SPBU Grati	Jl. Pantura No.3509, Pasuruan	-7.71541	113.03202	7	
+SPBU Pertamina	Jl. Raya Takeran, Genengan, Kawedanan, Magetan	-7.68263	111.42039	7	g
+SPBU 44.582.01 Blora	Blora	-6.96746	111.38578	7	g
+Spbu 54.681.09	Panjaitan, Jember	-8.17111	113.79325	7	g
+Spbu 54.612.65 wonokupang balongbendo SDA	Jl. Gubenur Soenandar PS, Sidoarjo	-7.41700	112.52170	7	g
+Spbu 54.612.65 wonokupang balongbendo SDA	Jl. Gubenur Soenandar PS, Sidoarjo	-7.41404	112.52003	7	g
+SPBU prayungan medalem	Jalan Raya Medalem Prayungan, Bojonegoro	-7.17019	112.02821	7	g
+SPBU Kaliputih Jember	Lumajang	-8.12593	113.37738	7	
+ATM BNI SPBU Warujayeng	Nganjuk	-7.63814	112.01661	7	a
+Pom Bensin Spbu 54.617.43	Malang	-7.82026	112.70959	7	g
+SPBU Pertamina 54.662.03	Jl. Raya Pulosari No.2, Tulungagung	-8.09617	111.99321	7	g
+SPBU Pertamina 54.641.43 Jabon	Nganjuk	-7.76055	112.01492	7	g
+SPBU Pertamina	Jl. Raya Pangean, Lamongan	-7.04755	112.27917	7	g
+SPBU Pertamina 54.623.03	AH2, Tuban	-6.79559	111.93082	7	g
+Rest area SPBU lengkong	Lengkong, Nganjuk	-7.53406	112.07450	7	
+SPBU Nambangan	Jalan Mayjend Sungkono, Madiun	-7.63862	111.51251	7	g
+Kebab Turki Baba Rafi - SPBU Jagir	Jl. Jagir Wonokromo No.297-C, RW.01, Surabaya	-7.30606	112.75996	7	f
+SPBU Kertajaya	Jalan Kertajaya 16B/6, Surabaya	-7.27800	112.75639	7	g
+SPBU Pertamina 54.671.02 Purwosari	Jalan Raya Purwosari No.31, Purwosari, Pasuruan	-7.77510	112.74431	7	g
+SPBU Srengat Blitar	Blitar	-8.06163	112.06390	7	
+SPBU Miagan Mojoagung	Jalan Raya Miagan, Jombang	-7.56579	112.36089	7	
+SPBU Coco Jemur Sari	Jalan Jemur Sari 123, Surabaya	-7.32002	112.74818	7	g
+SPBU Asembagus	Situbondo	-7.74965	114.22316	7	g
+Spbu 54 661 07	Jalan Cemara 227, Blitar	-8.11397	112.15517	7	g
+SPBU Lahor - Kota Batu	Jl.Panglima sudirman, Batu	-7.86911	112.51969	7	g
+SPBU Karang Asri,Ngawi Jatim	Bojonegoro	-7.16227	111.63669	7	h
+SPBU Pertamina 54-67107 Kejapanan	Jl. Raya Kejapanan, Pasuruan	-7.55749	112.69420	7	g
+SPBU 54.651.67 Jln Pandanrejo Kota Batu Malang Jawa Timur	Jl. Raya Pandanrejo, Batu	-7.86498	112.54253	7	g
+SPBU 54.622.15 Babatan Mantup - Lamongan	Jalan Raya Babatan-Mantup, Lamongan	-7.32086	112.35920	7	g
+SPBU Sidotopo	Surabaya	-7.24095	112.75585	7	g
+SPBU	Jl. Diponegoro No.50, Wonogiri	-7.81314	110.93530	7	g
+SPBU Pertamina	Tulungagung	-8.06476	111.85078	7	g
+SPBU 54.641.14 Kandat	Jl. Jimbun, Kediri Kabupaten	-7.90607	112.03458	7	g
+SPBU Nglegok	Jl. Raya Penataran No.2, RW.4, Blitar	-8.05067	112.21006	7	g
+SPBU Compreng widang	desa compreng, Tuban	-7.08468	112.17064	7	f
+SPBU Pertamina 54.611.04	Jl. Veteran No.2, Gresik	-7.17253	112.65322	7	g
+SPBU Pertamina	Jl. Raya Kalijaten No.17, Sidoarjo	-7.35243	112.69160	7	g
+SPBU Pertamina 54.601.112	Jl. Margomulyo No.30, Surabaya	-7.24564	112.68311	7	g
+SPBU Karangwaluh Badegan Ponorogo	Ponorogo	-7.87000	111.34683	7	
+SPBU Jetis Ngaringan	Grobogan	-7.02889	111.19522	7	
+SPBU prayungan medalem	Jalan Raya Medalem Prayungan, Bojonegoro	-7.16646	112.03644	7	g
+SPBU 54.673.06 Kedungjajang	Jalan Mayor Komari Sampurna, Lumajang	-8.04541	113.23489	7	g
+SPBU 54.684.27 Glagahagung	Jl. Raya Glagahagung, Banyuwangi	-8.51213	114.25419	7	g
+SPBU Pertamina MERR Kalijudan	Jl. Merr Kalijudan No.40-46, Surabaya	-7.25802	112.78259	7	g
+Rest Area SPBU, Hotel & Villa Utama Raya Banyuglugur, Situbondo	Utama Raya, Situbondo	-7.72398	113.62050	7	
+Pertamina SPBU 4457218	Jl. Raya Sragen - Ngawi KM 12, Toyogo, Sambung Macan	-7.36691	111.11397	7	g
+SPBU Kalitidu Bojonegoro	Kalitidu	-7.14498	111.82713	7	
+SPBU Jalan	Jl. MT Haryono, Magetan	-7.64832	111.32771	7	g
+SPBU Pertamina	Jl. Pantura, Gresik	-7.16972	112.58151	7	g
+SPBU Pertamina	Raya Sumberrame, Gresik	-7.40210	112.51287	6	g
+Hotel SPBU Gajah Mada	Jl. Gajah Mada No.6, Rembang	-6.70071	111.31393	6	
+SPBU Rungkut Mapan	Rungkut Mapan 30-32, Surabaya	-7.33396	112.77386	6	g
+SPBU Wirun	Jalan Pramuka, Sukoharjo	-7.60977	110.87450	6	g
+SPBU Tidar Square	Surabaya	-7.25774	112.71574	6	g
+SPBU Pakuwon City	Pakuwon City, Surabaya	-7.27220	112.80431	6	g
+Spbu Sukoraharjo Kepanjen	Malang Kabupaten	-8.11814	112.59436	6	g
+SPBU Tulangan 54.612.41	Raya Kepadangan, Sidoarjo	-7.48503	112.65314	6	g
+Kantin 58 SPBU Talok Turen	Jl. Talok Turen Malang, Malang Kabupaten	-8.18193	112.69294	6	
+SPBU 54.661.36 Bangsri Nglegok	Jl. Ciliwung, Blitar	-8.05591	112.18043	6	g
+SPBU Mastrip	Jalan Raya Mastrip, Surabaya	-7.34427	112.69128	6	
+SPBU Pertamina 54.631.05	Jl. D.i. Panjaitan, Madiun	-7.64627	111.53246	6	g
+Rest Area SPBU Sukodono Lumajang	Lumajang	-8.07964	113.24109	6	
+SPBU sukolilo	Jalan Pati Purwodadi KM. 26	-6.92823	110.92442	6	g
+SPBU Pertamina	Jalan Raya Lumajang Jember	-8.12614	113.37729	6	g
+SPBU Pertamina	Jl. Raya By Pass No.119, Mojokerto Kabupaten	-7.51333	112.42532	6	g
+Pertamina SPBU DS Wringin Anom	Kompa Wringinanom Panarukan, Situbondo	-7.69972	113.94994	6	g
+SPBU By Pass Mojokerto	By Pass Mojokerto, Mojokerto Kota	-7.46429	112.46071	6	g
+Pentol bang reza spbu selorejo	Dsn. mulyorejo Rt. 018 Rw. 005 Ds. grobogan kc. mojowarno, Jombang	-7.60338	112.33754	6	
+SPBU Pertamina	Jl. Kenjeran No.118, Surabaya	-7.24291	112.75931	6	g
+SPBU Pertamina 54.661.02 Beru	Jl. Panglima Sudirman No.03 RW. 01, Blitar	-8.08450	112.31336	6	g
+SPBU Banyu Tengah Panceng	Jalan Raya Deandels, Gresik	-6.89173	112.44907	6	g
+SPBU Pertamina Blabak Kota	Jl. Kapten Tendean No.337, Kediri	-7.86583	112.02888	6	g
+SPBU Pertamina	Bojonegoro	-7.13563	112.10377	6	g
+SPBU Pertamina	Jalan Diponegoro 2 Rw4, Sidoarjo	-7.45199	112.71545	6	g
+SPBU Pertamina	Jl. Raya Kecamatan Ngimbang, Lamongan	-7.29179	112.21606	6	g
+SPBU Pertamina	Jl. Raya Tropodo No.62, Sidoarjo	-7.36492	112.76375	6	g
+SPBU Mastrip	Jalan Raya Mastrip, Surabaya	-7.33895	112.69987	6	
+SPBU Bugul Kidul	Jalan Ir. Juanda, Pasuruan	-7.64864	112.91844	6	g
+Spbu Kerdu	Bojonegoro	-7.19742	111.58952	6	g
+SPBU Pertamina 54.67134	Jl. Raya Raci, Pasuruan	-7.62470	112.86437	6	g
+SPB Mitrades	Jalan Raya Gapura 23, Sumenep	-6.99763	113.96037	6	g
+SPBU Ngronggo	Jalan Kapten Tendean, Kediri Kota	-7.84421	112.02992	6	g
+SPBU 54.614.02 Gambiran Mojoagung	Jombang	-7.56845	112.33487	6	g
+Spbu 54.613.04	NO.34 H, Jl. R.A Basuni No.34h, Mojokerto Kabupaten	-7.48341	112.42761	6	g
+SPBU Pertamina	Jl. Jombang, Kandangan	-7.74615	112.27992	6	g
+SPBU Palur	Jalan Raya Solo - Karanganyar	-7.56766	110.87752	6	g
+SPBU Suroboyo	Sragen	-7.52010	110.98670	6	g
+SPBU Palur	Jalan Raya Solo - Karanganyar	-7.56784	110.87047	6	g
+SPBU Pertamina 54.614.16	Jombang	-7.64587	112.29469	6	g
+SPBU Pertamina 54.632.06 Watualang	Jl. Raya Solo, Ngawi	-7.40295	111.41257	6	g
+Rest Area SPBU Ngantang	Jalan Raya, Malang Kabupaten	-7.87160	112.37734	6	c
+Spbu Tempel	Jl. Nasional Blora - Cepu	-6.97983	111.49637	6	g
+SPBU Pertamina 54.601.02 Mulyosari	Jl. Raya Mulyosari No.366, RT.004/RW.08, Surabaya	-7.27128	112.79681	6	g
+SPBU Pertamina Pasti Pas	Jalan Dinoyo 125, Surabaya	-7.29715	112.74222	6	g
+SPBU Pertamina 54.634.08	Jl. Let. Jend. Mt. Haryono, Ponorogo	-7.85674	111.46011	6	g
+SPBU Gayamsari	Sawah Toriyo Bendosari, Sukoharjo	-7.68247	110.85143	6	g
+Spbu Bagor	Jalan Raya Wilangan 35, Nganjuk	-7.56205	111.82788	6	g
+SPBE Zatalini Cipta Persada	Jl. Mayjen Sungkono, Malang Kabupaten	-8.04855	112.64208	6	
+Spbu Akr 10.2.6.004	Gresik	-7.13477	112.48637	6	g
+SPBU Krikilan Driyorejo	Gresik	-7.37268	112.58719	6	g
+SPBU Pronojiwo	Lumajang	-8.21193	112.94213	6	g
+SPBU Pertamina Pasti Pas	Jalan Wadung Asri 49, Sidoarjo	-7.34624	112.76830	6	g
+Spbu Ciputra	Jalan Lontar Lidah Kulon, Surabaya	-7.30031	112.66248	6	
+Spbu jalan raya mojoagung	Kami wong plembang, Jombang	-7.55385	112.30090	6	
+SPBU Pertamina	JL Raya Sukomoro, No. 170, Bulu, Magetan	-7.62629	111.37664	6	g
+Spbu 54.661.25	Jl. Kalimantan No.95, Blitar	-8.10732	112.18002	6	g
+SPBU Pathok 54.661.18	Jl. Raya Patok, Desa Sidorejo, Blitar	-7.98641	112.13362	6	g
+SPBU Pertamina Ngadirojo	Jl. Pacitan - Trenggalek	-8.21035	111.32578	6	g
+SPBU Sumbermanjing	jl. sumbermanjing wetan, Malang Kabupaten	-8.26644	112.69642	6	g
+SPBU 44.576.13 Baturetno	Jl. Raya Solo - Pacitan, Wonogiri	-7.99158	110.93485	6	g
+Bright Mini Market Spbu Ketapang	Jalan Gatot Subroto, Banyuwangi	-8.13691	114.39896	6	s
+SPBU Pertamina	Jalan Letjend Sutoyo, Bungur, Medaeng, Sidoarjo	-7.37363	112.75916	6	g
+SPBU Pertamina 54.641.46	Jl. Papar - Pare, Kediri Kabupaten	-7.73452	112.14818	6	g
+spbu 54.684.35	Banyuwangi	-8.33625	114.14857	6	g
+SPBU 44.581.10 Penawangan	Jalan Raya Demak-Purwodadi, Grobogan	-7.05560	110.86233	6	g
+SPBU Pertamina 54.621.19 Syirkah Amanah	Jl. Bojonegoro - Ngawi, Gayam	-7.14840	111.70142	6	g
+SPBU Pertamina 54.612.18 Candi	Jl. Raya Sumorame No.41, Sidoarjo	-7.49352	112.71054	6	g
+ATM BNI SPBU Jl. Raya Lontar	Jl. Raya Lontar, Surabaya	-7.28447	112.67603	6	a
+Spbu Foxstars	Jalan Raya Taman, Sidoarjo	-7.35471	112.69457	6	g
+SPBU Rest Area Lamongan	Probolinggo	-7.74252	113.13952	6	g
+ATM BNI SPBU Simo	Surabaya	-7.26620	112.70657	6	a
+Spbu Kwanyar	Bangkalan	-7.16260	112.86166	6	g
+SPBU OTISTA Mangli	Jalan Otista Mangli, Jember	-8.18908	113.65253	6	g
+SPBU Talun	Jl. Raya Talun No.59, Blitar	-8.08993	112.28702	6	g
+SPBU OTISTA Mangli	Jalan Brawijaya 118A, Jember	-8.19080	113.65005	6	g
+SPBU 54.641.42 Blabak	Jalan Kapt Tendean, Kediri	-7.86549	112.02885	6	g
+spbu 54 634 03	Jalan Jendral a Yani 57, Ponorogo	-7.87771	111.46448	6	g
+Spbu 54.673.08 kaliputih	Kaliputih, Lumajang	-8.10649	113.27359	6	g
+SPBU Kalibaru	Jl. Raya Jember - Banyuwangi	-8.29891	113.99495	6	g
+SPBU Pertamina 53.622.26 Kalen Kedungpring	Jl. Raya Babat, Lamongan	-7.20130	112.17291	6	g
+SPBU Pertamina Indrakila	Jl. Indrakila No.1, Surabaya	-7.26051	112.75404	6	g
+SPBE Riau Mas Nusantara	Malang Kabupaten	-8.17410	112.62466	6	g
+Spbu Parang	Tamanarum Parang, Magetan	-7.74756	111.33559	6	g
+Spbu 54-613-07	Mojokerto	-7.51333	112.55437	6	g
+SPBU Pertamina 54.671.40	Jl. Raya Malang - Pasuruan.99ab, Jeruk, kuwik	-7.69498	112.70982	6	g
+SPBU Asrikaton Pakis Tumpang	Asrikaton Pakis Tumpang, Malang Kabupaten	-7.96271	112.72085	6	g
+SPBU Pertamina 54.641.21 Sumberagung	JL. Raya Pare, 64174, Kediri Kabupaten	-7.83515	112.17686	6	g
+Centre Spbu Bambe	Jalan Raya Ngambar, Gresik	-7.35951	112.65107	6	a
+SPBU Kamar Mandi Masjid Luar Bagor Nganjuk	Jl. Raya Wilangan No.35, Nganjuk	-7.56451	111.84081	6	g
+SPBU Pertamina 44.576.06 Purwantoro	DS Biting KEC Purwantoro , Biting , Purwantoro , Wonogiri , 	-7.85304	111.27812	6	g
+SPBU wirosari 4458105	Jalan blora purwodadi, Grobogan	-7.07117	110.91766	6	g
+SPBU Wirun	Jalan Pramuka, Sukoharjo	-7.60256	110.86437	6	g
+SPBU Sumberwudi	Jalan Raya Karang Geneng, Lamongan	-7.05704	112.34294	6	g
+SPBU Pertamina Kedungsoko	Jl. Raya Nglundo, Nganjuk	-7.60438	111.97612	6	g
+SPBU Ngadirojo	Jalan Raya Ngadirojo - Wonogiri	-7.80055	110.91454	6	g
+SPBU Pertamina 54.681.19	Jl. Wolter Monginsidi, Jember	-8.21035	113.70076	6	g
+SPBU Pertamina	Jl. Ki S. Mangunsarkoro, Bondowoso	-7.92119	113.82722	6	g
+SPBU Pertamina Sepulu	Bangkalan	-6.89125	113.00914	6	g
+SPBU Growong kidul Juwana	Tiket Go, Jalan KH Ahmad Dahlan 21, Pati	-6.70450	111.13723	6	g
+SPBU Sidoharjo	Jalan Wonogiri Ponorogo	-7.82370	111.05009	6	g
+SPBU Juanda Lama	Sidoarjo	-7.38148	112.76156	6	
+SPBU Pertamina	Jalan Raya Situbondo, Km. 12, Bondowoso	-7.87428	113.91476	6	g
+SPBU Kenjeran	Kenjeran, Surabaya	-7.23440	112.79281	6	g
+SPBU 54.613.28 Mojokerto	Jalan Gajah Mada 55, Mojokerto	-7.46209	112.43989	6	g
+SPBE PT Gerbang Buana Bandung Raya	Jl. Raya Romokalisari, Romokalisari, Benowo, Gresik	-7.19580	112.63013	5	g
+SPBU 54.694 01 - Kolor Sumenep	Jalan Trunojoyo, Sumenep	-7.02140	113.85690	5	g
+SPBKB AKR 20.2.6.008 Ranuyoso	Jl. Raya Ranuyoso Alun Alun Ranuyoso Lumajang Jawa Timur	-7.95878	113.25706	5	g
+SPBU Pertamina 54.622.20	Jl. Raya Mantup No.KM 21, Sukosari	-7.28622	112.35673	5	g
+SPBU Pertamina 54.612.53	Jalan Gubernur Sunandar Priyo Sudarmo No. 3 - 5 Kemasan, Sidoarjo	-7.40126	112.57766	5	g
+SPBU Keras Kediri	Keras, Kediri	-7.94994	111.96079	5	g
+SPBU 54.661.21 Binangun	Jl. Ahmad Yani, Blitar	-8.23083	112.33545	5	g
+SPBU Pertamina Tapak Siring	Spbu Pertamina (Pacar Keling), Jl. Tapak Siring, Surabaya	-7.26041	112.75428	5	g
+SPBU Mojosari	Mojokerto	-7.52216	112.55980	5	g
+Pertamina SPBU 54.601.88	Jl. Sulawesi No.8, Surabaya	-7.27711	112.74612	5	g
+SPBU Pertamina	Jl. Magetan - Jogorogo Jl. Raya Sarangan	-7.65508	111.31442	5	g
+SPBU Mergosono	Jalan Kolonel Sugiono, Malang Kota	-8.00453	112.63378	5	g
+Spbu 54.613.33	Jl. Raya Domas No.223	-7.56023	112.41438	5	g
+ATM Bank BCA - SPBU Coco Jemur Sari	Jl. Raya Jemursari No.123, Surabaya	-7.32002	112.74670	5	a
+Mushola SPBU Sine	JL. Raya Sragen , Sine , Sragen , Sragen , Jawa Tengah	-7.43117	111.00488	5	m
+SPBU Pertamina 54.611.35	Jalan Raya, Gresik	-7.11269	112.59406	5	g
+SPBU Ngraho	Bojonegoro	-7.22348	111.56076	5	g
+SPBU Pertamina 54.641.35	Jl. Raya Bawang, Kediri	-7.84479	112.06249	5	g
+SPBU Olehsari	Dusun Joyosari Olehsari Glagah, Banyuwangi	-8.21655	114.32436	5	g
+SPBU RA Kartini, Bangil	Pasuruan	-7.60512	112.80067	5	g
+SPBU raya purwosari	Raya purwosari, Pasuruan	-7.78044	112.74129	5	g
+SPBU Pertamina	Jl. Yos Sudarso, Jombang	-7.54478	112.21687	5	g
+SPBU Pertamina 54.601.04	Jl. Kupang Jaya No.10, Surabaya	-7.27573	112.70734	5	g
+SPBU kota baru driyorejo	Kota baru, Surabaya	-7.30590	112.65720	5	g
+SPBU Warujayeng	Jalan Jenderal A Yani, Tanjunganom, Warujayeng, Nganjuk	-7.62126	112.02082	5	
+SPBU Warujayeng	Jalan Jenderal A Yani, Tanjunganom, Warujayeng, Nganjuk	-7.63815	112.01645	5	
+SPBU Pertamina Pasti Pas	Jl. Raya Kediri - Blitar	-8.04935	112.04922	5	g
+Spbu Pecindilan	Surabaya	-7.26452	112.77857	5	g
+SPBU Arjasa	Jl. Situbondo - Banyuwangi No.197	-7.72585	114.13313	5	g
+Spbu Exit Tol Gending	gerbang tol, Probolinggo	-7.79294	113.29853	5	g
+NitrogenKu SPBU Jetak	Sragen	-7.44286	110.97900	5	g
+SPBU Kenjeran	Kenjeran, Surabaya	-7.27035	112.77831	5	g
+spbu 54 634 03	Jalan Jendral a Yani 57, Ponorogo	-7.87811	111.47131	5	g
+SPBU Pertamina 54.671.15 Beji	Jl. Raya Bakalan No.184, Pasuruan	-7.59372	112.76286	5	g
+SPBU Pertamina Bungurasih	Jl. Letjend Sutoyo, Sidoarjo	-7.35258	112.71850	5	g
+SPBU Pertamina 54.611.25	Jl. Raya, Gresik	-7.16471	112.54964	5	g
+SPBU Wonorejo	Jalan Raya Bromo Pasarepan 15, Pasuruan	-7.76928	112.88013	5	g
+SPBU Talok	Talok Kalitidu, Mlaten, Kalitidu, Bojonegoro	-7.13086	111.74057	5	g
+SPBU Mayjen Sungkono Sidoarjo	Sidoarjo	-7.46207	112.72729	5	g
+SPBU Wonorejo	Jalan Raya Pasuruan-Malang Km. 15	-7.70475	112.82438	5	g
+SPBU Pertamina 54.681.24	Jl. Ambulu, Jember	-8.28472	113.54026	5	g
+Spbu 54.68122 Pakusari	Jalan Brigjen Katamso, Jember	-8.18754	113.74711	5	g
+SPBU Pertamina 54.63205 Sambiroto	Jalan Raya Ngawi Caruban	-7.44629	111.56323	5	g
+SPBU Pertamina	Jl. Raya Pleret, Pasuruan	-7.68435	112.70798	5	g
+Spbu 54.653.30	Jl. Brigjend Abd Manan Wijaya, Malang Kabupaten	-7.84799	112.47751	5	g
+SPBU Pertamina 54.641.37	Jl. Gatot Subroto, Kediri Kota	-7.78834	112.00043	5	g
+Spbu AKR	Selatan Pasar Ranuyoso	-7.96540	113.25458	5	g
+SPBU Pertamina Sengguruh	Jalan Raya, Malang Kabupaten	-8.16629	112.55071	5	g
+Spbe Radima Jaya Kediri	Kediri Kabupaten	-7.73135	112.14688	5	g
+SPBU and Rest Area 5468138	Pasuruan	-7.71487	113.03232	5	
+SPBU Pertamina 54.671.18 Karangketug	Jl. A. Yani, Pasuruan	-7.63220	112.88692	5	g
+Spbu 54.60191 Rajawali	Jalan Rajawali, Surabaya	-7.23585	112.73604	5	g
+SPBU Pertamina	Jl. Raya Ingas Pendowo, Jombang	-7.51337	112.34202	5	g
+SPBU Kedung cowek	Surabaya	-7.23286	112.77795	5	
+Spbu Udanawu 54.661.13	Jl. Raya Kediri - Blitar No.56	-7.99715	112.03664	5	g
+SPBU Pertamina Paciran	Jl. Pd. No.981, Lamongan	-6.86842	112.33195	5	g
+Spbu syirkah amanah balen	Jl.Raya Balen, Bojonegoro	-7.18797	111.97556	5	g
+SPBU Pertamina Sumbersari	Banyuwangi	-8.36601	114.22076	5	g
+SPBU Rest Area Sby - Mlg	Wtc Surabaya, Jalan Pemuda 27	-7.26307	112.76053	5	p
+SPBU Pertamina	Desa Bacem, Blitar	-8.01012	112.11559	5	g
+Spbu ploso Pacitan	Jalan Jenderal Gatot Subroto, Ngampel, Ploso, Kec. Pacitan	-8.20133	111.08816	5	g
+SPBU Banyutengah Paciran	Jalan Raya Deandels, Gresik	-6.95504	112.50078	5	g
+SPBU Kaliori	Rembang, Pati	-6.74859	111.02201	5	
+SPBU Pertamina 54.612.23	Jl. Raya Kletek No.200, Sidoarjo	-7.35925	112.68462	5	g
+SPBU gempol 54.613.14	Gempol, Pasuruan	-7.57884	112.69087	5	g
+SPBU Bugul	Bugul Kidul, Pasuruan	-7.66024	112.91856	5	g
+SPBU Pertamina 54.683.02 Suboh	Jl. Raya Kalianget, Situbondo	-7.73353	113.73893	5	g
+Spbu Ploso	Kabuh, Jombang	-7.44158	112.22456	5	g
+SPBU pulungan	Pulungan Sedati, Sidoarjo	-7.39908	112.76891	5	g
+SPBU Gubeng	Surabaya	-7.26350	112.73711	5	g
+SPBU Shell Diponegoro	Jalan Diponegoro 40, Lumajang	-8.13306	113.22643	5	g
+SPBU Kunduran	Jalan Raya Blora - Purwodadi, Pojok	-7.04920	111.22768	5	g
+SPBU Pertamina Sine	Jl. Raya Gesi - Sragen	-7.43109	111.00465	5	g
+SPBU Pertamina	Jl. Bojonegoro - Ngawi, Karangtengah Prandon	-7.38529	111.46931	5	g
+Spbu Shell Lawang	Jalan Indrokilo, Malang Kabupaten	-7.84660	112.68872	5	g
+SPBU Katang	Katang, Kediri	-7.81625	112.01830	5	g
+SPBU Tol KM 25	KM 25 Menuju Arah porong, Sidoarjo	-7.40429	112.69431	5	g
+SPBU Besar Gayam	Sukoharjo	-7.68254	110.85162	5	g
+SPBU Sidorejo	Jl. Raya Sidorejo Km.25 Krian, Sidoarjo	-7.38080	112.62148	5	g
+SPBU Panji Suroso Utara	Jalan Raden Panji Suroso, Malang	-7.94246	112.64847	5	g
+SPBU Pertamina	No, Jl. Raya Surabaya - Malang, Pasuruan	-7.59321	112.69022	5	g
+SPBU Bululawang	Bululawang, Malang Kabupaten	-8.11670	112.65906	5	g
+SPBU Bululawang	Bululawang, Malang Kabupaten	-8.08913	112.64739	5	g
+SPBU Tol Waru - Malang	Sidoarjo	-7.43139	112.68460	5	g
+Spbu Ngaglik	Jalan Ngaglik 71, Surabaya	-7.23243	112.76671	5	g
+Spbu Ngaglik	Jalan Ngaglik 71, Surabaya	-7.24911	112.75468	5	g
+SPBU Karangmojo	Kartoharjo, Magetan	-7.52940	111.46252	5	g
+Spbu 54.612.40	Barengkrajan, Sidoarjo	-7.38312	112.61468	5	g
+SPBU Sidojangkung Menganti	Jalan Raya Boboh, Menganti, Gresik	-7.29718	112.60840	5	g
+Spbu Siliragung	@-8.5469697,114.0988766,12, Banyuwangi	-8.52955	114.11070	5	g
+SPBU lontar	Jl raya lontar, Surabaya	-7.28042	112.67925	5	g
+Spbu Jetis 54.634.07	Jetis trenggalek, Ponorogo	-7.96115	111.50844	5	
+SPBU Getasrejo Grobogan	Jalan Getas Rejo, Grobogan Regency	-7.06648	110.92473	5	g
+SPBU Pertamina	Jl. Sukowati, Ngawi	-7.40650	111.45667	5	g
+Kebab Turki Baba Rafi - SPBU Klampis	Jl. Klampis Jaya No.19, Surabaya	-7.28636	112.77590	5	f
+Spbu 54-66110	Jl. Raya Jimbe, Kademanga, Blitar	-8.13473	112.13582	5	g
+SPBU Cendrawasih	Jl. Cendrawasih, Jember	-8.15602	113.70074	5	g
+SPBU Bandung	Karangkates, Malang Kabupaten	-8.15771	112.45284	5	g
+SPBU kota blitar	Blitar	-8.10250	112.16331	5	g
+Cuci Mobil SPBU Juanda	Raya Juanda Baru, Surabaya	-7.37378	112.75928	5	
+SPBU Prigen	Jl. Candi Jawi, Pasuruan	-7.65307	112.70105	5	g
+SPBU Pertamina 54.614.28	Jl. KH. Hasyim Asy'ari No.72, Jombang	-7.56869	112.23656	5	g
+SPBE Popongan Karangpandan	Karangpandan, Karanganyar	-7.59967	110.94649	5	g
+Spbu karanglo	Pasuruan	-7.68830	112.88216	5	
+SPBU Pertamina 54.661.22	Jl. Raya Pikatan Wonodadi, Blitar	-8.05065	112.01244	5	g
+SPBU Jalibar	Jl lingkar barat Ngasem. Ngajum, Malang Kabupaten	-8.11524	112.55716	5	g
+SPBU 54.651.03 bululawang malang	Bululawang, Sidoarjo	-7.45886	112.71531	5	g
+Spbu Gedangan	Jl. Raya Purwodadi - Blora No.km.22	-7.04954	111.24758	5	g
+SPBU Pertamina 54.611.17 Manyar	Jl. Raya Daendles No.8, Gresik	-7.08967	112.58135	5	g
+SPBU Arjasa	Arjasa Jember	-8.14375	113.72750	5	g
+SPBU Taman,Sepanjang	Sidoarjo	-7.36802	112.70132	5	
+Spbu Perak	Jalan Raya Perak, Surabaya	-7.25443	112.70913	5	g
+SPBU Tlogomas	Jalan Raya Tlogomas, Malang	-7.97114	112.59376	5	g
+SPBU Pertamina Arief Rahman Hakim	Arief Rahman Hakim No.150, Surabaya	-7.29021	112.78434	5	g
+SPBU Pertamina	Jl. Raya Bulu Trate Babat, Lamongan	-7.10069	112.18985	5	g
+SPBU Pertamina	Jl. Raya Lumajang - Jember	-8.18976	113.49660	5	g
+SPBU 54.661.15 Siraman	Jl. Raya Wlingi-Karangkates No.138, Blitar	-8.13449	112.34167	5	g
+SPBU karangpilang	Raya Mastrip, Surabaya	-7.33553	112.69882	5	
+SPBU Pertamina Kalianyar Kapas	Jl. Jend. Ahmad Yani No.10, Bojonegoro	-7.17349	111.89877	5	g
+spbu Tireman	Rembang	-6.70607	111.36394	5	
+Spbu Karangsari Sempu	Banyuwangi	-8.36626	114.15064	5	g
+SPBU Sidowayah	Ngawi - Mantingan	-7.40954	111.27399	5	g
+SPBU Setiabudi	Jalan Setiabudi, Sragen	-7.43144	111.01308	5	g
+Kustiyo Gunawan dr SpB	Jalan Undaan Wetan 46, Surabaya	-7.25125	112.74551	5	
+SPBU Kedungtuban	Jalan Raya Kedungtuban - Cepu, Blora	-7.16565	111.49817	5	g
+Kebab Turki Baba Rafi - SPBU Simo Pomahan	Jl. Raya Simo Pomahan No.27, Surabaya	-7.26602	112.70646	5	f
+Kebab Turki Baba Rafi - SPBU Betro	Jl. Raya Pulungan, Sidoarjo	-7.39377	112.76587	5	f
+SPBU Pertamina Pakusari	Jember	-8.18858	113.75372	5	g
+SPBU Kertosono	Jalan Raya Kertosono, Nganjuk	-7.58502	112.11028	5	g
+Spbu 54 671 28 Sedarum	Nguling	-7.73104	113.05100	5	g
+SPBU Kemangi	Ds Kemangi, Bungah, Gresik	-7.01809	112.57378	5	
+Kebab Turki Baba Rafi - SPBU Tidar	Jl. Tidar, Surabaya	-7.25629	112.71905	5	f
+SPBU, Jl. Kalimantan - Blitar	Jl kalimantan, Blitar	-8.10607	112.18025	5	g
+Spbu Bambe 5461103	Jalan Raya Mastrip 17, Gresik	-7.35108	112.66141	5	
+Musholla SPBU Sidowayah	Ngawi	-7.39609	111.33866	5	m
+SPBU Pertamina 54.623.10 Compreng	Jl. Raya Compreng, Tuban	-7.03387	112.14572	5	g
+SPBU Pertamina 54.672.07 Paiton	Jl. Raya Paiton, Probolinggo	-7.71800	113.52792	5	g
+SPBU Karang Pacar Bojonegoro	Jalan Sawunggaling, Bojonegoro	-7.15072	111.89337	5	g
+SPBU Pertamina	Jl. Raya Perak, Jombang	-7.58039	112.15614	5	g
+SPBU Pertamina 54.632.11	Ngawi	-7.51462	111.26363	5	g
+SPBU Pertamina	Tuban	-6.85117	112.02020	5	g
+SPBU Pertamina Sidorejo	Jl. Raya Sidorejo No.8, Sidoarjo	-7.38327	112.61464	5	g
+SPBU Mastrip	Jalan Mastrip, Kav 50-51, Probolinggo	-7.77192	113.21339	5	g
+SPBU Pertamina	Jl. Purwosari-Kediri, Nganjuk	-7.60012	112.11259	5	g
+Spbu Manjung	Krajan Manjung Montong	-7.01654	111.83742	5	g
+ATM CIMB Niaga SPBU Wiyung	Jl. Raya Menganti No.250, Surabaya	-7.31355	112.69870	5	a
+SPBU Pakal	Jalan Raya Pakal, Surabaya	-7.23867	112.61578	5	g
+PERTAMINA-SPBE PT. Triputra Makmurtama Gasindo	Jl. Raya Ngoro - Mojokerto	-7.53087	112.60940	5	
+SPBU Pertamina	Jl. Raya 280 Padangan, Jl. Bojonegoro - Ngawi No.20	-7.16234	111.63689	5	g

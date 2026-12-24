@@ -1,0 +1,11 @@
+Marugame Udon	Galaxy Mall 2, Lantai 4, Unit 4-225-227, Jl. Dharmahusada In, Surabaya	-7.27478	112.78210	9	f
+Marugame Udon	Supermal Pakuwon Indah, Jl. Puncak Indah Lontar II No.2 Lt B, Surabaya	-7.28839	112.67551	9	f
+Marugame Udon	Jl. Semeru No. 45. Kota Malang. Jawa Timur 65115, Malang Kota	-7.97313	112.62333	9	f
+Marugame Udon	Tunjungan Plaza 3, Jl. Basuki Rahmat No.8-12 Lt 5, Surabaya	-7.26318	112.73942	9	f
+UDO Futsal and Cafe	Jalan Semeru 63, Kediri	-7.82839	111.98605	9	
+Marugame Udon	Royal Plaza, Jl. Ahmad Yani No.16 - 18 Lt LG, Surabaya	-7.30943	112.73460	9	f
+Marugame Udon Lippo Plaza Sidoarjo	Jl. Jati Raya No.01 Unit 03-05,Lippo Plaza Sidoarjo, lantai 	-7.44631	112.69865	7	f
+Marugame Udon	BG Junction, Kecamatan Bubutan	-7.25453	112.73348	7	f
+Marugame Udon MERR Surabaya	Jl. Dr. Ir. H. Soekarno GF-A,Unit MERR 2, Semolowaru, Kota Surabaya	-7.29859	112.78163	7	f
+Marugame Udon Pakuwon Mall	Jalan Puncak Lontat 2, Surabaya	-7.28849	112.67633	7	f
+Marugame Udon Indonesia	Town Square, Jalan Hayam Wuruk 6, Surabaya	-7.29460	112.73009	5	f

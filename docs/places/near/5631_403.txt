@@ -1,0 +1,94 @@
+Scanner mobil.in	Jalan Sidomukti 1 18, Malang Kabupaten	-8.06745	112.63644	9	
+Mushola Ar-Rahman	Perum Lokatama Regency, Malang Kabupaten	-8.06460	112.63295	9	m
+Roti & Kue	Perum Harmony Bumi Gg. 2 No.Blok B4, Malang Kabupaten	-8.06043	112.63039	9	f
+Kopirenggg and Oges Lecep Sam Giplo	Depan Indomaret, Jl. Raya Karangduren, Malang Kabupaten	-8.06625	112.62642	9	c
+MTs Al-Amin Malang	Jl. Sidomulyo II/19 Blimbing, Malang	-8.07893	112.63580	9	
+Kembang alas Orchid	Gg. 15 No.mor 30, Malang Kabupaten	-8.07636	112.62770	9	
+Hajj chiken bululawang	Jl. Raya Bululawang No.40, Malang Kabupaten	-8.07922	112.63960	9	f
+TK Muslimat NU 1	Jalan Raya, Malang Kabupaten	-8.07902	112.63950	9	
+Masjid Baitus Salam	Jl. Raya Segenggeng, Malang Kabupaten	-8.07701	112.62573	9	m
+HSN Buah Segar	Jalan Raya, Malang Kabupaten	-8.06690	112.62637	9	f
+Sanggar Senam Hokky	Jl. Raya Karangduren Perum Bintang Pesona No.Kavling 5, Malang Kabupaten	-8.06127	112.62666	8	
+BRI Unit Bululawang	Jl. Raya Diponegoro No.40, Malang Kabupaten	-8.07995	112.63944	8	a
+Lapangan Futsal SS	Jl. Sidomulyo III, Malang Kabupaten	-8.07910	112.63865	8	
+Toko Rajawali Keramik	Jl. Sidomukti, RT.4/RW.1, Malang Kabupaten	-8.06424	112.63593	8	
+Deshopmalang	Jl. Sidodadi II No.111, Malang Kabupaten	-8.07093	112.63775	8	
+Sd Muhammadiyah 8 Kh Mas Mansur	jln.sidomulyo III/7 mlg, Malang	-8.07924	112.63699	8	
+Azmi Bahagia Furniture	Jl. Sidomukti No.41, Malang Kabupaten	-8.06610	112.63751	8	
+Daster Malang	Jl. Raya Segenggeng No.29, Malang Kabupaten	-8.07129	112.62671	8	
+SMK 10 November Bululawang	Jl. Raya Bululawang, Malang Kabupaten	-8.06745	112.63853	8	
+SAI Indonesia Cabang Malang	Sai Indonesia Pt. Cabang Malang, Jl. Raya Karangduren No.5, Malang Kabupaten	-8.06493	112.62512	8	
+Daihatsu Jolo Abadi	Jl. Raya Bululawang Jl. Sidomulyo II No.660, Malang Kabupaten	-8.07891	112.63964	8	
+Lalapan Sambal Segar	Jl. Raya Segenggeng, Malang Kabupaten	-8.07525	112.62664	8	f
+SDN Wonokerso 03	Jl. Raya Segenggeng No.30, Malang Kabupaten	-8.07685	112.62597	8	
+PAKET TRANSPORTASI WISATA MALANG - PUTRA TRANSPORT	Perum Harmony, Karang Duren Gang. 02 - Blok A14, Kec. Pakisa, Malang	-8.06073	112.63068	8	
+Eighteen Music Home Recording Studio	Jalan Perum Tambakasri No28 RT08 RW02, Malang Kabupaten	-8.06309	112.63277	8	
+STMJ Swam	Jl. Raya Wandanpuro, Malang Kabupaten	-8.06611	112.63722	8	c
+Nizam Tour N Travel	Jl. Sidomulyo II No.74, Malang Kabupaten	-8.07843	112.63780	8	
+Masjid Jami' Darul Muttaqin	Jl. Raya Karangduren No.58, Malang Kabupaten	-8.06348	112.62650	8	m
+Gudang Nanti Utama	Jalan Raya 17, Malang Kabupaten	-8.06366	112.63560	7	f
+Permata Krebet Regency	Jalan Raya Bulupalung 32, Malang Kabupaten	-8.07861	112.63901	7	
+Masjid AT-Ta'wir	Jl. Sidomukti No.130, Malang Kabupaten	-8.06533	112.63688	7	m
+Pegadaian	Jalan Raya Bululawang 40, Malang	-8.07992	112.63937	7	
+Cv.es Packaging	Gg. Watu Ireng RT/RW.018/004, Kecamatan Pakisaji	-8.07893	112.62624	7	
+Onesam Kaos Satuan Design Suka2	jl.sidomulyo 1 gg.arjuna rt.23 rw.6 ds.wandanpuro, Kecamatan Bululawang	-8.07681	112.63736	7	
+Pos 8	Jalan Raya Karangduren, Kecamatan Pakisaji	-8.06678	112.62241	7	f
+Rs Ben Mari	Jalan raya no. 17 kendalpayak, Kab. Malang	-8.06500	112.63635	7	h
+Trodat Malang	Jl. Raya Karangduren No.77, Kecamatan Pakisaji	-8.06621	112.62103	7	
+Berkah Stempel Dan Es Teler Sulthan Berkah	Jl. Raya Karangduren, Kecamatan Pakisaji	-8.06620	112.62100	7	
+Warung Sri Rejeki	Jl. Raya Karang Duren, Kecamatan Pakisaji	-8.06671	112.62241	7	c
+Es Teler Manalagi	Jl. Raya Karangduren No. 77, Kecamatan Pakisaji	-8.06623	112.62099	7	f
+Gudang Nanti Utama	Jalan Raya 17, Malang Kabupaten	-8.07807	112.63995	7	f
+RA Plus Amanah Bunda	Jalan Perum Tambakasri, RT.7/RW.2, Malang Kabupaten	-8.06278	112.63332	7	
+Dinas Ketahanan Pangan Kabupaten Malang	Malang Kabupaten	-8.06571	112.62350	7	
+Lapangan Karangduren Pakisaji	Malang Kabupaten	-8.06241	112.62637	7	
+Hidrolik Cuci Mobil	Perumahan Kalimeri Regency, Sempalwadak, Bululawang, Malang	-8.06285	112.63664	7	
+Cavabee Creative	Jalan Perum Tambak 16, Malang	-8.06262	112.63307	7	
+Malang Otomotif	Malang Kabupaten	-8.06269	112.63641	7	
+Masjid Jami' Bululawang	Malang	-8.06383	112.63806	7	m
+glodok automotive	Jl. Slamet No.21, Malang Kabupaten	-8.06385	112.63744	6	
+Bengkel Decal	Jalan Karang Duren 9, Malang Kabupaten	-8.06848	112.62643	6	
+PAUD Insan Cendekia	Jl. Sidomukti, RT.2/RW.1, Malang Kabupaten	-8.06735	112.63898	6	
+Warung Jawa Bu Likha	Jalan Raya Bululawang, Malang Kabupaten	-8.07958	112.63960	6	f
+Wisata Malang Raya	Jalan Perum Permata Regency 6, Malang	-8.06465	112.63256	6	
+Soto Dhok Lamongan	Jl. Raya Diponegoro No.17, Malang Kabupaten	-8.07862	112.63993	6	f
+Kendalpayak Regency	Gang Sawo, Malang	-8.06803	112.63767	6	
+Agen travel	jl ry seggeng pakisaji, Malang	-8.07634	112.62762	6	
+Fadhil Motor	Jl. Raya Karangduren, RT.06/RW.02, Malang Kabupaten	-8.06702	112.62634	6	
+Amenah Clinic	Jalan Sidodadi 5, Malang	-8.07169	112.63979	5	h
+Hulk Gym	Malang Kabupaten	-8.06757	112.63921	5	
+Smas an Nur Bululawang	JL. RAYA BULULAWANG, Malang Kabupaten	-8.07970	112.63921	5	
+Sentausa Land	Jalan Malang	-8.06916	112.62592	5	
+Western Union - Pegadaian Upc Bululawang	Jl Diponegoro Raya No 45 Bululawang, Kel Kec Bululawang, Cal	-8.07993	112.63942	5	
+GRW Transport Malang	Gg. 15, Malang Kabupaten	-8.07576	112.62644	5	
+Warung Pecel Nganjuk Bu Siti	desa Jl. Raya Segenggeng, Malang Kabupaten	-8.07742	112.62566	5	f
+SMP PGRI 01 Bululawang	Jl. Sidomulyo I No.47, Malang Kabupaten	-8.07652	112.63908	5	
+Karang Duren Inside	Malang Kabupaten	-8.06567	112.62662	5	
+Bengkel srikandi	Jalan Karang Duren 9, Malang Kabupaten	-8.06848	112.62643	5	
+INDAH Dealer Yamaha Bululawang	Jalan Sidomulyo 3, Malang Kabupaten	-8.07540	112.63531	5	
+Citra Graha Residance	Malang Kabupaten	-8.06867	112.62489	5	
+The Mie Kamu	Jalan Karang Duren 9, Malang	-8.06641	112.62396	5	f
+Ponpes an Nur 2 Bululawang Malang	Malang Kabupaten	-8.07802	112.63999	5	
+Kolam Renang Kalimeri	Perumahan Kalimeri Regency, Malang	-8.06219	112.63614	5	
+PT. Bahagia Intra Niaga	Jl. Raya Karangduren No.58, Malang Kabupaten	-8.06319	112.62676	5	
+Kedai Susu	Malang Kabupaten	-8.07832	112.63992	5	c
+Konveksi Seragam Malang	Jalan perumahan, Malang Kabupaten	-8.06158	112.63338	4	
+CV Sejahtera	Malang Kabupaten	-8.06206	112.62682	4	
+Gallery Craftalova	Perum Loka Pratama No.A.8, Malang Kabupaten	-8.06489	112.63261	4	
+Sherin Resto Cake Bakery	Komplek SPBU, Jl. Raya Bululawang, Malang Kabupaten	-8.06858	112.63993	4	f
+Pemakaman Umum Bululawang	Malang Kabupaten	-8.06882	112.63927	4	
+Aksan Catering	Jl. Sidomulyo II No.31A, Malang Kabupaten	-8.07800	112.63819	4	
+Rumah Belajar Ad-Dzakiyah	Gg Jl. Sidomulyo I, Malang Kabupaten	-8.07620	112.63747	4	
+Bulir Jeruk	jl sidomulyo, Malang	-8.07987	112.63479	4	s
+Warkop pak D gundul	Jl. Raya Tambakrejo No.14, Malang Kabupaten	-8.06225	112.63496	4	c
+Scanner Mobil Malang Raya	Jl. Sidomukti No.70, Malang Kabupaten	-8.06744	112.63653	4	
+Warkop Pak Jaed	Jl. Raya Bululawang No.132, RT.03/RW.01, Malang Kabupaten	-8.06545	112.63690	4	c
+Yosh Store Malang	Jl. Raya Bululawang, Malang Kabupaten	-8.07928	112.63950	4	
+Megah Karya	Jalan Sidomulyo 33, Malang Kabupaten	-8.07593	112.63697	3	
+Imoet	Jalan Karang Duren 9, Malang	-8.06848	112.62643	3	
+UD. Mebel Awet Makmur	Jalan Raya, RT.6/RW.3, Malang Kabupaten	-8.06394	112.62666	3	
+Forstrage Sablon Kaos	Gg. 15 No.mor 17, Malang Kabupaten	-8.07612	112.62705	3	
+Potong Rambut Vi Shop	Jl. Raya Karangduren, RT.05/RW.01, Malang Kabupaten	-8.06231	112.62670	3	
+Bengkel Ndelik	No Gg. 13 No.241, Malang Kabupaten	-8.07534	112.62730	3	
+Kalpataru	Jalan Raya Golek 25, Malang Kabupaten	-8.06466	112.62140	3	
+IMoniMoy	Jalan Sidomukti I 125, Malang	-8.06859	112.63612	3	

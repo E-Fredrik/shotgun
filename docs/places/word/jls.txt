@@ -1,0 +1,5 @@
+RM Sehat JLS Pacitan	Pacitan	-8.20924	111.09412	8	f
+Kopian Mas Memet, Jls Pacitan	JLS Barean, Pacitan	-8.21233	111.10062	8	c
+Jembatan JLS Sirnoboyo Pacitan	JLS Desa Sirnoboyo, Pacitan	-8.20775	111.12464	8	
+Mahkota Kost JLS Pacitan	Jl.JLS Pacitan, Kecamatan Pacitan	-8.21131	111.09876	7	
+Jls Malang Selatan	Bantur, Malang Kabupaten	-8.30946	112.58050	7	

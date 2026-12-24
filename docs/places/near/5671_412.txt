@@ -1,0 +1,20 @@
+Kolam Renang & Cafe ALIKA	Jember	-8.25585	113.42491	9	
+SMK Akbar Umbulsari	Jl. PB Sudirman No.50, Jember	-8.25541	113.43166	9	
+Kantor Desa Gunungsari	Jl. PB Sudirman No.21, Jember	-8.25605	113.43282	9	
+Griya Cantik Naukila	Jl. A. Yani. Timur Kantor Desa Umbulsari, Jember	-8.24801	113.43902	9	
+Perumahan Grand Residence Panti	Jl. Hasanudin, Panti, Jember	-8.24003	113.43259	9	
+SMP Negeri 1 Umbulsari	Jalan P B Sudirman 12, Jember	-8.25576	113.43515	9	
+Warung Sate Pak Gendut	Jl. Umbulsari - Semboro, Jember	-8.25302	113.43602	9	f
+GMU Buah Tropis	Jl. Umbulsari Semboro Gunungsari Umbulsari Kab. Jember	-8.25952	113.42242	8	
+Ginting Cell	Jl. PB Sudirman No.31, Jember	-8.25566	113.43181	8	s
+Pondok Mie UKM	Jalan P B Sudirman 12, Jember	-8.25596	113.43523	8	f
+Cafe Joglo Yuke	Jl. Makam, Jember	-8.25616	113.43974	8	c
+Pondok Pesantren Mathali'ul Anwar	Jl. PB. Sudirman, Gununglincing Gunungsari, Kecamatan Umbulsari	-8.25497	113.42043	7	
+Yayasan Pendidikan dan Sosial Akbar Sejahtera	Jalan P B Sudirman 50, Jember	-8.25574	113.43240	7	
+Toko B.sukarni	Jl. Ahmad Yani No.135, Kabupaten Jember	-8.25733	113.43845	7	s
+Gunung Lincing Umbul Sari	Sukoreno	-8.25567	113.42674	7	
+Gunung Lincing Umbul Sari	Sukoreno	-8.25353	113.43597	7	
+Masjid Darul Muta'allimin Gunungsari	Jember	-8.25874	113.43058	6	m
+Azka Cipta Karya	Rumah No 2 Setelah Sungai, Jl. Pendowo, RT./RW/RW.01/02, Jember Regency	-8.24757	113.43023	5	
+SDN Gunungsari 01	Jember	-8.25527	113.42323	5	
+Forest Cafe	Jember	-8.25153	113.43618	4	c

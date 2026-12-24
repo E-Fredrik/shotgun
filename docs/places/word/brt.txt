@@ -1,0 +1,4 @@
+BRT	Jl. Tawes No.296, Jember	-8.17917	113.67414	8	
+Hendra BRT Cell	8f8db5a7444eb8c, Jembrana	-8.36534	114.61961	7	s
+BRtrans wisata	jl lawu desa bedagung, Magetan	-7.61832	111.25339	6	
+BRtrans wisata	jl lawu desa bedagung, Magetan	-7.61715	111.27290	6	

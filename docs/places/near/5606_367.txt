@@ -1,0 +1,11 @@
+RCA Cell	Jalan Raya Sukorame-Kabuh Nomor 001, Lamongan	-7.35032	112.12373	9	
+SMP Negeri 1 Sukorame	Jl. Raya Sukorame No.50, Lamongan	-7.34970	112.12146	9	
+POLSEK Sukorame - Lamongan	Jl. Raya Kabuh-Sukorame, Lamongan	-7.35011	112.12196	8	
+Warung Mrs. Nia	Jalan Semboja, Lamongan	-7.35049	112.13097	8	f
+Puskesmas Sukorame	Jl. Raya Kabuh-Sukorame, Lamongan	-7.34953	112.12061	8	h
+Beton Jaya Mulya	Jl. Raya Kabuh-Sukorame, RT.13/RW.6, Lamongan	-7.35018	112.12319	6	s
+SMA Kosgoro Sukorame	Jl. Raya Kedungrejo, Lamongan	-7.35532	112.12992	6	
+SDN Wedoro	Ds. Wedoro Kec. Sukorame, Lamongan	-7.35042	112.13587	5	
+Masjid Jami Al-Wardah	Lamongan	-7.34423	112.12845	5	m
+Warung Pecel Lele	Jalan Raya Bluluk, Lamongan	-7.34988	112.12193	4	f
+KUA Kecamatan Sukorame	Jl. Raya Kabuh-Sukorame, Lamongan	-7.35012	112.12222	4	

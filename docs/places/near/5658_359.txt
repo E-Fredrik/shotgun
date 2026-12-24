@@ -1,0 +1,10 @@
+Pasar Pangarengan	Jl. Raya Pangarengan No.2-5, Sampang	-7.19482	113.16068	9	f
+Warung Tigalima Pangarengan	Jl. Raya Pangarengan, Sampang	-7.19525	113.16112	8	f
+Rumah Makan Azzahra	Jl. Raya Pangarengan, Sampang	-7.19702	113.16585	8	f
+SMA Hidayatul Muhtadin	Jl. Empu Ronggo, Sampang	-7.19518	113.17978	8	
+Masjid Al-Falah Pacanggaan	Kampung Danan, Desa, Sampang	-7.18455	113.17339	6	m
+Masjid Jami' Pangarengan	Jalan Raya Pangarengan, Sampang	-7.19466	113.16396	6	m
+Smpn 1 Pangarengan	Sampang	-7.19222	113.16338	6	
+Puskesmas Kecamatan Pangarengan	Apaan Timur Apaan Pangarengan, Sampang	-7.19981	113.17482	5	h
+Smas Terpadu Al Maarif	JAYA MAKMUR, Sampang	-7.19260	113.16479	5	
+MTs Swasta Mambaul Ulum	Semkerep, Gulbung Pengarengan, Sampang	-7.19329	113.17986	3	

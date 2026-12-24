@@ -1,0 +1,65 @@
+Masjid Bani Solan	Jalan Raya Maospati 1, Magetan	-7.60331	111.44614	9	m
+University Doctoral Nugroho	UNIVERSITAS DOKTOR NUGROHO, Magetan	-7.60200	111.44684	9	
+MM Homestay	Jl. Raya Solo No.27, Magetan	-7.60095	111.44270	9	
+Rumah Makan Bungo Talang	Jl. Raya Solo Desa No.08, Magetan	-7.60040	111.44086	9	f
+Alimah CCUK	Jl. Marsma TNI Anumerta R. Iswahjudi, Magetan	-7.60712	111.45215	9	
+Joe Salon	Jl. Maospati No. 50, Ruko No.107D, Magetan	-7.60278	111.44622	9	
+Anugrah Apotik	Jl. Raya No.9, Magetan	-7.60085	111.44234	9	h
+Masjid Al Ukhuwah, Komplek TNI AU Maospati, Magetan	Magetan	-7.60258	111.44414	9	m
+KILA bakery	Jalan Raya Maospati 7, Magetan	-7.60379	111.44682	9	f
+Geprek mantul maospati	Jalan Raya Solo, Magetan	-7.60080	111.44232	9	f
+Bakso Pak Trisno	Jl. Marsma TNI Anumerta R. Iswahjudi Desa No.20, Magetan	-7.60115	111.44353	9	f
+Momy Tart	Jl. Jalak No.Ds, RT.22/RW.03, Magetan	-7.60320	111.45993	9	f
+Agam Tungga Jaya	Jalan Raya Solo 131, Magetan	-7.60382	111.44760	9	
+KILA bakery Maospati	Jl. Marsma TNI Anumerta R. Iswahjudi No.7, Magetan	-7.60073	111.44205	8	f
+KB TK Angkasa	Jl. Marsma TNI Anumerta R. Iswahjudi No.3, Magetan	-7.60056	111.44131	8	
+SMK Bhakti MULIA	Jalan Raya Maospati 6, Magetan	-7.60369	111.44669	8	
+STIFIn Karesidenan Madiun dan toko mahar hayu	Jl. Pisang No.44, RT.03/RW.01, Magetan	-7.60377	111.44943	8	
+RSAU dr. Efram Harsana	Jl. Marsma TNI Anumerta R. Iswahjudi Komplek Lanud Iswahjudi, Magetan	-7.60367	111.44289	8	h
+Klinik Pringgodani	Lanud Iswahyudi Jl. Rajawali No. 2, Magetan	-7.60549	111.44798	8	h
+Komplek Perumahan TNI AU Lanud Iswahyudi	Jl. Marsma TNI Anumerta R. Iswahjudi, Magetan	-7.60585	111.44875	7	
+pedals_cafe	Kraton, Kec. Maospati, Kabupaten Magetan, Jawa Timur 63392	-7.60171	111.44460	7	f
+GRAND SOKA Residence	Jalan Notoyudo Kel. Kraton Kec. Maospati, Magetan	-7.60156	111.44434	7	
+SMK Penerbangan Angkasa Lanud Iswahjudi	Jl. Depohar 60, Magetan	-7.61246	111.45731	7	
+Smart Motor	jln. raya solo maospati, Kecamatan Maospati	-7.61231	111.45966	7	
+Mie Ayam Dan Bakso New Idola 2	jl marsma Tni Anumarta R idwahjudi kleco masopati kabupaten , maospati	-7.60079	111.44222	7	f
+Bengkel las 28	Jalan Sendang Kamal 176, Magetan	-7.60091	111.44818	7	
+Warung Lesehan Puntodewo	Jl. Puntodewo Pandean, Magetan	-7.60634	111.45510	7	c
+Dinas Logistik Lanud Iswahjudi	Magetan	-7.60995	111.44416	7	
+Bank BRI UNIT Iswahyudi	Jl. Raya Maospati Solo No.157, Magetan	-7.60679	111.45181	7	a
+Kursus mengemudi Natuna Maospati	Jalan Raya Maospati 4, Magetan	-7.60108	111.44241	7	
+SMK Negeri 1 Bendo	Jalan Raya Bendo 1, Magetan	-7.60669	111.45265	7	
+Lanud Iswahyudi	Magetan	-7.60114	111.44190	7	
+komplek TNI-AU	Jl.perkutut 3/78, Magetan	-7.60548	111.44657	6	
+Lanud Iswahyudi Golf Course	Iswahyudi, Maospati, Magetan, Indonesia	-7.61426	111.45638	6	
+PT PLN Persero Rayon Maospati	Magetan	-7.60641	111.45164	6	
+Mak Soerip	Jalan Raya Maospati 71, Magetan	-7.60336	111.44707	6	f
+LPK Wika Jaya Indonesia	Jalan Raya Maospati 2, Magetan	-7.60340	111.44627	6	
+Graha Dewanto Lanud Iswahyudi	Lanud iswahyudi, Magetan	-7.60870	111.45320	6	
+Kantor Kecamatan Maospati	Jl. Raya Maospati - Magetan No.27	-7.60134	111.44414	6	
+Indomaret Yudimart	Jl. Raya Maospati - Magetan	-7.60114	111.44181	6	f
+Kraton Square	Kraton Square, Magetan	-7.60112	111.44328	5	
+Balai Penyuluhan KB Kecamatan Maospati	Jl. Raya Maospati - Ngawi No.41, Magetan	-7.60111	111.44399	5	
+Suratmajan Bumi Stk	Magetan	-7.60461	111.44886	5	
+Pura Sanggha Bhuwana	Jl. Marsma TNI Anumerta R. Iswahjudi, Magetan	-7.60809	111.45014	5	m
+Gelatik Aji Jaket	Jl. Raya Maospati Solo No.201, Magetan	-7.60954	111.45559	5	
+Puskesmas Maospati	Bakung Maospati, Magetan	-7.60299	111.44548	5	h
+Sumber Anugrah Tour Dan Travel	Kraton Maospati Magetan	-7.60112	111.44328	5	
+warung budhe soto Blitar	raya Maospati GORANGGARENG, Magetan	-7.60043	111.44079	5	f
+QeeL Spot	Jl. Kutilang, Magetan	-7.60186	111.45628	5	
+"Mie Ayam Ceker "Kondang Rasa" Wonogiri"	Jalan Raya Maospati, Magetan	-7.60235	111.44558	5	f
+BTS Maoskopi	Jl. Notoyudo No.447, Magetan	-7.60018	111.44938	4	c
+SMK Maospati	Jalan Sendang Kamal 50, Magetan	-7.60186	111.44699	4	
+TELKOM Maospati	Jl. Marsma TNI Anumerta R. Iswahjudi No.157, Magetan	-7.60665	111.45152	4	
+Masjid Baitur Rohman	Ngunjung, Maospati, Magetan	-7.60655	111.45378	4	m
+"Depot Rujak Cingur "Maospati""	Jalan Raya Maospati 71, Magetan	-7.60336	111.44707	4	f
+Pabrik Genteng	Magetan	-7.60043	111.44079	4	
+Driving Range Lanud Iswahjudi	Jl. Cendrawasih 3, Magetan	-7.61514	111.45670	4	
+Warung Kanciel	Jl. Raya Maospati Solo No.161, RT.1, Magetan	-7.60555	111.44996	4	c
+Sempoa Buah Hati Maospati	Magetan	-7.60135	111.44170	4	
+Lanud Golf Centre	Magetan	-7.60268	111.44426	4	
+Waroeng 99	Jl. Marsma TNI Anumerta R. Iswahjudi, Magetan	-7.60105	111.44326	3	f
+Gereja Kristus Penebus	Jalan Lawu 575, Magetan	-7.61049	111.45981	3	m
+BPR Sapadhana PT	Jalan Raya Solo 27, Magetan	-7.60099	111.44315	3	a
+Mess Pringgondani	Jl. Merpati - Lanud Iswahyudi, Magetan	-7.60619	111.44753	3	
+Mikirmie.inc X Intuisi	Magetan	-7.60398	111.44795	3	f

@@ -1,0 +1,56 @@
+BPR Jatim Bank UMKM Jawa Timur	Jl. Ciliwung No.11, Surabaya	-7.29274	112.73689	9	a
+Garuda UMKM	Jalan Haji Abdul Majid 108, Malang	-7.95877	112.71622	9	
+UMKM Kingkres Jamur Tiram Krispy	Gg. IVa Jl. Penanggungan Gg. IV No.2, Kediri Kota	-7.82463	111.99771	9	f
+Dinas Koperasi UMKM	Unnamed Road, Surabaya	-7.33419	112.72511	9	
+Galeri Umkm Trenggalek	Jalan Panglima Sudirman 42, Trenggalek	-8.05278	111.70833	9	
+Dinas Koperasi dan UMKM Kabupaten Pati	Jl. Sunan Muria No.4, Pati	-6.74269	111.03458	9	
+PLUT K-Umkm Kabupaten Jember	Jember	-8.18377	113.72054	9	
+Bank UMKM Jatim	Jl. Jaksa Agung Suprapto No.8B, Gresik	-7.16203	112.65441	9	a
+Bank Bpr UMKM Jatim	Jalan Ki Mangun Surkoro, Tulungagung	-8.08753	111.90094	9	a
+Bank Umkm Jawa Timur	Jl. Rajawali, Sampang	-7.19997	113.24115	9	a
+Bank UMKM	Jl. Tumenggung Suryo No.Kav. 7, Malang Kota	-7.96402	112.64009	8	a
+Bank UMKM Jatim KC Ponorogo	Jalan M. Thamrin No. 51 Mangkujayan, Jl. M. Thamrin, Ponorogo	-7.86580	111.47204	8	a
+Bank UMKM Jatim	Jl. Parikesit No.6, Madiun Kota	-7.63113	111.53051	8	a
+Bank UMKM Jawa Timur	Jl. Pramuka No.10A, Tuban	-6.89518	112.04741	8	a
+Pusat Produk UMKM Sidoarjo	Jalan Jaksa Agung Suprapto 9, Sidoarjo	-7.44836	112.72015	8	
+Bank UMKM Jatim	Jl. A Yani No.76 A-B, Jember	-8.19728	113.63358	8	a
+Pelita UMKM Lamongan	Jl. Dokter Wahidin Sudiro Husodo No.107, Lamongan	-7.11888	112.41915	8	f
+Garuda UMKM	Jalan Abdul Rahman Saleh 102, Malang	-7.94576	112.69457	8	
+Klinik Koperasi UMKM Indonesia	Jalan Pahlawan 7, Tulungagung	-8.05147	111.90688	8	
+Pusat Oleh-oleh Ngawi Perhimpunan UMKM Ngawi	Jalan Siliwangi 31, Ngawi	-7.41071	111.42686	8	
+Teknik Mesin UMK Kudus	Kudus	-6.78483	110.86581	8	
+BK UMK	Gondangmanis, Bae, Kudus	-6.77913	110.87643	7	
+Wisata Umkm	Malang Kabupaten	-8.05204	112.76089	7	
+UMKM TAMAN	Sidoarjo	-7.38601	112.62926	7	c
+Dinas Koperasi dan UMKM Provinsi Jawa Timur	Jln. Raya Bandara Juanda, Sidoarjo	-7.38142	112.74163	7	
+UMKM Soan Perancak	Jembrana	-8.40429	114.62496	7	f
+Fasilitator Diklat UMKM Kartono	Lamongan	-7.01077	112.42904	7	
+UMKM UMARA	Jl. Tanjung Raya No.30, Madiun	-7.63811	111.54785	7	
+Bank Umkm Jawa Timur	Jalan Sucipto, Situbondo	-7.70416	114.00620	7	a
+UMKM "Kerupuk Raden"	Jalan Sultan Agung 22, Tulungagung	-8.04236	111.90765	6	s
+UMKM Kafe Ubi	Unnamed Road, Batu	-7.86835	112.55225	6	c
+Pusat Kebutuhan UMKM	Jalan Kopral Usman 33, Malang	-7.98826	112.63493	6	f
+UMKM Home Service	Jalan Mojopahit 1, Jember	-8.18541	113.66743	6	f
+Prodi Teknik Informatika UMK	Kudus	-6.78483	110.86593	6	
+Gedung Auditorium UMK	Jl. Lingkar Utara Kayuapu Kulon, Gondangmanis, Kudus	-6.78357	110.86639	6	
+Prodi Teknik Informatika UMK	Kudus	-6.80523	110.88281	6	
+Dhalan9 UMKM	Ampelgading Selorejo, Blitar	-8.04104	112.44733	6	f
+LUGUSRANU-Pusat Oleh-oleh Online dan Klinik UMKM Khas Pasuruan	jl.Ranuklindungan gang Telur asin dusun Bebekan lor, RW.05/R	-7.71855	113.00806	6	
+LUGUSRANU-Pusat Oleh-oleh Online dan Klinik UMKM Khas Pasuruan	jl.Ranuklindungan gang Telur asin dusun Bebekan lor, RW.05/R	-7.71625	112.99914	6	
+PRIMA MART Pusat Oleh oleh umkm Bojonegoro	Bojonegoro	-7.17148	111.86744	6	
+Bank UMKM Jatim KC Bojonegoro	Jalan Teuku Umar 30, Bojonegoro	-7.15243	111.88915	6	a
+Produk UMKM Tulungagung	Jalan Dr Soetomo 31, Tulungagung	-8.06866	111.89593	6	
+Prodi Teknik Informatika UMK	Kudus	-6.78457	110.86442	6	
+Kantor UMKM Porong	Jl. Bhayangkari No.3, Sidoarjo	-7.54145	112.69825	6	
+Dinas Koperasi Dan UMKM	Jalan Adi Sucipto, Banyuwangi	-8.22162	114.37344	5	
+Pembicara UMKM All New Piranhamas, +62 813-3384-1183 Telkomsel	Jalan Piranha Atas V/1, Malang	-7.93271	112.64056	5	
+Bank UMKM Jatim KC Trenggalek	Jl. Jaksa Agung Suprapto No.17, Trenggalek	-8.04641	111.71053	5	a
+Umkm Dukuh Sari	Dukuhsari, Jabon, Sidoarjo	-7.54885	112.72285	5	
+UMKM Plataran Pasar Pon Trenggalek	Trenggalek	-8.05481	111.70977	5	f
+Pertanian Cerdas dan UMKM Desa	Jalan Raya Selorejo 18, Blitar	-8.13810	112.42030	5	
+Pertanian Cerdas dan UMKM Desa	Jl. Raya Selorejo, Dsn. Darungan RT05 RW01, Desa Selorejo, K, Blitar	-8.13511	112.42305	5	
+Aneka Mesin UMKM	Jl.Raya Madiun-Ponorogo Utara SPBU Desa Sangen Kec. Geger ka	-7.72971	111.53287	5	
+Mapala Arga Dahana UMK	Gedung PKM, Jl. Lkr. Utara Umk lantai 1, Kudus	-6.78465	110.86699	5	
+Jasa Akuntansi Freelance Keuangan UMKM	Perumahan mustika piranha residence Jl. Ikan Piranha Atas ka, Malang Kota	-7.93159	112.64066	5	
+UMKM Mayada	Perum Taman Permata Indah, Pasuruan	-7.59200	112.77079	5	
+Bank UMKM Jawa Timur BPR Jatim	Bangkalan	-7.04115	112.73962	5	a

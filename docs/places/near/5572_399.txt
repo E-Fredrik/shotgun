@@ -1,0 +1,21 @@
+Bhumi Cell	Jl. Raya Nailan - Bancar, Ponorogo	-7.98234	111.45367	9	
+Toko Sayur Haykal	Jl. Raya Nailan - Bancar, RT.002/RW.003, Ponorogo	-7.98257	111.45472	9	s
+SMP Negeri 1 Bungkal	Jl. Pemuda No.23, Ponorogo	-7.99971	111.45432	9	
+Kantor Balai Desa Bancar	Jalan Beringin No. 01, Bancar, Bungkal, Ponorogo	-7.98291	111.45705	9	
+Ayam Lodho Pedas Bu Ketun	Unnamed Road, Ponorogo	-7.98642	111.45316	8	f
+Roti Bakar Bancar Bungkal	Jl. Raya Nailan - Bancar, Ponorogo	-7.98289	111.45724	8	f
+Sate Ayam Ponorogo Putri Kembar	Jl. Suwatu, RT.04/RW.03, Ponorogo	-7.98349	111.45713	8	f
+Sahabat Mart	Jalan Dusun Duwet No.10, Ponorogo	-7.98113	111.45814	8	s
+Warung Ibu Kembar Bancar	Jl. Suwatu, RT.04/RW.03, Ponorogo	-7.98353	111.45712	8	f
+Kayla FriedChicken & DBS Cafe Bungkal	Barat perempatan pasar bungkal, Ponorogo	-7.99688	111.45428	7	c
+Kali Sawoo	Ponorogo	-7.98260	111.45469	7	
+Dungulan Bungkal Bungkal Ponorogo	Dungulan Bungkal Bungkal, Ponorogo	-7.99735	111.45370	7	f
+SMA Negeri 1 Bungkal	Jalan Ahmad Yani 19, Ponorogo	-7.99918	111.44891	6	
+Taman Krida Malang	Jalan Soekarno Hatta, Ponorogo	-7.98307	111.45699	5	c
+Kedai Kopi Jowo	Jalan Raya Bancar, Ponorogo	-7.98316	111.45692	5	c
+Lapangan Desa Bancar	Ponorogo	-7.98330	111.45855	5	
+LPK Pradatya	dukuh nglodo rt3 rw3 bancar bungkal ponorogo	-7.98209	111.45007	5	
+Al-Hikmah	Ponorogo Regency	-7.98821	111.44055	4	m
+Balai Desa Kunti Bungkal	Jl. Jend. Sudirman No.29, Ponorogo	-7.99343	111.44576	4	
+Warung Ndeso	Jl. Pemuda No.73, RT.01/RW.02, Ponorogo	-7.99206	111.45503	3	f
+Wakochi	Ponorogo	-7.98972	111.45708	3	c

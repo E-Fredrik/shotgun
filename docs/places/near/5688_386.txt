@@ -1,0 +1,17 @@
+Rumah Makan Arum	Jl. Raya Pasir Putih, Situbondo	-7.73962	113.76474	8	f
+Kali Kember	Situbondo	-7.73778	113.76362	7	
+Alfamart	Jl. Raya Besuki - Situbondo	-7.73989	113.76710	7	s
+Smpn 1 Mlandingan	Situbondo	-7.74000	113.77172	7	
+Warung Pak To	Jalan Raya Tribungan 13, Situbondo	-7.73968	113.77053	6	f
+Kali Siwologo	Situbondo	-7.73465	113.77476	6	
+Kali Mragan	Situbondo	-7.73516	113.76880	6	
+Warung makan situbondo	Jl. Raya Pasir Putih No.376, Situbondo	-7.73958	113.77002	6	f
+Madrasah Aliyah Ibrahimy	Dusun Trebungan Krajan, Pesisir, Mlandingan Kulon, Situbondo	-7.73928	113.76812	5	
+TK Babus Salam	Dusun Mlandingan Kulon, Pesisir, Mlandingan Kulon, Situbondo	-7.73928	113.76810	5	
+TK Hasyim Asyari	Dusun Bretan, Bungatan, Pesisir, Mlandingan Kulon, Situbondo	-7.73928	113.76812	4	
+Madrasah Ibtidaiyah Islamiyah	Dsn Selomukti,Mlandingan, MLANDINGAN, Indonesia, Situbondo	-7.73929	113.76807	4	
+Warung Dimas Ry	Situbondo	-7.73965	113.76954	3	f
+Kedai Mas Ebi	KP. Pesisir, RT.002/RW.001, Situbondo	-7.73960	113.76256	3	c
+TK Islam Al Maisarah	JL. Raya Bungatan Tegal Mulyo, Bungatan, Situbondo	-7.73927	113.76809	3	
+TK Dharma Wanita Persatuan Mlandingan	Dusun Mlandingan Kulon, Pesisir, Mlandingan Kulon, Situbondo	-7.73929	113.76806	3	
+Windu Basuki PT	Jalan Kembang Sambi Raya, Situbondo	-7.73928	113.76812	3	

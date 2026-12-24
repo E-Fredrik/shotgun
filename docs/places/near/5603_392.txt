@@ -1,0 +1,60 @@
+WAWAN cellular	Jalan Durian 9, Kediri Kota	-7.84219	112.06370	9	
+AHASS Tempurejo Motor	Jalan Durian 40, Kediri	-7.84446	112.06281	9	
+Arisan Armada Pagora	Jalan Ahmad Yani 64, Kediri	-7.84438	112.06190	9	
+Taman Kresek	Jalan Raya Wates - Kediri, Tempurejo	-7.84159	112.06367	9	
+Ponpes Nurul Huda Al-Manshurin Kresek	Jl. raya kediri- wates , Lingk.kresek rt 2 rw 1, Kel. Tempur	-7.84538	112.06458	9	
+Sido Ayu Salon	Jl. Raya Wates Dsn.Kresek No.23, Kediri Kota	-7.84778	112.06735	9	
+AriefNet BRILink Fotocopy	Jl. Carik Grojogan Janti Wates, Kediri	-7.85004	112.07774	9	
+GPdI Bukit Moria Kediri Janti	Dsn. Grojogan RT03/RW01, Ds., Janti, Kec. Wates, Kabupaten K	-7.85382	112.07343	9	m
+Puskesmas Perawatan Ngletih	Jl. Raya Bawang, Kediri	-7.84983	112.06045	9	
+Berkah AC	Jalan Pesantren 19, Kediri	-7.84783	112.06745	8	
+Berkah AC	Jalan Pesantren 19, Kediri	-7.84184	112.06840	8	
+Masjid Al-Falaq	Dusun Kresek, Kediri	-7.84285	112.06521	8	m
+Indonesian Kiosk	Jalan AMD No. 10 Lingkungan Kresek, Tempurejo, Kec. Pesantre, Kediri	-7.84738	112.06503	8	
+Wisata sumber banteng	Tempurejo Kel., Pesantren, Kediri, Indonesia, Kediri Kota	-7.84802	112.06776	8	
+Kelurahan Tempurejo	Jl Waringin, Kediri	-7.84208	112.06370	8	
+Kelurahan Tempurejo	Jl Waringin, Kediri	-7.84754	112.06721	8	
+Dapur GBA.A7	Pasar kresek, Kediri	-7.84056	112.06445	8	f
+MI Nurul Huda	Jl. Raya Bawang No.5, Kediri	-7.84917	112.06083	8	
+devo cell	Jalan Raya Wates Ruko Kresek No, Kediri	-7.84717	112.06638	8	s
+SD Negeri Ngletih	Jalan Ngletih, Kediri	-7.84691	112.06186	8	
+Jago Joyo Farm	Jl. Kenanga Kel. Tempurejo Kec. Pesantren, Kediri	-7.84230	112.06931	8	
+Ponpes Al Hasyimiyah	Kediri Kabupaten	-7.85382	112.07343	8	
+SD Negeri Wonorejo 3	Jalan Wates, RT. 001 RW. 03, Kediri Kota	-7.85163	112.07079	8	
+Pom Bensin Kresek	Kediri Kota	-7.84418	112.06287	8	g
+Kolam Pancing Karangdempel	Jl. Utara, Kediri	-7.84757	112.06047	7	
+Noicphotography	jl joyo royo ngletih pesantren kediri	-7.85060	112.06565	7	
+Pengadilan Agama Kab Kediri	Jalan Sekartaji 10, Kediri	-7.85338	112.07604	7	
+Dapur Meimei-Korea Food Kediri	Jalan Durian 7000, Tempurejo, Kec. Pesantren, Kabupaten Kedi	-7.84200	112.06447	7	f
+Faruq Cell	Jl. Tempurejo V No.140, Tempurejo, Kec. Pesantren, Kabupaten, Kecamatan Pesantren	-7.84641	112.07822	7	
+Pedesan Warkali	5347+XHJ, Dekat, Tempurejo, Kec. Pesantren, Kabupaten Kediri, Kecamatan Pesantren	-7.84266	112.06380	7	c
+Indomaret	Jalan Raya Wates, Kediri	-7.84424	112.06309	7	f
+Beka Kulak	Jalan Durian 24, Kediri Kota	-7.84401	112.06290	7	
+Rini Tailor - Kediri	Kediri Kabupaten	-7.84311	112.07438	7	
+Bisa Kulak Santren	Desa Tempurejo Kecamatan Pesantren Kota Kediri	-7.84377	112.06304	7	
+Pecel Punten	Ds. Ketami, Kediri	-7.84098	112.06702	7	f
+Planet Cupang	Jl. Joyo Royo No.27, Kediri	-7.85074	112.06666	6	
+Retta anggriana	jalan waringin no.67 kecamatan pesantren, Kediri	-7.84525	112.06364	6	f
+GAVOS Sidomulyo WATES kab.kediri	Sidomulyo Kec.wates kab.kediri	-7.85522	112.07277	6	
+ADS Perkakas kediri	KEDIRI KECAMATAN PESANTREN DESA TEMPUREJO KRESEK RT07, RW03 	-7.84252	112.06417	6	
+Sumber Lautan Mobil	Tempurejo Pesantren, Kediri Kota	-7.84183	112.06741	6	
+Griya sekartaji indah	Jl. Durian, Kediri	-7.84187	112.06835	6	
+Tembakau alaTengWe	Jl. Carik Grojogan Janti, Kediri Kabupaten	-7.85007	112.07758	6	f
+Pasar Tempurejo	Kediri	-7.84028	112.06482	6	s
+Kebun Alpukat Raihan	Dusun Klampisan, Desa Janti, Kec Wates, Kab Kediri, Kediri Kabupaten	-7.85824	112.06972	6	
+ALB Apparel	Jl. Raya Wates, Kediri	-7.84738	112.06546	5	
+LPK Kazoku Indonesia	Jalan Ngletih 10, Kediri	-7.85027	112.06052	5	
+SPBU Pertamina 54.641.35	Jl. Raya Bawang, Kediri	-7.84479	112.06249	5	g
+Kantor Desa Sidomulyo	Jalan Raya Kediri, Kediri Kabupaten	-7.85966	112.07976	5	
+Toko 5758 Plastik	Jalan Ngletih 1, Kediri	-7.84021	112.06499	5	c
+SAN Chemical	Jl. Waringin No. 60, Blabak, Kec. Kandat, Kediri, Jawa Timur	-7.84885	112.06924	5	
+Masjid Baitul Muttaqin Klampisan Janti Wates Kediri	Kediri	-7.84922	112.06062	5	m
+Dapur Silvi Armyanti	Kediri	-7.84183	112.06741	5	
+At-Tuffah Kediri	Jalan Sidomulyo 281, Kediri	-7.85522	112.07277	5	
+Ranting NU Desa Sidomulyo Kec. Wates	Jl Lawu Ds Sidomulyo, Kec. Wates, Kediri	-7.85522	112.07277	5	
+Puskesmas Pembantu	Jalan Sidomulyo, Kediri Kabupaten	-7.85855	112.07802	4	h
+SDN Tempurejo 1	Kediri	-7.84362	112.07172	4	
+Mahar Nikah & Seserahan	Dusun Klampisan, RT.26/RW.11, Kediri Kabupaten	-7.85862	112.07062	4	
+Bengkel pujos	Kediri	-7.84398	112.07282	3	
+SPS Harapan Kita	Jalan Raya Ngletih 28, Kediri	-7.84727	112.06208	3	
+Sedulur	Raya Jibun. Jalan Wates, Kediri Kota	-7.85189	112.07066	3	

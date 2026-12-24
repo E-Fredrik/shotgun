@@ -1,0 +1,65 @@
+Alfamart	Jl. Raya Apollo Jl. Ngetal, RT.05/RW.14, Pasuruan	-7.58533	112.69104	9	s
+Klinik Sehat Sejahtera Gempol	Jl. Raya Surabaya - Malang No.KM 38, Pasuruan	-7.58856	112.69086	9	
+Sablon Kaos Executor 77	kecicang, RT.004/RW.003, Pasuruan	-7.59868	112.68778	9	
+A Schulman Plastics PT	Ds Ngerong Km 39, Pasuruan	-7.59666	112.69384	9	
+Azkha Barber Shop & Kursus Mengemudi Lancar	Jalan Sangglut, Pasuruan	-7.58185	112.68845	9	
+SPBU Pertamina Apollo	Jl. Raya Surabaya - Malang No.16, Pasuruan	-7.58268	112.69115	9	g
+SMK Purnama Gempol	Jl. Mojorejo No. 20, Ngerong, Gempol, Pasuruan	-7.59078	112.69211	9	
+Warung Mojorejo	Jalan Raya No. 21 Mojorejo, Pasuruan	-7.58945	112.69045	9	f
+Pulau Biru Cell	Jalan Apolo No.24, Pasuruan	-7.58512	112.68635	9	
+Laser Jaya Sakti	Jl. Raya Surabaya - Malang No.39, Pasuruan	-7.58922	112.69039	9	
+Tokopandaan	Toko Pandaan, Pasuruan	-7.58496	112.69249	9	
+PT Duta Lintas Nusa Surabaya	Jl. Raya Surabaya - Malang No. 5, Pasuruan	-7.58303	112.69044	8	
+Pusat Ecer dan Grosir Tas - Rumah Tas Lucu	Jalan Gempol 2, Pasuruan	-7.59250	112.68623	8	
+Prigen Garden	Candi Wates, Prigen, Pasuruan	-7.58274	112.68389	8	
+Omakidul Sablon	Mojorejo, RT.02 RW05, Pasuruan	-7.58933	112.69164	8	
+PT Victoria Intipangan Persada	JL. Dsn Belimbing, Bulu Sari, Gempol Blimbing, Pasuruan	-7.58139	112.68069	8	
+Istana Tas Indah	Jembrung Bulusari, RT.01/RW.09, Pasuruan	-7.59097	112.68839	8	
+MI dan MTs NU Miftahul Huda	Jl. Candi No.19, Pasuruan	-7.59577	112.68181	8	
+Anggara Studio	Kecicang, RT.4/RW.4, Pasuruan	-7.59505	112.68813	8	
+Apotek Bugar Dot Com	Depan PT ATI, Jl. Ngetal No.04, Pasuruan	-7.58830	112.69051	8	h
+Masjid Al-Maghfirah	Jl. Raya Surabaya - Malang 16, Melaten, Karangrejo, Kec. Gem, Kecamatan Gempol	-7.58236	112.69122	7	m
+Ote-Ote Porong	Jl. Raya No.120 Porong, Sidoarjo	-7.58265	112.69095	7	f
+PP. Roudhotun Nafi'iyah	Tempel Gempol, Pasuruan	-7.58215	112.69102	7	f
+Bidan Dian Armiati. Amd.keb ( Dnc Baby Spa )	Karang Bangkal Rt.08 Rw.06 - Karang Rejo, Kecamatan Gempol	-7.58209	112.69795	7	
+Bengkel Las Dan Plafon Pvc "Dc Jaya Teknik"	Jalan Kavling Teratai RT. 02 RW. 10 Keboireng Ngerong, Kecamatan Gempol	-7.59964	112.69630	7	
+Yayasan Pendidikan Islam Al Ikhlas	Gg. Pesantren, Pasuruan	-7.59498	112.68280	7	
+Gunung Prahu, Bulusari, Gempol	Pasuruan	-7.58286	112.68237	7	
+Jinjut ice bubble	Pasuruan	-7.58178	112.68684	7	c
+Stockis Nasa A Eni	Pasuruan	-7.58675	112.68600	7	
+Nur Aqiqah Pojok Jerukpurut	Gempol	-7.59770	112.68137	6	c
+Agen Beras selep	kavlingan timur selep dsn ngingas ds ngerong gempol pasuruan	-7.59318	112.69041	6	
+Masjid Nurul huda	Pasuruan	-7.59522	112.69547	6	m
+Masjid Jami' Baitur Rohmah Blimbing Bulusari	Pasuruan	-7.58166	112.68222	6	m
+Galanta laptop dan notebook	Jalan Karangrejo 39, Pasuruan	-7.59108	112.68880	5	
+UPT Satuan Pendidikan SDN Karangrejo III Gempol	Pasuruan	-7.59072	112.69375	5	
+Mecca Professional Makeup Artist and Wedding Organizer	Pasuruan	-7.58817	112.69595	5	
+Kost Pak Zulkifri	Pasuruan	-7.58383	112.69019	5	
+Kantor Pos Bulusari	jl jembrung desa bulusari, Pasuruan	-7.58693	112.68592	5	
+SPBU Pertamina	No, Jl. Raya Surabaya - Malang, Pasuruan	-7.59321	112.69022	5	g
+Griya Putat Asri Gempol	ngerong, Pasuruan	-7.59318	112.69041	5	
+PT Indofood CBP Sukses Makmur FID Pasuruan Tbk	Pasuruan	-7.59137	112.69093	5	
+Masjid Thoriqul Jannah	Pasuruan	-7.58014	112.68617	5	m
+Kedai Tas Cantik	jembrung 2, RT.02/RW.09, Pasuruan	-7.59196	112.68826	5	
+Wulan Jaya Roster Apollo	Karangrejo kav Bangkok Baru, Pasuruan	-7.58893	112.69498	5	
+Lapangan Bulusari	Pasuruan	-7.58209	112.68630	5	
+Makam Islam Dusun Legupit	Pasuruan	-7.58494	112.69057	5	
+Masjid Baiturrohman	Pasuruan	-7.58792	112.69526	4	m
+Pusat Wahyu Klepon	Jl. Bund. Apolo, Pasuruan Kabupaten	-7.58027	112.69148	4	f
+Warung Nasi Bebek Dan Ayam Goreng Dua Saudara	Jl. Raya Surabaya - Malang No.16, Pasuruan	-7.58687	112.69069	4	f
+Bernardi	Jl. Raya Surabaya - Malang No.KM 40, Pasuruan	-7.59711	112.68987	4	f
+Velg Truk Berdikari Paripurna	Apolo, Legupit, Karangrejo, Pasuruan Kabupaten	-7.58147	112.69123	4	
+ATM BCA Indofood CBP Sukses Makmur	Malang km 39.2, 67155, Jl. Raya Surabaya - Malang, Pasuruan	-7.59123	112.69069	4	a
+MTs NU Raden Rahmat	Pasuruan	-7.59938	112.69159	4	
+Sun Bell Tuna	Pasuruan	-7.59861	112.68977	4	
+Arga Elektronik	Pasuruan	-7.59801	112.69334	4	
+Mini Coffee Bar	Pasuruan	-7.59442	112.69614	4	c
+Warung Nasi Goreng Mantap	Pasuruan	-7.58219	112.69093	4	f
+Kue Ote Ote Porong	Jalan Raya Surabaya - Malang Km.40, Pasuruan	-7.58363	112.69183	4	f
+Bogang opel	Jl. Kav. Kamboja Gg. I, RT.02/RW.10, Pasuruan	-7.59953	112.69651	3	
+Loonaf Design Undangan	Loonaf Design, Jembrung Dua, RT.03/RW.08, Pasuruan	-7.58975	112.68789	3	
+PT. Citramasjaya Teknikmandiri	Jl. Raya Surabaya - Malang No.KM.38, Pasuruan	-7.58343	112.69093	3	
+PT Nestle Indonesia	Jl. Porong Pandaan Dusun Sejo No.KM 3 8, Pasuruan	-7.58077	112.69388	3	
+AHS Ifan Tirta	Pasuruan	-7.59791	112.69413	3	
+Lenggono	Melikan Kejapanan, Gempol, Pasuruan, Karangrejo	-7.59508	112.68001	3	f
+Mega musik	Pasuruan	-7.58411	112.69925	3	

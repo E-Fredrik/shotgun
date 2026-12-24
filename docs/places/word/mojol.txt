@@ -1,0 +1,48 @@
+Metrokampus Mojolaban	Jl. Veteran Perang Kemerdekaan, Dk.Ngambak Kalang RW. 3 Beko	-7.57970	110.88268	9	
+SMA Negeri 1 Mojolaban	Jalan Batara Surya No.10 Mojolaban, Sukoharjo	-7.60280	110.86899	9	
+Public Elementary School of Mojolangu 4	Jl. Taman Borobudur No.7, Malang Kota	-7.93784	112.63458	9	
+SD N Triyagan 02 Mojolaban	Oro - Oro Tengah, Triyagan, Kec. Mojolaban, Sukoharjo	-7.59653	110.86704	9	
+SD Negeri 01 Mojolangu	Jalan Terusan Borobudur 15, Malang	-7.93837	112.63138	9	
+SDN Mojolebak	Dsn. Dadapan no. 187 Kec, Mojokerto Kabupaten	-7.40211	112.45806	9	
+Polsek Mojolaban	Jl. Lettu Rm.Hartono, Sukoharjo	-7.60373	110.86578	8	
+Puskesmas Mojolangu	Jalan Sudimoro 17, Malang Kota	-7.93537	112.62696	8	h
+SDN Mojolangu 3 Malang	Jalan Candi Mendut 25, Malang Kota	-7.94334	112.63239	8	
+KUA Kecamatan Mojolaban	Jl. Lettu Rm.Hartono No.60a, Sukoharjo	-7.60361	110.86471	8	
+Masjid Maimun Mojolegi	Jl. A.Yani Mojolegi, Jombang	-7.57402	112.35123	8	m
+Lapangan wirun, Mojolaban Sukoharjo	lapangan wirun, mojolaban, sukoharjo	-7.60346	110.86713	8	
+SiCepat Mojolaban Sukoharjo	Jalan Desa Plumbon 5, Sukoharjo	-7.59667	110.85384	8	
+Lapangan wirun, Mojolaban Sukoharjo	lapangan wirun, mojolaban, sukoharjo	-7.61326	110.87124	8	
+SMP Muhammadiyah Mojolaban	Jl. Mayor Achmadi, Sukoharjo	-7.60777	110.87063	8	
+Puskesmas Mojolaban	RT.001/RW.013, Sukoharjo	-7.60235	110.87104	8	h
+Kantor Kelurahan Mojolangu	Jalan Sudimoro 17, Malang Kota	-7.93478	112.62699	8	
+SD Negeri Kragilan 01 Mojolaban	sumuran kulon kragilan mojolaban, Sukoharjo	-7.59664	110.87711	7	
+Puskesmas Mojolangu	Jl. Sudimoro No 17, Kecamatan Lowokwaru	-7.93838	112.63209	7	
+Kantor Kelurahan Mojolangu	Jl. Sudimoro No. 17, Malang	-7.93812	112.63079	7	
+Toko Kopi Jaya, Mojolangu	Jl. Candi Penataran 43c, Kecamatan Lowokwaru	-7.94094	112.63850	7	c
+SMA Negeri 1 Mojolaban	Jl Batara Surya 10 Wirun Mojolaban, Sukoharjo	-7.61872	110.87943	7	
+Mojolaban gadai sakti	Jalan Veteran 69, Sukoharjo	-7.59667	110.87782	7	
+Perumahan Griya Teratai Permai 2 Wirun Mojolaban Sukoharjo	wirun bekonang, Sukoharjo	-7.60163	110.85901	7	
+Kantor Kecamatan Mojolaban	Jl. Veteran Perang Kemerdekaan, Sukoharjo	-7.60621	110.87067	7	
+Mojolaban	Mojolaban, Sukoharjo	-7.59664	110.87711	7	
+Koramil 10 Mojolaban	Jalan Dukuh, Demakan, Mojolaban, Sukoharjo	-7.59624	110.87696	7	
+Perumahan Griya Teratai Permai 2 Wirun Mojolaban Sukoharjo	wirun bekonang, Sukoharjo	-7.60342	110.87225	7	
+Mojolegi.toroh.purwodadi Grobogan	Toroh, Grobogan	-7.17361	110.90137	7	
+Kelurahan Mojolangu Kecamatan Lowokwaru Kota Malang	Malang	-7.93970	112.62832	7	
+Pasar Plumbon Mojolaban	Mojolaban Sukoharjo	-7.59732	110.85394	7	f
+UGD Rawat Inap Puskesmas Mojolaban	Jl. Pramuka No.54, Sukoharjo	-7.60367	110.86573	7	h
+Masjid Arrachman Kragilan, Mojolaban	Kragilan, Mojolaban, Sukoharjo	-7.59664	110.87711	7	
+Mojolegi.toroh.purwodadi Grobogan	Toroh, Grobogan	-7.17533	110.90195	7	
+Mojolasan	Jln.MASJID AN-NUR MOJOLASAN, Sukoharjo	-7.17404	111.07846	7	
+Masjid Mojolasan	Grobogan	-7.17359	111.07825	6	m
+Hidroponik Mojolegi	Jl. Raya Mojolegi, Gondang Loh, Mojolegi, Gading, Probolinggo	-7.80522	113.54826	6	
+SMP Negeri 2 Mojolaban	Sukoharjo	-7.59573	110.87716	6	
+Ponpes Mahir Arriyadl Mojolawaran	Pati	-6.83043	111.03497	6	
+Kampoeng Hijrah Sapen Mojolaban Sukoharjo	Sukoharjo	-7.59329	110.90787	6	
+Mta Mojolaban 1	Sukoharjo	-7.60952	110.87693	5	
+Mojolegi Indah	Jalan Raya Mojoagung, Jombang	-7.55206	112.29906	5	
+Cluster Griyaku, Demakan, Mojolaban	Jl. Veteran Perang Kemerdekaan, Sukoharjo	-7.58935	110.87864	5	
+Taman Kebun Bibit Mojolangu	Malang	-7.93217	112.62897	5	
+SMP N 1 Mojolaban	Jalan Mayor Achmadi 193, Sukoharjo	-7.61140	110.88549	5	
+SDN Mojolangu 5	Jl. Terusan Sudimoro No.11, Malang	-7.93376	112.62421	5	
+UPT Puskesmas Mojolangu	Malang	-7.91540	112.62463	5	h
+Smp N 3 Mojolaban	Sukoharjo	-7.61326	110.87124	5	

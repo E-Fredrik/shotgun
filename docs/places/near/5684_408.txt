@@ -1,0 +1,943 @@
+Java Lotus Hotel Jember	Jl. Gatot Subroto No.47, Jember	-8.17262	113.69947	9	
+KFC	Jl. Gajah Mada No.74, Jember	-8.17266	113.69081	9	f
+Hotel 88 Jember	Jl. Diponegoro No.43, Jember	-8.17221	113.69830	9	
+Hotel Anugerah	Jl. Trunojoyo No.V No.68, Jember	-8.17627	113.69925	9	
+Pojur Bromo Tour	Jl. KH. Siddiq VI/I/18, Lingk. Kulon Pasar, RT 001 RW 017, K, Jember	-8.17744	113.69263	9	
+Jember Bengkel HP	Jalan Manggar 1, Jember	-8.16857	113.69299	9	
+Citra Husada Hospital	Jl. Teratai No.22, Jember	-8.16678	113.68068	9	h
+New Merdeka Hotel	Jl. Sultan Agung No.116, Jember	-8.17096	113.69696	9	
+Mitra PGS Jember	Jl. Kaca Piring No.125, Jember	-8.16521	113.68312	9	
+Hypermart Indonesia	Jalan Gajah Mada 104, Jember	-8.17378	113.68751	9	f
+Graha Central Indo	Jl. Kenanga No.146, Jember	-8.16780	113.69086	9	
+BCA KCU Jember	Jl. Gajah Mada No.14-18, Jember	-8.17194	113.69432	9	a
+Percetakan Syam Jember	Gajah Mada XII No.5, Jember	-8.17522	113.68467	9	
+Jember Makmur Elektronik	Jl. Sultan Agung No.162, Jember	-8.17136	113.69593	9	
+Lippo Plaza Jember	Jalan Gajah Mada 104, Jember	-8.17405	113.68793	9	s
+Kedai Haji Umar	Gg. 3 No.3, Jember	-8.17822	113.68628	9	f
+UD Makmur Baby and Kids	Jl. Samanhudi No.10, Jember	-8.17177	113.69637	9	
+Jaya Mandiri Motor	Jl. Gajah Mada No.159, Jember	-8.17587	113.68510	9	
+SMP Katolik Santo Petrus Jember	Jalan Gajah Mada 19, Jember	-8.17521	113.68633	9	
+Warung Nasi Gudeg Lumintu	Jalan Kertanegara 33, Jember	-8.17646	113.68860	9	f
+sman.arjasa.jember	Jalan Sultan Agung 64, Jember	-8.17001	113.69855	9	
+Sari Utama Restoran	Jalan Gajah Mada 27, Jember	-8.17231	113.69388	9	f
+Masjid Jami Al Baitul Amien	Jalan Sultan Agung Jember Lor Patrang Tegal Rejo Jemberlor J	-8.16970	113.69946	9	m
+SD Kristen Aletheia Jember	Jalan Kertanegara I 9, Jember	-8.17594	113.68851	9	
+Wina Modern Bakery	Jalan Diponegoro 47, Jember	-8.17272	113.69807	9	f
+Rs International Siloam Jember	Jalan Gajah Mada 108, Jember	-8.17396	113.68762	9	
+Primadona - Pusat Oleh-oleh Khas Jember	Jalan Trunojoyo 137, Jember	-8.17574	113.69540	9	f
+Toko Pancing Gebang Tackle	Jl. Kaca Piring No.129D, Jember	-8.16520	113.68276	9	
+Bakso Cak Boy	Jl. Samanhudi No.3, Jember	-8.17148	113.69668	9	f
+Alfamart	Jl. Gajah Mada No.80A, Jember	-8.17304	113.69018	9	s
+Siloam Hospitals Jember	Jl. Gajah Mada No.104, Jember	-8.17417	113.68758	9	h
+Kertanegara Homestay	Jl. Kerta Negara, Jember	-8.17719	113.68845	9	
+SPBU COCO Jember Kenanga	Jl. Kenanga No.83, Ledok, Jember Kidul, Kec. Kaliwates, Kabu	-8.16877	113.69305	9	g
+Gramedia Bookstore	Jl. Trunojoyo No.85, Jember	-8.17549	113.69920	9	
+Focus.Undangan.Souvenir	Masuk gang notok kanan, Jl. Manggar XI, Jember	-8.16143	113.69508	9	
+Huawei Experience Store	Jalan gajah mada Lippo plaza Jember, Gf 03	-8.17397	113.68783	9	
+Hans Guesthouse	Jalan KH Siddiq 1, Jember	-8.17736	113.69434	9	
+Klinik Pratama Rolas Medika	Jalan Gajah Mada 15, Jember	-8.17467	113.68671	9	h
+Optik Matahari	Didalam matahari johar plaza, Jl. Diponegoro No.66, Jember	-8.17346	113.69771	9	
+Legian Resto	Jalan Gajah Mada 270, Jember	-8.17762	113.68060	9	f
+Bakso Solo Sampurna	Jalan Diponegoro 83, Jember	-8.17406	113.69778	9	f
+Mie Rama	Jalan Diponegoro 28, Jember	-8.17162	113.69810	9	f
+Masjid Al-Huda	Jl. Gajah Mada No.102, Jember	-8.17358	113.68867	9	m
+Bpr Ady Jember	Jl. KH Shiddiq No.88, Jember	-8.17940	113.69254	9	a
+New Griya Bamboo Spa Jember	Jl. Kaca Piring No.78, Jember	-8.16609	113.68596	9	
+SMA Negeri Pakusari	Jalan P B Sudirman 120, Jember	-8.16490	113.69402	9	
+MMM MOBIL	Jalan Semeru 89, Jember	-8.17451	113.69675	9	
+Sekolah Dian Harapan	Lippo plaza, Jl. Gajah Mada No.106, Jember	-8.17341	113.68777	9	
+At Maison	Jalan Gajah Mada 18, Jember	-8.17244	113.68993	9	c
+Ati Tentrem	Jalan Jayanegara 3, Jember	-8.17864	113.68636	9	
+Toko Sumber Madu Oleh Oleh Khas Jember	Jl. Gajah Mada No.103, Jember	-8.17313	113.69075	9	
+Holland Bakery	Jalan Trunojoyo 70, Jember	-8.17514	113.69997	9	f
+SIMA Lab	Jl. Gajah Mada No.199, Jember	-8.17827	113.68013	9	
+Maybank Jember	Jl. Gatot Subroto No.48, Jember	-8.17239	113.69997	9	a
+Pasar Pelita Jember	Jalan Jayanegara, Jember	-8.17705	113.68558	9	
+Toko Oleh-Oleh Sari Madu	Jl. Gajah Mada No.155, Jember	-8.17343	113.69001	9	f
+Donato Jember	Jl. Kerta Negara Gg. 3 No.11, Jember	-8.17586	113.68985	9	
+MI Maarif Miftahul Huda	Jalan Melati 17, Jember	-8.17149	113.68903	9	
+Cinemaxx Jember	Lippo Plaza Jl. Gadjah Mada, Jember	-8.17370	113.68813	9	
+Conato Bakery	Jalan Gajah Mada Jember Kidul Kaliwates Kb. Kidul Jember Kid	-8.17249	113.69304	9	f
+Youfo Blossom Beauty Center	Jl. HOS Cokroaminoto No.ruko 45, Jember	-8.17427	113.69243	9	
+Asean Autoparts	Jl. HOS Cokroaminoto No.7, RW.9, Jember	-8.17493	113.69432	9	
+Toko Kita Jaya	Jl. Trunojoyo No.117, Jember	-8.17559	113.69736	9	
+Sewa Mobil Jember Zayid Persada	Jalan Manggar 5, Jember	-8.16831	113.69286	9	
+Apotek Farmasi 99	Jl. Gajah Mada No.175, Jember	-8.17630	113.68401	9	h
+Klinik dr. KAKE Touch of Beauty	Jalan Gajah Mada 52, Jember	-8.17337	113.69006	9	
+Depot Bebek Bunalby	Jl. Kaca Piring No.35, Jember	-8.16674	113.68726	9	f
+Bakwan Eddy	Jalan Gatot Subroto - Jember	-8.17333	113.68940	9	f
+AZKO Lippo Plaza Jember	Jalan Gajah Mada 175, Jember	-8.17351	113.68792	9	
+Warung Bu Darum	Jl. Gajah Mada Kelurahan No.23, Jember	-8.17215	113.69415	9	f
+Apotek Citra Medika	Jl. Gajah Mada No.55, Jember	-8.17265	113.69262	9	h
+Toko Rien Collections	Jalan Sultan Agung 172-176, Jember	-8.17129	113.69582	9	
+Roti Baba	Jl. Kerta Negara No.28, Jember	-8.17917	113.68761	9	f
+Ciptajasa Diesel	Jl. Gajah Mada No.88, Jember	-8.17336	113.68961	9	
+Solaria	Jalan Gajah Mada 104, Jember	-8.17442	113.68915	9	f
+Bengkel Kenteng Blitar pak Budi	jln. Kaca Piring. Gg. Perum Gebang Permai.Gebang - Patrang -	-8.16692	113.68735	9	
+Bengkel Kenteng Blitar pak Budi	jln. Kaca Piring. Gg. Perum Gebang Permai.Gebang - Patrang -	-8.16559	113.68458	9	
+Informa	Lippo Plaza Jember, Jl. Gajah Mada No.72 Lt 2F	-8.17384	113.68764	9	
+Borobudur Sports	Jl. Diponegoro No.58, Jember	-8.17242	113.69786	9	
+Hyundai Hayam Wuruk Jember	Jalan Hayam Wuruk, Jember	-8.17431	113.68832	9	
+Slamet P&D	Jl. Gajah Mada No.84, Jember	-8.17357	113.68968	9	f
+Kantor Kelurahan Gebang	Jl. Kaca Piring No.18, Jember	-8.16715	113.68916	9	
+Diva Cell	Jl. Gajah Mada No.52, Jember	-8.17236	113.69278	9	
+Fatihul Ulum Islamic Boarding School Klatakan Tanggul	Jl. Raya Jember Klatakan Tanggul	-8.17571	113.69850	9	
+Mie Sampurna Apong Gebang	Jalan Kaca Piring 46, Jember	-8.16676	113.68764	9	f
+"Warung Sate Cak "RI" Jember"	Jalan Melati 176, Jember	-8.17299	113.68909	9	f
+Trisakti Mainan	Jl. Samanhudi No.80, Jember	-8.17344	113.69539	9	
+Maestro Atap Gallery JT1	Jalan Wahid Hasyim 12, Jember	-8.17919	113.69746	9	
+BCA KCP Trunojoyo	Jl. Trunojoyo No.145, Jember	-8.17543	113.69526	9	a
+Depot Mie Rejeki	Jalan Syamanhudi 51, Jember	-8.17279	113.69576	9	f
+Yamaha SIP trunojoyo	Jl. Trunojoyo No.116, Jember	-8.17537	113.69781	9	
+PPI As-Shiddiqi Putera - Ashtra Jember	JALAN KH SHIDDIQ, Jember	-8.17529	113.69445	9	m
+SuperSkin Clinic Jember	Jl. HOS Cokroaminoto No.8, Jember	-8.17445	113.69371	9	
+SMPK St. Petrus Jember	Jln. Gajah Mada, Jember	-8.17228	113.69456	9	
+PT BPR Cinde Wilis	KOMPLEKS GAJAH MADA SQUARE, JL GAJAH MADA.187 KAV. A17-19, Jember	-8.17706	113.68258	9	a
+Bank Mandiri KCP Sultan Agung	Jl. Sultan Agung No.82, Jember	-8.17026	113.69828	9	a
+Mie Sampurna Apong	Jl. Diponegoro, Jember	-8.17265	113.69751	9	f
+Toko Terang	Jl. Sultan Agung No.202, Jember	-8.17151	113.69553	9	
+Soto Ayu Pasar Tanjung	Jl. Samanhudi No.Kelurahan, Jember	-8.17486	113.69478	9	f
+Apotek Johar Medika	Jl. Gajah Mada No.152, Jember	-8.17648	113.68312	9	h
+Mie Ganas Jember	Jl. Bungur Gang XX, Jember	-8.16449	113.69461	9	f
+Prima Rasa Cokro	Jl. HOS Cokroaminoto No.61, Jember	-8.17388	113.69159	9	
+Toko Jadi Fashion Jember	Jalan Gajah Mada 47, Jember	-8.17253	113.69308	9	
+One Stop Service Carwash & Kedai	Jalan Teratai 27, Jember	-8.16602	113.68114	9	
+Ayam Goreng Laris	Jalan Gatot Subroto 31, Jember	-8.17216	113.69894	9	f
+Oriskin Jember	Ruko Gajah Mada Square, Jl. Gajah Mada No.187, Jember	-8.17721	113.68233	9	
+Toko 86 Barat Pasar Tanjung	Jl. Samanhudi No.86, Jember	-8.17341	113.69543	9	f
+House Of Donatello	Jl. Trunojoyo No.102, Jember	-8.17533	113.69832	9	
+Sahara baby shop	Jalan HOS Cokroaminoto 65, Jember	-8.17382	113.69136	9	
+indosat	No. 22 Kampung Tengah Kepatihan Kec. Kaliwates Kabupaten, Jember	-8.17473	113.69754	9	
+Johan Salon	Jalan Kaca Piring 6, Jember	-8.16743	113.68985	9	
+Rumah Durian Gebang	JL. Teratai 47 A, Kav 12, Jember	-8.16867	113.68111	9	f
+Mis Riyadlus Sholihien Jember	Jl. Melati V No.10, Jember	-8.17086	113.68742	9	
+TPQ Al Ghofilin	Jl. KH. Siddiq IV, Jember	-8.17652	113.69102	9	
+Domino Ice Cream	Jalan Sultan Agung, Jember	-8.16994	113.69939	9	f
+Toko Hepi 2	Jl. Samanhudi No.07, Jember	-8.17151	113.69665	9	s
+Mymoon Industries	Jalan Kenanga nomor 3 Kencong, Jember	-8.16846	113.69283	9	
+Optik Duta Lensa	Jalan Trunojoyo No.80, Jember Kidul, Kaliwates	-8.17528	113.69965	9	
+Jadi Fashion	Jl. KH Shiddiq No.33-35, Jember	-8.17917	113.69284	9	
+Bakso Solo dan Mie Ayam Pak Tijo	Jalan Manggar, Jember	-8.16883	113.69327	9	f
+Toko Tunas Jaya	Jl. Samanhudi No.56, Jember	-8.17282	113.69572	9	s
+Safa Cake Gallery	Jl. Sultan Agung No.109, Jember	-8.17087	113.69752	9	f
+RR Cafe Juice	Jl. Kenanga No.132, Jember	-8.16817	113.69189	9	c
+ayunia bridal dan salon	Jalan Wahid Hasyim 27, Jember	-8.17862	113.69939	9	
+Makmur Jaya Cellular Mutiara Plaza	Mutiara Plaza, Jl. Diponegoro No.Kav. 23, Jember	-8.17419	113.69727	9	
+Geum Nails	Jl. Gajah Mada No.106, Jember	-8.17409	113.68797	9	
+Glory Travelindo Sejahtera	Jl. HOS Cokroaminoto No.47, Jember	-8.17392	113.69189	9	
+Fast Chicken Food	Jalan Kenanga, Jember	-8.16914	113.69391	9	f
+Apple store	Jalan Jayanegara, Jember	-8.17662	113.68654	9	
+Optik Melawai	Pertokoan Mutiara, Jl. Diponegoro No.16, Jember	-8.17420	113.69768	9	
+Pondok Pesantren Putri Baiturrahman	Kode Pos: 68117, Jl. Manggar 9 Lingk No.92, Jember	-8.16140	113.69319	9	
+Telkom Akses Divisi Access Jember	Jalan Gajah Mada 183, Jember	-8.17473	113.68575	9	
+Queen Bee Bag and Tupperware Shop	Jl. Kaca Piring No.3, Jember Kidul, Kaliwates	-8.16505	113.68261	9	
+Kota Cinema Mall Jember	Kb. Kidul Jember Kidul Kaliwates	-8.17472	113.68660	9	f
+Apotik Semesta Group	Jl. KH Shiddiq No.53, Jember	-8.17760	113.69337	9	h
+Kumon Mutiara Jember	Mutiara Shopping Center, Jl. Diponegoro No.20 No.19, RT.004/, Jember	-8.17427	113.69756	9	
+Sip Yamaha Jember	Jalan Trunojoyo 116, Jember	-8.17536	113.69780	9	
+Kedai ME 69	Jalan Kertajaya No.I No.185, Jember	-8.17745	113.68661	9	f
+Yamaha trunojoyo	Jalan Trunojoyo 116, Jember	-8.17534	113.69767	9	
+Foodcourt Mutiara	Komplek Ruko Mutiara Plaza, Jl. Diponegoro No.24, Jember	-8.17403	113.69770	9	f
+Grand88 Digital Printing	Jl. KH Shiddiq, Jember	-8.17742	113.69363	9	
+FM Music and Rental Studio	Ahass FM II, Jl. Kenanga No.152 Lt.2, Jember	-8.16791	113.69118	9	
+Sari Jaya Restaurant	Jl. Sultan Agung No.124, Jember	-8.17092	113.69709	9	f
+Martabak Malabar Achmad	Yamaha Trunojoyo dan Cofee Toffee, Regency, (Depan, Jl. Trun, Jember	-8.17548	113.69776	9	f
+Warung Kopi BMW	Jl. KH Shiddiq, Jember	-8.17906	113.69274	9	c
+Veneta System	Jalan Gajah Mada 165, Jember	-8.17409	113.68954	9	
+XO Suki	Azko Lippo Plaza Jember, Jalan Gajah Mada 106	-8.17387	113.68809	9	f
+Mebel Arjuna	Jl. Jend. Gatot Subroto No.80, Jember	-8.17205	113.69835	9	
+Smk analis kesehatan jember	jln. ikan kakap gg.masjid al awwalul khoir, kebon agung kali	-8.16592	113.68516	9	
+Ayam Geprek Bunda	Jl. Cempaka I No.46, Jember	-8.16322	113.68314	9	f
+Hotel Resto GM253	Jl. Gajah Mada No.253, Jember	-8.17487	113.68719	9	
+Dayat Motor	Jl. Melati VIII, Jember	-8.16971	113.69014	9	
+Yoshinoya	Jl. Gajah Mada No.74, Jember	-8.17265	113.69093	9	f
+TK Nurya Bil Ilma	Jl. Kenanga XII No.49, Jember	-8.16704	113.69057	9	
+Informa Lippo Plaza Jember	Jember	-8.17688	113.68160	9	
+Base camp cb Evolution	Jl. Melati 2 No.61, Jember	-8.17199	113.68949	9	
+Ethica Store Jember	Jl. Sultan Agung No.58, Jember	-8.16981	113.69895	9	
+Warna Gift Shop	Jl. Gajah Mada Gg. 4 No.21, RW.20/RT03, Jember	-8.17142	113.69303	9	
+Warkop Munir	Jl. Manggar 6, Jember	-8.16531	113.69311	9	c
+New Ria Hotel Jember	Johar Plaza, Jl. Untung Suropati No.41, Jember	-8.17355	113.69660	9	
+MY HOME Design	Jl. KH Shiddiq No.90, Jember	-8.17972	113.69237	9	
+Waroeng Koe	Jl. Gajah Mada No.116, Jember	-8.17340	113.68993	9	f
+Charisma Beauty	Rambipuji, maps Charisma Beauty, Jember	-8.16026	113.69585	9	
+PT BPR Cinde Wilis Kas	Jl. Diponegoro No.67, Jember	-8.17320	113.69793	9	a
+Pondok Pesantren Sofa Marwa	Jember	-8.17602	113.68655	8	
+New Jember Papuma Pusat oleh -oleh Khas Jember	Jalan Sultan Agung 165, Jember	-8.17286	113.69101	8	
+Cahaya Ria Tembakau	Jl. Samanhudi No.16, Jember	-8.17203	113.69623	8	f
+SCUTO Jember	Jember	-8.17286	113.69101	8	
+KBIHU Bismika	Jl. Melati V No.10, Jember	-8.17086	113.68742	8	m
+Toko Podo Seneng	Jl. Gajah Mada No.183, Jember	-8.17388	113.68907	8	f
+Cla Rista	Jalan Melati 80, Jember	-8.17128	113.68941	8	f
+Masjid Ataya Ramadhan	68137, Jember, Indonesia	-8.17460	113.69949	8	
+Warung Makan Tanjung	Ruko Harmony, Jalan Hayam Wuruk 178C, Jember	-8.17685	113.68232	8	f
+Toko Mekar Aksesoris	Jl. Kerta Jaya I No.185, Jember	-8.17749	113.68669	8	
+Pondok Pesantren Apis Al Idrisy 2	Jalan Manggar X/9,Gebang,Patrang, Jember	-8.16189	113.69302	8	
+Workshop Ripro Pengrajin Tas	Jl. Karta Jaya I No.143, Jember	-8.17699	113.68650	8	
+Maxx Coffee	Jalan Gajah Mada 104, Jember	-8.17383	113.68772	8	c
+Alfamart	Jalan KH Shiddiq 17, Jember	-8.17748	113.69331	8	s
+Barberbox Jember	Jalan Sultan Agung 27, Jember	-8.16947	113.69965	8	
+MitsubishiJember feri	Jl. Gajah Mada, Kaliwates, Kec. Kaliwates, Kabupaten Jember,	-8.17370	113.68813	8	
+Swan Baby Shop	Jl. Diponegoro No.81, Jember	-8.17400	113.69791	8	
+Nibras House Jember	Jl. Trunojoyo No.101, Jember	-8.17549	113.69807	8	
+Madrasah Tsanawiyah Masyithah	Jl. KH Shiddiq No.41, Jember	-8.17615	113.69388	8	
+Matahari Department Store Johar Plaza Jember	Jalan Diponegoro 66, Jember	-8.17365	113.69756	8	s
+Toko Obat Jaya Sehat	Jalan Diponegoro 08, Jember	-8.17194	113.69755	8	h
+Yoemi Cafe and Resto	Jl. Dr. Sutomo No.22, Jember	-8.17725	113.69559	8	f
+Purnama Jati	Jalan Bungur 9, Jember	-8.16896	113.69489	8	
+kikaki	Jl. Kenanga No.61, Jember	-8.16914	113.69408	8	f
+Pecel Lodeh Walisongo	Jl. Sultan Agung No.46, Jember	-8.16946	113.69973	8	f
+Toko Amalia	Jl. Kenanga No.58, Jember	-8.16994	113.69465	8	
+Warung makan kita	Jl. Gajah Mada No.118, Jember	-8.17561	113.68484	8	f
+B Seafood Resto	Lippo Plaza, Jl. Gajah Mada No.106 Lt. IV, Jember	-8.17392	113.68745	8	f
+Fardy Store	Jl. Diponegoro Gg. 1, Jember	-8.17082	113.69814	8	
+SMA Unggulan BPPT Darussholah	Jalan Kacapiring 23, Jember	-8.16675	113.68786	8	
+Coffee Toffee	Jalan Trunojoyo 102, Jember	-8.17538	113.69903	8	c
+Kill Mie Jember	Jl. Jend. Gatot Subroto No.60, Jember	-8.17233	113.69952	8	f
+TK Al Hidayah III Gebang	JL. Manggar 58, Patrang, Gebang, 68117, Jember	-8.16463	113.69284	8	
+Rumah Sartika	Jl. Kenanga No.86, Jember	-8.16896	113.69409	8	
+Masjid Baitur Roja'	Jl. Kenanga No.90-92, Jember	-8.16889	113.69401	8	m
+Agung Wardana	Jl. Gajah Mada No.21, Jember	-8.17214	113.69421	8	
+Bunga Trotoar Merchandise	Jalan Diponegoro 7, Jember	-8.17442	113.69794	8	
+Mug Jember	Gajah Mada XII No.6, Jember	-8.17523	113.68470	8	
+PT BPR Mitra Jaya Mandiri	Jl. Gajah Mada Kelurahan No.64, Jember	-8.17258	113.69208	8	a
+Bakso Solo Asli Sampurna	Jl. Gajah Mada No.53 - 55, Jember	-8.17250	113.69298	8	f
+Bit Com	Jalan Trunojoyo 79, Jember	-8.17542	113.69962	8	
+SMA Kartika IV-2	Jl. KH Wachid Hasyim, Jember	-8.17738	113.69980	8	
+Chatime	JL Gajah Mada No 175 RT 001 RW 007 Kel Jember Kidul Kec kali	-8.17391	113.68776	8	c
+Optik Seis	Jl. Gajah Mada No.175, Jember	-8.17384	113.68801	8	
+Adira Jember	Jalan Gajah Mada, Patrang, Jember	-8.17909	113.69714	8	
+Fourteen Store	Jl. Kenanga No.63, Jember	-8.16913	113.69407	8	
+Kecap Sian Hin	Jl. Sultan Agung No.170, Jember	-8.17147	113.69564	8	f
+Pondok Pesantren Tahfidz Al-Choliq Jember	Jalan Melati 1, Jember	-8.16813	113.69025	8	
+KING SELA	Jalan Mastrip 20, Jember	-8.17008	113.69846	8	f
+SMA Plus Al-Hasan	JL. Kemiri, Jember	-8.17374	113.69524	8	
+SD Negeri 4 Jember Kidul	Jl. Melati No.25, Jember	-8.16852	113.69015	8	
+Adira Finance Jember Balung Lumajang	Jalan Gajah Mada 229, Jember	-8.17312	113.69082	8	
+Warung Kopi Slank	Jl. Manggar 4 No.39, Jember	-8.16642	113.69425	8	c
+Yamaha SIP Gajah Mada	Jl. Gajah Mada No.12, Jember	-8.17174	113.69455	8	
+Terminator KTV dan Hall	Jl. Gajah Mada No.65, Jember	-8.17278	113.69212	8	
+Warung Bu Wiwik	Jl. Kaca Piring No.97, Jember	-8.16584	113.68478	8	f
+Marketplace Properti Jember	Jl. KH Wachid Hasyim, Jember	-8.17832	113.69479	8	
+Biznet Branch Jember	Ruko Gajah Mada Square, Jl. Gajah Mada No.187, Jember	-8.17695	113.68284	8	
+Bank BRI Unit Tanjung Jember	Jl. Trunojoyo No.143, Jember	-8.17562	113.69621	8	a
+Apotek Madani Farma	Jl. Dr. Sutomo No.26, Jember	-8.17767	113.69534	8	h
+Jamu Sentral Ramuan India	Jl. Melati VIII, Jember	-8.16964	113.68982	8	h
+Banteng Soduk Sate Ayam Kambing	Jl. Sultan Agung No.46, Jember	-8.16946	113.69952	8	f
+Makmur Abadi Celluler	Jl. Diponegoro No.91, Jember	-8.17466	113.69778	8	
+Wedang Rocker	Jl. Fatahilah Gg.Dahlog No.11, Jember	-8.17046	113.69956	8	c
+Hans Motor	Jl. Gajah Mada No.187, Jember	-8.17388	113.68904	8	
+Mie Kopyok Bakso Sapi Limosin Presto	Jl. Sultan Agung No.135, Jember	-8.17123	113.69675	8	f
+Teras Bungur Coffee & Cake	Jalan Bungur 86, Jember	-8.16500	113.69607	8	c
+Maajid Raudatul Muhlisin	Toko Jember, Jalan Letjen Suprapto 108	-8.17805	113.68127	8	m
+Rambo Sports 4	Jl. Melati Gg. 6, Jember	-8.17128	113.68947	8	h
+Teta Aesthetic Jember	Jalan Kenanga 100, Jember	-8.16881	113.69359	8	
+Masjid Raudhatul Muchlisin Jember	Jalan Gajah Mada, Jember	-8.17286	113.69101	8	m
+Queen Cempaka Jember	Jl. Cempaka No.37, Jember	-8.16114	113.68272	8	
+Havana Salon Jalan Kertanegara	Jl. Kerta Negara No.191, Jember	-8.17774	113.68819	8	
+Martabak Factory	Jl. Gajah Mada No.185, Jember	-8.17519	113.68636	8	f
+prive photography	Jl. Kenanga No.146, Jember	-8.16781	113.69083	8	
+Lea Original Store	Johar Plaza, Jl. Diponegoro No.66 blok a 11-13, Jember	-8.17307	113.69746	8	
+Laris Toko	Pasar Tanjung No.324-326, Jember	-8.17427	113.69493	8	
+Jaya Abadi	Jalan Sultan Agung 60, Jember	-8.16999	113.69818	8	
+EKO MPM DIPO Jember	Jalan Diponegoro 45, Jember	-8.17246	113.69820	8	
+Satria Mandala Motor	Jl. Trunojoyo Jl. Kauman No.107, Jember	-8.17550	113.69673	8	
+Dealer Chery jember	Jalan Gajah Mada 187, Jember	-8.17734	113.68304	8	
+Toko Wijaya	Jl. Cempaka No.28A, Jember	-8.16198	113.68272	8	f
+Tiara Indah	Jl. Jend. Gatot Subroto No.104 A, Jember	-8.17202	113.69847	8	
+Toko Anyar	Jl. Kenanga No.34, Jember	-8.17063	113.69485	8	f
+Toko Smile Jember	Jl. Trunojoyo No.83, Jember	-8.17547	113.69946	8	
+Rien Collection	Jl. Sultan Agung IX/1, Jember	-8.16471	113.68756	8	
+Ledokombo PT	Jalan Gajah Mada 178, Jember	-8.17216	113.69293	8	
+Keude Es Durian Runtuh	Jalan Gajah Mada, Jember	-8.17763	113.68137	8	f
+Kuntum Tegaljati UD	JL Raya Sultan Agung, 124, Kaliwates, Jember, 68137	-8.16974	113.69958	8	
+Toko Jam Sumber Terang	Jl. Samanhudi Kelurahan No.2, Jember	-8.17153	113.69654	8	
+Kedai Lontong Sayur Pecel Bu Siti	Jalan Kenanga, Jember	-8.16965	113.69455	8	f
+Apotik Sehat	Tembaan Kepatihan Kaliwates, Jember	-8.17344	113.69678	8	h
+Lakapan Al Huda	Sebelah Masjid Al Huda, Jl. Melati, Jember	-8.17331	113.68913	8	f
+Tape Sari Madu Jember	Jl. Kenanga Gg. 3 No.122, Jember	-8.17106	113.69143	8	f
+Elteha International PT Ltd	Jalan HOS Cokroaminoto 77, Jember	-8.17323	113.69131	8	
+Inul Vizta Family KTV	Jalan Gajah Mada 71, Jember	-8.17287	113.69215	8	
+Warung Sinten Remen	Jember, Jalan Syamanhudi, Indonesia	-8.17166	113.69633	8	
+Western Union	Jl Gatot Subroto 68 70, Jember	-8.17245	113.69991	8	
+ATM UOB - UOB KCU Jember	Jl. Gajah Mada No. 68, Jember	-8.17242	113.69194	8	a
+Tugu Kavling Gebang	Jember	-8.16197	113.69644	8	
+Ocean laundry	Jl. Manggar No.127, Jember	-8.16000	113.69299	8	
+Melati Toko	Jalan H Samanhudi 43, Jember	-8.17289	113.69561	8	
+SD Negeri Wringin Agung	Jl. Trunojoyo No.100, Jember	-8.17475	113.69879	8	
+Hasil Jaya Toko	Jl. HOS Cokroaminoto No.62, Jember	-8.17393	113.69211	8	
+Swiss Jaya	Pertokoan Mutiara, Jl. Untung Suropati No.5, Jember	-8.17373	113.69749	8	
+Apotik Oryza	Jalan Hos Cokroaminoto 02, Jember	-8.17385	113.69314	8	h
+SD Negeri 03 Krai Yosowilangun	Jalan Krajan, Jember	-8.17261	113.69689	8	
+Safari Mobil Plaza PT	Jalan Gajah Mada 159, Jember	-8.17586	113.68507	8	
+Jessica Kids and Baby Shop	Jalan Trunojoyo, Jember	-8.17530	113.69823	8	
+Prima Master Bank	Jl. Sultan Agung No.44, Jember	-8.16973	113.69918	8	a
+Cilok Eby	Ruko Depan RS. Citra Husada, Jl. Teratai No.22, Jember	-8.16685	113.68083	8	f
+Matahari Department Store	Lippo Plaza, Jember	-8.17381	113.68806	8	
+Warkop NPC	Jl. Trunojoyo Jl. Kauman No.115, Jember	-8.17552	113.69774	8	c
+Bakat Baru Shop	Jl. Trunojoyo No.134, Jember	-8.17539	113.69678	8	
+Seger Nusantara	Prasian, Jatian, Kec. Pakusari, Jember	-8.17643	113.69086	8	
+CIMB Niaga	Jl. Diponegoro No.36, Jember	-8.17456	113.69759	8	a
+Pos Polisi Tanjung	Jl. HOS Cokroaminoto No.5, Jember	-8.17489	113.69436	8	
+Warung Nikmat	Jl. Jayanegara No.9, Jember	-8.17876	113.68537	8	f
+Planet Ban Kenanga	Jl. Kenanga No.119, Jember	-8.16810	113.69124	8	
+Gereja Kristus Tuhan	Jalan Trunojoyo VIII/73, Jember	-8.17511	113.69603	8	m
+Dewi's Collection	Jl. Kertanegara IX No.239, Jember	-8.17885	113.68896	8	
+Toko Kosmetik Sumber Kasih	Jl. Diponegoro No.45, Jember	-8.17242	113.69810	8	
+Istana Hotel	Jalan Diponegoro 43, Jember	-8.17258	113.69718	8	
+Toko Alung	Jl. Kaca Piring No.15, Jember	-8.16693	113.68808	8	s
+NAZAR busana muslim	Jl. Gajah Mada sebelah makam Mbah Siddiq No.128, Jember	-8.17584	113.68439	8	
+Ayam Goreng Haji Muchson Ihwan	Jl. KH Shiddiq Kelurahan No.17, Jember	-8.17731	113.69368	8	f
+IDOLA terang bulan	Jl. Kenanga Gg. 6, Jember	-8.17027	113.69527	8	f
+Pujasera Jember	Jl. PB. Sudirman Jember	-8.16993	113.69366	8	f
+Bandeng Presto Dapoer Bunda Yuliea	Jl. Kenanga, Jember	-8.16905	113.69385	8	f
+Kantor TELKOM jember	Jalan Gajah Mada 254, Jember	-8.17056	113.69730	8	
+Raycomp Jember (Servis Laptop Jember 12)	Jl. Jayanegara VI, Jember	-8.17769	113.68472	8	
+RS Bina Sehat Jember	Jalan Jayanegara 7, Jember	-8.17576	113.68578	8	h
+Pukis Matahari Jember	Matahari Johar Plasa, Jl. Diponegoro, Jember	-8.17357	113.69765	8	
+Toko Karangan Bunga Berkah Florist	Jl. Melati IV Gg. PHB No.90a, Jember	-8.17036	113.69025	8	
+United Motor Listrik Jember	Jl. Diponegoro No.20, Jember	-8.17142	113.69799	8	
+Toko Kelontong Reza	Jl. KH Wachid Hasyim No.54, RW.Talangsari, Jember	-8.17851	113.69846	8	
+Fajar Motor	Jl. Trunojoyo No.97, Jember	-8.17548	113.69844	8	
+Cafe telkom jember	Jalan Sultan Agung 182, Jember	-8.17127	113.69582	8	c
+Jatim Syariah Bank Jember	Jl. Gajah Mada No.278, Jember	-8.17669	113.68355	8	a
+SD Negeri Mumbul	Jalan Budi Utomo, Jember	-8.17281	113.69710	8	
+Fifka Cake & Cookies	Jl. Raden Patah VI No.93, Jember	-8.17996	113.69530	8	f
+Yamaha SIP Gajah Mada	Jember	-8.17525	113.68629	8	
+Elliot Petcare	Jalan KH Siddiq 39c, Jember	-8.17961	113.69267	8	
+Nakamura The Healing Touch	Jl. Dr. Sutomo No.2, Jember	-8.17575	113.69629	8	
+GMAHK Jemaat Jember	Jl. Kerta Negara No.21, Jember	-8.17878	113.68810	8	m
+L'S OLSHOP	Jl. Kaca Piring No.130, Jember	-8.16541	113.68410	8	
+Citi SQVARE Lounge	Jl. Gajah Mada No.187, Jember	-8.17727	113.68266	8	
+Maradona Baru Mobil	Jl. Gajah Mada No.279, Jember	-8.17606	113.68456	8	
+primadona2.jember	Jalan Wahid Hasyim 40, Jember	-8.17820	113.69797	8	
+SMA Negeri Arjasa	Jalan Sultan Agung 24, Jember	-8.16954	113.69932	8	
+Cak Sis Resto	CAK SIS SEAFOOD, Jember	-8.17662	113.69006	8	f
+Brandal Alas Resto	Jember	-8.17643	113.69086	8	f
+Sentral Yamaha Jember	Depan patung Kaliwates Jember	-8.17375	113.68802	8	
+Kantor Bersama Samsat Jember	Jalan Teratai 11, Jember	-8.16537	113.68130	8	
+HONDA Sekawan MOTOR Jember	Jember	-8.16406	113.68955	8	
+meg_donat	Jalan Bungur C/13, Jember	-8.16243	113.69765	8	f
+OYO 90729 Sekar Guest House Jember	Jalan Kaca Piring, Jember Lor, Jember, Jawa Timur Indonesia,	-8.16632	113.68642	8	
+Fairfield by Marriott Jember	Jl. Gajah Mada No. 106, Kelurahan Jember Kidul, Kecamatan Ka	-8.17404	113.68786	8	
+Skechers Lippo Plaza Jember	Jl. Gajah Mada No.106, Kb. Kidul, Jember Kidul, Kec. Kaliwat	-8.17402	113.68835	8	
+Capital O 1176 J3 Residence Syariah	Jl. Melati, Gg. Buntu No.176A, Kb. Kidul, Jember Kidul, Kali	-8.17254	113.68937	8	
+Toddie Baby SPA Jember	Jl. KH Wachid Hasyim No.25, Jember	-8.17869	113.69549	7	
+Kuliner Rakyat	Jl. Samanhudi No.24-16, Jember	-8.17205	113.69621	7	f
+madinaibnukatsir	Jalan Mangga I 9, Jember	-8.16796	113.69318	7	
+Maajid Raudatul Muhlisin	Toko Jember, Jalan Letjen Suprapto 108	-8.17437	113.68739	7	m
+MSI_Vision (OneStop Documentations)	Jalan Jayanegara 3, Jember	-8.17847	113.68543	7	
+Unej Jember	Jember	-8.17632	113.68851	7	
+Soto Ayam Dahlok	Jalan Fatahillah 1, Jember	-8.17004	113.69946	7	f
+Opa Cafe	Jl. Jend. Gatot Subroto, Jember	-8.17254	113.69993	7	c
+Erha Ultimate Jember	Jl. Trunojoyo No.123B, Jember	-8.17558	113.69717	7	
+QDesign Digital Printing	Jl. Kaca Piring No.38, Jember	-8.16662	113.68749	7	
+Gladak Jompo Kota Jember	Jl. Sultan Agung, Jember	-8.17201	113.69536	7	
+GKT Jember	Jl. Trunojoyo No.100, Jember	-8.17515	113.69846	7	m
+Conato Cafe	Toko Jember, Jalan Letjen Suprapto 108	-8.17584	113.68513	7	c
+Ketan Cethol Jompo	Jl. Sultan Agung, Jember	-8.17117	113.69661	7	c
+Pondok Frozen Virarina	Perum tugu kavling, Blk. D No.4, Jember	-8.16248	113.69612	7	
+Dindaolshop	Jl. Gajah Mada Gg. 19 No.148, RT.3/RW.9, Kaliwates, Jember	-8.17835	113.68388	7	
+pradiskin glow beauty	Jl. KH Wachid Hasyim No.74, Jember	-8.17847	113.69496	7	
+Makam Mbah Shiddiq	Jl. Gajah Mada No.128, Jember	-8.17579	113.68450	7	
+Happy Puppy	Jl. Gajah Mada No. 187, Komplek Ruko Gajah Mada Square No. B, Jember	-8.17706	113.68274	7	
+Indah Craft	Wa: O&2I5OOO2&I, Jl. KH Wachid Hasyim III No.4, Jember	-8.17832	113.69772	7	
+SD Kepatihan 7	Jember	-8.17662	113.69958	7	
+Puskesmas Patrang	Jl. Kaca Piring No.5, Jember	-8.16721	113.68867	7	
+Xavier Marks Arundaya	Kebondalem Kepatihan Kaliwates, Jember	-8.17868	113.69555	7	
+Sumber Alam Bangunan Jember	Jalan Sultan Agung 200, Jember	-8.17135	113.69543	7	
+Rudy Cell Matahari	Jl. Diponegoro, Jember	-8.17355	113.69758	7	
+Kimia Farma 62 Apotik	Jalan Gajah Mada 171, Jember	-8.17373	113.68949	7	h
+Toko Kain Centrum	Jalan Sultan Agung 27, Jember	-8.16960	113.69983	7	
+Sambel Pecel Uti	TUGU KAVLING B-16, Kecamatan Patrang	-8.16284	113.69585	7	
+Warung DJADOEL Mas Tuy	Jalan Bungur Gg.Tugu Kavling D-22, Jember	-8.16239	113.69553	7	f
+Radar Buah	Jalan Melati, Jember	-8.16791	113.69031	7	f
+Molen Mini Ku	Jalan Melati, Ledok, Jember Kidul, Kec. Kaliwates, Kabupaten	-8.16785	113.68932	7	f
+HPL Gebang H&R	Jalan Teratai 1, Jember	-8.16473	113.68166	7	
+Pusat Layanan Psikologi Melati Jember	Jl. Gajahmada Gg. 23 Blok G No. 51 B, Kecamatan Kaliwates	-8.17860	113.68227	7	h
+Indomaret	Jl. Jayanegara, Jember	-8.17946	113.68519	7	s
+Alfamart	Jl. KH. Shiddiq 10, Kecamatan Kaliwates	-8.17976	113.69268	7	s
+Mafia Goreng, Cabang Sebelah Hotel Gm	JALAN GAJAHMADA NO. 255 JEMBER, Kecamatan Kaliwates	-8.17493	113.68687	7	f
+Gio Dental Care & Clinic	Jl. Gajah Mada, Kecamatan Kaliwates	-8.17380	113.68948	7	h
+Playtopia Junior Lippo Plaza Jember	Jl. Gajah Mada No 106,Kb. Lantai 1, Kidul, Jember	-8.17390	113.68784	7	
+Sate Kambing & Ayam Al - Huda	Jl. Melati No. 176, Kaliwates	-8.17310	113.68910	7	f
+Depot Lalapan Mbak Siti Kenanga	Jalan Kenanga, Jember	-8.16911	113.69429	7	f
+Pegadaian Cab. Jember	Jl. Samanhudi No. 47, Jember	-8.17285	113.69612	7	
+BAROMETER Car & Audio System	Jl HOS. Cokroaminoto, Jember	-8.17342	113.69105	7	
+Thomas Electronics	Jl Gajah Mada No 9, Jember	-8.17486	113.69600	7	
+Bank CIMB Niaga	Jl. Diponegoro 34-36, Jember	-8.17422	113.69741	7	a
+Metal Photo	Jl Trunojoyo 27, Jember	-8.17715	113.69532	7	
+Info Mediator Bfi Jember	Jalan Diponegoro 33, Jember	-8.17441	113.69798	7	
+Agency BFI Jember	Jalan Diponegoro 33, Jember	-8.17375	113.69759	7	
+Depot Ria	Gg. 6 No.15, Tembaan, Kepatihan, Kec. Kaliwates, Kabupaten J	-8.17266	113.69705	7	f
+Mie EDDY	Jalan Kartini No. 24, Jember ( Sebelah Gereja Santo )	-8.17077	113.69984	7	f
+Warung Bu Darum	Jl Gajah Mada No 23, Jember	-8.17200	113.69754	7	f
+Pangkas Rambut Faisol	Jalan Kenanga, Jember	-8.17061	113.69475	7	
+Kunci rejeki	Jl. Kh. Sidiq no.33 Jember	-8.17686	113.68761	7	
+Gunawan mpm honda	Jalan Diponegoro, Jember	-8.17297	113.69782	7	
+Masjid Muhammad Cheng Hoo Jember	Jalan Gajah Mada 74, Jember	-8.17264	113.69080	7	m
+Rumah Bersalin Maryam	Jl. Gajah Mada Gang XII, Kecamatan Kaliwates	-8.17491	113.68478	7	
+Bank Central Asia	Jalan Gajah Mada 14, Jember	-8.17194	113.69432	7	a
+Hotel RIA Jember	Jl. Untung Suropati no.41, Kaliwates, Jember 68137	-8.17221	113.69595	7	
+Bengkel Motor MPB	Jl Teratai 41, Jember	-8.16767	113.68050	7	
+Bakso Njedir	Gebang, Kecamatan Patrang	-8.16608	113.68526	7	f
+at MAISON	Jalan Diponegoro 20, Tembaan, Kepatihan, Kaliwates, Jember R	-8.17135	113.69798	7	c
+Aneka Kimia UD	Jalan Sultan Agung 6, Jember	-8.16950	113.69926	7	
+AHASS MPM Motor	Jl. Diponegoro, Jember	-8.17482	113.69754	7	
+Toko Matahari	Jember	-8.17526	113.69626	7	
+Heri Han salon	Jln Kenanga, Jember	-8.16935	113.69622	7	
+Nobu National Bank	Jl. Gajah Mada 175, Jember	-8.17423	113.68777	7	a
+Uchi Parfume Jember	Jl. KH Shiddiq, Kelurahan Jember Kidu, Jember Kidul, Kec. Ka, Kecamatan Kaliwates	-8.17725	113.69347	7	
+Emado's - Jember	Jl. Trunojoyo No 127,Kauman, Kepatihan, Jember	-8.17558	113.69435	7	f
+Bidan Ima	Jalan Gajah Mada Gang XII, Kecamatan Kaliwates	-8.17488	113.68478	7	
+Matahari	Johar Plaza, Jember	-8.17335	113.69760	7	
+Reksopraloyo	Jl. H.O.S Cokroaminoto, Kecamatan Kaliwates	-8.17502	113.69139	7	
+Bungur Xi No. 73	Jl. Bungur XI No. 73 Gebang Darwo Timur, Kecamatan Patrang	-8.16596	113.69614	7	f
+Smks Analis Kesehatan Jember	Jalan Kaca Piring 23, Jember	-8.16688	113.68780	7	
+Sidiq Cell	Jl Manggar Gg 4 Gebang, Kecamatan Patrang	-8.16574	113.69490	7	
+RM. Sari Minang	Jl. Sultan Agung 6, Kecamatan Kaliwates	-8.17181	113.69533	7	f
+Hanafi Layangan	Jalan Jayanegara VI / 37 Jember, Kecamatan Kaliwates	-8.17774	113.68481	7	
+Puskesmas Patrang	Jl Kaca Piring No. 5, Jember	-8.17073	113.69057	7	
+Shop And Drive Gajah Mada Jember	Jl. gajah mada no. 155, kaliwates jember	-8.17578	113.68536	7	
+PT. Argopuro Karya Kencana Utama	Jl. Gajah Mada 391, Jember	-8.17445	113.68763	7	
+Tambal Ban Buka 24 Jam Simpang 4 Tanjung	Traffic light simpang 4 Pasar Tanjung, Kecamatan Kaliwates	-8.17519	113.69453	7	
+Terang Bulan Imut	Jalan Manggar 53, Jember	-8.16513	113.69296	7	
+Tjangkir Kuppi	Jl Trunojoyo 81, Kecamatan Kaliwates	-8.17580	113.69965	7	c
+Wish photography	jln trunojoyo 155, jember	-8.17618	113.69833	7	
+Fitness Plus Jember	Jalan Gajah Mada 369, Jember	-8.17120	113.69254	7	
+Sekolah Menengah Pertama Islam Gumukmas	Jalan Sultan Agung 16, Jember	-8.16924	113.69940	7	
+Prima Stationery	JL. Gatot Subroto	-8.17212	113.69906	7	
+Bintang Jaya Meubel	Jalan Gajah Mada 96, Jember	-8.17348	113.68941	7	
+Toko Emas SS Jember	Jl.Raya Sultan Agung 112, Jember	-8.16822	113.69926	7	
+Giant Ekspres	Jl. K.H. Sidiq no. 21, Jember	-8.17829	113.69347	7	s
+CV. Putra Jaya Mandiri	Jalan Gajah Mada 227, Jember	-8.17527	113.68610	7	
+SMP 17 Agustus Semboro	Jalan Pelita 21, Jember	-8.16972	113.69554	7	
+Bank BII Maybank	Jl. Gatot Subroto 48, Jember	-8.17227	113.69999	7	a
+Pegadaian Jember	Jalan Syamanhudi No.47,Kepatihan, Jember	-8.17273	113.69603	7	
+Toko Serbu Kenanga	Jalan Kenanga 64, Jember	-8.16984	113.69460	7	
+TPQ PAUD Ar Rasyid	Jalan Wahid Hasyim, Jember	-8.17875	113.69582	7	
+Surya Travel	Jalan Samanhudi 21, Jember	-8.17194	113.69631	7	
+Mie Yamin (Kulinernya Mas Kumis)	Jl Melati No 25, Kecamatan Kaliwates	-8.17099	113.68932	7	f
+BRI Gajah Mada Cs_0811342428	Jl. Gajah Mada, Jember	-8.17582	113.69548	7	a
+Emado's Jember	Jl Trunojoyo 127, Kecamatan Kaliwates	-8.17555	113.69692	7	f
+Depot Anda	Jl. KH Sidiq, Jember	-8.17958	113.69344	7	f
+Hotel Lestari	Jalan Gajah Mada 233, Jember	-8.17784	113.68029	7	
+Warung Pak Kabul	Jl. Gajah Mada (Samping TIKI Kaliwates), Jember	-8.17585	113.68510	7	f
+Mobil Bagus Jember	Jalan Teratai 14, Jember	-8.16564	113.68108	7	
+Pasar Loak Gebang	pasar loak gebang, Jl. Kenanga sebelah utara No.2, Jember	-8.16755	113.69011	7	
+MAN 2 Jember PPDB 2025	Jalan Manggar 72, Jember	-8.16289	113.69321	7	
+Lenquas Bistro	Jl Gajah Mada, Kaliwates, Jember	-8.17490	113.68630	7	f
+V Coffee & Tea Cafe	Jl. Gajah Mada No.159, Jember	-8.17584	113.68509	7	c
+Pasar Besar Jember ( Pasar Tanjung )	Jalan Syamanhudi, Jember	-8.17457	113.69522	7	
+SDN Kepatihan 01 Jember	Jl. Dr. Sutomo IX No.140, Jember	-8.17652	113.69572	7	
+Itservicedeskid	Jalan Masjid Arraudal 44, Balikpapan	-8.17937	113.68060	7	
+KSPPS NURI JATIM CAB. Kalisat	Jalan HOS Cokroaminoto 25, Jember	-8.17464	113.69382	7	a
+Sekolah Kristen Aletheia	Jl. Kertanegara I No.9, Jember	-8.17546	113.68912	7	
+Bank Panin KCU Jember	Jalan Sultan Agung 64, Jember	-8.17047	113.69804	7	a
+Masjid Abdillah Rabbani	Rabbani, Jalan Sultan Agung 37, Jember	-8.16984	113.69942	7	m
+Masjid Roudhotul Muchlisin	Jl. Gajah Mada No.165, Jember	-8.17797	113.68118	7	m
+Gutt salon	Jalan Jayanegara 3, Jember	-8.17579	113.68571	7	
+Jasa Cetak Label Baju di Jember Lengkap dan Murah	0878-3886-5004 (Bu Okvi) - Jln. Diponegoro, Jember	-8.17310	113.69913	7	
+Riski Gorden Jember	jl.kaca piring gg cukil 1/268 gebang jember jawa timur	-8.16743	113.68985	7	
+Riski Gorden Jember	Jalan Kaca Piring 1, Jember	-8.16853	113.68456	7	
+Depot Mie Apong Sampurna	Jl. Kaca Piring No.35, Jember	-8.16673	113.68730	7	f
+Perumahan Griya Gebang Permai	Perumahan Griya Gebang Permai Jl. Griya Gebang Permai No.A-0, Jember	-8.16448	113.68794	7	
+Kedai Ayam KQ5	Jalan Hayam Wuruk 12A, Jember	-8.17453	113.68642	7	f
+Kedai Ayam KQ5	Jalan Hayam Wuruk 12A, Jember	-8.17212	113.69341	7	f
+Mie judes balung.jember	68131, Jember, Indonesia	-8.17643	113.69086	7	f
+Bakso bagas ambulu	Jalan manggar, Jember	-8.16253	113.69299	7	f
+MAN 2 Jember PPDB 2025	Jalan Manggar 72, Jember	-8.16604	113.69145	7	
+G2 Nursery Jember	Jember	-8.17643	113.69086	7	
+Matahari Lippo Plaza Jember	Jalan Gajah Mada 104, Jember	-8.17350	113.68792	7	
+Wahaha Baby Shop	Jl. Diponegoro No.83, Jember	-8.17417	113.69791	7	
+Bank Danamon KCU Jember	Jl. Melati 2 No.63, Jember	-8.17291	113.69003	7	a
+Label Baju Jember	0878-3886-5009 (Bu Puji) - Jalan KH. Shidiq, Jember	-8.17870	113.69241	7	
+SD Negeri 02 Jember Kidul	Jalan Gajah Mada XIII 2,kidul,Kaliwates, Jember	-8.17015	113.69798	7	
+SPBE Pertamina jember	Jalan Kenanga 83, Jember	-8.16901	113.69276	7	
+Masjid Al Ghofilin Jember	Jalan HOS Cokroaminoto 10, Jember	-8.17645	113.69107	7	m
+J-Klin Beauty Spa	Jl. Melati III, Jember	-8.17234	113.68874	7	
+Dr. Sutomo	Jl. Dr. Sutomo V, Jember	-8.17699	113.69646	7	f
+PP. Al Fattah Jember	Jalan KH Siddiq 200, Jember	-8.17644	113.69376	7	m
+Pasar Burung Gebang	Jalan Melati, Jember	-8.16927	113.69061	7	
+Kampung Ledok	Jember	-8.16973	113.69613	7	f
+Cafe Rolas - Jember	Jember	-8.17454	113.68709	7	c
+Almadinahjember	Toko Al-Madinah jl.Dr.wahidin pasar tanjung lantai 1 no 158-	-8.17453	113.69569	7	
+Bengkel Ahass Falah Mandiri	Jl. Kenanga No.152, Jember	-8.16792	113.69118	7	
+Barokah Asesories	Jember	-8.17017	113.68159	7	
+Hisana Fried Chicken	Jl. Kenanga, Jember	-8.16859	113.69266	7	f
+Aletheia Christian School	Jalan Kertanegara 1 no 9, Jember	-8.17594	113.68851	7	
+Air Terjun Tancak	Jember	-8.16502	113.68308	7	
+Ichiban Sushi - Plaza Jember	Jl. Gajah Mada No.106, Jember	-8.17404	113.68787	7	f
+PonPes Mathlabul Ulum Al-Falah	Jl. KH. Rasyad No 1 Panggulmlati-Kepanjen-Jember	-8.17709	113.69376	7	
+Hendy Siswanto Centre	Jalan Gajah Mada 9, Jember	-8.17177	113.69528	7	
+Victory International Futures	Jalan Gajah Mada 22, Jember	-8.17576	113.68416	7	
+Rotikhoe	Jalan Dr. Soetomo 5, Jember	-8.17611	113.69630	7	f
+Pondok Panili Jember	Jember	-8.17624	113.69133	7	m
+Mandiri Utama Jember	Jalan Melati 174, Jember	-8.17298	113.68919	7	
+Sate Kambing Malut	Jalan Trunojoyo 77, Jember	-8.17543	113.69981	7	f
+Bengkel Kenteng Kaca Piring	Jl. Kaca Piring Gang Perum Gebang Permai, Jember	-8.16616	113.68727	7	
+Barometer Variasi	Jl. HOS Cokroaminoto No.68, Jember	-8.17334	113.69125	6	
+Perum. Griya Gebang Permai Blok M15	Jl. Kaca Piring Jl. Griya Gebang Permai No.G 11, Jember	-8.16433	113.68863	6	
+Cantique Salon	Jalan Gajah Mada 7, Jember	-8.17766	113.68024	6	
+BPR BAPURI	Jl. Gajah Mada No.80, Jember	-8.17285	113.69035	6	a
+Sentral Cargo Jember Kantor	Ruko Gardenia Bussines Park, Jl. Kaca Piring No.129 Blk GH, Jember	-8.16513	113.68290	6	
+Makam Al Ghofilin	Jl. KH. Siddiq IV, Jember	-8.17636	113.69057	6	m
+Sekolah Dian Harapan - Jember	Lippo Plaza Jember	-8.16551	113.68672	6	
+Perumahan Tugu Bungur Asri	Gg. Tugu, Jember	-8.16262	113.69746	6	
+Masjid Al Hoirot	Jalan HOS Cokroaminoto, Jember	-8.17424	113.69289	6	m
+Madrasah Aliyah Ashri	Jalan KH Siddiq 82, Jember	-8.17730	113.69337	6	
+Bursa Hp Nokia	Jl. Sultan Agung, Jember	-8.17128	113.69685	6	
+Rabbani Jember	Jl. Sultan Agung No.35, Jember	-8.17008	113.69946	6	
+Depot Mirasa	Jl. Sultan Agung Gg. 3 No.47, Jember	-8.16934	113.69963	6	f
+Panti Asuhan Yabappenatim	IV 125, Jl. Kaca Piring, Jember	-8.16418	113.68447	6	
+Fran’s Hotel and Tourism Academy	Jalan WR Supratman 20, Jember	-8.17746	113.69931	6	
+Masjid Al-Ikhwan	Jl. Trunojoyo, Jember	-8.17558	113.69540	6	m
+Game Fantasia Jember	Jalan Trunojoyo & Jalan Hayam Wuruk, Jember	-8.17398	113.69041	6	
+Kantor PT Jasa Raharja Perwakilan Jember	Jalan Gajahmada 303, Jember	-8.17806	113.68005	6	
+Tirta Pandalungan	Jl. Trunojoyo No.73, Jember	-8.17548	113.69998	6	a
+naavagreen glow & aesthetic clinic jember	Ruko Talangsari Blok B-3 dan B-5 Jl. KH. Wahid Hasyim, Talan	-8.17782	113.69376	6	
+Kedai bebek mbeling jember	Jalan Gajah Mada 46, Jember	-8.17329	113.69027	6	c
+Perum Green Tegal Residence	Jalan Dokter Sutomo 22, Jember	-8.17725	113.69559	6	
+Pasar Burung Sawahan	Jl. Jenderal Gatot Subroto IV, Jember	-8.17277	113.69927	6	
+Kebbut Aneka Penyetan & Bebek Goreng	Jalan Gajah Mada, Jember	-8.17623	113.68391	6	f
+Tukang Emas SS	Jl. Sultan Agung No.112-114, Jember	-8.17073	113.69744	6	
+Bank BRI Gajah Mada	Jl. Gajah Mada No.185, Jember	-8.17550	113.68520	6	a
+Jihan Hotspot	Jalan Sultan Agung V No.69-A, Jember	-8.16847	113.69929	6	
+SDN Gebang 02	Jl. Teratai No.47, Jember	-8.16813	113.68105	6	
+Lukman Honda Motor Jember	jl. Diponegoro no kav 42-45 ruko mutiara plaza.tembaan, Kepa	-8.17522	113.69756	6	
+mienyemek_pakder	danau toba, Jember	-8.17687	113.69804	6	f
+16H Fitness Jember	Sebelah Hupppy Puppy, Gajah Mada Square B-7, Jember	-8.17693	113.68285	6	
+Telkomsel Jember	Jalan Gatot Subroto 43, Jember	-8.17277	113.69975	6	
+Angsle Bu Sugeng	Jalan HOS Cokroaminoto, Jember	-8.17422	113.69219	6	f
+Alfamart	Jalan Kaca Piring, Jember	-8.16663	113.68702	6	s
+Madrasah ASHRI Jember	Jl. KH Shiddiq, Jember	-8.17891	113.69276	6	
+Araya Digital Photo Service and Printing	Jalan Trunojoyo 98, Jember	-8.17485	113.69936	6	
+Wina Burger & Ice Cream	Jalan Diponegoro, Jember	-8.17264	113.69786	6	f
+STAI Al-Qodiri	Jalan Manggrar 139, Jember	-8.16024	113.69296	6	
+TK-TPQ Ar Rasyid	Jl. KH Wachid Hasyim Gg. 10 No.62, Jember	-8.17822	113.69691	6	
+Kantor DPC PPP Jember	Jember	-8.17123	113.68750	6	
+Masjid Al-Muttaqiin	Jl. KH Shiddiq Lingkungan Talangsari No.15, Jember	-8.17777	113.69328	6	m
+London Beauty Centre, Jember	Jalan A. Yani, Jember	-8.17482	113.68240	6	
+Soto Ayam Lamongan	Jl. Gajah Mada No.92, Jember	-8.17338	113.68948	6	f
+Kacang Ijo Pak Nor	Jalan Trunojoyo 3, Jember	-8.17538	113.69650	6	c
+SMP Islam Riyadlus Sholihien	Jalan Melati 5, Jember	-8.17107	113.68771	6	
+Kimicufishfarm	jln pbsudirman XIV, Jember	-8.16485	113.69630	6	f
+J&T Cargo Gajah Mada Jember	Jl. Gajah Mada No.88, Jember	-8.17331	113.68955	6	
+Myrepublic Jember	Jalan Gajah Mada 7, Jember	-8.16743	113.68985	6	
+PT. RIFKI KOPI Sejahtera	Jember	-8.17643	113.69086	6	
+PPTQ Raden Rahmat	Jalan Raden Rahmat 2, Jember	-8.17918	113.69123	6	
+Masjid Al-Muttaqin Kebonsari	Jember	-8.17400	113.69958	6	m
+Plasa Telkom Jember	Jalan Gajah Mada 182, Jember	-8.17469	113.68590	6	
+SMP 01 Islam Jember	Jl. KH Shiddiq No.43/200, Jember	-8.17619	113.69340	6	
+Apotik Bima 5	Jl. Gajah Mada No.120, Jember	-8.17570	113.68470	6	h
+Silver Aquatic	Gang 2, Jember	-8.16521	113.68310	6	
+Berkah Dalem	Jalan Samanhudi 14, Jember	-8.17213	113.69604	6	
+Cincinlamaranjember	Jalan Gajah Mada 80, Jember	-8.17271	113.69028	6	
+Pusat Oleh-oleh Khas Jember	unit layanan pelanggan (ULP, Jl. Trunojoyo No.88, Jember	-8.17550	113.69920	6	
+Cupang Jaya	Jember	-8.16244	113.69495	6	f
+BKBI " KIMAS STEEL " Baja Ringan Jember Telp. 0331-413009	Jalan Jayanegara 25, Jember	-8.17706	113.68565	6	
+Dewald Cafe	Jl. KH Wachid Hasyim Depan SMPN 12 No.7, Jember	-8.17788	113.69983	6	f
+Istana Optikal	Jl. Sultan Agung No.182, Jember	-8.17143	113.69534	6	
+Taman Pendidikan Al-Quran As-shobirin unit 462	Jl. Manggar Va, Jember	-8.16230	113.69300	6	
+Persada Jaya	Jalan Manggar 36, Jember	-8.16612	113.69312	6	
+Istana Honda Mobil Jember	Jalan Gajah Mada 187, Jember	-8.17634	113.68320	6	
+Roda Jaya Toko	Jalan Gajah Mada 91, Jember	-8.17312	113.69083	6	
+dr. Jimmy Rachmat Gunawan	Jl. Melati No.178A, Jember	-8.17282	113.68903	6	h
+TEABREAK_jember	Jalan Gajah Mada 106, Jember	-8.17646	113.68323	6	c
+Kantor GCI Jember	Jl. Kenanga No.144, Jember	-8.16780	113.69092	6	f
+Bpr Wutama Artha Jaya	Ruko Gajah Mada Square, Jember	-8.17683	113.68324	6	a
+Alfamart Kenanga Jember	Jl. Kenanga No.142, Jember	-8.16803	113.69145	6	s
+Mini Hospital	Jalan Jayanegara, Jember	-8.17959	113.68520	6	
+Bamboo Sport	Jl. Kaca Piring No.10, Jember	-8.16746	113.68964	6	
+Warung Cak Gendon	Depan Telkom Jl. HOS Cokroaminoto, Jember	-8.17435	113.69349	6	f
+Jompo Salon	Jalan Sultan Agung 145, Jember	-8.16968	113.69992	6	
+Nina Beauty Center	Jl. KH Wachid Hasyim No.25-27, Jember	-8.17878	113.69564	6	
+RA MAN 2	Jalan Manggar 82, Jember	-8.16204	113.69310	6	
+Davi Sofa	Jl. Kaca Piring 4 no a02, Jember	-8.16269	113.68455	6	
+YND Skincare	YND AESTHETIC CLINIC, Jember	-8.16877	113.69373	6	
+PP Bustanu Ussyaqil Qur'an - BUQ Gang Sunan Bonang Talangsari Jember	Jember	-8.17614	113.69058	6	
+Dum Dum Thai Drinks_Jember	Azko Lippo Plaza Jember, Jalan Gajah Mada 106	-8.17286	113.69101	6	
+GOR Kertabumi	Jl. Patimura, Jember	-8.17860	113.68679	6	
+oxynet.id	Jalan Gajah Mada 187, Jember	-8.17380	113.68839	6	
+Cititex.Jember	Jl. KH Wachid Hasyim, Kelurahan Jember Kidu, Jember Kidul, K	-8.17643	113.69086	6	
+Rambo 1 Sports	Jl. Kaca Piring No.3, Jember	-8.16723	113.68980	6	
+Sedulur Pancing	Jember	-8.17696	113.68826	6	
+Eiger Adventure Store	Jl. Gajah Mada No.106, Jember	-8.17357	113.68800	6	
+Hani Petshop	jln gatot subroto link pasar burung sawaan gang iv dekat hot	-8.17254	113.69963	6	
+Warung Rujak Bu. Am	Jl. Raden Patah VI No.93, Jember	-8.17999	113.69532	6	f
+NRP Property	Jl. KH Shidiq Ruko Talangsari Blok A.5, Jember	-8.17764	113.69358	6	
+Argaindo Property	Jl. KH Shidiq Ruko Talangsari Blok A.5, Jember	-8.17643	113.69086	6	
+Sate Pak Malud	Jl. Trunojoyo No.100, Jember	-8.17543	113.69981	6	f
+SD Negeri Jember Kidul 03	Jalan Gajah Mada, Jember	-8.17364	113.68961	6	
+GrosirAksesoris	Barat Pasar Tanjung 438-439, Jember	-8.17476	113.69483	6	
+Kedai Jiwo	Jl.Wahid Hasyim XVII Gang:5 No:4, Jember	-8.17820	113.69965	6	c
+RM. Eka Ria	Jalan Gajah Mada, Jember Kidul	-8.17194	113.69348	6	f
+BNI syariah kc mikro tanjung	Jalan Gajah Mada, Jember	-8.17722	113.68231	6	a
+AJT Jember	Jalan Gajah Mada 128, Jember	-8.17589	113.68439	6	
+Pattimura MART	Jember	-8.17184	113.68506	6	s
+Pondok Pesantren PPI Zainab Siddiq	Jl. KH Shiddiq No.30, Jember	-8.17613	113.69400	6	
+Dum Dum Thai Drinks_Jember	Azko Lippo Plaza Jember, Jalan Gajah Mada 106	-8.17421	113.68796	6	
+SM Trans Jember Tour & Travel	Jalan Kaca Piring III 2, Jember	-8.17046	113.68146	6	
+Ustadz Dr. Syafiq Riza Basalamah M.A	Perumahan Rabbani Residence D13 Jember	-8.17643	113.69086	6	
+Travel Jember, IDAMAN tour and trevel	Lingkungan, Jl Bungur XVIII No.rt02rw17, Jember	-8.16473	113.69506	6	
+OPPO STORE Argopuro	Jalan Gajah Mada 269, Jember	-8.17694	113.68246	6	
+Patranusa Tour and Travel	Jalan HOS Cokroaminoto ii/45, Jember	-8.17420	113.69234	5	
+Yayasan Matahariku	VMH6+MJJ Gendir KARANGPRING Kec.Sukorambi Kabupaten Jember 6	-8.16741	113.68855	5	
+Maticclinic	Jember	-8.17643	113.69086	5	
+Tata Suzuki Jember	Jalan Gajah Mada 18, Jember	-8.17504	113.68607	5	
+Dreamer sofa Jember	Jl. Kaca piring, Jember	-8.16269	113.68455	5	
+STMJ Depan Toko Mas Asli	Jalan Sultan Agung 150, Jember	-8.17110	113.69653	5	f
+Ma'had Al-Choliq	Jl. Melati III No.01, Jember	-8.17198	113.68863	5	
+Alvin Yamaha	Jalan Trunojoyo 116, Jember	-8.17536	113.69780	5	
+Solid HSC Jember	Jalan Melati ii/49, Jember	-8.17076	113.68938	5	
+Mess PTPN XII	Jl. Gajah Mada No.76, Jember	-8.17298	113.69056	5	
+Depot Ayam Goreng Talangsari	Jl. KH Shiddiq No.127, Jember	-8.17732	113.69369	5	f
+idaman tour and trevel	Jalan Bungur 1, Jember	-8.16237	113.69649	5	
+idaman tour and trevel	Jalan Bungur 1, Jember	-8.16473	113.69506	5	
+Warung Lalapan Sajiku	Jl. Gajah Mada, Jember	-8.17754	113.68082	5	f
+Pondok Pesantren Sunan Drajat	JL. HOS Cokrominoto, Tanggul, Jember	-8.17483	113.69199	5	
+Wahana Ottomitra Multiartha	Jalan KH Siddiq Agraria, Jember	-8.17562	113.69418	5	
+TK Kartini	Jalan HOS Cokroaminoto I, Blok VIII/97, Jember	-8.17432	113.69303	5	
+Azhril Sales Yamaha Trunojoyo	QMWW+WQ7, Muktisari, Tegal Besar, Kec. Kaliwates, Kabupaten 	-8.17573	113.69769	5	
+Lapangan Kelurahan Gebang Jember	Gebang Timur Gebang Patrang, Jember	-8.16796	113.68202	5	
+Multicom Jember	Jalan Tugu Kavling 4 Blok J No. 19, Jember	-8.16153	113.69769	5	
+SMK Negeri 3 jember	Jember	-8.16247	113.69509	5	
+ACC Jember	Gajah Mada Square, Jember	-8.17711	113.68237	5	a
+Nasi Jagung Mbak Halimah	Jl. Dr. Sutomo, Jember	-8.17639	113.69601	5	f
+Antosa House Specialist	JL. Kertajaya II, Jember	-8.17632	113.68851	5	
+Gebang Jember	gebang, Jember. Jawa Timur	-8.16156	113.69324	5	
+Gebang Jember	gebang, Jember. Jawa Timur	-8.16777	113.69131	5	
+Delia_home	Jalan Kahuripan 3, Jember	-8.17632	113.68851	5	
+SMK Riyadlus Sholihien	Jalan Melati 10, Jember	-8.16984	113.68774	5	
+Masjid Az-Zahra	Jl. Diponegoro No.87, Jember	-8.17319	113.69794	5	m
+Koperasi Utama Bhakti Consultan	Jalan Wahid Hasyim 62, Jember	-8.17829	113.69832	5	
+Jaya Makmur Plastic Jember	Jalan Sultan Agung 36, Jember	-8.16955	113.69942	5	
+JAF Parfums Diponegoro	Jl. Diponegoro No.08, Jember	-8.17091	113.69789	5	
+Kantor Kepala Pertanahan Kabupaten Jember	Jember	-8.17592	113.69428	5	
+Maqbaroh KH. Farouq Muhammad	Jember	-8.17051	113.68768	5	
+PT Columbia Perdana Cabang Jember	Jalan Gajah Mada 46, Jember	-8.17329	113.69027	5	
+Metro Variasi Jember	Jl. Gajah Mada No.24, Jember	-8.17197	113.69386	5	
+Toko Spare Part Mobil	Jalan Sultan Agung 92, Jember	-8.17054	113.69765	5	
+Sumber Alam	Jl. Trunojoyo No.156, Jember	-8.17538	113.69623	5	
+Bibit Cabe Jamu Super - Mahakam Farm	Mahakam Farm, Jl. Manggar XI, Kel. Gebang, Kec. Patrang, Jem	-8.16176	113.69312	5	
+Baraka Express Agency	Jl. Samanhudi No.106, Jember	-8.17416	113.69488	5	
+Rembangan	68131, Jember, Indonesia	-8.17643	113.69086	5	
+Distributor Utama SR12 Herbal Skincare	Jl Bungur Perumahan Tugu Bungur Asri 1 Blok A.2, Jember	-8.16229	113.69650	5	
+Bakul Mobil Jember	Jalan Teratai 14, Jember	-8.16564	113.68108	5	
+Griya Jawa Spa&Embroidery Art	Jalan Manggar 7, Jember	-8.16824	113.69289	5	
+Soto Ayam Kampung Pak Mamat	Jl. Sultan Agung II, Jember	-8.17040	113.69797	5	f
+Mitsubishi dipo jember	JL. GAJAH MADA KALIWATES JEMBER	-8.17297	113.69106	5	
+Gedung Serba Guna Bank Indonesia	Jember	-8.17517	113.69053	5	
+Omah Murai Batu	Jl. Kenanga XII, Jember	-8.16762	113.69115	5	
+Jembatan Penyebrangan Jompo	Jalan Raya Sultan Agung, Jember	-8.17494	113.69986	5	
+Jaya Utama Toko	Jalan Dr Wahidin Sudirohusodo 60, Probolinggo Kota	-8.17376	113.69626	5	
+Toko Mas Asli	Jember	-8.17115	113.69660	5	
+Gajad Mada Square	Jalan Gajah Mada, Jember	-8.17693	113.68281	5	s
+Java 21 Kitchen - Jember	Jember Roxy Square	-8.17662	113.69006	5	f
+The Coffee Shop	Gajah Mada Square, Jember	-8.17736	113.68311	5	c
+Winda's English Course	Jl. KH Wachid Hasyim No.38, RT.02/RW.05, Jember	-8.17866	113.69615	5	
+Apotik Waluyo	Jl. Sultan Agung, Jember	-8.16932	113.69994	5	h
+Karangan bunga di jember 24 jam	jl. nusa indah jember	-8.17600	113.69910	5	
+tm.duanaga	Jl. Samanhudi, Jember	-8.17482	113.69495	5	
+Suzuki MOTOR Jember	Jalan Gajah Mada 159, Jember	-8.17586	113.68507	5	
+Pasar Loak Blok M	Jember	-8.17309	113.69700	5	
+Pesantren and TPQ Buah	Jl. Kaca Piring 1 No.40, Jember	-8.16718	113.68534	5	
+TPQ BUAH	Jalan Kaca Piring 40, Jember	-8.16688	113.68748	5	
+Pastel Jatiroto Cik Lien	National Rte 3, Jember	-8.17217	113.69398	5	f
+Roti Vincii	Jalan Sultan Agung 85, Jember	-8.17050	113.69817	5	f
+Soto Daging Suroboyo Cak Sugeng R	Jl. Gajah Mada No.37, Jember	-8.17234	113.69346	5	f
+Fendi	Pasar Tanjung Jember JL Saman Hudi No.442 Blok L12	-8.17402	113.69509	5	
+jayahalimsakti	Jalan Sultan Agung 202, Jember	-8.17138	113.69537	5	
+jayahalimsakti	Jalan Sultan Agung 202, Jember	-8.17312	113.69082	5	
+Hega'S Wana	Jalan Sultan Agung 64, Jember	-8.17001	113.69855	5	
+Gadai Bpkb Motor Jember	Jalan Diponegoro 33, Jember	-8.17441	113.69798	5	
+STEEL METAL COnstructions	jln Daeng Bilal No:36 Jember	-8.17547	113.68852	5	
+PT. Bukan Sekadar Air - Bukadir	Jalan Kasuari 48, Jember	-8.16417	113.68616	5	
+Bank Perkreditan Rakyat Cinde Wilis	Jalan P. Diponegoro 67, Jember	-8.17298	113.69814	5	a
+Sweet And Tasty Street Food	Jember	-8.16488	113.69563	5	c
+Shopping	Jl. Diponegoro No.66, Jember	-8.17382	113.69762	5	s
+Pondok Pesantren Nuris Salafiyyah	Jember	-8.17372	113.69897	5	
+Argopuro Karya Kencana Utama	Jalan Gajah Mada 391, Jember	-8.17203	113.69264	5	
+Sherly Sulamalis & Salon	Jl. Sentot Prawirodirdjo, Jember	-8.17993	113.68127	5	
+PT. Maju Pesat Barokah	Jl. Teratai No.12-14 47 A, kav, Jember	-8.16864	113.68111	5	
+PUTRA TUNGGAL Souvenir	Jember	-8.17998	113.69174	5	s
+Masjid Roudlotul Muhlisin II	Jember	-8.17066	113.69674	5	m
+Miniso	Jember	-8.17389	113.68786	5	
+PT Rolas Nusantara Medika	Jalan Gajah Mada 15, Jember	-8.17336	113.69016	5	h
+BJTex Toko Kain Kiloan	Jl. KH Wachid Hasyim No.48, Jember	-8.17837	113.69750	5	
+PindaNesia	Jember	-8.17378	113.68883	5	f
+Selma Hijab Fashion Muslim	Jalan Wahid Hasyim 2, Jember	-8.17820	113.69941	5	
+Masjid Al Qadiri	Gebang Poreng, Jember	-8.16030	113.68894	5	m
+Mitsubishi dipo jember	JL. GAJAH MADA KALIWATES JEMBER	-8.17643	113.69086	5	
+Astra Credit Companies	Jalan Gajah Mada 187, Jember	-8.17757	113.68330	5	
+SDN Jember Kidul 02	Jl. Gajah Mada Gg. 13 No.2, Jember	-8.17380	113.68985	5	
+Herudin Honda Jember	Jalan Gajah Mada 187, Jember	-8.17634	113.68320	5	
+Toko Emas Ramayana	Jember	-8.17095	113.69736	5	
+Toko Kedelai Agus Salim	Jl. Manggar No.48, Jember	-8.16515	113.69306	5	f
+PO Sinar Jaya Jember	Loket terminal tawang alun jember	-8.17765	113.69612	5	
+Latsanprada	Jalan Panjaitan 2, Jember	-8.17696	113.68826	5	
+Fendi Honda Jaya Abadi Motor Jember	Jalan Sultan Agung 202, Jember	-8.17402	113.69509	5	
+Mesjid Al Barokah	JL.Diponegoro, Jember	-8.17668	113.69942	5	m
+Smpn 2 Tempurejo	Jember	-8.17032	113.69804	5	
+Bag Kesra Pemkab Jember	Jalan Sudarman, Jember	-8.17214	113.69971	5	
+Jember Elzatta Gallery 2	Jl. KH Shiddiq, Jember	-8.17506	113.69445	5	
+Kita Yamaha	Jalan Trunojoyo 116, Jember	-8.17536	113.69780	5	
+Selaksa_ceritastudio	Jember	-8.17643	113.69086	5	
+EKA Andriantini NASA Jember	Jember	-8.16190	113.68204	5	
+EKA Andriantini NASA Jember	Jember	-8.16050	113.68029	5	
+Sales Chery Jember	Jalan Gajah Mada 183, Jember	-8.17611	113.68462	5	
+Sukses Selalu Logistik - Global, Agen Jember Kota	Jalan Kertanegara I 17, Jember	-8.17545	113.68879	5	
+Oleng Sibutong Pemandian	Jalan Teratai 11, Jember	-8.16602	113.68114	5	
+Liana Butik	Jl. Trunojoyo No.101, Jember	-8.17549	113.69809	5	
+Toko Kelontong Aspan	Jl. HOS Cokroaminoto No.5, Jember	-8.17414	113.69295	5	
+Tanjung Papuma	Ds. Sabrang, Jember	-8.17590	113.68497	5	
+Pasar Burung Jaya	Jalan Gatot Subroto, Jember	-8.17284	113.69935	5	
+Telkom Jember	Jalan HOS Cokroaminoto 25, Jember	-8.17483	113.69342	5	
+Nick Customz	Jalan Kaca Piring No.1. no79, Jember	-8.16790	113.68485	5	
+Gedung 3 FKIP Unej	Jember	-8.17629	113.69408	5	
+Marlin Optik	Jalan Raya Sultan Agung 183-185, Jember	-8.16979	113.69972	5	
+Toko Yitno	Jl. Sultan Agung No.109, Jember	-8.17091	113.69704	5	f
+Pasar Gebang Tengah	Jember	-8.16546	113.68453	5	f
+Bakso Pak Nik	Wahid Hasyim GNI, Jember	-8.17819	113.69556	5	f
+Sumber Alam Toko	Kp Telaga Sari 62, Jember	-8.17600	113.69456	5	
+Oto Multiartha PT	JL. Pangeran Diponegoro No.Kavling 35, Jember	-8.17466	113.69749	5	
+Apotek Buana Farma	Jl. Trunojoyo Jl. Kauman No.81, Jember	-8.17546	113.69957	5	h
+Sumber Kasih	Jalan Diponegoro 37, Jember	-8.17246	113.69820	5	h
+Pangkas Rambut Ijo	Jember	-8.17018	113.69475	5	
+Erafone Lippo Plaza Jember	Lippo Plaza, Jl. Gajah Mada No.106 Lt 1F, Jember	-8.17385	113.68778	5	
+Alex Barber Shop	Jl. Dr. Sutomo No.23, Jember	-8.17737	113.69579	5	
+MA Riyadlus Sholihien	Jember	-8.16996	113.68736	5	
+Sop Ayam Pecok Tellu	Jl. Gajah Mada No.159, Jember	-8.17583	113.68508	5	f
+Manggar Cluster	Jl. Manggar No.62, Jember	-8.16388	113.69305	5	
+Warkop Blok M	Gg. 6, Jember	-8.17296	113.69702	5	c
+ATM Mandiri	Jl. Gajah Mada, Jember	-8.17650	113.68302	4	a
+Mokko factory jember	Azko Lippo Plaza Jember, Jalan Gajah Mada 106	-8.17286	113.69101	4	f
+Bakmie Faiza	Jl. Manggar 4 No.34, Jember	-8.16641	113.69488	4	f
+Vincii Bakery	Jl. Diponegoro No.17, Jember	-8.17103	113.69813	4	f
+Asih Bridal' Nsalon	Jalan Melati 122, Jember	-8.17076	113.68938	4	
+Lapangan Talangsari Jember	Jalan KH Shiddiq, Jember	-8.17569	113.69520	4	f
+Toko Tape Surya	Jalan Gajah Mada, Jember	-8.17348	113.68994	4	
+Pondok Pesantren Al-Fitriyah Salafiyah	Jember	-8.16205	113.69067	4	
+Kost & Toko Tiga Putra	Jl. Sunan Bonang Kel No.46, Jember	-8.17990	113.68877	4	f
+Dahlia Cell	Jl. Kenanga No.22, Jember	-8.17091	113.69495	4	
+Pasar Buah Gebang	Jl. Melati X No.54, Jember	-8.16792	113.69032	4	f
+Pemakaman Islam Pesarean Tri Warga	Jember	-8.16688	113.68939	4	
+Gebang Jaya	Jalan Kaca Piring 32, Jember	-8.16673	113.68846	4	
+Oleh-oleh Podomoro	Jalan Gajah Mada 191, Jember	-8.17319	113.69057	4	
+Nusa Indah Aquarium	Jl. Kenanga No.2, Jember	-8.17158	113.69518	4	
+Mentari Cell	Golden Cell, Jalan Diponegoro 10, Jember	-8.17396	113.69767	4	
+Zoya Jember	Jl. Diponegoro, Jember	-8.17267	113.69785	4	
+Bima Hotel	Jalan Gajah Mada 50, Jember	-8.17718	113.68213	4	
+Sate Ayam Bangsalsari	Jl. Melati No.69, Jember	-8.16849	113.68992	4	f
+PTPN XII Kantor Perwakilan Jember	Jl. Gajah Mada No.249, Jember	-8.17453	113.68786	4	
+Toko Swan 2	Jl. Diponegoro No.81, Jember	-8.17399	113.69787	4	
+Sumber Kasih Dept Store	Jalan P Diponegoro 23, Jember	-8.17325	113.69762	4	
+Meow Petshop	Jl. Sentot Prawirodirdjo, Jember	-8.17965	113.68078	4	
+Sumini	"Pasar Gebang Lantai Bawah A.8B, JL Melati, No. 20", Jember	-8.16745	113.68993	4	f
+Inul vista karaoke keluarga	Jalan gajah mada, Jember	-8.17354	113.69277	4	
+Sablon Oemar Bakri	Jl. Trunojoyo VI No.75, Jember	-8.17457	113.69951	4	
+Redz Barbershop	Jl. Diponegoro Gg. 1, Jember	-8.17077	113.69820	4	
+Rumah Quran At Taqwa	Jl. Sultan Agung No.Gang 5, Jember	-8.16912	113.69926	4	m
+Gado Gado Cak Min	Jl. Kerta Negara, Jember	-8.17434	113.68839	4	f
+Apotik BIMA	Jalan Letjen Suprapto, Jember	-8.17144	113.69791	4	h
+Modes Galaxy	Jl. KH Wachid Hasyim No.23, Jember	-8.17852	113.69755	4	
+Union Motor	Jl. Sultan Agung No.94, Jember	-8.17072	113.69746	4	
+Pemakaman Umum	Jember	-8.16994	113.68977	4	
+Rujak Cingur Bu Juana	Jl. Dr. Sutomo No.10 No.1, Jember	-8.17778	113.69530	4	f
+Mutiara Laundry	Jember	-8.17425	113.69718	4	
+Istana Boneka	Jalan Jayanegara 10, Jember	-8.17800	113.68544	4	
+Parcel Jember	Unnamed Road, Jember	-8.16399	113.68793	4	
+Toko Pesantren	Pasar Tanjung, Kepatihan, Kaliwates, Jember	-8.17306	113.69553	4	
+Kalimantan Bengkel	Jl. Gajah Mada No.4, Jember	-8.17167	113.69490	4	
+SMP Negeri 12 Jember	Jl. KH Wachid Hasyim, Jember	-8.17774	113.69963	4	
+Ayam Bakar Waroeng Kampoeng	Jl. Kartanegara II No.35, Jember	-8.17574	113.68739	4	f
+Pratama Elektronik	Jl. Sultan Agung No.58, Jember	-8.16983	113.69896	4	
+Toko Jawa Timur	Jalan Melati 81, Jember	-8.17072	113.68938	4	f
+Awan TimS	Erafone, Jalan Gajah Mada 106, Jember	-8.17419	113.68797	4	f
+Apotek Gebang Pratama	Jl. Manggar No.48, Jember	-8.16509	113.69305	4	h
+Ajib Cell	Jl. Kenanga, Jember	-8.17129	113.69497	4	
+Elly Herawati Sutedjo	Jl. Gajah Mada No.81, Jember	-8.17282	113.69186	4	
+Masjid Quba	Jember	-8.16304	113.69286	4	m
+Sun Xavier	Kantor Properti Xavier marks Arundaya, JL KH Wahid Hasyim Ru, Jember	-8.17861	113.69532	4	
+Karangan Bunga Jember Ananda Florist	Jl. Melati IV Gg. PHB No.85, Jember	-8.17057	113.69024	4	
+Aula PTPN XII	Jalan Kertanegara, Jember	-8.17502	113.68793	4	
+Al-Qodiri 1 Jember	Jalan Manggar 139, Jember	-8.16176	113.69312	4	
+STIMIC Ecomtech Jember	Perum Jl. Griya Gebang Permai No.13 Blok. F, Jember	-8.16443	113.68810	4	
+Mie Ibu Kota Cak Yud Sw	Jl. Gajah Mada No.55, Jember	-8.17283	113.69160	4	f
+Musholla Al Ishlah	Jl. Manggar 4, Jember	-8.16557	113.69452	4	m
+Suara Akbar PT Radio	Jalan Trunojoyo 56, Jember	-8.17521	113.69893	4	
+Evi Bridal Jember	Jl. Kenanga No.47, Jember	-8.16939	113.69430	4	
+Mokko factory jember	Jaf Parfum S Lippo, Jalan Gajah Mada 106, Jember	-8.17383	113.68772	4	f
+Mayang Collection Jember	Jl. Untung Suropati selatan matahari johar plaza No.2, Jember	-8.17373	113.69733	4	
+TK Siswa Budhi	Jalan Melati II/56,Jemberkidul,Kaliwates	-8.17225	113.68889	4	
+Travel Jember Juanda Surabaya Malang	Jl. Manggar No.04, Jember	-8.16836	113.69313	4	
+MPM Motor	Jalan Diponegoro Kav. 42-45, Jember	-8.17308	113.69588	4	
+Said's Roti	Jl. Dr. Sutomo No.28, Jember	-8.17790	113.69534	4	f
+Krisbow	Jalan Trunojoyo 74, Jember	-8.17522	113.69942	4	
+Mitra Pinasthika Mustika	Komplek Pertokoan Mutiara Plaza, Jl. Diponegoro No.42-45, Jember	-8.17458	113.69745	4	
+Pabrik Kelapa Sawit Nusantara XII Kebun Silosanen	Jalan Gajahmada 249, Jember	-8.17082	113.69627	4	f
+DMJ	Jalan Trunojoyo 87, Jember	-8.17561	113.69899	4	
+Sate dan iga babi the Kertanegara	Jl. Kertanegara I No.49, Jember	-8.17552	113.68900	4	f
+Amanda Brownies Kukus	Jalan Gajah Mada, Jember	-8.17598	113.69547	4	a
+PTPN XII Kebun Kotta Blater	Jalan Gajah Mada 249, Jember	-8.17090	113.69659	4	
+promo mobil suzuki jember	Jalan Gajah Mada 18, Jember	-8.17504	113.68607	4	
+Galery Cantik Jember	Gebang, Jl. Melati V No.39, Jember	-8.17133	113.68914	4	
+PT BFI Finance Cabang Jember	Jl. Diponegoro, Jember	-8.17172	113.69794	4	
+RS. Lippo Jember	Jl. Gajah Mada, Jember	-8.17418	113.68779	4	h
+Bluder kertanegara	Jl. Kertanegara IX No.5, Jember	-8.17820	113.68857	4	f
+Lontong Kupang	Jalan Jenderal A Yani, Jember	-8.17399	113.69850	4	f
+Sociolla Lippo Plaza Jember	Lippo Plaza Jember, Jl. Gajah Mada No.104 Lt GF	-8.17378	113.68798	4	
+Henny's Catering	Jl. Fatahilah No.35, Jember	-8.17153	113.69939	4	f
+Toko Buku Anda (Toko Kenangan)	Jl. Trunojoyo No.165, Jember	-8.17527	113.69471	4	
+Syam Modelling School	Jalan Dr Soetomo XIII 48,Kepatihan,Kaliwates, Jember	-8.17675	113.69556	4	
+Arjuna Motor	Jalan P Diponegoro 107, Jember	-8.17289	113.69804	4	
+Pondok Pesantren Fatahillah	Jl. Kaca Piring III No.12, Jember	-8.16623	113.68425	4	
+Royal Food	Jl. Fatahilah No.27, Jember	-8.17126	113.69949	4	f
+Linkrafin	Jalan Kenanga 6, Jember	-8.17125	113.69511	4	
+Pujasera Masjid Roudhatul Muchlisin	Jember	-8.17756	113.68184	4	f
+Gereja GBT “Kristus Hidup”	Jl. Diponegoro, Jember	-8.17478	113.69773	4	m
+JP Farm	Perumahan Bumi Este Muktisari KK no.17, Jember	-8.17662	113.69006	4	
+Toko Madjoe Mapan	Jl. Melati, Jember	-8.16831	113.68992	4	f
+Warung Bebek Purnama	Unnamed Road Jl. KH Shiddiq No.17, Jember	-8.17848	113.69312	4	f
+Bakso dan Mie Move On	Jl. KH Wachid Hasyim No.60, Jember	-8.17923	113.69721	4	f
+Nasi Uduk Monas	Jalan Gajah Mada, Jember	-8.17209	113.69373	4	f
+Multindo Auto Finance. PT	Jalan Dharmawangsa 30, Jember	-8.17762	113.69611	4	
+Marisa Bridal	Jl. KH Shiddiq No.2, Jember	-8.17572	113.69424	4	
+BPR Mitra Jaya Mandiri. PT	Jalan Diponegoro 98, Jember	-8.17194	113.69755	4	a
+Soto Ayam Kampung Cak Taman	Jl. Sultan Agung Gg. V, Jember	-8.16959	113.69941	4	f
+Sociolla Jember	Jalan Gajah Mada 106, Jember	-8.17398	113.68790	4	
+Depot Multi Nikmat	Jl. Gajah Mada No.93, Jember	-8.17288	113.69157	4	f
+Promo harga toyota jember	Jalan Gajah Mada 46, Jember	-8.17329	113.69027	4	
+Duta Anggada Inti Karya	Jalan Pangeran Diponegoro 66, Pertokoan Johar Plaza Blok B/1, Jember	-8.17301	113.69721	4	
+RA Terpadu Bustanul Ulum	Jember	-8.16657	113.68522	4	
+Kantin GAMA Bu Kiki	Unnamed Road, Jember	-8.17435	113.68698	4	f
+Fms beauty id	Jalan Kaca Piring 18, Jember	-8.16734	113.68920	4	
+Toko Roti Wina	Jl. Diponegoro No.47, Jember	-8.17252	113.69803	4	f
+Praktik drg. Didik, sp.orto	Dr. Soetomo St, Jember	-8.17630	113.69878	4	
+Warung Arpen	Jl. Dr. Sutomo Jl. Dr. Sutomo XII No.11, Jember	-8.17812	113.69517	4	c
+Pojok Sari Meubel	Jl. KH Shiddiq, Jember	-8.17522	113.69464	4	
+Mebel melati	Jl. Samanhudi No.43, Jember	-8.17253	113.69609	4	
+Barometer	Jalan Trunojoyo 46, Jember	-8.17527	113.69962	4	
+Drg. Hj. Mevie Vitta Devi	Jl. Kaca Piring No.47, Jember	-8.16650	113.68677	4	h
+Mayos	Jl. Gajah Mada No.106, Jember	-8.17377	113.68813	4	f
+Bata Toko Sepatu	Johar Plaza, Jl P Diponegoro Indonesia No.8400 A-7, Jember	-8.17295	113.69784	4	
+Hirahita studio	Tugu kavling AA4, Gg. Tugu, Jember	-8.16293	113.69655	4	
+Lapangan Talangsari	Jl. KH Shiddiq, Jember	-8.17668	113.69434	4	
+Madrasah Miftahul Ulum Cantikan	Jalan KH Wachid Hasyim, Jl. Jenderal Ahmad Yani VI Jl. Kauma, Jember	-8.17767	113.69768	4	
+Pondok Pesantren Darur Rosyad	Jalan Teratai VI/88, Jember	-8.16783	113.68003	4	
+Metal Foto UD	Jalan Diponegoro 75, Jember	-8.17354	113.69788	4	
+Kartika Gorden	Jl. Jend. Gatot Subroto No.65, Jember	-8.17217	113.69852	3	
+Gunung Raung	jember	-8.17632	113.68851	3	
+Realestate Jember	Jalan HOS Cokroaminoto 55, Jember	-8.17406	113.69189	3	
+Toko Saudara	Jl. Samanhudi, Jember	-8.17190	113.69641	3	
+Cui Mie Agus Ciliwung	Jalan Ciliwung, Jember	-8.17414	113.69978	3	f
+BEBEK SINJAY: Special Kremes & Sambel Pencit	Jalan Gajah Mada 9, Jember	-8.17182	113.69512	3	f
+Jayanegara	Jl. Jayanegara No.40, Jember	-8.17820	113.68554	3	f
+KSU BMT Al-Mawaddah Bangsalsari	Jl. Gatot Subroto No.47, Jember	-8.17255	113.69966	3	a
+Mess PTPN 12	Jalan Gajah Mada, Jember	-8.17263	113.69064	3	
+Jembatan Cokroaminoto	Jl. Mawar, Jember	-8.17433	113.69270	3	
+Madani Farma	Jalan Dr Wahidin 26, Jember	-8.17490	113.69569	3	h
+Ouip Laundry Chain	Jl. Trunojoyo No.127, Jember	-8.17550	113.69683	3	
+Eva Salon	Jalan Sultan Agung 177, Jember	-8.16942	113.69952	3	
+KSP Mitra Usaha	Jalan Gajah Mada 11, Jember	-8.17051	113.69698	3	
+SDN Gebang 05	Jember	-8.16811	113.68254	3	
+Sumber Redjeki Mobil Jember	Jalan Kaca Piring 6, Jember	-8.16753	113.68967	3	
+Souvenir Jember Area	Jl. Melati No.Gang 14, Jember	-8.16834	113.69082	3	
+Hijrah Pictures	Jl. Gajah Mada No.147, Jember	-8.17083	113.69229	3	
+Langgar Ar Rochman	Jalan P Diponegoro VII 40, Jember	-8.17325	113.69762	3	m
+My Kitchen Cafe	Jalan Samanhudi 5, Jember	-8.17174	113.69630	3	f
+Surya Abadi	Jalan Gajah Mada 174, Jember	-8.17185	113.69497	3	
+Toko Emas Diamond	Jl. Samanhudi No.37, Jember	-8.17227	113.69619	3	
+Viedy Cake	XII blok 2 no 33, Jl. Kenanga, Jember	-8.16725	113.69086	3	
+Yummy Coin Lippo Jember	Lippo Plaza Jember, Jl. Gajah Mada Lt.2F	-8.17389	113.68784	3	f
+Rumah kertanegara	Jl. Kartanegara II No.39a, Jember	-8.17571	113.68717	3	c
+Rejeki Cetak	Jalan Branjangan 36, Jember	-8.17604	113.68850	3	
+Zila Beauty 2	Surabaya \n, Jember	-8.17101	113.69978	3	
+IKMAS UIN KHAS Jember	Jl Mataram. UIN KHAS Jember	-8.17397	113.69505	3	
+Western Union	Indomaret T7AL, JL. Kaca Piring, No. 162, Jember	-8.16671	113.68855	3	a
+Panasonic Gobel Indonesia Service Center	Ruko Gajah Mada Square, Jl. Gajah Mada No.08 Blok A, Jember	-8.17703	113.68271	3	
+Cokro Motor	Jalan HOS Cokroaminoto, JEMBER, JAWA TIMUR	-8.17495	113.69415	3	
+Permata Swalayan	Jalan Trunojoyo, Jember	-8.17547	113.69943	3	
+Wisata Bedul	Jember	-8.17575	113.69041	3	
+Rumah Makan Rahayu	Jalan Gajah Mada 166, Jember	-8.17762	113.69236	3	f
+Heri Han Salon	Jalan Kenanga 61, Jember	-8.16847	113.69138	3	
+Cita Salon	Jalan Gajah Mada 225, Jember	-8.17194	113.69310	3	
+Rumah Makan Redjeki	Jalan Syamanhudi, Jember	-8.17446	113.69331	3	f
+Nasi Goreng Ibu Kota Cak Suyud	Jalan gajah mada, Jember	-8.17259	113.69254	3	f
+Bandar Nasgor	Jl. Gajah Mada No.245, Jember	-8.17783	113.68044	3	f
+Kedai Ana	Jl. Gajah Mada, Jember	-8.17221	113.69469	3	f
+Surya Transport	Jalan KH Samanhudi 21, Jember	-8.17309	113.69495	3	
+Linda Dinda Salon	Jl. Kenanga I No.70, Jember	-8.17103	113.69305	3	
+Gorilla Cafe	Jl. Kenanga No.132, Jember	-8.16828	113.69232	3	c
+Nasional Variasi Mobil	Jalan Hayam Wuruk 12A, Jember	-8.17453	113.68642	3	g
+Nasional Variasi Mobil	Jalan Hayam Wuruk 12A, Jember	-8.17275	113.69095	3	g
+D-Vision Photo & Videowork	No Jl. Bungur No.160, Jember	-8.16455	113.69375	3	
+CV. Bali Mahkota Gorden & Interior	Jalan Kenanga 58, Jember	-8.16978	113.69463	3	
+ONE JAYA aluminium jember	Jember	-8.17632	113.68851	3	
+Dunia Bengkel	Jalan Trunojoyo 130, Jember	-8.17525	113.69610	3	
+SMA Wiyata Mandala	Jalan Trunojoyo,Kepatihan,Kaliwates, Jember	-8.17538	113.69925	3	
+Nokia Care Center – Jember	Jalan Diponegoro 3, Jember	-8.17557	113.69698	3	
+Basuki Raya CV	Jalan Sempursari Krajan 5, Jember	-8.17288	113.69443	3	
+Surya Jaya Abadi	Jalan Kenanga 17, Jember	-8.16798	113.69213	3	
+Ahli Kunci Gajahmada Jember	Bank Central Asia, Jalan Gajah Mada 14, Jember	-8.16721	113.69279	3	
+Syailendra view	Jl. Teratai No.88a, Jember	-8.16838	113.68005	3	
+Jasaraharja Putera	Jalan Gajah Mada 303, Jember	-8.17076	113.69669	3	
+Kopi Dari Hati	Jl. Teratai No.27, Jember	-8.16629	113.68103	3	
+Toko Perhiasan Kancil Mas	Jember	-8.17093	113.69735	3	
+Golden Market	Jalan Trunojoyo 42, Jember	-8.17588	113.69701	3	f
+Yayasan Amirul Amin	Jl. Melati 2 No.80, Jember	-8.17355	113.68904	3	
+Warung Makan Murah Mbak Lis	Unnamed Road Jl. KH Shiddiq No.17, Jember	-8.17830	113.69320	3	f
+Elok Sunaringtiyas Maharani	JL Wakhid Hasyim, No. 34, Kepatihan, Kaliwates, Jember	-8.17893	113.69632	3	
+Ahli Kunci Gajahmada Jember	Bank Central Asia, Jalan Gajah Mada 14, Jember	-8.17293	113.69211	3	
+Studio Populer	Jalan KH Samanhudi 88, Jember	-8.17305	113.69545	3	
+Muslim Mode	Jalan Sultan Agung, Jember	-8.17230	113.69276	3	
+Advokat Anasrul	Jl. Kacapiring 4 No.7, Jember	-8.16487	113.68445	3	
+Pemakaman Umum	Jl melati, Jember	-8.16550	113.69648	3	
+Primavera Perfection	Jalan Gatot Subroto 52, Jember	-8.17224	113.69936	3	
+Ljing Craft	Jalan KH Siddiq 1, Jember	-8.17422	113.69104	3	f
+Ljing Craft	Jalan KH Siddiq 1, Jember	-8.17532	113.69459	3	f
+JPL 151	Jl. Kenanga I, Jember	-8.16965	113.69435	3	
+Bitcom 2	Jalan Gajah Mada 13, Jember	-8.17350	113.69044	3	
+Bandung Putra Gorden	Jl. KH Shiddiq No.90, Jember	-8.17939	113.69258	3	
+UD Dorang	Jl. Manggar No.gg 10, RT./RW/RW.001/016, Jember	-8.16242	113.69435	3	
+Radiator Tangkas	Jl. Kenanga No.132A, Jember	-8.16835	113.69228	3	
+Jember TV	Jalan KH Syidiq, Jember	-8.17930	113.69207	3	
+Rumah Makan Multi Nikmat	Jalan Gajah Mada 93, Jember	-8.17404	113.69128	3	f
+Ahass 7874	Jl. Diponegoro No.102, Jember	-8.17495	113.69746	3	
+Bengkel Sepeda Motor	JL. Jayanegara, No. 3A, 68133, Jember	-8.17984	113.68302	3	
+Warles Maradona	Jl. Gajah Mada No.132, Jember	-8.17590	113.68410	3	f
+LKP Yunita	Jalan Diponegoro, Kamp. Baru 2, Jember	-8.17201	113.69781	3	
+Sultan agung gg IX	Jl. Sultan Agung No.155, Jember	-8.17138	113.69595	3	
+Mitra Anda Cellular	Jalan KH Wahid Hasyim 1, Jember	-8.17833	113.69758	3	
+Omega Toko	Jalan P Diponegoro Mutiara Plaza 12, Jember	-8.17127	113.69797	3	
+Paguyuban Masyarakat Tionghoa	Jl. Trunojoyo No.141, Jember	-8.17524	113.69603	3	
+Kaliwates Bengkel	Jalan Gajah Mada 288, Jember	-8.17051	113.69698	3	
+Jecho Fresh	Jember	-8.17134	113.69495	3	f
+NAV Xpress	Jalan Gajah Mada, Jember	-8.17293	113.69339	3	
+First State Futures. PT	Jalan Gajah Mada 255, Jember	-8.17065	113.69635	3	
+Sakera	Pasar Tanjung Jember, Blok L No. 473, JL Samanhudi, No. 442	-8.17402	113.69508	3	f
+Jims Honey Jember	Jl. Manggar Gg. Niaga No.20B, Jember	-8.16162	113.69217	3	
+Triset N Watchout	Jl. Gajah Mada No.106, Jember	-8.17406	113.68783	3	
+Good News Broadcasting	Jalan Kertanegara 21, Jember	-8.17923	113.68755	3	
+Let me sing karaoke	Jalan Bungur 1, Jember	-8.16743	113.69611	3	
+Apotek dewata farma	Jl. Kaca Piring No.46, Jember	-8.16651	113.68709	3	h
+House Music	Jalan HOS Cokroaminoto 34, Jember	-8.17423	113.69312	3	
+Warung Bu Lilik	Jl. Teratai No.22, Jember	-8.16716	113.68071	3	f
+rends lapak59	kaca piring 4 no 58 kel gebang kec patrang, Jember	-8.16754	113.68983	3	
+Wisma Barokah	JL Teratai 47 A, Kav 12 Kelurahan Gebang, Kecamata Patrang S, Jember	-8.16866	113.68111	3	
+Katering Dapur Fatahillah	Jl. Fatahillah V No. 71, Jember	-8.17137	113.69952	3	
+Panti Asuhan Al Amin	Jalan Petung, RT. 027/10, Jember	-8.16764	113.69922	3	
+Kantor Notaris Etty Sundari Triadiyati	Jalan P Trunojoyo 61, Jember	-8.17537	113.69872	3	
+Bengkel las berkah	Jl. Melati X No.44, Jember	-8.16903	113.68986	3	
+BBC English Course	Jl. Manggar No.98, Jember	-8.16232	113.69310	3	
+Aroma	Jl. Trunojoyo No.123b, Jember	-8.17555	113.69717	3	c
+Hotel Telomoyo	Jalan Gajah Mada 138, Jember	-8.17582	113.68440	3	
+Abitext Jember	Jl. Raden Patah VIII No.120, Jember	-8.17998	113.69476	3	
+Maqha Azzahra Food Corner	Jember	-8.17776	113.68189	3	c
+Angkringan Pak Dhe	Jl. Gajah Mada No.116, Jember	-8.17414	113.68855	3	f
+Cici	Jl. KH Wachid Hasyim No.42, Jember	-8.17862	113.69553	3	
+Susu Murni Perus	Jl. Kacapiring 4 No.3, 68117, Jember	-8.16614	113.68649	3	f
+kreator digital	Jalan Manggar 41, Jember	-8.16640	113.69286	3	
+Ability Explained	Jalan Gajah Mada 23, Jember	-8.17750	113.68057	3	
+Warung Bu Mira	Jl. Diponegoro Gg. 4, Jember	-8.17370	113.69781	3	f
+Contact Kursus Mengemudi	Jalan Gajah Mada 165, Jember	-8.17663	113.68253	3	

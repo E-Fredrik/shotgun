@@ -1,0 +1,767 @@
+JAC School Surabaya	Jl. Puncak Permai Utara III No.9, Surabaya	-7.27435	112.68098	9	
+Surabaya Montessori School	Jl. Manyar Kartika Timur No.1 Blok D, Surabaya	-7.29409	112.76995	9	
+Al-Azhar Islamic Boarding School Mojokerto	Jl. Al-Azhar Jl. Empunala, Mojokerto Kota	-7.46625	112.45702	9	
+Anugerah School	Kawasan Sentra Niaga, Jl. Citra Garden No.31 Blk RE 29, Sidoarjo	-7.43770	112.70034	9	
+Surabaya Taipei School	Diamond Hill, Blok DR 1 No.15A, Surabaya	-7.28036	112.64293	9	
+Citra Kasih Pre-School	Lebak Jaya III No.57 003, RW.03, Surabaya	-7.24324	112.77833	9	
+Kaizen Music School	Ruko Borobudur Commercial Centre, Jl. Borobudur No.86 Kav. 3, Malang	-7.93862	112.63366	9	
+Pelita Hati School	Jalan Karimata 66, Jember	-8.17532	113.71851	9	
+SMP Brawijaya Smart School	Jl.Cipayung No.8, Malang Kota	-7.95473	112.61626	9	
+My Little Island School	Jalan Raya Dieng 7, Malang	-7.97020	112.60282	9	
+Metta School	Jl. Puncak Permai Utara No.45-47, Surabaya	-7.27528	112.68460	9	
+Alfa Omega Christian School	Jalan Raya Darmo Permai I 32, Surabaya	-7.28301	112.69476	9	
+Elementary School of Muhammadiyah 12 Surabaya	Gg. 5 No.21-29, Surabaya	-7.24329	112.72697	9	
+Junior High School State 9 of Mojokerto City	Jl. Semeru No.50, Mojokerto Kota	-7.46235	112.44815	9	
+PJ Global School	Perumahan, Jl. Raya Permata Jingga blok anggrek VII, Malang	-7.92793	112.62096	9	
+Santa Lorent Primary School	Jl. Kalijudan Madya II No.7, Surabaya	-7.25104	112.78313	9	
+Elyon Christian School	Jl. Raya Sukomanunggal Jaya No.33A, Surabaya	-7.27092	112.69462	9	
+Mayantara School	Jl. Puncak Mandala No.40A, Malang Kota	-7.96510	112.60474	9	
+Junior High School State 31 of Surabaya	Jl. Dukuh Bulak Banteng Sekolahan, Surabaya	-7.21962	112.76652	9	
+Ambassador School	Jl. Raya Kalirungkut, Surabaya	-7.30967	112.77206	9	
+Intan Permata Hati Schools	Jl. Raya Kedung Baruk No.112 - 114, Surabaya	-7.31019	112.78573	9	
+Excellent School	Jl. Raya Pancawarna No.27, Mulung, Petiken, Gresik	-7.33951	112.63966	9	
+Saint Hanna School Blitar	JL. DIPONENGORO NO 15 BLITAR, Sananwetan, Kec. Sananwetan, K	-8.09784	112.17484	9	
+Progress English School	Jl. Bareng Lambau No.913, Malang Kota	-7.97735	112.61841	9	
+Orenji Music School	Ruko San Antonio No.N1 - 1, Surabaya	-7.26593	112.80419	9	
+SMP YIMA Islamic School	Jalan HOS Cokroaminoto 32, Bondowoso	-7.91718	113.83870	9	
+Kelompok Bermain Semata Hati School	Jl. Walet III, Karanganyar	-7.59706	110.96181	9	
+Catholic Junior High School Frateran Celaket 21	Jalan Jaksa Agung Suprapto 21, Malang	-7.97130	112.63124	9	
+Junior High School State 27 of Surabaya	Jl. Wonosari Besar, Surabaya	-7.21035	112.75698	9	
+Al Uswah Integrated Islamic Junior High School	Jalan Ngagel Tama Utara IV 1, Surabaya	-7.28846	112.75652	9	
+Ar Rohmah Putri Islamic Boarding School	Jl. Jambu No.1, Malang Kabupaten	-7.92633	112.57471	9	
+Gubeng Elementary School State 1	Jl. Gubeng Jaya V No.2, Surabaya	-7.27239	112.75408	9	
+Filadelfia School	Jl. Babatan Pantai Ut. No.11 A-C, Surabaya	-7.25250	112.79033	9	
+SMP Alam Banyuwangi Islamic School	Jalan KH. Wahid Hasim Desa Jenesari Kec. Genteng Kab. Banyuw	-8.34968	114.15617	9	
+IC School	Jalan Ngagel Tirto 25, Surabaya	-7.29788	112.74336	9	
+BINUS SCHOOL Surabaya	Jl. Menganti, Lidah Kulon, Kec. Lakarsantri, Surabaya, Jawa 	-7.30251	112.66012	9	
+Little Sun School	Jl. Manyar Kartika No.48, Surabaya	-7.29046	112.76832	9	
+Junior High School State 8 of Mojokerto City	Jl. Raden Wijaya No.62, Mojokerto	-7.48071	112.43302	9	
+SMP - SMA Al Hikmah Boarding School Batu	Dsn. Sabrangbendo, Jl. Arjuno, Batu	-7.85396	112.56001	9	
+Junior High School State 17 of Surabaya	Jl. Raya Tenggilis Mejoyo No.1, Surabaya	-7.31950	112.76325	9	
+Sitaya Character School	Jalan Kahuripan 12, Malang	-7.97676	112.63303	9	
+Islamic International School PSM	Jl. Monginsidi No.52, Magetan	-7.65539	111.31505	9	
+DIC Business School	Jl. Raya Larangan No.31, RT.09/RW.03, Sidoarjo	-7.47070	112.71624	9	
+Namira Junior High School	Jl. Basuki Rahmad No.44, Probolinggo Kota	-7.74683	113.22969	9	
+Bunga Bangsa Elementary School	Jl. Marina Emas Barat I No.69, Surabaya	-7.29224	112.80521	9	
+Inspirasi Schools at The Jivana Homes — Sidoarjo	The Jivana Homes, Jl. Raya Tebel, Sidoarjo	-7.40189	112.72393	9	
+Maria Fatima Catholic Junior School	Jl. R.A. Kartini No.19, Jember	-8.17340	113.70090	9	
+VITA School - Lighthouse Campus	Arief Rahman Hakim No.189-191, Surabaya	-7.29005	112.78901	9	
+Hidayatullah Islamic Boarding and Full Day School	Jl. Kejawan Putih Tambak VI No.01, Surabaya	-7.27695	112.80132	9	
+Muhammadiyah Senior High School Cepu	Jalan Rsu 99, Blora	-7.15131	111.58457	9	
+Bustanul Makmur Junior High School	Jl. Watugajah Jl. Sumberbening No.9, Banyuwangi	-8.35816	114.16526	9	
+Elementary School Purwantoro	Jl. Letjend S. Parman No.67, Malang Kota	-7.95103	112.63889	9	
+Betarin Vocational School	Jalan Prambanan 6, Madiun	-7.61619	111.52345	9	
+Flip English School	No. 21, Kampung Inggris, Jl. Dr. Wahidin, Kediri Kabupaten	-7.75569	112.17676	9	
+State Junior High School 8 of Blitar	Jl. Kenari No.28, Blitar	-8.11113	112.16501	9	
+State Elementary School Mergosono 1	Jl. Kolonel Sugiono No.189, Malang Kota	-8.00102	112.63158	9	
+Elementary School State 1 of Pradah Kalikendal	Jl. Mayjen HR. Muhammad No.159, Surabaya	-7.28340	112.68790	9	
+Elementary School Purwodadi 4	Jl. Ikan Piranha Blk. K No.66, Malang Kota	-7.93449	112.64304	9	
+Al Azhar International Islamic School	Jl. Dr. Ak. Gani, Kp. Jawa, Tj. Harapan, Kota Solok, Sumater, Malang Kota	-7.96395	112.60342	9	
+Muhammadiyah 2 Elementary School	Jl. KH. Ahmad Dahlan No.22, Malang Kabupaten	-8.15735	112.47923	9	
+State Junior High School 14 Malang	Jl. Tlk. Bayur No.2, Malang Kota	-7.94359	112.66280	9	
+SD Hafidz Al Quran Islamic Boarding School (SDHQ Porong)	Jl. Gempol Sampurno, Sidoarjo	-7.54447	112.68530	9	
+Junior High School of Muhammadiyah 7 Surabaya	Jl. Dupak Jaya V No.49-53, Surabaya	-7.24316	112.72606	9	
+Kiddoz School	Jl. Jayanegara No.20, Mojokerto Kabupaten	-7.48465	112.43963	9	
+Eagle Kids daycare and School	Jalan Kenari 11, Malang	-7.99171	112.61938	9	
+Aletheia Christian School	Jl. Tembok Dukuh No.134, Surabaya	-7.25466	112.72122	9	
+Junior High School State 4 Mojokerto City	Jalan Lombok 7, Mojokerto	-7.48296	112.43519	9	
+Surabaya Cambridge School	Jl. Raya Jelidro II No.36, Surabaya	-7.27047	112.66100	9	
+Junior High School State 38 of Surabaya	Jl. Kutilang No.9-11, Surabaya	-7.23430	112.73498	9	
+Dharma Mulya Christian School	Jl. Raya Dukuh Kupang Barat No.50, Surabaya	-7.27797	112.70919	9	
+State Senior High School 1 Baureno	Jl. Ahmad Yani No.554B, Bojonegoro	-7.13053	112.10246	9	
+Junior High School State 10 of Surabaya	Jl. Kupang Panjaan V, Surabaya	-7.27798	112.73245	9	
+Aerospace Flight Attendant School	Jl. MT Haryono No.49, Madiun	-7.63597	111.53256	9	
+Junior High School State 24 of Surabaya	Jl. Kebraon Indah Permai, Surabaya	-7.32648	112.69476	9	
+Mitra Harapan School	Jl. Soekarno Hatta No. 19, Demangan, Taman, Jl. Soekarno - H, Madiun	-7.64960	111.52065	9	
+MTs Emas Islamic Boarding School	KH. Sulchan Aly Ngaglik, Mantup, Lamongan	-7.31259	112.38573	9	
+Firdaus Islamic School Gedung Akhwat	Jl. Trunojoyo No.01, Surabaya	-7.33951	112.70383	9	
+Al-Munawwiriy Islamic School	Jl. Koptu Berlian Jl. Jambuan No.8, Jember	-8.15928	113.73831	9	
+Surabaya Intercultural School	Jalan Sekolah Internasional, Surabaya	-7.28967	112.64880	9	
+Lowokwaru 5 Elementary School	Jl. Gilimanuk No.66, Malang Kota	-7.95697	112.62556	9	
+Gloria School Pakuwon City	Jalan Kalisari Selatan 1 5, Surabaya	-7.27268	112.80889	9	
+Ar Rohmah Putri International Islamic Boarding School	Jl. Raya Sempu No.1, Malang Kota	-7.93002	112.57075	9	
+Elementary School State 1 of Petemon	Jl. Tidar No.121, Surabaya	-7.25654	112.72028	9	
+Junior High School State 4 of Batu City	Jl. Pangeran Diponegoro No.18, Batu	-7.82305	112.53123	9	
+Al Maarif Islamic High School	Jl. Masjid No.28, Malang Kabupaten	-7.89215	112.66488	9	
+Yamaha Music School Irama Mas	Jl. Sulawesi No.57, Surabaya	-7.27660	112.74808	9	
+Great Crystal School and Course Center	Jl. Raya Darmo Permai III No.8, Surabaya	-7.27875	112.69421	9	
+Vocational High School of Semen Gresik	Jl. Arif Rahman Hakim Gresik No.90, Tubanan	-7.16416	112.64725	9	
+Catholic Junior High School St. Vincent	Bubutan, Jl. Tidar No.115, Surabaya	-7.25791	112.72160	9	
+Junior High School State 46 of Surabaya	Jl. Mayjen Sungkono No.124, Surabaya	-7.28952	112.71546	9	
+Elementary School State of Kepatihan	Jl. Ki Sarmidi Mangun Sarkoro No.16, Lamongan	-7.11970	112.41798	9	
+Al-Amin Islamic Boarding School	Jl. R.A Basuni No.18, Mojokerto Kabupaten	-7.50248	112.42194	9	
+Pelita Kasih Christian School	Jalan Wolter Monginsidi 4, Malang	-7.83180	112.69322	9	
+Islamic International School Kediri	Jalan Monginsidi 50, Kediri	-7.81759	112.00935	9	
+Elyon Christian School	Jalan Darmo Permai I 8, Surabaya	-7.27435	112.69155	9	
+Library of Elementary School of Kiduldalem I	Jl. Majapahit, Malang Kota	-7.97930	112.63171	9	
+SMA Al Huda Boarding School	Jl. Letda Sucipto No.108, Tuban	-6.89256	112.03507	9	
+Gracia Fei Xiang School	Jl. Pattimura No.3, Surabaya	-7.27548	112.69793	9	
+Jaya Tirta Swimming School	Ds. Pagu, Kediri Kabupaten	-7.88686	112.09808	9	
+Bhakti Mulia Private Vocational High School	Jl. Gn. Gandul, RT.02/RW.05, Wonogiri	-7.80515	110.91219	9	
+Miftahul Ulum Islamic Elementary, Junior High, and High School	Jl. H. Fattah Jl. Kesamben Wetan, RT.10/RW.2, Gresik	-7.35139	112.61799	9	
+Mi Ma'Arif Ketegan Bilingual Islamic School	Jl. Kyai Mujtahid No.1, RT.04/RW.02, Sidoarjo	-7.49559	112.68825	9	
+Insan Cendekia Mandiri Boarding School	Jl. Sarirogo, Sukodono, Sidoarjo	-7.43052	112.68270	9	
+Islamic Primary School Al-Umm	Jl. Joyo Agung No.1, Malang Kota	-7.94042	112.59251	9	
+Elementary School State 1 of Tembok Dukuh	Jl. Demak No.45, Surabaya	-7.25387	112.72028	9	
+Xin Zhong School	Jalan Mulyosari Mapan Bl FG/62,Mulyorejo,Mulyorejo, Surabaya	-7.26601	112.80137	9	
+Mawar Sharon Christian School	Jl. Cempaka No.6-12, Surabaya	-7.26941	112.73859	9	
+Wesley School	Jl. Simpang Jl. Kwoka No.1, Malang Kota	-7.95928	112.60085	9	
+Growing Kid School	Jl. Gatotan No.22-24, Surabaya	-7.23990	112.73552	9	
+Santa Maria Christian High School	Jl. Rembang - Blora	-6.72255	111.34781	9	
+International Godwins School	Jl. Raya Tenggilis No.27-29, Surabaya	-7.32065	112.75053	9	
+Berlian primary school	Jl. Raya Migit, Link. Plaosan I, Kel, Magetan	-7.68273	111.24876	9	
+Al-Ubaidah Islamic Boarding School Kertosono (LDII)	Jl. Ahmad Yani No.100, Nganjuk	-7.59760	112.10519	9	
+Malang International School	Jl. Kendalsari No.8A, Malang Kota	-7.94481	112.62627	9	
+SMA Tahfidz Khairunnas Boarding School Surabaya	Jl. Gn. Anyar Indah No.48 Blok B, Surabaya	-7.33297	112.78505	9	
+Playgroup di Malang Omah Bocah Annaafi' TK, Day Care & Baby School	Griya Shanta Ehsehutif 301, Malang	-7.94184	112.61861	9	
+Rajasa Vocational High School	Jalan Genteng Kali 27, Surabaya	-7.25794	112.74326	9	
+Muhammadiyah Elementary School of Manyar	Jl. Amuntai No.1, Gresik	-7.14423	112.61356	9	
+Xin Zhong School	Jalan Kalisari Selatan No.5, Surabaya	-7.27215	112.80988	9	
+Junior High School State 8 of Surabaya	Jl. Bunguran No.15 - 17, Surabaya	-7.24259	112.74635	9	
+TEST English School	Jl. Brawijaya No.92A, Kediri Kabupaten	-7.75942	112.19011	9	
+Living Stones School	Jl. Dukuh Kupang VI No.6, Surabaya	-7.28517	112.71029	9	
+Chung Chung Christian School	Jl. Raya Gn. Anyar Sawah No.18, Surabaya	-7.33525	112.79075	9	
+JAC School Darmo Permai Surabaya	No. 42, Jalan Raya Darmo Permai III, Sukomanunggal, Suko Man, Kota Surabaya	-7.27737	112.68996	9	
+Islam School Kedungpring	Jl. Basuki Rahmat No.14, Lamongan	-7.18379	112.19679	9	
+Bina Bangsa School	Jl. Jendral A. Yani Utara, Malang Kota	-7.92602	112.64909	9	
+Pandesa Riding School	Jl. Lidah Wetan, Surabaya	-7.30214	112.66739	9	
+Junior High School State 30 of Surabaya	Jl. Medokan Semampir Indah, Surabaya	-7.30718	112.79012	9	
+SD Mini Full Day School	JL Agus Salim, No. 37, Sidokumpul, Gresik	-7.16199	112.65680	9	
+Senior High School of Muhammadiyah 7 Surabaya	Jl. Raya Sutorejo No.98-100, Surabaya	-7.26134	112.78918	9	
+Flores Classical Ballet School	Jalan Mojo Klangru Kidul 5, Surabaya	-7.26942	112.77033	9	
+Elementary School of Muhammadiyah 10	Jl. Sidoyoso IX No.14, Surabaya	-7.23891	112.76128	9	
+Fiqra School of Tahfidz	Jl. Ngadisimo 1 No.39, Kediri	-7.81485	112.02189	9	
+NIBS Jember- Nugroho Islamic Boarding School Jember	Gumuk Dempet - Curah Ancar RT/RW 003/010, Jember	-8.20654	113.59020	9	
+State Junior High School 3 Malang	Jl. Dr. Cipto No.20, Malang Kota	-7.96921	112.63593	9	
+Surabaya International School	International Village, Citra Raya, Surabaya	-7.29060	112.64941	9	
+Bisma Elementary School	Jl. Kutisari Indah Bar. Gg. VI No.15, Sidoarjo	-7.34124	112.74525	9	
+SD Islam Full-Day School Raudlatul Jannah	Jalan Jatisari Permai X / 2, Sidoarjo	-7.36301	112.72158	9	
+SD Islamic Global School	Jl. S. Supriadi No.35, Malang Kota	-8.00198	112.61829	9	
+Ageng Guitar School	Jl. Wisma Pagesangan I No.22, Surabaya	-7.33991	112.71745	9	
+Smk Mumbay International Schol	RT.003/RW.003, Banyuwangi	-8.44512	114.33116	9	
+Gloria Christian High School 1	Jl. Raya Sukomanunggal Jaya No.25, Surabaya	-7.27085	112.69515	9	
+Elementary School Karangbesuki 1	Jl. Raya Candi 3 No.1, Malang Kota	-7.96286	112.60916	9	
+IHS Adhikari International Hospitality School	Jl. Ngagel No.207, Surabaya	-7.29760	112.74190	9	
+Al Uswah Integrated Islamic Senior High School of Surabaya	Jl. Medokan Semampir Indah No.127, Surabaya	-7.30692	112.79228	9	
+Vocational High School Muhammadiyah 1 Blora	Jl. Gatot Subroto No.Km 1, RW.Kajangan, Blora	-6.96873	111.40311	9	
+Nafiri Music School	Jl. Gayungsari Barat III No.31, Surabaya	-7.33039	112.71951	9	
+Elementary School Purwantoro 8	Jl. Nikel No.2, Malang Kota	-7.95423	112.64781	9	
+SMPS Islam Garden School	jl. budi utomo Lampeji - Mumbulsari, Jember	-8.24908	113.73186	9	
+Hidayatullah Islamic Boarding School	Jl. Indragiri Gg. 6 No.78-80, Batu	-7.85719	112.50756	9	
+Pondok Modern Aisiyah Islamic Boarding School	Jl. Sikatan No.331B, Bojonegoro	-7.17563	112.00156	9	
+Arrosyiid Muslim School	Jl. Raya Ijen No.120 - 122, Mojokerto Kota	-7.45407	112.45207	9	
+Islamic boarding school	Jalan A Satsui Tubun 17, Malang	-8.02421	112.62143	9	
+Junior High School State 40	Jl. Bangkingan VIII No.8, Surabaya	-7.31787	112.64883	9	
+Mujahidin School	Jalan Klakah Rejo V, Surabaya	-7.23381	112.76197	9	
+State Junior High School 22 Malang	Jl. El Tari Villa Gn. Buring, Malang Kota	-7.99915	112.68041	9	
+St.Clara Catholic Junior High School	Jalan Ngagel Madya 1, Surabaya	-7.28829	112.76012	9	
+Saila Smart School	Jl. Suyoso No.56a, Probolinggo	-7.74953	113.21230	9	
+Junior High School State 49 of Surabaya	Jl. Kutisari Indah Selatan VI No.2A, Surabaya	-7.34206	112.75236	9	
+Junior High School State 5 of Mojokerto City	Jl. Raya Meri No.3, Mojokerto Kabupaten	-7.48287	112.44489	9	
+Singapore Intercultural School - SIS Surabaya	Jl. Mayjen HR. Muhammad No.371, Surabaya	-7.28546	112.69543	9	
+Fatihul Ulum Islamic Boarding School Klatakan Tanggul	Jl. Raya Jember Klatakan Tanggul	-8.17571	113.69850	9	
+KARITAS V Catholics Elementary School	Jl. Darmo Indah Barat I No.C-06, Surabaya	-7.26164	112.68307	9	
+Tsurayya Islamic School Malang	Jl. Kraguman, RT.17/RW.04, Bulurejo, Petungsewu, Kec. Dau, K	-7.95101	112.57873	9	
+Muhammadiyah Elementary School	Dsn. Kandangasin, Ds. Wringinanom, Kec. Wringinano, Gresik	-7.40177	112.53631	9	
+Public Elementary School of Mojolangu 4	Jl. Taman Borobudur No.7, Malang Kota	-7.93784	112.63458	9	
+Spins International School	Jalan Karangan PDAM 24, Surabaya	-7.30604	112.68404	9	
+Sukun 2 Elementary School	SDN SUKUN 2, Jl. Kepodang No.17, Malang Kota	-7.99154	112.61685	9	
+High School 1 Mojo	Jl. Tambangan No.16, Kediri Kabupaten	-7.89361	111.96774	9	
+Elementary School Wonosaren	Jl. Ir. Juanda No.280, Surakarta	-7.56904	110.85480	9	
+Margie School Surabaya	Jalan Kupang Indah IX 19, Surabaya	-7.27885	112.70452	9	
+RoboPlus Robotics School	Jalan Jokotole 26, Mojokerto	-7.46019	112.44263	9	
+VITA School	Jl. Dharmahusada Indah Timur No.II No. 4-10, Surabaya	-7.27102	112.77853	9	
+PKBM Imam Muslim Islamic School	Jl. Delima No.61, Sidoarjo	-7.37031	112.70621	9	
+Luveta School Surabaya	Jalan Rungkut Mapan Utara 15, Surabaya	-7.33162	112.77484	9	
+Nahdlatul Ulama 2 Senior High School	Jl. Akim Kayat 7 No.49, Gresik	-7.16010	112.64886	9	
+PGRI Lengkong High School	Jl. Rimba Mulya No.55, Nganjuk	-7.52680	112.07393	9	
+Ahmad Dahlan Boarding School	Kompleks Ahmad Dahlan Boarding School, Ngambil-ambil RT 02 R, Sukoharjo	-7.73594	110.87648	9	
+Sultan Agung Puger High School	jln seruji no 16 kasiyan timur, Jember	-8.32128	113.47835	9	
+Orenji Music School Citraland	Jl. Taman Puspa Raya, Sambikerep, Kota SBY, Jawa Timur 60217, Surabaya	-7.27963	112.64614	9	
+Yamaha Music School	Sekolah Mentari Kasih, Jalan Medokan Asri Barat I 74/80, Surabaya	-7.33164	112.79177	9	
+A Schulman Plastics PT	Ds Ngerong Km 39, Pasuruan	-7.59666	112.69384	9	
+Glenmore 4 Muhammadiyah Vocational High School	Jl. Raya Ps, Banyuwangi	-8.30531	114.05177	9	
+Tlogowaru International Primary School	Tlogowaru kec. Kedungkandang, Malang Kota	-8.03345	112.64792	9	
+Navigator Hotel and Cruise School	Jl. Erlangga Airlangga Royal Residence No.0225 Ruko A2, Kediri Kabupaten	-7.81321	112.05495	9	
+Adni Islamic Montessori School	Taman Puspa Raya 51, Surabaya	-7.27781	112.64378	9	
+Precious Stones School	Jalan Alun-Alun Timur No.9 Bangilan, Purworejo, Pasuruan	-7.64287	112.90691	9	
+Arva School of Fashion	Jl. Diponegoro No.17, Surabaya	-7.29426	112.73795	9	
+Ma'arif Islamic Junior High School 02	Jl. Janti Bar. No.36, Malang Kota	-7.99949	112.61974	9	
+Sang Juara School	Sutorejo Prima Utara PY 12 / 6A, Surabaya	-7.26002	112.79374	9	
+Arva School Of Fashion	Jalan Raya Tidar, Malang Kota	-7.96661	112.61066	9	
+Aswaja International School	Jl. Husni Tamrin No.1, Malang Kota	-7.97256	112.63474	9	
+Sch Malang	Jl. Soekarno Hatta Blok D No.509, Jl. Soekarno Hatta No.509 , Malang Kota	-7.94067	112.62332	9	
+Islamic Senior High Boarding School of Sabilillah Malang	Jl. Terusan Piranha Atas No.1 B, Malang	-7.92862	112.63046	9	
+Junior High School State 42 of Surabaya	Jl. Dupak Rukun No.63, Surabaya	-7.24720	112.71389	9	
+Tazkia International Islamic Boarding School Malang	Perumahan Pondok Bestari Indah, Malang	-7.93771	112.58346	9	
+Yayasan Cinta Kasih School	Royal Park II 3, Surabaya	-7.29586	112.65539	9	
+Organic Farming School	Lingkungan bence I, RT.01/RW.01, Blitar	-8.07501	112.23206	9	
+Tazkia International Islamic Boarding School Malang	Perumahan Pondok Bestari Indah, Malang	-7.93392	112.58853	9	
+Al Istianah Boarding School	Gg. Nangka Plangitan Kec. Pati	-6.75871	111.02720	9	
+Hana Gemintang School of Excellence	Jl. Candi Agung II No.30, Malang Kota	-7.94320	112.63562	9	
+Untung Suropati Catholic Private High School	Jl. Untung Surapati No.33, Sidoarjo	-7.44753	112.72150	9	
+IDN Boarding School Solo	Tambak, Berjo, Kec. Ngargoyoso, Kab. Karanganyar	-7.59910	111.12831	9	
+Elbaith Rifa Islamic Happy School	Jl. Ki Ageng Gribig No.17A, Malang Kota	-7.99198	112.64848	9	
+Cita Hati Christian School	Jalan Raya Laguna KJW Putih Tambak 26-30, Surabaya	-7.27970	112.80836	9	
+Islamic Elementary School Roudlotul Musthofa	Jalan Semeru 5, Lumajang	-8.13152	113.21384	9	
+Sayang School	Jl. Kejawanputih Mutiara IV Blok L4 No.1, Surabaya	-7.28142	112.80975	9	
+BOPKRI Christian High School	Jalan Supriyadi No.103 Plangitan Pati	-6.75493	111.03532	9	
+Catholic Junior High School Angelus Custos II	Jl. Kebraon Widya No.15-17, Surabaya	-7.32752	112.69561	9	
+APIS Gondang Gandusari Boarding School	Jl. Desa Gondang No.28, Blitar	-8.07014	112.28412	9	
+SDN Penanggungan green school	Jalan Cimanggis 2, Malang	-7.95532	112.61800	9	
+Islamic International School PSM Kediri	Jalan Madura No. 10 Grogol, Kediri	-7.78401	112.01385	9	
+SMI School	Jl. Rungkut Mejoyo Selatan III No.2, Surabaya	-7.32228	112.76246	9	
+Junior High School State 7 of Pasuruan City	Jl. Pemuda, Pasuruan	-7.64905	112.88812	9	
+Elementary School Mutiara Bunda	Pondok Mutiara Blok MEC no. 1-10, Jl. Pasar Jetis, Sidoarjo	-7.45033	112.70247	9	
+Maple Leaf School	Jl. Raya Darmo Permai II No.32, Surabaya	-7.27914	112.68697	9	
+Surya Humanity School Surabaya	Jalan Ngagel Jaya 104, Surabaya	-7.29349	112.75501	9	
+Wesley School	Malang	-7.97528	112.61774	9	
+Assiddiqy vocational schools	bletok bungatan, Situbondo	-7.70139	114.00401	9	
+MTs Gama Boarding School	Jl. Raya Drokilo, Kedungadem, Bojonegoro	-7.30078	112.03704	9	
+Happy Family School	Jl. Embong Sawo No.2 Kavling 3-7, Surabaya	-7.26762	112.74373	9	
+Academia English School	Jalan Asparaga 59, Kediri	-7.75199	112.18295	9	
+Premiere School Of Ballet	Jl. Manyar Tirtoasri XII No.24, Surabaya	-7.28808	112.76936	9	
+Yaumi Fatimah School	Kudus	-6.79418	110.85623	9	
+smalltree.school	Jalan Sulfat 31, Malang	-7.96127	112.65186	9	
+Senior High School State 3 of Lamongan	Jl. Tanjung No.1, Lamongan	-7.11268	112.38905	9	
+Junior High School State 4 of Surabaya	Jl. Tanjung Anom No.12, Surabaya	-7.25703	112.73563	9	
+Islamic School SD Islam Terpadu At-Taufiq Bogem Jombang	Jalan K H Shobari 48, Jombang	-7.49863	112.19147	9	
+Islamic Primary School Plus Al-Azhar	Jl. Pulosari 1 No.30, Malang Kota	-7.93611	112.64757	9	
+KodeKiddo Surabaya Timur, Kids Coding School	Pakuwon City, Ruko San Antonio N1 102, Jl. Kalisari Utara I , Surabaya	-7.26519	112.80589	9	
+Pangudi Luhur High School	Sejati, Jl Giriwoyo-Giritontro-Wuryantoro Kotak Pos 5, Desa, Wonogiri	-8.01955	110.91331	9	
+Mentari School	Pondok wage indah 2 Blok CC 01-02 taman, Sidoarjo	-7.36264	112.70869	9	
+Arrasyid School	Jalan Kemuning 20, Kediri	-7.75883	112.18391	9	
+El Music School	Jl. Mangkudipuro, RT.3/RW.1, Pati	-6.71371	111.13715	9	
+Yamastho Elementary School	Gg. 9 No.35, Surabaya	-7.32686	112.77059	9	
+ABFA International School	Jl. Bonorogo, Pamekasan	-7.15620	113.48895	9	
+Petra Christian Elementary School 11	Jl. Dukuh Kupang Timur XII No.2, Surabaya	-7.28391	112.72145	9	
+Elementary School State of Kupang Krajan	Banyu Urip Lor IIID, Surabaya	-7.26868	112.71928	9	
+Muhammadiyah Vocational High School	Jl. Raya Doplang No.KM.1, Blora	-7.18700	111.28783	9	
+Muhammadiyah 1 Elementary School	Jalan, Jl. Thamrin No.18 Blok M, Magetan	-7.65703	111.32505	9	
+SMK Tama Jaya School Jakenan	JL.Raya Jakenan-Juwana no.33, Pati	-6.79646	111.16712	9	
+Santa Maria Catholic Primary School III	Jl. Markisa No.6, Malang Kota	-7.97885	112.61188	9	
+Elim Elementary School	Jalan Letjen Suprapto 21, Sragen	-7.42358	111.01719	9	
+Malang Hotel School	Jl. Tlogo Indah No.64, Malang	-7.93753	112.60223	9	
+State Primary School Land Kalikedinding VI	Jl. Pogot No.57, Surabaya	-7.23325	112.76822	9	
+SMA Hasan Munahir ''The Inspiring School"	JL. RAYA KARANGAN SURUH, RT 08/RW 02, DESA JATI, KECAMATAN K, Trenggalek	-8.09574	111.65250	9	
+SABAYA Talent-Based School	Jl. Kramat Gantung No.15, Surabaya	-7.25175	112.73714	9	
+Catholic Junior High School Karitas II	Jl. Raya Jelidro No.17, Surabaya	-7.26688	112.66216	9	
+High School YPPI II	Jl. Kapasari No.126-128, Surabaya	-7.24168	112.75276	9	
+Junior High School Kartini	Jl. Simo Gn. Bar. Tol I No.61G, Surabaya	-7.26961	112.70599	9	
+Dharma Wanita Junior High School Surabaya	Jl. Kendang Sari V, Surabaya	-7.32396	112.74637	9	
+Harsoe Music School	Jl. Ridwan No. 05 kelurahan Ngaglik, Batu	-7.88477	112.51537	9	
+west english school	Jl. Demak No.5, Gresik	-7.15125	112.61479	9	
+Elementary School of Muhammadiyah 22 Surabaya	Jl. Kemlaten Baru Utara No.43, Surabaya	-7.33124	112.70424	9	
+Kyai Ibrahim Primary School	Jl. Siwalankerto III No.15, Surabaya	-7.33708	112.73251	9	
+Junior High School State 14 of Surabaya	Jl. Jurang Kuping, Surabaya	-7.23741	112.60870	9	
+Smp Islam Al-Ummah Fullday School Jombang	Jombang	-7.46948	112.23369	9	
+Merlion School	Jalan H R Muhammad 371, Surabaya	-7.28616	112.70081	9	
+School of Health Sciences Panti Waluya Malang	Jl. Yulius Usman No.62, Malang Kota	-7.98530	112.62537	9	
+State Elementary School of Bumiayu 3	Jl. Kyai Parseh Jaya No.51, Malang Kota	-8.00217	112.63918	9	
+Junior High School 4 Karanganyar	Jl. Yos Sudarso, Karanganyar	-7.59136	110.95158	9	
+Pindhank Art Music School	Gg. Jambu Jl. Letjen S.Parman No.5, Jember	-8.18519	113.72343	9	
+Alfa Hidayah Islamic Boarding school	Jl.Simpang tiga Landak tanah merah, Bangkalan	-7.09099	112.89086	9	
+Benih Harapan School	Jl. Majapahit, Jember	-8.19239	113.66351	9	
+Elementary School of Muhammadiyah 24	Jl. Ketintang No.45, Surabaya	-7.30839	112.72639	9	
+Elementary School State 1 of North Krembangan	Jl. Dapuan Baru No.80, Surabaya	-7.22864	112.73275	9	
+Islamic senior high school 2 Bojonegoro	Jalan Monginsidi 158, Bojonegoro	-7.16627	111.88322	9	
+Kauman International Primary School	Jl. Kauman No.1, Malang Kota	-7.98342	112.62939	9	
+ECS Elohim Christian School Sidoarjo	Jl. Kombes. Pol. M. Duryat no. 56, Sidoarjo	-7.45097	112.71894	9	
+Tunas Bangsa Vocational High School	Jl. Sebuku No.12, Malang Kota	-7.96082	112.64803	9	
+Infinite "School Of Computer"	Jalan Letjen Suprapto 19, Jember	-8.18398	113.70270	9	
+Islamic Primary School As-Salam	Jl. Bendungan Wonorejo No.1A, Malang Kota	-7.96227	112.61227	9	
+Saint Bonaventure Catholic Private High School, Madiun Lor	Jl. Diponegoro No.45, Madiun	-7.62328	111.52628	9	
+Bintang mastering bird school	Jl. Kendangsari Gg. XV No.20 b, Surabaya	-7.32401	112.75323	9	
+Junior High School 8 Malang	Jalan Arjuno 19, Malang	-7.97708	112.62730	9	
+Infinite "School Of Computer"	Jalan Letjen Suprapto 19, Jember	-8.17940	113.70415	9	
+Ash-Sholawaat Islamic Boarding School	Jalan Purwosari Jurangjero 8, Sragen	-7.46346	110.98857	9	
+Junior High School 2 Ngawi	Jalan Jaksa Agung Suprapto 7, Ngawi	-7.40269	111.44669	9	
+Elementary School Bunulrejo 6	Jl. Warinoi No.54, Malang Kota	-7.96757	112.65263	9	
+Integral Elementary School Luqman	Jl. Kejawan Putih Tambak VI No.1, Surabaya	-7.27673	112.80160	9	
+Eagle Kids daycare and School	Jalan Kenari 11, Malang	-7.98801	112.61826	9	
+Jam Music School	Jl. Cibuni 1 No.1, Malang Kota	-7.95846	112.64395	9	
+TPQ Junior High School Wali Songo	JL. SUKAPURA, Probolinggo	-7.78551	113.16889	9	
+Al Farabi Islamic Business School	Jl. Sigura - Gura No.42-44, Malang Kota	-7.95768	112.60689	9	
+Scholar English Academy	Jl. Dukuh Kupang Utara I No.28, Surabaya	-7.27561	112.71315	9	
+Buah Hati School East Campus	Jl. Manyar Kertoarjo III No.66, Surabaya	-7.28108	112.76913	9	
+State Elementary School Kaliasin VII	Surabaya	-7.27173	112.73970	9	
+Darwis Triadi School of Photography Surabaya Pages	Jalan Bendul Merisi Airdas 36, Surabaya	-7.31322	112.74567	9	
+Elementary School State 1	Jl. Raya Benowo No.71, Surabaya	-7.23561	112.60935	9	
+Tlogotirto Three Elementary School	Jalan Raya Solo Purwodadi KM/32, Sragen	-7.56721	110.87422	9	
+Special School Salsabila	Jl. AKBP Suroko No.46, Tuban	-6.90247	112.06258	9	
+Arroyyan Islamic Primary School	Jalan Raya Ngraseh 10, Bojonegoro	-7.22481	111.86182	9	
+Jimly School Surabaya of Law and Government	Intiland Tower Surabaya, Jalan Panglima Sudirman 101	-7.26916	112.74464	9	
+Arroyyan Islamic Primary School	Jalan Raya Ngraseh 10, Bojonegoro	-7.22055	111.86169	9	
+Mother Language English School	Jl. Ogan No.20, Kediri Kabupaten	-7.76332	112.17664	9	
+Surabaya Cambridge School	Perumahan Alam Galaxy Jalan Alam Sambi Tirta Barat III/2 Blo, Surabaya	-7.27234	112.65508	9	
+Annur School -Yayasan Dwi Darma, Surabaya	Jalan Semolowaru 96, Surabaya	-7.30062	112.77630	8	
+Kalam Kudus Junior High School	East Java, Jalan Ngagel 179, Surabaya	-7.29587	112.69772	8	
+Kalam Kudus Senior High School	Jalan Raya Kupang Jaya 135, Surabaya	-7.27435	112.69888	8	
+Junior High School State 59 of Surabaya	Jl. Klumprik Pdam No.59, Surabaya	-7.32226	112.68520	8	
+Bina Bangsa Elementary School	Jalan Krembangan Jaya Utara Gang 8 5, Surabaya	-7.23806	112.72737	8	
+ELC DANCE HALL of Singapore National Academy Int'l School	Jalan Pondok Maspion 1, Sidoarjo	-7.36906	112.72559	8	
+Al Kautsar Boarding School	Jalan Besuk, RT.11/RW.04, Sidoarjo	-7.38741	112.64832	8	
+Schutz .Frk Barbershop	Depan) SD Muhammadiyah 1, Jl. Kawi No.12, Malang Kota	-7.98029	112.62679	8	
+Junior High School State 4 of Pacitan	Jalan Desa Mentoro 21, Pacitan	-8.19269	111.13100	8	
+AGFA School	Jl. Dr. Sutomo No.72, Ponorogo	-7.86828	111.47465	8	
+Elementary School State 1 Of Banjar Sugihan	Jl. Banjar Sugihan Baru No.22, Surabaya	-7.25374	112.65701	8	
+Raden Fatah Elementary School	Jl. Kendung Gg. I No.11, Surabaya	-7.25714	112.63585	8	
+Bhakti Pertiwi Full Day School	Jl Raya Pakuniran - Paiton, Probolinggo	-7.71975	113.50832	8	
+School of Interdisciplinary Management and Technology	Jl. Cokroaminoto No.12A, Surabaya	-7.27803	112.73900	8	
+Jimly School Surabaya of Law and Government	Intiland Tower, Jalan Panglima Sudirman 101, Surabaya	-7.27304	112.74279	8	
+Malang English School	Puncak Permata Sengkaling blok AB-8, Malang Kabupaten	-7.92443	112.57592	8	
+Al Izzah Leadership School	Sumberejo, Batu	-7.85460	112.51089	8	
+Vocational Senior High School Pembnas Purwodadi	Jalan Gajah Mada 5, Grobogan	-7.08799	110.89970	8	
+Albanna Islamic Montessori School	Jalan Papa Ungu 4, Malang	-7.94204	112.62894	8	
+As_salamah full day school	jl. kh. romly tamim peterongan, Jombang	-7.54010	112.27847	8	
+Bitbrook School of English	Kendalrejo, Tegaldlimo, Banyuwangi	-8.57140	114.33046	8	
+Yamaha Music School Moshi Moshi	Jl. Bukit Darmo Golf No.2 Blk R, Surabaya	-7.29491	112.69732	8	
+TK Bright Kiddie School	Jl. Jenderal Sudirman No.80, Ponorogo	-7.87185	111.46890	8	
+Al Azhaar Islamic Boarding School	Jl. Pahlawan I No.31, Tulungagung	-8.05033	111.91307	8	
+State Senior High School 7 Malang	Jl. Cengger Ayam I No.14, Malang Kota	-7.94504	112.62838	8	
+Santo Yusup Catholic Junior High School	Jl. Jaksa Agung Suprapto No.54, Banyuwangi	-8.21619	114.36427	8	
+Mandala School	Jl. Ploso Timur Xᴬ No.1, Surabaya	-7.25447	112.77760	8	
+Terang Bagi Bangsa Christian Elementary School	Jl. Penjawi No.29B, Pati	-6.74589	111.03838	8	
+As_salamah full day school	jl. kh. romly tamim peterongan, Jombang	-7.56600	112.27731	8	
+Yasmi Music School	Jl. Sambas No.24, Surabaya	-7.28833	112.73180	8	
+State Vocational High School 8 Malang	Jl. Teluk Pacitan No.54, Malang Kota	-7.93611	112.66158	8	
+BBC-Kidz School	Jalan Klampis Semolo Barat X M/3, Surabaya	-7.29837	112.77748	8	
+Dirgantara Flight School	Jl. Pesawon Semampir No.57, Sidoarjo	-7.36863	112.77512	8	
+Flip English School	Jalan Dr Wahidin Sudirohusodo 21, Kediri	-7.81131	112.08041	8	
+Cahaya Art School	Semen	-7.83271	111.96317	8	
+Rudy Hadisuwarno School & Salon	Jalan Kawi Atas 58, Gadingkasri, Malang	-7.97450	112.61769	8	
+Elementary School Islamiyah	Jl. S. Supriadi No.172 L, Malang Kota	-8.01931	112.61954	8	
+Senior High School KP Kedunggalar	Jl. Slamet Riyadi No.36, Ngawi	-7.42196	111.30594	8	
+Sayang School and Daycare	pakuwon city laguna L4 no 1 surabaya	-7.28423	112.81445	8	
+Sayang School and Daycare	pakuwon city laguna L4 no 1 surabaya	-7.26804	112.80267	8	
+Bani Hasyim Islamic School	Malang	-7.90309	112.66405	8	
+MIMI School	Jalan Mayjen Hr Muhammad 104, Surabaya	-7.28384	112.69090	8	
+Quranic School Pondok Jati	Pondok Jati Blok BV No. 10, Sidoarjo	-7.43948	112.70280	8	
+As Salam School Bangkalan	Jl Halim Perdanakusuma, Perumahan Nilam Bangkalan Indah, Mla	-7.04635	112.74353	8	
+TK Cendekia Kids School	Jl. Setia Budi Timur No.35, Madiun Kota	-7.63456	111.54314	8	
+Senior High School of Muhammadiyah 1 Bojonegoro	Jl. Setya Budi No.03, Bojonegoro	-7.15559	111.87502	8	
+Catholic Vocational High School of St. Louis	Jl. Tidar No.117, Surabaya	-7.25771	112.72090	8	
+Budi Utomo Vocational High School	Jl. Bromo No.15, Malang Kabupaten	-8.12842	112.56315	8	
+PG TK SD The Naff A Creative & Fun School	Jl. Maritim, Sidoarjo	-7.49467	112.72220	8	
+Laboratory Senior High School UM	Jl. Bromo No.16, Malang Kota	-7.97693	112.62652	8	
+Greta School	Banyuwangi	-8.44100	114.19012	8	
+Ivy School Royal Residence	Royal Residence B5 no 111, Surabaya	-7.31700	112.67539	8	
+Creativo School	Jalan Walikota Mustajab 1, Surabaya	-7.25979	112.74435	8	
+State Primary School Tasik Madu	Jl. Atletik No.124, Malang	-7.91578	112.62425	8	
+Senior High School State 11 of Surabaya	Jalan Perumnas Tandes I Jl. Manukan Tengah, Surabaya	-7.26198	112.66076	8	
+Elementary School Tunjungsekar 4	Jl. Ikan Gurami No.4, Malang Kota	-7.92573	112.62420	8	
+Smk Negeri 2 Sampang (Goes To International Standart School)	Jl. Syamsul Arifin, Sampang	-7.20195	113.24190	8	
+Muhammadiyah Boarding School 1 Tulungagung	Jl. P. Sudirman Gg. II, Mergayu, Bandung, Tulungagung	-8.16886	111.78336	8	
+Elyon Christian School	Surabaya	-7.26422	112.69378	8	
+Surabaya Grammar School	Wisata Bukit Mas II, Wisata Bukit Mas II, Blok H1-5, Blok H, Surabaya	-7.31266	112.66637	8	
+Laboratory High School	Jalan Bromo 16, Malang Kota	-7.97715	112.62665	8	
+As Salam School Bangkalan	Jl Halim Perdanakusuma, Perumahan Nilam Bangkalan Indah, Mla	-7.05044	112.74364	8	
+Bina Ilmu Islamic Primary School (BIIPS)	Jl. Veteran Gang Masjid Imam Syafii, RT.05/RW.04, Blora	-6.97239	111.43750	8	
+Elementary School IMKA	Jl. Lematang No.14A, RW.3, Malang Kota	-7.96233	112.63872	8	
+Pare English School	Jl. Flamboyan, Tulungrejo, Pare, Kediri, Jawa Timur 64212	-7.75945	112.17561	8	
+Kiddangmas FLEXI School	Jalan Banyu Urip Wetan 4 99, Surabaya	-7.27948	112.72385	8	
+Roudlotul Huda Islamic Elementary School	Jalan Lingkar Timur, Sidoarjo	-7.47455	112.73196	8	
+Wonderhands Montessori School	Apartmen Grand Dharmahusada Lagoon, Surabaya	-7.27215	112.79636	8	
+MIMI School	Jalan Mayjen Hr Muhammad 104, Surabaya	-7.27357	112.75040	8	
+Victoria Hotel School Malang	malang	-7.97619	112.62930	8	
+Neo Aviation School	Jl. Pd. Sidokare Asri No.C-22, Sidoarjo	-7.45980	112.70557	8	
+Al Fitrah Quran School	Kediri Kabupaten	-7.75295	112.19278	8	
+Charity Catholic Primary School	Jl. Simpang Darmo Permai Utara VII No.11, Surabaya	-7.27817	112.68449	8	
+Al-Ihsan Islamic School	Ngepung Rejosari Deket, Lamongan	-7.11667	112.41701	8	
+Mranggonlawang1 School	jalan ronggojalu desa mranggonlawang, Probolinggo	-7.79609	113.24712	8	
+Baitussalam Junior High School	Jl. Ketintang Madya No.94, Surabaya	-7.31695	112.72221	8	
+Gloria Junior High School	Surabaya	-7.27922	112.70630	8	
+Fastco English School	RT.001/RW.007, Blora	-7.00280	111.31590	8	
+Semata Hati School Karanganyar	Jl. Walet III, Tegalasri, Bejen, Karanganyar	-7.57362	110.93065	8	
+Junior High School State 3 of Mojokerto City	Jl. Raya Cinde No.2, Mojokerto Kota	-7.48030	112.42364	8	
+Sugar Glider Mergan School	Jl. Mergan Sekolahan No.55, Malang Kota	-7.98548	112.61461	8	
+Paud Smart Kids School	Jl. Tambak Sari No.58, Sidoarjo	-7.35654	112.78057	8	
+Mutiara Hati Elementary School	Ponorogo	-7.87112	111.46135	8	
+Buah Hati Dan Cita Hati School	Raya Bukit Bali Lakarsantri Lakar Santri No.60211, Surabaya	-7.30014	112.63683	8	
+Islamic Primary School Raden Patah	Jl. Semolowaru Utara Gg. II No.16-20, Surabaya	-7.29879	112.77524	8	
+SCHC Sunan Chicken Healthy Care	Jl. Slamet Riyadi No.27, Madiun	-7.62919	111.53947	8	f
+Ghania Music School	Jl. KH Abdul Mannan KM 01, Sumberberas - Muncar - Banyuwangi	-8.44122	114.03811	8	
+Pilot School of Banyuwangi	Kompleks Bandar Udara Blimbingsari, Banyuwangi	-8.31292	114.34129	8	
+LPP Ifan Jaya School Sampang	Jalan Perumahan Selong Permai Indah 11, Sampang	-7.18887	113.23572	8	
+State Junior High School 4 of Gresik	Jl. Proklamasi No.17, Gresik	-7.16199	112.64624	8	
+Junior High School State 11 of Surabaya	Jl. Sawah Pulo No.1, Surabaya	-7.22342	112.74419	8	
+Budi Mulia Christian Teologi School	Jalan Perumahan Taman Siwalan Indah 11, Gresik	-7.24256	112.58736	8	
+SMH Islamic Boarding School- Tulungagung	Jl. RA. Kartini No. 1x Ds. Mergayu, Kec. Bandung, Tulungagung	-8.17116	111.78006	8	
+Whiz Kids Play School	Jl. Nginden Intan Sel. No.3, Surabaya	-7.30661	112.76552	8	
+Hello Beauty Salon & School	Jalan Wonosari Kidul 160, Surabaya	-7.29371	112.72575	8	
+Islamic Full Day School PG TK MI Darul Ulum Widang	Jl. Raya Widang - Tuban No.812, Lamongan	-7.09047	112.17444	8	
+Recital music school	Jl. Raya International Village I F1/2, Surabaya	-7.28630	112.64767	8	
+SDI Full Day School Ar-Robithoh	Jalan Masjid 106, Kediri	-7.80922	112.05791	8	
+Golden School ꦒꦺꦴꦭ꧀ꦢꦼꦤ꧀ꦱꦕ꧀ꦲꦴꦲꦺꦴꦭ꧀꧉	Jl. KH. Ahmad Dahlan No.88, Lamongan	-7.12360	112.41875	8	
+"Bakso "MIMI" Kindergarten & Play School"	Jalan Darmo Permai Selatan 1 28, Surabaya	-7.28333	112.69116	8	f
+Wina School	Jalan Ngagel Tama 18, Surabaya	-7.29092	112.75739	8	
+Troya Garage School and Workshop	Jalan Istiqomah 88, Malang	-8.04078	112.65005	8	
+SLB Golden Kids School	Dsn Pakis Kulon RT 01 RW 01, Ds Pakis, Kec Trowulan, Mojokerto	-7.58082	112.38557	8	
+Golden School	Jalan Soewoko 7, Lamongan	-7.11946	112.41901	8	
+TK Oxford Puri School	Jl. Jamrud No.2, Gresik	-7.14993	112.59698	8	
+John Photography School	JL. RAYA Jl. Jemur Andayani No.50 BLOK E25, Surabaya	-7.33262	112.74046	8	
+Xin Zhong School Pakuwon City	Pakuwon City, Jalan Kejawan Putih Barat 17, Surabaya	-7.27226	112.80778	8	
+Muhammadiyah 4 Elementary School Surabaya	Jalan Pucang Anom 93, Surabaya	-7.28415	112.75485	8	
+SMP Kristen 1 YPK School for Life	Jl. Kelud No.14, Malang Kota	-7.98020	112.62444	8	
+Bandung International School		-7.08333	113.08299	8	
+Ohayo Drawing School Surabaya	Ruko Gateway Junction TL 06/08 Gwalk Citraland, Surabaya	-7.28923	112.65332	8	
+Elementary School State 4 of Kendangsari	Jl. Rungkut Mejoyo Selatan X No.36, Surabaya	-7.32351	112.76495	8	
+Asy-Syarifiy Islamic Boarding School	Jl. Pondok Pesantren Asy-Syarifiy 67371, Lumajang	-8.23687	113.19610	8	
+Yanbu'ul Qur'an Boarding School	Jalan Raya Pati-Tayu KM/10	-6.70491	111.06119	8	
+Al Furqon Islamic School Of Ponorogo	Jalan KH Ahmad Dahlan 53, Ponorogo	-7.86317	111.47327	8	
+Ventura Hotel School	Jl. Raya Keleyan Socah, Bangkalan	-7.06263	112.72569	8	
+IPH Schools West Campus	Jalan Raya Darmo Permai 3 8, Surabaya	-7.27678	112.69686	8	
+Wisnu Karate School	Jalan Desa Klantingsari Kecamatan Tarik, Sidoarjo	-7.46608	112.55769	8	
+The Quatro Music School	Ruko Taman Gapura Citraland, Surabaya	-7.28994	112.65500	8	
+Al-Ya'lu International Outlook School	Jl. Teluk Mandar No.055, Malang Kota	-7.93300	112.65966	8	
+Baby Smile School	Jl. Manyar Kerta Adi IV No.2, Surabaya	-7.28308	112.78196	8	
+The Quatro Music School	Ruko Taman Gapura Citraland, Surabaya	-7.28507	112.65636	8	
+Madura Hotel School	Bangkalan	-6.96414	112.81546	8	
+Cita Hati High School	Jl. Raya Laguna KJW Putih Tambak No.26-30, Surabaya	-7.27953	112.80841	8	
+Cordova Islamic School	Jalan Raya Dharma Husada Indah 15, Surabaya	-7.27134	112.77419	8	
+DC-two English School	Jalan Flamboyan 86, Kediri	-7.84751	112.03207	8	
+Hayam Wuruk Gondang Vocational High School	Jl. Jend. Sudirman, Mojokerto Kabupaten	-7.60779	112.48831	8	
+CINTA HATI Elementary School ( Krian )	PG - TK - SD JL: Gub. Soenandar PS. No : 8, Sidoarjo	-7.46489	112.71365	8	
+Jiddan Q Primary School	Sidoarjo	-7.36768	112.77844	8	
+Khay Ming Montessori School	Surabaya	-7.26530	112.74300	8	
+Schatz Dental Aesthetic Clinic	The Mezzanine, Jl. Nginden Semolo No.38-40 A-12, Surabaya	-7.29990	112.76574	8	h
+Petra 1 Senior High School	Jl. Lingkar Dalam Barat Perumahan Graha Family, Surabaya	-7.29162	112.67740	8	
+Surabaya Music School	Jl. Manyar Tirtoyoso No.167B, Manyar Sabrangan, Kec. Mulyore, Surabaya	-7.28908	112.77116	8	
+State Senior High School 10 Surabaya	Jl. Jemursari I No.28, Surabaya	-7.32031	112.74049	8	
+Angullia Language School	Jalan Kyai Mojo 20, Malang Kabupaten	-8.04364	112.66966	8	
+Buah Hati Cita Hati School West Campus	Bukit Bali Citraland, Surabaya	-7.30037	112.63685	8	
+Vocational High School of Adhikawacana	Jl. Keputih Gg. IIIC Perumahan No.1, Surabaya	-7.29317	112.79967	8	
+State Senior High School 20 Surabaya	Jl. Medokan Semampir Indah No.119, Surabaya	-7.30755	112.78915	8	
+Raxton Music School	Jalan Lakarsantri Citra Raya 8, Surabaya	-7.26530	112.74300	8	
+Little Stars School	Jl. Rungkut Asri II No.23, Surabaya	-7.32626	112.77235	7	
+Wonderhands Montessori School	Jl. Raya Mulyosari, Surabaya	-7.26623	112.79620	7	
+Muhammadiyah Boarding School Al-Amin Putra Bojonegoro	No Jalan Basuki Rahmat No.44B, No Jl. Basuki Rahmat No.44B, Bojonegoro	-7.15917	111.89261	7	
+Surabaya Aquatic School	Griya Amerta 3, Surabaya	-7.31971	112.80767	7	
+International Business School Surabaya	Jl. Raya Dukuh Kupang No.157 B, Surabaya	-7.28868	112.71466	7	
+Banyuwangi Diving School	Jl. Bangsring Under Water, Banyuwangi	-7.09208	112.58534	7	
+Khay Ming Montessori School	Surabaya	-7.28661	112.66103	7	
+Khay Ming Montessori School	Surabaya	-7.28818	112.70963	7	
+Flamboyant Dance School	Jalan Lebo Agung V iv/9, Surabaya	-7.24976	112.77576	7	
+St. Agnes Catholic High School	Yayasan Yoseph, Jl. Mendut No.7, Surabaya	-7.25739	112.75494	7	
+ARTV School Surabaya	Jalan Rungkut Barata Raya 20, Surabaya	-7.33660	112.77267	7	
+Al-Haadi School	Kunjang, Kediri Kabupaten	-7.92908	112.13307	7	
+Chalidana Islamic School Primary	Puri Safira Regency K3 No.20, Gresik	-7.29901	112.57508	7	
+Khay Ming Montessori School	Surabaya	-7.29368	112.72257	7	
+Elementary School State of Wonorejo 274	Jl. Raya Wonorejo No.1, Surabaya	-7.31144	112.79686	7	
+Spins Interactional School	Jl. Karangan Pdam No.24, Surabaya	-7.30975	112.68905	7	
+SMP Daruttaqwa Full Day & Boarding School	Jalan KH Syafii 30, Gresik	-7.14586	112.60175	7	
+Islamic Intercultural School SMP Progressive Bumi Shalawat	Jalan Kyai Mojo 3, Sidoarjo	-7.41743	112.58372	7	
+PKBM Al Muhajirin Islamic School	Jalan Puri Surya Jaya 14, Sidoarjo	-7.38813	112.73238	7	
+Islamic Senior High School 2 Tulungagung	Jl.Ki Mangun Sakoro, Tulungagung	-8.07938	111.90282	7	
+Junior High School State 6 of Surabaya	Jl. Jawa No.24, Surabaya	-7.27391	112.74845	7	
+Twins Shop & Parking School	Jalan Kelud 8, Batu	-7.86764	112.52856	7	c
+Little Stars School	Jalan Penjaringan Asri II 25, Surabaya	-7.32417	112.78841	7	
+Berlian Modelling School	Jalan Kili Suci 79, Kediri	-7.82685	112.01784	7	
+SMA Negeri 3 Kota Madiun (International High School)	Jl. Ringroad Barat Madiun	-7.60153	111.53281	7	
+Tamiriyah Islamic School	Surabaya	-7.24515	112.73785	7	
+Quinna School of Fashion	Jalan Ciliwung 10, Malang	-7.96428	112.64943	7	
+Khairunnas Islamic boarding school Madiun	Jalan Timbangan No, Madiun	-7.65856	111.53659	7	
+Eve Modelling School	Jl. Kusuma Bangsa Nomer 38, Jombang	-7.54886	112.22607	7	
+PKBM Al Faizar Islamic School	Jalan Pemuda 44, Grobogan	-7.09118	110.91782	7	
+SMP Muhammadiyah 06 Sugihwaras "Golden School"	Jalan Raya Sugihwaras 660, Bojonegoro	-7.29713	111.95434	7	
+Ar-Rohmah "Putra" Boarding School	Jl. Raya Apel 61 Sumbersekar, Malang	-7.92292	112.57517	7	
+Saint Joseph Montessori School	Mansion Boulevard No. 2, Araya, Kecamatan Pakis	-7.93578	112.65038	7	
+Mayantara School	Jl. Puncak Mandala 40A, Malang	-7.97794	112.63564	7	
+Elbaith Rifa Islamic Happy School	Jalan Ki Ageng Gribig 17, Malang	-7.98209	112.66183	7	
+SMK Negeri 1 Bondowoso (High School)	Jalan KH Wahid Hasyim, Bondowoso	-7.91324	113.82908	7	
+Muslimat NU Islamic Elementary School	Jalan Jenggolo 53, Sidoarjo	-7.44309	112.71968	7	
+GREAT CRYSTAL INTERNATIONAL SCHOOL	Raya Darmo Permai III, Surabaya	-7.27905	112.69426	7	
+Merlion International School	Jl. HR. Muhammad 371, Surabaya	-7.28616	112.69530	7	
+Singapore School, Surabaya	Jalan HR Muhammad 371, Surabaya	-7.28594	112.70084	7	
+Ciputra International School Surabaya	Jalan Citra Raya, Surabaya	-7.29305	112.65152	7	
+Medical School of Ciputra University	UC Town, Citraland Made Sambikerep, Surabaya	-7.28546	112.63137	7	
+Recital Music School	Jalan International Village 1 D1/12, Surabaya	-7.29068	112.64832	7	
+Middleton By Etonhouse Pre-School	Bukit Telaga Golf TG1 No. 10-11, Citraland Lidah Kulon, Jawa, Kecamatan Lakarsantri	-7.29882	112.64992	7	
+Junior High School State 7 of Surabaya	Jalan Tanjung Sadari 17, Surabaya	-7.22386	112.73000	7	
+Santa Maria High School Surabaya	Jalan Raya Darmo 49, Surabaya	-7.28426	112.74033	7	
+Rever Hairdressing And Beauty School	jalan sulawesi no. 28, surabaya	-7.27694	112.74731	7	
+Junior High School of Muhammadiyah 9	Jalan Jojoran I 50, Surabaya	-7.27261	112.76465	7	
+Al Muslim Full Day School (Wawasan Lingkungan)	Raya Wadung Asri 39 F Pondok Candra, Sidoarjo	-7.34565	112.77024	7	
+Islamic Elementary School Wachid Hasyim	Jalan Raya Rungkut 99, Surabaya	-7.32914	112.76857	7	
+IPH Schools Indoor Gym	4th Floor of Raya Kedung Baruk 112-114, Surabaya	-7.31021	112.78582	7	
+Al Uswah Integrated Islamic Elementary School	Jalan Kejawan Gebang 5, Surabaya	-7.28696	112.80116	7	
+Sch Surabaya	Jl. Slamet No.11, Surabaya	-7.26091	112.74939	7	
+Taruna Junior High School Surabaya	Jalan Rungkut Mejoyo Utara I 2, Surabaya	-7.31921	112.76900	7	
+SD Yima Islamic School	Jalan KH Asyari 326, Bondowoso	-7.91436	113.83815	7	
+Ivy School	Royal Residence B5 no. 111, Surabaya	-7.32118	112.68732	7	
+SD Islam Full-Day School 'Raudlatul Jannah'	Jl. Jatisari Permai X / 2 Pepelegi, Waru, Sidoarjo	-7.35632	112.72093	7	
+Elementary School of Muhammadiyah 19 Surabaya	Jalan Ampel Kesumba 14, Surabaya	-7.23221	112.74314	7	
+Catholic High School St. Louis	Jalan Tidar 119, Surabaya	-7.25758	112.72083	7	
+Kartika National Junior High School	Jalan Raya Tenggilis 8, Surabaya	-7.32131	112.74823	7	
+SMP Muhammadiyah Boarding School	Jalan H.Ahmad Dahlan 1, Sidoarjo	-7.51630	112.74627	7	
+Miftahul Huda Private Elementary School	Jalan R A Kartini 26, Blitar	-8.17785	112.22679	7	
+Kedungwaru State High School	Jalan Dr Wahidin Sudirohusodo 12, Tulungagung	-8.05577	111.91199	7	
+Muhammadiyah Boarding School	Jalan Ir Sukarno 71, Blitar	-8.09147	112.17323	7	
+International Scholarship Committee	Jalan Raya Genengan 1, Malang	-8.09781	112.58295	7	
+Zha Zha Schierhorst	Dusun Sumberayu, Sumberberas, Kecamatan Muncar	-8.47020	114.31432	7	
+𝑆𝑐ℎ𝑜𝑜𝑙	Jalan KH Abdul Manan KM2, Banyuwangi	-8.48677	114.33179	7	
+Banyuwangi Diving School	Jl. Bangsring Underwater, Kecamatan Wongsorejo	-8.05523	114.43014	7	
+1st Private Pancasila High School	Jalan Diponegoro 69, Wonogiri	-7.81218	110.93832	7	
+My School SPIPAT	Jalan penanggungan No.06, Kediri	-7.81245	111.99894	7	
+Buah Hati School	Jalan Dharmahusada No. 183-185, Gubeng	-7.26712	112.77063	7	
+Elementary School State 1 of Kalisari	Jalan Mulyosari Utara 2, Surabaya	-7.26118	112.79652	7	
+Rhapsody Music School	Jl. Nanas 26-28, Surabaya	-7.25202	112.75453	7	
+Junior High School State 45 of Surabaya	Jalan Mulyorejo 184, Surabaya	-7.26366	112.78529	7	
+Annuqayah Senior High School	Jalan Bukit Lancaran PP. Annuqayah, Sumenep	-7.01667	113.86700	7	
+Elementary School of Muhammadiyah 3	Jalan Tambak Segaran 25, Surabaya	-7.24714	112.76051	7	
+Stepping Stones School	Jl. Raya Jajar Tunggal Selatan No.1 Blok E, Surabaya	-7.30249	112.70547	7	
+ASA Cendekia Junior High School	Jl. Garuda No.47 A, Sidoarjo	-7.38811	112.76127	7	
+Symphonia Music School	Jl. Kutisari Selatan II No.74 C, Surabaya	-7.33438	112.74337	7	
+MDC Junior High School	Diamond Hill DH 111, Surabaya	-7.28088	112.64669	7	
+M.I.M full day school -pare .kediri	Kediri	-7.76720	112.19753	7	
+Elyon Christian School Primary East	Jl. Sutorejo Prima Utara Blok PY No.8, Surabaya	-7.26039	112.79363	7	
+Elementary School State 5 of East Sidotopo	Jl. Platuk Donomulyo No.74, RT.011/RW.13, Surabaya	-7.22728	112.76746	7	
+Brindo International School	Jl. Mendut Regency No.D-15, Banyuwangi	-8.21962	114.36247	7	
+St.Agnes Senior High School Surabaya	Jalan Mendut 7, Surabaya	-7.25749	112.75492	7	
+Peristera Christian School	Taman Puspa Raya 1, Surabaya	-7.27796	112.64484	7	
+Junior High School GIKI 2 Surabaya	Jl. Raya Gubeng No.45, Surabaya	-7.27390	112.74710	7	
+Al Muslim Elementary School	Jl. Raya Wadung Asri No.39F, Sidoarjo	-7.34588	112.77213	7	
+Qur'anic Art School qas	Kunir, Lumajang	-8.22251	113.22144	7	
+Senior High School 4 of Budi Utomo Purwodadi	Grobogan	-7.12750	110.90921	7	
+MSD/PT. Schering-Plough, Pandaan	Pasuruan	-7.66279	112.69882	7	h
+MDC Junior High School	Diamond Hill DH 111, Surabaya	-7.28041	112.64368	7	
+Vocational High School State 4 of Surabaya	Jl. Kranggan No.81-101, Surabaya	-7.25627	112.73024	7	
+Petra 5 Christian Senior High School	Jl. Jemur Andayani XVII No.2, Surabaya	-7.33010	112.73750	7	
+ARTV School Surabaya	Jalan Rungkut Barata Raya 20, Surabaya	-7.33666	112.76870	7	
+Pelita Jaya School	Jalan Kertajaya Indah Timur 111, Surabaya	-7.27769	112.78114	7	
+AMAM Islamic Boarding School	Piranha Residence C7, Malang	-7.93022	112.63663	7	
+Chenny Han Beauty School	Jalan Mayjen Hr Muhammad 8/8, Surabaya	-7.28589	112.69742	7	
+Putra Harapan School Makarya Binangun H-10	Binangun Indah 9, Sidoarjo	-7.41943	112.72739	7	
+Mutiara Bunda School	Perum Ciputra Citra Harmoni, Blok B 14-16, Sidoarjo	-7.37546	112.64412	7	
+Smansaka Safer School	Tulungagung	-8.06397	111.86950	7	
+Catholic High School Santa Maria Malang	Jl. Raya Langsep No.41, Malang Kota	-7.97979	112.61418	7	
+Islamic Boarding School An Nur Sidoarjo	Jalan Desa Penatarsewu, Sidoarjo	-7.51636	112.74628	7	
+Filadelfia School	Jalan Babatan Pantai Utara 11A, Surabaya	-7.27905	112.80344	7	
+Filadelfia School	Jalan Babatan Pantai Utara 11A, Surabaya	-7.25460	112.77579	7	
+KB/TK Swan National School	Ruko, Jl. Swan Menganti Park No.20 Blok D.11, Gresik	-7.25911	112.58318	7	
+SMPI Ar-Rifaiyah Islamic Schools	Jalan Raya Lenteng-Saronggi, Sumenep	-7.02195	113.85480	7	
+KREBS English School	Jl.Kemuning, Tulungrejo, Pare, Kediri, Jawa Timur, Indonesia	-7.75671	112.18040	7	
+Bell Junior High School	Jl. Raya Menganti No.88, Surabaya	-7.31193	112.68737	7	
+Rajawali School of Hypnotism	Jalan Raya Kaliwadas 14, Brebes	-6.97626	112.29446	7	
+ARTV School	Ruko Rungkut Megah Raya 20, Surabaya	-7.30976	112.77029	7	
+Hamas School	Jalan Campurejo 17, Gresik	-6.89225	112.46539	7	
+TK Adni Islamic English School Surabaya	Cluster Boulevard, Pondok Maritim New Indah, Blok V No. 26, , Surabaya	-7.32721	112.68900	7	
+Desa Jaddih City, Sch, Bkl	Bangkalan	-7.08927	112.75438	7	
+SD Bias Full Day School	Rembang	-6.72342	111.34312	7	
+Sirojul Ulum Islamic Boarding School	Jl. Merak No.10, Kediri Kabupaten	-7.76301	112.21327	7	
+SAPTORENGGO 02 The STATE of ELEMENTARY SCHOOL	Malang	-7.94159	112.68977	7	
+Insan Madani School	Jl. Alastengah Gebang Selatan Desa Semambung Jatibanteng 683	-7.81831	113.69965	7	
+Public Elementary School of Bakalan Krajan 1	Jl. Pelabuhan Bakahuni, Malang Kota	-8.00161	112.60359	7	
+Ciputra International School	Surabaya	-7.29637	112.69604	7	
+Pondok Pesantren Gontor Putri 3, Boarding School	Karangbanyu	-7.38534	111.24792	7	
+Aqobah International School	Jl. Bakalan 1 Dusun Ngasem, Area sawah, Jombok, Kec. Ngoro, , Malang Kabupaten	-8.22488	112.63789	7	
+Aletheia Christian School	Jalan Kertanegara 1 no 9, Jember	-8.17594	113.68851	7	
+Parkiran School Bank Jack	Jl. Asparaga, Malang Kabupaten	-8.15832	112.45753	7	
+The Naff Elementary School	Jalan Penanggungan Bandar Lor Kec. Mojoroto, Kediri Kota	-7.81417	112.00082	7	
+Filadelfia Christian Senior High School	Jalan Babatan Pantai Utara 11, Surabaya	-7.25337	112.79254	7	
+Citahati International School (West Campus)	Surabaya	-7.30013	112.63690	7	
+Hamas School	Jalan Pasir Putih 1, Gresik	-6.88492	112.45540	7	
+Surabaya Hotel School	Jalan Joyoboyo 10, Surabaya	-7.29850	112.73470	7	
+Taekwondo School Karanganyar	Jl. Lawu No.78, Karanganyar	-7.59826	110.95430	7	
+School Science Center SPJ 2	Jalan Puri Surya Jaya 2, Sidoarjo	-7.34941	112.70316	7	
+Seribu Dewa Soccer School	Jombang	-7.60317	112.31126	7	
+Malang Hotel School	Jalan Masjid 37, Blitar	-8.09690	112.16447	7	
+Db Schenker Surabaya	Jalan Raya Diponegoro 150, Surabaya	-7.28148	112.73228	7	
+Surabaya Riding School	Surabaya	-7.24749	112.79749	7	
+Smp It Bakti Ibu Islamic Boarding School Madiun	Jl Ring Road Barat Madiun Jawa Timur	-7.61258	111.50778	7	
+Surya Inspirasi Schools - Kediri	Road Diversion 2 Bandara Dhoho, Desa Tiron, Kecamatan Banyak, Kediri Kabupaten	-7.77770	111.93089	7	
+Islamic Senior High School 2 Tulungagung	Jl.Ki Mangun Sakoro, Tulungagung	-8.08908	111.90738	7	
+SDN Penanggungan green school	Jalan Cimanggis 2, Malang	-7.97515	112.61662	7	
+SDIT Insan Permata (Fullday School)	Bojonegoro	-7.16593	111.87151	7	
+Vision Building Mawar Sharon Christian School	Marvell City, Surabaya	-7.28988	112.74635	7	
+TK Anugerah School	Jalan Taman Pinang Indah 2, Sidoarjo	-7.45605	112.70666	7	
+Pg & Tk Bright Kiddie School	Surabaya	-7.27685	112.69688	7	
+IPH Schools	Jl. Pattimura No.2, Surabaya	-7.27526	112.69534	7	
+Widjaja Music School	Jl. Raya Darmo Permai Tim. No.19P, Surabaya	-7.28426	112.70085	7	
+Air Defence Artillery School	JL Kesatrian Ds Pendem Kec Junrejo, Batu	-7.89919	112.58307	7	
+Berlian School	Jl. Berlian II, Gresik	-7.15173	112.59815	6	
+Al Falah Elementary School	Jl. Taman Mayangkara No.2-4, Surabaya	-7.29449	112.73965	6	
+PAUD Lab School	Jl. Lintasan, Kediri Kota	-7.80695	112.00397	6	
+SMP IT Walisongo Boarding School	Jalan Ketuwan 4, Blora	-7.19739	111.50372	6	
+Sawunggaling Elementary School	Jl. Ciliwung, Surabaya	-7.29605	112.73306	6	
+Adh-Dhuhaa Boarding Islamic School	Gentan Bagi, Sukoharjo	-7.66075	110.86102	6	
+Santa Maria Elementary School	Jl. Tumapel No.10, Surabaya	-7.28465	112.74108	6	
+Cmc School	Jalan Rungkut Mejoyo Selatan III Bl P-1/2, Surabaya	-7.32204	112.76354	6	
+Elementary School Ciptomulyo 1	Jl. Sartono S.H No.4, Malang Kota	-7.99260	112.63038	6	
+Surabaya grammar school	Wisata bukit mas II, Surabaya	-7.25747	112.75209	6	
+Surabaya Japanese School	Jl. Jetis Seraten No.2, RW.4, Surabaya	-7.32159	112.72750	6	
+The Saba School	Jl. Ciliwung, Banyuwangi	-8.21245	114.37081	6	
+Brawijaya University Medical School	Jalan Kampus Universitas Brawijaya, Malang	-7.95538	112.61339	6	h
+Miya Biya English School	Pesantren klutuk tambakboyo, Tuban	-6.79294	111.89848	6	
+Miya Biya English School	Pesantren klutuk tambakboyo, Tuban	-6.80295	111.84537	6	
+Logos Christian School	Andhika Plaza C/10-11, Jl. Simpang Dukuh No.38-40, Surabaya	-7.26043	112.74097	6	
+Santo Paulus Catholic Senior High School	Jl. Trunojoyo No.22C, Jember	-8.17415	113.70239	6	
+Petra 1 Christian Primary School	Jl. WR. Supratman No.46, Surabaya	-7.27992	112.73676	6	
+Ahmad Dhani Music School	Jl. Raya Dukuh Kupang No.200, Surabaya	-7.28808	112.71398	6	
+Aula INSCADA (International School of Smanda)	Mojokerto	-7.45831	112.44492	6	
+Islamic School MI Riyadul 'Ulum	Botolinggo, Bondowoso	-7.91667	113.81699	6	
+Cendekia Senior High School	Sidoarjo	-7.44726	112.73675	6	
+Al Ayyubi Vocational High School	Jl. Raya Warungdowo No.28, Pasuruan	-7.68638	112.88474	6	
+Makeup Secrets School	Jl. Ngagel Tama.A-10, Ruko Kanela No.D, Surabaya	-7.29067	112.75758	6	
+AAA Flying School	Jalan Ikan Dorang 7, Surabaya	-7.22913	112.72731	6	
+KB B.O.C Kids School	Jl. Mayor Abdullah No.22, Malang Kabupaten	-7.83026	112.69117	6	
+Elyon International Christian School	Kertajaya Indah Timur IV/41, Surabaya	-7.28101	112.78611	6	
+Berdikari Vocational High School	Jl. Prof. DR. Moestopo No.79A, Surabaya	-7.26526	112.76286	6	
+An Najaa Islamic Boarding School	Jember	-8.23696	113.41061	6	
+KB-TK Yaa Bunayya Islamic Full Day School	Jalan Kawi 12, Magetan	-7.65992	111.33289	6	
+Darul Ulum Agung Islamic Boarding School	Jalan Mayjen Sungkono 9, Malang	-8.00197	112.64436	6	
+Surabaya European School	Pakuwon Golf & Family Club, Villa Bukit Regensi, Surabaya	-7.29422	112.66569	6	
+Blambangan swimming school	Jln. Raya Sraten Kecamatan Cluring, Banyuwangi	-8.41677	114.24755	6	
+Muhammadiyah Boarding School Jetis Ponorogo	Jl. Ponorogo - Trenggalek	-7.93131	111.47491	6	
+Bioskop Mini 3D Goes to School	Jalan Abdurrahman Saleh Ruko Bale Ageng Town House No 2. Sam, Jombang	-7.53230	112.23286	6	
+SD Bayt Al-Fath (Islamic World School)	Jl. Raya Randegan, Sidoarjo	-7.49549	112.68084	6	
+SOB School Of Business	Jalan Ijen 20, Malang	-7.96401	112.62502	6	
+Al-Kindi School	Surabaya	-7.30481	112.65266	6	
+SD Indonesia Interactive Standard School	Jl. Sarangan No.32, Malang Kota	-7.96004	112.63324	6	
+Modern Boarding School Surya Buana Malang	Malang	-7.94448	112.60801	6	
+Elim Elementary School	Jalan Letjen Suprapto 21, Sragen	-7.42002	111.01736	6	
+Bin Baz Islamic School	Jl Srikandi Dusun Blender Desa Karangmojo Kecamatan Balong, Ponorogo	-7.94620	111.43681	6	
+Malang Riding School-MEC	Jl.simpang sunan kalijaga IV lowokwaru, Malang	-7.95187	112.60490	6	
+Lowokwaru 3 Elementary School	Jl. Sarangan No.1 3, Malang Kota	-7.96131	112.63468	6	
+Amanah Business School	Jl. Letda Suraji 79, Bojonegoro	-7.14145	111.86839	6	
+Kalam Kudus Christian School	Jalan Malenggang, Malang Kota	-7.96452	112.60545	6	
+Bina Cendikia Vocational High School	Jl. Semeru No.42, Malang Kota	-7.97486	112.62588	6	
+Habe Tec | Distributor Resmi Schneider, Legrand, GAE	Jl. Kertajaya No.185F, Surabaya	-7.27907	112.76192	6	
+Al Azhar International Islamic Boarding School	Jl. Raya Solo - Tawangmangu, Karanganyar	-7.62547	111.08712	6	
+Gracia Mvl School	Jl. Tidar No.57 003, RT.003/RW.07, Surabaya	-7.25746	112.72910	6	
+Spins International School	Jalan Darmo Permai Selatan XVI 28, Surabaya	-7.27851	112.68845	6	
+Taman Siswa Junior High School	Jl. Tumenggung Suryo No.17, Malang Kota	-7.96138	112.64145	6	
+Kelompok Bermain Little Hands School	Jl. Bangka No.69, Gresik	-7.15665	112.61465	6	
+Surabaya International School	Jalan Citra Raya 20B, Surabaya	-7.27914	112.77585	6	
+SMA Aisyiyah Boarding School	Malang Kabupaten	-7.82617	112.69598	6	
+Voice Corner of Neny School	Jl. Flores No.48, Madiun	-7.62972	111.52558	6	
+Miya Biya English School	Pesantren klutuk tambakboyo, Tuban	-6.82218	111.83965	6	
+LPK Orieda Japan Career School	Jl. Arjuna No.08, RT.10/RW.02, Madiun	-7.61733	111.46947	6	
+IM Music School	Jalan Panglima Sudirman 47, Surabaya	-7.26945	112.74398	6	
+Petra 2 Senior High School	Jalan Manyar Tirtoasri II 3, Surabaya	-7.28458	112.76853	6	
+Espansa School	panggul, Trenggalek	-8.24224	111.46832	6	
+Happyfeet Bilingual School	Jalan Danau Poso I D/25, Malang	-7.97754	112.65714	6	
+Falahiyah Islamic Elementary School	Jl. Raya Sidodadi No.501, Bojonegoro	-7.21679	111.92926	6	
+Petra Acitya Christian Junior High School	Jl. Taman Asri Selatan No.101, Sidoarjo	-7.35136	112.78944	6	
+Stella Maris Catholic Senior High School	Jalan Krembangan Barat 34, Surabaya	-7.24262	112.73437	6	
+Kautsar School	Valencia Residence 15, Sidoarjo	-7.39829	112.74641	6	
+Hotel School and Tourism Pelita Nusantara	Jl. Balowerti II No.26-30, Kediri Kota	-7.81018	112.01559	6	
+SMP Insan Cendekia Mandiri (Boarding School)	Jl. Raya Sarirogo - Sidoarjo	-7.41267	112.68276	6	
+Junior High School 11 Malang	Jl. Ikan Piranha Atas No.185, Malang Kota	-7.93273	112.63773	6	
+Mira Vidya Loka International School	Jalan Tidar 55, Surabaya	-7.25746	112.72906	6	
+Mutiara Quran Islamic Boarding School	Wonogiri	-7.94756	110.85939	6	
+School of Life	Jl. Klampis Anom I No.29, Surabaya	-7.29115	112.77721	6	
+State Vocational School 4 Jember	Jl. R.A. Kartini No.1, Jember	-8.17025	113.70126	6	
+Islamic Boarding School Nurul Ulum	Jl. Ciliwung No.56, Blitar Kota	-8.08862	112.16778	6	
+IPH PG & KG School East	Taman Intan Nginden, Surabaya	-7.30732	112.76878	6	
+Banyuwangi ECO School	Jalan Wijaya Kusuma 102, Banyuwangi	-8.20767	114.35142	6	
+ROYAL Family Christian School	Ruko Semut Megah 21A, Surabaya	-7.27326	112.74689	6	
+Schneider Indonesia. PT - Surabaya	Graha Pangeran Building, Jl. Ahmad Yani No.286 10th Floor, U, Surabaya	-7.33049	112.73025	6	
+Swara Narwastu School of Music	Jalan Malabar 21, Malang	-7.96909	112.62621	6	
+School of Journalism & Communication	Jalan Buring 25, Malang	-7.97076	112.62524	6	
+Yayasan Mutiara Kasih Terapis & Home Scholling	Jalan Pulo Seloko, Sidoarjo	-7.42597	112.70448	6	
+Anzarez Music School	Jl. Jemursari Utara V No.28, Surabaya	-7.32325	112.73775	6	
+Stella Maris Catholic Senior High School	Jalan Krembangan Barat 34, Surabaya	-7.23860	112.73421	6	
+Dna Business School	Nganjuk	-7.67236	111.89729	6	
+KB/TK Budi Mulia Islamic School	Jl. Rungkut Asri Timur IX No.17, Surabaya	-7.33080	112.78003	6	
+Eve Modeling School	Jl. Kusuma Bangsa No.38, Jombang	-7.54550	112.23079	6	
+Kalam Kudus School	Sekolah Kalam Kudus, Jl. Arif Margono No.18, Malang Kota	-7.98484	112.62485	6	
+Islamic Qon Junior High School	Jl. Rantau Gg. Masjid No.01 GKB, Gresik	-7.14196	112.61544	6	
+Dins Model School	RUKO MEGA GALAXY, Surabaya	-7.28224	112.78049	6	
+Strata Hotels Management School	Jl. Perniagaan No.50, Ponorogo	-7.81787	111.49770	5	
+Bandungrejosari 3 Elementary School	Jl. Janti Sel. No.69, Malang Kota	-8.00657	112.62568	5	
+SD Prima Cendekia Islamic School	Jl. Raya Wonoasri No.11, Kediri Kabupaten	-7.74595	111.96743	5	
+N.A Swimming School	Jl. Raya Babat - Jombang No.44, Bojonegoro	-7.11650	112.16460	5	
+Adni Islamic English School	Surabaya	-7.32669	112.68732	5	
+Officer Candidate School Rindam	Jl. Tidar No.40, Jember	-8.18368	113.72942	5	
+SCHolic	Tuban	-6.88044	111.99395	5	
+Diponegoro Islamic School	JL. KEPUTREN SUCI, Malang Kabupaten	-8.14175	113.63230	5	
+Junior High School of Muhammadiyah 6 Pucuk	Pucuk, Lamongan	-7.09946	112.26747	5	
+Macaroni schotel mamay	Jalan Made Kidul 9, Lamongan	-7.12633	112.39079	5	f
+Junior High School	Rembang	-6.70601	111.36517	5	
+Junior High School	Rembang	-6.75040	111.35114	5	
+Singapore National Academy Intl School	Surabaya	-7.29025	112.64886	5	
+Schonlyvin	Malang	-7.93002	112.61787	5	
+Basmalah Tahfidz School	Seventeen English Learning, Jalan Anyelir 30, Kediri	-7.75557	112.18259	5	
+Al Hidayah islamic boarding school	Gresik	-7.13749	112.49027	5	
+Belle Ballet School	Jalan Margorejo Indah, Surabaya	-7.31582	112.74509	5	
+Basmalah Tahfidz School	Seventeen English Learning, Jalan Anyelir 30, Kediri	-7.75366	112.18665	5	
+Kutei Music School	Jalan Raya Satelite Indah, Tanjungsari, Suko Manunggal, Surabaya	-7.26773	112.69339	5	
+Healing Way Medical Missionary Training School	Jalan Raya Bugis 102, Malang	-7.81082	112.72411	5	
+Ketawanggede 2 Elementary School	Malang	-7.94984	112.61044	5	
+Han Han Music School	Jl. Simpang Mega Mendung No.47A, Malang Kota	-7.97141	112.60608	5	
+Averroes Digital Islamic School	Perumahan Permata Jingga Blok Pinang No.5, Malang	-7.92906	112.61746	5	
+SD Agape Christian School	Jalan Raya Bratang Gede 112, Surabaya	-7.29798	112.75193	5	
+Scherly Salon	Jl. Simo Kwagean Kuburan No.31, Surabaya	-7.27189	112.71651	5	
+YPPI Dharmahusada Junior High School	Surabaya	-7.28054	112.77115	5	
+Dirgantara Flight Attendant School	Jalan Barata Jaya XIX 57a, Surabaya	-7.29941	112.75922	5	
+Beecomics Surabaya Comics School	Jalan Pacar 2a, Surabaya	-7.25686	112.74718	5	
+State Elementary School Kabobgan Kidul	Rembang	-6.70726	111.35676	5	
+Al Izzah International Islamic Boarding School	Jalan Pangkur 87, Surabaya	-7.27504	112.75627	5	
+Kantor Perwakilan Duta Business School Rembang	Jl. Diponegoro No.336, Pasuruan	-7.59885	112.78306	5	
+Bhakti Pertiwi Full Day School	Jl Raya Pakuniran - Paiton, Probolinggo	-7.71672	113.49995	5	
+Catholic Junior High School Santa Maria 2	Jl. Panderman No.7A, Malang Kota	-7.97365	112.61992	5	
+Lapangan Basket Vita School	Jalan Arif Rahman Hakim, Surabaya	-7.28992	112.78784	5	
+SMP Islam Jiken Boarding School	Blora	-7.00073	111.50484	5	
+Elementary School Arjowinangun	Gg. III, Malang Kota	-8.04163	112.64340	5	
+SCA School	Ruko 21 Klampis 51C, Surabaya	-7.28938	112.77589	5	
+Yasanegara High School	Magetan	-7.63962	111.33167	5	
+Pelita Jaya School	Jalan Sutorejo Utara 8, Surabaya	-7.26659	112.79366	5	
+Expert Driving School	Ruko Panji Makmur 26, Surabaya	-7.30994	112.76619	5	
+Schrift	jalan Sudiro, Batu	-7.87211	112.52633	5	
+Nurul Muthohhar Islamic Boarding School	penjalinan di dekat, Grobogan	-7.06723	110.98586	5	
+VITA SCHOOL Lighthouse Campus	Arif Rahman Hakim, Sidoarjo	-7.35460	112.79074	5	
+Balita Pre Schooling / Daycare / Bimbel	Perumahan Panorama Garden, Malang	-7.83130	112.67941	5	
+Indigo School of Music	Ruko, Jl. Raya Panjang Jiwo Permai No.A-8, Surabaya	-7.31022	112.76807	5	
+Internasional Godwins School	Jalan Raya Tenggilis 52, Surabaya	-7.32067	112.75551	5	
+Natasa Broadcasting School	Jalan Ketampon 1, Surabaya	-7.29218	112.67226	5	
+Elementary School State 3 of Tembok Dukuh	Jl. Asem Jaya Sekolahan, Surabaya	-7.24948	112.71804	5	
+Rhapsody Music School	Jalan Dukuh Kupang Barat 1A/26, Surabaya	-7.28740	112.70855	5	
+Senior High School 1 Glenmore	Jalan RS. Bhakti Husada Krikilan - Glenmore, Banyuwangi	-8.29894	114.02998	5	
+Bina Avia Persada, School of Pramugari	Surabaya	-7.27616	112.79015	5	
+Bina Bangsa Christian School	Jalan Borobudur 26, Malang Kota	-7.93946	112.63734	5	
+Fatmah Islamic Boarding School	Jl. Anggur No.227, Pasuruan Kabupaten	-7.60117	112.78452	5	
+Vocational School Pelita Harapan	Jalan Diponegoro 94, Bojonegoro	-7.14697	111.60406	5	
+Baby Smile School	Taman Puspa Raya 20, Surabaya	-7.27729	112.64533	5	
+Junior High School 2 Genteng	Jalan Anggrek, Banyuwangi	-8.20246	114.33685	5	
+Al ASNA Ringinagung pare kediri islamic boarding school	jalan raya pare kandangan, Kediri	-7.77862	112.12511	5	
+Peek A Boo School and Vision	Surabaya	-7.35089	112.77834	5	
+Pandanwangi 4 Elementary School	Malang	-7.95604	112.65733	5	
+Al Haramain Islamic School	Jl Imam Ghazali, Sampang	-7.19343	113.23579	5	
+Jendela MTB School	Jl. KH Hasbullah Banjarejo pagelaran malang	-8.18165	112.61999	5	
+Smkn 11 Surabaya Eco School	Jalan Siwalankerto Permai 1A, Surabaya	-7.34012	112.73876	5	
+Ignatius Slamet Riyadi Catholic High School	Jl. Untung Suropati No.61, Bojonegoro	-7.15840	111.87843	5	
+SMK Attanwir Green School	Jl. Raya Talun, Bojonegoro	-7.17632	112.01553	5	
+Junior High School 2 Jombang	Diponegoro Street, Jombang	-7.55495	112.23326	5	
+AHA Right Brain School - MF Nganjuk	Jalan Trunojoyo 23, Nganjuk	-7.61801	111.90252	5	
+ED Management Entrepreneur School	Purwosari Kel., Purwosari, Pasuruan, Indonesia	-7.76154	112.73693	5	
+Manbaul Ulum Boarding School	Pati	-6.71672	111.09750	5	
+Gracia Nusantara School	Sekolah Gracia Nusantara, Jl. Bunga Lely No.57, Malang	-7.95405	112.62535	5	
+Assalafi Islamic School_Truwolu	Jl.Pencol no 02,Truwolu,Ngaringan,Grobogan	-7.07166	111.15635	5	
+St. Carolus Senior High School	Surabaya	-7.26183	112.67729	5	
+SMA Manarul Qur'an Boarding School	Paciran, Lamongan	-6.87042	112.34492	5	
+SMP Asy-Syarifiy Islamic Boarding School	Jl. Pondok Pesantren Asy-Syarifiy Pandanwangi-Tempeh-Lumajan	-8.20000	113.16701	5	
+Hayyin Archery School	Gresik, Indonesia	-6.93422	112.43777	5	
+Delicius Resto School	Kediri	-7.81994	112.02068	5	f
+Muhammadiyah Junior High School 4	Jalan Gadung II, Surabaya	-7.30699	112.73859	5	
+AHA Right Brain School	Jln.R.A Kartini No.23, Probolinggo	-7.76397	113.41649	5	
+MTs Muhammadiyah 7 Sambi Virtual School	Sragen	-7.48009	111.11397	5	
+Nik's Karamasu International Talent School	Jalan Manyar Rejo 8 45, Surabaya	-7.29653	112.76666	5	
+Patisserie School Surabaya & Semarang	Jl. Raya Jemursari 244, Surabaya	-7.31909	112.74969	5	
+Patisserie School Surabaya & Semarang	Jalan Raya Jemursari 246, Surabaya	-7.32469	112.73811	5	
+Medical School Widya Mandala Catholic University	Pakuwon City, Jalan Kejawan Putih Barat 17, Surabaya	-7.28185	112.80730	5	
+Acha's Schotel	Jalan Gading Fajar 2E, Sidoarjo	-7.45389	112.71999	5	f
+Acha's Schotel	Jalan Gading Fajar 2E, Sidoarjo	-7.46365	112.70225	5	f
+English Camp of Al-Qodiri Islamic Boarding School	Jalan Manggar 139, Jember	-8.15943	113.69295	5	
+Scheme Cafe & Resto	Jalan Kalpataru 25, Malang	-7.95087	112.63113	5	c
+NURUL ISLAM SMART School Krembung, Sidoarjo	Jl. Belakang Pasar Krembung, Sidoarjo	-7.50935	112.62125	5	
+Islamic Elementary School Hidayatul Islam Gembong	Jln. Km 1 Kec. Gembong Kab, Pati	-6.70311	110.94462	5	
+Stroberi Fullday School	Jl. Tembaan Gg. 1 No.44, Jombang	-7.53766	112.27885	5	
+Bright Kiddie School	Jalan I Gusti Ngurah Rai Ruko Puri Mas Bl A-1/1, Surabaya	-7.33587	112.78477	5	
+Junior High School 2 Jombang	Jalan Diponegoro 1, Jombang	-7.47079	112.27168	5	
+Subulussalam Islamic Boarding School Surabaya	Jl. Ploso Tim. VI No.51, Surabaya	-7.25486	112.77559	5	
+Bakti Nusantara Private Vocational School	Wonogiri	-7.82632	111.06418	5	
+Taquma Elementary School	Jl. Jemur Ngawinan No.54, Surabaya	-7.32760	112.73462	5	
+SOB School Of Business	Jalan Besar Ijen 90-92, Malang Kota	-7.96805	112.62395	5	
+Daar Al-Faqih Boarding School	Jl. Kauman No.9 Nguling, Pasuruan	-7.71438	113.08195	5	
+Al Ittihad Al Islami Camplong Boarding School	Jl. Raya Camplong No.15, Sampang	-7.21286	113.33121	5	

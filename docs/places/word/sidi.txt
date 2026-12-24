@@ -1,0 +1,21 @@
+Makanan Khas Jawa Warung Sidik	Jalan Agus Salim 47, Batu	-7.88181	112.52969	9	f
+Masjid Merah Moekhlas Sidik	Jalan, Pasuruan	-7.67874	112.69035	9	m
+Masjid Ash-Sidiq	Parkir SMK 7 Surabaya, Jalan Pawiyatan 2	-7.26317	112.76632	8	m
+Warung Bu Sidik	Jl. Raya Tajinan No.8, Malang Kabupaten	-8.04934	112.68156	8	f
+Sidik Bengkel	Jl. Raya Situbondo, Banyuwangi	-8.12157	114.39632	8	
+Planet Ban KH Sidiq	Jl. KH Shiddiq Kelurahan No.110, RT.2/RW.3, Jember	-8.18257	113.69131	8	
+Pengacara Perceraian W. Sidik Rastra Hendra	Jl. Sri Gading, Ponorogo	-7.90272	111.46402	8	
+SIDIworkshop	Jl. Imam Bonjol, Beloran 03, Sragen	-7.43028	111.01122	8	
+Rumah makan Sidiq	Jalan KH Agus Salim 106, Batu	-7.88166	112.52943	7	f
+Sidiq Cell	Jl Manggar Gg 4 Gebang, Kecamatan Patrang	-8.16574	113.69490	7	
+Warung Nasi Sidik	Jl. Agus Salim, Batu	-7.88187	112.52967	7	f
+Masjid As Sidiq	Jalan Komisaris Besar Polisi Muhammad Duryat, Sidoklumpuk, R, Sidoarjo	-7.45283	112.71725	6	m
+SMK Siding Puri Lenteng	Jalan Kalimas 5, Sumenep	-7.03731	113.78773	6	
+Warung Totokan Bu Sidik	Jalan Wilis, Blitar	-8.09717	112.16132	6	f
+Soto Cak Sidik	Jl. Tambaksari No.6B, Surabaya	-7.25439	112.75474	5	f
+sidik	Jalan Pandan 5, Malang	-7.97387	112.61844	5	
+sidik	jalan pandan no 5, Malang	-7.95206	112.62334	5	
+SidiqKech	Jl. Kustin, Jambean, Sidokerto, Kec. Pati, Kabupaten Pati, J	-6.73981	111.03806	5	
+Sate Padang Ajo Sidi	Jl. Ahmad Yani, Surabaya	-7.33859	112.72944	5	f
+SidiqKech	Jl. Kustin, Jambean, Sidokerto, Kec. Pati, Kabupaten Pati, J	-6.73022	111.03271	5	
+Sidi taman sari kerjo	Sidi rt 01/01, tamansari, kerjo, karanganyar	-7.58512	111.06128	5	

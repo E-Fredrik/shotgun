@@ -1,0 +1,26 @@
+Warung Mertua	Jl. Tuban - Babat No.122	-7.03511	112.14553	9	f
+Rumah Makan Bu Endang	Jl. Tuban - Babat, RT.01/RW.01	-7.02686	112.14531	9	f
+Bambu Unik	Penidon Plumpang Tuban Jawa Timur	-7.03527	112.14543	9	
+ganep coffe	Jalan Raya, RT.15 RW04, Tuban	-7.03018	112.14539	9	c
+SDN Compreng I	Jalan Raya Widang, Tuban	-7.02834	112.14533	8	
+Area 55 Coffee	Jln Raya Tuban	-7.02539	112.14525	8	c
+Warung Mbak Jelly	Jl. Nasional 1 No.122, RT.17/RW/RW.RT.17, Tuban	-7.03363	112.14535	8	f
+Apotek Astri Farma	penidon II, Rt 09 RW 02 Desa Penidon, Kecamatan Plumpang	-7.03102	112.14436	7	h
+Jasa konsultan pajak Tuban	Jl, Pendidikan Rt.06 Rw.02, Tuban	-7.02911	112.14986	7	
+Masjid Baitur Rohmat	Jl. Raya Compreng, Tuban	-7.02937	112.14539	7	m
+Balai Desa Compreng	Jl. Raya Plumpang Compreng No.15, Tuban	-7.02796	112.14543	7	
+Warkop Telon Compreng	Jl. Raya Plumpang Compreng, RT.16/RW.04, Tuban	-7.03117	112.14542	6	c
+MWC NU Kecamataan Widang	Jalan Raya Widang 5, Tuban	-7.02822	112.14542	5	
+Madinah Elektric	Jalan Raya Widang, Tuban	-7.02982	112.14552	5	
+Vokari	Jalan Desa Mrutuk, Tuban	-7.03363	112.14726	5	
+Warkop Sriwibowo	Jl. Tuban - Babat, RT.14/RW.14	-7.02977	112.14538	5	c
+POLRES Tuban	Tuban	-7.02137	112.14294	5	
+SPBU Pertamina 54.623.10 Compreng	Jl. Raya Compreng, Tuban	-7.03387	112.14572	5	g
+Ponpes Al-Fattah Compreng	Tuban	-7.03101	112.14419	5	
+Koramil 0811/08 Widang	Jl. Raya Compreng, Tuban	-7.03309	112.14550	4	
+Syifa Cell	JL. Compreng, No. 437 RT / RW. 16 / 04, Compreng, Jl. Raya W, Tuban	-7.03079	112.14542	4	s
+Warung Mbak Trie	Jl. Tuban - Babat No.122	-7.03311	112.14526	4	f
+Nyidam Sarii	AH2, Tuban	-7.03480	112.14555	3	c
+Piknikhappy	Jl Raya Pakah Plumpang Samping SMA, Tuban	-7.03698	112.14541	3	
+Warkop PS Gg. Buntu	Gg. Mangga, Tuban	-7.02368	112.15499	3	c
+Warung Kopi Khaesa	Tuban	-7.03076	112.14523	3	c

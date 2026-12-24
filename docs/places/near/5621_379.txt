@@ -1,0 +1,35 @@
+Basis Cell	Jl. Diponegoro No.09, RT.1/RW.7, Mojokerto Kabupaten	-7.59047	112.43011	9	
+Masjid Al-Azhar Dinoyo	Jl. Raya Kartini, Mojokerto Kabupaten	-7.59044	112.43066	9	m
+Pasar Dinoyo Jatirejo	Pasar Dinoyo Jatirejo Mojokerto, Mojokerto Kabupaten	-7.59128	112.42905	9	f
+Wan street screen printing	jl.jabung jatirejo mojokerto	-7.59023	112.43117	9	
+SMK Negeri 1 Jatirejo	Jalan Raya, Mojokerto Kabupaten	-7.58326	112.42250	9	
+UD Podo Perlu	Jl. Diponegoro No.11, Mojokerto Kabupaten	-7.59058	112.43009	9	
+Warung Lodeh dan Sambelan	Jl. Dinoyo - Padangan, Mojokerto Kabupaten	-7.59024	112.43958	8	f
+Puskesmas Jatirejo	Jl. Basuki Rahmat No.26, Mojokerto Kabupaten	-7.59091	112.43305	8	h
+Paula Salon	Jl. Diponegoro No.3, Mojokerto Kabupaten	-7.59024	112.43009	8	
+Taman Kanak-Kanak Dharma Wanita Dinoyo I	Jl. Diponegoro No.116, Mojokerto Kabupaten	-7.59198	112.42810	8	
+Bank Rakyat Indonesia	Ds Dinoyo, Mojokerto	-7.59293	112.43064	7	a
+Shinta Motor	Jalan Raya Kartini, RT.01/RW.07, Mojokerto	-7.59042	112.43108	7	
+BRI Unit Jatirejo Cs_0811342428	Dinoyo, Mojokerto	-7.59025	112.43520	7	a
+Kuburan Cell	RT.1/RW.1, Mojokerto Kabupaten	-7.58209	112.42007	7	
+Smkn 1 Jatirejo	JL. RAYA SUMENGKO JATIREJO, Mojokerto	-7.58267	112.42283	7	
+Alyu Cell	Mojokerto Kabupaten	-7.59181	112.43250	7	
+Omah Parfum	Mojokerto Kabupaten	-7.59165	112.42771	7	
+PP. Ismul Haq Mojokerto	Mojokerto Kabupaten	-7.58981	112.42435	7	
+SMK Ma'arif NU Jatirejo	JL. Raya Bulak Sempu Desa Sumengko, Mojokerto Kabupaten	-7.58287	112.42313	6	
+Warkop S	Jl. Imam Bonjol, Mojokerto Kabupaten	-7.58772	112.42923	6	c
+Semar Relawan	Jl. Diponegoro No.23, Mojokerto Kabupaten	-7.58793	112.42939	5	
+Balai Desa Dinoyo	Jalan Dinoyo, Mojokerto	-7.59155	112.42648	5	
+Warung Kopi Cak Nardi	Jl. Raya Kartini No.17, Mojokerto Kabupaten	-7.59054	112.43241	5	f
+cell'Q handphone & service	Jl.sisingamangaraja, Mojokerto Kabupaten	-7.59070	112.42945	5	
+Yon's Catering Service	RW07 Jl. Raya Kartini No.RT.01, Mojokerto Kabupaten	-7.59105	112.43076	5	f
+Mari mBurger	Pasar, Mojokerto Kabupaten	-7.59120	112.42851	5	f
+Gado Gado Bu Ana	Jl. Dinoyo - Padangan, RT.04/RW.07, Mojokerto Kabupaten	-7.59044	112.43355	4	f
+Paintmod	Dinoyo Jatirejo Dsn Candi RT2 / RW7, Timur SDN DINOYO 2, Mojokerto Kabupaten	-7.59103	112.43365	4	
+Mie Ayam Spesial Cak Harun	Mojokerto Kabupaten	-7.58033	112.43974	4	f
+Showan Coffee	Jl. Raya Dinoyo No.2, Mojokerto Kabupaten	-7.59061	112.42414	4	c
+Penyetan pak sis	Jl. Dinoyo - Padangan, Mojokerto Kabupaten	-7.58987	112.43369	4	f
+Bank BRI CRM Unit Jatirejo	Jl. Diponegoro No.36, Mojokerto Kabupaten	-7.59102	112.42957	3	a
+Ma Hidayatul Falah	Mojokerto Kabupaten	-7.58922	112.42478	3	
+Toko Griya Muslim	Jl. Raya Dinoyo, RT.1/RW.2, Mojokerto Kabupaten	-7.59183	112.42820	3	
+Gorengan Kekinian Pak San	Mojokerto Kabupaten	-7.59010	112.42574	3	f

@@ -1,0 +1,41 @@
+Toko Casil	Brt. lapangan Desa Talang Kecamatan Rejoso, Nganjuk	-7.52768	111.90915	9	
+SD Negeri 1 Rejoso	Jl. Raya Pud No.02, Nganjuk	-7.52691	111.90120	9	
+Indomaret	Jl. Bojonegoro No.4, Nganjuk	-7.52703	111.90585	9	s
+Pasar Rejoso	Jl. Raya Gondang, Nganjuk	-7.52771	111.90540	9	f
+Klinik Keluarga Kita	Jl. Bojonegoro No.16, Nganjuk	-7.52490	111.90629	9	h
+Kantor Desa Talang	Jl. Kademangan Ds. Talang Kec. Rejoso, Nganjuk	-7.52701	111.90671	9	
+Warung Kopi Echa	Jalan Rejoso Gondang, Nganjuk	-7.52764	111.91266	9	c
+Kantor Kecamatan Rejoso	Jl. Bojonegoro No.01, Nganjuk	-7.52743	111.90569	9	
+Puskesmas Rejoso	Jl. Raya Pud No.1, Nganjuk	-7.52658	111.90061	8	
+Warkop Cak Pri Kendang	Jl. Nganjuk - Gondang No.16	-7.52798	111.91906	8	c
+Cafe Benk	Jalan Dusun Rejoso, RT.02/RW.03, Nganjuk	-7.52847	111.90532	8	c
+Bakso Tiga Bola	Jl. Bojonegoro No.13, Nganjuk	-7.52601	111.90586	8	f
+F Celluler Communication	Jl. Jati Tengah, RT.03/RW.07, Nganjuk	-7.52858	111.90111	8	
+Jogleng Arts	Jalan Rejeki No.9, Nganjuk	-7.52858	111.90538	8	
+Risma 2	Jalan Dusun Rejoso, RT.02/RW.03, Nganjuk	-7.52827	111.90553	8	
+Yhosy Computer	Timur BRI, Jl. A Yani, Nganjuk	-7.52755	111.90714	8	
+Bengkel Mitra Wahyu Mandiri	Jl. Panglima Sudirman, Nganjuk	-7.53501	111.91036	8	
+Sanggar Rias Dewata Salon	Unnamed Road, Nganjuk	-7.52538	111.90671	8	
+SMP Negeri 1 Rejoso	Nganjuk	-7.52274	111.90430	8	
+Pondok Mlorah Pesantren Nahdlotul Muta'allimin	Jalan Diponegoro 1, Nganjuk	-7.53413	111.91303	8	
+Lapangan Talang	Lapangan Desa Talang Kec. Rejoso, Nganjuk	-7.52758	111.90969	8	
+Masjid Nur Muklishin	Desa Talang Kecamatan Rejoso, Nganjuk	-7.52782	111.90656	7	m
+Kali Margomulyo	Nganjuk	-7.52222	111.90666	7	
+Warkop ARNI	Jl. Nganjuk - Gondang	-7.52784	111.91875	7	c
+Balai Desa Rejoso	Jalan Nganjuk- Rejoso	-7.52827	111.90437	7	
+Masjid Besar Al-Huda	Jalan Nganjuk- Rejoso	-7.52669	111.90138	6	m
+Bank Jatim KCP Rejoso	Nganjuk	-7.52556	111.90609	6	a
+Bank BRI Unit Rejoso Utara	Jl. Raya, Nganjuk	-7.52757	111.90692	6	a
+WW Bird Rejoso	Desa Rejoso, RT. 03 / 02, Nganjuk	-7.52663	111.90112	5	s
+Gubuk Ebroz	Gg. Alpokat, Nganjuk	-7.53339	111.90295	5	f
+Bakso Balungan	Nganjuk	-7.52540	111.90605	5	f
+Pengobatan Ruqyah Gus Rifa’i	Nganjuk	-7.52574	111.90589	4	
+Indah Salon	Jl. Bojonegoro No.50, Nganjuk	-7.52308	111.90677	4	
+Balai Desa Jatirejo	Nganjuk	-7.53881	111.90679	4	
+Praktek gus muh	Desa, RT.02/RW.01, Nganjuk	-7.52750	111.90550	4	
+TK RA Perwanida Rejoso	Jalan Pud, Nganjuk	-7.52674	111.90166	4	
+Lesehan Pecel Tumpang	Nganjuk	-7.52703	111.90563	4	f
+Cafe Hoky 46	Nganjuk	-7.53633	111.91514	4	c
+Kantor Kecamatan Rejoso	Jalan Bojonegoro 1, Nganjuk	-7.52073	111.90739	4	
+Pos Rejoso Yamaha Mataram Sakti	Jl. Bojonegoro, Nganjuk	-7.52557	111.90601	3	
+Onia Shop	Nganjuk	-7.52670	111.90582	3	

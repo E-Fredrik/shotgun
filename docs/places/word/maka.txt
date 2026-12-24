@@ -1,0 +1,200 @@
+Rumah Makan Banyumili	Jl. Tirto Mudo, Magetan	-7.63078	111.28003	9	f
+Rumah Makan Lestari	Jalan Kartini, Glundengan, Jember	-8.17026	113.70098	9	f
+Rumah Makan Kerta Sari	Jalan Letjen Sutoyo 80, Malang	-7.95987	112.63736	9	f
+Rumah Makan Wali Songo	Jl. Raya Gresik, RT.03/RW.05, Tuban	-6.90250	112.13132	9	f
+Rumah Makan KURNIA	Jalan Ahmad Yani 53, Pasuruan	-7.63492	112.89386	9	f
+Rumah Makan Pandansari	Jl. Brigjen Abdul Manan No.70, Malang Kabupaten	-7.85198	112.48522	9	f
+Warung Makan Om Gi	Jl. Bimo Suci Sebelah timur SMP 2, Ponorogo	-7.89721	111.32317	9	f
+Rumah Makan Minang Agung	Jl. Raya Semarang - Tuban No.Km. 19	-6.79160	111.92870	9	f
+Rumah Makan Al Madinah	Jl. Diponegoro No.18, Batu	-7.87139	112.52769	9	f
+Rumah Makan Darmo	Jl. Raya Sidorejo No.49, Sidoarjo	-7.38022	112.62343	9	f
+Rumah Makan Mbah Koplak	Jl. Dermojoyo, Nganjuk	-7.61165	111.90553	9	f
+Nasi Campur Khas Makassar Nona Lanny	Jl. Babatan Pantai Utara XIII No.25-A, Surabaya	-7.25549	112.78703	9	f
+Rumah makan mbok irah	Jl. Raya Mojo No.283, Kediri Kabupaten	-7.91058	111.96140	9	f
+Rumah Makan Pringgondani Magetan	Jalan Manggis 67, Magetan	-7.65513	111.32670	9	f
+Rumah makan tirta maju	Jl. Jajag-Bangorejo, Banyuwangi	-8.45684	114.18245	9	f
+Rumah Makan Kurnia	Jl. Deandels, RT.4 RW3, Lamongan	-6.86798	112.36013	9	f
+Rumah Makan Pak Wito	Jalan Raya Rejosari, RT.01/RW.01, Gresik	-7.24316	112.58104	9	f
+Makam Bung Karno	Jl. Ir. Soekarno, Blitar	-8.08482	112.17607	9	
+Coto Makassar Daeng Kulle	Jl. Achmad Jais No.4, Surabaya	-7.25554	112.74238	9	f
+Makam Mbah Mas Sanusi Basyaiban	Jl. Zainal Abidin No.12, RT.01/RW.01, Sidoarjo	-7.34984	112.77550	9	m
+Rumah Makan Tra Damayanti	Jl. Supriadi No.48, Nganjuk	-7.58684	112.10960	9	f
+Rumah Makan Kertanegara	Jalan Kertanegara 1, Malang Kota	-7.97711	112.63578	9	f
+Rumah Makan Tera' Bulan	Jl. Raya Ketengan No.69, Bangkalan	-7.04157	112.77428	9	f
+Rumah Makan Sultan	Jl. Sanggrahan No.rt 03/08, Wonogiri	-7.81701	110.99638	9	f
+Rumah Makan Garang Asem Bu Eko	Jalan Raya, RT.01/RW.01, Kediri Kabupaten	-7.74666	111.96839	9	f
+Rumah Makan Galombo	Jl. Pacet Barat, RT.02/RW.02, Mojokerto Kabupaten	-7.67027	112.54044	9	f
+Rumah Makan Dewi Sri	Jl.raya mojosari mojokerto	-7.49658	112.46568	9	f
+Rumah Makan Dewi Sri	Jl.raya mojosari mojokerto	-7.49753	112.46958	9	f
+Rumah Makan Pojok II	Jombang	-7.57456	112.18815	9	f
+Rumah makan kebunku	Kuwu Kel., Kradenan, Grobogan, Indonesia	-7.12734	111.13451	9	f
+Rumah Makan 44S	Jl. Lisman, Bojonegoro	-7.15360	111.90115	9	f
+Rumah Makan Miraza	Jl. Brigjend Katamso No.414A, RW.Rewwin, Sidoarjo	-7.35030	112.75533	9	f
+Depot Coto Makassar Amalia	A12 gebang tunggul, Jl. Teratai, Jember	-8.17103	113.67863	9	f
+Gubug Makan Mang Engking	Jl. Raya Bandara Juanda No.20, Sidoarjo	-7.38042	112.74055	9	f
+Rumah Makan Padang Ampera Gelora Indah	Jalan Panglima Sudirman, Gresik	-7.16594	112.65455	9	f
+Coto Makassar Daeng Rewa	Jalan Manyar Kertoadi 81e, Surabaya	-7.28169	112.78401	9	f
+Coto Makassar Daeng Muchtar	Jl. Raya Kupang Indah No.55, Surabaya	-7.27679	112.70797	9	f
+Rumah Makan DRAGON	Jl. Gatot Subroto No.9, Jombang	-7.53916	112.24877	9	f
+Warung Makan Mbak Fitri (Cabang Serayu)	Jl. Serayu Timur VI No.76f, Madiun	-7.64704	111.52448	9	f
+Rumah Makan Rindang 84	Jalan Ahmad Yani 30, Pati	-6.73991	111.02774	9	f
+Rumah Makan Lumintu	Jl. Gempol - Mojokerto, RT.02/RW.04, Pasuruan	-7.56768	112.66031	9	f
+Warung Makan Lesehan Pak Banjir	Raya semanding no. 60, Desa semanding kecamatan kauman kabup	-7.88680	111.40762	9	f
+Rumah Makan Praukuno	Jl. Jend. Sudirman No.158, Rembang	-6.70546	111.36004	9	f
+Rumah Makan Acu Aling	Gang Dapuan Bendungan III 1, Surabaya	-7.22938	112.73505	9	f
+Rumah Makan Nam Cheong	Jl. Pahlawan No.58, Surabaya	-7.24904	112.73812	9	f
+Makam Muslim Wikondo Bali	Banyu Biru, Jembrana	-8.34236	114.55032	9	
+Rumah Makan Nya Lete'	Jl. Jaksa Agung Suprapto No.8, Bangkalan	-7.02529	112.75027	9	f
+Warung Makan Pak Galo	Tempelan Blora	-6.96871	111.41521	9	f
+Makaroni Bulan Sabit Ponorogo	Jln. Pengkeran RT 02/RW 02 Dukuh 4 Desa Demangan, Kecamatan , Ponorogo	-7.92289	111.47858	9	f
+Rumah Makan Sumatra	Jl. Proklamasi No.47, Gresik	-7.16424	112.64503	9	f
+Rumah Makan Prasmanan Ibu Soes	Jl. Kutisari Indah Utara IV No.6, Surabaya	-7.33814	112.74885	9	f
+Warung Makan Prasmanan Umisari	Jl.Raya Malang-blitar,Kesamben, Pohgajih	-8.13421	112.38732	9	f
+Rumah Makan Lombok Abang	Jl. Ngawi Padangan, Bojonegoro	-7.17979	111.60204	9	f
+Rumah Makan Padang Sari Bundo	Jl. Masjid No.7, Blitar	-8.09864	112.16427	9	f
+Kebon Pring Rumah Makan Lesehan	Jl. Jend. A. Yani No.235, Pasuruan	-7.63234	112.88864	9	f
+Warung Makan Doa Si Embok	Jl. KH. Mimbar No.92, Jombang	-7.53258	112.23550	9	f
+Rumah Makan Bidadari	Jl Raya Denpasar Gilimanuk Desa Banyubiru, Kab. Jembrana, Ka, Kabupaten Jembrana	-8.34495	114.57146	9	f
+Agen Makaroni Mantan Makting	Jl. Tirtonadi, RT.002/RW.008, Jember	-8.22086	113.44754	9	f
+Rumah Makan Sari	Jl. KH. Wahid Hasyim No.158, Jombang	-7.54305	112.23745	9	f
+Rumah Makan Lesehan Mbak Kar	no. 027,, Jl. Raya Panunggalan, Grobogan	-7.12658	111.05249	9	f
+Makanan Khas Jawa Warung Sidik	Jalan Agus Salim 47, Batu	-7.88181	112.52969	9	f
+Rumah Makan Padang Ampera	Jl. Kunden Raya, Pati	-6.73702	111.04380	9	f
+Rumah Makan Suka-Suka	Jalan Dr. Wahidin Sudiro Husodo 1, Pati	-6.75303	111.03943	9	f
+Rumah Makan Vita	Jl. RE Martadinata No.39A, Bondowoso	-7.91491	113.82529	9	f
+Rumah Makan Uni Iyen	Jalan Sunan Kalijogo No.60, Latsari, Latsari, Kecamatan Tuba, Kabupaten Tuban	-6.89254	112.04421	9	f
+Waroeng Makan Lek Tho Telaga Wahyu	Jl. Raya Sarangan, Magetan	-7.67346	111.23562	9	f
+Warung Makan B.Ririn	Jl. Raya, Situbondo	-7.72521	113.61230	9	f
+Kedai Kopi dan Makan Jingkrak	Jl. Rogonoto No.199, Malang Kabupaten	-7.89568	112.67987	9	f
+Rumah Makan Kalkun	Dk gunungrowo, RT.09/RW.02, Blora	-6.93114	111.37546	9	f
+Rumah Makan Citra Rasa	Jl. Raya Sarangan, RT.4/RW.5, Magetan	-7.67527	111.23223	9	f
+Taman Mangli Indah Rumah Makan	Jalan Hayam Wuruk 183, Jember	-8.18990	113.65260	9	f
+Pecel Kawi Rumah Makan	Jalan Kawi Atas 46, Malang Kota	-7.97575	112.62020	9	f
+Rumah Makan Bidadari	Jalan Sudirman 23, Jembrana	-8.35717	114.62860	9	f
+Rumah Makan Padang Sinar Ampera	Jalan raya No.3, RT.001/RW.001, Gresik	-7.00551	112.50784	9	f
+Depot BMW Makasar	Jalan Raya Mulyosari 42, Surabaya	-7.26042	112.79533	9	f
+Ruang Makan Seafood	depan PLN, Jl. Hos Cokroaminoto Jl. Listrikan, Probolinggo Kota	-7.76529	113.21399	9	f
+Warung Makan Sari Rejo	Dk Jl. Raya Kudus - Pati No.Km. 5 Ngembal Rejo Rt 02 RW.06, 	-6.80608	110.88741	9	f
+Makadata	Jalan Manukan Tama, Surabaya	-7.26767	112.66602	9	s
+Gubug Makan Mang Engking	Jl. Ir. Soekarno No.129, Batu	-7.89609	112.55467	9	f
+Rumah Makan Tengger	Jalan Raya Pasuruan - Probolinggo KM.5 No.1A, Sambirejo, Rej	-7.66502	112.93469	9	f
+Rumah Makan Bromo Asri	Jalan Raya Banjarsari No.KM.89, RW.2, Probolinggo	-7.74064	113.13424	9	f
+Rumah Makan Kembang Joyo	Cengkok Pati Lor Pati	-6.75431	111.04804	9	f
+Warung Makan Nyok Fhunyok	Warunh makan nyok fhunyok, Jl. Modung - Kwanyar, Bangkalan	-7.17986	112.90777	9	f
+Gubuk Makan Latarombo	Jalan Raya Kalanganyar 15, Sidoarjo	-7.40124	112.80359	9	f
+Rumah Makan Bubur Ayam Samarinda Ponorogo	Jl. Parikesit No.25, Ponorogo	-7.87320	111.46727	9	f
+Rumah Makan Minang Indah	Jl. Jemur Andayani No.50, Surabaya	-7.32909	112.74219	9	f
+Makam KH. Usman	Jl. Diponegoro No.90, Bojonegoro	-7.15500	111.61349	9	
+Rumah Makan Terang Bulan	Jl. Pemuda, Grobogan	-7.08930	110.91763	9	f
+Taman Makam Pahlawan Sidoarjo	Jalan Pahlawan 1, Sidoarjo	-7.44921	112.71018	9	
+Rumah makan Dua Siwalan	Jalan Hendrosari I 1, Gresik	-7.24326	112.58084	9	f
+Makam KH. Wahab Chasbullah	Jombang	-7.51723	112.23808	9	
+Kedai Makan Salesa	Jalan Dusun Singgihan, RT.11/RW.03, Trenggalek	-8.31068	111.57395	9	f
+Rumah Makan Pondok Apung Rogojampi	Jalan Krombong, Banyuwangi	-8.30134	114.32472	9	f
+Rumah Makan Hokki	Jl. Karangturi No 11 Lasem, Rembang	-6.70028	111.44450	9	f
+Warung Makan Ibu Hj. Kadri	Jl. A. Yani No.347, Grobogan	-7.07627	110.88837	9	f
+Rumah Makan Tivoli	Jl. KH. Wahid Hasyim No.190, Jombang	-7.55307	112.23540	9	f
+Warung Makan Sate Kelapa	Jl. KH. Abdul Karim No.15, Gresik	-7.15403	112.65283	9	f
+Warung Makan Sate Kambing Khas Solo	Jalan Randu Asri No. 17, Sono, Sidokerto, Buduran, Sidoarjo	-7.43447	112.71103	9	f
+Warung Makan Bu Widi	Gg. 2, Pati	-6.75113	111.05446	9	f
+Rumah Makan Kapau Perak	Jl. Perak Bar. No.127, Surabaya	-7.22573	112.73108	9	f
+Rumah Makan Bungo Talang	Jl. Raya Solo Desa No.08, Magetan	-7.60040	111.44086	9	f
+Rumah Makan Puja Selera	Jl. Raya Malasan Tegal Siwalan, Probolinggo	-7.87876	113.25512	9	f
+Jenderal Kopi Dan Warung Makan	Jl.raya deandels ruko desa wotan Panceng gresik	-6.94695	112.49296	9	c
+Rumah Makan Prasmanan Siti Delima Dita	Jl Ahmad Yani No 343 RT 23 RW 03 Desa Karangkates, Malang Kabupaten	-8.15919	112.45923	9	f
+Rumah Makan Kerta Sari	Jl. Raya Dieng No.4, Batu	-7.86313	112.52754	9	f
+Pasar Makaryo	Jl. Dewi Sartika No.33, Sidoarjo	-7.34642	112.73847	9	f
+Warung Makan Bu Gandos	Jl. Raya Tompak Rinjing TAMPERAN, Pacitan	-8.22116	111.07410	9	f
+Rumah Makan PAWON JOGLO	Jl. Solo-Tawangmangu, Karanganyar	-7.60955	110.98511	9	f
+Rumah Makan Sriwedari	Jalan Kendangsari 99, Surabaya	-7.32110	112.74689	9	f
+Rumah Makan Sido Mulyo	Jalan Raya Sulur Cepu, Grobogan	-7.19388	111.23446	9	f
+Rumah Makan SABAR	Jl. Mliwis No.43, Surabaya	-7.23644	112.73468	9	f
+Rumah Makan Joglo	Jalan Maluku No.59, Karangtengah, Kanigoro, Blitar	-8.12078	112.17606	9	f
+𝓜𝓪𝓴𝓪𝓶 𝓗𝓪𝓫𝓲𝓫 𝓢𝓱𝓸𝓵𝓮𝓱 𝓣𝓪𝓷𝓰𝓰𝓾𝓵, 𝓙𝓮𝓶𝓫𝓮𝓻	Jalan Kemuning 30, Jember	-8.16509	113.44762	9	
+Masjid Al-Makali	Jl. Raya Danyang No.16, Ponorogo	-7.79554	111.44447	9	m
+Warung Makan Sate Kambing Roso Lego	Jalan Panglima Sudirman, Trenggalek	-8.05637	111.70804	9	f
+Rumah Makan Wiwik,dampit Pamotan	Malang	-8.19568	112.73022	9	f
+Rumah Makan Cairo	Jl. Panglima Sudirman No.62, Batu	-7.86904	112.52084	9	f
+Warung Makan Bu Pur	Jalan Kartika 8 No.40, Surakarta	-7.55262	110.86168	9	f
+Rumah Makan Anugerah	Jl. Jendral Sudirman No.32, Sumenep	-7.00688	113.86130	9	f
+Taman Makam Pahlawan Canda Bhirawa	Jl. Pahlawan Kusuma Bangsa No.25, Kediri Kabupaten	-7.76291	112.18125	9	
+Rumah Makan Koki Kita	Jl. Letjend Sutoyo No.145, Sidoarjo	-7.35266	112.71677	9	f
+Warung Makan DILA	Jl. Raya Jatirogo - Bojonegoro RT 01 RW 03 Beton, Tuban	-7.06455	111.83438	9	f
+Coto Makasar Daeng Rudi	Jalan Galunggung 65, Malang Kota	-7.96729	112.61346	9	f
+Rumah Makan Budja	Jl. Urip Sumoharjo, Pasuruan	-7.66157	112.89181	9	f
+Rumah Makan Kurnia	Jalan Raya Solo - Ngawi KM.7, Watualang	-7.39770	111.38805	9	f
+Warung Makan Bu Yatik	Jl. Ahmad Dahlan No.84 A, Kediri Kota	-7.79917	112.00224	9	f
+Warung Makan Mbak Siti Aziz Gacing	Jl. Ringroad Timur Ngawi No.24	-7.42648	111.45416	9	f
+Warung Makan Bu Medi	Jalan Lawu 102, Karanganyar	-7.60614	110.97616	9	f
+PT Makassar Trans	Jl. Kalimas Baru No.44, Surabaya	-7.22080	112.73648	9	
+Warung Makan Mbok Mi	Jalan Tanggulangin Coper Purwosari Kec. Babadan, Ponorogo	-7.81042	111.50398	9	f
+Rumah Makan Srikandi	Jalan Raya Asembagus, Situbondo	-7.74980	114.21543	9	f
+Warung Makan Bebek Pari Sambel Ijo	Jalan Lettu Suyitno No.77 Kelurahan Kalirejo Kecamatan Bojon	-7.13545	111.92200	9	f
+Rumah Makan Kampoeng Sawah	Timur Kantor Samsat Payment, Jalan Panglima Sudirman No.16, Madiun	-7.55193	111.61411	9	f
+Rumah Makan Bu Endang	Jl. Tuban - Babat, RT.01/RW.01	-7.02686	112.14531	9	f
+Rumah Makan Profit	Jl. Raya Purwodadi - Blora No.18, Grobogan	-7.07262	110.95152	9	f
+Rumah Makan Adrin 2	Briket, pingir telaga ngebel, Ponorogo	-7.79906	111.63814	9	f
+Rumah Makan Lapotta Spesial Batak Food	Ngringo, Jaten, Karanganyar	-7.54728	110.87583	9	f
+Rumah Makan Padang Murah	Jl. Raya Medokan Sawah No.25, Surabaya	-7.33245	112.79000	9	f
+Rumah Makan Cairo	Jalan Untung Suropati 6-8, Pasuruan Kabupaten	-7.59860	112.78566	9	f
+Kedai Makan Restu Ibu	Jalan Raya Ketapang, Sampang	-6.89586	113.27029	9	f
+Rumah Makan Bungo Nan Jombang	tebu ireng, Jl. Irian Jaya Bumi Rejo Gg. I No.40, Jombang	-7.60480	112.23728	9	f
+Rumah Makan Cak Mat	Deltasari Indah Blok Am 1, Sidoarjo	-7.36466	112.73597	9	f
+Rumah Makan Jati Asri	Jl. Raya Dampit-Lumajang, RT.04/RW.01	-8.18879	113.05925	9	f
+Warung Makan Mbak Kus	Jl. jambean raya, Pati	-6.73957	111.03391	9	f
+Makam Syeh Jumadil Kubro Troloyo, Trowulan, Mojokerto Jawa Timur	Jl. Syech Jumadil Kubro, Troloyo, Kedaton, Sentonorejo, Kec.	-7.47404	112.42506	9	
+Rumah Makan Restu Jaya	Jl. Rava Marine, Pacitan	-8.22239	111.07379	9	f
+Rumah Makan Indah	Jl. Lawu No.222, Karanganyar	-7.61546	111.05840	9	f
+Rumah Makan Minang Sabana Masakan Padang	Jalan Raden Wijaya 54, Mojokerto	-7.48159	112.43643	9	f
+Makam Mbah Asy'ari Keras Diwek	Diwek, Jombang	-7.59979	112.21746	9	
+Rumah Makan Daya Mulia	Jl. MT. Haryono No.53, Grobogan	-7.07949	110.91509	9	f
+Cita Rasa Rumah Makan	Jl. Pasar Besar No.145, Malang Kota	-7.98680	112.63515	9	f
+Rumah Makan Amen	Jalan Sentral Park Klempis Regency 29, Surabaya	-7.30438	112.78091	9	f
+Rumah Makan Lesehan Ikan Bakar Pesisir	Jalan Hayam Wuruk, Tuban	-6.92331	112.06274	9	f
+Warung Makan Manut	Jl. Ngawi-Magetan	-7.44073	111.43822	9	f
+Warung Makan Bu Sihir	Jl. Panglima Sudirman No.22, Trenggalek	-8.05193	111.70876	9	f
+Rumah Makan Aisah	Jl. Raya Sareng, Madiun	-7.73513	111.53142	9	f
+Rumah Makan Pak Saleh	Jl. Basuki Rahmat No.53, Banyuwangi	-8.20380	114.37400	9	f
+Makan Times	Jalan Mojopahit 2, Surabaya	-7.28058	112.74432	9	f
+Warung Makan Gembet	Jalan Slamet Riyadi, Rembang	-6.72478	111.34337	9	f
+Rumah Makan Citra Griya Lesehan	JL RAYA PASEYAN 175 (100 meter dari pertigaan bulu jatirogo), Tuban	-6.88014	111.65065	9	c
+Rumah Makan Mj	Jalan Perumahan Juanda 2, Sidoarjo	-7.38391	112.77552	9	f
+Rumah Makan Chiang Kong	Jalan Kusuma Bangsa 63, Surabaya	-7.25116	112.74951	9	f
+Rumah Makan Lesehan Sambel Jeruk	Jl. Bengawan Solo No.1, Nganjuk	-7.60081	111.93150	9	f
+Warung Makan WR 47	Jalan WR. Supratman 47, Blitar	-8.08997	112.17673	9	f
+Warung Makan Mbah Manis	Jl. Barat No.249, Magetan	-7.59860	111.43544	9	f
+Rumah Makan Ramona	Jalan Raya Kedung Jajang, Lumajang	-8.05689	113.23700	9	f
+Warung Makan Bu Jarno	Jalan Raya Marine, Pacitan	-8.22396	111.07458	9	f
+Rumah Makan Taman Sari	Jl. Raya Solo - Ngawi No.Km.06	-7.40296	111.40478	9	f
+Warung Makan Bu Wadji	Unnamed Road, Rembang	-6.70305	111.33311	9	f
+Warung makan berkah	perum the graha tropodo krian, Sidoarjo	-7.42781	112.57806	9	
+Rumah Makan Manggar Gading	Jl. Diponegoro No.37, Batu	-7.90703	112.56434	9	f
+Perum Makarya Binangun	Jalan Dewi Sartika Timur III 8, Sidoarjo	-7.34710	112.73844	9	
+Rumah Makan Dapur Solo Hj. Indrat	Jalan KH Wachid Hasyim 199, Kediri	-7.82490	112.00602	9	f
+Warung Makan Saung Sedeep	Jl. Gamping, Karanganyar	-7.66567	111.08768	9	f
+Makaroni Ngehe	Jalan Barata Jaya 27, Surabaya	-7.29857	112.75871	9	f
+Rumah Makan MAYAR	Jalan Jendral Sudirman No.43, Nganjuk	-7.59923	111.90426	9	f
+Warung Makan Mitayani	jl.Raya solo km No, RW.04, Ngawi	-7.40345	111.41219	9	f
+Rumah Makan Padang Duo Putri	Karang Asem Jl. Pb. Sudirman, Situbondo	-7.70835	113.98322	9	f
+Arsfey Pkpot Malang | Produsen Makanan Dan Minuman Sehat Malang	Jl. Raya Golek No.1, Malang Kabupaten	-8.06531	112.61768	9	f
+Rumah Makan Padang Salero Bundo	Jl. Jaksa Agung Suprapto No.17A, Kediri Kota	-7.80884	112.00457	9	f
+Warung Makan H Slamet	Jalan Manukan Tengah, Blok 20P 11, Surabaya	-7.26514	112.66349	9	f
+Rumah Makan Dinar	Jl. Udang Windu No.20, Jember	-8.18760	113.65302	9	f
+Rumah Makan Special Kopi Kothok Mak Sis	Kec. Kab No.007, RT.,001, Pati	-6.89669	110.97959	9	f
+Rumah Makan Pinggir Kali	Jalan Jenderal Sudirman Kabongan Lor Kec. Rembang	-6.70631	111.36269	9	f
+Rumah Makan Mas Kino	timur lapangan sambi, Wonogiri	-7.82845	111.11602	9	f
+Rumah Makan Nirwana Nganjuk	Jalan Gatot Subroto 2, Nganjuk	-7.59484	111.89469	9	f
+Rumah Makan Taman Salero	Jalan Wijaya Kusuma 60, Jember	-8.16307	113.70553	9	f
+Taman Makam Pahlawan Kusuma Bangsa	Taman Makam Pahlawan Kusuma Bangsa, Jl. Kusuma Bangsa No.49,, Surabaya	-7.25216	112.74945	9	
+Rumah Makan Tiara	Jl. Raya Pamekasan - Sumenep No.3	-7.01176	113.85967	9	f
+Wiwik Warung Makan	Jalan Raden Ajeng Kartini 8, Sumenep	-7.00370	113.86476	9	f
+Warung Makan Adem Ayem	Jl. Tuban - Babat, RT.1/RW.2, Gesing	-6.96513	112.10149	9	f
+Rumah Makan Srikandi	Jl. Gabugan - Sumberlawang, Sragen	-7.39066	110.91755	9	f
+Warung Makan Ayam Betutu Krisna	Jalan Yos Sudarso Banjar Tengah Kec. Negara, Jembrana	-8.35735	114.62292	9	f
+Warung Makan Penyet SAMBEL LOMBOK GEDE	Jl. Raya Geyer Purwodadi No.16, Grobogan	-7.20982	110.90244	9	f
+Rumah Makan Ampera Roda Baru	Jl. Raya Arjowinangun No.3, Malang Kota	-8.03821	112.64221	9	f
+Warung Makan Minum Kedung Tomas	Jl. Kedung Tomas II No.40, Surabaya	-7.28936	112.76942	9	f
+Ayam Bakar Wong Solo Rumah Makan	Jalan Karimata 7, Jember	-8.18039	113.71571	9	f
+Rumah Makan Kamisato Masakan Padang	Jl. Raya Pasinan Wringinanom, RT.16/RW.04, Gresik	-7.38571	112.57485	9	f
+Warung Makan Ami Roso	Jalan Purwodadi-Pati KM.1,5 Sanggrahan Getasrejo, Grobogan	-7.06884	110.91782	9	f
+Makam Islam	Jl. Manyar Sambongan No.3, Surabaya	-7.28154	112.75921	9	

@@ -1,0 +1,70 @@
+JS-26 Store	Jl. Suprapto no. 26 Ngelan, Loceret, Nganjuk	-7.64423	111.89114	9	
+Nasi Pecel Pincuk Mbak Tutik	Jl. Raya Kediri - Nganjuk	-7.64864	111.89732	9	f
+Abadi Digital Printing	Jl. Raya Kediri - Nganjuk, RT.02/RW.01	-7.64208	111.89364	9	
+Puskesmas Loceret	Jl. P. Tendean No.14, Nganjuk	-7.64850	111.89397	9	
+SMK Al-Husna Loceret	Nganjuk	-7.64738	111.89986	9	
+Bimbel Cendekia Abaca CERIA	Dsn Bulak Rt 03 Rw 05 Ds Nglaban Kec Loceret, Nganjuk	-7.64483	111.89240	9	
+SMPN 1 Loceret	Jl. Raya Kediri - Nganjuk No.303	-7.64928	111.89937	9	
+Ska Jok Jaya	Jl. S.Parman, Nganjuk	-7.64281	111.89270	9	
+SMAI As Syafiah	Ds. Ngepeh Kec. Loceret, Nganjuk	-7.64483	111.89240	9	
+Angkringan Nikung	Jl. Raya Kediri - Nganjuk No.02	-7.64669	111.89261	8	c
+Katanya Kopi	Jl. Raya Kediri - Nganjuk No.01	-7.64141	111.89404	8	f
+Ayam Bakar Pedas Kinanti	Jl. Raya Kediri - Nganjuk No.96	-7.64836	111.89626	8	f
+Siomay Kang Deny	dusun sambijajar, kwagean , loceret, Nganjuk	-7.64509	111.89905	8	f
+MPM Motor Nganjuk AHASS 12696	Jl. Raya Kediri - Nganjuk No.48-50	-7.64580	111.89287	8	
+Pawon Mak Nab	Jl. Sutoyo No.17, Nganjuk	-7.64575	111.89184	8	f
+Krupuk Pecel Mbok Nem	Jl. Wilis Godean, RT.01/RW.3, Nganjuk	-7.65582	111.89651	8	f
+Sego Pecel Mak Tum	Jalan Raya Kediri, Nganjuk	-7.64930	111.89867	8	f
+Polsek Loceret	Jl. Raya Kediri - Nganjuk	-7.64843	111.89666	8	
+Dewi Distro	Jalan Desa Godean, RT.05/RW.10, Nganjuk	-7.65002	111.89901	8	
+Warung Kopi Plus	Jl. Suprapto, RT.03/RW.01, Nganjuk	-7.64502	111.89282	8	c
+Stockist Nasa Nganjuk	Jl. Dr. Soetomo No.52, Nganjuk	-7.64711	111.89250	8	
+Sumber BARU Advertizing & Commersial Transpot	Dsn.Congol Ds.Macanan Kec.Loceret Kab.Nganjuk	-7.64483	111.89240	7	
+Bakso 4 Mata	Jalan Dusun Glagahan, RT.01/RW.01, Nganjuk	-7.64439	111.88157	7	f
+Cahyarama Creative	jalan raya kediri 57 loceret nganjuk	-7.64422	111.89339	7	
+Toko Bangunan Sahabat	Jalan Raya Kediri 85, Nganjuk	-7.64564	111.89304	7	
+Nsc Nganjuk	Jalan Raya Kediri-Nganjuk 191	-7.64863	111.89832	7	
+Indomaret Fresh Loceret	Jl. Raya Kediri, Nganjuk	-7.64862	111.89677	7	s
+Desa Sekarputih	Jalan Anggrek 8, Nganjuk	-7.65423	111.89786	7	
+Putrabungsu Pictures	Nganjuk	-7.65874	111.88079	7	
+GreenHouse Salna	Jl. Wilis Godean No.09, RT.03/RW.01, Nganjuk	-7.65404	111.89754	7	
+Jawa Timur Chemical	Jalan Raya Kediri 4, Nganjuk	-7.64968	111.89947	7	
+Villa Candi Mas,Nganjuk,Jawa Timur	Nganjuk	-7.64483	111.89240	7	
+Jaya makmur plafon PVC	Loceret Kel., Loceret, Nganjuk, Indonesia	-7.64483	111.89240	6	
+Warung Adipura	Nganjuk	-7.64707	111.89244	6	f
+Salim Toko Parabola.Cctv.& Wifi	Jln. Raya loceret, Nganjuk	-7.64792	111.89957	6	
+P.O Exindo57 Achmad	Jalan Raya Kediri 57, Nganjuk	-7.64944	111.89886	6	
+Plafon PVC Nganjuk	Jalan Raya Kediri 171, Nganjuk	-7.64879	111.89787	6	
+Toko Bangunan Sahabat	Jalan Raya Kediri 85, Nganjuk	-7.64941	111.89877	6	
+MTs Enterpreneur Al-aly Sukomoro	lurah Ismail, Nganjuk	-7.64645	111.89439	6	
+Mulya Asri Florist Nganjuk	Toko Bunga Mulya Asri Florist Nganjuk, Jalan Raya Kediri 57	-7.64940	111.89883	6	
+Kantor Desa Godean	Jl. Wilis Godean No.23, Nganjuk	-7.65509	111.89696	6	
+UD. JATI Sampurna	Jl. Jendral Suprapto 5, Balongrejo, Berbek, Kabupaten Nganju	-7.64661	111.89275	6	
+Worshop Furniture jati garage	Unnamed Road, Nganjuk	-7.65593	111.88215	6	
+Barokah Plastik Nganjuk	Jalan Anjuk Ladang 54, Nganjuk	-7.64612	111.89293	5	
+Zaneta Shop	Jalan Loceret 01, Nganjuk	-7.64483	111.89240	5	
+El-Zatta Nganjuk	Jalan Raya Kediri 29, Nganjuk	-7.64948	111.89893	5	
+Sanggar Senam Rosalia	Jalan Kenanga II RT.03/RW.02, Nganjuk	-7.65074	111.89498	5	
+Waterfall RoRo Kuning	Desa Bajulan, kecamatan Loceret, Nganjuk	-7.64131	111.88520	5	
+Kantor Kecamatan Loceret	Jalan Raya Nganjuk Kediri	-7.64177	111.89505	5	
+Yamaha timbul jaya loceret	Jalan raya kediri (barat polsek loceret), Nganjuk	-7.64645	111.89439	5	
+CAHYARAMAcreative	Jalan Raya Kediri 57, Nganjuk	-7.64944	111.89886	5	
+Kantor Pos Pace	Jalan Raya Nganjuk Kediri 53	-7.65017	111.89996	5	
+H2O	Jl. Dahlia 18 Teken Lor Rt 1 Rw 7 Teken Glagahan, Loceret, Nganjuk	-7.64637	111.89145	5	
+Balai Desa Candirejo	desa Candirejo, Nganjuk	-7.64218	111.88859	5	
+PT. Pupuk Indonesia Nganjuk	no, Jl. May Jend. Supeno No.76, Nganjuk	-7.65167	111.88275	5	
+Prima Jaya Audio	Jl. Raya Kediri - Nganjuk No.55	-7.64413	111.89334	5	
+Pasar Loceret	Jalan Raya Kediri Loceret, Nganjuk	-7.64778	111.89457	5	f
+Cafe Kanpai	Jl. Desa, RT.04/RW.03, Nganjuk	-7.64879	111.89925	4	c
+Arofah Fashion	Jl. Letjend Sutoyo No.16, RT.04/RW.02, Nganjuk	-7.64550	111.89140	4	
+Kampung endul 02	desa Jatirejo Loceret, Nganjuk	-7.65303	111.88824	4	
+Bank BRI Unit Loceret	Jl. Raya Kediri - Nganjuk	-7.64631	111.89293	4	a
+Plapon GIFSUM	Jl. Sutoyo No.23, Nganjuk	-7.64564	111.89163	4	
+SDN Loceret I	Jalan Raya Kediri 168, Nganjuk	-7.64802	111.89568	4	
+Rumah Makan Putri Minang	Jl. Raya Kedir, RT.04/RW.03, Nganjuk	-7.64898	111.89787	4	f
+Sahabat Alumunium Nganjuk	Jalan Raya Kediri 85, Nganjuk	-7.64942	111.89877	4	
+Nusa Futsal Nganjuk	Jl. Raya Kediri - Nganjuk No.2	-7.64992	111.89948	3	
+Serba Serbi	Jalan Raya Kediri 4, Nganjuk	-7.64747	111.89980	3	
+Lesehan pringodani	Jl. Anjuk Ladang, Nganjuk	-7.64517	111.89296	3	f
+Warung Makan dan Cafe Mak Ti	Nganjuk	-7.64166	111.89034	3	c
+Amanah Travel 22 Reborn	Jalan Raya Kediri 53, Nganjuk	-7.65017	111.89999	3	

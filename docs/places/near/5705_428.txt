@@ -1,0 +1,55 @@
+MJM Reload	Jl. Sukorjo Timur Jembatan Baru No.8, Banyuwangi	-8.56533	114.10806	9	
+Ponpes Darul Muttaqien	PP. Darul Muttaqin, Banyuwangi	-8.56564	114.10782	9	
+SMK NU 1 Pesanggaran	Dusun Ringinsari, RT.005/RW.001, Banyuwangi	-8.57932	114.10336	9	
+Resto Rodjo Nogo	Siliragung, Banyuwangi	-8.56520	114.10706	9	f
+SD Negeri 4 Siliragung	Jalan Rawabiru, Banyuwangi	-8.56873	114.10939	9	
+SPBU Siliragung	Jl. Bhayangkara, Banyuwangi	-8.56403	114.10894	9	g
+Swalayan Tri Jaya Putra Pesanggaran	Jl. Ahmad Kusnan, Banyuwangi	-8.56134	114.10109	9	f
+SMP Negeri 1 Siliragung	Jalan Bhayangkara 36, Banyuwangi	-8.56045	114.10822	9	
+Toko AULIA SNACK	Jl. Sukarjo Siliragung. Banyuwangi. Jawa Timur 68488	-8.56528	114.10702	9	f
+Rodjo Nogo Resto	Jalan Sukorjo, Dsn. Seloagung, Ds. Siliragung, Kec. Siliragu	-8.56518	114.10703	8	f
+Warung Gorengan Buk MI	Unnamed Rd, Banyuwangi	-8.56969	114.10900	8	c
+Jembling Jaya Senapan	Unnamed Rd, Banyuwangi	-8.56324	114.11890	8	
+GBIS Pelita Kasih Pesanggaran	Pesanggaran 06/02 no 190, Banyuwangi	-8.56469	114.10130	8	m
+Toko SAE Electric	Jl. Bhayangkara, Banyuwangi	-8.56153	114.10902	8	
+Griya Siliragung Permai	Banyuwangi	-8.56714	114.10783	8	
+Secret Parfums	SPBU, Jl. Bhayangkara Utara, Banyuwangi	-8.56299	114.10919	8	
+Lesehan Rindu	Jl. Bhayangkara, Banyuwangi	-8.56384	114.10901	8	f
+Dara Aulia Store	Jl. Bhayangkara, Banyuwangi	-8.56153	114.10923	8	
+MTs Negeri 9 Banyuwangi	Jl, Banyuwangi	-8.57760	114.10905	7	
+Bakso Wahyu Pesanggaran	Bakso Wahyu Pesanggaran, Banyuwangi	-8.56507	114.10527	7	f
+Masjid Besar Baitussalam	Banyuwangi	-8.56200	114.10058	7	m
+Pesona Alam Pesanggaran	Banyuwangi	-8.57540	114.10023	7	
+Yayasan Miftahul Hidayah	Kesilir Kel., Siliragung, Banyuwangi, Indonesia	-8.57300	114.11152	7	
+Kedai Roekinroll	Banyuwangi	-8.56553	114.10838	7	c
+Pasar subuh seloagung, siliragung	Jl. Sukorjo, Banyuwangi	-8.56543	114.10938	7	f
+Siliragung City	Banyuwangi	-8.56585	114.10847	7	
+Daluman Pesanggaran	Dsn. Krajan RT 002 RW 004 Pesanggaran, Kec. Pesanggaran, Ban	-8.57056	114.10362	6	f
+Apotek Sanggar Farma	Jalam Lampon. Pesanggaran, Banyuwangi	-8.56318	114.10032	6	h
+SDI NU Al Muttaqin	rt/rw 04/01seloagung siliragung, Banyuwangi	-8.56545	114.10756	6	
+sanggar city	pesanggaran, Banyuwangi	-8.56278	114.10872	5	
+sanggar city	pesanggaran, Banyuwangi	-8.56498	114.10120	5	
+SUZUKI Motor Pesanggaran	Banyuwangi	-8.56502	114.10291	5	
+Bank Jatim	Jalan Sukarjo No.51, Banyuwangi	-8.56506	114.10113	5	a
+Patung Penyu	Banyuwangi	-8.56142	114.10074	5	
+Ngombe Byaen	Jl. Sukomade Dsn. Mulyosari, Desa Pesanggaran, Kec. Pesangga, Banyuwangi	-8.56266	114.10065	5	c
+Senaya Studio	Kesilir - Siliragung, Banyuwangi	-8.57110	114.11056	5	
+Es Cincau Hijau (Daluman Pesanggaran)	Jl. Sukorjo, Banyuwangi	-8.56505	114.10469	5	f
+Taman Ban Alfirdaus	Banyuwangi	-8.56392	114.10126	5	
+House Coffee	Banyuwangi	-8.56502	114.10585	5	c
+Ponpes King Abdul Aziz Banyuwangi	Kesilir Siliragung, Banyuwangi	-8.57110	114.11056	5	
+DM Studio Printing	Unnamed Road, Banyuwangi	-8.56593	114.10922	5	
+Mien Setiker Kastem	Banyuwangi	-8.56599	114.10874	5	
+Penjahit Nur	Unnamed Road, DUSUN SIDORUKUN	-8.57875	114.11503	4	
+Warkop Joglo	Jalan Bhayangkara, Dusun Seloagung, Siliragung, Kabupaten Ba	-8.56176	114.10948	4	c
+Arfahijab collection	Jl. Sukorjo No.19, Banyuwangi	-8.56548	114.10854	4	
+Toko Bahan Kue Al-namira	Jl. Sukorjo, RT.04/RW.01, Banyuwangi	-8.56555	114.10815	4	
+Sanggar Family Onderdil	Jl. Suprobo, Banyuwangi	-8.56477	114.10165	4	
+SDN 4 Buluagung	Banyuwangi	-8.57855	114.11137	4	
+PKBM Sanggar Pawiyatan	Jl. Ahmad Kusnan No.26, Banyuwangi	-8.56215	114.10087	4	
+Buahnaga - Supplier Buah Naga	Banyuwangi	-8.57830	114.11386	4	f
+Garage LEDI transwisata	kel desa, RT.002/RW.001, Banyuwangi	-8.57438	114.10905	4	
+Glowing Spa and Salon	Jl. Bhayangkara, Banyuwangi	-8.56420	114.10894	3	
+Omah BBQ(Omah BengBengQron)	rt 02 rw 02 kec. kab, Banyuwangi	-8.56301	114.10443	3	
+Sanggar Phone	Jl. Ahmad Kusnan No.11, RT.04/RW.01, Banyuwangi	-8.56376	114.10043	3	
+UD Bengkel Mekar Jaya ( p dayat)	Banyuwangi	-8.56710	114.10847	3	

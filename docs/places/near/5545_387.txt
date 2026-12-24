@@ -1,0 +1,17 @@
+Kopi Janji Setia	Utara Dam Colo, RT.01/RW.03, Sukoharjo	-7.74974	110.90199	9	c
+Dede garage	desa, RT.kedungkeris rt02/RW.05, Sukoharjo	-7.74627	110.90489	8	
+Pemancingan Lembayung Senja	Jl. Bengawan, Sukoharjo	-7.75439	110.91221	7	
+Kali Gadingan	Sukoharjo	-7.75275	110.91296	7	
+Pondok Pesantren Tahfizul Quran At-Taqwa	Kec. Nguter, Sukoharjo	-7.74643	110.90083	7	
+Pengkol City	Sukoharjo	-7.74836	110.90011	7	
+Batagor#daily	Pengkol,nguter, Depan pintu masuk DAM colo, Sukoharjo	-7.74936	110.91064	7	f
+Bakso Pak Geco Pengkol	Jl. Dam Colo, Sukoharjo	-7.74973	110.90175	7	f
+Badran Kedungkeris	Badran Rt2 Rw6 Kedungkeris Pengkol Nguter, Sukoharjo	-7.74216	110.90800	7	
+Donat Rara	Sukoharjo	-7.75068	110.90346	6	f
+Ldii Kedungkeris	Sukoharjo	-7.74653	110.90376	6	m
+Masjid Al Firdaus	Sukoharjo	-7.75011	110.90527	6	m
+Dekorinwae	Pengkol Rw 05/01 Nguter, Sukoharjo	-7.74938	110.91058	4	
+Les Baca Anak Hebat	Unnamed Road, Sukoharjo	-7.74970	110.90204	4	
+Masjid Al Ikhlas	Kalisongo, Nguter, Pengkol	-7.74602	110.91872	4	m
+Warung Makan Mbak Tinis Pengkol	Sukoharjo	-7.74955	110.90180	3	f
+Mushola Al Muttaqin	Sukoharjo	-7.74348	110.90105	3	m

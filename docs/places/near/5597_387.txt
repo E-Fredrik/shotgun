@@ -1,0 +1,47 @@
+Klinik Pratama Rawat Inap dr. Vitis	Jl. Jawa No.262, Kediri Kabupaten	-7.75124	111.95956	9	
+Kedai Mii Land	RT.1/RW.3 Dsn.Sembak Grogol, Kediri Kabupaten	-7.75283	111.95939	9	f
+Soto Ayam Tamanan Mas Toddu	Jl Raya Gringging no 236 (BARAT KANTOR KECAMATAN GROGOL / DE	-7.74290	111.95972	9	
+SD IT Nurul Huda	Jl. Raya Kediri - Nganjuk No.316, Kediri Kabupaten	-7.74302	111.95864	9	
+Kantor Imigrasi Kelas II Non TPI Kediri	Jl. Jawa No.135, Kediri Kabupaten	-7.75600	111.95761	9	
+Imigrasi Kediri	Jalan Jawa nomor 135, Bedrek Selatan, Grogol, Kabupaten Kedi, Kediri Kabupaten	-7.75633	111.95837	9	
+Dahan Diesel Kediri	Kediri	-7.74194	111.95847	9	
+Toko SAS Gringging	Jl. Jawa dsn Sembak No.295, Kediri Kabupaten	-7.75196	111.95901	9	
+Warung Koloni (WarCup-BC)	Jl. Kresno No.414, Kediri Kabupaten	-7.75477	111.95452	9	c
+Warung Pojok	Jl. Raya Kediri - Nganjuk, RT.02/RW.01, Kediri Kabupaten	-7.74202	111.95801	9	f
+Warkop BDL	Jl. Manggis Gg. 2, Kediri Kabupaten	-7.74096	111.95965	8	c
+Klinik Dr. Vitis Arundina, Sembak Grogol Kediri	Sembak Grogol KEDIRI	-7.75147	111.95981	8	h
+Sego Babat Mantul	Jalan Jawa 304, Kediri	-7.75151	111.95975	8	f
+Bakso Fate	Jl. Raya Kediri - Nganjuk, RT.01/RW.05, Kediri Kabupaten	-7.74331	111.95913	8	f
+VSP Cell 1	Jl. Semeru, RT.05/RW.03, Tarokan	-7.74246	111.94401	8	
+Dika Cell	Jl. Raya Gringging No.266, Kediri Kabupaten	-7.74346	111.95943	8	
+Warles Nasi Tumpang Dan Pecel	Jl. Jawa Bedrek Selatan Grogol Kediri, RT.01/RW.03, Kediri Kabupaten	-7.75257	111.95898	8	f
+Sekolah Menengah Pertama Mardi Utomo	Jl. Raya Gringging No.276, Kediri Kabupaten	-7.74287	111.95868	8	
+Western Union	Jl Raya Gringging 28 Grogol, Kediri	-7.74326	111.95986	8	
+Masjid Darul Ulum	Bulusari, Tarokan, Kediri, Kediri Kabupaten	-7.74204	111.95675	8	m
+Warkop Punokawan	Kediri (Keywak, Jl. Jawa Dsn. Bedrek Selatan No.186, Kediri Kabupaten	-7.75707	111.95719	8	c
+Kampung Gurami Prambon Nganjuk	jalan raya Kediri Waru Jayeng km 11, Nganjuk	-7.74137	111.95789	8	
+Pondok Pesantren Ringin Rejo	Ringin Rejo No.Rt 02, Kediri Kabupaten	-7.74772	111.95860	7	
+Toko kuning (Eshan Tech)	Santren kidul Ds cerme, Kecamatan Grogol	-7.74001	111.95895	7	
+Pojok Reload	Jalan Raya Kediri - Nganjuk	-7.74226	111.95832	7	
+Bandara Dhoho - Kediri	Grogol - Kab Kediri, Kecamatan Grogol	-7.75651	111.94765	7	
+Kali Sumberjabon	Kediri Kabupaten	-7.75778	111.94584	7	
+SDN Grogol III	Kediri	-7.75320	111.95869	7	
+Pojok, Bulusari, Gringging, Kab Kediri	Kediri	-7.74207	111.95721	7	
+Kali Kedungompong		-7.74333	111.94083	7	
+Depot Jamu Bu Is	Jalan Griging Kidul 4, Kediri	-7.74473	111.95898	6	h
+Prass Terpal	Kediri Kabupaten	-7.74825	111.95451	6	
+Warkop Sekar Arum	Jl. Sumatra, RT.01/RW.3, Kediri Kabupaten	-7.75486	111.95399	6	c
+KUA Grogol	Jalan Raya Gringging 266, Kediri Kabupaten	-7.74470	111.95956	6	
+Warkop Koh Man	Jl. Delima Raya Gg. 2, Kediri Kabupaten	-7.74110	111.95954	5	c
+Sekolah Al-Huda Grogol Kediri	Kediri	-7.74712	111.95686	5	
+J&T Express	Kediri	-7.74353	111.95975	5	
+Warung Beranda	Kediri Kabupaten	-7.75659	111.95496	5	f
+Pagar BRC Standar Pagar Bandara Kediri WA 081 330 690 081	Grogol Kediri	-7.74396	111.95918	5	
+Masjid Jami Grogol	Jl. Raya Gringging Dsn Ringinrejo No.266, Kediri Kabupaten	-7.74393	111.95938	5	m
+Bakso Tennis Pak Minyo	Jl. Jawa, Kediri Kabupaten	-7.75100	111.95945	5	f
+Masjid LDII Pojok Barat	Kediri Kabupaten	-7.74088	111.95532	4	m
+Nasi Goreng Selimut	Jl. Jawa Bedrek Utara, RT.02/RW.02, Kediri Kabupaten	-7.75056	111.95964	4	f
+Warung Nasi Goreng sopoyono	Kediri Kabupaten	-7.74333	111.95945	4	f
+Warkop Niko	Kediri Kabupaten	-7.74137	111.95874	4	c
+Pondok Pesantren Ringin Rejo	Dsn Ringinrejo 191, Kediri Kabupaten	-7.75866	111.95716	3	
+Herbal Apotika Depan Pasar Hewan Grogol	Jl. Raya Gringging, Kediri Kabupaten	-7.74368	111.95991	3	h

@@ -1,0 +1,50 @@
+Pangean Computer	Jalan Raya Pangean RT02/RW01, Lamongan	-7.01747	112.28088	9	
+Klinik Mitra Husada	Jln.raya Dempel,pangean,maduran, Lamongan	-7.00852	112.28091	9	
+Andre Jaya Motor	Lamongan	-7.01965	112.28103	9	
+Cak Noer Cafe and Ice Cream	Jl. Raya Pangean, Lamongan	-7.01696	112.28090	9	c
+Kantor Kecamatan Maduran	Jl. Raya Maduran No.1, Lamongan	-7.00721	112.28094	9	
+Local Coffee	Jl. Raya Pangean, Lamongan	-7.01370	112.28113	9	c
+Central Juice	Jalan Raya Pangean, Pasar Pangean Stand B3, Lamongan	-7.01977	112.28110	9	f
+Warkop Ardem	Jalan Raya Dempel, Sekaran, Lamongan	-7.01019	112.28123	9	c
+Lion Parcel Dempel	LION PARCEL DEMPEL Jl.Raya PUCUK - BRONDONG RT.011/003.Dsn.D	-7.01021	112.28118	9	
+Warung Kopi Dangdut	Jl. Raya Maduran, Lamongan	-7.00641	112.28093	9	c
+Apotek Nor Farma	Pangean Maduran, Lamongan	-7.01857	112.28099	8	h
+Kencana Motor	Jalan Pertigaan, RW.RT1 RW1, Lamongan	-7.01598	112.28104	8	
+Bakso Raksasa Pangean Pak Muriadi	Jl. Raya Pangean, RT.06/RW.02, Lamongan	-7.01504	112.28104	8	f
+Sps Motor Maduran	Jl. Pengairan No.RT12, Lamongan	-7.01197	112.28137	8	
+Quick Smart Competencies	JL Sunan Giri, Tumenggungan, selatan Terminal Lamongan	-7.01567	112.29672	8	
+Desa Maduran Kec. Maduran Kab. Lamongan Jawa Timur	Lamongan	-7.00540	112.28173	8	
+Warkop ITA	Jalan Raya Pangean RT08/RW02, Lamongan	-7.01442	112.28108	8	c
+Nuur Al Anwar	Jalan Raya Bulutengger 47, Lamongan	-7.01385	112.28117	8	
+Pasar Baru Pangean Lamongan	Lamongan	-7.01980	112.28145	7	f
+seblak prasmanan bani malik	Jalan Raya, Kecamatan Maduran	-7.01763	112.28085	7	f
+Sukmafit Coffee & Gym	JL KARYA HUSADA RT 05 RW 01 MADURAN, Kecamatan Maduran	-7.00347	112.28075	7	
+Smpn 1 Maduran, Lamongan	Maduran, Lamongan	-7.00230	112.28153	7	
+Mushola Sangkal Putong Mbah Mahmud	Jalan Raya Bulutengger, Lamongan	-7.01073	112.28189	7	m
+PP Darul Hikmah Gumantuk	Gumantuk Maduran, Lamongan	-7.01473	112.29711	7	
+Bank Bri Sekaran	Jl. Raya Pangean No.1, Lamongan	-7.01989	112.28091	7	a
+Masjid Muhammadiyah Maduran	Lamongan	-7.00252	112.28141	7	
+Masjid At Taqwa Dempel	Jl. Raya Maduran, Lamongan	-7.00933	112.28096	6	m
+Gumantuk release	gumantuk,maduran.lamongan	-7.01294	112.29593	6	
+Javatobacco	Kios KangSantri Jl seakaran maduran, Lamongan	-7.01218	112.28108	6	
+SMP Negeri 1 Maduran	Jl. Raya Maduran, Lamongan	-7.00222	112.28174	6	
+edo Kopi	Jl. Raya Pangean, RT.04/RW.01, Lamongan	-7.01720	112.28104	6	c
+Ceker dan Kerang Pedas Lambe Turah	Lamongan	-7.01715	112.28064	6	f
+Abah mahmud	Jalan Raya, Lamongan	-7.01074	112.28197	6	h
+Nyoklat Klasik Bani Malik Pangean	Jalan Raya Bulutengger, Lamongan	-7.01760	112.28088	6	f
+Salon Lisa	Jl. Raya Pangean RT10/RW07, Lamongan	-7.01864	112.28101	5	
+Masjid Jami' Al Ihsan Maduran	Jalan Raya Maduran, Lamongan	-7.00523	112.28127	5	m
+Kantor Mwc Nu Maduran	Lamongan	-7.00570	112.28087	5	
+Masjid Al Ittihad	Gumantuk, Maduran, Lamongan	-7.01309	112.29671	5	m
+Riz Fried Chicken	Jl. Raya Pangean, Lamongan	-7.01724	112.28105	5	f
+Batik Cell	Lamongan	-7.01855	112.28101	5	
+Bumi karya	ds.berumbun.kec.maduran, Lamongan	-7.00142	112.28175	5	
+Puskesmas Maduran	Jl. Raya Maduran, Lamongan	-7.00486	112.28107	5	
+Warung Soto Ayam Cak Pek	JL.Raya sekaran Lamongan	-7.01750	112.28094	4	f
+AWAM Swalayan	Lamongan	-7.01708	112.28085	4	s
+Kedai jadid	Jl. Raya Pucuk - Brondong, Lamongan	-7.00915	112.28117	4	c
+Warkop N & G	Jalan Raya, RT.06/RW.02, Lamongan	-7.01403	112.28099	3	c
+Kedai NSN	Jl. Raya Pangean No.2, RT.6/RW.RW, Lamongan	-7.01191	112.28116	3	c
+Champion Futsal	Jalan Raya Pangean RT10 RW4, Lamongan	-7.01881	112.28076	3	
+Radar Mabrur	Pasar Baru pangean, Jl. Raya Pangean No.2 Blok B, Lamongan	-7.01989	112.28118	3	
+Farsport Apparel	Dsn Dempel RT9/RW3, Lamongan	-7.00889	112.28216	3	

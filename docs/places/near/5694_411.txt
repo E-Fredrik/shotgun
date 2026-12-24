@@ -1,0 +1,7 @@
+Warung Pincuk Bu Bayu	JalanRaya Banyuwangi, Jember	-8.22278	113.89549	8	f
+Stasiun Garahan	Jember	-8.22513	113.89600	8	
+Warung Bu Roni	JalanRaya Banyuwangi, Jember	-8.22566	113.89748	5	f
+Hotel Permata Indah	Jember	-8.22148	113.89489	5	
+Jaelani Saputra	Jalan Banyuwangi 2, Jember	-8.22322	113.89603	5	
+Pecel Garahan Ibu Bayu	Jl. Banyuwangi, Jember	-8.22259	113.89530	4	f
+Warung Pecel Kereta Garahan	Jember	-8.22468	113.89596	3	f

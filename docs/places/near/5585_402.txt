@@ -1,0 +1,567 @@
+Kharisma Agung Plaza	Jl. Panglima Sudirman, Trenggalek	-8.05749	111.70806	9	f
+Ikari Frozen Food	Jl. Yos Sudarso No.47, Trenggalek	-8.05358	111.70615	9	f
+SMP Negeri 3 Trenggalek	Jalan KH Hasyim Asyhari 2, Trenggalek	-8.04919	111.71218	9	
+VIRGO barbershop	Jl. KH. Wachid Hasyim No.09, Trenggalek	-8.04996	111.70773	9	
+Optik B. Riski Trenggalek	Jalan Panglima Sudirman 82, Trenggalek	-8.05496	111.70824	9	
+Kantor Pertanahan Kabupaten Trenggalek	Jl. Brigjen H. Sutran, Trenggalek	-8.05804	111.71734	9	
+Anugerah Printshop	Jalan Agus Salim 59, Trenggalek	-8.05278	111.71271	9	
+Ruang Luang Coffee	Depan Nasi goreng Atmo, Jl. Panglima Sudirman . RT/RW 01/01 , Trenggalek	-8.05665	111.70774	9	c
+Fighter Digital Printing	Jl. Diponegoro No.65 A, Trenggalek	-8.05137	111.71385	9	
+Paradiso Meubel Trenggalek	Jl. Kanjeng Jimat No.01, Trenggalek	-8.04639	111.71692	9	
+Klinik Mata EDC Trenggalek	Jl. Setyabudi No.28 RT/RW 04/02, Trenggalek	-8.05504	111.70420	9	h
+Dinas Perindustrian dan Tenaga Kerja Kabupaten Trenggalek	Jl. Kapiten Pattimura No.31, Trenggalek	-8.04739	111.70728	9	
+Samsat Trenggalek	Jalan Ki Mangun Sarkoro 11, Trenggalek	-8.05053	111.71718	9	
+pipit salon	sosutan ngantru trenggalek	-8.05415	111.70692	9	
+BCA KCP Trenggalek	Jl. Panglima Sudirman No.27, Trenggalek	-8.05216	111.70885	9	a
+Kedai Kelapa	Trenggalek	-8.04920	111.71358	9	c
+Iai Sunan Giri Trenggalek	Jl. Ki Mangun Sarkoro No.17 B, Trenggalek	-8.05163	111.71804	9	
+Kedai Aroma Kopi	Jalan HOS Cokroaminoto 3, Trenggalek	-8.05085	111.70964	9	c
+Karya Agung Motor	Jalan Sukarno Hatta 15, Trenggalek	-8.05986	111.70774	9	
+Optik Mulya Jaya	Jalan A Yani 6, Trenggalek	-8.04720	111.70940	9	
+TK Pertiwi Dharma Wanita	Jl. KH Hasyim Asyari No.60, Trenggalek	-8.04944	111.71124	9	
+Hotel Gotong Royong	Jl. Dewi Sartika No.02, Trenggalek	-8.05550	111.70900	9	
+RSUD dr Soedomo Trenggalek	Jl. DR. Sutomo No.2, Trenggalek	-8.05879	111.70384	9	h
+AULA Setda Trenggalek	Jl. Ahmad Yani No.1, Trenggalek	-8.04795	111.70876	9	
+Depot Anda	Jl. Panglima Sudirman No.8, Trenggalek	-8.05093	111.70887	9	f
+SDI Luqman Al Hakim Trenggalek	Trenggalek	-8.05946	111.70039	9	
+Korean language course - KLC Durenan	jln.jurusan bandung ds.ngadisuko kec.durenan kab.trenggalek	-8.05000	111.71700	9	
+Futsal Fufo Sport	Jl. Ahmad Yani No.10, Trenggalek	-8.04694	111.70965	9	
+LBB SSC Trenggalek	Jl. Rng. Ronggowarsito No.8, Trenggalek	-8.05474	111.71553	9	
+Warung Uda	Jl. Kanjeng Jimat No.51, Trenggalek	-8.04642	111.71742	9	f
+Mie Express	Jl. Yos Sudarso No.62, Trenggalek	-8.05362	111.70458	9	f
+FUFO Futsal SPORT	Jalan A Yani 10, Trenggalek	-8.04011	111.70995	9	
+Alibaba Susu & Diapers	Jl. Ki Mangun Sarkoro No.mor 17C, Trenggalek	-8.05148	111.71711	9	f
+Vien Store Daster Modis	Jalan Yos Sudarso 3, Trenggalek	-8.05372	111.70685	9	
+Printink.id	Trenggalek - Indonesia	-8.04873	111.70840	9	
+MBS Trenggalek	Jalan Ronggowarsito 4, Trenggalek	-8.05502	111.71500	9	
+Gundam Stuff	Jl. P. Diponegoro No.63, Trenggalek	-8.05136	111.71386	9	
+Nurindo Utama	Jl. Kol Simanjuntak 18A Trenggalek	-8.04864	111.71490	9	
+Galeri Umkm Trenggalek	Jalan Panglima Sudirman 42, Trenggalek	-8.05278	111.70833	9	
+Ayam Bakar Mas Ing	Jalan Yos Sudarso 22, Trenggalek	-8.05365	111.70650	9	f
+Klinik Hst	Jalan DR. Sutomo 31, Trenggalek	-8.05743	111.70575	9	h
+Masjid Syaikh Musa	Jalan Masjid Syaikh Musa, Trenggalek	-8.05713	111.70656	9	m
+Pasar Pon Trenggalek	Jalan R.A. Kartini, Sawahan, Sumbergedong, Kec. Trenggalek, 	-8.05465	111.70873	9	
+Dong Ayem Ati Trenggalek	Dong Ayem Ati Trenggale, Trenggalek	-8.05867	111.70339	9	
+Disdukcapil Trenggalek	Jl. Brigjen Sutran no. 17, Trenggalek	-8.05646	111.71877	9	
+SMP Negeri 1 Trenggalek	Jl. DR. Soetomo Jl. DR. Sutomo No.10, Trenggalek	-8.05841	111.70551	9	
+KP2KP Trenggalek	Jl. Abdul Rahman Saleh No.8, RW.Tromertan, Trenggalek	-8.04665	111.71424	9	
+Warung Makan Sate Kambing Roso Lego	Jalan Panglima Sudirman, Trenggalek	-8.05637	111.70804	9	f
+Pejemotopart	Jl. Abdul Rahman Saleh No.56-24, Trenggalek	-8.04629	111.71636	9	
+Disdik.trenggalek	Jalan R A Kartini 76, Trenggalek	-8.05497	111.71339	9	
+Kantor Hukum Hyra and Associates	Jl. Basuki Rahmat No.38, RT.6/RW.2, Trenggalek	-8.05340	111.70683	9	
+MCC Komputer	Jl. Panglima Sudirman No.139, Trenggalek	-8.05755	111.70802	9	
+Warunk Kakoong	belakang indomaret -/+ 30 meter, Jl. Panglima Sudirman, Trenggalek	-8.05665	111.70762	9	f
+Ash Shiddiiq Fotocopy	Jalan RA Kartini 79, Trenggalek	-8.05475	111.71313	9	
+Sekretariat Daerah Kabupaten Trenggalek	Jalan Ahmad Yani 1, Trenggalek	-8.04708	111.70919	9	
+Menaksopal Link Nusantara	Jl. Raden Saleh No.13D, Trenggalek	-8.05001	111.71504	9	
+Depot Sempulur	Jl. Kh Agus Salim No.63, RT.11/RW.04, Trenggalek	-8.05273	111.71355	9	f
+Vrenza Shop	Jl. Mayjen Sungkono No.18, RT.05/RW.2, Trenggalek	-8.05511	111.70222	9	
+Warung Makan Bu Sihir	Jl. Panglima Sudirman No.22, Trenggalek	-8.05193	111.70876	9	f
+JAWARA Coklat Asiik	Jl. Diponegoro No.97, Trenggalek	-8.05346	111.71390	9	c
+SD Inovatif	Jl. Kh Agus Salim No.11, Trenggalek	-8.05239	111.70993	9	
+Raja Junior Elektronik & Komputer	Jl. Ronggo Warsito No.15, RT.08/RW.03, Trenggalek	-8.05471	111.71497	9	
+Dinas Pariwisata dan Kebudayaan	Jl. Brigjend Sutran No.9, Trenggalek	-8.05916	111.71729	9	
+Tiptop Laser Cutting	Jl. DR. Sutomo No.18, Trenggalek	-8.05840	111.70723	9	
+Erlinda Yamaha Merpati Motor Trenggalek	Jalan Dr Sutomo 40, Trenggalek	-8.05843	111.70696	9	
+SMK Wahid Hasyim Trenggalek	Jalan Ki Mangunsarkoro 17, Trenggalek	-8.05040	111.71757	9	
+EIGER Store Trenggalek	Jl. Panglima Sudirman, Dobangsan, Ngantru, Kabupaten Trengga	-8.05409	111.70850	9	s
+Kolam Renang Permai Trenggalek	Jalan Trenggalek-Ponorogo	-8.05476	111.70338	9	
+Waroeng Mimi	Trenggalek	-8.05713	111.70828	9	f
+SDN 1 Sukorejo	Jalan R A Kartini 1, Trenggalek	-8.05455	111.70860	9	
+Mm Towing Trenggalek	Jl. Jaksa Agung Suprapto No.15, RT.06/RW.02, Trenggalek	-8.04654	111.71044	9	
+Salon Sagita	Jl. Hayam Wuruk, RT.20/RW.7, Trenggalek	-8.04595	111.70312	9	
+Bank BTN Trenggalek	Jl. Panglima Sudirman, Trenggalek	-8.05033	111.70896	9	a
+SMP Islam Hidayatulloh	Jl.raya trenggalek-pule km 22 jombok pule	-8.05000	111.71700	9	
+Kantor Bupati Trenggalek	Jl. Pemuda No.1, Trenggalek	-8.04890	111.71065	9	
+Dealer Yamaha Timbul Jaya	Jalan Soekarno Hatta 15A, Trenggalek	-8.05987	111.70770	9	
+Trenggalek Wireless	Jl. Abdul Rahman Saleh No.56-24, Trenggalek	-8.04635	111.71622	9	
+Kantor Pengadilan Agama Trenggalek	Jalan Dr. Sutomo 21, Trenggalek	-8.05802	111.70534	9	
+Jual genteng trenggalek	jalan kanjengan,Kamulan,Durenan, trenggalek	-8.05000	111.71700	9	
+Eyes Medika Optik	Jl. Setyabudi, Trenggalek	-8.05808	111.70341	9	
+D'Canary Pet Shop	Jl. Ki Mangun Sarkoro No.23, Trenggalek	-8.05301	111.71722	9	
+Kedai Makan Ibu Negara	no17 c, Jl. Veteran, Trenggalek	-8.05375	111.70412	9	f
+PitsZaa	Jl. DR. Sutomo Gang Jodipati No.12, Trenggalek	-8.05755	111.70409	9	f
+Rejeki Baru 1 Trenggalek	Jalan R A Kartini 13, Trenggalek	-8.05456	111.70876	9	
+Sensasi Laundry	Jl. Ki Mangun Sarkoro No.18, Trenggalek	-8.04784	111.71676	9	
+Angkringan Pak Oke	Jl. R. A. KARTINI No.85, Trenggalek	-8.05463	111.71289	9	f
+STARS All The Best	Jalan Panglima Sudirman 33, Trenggalek	-8.05570	111.71313	9	
+Perumahan Di Trenggalek Untuk TKI/ TKW/ BMI/ KBRI	Jalan A Yani 83, Trenggalek	-8.04229	111.70998	9	
+Dwita Laboratory	Jalan Panglima Sudirman 26, Trenggalek	-8.05234	111.70866	9	h
+Duta Kacamata dan Duta Tas	Jl. Panglima Sudirman No.38, Trenggalek	-8.05279	111.70848	9	
+Mitra	Sembon (Depan Lapangan), Barang, Panggul, Trenggalek	-8.05246	111.70601	9	
+Dejavu barbershop	Jl. Jaksa Agung Suprapto, Trenggalek	-8.04638	111.70991	9	
+Bababoom.Id	Jl. Ki Mangun Sarkoro No.17C, Trenggalek	-8.05149	111.71715	9	
+Abadi Hotel	Jalan RA Kartini 79, Trenggalek	-8.05428	111.71181	9	
+Rumah Sakit Bersalin HST	No Jl. DR. Sutomo No.41, Trenggalek	-8.05820	111.70642	9	
+SMK Karya Dharma 1 Trenggalek	Jln. kawak karangsuko, Trenggalek	-8.05000	111.71700	9	
+Pengadilan Negeri Trenggalek	Jl. Dewi Sartika No.1, Trenggalek	-8.05494	111.71061	9	
+Dian Mustika Trenggalek	Jl. Raya Jarakan, Sumberingin, Karangsoko, Trenggalek	-8.04971	111.71597	9	
+SDN 3 Tamanan	Jl. Dr. Soetomo Gg. Ngamarta, Lingkungan, RT.003/RW.001, Trenggalek	-8.05899	111.70245	9	
+Otomeza Collection	Jl. Imam Bonjol No.10 A, Trenggalek	-8.04455	111.70903	9	
+BM Salon	Jl. MT Haryono No.52, Trenggalek	-8.05398	111.71095	9	
+Dinas Tenaga Kerja Transmigrasi Dan Sosial	Jl. Brigjend Sutran, Trenggalek	-8.05889	111.71725	9	
+Croffle Sehati	Jalan Prof Dr Hamka 1, Trenggalek	-8.05091	111.70596	9	
+Dhivani Art Percetakan	Jl. Ki Mangun Sarkoro No.68, Trenggalek	-8.05181	111.71704	9	
+Tempe Kripik Si Putri	Jl. Yos Sudarso No.52, Trenggalek	-8.05362	111.70490	9	
+Dinas Pertanian dan Pangan	JL. Basuki Rachmad, 13, Trenggalek, 66311	-8.05186	111.70707	9	
+Nasi Goreng Atmo	Sosutan Ngantru Trenggalek	-8.05660	111.70781	9	f
+SMKN 1 Trenggalek	Jalan Brigjen Sutran No.3, Trenggalek	-8.05571	111.71836	9	
+Warkop Mbah Bari	National Rte 3 No.01, Trenggalek	-8.05407	111.70361	8	c
+SDN 1 Sumbergedong	Jl. R. A. KARTINI, Trenggalek	-8.05478	111.71286	8	
+Alfamart Yos Sudarso	JL. Kom. L Jl. Yos Sudarso No.34 B, Trenggalek	-8.05348	111.70611	8	s
+pipit salon	sosutan ngantru trenggalek	-8.05088	111.70393	8	
+Kantor Kelurahan Tamanan	Trenggalek	-8.05703	111.70331	8	
+Angkringan Podomoro - Pujasera Pelatara Pasar Pon	Jl. Raya Tulungagung - Trenggalek No.70	-8.05518	111.70845	8	c
+SMK Mini Darissulaimaniyah	Jalan Raya Durenan 10, Trenggalek	-8.05000	111.71700	8	
+Pondok Pesantren Modern Muhammadiyah	Jl. Ronggo Warsito No.46, Trenggalek	-8.05481	111.71496	8	
+BPS Kabupaten Trenggalek	Jl. Brigjend Soetran, Trenggalek	-8.04639	111.71680	8	
+Veteran 44 Cafe	Jl. Veteran No.44, Trenggalek	-8.05417	111.70580	8	c
+Badan Kepegawaian Daerah Kab. Trenggalek	Jalan Sutran 11, Trenggalek	-8.05843	111.71712	8	
+Agen Tiket P Slemat	Jl. Ki Mangun Sarkoro No.34a, Trenggalek	-8.04960	111.71687	8	
+Warkop Huko	Jl. Hayam Wuruk, Trenggalek	-8.05124	111.70367	8	c
+Yayasan Al Amanah	Jl. P. Hidayatullah No.Rt. 17, Trenggalek	-8.04513	111.71191	8	
+SMK Negeri 2 Trenggalek	Jalan Kartini, Sawahan, Sumbergedong, Kec. Trenggalek	-8.05446	111.71082	8	
+Pemkab Trenggalek	Jalan Wahid Hasyim 5, Trenggalek	-8.04989	111.70811	8	
+Olive Laundry	Jl. Abdul Rahman Saleh, Trenggalek	-8.04642	111.71581	8	
+Toko Bahan Bangunan Pakuwojo Baru	Jalan Panglima Sudirman 123, Trenggalek	-8.05668	111.70815	8	
+Es oyen & Nasi Gegok Al Rasyid	Depan Kantor PWRI, Jl. Diponegoro No.10, Trenggalek	-8.04759	111.71362	8	f
+Paditren	Jl. Kapiten Pattimura No.17, Trenggalek	-8.04705	111.70813	8	f
+Warkop Dinassty	Jalan Dusun, RT.5/RW.2, Trenggalek	-8.05796	111.70101	8	f
+GUN2 SPORT Trenggalek	Jl. Panglima Sudirman No.43, Trenggalek	-8.05283	111.70879	8	
+Warung Bu Lam	Jl. Prof. DR. Hamka No.18, Trenggalek	-8.05000	111.70411	8	f
+Kedai Jawara	Jl. Ronggo Warsito, Trenggalek	-8.05479	111.71484	8	f
+SDN 4 Siki Kecamatan Dongko Kabupaten Trenggalek	Siki Dongko, Trenggalek	-8.05775	111.71701	8	
+Chizkek Lumer	Jl. R. A. KARTINI No.68, Trenggalek	-8.05473	111.71213	8	f
+Vega Sport	Jl. Raden Saleh No.45, Trenggalek	-8.04993	111.71674	8	
+Rumah Makan Jaso Bundo 4	Jl. Panglima Sudirman No.47, Trenggalek	-8.05292	111.70874	8	f
+Atha laundry	Jl. MT Haryono No.84, RT.18/RW.06, Trenggalek	-8.05420	111.71289	8	
+PNM Mekaar Indonesia	Jalan A Yani 83, Trenggalek	-8.04478	111.71209	8	a
+TK Pertiwi Ngantru	Jl. Kapiten Pattimura No.39, Trenggalek	-8.04853	111.70740	8	
+Warkop Cak Nogleng	Jl. I Gusti Ngurah Rai No.8, Trenggalek	-8.04795	111.71001	8	f
+dr. Indri Hapsari	Jl. Abdul Rahman Saleh Ruko No.2, Trenggalek	-8.04654	111.71598	8	
+Nyemmell Shop and Salon	Jl. Kapiten Pattimura No.13, Trenggalek	-8.04869	111.70638	8	
+Nasi Goreng Jawara 3	Jalan Kapitan Patumura, Trenggalek	-8.04981	111.70739	8	f
+Tgk.second	Jl. Abdul Rahman Saleh No.10, Trenggalek	-8.04605	111.71640	8	
+KyBy Babyshop ngantru	Jl. Sukarno Hatta, Trenggalek	-8.05669	111.70735	8	
+SMPN 5 Trenggalek	Jl. R. A. KARTINI No.98, Trenggalek	-8.05502	111.71377	8	
+PNM Mekaar Indonesia	Jl. A. Yani No.49, Krajan, Surodakan, Kec. Trenggalek	-8.04678	111.70997	8	a
+Casila Trenggalek	Jalan Khairil Anwar 36, Trenggalek	-8.04901	111.71594	8	
+Doyan Makan Mbak tun	Kel :, Jl. I Gusti Ngurah Rai No.1, Trenggalek	-8.04778	111.71080	8	f
+Wenfi Fruits	Jl. Nasional III, RT.4/RW.2, Trenggalek	-8.05580	111.70118	8	f
+PAXEL Trenggalek	Jl. DR. Sutomo No.18, Dobangsan, Ngantru, Kec. Trenggalek, K	-8.05134	111.70535	8	
+Agp Office Management	RT.01/RW.01, Trenggalek	-8.05708	111.70608	8	
+Angkringan Podomoro	Jl. HOS Cokroaminoto, RT.13/RW.04, Trenggalek	-8.05075	111.71226	8	c
+Raja Raport	Trenggalek	-8.04770	111.71083	8	
+Masterprima Trenggalek	Ahmad Dahlan 15, Trenggalek	-8.05509	111.70941	8	
+Laris Manis	Jl. HOS Cokroaminoto No.1, Trenggalek	-8.05122	111.70885	8	
+Warkop Selird	Jl. Raden Saleh, Trenggalek	-8.05026	111.71410	8	c
+Bakso Kotak Dan Gado-Gado Pak Arif	Jl. A. Yani No.45, Trenggalek	-8.04472	111.70969	8	f
+Tk Pertiwi Dwp Setda Trenggalek	Jalan KH Hasyim Ashari 2, Trenggalek	-8.04960	111.71220	8	
+Hutan kota gunung ja'as Trenggalek	ngantru kecamatan Trenggalek	-8.05147	111.70387	8	
+Akper Pemkab Trenggalek	Jalan Dr Soetomo 44, Trenggalek	-8.05929	111.70461	8	
+Fattah Ponsel Trenggalek	Jl. Panglima Sudirman No.131, Trenggalek	-8.05731	111.70808	8	
+Apotek Kencana Farma	Ruko Sentra Kencana, Jl. HOS Cokroaminoto No.6, Trenggalek	-8.05059	111.70967	8	h
+PNM Mekaar Indonesia	Jalan A Yani 83, Trenggalek	-8.04229	111.70998	8	a
+Toko Murni 24	Jalan R. A. KARTINI 21, Trenggalek	-8.05450	111.71141	8	
+Bakeuda Trenggalek	Jalan Sunan Kalijaga 1, Trenggalek	-8.04665	111.70737	8	
+Kantor Lazismu Daerah Trenggalek	Jl. Kh Agus Salim No.11, Trenggalek	-8.05246	111.70988	8	
+Sompil Ayam Jawi Mbak Siti	Jl. R. A. KARTINI, Trenggalek	-8.05479	111.71279	8	f
+Toko Mahkota Muslim	Jl. Dewi Sartika No.20, Trenggalek	-8.05550	111.70863	8	
+Exsa Batik Tuban	Jl. Kapiten Pattimura No.51, Trenggalek	-8.04924	111.70732	8	
+Ponpes Al falah kedunglurah	Trenggalek-tulungagung	-8.04639	111.71680	8	
+Sky Lounge Bukit Jaas Permai	Jl. Mayjen Sungkono No.1, Trenggalek	-8.05533	111.70290	8	
+NU Care LazisNU Trenggalek	Jl. Panglima Sudirman No.26, Trenggalek	-8.05212	111.70874	8	
+Kantor Capil Trenggalek	Trenggalek	-8.05713	111.71684	8	
+Wisata Kuliner Trenggalek	Jalan Kapitan Pattimura 42, Trenggalek	-8.04908	111.70712	8	f
+Bank BRI Unit Trenggalek	Jl. Jaksa Agung Suprapto, Trenggalek	-8.04628	111.71256	8	a
+Nasi Bakar Teras	Jl. Kanjeng Jimat, Trenggalek	-8.04643	111.71738	8	f
+Dzakira Boutique Hijab	Jl. WR Supratman No.26, Trenggalek	-8.05270	111.71548	8	
+SD Negeri Sumbergedong 03	Jalan Ring Ronggo Warsito, Sumbergedong, Trenggalek	-8.05464	111.71576	8	
+Western Union	Jl Panglima Sudirman No 36, Trenggalek	-8.05419	111.70846	8	a
+BRI KC Trenggalek	Jl. Ahmad Yani No.4, Trenggalek	-8.04721	111.70966	8	a
+GKIN Agape 2	Jl. Ronggo Warsito No.45, Trenggalek	-8.05464	111.71655	8	m
+Bank Mandiri Trenggalek	Jl. Raya Tulungagung - Trenggalek No.169	-8.05767	111.70777	8	a
+Griya Ayu Salon	Jalan Dusun Sawahan No.01, Trenggalek	-8.05530	111.71062	8	
+Bu Sulis Laundry	Ngemplak Etan, Jl. Dr. Wahidin Sudirohusodo, Trenggalek	-8.05348	111.71625	8	
+ASTERIX Books Rent	Jalan Yos Sudarso 12, Trenggalek	-8.05340	111.70776	8	
+SMP Negeri 2 Tugu - Trenggalek	Jl. Corah Mulyo No.89 Desa Nglongsor-Tugu-Trenggalek	-8.05000	111.71700	8	
+Toko Buku Kurnia Indah	Pasar Pon, Jl. Dewi Sartika A-115, Trenggalek	-8.05532	111.70923	8	
+Toko Base Camp	samping MI Walisongo, Toko Base Camp Adventure, Jl. KH Hasyi, Trenggalek	-8.04928	111.71246	8	
+Andika Cell	Jl. Panglima Sudirman No.2, Trenggalek	-8.05037	111.70892	8	s
+Prokopim Pemkab Trenggalek	Trenggalek	-8.04720	111.70940	8	
+Berkah Mulya Wisata	Jl. Abdul Rahman Saleh Ruko No.2, Trenggalek	-8.04644	111.71638	8	
+Soto Pendopo	Jl. KH Hasyim Ashari No.64, RT.05/RW.01, Trenggalek	-8.04963	111.71193	8	f
+Griya Jilbab Deny	Jl. Ahmad Yani Gg. Sawe No.02, Trenggalek	-8.04722	111.70915	8	
+Jilbab Anak Fhaniella	Jalan Panglima Sudirman 1, Trenggalek	-8.05238	111.70867	8	
+Anieza Branded Trenggalek	Jalan Raya, Trenggalek	-8.05225	111.71375	8	
+DPC PKB Trenggalek	Jl. Veteran No.29, Trenggalek	-8.05431	111.70618	8	
+Jlb Bike Shope	Jl. Ahmad Yani No.11, Trenggalek	-8.04678	111.70934	8	
+SMAN 1 Trenggalek	Jalan Soekarno Hatta 13, Trenggalek	-8.05923	111.70843	8	
+Ficus carica Trenggalek	RT 11 RW 04 ,Tumpuk, Tugu, Trenggalek, Jawa Timur	-8.05385	111.70853	8	
+Kantin MAMIN	Jl. Basuki Rahmat No.16, Trenggalek	-8.05310	111.70699	8	c
+Kabupaten Trenggalek	Trenggalek	-8.05000	111.71666	8	
+Pendopo Kabupaten Trenggalek	Jl. KH Hasyim Asyari No.60, Trenggalek	-8.04906	111.71018	8	
+Serba Ayam O'zin	Ngantru Kel., Trenggalek, Indonesia	-8.05378	111.70424	8	f
+Wisata Trenggalek	trenggalek	-8.04664	111.71671	8	
+Mikha Baby and Kids Spa	Jl. Abdul Rahman Saleh No.Kel, RT.021/RW.006, Trenggalek	-8.04721	111.71555	8	
+SDIT Permata Ummat	Jl. P. Hidayatullah No.44, Trenggalek	-8.04437	111.71250	8	
+Bakso Pak Slamet	Jalan dr. Sutomo, Trenggalek	-8.05766	111.70362	8	f
+Angkringan 99	Dobangsan, Trenggalek	-8.05976	111.70792	8	c
+Surya Motor Toko	Jalan Panglima Sudirman 135, Trenggalek	-8.05603	111.70802	8	
+Trenggalek Green Park	Jalan Brigjend Sutran 3, Trenggalek	-8.05694	111.71670	8	
+Nurindo Utama	Jl. Kol Simanjuntak 18A Trenggalek	-8.04285	111.71819	8	
+Bebek Klinting	Panglima Sudirman No.146 Sebelah bank jatim Ngantru, Trenggalek	-8.05814	111.70802	8	f
+Wisata Hutan Kota Trenggalek	Jl. Hayam Wuruk, Trenggalek	-8.05156	111.70438	8	
+BNNK Trenggalek	Trenggalek	-8.05514	111.71169	8	
+Gedung Teater Trenggalek	Jl. Panglima Sudirman, Trenggalek	-8.05175	111.70890	8	
+Pujasera Pelataran Pasar Pon	Jl. Panglima Sudirman, Trenggalek	-8.05492	111.70860	7	f
+BAPPEDA Kabupaten Trenggalek	Jalan Wahid Hasyim 7, Trenggalek	-8.05081	111.70820	7	
+Jiwo Jawi	Jl. Basuki Rahmat No.16, Trenggalek	-8.05157	111.70693	7	c
+Desa Wisata Duren Sari	Desa sawahan,Kec. Watulimo, Trenggalek	-8.05000	111.71700	7	
+Galeri Gemilang	Jl. Panglima Sudirman, Trenggalek	-8.05313	111.70844	7	
+Sky Lounge Bukit Jaaz	Trenggalek	-8.05581	111.70274	7	
+Martabak Terangbulan Holland	Unnamed Road, Trenggalek	-8.04826	111.71000	7	f
+Dinas Pendidikan	Jl. R. A. KARTINI No.76, Trenggalek	-8.05520	111.71340	7	
+Kantor Pos Trenggalek	Jl. Sunan Kalijogo No.7, Trenggalek	-8.04882	111.70843	7	
+Lapangan Tennis Jwalita	Jl.RW Monginsidi Trenggalek	-8.04869	111.71130	7	
+Wisata Trenggalek	trenggalek	-8.05029	111.71690	7	
+Kopi AW	Jalan Basuki Rahmat 22A, Trenggalek	-8.05058	111.70691	7	c
+RIO_Weddings-by Wiwidyuan	Jalan Panglima Sudirman 104, Trenggalek	-8.05339	111.70811	7	
+Tukang Jual Rumah Trenggalek	Jalan Ahmad Yani 69, Trenggalek	-8.04434	111.70983	7	
+Nasi Pece Mbah Suti Punjer	Jl. Hayam Wuruk, Trenggalek	-8.05039	111.70379	7	f
+Masjid Agung Baitur Rohman	Jalan Sunan Kalijogo 7, Trenggalek	-8.04924	111.70833	7	m
+UD.Genteng asli nglayur trenggalek	Kartini, Trenggalek	-8.05179	111.70689	7	
+PMI Trenggalek	Trenggalek	-8.05890	111.70287	7	
+Dong Ayem Ati Trenggalek	Dong Ayem Ati Trenggale, Trenggalek	-8.05342	111.70358	7	
+Seblak Mama Thing	JL. A. Yani No 101 surodakan, Trenggalek	-8.04130	111.71011	7	f
+Jambu Mas Toko Alat Listrik	jln Ahmad Yani no 41a Surodakan Trenggalek, Kecamatan Trenggalek	-8.04499	111.70962	7	
+BRI Cabang Trenggalek Cs_0811342428	Jl. Ahmad Yani No.4, Trenggalek	-8.04717	111.70984	7	a
+BRI Trenggalek - 0811342428	Jl. Ahmad Yani No.4, Trenggalek	-8.04945	111.70999	7	
+Foodera.id	Jl Hasyim Ashari No. 60, Kecamatan Trenggalek	-8.04962	111.71175	7	f
+KB Kemala Bhayangkari Trenggalek	Jalan KH Hasyim Ashari 04, Trenggalek	-8.04969	111.71019	7	
+Warkop b. tiwi	Ds. Karanganom Kec. Durenan, Trenggalek	-8.05000	111.71700	7	f
+DS Project Food & Drink	Jalan HOS Cokroaminoto 26, Trenggalek	-8.05061	111.71120	7	f
+Pondok Pesantren Raden Paku	Jalan Ki Mangunsarkono 10, Trenggalek	-8.05178	111.71717	7	
+LENSAKU Production	Gg. Rahayu, RT.08/RW.03, Trenggalek	-8.05389	111.71484	7	
+Toko Obras Trenggalek	Jl R.A Kartini no 37, Kecamatan Trenggalek	-8.05442	111.71022	7	
+Trenggalek Food Store	Jalan R. A. KARTINI 4, Trenggalek	-8.05471	111.70973	7	f
+MI Plus Wali Songo	Jl. Hasyim Ashari no 70, Trenggalek	-8.05495	111.71338	7	
+SDN 4 Siki Kecamatan Dongko Kabupaten Trenggalek	Siki Dongko, Trenggalek	-8.05558	111.71880	7	
+BRI Cabang Trenggalek Cs_0811342428	Jalan Ahmad Yani, Trenggalek	-8.05800	111.71111	7	a
+Hotel Bukit Jaas Permai	Jl. Mayjend. Sungkono No. 1, Trenggalek	-8.05602	111.70293	7	
+Kifka Laptop Trenggalek	Jalan Mayjen Sungkono 9, Trenggalek	-8.05539	111.70150	7	
+Mira Fashion	Jl. Panglima Sudirman 98, Trenggalek	-8.05349	111.70895	7	
+Sop Ayam Kampung Depan Bakso Bola	Jalan Basuki Rahmat, Trenggalek	-8.05149	111.70697	7	f
+Frogz Cellular	Jl. Panglima Sudirman, Sumbergedong, Kecamatan Trenggalek	-8.05092	111.70923	7	
+NARA-Ya	Jalan Veteran 1, Trenggalek	-8.05443	111.70811	7	f
+Arjuna Apotek	Jalan Panglima Sudirman 111, Trenggalek	-8.05283	111.70884	7	h
+BNI of Trenggalek	Jl. Panglima Sudirman No.165, Trenggalek	-8.05749	111.70786	7	a
+Terminal Kota Trenggalek	Jln. Ki Mangun Sarkoro, Trenggalek	-8.04833	111.71715	7	
+Jl. Yos Sudarso Trenggalek	Jalan Yos Sudarso 60, Trenggalek	-8.05351	111.70457	7	
+Indah Aluminium	Jl. Jaksa Agung Suprapto, RT.20/RW.06, Trenggalek	-8.04654	111.71169	7	
+Dinas Kominfo Kabupaten Trenggalek	Jalan Wahid Hasyim 7, Trenggalek	-8.05039	111.70822	7	
+Griya Batik Tulis Rahayu Trenggalek	Jl. KH Ahmad Dahlan No.22, Trenggalek	-8.05534	111.71173	7	
+Sosutan,Ngantru Trenggalek	Trenggalek	-8.04839	111.70680	7	
+Gunung Jago	Trenggalek	-8.05123	111.70371	7	
+Pendopo Manggala Praja Nugraha	Jalan Pemuda 1, Trenggalek	-8.04934	111.71052	7	
+Counter Perut Mbah Malidi I	Jl. Abdul Rahman Saleh, Trenggalek	-8.04644	111.71404	7	f
+Gereja Katolik Santa Maria Trenggalek	Trenggalek	-8.05111	111.71210	7	m
+RM Mekar Sari	Jl. Panglima Sudirman No.19, Trenggalek	-8.05136	111.70895	7	f
+Kelurahan Tamanan	Tamanan, Trenggalek	-8.05997	111.70082	7	f
+Lapangan Sumbergedong	Jalan Ki Mangunsarkoro, Trenggalek	-8.05560	111.71658	7	
+Dinas Kesehatan Kab Trenggalek	Trenggalek	-8.05847	111.70448	7	
+Alun-Alun Trenggalek	Jalan Sunan Kalijaga, Trenggalek	-8.04922	111.70921	7	
+Ms Glow Trenggalek Official Store	Jl. Yos Sudarso No.37, Trenggalek	-8.05374	111.70608	7	
+Perpus Umum Kabupaten Trenggalek	Jalan Soekarno Hatta, Trenggalek	-8.05306	111.70746	7	
+Toko Larasati	Jl. Panglima Sudirman No.60, Trenggalek	-8.05400	111.70844	7	
+Panglima Sudirman 21 Trenggalek	Jalan Panglima Sudirman 22, Trenggalek	-8.05387	111.70865	7	
+Alun2 Trenggalek	Jalan P Diponegoro 44, Trenggalek	-8.04902	111.70931	7	
+Promosi Kesehatan Dinkes PPKB Kab Trenggalek	Jalan Dr Sutomo 4, Trenggalek	-8.05825	111.70583	7	
+Polkesma Kampus V Trenggalek	Trenggalek	-8.05909	111.70454	7	
+Kantor Rakyat	Jalan Veteran 29, Trenggalek	-8.05449	111.70638	7	
+Panglima Sudirman 21 Trenggalek	Jalan Panglima Sudirman 22, Trenggalek	-8.05193	111.70863	7	
+Smp Negeri 1 Dongko	Jl. Panglima Sudirman No.9, Trenggalek	-8.05113	111.70917	7	
+Makam Menak Sopal	Trenggalek	-8.04051	111.70718	7	
+Dekambodjacafe	Trenggalek	-8.05453	111.70608	7	c
+Sentral Yamaha Trenggalek	Jalan Soekarno Hatta 15A, Trenggalek	-8.05987	111.70770	7	
+Rumah Bermain Lebah	Jl. Veteran No.30, Trenggalek	-8.05418	111.70641	7	
+Dinas Pmptsp Kab. Trenggalek	Jalan P Sudirman 45, Tulungagung	-8.05306	111.70840	7	
+Trenggalek Wireless	Sosutan Ngantru Trenggalek	-8.05365	111.70669	7	
+BMH Trenggalek	Jl. Setyabudi No.10, Trenggalek	-8.05461	111.70432	7	a
+PLN Rayon Trenggalek	Jl. Ki Mangun Sarkoro No.7, Trenggalek	-8.04922	111.71707	7	
+IPNU Trenggalek	Jalan Panglima Sudirman, Trenggalek	-8.05056	111.70888	7	
+Psht Rayon Prambon Tugu Trenggalek	Desa Prambon Kecamatan Tugu, Trenggalek	-8.05000	111.71700	7	
+Ribath Darul Qur'an Wadda'wah	Jl. Hidayatullah, Klampisan-surodakan, Trenggalek	-8.04323	111.71226	7	
+DPRD Kabupaten Trenggalek	Trenggalek	-8.04775	111.70958	7	
+SDN Rejowinangun	Jalan Kanjeng Jimat 1, Trenggalek	-8.05462	111.70832	7	
+Indah Sanjoyo Collextions	Timur Pasar Burung, Trenggalek	-8.04651	111.71597	7	
+salbintana_kuliner	Jalan Dr Soetomo 44, Trenggalek	-8.05879	111.70435	7	f
+Pasar Sore Trenggalek ꦥꦱꦂ​ꦱꦺꦴꦫꦺꦠꦽꦁ​ꦒꦭꦺꦏ꧀	Jl. Panglima Sudirman No.1, Trenggalek	-8.05035	111.70925	7	
+Taman Basuki	Jalan Dr Soetomo 44, Trenggalek	-8.05836	111.70739	7	
+Kwarcab Pramuka Trenggalek	Jalan Wolter Monginsidi 1, Trenggalek	-8.04830	111.71152	7	
+HD Cellular & Warcop Ngulungkulon-Munjungan	Desa Ngulungkulon Kecamatan Munjungan Kabupaten Trenggalek	-8.05000	111.71700	7	
+Puncak Gunung Untal Prambon	Trenggalek	-8.05000	111.71700	7	
+Yeni Nasa	Jl. Basuki Rahmat No.12A, Trenggalek	-8.05170	111.70835	7	
+SMA Negeri 1 Trenggalek	Jl. Sukarno Hatta No.13, Trenggalek	-8.05929	111.70805	7	
+homelora.id	Trenggalek	-8.05335	111.70354	7	f
+Kantor Kecamatan Trenggalek	Jl. Yos Sudarso No.16, Trenggalek	-8.05324	111.70720	7	
+Dam Bagong Ngantru	Trenggalek	-8.04254	111.70766	7	
+PDPM Trenggalek	Jalan Agus Salim 11, Trenggalek	-8.05273	111.71159	7	
+Kantor DPC PERADI	Jl. Basuki Rahmat No.38, Trenggalek	-8.05319	111.70689	7	
+DPC Partai Gerindra	Jl. Veteran No.60, Trenggalek	-8.05416	111.70490	7	
+Disparbud Trenggalek	Jalan Letnan Jenderal MT Haryono 12, Trenggalek	-8.05392	111.71149	7	
+Perempatan Kauman Ngantru Trenggalek	Jalan Prof Dr Hamka 27, Trenggalek	-8.05018	111.70573	7	c
+Pendopo Kab. Trenggalek	Jalan Pemuda 1, Trenggalek	-8.04975	111.70994	7	
+PO Handoyo	Jl. Ki Mangun Sarkoro No.9, Trenggalek	-8.04867	111.71705	6	
+The House of D and D Resto and Cafe	Jl. Jaksa Agung Suprapto No.8, Trenggalek	-8.04639	111.71194	6	f
+Lesmana Trans Sewa Mobil	Jl. Kapiten Pattimura Gg. Orak Arik No.26, Trenggalek	-8.04788	111.70621	6	
+Qianzi Rice Bowl	Jl. KH. Agus Salim Rt. 12 Rw. 04 Gang. Sekarjagad Kel. Sumbe, Trenggalek	-8.05286	111.71176	6	f
+Masjid Nailal Marom	Trenggalek	-8.04131	111.70958	6	m
+Western Union	BPR Raga Surya Nuansa, JL. Raden Ajeng Kartini, No. 35, Sumb, Trenggalek	-8.05463	111.71314	6	
+TomoroCoffee Trenggalek	Jalan Ahmad Yani 2, Trenggalek	-8.04452	111.70975	6	f
+Yp_Bike Trenggalek	Trenggalek	-8.05880	111.70403	6	
+C&R Cafe and Resto	Jalan Panglima Sudirman, Trenggalek	-8.05704	111.70818	6	c
+RS Mardi Mulia	Jalan DR. Sutomo 31, Trenggalek	-8.05818	111.70740	6	h
+Vivo Trenggalek	Jalan Dr Sutomo 39, Trenggalek	-8.05852	111.70693	6	
+BESTI CLUB	jln Hos Cokroaminoto Ruko kencana Samping Apotik (Pasar Sore	-8.05093	111.70937	6	
+Anugerah Digital Printing	Jl. Ronggo Warsito No.11, Trenggalek	-8.05472	111.71492	6	
+Salon Kartini	Sawahan, Jl. R. A. KARTINI, Trenggalek	-8.05450	111.70916	6	
+cafe Cangkir Wening	Jl. Kapiten Pattimura No.10, Trenggalek	-8.04677	111.70810	6	c
+Sri Mulyo Textile	Jl. R. A. KARTINI, Trenggalek	-8.05465	111.71117	6	
+Kampung Inggris Trenggalek	jl Ra Kartini gg 2/47a RW.06 RT.17 ds Sumber gedong, Trenggalek	-8.05490	111.71391	6	
+SMK Muhammadiyah 1 Trenggalek	Jl. Sunan Kalijogo No.1, Trenggalek	-8.04953	111.70847	6	
+Masjid Taqwa	Jl. Kh Agus Salim No.48, Trenggalek	-8.05285	111.71292	6	m
+ngelayur lestari genteng Trenggalek	Trenggalek	-8.04664	111.71671	6	
+Gedung NU	Jl. Panglima Sudirman No.26, Trenggalek	-8.05225	111.70866	6	
+Indomaret Yos Sudarso	Jl. Yos Sudarso No.28, Trenggalek	-8.05357	111.70641	6	s
+Koleksi Zalvia Trenggalek	Ds. Bendoagung RT. 15/RW. 04 Kec. Kampak, Trenggalek	-8.05000	111.71700	6	
+Toko Buah Laris Manis	Jalan Panglima Sudirman 8, Trenggalek	-8.05104	111.70879	6	
+pkh trenggalek	Jl. Brigjend Sutran No.11, Trenggalek	-8.05874	111.71715	6	
+Kopontren Hidayatulloh	Kopontren hidayatulloh, jl.raya trenggalek-pule km 22, Jombo	-8.05000	111.71700	6	
+Radiosuara Trenggalek	Kojan - Jombok - Pule Trenggalek	-8.05000	111.71700	6	
+SMPN 1 Trenggalek	Jl.Dr.Sutomo, Trenggalek	-8.05841	111.70551	6	
+Stmj Nirwana	Jl. Jaksa Agung Suprapto, Trenggalek	-8.04654	111.71140	6	c
+SDLB Kemala Bhayangkari I	Jalan HOS. Cokroaminoto 7, Trenggalek	-8.05074	111.71169	6	
+AnDA Express Trenggalek	Jl. WR Supratman No.38, Trenggalek	-8.05266	111.71618	6	
+Muhammadiyah Gandusari Trenggalek	Kompleks Masjid ar-Rohmah al-Mujtahid Nglancor Gandusari, Trenggalek	-8.05000	111.71700	6	
+Kampung Inggris Trenggalek	jl Ra Kartini gg 2/47a RW.06 RT.17 ds Sumber gedong, Trenggalek	-8.05449	111.70863	6	
+Yayasan Naeema	Jalan Setia Budi, Trenggalek	-8.05440	111.70424	6	m
+Toko Karangan Bunga Trenggalek 082298267271 / Bunga Papan Trenggalek 2	Trenggalek	-8.05414	111.70515	6	
+Bank Jatim	KC Trenggalek	-8.05795	111.70817	6	a
+Inspektorat Kabupaten Trenggalek	Jl. KH. Wachid Hasyim No.5, Trenggalek	-8.05075	111.70803	6	
+Klinik Dr. A. Gatot Subroto	Jl. Ahmad Yani, Trenggalek	-8.04480	111.70987	6	h
+Sekolah Tinggi Ilmu Tarbiyah	Jl. Ki Mangun Sarkoro, Trenggalek	-8.04913	111.71683	6	
+Banyu Loundry	Jl. KH Hasyim Ashari No.03, Trenggalek	-8.04608	111.70840	6	
+Relipo Laptop & Service Laptop	Jl. Basuki Rahmat Gg. Sinawang, Trenggalek	-8.05112	111.70665	6	
+Liberty Laundry	Jl. Mayjen Sungkono, Trenggalek	-8.05537	111.70181	6	
+Muslimat NU Trenggalek	Jalan Panglima Sudirman 26, Trenggalek	-8.05211	111.70869	6	
+Yeni Nasa	Jl. Yos Sudarso No.60, Trenggalek	-8.05362	111.70462	6	f
+SDN I Sumbergedong trenggalek	trenggalek	-8.04787	111.71568	6	
+Warung Bakso Pak Bakir	Jl. Gatot Subroto, RT.12/RW.05, Trenggalek	-8.05176	111.71085	6	f
+Delicheous Cakery	Jl. Mayjen Sungkono Kios jaas No.6, Trenggalek	-8.05445	111.70335	6	f
+Gorden gordyn korden	Jalan Diponegoro 35, Trenggalek	-8.05000	111.71700	6	
+Sekawan Kopi	Jl. HOS Cokroaminoto No.5, Trenggalek	-8.05058	111.70923	6	c
+Unfold Cafe	Jl. Veteran, Trenggalek	-8.05679	111.70629	6	c
+CSIRT Kabupaten Trenggalek	Jalan Wahid Hasyim 7, Trenggalek	-8.05063	111.70807	6	
+kopi_manis51	Jalan Jaksa Agung Suprapto 49, Trenggalek	-8.04635	111.71478	6	c
+Dapur Birru	Jl. KH Ahmad Dahlan No.26, Trenggalek	-8.05541	111.71195	6	f
+Warung Limang Sen	Jl. Ki Mangun Sarkoro No.74b, Trenggalek	-8.05144	111.71700	6	f
+Satuan Polisi Pamong Praja dan Kebakaran Kabupaten Trenggalek	Jalan Ahmad Yani 7, Trenggalek	-8.04698	111.70930	6	
+AGRO NASA	Jalan Yos Sudarso 60, Trenggalek	-8.05362	111.70462	6	
+Hutan Kota Trenggalek	Wisata kuliner hutan kota Area Hutan Ngantru Kec. Trenggalek	-8.05354	111.70342	6	f
+Dr. Sugito Teguh & Dr. Fonyta Sugianto	Jl. DR. Sutomo No.45, Trenggalek	-8.05823	111.70691	6	h
+Dr. Fonyta Sugianto Clinic	Trenggalek	-8.05824	111.70695	6	h
+TK Negeri Pembina Trenggalek	Jl. Ronggo Warsito, Trenggalek	-8.05494	111.71586	6	
+Pasar Burung Trenggalek	Ki Mangun Sarkoro, Trenggalek	-8.04751	111.71701	6	f
+Sd Negeri 1 Tanggaran Pule	Rt 09 rw 01 Desa Tanggaran Kec. Pule, Trenggalek	-8.05000	111.71700	6	
+GOR Tenis Trenggalek	Trenggalek	-8.04884	111.71120	6	
+Padepokan Supranatural Tenaga Dalam Langit Pitu	Jalan HOS Cokroaminoto, Trenggalek	-8.05052	111.71079	6	
+RS. Mardi Mulia	Jalan Dokter Sutomo, Trenggalek	-8.05529	111.71054	5	h
+MM.phone	watuagung watulimo trenggalek	-8.05419	111.70728	5	
+Sate Ayam Slorot Cak Rul	Sumbergedong & Surodakan, Trenggalek	-8.05646	111.71877	5	f
+Obras Gorden	Jalan R A Kartini 37, Trenggalek	-8.05490	111.71391	5	
+Cafe Chefic	Jl. HOS Cokroaminoto No.14, RT.14/RW.12, Trenggalek	-8.05069	111.71049	5	c
+IPNU / IPPNU Dongko	Dongko, Trenggalek	-8.05000	111.71700	5	
+"Ayam goreng kremes "Warung Hijau""	Pasar Sore, Trenggalek	-8.05130	111.71032	5	f
+SD Negeri 3 Ngantru	Jl. KH. Wachid Hasyim No.1, Trenggalek	-8.04997	111.70872	5	
+Home Salon Trenggalek	Home salon trenggalek	-8.04589	111.70847	5	
+SMP Negeri 6 Trenggalek	Trenggalek	-8.04440	111.70718	5	
+Pentol Jedorrrr	Jl. Diponegoro No.63, Trenggalek	-8.05128	111.71389	5	f
+Kubah Masjid Indonesia	Jl. Melis Gandusari, Trenggalek	-8.05000	111.71700	5	
+SDN 2 Sumbergedong	Jl. Raden Saleh Gg.1 No.5, Trenggalek	-8.05114	111.71623	5	
+Toko Ob Mulia Korden Gorden	Jl. Diponegoro, Trenggalek	-8.04925	111.71369	5	s
+Sinar Baru	Jl. Panglima Sudirman No.67, Trenggalek	-8.05397	111.70858	5	
+BPR Jwalita	Jalan KH Hasyim Ashari 2, Trenggalek	-8.04960	111.71220	5	a
+Bank UMKM Jatim KC Trenggalek	Jl. Jaksa Agung Suprapto No.17, Trenggalek	-8.04641	111.71053	5	a
+Balai Desa Slawe Watulimo Trenggalek Jatim	Jalan Raya Ponorogo-Trenggalek 2	-8.05000	111.71700	5	
+Sugre	Jl. Imam Bonjol, RT.10/RW.03, Klampisan, Surodakan, Kec. Tre	-8.04440	111.70712	5	
+Kantor Urusan Agama (KUA) Trenggalek	Trenggalek	-8.04936	111.70876	5	
+Makam Gedong Trenggalek	Jl. Kapiten Pattimura No.10, Trenggalek	-8.04595	111.70741	5	
+Gereja Kristen Jawi Wetan (GKJW) Jemaat Trenggalek	Jalan Wolter Monginsidi 1, Trenggalek	-8.04826	111.71017	5	m
+Headrooms music studio	Jalan RA Kartini 79, Trenggalek	-8.05426	111.71194	5	
+Masjid Darut Taubah	Pucung, Trenggalek	-8.05557	111.70177	5	m
+KSPP Syariah Soyo Mulyo	Jalan Raya Pantai Prigi 1, Trenggalek	-8.05000	111.71700	5	
+Villa BMW Alen-Alen	Ngantru, Trenggalek	-8.05378	111.70424	5	
+Indah Logistik Cargo	Jl. Jaksa Agung Suprapto No.5, Trenggalek	-8.04642	111.71010	5	
+UMKM Plataran Pasar Pon Trenggalek	Trenggalek	-8.05481	111.70977	5	f
+Posko Bantuan Hukum	Jalan Sukarno Hatta 11, Trenggalek	-8.04902	111.71577	5	
+SMKN 2 Trenggalek	Jl. Ronggo Warsito Gg. Sidomukti No.1, Trenggalek	-8.05605	111.71355	5	
+Laporan Hoaks	Jalan Wahid Hasyim 7, Trenggalek	-8.04989	111.70731	5	
+Nanik Travel	Jalan Sultan Hasanudin No.3, Trenggalek	-8.04039	111.70996	5	
+Sawah Gelang	Desa Sukorame, Gandusari, Trenggalek	-8.05000	111.71700	5	
+TrééNet Trenggalek	Hos Cokroaminoto, Trenggalek	-8.05069	111.71140	5	c
+Gudang WARNA Foto - Video - Servis Komputer	Jalan Raden Saleh 40b, Trenggalek	-8.04999	111.71648	5	
+Susana Mebel	tasikmadu, watulimo, Trenggalek	-8.05000	111.71700	5	
+227 Vocal Course	Jl. Jaksa Agung Suprapto No.6, Trenggalek	-8.04649	111.70995	5	
+Dharma Dwija Trenggalek	Ahmad Dahlan 24, Trenggalek	-8.05527	111.71149	5	
+Klub Tiga Daun	Jalan Veteran 66, Trenggalek	-8.05411	111.70474	5	
+Mr Up Trenggalek Professional Cleaning	Jalan Panglima Sudirman 57, Trenggalek	-8.05658	111.70827	5	
+Callista Beauty Care	Jl. Panglima Sudirman No.168, Trenggalek	-8.05806	111.70777	5	
+Mulya Jaya Optikial Tempat Pelayanan Kaca Mata	Jalan A Yani 6, Trenggalek	-8.04011	111.70995	5	
+Pusat Grosir Theraskin	Jalan Raya Trenggalek-Tulung Agung 29	-8.05000	111.71700	5	
+Dukun Perut Mbah Malidi	Trenggalek	-8.04652	111.71168	5	f
+"Warkop "Kepruk""	Jalan Wr. Supratman, Trenggalek	-8.05333	111.71539	5	c
+PLN ULP Trenggalek	Jl. Ki Mangun Sarkoro No.7, Trenggalek	-8.04929	111.71703	5	
+Molistrenggalek	Jalan Prof Dr Hamka 13, Trenggalek	-8.04986	111.70641	5	
+Wahyu MPhone Distributor Pulsa All Operator agen Reload	Jalan Raya Karangan 6, Trenggalek	-8.05000	111.71700	5	
+Warung D Wulung	Jl. Sukarno Hatta No.5, Trenggalek	-8.05823	111.70801	5	f
+Jual Gerobak Angkringan,Mie ayam COD Trenggalek,WA 0895 7127 18000	Trenggalek	-8.04864	111.70612	5	
+Bank Rakyat Indonesia	JL. Agung Suprapto, Trenggalek	-8.04637	111.71256	5	a
+Muhammadiyah Trenggalek	Jalan Agus Salim 11, Trenggalek	-8.05260	111.71262	5	
+Agen Jilbab Afra	Trenggalek	-8.04900	111.71590	5	
+aneyno	timur pasar basah Trenggalek kota	-8.05342	111.70358	5	f
+aneyno	timur pasar basah Trenggalek kota	-8.05867	111.70339	5	f
+SDN 3 Surodakan	Trenggalek	-8.04668	111.71236	5	
+Nikimura	Jalan Agus Salim 54, Trenggalek	-8.05385	111.70853	5	
+Kenci Elektronik	Jl. Kapt Pattimura, No. 7, Gg Sawe, Ngantru, 66311, Trenggalek	-8.04667	111.70872	5	
+Cafe Lavo	Soekarno-Hatta, Trenggalek	-8.05943	111.70779	5	c
+KIRUN Transport	Jalan Hayam Wuruk 1, Trenggalek	-8.05002	111.70374	5	
+SDN 1 Surodakan	Jln RW Monginsidi No.1, Trenggalek	-8.04830	111.70978	5	
+Ex Plasa Telkom Trenggalek	Jl. Ahmad Yani No.2, Trenggalek	-8.04802	111.70947	5	
+Hayam Wuruk	Trenggalek city	-8.05000	111.71700	5	
+Warung Kopi Mak Jah ꦮꦫꦸꦁꦏꦺꦴꦥꦶꦩꦏ꧀ꦗꦃ	Jl. DR. Sutomo, Trenggalek	-8.05586	111.70676	5	c
+Multi teknika servis kulkas ac mesin cuci	Trenggalek	-8.05391	111.71717	5	
+Kantor Kelurahan Sumber Gedong	Trenggalek	-8.05491	111.71423	5	
+Jawara Grup	Jalan Diponegoro 97, Trenggalek	-8.05346	111.71394	5	
+Apotik Sugih Waras	Jalan R. A. KARTINI 30, Trenggalek	-8.05461	111.70905	5	h
+Bagian Humas dan Protokol Trenggalek	Jalan Ahmad Yani 1, Trenggalek	-8.04711	111.70921	5	
+Sompil Pedes Dan Nasi Pecel 25( Selawe)	Jl. Diponegoro, Trenggalek	-8.05223	111.71376	5	f
+Smaneskam Trenggalek	Trenggalek	-8.05939	111.70773	5	
+Trenggalek StopNarkoba	Jalan Dewi Sartika 10, Trenggalek	-8.05506	111.70953	5	
+Didin Coffe	Jln Ponorogo - Trenggalek, Gondang, Tugu, Trenggalek, Jawa T	-8.05000	111.71700	5	c
+Masjid Al'askar	Trenggalek	-8.05517	111.71118	5	m
+Telon Group	Jl. Tulungagung - Trenggalek, kendalrejo	-8.04649	111.71317	5	c
+H2 CELL	jl.raya pasar kamulan depan BANK BRI, Trenggalek	-8.05000	111.71700	5	
+Jual gerobak angkringan, bakso, mie ayam CODTrenggalek ,WA 08578633300	Trenggalek	-8.05039	111.71555	5	
+Trenggalek Seluler Center	Jl. Panglima Sudirman No.113, Trenggalek	-8.05588	111.70827	5	
+Kantor Desa Surandakan	Jalan Khairil Anwar, Trenggalek	-8.04914	111.71401	5	
+Rumah Makan Jawa Jawi Trenggalek Jatim	Jalan Panglima Sudirman 7, Trenggalek	-8.05116	111.70876	5	
+Kios Lulut Pasar Basah	Pasar Basah, Jl. Dewi Sartika Kios No. 03, Trenggalek	-8.05604	111.71015	5	
+Kuliner Ceker Setan	Jl. Diponegoro No.107, Trenggalek	-8.05444	111.71392	5	f
+Kantor Perpustakaan, Arsip dan Dokumentasi Kabupaten Trenggalek	Jalan Yos Sudarso 14, Trenggalek	-8.05371	111.70451	5	
+Sdn 2 Ngantru	Trenggalek	-8.05339	111.70811	5	
+Mandiri teknik	Jl. Abdul Rahman Saleh No.6A, Trenggalek	-8.04653	111.71407	5	
+Angkringan Bintang	National Rte 3 No.14-4, Trenggalek	-8.05344	111.70791	5	c
+Mira Fashion Toko	Jl. Panglima Sudirman No.98, Trenggalek	-8.05597	111.70818	5	
+Makam Umum Bagong	Jl. A.Yani Gg. Wijayakusuma No.7, Trenggalek	-8.04100	111.70761	5	
+Pariwisata goa lowo	watuagung, Watulimo, Trenggalek	-8.05000	111.71700	5	
+BMB Airlangga	Barat Dinas Perikanan, Jl. Ronggo Warsito No.51, Trenggalek	-8.05467	111.71681	5	
+TB. Kusuma	Wa: O&2I5OOO3I6 ,+HR4, Jl. Raya Tamanan, RT.4/RW.2, Trenggalek	-8.05613	111.70193	4	
+Elena Beauty Center	Jl. Panglima Sudirman No.125, Trenggalek	-8.05690	111.70819	4	
+Warung Bang Jun	Trenggalek	-8.05522	111.71692	4	f
+Kripik Tempe Mbak Siti	Jl. Yos Sudarso No.67 B, Trenggalek	-8.05372	111.70506	4	c
+Terminal Bis Trenggalek	Jalan Ki Mangun Sarkoro, Trenggalek	-8.04844	111.70657	4	
+Bakso Bola & Es Teler Mbak Dona	Jl. Basuki Rahmat, RT.09/RW.3, Trenggalek	-8.05140	111.70705	4	f
+Depcop Tftt	Jalan Raden Saleh 12, Trenggalek	-8.05026	111.71597	4	
+Warung 45	trenggalek	-8.05124	111.70692	4	f
+SD Negeri 02 Surodakan	Jalan Wolter Monginsidi 1, Trenggalek	-8.04870	111.71128	4	
+Dunia lain	Jalan Jaksa Agung Suprapto 14c, Trenggalek	-8.04675	111.71091	4	
+Perpustakaan MTs Plus Raden Paku	Jalan Ki Mangunsarkoro 17, Trenggalek	-8.05097	111.71716	4	
+rimbawan photography	Perumahan Sinawang Indah Blok B.03, Trenggalek	-8.05162	111.70570	4	
+Klinik De’Loraskin Aesthetic & Beauty Trenggalek	Jl. Yos Sudarso No.54, Trenggalek	-8.05356	111.70476	4	h
+Angkringan Wayang	Jl. Abdul Rahman Saleh No.10, Trenggalek	-8.04605	111.71642	4	c
+Kota Trenggalek	trenggalek	-8.05000	111.71700	4	
+Terminal MPU Trenggalek	Trenggalek	-8.05592	111.70915	4	
+PT. Multi Creatindo Mediatama	Jl. Ahmad Yani No.83, Trenggalek	-8.04744	111.70958	4	
+Warung Makan Bu Ana	Gg. Linggo No.3, Trenggalek	-8.04810	111.70792	4	f
+Nuansa Cell Trenggalek	Jl. DR. Sutomo No.39, Trenggalek	-8.05814	111.70613	4	
+PHONE HUB	Jalan Sutan Syahrir 16, Trenggalek	-8.05084	111.70942	4	
+zanfi glass art	RT.15/RW.05, Trenggalek	-8.04200	111.70687	4	
+Bakso Ebiga Lesehan	Jl. R. A. KARTINI No.1A, Trenggalek	-8.05429	111.70878	4	f
+Embrio 24	Jl. Abdul Rahman Saleh No.15, Trenggalek	-8.04641	111.71490	4	
+Rejo Agung	Jalan Kom L Yos Sudarso 11,Ngantru,Trenggalek	-8.05329	111.70741	4	
+Dr.Agus Harijono Sp.Pd	Jl. DR. Sutomo, Trenggalek	-8.05819	111.70571	4	h
+Instalasi Hemodialisa RSUD Trenggalek	Kota Trenggalek	-8.05957	111.70357	4	h
+Nunung Salon	Jl. Panglima Sudirman No.34, Trenggalek	-8.05266	111.70866	4	
+Mulyojoyo Group	Jl. MT Haryono No.20, Trenggalek	-8.05359	111.70982	4	
+BPJS Ketenagakerjaan Trenggalek	Ruko Brawijaya, Jl. Sukarno Hatta No.44, Trenggalek	-8.05932	111.70747	4	
+GPT Imanuel Trenggalek	JL. Hos Cokroaminoto, No. 47, C No.66315, Trenggalek	-8.05061	111.71143	4	m
+Brawijaya	National Rte 3, Trenggalek	-8.05988	111.70790	4	
+SOP ayam kampung lok9	Jl. Basuki Rahmat No.21, Trenggalek	-8.05151	111.70692	4	f
+Diamond Baru Trenggalek	Trenggalek	-8.05347	111.70791	4	
+Lore Coffee Space	Trenggalek	-8.04517	111.70906	4	c
+Kantor Penukaran Uang Asing	Jalan Dewi Sartika 52, Trenggalek	-8.05539	111.70928	4	
+Lab 3 Mm Smkn 1 Trenggalek	Sumbergedong, Trenggalek	-8.05633	111.71825	4	
+Masjid Asrama Polres Trenggalek	Jl. HOS Cokroaminoto No.7, Trenggalek	-8.05022	111.71013	4	m
+Perusahaan Umum Perhutani	Jalan Panglima Sudirman 92, Trenggalek	-8.05090	111.70837	4	
+dr. Endah SpA	Jl. Basuki Rahmat No.25, Trenggalek	-8.05291	111.70702	4	h
+SMP Taman Dewasa	Jalan Jaksa Agung Suprapto 2, Trenggalek	-8.04622	111.71087	4	
+Warung Tahu Pojok	Jl. KH. Wachid Hasyim No.17, Trenggalek	-8.05003	111.70724	4	f
+Depot Sate Kambing Gule Roso Lego Tenesan	Jl. Martadinata, RT.04/RW.01, Trenggalek	-8.04871	111.71152	4	f
+Danamon Simpan Pinjam Unit Pasar Trenggalek	Jalan Panglima Sudirman, Trenggalek	-8.05364	111.70921	4	
+Yumma	Jl. Jaksa Agung Suprapto No.12-8, Trenggalek	-8.04656	111.71082	4	c
+Hutan Kota Trenggalek	Trenggalek	-8.05163	111.70869	4	
+Kopidaridila	Jl. DR. Sutomo No.41, Trenggalek	-8.05837	111.70717	4	c
+Rujak Petis dan Cemoe Mbah Yakob Pasar sore Trenggalek	Pasar Sore, Trenggalek	-8.05037	111.70793	4	f
+Warung Apung	Jalan Kartini, RT.20/RW.6, Trenggalek	-8.05662	111.71272	4	f
+Lok Songo	Jl. Basuki Rahmat Gg. Kambe No.41 C, Trenggalek	-8.05255	111.70616	4	f
+Kantor Kependudukan dan Catatan Sipil	Jalan Dewi Sartika, Trenggalek	-8.05419	111.71072	4	
+Agista Phone Kota	Jl. Panglima Sudirman No.8, Trenggalek	-8.05111	111.70886	4	
+Bengkel Mobil Pak Toyo	Jl. Ki Mangun Sarkoro, RT.04/RW.02, Trenggalek	-8.05011	111.71693	4	
+Timbul Jaya Putra	Jl. Sukarno Hatta No.15A, Trenggalek	-8.05971	111.70775	4	
+Hans Salon	Jalan Diponegoro 7, Trenggalek	-8.05316	111.71451	4	
+Geprek Bangsus	Jl. Ki Mangun Sarkoro No.9, Trenggalek	-8.04867	111.71716	3	f
+Sidomulyo	Trenggalek	-8.05971	111.71272	3	
+TK Negeri 1 Trenggalek	No. 10A, Jalan Ring Ronggo Warsito, Trenggalek	-8.05496	111.71393	3	
+Po. Pelita Indah	Jl. Veteran 45 Kel Ngantru, Trenggalek	-8.05436	111.70475	3	
+Warung Kopi Pojok	Jl. Ki Mangun Sarkoro, RT.04/RW.02, Trenggalek	-8.05001	111.71685	3	c
+flodeRa Store	Jl. KH Hasyim Asyari No.60, Trenggalek	-8.04951	111.71176	3	
+Niaku. Store	Jl. Mayjen Sungkono, Trenggalek	-8.05432	111.70359	3	
+Masjid Sabilul Muttaqin	JL, Trenggalek	-8.04602	111.71681	3	m
+Sumber Alfaria Trijaya. PT	Jalan Yos Sudarso 34, Trenggalek	-8.05336	111.70599	3	s
+H&R NIKMAT food galery	Jalan Panglima Sudirman 19, Trenggalek	-8.05162	111.70876	3	c
+Griya Usaha SZ SNACK	Jalan Dr Wahidin Sudirohusodo 12, Trenggalek	-8.05370	111.71616	3	
+Apotik Sari	Jalan R A Kartini 19, Trenggalek	-8.05461	111.71117	3	h
+Toko Mandiri / Mbak Atin	Pasar Basah, Trenggalek	-8.05636	111.70923	3	
+《 Tre-CL 》 Trenggalek Cat Lover	Jalan Ki Mangunsarkoro 12, Trenggalek	-8.05028	111.71694	3	
+siti.nurul.hidayah	Jalan Mayjen Sungkono 9, Trenggalek	-8.05586	111.70291	3	
+Cinta Aroma Parfume	Jl. Ahmad Yani No.12, Trenggalek	-8.04667	111.70960	3	
+Gedung Serbaguna Kelurahan Sumbergedong	Jl. Diponegoro No.75, Trenggalek	-8.05209	111.71394	3	
+Warnet Roudus Net	Jalan Pangeran diponegoro, Trenggalek	-8.05417	111.71402	3	c
+Bengkel Motor Handoko	Jalan Ki Mangunsarkoro, Trenggalek	-8.05196	111.71698	3	
+Angkringan Jw	Jl. Panglima Sudirman, Trenggalek	-8.05079	111.70909	3	c
+Stempel 77	Jl. P. Diponegoro No.66, Trenggalek	-8.05204	111.71376	3	
+Arena Bermain Alon Alon Trenggalek	Alun-alun, Trenggalek	-8.04945	111.70921	3	
+semanten	Jl. Sukarno Hatta Kabupaten No.13, Dobangsan, Ngantru, Kec. 	-8.05917	111.70749	3	
+SD Negeri 2 Sumbergedong	Jl. R. A. KARTINI No.72, Trenggalek	-8.05483	111.71270	3	
+Jwalita Cafe N Resto	Jl. Panglima Sudirman, Trenggalek	-8.05125	111.70924	3	f
+Bona Bakery	Jalan Panglima Sudirman 15, Trenggalek	-8.05020	111.71049	3	f
+Madrasah Tsanawiyah Plus Raden Paku	Jalan Ki S Mangunsarkoro 17, Trenggalek	-8.05110	111.71728	3	
+Katering mbak Fitri	Jl patimura Gg. Orak Arik No.26, Trenggalek	-8.04785	111.70724	3	
+Holland Alon-Alon	Jl. KH Hasyim Asyari, Trenggalek	-8.04957	111.71074	3	f
+Yasmaga Fm	Jalan Dr. Setyabudi 19, Trenggalek	-8.05604	111.70438	3	
+Dinas Kependudukan dan Pencatatan Sipil Kabupaten Trenggalek	Trenggalek	-8.05703	111.71684	3	
+Sekar Ayu Beauty Center	Jalan Kapitan Pattimura 50, Trenggalek	-8.04938	111.70708	3	
+Mie Mangkok Mas Boy	Jl. Kh Agus Salim No.39, Trenggalek	-8.05266	111.71198	3	f
+Garuda	Jl. Panglima Sudirman, Trenggalek	-8.05446	111.70832	3	
+Giwin Market	Jl. Raden Saleh No.45, Trenggalek	-8.04993	111.71674	3	
+TamAquatic	Jl. Raden Saleh No.40b, Trenggalek	-8.05047	111.71610	3	f
+FIF Group Trenggalek	Jl. Panglima Sudirman, Trenggalek	-8.05760	111.70803	3	
+Soto Ayam Mas Joko	Jl. Prof. DR. Hamka No.24A, Trenggalek	-8.04984	111.70692	3	f
+Helena Lounge	Jl. Ronggo Warsito No.33, Trenggalek	-8.05479	111.71606	3	f
+Sop Ayam Kampung Pak Dar	Jl. Basuki Rahmat No.RT07/RW.02, Trenggalek	-8.05187	111.70683	3	f
+Bank CIMB Niaga	Jalan Raden Ajeng Kartini 74, Trenggalek	-8.05443	111.71093	3	a
+Kanaltujuh.com	Jl. K. Pattimura No.22, Trenggalek	-8.04809	111.70754	3	
+Double A Berkah Jaya	trenggalek	-8.04639	111.71680	3	
+Baznas Kabupaten Trenggalek	Jl. Pemuda No.01, Trenggalek	-8.04911	111.71021	3	
+Rizqunna seafood suplaiyer trenggalek	Jalan Ki Mangunsarkoro 24, Trenggalek	-8.04859	111.71687	3	

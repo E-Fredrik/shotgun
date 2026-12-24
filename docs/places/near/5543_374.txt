@@ -1,0 +1,11 @@
+Warung Makan DEMES	Jl. Mayor Achmadi, Karanganyar	-7.49634	110.86617	8	f
+Perumahan D'Kemuning	Dukuh Randusari Desa Wonosari Kec Gondangrejo, Sragen	-7.48889	110.87676	8	
+Pertashop Wonosari Gondangrejo	Karanganyar	-7.49963	110.86403	8	
+Prima Motor Tech	Jl. Mayor Achmadi, Sragen	-7.48389	110.87454	8	
+Toko Cahaya	Jalan Mayor Achmadi Wonorejo Jembangan Plupuh, Sragen	-7.48109	110.87574	8	
+AQtrans_travel	Mojotelu rt 03/010, Alastuwo, Kebakkramat, Sragen	-7.48655	110.87680	7	
+Kelistrikan	Ngepung rt 13 sidokerto plupuh, Sragen	-7.48655	110.87680	6	
+PutraRagiltv	Tinjuharjo,wonosari,gondangrejo, Karanganyar	-7.49448	110.87425	5	
+Cremaku	Desa Sugihwaras, Kel. Wonorejo, Kec, Gondangrejo, Sragen	-7.48889	110.87676	4	f
+Masjid Ar-Royyan	Sragen	-7.48664	110.87590	4	m
+Gemilang Futsal	wonosido, Sragen	-7.48403	110.87468	3	

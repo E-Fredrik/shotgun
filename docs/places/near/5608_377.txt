@@ -1,0 +1,30 @@
+Bakso Kikil Citarasa	Jl. Raya Ngrandu, RT.3/RW.3, Jombang	-7.54772	112.16927	9	f
+Bagas Fitness Club	Dsn, Jl. Rejosari, Jombang	-7.55446	112.16607	9	
+Ayam Panggang Java	Jl. Sudimoro - Perak, RT.03/RW.04, Jombang	-7.55517	112.16535	8	f
+YPI Sunan Kalijaga	Jl.Masjid Sunan Kalijaga, Jombang	-7.55284	112.17921	8	m
+Tobacco Perak	Jl. Sudimoro - Perak, Jombang	-7.55604	112.16599	8	f
+Pelapah JAYA Bengkel	Dsn,ngaren_Ds,plosogenuk_perak, Jombang	-7.54950	112.17458	8	
+Klinik Aulia	Jl. Raya Rejosari, Tinggar, Bandar Kedung Mulyo, Jombang	-7.55440	112.16567	8	h
+Omah Print	Jalan Tinggar 35, Jombang	-7.55188	112.16586	8	
+Kantor Balaidesa Karangdagangan	Karang Dagangan Bandarkedungmulyo, Jombang	-7.54688	112.16721	8	
+Sangshaka Pusat	dsn. banjaranyar, ds tinggar, kec. bandarkedungmulyo, Kecamatan Bandarkedungmulyo	-7.55843	112.16688	7	
+Kd Asri	Karang Dagangan Asri, Jombang	-7.54046	112.16681	7	
+Dusun Ngaren	Dsn Ngaren Desa Plosogenuk Kec Perak	-7.55927	112.17323	7	
+Rumah makan uni masakan padang banjaranyar cabang perak plumpung	Banjaranyar,tinggar,bandarkedungmulyo, Jombang	-7.55189	112.16255	7	f
+Klinik Pratama Insan NU	Jombang	-7.55642	112.16724	6	
+Ototech Jombang	Desa Tinggar, Kec. Bandarkedungmulya, Kabupaten Jombang	-7.55648	112.16574	6	
+partdistro.jbg	Jalan Tinggar 35, Jombang	-7.55189	112.16255	6	
+MI Khulafa'urrosyidin	Jalan dusun Ploso, Desa Plosogenuk, Kecamatan Perak, Jombang	-7.55135	112.17327	5	
+Warkop genuk Perak	Jombang	-7.55847	112.17522	5	c
+Mie Ayam Barikna	jl.raya ploso genuk. perak, Jombang	-7.54995	112.17602	5	f
+Pusat Gerobak Angkringan Di Tembeleng Jombang, WA 0821 3437 9455	Tembelang, Jombang	-7.55772	112.16748	5	f
+Yayasan Pendidikan Dan Sosial EL AFIVE	Jombang	-7.55607	112.16570	5	
+Food Court Rasa -Rasa	Jl. Sudimoro - Perak, RT.01/RW.05, Jombang	-7.55540	112.16619	5	f
+Praktek dr Pak Eko	Jombang	-7.55643	112.16726	4	h
+Klinik Dr. Endah Purtiningtyas	Jombang	-7.55359	112.16553	4	
+Fasa Celluler	Unnamed Road, Jombang	-7.55358	112.17349	4	
+MI and RA Sunan Kalijogo	Jombang	-7.55775	112.16543	4	
+Ayam Murah Rejosari	Jl. Sudimoro - Perak, Jombang	-7.55296	112.16563	3	f
+Warung Bu Klemprak	Unnamed Road, Jombang	-7.54931	112.17426	3	f
+Indah Jaya Toko	JL Raya Ploso, Genuk, Jombang	-7.54314	112.17577	3	
+Griya Tas H&H Jaya	Jombang	-7.55045	112.16022	3	

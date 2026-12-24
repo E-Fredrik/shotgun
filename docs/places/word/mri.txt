@@ -1,0 +1,42 @@
+Klinik MRI JDC	Jl. Slamet Riyadi, Jember	-8.14482	113.72610	9	h
+Klinik MRI JDC	Jember	-8.14237	113.72975	9	h
+Warung Sayur Mrico Bu Warsih	Jl. Pemuda, Rembang	-6.72690	111.35043	8	f
+Toko Aki RAJA ACCU Mrican Kediri	Jl. Gatot Subroto No.148, Kediri Kota	-7.78526	112.00036	8	
+Ksu Berlian Mrican	Jalan Merbabu 106, Kediri	-7.77803	112.00721	8	
+Gbi Rahayu Mrican	Jalan Sersan Bahrun 42, Kediri	-7.77966	111.99958	8	m
+Penjualan Kembang Jawa Motor Mrican	JL.Gatot Subroto 127 Mrican Kediri	-7.78314	112.00019	8	
+Bebek Mripil Dhe Komeng	jalan desa sumber soneyan margoyoso, Pati	-6.75023	111.02849	7	f
+SDN Mrican	Jl. Sersan Bahrun No.199, Kediri Kota	-7.77788	111.99403	7	f
+Kelo Mrico Pinggir Goro	pinggir laut deket alun², Kecamatan Rembang	-6.70322	111.34991	7	f
+Sego Mrico	G-Walk, Kecamatan Sambikerep	-7.28932	112.65542	7	f
+PG Mrican	Jl. PG. Meritjan, Kediri	-7.78071	112.00703	7	
+Rinnos Mrican	Jalan Sersan Bahrun 85, Kediri	-7.77966	111.99831	7	f
+Bank BTN Kantor Kas Mrican Cs_083187065050	Jl. Gatot Subroto No. 245, Kediri	-7.78901	112.00146	7	
+MRI. Madrasah Raudhatul Islam	Lenteng Moktesareh Kedungdung, Sampang	-7.08686	113.25572	7	
+Gunung Mriwung	Probolinggo	-7.97362	113.12611	7	
+Kali Mrisen	Kudus	-6.82028	110.89362	7	
+Pasar Mrican Kediri	Mrican Kota Kediri	-7.78234	112.00014	7	f
+Gunung Mrico	Ponorogo	-7.77917	111.63777	7	
+Po Harapan Jaya Mrican	Jl. Gatot Subroto No.149, Kediri Kota	-7.78505	112.00023	7	
+Desa Mrico,lebak,grobogan Central Java	Grobogan	-7.02329	110.92148	7	
+Kali Mrinear	Ponorogo	-7.99323	111.37356	7	
+Alfamidi Gatot Subroto Mrican	Jl. Gatot Subroto No.53, Kediri Kota	-7.78865	112.00000	7	f
+Desa Mrico,lebak,grobogan Central Java	Grobogan	-7.02950	110.95811	7	
+Gedung Serbaguna Kelurahan Mrican	Jl. Dworowati Gg. 2 No.21, Kediri Kota	-7.77952	112.00121	7	
+PG Mrican	Jalan Merbabu 7, Kediri	-7.78081	112.00112	7	
+Kampung Baru, Mrican, Kediri Jawa Timur	Kediri	-7.77863	112.00174	7	
+Kelurahan Mrican	Jl. Dworowati No.2, Kediri Kota	-7.77964	112.00074	7	
+Lapangan Mrican	Jalan Mrican - Dermo, Kediri Kota	-7.78017	112.00066	6	
+Lapangan Mrican Honggosoco	Kudus	-6.78569	110.89438	6	
+Bank Jatim KCP Mrican	Jl. Sersan Bahrun, Kediri Kota	-7.77853	111.99614	6	a
+MRI Surabaya	Jalan Gayungsari Barat 41, Surabaya	-7.33140	112.72019	6	
+Bengkel Kediri Jabon Mrican	Jalan Sentono Gang 1 6, Kediri	-7.81207	112.03069	6	
+Masjid Mrico	Grobogan	-7.01130	110.97022	6	m
+Puskesmas Mrican	Jalan Merbabu, Kediri	-7.78081	112.00112	6	h
+Graha Madhani Mrican	Jl. Dworowati Mrican kec. Mojoroto, Kediri	-7.78094	112.00040	6	
+Green Plano Mrican	Desa Mrican, Kecamatan Jenangan, Ponorogo	-7.86486	111.53503	5	
+Yayasan MRI cab Banyuwangi	Bangorejo	-8.48082	114.14888	5	
+Bank BRI Unit Pasar Mrican	Jl. Gatot Subroto No.108, Kediri Kota	-7.78276	112.00038	5	a
+Sdn Mrican 1	Jalan Sersan Bahrun 117, Kediri Kota	-7.77997	111.99880	5	
+Bank BRI UNIT Pasar Mrican	Jl. Gatot Subroto No.108, Kediri	-7.78699	112.00034	5	a
+Bakso Urat Mrican	Jl. Sersan Bahrun No.26, Kediri Kota	-7.77997	111.99950	5	f

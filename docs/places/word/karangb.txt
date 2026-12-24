@@ -1,0 +1,34 @@
+SDN Karangbesuki 3	Jalan Candi 188, Malang	-7.95363	112.59994	9	
+Elementary School Karangbesuki 1	Jl. Raya Candi 3 No.1, Malang Kota	-7.96286	112.60916	9	
+POLSEK Karangbinangun - Lamongan	Jl. Karang Binangun, Lamongan	-7.02562	112.47953	9	
+SDN Karangbendo 01	Jalan Raya, Lumajang	-8.16188	113.24120	9	
+SMA Negeri 1 Karangbinangun	Jl. Karangbinangun, Desa Windu, Karangbinangun, Lamongan	-7.02553	112.48563	9	
+SD Negeri 2 Karangbendo	Jl. Raya Jember, Banyuwangi	-8.30059	114.30126	9	
+Puskesmas Karangbinangun	Jl. Karang Binangun No.30, Lamongan	-7.02491	112.48123	8	
+SDN Karangbong	jln.surowongso karangbong, Sidoarjo	-7.40566	112.71439	8	
+Kali Karangbayat	Jember	-8.08700	113.42927	7	
+Kantor Desa Karangbong	Jl. Raya Condong No.12, Probolinggo Kabupaten	-7.78854	113.37512	7	
+Kantor Desa Karangbanyu	Jl. Raya Solo KM. 25, Ngawi	-7.38008	111.24622	7	
+Balai Desa Karangbener	Jl. Wijoyo Kusumo No.1, Kudus	-6.78170	110.88387	7	
+RA Al Islamiyah Karangbener, Bae	Jalan UMK karangbener Bae, Kudus	-6.78353	110.88264	7	
+Mayong Karangbinangun Lamongan	mayong, Lamongan	-7.01361	112.43630	7	
+Banyuurip Karangbinangun	Gresik	-7.00867	112.46918	7	
+Ketapang Telu Karangbinangun	Ketapang telu, Glagah	-7.06114	112.44201	7	
+Karangbong Gedangan Sidoarjo	Sidoarjo	-7.40754	112.71373	7	
+Karangbong Gedangan Sidoarjo	Sidoarjo	-7.40611	112.70387	7	
+Karangbulu	Plaosan, Magetan	-7.68607	111.29652	6	
+Gasek, Karangbesuki, Kota Malang	Jalan Candi 6, Malang	-7.95423	112.60092	6	m
+Pesantren Karangbutoh	Jl. Jokotole Gg. II, Bangkalan	-7.02894	112.75500	6	
+MTs Sunan Kalijogo Karangbesuki Malang	Jalan Raya Candi III 1, Malang	-7.96291	112.60928	6	
+SMP Negeri 2 Karangbinangun	Jalan Tangkis Bengawan Solo, Lamongan	-7.00989	112.46246	6	
+Les Baca Ahe Karangbener	RT.01/RW.7, Kudus	-6.78703	110.87840	6	
+Makam Islam Desa Karangbong	Jalan Sepani No.11, Gedangan, Sidoarjo	-7.40697	112.71868	6	
+SMPN 1 Karangbinangun	Jl. Karang Binangun No.25, Lamongan	-7.02415	112.48406	6	
+Area Parkir Wismilak Karangbong	Jalan Surowongso 200, Sidoarjo	-7.40783	112.71445	5	
+Pondok Karangbendo	Karangbendo, Kec. Ponggok, Blitar, Jawa Timur 66153	-8.02360	112.15366	5	
+Ds. Karangbener	karang bener village behind balai desa, Kudus	-6.76998	110.88575	5	
+Komplek Karangboyo	Blora	-7.13049	111.57792	5	
+Desa karangbong	Kec. Gedangan, Sidoarjo	-7.40973	112.72115	5	
+Ds. Karangbener	karang bener village behind balai desa, Kudus	-6.78531	110.89233	5	
+Desa karangbong	Kec. Gedangan, Sidoarjo	-7.40756	112.71888	5	
+Perumahan RSS GMS Karangboyo	Blora	-7.13270	111.59860	5	

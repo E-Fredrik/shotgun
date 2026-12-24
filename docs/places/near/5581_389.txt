@@ -1,0 +1,42 @@
+Hotel Tlogorejo	Kawasan Wisata, Ponorogo	-7.79858	111.63832	9	
+Rumah Makan Adrin 2	Briket, pingir telaga ngebel, Ponorogo	-7.79906	111.63814	9	f
+Dermaga Ngebel	Jl. Telaga No.3, Ponorogo	-7.79234	111.63647	9	
+Warung Makan Bunda Anies	Desa Jl. Nasional 1 No.RT.1, RW.1, Ponorogo	-7.79998	111.63745	9	f
+Ngebel Adventure Park	Desa Ngebel Kecamatan Ngebel Kabupaten Ponorogo Provinsi Jaw	-7.79397	111.62640	9	
+Balai Desa Sahang	Jl. Tirto Agung No.39A, Ponorogo	-7.79922	111.62027	8	
+Telaga ngebel	jln.ngebel, Ponorogo	-7.79798	111.63830	8	
+Sekolah Dasar Negeri 3 Ngebel	Jl. Raya Semenok No.1, Ponorogo	-7.78814	111.62957	8	
+Warung Bang Toha	Jl. Telaga, Ponorogo	-7.79000	111.63502	8	f
+Warung Makan Mbah Gondo	Jl. Telaga, RT.02/RW.01, Ponorogo	-7.79766	111.63831	8	f
+Home Hydrofarm Hidroponik	Jl. Karang Asri No.26, Ponorogo	-7.79428	111.63935	8	
+Mlokosewu Sunset View Point	Ponorogo	-7.79397	111.62640	8	
+RM Manunggal Roso	Unnamed Rd, Ponorogo	-7.79935	111.63802	8	f
+Telaga Ngebel	Telaga Ngebel Ngebel, Ponorogo	-7.79611	111.63179	8	
+Penginapan Tlogorejo Satu	Desa Gondowido, RT.1/RW.1, Ponorogo	-7.79795	111.63900	7	
+Gunung Platukan	Ponorogo	-7.78638	111.63667	7	
+Ngebel steak house	Telaga ngebel, Ponorogo	-7.79692	111.63605	7	f
+Wisata Telaga Ngebel	Ponorogo	-7.79236	111.63678	7	
+Rumah Makan Tlogo Asri	Ponorogo	-7.79957	111.63775	7	f
+Rindu Alam Coffee	Jl. Telaga, Ponorogo	-7.79810	111.63822	7	c
+Gunung Tambak	Ponorogo	-7.79001	111.62778	7	
+Rumah Makan BU LIS	Jl. Telaga, Ponorogo	-7.79898	111.63819	7	f
+Hotel Palapa	Ponorogo	-7.79773	111.63988	6	
+Bumi Ngebel Furnitur	Jl.sukowati dkh krajan rt 01 rw 03 desa talun kec ngebel, Ponorogo	-7.79397	111.62640	6	
+Warung kopi silvi	Unnamed Road, Ponorogo	-7.79626	111.62676	6	c
+Puskesmas Ngebel	Jl. Telaga, Ponorogo	-7.79135	111.63645	6	h
+Penginapan Bougenvile	RT.02/RW.01, Ponorogo	-7.79716	111.63908	6	
+RM. Nila Sari	Jl. Telaga, Ponorogo	-7.79940	111.63796	6	f
+Gordyn Madiun Ponorogo	Tambak mas, Ponorogo	-7.79738	111.63811	5	
+UPT Dinas Pendidikan Kecamatan Ngebel	Ponorogo	-7.79437	111.63793	5	
+liizhabag.id	Jalan Waseso Aji RT01/RW01 Dusun Doyong Desa Ngampel, Ponorogo	-7.79406	111.63909	5	
+Wisata Ke Telaga Ngebel Ponorogo	telaga ngebel, Ponorogo	-7.79672	111.63276	5	
+Polsek Ngebel	Ponorogo	-7.79362	111.63841	5	
+SD Negeri 1 Ngebel	Ponorogo	-7.79456	111.63789	5	
+Penginapan putri asih 2	Ponorogo	-7.78892	111.63310	4	
+Giri Tirta Catering	Ponorogo	-7.79551	111.63868	4	f
+Hotel Rama Ngebel	Telaga Mas, Jalan Sultan Agung 85, Ponorogo	-7.79145	111.63719	4	
+Angkringan Dermaga	Jl. Telaga, Ponorogo	-7.79184	111.63638	4	c
+Warung kopi adhelis	Ponorogo	-7.79257	111.63704	3	c
+B&B Cafe	Unnamed Road, Ponorogo	-7.79529	111.62609	3	c
+Ngebel steak house	Telaga ngebel, Ponorogo	-7.79258	111.63734	3	f
+Depot Bu Mul	Jl. Telaga, Ponorogo	-7.79953	111.63776	3	f

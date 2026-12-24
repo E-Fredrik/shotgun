@@ -1,0 +1,616 @@
+Urangagung Public Medical Center	Jl. Raya Cemeng Kalang No.15, Sidoarjo	-7.44212	112.68599	9	
+Matahari Department Store	Jl. Jati Raya No.1, Sidoarjo	-7.44564	112.69820	9	
+Hypermart Indonesia	Jalan Jati Raya 1, Sidoarjo	-7.44626	112.69816	9	f
+Pabrik Kopi	Jl. Raya Suko No.56C, Sidoarjo	-7.44449	112.68221	9	
+Flash Fitness	House of Wok, Jalan Jati Raya 1, Sidoarjo	-7.44600	112.69801	9	
+SMP Muhammadiyah 10	Jl. Raya Sungon No.1, Sidoarjo	-7.44854	112.68195	9	
+Solaria	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1 Lt GF	-7.44645	112.69852	9	f
+Ganjaran Warung	Jalan Raya Jati 23, Sidoarjo	-7.44621	112.69384	9	f
+Lippo Plaza Sidoarjo	Jl. Jati Raya No.1, Sidoarjo	-7.44609	112.69839	9	s
+SD Muhammadiyah 1 Candi Labschool UMSIDA	Jl. Sidodadi No.1983, Sidoarjo	-7.45908	112.68649	9	
+Nasi Goreng 69	Lippo Plaza Lantai GF No. 23, Jl. Jati Raya No.1, Sidoarjo	-7.44637	112.69888	9	f
+SDN Banjar Bendo	Jl. Balai No.Desa, Sidoarjo	-7.45056	112.69355	9	
+Gramedia	Jalan Pahlawan 2 27, Sidoarjo	-7.44619	112.69846	9	
+Ponsel XX1	Jl. Raya Suko No.63, Sidoarjo	-7.44603	112.68125	9	
+SMP PGRI 9 Sidoarjo	Jl. Jati Sel. IV No.16, RT.01/RW.01, Sidoarjo	-7.44648	112.69153	9	
+Salad Buah Rahma	Puri Indah Lestari FS 06, Sidoarjo	-7.45360	112.68227	9	f
+Ponsel XXI Sidoarjo	Jalan Raya Sungon 59, Sidoarjo	-7.44607	112.68127	9	
+Distributor Daster, Babydoll dan Piyama Sidoarjo	Jl. Jati Sel. I No.16, RT.002/RW.001, Sidoarjo	-7.44707	112.69425	9	
+Metro Mansion Group	Jl. Grand Metro Mansion blok, RT.S16RT.05/RW.08, Sidoarjo	-7.45669	112.68993	9	
+Kupang Lontong Cak Slamet	Jalan Raya Pasar Suko No.6, RT.001/RW.001, Sidoarjo	-7.44526	112.68186	9	f
+Djaya Kontainer	HO Kantor Konsultan, WORKSHOP & DEPO Oso Wilangun Surabaya, Sidoarjo	-7.44926	112.68388	9	
+Inul Vizta	Jl. Jati Raya No.1, Sidoarjo	-7.44625	112.69851	9	
+Masjid Ukhuwah Islamiyah Al Muhajirin	Perumahan Puri Indah, Jl. Raya Sungon HH No.55, Sidoarjo	-7.44766	112.68176	9	m
+Herbal Pak Luluk	Jalan Mutiara Selatan 7 101, Sidoarjo	-7.45180	112.69858	9	
+SpreiQu	Perumahan Puri Indah, AA No 36, RT.31/RW.09, Sidoarjo	-7.44883	112.68257	9	
+Polresta Sidoarjo	Jl. Raya Cemeng Kalang No.12, Sidoarjo	-7.44269	112.68481	9	
+lippo mall	Lippo Plaza SidoarjoLippo Plaza Sidoarjo	-7.44608	112.69664	9	
+SPBU Pertamina Cemeng Kalang	Jl. Raya Cemeng Kalang Cemeng Kalang Kecamatan Sidoarjo Jati	-7.44443	112.69165	9	g
+Bengkel Mobil DND Autocare	Pertokoan Puri Indah Blok RK 29 & 39, Sidoarjo	-7.44461	112.68829	9	
+Alfamidi Raya Sungon	Jl. Raya Sungon No.1, Sidoarjo	-7.45009	112.68113	9	s
+Alfamidi	Jl. Raya Cemeng Kalang No.70, Sidoarjo	-7.44422	112.69087	9	s
+HD Car Care Sidoarjo	Jalan Desa Jati 28, Sidoarjo	-7.44489	112.69976	9	
+Masjid At-Tauhid	Jl. Suko Wetan No.19, Sidoarjo	-7.44746	112.68498	9	m
+Masjid Pondok Mutiara	Perumahan, Jl. Perum Pondok Mutiara, Sidoarjo	-7.45328	112.69843	9	m
+Jati Plastik	Jalan Raya Suko 23, Sidoarjo	-7.44351	112.68304	9	
+Graha Quran Madani	Perum Graha Kota No.2, Sidoarjo	-7.45131	112.68215	9	
+DR. GLOSS Detailing	Jalan Sarirogo 44, Sidoarjo	-7.45821	112.68005	9	
+Billagio Skincare Clinic	PURI INDAH J-06 SIDOARJO	-7.44915	112.68752	9	
+Desa Sumput	jl.Balai desa no:230, Sidoarjo	-7.44434	112.69477	9	
+Gerbang Tol Sidoarjo	Jalan Pahlawan, Sidoarjo	-7.44615	112.69916	9	
+Cukur Mbois Sidodadi	Griya Persada Asri 9, Sidoarjo	-7.45469	112.68076	9	
+Kongah Coffee	Mutiara Regency D-01 RT. 036/016, Sidoarjo	-7.45019	112.69489	9	c
+Honda Mega Persada Mandiri Sidoarjo	Jalan Raya Jati 24C, Sidoarjo	-7.44308	112.68846	9	
+Apotek Sehat 48	Jl. Raya Jati No.05, Sidoarjo	-7.44617	112.69522	9	h
+Mutiara Regency Sidoarjo	Mutiara Regency C-11, Sidoarjo	-7.44802	112.69564	9	
+Honda Mega Persada Mandiri Sidoarjo	Jalan Raya Suko 28, Sidoarjo	-7.44276	112.68295	9	
+Baiturrahman Mosque	Jl. Raya Jati No.2, Sidoarjo	-7.44579	112.69524	9	m
+Tom Petshop	Jalan Raya Sungon 1, Sidoarjo	-7.44897	112.68161	9	
+Plastik Bubble Wrap	Jalan Perumahan Puri Indah 2, Sidoarjo	-7.45319	112.68162	9	
+Mokko Factory	House of Wok, Jalan Jati Raya 1, Sidoarjo	-7.44610	112.69839	9	f
+GKT Jemaat Sidoarjo	Pondok Mutiara Blok F, Sidoarjo	-7.44717	112.69601	9	m
+Samsung Experience Store	Lippo Plaza, Jl. Raya Jati Simpang Susun Tol No.1, Sidoarjo	-7.44592	112.69832	9	
+Sidoarjo Town Square	Jalan Raya Jati 1, Sidoarjo	-7.44662	112.69827	9	s
+Payless ShoeSource	Sidoarjo Town Square	-7.44625	112.69807	9	
+Flash Fitness	House of Wok, Jalan Jati Raya 1, Sidoarjo	-7.44617	112.69597	9	
+Yamaha Sip Sidoarjo 2	Jalan Raya Taman 15, Sidoarjo	-7.44523	112.69225	9	
+Samsat Sidoarjo Cemengkalang	Jalan Raya Cemengkalang, Sidoarjo	-7.44388	112.68816	9	
+Mutiara Herbal	Jalan Raya Jati 5, Sidoarjo	-7.44611	112.69499	9	h
+Risna Craft	Jl. Mbah Uyung, RT.01/RW.01, Sidoarjo	-7.45722	112.68183	9	
+Toko Bunga Cahaya Sidoarjo	Jl. Jati Raya No.46, Sidoarjo	-7.44517	112.69305	9	
+Klinik Ibu dan Anak Pondok Jati	Perumahan Pondok Mutiara 11, Sidoarjo	-7.45229	112.69695	9	h
+Yamaha SIP Sidoarjo 2	Jalan Raya Cemengkalang 14, Sidoarjo	-7.44324	112.68884	9	
+Bengkel Mobil B29 Autoworx	Pasar Pondok Mutiara PB 14, Sidoarjo	-7.45651	112.69556	9	
+Kedai Si Mbok	Lippo Plaza, Jl. Jati Raya No.1, Sidoarjo	-7.44600	112.69832	9	f
+Sub Unit Pasar Sayur	Jl. Raya Suko Cemengkalang, Sidoarjo	-7.44375	112.68281	9	
+Galena Perkasa Logistics	Jl. Mutiara Sel. III, Sidoarjo	-7.45192	112.69746	9	
+Masjid Baitul Hidayah	Jl. Jati Sel. I No.51, Sidoarjo	-7.45004	112.69379	9	m
+Piranhamas Sidoarjo	Perumahan Puri Indah Blok CS 14, Sidoarjo	-7.45377	112.68883	9	
+Ayam Bakar Pak 'd' Cemengkalang Sidoarjo	Sidoarjo	-7.44174	112.68494	9	f
+Disnaker Sidoarjo	Jalan Jati Raya 4, Sidoarjo	-7.44172	112.69952	9	
+Noor Florist Sidoarjo	Jl. Jati Utara III No.13, Sidoarjo	-7.44469	112.69402	9	
+Kantor Pgri Kab Sidoarjo	Sidoarjo	-7.44852	112.69481	9	
+Rahmat Keramik	Jalan Raya Lebo, Sidoarjo	-7.44560	112.68473	9	
+SM VapeStore Sidodadi	Orchid Regency 45, Sidoarjo	-7.45755	112.68678	9	
+Warung Oemik Ika Ganjarane Hidayah	Jl. Raya Jati No.23, Sidoarjo	-7.44591	112.69400	9	f
+Disnaker Sidoarjo	Jalan Raya Suko 4, Sidoarjo	-7.44279	112.68214	9	
+Apotek Insan Farma Sehat	Ruko Graha kota blok BB No.08, Sidoarjo	-7.45232	112.68121	9	h
+Klinik Rumah Bersalin Rahma	Jl. Suko Wetan No.19, Sidoarjo	-7.44663	112.68591	9	
+Grosir Butik Hikari	Jalan Raya Sungon 25, Sidoarjo	-7.44897	112.68161	9	
+Bebek Purnama Cak Ardy	Jl. Raya Sepande No.24, Sidoarjo	-7.45854	112.69864	9	f
+Masjid Al Kariim Puri Indah Sidoarjo	Jalan Perumahan Puri Indah 11, Sidoarjo	-7.44945	112.68449	9	
+Kantor Pajak	Jalan Raya Jati 6, Sidoarjo	-7.44594	112.69621	9	
+Cahaya Printing	Jl. Raya Sepande No.18, RT.05/RW.02, Sidoarjo	-7.45957	112.69817	9	
+Alfamart Graha Kota	Jl. Raya Sungon, Sidoarjo	-7.45145	112.68140	9	s
+HK GARAGE	Sidoarjo	-7.44208	112.68988	9	
+Agfa Cafe	Ruko Boulevard, Jl. Kahuripan Raya No.15-16, Sidoarjo	-7.44025	112.69580	9	f
+Megah Mebel	Jl. Jati Raya No.26, Sidoarjo	-7.44538	112.69373	9	
+Gramedia	Jalan Pahlawan 2 27, Sidoarjo	-7.44145	112.69894	9	
+Pondok Pesantren Tahfizh Alquran Darul Fikri Sidoarjo	Jalan Raya Sarirogo 12, Sidoarjo	-7.44078	112.68302	9	
+Masjid Darussalam Babatan Jati	Jl. Babatan Raya, Sidoarjo	-7.44195	112.69276	9	m
+RBJ - Rumah Bakso Judes	Ruko Boulevard.7 Jl. Kahuripan KAHURIPAN NIRWANA, Jl. Kahuri, Sidoarjo	-7.44038	112.69593	9	f
+Kantor DPC PDI Perjuangan Sidoarjo	Jl. Jati Sel. IV No.10, Sidoarjo	-7.44584	112.69161	9	
+Raja Dunia Phone Shop - Sidoarjo	Jl. Jati Raya No.22, Sidoarjo	-7.44557	112.69411	9	
+Solusi Autoart Garage	Jalan Jati Utara II 3b, Sidoarjo	-7.44230	112.69035	9	
+Rini Collection	Perum Jl. Banjar Asri No.3 Blok C, RT.35/RW.03, Sidoarjo	-7.45059	112.69305	9	
+XL Center Lippo Plaza Sidoarjo	Depan House Of Wok, Lippo Plaza Sidoarjo, Jl. Jati Raya No.1	-7.44598	112.69930	9	
+SMAN 4 Suko Sidoarjo	Jl. Raya Suko, Sidoarjo	-7.44683	112.68531	9	
+PAUD PG TK Daycare Cendrawasih	Perum Graha kota BA No.18, Sidoarjo	-7.45166	112.68279	9	
+House of Wok	Jl. Jati Raya No.1, Sidoarjo	-7.44682	112.69850	9	f
+Tk Raudlatul Ulum Sidoarjo	Jalan Pesantren 2, Sidoarjo	-7.44259	112.69514	9	
+PAUD Suko Maju	Jl. Suko Timur No.1, RT.05/RW.01, Sidoarjo	-7.44635	112.68483	9	
+WJ 2nd Vape Store	Jl. Jati Sel. I No.53, Sidoarjo	-7.44854	112.69405	9	
+GPdI Maranatha Puri Indah Sidoarjo	Puri Indah No.DD-20, Sidoarjo	-7.44857	112.68390	9	m
+XL Axiata Tbk	Unit GF-19, Lantai Ground Floor, Lippo Plaza SidoarjoJalan R	-7.44598	112.69930	9	
+Praktek Dokter Hewan Drh Anjar Anita Solovet	Perumahan Graha Kota Blok D9/04, Sidoarjo	-7.45048	112.68439	8	
+Mutif Store Sidoarjo	Jl. Raya Cemeng Kalang No.35 C, Sidoarjo	-7.44332	112.68897	8	
+Bakso Radja	Ruko Puri Indah, Jl. Raya Cemeng Kalang RK-03, Sidoarjo	-7.44370	112.68866	8	f
+KB TK Mutiara Hikmah	Jl. Raya Cemeng Jl. Kapuk, RT.09/RW.04, Sidoarjo	-7.44187	112.69030	8	
+Penitipan Anak Semua Umur Pg Tk Fullday Sekar Mentaru	blok nomer, Jl. Raya Pd. Timur Blok B No.12, Sidoarjo	-7.44899	112.68592	8	
+Kopikimi Gold	Puri Indah, Blk. DA No.25, Sidoarjo	-7.45330	112.68652	8	c
+Impreso barbershop	Jl. Jati Raya No.18, Sidoarjo	-7.44566	112.69424	8	
+DPC PDI Perjuangan Kabupaten Sidoarjo	Jalan Jati Selatan IV 16, Sidoarjo	-7.44343	112.69418	8	
+Pisang Keju Immanuel	Perum Graha Kota D13-9 Suko Blok D13 No 9, Sidoarjo	-7.44971	112.68398	8	c
+Goodspartement	Jl. Raya Sepande No.44, Sidoarjo	-7.45999	112.69791	8	
+Tea Break lippo plaza	Hypermart, Lippo Plaza Lt. Ground Depan, Jl. Mutiara Tim. XI, Sidoarjo	-7.44630	112.69844	8	c
+Gearsecond Surabaya	Jl. Perum Pondok Mutiara No.C-6, Sidoarjo	-7.44722	112.69790	8	
+Warkop Giras 84	Jl. Suko Wetan No.03, Sidoarjo	-7.44641	112.68536	8	c
+Warkop Sanjaya	Jl. Suko Timur, RT.05/RW.01, Sidoarjo	-7.44607	112.68446	8	c
+PT Yanaprima Hastapersada	Jl. Raya Cemeng Kalang, Sidoarjo	-7.44490	112.69105	8	
+Peco Peco Sushi	Lippo Plaza Sidoarjo Ground Floor Jati	-7.44639	112.69883	8	f
+A&W	Lippo Mall, Sidoarjo	-7.44664	112.69839	8	f
+Stainim Sidoarjo	Jalan Raya Sarirogo 1, Sidoarjo	-7.44275	112.68451	8	
+Gereja Allah Baik	Komplek Pondok Mutiara Harum Blok L/12, Sidoarjo, 61251	-7.44992	112.69933	8	m
+Jasmin Motor	Jalan Raya Suko 63A, Sidoarjo	-7.44329	112.68311	8	
+Bakso & Es Puter Warna Warni	RT 4 RW 1, Jl. Raya Sungon, Sidoarjo	-7.44666	112.68157	8	f
+warkop prasojo	Jl. Suko Wetan No.29, Sidoarjo	-7.44677	112.68600	8	c
+Gg Masjid Cemengkalang	Jalan Cemenkalang 3, Sidoarjo	-7.44266	112.68565	8	m
+Belbel Ice Cream	Jalan Kahuripan Raya 7, Sidoarjo	-7.44040	112.69576	8	f
+SPD Surabaya	Jl. Perum Pondok Mutiara No.C-6, Sidoarjo	-7.44719	112.69790	8	
+Toko Bagoor	Jl. Raya Suko No.13, Sidoarjo	-7.44599	112.68121	8	s
+Special Economic Zone Halal Industrial Park Sidoarjo - HIPS	Jl. Veteran km. 5,5 ( lingkar timur ) SAFE ‘n’ LOCK Eco Indu	-7.45169	112.68681	8	
+Rawon Dengkul Mutiara	Jl. Perum Pondok Mutiara No.11 Blok Y, Sidoarjo	-7.45085	112.69730	8	f
+The Time sidoarjo	lippo plaza lt.gf 51a, Sidoarjo	-7.44457	112.69584	8	
+Warkop Fajar	Jl. Sidodadi, Sidoarjo	-7.45925	112.68311	8	c
+Warkop Barongan Sepande	Unnamed Road, Sidoarjo	-7.45627	112.69171	8	c
+Moochi Fresh Fruit and Dessert	Jl. Balai Desa Jati No.3, Sidoarjo	-7.44504	112.69461	8	c
+Martabak INDORASA Graha Kota	Jl. Raya Sungon, Sidoarjo	-7.45096	112.68119	8	f
+PT. Chairul Properti Indonesia	Perumahan Graha Kota 11, Sidoarjo	-7.44984	112.68266	8	
+WK Laundry	Graha Kota, Ruko Blok CC No.04, Sidoarjo	-7.45085	112.68150	8	
+Masjid Nurul Huda Sidoarjo	Jl. Sarirogo, Sidoarjo	-7.44593	112.68102	8	
+warkop joss	Jl. Raya Sungon No.21A, Sidoarjo	-7.44712	112.68175	8	c
+Projects Chairul Properti	Perumahan Graha Kota 11, Sidoarjo	-7.44843	112.68284	8	
+Endeavor	Jl. Jati Sel. IV No.9, Sidoarjo	-7.44599	112.69175	8	
+Jl. Raya Jati Sidoarjo Jawa Timur	Jalan Raya Suko 90, Sidoarjo	-7.44469	112.68179	8	
+Warkop Pojok	Pasar Sayur, Jl. Raya Suko, Sidoarjo	-7.44364	112.68275	8	c
+Ranez Beauty	perumahan Puri indah lestari blok FS-08, Sidoarjo	-7.45378	112.68213	8	
+Warung Tri Jaya	Jl. Raya Cemeng Kalang No.70, Sidoarjo	-7.44417	112.69069	8	f
+Erafone Lippo Mall Sidoarjo	Jl. Jati Raya No.1, Sidoarjo	-7.44570	112.69814	8	
+Masjid Raya Baiturrahman	Jalan Raya Jati, Indonesia, Sidoarjo	-7.44435	112.69299	8	m
+BRI Unit Suko	Jalan Cemeng Kalang, Indonesia, Sidoarjo	-7.44400	112.69061	8	a
+Warung LUMINTU	Jl. Raya Cemeng Kalang No.1, Sidoarjo	-7.44185	112.68568	8	f
+OmahSeblak	Jl. Raya Cemeng Kalang No.5, Sidoarjo	-7.44181	112.68328	8	f
+Warkop Fajar	Jl. Raya Cemeng Kalang No.4, Sidoarjo	-7.44330	112.68877	8	c
+Bakso Abah Gio	Dukuh, RT.3/RW.02, Sidoarjo	-7.44926	112.69151	8	f
+Scarlet Racing Sidoarjo	scarlet racing sidoarjo	-7.44694	112.68768	8	
+Warung Sejedewe Graha Kota	Jalan Raya sungon, Sidoarjo	-7.45132	112.68111	8	f
+Kredit Hp Lippo Sidoarjo	Jl. Jati Raya No.1, Sidoarjo	-7.44577	112.69835	8	
+Rnz Beauty	Perumahan Green Village, Jl. Banjarpoh, Sidoarjo	-7.45514	112.69932	8	
+UTD PMI Sidoarjo	Jl. Raya Jati No.1, Sidoarjo	-7.44597	112.69650	8	
+Sbotol sidoarjo metro mansion sepande	Metro mansion D1, Sidoarjo	-7.45893	112.69022	8	
+King Laundry Sidoarjo	Outlet Sepande: Raya Sepande (Sebelah Safira Garden) | Outle, Sidoarjo	-7.45754	112.68044	8	
+Mi Burung Dara	Jalan Raya Sidoarjo Km 3, Desa Suko	-7.44317	112.68184	8	
+Kantor Disnaker Sidoarjo	Jalan Raya Jati, Sidoarjo	-7.44596	112.69663	8	
+Markaz Design	jl jati selatan 1, Sidoarjo	-7.44682	112.69435	8	
+Aermaniez_adv	Pondok Jati 28, Sidoarjo	-7.44489	112.69976	8	
+My BBQ Sidoarjo	Puri Indah E - 25, Sidoarjo	-7.44784	112.68609	8	f
+Dinas Tenaga Kerja Kabupaten Sidoarjo	Jalan Raya Suko 4, Sidoarjo	-7.44279	112.68214	8	
+KPU Kabupaten Sidoarjo	Jalan Raya Suko 4, Sidoarjo	-7.44617	112.69595	8	
+Ruangkopi.sda	Ruko kahuripan niwana boulevard No.36, Jl. Kahuripan Raya, Sidoarjo	-7.44618	112.69522	8	c
+LimeLeaves	Jalan Pondok Mutiara, Sidoarjo	-7.45464	112.69830	8	
+Lekker Coffee & Surabi	Bakso Mini Oke, Jalan Jati Raya 1, Sidoarjo	-7.44668	112.69884	8	c
+Arta Bizz Market	JL. Mutiara, Pondok Mutiara Sidoarjo, 61251	-7.44724	112.69806	8	f
+Warkop Kopi Gendhos	Jl. Raya Sungon No.122, Sidoarjo	-7.45165	112.68104	8	c
+Giras 99	Jl. Raya Suko Salam No.177, Sidoarjo	-7.44584	112.68128	8	c
+AGUS ID Car Seat Sidoarjo	Jalan Perum Graha Kota B8/6, Sidoarjo	-7.45181	112.68182	8	
+Heny Shop	Jl. Pd. Pesantren No.78, RT.6/RW.3, Sidoarjo	-7.44496	112.68567	8	
+Daun Lada Submarine - Lippo Plaza Sidoarjo	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1	-7.44666	112.69859	8	f
+Mushola Baitul Iman	Puri Indah Lestari No.FN 12, Sidoarjo	-7.45460	112.68138	8	m
+Graha Sprei	Perumahan Puri Indah 5, Sidoarjo	-7.44970	112.68296	8	
+Salon Kralovna	Jl. Raya Sungon No.14, Sidoarjo	-7.45148	112.68095	8	
+Alif Tour n Travel Sidoarjo	Perumahan Puri Indah 1, Sidoarjo	-7.45595	112.69872	8	
+Xiaomi Store	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1 Ground Floor, GF-39	-7.44600	112.69833	8	
+Yurop Rental	Jalan Raya Cemeng Kalang No.31, Cemeng Kalang, Kec. Sidoarjo	-7.44353	112.68929	8	
+Kota Sidoarjo	Sidoarjo	-7.44992	112.69470	8	
+Ah Bang Kopitiam Lippo Plaza Sidoarjo	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1 Lt 1	-7.44655	112.69886	8	f
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.44645	112.69856	8	
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.45168	112.68681	8	
+Kantor Notaris Rehana Sultan	Sidoarjo	-7.44659	112.69608	8	
+Sdn Jati Ii Tarogong Kaler	Jalan Raya Jati 43, Sidoarjo	-7.44554	112.69321	8	
+Sdn Jati Ii Tarogong Kaler	Jalan Raya Jati 43, Sidoarjo	-7.44554	112.69822	8	
+To Meet Cafe	harum, Ruko, Jl. Perum Pondok Mutiara No.1A Blk B, Sidoarjo	-7.44786	112.69995	8	c
+Masjidin Puilsr Deaya	Perumahan Puri Indah, Jl. Raya Sungon HH No.55, Sidoarjo	-7.44766	112.68178	8	m
+Ptrus Coffee Lab and Store	Pondok Mutiara 5, Sidoarjo	-7.44806	112.69637	8	s
+UD Rimba Karya Group	Ngemplak, Cemeng Kalang, Sidoarjo	-7.44690	112.68540	8	
+Kumon Puri Indah Sidoarjo	Perum Puri Indah Blok AF 1-2, Sidoarjo	-7.45140	112.68715	8	
+Moca City Sidoarjo	Jl. Raya Pilang, Wonoayu, Sidoarjo	-7.45905	112.69093	8	
+Skechers Lippo Mall Sidoarjo	Jl. Jati Raya No.1, Jati, Kec. Sidoarjo, Kabupaten Sidoarjo,	-7.44674	112.69588	8	
+Rifera Townhouse	Perumahan Pondok Mutiara 7, Sidoarjo	-7.45262	112.69711	7	
+Simplicity Furniture	Jl. Sepande desa, Kauman, Sepande, Kec. Candi, Kabupaten Sid	-7.45939	112.68320	7	
+Nasi Goreng Gila Gor	Jl. Sidodadi, Sidoarjo	-7.45781	112.68137	7	f
+Bells Sob	Perumahan Pondok Jati Blok S No 08, Jalan Pahlawan. Jati Sid	-7.44284	112.69965	7	
+Jersey Sidoarjo Murah	Jl. Mbah Uyung No.6, Sidoarjo	-7.45586	112.68024	7	
+Gkpr Ebenheazer Sidoarjo	Jalan Perumahan Puri Indah 24H, Sidoarjo	-7.44820	112.68356	7	
+Polres Sidoarjo Cemeng Kalang	Jl.KMB duryat, Sidoarjo	-7.44285	112.68464	7	
+Bodi Kalibrasi	Jl. Perumahan Pd. Mutiara No.BQ-21, RT.026/RW.012, Sidoarjo	-7.45379	112.69905	7	
+Masjid Baitul Izzah	Pondok Jati, Sidoarjo	-7.44365	112.69936	7	m
+Toko Herbal Kesehatan dan Kecantikan	Jalan Dusun Banjarbendo II 3, Sidoarjo	-7.45262	112.69711	7	
+Shop Iyoz	Jl. Raya Sepande No.24, RT.11, RT.11/RW.03, Sidoarjo	-7.45915	112.69848	7	
+Shaistanaya City Sidoarjo Kota	Sidoarjo	-7.45090	112.68706	7	
+Ikan Bakar Cemengkalang	Jalan Raya Cemeng Kalang 21, Sidoarjo	-7.44247	112.68762	7	f
+Dr.Yustina Rosanti.SpA	Jalan Perumahan Pondok Indah 2, Sidoarjo	-7.45349	112.69815	7	h
+Puri Indah Sidoarjo	Sidoarjo	-7.45324	112.68593	7	
+Kumon Pondok Mutiara Sidoarjo	Perumahan Pondok Mutiara No.9 Blok MEL No. 8, Sidoarjo	-7.45355	112.69992	7	
+Mutiara City Sidoarjo	https://maps.app.goo.gl/HynCjca4oXcmK8GH9, Sidoarjo	-7.45262	112.69711	7	
+Warung Lesehan Ayam Bakar Rumadi Joyo	Jalan Raya Sidodadi, Kecamatan Candi	-7.45972	112.68733	7	f
+Pratama Jaya Copy Center & Agen BRILink	Jl. Sidodadi, Depan Balai Desa Sidodadi, Kecamatan Candi	-7.45943	112.68352	7	
+Warung nDeso	Jalan Raya Suko 1, Suko, Sidoarjo, Sidoarjo Regency, East Ja	-7.44671	112.68162	7	f
+Restoran Sedap Sedep	Jalan Raya Sungon 20, Sidoarjo	-7.45285	112.68057	7	f
+Makan Mie Sidoarjo	Jl. Sidodadi No.23, Kecamatan Candi	-7.45841	112.68224	7	f
+Perumahan Surya Garden 2	Jalan Sidodadi, Kecamatan Candi	-7.45696	112.68932	7	
+Kue tart & puding keko kitchen	Puri Indah CQ 07, Jambe, Sidodadi, Kec. Candi, Kabupaten Sid	-7.45387	112.68896	7	f
+Swan Baby Spa	Sidokare Asri 12, Sidoarjo	-7.45333	112.69049	7	
+Kahuripan Nirwana	Jl. Kahuripan Raya, Sidoarjo	-7.44383	112.69030	7	
+Bing Chun Cemengkalang	jl raya cemengkalang, Kecamatan Sidoarjo	-7.44247	112.68716	7	f
+Sdn Wates 1 Kota Mojokerto	Jl. Raya Ijen, Kota Mojokerto	-7.44336	112.68291	7	
+Allure Barbershop	Jalan Raya Sumput 2, Sidoarjo	-7.44015	112.68319	7	
+SDN Sarirogo Sidoarjo	Jalan Raya Sarirogo 1, Sidoarjo	-7.44078	112.68302	7	
+Ayen Arodian Molis Sidoarjo	Jalan Cemengkalang 35, Sidoarjo	-7.44047	112.68443	7	
+Uyan Coffee And Heritage	Pondok Jati blok W-38, Kecamatan Sidoarjo	-7.44332	112.69840	7	c
+Libin Noodle & Steak	Lippo Plaza Sidoarjo Lt. Dasar Blok GF 27 A1, Kecamatan Sidoarjo	-7.44533	112.69839	7	f
+New Star Cineplex	Lippo Plaza, Lt. 3, Sidoarjo	-7.44630	112.69882	7	
+Marugame Udon Lippo Plaza Sidoarjo	Jl. Jati Raya No.01 Unit 03-05,Lippo Plaza Sidoarjo, lantai 	-7.44631	112.69865	7	f
+d'Pawon Khas Jawa	Lippo Plaza, Lt. GF 32, Sidoarjo	-7.44659	112.69839	7	f
+Nobu National Bank	Jl. Jati Raya No 1, Sidoarjo	-7.44655	112.69875	7	a
+Yoshinoya Lippo Mall Sidoarjo	Lippo Mall Sidoarjo	-7.44658	112.69876	7	f
+Ah Bang Lippo Plaza Sidoarjo	Jl. Raya Jati, Sidoarjo	-7.44669	112.69885	7	f
+Fore Coffee	Lippo Plaza Sidoarjo, Kecamatan Sidoarjo	-7.44691	112.69891	7	c
+Kedai Calila	D'Fos Carwash, Kecamatan Sidoarjo	-7.44726	112.69788	7	f
+Stand YAMAHA Lippo	Jalan Jati Raya 34, Sidoarjo	-7.44613	112.69831	7	
+Uniqlo (ユニクロ)	Lippo Plaza Sidoarjo, GF, Kecamatan Sidoarjo	-7.44595	112.69814	7	
+Sim Keliling Sidoarjo	Lipo Mall, Kecamatan Sidoarjo	-7.44592	112.69772	7	
+Hiromi Aesthetic Clinic	Jalan Kahuripan Raya 14, Sidoarjo	-7.44618	112.69522	7	
+Indomaret Jati	Jl. Raya Jati, Sidoarjo	-7.44450	112.69467	7	
+Point Coffee Jati	jl raya jati, Kecamatan Sidoarjo	-7.44572	112.69398	7	c
+Apotik Bio Medika	Jalan Raya Jati No. 40, Sidoarjo, Jawa Timur	-7.44542	112.69299	7	h
+Masakan Padang Ampera Salero Basamo	Jalan Jati Raya 46, Sidoarjo	-7.44522	112.69305	7	f
+Pondok Bambu	Jl. Raya Cemengkalang no. 11, Sidoarjo	-7.44158	112.69225	7	f
+Joyo Motor Sidoarjo	Jalan Cemengkalang No. 87, Kecamatan Sidoarjo	-7.44408	112.69095	7	
+Waroeng Bakaran Ning Aisyah	Jl. Raya Jati No. 65, Sidoarjo	-7.44505	112.69207	7	f
+Marketing Vivalova Maklon Parfum	Banjarbendo RT7 RW04, Banjarbendo, Kecamatan Sidoarjo	-7.45062	112.69096	7	
+PT. Rocker Alas Technology	BLOK A2/48 Jalan Mutiara Regency, Kabupaten Sidoarjo	-7.45131	112.69595	7	
+Oemy King Juice Sepande	Raya Sepande Beringin Kembar, Kecamatan Candi	-7.45939	112.69826	7	f
+mebelmegah.sda	Jalan Raya Jati 26, Sidoarjo	-7.44552	112.69382	7	
+Lapangan Jati	Jati Balai Desa, Sidoarjo	-7.44402	112.69458	7	
+Puri Indah H-24	Puri Indah, H-24, Sidoarjo	-7.44907	112.68546	7	
+Alif Tour n Travel Sidoarjo	Perumahan Puri Indah 1, Sidoarjo	-7.45318	112.68980	7	
+KPU Kab. Sidoarjo	Jalan Raya Jati 24C, Sidoarjo	-7.44270	112.68643	7	
+Pusat Produksi Jam Custom, +62 895-2669-3546	Puri Indah FI Sidoarjo	-7.44370	112.68884	7	
+Perumahan Puri Indah	JL. Puri Indah Y No.18 61224, Sidoarjo	-7.44886	112.68492	7	
+Jasmin Motor	Jl. Raya Cemeng Kalang, RT.005/RW.002, Sidoarjo	-7.44110	112.68813	7	
+Panca Olah Institute	Jl. Pd. Jati No.13, Sidoarjo	-7.44331	112.69914	7	
+Soto Dog Al Amin	Jalan Raya Jati, Sidoarjo	-7.44586	112.69416	7	f
+Jati Selatan Sidoarjo	Sidoarjo	-7.44475	112.69354	7	f
+Pasar Semi Modern Sidodadi	Jalan, Sidoarjo	-7.45770	112.68008	7	s
+Puri Indah	Puri Indah U45, Sidoarjo	-7.44743	112.68478	7	
+MANSYURIN	Jl. Madrasah No.2, 61226, Sidoarjo	-7.44119	112.69347	7	
+Kangkung Bakar	Jalan Jati Raya Lippo Plaza, Sidoarjo	-7.44677	112.69825	7	f
+Waroeng Redjo	Jalan Cemeng Kalang, Indonesia, Sidoarjo	-7.44162	112.68481	7	f
+Perumahan Puri Indah Lestari RT.62 RW.10, Sidoarjo Jawa Timur	Perumahan Puri Indah Sidoarjo Jawa Timur 61224	-7.45169	112.68681	7	
+Babatan Jati	Sidoarjo	-7.44193	112.69347	7	
+Warkop Gondrong	Sidodadi,candi,Sidoarjo,jawa Timur	-7.45740	112.68173	7	c
+AL Computer	Jl. Jati Raya No.15-21, Sidoarjo	-7.44570	112.69431	7	
+Masjid As Salam Perum Istanamentari Cemengkalang Sidoarjo Jawa Timur	Perum Istana Mentari Cemengkalang, Sidoarjo	-7.45169	112.68681	7	
+Puri Indah Sidoarjo	Jl. Raya Cemengkalang, Sidoarjo	-7.44305	112.68554	7	
+Masjid Darussalam Puri Lestari	Sidoarjo	-7.45569	112.68263	7	m
+Arcapada reklame	Sidoarjo	-7.44207	112.68565	7	
+Citronoyo Travel	Jln Raya Juanda 14, Semambung, Gedangan, Sidoarjo	-7.45529	112.69366	7	
+Desa Banjar Poh Sidoarjo	Taman Pinang Sidoarjo	-7.45365	112.69823	7	
+Perum Puri Indah Sidoarjo blok AN 22	Sidoarjo	-7.45370	112.68732	7	
+SPPBE Trias Multi Nasional	Jalan Cemeng Kalang Suko, Sidoarjo	-7.44454	112.68322	7	g
+Warung Kepiting Gaul	Jl. Raya Cemeng Kalang No.6, Sidoarjo	-7.44327	112.68866	7	f
+Pt.spindo	Sidoarjo	-7.44420	112.68954	7	
+Lapangan Tennis & Basket Pondok Mutiara	Pondok Mutiara, Sidoarjo	-7.44884	112.69809	7	
+Masjid Yaminul Jati	Desa Babatan, Jati, Sidoarjo	-7.44028	112.69486	7	m
+Pondok Mutiara CA 14	Sidoarjo	-7.45434	112.69756	7	
+Alfamart	Jl. Kahuripan Raya No.3, Sidoarjo	-7.44041	112.69595	7	s
+Puri Indah Sidoarjo	Jl. Raya Sungon, Sidoarjo	-7.44964	112.68143	7	
+Puri Indah Lestari	Sidoarjo	-7.45456	112.68241	7	
+Bale Sere Cafe & Resto	Perumahan Pondok Mutiara 14, Sidoarjo	-7.45401	112.69656	7	c
+Tol Sidoarjo	Sidoarjo	-7.44369	112.69768	7	h
+Dust Matahari Sidoarjo Town Square	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1	-7.44571	112.69814	7	
+Masjid Ukhuwah Islamiyah Al Muhajirin Puri Indah Suko Sidoarjo	Perumahan Puri Indah 49, Sidoarjo	-7.45148	112.68362	7	m
+Dapur M'riah	Jl. Raya Suko No.3, Sidoarjo	-7.44303	112.68289	7	f
+Perpustakaan Cerdas Desa Bluru Kidul, Sidoarjo	Jalan Balai Desa 1, Sidoarjo	-7.44652	112.69576	7	
+NSC Finance Sidoarjo	Pondok Mutiara 5, Sidoarjo	-7.44806	112.69637	7	
+Kali Suko (vattendrag i Indonesien, lat -7,45, long 112,68)	Sidoarjo	-7.44528	112.68250	7	
+Sate Gule Kambing Ayam Barokah	Jl. Raya Sumput No.6, RT.01/RW.01, Sidoarjo	-7.44004	112.68311	7	f
+Perum Puri Indah Asri Blok CA-16	Puri Indah Asri, Jl. Sidodadi Blok CA No.16, Sidoarjo	-7.45272	112.68877	7	
+PBB Sidoarjo	Pondok Jati 30, Sidoarjo	-7.44191	112.69855	7	
+Warkop Bandrex Banjarpoh Sidoarjo	Rt 15 Rw 06, Sidoarjo	-7.45541	112.69788	7	f
+Taman Safari Prigen Pasuruan	Gn. Princi, Jatiarjo, Sidoarjo	-7.44977	112.68935	7	
+Dukuh BanjarBendo	Sidoarjo	-7.45006	112.69176	7	
+Perum Puri Indah,Sidoarjo	Sidoarjo	-7.45396	112.68497	7	
+Metro mansion tahap 2	Jalan Sidodadi 2, Sidoarjo	-7.45871	112.68204	7	
+Perum Pondok Sidokare Indah Blok P No 8 Sidoarjo	Perumahan Pondok Mutiara 8, Sidoarjo	-7.45318	112.69678	7	
+Graha Kota, Suko Sidoarjo	Sidoarjo	-7.45117	112.68294	7	
+Happy Time Lippo Plaza Sidoarjo	The Palace National Jeweler Lippo Plaza Sidoarjo, Jalan Jati	-7.44614	112.69843	6	
+Grosir Daster Babydoll Amro Sidoarjo	Jl. Jati Sel. I No.16, RT.002/RW.1, Sidoarjo	-7.44706	112.69430	6	
+PabrikMesin COM	Jalan Raya Sungon 59, Sidoarjo	-7.44453	112.68218	6	
+DFOS Auto Care	Jl. Perum Pondok Mutiara No.C-6, Jati, Kec. Sidoarjo, Kabupa	-7.44717	112.69582	6	
+KPU Kabupaten Sidoarjo	Jalan Raya Jati 24C, Sidoarjo	-7.44304	112.69054	6	
+SD Islam Nurul Hikam	Jalan Jati Selatan 1 4, Sidoarjo	-7.45118	112.69191	6	
+Nakamura The Healing Touch	Ruko Pondok Mutiara Harum, Blk. B No.1E, Sidoarjo	-7.44782	112.69984	6	
+Gerbang Tol Sidoarjo	Jl. Pahlawan, Sidoarjo	-7.44479	112.69717	6	
+CUMI DARAT	Jalan Jati Selatan 1 2, Sidoarjo	-7.44605	112.69437	6	
+servis printer sidoarjo	Desa banjarbendo rt.05 rw.03 Sidoarjo	-7.45262	112.69711	6	
+Call 0822-4447-1166, Rumah 2 Lantai Ada Kolam Renang Di Sidoarjo	Raya Sepande Candi, Kecamatan Candi, Sidoarjo	-7.45657	112.69105	6	
+MARS Education Center	Perumahan Puri Indah 5, Sidoarjo	-7.45238	112.68565	6	
+Dapur Manado	Perumahan Puri Indah, Blok CC No.14, Sidoarjo	-7.44861	112.68365	6	f
+Futsal Puri Indah Sport	Perumahan Blok AJ.1-7, Sidoarjo, Puri Indah	-7.45183	112.68744	6	
+KUMON Pondok Mutiara - Sidoarjo	Pondok Mutiara, Sidoarjo	-7.44653	112.69575	6	
+Dapoer Duo Putri	Jl. Jati Selatan 1. Dusun Dukuh Banjarbendo Rt 01 Rw 01, Sidoarjo	-7.44927	112.69390	6	c
+Bank BRI	Jl. Raya Cemeng Kalang Jl. Jati Raya No.72, Sidoarjo	-7.44414	112.69061	6	a
+Ayam Tulang Lunak Mbokmu	Blk. BW-CB No.20, Sidoarjo	-7.45456	112.69894	6	f
+Rashalid	Graha Kota, Jl. Raya Sungon Perumahan No.5 Blok D3, Sidoarjo	-7.45149	112.68446	6	f
+Royal Orchid Sidoarjo	Urangagung, Sidoarjo	-7.45168	112.68681	6	
+Roti Long John Sidoarjo	Jalan Raya Sidodadi 26, Sidoarjo	-7.44733	112.69436	6	f
+Esmeralda Aesthetic Centre	Perumahan Graha Kota 32, Sidoarjo	-7.45252	112.68266	6	
+CV. Panda Food Industry	Jl. Raya Suko gang Biting 1 No.34, RT.11 RW03, Sidoarjo	-7.44721	112.68047	6	f
+SMPN 4 Sidoarjo	Jalan Sungon, Sidoarjo	-7.44635	112.68327	6	
+Multiguna NSC Finance Sidoarjo - Surabaya	Perumahan Pondok Mutiara 7, Sidoarjo	-7.45224	112.69714	6	
+Multi Beton Karya Mandiri, PT	Pondok Mutiara 5, Sidoarjo	-7.44806	112.69637	6	
+Nursery Kurma Sidoarjo Aurora	Sidoarjo	-7.45670	112.68163	6	
+Yamaha Sidoarjo SIP 2	Jl. Raya Jati No.15, Sidoarjo	-7.44584	112.69443	6	
+Masjid SMP Muhammadiyah 10	Sidoarjo	-7.44839	112.68233	6	m
+Gasebo 73	Graha Kota d8, Sidoarjo	-7.45032	112.68533	6	
+Jati Cards	Raya, Jl. Raya Cemeng Kalang No.25, Sidoarjo	-7.44250	112.68730	6	
+Danisa Donuts & Cakes	Uyun Dsn. mbalun, Jl. Mbah Uyung, RT.1/RW.1, Sidoarjo	-7.45718	112.68190	6	f
+PA & PP Nurul Huda	Jl. Syekh Maulana Masbulloh, Sidoarjo	-7.45133	112.68024	6	
+Makam Islam Ngemplak Cemeng Kalang	Jl. Raya Suko, Sidoarjo	-7.44447	112.68244	6	
+Juragan SR12 Official	Sidoarjo	-7.45356	112.68449	6	
+Rumah Makan Sinar Harapan	Jl. Raya Sungon, Sidoarjo	-7.45215	112.68094	6	f
+Amartha Safira	sidoarjo	-7.45836	112.69161	6	
+Anugerah Jaya Diesel	Jl. Perum Pondok Mutiara, Kwadengan Barat, Jati, Kec. Sidoar	-7.44717	112.69601	6	
+Klinik Medis Delta Sarana Medika	Jalan Cemeng Kalang 37, Sidoarjo	-7.44218	112.68616	6	h
+Dapur Pandawa	Dukuh IV Banjarbendo, Sidoarjo	-7.44923	112.69033	6	f
+Call 0822-4447-1166, Developer Perumahan Amartha Safira Sidoarjo	Jln. Desa Sepande Kec. Candi, Sidoarjo	-7.45792	112.69027	6	
+Rumah Vinca Agro	Jalan Perum Graha Kota A10/6, Sidoarjo	-7.45301	112.68246	6	
+Bakso Solo	Jalan Raya Suko 43, Sidoarjo	-7.44518	112.68177	6	f
+Prio Salon	Jl. Raya Suko Jl. Raya Cemeng Kalang No.mor 52, Sidoarjo	-7.44476	112.68206	6	
+Radita Komputer	Jalan Raya Cemeng 8, Sidoarjo	-7.45975	112.68060	6	
+I Vy D Florist	Jl. Raya Jati No.33, Sidoarjo	-7.44563	112.69344	6	
+Prima Fitness	Jl. Raya Suko, Sidoarjo	-7.44531	112.68171	6	
+Tk Raudlatul Ulum Sidoarjo	Jalan Pondok Pesantren 78, Sidoarjo	-7.44520	112.68588	6	
+Rumah Makan Padang Salero Basamo	Jalan Raya Suko 46, Sidoarjo	-7.44642	112.68559	6	f
+Makam Islam Taman Pinang	Sidoarjo	-7.45725	112.69861	6	
+Warkop Corner 99	Jl. Raya Sepande, RT.12/RW.04, Sidoarjo	-7.45828	112.69881	6	c
+Slawe Aksesories Kamera	Perumahan Pondok Jati 8, Sidoarjo	-7.44489	112.69976	6	
+Lodho Ayam Kampung Nov Nov	Jalan Puri Indah 10DE, Sidoarjo	-7.45051	112.68584	6	f
+SDN Cemengkalang	Jalan Cemengkalang, Sidoarjo	-7.44123	112.68442	6	
+PAC IPNU IPPNU Sidoarjo Kota	Jl. Jati selatan IV, Sidoarjo	-7.44612	112.69167	6	
+Citra Garden Citraland	Sidoarjo	-7.44409	112.69193	6	
+PAUD Aisyah Melati	RT.5/RW.2, Sidoarjo	-7.45918	112.69669	6	
+Sr12.herbalskincare	Jalan Perum Graha Kota 18, Sidoarjo	-7.45077	112.68479	6	
+PT Surya Pratista Hutama	Jalan Raya Sidoarjo No.km.3	-7.44339	112.68242	6	
+kopi melet	Jl. Raya Cemeng Kalang No.90, Sidoarjo	-7.44378	112.68993	6	c
+ayambakarpakd.cemengkalang	Jalan Raya Jati 24C, Sidoarjo	-7.44270	112.68643	6	f
+Romusha Adventure Store	Jalan Perum Graha Kota 2, Sidoarjo	-7.45106	112.68224	6	
+DUTA ASIA Beyond Advertising	Perum Puri Indah No.ED 44, Sidoarjo	-7.45376	112.68417	6	
+ayambakarpakd.cemengkalang	Jalan Raya Jati 24C, Sidoarjo	-7.44304	112.69054	6	f
+Maju Truss	Jalan Raya Cemengkalang 7, Sidoarjo	-7.44176	112.68321	6	
+Kolam renang Citra Garden	Perumahan Citra Garden, Sidoarjo	-7.44979	112.68587	6	
+Puskesmas Cemengkalang	Sidoarjo	-7.44233	112.68645	6	
+Apotek Hardian Pharma	Jalan Pondok 10/1, Sidoarjo	-7.44307	112.69937	6	h
+Distributor Resmi Nasa	Jalan Raya Sidodadi 01, Sidoarjo	-7.45795	112.68137	6	
+Puri Indah Sidoarjo BA 08	Puri Indah, Perumahan No.08 Blok BA, Sidoarjo	-7.45046	112.68622	6	
+Puri Indah Blok Q8 Sidoarjo	puri indah q8, Sidoarjo	-7.44839	112.68481	6	
+Masjid Rahmat Sepande Candi	Jl. Raya Sepande No.24, Sidoarjo	-7.45933	112.69769	6	m
+Lazisicm	Sidoarjo	-7.44078	112.68302	6	
+Puri Corner	Puri Indah, Sidoarjo	-7.44481	112.68844	6	c
+Nasi Goreng Cak Konteng	Jl. Raya Cemeng Kalang No.63, Sidoarjo	-7.44512	112.69282	6	f
+Tibersa Holidays	Puri Indah Blok BJ 4-5, Sidoarjo	-7.45197	112.68612	6	
+Warunk Aptuyu	Sidoarjo	-7.44162	112.68441	6	f
+Puri Indah Lestari FD 10	Sidoarjo	-7.45468	112.68320	6	
+Kamil Resto	Jalan Balai Desa 12, Sidoarjo	-7.44452	112.69469	6	f
+INORI Ramen and Sushi	Ruko Puri Indah, Blok RK 38, Sidoarjo	-7.44480	112.68835	6	f
+Halal Mart Graha Kota Sidoarjo	Perumahan Graha Kota A7/06, Sidoarjo	-7.45272	112.68429	6	f
+Pasar Suko Sidoarjo	Jalan Raya, Sidoarjo	-7.44551	112.68173	6	
+Mr. Cukur Barbershop	Lippo Plaza Sidoarjo	-7.44636	112.69902	6	
+Utama Elektrik Sidoarjo	Jalan Raya Jati 46, Sidoarjo	-7.44327	112.68874	6	
+Omah Frozen Food	Sidoarjo	-7.45754	112.68044	6	f
+Amrtha Safira	Jl.raya spande kec.candi kabupaten Sidoarjo	-7.45984	112.69807	6	
+Travel Juanda ke Malang	Jalan Jati Utara 2 8, Sidoarjo	-7.44635	112.69232	6	
+Kawan Era Baru Surabaya	Perumahan Pondok Mutiara 8, Sidoarjo	-7.45318	112.69678	5	c
+PT Kawan Lama Group	Indomaret-Graha Kota, Jalan Raya Sungon 1, Sidoarjo	-7.44854	112.68166	5	
+Lontong Kikil Bu Edy - Jati	Jl. Jati Sel. IV No.14, RT.01/RW.01, Sidoarjo	-7.44626	112.69158	5	f
+Warunk_Uptown_official	Perumahan Puri Indah 38, Sidoarjo	-7.45270	112.68603	5	f
+Daur ulang sampah	Jalan Raya Sungon 20, Sidoarjo	-7.44995	112.68134	5	
+Swimming Pool Mutiara Regency	Mutiara Regency, Sidoarjo	-7.44865	112.69606	5	
+Arwinda tour	Perumahan Pondok Mutiara 48, Sidoarjo	-7.45443	112.69637	5	
+Mutiara Regency E-12	Jl. Mutiara Regency, Sidoarjo	-7.44821	112.69601	5	
+SDN Suko II	Jl. Raya Suko, Sidoarjo	-7.44863	112.68182	5	
+Masjid Al Hasyim	Sidoarjo	-7.44650	112.68268	5	m
+PT. Gondowijoyo	Jalan Raya Jati 72, Sidoarjo	-7.44481	112.69161	5	
+Accuku Toko Spesialis Aki	Jalan Raya Jati (Samping Apotik K24) Jati, Sidoarjo	-7.44708	112.69693	5	
+PiES Institute	Graha Kota No.C2 / 18, Sidoarjo	-7.45124	112.68221	5	
+A LUCK Hair Salon & Beauty SPA	Jalan Kahuripan Raya 25, Sidoarjo	-7.44005	112.69577	5	
+Pondok Mutiara	Jl. Perum Pondok Mutiara, Sidoarjo	-7.45296	112.69808	5	
+S-CJ Digital Sidoarjo	Jalan Puri Indah 10DE, Sidoarjo	-7.45356	112.68520	5	
+Atc Sidoarjo	JL. MUTIARA TIMUR I/C1 PONDOK MUTIARA - DEPAN HYPERMART SIDO	-7.44733	112.69823	5	
+Balai Desa Banjarbendo	Jl. Balai desa No.1, Sidoarjo	-7.45100	112.69333	5	
+Delta Motor Sidoarjo	Jalan Raya Cemengkalang, Sidoarjo	-7.44269	112.68775	5	
+Berkah Muamalah Catering	Jl. Suko Wetan No.58, Sidoarjo	-7.44706	112.68731	5	
+Limawaktu	Jalan Raya Suko 63, Sidoarjo	-7.44590	112.68137	5	
+Steak and Shake	Jalan Meruya Selatan B/4, Jakarta Barat	-7.44487	112.69981	5	f
+PGRI Kabupaten Sidoarjo	Jl. Jati Sel. I, Sidoarjo	-7.44857	112.69407	5	
+GKIN "Mahanaim" Sidoarjo	Pondok Jati 19, Sidoarjo	-7.44489	112.69976	5	m
+Ponpes al Ikhlas	Sidoarjo	-7.44576	112.69471	5	
+Hanania Store	Perumahan Graha Kota 32, Sidoarjo	-7.44982	112.68513	5	
+Teamwork.id	Jalan Taruna Raya Ketapang 8, Sidoarjo	-7.44190	112.68314	5	
+SD Negeri Jati	Jl. Jati Raya No.12, Sidoarjo	-7.44584	112.69466	5	
+Kenari Sidoarjo	Perumahan Pondok Mutiara 2, Sidoarjo	-7.45349	112.69815	5	
+KandoyoGroup supplier kayu Kalimantan	Jalan Raya Jati 24C, Sidoarjo	-7.44304	112.69054	5	
+Toko Baru Jaya	Jalan Cemeng Kalang 23, Sidoarjo	-7.44331	112.68887	5	
+KandoyoGroup supplier kayu Kalimantan	Jalan Raya Sarirogo 12, Sidoarjo	-7.44087	112.68301	5	
+Best Wok	Sidoarjo	-7.44270	112.68213	5	
+Akademi Inovator	Jalan Pondok Jati 51, Sidoarjo	-7.44254	112.69930	5	
+Toko Bersatu Jaya	Jalan Raya Suko, Sidoarjo	-7.44336	112.68281	5	
+Reffalia pizza	Dsn balun rt02 rw01, Sidoarjo	-7.45681	112.68018	5	f
+Studio Garasi	Perumahan Pondok Mutiara H/5, Sidoarjo	-7.44653	112.69574	5	
+Sate Sapi Sarirogo	Sidoarjo	-7.44078	112.68302	5	f
+Masjid Al Hikmah	Perumahan Pondok Jati DF 05 A Kelurahan, Sidoarjo	-7.44140	112.69785	5	m
+Indo Drives Solution	Perumahan Puri Indah 5, Sidoarjo	-7.45311	112.68925	5	
+Delta It Shop	Jalan Raya Suko 47, Sidoarjo	-7.44646	112.68565	5	
+Bina Putra Group Solaris Jaya	Jl. Raya Suko No.9, Sidoarjo	-7.44249	112.68304	5	
+Pom Bensin Lawang	Jalan Raya Surabaya-Malang, Sidoarjo	-7.44915	112.69820	5	g
+Warkop Firly	Desa Dukuh, RT.2/RW.1, Sidoarjo	-7.44804	112.69093	5	c
+Satset Advertising Media (Percetakan & Digital Printing Sidoarjo)	Perum pondok jati u28, Sidoarjo	-7.44289	112.69850	5	
+Bumi Persada Machineries	Wonoayu, Sidoarjo	-7.44455	112.69373	5	
+Puri indah sport	Puri indah, Sidoarjo	-7.45179	112.68744	5	
+BMC Catering	Jalan Raya Suko Timur, Desa Suko, Kecamatan Sidoarjo	-7.44680	112.68659	5	
+Dio Motor	Jalan Raya Cemengkalang, Sidoarjo 61219, Indonesia	-7.44130	112.68644	5	
+Depot Mutiara Rujak Cingur Sidoarjo	Jl. Perum Pondok Mutiara No.6 Blok AA, Sidoarjo	-7.44681	112.69611	5	f
+Hot cui mie ruko s.parman malang	Jalan S Parman 56, Probolinggo Kota	-7.45427	112.68342	5	f
+Kedai Mie 88	Puri Indah Lestari 14FA, Sidoarjo	-7.45505	112.68336	5	f
+Basecamp Kombo	Jl. Sidodadi No.1985, Sidoarjo	-7.45974	112.68466	5	
+Jotun Promosindo	Sidoarjo	-7.44699	112.68240	5	
+Cosmic Sticker	Jl. Raya Suko No.3, Sidoarjo	-7.44593	112.68029	5	
+Iva Wedding and Decoration.telp/wa 085 108 123 700	Jalan Jati Utara 2 13, Sidoarjo	-7.44306	112.69297	5	
+PT. Sky Team Indonesia Rent Car	Amartha Safira Cluster Bagarry B6/22 Sidoarjo	-7.45854	112.69157	5	
+Honda AHASS ramayana	Sidoarjo	-7.44234	112.68690	5	
+Pak Agro	Jalan Perum Graha Kota 7, Sidoarjo	-7.45217	112.68497	5	
+Semoga Makmur Berkah	SEMOGA MAKMUR BERKAH, Sidoarjo	-7.44301	112.69991	5	
+Kahuripan Terrace	kahuripan nirwana village, Sidoarjo	-7.44155	112.68797	5	
+Konveksi Kaos Polos	Sidoarjo	-7.45305	112.68531	5	
+Bromo Tour Guide	Sidoarjo	-7.44650	112.68394	5	
+Mayashi Fried Chicken Sidoarjo	Jl. Raya Sepande, Krajan, Sepande, Kec. Candi, Kabupaten Sid	-7.45988	112.69804	5	f
+Smks Dian Indonesia	Sidoarjo	-7.45660	112.69679	5	
+Praktek Dokter Gigi Benny A. S. dan Dokter Gigi Indah	Ruko Graha kota blok CC-10 Sidoarjo, Sungon, Suko, Kec. Sido	-7.45050	112.68165	5	h
+Pelatihan Kerja Internet Marketing Muhajirin, Telp/WA : 0882-2611-0625	Jalan Raya Sungon 59, Sidoarjo	-7.44672	112.68172	5	
+One & Only Clothing	Puri Indah BB-4, Sidoarjo	-7.44899	112.68414	5	
+MIE "sehat Jaya"""	Jalan Puri Indah Asri 5, Sidoarjo	-7.45311	112.68925	5	f
+Lapak Bunda Sidoarjo	Puri Indah Lestari No.2 Blok FK, Sidoarjo	-7.45319	112.68147	5	
+Gerbang Tol Sidoarjo	Jalan Pahlawan, Sidoarjo	-7.44180	112.69933	5	
+MPM Park	Jl. Mutiara Sel. V No.bl17, Sidoarjo	-7.45287	112.69757	5	
+Sekar Wangi Rubber	Sidoarjo	-7.45134	112.68120	5	
+Apotek BB-14	Graha Kota, Jl. Raya Sungon BB No.14, Sidoarjo	-7.45209	112.68126	5	h
+Bengkel Ketok Magic Berkah Jaya	Jalan Raya Cemengkalang, Sidoarjo	-7.44384	112.68993	5	
+Savara Daily	Jalan Raya Wonoayu 17, Sidoarjo	-7.45040	112.69588	5	
+East Java	Pondok Mutiara, Sidoarjo	-7.44653	112.69575	5	
+D-Matrix Computer	Jl. Raya Suko, RT.1/RW.1, Sidoarjo	-7.44387	112.68270	5	
+Depot Anugerah	Raya Cemengkalang (Sebelah Puskesmas Urang Agung), Jl. Ring 	-7.44284	112.68793	5	f
+Stiker cutting dan decal sidoarjo	Jl.raya sepande,timur perumahan kingsafira candi sidoarjo	-7.45991	112.69807	5	
+Kota Jati Bojonegoro	Sidoarjo	-7.44579	112.69808	5	
+Alya Craft Story	Jalan Simowau Indah Blok E 26, Sidoarjo	-7.45210	112.68886	5	
+TEN MEDIA	Perumahan Istana Mentari E3-09 Cemengkalang, Sidoarjo	-7.44057	112.68937	5	
+Starwars Pride	Jalan Raya Sepande, Sidoarjo	-7.45984	112.69807	5	
+Mutiara City Gallery Office	banjarbendo kabupaten sidoarjo	-7.45254	112.69685	5	
+RM Padang Restu Bundo	Jl. Jati Raya No.18, Sidoarjo	-7.44570	112.69437	5	f
+Kupang Lontong Suko	Jalan Raya Jati, Sidoarjo	-7.44701	112.69897	5	f
+PT Hervitama Indonesia	Puri Indah, Blk. DA No.18, Sidoarjo	-7.45263	112.68655	5	
+Masjid Baitul Mumin	Jalan, RT.9/RW.3, Sidoarjo	-7.44086	112.69426	5	m
+Soto Daging Al Amin Jombang	Jl. Jati Raya No.33, Sidoarjo	-7.44552	112.69353	5	f
+Jamila Tour Travel PT	Jalan Suko Wetan 50-52, Sidoarjo	-7.44662	112.68611	5	
+Mpk Smanivda	Jl. Raya Suko, Sidoarjo, Jawa Timur	-7.45249	112.68092	5	
+Pondok Bambu Warung	Jalan Raya Cemeng Kalang 11, Sidoarjo	-7.44203	112.68506	5	f
+Maxi Brown _ Maxi White _ DMC Chemical	Jalan Perum Graha Kota 1, Sidoarjo	-7.45108	112.68227	5	
+Pangsit Mie Jakarta dan Bakso Sukodono	Sidoarjo	-7.45227	112.68085	5	f
+Warung Anissah Ikan Bakar	Jalan Raya Suko, Sidoarjo	-7.44339	112.68285	5	f
+Warkop Jati	Jl. Jati Utara II, RT.05/RW.02, Sidoarjo	-7.44391	112.69277	5	c
+OurCitrus Office	Mutiara Regency Blok A1 No, Sidoarjo	-7.44949	112.69523	5	
+Angkringan Shelter	Jl. Raya Cemeng Kalang No.19c, Sidoarjo	-7.44168	112.68381	4	c
+Perumahan Mutiara City Sidoarjo	Sidoarjo	-7.45262	112.69711	4	
+"Makanan "Kupang Lontong" Khas Sidoarjo"	Cemeng Kalang, Sidoarjo	-7.44242	112.68994	4	f
+Pondok Mutiara Blok Y no 1	Jl. Perumahan Pd. Mutiara blok Y no 1, Sidoarjo	-7.45099	112.69811	4	
+BRT	Depan Makam Rejeni - Krembung, Sidoarjo	-7.44697	112.69138	4	
+Satmatindo Glass	Puri Indah Sidoarjo DB No.12	-7.45270	112.68548	4	
+Babydoll Negligee Sidoarjo	Perumahan Puri Indah blok Z- 49 61224, Sidoarjo	-7.44707	112.68211	4	
+Makam Cina Jati	Jl. Jati Raya, Sidoarjo	-7.44745	112.68948	4	
+Gading Fajar	Gading Fajar 2, Sidoarjo	-7.44269	112.69910	4	f
+Warkop Giras	Jl. Raya Suko, RT.4/RW.1, Sidoarjo	-7.44513	112.68176	4	c
+Trans Express Logistics	Jalan Puri Indah Z 65, Sidoarjo	-7.44764	112.68235	4	
+Aru Jaya Furniture/Multifungsi	Sidoarjo	-7.45621	112.68610	4	
+Puji Snack and Bakery	Unnamed Road, Sidoarjo	-7.45893	112.68346	4	f
+PT. Arum Jaya Gemilang	Jalan Perumahan Puri Indah 11, Sidoarjo	-7.44671	112.68417	4	
+Ganjaran	Sidoarjo	-7.44638	112.69140	4	f
+Smart Logistics	Jl. Perumahan Pd. Mutiara No.1 Blok BY, Sidoarjo	-7.45368	112.69720	4	
+Rama jaya aluminium	Jalan Raya Sungon 4, Sidoarjo	-7.45010	112.68108	4	
+Gor Futsal	Jalan Patrol Baru, Sidoarjo	-7.44453	112.69950	4	
+Tomy Damara Studio	Jalan Banjarpoh 30, Sidoarjo	-7.45574	112.69711	4	
+Kantor Desa Jati	Jl. Balai Desa Jati No.2, Sidoarjo	-7.44505	112.69459	4	
+Kebon ijo	no 1. Lippo plaza (Foodcourt, Jl. Jati Raya, Sidoarjo	-7.44548	112.69816	4	f
+Kripik Monster Group	Jl. Jati Sel. I No.10, Sidoarjo	-7.44685	112.69435	4	f
+TK Dharma Wanita Persatuan Banjarbendo	Sidoarjo	-7.45177	112.69313	4	
+Nasi Goreng Kokaw	Jl. Jati Sel. I No.16, RT.02/RW.01, Sidoarjo	-7.44684	112.69429	4	f
+Pizza Hut	Sidoarjo	-7.45149	112.69830	4	f
+Graha Systems Solution	Perum Graha Kota B4 No.4, Sidoarjo	-7.45215	112.68242	4	
+Cinépolis	Jl. Jati Raya No.1, Sidoarjo	-7.44658	112.69858	4	
+Pok Pok Chicken	Sun City Mall, Sidoarjo	-7.44748	112.68149	4	f
+PENYET Tol	Jl. Jati Raya No.1, Sidoarjo	-7.44629	112.69674	4	f
+Atika Salon	puri indah lestari blok EB 05 Blok EB 05, Sidoarjo	-7.45418	112.68420	4	
+Nail by Aisha	Pondok Mutiara 5, Sidoarjo	-7.44806	112.69637	4	
+Apotik Bio Medika	Jalan Raya Jati 40, Sidoarjo	-7.44683	112.69872	4	h
+Risol Mayo Tata Risol	RT.5/RW.3, Sidoarjo	-7.45171	112.69258	4	f
+Salon IVA	Jl. Jati Utara II No.2, Sidoarjo	-7.44398	112.69277	4	
+Kopikimi	Pujasera Puri Indah, Surabaya	-7.44446	112.68835	4	c
+PT Evolusi Teknologi Indonesia	Jl. Perum Pondok Mutiara, Sidoarjo	-7.45318	112.69888	4	
+Kantor Evotek and EDP	Pondok Mutiara 4, Sidoarjo	-7.45315	112.69882	4	
+Cuci Karpet Sidoarjo	Jalan Raya Suko 63, Sidoarjo	-7.44583	112.68092	4	
+XI IPA 2 SMAN 4 Sidoarjo	Jalan raya suko, Sidoarjo	-7.44709	112.68491	4	
+Remap ECU Jalanan	Jalan Pesantren 2, Sidoarjo	-7.44259	112.69514	4	
+Warkop new monata sepande	Unnamed Road, Sidoarjo	-7.45815	112.69595	4	c
+Koperasi Perusahaan Umum PKK	Komplek Pondok Mutiara Harum Blok U/6, Sidoarjo, 61251	-7.44987	112.69937	4	a
+Alif Trans	Muhajirin Plaza Puri Indah blok Z no 71, Sidoarjo	-7.44724	112.68179	4	
+dr. Rika Heriani Sukamto	Jl. Jati Utara III No.19, Sidoarjo	-7.44468	112.69374	4	h
+Patuna Sidoarjo | Sidoarjo	Jl Raya Jati no 23, Sidoarjo	-7.44637	112.69374	4	
+Distributor Baju Hamil	Jl. Perum Pd. Jati No.18 Blok DC, Sidoarjo	-7.44131	112.69907	4	
+Sentra Ponsel Lippo Plaza	Jl. Jati Raya No.1, Sidoarjo	-7.44630	112.69854	4	
+Rumah dp noll sidoarjo	Sidoarjo	-7.45984	112.69807	4	
+Sri Raras Restaurant	Jalan Raya Cemengkalang 18, Sidoarjo	-7.44258	112.68812	4	f
+Warkop Giras 50	Jl. Jati Raya No.63, Sidoarjo	-7.44504	112.69226	4	c
+Warkop Angel	Jl. Raya Cemeng Kalang No.12, Sidoarjo	-7.44310	112.68864	4	c
+Mie Glori	Perum Graha Kota A7-04, Sidoarjo	-7.45268	112.68408	4	f
+Warkop Pojok Cak Man	Jalan Embong Malang, Sidoarjo	-7.44420	112.69769	4	c
+Warkop Nek'kek	Jalan Raya, Sidoarjo	-7.44458	112.68213	4	c
+LAPI Laboratories. PT	Perumahan Pondok Mutiara, Blok BGA No. 12, Sidoarjo, Jati, K	-7.44871	112.69935	4	
+pondok penyetan mbah jitopo	perum puri indah blok BE 01 sidoarjo	-7.45127	112.68695	4	f
+Fracia Reflexy	Lippo Plaza Sidoarjo, Jl. Jati Raya No.1	-7.44536	112.69783	4	
+Fresh Media	Perum Puri Indah Lestari Blok ED.44, Sidoarjo	-7.45376	112.68419	4	
+Shafna Konveksi	Blok H 12, Perum. Villa Jasmine 2, Salam, Suko, Kec. Sidoarj	-7.45389	112.68084	4	
+Jasa Daftar Merek	Central Industrial Park Blok Alpha-31, Sidoarjo	-7.45168	112.68681	4	
+PT. Galena Perkasa (Galena 4x4)	Pondok Mutiara, Sidoarjo	-7.45173	112.69772	4	
+Klub Bola Basket Ocean Sidoarjo	Jl. Suko Wetan No.58-2, Sidoarjo	-7.44704	112.68713	4	
+Spesial Sego Sambal Mami Zena	Raya Jati (Seberang Apotik Bio Medika), Jl. Ring Road Timur 	-7.44545	112.69321	4	f
+Sidodadi vilage	Jalan buntu, Sidoarjo	-7.45292	112.68813	4	
+"Bakso "Cak Jun""	Balai Desa Jati, Sidoarjo	-7.44078	112.69433	4	f
+Bebek Acong	Jalan Jati, Sidoarjo	-7.44499	112.69263	4	f
+Griya Sedekah	Jl. Perumahan Pd. Mutiara No.22 Blok Y, Sidoarjo	-7.45100	112.69743	4	
+Kahuripan Record	Wisma Kahuripan, Sidoarjo	-7.44035	112.68995	4	
+Jangkar Laut Sf	Jl. Sidodadi Blk. A3 No.8, Sidoarjo	-7.45781	112.68015	3	
+GAB Mahanaim	Jalan Pondok Mutiara Sidoarjo Jati Kec. Sidoarjo	-7.44792	112.69791	3	m
+Asia Perdana Mesinindo	Jalan Raya Perancis Bl DN/8, Sidoarjo	-7.44276	112.68664	3	
+Royal Plaza Surabaya	Jalan Ahmad Yani, Sidoarjo	-7.45289	112.68952	3	s
+ayampaktonygrahakotasidoarjo	Jalan Perum Graha Kota 2, Sidoarjo	-7.45165	112.68391	3	f
+Travelala	Perumahan Puri Indah No.ED-17, Sidoarjo	-7.45331	112.68276	3	
+Warung Bu Mar	Jalan Raya Jati, Sidoarjo	-7.44601	112.69680	3	f
+Angkringan Cemengkalang	Jl. Raya Cemeng Kalang No.21, Sidoarjo	-7.44302	112.68806	3	f
+Warung Anissyah 1	Jl. Raya Cemeng Kalang No.21 RT01, RW.01, Sidoarjo	-7.44328	112.68896	3	f
+Panca Baja Steel	Jalan Raya Sepande 48, Sidoarjo	-7.45816	112.69946	3	
+Bakso Beringin	jln raya nyamplung candi sidoarjo	-7.45974	112.69811	3	f
+Angkringan Ngudiraos	No Jl. Raya Cemeng Kalang No.88, Sidoarjo	-7.44424	112.69125	3	c
+Queen Variasi	Jl. Raya Cemeng Kalang No.35, Sidoarjo	-7.44238	112.68676	3	
+Cari Rumah ,Klik Wa	Sidoarjo	-7.45984	112.69807	3	
+Giunco Kota Mas PT	Jalan Cemeng Bakalan 12, Sidoarjo	-7.44125	112.68311	3	
+Warung Mak Tik	Suko, Sidoarjo	-7.45442	112.68639	3	f
+Taman Bola Dunia	Pondok Jati 3, Sidoarjo	-7.44110	112.69966	3	
+Privat Internet Marketing dan Jasa Ikan	Puri Indah Lestari FI No.55 FF, Sidoarjo	-7.45562	112.68191	3	
+Pelangi Laundry	Blok BM 08 Puri Indah, Sidoarjo	-7.45049	112.68722	3	
+Nasi Krawu BuKaz	Puri Indah E-22, Sidoarjo	-7.44796	112.68577	3	f
+Geprek Fani	Unnamed Road Benda, Sidoarjo	-7.44980	112.69061	3	f
+Dicka salon	Dukuh IV Banjarbendo, RT.3/RW.2, Sidoarjo	-7.44920	112.69122	3	
+Privat Internet Marketing SEO & Bisnis Online, WA/Telp : 0882-2611-062	Puri indah lestari blok Fi-55 Suko Sidoarjo	-7.44800	112.68204	3	
+Sampurna Pangan Indonesia	Jl. Raya Suko KM.3, Sidoarjo	-7.44549	112.68195	3	f
+Ibra Hidro Garden	Perumahan Puri Indah Lestari Blok FJ-3, Sidoarjo	-7.45359	112.68176	3	
+Hanung Gaspoll	Jalan Delta Raya 1 34, Sidoarjo	-7.44594	112.69437	3	
+Rifqi Collection	Jalan Puri Indah, Sidoarjo Regency Puri Indah Blok Hh 46-47	-7.44878	112.68639	3	
+D'LARIS	Jl. Banjarpoh, masuk Gg. Mangga No.61, Sidoarjo	-7.45570	112.69877	3	f
+Jogging Track Puri Indah	Puri Indah, Sidoarjo	-7.44862	112.68744	3	
+Qta Soes	Perumahan Puri Indah Blok BA no 09, Sidoarjo	-7.45044	112.68616	3	f
+Warung Sate Sundukan	Sidoarjo	-7.44620	112.69540	3	f
+Point Of Togethers	Jalan Puri Indah 37DF, Sidoarjo	-7.44883	112.68416	3	
+Bank Perkreditan Rakyat Sumber Artha Waru Agung	Jalan Raya Sukodono 9, Sidoarjo	-7.44478	112.68180	3	a
+Custom EMR	Jalan Raya Suko 4, Sidoarjo	-7.44279	112.68214	3	
+Sonic	Jalan Rangkah Kidul, Sidoarjo	-7.44201	112.69614	3	
+Duta Aksara Mulia	Jalan Bong Cina Jati Selatan 3, Sidoarjo	-7.44582	112.69260	3	
+Pondok Mutiara	pondok Mutiara BY 12 A, Sidoarjo	-7.44726	112.69595	3	
+Graha Tran Car Rental Mobil	Graha Kota, Jl. Raya Sungon No.12A B1 No, Sidoarjo	-7.45165	112.68202	3	
+Mie Roker's	Jl. Raya Cemeng Kalang No.23, Sidoarjo	-7.44254	112.68297	3	f
+WTO Caffe and Karaoke Full Happy	Sidoarjo	-7.45879	112.69518	3	c
+Pabrik Jam Dinding Promosi dan Custom	Puri Indah Lestari RT 63 blok fi No. 55 C, Sidoarjo	-7.45554	112.68192	3	
+Mbok Na Culinary	Jalan Raya Jati No.8, RT.003/RW.001, Sidoarjo	-7.44583	112.69483	3	f
+Belbel Powder	Pondok Mutiara 4, Sidoarjo	-7.45193	112.69743	3	
+Poshboy	Jl. Jati Raya No.1, Sidoarjo	-7.44655	112.69849	3	
+Tahu Campur Cabang Saimbang Anis Jaya	Jl. Raya Cemeng Kalang No.78, Sidoarjo	-7.44395	112.69022	3	f
+Kebun Puspa	Sidoarjo	-7.45311	112.68925	3	
+Pegadaian	Jalan Raya, Sidoarjo	-7.44576	112.68032	3	
+Oli Sesat	Perumahan Graha Kota 16, Sidoarjo	-7.45026	112.68163	3	
+Mie Ayam &Bakso Urat Wonogiri 19 Cak Ji	Sidoarjo	-7.45766	112.68099	3	f
+MugaroPom	Jalan Perumahan Puri Indah H/5, Sidoarjo	-7.44938	112.68671	3	
+Fakta Uniq	Perumahan Graha Kota D15/18, Sidoarjo	-7.44969	112.68446	3	
+Dexano Academy Sidoarjo	Jalan Raya Jati 15, Sidoarjo	-7.44138	112.69894	3	
+Kardi Honda	Jalan Jati Raya 4, Sidoarjo	-7.44172	112.69952	3	
+Ponjat Daily & Monthly Homestay Sidoarjo	Perum. Pondok Jati B-22, Kel. Jati, Kec. Sidoarjo	-7.44218	112.69918	3	
+Toy Trophy	Cemeng kalang Rt.03, RT.03/RW.01, Sidoarjo	-7.44088	112.68606	3	
+Rimanda Tailor	Jalan Jetis 4, Sidoarjo	-7.45561	112.68916	3	
+Alya Creation	Puri Indah ca-26 Sidoarjo, Sidodadi	-7.44758	112.68227	3	

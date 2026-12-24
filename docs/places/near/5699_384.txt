@@ -1,0 +1,51 @@
+SMA Negeri 1 Panarukan	Sumber Kolak Panarukan, Situbondo	-7.68798	113.99775	9	
+Kantor BPJS Kesehatan Kabupaten Situbondo	Situbondo	-7.69438	113.99516	9	
+Greenhouse Rest Area	Logandang Timur Talkandang Situbondo	-7.68632	113.99576	9	f
+Kabupaten Situbondo	Situbondo	-7.69874	113.99963	8	
+RSUD dr. Abdoer Rahem	Jl. Anggrek No.68, Situbondo	-7.69538	113.99537	8	h
+Panti Asuhan Daarul Aytaam	Desa Talkandang, Situbondo	-7.68613	113.99722	8	
+Galery Naurafa	Talkandang Timur, Situbondo	-7.68785	113.99915	8	
+Apotek Medina	Patokan Utara Patokan Situbondo	-7.69420	113.99443	8	h
+Perumahan Grand Karang Polo Residence	Perum Grand Karang Polo Regency, Situbondo	-7.69185	113.99487	8	
+Perumahan Grand Karangpolo Residence, Blok Rose 1	Jl. Anggrek, Situbondo	-7.69218	113.99574	8	
+Sumber Benih Unggul	JL. Anggrek Gang 5 A, No. 10, Patokan, Situbondo	-7.69391	113.99501	8	f
+Al cafe Situbondo	Jl. Anggrek No.126, Situbondo	-7.68943	113.99441	8	c
+Bismillah Printing	Gang Sumber Melati 01/07 Lugundang, Jl. Talkandang, Situbondo	-7.68448	113.99470	8	
+RSUD dr. Abdoer Rahem	Jalan Anggrek 68, Situbondo	-7.69992	113.99593	7	
+Kb Imanuel Situbondo	Jalan Anggrek 54, Situbondo	-7.69896	113.99561	7	
+RSUD dr. Abdoer Rahem	Jalan Anggrek No. 68, Situbondo	-7.69330	113.99494	7	h
+Lugundang,situbondo	Situbondo	-7.68467	113.99541	7	h
+Jalan Anggrek 125 Situbondo	Situbondo	-7.69065	113.99402	7	
+Masjid Besar Baitul Hikmah	Jl. Anggrek, Situbondo	-7.68545	113.99482	7	m
+Semesta Cafe Stubondo	Jl. Anggrek No.41, Situbondo	-7.69624	113.99522	7	c
+Posko Tagana Kabupaten Situbondo	Situbondo, Krajan Patokan, Patokan, Situbondo, no 54	-7.69907	113.99564	7	
+Rumah Cantik Loni	Jl. Anggrek No.121, Situbondo	-7.69012	113.99463	7	
+Kantor Dinas Sosial	Situbondo	-7.69894	113.99582	7	
+Depot Kikil Hj Rosida	Situbondo	-7.68534	113.99153	6	f
+Mie Yami Yami Situbondo	Depan Bank Sampah gang ke Selatan, ada pertigaan belok kanan, Situbondo	-7.69487	113.99148	6	f
+Wahana express situbondo	Jalan Anggrek 88, Situbondo	-7.69194	113.99444	6	
+Apotek Santri Farma	Jl. Anggrek No.45, Situbondo	-7.69547	113.99502	6	h
+Balai Desa Alasmalang	Jalan, Situbondo	-7.68073	113.98788	6	
+Pak Bud Agriscience	Jl. Anggrek 178, Lugundang Timur RT.02 RW.6, Logandang Barat, Situbondo	-7.68355	113.99558	5	c
+Masjid Darsu Salam	Kali Bagor Krajan, Situbondo	-7.68059	113.99680	5	m
+Rumah Sakit Umum Daerah	Jalan Yetro Sinseng 65,Lanjas,Teweh Tengah, Muarateweh, Situbondo	-7.69709	113.99500	5	h
+PAUD Nurul Fityan	Situbondo	-7.68030	113.98663	5	
+Apotik Nurani	Jl. Anggrek No.45, Situbondo	-7.69502	113.99500	5	h
+Patokan Cluster	Situbondo	-7.69397	113.99363	5	
+Masjid Ar Ridwan	tanjung Jetis, Besuki, Situbondo	-7.69724	113.99961	5	m
+Masjid Al Muttaqin	Bungatan GUnung Sari, Bungatan, Situbondo	-7.69724	113.99960	5	m
+LiaTheraskin	Jalan Anggrek 150, Situbondo	-7.69134	113.99467	4	
+Masjid Nurul Hikmah	JL. Adirasa Leslor, Besuki, Situbondo	-7.69724	113.99963	4	m
+Praktek dr Erfan Hartanto Sp.A	Jl. Anggrek No.41, Situbondo	-7.69588	113.99499	4	h
+KB Inklusi Anggrek Mandiri	Situbondo	-7.69909	113.99367	4	
+Rumah Cantik Moment	Jalan Anggrek 121, Situbondo	-7.69011	113.99471	4	
+Masjid Uswatun Hasanah	Curah Kalak Timur, Jangkar, Situbondo	-7.68071	113.99717	4	m
+TK Kartini	Jl. Anggrek, Situbondo	-7.68183	113.98890	4	
+Radio bhasa 93.1 FM Situbondo	Jalan Anggrek 109, Situbondo	-7.69729	113.99482	4	
+Masjid Nurul Iman	Talempong, Banyu Glugur, Situbondo	-7.68072	113.99718	4	m
+Masjid Birru Rahim	sagaran Blimbing, Besuki, Situbondo	-7.69724	113.99962	3	m
+Dpd Ldii Situbondo	Jl. Anggrek Gg. X, Situbondo	-7.69682	113.99648	3	
+Warung Az Zaitun	Jalan Anggrek, Situbondo	-7.69326	113.99500	3	f
+SDN 2 Talkandang	Situbondo	-7.68380	113.99131	3	
+Hero Konveksi Screen Printing	Jalan Anggrek 3, Situbondo	-7.69896	113.99561	3	
+Primamax Situbondo	Jalan Anggrek 36, Situbondo	-7.69674	113.99522	3	

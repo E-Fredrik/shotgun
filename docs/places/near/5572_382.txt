@@ -1,0 +1,7 @@
+Warung Sar	Unnamed Road, Magetan	-7.65280	111.44546	8	c
+SDN SOCO 1	Magetan	-7.64805	111.44650	6	
+Warung tengah sawah	soco, Magetan	-7.65427	111.44044	5	c
+Warung tengah sawah	soco, Magetan	-7.64576	111.44861	5	c
+SDN Tanjung 03	Jalan Tanjung, Bendo	-7.65204	111.45345	5	
+PSHT JAYA	Jalan Bendo 1, Magetan	-7.65569	111.45200	5	
+Obi Sablon	RT.16/RW.03, Magetan	-7.65241	111.45583	5	

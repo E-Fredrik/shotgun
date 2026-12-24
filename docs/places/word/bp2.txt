@@ -1,0 +1,5 @@
+BP2MI Kantor Madiun	Jl. Raya Tiron No.80, Madiun Kabupaten	-7.57932	111.54279	9	
+UPT BP2MI Surabaya	Jalan Ngagel Jaya Utara 140, Surabaya	-7.28959	112.76109	9	
+Kampus 2 BP2IP Surabaya	Surabaya	-7.34305	112.79465	7	
+BP2IP Balai Pendidikan dan Pelatihan Ilmu Pelayaran Surabaya Gunung An	Surabaya	-7.31121	112.68797	5	
+Sekretariat Alumni Bplp/Bplpd/Bp2ip Sby	Jl. Gunung Anyar Boulevard no. 1, Surabaya	-7.31789	112.71841	5	

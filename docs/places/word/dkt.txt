@@ -1,0 +1,16 @@
+RS DKT	Jl. Cokronegoro No.2, Sidoarjo	-7.44469	112.71664	9	h
+Rumah Sakit Bersalin DKT Gubeng Pojok	Jalan Gubeng Pojok 21, Surabaya	-7.26262	112.75022	9	h
+Klinik DKT	Jl. Panglima Sudirman, Nganjuk	-7.59917	111.90118	9	
+Polkes DKT Tulungagung	Jl. Pangeran Antasari No.25, Tulungagung	-8.06446	111.90442	9	
+Klinik Pratama DKT 02	Jalan Raya Sumput Sumput Kec. Sidoarjo	-7.43421	112.68196	9	h
+Rsdm (Rs Dkt Madiun)	Jl. Pahlawan No.79, Madiun	-7.62941	111.51967	9	h
+Rs DKT Brawijaya Kediri	Jalan Mayjen Sungkono 44, Kediri	-7.80854	112.00948	8	h
+DKT Military Hospital	Jalan Raden Wijaya 58, Mojokerto	-7.48048	112.43459	8	h
+RS. DKT Blora	Jalan Dr. Sutomo 12, Blora	-6.96753	111.41905	7	h
+DKT Gubeng	Surabaya	-7.26529	112.75164	7	
+DKT SBY	Jalan Karang Rejo Sawah V 4, Surabaya	-7.30506	112.73311	7	
+Klinik DKT II	Jl. Raya Sumput, Sarirogo, Sidoarjo	-7.43476	112.68200	6	h
+Datasemen Kesehatan Wilayah Madiun Dkt	81, Ponorogo	-7.86474	111.46516	6	h
+Klinik DKT Kediri	Jl Raya Kediri	-7.80949	112.00903	6	h
+Cuci Mobil 24 Jam Dkt Pom Bensin	Jalan Raya Bandara Juanda, Semawalang, Semambung, Sidoarjo	-7.38099	112.75000	5	
+rumah sakit DKT sidoarjo	Jalan Dr Soetomo 4, Surabaya	-7.28167	112.73927	5	h

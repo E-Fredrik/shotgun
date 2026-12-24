@@ -1,0 +1,58 @@
+Tong Tji Tea House	Tunjungan Plaza, Jl. Basuki Rahmat No.1 2 Lantai 1, Surabaya	-7.26331	112.74049	9	c
+tjiang_optik	Jalan Dhoho 75, Kediri	-7.81771	112.01294	9	
+Tjipto Kopi	Jl. Sragen - Tangen	-7.33257	111.05899	9	c
+Waroeng Lasem Khong Khauw Tjiak	Gg. 4, Rembang	-6.70012	111.44666	9	f
+Toko Obat Ban Tjie Tong	Jl. Jagalan No.16, Surabaya	-7.24817	112.74624	9	
+Warung Bu Tjipto	Jalan Doktor Sutomo 15, Lumajang	-8.12927	113.22308	9	f
+Tong Tji Tea House	A&W, Jalan Kawi Raya 24, Malang Kota	-7.97735	112.62343	9	c
+Tjinoni Cafe and Resto	Jalan Tukbuntung 47, Blora	-7.15325	111.59019	9	f
+Pom Bensin Tjiwi	Jalan Raya Tarik 42, Sidoarjo	-7.42995	112.47375	9	g
+Tong Tji	Plaza Marina, Jl. Margorejo Indah No.97 - 99 Lt 1, Surabaya	-7.31610	112.74867	9	c
+Wakul Bu Tjipto	Lumajang	-8.10679	113.23202	9	f
+Lontong Balap Pak Tjip	Karang Menur, Surabaya	-7.27802	112.76157	9	f
+Depot Kee Tjie	Jalan Zainul Arifin 35, Malang Kota	-7.98338	112.63441	9	f
+Tong Tji Tea House	Jalan Hayam Wuruk, Jember	-8.18459	113.66319	9	c
+TONG TJI POINT CENTRAL MARKET MOG Lt. 1	Mall Olympic Garden, Jl. Kawi No.24, Malang Kota	-7.97735	112.62343	9	f
+Tjingkir Songo	Jl. Patiunus, RT.02/RW.02, Pasuruan	-7.66320	112.90843	9	c
+Tong Tji Tea House - Kediri Town Square	Jl. Hasanudin No.2, Kediri Kota	-7.81240	112.01586	9	f
+Tong Tji Tea House	Jl. S. Parman, Madiun	-7.62245	111.53594	8	f
+Apotek Tjie Putra	Jl. Manukan Tama No.A2/1, Surabaya	-7.25981	112.66747	8	h
+Tong Tji Tea House	Jl. Benteng Pancasila No.9, Mojokerto Kota	-7.47153	112.44315	8	f
+Tjirant Cafe	Jl. Raya Daendles, RT.07/RW.01, Lamongan	-6.86832	112.33134	8	c
+Tjiebon	Jl. Majapahit No.37B, Banyuwangi	-8.22798	114.36266	8	c
+Tong Tji	Kalirungkut Surabaya	-7.32057	112.77061	8	c
+Tong Tji Point Suncity Mall	Jalan S. Parman Oro-oro Ombo Kec. Kartoharjo, Madiun	-7.62268	111.53577	8	c
+Tong Tji	Jl. Demak No.90-92, Surabaya	-7.25139	112.72202	8	c
+PT Eka Tjipta Semesta	Jl. Letjen S. Parman X, Jember	-8.17809	113.72194	8	
+Tjipto Langgeng Abadi	Jalan Jenderal Gatot Subroto 121, Sidoarjo	-7.47051	112.71441	8	
+Tjipta Langgeng	Jalan Raya Nginden 78, Surabaya	-7.30287	112.76196	8	
+Tjingkir Songo	Tjingkir songo, Mojokerto Kabupaten	-7.62741	112.59333	8	c
+Tong Tji Tea House	Jalan Kawi Nomor 24, Malang	-7.98093	112.62721	7	c
+Tong Tji Tea House	Malang Town Square	-7.95697	112.61864	7	c
+PT. Pabrik Kertas Tjiwi Kimia, Tbk (Mess 2)	Jl. Raya Surabaya-Mojokerto Km.44	-7.43205	112.46272	7	
+Tjiwi Kimia - Security Pos 1	Raya Surabaya - Mojokerto Km.44	-7.43543	112.46208	7	
+PT. Tjiwi Kimia PM 11 Paper Production	Ds. Tarik, Sidoarjo	-7.43730	112.48042	7	
+Toko Obat Ban Tjie Tong	Jl. HR. Muhammad No. 33B, Surabaya	-7.28231	112.69583	7	h
+Tong Tji Tea Bar	Jl. Semarang, Surabaya	-7.24820	112.73148	7	
+Tong Tji Tea House	BG Junction, Kecamatan Sawahan	-7.25471	112.73363	7	c
+Ote Ote Porong Tjitro	Jl. Gubeng Kertajaya IV C No. 22, Kecamatan Gubeng	-7.27992	112.75398	7	f
+Resto Bu Tjipto	Jl. Kapten Suwandak 63, Lumajang	-8.13337	113.22263	7	f
+Tong Tji	Ponorogo City Center	-7.87076	111.48359	7	c
+PT. Pabrik Kertas Tjiwi Kimia, Tbk	JL. Rajawali no. 31-33 Surabaya	-7.26767	112.78726	7	
+Tong Tji Tea House	Jln. Pangeran Diponegoro, Kecamatan Tulungagung	-8.06874	111.90140	7	f
+Tong Tji	Jalan A. Yani 73, Surabaya	-7.31617	112.73493	6	f
+KJUI Masjid Al-Ittihad PT. Pabrik Kertas Tjiwi Kimia Tbk	Jl. Raya Mojokerto-Surabaya, KM.44, Sidoarjo	-7.34836	112.72872	6	
+PT Pabrik Kertas Tjiwi Kimia	Jalan Tol Surabaya - Mojokerto No.Km. 44, Mojokerto Kabupaten	-7.43537	112.46220	6	
+PT Tjiwulan Putra Mandiri - Cab. Probolinggo	Jalan Anggrek 8, Probolinggo	-7.75002	113.19453	6	
+dr. Tjipto Adi Sp.A	7647+386Jl. Ahmad YaniSukabumi, Probolinggo	-7.74483	113.21335	6	h
+Tjiwi Kimia Tbk. MOB C PT	Jalan Raya Surabaya 11, Mojokerto	-7.43401	112.48022	6	
+Tong Tji Tea House - Suncity Mall Sidoarjo	Suncity Mall Sidoarjo	-7.44902	112.71117	6	f
+Badjoe Tjipta	TK Al Wardah, Jl. Brawijaya Gang Brawijaya Utara, Lamongan	-7.09644	112.18663	6	
+"Warung Bu Tjipto 2 "Spesial Ayam Pedas & Soto Ayam Bawang""	Jalan Dr. Sutomo 15, Probolinggo	-7.86934	113.24493	6	f
+Toko Obat Ban Tjie Tong	Jalan HR Muhammad 33, Surabaya	-7.28627	112.69912	5	h
+Nunik Tjempakawati Tjitrawasita Dr SpKK	Jalan Ngadisimo 2 42, Kediri	-7.81314	112.02220	5	h
+PT. Tjiwi Kimia Tbk	Jalan Raya Surabaya 11, Mojokerto	-7.37967	112.62537	5	
+Bu Tjipto Restaurant	Jl. Kapten Suwandak No.63, Lumajang	-8.13732	113.22281	5	f
+Tong Tji Tea Bar	Pasar Atum Mall , Lantai 3, Jl. Bunguran Besar No. 45, Surabaya	-7.24242	112.74438	5	c
+Tong Tji Point Tunjungan Plaza 1 Lt.5	Tunjungan Plaza, Jl. Jenderal Basuki Rachmat.8-12 Lantai UG., Surabaya	-7.26370	112.74041	5	f
+Pangsit Mie Ayam Surabaya Tjipto Roso	Jl. Raya Bratang Binangun No.5, Surabaya	-7.29846	112.75970	5	f

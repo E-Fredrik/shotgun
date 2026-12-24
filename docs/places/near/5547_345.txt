@@ -1,0 +1,12 @@
+SMK Sultan Agung Sukolilo	Jalan Cengkalsewu, Pati	-6.90544	110.94844	9	
+Masjid Jami Baitul Mumin	Jalan Cengkalsewu, Pati	-6.90630	110.94806	9	m
+Warung Kopi Pertelon Kalsewu	Pati	-6.90807	110.95679	8	c
+Nu Care - Lazisnu Sukolilo Pati	Jl.Pati-Purwodadi Km.20 Cengkalsewu Sukolilo Pati	-6.90533	110.94695	8	
+Gedung MWC NU Sukolilo	Pati	-6.90872	110.96000	7	
+Kali Gowolowo	Pati	-6.90806	110.95444	7	
+Masjid Tambiran	Pati	-6.90377	110.95132	6	m
+Balai Desa Kasiyan	Kasiyan Sukolilo Tambiran Cengkalsewu Pati	-6.90801	110.94891	6	
+Miti Puri Kedumulyo	Jl. Gua Warih Gg No.1, Pati	-6.91273	110.95807	6	
+Bakol Buah Mbak Neng	Pati	-6.90860	110.95988	5	
+BRI Cengkalsewu	Jalan Raya Sukolilo, Pati	-6.90825	110.95754	5	a
+Warung Makan Nasi Gandul	Jl. Purwodadi - Sukolilo - Pati	-6.90902	110.95666	4	f

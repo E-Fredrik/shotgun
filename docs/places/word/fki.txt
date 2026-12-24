@@ -1,0 +1,11 @@
+Gedung F FKIP UNS	Universitas Sebelas Maret, Jalan Ir Sutami 36, Surakarta	-7.55713	110.85584	9	
+fkipumsurabaya	Jalan Sutorejo 59, Surabaya	-7.26004	112.78896	8	
+Labschool FKIP Universitas Jember	Jember	-8.15068	113.71371	8	
+Program Studi Pendidikan Matematika FKIP UNEJ	Jl. Kalimantan No.37, Jember	-8.16595	113.71516	7	
+Magister Pendidikan Bahasa Inggris FKIP UNS	Jl. Ir. Sutami No.36A, Surakarta	-7.55672	110.85635	7	
+Kampus III FKIK UIN Maulana Malik Ibrahim	Junrejo	-7.92187	112.54743	7	
+Gedung 1 FKIP Universitas Jember	Kpri Universitas Jember, Jalan Kalimantan 27	-8.16357	113.71490	6	
+FKIP UMPO	Jl. Budi Utomo No.10, Ponorogo	-7.86471	111.49552	6	
+HMI Komisariat FKIP UNIRA	Jln.Panglegur, Pamekasan	-7.18070	113.47907	6	
+Lapangan Tenis FKIP UNS	Jalan Ir Juanda Kartasanjaya, Surakarta	-7.55601	110.85647	5	
+Gedung 3 FKIP Unej	Jember	-8.17629	113.69408	5	

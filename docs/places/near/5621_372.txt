@@ -1,0 +1,131 @@
+PT Nusantara Medika Utama	Jl. Hayam Wuruk No.88, Mojokerto Kota	-7.45797	112.43887	9	
+Kecamatan Gedeg	Jalan Lekol S Prawiro 59, Mojokerto	-7.45598	112.42358	9	
+Puskesmas Lespadangan	Mojokerto	-7.45773	112.42877	9	
+Masjid Nur Al-Alim	Jl. Simpang Gg. Baru Gg. Masjid, Mojokerto Kabupaten	-7.45008	112.43256	9	m
+Forester Warkop	Jl. Raya Sidoharjo, Mojokerto Kabupaten	-7.45660	112.43083	9	c
+MI Al Khairiyah	Jl. Terusan Gedeg, Mojokerto Kabupaten	-7.45783	112.43048	9	
+Toko BIRU Pak Putut	Jl. Raya Mlirip, Mojokerto Kota	-7.45188	112.43688	9	f
+Rumah Botol Mojokerto	Jl. Raya Bagusan No.80, Mojokerto Kabupaten	-7.45664	112.42704	9	
+Emba's Coffee	Jl. Durian, Mojokerto Kota	-7.45758	112.43433	9	c
+Alfamart	Jl. Lengkong, Mojokerto Kabupaten	-7.44732	112.43113	9	s
+Jembatan Gajah Mada	Jl. Gajah Mada, Mojokerto Kota	-7.45619	112.43951	9	
+Kang Mbois Barbershop	Jl. Raya Bagusan, Mojokerto Kabupaten	-7.45644	112.42588	9	
+Masjid Agung Al Fattah	Jalan Kauman II/20, Mojokerto Kabupaten	-7.45508	112.42239	8	m
+Pasar Rakyat Bagusan	terusan gedeg, Mojokerto	-7.45717	112.42966	8	s
+Bengkel Jaya Motor	Jl. Raya Kemantren Wetan, Mojokerto Kabupaten	-7.45614	112.42460	8	
+Perumahan Graha Permata Safir	Kemantren Gedeg Mojokerto	-7.45918	112.43055	8	
+Asya Therapy Center	Jalan Balai Desa 13, Mojokerto	-7.45157	112.43697	8	h
+Warung JT Pojok	Jl. Hayam Wuruk No.52, Mojokerto Kota	-7.45970	112.43584	8	c
+AHASS Mojopahit Motor	Jl. Raya Bagusan No.71, Mojokerto Kabupaten	-7.45667	112.42669	8	
+Shava Griya Muslimah	Jl. Raya Losari Timur No.73, Mojokerto Kabupaten	-7.44609	112.43172	8	
+Indomaret	Jalan Penanggungan Blok D1-D4 E1-E4, Mojokerto	-7.45895	112.43883	8	s
+Sido Gede	Jalan Hayam Wuruk 88, Mojokerto Kabupaten	-7.45907	112.43701	8	
+Warung Makan 2 Saudara	Jl. Raya Wates, Mojokerto Kota	-7.45698	112.43598	8	f
+SPBU Pertamina	Jl. Magersari - Ngareskidul No.87, Mojokerto Kabupaten	-7.45663	112.42526	8	g
+Sekolah Dasar Negeri 02 Kauman	Jalan Kradenan 4, 5, Mojokerto Kota	-7.45583	112.42171	8	
+Indomaret Padangan	Jl. Raya Bagusan No.15, Mojokerto Kabupaten	-7.45710	112.42911	8	s
+Stockist Nasa S.2643 Mojokerto	Dsn. Losari Ds.Sidoharjo Kec. Gedeg, Mojokerto	-7.44575	112.42931	8	
+SMP Islam Darunniyah	Jl. Sukowangi Gg. Masjid dusun kwangen desa sidorejo, Mojokerto	-7.45263	112.43511	8	
+Mitra Usaha Teknik	Jl. Raya Kemantren Wetan No.91, Mojokerto Kabupaten	-7.45579	112.42239	8	
+Warung Sagu Padangan	Jalan Raya Padangan Jl. Raya Kemantren Wetan No.97, Mojokerto Kabupaten	-7.45587	112.42298	8	f
+KSC Cellular Padangan	Jl. Terusan Mojokerto No.349, Mojokerto Kabupaten	-7.45893	112.42980	8	
+DL Virtual Sirkuit	Jl. Losari Timur No.09 Blok J, Mojokerto Kota	-7.45378	112.43712	8	
+Masjid Al Ikhlas	Dsn. Bagusan, Terusan, Mojokerto Kabupaten	-7.45690	112.42844	8	m
+Masjid Al Ikhlas	Dsn. Bagusan, Terusan, Mojokerto Kabupaten	-7.45708	112.42868	8	m
+Panorama Trawas	Mojokerto Kabupaten	-7.45739	112.43220	8	
+Rumah Sehat Sukalillah	Jl. Simpang Gg. Baru, Mojokerto Kabupaten	-7.45005	112.43255	7	a
+Balai Desa Terusan Kecamatan Gedeg	Jl. Raya Terusan, Mojokerto	-7.45607	112.42313	7	
+Toko Hidroponik Mojokerto	Kemantren RT 6 RW 2 kec Gedeg Mojokerto	-7.45587	112.42323	7	
+Kantor Kecamatan Prajurit Kulon	Jalan Prajurit Kulon, Mojokerto, Mojokerto, Jatim	-7.45890	112.42270	7	
+Planet Ban Terusan Gedeg Mojokerto	Jl, Terusan, Kec. Gedek, Kabupaten Mojokerto	-7.45925	112.43184	7	
+Balai Desa Sidoharjo Gedeg Mojokerto Ahn	Jalan Lekol S Prawiro 1, Mojokerto	-7.45661	112.42693	7	
+Warkop NSR	Jl. Terusan Anggodo, RT.5/RW.5, Terusan, Kec. Gedeg, Kabupat	-7.45675	112.42535	7	c
+Telaga sarangan	Mojokerto Kabupaten	-7.45670	112.42941	7	
+Rumah Uwais Agen jelly inaco Mojokerto	Jalan Grand Kenongo Estate Blok NN 15, Mojokerto	-7.45309	112.43401	7	f
+Kantor Camat Gedeg	Jalan Raya Bagusan 97, Mojokerto	-7.45565	112.42358	7	
+DL Course	Jalan Grand Kenongo Estate 37, Mojokerto	-7.45383	112.43708	7	
+Masjid Sahid Almubarok	Dusun Lespadangan, Desa, Mojokerto Kota	-7.45747	112.43449	7	m
+Grand Kenongo Estate	Jl. Raya Mlirip, Mojokerto Kota	-7.45307	112.43525	7	
+F_3 Bakso Beranak Lespadangan Mojokerto Jatim	Pasar Terusan brantas Lespadangan gedeg, Mojokerto	-7.45598	112.42358	7	
+Asrama korem 082/CPYJ mojokerto	Mojokerto	-7.45987	112.43880	7	
+F_3 Bakso Beranak Lespadangan Mojokerto Jatim	Pasar Terusan brantas Lespadangan gedeg, Mojokerto	-7.45917	112.43204	7	
+Simpang Baru Gedeg	Mojokerto	-7.45278	112.43028	7	
+Nasi Goreng "Kedai Mahendro"	Jl. Kuti rt. 02/05 Kel. Gununggedangan Kec. Magersari, Mojokerto	-7.45849	112.43712	7	f
+F_3 Bakso Beranak Lespadangan Mojokerto Jatim	Pasar Terusan brantas Lespadangan gedeg, Mojokerto	-7.45655	112.43472	7	
+Toko Pertanian Mutiara Tani	Jalan Raya Bagusan 97, Mojokerto	-7.45634	112.42564	7	
+Kantor Kepala Desa Kemantren	Jalan Lekol S Prawiro 1, Mojokerto	-7.45661	112.42693	6	
+CK Bandana	ORYZA OUTDOOR, Jl Raya Kenongo No 14 RT 01 RW 01 Dusun Kenon, Mojokerto	-7.45505	112.43910	6	
+My Net	Jalan Nangka 19, Mojokerto	-7.45654	112.42509	6	c
+Pendik Asyik Komputer	Jl. Nuri 1, RT.01/RW.07, Mojokerto Kota	-7.45630	112.43488	6	
+Jogging Track	Jalan Hayam Wuruk, Mojokerto Kota	-7.45851	112.43734	6	
+Agriculture Development Ajinomoto	Mojokerto	-7.45507	112.43941	6	
+Bumi Majapahit Kota Mojokerto	Jalan Mojokerto	-7.45836	112.43731	6	
+SMP Islam Plus Tsamrotul Huda	Dusun Simpang Baru Jl. Simpang Gg. Baru, RT.44/RW.09, Mojokerto Kabupaten	-7.45435	112.43114	6	
+Putri Rasa	Gg. 5, Mojokerto Kabupaten	-7.44666	112.43373	6	f
+Panwaslih 2020 Kecamatan Gedeg	Jalan Lekol S Prawiro 59, Mojokerto	-7.45626	112.42390	6	
+Peka Ikm Mojokerto	Jalan Hayam Wuruk 86a, Mojokerto	-7.45815	112.43992	6	
+Cabang Dinas Pendidikan Kabupaten Kota Mojokerto	Jl. Hayam Wuruk No.66, Mojokerto Kota	-7.45918	112.43650	6	
+UD Lancar JAYA	Jl. Raya Sidoharjo Jl. Lengkong No.2, RT.33/RW.7, Mojokerto Kabupaten	-7.44878	112.43022	6	
+Seblak Murja	Suronatan Gg. VII No.3, Mojokerto Kota	-7.45996	112.43619	6	f
+Sentono Asri	Mojokerto Kabupaten	-7.45690	112.43064	6	
+Puri Gendis Trawas	Kemloko,Trawas, Mojokerto	-7.45802	112.43822	5	
+SMP Negeri 6 Kota Mojokerto	Jl. Pendidikan No.39, Mojokerto Kota	-7.45987	112.42250	5	
+Makam Panjang Losari	Mojokerto Kabupaten	-7.45243	112.42965	5	
+Kantor Pos Penompo	Jalan Raya Jetis 12, Mojokerto	-7.44669	112.43954	5	
+Kantor Kelurahan Magersari	Jl. Hayam Wuruk No.86B, Mojokerto Kota	-7.45818	112.43827	5	
+Kantor Pos Losari - Agenpos Losari	Mojokerto	-7.44654	112.43143	5	
+Warkop ARKEN	Jl. Raya Kenongo, RT.04/RW.01, Mojokerto Kabupaten	-7.45384	112.43970	5	c
+Toko Parfume Asli Wangi	Brantas 44, Mojokerto	-7.45843	112.43716	5	
+Brantas River	Brantas River, Mojokerto	-7.45722	112.43832	5	
+Akarsana Residence	Akarsana Residence, Gg. 7, Mojokerto Kabupaten	-7.44544	112.43311	5	
+Makam Islam Terusan	Jl. Raya Sidoharjo, Mojokerto Kabupaten	-7.45645	112.43065	5	
+Warung Sederhana	Jl. Raya Kemantren Wetan No.114, Mojokerto Kabupaten	-7.45605	112.42433	5	f
+Masjid Jami Al Ikhsan	Dusun Losari Barat Desa Sidoharjo Kecamatan Gedeg Kabupaten , Mojokerto Kabupaten	-7.44153	112.43378	5	m
+Servis Dinamo Cak To	Jalan Raya Sidoharjo, Mojokerto	-7.45798	112.43010	5	
+Warung Lontong Balap P. Kus Losari	Jl. Raya Losari Timur, Mojokerto Kabupaten	-7.44512	112.43157	5	f
+Ayam bangkok	Mojokerto	-7.45166	112.42967	5	f
+Kantor Advokat & Konsultan Hukum H. Rifan Hanum & Rekan	Mojokerto	-7.44875	112.43077	5	
+Makam Ekoproyo	Jl. Ekoproyo, Mojokerto Kabupaten	-7.45612	112.42976	5	
+Losari	Makam Desa Losari, Mojokerto Kabupaten	-7.44720	112.42919	5	
+Soto Daging Depan POM Bagusan	Jl. Raya Bagusan Rt. 1 Rw. 3, Mojokerto Kabupaten	-7.45637	112.42545	5	f
+Balai Dusun Kenongo	Mojokerto Kota	-7.45350	112.43880	4	
+Angkringan BB	Jl. Hayam Wuruk, Mojokerto Kota	-7.45787	112.43877	4	c
+Warkop Rizky	Jl. Terusan Anggodo, RT.5/RW.5, Mojokerto Kabupaten	-7.45807	112.43020	4	c
+Nasi Jamu Pak Pri	Jl. Hayam Wuruk No.86, RT.1/RW.1, Mojokerto Kota	-7.45840	112.43757	4	f
+Gor Kenongo	Jl. Raya Kenongo No.104, Mojokerto Kabupaten	-7.45374	112.43912	4	
+Warung Teras	Dusun Simpang Simpang, RT.38/RW.08, Mojokerto Kabupaten	-7.44862	112.43282	4	c
+Nasi Bebek Sambel Pencit Sumo Bagusan	Jl. Raya Bagusan No.70, Mojokerto Kabupaten	-7.45683	112.42730	4	f
+Pinggir kali brantas	Mojokerto Kota	-7.45841	112.43724	4	
+Soto Daging & Lontong Kikil Abah Marzuki Mak Nyus	Mojokerto Kabupaten	-7.45916	112.43237	4	f
+SDN Magersari 1 Mojokerto	Jalan Gajah Mada 31, Mojokerto	-7.45965	112.43970	4	
+Rio Wedding Decoration	Jl. Pendidikan No.184, Mojokerto Kabupaten	-7.45974	112.42177	4	
+NisNas Computer	Terusan, Cakarayam Gg. 3, RT.8/RW.5, Mojokerto Kabupaten	-7.45859	112.43069	4	
+Tanah Kavling Mojokerto	Mojokerto	-7.44533	112.43324	4	
+IPA gedek	Jl. Raya Losari Timur No.36, Mojokerto Kabupaten	-7.44225	112.43084	4	c
+Gedung Veteran Republik Indonesia Granadha	Jl. Hayam Wuruk No.92, Mojokerto Kota	-7.45776	112.43920	4	
+Swantee Coffee	Jalan Joko Tole II, Mergelo, Mojokerto	-7.45824	112.43998	4	c
+Ex-Cell Labs	GRAND KENONGO ESTATE, PERUM No.19 blok T, Mojokerto Kota	-7.45265	112.43525	4	
+Nasi Goreng ARP JEMBER	Jl. Gajah Mada No.2, Mojokerto Kota	-7.45939	112.43937	4	f
+Praktik BPJS dr. Evelyn Marlia Tanaya	Grand Kenongo, Jl. Raya Losari Timur No.15, Mojokerto Kabupaten	-7.45373	112.43703	4	h
+CV. Sinar Java Indonesia	Jalan Raya Bagusan 97, Mojokerto	-7.45604	112.42380	4	
+Nasi Goreng CAK MISKAN	Jalan Raya, Mojokerto Kabupaten	-7.44685	112.43140	4	f
+Pangsit Mie Ayam Uetan Surabaya	Gg. III, Mojokerto Kabupaten	-7.45921	112.43076	4	f
+Warung kopi nyo	Mojokerto Kota	-7.45751	112.43971	4	c
+Pendopo Griya Paramita	Mojokerto Kota	-7.45918	112.43868	4	
+Geprek I'm Siap	Jl. Raya Kenongo No.18, Mojokerto Kota	-7.45642	112.43677	3	f
+Denhubrem 082	Jl. Gajah Mada No.7, Mojokerto Kota	-7.45830	112.43982	3	
+Warkop 526	Mojokerto Kota	-7.45761	112.43516	3	c
+Mojokertonetwork	Jalan Lekol S Prawiro 59, Mojokerto Kabupaten	-7.45588	112.42329	3	
+Griya Linda Wijaya	Jl. Raya Sidoharjo, Mojokerto Kabupaten	-7.44945	112.42954	3	
+Pulokulon	Jalan Watudak No.3, Mojokerto Kabupaten	-7.45834	112.42263	3	
+Rumah Sakit Gatoel	Jalan Hayam Wuruk, Mojokerto	-7.45944	112.43594	3	h
+Alega Gitar	Jl. Raya Losari Timur, Mojokerto Kabupaten	-7.44595	112.43172	3	
+GHANI Koi Farm	Mojokerto Kabupaten	-7.44801	112.43169	3	f
+Sanggulbuatsenam	Jalan Pendidikan 43, Mojokerto Kota	-7.45979	112.42246	3	
+Kurnia Motor	Jalan Hayam Wuruk 70, Mojokerto Kabupaten	-7.45934	112.43649	3	
+Legalpedia	Mojokerto Kabupaten	-7.45896	112.43050	3	
+Fresh Drink Station	Jl. Raya Bagusan No.80, RT./RW/RW.02/03, Mojokerto Kabupaten	-7.45660	112.42692	3	c
+DL Gym	Mojokerto Kota	-7.45372	112.43694	3	
+BPR Terusan Jaya PT	Jalan Terusan Jaya, Mojokerto Kota	-7.45602	112.43706	3	a
+Mojo Farm Mojokerto	Grand Kenongo Estate, Perumahan Blok X No.21, Mojokerto Kota	-7.45252	112.43473	3	
+Bahagia	Mojokerto Kota	-7.45249	112.43493	3	s

@@ -1,0 +1,204 @@
+SMKS Al-Hikam	Jl. Raya Perum Tonjung No.01, Bangkalan	-7.03556	112.78699	9	
+SMKS Darussalam Torjun	jl. bumi darussalam kec. torjun, Sampang	-7.15879	113.20559	9	
+Smksepuluhnopembersidoarjo	Jl. Raya Siwalanpanji, Kec. Buduran, Sidoarjo	-7.43322	112.72124	9	
+Smks Pgri 1 Kota Blitar	Jl. Kemuning No.44, Blitar Kota	-8.10824	112.16328	9	
+SMKS Ibnu Cholil	Jl. Halim Perdana Kusuma No.9, Bangkalan	-7.04961	112.74521	9	
+SMKS Al-Mahrusiyah Lirboyo Kediri	Jalan Ngampel Raya 1, Kediri	-7.78985	111.99956	9	
+SMKS KH Abdul Muiz	68359, Jl. Raya Kalianget No.Km. 153, Situbondo	-7.73746	113.66294	9	
+SMKS Cluring	Jalan Karangrejo No.10, Banyuwangi	-8.43256	114.21539	9	
+Smks Raudlatul Jannah	JL. RY. KLASEMAN DS. JATIADI, Probolinggo	-7.78695	113.34207	9	
+Smks Hidayatul Ummah	Jalan Raya Balongpanggang 23, Gresik	-7.26698	112.45642	9	
+SMKS Sultan Agung Kemlagi	Jl. Raya Kemlagi No.108, Mojokerto Kabupaten	-7.39744	112.38854	9	
+SMKS Ma'arif NU Prambon	Jl. Diponegoro No.122, Sidoarjo	-7.47203	112.56244	9	
+Smks Kimia Fathul Muna Sambit	JL TANGGULANGIN 20 A PONOROGO MLANDANGAN CAMPUREJO SAMBIT	-7.95878	111.49104	9	
+Smks Sri Tanjung Banyuwangi	smk sritanjung banyuwangi	-8.23428	114.35052	9	
+Smks Taruna Mandiri Srono	Jalan Pekula 18, Banyuwangi	-8.40150	114.26099	9	
+Smks Muhammadiyah 2 Ngawi	JL. MANTINGAN - SINE 0 KM, Ngawi	-7.36460	111.14700	9	
+Smks Muhammadiyah Jember	JL. PB. SUDIRMAN NO.I/31, Jember	-8.15768	113.44360	9	
+SMKS Pembangunan Candipuro	Jl. Raya Pasirian, Lumajang	-8.20498	113.09362	9	
+SMKS NU Al Hidayah Ngimbang	PONPES AL-HIDAYAH, Lamongan	-7.34070	112.21571	9	
+Smks Mambaul Ulum	Jl. Pesantren Sukodadi No. 09, Probolinggo	-7.72100	113.49100	9	
+Smks Darul Falah	Jalan Curah Udang 23, Jember	-8.21837	113.69276	9	
+Smks Al-Inayah	Jalan Masjid Kemantren, Pasuruan	-7.77874	112.74540	9	
+Smks Kesehatan Insan Bhakti Husada Lamongan	RAYA LAMONGAN BABAT	-7.09718	112.31441	9	
+SMKS Al Hidayah Arjasa	Komplek PP Al Hidayah Arjasa, Sumenep	-7.00800	113.85999	9	
+Smks Miftahul Huda	JL. MASJID MUBAROK ALASKOKON MODUNG BANGKALAN	-7.11940	112.91251	9	
+Smks Muhammadiyah 1 Genteng	Jalan K H Ahmad Kholil 2, Banyuwangi	-8.35263	114.15792	9	
+SMKS KAL 2 Surabaya	Jl. Teluk Sampit No.2B, Surabaya	-7.21717	112.72916	9	
+Smks Nu Sugio	JL. PECARON, Lamongan	-7.15200	112.29211	9	
+Smks Mambaul Hisan ꦌꦱ꧀꧈ꦌꦩ꧀꧈ꦏ꧉ꦩꦩ꧀ꦧꦔꦸꦭ꧀ꦲꦶꦱꦤ꧀	Dsn. Sanan, RT.04/RW.01, Blitar	-8.06989	112.28392	9	
+Smks Nurul Mukmin	JL. PTPN XII GUNUNG GAMBIR, Jember	-8.06358	113.38113	9	
+Smks Al Huda Kediri	Kediri	-7.81155	112.02563	9	
+SMKS Riyadlul Quran Ngajum	52 C, 65164, No Jl. Sunan Ampel, Malang Kabupaten	-8.09565	112.55871	9	
+Smks Ti Muhammdiyah 11 Paciran	JL. PONDOK KOMPLEK PONDOK MODERN, Lamongan	-6.87260	112.34129	9	
+Smks Hikmatul Ulum	JL. KARANG BARU TANJUNG, Pegantenan	-7.01220	113.46381	9	
+Smks Telekomunikasi Sabilillah	JL. RAYA KEBONSARI, Lamongan	-7.09210	112.31380	9	
+Smks Pgri Blora	Jalan R A Kartini 38, Blora	-7.03260	111.35229	9	
+Smks Zaman Hudi	LEMAH KEMBAR, SUMBERASIH PROBOLINGGO	-7.74880	113.17249	9	
+Smks Muhammadiyah 5 Purwantoro	JL. PAKIS BARU PURWANTORO	-7.83870	111.27431	9	
+Smks Paramita Mojokerto	Jalan Empu Nala 15, Mojokerto	-7.46635	112.44019	9	
+Smks Sunan Drajat Lamongan	KOMP PONDOK PESANTREN SUNAN DRAJAT DESA BANJARWATI, Lamongan	-7.10340	112.40900	9	
+Smks Wijaya Surabaya	JL. GADUNG III/5 SURABAYA	-7.28960	112.74409	8	
+Smks Darul Hikmah Sumbermanjing	Jalan Jendral Sudirman 27, Malang Kabupaten	-8.23785	112.65330	8	
+Smks Bhakti Kita Driyorejo Gresik	JL. KRIRILAN DRIYOREJO, Gresik	-7.38830	112.57401	8	
+Smks Kesehatan Bina Mitra Husada	JALAN RS PRAWIRODIRJO NO 1A, Jenggawah	-8.23473	113.68366	8	
+Smks Almasudiyah	JL. KH. ABD. QAHIR PRAMIAN, Sampang	-7.22243	113.10070	8	
+Smks Kh Abdul Muiz	Jalan Raya Kalianget KM 153, Situbondo	-7.73829	113.66592	8	
+Smks Krian 2 Sidoarjo	Jl. Sidoarjo Krian	-7.42396	112.58707	8	
+Smks Maarif Tunjungan Blora	Jalan Gatot Subroto 2, Blora	-6.96675	111.37663	8	
+Smks Pgri 3 Madiun	Madiun	-7.64485	111.53277	8	
+Smks Wonokromo Surabaya	Jalan Pulo Wonokromo 241, Surabaya	-7.30220	112.72961	8	
+Smks Potensial Badrul Huda	BANTAN UTARA, Sampang	-7.14455	113.26507	8	
+Smks Pancasila 11 Giriwoyo	JL. PIDEKSO WONOGIRI	-8.05370	110.96210	8	
+SMKS Muhammadiyah 12 Sekaran	Ds. Kudikan, Jl. Raya Pendidikan No. 3 - 5, Sekaran, Lamongan	-7.06318	112.24208	8	
+Smks Bhakti Mulia Wonogiri	Jalan Tandon 37, Wonogiri	-7.80515	110.91219	8	
+Smks Pgri 1 Sutojayan Blitar	Jalan Sembodro 27, Blitar Kabupaten	-8.17464	112.21404	8	
+Smks Tarbiyatus Shibyan Paciran	JL. RAYA DAENDELS DESA KEMANTREN KEC. PACIRAN, Lamongan	-6.89750	112.29890	8	
+Smks Gajah Mada Puri	Jalan Raya Kebon Agung 10, Mojokerto Kabupaten	-7.54489	112.46500	8	
+SMKS Dharma Bahari	Jalan Sikatan Lebar XVI No.1-5, Surabaya	-7.26228	112.67262	8	
+Smks Al Hikmah Blora	Jalan Tempuran 3, Blora	-7.00820	111.44450	8	
+SMKS Kadiri Kras	DS. KRAS, Kediri	-7.95070	111.96519	8	
+Smks Ibnu Kholdun Al-Hasyimi	KP. SEKOLAHAN RT.02 RW.01, Situbondo	-7.78240	113.71011	8	
+Smks Budi Utomo	GANG MASJID PANJER, Mojokerto Kabupaten	-7.51727	112.56731	8	
+SMKS Maarif NU Benjeng	Jl. Raya Munggugianti No.414, Gresik	-7.26357	112.49487	8	
+Smks Yasmu Gresik	Jalan Kiai Sahlan 1 24, Gresik	-7.12054	112.60202	8	
+Smks Cendika Bangsa Kepanjen	Jalan Raya Genengan 1A, Malang Kabupaten	-8.09797	112.58185	8	
+Smks Kesehatan Kendedes	Jl. Raden Panji Suroso No.6, Malang Kota	-7.93175	112.64946	8	
+Smks Kristen Nusantara Kudus	Jalan Mejobo Mlati Norowito, Kudus	-6.81416	110.86083	8	
+Smks Pgri 3 Tanggul	Jember	-8.17115	113.45009	8	
+Smks Pgri Wirosari	Jl. Gajah Mada No.144, Grobogan	-7.09096	111.09679	8	
+Smks Farmasi Katolik Bina Farma Madiun	Jalan Tulus Bakti 5, Madiun	-7.63994	111.53172	8	h
+SMKS Sunan Bonang	Probolinggo	-7.84970	113.36932	7	
+SMKS Bina Cendika Malang	Jalan Semeru 42, Malang	-7.97632	112.62885	7	
+SMKS Sultan Agung	Mojokumpul, Mojokerto	-7.39915	112.39495	7	
+Smks Muhammadiyah 1 Sumberrejo	JL. KOMPLEK MESJID AT TAQWA SUMBERREJO, Bojonegoro	-7.17791	112.00010	7	
+Smks Kosgoro 1 Balongbendo	Jalan Mayjen Bambang Yuwono, Sidoarjo	-7.41240	112.53790	7	
+Smks Indoteknika	Jalan Laksamana Muda Adi Sucipto 334, Malang	-7.94852	112.65824	7	
+Smks Mulia Tempeh	Jalan Ir Soekarno 104, Lumajang	-8.18036	113.15240	7	
+Smks Darul Hikmah Sumbermanjing	Jalan Jenderal Sudirman, Malang	-8.23820	112.66811	7	
+Smks Al Bukhori	Jalan KH Abdul Karim 19, Jember	-8.32239	113.57883	7	
+Smks Telkom	Jalan Meliwis 29, Banyuwangi	-8.36744	114.14796	7	
+Smks Al Asyary	Jalan Al Asy Ari 1, Sampang	-7.09160	113.24419	7	
+Smks Islam Darul Hidayah	Jalan Ciliwung 82, Jember	-8.17540	113.53989	7	
+Smks Al Falah Dempo Barat	Desa Dempo Barat, Kecamatan Pasean	-6.91651	113.60963	7	
+Smks Analis Kesehatan Jember	Jalan Kaca Piring 23, Jember	-8.16688	113.68780	7	
+Smks Sriwedari	Jl. Bogor No.1, Malang Kota	-7.95851	112.62263	7	
+Smks Terpadu Wisma Wisnu	JAEMAN, Madiun	-7.55650	111.60361	7	
+Gerbang Masuk SMKS Minhajut Thulab Muncar	Jalan KH Abdul Manan KM2, Banyuwangi	-8.48703	114.33181	7	
+SMKS Muhammadiyah Jatiroto	Jl. Ranupakis No.01, RT.02/RW.16, Lumajang	-8.12383	113.36166	7	
+Smks Bina Karya Medika	Jalan D I Panjaitan 70, Ponorogo	-7.87783	111.48042	7	h
+Smks Nu Lamongan	Jalan Veteran 55, Lamongan	-7.12433	112.42212	7	
+Smks Kosgoro 1 Lawang	JL. MADUKORO NO.14 LAWANG, Malang	-7.66690	112.65691	7	
+Smks Miftahul Islam Kunir	JL. VETERAN BENTENGREJO, Lumajang	-8.22070	113.22671	7	
+Smks Jawahirul Ulum	Sidoarjo	-7.53759	112.66871	7	
+Smks Jawahirul Ulum	Sidoarjo	-7.54240	112.72031	7	
+Smks Manbaul Ulum	JL KH. ASKANDAR KM. 2 WRINGIN PUTIH KEC. MUNCAR, Banyuwangi	-8.46140	114.30270	7	
+Smks Trisakti Beji Bangil	Jalan Gajah Bendo 1, Pasuruan	-7.59557	112.76794	7	
+Smks Trisakti Beji Bangil	Jalan Gajah Bendo 1, Pasuruan	-7.59686	112.76848	7	
+Smks Modern Al-Rifa`Ie Gondanglegi	Jalan Raya Ketawang 2, Malang Kabupaten	-8.13901	112.64092	7	
+Smks Darul Ulum	Jalan Raya Kanor 12, Bojonegoro	-7.12470	112.09866	6	
+Smks Sumber Bunga	JL. PP. SUMBER BUNGA, Situbondo	-7.71290	114.09388	6	
+Smks Syekh Abdul Qodir Al Jailani	Probolinggo	-7.79070	113.28279	6	
+SMKS Assalam Bantur Malang	Jalan Raya Sukosari Rejoyoso, Malang	-8.22533	112.56732	6	
+Smks Pgri 1 Pasuruan	Pasuruan	-7.65260	112.92220	6	
+Smks Gajah Mungkur 1 Wuryantoro	Jalan Tangkil 36, Wonogiri	-7.89856	110.86223	6	
+Smks Islam Darut Tauhid Pagelaran	Malang Kabupaten	-8.17470	112.60220	6	
+Smks Annuqayah Guluk Guluk	PP. Annuqayah Guluk-Guluk, Sumenep	-7.06535	113.67239	6	
+SMKS Al Khidmah Ngronggot	Jl. A. Yani No.01, Nganjuk	-7.67427	112.05505	6	
+Smks Islam Ulul Albab	JL. SUNGAI BRANTAS NO.25, Nganjuk	-7.70210	112.07468	6	
+Smks Khozinatul Ulum Todanan	Jalan Raya Todanan 2, Blora	-6.94040	111.18363	6	
+Smks Maarif Nu Jatirejo	Jalan Jenderal Sudirman 56, Mojokerto Kabupaten	-7.58666	112.41676	6	
+Smks Muhammadiyah 2 Sragen	JL. RAYA TIMUR KM.3 SRAGEN	-7.41830	111.04122	6	
+Smks Farmasi Berlian Nusantara	Ds.MOJOPURO, Magetan	-7.66239	111.34071	6	
+SMKS Muhammadiyah 1 Somoroto	Jl. Diponegoro No.15, Ponorogo	-7.86945	111.46122	6	
+Smks Visi Global	Jl. Hasanudin no.10x Simbar - Tampo - Cluring, Banyuwangi	-8.45350	114.23383	6	
+Smks Darul Ulum Rebalas Grati	JL. RAYA KRAJAN DESA REBALAS KEC. GRATI KAB. PASURUAN	-7.74480	112.99699	6	
+SMKS Maarif Pandaan	Jl. Mangga II, Pasuruan	-7.63587	112.71205	6	
+Smks Darul Ulum Rebalas Grati	JL. RAYA KRAJAN DESA REBALAS KEC. GRATI KAB. PASURUAN, Gratitunon	-7.74336	112.99648	6	
+Smks Ahmad Yani Jabung	Jalan Budi Daya 2, Malang Kabupaten	-7.94612	112.73332	6	
+SMKs Wahana Karya Surabaya	Jl Mbah Wongso I, dk Karang Ploso Bangkingan Surabaya	-7.32392	112.66016	6	
+Smks Mahardika Karangploso	Jalan Panglima Besar Sudirman 77, Malang	-7.89596	112.59299	6	
+Smks Wira Maritim Surabaya	Jalan Manukan Tama 2, Surabaya	-7.27200	112.66489	6	
+SMKS Hidayatul Mubtadiin	Jember	-8.36429	113.65023	6	
+Smks Karya Bhakti Gresik	Gresik	-7.16010	112.62440	6	
+Smks Nu Al Hidayah	Jepara	-6.74970	110.85760	6	
+Smks Pgri Wonoasri	Madiun	-7.56120	111.65569	6	
+Smks Kesehatan Nurul Ummah Babat	Lamongan	-7.08710	112.21700	6	
+SMKS Bakti Ponorogo	Jalan Mayjen Sutoyo No.40, Ponorogo	-7.84894	111.47842	6	
+Smks Qomarul Hidayah 1	Jl. Trenggalek Ponorogo KM7 Gondang Tugu Trenggalek	-8.04471	111.65234	6	
+Smks Al Falah Pasean	RAYA DEMPO BARAT PASEAN, Pamekasan	-6.91680	113.60979	6	
+Smks Zainul Hasan	Jember	-8.27830	113.53629	6	
+SMKS Islam Panggul	Jl. Raya Panggul - Trenggalek	-8.23888	111.45614	6	
+Smks Pelita Bangsa Sumberlawang	PROYEK KEDUNGOMBO KM. 1, Sragen	-7.32752	110.85997	6	
+SMKS Katolik Santo Pius Blora	Jalan Ahmad Yani 15A, Blora	-6.96850	111.42281	6	
+Smks Tunas Bangsa Pare	Jalan Husni Thamrin 226, Kediri Kabupaten	-7.77252	112.18205	6	
+Smks Al Azhar	JL. DS.BLUURAN, Sampang	-7.04968	113.35105	6	
+Smks Prof Suryono	JL. MANGGIS 03 KARANG KATES, Malang Kabupaten	-8.15210	112.46091	6	
+Smks Prof Suryono	JL. MANGGIS 03 KARANG KATES, Malang Kabupaten	-8.15798	112.46870	6	
+Smks Nu Kedungtuban	Jalan Ngraho Ketuwan 10, Blora	-7.19730	111.50349	6	
+SMKS Al Muhajirin	PESAREAN BAWAH BUDURAN AROSBAYA, Bangkalan	-6.94888	112.85166	6	
+Smks Kesehatan Nurul Ummah Babat	Lamongan	-7.10110	112.20584	5	
+Smks Dr. Soebandi	Jalan Cendrawasih 2, Jember	-8.15540	113.69579	5	h
+Smks Sudirman 1 Wonogiri	Jalan Ade Irma Suryani 21, Wonogiri	-7.79376	110.91425	5	
+Smks Qomarul Hidayah 1	Jl. Trenggalek Ponorogo KM7 Gondang Tugu Trenggalek	-8.05090	111.65141	5	
+Smks Darussalam Blokagung	JL. PONPES DARUSSALAM BLOKAGUNG, Banyuwangi	-8.45000	114.09261	5	
+Smks Indo Baruna Surabaya	Jalan Rangkah 2 vi/55, Surabaya	-7.24705	112.76656	5	
+Smks Ikip Gedangan	Jalan Raya Sedati 6, Sidoarjo	-7.38784	112.74506	5	
+SMKS Wali Songo	Unnamed Road, Sampang	-7.15136	113.24178	5	
+SMKS Muhammadiyah 2 Brondong	Lamongan	-6.87659	112.29134	5	
+SMKS Ibnu Khaldun Al Hasyimi	Situbondo	-7.77331	113.71210	5	
+Smks Roudlotul Ulum Kromengan	Malang	-8.11710	112.48901	5	
+Smks Maarif Tanggulangin	Jalan Raya Ngaban 3, Sidoarjo	-7.50240	112.70956	5	
+Smks Islam Al Azhar Ledokombo	DUSUN KARANG BIREH, Ledokombo	-8.15500	113.95160	5	
+Smks Darul Falah	JL. MANGGA No. 5 SUKOREJO, Ponorogo	-7.82720	111.40340	5	
+Smks Tp 45 Negara	Jalan Merak 19, Jembrana	-8.33390	114.59051	5	
+Smks Ypm 11 Wonoayu	Sidoarjo	-7.43783	112.61738	5	
+Smks Ypm 11 Wonoayu	Sidoarjo	-7.42880	112.62711	5	
+Smks Veteran 1 Tulungagung	Tulungagung	-8.08330	111.89610	5	
+Smks Santika	DS BLEBOH RT 01 RW 01, Blora	-7.02227	111.61325	5	
+Smks Al Azhar	JL. DS.BLUURAN, Sampang	-7.05440	113.36839	5	
+Smks Darun Najah	KH. MUSTOFA NO. 5 RT.13 RW.3 PETAHUNAN SUMBERSUKO LUMAJANG	-8.13630	113.25211	5	
+Smks Santika	DS BLEBOH RT 01 RW 01, Blora	-7.02138	111.61916	5	
+Smks Dr. Soebandi	Jalan Cendrawasih 2, Jember	-8.15023	113.69608	5	h
+Smks Bezab	JL. K. ZAINAL ABIDIN JANTEH KWANYAR, Bangkalan	-7.14310	112.87711	5	
+Smks Darul Ulum Watesprojo	JL. RAYA MASJID BAITUL AMIN NO. 28, Lamongan	-7.44567	112.33990	5	
+Smks Darul Ulum Watesprojo	JL. RAYA MASJID BAITUL AMIN NO. 28, Lamongan	-7.39330	112.37421	5	
+Smks Kesehatan Widya Usadha Besuki	JL. RAYA BESUKI-SITUBONDO KM. 2 DEMUNG - SITUBONDO	-7.73330	113.70911	5	
+Smks Muhammadiyah 2 Kutorejo Mojokerto	Jalan Mayjen Haji Soemadi 88, Mojokerto Kabupaten	-7.56701	112.52486	5	
+Smks Darul Hikam Bantur	JL. SUKORAME 1, Malang Kabupaten	-8.33710	112.56470	5	
+Smks Miftahul Huda Sambungmacan, Sragen	JALAN PANGLE 1, DK. PANGLE, SAMBUNGMACAN, SAMBUNGMACAN, SRAG	-7.37970	111.11539	5	
+Smks Zainul Anwar	MASJID DARUNNAIM BATUR GADING, Pakuniran	-7.85780	113.50800	5	
+Smks Pgri Kasembon	JL. RAYA KEC.KASEMBON, Malang Kabupaten	-7.82440	112.37051	5	
+Smks Bezab	JL. K. ZAINAL ABIDIN JANTEH KWANYAR, Bangkalan	-7.15868	112.85508	5	
+Smks Al Hidayah Candipuro	Lumajang	-8.15120	113.08521	5	
+Smks Nu Darul Hikam Karanggeneng	JL. SULTAN HASANUDDIN NO 44 KARANGGENENG	-6.98980	112.32941	5	
+Smks Nu Mambaul Ulum Modo	Lamongan	-7.10324	112.16934	5	
+Smks Kusuma Bangsa	Jalan KH Ahmad Dahlan 21, Mojokerto	-7.49872	112.47623	5	
+Smks Nurul Hikmah	DESA BANCELOK, Jrengik	-7.12173	113.18179	5	
+Smks Nurul Hikmah	DESA BANCELOK, Sampang	-7.12290	113.17780	5	
+Smks Matholiul Anwar	PONDOK PESANTREN SEMBILANGAN - KRAMAT - BANGKALAN	-7.04880	112.70499	5	
+Smks Asyarifi Pandanwangi	Jl.Pondok Pesantren Asy-Syarifiy Pandanwangi-Tempeh-Lumajang	-8.23520	113.19640	5	
+Smks Al Ikhlas	BANYUMAS, KLAMPAR, Pamekasan	-7.12590	113.45750	5	
+Smks Merdeka Lawang	Jalan Dr Sutomo 23, Malang Kabupaten	-7.82902	112.69819	5	
+Smks Sabilil Muttaqin	JL. TANAH WULAN NO. 16, Sukowono	-8.02540	113.77190	5	
+Smks Al Hidayah	DS. TAMPUNGREJO, Puri	-7.57070	112.42821	5	
+Smks Wijaya Putra Surabaya	JL. RAYA BENOWO NO. 1-3 PAKAL, Surabaya	-7.24600	112.63149	5	
+Smks Dian Indonesia	Sidoarjo	-7.45660	112.69679	5	
+Smks Roudlotun Nasyiin	Jl. Pendidikan No.05, Mojokerto Kabupaten	-7.42946	112.37297	5	
+Smks Tunas Bangsa	MANGARAN, Jember	-8.23290	113.65961	5	
+Smks Muhammadiyah 2 Sukoharjo	JL. RAYA NGUTER, Sukoharjo	-7.73920	110.92020	5	
+Smks Nurul Iman	JL. Somber Senongan, Sumenep	-7.00905	113.77396	5	
+Smks Pgri 2 Geneng	JL. RAYA GENENG, Ngawi	-7.50215	111.42939	5	
+Smks Muhammadiyah Todanan	JL.RAYA TODANAN, Blora	-6.94170	111.17439	5	
+SMKS Ghaniyatul Ulum	Jl. Ponpes Nidhomiyyah No. 121 Lamparan, Kertosari, Pakusari	-8.17522	113.76145	5	
+Smks Bustanul Ulum	DS. SONOK	-7.09520	114.35220	5	
+SMKS Informatika Al Qalam	Jl. Raya Jukong Desa No.02, Bangkalan	-7.13049	112.75964	5	
+Smks Teknologi Pertanian Qodiriyah Sulaimaniyah Singosari	Kreweh-Gunungrejo-Singosari, Malang Kabupaten	-7.86660	112.63519	5	
+Smks Fauzul Hasan	JL. SMPN 2 TIRIS DESA PESAWAHAN RT01/02 TIRIS PROBOLINGGO	-7.89720	113.34660	5	
+Smks Kosgoro 3 Kedawung	JL. PENGKOK - MASARAN KM 0.5, PENGKOK, KEDAWUNG, SRAGEN	-7.49180	110.99660	5	
+Smks Nahdlatul Ulama	Jalan Pattimura 69, Tulungagung	-8.07708	111.89183	5	
+Smks Nahdlatul Ulama	Jalan Pattimura 69, Tulungagung	-8.07342	111.88844	5	
+Smks Kesehatan Mulia Husada	Sumenep	-7.01402	113.85897	5	
+Smks Kosgoro 3 Kedawung	JL. PENGKOK - MASARAN KM 0.5, PENGKOK, KEDAWUNG, SRAGEN	-7.49580	110.99784	5	
+Smks Hidayatul Mubtadien	Dsn. Kanjar Pangilen Ds. Pangilen, Sampang	-7.11320	113.23499	5	
+Smks Nurul Huda	JL. KH.ABD SYAKUR NO.07 GINGGING, Bluto	-7.07380	113.76820	5	

@@ -1,0 +1,7 @@
+Twins cell	Jl. Raya Desa Wonotirto, RT.02/RW.02, Blitar	-8.22913	112.16212	8	
+Wonotirto,blitar	ds.wonotirto kec.wonotirto kab.blitar	-8.23618	112.16467	7	
+TPU Pongkalan	Blitar	-8.23570	112.16469	5	
+Pondok Pesantren Al Kamal	Kunir, Wonotirto, Blitar	-8.23732	112.16417	4	
+Tirta Store Blitar	Dusun Krajan, RT.: 001/RW.:, Blitar	-8.22910	112.16264	4	
+Pondok Pesantren Darul Huda	Dsn Wonodadi 29, Wonodadi, Srengat, Wonotirto	-8.23658	112.16162	4	
+Berkah Wangi	Blitar	-8.23225	112.16199	4	

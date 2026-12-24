@@ -1,0 +1,3 @@
+UPT PSLU Magetan	Jl. Raya Panekan, Magetan	-7.64508	111.31536	9	
+PSLD UNESA	Gedung Pendidikan (Rektorat Unesa) lt. 1 Universitas Negeri 	-7.26530	112.74300	6	
+PSLD UNESA	Gedung Pendidikan (Rektorat Unesa) lt. 1 Universitas Negeri 	-7.30752	112.68114	5	

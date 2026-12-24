@@ -1,0 +1,1362 @@
+Apotik Pangestu	Jl. Gajah Mada No.79, Sidoarjo	-7.45570	112.71755	9	h
+Apotek Suhat 24	Jl. Soekarno Hatta No.66b, Malang	-7.93801	112.62553	9	h
+Apotek Mitra Medicare	Jl. Dharmahusada Utara Blok G-J No.36-38, Surabaya	-7.26461	112.77234	9	h
+Apotek SATU Farma	Jl. Kepiting No.7D, Banyuwangi	-8.23440	114.36338	9	h
+Apotek Mojogedang	Jln. Raya Mojogedang - Jamus, Dersono, RT.2/RW.4, Karanganyar	-7.56719	111.02591	9	h
+Apotek ABRA Farma	Perempatan Sukorejo Pule (Selatan Kartini) - Gandusari, Trenggalek	-8.13961	111.69031	9	h
+Apotek Plandi Jaya	Jl. Haji Ismail RT 001 RW 001 Dsn. Parimono, Ds, Jombang	-7.57122	112.24083	9	h
+Apotek Multazam	Jalan Raya Kejayan RT.01/RW.03, Pasuruan	-7.69568	112.87849	9	h
+Apotek Ghatotkacha	Jl. Cokroaminoto No.73, Madiun	-7.63415	111.51958	9	h
+Apotek IIK Bhakti Wiyata	Jl. KH Wachid Hasyim No.208, Kediri Kota	-7.82566	112.00569	9	h
+Apotek Stasiun	Jl. Mojopahit No.51C, RT.01/RW.04, Rembang	-6.70926	111.34158	9	h
+Apotek indolia farma	Sebelah Indomart, Jl. Jember-Banyuwangi	-8.33513	114.28347	9	h
+Apotek Gunung Anyar	Jl. Central Park Gn. Anyar Regency No.6 Blk AA, Surabaya	-7.34176	112.80180	9	h
+Apotek AIMEE	Jl. Let. Jen S. Parman No.158, Ponorogo	-7.84898	111.46810	9	h
+Apotek Kimia Farma Tropodo	Jl. Letjen Suprapto No.57, Sidoarjo	-7.35510	112.76585	9	h
+Apotek Sumber Anom	Jl. Jend A. Yani No.32 A, RT.023/RW.06, Kediri Kabupaten	-7.76568	112.19685	9	h
+Apotek Rafa Farma	Jalan Kedinding Lor 63, Surabaya	-7.22186	112.77245	9	h
+Apotek Nurmi	Jl. Raya Siwalanpanji No.59, Sidoarjo	-7.43361	112.73360	9	h
+Apotek Al Hikmah	Jalan Raya Dalean 23, Gresik	-7.25402	112.53854	9	h
+Apotek Sumber Anom Sambi	Jl. Raya Sambi No.79B, RT.04/RW.01, Kediri Kabupaten	-7.98549	112.03492	9	h
+Apotek Sehati	Jl Bangkingan Tanjung 34, Surabaya	-7.32404	112.65417	9	h
+Apotek Nusa Cendana Farma	Jl. Blora No.625, Tuban	-6.88876	111.65617	9	h
+Apotek K24	Jl. Dukuh Kupang Bar. XVI No.24, Surabaya	-7.28113	112.70930	9	h
+Apotek Takeran	Jalan Raya Takeran No. 416, Takeran, Magetan	-7.68309	111.47155	9	h
+Apotek Tiara	Jl. Raya Darmo Permai I No.4A, Surabaya	-7.28400	112.69357	9	h
+Apotek Geluran	Jl. Raya Geluran No.17a, Sidoarjo	-7.35722	112.69120	9	h
+Apotek Citarum	Jalan Citarum 15, Probolinggo	-7.75674	113.19543	9	h
+Apotekku Negara	Jl. Ngurah Rai No.22, Jembrana	-8.36079	114.62724	9	h
+Apotek Asia Baru	Jl. A. Yani No.61, Magetan	-7.65344	111.32559	9	h
+Apotek Lumajang Avina Farma	Jl. Raya Kebonsari Sumbersuko, Lumajang	-8.12410	113.22482	9	f
+Apotek Karunia Dadi (Pharmacy)	Jl. Randupitu-Gunung Gangsir No.62, Pasuruan	-7.58256	112.72485	9	h
+Sehat Medika Apotek Klinik Umum dan Kecantikan	Jl. Raya Sumokali No.5, Sidoarjo	-7.46744	112.70480	9	
+Apotek ashari farma tuban	Jalan Hayam Wuruk 374, Tuban	-6.90733	112.06419	9	h
+Apotek Al-Farma	Jl. Kolonel Sugiono No.08, Sidoarjo	-7.35098	112.75299	9	h
+Apotek Prayogi	Jl. Kalianyar No.62, Surabaya	-7.24858	112.74788	9	h
+Apotek Harapan	Jl. Ngurah Rai, Jembrana	-8.36108	114.63602	9	h
+Apotek Yoso Husodo	Jalan Ahmad Yani 63, Pacitan	-8.19643	111.09782	9	h
+Apotek Sumber Anom	Jl. Letjen Suprapto No.4, RT.001/RW.03, Nganjuk	-7.58950	112.10924	9	h
+Apotek Saras Rahayu	Jl. Sunan Kumbul No.12, Ponorogo	-7.97457	111.57407	9	h
+Apotek amalia sehat	ds.sidorejo RT01/02 kec.sedan,kab.rembang	-6.76677	111.56869	9	h
+Apollo Garage	Jl. KH. Wahid Hasyim No.84, Jombang	-7.54389	112.23708	9	
+Apotek Tower Farma	Jl. Banyu Urip No.62, Surabaya	-7.27307	112.72462	9	h
+Apotik Meliana	Jalan Kertajaya 137, Surabaya	-7.27866	112.75887	9	h
+Apollo Plaza Kota Pare	Jl. Pb. Sudirman No.30, Kediri Kabupaten	-7.76738	112.19311	9	
+Klinik dan Apotek Top Medika	Jl. Soekarno Hatta No.53, Pasuruan	-7.63784	112.90559	9	h
+Apotek Tukadaya	Jalan Raya Gilimanuk-Denpasar, Jembrana 82252, Indonesia	-8.19101	114.44299	9	h
+APOTEK Cahaya Farma	Jl. Kalimas No.33, Blitar	-8.09190	112.13498	9	h
+Apotek Sejati Tembok	Jalan Ki Hajar Dewantara 55, Pasuruan	-7.66757	112.90018	9	h
+Apotek Kebonsari	Jl. Pahlawan Tengah, Malang Kabupaten	-8.01616	112.75816	9	h
+Apotek Zafran	Jl. Raya Sukodadi, Lamongan	-7.03539	112.35043	9	h
+Apotek Rejeki Farma	Jalan Ahmad Yani 39, Klaten	-7.17114	111.89583	9	h
+Apotek Santika Farma	Jl. Sukorejo Danyang, Ponorogo	-7.82558	111.43204	9	h
+Apotek Bersama	Jl. Solo - Purwodadi No.KM 7, Grobogan	-7.14741	110.90220	9	h
+Apotek Setia	Jalan Adityawarman 43A, Jombang	-7.55154	112.23825	9	h
+Apotik Yap	Jl. Hayam Wuruk No.4, Pasuruan	-7.64722	112.90347	9	h
+Apotek Kimia Farma Krian	Jl. Raya Kemeraan No.71, Sidoarjo	-7.40433	112.58609	9	h
+Apotek Sambikerep	Jalan Sambikerep 23f, Surabaya	-7.27754	112.65202	9	h
+Apotek Widha Farma	Tulungagung	-8.07375	111.84542	9	h
+Apotek Wajak & Praktek dr.fitri	Jalan Sudirman 220, Malang Kabupaten	-8.10324	112.73433	9	h
+Apotek Gajah Mada	Jl. Gajahmada No.16, Kediri Kabupaten	-7.76191	112.19996	9	h
+Apotek natan farma	Jl. Bluto - Lenteng, Sumenep	-7.09963	113.79076	9	h
+Apotek Asna	Blora	-6.97113	111.42884	9	h
+Apotek kimia farma deltasari	Jalan Delta Sari Indah 11, Sidoarjo	-7.36460	112.73412	9	f
+Apotek Utama	Jalan Lidah Wetan Gang 6 36, Surabaya	-7.30511	112.66904	9	h
+Apotek Sumber Anom	Jl. A. Yani Lingkungan No.201, RT.002/RW.001, Nganjuk	-7.63717	112.01663	9	h
+Apotek K-24 Demak	Jl. Demak No.274, Surabaya	-7.24048	112.72078	9	h
+Apotek Jasem	Jl. Samanhudi No.85, Sidoarjo	-7.45960	112.72192	9	h
+Apotek Holistic Farma	Jl. Cengkeh No.63, Malang Kota	-7.94549	112.62086	9	h
+Apotek Kimia Farma 45 Darmo	Jl. Raya Darmo No.94, Surabaya	-7.28860	112.73888	9	h
+Apotek Kusuma Farma	Jalan danau beratan, Jembrana	-8.35796	114.63367	9	h
+Apotik Sejati	Jl. Merdeka Timur No.2-10, Malang Kota	-7.98354	112.63160	9	h
+Apotek Medika Petahunan	Jl. Gatot Subroto No.15, Pasuruan Kota	-7.64218	112.88083	9	h
+Klinik Apotek As-Sulaimaniyah	Jl. Gambir Kuning RT 005/RW 002 Gambir Kuning Kraton Kab. Pa	-7.70989	112.97691	9	h
+Apotek dewi kasih	Jl. Podang Indah Karangkembang, Lamongan	-7.11943	112.16432	9	h
+Apotek Medbox	Kahuripan Nirwana Village Ruko Monroe No.53, Sidoarjo	-7.43229	112.69269	9	h
+Apotik Tujuh	Jl. Raden Patah No.7, Sidoarjo	-7.45665	112.71783	9	h
+Apotek Umi	Jl. Karah Agung Raya No.18, Surabaya	-7.31279	112.71812	9	h
+Apotek Waung	Jl. Botolengket No.46, RT.18/RW.05, Kediri Kota	-7.81002	111.98988	9	h
+Klinik Insani & Apotek Insani Farma	Jl. Raya Pulorejo No.297, Mojokerto Kota	-7.46688	112.41592	9	
+Apotek Lintang Farma	Jl. Pacuan Kuda No.33, RT.1/RW.18, Surabaya	-7.25859	112.71758	9	h
+Apotek Pangsud	Jl. Panglima Sudirman No.68, Bojonegoro	-7.15182	111.87697	9	h
+Apotek Esge Tiga Tuban	Jl. Pramuka No.27, Tuban	-6.89621	112.04709	9	h
+Apotik Adi Amerta	Jalan Gondang Lengkong, Nganjuk	-7.53068	111.96783	9	
+Apotek Farmasi 99	Jl. Gajah Mada No.175, Jember	-8.17630	113.68401	9	h
+Viva Apotek Taruna Wage	Jln. Raya Taruna Jl. Margomulyo III No.217, Sidoarjo	-7.36822	112.70831	9	h
+Apotek Giri Husada	Jl. Pemuda I No.6, Wonogiri	-7.81392	110.92461	9	h
+Apotek Bengawan Solo	Jl. Tumenggung Suryo No.36, Malang Kota	-7.96425	112.64024	9	h
+apollo billiard and cafe	Jl. Raya Menur No.34F, Surabaya	-7.27699	112.76192	9	c
+Apotek K 24	Jl. Letjend Suprapto No.24, Tulungagung	-8.06495	111.90888	9	h
+Apotek Tri W	Jalan Hos. Cokroaminoto, Bangkalan	-7.03178	112.74060	9	h
+Apollo	Jl. Dhoho No.98-100, Kediri Kota	-7.81718	112.01314	9	
+Apotek DIPA Farma	Jl. Gentengan Barat No.04, Tulungagung	-8.10925	112.00853	9	h
+Apotek Pradhana	Jl. Rungkut Asri Tim. XVIII No.24, Surabaya	-7.33086	112.78789	9	h
+Apotek K 24 Pandugo	Jl. Raya Pandugo No.147A, Surabaya	-7.32027	112.79285	9	h
+Apotek Citra Medika	Jl. Gajah Mada No.55, Jember	-8.17265	113.69262	9	h
+Praktek Bersama Apotik Kimia Farma	Jalan Jawa 14, Madiun	-7.62319	111.52228	9	h
+Apotek Japan Farma	Jalan Raya R A Basuni 7a, Mojokerto	-7.47220	112.43401	9	h
+Apotek Wisnu Farma	Jl. Raya Ngantru No.59B, Tulungagung	-8.01450	111.92649	9	h
+Apotek Kimia Farma 24 Dharmawangsa	Jl. Dharmawangsa No.24, Surabaya	-7.26958	112.75626	9	h
+Apotek Zan N Zun	Apotek Zan N Zun Jalan Raya Pasirharji Sumberjo Talun Kec. T	-8.08088	112.25142	9	h
+Apotik Margi	Jl. Niaga No.36, Pamekasan	-7.16329	113.48470	9	h
+Apotek Cendana Pratama	Jalan Raya Tempeh Ruko Segitiga Emas No.15, Lumajang	-8.20804	113.17417	9	h
+Apotek Amar Farma	Jl. Tugu Pahlawan No.107, Jombang	-7.46181	112.34488	9	h
+Apotek Kimia Farma Magetan	Jalan Ahmad Yani 21, Magetan	-7.65395	111.32725	9	h
+Apotek Prima Siaga	Jl. Gajahmada No.11, Tuban	-6.90199	112.05468	9	h
+Nusantara Apotik	Jalan Undaan Kulon 109, Surabaya	-7.24901	112.74631	9	h
+Apotek Mahkota Agung	Jl. Dr. Sutomo No.41, Tuban	-6.89208	112.05179	9	h
+Apotek Cipta sehat	komplek ruko kebonsari residence, Jl. Letjen Sutoyo, Jember	-8.19148	113.70839	9	h
+Apotik Dewinta	Jl. Basuki Rahmat No.115, Jember	-8.19986	113.69930	9	h
+Apotek Sehat 48	Jl. Raya Jati No.05, Sidoarjo	-7.44617	112.69522	9	h
+Apotek Mutia Farma	Jl. Raya Magetan-Ponorogo Sukorejo	-7.84257	111.42307	9	h
+Asa Apotek	JL. Letjen, Jl. S. Parman No.69, Grobogan	-7.08307	110.91567	9	h
+Apotek Prima	Jl. KH. Wachid Hasyim No.47, Banyuwangi	-8.21643	114.37269	9	h
+Apotek Anggita II	Jl. Kepundung, Jembrana	-8.36504	114.62057	9	h
+Apotek K-24 Ngronggo Kediri	Jl. Kapten Tendean No.139, Kediri Kota	-7.84897	112.02994	9	h
+Apotek Seger 2	Jalan KH Wahid Hasyim, Jombang	-7.55613	112.23515	9	h
+Apotek Lumajang	Jalan Imam Suja'i No.11, Ditotrunan, Lumajang	-8.13715	113.22488	9	h
+Apotek Sam Loretaku	Jl. Kawi No.8B, Kediri Kota	-7.80706	112.00243	9	h
+Mie Sampurna Apong Gebang	Jalan Kaca Piring 46, Jember	-8.16676	113.68764	9	f
+Apotek Metro Farma	Jl. Undaan Wetan No.60A, Surabaya	-7.25001	112.74600	9	h
+Apotek Kimia Farma	Jl. Sukowati No.440A, Sragen	-7.42404	111.03163	9	h
+Apotek Panggung Farma	Jalan Mayjend Soepeno Ds. Sengkut Kec. Berbek, Nganjuk	-7.66059	111.87069	9	h
+Apotek Seger 1	Jalan KH Wahid Hasyim 24, Jombang	-7.53999	112.23768	9	h
+Apotek Sumber Rejeki	Jl. Dokter Wahidin Sudiro Husodo, Pasuruan	-7.66330	112.90027	9	h
+Apotek Cahaya Barokah Selorejo	Jalan Raya Selorejo 12, Jombang	-7.60240	112.31167	9	h
+Apotek Q24 Peterongan	Jl. Kol. H. Ismail, Jombang	-7.53815	112.27637	9	h
+Apotek Star Farma	Jl. Raya Rungkut Menanggal No.7 09 A, Surabaya	-7.33714	112.76853	9	h
+Apotek Anugerah Medica Group	Bluto Kel., Bluto, Sumenep, Indonesia	-7.10628	113.80927	9	h
+Apotek Klinik Satelit Kalimantan	Jl. Kalimantan No.33, Gresik	-7.13791	112.61687	9	h
+Apotek K-24 Betro	Jl. Garuda No.17, Sidoarjo	-7.38648	112.76105	9	h
+Apotik Sentral	Jalan HOS. Cokroaminoto No. 101, Jamsaren, Pesantren, Kediri Kota	-7.82302	112.02216	9	h
+Mie Sampurna Apong	Jl. Diponegoro, Jember	-8.17265	113.69751	9	f
+Apotik ASAHI Farma	Jl. Raya Sine Grasak Kulon, Sragen	-7.40566	111.11834	9	h
+Apollo Plafon PVC Bangil	jl. pandaan-bangil, Utara pom bensin sidowayah, kolursari, Pasuruan	-7.59381	112.78375	9	
+Apotek Jaten	Jl. Raya Solo-Tawangmangu KM.8,1, Karanganyar	-7.57734	110.89430	9	h
+Apotek muji Waras	Jl. Raya Kediri, Kediri Kabupaten	-7.98827	112.03635	9	h
+Apotek Anda	Wonogiri	-7.94864	111.05818	9	h
+Apotek Johar Medika	Jl. Gajah Mada No.152, Jember	-8.17648	113.68312	9	h
+Apotek Safari	Jalan Raya Puncak Cisarua, Bondowoso	-7.91420	113.82037	9	h
+Apotek Semeru	Jl. Semeru No.45, Malang Kota	-7.97335	112.62363	9	h
+Apotek Asia	Jl. Urip Sumoharjo No.86, Ponorogo	-7.86511	111.46729	9	h
+Apotek Sarana Husada	Jl. Raya Pakis Baru, RT.Manglu Rt01/RW.04, Wonogiri	-7.87443	111.25750	9	h
+Apotek K 24	Jl. Dr. Sutomo No.71A, Madiun	-7.62839	111.52364	9	h
+Apotek Wijaya Sehat	Jl. Masjid, RT.40/RW.05, Kediri Kabupaten	-7.79070	112.04155	9	h
+Apotek Geo Farma	Jl. Brigjend Katamso, Sidoarjo	-7.34967	112.75249	9	h
+Apotek Arma Farma	Dsn. Turen RT 02 RW 08 Cangkringmalang, Beji, Pasuruan	-7.57049	112.72317	9	h
+Apotek Tasia Farma	Jalan P. Kusuma Bangsa, Kediri Kota	-7.81671	112.02424	9	h
+Apotek Joyoboyo	Jl. Erlangga No.34, Kediri Kota	-7.81642	112.02246	9	h
+Apotek Tiara	Jl. Bukit Darmo Golf No.R-22, Surabaya	-7.29418	112.69725	9	h
+Apotek Migunani	Bongsri Mulyoharjo Pati	-6.72695	111.05190	9	h
+Apotek Sumber Anom	Jl. Kapuas No.85, RT.018/RW.04, Madiun	-7.64066	111.51856	9	h
+Apotek Abata	Jl. Pahlawan Ruko No.7, Tuban	-6.90455	112.07035	9	h
+Apotek Kita Negara	Jl. Wijaya Kusuma, Jembrana	-8.35514	114.62205	9	h
+Apotik Bineka Farma	Ngagel Jaya Selatan St No.135, Surabaya	-7.29356	112.75880	9	h
+apotik widya husada	Jl. Sudimoro No.16, Malang	-7.93828	112.63161	9	h
+Anugrah Apotik	Jl. Raya No.9, Magetan	-7.60085	111.44234	9	h
+Apotek K24 Manukan Tama	Jl. Manukan Tama No.149, Surabaya	-7.26524	112.66689	9	h
+Bethesda Apotik	Jalan Kapuas 49, Surabaya	-7.28889	112.73679	9	h
+Apotek Tangkil	Tangkil-Kedung Gupit, Sragen	-7.39990	111.01909	9	h
+Apotik Bunda	Jalan Rajawali 36, Jembrana	-8.35043	114.62673	9	h
+Apotek Viva Generik	Jl. Kabupaten No.2, Pasuruan	-7.71948	113.00958	9	h
+Apotek Kunir Sehat	Dsn. Cemandi RT.04 RW.02 Kec.Wonodadi, Blitar	-8.08508	112.01031	9	h
+Apotik Pajajaran	Jl. Pajajaran No.12, Malang Kota	-7.97564	112.63597	9	h
+Apotek Rizz Farma Gilimanuk	Jl. Raya Denpasar - Gilimanuk, Jembrana	-8.17879	114.43790	9	h
+Apotek Elok Farma	Jl. Raya Waduk Gondang, Lamongan	-7.17761	112.27244	9	h
+Kimia Farma 22 Apotek	Jalan Rungkut Madya 103, Surabaya	-7.33153	112.78040	9	h
+Apotik Kimia Farma Probollinggo	Probolinggo	-7.75737	113.22472	9	h
+Apotek Teratai	Jl. Jendral Ahmad Yani No.3, Lumajang	-8.12299	113.22775	9	h
+Apotek Okey Farma	Jl. Ngagel Rejo Kidul No.64, Surabaya	-7.29758	112.74820	9	h
+Apotek SAAFA	Ds. Melik 03/01 Parijatah Wetan, Banyuwangi	-8.35411	114.23827	9	h
+Apotek F21	Jl. Penanggungan No.121, Kediri Kota	-7.82552	111.99715	9	h
+Apotek Prabu	Jl. Wilis, Nganjuk	-7.61021	111.91194	9	h
+Apotek Oscar Group	Jalan Dharmawangsa 28, Surabaya	-7.26984	112.75633	9	h
+Cemara Farma Apotek	Jl. Cemara No.192, Blitar Kota	-8.11253	112.15571	9	h
+Apotek Parahita	Jl. Dharmawangsa No.66, Surabaya	-7.27124	112.75620	9	h
+Apotek Sha-Sha	Jl. Lukman Hakim No.99, Tuban	-6.90145	112.05913	9	h
+Apotek Al Mubarak	Blitar	-8.26463	112.03217	9	h
+Apotek K-24 Manyar Surabaya	Jl. Raya Manyar No.53 C, Surabaya	-7.29481	112.76250	9	h
+Mie Apong Sampurna	Jl. Hayam Wuruk, Jember	-8.18623	113.66222	9	f
+Apotek Klampis 9	Jl. Klampis Ngasem No.9, Surabaya	-7.28906	112.77398	9	h
+Apollo Motor	Kamera'an, Jl. Raya Kemeraan No.12, Sidoarjo	-7.40570	112.58522	9	
+Apotek K-24 Adipura	Jl. Diponegoro No.10, Bojonegoro	-7.15900	111.88197	9	h
+Klinik dan Apotik Isyfi	Jl. Veteran No.82, Lamongan	-7.12012	112.42225	9	h
+Blitar Apotek	Jl. Seruni No.43, Blitar	-8.10063	112.16729	9	h
+Apotek Rahmat Pati	Jalan Banyu Urip KM 1 Sukoharjo Rt 4 Rw 2 Margorejo Pati Jaw	-6.76831	111.00290	9	h
+Apotek Cendrawasih Situbondo	Jl. Diponegoro No.20, Situbondo	-7.70786	114.00704	9	h
+Apotek Narita	Jl. Arjuno No.34, Malang Kota	-7.97704	112.62763	9	h
+Apotek Netral 9	Ruko Blok A-A, JL Wonoasri, Madiun	-7.62622	111.54832	9	h
+Apotek Gibran Farma	Jl. Tropodo II Ruko Perum. Taman Wisata Tropodo Regency M-12, Sidoarjo	-7.36225	112.76173	9	h
+Podojodo Apotek	Jl. Rungkut Mutiara Kompleks Ruko Grand City Regency Blok A , Surabaya	-7.33180	112.77907	9	h
+Pirus Apothecary	Jalan Raya Jl. Manyar Jaya No.63, Surabaya	-7.29452	112.76900	9	h
+Apotek Kinasih	Boneng, Tulungagung	-8.04895	111.86645	9	h
+Apotek Farmata Magersari	Jl. Cempedak No.23, Mojokerto Kota	-7.46014	112.44332	9	h
+Apotek Rongolawe	Perbon Tuban Sub-District	-6.89448	112.05908	9	h
+Apotek Ngudi Sehat Slogohimo	Jl.Raya Slogohimo Wonogiri, timur Polsek Slogihimo	-7.81667	110.91701	9	h
+Apotek K-24	Jl. Gajah Mada No.174, Banyuwangi	-8.36344	114.15009	9	h
+Apotik Mata Kita	Jl. Perumahan Mojoroto Indah No.9 Blk E, Kediri Kota	-7.81003	112.00134	9	h
+Bromo Apotik	Jalan Raya Bromo 21, Probolinggo	-7.75741	113.17766	9	h
+Apoteka - Indonesia	Puri Gunung Anyar Regency 6, Surabaya	-7.34157	112.80056	9	h
+Satya Farma Apotik	Jalan Raya Diponegoro 91A, Surabaya	-7.28774	112.73479	9	h
+Apotik Damai	Jl. Arjuno No.12 - B, Surabaya	-7.25754	112.72724	9	h
+SPBU Pertamina Apollo	Jl. Raya Surabaya - Malang No.16, Pasuruan	-7.58268	112.69115	9	g
+Apotek Kimia Farma	Jl. Kh Mansyur No.42, Sumenep	-7.01029	113.87025	9	h
+Glory Apotik	Taman Gapura 1, Surabaya	-7.28479	112.65646	9	h
+Apotek Carangrejo	Jalan Dusun Carangrejo 3, Jombang	-7.49958	112.34155	9	h
+Apotek Medison Care	Jalan Mt. Haryono 52, Malang	-7.94500	112.61196	9	h
+Apotek Anugerah Sehat	Jalan Raya Batangan-Jaken 2, Pati	-6.71904	111.22812	9	h
+Apotek Nasrullah	No.Pertokoan, Jl. Raya Sambi, Kediri Kabupaten	-7.98240	112.03471	9	h
+Apotek Plangsalam	Unnamed Road, Karanganyar	-7.55973	111.03236	9	h
+Apotek Mediplus	Jl. Werkudoro I blok No.D-71, Sidoarjo	-7.46854	112.70811	9	h
+Apotek MK-19	Jl. Raya Ngadiluwih No.19, Kediri Kabupaten	-7.89239	111.99392	9	h
+Apotek Adibrata	Jalan Sukowati 22, Ngawi	-7.40690	111.45876	9	h
+Apotek Yuni Farma	Jl. Kenanga No.9, RT.06/RW.04, Sidoarjo	-7.38855	112.71838	9	h
+Apotek Nasa Farma	Jl. Mojopahit No.90, Sidoarjo	-7.46303	112.71709	9	h
+apotek diva lamongrejo	Jl. Lamongrejo No.30, Lamongan	-7.11974	112.41660	9	h
+Apotek Sumber Anom	Jl. Joyoboyo No.69, Kediri Kota	-7.82113	112.01888	9	h
+Apotek Gangsar Rezeki Barokah	Jalan Perumahan 1, Kediri	-7.83749	111.99563	9	h
+Apotik Praja Lamongan	Jl. Sunan Drajat No.34, Lamongan	-7.12369	112.41501	9	h
+Apotek Jaya Sehat	Jl. KH Agus Salim No.95, Tulungagung	-8.06053	111.90033	9	h
+Apotek Al Afiah	Jl. Raya Mangaran, Situbondo	-7.65727	114.04136	9	h
+Apotek Nurani	Jl. Jenderal Ahmad Yani No.25, Wonogiri	-7.80443	110.91669	9	h
+Apotek Sari Sehat	Jalan Diponegoro 20, Wonogiri	-7.81153	110.95335	9	h
+Apotek Bekti Waras	Jl. Raya Patok, Desa Sidorejo, Blitar	-7.98378	112.13349	9	h
+Apotek Kimia Farma Agus Salim	Jl. KH. Agus Salim No.45, Kediri Kota	-7.82729	112.00331	9	h
+AICIRO Apollo Supermall	Apollo Super Mall, Jl. Pangeran Diponegoro No.96 No. 3, Tulungagung	-8.06836	111.90147	9	f
+Apotik Wijaya Ambulu	Jl. Diponegoro No.25, Jember	-8.34635	113.60481	9	h
+Apotik Dwi Makmur	Jl. Setiabudi C No.13, Sidoarjo	-7.41082	112.58311	9	h
+Apotek Batu Sehat	Jl. Brantas No.24, Batu	-7.86844	112.52473	9	h
+Apotek Shen Jaya	Jl. Raya Donomulyo No.63, Malang Kabupaten	-8.28520	112.42764	9	h
+Apotek Sari Asih	Jl. Teuku Umar No.30, Tulungagung	-8.06480	111.89848	9	h
+Apotik Hayunanto	Jl. Urip Sumoharjo No.11A, Jombang	-7.54442	112.23643	9	h
+Apotek Central Sehat	Jl. Pati-Kayen No.KM.14	-6.87263	110.99691	9	h
+Apotek Enggal Saras	Jl. Diponegoro no 77, Jatirejo RT 02 RW 09, Wonogiri	-7.81178	110.94102	9	h
+Apotek Adhita	Jl. Raya Kalisetail No.263, Banyuwangi	-8.30316	114.13976	9	h
+Apotek Setyawan	Jl. Hos Cokroaminoto No.56, Probolinggo	-7.75776	113.21466	9	h
+Apotek Putri Airlangga	Jl. Simo Rejo Sari B No.19, Surabaya	-7.25531	112.70709	9	h
+Apotek Revan Farma	Jl. Hasanudin No.11, Banyuwangi	-8.36435	114.15690	9	h
+Apotek 99	Jalan Cemara 99, Blitar Kota	-8.10697	112.15797	9	h
+Apotek Tiara Citra Raya	Ruko G-Walk Shophouse Blok W2, Jl. Niaga Gapura No.17A, Surabaya	-7.28511	112.65670	9	h
+Apotik Sumber Sehat	Jl. Darmo Indah Tim. No.G - 64, Surabaya	-7.26381	112.68417	9	h
+Apotek Enggal Farma Mojokerto	Jalan Raya Meri 181, Mojokerto	-7.48882	112.41846	9	h
+Kimia Farma 25 Apotek	Jl. Raya Darmo No.2-4, Surabaya	-7.27757	112.74092	9	h
+Apotik Mataram Segar	Jalan Danau Toba Ruko Blok B No.16, Malang Kota	-7.98063	112.65625	9	h
+Apotek Antasari	Jl. Pangeran Antasari No.8-10, Tulungagung	-8.06513	111.90458	9	h
+Apotek Sami Sehat	Jl. Gajah Mada No.116C, Madiun Kota	-7.62792	111.51139	9	h
+Apotek Rafansyah Farma	Jalan Untung Suropati 5, Bojonegoro	-7.15985	111.88148	9	h
+Apotek Rosella	Jl. Raya Ngawi - Caruban	-7.44235	111.54879	9	h
+Apotik Semesta Group	Jl. KH Shiddiq No.53, Jember	-8.17760	113.69337	9	h
+Apotek Ula Farma	Jl. Raya Mojopetung, RT.10/RW.04, Gresik	-6.97704	112.47096	9	h
+Apotek Indah Farma	Jl. Kupang Indah XIX No.33, Surabaya	-7.28314	112.70097	9	h
+Apotek Bening	Jl. Yos Sudarso, Karanganyar	-7.60442	110.97385	9	h
+Apotek Sehat Jaya Dan Klinik Herbal	Jalan Raya Purwodadi-Blora, Grobogan	-7.08653	111.00742	9	s
+Apotek Insan Farma Sehat	Ruko Graha kota blok BB No.08, Sidoarjo	-7.45232	112.68121	9	h
+Apotek Shelomita	Jl. D.I. Panjaitan No.74, Probolinggo	-7.74402	113.21030	9	h
+Serayu Apotek	Jalan Serayu 65, Madiun	-7.64570	111.51859	9	h
+Apotek Deksiana	Jalan Raya Kabuh-Tapen, Jombang	-7.39858	112.21774	9	h
+Apotek Kedungsoko	Jl. Raya Kedungsoko No.214, Tulungagung	-8.08126	111.87890	9	h
+Apotik dan Klinik Hutama Pharma	Jl. Gajah Mada No.35, Sidoarjo	-7.45326	112.71761	9	
+Apotek Shinta	Jl. Jember-Banyuwangi	-8.36902	114.28627	9	h
+Apotek Sumber Pucung	Jl. Jend. Sudirman No.176, Malang Kabupaten	-8.15681	112.47521	9	h
+Apotek Kimia Farma 35 Ngangel	Ngagel Jaya Selatan St No.109, Surabaya	-7.29348	112.75690	9	h
+Apotek Sriwijaya	Jl. Ngurah Rai, Jembrana	-8.36090	114.63016	9	h
+Apotek Mahira Farma	Dsn. Palulo, RT. 2/RW. 10, Nglegok, Blitar, Jawa Timur	-8.10050	112.16299	9	h
+Apotek Mato	Jalan D. I. Panjaitan No.64, Grobogan	-7.08658	110.91971	9	h
+Apotek Jaya Farma Tuban	jl. raya bektiharjo no 45 Semanding Tuban	-6.95690	112.10126	9	h
+Apotek Zafira Farma	Jl. Brigif, RT.3/RW.19, Sukoharjo	-7.57407	110.86178	9	h
+Apotek Kimia Farma Jaten	Jl. Solo-Tawangmangu km. 7, Jetak, Dagen, Jaten, Karanganyar	-7.57502	110.88752	9	h
+Apotek Della Mulya	Jl. Ahmad Yani No.130, Malang Kabupaten	-8.30189	112.49711	9	h
+Apotek PAS 24 Jam Ponorogo	Jl. Ir. H Juanda No.171, Ponorogo	-7.87114	111.48573	9	h
+Apotek K24 Sananwetan	Jl. Kalimantan No.57, Blitar Kota	-8.10453	112.18082	9	h
+Apotek Apta Farma	Sridadi Pamotan, Jl. Pamotan Sebelah Timur BRI 01/13, Rembang	-6.76255	111.48910	9	h
+Apotek Salma Farma	Jl. Jojoran I No.67, Surabaya	-7.27270	112.76614	9	h
+Apotek Pahala	Jl. Taman Pd. Jati C No.2 Blok C, Sidoarjo	-7.36824	112.69548	9	h
+Waras Apotek	Jalan Kartini 20, Grobogan	-7.08456	110.91737	9	h
+Apotek Bangun Sari	Jl. Yos Sudarso No.36, RT.04/RW.06, Pacitan	-8.19606	111.08428	9	h
+Apotek Sinar Farma	Jl. Pajeksan No.16, Pati	-6.71724	111.14733	9	h
+Apotek Aldifa Bangkalan	Jalan Letnan Ramli, Bangkalan	-7.02885	112.75330	9	h
+Apotek queen farma	Kutukan Etan Sendangrejo Baturetno, Wonogiri	-7.95068	110.93090	9	h
+Apotek Royal	Jalan Raya Wiguna A. No.8, Surabaya	-7.33387	112.79971	9	h
+Apotek Ranu Grati	Jl. Ranugrati No.31, Malang Kota	-7.97930	112.65031	9	h
+Omah Apoeng	Jl. Lkr. Kota, Wonogiri	-7.79517	110.89777	9	c
+Apotek Inas Farma	Jl. Kabupaten No.4, Pamekasan	-7.15868	113.47758	9	h
+Apotik dan Optik Al-Hafiy	Jl. Brawijaya No.9, Mojokerto Kabupaten	-7.55288	112.38139	9	h
+Klinik Pratama dan Apotik Buah Hati	Jalan Raya Juwana-Rembang, Pati	-6.70969	111.21007	9	
+Apotek Ameena Farma	Dsn. Tumbuk, Jl. Raya Karangkuten, RT.1/RW.4, Mojokerto Kabupaten	-7.60675	112.46066	9	h
+Apotik Gunung Agung	Jl. Untung Suropati No.76, Kediri Kota	-7.81618	112.01439	9	h
+Apotek Mahardika	Demangan No.rt 18, Sragen	-7.33199	110.86161	9	h
+Apotek Sarpuri	Jl. Kol. Sunandar, Pati	-6.74569	111.02724	9	h
+Apotek K24	Jl. Banyuwangi	-8.43912	114.18543	9	h
+Viva Apotek Randu Indah	Jl. Randu Indah No.1, RT.014/RW.10, Surabaya	-7.22737	112.76363	9	h
+Apotik Nafisah Sumorame	Jl. Mutiara Citra Asri Jl. Raya Sumorame No.E-1/01, Sidoarjo	-7.49322	112.70452	9	h
+APOTEK NDC Farma	Jln Danau Sentani raya H1B, 40, RW.kav3, Malang Kota	-7.97749	112.66442	9	h
+Apotek R3 Farma 2	Jl. Suropati Raya No.115b, Malang Kabupaten	-8.07881	112.64628	9	h
+Apotek Gayatri Bringin Bendo	Ruko, Jl. Citra Harmoni No.14 Blk KG, Sidoarjo	-7.37250	112.64973	9	h
+Apotek Jepon	Jalan Raya 39, Blora	-6.97416	111.47736	9	h
+Apotek Libra I	Arief Rahman Hakim No.67, Surabaya	-7.28945	112.77722	9	h
+Apotek Rian Jaya	Jl. Mayjen H. Soemadi No.163, Mojokerto Kabupaten	-7.56745	112.51033	9	h
+Apotek Ima	Jl. Jend. A. Yani No.24, Banyuwangi	-8.21693	114.36967	9	h
+Apotek Sumber Jaya Medika	Jl. Pemuda No.248, Pati	-6.75432	111.04481	9	h
+Agung Farma Apotik	Jl. Pandegiling No.177i, Surabaya	-7.27527	112.73180	9	h
+Apotek Nahda Farma	Jl. Randu No.2, Surabaya	-7.23141	112.76455	9	h
+Indria Apotik	Jalan Dr Cipto 129, Bojonegoro	-7.15744	111.88791	9	h
+Apotek K-24 Margomulyo	Jl. Panglima Besar Sudirman No.26, Ngawi	-7.41036	111.44182	9	h
+Apotek Safa Marwa	Jl. Wali Songo No.73, Ponorogo	-7.91665	111.47417	9	h
+Apotek K24 Raya Burneh	Jl. Kusuma Bangsa No.76, Bangkalan	-7.05042	112.78430	9	h
+Apotek Waluyo Gung	Jl. Bedadung No.1, Jember	-8.16694	113.70480	9	h
+Apotek Hardian	Jl. Manggis No.42, Magetan	-7.65606	111.32212	9	h
+Apotek Gelis Sehat	Jl. Raya Merakurak - Tuban No.16	-6.87772	111.98683	9	h
+Apotek Anggun	Jl. Raya Suko No.92, Sidoarjo	-7.44582	112.67944	9	h
+Apotik Herbal.id	Jalan Kejawan Putih Bma 5, Surabaya	-7.28375	112.80186	9	h
+Apotek Centro Farma	Jl. Klampis Semolo No.12 B, Surabaya	-7.29738	112.77950	9	h
+Apotek Rezky Farma	Jl. Ash Ngari No.2, Blitar	-8.07594	112.22903	9	h
+Apotek Jaya Medika	Jl. W.R. Supratman No.102, Pati	-6.71390	111.14573	9	h
+Apotik Pelita	Jalan Hayam Wuruk 40, Grobogan	-7.09534	110.91727	9	h
+Apotek Jamus	Jalan Batujamus, Sragen	-7.53705	111.04663	9	h
+Fega Farma Apotek	Jl. Raya Sugio - Baturono, Lamongan	-7.13880	112.33813	9	h
+Apotek K-24	Jalan Rungkut Madya 127, Surabaya	-7.33119	112.77678	9	h
+Apotek PAMBON	Jl. Pambon No.250, Lamongan	-6.89841	112.23634	9	h
+Apotek CIKAL	Jl. Ketintang Baru No.14 B, Surabaya	-7.31868	112.73140	9	h
+Apotek Faradina	Jl. Teuku Umar No.79A, Bojonegoro	-7.15259	111.88750	9	h
+Apotek Derma Husada	Jl. Kolonel Marhadi No.12, Madiun Kota	-7.62980	111.51554	9	h
+Apotek Azifah	Jl. Bulak Banteng Baru No.85, Surabaya	-7.21549	112.76028	9	
+Apotek Tlanak	Jl. Ahmad Yani No.6, Lamongan	-7.16803	112.19771	9	h
+Apotek Bintang Farma	jln. raya pasar tapen no 15 kudu jombang	-7.44144	112.24783	9	h
+Apotek Farmasiana	Kediri Kabupaten	-7.79868	112.04647	9	h
+Apotek Bunda Kita	Jl. Trunojoyo, Bangkalan	-7.02979	112.75378	9	h
+Apotek K-24 Menanggal	Jalan Cipta menanggal IV D-1, Sidoarjo	-7.35319	112.71917	9	h
+Apotek & Klinik Sejati "55"	Jalan Lombok 51, Pasuruan	-7.63751	112.90788	9	
+apotek cakra Farma	Jl. Yos Sudarso No.11, Jembrana	-8.35822	114.62286	9	h
+Apotek Kimia Farma Mawar	Jalan Mawar, Blitar	-8.10164	112.15662	9	h
+Apotek Basuki Rahmad	Jl. Basuki Rahmat No.Ruko 3, Bojonegoro	-7.15944	111.89157	9	h
+apotik farmasi 1	Pamekasan	-7.16088	113.48164	9	h
+Apotek Subur Jaya Farma	Jl. Raya Asembagus No.66, Situbondo	-7.74984	114.22260	9	h
+Apotek Srikandi	Jl. Wijaya Kusuma No.26, Jembrana	-8.35519	114.62209	9	h
+Apotek Sumekar Baru	Jalan KHA Sajad 173, Sumenep	-7.01011	113.85810	9	
+Apotek Cerelia	Jl. Khm. Kholil, Bangkalan	-7.03188	112.74545	9	h
+Apotik Bhakti	Jl. Mojopitu, Pati	-6.75639	111.03257	9	h
+Apotek Galaxy Group 24 Cabang Ambulu	Jl. Manggar No.34, Jember	-8.34719	113.60435	9	h
+Sosiana Apotik	Jalan Manyar Kertoarjo 98, Surabaya	-7.28059	112.77016	9	h
+Apotek Sukacita	Jalan Kolonel Sugiono 40, Malang	-8.00806	112.63062	9	h
+Apotek Hexana	jalan raya karangan, donowarih, Karangploso, Malang	-7.87478	112.57523	9	h
+Apotek Maospati	Jl. Barat No.242, Magetan	-7.59829	111.43573	9	h
+Apotek Mitra Jasmin	Jl. Ruko Jl. Villa Jasmine 3 No.11 Blk A, Sidoarjo	-7.44491	112.67329	9	h
+Apotek Nissa Klinik Utama	Nissa Klinik Utama Jalan Lawu Tegalgede Kec. Karanganyar	-7.59815	110.95512	9	h
+Apotik Mutiara Bunda	Jalan Ciujung 19, Malang	-7.95363	112.64078	9	h
+Apotek K-24 Gajayana	Jl. Gajayana No.20, Malang Kota	-7.94869	112.60892	9	h
+Apotek Arofa	Jl. Trunojoyo No.130, Pamekasan	-7.16643	113.48119	9	h
+Apotek Nusa	Jl. Rajekwesi No.47, Bojonegoro	-7.16151	111.87045	9	h
+Apotek Mega Farma	Jl. Kapas Krampung No.69 B, Surabaya	-7.24957	112.76212	9	h
+Apotek Setia Sehat	Jl. Mayor Achmadi, RT.2 RW5/RW.5, Sukoharjo	-7.60986	110.87454	9	h
+Apotek Patilugu	Jl. Kota Blater, karang templek, patilugu, Jember	-8.34945	113.61359	9	h
+Alqi Apotik	Jl. Tanah Merah Utara No.144, Surabaya	-7.22279	112.76850	9	h
+Apotek Ainy Farma	Jalan Raya Waru 10, Pamekasan	-6.94939	113.54594	9	h
+Apotek TATA Sukosewu	Jl. Raya Sukosewu, Bojonegoro	-7.25982	111.92393	9	h
+Apotek Novi Farma	Jl. Sumoroto Jalan Krajan, Ponorogo	-7.89881	111.40771	9	h
+Apotek Maya Farma	Jl. Raya Ketapang - Sampang	-6.94238	113.27644	9	h
+Apotek Sulfa Sulfida	Jl. Kusuma Bangsa Gg. Beringin III No.5, Lamongan	-7.11316	112.40615	9	h
+Apotek Persada	Jl. A.Yani Timur No.1, Kediri Kabupaten	-7.76861	112.19660	9	h
+Kimia Farma Apotik	Jalan I Gusti Ngurah Rai 30, Malang	-7.96380	112.62538	9	h
+Apotek Live Medika	Jl. Abdul Rahman No.1, Batu	-7.87237	112.52298	8	h
+Apotek Novi Farma Madiun	Jl. Argo Wilis, Madiun	-7.70829	111.55408	8	h
+Apotek Pemuda 25	Jl. Pemuda No.21, Kediri	-7.81389	112.02040	8	h
+Apotek Gambiran	Jl. Ry Sukowati, Sragen	-7.43223	110.99953	8	h
+Herbal Apotika	Jl. Kunjang - Badas, Kediri Kabupaten	-7.70362	112.20872	8	h
+Apotek PAL Sidorejo	Jl. Raya Tlogosari, Malang Kabupaten	-8.22734	112.83465	8	h
+Apotek Nayla Farma	Ngetal Pogalan, Trenggalek	-8.09501	111.73371	8	h
+Apotek Rahmah Medika	Jl. Raya Made No.110, Lamongan	-7.11586	112.38900	8	h
+Apotek Bianta	Ruko Graha Niaga Citra, Jl. Jagalan Tengah Krian, Sidoarjo	-7.40745	112.58455	8	h
+Kedaimaian Apollo	Jalan Sukci RT.1/RW.-4, Pasuruan	-7.57781	112.68682	8	f
+Toko Batik Apollo	Jalan Trunojoyo Karangrawa Bangselok Kotasumenep	-7.01169	113.85880	8	
+Apotek Wonorejo	Jl. Mayor Achmadi, Sragen	-7.47886	110.87633	8	h
+Apotek Pemuda	Jl. Pemuda No.58, Rembang	-6.71532	111.34415	8	h
+Apotek Randegan Farma	Jalan Raya Randegan Dsn Sumberan RT/RW 02/02 Sebelah timur p, Mojokerto Kabupaten	-7.32644	112.47756	8	h
+Apotek Wangi Farma	Jl. KA.Petung, Pacitan	-8.19831	111.11660	8	h
+Apotek Satria Farma	Jl. Mantup, Lamongan	-7.32902	112.36165	8	h
+Apotek Ndaru Husada Farma	Jl. Gajah Mada No.1 Blok A, RT.006/RW.003, Mojokerto Kabupaten	-7.51423	112.55545	8	h
+Apotek Estu	Jl. Mliwis No.12, Blora	-6.96507	111.43095	8	h
+Apotek Esa Farma	Jalan Raya Sukomanunggal Jaya 22, Surabaya	-7.27446	112.69868	8	h
+Citra Hati Apotek	Jl. Raya Brangkal No.829, Mojokerto Kabupaten	-7.52526	112.41340	8	h
+Apotik Bawean	Jl. Bawean No.8, RW.04, Surabaya	-7.27747	112.74618	8	h
+Apotek Kamulan Sehat	Jl. Raya Kamulan - Durenan, Trenggalek	-8.10015	111.81832	8	h
+Apotek Arindra	Jl. Kariyo Tamat, Sukoharjo	-7.68152	110.87850	8	h
+Apotek Adia Farma	Jl. Km.2, Wonogiri	-7.94828	111.05269	8	h
+Apotek Alfandi	Jl. Sumedang No.316, Malang Kabupaten	-8.13590	112.56654	8	h
+Apotek 75	Jl. Jatisari Besar, Sidoarjo	-7.35935	112.71827	8	h
+Apotek Viva Generik	Jalan Hos Cokroaminoto 30 RT.06/RW.01, Kudus	-6.80711	110.85566	8	h
+Munggu Farma Apotek	JL. Munggugiyanti, No. 30A, Benjeng, Gresik	-7.26435	112.48741	8	h
+Apotek medika farma	Karangketug Gadingrejo, Pasuruan	-7.62944	112.87849	8	h
+Apotek Kimia Farma Pepelegi	Jl. Jatisari Besar, Ruko Pepiland, Sidoarjo	-7.35910	112.71896	8	h
+Apotek Bhumyamca	Jalan Tambak Rejo 114, Surabaya	-7.24395	112.75906	8	h
+Apotek Menteng Sehat	Jl. Pelayaran, Gresik	-7.38173	112.58568	8	h
+Apotek Rizky	Jalan Doktor Sutomo 5, Ponorogo	-7.86609	111.46725	8	h
+Apotek Bepia Farma	Jl. Pahlawan Raya No.5, Trenggalek	-8.07715	111.70603	8	h
+Apotek Carmelita	Jalan P. Kusuma Bangsa, Kediri	-7.81650	112.02280	8	h
+Apotik Sirnoboyo	Jl. Ki Ageng Petung No.66, Pacitan	-8.20286	111.11508	8	h
+Apotik Senenan	Kemayoran Bangkalan	-7.04105	112.73959	8	h
+Apotik Agatha Farma	Nguntoronadi Tirtomoyo, Wonogiri	-7.94540	111.03783	8	h
+Apotek X BATU	Jl. Panglima Sudirman No.36, Batu	-7.86945	112.52229	8	h
+Apotik Narila Farma	Jl. Raya Belung No.13, Malang Kabupaten	-8.03124	112.76764	8	h
+Apotek Faradist	Jl. Gotong Royong, Lamongan	-7.10491	112.16792	8	h
+Apotik Purnama	Jalan Nias, Indonesia, Surabaya	-7.27664	112.75018	8	h
+Apotek Trans Farma	Jl. Siwalankerto No.60, Surabaya	-7.33854	112.73258	8	h
+Apotek Clavinova	Jl. Raya Sumbermanjing Kulon No.63, Malang Kabupaten	-8.30054	112.49654	8	h
+Apotek Bina Sehat	Jl. Raya Jabon No.km.6, Mojokerto Kabupaten	-7.49517	112.46085	8	h
+Apotek Dhamar Setia	Jl. Ahmad Dahlan No.94, Kediri Kota	-7.79853	112.00229	8	h
+Apotek Jamal	Pasar Kalipahit, Banyuwangi	-8.54796	114.31929	8	h
+Apotek Grati Farma	Jl. Raya Grati No.06, Pasuruan Kabupaten	-7.71637	112.99931	8	h
+Apotek Ketanon	Dusun Gempolan Ketanon Kedungwaru, Tulungagung	-8.03897	111.90822	8	h
+Apotek Padjadjaran Sehat	National Rte 3, Trenggalek	-8.10712	111.81820	8	h
+Apotek Suryana	Jl. Raya Sampung Dkh Sampung Lor No.RT.05/01, Ponorogo	-7.80071	111.36435	8	h
+Apotek Nugroho Farma	Jl. Simo Kwagean No.30A, Surabaya	-7.26543	112.71735	8	h
+Apotek K24 Kapas Krampung	Jalan Kapas Krampung 220, Surabaya	-7.24943	112.76170	8	h
+Apotek Husada	Jl. Banyuono 1 No.28, RT.01/RW.16, Grobogan	-7.08575	110.91368	8	h
+Apotek Kemuning Sehat	Pertokoan Sentar Blok A No 36, Sidoarjo	-7.44128	112.52225	8	h
+Apotik KPN RSUD Pacitan	JL Mayor Jenderal Panjaitan No.26, Pacitan	-8.19636	111.10011	8	h
+Apotek Dadi Sehat	Jalan Ahmad Yani No.90A RT. 05 RW. 04, RW.Lingk. Paaraman, Situbondo	-7.70526	114.00808	8	h
+Apotek Syafa Farma	Ariyana Residence R1, RT.03/RW.04, Lumajang	-8.13816	113.14664	8	h
+Apotik Gading Farma	Jalan Raya Kediri Warujayeng, Prambon, Ngetrep, Kurungrejo, Nganjuk	-7.69489	112.01809	8	h
+Apotek Anugerah	Jl. Masjid No.22, Mojokerto Kabupaten	-7.51985	112.55861	8	h
+Apotek Prima Anugerah	Jl. Raya Tandes Lor No.113, Surabaya	-7.25976	112.68790	8	h
+Joko Tole Apotik	Jalan Dharmawangsa 26, Surabaya	-7.26990	112.75625	8	h
+Apotek Arafah	Jl. Lawu No.237A, Karanganyar	-7.59831	110.95681	8	h
+Apotek Vika	Jl. R. A. Kartini No.19, Pati	-6.75051	111.04048	8	h
+Apotek Aribel	Jl. Irian Jaya, Jombang	-7.59936	112.23632	8	h
+Apotek Cincin	Jl. Joyoboyo No.52, Sidoarjo	-7.35683	112.72012	8	h
+Apotek Kedungwaras BPJS Kesehatan	Jalan WR. Supratman 33, Bojonegoro	-7.15205	111.88982	8	h
+Apotek Tjie Putra	Jl. Manukan Tama No.A2/1, Surabaya	-7.25981	112.66747	8	h
+Apotek Tunggal	Jl. Veteran No.120, Bojonegoro	-7.15583	111.90005	8	h
+Apotik Saputra	Jalan Raya Gondang 100, Sragen	-7.40501	111.11495	8	h
+Apotek Tirta Farma	Jl. Mayor Sujadi, Tulungagung	-8.07859	111.92599	8	h
+Apotek Masaran	Jl. Raya Sragen - Solo	-7.46836	110.93387	8	h
+Apotik Lia Farma	Jl. Ngingas Sel. No.51, Sidoarjo	-7.35680	112.74622	8	h
+Apotek Viva Generik Klakah Rejo	Jalan Raya Klakah Rejo R/3, Surabaya	-7.25297	112.64954	8	h
+Apotek Dian Farma	Jend Urip Sumoharjo No.80, Wlingi, Blitar	-8.08247	112.32348	8	h
+Apotek Setia Husada	Jl. Raya Ganding Sumenep No.7	-7.03761	113.77600	8	h
+Apotek Sehat	Jl. Panglima Sudirman No.52, Batu	-7.86917	112.52147	8	h
+Apotek Median Farma	Jalan Peltu Jl. Raya Puger, Jember	-8.37057	113.47556	8	h
+Apotek Jodo Putera	Jl. A.Yani No.125, Jombang	-7.53786	112.23333	8	h
+Apotik Wijaya	Jalan Panglima Sudirman 5, Nganjuk	-7.59919	111.90074	8	h
+Apotek Willis Farma	Jalan Kartini. No.43, Kedungringin, RT.1/RW.12, Wonogiri	-7.81903	110.92380	8	h
+Apotek Sirnoboyo	Jalan KA Petung 51, Pacitan	-8.20000	111.11700	8	h
+Apotik Balok Farma	Jl. Situbondo - Banyuwangi	-7.74993	114.21476	8	h
+Apotek Semampir Jaya	Jl. Semampir Tengah No.62, Surabaya	-7.30764	112.77855	8	h
+Apotek Rahayu	Jl. Jaksa Agung Suprapto No.1, Ponorogo	-7.87011	111.46326	8	h
+Apotek Nor Farma	Pangean Maduran, Lamongan	-7.01857	112.28099	8	h
+Apotek Fia Farma	Jl. Raya Kenongo, RT.03/RW.01, Sidoarjo	-7.48418	112.65138	8	h
+Eka Darma Apotik	JL. KHM Mansyur No.72, Sumenep	-7.01229	113.87318	8	h
+Apotek Puji Asih	Dobangsan Ngantru Trenggalek	-8.06117	111.70752	8	h
+Apotek E32	Jl. Raya Garum No.14, Blitar	-8.07230	112.21855	8	h
+Apotek Sugihwaras	Jalan Raya, Bojonegoro	-7.29563	111.95452	8	h
+Apotek Timi Farma	jalan jaya sakti, Jembrana	-8.27399	114.49812	8	h
+Apotik Dr Cipto	Jl. Dr. Cipto, Malang Kota	-7.96765	112.63412	8	h
+Apotek AdiJaya Farma	Jl. Su Tan Syahrir No.49 A, Tulungagung	-8.05853	111.89735	8	h
+Apotek 71	Perum Mulyorejo Residence No.Kav. B3-5, Malang Kota	-7.99200	112.60180	8	h
+Apotik Indah Jaya Farma	Jl. Mayor Sujadi No.33, Tulungagung	-8.08070	111.93764	8	h
+Apotek Tegar Sehat	Jl. Wilis No.40, Tulungagung	-8.04876	111.86559	8	h
+Apotek Arya Farma	Jl. A. Yani, Jember	-8.36896	113.47266	8	h
+Apotek Doa Ibu	Jalan Raya, Sampang	-6.90447	113.28035	8	h
+Apotek K-24	Jalan Lamongrejo 28, Lamongan	-7.11975	112.41666	8	h
+Kamar Medika Apotik	Jl. Empunala No.351, Mojokerto Kota	-7.46492	112.45118	8	h
+Apotek Abdul Salam	Jl. Raya Leces No.175, Probolinggo	-7.84629	113.22935	8	h
+Apotek Maju Mapan	Jl. Bojonegoro - Ngawi No.20	-7.13048	111.77134	8	h
+Apotek Duta Baru (Tidak buka toko online)	Jl. Raya Blitar - Tulungagung No.44	-8.10474	112.01748	8	h
+Fita Farma Apotek	Jl. Kiai Saleh No.29, Pati	-6.75131	111.03735	8	h
+Apotik Asikin Lamongan	Jl. Laras Liris, Lamongan	-7.11395	112.41570	8	h
+Apotek Kimia Farma Bangil	Jl. Jend. Ahmad Yani No.21, Pasuruan	-7.59769	112.78098	8	h
+Apotek Sinar Kapas Krampung	Jl. Kapas Krampung No.67E, Surabaya	-7.24955	112.76196	8	h
+Trisula Apotik	Jalan HOS Cokroaminoto 84-86, Kediri	-7.82288	112.02332	8	h
+Apotek sabrina	Jl. Kota Blater No.29, Jember	-8.35233	113.61678	8	h
+Apotek Sidokare Sehat	Jl. Diponegoro No.61, RT.001/RW.006, Nganjuk	-7.56029	111.87099	8	h
+Apotek RCA farma	Jl. Syamsul Arifin, Sampang	-7.20305	113.24859	8	h
+Ketapang Farma Apotik	Jalan Jenderal Basuki Rachmad 96,Kampung Mandar,Banyuwangi	-8.19590	114.37605	8	h
+Apotek K-24 Mastrip	Jl. Raya Mastrip No.840, Surabaya	-7.35004	112.67494	8	h
+Apotek Pangkah Farma	Jl. Pendidikan No.1992, Gresik	-6.91755	112.55468	8	h
+Apotik Jago	Jl. A. Yani No.2, Grobogan	-7.08325	110.91459	8	h
+Apotek Wilujeng	Jl. KH. Wachid Hasyim No.06, Mojokerto	-7.47169	112.43157	8	h
+Apotek Senawi Rembang	Jalan Kasnawi 8, Rembang	-6.70893	111.34592	8	h
+Apotek Sari Alam	Jl. Lawu No.440, Karanganyar	-7.59300	110.93887	8	h
+Apotek Petra Farma	Jl. Dr. Susanto No.65, Pati	-6.74353	111.04169	8	h
+Cilok Mercon Apollo	Jl. Sedap Malam, RT.11/RW.02, Lumajang	-8.20229	113.10600	8	c
+Apotek Asvin	Jl. Gonggang - Karangudi, Ngawi	-7.59056	111.29632	8	h
+Apotek Cluring Raya	Jl. Diponegoro No.38, Banyuwangi	-8.43095	114.21561	8	h
+Apotik Al-Madinah	Jalan Paseseh No.24, Bangkalan	-6.89153	113.08456	8	h
+Apotek Raya	JL Raya Blora - Rembang, Km. 7, Sendang Harjo Medang	-6.91414	111.43886	8	h
+Apotek Sitiarjo	Jl. Ps, Malang Kabupaten	-8.37317	112.67844	8	
+VIVA Apotek Bulak Setro	Jl. Bulak Setro Indah 2 Blok A-07, Surabaya	-7.23151	112.78134	8	h
+Apotek Barokah	JL RAYA BLAWI 51, Pasuruan	-7.60441	112.81238	8	h
+Apotek Tandjung	Jl. Abdul Latief, Sukoharjo	-7.64731	110.86522	8	h
+Danakarya Apotik	Jl. Sidotopo Wetan No.16, Surabaya	-7.23896	112.75816	8	h
+Apotek Prayogo	Jl. Dharmawangsa No.68, Surabaya	-7.27150	112.75626	8	h
+Apotek Timoty	Jl. Pare Baru, Kediri Kabupaten	-7.75849	112.27958	8	h
+Apotek Mega Farma	Jl. Raden Wijaya No.31, Mojokerto	-7.48088	112.43275	8	h
+Apotik Puri Farma	Ruko Grand Flower Blok A/5, JL. Pasar Kembang, No. 2-6, Surabaya	-7.26967	112.72832	8	h
+Apotek Pondok Sehat	Jl. Imam Bonjol No.5, Lumajang	-8.13192	113.21483	8	h
+Apotek Prapatan	Jl. Irian, Blitar	-8.13070	112.22034	8	h
+Apotek K-24 Lidah Kulon	Jalan Raya Menganti Lidah Kulon 119, Surabaya	-7.30700	112.65430	8	h
+Apotek Suyudi	Jl. Raya Daendles, Lamongan	-6.87441	112.29770	8	h
+Apotek Tanggul Sehat	Jl. PB.Sudirman No.134, Jember	-8.15688	113.44093	8	h
+Apotek Trivita Farma	Jl. Raya Ketapang No.10, Sampang	-6.89418	113.29155	8	h
+Apotek Giri Sehat	Jl. Ngempit Raya, RT.;02/RW.;01, Pasuruan	-7.66793	112.83891	8	h
+Apotek Moro Sehat	Jl. Margorejo Indah No.18 D, Surabaya	-7.31685	112.73726	8	h
+Kita Sehat Apotik	Jl. A.Yani No.181, Jombang	-7.53771	112.23190	8	h
+Kimia Farma Apotik	Jalan S Supriyadi 22, Malang	-7.98908	112.62170	8	h
+Apotek Bangorejo	Jl. Purwodadi, Banyuwangi	-8.46756	114.17978	8	h
+Apotik Pakisaji Malang	Jalan Raya Karang Pandan 338, Malang Kabupaten	-8.08065	112.59112	8	h
+Apotek Cipto	Jl. Dr. Cipto No.46, Bojonegoro	-7.15747	111.89042	8	h
+Bromo Apotik	Jalan Bromo 7, Malang	-7.97822	112.62568	8	h
+Apotek Rania	Jl. Gajah Mada No.03, Grobogan	-7.08066	110.88883	8	h
+Apotek Perning Farma	Jalan Raya, Mojokerto Kabupaten	-7.40650	112.48857	8	h
+Apotek Surya Alam	Jl. MT. Haryono No.131 C, Malang Kota	-7.94078	112.60876	8	h
+Apotek Paris Farma	Dangin Tukadaya Jembrana	-8.36173	114.64626	8	h
+Apotek TGP Farma	Jl. Tentara Genie Pelajar (TGP), Blitar	-8.10207	112.16942	8	h
+Apotek Endah Farma	Jl. Ahmad Yani No.37, Banyuwangi	-8.44120	114.17903	8	h
+Apotek Pati	Jl. Kembang Joyo No.163, Pati	-6.73981	111.04277	8	h
+Apotek K-24	Jalan raya Kletek 131, Sidoarjo	-7.35882	112.68311	8	h
+Apotek Rindang Farma	Jl. Menanggal II No.5, Surabaya	-7.34166	112.72543	8	h
+Apotek Satu Tunggal Farma	Jl. Pemuda No.46, Gresik	-6.98974	112.56141	8	h
+Apotek Suganda	Jl. Raya Tangen Janglod, Sragen	-7.33161	111.05942	8	h
+Apotek Kauman	Jl. Ahmad Yani Barat No.124, Tulungagung	-8.06633	111.89941	8	h
+Apotek Medina	Patokan Utara Patokan Situbondo	-7.69420	113.99443	8	h
+Apotek Kawi	Jl. Kawi Atas No.3 4, Malang Kota	-7.97493	112.61827	8	h
+Apotek Riyadi	Jl. Lawu No.220, Karanganyar	-7.59911	110.95960	8	h
+Apotek Kasih Ibu	Jl. Masjid No.34, Mojokerto Kabupaten	-7.52028	112.55979	8	h
+Apotek Oryza	Jl. HOS Cokroaminoto, Jember	-8.12819	113.81083	8	h
+Apotek Wardani Farma	Madiun	-7.62503	111.53911	8	h
+Apotek Asa Medika	Jl. Karimata No.88 AB, Jember	-8.17171	113.72118	8	h
+Samsung Apollo Wiyung	Jl. Raya Wiyung, Surabaya	-7.31362	112.69309	8	
+Apotek Sejahtera	Jl. Supriadi No.90, Nganjuk	-7.58788	112.10923	8	h
+Apotek Bumi	Jl. Gajah Mada, Madiun	-7.53968	111.68091	8	h
+Apotek Prima Farma	Jl. K.h. Abd. Fatah, Bojonegoro	-7.13458	111.80638	8	h
+Apotek Asmara	Jl. Ahmad Yani No.43, Kediri Kabupaten	-7.76907	112.08411	8	h
+Apotek Nusantara Medika	Jl. Cemara No.169, Blitar	-8.10934	112.15704	8	h
+Apotek Mal 24	Jalan Letjen S Parman 56, Purwantoro Kel., Blimbing, Malang 	-7.95290	112.63899	8	h
+Apotek Annisa Farma	Jl. Joyo Agung No.1, RT.9/RW.9, Malang	-7.94032	112.59546	8	h
+Apotek Kimia Farma Ngawi	Jalan Dokter Wahidin No.46, Ngawi	-7.39298	111.44589	8	h
+Apotek Begadung Farma	Jl. Barito No.137 B, Nganjuk	-7.58554	111.90469	8	h
+Apotek Wisnu Farma	Jalan Raya Ngantru 59b, Tulungagung	-7.99366	111.93745	8	h
+Apotek Wahyu Jaya	Jl. Raya Perusahaan No.10 C, Malang Kabupaten	-7.91097	112.63579	8	h
+Apotek Sari Sehat	Jalan P Trunojoyo 96, Pamekasan	-7.17409	113.47965	8	h
+Apotik Mitra Askarya	Jalan Soekarno Hatta, Indonesia, Malang	-7.93950	112.63123	8	h
+Apotik Cindi	Jl Raya Sutorejo Prima PD-25, No. 3, Surabaya, Blok PD	-7.26271	112.79481	8	h
+Apotik Smileplus	Jl. Raya Sutorejo No.130, Surabaya	-7.26087	112.79006	8	h
+Mardi Waras Apotik	Jalan Jenderal Sudirman 217, Pati	-6.75205	111.03596	8	h
+Apotek Cahaya Kemiri	Jl. Raya Kemiri No.59, Sidoarjo	-7.44373	112.73071	8	h
+Apotek HAFE	Jl. Keraswetan-Gerih No.10A, Ngawi	-7.53043	111.42878	8	h
+Wijaya Apotek	Jalan P. Sudirman, Indonesia, Nganjuk	-7.60018	111.91556	8	h
+Apotik Narendra	Jalan Raya Bungah 8, Gresik	-7.05176	112.57671	8	h
+Laboratorium Medis Apotek Dwika	Jl. Raya Kepadangan No.51, Sidoarjo	-7.48003	112.64401	8	
+Apotek Intisari	Jl. Sukowati Jl. Gudang Kapuk No.516, Sragen	-7.41999	111.03661	8	h
+Apotek Keluarga Sehat	Jl. Raya Gondang No.1, Tulungagung	-8.07587	111.84451	8	h
+Apotek Rejomulyo	Jl. Kapten Tendean No.196C, Kediri Kota	-7.85114	112.02966	8	h
+Apotek K24 Dharma Husada	Jl. Prof. DR. Moestopo Jl. Dharmahusada No.121, Surabaya	-7.26588	112.76579	8	h
+Apotek Sehat Waras	Jl. Urip Sumoharjo No.54, Madiun	-7.62831	111.50888	8	h
+Apokpack Tour & Transport	Jl. Ki Ageng Gribig No.2, Malang Kota	-7.98086	112.66338	8	
+Apotek Vidi Farma	Jalan Raya Ngetrep No.47, Mojokerto Kabupaten	-7.55139	112.61644	8	h
+Apotek dan Klinik Kimia Farma 75	Jl. Jaksa Agung Suprapto No.25, Kediri Kota	-7.80734	112.00457	8	h
+Apotek KPRI Waluyo Jati	Jl. Argopuro No.18, Probolinggo	-7.76199	113.43835	8	h
+Apotik Asy Syifa	Jalan Raya Pasirian 55, Lumajang	-8.22330	113.12231	8	h
+Apotek Tuban Farma	Jl. Kh. Wakhid Hasyim-Genteng, Banyuwangi	-8.35602	114.14636	8	h
+Apotek Kampak Farma	Jl. Raya Gandusari, Trenggalek	-8.17977	111.66760	8	h
+Apotek Sarwo Sehat	Jl. Sukoharjo - Karanganyar No.80	-7.59807	110.95404	8	h
+Apotek Pemuda	Jl. Pemuda Timur No.120, Bojonegoro	-7.15268	111.89216	8	h
+Apotek Joyowaras	Jl. Tj. No.31, Blitar	-8.06581	112.07357	8	h
+Apotek Tina Husada	Menganti, Jl. Raya Laban, Gresik	-7.30125	112.61727	8	h
+Apotik Anugrah	Jalan Dr Soetomo 58, Ponorogo	-7.86801	111.47733	8	h
+Apotek Gajah Mada Prima	Jl. Gajah Mada No.53, Pasuruan	-7.64458	112.89860	8	h
+Apotek Adi Luhung Farma	Jl. Surodinawan No.164, Mojokerto Kota	-7.49037	112.42104	8	h
+Apotek Dunia Sehat	Jl. Juanda No.57, Banyuwangi	-8.44056	114.18452	8	h
+Apotik Asean	Jalan Kol Marhadi 58, Caruban	-7.54594	111.66761	8	h
+Apotek Amanah Illahi Farma	Jl. Gatot Subroto No.161, Kediri Kota	-7.78476	112.00024	8	h
+Apotek Indaria Farma	Jl. Raya Prigen No.152, Pasuruan Kabupaten	-7.68139	112.63920	8	h
+Apotek Babadan	Jl. Raya Ponorogo - Madiun No.215, RT.001/RW.002	-7.81750	111.50052	8	h
+Apotek Polim	Jl. Panglima Polim No.40b, Bojonegoro	-7.16400	111.87763	8	h
+Apotek Garum Sehat	Jl. Raya Garum No.14, Blitar	-8.07253	112.21686	8	h
+Apotek Belung Sehat	Jl. Raya Belung No.33, Malang Kabupaten	-8.03665	112.76837	8	h
+Apotek Pahala Medika	jl. Mayjend Soekartiyo No.32 Jombang, Lumajang	-8.23031	113.31150	8	h
+Apotek Polaman	RT.1/RW.6, Lamongan	-7.27934	112.13367	8	h
+Apotek Kencana Farma	Ruko Sentra Kencana, Jl. HOS Cokroaminoto No.6, Trenggalek	-8.05059	111.70967	8	h
+Apotik Dian	Jl. Sultan Agung No.52, Malang Kabupaten	-8.13281	112.57188	8	h
+Apotek Setiadarma	Jalan Setya Budi 09, Sumenep	-7.01676	113.86270	8	h
+Apotek Arema Farma	Jl. Sultan Agung No.85, Malang Kabupaten	-8.13284	112.57228	8	h
+Apotek Madani Farma	Jl. Dr. Sutomo No.26, Jember	-8.17767	113.69534	8	h
+Apotek Takavi	Jl. Raya Kedung Asem PN-5, Surabaya	-7.32208	112.77856	8	h
+Apotek Saputra Jaya	Kupang Jaya VII No.2B, Surabaya	-7.27432	112.69899	8	h
+Apotek Rahman	Jl. Tembok Dukuh No.122, Surabaya	-7.25497	112.72182	8	h
+Klinik & Apotek Al Ma'unah Pasuruan	Jalan Raden Fatah 7, Pasuruan	-7.64437	112.89706	8	h
+Apotek Palur Sehat	Jl. Nusa Indah No.14, Karanganyar	-7.55671	110.87659	8	h
+Apotek Asyifak	Jl. Budi Utomo, Kudus	-6.83274	110.86546	8	h
+Apotek Lumbung Sehat	Jl. Ir. Soekarno No.251, Blitar	-8.08122	112.17925	8	h
+Apotek Mitra Sehat	Jl. Pati-Kayen No.Km, RW.10	-6.83890	111.01154	8	h
+Apotek Raden Patah	Jl. Raden Patah No.1, Ngawi	-7.39634	111.44755	8	h
+Gubug Apotik	Jalan Jenderal A Yani 32, Grobogan	-7.08062	110.89948	8	h
+Apotek Punden Sehat	Jl. Irian No.7, Blitar	-8.10042	112.16885	8	h
+Apotik Anugrah Farma	Jl. Diponegoro No.78, Madiun	-7.62341	111.52825	8	h
+Apotik Happy	Jl. Pecindilan No.8, Surabaya	-7.24812	112.74716	8	h
+Apotek	Jalan Dharma Husada, Indonesia, Surabaya	-7.25869	112.77380	8	h
+Apotik Plus	Malang Town Square, Mall Jl. Veteran Lantai LG Blok LS 18 No	-7.95740	112.61852	8	h
+Apotik E-Medica	Jl. KH Abdul Wahab Siamin Surabaya RM 3	-7.29442	112.70676	8	h
+Apotek Kita	Jalan Gunung Anyar Tengah 17, Surabaya	-7.34027	112.78040	8	h
+Apotek Zabylyan	Jl. Diponegoro No.26, Kediri Kabupaten	-7.87703	112.11459	8	h
+Sumber Barokah Apotik	Ruko Permata Permai,Sidokumpul,Lamongan	-7.11130	112.41949	8	h
+Apotik Doa Sehat	Jl. Stasiun, Tuban	-6.89894	112.05846	8	h
+Apotek K-24 Merdeka Jombang	Jl. Presiden KH. Abdurrahman Wahid No.118, Jombang	-7.53868	112.24517	8	h
+Apotek Wardoyo	Jl. Baureno-Bojonegoro No.202	-7.12637	112.09877	8	h
+Apotek Harry Farma	Jl. Raya Pakis Kembar No.2, Malang Kabupaten	-7.96204	112.72007	8	h
+Apotek Jala Prima	Jl. Sultan Iskandar Muda No.34, RT.000/RW.00, Surabaya	-7.22543	112.74316	8	h
+Jati Apotik	Jalan Kapasari 70, Surabaya	-7.24734	112.75069	8	h
+Apotek Lentera Sehat	Jl. Irian No.14, RT.04/RW.05, Blitar	-8.12959	112.22568	8	h
+Apotik Wijaya	Jalan Puncak Jaya, Indonesia, Kediri Kabupaten	-7.76903	112.19387	8	h
+Apotek K 24	Jl. Cipta Menanggal Utara No.9, Surabaya	-7.34118	112.72065	8	h
+Apotek Wilis Health Clinic	Jl. Simpang Wilis Indah No.7, Malang Kota	-7.97058	112.61646	8	h
+Apotek Ayu	Jl. Delta Sari Indah Blok V No.13, Sidoarjo	-7.36471	112.73880	8	h
+Apotik Srijaya	Jl. Mojopahit No.212, Mojokerto Kota	-7.46882	112.43193	8	h
+Apotik Eudermal	Jl. Ade Irma Suryani, Malang Kota	-7.98415	112.62662	8	h
+Apotek Cokro	Jl. HOS. Cokroaminoto No.215, Kediri Kota	-7.82415	112.02666	8	h
+Apotik Sehat	Tembaan Kepatihan Kaliwates, Jember	-8.17344	113.69678	8	h
+Apotek Barito Farma	Jl. Raya Nguter, Sukoharjo	-7.73672	110.87296	8	h
+Apotek Dunia Sehat	Jl. Lalung-Bekonang, Sukoharjo	-7.61441	110.90394	8	h
+Anita Farma Apotik	Jl. Menanggal I No.11, RT.003/RW.01, Surabaya	-7.34137	112.72581	8	h
+Listi Farma Apotik	Jalan Cempaka 23, Surabaya	-7.26987	112.73853	8	h
+Software Apotek Dan Klinik	Perumahan Graha Kuncara H-29, Magersari, Kecamatan Sidoarjo	-7.44614	112.71373	8	
+Apotik Semar Caraka	Jalan Raya Gringging 51, Kediri Kabupaten	-7.76189	111.97902	8	h
+Apotek Sumber Waras	Jalan Raya Bandulan 91, Malang	-7.98325	112.60709	8	h
+Erha Apothecary	Pakuwon Mall Level LG, Jl. Mayjend. Jonosewojo No.2, Surabaya	-7.28907	112.67445	8	
+Immanuel Apotik	Jalan Tambaksari 55, Surabaya	-7.23502	112.71113	8	h
+Apotik Lilis	Jl. Gatot Subroto No.29, Sidoarjo	-7.47070	112.71456	8	h
+Apotek Mahameru	Jl. Sigura - Gura No.16D, Malang Kota	-7.95666	112.60569	8	h
+Apotek TS22	Jl. Ponorogo - Trenggalek	-8.04578	111.65909	8	h
+Apotik Sip	Jl. Sukarno Hatta No.8, Surabaya	-7.27815	112.78077	8	h
+Apotek Rejowinangun	Jalan Kanjeng Jimat Santren Rejowinangun Kec. Trenggalek	-8.04820	111.73347	8	h
+Persada II Apotik	Jalan Pahlawan 10, Kediri Kabupaten	-7.65261	112.10263	8	h
+Apotek Rizquna	Jl. Raya Ngasinan, Gresik	-7.23803	112.60160	8	h
+Kota Apotik	Jl. Bongkaran No.107, Surabaya	-7.23802	112.74178	8	h
+Intan Farma Apotik	Jalan Lawu, Karanganyar	-7.60839	110.98064	8	h
+Apotek Altha Farma	Wuluhan, Jember, Indonesia	-8.34014	113.54047	8	h
+Apotek K-24 Balongsari Tama	Jl. Balongsari Tama No.22 Blok A3, Surabaya	-7.25985	112.67829	8	h
+Apotik Suryasari Sejahtera	Jalan Ngagel Jaya Utara IV 40, Surabaya	-7.28754	112.75529	8	h
+Apotek Raksaka Surabaya	Sumenep	-7.01527	113.87931	8	h
+Apotek Fadhilah Farma	Gresik	-7.00555	112.50770	8	h
+Warung apoeng Dapur DK	Jalan Dr. Soetomo, Jombang	-7.55309	112.23369	8	f
+Calaca Apotik	Jalan Mayjen DI Panjaitan 137, Jember	-8.18165	113.71418	8	h
+Apotik Nusa Kambangan	Jalan Nusa Kambangan 136, Malang Kota	-7.98778	112.62518	8	h
+Apotek Kayla	Blk. Z Jl. Rungkut Menanggal Harapan No.1C, Surabaya	-7.33624	112.77572	8	h
+Apotik Oryza	Jalan Hos Cokroaminoto 02, Jember	-8.17385	113.69314	8	h
+Apotek IKTAFI	Jl. Panglima Sudirman No.81, Gresik	-7.16638	112.65477	8	h
+Apotek azza	Jalan Ledak Dowo 50, Malang	-7.95484	112.72739	8	h
+Jetis Apotik	Jalan Tegalsari, Ponorogo	-7.99330	111.51105	8	h
+Apotek Seger Waras	Jl. Panglima Sudirman No.61, Madiun	-7.63141	111.52454	8	h
+Apotek Krisna Farma	Jl. Ngurah Rai No.70B, Jembrana	-8.36098	114.63145	8	h
+Apotik Titian Sehat Arjowinangun	Jalan Raya Sempalwadak, Indonesia, Malang Kabupaten	-8.05287	112.64188	8	h
+Apotek Guyub Rukun	Jl. MT Haryono No.1, Tulungagung	-8.05573	111.91661	8	h
+Apotek La Tansa Gontor	Jl. HOS Cokroaminoto No.47 B, Ponorogo	-7.86856	111.46991	8	h
+Apotek Warga Sehat	Jl. Raya Pakisjajar No.1, Malang Kabupaten	-7.96196	112.72038	8	h
+Apotek Tujuh Enam	Jalan Karang Tembok 76, Surabaya	-7.22388	112.74872	8	h
+Seyum Apotik	Jalan Ngagel Jaya Indah Bl A-62-63, Surabaya	-7.28865	112.76149	8	h
+Kelengkeng Apotik	Jl. Raya Pakis Kembar No.4, Malang Kabupaten	-7.96227	112.72032	8	h
+Bhakti Husada Apotik	JL. Jend A Yani No.20, Ngawi	-7.40858	111.44385	8	h
+Apotik Al Aziziyah	Jalan Raya Munggugiyanti, Sedapurklagen	-7.26536	112.49151	8	h
+Apotek Jambu Medika	Jl. Brigjen Katamso No.69 - 71, Grobogan	-7.08013	110.91357	8	h
+Apotek Leandra	Perumahan Pondok Permata, Jl. Raya Permata Suci No.48, Gresik	-7.15059	112.59722	8	h
+Apotek Cipta Sehat	Jl. Trs.Candi Mendut No.Ruko 2C, Malang Kota	-7.94042	112.62672	8	h
+Apotek Kauman	Jl. K.H. Hasyim Ashari No.10B, Malang Kota	-7.98189	112.62704	8	h
+Apotek Tiara Farma Lamongan	jl. raya sunan drajat no 393, Lamongan	-6.88699	112.39162	8	h
+Apotik Jaya Sehat	Jl. Kyai Tamin No.68-52, Malang Kota	-7.98851	112.63296	8	h
+Apotek Jaya Sehat Malang	Jalan Pasar Besar 90, Malang	-7.98590	112.63428	8	h
+Apollo Bengkel Mesin	Jl. Kusuma Bangsa No.132, Surabaya	-7.24984	112.75011	8	
+Apotik Semesta Group Rambipuji	Jl. Gajah Mada No.1, Jember	-8.20466	113.61169	8	h
+Apollo WTC Surabaya	Plaza Surabaya, Jl. Pemuda No.33-37	-7.26280	112.74794	8	
+Apotek Amanah	P9A2, Jl. Danau Ranau, Malang Kota	-7.97515	112.66109	8	h
+VIVA Apotek Simogunung	Jl. Simo Gn. Kramat Tim. No.5, RT.003/RW.02, Surabaya	-7.27299	112.71751	8	h
+Apotek Rumah Sehat	Jl. Raya Trisula, Blitar	-8.14636	112.14401	8	h
+Apotek Mahkota Farma	Jalan Raya Panjang Jiwo Permai Blok N No.1 Rungkut, Surabaya	-7.31220	112.76683	8	h
+Apotek Sumbawa Medika	Jl. Sumbawa No. 15 A Jetis, Blora, Jawa Tengah	-7.08632	111.42052	8	h
+Apotek Baskara	Jl. Ploso Baru No.118, Surabaya	-7.25725	112.77173	8	h
+LUXETHA Clinic Aesthetic & Apotik	Jl. Danau Tondano No.25a, Jembrana	-8.36257	114.61881	8	
+Apotek Mandangin	Sampang	-7.31175	113.21507	8	h
+Apotek Tirto	Jalan Tirto utomu 4, Malang	-7.92774	112.60165	8	
+Apotek Blimbing Farma	Sukomulyo, Jombang	-7.64026	112.23203	8	h
+Clara Maria Limono Apotik	Jl. Raya Tim. No.15, Tuban	-6.88728	111.66093	8	h
+Apotek Mentari Farma	Jl. Dukun Anyar, Gresik	-7.01018	112.51253	8	h
+Salewangeng Apotik	Jalan Lasinrang 86, Kediri Kabupaten	-7.77646	112.20026	8	h
+Bubutan Apotik	Jalan Bubutan 107-I, Surabaya	-7.24989	112.73560	8	h
+Apotek Ibu	Jl. Diponegoro No.122, Jember	-8.27508	113.37082	8	h
+Apotek Kimia Farma Kahuripan	Jalan Kahuripan Raya 14, Sidoarjo	-7.43881	112.69530	8	h
+Apotek Nitasari	Gg. Agung No.D1/9, Malang Kabupaten	-7.83004	112.69713	8	h
+Apotik Elveka Farma	JL Kebonsari Elveka 2 No.26-28, Surabaya	-7.32689	112.71208	8	h
+Apotek Bintoro	Jl. Srikoyo, RT.02/RW.01, Jember	-8.13745	113.72182	8	h
+Pare Sworn Translator and Apostille | Jasa Penerjemah Tersumpah Kampun	Gedung FEE Center Kampung Inggris, Jl. Langkat, Kediri Kabupaten	-7.74956	112.17274	8	
+Apotek Bugar Dot Com	Depan PT ATI, Jl. Ngetal No.04, Pasuruan	-7.58830	112.69051	8	h
+Apotik Riyanto	Jalan Semeru 44, Malang Kota	-7.97458	112.62521	8	h
+Apotek Gaisyah Pratama	Jl. Samudra No.37, Bangkalan	-6.88993	112.96030	8	
+Apotek Kencong	Jl. Krakatau No.9, Jember	-8.27326	113.36755	8	h
+Apotek Sumber Abadi	Jl. Hayam Wuruk No.209, Jember	-8.18928	113.65427	8	h
+Apotek Sahara	Jl. Raya Baureno No.237, Bojonegoro	-7.12531	112.10458	8	h
+Buana Baru Apotik	Jl. Undaan Kulon No. 105-B, Surabaya	-7.25311	112.74384	8	h
+Apolo Toko	Jl. Mojopahit No.38, Mojokerto Kota	-7.46526	112.43185	8	
+Apotek Amour	RUKO SENTRA TROPODO BLOK A NO 17, Sidoarjo	-7.36017	112.76466	8	h
+Apotek Alcasima Group	Banyuwangi	-8.36486	114.16258	8	h
+Afiah Apotik	Jalan Tulangan 75, Sidoarjo	-7.48002	112.64777	8	h
+Apotek Kimia Farma 261 Mojopahit	Jl. Mojopahit No.38, Sidoarjo	-7.46110	112.71732	8	h
+Apotek Astro Syiva	Jl. Panglima Sudirman, Nganjuk	-7.60111	112.09561	8	h
+Apolo Pasar Kedungpring	Lamongan	-7.18702	112.19666	8	
+Apotek Pancoran Emas	Jl. KH. Wahid Hasyim, Sumenep	-7.01241	113.85767	8	h
+Sahabat Apotik	Jalan Girilaya 19, Surabaya	-7.27639	112.72585	8	h
+Candra Buana Apotik	Megah Indah Plaza, Komplek Manyar Ngagel Jaya Selatan, Surab	-7.29318	112.75323	8	h
+Apotek Gembong	Jln. Gembong - Bermi Km 1, Dukuh: Godang, Desa:, Gudang, Pati	-6.71051	110.94464	8	h
+Apotek Japan Farma	Ruko Raya, Jl. R.A Basuni No.7 Blk FF no. R.A, Mojokerto Kabupaten	-7.50400	112.42191	8	h
+Apotek Satria	Jl. Jend. Ahmad Yani Utara No.7A, Malang Kota	-7.92413	112.65140	8	h
+Apotik Muji Sehat	Jl. Pare-Wates No.47, Kediri Kabupaten	-7.84635	112.17452	8	h
+Apotek Emilia	Jalan Kutisari Utara 522, Surabaya	-7.33139	112.74842	8	h
+Apotek Untung Sehat	Ds. Wegil 01/01, Pati	-6.95213	110.85603	8	h
+Apotek Dewa Sehat	Jl. Dr. Sutomo No.24, Pati	-6.75669	111.03963	8	h
+Apotek Rengel Farma	Jl. Raya Rengel No.89, Tuban	-7.06144	112.00593	7	h
+Biara Novisiat Karmel Regina Apostolorum	Jl. Hasanudin No.13, Batu	-7.87009	112.51036	7	
+Apollo Super Store	Jl. Cokroaminoto, Blitar	-8.09821	112.17052	7	
+Apotek Bedali	Jl. DR. Cipto No.128, Malang Kabupaten	-7.85985	112.68736	7	h
+Apotek Amora	Semen, RT 001/RW 001, Semen, Jatisrono, Wonogiri	-7.82967	111.14874	7	
+Apotek Roels	Jalan Basuki Rahmad 54, Ponorogo	-7.87607	111.47487	7	h
+Apotek Al-Savira	RT.04/RW.13, Banyuwangi	-8.36537	114.28713	7	h
+Balong Sari Apotik	Jalan Balongsari Tama Bl B/5, Surabaya	-7.26057	112.67808	7	h
+Apotek Mulyorejo	Jl. Mulyorejo No.72, RT.004/RW.02, Surabaya	-7.26473	112.77975	7	h
+Dian Apotik	Jalan Raden Patah 32, Kediri	-7.81826	112.01291	7	h
+Apotek K24 Karah	Jl. Karah Agung No.44, Surabaya	-7.31185	112.71876	7	h
+Apotek Roro Kuning	Jl. Letjen Suprapto No.104, Nganjuk	-7.61665	111.89197	7	h
+Apotek Rhema Delapan	Jl. Semeru No.44, Malang Kota	-7.97451	112.62556	7	h
+Apotek Kimia Farma	Jl. Bromo, Blitar	-8.07572	112.32786	7	h
+Apotek Soemarmo Husada	Batu Tengah, Baturetno, Wonogiri	-7.98230	110.93412	7	h
+Apotek Grace Farma	Komp. RUKO PT. CITRALAND SURYA Internasional Village 2 Blok 	-7.28537	112.65308	7	h
+Apotek Kimia Farma 245	Jl. Diponegoro No.93, Batu	-7.87423	112.52981	7	h
+Kimia Farma 65 Apotek	Jalan Gajah Mada 62, Mojokerto	-7.47149	112.43945	7	h
+Klinik dan Apotek Sumbawa Medika	Jl. Sumbawa No.15A, Blora	-6.97729	111.40923	7	
+Apotek Steven	Jl. Pacuan Kuda No.20, Surabaya	-7.25820	112.71724	7	h
+Apotek Sumber Laris	Jl. Dr. Sutomo No.22, Tuban	-6.89299	112.05424	7	h
+Apotek Mojokerto	Jl. Ahmad Yani No.17, Mojokerto	-7.46413	112.43287	7	h
+Apotek Kimia Farma Ponorogo	Jalan Jenderal Sudirman No.9, Mangkujayan, Ponorogo	-7.87190	111.46365	7	h
+Apotek Medika Farma	Jl. Raya Purwosari No.114, Pasuruan	-7.77274	112.74557	7	h
+Apotek Krisna Abadi	Pondok Permata Suci, Jl. Safir PPS No.1, Gresik	-7.14656	112.59724	7	h
+Apotek Kimia Farma	Jalan Diponegoro 94, Surabaya	-7.28559	112.73433	7	h
+Apotik Blessing	Jalan Kapas Krampung 67, Surabaya	-7.24965	112.76163	7	h
+Apotek K-24	Jalan Gunandar 13, Blora	-6.97282	111.42105	7	h
+Apollo Plafon pvc Ngopak	200 m baratnya pasar ngopak, Pasuruan	-7.69789	112.97443	7	
+Apotek Tambak Bayan	Jl. Let. Jend. Mt. Haryono, Ponorogo	-7.86393	111.46090	7	h
+Kimia Farma 62 Apotik	Jalan Gajah Mada 171, Jember	-8.17373	113.68949	7	h
+Apotek 44 Farma	Jl. Situbondo - Banyuwangi	-7.99610	114.40316	7	h
+Apotek Syifa Husada Unggul	Jl. Raya Mulyorejo No.118, Malang Kota	-7.99192	112.60139	7	h
+Apotek joyo	jl. Imam bonjol, Madiun-jawa timur	-7.62890	111.53944	7	h
+Apotek Mareni	Dsn. Mangsulan RT.04 RW.04 Ds. Jambon, Kecamatan Pulokulon	-7.14771	111.00723	7	
+Apotek Joglo	Jalan Lisman 5, Bojonegoro	-7.15273	111.90144	7	h
+Apotek Anita Farma	Jalan K. H. Hasyim Asyari 23, BOJONEGORO	-7.14909	111.87913	7	h
+apotek kusuma bhakti	jln.RA kartini no 8, Blora	-6.96989	111.41074	7	h
+Apotek dewa sehat	Jl .Dr.sutomo 24, Pati	-6.76311	111.04217	7	h
+Apotek Anugerah Sehat	Jalan Raya Batangan-Jaken 5, Pati	-6.75295	111.23318	7	h
+Apotek Mapan	jl. mayjen panjaitan 172, Malang	-7.95267	112.61860	7	h
+Apotek Pelita Sari	Jl. Letjen Sutoyo No. 31A, Malang	-7.96168	112.63620	7	h
+Apotik Al-Hikam	Jl Cengger Ayam, Malang	-7.94788	112.63203	7	h
+Apotek K-24	Jl. Sunandar Priyo Sudarmo No. 10, Malang	-7.95624	112.64416	7	h
+Apotik sido waras	Jl.wachid hasyim 80, Jombang	-7.54356	112.23692	7	h
+Yasan Apotik	Jalan Jayanegara 173, Mojokerto	-7.49015	112.44177	7	h
+Apotek An Najaah	manduro rt 13 rw 02, Kecamatan Ngoro	-7.56491	112.65088	7	h
+Apotek Kawedanan	Jalan Ahmad Yani 30 Kertosono, Kecamatan Kertosono	-7.59493	112.10632	7	
+Apotek Nomor Satu A.1	Jl. Ikan Piranha Atas No.298, Tunjungsekar, Kec. Lowokwaru, Malang	-7.93082	112.63618	7	h
+Apotek Orin Farma	CGM5+87V, Jl. Mayjen H. Soemadi, Semanding, Keputran, Kecamatan Kutorejo	-7.56659	112.50810	7	h
+Apotik Ronggolawe	Jalan Ronggolawe 342, Tuban	-6.90694	112.08175	7	h
+Apotek Arjasa 2	Jalan Kertanegara 50, Malang	-7.89406	112.59630	7	h
+Apotek Sumber Laris	Pahlawan Trip 17, Malang	-7.96678	112.61993	7	h
+Apotek Galenika Ngrambe	Ngrambe, Ngawi	-7.50907	111.20549	7	h
+Apotek Sabilillah Medika	Jalan Candi Kidal 6, Malang	-7.94164	112.64101	7	h
+Zahra Apotik	Jalan Siliwangi 81, Ngawi	-7.41245	111.42493	7	h
+Apotek Sutami	Jl. Bendungan Sutami Kav. 3, Malang	-7.96073	112.61340	7	h
+Apotek Fit Farma	Dusun Kedungwungu 7/6 (Depan SMPN 1 Pulokulon), Desa Panungg, Kecamatan Pulokulon	-7.13001	111.07954	7	h
+Apotek Astri Farma	penidon II, Rt 09 RW 02 Desa Penidon, Kecamatan Plumpang	-7.03102	112.14436	7	h
+Apotik batu sehat	Jln Brantas 24, BATU	-7.86846	112.52141	7	h
+Apotek Efata	Jl. Galunggung 67i, Malang	-7.96726	112.61338	7	h
+Damai Apotik	Jalan Mojoagung 196, Jombang	-7.53836	112.27477	7	h
+Apotek Sheva Farma	Jalan Jambangan - Grompol, Sragen	-7.52075	110.98798	7	h
+Apotek Morinda	Jln. Yos Sudarso No 73A, Sidoarjo	-7.44559	112.72394	7	
+Sekarsari Apotik	Jalan Hang Tuah 22, Sidoarjo	-7.45438	112.71894	7	h
+Apotik GAMA	Jl. Gajah Mada No. 147, Sidoarjo	-7.45784	112.71766	7	h
+Namera Farma Apotik	Jalan Raya Buduran 337, Sidoarjo	-7.43748	112.71349	7	h
+Apotik Bio Medika	Jalan Raya Jati No. 40, Sidoarjo, Jawa Timur	-7.44542	112.69299	7	h
+Apotek 7	Jl. Raya Gedangan No. 49, Sidoarjo	-7.38253	112.72816	7	h
+Menganti Apotik	Jalan Raya Menganti 443, Gresik	-7.25944	112.56756	7	h
+Apotek Pahala	Jl. Alas Malang No. 173 AD (Lama: Komp. Perum Citraland Sury, Kecamatan Benowo	-7.26170	112.63450	7	h
+Apotek Surya Meditama	Jalan Raya Manukan Tama No. 197-199, Surabaya	-7.26812	112.66628	7	h
+Apotik Sukomanunggal	Jl. Sukomanunggal Jaya I, Surabaya	-7.27264	112.70027	7	h
+Apotek Mercury	Griya Kebraon Selatan XI Blok FA-41, Surabaya	-7.33276	112.70428	7	h
+Apotek K 24 sepanjang	Jl. Raya bebekan 21 A Sepanjang, sidoarjo	-7.34191	112.69848	7	h
+Erha Apothecary	Ciputra World, Lt. 2 #03, Surabaya	-7.29253	112.71931	7	
+Apotek Kimia Farma	Jl. Dukuh Kupang, Surabaya	-7.28689	112.71634	7	h
+Apotek Mulya	Jl Dukuh Kupang, Surabaya	-7.28627	112.71477	7	h
+Apollo Air Conditioner	Jl. Mayjend Sungkono Blok A4 No. 97, Surabaya	-7.29160	112.71619	7	
+Apotik Tiara 2	Jl. Mayjend. Sungkono No. 27, Surabaya	-7.29247	112.72721	7	h
+Apotik Trunojoyo	Trunojoyo 35, surabaya	-7.28282	112.73420	7	h
+Apotek Pangestu	Jl. Jetis Baru No.5, Surabaya	-7.30791	112.73406	7	h
+Apotik Elcis Farma	Northwest Boulevard NV-01/17, CitraLand Utara, Kecamatan Pakal	-7.25500	112.62556	7	h
+Apotik Prima	Jl. Demak 330, Surabaya	-7.23723	112.71819	7	h
+Apotek Menggala	jl tidar 24, surabaya	-7.25714	112.72781	7	h
+Apotek Khen	Jalan Raya Arjuna No. 6, Surabaya	-7.25721	112.72718	7	h
+Apotik Sehat	Jl. Raya Darmo No. 50, Surabaya	-7.28342	112.73988	7	h
+Triputra Apotik	Jalan Raya Darmo 67, Surabaya	-7.28420	112.73963	7	h
+Mulya Farma Apotik	Jalan Ngagel Jaya 26, Surabaya	-7.29242	112.75159	7	h
+Viva Apotek Rungkut Mejoyo	Jl. Raya Rungkut Mejoyo No. 32, Kecamatan Rungkut	-7.32063	112.76534	7	h
+Apotek Indo Medika	Jl. Raya Prapen no. 27, Surabaya	-7.31461	112.75494	7	h
+Apotek LuHanNa	Jl. Rungkut Lor RL 1C/11, Surabaya	-7.32567	112.77383	7	h
+Apotek An Jaya	Jl. Kebalen Timur No. 103, Surabaya	-7.22858	112.73630	7	h
+Arini Apotik	Jalan Trunojoyo 48, Bangkalan	-7.02516	112.75188	7	h
+Apotik Kusuma	Kusuma Bangsa 49, Surabaya	-7.25276	112.74944	7	h
+Apotek Zasha	Kapasan 141, Surabaya	-7.24035	112.74991	7	h
+Apotik Saba	Raya Tenggilis R-18, Surabaya	-7.32044	112.75370	7	h
+Apotek N. Hana Niaga	JL. Raya Laren Kec. Laren. Kab. Lamongan, Kecamatan Laren	-6.97698	112.29485	7	h
+Apotek Tarriza	Jalan Garuda 46, Sidoarjo	-7.38755	112.76070	7	h
+Apotek K-24	Jl. Wiyung, Surabaya	-7.31397	112.69922	7	h
+Apotek Kimia Farma Wiyung	Jalan Raya Menganti A-17, Surabaya	-7.31437	112.69034	7	h
+Apotek Kimia Farma	Jl. Raya Kendangsari J/7, Surabaya	-7.32099	112.74964	7	h
+Apotek K 24	Rewwin, Kecamatan Waru	-7.35007	112.75282	7	h
+Apotek K-24	Ruko Klampis Square No. 9A, Surabaya	-7.28639	112.77610	7	h
+Apotek Granit NILA	Jalan Raya Granit Nila 12D/ blok A-18, Gresik	-7.22315	112.56476	7	h
+Apotek Betro	Jl. Garuda No 100, Betro, Sedati, Sidoarjo	-7.38775	112.76364	7	
+Kamal Apotik	Jalan Raya Kamal, Bangkalan	-7.17150	112.72268	7	h
+Apotik bahagia	Jl.peneleh, Surabaya	-7.26176	112.73789	7	h
+Apotek Viva Gernerik-siwalankerto	Jl.siwalan kerto no 33, Surabaya	-7.34453	112.73421	7	h
+Apotek Febby	Jl. Dharmawangsa 82, Surabaya	-7.27308	112.75616	7	h
+Apotik surya sari	Ngagel jaya utara 106, Surabaya	-7.28946	112.75962	7	h
+Apotik Murni Farma	Jl. Klampis Jaya No. E16, Surabaya	-7.28578	112.77211	7	h
+Apotek 8	Jl Bongkaran, Surabaya	-7.24443	112.74143	7	h
+Apotek Malinda	Jl. Gubernur Suryo Kav 3, Probolinggo	-7.75830	113.20897	7	
+Apotek Unit Rawat Jalan RSAL Dr. Ramelan	Jl. Gadung No. 1, Surabaya	-7.30856	112.73793	7	h
+Erha Apothecary Tp 6	Jalan Tunjungan, Surabaya	-7.26186	112.73818	7	h
+Apotek Kimia Farma	Jl.Jenderal Ahmad Yani, Surabaya	-7.33559	112.72959	7	h
+Apotek Dwi Retno	Jalan Kali Butuh, Surabaya	-7.25506	112.72088	7	
+Apotek Rahim Farma	Jalan Raya Wonosari 28, Bondowoso	-7.97743	113.89906	7	h
+Apotek Purwodadi Farma	Jalan Raya Nongkojajar No 32 Krajan, Kecamatan Purwodadi	-7.80284	112.73525	7	h
+Apotek Kimia Farma	Jl. Kupang Jaya B 4, Suko Manunggal	-7.27606	112.70671	7	h
+Apotek Jati Asih	Dsn. Jatirejo 16/006 Ds. Gandusari, Kecamatan Gandusari	-8.12892	111.70361	7	h
+Apotek Langgeng Kita	RT 13 RW 04 Dusun Nglebeng Desa Nglebeng, Kecamatan Panggul	-8.25423	111.45692	7	
+Apollo Mebel	Jalan Kapten Kyai Ilyas 6, Lumajang	-8.13045	113.22397	7	
+Apotik Azzahra	Jalan Raya Semboro 70, Jember	-8.21100	113.44723	7	h
+Apotek Raja Media	Ruko Tegal Besar Square Kav 2, Jember	-8.20039	113.68547	7	
+Apotek Intergrafarma	Kedung Indah Kedungwaru, Tulungagung	-8.05167	111.91209	7	h
+Apotik Budi Mulya	Jalan Mayjen. Sungkono 1, Tulungagung	-8.08365	111.90240	7	h
+Apotek Nikita	Jalan Kyai Haji Agus Salim, Tulungagung	-8.05998	111.90662	7	h
+Apotek puspa indah farma	Jl. Satsui Tubun 2, Malang	-8.02063	112.61973	7	
+Apotek Nam Pharma	Jalan Janti Selatan 100, Malang	-8.00711	112.62548	7	h
+Apotik Bantar Jaya	Jalan Kyai Tamin 58, Malang	-7.98788	112.63249	7	
+APOTEK DRAJAT FARMA	Jl. Gajah Mada No.144 Genteng	-8.36358	114.15101	7	h
+Apotek Gajah Mungkur	Jalan RM Said 6, Wonogiri	-7.79895	110.90852	7	h
+Apotek Nasruhan	Jl. Soekarno-Hatta no. 14, Ponorogo	-7.87423	111.46301	7	h
+Apotek Mabrur	Jalan Raya Prambon, Kediri	-7.78971	112.00021	7	h
+apotek brawijaya	Jl. Brawijaya No. 7, Kediri	-7.81449	112.01357	7	
+Apotek Manunggal	Jl. KH. Wachid Hasyim 61, Kediri	-7.81811	112.00587	7	h
+Apotek Bening	Jalan Masjid al Huda 39, Kediri	-7.81314	112.02958	7	h
+Apotek Istiqomah Pendem	Jl. Karanganyar-Batujamus, Boneng, Pendem, Kec. Mojogedang, , Kecamatan Mojogedang	-7.55845	111.03239	7	
+Apotek Taurus	Jl. Pahlawan no.89 Madiun	-7.62450	111.52002	7	h
+Apotik Inti Farma	Jl. Raya Darmahusada No. 124, Surabaya	-7.26705	112.76923	7	h
+Apotek K 24	Dr. Ir. H. Soekarno 193 E-1, Surabaya	-7.25484	112.78226	7	h
+Apotek Alba Medika	Babatan Pantai 1A, Surabaya	-7.25262	112.79271	7	h
+Apotek K24	Kapas Krampung 220/1, Surabaya	-7.25033	112.76317	7	h
+Apotek Hasan Farma	Jalan Sidotopo Wetan Gg 1 Luar 24, Surabaya	-7.23321	112.75871	7	h
+Apotik Nindya	Jl. Tanah Merah III No. 76, Surabaya, East Java	-7.23181	112.76655	7	h
+Ilima Apotik	Jalan RA Kartini 92, Sumenep	-7.00962	113.85831	7	h
+Apotik Vito	Raya Mulyosari PB 17/140, Surabaya	-7.26447	112.79594	7	h
+Muafarma Apotik	Jalan Jenderal Basuki Rachmad 9, Sumenep	-7.00946	113.85793	7	h
+Apotek Er Prima	Jalan Kediri - Tulungagung 37	-7.91620	111.98051	7	h
+Apotek Sumber Waras	Jln Ahmad yani, Blitar	-8.08924	112.16952	7	h
+Apotek Buana Farma	Jl. Trunojoyo 81, Jember	-8.17431	113.70422	7	h
+Apotek YP	Jl Raya Kras 350 kras,Kediri	-7.95290	111.96397	7	
+Apotek Ppni	Jalan Dokter Sucipto, Blitar	-8.08433	112.31483	7	h
+Apotek ZUHRI	Raya Dharmahusada Indah No. 26, Surabaya	-7.27096	112.77325	7	h
+Apotek Ibrahim	Jl. Letjend Suprapto No. 102, Kecamatan Tulungagung	-8.06407	111.91478	7	h
+Apotek Abiath	Jl. Kalimantan 81, Jember	-8.16785	113.71146	7	h
+Apotek Wanda Sehat	Jalan Cendrawasih, Jember	-8.15552	113.69550	7	h
+Apotek Mitra Sehat	Jalan Trunojoyo 113, Sumenep	-7.02018	113.85735	7	h
+Apotik kimia farma	Jalan a.yani, Banyuwangi	-8.21925	114.36879	7	h
+Mie Sampurna Apong	RPJG+5HG, Jl. Tidar, Kloncing, Karangrejo, Kec. Sumbersari, , Kecamatan Sumbersari	-8.16966	113.72640	7	f
+Apotek Bella	JL. Gersikan 61 A, Surabaya	-7.25857	112.76210	7	
+apotik Vanda wlingi blitar jawa timur indonesia	Jalan Panglima Soedirman 71, Wlingj	-8.08614	112.31744	7	h
+Apotek BIMA 3	Jl. Letjen Suprapto 73, Jember	-8.18057	113.70380	7	h
+Arjuna Apotek	Jalan Panglima Sudirman 111, Trenggalek	-8.05283	111.70884	7	h
+Apotek Abra	Jl. Ponorogo - Trenggalek	-8.04536	111.65561	7	h
+Balai Pengobatan dan Apotik Argosari	Jl. Marsma TNI Anumerta R. Iswahjudi No.59, Madiun	-7.62544	111.49615	7	h
+Apotek Probolinggo	Jalan Panjaitan Brak, Probolinggo	-7.75297	113.21014	7	h
+Apotik K-24	Jl. Pb. Sudirman No.55, Situbondo	-7.70798	113.99747	7	h
+Apotek Bersama	RT.01/RW.01, Blitar	-8.10535	112.18569	7	h
+Erha Apothecary Tp 6	Jalan Tunjungan, Surabaya	-7.26179	112.74047	7	h
+Apotek Kimia Farma Situbondo	Jl. Basuki Rahmat No.162B, Situbondo	-7.70344	114.01344	7	h
+Apotek Kimia Farma Dhoho	Jl. Stasiun No.47, Kediri Kota	-7.81697	112.01351	7	h
+Apotek Aqilah Lontar	Jl. Raya Lontar No.243, Surabaya	-7.28331	112.66434	7	h
+Apotek Diponegoro	Jl. Diponegoro No.70 E, Rembang	-6.70406	111.33896	7	h
+Apollo plafon PVC Pasuruan	Jl.Raya Surabaya - Malang selatan pom bensin Bandulan, Pasuruan	-7.56113	112.68763	7	
+Apotek Kimia Farma Kertosono Nganjuk	Kertosono Nganjuk	-7.60062	112.09940	7	h
+Apotek Jago Pusat Waras	Jl. Raya Ngunut II No.59a, Tulungagung	-8.10440	112.01014	7	h
+Apotik Puspa Husada	Jalan Soekarno-Hatta, Ponorogo	-7.86020	111.46922	7	h
+Apotek Martonegaran	Jl. Ring Road, Sragen	-7.42428	111.03230	7	h
+Apotik Sehat Jaya	Jl. Raya Porong, Sidoarjo	-7.53633	112.70068	7	h
+Apotek Gambiran	Jl. Airlangga No.15, Rembang	-6.70643	111.33628	7	h
+Apotek Hero	Jl. Sumber Suko, Malang Kabupaten	-7.82924	112.69525	7	h
+Pucang Apotik	Jalan Pucang Anom Timur 34, Surabaya	-7.28350	112.75570	7	h
+Apotek Sunan Perapen	Jl. Usman Sadar No.18 A, Gresik	-7.15400	112.65039	7	h
+Klinik dan Apotek Sakinah	Jl. Raya Bakalan-Tembelang, Jombang	-7.50601	112.23305	7	h
+Apotik Farhan	Jalan Kamboja 16, Sumenep	-7.01271	113.86445	7	h
+Depot Mie Apong Sampurna	Jl. Kaca Piring No.35, Jember	-8.16673	113.68730	7	f
+Klinik & Apotek Banyumanik	Jl. Dr. Sutomo No.4, Kediri Kabupaten	-7.76016	112.17403	7	h
+Apotek Nasruhan	Jl. HOS Cokroaminoto No.14, Ponorogo	-7.87086	111.47032	7	h
+Apotek Fathur Farma	Jembrana	-8.33543	114.55502	7	h
+Apotek Media Farma	DepanTerminal Bus, Jl. Raya Purwantoro, Wonogiri	-7.84709	111.26321	7	h
+Apotek Saraswati	Jl. Raya Purwosari, Pasuruan	-7.77199	112.74611	7	h
+Apotek Petra	Jl. Ahmad Yani No.46 Blok D, Malang Kabupaten	-8.12536	112.57212	7	h
+Apotik Mitra Farma	Jl. Kranggan No.57i, Surabaya	-7.25597	112.73268	7	h
+Apotek & Praktek Bersama Dia Farma	Jalan Raya Wonoasri No.45, Kediri Kabupaten	-7.76476	112.14888	7	h
+Apotek MITRA SEHAT	Jalan Trunojoyo 93, Sumenep	-7.01022	113.85818	7	h
+Apotek Mal 24	Jl. Pahlawan Sunaryo No.280, Pasuruan	-7.65428	112.69550	7	h
+Apotek Udayana	Jalan Udayana 42, Jembrana	-8.35564	114.61537	7	h
+Apotek Rahayu Dua	Gg. I No.58, Pati	-6.74607	111.04162	7	h
+Apotik Mitra Syifa	Jl. Mastrip, RT.02/RW.01, Blitar	-8.06000	112.05662	7	h
+Klinik Apotik Kimia Farma Banyuurip 2 Surabaya	Surabaya	-7.26901	112.71474	7	h
+Apotek Palembang	Jl. Dr. Sutomo, Magetan	-7.65159	111.32137	7	h
+Apotek Pangsud Gresik	Jl. Panglima Sudirman No.68, Gresik	-7.16601	112.65455	7	h
+Apotek Merjosari	Jalan Joyo Tambak Sari 32, Malang Kota	-7.94521	112.60674	7	h
+Nusantara Apotek	Jalan Jenderal A Yani 51, Magetan	-7.65380	111.32641	7	h
+Apotek Bahagia	Jl. Raya Denpasar - Gilimanuk Depan Puskesmas 1, Banjar Pasa	-8.35789	114.63383	7	h
+Kimia Farma Apotek	Jalan Ngurah Rai 10, Tulungagung	-8.06595	111.90731	7	h
+Prima Apotik	Jalan Dr Wahidin 47, Sumenep	-7.01027	113.86464	7	h
+Apotek Sumber Waras	Balongrejo, Bojonegoro, Jawatimur	-7.28936	111.95559	7	h
+Apotik Paten Jaya	Jalan Rungkut Madya 111, Surabaya	-7.33138	112.77980	7	h
+Apotek Bapangan Sehat	Ruko Bangunsari kavling 16, Pacitan	-7.95223	111.27013	7	h
+Apotek Bhakti Santoso	Jl. Pangeran Diponegoro No.100, Tulungagung	-8.06825	111.90124	7	h
+Apotek Setya Farma	Jl. Dr. Soetomo No.11, Nganjuk	-7.66089	111.87061	7	h
+Bakaran Apoeng	Jalan Raya Bypass KM 54/5, Mojokerto	-7.48366	112.45119	7	f
+Apotek Duta Farma II	Jl. Adityawarman No.80, Surabaya	-7.29343	112.73076	7	h
+Agung Farma Apotik	Jl. Sultan Agung No.17, Jember	-8.16923	113.70041	7	h
+Apotik Sumber Waras	Jl. Raya Panglima Sudirman No.356 358, Probolinggo	-7.75869	113.22817	7	h
+Apotek Sumber Sehat	Jl. Cempaka No.16 A, Blitar Kota	-8.10255	112.15764	7	h
+Kimia Farma Apotek	Jalan Dr. Susanto Kaborongan Pati Lor Kec. Pati	-6.74681	111.04156	7	h
+Apotik Husada	Jalan Ahmad Yani 28, Kediri Kabupaten	-7.76336	112.19786	7	h
+Apotek K3	Perumahan, Jl. Gn. Sari Indah Blk. K No.3, Surabaya	-7.31699	112.70490	7	h
+Apotik Lawu	Jalan Lawu 10, Blitar Kota	-8.09623	112.16267	7	h
+Apotek Karya Husada	Jalan Trunojoyo No. 1-3, Tambakbayan, Mangkujayan, Kecamatan	-7.86503	111.46080	7	h
+Apotek Kimia Farma Usman Sadar	Jl. Usman Sadar No.98, Gresik	-7.15670	112.64896	7	h
+Wilis Farma Apotek	Jalan Dr Saharjo 10, Kediri	-7.81673	111.98915	7	h
+Apotek Tufail	Jl. Kartini No.551, Sumenep	-7.00384	113.86468	7	h
+Apotek Trio Husada	Jl. Ikan Tombro Barat No.47, Malang Kota	-7.92302	112.63392	7	h
+Apotek Auliya Farma	Jl Raya Wonorejo No 5\n, Kediri Kabupaten	-7.80841	112.24348	7	h
+Apotek Kimia Farma 470 Blambangan	Jl. Basuki Rahmat No.69, Banyuwangi	-8.20192	114.37432	7	h
+Mie Apong Cabang Muktisari	Jl.Basuki Rahmat, Jember	-8.20034	113.69913	7	f
+Apotek Kedungwinong	jln. sunan prawoto No.km 2, RT.02/RW.01, Pati	-6.93724	110.89784	7	h
+Apotik Confi D	Jalan Teratai 38, Jombang	-7.53881	112.24398	7	h
+Apotek Jogoroto	Jalan, Jombang	-7.59235	112.27014	7	h
+Apotek Rahmat Pati	Jalan Banyu Urip KM 1 Sukoharjo Rt 4 Rw 2 Margorejo Pati Jaw	-6.76786	111.00714	7	h
+Apotek Nur Rohmah	Dukuh Sumber Agung No.Rt/Rw 04/02, Ponorogo	-7.94015	111.44586	7	h
+Sentra Medika Surabaya - Klinik, Laboratory, Apotik	Jalan Raya Tenggilis, Surabaya	-7.32017	112.75993	7	h
+Apotek Sriti	Jl. Ronggowarsito No.46, Kediri Kota	-7.81217	112.00982	7	h
+Apotek Kimia Farma 243 Arjuno	Jl. Arjuno No.151, Surabaya	-7.26759	112.72866	7	h
+Apotek k24 semolowaru	Jalan Semolowaru 124, Surabaya	-7.30059	112.77785	7	h
+Apotik Krishna	Perum Delta Surya, Sidoarjo	-7.44675	112.70230	7	h
+Apotek Glory	Ruko Taman Gapura Blok W1/ 15B, Surabaya	-7.28482	112.65645	7	h
+Apotek Sri Wijaya Medika	Jalan Wijaya Kusuma, Jembrana	-8.35537	114.62195	7	h
+Nikita Apotik	Jalan Kyai Haji Agus Salim, Tulungagung	-8.05983	111.90401	7	h
+Mercury Apotik	Jalan Griya Kebraon Selatan XI, Blok F4-41, Surabaya	-7.33186	112.69891	7	h
+Apotek Bella	Jl. Maritim, Sidoarjo	-7.49452	112.72093	7	h
+Apotik Sumber Laris	Jl. Pahlawan Trip No.17, Malang Kota	-7.96759	112.62067	7	h
+Mie Apong Tanggul	Jln Pb Sudirman Tanggul, Jember	-8.16230	113.45070	7	f
+Apotek Setia	Jl. Kesehatan No.14, Pamekasan	-7.15771	113.48447	7	h
+Kimia Farma Apotek	Jalan Pahlawan Kedung Indah Kedungwaru Kec. Kedungwaru, Tulungagung	-8.05325	111.90813	7	h
+Bakaran Apoeng	Jalan Raya Bypass KM 54/5, Mojokerto	-7.48906	112.44788	6	f
+Apotek Irma Mulia	Jl. Raya Ngadiluwih No. 118, Kediri	-7.87262	112.00034	6	h
+Apotik Granit Nila	No. 12D Blok A-18, Jl. Granit Nila, Gresik	-7.33503	112.63776	6	h
+Apotek Amelis	Jalan Ahmad Yani 114, Ponorogo	-7.87811	111.46989	6	h
+Apotik Zaitun Farma	Jl. Danau Bratan C.4/A14, Malang Kota	-7.97662	112.66378	6	h
+Apotek Medico	Jl. Sulawesi No.16, Madiun	-7.62803	111.52247	6	h
+Apotek Utama	Pati	-6.87404	111.04621	6	h
+Apotek Purwodadi Farma	Pasuruan	-7.80689	112.73792	6	h
+Apotik Wartindo Farma	Jl. K.H. Dewantoro, Pati	-6.70860	111.14091	6	h
+Apotek Tirto Farma Malang	Jalan Tirto Utomo 71, Malang	-7.92784	112.59417	6	h
+Apotik Tenojaya	Jl. Banyu Urip No.314, Surabaya	-7.26889	112.71546	6	h
+Apotek Adam Jaya	Jl. Alun-Alun Barat No.71a, Pasuruan	-7.59718	112.78394	6	h
+Apotek Sumber Baru	Jl. Ahmad Yani No.11 a, Probolinggo	-7.74479	113.21236	6	h
+Apotek Armina	Pati	-6.76149	111.16457	6	h
+Argopuro Apotik	Jalan Argopuro 56, Surabaya	-7.25972	112.72995	6	h
+Apotek Mbaran	Jalan Raya Demuk 33, Tulungagung	-8.13198	112.01488	6	h
+"Apotik "Sumber Waras""	Jalan Seruni 14, Blitar Kota	-8.10005	112.16740	6	h
+Apotek Sumber Slamet	Jl. Kapten Kasihin No.160, Tulungagung	-8.05596	111.90133	6	h
+Apotek Osadha	Jl. Antartika No.19, Sidoarjo	-7.43099	112.72362	6	h
+Apotek Sunan Perapen	Jalan Usman Sadar 18, Gresik	-7.15659	112.64878	6	h
+Klinik dan Apotek Elshadai	Jl. Mangga No.58, Kediri Kota	-7.83055	112.01534	6	
+Apotek Arosbaya	Jalan Rongkemasan 88, Bangkalan	-6.94238	112.83907	6	h
+Apotek Diponegoro	Jl. Diponegoro No.26 A, Bojonegoro	-7.15805	111.88210	6	h
+Apotek Indah	Jalan KH M. Kholil Gg. V Pasarkapok Timur Demangan Kec. Bang	-7.03287	112.74503	6	h
+Apotek Kimia Farma Karanganyar	Karanganyar	-7.59710	110.95031	6	h
+Apotik Sahabat Jaya	Jl. Panglima Sudirman No.96a, Malang Kabupaten	-7.89556	112.66595	6	h
+Apotek Brantas	Jl. Lawu No.26, Karanganyar	-7.59814	110.95484	6	h
+Apotek Kimia Farma 180	Jl. Pahlawan No.10, Sidoarjo	-7.44977	112.70827	6	h
+Apotek Suru Geyer	Plosorejo, Suru, Geyer, Kabupaten Grobogan, Jawa Tengah 5817	-7.22090	110.90456	6	h
+Apotek Sari	Jalan Panglima Sudirman 240, Madiun Kabupaten	-7.55026	111.63509	6	h
+Apotek Natanette	Ruko klampis square, Blk. A No.28, Surabaya	-7.28722	112.77584	6	h
+Apotek mimbar	Jl. KH. Mimbar, Jombang	-7.53439	112.23491	6	h
+Apotek Raharjo	Jalan Bendul Merisi 80, Surabaya	-7.30610	112.74304	6	h
+Apotek Abadi Jaya Farma	Jl. Dr. Sutomo No.12, Madiun	-7.62064	111.52435	6	h
+Apotek Farmarin	Jl. Jemur Andayani II No.1, Surabaya	-7.33146	112.73170	6	h
+Apotik Sarinah Probolinggo	PB. Sudirman, Probolinggo	-7.78032	113.18813	6	h
+Apotek Bumi Sehat Surabaya	Jl. Hayam Wuruk No.52, Surabaya	-7.29938	112.72727	6	h
+Kimia Farma Apotik	Jalan Jawa 12, Jember	-8.16906	113.71345	6	h
+Apotek Pelengkap	Jl. IR. H. Juanda, Jombang	-7.54868	112.23552	6	h
+Apotek Pemuda	Jl. Pemuda No.27, Grobogan	-7.08973	110.91763	6	h
+Apotek K-24 Dinoyo Malang	Jl. Mayjend Haryono No.192, RT.01/RW.05, Malang	-7.93751	112.60629	6	h
+Apotek Khazam	Blora	-7.16840	111.49978	6	h
+Apotek Bella	Jl. Raya Karang Asem No.2, Surabaya	-7.25503	112.76559	6	h
+Apotek Eka Sugih Waras	Jl. Raya Kapas No.89, Bojonegoro	-7.19797	111.93015	6	h
+Apotek Paramita Kendedes	Jalan Panji Suroso Blok A-5, Malang	-7.93323	112.64996	6	h
+Apotek Anugrah Sehat	Jalan Hasanudin, Kenayan, Tulungagung	-8.05600	111.90635	6	h
+Apotek Thamrin Tiga Lima	Jl. Thamrin No.35, Madiun	-7.62775	111.53275	6	
+Apotek Kimia Farma 116 Blimbing	Jl. Laksda Adi Sucipto No.148, Malang Kota	-7.94399	112.64856	6	h
+Apotik Bahari	Jalan Perintis Kemerdekaan 9, Sragen	-7.42633	111.03310	6	f
+Apotek Rejo Sehat Borolor Sumberjo Purwoasri Kediri	dusun Borolor desa Sumberjo kec purwoasri, Kediri	-7.62602	112.16898	6	h
+Apotek Sentanan	Jl. KH. Ahmad Dahlan No.31, Mojokerto	-7.46838	112.43351	6	h
+Apotik Segara Medika	Jl. Dr. Sutomo No.4, Jembrana	-8.36031	114.62183	6	h
+Apotek Fastabiq Sehat Pati	Jl. Raya Pati-Tayu Km.03, Tambaharjo, Pati	-6.72642	111.05193	6	h
+Apotek Kimia Farma Sutoyo	Jl. Letjen Sutoyo No.107, Malang Kota	-7.95594	112.63811	6	h
+Apotek Madani	Jalan Kapten Kyai Ilyas 25, Lumajang	-8.13266	113.22034	6	h
+"Apotek "Berkat Sehat""	Jalan Raya Harinjing 11, Kediri Kabupaten	-7.80916	112.28950	6	h
+Kimia Farma Wiyung Apotik	Jalan Raya Menganti 17, Surabaya	-7.31398	112.69883	6	h
+Apotek k-24 diponegoro madiun	Madiun, Jalan Pahlawan 38	-7.62380	111.53114	6	h
+Kimia Farma Wiyung Apotik	Jalan Raya Menganti 16, Surabaya	-7.30976	112.67577	6	h
+Apotek Putra Rahayu	Jl. Demuk No.78, Tulungagung	-8.12851	112.01493	6	h
+Apotik DIANA	Jl. Brigif 6, Sukoharjo	-7.57019	110.86718	6	h
+Lativa Apotik	Apotik Lativa, Jl. Panjaitan No.16, Jember	-8.17829	113.70549	6	h
+Klinik & Apotek Petahunan Medika	Jalan Gatot Subroto 15, Pasuruan	-7.63452	112.87907	6	
+Apotek Dekha Farma (Dekha Farma Group)	National Rte 3 No.16, Trenggalek	-8.04733	111.66633	6	h
+Apotek Amorita Farma	Surabaya	-7.25979	112.66001	6	h
+Boldi Apotik	Jalan Jenderal Gatot Subroto 31, Malang	-7.98740	112.63555	6	h
+Apotek Kimia Farma 459 Lidah Wetan	Jl. Raya Menganti No.854, Surabaya	-7.30688	112.66600	6	h
+Apostolic Community Church	Bukit Golf Mediterania GF 2-1, Citraland, Surabaya	-7.29584	112.62923	6	m
+Apotek Gledug	Jl. Dr. Sutomo, Tulungagung	-8.07162	111.89426	6	h
+Apotek Damayanti	Jl. Raya Bebekan No.24, Sidoarjo	-7.34542	112.69917	6	h
+Apotek Sanggar Farma	Jalam Lampon. Pesanggaran, Banyuwangi	-8.56318	114.10032	6	h
+Apotek Ubaya	Jl. Tenggilis Mejoyo, Surabaya	-7.31937	112.76704	6	h
+Apotek K-24	Jalan Pahlawan 10, Mojokerto	-7.47679	112.43963	6	h
+Apotek Sehat Abadi	Jl. Cempaka No.25, Kudus	-6.80639	110.85188	6	h
+Tambak Rejo Apotek	Jalan Tambak Rejo 51, Surabaya	-7.24559	112.75893	6	h
+Apotik Karunia Farma	Menganti Keramat 19, Surabaya	-7.31352	112.70036	6	h
+Apotek Kimia Farma 526 Rungkut	Jl. Rungkut Madya No.97, Surabaya	-7.33147	112.77876	6	h
+Apotek Abdullah	Jl. Raya Leces No.96, Probolinggo Kabupaten	-7.84619	113.22918	6	h
+Apotek Montong Sehat	Tuban	-6.94927	111.88455	6	h
+Apotek Bumi Sehat	Jl. Slamet Riyadi No.165, Sragen	-7.42280	111.02855	6	h
+Apotek Sumberan	Jl. Kop Soetomo Sumberan, Jember	-8.33805	113.60748	6	h
+Apotek Hardian Pharma	Jalan Pondok 10/1, Sidoarjo	-7.44471	112.72903	6	h
+Apotek 7 Gedangan	Jl. Ahmad Yani No.49, Sidoarjo	-7.38769	112.72796	6	h
+Apotik Bima 5	Jl. Gajah Mada No.120, Jember	-8.17570	113.68470	6	h
+Widya Farma Apotek	Jalan Raya Timur, Kebayanan Pedakan, Bener, Sragen	-7.40010	111.06252	6	h
+Apotek Nabila Farma	Jalan Raya Bugis 59, Malang Kabupaten	-7.95225	112.68102	6	h
+Apotek Kimia Farma Pahlawan	Jalan Pahlawan 60, Madiun	-7.62981	111.51942	6	h
+Apotek Santri Farma	Jl. Anggrek No.45, Situbondo	-7.69547	113.99502	6	h
+Apotek Sehati	Jl. Kolonel Sugiyono No.2B, Pati	-6.74308	111.02734	6	h
+Apotek Gosera Medica	Jl. Raya Cerme Kidul, Gresik	-7.23419	112.56494	6	h
+Kimia Farma 77 Apotik	Jalan S Wiryopranoto II K/5, Malang	-7.98463	112.63091	6	h
+Apotek Tika Farma	Jl. Lawu No.360, Karanganyar	-7.59450	110.94341	6	h
+Kimia Farma Apotek	Jalan Raya Sedati Gede 57, Sidoarjo	-7.37792	112.76279	6	h
+Apotek Ridya Farma	Jalan Gajah Mada No.35, krajan, Sukorejo, Ponorogo	-7.84823	111.41977	6	h
+Apotek Betro	Jalan Garuda 100, Sidoarjo	-7.39100	112.76033	6	h
+Apotek Zurisa	Jl. Jagiran No.76, Surabaya	-7.25439	112.76131	6	h
+Apotek Hapsari	Jl. Kendung No.11, Surabaya	-7.24684	112.63584	6	h
+Apotek Siti Farma	Jl Lidah Kulon No 116 Surabaya	-7.31352	112.65181	6	h
+Apotek Ardika	Jl. Adil Makmur No.57, RT.07/RW.02, Madiun	-7.75517	111.52411	6	h
+Apotek K-24	Jl. Tlk. Nibung No.8, Surabaya	-7.21619	112.73179	6	h
+Apotek Yos Sudarso	Jl. Yos Sudarso No.101, Tulungagung	-8.07332	111.89819	6	h
+Apotik K-24 Deltasari	Jl. Deltasari Indah Blok AP-12 Waru, Sidoarjo	-7.36484	112.73362	6	h
+Apotek Mugi Saras	Jl. Semeru, Tulungagung	-8.05429	111.86613	6	h
+Apotek Rizky Farma	Ruko Green View, Jl. Raya Pandaan - Bangil No.09 Blok R-4, Pasuruan	-7.64485	112.70969	6	h
+Apotek Garuda	Jl. Dr. Sutomo No.66, Madiun Kota	-7.62646	111.52363	6	h
+Apotek Pambontergayang	Jalan raya area sawah kenti no.46 prambontergayang, Tuban	-7.08891	111.92129	6	h
+Apotek Putra Jaya	Jalan Soekarno Hatta 50, Kediri Kabupaten	-7.76564	112.15911	6	h
+Apotek Drako Farma	Jl. Nginden Intan Raya No.43, Surabaya	-7.30427	112.76868	6	h
+Apotek Sendang Agung	Jalan Jember 12, Banyuwangi	-8.36609	114.14188	6	h
+Apollo Super Store	Jalan P Diponegoro 96, Tulungagung	-8.06798	111.90132	6	f
+apotik ken waras	Jl. Raya Wonogiri-Ponorogo No.Km.8, RT.01/RW.02	-7.81430	110.98859	6	h
+Apotek Surya	Jalan. Gatot Subroto 16, Sukoharjo	-7.57013	110.86735	6	h
+Apotek Kojo	Madiun	-7.63548	111.54800	6	h
+Apotek Asyifa dan Sora Baby Massage	Jalan RM. Said Gerdu Rejo RT 04/11, Karanganyar	-7.60882	110.96948	6	h
+Apotek Tekong	Jl. Diponegoro No.115, Jember	-8.27514	113.37080	6	h
+Apotek Koesbani Farma	Jl. Mayor Adi Dharma No.46, Jember	-8.37066	113.47547	6	
+Apotek Assyifa'	Pertokoan Graha Family Indah Klatak, Banyuwangi	-8.23648	114.35851	6	h
+Apotek Simo dan Toko Susu	Ngawi	-7.56529	111.30099	6	h
+Apotek Amira	Ruko Amirah Graha, Jl. Wonosari Lor No.99, Surabaya	-7.21999	112.75062	6	h
+Kapel Katolik Regina Apostolorum	Jl. Hasanudin, Batu	-7.86984	112.51058	6	m
+Apotek K-24	Jl. Gubernur Suryo No.1, Gresik	-7.15269	112.65075	6	h
+Apotek Atma Jaya	Jl. Dokter Wahidin Sudiro Husodo No.125, Pasuruan	-7.65777	112.90328	6	h
+Apotik Serasi	Jl. Kedungsari No.24, Surabaya	-7.26755	112.73426	6	h
+Apotek Sentra Berkat	Jl. Nginden Semolo No.2, Surabaya	-7.29984	112.77077	6	h
+Apotek CIA Medika	Jalan Dusun Sumber Agung No.34, RT.01/RW.02, Blitar	-8.12354	112.42007	6	h
+Apotek El-Farma Mantup	Jl. Raya Mantup No.83, Dusun Mantup Tengah, Lamongan	-7.27297	112.35633	6	h
+Pelita Apotik	Jalan KH Wahid Hasyim 97, Kediri Kota	-7.82262	112.00580	6	h
+Apotik PKBI	Jl. Indragiri No.24, Surabaya	-7.28995	112.73130	6	h
+Apotek Rumah Safa	Jalan Gayungsari Barat, Indonesia, Surabaya	-7.33797	112.71912	6	h
+Apotek Wardani Farma	Jl. Imam Bonjol No.101, Madiun	-7.62479	111.53645	6	h
+Apotek Pro Tha Farma	Jl. Imam Bonjol No.13, Sidoarjo	-7.36132	112.69546	6	h
+Apotek Hardian Pharma	Jalan Pondok 10/1, Sidoarjo	-7.44307	112.69937	6	h
+Apotek Kimia Farma Hasanudin	Jl. Hasanudin No.53, Kediri Kota	-7.81230	112.01997	6	h
+Apollo Park Jombang	Jombang, Indonesia	-7.54379	112.21775	6	
+Apotik gambiran Dr. Marsi, SpOG	Jalan Gambiran, Rembang	-6.70632	111.33646	6	h
+Apotek Hevia	Banyuwangi	-8.21903	114.36655	6	h
+Apotek SumberWuni	Jl. Sumber Wuni No.6a, Malang Kabupaten	-7.84750	112.69769	6	h
+Apotek Amanda	Jalan Jaya Negara, Indonesia, Mojokerto Kabupaten	-7.48304	112.43961	6	h
+apotik ibunda	Jalan R Suprapto, Purwodadi, Grobogan	-7.08957	110.90959	6	h
+Apotek Ronggo	Jalan Ronggowarsito, Ngawi	-7.39762	111.44386	6	h
+Apotek K-24	Jalan Raya Ngasinan 8, Gresik	-7.23664	112.60583	6	h
+Apotek Malinda	Jalan Gubernur Suryo 3, Probolinggo	-7.75869	113.20457	6	h
+Apotek One-Mei Farma	Jl. Ahmad Yani No.60, Jember	-8.26145	113.44858	6	h
+Apotek Rahima	Jl. Pulau Mas, Malang	-7.91010	112.62058	6	h
+Apotik Sarangan Medika	Jalan Sarangan 21, Malang Kota	-7.96023	112.63396	6	h
+Apotek Irma Farma	Jl. Raya Tlogomas No.5, Malang Kota	-7.92619	112.60164	6	h
+Apotek Maulana 5	Jember	-8.20803	113.60674	6	h
+Apotek Nindya	Jl. Tanah Merah III No.76, Surabaya	-7.23026	112.77012	6	h
+Apolonia Dental Care Surabaya	Jalan Wiyung 7b, Surabaya	-7.30807	112.70541	6	h
+Apotek dan Praktek Dokter Enggal Husada	Jl. Raya Mulyosari No.292, Surabaya	-7.26852	112.79623	6	h
+Menggala Apotik	Surabaya	-7.25774	112.73071	6	h
+Apotek Syamil Khan Farma	Tomang Mate Blumbungan Larangan, Pamekasan	-7.11965	113.49915	6	h
+Apotek Bima	Jl. Panglima Sudirman No.251, Madiun	-7.63046	111.51850	6	h
+Apotik Mustajab	Apotek, Malang Kabupaten	-8.12768	112.57125	6	h
+Apotek Kimia Farma Klampis Jaya	Jalan Klampis Jaya Ruko Klampis Square A 30, Surabaya	-7.28738	112.77596	6	h
+Apotek Akmal Sehat	Jl. Gajah Mada No.10, Grobogan	-7.09736	110.91170	6	h
+Apotek Puro Sehat	Purwokarto, rt04, RW.01, Sragen	-7.45941	111.04604	6	h
+Apotek Millenium	Jl. Sumatra Madiun No.11	-7.62184	111.52324	6	h
+Apotik Simpang	Surabaya	-7.26282	112.74113	6	h
+Apotik Sumber Sehat	Jalan Lawu 42, Kediri Kabupaten	-7.77212	112.19347	6	h
+Apotek Satelite	JL. Satelit Utara VIII, Tandes Kidul, Sukomanunggal, Blok BT, Surabaya	-7.26417	112.69363	6	h
+Apotek Warujayeng	Jl. R.A. Kartini No.23, Nganjuk	-7.62410	112.01974	6	h
+Toko Mas Apollo	Jalan Waspada 1, Surabaya	-7.24169	112.74210	6	
+Apotek Kanigoro	Blitar Kabupaten	-7.96066	111.99210	6	h
+Apotek Tata	Ruko Valensia, Jl. Raya Lontar PAL - 41, Surabaya	-7.28505	112.67451	6	h
+Raya Apotik	Jalan Jenderal Sudirman 107, Banyuwangi	-8.21225	114.37171	6	h
+Apotik Jambangan	Jl. Jambangan Kebon Agung No.39 A, Surabaya	-7.32005	112.71494	6	h
+Apotek Ngagel Jaya	Jl. Ngagel Jaya No.50, Surabaya	-7.29007	112.75570	6	h
+Apotek Menden Farma	Jl. Randublatung - Menden No.70, Blora	-7.24606	111.45521	6	h
+Apotek Kimia Farma Estheva Jemursari	Jl. Raya Jemursari No.203, Surabaya	-7.31667	112.75232	6	h
+Apotek Tiga Putra Farma	kel. bulu, kecamatan semen, Kediri	-7.81667	112.01701	6	h
+Apotik Tongan	Jalan Sukarjo Wiryopranoto 6, Malang	-7.98457	112.63119	5	h
+Apotek Haura Medika	Pati	-6.72375	111.15715	5	h
+Apotek Kradenan	Jl. Honggokusuman, Grobogan	-7.14906	111.14318	5	h
+Apotek Sekar Sari	Jl. S. Parman No.34A, Madiun	-7.62229	111.53338	5	h
+Apotek Visi Farma	Jl. Hasanudin No.33-35, Tulungagung	-8.05605	111.90463	5	h
+Apotek Kimia Farma Trunojoyo	Jalan Trunojoyo 75, Bangkalan	-7.02954	112.75338	5	h
+Apotek Fatih Farma	Jl.Sanan No.36 Watugede Singosari Malang	-7.90799	112.67336	5	h
+Apotek Citra	Jl. Ketintang Baru VIII No.5 001, RW.03, Surabaya	-7.31536	112.73012	5	h
+The New Apotek Cikal	Jalan Ketintang 14b, Surabaya	-7.31365	112.73090	5	h
+Apotek Joyo	Jl. Imam Bonjol No.40, Madiun	-7.62508	111.53944	5	h
+Apotek Kimia Farma Balongpanggang	Jl. Raya Balongpanggang No.14, Gresik	-7.26807	112.44653	5	h
+Apotek Ganesha	Jalan Hayam Wuruk 29, Grobogan	-7.09381	110.91784	5	h
+Apotek Saelendra	Jl. Letjen Sutoyo No.21, Banyuwangi	-8.22109	114.37148	5	h
+Apotek Tembaga	Jalan Tembaga 5, Malang Kota	-7.95391	112.64917	5	h
+Apotek Isyvina	Mojokerto	-7.49934	112.50227	5	h
+Apotek Puji Sentosa	Jl. Semeru No.104, Blitar	-8.09671	112.16214	5	h
+Apotek SumberWuni	Jl.Sumberwuni no 6a, Malang Kabupaten	-7.82639	112.70200	5	h
+Apotek K-24	Jalan Pahlawan 82, Sidoarjo	-7.44967	112.70902	5	h
+Apotek Sumber Waras	Jl. Dewi Sartika No.E. 41, Batu	-7.88248	112.53253	5	h
+Apotek Cipta Menanggal	Jl. Menanggal Utara No.58C, Surabaya	-7.34153	112.72166	5	h
+Apotik Dewi Farma	Jalan Udayana 3, Jembrana	-8.35478	114.61135	5	h
+Apotek Brayung Farma	Jalan Suryo Kusumo 24, Kudus	-6.82990	110.89657	5	h
+Apotik Kimia Farma	Jalan Cihampelas 7, Pasuruan	-7.68881	112.88112	5	h
+Apotik Sehat	Jl. Kusuma Bangsa No.13, Lamongan	-7.11418	112.40907	5	h
+Apollo Swalayan Grosir	Jl. Trunojoyo No.15-17, Pamekasan	-7.16195	113.48248	5	f
+Apotek Antara	Jalan Argopuro 64, Situbondo	-7.73640	113.68761	5	h
+Esti Farma Apotik	Jl. Kertajaya Indah Tengah No.27, Surabaya	-7.28210	112.77660	5	h
+Suropati Apotik	JL. Jend A Yani No.62, Probolinggo	-7.74516	113.21781	5	h
+Apotek Amayra Medica	Jl. Raya Sukodono No.532, Sidoarjo	-7.39604	112.71177	5	h
+Apotek Sengong Agung	Pandaaan - Malang Toll Rd No.17, Pasuruan	-7.75208	112.73189	5	h
+Apotek ANISA Babadan FARMA	Madiun	-7.54025	111.58485	5	h
+Apotek Karunia	Jl. Kembang Joyo, Pati	-6.74341	111.04554	5	h
+Apotek Stasiun Sehat	Jl. Raya Ngrayung No.58, Tuban	-7.02295	112.10011	5	h
+Apotik K 24	Jalan W.R Supratman Blok C3 Kav. 21, Malang	-7.96480	112.63568	5	h
+Apotek Sukowaras	Jl. Solo - Purwodadi, Grobogan	-7.12074	110.91052	5	h
+Anugrah Apotik	Jalan Raya Sedati Gede 83, Sidoarjo	-7.37434	112.76340	5	h
+Apotek Sooko Farma	Mojokerto Kabupaten	-7.51836	112.41469	5	h
+Apotek Tawangsari	Jalan Raya Penataran Tawangasari Kecamatan Garum Kab. Blitar	-8.06374	112.22166	5	h
+Apotek Jodo Sehat	Jl. Sultan Agung No.99, Tulungagung	-8.04240	111.90775	5	h
+Apotek Anugrah	Jl. Raya Sedati Gede Jalan Gebang Raya No.140, Sidoarjo	-7.37871	112.76248	5	h
+APP Apotek	Jl. Pondok Benowo Indah A/3, Surabaya	-7.23946	112.62920	5	h
+Apotek Kirana	jl Rejosari dusun krajan Rt02/Rw01 Glagah Banyuwangi	-8.21194	114.33597	5	
+Apotek Bintang Farma	jln. raya pasar tapen no 15 kudu jombang	-7.42782	112.28416	5	h
+Apotek Suruhwadang	RT03, RW.01, Blitar	-8.19695	112.10384	5	h
+Apotek Jaya Afiyah	Jalan, Sumenep	-7.03685	113.77703	5	h
+Wijaya Apotik	Jalan Kusuma Bangsa 11, Surabaya	-7.25829	112.74743	5	h
+apotik farmasi 1	Pamekasan	-7.16725	113.48035	5	h
+Apotek Bagiana	No.186 Blok C, Jl. Dharmahusada Indah I No.No, Surabaya	-7.27226	112.77699	5	h
+Apotek Alun Alun	Jl. Jendral Sutoyo No.19, Lumajang	-8.13338	113.22613	5	h
+Klinik dan Apotek Semen Gresik	Jl. Kalimantan No.179, Gresik	-7.14583	112.61492	5	h
+Apotek Adheeva Farma	Mlagen, Rembang	-6.77654	111.42374	5	h
+Apotekdelapantiga	Jl. Mujil-Mbulu Km.1 Kav 2A, Pati	-6.71938	111.20190	5	
+Apotek Apollo	Jl. Sidosermo II Airdas Blok F No.104 A, Surabaya	-7.31461	112.74944	5	h
+Oppo Apollo Pakuwon Mall (Supermall )	PAKUWON MALL, Lantai 1 Corridor C6-006 (Samping Kkv arah mas, Surabaya	-7.28916	112.67575	5	
+Apotek Tanjungrejo	Kudus	-6.78204	110.91191	5	h
+Apotek Berkat Jaya	Jl. Raya Gempol - Malang No.56, Pasuruan	-7.55954	112.69369	5	h
+Apotek Ges	Jl. Randu Blatung, RW.4, Blora	-7.15575	111.57333	5	h
+Apotek Sanita Farma	Jln Raya Pantai Prigi, DS. Watulimo, Kec. Watulimo, Trenggalek	-8.23540	111.70850	5	h
+Apotek Mojosongo	Jl. KH. Hasyim Asy'ari No.13, Jombang	-7.57005	112.23649	5	h
+Apotek Semesta Group	Jl. Rambipuji No.137 B, Jember	-8.27034	113.53947	5	h
+Apotik RSUD Jombang	Jl. KH. Wahid Hasyim No.52, Jombang	-7.54955	112.23643	5	h
+Apotik Sari Seha	Jl. W.R. Supratman No.117, Tulungagung	-8.06078	111.89984	5	h
+Apotek Sedudo	Jl. May Jend. Supeno No.76, Nganjuk	-7.66033	111.87115	5	h
+Apotek Muria Husada	Sebelah barat Pasar Gembong, Pati	-6.70927	110.94745	5	h
+Apotik Surya	Jl. Dhoho No.70, Kediri Kota	-7.81667	112.01328	5	h
+Apotek Kimia Farma Trenggalek	Jalan Soekarno Hatta 217, Trenggalek	-8.06676	111.70671	5	h
+Apotek Siska Farma	Jl. Pahlawan No.228, Tulungagung	-8.10333	112.01366	5	h
+Puspa Sari Apotek	Jalan Wiyung 19, Surabaya	-7.31260	112.70780	5	h
+Apotek Medika Utama	Surabaya	-7.27719	112.79929	5	h
+Apotek Renata Medika Farma	Jalan Laksamana Yos Sudarso Dawang Slahung, Ponorogo	-8.03310	111.41519	5	h
+Apotik Anugrah	Sidoarjo	-7.37555	112.75801	5	h
+Apotek Manjur	Jl. Sultan Agung No.17, Jember	-8.16924	113.70040	5	h
+Apotek Randu Kuning	Jalan Panjawi 55, Pati	-6.74086	111.03937	5	h
+Apotek Bagas Waras Toroh	Grobogan	-7.15731	110.90178	5	h
+Apotek Sumber Sehat Farma	Jl. Raya Wisma Tropodo No.AE -8, Sidoarjo	-7.35660	112.76333	5	h
+Apotek Bensar Farma	Bojonegoro	-7.26781	111.61720	5	h
+Apotek Sukacita	Jalan Kolonel Sugiono 40, Malang	-7.99936	112.63409	5	h
+Apotek Jagung Suprapto	Jl. Jaksa Agung Suprapto No.58, Gresik	-7.16153	112.65121	5	h
+Apotek Pink	Jl. Basuki Rahmat No.19, Pacitan	-8.19451	111.11149	5	h
+Apotek Veteran Sehat	Jl. Veteran No.64B, Blitar	-8.10305	112.16802	5	h
+Apotek Enggal Sehat	Banyuwangi	-8.48118	114.13322	5	h
+Apotek Yoma Abadi Farma	Jl. Raya Srono No.104, Banyuwangi	-8.40021	114.26655	5	h
+Apotek Wijaya Kusuma	Jalan Diponegoro No.44, Klegen, Kartoharjo, Madiun	-7.62373	111.53075	5	h
+Merdeka Apotik	Jalan Dr Soetomo 58, Madiun	-7.62509	111.52356	5	h
+Apotek Sumobito Farma	Jombang	-7.51384	112.34178	5	h
+Apotek Tanjung Raya Farma	Jl. Tj. Raya No.7, Tuban	-6.91403	112.08854	5	h
+Apotek Montong Sehat	Tuban	-6.94547	111.88184	5	h
+Apotek Diponogoro	Jalan Diponegoro Palraman Dawuhan Kec. Situbondo	-7.70766	114.00708	5	h
+Apotek Al-Afiyah	Blitar	-8.08756	112.03928	5	h
+Tower Farma Apotik	Jalan Banyu Urip 62, Surabaya	-7.27298	112.72465	5	h
+Apotek Arjasa	Jl. Raya Sengkaling, Malang Kabupaten	-7.91315	112.58440	5	h
+Apotek Manfaat	Jalan Diponegoro 43, Batu	-7.87226	112.52799	5	h
+Sidoarjo Apotik	Jalan Gajah Mada 105, Sidoarjo	-7.45557	112.71729	5	h
+Apollo Ban	Jalan Raya Gempol No.66, Pasuruan	-7.57347	112.69851	5	
+“Klinik & Apotek Cici” Sehat Medika	Jl. Raya Jimbaran Kulon,Wonoayu, Sidoarjo	-7.44059	112.63043	5	h
+Apotik Sidowaras Jombang	Jalan KH Wahid Hasyim 80, Jombang	-7.54706	112.23672	5	h
+Apotek Sumawe Dua	Jalan Hamid Rusdi 18, Malang	-7.96676	112.63821	5	h
+Apotek Jaten	Jalan Raya Solo Tawang Mangu KM 8.1, Karanganyar	-7.65919	111.14175	5	h
+Apotek Herbal dot com	Jalan Kapi Sraba Raya 2, Malang	-7.96242	112.66650	5	h
+Apotek Inas Farma	Jalan Kabupaten 4, Pamekasan	-7.19162	113.51355	5	h
+Apotik Waluyo	Jl. Sultan Agung, Jember	-8.16932	113.69994	5	h
+Apotek Fadila Husada	Sragen	-7.33233	110.95914	5	
+Apotek 46	Gabus Kel., Gabus, Pati, Indonesia	-6.83022	111.05389	5	h
+Apotek Semesta Group	Jalan Doktor Soebandi, Indonesia, Jember	-8.14524	113.71812	5	h
+Apotik Sumber Waras	Jalan Raya Ahmad Yani 135, Nganjuk	-7.60938	111.89956	5	h
+ApoteK Arya Farma Puger	Jember	-8.36660	113.47199	5	
+Apotek K-24	Jalan Raya Sukodono 3, Sidoarjo	-7.39554	112.71201	5	h
+Apotek Eliana Farma	Nganjuk	-7.67540	112.05683	5	h
+Apotek K24 Sidotopo Wetan Surabaya	Jl. Sidotopo Wetan I Luar No.43, Sidotopo Wetan, Kec. Kenjer	-7.23532	112.76413	5	h
+Apotek Mega Surya	Jl. Kalibutuh No.48, Surabaya	-7.25457	112.71830	5	h
+Apotik Amazing Ian	Jl. Pogot No.22, Surabaya	-7.23245	112.76641	5	h
+Apotek Bu' Haji	Surabaya	-7.30149	112.65781	5	h
+Apotek Nudiya Farma	GENTENG, Banyuwangi	-8.36648	114.18938	5	h
+Apotek Sumber Urip	Jl. Raya Banjarejo, RT.15/RW.05, Malang Kabupaten	-8.19037	112.62379	5	h
+Apotek Gambiran Farma	Jl. KH Wachid Hasyim No.65, Kediri Kota	-7.81743	112.00578	5	h
+Apotek Nabata	Jl. Petemon Timur No.90 I, Surabaya	-7.26847	112.72514	5	h
+Apotek Patilugu	Jl. Kota Blater, karang templek, patilugu, Jember	-8.36245	113.63033	5	h
+Apotek Iswoko	Jl. Pasopati No.25, Madiun	-7.65832	111.51730	5	h
+Apotek Medika Utama	Surabaya	-7.27701	112.80538	5	h
+Apotek K-24	Jl. Raya Bebekan Sepanjang, Sidoarjo	-7.34543	112.69942	5	h
+Pacar Keling Apotik	Jalan Pacar Keling 18,Pacarkeling,Tambaksari, Surabaya	-7.25913	112.75652	5	h
+Apotek Rayhan Farma	Jl. Raya Pagotan, Madiun Kabupaten	-7.70524	111.53732	5	h
+Apotek Sooko Farma	Mojokerto Kabupaten	-7.52251	112.41381	5	h
+Apotek Lubna Farma-Wotan	Ds. Wotan 01/01, Pati	-6.88721	110.88251	5	
+Apotek Keluarga Blitar	Jalan Cilincing 1, Blitar	-8.08004	112.16708	5	h
+Apotek JAGO	Pati	-6.89283	110.98527	5	h
+Apotik Amartya Gemilang	Jalan Gading Fajar C/22, Sidoarjo	-7.46452	112.70225	5	h
+Apotek Klakah	Lumajang	-7.99784	113.25012	5	h
+Apotek Puspa Indah Farma	Jalan Satsuit Tubun 2, Malang	-8.02182	112.62533	5	h
+Apotek Citra Indonesia	Jl. A. Yani, Banyuwangi	-8.22046	114.36860	5	h
+Menganti Apotik	Jalan Raya Menganti 443, Gresik	-7.30534	112.64281	5	h
+Mie Apong Samporna	Jl. Dr. Cipto Mangun Kusumo No.24, Bondowoso	-7.91835	113.81604	5	f
+Apotek Wahidin	Jalan Doktor Wahidin 63, Pasuruan	-7.66041	112.90163	5	h
+Apotek Sambirejo	Jalan Raya, Sragen	-7.42808	110.88821	5	h
+Apotik Kusuma	Jalan A. Yani 23, Probolinggo	-7.74530	113.21658	5	
+Apotik Kusuma	Jalan A. Yani 23, Probolinggo	-7.75200	113.22403	5	
+Apotek irian	Jl. Sultan Agung No.37, Ngawi	-7.39638	111.44717	5	h
+Apotek Forza	Jalan Diponegoro, Indonesia, Sidoarjo	-7.45133	112.71608	5	h
+Konsultan Apotek Jawa Timur	Graha Asri Sukodono B/11, Sidoarjo	-7.40926	112.67194	5	h
+Apotek Ragil Jaya	Jl. Serayu No.2-H, Surabaya	-7.28890	112.74171	5	h
+Apotek Jekulo	Jl. Raya Kudus - Pati No.58	-6.80618	110.91879	5	h
+Apotek Kimia Farma	Jl. Sumatra No.31B, Gresik	-7.15630	112.61526	5	h
+Apotek K-24 Margorejo Surabaya	Jl. Margorejo Indah No.84, Surabaya	-7.31737	112.73861	5	h
+Dwi Ayu Apotik	Jalan Bluru Kidul 7, Sidoarjo	-7.44726	112.72890	5	h
+Apotek Pagu Farma	Jalan, Kediri Kabupaten	-7.76868	112.08638	5	h
+Apotek kaffah farma - Slempit	Slempit, Gresik	-7.32443	112.51450	5	h
+Apotek Perdana	Jl. Raya Manukan Wetan, Surabaya	-7.25726	112.67067	5	h
+Apotek Afifa farma	Sumenep	-7.00662	113.85960	5	h
+Apotik Nurani	Jl. Anggrek No.45, Situbondo	-7.69502	113.99500	5	h
+Parkiran Apollo	Jalan Diponegoro, Tulungagung	-8.06851	111.90282	5	
+Apotik Mojoagung	Gambiran Utara, Jombang	-7.56830	112.33891	5	h
+Ayu Farma Lestari Apotek	Keranji Paciran, Lamongan	-6.87466	112.37526	5	h
+Apotek Wado Husada	Blora	-7.20051	111.50446	5	h
+Apotek Rajawali Farma	Kedungdung	-7.07032	113.24484	5	h
+Apotek Ganggu Farma	Jl. Raya Jetis, Mojokerto Kabupaten	-7.42703	112.46252	5	h
+Apotik Sunan Drajat	Jalan Raya Sawo Dukun	-6.97095	112.37966	5	h
+Apotek Jaya Sehat	Jalan Wr Supratman 10, Kediri Kabupaten	-7.77040	112.19620	5	h
+Apotik Kimia Farma	Madiun	-7.59571	111.58427	5	h
+Risa Farma Apotik	Jalan Deltasari Indah Bl AL/3, Sidoarjo	-7.36491	112.73785	5	h
+Apotek Sugeng	Jl. Petemon Bar. No.136, Surabaya	-7.26758	112.71897	5	h
+Jember Apotik	Jalan Jenderal Gatot Subroto 25, Jember	-8.17283	113.70024	5	h
+Apotek Putra Wahyu Farma	Jl. Dukuh Kupang Xxix No.27, Surabaya	-7.28448	112.71388	5	h
+Apotek Indah Farma	Bangkalan	-7.02668	112.74874	5	h
+Apotek Ainy Farma	Jl. Raya waru no. 8, Pamekasan	-6.97493	113.53941	5	h
+Apotek K-24 Wonokusumo	Jl. Tenggumung Wetan, Surabaya	-7.22494	112.75775	5	h
+Apotek Rahayu	Rambipuji	-8.28994	113.60098	5	h
+Apotek bintara husada	59181, Pati, Indonesia	-6.89133	111.09827	5	h
+Siswa Apotek	Jalan DI Panjaitan 70, Grobogan	-7.08499	110.91981	5	h
+Apotik Taurus	Jl. Pahlawan No.89, Madiun	-7.62994	111.51959	5	h
+Zahra Apotik	Jalan Siliwangi 81, Ngawi	-7.40767	111.43092	5	h
+Apotek Usaha Bakti	800 Mw, Jl. Raya Pakuniran, Probolinggo	-7.71809	113.50904	5	h
+Apotik Ghaza Farma	Jl. Raya Sragen - Solo, Karanganyar	-7.52662	110.90351	5	h
+Apotik Hapsari	Jalan Raya, Sidoarjo	-7.48873	112.71165	5	h
+Apotek Sari Sehat Farma	Jl. Pasar Besar No.108, Malang Kota	-7.98652	112.63441	5	h
+Apotek BB-14	Graha Kota, Jl. Raya Sungon BB No.14, Sidoarjo	-7.45209	112.68126	5	h
+Apotik Sugih Waras	Jalan R. A. KARTINI 30, Trenggalek	-8.05461	111.70905	5	h
+Apotek Mutiara Farma	Jl. Raya Beji, Pasuruan	-7.59764	112.78004	5	h
+Apotek Farmasiana	Jalan Dharma Husada Indah Utara IV 37, Surabaya	-7.27076	112.77581	5	h
+Apotik Puja II	Jalan Letjen M T Haryono 69, Bondowoso	-7.91747	113.81578	5	h
+Apotek Azzam Farma	Kepek	-7.90000	110.91701	5	h
+Apotek Sentral Medica	Jl. Raya Bebekan No.14A, Sidoarjo	-7.34548	112.69874	5	h
+Apoteka Beneva Farma	Jl. Pattimura No.22, Surabaya	-7.27434	112.69862	5	h
+Semen Gresik Apotik	Jalan Pramuka 27, Tuban	-6.89948	112.04621	5	h
+Apotek Cluring Raya, Cluring	Jalan Raya Sraten 38, Banyuwangi	-8.42443	114.23463	5	h
+Apotek Giri Sehat	Pasuruan	-7.67163	112.84918	5	h
+Bunderan Apollo Playground	Sidoarjo	-7.43187	112.69490	5	
+Apotik Jatifarma	Pasar Arjosari Kecamatan Arjosari, Pacitan	-8.20000	111.11700	5	h
+Apotek Teja Husada Farma	Jl. Panglima Sudirman No.1A, Malang Kabupaten	-8.11218	112.57634	5	h
+Apotek Delapan	Jalan Bongkaran 103, Surabaya	-7.22811	112.74726	5	h
+Apotek Pidjar Farma	RT.09/RW.02, Bojonegoro	-7.13175	111.76537	5	h
+Apotek BINA SEHAT	jln raya jabon mojoanyar mojokerto	-7.49387	112.45478	5	h
+Apotik Viva Generik	Jalan Wonokusumo 33, Surabaya	-7.22318	112.75108	5	h
+Wulan Jaya Roster Apollo	Karangrejo kav Bangkok Baru, Pasuruan	-7.58893	112.69498	5	
+Apotek Tegalgede	Jl. Urip Sumoharjo, Karanganyar	-7.60964	110.97075	5	h
+Apotek Sroyo	Jl. P. Sudirman Mejuwet' No.213, Bojonegoro	-7.16241	112.04633	5	h
+Guardian Apotik	Jalan Raya Tegalsari 80, Surabaya	-7.26601	112.73634	5	h
+Erha Apothecary Ciputra World	Mayjend Sungkono, Surabaya	-7.28113	112.72018	5	
+Apotek Yasan	Jl. Jayanegara No.173, Mojokerto Kabupaten	-7.48648	112.43983	5	h
+Bhakti Apotik	Jalan Pemuda 250, Pati	-6.75409	111.04263	5	h
+Apotek Nusantara	Jalan Pattimura Besuki, Situbondo	-7.73593	113.67533	5	h
+Apotek Arief	Trenggalek	-8.28151	111.71629	5	h
+Apotek Sido Waras	Kudus	-6.78457	110.89932	5	h
+Apotik Metro	JL A. Yani, No. 181, Bangunsari, Caruban	-7.53876	111.65603	5	h
+Giriwono Farma Apotik	Jl. R. Moh. Said No.9, Wonogiri	-7.80420	110.91555	5	h
+Apotik Melinda	Jalan Manyar Kertoarjo ii/3, Surabaya	-7.28072	112.76646	5	h
+Apotek Rafa Farma	Jl. Pogot No.53, Surabaya	-7.23246	112.76736	5	h
+Apotek Panacea	Jl. Kedungsari No.19A, Surabaya	-7.26822	112.73546	5	h
+Apotek Budi Jaya	Jl. Dr. Cipto No.53 A, Bojonegoro	-7.15747	111.88927	5	h
+Apotek Binar Farma	Jl. KH. Dewantara No.46, Jember	-8.25909	113.34399	5	h
+Apotek Viva Generik Klakah Rejo	Jalan Raya Klakah Rejo R/3, Surabaya	-7.25796	112.64729	5	h
+Asembagus Apotik	Jalan Raya 216, Situbondo	-7.75018	114.21204	5	h
+Asembagus Apotik	Jalan Raya 216, Situbondo	-7.74670	114.22658	5	h
+Apotik Ita	Jl. Dr.Sutomo No.61, Probolinggo	-7.75088	113.21758	5	h
+Apotek Bening	Jalan Letjend Suprapto No.101 Ronowijayan, Ponorogo	-7.85668	111.49326	5	h
+Apotek Alam Djaya	Jl. Pasar Besar No.110, Malang Kota	-7.98657	112.63453	5	h
+Apotek Suci Farma	Jl. Raya Permata Suci No.59, Gresik	-7.14961	112.59743	5	h
+Apotik Trijaya Abadi	Jl. Barata Jaya XIX No.48A, Surabaya	-7.30199	112.75919	5	h
+Apotek Jaya Medika	Jalan Ngagel Jaya Utara 76, Surabaya	-7.28931	112.75609	5	h
+Apotik Duta Farma	Jl. Raya Dukuh Kupang No.18A, Surabaya	-7.28101	112.71672	5	h
+Apotek Buana Farma	Jl. Trunojoyo Jl. Kauman No.81, Jember	-8.17546	113.69957	5	h
+Apotik Fokus	Jl. Griyo Mapan Sentosa, Sidoarjo	-7.36550	112.76700	5	h
+Apotek K-24 Indragiri	Jl. Indragiri No.9 A No, Surabaya	-7.28785	112.73164	5	h
+Apotek Kimia Farma	Jl. Rajawali No.13A, Sampang	-7.19763	113.24368	5	h
+Apotek Mitra Wahyu Utama	Jl. Imam Bonjol No.51, Sidoarjo	-7.36296	112.69542	5	h
+Apotek Sebelas Maret	Jl. Ki Hajar Dewantara No.60A, Surakarta	-7.55567	110.85725	5	h
+Apotek Priska Farma	Jl. D. Limboto Barat Blok A4 No. B8, Malang Kota	-7.96872	112.66006	5	h
+Apotek Citra Delta	Jalan Teuku Umar 3/63, Sidoarjo	-7.44873	112.71570	5	h
+Apotek PKPRI Farma	Jl. Rajawali No.9, Sampang	-7.19908	113.24187	5	h

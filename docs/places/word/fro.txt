@@ -1,0 +1,419 @@
+Front One Hotel Gresik	Jl. Veteran No.68, Gresik	-7.17385	112.65237	9	
+Front One Hotel Tulungagung	Jl. Pangeran Antasari No.1, Tulungagung	-8.05660	111.90392	9	
+Front One King Hotel Tuban	Jl. Basuki Rachmad No.123 - 125, Tuban	-6.89880	112.05820	9	
+Tsearah Frozen Food	Jl. Pelem 2 No.2, Wonogiri	-7.81743	110.92377	9	f
+Ikari Frozen Food	Jl. Yos Sudarso No.47, Trenggalek	-8.05358	111.70615	9	f
+GL8 Frozen Food	Jl. Kawi Atas No.16, Malang Kota	-7.97513	112.61884	9	f
+Frontage Coffee	Jl. Siwalankerto Utara No.9, Surabaya	-7.33504	112.73061	9	c
+Hersya Front One Inn Surabaya	Jl. Ketintang Baru III No.58, Surabaya	-7.31784	112.72995	9	
+Three Eight Front One Boutique Hotel	Jl. Hasanudin No.1, Batu	-7.86785	112.51028	9	
+Gress Frozen Food	Jl. Sumur Agung, RT.3/RW.2, Bojonegoro	-7.17662	111.99784	9	f
+Fanco Frozen Food & Snack	Jl. Klampis Semalang VI No.18B, Surabaya	-7.29095	112.77458	9	
+BbeQu Frozen Mart	Kertajaya IV Raya No.21, Surabaya	-7.27880	112.75233	9	f
+Nurma Frozen	Gg. Cindrawasih No.300, Kudus	-6.80263	110.85199	9	f
+Front One Hotel Sragen	Pmi Kabupaten Sragen, Jalan Raya Sukowati 524	-7.42477	111.01324	9	
+Trifal Frozen Food	Ruko, Jl. Letjend Suprapto No.113A, Jember	-8.18534	113.70303	9	f
+Aroedam Frozen	Jl. Syamsul Arifin No.84, RT.01/RW.05, Sampang	-7.20233	113.24422	9	f
+HOKI Frozen Food	Jl. Garuda No.19, Malang Kabupaten	-8.07360	112.59304	9	f
+Mau Kenyang Frozen Food	Griya Benowo Indah Blok N-11, Surabaya	-7.23891	112.63129	9	f
+Anyezz Frozen Food	Ringinmulyo, RT.04/RW.03, Banyuwangi	-8.48563	114.12206	9	f
+Pusat frozen Food Surabaya	Jalan Wisma Menanggal I 6, Surabaya	-7.33980	112.72050	9	f
+Puri Pancake Durian Frozen Food	lore tugu garuda No.100m Rt03, RW.08, Blitar	-8.07754	112.16325	9	f
+Frozen Food Hijrah	Jalan Granit Nila 12E, Gresik	-7.33330	112.63815	9	
+Gilingan Daging Segar & Bakso Frozen Bedali	Kediri Kabupaten	-7.96811	112.13268	9	
+Salsabila Frozen Food	Jl. Nasional 1, Rembang	-6.73184	111.66299	9	f
+Eka Jaya Frozen Food	Jl. Pramuka No.144a, Ponorogo	-7.86343	111.49076	9	f
+Front One Hotel Purwodadi	Jl. Gajah Mada No.89, Grobogan	-7.08845	110.89993	9	
+Omah Frozen Kurnia	Jl. Sunandar Priyo Sudarmo No.3, RW.5, Malang Kota	-7.95473	112.64496	9	f
+Front One Inn Kediri	Jalan Erlangga 10, Kediri	-7.80817	112.04169	9	
+Mazaya Frozen Food	Jl. Kemlaten X No.45, Surabaya	-7.32986	112.70632	9	f
+NJ Frozen Food	Jl. Tambak Asri No.217, Surabaya	-7.23844	112.71389	9	f
+Frozenan Mojokerto	Perumahan Jl. Citra Mas Land No.B-25, Mojokerto Kota	-7.48978	112.41514	9	f
+Front One Inn Kediri	Jalan Erlangga 26, Kediri	-7.80903	112.04391	9	
+Layana Frozen Food	kios A4, Ps. Sukun, Malang Kota	-7.99686	112.61960	9	f
+Oemah frozen	Jl. Lap., RT.2/RW.4, Lumajang	-8.10694	113.20774	9	f
+Secinta Frozen	Wiguna Tengah VIII No.15, Surabaya	-7.33715	112.80061	9	f
+Front One Inn Malang	Jalan Pisang Kipas 5, Malang	-7.94382	112.61815	9	
+Enggal Jaya Frozen	Jl. Sutoyo No.534, Madiun	-7.66966	111.53053	9	f
+BAROKAH frozenfood	Jl. Jaksa Agung Suprapto No.48a, Gresik	-7.16160	112.65161	9	f
+Hoki Tory Frozen Food	Jn. K.H.Wahid Hasyim Peden Ploso Pacitan	-8.20762	111.09925	9	
+Front One Budget Hotel Malang	Jalan Borobudur 22, Malang Kota	-7.94051	112.63873	9	
+NR Frozen	Jl. Dandang Gendis, Kediri Kabupaten	-7.81803	112.04327	9	f
+Yoiki Frozen Food	Jl. Kebonsari Tengah No.71, Surabaya	-7.32824	112.71203	9	f
+Griya Kaloka Frozen Food	Jl. Kenari No.48, RT.01/RW.04, Blitar	-8.11465	112.16373	9	c
+Mubarak Frozen Food	Jalan Serayu Timur 10, Madiun Kota	-7.64945	111.53191	9	s
+nayara.frozenfood	nayara beef dan frozen food \njl letnan tori subiantoro,bulu	-7.57095	110.89675	9	f
+ABC Frozen Food	Jl. Raya Bendosewu No.16, Blitar	-8.12053	112.27093	9	f
+Lucky Frozen Food n Snack	Wonorejo 3 no 25 Pasarkembang Tegalsari Surabaya	-7.27119	112.73399	9	
+Fahreza Frozen Food	Jl. Kalikepiting No.49-B, Surabaya	-7.26278	112.76663	9	f
+CF28 Frozen Food	Jalan Florencia Regency CF/28, Sidoarjo	-7.46738	112.72976	9	f
+Front One Inn Sidoarjo	Jalan Trunojoyo 41, Sidoarjo	-7.44798	112.72355	9	
+Front One Hotel Madura	Jl. Jokotole No.282, Pamekasan	-7.16270	113.50010	9	
+Yulia Frozen Food	Jl. Candi Mendut No.30-32, Malang	-7.94301	112.63221	9	f
+Al-Kautsar Frozen Food	Jl. Mawar IV No.23 - 25, Malang Kota	-7.95762	112.63312	9	f
+Tofumi Frozen and Groceries	Jl. Letjen Sutoyo Gg. Libra No.4, Probolinggo	-7.75681	113.20971	9	f
+Front One Hotel Mesir Surabaya	Jl. KH Mas Mansyur No.165, Surabaya	-7.22978	112.74073	9	
+Lina Frozen Food and Snack	Jl. Pesona Candi 4 blok AA-06, Pasuruan	-7.67118	112.90930	9	f
+Sembilan Frozen Food	Jl. Pahlawan Sunaryo No.352, Pasuruan Kabupaten	-7.65391	112.69666	9	f
+99 Frozen Mart Singosari	Jalan kartanegara, kelurahan candirenggo kecamatan singosari	-7.89000	112.66747	9	
+Athaya Frozen & Snack	100m Utara pasar jambon, Ponorogo	-7.91092	111.39070	9	f
+Umma Frozen Food	Jl. Klp. Manis No.22 A, Madiun	-7.64224	111.54052	9	f
+Pentol Pak Sam Frozen	Jl. Kalidami Gg. VB No.35, Surabaya	-7.27672	112.76460	9	
+Taza Frozen Food	Asyari, Jl. K.H. Hasyim Ashari No.5B, Malang Kota	-7.98191	112.62724	9	f
+Yeyen Frozen Food Store	Jl. Kendangsari Gg. Lebar No.102, Surabaya	-7.32449	112.75130	9	f
+Zahra Frozen Food & Henna Art	Jl. Teuku Umar No.70, Kediri Kabupaten	-7.77607	112.19209	9	f
+Nafi Frozen	Jl. Raya Babat No.354, Lamongan	-7.10043	112.17614	9	s
+Marem Frozen Foods	Jl. Salak No.21, Madiun	-7.55009	111.65457	9	f
+RH Frozen Food	Jl. Rakai Pikatan, Blitar	-8.03668	112.21781	9	f
+HS Frozenmart	Jl. Graha Indraprasta No.A1/10, Sidoarjo	-7.47885	112.65088	9	f
+Frozenpop Mart	jadi satu dengan TB. Lestari Jaya, Jl. MT. Haryono No.42, Malang Kota	-7.94419	112.61096	9	f
+Nurina Frozen Mart	Jl. Ikan Cumi-Cumi No.15, Malang Kota	-7.93100	112.63366	9	f
+Naya Frozen	Jl. Gatut Kaca, Blitar	-8.05470	112.12186	9	f
+Incipono Frozen Food	Pondok Candra, Jl. Mangga II No E287, Sidoarjo	-7.34571	112.77817	9	f
+Lusia Frozen Food	Jl. Mastrip 4 No.63, Jember	-8.16050	113.72578	9	f
+Aldo Frozen Food	Jalan Karate 25, Batu	-7.87467	112.51644	9	
+Erlinda Barokah Frozen Semanding	Jl. Pasar Belakang No.112, Tuban	-6.90663	112.06290	9	f
+Hilda Frozen	Ruko Graha Tirta, Jl. Tirta Raya No.12A, Sidoarjo	-7.35142	112.73850	9	f
+Ratu Frozen Food Malang	Buring Indah Regency 1, Jl. KH. Malik No.dalam Blok B2, RT.0, Malang Kota	-7.99538	112.65271	9	f
+Bu Jeng Frozen Food	Perum grsnd surya.Jl bougenville blok B 09 Srembi, Gresik	-7.17696	112.61456	9	f
+Evalina Frozen Market	Jalan Borobudur Agung 1, Malang	-7.93553	112.63226	9	f
+Lafarew Frozen Food Grosir dan Eceran	Raya Taman Suko Asri AA No 9 RT. 28 / RW. 7, Sidoarjo	-7.37529	112.69376	9	f
+Tante Frozen	Pasar Pahing, Jl. Bengawan Solo Utara No.30, Tanjungsari Kel	-8.08671	112.14712	9	
+FeBia Frozen Food	Jl. Berlian No.1 Blok 0, Tuban	-6.90256	112.03873	9	f
+Yesbeka Frozen Food	Jl. Slamet Riyadi No.53, Madiun Kota	-7.63031	111.54038	9	f
+Diandra Frozenfood	Perumahan Gunung Sari Indah Blok B No 8, Surabaya	-7.31485	112.70520	9	f
+Akbar 99 Frozen Food	Jl. Gubernur Suryo No.8, Gresik	-7.15164	112.64904	9	
+Agfa Frozen Food	Jalan Ratu Ayu 10, Sidoarjo	-7.36900	112.71336	9	c
+waroeng frontej	Jl. Ahmad Yani No.256, Surabaya	-7.33752	112.72890	9	c
+Faza Frozen Food	Komplek Kartanegara, blok C26, RT.9/RW.6, Malang Kabupaten	-7.89568	112.69112	9	f
+Cakra Frozen Food	Jl. Cokro Sukoanyar RT: 05, RW : 01, Malang Kabupaten	-7.98219	112.75412	9	f
+Ciffani Frozen Food	Dekat Service Radiator, Jl. Raya Gempol, Pasuruan	-7.65404	112.68903	9	f
+Wisma Frozen Surabaya	Jl. Wisma Permai Tengah V No No.CC-33, Surabaya	-7.27433	112.78696	9	f
+K-Dele Frozen Food	Jalan Soekarno Hatta 402, Malang Kota	-7.93860	112.62947	9	f
+Frozen GMS Sidoarjo	Jalan Griya Mapan 33, Sidoarjo	-7.36410	112.77448	9	f
+Griya Frozen Mahardika	Dsn.Sugihwaras, RT.13/RW.4, Kediri Kabupaten	-7.83075	112.13188	9	f
+takitaki frozen food	Jl. Parangtritis No.11A, Malang Kota	-7.96049	112.63065	9	f
+Donat Kentang Frozen DOTUQu	Jalan Munif 17, Batu	-7.87221	112.52690	9	f
+Pitulas Frozen Food	Jalan A Satsui Tubun 17, Malang Kota	-8.02092	112.62132	9	f
+Front One Inn Syariah	Jalan Soekarno Hatta 55, Jombang	-7.53745	112.25748	9	
+Rumah Ayam Potong & Frozen Food	jl Ir Soekarno, Kediri Kabupaten	-7.96810	112.13269	9	f
+Krajan Frozen Food	Jalan Manukan Krajan, Surabaya	-7.25966	112.66967	9	
+Agen Sosis Sakinah Frozen Food	pintu masuk perumahan sakinah residence, Jl. Raya Paiton, Probolinggo	-7.71577	113.51847	9	f
+Johan Frozen Food	PASAT TEMU, KEC. PRAMBON KAB. SIDOARJO	-7.43345	112.57368	9	f
+Deeyan Frozen Food	Jl. Medokan Keputih No.84, Surabaya	-7.29799	112.80034	9	f
+Easy Frozen Food	Jl. Sultan Agung No.32, Malang Kabupaten	-8.13186	112.57018	9	f
+Dian Abadi Frozen Food	Jl. Kebonsari Tengah No.4, Surabaya	-7.32483	112.71304	9	f
+Warak Frozen Foods	Jl. Raya Sumbersuko No.5, Malang Kabupaten	-8.04137	112.66508	9	s
+Billy Frozen food	jalan sarirejo gang 10, Lumajang	-8.13670	113.18218	9	
+Bin Salim Frozen Foods	Jalan layur, kelurahan gempeng, di depan perumahan permata a, Pasuruan	-7.59812	112.79131	9	f
+Nurayu Frozen Food	JL. dr. Sutomo, Perumahan BSD No. B3, Sidoharjo, Tj.anom, Nganjuk	-7.62823	112.01350	9	f
+PT EKA TIMUR RAYA front desk	Unnamed Road, Pasuruan	-7.80941	112.74380	9	
+Aura Frozen food Madiun	Jalan Dr Cipto 22, Madiun	-7.62978	111.52139	9	
+MS Frozen Food	Jl. Pandawa, RT.3 RW3, Sidoarjo	-7.48229	112.71940	9	f
+Mutiara Frozen	Jalan Dr Wahidin Sudirohusodo 65, Tuban	-6.89654	112.03967	9	f
+Metro Frozen Food	Jl. Raya Kandangan Gn. No.45, Surabaya	-7.25480	112.65135	9	s
+Front One Ratu Hotel	Jl. Bengawan Solo, Nganjuk	-7.58261	111.90334	9	
+Omah Daster & Frozen Food Mr Azka	Jl.Indrokilo Gg.masjid Annur RT.02 RW.04 Dusun BuluKrajan, D, Pasuruan	-7.69213	112.69079	9	
+Azolla Frozen Food Bojonegoro	Jl. Raya Kanor No. 428 Sumuragung - Sumberrejo, Bojonegoro	-7.17798	111.99765	9	f
+Faeyza Frozen foods	Jl. Srigoto No.29, Pati	-6.73881	111.01580	9	f
+Kurnia Foodies Frozen Food	Jalan Trunojoyo &, Jl. Ponorogo - Wonogiri	-7.86517	111.44891	9	f
+Pare Frozen	Jl. Dr. Sutomo No.15, Kediri Kabupaten	-7.76164	112.17261	9	f
+Tjap Nyonyah Frozenfood	Jalan Bhayangkara 10, Blora	-6.96406	111.43343	9	f
+Toko Barokah Frozen	Jl. Banyu Urip No.223A, Surabaya	-7.26852	112.71395	9	s
+Family Frozen Food	Jl. Punten No.58, Malang Kabupaten	-8.12779	112.56831	9	f
+Alin Frozen Food Pandaan	Jl. PDAM masuk kavlingan rt. 04 Plintahan, Pasuruan	-7.66285	112.68106	9	f
+Frozen Food 99	Jalan Supriyadi, Pati	-6.70583	111.06033	9	f
+Assyifa Frozen Food	Jl. Pahlawan No.143, RT.4/RW.2, Probolinggo	-7.75670	113.21986	9	f
+Hotel Front One Inn Kediri	Kediri Kota	-7.81577	112.02148	9	
+Neny Frozen Food	Gg. Tomat, Surabaya	-7.33427	112.69839	9	f
+Ammi Frozen Food and Herbal	Jl. Gajah Mada No.55, Blitar	-8.08103	112.32991	9	f
+Rameyo frozen brawijaya	Kediri	-7.76947	112.19246	8	f
+Frozen fish ikan kita	Jl. Cokroatmojo No.101, Pamekasan	-7.15921	113.47887	8	f
+Yoffa Frozen Food	Sinoman Gg. V No.3, Mojokerto	-7.47849	112.42905	8	s
+Bina Barokah Frozenfood	Jl. Manukan Madya No.155 - 17, Surabaya	-7.26268	112.67175	8	f
+Hero Frozen Mart	Jalan Kopral Sutomo 26, Jember	-8.32784	113.60873	8	f
+Baiti Arabian Frozen Food	Jalan Kalimas Madya I 46, Surabaya	-7.23112	112.73943	8	f
+Banaran Frozen Food	Jl. Panjaitan No.11, Kediri	-7.82983	112.03132	8	f
+MBK lemu frozen food	Medokan Semampir timur dam II no 170, Surabaya	-7.30873	112.80592	8	
+IFFA Frozen Food Karanganyar	Jalan Ronggowarsito 2, Karanganyar	-7.60171	110.97836	8	f
+Anugrah Jaya Frozen Food	Jl. Pulau Galang No.3, Malang	-7.99723	112.62496	8	s
+Vitara Frozen Food	Sumber Waras Indah II C12, Jl. Sumber Waras, Malang Kabupaten	-7.84589	112.70396	8	f
+Hoki Tory Frozen Food	Jn. K.H.Wahid Hasyim Peden Ploso Pacitan	-8.21104	111.09753	8	
+Irvan Frozenfoods	Jalan Raya Ngadirojo Wonogiri 30	-7.82362	111.06556	8	f
+Kenchic frozen food	Kertajaya IV Raya No.2, Surabaya	-7.27806	112.75219	8	
+Deya frozen food	Jl. Loceret-Nganjuk	-7.65254	111.90723	8	
+Front One Boutique	Jl. Baluran No.21, Malang Kota	-7.96620	112.62640	8	
+Diniati Frozen Foods	Jl. Mawar No.91 004, RT./Rw/RW.003, Jember	-8.27461	113.54144	8	
+Diva Frozen Food	Jl. Anusopati III RT 4, RT.4/RW.7, Malang Kabupaten	-7.88517	112.66288	8	f
+Fiera Frozen Food and Snack	Jl. Manukan Indah II No.7 blok 19 C, Surabaya	-7.26644	112.66566	8	f
+Mamaseafood frozen	Jl. Mutiara Sulfat II No.B1, Malang Kota	-7.96695	112.65268	8	
+Makku Frozen	Jalan Soekarno Hatta I 7, Malang	-7.93950	112.63119	8	s
+DeH4u Frozen Food Malang	Jalan Kendal Sari 2, Malang	-7.94543	112.62607	8	
+Toko Adlis Jaya Frozen Food	Jalan R. A. Kartini, Kediri Kabupaten	-7.71458	112.13124	8	s
+Dhevia Frozen Foods	Jl. Hasanudin desa No.31a, Batu	-7.90946	112.55827	8	f
+Kargo Frozen Food	Jl. Sidosermo VI No.31, Surabaya	-7.30975	112.75275	8	f
+Frontec Agritama Engineering	Komplek Pergudangan Safe & Lock, Jl. Raya Lkr. Timur No.2376, Sidoarjo	-7.46121	112.74371	8	
+WK Jaya Frozen	Jalan Rungkut Madya 31, Surabaya	-7.32637	112.77596	8	c
+Lucky Frozen Food n Snack	Jalan Pasar Kembang 25, Surabaya	-7.27009	112.72879	8	f
+Afco Fresh and Frozen Food	Jl. Kyai Haji Wahab Hasbullah No.174, Jombang	-7.51387	112.23296	8	f
+Indera Frozen Food and Snack	Griya Bayangkara Masangan Kulon Blok G3 No. 11, Sidoarjo	-7.37850	112.68725	8	
+Nadu Frozen	Jl. Raya Sonosari No.20, RT.51/RW.09, Malang Kabupaten	-8.03594	112.60707	8	f
+Alha Frozen Food	Jl. Mergan Musholla No.615G, Malang Kota	-7.98583	112.61545	8	f
+MH Frozen Food	Jl. Beringin 1 No.37, Sidoarjo	-7.36930	112.71918	8	f
+Syabil Frozen Food and Baso Aci	JALAN BUNGTOMO No.47, RT.3/RW.4, Mojokerto Kabupaten	-7.51688	112.56015	8	f
+Freza Frozen Food Store	Istana residence grogol tulangan, Sidoarjo	-7.45478	112.65257	8	
+Putra Frozen Food	Ponco, Jl. Raya Ponco - Jatirogo, RT.04/RW.01, Tuban	-7.10385	111.85980	8	f
+Tazza Laundry and Frozenan	Jl. Joyo Suko Gg. I No.33, Malang Kota	-7.94621	112.60258	8	
+AGEN frozen FOOD	JL.Kedamean, Surabaya	-7.30468	112.72704	8	f
+Jaya abadi frozen food	Jl. Ken Arok I, Malang Kabupaten	-7.89553	112.66658	8	f
+Nikita Frozen Food	Jl. Manukan Lor II G No.4, Surabaya	-7.25816	112.66525	8	
+Samnugnga Frozen Food	Jl. Pandowo No.212, Malang Kabupaten	-7.83126	112.70123	8	
+Callista Frozen Food & Snack	Jalan Bhayangkara 7 G/3, Sidoarjo	-7.37602	112.68684	8	
+Ayumeat and Frozen and Mitra Sukanda Djaya	Perumahan Grand Surya ( RWU A-31, Sidoarjo	-7.41274	112.75561	8	f
+Nuryadi Frozen	Jl. Raya Purwodadi - Blora, Grobogan	-7.07679	110.96764	8	s
+Candra Frosen Food	Apotik Hidup, Jalan, Gang Serai, Madiun	-7.60584	111.52231	8	
+Omah Frozen Jafara	Jl. Rogonoto No.64, RT.03/RW.01, Malang Kabupaten	-7.89356	112.67358	8	f
+Snack & Frozen Food corner	Jalan Sulfat 3F, Malang	-7.96273	112.65453	8	f
+Mama Frozen	Jl. Ki Ageng Gribig No.260, Malang Kota	-7.98316	112.66103	8	
+Go Front Ice Cream	Mentul Rt 05, RW.02, Blora	-7.13181	111.59564	8	f
+Tribuana Frozen Food	Jl. Tribuana Tungga Dewi No.08, Mojokerto Kota	-7.47911	112.42820	8	f
+Bellva Frozen	Jl. Simpang Sukun No.16, Malang Kota	-7.99521	112.62257	8	f
+Mister Sozis Frozen Food	Blora	-6.96434	111.41308	8	
+Yasvi Frozen Food	Jalan Sentono, Cangkring, RT.09/RW.02, Sidoarjo	-7.41909	112.64852	8	f
+Oi Frozen Food	Perumahan Wismasari, Jl. Nusantara IV No.52, Sidoarjo	-7.38237	112.74683	8	f
+Ida Frozen Food	ds.wates negoro.dsn.wates kec.ngoro, Mojokerto	-7.56482	112.65791	8	f
+Gelam Frozen Food and Snack	Perum, Jl. Graha Candi Mas Jl. Prambanan VI No.i46, Sidoarjo	-7.48680	112.71509	8	
+LYA Frozen Food	Jl. Semeru No.17B, Malang Kota	-7.97652	112.62876	8	f
+Rahma frozenfood	Jl. Kh. Khamdani III, Sidoarjo	-7.42951	112.72879	8	f
+Bakul Frozen Food	Pondok Sidokare Indah Blok AF/8, Jl. Sekolahan, Sidoarjo	-7.46155	112.70793	8	f
+Azelin frozen food	Jl. Donowati No.4 a / 2 d, Surabaya	-7.26763	112.70062	8	f
+Frozenfood Batu	Jl. Welirang No.13, Batu	-7.86357	112.55024	8	f
+Wiena Frozen Food	Jl. Perum Pesona Ikan Tombro Blk. E No.2, Malang Kota	-7.92200	112.63336	8	f
+Sasa Frozen Food	Jl. Klayatan II No.54, Malang Kota	-8.00222	112.61522	8	f
+Frozenku Retail & Grosir Madiun	Jl. Salak No.41B, Madiun Kota	-7.64312	111.53070	8	f
+BELKA Frozen Mart	Jl. Mastrip No.2, Blitar	-8.07701	112.33048	8	f
+Reihan Frozen Food	Jl. Raya Jarot, Mojokerto Kabupaten	-7.33050	112.41489	8	
+MaMi Salad Buah & Frozen Food	Jl. Pacar Keling Gg. V No.3, Surabaya	-7.26002	112.75877	8	f
+Frozen Food Flamboyan	Jl, RT.05/RW.01, Mojokerto Kabupaten	-7.47840	112.48428	8	f
+Assa Frozen Food Talok	Unnamed Road, Talok	-7.58956	112.46687	8	f
+DENUVYSS Frozen Food	Jl. Raya Nongkojajar, RT.03/RW.06, Pasuruan	-7.81433	112.75168	8	f
+Ur Bites Frozen & Healthy Food	RT 01 RW 06 Desa Karaban, Kec. Gabus, Pati	-6.83968	111.00601	8	f
+Toko Frozen Food Bu Ida	Perum. Wisma Sarinadi, Jl. Sepak Bola No.12, Sidoarjo	-7.44533	112.70728	8	f
+Marinka Frozen Food Surabaya	Jl. Barata Jaya IV No.2, Surabaya	-7.29932	112.75719	8	f
+WinnoZ Mart and Frozen Food	Jl. Gajah Mada No.70-64, Blitar Kabupaten	-8.08097	112.32979	8	s
+Naira Frozen Food	Jl. Raya Lilium Barat No.69, Sidoarjo	-7.40587	112.57356	8	f
+Abizar Frozen Food and Fruit	Bringin bendo rt 07 rw 02 no 03, Sidoarjo	-7.37535	112.65623	8	f
+Putri Frozen Food	Jl. Bungurasih Timur No.27, RT.01/RW.01, Surabaya	-7.34961	112.72675	8	f
+Paw Paw Frozen Food	De Adisucipto Residence, Blk. G No.8, Malang Kota	-7.94902	112.66331	8	f
+Elvaro Frozen Food	Dusun Krembangan, RT.5/RW.1, Sidoarjo	-7.35617	112.65755	8	
+DHI-NIE Frozen	Jl. Randu Barat No.49A, Surabaya	-7.22825	112.76231	8	f
+Top Food - Distributor dan Supplier Frozen Food	Jl. Penjawi No.48, Pati	-6.74306	111.03895	8	f
+Nya-Nyo Frozen	Jalan Anjuk Ladang 21, Nganjuk	-7.62026	111.89783	8	s
+Athaya Frozen & Snack	100m Utara pasar jambon, Ponorogo	-7.91415	111.39559	8	f
+Noula Frozen Food and Snack	Jl. Tembok Sayuran I No.22, RW.05, Surabaya	-7.25574	112.72020	8	
+Mie Ayam & Rumah Frozen Kerantil	Jl. Kerantil No.24, Blitar	-8.09852	112.15751	8	f
+Bica Frozen Food Tuban	Bica Frozen Food Tuban	-6.88508	112.03954	8	f
+Mikie Frozen Food (Pempek Kings)	Jl. Borobudur Agung Bar. III No.3, Malang Kota	-7.93503	112.63168	8	f
+Frozenmaret Rungkut	Jalan Rungkut Madya 85, Surabaya	-7.33114	112.77680	8	
+Front One Ratu Hotel Nganjuk	Nganjuk	-7.59940	111.90199	8	
+Hyuga frozen food	Unnamed Road, Wonogiri	-7.82163	110.93658	8	f
+ADAM Frozen Food Surabaya	Jl. Tambak Medokan Ayu No.8C Rungkut, Surabaya	-7.32738	112.80135	8	f
+Mbo Ndewor Frozen Food	Jl. Dukuh Kupang Timur XIX No.53, RT.007/RW.09, Surabaya	-7.28695	112.71674	8	f
+Athaya Frozen & Snack	100m Utara pasar jambon, Ponorogo	-7.91500	111.38168	8	f
+Paw Frozen Mart	Jl. Raya By pass Juanda No.5, Sidoarjo	-7.37367	112.75854	8	f
+SM_FrozenFood	Belah Kel., Donorojo, Pacitan, Indonesia	-8.07308	110.97102	8	
+Koun Frozen food	Jl Sawentar II No.F-110, Malang Kota	-7.94131	112.62594	8	f
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.44645	112.69856	8	
+Mama Frozen Food	Sidoarjo	-7.36094	112.73347	8	f
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.45168	112.68681	8	
+Frosty Mart	Jl. Diponegoro No.18, Sidoarjo	-7.45365	112.71463	8	s
+Kevin Frozen Food Sidoarjo	Kevin Frozen Food, Sidoarjo	-7.45168	112.66473	8	
+Oemmoe Frozen Food Co	Jalan Sumber Sari 203, Malang	-7.95188	112.60910	8	f
+takitaki_frozenfood_malang	Jalan Parangtritis 11A, Malang	-7.96049	112.63065	8	s
+Toko Frozen, Plastik,Dan Bahan Kue	Jl. Argopuro No.18, Kediri Kabupaten	-7.76630	112.19447	8	f
+Tabarak Frozen	Jl. Sidosermo Pd. IV No.350, Surabaya	-7.31005	112.75056	8	f
+Frozen Food Malang	jalan raya Dusun Terongdowo, Tirtomoyo Pakis Malang\n	-7.93730	112.67532	8	f
+Baylee Frozen Food	Jl. Kramat 1 gang A no. 4 Kasenih, Sampang	-7.19419	113.23640	7	f
+HTL Front1 ONE	Grobogan	-7.08812	110.90013	7	
+Pondok Frozen Virarina	Perum tugu kavling, Blk. D No.4, Jember	-8.16248	113.69612	7	
+Toko Rans Frozen	Jl. Pahlawan No.216, Duur, Langkap, Kec. Burneh, Kabupaten B	-7.05800	112.77478	7	f
+ChiLia frozenfood malang	Malang	-7.97279	112.66075	7	
+Salsa Frozen's Food	Jl. Mirah No.29, Gresik	-7.14833	112.59856	7	f
+Rameyo Frozen Mastrip	Jalan Mastrip 64D, Kediri Kabupaten	-7.77274	112.19621	7	
+MIMI frozen FOOD	Jalan Selopuro 3, Blitar	-8.13391	112.28300	7	f
+Mama Frozen	Jl. Bunga Cokelat No 1, Malang	-7.94515	112.61961	7	f
+Berkah Aneka frozen	Jalan Raya Meri 311, Mojokerto	-7.48098	112.44669	7	
+38 Front One Boutique Hotel	Jl Hasanudi 1, Batu	-7.86768	112.51038	7	
+Muria Frozen Food	Jl. Tengah, Area Sawah, Gondang Manis Kec. Bae Kab. Kudus	-6.76925	110.86491	7	f
+Bj Frozen Food Masangankulon	MasanganKulon RT.02 RW.01, Kecamatan Sukodono	-7.38753	112.68464	7	f
+Kabita Frozen	Valencia Residence AA6-36, Kecamatan Gedangan	-7.39729	112.74686	7	f
+Fronds	Loop Graha Family, Kecamatan Dukuhpakis	-7.29480	112.67648	7	f
+Agen Buah Strawberry fresh & frozen	Jalan Dukuh Kupang Utara II D 40, Putat Jaya, Kec. Sawahan, Surabaya	-7.27507	112.71243	7	
+Alba Frozen Food	Jalan Wonokusumo 8, Surabaya	-7.22305	112.75026	7	f
+Oumaa Cake & Bebek Ungkep Frozen	Wisata Semanggi Blok C 4, Surabaya	-7.30996	112.81826	7	f
+Yeyen Frozen Food	Jalan Kendangsari Gg Lebar 100, Surabaya	-7.32525	112.74723	7	f
+Hilda Frozen Food	Jalan Tirta Raya 12, Sidoarjo	-7.35142	112.73850	7	f
+Mevi Frozen Food	klatakan Singojuruh, Kecamatan Singojuruh	-8.30859	114.24004	7	f
+Athaya Frozen	krajan, desa Jambon Ponorogo, Kecamatan Jambon	-7.89867	111.37379	7	
+Yushie Frozen Food & Snack	Tomang Mateh - Blumbungan, Kecamatan Larangan	-7.12375	113.49928	7	f
+MEGA FROZEN FOOD	Jl. Raya Tanah Merah, Jengkok Laok, Tanah Merah Dajah, Kec. 	-7.08865	112.88519	7	
+Front One Hotel Swimming Pool	Hotel Front One, Pademawu	-7.16313	113.50015	7	
+Toko Rans Frozen	Jl. Pahlawan No.216, Duur, Langkap, Kec. Burneh, Kabupaten B, Kecamatan Burneh	-7.05720	112.78168	7	s
+Mitra Frozen Food	Perumahan Wisma Asri Blk. F 10, Pesantren, Kediri Regency, E	-7.83341	112.04590	7	f
+Frogz Cellular	Jl. Panglima Sudirman, Sumbergedong, Kecamatan Trenggalek	-8.05092	111.70923	7	
+Mahkota Frozen Food	Jalan Bhayangkara 51, Magetan	-7.68367	111.41730	7	
+Front One Hotel Madura	Jalan Jokotole 282, Pamekasan	-7.15454	113.47395	7	
+Lestari Frozen	Lestari Frozen, Gg. VIII Jl. Nakula Dlm No.19, Malang Kota	-7.98861	112.64775	7	f
+Agen Tempura Frozenfood Blayu-wajak MLG	Jalan Lesti 12, Malang Kabupaten	-8.33602	112.56010	7	
+Ayyuu Frozenfood	Ngantru, Tulungagung	-8.00922	111.92941	7	f
+Azzam Frozen Food	Griya Tanjung Sari Permai Blok A 19 sukorejo Blitar	-8.08694	112.14196	7	f
+Kayyis Frozen Food	Gang 2, Jl. Glory No.60, sumberan, Ambulu, Jember	-8.34597	113.60747	7	
+Auffa Frozen Food	Dsn, Jl. Tanjungsari, jenek kulon, RT.10/RW.2, Gresik	-7.35243	112.66224	7	f
+Lapak Juara Frozen Food	Jl. Dr. Wahidin Sudirohusodo, Sengon - Jombang	-7.55113	112.22441	7	f
+Vaviva Frozen Food Sidoarjo	Emerald, Jl. Surya Residence No.1e 18 cluster, Sidoarjo	-7.41860	112.75618	7	
+Sultan Frozen Store	jl.jatisari permai II, pepelegi, Sidoarjo	-7.36039	112.71954	7	f
+Griya Frozen Food Blpg	Jl. Kedungpring, RT.01/RW.01, Gresik	-7.27464	112.44684	7	f
+Aska frozenfood	Perumahan Pasegan Asri 12B, Sidoarjo	-7.39455	112.69028	7	
+@lgani shop&frozenfood	Unnamed Road, Gresik	-7.13599	112.59779	7	f
+Alnando Frozen Food	Jl. Mayjen H. Soemadi No.78, Kutorejo	-7.56950	112.51402	7	
+Adam Frozen Food Cepu	Jl. Kertapraja, Blora	-7.12898	111.59879	7	f
+Jesika Frozen food	Jl. Jagiran Gg. II No.7, Surabaya	-7.25294	112.75856	7	f
+Supplier Seafood Frozen	Jalan Lebak Premai Utara III 19a, Surabaya	-7.24236	112.77995	7	f
+Arka Fruit and Frozen Food	Sidoarjo	-7.41133	112.59573	7	f
+Supermama Frozen Foods	Malang	-7.96827	112.64847	7	
+Frozen FOOD PATI Beef Seafood Chicken Pati	Jalan KH Wahid Hasyim 36, Pati	-6.75604	111.03928	7	
+Supermama Frozen Foods	Malang	-7.96556	112.64449	7	
+Supplier Buah Frozen Malang	Jalan Candi Mendut 32, Malang Kota	-7.94395	112.63162	7	f
+Distributor Frozen Food Kraukk Pina Jombang	Jalan Raya Beantas 26, Jombang	-7.44887	112.24957	7	
+Singkong Keju Frozen Gunung Mas	Belakang Balai Desa Gg. Melati No.1, RT.06/RW.02, Sidoarjo	-7.39356	112.69678	7	
+Funvita Frozen Tumpang	Raya Bokor,Tumpang, Malang	-8.00454	112.74223	7	
+Rantinem Frozen Distributor	Jl. Bengawan Solo, Blitar	-8.09425	112.14712	7	f
+Indra Frozen Food	Jalan Pahlawan 11, Sidoarjo	-7.38444	112.73070	7	f
+BossWi Kios Ayam & Frozen Food	Serayu, Madiun	-7.64729	111.52506	7	f
+Omah frozen food	Jl. Karanganyar, Kec. Sedan, Kab. Rembang	-6.70411	111.34394	7	f
+Domakku Frozen	Domakku, Northwest nv2/58, Surabaya	-7.23750	112.60923	7	f
+Rayyan Frozen Foods Probolinggo	Jalan Mastrip Kelapa Muda 1, Probolinggo	-7.77801	113.21471	7	f
+Onemore Frozenfoods Baturetno	Baturetno, Wonogiri	-7.98082	110.93387	6	f
+Frogy's Haircut	Jalan Perusahaan Raya 9, Malang	-7.91304	112.64375	6	
+Indra Frozen Food	Jalan Pahlawan 11, Sidoarjo	-7.38427	112.72916	6	f
+ARA Frozen Food Malang	Jalan Kapi Sraba Raya 2, Malang	-7.96230	112.66451	6	f
+Hana frozen food	Jalan Ciliwung Gang 2 49A, Malang	-7.95441	112.64420	6	f
+Frozen Food Rumah Anin	Pesona Sari Residence Cluster Flower D-06, Sidoarjo	-7.48867	112.71971	6	f
+Khusnul Frozen Food	Jl. Indrokilo Klataan Dayurejo, Pasuruan	-7.70755	112.67567	6	f
+kenzy_frozensidoarjo.id	Jalan Ikan Piranha 25, Sidoarjo	-7.35408	112.77177	6	
+Fadela Frozen Food	Gandu Kel., Mlarak, Ponorogo, Indonesia	-7.91954	111.49680	6	
+Cetakane Fros	Desa Wonoayu 1, Sidoarjo	-7.42852	112.59084	6	
+Frozen FOOD	Jalan Sidomukti 11, Banyuwangi	-8.36682	114.14592	6	f
+Frozen Food AA	Jl. Kalikepiting Jaya II No.9, Surabaya	-7.26239	112.77025	6	s
+Nirwana Frozen food	Jl. Raya Wonorejo Permai Ruko No.20, Surabaya	-7.31482	112.78986	6	f
+Nisrina Frozen Food	Jl Tilamupih 24 Josenan, Madiun	-7.64893	111.51920	6	f
+EkaPutra Frozen FOOD	Jember	-8.34499	113.60966	6	
+0822 4430 3094 - Bakso Frozen Surabaya Soponyono	Jalan Wonokusumo 85A, Surabaya	-7.22387	112.75407	6	
+Febri Frozen Food	Jl. Bukit Pakal III No.28 Blok E, Surabaya	-7.23943	112.61556	6	f
+GOGO FrozenMart	Jl. Bumi Harapan Permai, Sidoarjo	-7.47270	112.65228	6	f
+Frozen Food Bongkaran Tuban	gg. Arjuna,jarkali,Gedongombo, Kecamatan Semanding Kab. Tuba	-6.90822	112.06259	6	f
+Tata Snack and Frozen Food	Gg. 1 Kel No.03, Surabaya	-7.32915	112.74978	6	
+Baruna Frozen Food	65142, Malang, Indonesia	-7.93319	112.63313	6	f
+Diniati Frozen FOOD	Jalan Mawar 85, Jember	-8.27460	113.54144	6	f
+Qiu Qiu frozenmart Madiun	Jalan Merpati 5, Madiun	-7.63458	111.51681	6	
+Harmoni Bumi Frozen Food	Jalan Blok E3 14, Sidoarjo	-7.45503	112.72784	6	f
+Revan frozen food	jl. Raya randegan rt01(blkng selep padi) Tanggulangin, Sidoarjo	-7.50334	112.70039	6	
+Terminal Frozen Food Jatiboga	Jl. pahlawan, Terminal Negara, Jembrana	-8.35920	114.62543	6	f
+So Delish Frozen Food	Jalan Ketintang Selatan 87, Surabaya	-7.31610	112.72107	6	f
+Dapur Al Fazzah Frozen Food	Jalan Bintan 22, Gresik	-7.15725	112.61414	6	f
+Garay Frozen Food	Mlagi, Jl. Bend. Selorejo, RT.030/RW.003, Kabupaten Malang	-7.88441	112.37543	6	f
+Kedai Froz Indonesia	Jalan Raya 23, Kediri	-7.66204	112.10812	6	f
+Mekitik Frog	Jl. Erlangga No.80, Pasuruan	-7.64782	112.89662	6	
+Happy Eat Kebab Frozen	Singosari, Malang, Indonesia, Malang Kabupaten	-7.88801	112.66985	6	f
+Trubus frozen food	Jl puskesmas desa ngemplak kec baureno, Bojonegoro	-7.12534	112.10442	6	
+Juragan Frozen Blayu-wajak MLG	Malang Kabupaten	-8.12777	112.72552	6	
+Pande frozen foods	Malang Kabupaten	-7.95315	112.69544	6	f
+frontoneb21malang	Jalan Baluran 21, Malang	-7.96638	112.62624	6	
+Perumahan Frontage Avenue	Jalan Raya Nyamplung, Sidoarjo	-7.40850	112.76260	6	
+Viva Hotel By Front One Kediri	Kediri	-7.82644	112.02473	6	
+Donat Frozen Sidoarjo	Jalan Griya Bhayangkara Permai 8, Sidoarjo	-7.42713	112.67265	6	f
+Ely Frozen	Jl. Gn. Ceneng III, Malang Kabupaten	-8.17508	112.70433	6	f
+Jual Aneka Frozen Food Malang	Jalan Danau Maninjau Barat 1, Malang	-7.97243	112.65691	6	
+Omah Frozen Food	Sidoarjo	-7.45754	112.68044	6	f
+Ibuk Frozen Food	Jl. Sambikerep, Sidoarjo	-7.36723	112.68708	6	f
+Ratu Frozen Food	Jl. Raya Pelemwatu RT 01/ RW 01 ( Pas Perempatan Gudang Asri, Gresik	-7.27019	112.58562	6	
+Froya Indonesia	Jl. Terusan Soekarno Hatta Barat, Mojolangu, Kec. Lowokwaru,	-7.93173	112.62868	6	f
+Fromthis Company Indonesia	Jl. Jawa No.45, Magetan	-7.65181	111.32530	6	
+Indomarket Frozen Food	Pasar Tiudan Dusun Siwalan Desa Tiudan Kec. Gondang, Tulungagung	-8.05322	111.84081	5	
+Domakku Frozen	Domakku, Northwest nv2/58, Surabaya	-7.25484	112.62447	5	f
+Froghell Classic Motor	Ds Jepang Pakis, Kudus	-6.82580	110.85883	5	
+Frozen Food Mojokerto 25	Jalan Raya Brangkal 471, Mojokerto Kabupaten	-7.52442	112.41425	5	f
+Di Frozz Catering	H3 N9, Jl. Danau Sentani Utara VIII, Malang Kota	-7.97542	112.66772	5	
+M4Y4 Frozen Food	Easy Frozen Food, Jalan Sultan Agung 23, Malang	-8.13069	112.57291	5	
+Faeyza frozen food	Sidoarjo	-7.37290	112.73055	5	
+Omahkoe Frozen Food Dan Camilan	perumahan Graha bumi pertiwi JL. Raya prajekan, Bondowoso	-7.78062	113.99155	5	
+Shipper Frontage Road Ahmad Yani Surabaya	Jl. Aspal Jl. Ahmad Yani No.169, Surabaya	-7.33281	112.73109	5	
+Arsheil Frozen Food	Jl. Sigura-Gura Barat No.30, Malang Kota	-7.95564	112.60641	5	f
+Frozen food Binarjaya	RT.19/RW.06, Sidoarjo	-7.41961	112.67623	5	f
+Tangguh Frozen Food	Jalan Merak RT.27/RW.02 Krajan I, Madiun	-7.64271	111.55168	5	f
+Kios Frozen Food Pasar Jumapolo	Pasar, Karanganyar	-7.70340	111.00620	5	
+Mie frozen	Pondok Manggala A2/16, Balasklumprik Wiiyung, Surabaya	-7.32811	112.68286	5	f
+Indomaret A. Yani Frontage	Jl. Ahmad Yani, Surabaya	-7.32572	112.73238	5	s
+Barokah Frozen Food	Jalan Wonorejo Selatan VI 10, Surabaya	-7.31260	112.79906	5	f
+Gelam Frozen Food New Prambanan 6	Sidoarjo	-7.48684	112.71513	5	s
+Elmeira Frozen Food	Sidoarjo	-7.41281	112.54276	5	f
+Rumah Frozen Food Bulusari	Dusun blimbing desa Bulusari kecamatan Gempol, Surabaya	-7.26063	112.70821	5	
+Bandar Frozen	Jl. Balongsari Tama No.20 Blk 2e, Surabaya	-7.26035	112.67923	5	
+Nazla Frozen Food	Sidoarjo	-7.38921	112.75451	5	f
+Ayumeat & frozen	Grand Surya RWU A31 dukuh tengah buduran, Sidoarjo	-7.37558	112.73753	5	
+Aira Frozen Food	PASAR, Tulungagung	-8.05483	111.86578	5	f
+Edy Frozen Food	Pusat Handphone Grosir Komputer, Jl. Ketintang No.67A, Surabaya	-7.30853	112.72668	5	f
+Lavanya Frozen Sidoarjo Dan Madiun Kota	Perum Pesona Permata Ungu 16, Sidoarjo	-7.38337	112.59212	5	f
+Milan Frozen Food	ketintang, Puri indah No.6 blok f, Surabaya	-7.30891	112.72405	5	f
+Planet frozen food malang	Jalan Terusan Danau Kerinci 4, Malang	-7.97496	112.66166	5	
+Oma's Frozen Food Surabaya	Jalan Gubeng Kertajaya VIII B 6, Surabaya	-7.28020	112.75680	5	f
+Alfarizi Frozen Food - Nuryana	Jl. Abiyoso, 72 Panjunan, Pati	-6.75933	111.04243	5	c
+Nabila Frozen Foods	8f8db1b56281203, Situbondo	-7.70986	114.01310	5	s
+Gema Frozen Food	Jl. Adityawarman No.5B, Jombang	-7.54563	112.23962	5	s
+Nila frozen food wuluhan jember	jalan Patimura rt 1 rw 5 karang sono tanjung rejo wuluhan, Jember	-8.34208	113.56754	5	
+Miraco frozen food/miraco sidoarjo	Perumahan Griya Alamanda 12, Sidoarjo	-7.41766	112.75302	5	f
+Ayam geprek frontal sambal baaawang	Jalan Jenderal Ahmad Yani 25, Mojokerto	-7.54618	112.47504	5	f
+D' Frost Frozen Food	Jalan Raya Semampir 49e, Surabaya	-7.30667	112.77856	5	f
+Mayasi Bento Frozen Surabaya	Jalan Siwalankerto 5 11, Surabaya	-7.33524	112.73714	5	f
+Mayasi Bento Frozen Surabaya	Jalan Siwalankerto 17, Surabaya	-7.33753	112.73116	5	f
+Bakso Malang Frozen Basoka	Jalan Mergan Kelurahan C 29, Malang	-7.98677	112.61362	5	f
+Tambak Asri Frozen Food	Jalan Tambak Asri 317, Surabaya	-7.24193	112.71604	5	f
+PIPIT Snacks and Frozen	Jalan Kembang Kuning Kramat 1 2, Surabaya	-7.28470	112.72846	5	
+Bu Syifa Frozen Food and Cake	Jl. Kyai Mojo No.4, Tulungagung	-8.06698	111.89839	5	f
+DD Frozen Food Jember	Jl. Nusantara, Jember	-8.18532	113.68288	5	f
+Mima Frozy Ice Cream Homemade	Jl. Mirah No.20, Gresik	-7.14839	112.59822	5	f
+Chastello frozen	Mulung Kel., Driyorejo, Gresik, Indonesia	-7.33274	112.63824	5	c
+Mamam Frozen Food	Pondok Wiguna Regency, Jl. Taman Gn. Anyar Timur IV No.10, Surabaya	-7.34206	112.79710	5	f
+Front One Inn Kediri	Jalan Erlangga 4 1, Kediri	-7.81318	112.04993	5	
+Toko Berkah dan Hanin Frozen Food	Malang Kabupaten	-8.18373	112.43063	5	f
+La Frozen Food Corner	Jalan Soewoko 7, Lamongan	-7.12393	112.41827	5	f
+tian_frozen_food	Jln.raya kendalrejo, Trenggalek	-8.11734	111.78493	5	
+Lestari Frozen Beef	Jalan Sambong Dukuh 10, Jombang	-7.52623	112.23518	5	
+Gudang Froozen	Perumahan Grand Indraprasta 3, Sidoarjo	-7.43950	112.57761	5	
+Aya Kebab & Roti Maryam Frozen	RT.02/RW.01, Madiun	-7.73089	111.46315	5	f
+Frozen Food Surabaya	petemon sidomulyo, Surabaya	-7.25880	112.71862	5	
+Top Frozen Food Malang	Jalan Cengger Ayam Dalam 1, Malang	-7.95976	112.62366	5	
+Mie Tampan Frozen	Jalan Medokan Asri Barat I 23, Surabaya	-7.32728	112.78770	5	f
+BumBoni Ricebowl, Taichan, Homemade Frozen Food & Kremesan Ayam	Griya Shanta H No.234, Malang	-7.93688	112.62252	5	f
+Supplier frozen food di surabaya	Jalan Kedinding Lor Gang Lamtana 39, Surabaya	-7.22016	112.77209	5	f
+Ridho Frozen Food	Dsn Pelem RT:006 / RW:001, Jombang	-7.57980	112.19084	5	f
+Sinar Abadi Frozen Fish	Unnamed Road, Pamekasan	-7.11898	113.56635	5	f
+Fay Frozen Food Malang	jalan zentana no 13, Karangploso, malang	-7.88708	112.61108	5	
+Gita Frozen Food	Jl. Letnan Tori Subiantoro Celep No.Ds, Karanganyar	-7.56842	110.89724	5	c
+legendahomemade_frozenfood	Jalan Cokro 2, Malang	-7.98107	112.75078	5	f
+Arta Frozen Food	Ngadilegi Kidul RT 01 / RW 09, Pasuruan	-7.66618	112.67143	5	f
+Sari Nikmat frozen	Jalan Terusan Mergan Raya 8, Malang	-7.98862	112.61230	5	f
+Sari Nikmat frozen	Jalan Terusan Mergan Raya 8, Malang	-7.99461	112.62000	5	f
+Cafe Frozen	Jl. Ploso Baru No.127 A, Surabaya	-7.25810	112.77283	5	c
+Frozen Food Corner - SUN Group	Jalan Medokan Asri Tengah 23, Surabaya	-7.32593	112.78989	5	c
+Frozen food ngunut	Ds. Gilang Kec. ngunut Kab. Tulungagung	-8.10401	112.00863	5	f
+Fay Frozen Food Malang	Jalan Sentana 4, Malang	-7.90155	112.59698	5	
+Alma Frozen Food	Perum Griya Sepanjang Blok A49, Sidoarjo	-7.36270	112.69843	5	
+Nena frozen food	Jalan Raya Kolak 1, Kediri	-7.86097	112.00178	5	f
+Frozen Food Kampung Melayu	Jl. Malik Ibrahim Gg. III No.4, Gresik	-7.15843	112.65716	5	f
+Mentari Frozen Food Kediri	"depan Kos Nusantara, Jl. Pangrango Jalan PJKA No.12", Kediri Kabupaten	-7.76830	112.19057	5	f
+Juara Frozen Food's	Bantaran II B No.94, Malang Kota	-7.94980	112.63882	5	f
+Nathania Frozen Food	Mojokerto	-7.47428	112.44106	5	f
+Fronte Classic Indonesia	Kawasan Industri PIER, Jl. Rembang Industri II No.10, Pasuruan	-7.61795	112.81248	5	
+INHaza Frozen Food	Unnamed Road, Probolinggo	-7.72604	113.49300	5	f
+Frostechno Surabaya	Gg. Benteng II No.5, RT.5/RW.5, Surabaya	-7.31812	112.73781	5	

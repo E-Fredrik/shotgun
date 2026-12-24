@@ -1,0 +1,52 @@
+ABC Supermarkets & Wholesale	Jl. Jokotole, Pamekasan	-7.16211	113.49157	9	
+Toko ABC	JL. RAYA JENANGAN, Ponorogo	-7.82304	111.54161	9	f
+ABC Frozen Food	Jl. Raya Bendosewu No.16, Blitar	-8.12053	112.27093	9	f
+TK SD dan SMP ABC	Taman Dayu - Golf, Pasuruan	-7.66785	112.69858	9	
+SLB ABC TPA Sidomekar	JL. Pelita No.20, Jember	-8.21129	113.45096	9	
+Gedung ABC Unair	Surabaya	-7.27157	112.75764	9	
+Abcon Indonesia	Jl. Dusun Buyuk 100, Kecamatan Bringkang, Menganti, Gresik	-7.29333	112.55630	9	
+PT Heinz ABC Indonesia	Jl. Bintoro No.888, Pasuruan	-7.59680	112.71794	9	f
+ABC Heinz Rungkut	Jalan Rungkut Industri 3 66, Surabaya	-7.33591	112.76090	9	
+Toko Kain ABC Tekstil	Jl. Gajah Mada No.30, Bojonegoro	-7.16525	111.88818	9	
+toko buah ABC	sukowati Barat, Sragen	-7.42919	111.01268	9	
+ABC House Of Beauty	Jl. Dr. Sutomo No.77, Kediri Kabupaten	-7.76641	112.16579	9	
+Sekolah Luar Biasa (SLB) Abc Siswa Budhi	Jalan Jendral Ahmad Yani, Surabaya	-7.33053	112.73051	9	
+Warkop ABC Sembung	Jl. Ade Irma Suryani, RT.03/RW.02, Tulungagung	-8.06162	111.89546	9	c
+Toko ABC	Jl. Raya Suyitman No.58, Jember	-8.34509	113.60639	8	s
+ABC House of Beauty	Ruko Maron Square, Jl. Raya Blimbing - Pulorejo no 10, Jombang	-7.64540	112.23755	8	
+Heinz ABC Indonesia PT	Jl. Tunjung Tirto No.51, Malang Kota	-7.98062	112.62588	8	f
+Toko Buah Abc Caruban	Jalan Ahmad Yani 79, Madiun Kabupaten	-7.54251	111.65831	8	c
+ABC Elektronik	Jl. Kawi, Jember	-8.26264	113.64964	8	
+ABC Computer Specialist	Jalan Mbah Warene 2, Gresik	-6.97136	112.49651	8	
+Kedai ABC	Jl. Binangun, RT.3/RW.8, Malang Kabupaten	-8.05688	112.59994	8	c
+Slb Abcd Pgri	Jl. Jendral Basuki Rahmad, Banyuwangi	-8.43187	114.21115	8	
+Pabrik Tahu ABC	Jl. Raya Mulyorejo No.95, Malang Kota	-7.99149	112.60095	8	
+SMPLB Abc PGRI Rogojampi	JL. Bolodewo, No.116, Rogojampi, Lemah Bangdewo, Banyuwangi	-8.31266	114.28563	8	
+Toko ABC Sumobito	Jl. Peterongan-Sumobito, Jombang	-7.51916	112.33930	8	
+Abcbouqet	Jl. Supriadi No.21, Tulungagung	-8.07288	111.90626	8	
+ABC Design	Jalan Sunan Ampel 181, Pasuruan	-7.65571	112.91193	7	
+ABC's Playground	Jl. Bunga Widara 1 No. 1, Malang	-7.94781	112.62645	7	
+Es dawet alami (ngarep ABC)	Jaksa agung, Ngawi	-7.40167	111.44608	7	
+ABC Energy	Jl. Dr. Soetomo 136-138, Surabaya	-7.28659	112.73334	7	
+Warkop Abct	Jalan Bogowonto 30-20, Surabaya	-7.28864	112.73367	7	f
+Abc	Jl. Amir Machmud Gang 7B No. 10 Gunung anyar Surabaya, Kecamatan Gunung Anyar	-7.34230	112.78188	7	s
+ABC Toko	Jalan Suyitman 58, Jember	-8.35176	113.60442	7	
+ABC House Of Beauty	Jalan Dr.Soetomo Pelem Pare, Kediri	-7.75952	112.17481	7	
+ABChicken	Blora	-7.18374	111.28585	7	f
+ABCD Tour and Travel	Jember	-8.33677	113.60217	6	
+Abc Plastik	Raya Kenjeran No.57, Surabaya	-7.24819	112.77982	6	
+Toko Buah ABC	Jl. Pandu No.348, Magetan	-7.65449	111.33270	6	f
+Toko Buah ABC	Karanganyar	-7.59004	110.92885	6	f
+ABC Calistung	Jl. Candi Kalasan III, Blimbing, Malang, Jawa Timur	-7.92529	112.63731	6	
+"Toko BUAH "ABC" NGAWI"	Jalan Teuku Umar, Ngawi	-7.40186	111.44636	5	f
+ABC Toko	Jl. Brigjen Katamso No.105, Probolinggo	-7.74862	113.21848	5	
+ABC Auto Technik	Jalan Gading Fajar C1/36, Sidoarjo	-7.43082	112.72610	5	
+Abcon Indonesia	JL. Dusun Buyuk no.100, Bringkong-Menganti, Gresik	-7.28637	112.56319	5	
+ABC Gresik	Jalan Perumahan Green Menganti A2/6, Gresik	-7.23920	112.59019	5	
+Toko Buah ABC Magetan Selosari	Jalan Diponegoro 5, Magetan	-7.65280	111.31953	5	
+ABC Toko	Jalan Dr Soetomo 60, Probolinggo	-7.74295	113.21841	5	
+ABC Audio Shop	Perum Mastrip 92, Jember	-8.20419	113.71268	5	
+Toko Buah Abc Caruban	Jalan Ahmad Yani 79, Madiun Kabupaten	-7.55000	111.64999	5	c
+Abc (Abu Bakar College)	Jl.Karang Asem, Surabaya	-7.25373	112.76601	5	
+Bakso ABC bandaran	Bandaran.tlanakan, Pamekasan	-7.21625	113.39588	5	f
+PT ABC Energy	Ruko Graha Soetomo, Jl. Dr. Soetomo No.136-138 D-3, Surabaya	-7.28514	112.73151	5	

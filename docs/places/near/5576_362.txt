@@ -1,0 +1,43 @@
+Pasar Blimbinggede	Jl rajawali, Bojonegoro	-7.25410	111.52908	9	f
+Alfamart	Jl. Raya Ngraho, Bojonegoro	-7.25180	111.53114	9	s
+Pondok Pesantren Al Ma'ruf Ngraho	Ngraho, Bojonegoro Jatim	-7.25702	111.52686	9	
+Saung Kembar Pak Brewok	Jl. Bojonegoro - Ngawi	-7.25715	111.52681	9	f
+Puskesmas Ngraho	Jl. Ki Nanggul Yudho No.: 386, Bojonegoro	-7.25574	111.52496	9	
+Indomaret Ngraho	Jl. Bojonegoro - Ngawi	-7.25573	111.52712	9	s
+Sansan Sambal	Jl. Bojonegoro - Ngawi, RT.06/RW.02	-7.25033	111.53218	8	f
+Draft Store	Unnamed Road, Bojonegoro	-7.25409	111.53041	8	
+Lesehan Godong Ijo	Jl. Raya Padangan-Ngawi, Bojonegoro	-7.24656	111.53579	8	f
+Kilang Minyak Pusdiklat Migas	Jalan Sorogo 1, Bojonegoro	-7.25235	111.52789	8	
+Valentine Phone	Jl. Ahmad Yani No.108, Bojonegoro	-7.24903	111.53344	8	
+Adi Surya Cell	Jl. Bojonegoro - Ngawi	-7.25621	111.52695	8	
+Warkop Dhe Ali	Jl. Ahmad Yani No.23, Bojonegoro	-7.25399	111.52881	8	c
+Warkop Mbak Lina	Jl. Kinanggul Yuda, Bojonegoro	-7.25522	111.52327	8	c
+Warung Degan Dhe Wasis	Jl. Nasional 20, Bojonegoro	-7.24804	111.53445	7	c
+Pertigaan Pasar Ngraho	Bojonegoro	-7.25413	111.52963	7	f
+Pondok Pesantren An Nur Mojorejo	Jl. Bengawan No. 185 Desa Mojorejo, Ngraho	-7.24116	111.52031	7	
+MTs An Nur	RT.005/RW.003, Ngraho	-7.24126	111.52068	7	
+Masjid At-Taqwa	Jalan A. R. Hakim No.302, Bojonegoro	-7.25589	111.52695	7	m
+Kali Ketangi	Bojonegoro	-7.24548	111.53135	7	
+Taman Purbasari Ngraho	Jl. Bojonegoro - Ngawi No.30	-7.24781	111.53439	7	
+kantor sendiri	Desa kalirejo kec ngraho, Bojonegoro	-7.25699	111.52695	7	
+Kedai Pak Dhe	Jl. Ahmad Yani No.28, Bojonegoro	-7.24803	111.53450	6	c
+Toko Air Mancur	Jl nasional, Bojonegoro	-7.25375	111.52914	6	f
+Kopi Jowo Reborn	Jl. Bridgen Katamso No.Desa, Bojonegoro	-7.25413	111.53044	6	c
+Kud RAHAYU Ngraho	Jln Ki Nanggulyudo No 24 Ngraho, Bojonegoro	-7.25605	111.52596	6	
+CampRed Coffe	Jalan Nasional 20, Bojonegoro	-7.25177	111.53094	5	c
+Kantor Asper	Jl. Rajawali, Bojonegoro	-7.25898	111.52419	5	
+Warung Selera Kita Bebek Goreng Cak Fiq	ngraho bojonegoro	-7.25011	111.53249	5	f
+Masjid Jami' Baitussalam	Bojonegoro	-7.25438	111.53105	5	m
+Tapelan Ngraho Bojonegoro	Kedungtuban	-7.25417	111.53006	5	
+kecamatan Ngraho	Kalirejo Ngraho, Bojonegoro	-7.24409	111.53711	5	
+Angkringan GN Pencol	Jl Ar Hakim Kidul Mtsn Ngraho Nojonegoro, Bojonegoro	-7.25904	111.52792	5	c
+BMT NU Cabang Ngraho	Pasar Belimbinggede, Bojonegoro	-7.25481	111.52826	4	a
+Ud.janggleng Abadi	Bojonegoro	-7.24822	111.53429	4	
+Ayam geprek putra	Bojonegoro	-7.24626	111.53607	4	f
+Warung Sudi Mampir	Jl. Nasional 20, Bojonegoro	-7.25257	111.53020	4	f
+BRI Unit Ngraho	Jl. A. Yani Kalirejo, Bojonegoro	-7.25253	111.53048	4	a
+Istana Jati Blimbinggede	Bojonegoro	-7.25410	111.53042	3	
+Widya Sakti	JL. A Yani 88, RT.002 RW.001, Bojonegoro	-7.24973	111.53274	3	
+Warung Sate Mbah Muk	Jl. Nasional 20, RT.01/RW.01, Bojonegoro	-7.25335	111.52949	3	f
+SS Parfum	Jl. Raya Ngraho, Bojonegoro	-7.24756	111.53492	3	
+Izna Salon	Jl. Bojonegoro-Ngawi RT. 18/RW. 07, Desa Kalirejo	-7.24884	111.53373	3	

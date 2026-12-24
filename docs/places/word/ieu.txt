@@ -1,0 +1,5 @@
+STIE IEU Surabaya	Jl. Raya Dukuh Kupang No.157B, Pakis, Kec. Sawahan, Surabaya	-7.27809	112.71358	7	
+IEU Surabaya	Jalan Raya Dukuh Kupang Barat 157, Surabaya	-7.28256	112.70829	7	
+Sekolah Tinggi Ilmu Ekonomi IEU	Surabaya	-7.28659	112.71488	5	
+Sekolah Tinggi Ilmu Ekonomi IEU	Jl. Raya Dukuh Kupang No.157B, Surabaya	-7.28878	112.71488	5	
+IEUbaya_Official	Jl. Raya Rungkut, Kali Rungkut, Surabaya	-7.31815	112.76776	5	

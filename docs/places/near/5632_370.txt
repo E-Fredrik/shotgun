@@ -1,0 +1,42 @@
+AHASS Dirgantara Motor	Jl. Raya Becirongengor, Sidoarjo	-7.41431	112.64021	9	
+CV. Tando Jaya	Jalan Raden Wijaya No.9, Sidoarjo	-7.41540	112.64769	9	
+Kantor Kepala Desa Sawocangkring	Jl. Raya Sawocangkring No.8, RT.1/RW.1, Sidoarjo	-7.41566	112.65185	9	
+Sekolah Alam Rumah Matahari	Klagen RT.02/RW.01, Sidoarjo	-7.41955	112.65916	9	
+UD Tambah Rejeki Paving	Unnamed Road, Sidoarjo	-7.40602	112.64505	9	
+PT Sarana Sentral Steelindo	Jalan Raya Klagen, Sidoarjo	-7.41648	112.65428	9	
+Warkop TOPI	Jalan Bacirongengor, RT.4/RW.2, Sidoarjo	-7.41524	112.64181	9	c
+Kopi Kopen Kopi Nusantara	Jalan Raya Becirongengor RT.4/RW.2, Sidoarjo	-7.41500	112.64204	9	c
+Mq At-tauhid	Jalan Pademonegoro 13, Sidoarjo	-7.40042	112.65556	9	
+rumah sehat sawocangkring	Sawocangkring, Wonoayu, Sidoarjo	-7.41632	112.65240	8	h
+Bengkel Las YUNIAR	jaoling Rd jaoling, Sidoarjo	-7.40098	112.65597	8	
+Rumah Kebab & Burger	sd mi, Jl. Raya Sawocangkring No.depan, Sidoarjo	-7.41779	112.65192	8	f
+SMP Negeri 2 Wonoayu	wonoayu, Jl. Raya Becirongengor, Sidoarjo	-7.41375	112.64226	8	
+Warkop yafik	Jl. Raya Wilayut No.29, Sidoarjo	-7.41716	112.65911	8	c
+Fatimah	Jl. Raya Sawocangkring, RT.1/RW.1, Sidoarjo	-7.41594	112.65266	8	f
+K'BON CAFE	DS.Sawocangkring Rt7/Rw2, Wonoayu, Sidoarjo	-7.41632	112.65240	8	c
+Yasvi Frozen Food	Jalan Sentono, Cangkring, RT.09/RW.02, Sidoarjo	-7.41909	112.64852	8	f
+Barongan Shop	Jalan Pademonegoro 13, Sidoarjo	-7.40004	112.65665	8	
+Lancar Jaya Fotocopy and Printing	Sidoarjo	-7.41538	112.64259	8	
+PP. HAQ An Nahdliyah Sidoarjo	desa Pademonegoro RT13 RW4 SUKODONO, Sidoarjo	-7.40114	112.65665	7	
+PT. Indo Lautan Makmur	Jl. Raya Sawocangkring No.02, Sidoarjo	-7.41711	112.65788	6	
+Ud mandiri zidane jaya	Jl. Kayun, RT.9/RW.2, Sidoarjo	-7.41849	112.64912	6	
+Perum Pesona Cangkringsari A5	Jl. Raya Cangkringsari, Sidoarjo	-7.40464	112.64431	6	
+K'bon Cafe	Jl. Ploso, RT.07/RW.02, Sidoarjo	-7.41748	112.64686	6	c
+Produsen Blangkon Murah 0857 0630 0930	Jl. Sentana, Cangkring RT.09 RW.02 Sawocangkring Wonoayu, Sidoarjo	-7.41921	112.64869	6	
+Yanitra Apparel	Jalan Pademonegoro 46, Sidoarjo	-7.40083	112.65556	5	
+Kb-Ra Rodlotul Islamiyah	Jl. Raya Imam Rejo, Sidoarjo	-7.41791	112.65166	5	
+RZ Maulana Printing	Jl. Sarikerto, Sidoarjo	-7.41633	112.65240	5	
+Zidane jaya	Jalan Kayun 2, Sidoarjo	-7.41633	112.65240	5	
+Pos Polisi Sawocangkring	Jl. Raya Sawocangkring No.88, Sidoarjo	-7.41819	112.65755	5	
+Indo Lautan Makmur	Jalan Raya Klagen 2, Sidoarjo	-7.41439	112.64143	5	f
+Yefrita maharani, S.S. / Brilliance Les Privat	Jalan Pademonegoro 12, Sidoarjo	-7.40081	112.65511	5	
+PT.Sinchang	Jl. Raya Sawocangkring No.01, Sidoarjo	-7.41808	112.65765	5	
+Sdn Cangkringsari I	Sidoarjo	-7.41772	112.65189	5	
+Lapangan Bola Desa Pademonegoro	Sidoarjo	-7.40271	112.65939	4	
+Bumi Persada Machineries	Jl. Raya Becirongengor No.8, Sidoarjo	-7.41581	112.64775	4	
+CV Sahabat Tour and Travel	RT.8/RW.2, Sidoarjo	-7.41859	112.64742	4	
+Unitec Kitchen	Jalan Pademonegoro 14, Sidoarjo	-7.40079	112.65501	3	
+Pondok Pesantren Al-Hikmah	Sidoarjo	-7.41814	112.64477	3	
+MI Ma'arif Pademonegoro	13/04, Sidoarjo	-7.40103	112.65668	3	
+Yusan Rumah Kurma	HMM2+234, Sawo, Sawocangkring, Kec. Wonoayu, Sidoarjo	-7.41754	112.65022	3	
+Padi Penggilingan	Ds Beciro Ngengor, Sidoarjo	-7.40960	112.64220	3	f
