@@ -14,6 +14,16 @@ import SwiftUI
     }
     nonisolated enum Level: Equatable { case slow, heavy, stopped, closed }
 
+    /// The colours of Google Maps: how freely a road flows compared to when it is empty.
+    nonisolated enum Flow: Int, CaseIterable {
+        case free, slow, heavy, stopped
+        init(level: Double) { self = level >= 0.8 ? .free : level >= 0.5 ? .slow : level >= 0.25 ? .heavy : .stopped }
+        var name: String { ["Flowing", "Slow", "Jam", "Standing"][rawValue] }
+        var color: Color { [Color(red: 0.10, green: 0.80, blue: 0.48), Color(red: 1, green: 0.78, blue: 0.20), Color(red: 0.95, green: 0.27, blue: 0.22), Color(red: 0.62, green: 0.09, blue: 0.09)][rawValue] }
+    }
+    struct Road: Identifiable { var id: Int; var flow: Flow; var line: MKPolyline }
+
+    private(set) var roads: [Road] = []
     private(set) var jams: [Jam] = []
     /// TomTom refused the key.
     private(set) var refused = false
@@ -35,7 +45,8 @@ import SwiftUI
 
     /// Looks at about 45 by 45 km around the car.
     func refresh(around here: CLLocationCoordinate2D?) async {
-        guard isOn, let here else { if !isOn { jams = [] }; return }
+        guard isOn, let here else { if !isOn { jams = []; roads = [] }; return }
+        Task { await refreshFlow(around: here) }
         var url = URLComponents(string: base + "/traffic/services/5/incidentDetails")!
         url.queryItems = [
             .init(name: "key", value: settings.trafficKey),
@@ -45,10 +56,25 @@ import SwiftUI
         ]
         // No signal: the last jams stay on the map until the next look.
         guard let (data, response) = try? await URLSession.shared.data(for: URLRequest(url: url.url!, timeoutInterval: 15)), let status = (response as? HTTPURLResponse)?.statusCode else { return }
-        if status == 401 || status == 403 { refused = true; jams = []; return }
+        if status == 401 || status == 403 { refused = true; jams = []; roads = []; return }
         guard status == 200, let found = try? Self.read(data) else { return }
         refused = false
         jams = found
+    }
+
+    /// The four tiles around the car, about 20 by 20 km. Main roads only, so the map stays quick.
+    private func refreshFlow(around here: CLLocationCoordinate2D) async {
+        let z = 12, spot = FlowTile.position(here, z), left = Int((spot.x - 0.5).rounded(.down)), top = Int((spot.y - 0.5).rounded(.down))
+        var found: [Road] = []
+        for (x, y) in [(left, top), (left + 1, top), (left, top + 1), (left + 1, top + 1)] {
+            var url = URLComponents(string: base + "/traffic/map/4/tile/flow/relative/\(z)/\(x)/\(y).pbf")!
+            url.queryItems = [.init(name: "key", value: settings.trafficKey), .init(name: "roadTypes", value: "[0,1,2,3,4]")]
+            guard let (data, response) = try? await URLSession.shared.data(for: URLRequest(url: url.url!, timeoutInterval: 15)), (response as? HTTPURLResponse)?.statusCode == 200 else { continue }
+            let read = await Task.detached { FlowTile.read(data, z: z, x: x, y: y) }.value
+            for road in read where !road.closed && found.count < 1500 { found.append(Road(id: found.count, flow: Flow(level: road.level), line: MKPolyline(coordinates: road.line, count: road.line.count))) }
+        }
+        // No signal: the last colours stay.
+        if !found.isEmpty, isOn { roads = found }
     }
 
     private nonisolated struct Reply: Decodable {
@@ -101,9 +127,7 @@ struct TrafficPage: View {
         SheetPage(title: "Live traffic") {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text("See the traffic around you right now, without any setup:")
-                    BigButton("Open traffic in Google Maps", .blue, wide: true) { UIApplication.shared.open(Launcher.googleTraffic(at: nav.location?.coordinate)); dismiss() }
-                    Text("To see jams on this map: make a free TomTom account (no credit card), then paste your key here. It stays in this phone's Keychain.")
+                    Text("Google's traffic works without any setup. To see the same colours on Shotgun's own map, also on your route: make a free TomTom account (no credit card), then paste your key here. It stays in this phone's Keychain.")
                     SoftButton("Make a TomTom account") { UIApplication.shared.open(URL(string: "https://developer.tomtom.com/user/register")!) }
                     HStack(spacing: 8) {
                         TextField("TomTom key", text: $key).textInputAutocapitalization(.never).autocorrectionDisabled().submitLabel(.done)

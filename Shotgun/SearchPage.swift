@@ -13,6 +13,7 @@ struct SearchPage: View {
     @State private var results: Results = .none
     @State private var lookedFor = ""
     @FocusState private var typing: Bool
+    @State private var google: String?
     @Environment(\.verticalSizeClass) private var height
 
     private enum Results: Equatable { case none, looking, found([Place]), failed(String) }
@@ -45,7 +46,8 @@ struct SearchPage: View {
                     case .found(let places):
                         if places.isEmpty { note("No place found for \"\(lookedFor)\"") }
                         ForEach(places) { place in PlaceRow(place: place, symbol: "mappin") { pick(place) } }
-                    case .failed(let reason): note(reason)
+                        googleRow
+                    case .failed(let reason): note(reason); googleRow
                     }
                 }
                 .field(22)
@@ -57,6 +59,7 @@ struct SearchPage: View {
         .onAppear { if kind == nil, settings.recents.isEmpty, settings.favorites.isEmpty { typing = true } }
         .task { if let kind { await look(near: kind) } }
         .task(id: text) { await search() }
+        .fullScreenCover(item: $google) { words in GoogleFinder(words: words) { pick($0) } }
     }
 
     private func search() async {
@@ -75,6 +78,24 @@ struct SearchPage: View {
             Logger(subsystem: "shotgun", category: "search").error("search failed: \(error, privacy: .public)")
             results = .failed("Search did not work. Check your internet connection.")
         }
+    }
+
+    /// Apple does not know every warung. Google does.
+    private var googleRow: some View {
+        Button { typing = false; google = lookedFor } label: {
+            HStack(spacing: 14) {
+                AppIcon(symbol: "map.fill", color: .blue, size: 40, bundle: "com.google.Maps")
+                VStack(alignment: .leading, spacing: 1) {
+                    Text("Search Google Maps").font(.system(size: 18, weight: .semibold))
+                    Text("For \"\(lookedFor)\", then drive there with Shotgun").font(.system(size: 15)).foregroundStyle(.secondary)
+                }
+                .lineLimit(1)
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right").foregroundStyle(.secondary).padding(.trailing, 18)
+            }
+            .foregroundStyle(.primary).padding(.leading, 14).frame(maxWidth: .infinity, minHeight: 62).contentShape(.rect)
+        }
+        .buttonStyle(Press()).accessibilityLabel("Search Google Maps")
     }
 
     private func pick(_ place: Place) { chosen(place); dismiss() }
@@ -155,3 +176,5 @@ struct KeptPlaces: View {
         Text(text).font(.system(size: small ? 14 : 16, weight: .semibold)).foregroundStyle(.secondary).padding(.leading, small ? 4 : 16).padding(.top, small ? 6 : 12).padding(.bottom, 2)
     }
 }
+
+extension String: @retroactive Identifiable { public var id: String { self } }

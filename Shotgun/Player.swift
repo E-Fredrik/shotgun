@@ -54,13 +54,16 @@ struct SystemMedia {
         if systemPlaying, !spotify.isPlaying, Date.now.timeIntervalSince(changedAt) > 4 { return nil }
         return spotify.isLoggedIn ? spotify.track : nil
     }
-    var cover: UIImage? { showsApple ? apple?.cover : nil }
-    var title: String { track?.title ?? (isPlaying ? "Playing" : "Not Playing") }
+    /// The music app last opened from here. iOS does not tell which app plays, so without a song this is the best answer.
+    var opened: Launcher?
+    private var guess: Launcher? { track == nil && isPlaying && controlsAll ? opened : nil }
+    var cover: UIImage? { showsApple ? apple?.cover : guess.flatMap { RealIcons.shared.images[$0.bundle] } }
+    var title: String { track?.title ?? guess?.name ?? (isPlaying ? "Playing" : "Not Playing") }
     var subtitle: String {
         if !controlsAll, !spotify.isLoggedIn { return "Tap to connect" }
         if let trouble { return trouble.text }
         if let there = spotify.elsewhere { return "On \(there)" }
-        return track?.artist ?? (isPlaying ? "Music on this iPhone" : "Press play to go on")
+        return track?.artist ?? (guess != nil ? "iOS hides the song name" : isPlaying ? "Music on this iPhone" : "Press play to go on")
     }
     /// With the keys of iOS, a sleeping Spotify or a free account is no trouble.
     var trouble: Spotify.Problem? { controlsAll ? (spotify.problem == .loggedOut ? .loggedOut : nil) : spotify.problem }

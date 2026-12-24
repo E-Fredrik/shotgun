@@ -12,6 +12,10 @@ struct Caller: Codable, Hashable, Identifiable {
     var driverOnRight: Bool { didSet { save(driverOnRight, "driverOnRight") } }
     var avoidTolls: Bool { didSet { save(avoidTolls, "avoidTolls") } }
     var traffic: Bool { didSet { save(traffic, "traffic") } }
+    /// The speed badge turns red above this. 0 is off.
+    var speedLimit: Int { didSet { save(speedLimit, "speedLimit") } }
+    /// The name of the car's Bluetooth.
+    var carName: String? { didSet { save(carName, "carName") } }
     var muted: Bool { didSet { save(muted, "muted") } }
     var spotifyClientID: String { didSet { save(spotifyClientID, "spotifyClientID") } }
     var trafficKey: String { didSet { Keychain.set(trafficKey, "trafficKey") } }
@@ -41,6 +45,8 @@ struct Caller: Codable, Hashable, Identifiable {
         avoidTolls = load("avoidTolls") ?? false
         traffic = load("traffic") ?? true
         muted = load("muted") ?? false
+        speedLimit = load("speedLimit") ?? 0
+        carName = load("carName")
         spotifyClientID = load("spotifyClientID") ?? ""
         trafficKey = Keychain.get("trafficKey") ?? ""
         home = load("home"); work = load("work")

@@ -9,10 +9,12 @@ struct Launcher: Identifiable {
     var bundle: String
     var id: String { name }
     var url: URL { URL(string: link)! }
+    var playsMusic: Bool { ["Spotify", "Apple Music", "SoundCloud", "YouTube Music", "Podcasts"].contains(name) }
 
     static let all = [
         Launcher(name: "Spotify", symbol: "waveform", color: .init(red: 0.07, green: 0.50, blue: 0.24), link: "spotify:", bundle: "com.spotify.client"),
         Launcher(name: "Apple Music", symbol: "music.note", color: .init(red: 0.93, green: 0.18, blue: 0.30), link: "music://", bundle: "com.apple.Music"),
+        Launcher(name: "SoundCloud", symbol: "cloud.fill", color: .init(red: 1, green: 0.33, blue: 0), link: "soundcloud://", bundle: "com.soundcloud.TouchApp"),
         Launcher(name: "Google Maps", symbol: "map.fill", color: .init(red: 0.10, green: 0.45, blue: 0.91), link: "comgooglemaps://", bundle: "com.google.Maps"),
         Launcher(name: "Waze", symbol: "car.fill", color: .init(red: 0.05, green: 0.52, blue: 0.68), link: "waze://", bundle: "com.waze.iphone"),
         Launcher(name: "YouTube Music", symbol: "play.circle.fill", color: .init(red: 0.80, green: 0.08, blue: 0.10), link: "youtubemusic://", bundle: "com.google.ios.youtubemusic"),
@@ -29,11 +31,6 @@ struct Launcher: Identifiable {
         #endif
         return all.filter { UIApplication.shared.canOpenURL($0.url) }
     }()
-
-    static func googleTraffic(at here: CLLocationCoordinate2D?) -> URL {
-        let spot = here.map { String(format: "&center=%.5f,%.5f&zoom=14", $0.latitude, $0.longitude) } ?? ""
-        return URL(string: "https://www.google.com/maps/@?api=1&map_action=map&layer=traffic" + spot)!
-    }
 
     /// Starts navigation in the Google Maps app, or on Google's website when the app is missing. Needs no key.
     static func googleMaps(to place: Place, by stops: [Place], mode: String = "driving") -> URL {
@@ -73,13 +70,16 @@ struct HomeAppButton<Face: View>: View {
     let app: HomeApp
     @ViewBuilder let face: Face
     @Environment(Settings.self) private var settings
+    @Environment(Player.self) private var player
     @State private var settingsOpen = false
     @State private var sidebarOpen = false
     @State private var saved = false
     var body: some View {
         Button {
             switch app.action {
-            case .open(let url): UIApplication.shared.open(url)
+            case .open(let url):
+                if let music = Launcher.all.first(where: { $0.name == app.name }), music.playsMusic { player.opened = music }
+                UIApplication.shared.open(url)
             case .saveParking(let place): settings.car = place; saved.toggle()
             case .settings: settingsOpen = true
             case .sidebar: sidebarOpen = true
@@ -156,6 +156,8 @@ struct SettingsPage: View {
                         Text("Right").tag(true)
                     }
                     Toggle("Avoid toll roads", isOn: $settings.avoidTolls)
+                    NavigationLink("Bluetooth, parking and Siri") { CarPage() }
+                    Picker("Warn me above", selection: $settings.speedLimit) { Text("Off").tag(0); ForEach([40, 60, 80, 100], id: \.self) { Text("\($0) km/h").tag($0) } }
                     NavigationLink("Edit sidebar") { SidebarPage() }
                 }
                 Section("Saved places") {

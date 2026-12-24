@@ -122,16 +122,20 @@ struct Dashboard: Layout {
 
 /// How fast the car goes. Two lines instead of a number when the phone does not know.
 struct SpeedBadge: View {
+    @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
     var body: some View {
         TimelineView(.periodic(from: .now, by: 2)) { now in
-            let speed = nav.trouble(at: now.date) == nil ? nav.speed.map(String.init) ?? "--" : "--"
+            let known = nav.trouble(at: now.date) == nil ? nav.speed : nil, speed = known.map(String.init) ?? "--"
+            let fast = settings.speedLimit > 0 && (known ?? 0) > settings.speedLimit
             VStack(spacing: 0) {
                 Text(speed).font(.system(size: 24, weight: .bold)).monospacedDigit()
                 Text("km/h").font(.system(size: 12, weight: .semibold))
             }
-            .frame(width: 58, height: 58).glass(29, strong: true)
-            .accessibilityElement(children: .ignore).accessibilityLabel("Speed \(speed)").accessibilityIdentifier("speed")
+            .frame(width: 58, height: 58)
+            .background { if fast { Circle().fill(Color(red: 0.88, green: 0.12, blue: 0.12)) } else { Color.clear.glass(29, strong: true) } }
+            .sensoryFeedback(.warning, trigger: fast) { _, now in now }
+            .accessibilityElement(children: .ignore).accessibilityLabel("Speed \(speed)\(fast ? ", too fast" : "")").accessibilityIdentifier("speed")
         }
     }
 }
@@ -148,7 +152,7 @@ struct MapTools: View {
         if !following { MapButton(symbol: "location.fill", color: .blue) { following = true }.accessibilityLabel("Centre the map on me") }
         MapButton(symbol: "car.2.fill", color: nav.traffic.isOn ? .red : .primary) { if nav.traffic.needsKey { askTraffic = true } else { nav.toggleTraffic() } }
             .accessibilityLabel(nav.traffic.isOn ? "Hide traffic" : "Show traffic")
-            .fullScreenCover(isPresented: $askTraffic) { TrafficPage() }
+            .fullScreenCover(isPresented: $askTraffic) { GoogleTraffic() }
         VStack(spacing: 0) {
             half("plus") { zoom += 1 }.accessibilityLabel("Zoom in")
             Rectangle().fill(.white.opacity(0.18)).frame(width: 30, height: 1)
@@ -348,6 +352,9 @@ struct AppleMap: View {
             }
             // Over the route, thinner, so both stay visible.
             if nav.traffic.isOn {
+                ForEach(nav.traffic.roads) { road in
+                    MapPolyline(road.line).stroke(road.flow.color, style: .init(lineWidth: 4, lineCap: .round, lineJoin: .round))
+                }
                 ForEach(nav.traffic.jams) { jam in
                     MapPolyline(coordinates: jam.road).stroke(Traffic.color(jam.level), style: .init(lineWidth: 5, lineCap: .round, lineJoin: .round, dash: jam.level == .closed ? [2, 9] : []))
                 }

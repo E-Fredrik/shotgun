@@ -7,11 +7,18 @@ import SwiftUI
     @State private var nav: NavModel
     @State private var spotify: Spotify
     @State private var player: Player
+    @State private var car: CarSound
 
     init() {
         let settings = Settings()
         _settings = State(initialValue: settings)
-        _nav = State(initialValue: NavModel(settings: settings))
+        let nav = NavModel(settings: settings), car = CarSound(settings: settings)
+        car.parked = { [weak nav] in
+            guard let here = nav?.location?.coordinate else { return }
+            settings.car = Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude)
+        }
+        _nav = State(initialValue: nav)
+        _car = State(initialValue: car)
         let spotify = Spotify(settings: settings)
         _spotify = State(initialValue: spotify)
         _player = State(initialValue: Player(spotify: spotify))
@@ -24,7 +31,7 @@ import SwiftUI
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(car)
         }
     }
 }
@@ -48,6 +55,7 @@ struct Dash: View {
     @State private var following = true
     @State private var stripHeight: CGFloat = 0
     @State private var appPage = 0
+    @State private var leaveAtOnce = false
     /// Where a finger has pulled the page, and where a new page slides in from.
     @GestureState private var pull: CGFloat = 0
     @State private var slide: CGFloat = 0
@@ -96,14 +104,15 @@ struct Dash: View {
             }
             .presentationBackground(.regularMaterial)
         }
-        .onChange(of: nav.phase) { following = true }
+        .onChange(of: Wish.shared.goal, initial: true) { grant() }
+        .onChange(of: nav.phase) { following = true; if leaveAtOnce, case .preview = nav.phase { leaveAtOnce = false; nav.go() } }
         .onChange(of: page) { following = true; if page == .dash { appPage = 0 } }
         .onChange(of: scene, initial: true) { UIApplication.shared.isIdleTimerDisabled = scene == .active }
         .onReceive(NotificationCenter.default.publisher(for: UIDevice.orientationDidChangeNotification)) { _ in findNotch() }
         .onAppear { UIDevice.current.beginGeneratingDeviceOrientationNotifications(); findNotch() }
         .task(id: scene) { if scene == .active { await watchTraffic() } }
         .task(id: scene) { if scene == .active { await player.watch() } }
-        .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + Launcher.installed.map(\.bundle)) } }
+        .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }
         .task(id: scene) {
             guard scene == .active else { return }
             while !Task.isCancelled {
@@ -111,6 +120,14 @@ struct Dash: View {
                 try? await Task.sleep(for: .seconds(wait))
             }
         }
+    }
+
+    /// "Drive home": goes there at once, or asks for the address the first time.
+    private func grant() {
+        guard let goal = Wish.shared.goal else { return }
+        Wish.shared.goal = nil
+        page = .drive
+        if let place = goal == .home ? settings.home : settings.work { leaveAtOnce = true; nav.choose(place) } else { search = SearchGoal(use: goal == .home ? .home : .work) }
     }
 
     private func findNotch() {

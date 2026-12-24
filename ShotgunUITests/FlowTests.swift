@@ -220,11 +220,12 @@ final class StopTests: Flow {
 
     func testTrafficWithAndWithoutAKey() async throws {
         launch(); app.buttons["Open Maps"].tap()
-        hit("Show traffic").tap(); see(app.buttons["Open traffic in Google Maps"]); shot("stop-traffic-setup")
+        hit("Show traffic").tap(); see(app.webViews.firstMatch, 15); try await Task.sleep(for: .seconds(6)); shot("stop-traffic-google")
+        app.buttons["Traffic on Shotgun's map"].tap(); see(app.buttons["Make a TomTom account"]); shot("stop-traffic-setup")
         XCTAssertFalse(app.buttons["Save"].isEnabled)
         let key = app.textFields["TomTom key"]; key.tap(); key.typeText("wrong-key-0123456789\n"); app.buttons["Save"].tap()
         try await Task.sleep(for: .seconds(2))
-        app.buttons.matching(NSPredicate(format: "label ENDSWITH 'traffic'")).firstMatch.tap(); see(text("did not accept"))
+        app.buttons.matching(NSPredicate(format: "label ENDSWITH 'traffic'")).firstMatch.tap(); see(app.buttons["Traffic on Shotgun's map"]); app.buttons["Traffic on Shotgun's map"].tap(); see(text("did not accept"))
         let again = app.textFields["TomTom key"]; again.tap(); again.typeText("good-key-0123456789\n"); app.buttons["Save"].tap()
         see(app.buttons["Hide traffic"]); try await Task.sleep(for: .seconds(3)); shot("stop-traffic-on")
         hit("Hide traffic").tap(); see(app.buttons["Show traffic"]); hit("Show traffic").tap(); see(app.buttons["Hide traffic"])
@@ -264,6 +265,16 @@ final class MapTests: Flow {
 }
 
 final class PlaceTests: Flow {
+    /// Live: finds a place on Google's page and drives there on our own map.
+    func testAPlaceFromGoogleMaps() async throws {
+        launch(); search("Bakso Jalil Taman Apsari")
+        let google = app.buttons["Search Google Maps"].firstMatch
+        try await until(15, "the Google row") { google.exists }; app.swipeUp(); google.tap()
+        let use = app.buttons["Use this place"]; see(use)
+        try await until(40, "Google opened the place") { use.isEnabled }; try await Task.sleep(for: .seconds(2)); shot("place-google"); use.tap()
+        see(app.buttons["Go"], 25); XCTAssertTrue(app.staticTexts["Bakso Jalil"].exists); try await Task.sleep(for: .seconds(2)); shot("place-google-route")
+    }
+
     func testHomeIsSavedOnceAndUsedAfterRestart() async throws {
         launch(landscape: false)
         airy(); shot("place-portrait-dash"); app.buttons["Open Maps"].tap(); mapFillsScreen(); try await Task.sleep(for: .seconds(2)); shot("place-portrait-idle")
@@ -355,6 +366,18 @@ final class CarTests: Flow {
         app.buttons["All apps"].tap(); try await Task.sleep(for: .seconds(1)); shot("car-apps-portrait")
         launch(reset: false, extra: ["-allapps"]); see(app.buttons["Spotify"])
         app.buttons["Open Maps"].tap(); mapFillsScreen()
+    }
+
+    /// Siri's "Drive home", the warning above a speed, and the page about the car.
+    func testDriveHomeAtOnceAndSpeedWarning() async throws {
+        launch(extra: ["-drivehome"])
+        let field = app.textFields["Set Home"]; see(field); field.tap(); field.typeText("Pakuwon Mall"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go to Home"])
+        allApps(); app.buttons["Settings"].tap(); see(app.buttons["Bluetooth, parking and Siri"]); app.buttons["Bluetooth, parking and Siri"].tap(); see(app.buttons["Open Shortcuts"]); shot("car-automation")
+        app.navigationBars.buttons.firstMatch.tap(); app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Warn me above'")).firstMatch.tap(); see(app.buttons["40 km/h"]); app.buttons["40 km/h"].tap(); app.buttons["Done"].tap()
+        launch(reset: false, extra: ["-drivehome"])
+        see(app.descendants(matching: .any)["turn"].firstMatch, 30)
+        for i in 0..<4 { XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: start.latitude + Double(i) * 1e-4, longitude: start.longitude), course: 0, speed: 14)); try await Task.sleep(for: .milliseconds(700)) }
+        try await until(8, "the badge warns at 50") { self.app.descendants(matching: .any)["speed"].firstMatch.label == "Speed 50, too fast" }; shot("car-too-fast")
     }
 
     func testKeypadHandsFreeAndCallStrip() async throws {

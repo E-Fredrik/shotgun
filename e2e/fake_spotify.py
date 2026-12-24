@@ -16,11 +16,30 @@ def reset(mode="ok"):
     S.update(mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0)
 reset()
 
+def tile():
+    """A TomTom flow tile (Mapbox Vector Tile): four roads side by side, from flowing to standing, and a closed one."""
+    def num(n):
+        out = b""
+        while n > 127: out += bytes([n & 127 | 128]); n >>= 7
+        return out + bytes([n])
+    part = lambda f, d: num(f << 3 | 2) + num(len(d)) + d
+    zig = lambda n: num(n * 2 if n >= 0 else -n * 2 - 1)
+    levels = [1.0, 0.6, 0.3, 0.1]
+    roads = b""
+    for k in range(80):
+        x = 40 + k * 50
+        roads += part(2, part(2, num(0) + num(k % 4)) + num(3 << 3) + num(2) + part(4, num(9) + zig(x) + zig(100) + num(2 << 3 | 2) + zig(10) + zig(1900) + zig(-10) + zig(1900)))
+    roads += part(2, part(2, num(1) + num(4)) + num(3 << 3) + num(2) + part(4, num(9) + zig(5) + zig(5) + num(1 << 3 | 2) + zig(90) + zig(0)))
+    values = b"".join(part(4, num(3 << 3 | 1) + struct.pack("<d", v)) for v in levels) + part(4, num(7 << 3) + num(1))
+    return part(3, num(15 << 3) + num(2) + part(1, b"Traffic flow") + roads + part(3, b"traffic_level") + part(3, b"road_closure") + values + num(5 << 3) + num(4096))
+
 def png(seed):
+    # Playlist covers can be any photo: one is wide, one is tall.
+    w, h = {"/art/p0": (160, 64), "/art/p1": (64, 160)}.get(seed, (64, 64))
     r, g, b = hashlib.md5(seed.encode()).digest()[:3]
-    raw = b"".join(b"\0" + bytes(v for x in range(64) for v in ((r + x * 2) % 256, (g + y) % 256, b)) for y in range(64))
+    raw = b"".join(b"\0" + bytes(v for x in range(w) for v in ((r + x * 2) % 256, (g + y) % 256, b)) for y in range(h))
     chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
-    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 64, 64, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b"")
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b"")
 
 class H(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
@@ -56,6 +75,8 @@ class H(BaseHTTPRequestHandler):
             west, south, east, north = map(float, q["bbox"].split(",")); x, y = (west + east) / 2, (south + north) / 2
             jam = lambda kind, size, delay, line: {"type": "Feature", "properties": {"iconCategory": kind, "magnitudeOfDelay": size, "delay": delay}, "geometry": {"type": "LineString", "coordinates": line}}
             return self.out(200, {"incidents": [jam(6, 3, 420, [[x - .004, y + .002], [x + .004, y + .002]]), jam(6, 1, 60, [[x + .001, y - .003], [x + .001, y + .003]]), jam(8, 4, None, [[x - .003, y - .002], [x + .003, y - .002]])]})
+        if u.path.startswith("/traffic/map/4/tile/flow/relative/") and u.path.endswith(".pbf"):
+            return self.out(200, tile(), "application/x-protobuf") if "good" in q["key"] else self.out(403, {})
         if u.path == "/authorize":
             back = q["redirect_uri"]
             assert q["code_challenge_method"] == "S256" and (back == "shotgun-login://callback" or back.startswith("http://127.0.0.1:")), q

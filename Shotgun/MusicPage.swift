@@ -1,23 +1,24 @@
 import SwiftUI
 
+/// A square cover. The picture fills it and never sticks out, also when it is a wide or tall photo.
 struct Artwork: View {
     let url: URL?
     var image: UIImage? = nil
     var body: some View {
-        Group {
-            if let image { Image(uiImage: image).resizable().scaledToFill() }
-            else {
-                AsyncImage(url: url) { $0.resizable().scaledToFill() } placeholder: {
-                    GeometryReader { box in
-                        LinearGradient(colors: [.white.opacity(0.22), .white.opacity(0.10)], startPoint: .top, endPoint: .bottom)
-                            .overlay(Image(systemName: "music.note").font(.system(size: box.size.width * 0.42, weight: .medium)).foregroundStyle(.white.opacity(0.6)))
+        Color.clear.aspectRatio(1, contentMode: .fit)
+            .overlay {
+                if let image { Image(uiImage: image).resizable().scaledToFill() }
+                else {
+                    AsyncImage(url: url) { $0.resizable().scaledToFill() } placeholder: {
+                        GeometryReader { box in
+                            LinearGradient(colors: [.white.opacity(0.22), .white.opacity(0.10)], startPoint: .top, endPoint: .bottom)
+                                .overlay(Image(systemName: "music.note").font(.system(size: box.size.width * 0.42, weight: .medium)).foregroundStyle(.white.opacity(0.6)))
+                        }
                     }
                 }
             }
-        }
-        .aspectRatio(1, contentMode: .fit)
-        .clipShape(.rect(cornerRadius: 10))
-        .accessibilityHidden(true)
+            .clipShape(.rect(cornerRadius: 10))
+            .accessibilityHidden(true)
     }
 }
 
