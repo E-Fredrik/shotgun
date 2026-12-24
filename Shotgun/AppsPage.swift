@@ -1,3 +1,4 @@
+import CoreLocation
 import SwiftUI
 
 struct Launcher: Identifiable {
@@ -22,11 +23,17 @@ struct Launcher: Identifiable {
     ]
     static var installed: [Launcher] { all.filter { UIApplication.shared.canOpenURL($0.url) } }
 
+    static func googleTraffic(at here: CLLocationCoordinate2D?) -> URL {
+        let spot = here.map { String(format: "&center=%.5f,%.5f&zoom=14", $0.latitude, $0.longitude) } ?? ""
+        return URL(string: "https://www.google.com/maps/@?api=1&map_action=map&layer=traffic" + spot)!
+    }
+
     /// Starts navigation in the Google Maps app, or on Google's website when the app is missing. Needs no key.
-    static func googleMaps(to place: Place, mode: String = "driving") -> URL {
+    static func googleMaps(to place: Place, by stops: [Place], mode: String = "driving") -> URL {
         var url = URLComponents(string: "https://www.google.com/maps/dir/")!
         url.queryItems = ["api": "1", "destination": "\(place.latitude),\(place.longitude)", "travelmode": mode, "dir_action": "navigate"]
             .map { URLQueryItem(name: $0.key, value: $0.value) }
+        if !stops.isEmpty { url.queryItems?.append(.init(name: "waypoints", value: stops.map { "\($0.latitude),\($0.longitude)" }.joined(separator: "|"))) }
         return url.url!
     }
 }
@@ -38,20 +45,21 @@ struct AppsPage: View {
     @State private var apps: [Launcher] = []
     var body: some View {
         ScrollView {
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 12)], spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 12)], spacing: 26) {
                 ForEach(apps) { app in tile(app.name, app.symbol, app.color) { UIApplication.shared.open(app.url) } }
                 if let here = nav.location?.coordinate {
-                    tile("Save parking", "parkingsign", .init(red: 0.42, green: 0.25, blue: 0.76)) {
+                    tile("Save parking", "parkingsign", .blue) {
                         settings.car = Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude)
                     }
                 }
                 if let car = settings.car {
-                    tile("Find my car", "figure.walk", .init(red: 0.42, green: 0.25, blue: 0.76)) { UIApplication.shared.open(Launcher.googleMaps(to: car, mode: "walking")) }
+                    tile("Find my car", "figure.walk", .orange) { UIApplication.shared.open(Launcher.googleMaps(to: car, by: [], mode: "walking")) }
                 }
-                tile("Settings", "gearshape.fill", .init(white: 0.36)) { settingsOpen = true }
+                tile("Settings", "gearshape.fill", .gray) { settingsOpen = true }
             }
             .padding(.vertical, 12)
         }
+        .defaultScrollAnchor(.center, for: .alignment)
         .onAppear { apps = Launcher.installed }
         .fullScreenCover(isPresented: $settingsOpen) { SettingsPage() }
     }
@@ -59,10 +67,10 @@ struct AppsPage: View {
     private func tile(_ name: String, _ symbol: String, _ color: Color, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(spacing: 6) {
-                Image(systemName: symbol).font(.system(size: 34, weight: .semibold)).frame(width: 78, height: 78).background(color, in: .rect(cornerRadius: 19))
-                Text(name).font(.system(size: 16, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.75)
+                AppIcon(symbol: symbol, color: color)
+                Text(name).font(.system(size: 14, weight: .medium)).lineLimit(1).minimumScaleFactor(0.75)
             }
-            .foregroundStyle(.white).frame(maxWidth: .infinity)
+            .foregroundStyle(.primary).frame(maxWidth: .infinity)
         }
         .buttonStyle(Press())
     }
@@ -89,6 +97,7 @@ struct SettingsPage: View {
                     saved("Work", settings.work) { settings.work = nil }
                     if !settings.recents.isEmpty { Button("Clear recent places", role: .destructive) { settings.recents = [] } }
                 }
+                if !settings.trafficKey.isEmpty { Section("Traffic") { Button("Remove the TomTom key", role: .destructive) { settings.trafficKey = "" } } }
                 if spotify.isLoggedIn {
                     Section("Spotify") { Button("Log out of Spotify", role: .destructive) { spotify.logOut() } }
                 }
@@ -96,7 +105,6 @@ struct SettingsPage: View {
             .navigationTitle("Settings").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
         }
-        .preferredColorScheme(.dark)
     }
 
     @ViewBuilder private func saved(_ name: String, _ place: Place?, clear: @escaping () -> Void) -> some View {

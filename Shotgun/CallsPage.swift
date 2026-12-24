@@ -37,7 +37,7 @@ struct CallStrip: View {
             Text("Turns are shown, not spoken").font(.system(size: 15, weight: .medium)).lineLimit(1).minimumScaleFactor(0.7)
         }
         .foregroundStyle(.white).padding(.horizontal, 18).frame(height: 46)
-        .background(Color(red: 0.08, green: 0.47, blue: 0.22), in: .rect(cornerRadius: 14))
+        .background(Color(red: 0.08, green: 0.47, blue: 0.22), in: .capsule)
         .accessibilityElement(children: .combine)
     }
 }
@@ -50,22 +50,22 @@ struct CallsPage: View {
 
     var body: some View {
         ScrollView {
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 220), spacing: 8)], spacing: 8) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 260), spacing: 8)], spacing: 8) {
                 ForEach(settings.callers) { caller in
-                    tile(caller.name, editing ? "minus.circle.fill" : "phone.fill", caller.number) {
+                    tile(caller.name, editing ? "minus" : "phone.fill", caller.number, editing ? .red : .green) {
                         if editing { settings.callers.removeAll { $0 == caller } }
                         else if let url = caller.url { UIApplication.shared.open(url) }
                     }
                     .accessibilityLabel(editing ? "Remove \(caller.name)" : "Call \(caller.name)")
                 }
                 tile("Keypad", "circle.grid.3x3.fill") { sheet = .keypad }
-                tile("Add a person", "plus", settings.callers.isEmpty ? "One tap to call them" : nil) {
+                tile("Add a person", "plus", settings.callers.isEmpty ? "One tap to call them" : nil, .blue) {
                     ContactPicker.shared.pick { new in if !settings.callers.contains(new) { settings.callers.append(new) } }
                 }
                 if !settings.callers.isEmpty {
                     tile(editing ? "Done" : "Remove people", editing ? "checkmark" : "pencil") { editing.toggle() }
                 }
-                tile("Hands-free calls", "waveform", "Answer without touching") { sheet = .handsFree }
+                tile("Hands-free calls", "waveform", "Answer without touching", .indigo) { sheet = .handsFree }
             }
             .padding(.vertical, 4)
         }
@@ -78,25 +78,24 @@ struct CallsPage: View {
         }
     }
 
-    private func tile(_ title: String, _ symbol: String, _ detail: String? = nil, action: @escaping () -> Void) -> some View {
+    private func tile(_ title: String, _ symbol: String, _ detail: String? = nil, _ color: Color = .gray, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             HStack(spacing: 14) {
-                Image(systemName: symbol).font(.system(size: 22, weight: .bold)).frame(width: 30)
+                Image(systemName: symbol).font(.system(size: 18, weight: .semibold)).foregroundStyle(.white).frame(width: 42, height: 42).background(color.gradient, in: .circle)
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(title).font(.system(size: 21, weight: .semibold))
-                    if let detail { Text(detail).font(.system(size: 15, weight: .medium)).opacity(0.7) }
+                    Text(title).font(.system(size: 19, weight: .semibold))
+                    if let detail { Text(detail).font(.system(size: 15)).foregroundStyle(.secondary) }
                 }
                 .lineLimit(1).minimumScaleFactor(0.8)
                 Spacer(minLength: 0)
             }
-            .foregroundStyle(.white).padding(.horizontal, 16).frame(maxWidth: .infinity, minHeight: 78)
-            .background(Color.panel, in: .rect(cornerRadius: 16))
+            .foregroundStyle(.primary).padding(.horizontal, 14).frame(maxWidth: .infinity, minHeight: 68).field(20)
         }
         .buttonStyle(Press())
     }
 }
 
-private struct SheetPage<Content: View>: View {
+struct SheetPage<Content: View>: View {
     let title: String
     @ViewBuilder var content: Content
     @Environment(\.dismiss) private var dismiss
@@ -109,9 +108,8 @@ private struct SheetPage<Content: View>: View {
             }
             content
         }
-        .foregroundStyle(.white).padding(8)
-        .background(Color.ground.ignoresSafeArea())
-        .preferredColorScheme(.dark)
+        .padding(.horizontal, 12).padding(.vertical, 8)
+        .presentationBackground(.regularMaterial)
     }
 }
 
@@ -125,7 +123,7 @@ private struct Keypad: View {
                 layout {
                     VStack(spacing: 8) {
                         Text(number.isEmpty ? " " : number).font(.system(size: 34, weight: .bold)).lineLimit(1).minimumScaleFactor(0.5)
-                            .frame(maxWidth: .infinity, minHeight: 64).background(Color.panel, in: .rect(cornerRadius: 14))
+                            .frame(maxWidth: .infinity, minHeight: 64).field(22)
                             .accessibilityIdentifier("number")
                         if wide { Spacer(minLength: 0) }
                         HStack(spacing: 8) {
@@ -134,8 +132,8 @@ private struct Keypad: View {
                         }
                         .frame(height: 60)
                         Button { if let url = Caller(name: "", number: number).url { UIApplication.shared.open(url) } } label: {
-                            Text("Call").font(.system(size: 22, weight: .bold)).foregroundStyle(Color.ground).frame(maxWidth: .infinity, minHeight: 62)
-                                .background(.white, in: .rect(cornerRadius: 14))
+                            Text("Call").font(.system(size: 22, weight: .bold)).foregroundStyle(.white).frame(maxWidth: .infinity, minHeight: 60)
+                                .background(.green, in: .capsule)
                         }
                         .buttonStyle(Press()).disabled(number.count < 3).opacity(number.count < 3 ? 0.4 : 1)
                     }
@@ -151,8 +149,7 @@ private struct Keypad: View {
 
     private func key(_ label: String, size: CGFloat = 28, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            Text(label).font(.system(size: size, weight: .semibold)).foregroundStyle(.white).frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(Color.panel, in: .rect(cornerRadius: 14))
+            Text(label).font(.system(size: size, weight: .semibold)).foregroundStyle(.primary).frame(maxWidth: .infinity, maxHeight: .infinity).field(26)
         }
         .buttonStyle(Press())
     }

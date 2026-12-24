@@ -12,7 +12,7 @@ one() { # simulator, port, tests
   xcrun xcresulttool export attachments --path "build/results/$port.xcresult" --output-path "build/shots/$port" >/dev/null 2>&1
 }
 for p in 9101 9102; do python3 e2e/fake_spotify.py $p & servers="$servers $!"; done
-one "iPhone 17e" 9101 ${A:-ShotgunUITests/DriveTests ShotgunUITests/PlaceTests} & a=$!
+one "iPhone 17" 9101 ${A:-ShotgunUITests/DriveTests ShotgunUITests/PlaceTests} & a=$!
 one "iPhone Air" 9102 ${B:-ShotgunTests ShotgunUITests/MusicTests ShotgunUITests/CarTests} & b=$!
 wait $a $b
 python3 - <<'P'
@@ -21,6 +21,6 @@ for m in pathlib.Path("build/shots").glob("*/manifest.json"):
     for t in json.loads(m.read_text()):
         for a in t["attachments"]: 
             n = a["suggestedHumanReadableName"].rsplit("_", 2)[0]
-            if n.split("-")[0] in ("drive", "place", "car", "music"): shutil.copy(m.parent / a["exportedFileName"], f"build/shots/{n}.png")
+            if n.split("-")[0] in ("drive", "place", "car", "music", "stop"): shutil.copy(m.parent / a["exportedFileName"], f"build/shots/{n}.png")
 P
 ! grep -lE '\*\* TEST .*FAILED' build/results/*.log

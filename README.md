@@ -19,9 +19,10 @@ The name is the front passenger seat: the one who handles the map and the music.
 - **Map and turns.** Search, pick a route, add stops, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
 - **Google Maps in one tap.** Next to Go there is a Google Maps button. It opens the Google Maps app with navigation to the same place. No API key, no Google account setup.
 - **Spotify.** Cover, play, pause, skip, shuffle and your playlists. Needs Spotify Premium.
+- **Works like the car screen.** Maps, Music and Phone each fill the screen. The last button of the strip shows the dashboard: next turn, player and map together.
 - **Handy on the road.** Nearby fuel, parking, food and toilets, the next two turns when they are close together, share your arrival time, find your parked car.
 - **Calls and apps.** People you call often and a keypad. iOS does not let apps answer calls, so the Calls page shows the iPhone settings for answering by voice. Plus Google Maps, Waze, WhatsApp, YouTube Music and others when they are installed.
-- **Made for a mount.** Landscape or portrait, the screen stays on, light map by day and dark by night, and the dock sits on the driver's side (right by default, change it in Settings).
+- **Made for a mount.** Landscape or portrait, the screen stays on, light by day and dark by night. The driver's side is right by default, change it in Settings.
 
 ## Two versions
 
@@ -30,7 +31,8 @@ The name is the front passenger seat: the one who handles the map and the music.
 | Install | Open the link, then Share, Add to Home Screen | Build with Xcode |
 | Map | OpenStreetMap | Apple Maps |
 | Search | 309,000 places in East Java, OpenStreetMap elsewhere | Apple Maps |
-| Live traffic | With a free TomTom key, or one tap to Google Maps | Built in, travel times count traffic |
+| Live traffic | With a free TomTom key, or one tap to Google Maps | The same. Apple has no live traffic for Indonesia, its travel times use typical traffic for the hour |
+| Battery under the clock | No, Safari does not share it | Yes, in landscape |
 | Voice while another app is open | No | Yes |
 
 The web version lives in `docs/`. It has no server and no tracking. Places you save, phone numbers and the Spotify login stay in the browser on your phone. The map, search and route services (OpenFreeMap, Photon, OSRM) see the places you look up.
@@ -39,13 +41,19 @@ The East Java places come from [Overture Maps](https://overturemaps.org) (CDLA P
 
 ## Install the iPhone app
 
-You need a Mac with Xcode 26 or newer and an iPhone on iOS 17 or newer.
+You need a Mac with Xcode 26 or newer and an iPhone on iOS 26 or newer.
 
 1. Clone the repo and open `Shotgun.xcodeproj`.
 2. Create `Local.xcconfig` next to it with one line: `DEVELOPMENT_TEAM = YOURTEAMID`
 3. Pick your iPhone and press Run.
 
 With a free Apple account the app stops opening after 7 days. Run it from Xcode again to renew it.
+
+## Live traffic
+
+Tap the traffic button. It opens Google Maps with live traffic where you are, without any setup.
+
+To see jams and closed roads on Shotgun's own map, make a free account at [developer.tomtom.com](https://developer.tomtom.com/user/register) (no credit card), copy the API key and paste it there. The iPhone app then also shows how many minutes the jams ahead cost.
 
 ## Connect Spotify
 

@@ -18,12 +18,16 @@ nonisolated struct Guidance: Equatable {
     var remainingTime: Double
     /// The turn right after this one, when they are close together and the lane matters now.
     var then: Turn?
+    /// The road the car is on now. Empty when not known.
+    var road = ""
     struct Turn: Equatable { var symbol: String; var instruction: String }
 }
 
 /// Follows a position along a route line and says what comes next. No UI, no network.
 nonisolated struct RouteTracker {
-    struct Step { var instruction: String; var start: Double }
+    struct Step { var instruction: String; var start: Double; var stop: String? = nil }
+    /// One instruction and the road that follows it. stop: the name of a place to pass, reached here.
+    struct Piece { var instruction: String; var points: [CLLocationCoordinate2D]; var stop: String? = nil }
     struct Progress: Equatable {
         var along: Double
         var offRoute: Double
@@ -39,6 +43,8 @@ nonisolated struct RouteTracker {
     let points: [CLLocationCoordinate2D]
     let cumulative: [Double]
     let steps: [Step]
+    /// Stops still ahead.
+    private(set) var stops: [Step]
     private var along = 0.0
     private var step = 0
     private var last: CLLocationCoordinate2D?
@@ -46,7 +52,22 @@ nonisolated struct RouteTracker {
     private var travel: Double?
     var length: Double { cumulative.last ?? 0 }
 
-    init?(steps raw: [(instruction: String, points: [CLLocationCoordinate2D])]) {
+    init?(steps: [(instruction: String, points: [CLLocationCoordinate2D])]) {
+        self.init(pieces: steps.map { Piece(instruction: $0.instruction, points: $0.points) })
+    }
+
+    /// Joins the parts of a trip with stops into one route.
+    init?(legs: [[Piece]], stops: [String]) {
+        self.init(pieces: legs.enumerated().flatMap { index, leg -> [Piece] in
+            guard index < stops.count, let end = leg.last?.points.last else { return leg }
+            // Each part ends with "The destination is on your left". On the way that is the name of the stop.
+            var pieces = leg
+            pieces[pieces.count - 1].instruction = ""
+            return pieces + [Piece(instruction: "Arrive at \(stops[index])", points: [end], stop: stops[index])]
+        })
+    }
+
+    init?(pieces raw: [Piece]) {
         var points: [CLLocationCoordinate2D] = [], cumulative: [Double] = [], steps: [Step] = []
         for leg in raw {
             var start: Double?
@@ -59,11 +80,11 @@ nonisolated struct RouteTracker {
                 points.append(p)
                 start = start ?? cumulative.last
             }
-            if !leg.instruction.isEmpty { steps.append(Step(instruction: leg.instruction, start: start ?? cumulative.last ?? 0)) }
+            if !leg.instruction.isEmpty { steps.append(Step(instruction: leg.instruction, start: start ?? cumulative.last ?? 0, stop: leg.stop)) }
         }
         guard points.count > 1, let end = cumulative.last else { return nil }
         if (steps.last?.start ?? 0) < end - 1 { steps.append(Step(instruction: "Arrive at your destination", start: end)) }
-        self.points = points; self.cumulative = cumulative; self.steps = steps
+        self.points = points; self.cumulative = cumulative; self.steps = steps; self.stops = steps.filter { $0.stop != nil }
     }
 
     mutating func update(_ here: CLLocationCoordinate2D) -> Progress {
@@ -90,6 +111,28 @@ nonisolated struct RouteTracker {
         while step > 0, along < steps[step - 1].start - 40 { step -= 1 }
         return Progress(along: along, offRoute: hit.offset, wrongWay: hit.against, step: step, toStep: max(0, steps[step].start - along),
                         remaining: max(0, length - along), snapped: hit.point)
+    }
+
+    /// The name of a stop that is now behind the car. Each one is told once.
+    mutating func reachedStop() -> String? {
+        guard let next = stops.first, along > next.start - 25 else { return nil }
+        stops.removeFirst()
+        return next.stop
+    }
+    mutating func skipStop() { if !stops.isEmpty { stops.removeFirst() } }
+
+    /// MapKit names roads only inside its instructions: "Turn right onto Jalan Raya Darmo" is where the car then drives.
+    var road: String {
+        for step in steps[..<step].reversed() {
+            if let name = step.instruction.firstMatch(of: /\b(?:onto|on) (?!your |the )(.+)$/)?.1 { return String(name) }
+        }
+        return ""
+    }
+
+    /// Whether the route still passes this point.
+    func isAhead(_ spot: CLLocationCoordinate2D) -> Bool {
+        let hit = nearest(spot, from: along, to: length)
+        return hit.offset < 25 && hit.along > along
     }
 
     private struct Hit { var along: Double; var offset: Double; var point: CLLocationCoordinate2D; var against: Bool }
@@ -138,6 +181,7 @@ nonisolated struct RouteTracker {
     /// Read from the shape of the road, because MapKit only gives the turn as text.
     func symbol(for step: Int, driveOnLeft: Bool) -> String {
         let s = steps[step]
+        if s.stop != nil { return "mappin.and.ellipse" }
         if s.start >= length - 1 { return "flag.checkered" }
         let text = s.instruction.lowercased()
         // The road shape cannot tell a U-turn from a turn when the two sides are far apart. The text can.

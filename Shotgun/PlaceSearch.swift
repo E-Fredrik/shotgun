@@ -1,9 +1,16 @@
 import MapKit
+import SwiftUI
 
 enum PlaceSearch {
-    static let nearby: [(name: String, symbol: String, kind: MKPointOfInterestCategory)] = [
-        ("Fuel", "fuelpump.fill", .gasStation), ("Parking", "parkingsign", .parking), ("Food", "fork.knife", .restaurant),
-        ("Coffee", "cup.and.saucer.fill", .cafe), ("ATM", "banknote.fill", .atm), ("Toilet", "toilet.fill", .restroom),
+    struct Kind: Identifiable {
+        var name: String, symbol: String, color: Color, category: MKPointOfInterestCategory
+        var id: String { name }
+    }
+    static let nearby = [
+        Kind(name: "Food", symbol: "fork.knife", color: .orange, category: .restaurant), Kind(name: "Fuel", symbol: "fuelpump.fill", color: .indigo, category: .gasStation),
+        Kind(name: "Coffee", symbol: "cup.and.saucer.fill", color: .brown, category: .cafe), Kind(name: "Parking", symbol: "parkingsign", color: .blue, category: .parking),
+        Kind(name: "Shop", symbol: "basket.fill", color: .yellow, category: .foodMarket), Kind(name: "ATM", symbol: "banknote.fill", color: .green, category: .atm),
+        Kind(name: "Hospital", symbol: "cross.fill", color: .red, category: .hospital), Kind(name: "Toilet", symbol: "toilet.fill", color: .gray, category: .restroom),
     ]
 
     static func nearest(_ kind: MKPointOfInterestCategory, to here: CLLocationCoordinate2D) async throws -> [Place] {
@@ -15,10 +22,20 @@ enum PlaceSearch {
         } catch let error as MKError where error.code == .placemarkNotFound { return [] }
     }
 
-    private static func places(_ search: MKLocalSearch, unnamed: String) async throws -> [Place] {
-        try await search.start().mapItems.map {
-            let c = $0.placemark.coordinate
-            return Place(name: $0.name ?? unnamed, detail: $0.placemark.title ?? "", latitude: c.latitude, longitude: c.longitude)
+    /// The connection drops now and then on the road. Tries three times before giving up.
+    private static func start(_ search: () -> MKLocalSearch) async throws -> [MKMapItem] {
+        for wait in [0.6, 1.5] {
+            do { return try await search().start().mapItems }
+            catch let error as MKError where error.code == .placemarkNotFound { throw error }
+            catch { try await Task.sleep(for: .seconds(wait)) }
+        }
+        return try await search().start().mapItems
+    }
+
+    private static func places(_ search: @autoclosure () -> MKLocalSearch, unnamed: String) async throws -> [Place] {
+        try await start(search).map {
+            let c = $0.location.coordinate
+            return Place(name: $0.name ?? unnamed, detail: $0.address?.shortAddress ?? $0.address?.fullAddress ?? "", latitude: c.latitude, longitude: c.longitude)
         }
     }
 

@@ -137,3 +137,33 @@ private func divided() -> RouteTracker {
     for n in stride(from: 390.0, to: 250, by: -12) { p = r.update(at(0, n)) }
     #expect(p.wrongWay)
 }
+
+@Test func `a stop on the way is named, reached once and passed`() {
+    var r = RouteTracker(legs: [[.init(instruction: "", points: [at(0, 0), at(0, 460)]), .init(instruction: "The destination is on your left", points: [at(0, 460), at(0, 500)])],
+                                [.init(instruction: "", points: [at(0, 500), at(0, 1000)])]], stops: ["Bakso Jalil"])!
+    #expect(r.steps.map(\.instruction) == ["Arrive at Bakso Jalil", "Arrive at your destination"])
+    var reached: [String] = []
+    for n in stride(from: 0.0, through: 1000, by: 12) { _ = r.update(at(0, n)); if let s = r.reachedStop() { reached.append(s); #expect(n > 460 && n < 500) } }
+    #expect(reached == ["Bakso Jalil"])
+}
+
+@Test func `a jam counts only on the road still ahead`() {
+    var r = lShape(); _ = r.update(at(0, 300))
+    #expect(r.isAhead(at(100, 500)))
+    #expect(!r.isAhead(at(0, 100)), "already passed")
+    #expect(!r.isAhead(at(100, 300)), "another road")
+}
+
+@Test func `jams are read from TomTom's answer`() throws {
+    let json = #"{"incidents":[{"type":"Feature","properties":{"iconCategory":6,"magnitudeOfDelay":3,"delay":240},"geometry":{"type":"LineString","coordinates":[[112.74,-7.26],[112.75,-7.27]]}},{"type":"Feature","properties":{"iconCategory":8,"magnitudeOfDelay":4,"delay":null},"geometry":{"type":"LineString","coordinates":[[112.7,-7.2],[112.71,-7.2]]}},{"type":"Feature","properties":{"iconCategory":9,"magnitudeOfDelay":0},"geometry":{"type":"Point","coordinates":[112.7,-7.2]}}]}"#
+    let jams = try Traffic.read(Data(json.utf8))
+    #expect(jams.map(\.level) == [.stopped, .closed])
+    #expect(jams[0].delay == 240 && jams[0].road[1].latitude == -7.27)
+}
+
+@Test func `the road under the car comes from the last turn`() {
+    var r = RouteTracker(steps: [("", [at(0, 0), at(0, 500)]), ("Turn right onto Jalan Raya Darmo", [at(0, 500), at(300, 500)]), ("The destination is on your left", [at(300, 500), at(300, 700)])])!
+    _ = r.update(at(0, 100)); #expect(r.road == "")
+    for e in stride(from: 0.0, through: 200, by: 12) { _ = r.update(at(e, 500)) }
+    #expect(r.road == "Jalan Raya Darmo")
+}
