@@ -6,21 +6,22 @@ struct Launcher: Identifiable {
     var symbol: String
     var color: Color
     var link: String
+    var bundle: String
     var id: String { name }
     var url: URL { URL(string: link)! }
 
     static let all = [
-        Launcher(name: "Spotify", symbol: "waveform", color: .init(red: 0.07, green: 0.50, blue: 0.24), link: "spotify:"),
-        Launcher(name: "Apple Music", symbol: "music.note", color: .init(red: 0.93, green: 0.18, blue: 0.30), link: "music://"),
-        Launcher(name: "Google Maps", symbol: "map.fill", color: .init(red: 0.10, green: 0.45, blue: 0.91), link: "comgooglemaps://"),
-        Launcher(name: "Waze", symbol: "car.fill", color: .init(red: 0.05, green: 0.52, blue: 0.68), link: "waze://"),
-        Launcher(name: "YouTube Music", symbol: "play.circle.fill", color: .init(red: 0.80, green: 0.08, blue: 0.10), link: "youtubemusic://"),
-        Launcher(name: "Podcasts", symbol: "mic.fill", color: .init(red: 0.52, green: 0.25, blue: 0.76), link: "podcasts://"),
-        Launcher(name: "WhatsApp", symbol: "message.fill", color: .init(red: 0.06, green: 0.50, blue: 0.36), link: "whatsapp://"),
-        Launcher(name: "Telegram", symbol: "paperplane.fill", color: .init(red: 0.11, green: 0.47, blue: 0.70), link: "tg://"),
-        Launcher(name: "Messages", symbol: "bubble.left.fill", color: .init(red: 0.10, green: 0.52, blue: 0.20), link: "sms:"),
-        Launcher(name: "Gojek", symbol: "bag.fill", color: .init(red: 0.00, green: 0.48, blue: 0.10), link: "gojek://"),
-        Launcher(name: "Grab", symbol: "takeoutbag.and.cup.and.straw.fill", color: .init(red: 0.00, green: 0.46, blue: 0.24), link: "grab://"),
+        Launcher(name: "Spotify", symbol: "waveform", color: .init(red: 0.07, green: 0.50, blue: 0.24), link: "spotify:", bundle: "com.spotify.client"),
+        Launcher(name: "Apple Music", symbol: "music.note", color: .init(red: 0.93, green: 0.18, blue: 0.30), link: "music://", bundle: "com.apple.Music"),
+        Launcher(name: "Google Maps", symbol: "map.fill", color: .init(red: 0.10, green: 0.45, blue: 0.91), link: "comgooglemaps://", bundle: "com.google.Maps"),
+        Launcher(name: "Waze", symbol: "car.fill", color: .init(red: 0.05, green: 0.52, blue: 0.68), link: "waze://", bundle: "com.waze.iphone"),
+        Launcher(name: "YouTube Music", symbol: "play.circle.fill", color: .init(red: 0.80, green: 0.08, blue: 0.10), link: "youtubemusic://", bundle: "com.google.ios.youtubemusic"),
+        Launcher(name: "Podcasts", symbol: "mic.fill", color: .init(red: 0.52, green: 0.25, blue: 0.76), link: "podcasts://", bundle: "com.apple.podcasts"),
+        Launcher(name: "WhatsApp", symbol: "message.fill", color: .init(red: 0.06, green: 0.50, blue: 0.36), link: "whatsapp://", bundle: "net.whatsapp.WhatsApp"),
+        Launcher(name: "Telegram", symbol: "paperplane.fill", color: .init(red: 0.11, green: 0.47, blue: 0.70), link: "tg://", bundle: "ph.telegra.Telegraph"),
+        Launcher(name: "Messages", symbol: "bubble.left.fill", color: .init(red: 0.10, green: 0.52, blue: 0.20), link: "sms:", bundle: "com.apple.MobileSMS"),
+        Launcher(name: "Gojek", symbol: "bag.fill", color: .init(red: 0.00, green: 0.48, blue: 0.10), link: "gojek://", bundle: "com.go-jek.ios"),
+        Launcher(name: "Grab", symbol: "takeoutbag.and.cup.and.straw.fill", color: .init(red: 0.00, green: 0.46, blue: 0.24), link: "grab://", bundle: "com.grabtaxi.iphone"),
     ]
     static let installed: [Launcher] = {
         #if DEBUG
@@ -47,7 +48,7 @@ struct Launcher: Identifiable {
 /// Everything that can stand on the app pages and in the sidebar: other apps, and what Shotgun does itself.
 struct HomeApp: Identifiable {
     enum Action { case open(URL), saveParking(Place), settings, sidebar }
-    var name: String, symbol: String, color: Color, action: Action
+    var name: String, symbol: String, color: Color, action: Action, bundle: String? = nil
     var id: String { name }
     static let perPage = 8
 
@@ -59,7 +60,7 @@ struct HomeApp: Identifiable {
         if let car = settings.car { own.append(.init(name: "Find my car", symbol: "figure.walk", color: .orange, action: .open(Launcher.googleMaps(to: car, by: [], mode: "walking")))) }
         own.append(.init(name: "Settings", symbol: "gearshape.fill", color: .gray, action: .settings))
         own.append(.init(name: "Edit sidebar", symbol: "sidebar.left", color: .indigo, action: .sidebar))
-        let others = Launcher.installed.map { HomeApp(name: $0.name, symbol: $0.symbol, color: $0.color, action: .open($0.url)) }
+        let others = Launcher.installed.map { HomeApp(name: $0.name, symbol: $0.symbol, color: $0.color, action: .open($0.url), bundle: $0.bundle) }
         // Our own apps stay on the first page.
         let first = perPage - 4
         return Array(others.prefix(first)) + own + Array(others.dropFirst(first))
@@ -100,7 +101,7 @@ struct AppsPage: View {
             ForEach(apps) { app in
                 HomeAppButton(app: app) {
                     VStack(spacing: 6) {
-                        AppIcon(symbol: app.symbol, color: app.color)
+                        AppIcon(symbol: app.symbol, color: app.color, bundle: app.bundle)
                         Text(app.name).font(.system(size: 14, weight: .medium)).lineLimit(1).minimumScaleFactor(0.75)
                     }
                     .foregroundStyle(Color.primary).frame(maxWidth: .infinity)
@@ -125,7 +126,7 @@ struct SidebarPage: View {
                     let on = settings.sidebar.contains(app.name)
                     Button { if on { settings.sidebar.removeAll { $0 == app.name } } else { settings.sidebar.append(app.name) } } label: {
                         HStack(spacing: 14) {
-                            AppIcon(symbol: app.symbol, color: app.color, size: 36)
+                            AppIcon(symbol: app.symbol, color: app.color, size: 36, bundle: app.bundle)
                             Text(app.name).foregroundStyle(Color.primary)
                             Spacer()
                             Image(systemName: on ? "checkmark.circle.fill" : "plus.circle").font(.system(size: 24)).foregroundStyle(on ? .green : .blue)

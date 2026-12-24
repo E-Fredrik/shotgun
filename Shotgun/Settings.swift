@@ -19,6 +19,7 @@ struct Caller: Codable, Hashable, Identifiable {
     var work: Place? { didSet { save(work, "work") } }
     /// Where the car was left.
     var car: Place? { didSet { save(car, "car") } }
+    var favorites: [Place] { didSet { save(favorites, "favorites") } }
     var recents: [Place] { didSet { save(recents, "recents") } }
     /// Names of the apps the driver put into the sidebar, in order.
     var sidebar: [String] { didSet { save(sidebar, "sidebar") } }
@@ -45,8 +46,14 @@ struct Caller: Codable, Hashable, Identifiable {
         home = load("home"); work = load("work")
         car = load("car")
         recents = load("recents") ?? []
+        favorites = load("favorites") ?? []
         callers = load("callers") ?? []
         sidebar = load("sidebar") ?? []
+    }
+
+    func isFavorite(_ place: Place) -> Bool { favorites.contains { $0.id == place.id } }
+    func toggleFavorite(_ place: Place) {
+        if isFavorite(place) { favorites.removeAll { $0.id == place.id } } else { favorites.insert(place, at: 0) }
     }
 
     func remember(_ place: Place) {

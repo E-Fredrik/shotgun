@@ -26,6 +26,9 @@ struct DrivePage: View {
     @Binding var page: Page
     @Binding var following: Bool
     @Binding var search: SearchGoal?
+    /// Turns to the app pages. On the cards only: the map takes swipes itself.
+    let swipe: AnyGesture<Void>
+    @State private var zoom = 0
     @Environment(NavModel.self) private var nav
     @State private var planHeight: CGFloat = 0
     @State private var tripHeight: CGFloat = 0
@@ -47,20 +50,30 @@ struct DrivePage: View {
 
     var body: some View {
         Dashboard(wide: wide, full: full, planOnly: planOnly, area: area) {
-            AppleMap(following: $following, covered: covered)
-                .overlay { if !full { Button { page = .drive } label: { Color.clear.contentShape(.rect) }.accessibilityLabel("Open Maps") } }
+            AppleMap(following: $following, covered: covered, zoom: zoom, open: full ? nil : { page = .drive })
                 .overlay(alignment: .topLeading) { if !full { SpeedBadge().padding(10).allowsHitTesting(false) } }
-                .clipShape(.rect(cornerRadius: full ? 0 : 16))
+                .overlay(alignment: .topTrailing) {
+                    if !full {
+                        VStack(spacing: 10) {
+                            MapButton(symbol: "arrow.up.left.and.arrow.down.right", size: 44) { page = .drive }.accessibilityLabel("Open Maps")
+                            if !following { MapButton(symbol: "location.fill", color: .blue, size: 44) { following = true }.accessibilityLabel("Centre the map on me") }
+                        }
+                        .padding(10)
+                    }
+                }
+                .clipShape(.rect(cornerRadius: full ? 0 : 22))
             PlanCard(wide: wide, full: full, search: $search, page: $page).onGeometryChange(for: CGFloat.self, of: \.size.height) { planHeight = $0 }
+                .highPriorityGesture(swipe, including: full ? .subviews : .all)
             NowPlayingCard { page = .music }
                 .opacity(full || planOnly ? 0 : 1).allowsHitTesting(!full && !planOnly).accessibilityHidden(full || planOnly)
+                .highPriorityGesture(swipe)
             VStack {
                 if nav.isDriving, let g = nav.guidance {
                     TripBar(guidance: g, full: full, openMaps: { page = .drive }, addStop: { search = SearchGoal(use: .stop) })
                         .id(full).onGeometryChange(for: CGFloat.self, of: \.size.height) { tripHeight = $0 }
                 }
             }
-            VStack(spacing: 12) { if full { MapTools(following: $following) } }
+            VStack(spacing: 12) { if full { MapTools(following: $following, zoom: $zoom) } }
         }
     }
 }
@@ -117,8 +130,7 @@ struct SpeedBadge: View {
                 Text(speed).font(.system(size: 24, weight: .bold)).monospacedDigit()
                 Text("km/h").font(.system(size: 12, weight: .semibold))
             }
-            .frame(width: 56, height: 56)
-            .background { RoundedRectangle(cornerRadius: 16).fill(.thickMaterial).shadow(color: .black.opacity(0.2), radius: 5, y: 1) }
+            .frame(width: 58, height: 58).glass(29, strong: true)
             .accessibilityElement(children: .ignore).accessibilityLabel("Speed \(speed)").accessibilityIdentifier("speed")
         }
     }
@@ -127,18 +139,35 @@ struct SpeedBadge: View {
 /// The round buttons at the edge of the big map.
 struct MapTools: View {
     @Binding var following: Bool
+    @Binding var zoom: Int
     @Environment(NavModel.self) private var nav
     @State private var askTraffic = false
     var body: some View {
         SpeedBadge()
         Spacer(minLength: 0)
-        if !following { tool("location.fill", .blue) { following = true }.accessibilityLabel("Centre the map on me") }
-        tool("car.2.fill", nav.traffic.isOn ? .red : .primary) { if nav.traffic.needsKey { askTraffic = true } else { nav.toggleTraffic() } }
+        if !following { MapButton(symbol: "location.fill", color: .blue) { following = true }.accessibilityLabel("Centre the map on me") }
+        MapButton(symbol: "car.2.fill", color: nav.traffic.isOn ? .red : .primary) { if nav.traffic.needsKey { askTraffic = true } else { nav.toggleTraffic() } }
             .accessibilityLabel(nav.traffic.isOn ? "Hide traffic" : "Show traffic")
             .fullScreenCover(isPresented: $askTraffic) { TrafficPage() }
+        VStack(spacing: 0) {
+            half("plus") { zoom += 1 }.accessibilityLabel("Zoom in")
+            Rectangle().fill(.white.opacity(0.18)).frame(width: 30, height: 1)
+            half("minus") { zoom -= 1 }.accessibilityLabel("Zoom out")
+        }
+        .glass(25, strong: true)
     }
-    private func tool(_ symbol: String, _ color: Color, action: @escaping () -> Void) -> some View {
-        Button(action: action) { Image(systemName: symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(color).frame(width: 50, height: 50).background(.regularMaterial, in: .circle).shadow(color: .black.opacity(0.2), radius: 5, y: 1) }
+    private func half(_ symbol: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) { Image(systemName: symbol).font(.system(size: 20, weight: .semibold)).frame(width: 50, height: 48).contentShape(.rect) }.buttonStyle(Press())
+    }
+}
+
+struct MapButton: View {
+    let symbol: String
+    var color = Color.primary
+    var size: CGFloat = 50
+    let action: () -> Void
+    var body: some View {
+        Button(action: action) { Image(systemName: symbol).font(.system(size: size * 0.38, weight: .semibold)).foregroundStyle(color).frame(width: size, height: size).glass(size / 2, strong: true) }
             .buttonStyle(Press())
     }
 }
@@ -171,6 +200,12 @@ struct PlanCard: View {
                     spot("Home", "house.fill", settings.home, .home)
                     spot("Work", "briefcase.fill", settings.work, .work)
                     ForEach(PlaceSearch.nearby.prefix(2)) { kind in Chip(kind.name, kind.symbol, kind.color) { search = SearchGoal(kind: kind) } }
+                }
+                // In Maps there is room for the places of before.
+                if full, !(settings.recents.isEmpty && settings.favorites.isEmpty) {
+                    let rows = Set(settings.recents.map(\.id) + settings.favorites.map(\.id)).count
+                    ScrollView(showsIndicators: false) { KeptPlaces(small: true) { nav.choose($0) } }
+                        .frame(height: min(CGFloat(rows) * 48 + (settings.favorites.isEmpty || settings.recents.allSatisfy(settings.isFavorite) ? 28 : 56), wide ? 176 : 230)).padding(.top, -8)
                 }
             }
         case .driving:
@@ -268,19 +303,38 @@ struct TripBar: View {
 private struct TripGround: ViewModifier {
     let full: Bool
     func body(content: Content) -> some View {
-        if full { content.panel(floating: true) } else { content.background { RoundedRectangle(cornerRadius: 12).fill(.thickMaterial).shadow(color: .black.opacity(0.2), radius: 5, y: 1) } }
+        if full { content.panel(floating: true) } else { content.glass(24, strong: true) }
     }
 }
 
 struct AppleMap: View {
     @Binding var following: Bool
     let covered: EdgeInsets
+    /// Goes up to zoom in and down to zoom out.
+    let zoom: Int
+    /// On the dashboard a tap opens Maps.
+    let open: (() -> Void)?
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
+    @Environment(\.isDay) private var isDay
     @State private var camera = MapCameraPosition.userLocation(fallback: .automatic)
     @State private var tapped: MapFeature?
+    @State private var seen: MapCamera?
+    @State private var moves = 0
+    /// How much closer or farther than normal the driver wants the map while driving.
+    @State private var scale = 1.0
 
     var body: some View {
+        touchable
+            .onChange(of: nav.location) { track() }
+            .onChange(of: nav.phase) { aim() }
+            .onChange(of: nav.chosen) { aim() }
+            .onChange(of: covered) { aim() }
+            .onChange(of: nav.stops) { aim() }
+            .onChange(of: following) { if following { aim() } }
+    }
+
+    private var drawn: some View {
         Map(position: $camera, interactionModes: [.pan, .zoom, .rotate], selection: $tapped) {
             if case .preview = nav.phase {
                 ForEach(nav.journeys.filter { $0.id != nav.journey?.id }) { road($0, .blue.opacity(0.35), 8) }
@@ -316,21 +370,31 @@ struct AppleMap: View {
             } else { UserAnnotation().tint(.blue) }
         }
         .mapStyle(.standard(elevation: .realistic, emphasis: nav.isDriving ? .muted : .automatic, showsTraffic: settings.traffic))
+        .environment(\.colorScheme, isDay ? .light : .dark)
         .mapControlVisibility(.hidden)
         .safeAreaPadding(covered)
+    }
+
+    private var touchable: some View {
+        drawn
         .onChange(of: tapped) {
             // Any place on Apple's map can be tapped to go there.
             guard let place = tapped, let name = place.title else { return }
             tapped = nil
+            guard open == nil else { return }
             if case .idle = nav.phase { nav.choose(Place(name: name, detail: "", latitude: place.coordinate.latitude, longitude: place.coordinate.longitude)) }
         }
+        .simultaneousGesture(TapGesture().onEnded { open?() })
+        .onMapCameraChange(frequency: .onEnd) { seen = $0.camera; moves += 1 }
+        .onChange(of: zoom) { old, new in magnify(new > old ? 0.55 : 1 / 0.55) }
+        .onChange(of: nav.isDriving) { scale = 1 }
+        // On the way, a map that was moved goes back to the car by itself.
+        .task(id: following ? -1 : moves) {
+            guard !following, nav.isDriving else { return }
+            try? await Task.sleep(for: .seconds(15))
+            if !Task.isCancelled { following = true }
+        }
         .onChange(of: camera.positionedByUser) { if camera.positionedByUser { following = false } }
-        .onChange(of: nav.location) { track() }
-        .onChange(of: nav.phase) { aim() }
-        .onChange(of: nav.chosen) { aim() }
-        .onChange(of: covered) { aim() }
-        .onChange(of: nav.stops) { aim() }
-        .onChange(of: following) { if following { aim() } }
     }
 
     private static let edge = Color(red: 0.02, green: 0.27, blue: 0.66), blue = Color(red: 0.12, green: 0.53, blue: 1)
@@ -348,20 +412,34 @@ struct AppleMap: View {
         }
     }
 
+    private func magnify(_ factor: Double) {
+        if following, nav.isDriving { scale = min(12, max(0.25, scale * factor)); return track() }
+        guard let seen else { return }
+        following = false
+        withAnimation(.smooth(duration: 0.35)) {
+            camera = .camera(MapCamera(centerCoordinate: seen.centerCoordinate, distance: min(20_000_000, max(200, seen.distance * factor)), heading: seen.heading, pitch: seen.pitch))
+        }
+    }
+
     private func aim() {
         switch nav.phase {
         case .driving: track()
         case .preview:
             let all = nav.journeys.flatMap(\.legs).reduce(MKMapRect.null) { $0.union($1.polyline.boundingMapRect) }
             withAnimation(.smooth(duration: 0.8)) { camera = .rect(all.insetBy(dx: -all.width * 0.12 - 400, dy: -all.height * 0.12 - 400)) }
-        default: withAnimation(.smooth) { camera = .userLocation(fallback: .automatic) }
+        default:
+            // After a trip the map is tilted and turned. Lay it flat with north up first.
+            if let seen, seen.pitch > 1 || seen.heading > 1, let here = nav.location?.coordinate {
+                camera = .camera(MapCamera(centerCoordinate: here, distance: 4500, heading: 0, pitch: 0))
+                Task { try? await Task.sleep(for: .milliseconds(500)); if following, !nav.isDriving { camera = .userLocation(fallback: .automatic) } }
+            } else { withAnimation(.smooth) { camera = .userLocation(fallback: .automatic) } }
         }
     }
 
     private func track() {
         guard following, nav.isDriving, let here = nav.snapped ?? nav.location?.coordinate else { return }
         // Look ahead of the car, further when fast.
-        let speed = max(0, nav.location?.speed ?? 0), range = min(1500, 480 + speed * 28)
+        let speed = max(0, nav.location?.speed ?? 0), range = min(1500, 480 + speed * 28) * scale
         let r = Double.pi / 180, ahead = range * 0.09 / 111_195
         let centre = CLLocationCoordinate2D(latitude: here.latitude + ahead * cos(nav.course * r),
                                             longitude: here.longitude + ahead * sin(nav.course * r) / cos(here.latitude * r))
@@ -453,10 +531,11 @@ struct RouteChoice: View {
             HStack(alignment: .top, spacing: 8) {
                 PlaceTitle(title: place.name, detail: place.detail, lines: 1)
                 Menu {
+                    Button(settings.isFavorite(place) ? "Remove from Favourites" : "Add to Favourites", systemImage: settings.isFavorite(place) ? "star.slash" : "star") { settings.toggleFavorite(place) }
                     Button("Save as Home", systemImage: "house") { settings.home = place }
                     Button("Save as Work", systemImage: "briefcase") { settings.work = place }
-                } label: { RoundButton.face("ellipsis") }
-                .accessibilityLabel("More for this place")
+                } label: { RoundButton.face(settings.isFavorite(place) ? "star.fill" : "star") }
+                .accessibilityLabel("Save this place")
                 RoundButton("Close", "xmark") { nav.end() }
             }
             StopList()
@@ -472,7 +551,7 @@ struct RouteChoice: View {
                     }
                     .buttonStyle(Press()).accessibilityAddTraits(index == nav.chosen ? .isSelected : [])
                 }
-                BigButton("Go", .green) { nav.go() }
+                BigButton("Go", Color(red: 0.16, green: 0.72, blue: 0.33)) { nav.go() }
             }
             HStack(spacing: 8) {
                 SoftButton("Add stop", action: addStop)
@@ -530,7 +609,7 @@ struct Chip: View {
     var body: some View {
         Button(action: action) {
             VStack(spacing: 6) {
-                Image(systemName: symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(.white).frame(width: 44, height: 44).background(color.gradient, in: .circle)
+                Image(systemName: symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(.white).frame(width: 46, height: 46).background(color.gradient, in: .circle)
                 Text(name).font(.system(size: 13, weight: .medium)).lineLimit(1)
             }
             .foregroundStyle(.primary).frame(maxWidth: .infinity).contentShape(.rect)

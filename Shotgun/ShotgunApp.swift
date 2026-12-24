@@ -6,22 +6,25 @@ import SwiftUI
     @State private var settings: Settings
     @State private var nav: NavModel
     @State private var spotify: Spotify
+    @State private var player: Player
 
     init() {
         let settings = Settings()
         _settings = State(initialValue: settings)
         _nav = State(initialValue: NavModel(settings: settings))
-        _spotify = State(initialValue: Spotify(settings: settings))
+        let spotify = Spotify(settings: settings)
+        _spotify = State(initialValue: spotify)
+        _player = State(initialValue: Player(spotify: spotify))
     }
 
     var body: some Scene {
         WindowGroup {
-            // Light by day because it is easier to read in the sun, dark by night, like the car screen.
+            // Like CarPlay: dark glass and white text always, only the map is light by day because it is easier to read in the sun.
             // ponytail: fixed 6:00 to 18:00, right near the equator. Use real sunset times for places far from it.
             TimelineView(.everyMinute) { now in
-                Dash().preferredColorScheme((6..<18).contains(Calendar.current.component(.hour, from: now.date)) ? .light : .dark)
+                Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .environment(settings).environment(nav).environment(spotify)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player)
         }
     }
 }
@@ -37,7 +40,9 @@ struct Dash: View {
     @Environment(NavModel.self) private var nav
     @Environment(Spotify.self) private var spotify
     @Environment(\.scenePhase) private var scene
-    @Environment(\.colorScheme) private var scheme
+    @Environment(Player.self) private var player
+    /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
+    @State private var notchLeft = true
     @State private var page = Page.dash
     @State private var search: SearchGoal?
     @State private var following = true
@@ -52,24 +57,28 @@ struct Dash: View {
         GeometryReader { box in
             let wide = box.size.width > box.size.height
             let right = settings.driverOnRight, safe = box.safeAreaInsets, dock = Dock.size + 10
-            let layout = wide ? AnyLayout(HStackLayout(spacing: 0)) : AnyLayout(VStackLayout(spacing: 0))
+            let layout = wide ? AnyLayout(HStackLayout(spacing: 10)) : AnyLayout(VStackLayout(spacing: 16))
+            let lead = wide ? (notchLeft ? safe.leading : 12) : 10, trail = wide ? (notchLeft ? 12 : safe.trailing) : 10
+            let top = wide ? 10 : safe.top + 6, low: CGFloat = wide ? 16 : 14
             // Room around the cards, measured from the edges of the screen, because the map goes under everything.
             let area = wide
-                ? EdgeInsets(top: safe.top + 8, leading: safe.leading + (right ? 4 : dock), bottom: safe.bottom + 8, trailing: safe.trailing + (right ? dock : 4))
-                : EdgeInsets(top: safe.top + 8, leading: 10, bottom: safe.bottom + dock, trailing: 10)
+                ? EdgeInsets(top: top, leading: lead + (right ? 0 : dock), bottom: low, trailing: trail + (right ? dock : 0))
+                : EdgeInsets(top: top, leading: lead, bottom: low + Dock.size + 16, trailing: trail)
+            let keyboard = safe.bottom > 100
             ZStack {
                 // The map lives on next to the other pages so guidance never restarts. Off the screen, not just
                 // see-through: an invisible map would still catch the touches meant for the page on top.
-                DrivePage(wide: wide, full: page == .drive, area: area.lowered(by: nav.calls.since == nil ? 0 : stripHeight + 10), page: $page, following: $following, search: $search)
+                DrivePage(wide: wide, full: page == .drive, area: area.lowered(by: nav.calls.since == nil ? 0 : stripHeight + 10), page: $page, following: $following, search: $search, swipe: AnyGesture(swipe.map { _ in }))
                     .ignoresSafeArea().offset(x: page.showsMap ? shift : 5000).accessibilityHidden(!page.showsMap)
-                    .highPriorityGesture(swipe, including: page == .dash ? .all : .subviews)
+                // The clock of iOS is white, the map by day is not.
+                if !wide, page == .drive { LinearGradient(colors: [.black.opacity(0.55), .clear], startPoint: .top, endPoint: .bottom).frame(height: safe.top + 24).frame(maxHeight: .infinity, alignment: .top).ignoresSafeArea().allowsHitTesting(false) }
                 layout {
-                    if wide, !right { Dock(page: $page, wide: true, overMap: page == .drive) }
-                    content(wide: wide).padding(.horizontal, wide ? 4 : 10).padding(.vertical, 8).padding(right ? .trailing : .leading, wide ? 6 : 0)
-                    if !wide || right { Dock(page: $page, wide: wide, overMap: page == .drive) }
+                    if wide, !right { Dock(page: $page, wide: true) }
+                    content(wide: wide)
+                    if !wide || right { Dock(page: $page, wide: wide) }
                 }
-                // White on the dimmed cover, day and night.
-                .environment(\.colorScheme, page == .music ? .dark : scheme)
+                .padding(.leading, lead - safe.leading).padding(.trailing, trail - safe.trailing)
+                .padding(.top, top - safe.top).padding(.bottom, keyboard ? 6 : low - safe.bottom)
             }
         }
         .background { ground.ignoresSafeArea() }
@@ -90,12 +99,26 @@ struct Dash: View {
         .onChange(of: nav.phase) { following = true }
         .onChange(of: page) { following = true; if page == .dash { appPage = 0 } }
         .onChange(of: scene, initial: true) { UIApplication.shared.isIdleTimerDisabled = scene == .active }
+        .onReceive(NotificationCenter.default.publisher(for: UIDevice.orientationDidChangeNotification)) { _ in findNotch() }
+        .onAppear { UIDevice.current.beginGeneratingDeviceOrientationNotifications(); findNotch() }
         .task(id: scene) { if scene == .active { await watchTraffic() } }
+        .task(id: scene) { if scene == .active { await player.watch() } }
+        .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + Launcher.installed.map(\.bundle)) } }
         .task(id: scene) {
             guard scene == .active else { return }
             while !Task.isCancelled {
                 let wait = await spotify.refresh()
                 try? await Task.sleep(for: .seconds(wait))
+            }
+        }
+    }
+
+    private func findNotch() {
+        Task {
+            // The screen turns a moment after the phone.
+            for _ in 0..<4 {
+                if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene { notchLeft = scene.effectiveGeometry.interfaceOrientation != .landscapeLeft }
+                try? await Task.sleep(for: .milliseconds(300))
             }
         }
     }
@@ -134,8 +157,8 @@ struct Dash: View {
     /// Every app has its own ground: the cover for music, a plain one for the phone, the wallpaper for the rest.
     @ViewBuilder private var ground: some View {
         switch page {
-        case .music: CoverGround(url: spotify.track?.art)
-        case .calls: Color(.systemGroupedBackground)
+        case .music: CoverGround(url: player.track?.art, image: player.cover)
+        case .calls: Color.black
         default: Wallpaper()
         }
     }
@@ -159,7 +182,7 @@ struct Dash: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, now: page == .dash ? 0 : appPage + 1).offset(y: 9) } }
+        .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, now: page == .dash ? 0 : appPage + 1).offset(y: 11) } }
     }
 }
 
@@ -175,66 +198,71 @@ extension EdgeInsets {
     func lowered(by y: CGFloat) -> EdgeInsets { .init(top: top + y, leading: leading, bottom: bottom, trailing: trailing) }
 }
 
-/// Warm at the top, cool at the bottom, like the wallpaper of a car screen. Dimmed at night.
+/// Two dark folds of light, green and blue. Calm, so the cards and the road stand out.
 struct Wallpaper: View {
-    @Environment(\.colorScheme) private var scheme
     var body: some View {
-        MeshGradient(width: 3, height: 3, points: [[0, 0], [0.45, 0], [1, 0], [0, 0.45], [0.5, 0.5], [1, 0.4], [0, 1], [0.5, 1], [1, 1]], colors: [
-            Color(red: 0.27, green: 0.06, blue: 0.26), Color(red: 0.86, green: 0.14, blue: 0.10), Color(red: 0.98, green: 0.24, blue: 0.10),
-            Color(red: 1.00, green: 0.55, blue: 0.25), Color(red: 1.00, green: 0.58, blue: 0.30), Color(red: 0.99, green: 0.52, blue: 0.42),
-            Color(red: 0.70, green: 0.55, blue: 1.00), Color(red: 0.93, green: 0.62, blue: 1.00), Color(red: 0.42, green: 0.90, blue: 1.00),
-        ])
-        .overlay { if scheme == .dark { Color(red: 0.03, green: 0.02, blue: 0.08).opacity(0.62) } }
+        Canvas { g, size in
+            let w = size.width, h = size.height, long = max(w, h)
+            func disc(_ x: CGFloat, _ y: CGFloat, _ r: CGFloat, _ colors: [Color], from: UnitPoint, to: UnitPoint, edge: Color) {
+                let box = CGRect(x: x - r, y: y - r, width: 2 * r, height: 2 * r), path = Path(ellipseIn: box)
+                func spot(_ u: UnitPoint) -> CGPoint { .init(x: box.minX + u.x * box.width, y: box.minY + u.y * box.height) }
+                g.fill(path, with: .linearGradient(Gradient(colors: colors), startPoint: spot(from), endPoint: spot(to)))
+                g.stroke(path, with: .linearGradient(Gradient(colors: [edge, .clear]), startPoint: spot(from), endPoint: spot(to)), lineWidth: 1.5)
+            }
+            g.fill(Path(CGRect(origin: .zero, size: size)), with: .linearGradient(Gradient(colors: [Color(red: 0.01, green: 0.03, blue: 0.05), Color(red: 0.02, green: 0.06, blue: 0.20)]), startPoint: .zero, endPoint: .init(x: w, y: h)))
+            disc(w * 0.30, h * 0.02, long * 0.46, [Color(red: 0.16, green: 0.50, blue: 0.43), Color(red: 0.03, green: 0.18, blue: 0.19), .black.opacity(0.2)], from: .init(x: 0.95, y: 0.75), to: .init(x: 0.1, y: 0.2), edge: Color(red: 0.55, green: 0.95, blue: 0.80).opacity(0.7))
+            disc(w * 0.92, h * 1.02, long * 0.52, [Color(red: 0.18, green: 0.42, blue: 0.98), Color(red: 0.06, green: 0.17, blue: 0.55), Color(red: 0.01, green: 0.03, blue: 0.16)], from: .init(x: 0.2, y: 0.12), to: .init(x: 0.8, y: 0.85), edge: Color(red: 0.62, green: 0.80, blue: 1).opacity(0.8))
+        }
+        .background(.black)
     }
 }
 
+extension EnvironmentValues { @Entry var isDay = true }
+
 extension Color {
-    /// The see-through cards on the wallpaper.
-    static let card = Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(white: 0.08, alpha: 0.5) : UIColor(white: 1, alpha: 0.5) })
-    /// Buttons on those cards.
-    static let lift = Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(white: 1, alpha: 0.16) : UIColor(white: 1, alpha: 0.5) })
+    /// Buttons on glass.
+    static let lift = Color.white.opacity(0.16)
 }
 
-/// The strip on the driver's side: time, battery and network on top, the apps, and at the end the button that
+/// The capsule on the driver's side: time, network and battery on top, the apps, and at the end the button that
 /// shows the dashboard, or all apps when the dashboard is already there, like CarPlay's.
 struct Dock: View {
-    static let size: CGFloat = 70
+    static let size: CGFloat = 68
     @Binding var page: Page
     let wide: Bool
-    let overMap: Bool
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
 
     var body: some View {
-        let layout = wide ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 0))
+        let layout = wide ? AnyLayout(VStackLayout(spacing: 10)) : AnyLayout(HStackLayout(spacing: 0))
         layout {
             // In portrait the status bar already shows these.
             if wide {
-                VStack(spacing: 3) {
+                VStack(spacing: 4) {
                     TimelineView(.everyMinute) { now in
                         Text(now.date, format: .dateTime.hour(.twoDigits(amPM: .omitted)).minute(.twoDigits))
-                            .font(.system(size: 19, weight: .semibold)).monospacedDigit().fixedSize()
+                            .font(.system(size: 20, weight: .semibold)).monospacedDigit().fixedSize()
                     }
                     NetworkLabel()
                     BatteryLabel()
                 }
-                .padding(.top, 12).padding(.bottom, 4)
             }
             // Scrolls when the driver added more than fits.
-            if wide { ScrollView(showsIndicators: false) { VStack(spacing: 8) { apps }.padding(.vertical, 3) }.scrollBounceBehavior(.basedOnSize) }
+            if wide { ScrollView(showsIndicators: false) { VStack(spacing: 8) { apps }.padding(.vertical, 2) }.scrollBounceBehavior(.basedOnSize) }
             else if extras.isEmpty { apps }
             else { ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 0) { apps } }.scrollBounceBehavior(.basedOnSize, axes: .horizontal) }
             item(page == .dash ? .apps : .dash) {
-                Group { if page == .dash { dots } else { board } }.frame(width: 46, height: 46)
+                Group { if page == .dash { dots } else { board } }.foregroundStyle(.black.opacity(0.8))
+                    .frame(width: 44, height: 44).background(.white.opacity(0.78), in: .circle)
             }
             // Next to a scrolling list it takes only its own room.
             .fixedSize(horizontal: !wide && !extras.isEmpty, vertical: false)
         }
-        .padding(wide ? .bottom : .horizontal, wide ? 4 : 14).padding(.vertical, wide ? 0 : 6)
+        .padding(.vertical, wide ? 14 : 0).padding(.horizontal, wide ? 0 : 6)
         .frame(width: wide ? Self.size : nil, height: wide ? nil : Self.size)
         .frame(maxHeight: wide ? .infinity : nil)
-        // Over the map it has to hide the street names behind the clock.
-        .background(overMap ? AnyShapeStyle(.regularMaterial) : AnyShapeStyle(Color.card.opacity(0.7)), ignoresSafeAreaEdges: .all)
+        .clipShape(.rect(cornerRadius: 30))
+        .glass(30, strong: page == .drive)
     }
 
     private var extras: [HomeApp] {
@@ -243,66 +271,49 @@ struct Dock: View {
         return settings.sidebar.compactMap { name in all.first { $0.name == name } }
     }
     @ViewBuilder private var apps: some View {
-        item(.drive) { MapsIcon() }
-        item(.music) { AppIcon(symbol: "music.note", color: .pink, size: 46) }
-        item(.calls) { AppIcon(symbol: "phone.fill", color: .green, size: 46) }
+        item(.drive) { AppIcon(symbol: "location.fill", color: .blue, size: 46, bundle: "com.apple.Maps") }
+        item(.music) { AppIcon(symbol: "music.note", color: .init(red: 0.98, green: 0.24, blue: 0.33), size: 46, bundle: "com.apple.Music") }
+        item(.calls) { AppIcon(symbol: "phone.fill", color: .green, size: 46, bundle: "com.apple.mobilephone") }
         ForEach(extras) { app in
-            HomeAppButton(app: app) { AppIcon(symbol: app.symbol, color: app.color, size: 46).frame(minWidth: wide ? 56 : 72, minHeight: 52).contentShape(.rect) }
+            HomeAppButton(app: app) { AppIcon(symbol: app.symbol, color: app.color, size: 46, bundle: app.bundle).frame(minWidth: wide ? Self.size : 72, minHeight: 50).contentShape(.rect) }
         }
     }
 
     private var dots: some View {
-        Grid(horizontalSpacing: 2.5, verticalSpacing: 2.5) {
-            ForEach(0..<2, id: \.self) { _ in GridRow { ForEach(0..<4, id: \.self) { _ in RoundedRectangle(cornerRadius: 1.5).frame(width: 9, height: 9) } } }
+        Grid(horizontalSpacing: 3, verticalSpacing: 3) {
+            ForEach(0..<3, id: \.self) { _ in GridRow { ForEach(0..<3, id: \.self) { _ in RoundedRectangle(cornerRadius: 1.5).frame(width: 5.5, height: 5.5) } } }
         }
     }
     private var board: some View {
         HStack(spacing: 2.5) {
-            // An explicit colour: on a material, a bare shape turns grey.
-            VStack(spacing: 2.5) { RoundedRectangle(cornerRadius: 3).fill(Color(.label)); RoundedRectangle(cornerRadius: 3).fill(Color(.label)) }.frame(width: 16)
-            RoundedRectangle(cornerRadius: 3).fill(Color(.label)).frame(width: 19)
+            VStack(spacing: 2.5) { RoundedRectangle(cornerRadius: 2.5); RoundedRectangle(cornerRadius: 2.5) }.frame(width: 9)
+            RoundedRectangle(cornerRadius: 2.5).frame(width: 13)
         }
-        .frame(height: 23)
+        .frame(height: 18)
     }
 
     private func item(_ target: Page, @ViewBuilder icon: () -> some View) -> some View {
         Button { page = target } label: {
             icon()
-                .overlay { if page == target { RoundedRectangle(cornerRadius: 13).stroke(.primary.opacity(0.8), lineWidth: 2.5).padding(-2.5) } }
-                .frame(minWidth: wide ? 56 : 72, maxWidth: wide ? nil : .infinity, minHeight: 52).contentShape(.rect)
+                .frame(minWidth: wide ? Self.size : 72, maxWidth: wide ? nil : .infinity, minHeight: 50).contentShape(.rect)
         }
-        .buttonStyle(Press()).foregroundStyle(Color.primary).accessibilityLabel(target.rawValue).accessibilityAddTraits(page == target ? .isSelected : [])
+        .buttonStyle(Press()).accessibilityLabel(target.rawValue).accessibilityAddTraits(page == target ? .isSelected : [])
     }
 }
 
-/// A small map with the car on it.
-struct MapsIcon: View {
-    var body: some View {
-        Canvas { g, size in
-            let k = size.width / 48
-            func p(_ x: CGFloat, _ y: CGFloat) -> CGPoint { .init(x: x * k, y: y * k) }
-            func line(_ a: CGPoint, _ b: CGPoint, _ c: Color, _ w: CGFloat) { g.stroke(Path { $0.move(to: a); $0.addLine(to: b) }, with: .color(c), lineWidth: w * k) }
-            g.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Color(red: 0.96, green: 0.95, blue: 0.91)))
-            g.fill(Path { $0.addLines([p(0, 0), p(20, 0), p(0, 21)]) }, with: .color(Color(red: 0.55, green: 0.86, blue: 0.48)))
-            g.fill(Path { $0.addLines([p(48, 17), p(48, 48), p(30, 30)]) }, with: .color(Color(red: 0.50, green: 0.82, blue: 0.96)))
-            line(p(22, -1), p(49, 27), .white, 7); line(p(22, -1), p(49, 27), Color(red: 1, green: 0.83, blue: 0.30), 4.5)
-            line(p(20, 0), p(20, 48), .white, 12); line(p(20, 0), p(20, 48), .blue, 8)
-            g.fill(Path(ellipseIn: CGRect(x: 9 * k, y: 18 * k, width: 22 * k, height: 22 * k)), with: .color(.white))
-            g.fill(Path(ellipseIn: CGRect(x: 11 * k, y: 20 * k, width: 18 * k, height: 18 * k)), with: .color(.blue))
-            g.fill(Path { $0.addLines([p(20, 22.5), p(25, 34.5), p(20, 32), p(15, 34.5)]) }, with: .color(.white))
-        }
-        .frame(width: 46, height: 46).clipShape(.rect(cornerRadius: 11))
-    }
-}
-
-/// A rounded app icon like the ones on the home screen.
+/// The real icon of an app when it is known, else a symbol on a colour.
 struct AppIcon: View {
     let symbol: String
     let color: Color
     var size: CGFloat = 66
+    var bundle: String? = nil
     var body: some View {
-        Image(systemName: symbol).font(.system(size: size * 0.5, weight: .semibold)).foregroundStyle(.white)
-            .frame(width: size, height: size).background(color.gradient, in: .rect(cornerRadius: size * 0.235))
+        if let bundle, let real = RealIcons.shared.images[bundle] {
+            Image(uiImage: real).resizable().interpolation(.high).frame(width: size, height: size).clipShape(.rect(cornerRadius: size * 0.22))
+        } else {
+            Image(systemName: symbol).font(.system(size: size * 0.5, weight: .medium)).foregroundStyle(.white)
+                .frame(width: size, height: size).background(color.gradient, in: .rect(cornerRadius: size * 0.2237))
+        }
     }
 }
 
@@ -316,29 +327,23 @@ struct Press: ButtonStyle {
     }
 }
 
-extension EnvironmentValues { @Entry var onBigMap = false }
-
-/// The ground of a button on a card. White on the wallpaper, grey on the light cards over the big map.
-private struct Field: ViewModifier {
-    let radius: CGFloat
-    @Environment(\.onBigMap) private var onBigMap
-    func body(content: Content) -> some View { content.background(onBigMap ? Color(.systemGray).opacity(0.2) : .lift, in: .rect(cornerRadius: radius)) }
-}
-
 extension View {
-    func field(_ radius: CGFloat = 18) -> some View { modifier(Field(radius: radius)) }
-    func card() -> some View { background(Color.card, in: .rect(cornerRadius: 16)) }
-    /// A card on the dashboard, or a solid one that floats on the big map.
-    @ViewBuilder func panel(floating: Bool) -> some View {
-        if floating { environment(\.onBigMap, true).background { RoundedRectangle(cornerRadius: 22).fill(.thickMaterial).shadow(color: .black.opacity(0.25), radius: 8, y: 2) } } else { card() }
+    /// A button or text field on glass.
+    func field(_ radius: CGFloat = 18) -> some View { background(Color.lift, in: .rect(cornerRadius: radius)) }
+    /// Apple's Liquid Glass, tinted dark so that white text stays readable over a bright map.
+    func glass(_ radius: CGFloat, strong: Bool = false) -> some View {
+        glassEffect(.regular.tint(Color(red: 0.05, green: 0.07, blue: 0.13).opacity(strong ? 0.72 : 0.5)), in: .rect(cornerRadius: radius))
     }
+    func card() -> some View { glass(22) }
+    /// A card on the dashboard, or a darker one that floats on the big map.
+    func panel(floating: Bool) -> some View { glass(floating ? 26 : 22, strong: floating) }
 }
 
 /// "5G", "4G", "Wi-Fi" or "Offline". iOS does not tell apps how many bars there are.
 struct NetworkLabel: View {
     @State private var name = ""
     var body: some View {
-        Text(name).font(.system(size: 13, weight: .semibold)).fixedSize()
+        Text(name).font(.system(size: 14, weight: .semibold)).fixedSize()
             .task {
                 for await path in NWPathMonitor() { name = Self.name(for: path) }
             }
@@ -361,11 +366,20 @@ struct BatteryLabel: View {
     @State private var state = UIDevice.current.batteryState
 
     var body: some View {
-        HStack(spacing: 2) {
-            Image(systemName: symbol)
-            Text(level < 0 ? "--%" : "\(Int((level * 100).rounded()))%").monospacedDigit()
+        // The battery of the iOS status bar: the number inside, the filling behind it.
+        HStack(spacing: 1.5) {
+            ZStack(alignment: .leading) {
+                Rectangle().fill(.white.opacity(0.38))
+                Rectangle().fill(color).frame(width: 32 * CGFloat(max(0, level)))
+                HStack(spacing: 0) {
+                    Text(level < 0 ? "--" : "\(Int((level * 100).rounded()))").font(.system(size: 13, weight: .bold)).monospacedDigit()
+                    if charging { Image(systemName: "bolt.fill").font(.system(size: 8, weight: .bold)) }
+                }
+                .foregroundStyle(level > 0.5 && !charging ? .black : .white).frame(width: 32)
+            }
+            .frame(width: 32, height: 17).clipShape(.rect(cornerRadius: 5.5))
+            Capsule().fill(.white.opacity(0.5)).frame(width: 2, height: 6)
         }
-        .font(.system(size: 12, weight: .semibold)).foregroundStyle(color).fixedSize()
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Battery \(Int((max(0, level) * 100).rounded())) percent\(charging ? ", charging" : "")")
         .accessibilityIdentifier("battery")
@@ -377,17 +391,7 @@ struct BatteryLabel: View {
     private var charging: Bool { state == .charging || state == .full }
     private var color: Color {
         if charging { return .green }
-        return level >= 0 && level <= 0.2 ? .red : .primary
-    }
-    private var symbol: String {
-        if charging { return "battery.100percent.bolt" }
-        switch level {
-        case ..<0.13: return "battery.0percent"
-        case ..<0.38: return "battery.25percent"
-        case ..<0.63: return "battery.50percent"
-        case ..<0.88: return "battery.75percent"
-        default: return "battery.100percent"
-        }
+        return level >= 0 && level <= 0.2 ? .red : .white
     }
     private func read() { level = UIDevice.current.batteryLevel; state = UIDevice.current.batteryState }
 }

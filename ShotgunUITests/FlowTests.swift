@@ -202,7 +202,7 @@ final class StopTests: Flow {
         search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
         see(app.buttons["Go"], 25)
         app.buttons["Add stop"].tap()
-        let field = app.textFields.firstMatch; see(field); field.typeText("Pakuwon Mall")
+        let field = app.textFields.firstMatch; see(field); field.tap(); field.typeText("Pakuwon Mall")
         see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
         let drop = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Remove '"))
         see(drop.firstMatch); see(app.buttons["Go"], 25); shot("stop-preview")
@@ -236,6 +236,30 @@ final class StopTests: Flow {
         see(battery); XCTAssertTrue(battery.label.contains("Battery"), battery.label)
         XCUIDevice.shared.orientation = .portrait
         try await until(6, "the battery is in the status bar instead") { !battery.exists }
+    }
+}
+
+final class MapTests: Flow {
+    func testZoomDragAndKeptPlaces() async throws {
+        launch(); try await Task.sleep(for: .seconds(3))
+        // Dragging the map on the dashboard moves the map and stays on the dashboard.
+        let map = app.maps.firstMatch, centre = app.buttons["Centre the map on me"]
+        XCTAssertFalse(centre.exists)
+        map.coordinate(withNormalizedOffset: .init(dx: 0.7, dy: 0.6)).press(forDuration: 0.05, thenDragTo: map.coordinate(withNormalizedOffset: .init(dx: 0.3, dy: 0.5)))
+        see(centre); XCTAssertTrue(app.buttons["Open Maps"].exists, "still the dashboard"); shot("map-dragged")
+        centre.tap(); try await until(6, "back on the car") { !centre.exists }
+        map.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.75)).tap(); try await until(6, "a tap opens Maps") { !self.app.buttons["Open Maps"].exists }; mapFillsScreen()
+        shot("map-before-zoom"); for _ in 0..<3 { app.buttons["Zoom in"].tap(); try await Task.sleep(for: .milliseconds(600)) }; shot("map-zoomed-in")
+        for _ in 0..<7 { app.buttons["Zoom out"].tap(); try await Task.sleep(for: .milliseconds(600)) }; shot("map-zoomed-out"); see(centre); centre.tap()
+        try await until(6, "centred") { !centre.exists }; try await Task.sleep(for: .seconds(1)); map.pinch(withScale: 3, velocity: 3); try await Task.sleep(for: .seconds(1)); shot("map-pinched"); XCTAssertFalse(centre.exists, "a pinch zooms and keeps following")
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch)
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Add Bakso Jalil'")).firstMatch.tap(); see(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Remove Bakso Jalil'")).firstMatch); shot("map-star")
+        app.buttons["Close search"].tap()
+        search("Pakuwon Mall"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25); app.buttons["Go"].tap()
+        see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(2)); app.buttons["Zoom out"].tap(); app.buttons["Zoom out"].tap(); try await Task.sleep(for: .seconds(2)); XCTAssertFalse(centre.exists, "still follows the car"); carVisible(); shot("map-drive-zoomed")
+        options(); app.buttons["End trip"].tap(); see(app.staticTexts["Favourites"]); see(app.staticTexts["Recents"]); try await Task.sleep(for: .seconds(1)); shot("map-kept")
+        launch(reset: false); app.buttons["Search Maps"].tap(); see(app.staticTexts["Favourites"]); shot("map-kept-search")
+        app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25); app.buttons["Save this place"].tap(); see(app.buttons["Remove from Favourites"])
     }
 }
 
@@ -309,7 +333,8 @@ final class CarTests: Flow {
     }
 
     func swipe(_ dx: CGFloat) {
-        let from = app.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.45)).withOffset(.init(dx: -dx / 2, dy: 0))
+        // On the cards: the map on the dashboard takes swipes itself.
+        let from = app.coordinate(withNormalizedOffset: .init(dx: dx > 0 ? 0.08 : 0.32, dy: 0.3))
         from.press(forDuration: 0.02, thenDragTo: from.withOffset(.init(dx: dx, dy: 4)))
     }
 
@@ -430,6 +455,17 @@ final class MusicTests: Flow {
         app.buttons["Music"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-portrait")
         launch(reset: false)
         see(hit("Pause"), 15)
+    }
+
+    /// On a real phone the keys go to iOS and reach every app, with no login anywhere.
+    func testKeysForEveryAppWithoutALogin() async throws {
+        launch(extra: ["-fakemedia"]); try await Task.sleep(for: .seconds(3))
+        XCTAssertTrue(hit("Pause").isHittable); shot("music-any-dash")
+        hit("Pause").tap(); XCTAssertTrue(hit("Play").isHittable)
+        app.buttons["Music"].tap(); see(app.staticTexts["Not Playing"].firstMatch); hit("Play").tap(); XCTAssertTrue(hit("Pause").isHittable); hit("Next song").tap(); shot("music-any")
+        app.buttons["Show song names and covers"].tap(); see(app.buttons["Allow Apple Music"]); shot("music-any-connect"); app.buttons["Now Playing"].tap()
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("music-any-portrait"); XCTAssertTrue(hit("Pause").isHittable)
+        let asked = try await calls(); XCTAssertTrue(asked.isEmpty, "Spotify is not needed: \(asked)")
     }
 
     func testSpotifyAsleepIdleOrOnAnotherDevice() async throws {
