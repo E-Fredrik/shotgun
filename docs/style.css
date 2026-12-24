@@ -45,18 +45,29 @@ body[data-night]::after { content: ""; position: fixed; inset: 0; z-index: -1; b
 #stage { position: fixed; inset: 0; display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); gap: 0; }
 #strip { grid-area: 1 / 1; margin-bottom: 10px; }
 #drive, .page { grid-area: 2 / 1; min-height: 0; min-width: 0; }
-/* The map keeps its place behind the other pages, so guidance never restarts. */
-body:not([data-page=drive]) #drive { visibility: hidden; }
-.page { display: none; padding: 14px; }
-body[data-page=music] #music { display: flex; }
-body[data-page=calls] #calls, body[data-page=apps] #apps { display: block; }
+/* The map lives on behind the other pages, so guidance never restarts. */
+body:not([data-page=dash], [data-page=drive]) #drive { visibility: hidden; }
+/* Every app fills the screen and has its own ground: the cover for music, a plain one for the phone, the wallpaper for all apps. */
+.page { display: none; padding: 6px 4px; }
+#backdrop { display: none; position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; transform: scale(1.4); filter: blur(44px) saturate(150%) brightness(.5); }
+body[data-page=music] #backdrop { display: block; }
+body[data-page=music] :is(#stage, #dock) { --text: #fff; --dim: rgb(255 255 255 / .76); --lift: rgb(255 255 255 / .18); --card: rgb(255 255 255 / .14); --dock: rgb(0 0 0 / .22); --dock-ring: #fff; color: var(--text); }
+body[data-page=calls]::before { background: #f2f2f7; }
+body[data-page=calls] :is(.tile, #strip) { background: #fff; }
+body[data-page=calls][data-night]::before { background: #000; } body[data-page=calls][data-night]::after { display: none; }
+body[data-page=calls][data-night] :is(.tile, #strip) { background: #1c1c1e; }
+body[data-page=music] #music { display: block; }
+body[data-page=calls] #calls, body[data-page=apps] #apps { display: grid; }
+#calls { align-content: start; } #apps { align-content: safe center; }
 
-#plan { padding: 12px; display: flex; flex-direction: column; justify-content: center; gap: 10px; min-width: 0; min-height: 0; }
+#plan { padding: 14px; display: flex; flex-direction: column; justify-content: center; gap: 16px; min-width: 0; min-height: 0; }
 #where { display: flex; gap: 10px; align-items: center; min-height: 50px; padding: 0 16px; font-size: 19px; border-radius: 25px; background: var(--lift); }
-#quick { display: flex; justify-content: space-between; }
-.chip { display: grid; justify-items: center; gap: 4px; font-size: 13px; font-weight: 500; min-width: 50px; }
-.chip span { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
+#quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.chip { display: grid; justify-items: center; gap: 6px; font-size: 13px; font-weight: 500; min-width: 48px; }
+.chip span { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
 body:not([data-phase=idle]) #where, body:not([data-phase=idle]) #quick { display: none !important; }
+/* A message, like "Location is off", needs their room. */
+#plan:has(#sheet:not([hidden])) #quick { display: none; }
 #turn { display: flex; gap: 16px; align-items: center; padding: 0 6px; }
 #turn .ico { width: 66px; height: 66px; stroke-width: 2.6; }
 #turn b { display: block; font-size: 38px; font-weight: 700; line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
@@ -71,7 +82,7 @@ body:not([data-phase=idle]) #where, body:not([data-phase=idle]) #quick { display
 #strip { display: flex; gap: 12px; align-items: center; min-height: 54px; padding: 0 18px; border-radius: 16px; background: var(--card); text-align: left; font-size: 18px; font-weight: 600; }
 #strip b { font-size: 23px; white-space: nowrap; }
 #strip span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-body[data-page=drive] #strip { display: none; }
+body:is([data-page=dash], [data-page=drive]) #strip { display: none; }
 #sheet { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 #sheet .name { flex: 1; min-width: 0; padding-left: 4px; }
 #sheet .name small { display: block; }
@@ -88,9 +99,16 @@ body[data-page=drive] #strip { display: none; }
 
 #mapcard { container-type: size; position: relative; border-radius: 16px; overflow: hidden; background: #f3f1ec; min-width: 0; min-height: 0; }
 #map { position: absolute; inset: 0; }
-#centre { position: absolute; right: 12px; top: 12px; width: 50px; height: 50px; border-radius: 50%; background: var(--bar); color: var(--blue); display: grid; place-items: center; box-shadow: var(--shadow); }
+#open-map { position: absolute; inset: 0; border-radius: inherit; }
+#open-map:active { transform: none; background: rgb(0 0 0 / .12); }
+body:not([data-page=dash]) #open-map, body[data-page=dash] #tools { display: none; }
+#tools { position: absolute; display: grid; gap: 12px; }
+#tools button { width: 50px; height: 50px; border-radius: 50%; background: var(--bar); color: var(--text); display: grid; place-items: center; box-shadow: var(--shadow); }
+#tools #centre { color: var(--blue); }
+#tools [aria-pressed=true] { background: var(--blue); color: #fff; }
 #trip { position: absolute; left: 10px; right: 10px; bottom: 20px; border-radius: 12px; background: var(--bar); box-shadow: var(--shadow); -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); overflow: hidden; }
 #trip .facts { width: 100%; min-height: 50px; padding: 0 40px 0 12px; display: flex; justify-content: center; gap: clamp(10px, 4cqw, 26px); align-items: center; font-size: 20px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; position: relative; }
+#trip .facts b, #trip .facts small { font: inherit; color: inherit; }
 #trip .facts .ico { position: absolute; right: 14px; width: 20px; height: 20px; opacity: .55; transition: transform .25s; }
 #trip.open .facts .ico { transform: rotate(180deg); }
 #trip .more { padding: 10px 10px 0; display: none; gap: 8px; }
@@ -111,6 +129,24 @@ body[data-night] #credit { color: #ccc; text-shadow: 0 0 3px #000, 0 0 3px #000;
 #playing .line { height: 6px; border-radius: 3px; background: var(--lift); overflow: hidden; }
 #playing .line::after { content: ""; display: block; height: 100%; width: var(--at, 0%); background: var(--text); opacity: .7; }
 .art { border-radius: 8px; object-fit: cover; background: var(--lift); aspect-ratio: 1; flex: none; }
+/* Maps on the whole screen, under the dock too. What to do and the arrival float on it, on the side away from the dock. */
+body[data-page=drive] #playing { display: none; }
+body[data-page=drive] #mapcard { position: fixed; inset: 0; border-radius: 0; }
+/* Solid enough to read over any street name. */
+body[data-page=drive] { --glass: rgb(250 250 252 / .92); --bar: var(--glass); --dock: rgb(246 246 248 / .82); }
+body[data-page=drive][data-night] { --glass: rgb(32 32 36 / .92); --dock: rgb(18 18 22 / .82); }
+body[data-page=drive] :is(#plan, #trip) { --lift: rgb(118 118 128 / .16); }
+body[data-page=drive][data-night] :is(#plan, #trip) { --lift: rgb(118 118 128 / .36); }
+body[data-page=drive] #plan { position: relative; z-index: 1; background: var(--glass); box-shadow: var(--shadow); border-radius: 22px; }
+body[data-page=drive] #trip { border-radius: 22px; left: var(--sl); right: var(--sr); bottom: calc(var(--sb) + 12px); }
+/* On the big map the numbers stand over their units, like on the car screen. */
+body[data-page=drive] #trip .facts { min-height: 60px; padding: 0 44px 0 16px; justify-content: space-between; }
+body[data-page=drive] #trip .facts span { display: grid; justify-items: center; line-height: 1.15; }
+body[data-page=drive] #trip .facts b { font-size: 23px; }
+body[data-page=drive] #trip .facts small { font-size: 14px; font-weight: 500; color: var(--dim); }
+body[data-page=drive] #tools { right: calc(var(--sr) + 2px); bottom: calc(var(--sb) + 26px); }
+body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 96px); }
+body[data-page=drive] #credit { left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 6px); }
 .keys { display: grid; grid-template-columns: repeat(3, 1fr); }
 .keys button { min-height: 44px; min-width: 46px; display: grid; place-items: center; }
 .keys .ico { width: 32px; height: 32px; }
@@ -127,13 +163,15 @@ body[data-night] #credit { color: #ccc; text-shadow: 0 0 3px #000, 0 0 3px #000;
 .app > svg:not(.ico) { width: 100%; height: 100%; }
 .app .ico { width: 28px; height: 28px; }
 .dots { width: 44px; height: 22px; fill: var(--text); }
+body[data-page=dash] .board, body:not([data-page=dash]) .grid { display: none; }
 .music { background: linear-gradient(#fb5c74, #fa233b); } .phone { background: linear-gradient(#5fd86f, #1f9e3a); }
 #dock button[aria-current] .app { box-shadow: 0 0 0 2.500px var(--dock-ring); }
 #dock i { flex: 1; }
 #clock { font-size: 20px; font-weight: 600; text-align: center; font-variant-numeric: tabular-nums; }
 
 /* Portrait: what to do on top, the map, the player, the strip at the bottom. */
-#stage { padding: calc(var(--t) + 8px) 10px calc(max(var(--b), 10px) + 76px); }
+body { --st: calc(var(--t) + 8px); --sr: 10px; --sb: calc(max(var(--b), 10px) + 76px); --sl: 10px; }
+#stage { padding: var(--st) var(--sr) var(--sb) var(--sl); }
 #drive { display: flex; flex-direction: column; gap: 10px; }
 #plan { flex: none; }
 #mapcard { flex: 1; }
@@ -142,43 +180,57 @@ body[data-night] #credit { color: #ccc; text-shadow: 0 0 3px #000, 0 0 3px #000;
 #dock i, #clock { display: none; }
 
 @media (orientation: landscape) {
-  #stage { padding: calc(var(--t) + 10px) calc(var(--r) + 82px) max(var(--b), 10px) max(var(--l), 10px); }
-  body[data-driver=left] #stage { padding-left: calc(var(--l) + 82px); padding-right: max(var(--r), 10px); }
-  #drive { display: grid; gap: 10px; grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 37fr) minmax(0, 57fr); }
+  body { --st: calc(var(--t) + 10px); --sr: calc(var(--r) + 82px); --sb: max(var(--b), 10px); --sl: max(var(--l), 10px); --panel: min(330px, 42vw); }
+  body[data-driver=left] { --sl: calc(var(--l) + 82px); --sr: max(var(--r), 10px); }
+  body[data-page=drive] #plan { width: var(--panel); }
+  body[data-page=drive] #trip { width: var(--panel); right: auto; bottom: var(--sb); }
+  body[data-page=drive] #tools, body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 14px); }
+  body[data-page=drive] #credit { text-align: right; bottom: 3px; }
+  body:not([data-page=drive]) #drive { display: grid; gap: 10px; grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 37fr) minmax(0, 57fr); }
   #mapcard { grid-area: 1 / 2 / 3 / 3; }
   #plan { grid-area: 1 / 1; } #playing { grid-area: 2 / 1; height: auto; order: 0; }
   /* Choosing a route needs the whole column. */
-  body[data-phase=preview] #plan, body[data-phase=failed] #plan { grid-row: 1 / 3; }
-  body[data-phase=preview] #playing, body[data-phase=failed] #playing { display: none; }
+  body:is([data-phase=preview], [data-phase=failed]) #plan { grid-row: 1 / 3; }
+  body:is([data-phase=preview], [data-phase=failed]) #playing { display: none; }
   #dock { left: auto; right: 0; top: 0; bottom: 0; height: auto; width: calc(var(--r) + 72px); padding: calc(var(--t) + 12px) var(--r) max(var(--b), 8px) 0; flex-direction: column; gap: 6px; justify-content: flex-start; }
   body[data-driver=left] #dock { right: auto; left: 0; width: calc(var(--l) + 72px); padding-left: var(--l); padding-right: 0; }
   #dock i, #clock { display: block; }
   #clock { margin-bottom: 8px; }
-  /* Over the player, never over the map or the turn. */
-  body #toast { bottom: max(var(--b), 16px); left: calc(max(var(--l), 10px) + 17vw); max-width: 32vw; }
-  body[data-driver=left] #toast { left: calc(var(--l) + 82px + 17vw); }
+  /* At the top beside the turn: there it covers no button and not the car. */
+  body #toast { bottom: auto; top: var(--st); left: auto; right: calc(var(--sr) + 6px); transform: none; max-width: min(300px, 36vw); font-size: 16px; }
+  body[data-phase=driving]:not([data-page=dash], [data-page=drive]) #toast { top: calc(var(--st) + 64px); }
 }
 
-#music { flex-direction: column; gap: 12px; }
-#music > .player { flex: 1; min-height: 0; }
-.player { display: flex; gap: 20px; }
-.player .art { height: 100%; max-width: 45%; border-radius: 16px; box-shadow: var(--shadow); }
-.player > div { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
-.player h2 { font-size: 26px; }
-.player .keys .ico { width: 36px; height: 36px; }
-.player .keys button:nth-child(2) .ico { width: 48px; height: 48px; }
-.bar { display: flex; gap: 10px; align-items: center; font-size: 13px; color: var(--dim); font-variant-numeric: tabular-nums; }
-.bar i { flex: 1; height: 6px; border-radius: 3px; background: var(--lift); overflow: hidden; }
+/* Now Playing: cover, song, progress, keys. The playlists are one tap away, on their own screen. */
+#music > * { height: 100%; }
+.library { display: none; }
+.browsing .library { display: flex; flex-direction: column; gap: 14px; }
+.browsing .player { display: none; }
+.player { display: flex; gap: 34px; align-items: center; }
+.player > .art { height: min(100%, 250px); max-width: 42%; border-radius: 14px; box-shadow: 0 10px 34px rgb(0 0 0 / .4); }
+.player > div { flex: 1; min-width: 0; max-height: 280px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.player h2 { font-size: 28px; }
+.player .sub { font-size: 19px; }
+.player .keys .ico { width: 40px; height: 40px; }
+.player .keys button:nth-child(2) .ico { width: 52px; height: 52px; }
+.extras { display: flex; justify-content: space-between; }
+.bar { display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--dim); font-variant-numeric: tabular-nums; }
+.bar i { flex: 1; height: 7px; border-radius: 4px; background: var(--lift); overflow: hidden; }
 .bar i::after { content: ""; display: block; height: 100%; width: var(--at, 0%); background: var(--text); }
-.on.shuffle { background: var(--blue); color: #fff; }
-.lists { display: flex; gap: 10px; }
-.list { display: flex; gap: 12px; align-items: center; padding: 8px; text-align: left; background: var(--lift); border-radius: 18px; font-weight: 600; }
+.on.shuffle { background: #fff; color: #000; }
+.lists { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); align-content: start; flex: 1; min-height: 0; }
+.list { display: flex; gap: 14px; align-items: center; padding: 10px; text-align: left; background: var(--lift); border-radius: 16px; font-weight: 600; min-width: 0; }
 .list .art { width: 60px; }
-@media (orientation: landscape) { .lists { overflow-x: auto; flex: none; height: 80px; scrollbar-width: none; } .list { width: 200px; flex: none; } }
 @media (orientation: portrait) {
-  .player { flex-direction: column; align-items: stretch; }
-  .player .art { height: auto; width: min(100%, 30dvh); max-width: none; align-self: center; }
-  .lists { flex-direction: column; overflow-y: auto; height: 32%; flex: none; }
+  .player { flex-direction: column; justify-content: center; gap: 30px; padding: 0 16px; }
+  .player > .art { height: auto; width: min(100%, 42dvh); max-width: none; }
+  .player > div { width: 100%; flex: none; height: 290px; }
+}
+/* Little height, like in Safari with its bars. */
+@media (orientation: landscape) and (max-height: 350px) {
+  #plan { padding: 10px; gap: 10px; } #where { min-height: 44px; }
+  #turn .ico { width: 54px; height: 54px; }
+  body[data-page=drive] .stops { max-height: 46px; }
 }
 .setup { overflow-y: auto; display: grid; gap: 12px; align-content: start; user-select: text; -webkit-user-select: text; flex: 1; }
 .setup h2 { font-size: 26px; }
@@ -198,7 +250,7 @@ input::placeholder { color: var(--dim); }
 @media (orientation: landscape) { .dial { grid-template-columns: 1fr 1fr; } }
 .pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .pad button { min-height: 58px; font-size: 27px; border-radius: 29px; background: var(--lift); }
-.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 16px 8px; padding: 6px 0; }
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 26px 12px; padding: 6px 0; }
 .icons > * { display: grid; justify-items: center; align-content: start; gap: 6px; font-size: 14px; text-align: center; text-decoration: none; }
 .icons span { width: 66px; height: 66px; border-radius: 16px; display: grid; place-items: center; color: #fff; box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .35), 0 2px 8px rgb(0 0 0 / .18); }
 .icons .ico { width: 36px; height: 36px; }
@@ -215,10 +267,17 @@ dialog[open] { display: flex; flex-direction: column; gap: 10px; }
 #form h2 { flex: 1; font-size: 24px; }
 #toast { pointer-events: none; position: fixed; z-index: 9; left: 50%; bottom: calc(max(var(--b), 10px) + 78px); transform: translateX(-50%); padding: 14px 22px; border-radius: 22px; width: max-content; max-width: 88vw; font-weight: 600; background: rgb(22 22 24 / .92); color: #fff; box-shadow: var(--shadow); }
 
+/* Portrait: over the map, clear of the buttons below it. */
+@media (orientation: portrait) {
+  body[data-page=dash] #toast { bottom: calc(var(--sb) + 146px); }
+  body[data-page=drive] #toast { bottom: calc(var(--sb) + 84px); left: 10px; transform: none; max-width: calc(100vw - 88px); }
+  body[data-page=music] #toast { bottom: auto; top: var(--st); }
+}
+
 .pin { width: 44px; height: 44px; border-radius: 50%; background: #0a7cff; border: 3.500px solid #fff; display: grid; place-items: center; box-shadow: 0 1px 6px rgb(0 0 0 / .4); color: #fff; }
 .pin .ico { width: 26px; height: 26px; }
 /* The road the car is on, in a small sign under it. */
-.road { margin-top: 30px; padding: 5px 12px; border-radius: 8px; background: #2f7bf0; color: #fff; font-size: 16px; font-weight: 600; box-shadow: 0 0 0 1.500px rgb(255 255 255 / .85), 0 2px 8px rgb(0 0 0 / .3); max-width: 60vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.road { margin-top: 30px; padding: 5px 12px; border-radius: 8px; background: #2f7bf0; color: #fff; font-size: 16px; font-weight: 600; box-shadow: 0 0 0 1.500px rgb(255 255 255 / .85), 0 2px 8px rgb(0 0 0 / .3); max-width: min(60vw, 280px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .me { width: 22px; height: 22px; border-radius: 50%; background: #0a7cff; border: 3.500px solid #fff; box-shadow: 0 1px 6px rgb(0 0 0 / .35), 0 0 0 10px rgb(10 124 255 / .18); }
 .stop-mark { width: 26px; height: 26px; border-radius: 50%; background: #fff; border: 7px solid #0a6fe8; box-shadow: 0 1px 6px rgb(0 0 0 / .4); }
 

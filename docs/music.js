@@ -171,13 +171,17 @@ function build() {
   if (!loggedIn()) return buildSetup();
   $("#music").replaceChildren(
     el(".player", {}, art(), el("div", {},
-      el(".row", {}, el("div", { style: "flex:1;min-width:0" }, el("h2.title.one"), el("div.sub.one.dim")), el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle"))),
-      el("button.soft.move", { onclick: moveHere }), el("p.why"), el(".bar", {}, el("span"), el("i"), el("span")), keys(), wake())),
-    el(".lists"));
+      el("div", {}, el("h2.title.one"), el("div.sub.one.dim")),
+      el("button.soft.move", { onclick: moveHere }), el("p.why"), el(".bar", {}, el("span"), el("i"), el("span")), keys(), wake(),
+      el(".extras", {}, el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle")), el("button.round", { ariaLabel: "Playlists", onclick: () => library(true) }, ico("list"))))),
+    el(".library", {}, el(".row", {}, el("button.round", { ariaLabel: "Now Playing", onclick: () => library(false) }, ico("back")), el("h2", {}, "Playlists")), el(".lists.scroll")));
   renderLists();
 }
 
+const library = (open) => $("#music").classList.toggle("browsing", open);
+
 function buildSetup() {
+  library(false);
   const id = el("input", { value: store.get("spotify.id", ""), placeholder: "Client ID", ariaLabel: "Client ID", autocomplete: "off", spellcheck: false, maxLength: 64 });
   const go = el("button.big", { onclick: () => logIn(id.value.trim()) }, "Log in");
   const check = () => (go.disabled = !/^[\w-]{8,64}$/.test(id.value.trim()));
@@ -193,7 +197,7 @@ function buildSetup() {
 }
 
 function renderLists() {
-  $("#music .lists")?.replaceChildren(...s.lists.map((l) => el("button.list", { ariaLabel: "Play " + l.name, onclick: () => run(() => start({ context_uri: l.uri })) }, el("img.art", { alt: "", src: l.art ?? "icon-180.png", loading: "lazy", referrerPolicy: "no-referrer" }), el("span.two", {}, l.name))));
+  $("#music .lists")?.replaceChildren(...s.lists.map((l) => el("button.list", { ariaLabel: "Play " + l.name, onclick: () => { library(false); run(() => start({ context_uri: l.uri })); } }, el("img.art", { alt: "", src: l.art ?? "icon-180.png", loading: "lazy", referrerPolicy: "no-referrer" }), el("span.two", {}, l.name))));
 }
 
 function statusLine(trouble) {
@@ -207,11 +211,13 @@ function render() {
   if (loggedIn() !== !!$("#music .player")) build();
   const trouble = s.problem && (TEXT[s.problem] ?? "Spotify did not accept that");
   const line = statusLine(trouble);
+  const cover = s.track?.art ?? "icon-180.png";
+  if ($("#backdrop").getAttribute("src") !== cover) $("#backdrop").src = cover;
   for (const box of [$("#playing"), $("#music")]) {
     const set = (q, f) => box.querySelectorAll(q).forEach(f);
     set(".title", (e) => (e.textContent = s.track?.title ?? (box.id === "music" ? "Nothing playing" : "Spotify")));
-    set(".sub", (e) => (e.textContent = box.id === "playing" ? line : s.track?.artist ?? "Pick a playlist below"));
-    set(".open .art, .player > .art", (e) => { const src = s.track?.art ?? "icon-180.png"; if (e.getAttribute("src") !== src) e.src = src; });
+    set(".sub", (e) => (e.textContent = box.id === "playing" ? line : s.track?.artist ?? "Pick one of your playlists"));
+    set(".open .art, .player > .art", (e) => { if (e.getAttribute("src") !== cover) e.src = cover; });
     set(".pp", (e) => { setIcon(e.firstElementChild, s.playing ? "pause" : "play"); e.ariaLabel = s.playing ? "Pause" : "Play"; });
     set(".line", (e) => (e.hidden = !loggedIn() || s.problem === "asleep"));
     set(".keys", (e) => (e.hidden = !loggedIn() || s.problem === "asleep"));

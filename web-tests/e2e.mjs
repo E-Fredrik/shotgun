@@ -8,7 +8,8 @@ import { createServer } from "node:http";
 import { webkit } from "playwright";
 
 const root = new URL("..", import.meta.url).pathname, only = process.argv[2] ?? "";
-const PORT = 9210, FAKE = 9211, START = { latitude: -7.285, longitude: 112.6316, accuracy: 5 };
+// Own ports for each run, so several can run at once.
+const PORT = 20000 + (process.pid % 10000) * 2, FAKE = PORT + 1, START = { latitude: -7.285, longitude: 112.6316, accuracy: 5 };
 const helpers = [spawn("python3", [root + "e2e/fake_spotify.py", FAKE], { stdio: "ignore" })];
 process.on("exit", () => helpers.forEach((h) => h.kill()));
 mkdirSync(root + "web-tests/shots", { recursive: true });
@@ -34,6 +35,8 @@ async function open({ landscape = true, query = "", permissions = ["geolocation"
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("console", (m) => m.type() === "error" && !/Failed to load resource|WebGL|status of 4|AJAXError/.test(m.text()) && errors.push(m.text()));
   page.setDefaultTimeout(20000);
+  // The room an iPhone 13 keeps free for the notch and the home bar. Playwright's WebKit reports none.
+  await page.addInitScript(() => document.addEventListener("DOMContentLoaded", () => document.head.append(Object.assign(document.createElement("style"), { textContent: "@media (orientation:landscape){:root{--l:47px;--r:47px;--b:21px}} @media (orientation:portrait){:root{--t:47px;--b:34px}}" }))));
   await page.goto(`http://127.0.0.1:${PORT}/${query}`);
   return { ctx, page, errors, shot: (n) => page.screenshot({ path: `${root}web-tests/shots/${n}.png` }), done: async () => { assert.deepEqual(errors, []); await ctx.close(); } };
 }
@@ -55,11 +58,28 @@ async function fits(page, where) {
   assert.deepEqual(covered, [], where + ": covered buttons");
 }
 
+/** Like the car screen: the last button is the dashboard, there it shows all apps. */
+async function allApps(page) { if (!await button(page, "All apps").count()) await button(page, "Dashboard").tap(); await button(page, "All apps").tap(); }
+/** A note may cover no button of the page and not the car. */
+async function noteClear(page, where) {
+  const hit = await page.evaluate(() => { const toast = document.querySelector("#toast"), was = [toast.hidden, toast.textContent]; toast.hidden = false; toast.textContent = "Your iPhone may turn the screen off. Set Auto-Lock to Never while you drive";
+    const t = toast.getBoundingClientRect(), hits = [...document.querySelectorAll("button,a,.pin")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest("[inert],#credit") && e.id !== "open-map").filter((e) => { const r = e.getBoundingClientRect(); return r.left < t.right && r.right > t.left && r.top < t.bottom && r.bottom > t.top; }).map((e) => e.ariaLabel || e.textContent || e.className);
+    [toast.hidden, toast.textContent] = was; return hits; });
+  assert.deepEqual(hit, [], where + ": a note covers");
+}
+/** Round buttons need air: between each other and to the edge of their card. */
+async function airy(page, where) {
+  const tight = await page.evaluate(() => { const card = document.querySelector("#plan").getBoundingClientRect(), c = [...document.querySelectorAll("#quick .chip span")].map((e) => e.getBoundingClientRect());
+    return [c.length, Math.min(...c.slice(1).map((x, i) => x.left - c[i].right)), c[0].left - card.left, card.right - c.at(-1).right]; });
+  assert.equal(tight[0], 4); assert.ok(tight[1] >= 13 && tight[2] >= 14 && tight[3] >= 14, `${where}: cramped ${tight}`);
+}
+async function fillsScreen(page, where) { assert.deepEqual(await page.locator("#mapcard").evaluate((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width - innerWidth, r.height - innerHeight]; }), [0, 0, 0, 0], where + ": the map fills the screen"); }
+
 /** The driver must always see the car, all of it, inside the map. */
 async function carVisible(page, where) {
   const covered = await page.evaluate(() => { const pin = document.querySelector(".pin"), r = pin.getBoundingClientRect(), m = document.querySelector("#mapcard").getBoundingClientRect();
     const spots = [[.5, .5], [.1, .5], [.9, .5], [.5, .1], [.5, .9]].map(([x, y]) => [r.left + r.width * x, r.top + r.height * y]);
-    return spots.filter(([x, y]) => x < m.left || x > m.right || y < m.top || y > m.bottom || !pin.contains(document.elementFromPoint(x, y))).length; });
+    return spots.filter(([x, y]) => x < m.left || x > m.right || y < m.top || y > m.bottom || !pin.contains(document.elementsFromPoint(x, y).find((e) => e.id !== "open-map"))).length; });
   assert.equal(covered, 0, where + ": the car arrow is covered");
 }
 const options = (page) => button(page, "Trip options").tap();
@@ -67,7 +87,9 @@ const options = (page) => button(page, "Trip options").tap();
 const tests = {
   async "drive: search, go, follow, reroute, arrive"() {
     const { ctx, page, shot, done } = await open();
-    await wait(4000); await shot("drive-idle"); await fits(page, "idle");
+    await wait(4000); await shot("dash-idle"); await fits(page, "dashboard"); await airy(page, "dashboard");
+    await button(page, "Open Maps").tap(); await wait(1200); await shot("drive-idle"); await fits(page, "maps"); await fillsScreen(page, "maps"); await airy(page, "maps"); assert.ok(!await page.locator("#playing").isVisible());
+    await button(page, "Dashboard").tap(); await page.locator("#playing").waitFor(); await button(page, "Maps").tap(); await fillsScreen(page, "maps from the dock"); await button(page, "Dashboard").tap();
     await pick(page, "Bakso Jalil"); await button(page, "Go").waitFor(); assert.match(await page.locator("#sheet").innerText(), /Bakso Jalil[\s\S]*Taman Apsari/);
     await button(page, "Go").waitFor(); await wait(2500); await shot("drive-preview"); await fits(page, "preview");
     await button(page, "Close").tap();
@@ -76,13 +98,14 @@ const tests = {
     await pick(page, "-7.2752, 112.6420");
     await button(page, "Go").tap();
     const turn = page.locator("#turn");
-    await turn.waitFor(); await wait(2500); await shot("drive-turn"); await fits(page, "driving"); await carVisible(page, "start");
-    await options(page); await wait(1300); await shot("drive-options"); await fits(page, "options"); await carVisible(page, "options open"); await options(page);
+    await turn.waitFor(); await wait(2500); await shot("drive-turn"); await fits(page, "driving"); await fillsScreen(page, "driving"); await carVisible(page, "start");
+    await options(page); await wait(1300); await shot("drive-options"); await fits(page, "options"); await noteClear(page, "maps with options open"); await carVisible(page, "options open"); await options(page);
     const half = Math.floor(road.length / 2), seen = new Set();
     for (let i = 0; i < half; i += 2) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(120); seen.add(await turn.locator("span").first().textContent()); }
     assert.ok(seen.size >= 2, "instructions should change: " + [...seen]);
     await wait(1200); await shot("drive-moving"); await carVisible(page, "moving"); assert.ok(await page.locator(".maplibregl-map").count());
-    await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await wait(500); await shot("drive-strip"); await page.locator("#strip").tap();
+    await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await wait(500); await shot("drive-strip"); await fits(page, "music while driving"); await page.locator("#strip").tap();
+    await button(page, "Dashboard").tap(); await wait(1500); await shot("dash-driving"); await fits(page, "dashboard driving"); await noteClear(page, "dashboard"); await carVisible(page, "dashboard"); await button(page, "Open Maps").tap();
     const first = road, off = [road[half][0] - 0.0027, road[half][1] - 0.0027];
     for (let k = 0; k < 5; k++) { await ctx.setGeolocation({ longitude: off[0], latitude: off[1] + k * 2e-5, accuracy: 5 }); await wait(250); }
     for (let n = 0; n < 60 && road === first; n++) await wait(250);
@@ -90,21 +113,23 @@ const tests = {
     for (const p of road) { await ctx.setGeolocation({ longitude: p[0], latitude: p[1], accuracy: 5 }); await wait(60); if (await page.getByText("You have arrived").isVisible()) break; }
     await page.getByText("You have arrived").waitFor(); await wait(800); await shot("drive-arrived"); await fits(page, "arrived");
     await button(page, "Done").tap(); await page.locator("#where").waitFor();
-    await button(page, "Home").tap(); await page.getByRole("link", { name: "Find my car" }).waitFor(); await wait(500); await shot("drive-apps"); await fits(page, "apps");
+    await allApps(page); await page.getByRole("link", { name: "Find my car" }).waitFor(); await wait(500); await shot("drive-apps"); await fits(page, "apps");
     await done();
   },
   async "places: home, refresh, portrait, nearby"() {
     const { page, shot, done } = await open({ landscape: false });
-    await wait(3500); await shot("place-portrait-idle"); await fits(page, "portrait idle");
+    await wait(3500); await shot("place-portrait-dash"); await fits(page, "portrait dashboard"); await airy(page, "portrait dashboard");
+    await button(page, "Open Maps").tap(); await wait(1200); await shot("place-portrait-idle"); await fits(page, "portrait maps"); await fillsScreen(page, "portrait");
     await button(page, "Set Home").tap(); await page.locator("#query").fill("Pakuwon Mall"); await page.locator(".place").first().waitFor(); assert.match(await page.locator(".place .one").first().textContent(), /^Pakuwon Mall$/i); await shot("place-search"); await fits(page, "search");
     await page.locator(".place").first().tap(); await button(page, "Go to Home").waitFor();
     await page.reload(); await button(page, "Go to Home").tap();
     await button(page, "Go").waitFor(); await wait(2000); await shot("place-portrait-preview"); await fits(page, "portrait preview");
     const link = await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href");
     assert.match(link, /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=-7\.\d+%2C112\.\d+&travelmode=driving&dir_action=navigate$/);
-    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); await shot("place-portrait-driving"); await fits(page, "portrait driving"); await carVisible(page, "portrait");
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); await shot("place-portrait-driving"); await fits(page, "portrait driving"); await noteClear(page, "portrait driving"); await carVisible(page, "portrait");
     await page.setViewportSize({ width: 844, height: 390 }); await wait(1500); await shot("place-rotated"); await fits(page, "rotated"); await carVisible(page, "rotated");
-    await page.setViewportSize({ width: 750, height: 331 }); await wait(1500); await shot("place-small"); await fits(page, "inside Safari with its bars"); await carVisible(page, "small"); await options(page);
+    await page.setViewportSize({ width: 750, height: 331 }); await wait(1500); await shot("place-small"); await fits(page, "inside Safari with its bars"); await carVisible(page, "small");
+    await button(page, "Dashboard").tap(); await wait(1200); await shot("place-small-dash"); await fits(page, "small dashboard"); await carVisible(page, "small dashboard"); await button(page, "Maps").tap(); await options(page); await wait(600); await fits(page, "small options");
     await button(page, "Turn voice off").tap(); await button(page, "Turn voice on").waitFor();
     await button(page, "End trip").dblclick(); await page.locator("#where").waitFor();
     if (await page.locator("#search").evaluate((d) => d.open)) await button(page, "Close search").tap();
@@ -131,7 +156,7 @@ const tests = {
   async "traffic: key, wrong key, without key"() {
     const { page, shot, done } = await open();
     await page.route("https://api.tomtom.com/**", (r) => r.fulfill(r.request().url().includes("good") ? { status: 200, contentType: "image/png", headers: { "Access-Control-Allow-Origin": "*" }, body: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "base64") } : { status: 403, headers: { "Access-Control-Allow-Origin": "*" }, body: "" }));
-    await wait(2500); await button(page, "Traffic").tap(); await shot("traffic-setup"); await fits(page, "traffic");
+    await wait(2500); await button(page, "Open Maps").tap(); await button(page, "Traffic").tap(); await shot("traffic-setup"); await fits(page, "traffic");
     assert.match(await page.getByRole("link", { name: /Open traffic/ }).getAttribute("href"), /layer=traffic/);
     await button(page, "Save").tap(); await page.getByText("does not look like").waitFor();
     const asked = page.waitForRequest(/tile\/flow\/relative-delay\/\d+\/\d+\/\d+\.png\?key=good/);
@@ -149,7 +174,7 @@ const tests = {
     });
     await page.evaluate(() => { window.dispatchEvent(new Event("focus")); });
     await page.getByText("Tap the screen once").waitFor({ timeout: 12000 }); await shot("screen-tap");
-    await page.evaluate(() => (window.refuse = false)); await page.locator("#mapcard").tap();
+    await page.evaluate(() => (window.refuse = false)); await button(page, "Open Maps").tap();
     await page.waitForFunction(() => window.held && !window.held.released); await page.getByText("Tap the screen once").waitFor({ state: "hidden" });
     // iOS drops it by itself: it must come back without a touch.
     await page.evaluate(() => { window.first = window.held; window.held.drop(); });
@@ -175,7 +200,7 @@ const tests = {
     await page.getByText("No road route").waitFor(); await shot("odd-no-road"); await fits(page, "no road");
     await ctx.setOffline(true); await button(page, "Try again").tap(); await page.getByText("Check your internet").waitFor({ timeout: 30000 });
     await ctx.setOffline(false); await button(page, "Close").tap(); await page.locator("#where").waitFor();
-    for (let n = 0; n < 3; n++) for (const p of ["Music", "Phone", "Home", "Maps"]) await button(page, p).tap();
+    for (let n = 0; n < 3; n++) for (const p of ["Music", "Phone", "Dashboard", "All apps", "Dashboard", "Maps"]) await button(page, p).tap();
     await page.locator("#where").waitFor();
     await page.evaluate(() => localStorage.setItem("shotgun.recents", "{broken")); await page.reload(); await page.locator("#where").tap(); await button(page, "Close search").waitFor();
     await done();
@@ -188,15 +213,15 @@ const tests = {
   },
   async "calls and settings"() {
     const { page, shot, done } = await open();
-    await button(page, "Phone").tap(); await shot("calls-empty"); await fits(page, "calls");
+    await button(page, "Phone").tap(); await wait(500); await shot("calls-empty"); await fits(page, "calls");
     await page.getByRole("button", { name: /Add a person/ }).tap(); await button(page, "Save").tap(); await page.getByText("Fill in a name").waitFor();
     await page.getByLabel("Name", { exact: true }).fill("Ibu"); await page.getByLabel("Phone number").fill("+62 812-3456 789"); await button(page, "Save").tap();
     assert.equal(await page.getByRole("link", { name: "Call Ibu" }).getAttribute("href"), "tel:+628123456789"); await shot("calls-person");
     await button(page, "Keypad").tap(); for (const k of ["1", "1", "2"]) await button(page, k).tap(); assert.equal(await page.getByLabel("Number", { exact: true }).inputValue(), "112"); await shot("calls-keypad"); await button(page, "Close").tap();
     await page.getByRole("button", { name: /Hands-free/ }).tap(); await shot("calls-handsfree"); await button(page, "Close").tap();
     await button(page, "Remove a person").tap(); await button(page, "Ibu").tap(); assert.equal(await page.getByRole("link", { name: "Call Ibu" }).count(), 0);
-    await button(page, "Home").tap(); await button(page, "Settings").tap(); await shot("settings"); await page.getByRole("button", { name: /Driver sits/ }).tap();
-    assert.ok((await button(page, "Maps").boundingBox()).x < 100, "dock on the left"); await button(page, "Maps").tap(); await wait(1500); await shot("settings-dock-left"); await fits(page, "dock left");
+    await allApps(page); await wait(500); await shot("apps"); await fits(page, "all apps"); await button(page, "Settings").tap(); await shot("settings"); await page.getByRole("button", { name: /Driver sits/ }).tap();
+    assert.ok((await button(page, "Maps").boundingBox()).x < 100, "dock on the left"); await button(page, "Maps").tap(); await wait(1500); await shot("settings-dock-left"); await fits(page, "dock left"); await fillsScreen(page, "dock left"); await button(page, "Dashboard").tap(); await wait(800); await fits(page, "dashboard, dock left"); await airy(page, "dock left");
     await done();
   },
   async "music: login, controls, trouble"() {
@@ -206,15 +231,15 @@ const tests = {
     assert.ok(await button(page, "Log in").isDisabled());
     await page.getByLabel("Client ID").fill("test-client-1");
     await button(page, "Log in").tap();
-    await page.locator("#music").getByText("Night Drive to Suramadu").waitFor(); await button(page, "Play Macet").waitFor(); await wait(800); await shot("music-playing"); await fits(page, "music");
+    await page.locator("#music").getByText("Night Drive to Suramadu").waitFor(); await wait(800); await shot("music-playing"); await fits(page, "music"); await noteClear(page, "music");
     assert.ok(!page.url().includes("code="), "the login code must not stay in the address");
     const music = page.locator("#music"), key = (n) => music.getByRole("button", { name: n, exact: true });
     await key("Pause").tap(); await key("Play").waitFor(); await wait(300); assert.ok((await fake("log")).some((c) => c[1] === "/me/player/pause"));
     await key("Play").tap(); await key("Pause").waitFor();
     await key("Next song").tap(); await music.getByText("A Very Long Song Title").waitFor(); await shot("music-long"); await fits(page, "long title");
     await key("Shuffle").tap(); await page.waitForFunction(() => document.querySelector(".shuffle").getAttribute("aria-pressed") === "true");
-    await key("Play Macet").tap(); await wait(400); assert.ok((await fake("log")).some((c) => c[3].context_uri === "spotify:playlist:1"));
-    await button(page, "Maps").tap(); await wait(800); await shot("music-card"); await fits(page, "card");
+    await key("Playlists").tap(); await key("Play Macet").waitFor(); await wait(300); await shot("music-playlists"); await fits(page, "playlists"); await key("Now Playing").tap(); await key("Playlists").tap(); await key("Play Macet").tap(); await key("Pause").waitFor(); await wait(400); assert.ok((await fake("log")).some((c) => c[3].context_uri === "spotify:playlist:1"));
+    await button(page, "Dashboard").tap(); await wait(800); await shot("music-card"); await fits(page, "card"); await button(page, "Open music").tap(); await key("Shuffle").waitFor(); await button(page, "Dashboard").tap();
     await page.setViewportSize({ width: 390, height: 844 }); await wait(800); await shot("music-card-portrait"); await fits(page, "card portrait"); await button(page, "Music").tap(); await wait(500); await shot("music-portrait"); await fits(page, "music portrait");
     await fake("computer"); await page.getByRole("button", { name: /Move to this phone/ }).tap({ timeout: 12000 }); await page.getByRole("button", { name: /Move to this phone/ }).waitFor({ state: "hidden" });
     await fake("asleep"); await key("Pause").tap(); await music.getByRole("link", { name: "Open Spotify" }).waitFor(); await shot("music-asleep"); await wait(7000); assert.ok(await music.getByRole("link", { name: "Open Spotify" }).isVisible());
@@ -224,10 +249,10 @@ const tests = {
     // Logging out while a token renewal is on its way must stay logged out.
     await page.evaluate(() => { const real = window.fetch; window.fetch = async (u, o) => { const a = await real(u, o); if (String(u).includes("/api/token")) await new Promise((r) => setTimeout(r, 2500)); return a; }; });
     const saved = await page.evaluate(() => ({ ...localStorage })); await fake("drop"); await wait(6500);
-    await button(page, "Home").tap(); await button(page, "Settings").tap(); await button(page, "Log out of Spotify").tap(); await wait(4000);
+    await allApps(page); await button(page, "Settings").tap(); await button(page, "Log out of Spotify").tap(); await wait(4000);
     assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.spotify.refresh")), null, "logged out");
     await page.evaluate((s) => Object.assign(localStorage, s), saved); await page.evaluate((r) => localStorage.setItem("shotgun.spotify.refresh", JSON.stringify(r)), (await fake("refresh")).refresh);
-    await page.reload(); await button(page, "Music").tap(); await key("Play Macet").waitFor();
+    await page.reload(); await button(page, "Music").tap(); await key("Playlists").tap(); await key("Play Macet").waitFor(); await key("Now Playing").tap();
     await fake("expired"); await music.getByText("Log in to Spotify again").waitFor({ timeout: 15000 }); await button(page, "Log in").waitFor(); await shot("music-expired");
     await done();
   },

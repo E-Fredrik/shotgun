@@ -13,7 +13,16 @@ const save = () => { store.set("settings", settings); body.dataset.driver = sett
 function go(page) {
   body.dataset.page = page;
   for (const b of document.querySelectorAll("#dock button")) b.toggleAttribute("aria-current", b.dataset.go === page);
+  // Like CarPlay: the last button shows the dashboard, and on the dashboard it shows all apps.
+  const last = $("#switch"), onDash = page === "dash";
+  last.dataset.go = onDash ? "apps" : "dash"; last.ariaLabel = onDash ? "All apps" : "Dashboard";
+  // On the dashboard the whole map is one button that opens Maps.
+  $("#trip").inert = $("#tools").inert = onDash;
+  $("#trip").classList.remove("open");
+  if (page === "apps") renderApps();
+  if (onDash || page === "drive") { following = true; aim(); }
 }
+$("#open-map").onclick = $("#turn").onclick = () => go("drive");
 $("#dock").addEventListener("click", (e) => { const b = e.target.closest("[data-go]"); if (b) go(b.dataset.go); });
 $("#strip").onclick = () => go("drive");
 const time = (date) => date.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
@@ -239,6 +248,7 @@ map.on("style.load", () => {
 // A finger on the map stops the following until the driver asks for it again.
 for (const e of ["dragstart", "rotatestart", "pitchstart", "zoomstart"]) map.on(e, (x) => { if (x.originalEvent) { following = false; $("#centre").hidden = false; } });
 $("#centre").onclick = () => { following = true; aim(); };
+$("#traffic").onclick = askTraffic;
 
 // ---------- Traffic ----------
 // Live traffic is not free without an account anywhere. TomTom's free plan needs only an email address.
@@ -299,8 +309,14 @@ function draw() {
   (driving ? me : carMark).remove();
   (driving ? carMark.setRotation(course) : me).setLngLat(spot).addTo(map);
 }
-/** Room for the arrival bar at the bottom of the map. */
-const room = () => ({ top: 10, left: 10, right: 10, bottom: $("#trip").hidden ? 24 : $("#trip").offsetHeight + 28 });
+/** The part of the map that nothing covers. The car and the route stay inside it. */
+function room() {
+  const box = (q) => $(q).getBoundingClientRect(), bar = $("#trip").hidden ? null : box("#trip"), m = box("#mapcard");
+  if (body.dataset.page !== "drive") return { top: 10, left: 10, right: 10, bottom: bar ? bar.height + 28 : 24 };
+  const plan = box("#plan"), dock = box("#dock");
+  if (m.width < m.height) return { top: plan.bottom + 10, left: 10, right: 10, bottom: m.bottom - (bar ?? dock).top + 24 };
+  return { top: 10, left: plan.right + 10, right: dock.left > plan.left ? m.right - dock.left + 10 : 10, bottom: 24 };
+}
 function aim(moved = true) {
   if (!following) return;
   $("#centre").hidden = true;
@@ -317,6 +333,8 @@ function aim(moved = true) {
   } else if (here && ["idle", "arrived"].includes(trip.phase)) map.easeTo({ center: here.at, bearing: 0, pitch: 0, padding: pad, ...(moved ? { zoom: 15 } : {}), duration: 600 });
 }
 new ResizeObserver(() => { map.resize(); aim(); }).observe($("#mapcard"));
+// The plan grows and shrinks over the full-screen map.
+new ResizeObserver(() => { if (body.dataset.page === "drive") aim(); }).observe($("#plan"));
 
 // ---------- Trip views ----------
 const googleMaps = (p, stops = []) => "https://www.google.com/maps/dir/?" + new URLSearchParams({ api: 1, destination: `${p.at[1]},${p.at[0]}`, ...(stops.length ? { waypoints: stops.map((s) => `${s.at[1]},${s.at[0]}`).join("|") } : {}), travelmode: "driving", dir_action: "navigate" });
@@ -341,7 +359,11 @@ function renderTurn() {
   then.hidden = !p.then;
   if (p.then) then.replaceChildren("then", ico(p.then.icon), el("span.one", {}, p.then.text));
   const facts = document.querySelectorAll("#trip .facts span");
-  if (facts.length) { facts[0].textContent = `${arrival()} arrival`; facts[1].textContent = duration(p.time); facts[2].textContent = distance(p.left); }
+  if (facts.length) {
+    const minutes = Math.max(1, Math.round(p.time / 60)), [far, unit] = distance(p.left).split(" ");
+    const parts = [[arrival(), "arrival"], minutes < 60 ? [minutes, "min"] : [`${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, "0")}`, "h"], [far, unit]];
+    parts.forEach(([value, name], i) => facts[i].replaceChildren(el("b", {}, value), " ", el("small", {}, name)));
+  }
   const kmh = $("#trip .kmh");
   if (kmh) { kmh.hidden = here?.kmh == null; kmh.textContent = `${here?.kmh ?? 0} km/h`; }
 }
@@ -371,14 +393,14 @@ function renderTrip() {
   if (phase !== "driving") panel.classList.remove("open");
   else panel.replaceChildren(
     el(".more", {}, stopList() || "",
-      el(".row", {}, round("Traffic", "lights", askTraffic), round(settings.muted ? "Turn voice on" : "Turn voice off", settings.muted ? "mute" : "voice", toggleVoice), round("Share arrival time", "share", shareArrival),
+      el(".row", {}, round(settings.muted ? "Turn voice on" : "Turn voice off", settings.muted ? "mute" : "voice", toggleVoice), round("Share arrival time", "share", shareArrival),
         el("button.soft", { onclick: askStop }, "Add stop"), el("button.big.stop", { ariaLabel: "End trip", onclick: end }, "End")),
       el("small.kmh", { style: "text-align:center" })),
     el("button.facts", { ariaLabel: "Trip options", onclick: () => { panel.classList.toggle("open"); aim(); } }, el("span"), el("span"), el("span"), ico("more")));
 
   const spots = ["home", "work"].map((k) => { const p = store.get(k), name = k === "home" ? "Home" : "Work";
     return chip(name, k, "#0a6fe8", () => (p ? choose(p) : openSearch(`Set ${name}`, (x) => { store.set(k, x); renderTrip(); })), p ? `Go to ${name}` : `Set ${name}`); });
-  $("#quick").replaceChildren(...spots, ...NEAR.slice(0, 2).map((n) => chip(n.name, n.icon, n.color, () => { openSearch("Search Maps"); lookNear(n); })), chip("Traffic", "lights", "#d92f27", askTraffic));
+  $("#quick").replaceChildren(...spots, ...NEAR.slice(0, 2).map((n) => chip(n.name, n.icon, n.color, () => { openSearch("Search Maps"); lookNear(n); })));
   renderTurn();
 }
 function shareArrival() {
@@ -535,6 +557,5 @@ function openSettings() {
   ]);
 }
 
-save(); go("drive"); renderTrip(); renderCalls(); renderApps();
-$('[data-go="apps"]').addEventListener("click", renderApps);
+save(); go("dash"); renderTrip(); renderCalls();
 startMusic(() => go("music"));
