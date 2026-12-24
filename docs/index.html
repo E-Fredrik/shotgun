@@ -6,7 +6,7 @@
 <meta name="description" content="Your phone as the car screen: map with the next turn, music, calls.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data: blob: https://tiles.openfreemap.org https://*.scdn.co https://*.spotifycdn.com https://*.mzstatic.com; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://router.project-osrm.org https://routing.openstreetmap.de https://api.spotify.com https://accounts.spotify.com https://api.tomtom.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data: blob: https://tiles.openfreemap.org https://*.scdn.co https://*.spotifycdn.com https://*.mzstatic.com; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://router.project-osrm.org https://routing.openstreetmap.de https://api.spotify.com https://accounts.spotify.com https://api.tomtom.com https://traffic.maps.hereapi.com; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -45,7 +45,7 @@
   <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3.500l9 10H21M3 17h3.500l2.500-2.800M13 9.800L15.500 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.500S5 15 5 9.500a7 7 0 0 1 14 0C19 15 12 21.500 12 21.500z"/><circle class="solid" cx="12" cy="9.500" r="2.500"/></symbol>
-  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 17v-5l2.500-6h13L21 12v5zM3 12h18M5.500 17v2.500M18.500 17v2.500"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect class="solid" x="2.5" y="6" width="13" height="12" rx="3"/><path class="solid" d="M17 10.6l3.4-2.4a.7.7 0 0 1 1.1.6v6.4a.7.7 0 0 1-1.1.6L17 13.4z"/></symbol><symbol id="i-car" viewBox="0 0 24 24"><path d="M3 17v-5l2.500-6h13L21 12v5zM3 12h18M5.500 17v2.500M18.500 17v2.500"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path class="solid" d="M4 4h16v12h-9l-5 4.500V16H4z"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></symbol>
   <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3M7.500 7L12 3l4.500 4M5 12v8.500h14V12"/></symbol>
@@ -82,11 +82,15 @@
     </div>
     <div id="playing" class="card"></div>
     <div id="mapcard">
+      <div id="google" aria-hidden="true" hidden></div>
       <div id="map"></div>
+      <div id="choice" hidden></div>
       <div id="speed" aria-label="Speed"><b>--</b><small>km/h</small></div>
       <div id="tools"><button id="open-map" aria-label="Open Maps"><svg class="ico"><use href="#i-expand"></use></svg></button><button id="traffic" aria-label="Traffic"><svg class="ico"><use href="#i-lights"></use></svg></button><button id="centre" aria-label="Centre the map on me" hidden><svg class="ico"><use href="#i-centre"></use></svg></button><div id="zoom"><button aria-label="Zoom in"><svg class="ico"><use href="#i-plus"></use></svg></button><button aria-label="Zoom out"><svg class="ico"><use href="#i-minus"></use></svg></button></div></div>
+      <div id="which" role="group" aria-label="Map"><button aria-label="Show Shotgun's map"><span class="app"><svg class="ico"><use href="#i-drive"></use></svg></span></button><button aria-label="Show Google Maps"><span class="app"><svg class="ico"><use href="#i-pin"></use></svg></span></button></div>
       <div id="trip" hidden></div>
-      <p id="credit"><a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
+      <p id="credit-google" hidden></p>
+      <p id="credit"><span id="here" hidden></span><a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
     </div>
   </section>
   <section id="music" class="page" aria-label="Music"></section>

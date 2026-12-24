@@ -47,6 +47,7 @@ async function pick(page, words) {
 }
 /** Nothing may hang off the screen or be too small to hit. */
 async function fits(page, where) {
+  await page.waitForFunction(() => !document.body.classList.contains("turning"));
   const bad = await page.evaluate(() => [...document.querySelectorAll("button,a,input,h2,b,small")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest("#credit,.lists,#near,.scroll,#results,[data-extra]") && !(document.querySelector("dialog[open]") && !e.closest("dialog")))
     .map((e) => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width && (r.left < -1 || r.top < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || (/^(BUTTON|A)$/.test(e.tagName) && (r.height < 44 || r.width < 44))))
     .map(([e, r]) => `${e.tagName} ${e.ariaLabel || e.textContent.slice(0, 30)} ${[r.left, r.top, r.right, r.bottom].map(Math.round)}`));
@@ -56,6 +57,8 @@ async function fits(page, where) {
     const r = e.getBoundingClientRect(); return [[.5, .5], [.5, .1], [.5, .9], [.15, .5], [.85, .5]].some(([x, y]) => !e.contains(document.elementFromPoint(r.left + r.width * x, r.top + r.height * y)));
   }).map((e) => e.ariaLabel || e.textContent));
   assert.deepEqual(covered, [], where + ": covered buttons");
+  const out = await page.evaluate(() => [...document.querySelectorAll("#plan button, #plan a, #playing button")].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest(".scroll, .stops")).filter((e) => { const r = e.getBoundingClientRect(), c = e.closest(".card").getBoundingClientRect(); return r.right > c.right + 1 || r.left < c.left - 1; }).map((e) => e.ariaLabel || e.textContent));
+  assert.deepEqual(out, [], where + ": out of the card");
 }
 
 /** Like the car screen: the last button is the dashboard, there it shows all apps. */
@@ -68,7 +71,7 @@ async function noteClear(page, where) {
   assert.deepEqual(hit, [], where + ": a note covers");
 }
 /** A finger that moves sideways over the page. */
-async function swipe(page, dx) { const { width, height } = page.viewportSize(), x = dx > 0 ? width * 0.1 : width * (width > height ? 0.33 : 0.9), y = height * (width > height ? 0.3 : 0.13); await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(x + dx * i / 8, y + i); await page.mouse.up(); await wait(450); }
+async function swipe(page, dx) { const { width, height } = page.viewportSize(), x = dx > 0 ? width * 0.1 : width * (width > height ? 0.33 : 0.9), y = height * (width > height ? 0.3 : 0.13); await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(x + dx * i / 8, y + i); await page.mouse.up(); await wait(450); await page.waitForFunction(() => !document.body.classList.contains("turning")); }
 /** Round buttons need air: between each other and to the edge of their card. */
 async function airy(page, where) {
   const tight = await page.evaluate(() => { const card = document.querySelector("#plan").getBoundingClientRect(), c = [...document.querySelectorAll("#quick .chip span")].map((e) => e.getBoundingClientRect());
@@ -85,6 +88,15 @@ async function carVisible(page, where) {
   assert.equal(covered, 0, where + ": the car arrow is covered");
 }
 const options = (page) => button(page, "Trip options").tap();
+/** TomTom, answered by the fake server. refused: true for a key that does not work now. */
+const tomtom = (page, refused = (key) => !key.includes("good"), status = 403, jamsFor) => page.route("https://api.tomtom.com/**", async (r) => {
+  const url = new URL(r.request().url()), headers = { "Access-Control-Allow-Origin": "*" };
+  if (refused(url.searchParams.get("key"))) return r.fulfill({ status, headers, body: "" });
+  if (url.pathname.endsWith("/incidentDetails")) return r.fulfill({ status: 200, contentType: "application/json", headers, body: JSON.stringify(jamsFor?.() ?? { incidents: [] }) });
+  if (url.pathname.includes("/vector/")) return r.fulfill({ status: 200, contentType: "application/x-protobuf", headers, body: Buffer.from(await (await fetch(`http://127.0.0.1:${FAKE}${url.pathname}${url.search}`)).arrayBuffer()) });
+  return r.fulfill({ status: 200, contentType: "image/png", headers, body: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "base64") });
+});
+const onPage = (page) => page.evaluate(() => document.body.dataset.page);
 
 const tests = {
   async "drive: search, go, follow, reroute, arrive"() {
@@ -94,13 +106,14 @@ const tests = {
     await button(page, "Dashboard").tap(); await page.locator("#playing").waitFor(); await button(page, "Maps").tap(); await fillsScreen(page, "maps from the dock"); await button(page, "Dashboard").tap();
     await pick(page, "Bakso Jalil"); await button(page, "Go").waitFor(); assert.match(await page.locator("#sheet").innerText(), /Bakso Jalil[\s\S]*Taman Apsari/);
     await button(page, "Go").waitFor(); await wait(2500); await shot("drive-preview"); await fits(page, "preview");
-    await button(page, "Close").tap();
+    assert.equal(await onPage(page), "dash", "it stays on the dashboard"); assert.ok(!await page.locator("#playing").isVisible(), "the choice has the player's place");
+    await button(page, "Close").tap(); await page.locator("#playing").waitFor();
     // Drive exactly the road the app was given.
     let road; page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });
     await pick(page, "-7.2752, 112.6420");
-    await button(page, "Go").tap();
+    await button(page, "Go").dblclick();
     const turn = page.locator("#turn");
-    await turn.waitFor(); await wait(2500); await shot("drive-turn"); await fits(page, "driving"); await fillsScreen(page, "driving"); await carVisible(page, "start");
+    await turn.waitFor(); await wait(1500); assert.equal(await onPage(page), "dash"); assert.ok(await page.locator("#playing").isVisible(), "the player is back"); await shot("drive-turn-dash"); await fits(page, "driving on the dashboard"); await carVisible(page, "start on the dashboard"); await button(page, "Open Maps").tap(); await wait(2500); await shot("drive-turn"); await fits(page, "driving"); await fillsScreen(page, "driving"); await carVisible(page, "start");
     await options(page); await wait(1300); await shot("drive-options"); await fits(page, "options"); await noteClear(page, "maps with options open"); await carVisible(page, "options open"); await options(page);
     const half = Math.floor(road.length / 2), seen = new Set();
     for (let i = 0; i < half; i += 2) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(120); seen.add(await turn.locator("span").first().textContent()); }
@@ -126,9 +139,9 @@ const tests = {
     await page.locator("#results .place").first().tap(); await button(page, "Go to Home").waitFor();
     await page.reload(); await button(page, "Go to Home").tap();
     await button(page, "Go").waitFor(); await wait(2000); await shot("place-portrait-preview"); await fits(page, "portrait preview");
-    const link = await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href");
+    await button(page, "Save this place").tap(); const link = await page.locator("#form").getByRole("link", { name: "Open the Google Maps app" }).getAttribute("href"); await button(page, "Add to Favourites").tap(); await button(page, "Save this place").tap(); await button(page, "Remove from Favourites").waitFor(); await page.locator("#form").getByRole("button", { name: "Close" }).tap();
     assert.match(link, /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=-7\.\d+%2C112\.\d+&travelmode=driving&dir_action=navigate$/);
-    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); await shot("place-portrait-driving"); await fits(page, "portrait driving"); await noteClear(page, "portrait driving"); await carVisible(page, "portrait");
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(2000); assert.equal(await onPage(page), "dash"); await shot("place-portrait-driving-dash"); await fits(page, "portrait dashboard driving"); await carVisible(page, "portrait dashboard"); await button(page, "Open Maps").tap(); await wait(1500); await shot("place-portrait-driving"); await fits(page, "portrait driving"); await noteClear(page, "portrait driving"); await carVisible(page, "portrait");
     await page.setViewportSize({ width: 844, height: 390 }); await wait(1500); await shot("place-rotated"); await fits(page, "rotated"); await carVisible(page, "rotated");
     await page.setViewportSize({ width: 750, height: 331 }); await wait(1500); await shot("place-small"); await fits(page, "inside Safari with its bars"); await carVisible(page, "small");
     await button(page, "Dashboard").tap(); await wait(1200); await shot("place-small-dash"); await fits(page, "small dashboard"); await carVisible(page, "small dashboard"); await button(page, "Maps").tap(); await options(page); await wait(600); await fits(page, "small options");
@@ -145,8 +158,8 @@ const tests = {
     await pick(page, "-7.2752, 112.6420"); await button(page, "Go").waitFor();
     await button(page, "Add stop").tap(); await page.locator("#query").fill("-7.2829, 112.6505"); await page.locator("#results .place").first().tap();
     await button(page, "Remove -7.2829, 112.6505").waitFor(); await button(page, "Go").waitFor(); await wait(1200); await shot("stops-preview"); await fits(page, "stop preview");
-    assert.match(await page.locator("#sheet").getByRole("link", { name: "Google Maps" }).getAttribute("href"), /waypoints=-7\.2829%2C112\.6505/);
-    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1200); await shot("stops-driving"); await fits(page, "stop driving"); await carVisible(page, "with stops");
+    await button(page, "Save this place").tap(); assert.match(await page.locator("#form").getByRole("link", { name: "Open the Google Maps app" }).getAttribute("href"), /waypoints=-7\.2829%2C112\.6505/); await page.locator("#form").getByRole("button", { name: "Close" }).tap();
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1200); await button(page, "Open Maps").tap(); await wait(1200); await shot("stops-driving"); await fits(page, "stop driving"); await carVisible(page, "with stops");
     await options(page); await button(page, "Add stop").tap(); await page.locator("#near").getByRole("button", { name: "Fuel" }).tap(); const fuel = await page.locator("#results .place .one").first().textContent(); await page.locator("#results .place").first().tap();
     await button(page, `Remove ${fuel}`).waitFor(); await page.waitForFunction(() => !document.querySelector("#turn b").textContent.includes("New route")); await wait(500); await shot("stops-two"); await fits(page, "two stops");
     await button(page, `Remove ${fuel}`).tap(); await button(page, `Remove ${fuel}`).waitFor({ state: "detached" });
@@ -155,16 +168,140 @@ const tests = {
     assert.equal(await button(page, "Remove -7.2829, 112.6505").count(), 0, "the stop is behind us"); assert.ok(await page.locator("#turn").isVisible(), "and the trip goes on");
     await done();
   },
+  async "traffic: the second TomTom key takes over"() {
+    const { page, shot, done } = await open(); let out = false;
+    await tomtom(page, (key) => out && key.includes("good-one"), 429);
+    const keys = async () => { await page.locator('[aria-label="Dashboard"]:visible').first().tap(); await button(page, "All apps").tap(); await button(page, "Settings").tap(); await page.getByText("Traffic keys").tap(); };
+    await wait(2500); await button(page, "Open Maps").tap(); await button(page, "Traffic").tap();
+    await page.getByLabel("TomTom key", { exact: true }).fill("good-one-0123456789"); await button(page, "Save TomTom key").tap(); await wait(1500);
+    await keys(); const second = page.getByLabel("Second TomTom key", { exact: true });
+    await second.fill("good-one-0123456789"); await button(page, "Save Second TomTom key").tap(); await page.getByText("already saved").waitFor();
+    out = true; const asked = page.waitForRequest(/key=good-two/); await second.fill("good-two-0123456789"); await button(page, "Save Second TomTom key").tap(); await page.locator('[aria-label="Dashboard"]:visible').first().tap(); await wait(800); await button(page, "Open Maps").tap(); await button(page, "Zoom in").tap(); await asked; await page.getByText("The other one takes over").waitFor(); await wait(1500);
+    await keys(); await page.getByText(/^Key 1: [1-9].*refuses it now/).waitFor(); await page.getByText(/^Key 2: [1-9].*In use now/).waitFor(); await shot("traffic-two-keys"); await fits(page, "two keys");
+    assert.ok(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), "a used up key stays");
+    await done();
+  },
+  async "traffic: the route takes its colours"() {
+    const { ctx, page, shot, done } = await open(); let way = [];
+    page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) way = (await r.json()).routes[0].geometry.coordinates; });
+    // A jam of six minutes on the middle of the route itself, and one on the other side of the road.
+    await tomtom(page, undefined, undefined, () => { const some = way.slice(Math.floor(way.length / 3), Math.floor(way.length / 3) + 5), jam = (delay, coordinates) => ({ geometry: { type: "LineString", coordinates }, properties: { iconCategory: 6, magnitudeOfDelay: 3, delay } }); return { incidents: some.length > 1 ? [jam(360, some), jam(6000, [...some].reverse())] : [] }; });
+    /** How many points of the picture have a colour of the route. The picture is read in the page, Node has no decoder. */
+    const seen = async () => page.evaluate(async (data) => {
+      const image = new Image(); image.src = "data:image/png;base64," + data; await image.decode();
+      const c = Object.assign(document.createElement("canvas"), { width: 844, height: 390 }).getContext("2d"); c.imageSmoothingEnabled = false; c.drawImage(image, 0, 0, 844, 390);
+      const px = c.getImageData(0, 0, 844, 390).data, at = (x, y) => px.subarray((y * 844 + x) * 4, (y * 844 + x) * 4 + 3);
+      const like = (p, [r, g, b]) => Math.abs(p[0] - r) + Math.abs(p[1] - g) + Math.abs(p[2] - b) < 40, out = { blue: 0, slow: 0 };
+      // Next to the dark blue edge, so the thin lines of other roads do not count.
+      for (let y = 8; y < 382; y++) for (let x = 8; x < 836; x++) {
+        const p = at(x, y), blue = like(p, [30, 139, 255]), slow = [[255, 199, 51], [242, 69, 56], [158, 23, 23]].some((q) => like(p, q));
+        if ((blue || slow) && [[6, 0], [-6, 0], [0, 6], [0, -6], [4, 4], [-4, -4], [4, -4], [-4, 4]].some(([i, j]) => like(at(x + i, y + j), [10, 79, 174]))) out[blue ? "blue" : "slow"]++;
+      }
+      return out;
+    }, (await page.screenshot()).toString("base64"));
+    await wait(2500); await pick(page, "-7.2752, 112.6420"); await button(page, "Go").waitFor(); await wait(2500); await shot("route-blue");
+    const before = await seen(); assert.ok(before.blue > 60 && before.slow < 12, `without a key it is blue: ${JSON.stringify(before)}`);
+    await page.evaluate(() => localStorage.setItem("shotgun.tomtom", '"good-bands-0123456789"')); await page.reload(); await wait(3000);
+    await pick(page, "-7.2752, 112.6420"); await button(page, "Go").waitFor(); await wait(4000); await shot("route-colours-preview"); const choosing = await seen(); assert.ok(choosing.slow > 40, JSON.stringify(choosing));
+    await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(3000); await shot("route-colours-dash"); await carVisible(page, "colours");
+    await button(page, "Open Maps").tap(); await button(page, "Zoom out").tap(); await button(page, "Zoom out").tap(); await wait(3500); await shot("route-colours-maps"); const driving = await seen(); assert.ok(driving.slow > 40, JSON.stringify(driving));
+    assert.match(await page.locator("#trip .facts").innerText(), /\+\d+\s*min jams/, "the jams on the way are counted");
+    await button(page, "Traffic").tap(); await wait(1500); const off = await seen(); assert.ok(off.blue > 40 && off.slow < 12, `switched off it is blue again: ${JSON.stringify(off)}`);
+    await done();
+  },
+  async "google: its map under our route, together under the finger"() {
+    const { ctx, page, shot, done } = await open(); await wait(2500); const frames = page.locator("#google iframe");
+    await button(page, "Show Google Maps").tap(); await page.waitForFunction(() => document.querySelector("#google iframe")?.style.opacity === "1"); await wait(1500); await shot("google-dash"); await fits(page, "google on the dashboard");
+    assert.match(await frames.first().getAttribute("src"), /^https:\/\/maps\.google\.com\/maps\?ll=-7\.28\d+,112\.63\d+&z=15&output=embed$/);
+    await button(page, "Open Maps").tap(); await wait(2500); await shot("google-maps"); await fits(page, "google maps");
+    /** Where our own dot stands in Google's picture: it must be the spot the dot stands on, at any moment. */
+    const off = () => page.evaluate(() => { const f = [...document.querySelectorAll("#google iframe")].find((e) => e.style.opacity === "1"), r = f.getBoundingClientRect(), [lat, lng, z] = f.src.match(/ll=([-\d.]+),([-\d.]+)&z=(\d+)/).slice(1).map(Number), size = 256 * 2 ** z * r.width / parseFloat(f.style.width);
+      const world = (la, ln) => [(ln + 180) / 360 * size, (0.5 - Math.log((1 + Math.sin(la * Math.PI / 180)) / (1 - Math.sin(la * Math.PI / 180))) / (4 * Math.PI)) * size], a = world(lat, lng), b = world(-7.285, 112.6316), m = document.querySelector(".me, .pin").getBoundingClientRect();
+      return Math.hypot(r.left + r.width / 2 + b[0] - a[0] - (m.left + m.width / 2), r.top + r.height / 2 + b[1] - a[1] - (m.top + m.height / 2)); });
+    assert.ok(await off() < 3, `at rest: ${await off()}`);
+    await page.mouse.move(650, 250); await page.mouse.down(); for (let i = 1; i <= 12; i++) { await page.mouse.move(650 - i * 9, 250 + i * 3); await wait(16); if (i % 4 === 0) assert.ok(await off() < 6, `while dragging: ${await off()}`); } await wait(150); await page.mouse.up(); await wait(300); assert.ok(await off() < 3, "after the drag"); await button(page, "Centre the map on me").waitFor();
+    for (let i = 0; i < 3; i++) { await button(page, "Zoom out").tap(); await wait(90); assert.ok(await off() < 12, `while zooming: ${await off()}`); await wait(400); } await wait(2500); assert.ok(await off() < 3, "after zooming"); assert.ok(await frames.count() <= 2, "old pictures are gone"); await shot("google-far"); await button(page, "Centre the map on me").tap();
+    await pick(page, "Bakso Jalil"); await button(page, "Go with Google").waitFor(); await page.locator("#choice.ready").waitFor(); await wait(2500); await shot("google-choice"); await fits(page, "google choice");
+    assert.match(await page.locator("#choice iframe").getAttribute("src"), /saddr=-7\.285000,112\.631600&daddr=-7\.26\d+,112\.74\d+&dirflg=d&layer=t&output=embed/);
+    await button(page, "Go with Google").tap(); await page.locator("#turn").waitFor(); assert.equal(await page.locator("#choice iframe").count(), 0); await wait(3500); await shot("google-driving"); await carVisible(page, "google driving"); await fits(page, "google driving");
+    await button(page, "Dashboard").tap(); await wait(2500); await shot("google-driving-dash"); await carVisible(page, "google dashboard"); await fits(page, "google dashboard driving");
+    await page.reload(); await page.waitForFunction(() => document.querySelector("#google iframe")?.style.opacity === "1"); await button(page, "Show Shotgun's map").tap(); await wait(800); assert.equal(await frames.count(), 0); await shot("google-off"); await done();
+  },
+  async "rest: nothing burns in"() {
+    const { page, shot, done } = await open({ query: "?quickrest" }); await wait(600);
+    const spots = new Set(); for (let i = 0; i < 10; i++) { spots.add(JSON.stringify(await page.evaluate(() => ["#dock", "#plan", "#mapcard"].map((q) => { const r = document.querySelector(q).getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round); })))); await wait(420); }
+    assert.ok(spots.size > 2, "everything moves a little"); const sizes = new Set([...spots].map((s) => JSON.stringify(JSON.parse(s).map((r) => r.slice(2))))); assert.equal(sizes.size, 1, "but nothing changes its size: " + [...sizes]);
+    await page.waitForFunction(() => document.body.dataset.rest === "all", null, { timeout: 15000 }); await wait(2200); await shot("rest-all");
+    await button(page, "Phone").tap(); assert.equal(await onPage(page), "calls", "the waking touch is a normal touch"); assert.notEqual(await page.evaluate(() => document.body.dataset.rest), "all");
+    await done();
+  },
+  async "back to the dashboard: the big page shrinks into its card"() {
+    const { page, shot, done } = await open(); await wait(3000);
+    assert.ok(await page.evaluate(() => !!document.startViewTransition), "this browser can do it");
+    for (const [name, card] of [["Maps", "#mapcard"], ["Music", "#playing"], ["Phone", null]]) {
+      await button(page, name).tap(); await wait(1200);
+      // Follows the picture on its way: from the whole screen into the card, never growing again.
+      await page.evaluate(() => { window.way = []; const look = () => { const a = document.getAnimations().filter((x) => x.effect.pseudoElement === "::view-transition-group(big)"); if (a.length) way.push(parseFloat(getComputedStyle(document.documentElement, "::view-transition-group(big)").width)); if (document.body.dataset.leaving || !way.done) requestAnimationFrame(look); }; look(); });
+      await button(page, "Dashboard").tap(); if (name !== "Phone") { await wait(130); await shot(`leaving-${name.toLowerCase()}`); }
+      await page.waitForFunction(() => !document.body.dataset.leaving); const way = await page.evaluate(() => { way.done = true; return [...way]; });
+      assert.equal(await onPage(page), "dash"); await fits(page, "after " + name);
+      if (card) { const end = (await page.locator(card).boundingBox()).width; assert.ok(way.length > 4, `${name}: seen moving ${way.length} times`); assert.ok(way.every((w, i) => !i || w <= way[i - 1] + 1), `${name}: ${way.map(Math.round)}`); assert.ok(Math.abs(way.at(-1) - end) < end * 0.1, `${name}: ends in the card, ${way.at(-1)} and ${end}`); }
+    }
+    // Faster than the animation: the last button wins.
+    await page.evaluate(async () => { const tap = (n) => document.querySelector(`#dock [aria-label="${n}"]`).click(); for (let i = 0; i < 5; i++) { tap("Maps"); tap("Dashboard"); tap("Music"); await new Promise((r) => setTimeout(r, i * 40)); tap("Dashboard"); tap("Maps"); } });
+    await wait(1500); assert.equal(await onPage(page), "drive"); assert.equal(await page.evaluate(() => document.body.dataset.leaving), undefined); await fillsScreen(page, "after fast taps"); await fits(page, "after fast taps");
+    await page.emulateMedia({ reducedMotion: "reduce" }); await button(page, "Dashboard").tap(); assert.equal(await onPage(page), "dash", "at once without motion");
+    await done();
+  },
   async "traffic: key, wrong key, without key"() {
     const { page, shot, done } = await open();
-    await page.route("https://api.tomtom.com/**", (r) => r.fulfill(r.request().url().includes("good") ? { status: 200, contentType: "image/png", headers: { "Access-Control-Allow-Origin": "*" }, body: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "base64") } : { status: 403, headers: { "Access-Control-Allow-Origin": "*" }, body: "" }));
+    await tomtom(page);
     await wait(2500); await button(page, "Open Maps").tap(); await button(page, "Traffic").tap(); await shot("traffic-setup"); await fits(page, "traffic");
     assert.match(await page.getByRole("link", { name: /Open traffic/ }).getAttribute("href"), /layer=traffic/);
-    await button(page, "Save").tap(); await page.getByText("does not look like").waitFor();
-    const asked = page.waitForRequest(/tile\/flow\/relative\/\d+\/\d+\/\d+\.png\?key=good/);
-    await page.getByLabel("TomTom key").fill("good-key-0123456789"); await button(page, "Save").tap(); await asked;
+    await button(page, "Save TomTom key").tap(); await page.getByText("does not look like").waitFor();
+    const asked = page.waitForRequest(/orbis\/traffic\/flow\/vector\/tile\/\d+\/\d+\/\d+\?apiVersion=2.*key=good/);
+    await page.getByLabel("TomTom key", { exact: true }).fill("good-key-0123456789"); await button(page, "Save TomTom key").tap(); await asked;
     assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "true"); await button(page, "Traffic").tap(); assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "false");
     await page.evaluate(() => localStorage.setItem("shotgun.tomtom", '"bad-key-0123456789"')); await button(page, "Traffic").tap(); await page.getByText("did not accept that key").waitFor(); assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), null);
+    await done();
+  },
+  async "traffic from HERE: key, limit, refused"() {
+    const { page, shot, done } = await open();
+    const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "base64"), seen = [];
+    await page.route("https://traffic.maps.hereapi.com/**", (r) => { seen.push(r.request().url()); return r.fulfill(r.request().url().includes("good") ? { status: 200, contentType: "image/png", headers: { "Access-Control-Allow-Origin": "*" }, body: png } : { status: 401, headers: { "Access-Control-Allow-Origin": "*" }, body: "{}" }); });
+    const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem("shotgun.here"))), name = page.locator("#here");
+    await wait(2500); await button(page, "Open Maps").tap(); assert.equal(await name.isVisible(), false);
+    await button(page, "Traffic").tap(); await button(page, "Save HERE key").tap(); await page.getByText("does not look like a HERE key").waitFor(); await shot("traffic-here-setup"); await fits(page, "traffic keys");
+    await page.getByLabel("HERE key", { exact: true }).fill("good-key-0123456789"); await button(page, "Save HERE key").tap();
+    for (let n = 0; n < 40 && !seen.length; n++) await wait(200);
+    assert.match(seen[0], /\/v3\/flow\/mc\/\d+\/\d+\/\d+\/png8\?apiKey=good/); await wait(1500);
+    assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "true"); assert.match(await name.textContent(), /© 20\d\d HERE/); assert.ok(await name.isVisible()); await shot("traffic-here");
+    assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem("shotgun.hereUsed")).n), seen.length, "every picture counts");
+    // At the limit nothing more is asked, and the button offers the keys again.
+    await page.evaluate(() => { const c = JSON.parse(localStorage.getItem("shotgun.hereUsed")); c.n = 28000; localStorage.setItem("shotgun.hereUsed", JSON.stringify(c)); });
+    await button(page, "Traffic").tap(); await page.getByLabel("HERE key", { exact: true }).waitFor(); assert.equal(await saved(), "good-key-0123456789"); await button(page, "Close").tap();
+    await page.evaluate(() => { localStorage.removeItem("shotgun.hereUsed"); localStorage.setItem("shotgun.here", '"bad-key-0123456789"'); });
+    await page.reload(); await page.getByText("HERE did not accept that key").waitFor(); assert.equal(await saved(), null);
+    // The browser hides the reason when the service does not allow reading it.
+    await page.unroute("https://traffic.maps.hereapi.com/**"); await page.route("https://traffic.maps.hereapi.com/**", (r) => r.abort());
+    await page.evaluate(() => localStorage.setItem("shotgun.here", '"some-key-0123456789"')); await page.reload();
+    await page.getByText("traffic did not load").waitFor(); assert.equal(await saved(), "some-key-0123456789", "it could also be the connection");
+    await done();
+  },
+  async "sharing: a new person starts without anybody's keys, and can erase everything"() {
+    const { page, shot, done } = await open();
+    const asked = []; page.on("request", (r) => asked.push(r.url())); await page.route(/tomtom\.com|hereapi\.com|spotify\.com/, (r) => r.abort());
+    await page.reload(); await wait(3500);
+    assert.deepEqual(await page.evaluate(() => Object.keys(localStorage).filter((k) => /tomtom|here$|spotify/.test(k))), [], "nothing is prefilled");
+    assert.deepEqual(asked.filter((u) => /[?&](key|apiKey)=|tomtom|hereapi|api\.spotify|accounts\.spotify/.test(u)), [], "and no key is sent");
+    await page.evaluate(() => { for (const [k, v] of [["tomtom", "good-key-0123456789"], ["here", "good-key-0123456789"], ["spotify.id", "abc"], ["spotify.refresh", "secret"], ["home", { name: "Home", at: [112.6, -7.2] }]]) localStorage.setItem("shotgun." + k, JSON.stringify(v)); localStorage.setItem("other-app", "stays"); });
+    await page.reload(); await wait(1500); await button(page, "Dashboard").tap().catch(() => {}); await button(page, "All apps").tap(); await button(page, "Settings").tap();
+    await page.getByText("Shotgun has no server and never sees them").waitFor(); await shot("sharing-settings");
+    const erase = page.getByRole("button", { name: /Erase everything on this phone/ }); await erase.tap(); await shot("sharing-erase"); await button(page, "Keep").tap();
+    assert.ok(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), "Keep keeps");
+    if (await button(page, "Settings").isVisible()) await button(page, "Settings").tap();
+    await erase.tap(); await Promise.all([page.waitForEvent("load"), button(page, "Erase").tap()]); await wait(800);
+    assert.deepEqual(await page.evaluate(() => Object.keys(localStorage).filter((k) => /tomtom|here$|spotify|home/.test(k))), []); assert.equal(await page.evaluate(() => localStorage.getItem("other-app")), "stays");
     await done();
   },
   async "screen: stays on, also when iOS refuses at first"() {
@@ -234,18 +371,34 @@ const tests = {
     const { page, shot, done } = await open();
     await wait(2500); assert.match(await page.locator("#speed b").textContent(), /^(0|--)$/);
     const on = () => page.evaluate(() => document.body.dataset.page), link = (n) => page.locator("#apps").getByRole("link", { name: n, exact: true });
-    for (const dx of [200, -200]) { await swipe(page, dx); assert.equal(await on(), "apps", "both directions open the apps"); await button(page, "Dashboard").tap(); }
+    const still = () => page.waitForFunction(() => !document.body.classList.contains("turning"));
+    for (const dx of [200, -200]) { await swipe(page, dx); assert.equal(await on(), "apps", "both directions open the apps"); await button(page, "Dashboard").tap(); await still(); assert.equal(await on(), "dash"); }
+    // Both pages move together under the finger, and let go it runs on from there without a jump back.
+    const lefts = () => page.evaluate(() => [document.querySelector("#drive"), [...document.querySelectorAll("#apps")].at(-1)].map((e) => new DOMMatrix(getComputedStyle(e).transform).e));
+    const wide = page.viewportSize().width; await page.mouse.move(280, 110); await page.mouse.down(); for (let x = 280; x >= 100; x -= 10) await page.mouse.move(x, 111);
+    const [a, b] = await lefts(); assert.ok(a < -150 && a > -185, `the page follows the finger: ${a}`); assert.equal(Math.round(b - a), wide, "the next page is right beside it"); await shot("swipe-half");
+    await page.evaluate(() => { window.track = []; const f = () => { track.push(new DOMMatrix(getComputedStyle(document.querySelector("#drive")).transform).e); if (document.body.classList.contains("turning")) requestAnimationFrame(f); }; f(); });
+    await page.mouse.up(); await still(); const track = (await page.evaluate(() => window.track)).filter((x, i, all) => i < all.length - 1 || x !== 0);
+    assert.ok(track.length > 5 && track.every((x, i) => !i || x <= track[i - 1] + 1), `never backwards: ${track.map(Math.round)}`); assert.equal(await on(), "apps"); await button(page, "Dashboard").tap(); await still();
+    assert.equal(await page.locator("#apps").count(), 1, "nothing is left behind");
     await swipe(page, 30); assert.equal(await on(), "dash", "a small move is no swipe");
     await swipe(page, -200); await link("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
     await swipe(page, -200); await link("Podcasts").waitFor(); await shot("apps-2"); await fits(page, "apps 2");
     await swipe(page, -200); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 200); await link("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
-    await page.keyboard.press("ArrowRight"); await page.keyboard.press("ArrowRight"); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
+    await page.keyboard.press("ArrowRight"); await still(); await page.keyboard.press("ArrowRight"); await still(); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
     const row = (n) => page.locator("#form").getByRole("button", { name: n, exact: true });
     for (const n of ["Spotify", "Save parking", "Waze", "WhatsApp"]) await row(n).tap(); await shot("sidebar-edit"); await fits(page, "edit sidebar"); await button(page, "Close").tap();
     await button(page, "Dashboard").tap(); const extra = page.locator("#side [data-extra]"); assert.equal(await extra.count(), 4);
     await fits(page, "full sidebar"); await shot("sidebar-full"); await extra.nth(1).tap(); await page.getByText("Parking spot saved").waitFor(); await extra.last().scrollIntoViewIfNeeded(); await wait(300); await shot("sidebar-scrolled");
     await page.setViewportSize({ width: 390, height: 844 }); await wait(700); await shot("sidebar-portrait"); await fits(page, "sidebar portrait"); await swipe(page, -200); await wait(300); await shot("apps-portrait"); await fits(page, "apps portrait");
     await page.reload(); assert.equal(await extra.count(), 4, "kept after a restart");
+    // Maps, Music and Phone can go too, and then stand among the apps.
+    const edit = async (...names) => { await page.getByRole("button", { name: "Settings", exact: true }).first().waitFor({ state: "attached" }); await page.evaluate(() => document.querySelector("#apps [aria-label=Settings]")?.click()); await page.getByRole("button", { name: /Edit sidebar/ }).tap(); for (const n of names) await row(n).tap(); };
+    const apps = async () => { await button(page, "All apps").tap(); await still(); if (!await page.locator("#apps [aria-label=Settings]").count()) await swipe(page, -200); };
+    await apps(); await edit("Maps", "Music", "Phone"); await shot("sidebar-choose"); await button(page, "Close").tap();
+    assert.equal(await page.locator("#side [data-go]").count(), 0); await shot("sidebar-without"); await page.reload(); assert.equal(await page.locator("#side [data-go]").count(), 0, "gone after a restart");
+    await button(page, "All apps").tap(); await still(); await page.locator("#apps").getByRole("button", { name: "Phone" }).tap(); assert.equal(await on(), "calls"); await button(page, "Dashboard").tap();
+    await apps(); await edit("Maps", "Music", "Phone"); await button(page, "Close").tap(); assert.equal(await page.locator("#side [data-go]").count(), 3); await button(page, "Dashboard").tap(); await still();
     await allApps(page); await page.locator("#apps").getByRole("button", { name: "Settings" }).tap(); await page.getByRole("button", { name: /Edit sidebar/ }).tap(); await row("Waze").tap(); await button(page, "Close").tap(); assert.equal(await extra.count(), 3);
     await done();
   },

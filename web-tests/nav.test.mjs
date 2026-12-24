@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { Announcer, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, spoken } from "../docs/nav.js";
+import { Announcer, Roads, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, jamsOn, metres, paint, readJams, slowness, spoken } from "../docs/nav.js";
 
 const at = (e, n) => [112.63 + e / (111195 * Math.cos(-7.28 * Math.PI / 180)), -7.28 + n / 111195];
 const step = (type, modifier, d, name = "", more = {}) => ({ distance: d, name, driving_side: "left", maneuver: { type, modifier, ...more } });
@@ -115,4 +115,30 @@ test("a copied Google Maps link gives the exact place, other links none", () => 
   const p = googlePlace("Look: https://www.google.co.id/maps/place/Caf%C3%A9+%26+Co/@-7.1,112.1,12z/data=!3m1!3d-7.1!4d112.1!8m2!3d-7.25!4d112.75?entry=ttu");
   assert.deepEqual([p.name, p.at], ["Caf\u00e9 & Co", [112.75, -7.25]]);
   for (const bad of ["warung", "https://maps.app.goo.gl/x", "https://google.com.evil.example/maps/place/X/data=!3d-7.1!4d112.1", "https://www.google.com/maps/place/X/@-7.1,112.1,12z", "https://www.google.com/maps/place/X/data=!3d-97.1!4d112.1"]) assert.equal(googlePlace(bad), null, bad);
+});
+
+test("the route takes the colour of its own side of the road", () => {
+  const line = Array.from({ length: 101 }, (_, i) => at(0, i * 10)), road = (level, ...points) => ({ level, points });
+  assert.deepEqual(paint(line, new Roads()).map((p) => p.level), [0]);
+  // Mine: free, then a jam from 300 to 600 m. The other side stands still, and so does a road that crosses and one 40 m away.
+  const roads = new Roads([road(0, at(-4, 0), at(-4, 300)), road(2, at(-4, 300), at(-4, 600)), road(0, at(-4, 600), at(-4, 1000)), road(3, at(4, 1000), at(4, 0)), road(3, at(-300, 100), at(300, 100)), road(3, at(40, 0), at(40, 1000))]);
+  const parts = paint(line, roads), long = (l) => l.slice(1).reduce((n, p, i) => n + metres(l[i], p), 0);
+  assert.deepEqual(parts.map((p) => p.level), [0, 2, 0]); assert.ok(Math.abs(long(parts[1].line) - 300) < 20);
+  assert.ok(Math.abs(parts.reduce((n, p) => n + long(p.line), 0) - 1000) < 1); parts.slice(1).forEach((p, i) => assert.deepEqual(p.line[0], parts[i].line.at(-1)));
+  // While the car drives the end of the jam stays in its place.
+  for (const from of [3, 111, 304, 455]) { const rest = paint([at(0, from), ...line.filter((_, i) => i * 10 > from)], roads); assert.ok(metres(rest.at(-1).line[0], parts[2].line[0]) < 0.5, `from ${from}`); }
+  // One long straight piece is cut the same way.
+  assert.deepEqual(paint([at(0, 0), at(0, 1000)], roads).map((p) => [p.level, Math.round(long(p.line) / 20)]), parts.map((p) => [p.level, Math.round(long(p.line) / 20)]));
+  assert.deepEqual([[0.9], [0.6], [0.3], [0.1], [undefined, true]].map((x) => slowness(...x)), [0, 1, 2, 3, 4]);
+});
+test("a short gap in the data does not cut a jam into pieces, a long one does", () => {
+  const cut = (gap) => paint([at(0, 0), at(0, 1000)], new Roads([{ level: 1, points: [at(0, 0), at(0, 300)] }, { level: 1, points: [at(0, 300 + gap), at(0, 1000)] }])).length;
+  assert.equal(cut(50), 1); assert.equal(cut(200), 3);
+});
+test("reported jams: only those on the way count, and closed is worst", () => {
+  const item = (category, size, delay, ...points) => ({ geometry: { type: "LineString", coordinates: points }, properties: { iconCategory: category, magnitudeOfDelay: size, delay } });
+  const jams = readJams({ incidents: [item(6, 3, 240, at(0, 200), at(0, 300)), item(6, 2, 900, at(6, 300), at(6, 200)), item(8, 4, null, at(0, 600), at(0, 700)), item(6, 0, 5, at(0, 1), at(0, 2)), { geometry: { type: "Point", coordinates: at(0, 0) }, properties: { iconCategory: 6, magnitudeOfDelay: 3 } }, {}] });
+  assert.deepEqual(jams.map((j) => [j.level, j.delay]), [[3, 240], [2, 900], [4, 0]]); assert.deepEqual(readJams(null), []);
+  const line = [at(0, 0), at(0, 1000)]; assert.deepEqual(jamsOn(line, jams).map((j) => j.level), [3, 4], "not the other side"); assert.deepEqual(jamsOn([at(0, 400), at(0, 1000)], jams).map((j) => j.level), [4], "not what is behind");
+  assert.deepEqual(paint(line, new Roads(), new Roads(jams)).map((p) => p.level), [0, 3, 0, 4, 0]);
 });

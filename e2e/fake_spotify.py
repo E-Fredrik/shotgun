@@ -2,7 +2,8 @@
 
 python3 e2e/fake_spotify.py [port]      then start a debug build with SPOTIFY_BASE=http://127.0.0.1:<port>
 POST /test/<mode> switches behaviour: ok, asleep, idle, computer, busy, premium, expired, down
-It also answers like the traffic service of TomTom: any key with "good" in it works.
+It also answers like the traffic service of TomTom: any key with "good" in it works, in mode firstout only those with "two" in it.
+With "bands" in the key all roads go straight and change their speed every 290 m, so that a route gets several colours.
 GET  /test/log lists the player calls received, so tests can check what the app really sent.
 """
 import base64, hashlib, json, struct, sys, time, zlib
@@ -16,7 +17,9 @@ def reset(mode="ok"):
     S.update(mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0)
 reset()
 
-def tile():
+def works(key): return 200 if "good" in key and not (S["mode"] == "firstout" and "two" not in key) else 429 if "good" in key else 403
+
+def tile(name, bands):
     """A TomTom flow tile (Mapbox Vector Tile): four roads side by side, from flowing to standing, and a closed one."""
     def num(n):
         out = b""
@@ -26,12 +29,18 @@ def tile():
     zig = lambda n: num(n * 2 if n >= 0 else -n * 2 - 1)
     levels = [1.0, 0.6, 0.3, 0.1]
     roads = b""
-    for k in range(80):
+    if bands:
+        # Roads everywhere in all four directions, their speed changes every tenth line. Every route finds its own among them.
+        for k in range(80):
+            x = 40 + k * 50
+            for a, b, dx, dy in ((x, 0, 0, 4095), (x, 4095, 0, -4095), (0, x, 4095, 0), (4095, x, -4095, 0)):
+                roads += part(2, part(2, num(0) + num(k // 10 % 4)) + num(3 << 3) + num(2) + part(4, num(9) + zig(a) + zig(b) + num(1 << 3 | 2) + zig(dx) + zig(dy)))
+    for k in range(0 if bands else 80):
         x = 40 + k * 50
         roads += part(2, part(2, num(0) + num(k % 4)) + num(3 << 3) + num(2) + part(4, num(9) + zig(x) + zig(100) + num(2 << 3 | 2) + zig(10) + zig(1900) + zig(-10) + zig(1900)))
     roads += part(2, part(2, num(1) + num(4)) + num(3 << 3) + num(2) + part(4, num(9) + zig(5) + zig(5) + num(1 << 3 | 2) + zig(90) + zig(0)))
     values = b"".join(part(4, num(3 << 3 | 1) + struct.pack("<d", v)) for v in levels) + part(4, num(7 << 3) + num(1))
-    return part(3, num(15 << 3) + num(2) + part(1, b"Traffic flow") + roads + part(3, b"traffic_level") + part(3, b"road_closure") + values + num(5 << 3) + num(4096))
+    return part(3, num(15 << 3) + num(2) + part(1, b"Traffic flow") + roads + part(3, name) + part(3, b"road_closure") + values + num(5 << 3) + num(4096))
 
 def png(seed):
     # Playlist covers can be any photo: one is wide, one is tall.
@@ -71,12 +80,23 @@ class H(BaseHTTPRequestHandler):
         if u.path.startswith("/art/"): return self.out(200, png(u.path), "image/png")
         if S["mode"] == "down": return self.connection.close()
         if u.path == "/traffic/services/5/incidentDetails":
-            if "good" not in q["key"]: return self.out(403, {})
+            if works(q["key"]) != 200: return self.out(works(q["key"]), {})
             west, south, east, north = map(float, q["bbox"].split(",")); x, y = (west + east) / 2, (south + north) / 2
             jam = lambda kind, size, delay, line: {"type": "Feature", "properties": {"iconCategory": kind, "magnitudeOfDelay": size, "delay": delay}, "geometry": {"type": "LineString", "coordinates": line}}
             return self.out(200, {"incidents": [jam(6, 3, 420, [[x - .004, y + .002], [x + .004, y + .002]]), jam(6, 1, 60, [[x + .001, y - .003], [x + .001, y + .003]]), jam(8, 4, None, [[x - .003, y - .002], [x + .003, y - .002]])]})
+        if u.path.endswith(("/sitemap-news.xml", "/rss.xml")):
+            from datetime import datetime, timedelta, timezone
+            row = lambda n, old, title: f"<url><loc>https://news.test/{n}</loc><news:news><news:publication_date>{(datetime.now(timezone.utc) - timedelta(minutes=old)).isoformat(timespec='seconds')}</news:publication_date><news:title>{title}</news:title></news:news></url>"
+            rows = [row(1, 12, "Pohon Tumbang di Surabaya Barat, Lalu Lintas Macet Panjang hingga Dua Kilometer"), row(2, 3, "Banjir Rendam Jalan di Bandung"), row(3, 600, "Kecelakaan di Surabaya Pagi Tadi"), row(4, 1, "Pasar Murah di Surabaya")] if u.path == "/news/sitemap-news.xml" or (u.path == "/late/sitemap-news.xml" and S["mode"] == "latenews") else []
+            return self.out(200, f'<?xml version="1.0"?><urlset xmlns="a" xmlns:news="b">{"".join(rows)}</urlset>'.encode(), "text/xml")
+        if u.path == "/v7/flow":
+            if "good" not in q["apiKey"]: return self.out(401, {})
+            west, south, east, north = map(float, q["in"].removeprefix("bbox:").split(",")); x, y = (west + east) / 2, (south + north) / 2
+            road = lambda speed, dy, sure=.9, **more: {"location": {"length": 2200, "shape": {"links": [{"points": [{"lat": y + dy, "lng": x - .01}, {"lat": y + dy, "lng": x + .01}]}]}}, "currentFlow": {"speed": speed, "freeFlow": 10, "jamFactor": 10 - speed, "confidence": sure, **more}}
+            return self.out(200, {"results": [road(9, .001), road(6, .002), road(3, -.001), road(1, -.002), road(10, .003, .5), road(0, -.003, traversability="closed")]})
+        if u.path.startswith("/maps/orbis/"): return self.out(200, tile(b"relative_speed", "bands" in q["key"]), "application/x-protobuf") if works(q["key"]) == 200 else self.out(401 if works(q["key"]) == 403 else 429, {})
         if u.path.startswith("/traffic/map/4/tile/flow/relative/") and u.path.endswith(".pbf"):
-            return self.out(200, tile(), "application/x-protobuf") if "good" in q["key"] else self.out(403, {})
+            return self.out(200, tile(b"traffic_level", "bands" in q["key"]), "application/x-protobuf") if works(q["key"]) == 200 else self.out(works(q["key"]), {})
         if u.path == "/authorize":
             back = q["redirect_uri"]
             assert q["code_challenge_method"] == "S256" and (back == "shotgun-login://callback" or back.startswith("http://127.0.0.1:")), q

@@ -124,6 +124,93 @@ export class Tracker {
   }
 }
 
+/** How slow a road is: 0 flows, 1 slow, 2 jam, 3 standing, 4 closed. speed: compared to the empty road. */
+export const slowness = (speed, closed) => (closed ? 4 : speed >= 0.8 ? 0 : speed >= 0.5 ? 1 : speed >= 0.25 ? 2 : 3);
+
+/** Measured roads, sorted into squares of about 55 m. Their points run the way the cars drive: the two sides of a road are two
+    lines in opposite order, so a jam on the other side is not taken for one on this side. Mirrors RouteTraffic.swift. */
+export class Roads {
+  #cells = new Map();
+  constructor(lines = []) {
+    const size = 0.0005;
+    for (const { level, points } of lines) for (let i = 1; i < points.length; i++) {
+      const [a, b] = [points[i - 1], points[i]], steps = Math.max(1, Math.ceil(Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])) / size * 2));
+      const piece = { a, b, level, dir: bearing(a, b) };
+      for (let s = 0, last; s <= steps; s++) {
+        const key = `${Math.floor((a[0] + (b[0] - a[0]) * s / steps) / size)},${Math.floor((a[1] + (b[1] - a[1]) * s / steps) / size)}`;
+        if (key === last) continue;
+        last = key;
+        this.#cells.get(key)?.push(piece) ?? this.#cells.set(key, [piece]);
+      }
+    }
+  }
+  get empty() { return !this.#cells.size; }
+  /** The level of the nearest road in this direction, -1 when there is none. */
+  at(spot, dir) {
+    const x = Math.floor(spot[0] / 0.0005), y = Math.floor(spot[1] / 0.0005), kx = 111195 * Math.cos(spot[1] * R), ky = 111195;
+    let best = -1, bestOff = 18;
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const p of this.#cells.get(`${x + i},${y + j}`) ?? []) {
+      if (Math.abs((p.dir - dir + 540) % 360 - 180) >= 40) continue;
+      const ax = (p.a[0] - spot[0]) * kx, ay = (p.a[1] - spot[1]) * ky, dx = (p.b[0] - p.a[0]) * kx, dy = (p.b[1] - p.a[1]) * ky;
+      const t = Math.min(1, Math.max(0, -(ax * dx + ay * dy) / Math.max(dx * dx + dy * dy, 1e-9))), off = Math.hypot(ax + t * dx, ay + t * dy);
+      if (off < bestOff) { best = p.level; bestOff = off; }
+    }
+    return best;
+  }
+}
+
+/** Cuts the route where the traffic on it changes: [{ level, line }]. Measured from the end, so nothing jumps while the car drives. */
+/** jams: reported ones. Where a flowing road and a jam both fit, the worse one counts. */
+export function paint(line, roads, jams = new Roads()) {
+  if (line.length < 2 || (roads.empty && jams.empty)) return [{ level: 0, line }];
+  const gap = 15, left = new Array(line.length).fill(0);
+  for (let i = line.length - 2; i >= 0; i--) left[i] = left[i + 1] + metres(line[i], line[i + 1]);
+  const spots = [];
+  for (let n = 0, i = line.length - 1; n * gap <= left[0]; n++) {
+    while (i > 1 && left[i - 1] < n * gap) i--;
+    const [a, b] = [line[i - 1], line[i]], t = Math.min(1, (n * gap - left[i]) / Math.max(1e-9, left[i - 1] - left[i]));
+    const spot = [b[0] + t * (a[0] - b[0]), b[1] + t * (a[1] - b[1])], dir = bearing(a, b);
+    spots.push(Math.max(roads.at(spot, dir), jams.at(spot, dir)));
+  }
+  // In a bend or on a crossing no road fits for a moment. The same colour on both sides goes on through it.
+  for (let n = 0; n < spots.length; n++) if (spots[n] < 0) {
+    let end = n;
+    while (end < spots.length && spots[end] < 0) end++;
+    if (n && end < spots.length && end - n <= 4 && spots[n - 1] === spots[end]) spots.fill(spots[end], n, end);
+    n = end;
+  }
+  const level = (m) => Math.max(0, spots[Math.min(spots.length - 1, Math.max(0, Math.round(m / gap)))]);
+  const out = [];
+  let here = left[0], part = { level: level(here), line: [line[0]] };
+  for (let i = 1; i < line.length; i++) {
+    // Colours change halfway between two spots.
+    for (let n = Math.ceil(here / gap - 0.5) - 1; (n + 0.5) * gap > left[i] && n >= 0; n--) {
+      const m = (n + 0.5) * gap, next = level(n * gap);
+      if (m >= here || next === part.level) continue;
+      const [a, b] = [line[i - 1], line[i]], t = (left[i - 1] - m) / Math.max(1e-9, left[i - 1] - left[i]), cut = [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])];
+      part.line.push(cut); out.push(part);
+      part = { level: next, line: [cut] };
+    }
+    here = left[i];
+    part.line.push(line[i]);
+  }
+  out.push(part);
+  return out;
+}
+
+/** TomTom's list of jams and closed roads: [{ level, delay, points }]. Single points say nothing about a road. */
+export function readJams(reply) {
+  return (reply?.incidents ?? []).flatMap(({ geometry: g, properties: p }) => {
+    const level = p?.iconCategory === 8 ? 4 : [0, 1, 2, 3][p?.magnitudeOfDelay] || 0;
+    return g?.type === "LineString" && g.coordinates.length > 1 && level ? [{ level, delay: p.delay ?? 0, points: g.coordinates }] : [];
+  });
+}
+/** The reported jams that lie on this line, in its direction. */
+export function jamsOn(line, jams) {
+  const own = new Roads([{ level: 0, points: line }]);
+  return jams.filter(({ points }) => { const i = Math.max(1, Math.floor(points.length / 2)); return own.at(points[i], bearing(points[i - 1], points[i])) === 0; });
+}
+
 const sideOf = (m = "") => (m.includes("left") ? "left" : m.includes("right") ? "right" : "");
 const nth = (n) => ["", "1st", "2nd", "3rd"][n] || `${n}th`;
 
