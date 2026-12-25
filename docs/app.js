@@ -1,7 +1,8 @@
 import * as maplibregl from "./vendor/maplibre-gl.mjs";
-import { Announcer, Roads, Tracker, dialable, distance, duration, googlePlace, jamsOn, metres, paint, readJams, readWeather, sky, slowness } from "./nav.js";
+import { Announcer, Glide, Roads, Tracker, dialable, distance, duration, googlePlace, jamsOn, metres, paint, readJams, readWeather, sky, slowness } from "./nav.js";
 import { mapStyle } from "./mapstyle.js";
-import { logOut, spotifyLoggedIn, startMusic } from "./music.js";
+import { canSkip, logOut, openLibrary, skipSong, spotifyLoggedIn, startMusic } from "./music.js";
+import { library } from "./library.js";
 import { findKind, findPlaces, rankPlaces } from "./places.js";
 import { $, el, ico, round, setIcon, store, toast } from "./ui.js";
 
@@ -129,7 +130,7 @@ function start() {
   countJams();
   // The player comes back right under the finger that pressed Go. A double tap must not open Music.
   $("#playing").inert = true; setTimeout(() => ($("#playing").inert = false), 700);
-  if (here) follow();
+  if (here) { follow(); glideOn(); }
   keepAwake();
 }
 function end() { scale = 0; trip.request++; stopTalking(); set("idle", { place: null, stops: [], routes: [], tracker: null, now: null, rerouting: false }); }
@@ -177,7 +178,7 @@ async function reroute(now = false) {
   Object.assign(trip, { routes, chosen: 0, off: 0 });
   trip.tracker = track();
   announcer = new Announcer();
-  draw(); follow(); aim();
+  follow(); glideOn(); draw(); aim();
 }
 
 // ---------- Voice ----------
@@ -200,12 +201,12 @@ if ("geolocation" in navigator) {
     denied = false;
     speed = Math.max(0, p.coords.speed ?? 0);
     const heading = Number.isFinite(p.coords.heading) && speed > 1 ? p.coords.heading : null;
-    here = { at, accuracy: p.coords.accuracy, heading, when: Date.now(), standing: p.coords.speed != null && p.coords.speed < 1 };
+    here = { at, accuracy: p.coords.accuracy, heading, told: p.coords.speed ?? null, when: Date.now(), standing: p.coords.speed != null && p.coords.speed < 1 };
     if (heading != null) course = heading;
     here.kmh = Math.round(3.6 * (p.coords.speed ?? pace(before, here)));
-    if (!before && trip.phase === "idle") { renderTrip(); map.jumpTo({ center: at, zoom: settings.google ? 14 : 15, padding: room() }); }
+    if (!before && trip.phase === "idle") { renderTrip(); map.jumpTo({ center: at, zoom: settings.google ? 15 : 16, padding: room() }); }
     if (!before) { loadJams(); watchWeather(); }
-    follow(); draw(); aim(false); showSpeed();
+    follow(); glideOn(); draw(); aim(false); showSpeed();
   }, (e) => { if (e.code === 1) { denied = true; here = null; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
 } else denied = true;
 
@@ -306,13 +307,18 @@ map.on("style.load", () => {
     map.addLayer({ id, type: "line", source: id, layout: smooth, paint: { "line-color": color, "line-width": wide(width) }, ...(id === "route" ? { filter: ["!=", ["get", "level"], 4] } : {}) }, labels);
   }
   // A closed part of the route is a dashed line.
-  map.addLayer({ id: "shut", type: "line", source: "route", filter: ["==", ["get", "level"], 4], paint: { "line-color": "#fff", "line-width": wide(6), "line-dasharray": [0.5, 1.5] } }, labels);
+  const shut = { type: "line", filter: ["==", ["get", "level"], 4], paint: { "line-color": "#fff", "line-width": wide(6), "line-dasharray": [0.5, 1.5] } };
+  map.addLayer({ id: "shut", source: "route", ...shut }, labels);
+  map.addSource("near", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({ id: "near-edge", type: "line", source: "near", layout: { "line-join": "round" }, paint: { "line-color": "#0a4fae", "line-width": wide(12) } }, labels);
+  map.addLayer({ id: "near", type: "line", source: "near", layout: smooth, paint: { "line-color": map.getPaintProperty("route", "line-color"), "line-width": wide(8.5) }, filter: ["!=", ["get", "level"], 4] }, labels);
+  map.addLayer({ id: "near-shut", source: "near", ...shut }, labels);
   showTraffic();
   dressGoogle();
   draw();
 });
 // A finger on the map stops the following until the driver asks for it again.
-for (const e of ["dragstart", "rotatestart", "pitchstart", "zoomstart"]) map.on(e, (x) => { if (x.originalEvent) { following = false; $("#centre").hidden = false; } });
+for (const e of ["dragstart", "rotatestart", "pitchstart", "zoomstart"]) map.on(e, (x) => { if (x.originalEvent) { following = false; movedAt = Date.now(); $("#centre").hidden = false; } });
 $("#centre").onclick = () => { following = true; aim(); };
 $("#traffic").onclick = askTraffic;
 // On the dashboard a tap on the map opens Maps. Dragging and pinching move the map there too.
@@ -326,7 +332,7 @@ for (const [i, b] of document.querySelectorAll("#zoom button").entries()) b.oncl
 };
 // On the way, a map that was moved goes back to the car by itself.
 map.on("moveend", (e) => { $("#map").dataset.zoom = map.getZoom().toFixed(2); if (e.originalEvent) movedAt = Date.now(); });
-setInterval(() => { if (!following && trip.phase === "driving" && Date.now() - movedAt > 15000) { following = true; aim(); } }, 1000);
+setInterval(() => { if (!following && !holding && trip.phase === "driving" && Date.now() - movedAt > 15000) { following = true; aim(); } }, 1000);
 
 // ---------- Traffic ----------
 // Live traffic is not free without an account anywhere. TomTom needs only an email address, HERE also a payment card.
@@ -346,9 +352,9 @@ function trafficTiles() {
 /** Under the route: that takes the colours of its own traffic. HERE only sends pictures, so with HERE the route stays blue. */
 function showTraffic(before = map.getLayer("other") ? "other" : firstLabel()) {
   const on = hasTraffic() && settings.traffic !== false, tiles = on ? trafficTiles() : {};
+  showChoice();
   // On Google's map only the line of the route takes our colours. The roads are loaded for it, but not drawn.
   if (settings.google) for (const id in tiles) if (tiles[id].type !== "vector") delete tiles[id];
-  for (const b of document.querySelectorAll("[aria-label=Traffic]")) b.setAttribute("aria-pressed", on);
   $("#here").hidden = !(on && !settings.google && hereWorks());
   $("#here").textContent = `© ${new Date().getFullYear()} HERE `;
   for (const id of ["flow", "incidents"]) {
@@ -416,8 +422,10 @@ map.on("error", (e) => {
   // A browser may hide why HERE refused, so it can also be the connection. Keep the key.
   else if (here && navigator.onLine && !hereWarned) { hereWarned = true; toast("HERE's traffic did not load. Check the key in Settings."); }
 });
+/** Google's picture of the route brings its own traffic, also without a key. */
+const googleTraffic = () => settings.google && trip.phase === "preview";
 function askTraffic(change = false) {
-  if (hasTraffic() && change !== true) { settings.traffic = settings.traffic === false; save(); showTraffic(); loadJams(); return; }
+  if ((hasTraffic() || googleTraffic()) && change !== true) { settings.traffic = settings.traffic === false; save(); showTraffic(); loadJams(); return; }
   const centre = map.getCenter();
   form("Live traffic", (close) => {
     const entry = (name, id) => {
@@ -443,16 +451,18 @@ function askTraffic(change = false) {
 }
 
 const NONE = [];
-const me = new maplibregl.Marker({ element: el(".me") }), goal = new maplibregl.Marker({ color: "#e5352d" });
-const carMark = new maplibregl.Marker({ element: el(".pin", {}, ico("drive")), rotationAlignment: "map", pitchAlignment: "viewport" });
-const roadSign = new maplibregl.Marker({ element: el(".road"), anchor: "top" });
+const me = new maplibregl.Marker({ element: el(".me"), subpixelPositioning: true }), goal = new maplibregl.Marker({ color: "#e5352d", subpixelPositioning: true });
+const carMark = new maplibregl.Marker({ element: el(".pin", {}, ico("drive")), rotationAlignment: "map", pitchAlignment: "viewport", subpixelPositioning: true });
+const roadSign = new maplibregl.Marker({ element: el(".road"), anchor: "top", subpixelPositioning: true });
 let stopMarks = [], markedStops = NONE;
-let ahead = { tracker: null, along: 0, line: NONE };
-/** The chosen route. On the way only what is still to come: the road behind the car disappears. */
+let ahead = { tracker: null, joint: 0, line: NONE };
+/** The chosen route. On the way only what is still to come, from beyond every place the car can be drawn at before the next position.
+    The piece from the car to there is drawn in every frame, so no road sticks out behind it. */
 function roadAhead() {
   const t = trip.tracker;
   if (trip.phase !== "driving" || !t) return trip.routes[trip.chosen]?.geometry.coordinates ?? NONE;
-  if (ahead.tracker !== t || Math.abs(ahead.along - t.along) > 2) ahead = { tracker: t, along: t.along, line: t.ahead() };
+  const least = t.along + Math.max(speed, 20) * 1.5 + 8;
+  if (ahead.tracker !== t || ahead.joint < least || ahead.joint > least + 30) ahead = { tracker: t, joint: least + 12, line: t.ahead(least + 12) };
   return ahead.line;
 }
 function draw() {
@@ -465,10 +475,11 @@ function draw() {
       source.shown = route; source.roads = roads; source.jams = jamRoads; map.getSource("other").shown = other;
     }
   }
+  drawNear();
   if (markedStops !== trip.stops) {
     markedStops = trip.stops;
     stopMarks.forEach((m) => m.remove());
-    stopMarks = trip.stops.map((s) => new maplibregl.Marker({ element: el(".stop-mark") }).setLngLat(s.at).addTo(map));
+    stopMarks = trip.stops.map((s) => new maplibregl.Marker({ element: el(".stop-mark"), subpixelPositioning: true }).setLngLat(s.at).addTo(map));
   }
   trip.place ? goal.setLngLat(trip.place.at).addTo(map) : goal.remove();
   const driving = trip.phase === "driving";
@@ -477,8 +488,58 @@ function draw() {
   if (road && spot) { roadSign.getElement().textContent = road; roadSign.setLngLat(spot).addTo(map); } else roadSign.remove();
   if (!spot) { me.remove(); carMark.remove(); return; }
   (driving ? me : carMark).remove();
-  (driving ? carMark.setRotation(course) : me).setLngLat(spot).addTo(map);
+  (driving ? carMark.setRotation(glide.course) : me).setLngLat(glide.at ?? spot).addTo(map);
+  roll();
 }
+function drawNear() {
+  const source = map.getSource("near"), t = trip.phase === "driving" ? trip.tracker : null;
+  if (!source || (!t && !source.shown)) return;
+  const line = t ? t.ahead(glide.driven ?? t.along, ahead.joint) : NONE;
+  source.shown = line.length > 1;
+  source.setData({ type: "FeatureCollection", features: source.shown ? (trip.walk ? [{ level: 0, line }] : paint(line, roads, jamRoads)).map((p) => ({ type: "Feature", properties: { level: p.level }, geometry: { type: "LineString", coordinates: p.line } })) : [] });
+}
+/** Between two positions the car drives on in every frame, and the map with it. */
+const glide = new Glide();
+let rolling = 0, holding = null, view = null, space = null;
+const seconds = () => performance.now() / 1000;
+function glideOn() {
+  const p = trip.phase === "driving" && trip.now?.off < 40 ? trip.now : null;
+  glide.fix({ at: p?.point ?? here.at, tracker: p && trip.tracker, along: trip.tracker?.along, speed: here.told, course }, seconds());
+}
+function roll() { rolling ||= requestAnimationFrame(frame); }
+function frame() {
+  rolling = 0;
+  const now = seconds(), dt = Math.min(0.1, now - (frame.last ?? now));
+  frame.last = now;
+  if (!["dash", "drive"].includes(body.dataset.page)) return;
+  glide.frame(now);
+  if (!glide.at) return;
+  const driving = trip.phase === "driving";
+  (driving ? carMark.setRotation(glide.course) : me).setLngLat(glide.at);
+  drawNear();
+  if (roadSign.getElement().isConnected) roadSign.setLngLat(glide.at);
+  const settled = !driving || !following || holding || steer(dt);
+  if (!glide.resting || !settled) roll(); else frame.last = undefined;
+}
+/** Moves the map with the car. What still differs from the wanted view shrinks a little in every frame. True when nothing is left. */
+function steer(dt) {
+  const google = settings.google, pad = space, free = $("#mapcard").clientHeight - pad.top - pad.bottom, c = map.getCenter(), was = map.getPadding();
+  view ??= { off: [c.lng - glide.at[0], c.lat - glide.at[1]], bearing: map.getBearing(), pitch: map.getPitch(), zoom: map.getZoom(), pad: { top: was.top ?? 0, bottom: was.bottom ?? 0, left: was.left ?? 0, right: was.right ?? 0 } };
+  // The car sits low on the map, so more of the road ahead is visible.
+  const want = google ? { bearing: 0, pitch: 0, zoom: 15.2 + scale, pad } : { bearing: glide.course, pitch: 50, zoom: 17.8 - Math.min(2, speed / 15) + scale, pad: { ...pad, top: pad.top + free * 0.22 } };
+  const near = 1 - Math.exp(-dt / 0.3), to = (a, b, n = near) => a + (b - a) * n, turn = (want.bearing - view.bearing + 540) % 360 - 180;
+  view.off = view.off.map((v) => to(v, 0)); view.bearing += turn * near; view.pitch = to(view.pitch, want.pitch); view.zoom = to(view.zoom, want.zoom);
+  for (const side in view.pad) view.pad[side] = to(view.pad[side], want.pad[side]);
+  map.jumpTo({ center: [glide.at[0] + view.off[0], glide.at[1] + view.off[1]], bearing: view.bearing, pitch: view.pitch, zoom: view.zoom, padding: view.pad });
+  return Math.abs(view.zoom - want.zoom) < 0.002 && Math.abs(turn) < 0.2 && Math.abs(view.pitch - want.pitch) < 0.1 && Math.hypot(...view.off) < 1e-6 && Object.keys(view.pad).every((side) => Math.abs(view.pad[side] - want.pad[side]) < 0.5);
+}
+// Under a finger the map waits. A tap lets it go on, a drag stops the following. Seen here and not only by the map, which
+// notices a drag in its next picture: on a slow phone a quick one is over by then.
+const stopFollowing = () => { if (following && trip.phase === "driving") { following = false; movedAt = Date.now(); $("#centre").hidden = false; } };
+$("#map").addEventListener("pointerdown", (e) => { holding = [e.clientX, e.clientY]; }, { capture: true, passive: true });
+$("#map").addEventListener("wheel", stopFollowing, { capture: true, passive: true });
+window.addEventListener("pointermove", (e) => { if (holding && Math.hypot(e.clientX - holding[0], e.clientY - holding[1]) > 6) stopFollowing(); }, { capture: true, passive: true });
+for (const e of ["pointerup", "pointercancel"]) window.addEventListener(e, () => { if (holding) { holding = null; view = null; roll(); } }, true);
 /** The part of the map that nothing covers. The car and the route stay inside it. */
 function room() {
   const box = (q) => $(q).getBoundingClientRect(), bar = $("#trip").hidden ? null : box("#trip"), m = box("#mapcard");
@@ -490,17 +551,17 @@ function room() {
 function aim(moved = true) {
   if (!following) return;
   $("#centre").hidden = true;
-  const pad = room(), h = $("#mapcard").clientHeight;
+  const pad = room();
   if (trip.phase === "driving" && here) {
-    // The car sits low on the map, so more of the road ahead is visible.
-    const free = h - pad.top - pad.bottom;
-    map.easeTo({ center: trip.now?.off < 40 ? trip.now.point : here.at, ...(settings.google ? { bearing: 0, pitch: 0, zoom: 14.5 + scale } : { bearing: course, pitch: 50, zoom: 17.2 - Math.min(2, speed / 15) + scale }), padding: settings.google ? pad : { ...pad, top: pad.top + free * 0.22 }, duration: 1000, easing: (t) => t });
+    space = pad;
+    if (moved) view = null;
+    roll();
   } else if (trip.phase === "preview" && moved) {
     const box = new maplibregl.LngLatBounds();
     trip.routes.forEach((r) => r.geometry.coordinates.forEach((c) => box.extend(c)));
     map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });
     map.fitBounds(box, { padding: Object.fromEntries(Object.entries(pad).map(([k, v]) => [k, v + 30])), bearing: 0, pitch: 0, duration: 700 });
-  } else if (here && ["idle", "arrived"].includes(trip.phase)) map.easeTo({ center: here.at, bearing: 0, pitch: 0, padding: pad, ...(moved ? { zoom: settings.google ? 14 : 15 } : {}), duration: 600 });
+  } else if (here && ["idle", "arrived"].includes(trip.phase)) map.easeTo({ center: here.at, bearing: 0, pitch: 0, padding: pad, ...(moved ? { zoom: settings.google ? 15 : 16 } : {}), duration: 600 });
 }
 new ResizeObserver(() => { map.resize(); aim(); }).observe($("#mapcard"));
 // The plan grows and shrinks over the full-screen map.
@@ -512,7 +573,7 @@ new ResizeObserver(() => { if (body.dataset.page === "drive") aim(); }).observe(
 // Before its edge comes near, the next one loads behind it.
 const pictures = $("#google"), choice = $("#choice");
 let picture = null, coming = null, old = null;
-const OURS = ["other", "edge", "route", "shut", "flow"];
+const OURS = ["other", "edge", "route", "shut", "near-edge", "near", "near-shut", "flow"];
 function useGoogle(on) {
   if (settings.google === on) return;
   settings.google = on; save(); scale = 0;
@@ -570,7 +631,8 @@ function followGoogle() {
 map.on("render", followGoogle);
 /** While a route is chosen: Google's own route, with the traffic of now on it. */
 function showChoice() {
-  const on = settings.google && trip.phase === "preview" && here, src = on ? `https://maps.google.com/maps?saddr=${[...here.at].reverse().map((n) => n.toFixed(6))}&daddr=${[...trip.stops, trip.place].map((p) => [...p.at].reverse().map((n) => n.toFixed(6))).join("+to:")}&dirflg=${trip.walk ? "w" : "d"}&layer=t&output=embed` : "";
+  const on = settings.google && trip.phase === "preview" && here, src = on ? `https://maps.google.com/maps?saddr=${[...here.at].reverse().map((n) => n.toFixed(6))}&daddr=${[...trip.stops, trip.place].map((p) => [...p.at].reverse().map((n) => n.toFixed(6))).join("+to:")}&dirflg=${trip.walk ? "w" : "d"}${settings.traffic === false ? "" : "&layer=t"}&output=embed` : "";
+  $("#traffic").setAttribute("aria-pressed", settings.traffic !== false && (hasTraffic() || !!on));
   if (choice.dataset.src === src) return;
   choice.dataset.src = src; choice.hidden = !on; choice.classList.remove("ready");
   choice.replaceChildren(...(on ? [el("iframe", { title: "Google's route with traffic", src, onload: () => setTimeout(() => choice.dataset.src === src && choice.classList.add("ready"), 900) })] : []));
@@ -816,7 +878,7 @@ const ownButtons = Object.fromEntries(Object.entries(OWN).map(([n, p]) => [n, $(
 const side = () => settings.side ?? [...Object.keys(OWN), ...(settings.sidebar ?? [])];
 const APPS = [
   { name: "Maps", icon: "drive", colors: "#5aa1ff,#1a66d8", run: () => go("drive"), when: () => !inSide("Maps") }, { name: "Music", icon: "music", colors: "#fb5c74,#e01f35", run: () => go("music"), when: () => !inSide("Music") }, { name: "Phone", icon: "phone", colors: "#6be27a,#1f9e3a", run: () => go("calls"), when: () => !inSide("Phone") },
-  { name: "Spotify", icon: "music", colors: "#3ccf6b,#128a3f", link: "https://open.spotify.com/" }, { name: "Apple Music", icon: "music", colors: "#fb5c74,#e01f35", link: "music://" },
+  { name: "Spotify", icon: "music", colors: "#3ccf6b,#128a3f", run: () => { go("music"); openLibrary(); } }, { name: "Apple Music", icon: "music", colors: "#fb5c74,#e01f35", link: "music://" },
   { name: "SoundCloud", icon: "music", colors: "#ff8a3c,#ff5500", link: "soundcloud://" }, { name: "Google Maps", icon: "pin", colors: "#5aa1ff,#1a66d8", link: "https://maps.google.com/" }, { name: "Waze", icon: "car", colors: "#3cc3e8,#0b84b0", link: "https://waze.com/ul" },
   { name: "Save parking", icon: "park", colors: "#5aa1ff,#0a5fe0", run: saveParking },
   { name: "Find my car", icon: "car", colors: "#ff9f45,#e0620a", run: findCar, when: () => store.get("car") },
@@ -931,7 +993,7 @@ const turnPage = (step) => { if (["dash", "apps"].includes(body.dataset.page)) t
 
 stage.addEventListener("pointerdown", (e) => {
   turn?.end?.();
-  pull = (body.dataset.page === "apps" || (body.dataset.page === "dash" && e.target.closest("#plan, #playing"))) && e.isPrimary ? { x: e.clientX, y: e.clientY, dx: 0, on: false, speed: 0, at: e.timeStamp, last: e.clientX } : null;
+  pull = (body.dataset.page === "apps" || (body.dataset.page === "dash" && e.target.closest("#plan, #playing"))) && e.isPrimary ? { x: e.clientX, y: e.clientY, dx: 0, on: false, speed: 0, at: e.timeStamp, last: e.clientX, song: !!e.target.closest("#playing") && canSkip() } : null;
 });
 stage.addEventListener("pointermove", (e) => {
   if (!pull) return;
@@ -948,10 +1010,28 @@ stage.addEventListener("pointermove", (e) => {
   }
   pull.dx = dx;
   if (calm.matches || !dx) return;
+  if (pull.song) return void moveSong(dx);
   const step = dx < 0 ? 1 : -1;
   if (pull.turn?.step !== step) { if (pull.turn) clear(pull.turn); pull.turn = beside(step, nextTo(step)); }
   shift(pull.turn, dx);
 });
+/** With music a swipe on the player changes the song: it follows the finger, leaves on that side, and the other one comes in from the
+    opposite side. */
+let songTurn = 0;
+function moveSong(dx, time = 0) {
+  const card = $("#playing"), song = $(".open", card), wide = card.clientWidth;
+  if (!time) songTurn++;
+  song.style.transition = time ? `transform ${time}ms cubic-bezier(.22,1,.36,1), opacity ${time}ms` : "none";
+  song.style.transform = dx ? `translate3d(${dx}px,0,0)` : ""; song.style.opacity = dx ? Math.max(0, 1 - Math.abs(dx) / wide * 1.1) : "";
+  if (!dx && time) setTimeout(() => { if (!song.style.transform) song.style.transition = ""; }, time);
+}
+async function changeSong(step) {
+  const mine = ++songTurn, wide = $("#playing").clientWidth;
+  if (!calm.matches) moveSong(-step * wide, 170);
+  await skipSong(step);
+  if (mine !== songTurn || calm.matches) return;
+  moveSong(step * wide); $("#playing .open").getBoundingClientRect(); moveSong(0, 420);
+}
 function letGo(e) {
   const p = pull;
   pull = null;
@@ -959,7 +1039,8 @@ function letGo(e) {
   pulledAt = Date.now();
   // A quick flick counts for where it would have ended.
   const fresh = e.timeStamp - p.at < 80, aim = p.dx + (fresh ? p.speed * 180 : 0);
-  const there = e.type === "pointerup" && Math.abs(p.dx) > 24 && aim * p.dx > 0 && Math.abs(aim) > innerWidth * 0.18;
+  const there = e.type === "pointerup" && Math.abs(p.dx) > 24 && aim * p.dx > 0 && Math.abs(aim) > (p.song ? $("#playing").clientWidth : innerWidth) * 0.18;
+  if (p.song) return void (there && Math.abs(p.dx) > 30 ? changeSong(p.dx < 0 ? 1 : -1) : moveSong(0, 350));
   if (p.turn) finish(p.turn, there);
   else if (there) { const step = p.dx < 0 ? 1 : -1; turnTo(nextTo(step), step); }
 }
@@ -1003,4 +1084,20 @@ setInterval(() => { const quiet = (Date.now() - untouched) / MINUTE, busy = trip
 for (const e of ["pointerdown", "keydown"]) document.addEventListener(e, () => { untouched = Date.now(); body.dataset.rest = ""; }, true);
 
 save(); go("dash"); renderTrip(); renderCalls(); renderSidebar();
-startMusic(() => go("music"));
+startMusic(() => go("music"), library);
+
+// ---------- Buttons ----------
+// They sink in under the finger and spring back. A quick tap is over within a picture or two, so it stays down long enough to be seen.
+// Large ones sink in by as many points as small ones, not by as much of their size.
+let pressed = null;
+const release = () => { const b = pressed; pressed = null; if (b) setTimeout(() => { if (pressed?.at !== b.at) b.at.classList.remove("down"); }, Math.max(0, 130 - (Date.now() - b.since))); };
+document.addEventListener("pointerdown", (e) => {
+  release();
+  const at = e.target.closest?.("button, a.big, a.soft, a.tile, .icons > *");
+  if (!at || at.disabled) return;
+  at.style.setProperty("--in", Math.max(0.86, 1 - 9 / Math.max(1, at.offsetWidth)));
+  at.classList.add("down"); pressed = { at, since: Date.now() };
+}, true);
+for (const e of ["pointerup", "pointercancel"]) document.addEventListener(e, release, true);
+// The start of a drag is no press any more.
+document.addEventListener("pointermove", () => { if (pull?.on) release(); });

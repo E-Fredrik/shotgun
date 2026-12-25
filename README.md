@@ -19,6 +19,10 @@ The name is the front passenger seat: the one who handles the map and the music.
 - **Map and turns.** Search, pick a route, add stops, keep favourites, press Go. The next turn stays on screen on every page. New route when you leave the road. Spoken turns that lower the music for a moment.
 - **Google Maps in one tap.** On the iPhone, **Go with Google** starts the trip inside Shotgun on Google's live map. The star menu still opens the Google Maps app with the same place, and so does the web version's Google Maps button. No API key, no Google account setup.
 - **Google when Apple does not know the place.** Search Google Maps inside Shotgun, tap a place, and drive there on Shotgun's own map. One tap puts Google's live map with the traffic on your route under Shotgun's own cards. With a free TomTom or HERE key, colours are on Shotgun's map too. With your own Google key, the Google side becomes Google's real navigation.
+- **Your whole Spotify.** Playlists, liked songs, albums, artists, the queue and search, without leaving Shotgun. Swipe a song to the right to queue it, tap the heart to like it, also the one playing now. Whoever was logged in before logs in once more.
+- **Swipe the player.** To the left is the next song, to the right the previous one.
+- **Parking saved by itself.** The iPhone app learns your car's Bluetooth on the first drive and saves the spot when it disconnects, also with another app in front. Shotgun has to be opened once during the drive.
+- **The car glides.** Your position comes once a second. In between the car drives on along the road, and the map moves with it.
 - **Weather.** The dashboard's map shows the weather where you are, now and for the next hour with the chance of rain, from [Open-Meteo](https://open-meteo.com/) without a key.
 - **Road news.** Fresh headlines from Suara Surabaya and Antara about jams, crashes and floods near you or on your route push the map aside for 15 seconds and are read aloud while you drive (iPhone app).
 - **Made for the car.** Siri's "Drive home with Shotgun", a guide to open it by itself when the car's Bluetooth connects, the parking spot saved when it disconnects, and a speed badge that turns red above your limit.
@@ -54,6 +58,8 @@ You need a Mac with Xcode 26 or newer and an iPhone on iOS 26 or newer.
 With a free Apple account the app stops opening after 7 days. Run it from Xcode again to renew it.
 
 ## Live traffic
+
+The button with the traffic light turns the colours on and off, on the dashboard and in Maps, on both maps. Blue means on.
 
 Web version: tap the traffic button, it opens Google Maps with live traffic where you are. iPhone app: tap the Google icon on the map. Neither needs any setup.
 

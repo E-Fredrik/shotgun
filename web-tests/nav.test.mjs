@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { Announcer, Roads, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, jamsOn, metres, paint, readJams, readWeather, sky, slowness, spoken } from "../docs/nav.js";
+import { Glide, Announcer, Roads, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, jamsOn, metres, paint, readJams, readWeather, sky, slowness, spoken } from "../docs/nav.js";
 
 const at = (e, n) => [112.63 + e / (111195 * Math.cos(-7.28 * Math.PI / 180)), -7.28 + n / 111195];
 const step = (type, modifier, d, name = "", more = {}) => ({ distance: d, name, driving_side: "left", maneuver: { type, modifier, ...more } });
@@ -25,6 +25,7 @@ test("the road behind the car is gone from the line", () => {
   assert.equal(t.ahead().length, 4, "nothing driven yet");
   t.update(at(3, 100)); assert.ok(Math.abs(t.ahead()[0][1] - at(0, 100)[1]) < 1e-6); assert.equal(t.ahead().length, 4);
   t.update(at(100, 500)); assert.equal(t.ahead().length, 3); assert.deepEqual(t.ahead().slice(1), [at(300, 500), at(300, 700)]);
+  assert.deepEqual(t.ahead(450, 550).map((p) => p.map((n) => n.toFixed(6))), [at(0, 450), at(0, 500), at(50, 500)].map((p) => p.map((n) => n.toFixed(6))), "a part of it"); assert.deepEqual(t.ahead(60, 50), []);
   t.update(at(300, 700)); assert.ok(t.ahead().length < 2);
 });
 test("leaving the road shows, and a road used twice does not jump ahead", () => {
@@ -153,4 +154,34 @@ test("weather: now and the worst of the coming hour", () => {
   for (const bad of [null, {}, { error: true }, { current: reply.current }, { ...reply, current: null }, { ...reply, hourly: { ...reply.hourly, temperature_2m: [] } }, { ...reply, current: { ...reply.current, temperature_2m: "<b>" } }]) assert.equal(readWeather(bad, now), null);
   assert.deepEqual([0, 2, 3, 45, 51, 61, 65, 71, 80, 82, 95].map((code) => sky({ code, day: true })[1]), ["sun", "sunny", "cloud", "fog", "drizzle", "rain", "heavy", "snow", "rain", "heavy", "storm"]);
   assert.deepEqual([0, 2].map((code) => sky({ code, day: false })[1]), ["moon", "moony"]);
+});
+
+test("the car glides: steady between positions, no hop when they are wrong or late", () => {
+  const point = (d) => at(0, d), route = { length: 5000, pointAt: point, heading: () => 0 };
+  /** Drives with 60 pictures a second. Gives the steps of the car in metres, forward positive. */
+  const drive = (fixes, seconds, more = {}) => {
+    const g = new Glide(), steps = []; let next = 0, before = null;
+    for (let f = 0; f <= seconds * 60; f++) {
+      const now = 100 + f / 60;
+      while (next < fixes.length && fixes[next][0] <= f / 60) { const [, along, speed = null] = fixes[next++]; g.fix({ at: point(along), tracker: route, along, speed, course: 0, ...more }, now); }
+      g.frame(now); const d = Math.sign(g.at[1] - point(0)[1]) * metres(point(0), g.at);
+      if (before != null) steps.push(d - before); before = d;
+    }
+    return { steps, end: before, g };
+  };
+  // 14 m/s, every position up to 4 m wrong and up to 0.25 s late.
+  const noise = [0, 3, -4, 2, 4, -3, 1, -2, 3, 0, -4, 4], fixes = (speed) => noise.map((e, i) => [i + (i % 3) * 0.12, 14 * (i + (i % 3) * 0.12) + e, speed]);
+  for (const more of [{}, { tracker: null }]) for (const speed of [14, null]) {
+    const { steps } = drive(fixes(speed), 11.5, more), late = steps.slice(120), usual = 14 / 60;
+    assert.ok(Math.min(...late) > (speed && !("tracker" in more) ? 0 : -0.06), `never still or backwards: ${Math.min(...late)}`); assert.ok(Math.max(...late) < usual * 2.5, `no hop: ${Math.max(...late)}`);
+  }
+  // It stops where the car stands, and rests.
+  const stop = drive([[0, 0, 14], [1, 14, 14], [2, 26, 6], [3, 28, 0], [4, 28, 0]], 9); assert.ok(Math.abs(stop.end - 28) < 0.5, `${stop.end}`); assert.ok(stop.g.resting); assert.ok(Math.min(...stop.steps) > -0.05);
+  // A tunnel: it drives on for a moment, then waits.
+  const lost = drive([[0, 0, 14], [1, 14, 14], [2, 28, 14]], 10); assert.ok(lost.end > 28 && lost.end < 28 + 14 * 1.5 + 1, `${lost.end}`); assert.ok(lost.g.resting);
+  // Another route starts from where the car is drawn, a far position is taken at once.
+  const g = new Glide(); g.fix({ at: at(20, 0), course: 90, speed: 0 }, 0); for (let t = 0; t < 1; t += 1 / 60) g.frame(t); g.fix({ at: at(0, 0), tracker: route, along: 0, speed: 0, course: 0 }, 1); g.frame(1.016); assert.ok(metres(g.at, at(20, 0)) < 2); for (let t = 1.03; t < 6; t += 1 / 60) g.frame(t); assert.ok(metres(g.at, at(0, 0)) < 0.5);
+  g.fix({ at: at(0, 4000), tracker: route, along: 4000, speed: 0, course: 0 }, 6); g.frame(6.016); assert.ok(metres(g.at, at(0, 4000)) < 1);
+  // It turns the short way: from 350 to 10 degrees over north.
+  const c = new Glide(); c.fix({ at: at(0, 0), course: 350, speed: 0 }, 0); c.frame(0); c.fix({ at: at(0, 0), course: 10, speed: 0 }, 1); for (let t = 1; t < 3; t += 1 / 60) { c.frame(t); assert.ok(c.course >= 349 || c.course <= 11, `${c.course}`); } assert.ok(Math.abs(c.course - 10) < 1);
 });

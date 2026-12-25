@@ -84,15 +84,16 @@ export class Tracker {
     };
   }
 
-  heading() {
-    const from = Math.min(this.along, Math.max(0, this.length - 20));
+  heading(along = this.along) {
+    const from = Math.min(along, Math.max(0, this.length - 20));
     return bearing(this.pointAt(from), this.pointAt(from + 20));
   }
 
-  /** The part of the route that is still to come, from the car on. */
-  ahead() {
-    const next = this.at.findIndex((x) => x > this.along);
-    return next < 0 ? [] : [this.pointAt(this.along), ...this.points.slice(next)];
+  /** The part of the route that is still to come, from the car on. Or another part. */
+  ahead(from = this.along, to = Infinity) {
+    const next = this.at.findIndex((x) => x > from), end = this.at.findIndex((x) => x >= to);
+    if (next < 0 || from >= to) return [];
+    return end < 0 ? [this.pointAt(from), ...this.points.slice(next)] : [this.pointAt(from), ...this.points.slice(next, end), this.pointAt(to)];
   }
 
   pointAt(d) {
@@ -123,6 +124,64 @@ export class Tracker {
     return best;
   }
 }
+
+/** Where to draw the car between two positions. They come about once a second and are a few metres wrong, so the car drives on by
+    itself, along the road when there is a route, and small errors are worked off without a hop. Times in seconds. Mirrors Glide.swift. */
+export class Glide {
+  at = null; course = 0; resting = true;
+  #aim = null; #last = 0; #along = 0; #off = [0, 0]; #route = null;
+
+  /** A new position. tracker and along: on the route. speed: null when the phone does not tell. */
+  fix({ at, tracker = null, along = 0, speed = null, course }, now) {
+    const old = this.#aim, gap = old ? now - old.when : 0, told = speed != null;
+    // Measured from two positions that are both a little wrong, so half of the speed before counts too.
+    if (!told) speed = gap > 0 && gap < 5 ? ((tracker && old.tracker === tracker ? Math.max(0, along - old.along) : metres(old.at, at)) / gap + old.speed) / (old.speed ? 2 : 1) : 0;
+    // Drives on for longer than the usual pause, then waits: in a tunnel nobody knows. A guessed speed holds less long.
+    this.#aim = { at, tracker, along, course, speed: Math.min(speed, 70), when: now, reach: told ? 1.5 : Math.min(1.5, gap * 1.3) };
+    if (this.resting) this.#last = now;
+    this.resting = false;
+  }
+
+  /** How far along its road the car is drawn, null beside it. */
+  get driven() { return this.#aim?.tracker ? this.#along : null; }
+
+  /** The next picture. */
+  frame(now) {
+    const aim = this.#aim;
+    if (!aim) return;
+    const dt = Math.max(0, now - this.#last), age = Math.max(0, now - aim.when), ahead = aim.speed * Math.min(age, aim.reach), step = age < aim.reach ? aim.speed * dt : 0;
+    const near = 1 - Math.exp(-dt / 0.6), first = !this.at || dt > 1;
+    this.#last = now;
+    let goal, course = aim.course;
+    if (aim.tracker) {
+      const t = aim.tracker, want = Math.min(t.length, aim.along + ahead);
+      goal = t.pointAt(want);
+      const fresh = this.#route !== t, far = !first && metres(this.at, goal) > 300;
+      if (first || far || fresh || Math.abs(want - this.#along) > 300) this.#along = want;
+      else {
+        const next = this.#along + step + (want - this.#along) * near;
+        // A car does not drive backwards because of a wrong guess: it slows down, or waits, almost.
+        this.#along = want < this.#along && want > this.#along - 30 ? Math.max(next, this.#along + (step ? step * 0.2 : -2 * dt)) : next;
+      }
+      const p = t.pointAt(this.#along);
+      // From beside the road, or from another road, it moves over.
+      if (first || far) this.#off = [0, 0]; else if (fresh) this.#off = [this.at[0] - p[0], this.at[1] - p[1]];
+      this.#off = this.#off.map((v) => v * (1 - near));
+      this.at = [p[0] + this.#off[0], p[1] + this.#off[1]];
+      course = t.heading(this.#along);
+    } else {
+      goal = walk(aim.at, ahead, aim.course);
+      if (first || metres(this.at, goal) > 300) this.at = goal;
+      else { const p = walk(this.at, step, aim.course); this.at = [p[0] + (goal[0] - p[0]) * near, p[1] + (goal[1] - p[1]) * near]; }
+    }
+    this.#route = aim.tracker;
+    const turn = (course - this.course + 540) % 360 - 180;
+    this.course = (this.course + turn * (first ? 1 : 1 - Math.exp(-dt / 0.25)) + 360) % 360;
+    this.resting = age >= aim.reach && metres(this.at, goal) < 0.2 && Math.abs(turn) < 0.5;
+  }
+}
+/** The spot this many metres further in this direction. */
+const walk = ([lon, lat], far, course) => [lon + far * Math.sin(course * R) / (111195 * Math.cos(lat * R)), lat + far * Math.cos(course * R) / 111195];
 
 /** How slow a road is: 0 flows, 1 slow, 2 jam, 3 standing, 4 closed. speed: compared to the empty road. */
 export const slowness = (speed, closed) => (closed ? 4 : speed >= 0.8 ? 0 : speed >= 0.5 ? 1 : speed >= 0.25 ? 2 : 3);

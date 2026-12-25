@@ -19,7 +19,7 @@ createServer(async (q, a) => {
   try {
     let data = await readFile(root + "docs/" + file);
     // The page's security policy only allows the real Spotify. The music test may talk to the fake one.
-    if (file === "index.html" && url.searchParams.has("spotify")) data = data.toString().replaceAll("https://api.spotify.com", `https://api.spotify.com http://127.0.0.1:${FAKE}`).replace("img-src", `img-src http://127.0.0.1:${FAKE}`);
+    if (file === "index.html" && url.searchParams.has("spotify")) { const fake = url.searchParams.get("spotify"); data = data.toString().replaceAll("https://api.spotify.com", `https://api.spotify.com ${fake}`).replace("img-src", `img-src ${fake}`); }
     a.writeHead(200, { "Content-Type": TYPES[file.split(".").pop()] ?? "text/plain" }).end(data);
   } catch { a.writeHead(404).end(); }
 }).listen(PORT, "127.0.0.1");
@@ -215,10 +215,31 @@ const tests = {
     await button(page, "Traffic").tap(); await wait(1500); const off = await seen(); assert.ok(off.blue > 40 && off.slow < 12, `switched off it is blue again: ${JSON.stringify(off)}`);
     await done();
   },
+  async "smooth: the car glides between two positions"() {
+    const { ctx, page, shot, done } = await open(); let road;
+    page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });
+    await wait(2500); await pick(page, "-7.2752, 112.6420"); await button(page, "Go").waitFor(); await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1500);
+    /** Drives with one position a second, like a phone, and notes in every frame where the car stands and where the flag is, seen from the car. */
+    const drive = async (from, seconds) => {
+      const notes = page.evaluate((ms) => new Promise((ready) => { const out = [], end = performance.now() + ms, mid = (q) => { const m = new DOMMatrix(getComputedStyle(document.querySelector(q)).transform); return [m.e, m.f]; };
+        const look = () => { const car = mid(".maplibregl-marker.pin"), flag = mid(".maplibregl-marker:not(.pin, .road, .me, .stop-mark)"); out.push([car[0], car[1], flag[0] - car[0], flag[1] - car[1], performance.now()]); performance.now() < end ? requestAnimationFrame(look) : ready(out); }; look(); }), seconds * 1000);
+      let at = from; for (let n = 0; n < seconds; n++) { at = from + n * 3; await ctx.setGeolocation({ longitude: road[at][0], latitude: road[at][1], accuracy: 5 }); await wait(1000); }
+      return [at, (await notes).slice(90)];
+    };
+    /** The largest step of one frame, against the usual one, and how many frames stood still. */
+    const judge = (list, i, j) => { // A picture that comes late, on a busy computer, makes a longer step at the same speed.
+      const late = (n) => Math.max(1, (list[n + 1][4] - list[n][4]) / 16.7), steps = list.slice(1).map((p, n) => Math.hypot(p[i] - list[n][i], p[j] - list[n][j]) / late(n)), sorted = [...steps].sort((a, b) => a - b); return { frames: steps.length, slowest: Math.round(Math.max(...steps.map((_, n) => late(n))) * 16.7), way: +steps.reduce((a, b) => a + b, 0).toFixed(1), usual: +sorted[sorted.length >> 1].toFixed(2), largest: +sorted.at(-1).toFixed(2), still: +(steps.filter((s) => s < 0.01).length / steps.length).toFixed(2) }; };
+    await button(page, "Show Google Maps").tap(); await wait(2500); let [at, notes] = await drive(6, 9); const flag = judge(notes, 2, 3), car = judge(notes, 0, 1); console.log("following: the map", flag, "the car", car);
+    await page.mouse.move(640, 220); await page.mouse.down(); for (let i = 1; i <= 12; i++) { await page.mouse.move(640 - i * 2, 220); await wait(110); } assert.ok(await button(page, "Centre the map on me").isVisible(), "it does not go back under the finger"); await page.mouse.up(); await button(page, "Centre the map on me").waitFor();
+    [at, notes] = await drive(at + 3, 8); const alone = judge(notes, 0, 1); console.log("map held still: the car", alone); await shot("smooth");
+    assert.ok(flag.still < 0.1 && flag.largest < flag.usual * 6, `the map glides: ${JSON.stringify(flag)}`); assert.ok(car.largest < 3, `the car stays in its place on the screen: ${JSON.stringify(car)}`);
+    assert.ok(alone.way > 20 && alone.still < 0.1 && alone.largest < 5, `the car glides: ${JSON.stringify(alone)}`);
+    await done();
+  },
   async "google: its map under our route, together under the finger"() {
     const { ctx, page, shot, done } = await open(); await wait(2500); const frames = page.locator("#google iframe");
     await button(page, "Show Google Maps").tap(); await page.waitForFunction(() => document.querySelector("#google iframe")?.style.opacity === "1"); await wait(1500); await shot("google-dash"); await fits(page, "google on the dashboard");
-    assert.match(await frames.first().getAttribute("src"), /^https:\/\/maps\.google\.com\/maps\?ll=-7\.28\d+,112\.63\d+&z=15&output=embed$/);
+    assert.match(await frames.first().getAttribute("src"), /^https:\/\/maps\.google\.com\/maps\?ll=-7\.28\d+,112\.63\d+&z=16&output=embed$/);
     await button(page, "Open Maps").tap(); await wait(2500); await shot("google-maps"); await fits(page, "google maps");
     /** Where our own dot stands in Google's picture: it must be the spot the dot stands on, at any moment. */
     const off = () => page.evaluate(() => { const f = [...document.querySelectorAll("#google iframe")].find((e) => e.style.opacity === "1"), r = f.getBoundingClientRect(), [lat, lng, z] = f.src.match(/ll=([-\d.]+),([-\d.]+)&z=(\d+)/).slice(1).map(Number), size = 256 * 2 ** z * r.width / parseFloat(f.style.width);
@@ -305,6 +326,24 @@ const tests = {
     assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "true"); await button(page, "Traffic").tap(); assert.equal(await button(page, "Traffic").getAttribute("aria-pressed"), "false");
     await page.evaluate(() => localStorage.setItem("shotgun.tomtom", '"bad-key-0123456789"')); await button(page, "Traffic").tap(); await page.getByText("did not accept that key").waitFor(); assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), null);
     await done();
+  },
+  async "traffic: one button on the dashboard and in Maps, on both maps"() {
+    for (const landscape of [true, false]) {
+      const { ctx, page, shot, done } = await open({ landscape }), name = landscape ? "wide" : "upright", on = () => button(page, "Traffic").getAttribute("aria-pressed"); await tomtom(page);
+      await wait(1500); assert.equal(await on(), "false", "nothing to show without a key"); await button(page, "Traffic").tap(); await page.getByLabel("TomTom key", { exact: true }).waitFor(); await button(page, "Close").tap();
+      await page.evaluate(() => localStorage.setItem("shotgun.tomtom", '"good-bands-0123456789"')); await page.reload(); await wait(3500);
+      for (const google of [false, true]) {
+        if (google) { await button(page, "Show Google Maps").tap(); await wait(1500); }
+        await fits(page, `${name} dashboard`); assert.equal(await on(), "true"); await shot(`traffic-button-${name}-${google ? "google" : "own"}`);
+        await button(page, "Traffic").tap(); assert.equal(await on(), "false"); assert.equal(await onPage(page), "dash", "it does not open Maps");
+        await button(page, "Open Maps").tap(); await wait(1200); await fits(page, `${name} maps`); assert.equal(await on(), "false", "the same in Maps"); await shot(`traffic-button-${name}-${google ? "google" : "own"}-maps`);
+        await button(page, "Traffic").dblclick(); assert.equal(await on(), "false", "twice is as before"); await button(page, "Traffic").tap(); assert.equal(await on(), "true"); await button(page, "Dashboard").tap(); await wait(900);
+      }
+      // Google's own colours on the choice of the route go too, and it is remembered.
+      await pick(page, "-7.2752, 112.6420"); await button(page, "Go with Google").waitFor(); const src = () => page.locator("#choice iframe").getAttribute("src"); assert.match(await src(), /layer=t/); await button(page, "Traffic").tap(); await wait(300); assert.doesNotMatch(await src(), /layer=t/);
+      await button(page, "Go with Google").tap(); await page.locator("#turn").waitFor(); await wait(1500); await ctx.setGeolocation({ ...START, latitude: START.latitude + 1e-4 }); await page.mouse.move(landscape ? 640 : 200, landscape ? 200 : 420); await page.mouse.down(); for (let i = 1; i < 8; i++) { await page.mouse.move((landscape ? 640 : 200) + i * 4, landscape ? 200 : 420); await wait(16); } await page.mouse.up(); await button(page, "Centre the map on me").waitFor();
+      await fits(page, `${name} driving, moved`); await shot(`traffic-button-${name}-driving`); await page.reload(); await wait(2500); assert.equal(await on(), "false", "remembered"); await done();
+    }
   },
   async "traffic from HERE: key, limit, refused"() {
     const { page, shot, done } = await open();
@@ -411,7 +450,7 @@ const tests = {
   async "sidebar and swiping"() {
     const { page, shot, done } = await open();
     await wait(2500); assert.match(await page.locator("#speed b").textContent(), /^(0|--)$/);
-    const on = () => page.evaluate(() => document.body.dataset.page), link = (n) => page.locator("#apps").getByRole("link", { name: n, exact: true });
+    const on = () => page.evaluate(() => document.body.dataset.page), link = (n) => page.locator("#apps").getByRole("link", { name: n, exact: true }), icon = (n) => page.locator("#apps").getByRole("button", { name: n, exact: true });
     const still = () => page.waitForFunction(() => !document.body.classList.contains("turning"));
     for (const dx of [200, -200]) { await swipe(page, dx); assert.equal(await on(), "apps", "both directions open the apps"); await button(page, "Dashboard").tap(); await still(); assert.equal(await on(), "dash"); }
     // Both pages move together under the finger, and let go it runs on from there without a jump back.
@@ -423,9 +462,9 @@ const tests = {
     assert.ok(track.length > 5 && track.every((x, i) => !i || x <= track[i - 1] + 1), `never backwards: ${track.map(Math.round)}`); assert.equal(await on(), "apps"); await button(page, "Dashboard").tap(); await still();
     assert.equal(await page.locator("#apps").count(), 1, "nothing is left behind");
     await swipe(page, 30); assert.equal(await on(), "dash", "a small move is no swipe");
-    await swipe(page, -200); await link("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
+    await swipe(page, -200); await icon("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
     await swipe(page, -200); await link("Podcasts").waitFor(); await shot("apps-2"); await fits(page, "apps 2");
-    await swipe(page, -200); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 200); await link("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
+    await swipe(page, -200); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 200); await icon("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
     await page.keyboard.press("ArrowRight"); await still(); await page.keyboard.press("ArrowRight"); await still(); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
     const row = (n) => page.locator("#form").getByRole("button", { name: n, exact: true });
     for (const n of ["Spotify", "Save parking", "Waze", "WhatsApp"]) await row(n).tap(); await shot("sidebar-edit"); await fits(page, "edit sidebar"); await button(page, "Close").tap();
@@ -470,8 +509,24 @@ const tests = {
     await key("Play").tap(); await key("Pause").waitFor();
     await key("Next song").tap(); await music.getByText("A Very Long Song Title").waitFor(); await shot("music-long"); await fits(page, "long title");
     await key("Shuffle").tap(); await page.waitForFunction(() => document.querySelector(".shuffle").getAttribute("aria-pressed") === "true");
-    await key("Playlists").tap(); await key("Play Macet").waitFor(); await wait(300); await shot("music-playlists"); await fits(page, "playlists"); await key("Now Playing").tap(); await key("Playlists").tap(); await key("Play Macet").tap(); await key("Pause").waitFor(); await wait(400); assert.ok((await fake("log")).some((c) => c[3].context_uri === "spotify:playlist:1"));
+    await key("Library").tap(); await key("Play Macet").waitFor(); await wait(300); await shot("music-playlists"); await fits(page, "playlists"); await key("Now Playing").tap(); await key("Library").tap(); await key("Play Macet").tap(); await key("Pause").waitFor(); await wait(400); assert.ok((await fake("log")).some((c) => c[3].context_uri === "spotify:playlist:1"));
     await button(page, "Dashboard").tap(); await wait(800); await shot("music-card"); await fits(page, "card"); await button(page, "Open music").tap(); await key("Shuffle").waitFor(); await button(page, "Dashboard").tap();
+    // A swipe on the player changes the song and stays on the dashboard, a small one does nothing.
+    const title = () => page.locator("#playing .title").textContent(), sent = async (what) => (await fake("log")).filter((c) => c[1] === "/me/player/" + what).length;
+    const drag = async (dx, look, pause = 12) => { const b = await page.locator("#playing").boundingBox(), x = b.x + b.width / 2, y = b.y + 40; await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) { await page.mouse.move(x + dx * i / 8, y + 1); await wait(pause); } await look?.(); await page.mouse.up(); };
+    const first = await title(), nexts = await sent("next"), all = (await fake("log")).length; for (const dx of [18, -18, 26]) { await drag(dx); await wait(500); if (await onPage(page) !== "dash") { await button(page, "Dashboard").tap(); await wait(700); } } assert.equal((await fake("log")).length, all, "a small move is no swipe");
+    await drag(-150, async () => { assert.ok(await page.locator("#playing .open").evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).m41) < -100, "the song follows the finger"); await shot("music-swipe"); }, 90);
+    await page.waitForFunction((t) => document.querySelector("#playing .title").textContent !== t, first); await wait(700); assert.equal(await sent("next"), nexts + 1, "exactly one song"); assert.equal(await onPage(page), "dash", "neither the music page nor the apps open");
+    assert.deepEqual(await page.locator("#playing .open").evaluate((e) => [getComputedStyle(e).transform, getComputedStyle(e).opacity]), ["none", "1"], "it stands in its place again");
+    await drag(150); await page.waitForFunction((t) => document.querySelector("#playing .title").textContent === t, first); assert.equal(await sent("previous"), 1); await wait(700);
+    await drag(-150); await drag(-150); await wait(2500); assert.equal(await sent("next"), nexts + 3, "two quick ones"); assert.equal(await page.locator("#playing .open").evaluate((e) => getComputedStyle(e).transform), "none"); await shot("music-swiped");
+    // Every button shows the press, also a very short one, and comes back.
+    for (const name of ["Next song", "Pause", "Previous song", "Open Maps", "Home"]) {
+      const b = page.locator(`#page-dash [aria-label="${name}"]:visible, main [aria-label="${name}"]:visible`).first(); if (!await b.count()) continue;
+      const box = await b.boundingBox(); await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.down(); await wait(160);
+      const scale = (e) => new DOMMatrix(getComputedStyle(e.closest(".keys") ? e.querySelector(".ico") : e).transform).a; assert.ok(await b.evaluate(scale) < 0.95, name + " sinks in"); if (name === "Pause") await shot("music-pressed");
+      await page.mouse.move(5, 5); await page.mouse.up(); await wait(700); assert.ok(Math.abs(await b.evaluate(scale) - 1) < 0.01, name + " springs back");
+    }
     await page.setViewportSize({ width: 390, height: 844 }); await wait(800); await shot("music-card-portrait"); await fits(page, "card portrait"); await button(page, "Music").tap(); await wait(500); await shot("music-portrait"); await fits(page, "music portrait");
     await fake("computer"); await page.getByRole("button", { name: /Move to this phone/ }).tap({ timeout: 12000 }); await page.getByRole("button", { name: /Move to this phone/ }).waitFor({ state: "hidden" });
     await fake("asleep"); await key("Pause").tap(); await music.getByRole("link", { name: "Open Spotify" }).waitFor(); await shot("music-asleep"); await wait(7000); assert.ok(await music.getByRole("link", { name: "Open Spotify" }).isVisible());
@@ -484,8 +539,99 @@ const tests = {
     await allApps(page); await button(page, "Settings").tap(); await button(page, "Log out of Spotify").tap(); await wait(4000);
     assert.equal(await page.evaluate(() => localStorage.getItem("shotgun.spotify.refresh")), null, "logged out");
     await page.evaluate((s) => Object.assign(localStorage, s), saved); await page.evaluate((r) => localStorage.setItem("shotgun.spotify.refresh", JSON.stringify(r)), (await fake("refresh")).refresh);
-    await page.reload(); await button(page, "Music").tap(); await key("Playlists").tap(); await key("Play Macet").waitFor(); await key("Now Playing").tap();
+    await page.reload(); await button(page, "Music").tap(); await key("Library").tap(); await key("Play Macet").waitFor(); await key("Now Playing").tap();
     await fake("expired"); await music.getByText("Log in to Spotify again").waitFor({ timeout: 15000 }); await button(page, "Log in").waitFor(); await shot("music-expired");
+    await done();
+  },
+  async "library: everything of Spotify without its app"() {
+    const own = FAKE + 20000, base = `http://127.0.0.1:${own}`; helpers.push(spawn("python3", [root + "e2e/fake_spotify.py", own], { stdio: "ignore" })); await wait(900);
+    const ask = async (what) => (await fetch(`${base}/test/${what}`)).json(), log = async (method, path) => (await ask("log")).filter((c) => c[0] === method && c[1] === path), last = async (path) => (await log("PUT", path)).at(-1);
+    const { page, shot, done } = await open({ query: `?spotify=${base}` }), music = page.locator("#music"), list = page.locator(".lists");
+    const key = (n) => music.getByRole("button", { name: n, exact: true }), tab = (n) => page.locator(".tabs").getByRole("button", { name: n, exact: true }), field = page.getByLabel("Search Spotify", { exact: true });
+    const row = (title) => page.locator(".song", { has: page.getByText(title, { exact: true }) }), rows = () => page.locator(".song").count(), hearted = (b) => b.getAttribute("aria-pressed");
+    const spotify = page.locator("#apps").getByRole("button", { name: "Spotify", exact: true }), asked = []; page.on("request", (r) => asked.push(r.url().replace(base, "")));
+    /** What people hit in here must be large enough, on the screen and not cut off. */
+    const tidy = async (where) => { await wait(450); await fits(page, where); assert.deepEqual(await page.evaluate(() => { const box = document.querySelector(".lists").getBoundingClientRect(); return [...document.querySelectorAll(".lists button, .tabs button")].filter((e) => e.checkVisibility()).map((e) => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width < 44 || r.height < 44 || r.left < box.left - 1 || r.right > box.right + 1).map(([e]) => e.ariaLabel || e.textContent); }), [], where + ": small or cut off"); };
+    const pull = async (title, dx, dy = 0, look) => { const b = await row(title).boundingBox(), x = b.x + 40, y = b.y + b.height / 2; await page.mouse.move(x, y); await page.mouse.down(); for (let i = 1; i <= 8; i++) await page.mouse.move(x + dx * i / 8, y + dy * i / 8); await look?.(); await page.mouse.up(); await wait(500); };
+
+    // Not connected yet: the button leads to where Spotify gets connected.
+    await allApps(page); await spotify.tap(); await page.getByLabel("Client ID").fill("test-client-1"); assert.equal(await onPage(page), "music"); await button(page, "Log in").tap();
+    await music.getByText("Night Drive to Suramadu").waitFor(); assert.ok((await page.evaluate(() => localStorage.getItem("shotgun.spotify.refresh"))));
+
+    // The heart of the song that plays, on both pages.
+    const heart = page.locator(".player .heart"), small = page.locator("#playing .heart"); await wait(700); assert.equal(await hearted(heart), "false"); assert.equal(await heart.getAttribute("aria-label"), "Like"); await heart.tap();
+    await wait(500); assert.deepEqual((await log("PUT", "/me/library")).map((c) => c[2].uris), ["spotify:track:s0"]); assert.equal(await heart.getAttribute("aria-label"), "Remove from Liked Songs"); await shot("library-heart"); await fits(page, "player with a heart");
+    await button(page, "Dashboard").tap(); await wait(800); assert.equal(await hearted(small), "true", "the same on the dashboard"); await fits(page, "card with a heart"); await shot("library-card");
+    await small.dblclick(); await wait(900); assert.equal(await hearted(small), "true", "twice is as before"); assert.equal(await page.evaluate(async (u) => (await (await fetch(u)).json()).at(-1)[0], base + "/test/log"), "PUT", "and the server ends the same"); await small.tap(); await wait(500); assert.equal((await log("DELETE", "/me/library")).at(-1)[2].uris, "spotify:track:s0");
+    await page.setViewportSize({ width: 390, height: 844 }); await wait(700); await fits(page, "card with a heart, upright"); await shot("library-card-upright");
+    const over = () => page.evaluate(() => { const r = (q) => document.querySelector(q).getBoundingClientRect(), h = r("#playing .heart"); return ["#playing .art", "#playing .title", "#playing .sub"].filter((q) => { const o = r(q); return o.left < h.right && o.right > h.left && o.top < h.bottom && o.bottom > h.top; }); });
+    assert.deepEqual(await over(), []); await page.setViewportSize({ width: 844, height: 390 }); await wait(500); assert.deepEqual(await over(), []); await page.setViewportSize({ width: 740, height: 330 }); await wait(500); assert.deepEqual(await over(), [], "low screen"); await shot("library-card-low"); await page.setViewportSize({ width: 844, height: 390 });
+
+    // Playlists, and the songs in one. Only the tab on screen is loaded.
+    await allApps(page); await spotify.tap(); await key("Play Macet").waitFor(); assert.ok(!page.context().pages()[1], "no other page opens"); assert.ok(!asked.some((u) => /me\/(albums|following|tracks)/.test(u)), "nothing is loaded that nobody sees"); await tidy("playlists"); await shot("library-playlists");
+    await key("Macet").dblclick(); await wait(900); await row("Song p0").waitFor(); assert.ok(!await last("/me/player/play"), "the second tap of a double tap plays nothing"); assert.equal(await rows(), 61, "a missing song is left out"); await tidy("a playlist"); await shot("library-playlist");
+    assert.equal(await row("My own file").getByRole("button").count(), 1, "a file has no heart and no queue");
+    await row("Song p2").getByRole("button", { name: "Song p2, Somebody" }).tap(); await wait(900); assert.deepEqual((await last("/me/player/play"))[3], { context_uri: "spotify:playlist:1", offset: { uri: "spotify:track:p2" } }); assert.ok(await row("Song p2").isVisible(), "it stays on the page"); assert.equal(await row("Song p2").getAttribute("aria-current"), "true");
+    await key("Shuffle play").tap(); await wait(900); assert.equal((await last("/me/player/shuffle"))[2].state, "true"); assert.deepEqual((await last("/me/player/play"))[3], { context_uri: "spotify:playlist:1" });
+    await key("Back").tap(); await key("Galau Malam Minggu").tap(); await music.getByText("Spotify does not let other apps show these songs. You can still play it.").waitFor(); await tidy("a playlist of Spotify"); await shot("library-secret"); await key("Play").tap(); await wait(900); assert.deepEqual((await last("/me/player/play"))[3], { context_uri: "spotify:playlist:2" });
+    // A second playlist while the first one still loads.
+    await key("Back").tap(); let slow = 1500; await page.route(/playlists\/3\/items/, async (r) => { await wait(slow); await r.continue().catch(() => {}); }); await key("Road Trip With Everyone 2026").tap(); await wait(100); await key("Back").tap(); await key("Galau Malam Minggu").tap(); await wait(2000); assert.equal(await rows(), 0, "the late songs stay out"); await key("Back").tap();
+    await key("Play Macet").tap(); await key("Pause").waitFor(); assert.ok(await page.locator(".player").isVisible(), "back to Now Playing"); await key("Library").tap();
+
+    // Liked songs: more come by themselves, a heart goes to the server.
+    await tab("Liked Songs").tap(); await row("Liked Song 0").waitFor(); await wait(400); assert.equal(await rows(), 50); await tidy("liked songs"); await shot("library-liked");
+    for (let n = 0; n < 12 && await rows() < 120; n++) { await list.evaluate((e) => e.scrollTo(0, e.scrollHeight)); await wait(400); } assert.equal(await rows(), 120); assert.equal(new Set(await page.locator(".song b").allTextContents()).size, 120, "none twice"); await shot("library-liked-end");
+    await list.evaluate((e) => e.scrollTo(0, 0)); const third = row("Liked Song 3").locator(".heart"); assert.equal(await hearted(third), "true"); await third.tap(); await wait(400); assert.equal((await log("DELETE", "/me/library")).at(-1)[2].uris, "spotify:track:l3"); assert.equal(await hearted(third), "false"); assert.ok(await row("Liked Song 3").isVisible()); await third.tap(); await wait(400); assert.equal((await log("PUT", "/me/library")).at(-1)[2].uris, "spotify:track:l3");
+    await row("Liked Song 1").locator(".what").tap(); await wait(900); const uris = (await last("/me/player/play"))[3].uris; assert.equal(uris.length, 50); assert.deepEqual([uris[0], uris[49]], ["spotify:track:l1", "spotify:track:l50"]);
+    await key("Shuffle play").tap(); await wait(900); assert.equal((await last("/me/player/play"))[3].uris.length, 50);
+
+    // To the right adds to the queue. A nudge, a slanted or a vertical move and the other direction do not.
+    const plays = (await log("PUT", "/me/player/play")).length, added = async () => (await log("POST", "/me/player/queue")).map((c) => c[2].uri);
+    for (const [dx, dy] of [[25, 0], [45, 0], [30, 80], [0, 90], [-120, 0]]) await pull("Liked Song 0", dx, dy); assert.deepEqual(await added(), []);
+    await pull("Liked Song 0", 130, 4, async () => { assert.ok(await row("Liked Song 0").locator("> div").evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).e) > 50, "the row follows the finger"); await shot("library-swipe"); });
+    await page.getByText("Added to the queue", { exact: true }).waitFor(); await shot("library-added"); assert.deepEqual(await added(), ["spotify:track:l0"]); assert.ok(["none", "matrix(1, 0, 0, 1, 0, 0)"].includes(await row("Liked Song 0").locator("> div").evaluate((e) => getComputedStyle(e).transform)), "it springs back");
+    await row("Liked Song 2").getByRole("button", { name: "Add to queue" }).dblclick(); await wait(1000); assert.deepEqual(await added(), ["spotify:track:l0", "spotify:track:l2"], "a double tap adds it once");
+    await page.emulateMedia({ reducedMotion: "reduce" }); await pull("Liked Song 1", 130, 0, async () => assert.equal(await row("Liked Song 1").locator("> div").evaluate((e) => getComputedStyle(e).transform), "none")); await page.emulateMedia({ reducedMotion: "no-preference" }); assert.equal((await added()).length, 3, "without motion it works too"); assert.equal((await log("PUT", "/me/player/play")).length, plays, "a swipe is no tap");
+
+    // The queue, with hearts. Albums and artists.
+    await tab("Queue").tap(); await row("Song q0").waitFor(); assert.deepEqual((await page.locator(".song b").allTextContents()).slice(0, 4), ["Liked Song 1", "Liked Song 2", "Liked Song 0", "Song q0"]); await wait(500); assert.equal(await hearted(row("Liked Song 2").locator(".heart")), "true"); assert.equal(await hearted(row("Song q0").locator(".heart")), "false"); await row("Song q0").locator(".heart").tap(); await wait(500); assert.equal((await log("PUT", "/me/library")).at(-1)[2].uris, "spotify:track:q0"); await tidy("queue"); await shot("library-queue");
+    await row("Song q0").locator(".what").tap(); await wait(900); assert.deepEqual((await last("/me/player/play"))[3], { uris: ["spotify:track:q0", "spotify:track:q1", "spotify:track:q2"] });
+    await tab("Albums").tap(); await key("Saved Album 1").tap(); await row("Song x0").waitFor(); assert.match(await row("Song x0").locator("img").getAttribute("src"), /art\/a1/, "the cover of the album"); await row("Song x4").locator(".what").tap(); await wait(900); assert.deepEqual((await last("/me/player/play"))[3], { context_uri: "spotify:album:a1", offset: { uri: "spotify:track:x4" } }); await key("Back").tap();
+    await tab("Artists").tap(); await key("Play Followed Artist 2").waitFor(); await tidy("artists"); await shot("library-artists"); await key("Play Followed Artist 2").tap(); await wait(900); assert.deepEqual((await last("/me/player/play"))[3], { context_uri: "spotify:artist:a2" });
+    await button(page, "Dashboard").tap(); await button(page, "Music").tap(); await key("Library").tap(); assert.equal(await tab("Artists").getAttribute("aria-pressed"), "true", "the last tab is kept");
+
+    // Search: the newest words win, special characters arrive as typed.
+    await field.fill("a&b #1 + c"); await row("Song f0").waitFor(); assert.ok(asked.some((u) => u.includes("/v1/search") && u.includes("q=a%26b+%231+%2B+c&"))); for (const h of ["Songs", "Playlists", "Albums", "Artists"]) assert.equal(await list.getByRole("heading", { name: h, exact: true }).count(), 1); await tidy("search"); await shot("library-search");
+    await row("Song f7").locator(".what").tap(); await wait(900); assert.deepEqual((await last("/me/player/play"))[3].uris, ["f7", "f8", "f9"].map((x) => "spotify:track:" + x));
+    await key("Found Playlist").tap(); await row("Song p0").waitFor(); await key("Back").tap(); await row("Song f0").waitFor(); assert.equal(await field.inputValue(), "a&b #1 + c", "back to what was found");
+    await page.route(/\/search\?q=slow/, async (r) => { await wait(2000); await r.continue().catch(() => {}); }); await field.fill("slow"); await wait(600); await field.fill("nothing"); await music.getByText("Nothing found").waitFor(); await shot("library-nothing"); await wait(2200); assert.ok(await music.getByText("Nothing found").isVisible(), "the slow old answer stays out"); assert.equal(await rows(), 0);
+    await field.fill("x".repeat(400)); await wait(700); assert.ok((await field.inputValue()).length <= 250); await field.fill(""); await key("Play Followed Artist 0").waitFor(); assert.equal(await tab("Artists").getAttribute("aria-pressed"), "true", "an empty field goes back to the tab");
+    await field.fill("macet"); await row("Song f0").waitFor(); await tab("Playlists").tap(); assert.equal(await field.inputValue(), ""); await key("Play Macet").waitFor();
+
+    // Upright.
+    await page.setViewportSize({ width: 390, height: 844 }); await wait(500); await tidy("playlists upright"); await shot("library-playlists-upright"); await tab("Liked Songs").tap(); await row("Liked Song 0").waitFor(); await tidy("liked songs upright"); await shot("library-liked-upright"); await pull("Liked Song 5", 130); await page.getByText("Added to the queue", { exact: true }).waitFor(); await shot("library-added-upright"); assert.equal((await added()).at(-1), "spotify:track:l5");
+    await field.fill("love"); await row("Song f0").waitFor(); await tidy("search upright"); await shot("library-search-upright"); await list.evaluate((e) => e.scrollTo(0, e.scrollHeight)); await wait(300); await shot("library-search-upright-end"); await key("Found Album").tap(); await row("Song x0").waitFor(); await tidy("album upright"); await shot("library-album-upright"); await key("Back").tap();
+    await page.evaluate(() => document.querySelectorAll(".heart").length); await key("Now Playing").tap(); await wait(400); await fits(page, "player upright with a heart"); await shot("library-player-upright"); await page.setViewportSize({ width: 844, height: 390 }); await key("Library").tap();
+
+    // No connection, then again.
+    await tab("Playlists").tap(); await page.route(/\/me\/player\/queue/, (r) => r.abort()); await tab("Queue").tap(); await list.getByText("No connection to Spotify").waitFor(); await tidy("trouble"); await shot("library-offline"); await page.unroute(/\/me\/player\/queue/); await key("Try again").tap(); await row("Song q0").waitFor();
+    // Spotify sleeps: the only case that opens its app.
+    await ask("asleep"); await row("Song q0").getByRole("button", { name: "Add to queue" }).tap(); await music.getByRole("link", { name: "Open Spotify" }).waitFor(); await tidy("asleep"); await shot("library-asleep"); await tab("Playlists").tap(); await key("Play Macet").waitFor(); await page.setViewportSize({ width: 390, height: 844 }); await tidy("asleep upright"); await shot("library-asleep-upright"); await page.setViewportSize({ width: 844, height: 390 }); await ask("idle"); await key("Macet").tap(); await row("Song p0").waitFor(); await key("Shuffle play").tap(); await music.getByRole("link", { name: "Open Spotify" }).waitFor({ state: "hidden", timeout: 12000 }); assert.equal((await last("/me/player/play"))[2].device_id, "phone", "an idle Spotify is woken"); assert.equal((await ask("log")).at(-1)[1], "/me/player/shuffle"); await key("Back").tap();
+
+    // Spotify wants a pause: tapping on does not ask it again.
+    await ask("busy"); await tab("Queue").tap(); await list.getByText("slow down").waitFor(); const before = asked.length; for (let n = 0; n < 4; n++) await key("Try again").tap(); assert.equal(asked.length, before, "no hammering"); await ask("ok"); await wait(5500); await key("Try again").tap(); await row("Song q0").waitFor();
+
+    // A login from before: said by a refusal, and by the permissions in a new token.
+    await ask("oldlogin"); await tab("Albums").tap(); await wait(300); const known = await list.getByText("Saved Album 0").count(); assert.equal(known, 1, "what is here stays");
+    await page.reload(); await button(page, "Music").tap(); await key("Library").tap(); await key("Play Macet").waitFor(); for (const n of ["Liked Songs", "Albums", "Artists"]) { await tab(n).tap(); await list.getByText("Log in once more so Shotgun may read your library").waitFor(); assert.equal(await rows(), 0); } await tidy("old login"); await shot("library-old-login");
+    await tab("Queue").tap(); await row("Song q0").waitFor(); await field.fill("still"); await row("Song f0").waitFor(); assert.ok(!asked.slice(-12).some((u) => /contains/.test(u)), "likes are not asked for"); await row("Song f0").locator(".heart").tap(); await page.locator("#toast").getByText("Log in once more").waitFor();
+    await tab("Albums").tap(); await ask("ok"); await key("Log in").tap(); await music.getByText("Now Playing").or(key("Library")).first().waitFor(); await key("Library").tap(); await tab("Liked Songs").tap(); await row("Liked Song 0").waitFor();
+    // The same from a refusal alone, while the token still says yes.
+    await ask("oldlogin"); await tab("Artists").tap(); await list.getByText("Log in once more").waitFor(); await ask("ok");
+
+    // Logging out while a list loads.
+    await page.reload(); await button(page, "Music").tap(); await key("Library").tap(); await page.route(/\/me\/tracks/, async (r) => { await wait(1500); await r.continue().catch(() => {}); }); await tab("Liked Songs").tap(); await allApps(page); await button(page, "Settings").tap(); await button(page, "Log out of Spotify").tap(); await wait(2000); assert.equal(await page.locator(".song, .list, .heart:visible").count(), 0, "nothing stays");
+    await allApps(page); await spotify.tap(); await button(page, "Log in").waitFor();
     await done();
   },
 };

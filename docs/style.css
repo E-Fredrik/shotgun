@@ -12,8 +12,14 @@ html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
 body { background: #03101a; color: var(--text); font: 500 17px/1.25 -apple-system, system-ui, sans-serif; user-select: none; -webkit-user-select: none; }
 button, input { font: inherit; color: inherit; border: 0; background: none; padding: 0; }
 button, a { touch-action: manipulation; cursor: pointer; color: inherit; }
-button, .big, .soft, .tile, .icons > * { transition: transform .28s cubic-bezier(.2, .9, .3, 1), opacity .15s; }
-button:active, .big:active, .soft:active, a.tile:active, .icons > *:active { transform: scale(.95); opacity: .75; transition-duration: .06s; }
+button, .big, .soft, .tile, .icons > * { transition: transform .4s cubic-bezier(.3, 1.7, .5, 1), opacity .25s; }
+.down { transform: scale(var(--in, .95)); opacity: .7; transition: transform .1s ease-out, opacity .1s; }
+/* Like the keys of the lock screen: the symbol shrinks and a round light comes up behind it. */
+.keys button { position: relative; } .keys .down { transform: none; opacity: 1; }
+.keys button::before { content: ""; position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px; border-radius: 50%; background: #fff; opacity: 0; transform: scale(.6); transition: transform .4s cubic-bezier(.3, 1.4, .5, 1), opacity .35s; }
+.keys .ico { position: relative; transition: transform .4s cubic-bezier(.3, 1.9, .5, 1); }
+.keys .down::before { opacity: .2; transform: none; transition-duration: .1s; } .keys .down .ico { transform: scale(.78); transition: transform .1s ease-out; }
+@media (prefers-reduced-motion: reduce) { .down, .keys .down .ico { transform: none; } }
 button:disabled { opacity: .4; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 .ico { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
@@ -116,7 +122,7 @@ body:not([data-page=dash]) #weather, body:is([data-phase=loading], [data-phase=p
 /* In Maps: the top corner in landscape, above the buttons in portrait. */
 body[data-page=drive] #speed { left: auto; top: auto; right: calc(var(--sr) - 2px); bottom: calc(var(--sb) + 316px); }
 #tools { position: absolute; display: grid; gap: 12px; right: 10px; top: 10px; }
-body[data-page=dash] :is(#traffic, #zoom), body[data-page=drive] #open-map { display: none; }
+body[data-page=dash] #zoom, body[data-page=drive] #open-map { display: none; }
 body[data-page=dash] #tools button { width: 44px; height: 44px; }
 #zoom { display: grid; width: 50px; border-radius: 25px; overflow: hidden; background: var(--bar); box-shadow: var(--shadow); }
 #tools #zoom button { height: 46px; border-radius: 0; background: none; box-shadow: none; }
@@ -153,13 +159,12 @@ body[data-page=drive] #which { flex-direction: column; right: calc(var(--sr) + 6
 body[data-google] .maplibregl-map, body[data-google] .maplibregl-canvas { background: none; }
 #credit-google { position: absolute; left: 0; right: 0; bottom: 2px; font: 500 9.500px/14px system-ui; color: #333; text-align: center; pointer-events: none; }
 body[data-page=drive] #credit-google { left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 6px); }
-body[data-google] #traffic { display: none; }
 /* Google's route brings its own caption. */
 #choice.ready ~ #credit-google { display: none; }
 #trip .facts .jams, #trip .facts .jams small { color: #ff6961 !important; }
 
 /* The player, laid out like the one on the car screen. */
-#playing { padding: 10px 14px 6px; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; min-height: 0; container-type: size; }
+#playing { overflow: hidden; padding: 10px 14px 6px; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; min-height: 0; container-type: size; }
 #playing .open { display: grid; justify-items: center; gap: 3px; margin: auto 0; min-width: 0; width: 100%; text-align: center; min-height: 0; }
 #playing .open > div { min-width: 0; width: 100%; }
 #playing .title { font-size: 18px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
@@ -183,6 +188,9 @@ body[data-page=drive] #trip .facts small { font-size: 14px; font-weight: 500; co
 body[data-page=drive] #tools { top: auto; right: calc(var(--sr) + 2px); bottom: calc(var(--sb) + 26px); }
 body[data-page=drive][data-phase=driving] #tools { bottom: calc(var(--sb) + 96px); }
 body[data-page=drive] #credit { left: var(--sl); right: var(--sr); bottom: calc(var(--sb) - 6px); }
+/* In the top right corner of the card, beside the cover or the title. */
+.heart { display: grid; place-items: center; width: 48px; height: 48px; flex: none; } .heart[aria-pressed=true] .ico { fill: currentColor; }
+#playing { position: relative; } #playing .heart { position: absolute; right: 5px; top: 5px; width: 44px; height: 44px; }
 .keys { display: grid; grid-template-columns: repeat(3, 1fr); }
 .keys button { min-height: 44px; min-width: 46px; display: grid; place-items: center; }
 .keys .ico { width: 32px; height: 32px; }
@@ -191,6 +199,7 @@ body[data-page=drive] #credit { left: var(--sl); right: var(--sr); bottom: calc(
 @container (max-height: 138px) {
   #playing .open { grid-template-columns: auto minmax(0, 1fr); text-align: left; align-items: center; gap: 12px; }
   #playing .art { height: 50px; }
+  #playing .open:has(~ .heart:not([hidden])) { width: calc(100% - 42px); }
 }
 
 #dock { position: fixed; background: var(--dock); -webkit-backdrop-filter: blur(40px) saturate(160%); backdrop-filter: blur(40px) saturate(160%); display: flex; align-items: center; }
@@ -268,14 +277,15 @@ body { --nx: 0px; --ny: 0px; --st: calc(var(--t) + 8px + var(--ny)); --sr: calc(
   body[data-phase=driving]:not([data-page=dash], [data-page=drive]) #toast { top: calc(var(--st) + 64px); }
 }
 
-/* Now Playing: cover, song, progress, keys. The playlists are one tap away, on their own screen. */
+/* Now Playing: cover, song, progress, keys. The library is one tap away, on their own screen. */
 #music > * { height: 100%; }
 .library { display: none; }
-.browsing .library { display: flex; flex-direction: column; gap: 14px; }
+.browsing .library { display: flex; flex-direction: column; gap: 10px; }
 .browsing .player { display: none; }
 .player { display: flex; gap: 34px; align-items: center; }
 .player > .art { height: min(100%, 250px); max-width: 42%; border-radius: 14px; box-shadow: 0 10px 34px rgb(0 0 0 / .4); }
 .player > div { flex: 1; min-width: 0; max-height: 280px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.player .row > div { flex: 1; min-width: 0; }
 .player h2 { font-size: 28px; }
 .player .sub { font-size: 19px; }
 .player .keys .ico { width: 40px; height: 40px; }
@@ -285,9 +295,25 @@ body { --nx: 0px; --ny: 0px; --st: calc(var(--t) + 8px + var(--ny)); --sr: calc(
 .bar i { flex: 1; height: 7px; border-radius: 4px; background: var(--lift); overflow: hidden; }
 .bar i::after { content: ""; display: block; height: 100%; width: var(--at, 0%); background: var(--text); }
 .on.shuffle { background: #fff; color: #000; }
-.lists { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); align-content: start; flex: 1; min-height: 0; }
-.list { display: flex; gap: 14px; align-items: center; padding: 10px; text-align: left; background: var(--lift); border-radius: 16px; font-weight: 600; min-width: 0; }
+.library input, .library h2 { flex: 1; min-width: 0; }
+.ask .why { flex: 1; min-width: 0; } .ask:not(:has(> :not([hidden]))), .library:has(.trouble) .why { display: none; }
+.tabs { display: flex; flex: none; padding: 2px; border-radius: 24px; background: var(--lift); }
+.tabs button { flex: 1 0 auto; min-width: 44px; min-height: 44px; padding: 0 5px; border-radius: 22px; font-size: 15px; font-weight: 600; letter-spacing: -.02em; white-space: nowrap; }
+.tabs [aria-pressed=true] { background: #fff; color: #000; }
+.lists { display: grid; gap: 8px 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); grid-auto-rows: max-content; align-content: start; flex: 1; min-height: 0; overflow-x: hidden; border-radius: 16px; }
+.lists > :is(h3, .song, .tools, .note) { grid-column: 1 / -1; min-width: 0; } .lists h3 { font-size: 19px; padding: 8px 4px 0; }
+.lists .note { display: grid; gap: 14px; justify-items: center; } .note p { max-width: 460px; }
+.tools .soft { flex: 1; display: flex; gap: 8px; align-items: center; justify-content: center; } .tools .ico { width: 20px; height: 20px; }
+.what { display: flex; gap: 12px; align-items: center; flex: 1; min-width: 0; min-height: 52px; text-align: left; }
+.list { display: flex; gap: 8px; align-items: center; padding: 8px 10px; background: var(--lift); border-radius: 16px; font-weight: 600; min-width: 0; }
 .list .art { width: 60px; }
+/* Sideways belongs to the swipe that adds a song to the queue. Its sign comes out behind the row. */
+.song { position: relative; overflow: hidden; border-radius: 14px; touch-action: pan-y; }
+.song > i { position: absolute; inset: 0 auto 0 0; width: 60px; display: grid; place-items: center; opacity: 0; } .song.pulled > i { opacity: .6; } .song.far { background: var(--green); } .song.far > i { opacity: 1; }
+.song > div { display: flex; align-items: center; padding-left: 6px; transition: transform .35s cubic-bezier(.22, 1, .36, 1); } .song.pulled > div { transition: none; }
+.song > div > button:not(.what) { width: 46px; height: 60px; display: grid; place-items: center; flex: none; }
+.song .art { width: 48px; } .song .what { min-height: 60px; } .song .what span { min-width: 0; flex: 1; } .song :is(b, small) { display: block; } .song b { font-weight: 600; }
+.song[aria-current=true] { background: var(--lift); }
 @media (orientation: portrait) {
   .player { flex-direction: column; justify-content: center; gap: 30px; padding: 0 16px; }
   .player > .art { height: auto; width: min(100%, 42dvh); max-width: none; }
@@ -343,6 +369,8 @@ dialog[open] { display: flex; flex-direction: column; gap: 10px; }
   body[data-page=drive] #toast { bottom: calc(var(--sb) + 84px); left: 10px; transform: none; max-width: calc(100vw - 150px); font-size: 15px; }
   body[data-page=music] #toast { bottom: auto; top: var(--st); }
 }
+/* In the library the lists start at the top. */
+body[data-page=music] #stage:has(.browsing) ~ #toast { top: auto; bottom: calc(var(--sb) + 6px); left: calc((100vw + var(--sl) - var(--sr)) / 2); right: auto; transform: translateX(-50%); max-width: min(480px, 86vw); }
 
 .pin { width: 44px; height: 44px; border-radius: 50%; background: #0a7cff; border: 3.500px solid #fff; display: grid; place-items: center; box-shadow: 0 1px 6px rgb(0 0 0 / .4); color: #fff; }
 .pin .ico { width: 26px; height: 26px; }

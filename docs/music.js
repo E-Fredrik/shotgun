@@ -5,16 +5,19 @@ import { $, el, ico, setIcon, store, toast } from "./ui.js";
 const test = ["127.0.0.1", "localhost"].includes(location.hostname) && new URLSearchParams(location.search).get("spotify");
 const ACCOUNTS = test || "https://accounts.spotify.com", API = test ? test + "/v1" : "https://api.spotify.com/v1";
 const REDIRECT = location.origin + location.pathname.replace(/index\.html$/, "");
-const SCOPE = "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative";
+const LIBRARY = ["user-library-read", "user-library-modify", "user-follow-read"];
+const SCOPE = "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative " + LIBRARY.join(" ");
 
-const TEXT = {
+export const TEXT = {
   asleep: "Spotify is not running yet", premium: "Spotify only allows this with Premium", offline: "No connection to Spotify",
   loggedOut: "Log in to Spotify again", busy: "Spotify asked us to slow down. Back soon",
+  old: "Log in once more so Shotgun may read your library", other: "Spotify did not accept that",
 };
 class Problem extends Error { constructor(kind, wait) { super(kind); this.kind = kind; this.wait = wait; } }
 
-const s = { track: null, playing: false, shuffle: false, at: 0, since: 0, lists: [], problem: null, elsewhere: null };
-let access = null, renewing = null, command = 0, timer, openMusic = () => {};
+/** old: the login is from before Shotgun asked for the library. */
+export const s = { track: null, playing: false, shuffle: false, at: 0, since: 0, problem: null, elsewhere: null, old: false };
+let access = null, renewing = null, command = 0, quiet = 0, timer, openMusic = () => {}, library;
 const loggedIn = () => !!store.get("spotify.refresh");
 const position = () => Math.min(s.track?.duration ?? 0, s.at + (s.playing ? (Date.now() - s.since) / 1000 : 0));
 
@@ -29,6 +32,8 @@ async function logIn(id) {
   const challenge = b64(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
   location.assign(`${ACCOUNTS}/authorize?` + new URLSearchParams({ client_id: id, response_type: "code", redirect_uri: REDIRECT, state, scope: SCOPE, code_challenge_method: "S256", code_challenge: challenge }));
 }
+
+export const logInAgain = () => logIn(store.get("spotify.id", ""));
 
 /** Runs once at start: finishes a login when Spotify has just sent us back. */
 async function finishLogin() {
@@ -54,6 +59,7 @@ async function token(form) {
   if (form.refresh_token && store.get("spotify.refresh") !== form.refresh_token) throw new Problem("loggedOut");
   if (t.refresh_token) store.set("spotify.refresh", t.refresh_token);
   access = { token: t.access_token, until: Date.now() + (t.expires_in - 60) * 1000 };
+  s.old = t.scope != null && LIBRARY.some((x) => !t.scope.split(" ").includes(x));
   return access.token;
 }
 
@@ -65,8 +71,10 @@ function validToken() {
   return (renewing ??= token({ grant_type: "refresh_token", refresh_token: refresh, client_id: store.get("spotify.id", "") }).finally(() => (renewing = null)));
 }
 
-async function send(method, path, query, body) {
+export async function send(method, path, query, body) {
   for (const retry of [true, false]) {
+    // Spotify asked for a pause. It counts for every request, also when the driver keeps tapping.
+    if (Date.now() < quiet) throw new Problem("busy", (quiet - Date.now()) / 1000);
     const headers = { Authorization: "Bearer " + (await validToken()) };
     if (method !== "GET") headers["Content-Type"] = "application/json";
     const r = await fetch(API + path + (query ? "?" + new URLSearchParams(query) : ""), { method, headers, body: method === "GET" ? undefined : JSON.stringify(body ?? {}), signal: AbortSignal.timeout(12000) }).catch(() => { throw new Problem("offline"); });
@@ -75,16 +83,18 @@ async function send(method, path, query, body) {
     if (r.status === 401 && retry) { access = null; continue; }
     if (r.status === 401) throw new Problem("loggedOut");
     if (r.status === 403 && json?.error?.reason === "PREMIUM_REQUIRED") throw new Problem("premium");
+    if (r.status === 403 && /^\/me\/(library|tracks|albums|following)/.test(path)) { s.old = true; throw new Problem("old"); }
     if (r.status === 404 && method !== "GET") throw new Problem("asleep");
-    if (r.status === 429) throw new Problem("busy", Number(r.headers.get("Retry-After")) || 30);
+    if (r.status === 404 || (r.status === 403 && path.startsWith("/playlists/"))) throw new Problem("missing");
+    if (r.status === 429) { const wait = Number(r.headers.get("Retry-After")) || 30; quiet = Date.now() + wait * 1000; throw new Problem("busy", wait); }
     throw new Problem("other");
   }
 }
 
-function failed(e) {
+export function failed(e) {
   const kind = e instanceof Problem ? e.kind : "offline";
   if (kind === "loggedOut" && !loggedIn()) return;
-  if (kind === "loggedOut") { store.set("spotify.refresh", null); access = null; Object.assign(s, { track: null, playing: false, lists: [], listsLoaded: false, elsewhere: null }); }
+  if (kind === "loggedOut") { store.set("spotify.refresh", null); access = null; Object.assign(s, { track: null, playing: false, elsewhere: null, old: false }); library.forget(); }
   if (kind === "asleep") s.playing = false;
   s.problem = kind;
   s.problemAt = Date.now();
@@ -101,7 +111,7 @@ async function refresh() {
     Object.assign(s, {
       // Leave time to read it. The next look would wipe it at once.
       problem: s.problem === "premium" && Date.now() - s.problemAt < 6000 ? "premium" : null, playing: !!p.is_playing, shuffle: !!p.shuffle_state, at: (p.progress_ms ?? 0) / 1000, since: Date.now(),
-      track: i && { title: i.name, artist: i.artists?.map((a) => a.name).join(", ") ?? i.show?.name ?? "", art: art?.url, duration: i.duration_ms / 1000 },
+      track: i && { uri: i.uri, title: i.name, artist: i.artists?.map((a) => a.name).join(", ") ?? i.show?.name ?? "", art: art?.url, duration: i.duration_ms / 1000 },
       elsewhere: p.device && p.device.type?.toLowerCase() !== "smartphone" ? p.device.name : null,
     });
     return s.playing ? Math.max(1, Math.min(5, s.track ? s.track.duration - s.at + 0.7 : 5)) : 6;
@@ -111,22 +121,12 @@ async function refresh() {
 async function poll() {
   clearTimeout(timer);
   if (document.hidden || !loggedIn()) return;
-  if (!s.listsLoaded) loadLists();
   const wait = await refresh();
   clearTimeout(timer);
   timer = setTimeout(poll, wait * 1000);
 }
 
-async function loadLists() {
-  try {
-    const { items } = await send("GET", "/me/playlists", { limit: 50 });
-    s.lists = items.filter(Boolean).map((l) => ({ name: l.name, uri: l.uri, art: l.images?.[0]?.url }));
-    s.listsLoaded = true;
-    renderLists();
-  } catch {}
-}
-
-async function run(action) {
+export async function run(action) {
   const mine = ++command;
   render();
   try {
@@ -139,15 +139,22 @@ async function run(action) {
 }
 
 const phone = async () => (await send("GET", "/me/player/devices")).devices.find((d) => d.type?.toLowerCase() === "smartphone" && !d.is_restricted)?.id;
-async function start(body) {
-  try { await send("PUT", "/me/player/play", null, body); }
+/** Spotify can be open but idle: name the phone and it starts. */
+export async function awake(method, path, query, body) {
+  try { return await send(method, path, query, body); }
   catch (e) {
-    if (e.kind !== "asleep") throw e;
-    // Spotify is open but idle: name the phone and it starts.
-    const id = await phone();
+    const id = e.kind === "asleep" && await phone();
     if (!id) throw e;
-    await send("PUT", "/me/player/play", { device_id: id }, body);
+    return send(method, path, { ...query, device_id: id }, body);
   }
+}
+export const start = (body) => awake("PUT", "/me/player/play", null, body);
+export async function shufflePlay(body) {
+  const mix = () => send("PUT", "/me/player/shuffle", { state: true });
+  // An idle Spotify only takes this once it plays.
+  const early = await mix().then(() => true, (e) => { if (e.kind !== "asleep") throw e; return false; });
+  await start(body);
+  if (!early) await mix();
 }
 const hold = (at) => { s.at = at; s.since = Date.now(); };
 const playPause = () => { hold(position()); s.playing = !s.playing; const on = s.playing; run(() => (on ? start() : send("PUT", "/me/player/pause"))); };
@@ -162,26 +169,26 @@ const keys = () => el(".keys", {},
   el("button", { ariaLabel: "Previous song", onclick: previous }, ico("prev")),
   el("button.pp", { onclick: playPause }, ico("play")),
   el("button", { ariaLabel: "Next song", onclick: next }, ico("next")));
-const art = () => el("img.art", { alt: "", referrerPolicy: "no-referrer" });
+const art = () => el("img.art", { alt: "", draggable: false, referrerPolicy: "no-referrer" });
 const wake = () => el("a.big.wake", { href: "https://open.spotify.com", target: "_blank", rel: "noopener", style: "display:grid;place-items:center;text-decoration:none" }, "Open Spotify");
 
 function build() {
   $("#playing").replaceChildren(
-    el("button.open", { onclick: () => openMusic(), ariaLabel: "Open music" }, art(), el("div", {}, el("b.title"), el("small.sub"))), el("i.line"), keys(), wake());
+    el("button.open", { onclick: () => openMusic(), ariaLabel: "Open music" }, art(), el("div", {}, el("b.title"), el("small.sub"))), library.heart(), el("i.line"), keys(), wake());
   if (!loggedIn()) return buildSetup();
   $("#music").replaceChildren(
     el(".player", {}, art(), el("div", {},
-      el("div", {}, el("h2.title.one"), el("div.sub.one.dim")),
+      el(".row", {}, el("div", {}, el("h2.title.one"), el("div.sub.one.dim")), library.heart()),
       el("button.soft.move", { onclick: moveHere }), el("p.why"), el(".bar", {}, el("span"), el("i"), el("span")), keys(), wake(),
-      el(".extras", {}, el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle")), el("button.round", { ariaLabel: "Playlists", onclick: () => library(true) }, ico("list"))))),
-    el(".library", {}, el(".row", {}, el("button.round", { ariaLabel: "Now Playing", onclick: () => library(false) }, ico("back")), el("h2", {}, "Playlists")), el(".lists.scroll")));
-  renderLists();
+      el(".extras", {}, el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle")), el("button.round", { ariaLabel: "Library", onclick: () => library.open() }, ico("list"))))),
+    library.page());
 }
 
-const library = (open) => $("#music").classList.toggle("browsing", open);
+export const browsing = () => $("#music").classList.contains("browsing");
+export function browse(open) { $("#music").classList.toggle("browsing", open); render(); }
 
 function buildSetup() {
-  library(false);
+  $("#music").classList.remove("browsing");
   const id = el("input", { value: store.get("spotify.id", ""), placeholder: "Client ID", ariaLabel: "Client ID", autocomplete: "off", spellcheck: false, maxLength: 64 });
   const go = el("button.big", { onclick: () => logIn(id.value.trim()) }, "Log in");
   const check = () => (go.disabled = !/^[\w-]{8,64}$/.test(id.value.trim()));
@@ -196,10 +203,6 @@ function buildSetup() {
     el(".row", {}, id, go)));
 }
 
-function renderLists() {
-  $("#music .lists")?.replaceChildren(...s.lists.map((l) => el("button.list", { ariaLabel: "Play " + l.name, onclick: () => { library(false); run(() => start({ context_uri: l.uri })); } }, el("img.art", { alt: "", src: l.art ?? "icon-180.png", loading: "lazy", referrerPolicy: "no-referrer" }), el("span.two", {}, l.name))));
-}
-
 function statusLine(trouble) {
   if (trouble) return trouble;
   if (!loggedIn()) return "Tap to connect";
@@ -209,7 +212,7 @@ function statusLine(trouble) {
 
 function render() {
   if (loggedIn() !== !!$("#music .player")) build();
-  const trouble = s.problem && (TEXT[s.problem] ?? "Spotify did not accept that");
+  const trouble = s.problem && (TEXT[s.problem] ?? TEXT.other);
   const line = statusLine(trouble);
   const cover = s.track?.art ?? "icon-180.png";
   if ($("#backdrop").getAttribute("src") !== cover) $("#backdrop").src = cover;
@@ -223,10 +226,11 @@ function render() {
     set(".keys", (e) => (e.hidden = !loggedIn() || s.problem === "asleep"));
     set(".wake", (e) => (e.hidden = !loggedIn() || s.problem !== "asleep"));
     set(".shuffle", (e) => { e.classList.toggle("on", s.shuffle); e.setAttribute("aria-pressed", s.shuffle); });
-    set(".why", (e) => { e.textContent = trouble ?? ""; e.hidden = !trouble; });
+    set(".why", (e) => { const here = trouble && !!e.closest(".library") === browsing(); e.textContent = here ? trouble : ""; e.hidden = !here; });
     set(".move", (e) => { e.textContent = `Playing on ${s.elsewhere}. Move to this phone`; e.hidden = !s.elsewhere || !!s.problem; });
     set(".bar", (e) => (e.hidden = !s.track || !!s.problem || !!s.elsewhere));
   }
+  library.show();
   tick();
 }
 function tick() {
@@ -239,13 +243,23 @@ function tick() {
   bar.children[1].style.setProperty("--at", share);
 }
 
-export async function startMusic(open) {
-  openMusic = open;
+/** lists: library.js, handed in because it needs this file itself. */
+export async function startMusic(open, lists) {
+  openMusic = open; library = lists;
   build(); render();
   if (await finishLogin()) { build(); render(); open(); }
   document.addEventListener("visibilitychange", poll);
   setInterval(tick, 1000);
   poll();
 }
+export const canSkip = () => loggedIn() && s.problem !== "asleep";
+/** Goes to the next (1) or the previous (-1) song. Done when its name is known, or when it takes too long. */
+export async function skipSong(step) {
+  const before = s.track?.title, restart = step < 0 && position() > 4;
+  (step > 0 ? next : previous)();
+  for (let n = 0; n < 26 && (n < 4 || (!restart && s.track?.title === before && !s.problem)); n++) await new Promise((r) => setTimeout(r, 50));
+}
 export const spotifyLoggedIn = loggedIn;
+/** The library, or where Spotify gets connected. */
+export const openLibrary = () => { if (loggedIn()) library.open(); };
 export function logOut() { command++; failed(new Problem("loggedOut")); s.problem = null; render(); }
