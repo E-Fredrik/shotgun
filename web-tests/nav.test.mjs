@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { Announcer, Roads, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, jamsOn, metres, paint, readJams, slowness, spoken } from "../docs/nav.js";
+import { Announcer, Roads, Tracker, clock, dialable, distance, duration, googlePlace, icon, instruction, jamsOn, metres, paint, readJams, readWeather, sky, slowness, spoken } from "../docs/nav.js";
 
 const at = (e, n) => [112.63 + e / (111195 * Math.cos(-7.28 * Math.PI / 180)), -7.28 + n / 111195];
 const step = (type, modifier, d, name = "", more = {}) => ({ distance: d, name, driving_side: "left", maneuver: { type, modifier, ...more } });
@@ -141,4 +141,16 @@ test("reported jams: only those on the way count, and closed is worst", () => {
   assert.deepEqual(jams.map((j) => [j.level, j.delay]), [[3, 240], [2, 900], [4, 0]]); assert.deepEqual(readJams(null), []);
   const line = [at(0, 0), at(0, 1000)]; assert.deepEqual(jamsOn(line, jams).map((j) => j.level), [3, 4], "not the other side"); assert.deepEqual(jamsOn([at(0, 400), at(0, 1000)], jams).map((j) => j.level), [4], "not what is behind");
   assert.deepEqual(paint(line, new Roads(), new Roads(jams)).map((p) => p.level), [0, 3, 0, 4, 0]);
+});
+
+test("weather: now and the worst of the coming hour", () => {
+  // 14:20: the coming hour is 14:20 to 15:20, so the values of 15:00 and 16:00 count. 14:00 is over, 17:00 too late.
+  const hour = 1798167600, now = hour + 1200;
+  const reply = { current: { temperature_2m: 30.5, weather_code: 2, is_day: 1 }, hourly: { time: [0, 1, 2, 3].map((n) => hour + 3600 * n), temperature_2m: [30, 29.2, 27, 20], weather_code: [99, 3, 95, 99], is_day: [1, 1, 0, 0], precipitation_probability: [100, 40, 80, 100] } };
+  assert.deepEqual(readWeather(reply, now), { now: { degrees: 31, code: 2, day: true }, next: { degrees: 29, code: 95, day: true }, rain: 80 });
+  assert.equal(readWeather({ ...reply, hourly: { ...reply.hourly, precipitation_probability: [null, null, null, null] } }, now).rain, null);
+  assert.equal(readWeather(reply, hour + 86400), null, "too old");
+  for (const bad of [null, {}, { error: true }, { current: reply.current }, { ...reply, current: null }, { ...reply, hourly: { ...reply.hourly, temperature_2m: [] } }, { ...reply, current: { ...reply.current, temperature_2m: "<b>" } }]) assert.equal(readWeather(bad, now), null);
+  assert.deepEqual([0, 2, 3, 45, 51, 61, 65, 71, 80, 82, 95].map((code) => sky({ code, day: true })[1]), ["sun", "sunny", "cloud", "fog", "drizzle", "rain", "heavy", "snow", "rain", "heavy", "storm"]);
+  assert.deepEqual([0, 2].map((code) => sky({ code, day: false })[1]), ["moon", "moony"]);
 });

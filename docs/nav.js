@@ -279,6 +279,31 @@ export function googlePlace(text) {
   try { name = decodeURIComponent((url.pathname.match(/^\/maps\/place\/([^/]+)/)?.[1] ?? "").replaceAll("+", " ")); } catch {}
   return { name: name.slice(0, 120) || "Place from Google Maps", detail: "Google Maps", at: [Number(at[2]), Number(at[1])] };
 }
+/** The answer of Open-Meteo: the weather now and in the coming hour. Mirrors Weather.swift. now: seconds. Null when it makes no sense.
+    Rain at 15:00 means rain between 14:00 and 15:00. So at 14:20 the coming hour lies in the values of 15:00 and 16:00, and the worse one counts. */
+export function readWeather(reply, now) {
+  const c = reply?.current, h = reply?.hourly;
+  if (![h?.time, h?.temperature_2m, h?.weather_code, h?.is_day, h?.precipitation_probability].every(Array.isArray)) return null;
+  const coming = h.time.map((t, i) => ({ t, degrees: h.temperature_2m[i], code: h.weather_code[i], day: h.is_day[i] === 1, rain: h.precipitation_probability[i] }))
+    .filter((x) => x.t > now && x.t - 3600 < now + 3600);
+  if (!coming.length || ![c?.temperature_2m, c?.weather_code, ...coming.flatMap((x) => [x.degrees, x.code])].every(Number.isFinite)) return null;
+  const near = coming.reduce((a, b) => (Math.abs(b.t - now - 3600) < Math.abs(a.t - now - 3600) ? b : a)), rain = coming.map((x) => x.rain).filter(Number.isFinite);
+  // `|| 0` turns -0 into 0.
+  return { now: { degrees: Math.round(c.temperature_2m) || 0, code: c.weather_code, day: c.is_day === 1 },
+    next: { degrees: Math.round(near.degrees) || 0, code: Math.max(...coming.map((x) => x.code)), day: near.day }, rain: rain.length ? Math.max(...rain) : null };
+}
+/** The codes of the World Meteorological Organization, as Open-Meteo lists them: the name and the picture. */
+export function sky({ code, day }) {
+  if (code <= 1) return ["Clear", day ? "sun" : "moon"];
+  if (code === 2) return ["Partly cloudy", day ? "sunny" : "moony"];
+  if (code === 45 || code === 48) return ["Fog", "fog"];
+  if (code >= 51 && code <= 57) return ["Drizzle", "drizzle"];
+  if ([65, 67, 82].includes(code)) return ["Heavy rain", "heavy"];
+  if ((code >= 61 && code <= 66) || code === 80 || code === 81) return ["Rain", "rain"];
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return ["Snow", "snow"];
+  if (code >= 95 && code <= 99) return ["Thunderstorm", "storm"];
+  return ["Cloudy", "cloud"];
+}
 export const clock = (s) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, "0")}`;
 /** Keeps what a phone can dial. Null when nothing useful is left. */
 export function dialable(text) {

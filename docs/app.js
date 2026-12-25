@@ -1,5 +1,5 @@
 import * as maplibregl from "./vendor/maplibre-gl.mjs";
-import { Announcer, Roads, Tracker, dialable, distance, duration, googlePlace, jamsOn, metres, paint, readJams, slowness } from "./nav.js";
+import { Announcer, Roads, Tracker, dialable, distance, duration, googlePlace, jamsOn, metres, paint, readJams, readWeather, sky, slowness } from "./nav.js";
 import { mapStyle } from "./mapstyle.js";
 import { logOut, spotifyLoggedIn, startMusic } from "./music.js";
 import { findKind, findPlaces, rankPlaces } from "./places.js";
@@ -204,7 +204,7 @@ if ("geolocation" in navigator) {
     if (heading != null) course = heading;
     here.kmh = Math.round(3.6 * (p.coords.speed ?? pace(before, here)));
     if (!before && trip.phase === "idle") { renderTrip(); map.jumpTo({ center: at, zoom: settings.google ? 14 : 15, padding: room() }); }
-    if (!before) loadJams();
+    if (!before) { loadJams(); watchWeather(); }
     follow(); draw(); aim(false); showSpeed();
   }, (e) => { if (e.code === 1) { denied = true; here = null; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
 } else denied = true;
@@ -216,6 +216,32 @@ function showSpeed() { const off = lost(); $("#speed b").textContent = off ? "--
 /** Old positions must not look like live guidance. Standing still, the last one stays true for a while. */
 const lost = () => denied || !here || Date.now() - here.when > (here.standing ? 60000 : 10000);
 setInterval(() => { showSpeed(); if (trip.phase === "driving") renderTurn(); }, 2000);
+
+// ---------- Weather ----------
+// Open-Meteo: free without a key for pages like this one, as long as its name with a link stands next to the numbers.
+let forecast = null, asking = false;
+/** A new forecast every 15 minutes or 10 km, a failed one is tried again soon. After half an hour without one, none is shown. */
+async function watchWeather() {
+  if (forecast && Date.now() - forecast.when > 1800000) $("#weather").hidden = true;
+  if (!here || asking || document.hidden || (forecast && Date.now() - forecast.when < 900000 && metres(forecast.at, here.at) < 10000)) return;
+  asking = true;
+  try {
+    // Two decimals, about a kilometre: enough for the weather, and nobody learns the address.
+    const at = here.at, spot = { latitude: at[1].toFixed(2), longitude: at[0].toFixed(2) }, hourly = "temperature_2m,weather_code,is_day";
+    const reply = await fetch("https://api.open-meteo.com/v1/forecast?" + new URLSearchParams({ ...spot, current: hourly, hourly: hourly + ",precipitation_probability", forecast_hours: 4, timeformat: "unixtime" }), { signal: AbortSignal.timeout(15000), referrerPolicy: "no-referrer" });
+    const w = reply.ok && readWeather(await reply.json(), Date.now() / 1000);
+    if (w) { forecast = { when: Date.now(), at }; showWeather(w); }
+  } catch {} finally { asking = false; }
+}
+function showWeather({ now, next, rain }) {
+  const row = (s) => el("div", {}, ico(sky(s)[1]), `${s.degrees}°`), say = (s) => `${sky(s)[0]}, ${s.degrees} degrees`;
+  $("#weather").replaceChildren(
+    el("div", { role: "img", ariaLabel: `Weather now: ${say(now)}. Next hour: ${say(next)}${rain == null ? "" : `, ${rain} percent chance of rain`}` }, row(now), el("p", {}, "Next hour"), row(next), rain >= 10 && el("span", {}, `${rain}% rain`)),
+    el("a", { href: "https://open-meteo.com/", target: "_blank", rel: "noopener", ariaLabel: "Weather data by Open-Meteo.com", "data-extra": "" }, "Open-Meteo"));
+  $("#weather").hidden = false;
+}
+setInterval(watchWeather, 20000);
+document.addEventListener("visibilitychange", watchWeather);
 
 async function firstFix() {
   for (let i = 0; i < 50 && !here && !denied; i++) await new Promise((r) => setTimeout(r, 200));

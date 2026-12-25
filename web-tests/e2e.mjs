@@ -259,6 +259,41 @@ const tests = {
     await page.emulateMedia({ reducedMotion: "reduce" }); await button(page, "Dashboard").tap(); assert.equal(await onPage(page), "dash", "at once without motion");
     await done();
   },
+  async "weather: on the dashboard, storm, choosing, driving, no connection"() {
+    const { ctx, page, shot, done } = await open(), asked = [], badge = page.locator("#weather"), says = page.locator("#weather [role=img]");
+    let mode = "ok"; const headers = { "Access-Control-Allow-Origin": "*" };
+    await page.route("https://api.open-meteo.com/**", (r) => { asked.push(r.request().url()); if (mode === "off") return r.abort();
+      if (mode !== "ok" && mode !== "storm") return r.fulfill({ status: 200, headers, body: mode });
+      const hour = Math.floor(Date.now() / 3600000) * 3600, storm = mode === "storm";
+      return r.fulfill({ status: 200, contentType: "application/json", headers, body: JSON.stringify({ current: { temperature_2m: 30.4, weather_code: 2, is_day: 1 }, hourly: { time: [0, 1, 2, 3].map((n) => hour + 3600 * n), temperature_2m: [30, 29.2, 29.2, 28], weather_code: storm ? [0, 95, 95, 0] : [95, 1, 1, 95], is_day: [1, 1, 1, 1], precipitation_probability: storm ? [100, 80, 100, 100] : [100, 0, 0, 100] } }) }); });
+    const over = () => page.evaluate(() => { const w = document.querySelector("#weather").getBoundingClientRect(), m = document.querySelector("#mapcard").getBoundingClientRect();
+      return [...document.querySelectorAll("#speed, #which, #tools button, #trip, .pin, .me")].filter((e) => e.checkVisibility()).filter((e) => { const r = e.getBoundingClientRect(); return r.left < w.right && r.right > w.left && r.top < w.bottom && r.bottom > w.top; }).map((e) => e.id || e.className).concat(w.bottom > m.bottom ? ["off the map"] : []); });
+    const clear = async (where) => { await badge.waitFor(); assert.deepEqual(await over(), [], where + ": the weather lies over"); await fits(page, where); };
+    await page.reload(); await badge.waitFor(); await wait(1500);
+    assert.equal(await says.getAttribute("aria-label"), "Weather now: Partly cloudy, 30 degrees. Next hour: Clear, 29 degrees, 0 percent chance of rain"); assert.doesNotMatch(await badge.innerText(), /%/);
+    assert.match(asked[0], /latitude=-7\.2[89]&longitude=112\.63&/, "only about where"); assert.equal(await badge.getByRole("link").getAttribute("href"), "https://open-meteo.com/");
+    await clear("weather"); await shot("weather");
+    mode = "storm"; await page.reload(); await badge.getByText("80% rain").or(badge.getByText("100% rain")).waitFor(); assert.match(await says.getAttribute("aria-label"), /Next hour: Thunderstorm, 29 degrees/); await wait(1500); await clear("storm"); await shot("weather-storm");
+    // Never over the choice of a route, and not in Maps.
+    await button(page, "Open Maps").tap(); await badge.waitFor({ state: "hidden" }); await button(page, "Dashboard").tap(); await badge.waitFor();
+    await pick(page, "-7.2752, 112.6420"); await button(page, "Go").waitFor(); assert.equal(await badge.isVisible(), false, "hidden while choosing"); await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await wait(1500); await clear("weather driving"); await carVisible(page, "weather driving"); await shot("weather-driving");
+    for (const [w, h, room] of [[390, 844, true], [375, 667, false], [320, 568, false], [844, 330, true], [667, 320, true], [568, 320, false]]) { await page.setViewportSize({ width: w, height: h }); await wait(1200); await shot(`weather-${w}x${h}`); assert.equal(await badge.isVisible(), room, `weather ${w}x${h}`); if (!room) continue; assert.deepEqual(await over(), [], `weather ${w}x${h}`); await carVisible(page, `weather ${w}x${h}`); }
+    await page.setViewportSize({ width: 844, height: 390 }); await wait(800); await badge.waitFor();
+    // Nonsense and no connection show nothing, and the next try brings it back.
+    for (const bad of ["<html>", "{}", "null", '{"error":true}']) { mode = bad; const n = asked.length; await page.reload(); for (let i = 0; i < 50 && asked.length === n; i++) await wait(200); await wait(300); assert.equal(await badge.isVisible(), false, bad); }
+    mode = "off"; await page.clock.install(); await page.reload(); await wait(2500); assert.equal(await badge.isVisible(), false, "offline"); mode = "ok"; await page.clock.runFor(21000); await badge.waitFor();
+    // Fresh: not asked again. After 15 minutes: again. Old without a connection: gone. Another town: again.
+    let n = asked.length; await page.clock.runFor(60000); assert.equal(asked.length, n, "still fresh");
+    mode = "off"; await page.clock.runFor(860000); assert.ok(asked.length > n, "asked again after 15 minutes"); assert.ok(await badge.isVisible(), "the last one stays a while");
+    await page.clock.runFor(960000); assert.equal(await badge.isVisible(), false, "too old");
+    mode = "ok"; await page.clock.runFor(21000); await badge.waitFor(); await done();
+    // Another town, seen when the driver comes back to Shotgun. A page of its own: after a reload Playwright's WebKit gives no new positions.
+    const far = await open(), back = () => far.page.evaluate(() => document.dispatchEvent(new Event("visibilitychange"))); let calls = 0;
+    await far.page.locator("#weather").waitFor(); far.page.on("request", (r) => r.url().includes("open-meteo") && calls++);
+    await far.ctx.setGeolocation({ longitude: 112.64, latitude: -7.3, accuracy: 5 }); await wait(1000); await back(); await wait(500); assert.equal(calls, 0, "a short way asks nothing");
+    const town = far.page.waitForRequest(/open-meteo.*latitude=-7\.45/); await far.ctx.setGeolocation({ longitude: 112.75, latitude: -7.45, accuracy: 5 }); await wait(1000); await back(); await town;
+    await far.done();
+  },
   async "traffic: key, wrong key, without key"() {
     const { page, shot, done } = await open();
     await tomtom(page);

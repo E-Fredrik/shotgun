@@ -6,7 +6,7 @@
 <meta name="description" content="Your phone as the car screen: map with the next turn, music, calls.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data: blob: https://tiles.openfreemap.org https://*.scdn.co https://*.spotifycdn.com https://*.mzstatic.com; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://router.project-osrm.org https://routing.openstreetmap.de https://api.spotify.com https://accounts.spotify.com https://api.tomtom.com https://traffic.maps.hereapi.com; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data: blob: https://tiles.openfreemap.org https://*.scdn.co https://*.spotifycdn.com https://*.mzstatic.com; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://router.project-osrm.org https://routing.openstreetmap.de https://api.spotify.com https://accounts.spotify.com https://api.tomtom.com https://traffic.maps.hereapi.com https://api.open-meteo.com; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -67,6 +67,18 @@
   <symbol id="i-mosque" viewBox="0 0 24 24"><path d="M12 2.500v2M5 20v-7c0-4 4.500-5.500 7-8.500 2.500 3 7 4.500 7 8.500v7zM3 20h18M10 20v-3.500a2 2 0 0 1 4 0V20"/></symbol>
   <symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6zM9.500 20v-5h5v5"/></symbol>
   <symbol id="i-toilet" viewBox="0 0 24 24"><circle class="solid" cx="7" cy="4.500" r="2"/><circle class="solid" cx="17" cy="4.500" r="2"/><path d="M7 9v11M4.500 9h5v6h-5zM17 9l-3 7h6zM17 16v4M12 3v18"/></symbol>
+  <defs><path id="puff" fill="#e8edf3" stroke="none" d="M7 18a4.500 4.500 0 0 1-.4-9A6 6 0 0 1 18 10.200a4 4 0 0 1-.5 7.800z"/></defs>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="#ffd60a" stroke-width="2"><circle cx="12" cy="12" r="4.500" fill="#ffd60a" stroke="none"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="#ffe9a3" stroke="none" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></symbol>
+  <symbol id="i-sunny" viewBox="0 0 24 24"><g transform="translate(6 -.3) scale(.68)"><g fill="none" stroke="#ffd60a" stroke-width="2"><circle cx="12" cy="12" r="4.500" fill="#ffd60a" stroke="none"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></g></g><use href="#puff"/></symbol>
+  <symbol id="i-moony" viewBox="0 0 24 24"><g transform="translate(8 -1) scale(.65)"><path fill="#ffe9a3" stroke="none" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></g><use href="#puff"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><use href="#puff"/></symbol>
+  <symbol id="i-fog" viewBox="0 0 24 24"><use href="#puff" y="-3"/><path fill="none" stroke="#d5dbe3" stroke-width="2" d="M5 18h14M7 21.500h10"/></symbol>
+  <symbol id="i-drizzle" viewBox="0 0 24 24"><use href="#puff" y="-3"/><path fill="none" stroke="#64b5ff" stroke-width="2" d="M9 17.500l-.5 1.500M15.500 17.500l-.5 1.500M12 20l-.5 1.500"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><use href="#puff" y="-3"/><path fill="none" stroke="#64b5ff" stroke-width="2" d="M8.500 17l-1 4M12.500 17l-1 4M16.500 17l-1 4"/></symbol>
+  <symbol id="i-heavy" viewBox="0 0 24 24"><use href="#puff" y="-3"/><path fill="none" stroke="#64b5ff" stroke-width="2.400" d="M7.500 16.500l-1.500 6M11 16.500l-1.500 6M14.500 16.500l-1.500 6M18 16.500l-1.500 6"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><use href="#puff" y="-3"/><path fill="none" stroke="#fff" stroke-width="3" d="M8 18.500h.01M12 21h.01M16 18.500h.01"/></symbol>
+  <symbol id="i-storm" viewBox="0 0 24 24"><use href="#puff" y="-3"/><path fill="#ffd60a" stroke="none" d="M12.500 14l-4 5.500h3L10.500 23l5-6h-3l1.500-3z"/></symbol>
 </svg>
 
 <img id="backdrop" alt="" referrerpolicy="no-referrer">
@@ -86,6 +98,7 @@
       <div id="map"></div>
       <div id="choice" hidden></div>
       <div id="speed" aria-label="Speed"><b>--</b><small>km/h</small></div>
+      <div id="weather" hidden></div>
       <div id="tools"><button id="open-map" aria-label="Open Maps"><svg class="ico"><use href="#i-expand"></use></svg></button><button id="traffic" aria-label="Traffic"><svg class="ico"><use href="#i-lights"></use></svg></button><button id="centre" aria-label="Centre the map on me" hidden><svg class="ico"><use href="#i-centre"></use></svg></button><div id="zoom"><button aria-label="Zoom in"><svg class="ico"><use href="#i-plus"></use></svg></button><button aria-label="Zoom out"><svg class="ico"><use href="#i-minus"></use></svg></button></div></div>
       <div id="which" role="group" aria-label="Map"><button aria-label="Show Shotgun's map"><span class="app"><svg class="ico"><use href="#i-drive"></use></svg></span></button><button aria-label="Show Google Maps"><span class="app"><svg class="ico"><use href="#i-pin"></use></svg></span></button></div>
       <div id="trip" hidden></div>

@@ -103,6 +103,16 @@ body:is([data-page=dash], [data-page=drive]) #strip { display: none; }
 #speed { position: absolute; left: 10px; top: 10px; width: 58px; height: 58px; border-radius: 50%; background: var(--bar); box-shadow: var(--shadow); display: grid; align-content: center; justify-items: center; line-height: 1; pointer-events: none; }
 #speed b { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 #speed small { font-size: 12px; font-weight: 600; margin-top: 2px; }
+/* Under the speed, only on the dashboard: the weather now and in the coming hour. While a route is chosen, the routes start here. */
+#weather { position: absolute; left: 10px; top: 76px; padding: 7px 8px 6px; border-radius: 18px; background: var(--bar); box-shadow: var(--shadow); text-align: center; font-size: 11px; line-height: 1.2; pointer-events: none; }
+#weather > div > div { display: flex; gap: 4px; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+#weather p { margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--lift); font-weight: 600; color: var(--dim); }
+#weather span { font-size: 13px; font-weight: 600; color: #8cccff; }
+#weather a { display: block; margin-top: 3px; font-size: 9px; text-decoration: none; color: var(--dim); pointer-events: auto; }
+body:not([data-page=dash]) #weather, body:is([data-phase=loading], [data-phase=preview], [data-phase=failed]) #weather { display: none; }
+/* Small phones: a low or narrow map has no room for it beside the car, least of all above the arrival time. */
+@container (max-height: 205px) or (max-width: 240px) { #weather { display: none; } }
+@container (max-height: 265px) { #weather:has(~ #trip:not([hidden])) { display: none; } }
 /* In Maps: the top corner in landscape, above the buttons in portrait. */
 body[data-page=drive] #speed { left: auto; top: auto; right: calc(var(--sr) - 2px); bottom: calc(var(--sb) + 316px); }
 #tools { position: absolute; display: grid; gap: 12px; right: 10px; top: 10px; }
