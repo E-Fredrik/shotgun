@@ -112,12 +112,30 @@ import XCTest
         app.buttons["Log in"].tap()
         let go = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Continue"]
         see(go); go.tap()
+        // The login sheet belongs to Safari. Listing the buttons while it closes fails the test.
+        see(app.buttons["Shuffle"], 20); try await Task.sleep(for: .seconds(1.5))
         see(hit("Pause"), 20)
     }
 
     func dial(_ c: CLLocationCoordinate2D, _ d: CLLocationCoordinate2D) -> Double {
         let r = Double.pi / 180, dl = (d.longitude - c.longitude) * r
         return (atan2(sin(dl) * cos(d.latitude * r), cos(c.latitude * r) * sin(d.latitude * r) - sin(c.latitude * r) * cos(d.latitude * r) * cos(dl)) / r + 360).truncatingRemainder(dividingBy: 360)
+    }
+
+    /// Points every 25 m or so along Apple's route.
+    func route(_ a: CLLocationCoordinate2D, _ b: CLLocationCoordinate2D, every gap: Double = 25) async throws -> [CLLocationCoordinate2D] {
+        let r = MKDirections.Request()
+        r.source = MKMapItem(placemark: MKPlacemark(coordinate: a)); r.destination = MKMapItem(placemark: MKPlacemark(coordinate: b)); r.transportType = .automobile
+        let line = try await MKDirections(request: r).calculate().routes[0].polyline
+        var p = [CLLocationCoordinate2D](repeating: .init(), count: line.pointCount)
+        line.getCoordinates(&p, range: NSRange(location: 0, length: p.count))
+        var out = [p[0]]
+        for q in p.dropFirst() {
+            let from = out.last!, d = CLLocation(latitude: from.latitude, longitude: from.longitude).distance(from: CLLocation(latitude: q.latitude, longitude: q.longitude))
+            let n = max(1, Int(d / gap))
+            for k in 1...n { let t = Double(k) / Double(n); out.append(.init(latitude: from.latitude + t * (q.latitude - from.latitude), longitude: from.longitude + t * (q.longitude - from.longitude))) }
+        }
+        return out
     }
 }
 
@@ -224,22 +242,6 @@ final class DriveTests: Flow {
         XCUIDevice.shared.location = XCUILocation(location: fix(road.last!, speed: 0)); see(text("You have arrived"), 15); shot("stop-google-arrived")
         XCTAssertGreaterThan(seen.count, 2); app.buttons["Done"].tap(); see(app.buttons["Search Maps"])
     }
-
-    /// Points every 25 m or so along Apple's route.
-    private func route(_ a: CLLocationCoordinate2D, _ b: CLLocationCoordinate2D) async throws -> [CLLocationCoordinate2D] {
-        let r = MKDirections.Request()
-        r.source = MKMapItem(placemark: MKPlacemark(coordinate: a)); r.destination = MKMapItem(placemark: MKPlacemark(coordinate: b)); r.transportType = .automobile
-        let line = try await MKDirections(request: r).calculate().routes[0].polyline
-        var p = [CLLocationCoordinate2D](repeating: .init(), count: line.pointCount)
-        line.getCoordinates(&p, range: NSRange(location: 0, length: p.count))
-        var out = [p[0]]
-        for q in p.dropFirst() {
-            let from = out.last!, d = CLLocation(latitude: from.latitude, longitude: from.longitude).distance(from: CLLocation(latitude: q.latitude, longitude: q.longitude))
-            let n = max(1, Int(d / 25))
-            for k in 1...n { let t = Double(k) / Double(n); out.append(.init(latitude: from.latitude + t * (q.latitude - from.latitude), longitude: from.longitude + t * (q.longitude - from.longitude))) }
-        }
-        return out
-    }
 }
 
 final class StopTests: Flow {
@@ -290,6 +292,49 @@ final class StopTests: Flow {
         let again = app.textFields["TomTom key"]; again.tap(); again.typeText("good-key-0123456789\n"); app.buttons["Save TomTom key"].tap(); see(app.buttons["Done"]); app.buttons["Done"].tap()
         hit("Maps").tap(); try await until(12, "the colours come without moving the map") { self.app.buttons["Show Apple Maps"].value as? String == "Colours on the map" }; shot("stop-traffic-on")
         ownMap(); let on = app.switches.firstMatch; XCTAssertEqual(on.value as? String, "1"); on.switches.firstMatch.tap(); try await until(4, "off") { on.value as? String == "0" }
+    }
+
+    /// The car moves all the time, not only when a position comes. One a second, like on a phone.
+    func testCarGlidesBetweenPositions() async throws {
+        launch(); search("-7.2752, 112.6420"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap()
+        see(app.buttons["Go"], 25); let fine = try await route(start, .init(latitude: -7.2752, longitude: 112.6420), every: 2); app.buttons["Go"].tap()
+        // Exactly 12 m from one to the next.
+        var road = [fine[0]], way = 0.0; for (a, b) in zip(fine, fine.dropFirst()) { way += CLLocation(latitude: a.latitude, longitude: a.longitude).distance(from: CLLocation(latitude: b.latitude, longitude: b.longitude)); if way >= 12 { road.append(b); way -= 12 } }
+        let car = app.descendants(matching: .any)["car"].firstMatch; see(car); var n = 0
+        func drive(_ seconds: Int, _ look: () -> Void = {}) async throws {
+            for _ in 0..<seconds { let next = Date.now.addingTimeInterval(1); XCUIDevice.shared.location = XCUILocation(location: fix(road[n], course: dial(road[n], road[n + 1]), speed: 12)); n += 1; while Date.now < next { look(); try await Task.sleep(for: .milliseconds(20)) } }
+        }
+        try await drive(8); carVisible(); shot("stop-glide-dash"); let place = car.frame; try await drive(2); XCTAssertLessThan(hypot(car.frame.midX - place.midX, car.frame.midY - place.midY), 12, "the map moves with the car")
+        openMaps(); try await drive(6); carVisible(); shot("stop-glide-maps")
+        // A finger moves the map: now it stands still and the car drives over it.
+        app.coordinate(withNormalizedOffset: .init(dx: 0.6, dy: 0.5)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: .init(dx: 0.55, dy: 0.6))); see(app.buttons["Centre the map on me"], 4); shot("stop-glide-dragged")
+        var spots: [CGPoint] = []; try await drive(6) { let f = car.frame; spots.append(CGPoint(x: f.midX, y: f.midY)) }
+        let steps = zip(spots, spots.dropFirst()).map { hypot($1.x - $0.x, $1.y - $0.y) }, moved = steps.filter { $0 > 0.05 }
+        print("GLIDE", spots.count, "looks,", moved.count, "moves, largest", steps.max() ?? 0, "way", steps.reduce(0, +))
+        XCTAssertGreaterThan(moved.count, steps.count * 6 / 10, "it moves between the positions: \(steps)")
+        // After 15 seconds it goes back by itself.
+        if app.buttons["Centre the map on me"].exists { app.buttons["Centre the map on me"].tap() }; try await drive(4); carVisible(); shot("stop-glide-back")
+        for _ in 0..<2 { hit("Zoom in").tap(); try await drive(2) }; carVisible(); shot("stop-glide-closer")
+        app.maps.firstMatch.pinch(withScale: 0.4, velocity: -2); try await drive(3); XCTAssertFalse(app.buttons["Centre the map on me"].exists, "a pinch zooms and stays with the car"); carVisible(); shot("stop-glide-pinched"); options(); app.buttons["End trip"].tap(); try await Task.sleep(for: .seconds(3)); shot("stop-glide-ended"); see(app.buttons["Search Maps"])
+        hit("Dashboard").tap(); try await Task.sleep(for: .seconds(2)); shot("stop-glide-idle"); hit("Maps").tap(); see(app.buttons["Zoom in"]); hit("Zoom out").tap(); try await Task.sleep(for: .seconds(1)); shot("stop-glide-idle-out"); hit("Centre the map on me").tap(); try await drive(3); shot("stop-glide-idle-back"); app.coordinate(withNormalizedOffset: .init(dx: 0.6, dy: 0.5)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.7))); see(app.buttons["Centre the map on me"], 4)
+    }
+
+    /// One button for the colours, on the dashboard and in Maps, on both maps.
+    func testTrafficButton() async throws {
+        for landscape in [true, false] {
+            launch(landscape: landscape); func on() -> String? { hit("Traffic").value as? String }; func way(_ s: String) -> String { "stop-traffic-button-\(landscape ? "wide" : "upright")-\(s)" }
+            XCTAssertEqual(on(), "Off", "nothing to show without a key"); hit("Traffic").tap(); let key = app.textFields["TomTom key"]; see(key); key.tap(); key.typeText("good-key-0123456789\n"); app.buttons["Save TomTom key"].tap()
+            let apple = app.buttons["Show Apple Maps"]; try await until(15, "colours") { apple.value as? String == "Colours on the map" }; XCTAssertEqual(on(), "On"); shot(way("dash"))
+            func apart() { let names = ["Traffic", "Open Maps", "Centre the map on me", "Zoom in", "Zoom out", "Show Apple Maps", "Show Google Maps with traffic", "Search Maps"].map { app.buttons[$0] }.filter { $0.exists && $0.isHittable }
+                for (i, a) in names.enumerated() { XCTAssertTrue(app.frame.contains(a.frame), a.label); for b in names.dropFirst(i + 1) { XCTAssertFalse(a.frame.insetBy(dx: 1, dy: 1).intersects(b.frame), "\(a.label) and \(b.label)") } } }
+            apart(); hit("Traffic").tap(); try await until(5, "colours gone") { apple.value as? String != "Colours on the map" }; XCTAssertEqual(on(), "Off"); XCTAssertTrue(app.buttons["Open Maps"].exists, "it does not open Maps")
+            openMaps(); XCTAssertEqual(on(), "Off"); hit("Zoom in").tap(); see(app.buttons["Centre the map on me"]); try await Task.sleep(for: .seconds(1)); apart(); shot(way("maps-off")); hit("Traffic").tap(); try await until(15, "colours again") { apple.value as? String == "Colours on the map" }; shot(way("maps-on"))
+            hit("Centre the map on me").tap(); XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: -7.285, longitude: 112.6368))); hit("Show Google Maps with traffic").tap()
+            // Google's own green lines, on the big road next to this spot.
+            func green() -> Int { let shot = XCUIScreen.main.screenshot().image.cgImage!, n = 300; var px = [UInt8](repeating: 0, count: n * n * 4); let c = CGContext(data: &px, width: n, height: n, bitsPerComponent: 8, bytesPerRow: n * 4, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!; c.interpolationQuality = .none; c.draw(shot, in: CGRect(x: 0, y: 0, width: n, height: n))
+                return stride(from: 0, to: px.count, by: 4).count { px[$0] < 60 && px[$0 + 1] > 170 && (110..<180).contains(px[$0 + 2]) } }
+            try await until(30, "Google's traffic") { green() > 60 }; XCTAssertEqual(on(), "On"); shot(way("google-on")); hit("Traffic").tap(); XCTAssertEqual(on(), "Off"); try await until(30, "no traffic on Google's map") { green() < 8 }; shot(way("google-off")); hit("Traffic").tap(); try await until(30, "Google's traffic again") { green() > 60 }; hit("Traffic").tap(); hit("Traffic").tap(); hit("Show Apple Maps").tap()
+        }
     }
 
     /// The second TomTom key takes over while the first is refused, and each shows its own use.
@@ -693,6 +738,19 @@ final class CarTests: Flow {
         XCUIDevice.shared.location = XCUILocation(location: fix(start, speed: 0)); see(text("Your car is here"), 20)
     }
 
+    /// The car's Bluetooth goes away while another app is in front. Nobody told Shotgun before which car it is.
+    func testParkingIsSavedWhenTheCarDisconnects() async throws {
+        launch(extra: ["-fakecar", "22"]); let left = Date.now.addingTimeInterval(22)
+        for n in 0..<8 { XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: start.latitude + Double(n) * 0.0001, longitude: start.longitude), course: 0, speed: 12)); try await Task.sleep(for: .milliseconds(600)) }
+        XCUIDevice.shared.press(.home); try await Task.sleep(for: .seconds(2)); XCTAssertNotEqual(app.state, .runningForeground)
+        // The place where it stops, seen only from the background.
+        let spot = CLLocationCoordinate2D(latitude: -7.2800, longitude: 112.6400)
+        while Date.now < left.addingTimeInterval(4) { XCUIDevice.shared.location = XCUILocation(location: fix(spot, speed: 0)); try await Task.sleep(for: .seconds(1)) }
+        // Walking away: that is not where the car is.
+        for n in 1...4 { XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: spot.latitude + Double(n) * 0.001, longitude: spot.longitude), course: 0, speed: 1)); try await Task.sleep(for: .seconds(1)) }
+        app.activate(); allApps(); shot("car-auto-parked"); see(hit("Find my car")); XCUIDevice.shared.location = XCUILocation(location: fix(spot, speed: 0)); try await Task.sleep(for: .seconds(2)); hit("Find my car").tap(); see(text("Your car is here"), 20)
+    }
+
     func testAddAndRemoveACaller() async throws {
         launch(landscape: false)
         app.buttons["Phone"].tap()
@@ -797,7 +855,7 @@ final class MusicTests: Flow {
         see(text("A Very Long Song Title")); shot("music-long-title")
         app.buttons["Shuffle"].tap()
         try await until(12, "shuffle on") { app.buttons["Shuffle"].value as? String == "On" }
-        app.buttons["Playlists"].tap(); see(app.buttons["Play Macet"]); try await Task.sleep(for: .seconds(1)); shot("music-playlists")
+        app.buttons["Library"].tap(); see(app.buttons["Play Macet"]); try await Task.sleep(for: .seconds(1)); shot("music-playlists")
         app.buttons["Play Macet"].tap(); see(app.buttons["Shuffle"])
         try await until(12, "playlist reached Spotify") { try await calls().filter { $0 == "/me/player/play" }.count >= 2 }
         app.buttons["Dashboard"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-card-on-dash")
@@ -806,6 +864,25 @@ final class MusicTests: Flow {
         app.buttons["Music"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-portrait")
         launch(reset: false)
         see(hit("Pause"), 15)
+    }
+
+    /// A swipe on the player changes the song and stays on the dashboard. The card above it still turns to the apps.
+    func testSwipeChangesTheSong() async throws {
+        launch(); try await logIn(); hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); let card = player, first = card.label
+        func sent(_ what: String) async throws -> Int { try await calls().filter { $0 == "/me/player/" + what }.count }
+        // A fixed spot on the glass: the song itself moves away.
+        let middle = card.frame, from = app.coordinate(withNormalizedOffset: .zero).withOffset(.init(dx: middle.midX, dy: middle.midY))
+        func swipe(_ dx: CGFloat) { from.press(forDuration: 0.02, thenDragTo: from.withOffset(.init(dx: dx, dy: 3))) }
+        let nexts = try await sent("next"), all = try await calls().count; for dx in [18.0, -18, 25] { swipe(dx); try await Task.sleep(for: .seconds(1)); if app.buttons["Shuffle"].exists { hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)) } }; let same = try await calls().count; XCTAssertEqual(same, all, "a small move is no swipe")
+        if app.buttons["Shuffle"].exists { hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)) }
+        swipe(-120); try await until(8, "another song") { card.label != first }; try await Task.sleep(for: .seconds(1)); let one = try await sent("next"); XCTAssertEqual(one, nexts + 1); shot("music-swiped"); app.buttons["Open Maps"].tap(); see(app.buttons["Zoom in"], 5); hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1.5))
+        let place = card.frame
+        // Like a car stereo: late in the song it goes to its start first.
+        try await Task.sleep(for: .seconds(4)); swipe(120); try await Task.sleep(for: .seconds(2)); let none = try await sent("previous"), seeks = try await sent("seek"); XCTAssertEqual([none, seeks], [0, 1])
+        swipe(120); try await until(8, "the first song again") { card.label == first }; let back = try await sent("previous"); XCTAssertEqual(back, 1); try await Task.sleep(for: .seconds(1)); XCTAssertEqual(card.frame.midX, place.midX, accuracy: 1)
+        swipe(-120); swipe(-120); try await Task.sleep(for: .seconds(3)); let three = try await sent("next"); XCTAssertEqual(three, nexts + 3, "two quick ones"); XCTAssertEqual(card.frame.midX, place.midX, accuracy: 1)
+        hit("Next song").press(forDuration: 1); try await Task.sleep(for: .seconds(1)); hit("Pause").tap(); try await Task.sleep(for: .seconds(1)); card.tap(); see(app.buttons["Shuffle"]); hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1))
+        let up = app.buttons["Search Maps"].coordinate(withNormalizedOffset: .init(dx: 0.7, dy: 0.5)); up.press(forDuration: 0.02, thenDragTo: up.withOffset(.init(dx: -200, dy: 3))); see(app.buttons["Settings"], 6)
     }
 
     /// On a real phone the keys go to iOS and reach every app, with no login anywhere.
@@ -817,6 +894,154 @@ final class MusicTests: Flow {
         app.buttons["Show song names and covers"].tap(); see(app.buttons["Allow Apple Music"]); shot("music-any-connect"); app.buttons["Now Playing"].tap()
         XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("music-any-portrait"); XCTAssertTrue(hit("Pause").isHittable)
         let asked = try await calls(); XCTAssertTrue(asked.isEmpty, "Spotify is not needed: \(asked)")
+    }
+
+    // MARK: The library
+
+    /// Every command Spotify got: method, path, query, body.
+    func log(_ path: String) async throws -> [(method: String, query: [String: String], body: [String: Any])] {
+        let all = try JSONSerialization.jsonObject(with: try await fake("log")) as? [[Any]] ?? []
+        return all.filter { $0[1] as? String == path }.map { ($0[0] as! String, $0[2] as? [String: String] ?? [:], $0[3] as? [String: Any] ?? [:]) }
+    }
+    func library(landscape: Bool = true, extra: [String] = []) async throws {
+        launch(landscape: landscape, extra: extra); try await logIn()
+        app.buttons["Library"].tap(); see(app.buttons["Play Macet"])
+    }
+    var list: XCUIElement { app.collectionViews.firstMatch }
+    /// A song in a list, not the one on the player.
+    func song(_ title: String) -> XCUIElement { app.buttons.matching(NSPredicate(format: "identifier == 'song' AND label BEGINSWITH %@", title + ",")).firstMatch }
+    func drag(_ e: XCUIElement, _ dx: CGFloat, _ dy: CGFloat = 0) {
+        let from = e.coordinate(withNormalizedOffset: .init(dx: 0.2, dy: 0.5))
+        from.press(forDuration: 0.03, thenDragTo: from.withOffset(.init(dx: dx, dy: dy)), withVelocity: .default, thenHoldForDuration: 0.05)
+    }
+    /// The heart in the same row.
+    func heart(_ row: XCUIElement, _ name: String) -> XCUIElement? {
+        app.buttons.matching(NSPredicate(format: "label == %@", name)).allElementsBoundByIndex.first { abs($0.frame.midY - row.frame.midY) < 8 && $0.isHittable }
+    }
+    func turn(_ to: UIDeviceOrientation) async throws { XCUIDevice.shared.orientation = to; try await Task.sleep(for: .seconds(2)) }
+    /// Big enough for a finger, on the screen, and nothing on top of each other.
+    func tidy(_ names: [String], _ line: UInt = #line) {
+        let boxes = names.map { ($0, hit($0).frame) }
+        for (name, box) in boxes {
+            XCTAssertGreaterThanOrEqual(min(box.width, box.height), 43.5, "\(name) \(box)", line: line)
+            for (other, its) in boxes where other != name { XCTAssertFalse(box.insetBy(dx: 1, dy: 1).intersects(its), "\(name) \(box) on \(other) \(its)", line: line) }
+        }
+    }
+
+    func testHeartsReachSpotify() async throws {
+        launch(); try await logIn()
+        XCTAssertTrue(hit("Like").isHittable); tidy(["Like", "Library", "Shuffle", "Next song"]); shot("heart-playing")
+        hit("Like").tap(); XCTAssertTrue(hit("Remove from Liked Songs").isSelected)
+        try await until(8, "the like reached Spotify") { try await log("/me/library").contains { $0.method == "PUT" && $0.query["uris"]?.hasPrefix("spotify:track:s") == true } }
+        hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); shot("heart-dash")
+        // Right after the big page closed, XCTest calls the keys of this card covered although taps arrive. So: a finger on the spot.
+        func finger(_ name: String) { let f = app.buttons[name].firstMatch.frame; app.coordinate(withNormalizedOffset: .zero).withOffset(.init(dx: f.midX, dy: f.midY)).tap() }
+        see(app.buttons["Remove from Liked Songs"]); XCTAssertFalse(app.buttons["Remove from Liked Songs"].frame.intersects(app.buttons["Next song"].firstMatch.frame))
+        // Twice in a row ends where it began.
+        finger("Remove from Liked Songs"); see(app.buttons["Like"], 3); finger("Like"); try await Task.sleep(for: .seconds(2)); XCTAssertTrue(hit("Remove from Liked Songs").isHittable)
+        let last = try await log("/me/library").last?.method; XCTAssertEqual(last, "PUT")
+        try await turn(.portrait); shot("heart-dash-portrait"); XCTAssertTrue(hit("Remove from Liked Songs").isHittable)
+        hit("Music").tap(); see(app.buttons["Library"]); try await Task.sleep(for: .seconds(1)); tidy(["Remove from Liked Songs", "Library", "Shuffle", "Next song"]); shot("heart-playing-portrait")
+        app.buttons["Library"].tap(); app.buttons["Playlists"].tap(); app.buttons["Macet"].tap(); see(song("Song p1"))
+        try await Task.sleep(for: .seconds(1)); try XCTUnwrap(heart(song("Song p1"), "Like")).tap()
+        try await until(8, "the heart of the row reached Spotify") { try await log("/me/library").contains { $0.method == "PUT" && $0.query["uris"] == "spotify:track:p1" } }
+        XCTAssertNotNil(heart(song("Song p1"), "Remove from Liked Songs")); XCTAssertNotNil(heart(song("Song p2"), "Like"))
+        try await fake("down"); try XCTUnwrap(heart(song("Song p2"), "Like")).tap(); see(text("No connection"), 15); shot("heart-offline"); XCTAssertNotNil(heart(song("Song p2"), "Like"), "a like that failed must not stay")
+    }
+
+    func testLikedSongsQueueAndTabs() async throws {
+        try await library(); shot("library-playlists"); tidy(["Now Playing", "Playlists", "Liked Songs", "Albums", "Artists", "Queue"])
+        app.buttons["Liked Songs"].tap(); see(song("Liked Song 0")); try await Task.sleep(for: .seconds(1)); shot("library-liked")
+        XCTAssertNotNil(heart(song("Liked Song 0"), "Remove from Liked Songs"))
+        // Up and down is no swipe, and neither is a short nudge.
+        drag(song("Liked Song 1"), 28); try await Task.sleep(for: .seconds(1)); let before = song("Liked Song 1").frame.minY; drag(song("Liked Song 1"), 12, -60); try await Task.sleep(for: .seconds(1)); XCTAssertTrue(!song("Liked Song 1").exists || song("Liked Song 1").frame.minY < before - 20, "a finger on a song scrolls the list")
+        var queued = try await log("/me/player/queue"); XCTAssertTrue(queued.isEmpty, "a nudge")
+        let played = try await log("/me/player/play").count
+        list.swipeDown(); list.swipeDown(); try await Task.sleep(for: .seconds(1)); see(song("Liked Song 1")); drag(song("Liked Song 1"), 480); see(text("Added to the queue"), 4); shot("library-queued")
+        queued = try await log("/me/player/queue"); XCTAssertEqual(queued.map { $0.query["uri"] }, ["spotify:track:l1"])
+        let still = try await log("/me/player/play").count; XCTAssertEqual(still, played, "a swipe is no tap")
+        song("Liked Song 1").tap()
+        try await until(8, "the songs from there on") { let uris = try await log("/me/player/play").last?.body["uris"] as? [String]; return uris?.first == "spotify:track:l1" && uris!.count >= 49 }
+        XCTAssertTrue(app.buttons["Liked Songs"].exists, "stays on the page")
+        for _ in 0..<30 where !song("Liked Song 52").exists { list.swipeUp(velocity: .fast) }
+        XCTAssertTrue(song("Liked Song 52").exists, "the second page"); shot("library-liked-more")
+        app.buttons["Queue"].tap(); see(song("Song q0")); try await Task.sleep(for: .seconds(1)); shot("library-queue")
+        song("Song q0").tap(); try await until(8, "the queue from there on") { (try await log("/me/player/play").last?.body["uris"] as? [String])?.first == "spotify:track:q0" }
+        app.buttons["Albums"].tap(); see(app.buttons["Play Saved Album 0"]); app.buttons["Artists"].tap(); see(app.buttons["Play Followed Artist 1"]); shot("library-artists")
+        // The last tab is still there after a look at the player.
+        app.buttons["Now Playing"].tap(); app.buttons["Library"].tap(); see(app.buttons["Play Followed Artist 1"])
+        app.buttons["Play Followed Artist 1"].tap(); see(app.buttons["Shuffle"]); try await until(8, "the artist") { let body = try await log("/me/player/play").last?.body; return body?["context_uri"] as? String == "spotify:artist:a1" && body?["offset"] == nil }
+        app.buttons["Library"].tap(); app.buttons["Liked Songs"].tap(); see(app.buttons["Shuffle play"]); app.buttons["Shuffle play"].tap()
+        try await until(8, "shuffled") { let on = try await log("/me/player/shuffle").last?.query["state"], n = (try await log("/me/player/play").last?.body["uris"] as? [String])?.count; return on == "true" && n == 50 }
+    }
+
+    func testPlaylistsAndAlbums() async throws {
+        try await library(landscape: false); shot("library-portrait"); tidy(["Now Playing", "Playlists", "Liked Songs"])
+        // A second one while the first still loads.
+        app.buttons["Gym"].tap(); app.buttons["Back"].tap(); app.buttons["Macet"].tap(); see(song("Song p2")); try await Task.sleep(for: .seconds(1)); shot("library-songs-portrait"); tidy(["Back", "Play", "Shuffle play"])
+        song("Song p2").tap()
+        try await until(8, "the third song, and the playlist after it") { let body = try await log("/me/player/play").last?.body; return body?["context_uri"] as? String == "spotify:playlist:1" && (body?["offset"] as? [String: String])?["uri"] == "spotify:track:p2" }
+        XCTAssertTrue(app.buttons["Back"].exists, "stays on the page")
+        try await turn(.landscapeRight); shot("library-songs")
+        for _ in 0..<20 where !song("My own file").exists { list.swipeUp(velocity: .fast) }
+        try await Task.sleep(for: .seconds(1)); let mine = song("My own file"); shot("library-own-file"); XCTAssertNil(heart(mine, "Like")); drag(mine, 480); try await Task.sleep(for: .seconds(1)); let queued = try await log("/me/player/queue"); XCTAssertTrue(queued.isEmpty)
+        app.buttons["Back"].tap(); app.buttons["Galau Malam Minggu"].tap(); see(text("does not let other apps show these songs")); shot("library-secret"); XCTAssertFalse(app.buttons["Try again"].exists)
+        app.buttons["Play"].tap(); try await until(8, "it can still be played") { try await log("/me/player/play").last?.body["context_uri"] as? String == "spotify:playlist:2" }
+        app.buttons["Back"].tap(); app.buttons["Albums"].tap(); app.buttons["Saved Album 1"].tap(); see(song("Song x3")); app.buttons["Shuffle play"].tap()
+        try await until(8, "the album, shuffled") { let on = try await log("/me/player/shuffle").last?.query["state"], what = try await log("/me/player/play").last?.body["context_uri"] as? String; return on == "true" && what == "spotify:album:a1" }
+        app.buttons["Back"].tap(); app.buttons["Playlists"].tap(); try await fake("down"); app.buttons["Gym"].tap(); see(app.buttons["Try again"], 15); shot("library-offline")
+        try await fake("ok"); app.buttons["Try again"].tap(); see(song("Song p0"))
+    }
+
+    func testSearchInSpotify() async throws {
+        try await library(); let field = app.textFields["Search Spotify"]; field.tap(); field.typeText("a+b & #1"); see(song("Song f0")); shot("library-search-typing")
+        list.swipeUp(); try await Task.sleep(for: .seconds(1)); shot("library-search")
+        for _ in 0..<8 where !app.buttons["Play Found Artist"].isHittable { list.swipeUp() }
+        for name in ["Found Playlist", "Found Album"] { XCTAssertTrue(app.buttons[name].exists, name) }; shot("library-search-end")
+        app.buttons["Found Album"].tap(); see(song("Song x0")); app.buttons["Back"].tap(); see(app.buttons["Found Album"])
+        app.buttons["Clear"].tap(); see(app.buttons["Play Macet"])
+        field.tap(); field.typeText("nothing"); see(app.staticTexts["Nothing found"]); shot("library-nothing")
+        app.buttons["Clear"].tap(); field.typeText("nothing"); see(app.staticTexts["Nothing found"]); app.buttons["Clear"].tap(); field.typeText("x")
+        try await turn(.portrait); see(song("Song f1")); shot("library-search-portrait"); drag(song("Song f1"), 300); see(text("Added to the queue"), 4)
+        let queued = try await log("/me/player/queue"); XCTAssertEqual(queued.map { $0.query["uri"] }, ["spotify:track:f1"])
+        song("Song f1").tap(); try await until(8, "the result and what follows it") { (try await log("/me/player/play").last?.body["uris"] as? [String])?.first == "spotify:track:f1" }
+    }
+
+    /// The login of somebody who used Shotgun before it had a library.
+    func testOldLoginAsksOnceMore() async throws {
+        try await fake("oldlogin"); try await library(landscape: false)
+        app.buttons["Liked Songs"].tap(); see(text("Log in once more")); shot("library-old-login-portrait"); try await turn(.landscapeRight); shot("library-old-login")
+        app.buttons["Playlists"].tap(); app.buttons["Macet"].tap(); see(song("Song p0")); app.buttons["Back"].tap()
+        app.buttons["Queue"].tap(); see(song("Song q0"))
+        app.buttons["Now Playing"].tap(); hit("Like").tap(); see(text("Log in once more"))
+        try await fake("ok"); app.buttons["Log in"].tap()
+        let go = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Continue"]; see(go); go.tap()
+        see(song("Liked Song 0"), 20); XCTAssertFalse(text("Log in once more").exists)
+    }
+
+    func testSpotifyButtonOpensTheLibraryHere() async throws {
+        launch(extra: ["-allapps"]); allApps(); hit("Spotify").tap(); see(text("Connect Spotify")); XCTAssertEqual(app.state, .runningForeground)
+        hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); try await logIn()
+        allApps(); hit("Spotify").tap(); see(app.buttons["Play Macet"]); XCTAssertEqual(app.state, .runningForeground); shot("library-from-app-button")
+        hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); app.buttons["Music"].tap(); see(app.buttons["Shuffle"])
+        // Logging out while a list is open.
+        app.buttons["Library"].tap(); app.buttons["Liked Songs"].tap(); try await fake("expired"); see(text("Connect Spotify"), 25); shot("library-logged-out")
+    }
+
+    /// The keys of iOS are pretended here, so this shows the order of things, not that a real iPhone wakes Spotify.
+    func testASleepingSpotifyIsWokenOnce() async throws {
+        launch(); try await logIn(); launch(reset: false, extra: ["-fakemedia"]); app.buttons["Music"].tap(); see(app.buttons["Library"], 20); try await Task.sleep(for: .seconds(2)); try await fake("asleep")
+        hit("Pause").tap(); XCTAssertTrue(hit("Play").isHittable); app.buttons["Library"].tap()
+        app.buttons["Macet"].tap(); see(song("Song p0")); XCTAssertFalse(app.buttons["Open Spotify"].exists)
+        song("Song p0").tap(); see(text("Waking up Spotify"), 4); shot("library-waking"); see(app.buttons["Open Spotify"], 10); try await Task.sleep(for: .seconds(1)); shot("library-asleep")
+        try await turn(.portrait); shot("library-asleep-portrait"); tidy(["Back", "Play", "Open Spotify"])
+        song("Song p1").tap(); see(text("Waking up Spotify"), 4); try await fake("idle")
+        try await until(12, "played on the phone that woke up") { try await log("/me/player/play").contains { $0.query["device_id"] == "phone" && ($0.body["offset"] as? [String: String])?["uri"] == "spotify:track:p1" } }
+        XCTAssertTrue(app.buttons["Open Spotify"].waitForNonExistence(timeout: 5))
+        // Without the keys the button shows as soon as Spotify sleeps.
+        launch(reset: false); app.buttons["Music"].tap(); see(app.buttons["Library"], 20); app.buttons["Library"].tap(); see(app.buttons["Play Macet"]); try await fake("asleep")
+        app.buttons["Queue"].tap(); see(app.staticTexts["Nothing in the queue"]); app.buttons["Playlists"].tap(); app.buttons["Play Macet"].tap(); see(app.buttons["Open Spotify"], 10); shot("asleep-playing")
+        app.buttons["Library"].tap(); see(app.buttons["Open Spotify"])
     }
 
     func testSpotifyAsleepIdleOrOnAnotherDevice() async throws {

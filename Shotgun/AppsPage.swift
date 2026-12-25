@@ -9,7 +9,7 @@ struct Launcher: Identifiable {
     var bundle: String
     var id: String { name }
     var url: URL { URL(string: link)! }
-    var playsMusic: Bool { ["Spotify", "Apple Music", "SoundCloud", "YouTube Music", "Podcasts"].contains(name) }
+    var playsMusic: Bool { ["Apple Music", "SoundCloud", "YouTube Music", "Podcasts"].contains(name) }
 
     static let all = [
         Launcher(name: "Spotify", symbol: "waveform", color: .init(red: 0.07, green: 0.50, blue: 0.24), link: "spotify:", bundle: "com.spotify.client"),
@@ -44,7 +44,7 @@ struct Launcher: Identifiable {
 
 /// Everything that can stand on the app pages and in the sidebar: other apps, and what Shotgun does itself.
 struct HomeApp: Identifiable {
-    enum Action { case open(URL), saveParking(Place), findCar, settings, sidebar, news, cameras, page(Page) }
+    enum Action { case open(URL), saveParking(Place), findCar, settings, sidebar, news, cameras, page(Page), library }
     var name: String, symbol: String, color: Color, action: Action, bundle: String? = nil
     var id: String { name }
     static let perPage = 8
@@ -68,7 +68,7 @@ struct HomeApp: Identifiable {
         own.append(.init(name: "Road cameras", symbol: "video.fill", color: .teal, action: .cameras))
         own.append(.init(name: "Settings", symbol: "gearshape.fill", color: .gray, action: .settings))
         own.append(.init(name: "Edit sidebar", symbol: "sidebar.left", color: .indigo, action: .sidebar))
-        let others = Launcher.installed.map { HomeApp(name: $0.name, symbol: $0.symbol, color: $0.color, action: .open($0.url), bundle: $0.bundle) }
+        let others = Launcher.installed.map { HomeApp(name: $0.name, symbol: $0.symbol, color: $0.color, action: $0.name == "Spotify" ? .library : .open($0.url), bundle: $0.bundle) }
         // Our own apps stay on the first page.
         let first = perPage - 6
         return Array(others.prefix(first)) + own + Array(others.dropFirst(first))
@@ -82,6 +82,7 @@ struct HomeAppButton<Face: View>: View {
     @ViewBuilder let face: Face
     @Environment(Settings.self) private var settings
     @Environment(Player.self) private var player
+    @Environment(Library.self) private var library
     @Environment(NavModel.self) private var nav
     @Environment(\.openPage) private var openPage
     @Environment(\.openSheet) private var openSheet
@@ -97,6 +98,7 @@ struct HomeAppButton<Face: View>: View {
             case .settings: openSheet(.settings)
             case .sidebar: openSheet(.sidebar)
             case .page(let page): openPage(page)
+            case .library: library.screen = .library; openPage(.music)
             case .news: openSheet(.news)
             case .cameras: openSheet(.cameras)
             }
@@ -209,7 +211,7 @@ struct SettingsPage: View {
 
 /// Opened by the main screen, not by the button: buttons move while apps come and go, and would take their page with them.
 enum Sheet: String, Identifiable {
-    case settings, sidebar, news, cameras
+    case settings, sidebar, news, cameras, traffic
     var id: Self { self }
     @ViewBuilder var page: some View {
         switch self {
@@ -217,6 +219,7 @@ enum Sheet: String, Identifiable {
         case .sidebar: NavigationStack { SidebarPage(standalone: true) }
         case .news: NewsPage()
         case .cameras: CamerasPage()
+        case .traffic: TrafficPage()
         }
     }
 }

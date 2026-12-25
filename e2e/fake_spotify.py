@@ -4,6 +4,7 @@ python3 e2e/fake_spotify.py [port]      then start a debug build with SPOTIFY_BA
 POST /test/<mode> switches behaviour: ok, asleep, idle, computer, busy, premium, expired, down
 It also answers like the traffic service of TomTom: any key with "good" in it works, in mode firstout only those with "two" in it.
 With "bands" in the key all roads go straight and change their speed every 290 m, so that a route gets several colours.
+Its library: 120 liked songs, playlists, albums, artists, a queue and a search. Mode "oldlogin" is a login from before the library was asked for.
 GET  /test/log lists the player calls received, so tests can check what the app really sent.
 """
 import base64, hashlib, json, struct, sys, time, zlib
@@ -11,10 +12,18 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 SONGS = [("Night Drive to Suramadu", "The Fixtures", 214), ("A Very Long Song Title That Does Not Fit On One Line Of The Card", "Someone, Someone Else and Friends", 187), ("Hujan", "Test Band", 9)]
+LOVED = [(f"Liked Song {n}", "Artist %d" % (n % 7), 180) for n in range(120)]
 S = {}
 
+def song_of(uri):
+    """The title, artist and length behind an address like spotify:track:l7."""
+    kind = uri.split(":")[-1]
+    if kind[0] == "s": return SONGS[int(kind[1:]) % 3]
+    if kind[0] == "l": return LOVED[int(kind[1:]) % 120]
+    return (f"Song {kind}", "Somebody", 200)
+
 def reset(mode="ok"):
-    S.update(mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0)
+    S.update(mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0, now=None, queue=["spotify:track:q0", "spotify:track:q1", "spotify:track:q2"], loved={f"spotify:track:l{n}" for n in range(120)}, scopes="")
 reset()
 
 def works(key): return 200 if "good" in key and not (S["mode"] == "firstout" and "two" not in key) else 429 if "good" in key else 403
@@ -57,13 +66,14 @@ class H(BaseHTTPRequestHandler):
         data = b"" if body is None else body if isinstance(body, bytes) else json.dumps(body).encode()
         self.send_response(code)
         for k, v in head.items(): self.send_header(k.replace("_", "-"), v)
-        for k, v in (("Origin", "*"), ("Headers", "authorization, content-type"), ("Methods", "GET, PUT, POST"), ("Expose-Headers", "Retry-After")): self.send_header(f"Access-Control-{'Allow-' if k != 'Expose-Headers' else ''}{k}", v)
+        for k, v in (("Origin", "*"), ("Headers", "authorization, content-type"), ("Methods", "GET, PUT, POST, DELETE"), ("Expose-Headers", "Retry-After")): self.send_header(f"Access-Control-{'Allow-' if k != 'Expose-Headers' else ''}{k}", v)
         self.send_header("Content-Type", kind); self.send_header("Content-Length", str(len(data))); self.end_headers(); self.wfile.write(data)
     def fail(self, code, message, reason=None, **head): self.out(code, {"error": {"status": code, "message": message, "reason": reason}}, **head)
     def do_OPTIONS(self): self.out(204)
     def do_GET(self): self.go("GET")
     def do_PUT(self): self.go("PUT")
     def do_POST(self): self.go("POST")
+    def do_DELETE(self): self.go("DELETE")
 
     def go(self, method):
         u = urlparse(self.path); q = {k: v[0] for k, v in parse_qs(u.query).items()}
@@ -104,7 +114,7 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/authorize":
             back = q["redirect_uri"]
             assert q["code_challenge_method"] == "S256" and (back == "shotgun-login://callback" or back.startswith("http://127.0.0.1:")), q
-            S["n"] += 1; code = f"c{S['n']}"; S["codes"][code] = q["code_challenge"]
+            S["n"] += 1; code = f"c{S['n']}"; S["codes"][code] = q["code_challenge"]; S["scopes"] = q["scope"]
             return self.out(302, Location=f"{back}?code={code}&state={q['state']}" + (f"&spotify={base}" if back.startswith("http") else ""))
         if u.path == "/api/token":
             f = {k: v[0] for k, v in parse_qs(raw.decode()).items()}
@@ -113,11 +123,39 @@ class H(BaseHTTPRequestHandler):
                 if S["codes"].pop(f["code"], None) != made: return self.out(400, {"error": "invalid_grant"})
             elif S["mode"] == "expired" or f["refresh_token"] != S["refresh"]: return self.out(400, {"error": "invalid_grant"})
             S["n"] += 1; token = f"t{S['n']}"; S["tokens"].add(token); S["refresh"] = f"r{S['n']}"
-            return self.out(200, {"access_token": token, "refresh_token": S["refresh"], "expires_in": 3600, "token_type": "Bearer"})
+            return self.out(200, {"access_token": token, "refresh_token": S["refresh"], "expires_in": 3600, "token_type": "Bearer", "scope": "user-read-playback-state" if S["mode"] == "oldlogin" else S["scopes"]})
         if (self.headers.get("Authorization") or "")[7:] not in S["tokens"]: return self.fail(401, "The access token expired")
         if S["mode"] == "busy": return self.fail(429, "Too many requests", "QUOTA_EXCEEDED", Retry_After="5")
         path = u.path.removeprefix("/v1")
         if method != "GET": S["log"].append([method, path, q, json.loads(raw or b"{}")])
+        def track(uri):
+            t, a, d = song_of(uri); return {"id": uri.split(":")[-1], "uri": uri, "type": "track", "name": t, "duration_ms": d * 1000, "artists": [{"name": a, "uri": "spotify:artist:a0"}], "album": {"name": "Album", "uri": "spotify:album:b0", "images": [{"url": f"{base}/art/{uri.split(':')[-1]}"}]}}
+        def page(items, most=50):
+            size, start = int(q.get("limit", 20)), int(q.get("offset", 0))
+            if size > most: return self.fail(400, "Invalid limit")
+            more = start + size < len(items)
+            return self.out(200, {"items": items[start:start + size], "offset": start, "limit": size, "total": len(items), "next": f"{base}{u.path}?offset={start + size}&limit={size}" if more else None})
+        group = lambda kind, n, name, by="Somebody": {"id": f"{kind[0]}{n}", "uri": f"spotify:{kind}:{kind[0]}{n}", "type": kind, "name": name, "images": [{"url": f"{base}/art/{kind[0]}{n}"}], "artists": [{"name": by}], "owner": {"display_name": by}}
+        needs = lambda scope: scope in S["scopes"] and S["mode"] != "oldlogin"
+        if path in ("/me/tracks", "/me/albums", "/me/library/contains") and not needs("user-library-read"): return self.fail(403, "Insufficient client scope")
+        if path == "/me/library" and not needs("user-library-modify"): return self.fail(403, "Insufficient client scope")
+        if path == "/me/following" and not needs("user-follow-read"): return self.fail(403, "Insufficient client scope")
+        if path == "/me/tracks": return page([{"added_at": "2026-01-01T00:00:00Z", "track": track(f"spotify:track:l{n}")} for n in range(120) if f"spotify:track:l{n}" in S["loved"]])
+        if path == "/me/albums": return page([{"album": group("album", n, f"Saved Album {n}")} for n in range(3)])
+        if path == "/me/following": return self.out(200, {"artists": {"items": [group("artist", n, f"Followed Artist {n}") for n in range(3)], "next": None, "cursors": {"after": None}, "total": 3}})
+        if path == "/me/library/contains": return self.out(200, [x in S["loved"] for x in q["uris"].split(",")]) if len(q["uris"].split(",")) <= 40 else self.fail(400, "Too many ids")
+        if path == "/me/library":
+            for x in q["uris"].split(","): S["loved"].add(x) if method == "PUT" else S["loved"].discard(x)
+            return self.out(200)
+        # Playlist 2 belongs to Spotify: it can be played, but its songs are a secret.
+        if path == "/playlists/2/items": return self.fail(404, "Not found.")
+        if path.startswith("/playlists/") and path.endswith("/items"): return page([{"item": track(f"spotify:track:p{n}")} for n in range(60)] + [{"item": None}, {"is_local": True, "item": {"name": "My own file", "uri": "spotify:local:x", "duration_ms": 1000, "artists": [], "album": {"images": []}}}], 100)
+        if path.startswith("/albums/") and path.endswith("/tracks"): return page([{k: v for k, v in track(f"spotify:track:x{n}").items() if k != "album"} for n in range(12)])
+        if path == "/search":
+            if int(q.get("limit", 5)) > 10: return self.fail(400, "Invalid limit")
+            if q["q"] == "nothing": return self.out(200, {k + "s": {"items": [], "next": None} for k in q["type"].split(",")})
+            found = {"track": [track(f"spotify:track:f{n}") for n in range(10)], "playlist": [None, group("playlist", 7, "Found Playlist")], "album": [group("album", 8, "Found Album")], "artist": [group("artist", 9, "Found Artist")]}
+            return self.out(200, {k + "s": {"items": found[k], "next": None} for k in q["type"].split(",")})
         if path == "/me/playlists":
             names = ["Tol Surabaya Malang", "Macet", "Galau Malam Minggu", "Road Trip With Everyone 2026", "Podcasts", "Gym"]
             return self.out(200, {"items": [None] + [{"id": str(i), "name": n, "uri": f"spotify:playlist:{i}", "images": None if i == 4 else [{"url": f"{base}/art/p{i}"}]} for i, n in enumerate(names)]})
@@ -131,16 +169,20 @@ class H(BaseHTTPRequestHandler):
         S["since"] = now
         if path == "/me/player" and method == "GET":
             if S["mode"] in ("asleep", "idle"): return self.out(204)
-            t, a, d = SONGS[S["song"]]
+            uri = S["now"] or f"spotify:track:s{S['song']}"; t, a, d = song_of(uri)
             return self.out(200, {"is_playing": S["playing"], "progress_ms": int(S["at"] * 1000), "shuffle_state": S["shuffle"],
                                   "device": {"id": "mac", "name": "MacBook", "type": "Computer"} if S["mode"] == "computer" else {"id": "phone", "name": "iPhone", "type": "Smartphone"},
-                                  "item": {"name": t, "duration_ms": d * 1000, "artists": [{"name": a}], "album": {"images": [{"url": f"{base}/art/s{S['song']}"}]}}})
+                                  "item": {"uri": uri, "id": uri.split(":")[-1], "type": "track", "name": t, "duration_ms": d * 1000, "artists": [{"name": a}], "album": {"images": [{"url": f"{base}/art/s{S['song']}"}]}}})
+        if path == "/me/player/queue" and method == "GET":
+            if S["mode"] in ("asleep", "idle"): return self.out(200, {"currently_playing": None, "queue": []})
+            return self.out(200, {"currently_playing": track(S["now"] or f"spotify:track:s{S['song']}"), "queue": [track(x) for x in S["queue"]]})
         if S["mode"] == "asleep" or (S["mode"] == "idle" and "device_id" not in q): return self.fail(404, "Player command failed: No active device found", "NO_ACTIVE_DEVICE")
         S["mode"] = "ok"
-        if path == "/me/player/play": S["playing"] = True; S["at"] = 0 if b"context_uri" in raw else S["at"]
+        if path == "/me/player/play": S["playing"] = True; S["at"] = 0 if b"uri" in raw else S["at"]; want = json.loads(raw or b"{}"); S["now"] = (want.get("uris") or [None])[0] or (want.get("offset") or {}).get("uri") or S["now"]
+        elif path == "/me/player/queue": S["queue"].insert(0, q["uri"])
         elif path == "/me/player/pause": S["playing"] = False
-        elif path == "/me/player/next": S["song"] = (S["song"] + 1) % 3; S["at"] = 0; S["playing"] = True
-        elif path == "/me/player/previous": S["song"] = (S["song"] - 1) % 3; S["at"] = 0; S["playing"] = True
+        elif path == "/me/player/next": S["now"] = None; S["song"] = (S["song"] + 1) % 3; S["at"] = 0; S["playing"] = True
+        elif path == "/me/player/previous": S["now"] = None; S["song"] = (S["song"] - 1) % 3; S["at"] = 0; S["playing"] = True
         elif path == "/me/player/seek": S["at"] = int(q["position_ms"]) / 1000
         elif path == "/me/player/shuffle": S["shuffle"] = q["state"] == "true"
         elif path == "/me/player": S["playing"] = True

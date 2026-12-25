@@ -40,13 +40,16 @@ struct SystemMedia {
     private var applePosition = (at: 0.0, since: Date.now)
     private(set) var readsAppleMusic = MPMediaLibrary.authorizationStatus() == .authorized
 
-    init(spotify: Spotify) { self.spotify = spotify }
+    init(spotify: Spotify) { self.spotify = spotify; spotify.keys = system }
 
     /// The keys work for every app.
     var controlsAll: Bool { system != nil && spotify.elsewhere == nil }
+    /// There is something to skip: iOS takes the keys, or Spotify is there.
+    var canSkip: Bool { controlsAll || (spotify.isLoggedIn && trouble != .asleep) }
     var isPlaying: Bool { controlsAll ? systemPlaying : spotify.isPlaying }
     private var showsApple: Bool { controlsAll && apple != nil && (apple!.playing || !spotify.isPlaying) }
 
+    /// Only a song of Spotify has a uri.
     var track: Track? {
         if showsApple { return apple?.track }
         guard controlsAll else { return spotify.track }

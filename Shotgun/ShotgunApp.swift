@@ -7,6 +7,7 @@ import SwiftUI
     @State private var nav: NavModel
     @State private var spotify: Spotify
     @State private var player: Player
+    @State private var library: Library
     @State private var car: CarSound
     @State private var google: GoogleDrive
     @State private var news: RoadNews
@@ -16,6 +17,7 @@ import SwiftUI
         let settings = Settings()
         _settings = State(initialValue: settings)
         let nav = NavModel(settings: settings), car = CarSound(settings: settings)
+        nav.inCar = { [weak car] in car?.moving(at: $0) ?? false }
         car.parked = { [weak nav] in
             guard let here = nav?.location?.coordinate else { return }
             settings.car = Place(name: "My car", detail: "", latitude: here.latitude, longitude: here.longitude)
@@ -28,6 +30,7 @@ import SwiftUI
         let spotify = Spotify(settings: settings)
         _spotify = State(initialValue: spotify)
         _player = State(initialValue: Player(spotify: spotify))
+        _library = State(initialValue: Library(spotify: spotify))
     }
 
     var body: some Scene {
@@ -37,7 +40,7 @@ import SwiftUI
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(car).environment(google).environment(news).environment(forecast)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast)
         }
     }
 }
@@ -54,6 +57,7 @@ struct Dash: View {
     @Environment(Spotify.self) private var spotify
     @Environment(\.scenePhase) private var scene
     @Environment(Player.self) private var player
+    @Environment(Library.self) private var library
     @Environment(RoadNews.self) private var news
     @Environment(Forecast.self) private var forecast
     /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
@@ -125,6 +129,7 @@ struct Dash: View {
         .onChange(of: page) {
             following = true
             if page != .dash { leaving.drop() }
+            if page != .music { library.screen = .playing }
             // The dashboard and the app pages stand where the swipe left them. Any other way there starts in place.
             if page != .apps { pager.jump(to: 0) } else if pager.at == 0 { pager.jump(to: 1) }
             nav.traffic.asleep = !page.showsMap
@@ -384,13 +389,33 @@ struct AppIcon: View {
     }
 }
 
-/// Big touch targets that answer at once.
+/// Big touch targets that answer at once: they sink in under the finger and spring back.
 struct Press: ButtonStyle {
-    func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .opacity(configuration.isPressed ? 0.7 : 1)
-            .scaleEffect(configuration.isPressed ? 0.95 : 1)
-            .animation(.spring(duration: configuration.isPressed ? 0.1 : 0.3, bounce: 0), value: configuration.isPressed)
+    /// Like the keys of the lock screen: the symbol shrinks and a round light comes up behind it.
+    var lit = false
+    func makeBody(configuration: Configuration) -> some View { Pressed(label: configuration.label, held: configuration.isPressed, lit: lit) }
+
+    private struct Pressed: View {
+        let label: Configuration.Label
+        let held: Bool, lit: Bool
+        /// A quick tap is over within a picture or two. It stays down long enough to be seen.
+        @State private var down = false
+        @State private var since = Date.distantPast
+        @Environment(\.accessibilityReduceMotion) private var calm
+        var body: some View {
+            let down = down || held, calm = calm, lit = lit
+            label
+                .opacity(down ? (lit ? 0.85 : 0.7) : 1)
+                // Large ones sink in by as many points as small ones, not by as much of their size.
+                .visualEffect { view, box in view.scaleEffect(!down || calm ? 1 : lit ? 0.78 : max(0.86, 1 - 9 / max(1, box.size.width))) }
+                .background { if lit { Circle().fill(.white.opacity(down ? 0.2 : 0)).scaleEffect(down || calm ? 1 : 0.6).padding(-4) } }
+                .animation(down ? .spring(duration: 0.12, bounce: 0) : .spring(duration: 0.4, bounce: calm ? 0 : 0.4), value: down)
+                .onChange(of: held) {
+                    if held { self.down = true; since = .now; return }
+                    let left = 0.13 - Date.now.timeIntervalSince(since)
+                    Task { if left > 0 { try? await Task.sleep(for: .seconds(left)) }; if !held { self.down = false } }
+                }
+        }
     }
 }
 

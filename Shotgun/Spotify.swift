@@ -7,23 +7,59 @@ nonisolated struct Track: Equatable {
     var artist: String
     var art: URL?
     var duration: Double
+    var uri: String? = nil
+    /// Podcasts and the driver's own files cannot go to the liked songs.
+    var canLike: Bool { uri?.hasPrefix("spotify:track:") == true }
+    /// Spotify plays the driver's own files only on the device that has them.
+    var isRemote: Bool { uri?.hasPrefix("spotify:local:") == false }
 }
 
-nonisolated struct Playlist: Identifiable, Equatable {
+/// A playlist, an album or an artist.
+nonisolated struct Shelf: Identifiable, Equatable {
     var id: String
     var name: String
     var uri: String
     var art: URL?
+    var by = ""
+    var isArtist: Bool { uri.hasPrefix("spotify:artist:") }
+    var isAlbum: Bool { uri.hasPrefix("spotify:album:") }
 }
 
 /// What Spotify's JSON looks like. Only used to read replies.
 nonisolated enum SpotifyJSON {
     struct Image: Decodable { var url: String }
     struct Named: Decodable { var name: String }
+    /// One item Spotify sends broken, or empty, must not lose the whole list.
+    struct Lossy<T: Decodable>: Decodable {
+        var value: T?
+        init(from decoder: Decoder) throws { value = try? T(from: decoder) }
+    }
+    struct Page<T: Decodable>: Decodable {
+        var items: [Lossy<T>?]
+        var next: String?
+        var total: Int?
+        var good: [T] { items.compactMap { $0?.value } }
+    }
+    struct Group: Decodable {
+        var id: String, name: String, uri: String
+        var images: [Image]?, artists: [Named]?, owner: Owner?
+        struct Owner: Decodable { var display_name: String? }
+    }
+    struct Saved: Decodable { var track: Item }
+    struct SavedAlbum: Decodable { var album: Group }
+    struct Entry: Decodable { var item: Item }
+    struct Following: Decodable {
+        var artists: Artists
+        struct Artists: Decodable { var items: [Lossy<Group>?]; var next: String?; var cursors: Cursors? }
+        struct Cursors: Decodable { var after: String? }
+    }
+    struct Found: Decodable { var tracks: Page<Item>?, playlists: Page<Group>?, albums: Page<Group>?, artists: Page<Group>? }
+    struct Queue: Decodable { var queue: [Lossy<Item>?] }
     struct Album: Decodable { var images: [Image]? }
     struct Device: Decodable { var id: String?; var name: String; var type: String; var is_restricted: Bool? }
     struct Item: Decodable {
         var name: String
+        var uri: String?
         var duration_ms: Double
         var artists: [Named]?
         var album: Album?
@@ -33,21 +69,23 @@ nonisolated enum SpotifyJSON {
     }
     struct Player: Decodable { var is_playing: Bool; var progress_ms: Double?; var shuffle_state: Bool?; var item: Item?; var device: Device? }
     struct Devices: Decodable { var devices: [Device] }
-    struct Lists: Decodable {
-        struct List: Decodable { var id: String; var name: String; var uri: String; var images: [Image]? }
-        var items: [List?]
-    }
-    struct Token: Decodable { var access_token: String; var refresh_token: String?; var expires_in: Double }
+    struct Token: Decodable { var access_token: String; var refresh_token: String?; var expires_in: Double; var scope: String? }
     struct Failure: Decodable {
         struct Detail: Decodable { var message: String?; var reason: String? }
         var error: Detail
     }
 
-    static func track(_ i: Item) -> Track {
-        let art = i.album?.images?.first ?? i.images?.first ?? i.show?.images?.first
+    /// The songs of an album come without its cover. Rows in a list need no large picture.
+    static func track(_ i: Item, row: Bool = false, cover: URL? = nil) -> Track {
+        let art = row ? i.album?.images.flatMap(small) ?? i.images.flatMap(small) : i.album?.images?.first ?? i.images?.first ?? i.show?.images?.first
         return Track(title: i.name, artist: i.artists?.map(\.name).joined(separator: ", ") ?? i.show?.name ?? "",
-                     art: art.flatMap { URL(string: $0.url) }, duration: i.duration_ms / 1000)
+                     art: art.flatMap { URL(string: $0.url) } ?? cover, duration: i.duration_ms / 1000, uri: i.uri)
     }
+    static func shelf(_ g: Group) -> Shelf {
+        Shelf(id: g.id, name: g.name, uri: g.uri, art: g.images.flatMap(small).flatMap { URL(string: $0.url) }, by: g.artists?.map(\.name).joined(separator: ", ") ?? g.owner?.display_name ?? "")
+    }
+    /// Spotify sends the largest first, mostly 640, 300 and 64 points wide.
+    private static func small(_ all: [Image]) -> Image? { all.count > 1 ? all[all.count - 2] : all.first }
 }
 
 nonisolated enum PKCE {
@@ -62,9 +100,9 @@ nonisolated enum PKCE {
     }
 }
 
-@Observable final class Spotify: NSObject, ASWebAuthenticationPresentationContextProviding {
+@MainActor @Observable final class Spotify: NSObject, ASWebAuthenticationPresentationContextProviding {
     enum Problem: Error, Equatable {
-        case asleep, premium, offline, loggedOut, busy(Double), other(String)
+        case asleep, premium, offline, loggedOut, busy(Double), oldLogin, secret, other(String)
         var text: String {
             switch self {
             case .asleep: "Spotify is not running yet"
@@ -72,19 +110,25 @@ nonisolated enum PKCE {
             case .offline: "No connection to Spotify"
             case .loggedOut: "Log in to Spotify again"
             case .busy: "Spotify asked us to slow down. Back soon"
+            case .oldLogin: "Log in once more so Shotgun may read your library"
+            case .secret: "Spotify does not let other apps show these songs. You can still play it."
             case .other(let s): s
             }
         }
     }
 
     static let redirect = "shotgun-login://callback"
+    private static let libraryScopes = ["user-library-read", "user-library-modify", "user-follow-read"]
 
     private(set) var isLoggedIn: Bool
     private(set) var isLoggingIn = false
     private(set) var track: Track?
     private(set) var isPlaying = false
     private(set) var shuffle = false
-    private(set) var playlists: [Playlist] = []
+    /// A login from before Shotgun asked for the library.
+    private(set) var oldLogin = false
+    /// Trying to start the music app without leaving Shotgun.
+    private(set) var isWaking = false
     private(set) var problem: Problem? { didSet { if problem != nil { problemAt = .now } } }
     @ObservationIgnored private var problemAt = Date.distantPast
     /// Name of the speaker or computer that is playing, when it is not a phone.
@@ -98,6 +142,12 @@ nonisolated enum PKCE {
     @ObservationIgnored private var session: ASWebAuthenticationSession?
     /// Goes up with each command, so a reply that was already on its way cannot undo the button press on screen.
     @ObservationIgnored private var command = 0
+    /// Spotify asked for silence until then.
+    @ObservationIgnored private var quiet = Date.distantPast
+    /// The keys of iOS, where there are some.
+    @ObservationIgnored var keys: SystemMedia?
+    /// Another login, or none: what was read belongs to someone else.
+    @ObservationIgnored var accountChanged: () -> Void = {}
 
     @ObservationIgnored private let accounts: String
     @ObservationIgnored private let api: String
@@ -128,18 +178,19 @@ nonisolated enum PKCE {
         var url = URLComponents(string: accounts + "/authorize")!
         url.queryItems = ["client_id": id, "response_type": "code", "redirect_uri": Self.redirect, "state": state,
                           "code_challenge_method": "S256", "code_challenge": PKCE.challenge(verifier),
-                          "scope": "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative"]
+                          "scope": "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative " + Self.libraryScopes.joined(separator: " ")]
             .map { URLQueryItem(name: $0.key, value: $0.value) }
         do {
             let back = try await browser(url.url!)
             let reply = Dictionary((URLComponents(url: back, resolvingAgainstBaseURL: false)?.queryItems ?? []).map { ($0.name, $0.value ?? "") }) { $1 }
             guard reply["state"] == state else { throw Problem.other("The login answer did not match. Try again") }
             guard let code = reply["code"] else { throw Problem.other("Spotify did not allow the login") }
+            oldLogin = false
             try await token(["grant_type": "authorization_code", "code": code, "redirect_uri": Self.redirect, "client_id": id, "code_verifier": verifier])
             isLoggedIn = true
             problem = nil
+            accountChanged()
             _ = await refresh()
-            await loadPlaylists()
         } catch let error as ASWebAuthenticationSessionError where error.code == .canceledLogin {
             return
         } catch {
@@ -149,8 +200,9 @@ nonisolated enum PKCE {
 
     func logOut() {
         Keychain.set("", "spotifyRefresh")
-        access = nil; isLoggedIn = false; track = nil; playlists = []; isPlaying = false; elsewhere = nil; problem = nil
+        access = nil; isLoggedIn = false; track = nil; isPlaying = false; elsewhere = nil; problem = nil; oldLogin = false
         command += 1
+        accountChanged()
     }
 
     private func browser(_ url: URL) async throws -> URL {
@@ -181,6 +233,7 @@ nonisolated enum PKCE {
         // Logged out while this was on its way: do not log in again behind the user's back.
         if let sent = form["refresh_token"], Keychain.get("spotifyRefresh") != sent { throw Problem.loggedOut }
         if let refresh = t.refresh_token { Keychain.set(refresh, "spotifyRefresh") }
+        if let scope = t.scope { oldLogin = !Set(Self.libraryScopes).isSubset(of: scope.split(separator: " ").map(String.init)) }
         access = (t.access_token, Date.now.addingTimeInterval(t.expires_in - 60))
         return t.access_token
     }
@@ -204,10 +257,15 @@ nonisolated enum PKCE {
         return (data, http)
     }
 
-    private func send(_ method: String, _ path: String, _ query: [String: String] = [:], body: [String: Any]? = nil) async throws -> Data {
+    func send(_ method: String, _ path: String, _ query: [String: String] = [:], body: [String: Any]? = nil) async throws -> Data {
+        if quiet > .now { throw Problem.busy(quiet.timeIntervalSinceNow) }
         for attempt in 0...1 {
             var url = URLComponents(string: api + path)!
-            if !query.isEmpty { url.queryItems = query.map { URLQueryItem(name: $0.key, value: $0.value) } }
+            if !query.isEmpty {
+                url.queryItems = query.map { URLQueryItem(name: $0.key, value: $0.value) }
+                // Servers read a plus sign as a space.
+                url.percentEncodedQuery = url.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+            }
             var request = URLRequest(url: url.url!, timeoutInterval: 12)
             request.httpMethod = method
             request.setValue("Bearer " + (try await validToken()), forHTTPHeaderField: "Authorization")
@@ -222,15 +280,20 @@ nonisolated enum PKCE {
             case 401 where attempt == 0: access = nil
             case 401: throw Problem.loggedOut
             case 403 where why?.reason == "PREMIUM_REQUIRED": throw Problem.premium
+            case 403 where ["/me/tracks", "/me/albums", "/me/library", "/me/following"].contains { path.hasPrefix($0) }: oldLogin = true; throw Problem.oldLogin
+            case 403 where path.hasPrefix("/playlists/"), 404 where path.hasPrefix("/playlists/"): throw Problem.secret
             case 404 where method != "GET": throw Problem.asleep
-            case 429: throw Problem.busy(Double(response.value(forHTTPHeaderField: "Retry-After") ?? "") ?? 30)
+            case 429:
+                let wait = max(1, Double(response.value(forHTTPHeaderField: "Retry-After") ?? "") ?? 30)
+                quiet = .now.addingTimeInterval(wait)
+                throw Problem.busy(wait)
             default: throw Problem.other(why?.message ?? "Spotify error \(response.statusCode)")
             }
         }
         throw Problem.loggedOut
     }
 
-    private func handle(_ error: Error) {
+    func handle(_ error: Error) {
         guard !Task.isCancelled else { return }
         let p = error as? Problem ?? .offline
         if p == .loggedOut {
@@ -258,7 +321,7 @@ nonisolated enum PKCE {
             }
             // Leave time to read it. The next look would wipe it at once.
             if problem != .premium || Date.now.timeIntervalSince(problemAt) > 6 { problem = nil }
-            track = p.item.map(SpotifyJSON.track)
+            track = p.item.map { SpotifyJSON.track($0) }
             isPlaying = p.is_playing
             shuffle = p.shuffle_state ?? false
             elsewhere = p.device.flatMap { $0.type.lowercased() == "smartphone" ? nil : $0.name }
@@ -274,21 +337,13 @@ nonisolated enum PKCE {
         }
     }
 
-    func loadPlaylists() async {
-        guard isLoggedIn else { return }
-        do {
-            let lists = try JSONDecoder().decode(SpotifyJSON.Lists.self, from: await send("GET", "/me/playlists", ["limit": "50"]))
-            playlists = lists.items.compactMap { $0 }.map { Playlist(id: $0.id, name: $0.name, uri: $0.uri, art: $0.images?.first.flatMap { URL(string: $0.url) }) }
-        } catch { handle(error) }
-    }
-
     // MARK: Buttons
 
     func playPause() async {
         let start = !isPlaying
         progress = position(at: .now); progressAt = .now
         isPlaying = start
-        await run { start ? try await self.play() : try await self.quietly("PUT", "/me/player/pause") }
+        await run { start ? try await self.onPhone("PUT", "/me/player/play", waking: true) : try await self.quietly("PUT", "/me/player/pause") }
     }
     func next() async { await run { try await self.quietly("POST", "/me/player/next") } }
     func previous() async {
@@ -303,7 +358,16 @@ nonisolated enum PKCE {
         let on = shuffle
         await run { _ = try await self.send("PUT", "/me/player/shuffle", ["state": on ? "true" : "false"]) }
     }
-    func play(_ list: Playlist) async { await run { try await self.play(["context_uri": list.uri]) } }
+    /// Starts something from the library. Returns what went wrong.
+    func start(_ body: [String: Any], shuffled: Bool = false) async -> Problem? {
+        await run {
+            if shuffled {
+                try await self.onPhone("PUT", "/me/player/shuffle", ["state": "true"], waking: true)
+                self.shuffle = true
+            }
+            try await self.onPhone("PUT", "/me/player/play", body: body, waking: true)
+        }
+    }
     func moveHere() async {
         await run {
             guard let phone = try await self.phone() else { throw Problem.asleep }
@@ -313,13 +377,30 @@ nonisolated enum PKCE {
 
     private func quietly(_ method: String, _ path: String) async throws { _ = try await send(method, path) }
 
-    private func play(_ body: [String: Any]? = nil) async throws {
-        do { _ = try await send("PUT", "/me/player/play", body: body) }
+    /// Spotify can be open but idle: then it needs the name of the phone.
+    func onPhone(_ method: String, _ path: String, _ query: [String: String] = [:], body: [String: Any]? = nil, waking: Bool = false) async throws {
+        do { _ = try await send(method, path, query, body: body) }
         catch Problem.asleep {
-            // Spotify is open but idle: name the phone and it starts.
-            guard let phone = try await phone() else { throw Problem.asleep }
-            _ = try await send("PUT", "/me/player/play", ["device_id": phone], body: body)
+            var phone = try await phone()
+            if phone == nil, waking { phone = await wake() }
+            guard let phone else { throw Problem.asleep }
+            _ = try await send(method, path, query.merging(["device_id": phone]) { $1 }, body: body)
         }
+    }
+
+    /// The play key of iOS starts the music app used last. When that was Spotify, its phone shows up after a moment.
+    private func wake() async -> String? {
+        // Another app plays: the key would do nothing, and pausing would stop that app.
+        guard let keys, !keys.isPlaying(), !isWaking else { return nil }
+        isWaking = true
+        defer { isWaking = false }
+        keys.send(.play)
+        for _ in 0..<5 {
+            try? await Task.sleep(for: .milliseconds(800))
+            if let found = try? await phone() { return found }
+        }
+        keys.send(.pause)
+        return nil
     }
 
     private func phone() async throws -> String? {
@@ -327,7 +408,7 @@ nonisolated enum PKCE {
         return all.first { $0.type.lowercased() == "smartphone" && $0.is_restricted != true }?.id
     }
 
-    private func run(_ action: () async throws -> Void) async {
+    @discardableResult private func run(_ action: () async throws -> Void) async -> Problem? {
         command += 1
         let mine = command
         do {
@@ -336,9 +417,11 @@ nonisolated enum PKCE {
             // Spotify needs a moment before it reports the new state.
             try await Task.sleep(for: .milliseconds(600))
             if mine == command { _ = await refresh() }
+            return nil
         } catch {
             if mine == command, error as? Problem == .asleep { isPlaying = false }
             handle(error)
+            return error as? Problem ?? .offline
         }
     }
 }

@@ -24,7 +24,7 @@ struct SearchPage: View {
                 HStack(spacing: 10) {
                     Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
                     TextField(title, text: $text).focused($typing).submitLabel(.search).autocorrectionDisabled()
-                    if !text.isEmpty { Button("Clear", systemImage: "xmark.circle.fill") { text = "" }.labelStyle(.iconOnly).foregroundStyle(.secondary).frame(width: 44, height: 44) }
+                    if !text.isEmpty { Button("Clear", systemImage: "xmark.circle.fill") { text = "" }.labelStyle(.iconOnly).foregroundStyle(.secondary).frame(width: 44, height: 44).buttonStyle(Press()) }
                 }
                 .font(.system(size: 21, weight: .medium)).padding(.leading, 18).padding(.trailing, 6).frame(height: 52).field(26)
                 RoundButton("Close search", "xmark") { dismiss() }

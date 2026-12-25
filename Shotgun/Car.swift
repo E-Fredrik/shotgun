@@ -42,6 +42,15 @@ struct ShotgunShortcuts: AppShortcutsProvider {
 
     init(settings: Settings) {
         self.settings = settings
+        #if DEBUG
+        // The simulator has no Bluetooth. "-fakecar 20" is a car that goes away after 20 seconds.
+        let words = ProcessInfo.processInfo.arguments
+        if let at = words.firstIndex(of: "-fakecar"), words.count > at + 1, let time = Double(words[at + 1]) {
+            connected = "My Brio"
+            Task { try? await Task.sleep(for: .seconds(time)); changed(to: nil) }
+            return
+        }
+        #endif
         look()
         NotificationCenter.default.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: .main) { [weak self] _ in MainActor.assumeIsolated { self?.look() } }
     }
@@ -53,6 +62,13 @@ struct ShotgunShortcuts: AppShortcutsProvider {
         let before = connected
         connected = name
         if let before, before == settings.carName, name != before { parked() }
+    }
+    /// True while the phone is connected to the car. What is connected at more than 30 km/h is the car, unless it is worn on the
+    /// ears or the driver said before that it is not.
+    func moving(at speed: Double) -> Bool {
+        guard let connected else { return false }
+        if settings.carName == nil, speed > 8.3, connected != settings.notCar, connected.range(of: "pods|buds|beats|headphone|headset|watch", options: [.regularExpression, .caseInsensitive]) == nil { settings.carName = connected }
+        return connected == settings.carName
     }
 }
 
@@ -68,10 +84,10 @@ struct CarPage: View {
                 Button("Open Shortcuts") { UIApplication.shared.open(URL(string: "shortcuts://create-automation")!) }
             } header: { Text("Open by itself in the car") } footer: { Text("Only iOS can open an app by itself, so this is set up once in Apple's Shortcuts app. The iPhone has to be unlocked.") }
             Section {
-                if let name = settings.carName { LabeledContent("Your car", value: name); Button("Forget this car", role: .destructive) { settings.carName = nil } }
-                else if let now = car.connected { Button("\(now) is my car") { settings.carName = now } }
-                else { Text("Connect the phone to the car, then come back here.").foregroundStyle(.secondary) }
-            } header: { Text("Remember where I parked") } footer: { Text("When the car's Bluetooth goes away during a trip, or while Shotgun is open, the spot is saved under Find my car.") }
+                if let name = settings.carName { LabeledContent("Your car", value: name); Button("Forget this car", role: .destructive) { settings.notCar = name; settings.carName = nil } }
+                else if let now = car.connected { Button("\(now) is my car") { settings.notCar = nil; settings.carName = now } }
+                else { Text("Shotgun learns it on the next drive with the car's Bluetooth.").foregroundStyle(.secondary) }
+            } header: { Text("Remember where I parked") } footer: { Text("When the car's Bluetooth goes away, the spot is saved under Find my car. Shotgun has to be opened once during the drive. After that it also works with the screen off or another app in front. With the steps above it opens by itself.") }
             Section("Siri") { Text("\"Drive home with Shotgun\""); Text("\"Drive to work with Shotgun\"") }
         }
         .navigationTitle("In the car").navigationBarTitleDisplayMode(.inline)

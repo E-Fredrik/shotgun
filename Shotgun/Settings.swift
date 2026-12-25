@@ -16,6 +16,8 @@ struct Caller: Codable, Hashable, Identifiable {
     var speedLimit: Int { didSet { save(speedLimit, "speedLimit") } }
     /// The name of the car's Bluetooth.
     var carName: String? { didSet { save(carName, "carName") } }
+    /// Bluetooth that is not the car, so it is not learned again.
+    var notCar: String? { didSet { save(notCar, "notCar") } }
     /// Google's live map instead of Apple's.
     var googleMap: Bool { didSet { save(googleMap, "googleMap") } }
     var muted: Bool { didSet { save(muted, "muted") } }
@@ -62,6 +64,7 @@ struct Caller: Codable, Hashable, Identifiable {
         googleMap = load("googleMap") ?? false
         speedLimit = load("speedLimit") ?? 0
         carName = load("carName")
+        notCar = load("notCar")
         spotifyClientID = load("spotifyClientID") ?? ""
         trafficKey = Keychain.get("trafficKey") ?? ""
         trafficKey2 = Keychain.get("trafficKey2") ?? ""

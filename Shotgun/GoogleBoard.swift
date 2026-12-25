@@ -5,7 +5,7 @@ import WebKit
 /// Where the driver looks on Google's map. Shared by a page and the one that replaces it.
 final class GoogleCamera {
     var spot: CLLocationCoordinate2D?
-    var zoom = 15.0
+    var zoom = 16.0
 }
 
 /// Google's page under the app's own camera. The page itself is slow: it says where it stands 0.4 s after every move, cannot be
@@ -43,7 +43,7 @@ struct GoogleBoardView: UIViewRepresentable {
         board.free = CGSize(width: (covered.leading - covered.trailing) / 2, height: (covered.top - covered.bottom) / 2)
         board.drawn = drawn
         board.active = active
-        board.show(car: nav.snapped ?? nav.location?.coordinate, course: nav.course, driving: nav.isDriving, route: nav.isDriving ? nav.ahead : [], coloured: nav.traffic.isOn)
+        board.show(car: nav.snapped ?? nav.location?.coordinate, nav: nav, driving: nav.isDriving, route: nav.isDriving ? nav.ahead : [], coloured: nav.traffic.isOn || !nav.settings.traffic)
         board.follow(following)
         if board.zoomed != zoom { let step = zoom - board.zoomed; board.zoomed = zoom; if active { board.zoom(by: Double(step)) } }
     }
@@ -75,8 +75,9 @@ final class GoogleBoard: UIView, UIGestureRecognizerDelegate {
 
     private var place: CLLocationCoordinate2D?
     private var course = 0.0, driving = false, following = true, touching = false
-    /// The position comes once a second. Gliding for that second makes it look steady.
-    private var glide: (from: CLLocationCoordinate2D, to: CLLocationCoordinate2D, start: CFTimeInterval)?
+    private weak var nav: NavModel?
+    private var glide: Glide? { nav?.glide }
+    private let near = RoadLine(edge: 16, width: 12, closed: 8, joined: true)
     private var flight: (spot: CLLocationCoordinate2D, zoom: Double, toZoom: Double, start: CFTimeInterval, time: Double)?
     private var speed = CGPoint.zero, movedAt: CFTimeInterval = 0
     private var link: CADisplayLink?, lastTick: CFTimeInterval = 0
@@ -92,6 +93,7 @@ final class GoogleBoard: UIView, UIGestureRecognizerDelegate {
         addSubview(sheet)
         route.isOpaque = false; route.isAccessibilityElement = true; route.accessibilityLabel = "Your route"; route.accessibilityIdentifier = "googleRoute"
         addSubview(route)
+        layer.addSublayer(near)
         arrow.tintColor = .white; arrow.contentMode = .center
         car.addSubview(arrow)
         car.backgroundColor = .systemBlue; car.layer.borderColor = UIColor.white.cgColor; car.layer.borderWidth = 3.5
@@ -107,16 +109,13 @@ final class GoogleBoard: UIView, UIGestureRecognizerDelegate {
 
     // MARK: What to show
 
-    func show(car new: CLLocationCoordinate2D?, course: Double, driving: Bool, route pieces: [RouteTracker.Stretch], coloured: Bool) {
-        self.course = course; self.driving = driving
+    func show(car new: CLLocationCoordinate2D?, nav: NavModel, driving: Bool, route pieces: [RouteTracker.Stretch], coloured: Bool) {
+        let glide = nav.glide
+        self.nav = nav; self.driving = driving; near.hollow = !coloured
         route.isHidden = pieces.isEmpty
         if route.set(pieces, coloured: coloured) { route.at = nil }
-        if let new {
-            if let old = place, old.latitude != new.latitude || old.longitude != new.longitude {
-                // Far away it jumps.
-                if RouteTracker.metres(old, new) < 300, window != nil { glide = (old, new, CACurrentMediaTime()); run() } else { place = new; glide = nil }
-            } else if place == nil { place = new }
-        }
+        if window != nil, !glide.resting { glide.frame(CACurrentMediaTime()); run() }
+        place = glide.spot ?? new; course = glide.course
         if camera.spot == nil { camera.spot = place ?? page.spot }
         let size: CGFloat = driving ? 40 : 20
         car.isHidden = place == nil; arrow.isHidden = !driving
@@ -190,11 +189,7 @@ final class GoogleBoard: UIView, UIGestureRecognizerDelegate {
     @objc private func tick(_ link: CADisplayLink) {
         let now = CACurrentMediaTime(), dt = min(0.05, now - lastTick)
         lastTick = now
-        if let g = glide {
-            let t = min(1, now - g.start)
-            place = .init(latitude: g.from.latitude + (g.to.latitude - g.from.latitude) * t, longitude: g.from.longitude + (g.to.longitude - g.from.longitude) * t)
-            if t == 1 { glide = nil }
-        }
+        if let glide { glide.frame(now); place = glide.spot ?? place; course = glide.course; arrow.transform = .init(rotationAngle: course * .pi / 180) }
         if let f = flight {
             let t = min(1, (now - f.start) / f.time), e = 1 - pow(1 - t, 3)
             camera.zoom = f.zoom + (f.toZoom - f.zoom) * e
@@ -209,7 +204,7 @@ final class GoogleBoard: UIView, UIGestureRecognizerDelegate {
             if hypot(speed.x, speed.y) < 12 { speed = .zero }
         }
         arrange()
-        if glide == nil, flight == nil, speed == .zero { link.invalidate(); self.link = nil; arrange() }
+        if glide?.resting != false, flight == nil, speed == .zero { link.invalidate(); self.link = nil; arrange() }
     }
 
     private var middle: CGPoint { CGPoint(x: bounds.midX + free.width, y: bounds.midY + free.height) }
@@ -252,6 +247,8 @@ final class GoogleBoard: UIView, UIGestureRecognizerDelegate {
         if let place {
             let d = GooglePlace.Middle(spot: spot, zoom: camera.zoom).points(to: place)
             car.center = CGPoint(x: middle.x + d.width * scale, y: middle.y + d.height * scale)
+            let at = GooglePlace.Middle(spot: spot, zoom: camera.zoom)
+            near.draw((driving ? nav?.near ?? [] : []).map { piece in (piece.level, piece.points.map { let d = at.points(to: $0); return CGPoint(x: middle.x + d.width * scale, y: middle.y + d.height * scale) }) })
         }
         steer()
     }
@@ -348,7 +345,7 @@ private final class RouteView: UIView {
     var at: GooglePlace.Middle?
     var scale: CGFloat = 1
     private var pieces: [RouteTracker.Stretch] = []
-    /// Our own traffic is known: the line takes its colours. Else its middle lets Google's shine through.
+    /// Our own traffic is known, or none is wanted: the line has its own colours. Else its middle lets Google's shine through.
     private var coloured = false
     /// True when it is another line than before.
     func set(_ new: [RouteTracker.Stretch], coloured: Bool) -> Bool {

@@ -37,13 +37,65 @@ struct Transport: View {
             Image(systemName: symbol).font(.system(size: size * scale, weight: .bold)).contentTransition(.symbolEffect(.replace))
                 .frame(maxWidth: .infinity, minHeight: max(50, size * 1.8)).contentShape(.rect)
         }
-        .buttonStyle(Press()).accessibilityLabel(label)
+        .buttonStyle(Press(lit: true)).accessibilityLabel(label)
     }
 }
 
-/// The player on the dashboard: cover, song, progress, keys.
+/// The song follows the finger, leaves on that side, and the other one comes in from the opposite side.
+private struct SongSwipe: ViewModifier {
+    let width: CGFloat
+    @Binding var dx: CGFloat
+    @Environment(Player.self) private var player
+    @Environment(\.accessibilityReduceMotion) private var calm
+    @GestureState private var touching = false
+    /// Only the last swipe may move the song.
+    @State private var turn = 0
+    @State private var held = false
+    @State private var skips = 0
+    func body(content: Content) -> some View {
+        content
+            .highPriorityGesture(DragGesture(minimumDistance: 12, coordinateSpace: .global)
+                .updating($touching) { _, touching, _ in touching = true }
+                .onChanged { move in
+                    let d = move.translation
+                    guard held || abs(d.width) > abs(d.height) else { return }
+                    if !held { held = true; turn += 1 }
+                    dx = d.width
+                }
+                .onEnded { move in
+                    guard held else { return }
+                    held = false
+                    // To the left is the next page, and the next song.
+                    let step = Pager.target(from: 1, moved: move.translation.width, flick: move.predictedEndTranslation.width, width: width, last: 2) - 1
+                    // A shaky tap on a bad road is short and fast, too.
+                    if step == 0 || abs(move.translation.width) < 30 { back() } else { skip(step) }
+                }, including: player.canSkip ? .all : .subviews)
+            // A call or an alert can end the touch without telling the gesture.
+            .onChange(of: touching) { if !touching, held { held = false; back() } }
+            .sensoryFeedback(.impact(weight: .light), trigger: skips)
+    }
+    private func back() { withAnimation(.spring(duration: 0.35, bounce: 0.15)) { dx = 0 } }
+    private func skip(_ step: Int) {
+        turn += 1; skips += 1
+        // Like a car stereo, back goes to the start of the song first. The same name comes back then.
+        let mine = turn, before = step < 0 && player.position(at: .now) > 4 ? nil : player.track
+        Task { if step > 0 { await player.next() } else { await player.previous() } }
+        withAnimation(.easeOut(duration: 0.16)) { dx = CGFloat(-step) * width }
+        Task {
+            // The name of the new song comes a moment later. Without a name there is nothing to wait for.
+            for n in 0..<24 where n < 4 || (before != nil && player.track == before) { try? await Task.sleep(for: .milliseconds(50)) }
+            guard mine == turn else { return }
+            dx = calm ? 0 : CGFloat(step) * width
+            withAnimation(.spring(duration: 0.4, bounce: 0.15)) { dx = 0 }
+        }
+    }
+}
+
+/// The player on the dashboard: cover, song, progress, keys. A swipe goes to the next or the previous song.
 struct NowPlayingCard: View {
     let open: () -> Void
+    @State private var dx: CGFloat = 0
+    @Environment(\.accessibilityReduceMotion) private var calm
     @Environment(Player.self) private var player
     var body: some View {
         GeometryReader { box in
@@ -58,10 +110,13 @@ struct NowPlayingCard: View {
                             Text(player.subtitle).font(.system(size: 15)).foregroundStyle(.primary.opacity(0.68))
                         }
                         .lineLimit(1).frame(maxWidth: .infinity, alignment: tall ? .center : .leading)
+                        // Beside the cover the song shares its line with the heart.
+                        .padding(.trailing, !tall && player.track?.canLike == true ? 34 : 0)
                     }
                     .contentShape(.rect)
                 }
                 .buttonStyle(Press()).accessibilityLabel("Open music. \(player.title) \(player.subtitle)")
+                .offset(x: calm ? 0 : dx).opacity(1 - min(1, abs(dx) / max(1, box.size.width) * 1.1))
                 if player.controlsAll || player.spotify.isLoggedIn {
                     if player.trouble == .asleep { WakeSpotify() } else {
                         TimelineView(.periodic(from: .now, by: 1)) { now in
@@ -74,6 +129,9 @@ struct NowPlayingCard: View {
                 }
             }
             .padding(.horizontal, 14).padding(.vertical, 8).frame(width: box.size.width, height: box.size.height)
+            .clipShape(.rect(cornerRadius: 22)).contentShape(.rect)
+            .overlay(alignment: .topTrailing) { Heart(song: player.track).padding(2) }
+            .modifier(SongSwipe(width: box.size.width, dx: $dx))
         }
         .card()
     }
@@ -106,25 +164,23 @@ struct CoverGround: View {
     }
 }
 
-/// Now Playing on the whole screen. The playlists are one tap away.
+/// Now Playing on the whole screen. The library is one tap away.
 struct MusicPage: View {
     let wide: Bool
     @Environment(Spotify.self) private var spotify
     @Environment(Player.self) private var player
-    @State private var browsing = false
-    @State private var connecting = false
+    @Environment(Library.self) private var library
 
     var body: some View {
-        if connecting || !(spotify.isLoggedIn || player.controlsAll) {
+        if library.screen == .connect || (!spotify.isLoggedIn && (library.screen == .library || !player.controlsAll)) {
             VStack(alignment: .leading, spacing: 10) {
-                if player.controlsAll { RoundButton("Now Playing", "chevron.left") { connecting = false } }
+                if player.controlsAll { RoundButton("Now Playing", "chevron.left") { library.screen = .playing } }
                 ConnectSpotify()
             }
-            .padding(6).frame(maxHeight: .infinity).onChange(of: spotify.isLoggedIn) { connecting = false }
+            .padding(6).frame(maxHeight: .infinity).onChange(of: spotify.isLoggedIn) { if library.screen == .connect { library.screen = .playing } }
         } else {
-            Group { if browsing { playlists } else { nowPlaying } }
+            Group { if library.screen == .library { LibraryPage() } else { nowPlaying } }
                 .padding(6).frame(maxWidth: .infinity, maxHeight: .infinity)
-                .task(id: spotify.problem == nil) { if spotify.isLoggedIn, spotify.playlists.isEmpty { await spotify.loadPlaylists() } }
         }
     }
 
@@ -133,13 +189,17 @@ struct MusicPage: View {
         return layout {
             Artwork(url: player.track?.art, image: player.cover).frame(maxWidth: wide ? 260 : 360, maxHeight: wide ? 260 : 360).shadow(color: .black.opacity(0.4), radius: 17, y: 10)
             VStack(spacing: 0) {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(player.title).font(.system(size: 28, weight: .bold))
-                    Text(player.track?.artist ?? player.subtitle).font(.system(size: 19, weight: .medium)).foregroundStyle(.primary.opacity(0.76))
+                HStack(spacing: 6) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(player.title).font(.system(size: 28, weight: .bold))
+                        Text(player.track?.artist ?? player.subtitle).font(.system(size: 19, weight: .medium)).foregroundStyle(.primary.opacity(0.76))
+                    }
+                    .lineLimit(1).frame(maxWidth: .infinity, alignment: .leading)
+                    Heart(song: player.track)
                 }
-                .lineLimit(1).frame(maxWidth: .infinity, alignment: .leading)
                 Spacer(minLength: 6)
-                if let p = player.trouble {
+                // The keys of iOS hide what Spotify says, but a playlist that did not start must say why.
+                if let p = player.trouble ?? library.trouble {
                     if p == .asleep { WakeSpotify() }
                     else { Text(p.text).font(.system(size: 17, weight: .semibold)).frame(maxWidth: .infinity, alignment: .leading) }
                 } else if let e = spotify.elsewhere {
@@ -160,13 +220,14 @@ struct MusicPage: View {
                     }
                     .buttonStyle(Press()).accessibilityLabel("Shuffle").accessibilityValue(spotify.shuffle ? "On" : "Off")
                     Spacer()
-                    RoundButton("Playlists", "list.bullet") { browsing = true }
-                    } else { SoftButton("Show song names and covers") { connecting = true } }
+                    RoundButton("Library", "music.note.list") { library.screen = .library }
+                    } else { SoftButton("Show song names and covers") { library.screen = .connect } }
                 }
             }
             .frame(maxHeight: 280)
         }
         .padding(.horizontal, wide ? 0 : 16)
+        .onChange(of: spotify.isPlaying) { if spotify.isPlaying { library.woke() } }
     }
 
     private func bar(_ track: Track) -> some View {
@@ -182,30 +243,6 @@ struct MusicPage: View {
             .font(.system(size: 14, weight: .semibold)).monospacedDigit().foregroundStyle(.primary.opacity(0.76))
         }
         .accessibilityHidden(true)
-    }
-
-    private var playlists: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            HStack(spacing: 14) {
-                RoundButton("Now Playing", "chevron.left") { browsing = false }
-                Text("Playlists").font(.system(size: 22, weight: .bold))
-            }
-            ScrollView(showsIndicators: false) {
-                LazyVGrid(columns: [GridItem(.adaptive(minimum: 190), spacing: 12)], spacing: 12) {
-                    ForEach(spotify.playlists) { list in
-                        Button { browsing = false; Task { await spotify.play(list) } } label: {
-                            HStack(spacing: 14) {
-                                Artwork(url: list.art).frame(width: 60, height: 60)
-                                Text(list.name).font(.system(size: 17, weight: .semibold)).lineLimit(2).multilineTextAlignment(.leading)
-                                Spacer(minLength: 0)
-                            }
-                            .foregroundStyle(.primary).padding(10).field(16)
-                        }
-                        .buttonStyle(Press()).accessibilityLabel("Play \(list.name)")
-                    }
-                }
-            }
-        }
     }
 }
 

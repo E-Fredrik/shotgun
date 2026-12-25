@@ -25,13 +25,13 @@ nonisolated enum GooglePlace {
         return URL(string: "https://www.google.com/maps/search/\(text)\(spot)")!
     }
     /// Google's embedded map with the way there, the traffic on it and the time it takes now.
-    static func route(from here: CLLocationCoordinate2D, to places: [Place], walking: Bool = false) -> URL {
+    static func route(from here: CLLocationCoordinate2D, to places: [Place], walking: Bool = false, traffic: Bool = true) -> URL {
         func spot(_ c: CLLocationCoordinate2D) -> String { String(format: "%.6f,%.6f", c.latitude, c.longitude) }
         let there = places.map { spot($0.coordinate) }.joined(separator: "+to:")
-        return URL(string: "https://maps.google.com/maps?saddr=\(spot(here))&daddr=\(there)&dirflg=\(walking ? "w" : "d")&layer=t&output=embed")!
+        return URL(string: "https://maps.google.com/maps?saddr=\(spot(here))&daddr=\(there)&dirflg=\(walking ? "w" : "d")\(traffic ? "&layer=t" : "")&output=embed")!
     }
-    static func traffic(at here: CLLocationCoordinate2D?, zoom: Int = 15) -> URL {
-        URL(string: "https://www.google.com/maps/" + (here.map { String(format: "@%.6f,%.6f,%dz/", $0.latitude, $0.longitude, zoom) } ?? "") + "data=!5m1!1e1")!
+    static func map(at here: CLLocationCoordinate2D?, zoom: Int = 15, traffic: Bool = true) -> URL {
+        URL(string: "https://www.google.com/maps/" + (here.map { String(format: "@%.6f,%.6f,%dz/", $0.latitude, $0.longitude, zoom) } ?? "") + (traffic ? "data=!5m1!1e1" : ""))!
     }
     /// The spot in the middle of Google's page, which its address always names: /@-7.2829,112.6505,15z
     struct Middle: Equatable {
@@ -79,6 +79,8 @@ struct WebPage: UIViewRepresentable {
               const s = document.createElement("style");
               s.textContent = "body * { visibility: hidden !important } canvas { visibility: visible !important }";
               document.documentElement.append(s);
+              // Google remembers its traffic layer here and turns it on again, whatever the address says.
+              if (!location.href.includes("!1e1")) localStorage.removeItem("tup");
             }
             """, injectionTime: .atDocumentStart, forMainFrameOnly: true))
             setup.userContentController.addUserScript(WKUserScript(source: GoogleBoard.script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
@@ -171,6 +173,7 @@ struct LiveMap: View {
     let zoom: Int
     @Binding var following: Bool
     @Environment(NavModel.self) private var nav
+    @Environment(Settings.self) private var settings
     @State private var shown: Source?
     /// Loads behind the one on screen, so the map never goes empty while driving.
     @State private var next: Source?
@@ -181,10 +184,10 @@ struct LiveMap: View {
     @State private var loads = 0
 
     private struct Source: Hashable {
-        var from: Place, to: [Place], zoom: Int, walking: Bool
+        var from: Place, to: [Place], zoom: Int, walking: Bool, traffic: Bool
         /// Two loads of the same spot are two pages.
         var number = 0
-        var url: URL { to.isEmpty ? GooglePlace.traffic(at: from.coordinate, zoom: zoom) : GooglePlace.route(from: from.coordinate, to: to, walking: walking) }
+        var url: URL { to.isEmpty ? GooglePlace.map(at: from.coordinate, zoom: zoom, traffic: traffic) : GooglePlace.route(from: from.coordinate, to: to, walking: walking, traffic: traffic) }
     }
     private var wanted: Source? {
         guard let here = nav.snapped ?? nav.location?.coordinate else { return nil }
@@ -192,7 +195,7 @@ struct LiveMap: View {
         let to = nav.isDriving ? [] : nav.stops + [nav.phase.place].compactMap(\.self)
         // On the road the middle lies a little ahead, so the car can drive on this page for longer.
         let spot = nav.isDriving && (nav.location?.speed ?? 0) > 3 ? RouteTracker.step(here, 350, nav.course) : here
-        return Source(from: Place(name: "", detail: "", latitude: spot.latitude, longitude: spot.longitude), to: to, zoom: min(18, max(5, Int(camera.zoom.rounded()))), walking: nav.walking)
+        return Source(from: Place(name: "", detail: "", latitude: spot.latitude, longitude: spot.longitude), to: to, zoom: min(18, max(5, Int(camera.zoom.rounded()))), walking: nav.walking, traffic: settings.traffic)
     }
 
     var body: some View {
@@ -215,19 +218,19 @@ struct LiveMap: View {
             // The page is larger than the screen, its own line with these words lies outside.
             if shown?.to.isEmpty == true { Text("Google Maps, map data ©\(String(Calendar.current.component(.year, from: .now))) Google").font(.system(size: 10)).foregroundStyle(.black.opacity(0.6)).padding(.bottom, covered.bottom + 4).padding(.leading, covered.leading).padding(.trailing, small ? 0 : covered.trailing + 62).lineLimit(1).minimumScaleFactor(0.7).allowsHitTesting(false) }
         }
-        .onAppear { look() }.onChange(of: nav.location) { look() }.onChange(of: nav.phase) { look() }.onChange(of: nav.stops) { look() }
+        .onAppear { look() }.onChange(of: nav.location) { look() }.onChange(of: nav.phase) { look() }.onChange(of: nav.stops) { look() }.onChange(of: settings.traffic) { look() }
         .accessibilityElement(children: .contain).accessibilityIdentifier("liveMap")
     }
 
     /// Loads again for another trip, when the page is lost, or for fresh colours after three minutes on the way.
     private func look(lost: Bool = false) {
         guard let wanted else { return }
-        if let last = next ?? shown, last.to == wanted.to {
+        if let last = next ?? shown, last.to == wanted.to, last.traffic == wanted.traffic {
             let moved = RouteTracker.metres(last.from.coordinate, wanted.from.coordinate), age = Date.now.timeIntervalSince(loadedAt)
             let old = moved > 100 && age > 180 && following, away = !wanted.to.isEmpty && moved > 1500 && age > 30
             guard old || away || (lost && age > 4) else { return }
         }
-        if wanted.to.isEmpty, shown?.to.isEmpty == false, let kept { shown = kept; next = nil; return }
+        if wanted.to.isEmpty, shown?.to.isEmpty == false, let kept, kept.traffic == wanted.traffic { shown = kept; next = nil; return }
         loads += 1
         next = wanted; next?.number = loads; loadedAt = .now
     }

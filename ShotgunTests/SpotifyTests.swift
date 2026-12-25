@@ -19,7 +19,60 @@ import Testing
 
 @Test func `an empty playlist slot or missing cover does not break the list`() throws {
     let json = #"{"items":[null,{"id":"1","name":"Drive","uri":"spotify:playlist:1","images":null}]}"#
-    #expect(try JSONDecoder().decode(SpotifyJSON.Lists.self, from: Data(json.utf8)).items.compactMap { $0 }.count == 1)
+    #expect(try JSONDecoder().decode(SpotifyJSON.Page<SpotifyJSON.Group>.self, from: Data(json.utf8)).good.map(SpotifyJSON.shelf) == [Shelf(id: "1", name: "Drive", uri: "spotify:playlist:1", art: nil)])
+}
+
+@Test func `one broken song does not lose the others, and the driver's own file has no heart`() throws {
+    let json = #"""
+    {"total":4,"next":null,"items":[{"item":null},{"item":{"name":"No length"}},
+     {"item":{"name":"A","uri":"spotify:track:1","duration_ms":1000,"artists":[{"name":"X"}],"album":{"images":[{"url":"https://a/640"},{"url":"https://a/300"},{"url":"https://a/64"}]}}},
+     {"item":{"name":"Mine","uri":"spotify:local:x","duration_ms":1000,"artists":[]}}]}
+    """#
+    let songs = try JSONDecoder().decode(SpotifyJSON.Page<SpotifyJSON.Entry>.self, from: Data(json.utf8)).good.map { SpotifyJSON.track($0.item, row: true) }
+    #expect(songs.map(\.title) == ["A", "Mine"])
+    #expect(songs.map(\.canLike) == [true, false])
+    #expect(songs.map(\.isRemote) == [true, false])
+    #expect(songs[0].art?.absoluteString == "https://a/300")
+}
+
+@Test func `a song of an album gets the cover of the album`() throws {
+    let song = try JSONDecoder().decode(SpotifyJSON.Item.self, from: Data(#"{"name":"A","uri":"spotify:track:1","duration_ms":1000}"#.utf8))
+    #expect(SpotifyJSON.track(song, row: true, cover: URL(string: "https://a/c")).art?.absoluteString == "https://a/c")
+}
+
+@MainActor private func settled(_ ok: () -> Bool) async { for _ in 0..<200 where !ok() { try? await Task.sleep(for: .milliseconds(10)) } }
+
+@MainActor @Test func `a list goes on where the last page ended, stops at an error and goes on after it`() async {
+    var fail = true, asked: [String] = []
+    let lane = Lane<Int> { at in
+        asked.append(at)
+        if at == "2", fail { throw Spotify.Problem.offline }
+        return at.isEmpty ? ([1, 2], "2", 3) : ([3], nil, 3)
+    }
+    lane.more(); lane.more(); await settled { lane.items.count == 2 }
+    lane.more(); await settled { lane.trouble != nil }
+    #expect(lane.trouble == .offline)
+    #expect(lane.items == [1, 2])
+    lane.more()
+    fail = false
+    lane.again(); await settled { !lane.hasMore }
+    #expect(lane.items == [1, 2, 3])
+    #expect(asked == ["", "2", "2"])
+}
+
+@MainActor @Test func `a slow old answer never replaces a newer one`() async {
+    var n = 0
+    let lane = Lane<Int> { _ in
+        n += 1
+        let mine = n
+        // Not stopped by a cancelled task, like an answer that is already there.
+        await withCheckedContinuation { done in DispatchQueue.main.asyncAfter(deadline: .now() + (mine == 1 ? 0.3 : 0.05)) { done.resume() } }
+        return ([mine], nil, nil)
+    }
+    lane.more(); await settled { n == 1 }
+    lane.reload(); await settled { lane.items == [2] }
+    try? await Task.sleep(for: .milliseconds(400))
+    #expect(lane.items == [2])
 }
 
 @Test func `phone numbers become dialable links`() {

@@ -2,7 +2,9 @@ import AVFoundation
 import MapKit
 import UIKit
 
-@Observable final class NavModel: NSObject, CLLocationManagerDelegate, AVSpeechSynthesizerDelegate {
+// Written out: a class with a delegate protocol like these does not get the project's MainActor by default. Off the main thread the
+// screen can miss a change for good.
+@MainActor @Observable final class NavModel: NSObject, CLLocationManagerDelegate, AVSpeechSynthesizerDelegate {
     enum Phase: Equatable {
         case idle
         case loading(Place)
@@ -71,7 +73,11 @@ import UIKit
     @ObservationIgnored private let manager = CLLocationManager()
     @ObservationIgnored private let voice = AVSpeechSynthesizer()
     @ObservationIgnored private var tracker: RouteTracker?
-    @ObservationIgnored private var drawnAt = 0.0
+    /// Where the maps draw the car.
+    @ObservationIgnored let glide = Glide()
+    @ObservationIgnored private var roads = 0
+    /// Up to here the road is drawn from the car on, in every frame (`near`). `ahead` starts here.
+    @ObservationIgnored private var joint = 0.0
     @ObservationIgnored private var announcer = Announcer()
     @ObservationIgnored private var offRouteFixes = 0.0
     @ObservationIgnored private var lastReroute = Date.distantPast
@@ -137,13 +143,23 @@ import UIKit
         guard case .preview(let place) = phase else { return }
         phase = .driving(place)
         // Keep guiding while WhatsApp or a call is in front. Only during a trip.
-        manager.allowsBackgroundLocationUpdates = true
+        stayAwake()
         startTracking()
+    }
+
+    /// Told the speed, says whether the phone is connected to the car.
+    @ObservationIgnored var inCar: (Double) -> Bool = { _ in false }
+    /// iOS lets the app go on behind others during a trip, and as long as the car is connected: only then it sees the car's
+    /// Bluetooth go away and can save the parking spot.
+    private func stayAwake() {
+        let on = inCar(location?.speed ?? 0) || isDriving
+        if manager.allowsBackgroundLocationUpdates != on { manager.allowsBackgroundLocationUpdates = on }
     }
 
     func end() {
         stopGuidance()
         phase = .idle
+        stayAwake()
     }
 
     func retry() { if let place = phase.place { start(to: place, by: stops) } }
@@ -151,7 +167,6 @@ import UIKit
     private func stopGuidance() {
         work?.cancel(); work = nil
         colouring?.cancel()
-        if manager.allowsBackgroundLocationUpdates { manager.allowsBackgroundLocationUpdates = false }
         voice.stopSpeaking(at: .immediate)
         tracker = nil; own = nil; google = nil; snapped = nil; ahead = []; journeys = []; stops = []; chosen = 0; offRouteFixes = 0; rerouting = false
     }
@@ -250,6 +265,8 @@ import UIKit
     /// The line of the chosen route.
     private func outline() {
         tracker = journey.flatMap { Self.tracker(for: $0, stops: stops) }
+        roads += 1
+        joint = 0
         ahead = tracker?.ahead ?? []
         colour(after: 0)
     }
@@ -265,7 +282,7 @@ import UIKit
             let slow = await Task.detached { RouteTraffic.parts(points: points, cumulative: cumulative, flow: known.flow, jams: known.jams) }.value
             guard !Task.isCancelled, let now = tracker, slow != now.slow else { return }
             tracker?.slow = slow
-            ahead = tracker?.ahead ?? []
+            ahead = tracker?.stretches(from: joint) ?? []
         }
     }
 
@@ -274,11 +291,10 @@ import UIKit
             if let place = phase.place { stopGuidance(); phase = .failed(place, "This route has no turns to follow. Try again.") }
             return
         }
-        drawnAt = 0
         lastJamCount = .distantPast
         announcer = Announcer()
         offRouteFixes = 0
-        if let location { follow(location) }
+        if let location { follow(location); glideOn(location) }
     }
 
     private func follow(_ here: CLLocation) {
@@ -296,7 +312,7 @@ import UIKit
         self.tracker = tracker
         let onRoute = p.offRoute < 40
         snapped = onRoute ? p.snapped : nil
-        if onRoute, abs(p.along - drawnAt) > 2 { ahead = tracker.ahead; drawnAt = p.along }
+        if onRoute { drawAhead(tracker, speed: here.speed) }
         if onRoute { course = tracker.heading(at: p.along) }
 
         let step = tracker.steps[p.step]
@@ -327,6 +343,23 @@ import UIKit
         if onRoute, let text = announcer.phrase(step: p.step, instruction: step.instruction, distance: p.toStep, speed: max(0, here.speed), then: then?.instruction) { say(text) }
     }
 
+    /// `ahead` starts beyond every place the car can be drawn at before the next position (`Glide` goes on for 1.5 s).
+    private func drawAhead(_ tracker: RouteTracker, speed: Double) {
+        let least = tracker.along + max(0, speed) * 1.5 + 8
+        guard joint < least || joint > least + 30 else { return }
+        joint = least + 12; ahead = tracker.stretches(from: joint)
+    }
+    /// The first piece of the road, from where the car is drawn now. No road sticks out behind it.
+    var near: [RouteTracker.Stretch] {
+        guard isDriving, let tracker else { return [] }
+        return tracker.stretches(from: glide.driven ?? tracker.along, to: joint)
+    }
+
+    private func glideOn(_ here: CLLocation) {
+        let road = isDriving && snapped != nil ? tracker.map { Glide.Road(id: roads, route: $0) } : nil
+        glide.fix(snapped ?? here.coordinate, on: road, along: tracker?.along ?? 0, speed: here.speed >= 0 ? here.speed : nil, course: course, now: CACurrentMediaTime())
+    }
+
     private func reroute(from here: CLLocation, to place: Place) {
         // Google may take another road. Its own route is what counts then.
         guard google == nil, !rerouting, Date.now.timeIntervalSince(lastReroute) > 10 else { return }
@@ -346,9 +379,9 @@ import UIKit
 
     private func arrive() {
         guard case .driving(let place) = phase else { return }
-        manager.allowsBackgroundLocationUpdates = false
         tracker = nil; own = nil; google = nil; snapped = nil; ahead = []; journeys = []; stops = []
         phase = .arrived(place)
+        stayAwake()
     }
 
     /// Google noticed that a stop or the end was reached.
@@ -409,8 +442,12 @@ import UIKit
         MainActor.assumeIsolated {
             guard let latest = all.last, latest.horizontalAccuracy >= 0, latest.timestamp.timeIntervalSinceNow > -15 else { return }
             location = latest
+            stayAwake()
             if latest.course >= 0, latest.speed > 1 { course = latest.course }
             follow(latest)
+            glideOn(latest)
+            // Nobody looks at the map then.
+            if !isDriving, UIApplication.shared.applicationState == .background { return }
             traffic.move(car: latest.coordinate, road: { self.tracker?.spots(next: self.traffic.routeOnly ? 18000 : 6000, every: self.traffic.routeOnly ? 800 : 400) ?? [] }, goal: isDriving ? phase.place?.coordinate : nil)
         }
     }

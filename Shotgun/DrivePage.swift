@@ -38,6 +38,7 @@ struct DrivePage: View {
     @State private var planHeight: CGFloat = 0
     @State private var tripHeight: CGFloat = 0
     @Environment(RoadNews.self) private var news
+    @Environment(Player.self) private var player
     @State private var newsHeight: CGFloat = 0
     /// How much of the map the news takes now. Only the edge of the map moves, the map itself keeps its size.
     @State private var cut: CGFloat = 0
@@ -81,6 +82,7 @@ struct DrivePage: View {
                     if !full {
                         VStack(spacing: 10) {
                             MapButton(symbol: "arrow.up.left.and.arrow.down.right", size: 44) { page = .drive }.accessibilityLabel("Open Maps")
+                            TrafficButton(size: 44)
                             if !following { MapButton(symbol: "location.fill", color: .blue, size: 44) { following = true }.accessibilityLabel("Centre the map on me") }
                         }
                         .padding(10)
@@ -92,7 +94,8 @@ struct DrivePage: View {
                 .modifier(Swipes(pager: pager, width: across, on: !full))
             ZStack { if !full, !planOnly { NowPlayingCard { page = .music }.allowsHitTesting(!justLeft) } }
                 .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { if !full { leaving.player = $0 } }
-                .modifier(Swipes(pager: pager, width: across, on: !full))
+                // With music a swipe here changes the song.
+                .modifier(Swipes(pager: pager, width: across, on: !full && !player.canSkip))
             VStack {
                 if nav.isDriving, let g = nav.guidance {
                     TripBar(guidance: g, full: full, openMaps: { page = .drive }, addStop: { search = SearchGoal(use: .stop) })
@@ -206,7 +209,10 @@ struct MapTools: View {
     var body: some View {
         SpeedBadge()
         Spacer(minLength: 0)
-        if !following || (settings.googleMap && google.isUsable) { MapButton(symbol: "location.fill", color: .blue) { if settings.googleMap, google.isUsable { google.follow() }; following = true }.accessibilityLabel("Centre the map on me") }
+        // Side by side: one above the other, they need more height than a phone on its side has.
+        TrafficButton(size: 50).overlay(alignment: .trailing) {
+            if !following || (settings.googleMap && google.isUsable) { MapButton(symbol: "location.fill", color: .blue) { if settings.googleMap, google.isUsable { google.follow() }; following = true }.accessibilityLabel("Centre the map on me").offset(x: -62) }
+        }
         MapSwitch(upright: true)
         VStack(spacing: 0) {
             half("plus") { zoom += 1 }.accessibilityLabel("Zoom in")
@@ -240,6 +246,24 @@ struct MapSwitch: View {
                 .frame(width: 44, height: 44).background(.white.opacity(on ? 0.3 : 0), in: .circle).contentShape(.circle)
         }
         .buttonStyle(Press()).accessibilityLabel("Show \(name)").accessibilityAddTraits(on ? .isSelected : [])
+    }
+}
+
+/// Turns the colours of the traffic on and off, on both maps. Blue when they are on.
+struct TrafficButton: View {
+    let size: CGFloat
+    @Environment(Settings.self) private var settings
+    @Environment(NavModel.self) private var nav
+    @Environment(\.openSheet) private var openSheet
+    var body: some View {
+        // Google's map has its own traffic. Ours needs a key.
+        let possible = settings.googleMap || !nav.traffic.needsKey, on = settings.traffic && possible
+        Button { if possible { nav.toggleTraffic() } else { openSheet(.traffic) } } label: {
+            Capsule().strokeBorder(.white, lineWidth: 2).frame(width: size * 0.25, height: size * 0.5)
+                .overlay { VStack(spacing: size * 0.045) { ForEach(0..<3, id: \.self) { _ in Circle().fill(.white).frame(width: size * 0.08) } } }
+                .frame(width: size, height: size).background { if on { Circle().fill(.blue) } else { Color.clear.glass(size / 2, strong: true) } }.contentShape(.circle)
+        }
+        .buttonStyle(Press()).accessibilityLabel("Traffic").accessibilityValue(on ? "On" : "Off").accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
@@ -292,8 +316,7 @@ struct PlanCard: View {
             }
         case .driving:
             if let g = nav.guidance {
-                TimelineView(.periodic(from: .now, by: 2)) { TurnCard(guidance: g, rerouting: nav.rerouting, trouble: nav.trouble(at: $0.date)) }
-                    .contentShape(.rect).onTapGesture { page = .drive }
+                Button { page = .drive } label: { TimelineView(.periodic(from: .now, by: 2)) { TurnCard(guidance: g, rerouting: nav.rerouting, trouble: nav.trouble(at: $0.date)) }.contentShape(.rect) }.buttonStyle(Press()).accessibilityIdentifier("turn")
             }
         case .loading(let place):
             VStack(alignment: .leading, spacing: 10) {
@@ -399,10 +422,13 @@ struct AppleMap: View {
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
     @Environment(\.isDay) private var isDay
-    @State private var camera = MapCameraPosition.userLocation(fallback: .automatic)
+    /// Not the one that follows by itself: that zooms out to three kilometres.
+    @State private var camera = MapCameraPosition.automatic
     @State private var tapped: MapFeature?
     @State private var seen: MapCamera?
     @State private var moves = 0
+    /// The map stood at the driver once, close enough to read.
+    @State private var placed = false
     /// How much closer or farther than normal the driver wants the map while driving.
     @State private var scale = 1.0
     /// The traffic is drawn by `TrafficLines`.
@@ -410,12 +436,13 @@ struct AppleMap: View {
 
     var body: some View {
         touchable
-            .onChange(of: nav.location) { track() }
+            .onChange(of: nav.location, initial: true) { if placed || nav.location == nil || nav.isDriving { track() } else { aim() } }
+            .onChange(of: painted) { if painted { aim() } }
             .onChange(of: nav.phase) { aim() }
             .onChange(of: nav.chosen) { aim() }
             .onChange(of: covered) { aim() }
             .onChange(of: nav.stops) { aim() }
-            .onChange(of: following) { if following { aim() } }
+            .onChange(of: following) { if following { if !nav.isDriving { scale = 1 }; aim() } }
     }
 
     private var drawn: some View {
@@ -433,14 +460,18 @@ struct AppleMap: View {
                 }
             }
             // The road still to come.
-            ForEach(nav.ahead) { MapPolyline(coordinates: $0.points).stroke(Self.edge, style: .init(lineWidth: 12, lineCap: .round, lineJoin: .round)).mapOverlayLevel(level: .aboveLabels) }
-            ForEach(nav.ahead) { part in
+            // On the way `CarPilot` draws it: this map takes a line away before it shows the new one, and the road would blink.
+            let road = !nav.isDriving ? nav.ahead : painted ? [] : nav.near + nav.ahead
+            ForEach(road) { MapPolyline(coordinates: $0.points).stroke(Self.edge, style: .init(lineWidth: 12, lineCap: .round, lineJoin: .round)).mapOverlayLevel(level: .aboveLabels) }
+            ForEach(road) { part in
                 // A closed part is a dashed line.
                 MapPolyline(coordinates: part.points).stroke(part.level.map { Traffic.routeColor($0) } ?? Self.blue, style: .init(lineWidth: part.level == .closed ? 6 : 8.5, lineCap: .round, lineJoin: .round, dash: part.level == .closed ? [2, 11] : [])).mapOverlayLevel(level: .aboveLabels)
             }
             ForEach(nav.stops) { Marker($0.name, systemImage: "mappin", coordinate: $0.coordinate).tint(.blue) }
             if let place = nav.phase.place { Marker(place.name, systemImage: "flag.checkered", coordinate: place.coordinate).tint(.red) }
-            if nav.isDriving, let here = nav.snapped ?? nav.location?.coordinate {
+            if nav.isDriving, painted {
+                // `CarPilot` draws the car.
+            } else if nav.isDriving, let here = nav.snapped ?? nav.location?.coordinate {
                 Annotation("", coordinate: here) {
                     Image(systemName: "location.north.fill").font(.system(size: 22, weight: .bold)).foregroundStyle(.white)
                         .frame(width: 40, height: 40).background(.blue, in: .circle).overlay(Circle().stroke(.white, lineWidth: 3.5)).shadow(color: .black.opacity(0.35), radius: 4, y: 1)
@@ -464,6 +495,7 @@ struct AppleMap: View {
     private var touchable: some View {
         drawn
         .background { TrafficLines(roads: nav.traffic.isOn ? nav.traffic.roads : [], jams: nav.traffic.isOn ? nav.traffic.jams : [], works: $painted).allowsHitTesting(false).accessibilityHidden(true) }
+        .overlay { if painted { CarPilot(following: $following, scale: $scale, covered: covered) { nav.traffic.look(at: $0) }.allowsHitTesting(false) } }
         .onChange(of: tapped) {
             // Any place on Apple's map can be tapped to go there.
             guard let place = tapped, let name = place.title else { return }
@@ -481,7 +513,7 @@ struct AppleMap: View {
             try? await Task.sleep(for: .seconds(15))
             if !Task.isCancelled { following = true }
         }
-        .onChange(of: camera.positionedByUser) { if camera.positionedByUser { following = false } }
+        .onChange(of: camera.positionedByUser) { if !painted, camera.positionedByUser { following = false } }
     }
 
     static let edge = Color(red: 0.02, green: 0.27, blue: 0.66), blue = Color(red: 0.12, green: 0.53, blue: 1)
@@ -509,17 +541,20 @@ struct AppleMap: View {
             withAnimation(.smooth(duration: 0.8)) { camera = .rect(all.insetBy(dx: -all.width * 0.12 - 400, dy: -all.height * 0.12 - 400)) }
         default:
             // After a trip the map is tilted and turned. Lay it flat with north up first.
-            if let seen, seen.pitch > 1 || seen.heading > 1, let here = nav.location?.coordinate {
-                camera = .camera(MapCamera(centerCoordinate: here, distance: 4500, heading: 0, pitch: 0))
+            // `CarPilot` does that. It only needs a map that does not follow by itself.
+            if painted, let here = nav.location?.coordinate {
+                if !placed { placed = true; camera = .camera(MapCamera(centerCoordinate: here, distance: CarView.idle, heading: 0, pitch: 0)) }
+            } else if let seen, seen.pitch > 1 || seen.heading > 1, let here = nav.location?.coordinate {
+                camera = .camera(MapCamera(centerCoordinate: here, distance: CarView.idle, heading: 0, pitch: 0))
                 Task { try? await Task.sleep(for: .milliseconds(500)); if following, !nav.isDriving { camera = .userLocation(fallback: .automatic) } }
-            } else { withAnimation(.smooth) { camera = .userLocation(fallback: .automatic) } }
+            } else if !painted { withAnimation(.smooth) { camera = .userLocation(fallback: .automatic) } }
         }
     }
 
     private func track() {
-        guard following, nav.isDriving, let here = nav.snapped ?? nav.location?.coordinate else { return }
+        guard !painted, following, nav.isDriving, let here = nav.snapped ?? nav.location?.coordinate else { return }
         // Look ahead of the car, further when fast.
-        let speed = max(0, nav.location?.speed ?? 0), range = min(1500, 480 + speed * 28) * scale
+        let speed = max(0, nav.location?.speed ?? 0), range = min(1100, 340 + speed * 20) * scale
         let r = Double.pi / 180, ahead = range * 0.09 / 111_195
         let centre = CLLocationCoordinate2D(latitude: here.latitude + ahead * cos(nav.course * r),
                                             longitude: here.longitude + ahead * sin(nav.course * r) / cos(here.latitude * r))
@@ -616,7 +651,7 @@ struct RouteChoice: View {
                     Button("Save as Work", systemImage: "briefcase") { settings.work = place }
                     Button("Open the Google Maps app", systemImage: "arrow.up.forward.app") { UIApplication.shared.open(Launcher.googleMaps(to: place, by: nav.stops)) }
                 } label: { RoundButton.face(settings.isFavorite(place) ? "star.fill" : "star") }
-                .accessibilityLabel("Save this place")
+                .buttonStyle(Press()).accessibilityLabel("Save this place")
                 RoundButton("Close", "xmark") { nav.end() }
             }
             StopList()

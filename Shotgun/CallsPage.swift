@@ -3,7 +3,7 @@ import ContactsUI
 import SwiftUI
 
 /// Knows whether a phone call is going on. iOS does not tell apps who is calling and does not let them answer.
-@Observable final class Calls: NSObject, CXCallObserverDelegate {
+@MainActor @Observable final class Calls: NSObject, CXCallObserverDelegate {
     private(set) var since: Date?
     var isActive: Bool { since != nil }
     @ObservationIgnored private let observer = CXCallObserver()

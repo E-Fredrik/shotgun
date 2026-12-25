@@ -4,7 +4,7 @@ import SwiftUI
 
 /// Google's own navigation, with the driver's own key: its map, its live traffic, its route and its turns. Shotgun's cards
 /// show what it says. Without a key, or when Google refuses, the website version (`LiveMap`) takes over.
-@Observable final class GoogleDrive: NSObject {
+@MainActor @Observable final class GoogleDrive: NSObject {
     /// Google gives 1,000 destinations a month for free. Stop before that, so it can never cost anything.
     nonisolated static let limit = 950
     private(set) var trouble: String?
@@ -132,6 +132,7 @@ import SwiftUI
     }
 
     func zoom(_ step: Int) { map.animate(toZoom: map.camera.zoom + Float(step)) }
+    func show(traffic: Bool) { map.isTrafficEnabled = traffic }
     func follow() { map.cameraMode = .following }
 }
 
@@ -214,6 +215,7 @@ struct GoogleLayer: View {
                 .onAppear { drive.sync() }.onDisappear { drive.leave() }
                 .onChange(of: nav.phase) { drive.sync() }.onChange(of: nav.stops) { drive.sync() }
                 .onChange(of: settings.muted) { drive.sync() }.onChange(of: nav.calls.isActive) { drive.sync() }
+                .onChange(of: settings.traffic, initial: true) { drive.show(traffic: settings.traffic) }
                 .onChange(of: zoom) { old, new in drive.zoom(new > old ? 1 : -1) }
                 .onChange(of: following) { if following { drive.follow() } }
         } else { LiveMap(covered: covered, small: small, zoom: zoom, following: $following) }

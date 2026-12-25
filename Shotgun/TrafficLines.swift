@@ -54,6 +54,8 @@ struct TrafficLines: UIViewRepresentable {
     /// Stands between the map and SwiftUI's own delegate: answers for our shapes, passes everything else on.
     final class Painter: NSObject, MKMapViewDelegate {
         weak var map: MKMapView?
+        /// The map follows the car in every frame. SwiftUI would build everything again each time it heard of that.
+        var quiet = false { didSet { if oldValue, !quiet, let map { original?.mapView?(map, regionDidChangeAnimated: false) } } }
         private weak var original: (any MKMapViewDelegate)?
         private var shown: [any MKOverlay] = []
         private var roads: [Traffic.Road] = [], jams: [Traffic.Jam] = [], painted = false
@@ -109,6 +111,9 @@ struct TrafficLines: UIViewRepresentable {
             default: return original?.mapView?(map, rendererFor: overlay) ?? MKOverlayRenderer(overlay: overlay)
             }
         }
+        func mapView(_ map: MKMapView, regionWillChangeAnimated animated: Bool) { if !quiet { original?.mapView?(map, regionWillChangeAnimated: animated) } }
+        func mapViewDidChangeVisibleRegion(_ map: MKMapView) { if !quiet { original?.mapViewDidChangeVisibleRegion?(map) } }
+        func mapView(_ map: MKMapView, regionDidChangeAnimated animated: Bool) { if !quiet { original?.mapView?(map, regionDidChangeAnimated: animated) } }
         override func responds(to selector: Selector!) -> Bool { super.responds(to: selector) || (original as? NSObject)?.responds(to: selector) == true }
         override func forwardingTarget(for selector: Selector!) -> Any? { original }
     }

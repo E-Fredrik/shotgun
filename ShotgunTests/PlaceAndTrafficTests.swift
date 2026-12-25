@@ -67,6 +67,17 @@ private let sample = Data(base64Encoded: "GtAOeAIKDFRyYWZmaWMgZmxvdxITEgIAABgCIg
     car.changed(to: nil); car.changed(to: nil); #expect(parked == 1)
 }
 
+@Test @MainActor func `the car is learned while driving, things on the ears and refused ones are not`() {
+    let settings = Settings(), before = (settings.carName, settings.notCar); defer { (settings.carName, settings.notCar) = before }
+    settings.carName = nil; settings.notCar = nil
+    let car = CarSound(settings: settings); var parked = 0; car.parked = { parked += 1 }
+    #expect(!car.moving(at: 20)); car.changed(to: "Life's AirPods Pro"); #expect(!car.moving(at: 20)); #expect(settings.carName == nil)
+    car.changed(to: "My Brio"); #expect(!car.moving(at: 3)); #expect(settings.carName == nil, "walking")
+    #expect(car.moving(at: 12)); #expect(settings.carName == "My Brio"); #expect(car.moving(at: 0), "also at a red light")
+    car.changed(to: nil); #expect(parked == 1); #expect(!car.moving(at: 0))
+    settings.notCar = "My Brio"; settings.carName = nil; car.changed(to: "My Brio"); #expect(!car.moving(at: 20)); #expect(settings.carName == nil, "forgotten stays forgotten")
+}
+
 @Test func hereRoadsGetTheRightColours() throws {
     func road(_ lat: Double, _ now: String, length: Int = 1000) -> String { #"{"location":{"length":\#(length),"shape":{"links":[{"points":[{"lat":\#(lat),"lng":112.6},{"lat":\#(lat),"lng":112.7}]},{"points":[{"lat":1,"lng":1}]}]}},"currentFlow":{\#(now)}}"# }
     let all = [road(1, #""speed":10,"freeFlow":10,"jamFactor":0,"confidence":0.9"#), road(2, #""speed":6,"freeFlow":10,"jamFactor":4,"confidence":0.9"#),

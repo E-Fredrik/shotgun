@@ -45,7 +45,7 @@ nonisolated struct RouteTracker {
     let steps: [Step]
     /// Stops still ahead.
     private(set) var stops: [Step]
-    private var along = 0.0
+    private(set) var along = 0.0
     private var step = 0
     private var last: CLLocationCoordinate2D?
     private var mark: CLLocationCoordinate2D?
@@ -179,16 +179,19 @@ nonisolated struct RouteTracker {
 
     /// The route from the car on, in pieces of up to 40 points, cut where the traffic changes. No piece lies over another one,
     /// because the map does not keep their order when it draws one again.
-    var ahead: [Stretch] {
-        guard var next = cumulative.firstIndex(where: { $0 > along }) else { return [] }
-        var out: [Stretch] = [], here = along, line = [point(at: along)], part = slow.firstIndex { $0.to > along } ?? slow.count
-        while next < points.count {
+    var ahead: [Stretch] { stretches(from: along) }
+    /// The same for a part of the route.
+    func stretches(from: Double, to: Double = .infinity) -> [Stretch] {
+        let stop = min(to, length)
+        guard from < stop, var next = cumulative.firstIndex(where: { $0 > from }) else { return [] }
+        var out: [Stretch] = [], here = from, line = [point(at: from)], part = slow.firstIndex { $0.to > from } ?? slow.count
+        while next < points.count, here < stop {
             while part < slow.count, slow[part].to <= here { part += 1 }
             let inside = part < slow.count && slow[part].from <= here
             let change = part < slow.count ? (inside ? slow[part].to : slow[part].from) : .infinity
-            let corner = cumulative[next], end = min(corner, change)
+            let corner = cumulative[next], end = min(corner, change, stop)
             if end == corner { line.append(points[next]) } else { line.append(point(at: end)) }
-            if end == change || (next % 40 == 0 && end == corner) || next == points.count - 1 && end == corner {
+            if end == change || end == stop || (next % 40 == 0 && end == corner) || next == points.count - 1 && end == corner {
                 out.append(Stretch(id: Int((end * 1000).rounded()), points: line, level: inside ? slow[part].level : nil))
                 line = [line[line.count - 1]]
             }
