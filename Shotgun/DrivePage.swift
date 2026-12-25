@@ -43,13 +43,14 @@ struct DrivePage: View {
     @State private var cut: CGFloat = 0
     @State private var justLeft = false
 
-    /// Choosing a route needs the whole column.
-    private var planOnly: Bool {
+    private var choosing: Bool {
         switch nav.phase {
-        case .loading, .preview, .failed: wide
+        case .loading, .preview, .failed: true
         default: false
         }
     }
+    /// Choosing a route needs the whole column.
+    private var planOnly: Bool { wide && choosing }
     /// What the cards cover. The car and the route stay in the rest.
     private var covered: EdgeInsets {
         let trip = (nav.isDriving ? tripHeight + 14 : 0) + (news.alert == nil ? 0 : newsHeight + 10)
@@ -75,7 +76,7 @@ struct DrivePage: View {
             }
                 .transaction { $0.animation = nil }
                 .overlay(alignment: .top) { if !full { MapSwitch(upright: false).padding(.top, 10) } }
-                .overlay(alignment: .topLeading) { if !full { SpeedBadge().padding(10).allowsHitTesting(false) } }
+                .overlay(alignment: .topLeading) { if !full { VStack(alignment: .leading, spacing: 8) { SpeedBadge().allowsHitTesting(false); if !choosing { WeatherBadge() } }.padding(10) } }
                 .overlay(alignment: .topTrailing) {
                     if !full {
                         VStack(spacing: 10) {

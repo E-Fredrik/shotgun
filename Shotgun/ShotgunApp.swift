@@ -10,6 +10,7 @@ import SwiftUI
     @State private var car: CarSound
     @State private var google: GoogleDrive
     @State private var news: RoadNews
+    @State private var forecast: Forecast
 
     init() {
         let settings = Settings()
@@ -22,6 +23,7 @@ import SwiftUI
         _nav = State(initialValue: nav)
         _car = State(initialValue: car)
         _news = State(initialValue: RoadNews(settings: settings, nav: nav))
+        _forecast = State(initialValue: Forecast(nav: nav))
         _google = State(initialValue: GoogleDrive(settings: settings, nav: nav))
         let spotify = Spotify(settings: settings)
         _spotify = State(initialValue: spotify)
@@ -35,7 +37,7 @@ import SwiftUI
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(car).environment(google).environment(news)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(car).environment(google).environment(news).environment(forecast)
         }
     }
 }
@@ -53,6 +55,7 @@ struct Dash: View {
     @Environment(\.scenePhase) private var scene
     @Environment(Player.self) private var player
     @Environment(RoadNews.self) private var news
+    @Environment(Forecast.self) private var forecast
     /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
     @State private var notchLeft = true
     @State private var page = Page.dash
@@ -135,6 +138,7 @@ struct Dash: View {
         .onAppear { UIDevice.current.beginGeneratingDeviceOrientationNotifications(); findNotch() }
         .task(id: scene) { if scene == .active { await watchTraffic() } }
         .task(id: scene) { if scene == .active { await player.watch() } }
+        .task(id: scene) { if scene == .active { await forecast.watch() } }
         .task(id: scene) { if scene == .active { await news.watch { page.showsMap && search == nil } } }
         .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }
         .task(id: scene) {

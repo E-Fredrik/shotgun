@@ -89,6 +89,10 @@ class H(BaseHTTPRequestHandler):
             row = lambda n, old, title: f"<url><loc>https://news.test/{n}</loc><news:news><news:publication_date>{(datetime.now(timezone.utc) - timedelta(minutes=old)).isoformat(timespec='seconds')}</news:publication_date><news:title>{title}</news:title></news:news></url>"
             rows = [row(1, 12, "Pohon Tumbang di Surabaya Barat, Lalu Lintas Macet Panjang hingga Dua Kilometer"), row(2, 3, "Banjir Rendam Jalan di Bandung"), row(3, 600, "Kecelakaan di Surabaya Pagi Tadi"), row(4, 1, "Pasar Murah di Surabaya")] if u.path == "/news/sitemap-news.xml" or (u.path == "/late/sitemap-news.xml" and S["mode"] == "latenews") else []
             return self.out(200, f'<?xml version="1.0"?><urlset xmlns="a" xmlns:news="b">{"".join(rows)}</urlset>'.encode(), "text/xml")
+        if u.path == "/v1/forecast":
+            now = int(time.time()); hour = now - now % 3600; storm = S["mode"] == "storm"
+            return self.out(200, {"current": {"time": now, "temperature_2m": 30.4, "weather_code": 2, "is_day": 1}, "hourly": {"time": [hour + 3600 * n for n in range(4)], "temperature_2m": [30, 29.2, 29.2, 28],
+                "weather_code": [0, 95, 95, 0] if storm else [95, 1, 1, 95], "is_day": [1, 1, 1, 1], "precipitation_probability": [100, 80, 100, 100] if storm else [100, 0, 0, 100]}})
         if u.path == "/v7/flow":
             if "good" not in q["apiKey"]: return self.out(401, {})
             west, south, east, north = map(float, q["in"].removeprefix("bbox:").split(",")); x, y = (west + east) / 2, (south + north) / 2

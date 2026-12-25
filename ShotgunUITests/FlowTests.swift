@@ -22,6 +22,7 @@ import XCTest
         app.launchArguments = (reset ? ["-reset"] : []) + extra
         app.launchEnvironment["SPOTIFY_BASE"] = base
         app.launchEnvironment["TOMTOM_BASE"] = base
+        app.launchEnvironment["WEATHER_BASE"] = base
         app.launchEnvironment["NEWS_BASE"] = base + (news ? "/news" : app.launchEnvironment["NEWS_LATE"] != nil ? "/late" : "/quiet")
         app.launch()
         let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow While Using App"]
@@ -330,6 +331,24 @@ final class StopTests: Flow {
         launch(news: true); see(box, 40); app.buttons["Close the news"].tap(); try await until(4, "closed") { !box.exists }
         launch(reset: false, news: true); try await Task.sleep(for: .seconds(25)); XCTAssertFalse(box.exists, "remembered after a restart")
         launch(news: true); see(box, 40); app.buttons["Open Maps"].tap(); see(box); try await Task.sleep(for: .seconds(1)); shot("stop-news-full")
+    }
+
+    /// Now and the coming hour, in both directions, over nothing else. Without a connection there is no badge, and it comes by itself later.
+    func testWeatherOnTheDashboard() async throws {
+        let badge = app.descendants(matching: .any)["weather"].firstMatch, speed = app.descendants(matching: .any)["speed"].firstMatch
+        func fits(_ line: UInt = #line) {
+            let f = badge.frame.union(app.links["Weather data by Open-Meteo.com"].frame)
+            XCTAssertTrue(app.maps.firstMatch.frame.contains(f), "inside the map card", line: line); XCTAssertFalse(f.intersects(speed.frame), "speed stays free", line: line)
+            for name in ["Show Apple Maps", "Show Google Maps with traffic", "Open Maps"] { XCTAssertFalse(f.intersects(app.buttons[name].frame), name, line: line) }
+        }
+        try await fake("down"); launch(); see(speed); try await Task.sleep(for: .seconds(6)); XCTAssertFalse(badge.exists, "nothing invented"); shot("stop-weather-offline")
+        try await fake("storm"); see(badge, 30)
+        XCTAssertEqual(badge.label, "Weather now: Partly cloudy, 30 degrees. Next hour: Thunderstorm, 29 degrees, 100 percent chance of rain"); fits(); shot("stop-weather-storm")
+        app.buttons["Open Maps"].tap(); try await until(5, "only on the dashboard") { !badge.exists }; app.buttons["Dashboard"].tap(); see(badge)
+        hit("Show Google Maps with traffic").tap(); try await Task.sleep(for: .seconds(8)); see(badge); shot("stop-weather-google"); hit("Show Apple Maps").tap()
+        search("Bakso Jalil"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 40); try await Task.sleep(for: .seconds(1)); shot("stop-weather-choice"); XCTAssertFalse(badge.exists, "the routes start under it"); app.buttons["Go"].tap()
+        see(app.descendants(matching: .any)["turn"].firstMatch); see(badge, 3); try await Task.sleep(for: .seconds(2)); fits(); carVisible(); shot("stop-weather-driving")
+        try await fake("reset"); launch(landscape: false); see(badge); XCTAssertEqual(badge.label, "Weather now: Partly cloudy, 30 degrees. Next hour: Clear, 29 degrees, 0 percent chance of rain"); fits(); shot("stop-weather-portrait")
     }
 
     /// News that comes while a route is being chosen waits, and on the road it leaves the car, the turn and the arrival in sight.
