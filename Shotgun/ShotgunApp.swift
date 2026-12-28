@@ -1,6 +1,7 @@
 import CoreTelephony
 import Network
 import SwiftUI
+import notify
 
 @main struct ShotgunApp: App {
     @State private var settings: Settings
@@ -302,7 +303,7 @@ extension Color {
 /// The capsule on the driver's side: time, network and battery on top, the apps, and at the end the button that
 /// shows the dashboard, or all apps when the dashboard is already there, like CarPlay's.
 struct Dock: View {
-    static let size: CGFloat = 68
+    static let size: CGFloat = 74
     @Binding var page: Page
     let wide: Bool
     @Environment(Settings.self) private var settings
@@ -498,14 +499,14 @@ struct BatteryLabel: View {
     @State private var saving = ProcessInfo.processInfo.isLowPowerModeEnabled
 
     var body: some View {
-        HStack(spacing: 3) {
-            Text(level < 0 ? "--" : "\(level)%").font(.system(size: 11, weight: .semibold).width(.condensed)).monospacedDigit().fixedSize()
+        HStack(spacing: 4) {
+            Text(level < 0 ? "--" : "\(level)%").font(.system(size: 11.5, weight: .medium)).fixedSize()
             // The shape of macOS up to 26: an outline, a gap, the charge inside, a half round cap.
             HStack(spacing: 1) {
                 ZStack {
                     ZStack(alignment: .leading) {
-                        RoundedRectangle(cornerRadius: 3.5).strokeBorder(.white.opacity(0.45), lineWidth: 1)
-                        RoundedRectangle(cornerRadius: 1.5).fill(color)
+                        RoundedRectangle(cornerRadius: 4).strokeBorder(.white.opacity(0.55), lineWidth: 1)
+                        RoundedRectangle(cornerRadius: 2.5).fill(color)
                             .frame(width: level > 0 ? max(1.5, 19 * CGFloat(level) / 100) : 0, height: 8).padding(.leading, 2)
                     }
                     .frame(width: 23, height: 12)
@@ -517,7 +518,7 @@ struct BatteryLabel: View {
                     }
                 }
                 .frame(width: 23, height: 16).drawingGroup()
-                UnevenRoundedRectangle(bottomTrailingRadius: 2, topTrailingRadius: 2).fill(.white.opacity(0.45)).frame(width: 2, height: 5)
+                UnevenRoundedRectangle(bottomTrailingRadius: 2, topTrailingRadius: 2).fill(.white.opacity(0.55)).frame(width: 2, height: 5)
             }
         }
         .accessibilityElement(children: .ignore)
@@ -550,7 +551,7 @@ struct BatteryLabel: View {
         state = UIDevice.current.batteryState
         saving = ProcessInfo.processInfo.isLowPowerModeEnabled
         let rough = UIDevice.current.batteryLevel
-        level = PowerSource.percent() ?? (rough < 0 ? -1 : Int((rough * 100).rounded()))
+        level = PowerSource.percent(near: rough) ?? (rough < 0 ? -1 : Int((rough * 100).rounded()))
         #if DEBUG
         if let fake = UserDefaults.standard.string(forKey: "fakebattery").flatMap(Int.init) {
             let power = UserDefaults.standard.string(forKey: "fakepower")
@@ -561,25 +562,17 @@ struct BatteryLabel: View {
     }
 }
 
-/// The charge to the percent, from the private power calls of IOKit (UIDevice only gives steps of 5 since iOS 17).
-/// nil where iOS does not answer, like in the simulator.
+/// The charge to the percent. UIDevice and IOKit only give steps of 5 since iOS 17, the system's power notice
+/// still carries the real number in its lowest byte (97 while they said 95, iPhone 13, iOS 27).
 enum PowerSource {
-    private typealias Info = @convention(c) () -> Unmanaged<CFTypeRef>?
-    private typealias List = @convention(c) (CFTypeRef) -> Unmanaged<CFArray>?
-    private typealias One = @convention(c) (CFTypeRef, CFTypeRef) -> Unmanaged<CFDictionary>?
-    private static let calls: (info: Info, list: List, one: One)? = {
-        guard let kit = dlopen("/System/Library/Frameworks/IOKit.framework/IOKit", RTLD_LAZY),
-              let info = dlsym(kit, "IOPSCopyPowerSourcesInfo"), let list = dlsym(kit, "IOPSCopyPowerSourcesList"), let one = dlsym(kit, "IOPSGetPowerSourceDescription") else { return nil }
-        return (unsafeBitCast(info, to: Info.self), unsafeBitCast(list, to: List.self), unsafeBitCast(one, to: One.self))
-    }()
-
-    static func percent() -> Int? {
-        guard let calls, let info = calls.info()?.takeRetainedValue(), let all = calls.list(info)?.takeRetainedValue() as? [CFTypeRef] else { return nil }
-        for source in all {
-            guard let about = calls.one(info, source)?.takeUnretainedValue() as? [String: Any], about["Type"] as? String == "InternalBattery",
-                  let now = about["Current Capacity"] as? Int, let most = about["Max Capacity"] as? Int, most > 0 else { continue }
-            return Int((Double(now) / Double(most) * 100).rounded())
-        }
-        return nil
+    static func percent(near rough: Float) -> Int? {
+        var token: Int32 = 0
+        var value: UInt64 = 0
+        guard rough >= 0, notify_register_check("com.apple.system.powersources.percent", &token) == NOTIFY_STATUS_OK else { return nil }
+        defer { notify_cancel(token) }
+        guard notify_get_state(token, &value) == NOTIFY_STATUS_OK else { return nil }
+        // Far from UIDevice's number means the byte is something else on this iOS.
+        let exact = Int(value & 0xFF)
+        return exact <= 100 && abs(exact - Int((rough * 100).rounded())) <= 5 ? exact : nil
     }
 }

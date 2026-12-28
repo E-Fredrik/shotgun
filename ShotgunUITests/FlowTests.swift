@@ -570,7 +570,7 @@ final class StopTests: Flow {
             XCTAssertEqual(battery.label, "Battery \(percent) percent\(words)"); try await Task.sleep(for: .seconds(2)); shot("battery-\(power)")
         }
         let dock = app.buttons["Phone"].firstMatch.frame
-        XCTAssertLessThanOrEqual(battery.frame.width, 58, "\(battery.frame)"); XCTAssertEqual(battery.frame.midX, dock.midX, accuracy: 3)
+        XCTAssertLessThanOrEqual(battery.frame.width, 66, "\(battery.frame)"); XCTAssertEqual(battery.frame.midX, dock.midX, accuracy: 3)
         XCUIDevice.shared.orientation = .portrait
         try await until(6, "the battery is in the status bar instead") { !battery.exists }
     }
