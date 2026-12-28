@@ -561,6 +561,11 @@ final class StopTests: Flow {
         launch()
         let battery = app.descendants(matching: .any)["battery"].firstMatch
         see(battery); XCTAssertTrue(battery.label.contains("Battery"), battery.label)
+        // The widest it can get still stays inside the dock.
+        launch(extra: ["-fakebattery", "100"]); see(battery); XCTAssertEqual(battery.label, "Battery 100 percent, charging")
+        try await Task.sleep(for: .seconds(2)); shot("battery-full")
+        let dock = app.buttons["Phone"].firstMatch.frame
+        XCTAssertLessThanOrEqual(battery.frame.width, 68, "\(battery.frame)"); XCTAssertEqual(battery.frame.midX, dock.midX, accuracy: 3)
         XCUIDevice.shared.orientation = .portrait
         try await until(6, "the battery is in the status bar instead") { !battery.exists }
     }
@@ -903,9 +908,10 @@ final class MusicTests: Flow {
         let all = try JSONSerialization.jsonObject(with: try await fake("log")) as? [[Any]] ?? []
         return all.filter { $0[1] as? String == path }.map { ($0[0] as! String, $0[2] as? [String: String] ?? [:], $0[3] as? [String: Any] ?? [:]) }
     }
-    func library(landscape: Bool = true, extra: [String] = []) async throws {
+    func library(landscape: Bool = true, extra: [String] = [], recent: Bool = false) async throws {
         launch(landscape: landscape, extra: extra); try await logIn()
-        app.buttons["Library"].tap(); see(app.buttons["Play Macet"])
+        app.buttons["Library"].tap()
+        if !recent { app.buttons["Playlists"].tap(); see(app.buttons["Play Macet"]) }
     }
     var list: XCUIElement { app.collectionViews.firstMatch }
     /// A song in a list, not the one on the player.
@@ -947,6 +953,28 @@ final class MusicTests: Flow {
         try await until(8, "the heart of the row reached Spotify") { try await log("/me/library").contains { $0.method == "PUT" && $0.query["uris"] == "spotify:track:p1" } }
         XCTAssertNotNil(heart(song("Song p1"), "Remove from Liked Songs")); XCTAssertNotNil(heart(song("Song p2"), "Like"))
         try await fake("down"); try XCTUnwrap(heart(song("Song p2"), "Like")).tap(); see(text("No connection"), 15); shot("heart-offline"); XCTAssertNotNil(heart(song("Song p2"), "Like"), "a like that failed must not stay")
+    }
+
+    func testRecentlyPlayedAndMadeForYou() async throws {
+        try await library(recent: true); see(app.buttons["Play Daily Mix 1"]); shot("library-recent")
+        for name in ["Macet", "Album", "Play Followed Artist 1", "Liked Songs"] { XCTAssertTrue(app.buttons[name].firstMatch.exists, name) }
+        XCTAssertEqual(app.buttons.matching(NSPredicate(format: "label == 'Play Macet'")).count, 1, "once")
+        app.buttons["Daily Mix 1"].tap(); see(app.buttons["Play"]); app.buttons["Play"].tap()
+        try await until(8, "Spotify's mix plays") { try await log("/me/player/play").last?.body["context_uri"] as? String == "spotify:playlist:37i9dQZF1E35TEST" }
+        app.buttons["Back"].tap(); app.buttons["Made for You"].tap(); see(app.buttons["Play Daily Mix 1"]); XCTAssertFalse(app.buttons["Play Macet"].exists, "only Spotify's mixes"); shot("library-made")
+        // Spotify's Copy link may put an address on the clipboard, not words.
+        UIPasteboard.general.url = URL(string: "https://open.spotify.com/playlist/37i9dQZEVXcTEST?si=abc")
+        app.buttons["Paste"].firstMatch.tap(); see(app.buttons["Play Discover Weekly"]); shot("library-made-pasted")
+        UIPasteboard.general.string = "https://open.spotify.com/track/123"
+        app.buttons["Paste"].firstMatch.tap(); see(text("That is no playlist link"), 4)
+        UIPasteboard.general.string = "spotify:playlist:gone"
+        app.buttons["Paste"].firstMatch.tap(); see(text("Spotify shows no playlist there"), 6)
+        app.buttons["Discover Weekly"].press(forDuration: 1.2); app.buttons["Remove"].tap(); XCTAssertTrue(app.buttons["Play Discover Weekly"].waitForNonExistence(timeout: 5))
+        app.buttons["Daily Mix 1"].press(forDuration: 1.2); app.buttons["Remove"].tap()
+        XCTAssertTrue(app.buttons["Play Daily Mix 1"].waitForNonExistence(timeout: 5)); try await Task.sleep(for: .seconds(1))
+        app.buttons["Recently Played"].tap(); see(app.buttons["Play Macet"]); app.buttons["Made for You"].tap(); try await Task.sleep(for: .seconds(2))
+        XCTAssertFalse(app.buttons["Play Daily Mix 1"].exists, "a removed mix stays away, although it was just played")
+        try await turn(.portrait); shot("library-made-portrait"); app.buttons["Recently Played"].tap(); see(app.buttons["Play Daily Mix 1"]); shot("library-recent-portrait")
     }
 
     func testLikedSongsQueueAndTabs() async throws {

@@ -44,6 +44,10 @@ struct Caller: Codable, Hashable, Identifiable {
     /// Names of everything in the sidebar, in order. Maps, Music and Phone can go too.
     var sidebar: [String] { didSet { save(sidebar, "dock") } }
     var callers: [Caller] { didSet { save(callers, "callers") } }
+    /// Spotify's own mixes, which no list of Spotify's Web API names.
+    var madeForYou: [Shelf] { didSet { save(madeForYou, "madeForYou") } }
+    /// Mixes the driver took away, so they are not found again.
+    var madeHidden: [String] { didSet { save(madeHidden, "madeHidden") } }
 
     @ObservationIgnored private let store = UserDefaults.standard
 
@@ -81,6 +85,8 @@ struct Caller: Codable, Hashable, Identifiable {
         recents = load("recents") ?? []
         favorites = load("favorites") ?? []
         callers = load("callers") ?? []
+        madeForYou = load("madeForYou") ?? []
+        madeHidden = load("madeHidden") ?? []
         // Before, only the apps below Maps, Music and Phone were kept.
         sidebar = load("dock") ?? ["Maps", "Music", "Phone"] + (load("sidebar") ?? [])
     }

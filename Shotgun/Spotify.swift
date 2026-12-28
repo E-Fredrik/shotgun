@@ -15,7 +15,7 @@ nonisolated struct Track: Equatable {
 }
 
 /// A playlist, an album or an artist.
-nonisolated struct Shelf: Identifiable, Equatable {
+nonisolated struct Shelf: Identifiable, Equatable, Codable {
     var id: String
     var name: String
     var uri: String
@@ -23,6 +23,12 @@ nonisolated struct Shelf: Identifiable, Equatable {
     var by = ""
     var isArtist: Bool { uri.hasPrefix("spotify:artist:") }
     var isAlbum: Bool { uri.hasPrefix("spotify:album:") }
+    var isLiked: Bool { uri.hasSuffix(":collection") }
+    var kind: String { isLiked ? "Your songs" : isAlbum ? "Album" + (by.isEmpty ? "" : " · " + by) : isArtist ? "Artist" : "Playlist" }
+    /// Daily Mixes and On Repeat, Discover Weekly, Release Radar. Spotify tells no app which these are, only the start of their ids differs.
+    var isMadeForYou: Bool { id.hasPrefix("37i9dQZF1E") || id.hasPrefix("37i9dQZEVXc") || (id.hasPrefix("37i9dQZEVX") && name == "Release Radar") }
+    /// The id in a link Spotify's Share gives, or in a spotify: address.
+    static func playlistID(in text: String) -> String? { text.firstMatch(of: /playlist[\/:]([A-Za-z0-9]+)/).map { String($0.1) } }
 }
 
 /// What Spotify's JSON looks like. Only used to read replies.
@@ -55,7 +61,20 @@ nonisolated enum SpotifyJSON {
     }
     struct Found: Decodable { var tracks: Page<Item>?, playlists: Page<Group>?, albums: Page<Group>?, artists: Page<Group>? }
     struct Queue: Decodable { var queue: [Lossy<Item>?] }
-    struct Album: Decodable { var images: [Image]? }
+    struct Album: Decodable { var name: String?; var uri: String?; var images: [Image]?; var artists: [Named]? }
+    struct Played: Decodable {
+        var track: Item
+        var context: Context?
+        struct Context: Decodable { var uri: String }
+    }
+    /// What the songs were played from, newest first, each once. A song played on its own has none.
+    static func contexts(_ plays: [Played]) -> [(uri: String, album: Album?)] {
+        var seen = Set<String>()
+        return Array(plays.compactMap { play -> (uri: String, album: Album?)? in
+            guard let uri = play.context?.uri, seen.insert(String(uri.split(separator: ":").last ?? "")).inserted else { return nil }
+            return (uri, play.track.album?.uri == uri ? play.track.album : nil)
+        }.prefix(20))
+    }
     struct Device: Decodable { var id: String?; var name: String; var type: String; var is_restricted: Bool? }
     struct Item: Decodable {
         var name: String
@@ -83,6 +102,9 @@ nonisolated enum SpotifyJSON {
     }
     static func shelf(_ g: Group) -> Shelf {
         Shelf(id: g.id, name: g.name, uri: g.uri, art: g.images.flatMap(small).flatMap { URL(string: $0.url) }, by: g.artists?.map(\.name).joined(separator: ", ") ?? g.owner?.display_name ?? "")
+    }
+    static func shelf(album a: Album, uri: String) -> Shelf {
+        Shelf(id: String(uri.split(separator: ":").last ?? ""), name: a.name ?? "Album", uri: uri, art: a.images.flatMap(small).flatMap { URL(string: $0.url) }, by: a.artists?.map(\.name).joined(separator: ", ") ?? "")
     }
     /// Spotify sends the largest first, mostly 640, 300 and 64 points wide.
     private static func small(_ all: [Image]) -> Image? { all.count > 1 ? all[all.count - 2] : all.first }
@@ -119,6 +141,7 @@ nonisolated enum PKCE {
 
     static let redirect = "shotgun-login://callback"
     private static let libraryScopes = ["user-library-read", "user-library-modify", "user-follow-read"]
+    private static let recentScope = "user-read-recently-played"
 
     private(set) var isLoggedIn: Bool
     private(set) var isLoggingIn = false
@@ -127,6 +150,8 @@ nonisolated enum PKCE {
     private(set) var shuffle = false
     /// A login from before Shotgun asked for the library.
     private(set) var oldLogin = false
+    /// The same for what was played last, which was asked for later. Everything else still works without it.
+    private(set) var noRecent = false
     /// Trying to start the music app without leaving Shotgun.
     private(set) var isWaking = false
     private(set) var problem: Problem? { didSet { if problem != nil { problemAt = .now } } }
@@ -136,7 +161,7 @@ nonisolated enum PKCE {
     private var progress = 0.0
     private var progressAt = Date.now
 
-    @ObservationIgnored private let settings: Settings
+    @ObservationIgnored let settings: Settings
     @ObservationIgnored private var access: (token: String, until: Date)?
     @ObservationIgnored private var renewing: Task<String, Error>?
     @ObservationIgnored private var session: ASWebAuthenticationSession?
@@ -151,15 +176,16 @@ nonisolated enum PKCE {
 
     @ObservationIgnored private let accounts: String
     @ObservationIgnored private let api: String
+    @ObservationIgnored private let site: String
 
     init(settings: Settings) {
         self.settings = settings
-        var accounts = "https://accounts.spotify.com", api = "https://api.spotify.com/v1"
+        var accounts = "https://accounts.spotify.com", api = "https://api.spotify.com/v1", site = "https://open.spotify.com"
         #if DEBUG
         // The end-to-end tests point this at e2e/fake_spotify.py.
-        if let base = ProcessInfo.processInfo.environment["SPOTIFY_BASE"] { accounts = base; api = base + "/v1" }
+        if let base = ProcessInfo.processInfo.environment["SPOTIFY_BASE"] { accounts = base; api = base + "/v1"; site = base }
         #endif
-        self.accounts = accounts; self.api = api
+        self.accounts = accounts; self.api = api; self.site = site
         isLoggedIn = Keychain.get("spotifyRefresh") != nil
     }
 
@@ -178,14 +204,14 @@ nonisolated enum PKCE {
         var url = URLComponents(string: accounts + "/authorize")!
         url.queryItems = ["client_id": id, "response_type": "code", "redirect_uri": Self.redirect, "state": state,
                           "code_challenge_method": "S256", "code_challenge": PKCE.challenge(verifier),
-                          "scope": "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative " + Self.libraryScopes.joined(separator: " ")]
+                          "scope": "user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative " + (Self.libraryScopes + [Self.recentScope]).joined(separator: " ")]
             .map { URLQueryItem(name: $0.key, value: $0.value) }
         do {
             let back = try await browser(url.url!)
             let reply = Dictionary((URLComponents(url: back, resolvingAgainstBaseURL: false)?.queryItems ?? []).map { ($0.name, $0.value ?? "") }) { $1 }
             guard reply["state"] == state else { throw Problem.other("The login answer did not match. Try again") }
             guard let code = reply["code"] else { throw Problem.other("Spotify did not allow the login") }
-            oldLogin = false
+            oldLogin = false; noRecent = false
             try await token(["grant_type": "authorization_code", "code": code, "redirect_uri": Self.redirect, "client_id": id, "code_verifier": verifier])
             isLoggedIn = true
             problem = nil
@@ -200,7 +226,7 @@ nonisolated enum PKCE {
 
     func logOut() {
         Keychain.set("", "spotifyRefresh")
-        access = nil; isLoggedIn = false; track = nil; isPlaying = false; elsewhere = nil; problem = nil; oldLogin = false
+        access = nil; isLoggedIn = false; track = nil; isPlaying = false; elsewhere = nil; problem = nil; oldLogin = false; noRecent = false
         command += 1
         accountChanged()
     }
@@ -233,7 +259,11 @@ nonisolated enum PKCE {
         // Logged out while this was on its way: do not log in again behind the user's back.
         if let sent = form["refresh_token"], Keychain.get("spotifyRefresh") != sent { throw Problem.loggedOut }
         if let refresh = t.refresh_token { Keychain.set(refresh, "spotifyRefresh") }
-        if let scope = t.scope { oldLogin = !Set(Self.libraryScopes).isSubset(of: scope.split(separator: " ").map(String.init)) }
+        if let scope = t.scope {
+            let granted = Set(scope.split(separator: " ").map(String.init))
+            oldLogin = !Set(Self.libraryScopes).isSubset(of: granted)
+            noRecent = !granted.contains(Self.recentScope)
+        }
         access = (t.access_token, Date.now.addingTimeInterval(t.expires_in - 60))
         return t.access_token
     }
@@ -280,6 +310,7 @@ nonisolated enum PKCE {
             case 401 where attempt == 0: access = nil
             case 401: throw Problem.loggedOut
             case 403 where why?.reason == "PREMIUM_REQUIRED": throw Problem.premium
+            case 403 where path == "/me/player/recently-played": noRecent = true; throw Problem.oldLogin
             case 403 where ["/me/tracks", "/me/albums", "/me/library", "/me/following"].contains { path.hasPrefix($0) }: oldLogin = true; throw Problem.oldLogin
             case 403 where path.hasPrefix("/playlists/"), 404 where path.hasPrefix("/playlists/"): throw Problem.secret
             case 404 where method != "GET": throw Problem.asleep
@@ -291,6 +322,16 @@ nonisolated enum PKCE {
             }
         }
         throw Problem.loggedOut
+    }
+
+    /// Name and cover of a public playlist, also of those Spotify makes, which the Web API hides. Needs no login.
+    func card(playlist id: String) async -> Shelf? {
+        var url = URLComponents(string: site + "/oembed")!
+        url.queryItems = [URLQueryItem(name: "url", value: "https://open.spotify.com/playlist/" + id)]
+        struct Card: Decodable { var title: String; var thumbnail_url: String? }
+        guard let (data, response) = try? await load(URLRequest(url: url.url!, timeoutInterval: 12)), response.statusCode == 200,
+              let card = try? JSONDecoder().decode(Card.self, from: data) else { return nil }
+        return Shelf(id: id, name: card.title, uri: "spotify:playlist:" + id, art: card.thumbnail_url.flatMap { URL(string: $0) }, by: id.hasPrefix("37i9") ? "Spotify" : "")
     }
 
     func handle(_ error: Error) {

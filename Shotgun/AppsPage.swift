@@ -192,7 +192,7 @@ struct SettingsPage: View {
                     if !settings.hereKey.isEmpty { Button("Remove the HERE key", role: .destructive) { settings.hereKey = "" } }
                 }
                 if spotify.isLoggedIn {
-                    Section("Spotify") { Button("Log out of Spotify", role: .destructive) { spotify.logOut() } }
+                    Section("Spotify") { Button("Log out of Spotify", role: .destructive) { spotify.logOut(); spotify.settings.madeForYou = []; spotify.settings.madeHidden = [] } }
                 }
             }
             .fullScreenCover(isPresented: $tomtom) { TrafficPage() }

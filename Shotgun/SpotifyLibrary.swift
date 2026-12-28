@@ -45,6 +45,7 @@ import Foundation
         await job?.value
         try? await Task.sleep(for: .milliseconds(600))
     }
+    func drop(_ gone: (Item) -> Bool) { items.removeAll(where: gone); total = items.count }
     func clear() { job?.cancel(); job = nil; turn += 1; at = ""; trouble = nil; items = [] }
 }
 
@@ -52,7 +53,7 @@ import Foundation
 @Observable final class Library {
     enum Screen { case playing, library, connect }
     enum Tab: String, CaseIterable {
-        case playlists = "Playlists", liked = "Liked Songs", albums = "Albums", artists = "Artists", queue = "Queue"
+        case recent = "Recently Played", made = "Made for You", playlists = "Playlists", liked = "Liked Songs", albums = "Albums", artists = "Artists", queue = "Queue"
         /// A login from before may still read the others.
         var needsNewLogin: Bool { [.liked, .albums, .artists].contains(self) }
     }
@@ -60,7 +61,7 @@ import Foundation
     struct Opened { var shelf: Shelf, songs: Lane<Track> }
 
     var screen = Screen.playing
-    var tab = Tab.playlists
+    var tab = Tab.recent
     var text = ""
     private(set) var opened: Opened?
     private(set) var likes: [String: Bool] = [:]
@@ -75,6 +76,7 @@ import Foundation
     @ObservationIgnored private var likedIsOld = false
     @ObservationIgnored private var taps = 0
     @ObservationIgnored private var notes = 0
+    @ObservationIgnored private var cards: [String: Task<Shelf?, Never>] = [:]
 
     init(spotify: Spotify) {
         self.spotify = spotify
@@ -82,6 +84,70 @@ import Foundation
     }
 
     // MARK: Lists
+
+    @ObservationIgnored private(set) lazy var recent = Lane<Shelf> { [unowned self] _ in (try await played(), nil, nil) }
+    /// What was played or followed of Spotify's own mixes, and the links the driver pasted. They stay once seen.
+    @ObservationIgnored private(set) lazy var made = Lane<Shelf> { [unowned self] _ in
+        var found: [Shelf] = []
+        do { found = try await played().filter(\.isMadeForYou) }
+        catch { if spotify.settings.madeForYou.isEmpty, error as? Spotify.Problem != .oldLogin { throw error } }
+        found += ((try? await page("/me/playlists", at: "", SpotifyJSON.shelf))?.items ?? []).filter(\.isMadeForYou)
+        // Logged out on the way: these belong to nobody now.
+        try Task.checkCancellation()
+        let fresh = Dictionary(found.map { ($0.id, $0) }) { a, _ in a }
+        var seen = Set(spotify.settings.madeHidden)
+        let all = (spotify.settings.madeForYou.map { fresh[$0.id] ?? $0 } + found).filter { seen.insert($0.id).inserted }
+        spotify.settings.madeForYou = all
+        return (all, nil, nil)
+    }
+
+    private func played() async throws -> [Shelf] {
+        let all: SpotifyJSON.Page<SpotifyJSON.Played> = try await get("/me/player/recently-played", ["limit": "50"])
+        let jobs = SpotifyJSON.contexts(all.good).map { one in Task { await shelf(one.uri, album: one.album) } }
+        var shelves: [Shelf] = []
+        for job in jobs { if let shelf = await job.value { shelves.append(shelf) } }
+        return shelves
+    }
+
+    /// Only the address comes with a played song, so name and cover are asked for once, also while the answer is on its way.
+    private func shelf(_ uri: String, album: SpotifyJSON.Album?) async -> Shelf? {
+        let job = cards[uri] ?? Task { await ask(uri, album: album) }
+        cards[uri] = job
+        let shelf = await job.value
+        // No answer is asked again next time.
+        if shelf == nil, cards[uri] == job { cards[uri] = nil }
+        return shelf
+    }
+
+    private func ask(_ uri: String, album: SpotifyJSON.Album?) async -> Shelf? {
+        let parts = uri.split(separator: ":").map(String.init)
+        guard let id = parts.last, parts.count > 2 else { return nil }
+        if id == "collection" { return Shelf(id: id, name: "Liked Songs", uri: uri) }
+        if let album { return SpotifyJSON.shelf(album: album, uri: uri) }
+        let kind = parts[parts.count - 2]
+        guard ["playlist", "album", "artist"].contains(kind) else { return nil }
+        // A playlist comes with all its songs unless told otherwise.
+        let group: SpotifyJSON.Group? = try? await get("/\(kind)s/\(id)", kind == "playlist" ? ["fields": "id,name,uri,images,owner(display_name)"] : [:])
+        if let group { return SpotifyJSON.shelf(group) }
+        return kind == "playlist" ? await spotify.card(playlist: id) : nil
+    }
+
+    /// A link from Spotify: Share, then Copy link.
+    func addMade(_ text: String) {
+        guard let id = Shelf.playlistID(in: text) else { return say("That is no playlist link") }
+        Task {
+            guard let shelf = await spotify.card(playlist: id) else { return say("Spotify shows no playlist there") }
+            spotify.settings.madeHidden.removeAll { $0 == id }
+            spotify.settings.madeForYou = [shelf] + spotify.settings.madeForYou.filter { $0.id != id }
+            made.reload()
+        }
+    }
+    func removeMade(_ shelf: Shelf) {
+        spotify.settings.madeForYou.removeAll { $0.id == shelf.id }
+        spotify.settings.madeHidden.append(shelf.id)
+        // Without the network a new answer never comes.
+        made.drop { $0.id == shelf.id }
+    }
 
     @ObservationIgnored private(set) lazy var playlists = Lane<Shelf> { [unowned self] in try await page("/me/playlists", at: $0, SpotifyJSON.shelf) }
     @ObservationIgnored private(set) lazy var albums = Lane<Shelf> { [unowned self] in try await page("/me/albums", at: $0) { (row: SpotifyJSON.SavedAlbum) in SpotifyJSON.shelf(row.album) } }
@@ -123,13 +189,15 @@ import Foundation
     /// The queue changes with every song, the liked songs with every heart.
     func enter() {
         if tab == .queue { queue.reload() }
+        if tab == .recent { recent.reload() }
+        if tab == .made { made.reload() }
         if tab == .liked, likedIsOld { likedIsOld = false; liked.reload() }
     }
 
     private func forget() {
         asking?.cancel(); asking = nil
-        likes = [:]; unknown = []; opened = nil; text = ""; trouble = nil; note = nil; likedIsOld = false
-        playlists.clear(); albums.clear(); artists.clear(); liked.clear(); queue.clear(); search.clear()
+        likes = [:]; unknown = []; opened = nil; text = ""; trouble = nil; note = nil; likedIsOld = false; cards = [:]
+        recent.clear(); made.clear(); playlists.clear(); albums.clear(); artists.clear(); liked.clear(); queue.clear(); search.clear()
     }
 
     private func page<Row: Decodable, Item>(_ path: String, at: String, size: Int = 50, _ read: (Row) -> Item) async throws -> Lane<Item>.Page {

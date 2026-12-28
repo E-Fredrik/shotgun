@@ -81,7 +81,7 @@ struct LibraryPage: View {
     }
 
     @ViewBuilder private var list: some View {
-        if library.tab.needsNewLogin, spotify.oldLogin {
+        if library.tab.needsNewLogin && spotify.oldLogin || library.tab == .recent && spotify.noRecent {
             VStack(spacing: 14) {
                 Text(Spotify.Problem.oldLogin.text).font(.system(size: 18, weight: .medium)).multilineTextAlignment(.center)
                 BigButton(spotify.isLoggingIn ? "Wait" : "Log in", .blue) { Task { await spotify.logIn() } }.disabled(spotify.isLoggingIn)
@@ -89,6 +89,8 @@ struct LibraryPage: View {
             .padding(.horizontal, 20).frame(maxWidth: .infinity, maxHeight: .infinity)
         } else {
             switch library.tab {
+            case .recent: ShelfGrid(lane: library.recent, empty: "Nothing played yet", kinds: true)
+            case .made: ShelfGrid(lane: library.made, empty: "Play a mix in Spotify, or in Spotify tap Share, Copy link, then Paste here", pasting: true)
             case .playlists: ShelfGrid(lane: library.playlists, empty: "No playlists yet")
             case .albums: ShelfGrid(lane: library.albums, empty: "No saved albums yet")
             case .artists: ShelfGrid(lane: library.artists, empty: "You follow no artists yet")
@@ -226,10 +228,18 @@ private struct SongRows: View {
 private struct ShelfGrid: View {
     let lane: Lane<Shelf>
     let empty: String
+    var kinds = false, pasting = false
+    @Environment(Library.self) private var library
     var body: some View {
         ScrollView(showsIndicators: false) {
+            if pasting {
+                PasteButton(payloadType: String.self) { links in Task { @MainActor in library.addMade(links.joined(separator: " ")) } }
+                    .buttonBorderShape(.capsule).controlSize(.large).padding(.bottom, 10).accessibilityIdentifier("paste")
+            }
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 260), spacing: 10)], spacing: 10) {
-                ForEach(Array(lane.items.enumerated()), id: \.offset) { ShelfTile(shelf: $1) }
+                ForEach(Array(lane.items.enumerated()), id: \.offset) { _, shelf in
+                    ShelfTile(shelf: shelf, kinds: kinds).contextMenu { if pasting { Button("Remove", systemImage: "trash", role: .destructive) { library.removeMade(shelf) } } }
+                }
             }
             LaneEnd(lane: lane, empty: empty)
         }
@@ -240,22 +250,24 @@ private struct ShelfGrid: View {
 /// A playlist or an album opens, an artist only plays: Spotify tells no songs of an artist.
 private struct ShelfTile: View {
     let shelf: Shelf
+    var kinds = false
     @Environment(Library.self) private var library
     var body: some View {
         HStack(spacing: 0) {
-            Button { if shelf.isArtist { play() } else { library.open(shelf) } } label: {
+            Button { if shelf.isLiked { library.tab = .liked } else if shelf.isArtist { play() } else { library.open(shelf) } } label: {
                 HStack(spacing: 14) {
-                    Artwork(url: shelf.art).frame(width: 60, height: 60)
+                    if shelf.isLiked { Image(systemName: "heart.fill").font(.system(size: 24)).frame(width: 60, height: 60).background(.indigo, in: .rect(cornerRadius: 8)) }
+                    else { Artwork(url: shelf.art).frame(width: 60, height: 60) }
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(shelf.name).font(.system(size: 17, weight: .semibold)).lineLimit(shelf.isAlbum ? 1 : 2).multilineTextAlignment(.leading)
-                        if shelf.isAlbum { Text(shelf.by).font(.system(size: 15)).foregroundStyle(.primary.opacity(0.68)).lineLimit(1) }
+                        Text(shelf.name).font(.system(size: 17, weight: .semibold)).lineLimit(kinds || shelf.isAlbum ? 1 : 2).multilineTextAlignment(.leading)
+                        if kinds || shelf.isAlbum { Text(kinds ? shelf.kind : shelf.by).font(.system(size: 15)).foregroundStyle(.primary.opacity(0.68)).lineLimit(1) }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 .foregroundStyle(.primary).padding(10).contentShape(.rect)
             }
             .buttonStyle(Press()).accessibilityLabel(shelf.isArtist ? "Play \(shelf.name)" : shelf.name)
-            if !shelf.isArtist {
+            if !shelf.isArtist, !shelf.isLiked {
                 Button(action: play) {
                     Image(systemName: "play.fill").font(.system(size: 18, weight: .bold)).foregroundStyle(.primary).frame(width: 46, height: 46).field(23).padding(.trailing, 12).padding(.leading, 2).contentShape(.rect)
                 }

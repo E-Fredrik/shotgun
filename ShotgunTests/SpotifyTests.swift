@@ -79,3 +79,17 @@ import Testing
     #expect(Caller(name: "Ibu", number: "+62 812-3456 789").url?.absoluteString == "tel:+628123456789")
     #expect(Caller(name: "", number: "*888#").url?.absoluteString == "tel:*888%23")
 }
+
+@Test func recentContextsOnceEachAndLinks() throws {
+    let play = { (uri: String?) in #"{"track":{"name":"A","duration_ms":1,"album":{"uri":"spotify:album:b","name":"B"}},"context":"# + (uri.map { #"{"uri":"\#($0)"}"# } ?? "null") + "}" }
+    let json = #"{"items":["# + [play("spotify:playlist:1"), play(nil), play("spotify:album:b"), play("spotify:user:me:playlist:1")].joined(separator: ",") + "]}"
+    let all = SpotifyJSON.contexts(try JSONDecoder().decode(SpotifyJSON.Page<SpotifyJSON.Played>.self, from: Data(json.utf8)).good)
+    #expect(all.map(\.uri) == ["spotify:playlist:1", "spotify:album:b"])
+    #expect(all[1].album?.name == "B")
+    #expect(Shelf.playlistID(in: "https://open.spotify.com/intl-id/playlist/37i9dQZEVXcX?si=1") == "37i9dQZEVXcX")
+    #expect(Shelf.playlistID(in: "spotify:playlist:abc") == "abc")
+    #expect(Shelf.playlistID(in: "https://open.spotify.com/track/abc") == nil)
+    let mix = { (id: String, name: String) in Shelf(id: id, name: name, uri: "spotify:playlist:" + id).isMadeForYou }
+    #expect(mix("37i9dQZF1E35x", "Daily Mix 1") && mix("37i9dQZEVXcx", "Discover Weekly") && mix("37i9dQZEVXbx", "Release Radar"))
+    #expect(!mix("37i9dQZEVXbx", "Top 50") && !mix("37i9dQZF1DXx", "Today’s Top Hits") && !mix("1", "Macet"))
+}

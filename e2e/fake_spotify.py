@@ -88,6 +88,10 @@ class H(BaseHTTPRequestHandler):
             if S["mode"] == "expired": S["tokens"].clear()
             return self.out(200, {})
         if u.path.startswith("/art/"): return self.out(200, png(u.path), "image/png")
+        if u.path == "/oembed":
+            id = q["url"].split("/")[-1]
+            name = {"37i9dQZEVXcTEST": "Discover Weekly", "37i9dQZF1E35TEST": "Daily Mix 1"}.get(id)
+            return self.out(200, {"title": name, "thumbnail_url": f"{base}/art/{id}"}) if name else self.out(404, {})
         if S["mode"] == "down": return self.connection.close()
         if u.path == "/traffic/services/5/incidentDetails":
             if works(q["key"]) != 200: return self.out(works(q["key"]), {})
@@ -156,6 +160,15 @@ class H(BaseHTTPRequestHandler):
             if q["q"] == "nothing": return self.out(200, {k + "s": {"items": [], "next": None} for k in q["type"].split(",")})
             found = {"track": [track(f"spotify:track:f{n}") for n in range(10)], "playlist": [None, group("playlist", 7, "Found Playlist")], "album": [group("album", 8, "Found Album")], "artist": [group("artist", 9, "Found Artist")]}
             return self.out(200, {k + "s": {"items": found[k], "next": None} for k in q["type"].split(",")})
+        if path == "/me/player/recently-played":
+            if not needs("user-read-recently-played"): return self.fail(403, "Insufficient client scope")
+            # Spotify's own mix, the same playlist twice, an album, an artist, the liked songs, and a song played on its own.
+            uris = ["spotify:playlist:37i9dQZF1E35TEST", "spotify:playlist:1", "spotify:album:b0", None, "spotify:playlist:1", "spotify:artist:a1", "spotify:user:me:collection"]
+            return self.out(200, {"items": [{"track": track(f"spotify:track:p{n}"), "context": {"uri": x} if x else None} for n, x in enumerate(uris)], "next": None})
+        if path == "/playlists/1": return self.out(200, group("playlist", 1, "Macet") | {"id": "1", "uri": "spotify:playlist:1"})
+        if path.startswith("/playlists/37i9"):
+            return self.fail(404, "Not found.")
+        if path == "/artists/a1": return self.out(200, group("artist", 1, "Followed Artist 1"))
         if path == "/me/playlists":
             names = ["Tol Surabaya Malang", "Macet", "Galau Malam Minggu", "Road Trip With Everyone 2026", "Podcasts", "Gym"]
             return self.out(200, {"items": [None] + [{"id": str(i), "name": n, "uri": f"spotify:playlist:{i}", "images": None if i == 4 else [{"url": f"{base}/art/p{i}"}]} for i, n in enumerate(names)]})

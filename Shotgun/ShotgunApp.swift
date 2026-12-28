@@ -490,38 +490,70 @@ struct SignalBars: View {
     }
 }
 
-/// The battery of the phone, for landscape, where iOS hides the status bar.
+/// The battery of the phone, for landscape, where iOS hides the status bar. Number and picture side by side, like macOS 26.
 struct BatteryLabel: View {
-    @State private var level = UIDevice.current.batteryLevel
+    /// In percent, -1 while unknown.
+    @State private var level = -1
     @State private var state = UIDevice.current.batteryState
 
     var body: some View {
-        // The battery of the iOS status bar: the number inside, the filling behind it.
-        HStack(spacing: 1.5) {
-            ZStack(alignment: .leading) {
-                Rectangle().fill(.white.opacity(0.38))
-                Rectangle().fill(color).frame(width: 32 * CGFloat(max(0, level)))
-                HStack(spacing: 0) {
-                    Text(level < 0 ? "--" : "\(Int((level * 100).rounded()))").font(.system(size: 13, weight: .bold)).monospacedDigit()
-                    if charging { Image(systemName: "bolt.fill").font(.system(size: 8, weight: .bold)) }
+        HStack(spacing: 3) {
+            Text(level < 0 ? "--" : "\(level)%").font(.system(size: 12, weight: .semibold)).monospacedDigit().fixedSize()
+            HStack(spacing: 1) {
+                ZStack(alignment: .leading) {
+                    Rectangle().fill(.white.opacity(0.38))
+                    Rectangle().fill(color).frame(width: 23 * CGFloat(max(0, level)) / 100)
                 }
-                .foregroundStyle(level > 0.5 && !charging ? .black : .white).frame(width: 32)
+                .frame(width: 23, height: 12).clipShape(.rect(cornerRadius: 3.5))
+                .overlay { if charging { Image(systemName: "bolt.fill").font(.system(size: 10, weight: .black)).foregroundStyle(.white).shadow(color: .black, radius: 1) } }
+                Capsule().fill(.white.opacity(0.5)).frame(width: 2, height: 4)
             }
-            .frame(width: 32, height: 17).clipShape(.rect(cornerRadius: 5.5))
-            Capsule().fill(.white.opacity(0.5)).frame(width: 2, height: 6)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Battery \(Int((max(0, level) * 100).rounded())) percent\(charging ? ", charging" : "")")
+        .accessibilityLabel("Battery \(max(0, level)) percent\(charging ? ", charging" : "")")
         .accessibilityIdentifier("battery")
-        .onAppear { UIDevice.current.isBatteryMonitoringEnabled = true; read() }
-        .onReceive(NotificationCenter.default.publisher(for: UIDevice.batteryLevelDidChangeNotification)) { _ in read() }
+        // iOS only tells of the steps of 5, so the exact number is looked up.
+        .task {
+            UIDevice.current.isBatteryMonitoringEnabled = true
+            while !Task.isCancelled { read(); try? await Task.sleep(for: .seconds(3)) }
+        }
         .onReceive(NotificationCenter.default.publisher(for: UIDevice.batteryStateDidChangeNotification)) { _ in read() }
     }
 
     private var charging: Bool { state == .charging || state == .full }
     private var color: Color {
         if charging { return .green }
-        return level >= 0 && level <= 0.2 ? .red : .white
+        return level >= 0 && level <= 20 ? .red : .white
     }
-    private func read() { level = UIDevice.current.batteryLevel; state = UIDevice.current.batteryState }
+    private func read() {
+        state = UIDevice.current.batteryState
+        let rough = UIDevice.current.batteryLevel
+        level = PowerSource.percent() ?? (rough < 0 ? -1 : Int((rough * 100).rounded()))
+        #if DEBUG
+        if let fake = UserDefaults.standard.string(forKey: "fakebattery").flatMap(Int.init) { level = fake; state = .charging }
+        #endif
+    }
+}
+
+/// The charge to the percent, from the private power calls of IOKit (UIDevice only gives steps of 5 since iOS 17).
+/// nil where iOS does not answer, like in the simulator.
+enum PowerSource {
+    private typealias Info = @convention(c) () -> Unmanaged<CFTypeRef>?
+    private typealias List = @convention(c) (CFTypeRef) -> Unmanaged<CFArray>?
+    private typealias One = @convention(c) (CFTypeRef, CFTypeRef) -> Unmanaged<CFDictionary>?
+    private static let calls: (info: Info, list: List, one: One)? = {
+        guard let kit = dlopen("/System/Library/Frameworks/IOKit.framework/IOKit", RTLD_LAZY),
+              let info = dlsym(kit, "IOPSCopyPowerSourcesInfo"), let list = dlsym(kit, "IOPSCopyPowerSourcesList"), let one = dlsym(kit, "IOPSGetPowerSourceDescription") else { return nil }
+        return (unsafeBitCast(info, to: Info.self), unsafeBitCast(list, to: List.self), unsafeBitCast(one, to: One.self))
+    }()
+
+    static func percent() -> Int? {
+        guard let calls, let info = calls.info()?.takeRetainedValue(), let all = calls.list(info)?.takeRetainedValue() as? [CFTypeRef] else { return nil }
+        for source in all {
+            guard let about = calls.one(info, source)?.takeUnretainedValue() as? [String: Any], about["Type"] as? String == "InternalBattery",
+                  let now = about["Current Capacity"] as? Int, let most = about["Max Capacity"] as? Int, most > 0 else { continue }
+            return Int((Double(now) / Double(most) * 100).rounded())
+        }
+        return nil
+    }
 }
