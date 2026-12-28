@@ -495,22 +495,33 @@ struct BatteryLabel: View {
     /// In percent, -1 while unknown.
     @State private var level = -1
     @State private var state = UIDevice.current.batteryState
+    @State private var saving = ProcessInfo.processInfo.isLowPowerModeEnabled
 
     var body: some View {
         HStack(spacing: 3) {
-            Text(level < 0 ? "--" : "\(level)%").font(.system(size: 12, weight: .semibold)).monospacedDigit().fixedSize()
+            Text(level < 0 ? "--" : "\(level)%").font(.system(size: 11, weight: .semibold).width(.condensed)).monospacedDigit().fixedSize()
+            // The shape of macOS up to 26: an outline, a gap, the charge inside, a half round cap.
             HStack(spacing: 1) {
-                ZStack(alignment: .leading) {
-                    Rectangle().fill(.white.opacity(0.38))
-                    Rectangle().fill(color).frame(width: 23 * CGFloat(max(0, level)) / 100)
+                ZStack {
+                    ZStack(alignment: .leading) {
+                        RoundedRectangle(cornerRadius: 3.5).strokeBorder(.white.opacity(0.45), lineWidth: 1)
+                        RoundedRectangle(cornerRadius: 1.5).fill(color)
+                            .frame(width: level > 0 ? max(1.5, 19 * CGFloat(level) / 100) : 0, height: 8).padding(.leading, 2)
+                    }
+                    .frame(width: 23, height: 12)
+                    // The bolt or plug cuts a gap into the battery around itself.
+                    if let mark {
+                        let symbol = Image(systemName: mark).font(.system(size: 12, weight: .black)).rotationEffect(.degrees(state == .full ? -90 : 0))
+                        ForEach(Self.around.indices, id: \.self) { symbol.offset(Self.around[$0]).blendMode(.destinationOut) }
+                        symbol.foregroundStyle(.white)
+                    }
                 }
-                .frame(width: 23, height: 12).clipShape(.rect(cornerRadius: 3.5))
-                .overlay { if charging { Image(systemName: "bolt.fill").font(.system(size: 10, weight: .black)).foregroundStyle(.white).shadow(color: .black, radius: 1) } }
-                Capsule().fill(.white.opacity(0.5)).frame(width: 2, height: 4)
+                .frame(width: 23, height: 16).drawingGroup()
+                UnevenRoundedRectangle(bottomTrailingRadius: 2, topTrailingRadius: 2).fill(.white.opacity(0.45)).frame(width: 2, height: 5)
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Battery \(max(0, level)) percent\(charging ? ", charging" : "")")
+        .accessibilityLabel("Battery \(max(0, level)) percent\(state == .charging ? ", charging" : state == .full ? ", full" : "")\(saving ? ", low power" : "")")
         .accessibilityIdentifier("battery")
         // iOS only tells of the steps of 5, so the exact number is looked up.
         .task {
@@ -518,19 +529,34 @@ struct BatteryLabel: View {
             while !Task.isCancelled { read(); try? await Task.sleep(for: .seconds(3)) }
         }
         .onReceive(NotificationCenter.default.publisher(for: UIDevice.batteryStateDidChangeNotification)) { _ in read() }
+        .onReceive(NotificationCenter.default.publisher(for: .NSProcessInfoPowerStateDidChange).receive(on: RunLoop.main)) { _ in read() }
     }
 
-    private var charging: Bool { state == .charging || state == .full }
+    /// The eight ways the cut reaches past the bolt or plug.
+    private static let around = [(-1.0, -1.0), (0, -1.4), (1, -1), (-1.4, 0), (1.4, 0), (-1, 1), (0, 1.4), (1, 1)].map { CGSize(width: $0.0, height: $0.1) }
+    private var mark: String? {
+        switch state {
+        case .charging: "bolt.fill"
+        case .full: "powerplug.fill"
+        default: nil
+        }
+    }
+    /// Yellow in Low Power Mode, red when low on battery, else white, as on the Mac.
     private var color: Color {
-        if charging { return .green }
-        return level >= 0 && level <= 20 ? .red : .white
+        if saving { return .yellow }
+        return state == .unplugged && level <= 20 ? .red : .white
     }
     private func read() {
         state = UIDevice.current.batteryState
+        saving = ProcessInfo.processInfo.isLowPowerModeEnabled
         let rough = UIDevice.current.batteryLevel
         level = PowerSource.percent() ?? (rough < 0 ? -1 : Int((rough * 100).rounded()))
         #if DEBUG
-        if let fake = UserDefaults.standard.string(forKey: "fakebattery").flatMap(Int.init) { level = fake; state = .charging }
+        if let fake = UserDefaults.standard.string(forKey: "fakebattery").flatMap(Int.init) {
+            let power = UserDefaults.standard.string(forKey: "fakepower")
+            level = fake; saving = power == "saver"
+            state = power == "full" ? .full : power == "unplugged" || power == "saver" ? .unplugged : .charging
+        }
         #endif
     }
 }

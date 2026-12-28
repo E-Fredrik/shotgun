@@ -564,8 +564,13 @@ final class StopTests: Flow {
         // The widest it can get still stays inside the dock.
         launch(extra: ["-fakebattery", "100"]); see(battery); XCTAssertEqual(battery.label, "Battery 100 percent, charging")
         try await Task.sleep(for: .seconds(2)); shot("battery-full")
+        // The other faces of the battery, as on the Mac.
+        for (percent, power, words) in [("4", "unplugged", ""), ("45", "saver", ", low power"), ("64", "charging", ", charging"), ("100", "full", ", full")] {
+            launch(extra: ["-fakebattery", percent, "-fakepower", power]); see(battery)
+            XCTAssertEqual(battery.label, "Battery \(percent) percent\(words)"); try await Task.sleep(for: .seconds(2)); shot("battery-\(power)")
+        }
         let dock = app.buttons["Phone"].firstMatch.frame
-        XCTAssertLessThanOrEqual(battery.frame.width, 68, "\(battery.frame)"); XCTAssertEqual(battery.frame.midX, dock.midX, accuracy: 3)
+        XCTAssertLessThanOrEqual(battery.frame.width, 58, "\(battery.frame)"); XCTAssertEqual(battery.frame.midX, dock.midX, accuracy: 3)
         XCUIDevice.shared.orientation = .portrait
         try await until(6, "the battery is in the status bar instead") { !battery.exists }
     }
