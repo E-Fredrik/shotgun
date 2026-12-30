@@ -23,7 +23,10 @@ The name is the front passenger seat: the one who handles the map and the music.
 - **Swipe the player.** To the left is the next song, to the right the previous one.
 - **Parking saved by itself.** The iPhone app learns your car's Bluetooth on the first drive and saves the spot when it disconnects, also with another app in front. Shotgun has to be opened once during the drive.
 - **The car glides.** Your position comes once a second. In between the car drives on along the road, and the map moves with it.
-- **Lyrics.** On the iPhone, the speech bubble on the Music page swaps the cover for the words. They follow the song when [LRCLIB](https://lrclib.net/) has times for it, else the plain words are shown. No key and no login. LRCLIB gets the title, the artist and the length of the song.
+- **Big turn.** 100 m before a turn its arrow gets large on every page, also over the lyrics. On the iPhone a tap hides it until the next turn.
+- **Lyrics.** The speech bubble on the Music page swaps the cover for the words. They follow the song when [LRCLIB](https://lrclib.net/) has times for it, and a tap on a line plays from there. Else the plain words are shown. No key and no login. LRCLIB gets the title, the artist and the length of the song.
+- **Trip log.** On the iPhone, every drive with its distance, time and fuel cost in rupiah, with or without a route. Set your car's fuel use and the price per litre in the log. Trips stay on the phone.
+- **Time to leave.** On the iPhone, turned on in Settings: Shotgun reads the next appointments with an address, shows when to leave with the usual traffic, and iOS warns you 10 minutes before. Open the app once a day so it sees new appointments.
 - **Weather.** The dashboard's map shows the weather where you are, now and for the next hour with the chance of rain, from [Open-Meteo](https://open-meteo.com/) without a key.
 - **Road news.** Fresh headlines from Suara Surabaya and Antara about jams, crashes and floods near you or on your route push the map aside for 15 seconds and are read aloud while you drive (iPhone app).
 - **Made for the car.** Siri's "Drive home with Shotgun", a guide to open it by itself when the car's Bluetooth connects, the parking spot saved when it disconnects, and a speed badge that turns red above your limit.

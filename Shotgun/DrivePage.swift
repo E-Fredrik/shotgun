@@ -285,6 +285,7 @@ struct PlanCard: View {
     @Binding var page: Page
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
+    @Environment(Agenda.self) private var agenda
 
     var body: some View {
         content.padding(14).frame(maxWidth: .infinity, maxHeight: wide && !full ? .infinity : nil).panel(floating: full)
@@ -297,11 +298,19 @@ struct PlanCard: View {
                 if nav.permission == .denied || nav.permission == .restricted {
                     BigButton("Turn on location", .blue, wide: true) { UIApplication.shared.open(URL(string: UIApplication.openSettingsURLString)!) }
                 }
-                Button { search = SearchGoal() } label: {
-                    Label("Search Maps", systemImage: "magnifyingglass").font(.system(size: 19, weight: .medium))
-                        .frame(maxWidth: .infinity, minHeight: 50, alignment: .leading).padding(.horizontal, 16).field(25)
+                TimelineView(.everyMinute) { now in
+                    let due = agenda.next.flatMap { $0.isDue(at: now.date) ? $0 : nil }
+                    HStack(spacing: 8) {
+                        Button { search = SearchGoal() } label: {
+                            if due == nil {
+                                Label("Search Maps", systemImage: "magnifyingglass").font(.system(size: 19, weight: .medium))
+                                    .frame(maxWidth: .infinity, minHeight: 50, alignment: .leading).padding(.horizontal, 16).field(25)
+                            } else { Image(systemName: "magnifyingglass").font(.system(size: 19, weight: .medium)).frame(width: 50, height: 50).field(25) }
+                        }
+                        .buttonStyle(Press()).accessibilityLabel("Search Maps")
+                        if let due { LeaveButton(appointment: due, now: now.date) }
+                    }
                 }
-                .buttonStyle(Press())
                 HStack(spacing: 0) {
                     spot("Home", "house.fill", settings.home, .home)
                     spot("Work", "briefcase.fill", settings.work, .work)
@@ -316,7 +325,7 @@ struct PlanCard: View {
             }
         case .driving:
             if let g = nav.guidance {
-                Button { page = .drive } label: { TimelineView(.periodic(from: .now, by: 2)) { TurnCard(guidance: g, rerouting: nav.rerouting, trouble: nav.trouble(at: $0.date)) }.contentShape(.rect) }.buttonStyle(Press()).accessibilityIdentifier("turn")
+                Button { page = .drive } label: { TimelineView(.periodic(from: .now, by: 2)) { TurnCard(guidance: g, rerouting: nav.rerouting, trouble: nav.trouble(at: $0.date), near: nav.isTurnNear(at: $0.date)) }.contentShape(.rect) }.buttonStyle(Press()).accessibilityIdentifier("turn")
             }
         case .loading(let place):
             VStack(alignment: .leading, spacing: 10) {
@@ -568,7 +577,30 @@ struct TurnCard: View {
     let guidance: Guidance
     let rerouting: Bool
     let trouble: String?
+    /// The turn comes now: its arrow gets the room.
+    let near: Bool
     var body: some View {
+        Group { if near { close } else { far } }
+        // Pale: this turn is the last one known, not live.
+        .opacity(trouble == nil ? 1 : 0.55)
+        .accessibilityElement(children: .combine).accessibilityIdentifier("turn")
+    }
+
+    private var close: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            HStack(spacing: 16) {
+                Image(systemName: guidance.symbol).font(.system(size: 76, weight: .bold)).frame(minWidth: 96).frame(height: 88)
+                VStack(alignment: .leading, spacing: 0) {
+                    Text(title).font(.system(size: 40, weight: .heavy)).monospacedDigit().contentTransition(.numericText()).lineLimit(1).minimumScaleFactor(0.6)
+                    if let then = guidance.then { HStack(spacing: 6) { Text("then"); Image(systemName: then.symbol) }.font(.system(size: 17, weight: .bold)).opacity(0.8) }
+                }
+                Spacer(minLength: 0)
+            }
+            Text(guidance.instruction).font(.system(size: 19, weight: .semibold)).lineLimit(2).minimumScaleFactor(0.8)
+        }
+    }
+
+    private var far: some View {
         HStack(spacing: 14) {
             Image(systemName: rerouting ? "arrow.triangle.2.circlepath" : guidance.symbol).font(.system(size: 54, weight: .semibold)).frame(width: 70)
             VStack(alignment: .leading, spacing: 0) {
@@ -585,9 +617,6 @@ struct TurnCard: View {
             }
             Spacer(minLength: 0)
         }
-        // Pale: this turn is the last one known, not live.
-        .opacity(trouble == nil ? 1 : 0.55)
-        .accessibilityElement(children: .combine).accessibilityIdentifier("turn")
     }
 
     private var title: String {

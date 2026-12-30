@@ -16,6 +16,8 @@
 		<string>gojek</string>
 		<string>grab</string>
 	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Finds your next appointment with an address and tells you when to leave. The calendar stays on this iPhone.</string>
 	<key>NSAppleMusicUsageDescription</key>
 	<string>Shows the name and cover of the song that Apple Music plays.</string>
 	<key>UIBackgroundModes</key>

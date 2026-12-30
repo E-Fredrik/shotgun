@@ -84,6 +84,8 @@ struct LyricsView: View {
     /// A finger moved the words. They come back to the song a moment later.
     @State private var movedAt = Date.distantPast
     @State private var following = true
+    /// Why a tap on a line did not jump there.
+    @State private var trouble: String?
     private struct Song: Equatable { var title: String, artist: String, seconds: Int }
 
     var body: some View {
@@ -126,8 +128,11 @@ struct LyricsView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     if words.lines.isEmpty { Text(words.plain).font(.system(size: 22, weight: .semibold)).lineSpacing(6).accessibilityIdentifier("lyrics-plain") }
                     ForEach(words.lines.indices, id: \.self) { i in
-                        Text(words.lines[i].text.isEmpty ? "♪" : words.lines[i].text).font(.system(size: 26, weight: .bold))
-                            .opacity(i == line ? 1 : 0.38).id(i)
+                        Button { jump(to: words.lines[i], at: i) } label: {
+                            Text(words.lines[i].text.isEmpty ? "♪" : words.lines[i].text).font(.system(size: 26, weight: .bold)).multilineTextAlignment(.leading)
+                                .frame(maxWidth: .infinity, alignment: .leading).contentShape(.rect)
+                        }
+                        .buttonStyle(Press()).opacity(i == line ? 1 : 0.38).id(i).accessibilityHint("Plays from here")
                             .accessibilityIdentifier(i == line ? "lyrics-now" : "lyrics-line")
                     }
                     Text("Lyrics from LRCLIB").font(.system(size: 13, weight: .medium)).opacity(0.6)
@@ -136,11 +141,17 @@ struct LyricsView: View {
             }
             .scrollIndicators(.hidden)
             .mask(LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black, location: 0.16), .init(color: .black, location: 0.84), .init(color: .clear, location: 1)], startPoint: .top, endPoint: .bottom))
-            .onScrollPhaseChange { _, phase in if phase == .interacting || phase == .decelerating { movedAt = .now } }
+            .onScrollPhaseChange { _, phase in if phase == .interacting || phase == .decelerating { movedAt = .now; following = false } }
             .animation(calm ? nil : .easeOut(duration: 0.25), value: line)
             .onChange(of: line, initial: true) { centre(scroll) }
             .onChange(of: following) { centre(scroll) }
+            .overlay(alignment: .bottom) { if let trouble { Text(trouble).font(.system(size: 17, weight: .semibold)).padding(.horizontal, 16).padding(.vertical, 10).glass(20, strong: true).accessibilityIdentifier("lyrics-trouble") } }
+            .task(id: trouble) { if trouble != nil { try? await Task.sleep(for: .seconds(4)); if !Task.isCancelled { trouble = nil } } }
         }
+    }
+    private func jump(to words: Lyrics.Line, at i: Int) {
+        line = i; movedAt = .distantPast; following = true
+        Task { trouble = await player.seek(to: words.at) }
     }
     private func centre(_ scroll: ScrollViewProxy) {
         guard following else { return }

@@ -44,7 +44,7 @@ struct Launcher: Identifiable {
 
 /// Everything that can stand on the app pages and in the sidebar: other apps, and what Shotgun does itself.
 struct HomeApp: Identifiable {
-    enum Action { case open(URL), saveParking(Place), findCar, settings, sidebar, news, cameras, page(Page), library }
+    enum Action { case open(URL), saveParking(Place), findCar, settings, sidebar, news, cameras, trips, page(Page), library }
     var name: String, symbol: String, color: Color, action: Action, bundle: String? = nil
     var id: String { name }
     static let perPage = 8
@@ -66,11 +66,12 @@ struct HomeApp: Identifiable {
         if settings.car != nil { own.append(.init(name: "Find my car", symbol: "figure.walk", color: .orange, action: .findCar)) }
         own.append(.init(name: "Road news", symbol: "exclamationmark.triangle.fill", color: .yellow, action: .news))
         own.append(.init(name: "Road cameras", symbol: "video.fill", color: .teal, action: .cameras))
+        own.append(.init(name: "Trip log", symbol: "road.lanes", color: .green, action: .trips))
         own.append(.init(name: "Settings", symbol: "gearshape.fill", color: .gray, action: .settings))
         own.append(.init(name: "Edit sidebar", symbol: "sidebar.left", color: .indigo, action: .sidebar))
         let others = Launcher.installed.map { HomeApp(name: $0.name, symbol: $0.symbol, color: $0.color, action: $0.name == "Spotify" ? .library : .open($0.url), bundle: $0.bundle) }
         // Our own apps stay on the first page.
-        let first = perPage - 6
+        let first = perPage - 7
         return Array(others.prefix(first)) + own + Array(others.dropFirst(first))
     }
     static func pages(_ settings: Settings, _ nav: NavModel) -> Int { (home(settings, nav).count + perPage - 1) / perPage }
@@ -101,6 +102,7 @@ struct HomeAppButton<Face: View>: View {
             case .library: library.screen = .library; openPage(.music)
             case .news: openSheet(.news)
             case .cameras: openSheet(.cameras)
+            case .trips: nav.keepTrip(); openSheet(.trips)
             }
         } label: { face }
         .buttonStyle(Press()).accessibilityLabel(app.name).sensoryFeedback(.success, trigger: saved)
@@ -161,6 +163,7 @@ struct SettingsPage: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(Settings.self) private var settings
     @Environment(Spotify.self) private var spotify
+    @Environment(Agenda.self) private var agenda
     @State private var tomtom = false
     @State private var googleOpen = false
 
@@ -183,6 +186,10 @@ struct SettingsPage: View {
                     saved("Work", settings.work) { settings.work = nil }
                     if !settings.recents.isEmpty { Button("Clear recent places", role: .destructive) { settings.recents = [] } }
                 }
+                Section {
+                    Toggle("Tell me when to leave", isOn: Binding { settings.tellLeave } set: { on in Task { await agenda.turn(on) } })
+                    if agenda.refused { Button("Allow the calendar in iOS Settings") { UIApplication.shared.open(URL(string: UIApplication.openSettingsURLString)!) } }
+                } header: { Text("Calendar") } footer: { Text("For appointments with an address in the next day and a half, with the usual traffic and 5 minutes to park. Open Shotgun once a day, so it sees new ones.") }
                 Section("Traffic") {
                     Toggle("Road news on the map", isOn: $settings.roadNews)
                     Button("Google navigation") { googleOpen = true }
@@ -211,7 +218,7 @@ struct SettingsPage: View {
 
 /// Opened by the main screen, not by the button: buttons move while apps come and go, and would take their page with them.
 enum Sheet: String, Identifiable {
-    case settings, sidebar, news, cameras, traffic
+    case settings, sidebar, news, cameras, traffic, trips
     var id: Self { self }
     @ViewBuilder var page: some View {
         switch self {
@@ -220,6 +227,7 @@ enum Sheet: String, Identifiable {
         case .news: NewsPage()
         case .cameras: CamerasPage()
         case .traffic: TrafficPage()
+        case .trips: TripsPage()
         }
     }
 }

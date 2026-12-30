@@ -37,6 +37,12 @@ struct Caller: Codable, Hashable, Identifiable {
     var googleTrips: MonthCount { didSet { save(googleTrips, "googleTrips") } }
     var home: Place? { didSet { save(home, "home") } }
     var work: Place? { didSet { save(work, "work") } }
+    /// Every drive, newest first.
+    var trips: [Trip] { didSet { save(trips, "trips") } }
+    var kmPerLitre: Int { didSet { save(kmPerLitre, "kmPerLitre") } }
+    var fuelPrice: Int { didSet { save(fuelPrice, "fuelPrice") } }
+    /// Read the calendar and say when to leave.
+    var tellLeave: Bool { didSet { save(tellLeave, "tellLeave") } }
     /// Where the car was left.
     var car: Place? { didSet { save(car, "car") } }
     var favorites: [Place] { didSet { save(favorites, "favorites") } }
@@ -82,6 +88,11 @@ struct Caller: Codable, Hashable, Identifiable {
         googleTrips = load("googleTrips") ?? MonthCount()
         home = load("home"); work = load("work")
         car = load("car")
+        trips = load("trips") ?? []
+        kmPerLitre = load("kmPerLitre") ?? 12
+        // Pertalite, December 2026.
+        fuelPrice = load("fuelPrice") ?? 10_000
+        tellLeave = load("tellLeave") ?? false
         recents = load("recents") ?? []
         favorites = load("favorites") ?? []
         callers = load("callers") ?? []
@@ -98,6 +109,13 @@ struct Caller: Codable, Hashable, Identifiable {
 
     func remember(_ place: Place) {
         recents = Array(([place] + recents.filter { $0.id != place.id }).prefix(12))
+    }
+
+    /// The running trip replaces what was kept of it before.
+    func keep(_ trip: Trip) {
+        // Rolling around a car park is no trip.
+        guard trip.metres >= 300 else { return }
+        if let at = trips.firstIndex(where: { $0.id == trip.id }) { if trips[at] != trip { trips[at] = trip } } else { trips = Array(([trip] + trips).prefix(1000)) }
     }
 
     private func save<T: Encodable>(_ value: T, _ key: String) { store.set(try? JSONEncoder().encode(value), forKey: key) }

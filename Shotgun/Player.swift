@@ -85,6 +85,13 @@ struct SystemMedia {
     }
     func next() async { if controlsAll { press(.next); await settle() } else { await spotify.next() } }
     func previous() async { if controlsAll { press(.previous); await settle() } else { await spotify.previous() } }
+    /// Jumps inside the song. Returns what went wrong.
+    func seek(to time: Double) async -> String? {
+        guard showsApple else { return await spotify.seek(to: time)?.text }
+        MPMusicPlayerController.systemMusicPlayer.currentPlaybackTime = time
+        applePosition = (time, .now)
+        return nil
+    }
     private func press(_ key: SystemMedia.Key) { pressedAt = .now; system?.send(key) }
     private func settle() async {
         try? await Task.sleep(for: .milliseconds(800))

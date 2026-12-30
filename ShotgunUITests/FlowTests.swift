@@ -170,6 +170,57 @@ final class DriveTests: Flow {
         XCTAssertFalse(turn.exists)
     }
 
+    /// Close to a turn its arrow is large on every page, a tap hides it until the next one. The drive ends up in the trip log.
+    func testBigTurnAndTripLog() async throws {
+        launch(extra: ["-fakemedia"]); let goal = CLLocationCoordinate2D(latitude: -7.2752, longitude: 112.6420), big = app.buttons["bigTurn"], turn = app.descendants(matching: .any)["turn"].firstMatch
+        search("\(goal.latitude), \(goal.longitude)"); see(app.buttons["place"].firstMatch); app.buttons["place"].firstMatch.tap(); see(app.buttons["Go"], 25); let road = try await route(start, goal); app.buttons["Go"].tap(); see(turn)
+        app.buttons["Music"].tap(); XCTAssertFalse(big.exists, "still far away")
+        var i = 0
+        func drive(_ most: Int, until done: () -> Bool) async throws { for _ in 0..<most where i < road.count - 1 && !done() { XCUIDevice.shared.location = XCUILocation(location: fix(road[i], course: dial(road[i], road[i + 1]), speed: 12)); i += 1; try await Task.sleep(for: .milliseconds(500)) } }
+        try await drive(30) { big.exists }; see(big, 2); XCTAssertTrue(big.label.contains("Turn right"), big.label); try await Task.sleep(for: .milliseconds(600)); shot("drive-big-music")
+        XCTAssertTrue(hit("Next song").isHittable, "the keys stay free"); hit("Phone").tap(); see(big, 2); shot("drive-big-phone")
+        hit("Dashboard").tap(); see(turn); try await Task.sleep(for: .seconds(1)); XCTAssertFalse(big.exists); carVisible(); shot("drive-big-dash"); openMaps(); try await Task.sleep(for: .seconds(1)); carVisible(); shot("drive-big-maps")
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); XCUIDevice.shared.location = XCUILocation(location: fix(road[i], course: dial(road[i], road[i + 1]), speed: 12)); try await Task.sleep(for: .seconds(1)); carVisible(); shot("drive-big-maps-portrait"); hit("Music").tap(); see(big, 3); shot("drive-big-portrait")
+        XCUIDevice.shared.orientation = .landscapeRight; try await Task.sleep(for: .seconds(2)); XCUIDevice.shared.location = XCUILocation(location: fix(road[i], course: dial(road[i], road[i + 1]), speed: 12)); see(big, 3)
+        big.tap(); try await until(3, "hidden") { !big.exists }; try await drive(1) { false }; try await Task.sleep(for: .seconds(1)); XCTAssertFalse(big.exists, "hidden for this turn")
+        try await drive(45) { big.exists }; see(big, 2); shot("drive-big-next")
+        hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); options(); app.buttons["End trip"].tap(); allApps(); let logs = app.buttons["Trip log"]; if !logs.exists || !logs.isHittable { app.swipeLeft() }; hit("Trip log").tap()
+        let row = app.descendants(matching: .any)["trip"].firstMatch, sum = app.descendants(matching: .any)["tripSum"].firstMatch; see(sum); shot("drive-trips"); let before = sum.label; XCTAssertTrue(before.contains("Rp") && !before.contains("Rp 0"), before)
+        for _ in 0..<8 { app.steppers.firstMatch.buttons["Decrement"].tap() }; try await until(3, "the cost follows the car") { sum.label != before }
+        for _ in 0..<4 where !(row.exists && row.isHittable) { app.swipeUp() }; see(row); XCTAssertTrue(row.label.contains("m"), row.label); shot("drive-trips-list")
+        row.swipeLeft(); app.buttons["Delete"].firstMatch.tap(); try await until(4, "deleted") { !row.exists }; app.buttons["Done"].tap(); try await Task.sleep(for: .seconds(1))
+        hit("Trip log").tap(); see(sum); XCTAssertTrue(sum.label.contains("Rp 0"), "a deleted trip stays away: \(sum.label)")
+    }
+
+    /// The real calendar of the simulator: off until asked, then a button on the dashboard and a warning from iOS.
+    func testTimeToLeave() async throws {
+        let home = XCUIApplication(bundleIdentifier: "com.apple.springboard"), leave = app.buttons["leave"]
+        app.resetAuthorizationStatus(for: .calendar)
+        func ask() async throws {
+            allApps(); if !app.buttons["Settings"].exists || !app.buttons["Settings"].isHittable { app.swipeLeft() }; hit("Settings").tap(); let toggle = app.switches["Tell me when to leave"]
+            for _ in 0..<5 where !(toggle.exists && toggle.isHittable) { app.swipeUp() }; see(toggle); XCTAssertEqual(toggle.value as? String, "0"); toggle.switches.firstMatch.tap()
+        }
+        launch(extra: ["-fakeevent", "40"]); try await Task.sleep(for: .seconds(2)); XCTAssertFalse(leave.exists, "off at first"); try await ask()
+        let allow = home.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'Full Access'")).firstMatch; see(allow); allow.tap()
+        if home.buttons["Allow"].waitForExistence(timeout: 5) { home.buttons["Allow"].tap() }
+        try await until(5, "on") { app.switches["Tell me when to leave"].value as? String == "1" }; shot("place-leave-settings"); app.buttons["Done"].tap(); hit("Dashboard").tap()
+        see(leave, 25); XCTAssertTrue(leave.label.contains("Leave ") && leave.label.contains("dentist"), leave.label); try await Task.sleep(for: .seconds(1)); airy(); shot("place-leave"); XCTAssertTrue(hit("Search Maps").isHittable)
+        let minutes = Double((leave.value as! String).split(separator: " ")[0])!
+        leave.tap(); see(app.buttons["Go"], 25); XCTAssertTrue(text("Shotgun test dentist").exists); app.buttons["Close"].firstMatch.tap()
+        // Known by its address only, and already late.
+        launch(reset: false, extra: ["-fakeevent", "12", "-fakeaddress"]); see(leave, 30); XCTAssertTrue(leave.label.contains("Leave now"), leave.label); shot("place-leave-now")
+        // Ten minutes before leaving iOS says so, with Shotgun in the background.
+        launch(reset: false, extra: ["-fakeevent", "\(minutes + 15.75)"]); see(leave, 25); XCUIDevice.shared.press(.home)
+        let note = home.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'with the usual traffic'")).firstMatch; XCTAssertTrue(note.waitForExistence(timeout: 85), "a notification"); shot("place-leave-note")
+    }
+
+    func testCalendarRefused() async throws {
+        app.resetAuthorizationStatus(for: .calendar); let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        launch(); allApps(); if !app.buttons["Settings"].exists || !app.buttons["Settings"].isHittable { app.swipeLeft() }; hit("Settings").tap(); let toggle = app.switches["Tell me when to leave"]
+        for _ in 0..<5 where !(toggle.exists && toggle.isHittable) { app.swipeUp() }; toggle.switches.firstMatch.tap()
+        let no = home.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Don'")).firstMatch; see(no); no.tap(); see(app.buttons["Allow the calendar in iOS Settings"]); XCTAssertEqual(toggle.value as? String, "0"); shot("place-leave-refused")
+    }
+
     /// Whether the road bends sharply to the right (or left) 15 to 50 m after this point. Nil without a clear corner.
     func corner(_ road: [CLLocationCoordinate2D], after i: Int) -> Bool? {
         func gap(_ a: Int, _ b: Int) -> Double { CLLocation(latitude: road[a].latitude, longitude: road[a].longitude).distance(from: .init(latitude: road[b].latitude, longitude: road[b].longitude)) }
@@ -759,7 +810,7 @@ final class CarTests: Flow {
         // Next to it, then from some streets away: on foot, on Shotgun's own map.
         hit("Find my car").tap(); see(text("Your car is here"), 15); app.buttons["Done"].tap()
         XCUIDevice.shared.location = XCUILocation(location: fix(.init(latitude: -7.2790, longitude: 112.6375))); try await Task.sleep(for: .seconds(2))
-        allApps(); hit("Find my car").tap(); see(app.buttons["Go"], 25); XCTAssertEqual(app.state, .runningForeground); XCTAssertTrue(app.staticTexts["My car"].exists); XCTAssertTrue(app.buttons["Open Maps"].isHittable, "on the dashboard"); try await Task.sleep(for: .seconds(2)); shot("car-find")
+        allApps(); hit("Find my car").tap(); see(app.buttons["Go"], 25); XCTAssertEqual(app.state, .runningForeground); XCTAssertTrue(app.staticTexts["My car"].exists); try await until(4, "on the dashboard") { self.app.buttons["Open Maps"].isHittable }; try await Task.sleep(for: .seconds(2)); shot("car-find")
         app.buttons["Go"].tap(); see(app.descendants(matching: .any)["turn"].firstMatch); try await Task.sleep(for: .seconds(2)); shot("car-find-walking"); carVisible()
         XCUIDevice.shared.location = XCUILocation(location: fix(start, speed: 0)); see(text("Your car is here"), 20)
     }
@@ -894,7 +945,7 @@ final class MusicTests: Flow {
 
     /// The words take the place of the cover, follow the song, and say so when there are none.
     func testLyrics() async throws {
-        launch(); app.buttons["Music"].tap(); try await logIn(); let key = app.buttons["Lyrics"], now = app.staticTexts["lyrics-now"], note = app.staticTexts["lyrics-note"]
+        launch(); app.buttons["Music"].tap(); try await logIn(); let key = app.buttons["Lyrics"], now = app.buttons["lyrics-now"], note = app.staticTexts["lyrics-note"]
         see(key); XCTAssertEqual(key.value as? String, "Off"); key.tap(); see(now); XCTAssertEqual(key.value as? String, "On")
         for name in ["Shuffle", "Library", "Lyrics", "Pause", "Next song"] { XCTAssertTrue(hit(name).isHittable, name) }
         let first = now.label; try await Task.sleep(for: .seconds(1)); shot("music-lyrics")
@@ -903,6 +954,10 @@ final class MusicTests: Flow {
         // A finger may read ahead, then the words come back.
         now.swipeUp(); try await Task.sleep(for: .seconds(1)); XCTAssertGreaterThan(abs(now.frame.midY - app.frame.midY), 60); try await until(9, "back to the song") { abs(now.frame.midY - self.app.frame.midY) < 60 }
         hit("Pause").tap(); try await Task.sleep(for: .seconds(2)); let held = now.label; try await Task.sleep(for: .seconds(6)); XCTAssertEqual(now.label, held, "paused words stand still"); hit("Play").tap()
+        // A tap on another line plays from there.
+        let later = app.buttons.matching(identifier: "lyrics-line").allElementsBoundByIndex.first { $0.isHittable && $0.frame.minY > now.frame.maxY }!, wanted = later.label; later.tap()
+        try await until(4, "the song is at that line") { now.label == wanted }; try await until(4, "Spotify jumped") { try await calls().contains("/me/player/seek") }; try await Task.sleep(for: .seconds(2)); XCTAssertEqual(now.label, wanted, "and stays there")
+        try await fake("premium"); app.buttons.matching(identifier: "lyrics-line").allElementsBoundByIndex.first { $0.isHittable }!.tap(); see(app.staticTexts["lyrics-trouble"]); try await fake("ok")
         hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); app.buttons["Music"].tap(); see(now)
         XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("music-lyrics-portrait"); XCTAssertTrue(now.isHittable); XCTAssertTrue(hit("Library").isHittable)
         XCUIDevice.shared.orientation = .landscapeRight; try await Task.sleep(for: .seconds(2))

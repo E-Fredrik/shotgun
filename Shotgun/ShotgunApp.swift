@@ -13,6 +13,7 @@ import notify
     @State private var google: GoogleDrive
     @State private var news: RoadNews
     @State private var forecast: Forecast
+    @State private var agenda: Agenda
 
     init() {
         let settings = Settings()
@@ -27,6 +28,7 @@ import notify
         _car = State(initialValue: car)
         _news = State(initialValue: RoadNews(settings: settings, nav: nav))
         _forecast = State(initialValue: Forecast(nav: nav))
+        _agenda = State(initialValue: Agenda(settings: settings, nav: nav))
         _google = State(initialValue: GoogleDrive(settings: settings, nav: nav))
         let spotify = Spotify(settings: settings)
         _spotify = State(initialValue: spotify)
@@ -41,7 +43,7 @@ import notify
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast).environment(agenda)
         }
     }
 }
@@ -61,6 +63,7 @@ struct Dash: View {
     @Environment(Library.self) private var library
     @Environment(RoadNews.self) private var news
     @Environment(Forecast.self) private var forecast
+    @Environment(Agenda.self) private var agenda
     /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
     @State private var notchLeft = true
     @State private var page = Page.dash
@@ -71,6 +74,7 @@ struct Dash: View {
     @State private var sheet: Sheet?
     @State private var leaveAtOnce = false
     @State private var leaving = Leaving()
+    @State private var turnHidden = false
     @State private var rest = Rest()
     @Environment(\.accessibilityReduceMotion) private var calm
 
@@ -145,6 +149,8 @@ struct Dash: View {
         .task(id: scene) { if scene == .active { await watchTraffic() } }
         .task(id: scene) { if scene == .active { await player.watch() } }
         .task(id: scene) { if scene == .active { await forecast.watch() } }
+        .task(id: scene) { if scene == .active { await agenda.watch() } }
+        .onChange(of: scene) { if scene == .background { nav.keepTrip() } }
         .task(id: scene) { if scene == .active { await news.watch { page.showsMap && search == nil } } }
         .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }
         .task(id: scene) {
@@ -238,7 +244,7 @@ struct Dash: View {
             if let since = nav.calls.since { CallStrip(since: since).onGeometryChange(for: CGFloat.self, of: \.size.height) { stripHeight = $0 } }
             if !page.showsMap, let guidance = nav.guidance {
                 Button { page = .drive } label: {
-                    TimelineView(.periodic(from: .now, by: 2)) { TurnStrip(guidance: guidance, trouble: nav.trouble(at: $0.date)) }
+                    TimelineView(.periodic(from: .now, by: 2)) { TurnStrip(guidance: guidance, trouble: nav.trouble(at: $0.date)).opacity(nav.isTurnNear(at: $0.date) && !turnHidden ? 0 : 1) }
                 }
                 .buttonStyle(Press())
             }
@@ -252,6 +258,7 @@ struct Dash: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
+        .overlay(alignment: wide ? .leading : .top) { if !page.showsMap { BigTurn(wide: wide, hidden: $turnHidden) } }
         .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, pager: pager).offset(y: 11) } }
     }
 

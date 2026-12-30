@@ -390,10 +390,12 @@ nonisolated enum PKCE {
     func next() async { await run { try await self.quietly("POST", "/me/player/next") } }
     func previous() async {
         // Like a car stereo: first press goes to the start of the song.
-        if position(at: .now) > 4 {
-            progress = 0; progressAt = .now
-            await run { _ = try await self.send("PUT", "/me/player/seek", ["position_ms": "0"]) }
-        } else { await run { try await self.quietly("POST", "/me/player/previous") } }
+        if position(at: .now) > 4 { await seek(to: 0) } else { await run { try await self.quietly("POST", "/me/player/previous") } }
+    }
+    /// Returns what went wrong.
+    @discardableResult func seek(to time: Double) async -> Problem? {
+        progress = time; progressAt = .now
+        return await run { _ = try await self.send("PUT", "/me/player/seek", ["position_ms": String(Int(time * 1000))]) }
     }
     func toggleShuffle() async {
         shuffle.toggle()

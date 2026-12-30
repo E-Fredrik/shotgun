@@ -79,6 +79,9 @@ import UIKit
     /// Up to here the road is drawn from the car on, in every frame (`near`). `ahead` starts here.
     @ObservationIgnored private var joint = 0.0
     @ObservationIgnored private var announcer = Announcer()
+    @ObservationIgnored private var recorder: TripRecorder
+    @ObservationIgnored private var keptTrip: Trip?
+    @ObservationIgnored private var keptAt = Date.distantPast
     @ObservationIgnored private var offRouteFixes = 0.0
     @ObservationIgnored private var lastReroute = Date.distantPast
     @ObservationIgnored private var lastJamCount = Date.distantPast
@@ -88,6 +91,8 @@ import UIKit
     init(settings: Settings) {
         self.settings = settings
         traffic = Traffic(settings: settings)
+        recorder = TripRecorder(resuming: settings.trips.first)
+        keptTrip = settings.trips.first
         super.init()
         traffic.changed = { [weak self] in self?.colour(after: 0.3) }
         voice.delegate = self
@@ -379,6 +384,7 @@ import UIKit
 
     private func arrive() {
         guard case .driving(let place) = phase else { return }
+        keepTrip(); recorder.close()
         tracker = nil; own = nil; google = nil; snapped = nil; ahead = []; journeys = []; stops = []
         phase = .arrived(place)
         stayAwake()
@@ -394,6 +400,26 @@ import UIKit
     func toggleTraffic() {
         settings.traffic.toggle()
         Task { await traffic.refresh(around: location?.coordinate) }
+    }
+
+    // MARK: Trip log
+
+    private func log(_ here: CLLocation) {
+        guard !walking else { return }
+        recorder.add(here, to: isDriving ? phase.place?.name : nil)
+        if Date.now.timeIntervalSince(keptAt) > 15 { keepTrip() }
+    }
+    func keepTrip() {
+        keptAt = .now
+        // Without new metres nothing is written, else a trip the driver deleted would come back.
+        guard let trip = recorder.trip, trip != keptTrip else { return }
+        keptTrip = trip; settings.keep(trip)
+    }
+
+    /// Close enough that nothing else on the screen matters.
+    func isTurnNear(at now: Date) -> Bool {
+        guard isDriving, !walking, !rerouting, let guidance else { return false }
+        return guidance.distance <= 100 && trouble(at: now) == nil
     }
 
     // MARK: Voice
@@ -444,6 +470,7 @@ import UIKit
             location = latest
             stayAwake()
             if latest.course >= 0, latest.speed > 1 { course = latest.course }
+            log(latest)
             follow(latest)
             glideOn(latest)
             // Nobody looks at the map then.
