@@ -1,1 +1,1 @@
-{"private":true,"type":"module","scripts":{"test":"node --test nav.test.mjs places.test.mjs songs.test.mjs lyrics.test.mjs && node e2e.mjs"},"devDependencies":{"playwright":"^1.66.1"}}
+{"private":true,"type":"module","scripts":{"test":"node --test nav.test.mjs places.test.mjs songs.test.mjs lyrics.test.mjs triprank.test.mjs && node e2e.mjs"},"devDependencies":{"playwright":"^1.66.1"}}

@@ -1,0 +1,40 @@
+rules_version = '2';
+// Friends' scores. A player is only seen by friends, and a friendship needs a yes from both.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function me() { return request.auth.uid; }
+    function known() { return request.auth != null; }
+    function there(a, box, b) { return exists(/databases/$(db)/documents/players/$(a)/$(box)/$(b)); }
+    function text(v, least, most) { return v is string && v.size() >= least && v.size() <= most; }
+    function player(d) {
+      return d.keys().hasOnly(['name', 'car', 'code', 'month', 'metres', 'trips', 'score', 'points'])
+        && d.keys().hasAll(['name', 'car', 'code', 'month', 'metres', 'trips', 'score', 'points'])
+        && text(d.name, 1, 24) && text(d.car, 0, 30) && d.code.matches('^[A-HJ-NP-Z2-9]{8}$') && d.month.matches('^20[0-9]{2}-[01][0-9]$')
+        && d.metres is int && d.metres >= 0 && d.metres <= 50000000 && d.trips is int && d.trips >= 0 && d.trips <= 2000
+        && d.score is int && d.score >= 0 && d.score <= 100 && d.points is int && d.points >= 0 && d.points <= 500000;
+    }
+    match /players/{uid} {
+      allow get: if known() && (me() == uid || there(uid, 'friends', me()));
+      allow create, update: if known() && me() == uid && player(request.resource.data);
+      allow delete: if known() && me() == uid;
+      // Whoever says yes writes both sides, and only when asked before.
+      match /friends/{friend} {
+        allow get, list: if known() && me() == uid;
+        allow create: if known() && uid != friend && request.resource.data.keys().hasOnly([])
+          && ((me() == uid && there(uid, 'requests', friend)) || (me() == friend && there(friend, 'requests', uid)));
+        allow delete: if known() && (me() == uid || me() == friend);
+      }
+      match /requests/{from} {
+        allow get, list: if known() && me() == uid;
+        allow create, update: if known() && me() == from && from != uid && request.resource.data.keys().hasOnly(['name']) && text(request.resource.data.name, 1, 24);
+        allow delete: if known() && (me() == uid || me() == from);
+      }
+    }
+    // A code leads to a player. Nobody can list them.
+    match /codes/{code} {
+      allow get: if known();
+      allow create: if known() && code.matches('^[A-HJ-NP-Z2-9]{8}$') && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == me();
+      allow delete: if known() && resource.data.uid == me();
+    }
+  }
+}

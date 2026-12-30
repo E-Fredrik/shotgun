@@ -376,7 +376,7 @@ const tests = {
     assert.deepEqual(asked.filter((u) => /[?&](key|apiKey)=|tomtom|hereapi|api\.spotify|accounts\.spotify/.test(u)), [], "and no key is sent");
     await page.evaluate(() => { for (const [k, v] of [["tomtom", "good-key-0123456789"], ["here", "good-key-0123456789"], ["spotify.id", "abc"], ["spotify.refresh", "secret"], ["home", { name: "Home", at: [112.6, -7.2] }]]) localStorage.setItem("shotgun." + k, JSON.stringify(v)); localStorage.setItem("other-app", "stays"); });
     await page.reload(); await wait(1500); await button(page, "Dashboard").tap().catch(() => {}); await button(page, "All apps").tap(); await button(page, "Settings").tap();
-    await page.getByText("Shotgun has no server and never sees them").waitFor(); await shot("sharing-settings");
+    await page.getByText("Shotgun never sees them").waitFor(); await shot("sharing-settings");
     const erase = page.getByRole("button", { name: /Erase everything on this phone/ }); await erase.tap(); await shot("sharing-erase"); await button(page, "Keep").tap();
     assert.ok(await page.evaluate(() => localStorage.getItem("shotgun.tomtom")), "Keep keeps");
     if (await button(page, "Settings").isVisible()) await button(page, "Settings").tap();
@@ -494,6 +494,24 @@ const tests = {
     await allApps(page); await wait(500); await shot("apps"); await fits(page, "all apps"); await button(page, "Settings").tap(); await shot("settings"); await page.getByRole("button", { name: /Driver sits/ }).tap();
     assert.ok((await button(page, "Maps").boundingBox()).x < 100, "dock on the left"); await button(page, "Maps").tap(); await wait(1500); await shot("settings-dock-left"); await fits(page, "dock left"); await fillsScreen(page, "dock left"); await button(page, "Dashboard").tap(); await wait(800); await fits(page, "dashboard, dock left"); await airy(page, "dock left");
     await done();
+  },
+  async "triprank: a drive, a friend by link, the board, leaving"() {
+    const one = await open(), two = await open({ landscape: false }), rank = (p) => p.locator("#rank"), tab = (p, n) => rank(p).locator(".tabs").first().getByRole("button", { name: n, exact: true });
+    for (const p of [one.page, two.page]) p.on("dialog", (d) => d.accept());
+    const join = async (p, name) => { await p.getByLabel("Your name").fill(name); await p.getByLabel("Your car").fill("Mobilio"); await rank(p).getByRole("button", { name: "Join" }).tap(); await rank(p).locator(".mine").waitFor(); };
+    try {
+      await allApps(one.page); await button(one.page, "TripRank").tap(); await rank(one.page).waitFor(); assert.match(await rank(one.page).innerText(), /Waiting/); await one.shot("rank-drive-idle"); await fits(one.page, "rank drive");
+      for (let n = 0; n < 45; n++) { await one.ctx.setGeolocation({ latitude: START.latitude + n * 0.00014, longitude: START.longitude, accuracy: 5 }); await wait(1000); }
+      await rank(one.page).getByText("Recording").waitFor(); await one.shot("rank-drive"); await tab(one.page, "Trips").tap(); await one.page.evaluate(() => dispatchEvent(new Event("pagehide"))); await tab(one.page, "Trips").tap(); assert.equal(await rank(one.page).locator(".tile").count(), 1, "the drive is in the list"); await one.shot("rank-trips"); await fits(one.page, "rank trips");
+      await tab(one.page, "Radar").tap(); await one.shot("rank-radar"); await fits(one.page, "rank radar"); await tab(one.page, "Ranks").tap(); assert.ok(await rank(one.page).getByRole("button", { name: "Join" }).isDisabled()); await one.shot("rank-join"); await fits(one.page, "rank join"); await join(one.page, "<b>Life</b>");
+      const code = await rank(one.page).locator(".mine").textContent(); await one.shot("rank-alone"); await fits(one.page, "rank alone");
+      await two.page.goto(`http://127.0.0.1:${PORT}/?friend=${code.replace("-", "")}`); await rank(two.page).waitFor(); assert.ok(!two.page.url().includes("friend=")); await join(two.page, "Friend"); await two.shot("rank-portrait"); await fits(two.page, "rank portrait");
+      await button(two.page, "Add friend").tap(); await rank(two.page).getByText("when they accept").waitFor();
+      await tab(one.page, "Ranks").tap(); await rank(one.page).getByText("Wants to be your friend").waitFor(); await one.shot("rank-request"); await rank(one.page).getByRole("button", { name: "Accept" }).tap(); await rank(one.page).getByText("Friend", { exact: true }).waitFor(); assert.ok(await rank(one.page).getByText("<b>Life</b> (you)").isVisible(), "names are only text");
+      await wait(400); await one.shot("rank-board"); await fits(one.page, "rank board"); await tab(two.page, "Ranks").tap(); await rank(two.page).getByText("<b>Life</b>", { exact: true }).waitFor(); await two.shot("rank-board-portrait");
+      await one.ctx.setOffline(true); await tab(one.page, "Ranks").tap(); await rank(one.page).getByText("No connection to your friends").waitFor({ timeout: 20000 }); await one.ctx.setOffline(false); await one.page.reload(); await allApps(one.page); await button(one.page, "TripRank").tap(); await tab(one.page, "Ranks").tap(); await rank(one.page).getByText("Friend", { exact: true }).waitFor();
+    } finally { for (const p of [one.page, two.page]) if (await p.evaluate(() => !!JSON.parse(localStorage.getItem("shotgun.rank") ?? "null")?.code)) { if (!await rank(p).count()) { await allApps(p); await button(p, "TripRank").tap(); } await tab(p, "Ranks").tap(); await button(p, "Leave the ranking").tap(); await p.getByLabel("Your name").waitFor(); } }
+    await one.done(); await two.done();
   },
   async "big turn: the arrow close to a turn"() {
     const { ctx, page, shot, done } = await open(); let road; page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });

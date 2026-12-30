@@ -11,9 +11,33 @@ nonisolated struct Trip: Codable, Identifiable, Equatable {
     var from: Place?
     /// The place the route went to, else where the drive ended, without a name.
     var goal: Place?
+    /// Kilometres per hour.
+    var top = 0
+    /// Hard braking and hard acceleration.
+    var brakes = 0, bolts = 0
+    /// Metres above the driver's limit.
+    var fast = 0.0
+    /// The way it went, latitude and longitude, only kept for the newest trips.
+    var path: [[Double]] = []
     var id: Date { start }
     var seconds: Double { end.timeIntervalSince(start) }
+    var average: Int { seconds > 0 ? Int((metres / seconds * 3.6).rounded()) : 0 }
+    var score: Int { DriveScore.of(metres: metres, brakes: brakes, bolts: bolts, fast: fast) }
+    /// Ten points for each kilometre driven without a mistake.
+    var points: Int { Int((metres / 1000 * Double(score) / 10).rounded()) }
     func rupiah(kmPerLitre: Int, price: Int) -> Double { metres / 1000 / Double(max(1, kmPerLitre)) * Double(price) }
+}
+
+/// Trips from older versions lack the newer things. They must not get lost for it.
+nonisolated extension Trip {
+    init(from decoder: any Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        start = try c.decode(Date.self, forKey: .start); end = try c.decode(Date.self, forKey: .end)
+        metres = try c.decode(Double.self, forKey: .metres); to = try c.decodeIfPresent(String.self, forKey: .to) ?? ""
+        from = try c.decodeIfPresent(Place.self, forKey: .from); goal = try c.decodeIfPresent(Place.self, forKey: .goal)
+        top = try c.decodeIfPresent(Int.self, forKey: .top) ?? 0; brakes = try c.decodeIfPresent(Int.self, forKey: .brakes) ?? 0; bolts = try c.decodeIfPresent(Int.self, forKey: .bolts) ?? 0
+        fast = try c.decodeIfPresent(Double.self, forKey: .fast) ?? 0; path = try c.decodeIfPresent([[Double]].self, forKey: .path) ?? []
+    }
 }
 
 /// Turns positions into trips. No UI, no saving.
@@ -23,18 +47,22 @@ nonisolated struct TripRecorder {
     private(set) var trip: Trip?
     /// The last position that counted. Slow metres in between are caught up from here.
     private var last: CLLocation?
+    /// The position just before, also a slow one, for braking.
+    private var before: CLLocation?
+    private var quietUntil = Date.distantPast
 
     /// A drive goes on when iOS stopped the app in the middle of it.
     init(resuming old: Trip? = nil) { trip = old }
 
-    mutating func add(_ here: CLLocation, to place: Place? = nil) {
+    mutating func add(_ here: CLLocation, to place: Place? = nil, limit: Int = 100) {
+        feel(here)
         // Slower than 9 km/h can be walking or a phone that lies still.
         guard (0...50).contains(here.horizontalAccuracy), here.speed >= 2.5 else { return }
         if let old = trip, (0...Self.pause).contains(here.timestamp.timeIntervalSince(old.end)) {
             if let last {
                 let far = here.distance(from: last), time = here.timestamp.timeIntervalSince(last.timestamp)
                 // Faster than 250 km/h is a GPS error.
-                if time > 0, far / time < 70 { trip!.metres += far }
+                if time > 0, far / time < 70 { trip!.metres += far; if here.speed * 3.6 > Double(limit + 5) { trip!.fast += far } }
             }
             trip!.end = here.timestamp
         } else {
@@ -42,13 +70,31 @@ nonisolated struct TripRecorder {
             trip = Trip(start: here.timestamp, end: here.timestamp, from: Self.spot(here))
         }
         last = here
+        trip!.top = max(trip!.top, Int((here.speed * 3.6).rounded()))
+        draw(here)
         if let place { trip!.to = place.name; trip!.goal = place } else if trip!.to.isEmpty { trip!.goal = Self.spot(here) }
+    }
+
+    /// Speed lost or won in a second or so. GPS measures speed well, better than place.
+    private mutating func feel(_ here: CLLocation) {
+        defer { before = here.speed >= 0 && (0...50).contains(here.horizontalAccuracy) ? here : nil }
+        guard trip != nil, let before, here.speed >= 0, (0...50).contains(here.horizontalAccuracy), here.timestamp > quietUntil else { return }
+        let time = here.timestamp.timeIntervalSince(before.timestamp), push = (here.speed - before.speed) / max(time, 0.01)
+        guard (0.8...3).contains(time) else { return }
+        if push <= -3.5, before.speed >= 5 { trip!.brakes += 1; quietUntil = here.timestamp + 10 } else if push >= 3 { trip!.bolts += 1; quietUntil = here.timestamp + 10 }
+    }
+    /// A point every 100 m. A long way keeps every second one.
+    private mutating func draw(_ here: CLLocation) {
+        let c = here.coordinate, new = [(c.latitude * 1e5).rounded() / 1e5, (c.longitude * 1e5).rounded() / 1e5]
+        if let old = trip!.path.last, here.distance(from: CLLocation(latitude: old[0], longitude: old[1])) < 100 { return }
+        trip!.path.append(new)
+        if trip!.path.count > 300 { trip!.path = trip!.path.enumerated().filter { $0.offset % 2 == 0 }.map(\.element) }
     }
 
     private static func spot(_ at: CLLocation) -> Place { Place(name: "", detail: "", latitude: at.coordinate.latitude, longitude: at.coordinate.longitude) }
 
     /// Arrived: the next metres belong to another trip.
-    mutating func close() { trip = nil; last = nil }
+    mutating func close() { trip = nil; last = nil; before = nil }
 }
 
 extension Format {

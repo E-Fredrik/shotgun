@@ -40,7 +40,7 @@ import SwiftUI
         }
     }
 
-    private func show(_ tip: Tip) {
+    func show(_ tip: Tip) {
         now = tip
         if nav.isDriving || (nav.speed ?? 0) > 10 { nav.announce("\(tip.title). \(tip.detail)", language: "en-US") }
         hide?.cancel()

@@ -49,6 +49,7 @@ struct Caller: Codable, Hashable, Identifiable {
     var rainAhead: Bool { didSet { save(rainAhead, "rainAhead") } }
     var breaks: Bool { didSet { save(breaks, "breaks") } }
     var usualTrips: Bool { didSet { save(usualTrips, "usualTrips") } }
+    var radar: Bool { didSet { save(radar, "radar") } }
     var crashCheck: Bool { didSet { save(crashCheck, "crashCheck") } }
     /// The camera of the dashcam.
     var lens: Lens { didSet { save(lens, "lens") } }
@@ -113,6 +114,7 @@ struct Caller: Codable, Hashable, Identifiable {
         rainAhead = load("rainAhead") ?? true
         breaks = load("breaks") ?? true
         usualTrips = load("usualTrips") ?? true
+        radar = load("radar") ?? true
         crashCheck = load("crashCheck") ?? true
         lens = load("lens") ?? .normal
         dashcamAlone = load("dashcamAlone") ?? false
@@ -140,7 +142,12 @@ struct Caller: Codable, Hashable, Identifiable {
     func keep(_ trip: Trip) {
         // Rolling around a car park is no trip.
         guard trip.metres >= 300 else { return }
-        if let at = trips.firstIndex(where: { $0.id == trip.id }) { if trips[at] != trip { trips[at] = trip } } else { trips = Array(([trip] + trips).prefix(1000)) }
+        if let at = trips.firstIndex(where: { $0.id == trip.id }) { if trips[at] != trip { trips[at] = trip } } else {
+            var all = Array(([trip] + trips).prefix(1000))
+            // Everything is written again every 15 s, so old ways would cost too much.
+            if all.count > 30 { all[30].path = [] }
+            trips = all
+        }
     }
 
     private func save<T: Encodable>(_ value: T, _ key: String) { store.set(try? JSONEncoder().encode(value), forKey: key) }

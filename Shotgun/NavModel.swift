@@ -406,7 +406,7 @@ import UIKit
 
     private func log(_ here: CLLocation) {
         guard !walking else { return }
-        recorder.add(here, to: isDriving ? phase.place : nil)
+        recorder.add(here, to: isDriving ? phase.place : nil, limit: settings.speedLimit > 0 ? settings.speedLimit : 100)
         if Date.now.timeIntervalSince(keptAt) > 15 { keepTrip() }
     }
     func keepTrip() {

@@ -3,6 +3,8 @@ import { Announcer, Glide, Roads, Tracker, dialable, distance, duration, googleP
 import { mapStyle } from "./mapstyle.js";
 import { canSkip, logOut, openLibrary, skipSong, spotifyLoggedIn, startMusic } from "./music.js";
 import { library } from "./library.js";
+import { leaveRank, openRank, recordDrive } from "./rankpage.js";
+import { readCode } from "./triprank.js";
 import { findKind, findPlaces, rankPlaces } from "./places.js";
 import { $, el, ico, round, setIcon, store, toast } from "./ui.js";
 
@@ -206,6 +208,7 @@ if ("geolocation" in navigator) {
     here.kmh = Math.round(3.6 * (p.coords.speed ?? pace(before, here)));
     if (!before && trip.phase === "idle") { renderTrip(); map.jumpTo({ center: at, zoom: settings.google ? 15 : 16, padding: room() }); }
     if (!before) { loadJams(); watchWeather(); }
+    if (!trip.walk) recordDrive({ ...here, told: here.told ?? here.kmh / 3.6 }, course, settings.limit, (text) => { toast(text); say(text); });
     follow(); glideOn(); draw(); aim(false); showSpeed();
   }, (e) => { if (e.code === 1) { denied = true; here = null; renderTrip(); } }, { enableHighAccuracy: true, maximumAge: 1000 });
 } else denied = true;
@@ -883,6 +886,7 @@ const APPS = [
   { name: "SoundCloud", icon: "music", colors: "#ff8a3c,#ff5500", link: "soundcloud://" }, { name: "Google Maps", icon: "pin", colors: "#5aa1ff,#1a66d8", link: "https://maps.google.com/" }, { name: "Waze", icon: "car", colors: "#3cc3e8,#0b84b0", link: "https://waze.com/ul" },
   { name: "Save parking", icon: "park", colors: "#5aa1ff,#0a5fe0", run: saveParking },
   { name: "Find my car", icon: "car", colors: "#ff9f45,#e0620a", run: findCar, when: () => store.get("car") },
+  { name: "TripRank", icon: "star", colors: "#a583ff,#5b2fd0", run: () => openRank(form) },
   { name: "Settings", icon: "gear", colors: "#a5a5aa,#636366", run: () => openSettings() },
   { name: "Road cameras", icon: "cam", colors: "#5fd0d8,#147a86", link: "https://dishub.surabaya.go.id/sits_cctv" },
   { name: "WhatsApp", icon: "chat", colors: "#4cd97b,#149a54", link: "https://wa.me/" }, { name: "YouTube Music", icon: "play", colors: "#ff5a5a,#cc1420", link: "https://music.youtube.com/" }, { name: "Podcasts", icon: "mic", colors: "#c67bf0,#8540c2", link: "podcasts://" },
@@ -1052,8 +1056,8 @@ document.addEventListener("keydown", (e) => { if (!document.querySelector("dialo
 
 function eraseAll() {
   form("Erase everything?", (close) => [
-    el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "This removes your keys, the Spotify login, saved places and people from this browser. It cannot be undone."),
-    el("button.big", { style: "background:#d92f27", onclick: () => { for (const k of Object.keys(localStorage)) if (k.startsWith("shotgun.")) localStorage.removeItem(k); location.reload(); } }, "Erase"),
+    el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "This removes your keys, the Spotify login, saved places, people and trips from this browser, and your place in TripRank. It cannot be undone."),
+    el("button.big", { style: "background:#d92f27", onclick: async () => { await leaveRank().catch(() => {}); for (const k of Object.keys(localStorage)) if (k.startsWith("shotgun.")) localStorage.removeItem(k); location.reload(); } }, "Erase"),
     el("button.big", { onclick: close }, "Keep"),
   ]);
 }
@@ -1068,7 +1072,7 @@ function openSettings() {
     ...[["tomtom", "TomTom"], ["tomtom2", "second TomTom"], [HERE_KEY, "HERE"]].filter(([id]) => store.get(id)).map(([id, name]) => el("button.tile", { onclick: () => { store.set(id, null); showTraffic(); close(); } }, badge("lights", "#636366"), `Remove the ${name} key`)),
     spotifyLoggedIn() && el("button.tile", { onclick: () => { logOut(); close(); } }, badge("music", "#d92f27"), "Log out of Spotify"),
     el("button.tile", { onclick: eraseAll }, badge("x", "#d92f27"), el("div", {}, "Erase everything on this phone", el("small", {}, "Keys, logins, places and people"))),
-    el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "Everybody uses their own keys and their own Spotify. They stay in this browser and only go to the service they belong to. Shotgun has no server and never sees them."),
+    el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "Everybody uses their own keys and their own Spotify. They stay in this browser and only go to the service they belong to. Shotgun never sees them. Only TripRank friends use a server, and only after you join."),
     el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "Map: OpenFreeMap, OpenMapTiles, OpenStreetMap. Places: Overture Maps Foundation, OpenStreetMap (Photon). Routes: OSRM. Photon and OSRM see the places you look up. Everything else stays on this phone."),
   ]);
 }
@@ -1086,6 +1090,11 @@ for (const e of ["pointerdown", "keydown"]) document.addEventListener(e, () => {
 
 save(); go("dash"); renderTrip(); renderCalls(); renderSidebar();
 startMusic(() => go("music"), library);
+{ // A link from a friend.
+  const q = new URLSearchParams(location.search), code = readCode(q.get("friend") ?? "");
+  if (q.has("friend")) { q.delete("friend"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : "")); }
+  if (code) openRank(form, code);
+}
 
 // ---------- Buttons ----------
 // They sink in under the finger and spring back. A quick tap is over within a picture or two, so it stays down long enough to be seen.
