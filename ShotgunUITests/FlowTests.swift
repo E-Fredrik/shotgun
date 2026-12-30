@@ -23,6 +23,7 @@ import XCTest
         app.launchEnvironment["SPOTIFY_BASE"] = base
         app.launchEnvironment["TOMTOM_BASE"] = base
         app.launchEnvironment["WEATHER_BASE"] = base
+        app.launchEnvironment["LYRICS_BASE"] = base
         app.launchEnvironment["NEWS_BASE"] = base + (news ? "/news" : app.launchEnvironment["NEWS_LATE"] != nil ? "/late" : "/quiet")
         app.launch()
         let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow While Using App"]
@@ -169,6 +170,18 @@ final class DriveTests: Flow {
         XCTAssertFalse(turn.exists)
     }
 
+    /// Whether the road bends sharply to the right (or left) 15 to 50 m after this point. Nil without a clear corner.
+    func corner(_ road: [CLLocationCoordinate2D], after i: Int) -> Bool? {
+        func gap(_ a: Int, _ b: Int) -> Double { CLLocation(latitude: road[a].latitude, longitude: road[a].longitude).distance(from: .init(latitude: road[b].latitude, longitude: road[b].longitude)) }
+        var far = 0.0
+        for k in (i + 1)..<max(i + 2, road.count - 1) where k < road.count - 1 {
+            far += gap(k - 1, k); if far > 50 { return nil }
+            let bend = (dial(road[k], road[k + 1]) - dial(road[k - 1], road[k]) + 540).truncatingRemainder(dividingBy: 360) - 180
+            if abs(bend) > 60, abs(bend) < 130 { return far >= 15 ? bend > 0 : nil }
+        }
+        return nil
+    }
+
     /// Drives the route the app is showing, takes a wrong road, gets a new route and arrives.
     func testFollowRouteRerouteAndArrive() async throws {
         launch()
@@ -182,12 +195,15 @@ final class DriveTests: Flow {
         see(turn)
         let road = try await route(start, goal)
         var seen = Set<String>()
-        let half = road.count / 2
+        let half = road.count / 2; var sides: [String] = []
         for i in 0..<half {
             XCUIDevice.shared.location = XCUILocation(location: fix(road[i], course: dial(road[i], road[i + 1]), speed: 12))
             try await Task.sleep(for: .milliseconds(350))
             if i % 4 == 0 { seen.insert(turn.label) }
+            // The words must name the corner in front of the car, not the one after it. A bend without a junction has no words.
+            if let right = corner(road, after: i), let near = turn.label.firstMatch(of: /^(\d+) m\b/), Int(near.1)! <= 60, let side = turn.label.lowercased().firstMatch(of: /left|right/)?.0 { sides.append((side == "right") == right ? "" : "\(turn.label) at a corner to the \(right ? "right" : "left")") }
         }
+        XCTAssertGreaterThan(sides.count, 1, "corners on the way"); XCTAssertEqual(sides.filter { !$0.isEmpty }, [])
         let speed = app.descendants(matching: .any)["speed"].firstMatch; XCTAssertEqual(speed.label, "Speed 43")
         carVisible(); shot("drive-moving")
         XCTAssertGreaterThan(seen.count, 2, "The turn card should change while driving: \(seen)")
@@ -874,6 +890,27 @@ final class MusicTests: Flow {
         app.buttons["Music"].tap(); try await Task.sleep(for: .seconds(1)); shot("music-portrait")
         launch(reset: false)
         see(hit("Pause"), 15)
+    }
+
+    /// The words take the place of the cover, follow the song, and say so when there are none.
+    func testLyrics() async throws {
+        launch(); app.buttons["Music"].tap(); try await logIn(); let key = app.buttons["Lyrics"], now = app.staticTexts["lyrics-now"], note = app.staticTexts["lyrics-note"]
+        see(key); XCTAssertEqual(key.value as? String, "Off"); key.tap(); see(now); XCTAssertEqual(key.value as? String, "On")
+        for name in ["Shuffle", "Library", "Lyrics", "Pause", "Next song"] { XCTAssertTrue(hit(name).isHittable, name) }
+        let first = now.label; try await Task.sleep(for: .seconds(1)); shot("music-lyrics")
+        try await until(12, "the next line") { now.exists && now.label != first }
+        try await Task.sleep(for: .seconds(1)); XCTAssertEqual(now.frame.midY, app.frame.midY, accuracy: 60, "the line being sung is in the middle")
+        // A finger may read ahead, then the words come back.
+        now.swipeUp(); try await Task.sleep(for: .seconds(1)); XCTAssertGreaterThan(abs(now.frame.midY - app.frame.midY), 60); try await until(9, "back to the song") { abs(now.frame.midY - self.app.frame.midY) < 60 }
+        hit("Pause").tap(); try await Task.sleep(for: .seconds(2)); let held = now.label; try await Task.sleep(for: .seconds(6)); XCTAssertEqual(now.label, held, "paused words stand still"); hit("Play").tap()
+        hit("Dashboard").tap(); try await Task.sleep(for: .seconds(1)); app.buttons["Music"].tap(); see(now)
+        XCUIDevice.shared.orientation = .portrait; try await Task.sleep(for: .seconds(2)); shot("music-lyrics-portrait"); XCTAssertTrue(now.isHittable); XCTAssertTrue(hit("Library").isHittable)
+        XCUIDevice.shared.orientation = .landscapeRight; try await Task.sleep(for: .seconds(2))
+        hit("Next song").tap(); see(note); XCTAssertEqual(note.label, "No lyrics found for this song"); shot("music-lyrics-none")
+        hit("Next song").tap(); see(app.staticTexts["lyrics-plain"]); shot("music-lyrics-plain")
+        try await fake("lyricsdown"); hit("Next song").tap(); try await until(12, "offline note") { note.exists && note.label.hasPrefix("No connection") }; shot("music-lyrics-offline")
+        try await fake("ok"); see(now, 15)
+        key.doubleTap(); try await Task.sleep(for: .seconds(1)); XCTAssertEqual(key.value as? String, "On"); key.tap(); try await until(4, "the cover again") { !now.exists }
     }
 
     /// A swipe on the player changes the song and stays on the dashboard. The card above it still turns to the apps.

@@ -10,6 +10,7 @@ nonisolated struct Track: Equatable {
     var uri: String? = nil
     /// Podcasts and the driver's own files cannot go to the liked songs.
     var canLike: Bool { uri?.hasPrefix("spotify:track:") == true }
+    var isPodcast: Bool { uri?.hasPrefix("spotify:episode:") == true }
     /// Spotify plays the driver's own files only on the device that has them.
     var isRemote: Bool { uri?.hasPrefix("spotify:local:") == false }
 }

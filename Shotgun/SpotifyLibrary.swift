@@ -61,6 +61,8 @@ import Foundation
     struct Opened { var shelf: Shelf, songs: Lane<Track> }
 
     var screen = Screen.playing
+    /// The words of the song in place of its cover.
+    var showsLyrics = false
     var tab = Tab.recent
     var text = ""
     private(set) var opened: Opened?

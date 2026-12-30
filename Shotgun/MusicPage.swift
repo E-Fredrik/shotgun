@@ -186,8 +186,10 @@ struct MusicPage: View {
 
     private var nowPlaying: some View {
         let layout = wide ? AnyLayout(HStackLayout(spacing: 34)) : AnyLayout(VStackLayout(spacing: 30))
+        let song = library.showsLyrics ? sung : nil
         return layout {
-            Artwork(url: player.track?.art, image: player.cover).frame(maxWidth: wide ? 260 : 360, maxHeight: wide ? 260 : 360).shadow(color: .black.opacity(0.4), radius: 17, y: 10)
+            if let song { LyricsView(track: song) }
+            else { Artwork(url: player.track?.art, image: player.cover).frame(maxWidth: wide ? 260 : 360, maxHeight: wide ? 260 : 360).shadow(color: .black.opacity(0.4), radius: 17, y: 10) }
             VStack(spacing: 0) {
                 HStack(spacing: 6) {
                     VStack(alignment: .leading, spacing: 2) {
@@ -214,20 +216,35 @@ struct MusicPage: View {
                 Spacer(minLength: 6)
                 HStack {
                     if spotify.isLoggedIn {
-                    Button { Task { await spotify.toggleShuffle() } } label: {
-                        Image(systemName: "shuffle").font(.system(size: 19, weight: .bold)).foregroundStyle(spotify.shuffle ? Color.black : .primary)
-                            .frame(width: 48, height: 48).background(spotify.shuffle ? AnyShapeStyle(.white) : AnyShapeStyle(Color.lift), in: .circle)
+                        toggle("Shuffle", "shuffle", on: spotify.shuffle) { Task { await spotify.toggleShuffle() } }
+                        Spacer()
+                        lyricsKey
+                        Spacer()
+                        RoundButton("Library", "music.note.list") { library.screen = .library }
+                    } else {
+                        lyricsKey
+                        SoftButton("Show song names and covers") { library.screen = .connect }
                     }
-                    .buttonStyle(Press()).accessibilityLabel("Shuffle").accessibilityValue(spotify.shuffle ? "On" : "Off")
-                    Spacer()
-                    RoundButton("Library", "music.note.list") { library.screen = .library }
-                    } else { SoftButton("Show song names and covers") { library.screen = .connect } }
                 }
             }
+            .frame(maxWidth: wide && song != nil ? 290 : .infinity)
             .frame(maxHeight: 280)
         }
         .padding(.horizontal, wide ? 0 : 16)
         .onChange(of: spotify.isPlaying) { if spotify.isPlaying { library.woke() } }
+    }
+
+    /// A podcast has no lyrics, and without a name there is nothing to look for.
+    private var sung: Track? { player.track.flatMap { $0.isPodcast ? nil : $0 } }
+    @ViewBuilder private var lyricsKey: some View {
+        if sung != nil { toggle("Lyrics", "quote.bubble.fill", on: library.showsLyrics) { library.showsLyrics.toggle() } }
+    }
+    private func toggle(_ label: String, _ symbol: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 19, weight: .bold)).foregroundStyle(on ? Color.black : .primary)
+                .frame(width: 48, height: 48).background(on ? AnyShapeStyle(.white) : AnyShapeStyle(Color.lift), in: .circle)
+        }
+        .buttonStyle(Press()).accessibilityLabel(label).accessibilityValue(on ? "On" : "Off")
     }
 
     private func bar(_ track: Track) -> some View {

@@ -23,7 +23,7 @@ def song_of(uri):
     return (f"Song {kind}", "Somebody", 200)
 
 def reset(mode="ok"):
-    S.update(mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0, now=None, queue=["spotify:track:q0", "spotify:track:q1", "spotify:track:q2"], loved={f"spotify:track:l{n}" for n in range(120)}, scopes="")
+    S.update(nolyrics=False, mode=mode, song=0, playing=mode in ("ok", "computer"), at=30.0, since=time.time(), shuffle=False, log=[], codes={}, tokens=set(), refresh="r0", n=0, now=None, queue=["spotify:track:q0", "spotify:track:q1", "spotify:track:q2"], loved={f"spotify:track:l{n}" for n in range(120)}, scopes="")
 reset()
 
 def works(key): return 200 if "good" in key and not (S["mode"] == "firstout" and "two" not in key) else 429 if "good" in key else 403
@@ -83,7 +83,9 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/test/refresh": return self.out(200, {"refresh": S["refresh"]})
         if u.path == "/test/drop": S["tokens"].clear(); return self.out(200, {})
         if u.path.startswith("/test/"):
-            S["mode"] = u.path[6:]
+            # Every player command sets the mode back to ok, so this one is kept apart.
+            S["nolyrics"] = u.path == "/test/lyricsdown"
+            S["mode"] = "ok" if S["nolyrics"] else u.path[6:]
             if S["mode"] in ("asleep", "idle"): S["playing"] = False
             if S["mode"] == "expired": S["tokens"].clear()
             return self.out(200, {})
@@ -103,6 +105,13 @@ class H(BaseHTTPRequestHandler):
             row = lambda n, old, title: f"<url><loc>https://news.test/{n}</loc><news:news><news:publication_date>{(datetime.now(timezone.utc) - timedelta(minutes=old)).isoformat(timespec='seconds')}</news:publication_date><news:title>{title}</news:title></news:news></url>"
             rows = [row(1, 12, "Pohon Tumbang di Surabaya Barat, Lalu Lintas Macet Panjang hingga Dua Kilometer"), row(2, 3, "Banjir Rendam Jalan di Bandung"), row(3, 600, "Kecelakaan di Surabaya Pagi Tadi"), row(4, 1, "Pasar Murah di Surabaya")] if u.path == "/news/sitemap-news.xml" or (u.path == "/late/sitemap-news.xml" and S["mode"] == "latenews") else []
             return self.out(200, f'<?xml version="1.0"?><urlset xmlns="a" xmlns:news="b">{"".join(rows)}</urlset>'.encode(), "text/xml")
+        if u.path in ("/api/get", "/api/search"):  # LRCLIB
+            if S["nolyrics"]: return self.out(503, {})
+            timed = {"duration": 214, "plainLyrics": "x", "syncedLyrics": "\n".join(f"[{n // 60:02}:{n % 60:02}.00]Line {n} of the night drive over the long bridge" for n in range(0, 210, 5))}
+            words = {"duration": 9, "plainLyrics": "Hujan turun lagi\nDi jalan ini", "syncedLyrics": None}
+            hit = timed if q["track_name"].startswith("Night Drive") else words if q["track_name"] == "Hujan" else None
+            if u.path == "/api/search": return self.out(200, [hit] if hit else [])
+            return self.out(200, hit) if hit else self.out(404, {"code": 404})
         if u.path == "/v1/forecast":
             now = int(time.time()); hour = now - now % 3600; storm = S["mode"] == "storm"
             return self.out(200, {"current": {"time": now, "temperature_2m": 30.4, "weather_code": 2, "is_day": 1}, "hourly": {"time": [hour + 3600 * n for n in range(4)], "temperature_2m": [30, 29.2, 29.2, 28],
