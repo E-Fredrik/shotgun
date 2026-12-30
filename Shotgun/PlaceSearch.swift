@@ -4,6 +4,8 @@ import SwiftUI
 enum PlaceSearch {
     struct Kind: Identifiable {
         var name: String, symbol: String, color: Color, category: MKPointOfInterestCategory
+        /// Searched as text, for what Apple has no category for.
+        var words: String?
         var id: String { name }
     }
     static let nearby = [
@@ -13,7 +15,15 @@ enum PlaceSearch {
         Kind(name: "Hospital", symbol: "cross.fill", color: .red, category: .hospital), Kind(name: "Toilet", symbol: "toilet.fill", color: .gray, category: .restroom),
     ]
 
-    static func nearest(_ kind: MKPointOfInterestCategory, to here: CLLocationCoordinate2D) async throws -> [Place] {
+    /// For a long drive. Not one of the round buttons.
+    static let rest = Kind(name: "Rest area", symbol: "bed.double.fill", color: .teal, category: .restroom, words: "rest area")
+    static func named(_ name: String) -> Kind? { (nearby + [rest]).first { $0.name == name } }
+
+    static func nearest(_ kind: Kind, to here: CLLocationCoordinate2D) async throws -> [Place] {
+        guard let words = kind.words else { return try await nearest(kind.category, to: here) }
+        return try await find(words, near: here).sorted { RouteTracker.metres(here, $0.coordinate) < RouteTracker.metres(here, $1.coordinate) }
+    }
+    private static func nearest(_ kind: MKPointOfInterestCategory, to here: CLLocationCoordinate2D) async throws -> [Place] {
         let request = MKLocalPointsOfInterestRequest(center: here, radius: 10_000)
         request.pointOfInterestFilter = MKPointOfInterestFilter(including: [kind])
         do {

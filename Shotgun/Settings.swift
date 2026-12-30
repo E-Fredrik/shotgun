@@ -41,6 +41,19 @@ struct Caller: Codable, Hashable, Identifiable {
     var trips: [Trip] { didSet { save(trips, "trips") } }
     var kmPerLitre: Int { didSet { save(kmPerLitre, "kmPerLitre") } }
     var fuelPrice: Int { didSet { save(fuelPrice, "fuelPrice") } }
+    /// Kilometres between two times at the pump, 0 is off.
+    var fuelEvery: Int { didSet { save(fuelEvery, "fuelEvery") } }
+    var fuelSince: Date? { didSet { save(fuelSince, "fuelSince") } }
+    var serviceEvery: Int { didSet { save(serviceEvery, "serviceEvery") } }
+    var serviceSince: Date? { didSet { save(serviceSince, "serviceSince") } }
+    var rainAhead: Bool { didSet { save(rainAhead, "rainAhead") } }
+    var breaks: Bool { didSet { save(breaks, "breaks") } }
+    var usualTrips: Bool { didSet { save(usualTrips, "usualTrips") } }
+    var crashCheck: Bool { didSet { save(crashCheck, "crashCheck") } }
+    /// The camera of the dashcam.
+    var lens: Lens { didSet { save(lens, "lens") } }
+    var dashcamAlone: Bool { didSet { save(dashcamAlone, "dashcamAlone") } }
+    var dashcamMinutes: Int { didSet { save(dashcamMinutes, "dashcamMinutes") } }
     /// Read the calendar and say when to leave.
     var tellLeave: Bool { didSet { save(tellLeave, "tellLeave") } }
     /// Where the car was left.
@@ -93,6 +106,17 @@ struct Caller: Codable, Hashable, Identifiable {
         // Pertalite, December 2026.
         fuelPrice = load("fuelPrice") ?? 10_000
         tellLeave = load("tellLeave") ?? false
+        fuelEvery = load("fuelEvery") ?? 0
+        fuelSince = load("fuelSince")
+        serviceEvery = load("serviceEvery") ?? 0
+        serviceSince = load("serviceSince")
+        rainAhead = load("rainAhead") ?? true
+        breaks = load("breaks") ?? true
+        usualTrips = load("usualTrips") ?? true
+        crashCheck = load("crashCheck") ?? true
+        lens = load("lens") ?? .normal
+        dashcamAlone = load("dashcamAlone") ?? false
+        dashcamMinutes = load("dashcamMinutes") ?? 15
         recents = load("recents") ?? []
         favorites = load("favorites") ?? []
         callers = load("callers") ?? []
@@ -111,6 +135,7 @@ struct Caller: Codable, Hashable, Identifiable {
         recents = Array(([place] + recents.filter { $0.id != place.id }).prefix(12))
     }
 
+    func kilometres(since date: Date) -> Double { trips.filter { $0.start >= date }.reduce(0) { $0 + $1.metres } / 1000 }
     /// The running trip replaces what was kept of it before.
     func keep(_ trip: Trip) {
         // Rolling around a car park is no trip.

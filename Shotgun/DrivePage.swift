@@ -38,7 +38,10 @@ struct DrivePage: View {
     @State private var planHeight: CGFloat = 0
     @State private var tripHeight: CGFloat = 0
     @Environment(RoadNews.self) private var news
+    @Environment(Tips.self) private var tips
     @Environment(Player.self) private var player
+    /// News or a hint takes the bottom of the map.
+    private var boxed: Bool { news.alert != nil || (tips.now != nil && !choosing) }
     @State private var newsHeight: CGFloat = 0
     /// How much of the map the news takes now. Only the edge of the map moves, the map itself keeps its size.
     @State private var cut: CGFloat = 0
@@ -54,7 +57,7 @@ struct DrivePage: View {
     private var planOnly: Bool { wide && choosing }
     /// What the cards cover. The car and the route stay in the rest.
     private var covered: EdgeInsets {
-        let trip = (nav.isDriving ? tripHeight + 14 : 0) + (news.alert == nil ? 0 : newsHeight + 10)
+        let trip = (nav.isDriving ? tripHeight + 14 : 0) + (boxed ? newsHeight + 10 : 0)
         if !full { return .init(top: 0, leading: 0, bottom: trip, trailing: 0) }
         if wide { return .init(top: area.top, leading: area.leading + Dashboard.panel + 10, bottom: area.bottom, trailing: area.trailing) }
         return .init(top: area.top + planHeight + 10, leading: 0, bottom: area.bottom + trip, trailing: 0)
@@ -83,6 +86,7 @@ struct DrivePage: View {
                         VStack(spacing: 10) {
                             MapButton(symbol: "arrow.up.left.and.arrow.down.right", size: 44) { page = .drive }.accessibilityLabel("Open Maps")
                             TrafficButton(size: 44)
+                            DashcamButton(size: 44)
                             if !following { MapButton(symbol: "location.fill", color: .blue, size: 44) { following = true }.accessibilityLabel("Centre the map on me") }
                         }
                         .padding(10)
@@ -107,9 +111,12 @@ struct DrivePage: View {
                 if let item = news.alert {
                     NewsBox(item: item, floating: full).id(item.id).onGeometryChange(for: CGFloat.self, of: \.size.height) { newsHeight = $0; move(to: $0 + 10) }
                         .transition(.opacity.combined(with: .scale(0.92, anchor: .bottom)))
+                } else if boxed, let tip = tips.now {
+                    TipBox(tip: tip, floating: full).id(tip.id).onGeometryChange(for: CGFloat.self, of: \.size.height) { newsHeight = $0; move(to: $0 + 10) }
+                        .transition(.opacity.combined(with: .scale(0.92, anchor: .bottom)))
                 }
             }
-            .animation(.smooth(duration: 0.35), value: news.alert)
+            .animation(.smooth(duration: 0.35), value: news.alert).animation(.smooth(duration: 0.35), value: tips.now)
         }
         // The player gives its place to the choice of the route and gets it back. The map card keeps its size meanwhile.
         .animation(.smooth(duration: 0.4), value: planOnly)
@@ -117,7 +124,7 @@ struct DrivePage: View {
         .onChange(of: planOnly) { justLeft = !planOnly }
         .task(id: justLeft) { if justLeft { try? await Task.sleep(for: .milliseconds(700)); justLeft = false } }
         .onChange(of: covered, initial: true) { if full { leaving.covered = covered } }
-        .onChange(of: news.alert) { if news.alert == nil { move(to: 0) } }
+        .onChange(of: boxed) { if !boxed { move(to: 0) } }
     }
 }
 
@@ -207,7 +214,8 @@ struct MapTools: View {
     @Environment(GoogleDrive.self) private var google
     @Environment(NavModel.self) private var nav
     var body: some View {
-        SpeedBadge()
+        // Beside the speed: below it the buttons need all the height.
+        SpeedBadge().overlay(alignment: .leading) { DashcamButton(size: 50).offset(x: -58) }
         Spacer(minLength: 0)
         // Side by side: one above the other, they need more height than a phone on its side has.
         TrafficButton(size: 50).overlay(alignment: .trailing) {
@@ -286,6 +294,7 @@ struct PlanCard: View {
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
     @Environment(Agenda.self) private var agenda
+    @Environment(Tips.self) private var tips
 
     var body: some View {
         content.padding(14).frame(maxWidth: .infinity, maxHeight: wide && !full ? .infinity : nil).panel(floating: full)
@@ -302,13 +311,13 @@ struct PlanCard: View {
                     let due = agenda.next.flatMap { $0.isDue(at: now.date) ? $0 : nil }
                     HStack(spacing: 8) {
                         Button { search = SearchGoal() } label: {
-                            if due == nil {
+                            if due == nil, tips.habit == nil {
                                 Label("Search Maps", systemImage: "magnifyingglass").font(.system(size: 19, weight: .medium))
                                     .frame(maxWidth: .infinity, minHeight: 50, alignment: .leading).padding(.horizontal, 16).field(25)
                             } else { Image(systemName: "magnifyingglass").font(.system(size: 19, weight: .medium)).frame(width: 50, height: 50).field(25) }
                         }
                         .buttonStyle(Press()).accessibilityLabel("Search Maps")
-                        if let due { LeaveButton(appointment: due, now: now.date) }
+                        if let due { LeaveButton(appointment: due, now: now.date) } else if let habit = tips.habit { HabitButton(habit: habit) }
                     }
                 }
                 HStack(spacing: 0) {

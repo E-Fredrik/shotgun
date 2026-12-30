@@ -16,6 +16,10 @@
 		<string>gojek</string>
 		<string>grab</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>The dashcam records the road in front of the car. Video stays on this iPhone until you share it.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Saves a dashcam clip to your photos when you ask for it.</string>
 	<key>NSCalendarsFullAccessUsageDescription</key>
 	<string>Finds your next appointment with an address and tells you when to leave. The calendar stays on this iPhone.</string>
 	<key>NSAppleMusicUsageDescription</key>

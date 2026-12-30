@@ -406,7 +406,7 @@ import UIKit
 
     private func log(_ here: CLLocation) {
         guard !walking else { return }
-        recorder.add(here, to: isDriving ? phase.place?.name : nil)
+        recorder.add(here, to: isDriving ? phase.place : nil)
         if Date.now.timeIntervalSince(keptAt) > 15 { keepTrip() }
     }
     func keepTrip() {
@@ -414,6 +414,16 @@ import UIKit
         // Without new metres nothing is written, else a trip the driver deleted would come back.
         guard let trip = recorder.trip, trip != keptTrip else { return }
         keptTrip = trip; settings.keep(trip)
+    }
+
+    /// The drive going on now, or nil after a stop.
+    var runningTrip: Trip? { recorder.trip.flatMap { Date.now.timeIntervalSince($0.end) < 120 ? $0 : nil } }
+
+    /// Places on the road still to come with the seconds until the car is there, up to three hours ahead. The first one is the car.
+    func rainSpots() -> [RouteRain.Spot] {
+        guard let tracker, let guidance, let here = location?.coordinate, guidance.remainingDistance > 3000 else { return [] }
+        let far = min(guidance.remainingDistance, guidance.remainingDistance * 10_800 / max(guidance.remainingTime, 1)), gap = max(4000, far / 11)
+        return [.init(place: here, after: 0)] + stride(from: gap, through: far, by: gap).map { .init(place: tracker.point(at: tracker.along + $0), after: guidance.remainingTime * $0 / guidance.remainingDistance) }
     }
 
     /// Close enough that nothing else on the screen matters.

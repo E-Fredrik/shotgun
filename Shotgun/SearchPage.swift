@@ -109,7 +109,7 @@ struct SearchPage: View {
         var here = nav.location?.coordinate
         for _ in 0..<15 where here == nil { try? await Task.sleep(for: .milliseconds(200)); here = nav.location?.coordinate }
         guard let here else { results = .failed("Your position is not known yet."); return }
-        let found = try? await PlaceSearch.nearest(kind.category, to: here)
+        let found = try? await PlaceSearch.nearest(kind, to: here)
         guard text.isEmpty, lookedFor == kind.name else { return }
         if let found { show(found) } else { results = .failed("Search did not work. Check your internet connection.") }
     }

@@ -14,6 +14,9 @@ import notify
     @State private var news: RoadNews
     @State private var forecast: Forecast
     @State private var agenda: Agenda
+    @State private var tips: Tips
+    @State private var cam: Dashcam
+    @State private var jolts: Jolts
 
     init() {
         let settings = Settings()
@@ -28,6 +31,10 @@ import notify
         _car = State(initialValue: car)
         _news = State(initialValue: RoadNews(settings: settings, nav: nav))
         _forecast = State(initialValue: Forecast(nav: nav))
+        _tips = State(initialValue: Tips(settings: settings, nav: nav))
+        let cam = Dashcam(settings: settings, nav: nav)
+        _cam = State(initialValue: cam)
+        _jolts = State(initialValue: Jolts(settings: settings, nav: nav, cam: cam))
         _agenda = State(initialValue: Agenda(settings: settings, nav: nav))
         _google = State(initialValue: GoogleDrive(settings: settings, nav: nav))
         let spotify = Spotify(settings: settings)
@@ -43,7 +50,7 @@ import notify
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast).environment(agenda)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast).environment(agenda).environment(tips).environment(cam).environment(jolts)
         }
     }
 }
@@ -64,6 +71,9 @@ struct Dash: View {
     @Environment(RoadNews.self) private var news
     @Environment(Forecast.self) private var forecast
     @Environment(Agenda.self) private var agenda
+    @Environment(Tips.self) private var tips
+    @Environment(Dashcam.self) private var cam
+    @Environment(Jolts.self) private var jolts
     /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
     @State private var notchLeft = true
     @State private var page = Page.dash
@@ -109,7 +119,7 @@ struct Dash: View {
 
     var body: some View {
         pages
-        .environment(\.openPage) { page = $0 }.environment(\.openSheet) { sheet = $0 }
+        .environment(\.openPage) { page = $0 }.environment(\.openSheet) { sheet = $0 }.environment(\.openSearch) { search = $0 }
         .fullScreenCover(item: $sheet) { $0.page }
         .tint(.blue)
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)
@@ -125,6 +135,8 @@ struct Dash: View {
             }
             .presentationBackground(.regularMaterial)
         }
+        .onChange(of: jolts.asking) { if jolts.asking { sheet = nil; search = nil } }
+        .fullScreenCover(isPresented: Binding { jolts.asking && sheet == nil && search == nil } set: { jolts.asking = $0 }) { HelpPage() }
         .fullScreenCover(isPresented: Binding { news.listOpen } set: { news.listOpen = $0 }) { NewsPage() }
         .onChange(of: Wish.shared.goal, initial: true) { grant() }
         .onChange(of: nav.phase) { old, now in
@@ -150,6 +162,9 @@ struct Dash: View {
         .task(id: scene) { if scene == .active { await player.watch() } }
         .task(id: scene) { if scene == .active { await forecast.watch() } }
         .task(id: scene) { if scene == .active { await agenda.watch() } }
+        .task(id: scene) { if scene == .active { await tips.watch() } }
+        .task(id: scene) { if scene == .active { await cam.watch() } }
+        .task(id: scene) { if scene == .active { await jolts.watch() } }
         .onChange(of: scene) { if scene == .background { nav.keepTrip() } }
         .task(id: scene) { if scene == .active { await news.watch { page.showsMap && search == nil } } }
         .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }
@@ -258,6 +273,7 @@ struct Dash: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
+        .overlay(alignment: .bottom) { if !page.showsMap, let tip = tips.now { TipBox(tip: tip, floating: true).frame(maxWidth: 560).padding(.bottom, 6).transition(.opacity) } }
         .overlay(alignment: wide ? .leading : .top) { if !page.showsMap { BigTurn(wide: wide, hidden: $turnHidden) } }
         .overlay(alignment: .bottom) { if page == .dash || page == .apps { PageDots(count: HomeApp.pages(settings, nav) + 1, pager: pager).offset(y: 11) } }
     }

@@ -9,7 +9,7 @@ private func fix(_ north: Double, _ seconds: Double, speed: Double = 12, error: 
 
 @Test func `a drive counts its metres, a red light and a crawl included`() {
     var r = TripRecorder()
-    for s in 0...100 { r.add(fix(Double(s) * 12, Double(s)), to: s > 50 ? "Home" : nil) }
+    for s in 0...100 { r.add(fix(Double(s) * 12, Double(s)), to: s > 50 ? Place(name: "Home", detail: "", latitude: -7.27, longitude: 112.63) : nil) }
     #expect(abs(r.trip!.metres - 1200) < 12 && r.trip!.seconds == 100 && r.trip!.to == "Home")
     // Five minutes at the light, 60 m of crawling, then on.
     for s in 101...400 { r.add(fix(1200 + Double(s - 100) * 0.2, Double(s), speed: 0.2)) }
@@ -49,4 +49,66 @@ private func fix(_ north: Double, _ seconds: Double, speed: Double = 12, error: 
     #expect(!a.isLate(at: noon.addingTimeInterval(-1900)) && a.isLate(at: noon.addingTimeInterval(-1830)))
     #expect(["Tunjungan Plaza, Surabaya", "Jl. Raya Darmo 1"].allSatisfy(Appointment.isAddress))
     #expect(!["https://zoom.us/j/1", "Zoom", "Online", " ", "Microsoft Teams Meeting", "Google Meet"].contains(where: Appointment.isAddress))
+}
+
+@Test func `three mornings make a habit, a weekend does not follow it`() {
+    var week = Calendar(identifier: .gregorian); week.timeZone = TimeZone(identifier: "Asia/Jakarta")!
+    func day(_ d: Int, _ h: Int, _ m: Int) -> Date { week.date(from: DateComponents(year: 2027, month: 3, day: d, hour: h, minute: m))! }
+    let home = Place(name: "", detail: "", latitude: -7.30, longitude: 112.70), campus = Place(name: "", detail: "", latitude: -7.285, longitude: 112.632), mall = Place(name: "Mall", detail: "", latitude: -7.262, longitude: 112.738)
+    func trip(_ d: Int, _ h: Int, _ m: Int, to goal: Place) -> Trip { Trip(start: day(d, h, m), end: day(d, h, m + 25), metres: 9000, to: goal.name, from: home, goal: goal) }
+    // 1 March 2027 is a Monday.
+    let trips = [trip(1, 7, 25, to: campus), trip(2, 7, 35, to: campus), trip(3, 7, 30, to: campus), trip(3, 7, 50, to: mall), trip(6, 10, 0, to: mall)]
+    let named = Place(name: "Campus", detail: "", latitude: -7.2852, longitude: 112.6322)
+    let hit = Habit.guess(trips, at: day(4, 7, 20), from: home.coordinate, known: [named], calendar: week)
+    #expect(hit?.place.name == "Campus" && hit?.clock == "07.30")
+    #expect(Habit.guess(trips, at: day(4, 7, 20), from: home.coordinate, known: [], calendar: week)?.place.name == "")
+    #expect(Habit.guess(trips, at: day(4, 9, 0), from: home.coordinate, known: [], calendar: week) == nil, "another hour")
+    #expect(Habit.guess(trips, at: day(6, 7, 30), from: home.coordinate, known: [], calendar: week) == nil, "Saturday")
+    #expect(Habit.guess(trips, at: day(4, 7, 30), from: mall.coordinate, known: [], calendar: week) == nil, "from somewhere else")
+    #expect(Habit.guess(Array(trips.prefix(2)), at: day(4, 7, 30), from: home.coordinate, known: [], calendar: week) == nil, "twice is chance")
+    #expect(Habit.guess(trips, at: day(4, 7, 30).addingTimeInterval(60 * 86400), from: home.coordinate, known: [], calendar: week) == nil, "long ago")
+}
+
+@Test func `breaks after two hours, then every hour`() { #expect([0, 7199, 7200, 10_799, 10_800, 14_400].map(Tips.breaksDue) == [0, 0, 1, 1, 2, 3]) }
+
+@Test func `rain where the car will be, not where it is`() {
+    let now = Date(timeIntervalSince1970: 1_800_000_000 - 600), hour = 1_800_000_000.0
+    func spots(_ after: [Double]) -> [RouteRain.Spot] { after.map { .init(place: .init(latitude: -7.3, longitude: 112.7), after: $0) } }
+    func reply(_ all: [[(Double, Int, Int)]]) -> Data {
+        let rows = all.map { p in "{\"hourly\":{\"time\":[\(hour),\(hour + 3600)],\"precipitation\":[\(p[0].0),\(p[1].0)],\"weather_code\":[\(p[0].1),\(p[1].1)],\"precipitation_probability\":[\(p[0].2),\(p[1].2)]}}" }
+        return Data("[\(rows.joined(separator: ","))]".utf8)
+    }
+    let dry = (0.0, 2, 10), light = (1.0, 61, 70), storm = (8.0, 95, 80), unsure = (8.0, 95, 30)
+    // The first hour ends in ten minutes, the third spot is reached after that.
+    let hit = RouteRain.read(reply([[dry, dry], [dry, storm], [dry, storm]]), spots: spots([0, 300, 1200]), at: now)
+    #expect(hit == RouteRain(spot: 2, heavy: true, after: 1200, chance: 80) && hit?.words(near: "Waru") == "Heavy rain near Waru in about 20 min")
+    #expect(RouteRain.read(reply([[storm, storm], [storm, storm]]), spots: spots([0, 1200]), at: now) == nil, "it rains here already")
+    #expect(RouteRain.read(reply([[light, light], [light, storm]]), spots: spots([0, 1200]), at: now)?.heavy == true)
+    #expect(RouteRain.read(reply([[dry, dry], [dry, unsure]]), spots: spots([0, 1200]), at: now) == nil)
+    #expect(RouteRain.read(Data("{}".utf8), spots: spots([0, 1]), at: now) == nil && RouteRain.read(reply([[dry, dry]]), spots: spots([0, 1]), at: now) == nil)
+}
+
+@Test func `hard braking is found, a pothole and a phone in the hand are not`() {
+    func run(_ kmh: (Double) -> Double, _ force: (Double) -> Double) -> [JoltFinder.Event] {
+        var f = JoltFinder(), out: [JoltFinder.Event] = []
+        for n in 0..<1000 { let t = Double(n) / 25; if let e = f.add(x: 0.02, y: force(t), z: n % 2 == 0 ? 0.15 : -0.15, at: t, kmh: kmh(t)) { out.append(e) } }
+        return out
+    }
+    #expect(run({ _ in 60 }, { $0 > 10 && $0 < 12 ? -0.6 : 0.05 }) == [.braking])
+    #expect(run({ _ in 60 }, { $0 > 10 && $0 < 10.09 ? 2.5 : 0 }).isEmpty, "pothole")
+    #expect(run({ _ in 60 }, { $0 > 10 && $0 < 14 ? -0.25 : 0 }).isEmpty, "a normal stop")
+    #expect(run({ _ in 0 }, { $0 > 10 && $0 < 12 ? 0.9 : 0 }).isEmpty, "in the hand")
+    #expect(run({ $0 < 10.2 ? 50 : 0 }, { $0 > 10 && $0 < 10.1 ? 6 : 0 }) == [.knock, .crash])
+    #expect(run({ _ in 50 }, { $0 > 10 && $0 < 10.1 ? 6 : 0 }) == [.knock], "the phone fell, the car goes on")
+}
+
+@Test func `dashcam files: names, the moment and the loop`() {
+    let at = Date(timeIntervalSince1970: 1_800_000_000), folder = URL(filePath: "/tmp")
+    let clip = Clip(folder.appending(path: Clip.stamp(at) + " Hard braking 62 kmh.mov"))
+    #expect(clip?.start == at && clip?.why == "Hard braking 62 kmh" && Clip(folder.appending(path: "holiday.mov")) == nil && Clip(folder.appending(path: Clip.stamp(at) + ".mov"))?.why == "")
+    let moment = Clip.Moment(at: at, why: "x")
+    #expect(Clip.holds(moment, start: at.addingTimeInterval(-60), end: at) && Clip.holds(moment, start: at.addingTimeInterval(10), end: at.addingTimeInterval(70)))
+    #expect(!Clip.holds(moment, start: at.addingTimeInterval(-200), end: at.addingTimeInterval(-140)) && !Clip.holds(moment, start: at.addingTimeInterval(40), end: at.addingTimeInterval(100)))
+    let all = (0..<5).compactMap { Clip(folder.appending(path: Clip.stamp(at.addingTimeInterval(Double($0) * 60)) + ".mov")) }
+    #expect(Clip.surplus(all, keep: 3).map(\.start) == [at.addingTimeInterval(60), at] && Clip.surplus(all, keep: 9).isEmpty)
 }

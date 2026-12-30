@@ -44,7 +44,7 @@ struct Launcher: Identifiable {
 
 /// Everything that can stand on the app pages and in the sidebar: other apps, and what Shotgun does itself.
 struct HomeApp: Identifiable {
-    enum Action { case open(URL), saveParking(Place), findCar, settings, sidebar, news, cameras, trips, page(Page), library }
+    enum Action { case open(URL), saveParking(Place), findCar, settings, sidebar, news, cameras, trips, dashcam, page(Page), library }
     var name: String, symbol: String, color: Color, action: Action, bundle: String? = nil
     var id: String { name }
     static let perPage = 8
@@ -66,6 +66,7 @@ struct HomeApp: Identifiable {
         if settings.car != nil { own.append(.init(name: "Find my car", symbol: "figure.walk", color: .orange, action: .findCar)) }
         own.append(.init(name: "Road news", symbol: "exclamationmark.triangle.fill", color: .yellow, action: .news))
         own.append(.init(name: "Road cameras", symbol: "video.fill", color: .teal, action: .cameras))
+        own.append(.init(name: "Dashcam", symbol: "record.circle", color: .red, action: .dashcam))
         own.append(.init(name: "Trip log", symbol: "road.lanes", color: .green, action: .trips))
         own.append(.init(name: "Settings", symbol: "gearshape.fill", color: .gray, action: .settings))
         own.append(.init(name: "Edit sidebar", symbol: "sidebar.left", color: .indigo, action: .sidebar))
@@ -102,6 +103,7 @@ struct HomeAppButton<Face: View>: View {
             case .library: library.screen = .library; openPage(.music)
             case .news: openSheet(.news)
             case .cameras: openSheet(.cameras)
+            case .dashcam: openSheet(.dashcam)
             case .trips: nav.keepTrip(); openSheet(.trips)
             }
         } label: { face }
@@ -190,6 +192,12 @@ struct SettingsPage: View {
                     Toggle("Tell me when to leave", isOn: Binding { settings.tellLeave } set: { on in Task { await agenda.turn(on) } })
                     if agenda.refused { Button("Allow the calendar in iOS Settings") { UIApplication.shared.open(URL(string: UIApplication.openSettingsURLString)!) } }
                 } header: { Text("Calendar") } footer: { Text("For appointments with an address in the next day and a half, with the usual traffic and 5 minutes to park. Open Shotgun once a day, so it sees new ones.") }
+                Section {
+                    Toggle("Rain on the route", isOn: $settings.rainAhead)
+                    Toggle("Break after 2 hours", isOn: $settings.breaks)
+                    Toggle("Suggest usual trips", isOn: $settings.usualTrips)
+                    Toggle("Ask for help after a crash", isOn: $settings.crashCheck)
+                } header: { Text("On the way") } footer: { Text("The crash check only works while Shotgun is on the screen, can miss a crash and never calls by itself. Fuel and service reminders are in the Trip log.") }
                 Section("Traffic") {
                     Toggle("Road news on the map", isOn: $settings.roadNews)
                     Button("Google navigation") { googleOpen = true }
@@ -218,7 +226,7 @@ struct SettingsPage: View {
 
 /// Opened by the main screen, not by the button: buttons move while apps come and go, and would take their page with them.
 enum Sheet: String, Identifiable {
-    case settings, sidebar, news, cameras, traffic, trips
+    case settings, sidebar, news, cameras, traffic, trips, dashcam
     var id: Self { self }
     @ViewBuilder var page: some View {
         switch self {
@@ -228,6 +236,7 @@ enum Sheet: String, Identifiable {
         case .cameras: CamerasPage()
         case .traffic: TrafficPage()
         case .trips: TripsPage()
+        case .dashcam: DashcamPage()
         }
     }
 }
