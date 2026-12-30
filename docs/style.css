@@ -88,6 +88,11 @@ body:not([data-phase=idle]) #where, body:not([data-phase=idle]) #quick { display
 #strip b { font-size: 23px; white-space: nowrap; }
 #strip span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 body:is([data-page=dash], [data-page=drive]) #strip { display: none; }
+/* 100 m or less to the turn: its arrow gets the room. On the other pages the strip grows into a sign, a tap opens Maps. */
+body[data-near] #turn > .ico { width: 92px; height: 92px; }
+body[data-near]:not([data-page=dash], [data-page=drive]) #strip { grid-area: 1 / 1 / 3 / 2; z-index: 5; margin: 0; width: min(330px, 100%); height: 100%; flex-direction: column; justify-content: center; gap: 8px; padding: 16px; border-radius: 26px; background: #0a5cd9; color: #fff; text-align: center; font-size: 22px; }
+body[data-near] #strip .ico { width: 130px; height: 130px; stroke-width: 2.8; } body[data-near] #strip b { font-size: 46px; font-weight: 800; } body[data-near] #strip span { white-space: normal; }
+@media (orientation: portrait) { body[data-near]:not([data-page=dash], [data-page=drive]) #strip { width: 100%; height: 330px; } }
 #sheet { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 #sheet .name { flex: 1; min-width: 0; padding-left: 4px; }
 #sheet .name small { display: block; }
@@ -284,7 +289,7 @@ body { --nx: 0px; --ny: 0px; --st: calc(var(--t) + 8px + var(--ny)); --sr: calc(
 .browsing .player { display: none; }
 .player { display: flex; gap: 34px; align-items: center; }
 .player > .art { height: min(100%, 250px); max-width: 42%; border-radius: 14px; box-shadow: 0 10px 34px rgb(0 0 0 / .4); }
-.player > div { flex: 1; min-width: 0; max-height: 280px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.player > .side { flex: 1; min-width: 0; max-height: 280px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
 .player .row > div { flex: 1; min-width: 0; }
 .player h2 { font-size: 28px; }
 .player .sub { font-size: 19px; }
@@ -294,7 +299,17 @@ body { --nx: 0px; --ny: 0px; --st: calc(var(--t) + 8px + var(--ny)); --sr: calc(
 .bar { display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--dim); font-variant-numeric: tabular-nums; }
 .bar i { flex: 1; height: 7px; border-radius: 4px; background: var(--lift); overflow: hidden; }
 .bar i::after { content: ""; display: block; height: 100%; width: var(--at, 0%); background: var(--text); }
-.on.shuffle { background: #fff; color: #000; }
+.on:is(.shuffle, .sing) { background: #fff; color: #000; }
+/* Lyrics in place of the cover. */
+.words { display: none; position: relative; overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; -webkit-mask: linear-gradient(transparent, #000 16%, #000 84%, transparent); mask: linear-gradient(transparent, #000 16%, #000 84%, transparent); }
+.singing .words { display: block; flex: 1.25; min-width: 0; height: 100%; }
+.singing .player > .art { display: none; }
+.words::before, .words::after { content: ""; display: block; height: 60px; }
+.words button { display: block; width: 100%; min-height: 44px; padding: 7px 0; text-align: left; font-size: 26px; line-height: 1.2; font-weight: 700; opacity: .4; transition: opacity .25s; }
+.words .now { opacity: 1; }
+.words .plain { font-size: 22px; font-weight: 600; line-height: 1.5; white-space: pre-line; }
+.words .note { font-size: 22px; font-weight: 600; color: var(--dim); text-align: center; padding: 20px 0; }
+.words small { color: var(--dim); }
 .library input, .library h2 { flex: 1; min-width: 0; }
 .ask .why { flex: 1; min-width: 0; } .ask:not(:has(> :not([hidden]))), .library:has(.trouble) .why { display: none; }
 .tabs { display: flex; flex: none; padding: 2px; border-radius: 24px; background: var(--lift); }
@@ -317,7 +332,8 @@ body { --nx: 0px; --ny: 0px; --st: calc(var(--t) + 8px + var(--ny)); --sr: calc(
 @media (orientation: portrait) {
   .player { flex-direction: column; justify-content: center; gap: 30px; padding: 0 16px; }
   .player > .art { height: auto; width: min(100%, 42dvh); max-width: none; }
-  .player > div { width: 100%; flex: none; height: 290px; }
+  .player > .side { width: 100%; flex: none; height: 290px; }
+  .singing .words { width: 100%; flex: 1; min-height: 0; height: auto; }
 }
 /* Little height, like in Safari with its bars. */
 @media (orientation: landscape) and (max-height: 350px) {

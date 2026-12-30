@@ -650,6 +650,7 @@ function turnTitle(p) {
 function renderTurn() {
   const p = trip.now, on = trip.phase === "driving" && !!p;
   $("#turn").hidden = $("#strip").hidden = !on;
+  document.body.toggleAttribute("data-near", on && !trip.walk && !trip.rerouting && !lost() && p.toStep <= 100);
   if (!on) return;
   for (const box of [$("#turn"), $("#strip")]) {
     setIcon($(".ico", box), p.step.icon);

@@ -119,7 +119,7 @@ const tests = {
     for (let i = 0; i < half; i += 2) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(120); seen.add(await turn.locator("span").first().textContent()); }
     assert.ok(seen.size >= 2, "instructions should change: " + [...seen]);
     await wait(1200); await shot("drive-moving"); assert.ok(Number(await page.locator("#speed b").textContent()) > 5, "the speed shows"); await carVisible(page, "moving"); assert.ok(await page.locator(".maplibregl-map").count());
-    await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await wait(500); await shot("drive-strip"); await fits(page, "music while driving"); await page.locator("#strip").tap();
+    await button(page, "Music").tap(); await page.locator("#strip").waitFor(); await wait(500); await shot("drive-strip"); if (!await page.evaluate(() => document.body.hasAttribute("data-near"))) await fits(page, "music while driving"); await page.locator("#strip").tap();
     await button(page, "Dashboard").tap(); await wait(1500); await shot("dash-driving"); await fits(page, "dashboard driving"); await noteClear(page, "dashboard"); await carVisible(page, "dashboard"); await button(page, "Open Maps").tap();
     const first = road, off = [road[half][0] - 0.0027, road[half][1] - 0.0027];
     for (let k = 0; k < 5; k++) { await ctx.setGeolocation({ longitude: off[0], latitude: off[1] + k * 2e-5, accuracy: 5 }); await wait(250); }
@@ -495,6 +495,15 @@ const tests = {
     assert.ok((await button(page, "Maps").boundingBox()).x < 100, "dock on the left"); await button(page, "Maps").tap(); await wait(1500); await shot("settings-dock-left"); await fits(page, "dock left"); await fillsScreen(page, "dock left"); await button(page, "Dashboard").tap(); await wait(800); await fits(page, "dashboard, dock left"); await airy(page, "dock left");
     await done();
   },
+  async "big turn: the arrow close to a turn"() {
+    const { ctx, page, shot, done } = await open(); let road; page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });
+    const near = () => page.evaluate(() => document.body.hasAttribute("data-near")), sign = () => page.locator("#strip").evaluate((e) => e.getBoundingClientRect().height);
+    let i = 0; const drive = async (most, stop) => { for (let n = 0; n < most && i < road.length && !await stop(); n++, i++) { await ctx.setGeolocation({ longitude: road[i][0], latitude: road[i][1], accuracy: 5 }); await wait(150); } };
+    await pick(page, "-7.2752, 112.6420"); await button(page, "Go").tap(); await page.locator("#turn").waitFor(); await button(page, "Music").tap(); await drive(200, near); assert.ok(await near(), "close to a turn");
+    await wait(400); assert.ok(await sign() > 250, "a sign, not a strip"); await shot("drive-big-music"); await button(page, "Phone").tap(); await wait(300); assert.ok(await sign() > 250); await page.setViewportSize({ width: 390, height: 844 }); await wait(600); await shot("drive-big-portrait"); await page.setViewportSize({ width: 844, height: 390 }); await wait(600);
+    await button(page, "Dashboard").tap(); await wait(1500); assert.ok(await near()); await shot("drive-big-dash"); assert.ok(await page.evaluate(() => [...document.querySelectorAll("#turn small .ico")].every((e) => e.getBoundingClientRect().width < 30)), "only the turn that comes now is large"); await fits(page, "dashboard close to a turn"); await carVisible(page, "close to a turn"); await button(page, "Music").tap();
+    await page.locator("#strip").tap(); await wait(900); assert.equal(await onPage(page), "drive", "a tap opens Maps"); await carVisible(page, "maps close to a turn"); await drive(200, async () => !await near()); assert.ok(!await near(), "small again after the turn"); await done();
+  },
   async "music: login, controls, trouble"() {
     await fake("reset");
     const { page, shot, done } = await open({ query: `?spotify=http://127.0.0.1:${FAKE}` });
@@ -542,6 +551,22 @@ const tests = {
     await page.reload(); await button(page, "Music").tap(); await key("Library").tap(); await key("Play Macet").waitFor(); await key("Now Playing").tap();
     await fake("expired"); await music.getByText("Log in to Spotify again").waitFor({ timeout: 15000 }); await button(page, "Log in").waitFor(); await shot("music-expired");
     await done();
+  },
+  async "lyrics: follow, jump, none, offline"() {
+    const own = FAKE + 20001, base = `http://127.0.0.1:${own}`; helpers.push(spawn("python3", [root + "e2e/fake_spotify.py", own], { stdio: "ignore" })); await wait(900);
+    const { page, shot, done } = await open({ query: `?spotify=${base}` }), mine = (p) => fetch(`${base}/test/${p}`).then((r) => r.json());
+    const music = page.locator("#music"), key = (n) => music.getByRole("button", { name: n, exact: true }), now = page.locator(".words .now"), text = () => now.textContent();
+    const middle = () => page.evaluate(() => { const b = document.querySelector(".words").getBoundingClientRect(), n = document.querySelector(".words .now").getBoundingClientRect(); return Math.abs(b.top + b.height / 2 - n.top - n.height / 2); });
+    await button(page, "Music").tap(); await page.getByLabel("Client ID").fill("test-client-1"); await button(page, "Log in").tap(); await music.getByText("Night Drive to Suramadu").waitFor();
+    assert.equal(await key("Lyrics").getAttribute("aria-pressed"), "false"); await key("Lyrics").tap(); await key("Lyrics").tap(); await wait(200); assert.equal(await key("Lyrics").getAttribute("aria-pressed"), "false"); await key("Lyrics").tap(); await now.waitFor(); await wait(900); await shot("music-lyrics"); await fits(page, "lyrics");
+    assert.ok(await middle() < 12, "the line being sung is in the middle"); const first = await text(); await page.waitForFunction((t) => document.querySelector(".words .now").textContent !== t, first, { timeout: 9000 });
+    await page.locator(".words").evaluate((b) => { b.dispatchEvent(new Event("wheel")); b.scrollTop += 700; }); await wait(1500); assert.ok(await middle() > 200, "a finger may read ahead"); await wait(3800); assert.ok(await middle() < 12, "and back to the song");
+    await page.locator(".words button").nth(20).evaluate((b) => b.click()); await wait(1500); assert.match(await text(), /^Line 100 /); assert.deepEqual((await mine("log")).filter((c) => c[1] === "/me/player/seek").at(-1)[2], { position_ms: "100000" });
+    await key("Pause").tap(); await wait(900); const held = await text(); await wait(5500); assert.equal(await text(), held, "paused words stand still"); await key("Play").tap();
+    await key("Library").tap(); await key("Now Playing").tap(); await now.waitFor(); await page.setViewportSize({ width: 390, height: 844 }); await wait(900); await shot("music-lyrics-portrait"); await fits(page, "lyrics portrait"); await page.setViewportSize({ width: 844, height: 390 });
+    await key("Next song").tap(); await music.getByText("No lyrics found for this song").waitFor(); await shot("music-lyrics-none"); await key("Next song").tap(); await music.getByText("Hujan turun lagi").waitFor();
+    await mine("lyricsdown"); await key("Next song").tap(); await music.getByText("No connection. Lyrics come").waitFor(); await fits(page, "lyrics offline"); await mine("ok"); await now.waitFor({ timeout: 12000 });
+    await key("Lyrics").tap(); await wait(300); assert.ok(!await page.locator(".words").isVisible()); assert.ok(await music.locator(".player > .art").isVisible()); await done();
   },
   async "library: everything of Spotify without its app"() {
     const own = FAKE + 20000, base = `http://127.0.0.1:${own}`; helpers.push(spawn("python3", [root + "e2e/fake_spotify.py", own], { stdio: "ignore" })); await wait(900);

@@ -1,4 +1,5 @@
 // Spotify through its Web API. Login is PKCE, so there is no secret in this page.
+import { ask, lineAt } from "./lyrics.js";
 import { clock } from "./nav.js";
 import { $, el, ico, setIcon, store, toast } from "./ui.js";
 
@@ -172,15 +173,63 @@ const keys = () => el(".keys", {},
 const art = () => el("img.art", { alt: "", draggable: false, referrerPolicy: "no-referrer" });
 const wake = () => el("a.big.wake", { href: "https://open.spotify.com", target: "_blank", rel: "noopener", style: "display:grid;place-items:center;text-decoration:none" }, "Open Spotify");
 
+// The words in place of the cover. The line being sung is bright and stays in the middle.
+let singing = false, words = null, song = "", movedAt = 0, asked = 0;
+const canSing = () => !!s.track && !s.track.uri?.startsWith("spotify:episode:");
+const sing = () => { singing = !singing; movedAt = 0; $("#music .words").aim = null; render(); follow(); };
+const moved = () => { movedAt = Date.now(); };
+const wordBox = () => el(".words.scroll", { ontouchmove: moved, onwheel: moved });
+
+function showWords() {
+  const box = $("#music .words"), on = singing && canSing();
+  if (!box) return;
+  $("#music").classList.toggle("singing", on);
+  if (!on) return;
+  const now = `${s.track.title}|${s.track.artist}|${Math.round(s.track.duration)}`;
+  // A list that was just built is empty, also for the same song.
+  if (now === song && box.childElementCount) return;
+  song = now;
+  loadWords(box, now);
+}
+async function loadWords(box, mine) {
+  const turn = ++asked;
+  words = null; movedAt = 0;
+  box.replaceChildren(el("p.note", {}, "Loading"));
+  const found = await ask(s.track, test || undefined);
+  if (turn !== asked || mine !== song) return;
+  if (found.note) {
+    box.replaceChildren(el("p.note", {}, found.note));
+    if (found.again) setTimeout(() => { if (turn === asked && singing) loadWords(box, mine); }, 8000);
+    return;
+  }
+  words = found;
+  box.replaceChildren(...(found.lines.length ? found.lines.map((l) => el("button", { onclick: () => jump(l.at) }, l.text || "\u266a")) : [el("p.plain", {}, found.plain)]), el("small", {}, "Lyrics from LRCLIB"));
+  box.scrollTop = 0;
+  follow();
+}
+const jump = (at) => { hold(at); movedAt = 0; follow(); run(() => send("PUT", "/me/player/seek", { position_ms: Math.round(at * 1000) })); };
+function follow() {
+  const box = $("#music .words");
+  if (document.hidden || !words?.lines.length || !box) return;
+  // A hidden box forgets how far it was scrolled.
+  if (!box.checkVisibility()) { box.aim = null; return; }
+  const at = lineAt(words.lines, position() + 0.2), old = $(".now", box), line = at < 0 ? null : box.children[at];
+  if (old !== line) { old?.classList.remove("now"); old?.removeAttribute("aria-current"); line?.classList.add("now"); line?.setAttribute("aria-current", "true"); }
+  // A finger may read ahead. Four seconds later the words come back to the song.
+  if (Date.now() - movedAt < 4000) return;
+  const aim = line ? line.offsetTop + line.offsetHeight / 2 - box.clientHeight / 2 : 0;
+  if (box.aim !== aim || movedAt) { box.aim = aim; movedAt = 0; box.scrollTo({ top: aim, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+}
+
 function build() {
   $("#playing").replaceChildren(
     el("button.open", { onclick: () => openMusic(), ariaLabel: "Open music" }, art(), el("div", {}, el("b.title"), el("small.sub"))), library.heart(), el("i.line"), keys(), wake());
   if (!loggedIn()) return buildSetup();
   $("#music").replaceChildren(
-    el(".player", {}, art(), el("div", {},
+    el(".player", {}, art(), wordBox(), el(".side", {},
       el(".row", {}, el("div", {}, el("h2.title.one"), el("div.sub.one.dim")), library.heart()),
       el("button.soft.move", { onclick: moveHere }), el("p.why"), el(".bar", {}, el("span"), el("i"), el("span")), keys(), wake(),
-      el(".extras", {}, el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle")), el("button.round", { ariaLabel: "Library", onclick: () => library.open() }, ico("list"))))),
+      el(".extras", {}, el("button.round.shuffle", { ariaLabel: "Shuffle", onclick: shuffle }, ico("shuffle")), el("button.round.sing", { ariaLabel: "Lyrics", onclick: sing }, ico("quote")), el("button.round", { ariaLabel: "Library", onclick: () => library.open() }, ico("list"))))),
     library.page());
 }
 
@@ -226,11 +275,13 @@ function render() {
     set(".keys", (e) => (e.hidden = !loggedIn() || s.problem === "asleep"));
     set(".wake", (e) => (e.hidden = !loggedIn() || s.problem !== "asleep"));
     set(".shuffle", (e) => { e.classList.toggle("on", s.shuffle); e.setAttribute("aria-pressed", s.shuffle); });
+    set(".sing", (e) => { e.hidden = !canSing(); e.classList.toggle("on", singing); e.setAttribute("aria-pressed", singing); });
     set(".why", (e) => { const here = trouble && !!e.closest(".library") === browsing(); e.textContent = here ? trouble : ""; e.hidden = !here; });
     set(".move", (e) => { e.textContent = `Playing on ${s.elsewhere}. Move to this phone`; e.hidden = !s.elsewhere || !!s.problem; });
     set(".bar", (e) => (e.hidden = !s.track || !!s.problem || !!s.elsewhere));
   }
   library.show();
+  showWords();
   tick();
 }
 function tick() {
@@ -250,6 +301,7 @@ export async function startMusic(open, lists) {
   if (await finishLogin()) { build(); render(); open(); }
   document.addEventListener("visibilitychange", poll);
   setInterval(tick, 1000);
+  setInterval(follow, 200);
   poll();
 }
 export const canSkip = () => loggedIn() && s.problem !== "asleep";
