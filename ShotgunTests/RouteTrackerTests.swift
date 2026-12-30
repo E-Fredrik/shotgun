@@ -27,6 +27,31 @@ private func lShape() -> RouteTracker {
     #expect(p.remaining < 12)
 }
 
+/// Like MapKit answers: an empty step first, and each step names the turn at the end of its own road.
+@Test func `each turn of MapKit is shown before that turn, not after it`() {
+    let north = [at(0, 0), at(0, 60)], east = [at(0, 60), at(160, 60)], up = [at(160, 60), at(160, 260)], west = [at(160, 260), at(0, 260)]
+    var r = RouteTracker(pieces: RouteTracker.pieces(mapKit: [("", [at(0, 0)]), ("Turn right onto Jalan A", north), ("Turn left onto Jalan B", east), ("Turn left onto Jalan C", up), ("The destination is on your left", west)]))!
+    var p = r.update(at(0, 10))
+    #expect(r.steps[p.step].instruction == "Turn right onto Jalan A" && abs(p.toStep - 50) < 2)
+    #expect(r.steps.indices.map { r.symbol(for: $0, driveOnLeft: true) } == ["arrow.turn.up.right", "arrow.turn.up.left", "arrow.turn.up.left", "flag.checkered"])
+    p = r.update(at(40, 60))
+    #expect(r.steps[p.step].instruction == "Turn left onto Jalan B" && abs(p.toStep - 120) < 2 && r.road == "Jalan A")
+    for n in stride(from: 80.0, through: 160, by: 20) { _ = r.update(at(n, 60)) }
+    for n in stride(from: 80.0, through: 260, by: 20) { _ = r.update(at(160, n)) }
+    p = r.update(at(100, 260))
+    #expect(r.steps[p.step].instruction == "The destination is on your left" && abs(p.toStep - 100) < 2)
+}
+
+@Test func `MapKit steps with a stop end at the stop, and empty answers are refused`() {
+    let one = RouteTracker.pieces(mapKit: [("", [at(0, 0)]), ("Turn right", [at(0, 0), at(0, 300)]), ("Arrive at the destination", [at(0, 300), at(200, 300)])])
+    let two = RouteTracker.pieces(mapKit: [("", [at(200, 300)]), ("Turn left", [at(200, 300), at(400, 300)]), ("The destination is on your right", [at(400, 300), at(400, 500)])])
+    let r = RouteTracker(legs: [one, two], stops: ["Bakso Jalil"])!
+    #expect(r.steps.map(\.instruction) == ["Turn right", "Arrive at Bakso Jalil", "Turn left", "The destination is on your right"])
+    #expect(zip(r.steps.map(\.start), [300, 500, 700, 900]).allSatisfy { abs($0 - $1) < 2 })
+    #expect(RouteTracker(pieces: RouteTracker.pieces(mapKit: [])) == nil)
+    #expect(RouteTracker(pieces: RouteTracker.pieces(mapKit: [("", [])])) == nil)
+}
+
 @Test func `leaving the road shows as off route`() {
     var r = lShape()
     _ = r.update(at(0, 300))

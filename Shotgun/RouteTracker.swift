@@ -52,6 +52,13 @@ nonisolated struct RouteTracker {
     private var travel: Double?
     var length: Double { cumulative.last ?? 0 }
 
+    /// MapKit's step names the turn at the end of its own road ("Turn left" with 159 m: drive 159 m, then turn). Here an instruction
+    /// stands before the road that follows it, so each one moves on by one step. Without that every card shows the turn after the real one.
+    static func pieces(mapKit steps: [(instruction: String, points: [CLLocationCoordinate2D])]) -> [Piece] {
+        guard let end = steps.last(where: { !$0.points.isEmpty })?.points.last else { return [] }
+        return zip([""] + steps.map(\.instruction), steps.map(\.points) + [[end]]).map { Piece(instruction: $0, points: $1) }
+    }
+
     init?(steps: [(instruction: String, points: [CLLocationCoordinate2D])]) {
         self.init(pieces: steps.map { Piece(instruction: $0.instruction, points: $0.points) })
     }

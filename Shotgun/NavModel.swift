@@ -259,7 +259,7 @@ import UIKit
     }
 
     private static func tracker(for journey: Journey, stops: [Place]) -> RouteTracker? {
-        RouteTracker(legs: journey.legs.map { $0.steps.map { .init(instruction: $0.instructions, points: $0.polyline.coordinates) } }, stops: stops.map(\.name))
+        RouteTracker(legs: journey.legs.map { RouteTracker.pieces(mapKit: $0.steps.map { ($0.instructions, $0.polyline.coordinates) }) }, stops: stops.map(\.name))
     }
 
     /// The line of the chosen route.
