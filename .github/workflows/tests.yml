@@ -63,7 +63,8 @@ jobs:
           m = pathlib.Path("raw/manifest.json")
           for t in json.loads(m.read_text()) if m.exists() else []:
               for a in t["attachments"]:
-                  shutil.copy(f"raw/{a['exportedFileName']}", "pictures/" + a["suggestedHumanReadableName"].rsplit("_", 2)[0] + ".png")
+                  name = a["suggestedHumanReadableName"].rsplit("_", 2)[0]
+                  if name.replace("-", "").isalnum(): shutil.copy(f"raw/{a['exportedFileName']}", f"pictures/{name}.png")
           P
       - uses: actions/upload-artifact@v4
         if: always()

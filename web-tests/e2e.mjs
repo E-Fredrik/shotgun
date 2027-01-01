@@ -38,7 +38,7 @@ async function open({ landscape = true, query = "", permissions = ["geolocation"
   page.on("console", (m) => m.type() === "error" && !/Failed to load resource|WebGL|status of 4|AJAXError/.test(m.text()) && errors.push(m.text()));
   page.setDefaultTimeout(20000);
   // `npm run live`: accounts and friends on this computer, not on the real server.
-  if (LOCAL) for (const [host, to] of Object.entries(LOCAL)) await page.route(`https://${host}/**`, async (r) => { const q = r.request(); if (q.method() === "OPTIONS") return r.fulfill({ status: 200, headers: CORS }); const a = await fetch(q.url().replace(`https://${host}`, to), { method: q.method(), headers: Object.fromEntries(["authorization", "content-type"].filter((h) => q.headers()[h]).map((h) => [h, q.headers()[h]])), body: q.postData() ?? undefined }).catch(() => null); return a ? r.fulfill({ status: a.status, headers: { ...CORS, "content-type": "application/json" }, body: await a.text() }) : r.abort(); });
+  if (LOCAL) for (const [host, to] of Object.entries(LOCAL)) await page.route(`https://${host}/**`, async (r) => { const q = r.request(); if (q.method() === "OPTIONS") return r.fulfill({ status: 200, headers: CORS }); if (!await page.evaluate(() => navigator.onLine)) return r.abort(); const a = await fetch(q.url().replace(`https://${host}`, to), { method: q.method(), headers: Object.fromEntries(["authorization", "content-type"].filter((h) => q.headers()[h]).map((h) => [h, q.headers()[h]])), body: q.postData() ?? undefined }).catch(() => null); return a ? r.fulfill({ status: a.status, headers: { ...CORS, "content-type": "application/json" }, body: await a.text() }) : r.abort(); });
   // The room an iPhone 13 keeps free for the notch and the home bar. Playwright's WebKit reports none.
   await page.addInitScript(() => document.addEventListener("DOMContentLoaded", () => document.head.append(Object.assign(document.createElement("style"), { textContent: "@media (orientation:landscape){:root{--l:47px;--r:47px;--b:21px}} @media (orientation:portrait){:root{--t:47px;--b:34px}}" }))));
   // After a reload this engine gives no more positions, so what was saved has to be there from the start.
@@ -487,7 +487,7 @@ const tests = {
     assert.equal(await page.locator("#side [data-go]").count(), 0); await shot("sidebar-without"); await page.reload(); assert.equal(await page.locator("#side [data-go]").count(), 0, "gone after a restart");
     await button(page, "All apps").tap(); await still(); await page.locator("#apps").getByRole("button", { name: "Phone" }).tap(); assert.equal(await on(), "calls"); await button(page, "Dashboard").tap();
     await apps(); await edit("Maps", "Music", "Phone"); await button(page, "Close").tap(); assert.equal(await page.locator("#side [data-go]").count(), 3); await button(page, "Dashboard").tap(); await still();
-    await allApps(page); await page.locator("#apps").getByRole("button", { name: "Settings" }).tap(); await page.getByRole("button", { name: /Edit sidebar/ }).tap(); await row("Waze").tap(); await button(page, "Close").tap(); assert.equal(await extra.count(), 3);
+    await apps(); await edit("Waze"); await button(page, "Close").tap(); assert.equal(await extra.count(), 3);
     await done();
   },
   async "calls and settings"() {
