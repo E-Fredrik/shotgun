@@ -75,12 +75,9 @@ private struct DriveNow: View {
 private struct Ranks: View {
     @Environment(Friends.self) private var friends
     @State private var by = Season.Order.points
-    @State private var code = ""
     @State private var name = ""
-    @State private var car = ""
-    @State private var leaving = false
     var body: some View {
-        let season = friends.season, tier = DriveScore.tier(season.points)
+        let season = friends.sum?.month == friends.season.month ? friends.sum! : friends.season, tier = DriveScore.tier(season.points)
         List {
             Section {
                 HStack(spacing: 14) {
@@ -92,20 +89,12 @@ private struct Ranks: View {
                 }
             } footer: { Text("Ten points for each kilometre at a score of 100. Hard braking, hard acceleration and driving above your limit lower the score. Days left in this season: \(DriveScore.daysLeft(.now)).") }
             if let note = friends.note { Text(note).font(.system(size: 17, weight: .semibold)) }
-            if let me = friends.me { board(me, season); people(me) } else { join }
+            if friends.joined, let me = friends.me { board(me, season); people(me) } else { Door() }
         }
         .task { await friends.refresh() }.refreshable { await friends.refresh() }
         .overlay { if friends.busy { ProgressView().controlSize(.large) } }
-        .confirmationDialog("Leave the ranking?", isPresented: $leaving, titleVisibility: .visible) { Button("Leave and delete my data", role: .destructive) { Task { await friends.leave() } } } message: { Text("Your friends no longer see you. Your trips stay on this iPhone.") }
     }
 
-    private var join: some View {
-        Section {
-            TextField("Your name", text: $name).textInputAutocapitalization(.words)
-            TextField("Your car, if you like", text: $car)
-            Button("Join") { let n = clean(name, 24), c = clean(car, 30); Task { await friends.join(name: n, car: c) } }.disabled(clean(name, 24).isEmpty || friends.busy)
-        } header: { Text("Drive with friends") } footer: { Text("Free, without an account. Only friends you accept see your name, car, and this month's kilometres, trips, score and points. Never where you drive. It is kept on Google's Firebase, and Leave deletes it.") }
-    }
     @ViewBuilder private func board(_ me: Friends.Me, _ season: Season) -> some View {
         let all = Racer.board(friends.others + [Racer(id: me.uid, name: me.name, car: me.car, season: season)], by: by, month: season.month)
         Section {
@@ -132,18 +121,18 @@ private struct Ranks: View {
         }
         Section("Add a friend") {
             HStack {
-                TextField("Their code", text: $code).textInputAutocapitalization(.characters).autocorrectionDisabled().font(.system(size: 19, weight: .semibold, design: .monospaced))
-                Button("Add") { let text = code; Task { await friends.invite(text); code = "" } }.buttonStyle(.borderedProminent).disabled(DriveScore.readCode(code) == nil || friends.busy)
+                TextField("Their username", text: $name).textInputAutocapitalization(.never).autocorrectionDisabled()
+                Button("Add") { let text = name; name = ""; Task { await friends.invite(text) } }.buttonStyle(.borderedProminent).disabled(Username.inLink(name).isEmpty || friends.busy)
             }
-            HStack {
-                VStack(alignment: .leading) { Text("Your code").font(.system(size: 14)).foregroundStyle(.secondary); Text(me.code.prefix(4) + "-" + me.code.suffix(4)).font(.system(size: 24, weight: .bold, design: .monospaced)).textSelection(.enabled) }
-                Spacer()
-                ShareLink(item: "Drive against me on Shotgun: https://e-fredrik.github.io/shotgun/?friend=\(me.code)") { Label("Send", systemImage: "square.and.arrow.up") }.buttonStyle(.bordered)
-            }
+            ShareLink(item: "Drive against me on Shotgun. I am \(me.name): https://e-fredrik.github.io/shotgun/?friend=\(me.name)") { Label("Send my link", systemImage: "square.and.arrow.up") }
         }
-        Section { Button("Leave the ranking", role: .destructive) { leaving = true } }
+        Section {
+            if !me.verified {
+                VStack(alignment: .leading, spacing: 6) { Text("Confirm your email").font(.system(size: 18, weight: .semibold)); Text("A link was sent to \(me.email). Look in the spam folder too.").font(.system(size: 14)).foregroundStyle(.secondary); Button("I did, or send it again") { Task { await friends.checkEmail() } }.buttonStyle(.bordered) }
+            }
+            NavigationLink("Account") { AccountPage() }
+        }
     }
-    private func clean(_ text: String, _ most: Int) -> String { String(text.trimmingCharacters(in: .whitespacesAndNewlines).prefix(most)) }
 }
 
 private struct LastTrips: View {

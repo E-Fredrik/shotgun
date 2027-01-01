@@ -1,3 +1,5 @@
+import { leaked, nameTrouble, tidyName } from "./password.js";
+
 // TripRank: a score for every drive, a season every month, and friends. The top half is pure and mirrors DriveScore.swift: change both.
 
 /** One drive. brakes, bolts: hard braking and hard acceleration. fast: metres above the limit. */
@@ -48,42 +50,50 @@ export function season(trips, now) {
 export function board(players, by, month) {
   return players.map((p) => (p.month === month ? p : { ...p, month, metres: 0, trips: 0, score: 0, points: 0 })).sort((a, b) => b[by] - a[by] || b.points - a.points || a.name.localeCompare(b.name));
 }
-export const LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-export const newCode = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (n) => LETTERS[n % 32]).join("");
-/** What a person types or pastes, also a whole link. */
-export function readCode(text) {
-  const from = /[?&#]friend=([A-Za-z0-9-]+)/.exec(text)?.[1] ?? text, code = from.toUpperCase().replace(/[^A-Z0-9]/g, "");
-  return /^[A-HJ-NP-Z2-9]{8}$/.test(code) ? code : null;
+/** Phone and browser each count their own drives. Together they are one driver. */
+export function total(seasons, month) {
+  const all = seasons.filter((s) => s.month === month), add = (k) => all.reduce((n, s) => n + s[k], 0), metres = add("metres");
+  return { month, metres, trips: add("trips"), score: metres ? Math.round(all.reduce((n, s) => n + s.score * s.metres, 0) / metres) : 0, points: add("points") };
 }
+/** A username that was typed, or the one in a link. */
+export const readFriend = (text) => tidyName(/[?&#]friend=([A-Za-z0-9_]+)/.exec(text)?.[1] ?? text);
 
-// ---------- Friends, on Firebase through its web addresses ----------
+// ---------- Account and friends, on Firebase through its web addresses ----------
 // These two name the project. They are no secrets: what is allowed stands in firebase/firestore.rules.
 export const PROJECT = "shotgun-drive-4ce049", KEY = "AIzaSyAYph6bY_niB7EzHObl_NubVBnYpW8eIME";
 const plain = (f = {}) => Object.fromEntries(Object.entries(f).map(([k, v]) => [k, v.integerValue != null ? Number(v.integerValue) : v.doubleValue ?? v.stringValue ?? ""]));
 const wrap = (o) => ({ fields: Object.fromEntries(Object.entries(o).map(([k, v]) => [k, typeof v === "number" ? { integerValue: String(v) } : { stringValue: v }])) });
 const last = (d) => d.name.split("/").at(-1);
 
-export class Friends {
-  /** keep: { get(), set(login or null) } saves the login. */
-  constructor(keep, fetcher = (...a) => fetch(...a)) { this.keep = keep; this.fetch = fetcher; this.token = null; this.root = `projects/${PROJECT}/databases/(default)/documents`; }
-  get joined() { return !!this.keep.get()?.code; }
-  get uid() { return this.keep.get()?.uid; }
 
+export class Friends {
+  /** keep: { get(), set(login or null) } saves the login: uid, refresh, email, verified, and name and car once there is a username. Never the password. */
+  constructor(keep, device, fetcher = (...a) => fetch(...a)) { this.keep = keep; this.device = device; this.fetch = fetcher; this.token = null; this.root = `projects/${PROJECT}/databases/(default)/documents`; }
+  get me() { return this.keep.get(); }
+  get uid() { return this.me?.uid; }
+  /** Logged in and with a username. */
+  get joined() { return !!this.me?.name; }
+
+  // ----- Requests
   async ask(url, options = {}) {
-    const r = await this.fetch(url, { ...options, signal: AbortSignal.timeout(15000), referrerPolicy: "strict-origin-when-cross-origin" }).catch(() => { throw new Error("offline"); });
+    const r = await this.fetch(url, { ...options, signal: AbortSignal.timeout(15000), referrerPolicy: "strict-origin-when-cross-origin" }).catch(() => { throw Object.assign(new Error("offline"), { code: "offline" }); });
     const json = await r.json().catch(() => ({}));
-    if (!r.ok) throw Object.assign(new Error(json.error?.status ?? json.error?.message ?? "failed"), { status: r.status });
-    return json;
+    if (r.ok) return json;
+    const code = /^[A-Z_]+/.exec(json.error?.message ?? "")?.[0];
+    throw Object.assign(new Error(json.error?.message ?? "failed"), { status: r.status, code: code?.includes("_") ? code : json.error?.status });
   }
+  id(action, body) { return this.ask(`https://identitytoolkit.googleapis.com/v1/accounts:${action}?key=${KEY}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }
+  keepLogin(t, more = {}) { this.token = { id: t.idToken, until: Date.now() + (t.expiresIn - 60) * 1000 }; this.keep.set({ ...this.me, uid: t.localId, refresh: t.refreshToken, ...more }); }
   async signedIn() {
     if (this.token?.until > Date.now()) return this.token.id;
-    const old = this.keep.get();
-    if (old?.refresh) {
-      const t = await this.ask(`https://securetoken.googleapis.com/v1/token?key=${KEY}`, { method: "POST", body: new URLSearchParams({ grant_type: "refresh_token", refresh_token: old.refresh }) });
-      this.token = { id: t.id_token, until: Date.now() + (t.expires_in - 60) * 1000 }; this.keep.set({ ...old, refresh: t.refresh_token });
-    } else {
-      const t = await this.ask(`https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=${KEY}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: '{"returnSecureToken":true}' });
-      this.token = { id: t.idToken, until: Date.now() + (t.expiresIn - 60) * 1000 }; this.keep.set({ uid: t.localId, refresh: t.refreshToken });
+    if (!this.me?.refresh) throw Object.assign(new Error("logged out"), { code: "LOGGED_OUT" });
+    try {
+      const t = await this.ask(`https://securetoken.googleapis.com/v1/token?key=${KEY}`, { method: "POST", body: new URLSearchParams({ grant_type: "refresh_token", refresh_token: this.me.refresh }) });
+      this.token = { id: t.id_token, until: Date.now() + (t.expires_in - 60) * 1000 }; this.keep.set({ ...this.me, refresh: t.refresh_token });
+    } catch (e) {
+      // The password was changed on another phone, or the account is gone.
+      if (e.status !== 400) throw e;
+      this.logOut(); throw Object.assign(new Error("logged out"), { code: "LOGGED_OUT" });
     }
     return this.token.id;
   }
@@ -93,26 +103,78 @@ export class Friends {
   }
   commit(...writes) { return this.docs(":commit", { method: "POST", body: JSON.stringify({ writes }) }); }
   name(path) { return `${this.root}/${path}`; }
+  list(box) { return this.docs(`/players/${this.uid}/${box}?pageSize=100`).then((r) => r.documents ?? []); }
 
-  async join(profile, now) {
-    await this.signedIn();
-    for (let n = 0; ; n++) {
-      const code = newCode();
-      try {
-        await this.commit({ update: { name: this.name(`codes/${code}`), ...wrap({ uid: this.uid }) }, currentDocument: { exists: false } }, { update: { name: this.name(`players/${this.uid}`), ...wrap({ ...profile, code, ...now }) } });
-        this.keep.set({ ...this.keep.get(), code, ...profile });
-        return;
-      } catch (e) { if (n >= 2 || e.status !== 409) throw e; }
-    }
+  // ----- Account
+  /** Works before there is an account. */
+  async isFree(name) {
+    try { const d = await this.ask(`https://firestore.googleapis.com/v1/${this.root}/usernames/${name}?key=${KEY}`); return plain(d.fields).uid === this.uid; }
+    catch (e) { if (e.status === 404) return true; throw e; }
   }
-  publish(now) { const { code, name, car } = this.keep.get(); return this.commit({ update: { name: this.name(`players/${this.uid}`), ...wrap({ name, car, code, ...now }) } }); }
+  async register({ name, car, email, password }, now) {
+    if (nameTrouble(name)) throw Object.assign(new Error("name"), { code: "BAD_NAME" });
+    if (!await this.isFree(name)) throw Object.assign(new Error("taken"), { code: "NAME_TAKEN" });
+    if (await leaked(password)) throw Object.assign(new Error("leaked"), { code: "LEAKED" });
+    this.keepLogin(await this.id("signUp", { email, password, returnSecureToken: true }), { email, verified: false });
+    this.sendCheck().catch(() => {});
+    await this.claim(name, car, now);
+  }
+  /** Takes a username, the first one or another one. Both sides change in one step, or nothing does. */
+  async claim(name, car, now) {
+    const old = this.me.name, writes = [{ update: { name: this.name(`players/${this.uid}`), ...wrap({ name, car, ...now }) } }];
+    if (name !== old) writes.unshift({ update: { name: this.name(`usernames/${name}`), ...wrap({ uid: this.uid }) }, currentDocument: { exists: false } });
+    if (old && name !== old) writes.push({ delete: this.name(`usernames/${old}`) });
+    await this.commit(...writes).catch((e) => { throw e.status === 409 ? Object.assign(e, { code: "NAME_TAKEN" }) : e; });
+    this.keep.set({ ...this.me, name, car });
+  }
+  async logIn(email, password) {
+    const t = await this.id("signInWithPassword", { email, password, returnSecureToken: true });
+    this.keep.set(null); this.keepLogin(t, { email: t.email });
+    await this.look();
+    const p = await this.docs(`/players/${this.uid}`).then((d) => plain(d.fields), (e) => { if (e.status === 404) return null; throw e; });
+    if (p) this.keep.set({ ...this.me, name: p.name, car: p.car });
+  }
+  /** Whether the email is confirmed by now. */
+  async look() { const u = (await this.id("lookup", { idToken: await this.signedIn() })).users?.[0]; if (u) this.keep.set({ ...this.me, email: u.email, verified: !!u.emailVerified }); }
+  async sendCheck() { await this.id("sendOobCode", { requestType: "VERIFY_EMAIL", idToken: await this.signedIn() }); }
+  /** Says nothing about whether the email has an account. */
+  async forgot(email) { await this.id("sendOobCode", { requestType: "PASSWORD_RESET", email }).catch((e) => { if (e.code !== "EMAIL_NOT_FOUND") throw e; }); }
+  /** Anybody can hold an unlocked phone, so what matters asks for the password again. */
+  async prove(password) { this.keepLogin(await this.id("signInWithPassword", { email: this.me.email, password, returnSecureToken: true })); return this.token.id; }
+  /** Firebase logs all other phones and browsers out. */
+  async changePassword(old, password) {
+    if (await leaked(password)) throw Object.assign(new Error("leaked"), { code: "LEAKED" });
+    this.keepLogin(await this.id("update", { idToken: await this.prove(old), password, returnSecureToken: true }));
+  }
+  /** The email only changes when the link in the new mailbox is opened. */
+  async changeEmail(password, email) { await this.id("sendOobCode", { requestType: "VERIFY_AND_CHANGE_EMAIL", idToken: await this.prove(password), newEmail: email }); }
+  logOut() { this.keep.set(null); this.token = null; }
+  /** Everything on the server, then the account itself. */
+  async deleteAccount(password) {
+    await this.prove(password);
+    const [friends, requests, devices] = await Promise.all(["friends", "requests", "devices"].map((box) => this.list(box))), own = (box) => (d) => ({ delete: this.name(`players/${this.uid}/${box}/${last(d)}`) });
+    await this.commit(...friends.flatMap((d) => [own("friends")(d), { delete: this.name(`players/${last(d)}/friends/${this.uid}`) }]), ...requests.map(own("requests")), ...devices.map(own("devices")),
+      ...(this.me.name ? [{ delete: this.name(`usernames/${this.me.name}`) }, { delete: this.name(`players/${this.uid}`) }] : []));
+    await this.id("delete", { idToken: this.token.id });
+    this.logOut();
+  }
+
+  // ----- Friends
+  /** Sends what this device counted and returns the sum of all devices. */
+  async publish(now) {
+    await this.commit({ update: { name: this.name(`players/${this.uid}/devices/${this.device}`), ...wrap(now) } });
+    const sum = total((await this.list("devices")).map((d) => plain(d.fields)), now.month), { name, car } = this.me;
+    await this.commit({ update: { name: this.name(`players/${this.uid}`), ...wrap({ name, car, ...sum }) } });
+    return sum;
+  }
   /** Returns "self", "unknown" or "sent". */
-  async invite(code) {
-    const owner = await this.docs(`/codes/${code}`).catch((e) => { if (e.status === 404) return null; throw e; });
+  async invite(name) {
+    if (nameTrouble(name)) return "unknown";
+    const owner = await this.docs(`/usernames/${name}`).catch((e) => { if (e.status === 404) return null; throw e; });
     if (!owner) return "unknown";
     const uid = plain(owner.fields).uid;
     if (uid === this.uid) return "self";
-    await this.commit({ update: { name: this.name(`players/${uid}/requests/${this.uid}`), ...wrap({ name: this.keep.get().name }) } });
+    await this.commit({ update: { name: this.name(`players/${uid}/requests/${this.uid}`), ...wrap({ name: this.me.name }) } });
     return "sent";
   }
   accept(uid) {
@@ -122,18 +184,19 @@ export class Friends {
   remove(uid) { return this.commit({ delete: this.name(`players/${this.uid}/friends/${uid}`) }, { delete: this.name(`players/${uid}/friends/${this.uid}`) }); }
   async load() {
     await this.signedIn();
-    const [friends, requests] = await Promise.all(["friends", "requests"].map((box) => this.docs(`/players/${this.uid}/${box}?pageSize=100`).then((r) => r.documents ?? [])));
+    const [friends, requests] = await Promise.all([this.list("friends"), this.list("requests")]);
     // Somebody who left is still in the list, but can not be read any more.
     const players = await Promise.all(friends.map((d) => this.docs(`/players/${last(d)}`).then((p) => ({ uid: last(p), ...plain(p.fields) }), (e) => { if (e.status === 403 || e.status === 404) return null; throw e; })));
     return { players: players.filter(Boolean), requests: requests.map((d) => ({ uid: last(d), ...plain(d.fields) })) };
   }
-  /** Takes everything off the server. */
-  async leave() {
-    const { code } = this.keep.get() ?? {};
-    if (!code) return;
-    const [friends, requests] = await Promise.all(["friends", "requests"].map((box) => this.docs(`/players/${this.uid}/${box}?pageSize=100`).then((r) => r.documents ?? [])));
-    await this.commit({ delete: this.name(`codes/${code}`) }, { delete: this.name(`players/${this.uid}`) },
-      ...friends.flatMap((d) => [{ delete: this.name(`players/${this.uid}/friends/${last(d)}`) }, { delete: this.name(`players/${last(d)}/friends/${this.uid}`) }]), ...requests.map((d) => ({ delete: this.name(`players/${this.uid}/requests/${last(d)}`) })));
-    this.keep.set(null); this.token = null;
-  }
+}
+
+/** What went wrong, in words. Never says whether it was the email or the password. */
+export function explain(e) {
+  const text = { offline: "No connection. Try again", NAME_TAKEN: "This username is taken", BAD_NAME: "This username does not work", LEAKED: "This password is in a known data leak. Pick another one",
+    EMAIL_EXISTS: "This email has an account already. Log in, or reset the password", INVALID_EMAIL: "This is not an email address", INVALID_NEW_EMAIL: "This is not an email address", MISSING_PASSWORD: "Type your password",
+    INVALID_LOGIN_CREDENTIALS: "Email or password is wrong", INVALID_PASSWORD: "Email or password is wrong", EMAIL_NOT_FOUND: "Email or password is wrong", USER_DISABLED: "This account is turned off",
+    TOO_MANY_ATTEMPTS_TRY_LATER: "Too many tries. Wait a few minutes", QUOTA_EXCEEDED: "Too many mails today. Try again tomorrow", RESOURCE_EXHAUSTED: "Too many requests today. Try again tomorrow",
+    PASSWORD_DOES_NOT_MEET_REQUIREMENTS: "This password is too short or too long", WEAK_PASSWORD: "This password is too short", LOGGED_OUT: "You were logged out. Log in again" }[e.code];
+  return text ?? "The server did not accept that";
 }

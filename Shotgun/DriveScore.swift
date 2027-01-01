@@ -17,14 +17,6 @@ nonisolated enum DriveScore {
     static func month(_ date: Date, _ calendar: Calendar = .current) -> String { String(format: "%04d-%02d", calendar.component(.year, from: date), calendar.component(.month, from: date)) }
     static func daysLeft(_ now: Date, _ calendar: Calendar = .current) -> Int { (calendar.range(of: .day, in: .month, for: now)?.count ?? 30) - calendar.component(.day, from: now) }
 
-    static let letters = Array("ABCDEFGHJKLMNPQRSTUVWXYZ23456789")
-    static func newCode() -> String { String((0..<8).map { _ in letters.randomElement()! }) }
-    /// What a person types or pastes, also a whole link.
-    static func readCode(_ text: String) -> String? {
-        let from = text.firstMatch(of: /[?&#]friend=([A-Za-z0-9-]+)/).map { String($0.1) } ?? text
-        let code = from.uppercased().filter { $0.isASCII && ($0.isLetter || $0.isNumber) }
-        return code.count == 8 && code.allSatisfy(letters.contains) ? code : nil
-    }
 }
 
 /// One driver this month. This is all that friends see: nothing about places.
@@ -35,6 +27,11 @@ nonisolated struct Season: Codable, Equatable {
     static func of(_ all: [Trip], at now: Date, _ calendar: Calendar = .current) -> Season {
         let month = DriveScore.month(now, calendar), mine = all.filter { DriveScore.month($0.start, calendar) == month && $0.metres >= 300 }, metres = mine.reduce(0) { $0 + $1.metres }
         return Season(month: month, metres: Int(metres.rounded()), trips: mine.count, score: metres > 0 ? Int((mine.reduce(0) { $0 + Double($1.score) * $1.metres } / metres).rounded()) : 0, points: mine.reduce(0) { $0 + $1.points })
+    }
+    /// Phone and browser each count their own drives. Together they are one driver.
+    static func total(_ all: [Season], month: String) -> Season {
+        let now = all.filter { $0.month == month }, metres = now.reduce(0) { $0 + $1.metres }
+        return Season(month: month, metres: metres, trips: now.reduce(0) { $0 + $1.trips }, score: metres > 0 ? Int((Double(now.reduce(0) { $0 + $1.score * $1.metres }) / Double(metres)).rounded()) : 0, points: now.reduce(0) { $0 + $1.points })
     }
     func value(_ by: Order) -> Int { switch by { case .points: points; case .metres: metres; case .trips: trips; case .score: score } }
     func text(_ by: Order) -> String { switch by { case .points: "\(points) pts"; case .metres: Format.distance(Double(metres)); case .trips: trips == 1 ? "1 trip" : "\(trips) trips"; case .score: "\(score)" } }

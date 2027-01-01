@@ -1,14 +1,19 @@
 // The TripRank page: the drive now, the season with friends, the last trips, speed cameras.
 import { bearing, distance, duration, metres } from "./nav.js";
-import { Friends, Recorder, TIERS, board, daysLeft, points, readCode, score, season, tier } from "./triprank.js";
+import { allowed, isEmail, nameTrouble, strength, tidyName } from "./password.js";
+import { Friends, Recorder, TIERS, board, daysLeft, explain, points, readFriend, score, season, tier } from "./triprank.js";
 import { $, el, ico, round, store, toast } from "./ui.js";
 
 const trips = () => store.get("trips", []);
-const friends = new Friends({ get: () => store.get("rank"), set: (v) => store.set("rank", v) });
+const device = store.get("device") ?? Array.from(crypto.getRandomValues(new Uint8Array(8)), (n) => n.toString(16).padStart(2, "0")).join("");
+store.set("device", device);
+// The logins without an account, from before 30 December 2026, do not work any more.
+if (store.get("rank") && !store.get("rank").email) store.set("rank", null);
+const friends = new Friends({ get: () => store.get("rank"), set: (v) => store.set("rank", v) }, device);
 const recorder = new Recorder(trips()[0]);
 const now = () => season(trips(), new Date());
 const flat = ([lon, lat]) => [lon, lat];
-let kept = 0, last = null, part = "Drive", by = "points", players = [], requests = [], note = "", busy = false, sent = "", cameras = [], cameraAt = null, cameraTried = 0, cameraFailed = false;
+let kept = 0, last = null, part = "Drive", by = "points", players = [], requests = [], note = "", busy = false, sent = "", all = null, mode = "login", cameras = [], cameraAt = null, cameraTried = 0, cameraFailed = false;
 const said = new Map();
 
 // ---------- By itself ----------
@@ -36,9 +41,9 @@ async function publish() {
   if (!friends.joined) return;
   const mine = JSON.stringify(now());
   if (mine === sent) return;
-  await friends.publish(now()); sent = mine;
+  all = await friends.publish(now()); sent = mine;
 }
-export const leaveRank = () => friends.leave();
+export const leaveRank = () => friends.logOut();
 
 /** About 30 km each way from OpenStreetMap, asked again after 15 km. */
 async function watchCameras(here, course, warn) {
@@ -64,8 +69,8 @@ const fact = (name, value) => el(".fact", {}, el("small", {}, name), el("b", {},
 const facts = (t) => el(".facts3", {}, fact("Score", t ? score(t) : "--"), fact("Distance", distance(t?.metres ?? 0)), fact("Time", t ? duration((t.end - t.start) / 1000) : "0 min"),
   fact("Average", `${t && t.end > t.start ? Math.round(t.metres / (t.end - t.start) * 3600) : 0} km/h`), fact("Top speed", `${t?.top ?? 0} km/h`), fact("Points", t ? points(t) : 0));
 
-export function openRank(form, code) {
-  if (code) { part = "Ranks"; store.set("friendCode", code); }
+export function openRank(form, friend) {
+  if (friend) { part = "Ranks"; store.set("friendName", friend); if (!friends.me) mode = "register"; }
   form("TripRank", () => el(".whole", { id: "rank" }));
   show();
   refresh();
@@ -102,10 +107,13 @@ function showRadar() {
 /** One after the other: a tap while the list still loads must not get lost. */
 let line = Promise.resolve();
 const work = (action) => (line = line.then(() => act(action)));
+/** The account page stays while the list loads behind it. */
+let inAccount = false;
+const redraw = () => { if (!inAccount || !friends.joined) showRanks(); };
 async function act(action) {
-  busy = true; note = ""; showRanks();
-  try { await action(); } catch (e) { note = e.message === "offline" ? "No connection to your friends" : e.status === 429 ? "Too many requests. Try again later" : "The server did not accept that"; }
-  busy = false; showRanks();
+  busy = true; note = ""; redraw();
+  try { await action(); } catch (e) { note = explain(e); if (e.code === "LOGGED_OUT") { players = []; requests = []; sent = ""; all = null; mode = "login"; } }
+  busy = false; redraw();
 }
 const fetchAll = async () => { ({ players, requests } = await friends.load()); };
 const refresh = () => friends.joined && work(async () => { await publish(); await fetchAll(); });
@@ -113,31 +121,99 @@ const refresh = () => friends.joined && work(async () => { await publish(); awai
 const ends = () => { const n = daysLeft(new Date()); return n ? `The season ends in ${n} ${n === 1 ? "day" : "days"}` : "The season ends today"; };
 function showRanks() {
   if (part !== "Ranks" || !$("#rankpart")) return;
+  inAccount = false;
+  if (!friends.joined) return showDoor();
   // Somebody types here: do not take the field away.
-  const typing = $("#rankpart input:focus");
-  if (typing?.value && busy) return;
-  const mine = now(), level = tier(mine.points), me = store.get("rank"), least = TIERS.find(([n]) => n === level.name)[1];
-  const top = el(".tile", {}, el("span.badge", { style: "background:#7a4de8" }, ico("star")), el("div", {}, `${level.name}, ${mine.points} points`, level.next && el(".bar2", { style: `--at:${(mine.points - least) / (level.next - least) * 100}%` }), el("small", {}, level.next ? `${level.next - mine.points} points to ${level.nextName}. ${ends()}` : `${ends()}`)));
-  const says = note && el("p.say", { role: "status" }, note);
-  if (!friends.joined) return put(top, says, joinForm());
+  if ($("#rankpart input:focus")?.value && busy) return;
+  const me = friends.me, mine = all?.month === now().month ? all : now(), level = tier(mine.points), least = TIERS.find(([n]) => n === level.name)[1];
+  const top = el(".tile", {}, el("span.badge", { style: "background:#7a4de8" }, ico("star")), el("div", {}, `${level.name}, ${mine.points} points`, level.next && el(".bar2", { style: `--at:${(mine.points - least) / (level.next - least) * 100}%` }), el("small", {}, level.next ? `${level.next - mine.points} points to ${level.nextName}. ${ends()}` : ends())));
   const names = { points: "Points", metres: "Distance", trips: "Trips", score: "Score" }, value = (p) => ({ points: `${p.points} pts`, metres: distance(p.metres), trips: `${p.trips} ${p.trips === 1 ? "trip" : "trips"}`, score: p.score })[by];
-  const all = board([...players, { uid: friends.uid, name: me.name, car: me.car, ...mine }], by, mine.month);
-  const field = el("input", { placeholder: "Their code", ariaLabel: "Their code", maxLength: 120, autocomplete: "off", autocapitalize: "characters", spellcheck: false, value: store.get("friendCode", "") });
-  const add = () => { const code = readCode(field.value); if (!code) { note = "A code has 8 letters and numbers"; return showRanks(); } store.set("friendCode", null); field.value = ""; work(async () => {
-    const r = await friends.invite(code); note = { self: "That is your own code", unknown: "Nobody has this code", sent: "Asked. You see each other when they accept" }[r]; }); };
-  const link = `${location.origin}${location.pathname}?friend=${me.code}`;
-  put(top, says,
-    requests.map((r) => el(".tile", {}, el("div", {}, r.name, el("small", {}, "Wants to be your friend")), el("button.big", { disabled: busy, onclick: () => work(async () => { await friends.accept(r.uid); await fetchAll(); }) }, "Accept"), round("Decline", "x", () => work(async () => { await friends.decline(r.uid); await fetchAll(); })))),
+  const table = board([...players, { uid: friends.uid, name: me.name, car: me.car, ...mine }], by, mine.month);
+  const field = el("input", { placeholder: "Their username", ariaLabel: "Their username", maxLength: 120, autocomplete: "off", autocapitalize: "none", spellcheck: false, value: store.get("friendName", "") });
+  const add = () => { const name = readFriend(field.value); if (!name) return; store.set("friendName", null); field.value = ""; work(async () => {
+    if (players.some((p) => p.name === name)) { note = "You are friends already"; return; }
+    const asked = requests.find((r) => r.name === name); if (asked) { await friends.accept(asked.uid); await fetchAll(); return; }
+    note = { self: "That is you", unknown: `Nobody is called ${name}`, sent: `Asked ${name}. You see each other after a yes` }[await friends.invite(name)]; }); };
+  const link = `${location.origin}${location.pathname}?friend=${me.name}`;
+  put(top, note && el("p.say", { role: "status" }, note),
+    !me.verified && el(".tile", {}, el("div", {}, "Confirm your email", el("small", {}, `A link was sent to ${me.email}. Look in the spam folder too`)), el("button.soft", { onclick: () => work(async () => { await friends.look(); if (!friends.me.verified) { await friends.sendCheck(); note = "Sent again. Open the link, then come back"; } }) }, "Check")),
+    requests.map((r) => el(".tile", {}, el("div", {}, r.name, el("small", {}, "Wants to be your friend")), el("button.big", { disabled: busy, onclick: () => work(async () => { await friends.accept(r.uid); await fetchAll(); }) }, "Accept"), round(`Decline ${r.name}`, "x", () => work(async () => { await friends.decline(r.uid); await fetchAll(); })))),
     el(".tabs", {}, Object.entries(names).map(([k, n]) => el("button", { ariaPressed: String(k === by), onclick: () => { by = k; showRanks(); } }, n))),
-    all.map((p, i) => el(p.uid === friends.uid ? ".tile.you" : ".tile", {}, el("b.score", {}, String(i + 1)), el("div", {}, el("div.one", {}, p.uid === friends.uid ? `${p.name} (you)` : p.name), p.car && el("small.one", {}, p.car)), el("b", {}, String(value(p))),
+    table.map((p, i) => el(p.uid === friends.uid ? ".tile.you" : ".tile", {}, el("b.score", {}, String(i + 1)), el("div", {}, el("div.one", {}, p.uid === friends.uid ? `${p.name} (you)` : p.name), p.car && el("small.one", {}, p.car)), el("b", {}, String(value(p))),
       p.uid !== friends.uid && round(`Remove ${p.name}`, "x", () => { if (confirm(`Remove ${p.name}?`)) work(async () => { await friends.remove(p.uid); await fetchAll(); }); }))),
     el(".row", {}, field, el("button.big", { onclick: add, disabled: busy }, "Add friend")),
-    el(".tile", {}, el("div", {}, el("small", {}, "Your code"), el("code.mine", {}, `${me.code.slice(0, 4)}-${me.code.slice(4)}`)), el("button.soft", { onclick: () => (navigator.share ? navigator.share({ text: "Drive against me on Shotgun", url: link }) : navigator.clipboard.writeText(link).then(() => toast("Link copied"))).catch(() => {}) }, "Send")),
-    el("button.soft", { onclick: () => { if (confirm("Leave the ranking? Your data is deleted from the server.")) work(async () => { await friends.leave(); players = []; requests = []; sent = ""; }); } }, "Leave the ranking"));
+    el(".row", {}, el("button.soft", { onclick: () => (navigator.share ? navigator.share({ text: `Drive against me on Shotgun. I am ${me.name}`, url: link }) : navigator.clipboard.writeText(link).then(() => toast("Link copied"))).catch(() => {}) }, "Send my link"), el("button.soft", { onclick: showAccount }, "Account")));
 }
-function joinForm() {
-  const name = el("input", { placeholder: "Your name", ariaLabel: "Your name", maxLength: 24, autocomplete: "nickname" }), car = el("input", { placeholder: "Your car, if you like", ariaLabel: "Your car", maxLength: 30, autocomplete: "off" });
-  const go = el("button.big", { disabled: true, onclick: () => { const me = { name: name.value.trim(), car: car.value.trim() }; name.blur(); car.blur(); work(async () => { await friends.join(me, now()); sent = JSON.stringify(now()); await fetchAll(); }); } }, "Join");
-  name.addEventListener("input", () => (go.disabled = !name.value.trim() || busy));
-  return wide(el("h2", {}, "Drive with friends"), el(".row", {}, name, car, go), el("p.dim", {}, "Free, without an account. Only friends you accept see your name, car, and this month's kilometres, trips, score and points. Never where you drive. It is kept on Google's Firebase, and Leave deletes it."));
+
+// ---------- Account ----------
+const labels = { user: { placeholder: "Username", autocomplete: "username", autocapitalize: "none", spellcheck: false }, email: { placeholder: "Email", type: "email", autocomplete: "email", autocapitalize: "none", spellcheck: false }, old: { placeholder: "Password", type: "password", autocomplete: "current-password" }, fresh: { placeholder: "New password", type: "password", autocomplete: "new-password" }, car: { placeholder: "Your car, if you like", maxLength: 30, autocomplete: "off" } };
+const input = (kind, more = {}) => { const p = { ...labels[kind], ...more }; return el("input", { ariaLabel: p.placeholder, ...p }); };
+/** A password with a button to look at it. */
+function secret(kind, more) {
+  const field = input(kind, more), eye = el("button.soft.eye", { type: "button", ariaLabel: "Show password", ariaPressed: "false", onclick: () => { const on = field.type === "password"; field.type = on ? "text" : "password"; eye.textContent = on ? "Hide" : "Show"; eye.setAttribute("aria-pressed", on); } }, "Show");
+  return { field, box: el(".secret", {}, field, eye) };
+}
+/** The bar under a new password. personal: what others know about this person. */
+function meter(field, personal) {
+  const bars = Array.from({ length: 4 }, () => el("i")), words = el("small", { role: "status" }), box = el(".meter", {}, el(".bars", {}, bars), words);
+  const show = () => { const s = strength(field.value, personal()); box.dataset.level = s.level; bars.forEach((b, i) => b.toggleAttribute("data-on", i < s.level)); words.textContent = [s.label, s.hint].filter(Boolean).join(". "); };
+  field.addEventListener("input", show); show();
+  return { box, show };
+}
+/** A real form, so the browser offers to save the password. check: returns what is missing, or nothing. */
+function entry(title, about, parts, go, check, action) {
+  const says = el("p.say", { role: "alert" }), button = el("button.big", { type: "submit" }, go);
+  // An old complaint next to a new password only confuses.
+  const f = el("form.entry", { novalidate: "", oninput: () => (says.textContent = ""), onsubmit: async (e) => {
+    e.preventDefault();
+    if (button.disabled) return;
+    const missing = check(); says.textContent = missing ?? "";
+    if (missing) return;
+    button.disabled = true; button.textContent = "Wait";
+    try { await action((text) => (says.textContent = text)); } catch (x) { says.textContent = explain(x); }
+    button.disabled = false; button.textContent = go;
+  } }, title && el("h2", {}, title), about && el("p.dim", {}, about), ...parts, says, button);
+  return f;
+}
+const newSecret = (field, personal) => (allowed(field.value, personal) ? null : strength(field.value, personal).hint || "Pick a stronger password");
+const inside = async () => { part = "Ranks"; note = ""; showRanks(); await refresh(); };
+
+function showDoor() {
+  const link = (text, to) => el("button.link", { type: "button", onclick: () => { mode = to; note = ""; showRanks(); } }, text), says = note && el("p.say", { role: "status" }, note);
+  // Logged in, but the username was taken in the last moment.
+  if (friends.me) { mode = "name"; } else if (mode === "name") mode = "login";
+  const user = input("user", { maxLength: 21, value: "" }), free = el("small.dim", { role: "status" }), email = input("email"), car = input("car"), pass = secret(mode === "register" ? "fresh" : "old", mode === "register" ? { placeholder: "Password" } : {});
+  let asked = 0, timer;
+  user.addEventListener("input", () => { const mine = ++asked, name = tidyName(user.value), wrong = nameTrouble(name); clearTimeout(timer); free.textContent = !name ? "" : wrong ?? "";
+    if (name && !wrong) timer = setTimeout(async () => { const ok = await friends.isFree(name).catch(() => null); if (mine === asked && ok != null) free.textContent = ok ? `${name} is free` : `${name} is taken`; }, 400); });
+  if (mode === "register") {
+    const personal = () => [tidyName(user.value), email.value.trim()], bar = meter(pass.field, personal);
+    user.addEventListener("input", bar.show); email.addEventListener("input", bar.show);
+    return put(says, entry("Create an account", "For friends and ranks. Everything else in Shotgun works without one. Friends see your username, car and this month's kilometres, trips, score and points. Never your email or where you drive. It is kept on Google's Firebase.", [user, free, email, pass.box, bar.box, car], "Create account",
+      () => nameTrouble(tidyName(user.value)) ?? (isEmail(email.value.trim()) ? null : "Type your email address") ?? newSecret(pass.field, personal()),
+      async () => { try { await friends.register({ name: tidyName(user.value), car: car.value.trim(), email: email.value.trim(), password: pass.field.value }, now()); } catch (e) { if (!friends.me) throw e; note = explain(e); return showRanks(); } toast("Welcome. Confirm your email with the link we sent"); await inside(); }), link("I have an account", "login"));
+  }
+  if (mode === "forgot") return put(says, entry("Forgot your password", "You get a mail with a link to set a new one.", [email], "Send the link", () => (isEmail(email.value.trim()) ? null : "Type your email address"),
+    async (say) => { await friends.forgot(email.value.trim()); say("If this email has an account, the link is on its way. Look in the spam folder too"); }), link("Back to log in", "login"));
+  if (mode === "name") return put(says, entry("Pick a username", "Your account is ready. It only needs a name.", [user, free, car], "Take it", () => nameTrouble(tidyName(user.value)), async () => { await friends.claim(tidyName(user.value), car.value.trim(), now()); await inside(); }),
+    el("button.link", { type: "button", onclick: () => { friends.logOut(); showRanks(); } }, "Log out"));
+  put(says, entry("Log in", "See your friends and your rank.", [email, pass.box], "Log in", () => (isEmail(email.value.trim()) ? (pass.field.value ? null : "Type your password") : "Type your email address"),
+    async () => { await friends.logIn(email.value.trim(), pass.field.value); await inside(); }), el(".row.links", {}, link("Create an account", "register"), link("Forgot password", "forgot")));
+}
+
+function showAccount() {
+  inAccount = true;
+  const me = friends.me, back = el("button.soft", { type: "button", onclick: showRanks }, "Back to the ranks");
+  const user = input("user", { value: me.name, maxLength: 21 }), car = input("car", { value: me.car ?? "" }), old = secret("old", { placeholder: "Current password" }), fresh = secret("fresh"), bar = meter(fresh.field, () => [me.name, me.email]);
+  const mailPass = secret("old", { placeholder: "Current password" }), mail = input("email", { placeholder: "New email" }), endPass = secret("old", { placeholder: "Current password" }), sure = input("user", { placeholder: `Type ${me.name} to confirm`, autocomplete: "off" });
+  // A hidden username lets the browser save the new password under the right account.
+  const who = () => el("input", { type: "text", autocomplete: "username", value: me.email, hidden: true, readOnly: true });
+  const section = (name, content) => el("details.tile2", {}, el("summary", {}, name), content);
+  put(el(".tile", {}, el("div", {}, me.name, el("small", {}, `${me.email}, ${me.verified ? "confirmed" : "not confirmed yet"}`))),
+    section("Username and car", entry(null, "Friends see the new name at once. Your old one becomes free for others.", [user, car], "Save", () => nameTrouble(tidyName(user.value)), async () => { await friends.claim(tidyName(user.value), car.value.trim(), all?.month === now().month ? all : now()); toast("Saved"); showAccount(); })),
+    section("Change password", entry(null, "All your other phones and browsers are logged out.", [who(), old.box, fresh.box, bar.box], "Change password", () => (!old.field.value ? "Type your current password" : old.field.value === fresh.field.value ? "That is the same password" : newSecret(fresh.field, [me.name, me.email])), async () => { await friends.changePassword(old.field.value, fresh.field.value); toast("Password changed"); showAccount(); })),
+    section("Change email", entry(null, "The new address gets a link. It changes when you open it, then log in again.", [who(), mailPass.box, mail], "Send the link", () => (!mailPass.field.value ? "Type your current password" : isEmail(mail.value.trim()) ? null : "Type the new email address"), async (say) => { await friends.changeEmail(mailPass.field.value, mail.value.trim()); say(`Open the link in the mail to ${mail.value.trim()}`); })),
+    el("button.soft", { type: "button", onclick: () => { friends.logOut(); players = []; requests = []; sent = ""; all = null; mode = "login"; showRanks(); } }, "Log out"),
+    section("Delete account", entry(null, "Your account, username, points and friendships are deleted for good. Your trips stay in this browser.", [who(), endPass.box, sure], "Delete my account", () => (!endPass.field.value ? "Type your current password" : tidyName(sure.value) === me.name ? null : `Type ${me.name} to confirm`), async () => { await friends.deleteAccount(endPass.field.value); players = []; requests = []; sent = ""; all = null; mode = "login"; note = "Your account is deleted"; showRanks(); })),
+    back);
 }

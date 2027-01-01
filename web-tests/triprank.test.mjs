@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { metres } from "../docs/nav.js";
-import { Recorder, board, daysLeft, newCode, points, readCode, score, season, tier } from "../docs/triprank.js";
+import { Recorder, board, daysLeft, points, score, season, tier } from "../docs/triprank.js";
 
 const at = (north) => [112.63, -7.28 + north / 111195];
 function drive(speeds, limit = 100) {
@@ -26,9 +26,4 @@ test("the season counts this month only, the board forgets old seasons", () => {
   const all = board([{ name: "Old", month: "2027-01", points: 999, metres: 9, trips: 9, score: 9 }, { name: "B", month: "2027-02", points: 5, metres: 1, trips: 1, score: 90 }, { name: "A", month: "2027-02", points: 7, metres: 1, trips: 1, score: 80 }], "points", "2027-02");
   assert.deepEqual(all.map((p) => [p.name, p.points]), [["A", 7], ["B", 5], ["Old", 0]]);
   assert.deepEqual([0, 999, 1000, 50000].map((n) => tier(n).name), ["Bronze", "Bronze", "Silver", "Diamond"]); assert.equal(tier(50000).next, null);
-});
-test("codes survive typing and links", () => {
-  for (let n = 0; n < 200; n++) assert.equal(readCode(newCode()) !== null, true);
-  assert.equal(readCode(" abcd-efgh "), "ABCDEFGH"); assert.equal(readCode("https://e-fredrik.github.io/shotgun/?friend=ABCD2345"), "ABCD2345");
-  for (const bad of ["", "ABC", "ABCDEFG1", "ABCDEFGO", "ABCDEFGHJ", "<script>"]) assert.equal(readCode(bad), null, bad);
 });

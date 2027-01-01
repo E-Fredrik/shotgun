@@ -3,20 +3,29 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{db}/documents {
     function me() { return request.auth.uid; }
-    function known() { return request.auth != null; }
+    function known() { return request.auth != null && request.auth.token.firebase.sign_in_provider == 'password'; }
     function there(a, box, b) { return exists(/databases/$(db)/documents/players/$(a)/$(box)/$(b)); }
     function text(v, least, most) { return v is string && v.size() >= least && v.size() <= most; }
-    function player(d) {
-      return d.keys().hasOnly(['name', 'car', 'code', 'month', 'metres', 'trips', 'score', 'points'])
-        && d.keys().hasAll(['name', 'car', 'code', 'month', 'metres', 'trips', 'score', 'points'])
-        && text(d.name, 1, 24) && text(d.car, 0, 30) && d.code.matches('^[A-HJ-NP-Z2-9]{8}$') && d.month.matches('^20[0-9]{2}-[01][0-9]$')
+    // Lower case, so nobody can look like somebody else with another case.
+    function username(n) { return n is string && n.matches('^[a-z][a-z0-9_]{2,19}$') && !(n in ['admin', 'administrator', 'moderator', 'support', 'shotgun', 'triprank', 'official', 'system', 'root', 'null', 'undefined', 'you']); }
+    function mine(n) { return getAfter(/databases/$(db)/documents/usernames/$(n)).data.uid == me(); }
+    function left(n) { return !existsAfter(/databases/$(db)/documents/usernames/$(n)); }
+    function counts(d) {
+      return d.month.matches('^20[0-9]{2}-[01][0-9]$')
         && d.metres is int && d.metres >= 0 && d.metres <= 50000000 && d.trips is int && d.trips >= 0 && d.trips <= 2000
         && d.score is int && d.score >= 0 && d.score <= 100 && d.points is int && d.points >= 0 && d.points <= 500000;
     }
+    function player(d) {
+      return d.keys().hasOnly(['name', 'car', 'month', 'metres', 'trips', 'score', 'points'])
+        && d.keys().hasAll(['name', 'car', 'month', 'metres', 'trips', 'score', 'points'])
+        && username(d.name) && mine(d.name) && text(d.car, 0, 30) && counts(d);
+    }
     match /players/{uid} {
       allow get: if known() && (me() == uid || there(uid, 'friends', me()));
-      allow create, update: if known() && me() == uid && player(request.resource.data);
-      allow delete: if known() && me() == uid;
+      allow create: if known() && me() == uid && player(request.resource.data);
+      // A new name gives the old one back in the same step, so nobody can collect names.
+      allow update: if known() && me() == uid && player(request.resource.data) && (resource.data.name == request.resource.data.name || left(resource.data.name));
+      allow delete: if known() && me() == uid && left(resource.data.name);
       // Whoever says yes writes both sides, and only when asked before.
       match /friends/{friend} {
         allow get, list: if known() && me() == uid;
@@ -26,15 +35,22 @@ service cloud.firestore {
       }
       match /requests/{from} {
         allow get, list: if known() && me() == uid;
-        allow create, update: if known() && me() == from && from != uid && request.resource.data.keys().hasOnly(['name']) && text(request.resource.data.name, 1, 24);
+        allow create, update: if known() && me() == from && from != uid && request.resource.data.keys().hasOnly(['name']) && mine(request.resource.data.name);
         allow delete: if known() && (me() == uid || me() == from);
       }
     }
-    // A code leads to a player. Nobody can list them.
-    match /codes/{code} {
-      allow get: if known();
-      allow create: if known() && code.matches('^[A-HJ-NP-Z2-9]{8}$') && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == me();
-      allow delete: if known() && resource.data.uid == me();
+    // What each phone or browser of a player counted. Only for the player.
+    match /players/{uid}/devices/{device} {
+      allow get, list, delete: if known() && me() == uid;
+      allow create, update: if known() && me() == uid && device.matches('^[A-Za-z0-9]{8,40}$') && request.resource.data.keys().hasOnly(['month', 'metres', 'trips', 'score', 'points']) && counts(request.resource.data);
+    }
+    // One owner for each username. Whether a name is free may be asked before there is an account. Nobody can list them.
+    match /usernames/{name} {
+      allow get: if true;
+      allow create: if known() && username(name) && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == me()
+        && getAfter(/databases/$(db)/documents/players/$(me())).data.name == name;
+      allow delete: if known() && resource.data.uid == me()
+        && (!existsAfter(/databases/$(db)/documents/players/$(me())) || getAfter(/databases/$(db)/documents/players/$(me())).data.name != name);
     }
   }
 }

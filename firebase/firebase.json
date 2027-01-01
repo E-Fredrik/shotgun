@@ -1,4 +1,12 @@
 {
-  "firestore": { "database": "(default)", "location": "asia-southeast2", "rules": "firestore.rules" },
-  "auth": { "providers": { "anonymous": true } }
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-southeast2",
+    "rules": "firestore.rules"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  }
 }

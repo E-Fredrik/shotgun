@@ -132,7 +132,7 @@ private func fix(_ north: Double, _ seconds: Double, speed: Double = 12, error: 
     #expect(try JSONDecoder().decode([Trip].self, from: JSONEncoder().encode(trips)) == trips)
 }
 
-@Test func `season, board and codes`() {
+@Test func `season, board and tiers`() {
     var c = Calendar(identifier: .gregorian); c.timeZone = TimeZone(identifier: "Asia/Jakarta")!
     let now = c.date(from: DateComponents(year: 2027, month: 2, day: 10))!
     let trips = [3, -10, 4].enumerated().map { n, d in Trip(start: c.date(from: DateComponents(year: 2027, month: 2, day: d))!, end: now, metres: n == 2 ? 100 : 10_000) }
@@ -140,12 +140,27 @@ private func fix(_ north: Double, _ seconds: Double, speed: Double = 12, error: 
     func racer(_ n: String, _ m: String, _ p: Int) -> Racer { Racer(id: n, name: n, car: "", season: Season(month: m, metres: 1, trips: 1, score: 90, points: p)) }
     #expect(Racer.board([racer("Old", "2027-01", 999), racer("B", "2027-02", 5), racer("A", "2027-02", 7), racer("C", "2027-02", 5)], by: .points, month: "2027-02").map(\.name) == ["A", "B", "C", "Old"])
     #expect(DriveScore.tier(0).now.name == "Bronze" && DriveScore.tier(1000).now.name == "Silver" && DriveScore.tier(99_999).next == nil)
-    #expect(DriveScore.readCode(" abcd-efgh ") == "ABCDEFGH" && DriveScore.readCode("https://x.y/?friend=ABCD2345") == "ABCD2345" && DriveScore.readCode(DriveScore.newCode()) != nil)
-    #expect(["", "ABC", "ABCDEFG1", "ABCDEFGO", "ABCDEFGHJ"].allSatisfy { DriveScore.readCode($0) == nil })
+    #expect(Season.total([Season(month: "2027-02", metres: 1000, trips: 1, score: 100, points: 10), Season(month: "2027-02", metres: 3000, trips: 1, score: 60, points: 18), Season(month: "2027-01", metres: 9, trips: 1, score: 1, points: 1)], month: "2027-02") == Season(month: "2027-02", metres: 4000, trips: 2, score: 70, points: 28))
 }
 
 @Test func `a speed camera counts only in front of the car`() {
     let here = CLLocationCoordinate2D(latitude: -7.28, longitude: 112.63), all = SpeedCamera.read(Data(#"{"elements":[{"type":"node","id":1,"lat":-7.278,"lon":112.63,"tags":{"maxspeed":"60"}},{"type":"node","id":2,"lat":-7.282,"lon":112.63}]}"#.utf8))!
     #expect(SpeedCamera.ahead(all, from: here, course: 0, speed: 20)?.camera.limit == 60 && SpeedCamera.ahead(all, from: here, course: 180, speed: 20)?.camera.id == 2)
     #expect(SpeedCamera.ahead(all, from: here, course: 90, speed: 20) == nil && SpeedCamera.ahead(all, from: here, course: 0, speed: 1) == nil && SpeedCamera.read(Data("busy".utf8)) == nil)
+}
+
+@Test func `the strength bar sees through easy passwords`() {
+    func level(_ p: String, _ own: String...) -> Int { Strength.of(p, personal: own).level }
+    #expect(level("") == 0 && Strength.of("abc").label == "Too short" && Strength.of("kucing123").hint == "1 more character")
+    for easy in ["password123", "P@ssw0rd123", "1234567890", "aaaaaaaaaaaa", "abcdefghijkl", "abcabcabcabc", "qwerty123456", "indonesia2026"] { #expect(level(easy) == 1, "\(easy)") }
+    #expect(level("miaputri_2026!", "miaputri") == 1 && level("mia.putri99", "mia.putri@x.id") == 1)
+    #expect(Strength.of("sunflower7x").isAllowed && level("kucing hitam makan ikan") == 4 && level("gT7#qLx2!vRm") == 4 && Strength.of("日本語のパスワード長い").isAllowed)
+    #expect(level(String(repeating: "Kq8$", count: 40)) == 1)
+}
+
+@Test func `usernames`() {
+    #expect(["life", "a_b", "x99", "abcdefghijklmnopqrst"].allSatisfy { Username.trouble($0) == nil })
+    #expect(["", "ab", "9lives", "_x_", "has space", "émile", "admin", "you", String(repeating: "a", count: 21), "<b>"].allSatisfy { Username.trouble($0) != nil })
+    #expect(Username.tidy(" @LiFe ") == "life" && Username.inLink("https://x.y/?friend=Life_1&z") == "life_1" && Username.inLink("Life") == "life")
+    #expect(Username.isEmail("a.b+c@uc.ac.id") && ["", "a", "a@b", "a b@c.de", "@c.de"].allSatisfy { !Username.isEmail($0) })
 }
