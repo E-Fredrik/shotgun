@@ -6,6 +6,7 @@ on:
     branches: ["test/**"]
 permissions:
   contents: read
+concurrency: { group: "${{ github.ref }}", cancel-in-progress: true }
 jobs:
   web:
     runs-on: ubuntu-latest
@@ -26,3 +27,40 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: shots, path: web-tests/shots, retention-days: 3 }
+  iphone:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Newest Xcode
+        run: |
+          ls -d /Applications/Xcode*.app
+          sudo xcode-select -s "$(ls -d /Applications/Xcode*.app | grep -v -i beta | sort -V | tail -1)"
+          xcodebuild -version
+          touch Local.xcconfig
+          xcrun simctl list devices available | grep -E "iPhone (17|16|Air)" | head
+      - name: Build
+        run: |
+          set -o pipefail
+          sim=$(xcrun simctl list devices available | grep -oE "iPhone 17( Pro)? \([0-9A-F-]{36}\)" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          echo "SIM=$sim" >> "$GITHUB_ENV"
+          xcodebuild build-for-testing -project Shotgun.xcodeproj -scheme Shotgun -destination "id=$sim" -derivedDataPath build 2>&1 | tee build.log | grep -E "error:|\*\* " | sort -u | cut -c1-300
+      - name: Logic tests and pictures of TripRank
+        run: |
+          set -o pipefail
+          xcodebuild test-without-building -project Shotgun.xcodeproj -scheme Shotgun -destination "id=$SIM" -derivedDataPath build -resultBundlePath out.xcresult -parallel-testing-enabled NO -only-testing:ShotgunTests -only-testing:ShotgunUITests/RankTests 2>&1 | grep -E "error:|[Tt]est [Cc]ase .*(passed|failed)|Test run with|recorded an issue|\*\* " | cut -c1-260
+      - name: Pictures
+        if: always()
+        run: |
+          xcrun xcresulttool export attachments --path out.xcresult --output-path raw || true
+          mkdir -p pictures
+          python3 - <<'P'
+          import json, pathlib, shutil
+          m = pathlib.Path("raw/manifest.json")
+          for t in json.loads(m.read_text()) if m.exists() else []:
+              for a in t["attachments"]:
+                  shutil.copy(f"raw/{a['exportedFileName']}", "pictures/" + a["suggestedHumanReadableName"].rsplit("_", 2)[0] + ".png")
+          P
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: pictures, path: pictures, retention-days: 3 }

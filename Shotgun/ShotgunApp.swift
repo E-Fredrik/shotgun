@@ -179,6 +179,9 @@ struct Dash: View {
         .task(id: scene) { if scene == .active { await friends.watch() } }
         .task(id: scene) { if scene == .active { await radar.watch() } }
         .task(id: scene) { if scene == .active { await live.watch() } }
+#if DEBUG
+        .onAppear { if RankDemo.isOn { settings.trips = RankDemo.trips }; if RankDemo.isOn || ProcessInfo.processInfo.arguments.contains("-rankonly") { sheet = .ranks } }
+#endif
         .onChange(of: scene) { if scene == .background { nav.keepTrip() } }
         .task(id: scene) { if scene == .active { await news.watch { page.showsMap && search == nil } } }
         .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }

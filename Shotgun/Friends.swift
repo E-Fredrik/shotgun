@@ -178,12 +178,20 @@ import Foundation
     var season: Season { Season.of(settings.trips, at: .now) }
     /// Runs while the app is on screen. New points go out every few minutes.
     func watch() async {
+#if DEBUG
+        if RankDemo.isOn { me = RankDemo.me; others = RankDemo.others; requests = RankDemo.requests; return }
+#endif
         while !Task.isCancelled {
             if joined, !busy, season != sent { try? await publish() }
             try? await Task.sleep(for: .seconds(300))
         }
     }
-    func refresh() async { if joined { await run { if season != sent || sum == nil { try await publish() }; if me?.verified == false { try? await look() }; try await fetch() } } }
+    func refresh() async {
+#if DEBUG
+        if RankDemo.isOn { return }
+#endif
+        if joined { await run { if season != sent || sum == nil { try await publish() }; if me?.verified == false { try? await look() }; try await fetch() } }
+    }
 
     private func run(_ work: () async throws -> Void) async {
         note = await tried(work) ?? note

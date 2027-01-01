@@ -83,6 +83,9 @@ import SwiftUI
 
     /// Runs while the app is on screen.
     func watch() async {
+#if DEBUG
+        if RankDemo.isOn { mates = RankDemo.mates; return }
+#endif
         onScreen = true; lookAt = .distantPast
         defer { onScreen = false }
         while !Task.isCancelled {
@@ -92,6 +95,8 @@ import SwiftUI
         }
     }
     func lookNow() { lookAt = .distantPast }
+    /// A friend came or went.
+    func listChanged() { mates.removeAll { m in !friends.others.contains { $0.id == m.id } }; lookAt = .distantPast }
 
     private func look() async {
         guard !looking, Date.now >= lookAt else { return }
@@ -181,81 +186,88 @@ struct MateMark: View {
     }
 }
 
-/// The Friends part of the TripRank page.
+/// The Friends tab of TripRank, like Find My.
 struct LiveList: View {
-    let close: () -> Void, logIn: () -> Void
+    let logIn: () -> Void
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
     @Environment(Friends.self) private var friends
     @Environment(LiveFriends.self) private var live
     @Environment(\.openPage) private var openPage
+    @Environment(\.closeRank) private var close
     @State private var asking = false
+    /// The ages in the list go on by themselves.
+    @State private var now = LiveFriends.now
 
     var body: some View {
         List {
-            if friends.joined { sharing; people; car } else {
-                Section { Button("Log in or create an account", action: logIn) } footer: { Text("See the cars of your friends on the map, and show them yours when you want to. That needs a free account.") }
+            if friends.joined { FriendRequests(); sharing; people; AddFriend() }
+        }
+        .overlay {
+            if !friends.joined {
+                ContentUnavailableView { Label("Friends on the Map", systemImage: "person.2.fill") } description: { Text("See your friends' cars while they drive, and show them yours when you want to. That needs a free account.") } actions: { Button("Log In or Create Account", action: logIn).buttonStyle(.borderedProminent) }
             }
         }
         .onAppear { live.lookNow() }
-        .confirmationDialog("Show your car to all your friends?", isPresented: $asking, titleVisibility: .visible) { Button("Switch it on") { live.share(true) } } message: {
+        .refreshable { await friends.refresh(); live.lookNow() }
+        .task { while !Task.isCancelled { now = LiveFriends.now; try? await Task.sleep(for: .seconds(5)) } }
+        .confirmationDialog("Show your car to all your friends?", isPresented: $asking, titleVisibility: .visible) { Button("Share My Car") { live.share(true) } } message: {
             Text("All your friends (\(friends.others.count)) see where you drive and where you park, each time, until you switch it off. " + (settings.home == nil ? "You have not saved Home. Save it first, and nobody sees your car near it." : "Around Home, 300 m, no place is sent."))
         }
     }
 
-    @ViewBuilder private var sharing: some View {
+    private var sharing: some View {
         Section {
-            Toggle("Friends see my car while I drive", isOn: Binding { settings.shareCar } set: { if $0 { asking = true } else { live.share(false) } }).font(.system(size: 18, weight: .semibold))
+            Toggle("Share My Car", isOn: Binding { settings.shareCar } set: { if $0 { asking = true } else { live.share(false) } })
             if settings.shareCar, let goal = live.goal {
-                Toggle(isOn: Binding { live.along } set: { live.along = $0 }) { VStack(alignment: .leading) { Text("Take friends along"); Text("They see \(goal.name) and can drive there too").font(.system(size: 14)).foregroundStyle(.secondary) } }
+                Toggle(isOn: Binding { live.along } set: { live.along = $0 }) { Text("Take Friends Along"); Text("They see \(goal.name) and can drive there too") }
             }
+            NavigationLink { MyCar() } label: { LabeledContent("My Car") { CarPicture(shape: settings.carShape, tint: settings.carTint, size: 34).rotationEffect(.degrees(90)) } }
         } footer: {
-            Text(settings.dropCar ? "Off. Your car leaves the server when there is a connection." : !settings.shareCar ? "Off. Nobody sees where you are." : settings.home == nil ? "On. Save Home under Search, then nobody sees your car within 300 m of it." : "On, but never within 300 m of Home. Switch it off and your car is gone right away.")
+            Text(settings.dropCar ? "Off. Your car leaves the server when there is a connection." : !settings.shareCar ? "Off. Nobody sees where you are." : settings.home == nil ? "Friends see your car while you drive. Save Home under Search, then nobody sees it within 300 m of there." : "Friends see your car while you drive, but never within 300 m of Home. Switch it off and your car is gone right away.")
         }
     }
     private var people: some View {
         Section {
-            TimelineView(.periodic(from: .now, by: 5)) { _ in
-                let now = LiveFriends.now, all = live.mates.sorted { ($0.car?.isLive(now) == true ? 1 : 0, $0.car?.when ?? 0, $1.name) > ($1.car?.isLive(now) == true ? 1 : 0, $1.car?.when ?? 0, $0.name) }
-                VStack(spacing: 12) {
-                    if all.isEmpty { Text("Add a friend under Ranks. When they switch this on too, their car shows up on your map.").foregroundStyle(.secondary).frame(maxWidth: .infinity, alignment: .leading) }
-                    ForEach(all) { row($0, now) }
-                }
-            }
-            if live.failed { Text("No connection. Places may be old").font(.system(size: 15, weight: .semibold)) }
-        } header: { Text("Friends") } footer: { Text("Places are up to 20 seconds old, so never drive by them.") }
+            if live.mates.isEmpty { Text("No friends yet").foregroundStyle(.secondary) }
+            ForEach(live.mates.sorted { ($0.car?.isLive(now) == true ? 1 : 0, $0.car?.when ?? 0, $1.name) > ($1.car?.isLive(now) == true ? 1 : 0, $1.car?.when ?? 0, $0.name) }) { row($0) }
+        } header: { Text("Friends") } footer: { Text(live.failed ? "No connection. Places may be old." : "Places are up to 20 seconds old, so never drive by them.") }
     }
-    private func row(_ m: LiveFriends.Mate, _ now: Int) -> some View {
+    private func row(_ m: LiveFriends.Mate) -> some View {
         HStack(spacing: 12) {
-            CarPicture(shape: m.car?.shape ?? .hatch, tint: m.car?.tint ?? .black, size: 42).rotationEffect(.degrees(90))
-            VStack(alignment: .leading, spacing: 2) {
-                Text(m.name).font(.system(size: 18, weight: .semibold)).lineLimit(1)
-                Text(detail(m, now)).font(.system(size: 14)).foregroundStyle(m.car?.isLive(now) == true ? .green : .secondary)
-            }
-            .accessibilityElement(children: .combine)
-            Spacer(minLength: 0)
+            Avatar(name: m.name, size: 44)
+                .overlay(alignment: .bottomTrailing) { if m.car?.isLive(now) == true { Circle().fill(.green).stroke(Color(.secondarySystemGroupedBackground), lineWidth: 2.5).frame(width: 14, height: 14) } }
+            VStack(alignment: .leading, spacing: 1) { Text(m.name); Text(detail(m)).font(.subheadline).foregroundStyle(.secondary) }.lineLimit(2).accessibilityElement(children: .combine)
+            Spacer(minLength: 4)
             if let car = m.car, car.isLive(now), let goal = car.goal {
-                Button("Drive there too") { nav.choose(Place(name: goal.name, detail: "With \(m.name)", latitude: goal.at.latitude, longitude: goal.at.longitude)); live.along = settings.shareCar; close() }.buttonStyle(.borderedProminent)
+                Button("Join") { nav.choose(Place(name: goal.name, detail: "With \(m.name)", latitude: goal.at.latitude, longitude: goal.at.longitude)); live.along = settings.shareCar; close() }.buttonStyle(.borderedProminent).buttonBorderShape(.capsule).accessibilityLabel("Drive to \(goal.name) too")
             } else if let car = m.car, car.isOnMap(now), let pose = car.pose {
-                Button("Show") { settings.googleMap = false; openPage(.drive); live.wanted = Place(name: m.name, detail: "", latitude: pose.at.latitude, longitude: pose.at.longitude); close() }.buttonStyle(.bordered)
+                Button("Show on Map", systemImage: "map.fill") { settings.googleMap = false; openPage(.drive); live.wanted = Place(name: m.name, detail: "", latitude: pose.at.latitude, longitude: pose.at.longitude); close() }.buttonStyle(.bordered).buttonBorderShape(.circle).labelStyle(.iconOnly)
             }
         }
-        .frame(minHeight: 44)
+        .swipeActions { if let r = friends.others.first(where: { $0.id == m.id }) { Button("Remove", systemImage: "person.badge.minus", role: .destructive) { Task { await friends.remove(r); live.listChanged() } } } }
     }
-    private func detail(_ m: LiveFriends.Mate, _ now: Int) -> String {
+    private func detail(_ m: LiveFriends.Mate) -> String {
         var parts = [LiveCar.status(m.car, now)]
         if let car = m.car, car.isOnMap(now), let pose = car.pose, let here = nav.location { parts.append(Format.distance(RouteTracker.metres(here.coordinate, pose.at))) }
         if let car = m.car, car.isLive(now), let goal = car.goal { parts.append("to \(goal.name)") }
         return parts.joined(separator: ", ")
     }
-    private var car: some View {
-        Section {
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 52), spacing: 8)], spacing: 8) { ForEach(LiveCar.Shape.allCases) { s in choice(s.name, settings.carShape == s) { settings.carShape = s } label: { CarPicture(shape: s, tint: settings.carTint, size: 42) } } }
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 52), spacing: 8)], spacing: 8) { ForEach(LiveCar.Tint.allCases) { t in choice(t.rawValue.capitalized, settings.carTint == t) { settings.carTint = t } label: { Circle().fill(t.color).stroke(.white.opacity(0.8), lineWidth: 2).frame(width: 30, height: 30) } } }
-        } header: { Text("My car") } footer: { Text("Only accepted friends see it, and only the last place. There is no trail on the server and no speed. Behind other apps it goes on during a trip or while your car's Bluetooth is connected.") }
-    }
-    private func choice(_ name: String, _ on: Bool, _ action: @escaping () -> Void, @ViewBuilder label: () -> some View) -> some View {
-        Button(action: action) { label().frame(maxWidth: .infinity, minHeight: 52).background(.white.opacity(0.1), in: .rect(cornerRadius: 14)).overlay(RoundedRectangle(cornerRadius: 14).stroke(.white, lineWidth: on ? 2.5 : 0)) }
-            .buttonStyle(.plain).accessibilityLabel(name).accessibilityAddTraits(on ? .isSelected : [])
+}
+
+/// How friends see the car.
+struct MyCar: View {
+    @Environment(Settings.self) private var settings
+    var body: some View {
+        @Bindable var settings = settings
+        List {
+            Section { CarPicture(shape: settings.carShape, tint: settings.carTint, size: 150).rotationEffect(.degrees(90)).frame(maxWidth: .infinity).frame(height: 110) }.listRowBackground(Color.clear)
+            Section {
+                Picker("Shape", selection: $settings.carShape) { ForEach(LiveCar.Shape.allCases) { Text($0.name).tag($0) } }
+                Picker("Colour", selection: $settings.carTint) { ForEach(LiveCar.Tint.allCases) { Text($0.rawValue.capitalized).tag($0) } }
+            } footer: { Text("Only accepted friends see it, and only the last place. There is no trail on the server and no speed. Behind other apps it goes on during a trip or while your car's Bluetooth is connected.") }
+        }
+        .navigationTitle("My Car").navigationBarTitleDisplayMode(.inline)
     }
 }
+extension EnvironmentValues { @Entry var closeRank: () -> Void = {} }
