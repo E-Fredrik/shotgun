@@ -473,7 +473,7 @@ const tests = {
     // As many pages as there are apps for: the last one stays, and the way back passes them all.
     const names = () => page.locator("#apps").innerText(), pages = []; for (let now = await names(); now !== pages.at(-1) && pages.length < 9; now = await names()) { pages.push(now); await swipe(page, -200); } assert.ok(pages.length < 9, "the last page stays"); await shot("apps-last"); await fits(page, "last apps");
     for (let i = 0; i < pages.length; i++) await swipe(page, 200); assert.equal(await on(), "apps"); await icon("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
-    await page.keyboard.press("ArrowRight"); await still(); await page.keyboard.press("ArrowRight"); await still(); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
+    const onward = async (name) => { for (let i = 0; i < 9 && !await page.locator("#apps").getByRole("button", { name }).count(); i++) { await page.keyboard.press("ArrowRight"); await still(); } }; await onward("Edit sidebar"); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
     const row = (n) => page.locator("#form").getByRole("button", { name: n, exact: true });
     for (const n of ["Spotify", "Save parking", "Waze", "WhatsApp"]) await row(n).tap(); await shot("sidebar-edit"); await fits(page, "edit sidebar"); await button(page, "Close").tap();
     await button(page, "Dashboard").tap(); const extra = page.locator("#side [data-extra]"); assert.equal(await extra.count(), 4);
@@ -482,7 +482,7 @@ const tests = {
     await page.reload(); assert.equal(await extra.count(), 4, "kept after a restart");
     // Maps, Music and Phone can go too, and then stand among the apps.
     const edit = async (...names) => { await page.getByRole("button", { name: "Settings", exact: true }).first().waitFor({ state: "attached" }); await page.evaluate(() => document.querySelector("#apps [aria-label=Settings]")?.click()); await page.getByRole("button", { name: /Edit sidebar/ }).tap(); for (const n of names) await row(n).tap(); };
-    const apps = async () => { await button(page, "All apps").tap(); await still(); if (!await page.locator("#apps [aria-label=Settings]").count()) await swipe(page, -200); };
+    const apps = async () => { await button(page, "All apps").tap(); await still(); for (let i = 0; i < 9 && !await page.locator("#apps [aria-label=Settings]").count(); i++) await swipe(page, -200); };
     await apps(); await edit("Maps", "Music", "Phone"); await shot("sidebar-choose"); await button(page, "Close").tap();
     assert.equal(await page.locator("#side [data-go]").count(), 0); await shot("sidebar-without"); await page.reload(); assert.equal(await page.locator("#side [data-go]").count(), 0, "gone after a restart");
     await button(page, "All apps").tap(); await still(); await page.locator("#apps").getByRole("button", { name: "Phone" }).tap(); assert.equal(await on(), "calls"); await button(page, "Dashboard").tap();

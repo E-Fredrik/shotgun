@@ -568,7 +568,7 @@ final class StopTests: Flow {
                 let image = XCUIScreen.main.screenshot().image.cgImage!, part = image.cropping(to: CGRect(x: image.width / 4, y: image.height * 38 / 100, width: image.width / 3, height: image.height / 5))!
                 var px = [UInt8](repeating: 0, count: 400); let c = CGContext(data: &px, width: 10, height: 10, bitsPerComponent: 8, bytesPerRow: 40, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
                 c.draw(part, in: CGRect(x: 0, y: 0, width: 10, height: 10))
-                let dark = stride(from: 0, to: 400, by: 4).filter { Int(px[$0]) + Int(px[$0 + 1]) + Int(px[$0 + 2]) < 150 }.count
+                let dark = stride(from: 0, to: 400, by: 4).filter { (i: Int) -> Bool in let sum: Int = Int(px[i]) + Int(px[i + 1]) + Int(px[i + 2]); return sum < 150 }.count
                 if dark > 50 { shot("stop-upright-black"); return XCTFail("black map: \(what)") }
                 try await Task.sleep(for: .milliseconds(250))
             }
