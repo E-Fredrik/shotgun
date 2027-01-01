@@ -154,7 +154,7 @@ final class CarView: UIView {
         func centre(_ v: Double, _ heading: Double) -> CLLocationCoordinate2D { RouteTracker.step(spot, v * lead, heading) }
         if view == nil {
             let c = map.camera, m = centre(c.centerCoordinateDistance, c.heading)
-            view = ((c.centerCoordinate.latitude - m.latitude, c.centerCoordinate.longitude - m.longitude), c.centerCoordinateDistance, c.heading, c.pitch)
+            view = ((c.centerCoordinate.latitude - m.latitude, c.centerCoordinate.longitude - m.longitude), c.centerCoordinateDistance, c.heading, Double(c.pitch))
         }
         guard var v = view else { return }
         v.off = (v.off.0 * (1 - near), v.off.1 * (1 - near))

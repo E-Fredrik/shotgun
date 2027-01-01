@@ -10,6 +10,10 @@ concurrency: { group: "${{ github.ref }}", cancel-in-progress: true }
 jobs:
   web:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        flow: [friends, triprank, sidebar]
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -22,11 +26,11 @@ jobs:
       - run: node --test *.test.mjs
         working-directory: web-tests
       # Accounts and friends on Firebase's emulator: nothing touches the real server.
-      - run: npx -y firebase-tools@15 emulators:exec --only auth,firestore --project shotgun-drive-4ce049 "node ../web-tests/live.rules.mjs && node ../web-tests/e2e.mjs friends && node ../web-tests/e2e.mjs triprank && node ../web-tests/e2e.mjs sidebar"
+      - run: npx -y firebase-tools@15 emulators:exec --only auth,firestore --project shotgun-drive-4ce049 "node ../web-tests/live.rules.mjs && node ../web-tests/e2e.mjs ${{ matrix.flow }}"
         working-directory: firebase
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: shots, path: web-tests/shots, retention-days: 3 }
+        with: { name: "shots-${{ matrix.flow }}", path: web-tests/shots, retention-days: 3 }
   iphone:
     runs-on: macos-26
     timeout-minutes: 45

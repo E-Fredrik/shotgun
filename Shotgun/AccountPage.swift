@@ -150,7 +150,7 @@ struct AccountPage: View {
             } header: { Text("Delete account") } footer: { Text("Your account, username, points and friendships are deleted for good. Your trips stay on this iPhone.") }
         }
         .navigationTitle("Account").navigationBarTitleDisplayMode(.inline)
-        .onChange(of: name + old + new + mail + mailPassword + endPassword + sure) { if says?.text != "Password changed", says?.part != "Send the link" { says = nil } }
+        .onChange(of: [name, old, new, mail, mailPassword, endPassword, sure]) { if says?.text != "Password changed", says?.part != "Send the link" { says = nil } }
         .onAppear { name = me?.name ?? ""; car = me?.car ?? "" }
         // Logged out from somewhere else.
         .onChange(of: friends.me == nil) { if friends.me == nil { dismiss() } }

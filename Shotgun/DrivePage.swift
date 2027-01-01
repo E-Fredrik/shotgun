@@ -471,7 +471,7 @@ struct AppleMap: View {
     private var drawn: some View {
         Map(position: $camera, interactionModes: [.pan, .zoom, .rotate], selection: $tapped) {
             if case .preview = nav.phase {
-                ForEach(nav.journeys.filter { $0.id != nav.journey?.id }) { road($0, .blue.opacity(0.35), 8) }
+                ForEach(nav.journeys.filter { $0.id != nav.journey?.id }) { self.road($0, .blue.opacity(0.35), 8) }
             }
             // Under the route: that has the colours of its own traffic.
             if nav.traffic.isOn, !painted {
