@@ -50,6 +50,11 @@ struct Caller: Codable, Hashable, Identifiable {
     var breaks: Bool { didSet { save(breaks, "breaks") } }
     var usualTrips: Bool { didSet { save(usualTrips, "usualTrips") } }
     var radar: Bool { didSet { save(radar, "radar") } }
+    /// Friends see where this car is. Off until the driver says so. dropCar: switched off, but the server was not told yet.
+    var shareCar: Bool { didSet { save(shareCar, "shareCar") } }
+    var dropCar: Bool { didSet { save(dropCar, "dropCar") } }
+    var carShape: LiveCar.Shape { didSet { save(carShape.rawValue, "carShape") } }
+    var carTint: LiveCar.Tint { didSet { save(carTint.rawValue, "carTint") } }
     var crashCheck: Bool { didSet { save(crashCheck, "crashCheck") } }
     /// The camera of the dashcam.
     var lens: Lens { didSet { save(lens, "lens") } }
@@ -115,6 +120,8 @@ struct Caller: Codable, Hashable, Identifiable {
         breaks = load("breaks") ?? true
         usualTrips = load("usualTrips") ?? true
         radar = load("radar") ?? true
+        shareCar = load("shareCar") ?? false; dropCar = load("dropCar") ?? false
+        carShape = load("carShape").flatMap(LiveCar.Shape.init) ?? .hatch; carTint = load("carTint").flatMap(LiveCar.Tint.init) ?? .blue
         crashCheck = load("crashCheck") ?? true
         lens = load("lens") ?? .normal
         dashcamAlone = load("dashcamAlone") ?? false

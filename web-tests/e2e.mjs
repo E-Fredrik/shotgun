@@ -25,18 +25,24 @@ createServer(async (q, a) => {
 }).listen(PORT, "127.0.0.1");
 await new Promise((r) => setTimeout(r, 900));
 const browser = await webkit.launch();
+const { FIRESTORE_EMULATOR_HOST: STORE, FIREBASE_AUTH_EMULATOR_HOST: AUTH } = process.env, LOCAL = STORE && { "firestore.googleapis.com": `http://${STORE}`, "identitytoolkit.googleapis.com": `http://${AUTH}/identitytoolkit.googleapis.com`, "securetoken.googleapis.com": `http://${AUTH}/securetoken.googleapis.com` };
+const CORS = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const fake = (p) => fetch(`http://127.0.0.1:${FAKE}/test/${p}`).then((r) => r.json());
 
-async function open({ landscape = true, query = "", permissions = ["geolocation"] } = {}) {
+async function open({ landscape = true, query = "", permissions = ["geolocation"], saved = {} } = {}) {
   const size = landscape ? { width: 844, height: 390 } : { width: 390, height: 844 };
   const ctx = await browser.newContext({ viewport: size, deviceScaleFactor: 2, isMobile: true, hasTouch: true, geolocation: START, permissions, timezoneId: "Asia/Jakarta" });
   const page = await ctx.newPage(), errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("console", (m) => m.type() === "error" && !/Failed to load resource|WebGL|status of 4|AJAXError/.test(m.text()) && errors.push(m.text()));
   page.setDefaultTimeout(20000);
+  // `npm run live`: accounts and friends on this computer, not on the real server.
+  if (LOCAL) for (const [host, to] of Object.entries(LOCAL)) await page.route(`https://${host}/**`, async (r) => { const q = r.request(); if (q.method() === "OPTIONS") return r.fulfill({ status: 200, headers: CORS }); const a = await fetch(q.url().replace(`https://${host}`, to), { method: q.method(), headers: { authorization: q.headers().authorization ?? "", "content-type": q.headers()["content-type"] ?? "" }, body: q.postData() ?? undefined }).catch(() => null); return a ? r.fulfill({ status: a.status, headers: { ...CORS, "content-type": "application/json" }, body: await a.text() }) : r.abort(); });
   // The room an iPhone 13 keeps free for the notch and the home bar. Playwright's WebKit reports none.
   await page.addInitScript(() => document.addEventListener("DOMContentLoaded", () => document.head.append(Object.assign(document.createElement("style"), { textContent: "@media (orientation:landscape){:root{--l:47px;--r:47px;--b:21px}} @media (orientation:portrait){:root{--t:47px;--b:34px}}" }))));
+  // After a reload this engine gives no more positions, so what was saved has to be there from the start.
+  await page.addInitScript((all) => { for (const [k, v] of Object.entries(all)) if (!sessionStorage.getItem("saved." + k)) { sessionStorage.setItem("saved." + k, 1); localStorage.setItem("shotgun." + k, JSON.stringify(v)); } }, saved);
   await page.goto(`http://127.0.0.1:${PORT}/${query}`);
   return { ctx, page, errors, shot: (n) => page.screenshot({ path: `${root}web-tests/shots/${n}.png` }), done: async () => { assert.deepEqual(errors, []); await ctx.close(); } };
 }
@@ -524,6 +530,38 @@ const tag = Date.now().toString(36), PASS = "kucing hitam makan ikan " + tag, NE
     } finally { for (const [p, word] of [[one.page, secret], [two.page, PASS]]) { const name = await p.evaluate(() => JSON.parse(localStorage.getItem("shotgun.rank") ?? "null")?.name); if (!name) continue; if (!await rank(p).count()) { await allApps(p); await button(p, "TripRank").tap(); } await tab(p, "Ranks").tap(); await account(p); const end = rank(p).locator("details", { hasText: "Delete account" });
       await end.locator("summary").tap(); await end.getByLabel("Current password").fill(word); await end.getByRole("button", { name: "Delete my account" }).tap(); await end.getByRole("alert").getByText("to confirm").waitFor(); await end.getByLabel(/Type .* to confirm/).fill(name); await end.getByRole("button", { name: "Delete my account" }).tap(); await rank(p).getByText("Your account is deleted").waitFor(); } }
     await one.done(); await two.done();
+  },
+  async "friends on the map: off at first, drive, a shared destination, home, off again"() {
+    const { Friends } = await import("../docs/triprank.js"), tag = Date.now().toString(36), PASS = "kucing hitam makan ikan " + tag, seats = [];
+    const local = (url, o) => { for (const [host, to] of Object.entries(LOCAL ?? {})) url = url.replace(`https://${host}`, to); return fetch(url, o); };
+    for (const n of ["ana", "budi"]) { let v = null; const f = new Friends({ get: () => v, set: (x) => (v = x) }, "device0" + n, local); f.sendCheck = async () => {}; await f.register({ name: `${n}_${tag}`, car: "", email: `shotgun-test-${n}-${tag}@example.com`, password: PASS }, { month: "2027-01", metres: 0, trips: 0, score: 0, points: 0 }); seats.push(f); }
+    const [ana, budi] = seats; await ana.invite(budi.me.name); await budi.accept(ana.uid);
+    try {
+      const door = await open(), one = await open({ saved: { rank: ana.me } }), two = await open({ landscape: false, saved: { rank: budi.me } }), part = (p) => p.locator("#rankpart"), row = (p, f) => p.locator(`[data-uid="${f.uid}"]`), mate = (p) => p.locator(".mate svg"); let said = "", yes = false;
+      one.page.on("dialog", (d) => { said = d.message(); return yes ? d.accept() : d.dismiss(); });
+      const friends = async (p) => { if (!await p.locator("#form[open]").count()) { await allApps(p); await button(p, "TripRank").tap(); } await p.locator("#rank .tabs").first().getByRole("button", { name: "Friends", exact: true }).tap(); };
+      await friends(door.page); await part(door.page).getByText("needs a free account").waitFor(); await door.shot("live-door"); await fits(door.page, "friends without an account"); await door.done();
+      for (const p of [one.page, two.page]) { await friends(p); await part(p).locator(".picks").first().waitFor(); }
+      await row(one.page, budi).getByText("Not sharing").waitFor(); await one.shot("live-off"); await fits(one.page, "friends off"); await two.shot("live-off-portrait"); await fits(two.page, "friends portrait");
+      const sharing = one.page.getByRole("button", { name: /Friends see my car/ }); let north = 0; const go = async (n, step = 12) => { for (let i = 0; i < n; i++) { north += step; await one.ctx.setGeolocation({ latitude: START.latitude + north / 111195, longitude: START.longitude, accuracy: 5 }); await wait(1000); } };
+      await go(13); assert.equal(await budi.readCar(ana.uid), null, "nothing goes out before the switch is on"); await sharing.tap(); assert.match(said, /where you park/); assert.match(said, /not saved Home/); assert.equal(await sharing.getAttribute("aria-pressed"), "false", "no is no");
+      yes = true; await sharing.tap(); assert.equal(await sharing.getAttribute("aria-pressed"), "true"); await button(one.page, "MPV").tap(); await button(one.page, "Red").tap(); await one.shot("live-on"); await fits(one.page, "friends on"); await go(14);
+      const sent = await budi.readCar(ana.uid); assert.deepEqual([sent.drives, sent.shape, sent.colour], [1, "van", "red"]); assert.ok(!("speed" in sent)); await friends(two.page); await row(two.page, ana).getByText("Driving now").waitFor(); await two.shot("live-driving-portrait");
+      await row(two.page, ana).getByRole("button", { name: "Show" }).tap(); await wait(1500); assert.equal(await onPage(two.page), "drive"); assert.ok(await mate(two.page).isVisible()); assert.match(await two.page.locator(".mate").textContent(), /ana_/); await two.shot("live-map-portrait"); await carVisible(two.page, "a friend on the map").catch(() => {});
+      const spot = await mate(two.page).boundingBox(); await go(14); await wait(11000); assert.notDeepEqual(await mate(two.page).boundingBox(), spot, "the car moves on the map"); assert.ok(await two.page.evaluate(() => document.querySelectorAll(".mate").length) === 1); await two.shot("live-trail-portrait");
+      // A destination for both.
+      await one.page.locator("#form[open]").getByRole("button", { name: "Close" }).tap(); await button(one.page, "Dashboard").tap(); await wait(700); await pick(one.page, "-7.2752, 112.6420"); await button(one.page, "Go").waitFor(); await friends(one.page); await one.page.getByRole("button", { name: /Take friends along/ }).tap(); await go(12); assert.ok((await budi.readCar(ana.uid)).goal, "the destination went along"); await one.shot("live-along"); await fits(one.page, "friends along");
+      await friends(two.page); await row(two.page, ana).getByRole("button", { name: "Drive there too" }).tap(); await button(two.page, "Go").waitFor(); await two.shot("live-together"); assert.ok(!(await two.page.evaluate(() => localStorage.getItem("shotgun.live"))), "joining does not share by itself");
+      // Near home the place goes, also the last one.
+      await one.page.evaluate((at) => localStorage.setItem("shotgun.home", JSON.stringify({ name: "Home", at })), [START.longitude, START.latitude + north / 111195]); await go(12, 9); assert.ok(!("lat" in await budi.readCar(ana.uid)), "near home no place"); await friends(two.page); await row(two.page, ana).getByText("Driving near home").waitFor(); assert.equal(await mate(two.page).count(), 0);
+      await sharing.tap(); await wait(1500); assert.equal(await budi.readCar(ana.uid), null, "off is off"); await friends(two.page); await row(two.page, ana).getByText("Not sharing").waitFor();
+      // Off without a connection: it says so, and goes on trying.
+      await one.page.evaluate(() => localStorage.removeItem("shotgun.home")); await sharing.tap(); await go(12); assert.ok(await budi.readCar(ana.uid)); const cut = (r) => r.abort(); await one.page.route("https://firestore.googleapis.com/**", cut); await sharing.tap(); await one.page.getByText("when there is a connection").waitFor(); await one.shot("live-cut"); await one.page.unroute("https://firestore.googleapis.com/**", cut);
+      await one.page.waitForFunction(() => !localStorage.getItem("shotgun.liveDrop"), null, { timeout: 25000 }); assert.equal(await budi.readCar(ana.uid), null, "gone when the connection is back");
+      // Logging out takes the car away too.
+      await sharing.tap(); await go(12); assert.ok(await budi.readCar(ana.uid)); await one.page.locator("#rank .tabs").first().getByRole("button", { name: "Ranks", exact: true }).tap(); await button(one.page, "Account").tap(); await button(one.page, "Log out").tap(); await one.page.getByLabel("Email", { exact: true }).waitFor(); assert.equal(await budi.readCar(ana.uid), null, "nothing stays behind after logging out");
+      await one.done(); await two.done();
+    } finally { for (const f of seats) await f.deleteAccount(PASS).catch((e) => console.log("left behind", f.me?.email, e.message)); }
   },
   async "big turn: the arrow close to a turn"() {
     const { ctx, page, shot, done } = await open(); let road; page.on("response", async (r) => { if (r.url().includes("/route/v1/driving/") && r.ok()) road = dense((await r.json()).routes[0].geometry.coordinates); });

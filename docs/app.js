@@ -3,7 +3,8 @@ import { Announcer, Glide, Roads, Tracker, dialable, distance, duration, googleP
 import { mapStyle } from "./mapstyle.js";
 import { canSkip, logOut, openLibrary, skipSong, spotifyLoggedIn, startMusic } from "./music.js";
 import { library } from "./library.js";
-import { leaveRank, openRank, recordDrive } from "./rankpage.js";
+import { liveLayers, startLive } from "./livepage.js";
+import { friends, leaveRank, loadFriends, openRank, recordDrive } from "./rankpage.js";
 import { readFriend } from "./triprank.js";
 import { findKind, findPlaces, rankPlaces } from "./places.js";
 import { $, el, ico, round, setIcon, store, toast } from "./ui.js";
@@ -305,6 +306,7 @@ map.on("style.load", () => {
   const smooth = { "line-join": "round", "line-cap": "round" };
   const labels = firstLabel();
   const wide = (n) => ["interpolate", ["linear"], ["zoom"], 10, n * 0.55, 17, n * 1.5];
+  liveLayers(labels);
   for (const [id, color, width] of [["other", night ? "#6b7385" : "#9db7d6", 7], ["edge", "#0a4fae", 12], ["route", ["match", ["get", "level"], 1, SLOW[1], 2, SLOW[2], 3, SLOW[3], "#1e8bff"], 8.5]]) {
     map.addSource(id, { type: "geojson", data: line([]) });
     map.addLayer({ id, type: "line", source: id, layout: smooth, paint: { "line-color": color, "line-width": wide(width) }, ...(id === "route" ? { filter: ["!=", ["get", "level"], 4] } : {}) }, labels);
@@ -458,6 +460,8 @@ const me = new maplibregl.Marker({ element: el(".me"), subpixelPositioning: true
 const carMark = new maplibregl.Marker({ element: el(".pin", {}, ico("drive")), rotationAlignment: "map", pitchAlignment: "viewport", subpixelPositioning: true });
 const roadSign = new maplibregl.Marker({ element: el(".road"), anchor: "top", subpixelPositioning: true });
 let stopMarks = [], markedStops = NONE;
+startLive({ friends, map, Marker: maplibregl.Marker, trip, say, choose, here: () => here, reload: loadFriends, home: () => store.get("home")?.at ?? null,
+  show: (at) => { go("drive"); following = false; movedAt = Date.now(); $("#centre").hidden = false; map.easeTo({ center: at, zoom: 15, padding: room(), duration: 700 }); } });
 let ahead = { tracker: null, joint: 0, line: NONE };
 /** The chosen route. On the way only what is still to come, from beyond every place the car can be drawn at before the next position.
     The piece from the car to there is drawn in every frame, so no road sticks out behind it. */
@@ -576,7 +580,7 @@ new ResizeObserver(() => { if (body.dataset.page === "drive") aim(); }).observe(
 // Before its edge comes near, the next one loads behind it.
 const pictures = $("#google"), choice = $("#choice");
 let picture = null, coming = null, old = null;
-const OURS = ["other", "edge", "route", "shut", "near-edge", "near", "near-shut", "flow"];
+const OURS = ["trail-glow", "trail", "other", "edge", "route", "shut", "near-edge", "near", "near-shut", "flow"];
 function useGoogle(on) {
   if (settings.google === on) return;
   settings.google = on; save(); scale = 0;
@@ -1057,7 +1061,7 @@ document.addEventListener("keydown", (e) => { if (!document.querySelector("dialo
 function eraseAll() {
   form("Erase everything?", (close) => [
     el("p.dim", { style: "grid-column:1/-1;padding:8px" }, "This removes your keys, the Spotify login, saved places, people and trips from this browser, and logs you out of TripRank. Your TripRank account stays. You can delete it under TripRank, Ranks, Account. It cannot be undone."),
-    el("button.big", { style: "background:#d92f27", onclick: () => { leaveRank(); for (const k of Object.keys(localStorage)) if (k.startsWith("shotgun.")) localStorage.removeItem(k); location.reload(); } }, "Erase"),
+    el("button.big", { style: "background:#d92f27", onclick: async () => { await leaveRank(); for (const k of Object.keys(localStorage)) if (k.startsWith("shotgun.")) localStorage.removeItem(k); location.reload(); } }, "Erase"),
     el("button.big", { onclick: close }, "Keep"),
   ]);
 }

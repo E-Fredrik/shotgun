@@ -19,7 +19,7 @@ nonisolated enum DriveScore {
 
 }
 
-/// One driver this month. This is all that friends see: nothing about places.
+/// One driver this month. Nothing about places: those are in `LiveCar`, and only when switched on.
 nonisolated struct Season: Codable, Equatable {
     enum Order: String, CaseIterable, Identifiable { case points = "Points", metres = "Distance", trips = "Trips", score = "Score"; var id: Self { self } }
     var month: String, metres = 0, trips = 0, score = 0, points = 0

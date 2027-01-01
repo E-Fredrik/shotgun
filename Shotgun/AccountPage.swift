@@ -68,7 +68,7 @@ struct Door: View {
             Section {
                 UsernameField(text: $name); TextField("Your car, if you like", text: $car)
                 send("Take it") { Username.trouble(Username.tidy(name)) } action: { await friends.rename(name: Username.tidy(name), car: trimmedCar) }
-                Button("Log out") { friends.logOut() }
+                Button("Log out") { Task { await friends.logOut() } }
             } header: { Text("Pick a username") } footer: { Text("Your account is ready. It only needs a name.") }
         } else {
             switch way {
@@ -81,7 +81,7 @@ struct Door: View {
                     TextField("Your car, if you like", text: $car)
                     send("Create account") { Username.trouble(Username.tidy(name)) ?? (Username.isEmail(mail) ? nil : "Type your email address") ?? (strength.isAllowed ? nil : strength.hint) } action: { await friends.register(name: Username.tidy(name), car: trimmedCar, email: mail, password: password) }
                     go("I have an account", .logIn)
-                } header: { Text("Create an account") } footer: { Text("For friends and ranks. Everything else in Shotgun works without one. Friends see your username, car and this month's kilometres, trips, score and points. Never your email or where you drive. It is kept on Google's Firebase.") }
+                } header: { Text("Create an account") } footer: { Text("For friends and ranks. Everything else in Shotgun works without one. Friends see your username, car and this month's kilometres, trips, score and points, never your email. They see where you drive only if you switch that on under Friends. It is kept on Google's Firebase.") }
             case .logIn:
                 Section {
                     mailField
@@ -142,7 +142,7 @@ struct AccountPage: View {
                 TextField("New email", text: $mail).keyboardType(.emailAddress).textInputAutocapitalization(.never).autocorrectionDisabled()
                 part("Send the link") { mailPassword.isEmpty ? "Type your current password" : Username.isEmail(address) ? nil : "Type the new email address" } action: { await friends.changeEmail(password: mailPassword, to: address) } done: { mailPassword = ""; return "Open the link in the mail to \(address)" }
             } header: { Text("Email") } footer: { Text("The new address gets a link. It changes when you open it, then log in again.") }
-            Section { Button("Log out") { friends.logOut(); dismiss() } }
+            Section { Button("Log out") { Task { await friends.logOut(); dismiss() } } }
             Section {
                 SecretField(title: "Current password", text: $endPassword)
                 TextField("Type \(me?.name ?? "") to confirm", text: $sure).textInputAutocapitalization(.never).autocorrectionDisabled()

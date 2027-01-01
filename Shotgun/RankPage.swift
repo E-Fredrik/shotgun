@@ -3,14 +3,14 @@ import SwiftUI
 
 /// TripRank: the drive now, the season with friends, the last trips and speed cameras.
 struct RankPage: View {
-    enum Part: String, CaseIterable, Identifiable { case drive = "Drive", ranks = "Ranks", trips = "Trips", radar = "Radar"; var id: Self { self } }
+    enum Part: String, CaseIterable, Identifiable { case drive = "Drive", ranks = "Ranks", friends = "Friends", trips = "Trips", radar = "Radar"; var id: Self { self } }
     @Environment(\.dismiss) private var dismiss
     @State private var part = Part.drive
     var body: some View {
         NavigationStack {
             VStack(spacing: 8) {
                 Picker("Part", selection: $part) { ForEach(Part.allCases) { Text($0.rawValue).tag($0) } }.pickerStyle(.segmented).padding(.horizontal, 16)
-                switch part { case .drive: DriveNow(); case .ranks: Ranks(); case .trips: LastTrips(); case .radar: RadarList() }
+                switch part { case .drive: DriveNow(); case .ranks: Ranks(); case .friends: LiveList { dismiss() } logIn: { part = .ranks }; case .trips: LastTrips(); case .radar: RadarList() }
             }
             .navigationTitle("TripRank").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }

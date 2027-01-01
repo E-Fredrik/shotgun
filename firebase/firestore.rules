@@ -1,5 +1,5 @@
 rules_version = '2';
-// Friends' scores. A player is only seen by friends, and a friendship needs a yes from both.
+// Friends' scores and cars. A player is only seen by friends, and a friendship needs a yes from both.
 service cloud.firestore {
   match /databases/{db}/documents {
     function me() { return request.auth.uid; }
@@ -19,6 +19,13 @@ service cloud.firestore {
       return d.keys().hasOnly(['name', 'car', 'month', 'metres', 'trips', 'score', 'points'])
         && d.keys().hasAll(['name', 'car', 'month', 'metres', 'trips', 'score', 'points'])
         && username(d.name) && mine(d.name) && text(d.car, 0, 30) && counts(d);
+    }
+    function within(v, most) { return v is int && v >= -most && v <= most; }
+    function car(d) {
+      return d.keys().hasOnly(['at', 'drives', 'shape', 'colour', 'lat', 'lon', 'course', 'goal', 'goalLat', 'goalLon']) && d.keys().hasAll(['at', 'drives', 'shape', 'colour'])
+        && d.at is int && d.at > 1700000000 && d.at < request.time.toMillis() / 1000 + 600 && d.drives in [0, 1] && text(d.shape, 1, 12) && text(d.colour, 1, 12)
+        && (!d.keys().hasAny(['lat', 'lon', 'course']) || (d.keys().hasAll(['lat', 'lon', 'course']) && within(d.lat, 9000000) && within(d.lon, 18000000) && within(d.course, 360)))
+        && (!d.keys().hasAny(['goal', 'goalLat', 'goalLon']) || (d.keys().hasAll(['goal', 'goalLat', 'goalLon']) && text(d.goal, 1, 60) && within(d.goalLat, 9000000) && within(d.goalLon, 18000000)));
     }
     match /players/{uid} {
       allow get: if known() && (me() == uid || there(uid, 'friends', me()));
@@ -43,6 +50,12 @@ service cloud.firestore {
     match /players/{uid}/devices/{device} {
       allow get, list, delete: if known() && me() == uid;
       allow create, update: if known() && me() == uid && device.matches('^[A-Za-z0-9]{8,40}$') && request.resource.data.keys().hasOnly(['month', 'metres', 'trips', 'score', 'points']) && counts(request.resource.data);
+    }
+    // Where the car is, only the last place, and only while the player shares it. One record, seen by friends.
+    match /players/{uid}/live/{one} {
+      allow get: if known() && one == 'now' && (me() == uid || there(uid, 'friends', me()));
+      allow create, update: if known() && me() == uid && one == 'now' && exists(/databases/$(db)/documents/players/$(uid)) && car(request.resource.data);
+      allow delete: if known() && me() == uid;
     }
     // One owner for each username. Whether a name is free may be asked before there is an account. Nobody can list them.
     match /usernames/{name} {

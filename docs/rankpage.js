@@ -2,6 +2,7 @@
 import { bearing, distance, duration, metres } from "./nav.js";
 import { allowed, isEmail, nameTrouble, strength, tidyName } from "./password.js";
 import { Friends, Recorder, TIERS, board, daysLeft, explain, points, readFriend, score, season, tier } from "./triprank.js";
+import { isSharing, leaveLive, livePosition, setPeople, showLive } from "./livepage.js";
 import { $, el, ico, round, store, toast } from "./ui.js";
 
 const trips = () => store.get("trips", []);
@@ -9,7 +10,7 @@ const device = store.get("device") ?? Array.from(crypto.getRandomValues(new Uint
 store.set("device", device);
 // The logins without an account, from before 30 December 2026, do not work any more.
 if (store.get("rank") && !store.get("rank").email) store.set("rank", null);
-const friends = new Friends({ get: () => store.get("rank"), set: (v) => store.set("rank", v) }, device);
+export const friends = new Friends({ get: () => store.get("rank"), set: (v) => store.set("rank", v) }, device);
 const recorder = new Recorder(trips()[0]);
 const now = () => season(trips(), new Date());
 const flat = ([lon, lat]) => [lon, lat];
@@ -23,7 +24,7 @@ export function recordDrive(here, course, limit, warn) {
   recorder.add({ at: flat(here.at), accuracy: here.accuracy, speed: here.told, when: here.when }, limit || 100, metres);
   last = { ...here, limit };
   if (recorder.trip && (recorder.trip !== before || Date.now() - kept > 15000)) keepDrive();
-  watchCameras(here, course, warn);
+  watchCameras(here, course, warn); livePosition(here, course);
   if (part === "Drive" && $("#form").open && $("#rank")) showDrive();
 }
 function keepDrive() {
@@ -43,7 +44,9 @@ async function publish() {
   if (mine === sent) return;
   all = await friends.publish(now()); sent = mine;
 }
-export const leaveRank = () => friends.logOut();
+export const leaveRank = async () => { await leaveLive(); friends.logOut(); };
+/** The list of friends for the map. */
+export const loadFriends = async () => { ({ players, requests } = await friends.load()); setPeople(players); };
 
 /** About 30 km each way from OpenStreetMap, asked again after 15 km. */
 async function watchCameras(here, course, warn) {
@@ -78,8 +81,9 @@ export function openRank(form, friend) {
 function show() {
   const box = $("#rank");
   if (!box) return;
-  box.replaceChildren(el(".tabs", {}, ["Drive", "Ranks", "Trips", "Radar"].map((n) => el("button", { ariaPressed: String(n === part), onclick: () => { part = n; show(); if (n === "Ranks") refresh(); } }, n))), el("", { id: "rankpart" }));
-  ({ Drive: showDrive, Ranks: showRanks, Trips: showTrips, Radar: showRadar })[part]();
+  box.replaceChildren(el(".tabs", {}, ["Drive", "Ranks", "Friends", "Trips", "Radar"].map((n) => el("button", { ariaPressed: String(n === part), onclick: () => { part = n; show(); if (["Ranks", "Friends"].includes(n)) refresh(); } }, n))), el("", { id: "rankpart" }));
+  showLive(null);
+  ({ Drive: showDrive, Friends: showFriends, Ranks: showRanks, Trips: showTrips, Radar: showRadar })[part]();
 }
 const put = (...inside) => $("#rankpart")?.replaceChildren(...inside.flat().filter(Boolean));
 
@@ -87,6 +91,11 @@ function showDrive() {
   const t = recorder.trip && Date.now() - recorder.trip.end < 120000 ? recorder.trip : null, kmh = last && Date.now() - last.when < 10000 ? last.kmh : 0;
   put(el(".drive2", {}, el(".speedo", { style: `--at:${Math.min(1, kmh / 160)}` }, el("b", {}, String(kmh)), el("small", {}, "km/h"), el("span", { className: t ? "rec" : "" }, t ? "Recording" : "Waiting")),
     el("div", {}, facts(t), el("p.dim", {}, t ? `Hard braking ${t.brakes}, hard acceleration ${t.bolts}` : "A drive records by itself above 15 km/h while this page is open, for free and without a limit."))));
+}
+
+function showFriends() {
+  if (friends.joined) return showLive(put);
+  put(el("p.dim", {}, "See the cars of your friends on the map, and show them yours when you want to. That needs a free account."), el("button.big", { onclick: () => { part = "Ranks"; show(); } }, "Log in or create one"));
 }
 
 function showTrips() {
@@ -109,13 +118,13 @@ let line = Promise.resolve();
 const work = (action) => (line = line.then(() => act(action)));
 /** The account page stays while the list loads behind it. */
 let inAccount = false;
-const redraw = () => { if (!inAccount || !friends.joined) showRanks(); };
+const redraw = () => { if (part === "Friends") { if (!friends.joined || !$("#rankpart")?.querySelector(".picks")) show(); } else if (!inAccount || !friends.joined) showRanks(); };
 async function act(action) {
   busy = true; note = ""; redraw();
   try { await action(); } catch (e) { note = explain(e); if (e.code === "LOGGED_OUT") { players = []; requests = []; sent = ""; all = null; mode = "login"; } }
   busy = false; redraw();
 }
-const fetchAll = async () => { ({ players, requests } = await friends.load()); };
+const fetchAll = loadFriends;
 const refresh = () => friends.joined && work(async () => { await publish(); await fetchAll(); });
 
 const ends = () => { const n = daysLeft(new Date()); return n ? `The season ends in ${n} ${n === 1 ? "day" : "days"}` : "The season ends today"; };
@@ -189,14 +198,14 @@ function showDoor() {
   if (mode === "register") {
     const personal = () => [tidyName(user.value), email.value.trim()], bar = meter(pass.field, personal);
     user.addEventListener("input", bar.show); email.addEventListener("input", bar.show);
-    return put(says, entry("Create an account", "For friends and ranks. Everything else in Shotgun works without one. Friends see your username, car and this month's kilometres, trips, score and points. Never your email or where you drive. It is kept on Google's Firebase.", [user, free, email, pass.box, bar.box, car], "Create account",
+    return put(says, entry("Create an account", "For friends and ranks. Everything else in Shotgun works without one. Friends see your username, car and this month's kilometres, trips, score and points, never your email. They see where you drive only if you switch that on under Friends. It is kept on Google's Firebase.", [user, free, email, pass.box, bar.box, car], "Create account",
       () => nameTrouble(tidyName(user.value)) ?? (isEmail(email.value.trim()) ? null : "Type your email address") ?? newSecret(pass.field, personal()),
       async () => { try { await friends.register({ name: tidyName(user.value), car: car.value.trim(), email: email.value.trim(), password: pass.field.value }, now()); } catch (e) { if (!friends.me) throw e; note = explain(e); return showRanks(); } toast("Welcome. Confirm your email with the link we sent"); await inside(); }), link("I have an account", "login"));
   }
   if (mode === "forgot") return put(says, entry("Forgot your password", "You get a mail with a link to set a new one.", [email], "Send the link", () => (isEmail(email.value.trim()) ? null : "Type your email address"),
     async (say) => { await friends.forgot(email.value.trim()); say("If this email has an account, the link is on its way. Look in the spam folder too"); }), link("Back to log in", "login"));
   if (mode === "name") return put(says, entry("Pick a username", "Your account is ready. It only needs a name.", [user, free, car], "Take it", () => nameTrouble(tidyName(user.value)), async () => { await friends.claim(tidyName(user.value), car.value.trim(), now()); await inside(); }),
-    el("button.link", { type: "button", onclick: () => { friends.logOut(); showRanks(); } }, "Log out"));
+    el("button.link", { type: "button", onclick: async () => { await leaveRank(); showRanks(); } }, "Log out"));
   put(says, entry("Log in", "See your friends and your rank.", [email, pass.box], "Log in", () => (isEmail(email.value.trim()) ? (pass.field.value ? null : "Type your password") : "Type your email address"),
     async () => { await friends.logIn(email.value.trim(), pass.field.value); await inside(); }), el(".row.links", {}, link("Create an account", "register"), link("Forgot password", "forgot")));
 }
@@ -213,7 +222,7 @@ function showAccount() {
     section("Username and car", entry(null, "Friends see the new name at once. Your old one becomes free for others.", [user, car], "Save", () => nameTrouble(tidyName(user.value)), async () => { await friends.claim(tidyName(user.value), car.value.trim(), all?.month === now().month ? all : now()); toast("Saved"); showAccount(); })),
     section("Change password", entry(null, "All your other phones and browsers are logged out.", [who(), old.box, fresh.box, bar.box], "Change password", () => (!old.field.value ? "Type your current password" : old.field.value === fresh.field.value ? "That is the same password" : newSecret(fresh.field, [me.name, me.email])), async () => { await friends.changePassword(old.field.value, fresh.field.value); toast("Password changed"); showAccount(); })),
     section("Change email", entry(null, "The new address gets a link. It changes when you open it, then log in again.", [who(), mailPass.box, mail], "Send the link", () => (!mailPass.field.value ? "Type your current password" : isEmail(mail.value.trim()) ? null : "Type the new email address"), async (say) => { await friends.changeEmail(mailPass.field.value, mail.value.trim()); say(`Open the link in the mail to ${mail.value.trim()}`); })),
-    el("button.soft", { type: "button", onclick: () => { friends.logOut(); players = []; requests = []; sent = ""; all = null; mode = "login"; showRanks(); } }, "Log out"),
+    el("button.soft", { type: "button", onclick: async () => { await leaveRank(); players = []; requests = []; sent = ""; all = null; mode = "login"; showRanks(); } }, "Log out"),
     section("Delete account", entry(null, "Your account, username, points and friendships are deleted for good. Your trips stay in this browser.", [who(), endPass.box, sure], "Delete my account", () => (!endPass.field.value ? "Type your current password" : tidyName(sure.value) === me.name ? null : `Type ${me.name} to confirm`), async () => { await friends.deleteAccount(endPass.field.value); players = []; requests = []; sent = ""; all = null; mode = "login"; note = "Your account is deleted"; showRanks(); })),
     back);
 }

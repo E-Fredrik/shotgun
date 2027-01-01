@@ -439,6 +439,7 @@ struct AppleMap: View {
     let open: (() -> Void)?
     @Environment(Settings.self) private var settings
     @Environment(NavModel.self) private var nav
+    @Environment(LiveFriends.self) private var live
     @Environment(\.isDay) private var isDay
     /// Not the one that follows by itself: that zooms out to three kilometres.
     @State private var camera = MapCameraPosition.automatic
@@ -460,6 +461,10 @@ struct AppleMap: View {
             .onChange(of: nav.chosen) { aim() }
             .onChange(of: covered) { aim() }
             .onChange(of: nav.stops) { aim() }
+            .onChange(of: live.wanted) {
+                guard let place = live.wanted else { return }
+                live.wanted = nil; following = false; camera = .camera(MapCamera(centerCoordinate: place.coordinate, distance: 3000))
+            }
             .onChange(of: following) { if following { if !nav.isDriving { scale = 1 }; aim() } }
     }
 
@@ -485,6 +490,7 @@ struct AppleMap: View {
                 // A closed part is a dashed line.
                 MapPolyline(coordinates: part.points).stroke(part.level.map { Traffic.routeColor($0) } ?? Self.blue, style: .init(lineWidth: part.level == .closed ? 6 : 8.5, lineCap: .round, lineJoin: .round, dash: part.level == .closed ? [2, 11] : [])).mapOverlayLevel(level: .aboveLabels)
             }
+            mates
             ForEach(nav.stops) { Marker($0.name, systemImage: "mappin", coordinate: $0.coordinate).tint(.blue) }
             if let place = nav.phase.place { Marker(place.name, systemImage: "flag.checkered", coordinate: place.coordinate).tint(.red) }
             if nav.isDriving, painted {
@@ -508,6 +514,21 @@ struct AppleMap: View {
         .environment(\.colorScheme, isDay ? .light : .dark)
         .mapControlVisibility(.hidden)
         .safeAreaPadding(covered)
+    }
+
+    /// Friends who share where they are. They move on with every position of this phone, about once a second.
+    @MapContentBuilder private var mates: some MapContent {
+        let now = Date.now, heading = nav.isDriving && following ? nav.course : seen?.heading ?? 0
+        ForEach(live.mates.filter { $0.car?.isOnMap(LiveFriends.now) == true }) { mate in
+            if let car = mate.car, let pose = mate.pose(at: now) {
+                if car.isLive(LiveFriends.now), mate.trail.count > 1 {
+                    // It fades out at its end: the whole way thin, the newest half bright.
+                    MapPolyline(coordinates: mate.trail).stroke(car.tint.color.opacity(0.3), style: .init(lineWidth: 12, lineCap: .round, lineJoin: .round))
+                    MapPolyline(coordinates: Array(mate.trail.suffix(max(2, mate.trail.count / 2)))).stroke(car.tint.color.opacity(0.9), style: .init(lineWidth: 4.5, lineCap: .round, lineJoin: .round))
+                }
+                Annotation("", coordinate: pose.at) { MateMark(mate: mate, car: car, turned: pose.course - heading) }
+            }
+        }
     }
 
     private var touchable: some View {

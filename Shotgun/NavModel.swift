@@ -154,6 +154,8 @@ import UIKit
 
     /// Told the speed, says whether the phone is connected to the car.
     @ObservationIgnored var inCar: (Double) -> Bool = { _ in false }
+    /// Told every position.
+    @ObservationIgnored var moved: (CLLocation) -> Void = { _ in }
     /// iOS lets the app go on behind others during a trip, and as long as the car is connected: only then it sees the car's
     /// Bluetooth go away and can save the parking spot.
     private func stayAwake() {
@@ -483,6 +485,7 @@ import UIKit
             log(latest)
             follow(latest)
             glideOn(latest)
+            moved(latest)
             // Nobody looks at the map then.
             if !isDriving, UIApplication.shared.applicationState == .background { return }
             traffic.move(car: latest.coordinate, road: { self.tracker?.spots(next: self.traffic.routeOnly ? 18000 : 6000, every: self.traffic.routeOnly ? 800 : 400) ?? [] }, goal: isDriving ? phase.place?.coordinate : nil)

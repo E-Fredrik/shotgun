@@ -153,6 +153,7 @@ export class Friends {
   async deleteAccount(password) {
     await this.prove(password);
     const [friends, requests, devices] = await Promise.all(["friends", "requests", "devices"].map((box) => this.list(box))), own = (box) => (d) => ({ delete: this.name(`players/${this.uid}/${box}/${last(d)}`) });
+    await this.dropCar().catch((e) => { if (e.status !== 403) throw e; });
     await this.commit(...friends.flatMap((d) => [own("friends")(d), { delete: this.name(`players/${last(d)}/friends/${this.uid}`) }]), ...requests.map(own("requests")), ...devices.map(own("devices")),
       ...(this.me.name ? [{ delete: this.name(`usernames/${this.me.name}`) }, { delete: this.name(`players/${this.uid}`) }] : []));
     await this.id("delete", { idToken: this.token.id });
@@ -182,6 +183,11 @@ export class Friends {
   }
   decline(uid) { return this.commit({ delete: this.name(`players/${this.uid}/requests/${uid}`) }); }
   remove(uid) { return this.commit({ delete: this.name(`players/${this.uid}/friends/${uid}`) }, { delete: this.name(`players/${uid}/friends/${this.uid}`) }); }
+  // ----- Where the car is. One record, always the last place, never the way there.
+  sendCar(car) { return this.commit({ update: { name: this.name(`players/${this.uid}/live/now`), ...wrap(car) } }); }
+  dropCar() { return this.commit({ delete: this.name(`players/${this.uid}/live/now`) }); }
+  /** Null: shares nothing, or is no friend any more. */
+  readCar(uid) { return this.docs(`/players/${uid}/live/now`).then((d) => plain(d.fields), (e) => { if (e.status === 403 || e.status === 404) return null; throw e; }); }
   async load() {
     await this.signedIn();
     const [friends, requests] = await Promise.all([this.list("friends"), this.list("requests")]);

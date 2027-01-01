@@ -19,6 +19,7 @@ import notify
     @State private var jolts: Jolts
     @State private var friends: Friends
     @State private var radar: Radar
+    @State private var live: LiveFriends
 
     init() {
         let settings = Settings()
@@ -36,7 +37,9 @@ import notify
         let tips = Tips(settings: settings, nav: nav)
         _tips = State(initialValue: tips)
         _radar = State(initialValue: Radar(settings: settings, nav: nav, tips: tips))
-        _friends = State(initialValue: Friends(settings: settings))
+        let friends = Friends(settings: settings)
+        _friends = State(initialValue: friends)
+        _live = State(initialValue: LiveFriends(settings: settings, nav: nav, friends: friends))
         let cam = Dashcam(settings: settings, nav: nav)
         _cam = State(initialValue: cam)
         _jolts = State(initialValue: Jolts(settings: settings, nav: nav, cam: cam))
@@ -55,7 +58,7 @@ import notify
             TimelineView(.everyMinute) { now in
                 Dash().environment(\.isDay, (6..<18).contains(Calendar.current.component(.hour, from: now.date)))
             }
-            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast).environment(agenda).environment(tips).environment(cam).environment(jolts).environment(friends).environment(radar)
+            .preferredColorScheme(.dark).environment(settings).environment(nav).environment(spotify).environment(player).environment(library).environment(car).environment(google).environment(news).environment(forecast).environment(agenda).environment(tips).environment(cam).environment(jolts).environment(friends).environment(radar).environment(live)
         }
     }
 }
@@ -81,6 +84,7 @@ struct Dash: View {
     @Environment(Jolts.self) private var jolts
     @Environment(Friends.self) private var friends
     @Environment(Radar.self) private var radar
+    @Environment(LiveFriends.self) private var live
     /// The side where the camera is. The other side has no notch, so things can go up to the edge there.
     @State private var notchLeft = true
     @State private var page = Page.dash
@@ -174,6 +178,7 @@ struct Dash: View {
         .task(id: scene) { if scene == .active { await jolts.watch() } }
         .task(id: scene) { if scene == .active { await friends.watch() } }
         .task(id: scene) { if scene == .active { await radar.watch() } }
+        .task(id: scene) { if scene == .active { await live.watch() } }
         .onChange(of: scene) { if scene == .background { nav.keepTrip() } }
         .task(id: scene) { if scene == .active { await news.watch { page.showsMap && search == nil } } }
         .task(id: scene) { if scene == .active { await RealIcons.shared.load(RealIcons.apple + ["com.google.Maps"] + Launcher.installed.map(\.bundle)) } }

@@ -79,12 +79,22 @@ import Foundation
     }
     /// Looks whether the link was opened, and sends another one when not.
     func checkEmail() async { await run { try await look(); if me?.verified == false { try await sendCheck(); note = "Sent again. Open the link, then come back" } } }
-    func logOut() { forget() }
+    /// The car leaves the server first: nobody can take it off later. Without a connection this does not wait long.
+    func logOut() async {
+        if settings.shareCar || settings.dropCar {
+            settings.shareCar = false; settings.dropCar = false
+            let gone = Task { try? await dropCar() }
+            await withTaskGroup { $0.addTask { _ = await gone.value }; $0.addTask { try? await Task.sleep(for: .seconds(4)) }; await $0.next(); $0.cancelAll(); gone.cancel() }
+        }
+        forget()
+    }
     /// Everything on the server, then the account itself.
     func deleteAccount(password: String) async -> String? {
         await tried {
             _ = try await prove(password)
             let uid = try mine(), friends = try await list("friends"), asked = try await list("requests"), devices = try await list("devices")
+            settings.shareCar = false; settings.dropCar = false
+            do { try await dropCar() } catch Problem.refused(403, _) {}
             var writes = friends.flatMap { [gone("players/\(uid)/friends/\($0.id)"), gone("players/\($0.id)/friends/\(uid)")] } + asked.map { gone("players/\(uid)/requests/\($0.id)") } + devices.map { gone("players/\(uid)/devices/\($0.id)") }
             if let name = me?.name, !name.isEmpty { writes += [gone("usernames/\(name)"), gone("players/\(uid)")] }
             if !writes.isEmpty { try await commit(writes) }
@@ -189,6 +199,16 @@ import Foundation
         }
         others = found
     }
+    // MARK: Where the car is
+
+    /// One record, always the last place, never the way there.
+    func sendCar(_ car: [String: Any]) async throws { try await commit([["update": doc("players/\(try mine())/live/now", car)]]) }
+    func dropCar() async throws { try await commit([gone("players/\(try mine())/live/now")]) }
+    /// Nil: shares nothing, or is no friend any more.
+    func readCar(_ uid: String) async throws -> [String: Any]? { try await maybe("/players/\(uid)/live/now").map(Self.plain) }
+    /// The list for the map, without a sign that it loads.
+    func reload() async throws { try await fetch() }
+
     private func sayYes(_ uid: String) async throws {
         let mine = try mine()
         try await commit([["update": doc("players/\(mine)/friends/\(uid)", [:])], ["update": doc("players/\(uid)/friends/\(mine)", [:])], gone("players/\(mine)/requests/\(uid)")])

@@ -434,3 +434,9 @@ body[data-leaving=drive] #plan { view-transition-name: plan; } body[data-leaving
 .meter[data-level="1"] [data-on] { background: #ff6b60; } .meter[data-level="2"] [data-on] { background: #ffb340; } .meter[data-level="3"] [data-on] { background: #a8d84a; } .meter[data-level="4"] [data-on] { background: #4cd97b; }
 .link { min-height: 44px; padding: 0 14px; color: #6db3ff; font-size: 17px; font-weight: 600; justify-self: center; } .links { justify-content: center; }
 .tile2 { background: var(--lift); border-radius: 20px; } .tile2 summary { display: flex; align-items: center; min-height: 58px; padding: 0 18px; font-size: 19px; font-weight: 600; cursor: pointer; list-style: none; } .tile2 summary::-webkit-details-marker { display: none; } .tile2 .entry { padding: 0 14px 14px; justify-self: start; }
+
+/* Friends on the map */
+.mate { display: grid; justify-items: center; width: 0; height: 0; pointer-events: none; } .mate svg { position: absolute; margin: -22px; filter: drop-shadow(0 2px 4px rgb(0 0 0 / .45)); } .mate.still svg { opacity: .6; }
+.mate span { position: absolute; top: 24px; max-width: 120px; padding: 2px 9px; border-radius: 8px; background: rgb(20 22 28 / .86); color: #fff; font-size: 13px; font-weight: 600; }
+.carpic { width: 40px; height: 40px; flex: none; } .carpic svg { transform: rotate(90deg); } .mate-row small.live { color: #30d158; }
+.picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(50px, 56px)); gap: 8px; } .pick { height: 56px; display: grid; place-items: center; border-radius: 16px; background: var(--lift); } .pick[aria-pressed=true] { box-shadow: inset 0 0 0 3px #fff; } .pick i { width: 30px; height: 30px; border-radius: 50%; border: 2px solid rgb(255 255 255 / .8); }
