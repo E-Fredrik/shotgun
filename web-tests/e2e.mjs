@@ -470,7 +470,9 @@ const tests = {
     await swipe(page, 30); assert.equal(await on(), "dash", "a small move is no swipe");
     await swipe(page, -200); await icon("Spotify").waitFor(); assert.equal(await link("Apple Music").getAttribute("href"), "music://"); await shot("apps-1"); await fits(page, "apps 1");
     await swipe(page, -200); await link("Podcasts").waitFor(); await shot("apps-2"); await fits(page, "apps 2");
-    await swipe(page, -200); assert.ok(await link("Podcasts").isVisible(), "the last page stays"); await swipe(page, 200); await icon("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
+    // As many pages as there are apps for: the last one stays, and the way back passes them all.
+    const names = () => page.locator("#apps").innerText(), pages = []; for (let now = await names(); now !== pages.at(-1) && pages.length < 9; now = await names()) { pages.push(now); await swipe(page, -200); } assert.ok(pages.length < 9, "the last page stays"); await shot("apps-last"); await fits(page, "last apps");
+    for (let i = 0; i < pages.length; i++) await swipe(page, 200); assert.equal(await on(), "apps"); await icon("Spotify").waitFor(); await swipe(page, 200); assert.equal(await on(), "dash");
     await page.keyboard.press("ArrowRight"); await still(); await page.keyboard.press("ArrowRight"); await still(); await page.locator("#apps").getByRole("button", { name: "Edit sidebar" }).tap();
     const row = (n) => page.locator("#form").getByRole("button", { name: n, exact: true });
     for (const n of ["Spotify", "Save parking", "Waze", "WhatsApp"]) await row(n).tap(); await shot("sidebar-edit"); await fits(page, "edit sidebar"); await button(page, "Close").tap();

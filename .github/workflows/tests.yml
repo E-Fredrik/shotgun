@@ -21,7 +21,7 @@ jobs:
       - run: node --test *.test.mjs
         working-directory: web-tests
       # Accounts and friends on Firebase's emulator: nothing touches the real server.
-      - run: npx -y firebase-tools@15 emulators:exec --only auth,firestore --project shotgun-drive-4ce049 "node ../web-tests/live.rules.mjs && node ../web-tests/e2e.mjs friends && node ../web-tests/e2e.mjs triprank"
+      - run: npx -y firebase-tools@15 emulators:exec --only auth,firestore --project shotgun-drive-4ce049 "node ../web-tests/live.rules.mjs && node ../web-tests/e2e.mjs friends && node ../web-tests/e2e.mjs triprank && node ../web-tests/e2e.mjs sidebar"
         working-directory: firebase
       - uses: actions/upload-artifact@v4
         if: always()
