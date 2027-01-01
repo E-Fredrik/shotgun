@@ -32,7 +32,7 @@ private struct RankScreen<Content: View>: View {
             content.navigationTitle(title).toolbar {
                 if account, friends.joined { ToolbarItem(placement: .topBarTrailing) { NavigationLink { AccountPage() } label: { Label("Account", systemImage: "person.crop.circle") } } }
                 ToolbarSpacer(.fixed, placement: .topBarTrailing)
-                ToolbarItem(placement: .topBarTrailing) { Button("Close", systemImage: "xmark", role: .close) { dismiss() } }
+                ToolbarItem(placement: .topBarTrailing) { Button("Close", systemImage: "xmark", role: .close) { dismiss() }.tint(.primary) }
             }
         }
     }
@@ -205,6 +205,7 @@ private struct Ranking: View {
                 }
             } else { Door() }
         }
+        .contentMargins(.top, 8, for: .scrollContent)
         .task { await friends.refresh() }.refreshable { await friends.refresh() }
         .overlay { if friends.busy, friends.others.isEmpty { ProgressView() } }
     }
@@ -285,7 +286,7 @@ private struct TripRow: View {
             VStack(alignment: .leading, spacing: 1) {
                 Text(trip.to.isEmpty ? "Drive" : trip.to).font(.body.weight(.medium))
                 Text(Format.distance(trip.metres)).font(.system(.title3, design: .rounded, weight: .semibold)).foregroundStyle(.cyan)
-                Text("\(trip.start.formatted(.dateTime.weekday().day().month().hour().minute())), \(Format.duration(trip.seconds))").font(.footnote).foregroundStyle(.secondary)
+                Text("\(Format.duration(trip.seconds)), \(trip.start.formatted(.dateTime.day().month().hour().minute()))").font(.footnote).foregroundStyle(.secondary)
             }
             .lineLimit(1)
             Spacer(minLength: 4)

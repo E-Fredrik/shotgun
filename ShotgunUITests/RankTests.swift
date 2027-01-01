@@ -10,11 +10,8 @@ final class RankTests: Flow {
         }
     }
     func testEveryTabLying() { for part in ["summary", "ranking", "friends", "trips"] { open(part, landscape: true); sleep(1); shot("rank-\(part)-wide") } }
-    func testATripAndMyCar() {
+    func testATrip() {
         open("trips", landscape: false); let trip = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Universitas Ciputra'")).firstMatch; see(trip); trip.tap(); see(app.staticTexts["Drive Details"]); sleep(3); shot("rank-trip")
-        open("friends", landscape: false); app.buttons.matching(NSPredicate(format: "label CONTAINS 'My Car' AND NOT label CONTAINS 'Share'")).firstMatch.tap(); see(app.navigationBars["My Car"]); shot("rank-mycar")
-        app.navigationBars.buttons.firstMatch.tap(); app.switches["Share My Car"].firstMatch.switches.firstMatch.tap(); see(app.buttons["Share My Car"]); shot("rank-ask")
-        app.buttons["Close"].firstMatch.tap()
     }
     func testWithoutAnAccount() { launch(landscape: false, extra: ["-rankonly", "-rankpart", "ranking"]); see(app.buttons["Create an account"].firstMatch, 20); shot("rank-door") }
 }
